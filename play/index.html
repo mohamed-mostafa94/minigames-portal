@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
 <title>ألعاب خفيفة</title>
 <style>
+:root { --c1:#FF7043; --c2:#FFCA28; }
 html, body, #canvas { margin:0; padding:0; border:0; }
 body { color:#fff; background:#0d0b1e; overflow:hidden; touch-action:none;
   font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Arial,sans-serif; }
@@ -12,10 +13,10 @@ body { color:#fff; background:#0d0b1e; overflow:hidden; touch-action:none;
 #canvas:focus { outline:none; }
 #status { position:fixed; inset:0; display:flex; flex-direction:column;
   justify-content:center; align-items:center; gap:26px; z-index:10;
-  background:radial-gradient(120% 90% at 50% 10%, #FF704333 0%, #0d0b1e 60%); }
+  background:radial-gradient(120% 90% at 50% 10%, color-mix(in srgb, var(--c1) 22%, transparent) 0%, #0d0b1e 60%); }
 #status .logo { width:88px; height:88px; border-radius:26px;
-  background:linear-gradient(135deg,#FF7043,#FFCA28);
-  box-shadow:0 12px 40px #FF704366, inset 0 2px 6px rgba(255,255,255,.35);
+  background:linear-gradient(135deg,var(--c1),var(--c2));
+  box-shadow:0 12px 40px color-mix(in srgb, var(--c1) 40%, transparent), inset 0 2px 6px rgba(255,255,255,.35);
   display:flex; align-items:center; justify-content:center; }
 #status .logo svg { width:52px; height:52px; }
 #status h1 { margin:0; font-size:30px; font-weight:700; letter-spacing:.5px; }
@@ -23,7 +24,7 @@ body { color:#fff; background:#0d0b1e; overflow:hidden; touch-action:none;
 #bar { width:min(320px,72vw); height:10px; border-radius:999px;
   background:rgba(255,255,255,.12); overflow:hidden; }
 #bar > div { height:100%; width:0%; border-radius:999px;
-  background:linear-gradient(90deg,#FF7043,#FFCA28);
+  background:linear-gradient(90deg,var(--c1),var(--c2));
   transition:width .15s ease; }
 #pct { font-size:14px; color:#cfc9ee; direction:ltr; }
 #hint { position:absolute; bottom:calc(20px + env(safe-area-inset-bottom));
@@ -76,6 +77,9 @@ const engine = new Engine(GODOT_CONFIG);
 const gkey = new URLSearchParams(location.search).get('g');
 const meta = (gkey && GAMES[gkey]) ? GAMES[gkey] : DEFAULT_META;
 if (gkey && GAMES[gkey]) document.title = GAMES[gkey].ar;
+document.getElementById('gname').textContent = meta.ar;
+document.documentElement.style.setProperty('--c1', meta.c1);
+document.documentElement.style.setProperty('--c2', meta.c2);
 
 (function () {
 	const statusOverlay = document.getElementById('status');
