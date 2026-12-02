@@ -43,9 +43,11 @@ h1 { font-size:26px; font-weight:700; }
   background:linear-gradient(135deg,var(--c1),var(--c2)); overflow:hidden; }
 .thumb::after { content:''; position:absolute; inset:0;
   background:linear-gradient(180deg, rgba(255,255,255,.16), transparent 45%); }
+.thumb img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 .thumb svg { width:64px; height:64px; filter:drop-shadow(0 6px 14px rgba(0,0,0,.35));
   transition:transform .18s ease; }
-.card.playable:hover .thumb svg { transform:scale(1.12); }
+.card.playable:hover .thumb img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.thumb svg { transform:scale(1.12); }
 .playbadge { position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
   background:rgba(10,8,26,.35); opacity:0; transition:.15s; }
 .card.playable:hover .playbadge { opacity:1; }
@@ -89,7 +91,7 @@ footer { margin-top:44px; text-align:center; color:var(--dim); font-size:13px; l
 
   <a class="card playable" data-cat="puzzle" href="play/?g=blocks" style="--c1:#FF7043;--c2:#FFCA28">
     <div class="thumb">
-      <svg viewBox="0 0 24 24" fill="#fff"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2" opacity=".85"/><rect x="3" y="13" width="8" height="8" rx="2" opacity=".85"/><rect x="13" y="13" width="8" height="8" rx="2" opacity=".7"/></svg>
+      <img src="assets/card-blocks.webp" alt="بازل البلوكات" loading="lazy">
       <div class="playbadge"><span>العب دلوقتي</span></div>
     </div>
     <div class="meta"><div><div class="name">بازل البلوكات</div><div class="cat">ألغاز</div></div><div class="go">&#8598;</div></div>
@@ -97,7 +99,7 @@ footer { margin-top:44px; text-align:center; color:var(--dim); font-size:13px; l
 
   <a class="card playable" data-cat="puzzle" href="play/?g=2048" style="--c1:#26C6DA;--c2:#00897B">
     <div class="thumb">
-      <svg viewBox="0 0 24 24" fill="#fff"><rect x="2" y="2" width="20" height="20" rx="4" opacity=".9"/><text x="12" y="16" font-size="8" font-weight="bold" text-anchor="middle" fill="#0d0b1e">2048</text></svg>
+      <img src="assets/card-2048.webp" alt="2048" loading="lazy">
       <div class="playbadge"><span>العب دلوقتي</span></div>
     </div>
     <div class="meta"><div><div class="name">2048</div><div class="cat">ألغاز</div></div><div class="go">&#8598;</div></div>
@@ -105,7 +107,7 @@ footer { margin-top:44px; text-align:center; color:var(--dim); font-size:13px; l
 
   <a class="card playable" data-cat="arcade" href="play/?g=snake" style="--c1:#66BB6A;--c2:#00897B">
     <div class="thumb">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 18 h8 a4 4 0 0 0 0-8 h-3 a4 4 0 0 1 0-8 h11"/><circle cx="20" cy="6" r="2.4" fill="#fff" stroke="none"/></svg>
+      <img src="assets/card-snake.webp" alt="الثعبان" loading="lazy">
       <div class="playbadge"><span>العب دلوقتي</span></div>
     </div>
     <div class="meta"><div><div class="name">الثعبان</div><div class="cat">أركيد</div></div><div class="go">&#8598;</div></div>
@@ -113,7 +115,7 @@ footer { margin-top:44px; text-align:center; color:var(--dim); font-size:13px; l
 
   <a class="card playable" data-cat="action" href="arena/" style="--c1:#EF5350;--c2:#7E57C2">
     <div class="thumb">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.6" fill="#fff" stroke="none"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/></svg>
+      <img src="assets/card-arena.webp" alt="أرينا" loading="lazy">
       <div class="playbadge"><span>العب دلوقتي</span></div>
     </div>
     <div class="meta"><div><div class="name">أرينا</div><div class="cat">أكشن</div></div><div class="go">&#8598;</div></div>
