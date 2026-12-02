@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
+<title>ألعاب خفيفة</title>
+<style>
+html, body, #canvas {{ margin:0; padding:0; border:0; }}
+body {{ color:#fff; background:#0d0b1e; overflow:hidden; touch-action:none;
+  font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Arial,sans-serif; }}
+#canvas {{ display:block; }}
+#canvas:focus {{ outline:none; }}
+#status {{ position:fixed; inset:0; display:flex; flex-direction:column;
+  justify-content:center; align-items:center; gap:26px; z-index:10;
+  background:radial-gradient(120% 90% at 50% 10%, #FF704333 0%, #0d0b1e 60%); }}
+#status .logo {{ width:88px; height:88px; border-radius:26px;
+  background:linear-gradient(135deg,#FF7043,#FFCA28);
+  box-shadow:0 12px 40px #FF704366, inset 0 2px 6px rgba(255,255,255,.35);
+  display:flex; align-items:center; justify-content:center; }}
+#status .logo svg {{ width:52px; height:52px; }}
+#status h1 {{ margin:0; font-size:30px; font-weight:700; letter-spacing:.5px; }}
+#status .sub {{ color:#b9b4d9; font-size:14px; margin-top:-16px; }}
+#bar {{ width:min(320px,72vw); height:10px; border-radius:999px;
+  background:rgba(255,255,255,.12); overflow:hidden; }}
+#bar > div {{ height:100%; width:0%; border-radius:999px;
+  background:linear-gradient(90deg,#FF7043,#FFCA28);
+  transition:width .15s ease; }}
+#pct {{ font-size:14px; color:#cfc9ee; direction:ltr; }}
+#hint {{ position:absolute; bottom:calc(20px + env(safe-area-inset-bottom));
+  font-size:12px; color:#8f89b3; }}
+#status-notice {{ display:none; background:#5b3943; border:1px solid #9b3943;
+  color:#e0e0e0; border-radius:.5rem; margin:0 2rem; padding:1rem;
+  text-align:center; line-height:1.5; direction:ltr; }}
+</style>
+</head>
+<body>
+<canvas id="canvas">Your browser does not support the canvas tag.</canvas>
+<noscript>Your browser does not support JavaScript.</noscript>
+<div id="status">
+  <div class="logo"><svg viewBox="0 0 24 24" fill="#fff"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2" opacity=".85"/><rect x="3" y="13" width="8" height="8" rx="2" opacity=".85"/><rect x="13" y="13" width="8" height="8" rx="2" opacity=".7"/></svg></div>
+  <h1 id="gname">ألعاب خفيفة</h1>
+  <div class="sub">جاري التحميل…</div>
+  <div id="bar"><div></div></div>
+  <div id="pct"></div>
+  <div id="status-notice"></div>
+  <div id="hint">أول تحميل بياخد شوية، بعدها بيفتح بسرعة</div>
+</div>
+<script>
+// Transparent gzip: serve pre-compressed .gz of the big binaries on any static host.
+(function(){
+	const origFetch = window.fetch.bind(window);
+	window.fetch = async function(input, init){
+		const url = (typeof input === 'string') ? input : input.url;
+		if (/\.(wasm|pck)(\?.*)?$/.test(url)) {
+			try {
+				const r = await origFetch(url + '.gz', init);
+				if (r.ok && r.body) {
+					return new Response(r.body.pipeThrough(new DecompressionStream('gzip')),
+						{headers: {'Content-Type': 'application/octet-stream'}});
+				}
+			} catch(e) { /* fall through to raw */ }
+		}
+		return origFetch(input, init);
+	};
+})();
+</script>
+<script src="index.js"></script>
+<script>
+const GAMES = {"blocks": {"ar": "بازل البلوكات", "c1": "#FF7043", "c2": "#FFCA28"}, "2048": {"ar": "2048", "c1": "#26C6DA", "c2": "#00897B"}, "snake": {"ar": "الثعبان", "c1": "#66BB6A", "c2": "#00897B"}};
+const DEFAULT_META = {"ar": "ألعاب خفيفة", "c1": "#FF7043", "c2": "#FFCA28"};
+const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 190116, "index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+
+// Pick per-game colors/title for the loading screen (collection deep-link)
+const gkey = new URLSearchParams(location.search).get('g');
+const meta = (gkey && GAMES[gkey]) ? GAMES[gkey] : DEFAULT_META;
+if (gkey && GAMES[gkey]) document.title = GAMES[gkey].ar;
+
+(function () {
+	const statusOverlay = document.getElementById('status');
+	const statusNotice = document.getElementById('status-notice');
+	const barFill = document.querySelector('#bar > div');
+	const pct = document.getElementById('pct');
+	const totalBytes = (GODOT_CONFIG.fileSizes['index.pck']||0) + (GODOT_CONFIG.fileSizes['index.wasm']||0);
+	let initializing = true;
+
+	function setStatusMode(mode) {
+		if (!initializing) return;
+		if (mode === 'hidden') {
+			statusOverlay.remove();
+			initializing = false;
+			return;
+		}
+		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		statusNotice.textContent = (err instanceof Error) ? err.message :
+			(typeof err === 'string') ? err : 'An unknown error occurred.';
+		setStatusMode('notice');
+		initializing = false;
+	}
+
+	const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
+	if (missing.length !== 0) {
+		displayFailureNotice('Error\nThe following features required to run Godot projects on the Web are missing:\n' + missing.join('\n'));
+	} else {
+		engine.startGame({
+			'onProgress': function (current, total) {
+				if (current > 0 && total > 0) {
+					const p = Math.min(100, Math.round(current / total * 100));
+					barFill.style.width = p + '%';
+					pct.textContent = p + '%  ·  ' + (current/1048576).toFixed(1) + ' / ' + (total/1048576).toFixed(1) + ' MB';
+				} else {
+					barFill.style.width = '100%';
+					pct.textContent = '';
+				}
+			},
+		}).then(() => setStatusMode('hidden'), displayFailureNotice);
+	}
+}());
+</script>
+</body>
+</html>
