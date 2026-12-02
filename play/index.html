@@ -65,11 +65,11 @@ body { color:#fff; background:#0d0b1e; overflow:hidden; touch-action:none;
 	};
 })();
 </script>
-<script src="/shared/index.js"></script>
+<script src="../shared/index.js"></script>
 <script>
 const GAMES = {"blocks": {"ar": "بازل البلوكات", "c1": "#FF7043", "c2": "#FFCA28"}, "2048": {"ar": "2048", "c1": "#26C6DA", "c2": "#00897B"}, "snake": {"ar": "الثعبان", "c1": "#66BB6A", "c2": "#00897B"}};
 const DEFAULT_META = {"ar": "ألعاب خفيفة", "c1": "#FF7043", "c2": "#FFCA28"};
-const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "/shared/index", "experimentalVK": false, "fileSizes": {"index.pck": 190116, "/shared/index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
+const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "../shared/index", "experimentalVK": false, "fileSizes": {"index.pck": 190116, "../shared/index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
@@ -86,7 +86,7 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 	const statusNotice = document.getElementById('status-notice');
 	const barFill = document.querySelector('#bar > div');
 	const pct = document.getElementById('pct');
-	const totalBytes = (GODOT_CONFIG.fileSizes['index.pck']||0) + (GODOT_CONFIG.fileSizes['/shared/index.wasm']||0);
+	const totalBytes = (GODOT_CONFIG.fileSizes['index.pck']||0) + (GODOT_CONFIG.fileSizes['../shared/index.wasm']||0);
 	let initializing = true;
 
 	function setStatusMode(mode) {
