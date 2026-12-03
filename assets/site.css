@@ -63,3 +63,5 @@ footer a { color:var(--dim); }
   .layout { grid-template-columns:1fr; }
   .stage { position:relative; top:0; }
 }
+.poster[hidden] { display:none; }
+.bar-btn[hidden] { display:none; }
