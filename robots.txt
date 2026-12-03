@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamed-mostafa94.github.io/minigames-portal/sitemap.xml
