@@ -7,7 +7,7 @@
   function start(){
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
-    if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); goImmersive(); }
+    if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
     else { closeBtn.hidden=false; }
   }
   function goImmersive(){
@@ -48,7 +48,9 @@
     var W,H;
     var ifr=fr.querySelector('iframe');
     var arE=(window.__gar>0)?window.__gar:garr;
-    var turnedEmbed=!selfHosted && arE>1 && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
+    var turnedEmbed=false; // never rotate the player iframe: touch mapping and the gamepix consent break when it is rotated
+    var portraitLandscape=!selfHosted && arE>1 && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
+    if(portraitLandscape){ document.body.classList.add('rot-play'); } else { document.body.classList.remove('rot-play'); }
     if((selfHosted && turned) || turnedEmbed){
       // a portrait-shaped canvas on a sideways phone: turn the frame so it fills the screen
       var top0=(cs.position==='fixed')?0:Math.max(0,stage.getBoundingClientRect().top);
@@ -91,6 +93,8 @@
   });
   window.addEventListener('resize', overlayLayout);
   window.addEventListener('orientationchange', function(){ setTimeout(overlayLayout,250); });
+  var cueBtn=document.getElementById('cueBtn');
+  if(cueBtn) cueBtn.addEventListener('click', function(e){ e.stopPropagation(); goImmersive(); });
   poster.addEventListener('click', start);
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
   document.addEventListener('fullscreenchange', function(){

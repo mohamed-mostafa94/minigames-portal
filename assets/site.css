@@ -356,3 +356,4 @@ body.playing.rot-play .turn-cue { display:flex !important; position:relative; z-
 /* rotate cue: keep the hamza-alef from clipping on real devices */
 .turn-cue { line-height:1.6; padding-inline:12px; }
 [dir="rtl"] .turn-cue { line-height:1.9; padding-inline:16px; font-size:15px; }
+.cue-btn { margin-inline-start:6px; padding:5px 10px; border-radius:999px; font:inherit; font-size:13px; font-weight:700; color:#ffd9a0; background:rgba(255,202,40,.14); border:1px solid rgba(255,202,40,.45); cursor:pointer; }
