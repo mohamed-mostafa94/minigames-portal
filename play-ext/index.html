@@ -100,7 +100,7 @@ if (!u || !/^https:\/\//.test(u)) {
   let shown = false;
   const show = () => { if (shown) return; shown = true;
     stage.style.display = 'block';
-    fsbtn.style.display = 'flex';
+    if (!new URLSearchParams(location.search).get('nofs')) fsbtn.style.display = 'flex';
     fit();
     const s = document.getElementById('status'); if (s) s.remove(); };
   frame.addEventListener('load', () => setTimeout(show, 400));

@@ -4,7 +4,7 @@
       fsBtn=document.getElementById('fsBtn'), closeBtn=document.getElementById('closeBtn'),
       isTouch=window.matchMedia('(pointer: coarse)').matches, started=false;
   var fsLabel=fsBtn.textContent, exitLabel=closeBtn.textContent;
-  if(!isTouch && document.fullscreenEnabled){ fsBtn.hidden=false; }
+  if(document.fullscreenEnabled){ fsBtn.hidden=false; }  /* ours is the only fullscreen control on embeds */
   function start(){
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
