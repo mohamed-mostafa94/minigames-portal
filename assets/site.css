@@ -312,3 +312,4 @@ html[lang="ar"] body, html[lang="ar"] button, html[lang="ar"] input, html[lang="
     background:rgba(255,202,40,.12); border-bottom:1px solid rgba(255,202,40,.4); color:#ffd9a0;
     font-size:14px; font-weight:700; text-align:center; line-height:1.35; }
 }
+.lm-wrap{text-align:center;margin:18px 0 8px}.lm-btn{background:#7c3aed;color:#fff;border:0;border-radius:999px;padding:12px 26px;font:inherit;font-weight:700;cursor:pointer}.lm-btn:hover{background:#8b5cf6}.lm-btn[hidden]{display:none}
