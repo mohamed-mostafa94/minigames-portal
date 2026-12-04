@@ -52,21 +52,21 @@
     if((selfHosted && turned) || turnedEmbed){
       // a portrait-shaped canvas on a sideways phone: turn the frame so it fills the screen
       var top0=(cs.position==='fixed')?0:Math.max(0,stage.getBoundingClientRect().top);
-      var availW=window.innerWidth, availH=window.innerHeight-top0-bh-fh-8;
+      var availW=(cs.position==='fixed')?window.innerWidth:Math.max(200,stage.clientWidth-2), availH=window.innerHeight-top0-bh-fh-8;
       var visA=selfHosted?(1/garr):(1/arE);                       // shape on screen after the turn
       var visH=Math.max(160,availH), visW=visH*visA;
       if(visW>availW){ visW=availW; visH=visW/visA; }
       fr.style.aspectRatio='auto'; fr.style.flex='0 0 auto';
       fr.style.width=Math.round(visW)+'px'; fr.style.height=Math.round(visH)+'px';
       if(ifr){
-        ifr.style.position='absolute'; ifr.style.left='50%'; ifr.style.top='50%';
+        ifr.style.position='absolute'; ifr.style.left='50%'; ifr.style.top='50%'; ifr.style.right='auto'; ifr.style.bottom='auto';
         ifr.style.width=Math.round(visH)+'px'; ifr.style.height=Math.round(visW)+'px';
         ifr.style.transform='translate(-50%,-50%) rotate(-90deg)';
       }
       return;
     }
     fr.style.aspectRatio=''; fr.style.flex='';
-    if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
+    if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
       var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;
       W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
@@ -80,7 +80,7 @@
   function overlayLayout(){ if(document.body.classList.contains('playing')) layoutFrame(); }
 
   function clearOverlay(){
-    var fr=stage.querySelector('.stage-frame'); if(fr){ fr.style.width=''; fr.style.height=''; fr.style.aspectRatio=''; fr.style.flex=''; var ifr=fr.querySelector('iframe'); if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; } }
+    var fr=stage.querySelector('.stage-frame'); if(fr){ fr.style.width=''; fr.style.height=''; fr.style.aspectRatio=''; fr.style.flex=''; var ifr=fr.querySelector('iframe'); if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; } }
   }
   window.addEventListener('message', function(e){
     var d=e.data;
