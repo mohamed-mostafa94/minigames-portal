@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
-<title>__TITLE__</title>
+<title>Box Games</title>
 <style>
 html, body { margin:0; padding:0; height:100%; background:#0d0b1e; overflow:hidden; }
 body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Arial,sans-serif; }
@@ -32,6 +32,11 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 #rot { position:fixed; top:calc(10px + env(safe-area-inset-top)); left:50%; transform:translateX(-50%);
   z-index:20; display:none; padding:8px 16px; border-radius:999px; font-size:13px; white-space:nowrap;
   background:rgba(20,16,44,.88); color:#ffd9a0; border:1px solid rgba(255,202,40,.4); }
+#sndnote { position:fixed; bottom:calc(12px + env(safe-area-inset-bottom)); inset-inline-start:14px;
+  z-index:19; display:none; max-width:52vw; font-size:12px; line-height:1.5; color:#cfc9ea;
+  background:rgba(20,16,44,.55); border:1px solid rgba(255,255,255,.12); border-radius:10px;
+  padding:6px 10px; opacity:.75; transition:opacity .8s ease; pointer-events:none; }
+#sndnote.gone { opacity:0; }
 #err { display:none; max-width:420px; margin:0 2rem; padding:1rem; text-align:center;
   background:#5b3943; border:1px solid #9b3943; border-radius:.5rem; line-height:1.6; }
 </style>
@@ -39,7 +44,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 <body>
 <div id="status">
   <div class="logo"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div>
-  <h1 id="gname">__TITLE__</h1>
+  <h1 id="gname">Box Games</h1>
   <div class="sub">جاري التحميل…</div>
   <div id="bar"><div></div></div>
   <div id="err">اللعبة مش بتفتح حالياً. جرّب تاني بعد شوية.</div>
@@ -47,6 +52,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 <div id="stage"><iframe id="frame" allowfullscreen
   allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking; cross-origin-isolated"></iframe></div>
 <div id="rot">📱 لفّ الموبايل بالعرض لتلعب أحسن · Rotate for a better view</div>
+<div id="sndnote">زر السماعة جوه اللعبة لكتم الصوت · Sound: use the speaker inside the game</div>
 <button id="fsbtn" type="button">⛶ ملء الشاشة · Fullscreen</button>
 <script>
 const q = new URLSearchParams(location.search);
@@ -76,6 +82,8 @@ if (!u || !/^https:\/\//.test(u)) {
   const show = () => { if (shown) return; shown = true;
     stage.style.display = 'block';
     fsbtn.style.display = 'flex';
+    const sn = document.getElementById('sndnote');
+    if (sn) { sn.style.display = 'block'; setTimeout(() => sn.classList.add('gone'), 7000); }
     fit();
     const s = document.getElementById('status'); if (s) s.remove(); };
   frame.addEventListener('load', () => setTimeout(show, 400));
