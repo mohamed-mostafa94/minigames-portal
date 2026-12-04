@@ -15,7 +15,7 @@
       var cs0=getComputedStyle(stage), g0=parseFloat(cs0.getPropertyValue('--garr'))||1.3333;
       if(window.__gar>0) g0=window.__gar;
       var req=stage.requestFullscreen||stage.webkitRequestFullscreen; if(!req) return;
-      var pr=req.call(stage);
+      var pr=req.call(stage); setTimeout(function(){ try{ frame.contentWindow.postMessage({bg:'fs', on:!!document.fullscreenElement}, '*'); }catch(e){} }, 800);
       var lock=function(){ try { if(g0>1 && screen.orientation && screen.orientation.lock){ screen.orientation.lock('landscape').catch(function(){}); } } catch(e){} setTimeout(overlayLayout,300); };
       if(pr && pr.then){ pr.then(lock).catch(function(){}); } else lock();
     } catch(e){}
@@ -92,6 +92,7 @@
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
   document.addEventListener('fullscreenchange', function(){
     if (closeBtn) closeBtn.textContent = document.fullscreenElement ? exitLabel : closeBtn.textContent;
+    try { frame.contentWindow.postMessage({bg:'fs', on:!!document.fullscreenElement}, '*'); } catch(e){}
   });
 })();
 
