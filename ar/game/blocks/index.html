@@ -30,6 +30,7 @@
     <a href="../../category/puzzle/">ألغاز وذكاء</a>
     <a href="../../category/cards/">ورق</a>
   </nav>
+  <nav class="langs" aria-label="اللغة"><a href="/game/blocks/">EN</a><a href="/ar/game/blocks/" class="on">عربي</a><a href="/fr/game/blocks/">FR</a></nav>
   <a class="hsearch" href="../../search/" aria-label="بحث">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
   </a>
@@ -49,7 +50,7 @@
       <button class="bar-btn" id="fsBtn" hidden>⛶ ملء الشاشة</button>
       <button class="bar-btn" id="closeBtn" hidden>✕ إغلاق</button>
     </div>
-    <div class="stage-frame">
+    <div class="stage-frame" style="--gar:960/641">
       <iframe id="gameFrame" data-src="../../../play/?g=blocks&l=ar" title="Block Puzzle" allowfullscreen></iframe>
       <button class="poster" id="poster" aria-label="Block Puzzle" style="background-image:linear-gradient(rgba(13,7,36,.45),rgba(13,7,36,.82)),url('../../../assets/shots/nblocks-2.webp')">
         <span class="play-circle"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
@@ -172,8 +173,29 @@
     <p>كمّل صفوف وأعمدة كاملة عشان تتمسح. مسح صفين أو أكتر بقطعة واحدة بيدي نقاط أكتر، وسيب مساحات كبيرة فاضية للقطع الكبيرة.</p>
   </details>
 </div>
-<footer>
-  <p><a href="../../">بوكس جيمز</a> — ألعاب متصفح مجانية، خفيفة وسريعة، بدون تحميل.</p>
+<footer class="foot">
+  <div class="foot-cols">
+    <div>
+      <p class="foot-brand">بوكس جيمز</p>
+      <p class="foot-note">ألعاب متصفح مجانية، خفيفة وسريعة، بدون تحميل.</p>
+    </div>
+    <div>
+      <p class="foot-h">الأقسام</p>
+      <a href="../../">الرئيسية</a>
+      <a href="../../games/">كل الألعاب</a>
+      <a href="../../category/arcade/">أركيد</a>
+      <a href="../../category/puzzle/">ألغاز وذكاء</a>
+      <a href="../../category/cards/">ورق</a>
+      <a href="../../search/">بحث</a>
+    </div>
+    <div>
+      <p class="foot-h">اللغات</p>
+      <a href="/game/blocks/">English</a>
+      <a href="/ar/game/blocks/" class="on">العربية</a>
+      <a href="/fr/game/blocks/">Français</a>
+    </div>
+  </div>
+  <p class="foot-legal">© 2026 بوكس جيمز</p>
 </footer>
 <nav class="bnav" aria-label="main">
   <a href="../../"><span class="ic">🏠</span>الرئيسية</a>

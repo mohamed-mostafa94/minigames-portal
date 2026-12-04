@@ -30,6 +30,7 @@
     <a href="../../category/puzzle/">ألغاز وذكاء</a>
     <a href="../../category/cards/">ورق</a>
   </nav>
+  <nav class="langs" aria-label="اللغة"><a href="/game/master-chess/">EN</a><a href="/ar/game/master-chess/" class="on">عربي</a><a href="/fr/game/master-chess/">FR</a></nav>
   <a class="hsearch" href="../../search/" aria-label="بحث">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
   </a>
@@ -49,7 +50,7 @@
       <button class="bar-btn" id="fsBtn" hidden>⛶ ملء الشاشة</button>
       <button class="bar-btn" id="closeBtn" hidden>✕ إغلاق</button>
     </div>
-    <div class="stage-frame">
+    <div class="stage-frame" style="--gar:568/600">
       <iframe id="gameFrame" data-src="../../../play-ext/?u=https%3A%2F%2Fy8.com%2Fembed%2Fmaster_chess&t=Master%20Chess&w=568&h=600&l=ar" title="Master Chess" allowfullscreen></iframe>
       <button class="poster" id="poster" aria-label="Master Chess" style="background-image:linear-gradient(rgba(13,7,36,.45),rgba(13,7,36,.82)),url('../../../assets/shots/master-chess-2.webp')">
         <span class="play-circle"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
@@ -172,8 +173,29 @@
     <p>أيوه، الضغط على القطع والمربعات شغال على الموبايل والتابلت، وعلى الكمبيوتر بالماوس.</p>
   </details>
 </div>
-<footer>
-  <p><a href="../../">بوكس جيمز</a> — ألعاب متصفح مجانية، خفيفة وسريعة، بدون تحميل.</p>
+<footer class="foot">
+  <div class="foot-cols">
+    <div>
+      <p class="foot-brand">بوكس جيمز</p>
+      <p class="foot-note">ألعاب متصفح مجانية، خفيفة وسريعة، بدون تحميل.</p>
+    </div>
+    <div>
+      <p class="foot-h">الأقسام</p>
+      <a href="../../">الرئيسية</a>
+      <a href="../../games/">كل الألعاب</a>
+      <a href="../../category/arcade/">أركيد</a>
+      <a href="../../category/puzzle/">ألغاز وذكاء</a>
+      <a href="../../category/cards/">ورق</a>
+      <a href="../../search/">بحث</a>
+    </div>
+    <div>
+      <p class="foot-h">اللغات</p>
+      <a href="/game/master-chess/">English</a>
+      <a href="/ar/game/master-chess/" class="on">العربية</a>
+      <a href="/fr/game/master-chess/">Français</a>
+    </div>
+  </div>
+  <p class="foot-legal">© 2026 بوكس جيمز</p>
 </footer>
 <nav class="bnav" aria-label="main">
   <a href="../../"><span class="ic">🏠</span>الرئيسية</a>

@@ -30,6 +30,7 @@
     <a href="../../category/puzzle/">Réflexion</a>
     <a href="../../category/cards/">Cartes</a>
   </nav>
+  <nav class="langs" aria-label="Langue"><a href="/game/blocks/">EN</a><a href="/ar/game/blocks/">عربي</a><a href="/fr/game/blocks/" class="on">FR</a></nav>
   <a class="hsearch" href="../../search/" aria-label="Recherche">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
   </a>
@@ -49,7 +50,7 @@
       <button class="bar-btn" id="fsBtn" hidden>⛶ Plein écran</button>
       <button class="bar-btn" id="closeBtn" hidden>✕ Fermer</button>
     </div>
-    <div class="stage-frame">
+    <div class="stage-frame" style="--gar:960/641">
       <iframe id="gameFrame" data-src="../../../play/?g=blocks&l=fr" title="Block Puzzle" allowfullscreen></iframe>
       <button class="poster" id="poster" aria-label="Block Puzzle" style="background-image:linear-gradient(rgba(13,7,36,.45),rgba(13,7,36,.82)),url('../../../assets/shots/nblocks-2.webp')">
         <span class="play-circle"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
@@ -172,8 +173,29 @@
     <p>Complète des lignes et colonnes entières. Effacer deux lignes ou plus avec une seule pièce rapporte plus, et garde de grandes zones libres pour les grandes pièces.</p>
   </details>
 </div>
-<footer>
-  <p><a href="../../">Box Games</a> — Des jeux de navigateur gratuits, légers et rapides, sans téléchargement.</p>
+<footer class="foot">
+  <div class="foot-cols">
+    <div>
+      <p class="foot-brand">Box Games</p>
+      <p class="foot-note">Des jeux de navigateur gratuits, légers et rapides, sans téléchargement.</p>
+    </div>
+    <div>
+      <p class="foot-h">Sections</p>
+      <a href="../../">Accueil</a>
+      <a href="../../games/">Tous les jeux</a>
+      <a href="../../category/arcade/">Arcade</a>
+      <a href="../../category/puzzle/">Réflexion</a>
+      <a href="../../category/cards/">Cartes</a>
+      <a href="../../search/">Recherche</a>
+    </div>
+    <div>
+      <p class="foot-h">Langues</p>
+      <a href="/game/blocks/">English</a>
+      <a href="/ar/game/blocks/">العربية</a>
+      <a href="/fr/game/blocks/" class="on">Français</a>
+    </div>
+  </div>
+  <p class="foot-legal">© 2026 Box Games</p>
 </footer>
 <nav class="bnav" aria-label="main">
   <a href="../../"><span class="ic">🏠</span>Accueil</a>

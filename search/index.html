@@ -30,6 +30,7 @@
     <a href="../category/puzzle/">Puzzle & Brain</a>
     <a href="../category/cards/">Cards</a>
   </nav>
+  <nav class="langs" aria-label="Language"><a href="/search/" class="on">EN</a><a href="/ar/search/">عربي</a><a href="/fr/search/">FR</a></nav>
   <a class="hsearch" href="../search/" aria-label="Search">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
   </a>
@@ -41,7 +42,7 @@
 <h1>Search games</h1>
 <p class="lede">Find a game by name, then tap it to play.</p>
 <input id="q" class="searchin" type="search" placeholder="Type a game name" autocomplete="off">
-<div class="grid3" id="res">
+<div class="grid" id="res">
   <a class="tile" href="../game/snake/" data-name="snake">
     <img src="../assets/card-snake.webp" alt="Snake" loading="lazy" width="600" height="375">
     <span class="nm">Snake</span>
@@ -88,7 +89,30 @@
   </a>
 </div>
 <p id="none" class="sub" hidden>No game matches that name yet.</p>
-<footer><p>Box Games — Free, light and fast browser games. No downloads.</p></footer>
+<footer class="foot">
+  <div class="foot-cols">
+    <div>
+      <p class="foot-brand">Box Games</p>
+      <p class="foot-note">Free, light and fast browser games. No downloads.</p>
+    </div>
+    <div>
+      <p class="foot-h">Sections</p>
+      <a href="../">Home</a>
+      <a href="../games/">All games</a>
+      <a href="../category/arcade/">Arcade</a>
+      <a href="../category/puzzle/">Puzzle & Brain</a>
+      <a href="../category/cards/">Cards</a>
+      <a href="../search/">Search</a>
+    </div>
+    <div>
+      <p class="foot-h">Languages</p>
+      <a href="/search/" class="on">English</a>
+      <a href="/ar/search/">العربية</a>
+      <a href="/fr/search/">Français</a>
+    </div>
+  </div>
+  <p class="foot-legal">© 2026 Box Games</p>
+</footer>
 <nav class="bnav" aria-label="main">
   <a href="../"><span class="ic">🏠</span>Home</a>
   <a href="../games/"><span class="ic">🎮</span>All games</a>

@@ -30,6 +30,7 @@
     <a href="../../category/puzzle/">Puzzle & Brain</a>
     <a href="../../category/cards/">Cards</a>
   </nav>
+  <nav class="langs" aria-label="Language"><a href="/game/spider-solitaire/" class="on">EN</a><a href="/ar/game/spider-solitaire/">عربي</a><a href="/fr/game/spider-solitaire/">FR</a></nav>
   <a class="hsearch" href="../../search/" aria-label="Search">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
   </a>
@@ -49,7 +50,7 @@
       <button class="bar-btn" id="fsBtn" hidden>⛶ Fullscreen</button>
       <button class="bar-btn" id="closeBtn" hidden>✕ Close</button>
     </div>
-    <div class="stage-frame">
+    <div class="stage-frame" style="--gar:800/550">
       <iframe id="gameFrame" data-src="../../play-ext/?u=https%3A%2F%2Fy8.com%2Fembed%2Fspider_solitaire&t=Spider%20Solitaire&w=800&h=550&l=en" title="Spider Solitaire" allowfullscreen></iframe>
       <button class="poster" id="poster" aria-label="Spider Solitaire" style="background-image:linear-gradient(rgba(13,7,36,.45),rgba(13,7,36,.82)),url('../../assets/shots/spider-solitaire-2.webp')">
         <span class="play-circle"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
@@ -172,8 +173,29 @@
     <p>Yes, drag with your finger on phones and tablets, and with the mouse on desktop.</p>
   </details>
 </div>
-<footer>
-  <p><a href="../../">Box Games</a> — Free, light and fast browser games. No downloads.</p>
+<footer class="foot">
+  <div class="foot-cols">
+    <div>
+      <p class="foot-brand">Box Games</p>
+      <p class="foot-note">Free, light and fast browser games. No downloads.</p>
+    </div>
+    <div>
+      <p class="foot-h">Sections</p>
+      <a href="../../">Home</a>
+      <a href="../../games/">All games</a>
+      <a href="../../category/arcade/">Arcade</a>
+      <a href="../../category/puzzle/">Puzzle & Brain</a>
+      <a href="../../category/cards/">Cards</a>
+      <a href="../../search/">Search</a>
+    </div>
+    <div>
+      <p class="foot-h">Languages</p>
+      <a href="/game/spider-solitaire/" class="on">English</a>
+      <a href="/ar/game/spider-solitaire/">العربية</a>
+      <a href="/fr/game/spider-solitaire/">Français</a>
+    </div>
+  </div>
+  <p class="foot-legal">© 2026 Box Games</p>
 </footer>
 <nav class="bnav" aria-label="main">
   <a href="../../"><span class="ic">🏠</span>Home</a>
