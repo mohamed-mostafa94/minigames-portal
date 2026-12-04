@@ -1,17 +1,15 @@
 /*
   Cache-Control: public, max-age=0, must-revalidate
 
-/assets/site.*.css
-  Cache-Control: public, max-age=31536000, immutable
-
 /assets/site.*.js
   Cache-Control: public, max-age=31536000, immutable
 
-/assets/shots/*
-  Cache-Control: public, max-age=0, must-revalidate
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
 
+# image files are versioned by name: rename (or bump -vN) whenever one changes
 /assets/*.webp
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=31536000, immutable
 
 /shared/*
   Cache-Control: public, max-age=31536000, immutable

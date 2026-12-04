@@ -28,8 +28,8 @@ a { color:#ffb08a; }
 .poster:hover .play-circle { transform:scale(1.08); }
 .poster .play-circle svg { width:30px; height:30px; fill:#fff; margin-right:-4px; }
 [dir="ltr"] .poster .play-circle svg { margin-right:0; margin-left:-4px; }
-.poster .play-label { font-size:17px; font-weight:700; text-shadow:0 2px 8px rgba(0,0,0,.7); }
-.poster .play-sub { font-size:12.5px; color:var(--dim); text-shadow:0 2px 8px rgba(0,0,0,.7); }
+.poster .play-label { font-size:17px; font-weight:700; text-shadow:0 2px 8px rgba(0,0,0,.7); padding:0 12px; text-align:center; }
+.poster .play-sub { font-size:12.5px; color:var(--dim); text-shadow:0 2px 8px rgba(0,0,0,.7); padding:0 14px; text-align:center; }
 body.playing .stage, .stage:fullscreen { position:fixed; inset:0; z-index:60; border-radius:0; border:0; top:0; display:flex; flex-direction:column; }
 body.playing .stage-bar, .stage:fullscreen .stage-bar { flex:0 0 auto; }
 body.playing .stage-frame, .stage:fullscreen .stage-frame { aspect-ratio:auto; flex:1 1 auto; min-height:0; height:auto; }
