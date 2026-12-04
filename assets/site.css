@@ -352,3 +352,7 @@ body.playing.rot-play .turn-cue { display:flex !important; position:relative; z-
 .rail-grid { margin:8px 0 6px; }
 .more-link { margin:0 0 18px; }
 .more-link a { color:var(--acc,#ffb74d); font-weight:700; text-decoration:none; }
+
+/* rotate cue: keep the hamza-alef from clipping on real devices */
+.turn-cue { line-height:1.6; padding-inline:12px; }
+[dir="rtl"] .turn-cue { line-height:1.9; padding-inline:16px; font-size:15px; }
