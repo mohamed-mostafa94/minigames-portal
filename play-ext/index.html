@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
@@ -37,17 +37,42 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 </style>
 </head>
 <body>
+<script>
+(function(){
+  var L = (new URLSearchParams(location.search).get('l') || 'en');
+  if (['en','ar','fr'].indexOf(L) < 0) L = 'en';
+  document.documentElement.lang = L;
+  document.documentElement.dir = (L === 'ar') ? 'rtl' : 'ltr';
+  var T = {
+    en: {load:'Loading…', hint:'The first load takes a moment; after that it opens fast.',
+         err:'This game is not opening right now. Try again in a moment.',
+         rot:'📱 Rotate your phone for a better view', fs:'⛶ Fullscreen'},
+    ar: {load:'جارٍ التحميل…', hint:'التحميل الأول يستغرق لحظات، وبعدها تفتح اللعبة بسرعة.',
+         err:'اللعبة لا تعمل الآن. حاول مرة أخرى بعد قليل.',
+         rot:'📱 أدر الهاتف أفقيًا لتحصل على عرض أفضل', fs:'⛶ ملء الشاشة'},
+    fr: {load:'Chargement…', hint:'Le premier chargement prend un instant, ensuite le jeu s'ouvre vite.',
+         err:'Ce jeu ne se lance pas pour le moment. Réessayez dans un instant.',
+         rot:'📱 Tournez le téléphone pour une meilleure vue', fs:'⛶ Plein écran'}
+  }[L];
+  window.__T = T;
+  document.addEventListener('DOMContentLoaded', function(){
+    var set = function(id, val){ var el = document.getElementById(id); if (el) el.textContent = val; };
+    set('loadtxt', T.load); set('hint', T.hint); set('err', T.err);
+    set('rot', T.rot); set('fsbtn', T.fs);
+  });
+})();
+</script>
 <div id="status">
   <div class="logo"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div>
   <h1 id="gname">Box Games</h1>
-  <div class="sub">جاري التحميل…</div>
+  <div class="sub" id="loadtxt">Loading…</div>
   <div id="bar"><div></div></div>
-  <div id="err">اللعبة مش بتفتح حالياً. جرّب تاني بعد شوية.</div>
+  <div id="err"></div>
 </div>
 <div id="stage"><iframe id="frame" allowfullscreen
   allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking; cross-origin-isolated"></iframe></div>
-<div id="rot">📱 لفّ الموبايل بالعرض لتلعب أحسن · Rotate for a better view</div>
-<button id="fsbtn" type="button">⛶ ملء الشاشة · Fullscreen</button>
+<div id="rot"></div>
+<button id="fsbtn" type="button"></button>
 <script>
 const q = new URLSearchParams(location.search);
 const u = q.get('u');

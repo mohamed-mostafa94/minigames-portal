@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head><!--BOXGUARD--><script>if(!/[?&]g=/.test(location.search)){location.replace("/games/");}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
@@ -35,16 +35,41 @@ body { color:#fff; background:#0d0b1e; overflow:hidden; touch-action:none;
 </style>
 </head>
 <body>
+<script>
+(function(){
+  var L = (new URLSearchParams(location.search).get('l') || 'en');
+  if (['en','ar','fr'].indexOf(L) < 0) L = 'en';
+  document.documentElement.lang = L;
+  document.documentElement.dir = (L === 'ar') ? 'rtl' : 'ltr';
+  var T = {
+    en: {load:'Loading…', hint:'The first load takes a moment; after that it opens fast.',
+         err:'This game is not opening right now. Try again in a moment.',
+         rot:'📱 Rotate your phone for a better view', fs:'⛶ Fullscreen'},
+    ar: {load:'جارٍ التحميل…', hint:'التحميل الأول يستغرق لحظات، وبعدها تفتح اللعبة بسرعة.',
+         err:'اللعبة لا تعمل الآن. حاول مرة أخرى بعد قليل.',
+         rot:'📱 أدر الهاتف أفقيًا لتحصل على عرض أفضل', fs:'⛶ ملء الشاشة'},
+    fr: {load:'Chargement…', hint:'Le premier chargement prend un instant, ensuite le jeu s'ouvre vite.',
+         err:'Ce jeu ne se lance pas pour le moment. Réessayez dans un instant.',
+         rot:'📱 Tournez le téléphone pour une meilleure vue', fs:'⛶ Plein écran'}
+  }[L];
+  window.__T = T;
+  document.addEventListener('DOMContentLoaded', function(){
+    var set = function(id, val){ var el = document.getElementById(id); if (el) el.textContent = val; };
+    set('loadtxt', T.load); set('hint', T.hint); set('err', T.err);
+    set('rot', T.rot); set('fsbtn', T.fs);
+  });
+})();
+</script>
 <canvas id="canvas">Your browser does not support the canvas tag.</canvas>
 <noscript>Your browser does not support JavaScript.</noscript>
 <div id="status">
   <div class="logo"><svg viewBox="0 0 24 24" fill="#fff"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2" opacity=".85"/><rect x="3" y="13" width="8" height="8" rx="2" opacity=".85"/><rect x="13" y="13" width="8" height="8" rx="2" opacity=".7"/></svg></div>
   <h1 id="gname">بوكس جيمز</h1>
-  <div class="sub">جاري التحميل…</div>
+  <div class="sub" id="loadtxt">Loading…</div>
   <div id="bar"><div></div></div>
   <div id="pct"></div>
   <div id="status-notice"></div>
-  <div id="hint">أول تحميل بياخد شوية، بعدها بيفتح بسرعة</div>
+  <div id="hint"></div>
 </div>
 <script>
 // Transparent gzip: serve pre-compressed .gz of the big binaries on any static host.
