@@ -23,8 +23,9 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   background:linear-gradient(90deg,#FF7043,#FFCA28);
   animation:slide 1.1s ease-in-out infinite alternate; }
 @keyframes slide { from { margin-inline-start:0; } to { margin-inline-start:65%; } }
-#stage { position:fixed; top:0; left:0; right:0; bottom:var(--bar); overflow:hidden; display:none; background:#0d0b1e; }
-#frame { position:absolute; left:50%; top:50%; border:0; transform-origin:center center; background:#0d0b1e; }
+#stage { position:fixed; top:0; left:0; right:0; bottom:var(--bar); overflow:hidden; display:none; background:#0d0b1e;
+  align-items:center; justify-content:center; }
+#frame { position:static; flex:0 0 auto; border:0; transform-origin:center center; background:#0d0b1e; }
 #fsbar { position:fixed; left:0; right:0; bottom:0; height:var(--bar); z-index:20;
   display:none; align-items:center; justify-content:center; gap:10px;
   background:#14102c; border-top:1px solid rgba(255,255,255,.08); }
@@ -32,6 +33,10 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   background:rgba(255,255,255,.1); color:#fff; font-size:14px; font-weight:700; cursor:pointer;
   border:1px solid rgba(255,255,255,.22); font-family:inherit; }
 #landbtn { display:none; }
+#turnhint { position:fixed; left:50%; top:50%; transform:translate(-50%,-50%); z-index:30; display:none;
+  padding:12px 18px; border-radius:14px; background:rgba(20,16,44,.93); color:#ffd9a0;
+  border:1px solid rgba(255,202,40,.45); font-size:15px; font-weight:700; text-align:center;
+  opacity:0; transition:opacity .35s; pointer-events:none; max-width:76vw; }
 #backbtn { display:flex; align-items:center; justify-content:center; width:44px; height:36px; border-radius:999px;
   background:rgba(255,255,255,.1); color:#fff; font-size:17px; font-weight:700; cursor:pointer;
   border:1px solid rgba(255,255,255,.22); font-family:inherit; }
@@ -53,15 +58,18 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
     en: {load:'Loading…', hint:'The first load takes a moment; after that it opens fast.',
          err:'This game is not opening right now. Try again in a moment.',
          rot:'📱 Rotate your phone for a better view', fs:'⛶ Fullscreen',
-         land:'↻ Play landscape', port:'↕ Portrait'},
+         land:'↻ Play landscape', port:'↕ Portrait',
+         turn:'📱 Turn your phone sideways to play bigger'},
     ar: {load:'جارٍ التحميل…', hint:'التحميل الأول يستغرق لحظات، وبعدها تفتح اللعبة بسرعة.',
          err:'اللعبة لا تعمل الآن. حاول مرة أخرى بعد قليل.',
          rot:'📱 أدر الهاتف أفقيًا لتحصل على عرض أفضل', fs:'⛶ ملء الشاشة',
-         land:'↻ العرض الأفقي', port:'↕ العرض الرأسي'},
+         land:'↻ العرض الأفقي', port:'↕ العرض الرأسي',
+         turn:'📱 أدر هاتفك إلى الوضع الأفقي لتلعب بشاشة أكبر'},
     fr: {load:'Chargement…', hint:"Le premier chargement prend un instant, ensuite le jeu s'ouvre vite.",
          err:'Ce jeu ne se lance pas pour le moment. Réessayez dans un instant.',
          rot:'📱 Tournez le téléphone pour une meilleure vue', fs:'⛶ Plein écran',
-         land:'↻ Paysage', port:'↕ Portrait'}
+         land:'↻ Paysage', port:'↕ Portrait',
+         turn:"📱 Tourne le téléphone à l'horizontale pour jouer plus grand"}
   }[L];
   window.__T = T;
   document.addEventListener('DOMContentLoaded', function(){
@@ -81,6 +89,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 <div id="stage"><iframe id="frame" allowfullscreen
   allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking; cross-origin-isolated"></iframe></div>
 <div id="rot"></div>
+<div id="turnhint"></div>
 <div id="fsbar"><button id="backbtn" type="button">&#8592;</button><button id="fsbtn" type="button"></button><button id="landbtn" type="button"></button></div>
 <script>
 const q = new URLSearchParams(location.search);
@@ -95,16 +104,28 @@ const rot = document.getElementById('rot');
 const fsbar = document.getElementById('fsbar');
 const fsbtn = document.getElementById('fsbtn');
 const landbtn = document.getElementById('landbtn');
+const turnhint = document.getElementById('turnhint');
+let hintShown = false;
+function turnHint() {
+  if (!turnhint || hintShown) return;
+  hintShown = true;
+  turnhint.textContent = (window.__T && window.__T.turn) || 'Turn your phone sideways';
+  turnhint.style.display = 'block';
+  requestAnimationFrame(function () { turnhint.style.opacity = '1'; });
+  setTimeout(function () { turnhint.style.opacity = '0'; setTimeout(function () { turnhint.style.display = 'none'; }, 400); }, 2200);
+}
 let rotMode = false;
 let userSet = false;
 function fit() {
   const vw = window.innerWidth, vh = window.innerHeight - 52;
-  const portraitPhone = (W > H && vw < vh);
-  if (portraitPhone && !userSet) rotMode = true;
+  const landscape = (W > H);
+  const portraitPhone = landscape && vw < vh;
+  if (!landscape) rotMode = false;
+  if (portraitPhone && !userSet) { if (!rotMode) turnHint(); rotMode = true; }
   const s = rotMode ? Math.min(vh / W, vw / H) : Math.min(vw / W, vh / H);
   frame.style.width = W + 'px';
   frame.style.height = H + 'px';
-  frame.style.transform = 'translate(-50%,-50%)' + (rotMode ? ' rotate(90deg)' : '') + ' scale(' + s + ')';
+  frame.style.transform = (rotMode ? 'rotate(90deg) ' : '') + 'scale(' + s + ')';
   rot.style.display = (portraitPhone && !rotMode) ? 'block' : 'none';
   landbtn.style.display = portraitPhone ? 'flex' : 'none';
   landbtn.textContent = rotMode ? (window.__T ? window.__T.port : 'Portrait') : (window.__T ? window.__T.land : 'Landscape');
@@ -119,7 +140,7 @@ if (!u || !/^https:\/\//.test(u)) {
 } else {
   let shown = false;
   const show = () => { if (shown) return; shown = true;
-    stage.style.display = 'block';
+    stage.style.display = 'flex';
     if (!new URLSearchParams(location.search).get('nofs')) fsbar.style.display = 'flex';
     fit();
     const s = document.getElementById('status'); if (s) s.remove(); };
