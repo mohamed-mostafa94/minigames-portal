@@ -19,6 +19,23 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../../assets/site.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "ورق", "url": "https://boxgames.online/ar/category/cards/", "inLanguage": "ar"}</script>
+<script>
+(function(){try{
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[href]'):null; if(!a) return;
+    var h=a.getAttribute('href')||'';
+    var m=h.match(/^\/(ar|fr)(\/|$)/);
+    if(m){ localStorage.setItem('bg_lang',m[1]); }
+    else if(h.charAt(0)==='/'&&h.indexOf('/ar/')!==0&&h.indexOf('/fr/')!==0){ localStorage.setItem('bg_lang','en'); }
+  },true);
+  if(localStorage.getItem('bg_lang')) return;
+  var nav=(navigator.language||'').slice(0,2).toLowerCase();
+  if(nav!=='ar') return;
+  var here=location.pathname;
+  if(here.indexOf('/ar/')===0||here==='/ar') return;
+  location.replace('/ar'+here+location.search);
+}catch(e){}})();
+</script>
 </head>
 <body data-lang="ar" data-ar="https://boxgames.online/ar/category/cards/" data-fr="https://boxgames.online/fr/category/cards/">
 <div class="wrap">
