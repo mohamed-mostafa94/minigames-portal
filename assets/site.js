@@ -29,6 +29,20 @@
     var a=(turned&&!selfHosted)?(1/garr):garr;
     var barIn=stage.classList.contains('stage-self')?0:64;
     var W,H;
+    var ifr=fr.querySelector('iframe');
+    if(selfHosted && turned){
+      // a portrait-shaped canvas on a sideways phone: turn the frame itself so it uses the width
+      var roomH=window.innerHeight-(cs.position==='fixed'?0:stage.getBoundingClientRect().top)-bh-fh-8;
+      var preW=roomH, preH=Math.round(roomH/garr);
+      fr.style.width=preH+'px'; fr.style.height=preW+'px';
+      if(ifr){
+        ifr.style.position='absolute'; ifr.style.left='50%'; ifr.style.top='50%';
+        ifr.style.width=preW+'px'; ifr.style.height=preH+'px';
+        ifr.style.transform='translate(-50%,-50%) rotate(-90deg)';
+      }
+      return;
+    }
+    if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
       var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;
       W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
