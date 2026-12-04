@@ -72,64 +72,64 @@
       <h2>Contrôles</h2>
       <div class="ctrl"><span><kbd>←</kbd> <kbd>→</kbd></span><span>Déplace la bille entre les voies</span></div>
       <div class="ctrl"><span>👆</span><span>Sur mobile : touche le côté gauche ou droit de l'écran</span></div>
-      <div class="ctrl"><span>⛶</span><span>Sur ordinateur : le bouton plein écran au-dessus du jeu</span></div>
+      <div class="ctrl"><span><svg viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round'><path d='M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'/></svg></span><span>Sur ordinateur : le bouton plein écran au-dessus du jeu</span></div>
     </div>
   </aside>
 </div>
 <h2 class="sec">D'autres jeux à essayer</h2>
 <div class="rail">
-  <a class="gcard" href="../../game/snake/">
+  <a class="tile" href="../../game/snake/">
     <img src="../../../assets/card-snake.webp" alt="Snake" loading="lazy" width="600" height="375">
     <span class="nm">Snake</span>
     <span class="ds">Le Serpent classique, refait pour le navigateur : mange les pommes, grandis et évite les murs et ta propre queue. Des parties courtes et addictives, avec deux modes : avec ou sans murs.</span>
   </a>
-  <a class="gcard" href="../../game/2048/">
+  <a class="tile" href="../../game/2048/">
     <img src="../../../assets/card-2048.webp" alt="2048" loading="lazy" width="600" height="375">
     <span class="nm">2048</span>
     <span class="ds">Le célèbre jeu de nombres : fais glisser les tuiles, fusionne les paires identiques et grimpe jusqu'à 2048. Facile à apprendre, difficile à lâcher, sur une grille 4x4 ou 5x5.</span>
   </a>
-  <a class="gcard" href="../../game/blocks/">
+  <a class="tile" href="../../game/blocks/">
     <img src="../../../assets/card-blocks.webp" alt="Block Puzzle" loading="lazy" width="600" height="375">
     <span class="nm">Block Puzzle</span>
     <span class="ds">Un puzzle calme et malin : place les pièces sur une grille 10x10 et complète lignes et colonnes pour les effacer et marquer des points. Sans chrono, sans pression, juste ta logique.</span>
   </a>
-  <a class="gcard" href="../../game/four-colors/">
+  <a class="tile" href="../../game/four-colors/">
     <img src="../../../assets/card-four-colors.webp" alt="Four Colors" loading="lazy" width="600" height="375">
     <span class="nm">Four Colors</span>
     <span class="ds">Le jeu de cartes que tout le monde adore : associe la couleur ou le numéro, retourne la partie avec +2, +4 et passe, et vide ta main en premier.</span>
   </a>
-  <a class="gcard" href="../../game/spider-solitaire/">
+  <a class="tile" href="../../game/spider-solitaire/">
     <img src="../../../assets/card-spider-solitaire.webp" alt="Spider Solitaire" loading="lazy" width="600" height="375">
     <span class="nm">Spider Solitaire</span>
     <span class="ds">Le célèbre spider solitaire : construis R-D-V jusqu'à l'As dans la même couleur pour vider la suite. Commence à une couleur, ose les quatre.</span>
   </a>
-  <a class="gcard" href="../../game/mini-golf/">
+  <a class="tile" href="../../game/mini-golf/">
     <img src="../../../assets/card-mini-golf.webp" alt="Mini Golf" loading="lazy" width="600" height="375">
     <span class="nm">Mini Golf</span>
     <span class="ds">Du mini golf rapide et fun : vise avec la flèche, dose la puissance et rentre la balle en un minimum de coups sur des parcours en relief.</span>
   </a>
-  <a class="gcard" href="../../game/connect-4/">
+  <a class="tile" href="../../game/connect-4/">
     <img src="../../../assets/card-connect-4.webp" alt="Connect 4" loading="lazy" width="600" height="375">
     <span class="nm">Connect 4</span>
     <span class="ds">Le classique de stratégie : lâchez vos jetons tour à tour dans la grille, et le premier à en aligner quatre gagne. Contre l'ordinateur ou à deux sur un appareil.</span>
   </a>
-  <a class="gcard" href="../../game/master-chess/">
+  <a class="tile" href="../../game/master-chess/">
     <img src="../../../assets/card-master-chess.webp" alt="Master Chess" loading="lazy" width="600" height="375">
     <span class="nm">Master Chess</span>
     <span class="ds">Les échecs classiques dans un style épuré : déplace tes pièces, prépare le mat, et joue contre l'ordinateur ou un ami sur un appareil.</span>
   </a>
-  <a class="gcard" href="../../game/moto-x3m/">
+  <a class="tile" href="../../game/moto-x3m/">
     <img src="../../../assets/card-moto-x3m.webp" alt="Moto X3M" loading="lazy" width="600" height="375">
     <span class="nm">Moto X3M</span>
     <span class="ds">Contre-la-montre en motocross : rampes, loopings et pics à chaque niveau. Gérez les gaz et l'inclinaison pour finir vite.</span>
   </a>
-  <a class="gcard" href="../../game/basket-random/">
+  <a class="tile" href="../../game/basket-random/">
     <img src="../../../assets/card-basket-random.webp" alt="Basket Random" loading="lazy" width="600" height="375">
     <span class="nm">Basket Random</span>
     <span class="ds">Basket à un bouton : deux joueurs, un saut en pantin et un ballon imprévisible.</span>
   </a>
-  <a class="gcard" href="../../games/" style="display:flex;align-items:center;justify-content:center;min-height:170px;">
-    <span class="nm" style="text-align:center;">Tous les jeux</span>
+  <a class="tile more" href="../../games/">
+    <span class="nm">Tous les jeux<span class="chev">›</span></span>
   </a>
 </div>
 <div class="article">
@@ -184,6 +184,11 @@
 <footer>
   <p><a href="../../">Box Games</a> — Des jeux de navigateur gratuits, légers et rapides, sans téléchargement.</p>
 </footer>
+<nav class="bnav" aria-label="main">
+  <a href="../../"><span class="ic">🏠</span>Accueil</a>
+  <a href="../../games/" class="on"><span class="ic">🎮</span>Tous les jeux</a>
+  <a href="../../search/"><span class="ic">🔍</span>Recherche</a>
+</nav>
 </div>
 <script src="../../../assets/site.js"></script>
 </body>
