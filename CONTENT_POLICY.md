@@ -25,12 +25,13 @@ silently.
    audience.
 6. **No theft, robbery or stealing presented as something to emulate.** Reason:
    his call; he does not want games that normalise stealing.
-7. **No game tied to another religion or another religion's occasion.** Nothing
-   built on a religious holiday or festival: Christmas, Easter, Santa, Eid,
-   Diwali, Hanukkah and the like. Reason: his call (added 2026-12-04); the site
-   is not a place to mark another religion's occasions. The rule covers the
-   game, its title and its art, so a Christmas-themed endless runner is out even
-   if the gameplay is ordinary.
+7. **No game tied to a religion other than Islam, or to another religion's
+   occasion.** Nothing built on another religion's holiday or festival:
+   Christmas, Easter, Santa, Diwali, Hanukkah and the like. Islamic occasions
+   are allowed, and an Eid or Ramadan game is fine. Reason: his call (added
+   2026-12-04, corrected the same day); the site is not a place to mark other
+   religions' occasions. The rule covers the game, its title and its art, so a
+   Christmas-themed endless runner is out even if the gameplay is ordinary.
 
 ## Cards and board games
 Card games are allowed: the line is gambling and dice, not cards (he confirmed
