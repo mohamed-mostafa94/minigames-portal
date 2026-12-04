@@ -105,7 +105,6 @@ const fsbar = document.getElementById('fsbar');
 const fsbtn = document.getElementById('fsbtn');
 const landbtn = document.getElementById('landbtn');
 const turnhint = document.getElementById('turnhint');
-let hintShown = false;
 function turnHint() {
   if (!turnhint || hintShown) return;
   hintShown = true;
@@ -114,25 +113,29 @@ function turnHint() {
   requestAnimationFrame(function () { turnhint.style.opacity = '1'; });
   setTimeout(function () { turnhint.style.opacity = '0'; setTimeout(function () { turnhint.style.display = 'none'; }, 400); }, 2200);
 }
-let rotMode = false;
-let userSet = false;
+let mode = 0, lastAspect = 0;
 function fit() {
-  const vw = window.innerWidth, vh = window.innerHeight - 64;
-  const landscape = (W > H);
-  const portraitPhone = landscape && vw < vh;
-  if (!landscape) rotMode = false;
-  if (portraitPhone && !userSet) { rotMode = true; }
-  const s = rotMode ? Math.min(vh / W, vw / H) : Math.min(vw / W, vh / H);
+  const barPx = 64;
+  const sw = window.innerWidth, sh = window.innerHeight - barPx;
+  const landscapeGame = (W > H);
+  const screenLandscape = sw > sh;
+  mode = 0;
+  if (landscapeGame && !screenLandscape) mode = 90;
+  else if (!landscapeGame && screenLandscape) mode = -90;
+  const aspect = mode ? (H / W) : (W / H);
+  if (Math.abs(aspect - lastAspect) > 0.001) {
+    lastAspect = aspect;
+    try { parent.postMessage({ bg: 'aspect', a: aspect, mode: mode }, '*'); } catch (e) {}
+  }
+  const s = mode ? Math.min(sw / H, sh / W) : Math.min(sw / W, sh / H);
   frame.style.width = W + 'px';
   frame.style.height = H + 'px';
-  frame.style.transform = (rotMode ? 'rotate(90deg) ' : '') + 'scale(' + s + ')';
-  rot.style.display = (portraitPhone && !rotMode) ? 'block' : 'none';
-  landbtn.style.display = portraitPhone ? 'flex' : 'none';
-  landbtn.textContent = rotMode ? (window.__T ? window.__T.port : 'Portrait') : (window.__T ? window.__T.land : 'Landscape');
+  frame.style.transform = (mode ? 'rotate(' + mode + 'deg) ' : '') + 'scale(' + s + ')';
+  rot.style.display = 'none';
+  landbtn.style.display = 'none';
 }
 var backbtn = document.getElementById('backbtn');
 if (backbtn) backbtn.addEventListener('click', function () { if (document.referrer && history.length > 1) history.back(); else location.href = '/games/'; });
-if (landbtn) landbtn.addEventListener('click', function () { userSet = true; rotMode = !rotMode; fit(); });
 window.addEventListener('resize', fit);
 window.addEventListener('orientationchange', () => setTimeout(fit, 300));
 if (!u || !/^https:\/\//.test(u)) {

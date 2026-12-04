@@ -118,7 +118,7 @@ body { height:calc(100% - var(--bar)); position:relative; }
 <script src="../shared/index.js"></script>
 <script>
 const GAMES = {};
-const DEFAULT_META = {"ar": "أرينا", "c1": "#EF5350", "c2": "#7E57C2"};
+const DEFAULT_META = {"ar": "أرينا", "en": "Arena", "c1": "#EF5350", "c2": "#7E57C2"};
 const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "../shared/index", "experimentalVK": false, "fileSizes": {"index.pck": 150280, "../shared/index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
 const GODOT_THREADS_ENABLED = false;
 if (window.self !== window.top) {
@@ -130,8 +130,9 @@ const engine = new Engine(GODOT_CONFIG);
 // Pick per-game colors/title for the loading screen (collection deep-link)
 const gkey = new URLSearchParams(location.search).get('g');
 const meta = (gkey && GAMES[gkey]) ? GAMES[gkey] : DEFAULT_META;
-if (gkey && GAMES[gkey]) document.title = GAMES[gkey].ar;
-document.getElementById('gname').textContent = meta.ar;
+// game names stay in English on every language of the site
+if (gkey && GAMES[gkey]) document.title = GAMES[gkey].en || GAMES[gkey].ar;
+document.getElementById('gname').textContent = meta.en || meta.ar;
 document.documentElement.style.setProperty('--c1', meta.c1);
 document.documentElement.style.setProperty('--c2', meta.c2);
 
