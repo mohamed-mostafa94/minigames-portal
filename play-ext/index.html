@@ -32,11 +32,13 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 #rot { position:fixed; top:calc(10px + env(safe-area-inset-top)); left:50%; transform:translateX(-50%);
   z-index:20; display:none; padding:8px 16px; border-radius:999px; font-size:13px; white-space:nowrap;
   background:rgba(20,16,44,.88); color:#ffd9a0; border:1px solid rgba(255,202,40,.4); }
-#sndnote { position:fixed; bottom:calc(12px + env(safe-area-inset-bottom)); inset-inline-start:14px;
-  z-index:19; display:none; max-width:52vw; font-size:12px; line-height:1.5; color:#cfc9ea;
-  background:rgba(20,16,44,.55); border:1px solid rgba(255,255,255,.12); border-radius:10px;
-  padding:6px 10px; opacity:.75; transition:opacity .8s ease; pointer-events:none; }
-#sndnote.gone { opacity:0; }
+#sndnote { position:fixed; bottom:calc(88px + env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%);
+  z-index:19; display:none; width:min(86vw,340px); box-sizing:border-box; font-size:12px; line-height:1.55;
+  color:#cfc9ea; background:rgba(20,16,44,.72); border:1px solid rgba(255,255,255,.12); border-radius:10px;
+  padding:5px 10px; opacity:.85; text-align:center; }
+#sndnote summary { cursor:pointer; list-style:none; font-size:12px; color:#d8d3f0; }
+#sndnote summary::-webkit-details-marker { display:none; }
+#sndnote p { margin:6px 0 0; }
 #err { display:none; max-width:420px; margin:0 2rem; padding:1rem; text-align:center;
   background:#5b3943; border:1px solid #9b3943; border-radius:.5rem; line-height:1.6; }
 </style>
@@ -52,7 +54,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 <div id="stage"><iframe id="frame" allowfullscreen
   allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking; cross-origin-isolated"></iframe></div>
 <div id="rot">📱 لفّ الموبايل بالعرض لتلعب أحسن · Rotate for a better view</div>
-<div id="sndnote">زر السماعة جوه اللعبة لكتم الصوت · Sound: use the speaker inside the game</div>
+<details id="sndnote"><summary id="sndsum"></summary><p id="sndbody"></p></details>
 <button id="fsbtn" type="button">⛶ ملء الشاشة · Fullscreen</button>
 <script>
 const q = new URLSearchParams(location.search);
@@ -61,6 +63,15 @@ const t = q.get('t');
 // native game resolution, passed by the portal; sane default for landscape games
 const W = parseInt(q.get('w')) || 960, H = parseInt(q.get('h')) || 641;
 if (t) { document.getElementById('gname').textContent = t; document.title = t; }
+const SND = {
+  en: ['🔊 Sound', 'Use the speaker button in the game’s corner, or mute this site in your browser’s site settings — that silences everything, the game included.'],
+  ar: ['🔊 الصوت', 'استخدم زر السماعة في ركن اللعبة، أو اكتم صوت الموقع من إعدادات المتصفح — ده بيسكت كل حاجة بما فيها اللعبة.'],
+  fr: ['🔊 Son', 'Utilise le bouton haut-parleur dans le coin du jeu, ou coupe le son de ce site dans les réglages du navigateur — cela coupe tout, jeu compris.']
+};
+const L = (q.get('l') || 'en').slice(0,2);
+const snd = SND[L] || SND.en;
+document.getElementById('sndsum').textContent = snd[0];
+document.getElementById('sndbody').textContent = snd[1];
 const frame = document.getElementById('frame');
 const stage = document.getElementById('stage');
 const rot = document.getElementById('rot');
@@ -83,7 +94,7 @@ if (!u || !/^https:\/\//.test(u)) {
     stage.style.display = 'block';
     fsbtn.style.display = 'flex';
     const sn = document.getElementById('sndnote');
-    if (sn) { sn.style.display = 'block'; setTimeout(() => sn.classList.add('gone'), 7000); }
+    if (sn) sn.style.display = 'block';
     fit();
     const s = document.getElementById('status'); if (s) s.remove(); };
   frame.addEventListener('load', () => setTimeout(show, 400));
