@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Connect 4 🔴 Jouer à Connect 4 (Puissance 4) en ligne gratuit</title>
+<meta name="description" content="Joue à Connect 4 (Puissance 4) en ligne gratuitement, sans téléchargement. Le classique de stratégie : lâche tes jetons dans la grille et aligne quatre jetons en premier. Contre l'ordinateur ou un ami. Dans le navigateur.">
+<link rel="canonical" href="https://boxgames.online/fr/game/connect-4/">
+<link rel="alternate" hreflang="en" href="https://boxgames.online/game/connect-4/">
+<link rel="alternate" hreflang="ar" href="https://boxgames.online/ar/game/connect-4/">
+<link rel="alternate" hreflang="fr" href="https://boxgames.online/fr/game/connect-4/">
+<link rel="alternate" hreflang="x-default" href="https://boxgames.online/game/connect-4/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Connect 4 🔴 Jouer à Connect 4 (Puissance 4) en ligne gratuit">
+<meta property="og:description" content="Joue à Connect 4 (Puissance 4) en ligne gratuitement, sans téléchargement. Le classique de stratégie : lâche tes jetons dans la grille et aligne quatre jetons en premier. Contre l'ordinateur ou un ami. Dans le navigateur.">
+<meta property="og:url" content="https://boxgames.online/fr/game/connect-4/">
+<meta property="og:image" content="https://boxgames.online/assets/shots/connect-4-2.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type": "VideoGame", "name": "Connect 4", "alternateName": ["Connect 4", "puissance 4", "4 en ligne"], "url": "https://boxgames.online/fr/game/connect-4/", "description": "Joue à Connect 4 (Puissance 4) en ligne gratuitement, sans téléchargement. Le classique de stratégie : lâche tes jetons dans la grille et aligne quatre jetons en premier. Contre l'ordinateur ou un ami. Dans le navigateur.", "inLanguage": "fr", "genre": "Réflexion", "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Any", "playMode": "SinglePlayer", "isFamilyFriendly": true, "image": ["https://boxgames.online/assets/shots/connect-4-1.webp", "https://boxgames.online/assets/shots/connect-4-2.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "Box Games", "url": "https://boxgames.online/fr/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Box Games","item":"https://boxgames.online/fr/"},{"@type":"ListItem","position":2,"name":"Réflexion","item":"https://boxgames.online/fr/category/puzzle/"},{"@type":"ListItem","position":3,"name":"Connect 4"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Est-ce que Connect 4 est gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui, entièrement gratuit, directement dans le navigateur, sans téléchargement ni inscription. Le jeu est hébergé depuis Y8."}},{"@type":"Question","name":"Peut-on jouer à deux ?","acceptedAnswer":{"@type":"Answer","text":"Oui, il y a un mode deux joueurs sur le même appareil, et un adversaire ordinateur en solo."}},{"@type":"Question","name":"Comment gagner à Puissance 4 ?","acceptedAnswer":{"@type":"Answer","text":"Sois le premier à aligner quatre jetons de ta couleur : horizontal, vertical ou diagonal. Contrôle le centre et crée deux menaces à la fois."}},{"@type":"Question","name":"Est-ce que ça marche sur mobile ?","acceptedAnswer":{"@type":"Answer","text":"Oui, au doigt sur téléphone et tablette, et à la souris sur ordinateur."}}]}]}</script>
+</head>
+<body data-lang="fr" data-ar="https://boxgames.online/ar/game/connect-4/" data-fr="https://boxgames.online/fr/game/connect-4/">
+<div class="wrap">
+<nav class="crumbs" aria-label="breadcrumb">
+  <a href="../../">Box Games</a> ‹ <a href="../../category/puzzle/">Réflexion</a> ‹ <span>Connect 4</span>
+</nav>
+<h1>Connect 4 en ligne – joue à Puissance 4 gratuit, sans téléchargement</h1>
+<p class="lede">Lâche tes jetons dans la grille et sois le premier à en aligner quatre : horizontal, vertical ou diagonal. Contre l'ordinateur ou un ami sur le même appareil.</p>
+<p class="altnames">Connect 4 · puissance 4 · 4 en ligne</p>
+<div class="layout">
+  <div class="stage" id="stage">
+    <div class="stage-bar">
+      <span class="chip">Réflexion</span>
+      <h2 class="stage-title">Connect 4</h2>
+      <button class="bar-btn" id="fsBtn" hidden>⛶ Plein écran</button>
+      <button class="bar-btn" id="closeBtn" hidden>✕ Fermer</button>
+    </div>
+    <div class="stage-frame">
+      <iframe id="gameFrame" data-src="../../../play-ext/?u=https%3A%2F%2Fy8.com%2Fembed%2Fconnect_4&t=Connect%204&w=800&h=559" title="Connect 4" allowfullscreen></iframe>
+      <button class="poster" id="poster" aria-label="Connect 4" style="background-image:linear-gradient(rgba(13,7,36,.45),rgba(13,7,36,.82)),url('../../../assets/shots/connect-4-2.webp')">
+        <span class="play-circle"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="play-label">Jouer</span>
+        <span class="play-sub">Gratuit • Sans téléchargement • Ton record est gardé sur ton appareil</span>
+      </button>
+    </div>
+  </div>
+  <aside class="side">
+    <div class="info-card">
+      <h2>À propos</h2>
+      <div class="info-row"><b>Catégorie</b><span>Réflexion</span></div>
+      <div class="info-row"><b>Contre l'ordi ou un ami</b><span>Un ou deux joueurs</span></div>
+      <div class="info-row"><b>Plateforme</b><span>Navigateur – mobile et ordinateur</span></div>
+      <div class="info-row"><b>Prix</b><span>Entièrement gratuit</span></div>
+      <div class="info-row"><b>Record</b><span>Gardé sur ton appareil</span></div>
+    </div>
+    <div class="info-card">
+      <h2>Contrôles</h2>
+      <div class="ctrl"><span>🖱️</span><span>Clique sur la colonne à la souris</span></div>
+      <div class="ctrl"><span>👆</span><span>Sur mobile : touche la colonne au doigt</span></div>
+      <div class="ctrl"><span>⛶</span><span>Sur ordinateur : le bouton plein écran au-dessus du jeu</span></div>
+    </div>
+  </aside>
+</div>
+<h2 class="sec">D'autres jeux à essayer</h2>
+<div class="rail">
+  <a class="gcard" href="../../game/snake/">
+    <img src="../../../assets/card-snake.webp" alt="Jeu du Serpent" loading="lazy" width="600" height="375">
+    <span class="nm">Jeu du Serpent</span>
+    <span class="ds">Le Serpent classique, refait pour le navigateur : mange les pommes, grandis et évite les murs et ta propre queue. Des parties courtes et addictives, avec deux modes : avec ou sans murs.</span>
+  </a>
+  <a class="gcard" href="../../game/2048/">
+    <img src="../../../assets/card-2048.webp" alt="2048" loading="lazy" width="600" height="375">
+    <span class="nm">2048</span>
+    <span class="ds">Le célèbre jeu de nombres : fais glisser les tuiles, fusionne les paires identiques et grimpe jusqu'à 2048. Facile à apprendre, difficile à lâcher, sur une grille 4x4 ou 5x5.</span>
+  </a>
+  <a class="gcard" href="../../game/blocks/">
+    <img src="../../../assets/card-blocks.webp" alt="Puzzle de Blocs" loading="lazy" width="600" height="375">
+    <span class="nm">Puzzle de Blocs</span>
+    <span class="ds">Un puzzle calme et malin : place les pièces sur une grille 10x10 et complète lignes et colonnes pour les effacer et marquer des points. Sans chrono, sans pression, juste ta logique.</span>
+  </a>
+  <a class="gcard" href="../../game/slope/">
+    <img src="../../../assets/card-slope.webp" alt="Slope" loading="lazy" width="600" height="375">
+    <span class="nm">Slope</span>
+    <span class="ds">Le coureur de bille le plus célèbre du web : une piste néon rapide, des obstacles mobiles et des blocs rouges qui terminent la partie au moindre contact.</span>
+  </a>
+  <a class="gcard" href="../../game/8ball/">
+    <img src="../../../assets/card-8ball.webp" alt="8 Ball Pool" loading="lazy" width="600" height="375">
+    <span class="nm">8 Ball Pool</span>
+    <span class="ds">Le billard classique sur une table nette avec des contrôles fluides : vise, règle la puissance et vide tes boules avant l'adversaire.</span>
+  </a>
+  <a class="gcard" href="../../game/four-colors/">
+    <img src="../../../assets/card-four-colors.webp" alt="Four Colors" loading="lazy" width="600" height="375">
+    <span class="nm">Four Colors</span>
+    <span class="ds">Le jeu de cartes que tout le monde adore : associe la couleur ou le numéro, retourne la partie avec +2, +4 et passe, et vide ta main en premier.</span>
+  </a>
+  <a class="gcard" href="../../game/spider-solitaire/">
+    <img src="../../../assets/card-spider-solitaire.webp" alt="Spider Solitaire" loading="lazy" width="600" height="375">
+    <span class="nm">Spider Solitaire</span>
+    <span class="ds">Le célèbre spider solitaire : construis R-D-V jusqu'à l'As dans la même couleur pour vider la suite. Commence à une couleur, ose les quatre.</span>
+  </a>
+  <a class="gcard" href="../../game/mini-golf/">
+    <img src="../../../assets/card-mini-golf.webp" alt="Mini Golf" loading="lazy" width="600" height="375">
+    <span class="nm">Mini Golf</span>
+    <span class="ds">Du mini golf rapide et fun : vise avec la flèche, dose la puissance et rentre la balle en un minimum de coups sur des parcours en relief.</span>
+  </a>
+  <a class="gcard" href="../../game/master-chess/">
+    <img src="../../../assets/card-master-chess.webp" alt="Master Chess" loading="lazy" width="600" height="375">
+    <span class="nm">Master Chess</span>
+    <span class="ds">Les échecs classiques dans un style épuré : déplace tes pièces, prépare le mat, et joue contre l'ordinateur ou un ami sur un appareil.</span>
+  </a>
+  <div class="gcard" aria-disabled="true">
+    <img src="../../../assets/card-arena.webp" alt="Arena" loading="lazy" width="600" height="375">
+    <span class="soon">Bientôt</span>
+    <span class="nm">Arena</span>
+    <span class="ds">Bientôt</span>
+  </div>
+  <a class="gcard" href="../../games/" style="display:flex;align-items:center;justify-content:center;min-height:170px;">
+    <span class="nm" style="text-align:center;">Tous les jeux</span>
+  </a>
+</div>
+<h2 class="sec">Connect 4: À propos</h2>
+<p>Connect 4 (Puissance 4) est un jeu de stratégie intemporel qui met au défi ta réflexion et ton sens de l'observation : deux joueurs lâchent tour à tour des jetons colorés dans une grille verticale, et le premier à en aligner quatre sur une ligne, colonne ou diagonale gagne.</p>
+<p>Joue contre l'ordinateur ou défie un ami sur le même appareil. Règles simples, vraie profondeur : chaque coup est à la fois attaque et défense. Hébergé depuis Y8, le jeu tourne directement dans la page, sans téléchargement ni inscription.</p>
+<h2 class="sec">Comment jouer</h2>
+<h3>Sur ordinateur</h3>
+<ul>
+  <li>Survole la colonne voulue et clique pour lâcher un jeton.</li>
+  <li>Le jeton tombe sur la case libre la plus basse de la colonne.</li>
+</ul>
+<h3>Sur mobile</h3>
+<ul>
+  <li>Touche la colonne où tu veux lâcher ton jeton.</li>
+  <li>Le jeton tombe automatiquement sur la case libre la plus basse.</li>
+</ul>
+<h2 class="sec">Astuces pour gagner</h2>
+<ul>
+  <li><strong>Contrôle le centre :</strong> la colonne du milieu ouvre le plus d'alignements possibles.</li>
+  <li><strong>Crée deux menaces à la fois :</strong> avec deux façons de gagner, l'adversaire ne peut en bloquer qu'une.</li>
+  <li><strong>Vérifie avant de lâcher :</strong> assure-toi de ne pas offrir un alignement à l'adversaire au coup suivant.</li>
+  <li><strong>Pense colonnes, pas jetons :</strong> l'endroit où tombe ton jeton dépend de ce qu'il y a en dessous.</li>
+</ul>
+<h2 class="sec">Captures du jeu</h2>
+<figure>
+  <img src="../../../assets/shots/connect-4-1.webp" width="800" height="600" loading="lazy" alt="Connect 4 : la grille vide en début de partie">
+  <figcaption>Chaque partie commence sur une grille 7x6 vide.</figcaption>
+</figure>
+<figure>
+  <img src="../../../assets/shots/connect-4-2.webp" width="800" height="600" loading="lazy" alt="Connect 4 en cours de partie : jetons rouges et jaunes en duel">
+  <figcaption>Le premier à en aligner quatre gagne.</figcaption>
+</figure>
+<h2 class="sec">Questions fréquentes</h2>
+<div class="faq">
+  <details>
+    <summary>Est-ce que Connect 4 est gratuit ?</summary>
+    <p>Oui, entièrement gratuit, directement dans le navigateur, sans téléchargement ni inscription. Le jeu est hébergé depuis Y8.</p>
+  </details>
+  <details>
+    <summary>Peut-on jouer à deux ?</summary>
+    <p>Oui, il y a un mode deux joueurs sur le même appareil, et un adversaire ordinateur en solo.</p>
+  </details>
+  <details>
+    <summary>Comment gagner à Puissance 4 ?</summary>
+    <p>Sois le premier à aligner quatre jetons de ta couleur : horizontal, vertical ou diagonal. Contrôle le centre et crée deux menaces à la fois.</p>
+  </details>
+  <details>
+    <summary>Est-ce que ça marche sur mobile ?</summary>
+    <p>Oui, au doigt sur téléphone et tablette, et à la souris sur ordinateur.</p>
+  </details>
+</div>
+<footer>
+  <p><a href="../../">Box Games</a> — Des jeux de navigateur gratuits, légers et rapides, sans téléchargement.</p>
+</footer>
+</div>
+<script src="../../../assets/site.js"></script>
+</body>
+</html>
