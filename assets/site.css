@@ -338,3 +338,7 @@ body.playing .turn-cue { display:none !important; }
 @media (orientation:landscape) and (max-height:520px){
   body.playing .stage .stage-bar .mute-btn { position:fixed; top:8px; inset-inline-end:92px; z-index:2147483000; padding:8px 12px; background:rgba(13,11,30,.82); color:#fff; border:1px solid rgba(255,255,255,.35); border-radius:999px; opacity:.88; }
 }
+
+.rail-grid { margin:8px 0 6px; }
+.more-link { margin:0 0 18px; }
+.more-link a { color:var(--acc,#ffb74d); font-weight:700; text-decoration:none; }
