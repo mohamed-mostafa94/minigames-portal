@@ -121,7 +121,7 @@ function fit() {
   const landscape = (W > H);
   const portraitPhone = landscape && vw < vh;
   if (!landscape) rotMode = false;
-  if (portraitPhone && !userSet) { if (!rotMode) turnHint(); rotMode = true; }
+  if (portraitPhone && !userSet) { rotMode = true; }
   const s = rotMode ? Math.min(vh / W, vw / H) : Math.min(vw / W, vh / H);
   frame.style.width = W + 'px';
   frame.style.height = H + 'px';

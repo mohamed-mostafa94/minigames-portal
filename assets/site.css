@@ -267,3 +267,7 @@ body.playing .bnav { display:none; }
   body.playing .stage-bar .chip { display:none; }
   body.playing .stage-title { font-size:16px; }
 }
+
+/* playing is a real overlay: full viewport, opaque, above the header */
+body.playing .stage { width:100% !important; max-width:none !important; background:var(--bg,#0d0b1e); }
+body.playing .stage-frame { flex:0 0 auto; margin:auto; }
