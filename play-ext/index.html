@@ -128,7 +128,7 @@ function fit() {
   else if (!landscapeGame && screenLandscape) mode = -90;
   let tw = window.innerWidth, th = window.innerHeight;
   try { if (window.parent !== window) { tw = parent.innerWidth; th = parent.innerHeight; } } catch (e) {}
-  const fillMode = landscapeGame && tw > th && th <= 520 && !new URLSearchParams(location.search).get('nofill');
+  const fillMode = landscapeGame && tw > th && th <= 520 && !!new URLSearchParams(location.search).get('fill');
   if (fillMode) mode = 0;
   const aspect = fillMode ? (tw / th) : (mode ? (H / W) : (W / H));
   if (Math.abs(aspect - lastAspect) > 0.001) {
