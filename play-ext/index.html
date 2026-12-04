@@ -119,12 +119,14 @@ function turnHint() {
 }
 let mode = 0, lastAspect = 0;
 function fit() {
-  const barPx = (window.innerWidth > window.innerHeight && window.innerHeight <= 520) ? 0 : 64;
+  const barPx = (window.innerWidth > window.innerHeight && window.innerHeight <= 520) ? 44 : 64;
   const sw = window.innerWidth, sh = window.innerHeight - barPx;
   const landscapeGame = (W > H);
   const screenLandscape = sw > sh;
   mode = 0;
-  if (landscapeGame && !screenLandscape) mode = 90;
+  const noRot = !!new URLSearchParams(location.search).get('nr');
+  if (noRot) mode = 0;
+  else if (landscapeGame && !screenLandscape) mode = 90;
   else if (!landscapeGame && screenLandscape) mode = -90;
   let tw = window.innerWidth, th = window.innerHeight;
   try { if (window.parent !== window) { tw = parent.innerWidth; th = parent.innerHeight; } } catch (e) {}
