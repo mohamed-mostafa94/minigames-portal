@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Rechercher un jeu | Box Games</title>
+<meta name="description" content="Trouve un jeu par son nom, puis touche-le pour jouer.">
+<link rel="canonical" href="https://boxgames.online/fr/search/">
+<link rel="alternate" hreflang="en" href="https://boxgames.online/search/">
+<link rel="alternate" hreflang="ar" href="https://boxgames.online/ar/search/">
+<link rel="alternate" hreflang="fr" href="https://boxgames.online/fr/search/">
+<link rel="alternate" hreflang="x-default" href="https://boxgames.online/search/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Rechercher un jeu | Box Games">
+<meta property="og:description" content="Trouve un jeu par son nom, puis touche-le pour jouer.">
+<meta property="og:url" content="https://boxgames.online/fr/search/">
+<meta property="og:image" content="https://boxgames.online/assets/shots/slope-2.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Rechercher un jeu", "url": "https://boxgames.online/fr/search/", "inLanguage": "fr"}</script>
+</head>
+<body data-lang="fr" data-ar="https://boxgames.online/ar/search/" data-fr="https://boxgames.online/fr/search/">
+<div class="wrap">
+<nav class="crumbs"><a href="../">Box Games</a> ‹ <span>Recherche</span></nav>
+<h1>Rechercher un jeu</h1>
+<p class="lede">Trouve un jeu par son nom, puis touche-le pour jouer.</p>
+<input id="q" class="searchin" type="search" placeholder="Tape le nom d’un jeu" autocomplete="off">
+<div class="grid3" id="res">
+  <a class="tile" data-name="jeu du serpent" href="../game/snake/">
+    <img src="../../assets/card-snake.webp" alt="Jeu du Serpent" loading="lazy" width="600" height="375">
+    <span class="nm">Jeu du Serpent</span>
+  </a>
+  <a class="tile" data-name="2048" href="../game/2048/">
+    <img src="../../assets/card-2048.webp" alt="2048" loading="lazy" width="600" height="375">
+    <span class="nm">2048</span>
+  </a>
+  <a class="tile" data-name="puzzle de blocs" href="../game/blocks/">
+    <img src="../../assets/card-blocks.webp" alt="Puzzle de Blocs" loading="lazy" width="600" height="375">
+    <span class="nm">Puzzle de Blocs</span>
+  </a>
+  <a class="tile" data-name="slope" href="../game/slope/">
+    <img src="../../assets/card-slope.webp" alt="Slope" loading="lazy" width="600" height="375">
+    <span class="nm">Slope</span>
+  </a>
+  <a class="tile" data-name="four colors" href="../game/four-colors/">
+    <img src="../../assets/card-four-colors.webp" alt="Four Colors" loading="lazy" width="600" height="375">
+    <span class="nm">Four Colors</span>
+  </a>
+  <a class="tile" data-name="spider solitaire" href="../game/spider-solitaire/">
+    <img src="../../assets/card-spider-solitaire.webp" alt="Spider Solitaire" loading="lazy" width="600" height="375">
+    <span class="nm">Spider Solitaire</span>
+  </a>
+  <a class="tile" data-name="mini golf" href="../game/mini-golf/">
+    <img src="../../assets/card-mini-golf.webp" alt="Mini Golf" loading="lazy" width="600" height="375">
+    <span class="nm">Mini Golf</span>
+  </a>
+  <a class="tile" data-name="connect 4" href="../game/connect-4/">
+    <img src="../../assets/card-connect-4.webp" alt="Connect 4" loading="lazy" width="600" height="375">
+    <span class="nm">Connect 4</span>
+  </a>
+  <a class="tile" data-name="master chess" href="../game/master-chess/">
+    <img src="../../assets/card-master-chess.webp" alt="Master Chess" loading="lazy" width="600" height="375">
+    <span class="nm">Master Chess</span>
+  </a>
+</div>
+<p id="none" class="sub" hidden>Aucun jeu ne porte encore ce nom.</p>
+<footer><p>Box Games — Des jeux de navigateur gratuits, légers et rapides, sans téléchargement.</p></footer>
+<nav class="bnav" aria-label="main">
+  <a href="../"><span class="ic">🏠</span>Accueil</a>
+  <a href="../search/" class="on"><span class="ic">🔍</span>Recherche</a>
+  <button type="button" data-soon><span class="ic">📚</span>Mes jeux</button>
+  <button type="button" data-soon><span class="ic">👤</span>Connexion</button>
+</nav>
+<script>
+(function(){
+  var q = document.getElementById('q'), res = document.getElementById('res'), none = document.getElementById('none');
+  var tiles = Array.prototype.slice.call(res.querySelectorAll('.tile'));
+  q.addEventListener('input', function(){
+    var v = q.value.trim().toLowerCase(), shown = 0;
+    tiles.forEach(function(t){ var hit = !v || t.getAttribute('data-name').indexOf(v) > -1; t.style.display = hit ? '' : 'none'; if (hit) shown++; });
+    none.hidden = shown > 0;
+  });
+})();
+</script>
+</div>
+</body>
+</html>

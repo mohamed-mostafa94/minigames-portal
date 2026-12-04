@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>دور على لعبة | بوكس جيمز</title>
+<meta name="description" content="دور على اللعبة بالاسم واضغط عليها عشان تلعب.">
+<link rel="canonical" href="https://boxgames.online/ar/search/">
+<link rel="alternate" hreflang="en" href="https://boxgames.online/search/">
+<link rel="alternate" hreflang="ar" href="https://boxgames.online/ar/search/">
+<link rel="alternate" hreflang="fr" href="https://boxgames.online/fr/search/">
+<link rel="alternate" hreflang="x-default" href="https://boxgames.online/search/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="دور على لعبة | بوكس جيمز">
+<meta property="og:description" content="دور على اللعبة بالاسم واضغط عليها عشان تلعب.">
+<meta property="og:url" content="https://boxgames.online/ar/search/">
+<meta property="og:image" content="https://boxgames.online/assets/shots/slope-2.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "دور على لعبة", "url": "https://boxgames.online/ar/search/", "inLanguage": "ar"}</script>
+</head>
+<body data-lang="ar" data-ar="https://boxgames.online/ar/search/" data-fr="https://boxgames.online/fr/search/">
+<div class="wrap">
+<nav class="crumbs"><a href="../">بوكس جيمز</a> ‹ <span>بحث</span></nav>
+<h1>دور على لعبة</h1>
+<p class="lede">دور على اللعبة بالاسم واضغط عليها عشان تلعب.</p>
+<input id="q" class="searchin" type="search" placeholder="اكتب اسم اللعبة" autocomplete="off">
+<div class="grid3" id="res">
+  <a class="tile" data-name="لعبة الثعبان" href="../game/snake/">
+    <img src="../../assets/card-snake.webp" alt="لعبة الثعبان" loading="lazy" width="600" height="375">
+    <span class="nm">لعبة الثعبان</span>
+  </a>
+  <a class="tile" data-name="لعبة 2048" href="../game/2048/">
+    <img src="../../assets/card-2048.webp" alt="لعبة 2048" loading="lazy" width="600" height="375">
+    <span class="nm">لعبة 2048</span>
+  </a>
+  <a class="tile" data-name="بازل البلوكات" href="../game/blocks/">
+    <img src="../../assets/card-blocks.webp" alt="بازل البلوكات" loading="lazy" width="600" height="375">
+    <span class="nm">بازل البلوكات</span>
+  </a>
+  <a class="tile" data-name="slope" href="../game/slope/">
+    <img src="../../assets/card-slope.webp" alt="Slope" loading="lazy" width="600" height="375">
+    <span class="nm">Slope</span>
+  </a>
+  <a class="tile" data-name="four colors" href="../game/four-colors/">
+    <img src="../../assets/card-four-colors.webp" alt="Four Colors" loading="lazy" width="600" height="375">
+    <span class="nm">Four Colors</span>
+  </a>
+  <a class="tile" data-name="spider solitaire" href="../game/spider-solitaire/">
+    <img src="../../assets/card-spider-solitaire.webp" alt="Spider Solitaire" loading="lazy" width="600" height="375">
+    <span class="nm">Spider Solitaire</span>
+  </a>
+  <a class="tile" data-name="mini golf" href="../game/mini-golf/">
+    <img src="../../assets/card-mini-golf.webp" alt="Mini Golf" loading="lazy" width="600" height="375">
+    <span class="nm">Mini Golf</span>
+  </a>
+  <a class="tile" data-name="connect 4" href="../game/connect-4/">
+    <img src="../../assets/card-connect-4.webp" alt="Connect 4" loading="lazy" width="600" height="375">
+    <span class="nm">Connect 4</span>
+  </a>
+  <a class="tile" data-name="master chess" href="../game/master-chess/">
+    <img src="../../assets/card-master-chess.webp" alt="Master Chess" loading="lazy" width="600" height="375">
+    <span class="nm">Master Chess</span>
+  </a>
+</div>
+<p id="none" class="sub" hidden>مفيش لعبة بالاسم ده لسه.</p>
+<footer><p>بوكس جيمز — ألعاب متصفح مجانية، خفيفة وسريعة، من غير تحميل.</p></footer>
+<nav class="bnav" aria-label="main">
+  <a href="../"><span class="ic">🏠</span>الرئيسية</a>
+  <a href="../search/" class="on"><span class="ic">🔍</span>بحث</a>
+  <button type="button" data-soon><span class="ic">📚</span>ألعابي</button>
+  <button type="button" data-soon><span class="ic">👤</span>دخول</button>
+</nav>
+<script>
+(function(){
+  var q = document.getElementById('q'), res = document.getElementById('res'), none = document.getElementById('none');
+  var tiles = Array.prototype.slice.call(res.querySelectorAll('.tile'));
+  q.addEventListener('input', function(){
+    var v = q.value.trim().toLowerCase(), shown = 0;
+    tiles.forEach(function(t){ var hit = !v || t.getAttribute('data-name').indexOf(v) > -1; t.style.display = hit ? '' : 'none'; if (hit) shown++; });
+    none.hidden = shown > 0;
+  });
+})();
+</script>
+</div>
+</body>
+</html>
