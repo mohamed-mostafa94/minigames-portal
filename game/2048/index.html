@@ -138,14 +138,23 @@
   </a>
 </div>
 <div class="article">
-<h2 class="sec">What the game is</h2>
-<p>2048 is one of the most successful puzzle games ever: a grid of numbered tiles where every move slides all tiles in one direction. When two tiles with the same number collide, they merge into one tile worth double. The goal is to reach the 2048 tile before the grid fills up and no move remains.</p>
-<h2 class="sec">How it plays</h2>
-<p>This version lets you pick between the classic 4x4 grid and a wider 5x5 grid that gives more room to think and longer runs. Every move spawns a new 2 or 4 tile, so think about each swipe. Your best score is saved on your device.</p>
+<h2 class="sec">What 2048 is</h2>
+<p>2048 is a sliding tile puzzle played on a four by four grid. You start with two tiles and finish, if you play well, with a single tile showing the number 2048. There is no timer and no opponent: the pressure comes from the board filling up while you try to keep it organised. Gabriele Cirulli built it in 2014 as a weekend project, released it free, and it has been copied thousands of times since. The version on this page is the original.</p>
+<p>It takes about thirty seconds to understand and far longer to get good at, and that gap is the whole appeal. The rules fit in one sentence, the decisions are genuinely hard, and a run can end because of a mistake you made forty moves earlier.</p>
 <figure><img src="../../assets/shots/n2048-1.webp" width="800" height="1000" loading="lazy" alt="2048 mid-game: tiles showing 2, 8 and 16 on the grid with score 68"><figcaption>Mid-game: numbers merging and the score climbing.</figcaption></figure>
+<h2 class="sec">How it plays</h2>
+<p>Every swipe pushes all the tiles as far as they will go in that direction. When two tiles with the same number meet they merge into one tile worth double, and you score the new value. A fresh tile, almost always a 2 or a 4, appears in a random empty square after each move. The board never refills from the edges, so a swipe that moves nothing is not allowed, and the game ends when the board is full with no matching neighbours left.</p>
+<p>Two details decide how you play. Merges happen between two tiles only, never three, so a row of 2, 2, 2, 2 swiped left becomes 4, 4 and not 8. And the new tile is random, so the game is never fully in your hands. Good play means making that random tile as harmless as possible.</p>
+<figure><img src="../../assets/shots/n2048-2.webp" width="800" height="1000" loading="lazy" alt="2048 advanced: the yellow 32 tile on the grid with score 192"><figcaption>The 32 tile: every big merge brings you closer to 2048.</figcaption></figure>
+<h2 class="sec">What makes it good</h2>
+<p>2048 is one of the few browser puzzles where the difficulty is entirely self-inflicted. Nothing is hidden, nothing is random in a way you cannot plan around, and every dead board has a readable cause. That makes losing informative rather than annoying, which is rare. It also means there is a real skill ceiling: experienced players reach 2048 in most runs and push for 4096, and the gap between them and a beginner is almost entirely board discipline.</p>
+<p>The design is deliberately plain, with numbers, a grid and two colours per value. That is why it works on a phone, where a swipe is a more natural input than a click, and why it never tires your eyes during a long run.</p>
 <h2 class="sec">How to do well</h2>
-<ul><li><strong>Pin your biggest tile in a corner:</strong> pick one corner, keep your largest tile there and build around it.</li><li><strong>Move in two or three directions only:</strong> limiting directions keeps big tiles together.</li><li><strong>Keep numbers in a chain:</strong> arrange tiles in descending order next to each other so merges come naturally.</li><li><strong>Do not rush:</strong> every swipe adds a new tile, and one wrong move can fill the grid fast.</li></ul>
-<div class="shots-row"><figure><img src="../../assets/shots/n2048-2.webp" width="800" height="1000" loading="lazy" alt="2048 advanced: the yellow 32 tile on the grid with score 192"><figcaption>The 32 tile: every big merge brings you closer to 2048.</figcaption></figure></div>
+<ul><li>Pick a corner and keep your biggest tile in it. The standard method is to hold the largest tile in one corner and never swipe it out of that corner.</li><li>Use two directions for the long haul. With the big tile bottom right, you mostly swipe down and right, and use up and left only when there is no alternative.</li><li>Order the rows, biggest to smallest. A tidy board with 256, 128, 64 and 32 along the bottom is worth more than a messy board holding a 512.</li><li>Never fill the row above your biggest tile with small numbers. That is what kills boards: the corner tile gets locked in with no partner beside it.</li><li>When the board is nearly full, merge the smallest tiles first. Clearing space beats chasing a big merge you cannot reach.</li></ul>
+<p>The classic failure is a stray 2 or 4 stuck in the corner next to your biggest tile, blocking its merge and slowly strangling the board. Check for it after every move and clear it while you still have room.</p>
+<h2 class="sec">Who it suits</h2>
+<p>2048 suits anyone who likes thinking a few moves ahead and does not mind a slow game. It is a good desk-break game because you can leave it mid-board and come back. It is also genuinely useful for children learning doubling and place value, since the numbers are the game.</p>
+<p>It is not for someone who wants speed, action or a story, and it can be quietly frustrating when a random 4 lands in the one square that ruins a careful board. If you want a puzzle with a physical feel rather than a numerical one, try our block puzzle or Mini Golf.</p>
 </div>
 <h2 class="sec">How to play</h2>
 <h3>On desktop</h3>
