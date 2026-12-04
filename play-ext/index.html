@@ -29,10 +29,9 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 #fsbar { position:fixed; left:0; right:0; bottom:0; min-height:var(--bar); padding:6px 0; box-sizing:border-box; z-index:20;
   display:none; align-items:center; justify-content:center; gap:10px;
   background:#14102c; border-top:1px solid rgba(255,255,255,.08); }
-#fsbtn, #landbtn { display:flex; align-items:center; gap:6px; padding:8px 16px; border-radius:999px;
+#fsbtn { display:flex; align-items:center; gap:6px; padding:8px 16px; border-radius:999px;
   background:rgba(255,255,255,.1); color:#fff; font-size:14px; font-weight:700; cursor:pointer;
   border:1px solid rgba(255,255,255,.22); font-family:inherit; }
-#landbtn { display:none; }
 #turnhint { position:fixed; left:50%; top:50%; transform:translate(-50%,-50%); z-index:30; display:none;
   padding:12px 18px; border-radius:14px; background:rgba(20,16,44,.93); color:#ffd9a0;
   border:1px solid rgba(255,202,40,.45); font-size:15px; font-weight:700; text-align:center;
@@ -75,7 +74,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   document.addEventListener('DOMContentLoaded', function(){
     var set = function(id, val){ var el = document.getElementById(id); if (el) el.textContent = val; };
     set('loadtxt', T.load); set('hint', T.hint); set('err', T.err);
-    set('rot', T.rot); set('fsbtn', T.fs); set('landbtn', T.land);
+    set('rot', T.rot); set('fsbtn', T.fs);
   });
 })();
 </script>
@@ -90,7 +89,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking; cross-origin-isolated"></iframe></div>
 <div id="rot"></div>
 <div id="turnhint"></div>
-<div id="fsbar"><button id="backbtn" type="button">&#8592;</button><button id="fsbtn" type="button"></button><button id="landbtn" type="button"></button></div>
+<div id="fsbar"><button id="backbtn" type="button">&#8592;</button><button id="fsbtn" type="button"></button></div>
 <script>
 const q = new URLSearchParams(location.search);
 const u = q.get('u');
@@ -103,7 +102,6 @@ const stage = document.getElementById('stage');
 const rot = document.getElementById('rot');
 const fsbar = document.getElementById('fsbar');
 const fsbtn = document.getElementById('fsbtn');
-const landbtn = document.getElementById('landbtn');
 const turnhint = document.getElementById('turnhint');
 function turnHint() {
   if (!turnhint || hintShown) return;
@@ -115,8 +113,7 @@ function turnHint() {
 }
 let mode = 0, lastAspect = 0;
 function fit() {
-  // reserve only the bar that is actually on screen (it is hidden on short screens and in fullscreen)
-  const barPx = (fsbar && getComputedStyle(fsbar).display !== 'none') ? fsbar.offsetHeight : 0;
+  const barPx = 64;
   const sw = window.innerWidth, sh = window.innerHeight - barPx;
   const landscapeGame = (W > H);
   const screenLandscape = sw > sh;
@@ -127,14 +124,12 @@ function fit() {
   if (Math.abs(aspect - lastAspect) > 0.001) {
     lastAspect = aspect;
     try { parent.postMessage({ bg: 'aspect', a: aspect, mode: mode }, '*'); } catch (e) {}
-    try { parent.postMessage({ bg: 'paint', w: Math.round(W * s), h: Math.round(H * s), mode: mode }, '*'); } catch (e) {}
   }
   const s = mode ? Math.min(sw / H, sh / W) : Math.min(sw / W, sh / H);
   frame.style.width = W + 'px';
   frame.style.height = H + 'px';
   frame.style.transform = (mode ? 'rotate(' + mode + 'deg) ' : '') + 'scale(' + s + ')';
   rot.style.display = 'none';
-  landbtn.style.display = 'none';
 }
 var backbtn = document.getElementById('backbtn');
 if (backbtn) backbtn.addEventListener('click', function () { if (document.referrer && history.length > 1) history.back(); else location.href = '/games/'; });
