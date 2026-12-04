@@ -9,9 +9,14 @@
     poster.hidden=true;
     if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); }
   }
-  function stopPlayMode(){ document.body.classList.remove('playing'); closeBtn.hidden=true; }
+  function stopPlayMode(){
+    document.body.classList.remove('playing'); closeBtn.hidden=true;
+    try { if(started && frame){ frame.src='about:blank'; } } catch(err){}
+    started=false;
+    if(poster){ poster.hidden=false; }
+  }
   poster.addEventListener('click', start);
-  closeBtn.addEventListener('click', function(e){ e.stopPropagation(); stopPlayMode(); });
+  closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
   document.addEventListener('fullscreenchange', function(){
     if (closeBtn) closeBtn.textContent = document.fullscreenElement ? exitLabel : closeBtn.textContent;
   });
