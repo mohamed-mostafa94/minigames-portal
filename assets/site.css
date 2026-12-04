@@ -340,6 +340,7 @@ html[lang="ar"] body, html[lang="ar"] button, html[lang="ar"] input, html[lang="
 
 /* the turn cue is for the poster only: hide it once playing or when the phone is already sideways */
 body.playing .turn-cue { display:none !important; }
+body.playing.rot-play .turn-cue { display:flex !important; position:relative; z-index:5; font-weight:600; background:rgba(255,122,69,.16); color:var(--txt); border-bottom:1px solid var(--line); }
 @media (orientation:landscape) { .turn-cue { display:none !important; } }
 
 .mute-btn { padding:6px 11px; margin-inline-start:auto; margin-inline-end:8px; line-height:1; }
