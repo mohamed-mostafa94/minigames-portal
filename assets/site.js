@@ -121,3 +121,13 @@
     if(document.fullscreenElement){ b.setAttribute('data-on','1'); } else { b.removeAttribute('data-on'); }
   });
 })();
+
+(function(){
+  var b=document.getElementById('muteBtn'), f=document.getElementById('gameFrame'); if(!b||!f) return;
+  var m=false; try{ m=localStorage.getItem('bg_mute')==='1'; }catch(e){}
+  function paint(){ b.firstChild.textContent=m?'\uD83D\uDD07':'\uD83D\uDD0A'; b.setAttribute('aria-pressed', m?'true':'false'); }
+  function send(){ try{ f.contentWindow.postMessage({bg:'mute',on:m},'*'); }catch(e){} }
+  b.addEventListener('click',function(e){ e.stopPropagation(); m=!m; try{ localStorage.setItem('bg_mute', m?'1':'0'); }catch(x){} paint(); send(); });
+  f.addEventListener('load',function(){ send(); setTimeout(send,1500); setTimeout(send,4000); });
+  paint();
+})();

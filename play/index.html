@@ -1,6 +1,36 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head><!--BOXGUARD--><script>if(!/[?&]g=/.test(location.search)){location.replace("/games/");}</script>
+<script>
+(function(){
+  var muted=false; try{ muted=localStorage.getItem('bg_mute')==='1'; }catch(e){}
+  var masters=[];
+  function setM(on){
+    muted=!!on;
+    masters.forEach(function(m){ try{ m.gain.value=muted?0:1; }catch(e){} });
+    try{ if(window.Howler) Howler.mute(muted); }catch(e){}
+    try{ Array.prototype.forEach.call(document.querySelectorAll('audio,video'),function(el){ el.muted=muted; }); }catch(e){}
+  }
+  ['AudioContext','webkitAudioContext'].forEach(function(n){
+    var O=window[n]; if(!O||O.__bgw) return;
+    var W=function(a,b){
+      var c=(a===undefined)?new O():new O(a,b);
+      try{
+        var real=c.destination, m=c.createGain(); m.gain.value=muted?0:1; m.connect(real);
+        Object.defineProperty(c,'destination',{get:function(){return m;},configurable:true});
+        masters.push(m);
+      }catch(e){}
+      return c;
+    };
+    W.prototype=O.prototype; W.__bgw=1; window[n]=W;
+  });
+  window.addEventListener('message',function(e){
+    var d=e.data; if(d && d.bg==='mute'){ setM(d.on); }
+  });
+  setInterval(function(){ if(muted){ try{ if(window.Howler) Howler.mute(true); }catch(e){} } },1500);
+})();
+</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
 <title>بوكس جيمز</title>
