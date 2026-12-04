@@ -1,0 +1,46 @@
+# Content policy for the games portal
+
+Every candidate game, and its thumbnail and poster art, is checked against this
+list before it goes on the site. Rules come from Mohamed (relayed 2026-12-04).
+When a game is borderline, it stays out and the reason is reported, not decided
+silently.
+
+## The seven rules
+
+1. **No gambling.** Nothing built around betting, casino play, slots, roulette,
+   or poker for money. Reason: the site is for casual free play, and gambling
+   content carries legal and app-store problems in many countries.
+2. **No dice.** No game whose core loop is a dice roll (ludo, backgammon, snakes
+   and ladders, yahtzee-likes). Reason: it belongs to the gambling family and he
+   asked for the whole family out.
+3. **No music or rhythm games.** No piano tiles, guitar-hero or beat games,
+   nothing whose whole premise is music or rhythm. Reason: his call, excluded
+   outright.
+4. **No sexualised or revealing imagery.** Applies to the game and to its
+   thumbnail, poster and screenshots, not only the title. Reason: he wants the
+   site clean for a general audience. Dress-up and girls' games are allowed on
+   their own; each is judged on its art, so a dress-up game with ordinary
+   clothing passes and one leaning on revealing art does not.
+5. **No homosexual content or promotion.** Reason: his call for this site's
+   audience.
+6. **No theft, robbery or stealing presented as something to emulate.** Reason:
+   his call; he does not want games that normalise stealing.
+7. **No game tied to another religion or another religion's occasion.** Nothing
+   built on a religious holiday or festival: Christmas, Easter, Santa, Eid,
+   Diwali, Hanukkah and the like. Reason: his call (added 2026-12-04); the site
+   is not a place to mark another religion's occasions. The rule covers the
+   game, its title and its art, so a Christmas-themed endless runner is out even
+   if the gameplay is ordinary.
+
+## Cards and board games
+Card games are allowed: the line is gambling and dice, not cards (he confirmed
+Four Colors stays). Chess, checkers, connect-style and solitaire games pass.
+
+## Already excluded for other reasons (not content)
+- Games whose Y8 page shows no public iframe embed (no embed permission).
+- Games that load an external redirect or an install prompt inside the shell.
+- Mirroring the CrazyGames catalogue (his instruction).
+
+## Live on the site, all checked against the six rules
+Slope, 8 Ball Pool, Four Colors, Spider Solitaire, Mini Golf, Connect 4, Master Chess.
+Artwork checked: none of the seven shows revealing imagery or suggestive content.
