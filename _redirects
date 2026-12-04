@@ -1,5 +1,9 @@
 /en / 301
 /en/* /:splat 301
+/game/basket-random /games/ 301
+/game/basket-random/ /games/ 301
+/ar/game/basket-random/ /ar/games/ 301
+/fr/game/basket-random/ /fr/games/ 301
 /game/8ball /games/ 301
 /game/8ball/ /games/ 301
 /ar/game/8ball/ /ar/games/ 301

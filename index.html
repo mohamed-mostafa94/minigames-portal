@@ -78,10 +78,6 @@
     <img src="assets/card-snake.webp" alt="Snake" loading="lazy" width="600" height="375">
     <span class="nm">Snake</span>
   </a>
-  <a class="tile" href="game/basket-random/">
-    <img src="assets/card-basket-random.webp" alt="Basket Random" loading="lazy" width="600" height="375">
-    <span class="nm">Basket Random</span>
-  </a>
   </div>
 </section>
 <section class="catsec">
@@ -152,7 +148,7 @@
 </nav>
 <script>
 (function(){
-  var games = ["game/snake/", "game/2048/", "game/blocks/", "game/slope/", "game/four-colors/", "game/spider-solitaire/", "game/mini-golf/", "game/connect-4/", "game/master-chess/", "game/moto-x3m/", "game/basket-random/"];
+  var games = ["game/snake/", "game/2048/", "game/blocks/", "game/slope/", "game/four-colors/", "game/spider-solitaire/", "game/mini-golf/", "game/connect-4/", "game/master-chess/", "game/moto-x3m/"];
   var rnd = document.getElementById('rnd');
   if (rnd) rnd.addEventListener('click', function(e){ e.preventDefault(); location.href = games[Math.floor(Math.random()*games.length)]; });
   var tt = document.getElementById('totop');
