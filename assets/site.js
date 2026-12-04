@@ -11,7 +11,10 @@
   }
   function stopPlayMode(){
     document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay();
-    try { if(started && frame){ frame.src='about:blank'; } } catch(err){}
+    try { if(started && frame){
+      try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
+      setTimeout(function(){ try { frame.src='about:blank'; } catch(err3){} }, 30);
+    } } catch(err){}
     started=false;
     if(poster){ poster.hidden=false; }
   }

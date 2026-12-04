@@ -125,6 +125,17 @@ if (window.self !== window.top) {
   document.documentElement.style.setProperty('--bar', '0px');
   var _fb = document.getElementById('fsbar'); if (_fb) _fb.style.display = 'none';
 }
+// The page asks us to shut down before it unloads the frame. The engine's own
+// teardown runs against a WebGL context that is already gone and can throw;
+// nothing survives this document, so keep the console clean for the page.
+let __closing = false;
+window.addEventListener('message', function (e) {
+  const d = e.data;
+  if (!d || d.bg !== 'close') return;
+  __closing = true;
+  window.addEventListener('error', function (ev) { if (__closing) { ev.preventDefault(); } }, true);
+  try { if (window.Howler) { Howler.mute(true); } } catch (err) {}
+});
 const engine = new Engine(GODOT_CONFIG);
 
 // Pick per-game colors/title for the loading screen (collection deep-link)
