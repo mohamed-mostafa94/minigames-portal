@@ -283,8 +283,8 @@ body.playing .stage-frame { flex:0 0 auto; margin:auto; }
 
 /* Sideways phone: a turned self-hosted game gets the whole screen, so drop the strip and the bar */
 @media (orientation:landscape) and (max-height:520px){
-  body.playing .stage-self .stage-bar, body.playing .stage-self .stage-foot { display:none; }
-  body.playing .stage-self { padding:0; }
+  body.playing .stage .stage-bar, body.playing .stage .stage-foot { display:none; }
+  body.playing .stage { padding:0; }
 }
 
 /* Arabic UI font: Cairo, self-hosted, Arabic only. Latin text keeps the existing face. */

@@ -27,7 +27,8 @@
     var selfHosted=stage.classList.contains('stage-self');
     var turned=(garr>1)!==(window.innerWidth>window.innerHeight);
     var a=(turned&&!selfHosted)?(1/garr):garr;
-    var barIn=stage.classList.contains('stage-self')?0:64;
+    if(!selfHosted && window.__gar>0) a=window.__gar; // the shape the player actually paints
+    var barIn=0; // the player's own bar lives inside the iframe, so the frame gets the whole box
     var W,H;
     var ifr=fr.querySelector('iframe');
     if(selfHosted && turned){
@@ -63,6 +64,10 @@
   function clearOverlay(){
     var fr=stage.querySelector('.stage-frame'); if(fr){ fr.style.width=''; fr.style.height=''; }
   }
+  window.addEventListener('message', function(e){
+    var d=e.data;
+    if(d && d.bg==='aspect' && typeof d.a==='number' && d.a>0){ window.__gar=d.a; overlayLayout(); }
+  });
   window.addEventListener('resize', overlayLayout);
   window.addEventListener('orientationchange', function(){ setTimeout(overlayLayout,250); });
   poster.addEventListener('click', start);

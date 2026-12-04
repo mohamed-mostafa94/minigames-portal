@@ -115,7 +115,8 @@ function turnHint() {
 }
 let mode = 0, lastAspect = 0;
 function fit() {
-  const barPx = 64;
+  // reserve only the bar that is actually on screen (it is hidden on short screens and in fullscreen)
+  const barPx = (fsbar && getComputedStyle(fsbar).display !== 'none') ? fsbar.offsetHeight : 0;
   const sw = window.innerWidth, sh = window.innerHeight - barPx;
   const landscapeGame = (W > H);
   const screenLandscape = sw > sh;
@@ -126,6 +127,7 @@ function fit() {
   if (Math.abs(aspect - lastAspect) > 0.001) {
     lastAspect = aspect;
     try { parent.postMessage({ bg: 'aspect', a: aspect, mode: mode }, '*'); } catch (e) {}
+    try { parent.postMessage({ bg: 'paint', w: Math.round(W * s), h: Math.round(H * s), mode: mode }, '*'); } catch (e) {}
   }
   const s = mode ? Math.min(sw / H, sh / W) : Math.min(sw / W, sh / H);
   frame.style.width = W + 'px';
