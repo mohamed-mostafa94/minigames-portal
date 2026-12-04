@@ -126,15 +126,21 @@ function fit() {
   mode = 0;
   if (landscapeGame && !screenLandscape) mode = 90;
   else if (!landscapeGame && screenLandscape) mode = -90;
-  const aspect = mode ? (H / W) : (W / H);
+  const fillMode = landscapeGame && screenLandscape && window.innerHeight <= 520 && !new URLSearchParams(location.search).get('nofill');
+  if (fillMode) mode = 0;
+  const aspect = fillMode ? (sw / sh) : (mode ? (H / W) : (W / H));
   if (Math.abs(aspect - lastAspect) > 0.001) {
     lastAspect = aspect;
     try { parent.postMessage({ bg: 'aspect', a: aspect, mode: mode }, '*'); } catch (e) {}
   }
+  if (fillMode) {
+    frame.style.width = sw + 'px'; frame.style.height = sh + 'px'; frame.style.transform = 'none';
+  } else {
   const s = mode ? Math.min(sw / H, sh / W) : Math.min(sw / W, sh / H);
   frame.style.width = W + 'px';
   frame.style.height = H + 'px';
   frame.style.transform = (mode ? 'rotate(' + mode + 'deg) ' : '') + 'scale(' + s + ')';
+  }
   rot.style.display = 'none';
 }
 var backbtn = document.getElementById('backbtn');
