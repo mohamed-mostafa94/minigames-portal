@@ -134,3 +134,6 @@ body { padding-bottom:74px; }
 .row { -webkit-overflow-scrolling:touch; }
 .row::after { content:''; flex:0 0 1px; }
 .shelf { position:relative; }
+.shelf::after { content:''; position:absolute; top:44px; bottom:6px; inset-inline-end:0; width:26px;
+  background:linear-gradient(to var(--fade, left), rgba(13,11,30,0) 0%, rgba(13,11,30,.85) 100%);
+  pointer-events:none; border-radius:0 12px 12px 0; }
