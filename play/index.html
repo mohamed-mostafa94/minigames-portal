@@ -121,6 +121,10 @@ const GAMES = {"blocks": {"ar": "بازل البلوكات", "c1": "#FF7043", "c
 const DEFAULT_META = {"ar": "بوكس جيمز", "c1": "#FF7043", "c2": "#FFCA28"};
 const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "../shared/index", "experimentalVK": false, "fileSizes": {"index.pck": 191460, "../shared/index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
 const GODOT_THREADS_ENABLED = false;
+if (window.self !== window.top) {
+  document.documentElement.style.setProperty('--bar', '0px');
+  var _fb = document.getElementById('fsbar'); if (_fb) _fb.style.display = 'none';
+}
 const engine = new Engine(GODOT_CONFIG);
 
 // Pick per-game colors/title for the loading screen (collection deep-link)

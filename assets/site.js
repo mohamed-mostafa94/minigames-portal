@@ -33,3 +33,18 @@
     });
   } catch(e) {}
 })();
+
+(function(){
+  var b=document.getElementById('fsBtn2'); if(!b) return;
+  var box=document.getElementById('stage');
+  b.addEventListener('click', function(){
+    try{
+      if(document.fullscreenElement){ document.exitFullscreen(); return; }
+      var el=box||document.documentElement;
+      if(el.requestFullscreen) el.requestFullscreen();
+    }catch(e){}
+  });
+  document.addEventListener('fullscreenchange', function(){
+    if(document.fullscreenElement){ b.setAttribute('data-on','1'); } else { b.removeAttribute('data-on'); }
+  });
+})();
