@@ -328,3 +328,7 @@ html[lang="ar"] body, html[lang="ar"] button, html[lang="ar"] input, html[lang="
 .icard:hover img { transform:translateY(-3px); }
 .icard .nm { font-size:12px; line-height:1.25; max-width:100%; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
 @media (min-width:700px) { .igrid { grid-template-columns:repeat(auto-fill,minmax(112px,1fr)); gap:26px 18px; } .icard .nm { font-size:13px; } }
+
+/* the turn cue is for the poster only: hide it once playing or when the phone is already sideways */
+body.playing .turn-cue { display:none !important; }
+@media (orientation:landscape) { .turn-cue { display:none !important; } }
