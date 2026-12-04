@@ -31,17 +31,22 @@
     var W,H;
     var ifr=fr.querySelector('iframe');
     if(selfHosted && turned){
-      // a portrait-shaped canvas on a sideways phone: turn the frame itself so it uses the width
-      var roomH=window.innerHeight-(cs.position==='fixed'?0:stage.getBoundingClientRect().top)-bh-fh-8;
-      var preW=roomH, preH=Math.round(roomH/garr);
-      fr.style.width=preH+'px'; fr.style.height=preW+'px';
+      // a portrait-shaped canvas on a sideways phone: turn the frame so it fills the screen
+      var top0=(cs.position==='fixed')?0:Math.max(0,stage.getBoundingClientRect().top);
+      var availW=window.innerWidth, availH=window.innerHeight-top0-bh-fh-8;
+      var visA=1/garr;                       // shape on screen after the turn
+      var visH=Math.max(160,availH), visW=visH*visA;
+      if(visW>availW){ visW=availW; visH=visW/visA; }
+      fr.style.aspectRatio='auto'; fr.style.flex='0 0 auto';
+      fr.style.width=Math.round(visW)+'px'; fr.style.height=Math.round(visH)+'px';
       if(ifr){
         ifr.style.position='absolute'; ifr.style.left='50%'; ifr.style.top='50%';
-        ifr.style.width=preW+'px'; ifr.style.height=preH+'px';
+        ifr.style.width=Math.round(visH)+'px'; ifr.style.height=Math.round(visW)+'px';
         ifr.style.transform='translate(-50%,-50%) rotate(-90deg)';
       }
       return;
     }
+    fr.style.aspectRatio=''; fr.style.flex='';
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
       var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;
