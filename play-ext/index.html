@@ -126,9 +126,11 @@ function fit() {
   mode = 0;
   if (landscapeGame && !screenLandscape) mode = 90;
   else if (!landscapeGame && screenLandscape) mode = -90;
-  const fillMode = landscapeGame && screenLandscape && window.innerHeight <= 520 && !new URLSearchParams(location.search).get('nofill');
+  let tw = window.innerWidth, th = window.innerHeight;
+  try { if (window.parent !== window) { tw = parent.innerWidth; th = parent.innerHeight; } } catch (e) {}
+  const fillMode = landscapeGame && tw > th && th <= 520 && !new URLSearchParams(location.search).get('nofill');
   if (fillMode) mode = 0;
-  const aspect = fillMode ? (sw / sh) : (mode ? (H / W) : (W / H));
+  const aspect = fillMode ? (tw / th) : (mode ? (H / W) : (W / H));
   if (Math.abs(aspect - lastAspect) > 0.001) {
     lastAspect = aspect;
     try { parent.postMessage({ bg: 'aspect', a: aspect, mode: mode }, '*'); } catch (e) {}
