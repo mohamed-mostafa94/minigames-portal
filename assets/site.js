@@ -69,7 +69,6 @@
       return;
     }
     fr.style.aspectRatio=''; fr.style.flex='';
-    document.body.classList.remove('rot-play');
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
       var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;

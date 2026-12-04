@@ -157,7 +157,8 @@ if (!u || !/^https:\/\//.test(u)) {
   let shown = false;
   const show = () => { if (shown) return; shown = true;
     stage.style.display = 'flex';
-    if (!new URLSearchParams(location.search).get('nofs')) fsbar.style.display = 'flex';
+    var _q = new URLSearchParams(location.search);
+    if (!_q.get('nofs') && !_q.get('nr')) fsbar.style.display = 'flex';
     fit();
     const s = document.getElementById('status'); if (s) s.remove(); };
   frame.addEventListener('load', () => setTimeout(show, 400));
