@@ -8,6 +8,7 @@
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
     if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
+    else { closeBtn.hidden=false; }
   }
   function stopPlayMode(){
     document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay();
