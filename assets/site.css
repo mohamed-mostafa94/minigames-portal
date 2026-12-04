@@ -261,3 +261,9 @@ body.playing .bnav { display:none; }
   body.playing .stage:not(.stage-self) { width:min(100%, calc((100vh - 220px) * var(--garp, 0.75))); justify-self:center; }
   body.playing .stage:not(.stage-self) .stage-frame { width:100%; }
 }
+
+/* phone while playing: the game name gets the room, the category chip is decoration and goes */
+@media (max-width:820px) {
+  body.playing .stage-bar .chip { display:none; }
+  body.playing .stage-title { font-size:16px; }
+}
