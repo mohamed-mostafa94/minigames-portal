@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
 <title>Box Games</title>
 <style>
-html, body { margin:0; padding:0; height:100%; background:#0d0b1e; overflow:hidden; --bar:52px; }
+html, body { margin:0; padding:0; height:100%; background:#0d0b1e; overflow:hidden; --bar:64px; }
 body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Arial,sans-serif; }
 #status { position:fixed; inset:0; display:flex; flex-direction:column;
   justify-content:center; align-items:center; gap:26px; z-index:10;
@@ -26,7 +26,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 #stage { position:fixed; top:0; left:0; right:0; bottom:var(--bar); overflow:hidden; display:none; background:#0d0b1e;
   align-items:center; justify-content:center; }
 #frame { position:static; flex:0 0 auto; border:0; transform-origin:center center; background:#0d0b1e; }
-#fsbar { position:fixed; left:0; right:0; bottom:0; height:var(--bar); z-index:20;
+#fsbar { position:fixed; left:0; right:0; bottom:0; min-height:var(--bar); padding:6px 0; box-sizing:border-box; z-index:20;
   display:none; align-items:center; justify-content:center; gap:10px;
   background:#14102c; border-top:1px solid rgba(255,255,255,.08); }
 #fsbtn, #landbtn { display:flex; align-items:center; gap:6px; padding:8px 16px; border-radius:999px;
@@ -117,7 +117,7 @@ function turnHint() {
 let rotMode = false;
 let userSet = false;
 function fit() {
-  const vw = window.innerWidth, vh = window.innerHeight - 52;
+  const vw = window.innerWidth, vh = window.innerHeight - 64;
   const landscape = (W > H);
   const portraitPhone = landscape && vw < vh;
   if (!landscape) rotMode = false;
