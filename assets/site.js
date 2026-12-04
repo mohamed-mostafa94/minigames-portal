@@ -30,7 +30,9 @@
       var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;
       W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
     } else {
-      W=Math.max(200, stage.clientWidth-2); H=W/a;
+      var top=stage.getBoundingClientRect().top;
+      var availH=window.innerHeight-top-bh-fh-barIn-8;
+      W=Math.max(200, Math.min(stage.clientWidth-2, availH*a)); H=W/a;
     }
     fr.style.width=Math.round(W)+'px'; fr.style.height=Math.round(H+barIn)+'px';
   }
