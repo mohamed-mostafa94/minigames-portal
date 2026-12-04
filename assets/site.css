@@ -156,3 +156,10 @@ body { padding-bottom:74px; }
 .shots-row figure { flex:0 0 86%; scroll-snap-align:start; margin:0; }
 .shots-row img { border-radius:14px; }
 @media (min-width:900px) { .shots-row figure { flex-basis:48%; } }
+@media (max-width:560px) {
+  .hdr { gap:8px; }
+  .hdr .brand { font-size:16px; }
+  .hnav a { font-size:13px; padding:6px 8px; }
+  .hnav a:first-child { display:none; }
+  .hsearch { width:34px; height:34px; }
+}
