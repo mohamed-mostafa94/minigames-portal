@@ -7,10 +7,25 @@
   function start(){
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
-    if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
+    if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); goImmersive(); }
     else { closeBtn.hidden=false; }
   }
+  function goImmersive(){
+    try {
+      var cs0=getComputedStyle(stage), g0=parseFloat(cs0.getPropertyValue('--garr'))||1.3333;
+      if(window.__gar>0) g0=window.__gar;
+      var req=stage.requestFullscreen||stage.webkitRequestFullscreen; if(!req) return;
+      var pr=req.call(stage);
+      var lock=function(){ try { if(g0>1 && screen.orientation && screen.orientation.lock){ screen.orientation.lock('landscape').catch(function(){}); } } catch(e){} setTimeout(overlayLayout,300); };
+      if(pr && pr.then){ pr.then(lock).catch(function(){}); } else lock();
+    } catch(e){}
+  }
+  function leaveImmersive(){
+    try { if(screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch(e){}
+    try { if(document.fullscreenElement && document.exitFullscreen) document.exitFullscreen(); } catch(e){}
+  }
   function stopPlayMode(){
+    leaveImmersive();
     document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay();
     try { if(started && frame){
       try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
@@ -32,11 +47,13 @@
     var barIn=0; // the player's own bar lives inside the iframe, so the frame gets the whole box
     var W,H;
     var ifr=fr.querySelector('iframe');
-    if(selfHosted && turned){
+    var arE=(window.__gar>0)?window.__gar:garr;
+    var turnedEmbed=!selfHosted && arE>1 && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
+    if((selfHosted && turned) || turnedEmbed){
       // a portrait-shaped canvas on a sideways phone: turn the frame so it fills the screen
       var top0=(cs.position==='fixed')?0:Math.max(0,stage.getBoundingClientRect().top);
       var availW=window.innerWidth, availH=window.innerHeight-top0-bh-fh-8;
-      var visA=1/garr;                       // shape on screen after the turn
+      var visA=selfHosted?(1/garr):(1/arE);                       // shape on screen after the turn
       var visH=Math.max(160,availH), visW=visH*visA;
       if(visW>availW){ visW=availW; visH=visW/visA; }
       fr.style.aspectRatio='auto'; fr.style.flex='0 0 auto';
