@@ -25,10 +25,13 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 @keyframes slide { from { margin-inline-start:0; } to { margin-inline-start:65%; } }
 #stage { position:fixed; top:0; left:0; right:0; bottom:var(--bar); overflow:hidden; display:none; background:#000; }
 #frame { position:absolute; left:50%; top:50%; border:0; transform-origin:center center; }
-#fsbtn { position:fixed; bottom:calc(8px + env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%);
-  z-index:20; display:none; align-items:center; gap:8px; padding:10px 16px; border-radius:999px;
-  background:rgba(20,16,44,.85); color:#fff; font-size:15px; font-weight:700; cursor:pointer;
-  border:1px solid rgba(255,255,255,.25); backdrop-filter:blur(6px); font-family:inherit; }
+#fsbar { position:fixed; left:0; right:0; bottom:0; height:var(--bar); z-index:20;
+  display:none; align-items:center; justify-content:center; gap:10px;
+  background:#14102c; border-top:1px solid rgba(255,255,255,.08); }
+#fsbtn, #landbtn { display:flex; align-items:center; gap:6px; padding:8px 16px; border-radius:999px;
+  background:rgba(255,255,255,.1); color:#fff; font-size:14px; font-weight:700; cursor:pointer;
+  border:1px solid rgba(255,255,255,.22); font-family:inherit; }
+#landbtn { display:none; }
 #rot { position:fixed; top:calc(10px + env(safe-area-inset-top)); left:50%; transform:translateX(-50%);
   z-index:20; display:none; padding:8px 16px; border-radius:999px; font-size:13px; white-space:nowrap;
   background:rgba(20,16,44,.88); color:#ffd9a0; border:1px solid rgba(255,202,40,.4); }
@@ -46,19 +49,22 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   var T = {
     en: {load:'Loading…', hint:'The first load takes a moment; after that it opens fast.',
          err:'This game is not opening right now. Try again in a moment.',
-         rot:'📱 Rotate your phone for a better view', fs:'⛶ Fullscreen'},
+         rot:'📱 Rotate your phone for a better view', fs:'⛶ Fullscreen',
+         land:'↻ Play landscape', port:'↕ Portrait'},
     ar: {load:'جارٍ التحميل…', hint:'التحميل الأول يستغرق لحظات، وبعدها تفتح اللعبة بسرعة.',
          err:'اللعبة لا تعمل الآن. حاول مرة أخرى بعد قليل.',
-         rot:'📱 أدر الهاتف أفقيًا لتحصل على عرض أفضل', fs:'⛶ ملء الشاشة'},
+         rot:'📱 أدر الهاتف أفقيًا لتحصل على عرض أفضل', fs:'⛶ ملء الشاشة',
+         land:'↻ العرض الأفقي', port:'↕ العرض الرأسي'},
     fr: {load:'Chargement…', hint:"Le premier chargement prend un instant, ensuite le jeu s'ouvre vite.",
          err:'Ce jeu ne se lance pas pour le moment. Réessayez dans un instant.',
-         rot:'📱 Tournez le téléphone pour une meilleure vue', fs:'⛶ Plein écran'}
+         rot:'📱 Tournez le téléphone pour une meilleure vue', fs:'⛶ Plein écran',
+         land:'↻ Paysage', port:'↕ Portrait'}
   }[L];
   window.__T = T;
   document.addEventListener('DOMContentLoaded', function(){
     var set = function(id, val){ var el = document.getElementById(id); if (el) el.textContent = val; };
     set('loadtxt', T.load); set('hint', T.hint); set('err', T.err);
-    set('rot', T.rot); set('fsbtn', T.fs);
+    set('rot', T.rot); set('fsbtn', T.fs); set('landbtn', T.land);
   });
 })();
 </script>
@@ -72,7 +78,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 <div id="stage"><iframe id="frame" allowfullscreen
   allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking; cross-origin-isolated"></iframe></div>
 <div id="rot"></div>
-<button id="fsbtn" type="button"></button>
+<div id="fsbar"><button id="fsbtn" type="button"></button><button id="landbtn" type="button"></button></div>
 <script>
 const q = new URLSearchParams(location.search);
 const u = q.get('u');
@@ -83,15 +89,22 @@ if (t) { document.getElementById('gname').textContent = t; document.title = t; }
 const frame = document.getElementById('frame');
 const stage = document.getElementById('stage');
 const rot = document.getElementById('rot');
+const fsbar = document.getElementById('fsbar');
 const fsbtn = document.getElementById('fsbtn');
+const landbtn = document.getElementById('landbtn');
+let rotMode = false;
 function fit() {
   const vw = window.innerWidth, vh = window.innerHeight - 52;
-  const s = Math.min(vw / W, vh / H);
+  const portraitPhone = (W > H && vw < vh);
+  const s = rotMode ? Math.min(vh / W, vw / H) : Math.min(vw / W, vh / H);
   frame.style.width = W + 'px';
   frame.style.height = H + 'px';
-  frame.style.transform = 'translate(-50%,-50%) scale(' + s + ')';
-  rot.style.display = (W > H && vw < vh) ? 'block' : 'none';
+  frame.style.transform = 'translate(-50%,-50%)' + (rotMode ? ' rotate(90deg)' : '') + ' scale(' + s + ')';
+  rot.style.display = (portraitPhone && !rotMode) ? 'block' : 'none';
+  landbtn.style.display = portraitPhone ? 'flex' : 'none';
+  landbtn.textContent = rotMode ? (window.__T ? window.__T.port : 'Portrait') : (window.__T ? window.__T.land : 'Landscape');
 }
+if (landbtn) landbtn.addEventListener('click', function () { rotMode = !rotMode; fit(); });
 window.addEventListener('resize', fit);
 window.addEventListener('orientationchange', () => setTimeout(fit, 300));
 if (!u || !/^https:\/\//.test(u)) {
@@ -100,7 +113,7 @@ if (!u || !/^https:\/\//.test(u)) {
   let shown = false;
   const show = () => { if (shown) return; shown = true;
     stage.style.display = 'block';
-    if (!new URLSearchParams(location.search).get('nofs')) fsbtn.style.display = 'flex';
+    if (!new URLSearchParams(location.search).get('nofs')) fsbar.style.display = 'flex';
     fit();
     const s = document.getElementById('status'); if (s) s.remove(); };
   frame.addEventListener('load', () => setTimeout(show, 400));

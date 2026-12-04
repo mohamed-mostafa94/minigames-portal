@@ -96,11 +96,12 @@ footer a { color:var(--dim); }
 .tile { position:relative; display:block; scroll-snap-align:start; border-radius:16px; overflow:hidden;
   border:1px solid var(--line); background:var(--card); }
 .tile img { width:100%; aspect-ratio:16/10; height:auto; object-fit:cover; display:block; }
-.tile .nm { position:absolute; left:0; right:0; bottom:0; padding:20px 10px 8px; font-size:13px; font-weight:700;
-  background:linear-gradient(180deg, rgba(13,11,30,0) 0%, rgba(13,11,30,.9) 70%); }
+.tile .nm { position:absolute; left:0; right:0; bottom:0; padding:7px 10px; font-size:13px; font-weight:700;
+  color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.9); background:rgba(11,9,24,.87);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .grid3 { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
 .grid3 .tile { min-width:0; }
-.grid3 .tile .nm { font-size:11px; padding:16px 7px 6px; }
+.grid3 .tile .nm { font-size:12px; padding:6px 7px; }
 .catsec { margin:0 0 30px; }
 .catsec-h { display:flex; align-items:center; gap:8px; margin-bottom:12px; }
 .catsec-h .dot { width:26px; height:26px; border-radius:8px; display:grid; place-items:center; font-size:14px;
