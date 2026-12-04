@@ -271,3 +271,6 @@ body.playing .bnav { display:none; }
 /* playing is a real overlay: full viewport, opaque, above the header */
 body.playing .stage { width:100% !important; max-width:none !important; background:var(--bg,#0d0b1e); }
 body.playing .stage-frame { flex:0 0 auto; margin:auto; }
+@media (max-width:820px) {
+  body.playing .stage:not(.stage-self) { max-width:100%; }
+}

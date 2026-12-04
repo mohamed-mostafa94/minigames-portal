@@ -17,6 +17,7 @@
   }
   function overlayLayout(){
     if(!document.body.classList.contains('playing')) return;
+    if(getComputedStyle(stage).position!=='fixed') return;
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot'),
         fr=stage.querySelector('.stage-frame'); if(!fr) return;
     var bh=bar?bar.offsetHeight:0, fh=foot?foot.offsetHeight:0;
