@@ -134,7 +134,7 @@
 </nav>
 <script>
 (function(){
-  var games = ["../game/snake/", "../game/2048/", "../game/blocks/", "../game/slope/", "../game/four-colors/", "../game/spider-solitaire/", "../game/mini-golf/", "../game/connect-4/", "../game/master-chess/", "../game/moto-x3m/"];
+  var games = ["game/snake/", "game/2048/", "game/blocks/", "game/slope/", "game/four-colors/", "game/spider-solitaire/", "game/mini-golf/", "game/connect-4/", "game/master-chess/", "game/moto-x3m/"];
   var rnd = document.getElementById('rnd');
   if (rnd) rnd.addEventListener('click', function(e){ e.preventDefault(); location.href = games[Math.floor(Math.random()*games.length)]; });
   var tt = document.getElementById('totop');
