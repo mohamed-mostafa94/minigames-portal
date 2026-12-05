@@ -399,3 +399,8 @@ body.expanded .expand-btn{background:rgba(255,255,255,.14)}
 .stage-bar.bar-tighter .expand-btn .expand-label{display:none}
 .stage-bar.bar-tighter .expand-btn{padding-inline:9px;gap:0}
 .stage-bar.bar-tightest .stage-title{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25}
+/* title never truncates on first play: the chip label shrinks and truncates instead */
+.stage-bar .stage-title{flex:1 0 auto;min-width:0}
+.stage-bar .chip{flex:0 1 auto;min-width:0;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stage-bar .bar-btn,.stage-bar .mute-btn{flex:0 0 auto}
+.stage-bar.bar-tightest .stage-title{flex:1 1 0}

@@ -48,10 +48,12 @@
   // give the title room in stages (drop the chip, then the expand label) so a long name is never sliced
   function fitBar(){
     var bar=stage.querySelector('.stage-bar'); if(!bar) return;
-    var ti=bar.querySelector('.stage-title');
+    var ti=bar.querySelector('.stage-title'), chip=bar.querySelector('.chip');
     bar.classList.remove('bar-tight','bar-tighter','bar-tightest');
     if(!ti || document.body.classList.contains('expanded')) return;
-    var over=function(){ return ti.scrollWidth>ti.clientWidth+1; };
+    var over=function(){ return ti.scrollWidth>ti.clientWidth+1 || bar.scrollWidth>bar.clientWidth+1; };
+    // the chip label may shrink and truncate; once it is too small to read, drop it
+    if(chip && chip.getBoundingClientRect().width<44){ bar.classList.add('bar-tight'); }
     if(!over()) return;
     bar.classList.add('bar-tight');
     if(!over()) return;
@@ -59,8 +61,6 @@
     if(!over()) return;
     bar.classList.add('bar-tightest');
   }
-  if(expandBtn){ expandBtn.addEventListener('click', function(e){ e.stopPropagation(); setExpanded(!document.body.classList.contains('expanded')); }); }
-  document.addEventListener('keydown', function(e){ if((e.key==='Escape'||e.key==='Esc') && document.body.classList.contains('expanded')){ e.preventDefault(); setExpanded(false); } });
   function start(){
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
@@ -68,6 +68,8 @@
     if(isTouch){ if(!document.body.classList.contains('playing')){ window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); } document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
     else { closeBtn.hidden=false; try{ document.documentElement.style.overflowAnchor='none'; }catch(err0){}
       [0,60,200,420].forEach(function(t){ setTimeout(deskAlign, t); }); }
+    // the Close button is visible now, so measure the bar again
+    fitBar(); [0,120,500].forEach(function(t){ setTimeout(fitBar,t); });
   }
   function deskAlign(){
     if(document.body.classList.contains('expanded')){ layoutFrame(); return; }
@@ -130,7 +132,7 @@
   });
   window.addEventListener('resize', function(){ overlayLayout(); fitBar(); });
   window.addEventListener('orientationchange', function(){ setTimeout(function(){ overlayLayout(); fitBar(); },250); });
-  fitBar();
+  fitBar(); window.addEventListener('load',fitBar); if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(fitBar); } requestAnimationFrame(fitBar);
   var playLabel=document.getElementById('playLabel'), ENGINE_KEY='bg_engine_ok';
   function engineSaved(){ try{ return localStorage.getItem(ENGINE_KEY)==='1'; }catch(e){ return false; } }
   function markEngine(){ try{ localStorage.setItem(ENGINE_KEY,'1'); }catch(e){} }
