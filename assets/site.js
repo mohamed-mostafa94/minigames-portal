@@ -53,7 +53,7 @@
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot');
     var bh=bar?bar.offsetHeight:0, fh=foot?foot.offsetHeight:0;
-    if(document.body.classList.contains('expanded')){ bh=0; fh=0; }
+    if(document.body.classList.contains('expanded') && document.body.classList.contains('playing')){ fh=0; }
     var cs=getComputedStyle(stage);
     var garr=parseFloat(cs.getPropertyValue('--garr'))||1.3333;
     var selfHosted=stage.classList.contains('stage-self');
