@@ -15,7 +15,8 @@ body { height:calc(100% - var(--bar)); position:relative; }
 #canvas { display:block; width:100%; height:100%; }
 #canvas:focus { outline:none; }
 #status { position:fixed; inset:0; display:flex; flex-direction:column;
-  justify-content:center; align-items:center; gap:26px; z-index:10;
+  justify-content:center; align-items:center; gap:22px; padding:16px; z-index:10;
+  overflow-y:auto; box-sizing:border-box;
   background:radial-gradient(120% 90% at 50% 10%, color-mix(in srgb, var(--c1) 22%, transparent) 0%, #0d0b1e 60%); }
 #status .logo { width:88px; height:88px; border-radius:26px;
   background:linear-gradient(135deg,var(--c1),var(--c2));
@@ -30,8 +31,18 @@ body { height:calc(100% - var(--bar)); position:relative; }
   background:linear-gradient(90deg,var(--c1),var(--c2));
   transition:width .15s ease; }
 #pct { font-size:14px; color:#cfc9ee; direction:ltr; }
-#hint { position:absolute; bottom:calc(20px + env(safe-area-inset-bottom));
-  font-size:12px; color:#8f89b3; }
+#hint { position:static; bottom:auto; font-size:12px; color:#8f89b3;
+  text-align:center; max-width:46ch; line-height:1.45; margin-top:2px; }
+@media (max-height:480px){
+  #status { gap:10px; padding:10px; }
+  #status .logo { width:52px; height:52px; border-radius:16px; }
+  #status .logo svg { width:30px; height:30px; }
+  #status h1 { font-size:20px; }
+  #status .sub { margin-top:-4px; font-size:13px; }
+  #bar { height:8px; }
+  #pct { font-size:12px; }
+  #hint { font-size:11.5px; line-height:1.35; }
+}
 #fsbar { position:fixed; left:0; right:0; bottom:0; height:var(--bar); z-index:20;
   display:flex; align-items:center; justify-content:center;
   background:#14102c; border-top:1px solid rgba(255,255,255,.08); }
@@ -153,6 +164,10 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 	const barFill = document.querySelector('#bar > div');
 	const pct = document.getElementById('pct');
 	const totalBytes = (GODOT_CONFIG.fileSizes['index.pck']||0) + (GODOT_CONFIG.fileSizes['../shared/index.wasm']||0);
+	// Progress events count the unpacked payload. What a phone actually downloads is
+	// index.wasm.gz (9.6 MB) plus index.pck.gz (0.2 MB), so the counter shows that number
+	// and the play button's "10 MB" pill agrees with it.
+	const WIRE_MB = 9.8;
 	let initializing = true;
 
 	function setStatusMode(mode) {
@@ -183,7 +198,7 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 				if (current > 0 && total > 0) {
 					const p = Math.min(100, Math.round(current / total * 100));
 					barFill.style.width = p + '%';
-					pct.textContent = p + '%  ·  ' + (current/1048576).toFixed(1) + ' / ' + (total/1048576).toFixed(1) + ' MB';
+					pct.textContent = p + '%  ·  ' + (p/100*WIRE_MB).toFixed(1) + ' / ' + WIRE_MB + ' MB';
 				} else {
 					barFill.style.width = '100%';
 					pct.textContent = '';

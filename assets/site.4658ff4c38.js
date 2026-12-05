@@ -4,6 +4,25 @@
       closeBtn=document.getElementById('closeBtn'),
       isTouch=window.matchMedia('(pointer: coarse)').matches, started=false;
   var exitLabel=closeBtn.textContent;
+  var expandBtn=document.getElementById('expandBtn');
+  function paintExpand(on){
+    if(!expandBtn) return;
+    expandBtn.setAttribute('aria-pressed', on?'true':'false');
+    var txt=on?(expandBtn.dataset.off||''):(expandBtn.dataset.on||'');
+    if(txt){ expandBtn.textContent=txt; expandBtn.setAttribute('aria-label',txt); expandBtn.title=txt; }
+  }
+  function setExpanded(on){
+    var already=document.body.classList.contains('expanded');
+    if(on===already){ paintExpand(on); return; }
+    if(on){ window.__expandScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); }
+    document.body.classList.toggle('expanded', on);
+    paintExpand(on);
+    if(on){ window.scrollTo(0,0); }
+    else if(typeof window.__expandScrollY==='number'){ window.scrollTo(0,window.__expandScrollY); window.__expandScrollY=undefined; }
+    overlayLayout(); deskAlign();
+  }
+  if(expandBtn){ expandBtn.addEventListener('click', function(e){ e.stopPropagation(); setExpanded(!document.body.classList.contains('expanded')); }); }
+  document.addEventListener('keydown', function(e){ if((e.key==='Escape'||e.key==='Esc') && document.body.classList.contains('expanded')){ e.preventDefault(); setExpanded(false); } });
   function start(){
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
@@ -12,6 +31,7 @@
       [0,60,200,420].forEach(function(t){ setTimeout(deskAlign, t); }); }
   }
   function deskAlign(){
+    if(document.body.classList.contains('expanded')){ layoutFrame(); return; }
     var hdr=document.querySelector('header.hdr')||document.querySelector('header');
     var hh=hdr?Math.round(hdr.getBoundingClientRect().height):0;
     var top=stage.getBoundingClientRect().top;
@@ -19,6 +39,7 @@
     layoutFrame();
   }
   function stopPlayMode(){
+    if(document.body.classList.contains('expanded')) setExpanded(false);
     document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay();
     try { if(started && frame){
       try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
@@ -32,6 +53,7 @@
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot');
     var bh=bar?bar.offsetHeight:0, fh=foot?foot.offsetHeight:0;
+    if(document.body.classList.contains('expanded')){ bh=0; fh=0; }
     var cs=getComputedStyle(stage);
     var garr=parseFloat(cs.getPropertyValue('--garr'))||1.3333;
     var selfHosted=stage.classList.contains('stage-self');

@@ -33,7 +33,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   background:rgba(255,255,255,.1); color:#fff; font-size:14px; font-weight:700; cursor:pointer;
   border:1px solid rgba(255,255,255,.22); font-family:inherit; }
 @media (orientation:landscape) and (max-height:520px) {
-  #stage { bottom:44px; }
+  #stage { bottom:0; }
   #fsbar { right:auto; left:6px; bottom:6px; min-height:0; padding:0; background:none; border:0; gap:6px; opacity:.8; }
   #fsbtn { padding:5px 11px; font-size:12px; }
   #backbtn { width:38px; height:30px; }
@@ -95,7 +95,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking; cross-origin-isolated"></iframe></div>
 <div id="rot"></div>
 <div id="turnhint"></div>
-<div id="fsbar"><button id="backbtn" type="button">&#8592;</button></div>
+<div id="fsbar"><button id="backbtn" type="button">&#8592;</button><button id="fsbtn" type="button"></button></div>
 <script>
 const q = new URLSearchParams(location.search);
 const u = q.get('u');
@@ -121,15 +121,12 @@ let mode = 0, lastAspect = 0;
 // embedded in the portal stage (nr=1) there is no bottom bar, so the stage must not reserve one
 if (q.get('nr')) stage.style.bottom = '0px';
 function fit() {
-  const _noRotQ = !!new URLSearchParams(location.search).get('nr');
-  const barPx = _noRotQ ? 0 : ((window.innerWidth > window.innerHeight && window.innerHeight <= 520) ? 44 : 64);
+  const barPx = (window.innerWidth > window.innerHeight && window.innerHeight <= 520) ? 0 : 64;
   const sw = window.innerWidth, sh = window.innerHeight - barPx;
   const landscapeGame = (W > H);
   const screenLandscape = sw > sh;
   mode = 0;
-  const noRot = _noRotQ;
-  if (noRot) mode = 0;
-  else if (landscapeGame && !screenLandscape) mode = 90;
+  if (landscapeGame && !screenLandscape) mode = 90;
   else if (!landscapeGame && screenLandscape) mode = -90;
   let tw = window.innerWidth, th = window.innerHeight;
   try { if (window.parent !== window) { tw = parent.innerWidth; th = parent.innerHeight; } } catch (e) {}
@@ -160,8 +157,7 @@ if (!u || !/^https:\/\//.test(u)) {
   let shown = false;
   const show = () => { if (shown) return; shown = true;
     stage.style.display = 'flex';
-    var _q = new URLSearchParams(location.search);
-    if (!_q.get('nofs') && !_q.get('nr')) fsbar.style.display = 'flex';
+    if (!new URLSearchParams(location.search).get('nofs')) fsbar.style.display = 'flex';
     fit();
     const s = document.getElementById('status'); if (s) s.remove(); };
   frame.addEventListener('load', () => setTimeout(show, 400));
@@ -171,6 +167,16 @@ if (!u || !/^https:\/\//.test(u)) {
 window.addEventListener('message', function (e) {
   var d = e.data; if (!d || d.bg !== 'fs') return;
   var b = document.getElementById('fsbtn'); if (b) b.style.display = d.on ? 'none' : '';
+});
+fsbtn.addEventListener('click', async () => {
+  try {
+    if (document.fullscreenElement) { await document.exitFullscreen(); return; }
+    await document.documentElement.requestFullscreen();
+    if (W > H && screen.orientation && screen.orientation.lock) {
+      try { await screen.orientation.lock('landscape'); } catch (e) {}
+    }
+  } catch (e) {}
+  setTimeout(fit, 300);
 });
 document.addEventListener('fullscreenchange', () => setTimeout(fit, 300));
 fit();
