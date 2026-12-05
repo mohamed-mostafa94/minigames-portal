@@ -66,12 +66,25 @@
   function engineSaved(){ try{ return localStorage.getItem(ENGINE_KEY)==='1'; }catch(e){ return false; } }
   function markEngine(){ try{ localStorage.setItem(ENGINE_KEY,'1'); }catch(e){} }
   if(playSize && playSize.dataset.cached && engineSaved()){ playSize.textContent=playSize.dataset.cached; }
+  var firstNo=document.getElementById('firstNo'), stageEl=document.getElementById('stage');
+  function showNote(){ if(!firstNote){ return; } firstNote.hidden=false; document.body.classList.add('note-open'); }
+  function hideNote(){ if(firstNote){ firstNote.hidden=true; } document.body.classList.remove('note-open'); }
   poster.addEventListener('click', function(){
-    // the shared engine is a one-time 38 MB download: say so once per browser, then never again
-    if(firstNote && !engineSaved() && firstNote.hidden){ firstNote.hidden=false; try{ firstNote.scrollIntoView({block:'center'}); }catch(e){} return; }
+    // the shared engine is a one-time 10 MB download: say so once per browser, then never again
+    if(firstNote && !engineSaved() && firstNote.hidden){ showNote(); return; }
     start();
   });
-  if(firstGo){ firstGo.addEventListener('click', function(e){ e.stopPropagation(); markEngine(); if(firstNote){ firstNote.hidden=true; } start(); }); }
+  if(firstGo){ firstGo.addEventListener('click', function(e){ e.stopPropagation(); markEngine(); hideNote(); start(); }); }
+  if(firstNo){ firstNo.addEventListener('click', function(e){ e.stopPropagation(); hideNote(); }); }
+  // clicking anywhere else in the stage dismisses the note and leaves the poster in place
+  document.addEventListener('click', function(e){
+    if(!firstNote || firstNote.hidden){ return; }
+    if(firstNote.contains(e.target)){ return; }
+    if(stageEl && stageEl.contains(e.target)){ hideNote(); e.stopPropagation(); e.preventDefault(); }
+  }, true);
+  document.addEventListener('keydown', function(e){
+    if(e.key==='Escape' && firstNote && !firstNote.hidden){ hideNote(); }
+  });
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
 })();
 
