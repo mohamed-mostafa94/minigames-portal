@@ -7,7 +7,7 @@
   function start(){
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
-    if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); window.scrollTo(0,0); setTimeout(overlayLayout,0); }
+    if(isTouch){ if(!document.body.classList.contains('playing')){ window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); } document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
     else { closeBtn.hidden=false; }
   }
   function stopPlayMode(){
