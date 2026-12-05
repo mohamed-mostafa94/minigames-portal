@@ -404,3 +404,7 @@ body.expanded .expand-btn{background:rgba(255,255,255,.14)}
 .stage-bar .chip{flex:0 1 auto;min-width:0;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .stage-bar .bar-btn,.stage-bar .mute-btn{flex:0 0 auto}
 .stage-bar.bar-tightest .stage-title{flex:1 1 0}
+/* bar rhythm: tighter gaps so the chip label fits whole at desktop width */
+.stage-bar{gap:7px;padding-inline:10px}
+.stage-bar .chip{max-width:150px;padding-inline:9px}
+.stage-bar .bar-btn,.stage-bar .mute-btn{padding-inline:11px}

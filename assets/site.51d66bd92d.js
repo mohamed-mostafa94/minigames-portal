@@ -53,7 +53,7 @@
     if(!ti || document.body.classList.contains('expanded')) return;
     var over=function(){ return ti.scrollWidth>ti.clientWidth+1 || bar.scrollWidth>bar.clientWidth+1; };
     // the chip label may shrink and truncate; once it is too small to read, drop it
-    if(chip && chip.getBoundingClientRect().width<44){ bar.classList.add('bar-tight'); }
+    if(chip && (chip.getBoundingClientRect().width<44)){ bar.classList.add('bar-tight'); }
     if(!over()) return;
     bar.classList.add('bar-tight');
     if(!over()) return;
