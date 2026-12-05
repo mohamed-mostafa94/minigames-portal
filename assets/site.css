@@ -369,3 +369,5 @@ body.playing.rot-play .turn-cue { display:flex !important; position:relative; z-
   body.playing .stage-frame iframe { width:100%; height:100%; }
   body.playing .stage-bar { flex:0 0 auto; }
 }
+.foot .foot-legal a { display:inline; padding:0; font-size:inherit; color:var(--dim); text-decoration:underline; }
+.foot .foot-legal a:hover { color:var(--acc); }
