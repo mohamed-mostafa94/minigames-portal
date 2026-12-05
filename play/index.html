@@ -113,19 +113,7 @@ body { height:calc(100% - var(--bar)); position:relative; }
   <div id="status-notice"></div>
   <div id="hint"></div>
 </div>
-<div id="fsbar"><button id="fsbtn" type="button"></button></div>
-<script>
-(function(){
-  var b = document.getElementById('fsbtn');
-  if (!b) return;
-  b.textContent = (window.__T && window.__T.fs) ? window.__T.fs : 'Fullscreen';
-  b.addEventListener('click', function(){
-    if (document.fullscreenElement) { document.exitFullscreen(); return; }
-    var el = document.documentElement;
-    if (el.requestFullscreen) el.requestFullscreen();
-  });
-})();
-</script>
+<!-- the Fullscreen API is gone from the whole site: no button, no fullscreen call -->
 <script>
 // Transparent gzip: serve pre-compressed .gz of the big binaries on any static host.
 (function(){
