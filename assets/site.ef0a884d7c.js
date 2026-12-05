@@ -61,30 +61,13 @@
   });
   window.addEventListener('resize', overlayLayout);
   window.addEventListener('orientationchange', function(){ setTimeout(overlayLayout,250); });
-  var firstNote=document.getElementById('firstNote'), firstGo=document.getElementById('firstGo'),
-      playSize=document.getElementById('playSize'), ENGINE_KEY='bg_engine_ok';
+  var playLabel=document.getElementById('playLabel'), ENGINE_KEY='bg_engine_ok';
   function engineSaved(){ try{ return localStorage.getItem(ENGINE_KEY)==='1'; }catch(e){ return false; } }
   function markEngine(){ try{ localStorage.setItem(ENGINE_KEY,'1'); }catch(e){} }
-  if(playSize && playSize.dataset.cached && engineSaved()){ playSize.textContent=playSize.dataset.cached; }
-  var firstNo=document.getElementById('firstNo'), stageEl=document.getElementById('stage');
-  function showNote(){ if(!firstNote){ return; } firstNote.hidden=false; document.body.classList.add('note-open'); }
-  function hideNote(){ if(firstNote){ firstNote.hidden=true; } document.body.classList.remove('note-open'); }
-  poster.addEventListener('click', function(){
-    // the shared engine is a one-time 10 MB download: say so once per browser, then never again
-    if(firstNote && !engineSaved() && firstNote.hidden){ showNote(); return; }
-    start();
-  });
-  if(firstGo){ firstGo.addEventListener('click', function(e){ e.stopPropagation(); markEngine(); hideNote(); start(); }); }
-  if(firstNo){ firstNo.addEventListener('click', function(e){ e.stopPropagation(); hideNote(); }); }
-  // clicking anywhere else in the stage dismisses the note and leaves the poster in place
-  document.addEventListener('click', function(e){
-    if(!firstNote || firstNote.hidden){ return; }
-    if(firstNote.contains(e.target)){ return; }
-    if(stageEl && stageEl.contains(e.target)){ hideNote(); e.stopPropagation(); e.preventDefault(); }
-  }, true);
-  document.addEventListener('keydown', function(e){
-    if(e.key==='Escape' && firstNote && !firstNote.hidden){ hideNote(); }
-  });
+  function paintLabel(){ if(playLabel && playLabel.dataset.cached && engineSaved()){ playLabel.textContent=playLabel.dataset.cached; } }
+  paintLabel();
+  // the size is on the play control itself and in the loading counter, so one tap goes straight in
+  poster.addEventListener('click', function(){ markEngine(); paintLabel(); start(); });
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
 })();
 
