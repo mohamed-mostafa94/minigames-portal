@@ -18,7 +18,7 @@
     } } catch(err){}
     started=false;
     if(poster){ poster.hidden=false; }
-    if(typeof window.__playScrollY==='number'){ (function(y){ setTimeout(function(){ window.scrollTo(0,y); window.__playScrollY=undefined; },0); })(window.__playScrollY); }
+    if(typeof window.__playScrollY==='number'){ (function(y){ [0,60,200,420].forEach(function(t){ setTimeout(function(){ window.scrollTo(0,y); }, t); }); })(window.__playScrollY); window.__playScrollY=undefined; }
   }
   function layoutFrame(){
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
