@@ -21,7 +21,7 @@ a { color:#ffb08a; }
 .stage-title { font-size:15px; font-weight:700; margin:0; flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .bar-btn { border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--txt); font-family:inherit; font-size:13px; padding:5px 12px; border-radius:10px; cursor:pointer; white-space:nowrap; }
 .bar-btn:hover { border-color:var(--acc); }
-.stage-frame { position:relative; aspect-ratio:4/3; background:#0d0724; }
+.stage-frame { position:relative; aspect-ratio:4/3; background:#0d0724; margin-inline:auto; }
 .stage-frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; display:block; }
 .poster { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; cursor:pointer; border:0; width:100%; background-color:#0d0724; color:var(--txt); font-family:inherit; overflow:hidden; }
 .poster-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
@@ -394,3 +394,8 @@ body.expanded .expand-btn{background:rgba(255,255,255,.14)}
   body.playing .stage .stage-bar .mute-btn{inset-inline-end:92px}
   body.expanded .stage-bar .expand-btn,body.expanded .stage-bar .bar-btn{opacity:.92}
 }
+/* bar allocation: the title keeps its room by dropping the category chip first, then the expand label */
+.stage-bar.bar-tight .chip{display:none}
+.stage-bar.bar-tighter .expand-btn .expand-label{display:none}
+.stage-bar.bar-tighter .expand-btn{padding-inline:9px;gap:0}
+.stage-bar.bar-tightest .stage-title{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25}
