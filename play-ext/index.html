@@ -48,6 +48,13 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 #rot { position:fixed; top:calc(10px + env(safe-area-inset-top)); left:50%; transform:translateX(-50%);
   z-index:20; display:none; padding:8px 16px; border-radius:999px; font-size:13px; white-space:nowrap;
   background:rgba(20,16,44,.88); color:#ffd9a0; border:1px solid rgba(255,202,40,.4); }
+#gload { position:fixed; left:50%; top:50%; transform:translate(-50%,-50%); z-index:15; display:none;
+  align-items:center; gap:12px; padding:12px 20px; border-radius:999px; pointer-events:none;
+  background:rgba(20,16,44,.9); border:1px solid rgba(255,255,255,.18); color:#fff; font-size:15px; font-weight:700; white-space:nowrap; line-height:1.2;
+  box-shadow:0 10px 30px rgba(0,0,0,.45); }
+#gload i { width:20px; height:20px; border-radius:50%; border:3px solid rgba(255,255,255,.25); border-top-color:#FFCA28;
+  animation:gspin .8s linear infinite; flex:0 0 auto; }
+@keyframes gspin { to { transform:rotate(360deg); } }
 #err { display:none; max-width:420px; margin:0 2rem; padding:1rem; text-align:center;
   background:#5b3943; border:1px solid #9b3943; border-radius:.5rem; line-height:1.6; }
 </style>
@@ -60,17 +67,17 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   document.documentElement.lang = L;
   document.documentElement.dir = (L === 'ar') ? 'rtl' : 'ltr';
   var T = {
-    en: {load:'Loading…', hint:'The first load takes a moment; after that it opens fast.',
+    en: {gl:'Loading the game…', load:'Loading…', hint:'The first load takes a moment; after that it opens fast.',
          err:'This game is not opening right now. Try again in a moment.',
          rot:'Rotate your phone for a better view', fs:'⛶ Fullscreen',
          land:'↻ Play landscape', port:'↕ Portrait',
          turn:'Turn your phone sideways to play bigger'},
-    ar: {load:'جارٍ التحميل…', hint:'التحميل الأول يستغرق لحظات، وبعدها تفتح اللعبة بسرعة.',
+    ar: {gl:'جارٍ تحميل اللعبة…', load:'جارٍ التحميل…', hint:'التحميل الأول يستغرق لحظات، وبعدها تفتح اللعبة بسرعة.',
          err:'اللعبة لا تعمل الآن. حاول مرة أخرى بعد قليل.',
          rot:'أدر الهاتف أفقيًا لتحصل على عرض أفضل', fs:'⛶ ملء الشاشة',
          land:'↻ العرض الأفقي', port:'↕ العرض الرأسي',
          turn:'أدر هاتفك إلى الوضع الأفقي لتلعب بشاشة أكبر'},
-    fr: {load:'Chargement…', hint:"Le premier chargement prend un instant, ensuite le jeu s'ouvre vite.",
+    fr: {gl:'Chargement du jeu…', load:'Chargement…', hint:"Le premier chargement prend un instant, ensuite le jeu s'ouvre vite.",
          err:'Ce jeu ne se lance pas pour le moment. Réessayez dans un instant.',
          rot:'Tournez le téléphone pour une meilleure vue', fs:'⛶ Plein écran',
          land:'↻ Paysage', port:'↕ Portrait',
@@ -93,6 +100,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 </div>
 <div id="stage"><iframe id="frame" allowfullscreen
   allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking; cross-origin-isolated"></iframe></div>
+<div id="gload"><i></i><span id="gloadtxt"></span></div>
 <div id="rot"></div>
 <div id="turnhint"></div>
 <div id="fsbar"><button id="backbtn" type="button">&#8592;</button><button id="fsbtn" type="button"></button></div>
@@ -155,11 +163,24 @@ if (!u || !/^https:\/\//.test(u)) {
   document.getElementById('err').style.display = 'block';
 } else {
   let shown = false;
+  // Y8 embeds paint long after their frame fires load, so say so until the player touches the game or a minute passes
+  let glDone = false;
+  const gl = document.getElementById('gload');
+  const endGameLoad = () => { glDone = true; if (gl) gl.style.display = 'none'; };
+  const startGameLoad = () => {
+    let host = ''; try { host = new URL(decodeURIComponent(u)).hostname; } catch (e) {}
+    if (!/(^|\.)y8\.com$/.test(host) || glDone || !gl) return;
+    document.getElementById('gloadtxt').textContent = (window.__T && window.__T.gl) || 'Loading the game…';
+    gl.style.display = 'flex';
+    window.addEventListener('blur', () => { if (document.activeElement === frame) endGameLoad(); });
+    setTimeout(endGameLoad, 60000);
+  };
   const show = () => { if (shown) return; shown = true;
     stage.style.display = 'flex';
     if (!new URLSearchParams(location.search).get('nofs')) fsbar.style.display = 'flex';
     fit();
-    const s = document.getElementById('status'); if (s) s.remove(); };
+    const s = document.getElementById('status'); if (s) s.remove();
+    startGameLoad(); };
   frame.addEventListener('load', () => setTimeout(show, 400));
   setTimeout(show, 12000); // some games never fire a clean load event
   frame.src = decodeURIComponent(u);
