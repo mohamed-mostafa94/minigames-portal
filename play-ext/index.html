@@ -95,7 +95,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking; cross-origin-isolated"></iframe></div>
 <div id="rot"></div>
 <div id="turnhint"></div>
-<div id="fsbar"><button id="backbtn" type="button">&#8592;</button><button id="fsbtn" type="button"></button></div>
+<div id="fsbar"><button id="backbtn" type="button">&#8592;</button></div>
 <script>
 const q = new URLSearchParams(location.search);
 const u = q.get('u');
@@ -169,16 +169,6 @@ if (!u || !/^https:\/\//.test(u)) {
 window.addEventListener('message', function (e) {
   var d = e.data; if (!d || d.bg !== 'fs') return;
   var b = document.getElementById('fsbtn'); if (b) b.style.display = d.on ? 'none' : '';
-});
-fsbtn.addEventListener('click', async () => {
-  try {
-    if (document.fullscreenElement) { await document.exitFullscreen(); return; }
-    await document.documentElement.requestFullscreen();
-    if (W > H && screen.orientation && screen.orientation.lock) {
-      try { await screen.orientation.lock('landscape'); } catch (e) {}
-    }
-  } catch (e) {}
-  setTimeout(fit, 300);
 });
 document.addEventListener('fullscreenchange', () => setTimeout(fit, 300));
 fit();

@@ -10,22 +10,7 @@
     if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
     else { closeBtn.hidden=false; }
   }
-  function goImmersive(){
-    try {
-      var cs0=getComputedStyle(stage), g0=parseFloat(cs0.getPropertyValue('--garr'))||1.3333;
-      if(window.__gar>0) g0=window.__gar;
-      var req=stage.requestFullscreen||stage.webkitRequestFullscreen; if(!req) return;
-      var pr=req.call(stage); setTimeout(function(){ try{ frame.contentWindow.postMessage({bg:'fs', on:!!document.fullscreenElement}, '*'); }catch(e){} }, 800);
-      var lock=function(){ try { if(g0>1 && screen.orientation && screen.orientation.lock){ screen.orientation.lock('landscape').catch(function(){}); } } catch(e){} setTimeout(overlayLayout,300); };
-      if(pr && pr.then){ pr.then(lock).catch(function(){}); } else lock();
-    } catch(e){}
-  }
-  function leaveImmersive(){
-    try { if(screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch(e){}
-    try { if(document.fullscreenElement && document.exitFullscreen) document.exitFullscreen(); } catch(e){}
-  }
   function stopPlayMode(){
-    leaveImmersive();
     document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay();
     try { if(started && frame){
       try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
@@ -51,23 +36,6 @@
     var turnedEmbed=false; // never rotate the player iframe: touch mapping and the gamepix consent break when it is rotated
     var portraitLandscape=!selfHosted && arE>1 && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
     if(portraitLandscape){ document.body.classList.add('rot-play'); } else { document.body.classList.remove('rot-play'); }
-    if((selfHosted && turned) || turnedEmbed){
-      // a portrait-shaped canvas on a sideways phone: turn the frame so it fills the screen
-      var top0=(cs.position==='fixed')?0:Math.max(0,stage.getBoundingClientRect().top);
-      var availW=(cs.position==='fixed')?window.innerWidth:Math.max(200,stage.clientWidth-2), availH=window.innerHeight-top0-bh-fh-8;
-      var visA=selfHosted?(1/garr):(1/arE);                       // shape on screen after the turn
-      var visH=Math.max(160,availH), visW=visH*visA;
-      if(visW>availW){ visW=availW; visH=visW/visA; }
-      fr.style.aspectRatio='auto'; fr.style.flex='0 0 auto';
-      fr.style.width=Math.round(visW)+'px'; fr.style.height=Math.round(visH)+'px';
-      if(ifr){
-        ifr.style.position='absolute'; ifr.style.left='50%'; ifr.style.top='50%'; ifr.style.right='auto'; ifr.style.bottom='auto';
-        ifr.style.width=Math.round(visH)+'px'; ifr.style.height=Math.round(visW)+'px';
-        ifr.style.transform='translate(-50%,-50%) rotate(-90deg)';
-      }
-      document.body.classList.add('rot-play');
-      return;
-    }
     fr.style.aspectRatio=''; fr.style.flex='';
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
@@ -92,14 +60,8 @@
   });
   window.addEventListener('resize', overlayLayout);
   window.addEventListener('orientationchange', function(){ setTimeout(overlayLayout,250); });
-  var cueBtn=document.getElementById('cueBtn');
-  if(cueBtn) cueBtn.addEventListener('click', function(e){ e.stopPropagation(); goImmersive(); });
   poster.addEventListener('click', start);
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
-  document.addEventListener('fullscreenchange', function(){
-    if (closeBtn) closeBtn.textContent = document.fullscreenElement ? exitLabel : closeBtn.textContent;
-    try { frame.contentWindow.postMessage({bg:'fs', on:!!document.fullscreenElement}, '*'); } catch(e){}
-  });
 })();
 
 
@@ -114,20 +76,6 @@
   } catch(e) {}
 })();
 
-(function(){
-  var b=document.getElementById('fsBtn2'); if(!b) return;
-  var box=document.getElementById('stage');
-  b.addEventListener('click', function(){
-    try{
-      if(document.fullscreenElement){ document.exitFullscreen(); return; }
-      var el=box||document.documentElement;
-      if(el.requestFullscreen) el.requestFullscreen();
-    }catch(e){}
-  });
-  document.addEventListener('fullscreenchange', function(){
-    if(document.fullscreenElement){ b.setAttribute('data-on','1'); } else { b.removeAttribute('data-on'); }
-  });
-})();
 
 (function(){
   var b=document.getElementById('muteBtn'), f=document.getElementById('gameFrame'); if(!b||!f) return;
