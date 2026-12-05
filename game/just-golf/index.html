@@ -41,6 +41,8 @@
   if(here.indexOf('/ar/')===0||here==='/ar') return;
   location.replace('/ar'+here+location.search);
 }catch(e){}})();
+
+document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('bg_engine_ok')==='1'){Array.prototype.forEach.call(document.querySelectorAll('.sz[data-cached]'),function(e){e.textContent=e.dataset.cached;});}}catch(e){}});
 </script>
 </head>
 <body data-lang="en" data-ar="https://boxgames.online/ar/game/just-golf/" data-fr="https://boxgames.online/fr/game/just-golf/">
