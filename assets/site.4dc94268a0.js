@@ -8,7 +8,15 @@
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
     if(isTouch){ if(!document.body.classList.contains('playing')){ window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); } document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
-    else { closeBtn.hidden=false; }
+    else { closeBtn.hidden=false; try{ document.documentElement.style.overflowAnchor='none'; }catch(err0){}
+      [0,60,200,420].forEach(function(t){ setTimeout(deskAlign, t); }); }
+  }
+  function deskAlign(){
+    var hdr=document.querySelector('header.hdr')||document.querySelector('header');
+    var hh=hdr?Math.round(hdr.getBoundingClientRect().height):0;
+    var top=stage.getBoundingClientRect().top;
+    if(top<hh+8){ window.scrollTo(0, Math.max(0, Math.round((window.pageYOffset||0)+top-hh-8))); }
+    layoutFrame();
   }
   function stopPlayMode(){
     document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay();
@@ -16,7 +24,7 @@
       try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
       setTimeout(function(){ try { frame.src='about:blank'; } catch(err3){} }, 30);
     } } catch(err){}
-    started=false;
+    started=false; paintLabel();
     if(poster){ poster.hidden=false; }
     if(typeof window.__playScrollY==='number'){ (function(y){ [0,60,200,420].forEach(function(t){ setTimeout(function(){ window.scrollTo(0,y); }, t); }); })(window.__playScrollY); window.__playScrollY=undefined; }
   }
@@ -64,11 +72,27 @@
   var playLabel=document.getElementById('playLabel'), ENGINE_KEY='bg_engine_ok';
   function engineSaved(){ try{ return localStorage.getItem(ENGINE_KEY)==='1'; }catch(e){ return false; } }
   function markEngine(){ try{ localStorage.setItem(ENGINE_KEY,'1'); }catch(e){} }
-  function paintLabel(){ if(playLabel && playLabel.dataset.cached && engineSaved()){ playLabel.textContent=playLabel.dataset.cached; } }
+  function paintLabel(){
+    if(!playLabel) return;
+    var d=playLabel.dataset;
+    if(engineSaved()){ if(d.cached) playLabel.textContent=d.cached; }
+    else if(started && d.loading){ playLabel.textContent=d.loading; }
+    else if(d.cost){ playLabel.textContent=d.cost; }
+  }
   paintLabel();
+  if(frame){ frame.addEventListener('load', function(){ if(started){ markEngine(); paintLabel(); } }); }
   // the size is on the play control itself and in the loading counter, so one tap goes straight in
-  poster.addEventListener('click', function(){ markEngine(); paintLabel(); start(); });
+  poster.addEventListener('click', function(){ start(); });
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
+})();
+
+
+(function(){
+  try {
+    if(localStorage.getItem('bg_engine_ok')==='1'){
+      Array.prototype.forEach.call(document.querySelectorAll('.sz[data-cached]'), function(e){ e.textContent=e.dataset.cached; });
+    }
+  } catch(e) {}
 })();
 
 
