@@ -171,6 +171,10 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 	const barFill = document.querySelector('#bar > div');
 	const pct = document.getElementById('pct');
 	const totalBytes = (GODOT_CONFIG.fileSizes['index.pck']||0) + (GODOT_CONFIG.fileSizes['../shared/index.wasm']||0);
+	// Progress events count the unpacked payload. What a phone actually downloads is
+	// index.wasm.gz (9.6 MB) plus index.pck.gz (0.2 MB), so the counter shows that number
+	// and the play button's "10 MB" pill agrees with it.
+	const WIRE_MB = 9.8;
 	let initializing = true;
 
 	function setStatusMode(mode) {
@@ -201,7 +205,7 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 				if (current > 0 && total > 0) {
 					const p = Math.min(100, Math.round(current / total * 100));
 					barFill.style.width = p + '%';
-					pct.textContent = p + '%  ·  ' + (current/1048576).toFixed(1) + ' / ' + (total/1048576).toFixed(1) + ' MB';
+					pct.textContent = p + '%  ·  ' + (p/100*WIRE_MB).toFixed(1) + ' / ' + WIRE_MB + ' MB';
 				} else {
 					barFill.style.width = '100%';
 					pct.textContent = '';
