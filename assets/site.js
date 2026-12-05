@@ -61,7 +61,17 @@
   });
   window.addEventListener('resize', overlayLayout);
   window.addEventListener('orientationchange', function(){ setTimeout(overlayLayout,250); });
-  poster.addEventListener('click', start);
+  var firstNote=document.getElementById('firstNote'), firstGo=document.getElementById('firstGo'),
+      playSize=document.getElementById('playSize'), ENGINE_KEY='bg_engine_ok';
+  function engineSaved(){ try{ return localStorage.getItem(ENGINE_KEY)==='1'; }catch(e){ return false; } }
+  function markEngine(){ try{ localStorage.setItem(ENGINE_KEY,'1'); }catch(e){} }
+  if(playSize && playSize.dataset.cached && engineSaved()){ playSize.textContent=playSize.dataset.cached; }
+  poster.addEventListener('click', function(){
+    // the shared engine is a one-time 38 MB download: say so once per browser, then never again
+    if(firstNote && !engineSaved() && firstNote.hidden){ firstNote.hidden=false; try{ firstNote.scrollIntoView({block:'center'}); }catch(e){} return; }
+    start();
+  });
+  if(firstGo){ firstGo.addEventListener('click', function(e){ e.stopPropagation(); markEngine(); if(firstNote){ firstNote.hidden=true; } start(); }); }
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
 })();
 
