@@ -118,6 +118,8 @@ function turnHint() {
   setTimeout(function () { turnhint.style.opacity = '0'; setTimeout(function () { turnhint.style.display = 'none'; }, 400); }, 2200);
 }
 let mode = 0, lastAspect = 0;
+// embedded in the portal stage (nr=1) there is no bottom bar, so the stage must not reserve one
+if (q.get('nr')) stage.style.bottom = '0px';
 function fit() {
   const _noRotQ = !!new URLSearchParams(location.search).get('nr');
   const barPx = _noRotQ ? 0 : ((window.innerWidth > window.innerHeight && window.innerHeight <= 520) ? 44 : 64);
