@@ -9,7 +9,8 @@
     if(!expandBtn) return;
     expandBtn.setAttribute('aria-pressed', on?'true':'false');
     var txt=on?(expandBtn.dataset.off||''):(expandBtn.dataset.on||'');
-    if(txt){ expandBtn.textContent=txt; expandBtn.setAttribute('aria-label',txt); expandBtn.title=txt; }
+    var lab=expandBtn.querySelector('.expand-label');
+    if(txt){ if(lab){ lab.textContent=txt; } else { expandBtn.textContent=txt; } expandBtn.setAttribute('aria-label',txt); expandBtn.title=txt; }
   }
   function setExpanded(on){
     var already=document.body.classList.contains('expanded');
