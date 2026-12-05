@@ -7,7 +7,7 @@
   function start(){
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
-    if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
+    if(isTouch){ document.body.classList.add('playing'); closeBtn.hidden=false; window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); window.scrollTo(0,0); setTimeout(overlayLayout,0); }
     else { closeBtn.hidden=false; }
   }
   function stopPlayMode(){
@@ -18,6 +18,7 @@
     } } catch(err){}
     started=false;
     if(poster){ poster.hidden=false; }
+    if(typeof window.__playScrollY==='number'){ (function(y){ setTimeout(function(){ window.scrollTo(0,y); window.__playScrollY=undefined; },0); })(window.__playScrollY); }
   }
   function layoutFrame(){
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
