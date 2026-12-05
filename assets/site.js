@@ -1,7 +1,7 @@
 (function(){
   var stage=document.getElementById('stage'); if(!stage) return;
   var frame=document.getElementById('gameFrame'), poster=document.getElementById('poster'),
-      fsBtn=document.getElementById('fsBtn'), closeBtn=document.getElementById('closeBtn'),
+      closeBtn=document.getElementById('closeBtn'),
       isTouch=window.matchMedia('(pointer: coarse)').matches, started=false;
   var exitLabel=closeBtn.textContent;
   function start(){

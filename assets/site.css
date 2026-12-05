@@ -261,7 +261,7 @@ body.playing .bnav { display:none; }
 
 /* desktop: cap the tall self-hosted stage to the viewport by deriving its width from the game ratio */
 @media (min-width:821px) {
-  .stage { width:min(100%, calc(min(64vh, 820px) * var(--garr, 1.3333))); justify-self:center; }
+  .stage { width:min(100%, calc(min(84vh, 1000px) * var(--garr, 1.3333))); justify-self:center; }
   .stage-frame { width:100%; }
 }
 
