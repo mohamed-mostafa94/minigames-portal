@@ -141,7 +141,9 @@ function fit() {
   const landscapeGame = (W > H);
   mode = 0;
   const fillLand = landscapeGame && tw > th && th <= 520 && !!new URLSearchParams(location.search).get('fill');
-  const fillPort = phone && sw <= sh;
+  // a landscape embed in a portrait box is not filled: it gets its own shape, and the page above the stage
+  // carries the turn-your-phone strip instead of a half-black stage
+  const fillPort = phone && sw <= sh && !(W > H);
   let fw, fh, aspect, fill = false;
   if (fillLand || fillPort) { fw = sw; fh = sh; aspect = fillLand ? (tw / th) : (sw / sh); fill = true; }
   else {

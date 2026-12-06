@@ -110,12 +110,15 @@
     var turnedEmbed=false; // never rotate the player iframe: touch mapping and the gamepix consent break when it is rotated
     var portraitLandscape=!selfHosted && arE>1 && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
     if(portraitLandscape){ document.body.classList.add('rot-play'); } else { document.body.classList.remove('rot-play'); }
-    fr.style.aspectRatio=''; fr.style.flex='';
+    fr.style.aspectRatio='none'; fr.style.flex=selfHosted?'':'0 0 auto'; // embeds get the box we compute; self-hosted keeps its own sizing
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
       var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;
       W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
-      if(window.__fill && !selfHosted){ W=availW; H=availH; }
+      // (a) a landscape embed in a portrait box gets the shape it actually paints, so the black band the
+      // provider letterboxes inside is not part of our page; what is left of the screen is our own background
+      // and the turn-your-phone strip above the stage already tells people how to get the big version.
+      if(window.__fill && !selfHosted && !portraitLandscape){ W=availW; H=availH; }
     } else {
       var top=stage.getBoundingClientRect().top;
       var availH=window.innerHeight-top-bh-fh-barIn-8;
