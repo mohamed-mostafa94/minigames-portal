@@ -50,7 +50,7 @@ body.nr #fsbar { display:none !important; }
 #rot { position:fixed; top:calc(10px + env(safe-area-inset-top)); left:50%; transform:translateX(-50%);
   z-index:20; display:none; padding:8px 16px; border-radius:999px; font-size:13px; white-space:nowrap;
   background:rgba(20,16,44,.88); color:#ffd9a0; border:1px solid rgba(255,202,40,.4); }
-#gload { position:fixed; left:50%; bottom:calc(8px + env(safe-area-inset-bottom)); transform:translateX(-50%); z-index:15; display:none;
+#gload { position:fixed; left:50%; bottom:calc(38px + env(safe-area-inset-bottom)); transform:translateX(-50%); z-index:15; display:none;
   align-items:center; gap:8px; padding:7px 14px; border-radius:999px; pointer-events:none;
   background:rgba(20,16,44,.86); border:1px solid rgba(255,255,255,.18); color:#fff; font-size:13px; font-weight:700; white-space:nowrap; line-height:1.2;
   box-shadow:0 6px 20px rgba(0,0,0,.4); }
@@ -194,7 +194,8 @@ if (!u || !/^https:\/\//.test(u)) {
     document.getElementById('gloadtxt').textContent = (window.__T && window.__T.load) || 'Loading…';
     gl.style.display = 'flex';
     // The pill is a courtesy for a Y8 embed that paints late, never a lid on a playable game. It sits at the
-    // bottom edge, away from the middle of the player where the menu and its Play button are, and it goes on
+    // bottom edge and lifted clear of the promo row Y8 draws along the bottom of its player, away from the
+    // middle where the menu and its Play button are, and it goes on
     // the frame's load event, on the first touch or key press, and on a 6s cap for an embed that never fires one.
     window.addEventListener('blur', () => { if (document.activeElement === frame) endGameLoad(); });
     window.addEventListener('pointerdown', endGameLoad, { once: true, passive: true });
