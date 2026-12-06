@@ -126,20 +126,20 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <p class="more-link"><a href="../../games/">Tous les jeux<span class="chev">›</span></a></p>
 <div class="article">
 <h2 class="sec">Ce qu'est Number Sums</h2>
-<p>Number Sums est un puzzle de logique avec des nombres. L'éditeur en donne la règle : le joueur doit atteindre la somme cible de chaque ligne et de chaque colonne, en sélectionnant les bonnes cases dans une grille.</p>
-<p>Le texte présente le jeu comme un défi pour l'esprit. Il tient en une idée, et le plateau la montre sans détour : des chiffres, des cibles, et des choix à faire.</p>
-<p>Sur le portail, le jeu est rangé dans la catégorie Puzzle & Brain. Le titre de la fiche est Number Sums, et le cadre est en portrait, plus haut que large.</p>
+<p>Number Sums est un puzzle de logique avec des nombres. La règle : atteindre la somme cible de chaque ligne et de chaque colonne en sélectionnant les bonnes cases dans une grille.</p>
+<p>Un défi pour l'esprit qui tient en une idée : des chiffres, des cibles, et des choix à faire.</p>
+<p>Il est rangé dans la catégorie Puzzle & Brain. Le cadre est en portrait, plus haut que large.</p>
 <p>La grille est petite, et c'est un avantage : on la lit en entier d'un seul regard, et l'on voit tout de suite quelles sommes il reste à construire.</p>
 
 <h2 class="sec">La première partie</h2>
 <p>La partie commence par un bouton Start Game, qui ouvre le niveau 1. Le niveau 1 se résout en sélectionnant huit cases pour que chaque ligne et chaque colonne atteigne sa cible.</p>
-<p>Les cibles du niveau 1 étaient, pour les lignes, 3, 9, 3 et 16, et pour les colonnes, 4, 15, 1 et 11. Ce sont aussi celles de l'image, qui montre le niveau avant toute sélection.</p>
+<p>Les cibles du niveau 1 étaient, pour les lignes, 3, 9, 3 et 16, et pour les colonnes, 4, 15, 1 et 11. Ce sont les cibles du premier niveau.</p>
 <p>Le jeu a répondu à la résolution par un message, Well Done! Puzzle solved successfully!, et par un bouton Next Puzzle. C'est la fin du niveau, et le début du suivant.</p>
 <p>La solution reste à trouver : c'est tout le plaisir du niveau.</p>
 
 <figure><img src="../../../assets/shots/number-sum-1-v1.webp" width="450" height="600" loading="lazy" alt="Capture d'écran en portrait d'un puzzle de nombres sur fond blanc : un bouton vert Back en haut à gauche, le texte Level 1 en haut à droite avec trois cœurs rouges dessous et un petit bouton vert marqué d'un point d'interrogation, les nombres 4, 15, 1 et 11 au-dessus des colonnes, les nombres 3, 9, 3 et 16 à gauche des lignes, une grille de quatre colonnes sur quatre lignes de chiffres en noir, et en bas deux boutons accolés, Select en vert et Remove en gris." style="max-width:min(450px,100%)"><figcaption>Le niveau 1, avec ses cibles en haut et à gauche et la grille de chiffres.</figcaption></figure>
-<h2 class="sec">L'écran dans le cadre</h2>
-<p>L'image montre le niveau 1, avant toute sélection. Sur un fond blanc, un bouton vert Back occupe le coin supérieur gauche. À droite, le texte Level 1 est suivi de trois cœurs rouges, et d'un petit bouton vert marqué d'un point d'interrogation.</p>
+<h2 class="sec">Ce que l'écran vous dit</h2>
+<p>Une partie commence sur le niveau 1, sans aucune case sélectionnée. Un bouton vert Back occupe le coin supérieur gauche. À droite, le texte Level 1 est suivi de trois cœurs rouges, et d'un petit bouton vert marqué d'un point d'interrogation.</p>
 <p>Au-dessus de la grille, quatre nombres sont alignés avec les colonnes : 4, 15, 1 et 11. À gauche de la grille, quatre nombres sont alignés avec les lignes : 3, 9, 3 et 16.</p>
 <p>La grille elle-même fait quatre colonnes sur quatre lignes, et chaque case porte un chiffre noir : 2, 4, 1, 7 sur la première ligne ; 7, 8, 5, 1 sur la deuxième ; 2, 8, 6, 1 sur la troisième ; 3, 7, 5, 9 sur la dernière.</p>
 <p>En bas de l'écran, deux boutons sont accolés : Select, en vert, avec une icône de crayon, et Remove, en gris, avec une icône de corbeille.</p>
@@ -151,10 +151,10 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <p>Le bouton Back et le point d'interrogation sont visibles dans les coins du haut, eux aussi sans description de leur effet.</p>
 
 <h2 class="sec">Les cibles et la grille</h2>
-<p>Les nombres qui entourent la grille sont les cibles. Ceux du haut sont ceux des colonnes, de gauche à droite : 4, 15, 1 et 11. Ceux de gauche sont ceux des lignes, de haut en bas : 3, 9, 3 et 16.</p>
-<p>Chaque case compte deux fois, une fois dans sa ligne et une fois dans sa colonne. On avance donc case par case, en vérifiant chaque somme avant de passer à la suivante.</p>
-<p>Le niveau est annoncé en haut à droite : Level 1. Juste en dessous, trois cœurs rouges sont alignés. À vous de voir ce qu'ils comptent en jouant.</p>
-<p>Chaque nombre cible dit la somme que doivent former les cases choisies de sa ligne ou de sa colonne. C'est la règle même du jeu, telle que l'éditeur l'écrit : atteindre les sommes cibles de chaque ligne et colonne.</p>
+<p>Les nombres qui entourent la grille sont les cibles. Ceux du haut sont ceux des colonnes, de gauche à droite : 4, 15, 1 et 11. Ceux de gauche sont ceux des lignes, de haut en bas : 3, 9, 3 et 16. Les quatre cibles des colonnes et les quatre cibles des lignes font le même total, 31, ce qui donne un moyen de vérifier en cours de route qu'on n'a rien oublié.</p>
+<p>Chaque case compte deux fois, une fois dans sa ligne et une fois dans sa colonne. On avance donc case par case, en vérifiant chaque somme avant de passer à la suivante. Les huit cibles doivent tomber juste ensemble : une ligne juste ne rachète pas une colonne fausse, et une case de trop fait dépasser les deux sommes qu'elle touche.</p>
+<p>Le niveau est annoncé : Level 1. Sous le numéro, trois cœurs rouges sont alignés. Le jeu ne dit pas ce qu'ils coûtent : jouez comme si chaque erreur en coûtait un.</p>
+<p>Chaque nombre cible dit la somme que doivent former les cases choisies de sa ligne ou de sa colonne. C'est la règle même du jeu : atteindre les sommes cibles de chaque ligne et de chaque colonne.</p>
 <p>Le grand écart entre les cibles, de 1 à 16, montre d'emblée que toutes les cases ne comptent pas autant : certaines lignes demandent peu de cases, d'autres davantage.</p>
 
 <h2 class="sec">Sur téléphone et sur ordinateur</h2>
@@ -169,13 +169,13 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <li><strong>Repérer les petites cibles.</strong> Une colonne à 1 ne peut contenir qu'un seul chiffre égal à 1 : c'est le point de départ le plus net du niveau.</li>
 <li><strong>Comparer lignes et colonnes.</strong> Chaque case compte deux fois, dans sa ligne et dans sa colonne : vérifiez les deux avant de choisir.</li>
 <li><strong>Viser la cible la plus grande.</strong> Une ligne à 16 appelle des chiffres élevés ; la grille en propose, comme le 9 ou le 8.</li>
-<li><strong>Garder les yeux sur les cœurs.</strong> Trois cœurs rouges sont affichés en haut à droite : l'image ne dit pas ce qu'ils comptent, alors jouez avec soin.</li>
+<li><strong>Garder les yeux sur les cœurs.</strong> Trois cœurs rouges sont affichés sous le numéro de niveau, et le jeu ne dit pas ce qu'ils coûtent : jouez avec soin.</li>
 <li><strong>Utiliser Select et Remove avec prudence.</strong> Les deux boutons du bas portent un crayon et une corbeille, et leurs noms suffisent à deviner leur sens, sans en être sûr.</li>
 </ul>
 
 <h2 class="sec">À qui il s'adresse</h2>
 <p>Number Sums s'adresse à ceux qui aiment les casse-têtes de nombres : une grille, des cibles, et le plaisir de voir toutes les sommes tomber juste en même temps.</p>
-<p>Il convient aussi à ceux qui aiment le calcul mental sans pression : aucun minuteur n'apparaît sur l'image, et la grille attend.</p>
+<p>Il convient aussi à ceux qui aiment le calcul mental sans pression : aucun minuteur n'est affiché, et la grille attend.</p>
 <p>Ceux qui cherchent un jeu d'adresse ou d'action passeront leur chemin. Ici, tout se joue dans la tête, avec un chiffre à la fois.</p>
 </div>
 <div class="faq">

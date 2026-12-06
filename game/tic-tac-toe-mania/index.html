@@ -128,20 +128,28 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <div class="article">
 <h2 class="sec">What Tic Tac Toe Mania is</h2>
 <p>Tic Tac Toe Mania is the old paper game of noughts and crosses, moved onto a phone-shaped screen. There is a grid of nine squares, two marks, and one aim: get three of your own marks in a straight line before the other side does. Nothing else is layered on top. No power-ups, no extra boards, no story.</p>
-<p>The board is drawn as three rows of three dark green tiles on a lighter green background. Marks are big and white, so you can read the whole position in half a second. The top bar shows a cross next to a small person icon, and a ring next to a monitor icon. That is the game telling you who plays which side when you face the computer: you are the person, the machine is the monitor.</p>
+<p>The board is the whole interface. There is nothing to scroll, nothing to collect and no menu between moves, which is why it works as a thing to do while you are waiting for something else.</p>
+<p>Marks are big and plain, so you can read the whole position in half a second. The game also tells you who plays which side: a cross next to a small person icon means you are the person, and a ring next to a monitor icon means the machine is the monitor.</p>
+<p>That legibility is not decoration. The game is decided by lines, and a line is easier to see when the marks are simple shapes rather than pictures.</p>
 <p>You can also hand the device to a friend and play two players on one screen. The game is built for portrait orientation, so it sits comfortably in one hand, and it plays without any gameplay music.</p>
-<figure><img  src="../../assets/shots/tic-tac-toe-mania-1-v1.webp" width="443" height="600" loading="lazy" alt="Tic Tac Toe Mania board early in a game: a white ring in the top middle square, a white cross in the center square, an hourglass with the number 31 in the top bar, and a pause button at the bottom left" style="max-width:min(443px,100%)"><figcaption>An early position: one ring on the top edge, one cross in the center, seven squares still empty.</figcaption></figure>
+<figure><img src="../../assets/shots/tic-tac-toe-mania-1-v1.webp" width="443" height="600" loading="lazy" alt="Tic Tac Toe Mania board early in a game: a white ring in the top middle square, a white cross in the center square, an hourglass with the number 31 in the top bar, and a pause button at the bottom left" style="max-width:min(443px,100%)"><figcaption>An early position: one ring on the top edge, one cross in the center, seven squares still empty.</figcaption></figure>
 <h2 class="sec">How a game of Tic Tac Toe Mania plays</h2>
 <p>You tap an empty square and your mark lands in it. That single action is the whole control scheme. On a touch screen you use a finger, on a desktop you click, and the squares are large enough that a mistap is unlikely. Once a square is filled, it stays filled, so every tap is a commitment.</p>
+<p>Every move is visible and every move is permanent. There is no hidden information and no randomness, so a loss is always something you did rather than something the game did to you.</p>
+<p>There is nothing to learn before the first move, which is the whole reason the game has survived on paper for so long. The rules fit in a sentence and the board is small enough to see at once, so the first game and the hundredth are the same game.</p>
 <p>Then the other side answers. Against the computer, the reply comes from the machine. In the two-player mode, your friend takes the same device and taps a square of their own. Marks alternate until someone completes a line of three or all nine squares are full.</p>
-<p>The frame above shows a typical early moment. A ring sits in the top middle square and a cross sits in the center square, which is drawn slightly darker than the empty tiles around it. Seven squares are open. In the top bar an hourglass icon sits above the number 31. A round pause button waits in the bottom left corner if you need to step away.</p>
+<p>Against the computer the interesting question is whether it blocks. A machine that only takes the obvious line is easy to beat with a corner, and a machine that blocks properly turns every game into a draw, which is the honest state of noughts and crosses between two players who know it.</p>
+<p>An early position is one mark each and seven squares still open, which is the point where the game stops being about taking squares and starts being about which lines you are threatening. An hourglass in the top bar carries a number, and a pause button is there if you need to step away.</p>
+<p>By the fourth move the board is usually decided. Two careful players will see the draw coming and two careless ones will not, and the gap between those two outcomes is the whole game.</p>
 <p>A full game is short. With nine squares and one mark per turn, there are never more than nine moves in total, so a round takes about as long as it takes to say it out loud. That is part of the appeal: you can lose, shrug, and start another before your coffee cools.</p>
-<h2 class="sec">Tips that actually help</h2>
+<p>The draw is the common result, and that is not a failure of the game. With nine squares and perfect play on both sides nobody wins, so the contest is really about who slips first, which is why the two-player mode on one device is more interesting than it sounds.</p>
+<h2 class="sec">Playing it well</h2>
 <ul><li><strong>Take the center when it is free.</strong> The middle square sits on four possible lines, more than any other, so a cross there already threatens in every direction.</li><li><strong>Check both sides before you move.</strong> Look for your own two-in-a-row first, then for the opponent's. Blocking a line costs you a turn, so make sure it is the line that matters.</li><li><strong>Build two threats at once.</strong> A single line is easy to block. Place a mark so that it joins two lines that each hold one of your marks, and the opponent can only stop one of them.</li><li><strong>Use corners as a second choice.</strong> If the center is gone, a corner sits on three lines. Edge squares, the middle of each side, sit on only two and are weaker.</li></ul>
 <h2 class="sec">Who it suits</h2>
 <p>This is a good fit if you want a game that needs no learning. A child who knows the paper version already knows this one, and an adult can finish a round in a queue or between two tasks. The two-player mode on a single device is the simplest way to settle a small argument or pass a few minutes with someone sitting next to you.</p>
-<p>It is a poor fit if you want depth or progression. Noughts and crosses has few positions, and once you know the center-and-corner habits, most games between careful players end level. There are no levels to unlock and no scores to chase on screen, so the pleasure is in the quick contest itself. If you want a longer thinking game in the same family, a connect-four board or chess asks far more of you.</p>
-</div>
+<p>It is also the rare game that a child and an adult can play as equals after five minutes, because there is no content to be ahead on and no reflexes to lose.</p>
+<p>It is a poor fit if you want depth or progression. Noughts and crosses has few positions, and once you know the center-and-corner habits, most games between careful players end level. There are no levels to unlock and no scores to chase, so the pleasure is in the quick contest itself.</p>
+<p>What it does have is replayability of a narrow kind: the positions are few, but they come up fast, and a round costs nothing but the time it takes to tap four squares.</p>
 <h2 class="sec">How to play</h2>
 <h3>On desktop</h3>
 <ul>
@@ -151,6 +159,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <ul>
   <li>Touch screens work the same way: tap with your finger.</li>
 </ul>
+
 <h2 class="sec">Frequently asked questions</h2>
 <div class="faq">
   <details>
