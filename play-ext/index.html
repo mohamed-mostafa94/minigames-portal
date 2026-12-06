@@ -117,6 +117,7 @@ const rot = document.getElementById('rot');
 const fsbar = document.getElementById('fsbar');
 const fsbtn = document.getElementById('fsbtn');
 const turnhint = document.getElementById('turnhint');
+let hintShown = false;
 function turnHint() {
   if (!turnhint || hintShown) return;
   hintShown = true;
@@ -142,8 +143,10 @@ function fit() {
   // A scaled iframe shrinks the provider's own consent gate ("OK, PLAY NOW!") and puts its tap target
   // and its hit-test position in different places, which is what stopped GamePix games starting on phones.
   const phone = Math.min(tw, th) <= 520;
-  const fillMode = (landscapeGame && tw > th && th <= 520 && !!new URLSearchParams(location.search).get('fill')) || (phone && !mode);
+  const rotatedPhone = phone && mode === 90;
+  const fillMode = (landscapeGame && tw > th && th <= 520 && !!new URLSearchParams(location.search).get('fill')) || (phone && (!mode || mode === 90));
   if (fillMode) mode = 0;
+  if (rotatedPhone) turnHint();
   const aspect = fillMode ? (tw / th) : (mode ? (H / W) : (W / H));
   if (Math.abs(aspect - lastAspect) > 0.001) {
     lastAspect = aspect;
