@@ -190,8 +190,10 @@
 
 /* Hero stage takes the poster's own aspect ratio. The poster is an <img> on the
    page, so its real shape is knowable without any provider metadata: read the
-   image, fall back to a plain 4:3 frame when there is no usable image. This also
-   carries the landscape reserve fix, which counts the header above the stage. */
+   image, fall back to a plain 4:3 frame when there is no usable image.
+   The sideways-phone reserve is gated on the rotation cue: a page that shows
+   the upright gate keeps the smaller reserve (room for the cue and the h1 under
+   it), a page with no gate drops it and lets the frame use the fold. */
 (function(){
   var stage=document.getElementById('stage'); if(!stage) return;
   var frame=stage.querySelector('.stage-frame');
@@ -201,7 +203,9 @@
     var s=document.createElement('style');
     s.textContent='.stage-frame{aspect-ratio:var(--gpos,4/3)}'
       +'@media (min-width:821px){.stage{width:min(100%,calc(min(84vh,1000px) * var(--gposr,var(--garr,1.3333)))))}}'
-      +'@media (orientation:landscape) and (max-height:520px){body:has(.layout) .stage-frame{height:calc(100vh - 235px);height:calc(100dvh - 235px)}}';
+      +'@media (orientation:landscape) and (max-height:520px){'
+      +'body:has(.layout) .stage-frame{height:calc(100vh - 173px);height:calc(100dvh - 173px)}'
+      +'body:has(.layout) .stage:has(.up-cue) .stage-frame{height:calc(100vh - 235px);height:calc(100dvh - 235px)}}';
     document.head.appendChild(s);
   }catch(e){}
   function apply(){
