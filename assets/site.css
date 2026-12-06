@@ -25,6 +25,8 @@ a { color:#ffb08a; }
 .stage-frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; display:block; }
 .poster { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; cursor:pointer; border:0; width:100%; background-color:#0d0724; color:var(--txt); font-family:inherit; overflow:hidden; }
 .poster-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+/* portrait titles: the identifying part of the frame is the bins/HUD at the bottom, so frame the poster there */
+.stage-port .poster-bg { top:0; bottom:auto; height:60%; object-fit:cover; object-position:50% 100%; }
 .poster-veil { position:absolute; inset:0; background:linear-gradient(rgba(13,7,36,.45),rgba(13,7,36,.82)); }
 .poster .play-circle, .poster .play-label, .poster .play-sub { position:relative; z-index:1; }
 .poster .play-circle { width:76px; height:76px; border-radius:50%; background:var(--acc); display:flex; align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(255,122,69,.5); transition:transform .15s; }
