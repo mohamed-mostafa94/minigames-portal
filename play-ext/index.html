@@ -26,6 +26,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 #stage { position:fixed; top:0; left:0; right:0; bottom:var(--bar); overflow:hidden; display:none; background:#0d0b1e;
   align-items:center; justify-content:center; }
 #frame { position:static; flex:0 0 auto; border:0; transform-origin:center center; background:#0d0b1e; }
+#frame.fx { position:absolute; left:50%; top:50%; transform-origin:50% 50%; }
 body.nr #fsbar { display:none !important; }
 #fsbar { position:fixed; left:0; right:0; bottom:0; min-height:var(--bar); padding:6px 0; box-sizing:border-box; z-index:20;
   display:none; align-items:center; justify-content:center; gap:10px;
@@ -111,8 +112,11 @@ const u = q.get('u');
 const t = q.get('t');
 // native game resolution, passed by the portal; sane default for landscape games
 const W = parseInt(q.get('w')) || 960, H = parseInt(q.get('h')) || 641;
+// fx=1 from the portal: this provider's player has a fixed minimum layout box and must be scaled, not cropped
+const FX = !!q.get('fx');
 if (t) { document.getElementById('gname').textContent = t; document.title = t; }
 const frame = document.getElementById('frame');
+if (FX) frame.classList.add('fx');
 const stage = document.getElementById('stage');
 const rot = document.getElementById('rot');
 const fsbar = document.getElementById('fsbar');
@@ -130,9 +134,8 @@ let mode = 0, lastAspect = 0;
 // embedded in the portal stage (nr=1) there is no bottom bar, so the stage must not reserve one
 if (q.get('nr')) { stage.style.bottom = '0px'; document.body.classList.add('nr'); }
 function fit() {
-  // Never rotate and never scale the embed: a transform moves the provider's tap targets away from where
-  // they are painted, and a provider that gets a portrait box for a landscape game (or the reverse) turns
-  // its own content sideways. Give the embed a real box of the game's own shape and let it lay out natively.
+  // Never rotate the embed: a provider that gets a portrait box for a landscape game (or the reverse)
+  // turns its own content sideways. Give the embed a real box of the game's own shape instead.
   const barPx = (q.get('nr') || (window.innerWidth > window.innerHeight && window.innerHeight <= 520)) ? 0 : 64;
   const sw = window.innerWidth, sh = window.innerHeight - barPx;
   let tw = window.innerWidth, th = window.innerHeight;
@@ -140,6 +143,21 @@ function fit() {
   const phone = Math.min(tw, th) <= 520;
   const landscapeGame = (W > H);
   mode = 0;
+  if (FX) {
+    // A fixed-layout provider (Y8) lays its player out at a minimum box of its own and clips anything
+    // smaller, so the frame gets that exact box and the whole box is scaled down to fit the space and
+    // centred, with the stage colour letterboxing it. Scaling the frame keeps every tap where it is
+    // painted; cropping it is what hid the menu buttons.
+    const k = Math.min(sw / W, sh / H, 1);
+    frame.style.width = W + 'px'; frame.style.height = H + 'px';
+    frame.style.transform = 'translate(-50%,-50%) scale(' + k.toFixed(4) + ')';
+    if (Math.abs(W / H - lastAspect) > 0.001) {
+      lastAspect = W / H;
+      try { parent.postMessage({ bg: 'aspect', a: W / H, mode: 0, fill: false }, '*'); } catch (e) {}
+    }
+    rot.style.display = 'none';
+    return;
+  }
   const fillLand = landscapeGame && tw > th && th <= 520 && !!new URLSearchParams(location.search).get('fill');
   // a landscape embed in a portrait box is not filled: it gets its own shape, and the page above the stage
   // carries the turn-your-phone strip instead of a half-black stage
