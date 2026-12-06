@@ -173,8 +173,13 @@ if (!u || !/^https:\/\//.test(u)) {
     if (!/(^|\.)y8\.com$/.test(host) || glDone || !gl) return;
     document.getElementById('gloadtxt').textContent = (window.__T && window.__T.gl) || 'Loading the game…';
     gl.style.display = 'flex';
+    // The pill is a courtesy for a Y8 embed that paints late, never a lid on a playable game:
+    // it goes away on the first touch or key press, two seconds after the frame loads, and on a hard 10s cap.
     window.addEventListener('blur', () => { if (document.activeElement === frame) endGameLoad(); });
-    setTimeout(endGameLoad, 60000);
+    window.addEventListener('pointerdown', endGameLoad, { once: true, passive: true });
+    window.addEventListener('keydown', endGameLoad, { once: true });
+    frame.addEventListener('load', () => setTimeout(endGameLoad, 2000), { once: true });
+    setTimeout(endGameLoad, 10000);
   };
   const show = () => { if (shown) return; shown = true;
     stage.style.display = 'flex';
