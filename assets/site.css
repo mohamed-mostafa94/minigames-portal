@@ -472,3 +472,6 @@ body.expanded .expand-btn{background:rgba(255,255,255,.14)}
 @media (orientation:landscape) and (max-height:560px) and (prefers-reduced-motion:reduce){
   body.playing .up-cue { animation-duration:.01s; }
 }
+
+.article figure.portrait{max-width:320px;margin-left:auto;margin-right:auto}
+.article figure.portrait img{width:100%}
