@@ -50,11 +50,11 @@ body.nr #fsbar { display:none !important; }
 #rot { position:fixed; top:calc(10px + env(safe-area-inset-top)); left:50%; transform:translateX(-50%);
   z-index:20; display:none; padding:8px 16px; border-radius:999px; font-size:13px; white-space:nowrap;
   background:rgba(20,16,44,.88); color:#ffd9a0; border:1px solid rgba(255,202,40,.4); }
-#gload { position:fixed; left:50%; top:50%; transform:translate(-50%,-50%); z-index:15; display:none;
-  align-items:center; gap:12px; padding:12px 20px; border-radius:999px; pointer-events:none;
-  background:rgba(20,16,44,.9); border:1px solid rgba(255,255,255,.18); color:#fff; font-size:15px; font-weight:700; white-space:nowrap; line-height:1.2;
-  box-shadow:0 10px 30px rgba(0,0,0,.45); }
-#gload i { width:20px; height:20px; border-radius:50%; border:3px solid rgba(255,255,255,.25); border-top-color:#FFCA28;
+#gload { position:fixed; left:50%; bottom:calc(8px + env(safe-area-inset-bottom)); transform:translateX(-50%); z-index:15; display:none;
+  align-items:center; gap:8px; padding:7px 14px; border-radius:999px; pointer-events:none;
+  background:rgba(20,16,44,.86); border:1px solid rgba(255,255,255,.18); color:#fff; font-size:13px; font-weight:700; white-space:nowrap; line-height:1.2;
+  box-shadow:0 6px 20px rgba(0,0,0,.4); }
+#gload i { width:14px; height:14px; border-radius:50%; border:2px solid rgba(255,255,255,.25); border-top-color:#FFCA28;
   animation:gspin .8s linear infinite; flex:0 0 auto; }
 @keyframes gspin { to { transform:rotate(360deg); } }
 #err { display:none; max-width:420px; margin:0 2rem; padding:1rem; text-align:center;
@@ -191,15 +191,16 @@ if (!u || !/^https:\/\//.test(u)) {
   const startGameLoad = () => {
     let host = ''; try { host = new URL(decodeURIComponent(u)).hostname; } catch (e) {}
     if (!/(^|\.)y8\.com$/.test(host) || glDone || !gl) return;
-    document.getElementById('gloadtxt').textContent = (window.__T && window.__T.gl) || 'Loading the game…';
+    document.getElementById('gloadtxt').textContent = (window.__T && window.__T.load) || 'Loading…';
     gl.style.display = 'flex';
-    // The pill is a courtesy for a Y8 embed that paints late, never a lid on a playable game:
-    // it goes away on the first touch or key press, two seconds after the frame loads, and on a hard 10s cap.
+    // The pill is a courtesy for a Y8 embed that paints late, never a lid on a playable game. It sits at the
+    // bottom edge, away from the middle of the player where the menu and its Play button are, and it goes on
+    // the frame's load event, on the first touch or key press, and on a 6s cap for an embed that never fires one.
     window.addEventListener('blur', () => { if (document.activeElement === frame) endGameLoad(); });
     window.addEventListener('pointerdown', endGameLoad, { once: true, passive: true });
     window.addEventListener('keydown', endGameLoad, { once: true });
-    frame.addEventListener('load', () => setTimeout(endGameLoad, 2000), { once: true });
-    setTimeout(endGameLoad, 10000);
+    frame.addEventListener('load', () => setTimeout(endGameLoad, 900), { once: true });
+    setTimeout(endGameLoad, 6000);
   };
   const show = () => { if (shown) return; shown = true;
     stage.style.display = 'flex';
