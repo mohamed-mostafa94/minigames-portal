@@ -16,3 +16,10 @@
 
 /play/*
   Cache-Control: public, max-age=0, must-revalidate
+
+# app installers: Android package type, short cache so a replaced build is picked up,
+# and kept out of search results. Nothing links here until a build is actually published.
+/downloads/*
+  Content-Type: application/vnd.android.package-archive
+  Cache-Control: public, max-age=300, must-revalidate
+  X-Robots-Tag: noindex, nofollow
