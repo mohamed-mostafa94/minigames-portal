@@ -128,38 +128,32 @@ function turnHint() {
 }
 let mode = 0, lastAspect = 0;
 // embedded in the portal stage (nr=1) there is no bottom bar, so the stage must not reserve one
-if (q.get('nr')) stage.style.bottom = '0px';
+if (q.get('nr')) { stage.style.bottom = '0px'; fsbar.style.setProperty('display', 'none', 'important'); }
 function fit() {
-  const barPx = (window.innerWidth > window.innerHeight && window.innerHeight <= 520) ? 0 : 64;
+  // Never rotate and never scale the embed: a transform moves the provider's tap targets away from where
+  // they are painted, and a provider that gets a portrait box for a landscape game (or the reverse) turns
+  // its own content sideways. Give the embed a real box of the game's own shape and let it lay out natively.
+  const barPx = (q.get('nr') || (window.innerWidth > window.innerHeight && window.innerHeight <= 520)) ? 0 : 64;
   const sw = window.innerWidth, sh = window.innerHeight - barPx;
-  const landscapeGame = (W > H);
-  const screenLandscape = sw > sh;
-  mode = 0;
-  if (landscapeGame && !screenLandscape) mode = 90;
-  else if (!landscapeGame && screenLandscape) mode = -90;
   let tw = window.innerWidth, th = window.innerHeight;
   try { if (window.parent !== window) { tw = parent.innerWidth; th = parent.innerHeight; } } catch (e) {}
-  // Phone-width portrait play: give the embed the real viewport instead of scaling a fixed canvas.
-  // A scaled iframe shrinks the provider's own consent gate ("OK, PLAY NOW!") and puts its tap target
-  // and its hit-test position in different places, which is what stopped GamePix games starting on phones.
   const phone = Math.min(tw, th) <= 520;
-  const rotatedPhone = phone && mode === 90;
-  const fillMode = (landscapeGame && tw > th && th <= 520 && !!new URLSearchParams(location.search).get('fill')) || (phone && (!mode || mode === 90));
-  if (fillMode) mode = 0;
-  if (rotatedPhone) turnHint();
-  const aspect = fillMode ? (tw / th) : (mode ? (H / W) : (W / H));
+  const landscapeGame = (W > H);
+  mode = 0;
+  const fillLand = landscapeGame && tw > th && th <= 520 && !!new URLSearchParams(location.search).get('fill');
+  const fillPort = phone && sw <= sh;
+  let fw, fh, aspect, fill = false;
+  if (fillLand || fillPort) { fw = sw; fh = sh; aspect = fillLand ? (tw / th) : (sw / sh); fill = true; }
+  else {
+    const s = Math.min(sw / W, sh / H);
+    fw = Math.floor(W * s); fh = Math.floor(H * s); aspect = W / H;
+  }
   if (Math.abs(aspect - lastAspect) > 0.001) {
     lastAspect = aspect;
-    try { parent.postMessage({ bg: 'aspect', a: aspect, mode: mode }, '*'); } catch (e) {}
+    try { parent.postMessage({ bg: 'aspect', a: aspect, mode: 0, fill: fillPort }, '*'); } catch (e) {}
   }
-  if (fillMode) {
-    frame.style.width = sw + 'px'; frame.style.height = sh + 'px'; frame.style.transform = 'none';
-  } else {
-  const s = mode ? Math.min(sw / H, sh / W) : Math.min(sw / W, sh / H);
-  frame.style.width = W + 'px';
-  frame.style.height = H + 'px';
-  frame.style.transform = (mode ? 'rotate(' + mode + 'deg) ' : '') + 'scale(' + s + ')';
-  }
+  frame.style.width = fw + 'px'; frame.style.height = fh + 'px'; frame.style.transform = 'none';
+  if (fillPort && landscapeGame) turnHint();
   rot.style.display = 'none';
 }
 var backbtn = document.getElementById('backbtn');
