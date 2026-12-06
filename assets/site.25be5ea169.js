@@ -200,12 +200,13 @@
   var img=stage.querySelector('.poster-bg');
   if(!frame||!img) return;
   try{
+    var css='.stage-frame{aspect-ratio:var(--gpos,4/3)}';
+    css+='@media (orientation:landscape) and (max-height:520px){';
+    css+='body:has(.layout) .stage-frame{height:calc(100vh - 173px);height:calc(100dvh - 173px)}';
+    css+='body:has(.layout) .stage:has(.up-cue) .stage-frame{height:calc(100vh - 235px);height:calc(100dvh - 235px)}';
+    css+='}';
     var s=document.createElement('style');
-    s.textContent='.stage-frame{aspect-ratio:var(--gpos,4/3)}'
-      +'@media (min-width:821px){.stage{width:min(100%,calc(min(84vh,1000px) * var(--gposr,var(--garr,1.3333)))))}}'
-      +'@media (orientation:landscape) and (max-height:520px){'
-      +'body:has(.layout) .stage-frame{height:calc(100vh - 173px);height:calc(100dvh - 173px)}'
-      +'body:has(.layout) .stage:has(.up-cue) .stage-frame{height:calc(100vh - 235px);height:calc(100dvh - 235px)}}';
+    s.textContent=css;
     document.head.appendChild(s);
   }catch(e){}
   function apply(){
