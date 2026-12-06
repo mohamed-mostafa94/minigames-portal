@@ -348,6 +348,13 @@ html[lang="ar"] body, html[lang="ar"] button, html[lang="ar"] input, html[lang="
 body.playing .turn-cue { display:none !important; }
 body.playing.rot-play .turn-cue { display:flex !important; position:relative; z-index:5; font-weight:600; background:rgba(255,122,69,.16); color:var(--txt); border-bottom:1px solid var(--line); }
 @media (orientation:landscape) { .turn-cue { display:none !important; } }
+/* portrait games on a sideways phone: say so above the stage, before the embed paints */
+.up-cue { display:none; }
+@media (orientation:landscape) and (max-height:560px) {
+  .up-cue { display:flex; align-items:center; justify-content:center; gap:8px; margin:0; padding:10px 12px;
+    background:rgba(255,202,40,.12); border-bottom:1px solid rgba(255,202,40,.4); color:#ffd9a0;
+    font-size:14px; font-weight:700; text-align:center; line-height:1.35; }
+}
 
 .mute-btn { padding:6px 11px; margin-inline-start:auto; margin-inline-end:8px; line-height:1; }
 .mute-btn[aria-pressed="true"] { opacity:.7; }
