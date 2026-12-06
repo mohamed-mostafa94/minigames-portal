@@ -26,6 +26,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 #stage { position:fixed; top:0; left:0; right:0; bottom:var(--bar); overflow:hidden; display:none; background:#0d0b1e;
   align-items:center; justify-content:center; }
 #frame { position:static; flex:0 0 auto; border:0; transform-origin:center center; background:#0d0b1e; }
+body.nr #fsbar { display:none !important; }
 #fsbar { position:fixed; left:0; right:0; bottom:0; min-height:var(--bar); padding:6px 0; box-sizing:border-box; z-index:20;
   display:none; align-items:center; justify-content:center; gap:10px;
   background:#14102c; border-top:1px solid rgba(255,255,255,.08); }
@@ -87,7 +88,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   document.addEventListener('DOMContentLoaded', function(){
     var set = function(id, val){ var el = document.getElementById(id); if (el) el.textContent = val; };
     set('loadtxt', T.load); set('hint', T.hint); set('err', T.err);
-    set('rot', T.rot); set('fsbtn', T.fs);
+    set('rot', T.rot);
   });
 })();
 </script>
@@ -103,7 +104,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
 <div id="gload"><i></i><span id="gloadtxt"></span></div>
 <div id="rot"></div>
 <div id="turnhint"></div>
-<div id="fsbar"><button id="backbtn" type="button">&#8592;</button><button id="fsbtn" type="button"></button></div>
+<div id="fsbar"><button id="backbtn" type="button">&#8592;</button></div>
 <script>
 const q = new URLSearchParams(location.search);
 const u = q.get('u');
@@ -115,7 +116,6 @@ const frame = document.getElementById('frame');
 const stage = document.getElementById('stage');
 const rot = document.getElementById('rot');
 const fsbar = document.getElementById('fsbar');
-const fsbtn = document.getElementById('fsbtn');
 const turnhint = document.getElementById('turnhint');
 let hintShown = false;
 function turnHint() {
@@ -128,7 +128,7 @@ function turnHint() {
 }
 let mode = 0, lastAspect = 0;
 // embedded in the portal stage (nr=1) there is no bottom bar, so the stage must not reserve one
-if (q.get('nr')) { stage.style.bottom = '0px'; fsbar.style.setProperty('display', 'none', 'important'); }
+if (q.get('nr')) { stage.style.bottom = '0px'; document.body.classList.add('nr'); }
 function fit() {
   // Never rotate and never scale the embed: a transform moves the provider's tap targets away from where
   // they are painted, and a provider that gets a portrait box for a landscape game (or the reverse) turns
@@ -188,19 +188,7 @@ if (!u || !/^https:\/\//.test(u)) {
 }
 window.addEventListener('message', function (e) {
   var d = e.data; if (!d || d.bg !== 'fs') return;
-  var b = document.getElementById('fsbtn'); if (b) b.style.display = d.on ? 'none' : '';
 });
-fsbtn.addEventListener('click', async () => {
-  try {
-    if (document.fullscreenElement) { await document.exitFullscreen(); return; }
-    await document.documentElement.requestFullscreen();
-    if (W > H && screen.orientation && screen.orientation.lock) {
-      try { await screen.orientation.lock('landscape'); } catch (e) {}
-    }
-  } catch (e) {}
-  setTimeout(fit, 300);
-});
-document.addEventListener('fullscreenchange', () => setTimeout(fit, 300));
 fit();
 </script>
 </body>
