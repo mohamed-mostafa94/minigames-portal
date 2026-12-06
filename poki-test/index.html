@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Poki embed test (scratch)</title>
+<style>body{margin:0;background:#111;color:#ddd;font:14px sans-serif}#f{display:block;width:100%;height:calc(100vh - 28px);border:0}p{margin:0;padding:6px 10px}</style></head>
+<body><p id="m">scratch test, not linked from the site</p>
+<iframe id="f" allow="autoplay; fullscreen; gamepad; keyboard-map; xr-spatial-tracking" allowfullscreen></iframe>
+<script>
+var v=new URLSearchParams(location.search).get('v')||'A';
+var U={A:"https://games.poki.com/5dd312fa-015f-11ea-ad56-9cb6d0d995f7",B:"https://games.poki.com/5dd312fa-015f-11ea-ad56-9cb6d0d995f7?tag=pg-1de3476cfbd7e6f9bff196d317131d580efa88fe&site_id=3&iso_lang=en&country=US&poki_url=https://poki.com/en/g/subway-surfers&hoist=yes&nonPersonalized=n&cloudsavegames=n&familyFriendly=n&device=desktop&categories=3,4,6,9,93,103,228,903,929,1140,1185,1190,1193&special_condition=landing&bot=1",C:"https://poki.com/en/g/subway-surfers"};
+document.getElementById('m').textContent='scratch test variant '+v;
+document.getElementById('f').src=U[v];
+</script></body></html>
