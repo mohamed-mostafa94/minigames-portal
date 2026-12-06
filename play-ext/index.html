@@ -138,7 +138,11 @@ function fit() {
   else if (!landscapeGame && screenLandscape) mode = -90;
   let tw = window.innerWidth, th = window.innerHeight;
   try { if (window.parent !== window) { tw = parent.innerWidth; th = parent.innerHeight; } } catch (e) {}
-  const fillMode = landscapeGame && tw > th && th <= 520 && !!new URLSearchParams(location.search).get('fill');
+  // Phone-width portrait play: give the embed the real viewport instead of scaling a fixed canvas.
+  // A scaled iframe shrinks the provider's own consent gate ("OK, PLAY NOW!") and puts its tap target
+  // and its hit-test position in different places, which is what stopped GamePix games starting on phones.
+  const phone = Math.min(tw, th) <= 520;
+  const fillMode = (landscapeGame && tw > th && th <= 520 && !!new URLSearchParams(location.search).get('fill')) || (phone && !mode);
   if (fillMode) mode = 0;
   const aspect = fillMode ? (tw / th) : (mode ? (H / W) : (W / H));
   if (Math.abs(aspect - lastAspect) > 0.001) {
