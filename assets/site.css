@@ -459,3 +459,16 @@ body.expanded .expand-btn{background:rgba(255,255,255,.14)}
   body.playing .stage .up-cue, body.playing .stage .turn-cue { flex:0 0 auto; }
   body.playing .stage-frame { flex:1 1 auto; min-height:0; height:auto; margin:0; }
 }
+/* the sideways hint has said its piece once play starts: fade and collapse it a second in,
+   and the stage frame takes the height back. Hiding is safe because the frame shrinks to fit. */
+@media (orientation:landscape) and (max-height:560px){
+  body.playing .up-cue { overflow:hidden; animation:cue-out .3s ease .9s forwards; }
+  @keyframes cue-out {
+    from { max-height:80px; opacity:1; }
+    to   { max-height:0; opacity:0; padding-block:0; border-bottom-width:0; }
+  }
+}
+
+@media (orientation:landscape) and (max-height:560px) and (prefers-reduced-motion:reduce){
+  body.playing .up-cue { animation-duration:.01s; }
+}
