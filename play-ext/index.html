@@ -44,6 +44,11 @@ body.nr #fsbar { display:none !important; }
   padding:12px 18px; border-radius:14px; background:rgba(20,16,44,.93); color:#ffd9a0;
   border:1px solid rgba(255,202,40,.45); font-size:15px; font-weight:700; text-align:center;
   opacity:0; transition:opacity .35s; pointer-events:none; max-width:76vw; }
+#upright { position:fixed; inset:0; z-index:40; display:none; flex-direction:column; align-items:center; justify-content:center;
+  gap:16px; padding:24px; text-align:center; background:rgba(13,11,30,.93); }
+#upright p { margin:0; color:#ffd9a0; font-size:17px; font-weight:800; line-height:1.6; max-width:78vw; }
+#upright button { padding:9px 18px; border-radius:999px; border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.1); color:#fff; font:inherit; font-size:14px; font-weight:700; cursor:pointer; }
 #backbtn { display:flex; align-items:center; justify-content:center; width:44px; height:36px; border-radius:999px;
   background:rgba(255,255,255,.1); color:#fff; font-size:17px; font-weight:700; cursor:pointer;
   border:1px solid rgba(255,255,255,.22); font-family:inherit; }
@@ -73,17 +78,23 @@ body.nr #fsbar { display:none !important; }
          err:'This game is not opening right now. Try again in a moment.',
          rot:'Rotate your phone for a better view', fs:'⛶ Fullscreen',
          land:'↻ Play landscape', port:'↕ Portrait',
-         turn:'Turn your phone sideways to play bigger'},
+         turn:'Turn your phone sideways to play bigger',
+         up:'This game is built for a phone held upright. Turn your phone to play it properly.',
+         upd:'Play anyway'},
     ar: {gl:'جارٍ تحميل اللعبة…', load:'جارٍ التحميل…', hint:'التحميل الأول يستغرق لحظات، وبعدها تفتح اللعبة بسرعة.',
          err:'اللعبة لا تعمل الآن. حاول مرة أخرى بعد قليل.',
          rot:'أدر الهاتف أفقيًا لتحصل على عرض أفضل', fs:'⛶ ملء الشاشة',
          land:'↻ العرض الأفقي', port:'↕ العرض الرأسي',
-         turn:'أدر هاتفك إلى الوضع الأفقي لتلعب بشاشة أكبر'},
+         turn:'أدر هاتفك إلى الوضع الأفقي لتلعب بشاشة أكبر',
+         up:'هذه اللعبة مصمّمة لهاتف ممسوك عمودياً. أدر هاتفك لتلعبها كما ينبغي.',
+         upd:'العب على أي حال'},
     fr: {gl:'Chargement du jeu…', load:'Chargement…', hint:"Le premier chargement prend un instant, ensuite le jeu s'ouvre vite.",
          err:'Ce jeu ne se lance pas pour le moment. Réessayez dans un instant.',
          rot:'Tournez le téléphone pour une meilleure vue', fs:'⛶ Plein écran',
          land:'↻ Paysage', port:'↕ Portrait',
-         turn:"Tourne le téléphone à l'horizontale pour jouer plus grand"}
+         turn:"Tourne le téléphone à l'horizontale pour jouer plus grand",
+         up:"Ce jeu est fait pour un téléphone tenu à la verticale. Tournez votre téléphone pour y jouer correctement.",
+         upd:"Jouer quand même"}
   }[L];
   window.__T = T;
   document.addEventListener('DOMContentLoaded', function(){
@@ -105,6 +116,7 @@ body.nr #fsbar { display:none !important; }
 <div id="gload"><i></i><span id="gloadtxt"></span></div>
 <div id="rot"></div>
 <div id="turnhint"></div>
+<div id="upright"><p id="uptxt"></p><button id="upbtn" type="button"></button></div>
 <div id="fsbar"><button id="backbtn" type="button">&#8592;</button></div>
 <script>
 const q = new URLSearchParams(location.search);
@@ -122,6 +134,21 @@ const rot = document.getElementById('rot');
 const fsbar = document.getElementById('fsbar');
 const turnhint = document.getElementById('turnhint');
 let hintShown = false;
+let upDismissed = false;
+function setUpright(on) {
+  const el = document.getElementById('upright');
+  if (!el) return;
+  if (on) {
+    const p = document.getElementById('uptxt'), b = document.getElementById('upbtn');
+    if (p) p.textContent = (window.__T && window.__T.up) || 'This game is built for a phone held upright.';
+    if (b) b.textContent = (window.__T && window.__T.upd) || 'Play anyway';
+    el.style.display = 'flex';
+  } else { el.style.display = 'none'; }
+}
+(function () {
+  const b = document.getElementById('upbtn');
+  if (b) b.addEventListener('click', function () { upDismissed = true; setUpright(false); });
+})();
 function turnHint() {
   if (!turnhint || hintShown) return;
   hintShown = true;
@@ -142,6 +169,10 @@ function fit() {
   try { if (window.parent !== window) { tw = parent.innerWidth; th = parent.innerHeight; } } catch (e) {}
   const phone = Math.min(tw, th) <= 520;
   const landscapeGame = (W > H);
+  // A portrait game in a sideways phone window can only be a postage stamp, so offer the upright
+  // prompt instead of shrinking it into a box too small to play. Dismissible for anyone who wants it.
+  const sidewaysPhone = tw > th && th <= 520;
+  setUpright((H > W) && sidewaysPhone && !upDismissed);
   mode = 0;
   if (FX) {
     // A fixed-layout provider (Y8) lays its player out at a minimum box of its own and clips anything
