@@ -886,9 +886,14 @@ def build(slug, lang, dry=False):
     ctrl_card = ""
     if rec["controls"]:
         label = controls_label(rec, li)
-        ctrl_card = ('\n    <div class="info-card">\n      <h2>%s</h2>\n      '
-                     '<div class="ctrl"><span>%s</span><span>%s</span></div>\n    </div>'
-                     % (h_controls, icon_for(label), label))
+        rows_ctrl = ('<div class="ctrl"><span>%s</span><span>%s</span></div>' % (icon_for(label), label))
+        # what the gesture does is the page's own copy; the inputs it names come from the record
+        if spec.get("control2"):
+            second = spec["control2"][li]
+            rows_ctrl += ('\n      <div class="ctrl"><span>%s</span><span>%s</span></div>'
+                          % (icon_for(second), second))
+        ctrl_card = ('\n    <div class="info-card">\n      <h2>%s</h2>\n      %s\n    </div>'
+                     % (h_controls, rows_ctrl))
     aside = ('<aside class="side">\n    <div class="info-card">\n      <h2>%s</h2>\n      %s\n    </div>%s\n  </aside>'
              % (h_about, rows, ctrl_card))
     once(r'<aside class="side">.*?</aside>', aside, "aside")

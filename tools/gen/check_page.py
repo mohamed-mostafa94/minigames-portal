@@ -150,7 +150,7 @@ CONTROL_WORDS = {
 PLATFORM_ROW_RE = re.compile(r'<b>(?:Platform|المنصة|الجهاز|Plateforme|Plate-forme)</b><span>(.*?)</span>')
 PLATFORM_WORDS = {
     "mobile": ("mobile", "phone", "هاتف", "جوال", "تليفون", "téléphone"),
-    "tablet": ("tablet", "tablette", "جهاز لوحي", "لوحي", "تابلت"),
+    "tablet": ("tablet", "tablette", "جهاز لوحي", "أجهزة لوحية", "لوحية", "تابلت"),  # not bare لوحي: it sits inside الوحيد
     "desktop": ("desktop", "computer", "ordinateur", "حاسب", "حاسوب", "كمبيوتر"),
 }
 

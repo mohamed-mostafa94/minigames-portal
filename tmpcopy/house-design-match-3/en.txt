@@ -31,7 +31,7 @@ house design match 3
 <p>The tools sit on the right hand card, which the picture does not show. They are for a board that has stopped moving, and the board in this frame has not.</p>
 <p>They are the tools a match three usually carries: something to change a piece, something to clear a row, something to break a block. In the frame all four are greyed, which is the game saying they are not available on this board yet.</p>
 <h2 class="sec">On a phone and on a desktop</h2>
-<p>The game runs in a browser on desktop, mobile and tablet, and the provider lists it as landscape. On a phone it is best held sideways, where the board fills the middle and the two side cards fit at the edges. On a desktop it sits in the middle of the window with the room visible around it.</p>
+<p>The game runs in a browser on desktop and mobile, and the provider lists it as landscape. On a phone it is best held sideways, where the board fills the middle and the two side cards fit at the edges. On a desktop it sits in the middle of the window with the room visible around it.</p>
 <p>The only input is a swap between two neighbouring pieces, so a swipe and a click do the same job. There is no gesture to learn and nothing to hold.</p>
 <h2 class="sec">Doing well</h2>
 <p>Count the target before the first swap. Twelve waffles in fifteen moves is a level that wants the cascades, not the single lines, and the difference is whether the swap you pick puts two waffles next to each other or three.</p>
@@ -47,4 +47,4 @@ house design match 3
 <details><summary>Why does the board not respond at first?</summary><p>A full screen tutorial overlay covers the level until it is dismissed, and it takes every tap while it is up. Tap Skip at the top right of the overlay and the board becomes playable.</p></details>
 <details><summary>What are the two numbers on the left?</summary><p>The moves badge is the swaps you have left and the waffle with a number beside it is the target, the count still to clear. Both sit on the white card at the left of the wide screen layout, which sits outside the crop here, so the picture does not show their values.</p></details>
 <details><summary>What do the coins do?</summary><p>They buy the furniture. In the frame's session a Sofa cost 300 coins and took the balance from 350 to 50, and the room opened once it was placed.</p></details>
-<details><summary>Does it work on a phone?</summary><p>Yes. The game is built for desktop, mobile and tablet browsers and listed as landscape, so a phone is best held sideways. A swap is a swipe or a click.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is built for desktop and mobile browsers and listed as landscape, so a phone is best held sideways. A swap is a swipe or a click.</p></details>
