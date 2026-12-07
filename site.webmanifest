@@ -1,0 +1,17 @@
+{
+  "name": "Box Games",
+  "short_name": "Box Games",
+  "description": "Free online games you play in the browser: arcade, puzzle and card games.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d0b1e",
+  "theme_color": "#2a1b5e",
+  "lang": "en",
+  "icons": [
+    {"src": "/assets/favicon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "/assets/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
