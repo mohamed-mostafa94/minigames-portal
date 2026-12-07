@@ -97,6 +97,7 @@ a{color:inherit;text-decoration:none}
 .b2-lead p{font-size:12.5px;color:var(--mut)}
 .b2-lead p b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}
 .b2-lead a{font-size:11.5px;font-weight:700;color:var(--acc);white-space:nowrap}
+.b2-sub{margin:0;padding:0 12px 10px;font-size:12.5px;line-height:1.5;color:var(--mut)}
 .b2-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}
 .b2-c{min-width:0;display:block;position:relative}
 .b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--sf);
@@ -369,6 +370,37 @@ def build_cat(lang, cat):
     write_out(path, "".join(out))
 
 
+def build_all(lang):
+    path = {"en": "games/index.html", "ar": "ar/games/index.html", "fr": "fr/games/index.html"}[lang]
+    s = read_src(path)
+    body_at = s.index("<body")
+    head = s[:body_at]
+    body_open = s[s.index("<body"):s.index(">", body_at) + 1]
+    h1 = re.search(r"<h1[^>]*>.*?</h1>", s, re.S).group(0)
+    lede = re.search(r'<p class="lede">.*?</p>', s, re.S)
+    lede = lede.group(0) if lede else ""
+    foot_at = s.index('<footer class="foot">')
+    bnav_at = re.search(r'<nav class="bnav"', s).start()
+    footer = s[foot_at:bnav_at]
+    tail = s[bnav_at:]
+    t = T[lang]
+    if "<h1 class=" in h1:
+        h1 = re.sub(r'class="[^"]*"', 'class="b2-ph1 b2-ph1v"', h1, count=1)
+    else:
+        h1 = h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1)
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
+    out.append(head_common(lang, "home"))
+    out.append(h1)
+    out.append(chips(lang, "all"))
+    out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p></div>'
+               % (COUNTS["all"], t["games"], t["install"]))
+    if lede:
+        out.append(lede.replace('class="lede"', 'class="b2-sub"'))
+    out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)))
+    out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
+    write_out(path, "".join(out))
+
+
 def build_game(lang, g):
     path = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}[lang] % g["slug"]
     s = read_src(path)
@@ -444,6 +476,9 @@ def main():
         for lang in ("en", "ar", "fr"):
             build_home(lang)
             print("home", lang)
+        for lang in ("en", "ar", "fr"):
+            build_all(lang)
+        print("all games pages 3")
     if what in ("all", "cat"):
         for lang in ("en", "ar", "fr"):
             for cat in ("puzzle", "arcade", "cards"):
