@@ -1,0 +1,47 @@
+==TITLE
+Sands of Anubis - Jouez à Sands of Anubis gratuitement en ligne
+==DESC
+Jouez à Sands of Anubis gratuitement en ligne, sans téléchargement. Faites glisser les tuiles gravées dans un plateau de sept cases, effacez-les par trois et empêchez le plateau de se remplir.
+==LEDE
+Des tuiles de pierre gravées s'empilent sur un mur de tombeau éclairé aux torches. Prenez-les trois par trois, et surveillez la septième case : si elle se remplit, le plateau repart de zéro.
+==ALT
+sands of anubis
+==ARTICLE
+<h2 class="sec">Ce qu'est Sands of Anubis</h2>
+<p>Sands of Anubis est un puzzle de correspondance joué avec des tuiles de pierre gravées dans un tombeau égyptien. Vous touchez une tuile et elle quitte le mur pour un plateau en bas de l'écran. Trois tuiles portant la même gravure s'effacent ensemble et libèrent la place pour les trois suivantes. Ce qui en fait un puzzle plutôt qu'un test de mémoire, c'est la règle sur les tuiles qu'on a le droit de toucher : seule une tuile que rien ne recouvre peut être prise.</p>
+<p>Cette seule restriction est tout le jeu. Chaque plateau est un empilement de pierres qui se chevauchent, et les pièces du dessus sont les seules accessibles. En prendre une découvre ce qu'il y avait dessous, et c'est le coup qu'on jouait vraiment. L'éditeur annonce près de cinq mille niveaux répartis entre les pyramides, et le plateau tient sept tuiles avant que le niveau ne recommence.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le plateau se tient contre un mur de pierre éclairé par deux torches en haut du cadre, avec une porte ornée derrière. Une flèche de retour occupe le coin en haut à gauche, un compteur de gemmes affiche 100 en haut à droite, et une pastille au centre en haut indique Level 1.</p>
+<p>Six tuiles sont disposées en deux rangées de trois, chacune un bloc de grès gravé. Les gravures de ce niveau sont l'œil d'Horus et l'ânkh, et la disposition donne deux yeux et un ânkh sur la rangée du haut, puis œil, ânkh et œil sur celle du bas. Sous le plateau court une rangée de sept cases vides pour le plateau de collecte, et dessous se tiennent trois bonus ronds à 150, 120 et 80.</p>
+<h2 class="sec">Le plateau de collecte et la septième case</h2>
+<p>C'est la partie de l'écran qui décide si vous gagnez. Chaque tuile touchée y entre, et trois identiques disparaissent ensemble. Deux tuiles assorties y restent sans rien faire jusqu'à l'arrivée de la troisième, donc le plateau de collecte est l'endroit où s'accumule votre travail inachevé, et il a exactement sept places.</p>
+<p>Remplissez les sept sans triple et le niveau repart du début. C'est un vrai coût, et c'est la raison de regarder avant de toucher. Le plateau ne demande pas d'être rapide ; il demande de remarquer quelles tuiles restent accessibles et si en toucher une va vous laisser avec deux exemplaires d'une chose dont le troisième est introuvable.</p>
+<h2 class="sec">Trois identiques, et ce que le plateau décide pour vous</h2>
+<p>La règle d'assortiment est simple : trois gravures identiques s'effacent. L'intérêt est que c'est le plateau qui décide de l'ordre, pas vous. Une tuile enterrée sous deux autres peut être exactement la troisième qu'il vous faut, et il n'y a aucun moyen d'y arriver avant que les deux du dessus soient parties. Un bon coup est donc souvent celui qui termine une seule paire et découvre la pièce attendue.</p>
+<p>C'est pourquoi le jeu récompense la lecture de la pile plutôt que le premier contact venu. Quand un niveau approche de sa fin, les dernières tuiles sont en général enfermées les unes sous les autres d'une manière qu'un seul ordre résoudra, et le plateau de collecte vous dit quelles gravures vous portez déjà.</p>
+<h2 class="sec">Aimant, annulation et mélange</h2>
+<p>Trois bonus se tiennent sous le plateau. L'aimant attire les tuiles assorties pour terminer une triple, ce qui est la réponse directe à un plateau de collecte presque plein. L'annulation renvoie la dernière tuile sur le plateau, pour le contact qu'on regrette aussitôt. Le mélange brasse les tuiles, et c'est l'outil du plateau parti dans une impasse dont on ne voit pas l'issue.</p>
+<p>Chacun porte un prix en gemmes sur son bouton, et le compteur de gemmes en haut à droite est votre réserve. Voilà la forme de l'économie : vous n'achetez pas des coups supplémentaires en cours de niveau, vous dépensez ce que le jeu vous a déjà donné, et le prix vous dit ce que coûte une erreur en pratique.</p>
+<h2 class="sec">Quêtes, roue et coffre</h2>
+<p>Autour des niveaux, il y a un ensemble d'habitudes que le jeu demande de tenir : quêtes quotidiennes, roue de la chance à tourner, et coffre de récompense toutes les heures. Ensemble, elles donnent une raison d'ouvrir le jeu une minute plutôt qu'une heure, et elles alimentent les gemmes dont vivent les bonus. L'éditeur présente l'ensemble comme le déblocage du trésor du pharaon, le but lointain vers lequel coulent les niveaux.</p>
+<p>Rien de tout cela ne change la règle d'un plateau. Une quête est une chose à faire à côté, et le puzzle reste le plateau de collecte et les tuiles découvertes.</p>
+<h2 class="sec">Le rythme, et l'absence d'horloge</h2>
+<p>Rien dans le cadre ne décompte. Il n'y a ni chronomètre au-dessus du plateau ni limite au temps qu'on peut passer à fixer un tas de pierres, donc la pression tient entièrement aux sept cases. C'est une pression confortable : elle punit la négligence plutôt que la lenteur, et un joueur soigneux défait un plateau à son propre rythme.</p>
+<p>Le redémarrage sur un plateau plein est la seule arête dure. Cela vaut la peine de le savoir avant le premier contact, parce qu'un niveau qui repart de zéro n'a pas du tout le même goût qu'un niveau qui s'arrête simplement.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu est construit en 540 par 960, une forme haute, donc il est fait pour un téléphone tenu droit. Dans cette position le plateau remplit la largeur, le plateau de collecte se tient sous le pouce, et les trois bonus sont assez proches pour être atteints sans changer de prise.</p>
+<p>Sur un ordinateur le cadre reste haut : vous travaillez une colonne étroite dans un écran large. Cela fonctionne parfaitement à la souris et les contacts sont faciles à placer, mais la disposition paraîtra toujours plus naturelle en main que sur un moniteur.</p>
+<h2 class="sec">Bien jouer</h2>
+<p><b>Comptez le plateau de collecte avant chaque contact.</b> Deux exemplaires d'une même chose sont une promesse à tenir. S'il n'y a pas de troisième accessible sur le plateau, cette paire est une charge.</p>
+<p><b>Effacez pour découvrir, pas seulement pour marquer.</b> La tuile que vous voulez est en général sous quelque chose. Prenez la paire qui ouvre la pile plutôt que la paire la plus facile à atteindre.</p>
+<p><b>Gardez une case de réserve.</b> Travailler avec six tuiles au lieu de sept, c'est la différence entre une erreur et un redémarrage.</p>
+<p><b>Dépensez les gemmes sur l'aimant, pas sur le mélange.</b> L'aimant termine une triple que vous avez déjà bâtie. Le mélange s'achète quand le plateau vous a battu.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>C'est un jeu d'assortiment pour qui aime un plateau qui récompense le regard. C'est calme, il n'y a pas d'horloge, et il demande de l'attention plutôt que des réflexes. Si vous voulez un jeu qui se joue tout seul pendant que vous touchez, la limite des sept cases vous interrompra sans cesse. Si vous voulez quelque chose à avancer niveau par niveau, avec un plateau de collecte à gérer et une pile à lire, cela le fait exactement dans un onglet de navigateur, sans rien à installer.</p>
+==FAQ
+<details><summary>Sands of Anubis est-il gratuit ?</summary><p>Oui. Sands of Anubis est gratuit, fonctionne dans le navigateur et ne demande ni téléchargement ni inscription.</p></details>
+<details><summary>Comment joue-t-on à Sands of Anubis ?</summary><p>Touchez une tuile que rien ne recouvre pour la faire passer dans le plateau de collecte. Trois tuiles identiques s'effacent, et sept tuiles sans assortiment font recommencer le niveau.</p></details>
+<details><summary>Pourquoi certaines tuiles sont-elles inaccessibles ?</summary><p>Seules les tuiles que rien ne recouvre peuvent être prises. Retirer celles du dessus découvre les autres.</p></details>
+<details><summary>À quoi servent les bonus ?</summary><p>L'aimant attire les tuiles assorties pour terminer une triple, l'annulation renvoie la dernière tuile, et le mélange brasse les tuiles du plateau.</p></details>
+<details><summary>Combien de niveaux compte Sands of Anubis ?</summary><p>L'éditeur annonce près de cinq mille niveaux parmi les pyramides.</p></details>
+<details><summary>Sands of Anubis fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est construit en 540 par 960, une forme haute, donc il convient à un téléphone tenu droit.</p></details>

@@ -1,0 +1,47 @@
+==TITLE
+Duckling Rush.io - Jouez à Duckling Rush.io gratuitement en ligne
+==DESC
+Jouez à Duckling Rush.io gratuitement en ligne, sans téléchargement. Nagez dans un étang en cane, récupérez les canetons perdus, volez-les aux canes rivales et terminez la manche avec la plus longue file.
+==LEDE
+Un étang, cinq canes et beaucoup de canetons. La file derrière vous, c'est votre score, et chaque rival dans l'eau cherche à vous la prendre.
+==ALT
+duckling rush io
+==ARTICLE
+<h2 class="sec">Ce qu'est Duckling Rush.io</h2>
+<p>Duckling Rush.io est un jeu d'arène dans un étang, avec une file derrière soi. Vous êtes une cane, et vos canetons vous suivent en une ligne qui s'allonge chaque fois que vous passez sur un caneton perdu. L'étang est partagé : d'autres canes font la même chose, et si vous coupez leur file vous emportez la queue qui la suit. À la fin de la manche, la plus longue file gagne du pain.</p>
+<p>L'éditeur annonce des manches de quatre-vingt-dix secondes, ce qui est la bonne durée pour un jeu de ce genre. Assez long pour construire quelque chose, assez court pour que la perte fasse mal une seconde avant que la manche suivante commence.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>L'étang occupe l'essentiel du cadre en bleu doux, parsemé de nénuphars et de silhouettes pâles de poissons dans l'eau. Une bande d'herbe et de roseaux court en haut du cadre, et c'est de là que partent les canetons : une cane blanche se tient au bord supérieur, une file de petits canetons jaunes derrière elle.</p>
+<p>Dans le coin supérieur gauche, un panneau de classement donne cinq noms : YOU, en tête avec 29, puis Big Gary à 22, Penny à 21, Sir Quacksalot à 19 et Lulu à 15. Une horloge au centre en haut affiche 0:18. En bas à gauche, un compteur arrondi montre une icône de caneton et x29, et en bas à droite un grand bouton rond porte l'inscription QUACK!.</p>
+<h2 class="sec">Nager, et la file derrière soi</h2>
+<p>Le canard avance toujours, donc la direction est tout le contrôle. Maintenez et faites glisser à la souris ou au doigt, et le canard tourne vers le point visé, la file suivant le chemin parcouru. Ce dernier point compte : les canetons suivent votre trajectoire, donc un virage large les étire à travers l'étang tandis qu'un virage serré les garde groupés derrière vous.</p>
+<p>Au clavier, les flèches ou WASD dirigent, et l'espace donne la même poussée que le bouton. La consigne de l'éditeur est la même dans les deux cas : le canard nage vers l'avant tout seul et vous décidez où.</p>
+<h2 class="sec">Prendre des canetons, et les prendre à quelqu'un</h2>
+<p>Ramasser un caneton perdu est la moitié simple. Passez sur lui et il rejoint l'arrière de votre file, ce qui est la façon dont une file se construit au départ. L'autre moitié est ce qui fait de l'étang une compétition : traverser la file d'un rival vole les canetons situés derrière le point de croisement.</p>
+<p>Cette seule règle transforme chaque autre joueur en cible mobile et en menace mobile. Une longue file vaut beaucoup et reste la chose la plus attirante de l'eau, donc le premier est toujours celui qu'on chasse, et les canetons que vous avez récoltés sont ceux que vous pouvez perdre en une seconde.</p>
+<h2 class="sec">Le brochet, et la poussée QUACK</h2>
+<p>L'éditeur place un brochet affamé dans l'étang comme la chose à éviter. C'est la raison pour laquelle un sprint droit en eau libre n'est pas toujours le bon choix : l'étang contient un danger qui se moque de la longueur de votre file.</p>
+<p>Le bouton QUACK en bas à droite est votre poussée. Il donne un élan de vitesse et une onde de choc qui fait vaciller les rivaux proches, ce qui est l'outil pour sortir d'une mauvaise position ou pour arriver avant les autres sur un groupe de canetons. Comme toute poussée, le talent tient au moment où on ne la dépense pas.</p>
+<h2 class="sec">Des canetons avec des personnalités</h2>
+<p>Tous les canetons de l'étang ne se ressemblent pas. L'éditeur cite les somnolents, les bruns, les punk et les en caoutchouc, plus de rares canetons dorés qui valent davantage, et cette petite variété fait un vrai travail : elle vous donne une raison de traverser l'étang pour un caneton précis plutôt que d'aspirer le plus proche.</p>
+<h2 class="sec">Quatre-vingt-dix secondes, et ce que fait l'horloge</h2>
+<p>L'horloge du cadre affiche ici 0:18, en décompte dans une manche de quatre-vingt-dix secondes. Tout dans le jeu est façonné par ça : la file construite dans la première moitié est celle qu'on défend dans la seconde, et les vingt dernières secondes sont en général le moment où le joueur prudent file en eau libre ou part chasser la queue d'un autre.</p>
+<p>Il n'y a pas de longue session à gérer et rien à transporter d'une manche à l'autre. Une manche se termine, la plus longue file gagne, et la suivante repart à égalité.</p>
+<p>Le classement en haut à gauche se réordonne pendant la manche, donc on voit à tout moment qui mène et de combien. C'est aussi la meilleure façon de repérer la cane à aller couper : celle qui est devant est celle qui a le plus à perdre.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu est conçu en 720 sur 1280, un cadre vertical, donc il est fait pour un téléphone tenu droit. Dans cette position l'étang remplit la largeur, le bouton QUACK tombe sous le pouce, et le glissement du doigt dirige sans cacher la file derrière vous.</p>
+<p>Sur un ordinateur le cadre reste vertical : on joue dans une colonne haute avec l'étang au milieu d'un écran large. La souris fonctionne très bien et le glissement est le même geste, mais un jeu qui consiste à faire passer une file dans un étang encombré se lit mieux quand tout l'étang est devant le pouce que lorsqu'il est une bande sur un écran.</p>
+<h2 class="sec">Bien jouer</h2>
+<p><b>Tournez serré pour garder la file groupée.</b> Une file étirée à travers l'étang est une file facile à couper. Les virages serrés gardent les canetons serrés derrière vous, là où ils sont plus durs à atteindre.</p>
+<p><b>Coupez, ne suivez pas.</b> On vole en traversant la file d'un rival, pas en la suivant. Visez l'écart entre deux canetons et nagez à travers.</p>
+<p><b>Ne menez pas trop tôt.</b> Le premier est le canard le plus chassé de l'étang. Construire dans les trente dernières secondes est souvent plus sûr que dans les trente premières.</p>
+<p><b>Gardez la poussée pour une raison.</b> Un QUACK dépensé pour échapper à une file coupée vaut plus qu'un QUACK dépensé pour traverser l'eau libre une seconde plus vite.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>C'est un jeu d'arcade pour qui aime une manche courte avec d'autres joueurs dedans. C'est mignon en surface et assez tranchant en dessous : l'étang est une file que vous essayez de construire pendant que tout le monde cherche à vous la prendre. Si vous cherchez un jeu à creuser seul tranquillement, ce n'est pas celui-là. Si vous voulez quatre-vingt-dix secondes de nage, de vol et de sortie indemne, il le fait dans un onglet de navigateur, sans rien installer.</p>
+==FAQ
+<details><summary>Duckling Rush.io est-il gratuit ?</summary><p>Oui. Le jeu est gratuit, tourne dans votre navigateur et ne demande ni téléchargement ni inscription.</p></details>
+<details><summary>Comment joue-t-on à Duckling Rush.io ?</summary><p>Maintenez et faites glisser, ou utilisez les flèches du clavier, pour diriger une cane qui nage toujours vers l'avant. Passez sur les canetons pour les récupérer et traversez la file d'un rival pour voler ceux qui la suivent.</p></details>
+<details><summary>Combien de temps dure une manche ?</summary><p>L'éditeur annonce quatre-vingt-dix secondes par manche, et l'horloge du cadre décompte à l'intérieur.</p></details>
+<details><summary>Que fait le bouton QUACK ?</summary><p>Il donne un élan de vitesse et une onde de choc qui fait vaciller les rivaux proches.</p></details>
+<details><summary>Que sont les canetons dorés ?</summary><p>Des canetons rares qui valent davantage, à côté des somnolents, des bruns, des punk et des en caoutchouc.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est conçu en 720 sur 1280, un format vertical, donc il convient à un téléphone tenu droit.</p></details>

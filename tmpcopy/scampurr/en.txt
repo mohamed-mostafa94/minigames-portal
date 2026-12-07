@@ -1,0 +1,46 @@
+==TITLE
+Scampurr - Play Scampurr Free Online
+==DESC
+Play Scampurr online for free, no download. Steer a tuxedo cat down the rooftops of Paris, then unfurl it in mid-air so it lands on its paws and keeps its speed.
+==LEDE
+A cat rolls down the sloping roofs of Paris curled into a ball. The whole game is the moment you let it out again: too early and you lose the run, too late and you land badly.
+==ALT
+scampurr
+==ARTICLE
+<h2 class="sec">What Scampurr is</h2>
+<p>Scampurr is a rooftop runner with one idea at its centre. Your cat travels down the sloping roofs of Paris curled up into a ball, gathering speed as it goes. To land safely it has to be unfurled, paws down, at the moment it touches the roof. Tap too early and it is out of the ball too soon; tap too late and it hits the tiles still rolled up. Land it cleanly and it keeps its momentum and the run continues.</p>
+<p>The provider calls timing everything, and that is not a marketing line here: the whole game is a single button pressed at the right instant, over and over, with the roofs getting less forgiving as you go. Steering is the easy part. The landing is the game.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is bright and drawn in flat, cartoon shapes: a big pale sun in a lavender sky, a row of soft clouds, and the skyline of Paris in silhouette across the horizon with its domes and spires. Below that, red-tiled roofs crowd the whole lower half of the picture, running down and away from the camera.</p>
+<p>The cat sits in the middle of the nearest roof, a tuxedo cat curled into a round ball, black with a white face and paws tucked in. In the top left corner a rounded pill reads 2m, and under it a yellow counter with a fish icon reads 0. A pause button sits in the top right.</p>
+<h2 class="sec">The unfurl, and the ring that tells you when</h2>
+<p>The provider's own instruction is the clearest description of the mechanic: unfurl when the ring turns green to land a Perfect. So the game does not leave you guessing at the exact frame. Something on screen changes colour as you approach the roof, and that colour is the cue. Watch it rather than the cat.</p>
+<p>That is a generous piece of design in a genre that usually asks you to feel the timing. Here the timing is shown to you, and the skill moves to reading the cue at speed and trusting it instead of tapping a fraction early because the roof is coming fast.</p>
+<h2 class="sec">Perfects, speed and the chain</h2>
+<p>A Perfect landing keeps your speed, and keeping speed is the point of the whole run. Every clean landing feeds the next stretch of roof, and the run builds into a rhythm of roll, cue, unfurl, land. Break the rhythm with a bad landing and the run loses what it had built, which is a heavier punishment than ending it outright.</p>
+<p>The provider talks about chaining combos, and that is the shape of it: one good landing makes the next one worth more, so the run is not a series of separate jumps but a single line you are trying to keep unbroken.</p>
+<h2 class="sec">Sardines, coats and upgrades</h2>
+<p>Along the roofs there are sardines and bonuses to pick up, and the fish counter in the corner is what you are collecting. What you do with them is the long game: the cat can be levelled up, and there are coats and scarves and upgrades to unlock. A tuxedo cat in a new scarf is a small thing, but it is the sort of small thing that makes a run feel like it belongs to you rather than to the game.</p>
+<p>None of it changes the landing rule. A better cat still has to be unfurled at the right moment on the right roof, which is the right way round for a game built on one button.</p>
+<h2 class="sec">Five districts and the daily run</h2>
+<p>The roofs run through five districts of the city, so the skyline changes as you get further, and the daily run gives you a reason to come back for one more attempt each day. Between them they cover the two things an endless runner needs: somewhere new to look, and a reason to start again.</p>
+<h2 class="sec">Pace, and the two minutes</h2>
+<p>The pill in the top left of the frame reads 2m, so a run is a short thing rather than an open-ended session. That suits the mechanic. A game that asks for one perfectly timed press every few seconds is better in short bursts than in a long sitting, and two minutes is long enough to build a rhythm and short enough that a broken run does not feel like a wasted evening.</p>
+<p>The pause button in the top right is there for the moment the doorbell goes. Nothing in the frame punishes you for using it.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game is built at 960 by 540, a landscape frame, so it is wider than it is tall. On a desktop that suits it: the roofs run across a wide window and the cat has room ahead of it, and the mouse steers while a click unfurls.</p>
+<p>On a phone the frame stays landscape, so the roofs arrive as a wide band inside a tall screen. The touch controls work, a slide steers and a tap unfurls, but the picture is smaller than the game wants. Turned sideways it fills the width, and for a game about reading a cue at speed that difference matters.</p>
+<h2 class="sec">Doing well</h2>
+<p><b>Watch the cue, not the cat.</b> The ring turns green before the landing matters. React to the colour and you will be on time far more often than by judging the distance to the roof.</p>
+<p><b>Do not tap early out of nerves.</b> An early unfurl is the most common way to lose a good run, because the roof is still a long way down and the cat is already out of the ball.</p>
+<p><b>Steer before the landing, never during it.</b> Line the cat up early, then leave the steering alone and give the unfurl your whole attention.</p>
+<p><b>Take the sardines on your line.</b> Chasing one across the roof is how runs end. Pick up what is already in front of you and let the rest go.</p>
+<h2 class="sec">Who it suits</h2>
+<p>This is a game for someone who likes a single hard skill and a short run. It is bright and friendly to look at, and underneath the cartoon cat there is a timing test that does not get easier. If you want a game to explore or to think your way through, this is not it. If you want two minutes of trying to land one thing perfectly, again and again, it does that in a browser tab with nothing to install.</p>
+==FAQ
+<details><summary>Is Scampurr free to play?</summary><p>Yes. Scampurr is free, runs in your browser and needs no download or sign-up.</p></details>
+<details><summary>How do you play Scampurr?</summary><p>Steer the cat down the roofs, then unfurl it in mid-air so it lands on its paws. Unfurl when the ring turns green for a Perfect landing.</p></details>
+<details><summary>What does a Perfect landing do?</summary><p>It keeps your speed and keeps the combo chain going, which is what makes the next stretch of roof worth more.</p></details>
+<details><summary>What are the sardines for?</summary><p>They are collected along the roofs and feed the long game: levelling the cat and unlocking coats, scarves and upgrades.</p></details>
+<details><summary>How long is a run in Scampurr?</summary><p>The timer in the corner of the frame reads 2m, so a run is a short burst rather than an open session.</p></details>
+<details><summary>Does Scampurr work on a phone?</summary><p>Yes. Slide to steer and tap to unfurl, and turn the phone sideways so the roofs fill the width.</p></details>

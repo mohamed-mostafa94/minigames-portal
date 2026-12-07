@@ -1,0 +1,47 @@
+==TITLE
+Sands of Anubis - Play Sands of Anubis Free Online
+==DESC
+Play Sands of Anubis online for free, no download. Tap carved tiles into a seven-slot tray, clear them three of a kind, and keep the tray from filling up.
+==LEDE
+Carved stone tiles stack across a torch-lit tomb. Tap them into the tray three at a time, and mind the seventh slot: fill it and the board resets.
+==ALT
+sands of anubis
+==ARTICLE
+<h2 class="sec">What Sands of Anubis is</h2>
+<p>Sands of Anubis is a matching puzzle played with carved stone tiles in an Egyptian tomb. Tap a tile and it lifts off the wall into a tray at the bottom of the screen. Collect three tiles carrying the same carving and they clear away, and the tray makes room for the next three. What makes it a puzzle rather than a memory test is the rule about which tiles you are allowed to touch: only a tile that nothing else covers can be picked.</p>
+<p>That single restriction is the whole game. Every board is a stack of overlapping stones, and the pieces on top are the only ones you can reach. Take one and you uncover what was underneath it, which is the move you were really making. The provider puts the level count at almost five thousand, spread across pyramids, and the tray holds seven tiles before the level starts over.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The board sits against a stone wall lit by two torches at the top of the frame, with an ornate doorway behind it. A back arrow sits in the top left corner, a gem counter reading 100 in the top right, and a pill in the top centre reads Level 1.</p>
+<p>Six tiles are laid out in two rows of three, each one a carved block of sandstone. The carvings in this level are the eye of Horus and the ankh, and the arrangement is two eyes and one ankh on the upper row, then eye, ankh and eye on the lower one. Under the board runs a row of seven empty tray slots, and below those sit three round power-ups with prices of 150, 120 and 80.</p>
+<h2 class="sec">The tray, and the seventh slot</h2>
+<p>The tray is the part of the screen that decides whether you win. Every tile you tap goes into it, and three of a kind vanish together. Two matching tiles sit in the tray doing nothing until the third arrives, so the tray is where your unfinished business collects, and it has exactly seven places.</p>
+<p>Fill all seven without a triple and the level starts again from the beginning. That is a real cost, and it is the reason to look before you tap. The board is not asking you to be fast; it is asking you to notice which tiles you can still reach and whether tapping one of them will leave you holding two of something with no third in sight.</p>
+<h2 class="sec">Three of a kind, and what the board decides for you</h2>
+<p>The matching rule is simple: three identical carvings clear. The interesting part is that the board decides the order, not you. A tile buried under two others might be the exact third you need, and there is no way to get to it until both of the tiles above it are gone. So a good move is often one that clears a single pair and uncovers the piece you have been waiting for.</p>
+<p>This is why the game rewards reading the pile rather than tapping the first tile that looks useful. When a level is nearly done, the last few tiles are usually locked under each other in a way that only one order will solve, and the tray tells you which carvings you are already carrying.</p>
+<h2 class="sec">Magnet, undo and shuffle</h2>
+<p>Three boosters sit under the tray. The magnet pulls matching tiles together to complete a triple, which is the direct answer to a tray that is nearly full. Undo sends the last tile back to the board, for the tap you regret immediately. Shuffle mixes the tiles, which is the tool for a board that has gone wrong in a way you cannot see your way out of.</p>
+<p>Each one carries a price in the gems shown on the button, and the gem counter in the top right is your stock. That is the shape of the economy: you are not buying extra moves with money mid-level, you are spending what the game has already given you, and the price tells you how much a mistake costs in practice.</p>
+<h2 class="sec">Quests, the wheel and the chest</h2>
+<p>Around the levels there is a set of habits the game asks you to keep: daily quests, a lucky wheel to spin, and an hourly reward chest. Between them they are the reason to open the game for a minute rather than an hour, and they feed the gems the boosters run on. The provider frames the whole thing as unlocking the pharaoh's treasure, which is the long-run goal the levels feed into.</p>
+<p>None of it changes the rule of a board. A quest is something to do on the side, and the puzzle is still the tray and the uncovered tiles.</p>
+<h2 class="sec">Pace, and the missing clock</h2>
+<p>Nothing in the frame counts down. There is no timer over the board and no limit on how long you can stare at a pile of stone, so the pressure is entirely the seven slots. That is a comfortable kind of pressure: it punishes carelessness rather than slowness, and a careful player can take a board apart at their own speed.</p>
+<p>The restart on a full tray is the one hard edge. It is worth knowing before the first tap, because a level that resets feels very different from a level that simply ends.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game is built at 540 by 960, a tall portrait shape, so it is made for a phone held upright. In that position the board fills the width, the tray sits under the thumb, and the three boosters are close enough to reach without changing grip.</p>
+<p>On a desktop the frame stays portrait, so you are working a tall column inside a wide screen. It runs perfectly well with a mouse and the taps are easy to place, but the layout will always feel more natural in the hand than on a monitor.</p>
+<h2 class="sec">Doing well</h2>
+<p><b>Count the tray before every tap.</b> Two of something is a promise you have to keep. If there is no third on the board that you can reach, that pair is a liability.</p>
+<p><b>Clear to uncover, not just to score.</b> The tile you want is usually under something. Take the pair that opens the pile rather than the pair that is easiest to reach.</p>
+<p><b>Keep one slot spare.</b> Working with six tiles in the tray instead of seven is the difference between a mistake and a restart.</p>
+<p><b>Spend gems on the magnet, not on the shuffle.</b> A magnet finishes a triple you have already built. A shuffle is what you buy when the board has beaten you.</p>
+<h2 class="sec">Who it suits</h2>
+<p>This is a matching game for someone who likes a board that rewards looking. It is calm, it has no clock, and it asks for attention rather than reflexes. If you want a game that plays itself while you tap, the seven-slot limit will keep interrupting you. If you want something to work through a level at a time, with a tray to manage and a pile to read, it does exactly that in a browser tab with nothing to install.</p>
+==FAQ
+<details><summary>Is Sands of Anubis free to play?</summary><p>Yes. Sands of Anubis is free, runs in your browser and needs no download or sign-up.</p></details>
+<details><summary>How do you play Sands of Anubis?</summary><p>Tap a tile that nothing covers to move it into the tray. Three matching tiles clear, and seven tiles in the tray without a match restarts the level.</p></details>
+<details><summary>Why can I not pick some tiles?</summary><p>Only tiles that are not covered by another tile can be picked. Clearing the ones on top uncovers the rest.</p></details>
+<details><summary>What do the boosters do?</summary><p>The magnet pulls matching tiles together to finish a triple, undo sends the last tile back, and shuffle mixes the tiles on the board.</p></details>
+<details><summary>How many levels are there?</summary><p>The provider puts it at almost five thousand levels among the pyramids.</p></details>
+<details><summary>Does Sands of Anubis work on a phone?</summary><p>Yes. It is built at 540 by 960, a portrait shape, so it suits a phone held upright.</p></details>

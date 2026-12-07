@@ -26,9 +26,10 @@ SPECS = {
     "spin-unlock": dict(
         title="Spin Unlock",
         alt="spin unlock",
-        category="Puzzle & Brain",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
         embed="https://html5.gamemonetize.co/tomaqfpg5l98810hidkyiypg9fkk85jh/",
         w=800, h=600,
+        fig=("Spin Unlock level 1: three blue steel rings threaded through padlocks on a riveted steel plate over a wooden bench, Level 1, Locks 1/3 and Stars 0 down the left edge, a coin badge reading 3 and three locked room buttons on the right, and Rocco the raccoon beside a bubble reading Click the ring to turn it!", "Spin Unlock المرحلة 1: ثلاث حلقات فولاذية زرقاء تمرّ عبر أقفال على صفيحة فولاذية مثبّتة بمسامير فوق طاولة خشبية، وعلى الحافة اليسرى Level 1 وLocks 1/3 وStars 0، وعلى اليمين شارة عملة تقرأ 3 وثلاثة أزرار غرف مقفلة، وروكو الراكون بجانب فقاعة تقول Click the ring to turn it!", "Spin Unlock niveau 1 : trois bagues en acier bleues passées dans des cadenas sur une plaque d'acier rivetée posée sur un établi, Level 1, Locks 1/3 et Stars 0 sur le bord gauche, un badge de pièce affichant 3 et trois boutons de salle verrouillés à droite, et Rocco le raton laveur près d'une bulle affichant Click the ring to turn it!"),
         poster=(960, 720),
         genre_en="Puzzle & Brain",
         players=("1 player", "لاعب واحد", "1 joueur"),
@@ -40,9 +41,10 @@ SPECS = {
     "erase-the-extra-part": dict(
         title="Erase the Extra Part",
         alt="erase the extra part",
-        category="Puzzle & Brain",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
         embed="https://html5.gamemonetize.co/40j98jc2cyizwzevhlf25l92mcaoa8z4/",
         w=800, h=600,
+        fig=("Erase the Extra Part level 1: a cartoon man with a large brown beard and a green sweater holding a grey razor, the task Shave me! above him on a cream background, a gear in the top left and a lightbulb hint button at the bottom", "Erase the Extra Part المرحلة 1: رجل كرتوني بلحية بنّية كبيرة وسترة خضراء يحمل موسى رمادية، وفوقه على خلفية كريمية المهمة Shave me!، وترس في العليا اليسرى وزر تلميح بمصباح في الأسفل", "Erase the Extra Part niveau 1 : un homme de bande dessinée avec une grande barbe brune et un pull vert tenant un rasoir gris, la consigne Shave me! au-dessus de lui sur un fond crème, un engrenage en haut à gauche et un bouton d'indice en forme d'ampoule en bas"),
         poster=(960, 720),
         genre_en="Puzzle & Brain",
         players=("1 player", "لاعب واحد", "1 joueur"),
@@ -50,6 +52,51 @@ SPECS = {
         price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
         control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
         control2=("Drag across the part you want to erase", "اسحب على الجزء الذي تريد محوه", "Faites glisser sur la partie à effacer"),
+    ),
+    "sands-of-anubis": dict(
+        title="Sands of Anubis",
+        alt="sands of anubis",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://html5.gamemonetize.co/p2my1v1gytx425ym0gd1rqh66x2cpe85/",
+        w=540, h=960,
+        poster=(405, 720),
+        fig=("Sands of Anubis level 1: six carved sandstone tiles, three eyes of Horus and three ankhs, in two rows on a torch-lit tomb wall, a gem counter reading 100, seven empty tray slots and three power-ups priced 150, 120 and 80", "Sands of Anubis المرحلة 1: ست بلاطات من الحجر الرملي المنقوش، ثلاث عيون حورس وثلاثة أنخ، في صفّين على جدار مقبرة تضيئه المشاعل، وعدّاد جواهر يقرأ 100، وسبع خانات صينية فارغة، وثلاث معززات بأسعار 150 و120 و80", "Sands of Anubis niveau 1 : six tuiles de grès gravées, trois yeux d'Horus et trois ânkhs, sur deux rangées d'un mur de tombeau éclairé aux torches, un compteur de gemmes affichant 100, sept cases vides et trois bonus à 150, 120 et 80"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Click or tap a tile to move it into the tray", "اضغط بلاطة أو المسها لتنقلها إلى الصينية", "Cliquez ou touchez une tuile pour la mettre dans le plateau"),
+    ),
+    "scampurr": dict(
+        title="Scampurr",
+        alt="scampurr",
+        category=("Arcade", "أركيد", "Arcade"),
+        embed="https://html5.gamemonetize.co/w6gg431z5602fk9aw7au6nnijmz31k44/",
+        w=960, h=540,
+        poster=(1280, 720),
+        fig=("Scampurr: a black and white cat curled into a ball on a red-tiled Paris roof, the city skyline and a pale sun behind it, a 2m timer and a fish counter reading 0 in the top left, and a pause button in the top right", "Scampurr: قط أسود وأبيض متكوّر في كرة على سطح باريسي من القرميد الأحمر، وأفق المدينة وشمس شاحبة خلفه، ومؤقّت يقرأ 2m وعدّاد سمك يقرأ 0 في العليا اليسرى، وزر إيقاف مؤقت في العليا اليمنى", "Scampurr : un chat noir et blanc roulé en boule sur un toit parisien de tuiles rouges, l'horizon de la ville et un soleil pâle derrière, un minuteur 2m et un compteur de poissons à 0 en haut à gauche, et un bouton pause en haut à droite"),
+        genre_en="Arcade",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Slide to steer, tap in mid-air to unfurl", "اسحب للتوجيه، والمس في الهواء لتفتح الجسد", "Glissez pour diriger, touchez en l'air pour vous dérouler"),
+    ),
+    "duckling-rush-io": dict(
+        title="Duckling Rush.io",
+        alt="duckling rush io",
+        category=("Arcade", "أركيد", "Arcade"),
+        embed="https://html5.gamemonetize.co/vuj35pjyhr7b8cd85gk2f28p351exqwn/",
+        w=720, h=1280,
+        poster=(405, 720),
+        fig=("Duckling Rush.io: a pond full of ducklings with a ranking panel showing YOU 29, Big Gary 22, Penny 21, Sir Quacksalot 19 and Lulu 15, a 0:18 clock, an x29 counter and a round QUACK! button", "Duckling Rush.io: بركة مليئة بالبطّ الصغير مع لوحة ترتيب تقرأ YOU 29 وBig Gary 22 وPenny 21 وSir Quacksalot 19 وLulu 15، وساعة 0:18، وعدّاد x29، وزر دائري QUACK!", "Duckling Rush.io : un étang plein de canetons avec un panneau de classement affichant YOU 29, Big Gary 22, Penny 21, Sir Quacksalot 19 et Lulu 15, une horloge 0:18, un compteur x29 et un bouton rond QUACK!"),
+        genre_en="Arcade",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Hold and drag to steer, tap QUACK for a burst", "أمسك واسحب للتوجيه، والمس QUACK للدفعة", "Maintenez et glissez pour diriger, touchez QUACK pour l'élan"),
     ),
 }
 
@@ -78,6 +125,13 @@ def build(slug, lang, dry=False):
         return None
     tpl = ROOT / OUT[lang] / TEMPLATE_SLUG / "index.html"
     s = tpl.read_text(encoding="utf-8")
+    # the template's own name lives in the nav, breadcrumb, h1 and stage title too
+    s = s.replace(TEMPLATE_SLUG, slug)
+    H1 = {"en": "%s online – play %s free, no download",
+          "ar": "%s عبر الإنترنت – العب %s مجاناً وبدون تحميل",
+          "fr": "%s en ligne – jouez à %s gratuit, sans téléchargement"}[lang]
+    s = re.sub(r"<h1>.*?</h1>", lambda m: "<h1>%s</h1>" % (H1 % (spec["title"], spec["title"])), s, count=1, flags=re.S)
+    s = s.replace("Colony Flow", spec["title"])
     # The related grid at the bottom keeps the template's tiles as they are: those
     # are other games, and none of them is the page being built. So nothing is
     # renamed wholesale; each URL below is set explicitly.
@@ -120,15 +174,27 @@ def build(slug, lang, dry=False):
     land = pw > ph
     once(r'class="stage stage-(?:port|land)"', 'class="stage stage-%s"' % ("land" if land else "port"), "stage class")
     # the embed
-    src = ("../../play-ext/?u=%s&t=%s&w=%d&h=%d&l=en&nr=1"
-           % (spec["embed"].replace(":", "%3A").replace("/", "%2F"),
-              spec["title"].replace(" ", "+"), spec["w"], spec["h"]))
+    pp = "../../../play-ext" if lang in ("ar", "fr") else "../../play-ext"
+    src = ("%s/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1"
+           % (pp, spec["embed"].replace(":", "%3A").replace("/", "%2F"),
+              spec["title"].replace(" ", "+"), spec["w"], spec["h"], lang))
     once(r'data-src="[^"]*play-ext[^"]*"', 'data-src="%s"' % src, "embed")
+    once(r'(<iframe id="gameFrame"[^>]*?title=")[^"]*(")', lambda m: m.group(1) + spec["title"] + m.group(2), "frame title")
     # copy blocks
     once(r'(<p class="lede">).*?(</p>)', lambda m: m.group(1) + p["LEDE"] + m.group(2), "lede")
     once(r'(<p class="altnames">).*?(</p>)', lambda m: m.group(1) + p["ALT"] + m.group(2), "altnames")
     once(r'<div class="article">.*?\n</div>', '<div class="article">\n' + p["ARTICLE"] + '\n</div>', "article")
     once(r'<div class="faq">.*?\n</div>', '<div class="faq">\n' + p["FAQ"] + '\n</div>', "faq")
+    # a figure of the poster, the way every other game page carries one
+    alt = spec["fig"][LANGS.index(lang)]
+    apre = "../../../assets" if lang in ("ar", "fr") else "../../assets"
+    fig = ('<figure><img src="' + apre + '/shots/%s-1-v1.webp" width="%d" height="%d" loading="lazy" alt="%s" '
+           'style="max-width:min(%dpx,100%%)"><figcaption>%s</figcaption></figure>\n'
+           % (slug, spec["poster"][0], spec["poster"][1], alt, spec["poster"][0], alt))
+    hs = [m.start() for m in re.finditer(r'<h2 class="sec">', s)]
+    if len(hs) < 3:
+        raise SystemExit(f"{slug}:{lang}: only {len(hs)} section headings, cannot place the figure")
+    s = s[:hs[2]] + fig + s[hs[2]:]
     # aside: info card and controls
     li = LANGS.index(lang)
     h_about, h_cat, h_players, h_platform, h_price, h_controls = {
@@ -145,7 +211,7 @@ def build(slug, lang, dry=False):
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
              '    </div>\n    <div class="info-card">\n      <h2>%s</h2>\n      %s\n    </div>\n  </aside>'
-             % (h_about, h_cat, spec["category"], h_players, spec["players"][li],
+             % (h_about, h_cat, spec["category"][li], h_players, spec["players"][li],
                 h_platform, spec["platform"][li], h_price, spec["price"][li],
                 h_controls, spec["control"][li], h_controls, ctrl))
     once(r'<aside class="side">.*?</aside>', aside, "aside")

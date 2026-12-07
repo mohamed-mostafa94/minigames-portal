@@ -1,0 +1,46 @@
+==TITLE
+Duckling Rush.io - Play Duckling Rush.io Free Online
+==DESC
+Play Duckling Rush.io online for free, no download. Swim a pond as a mama duck, scoop up lost ducklings, steal them from rival mamas and finish the round with the longest line.
+==LEDE
+One pond, five mama ducks and a lot of ducklings. The line behind you is your score, and every rival in the water is trying to take it away.
+==ALT
+duckling rush io
+==ARTICLE
+<h2 class="sec">What Duckling Rush.io is</h2>
+<p>Duckling Rush.io is a pond arena game with a queue behind you. You are a mama duck, and your ducklings follow in a line that grows every time you swim over a lost one. The pond is shared: other mama ducks are doing the same thing, and if you cut across their line you take the tail of it with you. At the end of the round the longest line wins bread.</p>
+<p>The provider puts the round at ninety seconds, which is the right length for a game like this. Long enough to build something, short enough that losing it hurts for about a second before the next round starts.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The pond fills most of the frame in soft blue, scattered with lily pads and pale fish shapes in the water. A strip of grass and reeds runs along the top, and that is where the ducklings start: a white mama duck sits at the top edge with a line of small yellow ducklings queued behind her.</p>
+<p>In the top left corner a ranking panel lists five names: YOU, in first place with 29, then Big Gary on 22, Penny on 21, Sir Quacksalot on 19 and Lulu on 15. A clock in the top centre reads 0:18. In the bottom left a rounded counter shows a duckling icon and x29, and in the bottom right a big round button reads QUACK!.</p>
+<h2 class="sec">Swimming, and the line behind you</h2>
+<p>The duck always moves forward, so steering is the whole control. Hold and drag with the mouse or a finger and the duck turns towards where you point, and the line follows the path you took. That last part matters: your ducklings trace your route, so a wide lazy turn strings them out across the pond while a tight turn keeps them bunched behind you.</p>
+<p>Keyboard players get arrow keys or WASD to steer, and space for the same burst the button gives. The provider's instruction is the same in both cases: the duck swims forward on its own and you decide where.</p>
+<h2 class="sec">Taking ducklings, and taking them from someone else</h2>
+<p>Scooping up a lost duckling is the simple half. Swim over one and it joins the back of your line, which is how a line gets built in the first place. The other half is the part that makes the pond a contest: cutting through a rival's line steals the ducklings behind the point where you crossed.</p>
+<p>That single rule turns every other player into a moving target and a moving threat. A long line is worth a lot and is also the most attractive thing in the water, so the leader is always the one being hunted, and the ducklings you have collected are the ones you can lose in a second.</p>
+<h2 class="sec">The pike, and the QUACK burst</h2>
+<p>The provider puts a hungry pike in the pond as the thing to dodge. It is the reason a straight sprint across open water is not always the right move: the pond has a hazard in it that does not care how long your line is.</p>
+<p>The QUACK button in the bottom right is your burst. It gives a speed push and a shockwave that makes nearby rivals wobble, which is the tool for escaping a bad position or for arriving at a cluster of ducklings before anyone else. Like any burst, the skill is in when not to spend it.</p>
+<h2 class="sec">Ducklings with personalities</h2>
+<p>Not every duckling in the pond is the same. The provider lists sleepy, brown, punk and rubber ones, plus rare golden ducklings worth extra, and that small piece of variety does real work: it gives you a reason to cross the pond for one particular duckling instead of hoovering up whatever is nearest.</p>
+<h2 class="sec">Ninety seconds, and what the clock does</h2>
+<p>The clock in the frame reads 0:18 here, counting down inside a ninety-second round. Everything about the game is shaped by that: the line you build in the first half is what you defend in the second, and the last twenty seconds are usually where a careful player either runs for open water or goes hunting for someone else's tail.</p>
+<p>There is no long session to manage and nothing to carry between rounds. A round ends, the longest line wins, and the next one starts level.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game is built at 720 by 1280, a tall portrait frame, so it is made for a phone held upright. In that position the pond fills the width, the QUACK button sits under the thumb, and dragging a finger steers without covering the line behind you.</p>
+<p>On a desktop the frame stays portrait, so you play in a tall column with the pond in the middle of a wide screen. The mouse works perfectly well and the drag is the same gesture, but a game about threading a line through a crowded pond is easier to read when the whole pond is in front of your thumb than when it is a strip on a monitor.</p>
+<h2 class="sec">Doing well</h2>
+<p><b>Turn tightly to keep the line together.</b> A line strung out across the pond is a line that is easy to cut. Tight turns keep your ducklings bunched behind you where they are harder to reach.</p>
+<p><b>Cut across, do not chase.</b> You steal by crossing a rival's line, not by following it. Aim for the gap between two ducklings and swim through it.</p>
+<p><b>Do not lead early.</b> The leader is the most hunted duck in the pond. Building in the last thirty seconds is often safer than building in the first thirty.</p>
+<p><b>Keep the burst for a reason.</b> A QUACK spent escaping a cut line is worth more than one spent crossing open water a second faster.</p>
+<h2 class="sec">Who it suits</h2>
+<p>This is an arcade game for someone who likes a short round with other players in it. It is cute on the surface and quite sharp underneath: the pond is a queue you are trying to build while everyone else tries to take it. If you want a game to think your way through alone, this is not it. If you want ninety seconds of swimming, stealing and getting away with it, it does that in a browser tab with nothing to install.</p>
+==FAQ
+<details><summary>Is Duckling Rush.io free to play?</summary><p>Yes. Duckling Rush.io is free, runs in your browser and needs no download or sign-up.</p></details>
+<details><summary>How do you play Duckling Rush.io?</summary><p>Hold and drag, or use the arrow keys, to steer a mama duck that always swims forward. Swim over ducklings to collect them and cross a rival's line to steal the ones behind it.</p></details>
+<details><summary>How long is a round?</summary><p>The provider puts a round at ninety seconds, and the clock in the frame counts down inside it.</p></details>
+<details><summary>What does the QUACK button do?</summary><p>It gives a burst of speed and a shockwave that makes nearby rivals wobble.</p></details>
+<details><summary>What are the golden ducklings?</summary><p>Rare ducklings worth extra, alongside the sleepy, brown, punk and rubber ones.</p></details>
+<details><summary>Does Duckling Rush.io work on a phone?</summary><p>Yes. It is built at 720 by 1280, a portrait shape, so it suits a phone held upright.</p></details>

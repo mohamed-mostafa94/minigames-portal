@@ -1,0 +1,46 @@
+==TITLE
+Scampurr - Jouez à Scampurr gratuitement en ligne
+==DESC
+Jouez à Scampurr gratuitement en ligne, sans téléchargement. Guidez un chat noir et blanc sur les toits de Paris, puis dépliez-le en plein vol pour qu'il retombe sur ses pattes sans perdre sa vitesse.
+==LEDE
+Un chat dévale les toits en pente de Paris, roulé en boule. Tout le jeu tient au moment où on le déplie : trop tôt, la course est perdue ; trop tard, l'atterrissage est raté.
+==ALT
+scampurr
+==ARTICLE
+<h2 class="sec">Ce qu'est Scampurr</h2>
+<p>Scampurr est un runner de toits avec une seule idée en son centre. Votre chat descend les toits en pente de Paris roulé en boule, et prend de la vitesse à mesure qu'il avance. Pour se poser sans dégâts, il doit être déplié, pattes vers le bas, au moment où il touche le toit. Touchez trop tôt et il sort de sa boule trop vite ; trop tard et il frappe les tuiles encore roulé. Un atterrissage propre garde son élan et la course continue.</p>
+<p>L'éditeur dit que le timing est tout, et ce n'est pas une phrase de présentation ici : le jeu tient à un seul bouton pressé au bon instant, encore et encore, avec des toits de moins en moins indulgents. Diriger est la partie facile. L'atterrissage, c'est le jeu.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est clair et dessiné en formes plates de bande dessinée : un grand soleil pâle dans un ciel lavande, une rangée de nuages doux, et la silhouette de Paris à l'horizon avec ses coupoles et ses flèches. Dessous, les toits de tuiles rouges remplissent toute la moitié basse de l'image, descendant et s'éloignant de la caméra.</p>
+<p>Le chat est au milieu du toit le plus proche, un chat noir et blanc roulé en boule ronde, noir avec un visage et des pattes blancs rentrés. Dans le coin en haut à gauche, une pastille arrondie affiche 2m, et dessous un compteur jaune avec une icône de poisson affiche 0. Un bouton pause occupe le coin en haut à droite.</p>
+<h2 class="sec">Le dépliage, et l'anneau qui donne le moment</h2>
+<p>La consigne de l'éditeur est la description la plus claire du mécanisme : dépliez quand l'anneau devient vert pour réussir un atterrissage parfait. Le jeu ne vous laisse donc pas deviner l'image près. Quelque chose à l'écran change de couleur à l'approche du toit, et cette couleur est le signal. Regardez-la, pas le chat.</p>
+<p>C'est un choix généreux dans un genre qui demande d'ordinaire de sentir le timing. Ici le timing est montré, et l'habileté se déplace vers la lecture du signal à toute vitesse et la confiance qu'on lui accorde, au lieu de toucher une fraction de seconde trop tôt parce que le toit arrive vite.</p>
+<h2 class="sec">Parfaits, vitesse et chaîne</h2>
+<p>Un atterrissage parfait garde votre vitesse, et garder la vitesse est le but de toute la course. Chaque atterrissage propre nourrit le tronçon suivant, et la course devient un rythme : rouler, signal, déplier, atterrir. Casser le rythme avec un mauvais atterrissage coûte à la course tout ce qu'elle avait bâti, ce qui est une punition plus lourde que de l'arrêter net.</p>
+<p>L'éditeur parle d'enchaîner les combos, et c'est bien la forme : un bon atterrissage rend le suivant plus payant, donc la course n'est pas une suite de sauts séparés mais une seule ligne qu'on cherche à ne pas rompre.</p>
+<h2 class="sec">Sardines, manteaux et améliorations</h2>
+<p>Sur les toits, il y a des sardines et des bonus à ramasser, et le compteur de poissons dans le coin est ce que vous collectionnez. Ce que vous en faites est le jeu long : le chat peut monter de niveau, et il y a des manteaux, des écharpes et des améliorations à débloquer. Un chat avec une nouvelle écharpe, c'est peu de chose, mais c'est le genre de peu de chose qui fait qu'une course vous appartient plutôt qu'au jeu.</p>
+<p>Rien de tout cela ne change la règle de l'atterrissage. Un meilleur chat doit encore être déplié au bon moment sur le bon toit, ce qui est le bon ordre pour un jeu construit sur un bouton.</p>
+<h2 class="sec">Cinq quartiers et la course du jour</h2>
+<p>Les toits traversent cinq quartiers de la ville, donc l'horizon change à mesure qu'on avance, et la course du jour donne une raison de revenir jouer chaque jour. Entre les deux, on couvre ce dont un runner sans fin a besoin : un endroit nouveau à regarder, et une raison de recommencer.</p>
+<h2 class="sec">Le rythme, et les deux minutes</h2>
+<p>La pastille en haut à gauche du cadre affiche 2m, donc une course est une chose courte plutôt qu'une séance ouverte. Cela convient au mécanisme. Un jeu qui demande une pression parfaitement minutée toutes les quelques secondes est meilleur par courtes séquences que sur une longue session, et deux minutes suffisent à installer un rythme tout en étant assez courtes pour qu'une course cassée ne ressemble pas à une soirée perdue.</p>
+<p>Le bouton pause en haut à droite est là pour le moment où l'on sonne à la porte. Rien dans le cadre ne vous punit de l'utiliser.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu est construit en 960 par 540, un cadre paysage, donc plus large que haut. Sur un ordinateur cela lui va : les toits courent sur une fenêtre large et le chat a de la place devant lui, la souris dirige et un clic déplie.</p>
+<p>Sur un téléphone le cadre reste paysage : les toits arrivent comme une bande large dans un écran haut. Les commandes tactiles fonctionnent, un glissement dirige et un toucher déplie, mais l'image est plus petite que le jeu ne le voudrait. Tourné sur le côté, il remplit la largeur, et pour un jeu qui repose sur la lecture d'un signal à toute vitesse, cette différence compte.</p>
+<h2 class="sec">Bien jouer</h2>
+<p><b>Regardez le signal, pas le chat.</b> L'anneau devient vert avant que l'atterrissage ne compte. Réagir à la couleur vous mettra à l'heure bien plus souvent qu'en jugeant la distance au toit.</p>
+<p><b>Ne touchez pas trop tôt par nervosité.</b> Le dépliage précoce est la façon la plus courante de perdre une bonne course, parce que le toit est encore loin et que le chat est déjà sorti de sa boule.</p>
+<p><b>Dirigez avant l'atterrissage, jamais pendant.</b> Placez le chat tôt, puis laissez la direction tranquille et donnez toute votre attention au dépliage.</p>
+<p><b>Prenez les sardines qui sont sur votre ligne.</b> Courir après une sardine à travers le toit, c'est ainsi que les courses finissent. Ramassez ce qui est déjà devant vous et laissez le reste.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>C'est un jeu pour qui aime une seule compétence difficile et une course courte. C'est clair et sympathique à regarder, et sous le chat de bande dessinée il y a un test de timing qui ne s'adoucit pas. Si vous voulez un jeu à explorer ou à résoudre, ce n'est pas celui-ci. Si vous voulez deux minutes à essayer de réussir parfaitement une seule chose, encore et encore, il le fait dans un onglet de navigateur, sans rien à installer.</p>
+==FAQ
+<details><summary>Scampurr est-il gratuit ?</summary><p>Oui. Scampurr est gratuit, fonctionne dans le navigateur et ne demande ni téléchargement ni inscription.</p></details>
+<details><summary>Comment joue-t-on à Scampurr ?</summary><p>Dirigez le chat sur les toits, puis dépliez-le en plein vol pour qu'il retombe sur ses pattes. Dépliez quand l'anneau devient vert pour un atterrissage parfait.</p></details>
+<details><summary>Que fait un atterrissage parfait ?</summary><p>Il garde votre vitesse et poursuit la chaîne de combos, ce qui rend le tronçon suivant plus payant.</p></details>
+<details><summary>À quoi servent les sardines ?</summary><p>Elles se ramassent sur les toits et nourrissent le jeu long : monter le chat de niveau et débloquer manteaux, écharpes et améliorations.</p></details>
+<details><summary>Combien de temps dure une course ?</summary><p>Le minuteur dans le coin du cadre affiche 2m, donc une course est une courte séquence plutôt qu'une séance ouverte.</p></details>
+<details><summary>Scampurr fonctionne-t-il sur téléphone ?</summary><p>Oui. Faites glisser pour diriger et touchez pour déplier, et tournez le téléphone sur le côté pour que les toits remplissent la largeur.</p></details>
