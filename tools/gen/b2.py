@@ -200,19 +200,55 @@ a{color:inherit;text-decoration:none}
 """
 
 
+GTAG_SRC = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>'
+GTAG_DEFERRED = ('<script>(function(){function l(){var s=document.createElement("script");s.async=true;'
+                 's.src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC";'
+                 'document.head.appendChild(s);}'
+                 'if(document.readyState==="complete"){setTimeout(l,0);}'
+                 'else{window.addEventListener("load",l,{once:true});}})();</script>')
+EXTRA_CSS = "\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}\n"
+# Cards below the fold carry their image in data-src and are started by this observer
+# with a 300px margin. The link, the alt text and the name stay in the document, so the
+# crawl sees every game; only the image bytes wait.
+EXTRA_JS = ("<script>document.addEventListener('DOMContentLoaded',function(){"
+            "var L=document.querySelectorAll('img[data-src]');if(!L.length)return;"
+            "function set(i){var s=i.getAttribute('data-src'),ss=i.getAttribute('data-srcset');"
+            "if(ss)i.setAttribute('srcset',ss);if(s)i.setAttribute('src',s);}"
+            "if(!('IntersectionObserver' in window)){Array.prototype.forEach.call(L,set);return;}"
+            "var io=new IntersectionObserver(function(es){es.forEach(function(e){"
+            "if(e.isIntersecting){set(e.target);io.unobserve(e.target);}});},{rootMargin:'300px 0px'});"
+            "Array.prototype.forEach.call(L,function(i){io.observe(i);});});</script>")
+
+
+def defer_gtag(head):
+    """Load gtag after the load event so it is off the critical path.
+
+    The inline dataLayer + config stay inline, so the pageview is queued and sent
+    the moment the library arrives; only the 180 KB download moves.
+    """
+    return head.replace(GTAG_SRC, GTAG_DEFERRED)
+
+
 def esc(s):
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
 
 def card(g, lang, eager=False):
     lng = " long" if len(g["name"][lang]) > 26 else ""
-    return ('<a class="b2-c" href="/game/%s/"><span class="b2-art"><img src="/assets/icons/%s-240.webp" '
-            'srcset="/assets/icons/%s-120.webp 120w, /assets/icons/%s-240.webp 240w" '
-            'sizes="(min-width:760px) 9vw, 30vw" alt="%s" width="240" height="240" %s decoding="async"></span>'
-            '<span class="b2-nm%s">%s</span></a>'
-            % (g["slug"], g["slug"], g["slug"], g["slug"], esc(g["name"][lang]), 
-               "loading=\"eager\"" if eager else "loading=\"lazy\"", lng, esc(g["name"][lang])))
-
+    nm = esc(g["name"][lang])
+    if eager:
+        img = ('<img src="/assets/icons/%s-240.webp" srcset="/assets/icons/%s-120.webp 120w, '
+               '/assets/icons/%s-240.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
+               'width="240" height="240" loading="eager" fetchpriority="high" decoding="async">'
+               % (g["slug"], g["slug"], g["slug"], nm))
+    else:
+        img = ('<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" '
+               'data-src="/assets/icons/%s-240.webp" data-srcset="/assets/icons/%s-120.webp 120w, '
+               '/assets/icons/%s-240.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
+               'width="240" height="240" fetchpriority="low" decoding="async">'
+               % (g["slug"], g["slug"], g["slug"], nm))
+    return ('<a class="b2-c" href="/game/%s/"><span class="b2-art">%s</span>'
+            '<span class="b2-nm%s">%s</span></a>' % (g["slug"], img, lng, nm))
 
 def langpills(lang, kind, slug=None):
     out = []
@@ -277,7 +313,7 @@ def build_home(lang):
     footer = s[foot_at:bnav_at]
     tail = s[bnav_at:]
     t = T[lang]
-    out = [head.replace("</head>", "<style>%s</style>\n</head>" % CSS), body_open]
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
     out.append(head_common(lang, "home"))
     out.append(h1.replace('class="pageh1"', 'class="b2-ph1"'))
     out.append(chips(lang, "all"))
@@ -303,7 +339,7 @@ def build_cat(lang, cat):
     tail = s[bnav_at:]
     t = T[lang]
     games = [g for g in ORDER if g["cat"] == cat]
-    out = [head.replace("</head>", "<style>%s</style>\n</head>" % CSS), body_open]
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
     out.append(head_common(lang, "home"))
     out.append(h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1) if "<h1 class=" not in h1
                else re.sub(r'class="[^"]*"', 'class="b2-ph1 b2-ph1v"', h1, count=1))
@@ -358,7 +394,7 @@ def build_game(lang, g):
         seen = {g["slug"]} | {x["slug"] for x in same}
         same += [x for x in ORDER if x["slug"] not in seen][:12 - len(same)]
     t = T[lang]
-    out = [head.replace("</head>", "<style>%s</style>\n</head>" % CSS), body_open]
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
     cat_href = ("/category/%s/" % cat if lang == "en" else "/%s/category/%s/" % (lang, cat)) \
         if cat in ("puzzle", "arcade", "cards") else ("/games/" if lang == "en" else "/%s/games/" % lang)
     out.append('<div class="b2-gbar"><a class="b2-bk" href="%s" aria-label="%s">&#8249;</a>'
