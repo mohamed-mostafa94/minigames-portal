@@ -13,7 +13,7 @@ import glob, pathlib
 VARIANTS = [
     "body.expanded .stage-frame{aspect-ratio:auto !important;flex:1 1 auto;min-height:0;margin:auto;background:transparent}",
     "body.expanded .stage-frame{aspect-ratio:var(--gpos,var(--gar,4/3)) !important;flex:0 1 auto;"
-    "width:min(100%,calc((100dvh - 56px) * var(--gposr,0.75)));height:auto;max-height:calc(100dvh - 56px);"
+    "width:min(100%,calc((100dvh - 56px) * var(--gposr,0.75)));height:auto !important;max-height:calc(100dvh - 56px);"
     "min-height:0;margin:auto;background:transparent}",
     "body.expanded .stage-frame{aspect-ratio:var(--gpos,var(--gar,4/3)) !important;flex:0 1 auto;"
     "width:min(100%,calc((100dvh - 56px) * var(--gposr,0.75)));max-width:none;height:auto;"
@@ -21,7 +21,7 @@ VARIANTS = [
 ]
 NEW = ("body.expanded .stage-frame{aspect-ratio:var(--gpos,var(--gar,4/3)) !important;flex:0 1 auto;"
        "width:min(100%,calc((100dvh - 56px) * var(--gposr,0.75))) !important;max-width:none !important;"
-       "height:auto;max-height:calc(100dvh - 56px);min-height:0;margin:auto;background:transparent}")
+       "height:auto !important;max-height:calc(100dvh - 56px);min-height:0;margin:auto;background:transparent}")
 
 files = sorted(glob.glob('game/*/index.html') + glob.glob('ar/game/*/index.html') + glob.glob('fr/game/*/index.html'))
 changed = already = 0
