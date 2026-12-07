@@ -98,6 +98,24 @@ SPECS = {
         control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
         control2=("Hold and drag to steer, tap QUACK for a burst", "أمسك واسحب للتوجيه، والمس QUACK للدفعة", "Maintenez et glissez pour diriger, touchez QUACK pour l'élan"),
     ),
+    "fruit-merge-reloaded": dict(
+        title="Fruit Merge Reloaded",
+        alt="fruit merge reloaded",
+        category=("Fun", "مرح", "Fun"),
+        crumb_href="../../games/",
+        embed="https://play.gamepix.com/fruit-merge-reloaded/embed?sid=99N79",
+        w=405, h=720,
+        poster=(405, 720),
+        fig=("Fruit Merge Reloaded: a glass jar on a pale yellow board with two blueberries, a strawberry and a plum inside, a plum falling from the drop line, SCORE 14 and HIGH 0 at the top, NEXT FRUIT showing a plum, and the evolution wheel of fruit portraits in the top left corner",
+             "Fruit Merge Reloaded: برطمان زجاجي على لوح أصفر شاحب وفيه عنبيتان وفراولة وبرقوقة، وبرقوقة تسقط من خط الإسقاط، وفي الأعلى SCORE 14 وHIGH 0، وNEXT FRUIT يعرض برقوقة، وعجلة التطوّر بصور الفاكهة في الركن الأعلى الأيسر",
+             "Fruit Merge Reloaded : un bocal en verre sur un plateau jaune pâle avec deux myrtilles, une fraise et une prune, une prune qui tombe de la ligne de chute, SCORE 14 et HIGH 0 en haut, NEXT FRUIT montrant une prune, et la roue d'évolution des fruits dans le coin supérieur gauche"),
+        genre_en="Fun",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Aim and drop a fruit, merge two of the same into the next one", "وجّه الفاكهة وأسقطها، وادمج اثنتين متشابهتين في التالية", "Visez et lâchez un fruit, fusionnez deux identiques en le suivant"),
+    ),
 }
 
 def lang_of(lang):
@@ -174,6 +192,13 @@ def build(slug, lang, dry=False):
     land = pw > ph
     once(r'class="stage stage-(?:port|land)"', 'class="stage stage-%s"' % ("land" if land else "port"), "stage class")
     once(r'(<span class="chip">)[^<]*(</span>)', lambda m: m.group(1) + spec["category"][LANGS.index(lang)] + m.group(2), "stage chip")
+    if spec.get("crumb_href"):
+        # only the crumb inside the breadcrumb nav; the header and footer carry category links too
+        pat = r'(<nav class="crumbs"[^>]*>.*?)<a href="\.\./\.\./category/[a-z-]+/">[^<]*</a>'
+        m = re.search(pat, s, flags=re.S)
+        if not m:
+            raise SystemExit(f"{slug}:{lang}: no breadcrumb crumb to rewrite")
+        s = s[:m.start()] + m.group(1) + '<a href="%s">%s</a>' % (spec["crumb_href"], spec["category"][LANGS.index(lang)]) + s[m.end():]
     # the embed
     pp = "../../../play-ext" if lang in ("ar", "fr") else "../../play-ext"
     src = ("%s/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1"
@@ -235,6 +260,10 @@ def build(slug, lang, dry=False):
             node["url"] = url_for(lang)
         if node.get("@type") == "BreadcrumbList":
             node["itemListElement"][-1]["name"] = spec["title"]
+            if spec.get("crumb_href"):
+                crumb = node["itemListElement"][1]
+                crumb["name"] = spec["category"][LANGS.index(lang)]
+                crumb["item"] = "https://boxgames.online" + spec["crumb_href"].replace("../../", "/")
     s = re.sub(r'(<script type="application/ld\+json">).*?(</script>)',
                lambda mm: mm.group(1) + json.dumps(js, ensure_ascii=False) + mm.group(2), s, count=1, flags=re.S)
 
