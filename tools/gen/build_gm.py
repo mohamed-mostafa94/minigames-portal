@@ -349,6 +349,23 @@ SPECS = {
         control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
         control2=("Swap two neighbouring pieces to make a line of three", "بدّل قطعتين متجاورتين لتكوين صفّ من ثلاث", "Échangez deux pièces voisines pour former une ligne de trois"),
     ),
+    "arrow-escape-maze-puzzle": dict(
+        title="Arrow Escape - Maze Puzzle",
+        alt="arrow escape maze puzzle",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://play.gamepix.com/arrow-escape-maze-puzzle/embed?sid=99N79",
+        w=480, h=320,
+        poster=(800, 533),
+        fig=('Arrow Escape - Maze Puzzle level 2: a dark navy board holding five arrows in a compact cluster in the middle, a cyan arrow bent into two heads with one pointing right at its top and one pointing down at its bottom, a pink arrow pointing right, a red arrow pointing up, a yellow arrow pointing down and a purple arrow pointing up, with three dark hearts along the top edge',
+             'Arrow Escape - Maze Puzzle المرحلة 2: لوح كحلي داكن يحمل خمسة أسهم في مجموعة صغيرة في الوسط، سهم سماوي مثنًى برأسين أحدهما إلى اليمين في أعلاه والآخر إلى الأسفل في أسفله، وسهم وردي إلى اليمين، وسهم أحمر إلى الأعلى، وسهم أصفر إلى الأسفل، وسهم بنفسجي إلى الأعلى، وثلاثة قلوب داكنة على الحافة العليا',
+             "Arrow Escape - Maze Puzzle niveau 2 : un plateau bleu marine sombre portant cinq flèches en un groupe compact au centre, une flèche cyan pliée en deux pointes, l'une vers la droite en haut et l'autre vers le bas en bas, une flèche rose vers la droite, une flèche rouge vers le haut, une flèche jaune vers le bas et une flèche violette vers le haut, avec trois cœurs sombres le long du bord supérieur"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Tap or click", "لمس أو نقر", "Toucher ou clic"),
+        control2=("Tap an arrow whose way out is clear", "المس سهماً طريقه إلى الحافة خالٍ", "Touchez une flèche dont la sortie est libre"),
+    ),
 }
 
 def lang_of(lang):

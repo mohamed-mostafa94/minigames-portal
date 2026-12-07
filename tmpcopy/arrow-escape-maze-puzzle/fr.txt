@@ -1,0 +1,60 @@
+==TITLE
+Arrow Escape - Maze Puzzle : jouez gratuitement en ligne
+==DESC
+Jouez à Arrow Escape - Maze Puzzle gratuitement dans votre navigateur, sans téléchargement. Touchez une flèche seulement quand la sortie est libre, regardez-la quitter le plateau et gardez vos trois cœurs.
+==LEDE
+Des flèches pointent dans quatre directions sur un plateau sombre, et l'une d'elles ne part que si rien ne lui barre la route. Dégagez la voie, touchez la flèche, et sa case devient un cercle en pointillés. Trois cœurs, c'est toute la marge d'erreur.
+==ALT
+arrow escape maze puzzle
+==ARTICLE
+<h2 class="sec">Qu'est-ce que Arrow Escape - Maze Puzzle</h2>
+<p>Un puzzle de logique directionnelle, un toucher à la fois. Le plateau porte des flèches qui pointent vers le haut, le bas, la gauche et la droite, et chaque flèche ne peut sortir qu'en filant vers le bord dans la direction de sa pointe. Ce qui l'arrête, c'est une autre flèche plantée sur cette ligne.</p>
+<p>Les étiquettes de l'éditeur sont puzzle, clicker, casual et brain, et la forme tient des quatre : pas de chronomètre, pas de réflexes, un petit plateau et une décision par toucher. La réflexion est dans l'ordre des touchers, pas dans leur vitesse.</p>
+<p>Le jeu est fait sous Construct 3 et tourne dans le navigateur sur ordinateur, mobile et tablette. Rien à installer, aucun compte derrière.</p>
+
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le bleu marine sombre remplit l'écran. Cinq flèches forment un groupe compact au centre : une flèche cyan pliée en deux pointes, l'une vers la droite en haut et l'autre vers le bas en bas, une flèche rose vers la droite, une flèche rouge vers le haut, une flèche jaune vers le bas et une flèche violette vers le haut. Trois cœurs sombres courent le long du bord supérieur.</p>
+<p>Ce groupe est tout le puzzle. Rien d'autre n'est sur le plateau, et l'espace vide autour de lui est l'endroit où le mouvement se produit : la sortie d'une flèche va de sa pointe au bord de l'écran, et tout ce qui se trouve sur cette ligne doit avoir disparu avant.</p>
+
+<h2 class="sec">Une règle, à chaque toucher</h2>
+<p>Touchez une flèche dont le chemin vers le bord est libre et elle file hors du plateau. Touchez-en une dont le chemin est bouché et le toucher compte comme une erreur. C'est l'ensemble des règles au départ, et les niveaux suivants ajoutent des blocs et des restrictions par-dessus.</p>
+<p>Lire le groupe est plus simple qu'il n'y paraît. La flèche rose pointe vers la droite dans le trait vertical de la flèche jaune, et la jaune pointe vers le bas dans le vide : la jaune est libre, la rose ne l'est pas. Retirez la jaune et la rose se libère. La violette, à droite, pointe vers le haut dans une colonne dégagée et aurait pu partir en premier.</p>
+<p>Deux flèches qui se font face se bloquent mutuellement. La pointe cyan tournée vers la droite et la flèche rose veulent la même voie, donc celle qui part en second est celle qui avait besoin de la première.</p>
+
+<h2 class="sec">Trois cœurs</h2>
+<p>Les vies sont le seul coût. Trois cœurs longent le bord supérieur du plateau, dessinés sombres sur le bleu marine, et un toucher sur une flèche bloquée en dépense un. Il n'y a ni score, ni chronomètre, ni budget de coups à surveiller, et le numéro de niveau dans le coin est le seul autre chiffre de l'écran.</p>
+<p>Un mauvais toucher n'est pas silencieux. La flèche reste où elle est et un cœur s'en va, ce qui est la façon du jeu de dire que la voie lue n'était pas libre. Perdre les trois termine la tentative, et le niveau repart avec la même disposition.</p>
+
+<h2 class="sec">Les cases en pointillés</h2>
+<p>Quand une flèche part, sa case reste en place sous forme d'un petit cercle en pointillés. Un plateau à mi-parcours est donc un mélange de flèches pleines et de vides pointillés, et ces vides sont la trace de ce qui est déjà sorti.</p>
+<p>Dans ma propre session au niveau deux, la flèche violette de droite est partie la première et a laissé une colonne de cinq cercles en pointillés là où était sa voie. Cette colonne est le signe de progression le plus net que le jeu donne : les flèches restantes sont celles que quelque chose bloque encore.</p>
+
+<h2 class="sec">Les niveaux</h2>
+<p>Chaque niveau est une disposition nouvelle, et le numéro dans le coin supérieur gauche dit lequel. Les plateaux se densifient et les flèches commencent à pointer dans des nœuds plus serrés.</p>
+<p>Les niveaux suivants ajoutent des pièces et des restrictions, si bien qu'une séquence qui marchait sur un plateau simple cesse de marcher dès qu'un nouvel élément s'en mêle. Le jeu prévoit aussi des indices pour le moment où un plateau cesse d'avoir un sens, ce qui vaut la peine d'être su avant de dépenser un cœur sur une supposition.</p>
+
+<h2 class="sec">La bannière entre deux niveaux</h2>
+<p>Retirez la dernière flèche et le plateau laisse place à un écran de fin : les mots Level completed! en jaune, le numéro du niveau en dessous en blanc, un visage jaune à lunettes de soleil avec un sourire, et un bouton vert Continue qui nomme le niveau qu'il ouvre.</p>
+<p>Le bouton est le seul passage, et il est assez large pour être touché au pouce sans viser. Rien d'autre n'apparaît sur cet écran, donc aucun menu à lire entre deux plateaux.</p>
+
+<h2 class="sec">Toucher, souris et forme d'écran</h2>
+<p>L'éditeur annonce le jeu dans le navigateur sur ordinateur, mobile et tablette, en paysage comme en portrait. Chaque entrée est un seul toucher ou clic sur une flèche, donc un téléphone tenu dans un sens ou dans l'autre se joue pareil et rien n'a besoin d'être glissé ou maintenu.</p>
+<p>Sur un écran large, le groupe se tient au centre avec beaucoup d'espace sombre autour, et cet espace est le plateau plutôt qu'une marge : une flèche qui part le traverse jusqu'au bord, donc le vide est là où le mouvement se voit.</p>
+
+<h2 class="sec">Comment bien jouer</h2>
+<p>Partez du bord et avancez vers l'intérieur. Une flèche sans rien devant elle est libre, et chaque flèche retirée peut libérer celle qui la suivait, donc les touchers sûrs sont en général les plus extérieurs d'abord.</p>
+<p>Lisez la direction, pas la couleur. La couleur ne fait que séparer les flèches les unes des autres ; ce qui décide d'un toucher, c'est le sens de la pointe et ce qui se trouve sur la ligne entre cette pointe et le bord.</p>
+<p>Repérez les flèches qui pointent l'une vers l'autre avant de toucher quoi que ce soit. Une paire de ce genre doit être cassée de l'extérieur, et la pièce qui la casse est souvent celle qui pointe vers l'espace libre.</p>
+<p>Gardez les cœurs pour la fin. Un toucher bloqué donne une information, mais il coûte une vie : essayez l'ordre qui n'utilise que des flèches déjà lues comme libres, et gardez les suppositions pour la dernière voie.</p>
+<p>L'annulation ne fait pas partie du jeu, ce qui rend les dix premières secondes d'un nouveau plateau l'endroit le moins cher pour réfléchir. Lisez les quatre directions une fois, trouvez les flèches libres, et commencez là.</p>
+
+<h2 class="sec">Pour qui c'est</h2>
+<p>Pour qui aime un puzzle sans chronomètre. Le plateau est assez petit pour être lu d'un coup d'œil et la réponse est une séquence, ce qui en fait une bonne pause courte et une chose facile à poser au milieu d'un plateau.</p>
+<p>Cela convient aussi à un téléphone tenu d'une main : un toucher par décision, pas de défilement, pas de lecture, et le numéro de niveau dans le coin pour dire où vous en êtes.</p>
+==FAQ
+<details><summary>Arrow Escape - Maze Puzzle est-il gratuit ?</summary><p>Oui. Il tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Touchez une flèche dont le chemin vers le bord est libre. Elle file hors du plateau et laisse une case vide en pointillés. Toucher une flèche bloquée compte comme une erreur.</p></details>
+<details><summary>Que veulent dire les trois cœurs ?</summary><p>Ce sont vos vies. Un toucher sur une flèche bloquée en prend un, et perdre les trois termine la tentative et relance le niveau.</p></details>
+<details><summary>Que sont les cercles en pointillés ?</summary><p>Des cases qu'une flèche a déjà quittées. Un plateau à mi-parcours montre côte à côte les flèches pleines et les vides pointillés, donc les points sont la trace de ce qui est parti.</p></details>
+<details><summary>Est-ce que cela marche sur téléphone ?</summary><p>Oui. Le jeu tourne dans le navigateur sur ordinateur, mobile et tablette, en paysage ou en portrait, et chaque coup est un seul toucher ou clic.</p></details>
+<details><summary>Y a-t-il un chronomètre ou un score ?</summary><p>Non. Il n'y a ni horloge ni score, seulement les cœurs, les flèches et le numéro de niveau dans le coin.</p></details>

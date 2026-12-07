@@ -1,0 +1,60 @@
+==TITLE
+Arrow Escape - Maze Puzzle: Play Free Online
+==DESC
+Play Arrow Escape - Maze Puzzle free in your browser, no download. Tap an arrow only when its way out is clear, watch it drive off the board, and keep your three hearts.
+==LEDE
+Arrows point four ways on a dark board, and one leaves only if nothing stands in front of it. Clear the lane, tap the arrow, and its cell turns into a dotted circle. Three hearts is the whole allowance for a wrong tap.
+==ALT
+arrow escape maze puzzle
+==ARTICLE
+<h2 class="sec">What Arrow Escape - Maze Puzzle is</h2>
+<p>A directional logic puzzle, one tap at a time. The board holds arrows pointing up, down, left and right, and each arrow can only leave by driving off the edge in the direction its head points. What stops it is another arrow standing in that line.</p>
+<p>The publisher's tags are puzzle, clicker, casual and brain, and the shape fits all four: no timer, no reflexes, a small board and one decision per tap. The thinking is in the order of the taps, not in the speed of them.</p>
+<p>It is built in Construct 3 and runs in the browser on desktop, mobile and tablet. There is nothing to install and no account behind it.</p>
+
+<h2 class="sec">The screen in the frame</h2>
+<p>Dark navy fills the screen. Five arrows sit in a compact cluster in the middle: a cyan one bent into two heads, one pointing right at its top and one pointing down at its bottom, a pink arrow pointing right, a red arrow pointing up, a yellow arrow pointing down and a purple arrow pointing up. Three dark hearts run along the top edge.</p>
+<p>That cluster is the whole puzzle. Nothing else is on the board, and the empty space around it is where the movement happens: an arrow's way out runs from its head to the edge of the screen, and everything sitting in that line has to be gone first.</p>
+
+<h2 class="sec">One rule, applied to every tap</h2>
+<p>Tap an arrow whose path to the edge is clear and it drives off the board. Tap one whose path is blocked and the tap counts as a mistake. That is the rule set at the start, and later levels add blocks and move restrictions on top of it.</p>
+<p>Reading the cluster is easier than it looks. The pink arrow points right into the yellow arrow's upright stroke, and the yellow points down into open space, so the yellow is free and the pink is not. Take the yellow and the pink becomes free. The purple on the right points up a clear column and could have gone first.</p>
+<p>Two arrows facing each other lock each other out. The cyan head pointing right and the pink arrow pointing right both want the same lane, so whichever goes second is the one that needed the first.</p>
+
+<h2 class="sec">Three hearts</h2>
+<p>Lives are the only cost. Three hearts sit along the top edge of the board, drawn dark against the navy, and a tap on a blocked arrow spends one. There is no score, no clock and no move budget to watch, and the level number in the corner is the only other figure on the screen.</p>
+<p>A wrong tap is not silent. The arrow stays where it is and a heart goes, which is the game telling you the lane you read was not clear. Losing all three ends the attempt, and the level starts again with the same arrangement.</p>
+
+<h2 class="sec">The dotted slots</h2>
+<p>When an arrow leaves, its cell stays behind as a small dotted circle. A board part-way through is therefore a mix of solid arrows and dotted empties, and the empties are the record of what has already gone.</p>
+<p>In my own session on level two the purple arrow on the right went first and left a column of five dotted circles where its lane had been. That column is the clearest sign of progress the game gives you: the arrows that are left are the ones still blocked by something.</p>
+
+<h2 class="sec">Levels</h2>
+<p>Each level is a fresh arrangement, and the number in the top left corner says which one you are on. The boards grow denser and the arrows start pointing into tighter knots.</p>
+<p>Later levels add new pieces and restrictions, so a sequence that worked on a plain board stops working once something new is in the way. The game also carries hints for the moment a board stops making sense, which is worth knowing before you spend a heart on a guess.</p>
+
+<h2 class="sec">The banner between levels</h2>
+<p>Clear the last arrow and the board is replaced by a completion screen: the words Level completed! in yellow, the level number underneath in white, a yellow face in sunglasses with a grin, and a green Continue button that names the level it opens.</p>
+<p>The button is the only way on, and it is wide enough to hit with a thumb without aiming. Nothing else appears on that screen, so there is no menu to read between boards.</p>
+
+<h2 class="sec">Touch, mouse and screen shape</h2>
+<p>The publisher lists browser play on desktop, mobile and tablet, in both landscape and portrait. Every input is a single tap or click on an arrow, so a phone held either way plays the same and nothing has to be dragged or held.</p>
+<p>On a wide screen the cluster sits in the middle with a lot of dark space around it, and that space is the board rather than padding: an arrow leaving travels through it to the edge, so the emptiness is where the movement shows.</p>
+
+<h2 class="sec">How to play well</h2>
+<p>Start from the edge and work inward. An arrow with nothing in front of it is free, and every one you remove can free the arrow behind it, so the safe taps are usually the outermost ones first.</p>
+<p>Read direction, not colour. Colour only separates the arrows from each other; what decides a tap is which way the head points and what sits in the line between that head and the edge.</p>
+<p>Find the arrows that point into each other before you touch anything. A pair like that has to be broken from outside, and the piece that breaks it is usually the one pointing at open space.</p>
+<p>Spend the hearts late. A blocked tap is information, but it costs a life, so try the order that only uses arrows you have already read as free, and keep the guesses for the last lane.</p>
+<p>Undo is not part of the game, which makes the first ten seconds of a new board the cheapest place to plan. Read all four directions once, find the free arrows, and start there.</p>
+
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a puzzle with no clock. The board is small enough to read in one look and the answer is a sequence, which makes it a good fit for a short break and an easy one to put down mid-board.</p>
+<p>It also suits a phone in one hand: one tap per decision, no scrolling, no reading, and the level number in the corner to tell you how far you have come.</p>
+==FAQ
+<details><summary>Is Arrow Escape - Maze Puzzle free?</summary><p>Yes. It runs here in the browser with nothing to download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Tap an arrow whose path to the edge is clear. It drives off the board and leaves a dotted empty cell. Tapping an arrow that something blocks counts as a mistake.</p></details>
+<details><summary>What do the three hearts mean?</summary><p>They are your lives. A tap on a blocked arrow takes one, and losing all three ends the attempt and restarts the level.</p></details>
+<details><summary>What are the dotted circles?</summary><p>Cells an arrow has already left. A board part-way through shows solid arrows and dotted empties side by side, so the dots are the record of what has gone.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It plays in the browser on desktop, mobile and tablet in landscape or portrait, and every move is a single tap or click.</p></details>
+<details><summary>Is there a timer or a score?</summary><p>No. There is no clock and no score, only the hearts, the arrows and the level number in the corner.</p></details>
