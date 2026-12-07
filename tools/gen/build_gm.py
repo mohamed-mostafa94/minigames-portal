@@ -115,6 +115,22 @@ SPECS = {
         price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
         control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
         control2=("Aim and drop a fruit, merge two of the same into the next one", "وجّه الفاكهة وأسقطها، وادمج اثنتين متشابهتين في التالية", "Visez et lâchez un fruit, fusionnez deux identiques en le suivant"),
+    ),    "the-lost-city-puzzle-match-3": dict(
+        title="The Lost City Match 3",
+        alt="the lost city match 3",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://play.gamepix.com/the-lost-city-puzzle-match-3/embed?sid=99N79",
+        w=405, h=720,
+        poster=(405, 720),
+        fig=('The Lost City Match 3 level 1: a seven by seven board of pentagon-cut gems in red, green, yellow, blue and pale green on a carved stone slab above a jungle river, Moves 21 in the top left, a scroll banner reading Level 1 with a red gem and the number 9, three empty star slots and a score of 30 in the top right, and five square booster buttons along the bottom',
+             'The Lost City Match 3 المرحلة 1: لوح من سبعة صفوف في سبعة أعمدة من جواهر مقطوعة بخمسة أضلاع بألوان الأحمر والأخضر والأصفر والأزرق والأخضر الفاتح على لوح حجر محفور فوق نهر في غابة، وفي الأعلى يساراً Moves 21، ولافتة ملفوفة تقرأ Level 1 مع جوهرة حمراء والرقم 9، وثلاث نجوم فارغة ونقاط 30 في الأعلى يميناً، وخمسة أزرار معزّزات مربّعة في الأسفل',
+             "The Lost City Match 3 niveau 1 : un plateau de sept rangées sur sept de gemmes taillées en pentagone, rouges, vertes, jaunes, bleues et vert menthe, sur une dalle de pierre sculptée au-dessus d'une rivière de jungle, Moves 21 en haut à gauche, un parchemin annonçant Level 1 avec une gemme rouge et le chiffre 9, trois étoiles vides et un score de 30 en haut à droite, et cinq boutons de bonus carrés en bas"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Tap a gem, then a neighbour, to swap the two", "المس جوهرة ثم جارة لها لتبديلهما", "Touchez une gemme, puis une voisine, pour les échanger"),
     ),
 }
 
