@@ -2,7 +2,7 @@
 <html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="7839e34753b20fb5aa561bf84127ff3d184eab30">
+<meta name="build" content="2d3b3f588ac33eb8afd2afcdc9672a3abe94c775">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Super Candy Jewels</title>
 <meta name="description" content="Échangez deux bonbons voisins, alignez-en trois d'une même sorte, et continuez jusqu'à ce que le score atteigne l'objectif.">
@@ -126,27 +126,45 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <p class="more-link"><a href="../../games/">Tous les jeux<span class="chev">›</span></a></p>
 <div class="article">
 <h2 class="sec">Ce qu'est Super Candy Jewels</h2>
-<p>Super Candy Jewels est un jeu d'alignement : trois pièces identiques sur une ligne, un échange par tour. La grille est pleine de bonbons, un tour consiste à échanger deux pièces voisines, et si trois pièces d'une même sorte se retrouvent sur une ligne elles disparaissent. L'éditeur le classe en match-3, ce que l'image montre exactement.</p>
-<p>Il n'y a pas d'horloge dans l'image et aucun compte à rebours. Ce qui vous limite, ce sont les coups restants et l'objectif écrit en haut, et un échange qui n'aligne rien vous coûte un coup.</p>
-<figure><img src="../../../assets/shots/super-candy-jewels-1-v1.webp" width="780" height="1664" loading="lazy" alt="Super Candy Jewels : une barre de score rose affichant 960 sous trois étoiles vides, un badge 14 avec une flèche d'échange en dessous, une pastille Goal: 5 000 à droite, un plateau rose en forme de croix avec des bonbons violets emballés, des quartiers d'orange, des dragées rouges et des bonbons bleus emballés sur un ciel de nuages, une bande de trois bonus affichant chacun 0x en bas et un bouton pause bleu dans le coin inférieur gauche" style="max-width:min(780px,100%)"><figcaption>Super Candy Jewels : une barre de score rose affichant 960 sous trois étoiles vides, un badge 14 avec une flèche d'échange en dessous, une pastille Goal: 5 000 à droite, un plateau rose en forme de croix avec des bonbons violets emballés, des quartiers d'orange, des dragées rouges et des bonbons bleus emballés sur un ciel de nuages, une bande de trois bonus affichant chacun 0x en bas et un bouton pause bleu dans le coin inférieur gauche</figcaption></figure>
-<h2 class="sec">L'écran tel que l'image le montre</h2>
-<p>La prise de vue est en portrait et la barre du haut est rose d'un bord à l'autre. À gauche, trois étoiles vides, et sous elles une barre de score qui affiche 960. Au centre, une pastille qui affiche 14, avec une double flèche en dessous pointant à gauche et à droite. À droite, une pastille ronde qui affiche Goal: 5 000.</p>
-<p>Sous la barre, un ciel avec des nuages blancs, et la grille au milieu. La grille n'est pas un rectangle plein : elle a la forme d'une croix, donc la première et la dernière rangée sont plus courtes que les trois du milieu. Un liseré rouge fin court sur le bord.</p>
-<h2 class="sec">Les bonbons sur la grille</h2>
-<p>Quatre sortes remplissent la grille. Des pièces violettes entourées d'un bandeau clair au milieu, des pièces orange en forme de quartier, de longues pièces rouges qui ressemblent à un haricot, et des pièces bleues enveloppées comme les violettes. Les pièces couvrent la croix sans trou dans l'image, et c'est ce qui rend un échange possible presque partout.</p>
-<p>Ces quatre sortes forment l'ensemble de travail : échanger deux sortes différentes peut aligner quelque chose, échanger deux pièces de la même sorte n'apporte rien sauf si la ligne vient d'ailleurs.</p>
-<h2 class="sec">Les trois étoiles vides</h2>
-<p>En haut à gauche, trois étoiles, toutes vides, avec la barre de score en dessous qui affiche 960. L'écart entre les deux est tout ce que l'image dit : les étoiles ne sont pas encore remplies, et le score a quitté zéro.</p>
-<p>L'image ne montre pas quand une étoile se remplit ni combien de score chacune demande, donc rien ici ne l'affirme. Ce qu'elle montre, c'est l'ouverture d'une partie : étoiles vides, score de 960 face à un objectif de 5 000, et 14 coups au milieu de la barre.</p>
-<h2 class="sec">La bande de bonus en bas</h2>
-<p>En bas de l'écran, une bande rose avec trois cases, chacune affichant 0x : un cœur rouge, un bonbon enveloppé et un pot de vermicelles colorés. Les trois sont vides au départ, donc rien n'a encore été récolté.</p>
-<p>Dans le coin inférieur gauche, un bouton pause bleu et rond. C'est le seul contrôle de l'écran qui n'a rien à voir avec le jeu.</p>
-<h2 class="sec">L'objectif et les coups</h2>
-<p>Le 14 au milieu de la barre, ce sont les coups, et la double flèche en dessous pointe dans les deux sens, ce qui dessine un échange. La pastille Goal: 5 000 à droite est la cible, et la barre de score à 960 indique ce qui a été réuni vers elle.</p>
-<p>Le calcul est devant vous : chaque échange retire un coup à 14, et chaque ligne effacée ajoute au score. L'écart entre les deux nombres sert à se situer pendant la partie, pas après.</p>
-<h2 class="sec">Comment on y joue ici</h2>
-<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Il est dessiné en portrait, donc il demande un téléphone tenu droit, et le contrôle est l'échange de deux pièces : le doigt sur téléphone, la souris sur ordinateur, les deux ont été essayés sur cette version.</p>
-<p>C'est pourquoi le site indique l'appareil comme téléphone et ordinateur ensemble et le contrôle comme doigt ou souris. Ce n'est pas une supposition sur le jeu, c'est ce qui a tenu lors du test.</p>
+<p>Super Candy Jewels est un jeu d'alignement de trois, construit sur l'échange de deux pièces. GamePix, le site qui le publie, décrit le geste en une ligne : le jeu vous invite à échanger des bonbons appétissants en alignant trois pièces ou plus pour les retirer du plateau. La même fiche ajoute deux choses qui décident du déroulement d'un niveau : planifier ses coups pour créer des combinaisons puissantes qui font monter le score, et atteindre des objectifs en un nombre de coups fixé.</p>
+<p>La fiche indique une sortie le 22 juin 2021 et une dernière mise à jour le 24 juin 2021, avec une note de 7 sur 108 votes. Elle donne Phaser comme moteur, le navigateur sur ordinateur et mobile comme plateforme, et le portrait comme orientation.</p>
+
+<h2 class="sec">L'écran dans l'image</h2>
+<p>L'image est en portrait et le ciel en occupe la plus grande partie : bleu pâle en haut, nuages blancs au milieu, violet doux en bas. Le plateau flotte dans ce ciel, et deux bandeaux roses occupent le haut et le bas de l'écran.</p>
+<p>Le bandeau du haut est rose d'un bord à l'autre et porte trois groupes. À gauche, trois étoiles grises au-dessus d'une barre de progression rose affichant 960. Au milieu, un onglet affichant 14 pend sous le bandeau, avec une petite double flèche en dessous. À droite, une pastille arrondie affiche Goal: 5 000.</p>
+<p>Le bandeau du bas contient trois emplacements ronds, chacun avec 0x à côté : un cœur rouge, un bonbon emballé et un pot de vermicelles colorés. Dans le coin inférieur gauche, sous le bandeau, un bouton bleu rond avec deux barres blanches sert de pause.</p>
+
+<h2 class="sec">La forme du plateau</h2>
+<p>Le plateau n'est pas un rectangle. C'est une croix bordée de rouge sombre : une rangée de quatre pièces en haut, trois rangées de six au milieu, une rangée de quatre en bas, vingt-six pièces en tout, sur un fond rose. Les deux coins rentrants du haut et les deux du bas sont les seuls endroits où une pièce a moins de quatre voisins.</p>
+<p>Cette forme se remarque avant tout le reste, parce qu'elle décide quels échanges sont seulement possibles. Une pièce au milieu de la croix a quatre voisins et peut s'échanger dans quatre directions ; une pièce au bord d'un coin rentrant en a trois. Les coins d'un plateau sont l'endroit où un alignement se construit plutôt qu'il ne se trouve.</p>
+
+<h2 class="sec">Les quatre sortes de bonbons</h2>
+<p>Quatre sortes remplissent le plateau, dessinées pour se distinguer autant par le contour que par la couleur. Des bonbons violets emballés avec une bande pâle au milieu, des bonbons bleus de la même forme emballée, des quartiers orange en forme de segment avec des pépins visibles, et de longs bonbons rouges en forme de dragée.</p>
+<p>Deux des quatre partagent la silhouette et ne diffèrent que par la couleur, ce qui compte quand le plateau est dense : un bonbon bleu emballé et un violet se touchent dans l'image, et les distinguer relève de la couleur plutôt que de la forme.</p>
+
+<figure><img src="../../../assets/shots/super-candy-jewels-1-v1.webp" width="780" height="1664" loading="lazy" alt="Super Candy Jewels : trois étoiles grises au-dessus d'une barre rose affichant 960, un onglet affichant 14 avec une double flèche, une pastille Goal: 5 000, un plateau rose en forme de croix de 26 bonbons en rangées de quatre, six, six, six et quatre, un cœur rouge, un bonbon emballé et un pot de vermicelles marqués 0x, et un bouton pause bleu"><figcaption>L'état de départ : vingt-six bonbons sur un plateau en croix, 14 coups au milieu et 960 déjà sur la barre.</figcaption></figure>
+
+<h2 class="sec">Coups, objectif et score</h2>
+<p>Trois nombres dirigent le niveau. Le 14 au milieu du bandeau, ce sont les coups, et la double flèche en dessous est le symbole de l'échange : le jeu dit ainsi ce qu'est un coup. Goal: 5 000 est l'objectif, et 960 sur la barre est ce qui a été réuni vers lui.</p>
+<p>Lus ensemble, ils dessinent la partie : peu d'échanges, un grand nombre à atteindre, et un score qui doit monter vite. C'est pourquoi la phrase de l'éditeur sur les combinaisons compte plus qu'elle n'en a l'air. Un échange qui retire une ligne de trois est un coup dépensé ; un échange qui lance une réaction en chaîne est le même coup qui rapporte plusieurs fois.</p>
+
+<h2 class="sec">Les étoiles et les bonus</h2>
+<p>Les trois étoiles de gauche sont grises et vides sur l'image, et rien sur la fiche n'explique ce qui les remplit. Dans ce genre, elles indiquent d'ordinaire la qualité de la fin de niveau, et l'image est cohérente avec cela : elles sont au-dessus de la barre de score plutôt qu'à côté de l'objectif, et elles restent vides pendant que le niveau tourne.</p>
+<p>Les trois emplacements du bas sont marqués 0x, donc rien n'a encore été collecté. Le cœur, le bonbon emballé et le pot de vermicelles sont dessinés comme des objets et non comme des boutons nommés, et la fiche de l'éditeur ne les décrit pas : cette page ne peut donc pas dire ce que chacun fait.</p>
+
+<h2 class="sec">Bien jouer</h2>
+<p>L'astuce de l'éditeur est la chose la plus utile de sa fiche : visez les zones basses pour déclencher des réactions en chaîne. Un alignement bas sur le plateau a plus de pièces au-dessus de lui, et les pièces au-dessus d'un vide tombent : c'est ainsi qu'un échange devient plusieurs effacements.</p>
+<p>Dépensez vos coups là où le plateau est épais, pas là où l'alignement est facile. Avec 14 coups pour un objectif de 5 000, un alignement facile en haut de la croix est un coup qui retire trois pièces et ne change rien d'autre.</p>
+<p>Cherchez l'échange qui fait deux lignes à la fois. Une pièce qui complète une rangée et une colonne du même coup est le score le moins cher du plateau, et la forme en croix offre plus de ces carrefours qu'un rectangle ordinaire.</p>
+<p>Et surveillez les rangées courtes. Les deux rangées du haut et du bas sont là où les pièces s'isolent, faute de voisins à échanger, et une pièce isolée est une pièce inutilisable pour construire une réaction.</p>
+
+<h2 class="sec">Y jouer ici</h2>
+<p>Le jeu tourne dans un cadre sur la page, dans le navigateur, sans installation ni inscription. Il est dessiné en portrait, donc plus haut que large, et il se commande par un échange : on appuie sur un bonbon et on fait glisser ou on touche celui d'à côté.</p>
+<p>Rien n'est conservé entre deux visites et il n'y a pas de compte. Un niveau s'ouvre avec le plateau plein, 14 coups au compteur et le score déjà sur la barre.</p>
+
+<h2 class="sec">À qui ça convient</h2>
+<p>Super Candy Jewels convient à qui aime un jeu d'alignement avec un budget de coups plutôt qu'une horloge. La pression est arithmétique et non de vitesse : on peut réfléchir aussi longtemps qu'on veut, mais chaque échange coûte un des quatorze, et l'objectif ne bouge pas.</p>
+<p>Ce n'est pas un jeu avec une histoire ou un personnage, et l'image ne montre ni carte ni choix de niveaux. Ce qu'il a, c'est un plateau, quatre sortes de bonbons et trois nombres en haut qui disent exactement où en est la partie.</p>
 </div>
 <div class="faq">
 <details><summary>Super Candy Jewels est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>

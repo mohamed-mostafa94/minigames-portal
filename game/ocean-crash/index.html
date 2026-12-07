@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="7839e34753b20fb5aa561bf84127ff3d184eab30">
+<meta name="build" content="2d3b3f588ac33eb8afd2afcdc9672a3abe94c775">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Ocean Crash</title>
 <meta name="description" content="Drop three-piece blocks into the water, match three animals, and keep the grid from filling to the top.">
@@ -126,24 +126,46 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <p class="more-link"><a href="../../games/">All games<span class="chev">›</span></a></p>
 <div class="article">
 <h2 class="sec">What Ocean Crash is</h2>
-<p>Ocean Crash is a falling-block game with animals for pieces. The publisher's own description is that the goal is to stop the grid filling for as long as possible, that three-piece blocks are directed into the grid to match three or more animals of the same type, and that the game ends when blocks fill every row.</p>
-<p>That is exactly the shape of the frame: a grid of dotted cells over a sunken wreck, a stack of pieces in the middle of it, and the pieces still to come listed down the right side.</p>
-<figure><img src="../../assets/shots/ocean-crash-1-v1.webp" width="780" height="1066" loading="lazy" alt="Ocean Crash: SCORE 0 across the top of a dotted grid over a sunken wreck, a stack of animal pieces built up the middle, an X button, a speaker button, a NEXT box holding a starfish, a spiky fish and a starfish, and an empty HOLD box down the right edge, and four round blue buttons along the bottom inside the band, left, rotate, down and right" style="max-width:min(780px,100%)"><figcaption>Ocean Crash: SCORE 0 across the top of a dotted grid over a sunken wreck, a stack of animal pieces built up the middle, an X button, a speaker button, a NEXT box holding a starfish, a spiky fish and a starfish, and an empty HOLD box down the right edge, and four round blue buttons along the bottom inside the band, left, rotate, down and right</figcaption></figure>
-<h2 class="sec">The screen as the picture shows it</h2>
-<p>SCORE 0 sits across the top of the grid. Down the right edge are four things in a column: a round X button, a round speaker button, a NEXT box holding three pieces, and a HOLD box below it, empty and dark.</p>
-<p>The water behind is blue and lit from above, with a broken ship's hull lying across the middle, seaweed along the bottom, and a field of small dotted cells where the pieces land.</p>
-<h2 class="sec">The pieces</h2>
-<p>Four kinds are visible in the frame: a spiky round fish with wide eyes, a green rounded creature, a red crab, and a yellow starfish. A column of them is stacked in the middle of the grid in the picture, with a single starfish sitting at the top of the stack and one more piece above the top edge, not yet dropped.</p>
-<p>Three pieces sit in the NEXT box: a yellow starfish, the spiky fish, and another yellow starfish. The HOLD box is empty, which is what an unused hold slot looks like at the start of a run.</p>
-<h2 class="sec">The four buttons along the bottom</h2>
-<p>Inside the bottom of the playing band are four round blue buttons, left to right: an arrow pointing left, a circular arrow pair for rotating, an arrow pointing down, and an arrow pointing right.</p>
-<p>The page records only what was tried: the down arrow drops the piece and it locks where it lands. The left and right arrows and the rotate button are drawn on the screen, but a test could not separate them from gravity, so the Controls line does not claim them.</p>
+<p>Ocean Crash is a falling-block game with sea animals for pieces. GamePix, the site that publishes it, describes the goal in one sentence: "The goal of the game is to prevent the filling of the grid as long as possible." The same description says the player "must direct some three-piece blocks in the grid in order to match 3 or more animals of the same type", and that "the game ends when blocks fill completely all grid rows."</p>
+<p>The listing gives a release date of 2 July 2026 and a last update of 6 July 2026, with a rating of 7.2 from 305 votes. It lists the game for browser on desktop and mobile, drawn in portrait, engine not specified.</p>
+
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait and almost all of it is water. The scene is a sunken ship: a broken hull lies across the middle of the picture, the light comes down from the surface at the top, plants grow along the bottom edge, and small fish are scattered in the blue.</p>
+<p>Across the top, in white, is the label SCORE 0, and a yellow starfish is partly visible behind it at the very top edge of the screen. Down the right side there is a column of four things: a round dark button with an X, a round dark button with a speaker, the word NEXT above a rounded panel holding three pieces, and the word HOLD above a second rounded panel that is empty.</p>
+<p>The playfield itself is drawn as a grid of small dots over the water, faint enough that the wreck shows through it. The dots mark where pieces sit rather than boxing them in, so the grid reads as a guide rather than a wall.</p>
+
+<h2 class="sec">The stack in the middle</h2>
+<p>Six pieces are stacked in a single column up the middle of the grid. From the bottom: a yellow starfish, then two red crabs with wide white eyes, then three darker creatures, two of them a muted green and the topmost one almost black against the water. The column stops well short of the top, which is what an early position looks like.</p>
+<p>The creatures are drawn as faces: eyes on every one of them, red claws on the crabs, a ring of spikes on the urchin in the NEXT panel. It is a bright set of pieces in a dark scene, and that is deliberate: the pieces are the thing you have to read at a glance.</p>
+
 <h2 class="sec">NEXT and HOLD</h2>
-<p>NEXT shows the three pieces coming after the one in play, and HOLD is the slot that keeps a piece for later. Both are drawn as boxes on the right edge, and neither is filled beyond what the picture shows.</p>
-<p>Reading them together is the useful part: the next three pieces are known before they arrive, which is what makes planning a stack possible in a game where the grid only ever gets fuller.</p>
-<h2 class="sec">How it plays here</h2>
-<p>The game runs inside the frame on the site, in the browser, with nothing to install and no sign-up. The frame is portrait, so it wants a phone held upright, and the control that was verified is a tap on the down button: the piece dropped, and it locked.</p>
-<p>A mouse has not been tried, so the site records the device as phone and tablet and the control as a finger. What the page does not say is that the side arrows or the rotate button work, because that was not proved.</p>
+<p>The NEXT panel holds three pieces, in this order from the top: a yellow starfish, a dark spiky urchin, and another yellow starfish. The HOLD panel is empty and darker than the NEXT panel, which is what an unused slot looks like before anything has been put in it.</p>
+<p>Neither panel is explained anywhere on the provider's listing, so what the frame establishes is that the game shows you the pieces still to come and keeps one slot aside. What those slots are for is the usual arrangement in this genre: the queue tells you what to leave room for, and the hold slot lets you put a piece back and take it later instead of forcing it into a stack that cannot take it.</p>
+
+<figure><img src="../../assets/shots/ocean-crash-1-v1.webp" width="780" height="1066" loading="lazy" alt="Ocean Crash: SCORE 0 at the top, an X button and a speaker button on the right, a NEXT panel holding a starfish, an urchin and a starfish above an empty HOLD, a dotted grid over a sunken wreck with six pieces stacked up the middle, and four blue buttons for left, rotate, down and right"><figcaption>An opening position: six pieces in the middle, three in NEXT, and the HOLD slot still empty.</figcaption></figure>
+
+<h2 class="sec">The four buttons along the bottom</h2>
+<p>Four round blue buttons sit along the bottom edge, left to right: an arrow pointing left, a pair of circular arrows for rotation, an arrow pointing down, and an arrow pointing right. They are drawn large, spread across the width, and each one is outlined in a ring so it reads as a button rather than an icon.</p>
+<p>The provider's listing does not spell out the controls for this game, so the labels here are read off the screen. On this site the only one that has been checked is the down arrow: tapping it dropped the piece and it locked where it landed. The two side arrows and the rotate button are drawn on the screen but have not been separated from the pull of gravity in a test, so this page does not claim them.</p>
+
+<h2 class="sec">Where the game is won</h2>
+<p>Everything in Ocean Crash points at the same problem: the grid only ever gets fuller. Pieces arrive, they stack, and the run ends when the rows are full. That means the score is not really the thing you are chasing while you play; the space above the stack is, and every placement either buys more of it or spends it.</p>
+<p>The visible stack is a good example. Six pieces in one column, all of them the same width, and the column has used the middle of the board without clearing anything. A single match removes three, but a column that never matches simply grows until it reaches the top. Keeping pieces spread rather than piled is the habit the frame is quietly arguing for.</p>
+<p>The NEXT panel is what makes planning possible. Three pieces are visible before they arrive, so the piece you place now can be placed for the one that is coming, not just for the one in your hand. That is the whole skill of the genre in a sentence, and the panel is the game handing you the information to use it.</p>
+
+<h2 class="sec">How to do well</h2>
+<p>Keep the stack low and flat. A low board forgives a bad piece; a tall column does not, and the piece that ends a run is usually one that had nowhere to go except the top.</p>
+<p>Read NEXT before every drop. If two of the next three pieces are the same animal, the third is the one that can be spent freely.</p>
+<p>Clear on purpose rather than by accident. A match that clears three pieces in a column you were building is a match that also removes the floor under the rest of it.</p>
+<p>And leave the middle for last. The middle is where every piece can reach; the edges are where the awkward ones have to go, and they are easier to fill early than late.</p>
+
+<h2 class="sec">Playing it here</h2>
+<p>The game runs in a frame on the page, in the browser, with nothing to install and no sign-up. The frame is portrait, so it is taller than it is wide, and it is controlled by tapping the buttons along the bottom.</p>
+<p>Nothing is carried over from a previous visit, and there is no account to make. A run starts at zero on the counter at the top, with the grid empty and the first pieces already queued in NEXT.</p>
+
+<h2 class="sec">Who it suits</h2>
+<p>Ocean Crash suits anyone who likes a falling-block puzzle and wants the version with animals instead of shapes. It is a good fit for a phone because the whole board fits a portrait screen and the controls are four large buttons, and a good fit for short sessions because a run ends when the grid fills rather than when a timer runs out.</p>
+<p>It is not a game with a story, and the frame shows no level, no character and no map. What it has is a grid, a queue of pieces you can see, and one number at the top.</p>
 </div>
 <div class="faq">
 <details><summary>Is Ocean Crash free?</summary><p>Yes. It runs in the browser on the site with no download, no sign-up and no payment.</p></details>

@@ -2,7 +2,7 @@
 <html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="7839e34753b20fb5aa561bf84127ff3d184eab30">
+<meta name="build" content="2d3b3f588ac33eb8afd2afcdc9672a3abe94c775">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Ocean Crash</title>
 <meta name="description" content="Faites tomber des blocs de trois pièces dans l'eau, alignez trois animaux, et empêchez la grille de se remplir.">
@@ -126,24 +126,46 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <p class="more-link"><a href="../../games/">Tous les jeux<span class="chev">›</span></a></p>
 <div class="article">
 <h2 class="sec">Ce qu'est Ocean Crash</h2>
-<p>Ocean Crash est un jeu de blocs qui tombent, avec des animaux pour pièces. La description de l'éditeur dit que le but est d'empêcher la grille de se remplir le plus longtemps possible, que des blocs de trois pièces sont dirigés dans la grille pour aligner trois animaux identiques ou plus, et que la partie se termine quand les blocs remplissent toutes les rangées.</p>
-<p>C'est exactement la forme du cadre : une grille de cases en pointillés au-dessus d'une épave, une pile de pièces en son milieu, et les pièces à venir listées sur le côté droit.</p>
-<figure><img src="../../../assets/shots/ocean-crash-1-v1.webp" width="780" height="1066" loading="lazy" alt="Ocean Crash : SCORE 0 en haut d'une grille en pointillés au-dessus d'une épave engloutie, une pile de pièces animales montée au milieu, un bouton X, un bouton son, une boîte NEXT avec une étoile de mer, un poisson épineux et une étoile de mer, et une boîte HOLD vide sur le bord droit, et quatre boutons bleus ronds en bas dans la bande : gauche, rotation, bas et droite" style="max-width:min(780px,100%)"><figcaption>Ocean Crash : SCORE 0 en haut d'une grille en pointillés au-dessus d'une épave engloutie, une pile de pièces animales montée au milieu, un bouton X, un bouton son, une boîte NEXT avec une étoile de mer, un poisson épineux et une étoile de mer, et une boîte HOLD vide sur le bord droit, et quatre boutons bleus ronds en bas dans la bande : gauche, rotation, bas et droite</figcaption></figure>
-<h2 class="sec">L'écran tel que l'image le montre</h2>
-<p>SCORE 0 s'affiche en haut de la grille. Sur le bord droit, quatre éléments en colonne : un bouton X rond, un bouton son rond, une boîte NEXT qui contient trois pièces, et une boîte HOLD en dessous, vide et sombre.</p>
-<p>L'eau derrière est bleue et éclairée par le haut, avec une coque de navire brisée en travers du milieu, des algues au fond, et un champ de petites cases en pointillés là où les pièces se posent.</p>
-<h2 class="sec">Les pièces</h2>
-<p>Quatre sortes sont visibles dans le cadre : un poisson rond et épineux aux grands yeux, une créature verte arrondie, un crabe rouge et une étoile de mer jaune. Une pile s'élève au milieu de la grille sur l'image, avec une étoile de mer seule au sommet et une pièce de plus au-dessus du bord supérieur, pas encore tombée.</p>
-<p>Trois pièces occupent la boîte NEXT : une étoile de mer jaune, le poisson épineux, et une autre étoile de mer jaune. La boîte HOLD est vide, ce qui est l'aspect d'un emplacement de réserve jamais utilisé.</p>
-<h2 class="sec">Les quatre boutons du bas</h2>
-<p>Dans le bas de la bande de jeu, quatre boutons bleus ronds, de gauche à droite : une flèche vers la gauche, une double flèche circulaire pour tourner, une flèche vers le bas, et une flèche vers la droite.</p>
-<p>La page n'enregistre que ce qui a été essayé : la flèche du bas fait tomber la pièce et elle se verrouille là où elle atterrit. Les flèches latérales et le bouton de rotation sont dessinés à l'écran, mais un test n'a pas pu les séparer de la gravité, donc la ligne Commandes ne les revendique pas.</p>
+<p>Ocean Crash est un jeu de blocs qui tombent, avec des animaux marins pour pièces. GamePix, le site qui le publie, décrit l'objectif en une phrase : « Le but du jeu est d'empêcher le remplissage de la grille le plus longtemps possible. » La même description précise que le joueur doit diriger des blocs de trois pièces dans la grille pour aligner trois animaux identiques ou plus, et que la partie se termine quand les blocs remplissent toutes les lignes de la grille.</p>
+<p>La fiche donne une sortie le 2 juillet 2026 et une dernière mise à jour le 6 juillet 2026, avec une note de 7,2 sur 305 votes. Elle le propose pour navigateur, sur ordinateur et mobile, dessiné en portrait, moteur non précisé.</p>
+
+<h2 class="sec">L'écran dans l'image</h2>
+<p>L'image est en portrait et presque tout est de l'eau. La scène est une épave : une coque brisée traverse le milieu de l'image, la lumière descend de la surface vers le haut, des plantes poussent le long du bord inférieur, et de petits poissons sont dispersés dans le bleu.</p>
+<p>En haut, en blanc, l'indication SCORE 0, et une étoile de mer jaune apparaît en partie derrière, tout en haut de l'écran. Sur le côté droit, une colonne de quatre éléments : un bouton rond sombre avec un X, un bouton rond sombre avec un haut-parleur, le mot NEXT au-dessus d'un panneau arrondi qui contient trois pièces, et le mot HOLD au-dessus d'un second panneau arrondi, vide.</p>
+<p>Le terrain de jeu est dessiné comme une grille de petits points sur l'eau, assez discrète pour qu'on voie l'épave à travers. Les points indiquent où se posent les pièces plutôt qu'ils ne les enferment : la grille se lit comme un repère, pas comme un mur.</p>
+
+<h2 class="sec">La pile au milieu</h2>
+<p>Six pièces sont empilées en une seule colonne au milieu de la grille. De bas en haut : une étoile de mer jaune, puis deux crabes rouges aux grands yeux blancs, puis trois créatures plus sombres, deux d'un vert sourd et la plus haute presque noire sur l'eau. La colonne s'arrête bien avant le haut, ce qui est l'allure d'une position de début.</p>
+<p>Les créatures sont dessinées comme des visages : des yeux sur chacune, des pinces rouges sur les crabes, une couronne de piquants sur l'oursin du panneau NEXT. C'est un jeu de pièces vives dans une scène sombre, et c'est voulu : les pièces sont ce qu'il faut lire d'un coup d'œil.</p>
+
 <h2 class="sec">NEXT et HOLD</h2>
-<p>NEXT montre les trois pièces qui suivent celle en jeu, et HOLD est l'emplacement qui garde une pièce pour plus tard. Les deux sont dessinés comme des boîtes sur le bord droit, et ni l'une ni l'autre ne contient plus que ce que montre l'image.</p>
-<p>Les lire ensemble est la partie utile : les trois pièces suivantes sont connues avant d'arriver, et c'est ce qui rend un empilement planifiable dans un jeu où la grille ne fait que se remplir.</p>
-<h2 class="sec">Comment on y joue ici</h2>
-<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Le cadre est en portrait, donc un téléphone tenu droit, et le contrôle vérifié est un appui sur le bouton du bas : la pièce est tombée et s'est verrouillée.</p>
-<p>La souris n'a pas été essayée, donc le site indique téléphone et tablette et un contrôle au doigt. Ce que la page ne dit pas, c'est que les flèches latérales ou la rotation fonctionnent, parce que cela n'a pas été prouvé.</p>
+<p>Le panneau NEXT contient trois pièces, dans cet ordre de haut en bas : une étoile de mer jaune, un oursin sombre et piquant, une autre étoile de mer jaune. Le panneau HOLD est vide et plus sombre que NEXT, ce qui est l'allure d'un emplacement inutilisé avant qu'on y pose quelque chose.</p>
+<p>Aucun des deux panneaux n'est expliqué sur la fiche de l'éditeur, donc ce que l'image établit, c'est que le jeu montre les pièces à venir et garde un emplacement de côté. Leur usage est l'arrangement habituel du genre : la file indique la place à laisser libre, et l'emplacement de réserve permet de reprendre une pièce plus tard au lieu de la forcer dans une pile qui ne peut pas la recevoir.</p>
+
+<figure><img src="../../../assets/shots/ocean-crash-1-v1.webp" width="780" height="1066" loading="lazy" alt="Ocean Crash : SCORE 0 en haut, un bouton X et un bouton haut-parleur à droite, un panneau NEXT avec une étoile de mer, un oursin et une étoile de mer au-dessus d'un HOLD vide, une grille pointillée sur une épave avec six pièces empilées au milieu, et quatre boutons bleus pour gauche, rotation, bas et droite"><figcaption>Une position de début : six pièces au milieu, trois dans NEXT, et l'emplacement HOLD encore vide.</figcaption></figure>
+
+<h2 class="sec">Les quatre boutons du bas</h2>
+<p>Quatre boutons bleus ronds occupent le bord inférieur, de gauche à droite : une flèche vers la gauche, une paire de flèches circulaires pour la rotation, une flèche vers le bas, une flèche vers la droite. Ils sont dessinés grands, répartis sur toute la largeur, et chacun est entouré d'un anneau pour se lire comme un bouton et non comme une icône.</p>
+<p>La fiche de l'éditeur ne détaille pas les commandes de ce jeu, donc les fonctions ici se lisent à l'écran. Sur ce site, le seul bouton vérifié est la flèche du bas : un appui a fait tomber la pièce, qui s'est verrouillée là où elle a atterri. Les deux flèches latérales et le bouton de rotation sont dessinés à l'écran mais n'ont pas été isolés de la gravité lors d'un test, donc cette page ne les revendique pas.</p>
+
+<h2 class="sec">Où se gagne la partie</h2>
+<p>Tout, dans Ocean Crash, renvoie au même problème : la grille ne fait que se remplir. Les pièces arrivent, elles s'empilent, et la partie s'arrête quand les lignes sont pleines. Le score n'est donc pas ce qu'on vise pendant le jeu ; c'est l'espace au-dessus de la pile, et chaque pose en achète ou en dépense.</p>
+<p>La pile visible en est un bon exemple. Six pièces dans une colonne, toutes de la même largeur, et la colonne a mangé le milieu du plateau sans rien effacer. Un alignement retire trois pièces, mais une colonne qui n'aligne jamais grandit jusqu'en haut. Étaler les pièces plutôt que les entasser est l'habitude que l'image défend sans le dire.</p>
+<p>Le panneau NEXT est ce qui rend la planification possible. Trois pièces sont visibles avant d'arriver, donc la pièce posée maintenant peut l'être pour celle qui vient, et pas seulement pour celle qu'on tient. C'est tout le savoir-faire du genre en une phrase, et le panneau est le jeu qui vous donne l'information pour l'appliquer.</p>
+
+<h2 class="sec">Bien jouer</h2>
+<p>Gardez la pile basse et plate. Un plateau bas pardonne une mauvaise pièce ; une colonne haute, non, et la pièce qui termine une partie est souvent celle qui n'avait nulle part où aller sauf en haut.</p>
+<p>Lisez NEXT avant chaque chute. Si deux des trois pièces à venir sont le même animal, la troisième est celle qu'on peut dépenser librement.</p>
+<p>Effacez exprès, pas par accident. Un alignement qui retire trois pièces dans une colonne qu'on était en train de bâtir retire aussi le sol sous le reste.</p>
+<p>Et gardez le milieu pour la fin. Le milieu est là où toutes les pièces peuvent aller ; les bords sont là où doivent aller les pièces gênantes, et ils se remplissent plus facilement tôt que tard.</p>
+
+<h2 class="sec">Y jouer ici</h2>
+<p>Le jeu tourne dans un cadre sur la page, dans le navigateur, sans installation ni inscription. Le cadre est en portrait, donc plus haut que large, et il se commande en appuyant sur les boutons du bas.</p>
+<p>Rien n'est conservé d'une visite à l'autre, et il n'y a pas de compte à créer. Une partie repart de zéro sur le compteur du haut, la grille est vide, et les premières pièces sont déjà dans NEXT.</p>
+
+<h2 class="sec">À qui ça convient</h2>
+<p>Ocean Crash convient à qui aime les puzzles de blocs qui tombent et veut la version avec des animaux plutôt qu'avec des formes. Il fait un bon jeu de téléphone parce que le plateau tient dans un écran en portrait et que les commandes sont quatre gros boutons, et un bon jeu de courtes séances parce que la partie se termine quand la grille se remplit, pas quand un minuteur s'arrête.</p>
+<p>Ce n'est pas un jeu avec une histoire, et l'image ne montre ni niveau, ni personnage, ni carte. Ce qu'il a, c'est une grille, une file de pièces visible et un chiffre en haut.</p>
 </div>
 <div class="faq">
 <details><summary>Ocean Crash est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>

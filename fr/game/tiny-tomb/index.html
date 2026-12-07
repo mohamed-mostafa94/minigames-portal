@@ -2,7 +2,7 @@
 <html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="7839e34753b20fb5aa561bf84127ff3d184eab30">
+<meta name="build" content="2d3b3f588ac33eb8afd2afcdc9672a3abe94c775">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Tiny Tomb</title>
 <meta name="description" content="Faites avancer un explorateur dans un tombeau de salles cubiques, ramassez pièces et clés, et gardez les trois cœurs.">
@@ -128,24 +128,44 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <p class="more-link"><a href="../../games/">Tous les jeux<span class="chev">›</span></a></p>
 <div class="article">
 <h2 class="sec">Ce qu'est Tiny Tomb</h2>
-<p>Tiny Tomb est un jeu d'exploration dans un tombeau cubique découpé en salles. L'éditeur décrit un réveil en explorateur dans un tombeau divisé en nombreuses salles cubiques, des déplacements avec le peu d'équipement du départ, des trésors trouvés au fil de l'exploration, et la recherche d'une sortie par laquelle emmener ceux qui sont enfermés comme vous.</p>
-<p>Le cadre montre cette idée à sa plus petite échelle : une seule salle, qui flotte seule, avec l'explorateur debout au milieu.</p>
-<figure><img src="../../../assets/shots/tiny-tomb-1-v1.webp" width="780" height="1039" loading="lazy" alt="Tiny Tomb : une salle d'herbe isométrique entourée de pierre verte qui flotte sur une brume verte, un compteur de pièces à 000 et un compteur de clés à 0 en haut à gauche, trois cœurs rouges en pixels en haut à droite, un coffre, une échelle contre le mur gauche, deux petites flaques, des fleurs et une pépite d'or à l'intérieur, l'explorateur debout au milieu, et la main blanche de dessin animé du jeu qui pointe vers le bas sous la salle" style="max-width:min(780px,100%)"><figcaption>Tiny Tomb : une salle d'herbe isométrique entourée de pierre verte qui flotte sur une brume verte, un compteur de pièces à 000 et un compteur de clés à 0 en haut à gauche, trois cœurs rouges en pixels en haut à droite, un coffre, une échelle contre le mur gauche, deux petites flaques, des fleurs et une pépite d'or à l'intérieur, l'explorateur debout au milieu, et la main blanche de dessin animé du jeu qui pointe vers le bas sous la salle</figcaption></figure>
-<h2 class="sec">L'écran tel que l'image le montre</h2>
-<p>La salle est dessinée en isométrie sur une brume verte, et les bords du bloc d'herbe sur lequel elle repose sont visibles. En haut à gauche, deux compteurs : une pièce avec 000 à côté et une clé avec 0. En haut à droite, trois cœurs rouges en pixels.</p>
-<p>Dans le bas du cadre, sous la salle, une grande main blanche de dessin animé pointe un doigt vers le bas. C'est le repère de tutoriel du jeu et non un ajout de la capture, et cela vaut la peine d'être nommé pour qu'on ne le prenne pas pour un curseur égaré.</p>
-<h2 class="sec">À l'intérieur de la salle</h2>
-<p>La salle est entourée de pierre verte avec de l'herbe au sol, et elle contient un petit ensemble d'objets : un coffre, une échelle ou une porte contre le mur gauche, deux petites flaques d'eau dans le sol, des fleurs et des plantes dispersées, et une pépite d'or au sol près du mur droit. L'explorateur se tient au centre, tourné vers l'extérieur.</p>
-<p>Chacun de ces objets est une chose vers laquelle marcher, et la salle les contient tous à la fois.</p>
-<h2 class="sec">Le clavier est le contrôle</h2>
-<p>Le déplacement se fait au clavier. L'éditeur liste les flèches du clavier et un maintien de la souris, et décrit le clavier comme recommandé pour plus de précision et de contrôle. Ce qui a été essayé ici, c'est le clavier : une flèche a été maintenue et l'explorateur a bougé.</p>
-<p>Cela a une conséquence à dire clairement, parce qu'un lecteur sur téléphone en a besoin avant de commencer : un téléphone n'a pas de clavier, donc le site indique l'appareil comme ordinateur et le contrôle comme le clavier, et rien d'autre.</p>
+<p>Tiny Tomb est un jeu d'exploration dans un tombeau en blocs, découpé en salles cubiques. GamePix, le site qui le publie, plante le décor : vous vous réveillez en explorateur dans un tombeau en blocs séparé en nombreuses salles cubiques, et même si vous n'avez pas le meilleur équipement, le fait de pouvoir vous déplacer signifie que vous partez d'un bon pied. L'objectif est énoncé aussi simplement : plus vous explorez le tombeau, plus vous trouvez de trésors, et avec de la chance vous trouvez une sortie et pouvez emmener avec vous les autres prisonniers du tombeau.</p>
+<p>La fiche donne Mindsense Games comme développeur, Unity (WebGL) comme moteur, une sortie le 21 juillet 2020 et une dernière mise à jour le 27 mai 2026. Elle affiche une note de 8 sur 2,12 k votes, propose le navigateur sur PC et mobile, le portrait comme orientation, et l'anglais, l'espagnol, le français, le portugais, l'allemand, le japonais, le chinois, le turc et le russe comme langues. Elle décrit le tombeau comme presque sans fin et chaque zone comme divisée en plusieurs niveaux, ce qui est tout ce qu'elle en dit.</p>
+
+<h2 class="sec">L'écran dans l'image</h2>
+<p>L'image montre une seule salle qui flotte dans une brume verte. La salle est dessinée en isométrie, son sol est de l'herbe, ses murs de la pierre verte moussue, et les murs de face sont coupés pour qu'on voie l'intérieur. Autour de la salle, on voit les arêtes des blocs, ce qui lui donne l'air d'un cube extrait d'une construction plus vaste plutôt que d'une pièce dans un bâtiment.</p>
+<p>L'interface est discrète et logée dans les coins. En haut à gauche, une pièce d'or avec les chiffres 000 à côté, puis une clé dorée avec un 0. En haut à droite, trois cœurs rouges dessinés en gros pixels. Rien d'autre à l'écran : ni carte, ni barre, ni bouton.</p>
+<p>Sous la salle, sur la brume vide, un grand gant blanc de dessin animé pointe le doigt vers le bas. C'est le repère de tutoriel du jeu, pas un ajout de la capture, et il vaut la peine de le nommer pour qu'on ne le prenne pas pour un curseur égaré.</p>
+
+<h2 class="sec">Dans la salle</h2>
+<p>La salle contient un petit ensemble d'objets et l'explorateur se tient au milieu. Contre le mur de gauche, un haut pilier de pierre grise, fissuré sur sa face. Autour du centre, trois blocs de pierre pâle disposés comme des caisses ou des socles. Deux bassins bleus sont creusés dans le sol d'herbe, un plus grand à gauche et un plus petit à droite. À gauche, des fleurs rouges et des plantes vertes dispersées ; à droite, une pépite d'or dressée sur un socle, et une tache de terre nue à côté.</p>
+<p>Chacun de ces objets est une chose vers laquelle marcher, et la salle les contient tous à la fois. C'est le dessein du jeu en une image : un espace petit et fermé, une poignée de choses qui valent le détour, et aucun moyen de toutes les atteindre depuis l'endroit où vous êtes.</p>
+
+<figure><img src="../../../assets/shots/tiny-tomb-1-v1.webp" width="780" height="1039" loading="lazy" alt="Tiny Tomb : une salle d'herbe isométrique entourée de pierre verte sur une brume verte, un compteur de pièces à 000 et un compteur de clés à 0 en haut à gauche, trois cœurs rouges en pixels en haut à droite, un pilier fissuré, des blocs de pierre pâle, deux bassins, des fleurs rouges et une pépite d'or à l'intérieur, l'explorateur au milieu, et un gant blanc pointé vers le bas"><figcaption>Une seule salle cubique, vue entière : l'explorateur au milieu et quatre choses qui valent le déplacement.</figcaption></figure>
+
+<h2 class="sec">Les commandes données par la fiche</h2>
+<p>L'éditeur liste les commandes en entier. Au clavier : W ou la flèche haut pour aller en haut, S ou la flèche bas pour descendre, A ou la flèche gauche pour aller à gauche, D ou la flèche droite pour aller à droite, et la barre d'espace pour interagir ou utiliser l'objet équipé. À la souris : maintenir le bouton gauche pour interagir ou utiliser l'objet équipé, et le maintenir en déplaçant le curseur pour aller dans la direction choisie. La même fiche précise que le clavier est recommandé pour plus de précision et de contrôle.</p>
+<p>Ce qui a été essayé sur cette page, c'est le clavier : une flèche maintenue et l'explorateur a bougé. La souris a été essayée aussi et n'a rien fait, et le test est détaillé plus bas.</p>
+
 <h2 class="sec">Cœurs, pièces et clés</h2>
-<p>Trois cœurs rouges occupent le coin supérieur droit, dessinés en pixels. Le compteur de pièces affiche 000 et celui des clés 0, donc rien n'a encore été ramassé sur l'image.</p>
-<p>Pièces et clés sont les deux choses que l'affichage prend la peine de compter, et le cadre montre un coffre et une porte dans la même salle que les deux, ce qui suffit à dire à quoi sert la salle sans inventer de règle.</p>
-<h2 class="sec">Comment on y joue ici</h2>
-<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Le cadre est en portrait, et le contrôle est le clavier : les flèches font marcher l'explorateur dans la salle.</p>
-<p>Parce qu'un clavier est nécessaire, le site indique l'appareil comme ordinateur et non téléphone ou tablette. La souris n'a pas été essayée, donc la page n'en revendique pas.</p>
+<p>Trois choses sont comptées à l'écran et la fiche les explique toutes. La santé est représentée par des cœurs, et si le héros n'en a plus, il est ramené au départ. Les clés servent à ouvrir des portes, et les pièces à acheter des choses dans les boutiques.</p>
+<p>Sur l'image, le compteur de pièces affiche 000 et celui des clés 0 : rien n'a encore été ramassé, et les trois cœurs sont pleins. La salle contient déjà un socle avec une pépite d'or et un pilier qui ressemble à un passage dans le mur de gauche : le jeu montre sa boucle avant d'en dire un mot.</p>
+
+<h2 class="sec">Comment se joue le tombeau</h2>
+<p>La description de l'éditeur ajoute les règles qui transforment les salles en énigmes. Le héros ne peut pas sauter par-dessus les fossés, l'eau ou un terrain surélevé, et les ennemis suivent les mêmes règles, par exemple l'impossibilité de l'attaquer s'il n'est pas dans leur ligne de vue. La défense passe par le coup de pied : le héros se défend en poussant ce qu'il vise, ce qui casse les pots et vient à bout des ennemis.</p>
+<p>Les objets lèvent ces limites. Certains se trouvent sur des socles ou dans des boutiques et donnent accès à des capacités comme atteindre l'autre côté d'un fossé ; d'autres sont passifs et s'activent seuls, comme celui qui permet de sauter par-dessus les fossés. Les quêtes viennent d'une entité mystérieuse et tournent en général autour de collecter, détruire et chasser.</p>
+<p>C'est ce mélange qui permet à une seule salle de contenir une énigme entière. Si le héros ne traverse pas l'eau et ne saute pas, un bassin dans le sol est un mur jusqu'à ce que quelque chose lui donne le moyen de passer, et la salle que vous regardez est une serrure avec plusieurs clés.</p>
+
+<h2 class="sec">Les conseils de la fiche</h2>
+<p>Trois conseils méritent d'être répétés parce qu'ils viennent de l'éditeur, pas de cette page. Les passages de porte sont l'endroit le plus sûr : on peut s'y tenir pour observer la salle en cours. Les déplacements doivent être réfléchis, car on n'a en général aucun moyen de se protéger. Et les boutiques sont facultatives, donc il faut garder ses pièces pour les urgences.</p>
+<p>Les deux premiers sont la même idée vue de deux côtés : regardez avant de marcher, parce que la salle est petite et que ce qu'elle contient fait mal. Le troisième est une note d'économie, et il compte davantage à mesure qu'on avance, quand une boutique fait la différence entre un fossé qu'on franchit et un fossé qu'on ne franchit pas.</p>
+
+<h2 class="sec">Y jouer ici</h2>
+<p>Ce jeu demande un clavier. Il tourne dans un cadre sur la page, dans le navigateur, sans installation ni inscription, et la FAQ de la fiche précise qu'il est d'abord sorti sur appareils mobiles mais n'y est plus actif en ce sens, et qu'il reste disponible dans un navigateur web et à partir de fichiers APK. Le cadre ici est en portrait.</p>
+<p>C'est ce que nous avons constaté, pas une supposition. Sur un téléphone en 390 par 844, quinze tentatives n'ont rien fait : des appuis sur des tuiles voisines, sur l'explorateur, sur la porte et sur le levier, un appui long, des glissements, des balayages, un appui à deux doigts et un double appui, tous accueillis par la seule animation d'attente du jeu. Sur ordinateur, un vrai clic de souris sur l'explorateur et sur une tuile n'a rien fait non plus. Dans la même session, une flèche maintenue a fait traverser la salle à l'explorateur et la caméra a suivi, et c'était la seule entrée qui l'ait fait bouger.</p>
+
+<h2 class="sec">À qui ça convient</h2>
+<p>Tiny Tomb convient à qui aime l'exploration et les énigmes tranquilles plutôt que rapides. L'éditeur décrit lui-même ce rythme ralenti : l'exploration est plus lente, ce qui a du sens quand on est enfermé dans un tombeau mystérieux, et chaque salle présente sa propre disposition qu'il faut parcourir avec méthode pour avancer.</p>
+<p>Ce n'est pas un jeu de réflexes, et ce n'est pas un jeu de course dans un grand monde ouvert. C'est une salle à la fois, quelques objets, et la question de savoir comment atteindre ceux qu'on ne peut pas atteindre.</p>
 </div>
 <div class="faq">
 <details><summary>Tiny Tomb est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>

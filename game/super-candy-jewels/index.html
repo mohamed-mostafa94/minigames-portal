@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="7839e34753b20fb5aa561bf84127ff3d184eab30">
+<meta name="build" content="2d3b3f588ac33eb8afd2afcdc9672a3abe94c775">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Super Candy Jewels</title>
 <meta name="description" content="Swap two neighbouring candies, line three of a kind up in a row, and keep going until the score reaches the goal.">
@@ -126,27 +126,45 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <p class="more-link"><a href="../../games/">All games<span class="chev">›</span></a></p>
 <div class="article">
 <h2 class="sec">What Super Candy Jewels is</h2>
-<p>Super Candy Jewels is a match-three game: three identical pieces in a row, one swap per turn. The board is full of candy, a turn is a swap of two neighbouring pieces, and if three of one kind end up in a row they clear. The publisher files it as a match-3, which is exactly what the frame shows.</p>
-<p>There is no clock in the picture and nothing counting down. What limits you is the moves left and the goal printed at the top, and a swap that lines nothing up costs you one of the moves.</p>
-<figure><img src="../../assets/shots/super-candy-jewels-1-v1.webp" width="780" height="1664" loading="lazy" alt="Super Candy Jewels: a pink score bar reading 960 under three empty stars, a 14 badge with a swap arrow beneath it, a Goal: 5 000 pill on the right, a pink cross-shaped board of wrapped purple sweets, orange segments, red jelly beans and blue wrapped sweets over a sky of clouds, a strip of three boosters each reading 0x at the bottom and a blue pause button in the bottom left corner" style="max-width:min(780px,100%)"><figcaption>Super Candy Jewels: a pink score bar reading 960 under three empty stars, a 14 badge with a swap arrow beneath it, a Goal: 5 000 pill on the right, a pink cross-shaped board of wrapped purple sweets, orange segments, red jelly beans and blue wrapped sweets over a sky of clouds, a strip of three boosters each reading 0x at the bottom and a blue pause button in the bottom left corner</figcaption></figure>
-<h2 class="sec">The screen as the picture shows it</h2>
-<p>The shot is portrait and the top bar is pink from edge to edge. On the left sit three empty stars, and under them a score bar reading 960. In the middle is a badge reading 14, with a double-headed arrow below it pointing left and right. On the right, a round badge reading Goal: 5 000.</p>
-<p>Below the bar is sky with white clouds, and the board sits in the middle of it. The board is not a full rectangle: it is shaped like a cross, so the top and bottom rows are shorter than the three between them. A thin red border runs around the edge.</p>
-<h2 class="sec">The candy on the board</h2>
-<p>Four kinds fill the grid. Purple pieces wrapped with a pale band across the middle, orange pieces shaped like a segment, long red pieces that look like a bean, and blue wrapped pieces of the same wrapped shape as the purple. The pieces cover the cross with no gaps in the picture, which is what makes a swap possible almost anywhere.</p>
-<p>Those four kinds are the working set: swapping two different kinds can line something up, and swapping two of the same kind does nothing unless the row arrives from somewhere else.</p>
-<h2 class="sec">The three empty stars</h2>
-<p>Top left there are three stars and all three are empty, with the score bar under them reading 960. What sits between them is the whole of what the picture says: the stars have not filled yet, and the score has moved off zero.</p>
-<p>The picture does not show when a star fills or how much score each one needs, so nothing here claims it. What it does show is how a run opens: stars empty, a score of 960 against a goal of 5 000, and 14 moves in the middle of the bar.</p>
-<h2 class="sec">The booster strip along the bottom</h2>
-<p>At the bottom of the screen is a pink strip with three slots, each reading 0x: a red heart, a wrapped candy, and a jar of coloured sprinkles. All three are empty at the start, so nothing has been collected yet.</p>
-<p>In the bottom left corner is a round blue pause button. It is the only control on the screen that has nothing to do with play.</p>
-<h2 class="sec">The goal and the moves</h2>
-<p>The 14 in the middle of the bar is the moves, and the double arrow under it points both ways, which is how a swap is drawn. The Goal: 5 000 badge on the right is the target, and the 960 score bar reads what has been gathered toward it.</p>
-<p>The arithmetic is in front of you: every swap takes one off 14, and every cleared row adds to the score. The gap between the two numbers is how you measure yourself during a run rather than after it.</p>
-<h2 class="sec">How it plays here</h2>
-<p>The game runs inside the frame on the site, in the browser, with nothing to install and no sign-up. It is drawn in portrait, so it wants a phone held upright, and the control is a swap of two pieces: a finger on the phone, a mouse on a computer, and both were tried on this build.</p>
-<p>That is why the site records the device as phone and computer together and the control as finger or mouse. It is not a guess about the game, it is what held up when tried.</p>
+<p>Super Candy Jewels is a match-three game built on a swap. GamePix, the site that publishes it, describes the action in one line: it "invites you to swap delicious candies, aligning three or more in a row to clear them from the board." The same listing adds two things that shape how a level goes: you "strategically plan your moves to create powerful combos that boost your score", and the points are there to "meet targets within set moves".</p>
+<p>The listing gives a release date of 22 June 2021 and a last update of 24 June 2021, with a rating of 7 from 108 votes. It lists Phaser as the engine, the browser on desktop and mobile as the platform, and portrait as the orientation.</p>
+
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait and the sky takes most of it: pale blue at the top, white clouds across the middle, a soft violet at the bottom. The board floats in that sky, and the whole top and bottom of the screen are taken up by two pink bars.</p>
+<p>The top bar is pink from edge to edge and carries three groups. On the left, three grey stars sit above a pink progress bar reading 960. In the middle, a tab reading 14 hangs below the bar with a small double-headed arrow under it. On the right, a rounded pill reads Goal: 5 000.</p>
+<p>The bottom bar holds three round slots, each with 0x beside it: a red heart, a wrapped candy, and a jar of coloured sprinkles. In the bottom left corner, below the bar, a round blue button with two white bars is the pause control.</p>
+
+<h2 class="sec">The shape of the board</h2>
+<p>The board is not a rectangle. It is a cross with a dark red border: a row of four pieces at the top, three rows of six in the middle, and a row of four at the bottom, twenty-six pieces in all, set on a pink ground. The two cut-in corners at the top and the two at the bottom are the only places where a piece has fewer than four neighbours.</p>
+<p>That shape is worth noticing before anything else, because it decides which swaps are even possible. A piece in the middle of the cross has four neighbours and can be swapped in four directions; a piece at the edge of one of the cut corners has three. The corners of a board are where a match has to be built rather than found.</p>
+
+<h2 class="sec">The four kinds of candy</h2>
+<p>Four kinds fill the board, and they are drawn to be told apart by outline as much as by colour. There are purple sweets wrapped with a pale band across the middle, blue sweets of the same wrapped shape, orange pieces shaped like a segment with visible pips, and long red sweets that look like a jelly bean.</p>
+<p>Two of the four share a silhouette and differ only in colour, which matters when the board is dense: a blue wrapped sweet and a purple wrapped sweet sit next to each other in the frame, and telling them apart is a colour judgement rather than a shape one.</p>
+
+<figure><img src="../../assets/shots/super-candy-jewels-1-v1.webp" width="780" height="1664" loading="lazy" alt="Super Candy Jewels: three grey stars above a pink bar reading 960, a tab reading 14 with a double arrow, a Goal: 5 000 pill, a cross-shaped board of 26 sweets in rows of four, six, six, six and four, a red heart, a wrapped candy and a sprinkle jar each marked 0x, and a blue pause button"><figcaption>The opening state: twenty-six sweets on a cross-shaped board, 14 moves in the middle, and 960 already on the bar.</figcaption></figure>
+
+<h2 class="sec">Moves, goal and score</h2>
+<p>Three numbers run the level. The 14 in the middle of the top bar is the moves, and the double-headed arrow under it is the swap symbol, which is the game saying what a move is. Goal: 5 000 is the target, and 960 on the bar is what has been gathered toward it.</p>
+<p>Read together, they set the shape of a run: a small number of swaps, a large number to reach, and a score that has to climb fast. That is why the provider's line about combos matters more than it sounds. A swap that clears one line of three is a swap spent; a swap that starts a chain is the same move earning several times over.</p>
+
+<h2 class="sec">The stars and the boosters</h2>
+<p>The three stars on the left are grey and empty in the frame, and nothing on the listing explains what fills them. In this genre they usually mark how well a level was finished, and the frame is consistent with that: they sit above the score bar rather than beside the goal, and they are still empty while the level is running.</p>
+<p>The three slots along the bottom are marked 0x, so nothing has been collected yet. The heart, the wrapped candy and the sprinkle jar are drawn as objects rather than as buttons with names, and the provider's listing does not describe them, so what each one does is not something this page can say.</p>
+
+<h2 class="sec">How to do well</h2>
+<p>The provider's own hint is the most useful thing on the listing: "Target the lower areas for cascading chain reactions." A match low on the board has more pieces above it, and pieces above a gap fall, which is how one swap turns into several clears.</p>
+<p>Spend moves where the board is thick, not where a match is easy. With 14 moves against a goal of 5 000, an easy match at the top of the cross is a move that clears three and changes nothing else.</p>
+<p>Look for the swap that makes two lines at once. A piece that completes a row and a column in the same move is the cheapest score on the board, and the cross shape gives more of those junctions than a plain rectangle does.</p>
+<p>And watch the four-corner rows. The short rows at the top and bottom are where pieces get stranded, because they have fewer neighbours to swap with, and a stranded piece is a piece you cannot use to build a cascade.</p>
+
+<h2 class="sec">Playing it here</h2>
+<p>The game runs in a frame on the page, in the browser, with nothing to install and no sign-up. It is drawn in portrait, so the frame is taller than it is wide, and the control is a swap: press one sweet and drag or tap the one beside it.</p>
+<p>Nothing is saved between visits and there is no account. A level opens with the board full, 14 moves on the counter and the score already on the bar.</p>
+
+<h2 class="sec">Who it suits</h2>
+<p>Super Candy Jewels suits anyone who likes a match-three with a move budget instead of a clock. The pressure is arithmetic rather than speed: you can think as long as you like, but every swap costs one of fourteen, and the goal does not move.</p>
+<p>It is not a game with a story or a character, and the frame shows no map and no level select. What it has is a board, four kinds of sweet, and three numbers at the top that tell you exactly how the run is going.</p>
 </div>
 <div class="faq">
 <details><summary>Is Super Candy Jewels free?</summary><p>Yes. It runs in the browser on the site with no download, no sign-up and no payment.</p></details>

@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="7839e34753b20fb5aa561bf84127ff3d184eab30">
+<meta name="build" content="2d3b3f588ac33eb8afd2afcdc9672a3abe94c775">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Underwater Adventures: Match 3</title>
 <meta name="description" content="Swap neighbouring sea tiles, line three of a kind up, and clear the board before the moves run out.">
@@ -127,27 +127,42 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <p class="more-link"><a href="../../games/">All games<span class="chev">›</span></a></p>
 <div class="article">
 <h2 class="sec">What Underwater Adventures: Match 3 is</h2>
-<p>Underwater Adventures: Match 3 is a match-three game set on a sea board. A turn is a swap of two neighbouring tiles, and three of a kind in a line clear. The publisher describes it as swapping tiles to align sea symbols, clearing the board and moving through underwater levels, with power-ups for bigger matches, which is the same picture the frame gives.</p>
-<p>The frame is landscape, wider than it is tall, and the whole game fits inside it: a column of counters on the left, the board in the middle, a column of boosters on the right.</p>
-<figure><img src="../../assets/shots/underwater-1-v1.webp" width="780" height="438" loading="lazy" alt="Underwater Adventures: Match 3: a red Moves ribbon reading 14 in the top left, a white card beside it with a red seahorse and 16 and a yellow star and 20, a coin badge reading 200 underneath, a blue gear button in the top right, an eight-wide grid of green turtles, purple octopuses, yellow starfish and red seahorses on a blue panel, three booster buttons priced 50, 100 and 200 down the right edge, and a mermaid with teal and purple hair standing in the bottom left corner" style="max-width:min(780px,100%)"><figcaption>Underwater Adventures: Match 3: a red Moves ribbon reading 14 in the top left, a white card beside it with a red seahorse and 16 and a yellow star and 20, a coin badge reading 200 underneath, a blue gear button in the top right, an eight-wide grid of green turtles, purple octopuses, yellow starfish and red seahorses on a blue panel, three booster buttons priced 50, 100 and 200 down the right edge, and a mermaid with teal and purple hair standing in the bottom left corner</figcaption></figure>
-<h2 class="sec">The screen as the picture shows it</h2>
-<p>Top left is a red ribbon that reads Moves, with 14 under it. Beside it sits a white card with two counters: a red seahorse with 16 and a yellow star with 20. Under the card is a coin badge reading 200. Top right is a single blue gear on a round button.</p>
-<p>The board fills the middle of the frame on a blue panel, and the water behind it is turquoise with light coming down from above.</p>
-<h2 class="sec">The tiles on the board</h2>
-<p>Four kinds fill the grid: green turtles seen from above, purple octopuses, yellow starfish and red seahorses. The grid is eight wide and eight deep in the picture and there are no gaps, so a swap is available almost everywhere.</p>
-<p>Two of those kinds are also what the counters at the top are asking for: the seahorse counter and the star counter. That is the goal the frame shows, and the numbers beside them are what has been collected so far.</p>
-<h2 class="sec">The moves ribbon and the two counters</h2>
-<p>Moves at 14 is the limit on the run: every swap spends one, whether or not it clears a line. The two counters are separate from it. Each counts one kind of tile, and the numbers 16 and 20 sit beside the seahorse and the star.</p>
-<p>So the screen answers three questions at once, which is why it is worth reading left to right: how many moves are left, what has been gathered of each kind, and how many coins you hold.</p>
-<h2 class="sec">The three boosters on the right</h2>
-<p>Down the right edge are three square buttons, each with a coin cost under it: 50, 100 and 200. The first shows a blue shape, the second a purple pufferfish, the third a pink shell. The coin badge on the left reads 200, so the top two are within reach of what is held and the third costs exactly the balance.</p>
-<p>The frame does not show what any of them does in play, so nothing here claims it. What it shows is a price list and a balance.</p>
-<h2 class="sec">The mermaid on the left</h2>
-<p>A mermaid stands in the bottom left corner: teal hair shading into purple, a white top with a yellow star on it, green shorts, red earrings and a shell clip in her hair. She is drawn large, roughly a third of the frame's height, and she takes no part in the board.</p>
-<p>She is the game's face rather than a piece, which is worth saying plainly because a reader looking at the picture may wonder whether she is one of the tiles.</p>
-<h2 class="sec">How it plays here</h2>
-<p>The game runs inside the frame on the site, in the browser, with nothing to install and no sign-up. The control is a drag: a tile is pulled onto a neighbouring one and the two swap, and that was tried on this build with a finger and the moves counter went from 15 to 14 and the seahorse counter from 20 to 16.</p>
-<p>A mouse has not been tried, so the site records the device as phone and tablet and the control as a finger. The frame is landscape, which means a phone held sideways.</p>
+<p>Underwater Adventures: Match 3 is a match-three puzzle game set on the sea floor. GamePix, the site that publishes it, describes it in three sentences: it "immerses you in a captivating oceanic puzzle world", you "swap tiles to align sea symbols, clearing the board and advancing through varied underwater levels", and "each match gets you closer to uncovering new areas, with help from playful sea creatures and sparkling treasures".</p>
+<p>That is the whole premise. There is a board of sea creatures, you line them up, and the levels move you through a seabed rather than through a story. The listing gives Unity (WebGL) as the engine, a release date of 5 February 2025 and a last update of 29 July 2026, a rating of 6 from 12 votes, the browser on desktop and mobile as the platform, and both landscape and portrait as orientations.</p>
+
+<h2 class="sec">The board in the frame</h2>
+<p>The frame shows a square board of 49 tiles, seven across and seven down, drawn as sea creatures on a blue grid with a lighter square behind each one. Five symbols appear: a green turtle, a purple octopus, a yellow starfish, a red seahorse and a red crab. Each is drawn as a small glossy model with a highlight along its top edge, which is what makes a turtle look like a turtle at forty pixels wide.</p>
+<p>Nothing on the board is selected and nothing is moving. The frame catches the level at rest, which is the state you spend most of a match-three game in: looking for the one swap that lines three up.</p>
+
+<figure><img src="../../assets/shots/underwater-1-v1.webp" width="780" height="438" loading="lazy" alt="Underwater Adventures: Match 3: a seven by seven board of green turtles, purple octopuses, yellow starfish, red seahorses and red crabs, Moves 14 and 200 coins top left, goals of 16 seahorses and 20 starfish beside it, three buttons priced 50, 100 and 200 down the right, a gear top right, and a woman with teal hair in a white top and green shorts on the left"><figcaption>A level at rest: 14 moves left, two goals still open, and 49 sea creatures waiting for one swap.</figcaption></figure>
+
+<h2 class="sec">What the corners are counting</h2>
+<p>The top left corner holds the level's arithmetic. A red ribbon reads "Moves" and shows 14. Beside it, on a pale panel, a red seahorse is marked 16 and a yellow starfish is marked 20. Under the moves counter is a gold coin with 200 next to it.</p>
+<p>The listing explains what those numbers are for without naming them one by one. You "aim to complete goals within limited moves", and it repeats the point in the next breath: "be mindful of move limits". So the frame is showing a level in progress: two goals still to fill, fourteen moves to fill them in, and the coin balance sitting at 200.</p>
+
+<h2 class="sec">How a move works</h2>
+<p>The listing states the move in a single line: "click or tap to switch neighboring tiles, forming lines of three or more matching icons". Neighbouring means side by side, so a swap moves a tile one square and the only thing it can change is the row or column it lands in.</p>
+<p>What the board adds to that is the shape of the problem. With seven columns and seven rows, every tile sits in two lines at once, so a swap can finish one line and break another. The two goals in the corner make it harder still, because filling one does not fill the other, and both have to be done inside the same fourteen moves.</p>
+
+<h2 class="sec">The three buttons on the right</h2>
+<p>Down the right edge are three square buttons with rounded corners, each with a coin price under it: 50 for one showing a blue anchor, 100 for one showing a dark spiked sea urchin, and 200 for one showing a wheel of coloured segments. They are the only controls on the screen besides a blue gear button in the top right corner.</p>
+<p>The listing says power-ups are part of the game: "earn power-ups with bigger matches". What the frame shows is three of them priced in coins, with the balance at exactly the top price, which is the kind of number a level designer picks on purpose. This page does not claim what each one does, because the frame does not say and the listing does not either.</p>
+
+<h2 class="sec">Combos, and why the listing mentions them</h2>
+<p>The listing's tip is one sentence: "strategically create large combos for extra rewards". In match-three games a combo is what happens when clearing one line drops tiles into a second line that also matches, which clears again without spending a move. It is a convention of the genre rather than a rule this listing spells out, and it explains why the advice is about the shape of the board and not about speed.</p>
+<p>The rest of the tip is the same idea: "stay calm and think ahead". There is no timer on the screen, only a move count, so the pressure in this game is arithmetic rather than reflex. Fourteen moves is a budget, and the listing's own warning about move limits is the reason a swap that does nothing is worth avoiding.</p>
+
+<h2 class="sec">What the sea floor looks like</h2>
+<p>The background behind the board is blue-green water with a soft glow near the surface and a darker floor below. On the left edge stands a character drawn larger than the tiles: a young woman with long teal hair shading into purple, a white top with a yellow star on it, green shorts and a belt, hands on her hips. She is drawn in a clean cartoon style that is a step above the tile art, which is normal for a character who appears between levels rather than on the board.</p>
+<p>The listing mentions "playful sea creatures and sparkling treasures" and "varied underwater levels". The frame shows the creatures and the water; the treasures are not on this board yet.</p>
+
+<h2 class="sec">Playing it here</h2>
+<p>The game runs in a frame on the page, in the browser, with nothing to install and no sign-up. The listing gives both desktop and mobile as platforms and both landscape and portrait as orientations, and the controls are click or tap, so a phone held sideways works as well as a computer.</p>
+<p>The frame on this page is landscape. The board scales to fit it, and a 7 by 7 grid stays readable at that size, which matters in a game where you have to spot a matching pair before you spend a move.</p>
+
+<h2 class="sec">Who it suits</h2>
+<p>Underwater Adventures: Match 3 suits anyone who already likes the match-three shape and wants a short level rather than a long campaign session. One level is fourteen moves, which is a couple of minutes, and the two-goal counter gives the level a definite end.</p>
+<p>It is not a game with a story to follow or a world to walk around. It is a board, a move budget, and a pair of goals, and the listing is honest about that being the whole of it.</p>
 </div>
 <div class="faq">
 <details><summary>Is Underwater Adventures: Match 3 free?</summary><p>Yes. It runs in the browser on the site with no download, no sign-up and no payment.</p></details>
