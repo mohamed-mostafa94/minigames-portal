@@ -45,10 +45,22 @@ T = {
 }
 
 
+# The front block of the home page: the games the owner picked, ranked by the source's
+# own popularity signal (scoreRanking from api.gamepix.com), highest first. It leads the
+# page; the rest of the catalogue follows in the category interleave below. A front-group
+# game with no page yet is simply not in GAMES, so the block fills up as pages ship.
+FRONT = json.loads((ROOT / "tools/gen/front-group.json").read_text(encoding="utf-8"))["games"]
+
+
 def order():
-    """Interleave categories so the grid never shows one genre in a block."""
+    """Front group by scoreRanking, then categories interleaved so no genre blocks up."""
+    front = [g for g in GAMES if g["slug"] in FRONT]
+    front.sort(key=lambda g: (-(FRONT[g["slug"]] if FRONT[g["slug"]] is not None else -1.0),
+                              g["slug"]))
     buckets = {}
     for g in GAMES:
+        if g["slug"] in FRONT:
+            continue
         buckets.setdefault(g["cat"], []).append(g)
     keys = ["puzzle", "arcade", "cards", "fun"]
     out = []
@@ -56,7 +68,7 @@ def order():
         for k in keys:
             if buckets.get(k):
                 out.append(buckets[k].pop(0))
-    return out
+    return front + out
 
 
 ORDER = order()
