@@ -4,6 +4,17 @@
       closeBtn=document.getElementById('closeBtn'),
       isTouch=window.matchMedia('(pointer: coarse)').matches, started=false;
   var exitLabel=closeBtn.textContent;
+  // fullscreen and orientation: a real requestFullscreen on the stage, so the site chrome and the
+  // browser bar go away on Android Chrome. Every call is guarded: a browser that refuses, or a
+  // phone that cannot lock, must leave the page exactly as it was.
+  function fsEl(){ return document.fullscreenElement||document.webkitFullscreenElement||null; }
+  function requestFS(el){ try{ var f=el.requestFullscreen||el.webkitRequestFullscreen; if(!f) return; var r=f.call(el); if(r&&r.catch) r.catch(function(){}); }catch(e){} }
+  function exitFS(){ try{ if(!fsEl()) return; var x=document.exitFullscreen||document.webkitExitFullscreen; if(!x) return; var r=x.call(document); if(r&&r.catch) r.catch(function(){}); }catch(e){} }
+  function lockOrient(on){ try{ var so=screen.orientation; if(!so||typeof so.lock!=='function') return;
+    if(on){ var r=so.lock('landscape'); if(r&&r.catch) r.catch(function(){}); }
+    else if(typeof so.unlock==='function'){ so.unlock(); } }catch(e){} }
+  function landscapeGame(){ var g=parseFloat(getComputedStyle(stage).getPropertyValue('--gposr'))||0;
+    if(!g){ g=parseFloat(getComputedStyle(stage).getPropertyValue('--garr'))||1.3333; } return g>1; }
   var expandBtn=document.getElementById('expandBtn');
   function paintExpand(on){
     if(!expandBtn) return;
@@ -27,12 +38,15 @@
       paintExpand(true);
       window.scrollTo(0,0);
       overlayLayout(); deskAlign();
+      requestFS(stage);
+      if(landscapeGame()) lockOrient(true);
       return;
     }
     var y=window.__expandScrollY, box=window.__expandBox, vp=window.__expandVP;
     window.__expandScrollY=undefined; window.__expandBox=undefined; window.__expandVP=undefined;
     document.body.classList.remove('expanded');
     paintExpand(false);
+    exitFS(); lockOrient(false);
     if(typeof y==='number'){ window.scrollTo(0,y); }
     var sameVP=!!vp && vp[0]===window.innerWidth && vp[1]===window.innerHeight;
     if(box && sameVP){
@@ -67,7 +81,8 @@
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
     fitBar();
-    if(isTouch){ if(!document.body.classList.contains('playing')){ window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); } document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
+    if(isTouch){ if(!document.body.classList.contains('playing')){ window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); } document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0);
+      if(landscapeGame()){ requestFS(stage); lockOrient(true); } }
     else { closeBtn.hidden=false; try{ document.documentElement.style.overflowAnchor='none'; }catch(err0){}
       [0,60,200,420].forEach(function(t){ setTimeout(deskAlign, t); }); }
     // the Close button is visible now, so measure the bar again
@@ -83,6 +98,7 @@
   }
   function stopPlayMode(){
     if(document.body.classList.contains('expanded')) setExpanded(false);
+    if(fsEl()) exitFS(); lockOrient(false);
     document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay(); fitBar();
     try { if(started && frame){
       try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
@@ -136,6 +152,10 @@
     var d=e.data;
     if(d && d.bg==='aspect' && typeof d.a==='number' && d.a>0){ window.__gar=d.a; window.__fill=!!d.fill; overlayLayout(); }
   });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){ document.addEventListener(ev, function(){
+    // the phone's own way out (gesture or system button) must land the page back in its normal state
+    if(!fsEl() && document.body.classList.contains('expanded')){ setExpanded(false); }
+  }); });
   window.addEventListener('resize', function(){ overlayLayout(); fitBar(); });
   window.addEventListener('orientationchange', function(){ setTimeout(function(){ overlayLayout(); fitBar(); },250); });
   fitBar(); window.addEventListener('load',fitBar); if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(fitBar); } requestAnimationFrame(fitBar);
