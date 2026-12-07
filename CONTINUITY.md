@@ -33,8 +33,10 @@ language as query parameters. A page is a description of a game plus a frame tha
         one game page per game, English. ar/game/<slug>/, fr/game/<slug>/ are its twins
     assets/shots/<slug>-1-v1.webp
         the poster: one real frame of the game, captured at the game's own aspect
-    assets/icons/<slug>-120.webp, -240.webp
-        the small tile icons
+    assets/icons/<slug>-120.v2.webp, -240.v2.webp
+        the small tile icons, the provider's own artwork since 8 December 2026. The .v2
+        suffix is required, see "Replacing a tile" below. The pre-swap captured frames
+        are still on disk at the unversioned names and nothing references them.
     assets/og/<slug>.jpg
         the 1200x630 share card
     assets/cards/<slug>-400.webp
@@ -102,6 +104,33 @@ Before pushing a reshape, prove it: run it into a copy of the tree, then compare
 the live tree. Pages that should not change must differ only in the build tag, or in the
 list of neighbouring games at the foot of a game page when the catalogue grew.
 
+## Replacing a tile
+
+Every tile is `<slug>-120.v2.webp` and `<slug>-240.v2.webp`, referenced from the pages and
+from the three image templates in `b2.py`. The version is not decoration. `/assets/*.webp`
+is served with `Cache-Control: public, max-age=31536000, immutable` (`_headers`), so a file
+replaced at the same path keeps showing the old picture in every browser that has already
+loaded it, for up to a year, and the change looks like it never happened. Give new artwork
+a new name (`.v3`, and so on) and rewrite the references with
+`tools/gen/version_icons.py`, which updates the pages and the generator from one pattern.
+
+`tools/gen/icon_tiles.py` builds both sizes from a 512 square icon: `--apply` writes them,
+without it they are staged in `/tmp/icontiles`.
+
+Three games keep their captured frames rather than the provider's icon, because the
+provider ships one generic grey picture-placeholder for all of them and the frame is
+better: duckling-rush-io, erase-the-extra-part, sands-of-anubis. Their `.v2` files hold the
+old frame, so the paths stay uniform.
+
+## Reading the feed before you trust a game
+
+The feed's `scoreRanking` is the popularity signal the front block is ordered by, and it is
+missing for some games. In the batch read on 8 December 2026 the games with no value were
+exactly the ones whose icons were placeholders or plain text: spin-unlock,
+erase-the-extra-part, sands-of-anubis, duckling-rush-io. A missing ranking is worth reading
+as a sign the feed record is thin, so look at the icon and the embed before giving a new
+game a place in the front block.
+
 ## Adding a game, end to end
 
 1. Check the game's embed URL against the GamePix feed record, not against a supplied
@@ -121,8 +150,13 @@ list of neighbouring games at the foot of a game page when the catalogue grew.
 
 ## Deploying, and rolling back
 
-The host is Cloudflare Pages. A deploy is an upload of `deploy.zip` through the project's
-dashboard, and it can be done by hand by anyone with access to that Cloudflare account:
+The host is Cloudflare Pages, connected to the GitHub repository. A normal deploy is a push
+to `main`: Pages builds the pushed commit and the production alias moves to it, usually
+within two to five minutes (a batch that touched a thousand files took five). Nothing is
+uploaded by hand for a normal deploy.
+
+`deploy.zip` is not the serving route. It exists so a known-good build can be redeployed
+from its own commit. If the dashboard is ever used to deploy by hand:
 
 1. Open the project's Create deployment form and confirm it is set to Production. The
    form defaults to Production and its Preview radio has been seen to accept a click
