@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Privacy Policy — Towam</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; padding:2rem 1.25rem 4rem; font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif; line-height:1.75; font-size:17px; color:#1c1c1e; background:#fff; }
+  main { max-width: 46rem; margin:0 auto; }
+  h1 { font-size:1.7rem; line-height:1.3; margin:0 0 .35rem; }
+  h2 { font-size:1.2rem; margin:2rem 0 .5rem; }
+  .meta { color:#6b6b70; font-size:.92rem; margin:0 0 2rem; }
+  ul { padding-inline-start:1.3rem; }
+  li { margin:.35rem 0; }
+  a { color:#0b57d0; word-break:break-word; }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid #ddd; color:#6b6b70; font-size:.92rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy — Towam</h1>
+<p class="meta">Last updated: 7 December 2026</p>
+
+<p>This page covers the Android app <strong>Towam</strong> (توأم, package name <code>com.dualspace.app</code>) only. It does not cover the website boxgames.online; that site has its own privacy page.</p>
+
+<h2>The short version</h2>
+<p>Towam creates a work space on your phone and copies the apps you choose into it, and adds a fingerprint lock and notification muting for those apps. Everything the app reads stays on your phone. The only third party in the app is Google's advertising, described in full below.</p>
+
+<h2>Who we are</h2>
+<p>Towam is published on Google Play by Eslam Games (legal name of the developer: <bdi lang="ar">اسلام رفعت عبد الحكيم مجاهد</bdi>). For any privacy question, or to ask for data deletion, email <a href="mailto:naseslam90@gmail.com">naseslam90@gmail.com</a>. We reply within 30 days.</p>
+
+<h2>What the app does</h2>
+<ul>
+  <li>It creates a work profile on your phone, and the app is its profile owner on the device.</li>
+  <li>It copies the apps you choose into that space.</li>
+  <li>It hides the copies from outside the space, locks the copies you lock behind your fingerprint or a PIN, and mutes notifications for the copies you mute.</li>
+  <li>It has an internet switch for the space, off by default.</li>
+</ul>
+
+<h2>What the app reads on your device</h2>
+<ul>
+  <li><strong>The list of installed apps:</strong> read on the device only, so you can pick what to copy. It is not stored as a list and is not sent anywhere.</li>
+  <li><strong>Notification content:</strong> read only for an app you have locked or muted, and only inside the space. The stand-in notification shows the app's name and a count, never the text of a notification.</li>
+  <li><strong>A wallpaper image you choose:</strong> copied into the app's own storage on the device.</li>
+  <li><strong>Fingerprint:</strong> the fingerprint lock uses Android's own interface. The app receives a yes or a no, never your biometric data, and never stores the space's secret.</li>
+</ul>
+
+<h2>What the app stores on your device</h2>
+<ul>
+  <li>Per-copy settings: package name, label, hidden or visible, locked, muted, order, last opened. Kept in the app's preferences.</li>
+  <li>A local diagnostic trace capped at 120 lines, and an ad log capped at 600 characters.</li>
+  <li>For the space lock, only a salt and a one-way verifier. The secret itself is never stored.</li>
+  <li>A copy of the wallpaper image you chose.</li>
+</ul>
+<p>None of this is sent anywhere automatically. The diagnostic trace leaves your phone only if you choose to send it with the share button. If it reaches us, we use it only to understand the problem you reported. Nothing expires on a timer either: the logs are capped by size only. It is all removed when you delete a copy, delete the space, uninstall the app, or clear the app's data.</p>
+
+<h2>What leaves your device</h2>
+<p>One thing only: Google's advertising requests (AdMob). There is no server of the developer's, no analytics, no crash reporting, and the app contains no address of the developer's own.</p>
+
+<h2>Google advertising (AdMob)</h2>
+<p>According to what Google publishes about its advertising SDK, it collects and shares automatically: your IP address (which may be used to estimate your general location), your interactions with the app (app launch, taps, video views), diagnostic information (crash logs, app launch time, hang rate, energy usage), and device and account identifiers (the advertising ID and the app set ID). All of it is encrypted in transit using TLS.</p>
+<p>The app itself never reads the advertising ID and passes the SDK nothing of its own. You can reset or delete your advertising ID in Android settings at any time.</p>
+<p>Google's policies: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a>. The description above is based on Google's own disclosure page for the advertising SDK: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">developers.google.com/admob/android/privacy/play-data-disclosure</a>.</p>
+
+<h2>The copies and their internet access</h2>
+<p>The copies run inside the work profile on your device. When it copies an app, the app adds the INTERNET permission to the copy if the copy did not already have it, so the copy can reach its own servers. Any connection a copy makes goes to that app's own provider directly, not to us, and is governed by that provider's policy rather than this one.</p>
+
+<h2>The internet switch inside the space (VPN)</h2>
+<p>Off by default. When you turn it on, the space's traffic is routed into a tunnel on the device itself and every packet is discarded. Nothing is inspected, logged, stored or forwarded, and no DNS data is kept anywhere.</p>
+
+<h2>Files you move yourself</h2>
+<p>If you move a file into or out of the space, it is written to a Twin Space folder in the public Downloads folder and stays there until you delete it.</p>
+
+<h2>Deletion</h2>
+<ul>
+  <li>Deleting a copy uninstalls it and removes its data.</li>
+  <li>Deleting the space wipes the whole work profile and everything in it.</li>
+  <li>Uninstalling the app or clearing its data removes the preferences and the logs.</li>
+  <li>We hold nothing on any server, so there is nothing on our side to delete. If you want help with the advertising data, email us at the address above, or reset your advertising ID in Android settings.</li>
+</ul>
+
+<h2>One app bundled inside Towam</h2>
+<p>Towam ships with one other app of the same developer: <strong><bdi lang="ar">الناجي بوابة</bdi></strong> (Al-Naji Gateway). It installs that app inside the space, at the version bundled with the copy of Towam you installed. That app declares only VIBRATE and INTERNET and contains no advertising SDK.</p>
+
+<h2>Children</h2>
+<p>Towam is not directed at children. Because we collect no data from any user, we collect none from children either.</p>
+
+<h2>What we do not know</h2>
+<ul>
+  <li>What Google retains of the advertising data, and for how long, is governed by Google's policies. We neither see it nor control it.</li>
+  <li>We cannot delete data we never received.</li>
+</ul>
+
+<h2>Changes to this policy</h2>
+<p>If what the app does changes, we update this page and change the "last updated" date at the top.</p>
+
+<h2>Contact</h2>
+<p>Eslam Games — <a href="mailto:naseslam90@gmail.com">naseslam90@gmail.com</a></p>
+
+<footer>
+  <p>This page is deliberately kept out of search engine indexes and is published only to be read directly. Arabic version: <a href="/ar/towam-privacy/" rel="noopener"><bdi lang="ar">سياسة الخصوصية</bdi></a>.</p>
+</footer>
+
+</main>
+</body>
+</html>
