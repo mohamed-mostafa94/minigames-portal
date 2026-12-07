@@ -33,3 +33,13 @@ princess-rescue-fruit-connect	pass	touch harness 12-07	responds to touch; the mo
 underwater	pass	touch harness 12-23	1.781 landscape strip; a finger drag moved the moves counter 15 to 14 and the seahorse counter 20 to 16, board changed
 ocean-crash	pass	touch harness 12-27	0.732 drawn band, portrait; the down button drops the piece and it locks; arrows and rotate could not be separated from gravity, so the page does not claim them
 tiny-tomb	pass	touch harness 12-27	0.751 portrait, keyboard only; a held ArrowRight moved the explorer
+war-the-knights	pass	poster capture 12-07	frame renders the island map with its fort, smoke and tanks; publisher record has no description or instructions
+turbo-dismounting	pass	poster capture 12-07	frame renders the game's own title screen with its Play button and version line
+1941-frozen-front	pass	poster capture 12-07	frame renders the title screen with CAMPAIGNS and PASS & PLAY live
+flip-trickster-parkour-simulator	pass	poster capture 12-07	frame renders gameplay art with the game's title and PLAY; publisher lists one-finger control
+cat-clicker	pass	poster capture 12-07	frame renders the clicker board with Click Power and Cats per second counters
+stickman-street-fighting	pass	poster capture 12-07	frame renders the mission select screen with its own Mobile and PC control card
+worms-zone	pass	poster capture 12-07	frame renders the live arena with its leaderboard, timer and minimap
+stickman-archero-fight	pass	poster capture 12-07	frame renders the level with its health bar and its own W A S D instruction box
+wild-west-gun-game	pass	poster capture 12-07	frame renders the first-person town view with the game's own objective line
+brutal-zombies	pass	poster capture 12-07	frame renders first-person play with the pistol drawn and the health and ammo readouts

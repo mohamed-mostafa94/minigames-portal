@@ -1,0 +1,15 @@
+==TITLE
+Worms Zone - Joue à Worms Zone gratuitement en ligne
+==DESC
+Joue à Worms Zone en ligne gratuitement, sans téléchargement. Fais grandir ton ver, mords les autres et évite de te faire manger par plus gros.
+==LEDE
+Worms Zone est un jeu en ligne que tu joues dans le navigateur, sans rien à installer. Tu commences en petit ver et tu grandis en mangeant, la description de l'éditeur fixant l'anaconda comme objectif. Le ver ne reste pas en place : il est prêt à mordre tout le monde, ce qui est aussi la façon de se faire manger. Les autres joueurs grandissent en même temps, et un plus gros peut mettre fin à ta partie.
+==ALT
+worms zone
+==ARTICLE
+<h2 class="sec">Comment jouer à Worms Zone</h2>
+<p>Tu déplaces ton ver sur le terrain, tu manges pour grandir et tu mords les vers que tu peux prendre. L'éditeur ne donne aucune liste de commandes : la direction suit ce que le jeu affiche à l'écran, au toucher ou au clavier, et aucune touche n'est affirmée ici. Le danger marche dans les deux sens : un joueur plus avancé peut te manger, donc la taille est à la fois le but et le risque.</p>
+<h2 class="sec">À propos de Worms Zone</h2>
+<p>C'est un de ces jeux où tout le terrain est fait d'autres joueurs : l'histoire que l'éditeur mentionne est dynamique parce que ce sont les joueurs qui la font, et les graphismes sont volontairement drôles plutôt que réalistes. Grandir vite ou rester rapide est le choix que le jeu te laisse, puisque la description fait de la taille le but et le danger à la fois.</p>
+==FAQ
+<details><summary>Est-ce qu'on joue contre d'autres personnes ?</summary><p>Oui. L'éditeur décrit Worms Zone comme un jeu en ligne et prévient qu'un joueur plus avancé peut manger ton ver, ce qui n'a de sens que contre d'autres joueurs. La description ne mentionne aucun mode solo.</p></details>

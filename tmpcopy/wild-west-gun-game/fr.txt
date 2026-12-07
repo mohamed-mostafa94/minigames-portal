@@ -1,0 +1,15 @@
+==TITLE
+Wild West Gun Game - Joue gratuitement en ligne
+==DESC
+Joue à Wild West Gun Game gratuitement, sans téléchargement. Tire le plus vite possible, élimine les ennemis qui arrivent et débloque de nouvelles armes.
+==LEDE
+Wild West Gun Game est un jeu de tir de navigateur, sans rien à installer. Les ennemis continuent d'arriver et la réponse, c'est la vitesse : la description de l'éditeur tourne autour du fait de tirer le plus vite possible pour tuer tout ce qui vient vers toi. Les éliminer débloque de nouvelles armes, et c'est le seul progrès que la description mentionne. La fiche ne donne aucun détail d'histoire ni de carte, et rien de tel n'est affirmé ici.
+==ALT
+wild west gun game
+==ARTICLE
+<h2 class="sec">Comment jouer à Wild West Gun Game</h2>
+<p>Tu tires sur les ennemis à mesure qu'ils arrivent, aussi vite que tu peux, et tu continues jusqu'à ce que tes armes ne suffisent plus. L'éditeur ne donne aucune liste de commandes : la visée et le tir suivent ce que le jeu affiche à l'écran, au toucher ou au clavier, et aucune touche n'est affirmée ici.</p>
+<h2 class="sec">À propos de Wild West Gun Game</h2>
+<p>C'est un jeu de réflexe plus que de tactique : la description récompense la vitesse, pas le placement, et le déblocage est la récompense de la durée. Au-delà, la fiche tient en une phrase, et la page ne l'étire pas.</p>
+==FAQ
+<details><summary>Comment obtenir de nouvelles armes ?</summary><p>En tuant les ennemis qui viennent vers toi. La description de l'éditeur lie le déblocage des nouvelles armes au fait de les éliminer, et ne mentionne ni boutique ni monnaie : la progression passe donc par le fait de continuer à tirer, pas par une épargne.</p></details>

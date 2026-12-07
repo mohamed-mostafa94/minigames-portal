@@ -1,0 +1,15 @@
+==TITLE
+Stickman Street Fighting - Play Free Online
+==DESC
+Play Stickman Street Fighting online for free, no download. A single-player stickman brawler: fight through street levels and pick up weapons.
+==LEDE
+Stickman Street Fighting is a single-player brawler that runs in the browser with nothing to install. You fight your way through street levels against enemy stickmen, and weapons are there to be picked up: melee weapons, a machine gun, a pistol and a saw. The publisher lists more than a hundred street locations and support for gamepad and joystick controls. There is no plot beyond the fight, which the description admits: nobody really knows why it started.
+==ALT
+stickman street fighting
+==ARTICLE
+<h2 class="sec">How to play Stickman Street Fighting</h2>
+<p>Move through each street level and beat the enemy stickmen in front of you, picking up the weapons you find along the way. The publisher lists gamepad and joystick support but no key list, so on a keyboard the game shows what it uses for the same actions. The weapons on offer run from melee to a machine gun, so the distance you fight at changes with what you are carrying.</p>
+<h2 class="sec">About Stickman Street Fighting</h2>
+<p>It is a straightforward brawler in the arcade tradition: level after level of the same fight, with better weapons turning up as you go. The publisher's claim is scale, more than a hundred street locations, and the tone is deliberately silly rather than grim.</p>
+==FAQ
+<details><summary>Can I play it with a controller?</summary><p>The publisher lists gamepad and joystick support, so yes if your controller works with the browser. It also says the game needs no internet, though here it loads inside a page, so the browser needs a connection to start it.</p></details>

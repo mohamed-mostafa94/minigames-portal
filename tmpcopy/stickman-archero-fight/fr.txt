@@ -1,0 +1,15 @@
+==TITLE
+Stickman Archero Fight - Joue gratuitement en ligne
+==DESC
+Joue à Stickman Archero Fight en ligne gratuitement, sans téléchargement. Fabrique, améliore ton stickman et affronte les stickmen ennemis au village.
+==LEDE
+Stickman Archero Fight est un jeu de navigateur, sans rien à installer. Tu commences avec un stickman, tu fabriques et tu améliores en avançant, et tu affrontes des stickmen ennemis au village. Les niveaux et l'équipement décident de l'issue des combats, donc le travail se fait autant entre les batailles que pendant. L'éditeur mentionne la magie et les batailles de bâtons, et fixe le but à réaliser le meilleur enchaînement et à devenir un pro.
+==ALT
+stickman archero fight
+==ARTICLE
+<h2 class="sec">Comment jouer à Stickman Archero Fight</h2>
+<p>Déplace-toi avec W, A, S et D, appuie sur E pour interagir avec les objets, et utilise le bouton gauche de la souris pour frapper. Les trois viennent de la description de l'éditeur. La fabrication et les niveaux se jouent autour des combats : la description les place à côté des batailles, pas dans un jeu de menus séparé.</p>
+<h2 class="sec">À propos de Stickman Archero Fight</h2>
+<p>C'est un petit jeu d'action sur la boucle entre se battre et progresser : tu combats avec ce que tu as, tu améliores le stickman, tu repars plus fort. L'éditeur situe le cadre au village et fait de la fabrication le chemin par lequel arrive l'équipement.</p>
+==FAQ
+<details><summary>De quoi a-t-on besoin pour y jouer ?</summary><p>D'un navigateur. Le jeu se charge et tourne dans la page, sans rien à installer. La liste de commandes de l'éditeur est clavier et souris (WASD pour bouger, E pour interagir, clic gauche pour frapper), donc il est écrit pour un ordinateur plutôt que pour un téléphone.</p></details>

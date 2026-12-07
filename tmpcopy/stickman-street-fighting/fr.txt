@@ -1,0 +1,15 @@
+==TITLE
+Stickman Street Fighting - Joue gratuitement
+==DESC
+Joue à Stickman Street Fighting en ligne gratuitement, sans téléchargement. Un jeu de combat de rue en solo : traverse les niveaux et ramasse des armes.
+==LEDE
+Stickman Street Fighting est un jeu de combat en solo qui tourne dans le navigateur, sans rien à installer. Tu traverses des niveaux de rue contre des stickmen ennemis, et des armes sont là à ramasser : armes de corps à corps, mitrailleuse, pistolet et scie. L'éditeur annonce plus de cent lieux de rue et la prise en charge des manettes et joysticks. Il n'y a pas d'intrigue au-delà du combat, et la description l'admet : personne ne sait vraiment pourquoi la bagarre a commencé.
+==ALT
+stickman street fighting
+==ARTICLE
+<h2 class="sec">Comment jouer à Stickman Street Fighting</h2>
+<p>Tu avances dans chaque niveau et tu bats les stickmen en face de toi, en ramassant les armes trouvées en chemin. L'éditeur mentionne les manettes et joysticks sans donner de liste de touches, donc au clavier le jeu affiche ce qu'il utilise pour les mêmes actions. Les armes vont du corps à corps à la mitrailleuse, donc la distance à laquelle tu te bats change avec ce que tu portes.</p>
+<h2 class="sec">À propos de Stickman Street Fighting</h2>
+<p>C'est un beat'em up direct dans la tradition arcade : niveau après niveau du même combat, avec de meilleures armes qui arrivent au fil de la progression. Ce que l'éditeur met en avant, c'est l'ampleur, plus de cent lieux de rue, et le ton est volontairement loufoque plutôt que sombre.</p>
+==FAQ
+<details><summary>Peut-on y jouer à la manette ?</summary><p>L'éditeur mentionne la prise en charge des manettes et joysticks, donc oui si ta manette fonctionne avec le navigateur. Il dit aussi que le jeu n'a pas besoin d'internet, mais ici il se charge dans une page : le navigateur a besoin d'une connexion pour le lancer.</p></details>

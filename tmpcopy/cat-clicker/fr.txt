@@ -1,0 +1,15 @@
+==TITLE
+Cat Clicker - Joue à Cat Clicker gratuitement en ligne
+==DESC
+Joue à Cat Clicker gratuitement, sans téléchargement. Clique pour créer des chats, achète des améliorations et réinitialise pour un bonus permanent.
+==LEDE
+Cat Clicker est un clicker oisif qui tourne dans le navigateur, sans rien à installer. Tu cliques pour créer des chats, et les chats que tu as en créent d'autres : le compteur monte tout seul dès que tu commences à acheter des améliorations. Les améliorations augmentent le nombre de bulles de chats en production, et l'éditeur décrit la fin de partie en milliards de chats par clic. Un bouton de réinitialisation repart de zéro et te donne un bonus permanent en échange.
+==ALT
+cat clicker
+==ARTICLE
+<h2 class="sec">Comment jouer à Cat Clicker</h2>
+<p>Clique pour produire des chats, puis dépense ce que tu as en améliorations qui augmentent la production. La réinitialisation n'est pas un effacement : l'éditeur dit que repartir donne un bonus permanent à la partie suivante, donc c'est un pas en avant plutôt qu'une perte. Aucune touche n'est indiquée dans la description, le clic est toute l'entrée.</p>
+<h2 class="sec">À propos de Cat Clicker</h2>
+<p>Le jeu suit la courbe de tous les clickers : un départ lent, une pente qui se redresse quand les améliorations s'empilent, et une réinitialisation qui échange la partie en cours contre une suivante plus rapide. L'éditeur joue la blague plus que les chiffres, en décrivant le monde des chats qui bascule dans un tunnel infini de mignonnerie.</p>
+==FAQ
+<details><summary>Faut-il réinitialiser tôt ?</summary><p>L'éditeur présente la réinitialisation comme un échange : tu perds le compteur en cours et tu gagnes un bonus permanent à la partie suivante. Il ne dit pas de quelle taille est ce bonus, donc la réponse honnête est qu'une réinitialisation a du sens quand l'amélioration suivante ne change plus grand-chose, et pas avant.</p></details>
