@@ -1,0 +1,39 @@
+==TITLE
+Princess Rescue Fruit Connect
+==DESC
+Swap two neighbouring fruit pieces in the grid, line three of a kind up in a row, and drop enough of them to rescue the princess.
+==LEDE
+A red timer reading 01:30, a stone wall with a Drop Num counter set into it, and a fruit grid eight columns wide. Princess Rescue Fruit Connect is a match-three game, and the point of it is a rescue.
+==ALT
+princess rescue fruit connect
+==ARTICLE
+<h2 class="sec">What Princess Rescue Fruit Connect is</h2>
+<p>Princess Rescue Fruit Connect is a match-three game played on a fruit grid. A turn is a swap of two neighbouring pieces, and if three of one kind end up in a row they clear. The name says what the clearing is for: the princess is held behind stone, and the fruit is how you get to her.</p>
+<p>The publisher lists it as a match-3 and as a princess rescue, and the frame carries both: a full grid of fruit with a scene of stone and a princess sitting directly above it.</p>
+<h2 class="sec">The screen as the picture shows it</h2>
+<p>The shot is portrait. The top bar is dark, with Level : 1 in the middle and a red timer under it reading 01:30. Two square buttons sit on the left edge, a sound button at the top and an undo button below it.</p>
+<p>Under that is a scene of stone wall, with a dark horizontal strip across it reading Drop Num : 0/72. On the left of the scene runs a row of metal spikes, on the right stands a stone slab with a princess in blue behind it, and a small red flag sits on the right edge.</p>
+<h2 class="sec">The fruit grid</h2>
+<p>Under the scene is a grid eight columns wide on a light grey ground, filled with pieces in different shapes and colours: clear red watermelon slices, round blue berries, round green pieces, oblong yellow pieces, purple pieces, long red pieces. Anything that cannot be pinned down keeps its description: its colour and its shape.</p>
+<p>A tutorial hand sits on one pink flower tile near the middle of the grid, showing the swap rather than describing it. The grid is completely full, which is what makes a swap possible in nearly every position.</p>
+<h2 class="sec">The spikes and the stone slab</h2>
+<p>The scene above the grid is built from three things: a row of metal spikes on the left, a stone slab on the right with the princess in blue standing behind it, and a small red flag on the right edge. The Drop Num : 0/72 counter sits in the middle of that scene rather than in the top bar.</p>
+<p>That placement is what ties the grid to the rescue: the counter counts what drops, and the spikes and the slab are what stand between the grid and the princess. The grid runs directly under the scene, so the pieces cleared out of it are the ones the counter is counting.</p>
+<p>The picture does not show the moment of rescue, and it does not show what happens at 72. What it shows is a level at its start, the counter on zero, and the goal written in front of you from the first second.</p>
+<h2 class="sec">The three buttons at the bottom</h2>
+<p>At the bottom of the screen are three wide buttons: Refresh in green, Tips in gold, Freeze in blue. Each one carries a small play-style icon in its right corner.</p>
+<p>Nothing in the picture shows what each button does beyond that, so the names are all there is to read: a refresh, some tips, a freeze.</p>
+<h2 class="sec">The counter and the timer</h2>
+<p>Drop Num : 0/72 is the counter that belongs to the goal: how much has been dropped out of 72. The timer at 01:30 runs against you from the first moment, which is the difference between this and other grid games.</p>
+<p>Level : 1 at the top means what you are looking at is the first level, so every number on the screen is a starting number.</p>
+<h2 class="sec">How it plays here</h2>
+<p>The game runs inside the frame on the site, in the browser, with nothing to install and no sign-up. It is drawn in portrait, and the control is a swap of two fruit pieces with a finger, which held up when tried.</p>
+<p>A mouse has not been tried yet, so the site records the control as finger and the device as phone and tablet, and claims nothing further. What has not been tried does not get written down.</p>
+==FAQ
+<details><summary>Is Princess Rescue Fruit Connect free?</summary><p>Yes. It runs in the browser on the site with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Swap two neighbouring fruit pieces with a finger. If three of one kind end up in a row they clear, and the Drop Num counter goes up by what dropped.</p></details>
+<details><summary>What do the pieces in the grid look like?</summary><p>Different shapes and colours: red watermelon slices, round blue berries, and green, yellow, purple and red pieces. The grid is eight columns wide.</p></details>
+<details><summary>What does Drop Num : 0/72 mean?</summary><p>It is the goal counter: how much has been dropped out of 72. It stands at 0 at the start of the first level, which means nothing has dropped yet.</p></details>
+<details><summary>What are the spikes and the slab for?</summary><p>They are the scene the counter sits in: spikes on the left, a stone slab with the princess behind it on the right. The counter counts what drops, and those stand between the grid and the princess.</p></details>
+<details><summary>What are the three buttons at the bottom?</summary><p>Refresh, Tips and Freeze, each with a small play-style icon in its right corner. The picture shows nothing beyond the names.</p></details>
+<details><summary>Does it work with a mouse?</summary><p>That has not been tried yet. What has been tried is the swap with a finger, which is why the site records phone and tablet and a finger control.</p></details>

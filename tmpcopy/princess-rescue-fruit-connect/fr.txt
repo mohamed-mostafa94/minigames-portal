@@ -1,0 +1,39 @@
+==TITLE
+Princess Rescue Fruit Connect
+==DESC
+Échangez deux fruits voisins dans la grille, alignez-en trois d'une même sorte, et faites-en tomber assez pour délivrer la princesse.
+==LEDE
+Un minuteur rouge qui affiche 01:30, un mur de pierre avec un compteur Drop Num, et une grille de fruits large de huit colonnes. Princess Rescue Fruit Connect est un jeu d'alignement, et son but est un sauvetage.
+==ALT
+princess rescue fruit connect
+==ARTICLE
+<h2 class="sec">Ce qu'est Princess Rescue Fruit Connect</h2>
+<p>Princess Rescue Fruit Connect est un jeu d'alignement joué sur une grille de fruits. Un tour est l'échange de deux pièces voisines, et si trois pièces d'une même sorte s'alignent elles disparaissent. Le nom dit à quoi sert l'effacement : la princesse est retenue derrière la pierre, et les fruits sont le moyen d'arriver jusqu'à elle.</p>
+<p>L'éditeur le classe en match-3 et en sauvetage de princesse, et l'image porte les deux : une grille de fruits pleine, avec juste au-dessus une scène de pierre et une princesse.</p>
+<h2 class="sec">L'écran tel que l'image le montre</h2>
+<p>La prise de vue est en portrait. La barre du haut est sombre, avec Level : 1 au centre et un minuteur rouge en dessous qui affiche 01:30. Deux boutons carrés sont sur le bord gauche, un bouton son en haut et un bouton retour en dessous.</p>
+<p>Sous cela, une scène de mur de pierre, traversée d'une bande sombre horizontale qui affiche Drop Num : 0/72. À gauche de la scène court une rangée de pointes métalliques, à droite se dresse un bloc de pierre avec une princesse en bleu derrière, et un petit drapeau rouge occupe le bord droit.</p>
+<h2 class="sec">La grille de fruits</h2>
+<p>Sous la scène, une grille large de huit colonnes sur un fond gris clair, remplie de pièces de formes et de couleurs différentes : des tranches de pastèque rouges bien nettes, des baies bleues rondes, des pièces vertes rondes, des pièces jaunes allongées, des pièces violettes, de longues pièces rouges. Ce qui ne peut pas être identifié garde sa description : sa couleur et sa forme.</p>
+<p>Une main de tutoriel se pose sur une tuile fleur rose près du milieu de la grille, et montre l'échange plutôt qu'elle ne le décrit. La grille est entièrement pleine, et c'est ce qui rend un échange possible presque partout.</p>
+<h2 class="sec">Les pointes et le bloc de pierre</h2>
+<p>La scène au-dessus de la grille tient en trois éléments : une rangée de pointes métalliques à gauche, un bloc de pierre à droite avec la princesse en bleu derrière, et un petit drapeau rouge sur le bord droit. Le compteur Drop Num : 0/72 se trouve au milieu de cette scène, et non dans la barre du haut.</p>
+<p>Cet emplacement est ce qui relie la grille au sauvetage : le compteur compte ce qui tombe, et les pointes comme le bloc sont ce qui se dresse entre la grille et la princesse. La grille court juste sous la scène, donc les pièces effacées sont celles que le compteur compte.</p>
+<p>L'image ne montre pas le moment du sauvetage, ni ce qui se passe à 72. Elle montre un niveau à son début, le compteur à zéro, et l'objectif écrit devant vous dès la première seconde.</p>
+<h2 class="sec">Les trois boutons du bas</h2>
+<p>En bas de l'écran, trois boutons larges : Refresh en vert, Tips en doré, Freeze en bleu. Chacun porte une petite icône de type lecture dans son coin droit.</p>
+<p>Rien dans l'image ne montre ce que fait chaque bouton au-delà de cela, donc les noms sont tout ce qu'il y a à lire : un rafraîchissement, des conseils, un gel.</p>
+<h2 class="sec">Le compteur et le minuteur</h2>
+<p>Drop Num : 0/72 est le compteur lié à l'objectif : ce qui est tombé sur 72. Le minuteur à 01:30 joue contre vous dès le premier instant, et c'est la différence avec les autres jeux de grille.</p>
+<p>Level : 1 en haut indique que ce que vous voyez est le premier niveau, donc tous les nombres de l'écran sont des nombres de départ.</p>
+<h2 class="sec">Comment on y joue ici</h2>
+<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Il est dessiné en portrait, et le contrôle est l'échange de deux fruits au doigt, ce qui a tenu à l'essai.</p>
+<p>La souris n'a pas encore été essayée, donc le site indique le contrôle au doigt et l'appareil comme téléphone et tablette, sans rien affirmer de plus. Ce qui n'a pas été essayé ne s'écrit pas.</p>
+==FAQ
+<details><summary>Princess Rescue Fruit Connect est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Échangez deux fruits voisins avec le doigt. Si trois pièces d'une même sorte s'alignent elles disparaissent, et le compteur Drop Num monte de ce qui est tombé.</p></details>
+<details><summary>À quoi ressemblent les pièces de la grille ?</summary><p>Des formes et des couleurs différentes : des tranches de pastèque rouges, des baies bleues rondes, et des pièces vertes, jaunes, violettes et rouges. La grille est large de huit colonnes.</p></details>
+<details><summary>Que signifie Drop Num : 0/72 ?</summary><p>C'est le compteur d'objectif : ce qui est tombé sur 72. Il est à 0 au début du premier niveau, donc rien n'est encore tombé.</p></details>
+<details><summary>À quoi servent les pointes et le bloc ?</summary><p>C'est la scène où se trouve le compteur : des pointes à gauche, un bloc de pierre avec la princesse derrière à droite. Le compteur compte ce qui tombe, et ces éléments se dressent entre la grille et la princesse.</p></details>
+<details><summary>Que sont les trois boutons du bas ?</summary><p>Refresh, Tips et Freeze, chacun avec une petite icône de type lecture dans son coin droit. L'image ne montre rien de plus que les noms.</p></details>
+<details><summary>Fonctionne-t-il à la souris ?</summary><p>Cela n'a pas encore été essayé. Ce qui a été essayé, c'est l'échange au doigt, et c'est pourquoi le site indique téléphone et tablette et un contrôle au doigt.</p></details>

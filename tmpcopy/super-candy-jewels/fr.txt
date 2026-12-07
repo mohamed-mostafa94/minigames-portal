@@ -1,0 +1,38 @@
+==TITLE
+Super Candy Jewels
+==DESC
+Échangez deux bonbons voisins, alignez-en trois d'une même sorte, et continuez jusqu'à ce que le score atteigne l'objectif.
+==LEDE
+Une barre de score rose, une grille en forme de croix remplie de bonbons, et un objectif écrit à l'écran. Super Candy Jewels est un jeu d'alignement de trois pièces, dessiné en portrait, à la taille d'un téléphone.
+==ALT
+super candy jewels
+==ARTICLE
+<h2 class="sec">Ce qu'est Super Candy Jewels</h2>
+<p>Super Candy Jewels est un jeu d'alignement : trois pièces identiques sur une ligne, un échange par tour. La grille est pleine de bonbons, un tour consiste à échanger deux pièces voisines, et si trois pièces d'une même sorte se retrouvent sur une ligne elles disparaissent. L'éditeur le classe en match-3, ce que l'image montre exactement.</p>
+<p>Il n'y a pas d'horloge dans l'image et aucun compte à rebours. Ce qui vous limite, ce sont les coups restants et l'objectif écrit en haut, et un échange qui n'aligne rien vous coûte un coup.</p>
+<h2 class="sec">L'écran tel que l'image le montre</h2>
+<p>La prise de vue est en portrait et la barre du haut est rose d'un bord à l'autre. À gauche, trois étoiles vides, et sous elles une barre de score qui affiche 960. Au centre, une pastille qui affiche 14, avec une double flèche en dessous pointant à gauche et à droite. À droite, une pastille ronde qui affiche Goal: 5 000.</p>
+<p>Sous la barre, un ciel avec des nuages blancs, et la grille au milieu. La grille n'est pas un rectangle plein : elle a la forme d'une croix, donc la première et la dernière rangée sont plus courtes que les trois du milieu. Un liseré rouge fin court sur le bord.</p>
+<h2 class="sec">Les bonbons sur la grille</h2>
+<p>Quatre sortes remplissent la grille. Des pièces violettes entourées d'un bandeau clair au milieu, des pièces orange en forme de quartier, de longues pièces rouges qui ressemblent à un haricot, et des pièces bleues enveloppées comme les violettes. Les pièces couvrent la croix sans trou dans l'image, et c'est ce qui rend un échange possible presque partout.</p>
+<p>Ces quatre sortes forment l'ensemble de travail : échanger deux sortes différentes peut aligner quelque chose, échanger deux pièces de la même sorte n'apporte rien sauf si la ligne vient d'ailleurs.</p>
+<h2 class="sec">Les trois étoiles vides</h2>
+<p>En haut à gauche, trois étoiles, toutes vides, avec la barre de score en dessous qui affiche 960. L'écart entre les deux est tout ce que l'image dit : les étoiles ne sont pas encore remplies, et le score a quitté zéro.</p>
+<p>L'image ne montre pas quand une étoile se remplit ni combien de score chacune demande, donc rien ici ne l'affirme. Ce qu'elle montre, c'est l'ouverture d'une partie : étoiles vides, score de 960 face à un objectif de 5 000, et 14 coups au milieu de la barre.</p>
+<h2 class="sec">La bande de bonus en bas</h2>
+<p>En bas de l'écran, une bande rose avec trois cases, chacune affichant 0x : un cœur rouge, un bonbon enveloppé et un pot de vermicelles colorés. Les trois sont vides au départ, donc rien n'a encore été récolté.</p>
+<p>Dans le coin inférieur gauche, un bouton pause bleu et rond. C'est le seul contrôle de l'écran qui n'a rien à voir avec le jeu.</p>
+<h2 class="sec">L'objectif et les coups</h2>
+<p>Le 14 au milieu de la barre, ce sont les coups, et la double flèche en dessous pointe dans les deux sens, ce qui dessine un échange. La pastille Goal: 5 000 à droite est la cible, et la barre de score à 960 indique ce qui a été réuni vers elle.</p>
+<p>Le calcul est devant vous : chaque échange retire un coup à 14, chaque ligne effacée ajoute au 960. L'écart entre les deux nombres sert à se situer pendant la partie, pas après.</p>
+<h2 class="sec">Comment on y joue ici</h2>
+<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Il est dessiné en portrait, donc il demande un téléphone tenu droit, et le contrôle est l'échange de deux pièces : le doigt sur téléphone, la souris sur ordinateur, les deux ont été essayés sur cette version.</p>
+<p>C'est pourquoi le site indique l'appareil comme téléphone et ordinateur ensemble et le contrôle comme doigt ou souris. Ce n'est pas une supposition sur le jeu, c'est ce qui a tenu à l'essai.</p>
+==FAQ
+<details><summary>Super Candy Jewels est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Échangez deux bonbons voisins avec le doigt ou la souris. Si trois pièces d'une même sorte s'alignent elles disparaissent, sinon vous perdez un des 14 coups.</p></details>
+<details><summary>Quelles sortes de bonbons y a-t-il sur la grille ?</summary><p>Quatre : des pièces violettes enveloppées, des quartiers orange, de longues pièces rouges et des pièces bleues enveloppées. La grille a la forme d'une croix, ses extrémités sont plus courtes que le milieu.</p></details>
+<details><summary>Que signifient les trois étoiles ?</summary><p>Elles sont vides au-dessus d'un score de 960 sur l'image, et l'image ne montre ni quand l'une se remplit ni combien de score il faut. Elle montre une partie à son début : étoiles vides, score qui monte, 14 coups restants.</p></details>
+<details><summary>Que veut dire Goal: 5 000 ?</summary><p>C'est la cible écrite en haut de l'écran, et la barre de score en dessous indique ce qui a été réuni vers elle. L'écart entre les deux nombres situe la partie.</p></details>
+<details><summary>Que sont les trois cases du bas ?</summary><p>Trois bonus : un cœur, un bonbon et un pot de vermicelles. Chacune affiche 0x au début d'une partie, donc aucune n'a été récoltée.</p></details>
+<details><summary>Fonctionne-t-il sur ordinateur ?</summary><p>Oui. L'échange a été essayé au doigt et à la souris sur cette version et les deux ont fonctionné, c'est pourquoi le site indique téléphone et ordinateur ensemble.</p></details>
