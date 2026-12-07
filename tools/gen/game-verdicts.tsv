@@ -15,3 +15,4 @@ lost-treasures-match-3-myg	hold	reviewer A batch 6	same art and map as the-lost-
 fruit-merge-reloaded	pass	reviewer A batch 6	reached a real move
 building-a-house-match-3	hold	reviewer A batch 7	board renders but ignores input, moves stuck at 18 through five attempts
 merge-3d-match-3-balloons	pending	reviewer A batch 7	own loader was still at 70% when the run ended, no verdict yet
+sands-of-anubis	pass	reviewer A, 7 Dec	cleared live after the wheel wording came off all three languages; legacy GameMonetize page from d99c3d6b
