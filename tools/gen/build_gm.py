@@ -19,6 +19,19 @@ TEMPLATE_SLUG = "colony-flow"
 LANGS = ["en", "ar", "fr"]
 OUT = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
 
+def poster_px(slug):
+    """The poster file's own pixel size. The frame renders at --gpos, so the file
+    is the only true reference for that pair; a spec can go stale."""
+    p = ROOT / "assets" / "shots" / ("%s-1-v1.webp" % slug)
+    if not p.exists():
+        raise SystemExit("%s: poster %s is missing, refusing" % (slug, p))
+    try:
+        from PIL import Image
+    except ImportError:
+        raise SystemExit("Pillow is needed to read the poster's real pixel size")
+    with Image.open(p) as im:
+        return im.size
+
 # Per-game facts. geometry: the stage takes the poster's real pixel size.
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
@@ -264,16 +277,22 @@ def build(slug, lang, dry=False):
     once(r'(<meta property="og:url" content=")[^"]+(")', lambda m: m.group(1) + url_for(lang) + m.group(2), "og:url")
     # poster: shot path, preload, og:image, natural size
     s = s.replace('assets/shots/%s-1-v1.webp' % TEMPLATE_SLUG, 'assets/shots/%s-1-v1.webp' % slug)
-    pw, ph = spec["poster"]
+    pw, ph = poster_px(slug)
+    if tuple(spec.get("poster") or ()) != (pw, ph):
+        print("  %s: note: spec poster %s disagrees with the file %dx%d; the file wins"
+              % (lang, spec.get("poster"), pw, ph))
     once(r'(<img class="poster-bg"[^>]*width=")\d+(" height=")\d+(")',
          lambda m: m.group(1) + str(pw) + m.group(2) + str(ph) + m.group(3), "poster size")
-    # stage geometry from the poster's real size
-    gar = f"{pw}/{ph}"
-    garr = "%.5f" % (ph / pw)
-    garp = "%.5f" % (pw / ph)
-    # --gpos sizes the stage, so it must be the same pair as --gar (w/h), with
-    # --gposr its w/h decimal. A turned pair here crops the poster badly.
-    geom = f"--gar:{gar};--garr:{garr};--garp:{garp};--gpos:{gar};--gposr:{garp}"
+    # Two different aspects, and they are allowed to differ:
+    #   --gar / --garr / --garp   the embed's declared size (a label for the game)
+    #   --gpos / --gposr          the poster's real pixel pair; .stage-frame renders at
+    #                             aspect-ratio:var(--gpos), so this pair keeps crop at 0
+    if not (spec.get("w") and spec.get("h")):
+        raise SystemExit("%s: spec has no declared embed size (w/h), refusing" % slug)
+    aw, ah = spec["w"], spec["h"]
+    gar, garr, garp = f"{aw}/{ah}", "%.5f" % (ah / aw), "%.5f" % (aw / ah)
+    gpos, gposr = f"{pw}/{ph}", "%.5f" % (pw / ph)
+    geom = f"--gar:{gar};--garr:{garr};--garp:{garp};--gpos:{gpos};--gposr:{gposr}"
     once(r"--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+", geom, "geometry")
     land = pw > ph
     once(r'class="stage stage-(?:port|land)"', 'class="stage stage-%s"' % ("land" if land else "port"), "stage class")
@@ -367,17 +386,26 @@ def build(slug, lang, dry=False):
         out = ROOT / OUT[lang] / slug / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(s, encoding="utf-8")
-    # refuse a page whose stage ratio was written turned against the poster
+    # The frame renders at --gpos, so --gpos must be the poster file's own pixel
+    # pair: any other pair crops or letterboxes the poster. --gar is a different
+    # fact (the embed's declared size) and is not required to equal --gpos.
     written = out.read_text(encoding="utf-8")
     w_gar = re.findall(r"--gar:(\d+/\d+)", written)
-    w_gpos = re.findall(r"--gpos:(\d+/\d+)", written)
     w_garp = re.findall(r"--garp:([\d.]+)", written)
+    w_gpos = re.findall(r"--gpos:(\d+/\d+)", written)
     w_gposr = re.findall(r"--gposr:([\d.]+)", written)
-    if not (len(w_gar) == len(w_gpos) == len(w_garp) == len(w_gposr) == 1):
+    if not (len(w_gar) == len(w_garp) == len(w_gpos) == len(w_gposr) == 1):
         raise SystemExit(f"{slug}:{lang}: geometry declarations are not single, refusing")
-    if w_gpos[0] != w_gar[0] or w_gposr[0] != w_garp[0]:
-        raise SystemExit(f"{slug}:{lang}: --gpos {w_gpos[0]} / --gposr {w_gposr[0]} disagree "
-                         f"with --gar {w_gar[0]} / --garp {w_garp[0]}, refusing")
+    rw, rh = poster_px(slug)
+    if w_gpos[0] != f"{rw}/{rh}" or abs(float(w_gposr[0]) - rw / rh) > 0.00002:
+        raise SystemExit(
+            f"{slug}:{lang}: the frame renders at --gpos {w_gpos[0]} / --gposr {w_gposr[0]}, "
+            f"but the poster file is {rw}x{rh} ({rw}/{rh}, {rw / rh:.5f}); refusing. "
+            f"(--gar {w_gar[0]} / --garp {w_garp[0]} is the embed's declared pair and need not match)")
+    if w_gar[0] != f"{spec['w']}/{spec['h']}" or abs(float(w_garp[0]) - spec["w"] / spec["h"]) > 0.00002:
+        raise SystemExit(
+            f"{slug}:{lang}: --gar {w_gar[0]} / --garp {w_garp[0]} is not the embed's declared "
+            f"{spec['w']}x{spec['h']}; refusing")
     print(f"  {lang}: {out} {len(s)} bytes, body words {words}")
     return out
 
