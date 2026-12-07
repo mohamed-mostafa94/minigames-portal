@@ -163,3 +163,11 @@ the GitHub repository `mohamed-mostafa94/minigames-portal`. The Cloudflare accou
 the Pages project that serves the site. Whoever holds those three accounts holds the site:
 no part of it is regenerated anywhere else, and there is no second copy that goes live on
 its own.
+
+Anyone who takes this over needs all three: the Name.com login to keep the domain, the
+Cloudflare login to deploy and to change DNS, and the GitHub account plus an access token
+of their own to push. The workspace this was built in does not hand out a reusable
+credential; the push credential belongs to the person, not to the repository. So the
+handover is three logins and one token, in the owner's hands, with two-factor on the
+accounts that offer it. Without them the site keeps serving, but nothing can be rebuilt,
+changed or redeployed by anyone.
