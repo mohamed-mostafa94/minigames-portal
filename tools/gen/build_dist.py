@@ -31,6 +31,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--out", default="dist")
+    ap.add_argument("--stamp", help="write this build sha into every page's build tag")
     args = ap.parse_args()
     names = wanted()
     missing = [n for n in names if not (ROOT / n).is_file()]
@@ -49,6 +50,17 @@ def main():
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / n, dst)
         total += dst.stat().st_size
+    if args.stamp:
+        import re
+        tag = re.compile(r'<meta name="build" content="[^"]*">')
+        n = 0
+        for page in out.rglob("*.html"):
+            src = page.read_text(encoding="utf-8")
+            new, hits = tag.subn('<meta name="build" content="%s">' % args.stamp, src, count=1)
+            if hits:
+                page.write_text(new, encoding="utf-8")
+                n += 1
+        print("stamped %d pages with build %s" % (n, args.stamp))
     print("dist/: %d files, %.1f MB" % (len(names), total / 1048576))
     return 0
 
