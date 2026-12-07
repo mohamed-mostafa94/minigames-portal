@@ -1,0 +1,6 @@
+# slug	verdict	source	note
+block-puzzle-jewel	drop	reviewer A batch 4	Play now button mounts nothing; ref click and coordinate click both leave the poster
+jewel-blocks	hold	reviewer A batch 4	board renders but ignores every input, no verdict yet
+super-candy-jewels	hold	reviewer A batch 4	every level locked, arrows only light on hover, no verdict yet
+jewel-aquarium	pass	reviewer A batch 4	Match 3, played to a real move with the score changing
+sweet-candy-mania	pass	reviewer A batch 4	Match 3, played to a real move with the counter changing

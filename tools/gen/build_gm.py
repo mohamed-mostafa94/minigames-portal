@@ -174,6 +174,18 @@ def build(slug, lang, dry=False):
     print(f"  {lang}: {out} {len(s)} bytes, body words {words}")
     return out
 
+def verdict_for(slug):
+    f = ROOT / "tools" / "gen" / "game-verdicts.tsv"
+    if not f.exists():
+        return None
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if parts[0] == slug:
+            return parts[1]
+    return None
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
@@ -181,6 +193,9 @@ if __name__ == "__main__":
     dry = "--dry" in sys.argv
     if slug not in SPECS:
         raise SystemExit(f"no spec for {slug}")
+    v = verdict_for(slug)
+    if v in ("drop", "hold"):
+        raise SystemExit(f"REFUSED: {slug} is marked {v} in tools/gen/game-verdicts.tsv; it may not be published")
     print(f"building {slug}{' (dry)' if dry else ''}")
     for lang in LANGS:
         build(slug, lang, dry)
