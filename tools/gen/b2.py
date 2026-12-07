@@ -412,7 +412,7 @@ def build_game(lang, g):
     out.append('<div class="b2-nxhead"><span>%s</span><a href="%s">%s %s</a></div>'
                % (t["next"], cat_href, t["moreof"], LABEL[cat][lang]))
     out.append('<div class="b2-nx">%s</div>' % "".join(
-        '<a href="/game/%s/"><img src="/assets/icons/%s-120.webp" alt="" width="38" height="38" loading="lazy">'
+        '<a href="/game/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/%s-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
         '<span><b>%s</b><i>%s</i></span></a>' % (x["slug"], x["slug"], esc(x["name"][lang]), LABEL[cat][lang])
         for x in same))
     out.append(article)
