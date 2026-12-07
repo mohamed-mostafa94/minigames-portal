@@ -15,9 +15,9 @@ tiny tomb
 <p>In the lower middle of the frame, below the room, is a large white cartoon hand with a finger pointing down. It is the game's own tutorial pointer rather than anything the capture added, and it is worth naming so it is not mistaken for a stray cursor.</p>
 <h2 class="sec">Inside the room</h2>
 <p>The room is walled in green stone with grass on the floor, and it holds a small set of objects: a chest, a ladder or door standing against the left wall, two small pools of water let into the floor, a scatter of flowers and plants, and a gold nugget on the ground near the right wall. The explorer stands at the centre, facing away from the camera.</p>
-<p>Every one of those objects is a thing to walk to, which is what makes a single room a whole level in this game: the contents are the level, not the size of the map.</p>
+<p>Every one of those objects is a thing to walk to, and the room holds all of them at once.</p>
 <h2 class="sec">The keyboard is the control</h2>
-<p>Movement is by keyboard. The publisher lists arrow keys and a mouse hold, and says the keyboard is the more precise of the two. What was tried here is the keyboard: an arrow key was held and the explorer moved.</p>
+<p>Movement is by keyboard. The publisher lists arrow keys and a mouse hold, and calls the keyboard "recommended for more precision and control". What was tried here is the keyboard: an arrow key was held and the explorer moved.</p>
 <p>That has one consequence worth stating plainly, because a reader on a phone needs it before they start: a phone has no keyboard, so the page records the device as a computer and the control as the keyboard, and nothing else.</p>
 <h2 class="sec">Hearts, coins and keys</h2>
 <p>Three red hearts sit in the top right corner, drawn in pixels. The coin counter reads 000 and the key counter reads 0, so nothing has been collected yet in the picture.</p>

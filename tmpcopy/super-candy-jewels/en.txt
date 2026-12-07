@@ -24,7 +24,7 @@ super candy jewels
 <p>In the bottom left corner is a round blue pause button. It is the only control on the screen that has nothing to do with play.</p>
 <h2 class="sec">The goal and the moves</h2>
 <p>The 14 in the middle of the bar is the moves, and the double arrow under it points both ways, which is how a swap is drawn. The Goal: 5 000 badge on the right is the target, and the 960 score bar reads what has been gathered toward it.</p>
-<p>The arithmetic is in front of you: every swap takes one off 14, every cleared row adds to 960. The gap between the two numbers is how you measure yourself during a run rather than after it.</p>
+<p>The arithmetic is in front of you: every swap takes one off 14, and every cleared row adds to the score. The gap between the two numbers is how you measure yourself during a run rather than after it.</p>
 <h2 class="sec">How it plays here</h2>
 <p>The game runs inside the frame on the site, in the browser, with nothing to install and no sign-up. It is drawn in portrait, so it wants a phone held upright, and the control is a swap of two pieces: a finger on the phone, a mouse on a computer, and both were tried on this build.</p>
 <p>That is why the site records the device as phone and computer together and the control as finger or mouse. It is not a guess about the game, it is what held up when tried.</p>

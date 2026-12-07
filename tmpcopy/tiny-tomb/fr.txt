@@ -15,9 +15,9 @@ tiny tomb
 <p>Dans le bas du cadre, sous la salle, une grande main blanche de dessin animé pointe un doigt vers le bas. C'est le repère de tutoriel du jeu et non un ajout de la capture, et cela vaut la peine d'être nommé pour qu'on ne le prenne pas pour un curseur égaré.</p>
 <h2 class="sec">À l'intérieur de la salle</h2>
 <p>La salle est entourée de pierre verte avec de l'herbe au sol, et elle contient un petit ensemble d'objets : un coffre, une échelle ou une porte contre le mur gauche, deux petites flaques d'eau dans le sol, des fleurs et des plantes dispersées, et une pépite d'or au sol près du mur droit. L'explorateur se tient au centre, tourné vers l'extérieur.</p>
-<p>Chacun de ces objets est une chose vers laquelle marcher, et c'est ce qui fait d'une seule salle un niveau entier ici : le contenu fait le niveau, pas la taille de la carte.</p>
+<p>Chacun de ces objets est une chose vers laquelle marcher, et la salle les contient tous à la fois.</p>
 <h2 class="sec">Le clavier est le contrôle</h2>
-<p>Le déplacement se fait au clavier. L'éditeur liste les flèches du clavier et un maintien de la souris, et dit que le clavier est le plus précis des deux. Ce qui a été essayé ici, c'est le clavier : une flèche a été maintenue et l'explorateur a bougé.</p>
+<p>Le déplacement se fait au clavier. L'éditeur liste les flèches du clavier et un maintien de la souris, et décrit le clavier comme recommandé pour plus de précision et de contrôle. Ce qui a été essayé ici, c'est le clavier : une flèche a été maintenue et l'explorateur a bougé.</p>
 <p>Cela a une conséquence à dire clairement, parce qu'un lecteur sur téléphone en a besoin avant de commencer : un téléphone n'a pas de clavier, donc le site indique l'appareil comme ordinateur et le contrôle comme le clavier, et rien d'autre.</p>
 <h2 class="sec">Cœurs, pièces et clés</h2>
 <p>Trois cœurs rouges occupent le coin supérieur droit, dessinés en pixels. Le compteur de pièces affiche 000 et celui des clés 0, donc rien n'a encore été ramassé sur l'image.</p>

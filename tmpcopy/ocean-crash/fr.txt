@@ -18,7 +18,7 @@ ocean crash
 <p>Trois pièces occupent la boîte NEXT : une étoile de mer jaune, le poisson épineux, et une autre étoile de mer jaune. La boîte HOLD est vide, ce qui est l'aspect d'un emplacement de réserve jamais utilisé.</p>
 <h2 class="sec">Les quatre boutons du bas</h2>
 <p>Dans le bas de la bande de jeu, quatre boutons bleus ronds, de gauche à droite : une flèche vers la gauche, une double flèche circulaire pour tourner, une flèche vers le bas, et une flèche vers la droite.</p>
-<p>La page n'enregistre que ce qui a été essayé : la flèche du bas fait tomber la pièce et elle se verrouille là où elle atterrit. Les flèches latérales et le bouton de rotation sont dessinés à l'écran, et l'image montre une pile construite avec eux, mais un test n'a pas pu les séparer de la gravité, donc la ligne Commandes ne les revendique pas.</p>
+<p>La page n'enregistre que ce qui a été essayé : la flèche du bas fait tomber la pièce et elle se verrouille là où elle atterrit. Les flèches latérales et le bouton de rotation sont dessinés à l'écran, mais un test n'a pas pu les séparer de la gravité, donc la ligne Commandes ne les revendique pas.</p>
 <h2 class="sec">NEXT et HOLD</h2>
 <p>NEXT montre les trois pièces qui suivent celle en jeu, et HOLD est l'emplacement qui garde une pièce pour plus tard. Les deux sont dessinés comme des boîtes sur le bord droit, et ni l'une ni l'autre ne contient plus que ce que montre l'image.</p>
 <p>Les lire ensemble est la partie utile : les trois pièces suivantes sont connues avant d'arriver, et c'est ce qui rend un empilement planifiable dans un jeu où la grille ne fait que se remplir.</p>

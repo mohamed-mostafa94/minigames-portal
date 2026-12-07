@@ -18,7 +18,7 @@ princess rescue fruit connect
 <p>A tutorial hand sits on one pink flower tile near the middle of the grid, showing the swap rather than describing it. The grid is completely full, which is what makes a swap possible in nearly every position.</p>
 <h2 class="sec">The spikes and the stone slab</h2>
 <p>The scene above the grid is built from three things: a row of metal spikes on the left, a stone slab on the right with the princess in blue standing behind it, and a small red flag on the right edge. The Drop Num : 0/72 counter sits in the middle of that scene rather than in the top bar.</p>
-<p>That placement is what ties the grid to the rescue: the counter counts what drops, and the spikes and the slab are what stand between the grid and the princess. The grid runs directly under the scene, so the pieces cleared out of it are the ones the counter is counting.</p>
+<p>The counter counts what drops, and the spikes and the slab are what stand between the grid and the princess. The grid runs directly under the scene, so the pieces cleared out of it are the ones the counter is counting.</p>
 <p>The picture does not show the moment of rescue, and it does not show what happens at 72. What it shows is a level at its start, the counter on zero, and the goal written in front of you from the first second.</p>
 <h2 class="sec">The three buttons at the bottom</h2>
 <p>At the bottom of the screen are three wide buttons: Refresh in green, Tips in gold, Freeze in blue. Each one carries a small play-style icon in its right corner.</p>
