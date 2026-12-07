@@ -659,16 +659,19 @@ def build(slug, lang, dry=False):
         "fr": ("À propos de ce jeu", "Catégorie", "Joueurs", "Plateforme", "Prix", "Commandes"),
     }[lang]
     # the icon has to follow the words: a finger-only game must not show a mouse
+    def icon_for(text):
+        """The icon follows the words: an arrow-key line never gets a finger."""
+        low = text.lower()
+        if (any(w in low for w in ("mouse", "souris", "click", "clique")) or "فأرة" in text
+                or "انقر" in text):
+            return "🖱️"
+        if (any(w in low for w in ("keyboard", "clavier", "arrow", "flèche"))
+                or "مفاتيح" in text or "أسهم" in text or "سهم" in text):
+            return "⌨️"
+        return "👆"
     first = spec["control"][li]
-    low = first.lower()
-    if any(w in low for w in ("mouse", "souris")) or "فأرة" in first:
-        icon = "🖱️"
-    elif any(w in low for w in ("keyboard", "clavier")) or "مفاتيح" in first:
-        icon = "⌨️"
-    else:
-        icon = "👆"
-    ctrl = ('<div class="ctrl"><span>%s</span><span>%s</span></div>\n      <div class="ctrl"><span>👆</span><span>%s</span></div>'
-            % (icon, first, spec["control2"][li]))
+    ctrl = ('<div class="ctrl"><span>%s</span><span>%s</span></div>\n      <div class="ctrl"><span>%s</span><span>%s</span></div>'
+            % (icon_for(first), first, icon_for(spec["control2"][li]), spec["control2"][li]))
     aside = ('<aside class="side">\n    <div class="info-card">\n      <h2>%s</h2>\n'
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
