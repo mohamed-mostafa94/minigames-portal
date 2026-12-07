@@ -1,0 +1,46 @@
+==TITLE
+Jewel Aquarium - Jouez à Jewel Aquarium en ligne gratuitement
+==DESC
+Jouez à Jewel Aquarium en ligne et gratuitement, sans téléchargement. Échangez des créatures marines pour aligner trois identiques, déclenchez de plus gros effets et avancez dans les étapes.
+==LEDE
+Un récif de créatures marines sur un plateau en nid d'abeille. Échangez deux voisines, alignez-en trois, et l'aquarium referme le vide derrière elles.
+==ALT
+jewel aquarium
+==ARTICLE
+<h2 class="sec">Ce qu'est Jewel Aquarium</h2>
+<p>Jewel Aquarium est un jeu d'alignement de trois posé sur un récif. Les créatures marines occupent un plateau en nid d'abeille, et vous échangez deux voisines pour que trois créatures identiques, ou plus, se retrouvent côte à côte. L'alignement disparaît, le reste du plateau descend dans le vide laissé, et le coup est consommé.</p>
+<p>Le résumé de l'éditeur tient en une phrase : aligner des créatures marines colorées pour créer de puissants combos et dégager les obstacles. Il ajoute que de nouveaux modes et de nouveaux défis apparaissent au fil de la progression, ce qui évite à un jeu d'alignement de s'aplatir après les dix premiers niveaux.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical, et l'aquarium entier tient dedans. Une bulle de score occupe le coin supérieur gauche et affiche 480. Un compteur de coups se tient juste à côté et affiche 14, avec un petit éclair jaune devant le chiffre. Trois emplacements d'étoiles, vides, attendent dans le coin supérieur droit, et un bouton pause rond se trouve en bas à droite, hors du plateau.</p>
+<p>Le plateau est un nid d'abeille, pas une grille carrée. Il fait sept créatures de large, et les rangées du haut et du bas sont en retrait, si bien que la forme se lit comme un aquarium et non comme un rectangle. Six couleurs sont en jeu : orange, poisson-globe jaune, violet, rouge, rose et bleu. Des bulles remontent derrière les cases sans arrêt.</p>
+<h2 class="sec">Comment se fait un échange</h2>
+<p>Vous cliquez une créature, puis une voisine, et les deux changent de place. Si l'échange forme un alignement de trois ou plus, l'alignement cède et le coup est consommé. S'il ne forme rien, les deux reviennent où elles étaient et vous perdez une seconde, pas un coup.</p>
+<p>C'est la règle de toute cette famille de jeux, et la consigne de l'éditeur est la même : cliquer et échanger les créatures, puis former des alignements de trois ou plus pour remplir l'objectif du niveau. Sur téléphone, le clic devient un appui, et rien d'autre ne change.</p>
+<h2 class="sec">Les coups, l'objectif et la rangée d'étoiles</h2>
+<p>Chaque niveau accorde un nombre de coups fixe, et l'objectif doit être atteint avant la fin. Le compteur en haut indique ce qu'il reste, et les trois emplacements d'étoiles indiquent comment le niveau se passe : un niveau terminé avec des coups d'avance en remplit davantage qu'un niveau terminé sur le dernier coup.</p>
+<p>Comme le compteur est petit et placé tout en haut, on l'oublie vite. L'habitude à prendre est d'y jeter un œil tous les deux ou trois échanges, parce qu'un niveau perdu sur le dernier coup est presque toujours un niveau perdu dix coups plus tôt.</p>
+<h2 class="sec">Pourquoi les gros alignements comptent</h2>
+<p>Trois identiques dégagent la ligne. Quatre ou cinq, c'est là que le jeu change, car l'éditeur indique que les alignements plus larges déclenchent des réactions plus fortes. Un gros alignement ne se contente pas de retirer plus de cases : il met quelque chose en marche.</p>
+<p>Le conseil de l'éditeur est justement d'aller chercher les gros alignements pour obtenir les effets les plus forts, et cela vaut la peine d'être suivi. Le plateau offre un trois à presque chaque tour, et le trois est le coup qui termine un niveau lentement. Le quatre est le coup qui le termine avec de la marge.</p>
+<h2 class="sec">Les obstacles sur le plateau</h2>
+<p>Dégager les obstacles fait partie du travail annoncé par l'éditeur, au même titre que les combos. Un obstacle est ce qu'un alignement n'enlève pas simplement : une case bloquée, une coquille, une pierre qui gêne la chute des créatures. Il faut former des lignes à côté, ou au travers, avant qu'il ne parte.</p>
+<p>C'est là que la forme en nid d'abeille se justifie. Sur une grille carrée, un alignement fait surtout tomber une colonne. Sur un nid d'abeille, chaque case a six voisines au lieu de quatre, donc un seul alignement porte plus loin sur le plateau et un obstacle mal placé se contourne plus facilement.</p>
+<h2 class="sec">Les modes et les étapes</h2>
+<p>L'éditeur annonce que différents modes et défis apparaissent à mesure que l'on avance, et que les étapes plus dures doivent être débloquées. Le jeu ne propose donc pas un seul plateau avec une limite de coups qui monte. Il change la forme du niveau au fil de la partie.</p>
+<p>En pratique, une habitude qui marche sur les premières étapes peut cesser de marcher plus loin. Si une étape paraît soudain plus dure que la précédente, la réponse est en général une autre façon d'aborder le plateau, pas une façon plus rapide.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur, sur ordinateur, mobile et tablette, et il est dessiné en vertical. Sur téléphone, il remplit l'écran. Sur ordinateur, il occupe une colonne haute au milieu de la fenêtre, ce qui laisse les créatures grandes et faciles à lire.</p>
+<p>Il n'y a rien à faire glisser et aucun geste à apprendre : un clic sur une créature, un clic sur sa voisine. Le jeu est donc aussi maniable au pavé tactile qu'au pouce, et c'est ce qui le rend praticable dans un onglet qu'on laisse ouvert plutôt que dans une fenêtre à part.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Commencez par le bas. Un alignement fait en bas du nid d'abeille déplace plus de créatures que le même alignement fait près du haut, parce que tout ce qui est au-dessus a plus de chemin à faire et plus d'occasions de s'aligner en tombant.</p>
+<p>Ensuite, arrêtez de prendre le premier trois qui passe. Cherchez l'échange qui donne un quatre et, s'il n'y en a pas, l'échange qui fait descendre une colonne pour qu'un quatre apparaisse. Sur un plateau avec un objectif à tenir, un quatre vaut en général deux trois, et il coûte le même coup.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un plateau d'alignement et le veut tranquille. Il n'y a pas d'horloge dans le cadre, les coups sont comptés et non chronométrés, et un niveau prend deux minutes. Les bulles et le récif font le reste.</p>
+<p>Cela convient aussi à une courte session. Le plateau reste lisible sur un petit écran, s'arrêter au milieu ne coûte rien, et il n'y a ni téléchargement à attendre ni compte à créer. Si vous cherchez un casse-tête qui laisse réfléchir un coup à l'avance, celui-ci le fait.</p>
+==FAQ
+<details><summary>Jewel Aquarium est-il gratuit ?</summary><p>Oui. Le jeu tourne dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Cliquez une créature marine, puis une voisine, pour les échanger. Un alignement de trois identiques ou plus disparaît. Un échange qui ne forme rien ne coûte aucun coup.</p></details>
+<details><summary>À quoi sert le compteur de coups ?</summary><p>Chaque niveau accorde un nombre de coups fixe et l'objectif doit être atteint avant la fin. Le compteur en haut du plateau indique ce qu'il reste.</p></details>
+<details><summary>Les alignements plus larges font-ils quelque chose de spécial ?</summary><p>Oui. L'éditeur indique que les alignements plus larges déclenchent des réactions plus fortes, donc un quatre vaut mieux que le trois qu'il remplace.</p></details>
+<details><summary>Y a-t-il plusieurs modes de jeu ?</summary><p>Oui. L'éditeur annonce de nouveaux modes et de nouveaux défis au fil de la progression, et des étapes plus dures à débloquer.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est dessiné en vertical et conçu pour les navigateurs d'ordinateur, de mobile et de tablette, avec un appui sur une créature puis sur sa voisine.</p></details>

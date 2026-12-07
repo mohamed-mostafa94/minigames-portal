@@ -1,0 +1,49 @@
+==TITLE
+Explainable Minesweeper - Jouez à Explainable Minesweeper en ligne gratuitement
+==DESC
+Jouez à Explainable Minesweeper en ligne et gratuitement, sans téléchargement. Déminage par déduction sur un plateau de 5x5, avec un bouton Hint qui explique le raisonnement du prochain coup sûr.
+==LEDE
+Un démineur où le hasard est retiré. Chaque coup se déduit des chiffres du plateau, et l'indice explique l'étape en mots simples.
+==ALT
+explainable minesweeper
+==ARTICLE
+<h2 class="sec">Ce qu'est Explainable Minesweeper</h2>
+<p>Explainable Minesweeper est le vieux casse-tête de déminage avec une chose corrigée. L'idée de l'éditeur est qu'une déduction d'un pas suffit à résoudre le plateau, donc rien n'est laissé à pile ou face. Vous découvrez des cases, vous lisez les chiffres, et vous établissez où sont les mines avant de les toucher.</p>
+<p>La seconde moitié de l'idée, c'est l'indice. Un bouton Hint ne se contente pas de marquer une case. Il explique le raisonnement, en neuf langues selon l'éditeur, ce qui transforme un casse-tête qu'on voit ou qu'on ne voit pas en un casse-tête qu'on peut apprendre.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical et sobre : un fond gris foncé, le plateau au milieu, et rien de décoratif autour. Un bandeau en haut affiche Stage: 1 et Mines: 8, donc l'étape et le nombre de mines restent lisibles en permanence.</p>
+<p>Trois boutons se trouvent sous le bandeau : Back, New Game et Hint. Le plateau est une grille de 5x5 cases grises en relief, du genre de touche qu'on enfonce sur une vieille machine. Deux chiffres y apparaissent, un 1 bleu et un 2 vert, et une case porte une croix rouge, qui est un drapeau déjà posé.</p>
+<p>En bas, un panneau noir à texte jaune. Dans le cadre, il explique le 1 marqué A : cette case compte exactement une mine parmi les cases qui l'entourent. Ce panneau est tout l'intérêt du jeu, et il reste affiché pendant que vous réfléchissez.</p>
+<h2 class="sec">Les règles, si vous n'y avez jamais joué</h2>
+<p>Une case découverte affiche un chiffre, et ce chiffre compte les mines des huit cases qui la touchent. Un 1 veut dire une mine parmi ces huit. Un 2 en veut dire deux. Les cases vides n'ont aucune mine autour, et en découvrir une ouvre l'espace autour d'elle.</p>
+<p>On gagne en découvrant toutes les cases qui ne sont pas des mines. On perd en découvrant une mine. Les drapeaux ne font rien par eux-mêmes : ce sont des notes que vous vous laissez, et la croix rouge du cadre en est une.</p>
+<h2 class="sec">Clic gauche, clic droit et le mode de saisie</h2>
+<p>Les commandes données par l'éditeur sont les classiques : clic gauche pour découvrir une case, clic droit pour la marquer. Sur un écran tactile, il n'y a pas de clic droit, donc le jeu propose un mode de saisie, et c'est lui qu'on active pour poser un drapeau au doigt.</p>
+<p>Ce détail est ce qui rend le jeu jouable sur téléphone. Un démineur sans drapeau devient un exercice de mémoire, et le drapeau est justement ce qui permet de garder la trace de ce qu'on a déjà établi.</p>
+<h2 class="sec">Ce que fait le bouton Hint</h2>
+<p>Le bouton Hint explique la déduction suivante au lieu de l'exécuter. Il nomme la case, nomme le chiffre dont il part, et dit ce qui en découle. C'est plus utile qu'une révélation, parce que la prochaine fois que la même forme apparaîtra sur le plateau, vous la verrez vous-même.</p>
+<p>C'est aussi la version honnête d'un indice. Un indice qui découvre simplement une case sûre vous avance d'un coup sans rien vous apprendre. Un indice qui montre l'étape vous laisse finir le plateau seul.</p>
+<h2 class="sec">Les chiffres et leurs couleurs</h2>
+<p>Les chiffres sont codés par couleur, si bien qu'un plateau se lit d'un coup d'œil au lieu de se compter. Dans le cadre, le 1 est bleu et le 2 est vert. Une rangée de 1 bleus le long d'un bord est la forme la plus courante du jeu, et la plus utile aussi : chacune de ces cases parle du même petit groupe de cellules.</p>
+<p>Le bandeau du haut sert aussi de tableau de bord : Mines: 8 indique combien de mines sont sur le plateau, donc à mesure que les drapeaux descendent, on sait ce qu'il reste à trouver.</p>
+<p>Une fois les couleurs familières, le plateau cesse d'être une grille de chiffres et se lit comme un ensemble de contraintes. C'est à ce moment que le casse-tête devient rapide.</p>
+<h2 class="sec">Pourquoi l'absence de hasard compte</h2>
+<p>Le démineur classique a un défaut connu : parfois le plateau laisse deux cases dont chacune pourrait être la mine, et la seule façon d'avancer est de deviner. L'éditeur affirme que ce jeu ne fait pas cela, parce qu'une déduction d'un pas suffit toujours.</p>
+<p>Que chaque plateau y réponde ou non, la conception va dans le bon sens. Une défaite venue d'un pari est la seule qui n'apprend rien, et un jeu construit pour l'éviter est un jeu où l'on perd par son propre calcul plutôt que par malchance.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur et il est disposé pour un écran haut, ce qui est la forme du cadre. Un plateau de 5x5 avec de grandes touches tombe bien sous le pouce, et les chiffres restent lisibles sans zoom. Sur ordinateur, la même disposition occupe une colonne au milieu de la fenêtre.</p>
+<p>L'ordinateur a les commandes les plus faciles, parce que clic gauche et clic droit sont deux actions distinctes et qu'une souris fait les deux sans y penser. Sur téléphone, activez le mode de saisie avant de commencer à poser des drapeaux, et le jeu se comporte de la même façon.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Partez des chiffres que vous pouvez terminer. Un 1 dans un coin n'a que trois voisines, donc un 1 de coin avec une seule voisine cachée est résolu. Faites d'abord les cases certaines et laissez le plateau s'ouvrir, au lieu d'attaquer le milieu difficile.</p>
+<p>Posez les drapeaux tard, et seulement sur ce que vous avez prouvé. Un faux drapeau est pire que pas de drapeau, parce que toutes les déductions suivantes lisent le plateau que vous avez dessiné dessus. Quand deux cases restent et que les chiffres ne tranchent pas, prenez l'indice plutôt que le pari.</p>
+<p>Rien ne presse non plus : il n'y a pas de chronomètre, donc une déduction peut être vérifiée deux fois avant d'être jouée.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un casse-tête avec une bonne réponse. Il n'y a pas d'horloge dans le cadre, pas de course au score et pas de chance. Un plateau prend deux minutes, et le panneau d'indice permet à un débutant d'en terminer un du premier coup.</p>
+<p>Cela convient aussi à une courte pause. Le plateau est petit, les règles tiennent en trois phrases, et s'arrêter à mi-chemin ne coûte rien. Si vous jouez au démineur depuis des années en détestant les paris, c'est la version à essayer.</p>
+==FAQ
+<details><summary>Explainable Minesweeper est-il gratuit ?</summary><p>Oui. Le jeu tourne dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Clic gauche pour découvrir une case, clic droit pour la marquer. Un chiffre compte les mines des huit cases voisines. Découvrez toutes les cases sans mine pour terminer le plateau.</p></details>
+<details><summary>Que fait le bouton Hint ?</summary><p>Il explique la déduction suivante en mots simples au lieu de découvrir une case, pour que vous voyiez le raisonnement et puissiez le réutiliser.</p></details>
+<details><summary>N'y a-t-il vraiment aucun hasard ?</summary><p>L'éditeur affirme qu'une déduction d'un pas suffit à résoudre le plateau, donc le pari à cinquante pour cent qui termine une partie classique ne devrait pas se présenter.</p></details>
+<details><summary>Comment marquer une case sur téléphone ?</summary><p>Activez le mode de saisie, puis touchez la case. Sur ordinateur, un clic droit fait le même travail.</p></details>
+<details><summary>Que veulent dire les chiffres ?</summary><p>Un 1 signale une mine parmi les huit cases qui touchent la case, un 2 en signale deux, et ainsi de suite. Les chiffres sont codés par couleur, avec 1 en bleu et 2 en vert sur le plateau du cadre.</p></details>

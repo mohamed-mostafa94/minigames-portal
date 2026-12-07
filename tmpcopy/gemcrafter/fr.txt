@@ -1,0 +1,49 @@
+==TITLE
+Gemcrafter - Jouez à Gemcrafter en ligne gratuitement
+==DESC
+Jouez à Gemcrafter en ligne et gratuitement, sans téléchargement. Faites glisser des gemmes sur un plateau de pierre, alignez-les pour atteindre l'objectif du niveau et gagnez trois étoiles pour la clé magique.
+==LEDE
+Un plateau de pierre couvert de gemmes taillées et un objectif à atteindre. Faites glisser une gemme, laissez les lignes tomber, et finissez le niveau avec des coups d'avance.
+==ALT
+gemcrafter
+==ARTICLE
+<h2 class="sec">Ce qu'est Gemcrafter</h2>
+<p>Gemcrafter est un jeu d'alignement posé sur un plateau de gemmes taillées. Vous prenez une gemme et vous la posez ailleurs, et toute ligne de trois identiques ou plus disparaît. L'éditeur le décrit comme un casse-tête en 2D traversant plusieurs environnements, et indique que chaque niveau se termine selon sa propre exigence.</p>
+<p>L'alignement est censé faire plaisir ici. L'éditeur met en avant le son et les étincelles, et le cadre le confirme : les gemmes sont dessinées comme des pierres taillées et non comme des bonbons, si bien qu'un alignement se lit comme une cassure plutôt qu'un éclatement.</p>
+<p>Le décor suit la même idée. Le plateau est en dalles de pierre, la barre du haut est en bois, et le cadre doré du conseil en bas du cadre tient de l'atelier plutôt que de la confiserie.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical. Une barre de bois traverse le haut, divisée en trois panneaux. À gauche, un trophée suivi de 410 indique l'objectif du niveau. Au milieu, un grand compteur rond affiche 29, soit les coups qui restent. À droite, un second trophée suivi de 0 donne le score en cours. Un bouton pause rond ferme la barre à droite.</p>
+<p>Sous la barre vient le plateau : six colonnes de dalles de pierre, avec des gemmes posées dessus. Des triangles verts, des losanges bleu-vert, des hexagones bleus et un pentagone violet sont en jeu, et un anneau doré marque la dalle que le jeu désigne. Quelques dalles portent une pierre grise au lieu d'une gemme. Une main de curseur est sur le plateau dans le cadre, en pleine action.</p>
+<h2 class="sec">Comment se fait un coup</h2>
+<p>La consigne de l'éditeur est de cliquer une gemme avec le bouton gauche et de la faire glisser là où vous la voulez. C'est toute la commande : pas d'échange entre voisines, pas de double appui. On prend une gemme, on la pose.</p>
+<p>Comme le coup est un glissement et non un échange, le plateau pose un autre problème que d'habitude. On ne cherche pas deux gemmes à troquer. On cherche une gemme qui appartient ailleurs, et la ligne qu'elle complétera en arrivant.</p>
+<h2 class="sec">Le compteur et l'objectif du niveau</h2>
+<p>Le compteur rond au milieu de la barre indique ce que le niveau vous donne, et il descend à mesure que vous jouez. L'objectif à gauche indique ce que le niveau attend en retour. Dans le cadre, c'est 410 points, le chiffre que le niveau annonçait sur son propre écran d'ouverture.</p>
+<p>Deux nombres, donc, et un seul est une limite. L'objectif est le travail. Le compteur est le temps dont vous disposez pour le faire, et c'est le nombre à regarder avant de dépenser un coup sur quelque chose de joli.</p>
+<h2 class="sec">Les étoiles et la clé magique</h2>
+<p>Chaque niveau peut se terminer avec jusqu'à trois étoiles, et l'éditeur indique que les trois réunies donnent la clé magique. Les étoiles ne sont pas un jeu à part : elles viennent de la façon dont le niveau a été terminé, donc une fin propre vaut mieux qu'une fin arrachée.</p>
+<p>En pratique, les derniers coups d'un niveau comptent plus que les premiers. Une fois l'objectif à portée, la question change : il ne s'agit plus de dégager le plateau, mais de le dégager en gardant quelque chose en réserve.</p>
+<h2 class="sec">Les pierres grises du plateau</h2>
+<p>Toutes les dalles ne portent pas une gemme. Des pierres grises en occupent certaines, et c'est l'obstacle du plateau : une pierre bloque la dalle qu'elle occupe, donc aucune gemme ne peut y être posée et aucune ligne ne peut la traverser.</p>
+<p>C'est ce qui transforme le plateau en casse-tête. Une ligne qui disparaîtrait en un coup ne vaut rien si une pierre se trouve au milieu, et le premier travail sur un plateau pierreux est en général de contourner la pierre plutôt que de s'acharner dessus.</p>
+<p>Une dalle bloquée réduit aussi le nombre de gemmes qui peuvent descendre dans une colonne, donc la chute y est plus courte et les alignements plus difficiles à faire apparaître.</p>
+<h2 class="sec">L'étagère du bas</h2>
+<p>Sous le plateau, deux groupes de boutons. À gauche, trois cases carrées sous cadenas, qui sont les bonus débloqués au fil de la partie. À droite, trois outils ronds : un œil, un sablier et une flèche circulaire. Ce sont le révélateur, le temps supplémentaire et l'échange.</p>
+<p>Aucun n'est nécessaire pour terminer un premier niveau. Ils sont là pour les niveaux où le plateau seul ne suffit pas, et l'éditeur précise qu'un bonus se choisit sur l'écran de sélection avant le début du niveau, donc avant de voir le plateau.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur, sur ordinateur, mobile et tablette, et il est dessiné en vertical. Sur téléphone, le plateau remplit l'écran et les gemmes sont assez grandes pour être déplacées au pouce. Sur ordinateur, il occupe une colonne haute au milieu de la fenêtre.</p>
+<p>Le glissement est la seule commande, et il fonctionne de la même façon des deux côtés : appuyer sur une gemme, déplacer, relâcher. Pas de double appui ni de geste à apprendre, et c'est ce qui rend le jeu aussi tenable au pavé tactile qu'à l'écran tactile.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Cherchez le coup qui fait deux choses. Une gemme sortie d'une ligne et posée dans une autre peut terminer un alignement et préparer le suivant en même temps, et sur un plateau avec un objectif cela vaut deux coups ordinaires.</p>
+<p>Ensuite, surveillez le compteur plutôt que le score. Le score monte tout seul dès que les lignes tombent. Le compteur ne va que dans un sens, et un niveau qui s'arrête à deux coups de l'objectif a presque toujours perdu ces deux coups trop tôt.</p>
+<p>Un coup qui ne dégage rien mais qui place une gemme en réserve n'est pas perdu pour autant, à condition qu'il reste des coups pour s'en servir.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un plateau d'alignement avec un peu de poids. Les pierres et les gemmes taillées donnent au jeu un air solide, et le glissement change de l'échange que pratique toute cette famille de jeux.</p>
+<p>Cela convient aussi à une courte session. Un niveau prend deux minutes, l'objectif reste affiché tout du long, et il n'y a rien à télécharger ni de compte à créer. Si vous cherchez un casse-tête qui demande de préparer un coup plutôt que d'y réagir, c'est celui-là.</p>
+==FAQ
+<details><summary>Gemcrafter est-il gratuit ?</summary><p>Oui. Le jeu tourne dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Cliquez une gemme et faites-la glisser vers la dalle voulue. Une ligne de trois identiques ou plus disparaît, et les gemmes du dessus tombent dans l'espace. Atteignez l'objectif du niveau avant la fin des coups.</p></details>
+<details><summary>À quoi servent les deux nombres de trophée en haut ?</summary><p>Celui de gauche est l'objectif du niveau, le score à atteindre. Celui de droite est le score déjà obtenu. Le compteur rond au milieu donne les coups restants.</p></details>
+<details><summary>Comment obtient-on la clé magique ?</summary><p>En terminant un niveau avec les trois étoiles. Les étoiles dépendent de la façon dont le niveau a été terminé, donc une fin avec des coups d'avance en remplit davantage.</p></details>
+<details><summary>Que sont les pierres grises ?</summary><p>Des dalles qui portent une pierre au lieu d'une gemme. Aucune gemme ne peut y être posée et aucune ligne ne les traverse, il faut donc jouer autour.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est dessiné en vertical et conçu pour les navigateurs d'ordinateur, de mobile et de tablette, et la seule commande est un glissement au doigt ou à la souris.</p></details>

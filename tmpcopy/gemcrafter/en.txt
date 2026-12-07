@@ -1,0 +1,48 @@
+==TITLE
+Gemcrafter - Play Gemcrafter Free Online
+==DESC
+Play Gemcrafter online for free, no download. Drag gems across a stone board, match them in lines to reach each level's target, and collect three stars for the Magic Key.
+==LEDE
+A stone board of cut gems and a target to hit. Drag one gem to a new tile, let the lines fall, and finish the level with moves to spare.
+==ALT
+gemcrafter
+==ARTICLE
+<h2 class="sec">What Gemcrafter is</h2>
+<p>Gemcrafter is a match puzzle played on a board of cut gems. You pick a gem up and put it down somewhere else, and any line of three or more of the same kind clears. The provider describes it as a 2D puzzle across several environments, and says each level is cleared against its own requirement.</p>
+<p>Matching is meant to feel good here. The provider points at the sound and the sparkle, and the frame backs that up: the gems are drawn as cut stones rather than sweets, so a clear reads as a break rather than a pop.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait. A wooden bar runs across the top with three panels in it. On the left, a trophy with 410 beside it is the level's target. In the middle, a large round counter shows 29, which is the moves you have left. On the right, a second trophy with 0 beside it is the score so far. A round pause button sits at the far right of the bar.</p>
+<p>Below the bar is the board: six columns of stone tiles, with gems standing on them. Green triangles, teal diamonds, blue hexagons and a purple pentagon are all in play, and a golden ring marks the tile the game is pointing at. A few tiles hold grey stones instead of gems. A hand cursor is on the board in the frame, mid-move.</p>
+<h2 class="sec">How a move works</h2>
+<p>The provider's instruction is to click a gem with the left mouse button and drag it where you want it. That is the whole control: no swapping of neighbours, no tapping two tiles. You pick a gem up and you put it down.</p>
+<p>Because the move is a drag rather than a swap, the board is a different puzzle from the usual one. You are not looking for two gems to trade. You are looking for a gem that belongs somewhere else, and for the line it will complete when it lands.</p>
+<h2 class="sec">The counter and the level target</h2>
+<p>The round counter in the middle of the bar is what the level gives you to work with, and it goes down as you play. The target on the left is what the level wants back. In the frame that is 410 points, which is the figure the level announced on its own opening screen.</p>
+<p>Two numbers, then, and only one of them is a limit. The target is the job. The counter is the time you have to do it in, and it is the number to check before you spend a move on something pretty.</p>
+<h2 class="sec">Stars and the Magic Key</h2>
+<p>Each level can be finished with up to three stars, and the provider says all three are what earn the Magic Key. The stars are not a separate game: they come from how well the level was cleared, so a tidy finish is worth more than a scrappy one.</p>
+<p>In practice that means the last few moves of a level matter more than the first few. Once the target is in reach, the question changes from how do I clear this to how do I clear it with something left over.</p>
+<p>A level finished on the last move still counts as finished. The stars are the difference between passing and passing well, and only the second of those gets you the key.</p>
+<h2 class="sec">The grey stones on the board</h2>
+<p>Not every tile holds a gem. Grey stones sit on some of them, and they are the board's obstacle: a stone blocks the tile it stands on, so no gem can be placed there and no line can pass through it.</p>
+<p>That is what turns the board from a flat pattern into a puzzle. A line that would clear in one move is worth nothing if a stone sits in the middle of it, and the first job on a stony board is usually to work around the stone rather than at it.</p>
+<h2 class="sec">The shelf along the bottom</h2>
+<p>Under the board there are two groups of buttons. On the left, three square slots sit under padlocks, which are the power-ups that unlock as you go. On the right, three round tools: an eye, an hourglass and a circular arrow. Those are the reveal, the extra time and the swap.</p>
+<p>The padlocks are the honest part of the design. An early level can be finished without any of it, so the tools are a help rather than a toll.</p>
+<p>None of them are needed to clear an early level. They are there for the levels where the board alone is not enough, and the provider's own note is that a power-up is picked on the level select screen before the level starts, so the choice is made before you can see the board.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait. On a phone the board fills the screen and the gems are large enough to drag with a thumb. On a desktop it sits in a tall column in the middle of the window.</p>
+<p>The drag is the only control, and it works the same either way: press on a gem, move, release. There is no double tap and no gesture to learn, which is why the game holds up as well on a trackpad as on a touch screen.</p>
+<h2 class="sec">Doing well</h2>
+<p>Look for the move that does two jobs. A gem dragged out of one line and into another can finish a match and set up the next one at the same time, and on a board with a target that is worth two ordinary moves.</p>
+<p>Then keep an eye on the counter rather than the score. The score climbs on its own once the lines are falling. The counter only goes one way, and a level that ends two moves short of the target was usually lost by spending those two moves early.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a match board with a bit of weight to it. The stones and the cut gems give the game a solid look, and the drag makes a change from the swap every other game in this family uses.</p>
+<p>It also suits a short session. A level takes a couple of minutes, the target is on screen the whole time, and there is nothing to download and no account to make. If you want a puzzle that asks you to plan a move rather than react to one, this is that game.</p>
+==FAQ
+<details><summary>Is Gemcrafter free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Click a gem and drag it to the tile you want. A line of three or more of the same gem clears, and the gems above fall into the space. Reach the level's target before the moves run out.</p></details>
+<details><summary>What are the two trophy numbers at the top?</summary><p>The one on the left is the level's target, the score you have to reach. The one on the right is the score you have so far. The round counter in the middle is the moves you have left.</p></details>
+<details><summary>How do you get the Magic Key?</summary><p>By finishing a level with all three stars. The stars come from how well the level was cleared, so a finish with moves to spare fills more of them.</p></details>
+<details><summary>What are the grey stones?</summary><p>They are tiles that hold a stone instead of a gem. No gem can be placed there and no line passes through, so the board has to be worked around them.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is drawn in portrait and built for desktop, mobile and tablet browsers, and the only control is a drag with a finger or a mouse.</p></details>

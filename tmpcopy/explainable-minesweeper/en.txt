@@ -1,0 +1,49 @@
+==TITLE
+Explainable Minesweeper - Play Explainable Minesweeper Free Online
+==DESC
+Play Explainable Minesweeper online for free, no download. Clear a 5x5 board of mines by deduction, and let the Hint button show you the reasoning behind the next safe move.
+==LEDE
+Minesweeper where the guessing is taken out. Every move on the board can be worked out from the numbers, and the hint explains the step in plain words.
+==ALT
+explainable minesweeper
+==ARTICLE
+<h2 class="sec">What Explainable Minesweeper is</h2>
+<p>Explainable Minesweeper is the old mine-clearing puzzle with one thing fixed. The provider's point is that a deduction one step ahead solves the board, so nothing is left to a coin flip. You reveal tiles, read the numbers, and work out where the mines are before you touch them.</p>
+<p>The second half of the idea is the hint. A Hint button does not just mark a tile for you. It explains the reasoning, in nine languages according to the provider, which turns a puzzle you either see or you do not into one you can be taught.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait and plain: a dark grey background with the board in the middle and nothing decorative around it. A header across the top reads Stage: 1 and Mines: 8, so the stage and the number of mines on the board are both on screen at all times.</p>
+<p>Three buttons sit under the header: Back, New Game and Hint. The board itself is a 5x5 grid of raised grey tiles, the sort of key you would press on an old machine. Two numbers are showing on it, a blue 1 and a green 2, and one tile carries a red X, which is a flag you have placed.</p>
+<p>Along the bottom sits a black panel with yellow text. In the frame it explains the 1 marked A: that tile has exactly one mine among the cells around it. That panel is the whole point of the game, and it stays on screen while you think.</p>
+<p>The header doubles as a scoreboard. Mines: 8 says how many are on the board, so as flags go down you can count what is left and know how close the board is to solved.</p>
+<h2 class="sec">The rules, if you have not played it</h2>
+<p>A revealed tile shows a number, and the number counts the mines in the eight cells touching it. A 1 means one mine among those eight. A 2 means two. Empty tiles have no neighbours with mines, and revealing one opens up the space around it.</p>
+<p>You win by revealing every tile that is not a mine. You lose by revealing one that is. Flags do not do anything on their own: they are notes you leave yourself, and the red X in the frame is one of those notes.</p>
+<h2 class="sec">Left click, right click, and the input mode</h2>
+<p>The provider's controls are the classic ones: left click to reveal a tile, right click to flag it. On a touch screen there is no right click, so the game provides an input mode instead, and that is what you switch on to place a flag with a finger.</p>
+<p>That single detail is why the game works on a phone at all. Minesweeper without a flag is a memory test, and the flag is how you keep track of what you have already worked out.</p>
+<h2 class="sec">What the Hint button does</h2>
+<p>The Hint button explains the next deduction rather than taking it. It names the tile, names the number it is working from, and says what follows. That is more useful than a reveal, because the next time the same shape appears on the board you will see it yourself.</p>
+<p>It is also the honest version of a hint. A hint that just uncovers a safe tile leaves you one move further on and no wiser. One that shows the step leaves you able to finish the board alone.</p>
+<h2 class="sec">The numbers and their colours</h2>
+<p>The digits are colour-coded, so a board can be read at a glance rather than counted. In the frame the 1 is blue and the 2 is green. A row of blue 1s along an edge is the most common shape in the game, and it is also the most useful: each of those tiles is telling you something about the same small group of cells.</p>
+<p>Once the colours are familiar, the board stops being a grid of digits and starts reading as a set of constraints. That is the moment the puzzle gets quick.</p>
+<h2 class="sec">Why the no-guess claim matters</h2>
+<p>Classic minesweeper has a known flaw: sometimes the board leaves two tiles that could each be the mine, and the only way forward is to guess. The provider's claim is that this game does not do that, because a deduction one step ahead is always enough.</p>
+<p>Whether or not every board holds to it, the design is pointed in the right direction. A loss that came from a guess is the one loss that teaches nothing, and a game built to avoid it is a game where losing is your own arithmetic rather than bad luck.</p>
+<p>It is also why the board is small. Five by five with eight mines is enough to think about without turning into a spreadsheet, and every deduction on it can be held in your head at once.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser and it is laid out for a tall screen, which is the shape of the frame. A 5x5 board of large keys is comfortable under a thumb, and the numbers stay readable without zooming. On a desktop the same layout sits in a column in the middle of the window.</p>
+<p>Desktop has the easier controls, because left and right click are two different actions and a mouse does both without thinking. On a phone, switch the input mode on before you start flagging, and the game works the same way.</p>
+<h2 class="sec">Doing well</h2>
+<p>Start from the numbers you can finish. A 1 in a corner has only three neighbours, so a corner 1 with one covered neighbour left is solved. Do the certain ones first and let the board open up rather than working at the hard middle.</p>
+<p>Flag late, and flag only what you have proved. A wrong flag is worse than no flag, because every later deduction reads the board you have drawn on it. When two tiles are left and the numbers do not settle it, take the hint rather than the coin flip.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a puzzle with a right answer. There is no clock in the frame, no score chasing and no luck. A board takes a couple of minutes, and the hint panel means a beginner can finish one on the first try.</p>
+<p>It also suits a short break. The board is small, the rules are three sentences long, and stopping halfway costs nothing. If you have played minesweeper for years and always hated the guesses, this is the version to try.</p>
+==FAQ
+<details><summary>Is Explainable Minesweeper free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Left click to reveal a tile and right click to flag one. A number counts the mines in the eight cells around it. Reveal every tile that is not a mine to clear the board.</p></details>
+<details><summary>What does the Hint button do?</summary><p>It explains the next deduction in plain words instead of uncovering a tile for you, so you can see the reasoning and use it on the next board.</p></details>
+<details><summary>Is there really no guessing?</summary><p>The provider's claim is that a deduction one step ahead solves the board, so the 50/50 guess that ends a classic game should not come up here.</p></details>
+<details><summary>How do you flag a tile on a phone?</summary><p>Switch the input mode on, then tap the tile. A right click does the same job on a desktop.</p></details>
+<details><summary>What do the numbers mean?</summary><p>A 1 means one mine among the eight cells touching that tile, a 2 means two, and so on. The digits are colour-coded, with 1 in blue and 2 in green on the board in the frame.</p></details>

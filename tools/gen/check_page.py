@@ -3,6 +3,8 @@
 import re, sys, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from build_gm import SPECS  # noqa: E402  the spec is the only source of a page's own title
 # single words are matched whole (French "nécessaire" is not "essai"); phrases as substrings
 BANNED_WORDS = ["reviewer", "package", "essai"]
 BANNED_PHRASES = ["the writer", "the intake", "the evidence", "this page",
@@ -11,6 +13,7 @@ LANGS = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
 
 def check(slug):
     bad = []
+    title = SPECS[slug]["title"]
     for lang, base in LANGS.items():
         p = ROOT / base / slug / "index.html"
         s = p.read_text(encoding="utf-8")
@@ -53,7 +56,7 @@ def check(slug):
         else:
             js = json.loads(m.group(1))
             kinds = {n.get("@type"): n for n in js["@graph"]}
-            if kinds["BreadcrumbList"]["itemListElement"][-1]["name"] != "The Lost City Match 3":
+            if kinds["BreadcrumbList"]["itemListElement"][-1]["name"] != title:
                 bad.append("%s: ld+json crumb name wrong" % rel)
             if not kinds["VideoGame"].get("image"):
                 bad.append("%s: ld+json image missing" % rel)

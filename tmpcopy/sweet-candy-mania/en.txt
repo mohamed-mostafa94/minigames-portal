@@ -1,0 +1,48 @@
+==TITLE
+Sweet Candy Mania - Play Sweet Candy Mania Free Online
+==DESC
+Play Sweet Candy Mania online for free, no download. Swap sweets into lines of three, clear the obstacles in the machine and work through levels that get harder as you go.
+==LEDE
+A candy machine, a board of wrapped sweets under a glass lid, and one candy on its way down. Line three up and the machine pays out.
+==ALT
+sweet candy mania
+==ARTICLE
+<h2 class="sec">What Sweet Candy Mania is</h2>
+<p>Sweet Candy Mania is a match-three game built around a candy machine. Sweets fill a board under a glass lid, and you line three identical ones up so they clear. The provider's description adds two things on top of the matching: obstacles to clear, and a story goal, because good matches help free the hero's relatives.</p>
+<p>The levels get harder as you go, which the provider says plainly. That is the shape of the game: a board you can read at a glance, a goal that changes, and a machine that keeps handing you the next sweet.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait, and the whole machine fits inside it. A purple badge with a power-up symbol sits in the top left with a thin progress bar under it. A round pause button sits in the top right. Between them is the cabinet itself, drawn as a glass-fronted machine with a metal frame.</p>
+<p>The board fills the upper half: wrapped sweets in gold and pink, striped lollipops, green candies and brown ones, all packed under the glass. One candy is in flight in the frame, partway down between two columns. Four small launch dots sit on a curved shelf below the board.</p>
+<h2 class="sec">The row along the bottom</h2>
+<p>Under the shelf runs a row of three panels. The first holds the candy currently in play. The middle one is a swap arrow, which changes that candy for the next one. The third shows the candy coming after it, so you can plan a step ahead. A blue counter to the right reads 23, and a small blue button sits at the far end of the row.</p>
+<p>That row is the part worth looking at before you move. Seeing the next candy before you spend the current one turns a blind swap into a decision, and the swap arrow means a candy you cannot use is not a dead end.</p>
+<p>The counter beside them is the level's budget, and it decides how the last minute of a level goes. A board with moves left is a board you can plan on. A board with two left is a board you are guessing at.</p>
+<h2 class="sec">How a swap works</h2>
+<p>The provider's instruction is to drag with the mouse, or swipe with a finger, to swap two candies. Three identical in a line clears them, the sweets above fall into the gap, and new ones drop in from the top. A swap that makes no line puts the pair back and costs nothing.</p>
+<p>Nothing has to be tapped twice and there is no confirm step. Drag, release, and the board answers. On a phone the same gesture is a short swipe, which is why the game works as well under a thumb as under a mouse.</p>
+<h2 class="sec">Obstacles in the machine</h2>
+<p>Clearing obstacles is named in the provider's description as the main job of a level, next to the matching. An obstacle is anything a line does not simply remove. The lines have to be made next to it, or through it, before it gives way.</p>
+<p>The board is narrow enough that an obstacle in the wrong place can block a whole column. When that happens, the useful move is usually the one that clears the row underneath it rather than the one that scores highest, because the obstacle cannot be reached until the sweets below it have gone.</p>
+<h2 class="sec">Combos and the power-up badge</h2>
+<p>Combos are the provider's other tip: make them for extra boosts. A combo is one clear setting off another, where the sweets fall into a new line that breaks on its own. Two clears for one move is what the harder levels ask for.</p>
+<p>The purple badge in the top left is where those boosts land. It carries a progress bar, and the bar fills as you play, so the badge is a countdown as much as a button. Watching it fill is worth the glance, because a boost spent on a board with a stuck obstacle is worth more than one spent on a board that is already moving.</p>
+<h2 class="sec">The relatives, and what the levels ask for</h2>
+<p>The provider's summary says good matches help free the hero's relatives, which gives the clearing a reason beyond the score. Each level sets its own requirement, and the requirement is what has to be met before the moves run out.</p>
+<p>That matters for how you play. A board that is clearing steadily is not the same as a board that is meeting its goal, and the two pull in different directions once the levels get harder. Read what the level wants first, then match towards it.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait. On a phone the machine fills the screen and the sweets are large enough to tell apart without leaning in. On a desktop it sits in a tall column, with room either side.</p>
+<p>The controls are a drag or a swipe, nothing more. There is no keyboard, no double tap and no long press. That is the whole control scheme, and it is the reason the game is as usable on a trackpad as it is on a touch screen.</p>
+<h2 class="sec">Doing well</h2>
+<p>Work from the bottom of the board. A line cleared low moves more sweets than the same line cleared high, because everything above it has further to fall and more chances to line up on the way. On a board this packed, that difference shows up fast.</p>
+<p>Then use the bottom row. Look at the candy in play, look at the next one, and if the current candy has no good home, take the swap. A candy you cannot place is a move you cannot make, and the arrow is there so you do not have to waste it.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a match-three board with a bit of machine about it. The sweets are bright and easy to tell apart, the board is readable on a small screen, and a level takes a couple of minutes.</p>
+<p>It also suits a short session: there is nothing to download, no account to make, and stopping in the middle costs nothing. If you want a puzzle that lets you plan a move ahead and then rewards you for it, this one is built for that.</p>
+<p>The pause button in the top right is easy to miss and worth finding, since it lets a level be put down mid-board without spending a move to do it.</p>
+==FAQ
+<details><summary>Is Sweet Candy Mania free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Drag with the mouse or swipe with a finger to swap two sweets. Three identical ones in a line clear, and the sweets above fall into the gap. A swap that makes no line costs nothing.</p></details>
+<details><summary>What is the row at the bottom for?</summary><p>It shows the candy in play, a swap arrow and the candy after it, so you can change a candy you cannot use. The counter beside them shows how many you have left to work with.</p></details>
+<details><summary>What are the obstacles?</summary><p>Anything a line does not simply remove. The provider says clearing them is the job of a level, so the lines have to be made next to an obstacle, or through it, before it gives way.</p></details>
+<details><summary>Do combos do anything special?</summary><p>Yes. The provider's tip is to make combos for extra boosts, and the purple badge in the top left fills as you play and holds the power-ups you earn.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is drawn in portrait and built for desktop, mobile and tablet browsers, and the only control is a drag or a short swipe.</p></details>
