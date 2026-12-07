@@ -75,6 +75,9 @@ a{color:inherit;text-decoration:none}
 @media (max-width:430px){.b2-bm{font-size:12px;letter-spacing:.06em}.b2-srch{min-width:0;flex:0 1 auto;overflow:hidden}}
 [dir=rtl] .b2-bm{letter-spacing:0;text-transform:none;font-size:15px}
 .b2-srch{flex:1;display:flex;align-items:center;gap:7px;height:32px;background:var(--sf);border:1px solid var(--line);
+.b2-srch input.b2-sq{flex:1;min-width:0;background:none;border:0;outline:none;color:inherit;font:inherit;font-size:inherit;padding:0;appearance:none;-webkit-appearance:none}
+.b2-srch input.b2-sq::placeholder{color:inherit;opacity:.7}
+.b2-srch input.b2-sq::-webkit-search-cancel-button{display:none}
  border-radius:4px;padding:0 9px;color:var(--mut);font-size:12px;min-width:0}
 .b2-lgs{margin-inline-start:auto;display:flex;gap:4px}
 .b2-lg{height:32px;min-width:32px;padding:0 7px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;
@@ -306,11 +309,16 @@ def langpills(lang, kind, slug=None):
 def head_common(lang, kind, slug=None):
     t = T[lang]
     brand = t["brand"]
+    # the search box was an <a> dressed as a text field: it looked typeable and was not. It is a real
+    # form now, and /search/ already reads ?q= and filters on it.
     return ('<header class="b2-hd"><a class="b2-bm" href="/%s">%s</a>'
-            '<a class="b2-srch" href="/%ssearch/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" '
-            'stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>%s</a>'
-            '%s</header>' % ("" if lang == "en" else lang + "/", brand,
-                             "" if lang == "en" else lang + "/", t["search"], langpills(lang, kind, slug)))
+            '<form class="b2-srch" role="search" action="/%ssearch/" method="get">'
+            '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" '
+            'stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>'
+            '<input class="b2-sq" type="search" name="q" placeholder="%s" aria-label="%s" autocomplete="off">'
+            '</form>%s</header>' % ("" if lang == "en" else lang + "/", brand,
+                                    "" if lang == "en" else lang + "/", t["search"], t["search"],
+                                    langpills(lang, kind, slug)))
 
 
 def chips(lang, active):
