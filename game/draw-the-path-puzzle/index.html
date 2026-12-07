@@ -47,30 +47,145 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQQ0YD6HRC");</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg1:#0A0A0B;--bg2:#0A0A0B;--card:#141518;--line:#26282D;--txt:#EDEEF0;--dim:#8A8F98;--acc:#C6F94D;--teal:#2dd4bf;
+ --bg:#0A0A0B;--sf:#141518;--mut:#8A8F98}
+html,body{background:#0A0A0B}
+body{color:var(--txt);font-family:'Noto Sans','Noto Sans Arabic',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.4}
+[dir=rtl] body{font-family:'Noto Sans Arabic','Noto Sans',sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.b2-hd{height:50px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);
+ position:sticky;top:0;background:var(--bg);z-index:9}
+.b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+[dir=rtl] .b2-bm{letter-spacing:0;text-transform:none;font-size:15px}
+.b2-srch{flex:1;display:flex;align-items:center;gap:7px;height:32px;background:var(--sf);border:1px solid var(--line);
+ border-radius:4px;padding:0 9px;color:var(--mut);font-size:12px;min-width:0}
+.b2-lgs{margin-inline-start:auto;display:flex;gap:4px}
+.b2-lg{height:32px;min-width:32px;padding:0 7px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;
+ font-size:11px;font-weight:700;color:var(--mut);letter-spacing:.04em}
+.b2-lg.on{color:var(--txt);border-color:#3a3d44}
+.b2-ph1v{position:static;width:auto;height:auto;margin:0;clip:auto;overflow:visible;padding:12px 12px 0;font-size:15px;font-weight:750}
+.b2-ph1{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+[dir=rtl] .b2-ph1{letter-spacing:0;font-size:16px}
+.b2-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 12px;
+ border-bottom:1px solid var(--line);position:sticky;top:50px;background:var(--bg);z-index:8;
+ mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
+[dir=rtl] .b2-chips{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
+.b2-chips::-webkit-scrollbar{display:none}
+.b2-ch{flex:0 0 auto;height:28px;display:flex;align-items:center;gap:6px;padding:0 9px;border:1px solid var(--line);
+ border-radius:4px;font-size:11.5px;font-weight:600;color:var(--mut);background:var(--sf);white-space:nowrap}
+.b2-ch b{font-variant-numeric:tabular-nums;font-weight:700;color:#5E646E}
+.b2-ch.on{background:var(--acc);border-color:var(--acc);color:#0A0A0B}
+.b2-ch.on b{color:#3F5210}
+.b2-lead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:11px 12px 7px}
+.b2-lead p{font-size:12.5px;color:var(--mut)}
+.b2-lead p b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}
+.b2-lead a{font-size:11.5px;font-weight:700;color:var(--acc);white-space:nowrap}
+.b2-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}
+.b2-c{min-width:0;display:block;position:relative}
+.b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--sf);
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
+.b2-c .b2-art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.b2-c .b2-art:after{content:"";position:absolute;inset:auto 0 0 0;height:58%;
+ background:linear-gradient(180deg,rgba(4,5,7,0),rgba(4,5,7,.42))}
+.b2-c .b2-nm{position:absolute;inset:auto 6px 6px 6px;z-index:2;font-size:13px;font-weight:700;line-height:1.34;padding:4px 6px;
+ background:rgba(8,10,14,.74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:7px;
+ color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.95),0 2px 10px rgba(0,0,0,.7);display:-webkit-box;-webkit-line-clamp:3;
+ -webkit-box-orient:vertical;overflow:hidden;unicode-bidi:plaintext;text-align:start}
+.b2-c .b2-nm.long{font-size:12px;line-height:1.3;-webkit-line-clamp:4}
+.b2-tab{position:sticky;bottom:0;height:48px;display:flex;border-top:1px solid var(--line);background:var(--bg);z-index:7}
+.b2-tab a{flex:1;display:grid;place-items:center;font-size:10px;color:var(--mut);font-weight:600}
+.b2-tab a.on{color:var(--acc)}
+/* game page */
+.b2-gbar{height:44px;display:flex;align-items:center;gap:9px;padding:0 12px;border-bottom:1px solid var(--line)}
+.b2-gbar .b2-bk{width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;
+ color:var(--mut);font-size:15px;line-height:1}
+.b2-gbar .b2-mk{font-weight:800;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--txt)}
+[dir=rtl] .b2-gbar .b2-mk{letter-spacing:0;text-transform:none;font-size:12.5px}
+.b2-gbar .b2-r{margin-inline-start:auto;display:flex;gap:4px}
+.b2-gcard{margin:12px 12px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0E1013}
+.b2-gcard .stage{position:relative;top:auto;border:0;border-radius:0;box-shadow:none;background:#05060A;margin:0}
+.b2-gcard .stage-bar{position:absolute;inset:0 0 auto 0;z-index:5;background:linear-gradient(180deg,rgba(4,5,7,.62),rgba(4,5,7,0));
+ border:0;padding:8px 9px;justify-content:flex-end;gap:7px}
+.b2-gcard .stage-bar .chip,.b2-gcard .stage-bar .stage-title{display:none}
+.b2-gcard .stage-bar .bar-btn[hidden]{display:none}
+.b2-gcard .stage-bar .bar-btn{background:rgba(9,14,26,.55);border:1px solid rgba(255,255,255,.16);border-radius:6px;
+ width:32px;height:32px;display:grid;place-items:center;color:#EAF0F7;backdrop-filter:blur(6px);font-size:12px;padding:0}
+.b2-gcard .stage-bar .bar-btn .expand-label{display:none}
+.b2-gcard .stage-bar #closeBtn{font-size:0}
+.b2-gcard .stage-bar #closeBtn::before{content:"¹5";font-size:12px}
+.b2-gh{padding:12px 12px 0}
+.b2-gh h1{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--txt)}
+[dir=rtl] .b2-gh h1{letter-spacing:0;font-size:18px}
+.b2-gh .b2-k{font-size:11px;color:var(--mut);margin-top:4px}
+.b2-glede{font-size:12.5px;color:#B9BEC7;padding:8px 12px 0;max-width:70ch}
+.b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
+ border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
+.b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
+.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
+[dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
+.b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
+.b2-ctl{margin:10px 12px 0;border:1px solid var(--line);border-radius:10px;background:var(--sf);padding:10px}
+.b2-ctl h2{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700;margin-bottom:7px}
+[dir=rtl] .b2-ctl h2{letter-spacing:0;font-size:11px;text-transform:none}
+.b2-ctl .ctrl{display:flex;align-items:center;gap:9px;font-size:12px;color:#C9CDD4;padding:3px 0}
+.b2-ctl kbd{background:#1D2026;border:1px solid #33373E;border-radius:4px;padding:1px 5px;font-size:11px;font-family:inherit;color:#E6E9EE}
+.b2-nxhead{display:flex;justify-content:space-between;align-items:baseline;padding:14px 12px 6px;font-size:11px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-weight:700}
+[dir=rtl] .b2-nxhead{letter-spacing:0;text-transform:none;font-size:12px}
+.b2-nxhead a{color:var(--acc);letter-spacing:0;text-transform:none;font-size:11.5px}
+.b2-nx{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.b2-nx a{display:flex;align-items:center;gap:10px;background:var(--bg);padding:8px 12px}
+.b2-nx img{width:38px;height:38px;border-radius:6px;flex:0 0 auto;display:block}
+.b2-nx b{font-size:12.5px;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.b2-nx i{display:block;font-size:10.5px;color:var(--mut);font-style:normal}
+.article{max-width:70ch;margin:18px auto 0;padding:0 12px;color:#C6CAD2}
+.article h2.sec{font-size:15px;color:var(--txt);margin:18px 0 6px;border:0;padding:0}
+.article p{font-size:13px;line-height:1.65;margin:7px 0}
+.article ul{margin:7px 0 7px 18px;font-size:13px;line-height:1.6}
+.article strong{color:var(--txt)}
+.article figure{margin:10px 0}
+.article img{border-radius:8px}
+.article figcaption{font-size:11px;color:var(--mut);margin-top:4px}
+.article .shots-row{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.faq details{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0;background:var(--sf)}
+.faq summary{font-size:12.5px;font-weight:650;cursor:pointer}
+.faq p{font-size:12.5px;color:#B9BEC7}
+.foot{max-width:70ch;margin:26px auto 0;padding:18px 12px 76px;border-top:1px solid var(--line);color:var(--mut)}
+.foot-cols{display:grid;grid-template-columns:1fr;gap:14px}
+.foot-brand{font-weight:800;color:var(--txt)}
+.foot-h{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:5px}
+.foot a{display:block;font-size:12px;padding:2px 0;color:#B9BEC7}
+.foot-note,.foot-legal{font-size:11px;color:var(--mut)}
+.foot-legal{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.bnav{background:rgba(10,10,11,.97);border-top:1px solid var(--line)}
+.bnav .ic{display:none}
+.bnav a{font-size:10px;letter-spacing:.02em;color:var(--mut);padding:15px 0;display:grid;place-items:center}
+[dir=rtl] .bnav a{letter-spacing:0;font-size:11px}
+.bnav a.on{color:var(--acc)}
+@media(min-width:760px){
+ .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
+ .b2-chips{top:56px;padding:10px 24px;mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
+ [dir=rtl] .b2-chips{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
+ .b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}
+ .b2-c .b2-nm{font-size:13px;inset:auto 9px 8px 9px}
+ .b2-lead{padding:14px 24px 9px}
+ .b2-lead p{font-size:13.5px}
+ .b2-gcard{width:min(calc(100% - 48px), calc(72vh * var(--gr,1.4)));margin:16px auto 0}
+ .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
+ .b2-glede{padding:8px 24px 0;margin:0 auto}
+ .b2-fx{grid-template-columns:repeat(5,minmax(0,1fr));margin:12px auto 0;max-width:70ch}
+ .b2-ctl{margin:10px auto 0;max-width:70ch}
+ .b2-nxhead{padding:14px 24px 8px}
+ .b2-nx{grid-template-columns:repeat(4,1fr)}
+ .b2-tab{display:none}
+ .foot-cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+</style>
 </head>
-<body data-lang="en" data-ar="https://boxgames.online/ar/game/draw-the-path-puzzle/" data-fr="https://boxgames.online/fr/game/draw-the-path-puzzle/">
-<div class="wrap">
-<header class="hdr">
-  <a class="brand" href="../../">Box Games</a>
-  <nav class="hnav" aria-label="sections">
-    <a href="../../games/">All games</a>
-    <a href="../../category/arcade/">Arcade</a>
-    <a href="../../category/puzzle/">Puzzle & Brain</a>
-    <a href="../../category/cards/">Cards</a>
-  </nav>
-  <nav class="langs" aria-label="Language"><a href="/game/draw-the-path-puzzle/" class="on">EN</a><a href="/ar/game/draw-the-path-puzzle/">عربي</a><a href="/fr/game/draw-the-path-puzzle/">FR</a></nav>
-  <a class="hsearch" href="../../search/" aria-label="Search">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
-  </a>
-</header>
-
-<nav class="crumbs" aria-label="breadcrumb">
-  <a href="../../">Box Games</a> ‹ <a href="../../category/puzzle/">Puzzle & Brain</a> ‹ <span>Draw The Path - Puzzle</span>
-</nav>
-<h1>Draw The Path - Puzzle online – play Draw The Path - Puzzle free, no download</h1>
-<p class="lede">A ball, a cup, and one line to join them. Draw the route with a finger, let the ball roll, and find out whether your line was good enough to land it in the cup.</p>
-<div class="layout">
-  <div class="stage stage-port" id="stage" style="--gar:405/720;--garr:1.77778;--garp:0.56250;--gpos:405/720;--gposr:0.56250">
+<body data-lang="en" data-ar="https://boxgames.online/ar/game/draw-the-path-puzzle/" data-fr="https://boxgames.online/fr/game/draw-the-path-puzzle/"><div class="b2-gbar"><a class="b2-bk" href="/category/puzzle/" aria-label="All games">&#8249;</a><a class="b2-mk" href="/">Box Games</a><span class="b2-lgs"><a class="b2-lg on" href="/game/draw-the-path-puzzle/" hreflang="en">EN</a><a class="b2-lg" href="/ar/game/draw-the-path-puzzle/" hreflang="ar">ع</a><a class="b2-lg" href="/fr/game/draw-the-path-puzzle/" hreflang="fr">FR</a></span></div><div class="b2-gcard" style="--gr:1.77778"><div class="stage stage-port" id="stage" style="--gar:405/720;--garr:1.77778;--garp:0.56250;--gpos:405/720;--gposr:0.56250">
     <div class="stage-bar">
       <span class="chip">Puzzle & Brain</span>
       <h2 class="stage-title">Draw The Path - Puzzle</h2>
@@ -92,39 +207,9 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
     
   </div>
   
-  <aside class="side">
-    <div class="info-card">
-      <h2>About this game</h2>
-      <div class="info-row"><b>Category</b><span>Puzzle & Brain</span></div>
-      <div class="info-row"><b>Players</b><span>1 player</span></div>
-      <div class="info-row"><b>Platform</b><span>Browser – mobile and desktop</span></div>
-      <div class="info-row"><b>Price</b><span>Completely free</span></div>
-      <div class="info-row"><b>Controls</b><span>Mouse or finger</span></div>
-    </div>
-    <div class="info-card">
-      <h2>Controls</h2>
+  </div><div class="b2-gh"><h1>Draw The Path - Puzzle online – play Draw The Path - Puzzle free, no download</h1><div class="b2-k">Puzzle & brain</div></div><p class="b2-glede">A ball, a cup, and one line to join them. Draw the route with a finger, let the ball roll, and find out whether your line was good enough to land it in the cup.</p><div class="b2-fx"><div><b>Category</b><span>Puzzle & Brain</span></div><div><b>Players</b><span>1 player</span></div><div><b>Platform</b><span>Browser – mobile and desktop</span></div><div><b>Price</b><span>Completely free</span></div><div><b>Controls</b><span>Mouse or finger</span></div><div class="b2-fxpad" aria-hidden="true"></div></div><div class="b2-ctl"><h2>Controls</h2>
       <div class="ctrl"><span>🖱️</span><span>Mouse or finger</span></div>
-      <div class="ctrl"><span>👆</span><span>Press at the ball and drag the line towards the cup</span></div>
-    </div>
-  </aside>
-</div>
-<h2 class="sec">More games you will like</h2>
-<div class="igrid rail-grid">
-<a class="icard" href="../../game/save-the-planet/"><img src="../../assets/icons/save-the-planet-120.webp" srcset="../../assets/icons/save-the-planet-120.webp 120w, ../../assets/icons/save-the-planet-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Save The Planet" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Save The Planet</span></a>
-<a class="icard" href="../../game/lipuzz-water-sort-puzzle/"><img src="../../assets/icons/lipuzz-water-sort-puzzle-120.webp" srcset="../../assets/icons/lipuzz-water-sort-puzzle-120.webp 120w, ../../assets/icons/lipuzz-water-sort-puzzle-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Lipuzz - Water Sort Puzzle" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Lipuzz - Water Sort Puzzle</span></a>
-<a class="icard" href="../../game/draw-save-puzzle/"><img src="../../assets/icons/draw-save-puzzle-120.webp" srcset="../../assets/icons/draw-save-puzzle-120.webp 120w, ../../assets/icons/draw-save-puzzle-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Draw Save Puzzle" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Draw Save Puzzle</span></a>
-<a class="icard" href="../../game/rotative-pipes-puzzle/"><img src="../../assets/icons/rotative-pipes-puzzle-120.webp" srcset="../../assets/icons/rotative-pipes-puzzle-120.webp 120w, ../../assets/icons/rotative-pipes-puzzle-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Rotative Pipes Puzzle" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Rotative Pipes Puzzle</span></a>
-<a class="icard" href="../../game/prism-match-3d/"><img src="../../assets/icons/prism-match-3d-120.webp" srcset="../../assets/icons/prism-match-3d-120.webp 120w, ../../assets/icons/prism-match-3d-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Prism Match 3D" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Prism Match 3D</span></a>
-<a class="icard" href="../../game/jewel-legend/"><img src="../../assets/icons/jewel-legend-120.webp" srcset="../../assets/icons/jewel-legend-120.webp 120w, ../../assets/icons/jewel-legend-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Jewel Legend" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Jewel Legend</span></a>
-<a class="icard" href="../../game/petdoku/"><img src="../../assets/icons/petdoku-120.webp" srcset="../../assets/icons/petdoku-120.webp 120w, ../../assets/icons/petdoku-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="PetDoku" width="120" height="120" loading="lazy" decoding="async"><span class="nm">PetDoku</span></a>
-<a class="icard" href="../../game/minesweeper/"><img src="../../assets/icons/minesweeper-120.webp" srcset="../../assets/icons/minesweeper-120.webp 120w, ../../assets/icons/minesweeper-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Minesweeper" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Minesweeper</span></a>
-<a class="icard" href="../../game/kobadoo-shapes/"><img src="../../assets/icons/kobadoo-shapes-120.webp" srcset="../../assets/icons/kobadoo-shapes-120.webp 120w, ../../assets/icons/kobadoo-shapes-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Kobadoo Shapes" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Kobadoo Shapes</span></a>
-<a class="icard" href="../../game/2048-x2-merge-blocks/"><img src="../../assets/icons/2048-x2-merge-blocks-120.webp" srcset="../../assets/icons/2048-x2-merge-blocks-120.webp 120w, ../../assets/icons/2048-x2-merge-blocks-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="2048 X2 Merge Blocks" width="120" height="120" loading="lazy" decoding="async"><span class="nm">2048 X2 Merge Blocks</span></a>
-<a class="icard" href="../../game/rope-bowing-puzzle/"><img src="../../assets/icons/rope-bowing-puzzle-120.webp" srcset="../../assets/icons/rope-bowing-puzzle-120.webp 120w, ../../assets/icons/rope-bowing-puzzle-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Rope Bowing Puzzle" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Rope Bowing Puzzle</span></a>
-<a class="icard" href="../../game/my-parking-lot/"><img src="../../assets/icons/my-parking-lot-120.webp" srcset="../../assets/icons/my-parking-lot-120.webp 120w, ../../assets/icons/my-parking-lot-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="My Parking Lot" width="120" height="120" loading="lazy" decoding="async"><span class="nm">My Parking Lot</span></a>
-</div>
-<p class="more-link"><a href="../../games/">All games<span class="chev">›</span></a></p>
-<div class="article">
+      <div class="ctrl"><span>👆</span><span>Press at the ball and drag the line towards the cup</span></div></div><div class="b2-nxhead"><span>Next up</span><a href="/category/puzzle/">More in Puzzle & brain</a></div><div class="b2-nx"><a href="/game/2048/"><img src="/assets/icons/2048-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>2048</b><i>Puzzle & brain</i></span></a><a href="/game/blocks/"><img src="/assets/icons/blocks-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Block Puzzle</b><i>Puzzle & brain</i></span></a><a href="/game/cut-the-rope/"><img src="/assets/icons/cut-the-rope-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Cut The Rope</b><i>Puzzle & brain</i></span></a><a href="/game/cut-the-rope-experiments/"><img src="/assets/icons/cut-the-rope-experiments-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Cut the Rope Experiments</b><i>Puzzle & brain</i></span></a><a href="/game/poly-art/"><img src="/assets/icons/poly-art-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Poly Art</b><i>Puzzle & brain</i></span></a><a href="/game/cut-the-rope-magic/"><img src="/assets/icons/cut-the-rope-magic-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Cut the Rope: Magic</b><i>Puzzle & brain</i></span></a><a href="/game/kobadoo-flags/"><img src="/assets/icons/kobadoo-flags-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Kobadoo Flags</b><i>Puzzle & brain</i></span></a><a href="/game/checkers-legend/"><img src="/assets/icons/checkers-legend-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Checkers Legend</b><i>Puzzle & brain</i></span></a><a href="/game/super-chains/"><img src="/assets/icons/super-chains-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Super Chains</b><i>Puzzle & brain</i></span></a><a href="/game/dd-blocky/"><img src="/assets/icons/dd-blocky-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>DD Blocky</b><i>Puzzle & brain</i></span></a><a href="/game/kobadoo-shapes/"><img src="/assets/icons/kobadoo-shapes-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Kobadoo Shapes</b><i>Puzzle & brain</i></span></a><a href="/game/tic-tac-toe-mania/"><img src="/assets/icons/tic-tac-toe-mania-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Tic Tac Toe Mania</b><i>Puzzle & brain</i></span></a><a href="/game/drop-planets/"><img src="/assets/icons/drop-planets-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Drop Planets</b><i>Puzzle & brain</i></span></a><a href="/game/pack-the-van/"><img src="/assets/icons/pack-the-van-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Pack the Van</b><i>Puzzle & brain</i></span></a><a href="/game/flip-match/"><img src="/assets/icons/flip-match-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Flip Match</b><i>Puzzle & brain</i></span></a><a href="/game/water-sort-puzzle/"><img src="/assets/icons/water-sort-puzzle-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Water Sort Puzzle</b><i>Puzzle & brain</i></span></a><a href="/game/pudding-monsters/"><img src="/assets/icons/pudding-monsters-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Pudding Monsters</b><i>Puzzle & brain</i></span></a><a href="/game/icy-purple-head/"><img src="/assets/icons/icy-purple-head-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Icy Purple Head 2</b><i>Puzzle & brain</i></span></a><a href="/game/drop-the-number-merge-game/"><img src="/assets/icons/drop-the-number-merge-game-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Drop The Number: Merge Puzzle Game</b><i>Puzzle & brain</i></span></a><a href="/game/10x10-block-puzzle-classic/"><img src="/assets/icons/10x10-block-puzzle-classic-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>10x10! Block Puzzle Classic</b><i>Puzzle & brain</i></span></a><a href="/game/color-blast/"><img src="/assets/icons/color-blast-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Color Blast</b><i>Puzzle & brain</i></span></a><a href="/game/match-4/"><img src="/assets/icons/match-4-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Match 4</b><i>Puzzle & brain</i></span></a><a href="/game/tentrix/"><img src="/assets/icons/tentrix-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Tentrix</b><i>Puzzle & brain</i></span></a><a href="/game/2048-x2-merge-blocks/"><img src="/assets/icons/2048-x2-merge-blocks-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>2048 X2 Merge Blocks</b><i>Puzzle & brain</i></span></a><a href="/game/gravity-merge/"><img src="/assets/icons/gravity-merge-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Gravity Merge</b><i>Puzzle & brain</i></span></a><a href="/game/puzzlebot/"><img src="/assets/icons/puzzlebot-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Puzzlebot</b><i>Puzzle & brain</i></span></a><a href="/game/nut-sort-color-puzzle-game/"><img src="/assets/icons/nut-sort-color-puzzle-game-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Nut Sort Color Puzzle Game</b><i>Puzzle & brain</i></span></a><a href="/game/jelly-mix-up/"><img src="/assets/icons/jelly-mix-up-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Jelly Mix-Up</b><i>Puzzle & brain</i></span></a><a href="/game/everything-forge/"><img src="/assets/icons/everything-forge-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Everything Forge</b><i>Puzzle & brain</i></span></a><a href="/game/watermelon-merging/"><img src="/assets/icons/watermelon-merging-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Watermelon Merging</b><i>Puzzle & brain</i></span></a><a href="/game/daruma-matching/"><img src="/assets/icons/daruma-matching-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Daruma Matching</b><i>Puzzle & brain</i></span></a><a href="/game/world-cup-flag-match/"><img src="/assets/icons/world-cup-flag-match-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>World Cup Flag Match</b><i>Puzzle & brain</i></span></a><a href="/game/puzzle-drive/"><img src="/assets/icons/puzzle-drive-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Puzzle Drive</b><i>Puzzle & brain</i></span></a><a href="/game/vinyl-sort/"><img src="/assets/icons/vinyl-sort-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Vinyl Sort</b><i>Puzzle & brain</i></span></a><a href="/game/happy-color-sort-puzzle/"><img src="/assets/icons/happy-color-sort-puzzle-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Happy Color Sort Puzzle</b><i>Puzzle & brain</i></span></a><a href="/game/penguin-splash/"><img src="/assets/icons/penguin-splash-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Penguin Splash</b><i>Puzzle & brain</i></span></a><a href="/game/my-parking-lot/"><img src="/assets/icons/my-parking-lot-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>My Parking Lot</b><i>Puzzle & brain</i></span></a><a href="/game/laser-maze/"><img src="/assets/icons/laser-maze-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Laser Maze</b><i>Puzzle & brain</i></span></a><a href="/game/nest-quest/"><img src="/assets/icons/nest-quest-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Nest Quest</b><i>Puzzle & brain</i></span></a><a href="/game/yarn-untangled/"><img src="/assets/icons/yarn-untangled-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Yarn Untangled</b><i>Puzzle & brain</i></span></a><a href="/game/colored-water-and-pin/"><img src="/assets/icons/colored-water-and-pin-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Colored Water &amp; Pin</b><i>Puzzle & brain</i></span></a><a href="/game/save-the-planet/"><img src="/assets/icons/save-the-planet-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Save The Planet</b><i>Puzzle & brain</i></span></a><a href="/game/roll-this-ball/"><img src="/assets/icons/roll-this-ball-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Roll this Ball</b><i>Puzzle & brain</i></span></a><a href="/game/lipuzz-water-sort-puzzle/"><img src="/assets/icons/lipuzz-water-sort-puzzle-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Lipuzz - Water Sort Puzzle</b><i>Puzzle & brain</i></span></a><a href="/game/draw-save-puzzle/"><img src="/assets/icons/draw-save-puzzle-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Draw Save Puzzle</b><i>Puzzle & brain</i></span></a><a href="/game/monster-go/"><img src="/assets/icons/monster-go-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Monster Go</b><i>Puzzle & brain</i></span></a><a href="/game/rope-bowing-puzzle/"><img src="/assets/icons/rope-bowing-puzzle-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Rope Bowing Puzzle</b><i>Puzzle & brain</i></span></a><a href="/game/rotative-pipes-puzzle/"><img src="/assets/icons/rotative-pipes-puzzle-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Rotative Pipes Puzzle</b><i>Puzzle & brain</i></span></a><a href="/game/minesweeper/"><img src="/assets/icons/minesweeper-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Minesweeper</b><i>Puzzle & brain</i></span></a><a href="/game/sudoku/"><img src="/assets/icons/sudoku-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Ultimate Sudoku</b><i>Puzzle & brain</i></span></a><a href="/game/get-10/"><img src="/assets/icons/get-10-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Get 10</b><i>Puzzle & brain</i></span></a><a href="/game/petdoku/"><img src="/assets/icons/petdoku-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>PetDoku</b><i>Puzzle & brain</i></span></a><a href="/game/prism-match-3d/"><img src="/assets/icons/prism-match-3d-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Prism Match 3D</b><i>Puzzle & brain</i></span></a><a href="/game/jewel-legend/"><img src="/assets/icons/jewel-legend-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Jewel Legend</b><i>Puzzle & brain</i></span></a><a href="/game/color-blocks/"><img src="/assets/icons/color-blocks-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Color Blocks</b><i>Puzzle & brain</i></span></a><a href="/game/connect-3/"><img src="/assets/icons/connect-3-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Connect 3</b><i>Puzzle & brain</i></span></a><a href="/game/number-sum/"><img src="/assets/icons/number-sum-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Number Sums</b><i>Puzzle & brain</i></span></a><a href="/game/colony-flow/"><img src="/assets/icons/colony-flow-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Colony Flow</b><i>Puzzle & brain</i></span></a><a href="/game/spin-unlock/"><img src="/assets/icons/spin-unlock-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Spin Unlock</b><i>Puzzle & brain</i></span></a><a href="/game/erase-the-extra-part/"><img src="/assets/icons/erase-the-extra-part-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Erase the Extra Part</b><i>Puzzle & brain</i></span></a><a href="/game/sands-of-anubis/"><img src="/assets/icons/sands-of-anubis-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Sands of Anubis</b><i>Puzzle & brain</i></span></a><a href="/game/the-lost-city-puzzle-match-3/"><img src="/assets/icons/the-lost-city-puzzle-match-3-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>The Lost City Match 3</b><i>Puzzle & brain</i></span></a><a href="/game/jewel-aquarium/"><img src="/assets/icons/jewel-aquarium-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Jewel Aquarium</b><i>Puzzle & brain</i></span></a><a href="/game/sweet-candy-mania/"><img src="/assets/icons/sweet-candy-mania-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Sweet Candy Mania</b><i>Puzzle & brain</i></span></a><a href="/game/explainable-minesweeper/"><img src="/assets/icons/explainable-minesweeper-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Explainable Minesweeper</b><i>Puzzle & brain</i></span></a><a href="/game/gemcrafter/"><img src="/assets/icons/gemcrafter-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Gemcrafter</b><i>Puzzle & brain</i></span></a><a href="/game/merge-3d-match-3-balloons/"><img src="/assets/icons/merge-3d-match-3-balloons-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Merge 3D - Match 3 Balloons</b><i>Puzzle & brain</i></span></a><a href="/game/spooky-merge/"><img src="/assets/icons/spooky-merge-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Spooky Merge</b><i>Puzzle & brain</i></span></a><a href="/game/screw-drop-match/"><img src="/assets/icons/screw-drop-match-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Screw Drop Match</b><i>Puzzle & brain</i></span></a><a href="/game/nuts-bolts-wood-screw-puzzle/"><img src="/assets/icons/nuts-bolts-wood-screw-puzzle-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Screw Puzzle Master</b><i>Puzzle & brain</i></span></a><a href="/game/cubica/"><img src="/assets/icons/cubica-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Cubica</b><i>Puzzle & brain</i></span></a><a href="/game/good-flower-master/"><img src="/assets/icons/good-flower-master-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Good Flower Master</b><i>Puzzle & brain</i></span></a><a href="/game/ball-sort-puzzle-game/"><img src="/assets/icons/ball-sort-puzzle-game-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Ball Sort Puzzle Game</b><i>Puzzle & brain</i></span></a><a href="/game/house-design-match-3/"><img src="/assets/icons/house-design-match-3-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>House Design Match 3</b><i>Puzzle & brain</i></span></a><a href="/game/arrow-escape-maze-puzzle/"><img src="/assets/icons/arrow-escape-maze-puzzle-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Arrow Escape - Maze Puzzle</b><i>Puzzle & brain</i></span></a><a href="/game/merge-for-renovation/"><img src="/assets/icons/merge-for-renovation-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Merge For Renovation</b><i>Puzzle & brain</i></span></a><a href="/game/falling-fruits/"><img src="/assets/icons/falling-fruits-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Falling Fruits</b><i>Puzzle & brain</i></span></a><a href="/game/jewel-blocks/"><img src="/assets/icons/jewel-blocks-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Jewel Blocks</b><i>Puzzle & brain</i></span></a><a href="/game/super-candy-jewels/"><img src="/assets/icons/super-candy-jewels-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Super Candy Jewels</b><i>Puzzle & brain</i></span></a><a href="/game/princess-rescue-fruit-connect/"><img src="/assets/icons/princess-rescue-fruit-connect-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Princess Rescue Fruit Connect</b><i>Puzzle & brain</i></span></a><a href="/game/underwater/"><img src="/assets/icons/underwater-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Underwater Adventures: Match 3</b><i>Puzzle & brain</i></span></a><a href="/game/tiny-tomb/"><img src="/assets/icons/tiny-tomb-120.webp" alt="" width="38" height="38" loading="lazy"><span><b>Tiny Tomb</b><i>Puzzle & brain</i></span></a></div><div class="article">
 <h2 class="sec">What Draw The Path - Puzzle is</h2>
 <p>A drawing puzzle with a rolling ball in it. Each level hands you a ball, a cup and a budget of lines, and the only thing you can do is draw: the ball then follows what you drew and either lands in the cup or misses.</p>
 <p>The publisher's tags are drawing, brain, addictive, puzzle and ball, and the mix is fair. There is no clock and no dexterity test, only the shape of the line you draw.</p>
