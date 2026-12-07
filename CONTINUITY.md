@@ -104,6 +104,37 @@ Before pushing a reshape, prove it: run it into a copy of the tree, then compare
 the live tree. Pages that should not change must differ only in the build tag, or in the
 list of neighbouring games at the foot of a game page when the catalogue grew.
 
+## The game frame: one sizing rule
+
+The owner's rule, 8 December 2026: opening a game goes straight into the full-viewport layout with
+no tap and no chrome of ours around the frame. The fullscreen button is an extra that removes the
+browser's own bar where the API exists; it is never what makes the layout work, and where the API is
+missing or refused the page looks identical.
+
+How that is implemented, and the only way it should be implemented:
+
+- The stage is the whole viewport: top 0, width 100%, height written from `window.innerHeight` by
+  the page script. `100dvh` is the first choice in CSS, but the number is the guarantee, because an
+  Android browser older than dvh support ignores it and the stage falls back to the card's height.
+- The frame's size is written in exactly one place, the page script: width = min(stage width,
+  stage height x ratio), height = width / ratio, centred. The ratio is the playing ratio the player
+  reports, never the poster's own size. Re-measure on resize and on orientation change.
+- No card padding, no card width cap, no bar that eats height: the bar overlays the frame.
+- The game itself still starts from its own play control. Filling the screen on open is the layout;
+  starting the game is a separate gesture, and the provider may count a play on its own signal.
+- The way out is a Close control that is always visible, and it returns the page to its normal
+  layout. Opening the player pushes a history entry and popstate closes it, so the phone's back
+  gesture closes the player instead of leaving the site.
+
+Measured before this rule was applied, stage / frame, no button press:
+
+    landscape game  390x844   364x301 / 364x242      landscape game  844x390   420x319 / 420x279
+    landscape game  1280x800  864x575 / 864x575      portrait game   390x844   364x455 / 364x455
+    portrait game   844x390   182x63  / 0x0          portrait game   1280x800  418x520 / 416x520
+
+The 0x0 is the cover variant of the card hiding the frame, which is why a portrait game on a
+landscape phone had no playfield at all.
+
 ## Replacing a tile
 
 Every tile is `<slug>-120.v2.webp` and `<slug>-240.v2.webp`, referenced from the pages and
