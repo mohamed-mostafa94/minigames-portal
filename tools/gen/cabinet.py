@@ -42,6 +42,7 @@ CARD = """
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .icard:focus-visible img{outline:2px solid var(--line-strong);outline-offset:2px}
 .gcard img,.tile img{border-radius:var(--r-art)}
+.stage .bar-pill{display:flex;align-items:center;gap:10px;min-width:0;flex:1 1 auto}
 /* the size badge measured nothing: 388K of shared engine on the three cards that had it.
    Killed at the component level so no page, present or future, can bring it back. */
 .sz{display:none !important}
@@ -66,8 +67,11 @@ BAND = """
     aspect-ratio:var(--gpos);margin:0 auto;max-width:100%;background:transparent}
   .stage.band .stage-frame iframe{position:absolute;inset:0;width:100%;height:100%}
   .stage.band .poster{position:absolute;inset:0}
-  body:has(.layout) .stage.band .stage-bar{position:absolute;left:16px;top:10px;z-index:4;border:0;
-    background:rgb(27 20 64 / .86);border-radius:var(--r-pill);padding:8px 12px;gap:8px;max-width:calc(100% - 150px)}
+  .stage.band .stage-bar{position:static;display:contents}
+  .stage.band .bar-pill{position:absolute;left:16px;top:10px;z-index:4;display:flex;align-items:center;gap:8px;
+    background:rgb(27 20 64 / .86);border-radius:var(--r-pill);padding:8px 12px;max-width:calc(100% - 170px);
+    min-width:0}
+  .stage.band .bar-pill .stage-title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .stage.band .stage-bar .stage-title{font-size:var(--fs-sub);font-weight:var(--fw-heading)}
   .stage.band .expand-btn{position:absolute;right:16px;top:10px;z-index:4;display:inline-flex;align-items:center;
     border:0;background:rgb(27 20 64 / .86);border-radius:var(--r-pill);padding:8px 14px;
@@ -136,6 +140,15 @@ def band_markup(html):
 SZ = re.compile(r'<span class="sz"[^>]*>.*?</span>\n?', re.S)
 
 
+PILL = re.compile(r'(<span class="chip">[^<]*</span>\s*<h2 class="stage-title">[^<]*</h2>)')
+
+
+def wrap_pill(html):
+    if 'class="bar-pill"' in html:
+        return html
+    return PILL.sub(lambda m: '<span class="bar-pill">' + m.group(1) + "</span>", html, count=1)
+
+
 def strip_sz(html):
     return SZ.sub("", html)
 
@@ -161,7 +174,7 @@ def main():
         if new != html:
             link += 1
         if "game" in rel.parts:
-            newer = band_markup(new)
+            newer = wrap_pill(band_markup(new))
             if newer != new:
                 band += 1
             new = newer

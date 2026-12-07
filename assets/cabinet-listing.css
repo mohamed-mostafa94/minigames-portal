@@ -1,0 +1,27 @@
+/* 2. the listing: count line, chip row, attribute line, empty state */
+.count-line{font-size:var(--fs-label);font-weight:var(--fw-ui);color:var(--muted);margin:6px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:var(--gap-chip);margin:14px 0 0}
+.chip-l{font:inherit;font-size:var(--fs-card);font-weight:var(--fw-ui);padding:8px 14px;border-radius:var(--r-pill);
+  border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;min-height:var(--touch);
+  display:inline-flex;align-items:center}
+.chip-l:hover{border-color:var(--line-strong)}
+.chip-l[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.attrline{display:flex;flex-wrap:wrap;gap:var(--gap-chip);margin:8px 0 0}
+.attr-toggle{font:inherit;font-size:var(--fs-card);font-weight:var(--fw-ui);padding:8px 14px;border-radius:var(--r-pill);
+  border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;min-height:var(--touch);
+  display:inline-flex;align-items:center}
+.attr-toggle[aria-pressed="true"]{background:var(--raised);border-color:var(--line-strong)}
+.empty{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-panel);
+  padding:var(--s5);font-size:var(--fs-body);color:var(--text);margin:var(--s4) 0 0}
+.igrid{margin-top:var(--s5)}
+.icard[hidden]{display:none}
+/* 5. home: the page title is the loudest thing again, the featured name steps down,
+   and each shelf heading carries a count that matches its own tiles */
+.pageh1{font-size:var(--fs-title);font-weight:var(--fw-title);line-height:1.15;letter-spacing:-.4px}
+.hero h2{font-size:var(--fs-section);letter-spacing:-.3px}
+.shelf{margin:0 0 var(--s6)}
+.shelf-h{margin:var(--shelf-head-top) 0 var(--shelf-head-bottom)}
+.shelf-h h2{font-size:var(--fs-section);font-weight:var(--fw-heading);letter-spacing:-.3px}
+.shelf-count{font-size:var(--fs-label);font-weight:var(--fw-ui);color:var(--muted);margin-inline-start:6px}
+.ends{margin:var(--s5) 0 var(--s6)}
+.ends .pill{background:var(--accent);color:var(--accent-ink);font-weight:var(--fw-title)}
