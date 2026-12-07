@@ -332,6 +332,23 @@ SPECS = {
         control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
         control2=("Tap a tube to lift its top ball, tap another to drop it", "المس أنبوباً لترفع كرته العليا، والمس آخر لتنزلها", "Touchez un tube pour lever sa bille du dessus, touchez-en un autre pour la poser"),
     ),
+    "house-design-match-3": dict(
+        title="House Design Match 3",
+        alt="house design match 3",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://play.gamepix.com/house-design-match-3/embed?sid=99N79",
+        w=480, h=320,
+        poster=(800, 533),
+        fig=('House Design Match 3 level 1: a seven by seven board of orange waffles, blue buckets, green cubes, red hearts and yellow popcorn bags, with a green gem in the top row and a gold striped piece in the bottom row, over a blurred living room with a sofa on the left and shelves on the right, a white card on the left holding two stars around a 1, a moves badge reading 13 and a waffle with 7 beside it, a second card on the right with a green and purple double arrow carrying an x2 badge and four grey tool buttons, and a blue gear in the bottom left corner',
+             'House Design Match 3 المرحلة 1: لوح من سبعة في سبعة فيه وافل برتقالي ودلاء زرقاء ومكعّبات خضراء وقلوب حمراء وأكياس فشار صفراء، وجوهرة خضراء في الصفّ الأعلى وقطعة ذهبية مخطّطة في الصفّ الأسفل، فوق غرفة جلوس ضبابية فيها أريكة على اليسار ورفوف على اليمين، وبطاقة بيضاء على اليسار فيها نجمتان حول 1 وشارة حركات تقرأ 13 ووافلة بجانبها 7، وبطاقة ثانية على اليمين فيها سهم مزدوج أخضر وبنفسجي عليه شارة x2 وأربعة أزرار رمادية، وترس أزرق في الركن الأسفل الأيسر',
+             "House Design Match 3 niveau 1 : un plateau de sept sur sept de gaufres orange, de seaux bleus, de cubes verts, de cœurs rouges et de sacs de pop-corn jaunes, avec une gemme verte sur la rangée du haut et une pièce dorée rayée sur celle du bas, sur un salon flou avec un canapé à gauche et des étagères à droite, une carte blanche à gauche portant deux étoiles autour d'un 1, un badge de coups affichant 13 et une gaufre avec un 7 à côté, une seconde carte à droite avec une double flèche verte et violette portant un badge x2 et quatre boutons gris, et un engrenage bleu dans le coin inférieur gauche"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Swap two neighbouring pieces to make a line of three", "بدّل قطعتين متجاورتين لتكوين صفّ من ثلاث", "Échangez deux pièces voisines pour former une ligne de trois"),
+    ),
 }
 
 def lang_of(lang):

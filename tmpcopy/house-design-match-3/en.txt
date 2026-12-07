@@ -1,0 +1,50 @@
+==TITLE
+House Design Match 3: Play Free Online
+==DESC
+Play House Design Match 3 free in your browser, no download. Match waffles and hearts across a seven by seven board, spend the moves on the target, and furnish a room as the levels come.
+==LEDE
+A seven by seven board of waffles, buckets and hearts, a moves counter that starts at fifteen, and a room behind it that fills up as you play. Clear the pieces, hit the target, and the room gets its furniture.
+==ALT
+house design match 3
+==ARTICLE
+<h2 class="sec">What House Design Match 3 is</h2>
+<p>House Design Match 3 is a match three puzzle with a decorating game behind it. The board sits in the middle of the screen, the pieces are kitchen things, and the rooms of a house are the reward for clearing the levels.</p>
+<p>The provider lists it as match three, addictive and puzzle, which is accurate on all three counts. What the frame adds is the reason to keep going: the room is already there, blurred behind the board, waiting for the pieces to be cleared.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is landscape. A blurred living room fills the background, with a sofa on the left, shelves and a lamp on the right, and a pale floor running across the bottom.</p>
+<p>The board is a square of seven columns by seven rows on a dark blue field, and the pieces on it are orange waffles, blue buckets, green cubes, red hearts and yellow bags of popcorn. Two pieces stand out from the rest: a green gem in the top row, and a gold striped piece in the bottom row.</p>
+<p>The left side of the screen holds a tall white card. Two small stars sit at the top with a 1 between them, under them a moves badge showing 13, and below that a waffle with a 7 beside it. On the right there is another tall card with a green and purple double arrow carrying a small x2 badge, and four round grey tool buttons under it. A blue gear sits in the bottom left corner.</p>
+<h2 class="sec">Before the board: the tutorial and Skip</h2>
+<p>The level does not open on a playable board. A full screen tutorial overlay comes up first and takes every tap until it is dismissed, so the board behind it is there to look at rather than to touch.</p>
+<p>The way past it is the Skip button at the top right of the overlay. Until that is tapped, nothing on the board moves, and it is worth knowing before the first swap is attempted: a tap that seems to do nothing is a tap the overlay swallowed.</p>
+<h2 class="sec">How a move works</h2>
+<p>You swap two neighbouring pieces and, if the swap makes a line of three or more of the same kind, the line clears. In the frame the board has been played twice: the moves badge reads 13 and the waffle count is down to 7, so two swaps have gone in.</p>
+<p>A clear can cascade. The provider's board is built so that the pieces that fall in can complete another line, and the frame shows a crown piece on the board, which is what a long chain leaves behind.</p>
+<h2 class="sec">The waffle target and the moves</h2>
+<p>Two numbers run the level. The moves badge on the left is the budget, and it starts at fifteen. The waffle with a number beside it in the white card is the target: the frame shows 7 left to clear, from a level that opened with 12.</p>
+<p>So the level is not about clearing the board. It is about clearing one kind of piece within a fixed number of swaps, which is why the first swap took three waffles at once with a cascade and the second took two.</p>
+<h2 class="sec">The room and the sofa</h2>
+<p>Before the first level there is an intro, and the intro asks you to furnish the room. The frame's session picked the Sofa for 300 coins, which took the balance from 350 to 50, and the sofa appeared with a checkmark and a new room opened behind it.</p>
+<p>That is the shape of the game around the board. The matching pays for the decorating, the decorating opens rooms, and the board is the part you actually play. The coins are the bridge between the two.</p>
+<p>The rooms are the long game: each one opens as the one before it is furnished, and the board is the same board in every one of them.</p>
+<h2 class="sec">The side panel tools</h2>
+<p>The right hand card holds the help. A green and purple double arrow at the top carries a small x2 badge, and under it sit four round grey buttons drawn with a star, a fan, a cylinder and a ball.</p>
+<p>They are the tools a match three usually carries: something to change a piece, something to clear a row, something to break a block. In the frame all four are greyed, which is the game saying they are not available on this board yet.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and the provider lists it as landscape. On a phone it is best held sideways, where the board fills the middle and the two side cards fit at the edges. On a desktop it sits in the middle of the window with the room visible around it.</p>
+<p>The only input is a swap between two neighbouring pieces, so a swipe and a click do the same job. There is no gesture to learn and nothing to hold.</p>
+<h2 class="sec">Doing well</h2>
+<p>Count the target before the first swap. Twelve waffles in fifteen moves is a level that wants the cascades, not the single lines, and the difference is whether the swap you pick puts two waffles next to each other or three.</p>
+<p>Work the bottom of the board. A clear low down drops more pieces than a clear at the top, and more falling pieces mean more chances at the chain that clears four or five at once.</p>
+<p>Watch the moves rather than the pieces. The target only counts waffles, and the budget only goes down, so a swap that clears a lot of hearts and no waffles is a swap spent.</p>
+<p>And leave the two side cards alone until the board asks for them. They are the tools for a board that has stopped moving, not for one that is still handing out cascades.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a match three with a reason to keep clearing. The decorating layer gives the levels somewhere to lead, and the board itself is a clean seven by seven with big readable pieces.</p>
+<p>It also suits a short session. A level is fifteen moves, the target is on the screen the whole time, and there is nothing to install and no account to make.</p>
+==FAQ
+<details><summary>Is House Design Match 3 free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Swap two neighbouring pieces to make a line of three or more of the same kind, and the line clears. Clear the target kind of piece before the moves run out.</p></details>
+<details><summary>Why does the board not respond at first?</summary><p>A full screen tutorial overlay covers the level until it is dismissed, and it takes every tap while it is up. Tap Skip at the top right of the overlay and the board becomes playable.</p></details>
+<details><summary>What are the two numbers on the left?</summary><p>The moves badge is the swaps you have left, and it starts at fifteen. The waffle with a number beside it is the target, so 7 in the frame means seven waffles still to clear.</p></details>
+<details><summary>What do the coins do?</summary><p>They buy the furniture. In the frame's session a Sofa cost 300 coins and took the balance from 350 to 50, and the room opened once it was placed.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is built for desktop, mobile and tablet browsers and listed as landscape, so a phone is best held sideways. A swap is a swipe or a click.</p></details>
