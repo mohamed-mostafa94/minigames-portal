@@ -37,6 +37,20 @@ SPECS = {
         control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
         control2=("Click a ring to turn it, drag to turn it either way", "اضغط الحلقة لتدويرها، واسحب لتدويرها في الاتجاهين", "Cliquez une bague pour la tourner, faites glisser pour la tourner dans les deux sens"),
     ),
+    "erase-the-extra-part": dict(
+        title="Erase the Extra Part",
+        alt="erase the extra part",
+        category="Puzzle & Brain",
+        embed="https://html5.gamemonetize.co/40j98jc2cyizwzevhlf25l92mcaoa8z4/",
+        w=800, h=600,
+        poster=(960, 720),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Drag across the part you want to erase", "اسحب على الجزء الذي تريد محوه", "Faites glisser sur la partie à effacer"),
+    ),
 }
 
 def lang_of(lang):
