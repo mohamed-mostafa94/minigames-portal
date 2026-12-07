@@ -18,7 +18,7 @@ house design match 3
 <p>Le niveau ne s'ouvre pas sur un plateau jouable. Un tutoriel plein écran se présente d'abord et prend tous les touchers jusqu'à ce qu'il soit écarté, donc le plateau derrière est là pour être regardé plutôt que touché.</p>
 <p>On en sort par le bouton Skip en haut à droite du tutoriel. Tant qu'il n'est pas touché, rien ne bouge sur le plateau, et il vaut mieux le savoir avant le premier échange : un toucher qui semble ne rien faire est un toucher que l'écran a avalé.</p>
 <h2 class="sec">Comment se fait un coup</h2>
-<p>Vous échangez deux pièces voisines et, si l'échange forme une ligne de trois pièces identiques ou plus, la ligne disparaît. Dans le cadre, le plateau a été joué deux fois : le badge de coups affiche 13 et le compte de gaufres est descendu à 7, donc deux échanges sont partis.</p>
+
 <p>Un retrait peut enchaîner. Le plateau du fournisseur est fait pour que les pièces qui tombent complètent une autre ligne, et le cadre montre une pièce en forme de couronne, ce que laisse une longue chaîne.</p>
 <h2 class="sec">L'objectif de gaufres et les coups</h2>
 <p>Deux nombres mènent un niveau : un budget de coups et un objectif à dégager. Ils se tiennent sur les cartes latérales que le jeu affiche sur un écran large, et ces cartes sortent de ce cadrage : le plateau est donc ce que l'image donne à lire.</p>

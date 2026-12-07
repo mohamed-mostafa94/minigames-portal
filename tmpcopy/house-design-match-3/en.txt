@@ -18,7 +18,7 @@ house design match 3
 <p>The level does not open on a playable board. A full screen tutorial overlay comes up first and takes every tap until it is dismissed, so the board behind it is there to look at rather than to touch.</p>
 <p>The way past it is the Skip button at the top right of the overlay. Until that is tapped, nothing on the board moves, and it is worth knowing before the first swap is attempted: a tap that seems to do nothing is a tap the overlay swallowed.</p>
 <h2 class="sec">How a move works</h2>
-<p>You swap two neighbouring pieces and, if the swap makes a line of three or more of the same kind, the line clears. In the frame the board has been played twice: the moves badge reads 13 and the waffle count is down to 7, so two swaps have gone in.</p>
+
 <p>A clear can cascade. The provider's board is built so that the pieces that fall in can complete another line, and the frame shows a crown piece on the board, which is what a long chain leaves behind.</p>
 <h2 class="sec">The waffle target and the moves</h2>
 <p>Two numbers run a level: a budget of moves and a target to clear. They sit on the side cards the game shows on a wide screen, and those cards are outside this crop, so the board is what the picture gives you to read.</p>
