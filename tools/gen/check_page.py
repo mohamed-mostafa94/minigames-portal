@@ -165,6 +165,26 @@ def allowance(slug):
             return set(x.strip() for x in parts[1].split(",")), set(x.strip() for x in parts[2].split(","))
     return None, None
 
+def allowance_sources(slug):
+    """Who says each token on the row: tested, publisher, or nobody."""
+    f = ROOT / "tools" / "gen" / "control-allowance.tsv"
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if parts[0] != slug:
+            continue
+        out = {}
+        for i, which in ((6, "controls"), (7, "platform")):
+            for piece in (parts[i] if len(parts) > i else "").split(";"):
+                piece = piece.strip()
+                if "=" in piece:
+                    tok, kind = piece.split("=", 1)
+                    out[(which, tok.strip())] = kind.split(":", 1)[0].strip()
+        return out
+    return {}
+
+
 def allowance_orientation(slug):
     for line in (ROOT / "tools" / "gen" / "control-allowance.tsv").read_text(encoding="utf-8").splitlines():
         if line and not line.startswith("#") and line.split("	")[0] == slug:
@@ -310,11 +330,16 @@ def device_issues(slug, lang, s):
                        % (rel, ",".join(sorted(outside)), sent[:110]))
         if not has_ctrl and any(w in low for w in INPUT_PROSE[lang]):
             bad.append("%s: input claim with no Controls row (%r)" % (rel, sent[:110]))
-    for t in row_tokens - rec_p:
-        bad.append("%s: Platform row claims %r, the record does not allow it" % (rel, t))
+    src = allowance_sources(slug)
+    for t in row_tokens:
+        kind = src.get(("platform", t))
+        if t not in rec_p or kind not in ("tested", "publisher"):
+            bad.append("%s: Platform row claims %r with nothing behind it" % (rel, t))
     ctrl = re.findall(r'<div class="ctrl"><span>[^<]*</span><span>(.*?)</span></div>', s)
-    for t in tokens(" ".join(ctrl), CONTROL_WORDS) - rec_c:
-        bad.append("%s: Controls row claims %r, the record does not allow it" % (rel, t))
+    for t in tokens(" ".join(ctrl), CONTROL_WORDS):
+        kind = src.get(("controls", t))
+        if t not in rec_c or kind not in ("tested", "publisher"):
+            bad.append("%s: Controls row claims %r with nothing behind it" % (rel, t))
     return bad
 
 

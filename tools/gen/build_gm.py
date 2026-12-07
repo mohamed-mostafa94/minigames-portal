@@ -646,6 +646,9 @@ CONTROL_NAME = {"finger": ("Finger", "إصبع", "Doigt"),
                 "mouse": ("Mouse", "فأرة", "Souris"),
                 "arrows": ("Arrow keys", "أسهم لوحة المفاتيح", "Flèches du clavier"),
                 "keyboard": ("Keyboard", "لوحة مفاتيح", "Clavier")}
+DEVICE_PLURAL = {"mobile": ("phones", "الهاتف", "téléphones"),
+                "tablet": ("tablets", "الجهاز اللوحي", "tablettes"),
+                "desktop": ("computers", "الحاسب", "ordinateurs")}
 DEVICE_PHRASE = {"mobile": ("a phone", "هاتف", "un téléphone"),
                  "tablet": ("a tablet", "جهاز لوحي", "une tablette"),
                  "desktop": ("a computer", "حاسب", "un ordinateur")}
@@ -659,10 +662,21 @@ def allowance_record(slug):
 
     def toks(i):
         return [x.strip() for x in (parts[i] if len(parts) > i else "").split(",") if x.strip()]
+    def srcmap(i):
+        """token=kind:detail; token=kind:detail -> {token: kind}"""
+        out = {}
+        for piece in (parts[i] if len(parts) > i else "").split(";"):
+            piece = piece.strip()
+            if not piece or "=" not in piece:
+                continue
+            tok, kind = piece.split("=", 1)
+            out[tok.strip()] = kind.split(":", 1)[0].strip()
+        return out
     return {"controls": toks(1), "platform": toks(2),
             "caption": parts[3].strip() if len(parts) > 3 and parts[3].strip() else "phone",
             "orientation": parts[4].strip() if len(parts) > 4 and parts[4].strip() else "portrait",
-            "source": parts[5].strip() if len(parts) > 5 else ""}
+            "source": parts[5].strip() if len(parts) > 5 else "",
+            "controls_src": srcmap(6), "platform_src": srcmap(7)}
 
 
 def _join(items, li):
@@ -676,11 +690,19 @@ def _join(items, li):
 
 
 def platform_label(rec, li):
-    """The Platform row. A record with no device says Browser and names none."""
+    """The Platform row. A record with no device says Browser and names none.
+
+    A device we tested is stated plainly. A device only the publisher lists is
+    attributed, in the page's own voice, so the row never sounds like a disclaimer.
+    """
     devs = [d for d in DEVICE_ORDER if d in rec["platform"]]
     if not devs:
         return ("Browser", "المتصفّح", "Navigateur")[li]
-    return ("Browser – ", "المتصفّح – ", "Navigateur – ")[li] + _join([DEVICE_NAME[d][li] for d in devs], li)
+    head = ("Browser – ", "المتصفّح – ", "Navigateur – ")[li]
+    body = head + _join([DEVICE_NAME[d][li] for d in devs], li)
+    if "publisher" in {rec["platform_src"].get(d, "") for d in devs}:
+        body += (", as the publisher lists it", "، كما تذكره الجهة الناشرة", ", comme l'indique l'éditeur")[li]
+    return body
 
 
 def controls_label(rec, li):
@@ -692,14 +714,28 @@ def controls_label(rec, li):
 
 
 def device_sentence(rec, li):
-    """At most one device sentence, and only when the record carries a device."""
+    """At most one device sentence. Tested is stated plainly; publisher is attributed."""
     devs = [d for d in DEVICE_ORDER if d in rec["platform"]]
     if not devs:
         return ""
-    body = _join([DEVICE_PHRASE[d][li] for d in devs], li)
-    return ("Plays in the browser on %s." % body,
-            "تعمل في المتصفّح على %s." % body,
-            "Se joue dans le navigateur sur %s." % body)[li]
+    tested = [d for d in devs if rec["platform_src"].get(d) == "tested"]
+    listed = [d for d in devs if rec["platform_src"].get(d) != "tested"]
+    if tested and not listed:
+        body = _join([DEVICE_PHRASE[d][li] for d in devs], li)
+        return ("Plays in the browser on %s." % body,
+                "تعمل في المتصفّح على %s." % body,
+                "Se joue dans le navigateur sur %s." % body)[li]
+    if tested and listed:
+        t = _join([DEVICE_PHRASE[d][li] for d in tested], li)
+        l = _join([DEVICE_PHRASE[d][li] for d in listed], li)
+        pl = _join([DEVICE_PLURAL[d][li] for d in listed], li)
+        return ("Tested on %s; the publisher also lists %s." % (t, pl),
+                "جُرّبت على %s، وتذكر الجهة الناشرة %s كذلك." % (t, pl),
+                "Testé sur %s ; l'éditeur indique aussi %s." % (t, pl))[li]
+    body = _join([DEVICE_PLURAL[d][li] for d in devs], li)
+    return ("The publisher lists it for %s." % body,
+            "تذكر الجهة الناشرة أنها تعمل على %s." % body,
+            "L'éditeur l'indique pour %s." % body)[li]
 
 
 def icon_for(text):
