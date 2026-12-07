@@ -1,0 +1,165 @@
+# boxgames.online: what this is and how to keep it running
+
+Written 7 December 2026 so that someone who has never seen this repository can pick it up
+cold. It describes the site as built, not as planned.
+
+## What the site is
+
+A static site. No server process, no database, no login, no admin panel. Every page is an
+HTML file in this repository, and the host serves those files as they are. The only
+JavaScript that matters is the one that swaps a poster for the game's iframe when a
+visitor presses play.
+
+Three languages, one set of pages each:
+
+    /            English, at the root
+    /ar/         Arabic
+    /fr/         French
+
+`/en/...` does not exist as a separate tree; it redirects to the root, and `_redirects`
+holds that rule.
+
+The games themselves are not ours. Each page embeds a game published by GamePix through
+the wrapper at `play-ext/`, which takes the game's own URL, the declared frame size and the
+language as query parameters. A page is a description of a game plus a frame that loads it.
+
+## The tree
+
+    index.html, games/, category/, search/, about/, faq/, terms/, privacy/, 404.html
+        the site's own pages, English at the root
+    ar/... fr/...
+        the same pages in the other two languages
+    game/<slug>/index.html
+        one game page per game, English. ar/game/<slug>/, fr/game/<slug>/ are its twins
+    assets/shots/<slug>-1-v1.webp
+        the poster: one real frame of the game, captured at the game's own aspect
+    assets/icons/<slug>-120.webp, -240.webp
+        the small tile icons
+    assets/og/<slug>.jpg
+        the 1200x630 share card
+    assets/cards/<slug>-400.webp
+        the card used in grids
+    play-ext/
+        the wrapper that hosts a game's iframe
+    tools/gen/
+        every generator, and the data they read
+    tmpcopy/<slug>/en.txt, ar.txt, fr.txt
+        the written copy for one game, one file per language
+    catalogue.json (in tools/gen/)
+        the list of every published game with its category and its h1 per language
+
+`_headers`, `_redirects`, `robots.txt`, `ads.txt`, `site.webmanifest` and the three
+sitemaps are part of the deployment, not decoration. `ads.txt` carries a three-line
+GameMonetize block that must not be lost if the file is ever regenerated.
+
+## The generators, and what each one owns
+
+    tools/gen/build_gm.py <slug>
+        Creates a new game page in all three languages from a spec plus tmpcopy.
+        The spec holds the game's real name, its embed URL, the frame's declared size,
+        the poster's real pixel size, a description of the poster in three languages,
+        and the facts shown in the page's info card. It refuses to build when the poster
+        is missing, when the frame aspect disagrees with the spec, or when the game has
+        no explicit pass in game-verdicts.tsv.
+    tools/gen/b2.py
+        Reshapes the whole site into the current template: the home page, the category
+        pages, the games index, search, 404 and every game page, in all three languages.
+        It reads the pages it reshapes from a git commit, never from the working tree.
+        See "the source-commit rule" below.
+    tools/gen/make_cards.py
+        Builds the grid cards from each poster.
+    tools/gen/og_cards.py
+        Points every page's share tags at its card. It must run after b2, which strips
+        those tags.
+    tools/gen/make_sitemaps.py
+        Rebuilds the sitemaps from the pages that exist.
+    tools/gen/stamp_build.py <content sha>
+        Writes the build tag every page carries, so the served build can be identified.
+    tools/gen/catalogue.json
+        Not a generator: the list every count on the site is computed from. If a game is
+        not in it, it is not on the site, however many files exist.
+
+Three small data files decide what a page is allowed to claim:
+
+    game-verdicts.tsv       pass, hold or drop per game. Only pass may be built.
+    control-allowance.tsv   which inputs and devices a page may name, and whether the
+                            game is portrait or landscape
+    coldload-gate.tsv       a log of cold-load checks, not a gate
+
+## The source-commit rule
+
+b2 reshapes pages in place, so a page it has already reshaped cannot be read again: the
+markers it looks for are gone. That is why it reads from a named commit (SRC) instead of
+the working tree. Its source must be in the older page shape, with `<p class="lede">` in
+the page.
+
+As of 7 December 2026 the resolver in b2 tries a chain of commits and takes the first
+version of each path that still has the old shape, and stops the build naming the path if
+none does. If that chain is ever emptied, the fix is to restore the old-shape pages from
+commit 986afcf rather than to point SRC at a newer commit.
+
+Before pushing a reshape, prove it: run it into a copy of the tree, then compare against
+the live tree. Pages that should not change must differ only in the build tag, or in the
+list of neighbouring games at the foot of a game page when the catalogue grew.
+
+## Adding a game, end to end
+
+1. Check the game's embed URL against the GamePix feed record, not against a supplied
+   file: a slug in a spec file can be wrong and only the live frame proves it.
+2. Capture a poster: one real frame of the game running, at the game's own aspect, with
+   no consent overlay, no store panel, no pointer and no focus ring. Dismissing the
+   game's own splash to get the frame is fine; keep a note that you did.
+3. Put the poster in `assets/shots/`, then build the icons and cards.
+4. Write the three copy files in `tmpcopy/<slug>/`. Every line must be true of the frame
+   or of the publisher's own record. Do not invent a player count, a control scheme, a
+   date or a rating. Where the publisher says nothing, say that.
+5. Add the spec entry and the three rows to the gate files, then run
+   `python3 tools/gen/build_gm.py <slug>`.
+6. Add the game to `tools/gen/catalogue.json`, with its h1 per language matching the
+   page it was just built from.
+7. Run the reshape, the cards, the sitemaps, then deploy.
+
+## Deploying, and rolling back
+
+The host is Cloudflare Pages. A deploy is an upload of `deploy.zip` through the project's
+dashboard, and it can be done by hand by anyone with access to that Cloudflare account:
+
+1. Open the project's Create deployment form and confirm it is set to Production. The
+   form defaults to Production and its Preview radio has been seen to accept a click
+   without changing the target, so read the form's state rather than trusting the click.
+2. Upload `deploy.zip` from the commit you mean to serve.
+3. Verify what is actually served, not the dashboard's success page:
+
+       curl -s https://boxgames.online/ | grep -o 'name="build" content="[0-9a-f]*"'
+
+   The tag names the content commit. Check a game page too, and the sitemap count when
+   pages were added.
+
+To roll back, redeploy the `deploy.zip` attached to an earlier deploy commit:
+
+    https://raw.githubusercontent.com/<owner>/<repo>/<deploy sha>/deploy.zip
+
+## What a machine needs
+
+Python 3 with Pillow, git, and a Chromium build for poster capture. Nothing else. The
+generators run from the repository root and write into it.
+
+## What stays manual, and why
+
+The poster: a real browser, a real frame, and someone deciding the frame is clean. Four
+of the games picked on 7 December could not be captured cleanly because their own welcome
+and reward cards ignored a synthetic click.
+
+The copy: Arabic and French are written, not translated from the English by machine. A
+page whose Arabic reads like translated English is worse than no page.
+
+The gates: whether a game responds to touch, whether it needs a keyboard, whether it is
+worth publishing at all. These are recorded decisions, not settings.
+
+## Accounts
+
+The domain is registered with Name.com and its DNS runs on Cloudflare. The code lives in
+the GitHub repository `mohamed-mostafa94/minigames-portal`. The Cloudflare account holds
+the Pages project that serves the site. Whoever holds those three accounts holds the site:
+no part of it is regenerated anywhere else, and there is no second copy that goes live on
+its own.
