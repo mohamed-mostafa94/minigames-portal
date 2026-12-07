@@ -232,6 +232,7 @@ a{color:inherit;text-decoration:none}
  .b2-gcard.b2-gcard-narrow .stage{width:min(100%,calc((72vh - 56px) * var(--gcardr,1) + 2px));max-width:100%}
  body:has(>.homefoot){display:flex;flex-direction:column;min-height:100dvh}
  body:has(>.homefoot)>.homefoot{margin-top:auto}
+ @media(min-width:760px) and (max-width:960px){.b2-g{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
  .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
  .b2-glede{padding:8px 24px 0;margin:0 auto}
  .b2-fx{grid-template-columns:repeat(5,minmax(0,1fr));margin:12px auto 0;max-width:70ch}
