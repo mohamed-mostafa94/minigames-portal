@@ -342,12 +342,21 @@ def lede(s):
     return m.group(0) if m else ""
 
 
+# alt text that described the wrong picture: jewel-blocks counts 8 by 8 and underwater 7 by 7
+TEXT_FIXES = [
+    ("a dark stone grid seven squares wide", "a dark stone grid eight squares wide"),
+    ("an eight-wide grid of green turtles", "a seven-wide grid of green turtles"),
+]
+
+
 def write_out(path, s):
     if NOINDEX and path.endswith(".html"):
         s = re.sub(r'<meta name="robots" content="[^"]*">',
                    '<meta name="robots" content="noindex,nofollow">', s, count=1)
     if path.endswith('.html'):
         for _old, _new in TAB_ICONS:
+            s = s.replace(_old, _new)
+        for _old, _new in TEXT_FIXES:
             s = s.replace(_old, _new)
     if path.endswith('.html'):
         s = s.replace('site.25be5ea169.js"', 'site.25be5ea169.js?v=2"')
@@ -411,11 +420,10 @@ def build_cat(lang, cat):
                % (len(games), t["games"], t["install"],
                   "/games/" if lang == "en" else "/%s/games/" % lang, t["all"]))
     intro = lede(s)
-    # the puzzle shelf intro claimed every game page lists keyboard controls, which 101 of the
-    # 144 English pages never do; rather than invent copy for the other 33 shelves, the puzzle
-    # trio publishes no intro at all (owner's decision, 7 Dec)
-    if intro and cat != "puzzle":
-        out.append(intro.replace('class="lede"', 'class="b2-intro"'))
+    # no category shelf publishes an intro: the one that existed claimed every game page lists
+    # keyboard controls, which 101 of the 144 English pages never do, and the owner chose to
+    # delete the block everywhere rather than write new copy for the other shelves (7 Dec)
+    del intro
     out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(games)))
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
     write_out(path, "".join(out))
