@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head><!--BOXGUARD--><script>if(!/[?&]g=/.test(location.search)){location.replace("/games/");}</script>
 <meta charset="utf-8">
-<meta name="build" content="86456bc6c">
+<meta name="build" content="89380841e">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
 <title>بوكس جيمز</title>
 <style>
@@ -184,6 +184,8 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 		if (mode === 'hidden') {
 			statusOverlay.remove();
 			initializing = false;
+			// the engine is running and drawing: the portal can take its loading backdrop away
+			try { parent.postMessage({ bg: 'ready' }, '*'); } catch (e) {}
 			return;
 		}
 		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';

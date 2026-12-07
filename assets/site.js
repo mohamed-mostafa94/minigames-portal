@@ -8,13 +8,17 @@
   // browser bar go away on Android Chrome. Every call is guarded: a browser that refuses, or a
   // phone that cannot lock, must leave the page exactly as it was.
   function fsEl(){ return document.fullscreenElement||document.webkitFullscreenElement||null; }
-  function requestFS(el){ try{ var f=el.requestFullscreen||el.webkitRequestFullscreen; if(!f) return; var r=f.call(el); if(r&&r.catch) r.catch(function(){}); }catch(e){} }
+  function requestFS(el){ try{ var f=el.requestFullscreen||el.webkitRequestFullscreen; if(!f) return null; var r=f.call(el); if(r&&r.catch) r.catch(function(){}); return r||null; }catch(e){ return null; } }
   function exitFS(){ try{ if(!fsEl()) return; var x=document.exitFullscreen||document.webkitExitFullscreen; if(!x) return; var r=x.call(document); if(r&&r.catch) r.catch(function(){}); }catch(e){} }
   function lockOrient(on){ try{ var so=screen.orientation; if(!so||typeof so.lock!=='function') return;
     if(on){ var r=so.lock('landscape'); if(r&&r.catch) r.catch(function(){}); }
     else if(typeof so.unlock==='function'){ so.unlock(); } }catch(e){} }
-  function landscapeGame(){ var g=parseFloat(getComputedStyle(stage).getPropertyValue('--gposr'))||0;
-    if(!g){ g=parseFloat(getComputedStyle(stage).getPropertyValue('--garr'))||1.3333; } return g>1; }
+  function landscapeGame(){ var cs=getComputedStyle(stage);
+    var gr=(cs.getPropertyValue('--gar')||'').trim().split('/');
+    var w=parseFloat(gr[0])||0, h=parseFloat(gr[1])||0;
+    if(w>0&&h>0) return (w/h)>1;
+    var g=parseFloat(cs.getPropertyValue('--gposr'))||0;
+    if(!g){ g=parseFloat(cs.getPropertyValue('--garr'))||1.3333; } return g>1; }
   var expandBtn=document.getElementById('expandBtn');
   function paintExpand(on){
     if(!expandBtn) return;
@@ -24,6 +28,35 @@
     if(txt){ if(lab){ lab.textContent=txt; } else { expandBtn.textContent=txt; } expandBtn.setAttribute('aria-label',txt); expandBtn.title=txt; }
   }
   function stageFrame(){ return stage.querySelector('.stage-frame'); }
+  // From the tap until the game paints the stage would otherwise be black. The backdrop is the game's own
+  // artwork with its name and a loading line, held until the player signals ready, the player is touched,
+  // or a cap passes. After 10s it steps back to a small strip at the bottom so a game that has already
+  // painted is never hidden behind it.
+  var loadEl=null, loadCap=0, loadSlow=0;
+  var LOAD_TXT={en:['Loading the game…','Still loading…'],ar:['جارٍ تحميل اللعبة…','ما زال التحميل جارياً…'],fr:['Chargement du jeu…','Chargement en cours…']};
+  function loadLang(){ var l=(document.documentElement.getAttribute('lang')||'en').slice(0,2).toLowerCase(); return LOAD_TXT[l]?l:'en'; }
+  function showLoad(){
+    if(!loadEl){
+      var el=document.createElement('div'); el.className='bg-load'; el.setAttribute('aria-live','polite');
+      var pbg=poster?poster.querySelector('.poster-bg'):null;
+      if(pbg){ var im=document.createElement('img'); im.className='bg-load-bg'; im.alt=''; im.src=pbg.currentSrc||pbg.src; el.appendChild(im);
+        var vl=document.createElement('div'); vl.className='bg-load-veil'; el.appendChild(vl); }
+      var box=document.createElement('div'); box.className='bg-load-box';
+      var ti=stage.querySelector('.stage-title');
+      var nm=document.createElement('p'); nm.className='bg-load-name';
+      nm.textContent=ti?ti.textContent.trim():(document.title||'').split(/[–|]/)[0].trim();
+      var ln=document.createElement('p'); ln.className='bg-load-line'; ln.textContent=LOAD_TXT[loadLang()][0];
+      var br=document.createElement('div'); br.className='bg-load-bar'; br.appendChild(document.createElement('i'));
+      box.appendChild(nm); box.appendChild(ln); box.appendChild(br); el.appendChild(box);
+      (stageFrame()||stage).appendChild(el); loadEl=el;
+    }
+    loadEl.hidden=false; document.body.classList.remove('load-slow');
+    clearTimeout(loadCap); clearTimeout(loadSlow);
+    loadSlow=setTimeout(function(){ document.body.classList.add('load-slow');
+      var l=loadEl?loadEl.querySelector('.bg-load-line'):null; if(l) l.textContent=LOAD_TXT[loadLang()][1]; },10000);
+    loadCap=setTimeout(hideLoad,20000);
+  }
+  function hideLoad(){ clearTimeout(loadCap); clearTimeout(loadSlow); document.body.classList.remove('load-slow'); if(loadEl) loadEl.hidden=true; }
   // dvh is the first choice in CSS, but an Android browser older than dvh support ignores it and the
   // stage falls back to whatever the card was. The measured number is the guarantee.
   function sizeStage(){
@@ -86,13 +119,25 @@
   function start(){
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
+    showLoad();
     fitBar();
     if(isTouch){ if(!document.body.classList.contains('playing')){ window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); } document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0);
-      if(landscapeGame()){ requestFS(stage); lockOrient(true); } }
+      // the phone's back gesture closes the player, so the tap on Play leaves a history entry behind it
+      if(!(history.state&&history.state.bgPlayer)){ try{ history.pushState({bgPlayer:1},'',location.href); }catch(e){} }
+      if(landscapeGame()){ goLandscape(); } }
     else { closeBtn.hidden=false; try{ document.documentElement.style.overflowAnchor='none'; }catch(err0){}
       [0,60,200,420].forEach(function(t){ setTimeout(deskAlign, t); }); }
     // the Close button is visible now, so measure the bar again
     fitBar(); [0,120,500].forEach(function(t){ setTimeout(fitBar,t); });
+  }
+  // screen.orientation.lock is only allowed once the document is fullscreen, so the lock waits for the
+  // fullscreen promise and tries once more after the change lands. Every step fails quietly: a phone that
+  // refuses both keeps the page exactly as it is.
+  function goLandscape(){
+    var lock=function(){ lockOrient(true); };
+    var p=requestFS(stage);
+    if(p&&p.then){ p.then(function(){ lock(); setTimeout(lock,350); }, function(){ lock(); }); }
+    else { lock(); setTimeout(lock,350); }
   }
   function deskAlign(){
     if(document.body.classList.contains('expanded')){ layoutFrame(); return; }
@@ -105,7 +150,7 @@
   function stopPlayMode(){
     if(document.body.classList.contains('expanded')) setExpanded(false);
     if(fsEl()) exitFS(); lockOrient(false);
-    document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay(); layoutFrame(); fitBar();
+    document.body.classList.remove('playing'); closeBtn.hidden=true; hideLoad(); clearOverlay(); layoutFrame(); fitBar();
     try { if(started && frame){
       try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
       setTimeout(function(){ try { frame.src='about:blank'; } catch(err3){} }, 30);
@@ -141,19 +186,17 @@
     var barIn=0; // the player's own bar lives inside the iframe, so the frame gets the whole box
     var W,H;
     var ifr=fr.querySelector('iframe');
-    var arE=(window.__gar>0)?window.__gar:garr;
-    var turnedEmbed=false; // never rotate the player iframe: touch mapping and the gamepix consent break when it is rotated
-    var portraitLandscape=!selfHosted && arE>1 && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
+    // never rotate the player iframe: touch mapping and the gamepix consent break when it is rotated, so a
+    // landscape game in a portrait window gets the prompt instead and the phone's own rotation does the work
+    var portraitLandscape=landscapeGame() && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
     if(portraitLandscape){ document.body.classList.add('rot-play'); } else { document.body.classList.remove('rot-play'); }
     fr.style.aspectRatio='none'; fr.style.flex=selfHosted?'':'0 0 auto'; // embeds get the box we compute; self-hosted keeps its own sizing
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
-      var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;
-      W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
-      // (a) a landscape embed in a portrait box gets the shape it actually paints, so the black band the
-      // provider letterboxes inside is not part of our page; what is left of the screen is our own background
-      // and the turn-your-phone strip above the stage already tells people how to get the big version.
-      if(window.__fill && !selfHosted && !portraitLandscape){ W=availW; H=availH; }
+      // While a game is running it owns the viewport: no header, no card, no bands. This is what the
+      // provider's own player does, and what the game is drawn for: it gets the whole box and the player
+      // inside sizes the game to it. The chosen ratio still rules the card the visitor lands on.
+      W=window.innerWidth; H=window.innerHeight-bh-fh-barIn;
     } else {
       var top=stage.getBoundingClientRect().top;
       var availW=Math.max(200, stage.clientWidth-2);
@@ -170,26 +213,24 @@
   }
   window.addEventListener('message', function(e){
     var d=e.data;
+    if(d && d.bg==='ready'){ hideLoad(); return; }
     if(d && d.bg==='aspect' && typeof d.a==='number' && d.a>0){ window.__gar=d.a; window.__fill=!!d.fill; overlayLayout(); }
   });
   ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){ document.addEventListener(ev, function(){
     // the phone's own way out (gesture or system button) must land the page back in its normal state
     if(!fsEl() && document.body.classList.contains('expanded')){ setExpanded(false); }
+    if(fsEl() && document.body.classList.contains('playing') && landscapeGame()){ lockOrient(true); }
   }); });
   window.addEventListener('resize', function(){ layoutFrame(); fitBar(); });
   window.addEventListener('orientationchange', function(){ setTimeout(function(){ layoutFrame(); fitBar(); },250); });
-  // The owner's rule: opening a game goes straight into the full-viewport layout, with no chrome of ours
-  // around the frame and no tap needed for that. The game itself still starts from its own play control.
-  // Close is always visible, and the phone's back gesture closes the player through the history entry
-  // pushed here instead of leaving the site.
-  function autoPlayer(){ if(document.body.classList.contains('expanded')) return;
-    document.body.classList.add('playing'); if(closeBtn) closeBtn.hidden=false; window.scrollTo(0,0);
-    try{ history.pushState({bgPlayer:1},'',location.href); }catch(e){}
-    sizeStage(); setTimeout(function(){ layoutFrame(); fitBar(); },0); }
   window.addEventListener('popstate', function(){
     if(document.body.classList.contains('playing')||document.body.classList.contains('expanded')){ stopPlayMode(); }
   });
-  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', autoPlayer); } else { autoPlayer(); }
+  // The page lands as a page: the frame is laid out at the game's own shape inside the card, and the
+  // full-viewport player opens from the Play control.
+  function firstLayout(){ layoutFrame(); fitBar(); }
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', firstLayout); } else { firstLayout(); }
+  window.addEventListener('load', firstLayout);
   fitBar(); window.addEventListener('load',fitBar); if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(fitBar); } requestAnimationFrame(fitBar);
   var playLabel=document.getElementById('playLabel'), ENGINE_KEY='bg_engine_ok';
   function engineSaved(){ try{ return localStorage.getItem(ENGINE_KEY)==='1'; }catch(e){ return false; } }

@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="86456bc6c">
+<meta name="build" content="89380841e">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
 <title>Box Games</title>
 <style>
@@ -203,7 +203,11 @@ function fit() {
   // carries the turn-your-phone strip instead of a half-black stage
   const fillPort = phone && sw <= sh && !(W > H);
   let fw, fh, aspect, fill = false;
-  if (fillLand || fillPort) { fw = sw; fh = sh; aspect = fillLand ? (tw / th) : (sw / sh); fill = true; }
+  if (q.get('nr')) {
+    // Inside the portal the stage is the viewport while a game runs, so the game gets that whole box and
+    // draws to it, the way it does on the provider's own site. No letterbox of ours around it.
+    fw = sw; fh = sh; aspect = sw / sh; fill = true;
+  } else if (fillLand || fillPort) { fw = sw; fh = sh; aspect = fillLand ? (tw / th) : (sw / sh); fill = true; }
   else {
     const s = Math.min(sw / W, sh / H);
     fw = Math.floor(W * s); fh = Math.floor(H * s); aspect = W / H;
@@ -251,6 +255,13 @@ if (!u || !/^https:\/\//.test(u)) {
     const s = document.getElementById('status'); if (s) s.remove();
     startGameLoad(); };
   frame.addEventListener('load', () => setTimeout(show, 400));
+  // The portal shows the game's artwork over the stage until the game paints. A provider player gives no
+  // paint signal, so say ready on the first touch or key press inside it, or 12s after its frame loaded:
+  // by then the player has drawn its own splash and the portal backdrop is only in the way.
+  const postReady = () => { try { parent.postMessage({ bg: 'ready' }, '*'); } catch (e) {} };
+  frame.addEventListener('load', () => { setTimeout(postReady, 12000); }, { once: true });
+  window.addEventListener('blur', () => { if (document.activeElement === frame) postReady(); });
+  window.addEventListener('pointerdown', () => setTimeout(postReady, 300), { once: true, passive: true });
   setTimeout(show, 12000); // some games never fire a clean load event
   frame.src = decodeURIComponent(u);
 }
