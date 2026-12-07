@@ -346,10 +346,42 @@ def lede(s):
 
 
 # alt text that described the wrong picture: jewel-blocks counts 8 by 8 and underwater 7 by 7
+# the game h1 named the game twice: "X online - play X free, no download". One mention plus
+# the phrase is what the page should say, in each language, so the second mention is dropped and
+# the verb takes the adverb instead.
+NAME_FIXES = [
+    (re.compile(r"([^<>]{2,120}) online – play \1 free, no download"),
+     "\\1 online – play free, no download"),
+    (re.compile(r"([^<>]{2,120}) en ligne – jouez à \1 gratuit, sans téléchargement"),
+     "\\1 en ligne – jouez gratuitement, sans téléchargement"),
+    (re.compile(r"([^<>]{2,120}) عبر الإنترنت – العب \1 مجاناً وبدون تحميل"),
+     "\\1 عبر الإنترنت – العب مجاناً وبدون تحميل"),
+]
+
+
+
+
 TEXT_FIXES = [
     ("a dark stone grid seven squares wide", "a dark stone grid eight squares wide"),
     ("an eight-wide grid of green turtles", "a seven-wide grid of green turtles"),
 ]
+
+
+def fix_h1_name(s):
+    """Drop the repeated game name from the page h1.
+
+    Applied to the h1 text only: the pattern carries a backreference, and running it over a whole
+    page costs more than the page is worth (a 90KB document took the build from seconds to minutes).
+    """
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
+    if not m:
+        return s
+    txt = m.group(1)
+    for pat, rep in NAME_FIXES:
+        fixed = pat.sub(rep, txt)
+        if fixed != txt:
+            return s[:m.start(1)] + fixed + s[m.end(1):]
+    return s
 
 
 def write_out(path, s):
@@ -361,6 +393,7 @@ def write_out(path, s):
             s = s.replace(_old, _new)
         for _old, _new in TEXT_FIXES:
             s = s.replace(_old, _new)
+        s = fix_h1_name(s)
     if path.endswith('.html'):
         s = s.replace('site.25be5ea169.js"', 'site.25be5ea169.js?v=2"')
     if path.endswith('.html') and CHIPS_JS not in s:
