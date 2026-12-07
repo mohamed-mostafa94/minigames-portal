@@ -4,3 +4,7 @@ jewel-blocks	hold	reviewer A batch 4	board renders but ignores every input, no v
 super-candy-jewels	hold	reviewer A batch 4	every level locked, arrows only light on hover, no verdict yet
 jewel-aquarium	pass	reviewer A batch 4	Match 3, played to a real move with the score changing
 sweet-candy-mania	pass	reviewer A batch 4	Match 3, played to a real move with the counter changing
+matching-donuts	drop	reviewer A batch 5	board loads but ignores every input, three swipes and a click left it pixel-identical
+jewels-mystery-match-3-puzzle	hold	reviewer A batch 5	board ignores input on a clean re-check, six real drags with MOVE stuck at 26
+explainable-minesweeper	pass	reviewer A batch 5	real input changes the board
+gemcrafter	pass	reviewer A batch 5	real input changes the board
