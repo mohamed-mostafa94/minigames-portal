@@ -1,0 +1,51 @@
+==TITLE
+Screw Puzzle Master: Play Free Online
+==DESC
+Play Screw Puzzle Master free in your browser, no download. Tap the screws out of each structure, sort them into the cases by colour, and take the whole board apart without running out of room.
+==LEDE
+A shape covered in coloured screws and a row of cases to fill. Tap the free ones, keep the colours together, and let the structure come apart a piece at a time.
+==ALT
+screw puzzle master, nuts and bolts wood screw puzzle
+==ARTICLE
+<h2 class="sec">What Screw Puzzle Master is</h2>
+<p>Screw Puzzle Master is a puzzle about taking a built thing apart. Each level shows a structure held together by nuts and bolts, and you remove them one at a time until nothing is left.</p>
+<p>The provider's framing is a job rather than a game: the parts are needed elsewhere, so they have to come off whole and be put away properly. That is the shape of the play too. Nothing is destroyed, and the pieces are not thrown away, they are sorted.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait. A home button, the word LEVEL 1 and a gear run across the top. Under them sit the cases: two blue boxes marked AD, then a blue case with three round slots and a cross badge on the third, then a green case with three empty slots. A line of five small blue dots sits below the cases.</p>
+<p>The middle of the screen is the level: a Christmas elf's head with a pink hat, a tan face and two green star eyes, and coloured screws set all over it in green, yellow, red, blue, purple and brown. Each screw head is a small cross in a circle.</p>
+<p>Three buttons along the bottom are drawn as cyan tiles with a hammer, a paintbrush and a drill on them, and each carries a small red badge.</p>
+<h2 class="sec">How a move works</h2>
+<p>You tap a screw and it leaves the board and goes into the collect row. In the frame the first slot has just taken one, so a slot that was empty now holds a green disc with a cross in it.</p>
+<p>That is the whole move. There is no dragging to line anything up and no second tap to confirm, so the game asks one question at every step: which screw, and in what order.</p>
+<h2 class="sec">The cases and the colours</h2>
+<p>The cases are the rule that makes the level a puzzle rather than a tap-through. The provider's note is that each case holds three nuts or bolts and that only those of the same colour can go into it. Complete a case and it leaves the row.</p>
+<p>So the space is not one long tray, it is a set of small ones, and each screw you take is claiming part of a case. A screw whose colour has no case open yet is the expensive one: it takes room and gives nothing back until its partners arrive.</p>
+<p>Three is also the number that makes a case worth starting. One screw of a colour is a claim on a slot, two is a plan, and three clears the case and hands the slot back.</p>
+<h2 class="sec">The board under the screws</h2>
+<p>The structure is drawn as flat pieces lying on one another, and the pieces are see-through enough to show the layers. A screw can only come out if nothing is lying over it, so the order you take them in is decided by the stack as much as by the colours.</p>
+<p>That is what makes the elf's face a real board. The hat sits over the face, the face sits over its own lower edge, and a screw at the top of the hat is free while the ones underneath it are not. Work from the outside in and the level opens up; start in the middle and the cases fill with screws you cannot place.</p>
+<h2 class="sec">The three tools</h2>
+<p>The three tiles at the bottom are the way out of a bad position. A hammer, a paintbrush and a drill, each with a small red badge on it, which is the game's way of saying they are not free.</p>
+<p>They are there for the moment a level stops moving: a colour with no case open, a case that will not complete, a screw you cannot reach. Used at the right moment, one of them turns a stuck board back into a puzzle.</p>
+<h2 class="sec">The level select</h2>
+<p>The game opens on a level select, and in the frame only level 1 is unlocked. The levels are structures rather than grids, so each one is a new object to take apart rather than the same board with a shorter clock.</p>
+<p>The dots under the cases suggest a run of short levels rather than one long one, and the level number stays on screen throughout, so there is never a question of where you are.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait. On a phone the structure fills the screen and the screws are big enough to tap with a thumb. On a desktop it sits in a tall column in the middle of the window.</p>
+<p>The only input is a tap on a screw, and the provider's own note is that the game is built around tap controls. That is why it holds up on a small screen: there is no gesture to get wrong and no precision needed beyond hitting a screw head.</p>
+<p>The order of the layers is the thing to read first. A screw at the edge of the hat is free, a screw under the brim is not, and the drawing shows the difference rather than hiding it in a rule.</p>
+<h2 class="sec">Doing well</h2>
+<p>Clear the outside before the inside. A screw with nothing over it costs one tap; a screw under a piece costs a case slot until the piece above it goes.</p>
+<p>Take colours in threes. Each case wants three of the same, so a run of the same colour in one go clears a case and gives the row its room back.</p>
+<p>Leave the tools for the stall. A board that has stopped moving is what the three tiles are for, and using one early only makes the next stall harder.</p>
+<p>A level that has stopped moving is usually one screw away from opening again, and the tool is worth more spent finding that screw than spent avoiding the search.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a puzzle with a physical shape to it. The screws are bright and countable, the pieces are flat and clear, and the whole thing reads as an object being taken apart rather than a grid being cleared.</p>
+<p>It also suits a short session. A level is a few minutes, the cases show how much room is left, and there is nothing to install, no account and no clock ticking in the corner.</p>
+==FAQ
+<details><summary>Is Screw Puzzle Master free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Tap a screw and it leaves the board and goes into the collect row. Sort the screws into the cases by colour, and take them in an order that keeps the pieces clear.</p></details>
+<details><summary>How many screws does a case hold?</summary><p>Three, and only screws of the same colour can go into one case. When a case is complete it leaves the row and the space is free again.</p></details>
+<details><summary>Why can some screws not be removed?</summary><p>Because a piece of the structure lies over them. The pieces are see-through, so the layers can be read, and a screw comes free once the piece above it is gone.</p></details>
+<details><summary>What are the three tiles along the bottom?</summary><p>They are the tools, drawn as a hammer, a paintbrush and a drill. Each answers a way a level can stop moving, such as a colour with no case open.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is drawn in portrait and built for desktop, mobile and tablet browsers, and the only control is a tap on a screw.</p></details>

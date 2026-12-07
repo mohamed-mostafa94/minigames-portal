@@ -1,0 +1,48 @@
+==TITLE
+Spooky Merge: Play Free Online
+==DESC
+Play Spooky Merge free in your browser, no download. Drop monster heads into the pit, let two of a kind merge into something bigger, and keep the space clear as the heads pile up.
+==LEDE
+A pit of purple brick under a moonlit sky, and monster heads falling into it. Two of the same kind touch and become one bigger monster, so the whole game is about where you drop the next one.
+==ALT
+spooky merge
+==ARTICLE
+<h2 class="sec">What Spooky Merge is</h2>
+<p>Spooky Merge is a merge puzzle with monster heads in place of numbers. You drop a head into a pit, and when it lands on another of the same kind the two become one larger monster. Drop it anywhere else and it stays where it lands, taking up room you will want later.</p>
+<p>The provider calls it a 2D puzzle built on the mechanics that made 2048 famous, with monsters instead of tiles. That is an honest description of the shape: the same two-into-one rule, the same growing sizes, and the same slow squeeze as the space runs out.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait. The top left corner holds a round purple button marked with an i, and around it a ring of monster heads, each one drawn at a different size. That ring is the ladder of monsters in the game.</p>
+<p>In the top middle the score sits in white, reading 2, and under it a crown with a yellow 2 beside it. The top right corner has a house button and a speaker. On the right edge, level with the top of the pit, a dark panel marked Next shows the head that is coming.</p>
+<p>The play area is a pit of purple brick with walls on both sides and a brick floor. Above it the sky is blue and moonlit, with a castle on the skyline, lightning across the clouds and bare branches reaching in from the corner. A single pumpkin head hangs in the air over the wall, on its way down. At the bottom of the pit a pumpkin rests on top of a black cat, which is one merge already made.</p>
+<h2 class="sec">How a drop works</h2>
+<p>You move the pointer along the top of the screen and click, or touch and release on a phone, and a head falls from that position. There is no aiming line and no bounce to judge: the head drops where you let it go.</p>
+<p>That is the entire control. The skill is in the choice of column, because a head that lands in the wrong place is not simply wasted, it is an obstacle that the next heads have to work around.</p>
+<h2 class="sec">Merging, and the ring of monsters</h2>
+<p>Two heads of the same kind that touch become one of the next size up. The provider's note is that you do not know what a merge will produce until it happens, which is the pull of the game: the ring in the top left shows the sizes, and the pit shows how far along the ladder you have climbed.</p>
+<p>In the frame the pumpkin has just become a black cat, and the Next panel has changed from a pumpkin to a cat to match. So the game is already thinking one head ahead of you, and the panel on the right is worth a glance before every drop.</p>
+<h2 class="sec">Score and coins</h2>
+<p>The two numbers at the top are separate. The white figure is the score, and it climbs as heads merge. The yellow figure beside the crown is the coins, and in the frame both read 2 after the same short run of taps.</p>
+<p>Keeping them apart matters when you are learning the game. A big merge moves the score a long way and the coins hardly at all, so the two numbers are not two ways of saying the same thing.</p>
+<h2 class="sec">The Next panel</h2>
+<p>The dark panel on the right shows the head you are about to get. It is small, it sits high on the screen, and it is the only piece of information the game gives you about the future.</p>
+<p>That makes it the most useful thing on the screen. A cat coming next means the cat at the bottom of the pit is worth protecting; a pumpkin coming next means the pumpkin on top of it is the head to build on. Drop without looking at it and the pit fills with singles.</p>
+<h2 class="sec">The walls and the physics</h2>
+<p>Heads are round and they move. They roll off each other, settle into gaps and shift when something lands on them, so the pile is never quite the shape you left it in.</p>
+<p>That is what separates this from a grid game. In a grid you can plan four moves ahead with certainty. Here the plan is a slope: you put the big heads at the bottom and the small ones on top, and you leave the sides clear so the next head has somewhere to fall.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait. On a phone the pit fills the screen and the drop is a touch and a release. On a desktop it sits in a tall column, and the drop is a click where the pointer stands.</p>
+<p>Both work because the control is a position rather than a gesture. There is nothing to swipe and nothing to hold, which is also why the game is as easy to play with a trackpad as with a thumb.</p>
+<h2 class="sec">Doing well</h2>
+<p>Keep the biggest monsters on the floor of the pit and build upward. A large head at the bottom is a foundation; the same head halfway up is a lid on the space beneath it.</p>
+<p>Work in one column when you can. A pile that spreads across the whole width closes the pit from the top down, and once the surface is flat there is nowhere left to drop a head that does not land on something.</p>
+<p>Then use the Next panel. Two drops that set up a merge are worth more than three that clear space for a moment, and the panel is the only warning you get about which of the two you are doing.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who liked the numbers version and wants the same puzzle with a bit of character. The monsters are drawn as round heads with big eyes, the pit is brick and moonlight, and the whole thing has a Halloween mood without a single jump.</p>
+<p>It also suits a few minutes at a time. There is no timer and no level to finish, only the pit and the next head, and a run ends when the space does. Nothing to install, no account, no download.</p>
+==FAQ
+<details><summary>Is Spooky Merge free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Move the pointer along the top of the pit and click, or touch and release on a phone. A monster head falls from that spot. Two heads of the same kind that touch merge into the next monster up.</p></details>
+<details><summary>What is the ring of heads in the top left?</summary><p>It is the ladder of monsters, one head for each size in the game, arranged around a round purple button. It shows how many kinds there are and how far up the ladder your merges have reached.</p></details>
+<details><summary>What are the two numbers at the top?</summary><p>The white one is the score and it climbs as heads merge. The yellow one beside the crown is the coins. In the frame both read 2.</p></details>
+<details><summary>What does the Next panel show?</summary><p>The head that is about to drop. It sits on the right edge above the pit, and it changes as soon as a merge changes the sizes you have, so it is worth a look before every drop.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is drawn in portrait and built for desktop, mobile and tablet browsers. A drop is a touch and a release, so the same control works with a thumb or a mouse.</p></details>

@@ -1,0 +1,54 @@
+==TITLE
+Cubica : jouez gratuitement en ligne
+==DESC
+Jouez à Cubica gratuitement dans le navigateur, sans téléchargement. Trouvez deux cubes identiques qui se touchent, touchez-en un et videz le plateau jusqu'à l'objectif de cristaux avant la fin des coups.
+==LEDE
+Un plateau de cubes aux faces de cœurs, d'étoiles, de sourires et de cristaux, et un compteur qui dit combien de coups il reste. Ici deux pièces identiques suffisent, donc tout le plateau est un ensemble de paires à trouver.
+==ALT
+cubica
+==ARTICLE
+<h2 class="sec">Ce qu'est Cubica</h2>
+<p>Cubica est un puzzle de blocs où les cubes sont les pièces. Deux cubes portant la même face et qui se touchent peuvent être retirés ensemble, et le plateau se reforme autour du vide qu'ils laissent.</p>
+<p>Le fournisseur parle d'un deux en ligne plutôt que d'un trois en ligne, et la différence fait tout le jeu. On n'échange pas des voisins pour aligner une troisième pièce. On cherche une paire déjà côte à côte et on la prend.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical. En haut, un panneau crème porte le mot Moves avec 34 en dessous, un second panneau au milieu montre un cristal violet et le nombre 20, et un bouton pause bleu se tient à droite.</p>
+<p>Le plateau remplit le centre de l'écran et ce n'est pas un simple rectangle : c'est une forme arrondie aux coins entaillés, donc la zone jouable est une croix aux bords doux. Chaque cube porte une face : cœurs rouges, étoiles jaunes, visages souriants verts, soleils orange et cristaux violets, tous dessinés en blocs brillants et arrondis.</p>
+<p>En bas, cinq boutons carrés bleus, chacun avec un cadenas blanc.</p>
+<h2 class="sec">Comment se fait un coup</h2>
+<p>Vous touchez l'un de deux cubes identiques qui se touchent, et la paire disparaît. Dans le cadre, le plateau a déjà été joué : le compteur de coups affiche 34 et celui des cristaux 20, donc deux touchers ont été dépensés et le plateau a été redistribué avec de nouvelles faces.</p>
+<p>C'est toute la commande. Un toucher enlève une paire, le vide se referme et les cubes du dessus descendent. Il n'y a ni glissement, ni échange, ni maintien.</p>
+<h2 class="sec">Deux, pas trois</h2>
+<p>Deux est une barre bien plus basse que trois, et cela change la façon de lire le plateau. Un plateau de trois en ligne se balaie à la recherche de lignes ; celui-ci se lit par les bords, parce que toute paire qui partage un côté est un coup disponible.</p>
+<p>Cela veut aussi dire que le plateau se vide plus vite qu'il n'en a l'air. Une forme pleine de cubes est en réalité une forme pleine de paires, et le puzzle est dans l'ordre plutôt que dans la recherche.</p>
+<h2 class="sec">Les coups et l'objectif de cristaux</h2>
+<p>Le nombre sous Moves est le budget du niveau, et il baisse d'un à chaque paire prise. Le panneau à côté porte un cristal et un nombre, c'est l'objectif : dans le cadre il affiche 20 pour un niveau qui en demandait 30.</p>
+<p>Deux nombres, donc, et ils tirent en sens contraire. Les cristaux sont ce que le niveau veut, les coups ce qu'il faut dépenser pour les obtenir, et un niveau qui finit sans l'objectif a en général dépensé ses coups sur des paires faciles plutôt que sur des paires rentables.</p>
+<h2 class="sec">Les bonus</h2>
+<p>Le fournisseur indique qu'une combinaison de plus de cinq cubes crée un bonus sur le plateau, qu'une combinaison plus grande donne un bonus plus grand, et que le bonus obtenu s'affiche sur l'icône du cube.</p>
+<p>Les compteurs valent un deuxième regard. Les coups qui baissent sont le budget du niveau, les cristaux qui montent sont le progrès, et l'écart entre les deux dit si le niveau se passe bien.</p>
+<p>C'est la raison de regarder au-delà de la paire simple. Prendre deux est toujours possible quelque part ; prendre une longue série de la même face est ce qui paie, et le compteur du cadre est la trace de ce qui a été accumulé.</p>
+<h2 class="sec">Le démarrage</h2>
+<p>Le jeu est un build Unity, donc le premier chargement fait un peu plus qu'ouvrir une page. Une mise à jour de contenu se lance avec sa propre barre de progression, et sur une connexion ordinaire elle se termine en moins d'une minute.</p>
+<p>Ensuite le jeu s'ouvre sur son écran d'accueil et un bouton Play. Rien d'autre n'est demandé : pas de compte, pas de nom, pas d'inscription.</p>
+<p>L'attente vaut une fois. Après la mise à jour, le jeu s'ouvre directement sur le niveau et ne redemande rien.</p>
+<h2 class="sec">Le plateau et sa forme</h2>
+<p>Le contour en escalier n'est pas décoratif. Les cubes au bord de la croix ont moins de voisins que ceux du centre, donc une même face se marie plus facilement sur le pourtour qu'au milieu.</p>
+<p>Cela donne une direction au plateau. Travaillez d'abord les bras de la croix, où une paire a deux ou trois côtés au choix, et le centre s'ouvre ensuite avec des cubes qui ont soudain de la place autour d'eux.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur sur ordinateur, mobile et tablette, et le fournisseur l'annonce en paysage comme en portrait. Sur un téléphone, le plateau remplit l'écran et le cube se touche au pouce ; sur un ordinateur, il occupe le milieu de la fenêtre et le cube se clique.</p>
+<p>Comme l'entrée est un simple toucher, il n'y a aucun geste à apprendre et aucune précision demandée au-delà d'un cube plutôt que son voisin. Les boutons à cadenas du bas sont la seule partie de l'écran qui ne répond pas au toucher.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Cherchez la paire qui ouvre le plus. Deux cubes au milieu du plateau libèrent plus de voisins que deux cubes sur le bord, et les cubes qui tombent derrière arrivent avec de la place autour d'eux.</p>
+<p>Gardez les longues séries. Une série de la même face vaut plus que les touchers qu'elle coûte, et la prendre tôt, avant que le plateau ait bougé, oblige souvent à la reprendre plus tard à un prix moins bon.</p>
+<p>Regardez les coups plutôt que les cristaux. Les cristaux viennent des paires, donc ils s'occupent d'eux-mêmes ; les coups ne vont que dans un sens.</p>
+<p>Et quand deux paires se valent, prenez celle qui est plus haut sur le plateau. Les cubes en dessous ont plus de place pour tomber, et le plateau reste ouvert un peu plus longtemps.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un puzzle d'alignement posé autrement. Deux au lieu de trois rend le plateau plus rapide à lire et les décisions plus nettes, et les cubes ont assez de caractère pour que les faces suffisent à les distinguer.</p>
+<p>Cela convient aussi à une courte session. Un niveau dure quelques minutes avec un nombre de coups fixe, il n'y a rien à installer au-delà du premier chargement, et pas de compte à créer.</p>
+==FAQ
+<details><summary>Cubica est-il gratuit ?</summary><p>Oui. Le jeu tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Trouvez deux cubes portant la même face qui se touchent et touchez l'un des deux. La paire disparaît, les cubes du dessus descendent dans le vide et le plateau se reforme.</p></details>
+<details><summary>Aligne-t-on deux ou trois pièces ?</summary><p>Deux. C'est un deux en ligne : deux cubes identiques qui partagent un côté se retirent ensemble. On n'échange pas de voisins et on n'a pas besoin d'une troisième pièce.</p></details>
+<details><summary>Que sont les deux nombres du haut ?</summary><p>Celui sous Moves est le nombre de coups restants dans le niveau. Celui à côté du cristal violet est le total de cristaux déjà réunis. Dans le cadre, ils affichent 34 et 20.</p></details>
+<details><summary>Que sont les boutons à cadenas du bas ?</summary><p>Cinq boutons carrés avec un cadenas blanc. Ils sont verrouillés dans le cadre, donc ils ne font pas partie du plateau tant que le jeu ne les ouvre pas.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est prévu pour les navigateurs d'ordinateur, de mobile et de tablette et annoncé en paysage comme en portrait, et la seule commande est un toucher sur un cube.</p></details>

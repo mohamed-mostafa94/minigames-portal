@@ -1,0 +1,48 @@
+==TITLE
+Merge 3D - Match 3 Balloons: Play Free Online
+==DESC
+Play Merge 3D - Match 3 Balloons free in your browser, no download. Tap the objects in the balloon cluster, match three of a kind in the row at the bottom, and let the house drift down to the ground.
+==LEDE
+A house hangs in the sky on a bunch of balloons, and the only way to bring it down is to clear what holds it up. Tap an object, fill the row at the bottom, and match three of a kind before the clock runs out.
+==ALT
+merge 3d match 3 balloons
+==ARTICLE
+<h2 class="sec">What Merge 3D - Match 3 Balloons is</h2>
+<p>Merge 3D - Match 3 Balloons is a match three puzzle built around a house that floats in the sky on a cluster of balloons. Each balloon carries an object: a burger, a basket, a bowl with a crown on it, a stack of fries, a green vegetable. You clear those objects away in threes, and every match lets the house drop a little closer to the ground.</p>
+<p>The provider sets the goal the same way: collect three identical objects in a row, free up space, and bring the house down. The frame shows the arrangement plainly. The house hangs under the cluster on strings, a figure stands in its doorway, and everything above is what keeps it up.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait. Across the top sit two green buttons marked 1 and 2 with a dark bar running between them, and under the bar a small pill with a clock icon reading 04:33. A white pause button fills the top right corner.</p>
+<p>The middle of the screen is the game itself: a wooden house with a tiled roof and a chimney, and above it a pile of blue baskets, burgers, crowned bowls, fries and figures, all of it strung together. A large white hand cursor points into the pile, which is the game showing you what to touch.</p>
+<p>The bottom of the frame holds two rows. The upper row has three purple buttons, each carrying a green x2 badge: a stopwatch, a plus one, and a circular arrow. The lower row is a line of seven round bubbles. In the frame the first two hold a slice of watermelon and a blue basket, and the other five are empty.</p>
+<h2 class="sec">How a move works</h2>
+<p>You touch an object in the pile and it moves down into the first free bubble in the row. That is the whole action. There is no swapping of neighbours and nothing to drag, so a move costs one tap.</p>
+<p>The view is yours to turn. Moving a finger or the mouse across the screen rotates the camera around the house, which matters because the pile has depth: some objects sit behind others and cannot be picked until what stands in front of them is gone.</p>
+<h2 class="sec">Three in a row</h2>
+<p>Three of the same object in the bubbles clear together, and the places they took are free again. The row fills in the order you tapped, so it behaves like a queue rather than a shelf you can rearrange.</p>
+<p>Seven bubbles is a small number to work with. Two kinds of object sitting there already take four of the seven places, and the fifth of a kind you do not want is the tap that fills the row and leaves you nothing to match.</p>
+<h2 class="sec">The timer and the three x2 buttons</h2>
+<p>The clock under the level buttons is the limit. In the frame it reads 04:33, and it counts down while you play, so the game is about pace as much as pattern.</p>
+<p>The three purple buttons along the bottom are the help: a stopwatch, a plus one, and a circular arrow, each with a green x2 badge on it. They exist for the moment when the row is full of objects that do not match, which is the moment every level of this kind eventually reaches.</p>
+<h2 class="sec">The house and the man on the roof</h2>
+<p>The house is the progress bar. Every match pulls it down, and the provider's note is that the man on the roof celebrates once it lands. In the frame a figure stands in the doorway of the house, so the end of a level is a short scene rather than a score screen.</p>
+<p>That is a friendlier shape than a counter. You can see how far the house still has to fall, and the pile above it thins out as you clear, so the picture tells you how the level is going without a number to read.</p>
+<h2 class="sec">Levels 1 and 2</h2>
+<p>The two green buttons at the top are levels 1 and 2, and the dark bar between them is where the pair meets. Both are lit in the frame, which means the game opens with two levels ready rather than one.</p>
+<p>Nothing in the frame suggests a level select beyond those two. What it does show is that the levels are numbered and that the numbers sit above the clock, so the level you are on and the time left are the two facts the game wants you to have.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait. On a phone the pile fills the screen and the objects are large enough to tap with a thumb. On a desktop it sits in a tall column in the middle of the window.</p>
+<p>Turning the view works the same either way: swipe with a finger, or drag with the mouse. That single gesture is the only thing to learn beyond tapping, which is why the game plays as well on a trackpad as on a touch screen.</p>
+<h2 class="sec">Doing well</h2>
+<p>Clear what is in front before you reach for what is behind. Objects buried at the back of the pile cannot be picked, so the pile decides your order as much as you do, and a level is usually won by working through the layers rather than around them.</p>
+<p>Keep the row to two kinds of object at most. With seven bubbles, a row holding three kinds leaves no room for a mistake, and the clock does not stop while you look for one.</p>
+<p>Spend the three buttons late. A stopwatch or a plus one used with ten seconds left buys a whole level; the same button used at the start of a level buys nothing you would not have had anyway.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a match three with some space in it. The pile has depth, the view turns, and the thing you are clearing is the thing holding a house in the air, which is a better reason to match three than a score.</p>
+<p>It also suits a short session. A level is a few minutes, the clock is on screen the whole time, and there is nothing to install and no account to make. If you want a puzzle that asks you to look around a pile rather than scan a grid, this is that game.</p>
+==FAQ
+<details><summary>Is Merge 3D - Match 3 Balloons free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Tap an object in the pile above the house and it drops into the first free bubble in the row at the bottom. Three of the same object in that row clear together, and the house sinks a little with every match.</p></details>
+<details><summary>What is the clock under the level buttons?</summary><p>It is the time left in the level. It reads 04:33 in the frame and counts down while you play, so the level has to be finished before it reaches zero.</p></details>
+<details><summary>What do the three purple buttons at the bottom do?</summary><p>They are the help: a stopwatch, a plus one, and a circular arrow, each with a green x2 badge. Use them when the row is full of objects that do not match.</p></details>
+<details><summary>Can you turn the view around the house?</summary><p>Yes. Move a finger or the mouse across the screen and the camera circles the house, which lets you see and pick objects that are hidden behind others in the pile.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is drawn in portrait and built for desktop, mobile and tablet browsers, and the controls are a tap to pick an object and a swipe to turn the view.</p></details>

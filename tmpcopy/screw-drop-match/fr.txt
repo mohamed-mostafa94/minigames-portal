@@ -1,0 +1,50 @@
+==TITLE
+Screw Drop Match : jouez gratuitement en ligne
+==DESC
+Jouez à Screw Drop Match gratuitement dans le navigateur, sans téléchargement. Touchez les vis d'un empilement de plaques, regardez-les tomber dans le plateau du haut et alignez les couleurs pour vider le niveau.
+==LEDE
+Des vis tiennent ensemble un empilement de plaques colorées, et le plateau du haut est l'endroit où elles vont. Touchez-en une, voyez où elle tombe, et trouvez l'ordre qui démonte toute la plaque.
+==ALT
+screw drop match
+==ARTICLE
+<h2 class="sec">Ce qu'est Screw Drop Match</h2>
+<p>Screw Drop Match est un puzzle de démontage. Des plaques colorées reposent les unes sur les autres, chacune vissée, et votre travail est de les dévisser dans un ordre que les plaques autorisent.</p>
+<p>Le fournisseur le présente comme un mélange de trois en ligne et de physique, où les vis s'alignent par couleur pour vider un niveau. Le cadre montre les deux moitiés de cette idée : un puzzle de plaques superposées au centre, et un plateau de cases rondes en haut où les vis s'accumulent.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical. En haut de l'écran, un engrenage blanc à gauche et une pastille turquoise marquée Level 1, puis quatre panneaux en forme de tête de chat : deux en violet et turquoise, chacun montrant une plaque percée de trois trous, et deux vert foncé marqués Open The Box.</p>
+<p>Sous ces panneaux court le plateau. Une corbeille occupe l'extrémité gauche, puis huit cases rondes. Dans le cadre, la première tient une bulle rouge avec une tête de vis, les cinq suivantes sont grises et vides, et les deux dernières sont sombres avec un cadenas. À l'extrémité droite de la rangée, une gemme bleue affiche 0.</p>
+<p>Le centre de l'écran est le puzzle : trois plaques violettes, roses et turquoise, qui se chevauchent et se voient à travers, avec des vis de plusieurs couleurs posées dedans. Comme les plaques sont transparentes, les couches du dessous restent visibles à travers celles du dessus. Trois boutons orange occupent le bas, marqués Change color, Open hole et Remove screws.</p>
+<h2 class="sec">Comment se fait un coup</h2>
+<p>Vous touchez une vis, elle quitte la plaque et tombe dans le plateau. Dans le cadre, la première case vient d'en recevoir une : la case qui était vide porte maintenant une bulle rouge avec la vis dedans.</p>
+<p>C'est toute l'interaction : un toucher, une vis, une place dans le plateau. Il n'y a rien à faire glisser pour aligner et rien à faire tourner, donc chaque coup est une décision sur la vis à prendre, pas sur la façon de la poser.</p>
+<h2 class="sec">Le plateau du haut</h2>
+<p>Le plateau est la limite du niveau. Il compte huit cases dont deux verrouillées, donc la place réelle est plus petite que la rangée ne le laisse croire.</p>
+<p>Chaque vis prise occupe une case jusqu'à ce que quelque chose la fasse disparaître. Le fournisseur indique que les vis s'alignent par couleur pour être retirées, ce qui fait du plateau une zone d'attente et non une poubelle : les couleurs qu'il contient sont celles avec lesquelles vous travaillez, et un plateau plein de couleurs différentes est un plateau qui ne se vide pas.</p>
+<h2 class="sec">Les plaques et leurs couches</h2>
+<p>Chaque plaque est vissée par ses propres vis, et une vis ne peut sortir que si la plaque du dessus ne la bloque pas. La transparence rend le puzzle lisible : on voit les couches du dessous et on peut prévoir quelle plaque doit partir avant celle que l'on veut atteindre.</p>
+<p>Dans le cadre, la plaque violette est sur la rose et la rose sur la turquoise, donc l'ordre de l'empilement est écrit dans l'image. Cet ordre est le puzzle. Prendre une vis libre ne coûte rien ; prendre une vis bloquée gaspille une case jusqu'à ce que vous puissiez l'atteindre.</p>
+<h2 class="sec">Les trois boutons du bas</h2>
+<p>Les boutons orange sont les outils. Change color montre deux flèches et deux pastilles de couleur, Open hole porte un plus, et Remove screws montre un panier.</p>
+<p>Chacun répond à une situation que le plateau peut créer. Une vis de la mauvaise couleur, une plaque sans vis libre, un plateau sans place restante : ce sont les trois façons dont un niveau se bloque, et les trois boutons sont les trois sorties. C'est ce qui fait d'un niveau difficile un puzzle plutôt qu'un cul-de-sac.</p>
+<p>Deux cases verrouillées sur huit, c'est une façon honnête de commencer. Les premières vis d'un niveau sont celles qu'on atteint facilement, et la place disponible suffit tant que la rangée reste courte.</p>
+<h2 class="sec">Le compteur de gemmes</h2>
+<p>La gemme bleue à droite du plateau affiche 0 dans le cadre, et c'est le seul nombre de l'écran. Ce n'est pas un minuteur, donc rien ne décompte pendant que vous réfléchissez.</p>
+<p>Cela change la sensation du jeu. Il n'y a pas d'horloge à battre et pas de score qui monte dans un coin, seulement les plaques et le plateau, ce qui fait d'un niveau une chose à résoudre à son rythme plutôt qu'une chose à survivre.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur sur ordinateur, mobile et tablette, et il est dessiné en vertical. Sur un téléphone, les plaques remplissent l'écran et la vis se touche au pouce. Sur un ordinateur, il occupe une colonne haute au milieu de la fenêtre et la vis se clique.</p>
+<p>Les deux fonctionnent parce que la seule entrée est un toucher sur une petite cible. Il n'y a pas de balayage à apprendre ni de pincement, et les vis sont assez espacées sur les plaques pour qu'un pouce n'en touche pas deux à la fois.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Regardez l'empilement avant le premier toucher. La plaque du dessus a des vis libres, celles du dessous non, donc l'ordre du démontage se décide avant de commencer et non pendant la partie.</p>
+<p>Prenez les vis d'une même couleur ensemble. Le plateau en tient huit dont deux verrouillées, donc un plateau qui contient quatre couleurs est presque plein, et c'est là que les niveaux se perdent.</p>
+<p>Et si un niveau semble bloqué, relisez l'empilement plutôt que la rangée : la vis qui manque est presque toujours sous une plaque que vous n'avez pas encore ouverte.</p>
+<p>Gardez les boutons pour le blocage, pas pour le départ. Un changement de couleur utilisé tôt est un outil gaspillé ; le même changement utilisé quand il ne reste qu'une case est le coup qui finit le niveau.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un puzzle qui montre tout le plateau et demande d'en trouver l'ordre. Les plaques sont plates et lumineuses, les vis se lisent d'un coup d'œil, et rien à l'écran ne bouge tout seul.</p>
+<p>Cela convient aussi à quelques minutes tranquilles. Pas d'horloge, pas de téléchargement, pas de compte, et un niveau assez court pour être fini d'une traite et assez long pour qu'on revienne sur l'empilement.</p>
+==FAQ
+<details><summary>Screw Drop Match est-il gratuit ?</summary><p>Oui. Le jeu tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Touchez une vis sur les plaques : elle quitte la plaque et tombe dans la première case libre du plateau du haut. Alignez les couleurs du plateau pour les retirer et descendez ainsi de plaque en plaque.</p></details>
+<details><summary>Qu'est-ce que le plateau du haut ?</summary><p>Il garde les vis déjà prises. Il compte huit cases dont deux verrouillées, donc la place réelle est plus petite que la rangée. Une vis y reste jusqu'à ce que sa couleur se retire.</p></details>
+<details><summary>Pourquoi les plaques sont-elles transparentes ?</summary><p>Pour laisser voir les couches du dessous. Une vis ne sort que si la plaque au-dessus ne la bloque pas, et la transparence permet de prévoir quelle plaque doit partir d'abord.</p></details>
+<details><summary>Que font les trois boutons orange ?</summary><p>Ce sont les outils : Change color, Open hole et Remove screws. Chacun répond à une façon dont un niveau se bloque, par exemple une vis de la mauvaise couleur ou une plaque sans vis libre.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est dessiné en vertical et prévu pour les navigateurs d'ordinateur, de mobile et de tablette, et la seule commande est un toucher sur une vis.</p></details>

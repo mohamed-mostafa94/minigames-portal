@@ -1,0 +1,51 @@
+==TITLE
+Good Flower Master: Play Free Online
+==DESC
+Play Good Flower Master free in your browser, no download. Tap one pot, then another, and watch the blooms move across the shelf until each pot holds the flowers it should.
+==LEDE
+Three terracotta pots on a wooden shelf, and flowers that change places when you touch them. The board is small, the taps are simple, and the puzzle is in working out where each bloom belongs.
+==ALT
+good flower master
+==ARTICLE
+<h2 class="sec">What Good Flower Master is</h2>
+<p>Good Flower Master is a small arranging puzzle. Three pots sit on a shelf, each holding a few flowers, and your job is to move the blooms between them until the shelf is sorted.</p>
+<p>The provider describes a game of arranging flowers into patterns, with levels that grow harder and hints for the awkward ones. The frame shows the gentler version of that idea: one shelf, three pots, and a handful of flowers that need to be in the right places.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait, and most of it is empty wallpaper in dark vertical stripes. Across the top there is a gear in a blue circle at the left, then a gold star with a 0 beside it, then a stopwatch reading 05:00, and at the right a pill marked Lv:1.</p>
+<p>The shelf sits across the middle of the screen with three terracotta pots on it. The first holds a single white calla lily. The second holds two white lilies and one blue flower. The third holds two blue flowers.</p>
+<p>Along the bottom are four blue circles with gold padlocks on them, labelled Unlock at lv4, Unlock at lv6, Unlock at lv8 and Unlock at lv2, in that order.</p>
+<h2 class="sec">How a move works</h2>
+<p>You tap one pot and then another, and a flower moves from the first to the second. In the frame a blue flower has just gone from the middle pot to the right one, and a white lily from the left pot to the middle, which is what a pair of taps looks like once it lands.</p>
+<p>That is the whole control. There is nothing to drag and nothing to hold: two taps, one flower moved. The shelf redraws itself after every pair, so the picture is always the current state of the puzzle.</p>
+<h2 class="sec">The three pots</h2>
+<p>Three pots is a small board, and that is the point. Every tap changes the contents of two pots at once, so the arrangement moves faster than it looks and a wrong move is easy to undo and easy to repeat by accident.</p>
+<p>The flowers are drawn as calla lilies and round blue blooms on green stems, standing up out of the soil. Counting them is the whole of the reading: a pot with one white flower is a pot that needs two more, and a pot with two blues is a pot that has one to give.</p>
+<p>The shelf is the whole world of the level, and that keeps the counting honest. There is no reserve behind the screen and no second shelf to pull from, so every flower you move is one of the flowers you can see.</p>
+<h2 class="sec">The star and the stopwatch</h2>
+<p>Two things in the top row look like a scoring system and a clock, and it is worth being plain about both. The star sits at 0 and stayed at 0 through a full session of tapping. The stopwatch reads 05:00 and did not move from 05:00 either.</p>
+<p>So the game as it runs is not a timed scramble. Nothing on the shelf is being raced and nothing is being scored, which leaves the arranging itself: the pots, the blooms and the order of the taps. Treat the top row as decoration until it starts to move.</p>
+<p>That also means a session has no natural end, which is worth knowing before you start one.</p>
+<h2 class="sec">The four locked slots</h2>
+<p>The blue circles along the bottom are the part of the screen that is clearly waiting for something. Each carries a gold padlock and a level number, and the numbers read 4, 6, 8 and 2 from left to right.</p>
+<p>Four locked things at level 1 is a promise rather than a mechanic: whatever they open is not part of the first shelf. The out-of-order numbers are worth knowing about, because they suggest the row was filled in as the game grew rather than sorted.</p>
+<h2 class="sec">Levels</h2>
+<p>The pill at the top right marks the level, and it reads Lv:1. That is the only place the level number appears, so a session is a single shelf until the game moves you on.</p>
+<p>The provider's note is that each level gets more demanding. Going by the frame, that will mean more pots, more blooms, or both, and the locked slots at the bottom are the other half of the same idea.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait. On a phone the shelf fills the width of the screen and a pot is tapped with a thumb. On a desktop it sits in a tall column in the middle of the window.</p>
+<p>Because the input is two taps on large targets, the game is comfortable on either. There is no gesture to learn, nothing to swipe and no precision needed beyond hitting a pot rather than the shelf under it.</p>
+<h2 class="sec">Doing well</h2>
+<p>Count before you tap. The pots only tell you where the flowers are, not where they should go, so the first useful move is to work out which pot is overfull and which is short.</p>
+<p>Move the odd one out first. A single bloom in a pot of its own is the piece that has to travel furthest, and moving it early gives the other two pots a chance to settle.</p>
+<p>Keep one pot as the workspace. With three pots there is no spare, but the pot that is closest to right is the one to leave alone, and the other two are where the rearranging happens.</p>
+<p>A pot that is already right is information, not just a resting place. Leave it alone and it tells you what the other two have to become.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a quiet arranging puzzle with no clock and no score. The shelf is small, the flowers are drawn rather than animated, and a session is a handful of taps rather than a run.</p>
+<p>It also suits a very short break. There is nothing to install, no account to make, and the whole board is on one screen with nothing hidden behind a menu. Nothing on the shelf is timed either, so the tab can be left open and come back to later.</p>
+==FAQ
+<details><summary>Is Good Flower Master free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Tap one pot and then another, and a flower moves from the first to the second. The shelf redraws after every pair of taps.</p></details>
+<details><summary>How many pots are there?</summary><p>Three, on a wooden shelf across the middle of the screen. In the frame the first holds one white lily, the second two white lilies and a blue flower, and the third two blue flowers.</p></details>
+<details><summary>Does the stopwatch count down?</summary><p>In the frame it reads 05:00, and it stayed at 05:00 through a full session of tapping. Nothing on the shelf is being raced.</p></details>
+<details><summary>What is the star counter for?</summary><p>It sits at 0 in the frame and stayed at 0 through the session, so it is not a score you earn by moving flowers around.</p></details>
+<details><summary>What are the locked buttons at the bottom?</summary><p>Four blue circles with gold padlocks, labelled Unlock at lv4, lv6, lv8 and lv2. They are locked at level 1 and are not part of the first shelf.</p></details>

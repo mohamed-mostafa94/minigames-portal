@@ -1,0 +1,48 @@
+==TITLE
+Merge 3D - Match 3 Balloons : jouez gratuitement en ligne
+==DESC
+Jouez à Merge 3D - Match 3 Balloons gratuitement dans le navigateur, sans téléchargement. Touchez les objets du paquet de ballons, alignez trois objets identiques dans la rangée du bas et laissez la maison descendre jusqu'au sol.
+==LEDE
+Une maison suspendue dans le ciel à un paquet de ballons, et le seul moyen de la faire descendre est de retirer ce qui la retient. Touchez un objet, remplissez la rangée du bas et alignez trois identiques avant la fin du temps.
+==ALT
+merge 3d match 3 balloons
+==ARTICLE
+<h2 class="sec">Ce qu'est Merge 3D - Match 3 Balloons</h2>
+<p>Merge 3D - Match 3 Balloons est un jeu de trois en ligne construit autour d'une maison qui flotte dans le ciel, portée par un paquet de ballons. Chaque ballon porte un objet : un hamburger, un panier, un bol surmonté d'une couronne, une pile de frites, un légume vert. Vous retirez ces objets par trois, et chaque alignement fait descendre la maison un peu plus près du sol.</p>
+<p>Le fournisseur formule le but de la même façon : réunir trois objets identiques dans la rangée, libérer de la place et faire atterrir la maison. Le cadre montre l'arrangement sans détour. La maison pend sous le paquet au bout de ficelles, une silhouette se tient dans l'embrasure de la porte, et tout ce qui est au-dessus est ce qui la maintient en l'air.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical. En haut, deux boutons verts marqués 1 et 2, reliés par une barre sombre, et sous la barre une petite pastille avec une horloge qui affiche 04:33. Un bouton pause blanc occupe le coin supérieur droit.</p>
+<p>Le centre de l'écran est le jeu : une maison de bois au toit de tuiles avec une cheminée, et au-dessus un amas de paniers bleus, de hamburgers, de bols couronnés, de frites et de personnages, le tout suspendu. Une grande main blanche de curseur pointe dans l'amas, c'est le jeu qui montre quoi toucher.</p>
+<p>Le bas du cadre tient deux rangées. La rangée du haut compte trois boutons violets, chacun avec un badge vert x2 : un chronomètre, un plus un, et une flèche circulaire. La rangée du bas est une ligne de sept bulles rondes. Dans le cadre, les deux premières tiennent une tranche de pastèque et un panier bleu, et les cinq autres sont vides.</p>
+<h2 class="sec">Comment se fait un coup</h2>
+<p>Vous touchez un objet de l'amas et il descend dans la première bulle libre de la rangée. C'est toute l'action. Il n'y a pas d'échange entre voisins et rien à faire glisser, donc un coup coûte un seul toucher.</p>
+<p>La vue est à vous. Déplacer un doigt ou la souris sur l'écran fait tourner la caméra autour de la maison, ce qui compte parce que l'amas a de la profondeur : certains objets sont derrière d'autres et ne peuvent pas être pris avant que ce qui les précède ait disparu.</p>
+<h2 class="sec">Trois identiques</h2>
+<p>Trois objets identiques dans les bulles disparaissent ensemble, et les places qu'ils occupaient se libèrent. La rangée se remplit dans l'ordre de vos touchers, elle se comporte donc comme une file et non comme une étagère que l'on réorganise.</p>
+<p>Sept bulles, c'est peu. Deux sortes d'objets déjà présentes prennent quatre des sept places, et le cinquième d'une sorte dont vous n'avez pas besoin est le toucher qui remplit la rangée sans rien laisser à aligner.</p>
+<h2 class="sec">Le minuteur et les trois boutons x2</h2>
+<p>L'horloge sous les boutons de niveau est la limite. Dans le cadre, elle affiche 04:33 et elle décompte pendant la partie, donc le jeu tient au rythme autant qu'au motif.</p>
+<p>Les trois boutons violets du bas sont l'aide : un chronomètre, un plus un et une flèche circulaire, chacun avec un badge vert x2. Ils sont là pour le moment où la rangée est pleine d'objets qui ne s'alignent pas, moment que toute partie de ce genre finit par atteindre.</p>
+<h2 class="sec">La maison et l'homme sur le toit</h2>
+<p>La maison est la barre de progression. Chaque alignement la tire vers le bas, et la note du fournisseur indique que l'homme sur le toit célèbre l'atterrissage. Dans le cadre, une silhouette se tient dans l'embrasure de la porte, donc la fin d'un niveau est une courte scène plutôt qu'un écran de score.</p>
+<p>C'est une forme plus aimable qu'un compteur. On voit de combien la maison doit encore descendre, et l'amas au-dessus s'éclaircit à mesure que vous retirez des objets, donc l'image dit où en est le niveau sans qu'il faille lire un chiffre.</p>
+<h2 class="sec">Les niveaux 1 et 2</h2>
+<p>Les deux boutons verts du haut sont les niveaux 1 et 2, et la barre sombre entre eux est l'endroit où la paire se rejoint. Les deux sont allumés dans le cadre, ce qui veut dire que le jeu s'ouvre avec deux niveaux prêts et non un seul.</p>
+<p>Rien dans le cadre ne montre un choix de niveaux au-delà de ces deux-là. Ce qu'il montre, c'est que les niveaux sont numérotés et que les numéros se trouvent au-dessus de l'horloge : le niveau en cours et le temps restant sont les deux informations que le jeu veut vous laisser voir.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur sur ordinateur, mobile et tablette, et il est dessiné en vertical. Sur un téléphone, l'amas remplit l'écran et les objets sont assez grands pour être touchés au pouce. Sur un ordinateur, il occupe une colonne haute au milieu de la fenêtre.</p>
+<p>La rotation de la vue fonctionne pareil dans les deux cas : un balayage du doigt, ou un glissement à la souris. Ce geste unique est la seule chose à apprendre en plus du toucher, et c'est pourquoi le jeu se joue aussi bien au pavé tactile qu'à l'écran tactile.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Dégagez le devant avant d'attraper le fond. Les objets enterrés à l'arrière de l'amas ne peuvent pas être pris, donc l'amas décide de votre ordre autant que vous, et un niveau se gagne en général en traversant les couches plutôt qu'en les contournant.</p>
+<p>Gardez la rangée à deux sortes d'objets au maximum. Avec sept bulles, une rangée qui en tient trois ne laisse aucune place à l'erreur, et l'horloge ne s'arrête pas le temps que vous cherchiez.</p>
+<p>Gardez les trois boutons pour la fin. Un chronomètre ou un plus un utilisé à dix secondes de la fin sauve un niveau entier ; le même bouton utilisé au départ n'achète rien que vous n'auriez pas eu de toute façon.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un trois en ligne avec de l'espace dedans. L'amas a de la profondeur, la vue tourne, et ce que vous retirez est ce qui tient une maison en l'air, ce qui est une meilleure raison d'aligner trois objets qu'un score.</p>
+<p>Cela convient aussi à une courte session. Un niveau dure quelques minutes, l'horloge reste à l'écran tout du long, et il n'y a rien à installer ni de compte à créer. Si vous cherchez un casse-tête qui demande de regarder autour d'un amas plutôt que de balayer une grille, c'est ce jeu.</p>
+==FAQ
+<details><summary>Merge 3D - Match 3 Balloons est-il gratuit ?</summary><p>Oui. Le jeu tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Touchez un objet dans l'amas au-dessus de la maison : il tombe dans la première bulle libre de la rangée du bas. Trois objets identiques dans cette rangée disparaissent ensemble, et la maison descend un peu à chaque alignement.</p></details>
+<details><summary>À quoi sert l'horloge sous les boutons de niveau ?</summary><p>C'est le temps restant dans le niveau. Elle affiche 04:33 dans le cadre et décompte pendant la partie, donc le niveau doit être terminé avant qu'elle atteigne zéro.</p></details>
+<details><summary>Que font les trois boutons violets du bas ?</summary><p>Ils sont l'aide : un chronomètre, un plus un et une flèche circulaire, chacun avec un badge vert x2. Servez-vous-en quand la rangée est pleine d'objets qui ne s'alignent pas.</p></details>
+<details><summary>Peut-on tourner la vue autour de la maison ?</summary><p>Oui. Déplacez un doigt ou la souris sur l'écran et la caméra fait le tour de la maison, ce qui permet de voir et de prendre des objets cachés derrière d'autres dans l'amas.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est dessiné en vertical et prévu pour les navigateurs d'ordinateur, de mobile et de tablette, et les commandes sont un toucher pour prendre un objet et un balayage pour tourner la vue.</p></details>

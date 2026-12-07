@@ -1,0 +1,48 @@
+==TITLE
+Spooky Merge : jouez gratuitement en ligne
+==DESC
+Jouez à Spooky Merge gratuitement dans le navigateur, sans téléchargement. Laissez tomber des têtes de monstres dans la fosse, faites fusionner deux têtes identiques en une plus grosse et gardez de la place.
+==LEDE
+Une fosse de briques violettes sous un ciel de lune, et des têtes de monstres qui tombent dedans. Deux têtes identiques se touchent et n'en font plus qu'une, donc tout le jeu tient dans l'endroit où vous lâchez la suivante.
+==ALT
+spooky merge
+==ARTICLE
+<h2 class="sec">Ce qu'est Spooky Merge</h2>
+<p>Spooky Merge est un jeu de fusion où des têtes de monstres remplacent les nombres. Vous lâchez une tête dans une fosse, et quand elle atterrit sur une autre du même genre, les deux ne font plus qu'un monstre plus gros. Lâchée ailleurs, elle reste où elle tombe et prend une place dont vous aurez besoin plus tard.</p>
+<p>Le fournisseur le présente comme un puzzle 2D bâti sur les mécaniques qui ont fait la renommée de 2048, avec des monstres à la place des tuiles. La description est juste : la même règle de deux en un, les mêmes tailles qui grandissent et le même lent resserrement quand la place manque.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical. Le coin supérieur gauche porte un bouton rond violet marqué d'un i, entouré d'un anneau de têtes de monstres, chacune dessinée à une taille différente. Cet anneau est l'échelle des monstres du jeu.</p>
+<p>Au milieu en haut, le score s'affiche en blanc et indique 2, avec en dessous une couronne suivie d'un 2 jaune. Le coin supérieur droit a un bouton maison et un haut-parleur. Sur le bord droit, à hauteur du haut de la fosse, un panneau sombre marqué Next montre la tête qui arrive.</p>
+<p>La zone de jeu est une fosse de briques violettes, avec des parois de chaque côté et un sol de briques. Au-dessus, le ciel est bleu et éclairé de lune, avec un château à l'horizon, des éclairs dans les nuages et des branches nues qui entrent par le coin. Une tête de citrouille est suspendue en l'air au-dessus de la paroi, en pleine chute. Au fond de la fosse, une citrouille repose sur un chat noir : une fusion déjà faite.</p>
+<h2 class="sec">Comment se fait un largage</h2>
+<p>Vous déplacez le pointeur le long du haut de l'écran et vous cliquez, ou vous touchez puis relâchez sur téléphone, et une tête tombe de cet endroit. Il n'y a pas de ligne de visée ni de rebond à évaluer : la tête tombe là où vous la lâchez.</p>
+<p>C'est toute la commande. L'habileté tient au choix de la colonne, parce qu'une tête posée au mauvais endroit n'est pas seulement perdue, elle devient un obstacle que les suivantes doivent contourner.</p>
+<h2 class="sec">Les fusions et l'anneau de monstres</h2>
+<p>Deux têtes du même genre qui se touchent n'en font plus qu'une, d'un cran plus grosse. Le fournisseur précise qu'on ne sait pas ce qu'une fusion va donner avant qu'elle ait lieu, et c'est ce qui attire : l'anneau en haut à gauche montre les tailles, et la fosse montre jusqu'où vous êtes monté.</p>
+<p>Dans le cadre, la citrouille vient de devenir un chat noir, et le panneau Next est passé de la citrouille au chat en même temps. Le jeu réfléchit donc une tête d'avance, et le panneau de droite mérite un coup d'œil avant chaque largage.</p>
+<h2 class="sec">Score et pièces</h2>
+<p>Les deux nombres du haut sont distincts. Le chiffre blanc est le score, et il monte quand les têtes fusionnent. Le chiffre jaune à côté de la couronne est celui des pièces, et dans le cadre les deux affichent 2 après la même courte série de touchers.</p>
+<p>Les séparer compte quand on apprend le jeu. Une grosse fusion fait beaucoup bouger le score et presque pas les pièces, donc les deux nombres ne disent pas la même chose de deux façons.</p>
+<h2 class="sec">Le panneau Next</h2>
+<p>Le panneau sombre de droite montre la tête qui va tomber. Il est petit, il est haut sur l'écran, et c'est la seule information que le jeu donne sur la suite.</p>
+<p>C'est donc l'élément le plus utile de l'écran. Un chat qui arrive donne de la valeur au chat au fond de la fosse ; une citrouille qui arrive désigne la citrouille posée dessus comme la tête sur laquelle bâtir. Lâcher sans le regarder remplit la fosse de têtes isolées.</p>
+<h2 class="sec">Les parois et la physique</h2>
+<p>Les têtes sont rondes et elles bougent. Elles roulent les unes sur les autres, se tassent dans les creux et glissent quand quelque chose tombe dessus, donc la pile n'a jamais tout à fait la forme que vous lui aviez laissée.</p>
+<p>C'est ce qui distingue ce jeu d'un jeu de grille. Sur une grille, on planifie quatre coups avec certitude. Ici, le plan est une pente : on place les grosses têtes en bas, les petites au-dessus, et on laisse les côtés libres pour que la suivante ait où tomber.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur sur ordinateur, mobile et tablette, et il est dessiné en vertical. Sur un téléphone, la fosse remplit l'écran et le largage est un toucher suivi d'un relâchement. Sur un ordinateur, elle occupe une colonne haute et le largage est un clic là où se trouve le pointeur.</p>
+<p>Les deux fonctionnent parce que la commande est une position et non un geste. Il n'y a rien à balayer et rien à maintenir, et c'est aussi pourquoi le jeu se joue aussi facilement au pavé tactile qu'au pouce.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Gardez les plus gros monstres sur le sol de la fosse et construisez vers le haut. Une grosse tête au fond est une fondation ; la même tête à mi-hauteur est un couvercle sur l'espace en dessous.</p>
+<p>Travaillez dans une colonne quand vous pouvez. Une pile qui s'étale sur toute la largeur ferme la fosse par le haut, et une fois la surface plate il ne reste plus d'endroit où lâcher une tête sans qu'elle tombe sur quelque chose.</p>
+<p>Servez-vous du panneau Next. Deux largages qui préparent une fusion valent plus que trois qui dégagent un instant, et le panneau est le seul avertissement sur celui des deux que vous êtes en train de faire.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui a aimé la version avec des nombres et veut le même puzzle avec du caractère. Les monstres sont des têtes rondes aux grands yeux, la fosse est de briques et de clair de lune, et l'ensemble a une humeur d'Halloween sans une seule frayeur.</p>
+<p>Cela convient aussi à quelques minutes à la fois. Il n'y a ni minuteur ni niveau à finir, seulement la fosse et la tête suivante, et une partie s'arrête quand la place s'arrête. Rien à installer, pas de compte, pas de téléchargement.</p>
+==FAQ
+<details><summary>Spooky Merge est-il gratuit ?</summary><p>Oui. Le jeu tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Déplacez le pointeur le long du haut de la fosse et cliquez, ou touchez puis relâchez sur téléphone. Une tête de monstre tombe de cet endroit. Deux têtes du même genre qui se touchent fusionnent en la suivante.</p></details>
+<details><summary>Qu'est-ce que l'anneau de têtes en haut à gauche ?</summary><p>C'est l'échelle des monstres, une tête par taille présente dans le jeu, disposée autour d'un bouton rond violet. Il montre combien de sortes existent et jusqu'où vos fusions sont montées.</p></details>
+<details><summary>Que sont les deux nombres du haut ?</summary><p>Le blanc est le score et il monte quand les têtes fusionnent. Le jaune à côté de la couronne est celui des pièces. Dans le cadre, les deux affichent 2.</p></details>
+<details><summary>Que montre le panneau Next ?</summary><p>La tête qui va tomber. Il se trouve sur le bord droit au-dessus de la fosse, et il change dès qu'une fusion modifie les tailles dont vous disposez, donc il vaut un coup d'œil avant chaque largage.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est dessiné en vertical et prévu pour les navigateurs d'ordinateur, de mobile et de tablette. Un largage est un toucher suivi d'un relâchement, donc la même commande marche au pouce comme à la souris.</p></details>

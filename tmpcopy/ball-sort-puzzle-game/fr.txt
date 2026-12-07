@@ -1,0 +1,53 @@
+==TITLE
+Ball Sort Puzzle Game : jouez gratuitement en ligne
+==DESC
+Jouez à Ball Sort Puzzle Game gratuitement dans le navigateur, sans téléchargement. Touchez un tube pour prendre la bille du dessus, touchez-en un autre pour la poser, et triez les couleurs jusqu'à ce que chaque tube n'en tienne qu'une.
+==LEDE
+Deux tubes de verre, quatre billes violettes, et une seule règle : une bille ne peut se poser que sur sa couleur ou dans un tube vide. Tout le jeu tient dans cette règle et dans l'ordre des gestes.
+==ALT
+ball sort puzzle game
+==ARTICLE
+<h2 class="sec">Ce qu'est Ball Sort Puzzle Game</h2>
+<p>Ball Sort Puzzle Game est un puzzle de tri joué avec des éprouvettes. Chaque tube tient une pile de billes colorées, et le but est d'amener chaque tube à ne contenir qu'une seule couleur.</p>
+<p>Le fournisseur le décrit comme apaisant et stimulant à la fois, ce qui correspond bien à sa forme. Il n'y a pas d'horloge sur le plateau et rien à viser, seulement quelques tubes et une règle sur l'endroit où une bille a le droit de se poser.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical et le fond est d'un bleu nuit uni, traversé de petits carrés pâles qui dérivent. En haut, un bouton pause dans un carré bleu arrondi à gauche, les mots Level 1 au milieu, et une flèche circulaire de recommencement dans un carré bleu à droite.</p>
+<p>Le milieu de l'écran tient deux éprouvettes en verre, côte à côte. Dans le cadre, le tube de gauche porte une seule bille violette posée au fond, et celui de droite est plein jusqu'au bord de trois billes violettes.</p>
+<p>En bas se trouvent deux boutons bleus arrondis. Le premier est marqué add cup et le second skip level, et chacun porte un petit badge AD dans son coin supérieur droit.</p>
+<h2 class="sec">Comment se fait un coup</h2>
+<p>Vous touchez un tube pour prendre la bille du dessus, puis un autre tube pour la poser. C'est un coup : une bille, d'un tube à l'autre, et la bille ne voyage que si le tube d'arrivée l'accepte.</p>
+<p>Il n'y a ni glissement, ni maintien, ni visée. La bille est prise et posée en deux touchers, et le jeu dit aussitôt si le second tube l'a acceptée.</p>
+<p>Chaque coup est donc une question posée à deux tubes à la fois : celui que l'on vide et celui qui doit accepter.</p>
+<h2 class="sec">Les deux tubes du niveau 1</h2>
+<p>Le niveau 1 est la plus petite version du puzzle et il vaut la peine d'être lu de près, parce qu'il enseigne la règle sans un mot d'explication. Un tube porte une seule bille violette. L'autre porte trois billes violettes empilées jusqu'au bord.</p>
+<p>Le seul coup légal est de poser la bille seule sur la pile, ou de faire passer la bille du haut de la pile dans le tube qui sera vide une fois la bille seule partie. Les deux finissent par réunir les billes ; un seul des deux termine le niveau.</p>
+<p>C'est aussi toute la leçon du jeu en quatre billes : un tube est presque vide, un autre presque plein, et le coup qui finit le niveau est celui qui remet la bille libre là où la pile se trouve déjà.</p>
+<h2 class="sec">La règle des couleurs</h2>
+<p>Une bille peut se poser sur une bille de la même couleur, ou dans un tube qui ne contient rien. Tout le reste est refusé, et la bille revient d'où elle venait.</p>
+<p>Cette règle unique suffit à faire d'une poignée de tubes un puzzle. Chaque coup change quels tubes sont vides, et un tube vide est la chose la plus précieuse du plateau, parce que c'est le seul endroit où une nouvelle couleur peut commencer.</p>
+<p>Lue dans l'autre sens, la règle explique tout le genre. Un tube est une pile, une pile ne donne que son sommet, et un tube vide est le seul endroit où une couleur peut naître, ce qui rend un vidage digne d'un coup qui ne rapporte rien.</p>
+<h2 class="sec">add cup et skip level</h2>
+<p>Les deux boutons du bas sont les sorties de secours. add cup ajoute un tube, ce qui revient à donner une place à une couleur qui n'en avait plus. skip level fait passer le plateau en cours.</p>
+<p>Les deux portent un petit badge AD, donc les deux sont l'aide qu'un jeu gratuit propose en échange d'une publicité. Ni l'un ni l'autre n'est nécessaire au niveau 1, et ni l'un ni l'autre ne change la règle. Aucun des deux ne reste sur le plateau une fois le niveau fini, ce qui est un petit signe qu'ils appartiennent au niveau et non au jeu.</p>
+<h2 class="sec">Finir un niveau</h2>
+<p>Quand la dernière bille se pose à sa place, le jeu affiche Good job! en travers de l'écran et propose un bouton Next Level. En pratique, cela est venu après un seul versement, tant le premier niveau est court.</p>
+<p>Le bouton Next Level est la seule chose du plateau qui fasse avancer la partie, donc un niveau fini attend plutôt qu'il ne se dépêche.</p>
+<p>Ensuite les plateaux s'allongent : plus de tubes, plus de couleurs, et davantage de tri fait dans l'ordre que vous choisissez plutôt que dans celui où les billes arrivent.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur sur ordinateur, mobile et tablette, et il est dessiné en vertical. Sur un téléphone, les tubes remplissent le milieu de l'écran et le tube se touche au pouce. Sur un ordinateur, il occupe une colonne haute et le tube se clique.</p>
+<p>Comme l'entrée est un toucher sur une grande cible, le jeu est confortable dans les deux cas. Aucun geste à apprendre, et les tubes sont assez écartés pour qu'un pouce n'en attrape pas deux.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Gardez un tube vide le plus longtemps possible. Un tube vide est l'endroit où une nouvelle couleur démarre, et un plateau dont tous les tubes sont occupés est un plateau où le prochain coup doit être le bon.</p>
+<p>Déplacez la bille du dessus, pas celle du fond. La pile ne donne que sa bille supérieure, donc l'ordre dans lequel vous creusez est l'ordre dans lequel les couleurs sortent.</p>
+<p>Terminez une couleur à la fois. Les couleurs à moitié faites réparties sur trois tubes sont l'état qui bloque un niveau, et en finir une vous rend un tube.</p>
+<p>Rien de tout cela ne demande de vitesse, et c'est bien l'idée d'un puzzle de tri.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un puzzle de tri sans horloge et sans score. Les tubes sont transparents, les billes sont vives, et la règle tient en une phrase, ce qui rend le jeu facile à prendre et difficile à lâcher.</p>
+<p>Cela convient aussi à une courte pause. Un niveau, c'est quelques touchers, il n'y a rien à installer et pas de compte à créer, et tout le plateau tient sur un écran.</p>
+==FAQ
+<details><summary>Ball Sort Puzzle Game est-il gratuit ?</summary><p>Oui. Le jeu tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Touchez un tube pour prendre la bille du dessus, puis un autre tube pour la poser. Une bille ne va que sur une bille de la même couleur ou dans un tube vide. Triez les couleurs jusqu'à ce que chaque tube n'en tienne qu'une.</p></details>
+<details><summary>Que montre le plateau au niveau 1 ?</summary><p>Deux tubes. Celui de gauche porte une seule bille violette et celui de droite trois billes violettes empilées jusqu'au bord. Un seul versement termine le niveau.</p></details>
+<details><summary>Que font add cup et skip level ?</summary><p>add cup donne un tube de plus, donc un endroit de plus pour commencer une couleur. skip level fait passer le plateau en cours. Les deux portent un petit badge AD.</p></details>
+<details><summary>Que se passe-t-il quand un niveau est fini ?</summary><p>Le jeu affiche Good job! en travers de l'écran avec un bouton Next Level. Ensuite les plateaux s'allongent, avec plus de tubes et plus de couleurs.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est dessiné en vertical et prévu pour les navigateurs d'ordinateur, de mobile et de tablette, et la seule commande est un toucher sur un tube.</p></details>

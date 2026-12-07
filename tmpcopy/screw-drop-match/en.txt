@@ -1,0 +1,49 @@
+==TITLE
+Screw Drop Match: Play Free Online
+==DESC
+Play Screw Drop Match free in your browser, no download. Tap the screws on a stack of plates, watch them drop into the tray along the top, and match the colours to clear the level.
+==LEDE
+Screws hold a stack of coloured plates together, and the tray above is where they go. Tap one, see where it lands, and work out the order that takes the whole plate apart.
+==ALT
+screw drop match
+==ARTICLE
+<h2 class="sec">What Screw Drop Match is</h2>
+<p>Screw Drop Match is a puzzle about taking something apart. Coloured plates lie on top of one another, each one pinned by screws, and your job is to unscrew them in an order that the plates allow.</p>
+<p>The provider calls it a blend of match three and physics, with the screws matched by colour to clear a level. The frame shows the two halves of that: a puzzle of layered plates in the middle, and a tray of round slots along the top where the screws collect.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait. The top of the screen has a white gear on the left and a teal pill reading Level 1, then four panels shaped like cat heads: two in purple and teal, each showing a plate with three holes in it, and two dark green ones marked Open The Box.</p>
+<p>Under those panels runs the tray. A bin sits at the left end, then eight round slots. In the frame the first holds a red bubble with a screw head in it, the next five are grey and empty, and the last two are dark with a lock on each. At the right end of the row a blue gem reads 0.</p>
+<p>The middle of the screen is the puzzle: three plates in purple, pink and teal, overlapping and transparent, with screws of several colours sitting in them. Because the plates are see-through, the layers underneath are visible through the ones on top. Three orange buttons run along the bottom, marked Change color, Open hole and Remove screws.</p>
+<h2 class="sec">How a move works</h2>
+<p>You tap a screw and it leaves the plate and drops into the tray. In the frame the first slot has just taken one, so the slot that was empty is now a red bubble with the screw sitting in it.</p>
+<p>That is the whole interaction: one tap, one screw, one place in the tray. There is no dragging to line anything up and no rotating the plates, so every move is a decision about which screw to take rather than how to place it.</p>
+<h2 class="sec">The tray along the top</h2>
+<p>The tray is the limit on the level. It has eight slots, two of them locked, so the room you actually have is smaller than the row suggests.</p>
+<p>Every screw you take occupies a slot until something clears it. The provider's note is that screws are matched by colour to clear them away, which makes the tray a holding area rather than a bin: the colours in it are the ones you are working with, and a tray full of different colours is a tray that cannot clear.</p>
+<h2 class="sec">The plates and their layers</h2>
+<p>Each plate is pinned by its own screws, and a screw can only come out if the plate above it is not in the way. The transparency is what makes the puzzle readable: you can see the layers underneath, and you can plan which plate has to come off before the one you actually want to reach.</p>
+<p>In the frame the purple plate sits on top of the pink one, and the pink sits on the teal, so the order of the stack is written into the picture. That order is the puzzle. Taking a screw that is free costs nothing; taking one that is pinned wastes a slot until you can get to it.</p>
+<h2 class="sec">The three buttons along the bottom</h2>
+<p>The orange buttons are the tools. Change color shows two arrows and two coloured dots, Open hole carries a plus, and Remove screws shows a basket.</p>
+<p>Each one answers a situation the board can create. A screw in the wrong colour, a plate with no free screw on it, a tray with no room left: those are the three ways a level stalls, and the three buttons are the three ways out. They are the reason a hard level is a puzzle rather than a dead end.</p>
+<p>Two of the eight slots being locked is a fair way to start. The first screws of a level are the ones that are easy to reach, and the room you have is enough for them while the row is still short.</p>
+<h2 class="sec">The gem counter</h2>
+<p>The blue gem at the right end of the tray reads 0 in the frame, and it is the only number on the screen. It is not a timer, so nothing is counting down while you think.</p>
+<p>That changes how the game feels. There is no clock to beat and no score climbing in the corner, only the plates and the tray, which makes a level a thing to solve at your own pace rather than a thing to survive.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait. On a phone the plates fill the screen and a screw is tapped with a thumb. On a desktop it sits in a tall column in the middle of the window and a screw is clicked.</p>
+<p>Both work because the only input is a tap on a small target. There is no swipe to learn and no pinch, and the screws are spaced widely enough on the plates that a thumb does not hit two of them at once.</p>
+<h2 class="sec">Doing well</h2>
+<p>Look at the stack before the first tap. The plate on top has free screws and the ones below do not, so the order of removal is decided before you start, not while you play.</p>
+<p>Take screws of one colour together. The tray holds eight and two of those are locked, so a tray with four colours in it is nearly full, and a nearly full tray is where levels are lost.</p>
+<p>Keep the buttons for the stall, not the start. A colour change used early is a wasted tool; the same change used when the tray has one slot left is the move that finishes the level.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a puzzle that shows you the whole board and asks you to work out the order. The plates are flat and bright, the screws are clear at a glance, and nothing on the screen moves on its own.</p>
+<p>It also suits a quiet few minutes. There is no clock, no download and no account, and a level is short enough to finish in one sitting and long enough to need a second look at the stack.</p>
+==FAQ
+<details><summary>Is Screw Drop Match free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Tap a screw on the plates. It leaves the plate and drops into the first empty slot of the tray along the top. Match the colours in the tray to clear them and work your way down through the plates.</p></details>
+<details><summary>What is the tray along the top?</summary><p>It holds the screws you have taken. It has eight slots and two of them are locked, so the space you have is smaller than the row. A screw stays there until its colour clears.</p></details>
+<details><summary>Why are the plates see-through?</summary><p>So you can see the layers underneath. A screw can only come out when the plate above it is out of the way, and the transparency lets you plan which plate has to come off first.</p></details>
+<details><summary>What do the three orange buttons do?</summary><p>They are the tools: Change color, Open hole and Remove screws. Each one answers a way a level can stall, such as a screw in the wrong colour or a plate with no free screw left.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is drawn in portrait and built for desktop, mobile and tablet browsers, and the only control is a tap on a screw.</p></details>

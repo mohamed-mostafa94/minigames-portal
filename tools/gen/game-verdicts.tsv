@@ -9,10 +9,15 @@ jewels-mystery-match-3-puzzle	hold	reviewer A batch 5	board ignores input on a c
 explainable-minesweeper	pass	reviewer A batch 5	real input changes the board
 gemcrafter	pass	reviewer A batch 5	real input changes the board
 flower-collection	hold	reviewer A batch 5 addendum	no real move out of the board
-good-flower-master	hold	reviewer A batch 5 addendum	no real move out of the board
+good-flower-master	pass	reviewer A, 7 Dec	played: Lv:1 with three pots on a shelf, tapping one pot then another moved a bloom across (blue flower pot 2 to pot 3, white lily pot 1 to pot 2), the board changes on every tap pair; the star counter stayed at 0 and the timer at 05:00 through the session
 the-lost-city-puzzle-match-3	pass	reviewer A batch 6	reached a real move
 lost-treasures-match-3-myg	hold	reviewer A batch 6	same art and map as the-lost-city-puzzle-match-3
 fruit-merge-reloaded	pass	reviewer A batch 6	reached a real move
 building-a-house-match-3	hold	reviewer A batch 7	board renders but ignores input, moves stuck at 18 through five attempts
-merge-3d-match-3-balloons	pending	reviewer A batch 7	own loader was still at 70% when the run ended, no verdict yet
+merge-3d-match-3-balloons	pass	reviewer A, 7 Dec	played: level hub, LEVEL 1, timer 04:55 to 04:33, swiped the cluster and the row filled 0 to 2 (watermelon, basket)
 sands-of-anubis	pass	reviewer A, 7 Dec	cleared live after the wheel wording came off all three languages; legacy GameMonetize page from d99c3d6b
+spooky-merge	pass	reviewer A, 7 Dec	played: PLAY, score 0 to 2 and coins 0 to 2 after three taps, two pumpkins merged into a black cat and Next changed from pumpkin to cat
+screw-drop-match	pass	reviewer A, 7 Dec	played: Start Game, Level 1 overlapping-plate puzzle, tapping a purple screw filled the first round slot in the top tray
+nuts-bolts-wood-screw-puzzle	pass	reviewer A, 7 Dec	played: PLAY, level select with only level 1 unlocked, tapping the top screw removed it and filled the first of three holes in the collect tray
+cubica	pass	reviewer A, 7 Dec	played: splash, content update bar finished, Play, Level 1 Moves 35 and a 30-crystal goal, two taps took Moves to 34 and crystals to 20 and re-dealt the board
+ball-sort-puzzle-game	pass	reviewer A, 7 Dec	played: Level 1 with two tubes, tapping the single-ball tube then the full tube poured the ball across and the game answered Good job! with a Next Level button

@@ -1,0 +1,54 @@
+==TITLE
+Cubica: Play Free Online
+==DESC
+Play Cubica free in your browser, no download. Find two identical cubes touching each other, tap one, and clear the board down to the crystal goal before the moves run out.
+==LEDE
+A board of cubes with hearts, stars, smiles and gems on their faces, and a counter that tells you how many moves are left. Two of a kind are enough here, so the whole board is a set of pairs waiting to be found.
+==ALT
+cubica
+==ARTICLE
+<h2 class="sec">What Cubica is</h2>
+<p>Cubica is a block puzzle where the cubes are the pieces. Two cubes with the same face that touch each other can be cleared together, and the board re-forms around the gap they leave.</p>
+<p>The provider calls it a match two rather than a match three, and the difference is the whole game. You are not swapping neighbours to line up a third piece. You are looking for a pair that is already side by side and taking it.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait. Across the top a cream panel holds the word Moves with 34 under it, a second panel in the middle holds a purple crystal and the number 20, and a blue pause button sits at the right.</p>
+<p>The board fills the middle of the screen and it is not a plain rectangle: it is a rounded shape with steps cut out of the corners, so the playable area is a cross with soft edges. Every cube on it has a face: red hearts, yellow stars, green smiling faces, orange sunbursts and purple crystals, all of them drawn as glossy rounded blocks.</p>
+<p>Along the bottom sit five square blue buttons, each with a white padlock on it.</p>
+<h2 class="sec">How a move works</h2>
+<p>You tap one of two matching cubes that are touching, and the pair goes. In the frame the board has already been played: the moves counter reads 34 and the crystal counter 20, so two taps have been spent and the board has been re-dealt with the new faces.</p>
+<p>That is the whole control. One tap takes a pair, the gap closes, and the cubes that were above shift down. There is no dragging, no swapping and nothing to hold.</p>
+<h2 class="sec">Matching two, not three</h2>
+<p>Two is a much lower bar than three, and it changes the way the board is read. A match three board is scanned for lines; this one is scanned for edges, because every pair that shares a side is a move you can take.</p>
+<p>It also means the board empties faster than it looks. A shape full of cubes is really a shape full of pairs, and the puzzle is in the order rather than in the search.</p>
+<h2 class="sec">Moves and the crystal goal</h2>
+<p>The number under Moves is the budget for the level, and it goes down by one with every pair you take. The panel beside it holds a crystal and a number, which is the goal: the frame shows 20 against a level that asked for 30.</p>
+<p>Two numbers, then, and they pull in opposite directions. Crystals are what the level wants, moves are what you have to spend getting them, and a level that ends with the goal unmet usually spent its moves on pairs that were easy rather than pairs that were worth it.</p>
+<h2 class="sec">The bonuses</h2>
+<p>The provider's note is that a combination of more than five cubes creates a bonus on the board, that a bigger combination gives a bigger bonus, and that the bonus you have is shown on the cube icon.</p>
+<p>The counters are worth watching for a second reason. Moves going down is the level budget, crystals going up is progress, and the gap between the two tells you whether the level is going well.</p>
+<p>That is the reason to look past the single pair. Taking two is always available somewhere; taking a long run of the same face is what pays, and the counter in the frame is the record of what has been built up so far.</p>
+<h2 class="sec">Starting it up</h2>
+<p>The game is a Unity build, so the first load does a little more than open a page. A content update runs with its own progress bar, and on a normal connection it finishes inside a minute.</p>
+<p>After that the game opens on its splash screen and a Play button. Nothing else is asked for: no account, no name, no sign-in.</p>
+<p>The wait is worth it once. After the update the game opens straight onto the level and does not ask again.</p>
+<h2 class="sec">The board and its shape</h2>
+<p>The stepped outline is not decoration. Cubes at the edge of the cross have fewer neighbours than cubes in the middle, so the same face is easier to pair on the rim than at the centre.</p>
+<p>That gives the board a direction. Work the arms of the cross first, where a pair has two or three sides to choose from, and the middle opens up with cubes that suddenly have room around them.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and the provider lists it as both landscape and portrait. On a phone the board fills the screen and a cube is tapped with a thumb; on a desktop it sits in the middle of the window and a cube is clicked.</p>
+<p>Because the input is a single tap, there is no gesture to learn and no precision needed beyond hitting one cube rather than its neighbour. The padlocked buttons along the bottom are the only part of the screen that does not respond to a tap.</p>
+<h2 class="sec">Doing well</h2>
+<p>Look for the pair that opens the most. Two cubes in the middle of the board free more neighbours than two on the rim, and the cubes that fall in behind them arrive with space around them.</p>
+<p>Save the long runs. A run of the same face is worth more than the taps it costs, and taking it early, before the board has shifted, usually means taking it again later at a worse price.</p>
+<p>Watch the moves rather than the crystals. The crystals come from the pairs, so they take care of themselves; the moves only go one way.</p>
+<p>And when two pairs look equal, take the one higher up the board. The cubes below it have more room to fall into, and the board stays open a little longer.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a matching puzzle with a different question. Two instead of three makes the board quicker to read and the decisions sharper, and the cubes are drawn with enough character that the faces do the work of telling them apart.</p>
+<p>It also suits a short session. A level is a few minutes and a fixed number of moves, there is nothing to install beyond the first load, and no account to make.</p>
+==FAQ
+<details><summary>Is Cubica free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Find two cubes with the same face that touch each other and tap one of them. The pair clears, the cubes above drop into the gap, and the board re-forms.</p></details>
+<details><summary>Do you match two or three?</summary><p>Two. This is a match two puzzle, so any two identical cubes that share a side can be cleared together. You do not swap neighbours and you do not need a third piece.</p></details>
+<details><summary>What are the two numbers at the top?</summary><p>The one under Moves is the moves you have left in the level. The one beside the purple crystal is the crystals collected so far. In the frame they read 34 and 20.</p></details>
+<details><summary>What are the padlocked buttons at the bottom?</summary><p>Five square buttons with white padlocks. They are locked in the frame, so they are not part of the board until the game opens them.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is built for desktop, mobile and tablet browsers and listed as both landscape and portrait, and the only control is a tap on a cube.</p></details>

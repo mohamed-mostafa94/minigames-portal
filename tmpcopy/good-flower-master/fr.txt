@@ -1,0 +1,51 @@
+==TITLE
+Good Flower Master : jouez gratuitement en ligne
+==DESC
+Jouez à Good Flower Master gratuitement dans le navigateur, sans téléchargement. Touchez un pot, puis un autre, et regardez les fleurs passer d'un pot à l'autre jusqu'à ce que l'étagère soit rangée.
+==LEDE
+Trois pots de terre cuite sur une étagère de bois, et des fleurs qui changent de place quand on les touche. Le plateau est petit, les touchers sont simples, et le puzzle est de trouver où va chaque fleur.
+==ALT
+good flower master
+==ARTICLE
+<h2 class="sec">Ce qu'est Good Flower Master</h2>
+<p>Good Flower Master est un petit puzzle d'arrangement. Trois pots sont posés sur une étagère, chacun avec quelques fleurs, et votre travail est de déplacer les fleurs de l'un à l'autre jusqu'à ce que l'étagère soit rangée.</p>
+<p>Le fournisseur décrit un jeu d'arrangement de fleurs en motifs, avec des niveaux de plus en plus difficiles et des indices pour les plus délicats. Le cadre montre la version douce de cette idée : une étagère, trois pots, et une poignée de fleurs à mettre à leur place.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical, et sa plus grande partie est un fond vide à rayures verticales sombres. En haut, un engrenage dans un cercle bleu à gauche, puis une étoile dorée suivie d'un 0, puis un chronomètre qui affiche 05:00, et à droite une pastille marquée Lv:1.</p>
+<p>L'étagère traverse le milieu de l'écran avec trois pots de terre cuite. Le premier tient un seul lys blanc. Le deuxième tient deux lys blancs et une fleur bleue. Le troisième tient deux fleurs bleues.</p>
+<p>En bas, quatre cercles bleus portent chacun un cadenas doré, avec les mentions Unlock at lv4, Unlock at lv6, Unlock at lv8 et Unlock at lv2, dans cet ordre.</p>
+<h2 class="sec">Comment se fait un coup</h2>
+<p>Vous touchez un pot puis un autre, et une fleur passe du premier au second. Dans le cadre, une fleur bleue vient d'aller du pot du milieu vers celui de droite, et un lys blanc du pot de gauche vers celui du milieu, ce que donne une paire de touchers une fois posée.</p>
+<p>C'est toute la commande. Il n'y a rien à faire glisser et rien à maintenir : deux touchers, une fleur déplacée. L'étagère se redessine après chaque paire, donc l'image est toujours l'état courant du puzzle.</p>
+<h2 class="sec">Les trois pots</h2>
+<p>Trois pots, c'est un petit plateau, et c'est justement l'idée. Chaque toucher change le contenu de deux pots à la fois, donc l'arrangement bouge plus vite qu'il n'en a l'air, et un mauvais coup est facile à défaire comme à refaire par accident.</p>
+<p>Les fleurs sont dessinées en lys et en fleurs bleues rondes sur des tiges vertes, dressées hors de la terre. Les compter, c'est toute la lecture : un pot avec une fleur blanche est un pot qui en attend deux, et un pot avec deux bleues est un pot qui en a une à donner.</p>
+<p>L'étagère est tout l'univers du niveau, et cela garde le compte honnête. Il n'y a pas de réserve derrière l'écran ni de seconde étagère où puiser, donc chaque fleur déplacée est une de celles que l'on voit.</p>
+<h2 class="sec">L'étoile et le chronomètre</h2>
+<p>Deux éléments de la rangée du haut ressemblent à un score et à une horloge, et il vaut la peine d'être clair sur les deux. L'étoile est à 0 et elle est restée à 0 pendant toute une séance de touchers. Le chronomètre affiche 05:00 et n'a pas bougé de 05:00 non plus.</p>
+<p>Le jeu tel qu'il tourne n'est donc pas une course contre le temps. Rien sur l'étagère n'est chronométré et rien n'est noté, ce qui laisse l'arrangement lui-même : les pots, les fleurs et l'ordre des touchers. Considérez la rangée du haut comme un décor tant qu'elle ne bouge pas.</p>
+<p>Cela veut aussi dire qu'une séance n'a pas de fin naturelle, ce qui vaut la peine d'être su avant de commencer.</p>
+<h2 class="sec">Les quatre cases verrouillées</h2>
+<p>Les cercles bleus du bas sont la partie de l'écran qui attend visiblement quelque chose. Chacun porte un cadenas doré et un numéro de niveau, et les numéros se lisent 4, 6, 8 et 2 de gauche à droite.</p>
+<p>Quatre choses verrouillées au niveau 1, c'est une promesse plutôt qu'une mécanique : ce qu'elles ouvrent ne fait pas partie de la première étagère. L'ordre des numéros vaut la peine d'être noté, parce qu'il suggère une rangée remplie au fil du jeu plutôt que triée.</p>
+<h2 class="sec">Les niveaux</h2>
+<p>La pastille en haut à droite marque le niveau, et elle affiche Lv:1. C'est le seul endroit où le numéro apparaît, donc une séance, c'est une étagère tant que le jeu ne vous emmène pas plus loin.</p>
+<p>Le fournisseur indique que chaque niveau devient plus exigeant. Au vu du cadre, cela voudra dire plus de pots, plus de fleurs, ou les deux, et les cases verrouillées du bas sont l'autre moitié de la même idée.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur sur ordinateur, mobile et tablette, et il est dessiné en vertical. Sur un téléphone, l'étagère occupe la largeur de l'écran et le pot se touche au pouce. Sur un ordinateur, il occupe une colonne haute au milieu de la fenêtre.</p>
+<p>Comme l'entrée est une paire de touchers sur de grandes cibles, le jeu est confortable des deux côtés. Aucun geste à apprendre, rien à balayer, et aucune précision demandée au-delà d'un pot plutôt que l'étagère en dessous.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Comptez avant de toucher. Les pots disent seulement où sont les fleurs, pas où elles devraient être, donc le premier coup utile est de voir quel pot est trop plein et lequel en manque.</p>
+<p>Déplacez d'abord celle qui est seule. Une fleur unique dans son pot est la pièce qui doit voyager le plus loin, et la bouger tôt laisse aux deux autres le temps de se tasser.</p>
+<p>Gardez un pot comme atelier. Avec trois pots il n'y a pas de réserve, mais celui qui est le plus proche du bon est celui à laisser tranquille, et les deux autres sont l'endroit du remue-ménage.</p>
+<p>Un pot déjà juste est une information, pas seulement un endroit où se poser. Laissez-le tranquille et il vous dit ce que les deux autres doivent devenir.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un puzzle d'arrangement tranquille, sans horloge et sans score. L'étagère est petite, les fleurs sont dessinées plutôt qu'animées, et une séance est une poignée de touchers plutôt qu'une course.</p>
+<p>Cela convient aussi à une très courte pause. Rien à installer, pas de compte à créer, et tout le plateau tient sur un écran sans rien de caché derrière un menu. Rien sur l'étagère n'est chronométré non plus, donc l'onglet peut rester ouvert et attendre. Un pot à la fois suffit à faire avancer la séance, et rien ne presse.</p>
+==FAQ
+<details><summary>Good Flower Master est-il gratuit ?</summary><p>Oui. Le jeu tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Touchez un pot puis un autre, et une fleur passe du premier au second. L'étagère se redessine après chaque paire de touchers.</p></details>
+<details><summary>Combien y a-t-il de pots ?</summary><p>Trois, sur une étagère de bois au milieu de l'écran. Dans le cadre, le premier tient un lys blanc, le deuxième deux lys blancs et une fleur bleue, et le troisième deux fleurs bleues.</p></details>
+<details><summary>Le chronomètre décompte-t-il ?</summary><p>Dans le cadre il affiche 05:00, et il est resté à 05:00 pendant toute une séance de touchers. Rien sur l'étagère n'est chronométré.</p></details>
+<details><summary>À quoi sert le compteur d'étoiles ?</summary><p>Il est à 0 dans le cadre et il est resté à 0 pendant la séance, donc ce n'est pas un score que l'on gagne en déplaçant des fleurs.</p></details>
+<details><summary>Que sont les boutons verrouillés du bas ?</summary><p>Quatre cercles bleus à cadenas doré, marqués Unlock at lv4, lv6, lv8 et lv2. Ils sont verrouillés au niveau 1 et ne font pas partie de la première étagère.</p></details>

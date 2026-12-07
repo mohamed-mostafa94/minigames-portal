@@ -1,0 +1,53 @@
+==TITLE
+Ball Sort Puzzle Game: Play Free Online
+==DESC
+Play Ball Sort Puzzle Game free in your browser, no download. Tap a tube to lift the top ball, tap another to drop it, and sort the colours until every tube holds one of them.
+==LEDE
+Two glass tubes, four purple balls, and one rule: a ball can only land on its own colour or in an empty tube. The whole game is that rule and the order you move in.
+==ALT
+ball sort puzzle game
+==ARTICLE
+<h2 class="sec">What Ball Sort Puzzle Game is</h2>
+<p>Ball Sort Puzzle Game is a sorting puzzle played with test tubes. Each tube holds a stack of coloured balls, and the aim is to get every tube holding a single colour and nothing else.</p>
+<p>The provider calls it soothing and mentally stimulating, which is a fair description of the shape. There is no clock on the board and nothing to shoot at, only a few tubes and a rule about where a ball is allowed to land.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait and the background is a flat dark navy with a scatter of faint squares drifting across it. Across the top there is a pause button in a blue rounded square on the left, the words Level 1 in the middle, and a circular restart arrow in a blue square on the right.</p>
+<p>The middle of the screen holds two glass test tubes standing side by side. In the frame the left tube has a single purple ball resting at the bottom, and the right tube is full to the top with three purple balls.</p>
+<p>Along the bottom are two blue rounded buttons. The first is marked add cup and the second skip level, and each carries a small AD badge in its top right corner.</p>
+<h2 class="sec">How a move works</h2>
+<p>You tap a tube to lift the ball on top of the stack, then tap another tube to drop it. That is a move: one ball, from one tube to another, and the ball only travels if the tube it is going to will accept it.</p>
+<p>There is no dragging, no holding and no aiming. The ball is picked up and put down with two taps, and the game tells you immediately whether the second tube took it.</p>
+<p>So every move is a question put to two tubes at once: the one you are emptying and the one that has to accept.</p>
+<h2 class="sec">The two tubes at level 1</h2>
+<p>Level 1 is the smallest version of the puzzle and it is worth reading closely, because it teaches the rule without a word of instruction. One tube holds a single purple ball. The other holds three purple balls stacked to the rim.</p>
+<p>The only legal move is to move the single ball onto the stack, or to move the top ball of the stack into the tube that will be empty once the single ball leaves. Both end with the balls in one place; only one of them finishes the level.</p>
+<p>It is also the whole lesson of the game in four balls. One tube is nearly empty, the other is nearly full, and the move that finishes the level is the one that puts the loose ball where the stack already is.</p>
+<h2 class="sec">The rule about colours</h2>
+<p>A ball can be dropped onto a ball of the same colour, or into a tube with nothing in it. Anything else is refused, and the ball goes back where it came from.</p>
+<p>That single rule is what turns a handful of tubes into a puzzle. Every move you make changes which tubes are empty, and an empty tube is the most valuable thing on the board, because it is the only place a ball of a new colour can start.</p>
+<p>Read the rule the other way round and it explains the whole genre. A tube is a stack, a stack only gives its top, and an empty tube is the only place a new colour can begin, which is why emptying one is worth a move that scores nothing.</p>
+<h2 class="sec">add cup and skip level</h2>
+<p>The two buttons along the bottom are the ways out. add cup gives you another tube, which is the same as giving you somewhere to put a colour that has nowhere to go. skip level moves you past a board you do not want to finish.</p>
+<p>Both carry a small AD badge, so both are the sort of help a free game offers in exchange for an advert. Neither is needed on level 1, and neither changes the rule. Neither button stays on the board once a level is finished, which is a small sign that they belong to the level rather than to the game.</p>
+<h2 class="sec">Finishing a level</h2>
+<p>When the last ball lands in its place the game says Good job! across the screen and offers a Next Level button. In practice that came after a single pour, which is how short the first level is.</p>
+<p>The Next Level button is the only thing on the board that moves the game on, so a finished level waits for you rather than rushing past.</p>
+<p>After that the boards get longer: more tubes, more colours, and more of the sorting done in the order you choose rather than in the order the balls arrive.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait. On a phone the tubes fill the middle of the screen and a tube is tapped with a thumb. On a desktop it sits in a tall column and a tube is clicked.</p>
+<p>Because the input is a tap on a large target, the game is comfortable either way. There is no gesture to learn, and the tubes are far enough apart that a thumb does not catch two of them at once.</p>
+<h2 class="sec">Doing well</h2>
+<p>Keep a tube empty as long as you can. An empty tube is where a new colour starts, and a board with every tube occupied is a board where the next move has to be a good one.</p>
+<p>Move the top ball, not the bottom one. The stack only gives you its top, so the order you dig in is the order the colours come out.</p>
+<p>Sort one colour at a time. Half-finished colours spread across three tubes are the state that stalls a level, and finishing one of them gives you a tube back.</p>
+<p>None of that needs speed, which is the point of a sorting puzzle.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a sorting puzzle with no clock and no score. The tubes are clear, the balls are bright, and the rule fits in a sentence, which makes the game easy to pick up and hard to put down.</p>
+<p>It also suits a short break. A level is a few taps, there is nothing to install and no account to make, and the whole board is on one screen.</p>
+==FAQ
+<details><summary>Is Ball Sort Puzzle Game free to play?</summary><p>Yes. It runs in the browser here with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Tap a tube to lift the ball on top, then tap another tube to drop it. A ball only goes onto a ball of the same colour or into an empty tube. Sort the colours until every tube holds one.</p></details>
+<details><summary>What is on the board at level 1?</summary><p>Two tubes. The left one holds a single purple ball and the right one holds three purple balls stacked to the top. A single pour finishes the level.</p></details>
+<details><summary>What do add cup and skip level do?</summary><p>add cup gives you another tube, which is another place to start a colour. skip level moves you past the current board. Both carry a small AD badge.</p></details>
+<details><summary>What happens when a level is finished?</summary><p>The game shows Good job! across the screen with a Next Level button. After that the boards get longer, with more tubes and more colours.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is drawn in portrait and built for desktop, mobile and tablet browsers, and the only control is a tap on a tube.</p></details>

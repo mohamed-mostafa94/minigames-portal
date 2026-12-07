@@ -1,0 +1,51 @@
+==TITLE
+Screw Puzzle Master : jouez gratuitement en ligne
+==DESC
+Jouez à Screw Puzzle Master gratuitement dans le navigateur, sans téléchargement. Retirez les vis de chaque structure, rangez-les dans les cases par couleur et démontez tout le plateau sans manquer de place.
+==LEDE
+Une forme couverte de vis colorées et une rangée de cases à remplir. Prenez les vis libres, gardez les couleurs ensemble, et laissez la structure se défaire pièce par pièce.
+==ALT
+screw puzzle master, nuts and bolts wood screw puzzle
+==ARTICLE
+<h2 class="sec">Ce qu'est Screw Puzzle Master</h2>
+<p>Screw Puzzle Master est un puzzle de démontage. Chaque niveau montre une structure tenue par des écrous et des vis, et vous les retirez un par un jusqu'à ce qu'il ne reste rien.</p>
+<p>Le fournisseur présente la chose comme un travail plutôt qu'un jeu : les pièces doivent servir ailleurs, donc elles doivent venir entières et être rangées correctement. Le jeu a la même forme. Rien n'est détruit et rien n'est jeté, les pièces sont triées.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le cadre est vertical. Un bouton maison, le mot LEVEL 1 et un engrenage traversent le haut. En dessous se trouvent les cases : deux boîtes bleues marquées AD, puis une case bleue à trois alvéoles rondes avec un badge en croix sur la troisième, puis une case verte à trois alvéoles vides. Une ligne de cinq petits points bleus passe sous les cases.</p>
+<p>Le centre de l'écran est le niveau : une tête de lutin de Noël au bonnet rose, au visage clair et aux deux yeux en étoile verte, couverte de vis colorées en vert, jaune, rouge, bleu, violet et brun. Chaque tête de vis est une petite croix dans un cercle.</p>
+<p>Trois boutons en bas sont dessinés comme des tuiles cyan avec un marteau, un pinceau et une perceuse, chacun portant un petit badge rouge.</p>
+<h2 class="sec">Comment se fait un coup</h2>
+<p>Vous touchez une vis, elle quitte le plateau et rejoint la rangée de collecte. Dans le cadre, la première alvéole vient d'en recevoir une : une alvéole qui était vide porte maintenant un disque vert avec une croix.</p>
+<p>C'est tout le coup. Il n'y a rien à faire glisser pour aligner et pas de second toucher pour confirmer, donc le jeu pose une seule question à chaque étape : quelle vis, et dans quel ordre.</p>
+<h2 class="sec">Les cases et les couleurs</h2>
+<p>Les cases sont la règle qui fait du niveau un puzzle plutôt qu'une suite de touchers. Le fournisseur indique que chaque case tient trois écrous ou vis et que seules celles de la même couleur peuvent y entrer. Une case complète quitte la rangée.</p>
+<p>La place n'est donc pas un long plateau mais une série de petites cases, et chaque vis prise s'empare d'une part de case. Une vis dont la couleur n'a pas encore de case ouverte est celle qui coûte cher : elle prend de la place et ne rend rien avant l'arrivée de ses partenaires.</p>
+<p>Trois, c'est aussi le nombre qui rend une case intéressante à commencer. Une vis d'une couleur est une promesse sur une alvéole, deux est un plan, et trois vide la case et rend l'alvéole.</p>
+<h2 class="sec">Le plateau sous les vis</h2>
+<p>La structure est dessinée en pièces plates posées les unes sur les autres, et les pièces laissent voir les couches. Une vis ne sort que si rien ne la recouvre, donc l'ordre dans lequel on les prend est décidé par l'empilement autant que par les couleurs.</p>
+<p>C'est ce qui fait du visage du lutin un vrai plateau. Le bonnet couvre le visage, le visage couvre son propre bord inférieur, et une vis en haut du bonnet est libre alors que celles du dessous ne le sont pas. En partant de l'extérieur, le niveau s'ouvre ; en commençant par le milieu, les cases se remplissent de vis impossibles à placer.</p>
+<h2 class="sec">Les trois outils</h2>
+<p>Les trois tuiles du bas sont la sortie d'une mauvaise position. Un marteau, un pinceau et une perceuse, chacun avec un petit badge rouge, ce qui est la façon qu'a le jeu de dire qu'ils ne sont pas gratuits.</p>
+<p>Ils sont là pour le moment où un niveau cesse d'avancer : une couleur sans case ouverte, une case qui ne se complète pas, une vis hors d'atteinte. Utilisé au bon moment, l'un d'eux remet un plateau bloqué en mouvement.</p>
+<h2 class="sec">Le choix des niveaux</h2>
+<p>Le jeu s'ouvre sur un choix de niveaux, et dans le cadre seul le niveau 1 est déverrouillé. Les niveaux sont des structures et non des grilles, donc chacun est un nouvel objet à démonter plutôt que le même plateau avec une horloge plus courte.</p>
+<p>Les points sous les cases suggèrent une suite de niveaux courts plutôt qu'un seul long, et le numéro du niveau reste à l'écran tout du long, donc la question de l'endroit où l'on se trouve ne se pose pas.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu tourne dans un navigateur sur ordinateur, mobile et tablette, et il est dessiné en vertical. Sur un téléphone, la structure remplit l'écran et les vis sont assez grandes pour être touchées au pouce. Sur un ordinateur, il occupe une colonne haute au milieu de la fenêtre.</p>
+<p>La seule entrée est un toucher sur une vis, et le fournisseur précise que le jeu est pensé pour des commandes au toucher. C'est pourquoi il tient sur un petit écran : aucun geste à rater et aucune précision demandée au-delà d'une tête de vis.</p>
+<p>L'ordre des couches est ce qu'il faut lire en premier. Une vis au bord du bonnet est libre, une vis sous le rebord ne l'est pas, et le dessin montre la différence au lieu de la cacher dans une règle.</p>
+<h2 class="sec">Bien jouer</h2>
+<p>Dégagez l'extérieur avant l'intérieur. Une vis que rien ne recouvre coûte un toucher ; une vis sous une pièce coûte une alvéole jusqu'à ce que la pièce au-dessus s'en aille.</p>
+<p>Prenez les couleurs par trois. Chaque case en veut trois de la même, donc une série d'une seule couleur complète une case et rend sa place à la rangée.</p>
+<p>Gardez les outils pour le blocage. Un plateau qui a cessé d'avancer, voilà à quoi servent les trois tuiles, et s'en servir trop tôt ne rend que le blocage suivant plus difficile.</p>
+<p>Un plateau qui a cessé d'avancer est en général à une vis de se rouvrir, et l'outil vaut mieux dépensé à trouver cette vis qu'à éviter de la chercher.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un puzzle avec une forme physique. Les vis sont vives et comptables, les pièces sont plates et nettes, et l'ensemble se lit comme un objet qu'on démonte plutôt qu'une grille qu'on vide.</p>
+<p>Cela convient aussi à une courte session. Un niveau dure quelques minutes, les cases montrent la place qui reste, et il n'y a rien à installer, pas de compte et pas d'horloge qui tourne dans un coin.</p>
+==FAQ
+<details><summary>Screw Puzzle Master est-il gratuit ?</summary><p>Oui. Le jeu tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Touchez une vis : elle quitte le plateau et rejoint la rangée de collecte. Rangez les vis dans les cases par couleur et prenez-les dans un ordre qui laisse les pièces dégagées.</p></details>
+<details><summary>Combien de vis tient une case ?</summary><p>Trois, et seules les vis de la même couleur peuvent entrer dans une même case. Une case complète quitte la rangée et la place redevient libre.</p></details>
+<details><summary>Pourquoi certaines vis ne sortent-elles pas ?</summary><p>Parce qu'une pièce de la structure les recouvre. Les pièces laissent voir les couches, donc on peut lire l'empilement, et une vis se libère quand la pièce au-dessus s'en va.</p></details>
+<details><summary>Que sont les trois tuiles du bas ?</summary><p>Ce sont les outils, dessinés en marteau, pinceau et perceuse. Chacun répond à une façon dont un niveau cesse d'avancer, par exemple une couleur sans case ouverte.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Il est dessiné en vertical et prévu pour les navigateurs d'ordinateur, de mobile et de tablette, et la seule commande est un toucher sur une vis.</p></details>
