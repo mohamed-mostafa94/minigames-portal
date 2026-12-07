@@ -17,7 +17,7 @@ body { color:#fff; font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,Aria
   display:flex; align-items:center; justify-content:center; }
 #status .logo svg { width:52px; height:52px; }
 #status h1 { margin:0; font-size:30px; font-weight:700; }
-#status .sub { color:#b9b4d9; font-size:14px; margin-top:-16px; }
+#status .sub { color:#b9b4d9; font-size:15px; margin-top:-16px; }
 #bar { width:min(320px,72vw); height:10px; border-radius:999px;
   background:rgba(255,255,255,.12); overflow:hidden; }
 #bar > div { height:100%; width:35%; border-radius:999px;
@@ -33,7 +33,7 @@ body.nr #fsbar { display:none !important; }
   display:none; align-items:center; justify-content:center; gap:10px;
   background:#14102c; border-top:1px solid rgba(255,255,255,.08); }
 #fsbtn { display:flex; align-items:center; gap:6px; padding:8px 16px; border-radius:999px;
-  background:rgba(255,255,255,.1); color:#fff; font-size:14px; font-weight:700; cursor:pointer;
+  background:rgba(255,255,255,.1); color:#fff; font-size:15px; font-weight:700; cursor:pointer;
   border:1px solid rgba(255,255,255,.22); font-family:inherit; }
 @media (orientation:landscape) and (max-height:520px) {
   #stage { bottom:0; }
@@ -42,23 +42,23 @@ body.nr #fsbar { display:none !important; }
   #backbtn { width:38px; height:30px; }
 }
 #turnhint { position:fixed; left:50%; top:50%; transform:translate(-50%,-50%); z-index:30; display:none;
-  padding:12px 18px; border-radius:14px; background:rgba(20,16,44,.93); color:#ffd9a0;
+  padding:12px 18px; border-radius:16px; background:rgba(20,16,44,.93); color:#ffd9a0;
   border:1px solid rgba(255,202,40,.45); font-size:15px; font-weight:700; text-align:center;
   opacity:0; transition:opacity .35s; pointer-events:none; max-width:76vw; }
 #upright { position:fixed; inset:0; z-index:40; display:none; flex-direction:column; align-items:center; justify-content:center;
   gap:16px; padding:24px; text-align:center; background:rgba(13,11,30,.93); }
 #upright p { margin:0; color:#ffd9a0; font-size:17px; font-weight:800; line-height:1.6; max-width:78vw; }
 #upright button { padding:9px 18px; border-radius:999px; border:1px solid rgba(255,255,255,.25);
-  background:rgba(255,255,255,.1); color:#fff; font:inherit; font-size:14px; font-weight:700; cursor:pointer; }
+  background:rgba(255,255,255,.1); color:#fff; font:inherit; font-size:15px; font-weight:700; cursor:pointer; }
 #backbtn { display:flex; align-items:center; justify-content:center; width:44px; height:36px; border-radius:999px;
   background:rgba(255,255,255,.1); color:#fff; font-size:17px; font-weight:700; cursor:pointer;
   border:1px solid rgba(255,255,255,.22); font-family:inherit; }
 #rot { position:fixed; top:calc(10px + env(safe-area-inset-top)); left:50%; transform:translateX(-50%);
-  z-index:20; display:none; padding:8px 16px; border-radius:999px; font-size:13px; white-space:nowrap;
+  z-index:20; display:none; padding:8px 16px; border-radius:999px; font-size:12px; white-space:nowrap;
   background:rgba(20,16,44,.88); color:#ffd9a0; border:1px solid rgba(255,202,40,.4); }
 #gload { position:fixed; left:50%; bottom:calc(38px + env(safe-area-inset-bottom)); transform:translateX(-50%); z-index:15; display:none;
   align-items:center; gap:8px; padding:7px 14px; border-radius:999px; pointer-events:none;
-  background:rgba(20,16,44,.86); border:1px solid rgba(255,255,255,.18); color:#fff; font-size:13px; font-weight:700; white-space:nowrap; line-height:1.2;
+  background:rgba(20,16,44,.86); border:1px solid rgba(255,255,255,.18); color:#fff; font-size:12px; font-weight:700; white-space:nowrap; line-height:1.2;
   box-shadow:0 6px 20px rgba(0,0,0,.4); }
 #gload i { width:14px; height:14px; border-radius:50%; border:2px solid rgba(255,255,255,.25); border-top-color:#FFCA28;
   animation:gspin .8s linear infinite; flex:0 0 auto; }
