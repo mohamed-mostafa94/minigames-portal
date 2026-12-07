@@ -149,9 +149,9 @@ CONTROL_WORDS = {
 # the Platform row's label differs by language and by template generation
 PLATFORM_ROW_RE = re.compile(r'<b>(?:Platform|المنصة|الجهاز|Plateforme|Plate-forme)</b><span>(.*?)</span>')
 PLATFORM_WORDS = {
-    "mobile": ("mobile", "phone", "هاتف", "téléphone"),
-    "tablet": ("tablet", "tablette", "جهاز لوحي", "لوحي"),
-    "desktop": ("desktop", "computer", "ordinateur", "حاسب"),
+    "mobile": ("mobile", "phone", "هاتف", "جوال", "تليفون", "téléphone"),
+    "tablet": ("tablet", "tablette", "جهاز لوحي", "لوحي", "تابلت"),
+    "desktop": ("desktop", "computer", "ordinateur", "حاسب", "حاسوب", "كمبيوتر"),
 }
 
 def allowance(slug):
@@ -173,7 +173,11 @@ def allowance_orientation(slug):
     return None
 
 NEGATIONS = ("not", "n't", "cannot", "never", "no longer", "pas ", "n'", "jamais",
-             "لا ", "لم ", "ليس", "غير", "بدون", "دون")
+             "لا ", "لم ", "ليس", "غير", "بدون", "دون",
+             # a sentence that names a device to rule it out is not a claim about it
+             "rather than", "instead of", "has none", "have none", "no keyboard",
+             "sans pouvoir", "sans clavier", "plutôt que", "بدلاً من", "بدلًا من", "بدل من", "لا تملك",
+             "unable", "et non", "non téléphone", "لا يستطيع")
 
 def tokens(text, table):
     """A mention inside a negated sentence is not a claim: "the mouse does not reach the board"."""
@@ -279,7 +283,8 @@ def prose_sentences(s):
     for pat in (r'<p class="lede">(.*?)</p>', r'<div class="article">(.*?)\n</div>',
                 r'<div class="faq">(.*?)\n</div>', r'<p class="devline">(.*?)</p>'):
         for m in re.finditer(pat, s, re.S):
-            out.append(re.sub(r'<[^>]+>', ' ', m.group(1)))
+            # a FAQ question is a heading, not a claim about the device
+            out.append(re.sub(r'<[^>]+>', ' ', re.sub(r'<summary>.*?</summary>', ' ', m.group(1), flags=re.S)))
     txt = re.sub(r'\s+', ' ', ' '.join(out))
     return [x.strip() for x in re.split(r'(?<=[.!?\u061f\u06d4])\s+', txt) if x.strip()]
 
