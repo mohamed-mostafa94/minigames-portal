@@ -1,6 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
+  "all": 154,
   "puzzle": 83,
   "arcade": 63,
   "cards": 7,
