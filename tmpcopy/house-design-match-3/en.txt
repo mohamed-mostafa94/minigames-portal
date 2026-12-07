@@ -13,7 +13,7 @@ house design match 3
 <h2 class="sec">The screen in the frame</h2>
 <p>The frame is landscape. A blurred living room fills the background, with a sofa on the left, shelves and a lamp on the right, and a pale floor running across the bottom.</p>
 <p>The board is a square of seven columns by seven rows on a dark blue field, and the pieces on it are orange waffles, blue buckets, green cubes, red hearts and yellow bags of popcorn. Two pieces stand out from the rest: a green gem in the top row, and a gold striped piece in the bottom row.</p>
-<p>The left side of the screen holds a tall white card. Two small stars sit at the top with a 1 between them, under them a moves badge showing 13, and below that a waffle with a 7 beside it. On the right there is another tall card with a green and purple double arrow carrying a small x2 badge, and four round grey tool buttons under it. A blue gear sits in the bottom left corner.</p>
+<p>The board fills the frame. Seven rows and seven columns of pieces, orange waffles, blue buckets, green cubes, red hearts and yellow popcorn bags, with a green gem in the top row and a gold striped piece along the bottom. Behind it is a blurred living room, a sofa on the left and shelves on the right, and the edge of a white card shows at the very left of the picture.</p>
 <h2 class="sec">Before the board: the tutorial and Skip</h2>
 <p>The level does not open on a playable board. A full screen tutorial overlay comes up first and takes every tap until it is dismissed, so the board behind it is there to look at rather than to touch.</p>
 <p>The way past it is the Skip button at the top right of the overlay. Until that is tapped, nothing on the board moves, and it is worth knowing before the first swap is attempted: a tap that seems to do nothing is a tap the overlay swallowed.</p>
@@ -21,14 +21,14 @@ house design match 3
 <p>You swap two neighbouring pieces and, if the swap makes a line of three or more of the same kind, the line clears. In the frame the board has been played twice: the moves badge reads 13 and the waffle count is down to 7, so two swaps have gone in.</p>
 <p>A clear can cascade. The provider's board is built so that the pieces that fall in can complete another line, and the frame shows a crown piece on the board, which is what a long chain leaves behind.</p>
 <h2 class="sec">The waffle target and the moves</h2>
-<p>Two numbers run the level. The moves badge on the left is the budget, and it starts at fifteen. The waffle with a number beside it in the white card is the target: the frame shows 7 left to clear, from a level that opened with 12.</p>
+<p>Two numbers run a level: a budget of moves and a target to clear. They sit on the side cards the game shows on a wide screen, and those cards are outside this crop, so the board is what the picture gives you to read.</p>
 <p>So the level is not about clearing the board. It is about clearing one kind of piece within a fixed number of swaps, which is why the first swap took three waffles at once with a cascade and the second took two.</p>
 <h2 class="sec">The room and the sofa</h2>
 <p>Before the first level there is an intro, and the intro asks you to furnish the room. The frame's session picked the Sofa for 300 coins, which took the balance from 350 to 50, and the sofa appeared with a checkmark and a new room opened behind it.</p>
 <p>That is the shape of the game around the board. The matching pays for the decorating, the decorating opens rooms, and the board is the part you actually play. The coins are the bridge between the two.</p>
 <p>The rooms are the long game: each one opens as the one before it is furnished, and the board is the same board in every one of them.</p>
 <h2 class="sec">The side panel tools</h2>
-<p>The right hand card holds the help. A green and purple double arrow at the top carries a small x2 badge, and under it sit four round grey buttons drawn with a star, a fan, a cylinder and a ball.</p>
+<p>The tools sit on the right hand card, which the picture does not show. They are for a board that has stopped moving, and the board in this frame has not.</p>
 <p>They are the tools a match three usually carries: something to change a piece, something to clear a row, something to break a block. In the frame all four are greyed, which is the game saying they are not available on this board yet.</p>
 <h2 class="sec">On a phone and on a desktop</h2>
 <p>The game runs in a browser on desktop, mobile and tablet, and the provider lists it as landscape. On a phone it is best held sideways, where the board fills the middle and the two side cards fit at the edges. On a desktop it sits in the middle of the window with the room visible around it.</p>
