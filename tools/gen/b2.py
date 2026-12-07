@@ -197,6 +197,8 @@ a{color:inherit;text-decoration:none}
  .b2-gcard{width:min(calc(100% - 48px), calc(72vh * var(--gcardr,1.4)));margin:16px auto 0}
  .b2-gcard.b2-gcard-narrow{width:min(calc(100% - 48px), 560px)}
  .b2-gcard.b2-gcard-narrow .stage{width:100%}
+ .b2-gcard.b2-gcard-cover .stage-frame{display:none}
+ .b2-gcard.b2-gcard-cover .stage{background-image:var(--gcover);background-size:contain;background-position:center center;background-repeat:no-repeat;min-height:calc(72vh - 56px)}
  .b2-gcard.b2-gcard-narrow .stage-frame{max-width:calc((72vh - 56px) * var(--gcardr,1));margin-inline:auto}
  .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
  .b2-glede{padding:8px 24px 0;margin:0 auto}
@@ -497,6 +499,12 @@ def build_game(lang, g):
     gm = re.search(r"--gposr:([0-9.]+)", stage) or re.search(r"--garr:([0-9.]+)", stage)
     style = ' style="--gcardr:%s"' % gm.group(1) if gm else ""
     cls = "b2-gcard b2-gcard-narrow" if (gm and float(gm.group(1)) < 1) else "b2-gcard"
+    # a capped frame under 200px wide is not a playable size on a landscape screen: show the cover instead
+    if gm and float(gm.group(1)) < 0.889:
+        cover = re.search(r'class="poster-bg"[^>]*src="([^"]+)"', stage)
+        if cover:
+            cls += " b2-gcard-cover"
+            style = (style[:-1] + ";--gcover:url(%s)" % cover.group(1) + '"') if style else ' style="--gcover:url(%s)"' % cover.group(1)
     out.append('<div class="%s"%s>%s</div>' % (cls, style, stage))
     out.append('<div class="b2-gh">%s<div class="b2-k">%s</div></div>' % (h1, LABEL[cat][lang]))
     if lede:
