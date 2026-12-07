@@ -636,8 +636,89 @@ GATE_JS = ('<script>function gatePhone(){var p=document.getElementById("poster")
            'if(p&&window.matchMedia("(max-width:820px)").matches){e.preventDefault();e.stopPropagation();}},true);'
            '</script>')
 
+
+# --- the allowance record is the only source of a device or an input claim ---------
+DEVICE_ORDER = ("mobile", "tablet", "desktop")
+DEVICE_NAME = {"mobile": ("mobile", "هاتف", "mobile"),
+               "tablet": ("tablet", "جهاز لوحي", "tablette"),
+               "desktop": ("desktop", "حاسب", "ordinateur")}
+CONTROL_NAME = {"finger": ("Finger", "إصبع", "Doigt"),
+                "mouse": ("Mouse", "فأرة", "Souris"),
+                "arrows": ("Arrow keys", "أسهم لوحة المفاتيح", "Flèches du clavier"),
+                "keyboard": ("Keyboard", "لوحة مفاتيح", "Clavier")}
+DEVICE_PHRASE = {"mobile": ("a phone", "هاتف", "un téléphone"),
+                 "tablet": ("a tablet", "جهاز لوحي", "une tablette"),
+                 "desktop": ("a computer", "حاسب", "un ordinateur")}
+
+
+def allowance_record(slug):
+    """The one record a page takes its device and input claims from. No record, no page."""
+    parts = _allowance_parts(slug)
+    if parts is None:
+        raise SystemExit("%s: no row in tools/gen/control-allowance.tsv; a page cannot be built without one" % slug)
+
+    def toks(i):
+        return [x.strip() for x in (parts[i] if len(parts) > i else "").split(",") if x.strip()]
+    return {"controls": toks(1), "platform": toks(2),
+            "caption": parts[3].strip() if len(parts) > 3 and parts[3].strip() else "phone",
+            "orientation": parts[4].strip() if len(parts) > 4 and parts[4].strip() else "portrait",
+            "source": parts[5].strip() if len(parts) > 5 else ""}
+
+
+def _join(items, li):
+    if len(items) == 1:
+        return items[0]
+    if li == 1:
+        return " و".join(items)
+    if li == 2:
+        return ", ".join(items[:-1]) + " et " + items[-1]
+    return ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def platform_label(rec, li):
+    """The Platform row. A record with no device says Browser and names none."""
+    devs = [d for d in DEVICE_ORDER if d in rec["platform"]]
+    if not devs:
+        return ("Browser", "المتصفّح", "Navigateur")[li]
+    return ("Browser – ", "المتصفّح – ", "Navigateur – ")[li] + _join([DEVICE_NAME[d][li] for d in devs], li)
+
+
+def controls_label(rec, li):
+    """The Controls row, one line, from the recorded inputs only."""
+    order = [c for c in ("finger", "mouse", "arrows", "keyboard") if c in rec["controls"]]
+    names = [CONTROL_NAME[c][li] for c in order]
+    sep = (" or ", " أو ", " ou ")[li]
+    return sep.join(names)
+
+
+def device_sentence(rec, li):
+    """At most one device sentence, and only when the record carries a device."""
+    devs = [d for d in DEVICE_ORDER if d in rec["platform"]]
+    if not devs:
+        return ""
+    body = _join([DEVICE_PHRASE[d][li] for d in devs], li)
+    return ("Plays in the browser on %s." % body,
+            "تعمل في المتصفّح على %s." % body,
+            "Se joue dans le navigateur sur %s." % body)[li]
+
+
+def icon_for(text):
+    """The icon follows the words: an arrow-key line never gets a finger."""
+    low = text.lower()
+    if (any(w in low for w in ("mouse", "souris", "click", "clique")) or "فأرة" in text
+            or "انقر" in text):
+        return "🖱️"
+    if (any(w in low for w in ("keyboard", "clavier", "arrow", "flèche"))
+            or "مفاتيح" in text or "أسهم" in text or "سهم" in text):
+        return "⌨️"
+    return "👆"
+
+
+
 def build(slug, lang, dry=False):
     spec = SPECS[slug]
+    li = LANGS.index(lang)
+    rec = allowance_record(slug)
     p = parse_copy(slug, lang)
     if p is None:
         print(f"  {lang}: no copy file, skipped")
@@ -738,6 +819,9 @@ def build(slug, lang, dry=False):
     once(r'(<iframe id="gameFrame"[^>]*?title=")[^"]*(")', lambda m: m.group(1) + spec["title"] + m.group(2), "frame title")
     # copy blocks
     once(r'(<p class="lede">).*?(</p>)', lambda m: m.group(1) + p["LEDE"] + m.group(2), "lede")
+    dev = device_sentence(rec, li)
+    if dev:
+        once(r'(<p class="lede">.*?</p>)', lambda m: m.group(1) + '\n    <p class="devline">' + dev + '</p>', "device sentence")
     if '<p class="altnames">' in s:
         raise SystemExit(f"{slug}:{lang}: the raw altnames line is back in the template; it is not page content")
     once(r'<div class="article">.*?\n</div>', '<div class="article">\n' + p["ARTICLE"] + '\n</div>', "article")
@@ -752,37 +836,25 @@ def build(slug, lang, dry=False):
     if len(hs) < 3:
         raise SystemExit(f"{slug}:{lang}: only {len(hs)} section headings, cannot place the figure")
     s = s[:hs[2]] + fig + s[hs[2]:]
-    # aside: info card and controls
-    li = LANGS.index(lang)
+    # aside: info card and controls, both from the allowance record and nothing else
     h_about, h_cat, h_players, h_platform, h_price, h_controls = {
         "en": ("About this game", "Category", "Players", "Platform", "Price", "Controls"),
         "ar": ("عن هذه اللعبة", "الفئة", "اللاعبون", "الجهاز", "السعر", "التحكّم"),
         "fr": ("À propos de ce jeu", "Catégorie", "Joueurs", "Plateforme", "Prix", "Commandes"),
     }[lang]
-    # the icon has to follow the words: a finger-only game must not show a mouse
-    def icon_for(text):
-        """The icon follows the words: an arrow-key line never gets a finger."""
-        low = text.lower()
-        if (any(w in low for w in ("mouse", "souris", "click", "clique")) or "فأرة" in text
-                or "انقر" in text):
-            return "🖱️"
-        if (any(w in low for w in ("keyboard", "clavier", "arrow", "flèche"))
-                or "مفاتيح" in text or "أسهم" in text or "سهم" in text):
-            return "⌨️"
-        return "👆"
-    first = spec["control"][li]
-    ctrl = ('<div class="ctrl"><span>%s</span><span>%s</span></div>\n      <div class="ctrl"><span>%s</span><span>%s</span></div>'
-            % (icon_for(first), first, icon_for(spec["control2"][li]), spec["control2"][li]))
-    aside = ('<aside class="side">\n    <div class="info-card">\n      <h2>%s</h2>\n'
-             '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
-             '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
-             '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
-             '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
-             '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
-             '    </div>\n    <div class="info-card">\n      <h2>%s</h2>\n      %s\n    </div>\n  </aside>'
-             % (h_about, h_cat, spec["category"][li], h_players, spec["players"][li],
-                h_platform, spec["platform"][li], h_price, spec["price"][li],
-                h_controls, spec["control"][li], h_controls, ctrl))
+    rows = ('<div class="info-row"><b>%s</b><span>%s</span></div>\n      ' % (h_cat, spec["category"][li])
+            + '<div class="info-row"><b>%s</b><span>%s</span></div>\n      ' % (h_players, spec["players"][li])
+            + '<div class="info-row"><b>%s</b><span>%s</span></div>\n      ' % (h_platform, platform_label(rec, li))
+            + '<div class="info-row"><b>%s</b><span>%s</span></div>' % (h_price, spec["price"][li]))
+    # an input may only be described where the record carries one; otherwise no card at all
+    ctrl_card = ""
+    if rec["controls"]:
+        label = controls_label(rec, li)
+        ctrl_card = ('\n    <div class="info-card">\n      <h2>%s</h2>\n      '
+                     '<div class="ctrl"><span>%s</span><span>%s</span></div>\n    </div>'
+                     % (h_controls, icon_for(label), label))
+    aside = ('<aside class="side">\n    <div class="info-card">\n      <h2>%s</h2>\n      %s\n    </div>%s\n  </aside>'
+             % (h_about, rows, ctrl_card))
     once(r'<aside class="side">.*?</aside>', aside, "aside")
     # structured data
     faq_json = []

@@ -1,17 +1,153 @@
 # What a rendered page may claim about input and device, per game.
-# slug	controls	platform	caption	orientation
-# controls tokens: finger, mouse, arrows, keyboard
-# platform tokens: mobile, tablet, desktop
-# caption: phone (the stage card says plays right here) or computer (it says so and asks for a keyboard)
-# orientation: landscape (the stage carries the turn-the-phone cue while it plays) or portrait
-jewel-blocks	finger	mobile,tablet	phone	portrait
-super-candy-jewels	finger,mouse	mobile,tablet,desktop	phone	portrait
-princess-rescue-fruit-connect	finger	mobile,tablet	phone	portrait
-underwater	finger	mobile,tablet	phone	landscape
-ocean-crash	finger	mobile,tablet	phone	portrait
-tiny-tomb	keyboard,arrows	desktop	computer	portrait
-spin-unlock	mouse,finger	mobile,desktop	phone	landscape
-erase-the-extra-part	mouse,finger	mobile,desktop	phone	landscape
-scampurr	mouse,finger	mobile,desktop	phone	landscape
-house-design-match-3	mouse,finger	mobile,desktop	phone	landscape
-arrow-escape-maze-puzzle	mouse,finger	mobile,desktop	phone	landscape
+# slug	controls	platform	caption	orientation	source
+# controls tokens: finger, mouse, arrows, keyboard  (empty = the page carries no Controls row)
+# platform tokens: mobile, tablet, desktop  (empty = the page says Browser and names no device)
+# caption: phone (the stage card says plays right here) or computer (it asks for a keyboard)
+# orientation: landscape (the stage carries the turn-the-phone cue) or portrait
+# source: what recorded this row. A row may only carry a device or an input that something
+#         actually observed. "untested" means nothing did, so the page names no device and
+#         carries no Controls row. This file is the only source of either.
+10x10-block-puzzle-classic			phone	portrait	untested
+2048			phone	portrait	untested
+2048-x2-merge-blocks			phone	portrait	untested
+arrow-escape-maze-puzzle	mouse,finger	mobile,desktop	phone	landscape	reviewer A, 7 Dec
+ball-sort-puzzle-game			phone	portrait	untested
+basket-champs			phone	portrait	untested
+basketball-stars			phone	portrait	untested
+beach-bowling-3d			phone	portrait	untested
+blocks			phone	portrait	untested
+bouncy-dunk			phone	portrait	untested
+breakit			phone	portrait	untested
+bricks-breaker-deluxe			phone	portrait	untested
+buba-jumpe			phone	portrait	untested
+bubble-shooter-pop			phone	portrait	untested
+bus-parking-out			phone	portrait	untested
+card-sequence			phone	portrait	untested
+checkers-legend			phone	portrait	untested
+colony-flow			phone	portrait	untested
+color-blast			phone	portrait	untested
+color-blocks			phone	portrait	untested
+colored-water-and-pin			phone	portrait	untested
+connect-3			phone	portrait	untested
+cubica			phone	portrait	untested
+cut-the-rope			phone	portrait	untested
+cut-the-rope-experiments			phone	portrait	untested
+cut-the-rope-magic			phone	portrait	untested
+daruma-matching			phone	portrait	untested
+dd-blocky			phone	portrait	untested
+dispatch-panic			phone	portrait	untested
+domino-legend			phone	portrait	untested
+drag-racing-club			phone	portrait	untested
+draw-save-puzzle			phone	portrait	untested
+draw-the-path-puzzle			phone	portrait	untested
+drop-planets			phone	portrait	untested
+drop-the-number-merge-game			phone	portrait	untested
+duckling-rush-io			phone	portrait	untested
+epic-duck			phone	portrait	untested
+erase-the-extra-part	mouse,finger	mobile,desktop	phone	landscape	recorded in the allowance file before this column existed
+everything-forge			phone	portrait	untested
+explainable-minesweeper			phone	portrait	untested
+faily-skater			phone	portrait	untested
+falling-fruits			phone	portrait	untested
+fidget-spinner-mania			phone	portrait	untested
+fit-cats			phone	portrait	untested
+flip-match			phone	portrait	untested
+foot-chinko			phone	portrait	untested
+football-heads			phone	portrait	untested
+football-masters			phone	portrait	untested
+football-panda			phone	portrait	untested
+fruit-merge-reloaded			phone	portrait	untested
+gemcrafter			phone	portrait	untested
+get-10			phone	portrait	untested
+go-chicken-go			phone	portrait	untested
+gold-miner			phone	portrait	untested
+good-flower-master			phone	portrait	untested
+gravity-merge			phone	portrait	untested
+happy-color-sort-puzzle			phone	portrait	untested
+helix-blitz			phone	portrait	untested
+house-design-match-3	mouse,finger	mobile,desktop	phone	landscape	reviewer A, 7 Dec
+hungry-sheep			phone	portrait	untested
+ice-ball-run			phone	portrait	untested
+icy-purple-head			phone	portrait	untested
+idle-gold-miner			phone	portrait	untested
+jelly-mix-up			phone	portrait	untested
+jewel-aquarium			phone	portrait	untested
+jewel-blocks	finger	mobile,tablet	phone	portrait	touch harness 12-07
+jewel-legend			phone	portrait	untested
+just-bubbles			phone	portrait	untested
+just-golf			phone	portrait	untested
+kaiten-sushi			phone	portrait	untested
+kobadoo-flags			phone	portrait	untested
+kobadoo-shapes			phone	portrait	untested
+laser-maze			phone	portrait	untested
+lipuzz-water-sort-puzzle			phone	portrait	untested
+match-4			phone	portrait	untested
+merge-3d-match-3-balloons			phone	portrait	untested
+merge-dragons			phone	portrait	untested
+merge-for-renovation			phone	portrait	untested
+microplastics-feeding			phone	portrait	untested
+minesweeper			phone	portrait	untested
+monster-go			phone	portrait	untested
+moto-maniac-2			phone	portrait	untested
+moto-x3m-spooky-land			phone	portrait	untested
+my-parking-lot			phone	portrait	untested
+nest-quest			phone	portrait	untested
+number-sum			phone	portrait	untested
+nut-sort-color-puzzle-game			phone	portrait	untested
+nuts-bolts-wood-screw-puzzle			phone	portrait	untested
+ocean-crash	finger	mobile,tablet	phone	portrait	touch harness 12-27
+pack-the-van			phone	portrait	untested
+paco-paco			phone	portrait	untested
+penalty-shooters			phone	portrait	untested
+penguin-splash			phone	portrait	untested
+petdoku			phone	portrait	untested
+planet-escape			phone	portrait	untested
+poly-art			phone	portrait	untested
+portal			phone	portrait	untested
+pour-coffee			phone	portrait	untested
+princess-rescue-fruit-connect	finger	mobile,tablet	phone	portrait	touch harness 12-07
+prism-match-3d			phone	portrait	untested
+pudding-monsters			phone	portrait	untested
+puzzle-drive			phone	portrait	untested
+puzzlebot			phone	portrait	untested
+pyramid-solitaire-classic			phone	portrait	untested
+ran-and-jump-jambo-runner			phone	portrait	untested
+roll-this-ball			phone	portrait	untested
+rolling-donut			phone	portrait	untested
+rope-bowing-puzzle			phone	portrait	untested
+rotative-pipes-puzzle			phone	portrait	untested
+saguaro			phone	portrait	untested
+sands-of-anubis			phone	portrait	untested
+save-the-planet			phone	portrait	untested
+scampurr	mouse,finger	mobile,desktop	phone	landscape	recorded in the allowance file before this column existed
+screw-drop-match			phone	portrait	untested
+size-up			phone	portrait	untested
+slope-racing-3d			phone	portrait	untested
+snake			phone	portrait	untested
+solitaire-golf			phone	portrait	untested
+solitaire-master			phone	portrait	untested
+solitaire-tripeaks-harvest			phone	portrait	untested
+solitaire-zero-21			phone	portrait	untested
+speed-pool-king			phone	portrait	untested
+spin-unlock	mouse,finger	mobile,desktop	phone	landscape	recorded in the allowance file before this column existed
+spooky-merge			phone	portrait	untested
+street-ball-jam			phone	portrait	untested
+sudoku			phone	portrait	untested
+super-candy-jewels	finger,mouse	mobile,tablet,desktop	phone	portrait	touch harness 12-07
+super-chains			phone	portrait	untested
+super-watermelon			phone	portrait	untested
+sweet-candy-mania			phone	portrait	untested
+swipy-basketball			phone	portrait	untested
+tennis-open-2020			phone	portrait	untested
+tentrix			phone	portrait	untested
+the-lost-city-puzzle-match-3			phone	portrait	untested
+tic-tac-toe-mania			phone	portrait	untested
+tiny-tomb	keyboard,arrows	desktop	computer	portrait	touch harness 12-27
+triangle-way			phone	portrait	untested
+underwater	finger	mobile,tablet	phone	landscape	touch harness 12-23
+vegan-quest			phone	portrait	untested
+vinyl-sort			phone	portrait	untested
+water-sort-puzzle			phone	portrait	untested
+watermelon-merging			phone	portrait	untested
+world-cup-flag-match			phone	portrait	untested
+yarn-untangled			phone	portrait	untested

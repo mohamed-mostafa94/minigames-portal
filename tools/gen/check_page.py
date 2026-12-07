@@ -1,5 +1,16 @@
 #!/usr/bin/env python3
-"""Checks one built game page in all three languages against the page rules."""
+"""Checks a built game page against the page rules.
+
+    python3 tools/gen/check_page.py <slug>        one page, all three languages
+    python3 tools/gen/check_page.py --all         every page: device and input claims
+    python3 tools/gen/check_page.py --all --write-baseline
+
+A device or input claim may only appear where tools/gen/control-allowance.tsv carries
+one. The checker reads the built HTML, so it covers pages the generator never built.
+Pages that predate the rule are listed in tools/gen/device-baseline.tsv, which may only
+shrink: a page that leaves it never comes back, and a page that stays may not gain a
+claim. The baseline count is printed on every run.
+"""
 import re, sys, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -32,6 +43,7 @@ def check(slug):
         s = p.read_text(encoding="utf-8")
         rel = p.relative_to(ROOT)
         low = s.lower()
+        bad += device_issues(slug, lang, s)
         for b in BANNED_WORDS:
             m = re.search(r"\b%s\b" % re.escape(b), low)
             if m:
@@ -134,6 +146,8 @@ CONTROL_WORDS = {
                "أسهم لوحة المفاتيح", "سهم لوحة المفاتيح"),
     "keyboard": ("keyboard", "clavier", "لوحة مفاتيح"),
 }
+# the Platform row's label differs by language and by template generation
+PLATFORM_ROW_RE = re.compile(r'<b>(?:Platform|المنصة|الجهاز|Plateforme|Plate-forme)</b><span>(.*?)</span>')
 PLATFORM_WORDS = {
     "mobile": ("mobile", "phone", "هاتف", "téléphone"),
     "tablet": ("tablet", "tablette", "جهاز لوحي", "لوحي"),
@@ -186,7 +200,7 @@ def cross_lang(slug):
             "faq": len(re.findall(r"<details><summary>", s)),
         }
         ctrl = re.findall(r'<div class="ctrl"><span>[^<]*</span><span>(.*?)</span></div>', s)
-        plat = re.findall(r'<b>(?:Platform|الجهاز|Plateforme)</b><span>(.*?)</span>', s)
+        plat = PLATFORM_ROW_RE.findall(s)
         if not ctrl or not plat:
             bad.append("%s: could not read the Controls or Platform line" % rel)
             continue
@@ -245,8 +259,130 @@ def cross_lang(slug):
                 bad.append("%s: %s differ by language %s" % (slug, key, vals))
     return bad
 
+
+# --- device and input claims: the record is the only source ----------------------
+DEVICE_PROSE = {
+    "en": ("desktop", "mobile", "tablet", "phone", "computer", "laptop"),
+    "ar": ("حاسب", "حاسوب", "هاتف", "جهاز لوحي", "لوحي"),
+    "fr": ("ordinateur", "mobile", "tablette", "téléphone"),
+}
+INPUT_PROSE = {
+    "en": ("keyboard", "mouse", "trackpad", "finger", "touch", "swipe", "tap ", "drag", "arrow key"),
+    "ar": ("لوحة المفاتيح", "فأرة", "إصبع", "لمس", "اسحب", "سحب", "أسهم", "انقر"),
+    "fr": ("clavier", "souris", "doigt", "tactile", "balaie", "glisse", "flèches", "appuie"),
+}
+
+
+def prose_sentences(s):
+    """The sentences a reader sees: lede, article, FAQ and the one generated device line."""
+    out = []
+    for pat in (r'<p class="lede">(.*?)</p>', r'<div class="article">(.*?)\n</div>',
+                r'<div class="faq">(.*?)\n</div>', r'<p class="devline">(.*?)</p>'):
+        for m in re.finditer(pat, s, re.S):
+            out.append(re.sub(r'<[^>]+>', ' ', m.group(1)))
+    txt = re.sub(r'\s+', ' ', ' '.join(out))
+    return [x.strip() for x in re.split(r'(?<=[.!?\u061f\u06d4])\s+', txt) if x.strip()]
+
+
+def device_issues(slug, lang, s):
+    """A device claim the Platform row does not carry, or an input with no Controls row."""
+    bad = []
+    rel = LANGS[lang] + "/" + slug + "/index.html"
+    rec_c, rec_p = allowance(slug)
+    if rec_c is None:
+        return ["%s: no row in tools/gen/control-allowance.tsv" % rel]
+    row = PLATFORM_ROW_RE.search(s)
+    row_tokens = tokens(row.group(1), PLATFORM_WORDS) if row else set()
+    has_ctrl = 'class="ctrl"' in s
+    for sent in prose_sentences(s):
+        low = sent.lower()
+        if any(n in low for n in NEGATIONS):
+            continue
+        named = {k for k, words in PLATFORM_WORDS.items() if any(w in low for w in words)}
+        outside = named - row_tokens
+        if outside:
+            bad.append("%s: prose names %s, the Platform row does not (%r)"
+                       % (rel, ",".join(sorted(outside)), sent[:110]))
+        if not has_ctrl and any(w in low for w in INPUT_PROSE[lang]):
+            bad.append("%s: input claim with no Controls row (%r)" % (rel, sent[:110]))
+    for t in row_tokens - rec_p:
+        bad.append("%s: Platform row claims %r, the record does not allow it" % (rel, t))
+    ctrl = re.findall(r'<div class="ctrl"><span>[^<]*</span><span>(.*?)</span></div>', s)
+    for t in tokens(" ".join(ctrl), CONTROL_WORDS) - rec_c:
+        bad.append("%s: Controls row claims %r, the record does not allow it" % (rel, t))
+    return bad
+
+
+BASELINE = ROOT / "tools" / "gen" / "device-baseline.tsv"
+
+
+def load_baseline():
+    if not BASELINE.exists():
+        return {}
+    out = {}
+    for line in BASELINE.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        p = line.split("\t")
+        out[p[0]] = int(p[1]) if len(p) > 1 and p[1].strip().isdigit() else 0
+    return out
+
+
+def live_slugs():
+    out = []
+    for line in (ROOT / "tools" / "gen" / "control-allowance.tsv").read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#"):
+            out.append(line.split("\t")[0])
+    return out
+
+
+def device_report(write=False):
+    """Every built page against the record. The baseline may only shrink."""
+    live, detail = {}, {}
+    for slug in live_slugs():
+        for lang in LANGS:
+            p = ROOT / LANGS[lang] / slug / "index.html"
+            if not p.exists():
+                continue
+            rel = str(p.relative_to(ROOT))
+            v = device_issues(slug, lang, p.read_text(encoding="utf-8"))
+            if v:
+                live[rel] = len(v)
+                detail[rel] = v
+    base = load_baseline()
+    new = sorted(r for r in live if r not in base)
+    grew = sorted(r for r in live if r in base and live[r] > base[r])
+    gone = sorted(r for r in base if r not in live)
+    smaller = sorted(r for r in base if r in live and live[r] < base[r])
+    print("device claims: %d pages / %d claims with no record behind them" % (len(live), sum(live.values())))
+    print("baseline:      %d pages / %d claims (%d pages cleared, %d carry fewer)"
+          % (len(base), sum(base.values()), len(gone), len(smaller)))
+    if new:
+        print("NEW pages carrying an unsourced claim: %d" % len(new))
+        for r in new[:20]:
+            for line in detail[r][:3]:
+                print("  ", line)
+    if grew:
+        print("pages whose unsourced claims grew: %d" % len(grew))
+        for r in grew[:10]:
+            print("   %s %d -> %d" % (r, base[r], live[r]))
+    if write:
+        lines = ["# Pages that carry a device or input claim with no record behind it.",
+                 "# Written by check_page.py --write-baseline. This list may only shrink: a page",
+                 "# that leaves it never comes back, and a page that stays may not gain a claim.",
+                 "# page, count of unsourced claims"]
+        for r in sorted(live):
+            lines.append("%s\t%d" % (r, live[r]))
+        BASELINE.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print("baseline written: %d pages / %d claims" % (len(live), sum(live.values())))
+    return 1 if (new or grew) else 0
+
 if __name__ == "__main__":
-    issues = check(sys.argv[1])
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    flags = [a for a in sys.argv[1:] if a.startswith("--")]
+    if "--all" in flags:
+        sys.exit(device_report(write="--write-baseline" in flags))
+    issues = check(args[0])
     print("%d issues" % len(issues))
     for i in issues:
         print(" ", i)
