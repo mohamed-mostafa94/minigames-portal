@@ -1,0 +1,39 @@
+==TITLE
+Colony Flow - Jouez à Colony Flow en ligne gratuitement
+==DESC
+Jouez à Colony Flow en ligne et gratuitement, sans téléchargement. Faites glisser des blocs numérotés sur une image en pixels et laissez les fourmis la remplir, couleur par couleur.
+==LEDE
+Faites glisser des blocs numérotés depuis le tapis sur une image en pixels, et laissez les fourmis porter chaque couleur jusqu'aux cases qui lui reviennent, jusqu'à ce que le dessin soit complet.
+==ALT
+colony flow
+==ARTICLE
+<h2 class="sec">Ce qu'est Colony Flow</h2>
+<p>Colony Flow est un jeu d'image construit sur une file de blocs numérotés. Un dessin en pixels occupe le haut de l'écran, en partie colorié, en partie vide. En dessous passe un tapis de blocs, chacun marqué d'un nombre, et chaque nombre correspond à un groupe de cases qui attendent dans le dessin. On fait glisser un bloc sur l'image et les fourmis se mettent au travail : elles sortent la couleur de la boîte et la portent, case par case, jusqu'à ce que le groupe soit rempli.</p>
+<p>L'éditeur le classe dans les jeux de réflexion et le présente comme un jeu de colonie de fourmis relaxant, avec du matching et une couche de stratégie en dessous. La description est juste. Il n'y a pas d'horloge dans le cadre, rien ne décompte devant vous, et un niveau attend que vous décidiez quel bloc va où. La réflexion est dans l'ordre dans lequel on prend les blocs, pas dans la vitesse des clics.</p>
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Le dessin est posé dans un panneau crème au bord arrondi, et il occupe la moitié haute de l'écran. Dans le niveau montré ici, c'est une pastèque avec des yeux et des petites jambes, faite de cases carrées, une partie remplie de rouge et de vert, le reste encore vide. Un bouton pause occupe le coin supérieur gauche, et une petite pastille au centre du haut affiche Level 1.</p>
+<p>Sous l'image, deux rangées de cases blanches : deux sur la rangée du haut avec une fente ovale sombre au milieu, cinq sur celle du bas. En dessous, le tapis porte les blocs. Dans ce cadre, trois affichent 33 et deux affichent 34, l'un en rouge et l'autre en gris, et un curseur en forme de main fait glisser le 34 rouge vers le dessin. À gauche du tapis, une double flèche jaune se tient sous une petite icône vidéo avec le repère X2, et le long du bord inférieur un dock bleu aligne trois bonus, une flèche verte, un pinceau et un séchoir, chacun avec une pastille plus dans un coin.</p>
+<h2 class="sec">Comment démarre un niveau</h2>
+<p>Tout ce qui est sur le tapis est une information. Un bloc marqué 34 annonce qu'il existe dans le dessin un groupe de trente-quatre cases qui attend cette couleur, et tant qu'il n'est pas posé, ces cases restent vides. Les cases blanches sous l'image sont les emplacements où vont les blocs, et c'est pour cela qu'elles sont plus nombreuses que les blocs présents sur le tapis au départ.</p>
+<p>Le geste est un glissement, et c'est tout le système de contrôle. On attrape un bloc au doigt ou à la souris et on le dépose sur le dessin. Il n'y a rien à taper, aucun menu à ouvrir avant de jouer, et pas de tutoriel entre vous et le premier niveau. La consigne de l'éditeur tient en deux mots : cliquer et glisser.</p>
+<h2 class="sec">Les nombres sur les blocs</h2>
+<p>Le nombre donne la taille du travail. Associer un 34 au bon groupe de couleur est la décision que le jeu pose sans arrêt, et se tromper n'est pas fatal : un bloc qui ne correspond pas ne termine simplement pas l'image. Ce qu'il coûte, c'est la place qu'il occupait sur le tapis pendant que vous cherchiez.</p>
+<p>C'est là que se trouve la stratégie. Deux blocs du même nombre ne sont pas interchangeables : l'un appartient au groupe rouge, l'autre au gris, et le dessin vous dit lequel si vous lisez la forme de la zone vide plutôt que le nombre seul. À partir du moment où l'on lit le dessin au lieu du tapis, les niveaux vont plus vite.</p>
+<h2 class="sec">Rythme, son et l'horloge absente</h2>
+<p>Rien dans le cadre ne vous presse. Pas de minuteur dans le coin, pas de compteur de coups qui descend, et les fourmis ne bougent pas avant que vous ayez posé quelque chose. L'animation est la récompense : un bloc atterrit, les ouvrières en sortent, et l'image se remplit case par case d'une façon vraiment agréable à regarder.</p>
+<p>L'éditeur annonce une musique apaisante et une animation soignée, et le cadre tient au moins la promesse de l'animation. Le son relève du goût et se coupe facilement, et le bouton pause est là quand vous voulez que l'écran s'arrête sans perdre votre place.</p>
+<h2 class="sec">Sur téléphone et sur ordinateur</h2>
+<p>Le jeu est construit en 640 sur 1138, donc en portrait haut, et il est fait pour un téléphone tenu droit. Dans cette position, le dessin remplit confortablement la largeur, le tapis tombe sous le pouce, et les bonus du bas sont assez proches pour être atteints sans changer de prise.</p>
+<p>Sur un ordinateur, le cadre reste en portrait et tout le plateau tient sans défilement, mais vous travaillez une bande haute et étroite au milieu d'un écran large. Cela fonctionne très bien à la souris, et le glissement est le même geste, même si la disposition paraîtra plus naturelle sur un téléphone que sur un moniteur.</p>
+<h2 class="sec">Bien jouer</h2>
+<p><b>Lisez la zone vide avant le nombre.</b> La forme des cases non remplies indique à quel groupe appartient un bloc. Compter les cases pour vérifier le nombre prend plus de temps et apprend moins.</p>
+<p><b>Remplissez les grands groupes d'abord.</b> Les grands nombres sont les plus faciles à placer, parce qu'une grande zone vide se lit mal difficilement. Les petits groupes sont là où le doute commence, alors gardez-les pour quand l'image a réduit les possibilités.</p>
+<p><b>Servez-vous du bouton pause.</b> Il ne coûte rien et le niveau garde son état. Une image à moitié remplie se juge bien mieux quand rien ne bouge à l'écran.</p>
+<p><b>Gardez le tapis à l'œil.</b> Les blocs que vous n'avez pas encore posés sont ceux qui décident de ce qui reste possible. Un bloc posé sur le tapis est une promesse sur une couleur qui n'est pas encore placée.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À ceux qui aiment le pixel art et qui ne veulent pas être chronométrés pendant qu'ils le regardent. La boucle est douce, les erreurs se rattrapent, et un niveau peut rester à moitié fini sans pénalité, ce qui en fait une chose raisonnable à ouvrir cinq minutes.</p>
+<p>Ce n'est pas un jeu de réflexion pour qui cherche une grille logique difficile. Il n'y a pas de chaîne de déduction ici et rien à résoudre sur papier : la difficulté est de lire une image vite et de garder l'ordre du tapis en tête. Si cela ressemble à une façon agréable de prendre une pause, c'est exactement cela.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Colony Flow ?</summary><p>On fait glisser un bloc numéroté du tapis sur l'image en pixels. Les fourmis sortent la couleur du bloc et remplissent le groupe de cases correspondant, et le dessin se forme à mesure que chaque groupe se termine.</p></details>
+<details><summary>Que veulent dire les nombres sur les blocs ?</summary><p>Chaque nombre est la taille du groupe de couleur que le bloc remplit. Un bloc marqué 34 correspond à un groupe de trente-quatre cases, et le poser au mauvais endroit laisse ce groupe inachevé.</p></details>
+<details><summary>Faut-il un téléchargement ou un compte ?</summary><p>Non. Le jeu tourne dans le navigateur, sur téléphone ou sur ordinateur, et rien n'a besoin d'être installé pour jouer.</p></details>

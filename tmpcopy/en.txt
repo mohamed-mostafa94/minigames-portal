@@ -1,0 +1,39 @@
+==TITLE
+Colony Flow - Play Colony Flow Free Online
+==DESC
+Play Colony Flow online for free, no download. Drag numbered blocks onto a pixel picture and let the ant workers fill it in, one colour at a time.
+==LEDE
+Drag numbered blocks from the belt onto a pixel picture, and let the ants carry each colour to the squares it belongs to until the drawing is complete.
+==ALT
+colony flow
+==ARTICLE
+<h2 class="sec">What Colony Flow is</h2>
+<p>Colony Flow is a picture puzzle built on a queue of numbered blocks. A pixel drawing sits at the top of the screen, partly coloured and partly blank. Under it runs a belt of blocks, each stamped with a number, and each number matches a group of squares waiting in the drawing. Drag a block onto the picture and the ants get to work: they take the colour out of the box and carry it, square by square, until that group is filled.</p>
+<p>The provider files it under puzzles and describes it as a relaxing ant colony game with matching and a strategy layer underneath. That description is fair. There is no clock in the frame, nothing counts down at you, and a level waits for you to decide which block goes where. The thinking is in the order you pick things up, not in how fast you tap.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The drawing hangs in a cream panel with a soft rounded border, and it takes up the top half of the screen. In the level shown here it is a watermelon with eyes and little legs, built out of square pixels, some filled in red and green and the rest still blank. A pause button sits in the top left corner, and a small pill in the top centre reads Level 1.</p>
+<p>Under the picture are two rows of white squares: two on the upper row with a dark oval slot between them, five on the lower row. Below those, the belt strip carries the blocks. In this frame three of them read 33 and two read 34, one in red and one in grey, and a hand cursor is dragging the red 34 up towards the drawing. On the left of the belt a yellow double arrow sits under a small video icon and the label X2, and along the bottom edge a blue dock holds three power-ups, a green arrow, a brush and a dryer, each with a plus badge in the corner.</p>
+<h2 class="sec">How a level starts</h2>
+<p>Everything on the belt is information. A block marked 34 is telling you there is a group of thirty-four squares in the drawing that wants that colour, and until you place it those squares stay blank. The white squares under the picture are the slots the blocks go into, which is why there are more of them than there are blocks on the belt at the start.</p>
+<p>The gesture is a drag, and that is the whole control scheme. You pick a block up with a finger or the mouse and drop it on the drawing. There is nothing to type, no menu to open before you can play, and no tutorial that stands between you and the first level. The provider's own instruction is the same two words: click and drag.</p>
+<h2 class="sec">The numbers on the blocks</h2>
+<p>The number is the size of the job. Matching a 34 to the right colour group is the decision the game keeps asking, and getting it wrong is not fatal, because a block that does not fit simply does not finish the picture. What it costs you is the belt position it was occupying while you worked it out.</p>
+<p>This is where the strategy sits. Two blocks of the same number are not interchangeable: one belongs to the red group and one to the grey, and the drawing tells you which is which if you read the shape of the blank area rather than the number alone. Once you start reading the drawing instead of the belt, the levels go faster.</p>
+<h2 class="sec">Pace, sound and the missing clock</h2>
+<p>Nothing in the frame hurries you. There is no timer in the corner, no move counter counting down, and the ants do not start moving until you place something. The animation is the reward: a block lands, the workers spill out of it, and the picture fills in a square at a time in a way that is genuinely pleasant to watch.</p>
+<p>The provider promises soothing music and charming animation, and the frame delivers on the animation at least. Sound is a matter of taste and easy to silence, and the pause button in the corner is there when you want the screen to stop moving without losing your place.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game is built at 640 by 1138, which is a tall portrait shape, so it is made for a phone held upright. In that position the drawing fills the width comfortably, the belt sits under the thumb, and the power-ups along the bottom edge are close enough to reach without moving your grip.</p>
+<p>On a desktop the frame stays portrait and the whole board fits without scrolling, but you are working a tall narrow strip inside a wide screen. It runs perfectly well with a mouse, and the drag is the same gesture, though the layout will feel more natural on a phone than on a monitor.</p>
+<h2 class="sec">Doing well</h2>
+<p><b>Read the blank area before the number.</b> The shape of the unfilled squares tells you which group a block belongs to. Counting squares to check the number takes longer and tells you less.</p>
+<p><b>Fill the big groups first.</b> The largest numbers are the easiest to place, because a big blank region is hard to misread. Small groups are where the guessing starts, so leave them until the picture has narrowed down.</p>
+<p><b>Use the pause button freely.</b> It costs nothing and the level keeps its state. A picture that is half filled is much easier to judge when nothing on the screen is moving.</p>
+<p><b>Keep the belt in view.</b> The blocks you have not used yet are the ones that decide what is still possible. A block sitting on the belt is a promise about a colour that has not been placed.</p>
+<h2 class="sec">Who it suits</h2>
+<p>It suits anyone who likes pixel art and does not want to be timed while looking at it. The loop is gentle, the mistakes are recoverable, and a level can be left half finished without penalty, which makes it a reasonable thing to open for five minutes.</p>
+<p>It is not a puzzle for someone who wants a hard logic grid. There is no deduction chain here and nothing to solve on paper: the difficulty is in reading a picture quickly and keeping the order of the belt in your head. If that sounds like a pleasant way to spend a break, it is exactly that.</p>
+==FAQ
+<details><summary>How do you play Colony Flow?</summary><p>Drag a numbered block from the belt onto the pixel picture. The ants carry the colour out of the block and fill the matching group of squares, and the drawing comes together as each group is completed.</p></details>
+<details><summary>What do the numbers on the blocks mean?</summary><p>Each number is the size of the colour group that block fills. A block marked 34 belongs to a group of thirty-four squares, and placing it in the wrong place leaves that group unfinished.</p></details>
+<details><summary>Does it need a download or an account?</summary><p>No. It runs in the browser here, on a phone or a desktop, and nothing has to be installed to play it.</p></details>
