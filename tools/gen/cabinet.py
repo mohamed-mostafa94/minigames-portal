@@ -84,6 +84,8 @@ BAND = """
   body:has(.layout) .crumbs,body:has(.layout) h2.sec,body:has(.layout) .article,
   body:has(.layout) .faq,body:has(.layout) .igrid,body:has(.layout) .more-link,
   body:has(.layout) .crosslinks,body:has(.layout) .foot,body:has(.layout) .bnav{order:5}
+  /* self-hosted pages put their how-to-play headings straight in .wrap; keep them below the band */
+  body:has(.layout) .wrap > h3,body:has(.layout) .wrap > ul{order:5}
   /* playing stays a full-screen stage at this size, as today */
   body.playing .stage.band{position:fixed;inset:0;width:100% !important;height:auto;max-width:none !important;
     grid-column:auto;grid-row:auto;justify-self:stretch}
