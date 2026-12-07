@@ -49,7 +49,11 @@ T = {
 # own popularity signal (scoreRanking from api.gamepix.com), highest first. It leads the
 # page; the rest of the catalogue follows in the category interleave below. A front-group
 # game with no page yet is simply not in GAMES, so the block fills up as pages ship.
-FRONT = json.loads((ROOT / "tools/gen/front-group.json").read_text(encoding="utf-8"))["games"]
+FRONT_DATA = json.loads((ROOT / "tools/gen/front-group.json").read_text(encoding="utf-8"))
+FRONT = FRONT_DATA["games"]
+# Games whose tile has no real art render at the end of the front block; the list
+# says why, and it changes display position only, never the scoreRanking order.
+DISPLAY_LAST = FRONT_DATA.get("displayLast", [])
 
 
 def order():
@@ -57,6 +61,9 @@ def order():
     front = [g for g in GAMES if g["slug"] in FRONT]
     front.sort(key=lambda g: (-(FRONT[g["slug"]] if FRONT[g["slug"]] is not None else -1.0),
                               g["slug"]))
+    if DISPLAY_LAST:
+        front = ([g for g in front if g["slug"] not in DISPLAY_LAST] +
+                 [g for g in front if g["slug"] in DISPLAY_LAST])
     buckets = {}
     for g in GAMES:
         if g["slug"] in FRONT:

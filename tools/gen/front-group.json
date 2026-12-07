@@ -41,5 +41,9 @@
     "10-blocks": 0.35751225968572664,
     "fractal-combat-x": 0.9072589437788564
   },
-  "note": "Both of these were blank on the first read and both are live records: fractal-combat-x is \"Fractal Combat X\" (gameId L6TL9, scoreRanking 0.90726) and 10-blocks is \"10 Blocks\" (gameId 40621, scoreRanking 0.35751); both embeds answer 200. Neither has a page yet, so these values change no rendered order today."
+  "note": "Both of these were blank on the first read and both are live records: fractal-combat-x is \"Fractal Combat X\" (gameId L6TL9, scoreRanking 0.90726) and 10-blocks is \"10 Blocks\" (gameId 40621, scoreRanking 0.35751); both embeds answer 200. Neither has a page yet, so these values change no rendered order today.",
+  "displayLast": [
+    "turbo-dismounting"
+  ],
+  "displayLastRule": "Display position only, not ranking. turbo-dismounting carries a grey placeholder instead of game art, so its tile renders last in the front block, after the 12 that carry real art. Its scoreRanking above still says second and is left untouched; this list moves where it renders so a rebuild does not put it back in the first two rows. Main's instruction 2026-12-08 00:35."
 }
