@@ -36,6 +36,23 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "jewel-blocks": dict(
+        title="Jewel Blocks",
+        alt="jewel blocks",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://play.gamepix.com/jewel-blocks/embed?sid=99N79",
+        w=780, h=1688,
+        poster=(780, 1688),
+        fig=("Jewel Blocks: a dark stone grid seven squares wide with a placed column of blue gems down the middle, a wooden tray underneath holding three pieces, a blue pair, a purple 2x2 and a pink triple, a trophy counter and a timer both reading 0 above the board, a 10 badge below the tray, and a tutorial hand pointing at the grid",
+             "Jewel Blocks: شبكة من الحجر الداكن سبعة مربعات عرضًا وفي وسطها عمود موضوع من الجواهر الزرقاء، وتحتها صينية خشبية فيها ثلاث قطع: زوجان أزرقان ومربّع بنفسجي 2x2 وثلاثة وردية، وفوق الشبكة عدّاد كأس ومؤقّت كلاهما يقرأ 0، وتحتها شارة 10، ويد تعليم تشير إلى الشبكة",
+             "Jewel Blocks : une grille de pierre sombre large de sept cases avec une colonne de gemmes bleues posée au milieu, un plateau en bois dessous qui porte trois pièces, une paire bleue, un carré violet 2x2 et un trio rose, un compteur de trophées et un minuteur affichant tous deux 0 au-dessus de la grille, un badge 10 sous le plateau, et une main tutorielle qui désigne la grille"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and tablet", "المتصفّح – هاتف وجهاز لوحي", "Navigateur – mobile et tablette"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Finger", "إصبع", "Doigt"),
+        control2=("Drag a piece from the tray onto the grid", "اسحب قطعة من الصينية إلى الشبكة", "Faites glisser une pièce du plateau vers la grille"),
+    ),
     "spin-unlock": dict(
         title="Spin Unlock",
         alt="spin unlock",
