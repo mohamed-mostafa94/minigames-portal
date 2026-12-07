@@ -1,0 +1,68 @@
+==TITLE
+Merge For Renovation: Play Free Online
+==DESC
+Play Merge For Renovation free in your browser, no download. Drag two matching items together to make the next one up, and build the objects a house renovation asks for.
+==LEDE
+A board of crates, a ladder of household items, and a house that fills up as you merge. Drag one item onto its twin and the pair becomes the next thing up the ladder.
+==ALT
+merge for renovation
+==ARTICLE
+<h2 class="sec">What Merge For Renovation is</h2>
+<p>A merge puzzle with a renovation wrapped around it. The board holds crates and household items, and the move is always the same: drag one item onto an identical one and the two become a single item of the next level.</p>
+<p>In the publisher's words you upgrade a house by combining similar items, and the objects you create are the ones the renovation tasks ask for. The merge is the mechanic; the house is the reason to keep going.</p>
+<p>It is built with Cocos and runs in the browser on desktop and mobile, in a portrait play area.</p>
+
+<h2 class="sec">The screen in the frame</h2>
+<p>A portrait board on a warm sandy background. Across the top sits a row of counters: 200 beside a blue gem, 50 beside a pink heart, and 10 beside a yellow star, with a green +30 badge under the gems. In the top left corner a quest card shows a small cake.</p>
+<p>The board itself is a grid of wooden crates. Some tiles carry an item instead of a crate: a sun-shaped clock, a whisk, an ice cream, a purple mixer, a jug, a jar and a cupcake, spread across the middle of the grid.</p>
+<p>At the bottom a cream tooltip names the item last touched, with its icon and its level, and two round blue buttons sit in the bottom corners.</p>
+
+<h2 class="sec">The crates and the numbers</h2>
+<p>Most of the board is crates. They are the material the board is made of rather than items to merge, and they sit in stacks that thin out as the grid is worked.</p>
+<p>Some crates carry a number, and in the frame they read 2, 3, 4, 5 and 8. They sit among the plain ones and stand out at a glance, which is what you want from a marker on a board this busy.</p>
+
+<h2 class="sec">Items and the ladder</h2>
+<p>Every item on the board has a level, and two of the same level make one of the next. Two level 2 items become a level 3 item, and so on up.</p>
+<p>The frame shows the result of exactly that: the tooltip at the bottom reads [Level 3] Mixer beside a purple mixer, which is the item that came out of a merge rather than one that started on the board.</p>
+<p>The ladder is why the board stays interesting. Early levels are things you find in a kitchen; later ones are the pieces a renovation needs, and the quest card is what tells you which of them the house is waiting for.</p>
+
+<h2 class="sec">The tooltip</h2>
+<p>The bar at the bottom names what you have in hand: the icon, the level in brackets, and the name. In the frame it reads [Level 3] Mixer.</p>
+<p>That is the only place the game spells out a level, so it is worth reading before you merge. Two items that look close in the artwork can be a level apart, and the tooltip is what settles it.</p>
+
+<h2 class="sec">Quests and counters</h2>
+<p>The card in the top left corner shows the item a task is asking for, with a cake in this frame, and a small progress marker on its corner. That is the thread that ties the board to the renovation.</p>
+<p>The counters along the top are the resources: gems, hearts and stars, with a green +30 badge beside the gems. They sit above the board rather than on it, so they never get in the way of a drag.</p>
+
+<h2 class="sec">Portrait and drag</h2>
+<p>The board is a tall grid, which is what makes a one-thumb drag workable: the item you pick up is never more than a short move from the item you want to drop it on.</p>
+<p>A merge is a drag from one item to another. Nothing needs to be tapped first and nothing needs to be confirmed, so a board can be worked quickly once you can see the pairs.</p>
+
+<h2 class="sec">How to play well</h2>
+<p>Merge towards the quest. The card in the corner names the item the house is waiting for, so a pair that leads there is worth more than a pair that does not.</p>
+<p>Keep pairs together. An item alone on the board is taking up a tile until its twin appears, and a board with too many singles is a board that stops moving.</p>
+<p>Read the tooltip before you commit. It gives the level, and the level is the thing that decides whether two items belong together.</p>
+<p>Work the middle of the grid first. The items sit there in the frame, and the crates at the edges are the last thing you need to touch.</p>
+
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a merge board with a goal attached. The loop is small and repeatable, and the renovation gives the merges a purpose beyond filling the grid.</p>
+<p>It also suits a phone: a portrait grid, one thumb, and a drag that takes a second. And it suits a session that is a few merges long rather than a run with an end, because the board keeps handing back the items the next quest needs.</p>
+<h2 class="sec">What the level number means</h2>
+<p>Levels are the only rank on the board. A level 2 item and a level 3 item can sit side by side and look like cousins, and the difference matters: only a pair at the same level merges.</p>
+<p>The tooltip gives the level of whatever you last touched, so the board can be read pair by pair without guessing from the artwork.</p>
+
+<h2 class="sec">Space on the board</h2>
+<p>The grid is finite and every item takes a tile. Merging is what frees tiles: two items become one, and the space the second one held comes back.</p>
+<p>That is the pressure in the frame. The middle of the grid is full of singles, seven of them, each waiting on a twin. A board that fills with singles stops taking new items, and the crates around the edge are the room left to work in.</p>
+
+<h2 class="sec">Merging towards a quest</h2>
+<p>The cake on the quest card is a target, not an item you find lying about. It comes out of the ladder, and the ladder starts with the cheap items near it.</p>
+<p>So the order to merge in is the order the card implies: work the pairs that lead towards it, and leave the pairs that lead nowhere for when the board has room again.</p>
+
+==FAQ
+<details><summary>Is Merge For Renovation free?</summary><p>Yes. It plays here in the browser with nothing to download, no sign-up and no payment.</p></details>
+<details><summary>How do you merge?</summary><p>Drag one item onto an identical item of the same level. The pair becomes a single item of the next level up.</p></details>
+<details><summary>What does the tooltip at the bottom show?</summary><p>The item you last touched, with its icon, its level in brackets and its name. The frame shows [Level 3] Mixer.</p></details>
+<details><summary>What are the numbered crates?</summary><p>Crates on the board that carry a number, 2, 3, 4, 5 and 8 in the frame, standing out among the plain ones.</p></details>
+<details><summary>What is the card in the top left corner?</summary><p>A quest: the item the renovation is asking for, shown with a cake in this frame, and a small progress marker on its corner.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The board is a portrait grid and every move is a single drag, on desktop or mobile.</p></details>

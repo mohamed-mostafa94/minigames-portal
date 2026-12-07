@@ -1,0 +1,69 @@
+==TITLE
+Screw Sort 3D Screw Puzzle: Play Free Online
+==DESC
+Play Screw Sort 3D Screw Puzzle free in your browser, no download. Pull the screws out of the model, drop each colour into its own box, and clear five stages.
+==LEDE
+A pink heart, a handful of screws, and four boxes that only take one colour each. Unscrew the model, sort as you go, and watch the counter fall.
+==ALT
+screw sort 3d screw puzzle
+==ARTICLE
+<h2 class="sec">What Screw Sort 3D Screw Puzzle is</h2>
+<p>A sorting puzzle built around screws and coloured boxes. Every screw you take out of the model has to go into the box of its own colour, and the boxes are the only place they can go.</p>
+<p>The publisher's tags are puzzle, casual, fun, match 3 and coloring, and the sorting is the heart of it: the puzzle is not in removing a screw, it is in which screw you remove and where it can go.</p>
+<p>It runs in the browser on desktop and mobile, in a portrait play area, and it is written in plain HTML5 and JavaScript.</p>
+
+<h2 class="sec">The screen in the frame</h2>
+<p>A portrait board on a pale blue background. In the top left corner a cyan pause button with two bars. Across the top runs a row of five numbered stages, 1 to 5, joined by a line, with 1 filled in green and the rest grey.</p>
+<p>Under the stages sit the boxes. The pink box on the left already holds two pink screws, the red box beside it holds one red screw, and the two on the right are greyed out crates marked Unlock Box. Under the boxes are five small empty slots.</p>
+<p>Halfway down, a lilac panel with the word Screws reads 6. Below it is the model: a pink heart, cracked down the middle, with three screws still in it, two pink near the top and one red at the bottom. A white hand cursor points at the middle of the heart.</p>
+
+<h2 class="sec">The five stages</h2>
+<p>The numbered row at the top is the run. Stage 1 is the one lit in green, and the four after it are still grey, so the board in the frame is the first of five.</p>
+<p>Each stage is a model of its own, with its own screws and its own colours. Clearing a stage moves the lit marker along the row.</p>
+
+<h2 class="sec">The boxes</h2>
+<p>Every box takes one colour and nothing else, which is the whole constraint of the game. A pink screw goes in the pink box, a red one in the red box, and a screw with nowhere to go stays in the model.</p>
+<p>The two crates on the right are locked, marked Unlock Box, so the board starts with fewer places to put a screw than there are colours in the heart. Getting a box open is part of the stage, not something you do before it.</p>
+
+<h2 class="sec">The Screws counter</h2>
+<p>The lilac panel under the boxes counts screws. In the frame it reads 6, which is what is left to pull, not what you have pulled: the number goes down as the model empties.</p>
+<p>That makes it a progress bar as much as a counter. A model with six screws left is a stage with work in it; a model at zero is a stage that is done.</p>
+
+<h2 class="sec">The heart and its screws</h2>
+<p>The heart is the model, and it is split by a crack running from the top edge down to the bottom. The crack is not decoration: the two halves move as the screws come out, so the order you choose changes the shape of the board as you go.</p>
+<p>Three screws are left in this heart, two pink and one red, and they are not all on the same half. Taking the red one out of the bottom leaves two pink ones above the crack, and the model shifts around what is still holding it together.</p>
+
+<h2 class="sec">How a move works</h2>
+<p>Tap a screw and it comes out of the model; the screw then travels to the box that matches its colour. There is no separate pick-up and put-down step, and nothing to aim.</p>
+<p>What you choose is the order. A screw whose box is already open can be taken at any time. A screw whose colour has no open box is one to leave for later, and the model will not always let you leave it: the halves move, so the screw you were saving may end up somewhere you cannot reach.</p>
+
+<h2 class="sec">Props</h2>
+<p>The publisher lists props as part of the game, and the two Unlock Box crates are where they show up on the board: opening another colour box gives a screw somewhere to go when the model runs out of room.</p>
+<p>They are a way out of a board that has stopped moving, not a shortcut past the sorting, because a screw still has to be the right colour for the box you open.</p>
+
+<h2 class="sec">Portrait and touch</h2>
+<p>The board is a tall strip: stages across the top, boxes under them, counter, then the model filling the lower half. That is how it is laid out on desktop and mobile alike.</p>
+<p>A move is one tap on a screw, and the game is designed to be read at a glance: colour in the model, colour on the box, and the counter telling you how far along you are.</p>
+
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a sorting puzzle with a physical feel to it. The model is a single object you take apart, not a grid of tiles, and the satisfaction is in watching it come apart in the right order.</p>
+<p>It also suits a short session: a stage is five boxes and a handful of screws, and the whole run is five stages.</p>
+<h2 class="sec">The pause button</h2>
+<p>Top left of the board, a cyan button with two bars. It stops the board where it is, which matters more here than in a game with a clock: a screw half loosened and a box one colour from full are both states worth coming back to.</p>
+<p>Nothing on the board moves on its own, so pausing is about leaving cleanly rather than beating a timer.</p>
+
+<h2 class="sec">Colour by colour</h2>
+<p>The boxes fill as their colour comes out, and the frame shows that in progress: two pink screws already sit in the pink box and one red screw in the red one. Those are screws that are done, and the model no longer holds them.</p>
+<p>It also says what the stage has left. Three screws are still in the heart, two pink and one red, so the pink box is two from full and the red box has one more to come.</p>
+
+<h2 class="sec">A stage in practice</h2>
+<p>Start with the colour that has an open box and a screw you can reach. Here that is the red screw at the bottom of the heart: the red box is open and the screw sits on the lower half, so it comes out cleanly.</p>
+<p>Then watch what the crack does. With the red one gone the two pink screws above it are holding the upper half, and the box that takes them is already open, so the stage is a straight run from there.</p>
+
+==FAQ
+<details><summary>Is Screw Sort 3D Screw Puzzle free?</summary><p>Yes. It plays here in the browser with nothing to download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Tap a screw to pull it out of the model and it goes into the box of its own colour. Boxes only take one colour, so the order you pull screws in is the puzzle.</p></details>
+<details><summary>What does the Screws counter mean?</summary><p>It counts the screws left in the model. The frame shows 6, and it goes down as the heart empties.</p></details>
+<details><summary>What are the Unlock Box crates?</summary><p>Two of the four boxes start locked and marked Unlock Box. Opening one gives another colour somewhere to go, which is what the props in the publisher's description are for.</p></details>
+<details><summary>How many stages are there?</summary><p>Five, numbered 1 to 5 across the top of the board, with stage 1 lit in green at the start.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The board is a portrait strip and every move is a single tap, on desktop or mobile.</p></details>

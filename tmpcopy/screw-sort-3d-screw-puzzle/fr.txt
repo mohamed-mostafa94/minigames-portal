@@ -1,0 +1,69 @@
+==TITLE
+Screw Sort 3D Screw Puzzle : jouer gratuitement en ligne
+==DESC
+Jouez à Screw Sort 3D Screw Puzzle gratuitement dans votre navigateur, sans téléchargement. Sortez les vis du modèle, mettez chaque couleur dans sa boîte et franchissez cinq étapes.
+==LEDE
+Un cœur rose, une poignée de vis et quatre boîtes qui n'acceptent qu'une couleur chacune. Dévissez le modèle, triez au passage, et regardez le compteur descendre.
+==ALT
+screw sort 3d screw puzzle
+==ARTICLE
+<h2 class="sec">Ce qu'est Screw Sort 3D Screw Puzzle</h2>
+<p>Un puzzle de tri construit autour de vis et de boîtes colorées. Chaque vis retirée du modèle doit aller dans la boîte de sa couleur, et les boîtes sont le seul endroit où elle peut aller.</p>
+<p>Les étiquettes du jeu sont puzzle, casual, fun, match 3 et coloring, et le tri est le cœur du jeu : la difficulté n'est pas de retirer une vis, elle est de savoir laquelle retirer et où elle peut aller.</p>
+<p>Le jeu tourne dans le navigateur, sur ordinateur et sur mobile, dans une zone de jeu en portrait, et il est écrit en HTML5 et JavaScript.</p>
+
+<h2 class="sec">L'écran sur l'image</h2>
+<p>Un plateau en portrait sur fond bleu pâle. En haut à gauche, un bouton pause cyan à deux barres. En haut, une rangée de cinq étapes numérotées de 1 à 5, reliées par une ligne, avec la 1 remplie en vert et les autres en gris.</p>
+<p>Sous les étapes viennent les boîtes. La boîte rose, à gauche, contient déjà deux vis roses, la boîte rouge à côté contient une vis rouge, et les deux dernières sont des caisses grisées marquées Unlock Box. Sous les boîtes, cinq petits emplacements vides.</p>
+<p>À mi-hauteur, un panneau lilas portant le mot Screws affiche 6. En dessous se trouve le modèle : un cœur rose, fendu au milieu, avec trois vis encore dedans, deux roses en haut et une rouge en bas. Un curseur en forme de main blanche pointe le milieu du cœur.</p>
+
+<h2 class="sec">Les cinq étapes</h2>
+<p>La rangée numérotée en haut, c'est la partie. L'étape 1 est celle allumée en vert, et les quatre suivantes sont encore grises : le plateau de l'image est donc la première sur cinq.</p>
+<p>Chaque étape a son propre modèle, avec ses vis et ses couleurs. Franchir une étape fait avancer le repère allumé sur la ligne.</p>
+
+<h2 class="sec">Les boîtes</h2>
+<p>Chaque boîte n'accepte qu'une couleur et rien d'autre, et c'est là toute la contrainte du jeu. Une vis rose va dans la boîte rose, une rouge dans la rouge, et une vis qui n'a nulle part où aller reste dans le modèle.</p>
+<p>Les deux caisses de droite sont fermées, marquées Unlock Box : le plateau commence donc avec moins de places pour les vis qu'il n'y a de couleurs dans le cœur. Ouvrir une boîte fait partie de l'étape, ce n'est pas une chose à faire avant.</p>
+
+<h2 class="sec">Le compteur Screws</h2>
+<p>Le panneau lilas sous les boîtes compte les vis. Sur l'image il affiche 6, c'est-à-dire ce qu'il reste à retirer, pas ce qui a été retiré : le nombre descend à mesure que le modèle se vide.</p>
+<p>C'est donc autant une jauge qu'un compteur. Un modèle à six vis est une étape encore en cours ; un modèle à zéro est une étape terminée.</p>
+
+<h2 class="sec">Le cœur et ses vis</h2>
+<p>Le cœur est le modèle, et une fissure le traverse du bord supérieur jusqu'en bas. Cette fissure n'est pas décorative : les deux moitiés bougent à mesure que les vis sortent, donc l'ordre choisi change la forme du plateau en cours de route.</p>
+<p>Trois vis restent dans ce cœur, deux roses et une rouge, et elles ne sont pas toutes sur la même moitié. Retirer la rouge du bas laisse deux vis roses au-dessus de la fissure, et le modèle se réorganise autour de ce qui le tient encore.</p>
+
+<h2 class="sec">Comment se joue un coup</h2>
+<p>On touche une vis, elle sort du modèle, puis elle rejoint la boîte qui correspond à sa couleur. Il n'y a pas d'étape séparée de prise et de pose, et rien à viser.</p>
+<p>Ce que l'on choisit, c'est l'ordre. Une vis dont la boîte est déjà ouverte peut être prise à tout moment. Une vis dont la couleur n'a pas de boîte ouverte est à garder pour plus tard, et le modèle ne laissera pas toujours faire : les moitiés bougent, et la vis mise de côté peut se retrouver hors d'atteinte.</p>
+
+<h2 class="sec">Les accessoires</h2>
+<p>Les accessoires font partie du jeu selon la fiche du jeu, et les deux caisses Unlock Box sont l'endroit où ils apparaissent sur le plateau : ouvrir une boîte d'une autre couleur donne une destination à une vis quand le modèle manque de place.</p>
+<p>C'est une porte de sortie pour un plateau qui ne bouge plus, pas un raccourci qui évite le tri, car une vis doit toujours être de la bonne couleur pour la boîte ouverte.</p>
+
+<h2 class="sec">Portrait et tactile</h2>
+<p>Le plateau est une bande verticale : les étapes en haut, les boîtes dessous, le compteur, puis le modèle qui remplit la moitié basse. C'est la disposition sur ordinateur comme sur mobile.</p>
+<p>Un coup est un simple appui sur une vis, et le jeu se lit d'un coup d'œil : la couleur dans le modèle, la couleur sur la boîte, et le compteur qui dit où l'on en est.</p>
+
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un puzzle de tri avec une sensation physique. Le modèle est un seul objet que l'on démonte, pas une grille de tuiles, et la satisfaction vient de le voir s'ouvrir dans le bon ordre.</p>
+<p>Cela convient aussi à une courte session : une étape, c'est cinq boîtes et une poignée de vis, et la partie entière compte cinq étapes.</p>
+<h2 class="sec">Le bouton pause</h2>
+<p>En haut à gauche du plateau, un bouton cyan à deux barres. Il arrête le plateau là où il en est, ce qui compte plus ici que dans un jeu contre un chronomètre : une vis à moitié desserrée et une boîte à une couleur d'être pleine sont deux états qu'on veut retrouver.</p>
+<p>Rien ne bouge tout seul sur le plateau, donc la pause sert à quitter proprement plutôt qu'à gagner du temps.</p>
+
+<h2 class="sec">Couleur par couleur</h2>
+<p>Les boîtes se remplissent à mesure que leur couleur sort, et l'image le montre en cours : deux vis roses sont déjà dans la boîte rose et une vis rouge dans la rouge. Ce sont des vis réglées, que le modèle ne tient plus.</p>
+<p>Cela dit aussi ce qu'il reste à l'étape. Trois vis sont encore dans le cœur, deux roses et une rouge : la boîte rose est à deux de son compte et la rouge attend encore une vis.</p>
+
+<h2 class="sec">Une étape en pratique</h2>
+<p>Commencez par la couleur dont la boîte est ouverte et dont une vis est à portée. Ici c'est la vis rouge en bas du cœur : la boîte rouge est ouverte et la vis est sur la moitié basse, donc elle sort proprement.</p>
+<p>Regardez ensuite ce que fait la fissure. La rouge partie, les deux vis roses au-dessus tiennent la moitié haute, et la boîte qui les reçoit est déjà ouverte : l'étape file ensuite toute seule.</p>
+
+==FAQ
+<details><summary>Screw Sort 3D Screw Puzzle est-il gratuit ?</summary><p>Oui. Il se joue ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>On touche une vis pour la sortir du modèle, et elle rejoint la boîte de sa couleur. Une boîte n'accepte qu'une couleur, donc l'ordre dans lequel on retire les vis est le puzzle.</p></details>
+<details><summary>Que signifie le compteur Screws ?</summary><p>Il compte les vis qui restent dans le modèle. L'image affiche 6, et le nombre descend à mesure que le cœur se vide.</p></details>
+<details><summary>À quoi servent les caisses Unlock Box ?</summary><p>Deux des quatre boîtes commencent fermées et marquées Unlock Box. En ouvrir une donne une destination à une autre couleur, ce à quoi servent les accessoires de la fiche du jeu.</p></details>
+<details><summary>Combien y a-t-il d'étapes ?</summary><p>Cinq, numérotées de 1 à 5 en haut du plateau, avec l'étape 1 allumée en vert au départ.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Le plateau est une bande en portrait et chaque coup est un simple appui, sur ordinateur comme sur mobile.</p></details>

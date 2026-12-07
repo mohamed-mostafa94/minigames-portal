@@ -26,3 +26,5 @@ arrow-escape-maze-puzzle	pass	reviewer A, 7 Dec	played: tapped the middle arrow 
 block-buster	drop	provisional - reviewer A re-checking with corrected canvas geometry	piece never leaves the tray across four gestures on two loads (first pass may have used scaled coordinates)
 draw-the-path-puzzle	pass	main 7 Dec	portrait; play: play button opens LEVELS (1-12), level 1 completes, ball rolls into the cup, LEVEL 1 FINISHED
 cut-the-rope-2	drop	reviewer A, 7 Dec	its own splash never reaches a level
+screw-sort-3d-screw-puzzle	pass	main 7 Dec	portrait 405x720, gameId Z8STR8; frame shows stage 1 of 5 lit, pink box with 2 screws, red box with 1, two Unlock Box crates, Screws 6, cracked heart with two pink and one red screw
+merge-for-renovation	pass	main 7 Dec	portrait 405x720, gameId N7V4AT; frame shows counters 200/50/10 with a +30 badge, cake quest card, crate grid numbered 2,3,4,5,8, tooltip [Level 3] Mixer after a merge

@@ -1,0 +1,68 @@
+==TITLE
+Merge For Renovation : jouer gratuitement en ligne
+==DESC
+Jouez à Merge For Renovation gratuitement dans votre navigateur, sans téléchargement. Faites glisser deux objets identiques l'un sur l'autre et fabriquez ce que demande une rénovation.
+==LEDE
+Un plateau de caisses, une échelle d'objets du quotidien et une maison qui se remplit à force de fusions. Faites glisser un objet sur son jumeau et la paire devient l'objet suivant.
+==ALT
+merge for renovation
+==ARTICLE
+<h2 class="sec">Ce qu'est Merge For Renovation</h2>
+<p>Un puzzle de fusion avec une rénovation autour. Le plateau porte des caisses et des objets du quotidien, et le coup est toujours le même : faire glisser un objet sur un objet identique, et les deux deviennent un seul objet du niveau suivant.</p>
+<p>Selon la fiche du jeu, on améliore une maison en combinant des objets similaires, et les objets fabriqués sont ceux que réclament les tâches de rénovation. La fusion est la mécanique ; la maison est la raison de continuer.</p>
+<p>Le jeu est construit avec Cocos et tourne dans le navigateur, sur ordinateur et sur mobile, dans une zone de jeu en portrait.</p>
+
+<h2 class="sec">L'écran sur l'image</h2>
+<p>Un plateau en portrait sur fond sable chaud. En haut, une rangée de compteurs : 200 à côté d'un cristal bleu, 50 à côté d'un cœur rose et 10 à côté d'une étoile jaune, avec un badge vert +30 sous les cristaux. En haut à gauche, une carte de quête montre un petit gâteau.</p>
+<p>Le plateau lui-même est une grille de caisses en bois. Certaines cases portent un objet au lieu d'une caisse : une horloge en forme de soleil, un fouet, une glace, un batteur violet, un pichet, un bocal et un cupcake, répartis au milieu de la grille.</p>
+<p>En bas, une infobulle crème nomme le dernier objet touché, avec son icône et son niveau, et deux boutons ronds bleus occupent les coins inférieurs.</p>
+
+<h2 class="sec">Les caisses et les nombres</h2>
+<p>L'essentiel du plateau, ce sont les caisses. Elles font la matière du plateau plutôt que des objets à fusionner, et elles forment des piles qui s'amincissent à mesure que la grille est travaillée.</p>
+<p>Certaines caisses portent un nombre, et sur l'image on lit 2, 3, 4, 5 et 8. Elles se tiennent parmi les autres et se repèrent au premier regard, ce qu'on attend d'un repère sur un plateau aussi chargé.</p>
+
+<h2 class="sec">Les objets et l'échelle</h2>
+<p>Chaque objet du plateau a un niveau, et deux objets de même niveau en font un du niveau suivant. Deux objets de niveau 2 donnent un objet de niveau 3, et ainsi de suite.</p>
+<p>L'image montre justement ce résultat : l'infobulle du bas affiche [Level 3] Mixer à côté d'un batteur violet, l'objet sorti d'une fusion et non un objet présent au départ.</p>
+<p>C'est l'échelle qui tient l'intérêt du plateau. Les premiers niveaux sont des objets de cuisine ; les suivants sont les pièces dont une rénovation a besoin, et la carte de quête dit lesquelles la maison attend.</p>
+
+<h2 class="sec">L'infobulle</h2>
+<p>La barre du bas nomme ce que l'on a en main : l'icône, le niveau entre crochets et le nom. Sur l'image, elle affiche [Level 3] Mixer.</p>
+<p>C'est le seul endroit où le jeu écrit un niveau, donc cela vaut la peine de la lire avant de fusionner. Deux objets proches dans le dessin peuvent être séparés d'un niveau, et l'infobulle tranche.</p>
+
+<h2 class="sec">Quêtes et compteurs</h2>
+<p>La carte du coin supérieur gauche montre l'objet demandé par une tâche, ici un gâteau, avec un petit repère de progression sur son coin. C'est le fil qui relie le plateau à la rénovation.</p>
+<p>Les compteurs du haut sont les ressources : cristaux, cœurs et étoiles, avec un badge vert +30 près des cristaux. Ils se tiennent au-dessus du plateau plutôt que dessus, pour ne jamais gêner un glissement.</p>
+
+<h2 class="sec">Portrait et glissement</h2>
+<p>Le plateau est une grille verticale, et c'est ce qui rend le glissement à un pouce praticable : l'objet saisi n'est jamais à plus d'un court geste de celui sur lequel on veut le poser.</p>
+<p>Une fusion est un glissement d'un objet vers un autre. Rien à toucher d'abord, rien à confirmer, donc un plateau se travaille vite une fois les paires repérées.</p>
+
+<h2 class="sec">Comment bien jouer</h2>
+<p>Fusionner vers la quête. La carte du coin nomme l'objet que la maison attend, donc une paire qui y mène vaut mieux qu'une paire qui n'y mène pas.</p>
+<p>Garder les paires ensemble. Un objet seul occupe une case jusqu'à l'arrivée de son jumeau, et un plateau plein d'objets isolés est un plateau qui s'arrête.</p>
+<p>Lire l'infobulle avant de valider. Elle donne le niveau, et c'est le niveau qui décide si deux objets vont ensemble.</p>
+<p>Travailler le milieu de la grille d'abord. Les objets y sont sur l'image, et les caisses des bords sont la dernière chose à toucher.</p>
+
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un plateau de fusion avec un but attaché. La boucle est courte et répétable, et la rénovation donne aux fusions un but au-delà du remplissage de la grille.</p>
+<p>Cela convient aussi au téléphone : une grille en portrait, un pouce, et un glissement qui prend une seconde.</p>
+<h2 class="sec">Ce que veut dire le niveau</h2>
+<p>Le niveau est le seul rang du plateau. Un objet de niveau 2 et un objet de niveau 3 peuvent se côtoyer et se ressembler, et la différence compte : seuls deux objets du même niveau fusionnent.</p>
+<p>L'infobulle donne le niveau de ce que vous venez de toucher, donc le plateau se lit paire par paire sans deviner d'après le dessin.</p>
+
+<h2 class="sec">La place sur le plateau</h2>
+<p>La grille est finie et chaque objet occupe une case. La fusion libère des cases : deux objets n'en font qu'un, et la place du second revient.</p>
+<p>C'est la pression de l'image. Le milieu de la grille est plein d'objets isolés, sept, chacun en attente de son jumeau. Un plateau qui se remplit d'isolés cesse d'accueillir des objets, et les caisses du bord sont la place qui reste.</p>
+
+<h2 class="sec">Fusionner vers une quête</h2>
+<p>Le gâteau de la carte de quête est une cible, pas un objet qu'on trouve sur le plateau. Il sort de l'échelle, et l'échelle commence par les objets simples autour de lui.</p>
+<p>L'ordre de fusion est donc celui que la carte dessine : travaillez les paires qui y mènent, et laissez celles qui ne mènent nulle part pour le moment où le plateau aura de la place.</p>
+
+==FAQ
+<details><summary>Merge For Renovation est-il gratuit ?</summary><p>Oui. Il se joue ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment fusionner ?</summary><p>Faites glisser un objet sur un objet identique de même niveau. La paire devient un seul objet du niveau suivant.</p></details>
+<details><summary>Que montre l'infobulle du bas ?</summary><p>Le dernier objet touché, avec son icône, son niveau entre crochets et son nom. L'image affiche [Level 3] Mixer.</p></details>
+<details><summary>Que sont les caisses numérotées ?</summary><p>Des caisses du plateau qui portent un nombre, 2, 3, 4, 5 et 8 sur l'image, et qui ressortent parmi les autres.</p></details>
+<details><summary>Qu'est-ce que la carte du coin supérieur gauche ?</summary><p>Une quête : l'objet que la rénovation demande, ici un gâteau, avec un petit repère de progression sur son coin.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Le plateau est une grille en portrait et chaque coup est un simple glissement, sur ordinateur comme sur mobile.</p></details>
