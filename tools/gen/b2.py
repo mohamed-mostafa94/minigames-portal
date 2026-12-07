@@ -8,14 +8,24 @@ a second transform on top of the first.
 Every count on the page comes from tools/gen/catalogue.json, which is generated
 from the pages themselves (see catalogue_build.py). Nothing is typed as a number.
 """
-import json, re, subprocess, pathlib, sys
+import json, os, re, subprocess, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SRC = "1e83af31eba07dbdf260448ccd6b694463a25d98"
 CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
 GAMES = CAT["games"]
+# One game's own page filed itself under "Fun", a category page that was taken down by
+# instruction. The owner's agent put it in Arcade on 7 Dec; the page's own claim is
+# corrected with it, so the chip, the listing, the back link and the page agree.
+CATEGORY_FIX = {"fruit-merge-reloaded": "arcade"}
+for _g in GAMES:
+    if _g["slug"] in CATEGORY_FIX:
+        _g["cat"] = CATEGORY_FIX[_g["slug"]]
 COUNTS = CAT["counts"]
 BY = {g["slug"]: g for g in GAMES}
+COUNTS = dict(COUNTS)
+for _c in ("puzzle", "arcade", "cards"):
+    COUNTS[_c] = sum(1 for g in GAMES if g["cat"] == _c)
 
 LABEL = {"puzzle": {"en": "Puzzle & brain", "ar": "ألغاز وذكاء", "fr": "Réflexion"},
          "arcade": {"en": "Arcade", "ar": "أركيد", "fr": "Arcade"},
@@ -240,7 +250,13 @@ def read_src(path):
                           capture_output=True, text=True, check=True).stdout
 
 
+NOINDEX = os.environ.get("B2_NOINDEX") == "1"
+
+
 def write_out(path, s):
+    if NOINDEX and path.endswith(".html"):
+        s = re.sub(r'<meta name="robots" content="[^"]*">',
+                   '<meta name="robots" content="noindex,nofollow">', s, count=1)
     p = ROOT / path
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(s, encoding="utf-8")
@@ -305,6 +321,9 @@ def build_game(lang, g):
     s = read_src(path)
     body_at = s.index("<body")
     head = s[:body_at]
+    if g["slug"] in CATEGORY_FIX:
+        head = head.replace('"genre": "Fun"', '"genre": "Arcade"')
+        head = re.sub(r'(/category/)fun/', r'\\1arcade/', head)
     body_open = s[s.index("<body"):s.index(">", body_at) + 1]
     h1 = re.search(r"<h1>.*?</h1>", s, re.S).group(0)
     lede = re.search(r'<p class="lede">.*?</p>', s, re.S)
@@ -321,6 +340,8 @@ def build_game(lang, g):
     tail = s[bnav_at:]
     # facts from the page's own info rows, nothing added and nothing dropped
     rows = re.findall(r'<div class="info-row"><b>(.*?)</b><span>(.*?)</span></div>', aside, re.S)
+    if g["slug"] in CATEGORY_FIX:
+        rows = [(a, (LABEL[g["cat"]][lang] if a.strip() in ("Category", "Catégorie", "الفئة") else b)) for a, b in rows]
     facts = "".join('<div><b>%s</b><span>%s</span></div>' % (a, b) for a, b in rows)
     facts += '<div class="b2-fxpad" aria-hidden="true"></div>' * (-len(rows) % 3)
     cards = aside.split('<div class="info-card">')
