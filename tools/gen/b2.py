@@ -549,6 +549,11 @@ CUE_LIES = {
     "nut-sort-color-puzzle-game", "pour-coffee", "puzzle-drive", "vinyl-sort", "watermelon-merging",
 }
 
+# One page carries the mirror line instead of the upright one: my-parking-lot is marked orientation "all"
+# by the feed but built with a portrait frame, so its only cue tells the reader to turn the phone
+# sideways, in portrait and again in its notice card on a landscape screen. Same lie, other direction.
+TURN_CUE_LIES = {"my-parking-lot"}
+
 
 def build_game(lang, g):
     path = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}[lang] % g["slug"]
@@ -567,6 +572,8 @@ def build_game(lang, g):
     stage = s[stage_at:aside_at]
     if g["slug"] in CUE_LIES:
         stage = re.sub(r'\s*<p class="up-cue"[^>]*>.*?</p>', '', stage, count=1, flags=re.S)
+    if g["slug"] in TURN_CUE_LIES:
+        stage = re.sub(r'\s*<p class="turn-cue"[^>]*>.*?</p>', '', stage, count=1, flags=re.S)
     aside = s[aside_at:s.index("</aside>") + len("</aside>")]
     article_at = s.index('<div class="article">')
     foot_at = s.index('<footer class="foot">')
