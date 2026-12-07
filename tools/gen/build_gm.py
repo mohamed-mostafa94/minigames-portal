@@ -534,7 +534,8 @@ def build(slug, lang, dry=False):
     once(r'(<iframe id="gameFrame"[^>]*?title=")[^"]*(")', lambda m: m.group(1) + spec["title"] + m.group(2), "frame title")
     # copy blocks
     once(r'(<p class="lede">).*?(</p>)', lambda m: m.group(1) + p["LEDE"] + m.group(2), "lede")
-    once(r'(<p class="altnames">).*?(</p>)', lambda m: m.group(1) + p["ALT"] + m.group(2), "altnames")
+    if '<p class="altnames">' in s:
+        raise SystemExit(f"{slug}:{lang}: the raw altnames line is back in the template; it is not page content")
     once(r'<div class="article">.*?\n</div>', '<div class="article">\n' + p["ARTICLE"] + '\n</div>', "article")
     once(r'<div class="faq">.*?\n</div>', '<div class="faq">\n' + p["FAQ"] + '\n</div>', "faq")
     # a figure of the poster, the way every other game page carries one
