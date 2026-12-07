@@ -15,6 +15,8 @@ LISTS = {
     "ar/index.html":     dict(prefix="../", href="game/%s/"),
     "fr/index.html":     dict(prefix="../", href="game/%s/"),
     "search/index.html": dict(prefix="../", href="../game/%s/", search=True),
+    "ar/games/index.html": dict(prefix="../../", href="../game/%s/"),
+    "fr/games/index.html": dict(prefix="../../", href="../game/%s/"),
 }
 
 def card(slug, title, prefix, href, search):
