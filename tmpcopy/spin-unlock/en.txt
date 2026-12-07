@@ -1,0 +1,45 @@
+==TITLE
+Spin Unlock - Play Spin Unlock Free Online
+==DESC
+Play Spin Unlock online for free, no download. Turn steel rings until every gap rests on a padlock, and every padlock holds exactly one gap.
+==LEDE
+Steel rings run through padlocks on a riveted plate. Turn each ring until every gap sits on a lock, and every lock takes exactly one gap.
+==ALT
+spin unlock
+==ARTICLE
+<h2 class="sec">What Spin Unlock is</h2>
+<p>Spin Unlock is a logic puzzle made of steel rings and padlocks. Each board is a set of rings laid over a metal plate, and the rings are not solid: every one of them has a gap cut out of it. The locks sit fixed on the plate, and the puzzle is to turn the rings until every gap rests on a padlock. The second half of the rule is what makes it a puzzle rather than a fiddle: each padlock takes exactly one gap, so the gaps have to be shared out, not simply lined up wherever they fit.</p>
+<p>The provider describes it as a calm logic puzzle with a single solution per board, reachable by reasoning alone. That matches what the frame shows. There is no clock counting down, no lives to lose, and no state you can reach where the board is broken and has to be thrown away. A wrong turn costs you a turn back.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The board sits on a wooden workbench, with the shadow of a wrench and a pair of pliers drawn on the wood around it. The puzzle itself is a square steel plate with rivets at the corners, and on the level shown here three blue rings are threaded through it. A small grey padlock sits at the top centre, a green one hangs open on the left, a third sits to the right, and gold pins mark the points where the rings pass. Two pink dots sit on the plate as markers of their own.</p>
+<p>Down the left edge run three counters: Level 1, Locks 1/3, and Stars with a zero beside it. On the right, a coin badge reads 3, and under it three room buttons are locked, labelled Lvl 9, Lvl 9 and Lvl 19. The column on the far left holds the tools: an undo arrow, a circular restart, a bulb hint with a small badge of 3, a double arrow, and a gear for settings. Along the bottom, Rocco the raccoon sits beside a speech bubble that reads "Click the ring to turn it!", with a Skip button next to him for anyone who does not want the tutorial line.</p>
+<h2 class="sec">How a ring works</h2>
+<p>Click or tap a ring and it turns clockwise, one step at a time. Drag around a ring and it follows your hand in either direction, which is faster when a ring needs a long way round. Right-click turns a ring back a single step, for when a drag has gone one notch too far.</p>
+<p>That is the whole control scheme, and it asks very little. There is no inventory, nothing to combine, no menu between you and the board. The only input is rotation, and the only output is where the gaps end up. A board with three rings and three locks is a small problem you can hold in your head; the later boards are the same problem with more of everything.</p>
+<h2 class="sec">Chapters, and what comes after them</h2>
+<p>The level path runs to forty boards in four chapters: First Locks, Bent Rings, Straight Through and Three Ways. Each chapter brings a new ring shape, so the early boards are circles and later ones bend, run straight, or meet in threes. The names describe what the ring does rather than what the level looks like, which is a fair warning of what each chapter asks.</p>
+<p>After the fortieth level the path opens into the Master Vault, which the provider calls endless. That is the mode for someone who has learned the rule and wants boards without a chapter structure around them. Progress is saved as you go, so closing the tab does not cost you a chapter.</p>
+<h2 class="sec">The Daily Vault and the five rooms</h2>
+<p>Beside the level path there is a Daily Vault: one new board each day, with a streak that counts how many days in a row you have solved it. It gives you a reason to come back for two minutes, and the streak does the work a scoreboard would do elsewhere.</p>
+<p>Treasure sits behind safe doors in five rooms: the Workshop, the Old Bank, the Museum, the Royal Treasury and the Master Vault. Each room opens at a level, which is what the three locked buttons on the right of the frame are counting towards, and a complete treasure set unlocks a rare ring metal. On top of that there are nine ring finishes and three table looks to unlock, so the plate and the rings around it change appearance as you go. None of it changes the rule, which is the right way round for a puzzle of this kind.</p>
+<h2 class="sec">Hints, marks and the missing clock</h2>
+<p>The bulb shows the next ring you can work out, and the badge on it counts what you have left. That is a gentler hint than a solution: it does not tell you where the gap goes, it tells you which ring is ready to be read. The double arrow skips a board that has you stuck, and undo and restart are both one click away in the same column.</p>
+<p>There is also a marking system, which is the feature that makes longer boards comfortable. Press and hold a ring to mark it as one you are sure about, and hold again to take the mark off. On a board with six rings, marks are how you keep your place without writing anything down, and they turn a puzzle you would otherwise have to hold entirely in your head into one you can work through in stages.</p>
+<p>Nothing in the frame hurries you. No timer, no move limit, no score ticking down while you think. The only pressure is the one you bring.</p>
+<h2 class="sec">On a phone and on a desktop</h2>
+<p>The game is built at 800 by 600, which is a landscape frame, wider than it is tall. On a desktop that suits the plate: the board sits in the middle of a wide window with the counters and the tool column at the edges, and a mouse handles the drag around a ring without any trouble.</p>
+<p>On a phone the frame is still wider than tall, so the board arrives as a wide short picture inside a tall screen. It plays, the tap and the drag both work, and the rings are large enough to hit, but a phone held upright gives the plate less room than it wants. Turned sideways it fills the width properly, which is the better way to play it on a handset.</p>
+<h2 class="sec">Doing well</h2>
+<p><b>Read the locks first.</b> Each lock needs one gap and no lock needs two, so the number of locks on the plate tells you how many gaps have to be shared out before you turn anything.</p>
+<p><b>Work one ring at a time.</b> A ring that can only put its gap on one lock is settled, and settling it narrows what its neighbours can do. The bulb hint points at exactly this, so it is a good check on whether you have spotted the settled ring yet.</p>
+<p><b>Use marks instead of memory.</b> Mark each ring the moment you are sure of it. The mark costs a second and saves you from re-reading the whole plate after every turn.</p>
+<p><b>Turn back rather than start over.</b> Right-click steps a ring back one notch, which is nearly always faster than a restart when a drag overshoots.</p>
+<h2 class="sec">Who it suits</h2>
+<p>This is a puzzle for someone who likes a rule that is small enough to state in one sentence and deep enough to fill forty boards. It is quiet, it is unhurried, and it does not ask you to be quick at anything. If you want action, reflexes or a score chase, the plate will feel slow. If you want something to work through on a train, one board at a time, with a streak to keep and a vault to open, it does exactly that in a browser tab with nothing to install.</p>
+==FAQ
+<details><summary>Is Spin Unlock free to play?</summary><p>Yes. Spin Unlock is free, runs in your browser and needs no download or sign-up.</p></details>
+<details><summary>How many levels does Spin Unlock have?</summary><p>Forty levels across four chapters, First Locks, Bent Rings, Straight Through and Three Ways, followed by the endless Master Vault.</p></details>
+<details><summary>Can you lose in Spin Unlock?</summary><p>No. There is no timer and no game over, and every board has a single solution you can reach by reasoning.</p></details>
+<details><summary>What is the Daily Vault?</summary><p>One new board each day, with a streak that counts the days in a row you have solved it.</p></details>
+<details><summary>Does Spin Unlock work on a phone?</summary><p>Yes. Tap turns a ring clockwise and a drag turns it either way, so it plays with a finger as well as a mouse.</p></details>
+<details><summary>Is there a hint if a board gets stuck?</summary><p>Yes. The bulb hint shows the next ring you can work out, and a double arrow skips a board.</p></details>
