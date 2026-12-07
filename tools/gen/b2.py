@@ -71,7 +71,8 @@ body{color:var(--txt);font-family:'Noto Sans','Noto Sans Arabic',system-ui,sans-
 a{color:inherit;text-decoration:none}
 .b2-hd{height:50px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);
  position:sticky;top:0;background:var(--bg);z-index:9}
-.b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;flex:0 0 auto;white-space:nowrap}
+@media (max-width:430px){.b2-bm{font-size:12px;letter-spacing:.06em}.b2-srch{min-width:0;flex:0 1 auto;overflow:hidden}}
 [dir=rtl] .b2-bm{letter-spacing:0;text-transform:none;font-size:15px}
 .b2-srch{flex:1;display:flex;align-items:center;gap:7px;height:32px;background:var(--sf);border:1px solid var(--line);
  border-radius:4px;padding:0 9px;color:var(--mut);font-size:12px;min-width:0}
@@ -223,7 +224,15 @@ EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}
              "body.land-full .stage-foot,body.land-full .turn-cue{display:none}\n"
              "body.land-full .hdr,body.land-full .foot,body.land-full .bnav,body.land-full .crumbs,"
              "body.land-full .igrid,body.land-full .more-link,body.land-full .side,body.land-full .article,"
-             "body.land-full .faq,body.land-full .b2-intro{display:none!important}\n")
+             "body.land-full .faq,body.land-full .b2-intro{display:none!important}\n"
+             # portrait, with a game that needs the phone sideways: no frame at all, the poster fills the
+             # screen as a darkened backdrop and the turn notice sits in the middle of it
+             "body.rot-full .stage-frame{display:none!important}\n"
+             "body.rot-full .stage{background-color:#0d0b1e;background-repeat:no-repeat}\n"
+             "body.rot-full .turn-cue{position:fixed;left:0;right:0;top:50%;transform:translateY(-50%);z-index:7;"
+             "display:flex!important;justify-content:center;text-align:center;background:transparent;border:0;"
+             "font-size:17px;padding:0 24px;line-height:1.45}\n"
+             "body.rot-play .turn-cue{margin-top:0}\n")
 # Cards below the fold carry their image in data-src and are started by this observer
 # with a 300px margin. The link, the alt text and the name stay in the document, so the
 # crawl sees every game; only the image bytes wait.
@@ -280,7 +289,7 @@ def langpills(lang, kind, slug=None):
 
 def head_common(lang, kind, slug=None):
     t = T[lang]
-    brand = "Box" if kind == "home" else t["brand"]
+    brand = t["brand"]
     return ('<header class="b2-hd"><a class="b2-bm" href="/%s">%s</a>'
             '<a class="b2-srch" href="/%ssearch/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" '
             'stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>%s</a>'

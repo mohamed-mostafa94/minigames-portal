@@ -63,7 +63,8 @@ body{color:var(--txt);font-family:'Noto Sans','Noto Sans Arabic',system-ui,sans-
 a{color:inherit;text-decoration:none}
 .b2-hd{height:50px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);
  position:sticky;top:0;background:var(--bg);z-index:9}
-.b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;flex:0 0 auto;white-space:nowrap}
+@media (max-width:430px){.b2-bm{font-size:12px;letter-spacing:.06em}.b2-srch{min-width:0;flex:0 1 auto;overflow:hidden}}
 [dir=rtl] .b2-bm{letter-spacing:0;text-transform:none;font-size:15px}
 .b2-srch{flex:1;display:flex;align-items:center;gap:7px;height:32px;background:var(--sf);border:1px solid var(--line);
  border-radius:4px;padding:0 9px;color:var(--mut);font-size:12px;min-width:0}
@@ -203,6 +204,10 @@ body.land-full .stage-bar .stage-title,body.land-full .stage-bar .chip{display:n
 body.land-full .stage-frame{flex:0 0 auto;margin:0}
 body.land-full .stage-foot,body.land-full .turn-cue{display:none}
 body.land-full .hdr,body.land-full .foot,body.land-full .bnav,body.land-full .crumbs,body.land-full .igrid,body.land-full .more-link,body.land-full .side,body.land-full .article,body.land-full .faq,body.land-full .b2-intro{display:none!important}
+body.rot-full .stage-frame{display:none!important}
+body.rot-full .stage{background-color:#0d0b1e;background-repeat:no-repeat}
+body.rot-full .turn-cue{position:fixed;left:0;right:0;top:50%;transform:translateY(-50%);z-index:7;display:flex!important;justify-content:center;text-align:center;background:transparent;border:0;font-size:17px;padding:0 24px;line-height:1.45}
+body.rot-play .turn-cue{margin-top:0}
 </style><script>document.addEventListener('DOMContentLoaded',function(){var L=document.querySelectorAll('img[data-src]');if(!L.length)return;function set(i){var s=i.getAttribute('data-src'),ss=i.getAttribute('data-srcset');if(ss)i.setAttribute('srcset',ss);if(s)i.setAttribute('src',s);}if(!('IntersectionObserver' in window)){Array.prototype.forEach.call(L,set);return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){set(e.target);io.unobserve(e.target);}});},{rootMargin:'300px 0px'});Array.prototype.forEach.call(L,function(i){io.observe(i);});});</script>
 </head>
 <body class="rot-play" data-lang="en" data-ar="https://boxgames.online/ar/game/erase-the-extra-part/" data-fr="https://boxgames.online/fr/game/erase-the-extra-part/"><div class="b2-gbar"><a class="b2-bk" href="/category/puzzle/" aria-label="All games">&#8249;</a><a class="b2-mk" href="/">Box Games</a><span class="b2-lgs"><a class="b2-lg on" href="/game/erase-the-extra-part/" hreflang="en">EN</a><a class="b2-lg" href="/ar/game/erase-the-extra-part/" hreflang="ar">ع</a><a class="b2-lg" href="/fr/game/erase-the-extra-part/" hreflang="fr">FR</a></span></div><div class="b2-gcard" style="--gr:0.75000"><div class="stage stage-land" id="stage" style="--gar:960/720;--garr:0.75000;--garp:1.33333;--gpos:960/720;--gposr:1.33333">

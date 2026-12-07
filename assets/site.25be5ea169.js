@@ -113,7 +113,13 @@
     var arE=(window.__gar>0)?window.__gar:garr;
     var turnedEmbed=false; // never rotate the player iframe: touch mapping and the gamepix consent break when it is rotated
     var portraitLandscape=!selfHosted && arE>1 && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
-    if(portraitLandscape){ document.body.classList.add('rot-play'); } else { document.body.classList.remove('rot-play'); }
+    if(portraitLandscape){ document.body.classList.add('rot-play'); document.body.classList.add('rot-full'); } else { document.body.classList.remove('rot-play'); document.body.classList.remove('rot-full'); }
+    // portrait with a sideways game: the stage itself wears the poster, darkened, behind the notice
+    var pimg=document.querySelector('#poster img');
+    if(portraitLandscape && pimg && pimg.src){
+      stage.style.backgroundImage="linear-gradient(rgba(9,7,22,.68),rgba(9,7,22,.68)),url('"+pimg.src+"')";
+      stage.style.backgroundSize='cover'; stage.style.backgroundPosition='center center';
+    } else { stage.style.backgroundImage=''; }
     fr.style.aspectRatio='none'; fr.style.flex=selfHosted?'':'0 0 auto'; // embeds get the box we compute; self-hosted keeps its own sizing
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
@@ -140,7 +146,7 @@
   function overlayLayout(){ if(document.body.classList.contains('playing')) layoutFrame(); }
 
   function clearOverlay(){
-    document.body.classList.remove('rot-play'); document.body.classList.remove('land-full');
+    document.body.classList.remove('rot-play'); document.body.classList.remove('rot-full'); document.body.classList.remove('land-full');
     var fr=stage.querySelector('.stage-frame'); if(fr){ fr.style.width=''; fr.style.height=''; fr.style.aspectRatio=''; fr.style.flex=''; var ifr=fr.querySelector('iframe'); if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; } }
   }
   window.addEventListener('message', function(e){
