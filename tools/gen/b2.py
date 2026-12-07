@@ -75,7 +75,7 @@ a{color:inherit;text-decoration:none}
 @media (max-width:430px){.b2-bm{font-size:12px;letter-spacing:.06em}.b2-srch{min-width:0;flex:0 1 auto;overflow:hidden}}
 [dir=rtl] .b2-bm{letter-spacing:0;text-transform:none;font-size:15px}
 .b2-srch{flex:1;display:flex;align-items:center;gap:7px;height:32px;background:var(--sf);border:1px solid var(--line);
-.b2-srch input.b2-sq{flex:1;min-width:0;background:none;border:0;outline:none;color:inherit;font:inherit;font-size:inherit;padding:0;appearance:none;-webkit-appearance:none}
+.b2-srch input.b2-sq{flex:1;min-width:0;height:20px;line-height:20px;font-size:13px;background:none;border:0;outline:none;color:inherit;padding:0;appearance:none;-webkit-appearance:none}
 .b2-srch input.b2-sq::placeholder{color:inherit;opacity:.7}
 .b2-srch input.b2-sq::-webkit-search-cancel-button{display:none}
  border-radius:4px;padding:0 9px;color:var(--mut);font-size:12px;min-width:0}
@@ -253,6 +253,27 @@ EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}
              # phone: the approved intro stays whole, but it takes less room above the grid so a row of games survives the fold
              "@media (max-width:430px){.b2-intro{font-size:12.5px;line-height:1.4;margin:0 10px 6px;max-width:100%}"
              ".b2-lead{padding:6px 10px 4px}.b2-chips{padding:6px 10px}.b2-g{gap:8px;padding:0 10px 12px}}\n")
+
+
+# Expanded play: the frame keeps the game's own shape and fits inside the window.
+# It used to stretch to the full window, which cropped a portrait board on a phone
+# and left a portrait game as a narrow strip inside a wide black box on a desktop.
+EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * var(--gposr,0.75)));"
+              "height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--gpos,3/4);margin:auto}"
+              "body.playing .stage-frame iframe{width:100%;height:100%}")
+EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}"
+# A 404 has to read as one and hand the reader the way out. The address that brought them
+# here can be at any depth, so the form and both links are absolute.
+EXTRA_CSS += (".b2-nf{display:flex;gap:8px;margin:14px 12px 0;max-width:520px}"
+              ".b2-nf-q{flex:1;min-width:0;height:42px;padding:0 12px;border-radius:10px;border:1px solid var(--line);"
+              "background:var(--sf);color:var(--txt);font-size:15px;font-family:inherit}"
+              ".b2-nf-b{flex:0 0 auto;height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);"
+              "background:var(--acc);color:#0A0A0B;font-weight:700;font-size:14px;font-family:inherit;cursor:pointer}"
+              ".b2-nf-links{margin:12px 12px 0;font-size:14px;color:var(--dim)}"
+              ".b2-nf-links a{color:var(--acc);text-decoration:none}")
+# The search results grid sat flush against the screen edges on a phone, so the first and last
+# tile in a row were cut off. Every other block on that page carries a 12px side inset.
+EXTRA_CSS += ".igrid{padding:0 12px}"
 # Cards below the fold carry their image in data-src and are started by this observer
 # with a 300px margin. The link, the alt text and the name stay in the document, so the
 # crawl sees every game; only the image bytes wait.
@@ -297,12 +318,24 @@ def card(g, lang, eager=False):
             '<span class="b2-nm%s">%s</span></a>' % (g["slug"], img, lng, nm))
 
 def langpills(lang, kind, slug=None):
+    """The language buttons point at this same page in the other language.
+
+    A reader who switches language on a category page wants that category, not the
+    home page in another language. Every kind the site builds has a path here.
+    """
     out = []
     for code, txt in (("en", "EN"), ("ar", "ع"), ("fr", "FR")):
-        path = {"home": "/%s/", "game": "/%s/game/%s/", "search": "/%s/search/"}[kind]
-        href = (path % (code, slug)) if kind == "game" else (path % code)
-        if code == "en":
-            href = {"game": "/game/%s/" % slug, "search": "/search/"}.get(kind, "/")
+        pre = "" if code == "en" else code + "/"
+        if kind == "game":
+            href = "/%sgame/%s/" % (pre, slug)
+        elif kind == "search":
+            href = "/%ssearch/" % pre
+        elif kind == "cat":
+            href = "/%scategory/%s/" % (pre, slug)
+        elif kind == "games":
+            href = "/%sgames/" % pre
+        else:
+            href = "/%s" % pre
         out.append('<a class="b2-lg%s" href="%s" hreflang="%s">%s</a>' % (" on" if code == lang else "", href, code, txt))
     return '<span class="b2-lgs">%s</span>' % "".join(out)
 
@@ -332,9 +365,34 @@ def chips(lang, active):
         for k, nm, n, h in order_)
 
 
+OLD_SHAPE_MARK = '<p class="lede">'
+# The reshape rewrites the page it reads, so a reshaped copy cannot be read again.
+# Candidates are tried newest first, so a page fixed today wins over the copy that
+# still sits in the old content commit; 986afcf is the last resort, where the
+# pre-reshape pages live.
+OLD_CONTENT = "986afcf33859145b791b00187f2ed09deb346ec5"
+
+def _candidates():
+    out = []
+    for rev in ("HEAD", SRC, OLD_CONTENT):
+        if rev not in out:
+            out.append(rev)
+    return out
+
 def read_src(path):
-    return subprocess.run(["git", "show", "%s:%s" % (SRC, path)], cwd=str(ROOT),
-                          capture_output=True, text=True, check=True).stdout
+    tried = []
+    for rev in _candidates():
+        r = subprocess.run(["git", "show", "%s:%s" % (rev, path)], cwd=str(ROOT),
+                           capture_output=True, text=True)
+        if r.returncode != 0:
+            tried.append("%s: absent" % rev)
+            continue
+        if OLD_SHAPE_MARK in r.stdout:
+            return r.stdout
+        tried.append("%s: already reshaped" % rev)
+    raise SystemExit("%s: no old-shape source (%s)" % (path, "; ".join(tried)))
+
+
 
 
 NOINDEX = os.environ.get("B2_NOINDEX") == "1"
@@ -373,6 +431,54 @@ NAME_FIXES = [
 TEXT_FIXES = [
     ("a dark stone grid seven squares wide", "a dark stone grid eight squares wide"),
     ("an eight-wide grid of green turtles", "a seven-wide grid of green turtles"),
+    ("an eight-wide grid of turtles", "a seven-wide grid of turtles"),
+    # underwater: the frame shows a seven by seven board and five kinds of tile, the red crab
+    # appearing once, in the second row. The page said four kinds and eight by eight.
+    ("Four kinds fill the grid: green turtles seen from above, purple octopuses, yellow starfish and red seahorses.",
+     "Five kinds fill the grid: green turtles seen from above, purple octopuses, yellow starfish, "
+     "red seahorses and red crabs, the crab appearing once, in the second row."),
+    ("Four kinds: green turtles, purple octopuses, yellow starfish and red seahorses.",
+     "Five kinds: green turtles, purple octopuses, yellow starfish, red seahorses and red crabs, "
+     "the crab appearing once, in the second row."),
+    ("eight wide and eight deep", "seven wide and seven deep"),
+    ("Quatre sortes remplissent la grille : des tortues vertes vues de dessus, des pieuvres violettes, "
+     "des étoiles de mer jaunes et des hippocampes rouges.",
+     "Cinq sortes remplissent la grille : des tortues vertes vues de dessus, des pieuvres violettes, "
+     "des étoiles de mer jaunes, des hippocampes rouges et des crabes rouges, le crabe "
+     "n'apparaissant qu'une fois, au deuxième rang."),
+    ("Quatre sortes : des tortues vertes, des pieuvres violettes, des étoiles de mer jaunes et des hippocampes rouges.",
+     "Cinq sortes : des tortues vertes, des pieuvres violettes, des étoiles de mer jaunes, "
+     "des hippocampes rouges et des crabes rouges, le crabe n'apparaissant qu'une fois, au deuxième rang."),
+    ("huit cases de large et huit de haut", "sept cases de large et sept de haut"),
+    ("large de huit avec des tortues", "large de sept avec des tortues"),
+    ("أربعة أنواع تملأ الشبكة: سلاحف خضراء منظور إليها من أعلى، وأخطبوطات بنفسجية، "
+     "ونجوم بحر صفراء، وأفراس بحر حمراء.",
+     "خمسة أنواع تملأ الشبكة: سلاحف خضراء منظور إليها من أعلى، وأخطبوطات بنفسجية، "
+     "ونجوم بحر صفراء، وأفراس بحر حمراء، وسرطانات حمراء، والسرطان يظهر مرة واحدة في الصف الثاني."),
+    ("أربعة أنواع: سلاحف خضراء، وأخطبوطات بنفسجية، ونجوم بحر صفراء، وأفراس بحر حمراء.",
+     "خمسة أنواع: سلاحف خضراء، وأخطبوطات بنفسجية، ونجوم بحر صفراء، وأفراس بحر حمراء، "
+     "وسرطانات حمراء، والسرطان يظهر مرة واحدة في الصف الثاني."),
+    ("ثمانية عرضًا وثمانية طولًا", "سبعة عرضًا وسبعة طولًا"),
+    ("وشبكة بعرض ثمانية فيها سلاحف وأخطبوطات", "وشبكة بعرض سبعة فيها سلاحف وأخطبوطات"),
+    ("وشبكة بعرض ثمانية فيها سلاحف خضراء", "وشبكة بعرض سبعة فيها سلاحف خضراء"),
+    # jewel-blocks: the page leaned on what "the provider" says. The frame is the evidence;
+    # the shape names and the endless-play line stay, the attribution goes.
+    ("The provider calls them classic block shapes.", "Those are the classic block shapes."),
+    ("The provider calls it a logical arcade challenge built on classic block shapes, with endless "
+     "play and a high score to beat.",
+     "It is a logical arcade challenge built on classic block shapes, with endless play and a high "
+     "score to beat."),
+    ("because they are the shapes the provider means by classic blocks",
+     "because they are the shapes the tray deals"),
+    ("and the provider describes the loop as playing endlessly to beat your high score and collect rewards",
+     "and the loop is playing endlessly to beat your high score and collect rewards"),
+    ("and the provider describes the aim as beating your high score",
+     "and the aim is beating your high score"),
+    ("The provider also mentions skins, which change how the game looks rather than how it plays.",
+     "Skins change how the game looks rather than how it plays."),
+    ("and the provider's line about playing endlessly is about starting another one rather than about "
+     "a long session",
+     "and endless play means starting another game rather than a long session"),
 ]
 
 
@@ -476,6 +582,26 @@ def build_home(lang):
     write_out(path, "".join(out))
 
 
+# What each shelf actually holds, written for the page rather than reused from the
+# deleted intro that claimed every game page lists keyboard controls.
+PROSE = {
+    "puzzle": {
+        "en": "This shelf is the puzzle side of the portal: number and block puzzles, physics puzzles, sort-and-pour boards, and a few board classics such as checkers and tic-tac-toe. Most are played in portrait on a phone, and they reward looking before tapping rather than a fast hand.",
+        "ar": "هذا الرف هو الجانب الذهني من البوابة: ألغاز الأرقام والمكعبات، وألغاز فيزيائية، ولوحات فرز وسكب، وقليل من ألعاب اللوح الكلاسيكية مثل الداما وإكس أو. معظمها يُلعب عموديًا على الهاتف، ويكافئ النظر قبل الضغط لا سرعة اليد.",
+        "fr": "Cette étagère est le versant réflexion du portail : puzzles de chiffres et de blocs, casse-têtes physiques, plateaux à trier et à verser, et quelques classiques comme les dames et le morpion. La plupart se jouent en portrait sur téléphone et récompensent le fait de regarder avant de toucher, pas la vitesse de la main.",
+    },
+    "arcade": {
+        "en": "The arcade shelf holds the fast ones: runners, racers, sports games, online arenas and shooters, and most of them are played with the phone on its side. Where a game needs a keyboard or a turned phone, its own page says so before you press play.",
+        "ar": "رف الأركيد يحمل السريع: ألعاب الجري والسباقات والرياضة وساحات الأونلاين وألعاب التصويب، ومعظمها يُلعب والهاتف على جانبه. وحين تحتاج اللعبة لوحة مفاتيح أو هاتفًا مائلًا، تقول صفحتها ذلك قبل الضغط على زر اللعب.",
+        "fr": "L'étagère arcade tient les jeux rapides : courses, sports, arènes en ligne et jeux de tir, et la plupart se jouent téléphone sur le côté. Quand un jeu demande un clavier ou un téléphone couché, sa propre page le dit avant de lancer la partie.",
+    },
+    "cards": {
+        "en": "The smallest shelf on the site: six solitaire games and a dominoes game, and nothing else. Every one is turn-based, drawn for portrait, and finished in a single sitting.",
+        "ar": "أصغر رف على الموقع: ستّ ألعاب سوليتير ولعبة دومينو، ولا شيء غيرها. كلّها بالدور، مرسومة عموديًا، وتنتهي في جلسة واحدة.",
+        "fr": "La plus petite étagère du site : six jeux de solitaire et un jeu de dominos, rien d'autre. Tous se jouent au tour par tour, dessinés en portrait, et se terminent en une seule séance.",
+    },
+}
+
 def build_cat(lang, cat):
     path = {"en": "category/%s/index.html", "ar": "ar/category/%s/index.html",
             "fr": "fr/category/%s/index.html"}[lang] % cat
@@ -491,7 +617,7 @@ def build_cat(lang, cat):
     t = T[lang]
     games = [g for g in ORDER if g["cat"] == cat]
     out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
-    out.append(head_common(lang, "home"))
+    out.append(head_common(lang, "cat", cat))
     out.append(h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1) if "<h1 class=" not in h1
                else re.sub(r'class="[^"]*"', 'class="b2-ph1 b2-ph1v"', h1, count=1))
     out.append(chips(lang, cat))
@@ -503,6 +629,7 @@ def build_cat(lang, cat):
     # keyboard controls, which 101 of the 144 English pages never do, and the owner chose to
     # delete the block everywhere rather than write new copy for the other shelves (7 Dec)
     del intro
+    out.append('<p class="b2-catprose">%s</p>' % PROSE[cat][lang])
     out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(games)))
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
     write_out(path, "".join(out))
@@ -527,7 +654,7 @@ def build_all(lang):
     else:
         h1 = h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1)
     out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
-    out.append(head_common(lang, "home"))
+    out.append(head_common(lang, "games"))
     out.append(h1)
     out.append(chips(lang, "all"))
     out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p></div>'
@@ -571,9 +698,9 @@ def build_search(lang):
     body_open = s[s.index("<body"):s.index(">", body_at) + 1]
     h1 = re.search(r"<h1[^>]*>.*?</h1>", s, re.S).group(0)
     if "<h1 class=" in h1:
-        h1 = re.sub(r'class="[^"]*"', 'class="b2-ph1"', h1, count=1)
+        h1 = re.sub(r'class="[^"]*"', 'class="b2-ph1 b2-ph1v"', h1, count=1)
     else:
-        h1 = h1.replace("<h1", '<h1 class="b2-ph1"', 1)
+        h1 = h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1)
     src_input = re.search(r"<input[^>]*id=\"q\"[^>]*>", s)
     src_html = src_input.group(0) if src_input else ""
     ph = re.search(r'placeholder="([^"]*)"', src_html)
@@ -608,6 +735,22 @@ def build_search(lang):
     # this page's own field sits directly under the header, so the header's box would be a second one
     out.append('<style>.b2-hd .b2-srch{display:none}</style>')
     write_out(path, "".join(out))
+
+
+SEARCH_BTN = {"en": "Search", "ar": "ابحث", "fr": "Chercher"}
+
+# The site is case-sensitive and /search/<anything> is not a page. When the 404 lands on an
+# address that only differs by case, or that put a term after /search/, send it where it was
+# going instead of showing a dead end. One hop only: the lowercased path never differs again.
+RESCUE_JS = ("<script>(function(){try{"
+             "var p=location.pathname,lang='',rest=p,m=p.match(/^\\/(ar|fr)(\\/.*)$/);"
+             "if(m){lang='/'+m[1];rest=m[2];}"
+             "var parts=rest.split('/').filter(Boolean);"
+             "if(parts.length&&parts[0].toLowerCase()==='search'){"
+             "var term=parts.slice(1).join(' ').trim();"
+             "location.replace(lang+'/search/'+(term?'?q='+encodeURIComponent(term):''));return;}"
+             "var low=p.toLowerCase();if(low!==p){location.replace(low+location.search);}"
+             "}catch(e){}})();</script>")
 
 
 def build_404(lang):
@@ -647,11 +790,21 @@ def build_404(lang):
     out.append(h1)
     if lede:
         out.append(lede.group(0).replace('class="lede"', 'class="b2-intro"'))
+    out.append('<form class="b2-nf" role="search" action="%s" method="get">'
+               '<input class="b2-nf-q" type="search" name="q" placeholder="%s" aria-label="%s" autocomplete="off">'
+               '<button class="b2-nf-b" type="submit">%s</button></form>'
+               % (search, attr(T[lang]["search"]), attr(T[lang]["search"]), SEARCH_BTN[lang]))
+    out.append('<p class="b2-nf-links"><a href="%s">%s</a> <span aria-hidden="true">·</span> '
+               '<a href="%s">%s</a></p>' % (home, T[lang]["home"], games, T[lang]["all"]))
     out.append(chips(lang, "all"))
     if cross:
         out.append(fix(cross.group(0)))
     if bnav:
         out.append(fix(bnav.group(0)))
+    out.append(RESCUE_JS)
+    # the page carries its own search box, so the header's box would be a second one, and on this
+    # page it inherits none of the search styling and paints as a bare white field
+    out.append('<style>.b2-hd .b2-srch{display:none}</style>')
     out.append("</body></html>\n")
     write_out(path, "".join(out))
 

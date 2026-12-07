@@ -12,6 +12,7 @@ tree, so a rerun splits the same URL set instead of splitting its own output.
 Run:  python3 tools/gen/make_sitemaps.py
 """
 import re
+import json
 import pathlib
 import subprocess
 import xml.etree.ElementTree as ET
@@ -72,6 +73,35 @@ def main():
                 missing_poster.append(slug)
         buckets[k].append((loc, lastmod.text.strip() if lastmod is not None else None, alts, poster))
 
+    # The flat sitemap was frozen at the commit in SRC, before the ten front-group arcade pages
+    # were built. The catalogue is the authority for which games the site lists, so a game it
+    # names that the flat sitemap never saw is added here in the same shape, one URL per
+    # language. No lastmod: nothing on disk carries the date those pages were written.
+    catalogue = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
+    have = {loc for items in buckets.values() for (loc, _l, _a, _p) in items}
+    added = []
+    for g in catalogue["games"]:
+        slug = g["slug"]
+        locs = {"en": "%s/game/%s/" % (BASE, slug), "ar": "%s/ar/game/%s/" % (BASE, slug),
+                "fr": "%s/fr/game/%s/" % (BASE, slug)}
+        if locs["en"] in have or not (ROOT / ("game/%s/index.html" % slug)).exists():
+            continue
+        alts = [("en", locs["en"]), ("ar", locs["ar"]), ("fr", locs["fr"]),
+                ("x-default", locs["en"])]
+        poster = None
+        for rel in ("assets/shots/%s-1-v1.webp" % slug, "assets/shots/%s-1.webp" % slug,
+                    "assets/cards/%s-400.webp" % slug):
+            if (ROOT / rel).exists():
+                poster = "%s/%s" % (BASE, rel)
+                break
+        if poster is None:
+            missing_poster.append(slug)
+        for lang in ("en", "ar", "fr"):
+            if locs[lang] not in have:
+                buckets["games"].append((locs[lang], None, alts, poster))
+                have.add(locs[lang])
+        added.append(slug)
+
     for k, items in buckets.items():
         out = [HEAD]
         for loc, lastmod, alts, poster in items:
@@ -98,6 +128,8 @@ def main():
           % (len(buckets["games"]), len(buckets["categories"]), len(buckets["pages"]), total))
     if missing_poster:
         print("no poster for: %s" % ", ".join(sorted(set(missing_poster))))
+    if added:
+        print("added from the catalogue: %d games, %s" % (len(added), ", ".join(sorted(added))))
 
 
 if __name__ == "__main__":
