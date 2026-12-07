@@ -4,6 +4,17 @@
       closeBtn=document.getElementById('closeBtn'),
       isTouch=window.matchMedia('(pointer: coarse)').matches, started=false;
   var exitLabel=closeBtn.textContent;
+  // fullscreen and orientation: a real requestFullscreen on the stage, so the site chrome and the
+  // browser bar go away on Android Chrome. Every call is guarded: a browser that refuses, or a
+  // phone that cannot lock, must leave the page exactly as it was.
+  function fsEl(){ return document.fullscreenElement||document.webkitFullscreenElement||null; }
+  function requestFS(el){ try{ var f=el.requestFullscreen||el.webkitRequestFullscreen; if(!f) return; var r=f.call(el); if(r&&r.catch) r.catch(function(){}); }catch(e){} }
+  function exitFS(){ try{ if(!fsEl()) return; var x=document.exitFullscreen||document.webkitExitFullscreen; if(!x) return; var r=x.call(document); if(r&&r.catch) r.catch(function(){}); }catch(e){} }
+  function lockOrient(on){ try{ var so=screen.orientation; if(!so||typeof so.lock!=='function') return;
+    if(on){ var r=so.lock('landscape'); if(r&&r.catch) r.catch(function(){}); }
+    else if(typeof so.unlock==='function'){ so.unlock(); } }catch(e){} }
+  function landscapeGame(){ var g=parseFloat(getComputedStyle(stage).getPropertyValue('--gposr'))||0;
+    if(!g){ g=parseFloat(getComputedStyle(stage).getPropertyValue('--garr'))||1.3333; } return g>1; }
   var expandBtn=document.getElementById('expandBtn');
   function paintExpand(on){
     if(!expandBtn) return;
@@ -13,6 +24,12 @@
     if(txt){ if(lab){ lab.textContent=txt; } else { expandBtn.textContent=txt; } expandBtn.setAttribute('aria-label',txt); expandBtn.title=txt; }
   }
   function stageFrame(){ return stage.querySelector('.stage-frame'); }
+  // dvh is the first choice in CSS, but an Android browser older than dvh support ignores it and the
+  // stage falls back to whatever the card was. The measured number is the guarantee.
+  function sizeStage(){
+    if(document.body.classList.contains('playing')) stage.style.height = window.innerHeight + 'px';
+    else stage.style.height = ''; // the card sizes itself again once the player closes
+  }
   function frameBox(){ var fr=stageFrame(); return fr?{w:fr.style.width,h:fr.style.height,ar:fr.style.aspectRatio,flex:fr.style.flex}:null; }
   function applyBox(b){ var fr=stageFrame(); if(!fr||!b) return; fr.style.width=b.w; fr.style.height=b.h; fr.style.aspectRatio=b.ar; fr.style.flex=b.flex; }
   function setExpanded(on){
@@ -27,12 +44,15 @@
       paintExpand(true);
       window.scrollTo(0,0);
       overlayLayout(); deskAlign();
+      requestFS(stage);
+      if(landscapeGame()) lockOrient(true);
       return;
     }
     var y=window.__expandScrollY, box=window.__expandBox, vp=window.__expandVP;
     window.__expandScrollY=undefined; window.__expandBox=undefined; window.__expandVP=undefined;
     document.body.classList.remove('expanded');
     paintExpand(false);
+    exitFS(); lockOrient(false);
     if(typeof y==='number'){ window.scrollTo(0,y); }
     var sameVP=!!vp && vp[0]===window.innerWidth && vp[1]===window.innerHeight;
     if(box && sameVP){
@@ -67,7 +87,8 @@
     if(!started){ frame.src=frame.dataset.src; started=true; }
     poster.hidden=true;
     fitBar();
-    if(isTouch){ if(!document.body.classList.contains('playing')){ window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); } document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0); }
+    if(isTouch){ if(!document.body.classList.contains('playing')){ window.__playScrollY=(window.pageYOffset||document.documentElement.scrollTop||0); } document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0);
+      if(landscapeGame()){ requestFS(stage); lockOrient(true); } }
     else { closeBtn.hidden=false; try{ document.documentElement.style.overflowAnchor='none'; }catch(err0){}
       [0,60,200,420].forEach(function(t){ setTimeout(deskAlign, t); }); }
     // the Close button is visible now, so measure the bar again
@@ -83,7 +104,8 @@
   }
   function stopPlayMode(){
     if(document.body.classList.contains('expanded')) setExpanded(false);
-    document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay(); fitBar();
+    if(fsEl()) exitFS(); lockOrient(false);
+    document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay(); layoutFrame(); fitBar();
     try { if(started && frame){
       try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
       setTimeout(function(){ try { frame.src='about:blank'; } catch(err3){} }, 30);
@@ -93,68 +115,81 @@
     if(typeof window.__playScrollY==='number'){ (function(y){ [0,60,200,420].forEach(function(t){ setTimeout(function(){ window.scrollTo(0,y); }, t); }); })(window.__playScrollY); window.__playScrollY=undefined; }
   }
   function layoutFrame(){
+    sizeStage();
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot');
-    // landscape with a game playing: the frame is the screen, so the bar stops reserving height
-    var landFull = !stage.classList.contains('stage-self') && window.innerWidth > window.innerHeight && document.body.classList.contains('playing');
-    if(landFull){ document.body.classList.add('land-full'); } else { document.body.classList.remove('land-full'); }
     var bh=bar?bar.offsetHeight:0, fh=foot?foot.offsetHeight:0;
-    if(landFull){ bh=0; fh=0; }
+    if(document.body.classList.contains('playing')) bh=0; // the bar overlays the frame, it must not eat height
     if(document.body.classList.contains('expanded') && document.body.classList.contains('playing')){ fh=0; }
     var cs=getComputedStyle(stage);
     var garr=parseFloat(cs.getPropertyValue('--garr'))||1.3333;
     var selfHosted=stage.classList.contains('stage-self');
-    var turned=(garr>1)!==(window.innerWidth>window.innerHeight);
-    var a=(turned&&!selfHosted)?(1/garr):garr;
-    if(!selfHosted && window.__gar>0) a=window.__gar; // the shape the player actually paints
+    // The ratio we chose from the game's orientation decides the box in every state, before the player
+    // reports one, so no element's own size can decide it. The player's reported ratio replaces it, and a
+    // disagreement is logged: it means the provider is mislabelling the game.
+    var gw=parseFloat(cs.getPropertyValue('--garw'))||0, gh=parseFloat(cs.getPropertyValue('--garh'))||0;
+    if(!gw||!gh){ var gr=(cs.getPropertyValue('--gar')||'').trim().split('/'); gw=parseFloat(gr[0])||0; gh=parseFloat(gr[1])||0; }
+    var chosen=(gw>0&&gh>0)?(gw/gh):0;
+    if(!chosen){ chosen=parseFloat(cs.getPropertyValue('--gposr'))||0; }
+    if(!chosen){ chosen=(window.innerWidth>window.innerHeight)?1.5:0.8; }
+    var a=chosen;
+    if(!selfHosted && window.__gar>0){
+      if(Math.abs(window.__gar-chosen)>0.08 && !window.__garLogged){ window.__garLogged=1;
+        try{ console.log('bg-ratio-mismatch', location.pathname, 'reported', window.__gar, 'feed', chosen); }catch(e){} }
+      a=window.__gar; // the shape the player actually paints
+    }
     var barIn=0; // the player's own bar lives inside the iframe, so the frame gets the whole box
     var W,H;
     var ifr=fr.querySelector('iframe');
     var arE=(window.__gar>0)?window.__gar:garr;
     var turnedEmbed=false; // never rotate the player iframe: touch mapping and the gamepix consent break when it is rotated
     var portraitLandscape=!selfHosted && arE>1 && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
-    if(portraitLandscape){ document.body.classList.add('rot-play'); document.body.classList.add('rot-full'); } else { document.body.classList.remove('rot-play'); document.body.classList.remove('rot-full'); }
-    // portrait with a sideways game: the stage itself wears the poster, darkened, behind the notice
-    var pimg=document.querySelector('#poster img');
-    if(portraitLandscape && pimg && pimg.src){
-      stage.style.backgroundImage="linear-gradient(rgba(9,7,22,.68),rgba(9,7,22,.68)),url('"+pimg.src+"')";
-      stage.style.backgroundSize='cover'; stage.style.backgroundPosition='center center';
-    } else { stage.style.backgroundImage=''; }
+    if(portraitLandscape){ document.body.classList.add('rot-play'); } else { document.body.classList.remove('rot-play'); }
     fr.style.aspectRatio='none'; fr.style.flex=selfHosted?'':'0 0 auto'; // embeds get the box we compute; self-hosted keeps its own sizing
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
       var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;
-      if(landFull){
-        // the visual viewport, not the layout viewport: a frame as wide as the layout can widen the
-        // layout itself, and each resize would then grow it again
-        var vv=window.visualViewport;
-        W=Math.round((vv&&vv.width)||document.documentElement.clientWidth||window.innerWidth);
-        H=Math.round((vv&&vv.height)||document.documentElement.clientHeight||window.innerHeight);
-      }
-      else { W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; } }
+      W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
       // (a) a landscape embed in a portrait box gets the shape it actually paints, so the black band the
       // provider letterboxes inside is not part of our page; what is left of the screen is our own background
       // and the turn-your-phone strip above the stage already tells people how to get the big version.
-      if(!landFull && window.__fill && !selfHosted && !portraitLandscape){ W=availW; H=availH; }
+      if(window.__fill && !selfHosted && !portraitLandscape){ W=availW; H=availH; }
     } else {
       var top=stage.getBoundingClientRect().top;
-      var availH=window.innerHeight-top-bh-fh-barIn-8;
-      W=Math.max(200, Math.min(stage.clientWidth-2, availH*a)); H=W/a;
+      var availW=Math.max(200, stage.clientWidth-2);
+      var availH=Math.max(120, window.innerHeight-top-bh-fh-barIn-8);
+      W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
     }
     fr.style.width=Math.round(W)+'px'; fr.style.height=Math.round(H+barIn)+'px';
   }
   function overlayLayout(){ if(document.body.classList.contains('playing')) layoutFrame(); }
 
   function clearOverlay(){
-    document.body.classList.remove('rot-play'); document.body.classList.remove('rot-full'); document.body.classList.remove('land-full');
+    document.body.classList.remove('rot-play');
     var fr=stage.querySelector('.stage-frame'); if(fr){ fr.style.width=''; fr.style.height=''; fr.style.aspectRatio=''; fr.style.flex=''; var ifr=fr.querySelector('iframe'); if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; } }
   }
   window.addEventListener('message', function(e){
     var d=e.data;
     if(d && d.bg==='aspect' && typeof d.a==='number' && d.a>0){ window.__gar=d.a; window.__fill=!!d.fill; overlayLayout(); }
   });
-  window.addEventListener('resize', function(){ overlayLayout(); fitBar(); });
-  window.addEventListener('orientationchange', function(){ setTimeout(function(){ overlayLayout(); fitBar(); },250); });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){ document.addEventListener(ev, function(){
+    // the phone's own way out (gesture or system button) must land the page back in its normal state
+    if(!fsEl() && document.body.classList.contains('expanded')){ setExpanded(false); }
+  }); });
+  window.addEventListener('resize', function(){ layoutFrame(); fitBar(); });
+  window.addEventListener('orientationchange', function(){ setTimeout(function(){ layoutFrame(); fitBar(); },250); });
+  // The owner's rule: opening a game goes straight into the full-viewport layout, with no chrome of ours
+  // around the frame and no tap needed for that. The game itself still starts from its own play control.
+  // Close is always visible, and the phone's back gesture closes the player through the history entry
+  // pushed here instead of leaving the site.
+  function autoPlayer(){ if(document.body.classList.contains('expanded')) return;
+    document.body.classList.add('playing'); if(closeBtn) closeBtn.hidden=false; window.scrollTo(0,0);
+    try{ history.pushState({bgPlayer:1},'',location.href); }catch(e){}
+    sizeStage(); setTimeout(function(){ layoutFrame(); fitBar(); },0); }
+  window.addEventListener('popstate', function(){
+    if(document.body.classList.contains('playing')||document.body.classList.contains('expanded')){ stopPlayMode(); }
+  });
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', autoPlayer); } else { autoPlayer(); }
   fitBar(); window.addEventListener('load',fitBar); if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(fitBar); } requestAnimationFrame(fitBar);
   var playLabel=document.getElementById('playLabel'), ENGINE_KEY='bg_engine_ok';
   function engineSaved(){ try{ return localStorage.getItem(ENGINE_KEY)==='1'; }catch(e){ return false; } }
@@ -203,36 +238,4 @@
   b.addEventListener('click',function(e){ e.stopPropagation(); m=!m; try{ localStorage.setItem('bg_mute', m?'1':'0'); }catch(x){} paint(); send(); });
   f.addEventListener('load',function(){ send(); setTimeout(send,1500); setTimeout(send,4000); });
   paint();
-})();
-
-/* Hero stage takes the poster's own aspect ratio. The poster is an <img> on the
-   page, so its real shape is knowable without any provider metadata: read the
-   image, fall back to a plain 4:3 frame when there is no usable image.
-   The sideways-phone reserve is gated on the rotation cue: a page that shows
-   the upright gate keeps the smaller reserve (room for the cue and the h1 under
-   it), a page with no gate drops it and lets the frame use the fold. */
-(function(){
-  var stage=document.getElementById('stage'); if(!stage) return;
-  var frame=stage.querySelector('.stage-frame');
-  var img=stage.querySelector('.poster-bg');
-  if(!frame||!img) return;
-  try{
-    var css='.stage-frame{aspect-ratio:var(--gpos,4/3)}';
-    css+='@media (orientation:landscape) and (max-height:520px){';
-    css+='body:has(.layout) .stage-frame{height:calc(100vh - 173px);height:calc(100dvh - 173px)}';
-    css+='body:has(.layout) .stage:has(.up-cue) .stage-frame{height:calc(100vh - 235px);height:calc(100dvh - 235px)}';
-    css+='}';
-    var s=document.createElement('style');
-    s.textContent=css;
-    document.head.appendChild(s);
-  }catch(e){}
-  function apply(){
-    var w=img.naturalWidth||0, h=img.naturalHeight||0;
-    if(!w||!h){ stage.style.setProperty('--gpos','4/3'); return; }
-    stage.style.setProperty('--gpos', w+'/'+h);
-    stage.style.setProperty('--gposr', (w/h).toFixed(5));
-  }
-  apply();
-  if(!img.complete){ img.addEventListener('load', apply); }
-  img.addEventListener('error', function(){ stage.style.setProperty('--gpos','4/3'); });
 })();

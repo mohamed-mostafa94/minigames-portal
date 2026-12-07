@@ -24,6 +24,12 @@
     if(txt){ if(lab){ lab.textContent=txt; } else { expandBtn.textContent=txt; } expandBtn.setAttribute('aria-label',txt); expandBtn.title=txt; }
   }
   function stageFrame(){ return stage.querySelector('.stage-frame'); }
+  // dvh is the first choice in CSS, but an Android browser older than dvh support ignores it and the
+  // stage falls back to whatever the card was. The measured number is the guarantee.
+  function sizeStage(){
+    if(document.body.classList.contains('playing')) stage.style.height = window.innerHeight + 'px';
+    else stage.style.height = ''; // the card sizes itself again once the player closes
+  }
   function frameBox(){ var fr=stageFrame(); return fr?{w:fr.style.width,h:fr.style.height,ar:fr.style.aspectRatio,flex:fr.style.flex}:null; }
   function applyBox(b){ var fr=stageFrame(); if(!fr||!b) return; fr.style.width=b.w; fr.style.height=b.h; fr.style.aspectRatio=b.ar; fr.style.flex=b.flex; }
   function setExpanded(on){
@@ -99,7 +105,7 @@
   function stopPlayMode(){
     if(document.body.classList.contains('expanded')) setExpanded(false);
     if(fsEl()) exitFS(); lockOrient(false);
-    document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay(); fitBar();
+    document.body.classList.remove('playing'); closeBtn.hidden=true; clearOverlay(); layoutFrame(); fitBar();
     try { if(started && frame){
       try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
       setTimeout(function(){ try { frame.src='about:blank'; } catch(err3){} }, 30);
@@ -109,16 +115,29 @@
     if(typeof window.__playScrollY==='number'){ (function(y){ [0,60,200,420].forEach(function(t){ setTimeout(function(){ window.scrollTo(0,y); }, t); }); })(window.__playScrollY); window.__playScrollY=undefined; }
   }
   function layoutFrame(){
+    sizeStage();
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot');
     var bh=bar?bar.offsetHeight:0, fh=foot?foot.offsetHeight:0;
+    if(document.body.classList.contains('playing')) bh=0; // the bar overlays the frame, it must not eat height
     if(document.body.classList.contains('expanded') && document.body.classList.contains('playing')){ fh=0; }
     var cs=getComputedStyle(stage);
     var garr=parseFloat(cs.getPropertyValue('--garr'))||1.3333;
     var selfHosted=stage.classList.contains('stage-self');
-    var turned=(garr>1)!==(window.innerWidth>window.innerHeight);
-    var a=(turned&&!selfHosted)?(1/garr):garr;
-    if(!selfHosted && window.__gar>0) a=window.__gar; // the shape the player actually paints
+    // The ratio we chose from the game's orientation decides the box in every state, before the player
+    // reports one, so no element's own size can decide it. The player's reported ratio replaces it, and a
+    // disagreement is logged: it means the provider is mislabelling the game.
+    var gw=parseFloat(cs.getPropertyValue('--garw'))||0, gh=parseFloat(cs.getPropertyValue('--garh'))||0;
+    if(!gw||!gh){ var gr=(cs.getPropertyValue('--gar')||'').trim().split('/'); gw=parseFloat(gr[0])||0; gh=parseFloat(gr[1])||0; }
+    var chosen=(gw>0&&gh>0)?(gw/gh):0;
+    if(!chosen){ chosen=parseFloat(cs.getPropertyValue('--gposr'))||0; }
+    if(!chosen){ chosen=(window.innerWidth>window.innerHeight)?1.5:0.8; }
+    var a=chosen;
+    if(!selfHosted && window.__gar>0){
+      if(Math.abs(window.__gar-chosen)>0.08 && !window.__garLogged){ window.__garLogged=1;
+        try{ console.log('bg-ratio-mismatch', location.pathname, 'reported', window.__gar, 'feed', chosen); }catch(e){} }
+      a=window.__gar; // the shape the player actually paints
+    }
     var barIn=0; // the player's own bar lives inside the iframe, so the frame gets the whole box
     var W,H;
     var ifr=fr.querySelector('iframe');
@@ -137,8 +156,9 @@
       if(window.__fill && !selfHosted && !portraitLandscape){ W=availW; H=availH; }
     } else {
       var top=stage.getBoundingClientRect().top;
-      var availH=window.innerHeight-top-bh-fh-barIn-8;
-      W=Math.max(200, Math.min(stage.clientWidth-2, availH*a)); H=W/a;
+      var availW=Math.max(200, stage.clientWidth-2);
+      var availH=Math.max(120, window.innerHeight-top-bh-fh-barIn-8);
+      W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
     }
     fr.style.width=Math.round(W)+'px'; fr.style.height=Math.round(H+barIn)+'px';
   }
@@ -156,8 +176,20 @@
     // the phone's own way out (gesture or system button) must land the page back in its normal state
     if(!fsEl() && document.body.classList.contains('expanded')){ setExpanded(false); }
   }); });
-  window.addEventListener('resize', function(){ overlayLayout(); fitBar(); });
-  window.addEventListener('orientationchange', function(){ setTimeout(function(){ overlayLayout(); fitBar(); },250); });
+  window.addEventListener('resize', function(){ layoutFrame(); fitBar(); });
+  window.addEventListener('orientationchange', function(){ setTimeout(function(){ layoutFrame(); fitBar(); },250); });
+  // The owner's rule: opening a game goes straight into the full-viewport layout, with no chrome of ours
+  // around the frame and no tap needed for that. The game itself still starts from its own play control.
+  // Close is always visible, and the phone's back gesture closes the player through the history entry
+  // pushed here instead of leaving the site.
+  function autoPlayer(){ if(document.body.classList.contains('expanded')) return;
+    document.body.classList.add('playing'); if(closeBtn) closeBtn.hidden=false; window.scrollTo(0,0);
+    try{ history.pushState({bgPlayer:1},'',location.href); }catch(e){}
+    sizeStage(); setTimeout(function(){ layoutFrame(); fitBar(); },0); }
+  window.addEventListener('popstate', function(){
+    if(document.body.classList.contains('playing')||document.body.classList.contains('expanded')){ stopPlayMode(); }
+  });
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', autoPlayer); } else { autoPlayer(); }
   fitBar(); window.addEventListener('load',fitBar); if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(fitBar); } requestAnimationFrame(fitBar);
   var playLabel=document.getElementById('playLabel'), ENGINE_KEY='bg_engine_ok';
   function engineSaved(){ try{ return localStorage.getItem(ENGINE_KEY)==='1'; }catch(e){ return false; } }
