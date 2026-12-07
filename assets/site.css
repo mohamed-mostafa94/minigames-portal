@@ -473,4 +473,4 @@ body.expanded .expand-btn{background:rgba(255,255,255,.14)}
 
 .article figure img{display:block;margin-left:auto;margin-right:auto}
 .stage-frame { container-type:inline-size; }
-@container (max-width:200px) { .poster .play-label { display:none; } }
+@container (max-width:200px) { .poster .play-label { display:none !important; } }
