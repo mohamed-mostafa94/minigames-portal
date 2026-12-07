@@ -10,3 +10,6 @@ explainable-minesweeper	pass	reviewer A batch 5	real input changes the board
 gemcrafter	pass	reviewer A batch 5	real input changes the board
 flower-collection	hold	reviewer A batch 5 addendum	no real move out of the board
 good-flower-master	hold	reviewer A batch 5 addendum	no real move out of the board
+the-lost-city-puzzle-match-3	pass	reviewer A batch 6	reached a real move
+lost-treasures-match-3-myg	hold	reviewer A batch 6	same art and map as the-lost-city-puzzle-match-3
+fruit-merge-reloaded	pass	reviewer A batch 6	reached a real move
