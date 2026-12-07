@@ -110,12 +110,93 @@ def check(slug):
                 bad.append("%s: ld+json crumb name wrong" % rel)
             if not kinds["VideoGame"].get("image"):
                 bad.append("%s: ld+json image missing" % rel)
-            if kinds["FAQPage"]["mainEntity"] and len(kinds["FAQPage"]["mainEntity"]) != 6:
-                bad.append("%s: ld+json faq has %d questions" % (rel, len(kinds["FAQPage"]["mainEntity"])))
+            nfaq = len(kinds["FAQPage"]["mainEntity"] or [])
+            if nfaq < 6:
+                bad.append("%s: ld+json faq has %d questions, minimum is 6" % (rel, nfaq))
         if lang == "ar" and 'dir="rtl"' not in s:
             bad.append("%s: not rtl" % rel)
         if '<html lang="%s"' % lang not in s:
             bad.append("%s: html lang is not %s" % (rel, lang))
+    bad += cross_lang(slug)
+    return bad
+
+
+# --- rules that need more than one language, or the verdict file -----------------
+
+CONTROL_WORDS = {
+    "finger": ("finger", "doigt", "إصبع"),
+    "mouse": ("mouse", "souris", "فأرة"),
+    "arrows": ("arrow", "flèche", "سهم", "أسهم"),
+    "keyboard": ("keyboard", "clavier", "لوحة مفاتيح"),
+}
+PLATFORM_WORDS = {
+    "mobile": ("mobile", "phone", "هاتف", "téléphone"),
+    "tablet": ("tablet", "tablette", "جهاز لوحي", "لوحي"),
+    "desktop": ("desktop", "computer", "ordinateur", "حاسب"),
+}
+
+def allowance(slug):
+    """The verdict file's own answer for this game: what its page may claim."""
+    f = ROOT / "tools" / "gen" / "control-allowance.tsv"
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = line.split("	")
+        if parts[0] == slug:
+            return set(x.strip() for x in parts[1].split(",")), set(x.strip() for x in parts[2].split(","))
+    return None, None
+
+NEGATIONS = ("not", "n't", "cannot", "never", "no longer", "pas ", "n'", "jamais",
+             "لا ", "لم ", "ليس", "غير", "بدون", "دون")
+
+def tokens(text, table):
+    """A mention inside a negated sentence is not a claim: "the mouse does not reach the board"."""
+    low = text.lower()
+    sentences = [x for x in re.split(r"[.!?\u061f\u06d4]+", low) if not any(n in x for n in NEGATIONS)]
+    live = " ".join(sentences)
+    return {k for k, words in table.items() if any(w in live for w in words)}
+
+def cross_lang(slug):
+    bad = []
+    allow_c, allow_p = allowance(slug)
+    if allow_c is None:
+        return ["%s: no row in tools/gen/control-allowance.tsv, so nothing says what its page may claim" % slug]
+    seen = {}
+    for lang, base in LANGS.items():
+        p = ROOT / base / slug / "index.html"
+        if not p.exists():
+            bad.append("%s: %s page missing" % (slug, lang))
+            continue
+        s = p.read_text(encoding="utf-8")
+        rel = p.relative_to(ROOT)
+        seen[lang] = {
+            "sections": len(re.findall(r'<h2 class="sec">', s)),
+            "faq": len(re.findall(r"<details><summary>", s)),
+        }
+        ctrl = re.findall(r'<div class="ctrl"><span>[^<]*</span><span>(.*?)</span></div>', s)
+        plat = re.findall(r'<b>(?:Platform|الجهاز|Plateforme)</b><span>(.*?)</span>', s)
+        if not ctrl or not plat:
+            bad.append("%s: could not read the Controls or Platform line" % rel)
+            continue
+        for t in tokens(" ".join(ctrl), CONTROL_WORDS) - allow_c:
+            bad.append("%s: Controls claims %r, which the verdict file does not allow (%s)"
+                       % (rel, t, ",".join(sorted(allow_c))))
+        for t in tokens(" ".join(plat), PLATFORM_WORDS) - allow_p:
+            bad.append("%s: Platform claims %r, which the verdict file does not allow (%s)"
+                       % (rel, t, ",".join(sorted(allow_p))))
+        m = re.search(r'<script type="application/ld\+json">(.*?)</script>', s, re.S)
+        if m:
+            js = json.loads(m.group(1))
+            faq = {n.get("@type"): n for n in js["@graph"]}.get("FAQPage", {})
+            answers = " ".join(e["acceptedAnswer"]["text"] for e in (faq.get("mainEntity") or []))
+            for t in tokens(answers, CONTROL_WORDS) - allow_c:
+                bad.append("%s: a FAQ answer claims %r, which the Controls line and the verdict do not allow"
+                           % (rel, t))
+    if len(seen) == len(LANGS):
+        for key in ("sections", "faq"):
+            vals = {lang: v[key] for lang, v in seen.items()}
+            if len(set(vals.values())) != 1:
+                bad.append("%s: %s differ by language %s" % (slug, key, vals))
     return bad
 
 if __name__ == "__main__":

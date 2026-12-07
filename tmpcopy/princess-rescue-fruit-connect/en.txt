@@ -36,3 +36,4 @@ princess rescue fruit connect
 <details><summary>What does Drop Num : 0/72 mean?</summary><p>It is the goal counter: how much has been dropped out of 72. It stands at 0 at the start of the first level, which means nothing has dropped yet.</p></details>
 <details><summary>What are the spikes and the slab for?</summary><p>They are the scene the counter sits in: spikes on the left, a stone slab with the princess behind it on the right. The counter counts what drops, and those stand between the grid and the princess.</p></details>
 <details><summary>What are the three buttons at the bottom?</summary><p>Refresh, Tips and Freeze, each with a small play-style icon in its right corner. The picture shows nothing beyond the names.</p></details>
+<details><summary>Does it work with a mouse?</summary><p>That has not been tried yet. What has been tried is the swap with a finger, which is why the site records phone and tablet and a finger control.</p></details>

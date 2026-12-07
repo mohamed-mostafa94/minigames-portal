@@ -1,0 +1,7 @@
+# What a rendered page may claim about input and device, per game.
+# slug	controls	platform
+# controls tokens: finger, mouse, arrows, keyboard
+# platform tokens: mobile, tablet, desktop
+jewel-blocks	finger	mobile,tablet
+super-candy-jewels	finger,mouse	mobile,tablet,desktop
+princess-rescue-fruit-connect	finger	mobile,tablet

@@ -36,3 +36,4 @@ princess rescue fruit connect
 <details><summary>Que signifie Drop Num : 0/72 ?</summary><p>C'est le compteur d'objectif : ce qui est tombé sur 72. Il est à 0 au début du premier niveau, donc rien n'est encore tombé.</p></details>
 <details><summary>À quoi servent les pointes et le bloc ?</summary><p>C'est la scène où se trouve le compteur : des pointes à gauche, un bloc de pierre avec la princesse derrière à droite. Le compteur compte ce qui tombe, et ces éléments se dressent entre la grille et la princesse.</p></details>
 <details><summary>Que sont les trois boutons du bas ?</summary><p>Refresh, Tips et Freeze, chacun avec une petite icône de type lecture dans son coin droit. L'image ne montre rien de plus que les noms.</p></details>
+<details><summary>Fonctionne-t-il à la souris ?</summary><p>Cela n'a pas encore été essayé. Ce qui a été essayé, c'est l'échange au doigt, et c'est pourquoi le site indique téléphone et tablette et un contrôle au doigt.</p></details>
