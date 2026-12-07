@@ -384,6 +384,37 @@ def fix_h1_name(s):
     return s
 
 
+def fix_random_pill(s, lang):
+    """Make the home page's Random game pill actually random.
+
+    It was a hard link to one game, so every load gave the same one. The published slugs are
+    carried on the element and a few lines of script pick one per load and per click; unpublished
+    pages are not in ORDER, so they can never be chosen.
+    """
+    if 'id="rnd"' not in s:
+        return s
+    base = "/" if lang == "" else "/%s/" % lang
+    urls = [base + "game/%s/" % g["slug"] for g in ORDER]
+    arr = '["' + '","'.join(urls) + '"]'
+    m = re.search(r'<a class="pill" href="[^"]*" id="rnd"', s)
+    if not m:
+        return s
+    tag = '<a class="pill" href="%s" id="rnd" data-rnd=\'%s\'' % (urls[0], arr)
+    s = s[:m.start()] + tag + s[m.end():]
+    script = (
+        "<script>(function(){var a=document.getElementById('rnd');if(!a)return;"
+        "var L=JSON.parse(a.getAttribute('data-rnd'));"
+        "function pick(){return L[Math.floor(Math.random()*L.length)];}"
+        "a.setAttribute('href',pick());"
+        "a.addEventListener('click',function(e){e.preventDefault();window.location.assign(pick());});"
+        "})();</script>"
+    )
+    i = s.rfind("</body>")
+    if i > 0:
+        s = s[:i] + script + s[i:]
+    return s
+
+
 def write_out(path, s):
     if NOINDEX and path.endswith(".html"):
         s = re.sub(r'<meta name="robots" content="[^"]*">',
@@ -396,6 +427,9 @@ def write_out(path, s):
         s = fix_h1_name(s)
     if path.endswith('.html'):
         s = s.replace('site.25be5ea169.js"', 'site.25be5ea169.js?v=2"')
+    if path in ("index.html", "ar/index.html", "fr/index.html"):
+        lang = "" if path == "index.html" else path.split("/")[0]
+        s = fix_random_pill(s, lang)
     if path.endswith('.html') and CHIPS_JS not in s:
         s = s.replace('</body>', CHIPS_JS + chr(10) + '</body>', 1)
     p = ROOT / path
