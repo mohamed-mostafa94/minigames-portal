@@ -13,16 +13,16 @@ arrow escape maze puzzle
 <p>Le jeu est fait sous Construct 3 et tourne dans le navigateur sur ordinateur, mobile et tablette. Rien à installer, aucun compte derrière.</p>
 
 <h2 class="sec">L'écran dans le cadre</h2>
-<p>Le bleu marine sombre remplit l'écran. Cinq flèches forment un groupe compact au centre : une flèche cyan pliée en deux pointes, l'une vers la droite en haut et l'autre vers le bas en bas, une flèche rose vers la droite, une flèche rouge vers le haut, une flèche jaune vers le bas et une flèche violette vers le haut. Trois cœurs sombres courent le long du bord supérieur.</p>
-<p>Ce groupe est tout le puzzle. Rien d'autre n'est sur le plateau, et l'espace vide autour de lui est l'endroit où le mouvement se produit : la sortie d'une flèche va de sa pointe au bord de l'écran, et tout ce qui se trouve sur cette ligne doit avoir disparu avant.</p>
+<p>Le bleu marine sombre remplit l'écran. Sept flèches vives s'imbriquent au centre : une flèche violette à gauche pointée vers le haut, une longue pièce verte qui court en haut avec sa pointe vers la droite, descend le long du côté gauche puis file vers le bas, une pièce orange en haut à droite qui tourne vers le bas avec sa pointe vers le bas, une courte flèche cyan qui se plie vers le bas, une flèche rose qui se plie vers le haut pour pointer à droite, une flèche rouge en dessous pointée vers la droite, et une flèche jaune en bas pointée vers la droite. Trois cœurs sombres occupent le bord supérieur.</p>
+<p>Rien d'autre n'est sur le plateau. Les pièces partagent les voies, et c'est là toute la difficulté : le montant vert de droite est ce qui retient la flèche rouge, et l'espace en haut entre la pointe verte et la pièce orange est ce qui laisse sortir le vert.</p>
 
 <h2 class="sec">Une règle, à chaque toucher</h2>
 <p>Touchez une flèche dont le chemin vers le bord est libre et elle file hors du plateau. Touchez-en une dont le chemin est bouché et le toucher compte comme une erreur. C'est l'ensemble des règles au départ, et les niveaux suivants ajoutent des blocs et des restrictions par-dessus.</p>
-<p>Lire le groupe est plus simple qu'il n'y paraît. La flèche rose pointe vers la droite dans le trait vertical de la flèche jaune, et la jaune pointe vers le bas dans le vide : la jaune est libre, la rose ne l'est pas. Retirez la jaune et la rose se libère. La violette, à droite, pointe vers le haut dans une colonne dégagée et aurait pu partir en premier.</p>
-<p>Deux flèches qui se font face se bloquent mutuellement. La pointe cyan tournée vers la droite et la flèche rose veulent la même voie, donc celle qui part en second est celle qui avait besoin de la première.</p>
+<p>Lire le plateau est plus simple qu'il n'y paraît. La flèche violette de gauche pointe vers le haut dans une colonne que rien ne surplombe : elle est libre et peut partir la première. La flèche rouge du milieu pointe vers la droite dans le montant vert : elle doit attendre que la pièce verte s'en aille.</p>
+<p>La pièce verte, elle, est libre : sa pointe en haut regarde vers la droite dans l'espace vide. C'est l'ordre à chercher sur chaque plateau, la pièce dont la pointe ne regarde rien avant celle dont la pointe regarde quelque chose.</p>
 
 <h2 class="sec">Trois cœurs</h2>
-<p>Les vies sont le seul coût. Trois cœurs longent le bord supérieur du plateau, dessinés sombres sur le bleu marine, et un toucher sur une flèche bloquée en dépense un. Il n'y a ni score, ni chronomètre, ni budget de coups à surveiller, et le numéro de niveau dans le coin est le seul autre chiffre de l'écran.</p>
+<p>Les vies sont le seul coût. Trois cœurs longent le bord supérieur du plateau, dessinés sombres sur le bleu marine, et un toucher sur une flèche bloquée en dépense un. Il n'y a ni chronomètre ni budget de coups à surveiller, et le numéro de niveau dans le coin est le seul autre chiffre de l'écran.</p>
 <p>Un mauvais toucher n'est pas silencieux. La flèche reste où elle est et un cœur s'en va, ce qui est la façon du jeu de dire que la voie lue n'était pas libre. Perdre les trois termine la tentative, et le niveau repart avec la même disposition.</p>
 
 <h2 class="sec">Les cases en pointillés</h2>
@@ -57,4 +57,4 @@ arrow escape maze puzzle
 <details><summary>Que veulent dire les trois cœurs ?</summary><p>Ce sont vos vies. Un toucher sur une flèche bloquée en prend un, et perdre les trois termine la tentative et relance le niveau.</p></details>
 <details><summary>Que sont les cercles en pointillés ?</summary><p>Des cases qu'une flèche a déjà quittées. Un plateau à mi-parcours montre côte à côte les flèches pleines et les vides pointillés, donc les points sont la trace de ce qui est parti.</p></details>
 <details><summary>Est-ce que cela marche sur téléphone ?</summary><p>Oui. Le jeu tourne dans le navigateur sur ordinateur, mobile et tablette, en paysage ou en portrait, et chaque coup est un seul toucher ou clic.</p></details>
-<details><summary>Y a-t-il un chronomètre ou un score ?</summary><p>Non. Il n'y a ni horloge ni score, seulement les cœurs, les flèches et le numéro de niveau dans le coin.</p></details>
+<details><summary>Y a-t-il un chronomètre ?</summary><p>Non. Il n'y a ni horloge ni compte à rebours ; la seule chose qui s'épuise, ce sont les trois cœurs.</p></details>

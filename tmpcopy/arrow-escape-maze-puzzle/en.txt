@@ -13,16 +13,16 @@ arrow escape maze puzzle
 <p>It is built in Construct 3 and runs in the browser on desktop, mobile and tablet. There is nothing to install and no account behind it.</p>
 
 <h2 class="sec">The screen in the frame</h2>
-<p>Dark navy fills the screen. Five arrows sit in a compact cluster in the middle: a cyan one bent into two heads, one pointing right at its top and one pointing down at its bottom, a pink arrow pointing right, a red arrow pointing up, a yellow arrow pointing down and a purple arrow pointing up. Three dark hearts run along the top edge.</p>
-<p>That cluster is the whole puzzle. Nothing else is on the board, and the empty space around it is where the movement happens: an arrow's way out runs from its head to the edge of the screen, and everything sitting in that line has to be gone first.</p>
+<p>Dark navy fills the screen. Seven bright arrows interlock across the middle: a purple arrow on the left pointing up, a long green piece that runs along the top with its head pointing right, bends down the left side and then along the bottom, an orange piece along the top right that turns down the right side with its head pointing down, a short cyan arrow bending to point down, a pink arrow bending up to point right, a red arrow below it pointing right, and a yellow arrow along the bottom pointing right. Three dark hearts sit on the top edge.</p>
+<p>Nothing else is on the board. The pieces share lanes, which is the whole difficulty: the green upright on the right is what holds the red arrow, and the gap at the top between the green head and the orange piece is what lets the green out.</p>
 
 <h2 class="sec">One rule, applied to every tap</h2>
 <p>Tap an arrow whose path to the edge is clear and it drives off the board. Tap one whose path is blocked and the tap counts as a mistake. That is the rule set at the start, and later levels add blocks and move restrictions on top of it.</p>
-<p>Reading the cluster is easier than it looks. The pink arrow points right into the yellow arrow's upright stroke, and the yellow points down into open space, so the yellow is free and the pink is not. Take the yellow and the pink becomes free. The purple on the right points up a clear column and could have gone first.</p>
-<p>Two arrows facing each other lock each other out. The cyan head pointing right and the pink arrow pointing right both want the same lane, so whichever goes second is the one that needed the first.</p>
+<p>Reading the board is easier than it looks. The purple arrow on the left points up a column with nothing above it, so it is free and can go first. The red arrow in the middle points right into the green upright, so it has to wait for the green piece to leave.</p>
+<p>The green piece itself is free: its head at the top points right into open space. That is the order to look for on every board, the piece whose head faces nothing before the piece whose head faces something.</p>
 
 <h2 class="sec">Three hearts</h2>
-<p>Lives are the only cost. Three hearts sit along the top edge of the board, drawn dark against the navy, and a tap on a blocked arrow spends one. There is no score, no clock and no move budget to watch, and the level number in the corner is the only other figure on the screen.</p>
+<p>Lives are the only cost. Three hearts sit along the top edge of the board, drawn dark against the navy, and a tap on a blocked arrow spends one. There is no clock and no move budget to watch, and the level number in the corner is the only other figure on the board.</p>
 <p>A wrong tap is not silent. The arrow stays where it is and a heart goes, which is the game telling you the lane you read was not clear. Losing all three ends the attempt, and the level starts again with the same arrangement.</p>
 
 <h2 class="sec">The dotted slots</h2>
@@ -57,4 +57,4 @@ arrow escape maze puzzle
 <details><summary>What do the three hearts mean?</summary><p>They are your lives. A tap on a blocked arrow takes one, and losing all three ends the attempt and restarts the level.</p></details>
 <details><summary>What are the dotted circles?</summary><p>Cells an arrow has already left. A board part-way through shows solid arrows and dotted empties side by side, so the dots are the record of what has gone.</p></details>
 <details><summary>Does it work on a phone?</summary><p>Yes. It plays in the browser on desktop, mobile and tablet in landscape or portrait, and every move is a single tap or click.</p></details>
-<details><summary>Is there a timer or a score?</summary><p>No. There is no clock and no score, only the hearts, the arrows and the level number in the corner.</p></details>
+<details><summary>Is there a timer?</summary><p>No. There is no clock and no countdown; the only thing that runs out is the three hearts.</p></details>
