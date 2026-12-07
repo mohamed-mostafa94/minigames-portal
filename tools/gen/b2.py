@@ -299,10 +299,10 @@ def card(g, lang, eager=False):
 def langpills(lang, kind, slug=None):
     out = []
     for code, txt in (("en", "EN"), ("ar", "ع"), ("fr", "FR")):
-        path = {"home": "/%s/", "game": "/%s/game/%s/"}[kind]
+        path = {"home": "/%s/", "game": "/%s/game/%s/", "search": "/%s/search/"}[kind]
         href = (path % (code, slug)) if kind == "game" else (path % code)
         if code == "en":
-            href = ("/game/%s/" % slug) if kind == "game" else "/"
+            href = {"game": "/game/%s/" % slug, "search": "/search/"}.get(kind, "/")
         out.append('<a class="b2-lg%s" href="%s" hreflang="%s">%s</a>' % (" on" if code == lang else "", href, code, txt))
     return '<span class="b2-lgs">%s</span>' % "".join(out)
 
@@ -555,6 +555,61 @@ CUE_LIES = {
 TURN_CUE_LIES = {"my-parking-lot"}
 
 
+def attr(v):
+    return esc(v).replace('"', "&quot;")
+
+
+# /search/ was a standalone page the generator never touched: 144 tiles typed into the file, so it
+# would have gone stale the moment the catalogue changed. It is a built page now, its tile set comes
+# from the same ORDER the rest of the site is built from, and its own filter script is carried over
+# unchanged so ?q= and the live filtering behave exactly as before.
+def build_search(lang):
+    path = {"en": "search/index.html", "ar": "ar/search/index.html", "fr": "fr/search/index.html"}[lang]
+    s = read_src(path)
+    body_at = s.index("<body")
+    head = s[:body_at]
+    body_open = s[s.index("<body"):s.index(">", body_at) + 1]
+    h1 = re.search(r"<h1[^>]*>.*?</h1>", s, re.S).group(0)
+    if "<h1 class=" in h1:
+        h1 = re.sub(r'class="[^"]*"', 'class="b2-ph1"', h1, count=1)
+    else:
+        h1 = h1.replace("<h1", '<h1 class="b2-ph1"', 1)
+    src_input = re.search(r"<input[^>]*id=\"q\"[^>]*>", s)
+    src_html = src_input.group(0) if src_input else ""
+    ph = re.search(r'placeholder="([^"]*)"', src_html)
+    placeholder = ph.group(1) if ph else "Search"
+    al = re.search(r'aria-label="([^"]*)"', src_html)
+    aria = al.group(1) if al else placeholder
+    none_el = re.search(r'<p id="none".*?</p>', s, re.S).group(0)
+    scripts = [m.group(0) for m in re.finditer(r"<script>.*?</script>", s, re.S)]
+    keep = [x for x in scripts if "bg_lang" in x or "bg_engine_ok" in x or "getElementById('q')" in x]
+    foot_at = s.index('<footer class="foot">')
+    bnav_at = re.search(r'<nav class="bnav"', s).start()
+    footer = s[foot_at:bnav_at]
+    tail = s[bnav_at:]
+    tiles = []
+    for g in ORDER:
+        nm = g["name"][lang]
+        tiles.append('<a class="icard" data-name="%s" href="/game/%s/">'
+                     '<img src="/assets/icons/%s-120.webp" srcset="/assets/icons/%s-120.webp 120w, '
+                     '/assets/icons/%s-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="%s" '
+                     'width="120" height="120" loading="lazy" decoding="async"><span class="nm">%s</span></a>'
+                     % (attr(nm.lower()), g["slug"], g["slug"], g["slug"], g["slug"], attr(nm), esc(nm)))
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
+    out.append(head_common(lang, "search"))
+    out.append(h1)
+    out.append('<form class="b2-sform" role="search" action="/%ssearch/" method="get">'
+               '<input class="searchin" id="q" name="q" type="search" placeholder="%s" aria-label="%s" '
+               'autocomplete="off"></form>' % ("" if lang == "en" else lang + "/", attr(placeholder), attr(aria)))
+    out.append('<div class="igrid" id="res">%s</div>' % "".join(tiles))
+    out.append(none_el)
+    out.append("".join(keep))
+    out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
+    # this page's own field sits directly under the header, so the header's box would be a second one
+    out.append('<style>.b2-hd .b2-srch{display:none}</style>')
+    write_out(path, "".join(out))
+
+
 def build_game(lang, g):
     path = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}[lang] % g["slug"]
     s = read_src(path)
@@ -662,6 +717,10 @@ def main():
             for cat in ("puzzle", "arcade", "cards"):
                 build_cat(lang, cat)
         print("category pages 9")
+    if what in ("all", "search"):
+        for lang in ("en", "ar", "fr"):
+            build_search(lang)
+        print("search pages 3")
     if what in ("all", "game"):
         n = 0
         for lang in ("en", "ar", "fr"):
