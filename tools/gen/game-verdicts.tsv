@@ -26,7 +26,7 @@ arrow-escape-maze-puzzle	pass	reviewer A, 7 Dec	played: tapped the middle arrow 
 block-buster	drop	provisional - reviewer A re-checking with corrected canvas geometry	piece never leaves the tray across four gestures on two loads (first pass may have used scaled coordinates)
 draw-the-path-puzzle	pass	main 7 Dec	portrait; play: play button opens LEVELS (1-12), level 1 completes, ball rolls into the cup, LEVEL 1 FINISHED
 cut-the-rope-2	drop	reviewer A, 7 Dec	its own splash never reaches a level
-screw-sort-3d-screw-puzzle	pass	main 7 Dec	portrait 405x720, gameId Z8STR8; frame shows stage 1 of 5 lit, pink box with 2 screws, red box with 1, two Unlock Box crates, Screws 6, cracked heart with two pink and one red screw
+screw-sort-3d-screw-puzzle	drop	main 7 Dec	play test: renders its title screen and ticks 39 frames, then ignores trusted touch, a 500ms hold, the sound toggle and a mouse click; page taken down and the slug 301s to the puzzle shelf
 merge-for-renovation	pass	main 7 Dec	portrait 405x720, gameId N7V4AT; frame shows counters 200/50/10 with a +30 badge, cake quest card, crate grid numbered 2,3,4,5,8, tooltip [Level 3] Mixer after a merge
 falling-fruits	pass	main 7 Dec	portrait 405x720, gameId 7S91IF; mid-play capture score 12, x2 badge, merged 8 tile, timer 9:41, HUD visible
 princess-rescue-fruit-connect	pass	touch harness 12-07	responds to touch; the mouse is provisional
