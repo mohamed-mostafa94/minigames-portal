@@ -51,7 +51,7 @@ SPECS = {
         platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
         price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
         control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
-        control2=("Swap two neighbouring sweets", "بدّل حلويين متجاورين", "Échangez deux bonbons voisins"),
+        control2=("Swap two neighbouring sweets", "بدّل قطعتَي حلوى متجاورتين", "Échangez deux bonbons voisins"),
     ),
     "princess-rescue-fruit-connect": dict(
         title="Princess Rescue Fruit Connect",
@@ -68,7 +68,7 @@ SPECS = {
         platform=("Browser – mobile and tablet", "المتصفّح – هاتف وجهاز لوحي", "Navigateur – mobile et tablette"),
         price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
         control=("Finger", "إصبع", "Doigt"),
-        control2=("Swap two neighbouring fruits", "بدّل فاكهتين متجاورتين", "Échangez deux fruits voisins"),
+        control2=("Swap two neighbouring fruits", "بدّل حبّتَي فاكهة متجاورتين", "Échangez deux fruits voisins"),
     ),
     "jewel-blocks": dict(
         title="Jewel Blocks",
