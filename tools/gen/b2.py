@@ -84,10 +84,11 @@ a{color:inherit;text-decoration:none}
 [dir=rtl] .b2-ph1{letter-spacing:0;font-size:16px}
 .b2-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 12px;
  border-bottom:1px solid var(--line);position:sticky;top:50px;background:var(--bg);z-index:8;
- mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
-[dir=rtl] .b2-chips{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
+}
+.b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
+[dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
 .b2-chips::-webkit-scrollbar{display:none}
-.b2-ch{flex:0 0 auto;height:28px;display:flex;align-items:center;gap:6px;padding:0 9px;border:1px solid var(--line);
+.b2-ch{flex:0 0 auto;height:28px;display:flex;align-items:center;gap:6px;padding:0 7px;border:1px solid var(--line);
  border-radius:4px;font-size:11.5px;font-weight:600;color:var(--mut);background:var(--sf);white-space:nowrap}
 .b2-ch b{font-variant-numeric:tabular-nums;font-weight:700;color:#5E646E}
 .b2-ch.on{background:var(--acc);border-color:var(--acc);color:#0A0A0B}
@@ -181,8 +182,9 @@ a{color:inherit;text-decoration:none}
 .bnav a.on{color:var(--acc)}
 @media(min-width:760px){
  .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
- .b2-chips{top:56px;padding:10px 24px;mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
- [dir=rtl] .b2-chips{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
+ .b2-chips{top:56px;padding:10px 24px}
+ .b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
+ [dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
  .b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}
  .b2-c .b2-nm{font-size:13px;inset:auto 9px 8px 9px}
  .b2-lead{padding:14px 24px 9px}
@@ -289,10 +291,15 @@ def read_src(path):
 NOINDEX = os.environ.get("B2_NOINDEX") == "1"
 
 
+CHIPS_JS = '<script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();</script>'
+
+
 def write_out(path, s):
     if NOINDEX and path.endswith(".html"):
         s = re.sub(r'<meta name="robots" content="[^"]*">',
                    '<meta name="robots" content="noindex,nofollow">', s, count=1)
+    if path.endswith('.html') and CHIPS_JS not in s:
+        s = s.replace('</body>', CHIPS_JS + chr(10) + '</body>', 1)
     p = ROOT / path
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(s, encoding="utf-8")
