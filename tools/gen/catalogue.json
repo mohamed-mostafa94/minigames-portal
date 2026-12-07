@@ -1,9 +1,8 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "all": 144,
   "puzzle": 83,
-  "arcade": 53,
+  "arcade": 63,
   "cards": 7,
   "fun": 1
  },
@@ -2538,6 +2537,186 @@
     "en": "Tiny Tomb",
     "ar": "Tiny Tomb",
     "fr": "Tiny Tomb"
+   }
+  },
+  {
+   "slug": "war-the-knights",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "War the Knights online – play War the Knights free, no download",
+    "ar": "War the Knights عبر الإنترنت – العب War the Knights مجاناً وبدون تحميل",
+    "fr": "War the Knights en ligne – jouez à War the Knights gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "War the Knights",
+    "ar": "War the Knights",
+    "fr": "War the Knights"
+   }
+  },
+  {
+   "slug": "turbo-dismounting",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Turbo Crash Test online – play Turbo Crash Test free, no download",
+    "ar": "Turbo Crash Test عبر الإنترنت – العب Turbo Crash Test مجاناً وبدون تحميل",
+    "fr": "Turbo Crash Test en ligne – jouez à Turbo Crash Test gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Turbo Crash Test",
+    "ar": "Turbo Crash Test",
+    "fr": "Turbo Crash Test"
+   }
+  },
+  {
+   "slug": "flip-trickster-parkour-simulator",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Flip Trickster - Parkour Simulator online – play Flip Trickster - Parkour Simulator free, no download",
+    "ar": "Flip Trickster - Parkour Simulator عبر الإنترنت – العب Flip Trickster - Parkour Simulator مجاناً وبدون تحميل",
+    "fr": "Flip Trickster - Parkour Simulator en ligne – jouez à Flip Trickster - Parkour Simulator gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Flip Trickster - Parkour Simulator",
+    "ar": "Flip Trickster - Parkour Simulator",
+    "fr": "Flip Trickster - Parkour Simulator"
+   }
+  },
+  {
+   "slug": "cat-clicker",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Cat Clicker online – play Cat Clicker free, no download",
+    "ar": "Cat Clicker عبر الإنترنت – العب Cat Clicker مجاناً وبدون تحميل",
+    "fr": "Cat Clicker en ligne – jouez à Cat Clicker gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Cat Clicker",
+    "ar": "Cat Clicker",
+    "fr": "Cat Clicker"
+   }
+  },
+  {
+   "slug": "1941-frozen-front",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "1941 Frozen Front online – play 1941 Frozen Front free, no download",
+    "ar": "1941 Frozen Front عبر الإنترنت – العب 1941 Frozen Front مجاناً وبدون تحميل",
+    "fr": "1941 Frozen Front en ligne – jouez à 1941 Frozen Front gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "1941 Frozen Front",
+    "ar": "1941 Frozen Front",
+    "fr": "1941 Frozen Front"
+   }
+  },
+  {
+   "slug": "stickman-street-fighting",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Stickman Street Fighting 3D online – play Stickman Street Fighting 3D free, no download",
+    "ar": "Stickman Street Fighting 3D عبر الإنترنت – العب Stickman Street Fighting 3D مجاناً وبدون تحميل",
+    "fr": "Stickman Street Fighting 3D en ligne – jouez à Stickman Street Fighting 3D gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Stickman Street Fighting 3D",
+    "ar": "Stickman Street Fighting 3D",
+    "fr": "Stickman Street Fighting 3D"
+   }
+  },
+  {
+   "slug": "worms-zone",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Worms Zone online – play Worms Zone free, no download",
+    "ar": "Worms Zone عبر الإنترنت – العب Worms Zone مجاناً وبدون تحميل",
+    "fr": "Worms Zone en ligne – jouez à Worms Zone gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Worms Zone",
+    "ar": "Worms Zone",
+    "fr": "Worms Zone"
+   }
+  },
+  {
+   "slug": "stickman-archero-fight",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Stickman Archero Fight online – play Stickman Archero Fight free, no download",
+    "ar": "Stickman Archero Fight عبر الإنترنت – العب Stickman Archero Fight مجاناً وبدون تحميل",
+    "fr": "Stickman Archero Fight en ligne – jouez à Stickman Archero Fight gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Stickman Archero Fight",
+    "ar": "Stickman Archero Fight",
+    "fr": "Stickman Archero Fight"
+   }
+  },
+  {
+   "slug": "wild-west-gun-game",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Wild West Gun Game online – play Wild West Gun Game free, no download",
+    "ar": "Wild West Gun Game عبر الإنترنت – العب Wild West Gun Game مجاناً وبدون تحميل",
+    "fr": "Wild West Gun Game en ligne – jouez à Wild West Gun Game gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Wild West Gun Game",
+    "ar": "Wild West Gun Game",
+    "fr": "Wild West Gun Game"
+   }
+  },
+  {
+   "slug": "brutal-zombies",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Brutal Zombies online – play Brutal Zombies free, no download",
+    "ar": "Brutal Zombies عبر الإنترنت – العب Brutal Zombies مجاناً وبدون تحميل",
+    "fr": "Brutal Zombies en ligne – jouez à Brutal Zombies gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Brutal Zombies",
+    "ar": "Brutal Zombies",
+    "fr": "Brutal Zombies"
    }
   }
  ]
