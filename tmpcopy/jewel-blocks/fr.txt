@@ -1,0 +1,42 @@
+==TITLE
+Jewel Blocks
+==DESC
+Posez des pièces en forme de joyaux sur une grille de pierre, gardez de la place et visez un meilleur score.
+==LEDE
+Une grille de pierre sombre, trois pièces de joyaux dans un plateau de bois et dix coups à dépenser. Jewel Blocks, c'est le jeu de blocs dont les pièces sont taillées en joyaux.
+==ALT
+jewel blocks
+==ARTICLE
+<h2 class="sec">Ce qu'est Jewel Blocks</h2>
+<p>Jewel Blocks est un jeu de pose de blocs sur une grille de pierre. Les pièces arrivent dans un plateau sous la grille, chacune étant un petit ensemble de joyaux reliés entre eux, et un tour consiste à poser une pièce sur la grille. L'éditeur le décrit comme un défi logique bâti sur les formes de blocs classiques, avec un jeu sans fin et un meilleur score à battre.</p>
+<p>C'est tout, et l'attrait est celui que ce genre de jeu a toujours eu. Il n'y a pas d'horloge à remonter dans l'image et pas d'adversaire à qui répondre. Ce qui vous limite, c'est la place qui reste sur la grille et les pièces qu'on vous donne.</p>
+<h2 class="sec">L'écran dans l'image</h2>
+<p>L'image est en portrait et la grille en occupe la plus grande partie. En haut, trois éléments : un trophée doré avec un compteur qui affiche 0 à côté, un second compteur dans un panneau rouge qui affiche 0 lui aussi, et un bouton pause bleu dans le coin supérieur droit. Ce sont les deux compteurs qu'on regarde, et ils partent là où part une première partie.</p>
+<p>La grille elle-même est en pierre sombre, large de sept cases, entourée d'un cadre plus clair de blocs sculptés. Dans l'image, une colonne de joyaux bleus large de deux cases est déjà posée au milieu, quatre paires au-dessus de la main tutorielle et quatre en dessous. Le reste de la grille est vide, ce qui est l'allure d'un début : beaucoup de place et aucune raison d'y penser encore.</p>
+<h2 class="sec">Le plateau et les trois pièces</h2>
+<p>Sous la grille, un plateau de bois porte les pièces qu'on vous a données. L'image en montre trois, et elles valent qu'on les regarde de près, parce que ce sont les formes que l'éditeur appelle des blocs classiques.</p>
+<p>La première est une paire de joyaux bleus, une case sur deux. La deuxième est un carré de quatre joyaux violets, deux sur deux. La troisième est une colonne de trois joyaux roses, une case sur trois. Petite, moyenne et longue, et aucune d'elles n'est gênante sur une grille vide.</p>
+<p>Sous le plateau, seule, une petite plaque affiche 10. C'est le compte qui compte quand la grille se remplit, parce que chaque pièce posée en dépense un.</p>
+<h2 class="sec">Lire le premier coup</h2>
+<p>À en croire l'image, la main tutorielle montre le geste plutôt qu'elle ne le décrit. Elle désigne la grille à côté de la colonne bleue, là où irait une nouvelle pièce. Les trois pièces du plateau tiennent toutes contre cette colonne sans toucher le bord opposé, donc le départ est large : n'importe laquelle des trois peut être posée et aucune ne vous enferme.</p>
+<p>Les pièces qui viennent ensuite sont les mêmes trois formes dans d'autres couleurs, et c'est pourquoi le jeu s'apprend vite. Ce qui change, c'est la grille. Chaque pièce posée prend de la place, et une grille où il reste de la place est une grille sur laquelle on peut continuer.</p>
+<h2 class="sec">Le score et les récompenses</h2>
+<p>Le compteur du trophée et le second compteur sont tous deux à 0 dans l'image, et l'éditeur décrit la boucle comme un jeu sans fin pour battre son meilleur score et récolter des récompenses. Les deux compteurs font partie de cette boucle, donc ils se surveillent en cours de partie plutôt qu'ils ne se lisent comme une décoration.</p>
+<p>L'éditeur parle aussi d'apparences, qui changent l'allure du jeu et non sa façon de se jouer. Rien dans l'image ne montre un choix d'apparence, alors prenez-le comme quelque chose que le jeu propose ailleurs, là où vous n'êtes pas encore allé.</p>
+<h2 class="sec">Où passe la place</h2>
+<p>Une grille large de sept cases se remplit plus vite qu'elle n'en a l'air. Trois pièces suffisent à fermer un coin si on les pose sans réfléchir, et un coin fermé est de la place qu'on ne récupère pas. Les deux pièces qui font le dégât sont le carré de quatre et la colonne de trois, parce que chacune peut sceller un bord en un seul tour.</p>
+<p>La paire est celle qui vous achète du temps. Elle tient le long d'un bord, elle tient dans un vide d'une case de large, et elle se retourne dans les deux sens : c'est la pièce qu'on garde en réserve quand la grille se resserre. C'est une habitude plus qu'une règle, et c'est l'habitude que ce genre de jeu récompense.</p>
+<h2 class="sec">S'arrêter et reprendre</h2>
+<p>Le bouton bleu du coin supérieur droit met le jeu en pause. Rien dans l'image ne suggère qu'une horloge tourne contre vous, donc une pause est une pause : la grille attend, le plateau attend, et les compteurs restent où ils sont.</p>
+<p>Les parties ici sont courtes par construction. Dix coups sur la plaque, c'est une première partie, et la phrase de l'éditeur sur le jeu sans fin parle d'en commencer une autre, pas d'une longue séance. Le jeu reste donc facile à garder ouvert une minute libre, et facile à quitter.</p>
+<h2 class="sec">Comment on y joue ici</h2>
+<p>Le jeu tourne dans le cadre de la page, dans le navigateur, sans installation et sans inscription. Il est dessiné en portrait, donc on tient le téléphone droit, et il est fait pour le toucher : une pièce se prend dans le plateau avec le doigt et se pose sur la grille.</p>
+<p>Sur un ordinateur, la souris atteint le bouton de lecture et le menu pause mais pas la grille, et c'est pourquoi la page indique les commandes au doigt et la plateforme en mobile et tablette. Ce n'est pas une limite de la page, c'est ce que fait la version du jeu.</p>
+<p>Il n'y a rien à perdre en commençant. Une première partie ne coûte rien, la grille s'ouvre vide, et le 10 de la plaque suffit à voir comment les pièces se posent.</p>
+==FAQ
+<details><summary>Jewel Blocks est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur ce site, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y joue-t-on ?</summary><p>Prenez une pièce dans le plateau sous la grille et posez-la sur la grille de pierre. Une pièce fait un tour, et chaque tour dépense un des coups inscrits sur la plaque sous le plateau.</p></details>
+<details><summary>Quelles sont les pièces ?</summary><p>De petits ensembles de joyaux reliés entre eux. L'image en montre trois : une paire de joyaux bleus, un carré de quatre violets et une colonne de trois roses. L'éditeur les appelle des formes de blocs classiques.</p></details>
+<details><summary>À quoi servent les deux compteurs en haut ?</summary><p>Un trophée doré avec un score à côté, et un second compteur dans un panneau rouge. Les deux affichent 0 au début d'une partie, et l'éditeur donne comme but de battre son meilleur score.</p></details>
+<details><summary>Que veut dire le 10 ?</summary><p>Il tient seul sur une plaque sous le plateau et il descend à chaque pièce posée. C'est lui qui décide de la durée d'une partie, donc une grille pleine n'est pas la seule façon de s'arrêter.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui, et c'est ainsi qu'il se joue. L'image est en portrait, la pièce se fait glisser au doigt, et la page indique mobile et tablette parce que la souris n'atteint pas la grille.</p></details>

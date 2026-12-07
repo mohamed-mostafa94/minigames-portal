@@ -1,7 +1,7 @@
 # slug	verdict	source	note
 block-puzzle-jewel	drop	reviewer A batch 4	Play now button mounts nothing; ref click and coordinate click both leave the poster
-jewel-blocks	hold	reviewer A batch 4	board renders but ignores every input, no verdict yet
-super-candy-jewels	hold	reviewer A batch 4	every level locked, arrows only light on hover, no verdict yet
+jewel-blocks	pass	touch harness 12-07	board responds to trusted touch; the mouse reaches only the play button and the pause menu
+super-candy-jewels	pass	touch harness 12-07	touch swap 0 to 960 and the same move with the mouse 0 to 480, so the earlier drop was a gesture false negative
 jewel-aquarium	pass	reviewer A batch 4	Match 3, played to a real move with the score changing
 sweet-candy-mania	pass	reviewer A batch 4	Match 3, played to a real move with the counter changing
 matching-donuts	drop	reviewer A batch 5	board loads but ignores every input, three swipes and a click left it pixel-identical
@@ -29,3 +29,4 @@ cut-the-rope-2	drop	reviewer A, 7 Dec	its own splash never reaches a level
 screw-sort-3d-screw-puzzle	pass	main 7 Dec	portrait 405x720, gameId Z8STR8; frame shows stage 1 of 5 lit, pink box with 2 screws, red box with 1, two Unlock Box crates, Screws 6, cracked heart with two pink and one red screw
 merge-for-renovation	pass	main 7 Dec	portrait 405x720, gameId N7V4AT; frame shows counters 200/50/10 with a +30 badge, cake quest card, crate grid numbered 2,3,4,5,8, tooltip [Level 3] Mixer after a merge
 falling-fruits	pass	main 7 Dec	portrait 405x720, gameId 7S91IF; mid-play capture score 12, x2 badge, merged 8 tile, timer 9:41, HUD visible
+princess-rescue-fruit-connect	pass	touch harness 12-07	responds to touch; the mouse is provisional

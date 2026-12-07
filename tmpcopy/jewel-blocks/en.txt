@@ -1,0 +1,42 @@
+==TITLE
+Jewel Blocks
+==DESC
+Place gem-shaped pieces on a stone grid, keep the board workable and chase a higher score.
+==LEDE
+A dark stone board, three gem pieces in a wooden tray, and ten moves to spend. Jewel Blocks is the block puzzle with the pieces cut as jewels.
+==ALT
+jewel blocks
+==ARTICLE
+<h2 class="sec">What Jewel Blocks is</h2>
+<p>Jewel Blocks is a block puzzle played on a stone grid. Pieces arrive in a tray under the board, each one a small set of gems joined together, and a turn is one piece placed on the grid. The provider calls it a logical arcade challenge built on classic block shapes, with endless play and a high score to beat.</p>
+<p>That is the whole of it, and the appeal is the same as it has always been for this kind of game. There is no clock to race in the frame and no opponent to answer. What limits you is the room left on the board and the pieces you are handed.</p>
+<h2 class="sec">The screen in the frame</h2>
+<p>The frame is portrait and the board takes most of it. Along the top sit three things: a gold trophy with a counter reading 0 beside it, a second counter in a red panel also reading 0, and a blue pause button in the top right corner. The two counters are the ones to watch, and they start where a first game starts.</p>
+<p>The board itself is dark stone, seven squares across, with a lighter border of carved blocks around the edge. In the frame a two-wide column of blue gems has already been placed down the middle, four pairs above the tutorial hand and four pairs below it. The rest of the grid is empty, which is what an opening looks like: plenty of room and no reason to think about it yet.</p>
+<h2 class="sec">The tray and the three pieces</h2>
+<p>Under the board a wooden tray holds the pieces you have been given. In the frame there are three of them, and they are worth reading closely because they are the shapes the provider means by classic blocks.</p>
+<p>The first is a pair of blue gems, one square by two. The second is a square of four purple gems, two by two. The third is a column of three pink gems, one square by three. Small, medium and long, and none of them awkward on an empty board.</p>
+<p>Under the tray, on its own, sits a small plaque reading 10. That is the count that matters once the board fills up, because every piece you place spends one.</p>
+<h2 class="sec">Reading the first move</h2>
+<p>Going by the frame, the tutorial hand is showing the move rather than describing it. It points at the grid beside the blue column, which is where a new piece would go. The three pieces in the tray all fit against that column without touching the far edge of the board, so the opening is generous: any of the three can be placed and none of them traps you.</p>
+<p>The pieces you get later are the same three shapes in other colours, which is why the game is easy to learn. What changes is the board. Every piece you place takes room away, and a board with room left is a board you can keep playing on.</p>
+<h2 class="sec">The score and the rewards</h2>
+<p>The trophy counter and the second counter both sit at 0 in the frame, and the provider describes the loop as playing endlessly to beat your high score and collect rewards. Both counters are part of that loop, so they are worth watching as a game goes on rather than reading as decoration.</p>
+<p>The provider also mentions skins, which change how the game looks rather than how it plays. Nothing in the frame shows a skin picker, so treat that as something the game offers somewhere you have not been yet.</p>
+<h2 class="sec">Where the room goes</h2>
+<p>A board seven squares across fills faster than it looks. Three pieces are enough to close off a corner if they are placed without thinking, and a closed corner is space you cannot use again. The pieces that do the damage are the square of four and the column of three, because each one can seal an edge in a single turn.</p>
+<p>The pair is the piece that buys you time. It fits along an edge, it fits in a gap one square wide, and it can be turned either way, so it is the one to keep in reserve when the board is getting tight. That is a habit rather than a rule, and it is the habit this kind of game rewards.</p>
+<h2 class="sec">Stopping and starting</h2>
+<p>The blue button in the top right corner pauses the game. Nothing in the frame suggests a clock is running against you, so a pause is a pause: the board waits, the tray waits, and the counters hold where they are.</p>
+<p>Games here are short by design. Ten moves on the plaque is a first game, and the provider's line about playing endlessly is about starting another one rather than about a long session. That makes it an easy game to keep open in a spare minute and an easy one to put down.</p>
+<h2 class="sec">How it is played here</h2>
+<p>The game runs in the frame on the page, in the browser, with nothing to install and nothing to sign up for. It is drawn in portrait, so on a phone it is held upright, and it is built for touch: a piece is picked up from the tray with a finger and set down on the grid.</p>
+<p>On a computer the mouse reaches the play button and the pause menu but not the board, which is why the page lists the controls as a finger and the platform as mobile and tablet. That is not a limitation of the page; it is what the build does.</p>
+<p>There is nothing to lose by starting. A first game costs nothing, the board opens empty, and the ten on the plaque is enough to see how the pieces sit.</p>
+==FAQ
+<details><summary>Is Jewel Blocks free to play?</summary><p>Yes. It runs in the browser on this site with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Pick a piece up from the tray under the board and set it down on the stone grid. One piece is one turn, and each turn spends one of the moves on the plaque below the tray.</p></details>
+<details><summary>What are the pieces?</summary><p>Small sets of gems joined together. The frame shows three: a pair of blue gems, a square of four purple ones and a column of three pink ones. The provider calls them classic block shapes.</p></details>
+<details><summary>What are the two counters at the top?</summary><p>A gold trophy with a score beside it and a second counter in a red panel. Both read 0 at the start of a game, and the provider describes the aim as beating your high score.</p></details>
+<details><summary>What does the 10 mean?</summary><p>It sits on its own plaque under the tray and it counts down as you place pieces. It is the number that decides how long a game lasts, so a full board is not the only way to run out.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, and that is the way it is meant to be played. The frame is portrait, a piece is dragged with a finger, and the page lists the platform as mobile and tablet because the mouse does not reach the board.</p></details>

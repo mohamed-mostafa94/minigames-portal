@@ -572,8 +572,11 @@ def build(slug, lang, dry=False):
         "ar": ("عن هذه اللعبة", "الفئة", "اللاعبون", "الجهاز", "السعر", "التحكّم"),
         "fr": ("À propos de ce jeu", "Catégorie", "Joueurs", "Plateforme", "Prix", "Commandes"),
     }[lang]
-    ctrl = ('<div class="ctrl"><span>🖱️</span><span>%s</span></div>\n      <div class="ctrl"><span>👆</span><span>%s</span></div>'
-            % (spec["control"][li], spec["control2"][li]))
+    # the icon has to follow the words: a finger-only game must not show a mouse
+    first = spec["control"][li]
+    icon = "🖱️" if any(w in first.lower() for w in ("mouse", "souris")) or "فأرة" in first else "👆"
+    ctrl = ('<div class="ctrl"><span>%s</span><span>%s</span></div>\n      <div class="ctrl"><span>👆</span><span>%s</span></div>'
+            % (icon, first, spec["control2"][li]))
     aside = ('<aside class="side">\n    <div class="info-card">\n      <h2>%s</h2>\n'
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
