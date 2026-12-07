@@ -610,6 +610,47 @@ def build_search(lang):
     write_out(path, "".join(out))
 
 
+def build_404(lang):
+    path = {"en": "404.html", "ar": "ar/404.html", "fr": "fr/404.html"}[lang]
+    s = read_src(path)
+    body_at = s.index("<body")
+    head = s[:body_at]
+    body_open = s[s.index("<body"):s.index(">", body_at) + 1]
+    h1 = re.search(r"<h1[^>]*>.*?</h1>", s, re.S).group(0)
+    if "<h1 class=" in h1:
+        h1 = re.sub(r'class="[^"]*"', 'class="b2-ph1 b2-ph1v"', h1, count=1)
+    else:
+        h1 = h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1)
+    lede = re.search(r'<p class="lede">.*?</p>', s, re.S)
+    cross = re.search(r'<p class="crosslinks">.*?</p>', s, re.S)
+    bnav = re.search(r'<nav class="bnav".*?</nav>', s, re.S)
+    home = "/" if lang == "en" else "/%s/" % lang
+    games = "/games/" if lang == "en" else "/%s/games/" % lang
+    search = "/search/" if lang == "en" else "/%s/search/" % lang
+    # every link on the source page was relative ("" and games/ and search/), which resolves against
+    # whatever broken address brought the reader here. The page is served at any depth, so its links
+    # have to be absolute.
+    def fix(block):
+        block = block.replace('href="../assets/', 'href="/assets/')
+        block = block.replace('src="../assets/', 'src="/assets/')
+        for a, b in (('href=""', home), ('href="../"', home), ('href="games/"', games),
+                     ('href="../games/"', games), ('href="search/"', search), ('href="../search/"', search)):
+            block = block.replace(a, 'href="%s"' % b)
+        return block
+    out = [fix(defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS))), body_open]
+    out.append(head_common(lang, "home"))
+    out.append(h1)
+    if lede:
+        out.append(lede.group(0).replace('class="lede"', 'class="b2-intro"'))
+    out.append(chips(lang, "all"))
+    if cross:
+        out.append(fix(cross.group(0)))
+    if bnav:
+        out.append(fix(bnav.group(0)))
+    out.append("</body></html>\n")
+    write_out(path, "".join(out))
+
+
 def build_game(lang, g):
     path = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}[lang] % g["slug"]
     s = read_src(path)
@@ -717,6 +758,10 @@ def main():
             for cat in ("puzzle", "arcade", "cards"):
                 build_cat(lang, cat)
         print("category pages 9")
+    if what in ("all", "404"):
+        for lang in ("en", "ar", "fr"):
+            build_404(lang)
+        print("404 pages 3")
     if what in ("all", "search"):
         for lang in ("en", "ar", "fr"):
             build_search(lang)
