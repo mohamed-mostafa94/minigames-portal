@@ -621,6 +621,11 @@ def build_404(lang):
         h1 = re.sub(r'class="[^"]*"', 'class="b2-ph1 b2-ph1v"', h1, count=1)
     else:
         h1 = h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1)
+    # the head carries two robots metas that contradict each other; a page that says index and
+    # noindex at once is worse than either alone, so the 404 keeps only noindex,nofollow
+    head = re.sub(r'\n?<meta name="robots" content="index,follow[^"]*">', '', head, count=1)
+    head = re.sub(r'<meta name="robots" content="noindex[^"]*">',
+                  '<meta name="robots" content="noindex,nofollow">', head, count=1)
     lede = re.search(r'<p class="lede">.*?</p>', s, re.S)
     cross = re.search(r'<p class="crosslinks">.*?</p>', s, re.S)
     bnav = re.search(r'<nav class="bnav".*?</nav>', s, re.S)
