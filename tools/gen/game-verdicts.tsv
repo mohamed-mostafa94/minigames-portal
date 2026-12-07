@@ -8,3 +8,5 @@ matching-donuts	drop	reviewer A batch 5	board loads but ignores every input, thr
 jewels-mystery-match-3-puzzle	hold	reviewer A batch 5	board ignores input on a clean re-check, six real drags with MOVE stuck at 26
 explainable-minesweeper	pass	reviewer A batch 5	real input changes the board
 gemcrafter	pass	reviewer A batch 5	real input changes the board
+flower-collection	hold	reviewer A batch 5 addendum	no real move out of the board
+good-flower-master	hold	reviewer A batch 5 addendum	no real move out of the board
