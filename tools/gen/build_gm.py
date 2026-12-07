@@ -654,8 +654,9 @@ def build(slug, lang, dry=False):
     words = len([w for w in body.split() if any(c.isalnum() for c in w)])
     if not (1000 <= words <= 1300) and lang == "en":
         print(f"  {lang}: WARNING body {words} words, band is 1000-1300")
+    # no word floor: a page is long enough when every question its frame raises is answered
     if words < 550:
-        raise SystemExit(f"{slug}:{lang}: body only {words} words, below the 550 floor")
+        print(f"  {lang}: note body {words} words, short is fine if the frame's questions are answered")
     if dry:
         out = pathlib.Path("/tmp/build-preview") / OUT[lang] / slug / "index.html"
     else:

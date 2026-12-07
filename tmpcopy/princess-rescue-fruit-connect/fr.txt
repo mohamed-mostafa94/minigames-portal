@@ -27,7 +27,7 @@ princess rescue fruit connect
 <p>Drop Num : 0/72 est le compteur lié à l'objectif : ce qui est tombé sur 72. Le minuteur à 01:30 joue contre vous dès le premier instant, et c'est la différence avec les autres jeux de grille.</p>
 <p>Level : 1 en haut indique que ce que vous voyez est le premier niveau, donc tous les nombres de l'écran sont des nombres de départ.</p>
 <h2 class="sec">Comment on y joue ici</h2>
-<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Il est dessiné en portrait, et le contrôle est l'échange de deux fruits au doigt, ce qui a tenu à l'essai.</p>
+<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Il est dessiné en portrait, et le contrôle est l'échange de deux fruits au doigt, ce qui a tenu lors du test.</p>
 <p>La souris n'a pas encore été essayée, donc le site indique le contrôle au doigt et l'appareil comme téléphone et tablette, sans rien affirmer de plus. Ce qui n'a pas été essayé ne s'écrit pas.</p>
 ==FAQ
 <details><summary>Princess Rescue Fruit Connect est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>
@@ -36,4 +36,3 @@ princess rescue fruit connect
 <details><summary>Que signifie Drop Num : 0/72 ?</summary><p>C'est le compteur d'objectif : ce qui est tombé sur 72. Il est à 0 au début du premier niveau, donc rien n'est encore tombé.</p></details>
 <details><summary>À quoi servent les pointes et le bloc ?</summary><p>C'est la scène où se trouve le compteur : des pointes à gauche, un bloc de pierre avec la princesse derrière à droite. Le compteur compte ce qui tombe, et ces éléments se dressent entre la grille et la princesse.</p></details>
 <details><summary>Que sont les trois boutons du bas ?</summary><p>Refresh, Tips et Freeze, chacun avec une petite icône de type lecture dans son coin droit. L'image ne montre rien de plus que les noms.</p></details>
-<details><summary>Fonctionne-t-il à la souris ?</summary><p>Cela n'a pas encore été essayé. Ce qui a été essayé, c'est l'échange au doigt, et c'est pourquoi le site indique téléphone et tablette et un contrôle au doigt.</p></details>

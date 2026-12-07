@@ -27,7 +27,7 @@ super candy jewels
 <p>Le calcul est devant vous : chaque échange retire un coup à 14, chaque ligne effacée ajoute au 960. L'écart entre les deux nombres sert à se situer pendant la partie, pas après.</p>
 <h2 class="sec">Comment on y joue ici</h2>
 <p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Il est dessiné en portrait, donc il demande un téléphone tenu droit, et le contrôle est l'échange de deux pièces : le doigt sur téléphone, la souris sur ordinateur, les deux ont été essayés sur cette version.</p>
-<p>C'est pourquoi le site indique l'appareil comme téléphone et ordinateur ensemble et le contrôle comme doigt ou souris. Ce n'est pas une supposition sur le jeu, c'est ce qui a tenu à l'essai.</p>
+<p>C'est pourquoi le site indique l'appareil comme téléphone et ordinateur ensemble et le contrôle comme doigt ou souris. Ce n'est pas une supposition sur le jeu, c'est ce qui a tenu lors du test.</p>
 ==FAQ
 <details><summary>Super Candy Jewels est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>
 <details><summary>Comment y jouer ?</summary><p>Échangez deux bonbons voisins avec le doigt ou la souris. Si trois pièces d'une même sorte s'alignent elles disparaissent, sinon vous perdez un des 14 coups.</p></details>
@@ -35,4 +35,3 @@ super candy jewels
 <details><summary>Que signifient les trois étoiles ?</summary><p>Elles sont vides au-dessus d'un score de 960 sur l'image, et l'image ne montre ni quand l'une se remplit ni combien de score il faut. Elle montre une partie à son début : étoiles vides, score qui monte, 14 coups restants.</p></details>
 <details><summary>Que veut dire Goal: 5 000 ?</summary><p>C'est la cible écrite en haut de l'écran, et la barre de score en dessous indique ce qui a été réuni vers elle. L'écart entre les deux nombres situe la partie.</p></details>
 <details><summary>Que sont les trois cases du bas ?</summary><p>Trois bonus : un cœur, un bonbon et un pot de vermicelles. Chacune affiche 0x au début d'une partie, donc aucune n'a été récoltée.</p></details>
-<details><summary>Fonctionne-t-il sur ordinateur ?</summary><p>Oui. L'échange a été essayé au doigt et à la souris sur cette version et les deux ont fonctionné, c'est pourquoi le site indique téléphone et ordinateur ensemble.</p></details>
