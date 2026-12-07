@@ -411,7 +411,10 @@ def build_cat(lang, cat):
                % (len(games), t["games"], t["install"],
                   "/games/" if lang == "en" else "/%s/games/" % lang, t["all"]))
     intro = lede(s)
-    if intro:
+    # the puzzle shelf intro claimed every game page lists keyboard controls, which 101 of the
+    # 144 English pages never do; rather than invent copy for the other 33 shelves, the puzzle
+    # trio publishes no intro at all (owner's decision, 7 Dec)
+    if intro and cat != "puzzle":
         out.append(intro.replace('class="lede"', 'class="b2-intro"'))
     out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(games)))
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
