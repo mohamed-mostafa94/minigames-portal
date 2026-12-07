@@ -118,7 +118,13 @@
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
       var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;
-      if(landFull){ W=window.innerWidth; H=window.innerHeight; }
+      if(landFull){
+        // the visual viewport, not the layout viewport: a frame as wide as the layout can widen the
+        // layout itself, and each resize would then grow it again
+        var vv=window.visualViewport;
+        W=Math.round((vv&&vv.width)||document.documentElement.clientWidth||window.innerWidth);
+        H=Math.round((vv&&vv.height)||document.documentElement.clientHeight||window.innerHeight);
+      }
       else { W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; } }
       // (a) a landscape embed in a portrait box gets the shape it actually paints, so the black band the
       // provider letterboxes inside is not part of our page; what is left of the screen is our own background
