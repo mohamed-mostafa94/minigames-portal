@@ -13,9 +13,9 @@ draw the path puzzle
 <p>It is built in Construct 2 and runs in the browser on desktop and mobile, in a portrait play area.</p>
 
 <h2 class="sec">The screen in the frame</h2>
-<p>A portrait play area sits in the middle of the screen on a dark patterned board. At the top centre a rounded badge reads LINES with a 1 under it, and below the badge the instruction sits in white: Touch, hold, and swipe to draw a line.</p>
-<p>Under that, a pale ball on the left and a white cup lower down and to the right, with a dotted trail running between them. The dots are the level's own hint at the route the ball can take.</p>
-<p>A restart button sits in the top left corner, a circular arrow on a cyan tile, and a home button in the top right. Those two are the only controls outside the play area.</p>
+<p>A portrait play area sits in the middle of the screen on a dark patterned board. At the top centre a rounded badge reads LINES with a 0 under it, and below the badge the instruction sits in white: Touch, hold, and swipe to draw a line.</p>
+<p>Under that, a pale ball on the left and a white cup lower down and to the right. Between them lies a thick white line, drawn at an angle from just under the ball down towards the cup, and in the middle of the stroke sits a small round handle marked with an X.</p>
+<p>The 0 in the badge is the stroke that is already on the board: the level opens with one line and drawing it spends it.</p>
 
 <h2 class="sec">The title screen and the levels panel</h2>
 <p>The game opens on its own title: the word DRAW in yellow over THE PATH in blue, on the same dark pattern, with a single cyan play button in the middle of the screen.</p>
@@ -28,11 +28,11 @@ draw the path puzzle
 <p>In the publisher's words you sketch a path that leads the ball to its target while dodging obstacles, and the shorter and more accurate the path the better the result. Nothing else on the board can be used: no ramps to move, no buttons to press.</p>
 
 <h2 class="sec">Reading a level before you draw</h2>
-<p>Every level puts the ball and the cup in a new arrangement, and later ones put barriers between them. The dotted trail on level one is a straight diagonal from ball to cup, and the moment a wall stands in that diagonal the dots stop being the answer.</p>
+<p>Every level puts the ball and the cup in a new arrangement, and later ones put barriers between them. Before you draw, level one shows a dotted trail as a straight diagonal from ball to cup, and the moment a wall stands in that diagonal the dots stop being the answer.</p>
 <p>Look at the height of the cup before you draw. The ball has to arrive above the rim and drop in, so a line that runs level with the cup, or under it, misses however neat it looks.</p>
 
 <h2 class="sec">LINES: what the counter is</h2>
-<p>The badge at the top of the board is the number of lines you get on that level. On level one it reads 1, which makes the level a single stroke: one swipe, one route, one result.</p>
+<p>The badge at the top of the board counts lines. Level one opens at 1 and drops to 0 once a stroke is on the board, which makes the level a single attempt: one swipe, one route, one result.</p>
 <p>It is also the difficulty dial on later boards. A level with one line has to be worked out in your head before you touch the screen, while a level with more lets you build the route in pieces.</p>
 
 <h2 class="sec">Two kinds of difficulty</h2>
@@ -60,7 +60,7 @@ draw the path puzzle
 ==FAQ
 <details><summary>Is Draw The Path - Puzzle free?</summary><p>Yes. It runs here in the browser with nothing to download, no sign-up and no payment.</p></details>
 <details><summary>How do you play it?</summary><p>Press at the ball, keep the finger or the mouse button down, drag the route you want and let go. The ball then rolls along the line you drew.</p></details>
-<details><summary>How many lines do you get?</summary><p>The badge at the top of the board says. On level one it reads 1, so the whole level is a single stroke.</p></details>
+<details><summary>How many lines do you get?</summary><p>The badge at the top of the board says. Level one opens at 1 and reads 0 as soon as a line is drawn, so the whole level is a single stroke.</p></details>
 <details><summary>What happens if the ball misses?</summary><p>The restart button in the top left wipes the board and starts the level again, which is how you try a different route.</p></details>
 <details><summary>How many levels are there?</summary><p>Twelve numbered buttons fill the first page of the levels panel, and a right arrow beside it pages through the grid.</p></details>
 <details><summary>Does it work on a phone?</summary><p>Yes. It is laid out in portrait for desktop and mobile, and every move is one swipe of a finger or a held mouse button.</p></details>

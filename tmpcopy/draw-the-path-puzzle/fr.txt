@@ -13,9 +13,9 @@ draw the path puzzle
 <p>Le jeu est fait sous Construct 2 et tourne dans le navigateur sur ordinateur et mobile, dans une zone de jeu en portrait.</p>
 
 <h2 class="sec">L'écran dans le cadre</h2>
-<p>Une zone de jeu en portrait occupe le centre de l'écran sur un fond sombre à motifs. En haut au centre, un badge arrondi affiche LINES avec un 1 en dessous, et sous le badge l'instruction s'écrit en blanc : Touch, hold, and swipe to draw a line.</p>
-<p>En dessous, une bille pâle à gauche et un gobelet blanc plus bas vers la droite, avec une traînée de points entre les deux. Ces points sont l'indication du niveau sur la route que la bille peut prendre.</p>
-<p>Un bouton de relance occupe le coin supérieur gauche, une flèche circulaire sur une tuile cyan, et un bouton d'accueil le coin supérieur droit. Ce sont les deux seules commandes hors de la zone de jeu.</p>
+<p>Une zone de jeu en portrait occupe le centre de l'écran sur un fond sombre à motifs. En haut au centre, un badge arrondi affiche LINES avec un 0 en dessous, et sous le badge l'instruction s'écrit en blanc : Touch, hold, and swipe to draw a line.</p>
+<p>En dessous, une bille pâle à gauche et un gobelet blanc plus bas vers la droite. Entre les deux s'étend un trait blanc épais, tracé en biais depuis sous la bille vers le gobelet, et au milieu du trait se tient une petite poignée ronde marquée d'un X.</p>
+<p>Le 0 du badge, c'est le trait déjà posé sur le plateau : le niveau s'ouvre avec une ligne, et la tracer la dépense.</p>
 
 <h2 class="sec">L'écran titre et le panneau des niveaux</h2>
 <p>Le jeu s'ouvre sur son propre titre : le mot DRAW en jaune au-dessus de THE PATH en bleu, sur le même fond à motifs, avec un unique bouton de lecture cyan au milieu de l'écran.</p>
@@ -28,11 +28,11 @@ draw the path puzzle
 <p>Pour reprendre l'éditeur, vous dessinez un chemin qui mène la bille à sa cible en évitant les obstacles, et plus le chemin est court et précis, meilleur est le résultat. Rien d'autre sur le plateau ne s'utilise : pas de rampe à déplacer, pas de bouton à presser.</p>
 
 <h2 class="sec">Lire un niveau avant de tracer</h2>
-<p>Chaque niveau place la bille et le gobelet dans une disposition nouvelle, et les suivants dressent des obstacles entre eux. La traînée de points du niveau 1 est une diagonale droite de la bille au gobelet, et dès qu'un mur se dresse sur cette diagonale, les points cessent d'être la réponse.</p>
+<p>Chaque niveau place la bille et le gobelet dans une disposition nouvelle, et les suivants dressent des obstacles entre eux. Avant de tracer, le niveau 1 montre une traînée de points en diagonale droite de la bille au gobelet, et dès qu'un mur se dresse sur cette diagonale, les points cessent d'être la réponse.</p>
 <p>Regardez la hauteur du gobelet avant de tracer. La bille doit arriver au-dessus du bord et tomber dedans, donc une ligne qui court au niveau du gobelet, ou en dessous, le manque malgré son allure.</p>
 
 <h2 class="sec">LINES : ce que compte le badge</h2>
-<p>Le badge en haut du plateau est le nombre de lignes accordées pour ce niveau. Au niveau 1, il affiche 1, ce qui fait du niveau un seul trait : un geste, une route, un résultat.</p>
+<p>Le badge en haut du plateau compte les lignes. Le niveau 1 s'ouvre à 1 et descend à 0 dès qu'un trait est posé, ce qui fait du niveau une seule tentative : un geste, une route, un résultat.</p>
 <p>C'est aussi le réglage de difficulté des plateaux suivants. Un niveau à une seule ligne se résout dans la tête avant de toucher l'écran, tandis qu'un niveau qui en donne davantage laisse construire la route par morceaux.</p>
 
 <h2 class="sec">Deux sortes de difficulté</h2>
@@ -60,7 +60,7 @@ draw the path puzzle
 ==FAQ
 <details><summary>Draw The Path - Puzzle est-il gratuit ?</summary><p>Oui. Le jeu tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
 <details><summary>Comment y jouer ?</summary><p>Appuyez sur la bille, gardez le doigt ou le bouton de la souris posé, faites glisser la route voulue puis relâchez. La bille roule ensuite le long de la ligne tracée.</p></details>
-<details><summary>Combien de lignes a-t-on ?</summary><p>Le badge en haut du plateau le dit. Au niveau 1, il affiche 1 : tout le niveau tient en un seul trait.</p></details>
+<details><summary>Combien de lignes a-t-on ?</summary><p>Le badge en haut du plateau le dit. Le niveau 1 s'ouvre à 1 et affiche 0 dès qu'une ligne est tracée : tout le niveau tient en un seul trait.</p></details>
 <details><summary>Que se passe-t-il si la bille rate ?</summary><p>Le bouton de relance en haut à gauche efface le plateau et reprend le niveau, ce qui permet d'essayer une autre route.</p></details>
 <details><summary>Combien y a-t-il de niveaux ?</summary><p>Douze boutons numérotés remplissent la première page du panneau des niveaux, et une flèche vers la droite feuillette la grille.</p></details>
 <details><summary>Est-ce que cela marche sur téléphone ?</summary><p>Oui. Le jeu est disposé en portrait pour ordinateur et mobile, et chaque coup est un geste du doigt ou un bouton de souris maintenu.</p></details>
