@@ -1,0 +1,66 @@
+==TITLE
+Draw The Path - Puzzle: Play Free Online
+==DESC
+Play Draw The Path - Puzzle free in your browser, no download. Swipe one line to send a ball into a cup, then do it again across twelve levels that keep adding barriers.
+==LEDE
+A ball, a cup, and one line to join them. Draw the route with a finger, let the ball roll, and find out whether your line was good enough to land it in the cup.
+==ALT
+draw the path puzzle
+==ARTICLE
+<h2 class="sec">What Draw The Path - Puzzle is</h2>
+<p>A drawing puzzle with a rolling ball in it. Each level hands you a ball, a cup and a budget of lines, and the only thing you can do is draw: the ball then follows what you drew and either lands in the cup or misses.</p>
+<p>The publisher's tags are drawing, brain, addictive, puzzle and ball, and the mix is fair. There is no clock and no dexterity test, only the shape of the line you draw.</p>
+<p>It is built in Construct 2 and runs in the browser on desktop and mobile, in a portrait play area.</p>
+
+<h2 class="sec">The screen in the frame</h2>
+<p>A portrait play area sits in the middle of the screen on a dark patterned board. At the top centre a rounded badge reads LINES with a 1 under it, and below the badge the instruction sits in white: Touch, hold, and swipe to draw a line.</p>
+<p>Under that, a pale ball on the left and a white cup lower down and to the right, with a dotted trail running between them. The dots are the level's own hint at the route the ball can take.</p>
+<p>A restart button sits in the top left corner, a circular arrow on a cyan tile, and a home button in the top right. Those two are the only controls outside the play area.</p>
+
+<h2 class="sec">The title screen and the levels panel</h2>
+<p>The game opens on its own title: the word DRAW in yellow over THE PATH in blue, on the same dark pattern, with a single cyan play button in the middle of the screen.</p>
+<p>That button opens a portrait panel headed LEVELS, holding twelve numbered buttons in two columns. Level 1 is picked out in cyan and the rest are grey, a right arrow stands beside the panel for paging through the grid, two dots underneath show which page you are on, and a wide cyan BACK button closes the panel.</p>
+
+<p>The panel is also the way back. When a level ends the game returns you to it, so the numbers work as a progress list: everything finished sits beside everything still waiting.</p>
+
+<h2 class="sec">One line and one ball</h2>
+<p>The rule is the whole game: draw a line and the ball follows it. What you draw is a route rather than a push, so a line that stops in mid-air drops the ball where it stops.</p>
+<p>In the publisher's words you sketch a path that leads the ball to its target while dodging obstacles, and the shorter and more accurate the path the better the result. Nothing else on the board can be used: no ramps to move, no buttons to press.</p>
+
+<h2 class="sec">Reading a level before you draw</h2>
+<p>Every level puts the ball and the cup in a new arrangement, and later ones put barriers between them. The dotted trail on level one is a straight diagonal from ball to cup, and the moment a wall stands in that diagonal the dots stop being the answer.</p>
+<p>Look at the height of the cup before you draw. The ball has to arrive above the rim and drop in, so a line that runs level with the cup, or under it, misses however neat it looks.</p>
+
+<h2 class="sec">LINES: what the counter is</h2>
+<p>The badge at the top of the board is the number of lines you get on that level. On level one it reads 1, which makes the level a single stroke: one swipe, one route, one result.</p>
+<p>It is also the difficulty dial on later boards. A level with one line has to be worked out in your head before you touch the screen, while a level with more lets you build the route in pieces.</p>
+
+<h2 class="sec">Two kinds of difficulty</h2>
+<p>Difficulty comes from two places, and they are not the same thing. The first is the board: where the cup sits, what stands between it and the ball, and how far the ball has to travel to get there. The second is the line budget in the badge.</p>
+<p>A board with a small line budget and no barriers is a straight-line question with one answer. A board with a bigger budget and a wall in the way is a building job: several short strokes, each one turning the ball before it drops. Most of the twelve levels mix the two, and the mix is what makes one board feel different from the one before it.</p>
+
+<h2 class="sec">The finish</h2>
+<p>When the ball drops into the cup the level is over and the game says so on screen with the level number. From there you are back at the levels panel, where the next number is waiting.</p>
+<p>The restart button in the top left wipes the board and hands the level back from the start, which is the quickest way to try a different route after a miss.</p>
+
+<h2 class="sec">Portrait, touch and mouse</h2>
+<p>The publisher lists a portrait layout on desktop and mobile, and that is how it plays: a tall play area in the middle of the window with the controls in the corners.</p>
+<p>The instruction says touch, hold and swipe, which is how a line is drawn: press at the ball, keep the finger down, drag the route, then let go. On a desktop the same gesture works with the mouse held down.</p>
+
+<h2 class="sec">How to play well</h2>
+<p>Start the line at the ball, not beside it. The ball rolls from where it sits, so a line that begins slightly to the side gives it a gap to fall through.</p>
+<p>Draw above the cup and come down into it. A line that finishes level with the rim, or below it, sends the ball past the cup rather than into it.</p>
+<p>Keep the stroke short. Every extra curve is another place for the ball to pick up speed or leave the line, and the game rewards the shorter path anyway.</p>
+<p>Treat the dotted trail as a first sketch. On an open board it is already close to the answer, and on a board with barriers it shows which way the level wants the ball to travel before a wall interrupts it.</p>
+<p>Restart rather than patch. One line means one attempt at a route, so a board that went wrong is better wiped than continued.</p>
+
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a puzzle they can solve with one gesture. The board is small, the goal is visible from the first second, and there is nothing to read.</p>
+<p>It also suits a phone held upright: the play area is a tall band in the middle, one thumb draws the line, and the level restarts with a single tap.</p>
+==FAQ
+<details><summary>Is Draw The Path - Puzzle free?</summary><p>Yes. It runs here in the browser with nothing to download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Press at the ball, keep the finger or the mouse button down, drag the route you want and let go. The ball then rolls along the line you drew.</p></details>
+<details><summary>How many lines do you get?</summary><p>The badge at the top of the board says. On level one it reads 1, so the whole level is a single stroke.</p></details>
+<details><summary>What happens if the ball misses?</summary><p>The restart button in the top left wipes the board and starts the level again, which is how you try a different route.</p></details>
+<details><summary>How many levels are there?</summary><p>Twelve numbered buttons fill the first page of the levels panel, and a right arrow beside it pages through the grid.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is laid out in portrait for desktop and mobile, and every move is one swipe of a finger or a held mouse button.</p></details>

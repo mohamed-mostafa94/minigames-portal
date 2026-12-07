@@ -1,0 +1,66 @@
+==TITLE
+Draw The Path - Puzzle : jouez gratuitement en ligne
+==DESC
+Jouez à Draw The Path - Puzzle gratuitement dans votre navigateur, sans téléchargement. Tracez une ligne pour envoyer une bille dans un gobelet, puis recommencez sur douze niveaux qui ajoutent des obstacles.
+==LEDE
+Une bille, un gobelet, et une ligne pour les relier. Tracez la route du doigt, laissez rouler la bille, et voyez si votre ligne suffisait à l'envoyer dans le gobelet.
+==ALT
+draw the path puzzle
+==ARTICLE
+<h2 class="sec">Qu'est-ce que Draw The Path - Puzzle</h2>
+<p>Un puzzle de tracé avec une bille qui roule. Chaque niveau donne une bille, un gobelet et un nombre de lignes, et la seule chose à faire est de dessiner : la bille suit ensuite ce que vous avez tracé et tombe dans le gobelet ou le manque.</p>
+<p>Les étiquettes de l'éditeur sont drawing, brain, addictive, puzzle et ball, et le mélange est juste. Il n'y a ni chronomètre ni test d'adresse, seulement la forme de la ligne tracée.</p>
+<p>Le jeu est fait sous Construct 2 et tourne dans le navigateur sur ordinateur et mobile, dans une zone de jeu en portrait.</p>
+
+<h2 class="sec">L'écran dans le cadre</h2>
+<p>Une zone de jeu en portrait occupe le centre de l'écran sur un fond sombre à motifs. En haut au centre, un badge arrondi affiche LINES avec un 1 en dessous, et sous le badge l'instruction s'écrit en blanc : Touch, hold, and swipe to draw a line.</p>
+<p>En dessous, une bille pâle à gauche et un gobelet blanc plus bas vers la droite, avec une traînée de points entre les deux. Ces points sont l'indication du niveau sur la route que la bille peut prendre.</p>
+<p>Un bouton de relance occupe le coin supérieur gauche, une flèche circulaire sur une tuile cyan, et un bouton d'accueil le coin supérieur droit. Ce sont les deux seules commandes hors de la zone de jeu.</p>
+
+<h2 class="sec">L'écran titre et le panneau des niveaux</h2>
+<p>Le jeu s'ouvre sur son propre titre : le mot DRAW en jaune au-dessus de THE PATH en bleu, sur le même fond à motifs, avec un unique bouton de lecture cyan au milieu de l'écran.</p>
+<p>Ce bouton ouvre un panneau en portrait intitulé LEVELS, qui porte douze boutons numérotés en deux colonnes. Le niveau 1 est mis en avant en cyan et les autres sont gris, une flèche vers la droite se tient à côté du panneau pour feuilleter la grille, deux points en dessous indiquent la page, et un large bouton cyan BACK referme le panneau.</p>
+
+<p>Le panneau sert aussi de retour. Une fois un niveau terminé, le jeu vous y ramène, donc les numéros font office de liste de progression : ce qui est fini voisine avec ce qui reste à faire.</p>
+
+<h2 class="sec">Une ligne et une bille</h2>
+<p>La règle, c'est tout le jeu : tracez une ligne et la bille la suit. Ce que vous tracez est une route plus qu'une poussée, donc une ligne qui s'arrête en l'air laisse tomber la bille là où elle s'arrête.</p>
+<p>Pour reprendre l'éditeur, vous dessinez un chemin qui mène la bille à sa cible en évitant les obstacles, et plus le chemin est court et précis, meilleur est le résultat. Rien d'autre sur le plateau ne s'utilise : pas de rampe à déplacer, pas de bouton à presser.</p>
+
+<h2 class="sec">Lire un niveau avant de tracer</h2>
+<p>Chaque niveau place la bille et le gobelet dans une disposition nouvelle, et les suivants dressent des obstacles entre eux. La traînée de points du niveau 1 est une diagonale droite de la bille au gobelet, et dès qu'un mur se dresse sur cette diagonale, les points cessent d'être la réponse.</p>
+<p>Regardez la hauteur du gobelet avant de tracer. La bille doit arriver au-dessus du bord et tomber dedans, donc une ligne qui court au niveau du gobelet, ou en dessous, le manque malgré son allure.</p>
+
+<h2 class="sec">LINES : ce que compte le badge</h2>
+<p>Le badge en haut du plateau est le nombre de lignes accordées pour ce niveau. Au niveau 1, il affiche 1, ce qui fait du niveau un seul trait : un geste, une route, un résultat.</p>
+<p>C'est aussi le réglage de difficulté des plateaux suivants. Un niveau à une seule ligne se résout dans la tête avant de toucher l'écran, tandis qu'un niveau qui en donne davantage laisse construire la route par morceaux.</p>
+
+<h2 class="sec">Deux sortes de difficulté</h2>
+<p>La difficulté vient de deux endroits, et ce ne sont pas les mêmes. Le premier est le plateau : la place du gobelet, ce qui se dresse entre lui et la bille, et la distance que la bille doit parcourir pour l'atteindre. Le second est le nombre de lignes du badge.</p>
+<p>Un plateau à petit budget de lignes et sans obstacle est une question de ligne droite avec une seule réponse. Un plateau à budget plus large et avec un mur sur le trajet est un travail de construction : plusieurs traits courts, chacun faisant tourner la bille avant qu'elle ne tombe. La plupart des douze niveaux mélangent les deux, et c'est ce mélange qui donne à chaque plateau son air différent du précédent.</p>
+
+<h2 class="sec">La fin</h2>
+<p>Quand la bille tombe dans le gobelet, le niveau est terminé et le jeu l'annonce à l'écran avec le numéro du niveau. De là, vous revenez au panneau des niveaux, où le numéro suivant attend.</p>
+<p>Le bouton de relance en haut à gauche efface le plateau et rend le niveau depuis le début, ce qui est le moyen le plus rapide d'essayer une autre route après un échec.</p>
+
+<h2 class="sec">Portrait, toucher et souris</h2>
+<p>L'éditeur annonce une disposition en portrait sur ordinateur et mobile, et c'est ainsi que le jeu se présente : une zone de jeu haute au centre de la fenêtre, avec les commandes dans les coins.</p>
+<p>L'instruction dit touch, hold and swipe, et c'est la façon de tracer une ligne : appuyez sur la bille, gardez le doigt posé, faites glisser la route, puis relâchez. Sur ordinateur, le même geste se fait avec le bouton de la souris maintenu.</p>
+
+<h2 class="sec">Comment bien jouer</h2>
+<p>Commencez la ligne sur la bille, pas à côté. La bille roule depuis sa place, donc une ligne qui démarre un peu de travers lui laisse un vide où tomber.</p>
+<p>Tracez au-dessus du gobelet et redescendez dedans. Une ligne qui s'achève au niveau du bord, ou en dessous, envoie la bille à côté du gobelet plutôt que dedans.</p>
+<p>Gardez le trait court. Chaque courbe supplémentaire est un endroit de plus où la bille prend de la vitesse ou quitte la ligne, et le jeu récompense de toute façon le chemin le plus court.</p>
+<p>Prenez la traînée de points pour un premier croquis. Sur un plateau dégagé, elle est déjà proche de la réponse, et sur un plateau à obstacles elle montre dans quel sens le niveau veut faire voyager la bille avant qu'un mur ne l'interrompe.</p>
+<p>Relancez plutôt que de rafistoler. Une ligne, c'est une tentative de route, donc un plateau raté se reprend mieux en l'effaçant qu'en continuant.</p>
+
+<h2 class="sec">Pour qui c'est</h2>
+<p>Pour qui aime un puzzle qui se résout d'un seul geste. Le plateau est petit, le but est visible dès la première seconde, et il n'y a rien à lire.</p>
+<p>Cela convient aussi à un téléphone tenu à la verticale : la zone de jeu est une bande haute au centre, un pouce trace la ligne, et le niveau repart d'un simple appui.</p>
+==FAQ
+<details><summary>Draw The Path - Puzzle est-il gratuit ?</summary><p>Oui. Le jeu tourne ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Appuyez sur la bille, gardez le doigt ou le bouton de la souris posé, faites glisser la route voulue puis relâchez. La bille roule ensuite le long de la ligne tracée.</p></details>
+<details><summary>Combien de lignes a-t-on ?</summary><p>Le badge en haut du plateau le dit. Au niveau 1, il affiche 1 : tout le niveau tient en un seul trait.</p></details>
+<details><summary>Que se passe-t-il si la bille rate ?</summary><p>Le bouton de relance en haut à gauche efface le plateau et reprend le niveau, ce qui permet d'essayer une autre route.</p></details>
+<details><summary>Combien y a-t-il de niveaux ?</summary><p>Douze boutons numérotés remplissent la première page du panneau des niveaux, et une flèche vers la droite feuillette la grille.</p></details>
+<details><summary>Est-ce que cela marche sur téléphone ?</summary><p>Oui. Le jeu est disposé en portrait pour ordinateur et mobile, et chaque coup est un geste du doigt ou un bouton de souris maintenu.</p></details>

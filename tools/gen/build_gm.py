@@ -366,6 +366,23 @@ SPECS = {
         control=("Tap or click", "لمس أو نقر", "Toucher ou clic"),
         control2=("Tap an arrow whose way out is clear", "المس سهماً طريقه إلى الحافة خالٍ", "Touchez une flèche dont la sortie est libre"),
     ),
+    "draw-the-path-puzzle": dict(
+        title="Draw The Path - Puzzle",
+        alt="draw the path puzzle",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://play.gamepix.com/draw-the-path-puzzle/embed?sid=99N79",
+        w=405, h=720,
+        poster=(405, 720),
+        fig=("Draw The Path - Puzzle level 1: a tall dark patterned board with a rounded LINES badge reading 1 at the top centre, the instruction Touch, hold, and swipe to draw a line in white under it, a pale ball at the upper left, a dotted trail running down and to the right, a white cup at the lower right, a cyan restart button in the top left corner and a cyan home button in the top right",
+             "Draw The Path - Puzzle المرحلة 1: لوح داكن طويل منقوش، في أعلاه ووسطه شارة مستديرة تقرأ LINES وتحتها 1، وتحتها التوجيه بالأبيض Touch, hold, and swipe to draw a line، وكرة شاحبة في أعلى اليسار، وأثر منقّط ينزل إلى اليمين، وكوب أبيض في أسفل اليمين، وزر إعادة سماوي في الركن الأعلى الأيسر وزر رئيسية سماوي في الأعلى الأيمن",
+             "Draw The Path - Puzzle niveau 1 : un plateau sombre et haut, à motifs, avec un badge arrondi LINES affichant 1 en haut au centre, l'instruction Touch, hold, and swipe to draw a line en blanc juste dessous, une bille pâle en haut à gauche, une traînée de points qui descend vers la droite, un gobelet blanc en bas à droite, un bouton de relance cyan dans le coin supérieur gauche et un bouton d'accueil cyan en haut à droite"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Press at the ball and drag the line towards the cup", "اضغط عند الكرة واسحب الخط نحو الكوب", "Appuyez sur la bille et faites glisser la ligne vers le gobelet"),
+    ),
 }
 
 def lang_of(lang):
