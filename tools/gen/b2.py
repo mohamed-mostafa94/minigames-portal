@@ -124,6 +124,7 @@ a{color:inherit;text-decoration:none}
 .b2-gbar .b2-r{margin-inline-start:auto;display:flex;gap:4px}
 .b2-gcard{margin:12px 12px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0E1013}
 .b2-gcard .stage{position:relative;top:auto;border:0;border-radius:0;box-shadow:none;background:#05060A;margin:0}
+.b2-gcard .stage .up-cue,.b2-gcard .stage .turn-cue{white-space:normal;padding-inline:56px;text-align:center;line-height:1.35}
 .b2-gcard .stage-bar{position:absolute;inset:0 0 auto 0;z-index:5;background:linear-gradient(180deg,rgba(4,5,7,.62),rgba(4,5,7,0));
  border:0;padding:8px 9px;justify-content:flex-end;gap:7px}
 .b2-gcard .stage-bar .chip,.b2-gcard .stage-bar .stage-title{display:none}
@@ -194,6 +195,9 @@ a{color:inherit;text-decoration:none}
  .b2-lead{padding:14px 24px 9px}
  .b2-lead p{font-size:13.5px}
  .b2-gcard{width:min(calc(100% - 48px), calc(72vh * var(--gcardr,1.4)));margin:16px auto 0}
+ .b2-gcard.b2-gcard-narrow{width:min(calc(100% - 48px), 560px)}
+ .b2-gcard.b2-gcard-narrow .stage{width:100%}
+ .b2-gcard.b2-gcard-narrow .stage-frame{max-width:calc((72vh - 56px) * var(--gcardr,1));margin-inline:auto}
  .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
  .b2-glede{padding:8px 24px 0;margin:0 auto}
  .b2-fx{grid-template-columns:repeat(5,minmax(0,1fr));margin:12px auto 0;max-width:70ch}
@@ -492,7 +496,8 @@ def build_game(lang, g):
     # --garr and --garp disagree between pages, --gposr matches the rendered frame on every page checked
     gm = re.search(r"--gposr:([0-9.]+)", stage) or re.search(r"--garr:([0-9.]+)", stage)
     style = ' style="--gcardr:%s"' % gm.group(1) if gm else ""
-    out.append('<div class="b2-gcard"%s>%s</div>' % (style, stage))
+    cls = "b2-gcard b2-gcard-narrow" if (gm and float(gm.group(1)) < 1) else "b2-gcard"
+    out.append('<div class="%s"%s>%s</div>' % (cls, style, stage))
     out.append('<div class="b2-gh">%s<div class="b2-k">%s</div></div>' % (h1, LABEL[cat][lang]))
     if lede:
         out.append(lede.replace('class="lede"', 'class="b2-glede"'))
