@@ -196,6 +196,7 @@ a{color:inherit;text-decoration:none}
  .b2-gcard.b2-gcard-cover .turn-cue,.b2-gcard.b2-gcard-cover .up-cue{background:none;border:0;padding:0;font-weight:400;font-size:15px;line-height:1.4;white-space:normal}
  .b2-gcard.b2-gcard-cover .stage-bar{position:absolute;inset-block-start:8px;inset-inline-end:8px;inset-inline-start:auto;inset-block-end:auto;background:none;width:auto}
  .b2-gcard.b2-gcard-cover::after{content:attr(data-name);font-size:14px;color:#8b93a1}
+ .b2-gcard.b2-all .stage-frame{max-width:none!important;aspect-ratio:auto!important;height:calc(100dvh - 150px);width:calc((100dvh - 150px) * 1.7778)}
 }
 @media(min-width:760px){
  .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
@@ -605,8 +606,10 @@ def build_game(lang, g):
     gm = re.search(r"--gposr:([0-9.]+)", stage) or re.search(r"--garr:([0-9.]+)", stage)
     style = ' style="--gcardr:%s"' % gm.group(1) if gm else ""
     cls = "b2-gcard b2-gcard-narrow" if (gm and float(gm.group(1)) < 1) else "b2-gcard"
+    if g["slug"] in CUE_LIES:
+        cls += " b2-all"
     # a capped frame under 200px wide is not a playable size on a landscape screen: show the cover instead
-    if gm and float(gm.group(1)) < 0.889:
+    if gm and float(gm.group(1)) < 0.889 and g["slug"] not in CUE_LIES:
         name = re.search(r'class="poster" id="poster" aria-label="([^"]+)"', stage)
         if name:
             cls += " b2-gcard-cover"
