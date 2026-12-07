@@ -173,6 +173,7 @@ def build(slug, lang, dry=False):
     once(r"--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+", geom, "geometry")
     land = pw > ph
     once(r'class="stage stage-(?:port|land)"', 'class="stage stage-%s"' % ("land" if land else "port"), "stage class")
+    once(r'(<span class="chip">)[^<]*(</span>)', lambda m: m.group(1) + spec["category"][LANGS.index(lang)] + m.group(2), "stage chip")
     # the embed
     pp = "../../../play-ext" if lang in ("ar", "fr") else "../../play-ext"
     src = ("%s/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1"
