@@ -236,3 +236,20 @@ credential; the push credential belongs to the person, not to the repository. So
 handover is three logins and one token, in the owner's hands, with two-factor on the
 accounts that offer it. Without them the site keeps serving, but nothing can be rebuilt,
 changed or redeployed by anyone.
+
+## Naming what is deployed
+
+The `build` tag on a page names the CONTENT commit, and `tools/gen/stamp_build.py`
+writes it. A push that edits pages by hand does not move the tag, so the host can
+serve new pages under an old tag: on 8 December 2026 the new game-frame script went
+live while every page still said `4a86a4be2b`. The tag check alone would have called
+that "no change".
+
+The sequence that keeps the tag honest: commit the content, run
+`python3 tools/gen/stamp_build.py <content sha>`, then `git commit --amend` and push
+with `--force-with-lease`. The deploy commit's tree is the content plus the tag, and
+the tag names the commit whose pages are served. `deploy.zip` stays untracked; the
+rollback artifact is rebuilt from the tracked file list when it is needed.
+
+A docs-only commit after the deploy (this file) does not change a page, so the tag
+stays correct.
