@@ -538,6 +538,17 @@ def build_all(lang):
     write_out(path, "".join(out))
 
 
+# The "turn your phone upright" cue is a static line, and it is wrong on any game the GamePix feed
+# marks orientation "all": those reflow and fill the frame in both orientations, so nothing needs
+# turning. Checked against https://feeds.gamepix.com/v2/json?sid=99N79 (17,984 items, 7 Dec 2026):
+# of the 73 cue-carrying pages that are GamePix games, these 10 are marked "all"; the other 63 are
+# portrait (60) or landscape (3), where the pillar-boxing or letterboxing is real.
+CUE_LIES = {
+    "connect-3", "everything-forge", "gravity-merge", "laser-maze", "merge-dragons",
+    "nut-sort-color-puzzle-game", "pour-coffee", "puzzle-drive", "vinyl-sort", "watermelon-merging",
+}
+
+
 def build_game(lang, g):
     path = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}[lang] % g["slug"]
     s = read_src(path)
@@ -553,6 +564,8 @@ def build_game(lang, g):
     stage_at = s.index('<div class="stage')
     aside_at = s.index('<aside class="side">')
     stage = s[stage_at:aside_at]
+    if g["slug"] in CUE_LIES:
+        stage = re.sub(r'\s*<p class="up-cue"[^>]*>.*?</p>', '', stage, count=1, flags=re.S)
     aside = s[aside_at:s.index("</aside>") + len("</aside>")]
     article_at = s.index('<div class="article">')
     foot_at = s.index('<footer class="foot">')
