@@ -328,18 +328,35 @@ def device_issues(slug, lang, s):
         if outside:
             bad.append("%s: prose names %s, the Platform row does not (%r)"
                        % (rel, ",".join(sorted(outside)), sent[:110]))
-        if not has_ctrl and any(w in low for w in INPUT_PROSE[lang]):
-            bad.append("%s: input claim with no Controls row (%r)" % (rel, sent[:110]))
     src = allowance_sources(slug)
     for t in row_tokens:
         kind = src.get(("platform", t))
         if t not in rec_p or kind not in ("tested", "publisher"):
             bad.append("%s: Platform row claims %r with nothing behind it" % (rel, t))
+    return bad
+
+
+def controls_issues(slug, lang, s):
+    """Controls rows and input sentences. Reported as a count, not chased as a promise:
+    a controls hint costs a player a few seconds if it is off, a device claim costs the visit."""
+    bad = []
+    rel = LANGS[lang] + "/" + slug + "/index.html"
+    rec_c, rec_p = allowance(slug)
+    if rec_c is None:
+        return []
+    src = allowance_sources(slug)
     ctrl = re.findall(r'<div class="ctrl"><span>[^<]*</span><span>(.*?)</span></div>', s)
     for t in tokens(" ".join(ctrl), CONTROL_WORDS):
         kind = src.get(("controls", t))
         if t not in rec_c or kind not in ("tested", "publisher"):
             bad.append("%s: Controls row claims %r with nothing behind it" % (rel, t))
+    if 'class="ctrl"' not in s:
+        for sent in prose_sentences(s):
+            low = sent.lower()
+            if any(n in low for n in NEGATIONS):
+                continue
+            if any(w in low for w in INPUT_PROSE[lang]):
+                bad.append("%s: input sentence with no Controls row (%r)" % (rel, sent[:110]))
     return bad
 
 
@@ -384,7 +401,19 @@ def device_report(write=False):
     grew = sorted(r for r in live if r in base and live[r] > base[r])
     gone = sorted(r for r in base if r not in live)
     smaller = sorted(r for r in base if r in live and live[r] < base[r])
+    ctrl_pages, ctrl_claims = 0, 0
+    for slug in live_slugs():
+        for lang in LANGS:
+            q = ROOT / LANGS[lang] / slug / "index.html"
+            if not q.exists():
+                continue
+            n = len(controls_issues(slug, lang, q.read_text(encoding="utf-8")))
+            if n:
+                ctrl_pages += 1
+                ctrl_claims += n
     print("device claims: %d pages / %d claims with no record behind them" % (len(live), sum(live.values())))
+    print("controls rows with no source: %d pages / %d rows (reported, not chased)"
+          % (ctrl_pages, ctrl_claims))
     print("baseline:      %d pages / %d claims (%d pages cleared, %d carry fewer)"
           % (len(base), sum(base.values()), len(gone), len(smaller)))
     if new:

@@ -855,9 +855,7 @@ def build(slug, lang, dry=False):
     once(r'(<iframe id="gameFrame"[^>]*?title=")[^"]*(")', lambda m: m.group(1) + spec["title"] + m.group(2), "frame title")
     # copy blocks
     once(r'(<p class="lede">).*?(</p>)', lambda m: m.group(1) + p["LEDE"] + m.group(2), "lede")
-    dev = device_sentence(rec, li)
-    if dev:
-        once(r'(<p class="lede">.*?</p>)', lambda m: m.group(1) + '\n    <p class="devline">' + dev + '</p>', "device sentence")
+    # one claim, one place: the Platform row carries the device, so no sentence repeats it here
     if '<p class="altnames">' in s:
         raise SystemExit(f"{slug}:{lang}: the raw altnames line is back in the template; it is not page content")
     once(r'<div class="article">.*?\n</div>', '<div class="article">\n' + p["ARTICLE"] + '\n</div>', "article")

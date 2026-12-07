@@ -13,48 +13,48 @@
 2048	finger, arrows	mobile, desktop	phone	portrait	play test 2026-12-07: touch moved the game, landscape played	finger=tested:2026-12-07; arrows=publisher:the game's own help	mobile=tested:2026-12-07; desktop=publisher:the game's own help
 2048-x2-merge-blocks		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 arrow-escape-maze-puzzle	mouse,finger	mobile,desktop	phone	landscape	reviewer A, 7 Dec	mouse=tested:reviewer A, 7 Dec; finger=tested:reviewer A, 7 Dec	mobile=tested:reviewer A, 7 Dec; desktop=tested:reviewer A, 7 Dec
-ball-sort-puzzle-game		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+ball-sort-puzzle-game	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 basket-champs		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 basketball-stars		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-beach-bowling-3d		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+beach-bowling-3d	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 blocks	finger, arrows	mobile, desktop	phone	portrait	play test 2026-12-07: touch moved the game, landscape played	finger=tested:2026-12-07; arrows=publisher:the game's own help	mobile=tested:2026-12-07; desktop=publisher:the game's own help
 bouncy-dunk		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 breakit		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-bricks-breaker-deluxe		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+bricks-breaker-deluxe	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 buba-jumpe		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 bubble-shooter-pop		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 bus-parking-out		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 card-sequence		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 checkers-legend		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 colony-flow			phone	portrait	untested		
-color-blast		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-color-blocks		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-colored-water-and-pin		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+color-blast	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+color-blocks	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+colored-water-and-pin	finger, mouse	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description; mouse=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 connect-3		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 cubica		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 cut-the-rope		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 cut-the-rope-experiments		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 cut-the-rope-magic		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 daruma-matching		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-dd-blocky		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+dd-blocky	finger, mouse	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description; mouse=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 dispatch-panic		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 domino-legend		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-drag-racing-club		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+drag-racing-club	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 draw-save-puzzle		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 draw-the-path-puzzle		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 drop-planets		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 drop-the-number-merge-game		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 duckling-rush-io			phone	portrait	untested		
 epic-duck		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-erase-the-extra-part	mouse,finger	mobile,desktop	phone	landscape	recorded in the allowance file before this column existed		
+erase-the-extra-part	mouse,finger	mobile,desktop	phone	landscape	unknown: the row was written before sources were recorded, and nobody remembers writing it		
 everything-forge		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-explainable-minesweeper		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+explainable-minesweeper	mouse	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	mouse=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 faily-skater		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-falling-fruits		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+falling-fruits	finger, arrows	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description; arrows=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 fidget-spinner-mania		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 fit-cats		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 flip-match		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-foot-chinko		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+foot-chinko	mouse	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	mouse=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 football-heads		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 football-masters		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 football-panda		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
@@ -70,24 +70,24 @@ helix-blitz		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, des
 house-design-match-3	mouse,finger	mobile,desktop	phone	landscape	reviewer A, 7 Dec	mouse=tested:reviewer A, 7 Dec; finger=tested:reviewer A, 7 Dec	mobile=tested:reviewer A, 7 Dec; desktop=tested:reviewer A, 7 Dec
 hungry-sheep		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 ice-ball-run		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-icy-purple-head		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+icy-purple-head	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 idle-gold-miner		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-jelly-mix-up		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+jelly-mix-up	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 jewel-aquarium		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 jewel-blocks	finger	mobile,tablet	phone	portrait	touch harness 12-07	finger=tested:touch harness 12-07	mobile=tested:touch harness 12-07; tablet=tested:touch harness 12-07
 jewel-legend		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 just-bubbles		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 just-golf		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-kaiten-sushi		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+kaiten-sushi	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 kobadoo-flags		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 kobadoo-shapes		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 laser-maze		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 lipuzz-water-sort-puzzle		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 match-4		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-merge-3d-match-3-balloons		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-merge-dragons		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-merge-for-renovation		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-microplastics-feeding		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+merge-3d-match-3-balloons	mouse	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	mouse=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+merge-dragons	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+merge-for-renovation	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+microplastics-feeding	finger, mouse	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description; mouse=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 minesweeper		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 monster-go		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 moto-maniac-2		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
@@ -95,33 +95,33 @@ moto-x3m-spooky-land		mobile, desktop	phone	portrait	gamepix listing (mobileFrie
 my-parking-lot		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 nest-quest		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 number-sum		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-nut-sort-color-puzzle-game		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+nut-sort-color-puzzle-game	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 nuts-bolts-wood-screw-puzzle		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 ocean-crash	finger	mobile,tablet	phone	portrait	touch harness 12-27	finger=tested:touch harness 12-27	mobile=tested:touch harness 12-27; tablet=tested:touch harness 12-27
-pack-the-van		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+pack-the-van	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 paco-paco		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 penalty-shooters		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 penguin-splash		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-petdoku		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+petdoku	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 planet-escape		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 poly-art		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 portal		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 pour-coffee		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 princess-rescue-fruit-connect	finger	mobile,tablet	phone	portrait	touch harness 12-07	finger=tested:touch harness 12-07	mobile=tested:touch harness 12-07; tablet=tested:touch harness 12-07
 prism-match-3d		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-pudding-monsters		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+pudding-monsters	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 puzzle-drive		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-puzzlebot		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+puzzlebot	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 pyramid-solitaire-classic		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 ran-and-jump-jambo-runner		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 roll-this-ball		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 rolling-donut		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 rope-bowing-puzzle		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-rotative-pipes-puzzle		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+rotative-pipes-puzzle	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 saguaro		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 sands-of-anubis			phone	portrait	untested		
-save-the-planet		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-scampurr	mouse,finger	mobile,desktop	phone	landscape	recorded in the allowance file before this column existed		
+save-the-planet	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+scampurr	mouse,finger	mobile,desktop	phone	landscape	unknown: the row was written before sources were recorded, and nobody remembers writing it		
 screw-drop-match		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 size-up		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 slope-racing-3d		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
@@ -131,15 +131,15 @@ solitaire-master		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly
 solitaire-tripeaks-harvest		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 solitaire-zero-21		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 speed-pool-king		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-spin-unlock	mouse,finger	mobile,desktop	phone	landscape	recorded in the allowance file before this column existed		
+spin-unlock	mouse,finger	mobile,desktop	phone	landscape	unknown: the row was written before sources were recorded, and nobody remembers writing it		
 spooky-merge		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-street-ball-jam		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+street-ball-jam	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 sudoku		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 super-candy-jewels	finger,mouse	mobile,tablet,desktop	phone	portrait	touch harness 12-07	finger=tested:touch harness 12-07; mouse=tested:touch harness 12-07	mobile=tested:touch harness 12-07; tablet=tested:touch harness 12-07; desktop=tested:touch harness 12-07
-super-chains		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+super-chains	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 super-watermelon		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 sweet-candy-mania		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-swipy-basketball		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+swipy-basketball	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 tennis-open-2020		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 tentrix		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 the-lost-city-puzzle-match-3		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
@@ -148,8 +148,8 @@ tiny-tomb	keyboard,arrows	desktop	computer	portrait	touch harness 12-27	keyboard
 triangle-way		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 underwater	finger	mobile,tablet	phone	landscape	touch harness 12-23	finger=tested:touch harness 12-23	mobile=tested:touch harness 12-23; tablet=tested:touch harness 12-23
 vegan-quest		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-vinyl-sort		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-water-sort-puzzle		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
-watermelon-merging		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+vinyl-sort	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+water-sort-puzzle	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
+watermelon-merging	finger	mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)	finger=publisher:gamepix description	mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 world-cup-flag-match		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
 yarn-untangled		mobile, desktop	phone	portrait	gamepix listing (mobileFriendly, desktopFriendly)		mobile=publisher:gamepix listing; desktop=publisher:gamepix listing
