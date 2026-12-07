@@ -556,6 +556,31 @@ def parse_copy(slug, lang):
             raise SystemExit(f"{p}: missing =={need}")
     return parts
 
+def allowance_caption(slug):
+    """What the stage card may promise: the allowance file decides, not the copy."""
+    f = ROOT / "tools" / "gen" / "control-allowance.tsv"
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if parts[0] == slug:
+            return parts[3].strip() if len(parts) > 3 else "phone"
+    return "phone"
+
+CAPTION = {
+    "en": "Free • No download • Runs in the browser on a computer",
+    "ar": "مجانية • بدون تحميل • تعمل في المتصفّح على حاسب",
+    "fr": "Gratuit • Sans téléchargement • Se joue dans le navigateur sur ordinateur",
+}
+NEEDS = {
+    "en": "Needs a keyboard - play this one on a computer.",
+    "ar": "تحتاج لوحة مفاتيح - العبها على حاسب.",
+    "fr": "Nécessite un clavier - à jouer sur ordinateur.",
+}
+PLAYREQ_CSS = ('.poster .play-req{position:relative;z-index:1;font-size:12.5px;font-weight:700;'
+               'color:#ffd9a0;background:rgba(255,202,40,.16);border:1px solid rgba(255,202,40,.5);'
+               'border-radius:999px;padding:5px 12px;margin:0 10px;text-align:center;max-width:92%}')
+
 def build(slug, lang, dry=False):
     spec = SPECS[slug]
     p = parse_copy(slug, lang)
@@ -620,6 +645,14 @@ def build(slug, lang, dry=False):
     once(r"--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+", geom, "geometry")
     land = pw > ph
     once(r'class="stage stage-(?:port|land)"', 'class="stage stage-%s"' % ("land" if land else "port"), "stage class")
+    # a game the allowance says needs a computer must say so before the tap, not after it
+    if allowance_caption(slug) == "computer":
+        once(r'<span class="play-sub">[^<]*</span>',
+             '<span class="play-sub">%s</span>' % CAPTION[lang], "stage caption")
+        once(r'<span class="play-circle">',
+             '<span class="play-req">%s</span>\n        <span class="play-circle">' % NEEDS[lang],
+             "stage requirement line")
+        once(r'</style>', PLAYREQ_CSS + '</style>', "play-req css")
     once(r'(<span class="chip">)[^<]*(</span>)', lambda m: m.group(1) + spec["category"][LANGS.index(lang)] + m.group(2), "stage chip")
     if spec.get("crumb_href"):
         # only the crumb inside the breadcrumb nav; the header and footer carry category links too

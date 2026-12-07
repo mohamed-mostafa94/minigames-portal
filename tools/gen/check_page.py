@@ -180,6 +180,22 @@ def cross_lang(slug):
         if not ctrl or not plat:
             bad.append("%s: could not read the Controls or Platform line" % rel)
             continue
+        cap = "phone"
+        for line in (ROOT / "tools" / "gen" / "control-allowance.tsv").read_text(encoding="utf-8").splitlines():
+            if line and not line.startswith("#") and line.split("\t")[0] == slug:
+                parts = line.split("\t")
+                cap = parts[3].strip() if len(parts) > 3 else "phone"
+        has_req = 'class="play-req"' in s
+        sub = re.search(r'<span class="play-sub">([^<]*)</span>', s)
+        sub_text = sub.group(1) if sub else ""
+        if cap == "computer":
+            if not has_req:
+                bad.append("%s: allowance says computer but the stage card carries no keyboard requirement" % rel)
+            if any(w in sub_text for w in ("right here", "مباشرة", "directement")):
+                bad.append("%s: allowance says computer but the caption still says it plays right here" % rel)
+        else:
+            if has_req:
+                bad.append("%s: allowance says phone but the stage card asks for a keyboard" % rel)
         for t in tokens(" ".join(ctrl), CONTROL_WORDS) - allow_c:
             bad.append("%s: Controls claims %r, which the verdict file does not allow (%s)"
                        % (rel, t, ",".join(sorted(allow_c))))

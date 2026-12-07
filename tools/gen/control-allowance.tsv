@@ -2,9 +2,10 @@
 # slug	controls	platform
 # controls tokens: finger, mouse, arrows, keyboard
 # platform tokens: mobile, tablet, desktop
-jewel-blocks	finger	mobile,tablet
-super-candy-jewels	finger,mouse	mobile,tablet,desktop
-princess-rescue-fruit-connect	finger	mobile,tablet
-underwater	finger	mobile,tablet
-ocean-crash	finger	mobile,tablet
-tiny-tomb	keyboard,arrows	desktop
+# 4th column: caption - phone (the stage card says plays right here) or computer (it says so and asks for a keyboard)
+jewel-blocks	finger	mobile,tablet	phone
+super-candy-jewels	finger,mouse	mobile,tablet,desktop	phone
+princess-rescue-fruit-connect	finger	mobile,tablet	phone
+underwater	finger	mobile,tablet	phone
+ocean-crash	finger	mobile,tablet	phone
+tiny-tomb	keyboard,arrows	desktop	computer
