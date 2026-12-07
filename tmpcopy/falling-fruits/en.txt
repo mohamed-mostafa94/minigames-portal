@@ -1,0 +1,71 @@
+==TITLE
+Falling Fruits: Play Free Online
+==DESC
+Play Falling Fruits free in your browser, no download. Slide the fruit tiles, merge the matching ones into bigger fruit, and keep the board from filling up.
+==LEDE
+Fruit tiles on a dark green grid, a new one waiting in the fence above, and a multiplier on the edge of the HUD. Slide, combine, and keep the board from filling.
+==ALT
+falling fruits
+==ARTICLE
+<h2 class="sec">What Falling Fruits is</h2>
+<p>A merging puzzle on a grid of fruit tiles. Matching fruits combine into a bigger fruit, and the board fills as you play, so space is the thing you are managing.</p>
+<p>The publisher describes it as combining matching fruit tiles for higher scores, sliding them on a grid as tiles descend, with the challenge in continually merging while keeping the board from filling up.</p>
+<p>It is a Construct 3 build, it plays in the browser on desktop and mobile, and the play area is portrait.</p>
+
+<h2 class="sec">The screen in the frame</h2>
+<p>A wooden HUD runs across the top. In the left corner a round badge reads x2 with a green arrow over it. Beside it sit a star with 12, a trophy with 0, a timer reading 9:41, and a green home button.</p>
+<p>Under the middle of the HUD, a single red fruit tile marked 8 sits inside a little wooden fence. Below it is the board: a dark green checkerboard five columns wide, with a sawtooth wooden edge across its top.</p>
+<p>The bottom of the board holds four tiles. An orange fruit marked 4 on the left, a red apple marked 8 above the middle, and two red apples marked 2 along the bottom row.</p>
+
+<h2 class="sec">The tiles</h2>
+<p>Every tile is a fruit with a number on it, and the number is its rank. The frame has a 4, an 8 and two 2s, so the board is holding three ranks at once.</p>
+<p>Equal ranks are what combine. The two 2s along the bottom are the pair in front of you in this frame, and the 4 beside them is what they become.</p>
+<p>Fruit and number move together, so a glance at the artwork is enough: the orange fruit is the 4, the red apples carry 8 and 2.</p>
+
+<h2 class="sec">How a move works</h2>
+<p>A move is a slide. The board answers as a whole, and tiles travel until something stops them, which is what brings matching fruits together.</p>
+<p>Nothing can be picked up and put down, and there is no button to press. The slide is the whole input, and where the tiles end up is the whole result.</p>
+
+<h2 class="sec">The x2 badge</h2>
+<p>The round badge in the top left corner reads x2, and it is the multiplier on what a merge is worth. It sits on the edge of the HUD, apart from the counters, so it is the first thing the eye lands on.</p>
+<p>A doubled merge is the difference between a board that scores and a board that survives, which is why the badge is worth watching while you play rather than after.</p>
+
+<h2 class="sec">Score and counters</h2>
+<p>The star counter reads 12 in the frame and it is the score, climbing as merges land. The trophy beside it reads 0, and the timer reads 9:41.</p>
+<p>Three counters and a multiplier is all the HUD carries, which keeps the board itself clear. Everything that matters to a move is on the grid.</p>
+
+<h2 class="sec">Keeping the board from filling</h2>
+<p>The board is five columns wide and the tiles keep arriving, so a slide that merges nothing still spends space. That is the pressure the publisher describes: keep merging, or the grid closes.</p>
+<p>The obvious slide is usually the one that merges the pair in front of you. The better slide is often the one that leaves room for what comes next, which is the part that takes a few runs to feel.</p>
+
+<h2 class="sec">Reading the board</h2>
+<p>Work from the bottom. Tiles gather there first, and a row of mismatched numbers along the bottom is the hardest thing to clear later.</p>
+<p>Keep the big fruit in a corner. A high tile in the middle of the grid splits the board into two halves that cannot reach each other.</p>
+<p>Look at the fence before you slide. The tile above the board is the next one in play, and a slide that leaves a partner for it is worth more than one that does not.</p>
+
+<h2 class="sec">Portrait and touch</h2>
+<p>The board is a tall grid and the HUD sits above it rather than beside it, so the play area fits a phone held upright.</p>
+<p>A move is a swipe, with nothing to aim at, which makes it a game you can play one-handed in short bursts.</p>
+
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who likes a merging puzzle with a clock on it. The rules take one move to learn and the board keeps offering a slightly better slide than the one you just made.</p>
+<p>It also suits a short session: a run lasts as long as the grid stays open, and the score is there to beat next time. The board is small enough that a full grid arrives quickly, so a first run is a short one and a good run is the one that keeps the bottom row tidy.</p>
+<h2 class="sec">The home button</h2>
+<p>The green button on the right of the HUD is the way out of a run and back to the game's own screens. It sits at the end of the bar, away from the counters, so it is not something a thumb finds by accident.</p>
+
+<h2 class="sec">A run in practice</h2>
+<p>Take the frame as a starting position. Two 2s sit along the bottom row with a gap between them, so a slide to the left brings them together and leaves a 4 where the pair was.</p>
+<p>The 4 that was already on the board is now a partner for it, and the 8 above the middle is the next rank up. That is the shape of every good move: the merge you make is the setup for the next one.</p>
+<p>The tile in the fence is the one that lands after the slide, so the move you pick also decides where the new fruit has room to sit.</p>
+
+<h2 class="sec">The five-column grid</h2>
+<p>Five columns is narrow. A grid this size fills quickly, and each rank you keep on the board takes a column that a merge could have used.</p>
+<p>It also means the board is readable. There are only so many tiles in play at once, and the whole position can be taken in without counting.</p>
+
+==FAQ
+<details><summary>When does a run end?</summary><p>The publisher puts the challenge in keeping the board from filling up, so a grid with no room left is what ends a run.</p></details>
+<details><summary>Is Falling Fruits free?</summary><p>Yes. It plays here in the browser with nothing to download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Slide the fruit tiles on the grid so that matching fruits meet and combine into a bigger fruit. The publisher's description puts the challenge in merging continually while keeping the board from filling up.</p></details>
+<details><summary>What do the counters mean?</summary><p>The star is the score, reading 12 in the frame. The trophy reads 0 and the timer reads 9:41. The round badge on the left reads x2 and doubles what a merge is worth.</p></details>
+<details><summary>What is the tile in the wooden fence?</summary><p>A single red tile marked 8, held above the board in the frame. It is the next fruit in play.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The board is a portrait grid and every move is a swipe, on desktop or mobile.</p></details>

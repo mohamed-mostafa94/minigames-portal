@@ -417,6 +417,23 @@ SPECS = {
         control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
         control2=("Drag an item onto an identical one to merge the pair into the next level", "اسحب قطعة فوق قطعة مماثلة ليتحوّل الزوج إلى المستوى التالي", "Faites glisser un objet sur un objet identique pour passer au niveau suivant"),
     ),
+    "falling-fruits": dict(
+        title="Falling Fruits",
+        alt="falling fruits",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://play.gamepix.com/falling-fruits/embed?sid=99N79",
+        w=405, h=720,
+        poster=(405, 720),
+        fig=("Falling Fruits mid-play: a wooden HUD across the top with a round x2 badge and a green arrow in the left corner, a star reading 12, a trophy reading 0, a timer reading 9:41 and a green home button, a single red tile marked 8 held in a small wooden fence under the middle of the HUD, and a dark green five-column checkerboard below it holding an orange 4, a red 8 and two red 2s along the bottom",
+             "Falling Fruits أثناء اللعب: شريط خشبي في الأعلى بشارة مستديرة تقرأ x2 وسهم أخضر في الزاوية اليسرى، ونجمة تحمل 12 وكأس يحمل 0 ومؤقّت يعرض 9:41 وزر بيت أخضر، وبلاطة حمراء واحدة تحمل 8 داخل سور خشبي صغير تحت منتصف الشريط، وتحتها رقعة شطرنج خضراء داكنة بخمسة أعمدة تحمل فاكهة برتقالية 4 وتفاحة حمراء 8 وتفاحتين حمراوين 2 على الصف السفلي",
+             "Falling Fruits en pleine partie : une barre en bois en haut avec un badge rond x2 et une flèche verte dans le coin gauche, une étoile affichant 12, un trophée affichant 0, un chronomètre affichant 9:41 et un bouton maison vert, une seule tuile rouge marquée 8 tenue dans une petite barrière en bois sous le milieu de la barre, et un damier vert sombre à cinq colonnes tenant un 4 orange, un 8 rouge et deux 2 rouges sur la ligne du bas"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Swipe to slide the fruit tiles and bring matching fruits together", "اسحب لتحريك بلاطات الفواكه وتقريب المتشابهة من بعضها", "Glissez pour déplacer les tuiles et rapprocher les fruits identiques"),
+    ),
 }
 
 def lang_of(lang):

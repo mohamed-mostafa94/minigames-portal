@@ -1,0 +1,71 @@
+==TITLE
+Falling Fruits : jouer gratuitement en ligne
+==DESC
+Jouez à Falling Fruits gratuitement dans votre navigateur, sans téléchargement. Faites glisser les tuiles de fruits, fusionnez les identiques et empêchez le plateau de se remplir.
+==LEDE
+Des tuiles de fruits sur une grille vert sombre, une tuile qui attend dans la barrière au-dessus, et un multiplicateur sur le bord de l'affichage. Glissez, fusionnez, et gardez de la place.
+==ALT
+falling fruits
+==ARTICLE
+<h2 class="sec">Ce qu'est Falling Fruits</h2>
+<p>Un puzzle de fusion sur une grille de tuiles de fruits. Les fruits identiques se combinent en un fruit plus gros, et le plateau se remplit au fil du jeu : la place est donc la ressource à gérer.</p>
+<p>La fiche du jeu parle de combiner des tuiles de fruits identiques pour marquer plus de points, en les faisant glisser sur une grille à mesure que les tuiles descendent, la difficulté étant de fusionner sans arrêt tout en empêchant le plateau de se remplir.</p>
+<p>C'est un jeu construit avec Construct 3, il se joue dans le navigateur sur ordinateur et sur mobile, et la zone de jeu est en portrait.</p>
+
+<h2 class="sec">L'écran sur l'image</h2>
+<p>Une barre en bois traverse le haut. Dans le coin gauche, un badge rond affiche x2 avec une flèche verte au-dessus. À côté se tiennent une étoile avec 12, un trophée avec 0, un chronomètre affichant 9:41 et un bouton maison vert.</p>
+<p>Sous le milieu de la barre, une seule tuile rouge marquée 8 est posée dans une petite barrière en bois. En dessous vient le plateau : un damier vert sombre large de cinq colonnes, avec un bord en bois dentelé sur sa partie haute.</p>
+<p>Le bas du plateau porte quatre tuiles. Un fruit orange marqué 4 à gauche, une pomme rouge marquée 8 au-dessus du milieu, et deux pommes rouges marquées 2 sur la ligne du bas.</p>
+
+<h2 class="sec">Les tuiles</h2>
+<p>Chaque tuile est un fruit avec un nombre, et ce nombre est son rang. L'image montre un 4, un 8 et deux 2 : le plateau tient donc trois rangs à la fois.</p>
+<p>Ce sont les rangs égaux qui se combinent. Les deux 2 du bas sont la paire du moment sur cette image, et le 4 à côté est ce qu'ils deviennent.</p>
+<p>Fruit et nombre vont ensemble, donc un coup d'œil au dessin suffit : le fruit orange est le 4, les pommes rouges portent 8 et 2.</p>
+
+<h2 class="sec">Comment se joue un coup</h2>
+<p>Un coup est un glissement. Le plateau répond d'un bloc, et les tuiles avancent jusqu'à ce que quelque chose les arrête, ce qui amène les fruits identiques l'un vers l'autre.</p>
+<p>Rien ne se prend et ne se pose, et il n'y a aucun bouton à presser. Le glissement est toute l'entrée, et la position finale des tuiles est tout le résultat.</p>
+
+<h2 class="sec">Le badge x2</h2>
+<p>Le badge rond du coin supérieur gauche affiche x2, et c'est le multiplicateur appliqué à ce que rapporte une fusion. Il se tient sur le bord de la barre, à l'écart des compteurs, donc l'œil y tombe en premier.</p>
+<p>Une fusion doublée fait la différence entre un plateau qui marque et un plateau qui survit, et c'est pourquoi le badge se surveille pendant la partie plutôt qu'après.</p>
+
+<h2 class="sec">Score et compteurs</h2>
+<p>Le compteur à étoile affiche 12 sur l'image et c'est le score, qui monte à chaque fusion. Le trophée à côté affiche 0, et le chronomètre affiche 9:41.</p>
+<p>Trois compteurs et un multiplicateur, c'est tout ce que porte la barre, ce qui laisse le plateau dégagé. Tout ce qui compte pour un coup est sur la grille.</p>
+
+<h2 class="sec">Empêcher le plateau de se remplir</h2>
+<p>Le plateau fait cinq colonnes et les tuiles continuent d'arriver : un glissement qui ne fusionne rien coûte quand même de la place. C'est la pression que décrit la fiche du jeu : fusionner sans arrêt, sinon la grille se ferme.</p>
+<p>Le glissement évident est celui qui fusionne la paire devant soi. Le meilleur glissement est souvent celui qui laisse de la place pour la suite, et c'est la partie qui demande quelques parties pour se sentir.</p>
+
+<h2 class="sec">Lire le plateau</h2>
+<p>Travaillez par le bas. Les tuiles s'y accumulent d'abord, et une ligne de nombres disparates en bas est ce qui se nettoie le plus mal ensuite.</p>
+<p>Gardez le gros fruit dans un coin. Une tuile haute au milieu de la grille coupe le plateau en deux moitiés qui ne peuvent plus se rejoindre.</p>
+<p>Regardez la barrière avant de glisser. La tuile au-dessus du plateau est la prochaine en jeu, et un glissement qui lui prépare un partenaire vaut mieux qu'un glissement qui ne le fait pas.</p>
+
+<h2 class="sec">Portrait et tactile</h2>
+<p>Le plateau est une grille haute et la barre se tient au-dessus plutôt qu'à côté, donc la zone de jeu tient sur un téléphone tenu droit.</p>
+<p>Un coup est un glissement, sans rien à viser, ce qui en fait un jeu qui se joue d'une main par petites sessions.</p>
+
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime un puzzle de fusion avec un chronomètre. Les règles s'apprennent en un coup et le plateau propose toujours un glissement un peu meilleur que celui qu'on vient de faire.</p>
+<p>Cela convient aussi à une courte session : une partie dure tant que la grille reste ouverte, et le score est là pour être battu la fois suivante.</p>
+<h2 class="sec">Le bouton maison</h2>
+<p>Le bouton vert à droite de la barre est la sortie d'une partie, vers les écrans du jeu. Il se tient au bout de la barre, loin des compteurs, donc un pouce ne le trouve pas par accident.</p>
+
+<h2 class="sec">Une partie en pratique</h2>
+<p>Prenez l'image comme position de départ. Deux 2 occupent la ligne du bas avec un vide entre eux : un glissement vers la gauche les réunit et laisse un 4 à la place du couple.</p>
+<p>Le 4 déjà présent devient alors son partenaire, et le 8 au-dessus du milieu est le rang suivant. C'est la forme de tout bon coup : la fusion qu'on fait prépare la suivante.</p>
+<p>La tuile de la barrière est celle qui descend après le glissement, donc le coup choisi décide aussi de la place que le nouveau fruit trouvera.</p>
+
+<h2 class="sec">La grille à cinq colonnes</h2>
+<p>Cinq colonnes, c'est étroit. Une grille de cette taille se remplit vite, et chaque rang gardé sur le plateau prend une colonne qu'une fusion aurait pu utiliser.</p>
+<p>Cela la rend aussi lisible. Il n'y a qu'un nombre limité de tuiles en jeu à la fois, et la position entière se lit sans compter.</p>
+
+==FAQ
+<details><summary>Quand une partie se termine-t-elle ?</summary><p>La fiche du jeu place la difficulté dans le fait d'empêcher le plateau de se remplir : une grille sans place libre est ce qui met fin à une partie.</p></details>
+<details><summary>Falling Fruits est-il gratuit ?</summary><p>Oui. Il se joue ici dans le navigateur, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Faites glisser les tuiles de fruits sur la grille pour que les fruits identiques se rencontrent et se combinent en un fruit plus gros. La fiche du jeu place la difficulté dans la fusion continue, tout en empêchant le plateau de se remplir.</p></details>
+<details><summary>Que signifient les compteurs ?</summary><p>L'étoile est le score, qui affiche 12 sur l'image. Le trophée affiche 0 et le chronomètre 9:41. Le badge rond de gauche affiche x2 et double ce que rapporte une fusion.</p></details>
+<details><summary>Qu'est-ce que la tuile dans la barrière en bois ?</summary><p>Une seule tuile rouge marquée 8, tenue au-dessus du plateau sur l'image. C'est le prochain fruit en jeu.</p></details>
+<details><summary>Le jeu fonctionne-t-il sur téléphone ?</summary><p>Oui. Le plateau est une grille en portrait et chaque coup est un glissement, sur ordinateur comme sur mobile.</p></details>
