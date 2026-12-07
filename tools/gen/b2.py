@@ -329,14 +329,14 @@ def card(g, lang, eager=False):
     lng = " long" if len(g["name"][lang]) > 26 else ""
     nm = esc(g["name"][lang])
     if eager:
-        img = ('<img src="/assets/icons/%s-240.webp" srcset="/assets/icons/%s-120.webp 120w, '
-               '/assets/icons/%s-240.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
+        img = ('<img src="/assets/icons/%s-240.v2.webp" srcset="/assets/icons/%s-120.v2.webp 120w, '
+               '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
                'width="240" height="240" loading="eager" fetchpriority="high" decoding="async">'
                % (g["slug"], g["slug"], g["slug"], nm))
     else:
         img = ('<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" '
-               'data-src="/assets/icons/%s-240.webp" data-srcset="/assets/icons/%s-120.webp 120w, '
-               '/assets/icons/%s-240.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
+               'data-src="/assets/icons/%s-240.v2.webp" data-srcset="/assets/icons/%s-120.v2.webp 120w, '
+               '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
                'width="240" height="240" fetchpriority="low" decoding="async">'
                % (g["slug"], g["slug"], g["slug"], nm))
     return ('<a class="b2-c" href="/game/%s/"><span class="b2-art">%s</span>'
@@ -763,8 +763,8 @@ def build_search(lang):
     for g in ORDER:
         nm = g["name"][lang]
         tiles.append('<a class="icard" data-name="%s" href="/game/%s/">'
-                     '<img src="/assets/icons/%s-120.webp" srcset="/assets/icons/%s-120.webp 120w, '
-                     '/assets/icons/%s-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="%s" '
+                     '<img src="/assets/icons/%s-120.v2.webp" srcset="/assets/icons/%s-120.v2.webp 120w, '
+                     '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="%s" '
                      'width="120" height="120" loading="lazy" decoding="async"><span class="nm">%s</span></a>'
                      % (attr(nm.lower()), g["slug"], g["slug"], g["slug"], g["slug"], attr(nm), esc(nm)))
     out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
@@ -938,7 +938,7 @@ def build_game(lang, g):
     out.append('<div class="b2-nxhead"><span>%s</span><a href="%s">%s %s</a></div>'
                % (t["next"], cat_href, t["moreof"], LABEL[cat][lang]))
     out.append('<div class="b2-nx">%s</div>' % "".join(
-        '<a href="/game/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/%s-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
+        '<a href="/game/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/%s-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
         '<span><b>%s</b><i>%s</i></span></a>' % (x["slug"], x["slug"], esc(x["name"][lang]), LABEL[cat][lang])
         for x in same))
     out.append(article)

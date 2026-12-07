@@ -15,7 +15,7 @@ spec.loader.exec_module(b2)
 
 ORDER, GAMES, LABEL, esc = b2.ORDER, b2.GAMES, b2.LABEL, b2.esc
 IMG = ('<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"'
-       ' data-src="/assets/icons/%s-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">')
+       ' data-src="/assets/icons/%s-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">')
 
 changed = 0
 missing = []

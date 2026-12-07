@@ -27,6 +27,8 @@ ICONS = pathlib.Path("/tmp/icons512")
 LIVE = ROOT / "assets" / "icons"
 STAGE = pathlib.Path("/tmp/icontiles")
 SIZES = ((240, 240), (120, 120))
+# /assets/*.webp is immutable for a year, so a swap needs new names.
+SUFFIX = ".v2"
 QUALITY = 82
 
 
@@ -46,7 +48,7 @@ def build(slug, out_dir):
         return None, "icon is %dx%d, not square" % (w, h)
     written = []
     for size in SIZES:
-        dest = out_dir / ("%s-%d.webp" % (slug, size[0]))
+        dest = out_dir / ("%s-%d%s.webp" % (slug, size[0], SUFFIX))
         im.resize(size, Image.LANCZOS).save(dest, "WEBP", quality=QUALITY, method=6)
         written.append(dest)
     return (written, "from %dx%d" % (w, h)), None

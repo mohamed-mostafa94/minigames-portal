@@ -21,8 +21,8 @@ LISTS = {
 
 def card(slug, title, prefix, href, search):
     data = 'data-name="%s" ' % SPECS[slug]["alt"] if search else ""
-    return ('<a class="icard" %shref="%s"><img src="%sassets/icons/%s-120.webp" '
-            'srcset="%sassets/icons/%s-120.webp 120w, %sassets/icons/%s-240.webp 240w" %s '
+    return ('<a class="icard" %shref="%s"><img src="%sassets/icons/%s-120.v2.webp" '
+            'srcset="%sassets/icons/%s-120.v2.webp 120w, %sassets/icons/%s-240.v2.webp 240w" %s '
             'alt="%s" width="120" height="120" loading="lazy" decoding="async">'
             '<span class="nm">%s</span></a>\n'
             % (data, href, prefix, slug, prefix, slug, prefix, slug, SIZES, title, title))
