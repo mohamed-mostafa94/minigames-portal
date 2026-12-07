@@ -197,8 +197,12 @@ a{color:inherit;text-decoration:none}
  .b2-gcard{width:min(calc(100% - 48px), calc(72vh * var(--gcardr,1.4)));margin:16px auto 0}
  .b2-gcard.b2-gcard-narrow{width:min(calc(100% - 48px), 560px)}
  .b2-gcard.b2-gcard-narrow .stage{width:100%}
- .b2-gcard.b2-gcard-cover .stage-frame{display:block!important;width:100%!important;max-width:none!important;height:calc(72vh - 96px)!important;aspect-ratio:auto!important;background-image:var(--gcover);background-size:contain;background-position:center center;background-repeat:no-repeat}
- .b2-gcard.b2-gcard-cover .stage-frame iframe,.b2-gcard.b2-gcard-cover .stage-frame .poster{display:none!important}
+ .b2-gcard.b2-gcard-cover{position:relative;width:min(calc(100% - 48px),560px);height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 56px}
+ .b2-gcard.b2-gcard-cover .stage{position:static;width:100%;background:none;border:0;box-shadow:none}
+ .b2-gcard.b2-gcard-cover .stage-frame{display:none!important}
+ .b2-gcard.b2-gcard-cover .turn-cue,.b2-gcard.b2-gcard-cover .up-cue{background:none;border:0;padding:0;font-weight:400;font-size:15px;line-height:1.4;white-space:normal}
+ .b2-gcard.b2-gcard-cover .stage-bar{position:absolute;inset-block-start:8px;inset-inline-end:8px;inset-inline-start:auto;inset-block-end:auto;background:none;width:auto}
+ .b2-gcard.b2-gcard-cover::after{content:attr(data-name);font-size:14px;color:#8b93a1}
  .b2-gcard.b2-gcard-narrow .stage-frame{max-width:calc((72vh - 56px) * var(--gcardr,1));margin-inline:auto}
  .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
  .b2-glede{padding:8px 24px 0;margin:0 auto}
@@ -501,10 +505,13 @@ def build_game(lang, g):
     cls = "b2-gcard b2-gcard-narrow" if (gm and float(gm.group(1)) < 1) else "b2-gcard"
     # a capped frame under 200px wide is not a playable size on a landscape screen: show the cover instead
     if gm and float(gm.group(1)) < 0.889:
-        cover = re.search(r'class="poster-bg"[^>]*src="([^"]+)"', stage)
-        if cover:
+        name = re.search(r'class="poster" id="poster" aria-label="([^"]+)"', stage)
+        if name:
             cls += " b2-gcard-cover"
-            style = (style[:-1] + ";--gcover:url(%s)" % cover.group(1) + '"') if style else ' style="--gcover:url(%s)"' % cover.group(1)
+            if style:
+                style = style.replace(' style="', ' data-name="%s" style="' % name.group(1), 1)
+            else:
+                style = ' data-name="%s"' % name.group(1)
     out.append('<div class="%s"%s>%s</div>' % (cls, style, stage))
     out.append('<div class="b2-gh">%s<div class="b2-k">%s</div></div>' % (h1, LABEL[cat][lang]))
     if lede:
