@@ -95,7 +95,11 @@
   function layoutFrame(){
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot');
+    // landscape with a game playing: the frame is the screen, so the bar stops reserving height
+    var landFull = !stage.classList.contains('stage-self') && window.innerWidth > window.innerHeight && document.body.classList.contains('playing');
+    if(landFull){ document.body.classList.add('land-full'); } else { document.body.classList.remove('land-full'); }
     var bh=bar?bar.offsetHeight:0, fh=foot?foot.offsetHeight:0;
+    if(landFull){ bh=0; fh=0; }
     if(document.body.classList.contains('expanded') && document.body.classList.contains('playing')){ fh=0; }
     var cs=getComputedStyle(stage);
     var garr=parseFloat(cs.getPropertyValue('--garr'))||1.3333;
@@ -114,11 +118,12 @@
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
     if(cs.position==='fixed'){
       var availW=window.innerWidth, availH=window.innerHeight-bh-fh-barIn;
-      W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
+      if(landFull){ W=window.innerWidth; H=window.innerHeight; }
+      else { W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; } }
       // (a) a landscape embed in a portrait box gets the shape it actually paints, so the black band the
       // provider letterboxes inside is not part of our page; what is left of the screen is our own background
       // and the turn-your-phone strip above the stage already tells people how to get the big version.
-      if(window.__fill && !selfHosted && !portraitLandscape){ W=availW; H=availH; }
+      if(!landFull && window.__fill && !selfHosted && !portraitLandscape){ W=availW; H=availH; }
     } else {
       var top=stage.getBoundingClientRect().top;
       var availH=window.innerHeight-top-bh-fh-barIn-8;
@@ -129,7 +134,7 @@
   function overlayLayout(){ if(document.body.classList.contains('playing')) layoutFrame(); }
 
   function clearOverlay(){
-    document.body.classList.remove('rot-play');
+    document.body.classList.remove('rot-play'); document.body.classList.remove('land-full');
     var fr=stage.querySelector('.stage-frame'); if(fr){ fr.style.width=''; fr.style.height=''; fr.style.aspectRatio=''; fr.style.flex=''; var ifr=fr.querySelector('iframe'); if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; } }
   }
   window.addEventListener('message', function(e){

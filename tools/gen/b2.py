@@ -1,0 +1,523 @@
+#!/usr/bin/env python3
+"""Build the B2 template (home + game page) into the site, in three languages.
+
+Source of truth for the pages being rewritten is the content commit named in SRC,
+never the working tree, so a rerun produces the same output instead of stacking
+a second transform on top of the first.
+
+Every count on the page comes from tools/gen/catalogue.json, which is generated
+from the pages themselves (see catalogue_build.py). Nothing is typed as a number.
+"""
+import json, os, re, subprocess, pathlib, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+SRC = "986afcf33859145b791b00187f2ed09deb346ec5"
+CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
+GAMES = CAT["games"]
+# One game's own page filed itself under "Fun", a category page that was taken down by
+# instruction. The owner's agent put it in Arcade on 7 Dec; the page's own claim is
+# corrected with it, so the chip, the listing, the back link and the page agree.
+CATEGORY_FIX = {"fruit-merge-reloaded": "arcade"}
+for _g in GAMES:
+    if _g["slug"] in CATEGORY_FIX:
+        _g["cat"] = CATEGORY_FIX[_g["slug"]]
+COUNTS = CAT["counts"]
+BY = {g["slug"]: g for g in GAMES}
+COUNTS = dict(COUNTS)
+for _c in ("puzzle", "arcade", "cards"):
+    COUNTS[_c] = sum(1 for g in GAMES if g["cat"] == _c)
+
+LABEL = {"puzzle": {"en": "Puzzle & brain", "ar": "ألغاز وذكاء", "fr": "Réflexion"},
+         "arcade": {"en": "Arcade", "ar": "أركيد", "fr": "Arcade"},
+         "cards": {"en": "Cards", "ar": "ورق", "fr": "Cartes"},
+         "fun": {"en": "Fun", "ar": "مرح", "fr": "Détente"}}
+
+T = {
+ "en": dict(brand="Box Games", all="All games", search="Search games", home="Home",
+            install="nothing to install", games="games", sort="All games",
+            next="Next up", moreof="More in", full="Fullscreen"),
+ "ar": dict(brand="بوكس جيمز", all="كل الألعاب", search="ابحث عن لعبة", home="الرئيسية",
+            install="بدون تثبيت", games="لعبة", sort="كل الألعاب",
+            next="التالي", moreof="المزيد في", full="ملء الشاشة"),
+ "fr": dict(brand="Box Games", all="Tous les jeux", search="Rechercher un jeu", home="Accueil",
+            install="rien à installer", games="jeux", sort="Tous les jeux",
+            next="À suivre", moreof="Plus de", full="Plein écran"),
+}
+
+
+def order():
+    """Interleave categories so the grid never shows one genre in a block."""
+    buckets = {}
+    for g in GAMES:
+        buckets.setdefault(g["cat"], []).append(g)
+    keys = ["puzzle", "arcade", "cards", "fun"]
+    out = []
+    while any(buckets.get(k) for k in keys):
+        for k in keys:
+            if buckets.get(k):
+                out.append(buckets[k].pop(0))
+    return out
+
+
+ORDER = order()
+
+CSS = """
+*{box-sizing:border-box}
+:root{--bg1:#0A0A0B;--bg2:#0A0A0B;--card:#141518;--line:#26282D;--txt:#EDEEF0;--dim:#8A8F98;--acc:#C6F94D;--teal:#2dd4bf;
+ --bg:#0A0A0B;--sf:#141518;--mut:#8A8F98}
+html,body{background:#0A0A0B}
+body{color:var(--txt);font-family:'Noto Sans','Noto Sans Arabic',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.4}
+[dir=rtl] body{font-family:'Noto Sans Arabic','Noto Sans',sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.b2-hd{height:50px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);
+ position:sticky;top:0;background:var(--bg);z-index:9}
+.b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+[dir=rtl] .b2-bm{letter-spacing:0;text-transform:none;font-size:15px}
+.b2-srch{flex:1;display:flex;align-items:center;gap:7px;height:32px;background:var(--sf);border:1px solid var(--line);
+ border-radius:4px;padding:0 9px;color:var(--mut);font-size:12px;min-width:0}
+.b2-lgs{margin-inline-start:auto;display:flex;gap:4px}
+.b2-lg{height:32px;min-width:32px;padding:0 7px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;
+ font-size:11px;font-weight:700;color:var(--mut);letter-spacing:.04em}
+.b2-lg.on{color:var(--txt);border-color:#3a3d44}
+.b2-ph1v{position:static;width:auto;height:auto;margin:0;clip:auto;overflow:visible;padding:12px 12px 0;font-size:15px;font-weight:750}
+.b2-ph1{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+[dir=rtl] .b2-ph1{letter-spacing:0;font-size:16px}
+.b2-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 12px;
+ border-bottom:1px solid var(--line);position:sticky;top:50px;background:var(--bg);z-index:8;
+}
+.b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
+[dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
+.b2-chips::-webkit-scrollbar{display:none}
+.b2-ch{flex:0 0 auto;height:28px;display:flex;align-items:center;gap:6px;padding:0 7px;border:1px solid var(--line);
+ border-radius:4px;font-size:11.5px;font-weight:600;color:var(--mut);background:var(--sf);white-space:nowrap}
+.b2-ch b{font-variant-numeric:tabular-nums;font-weight:700;color:#5E646E}
+.b2-ch.on{background:var(--acc);border-color:var(--acc);color:#0A0A0B}
+.b2-ch.on b{color:#3F5210}
+.b2-lead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:11px 12px 7px}
+.b2-lead p{font-size:12.5px;color:var(--mut)}
+.b2-lead p b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}
+.b2-lead a{font-size:11.5px;font-weight:700;color:var(--acc);white-space:nowrap}
+.b2-sub{margin:0;padding:0 12px 10px;font-size:12.5px;line-height:1.5;color:var(--mut)}
+.b2-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}
+.b2-c{min-width:0;display:block;position:relative}
+.b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--sf);
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 24'%3E%3Ctext x='60' y='17' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-size='13' font-weight='800' letter-spacing='1.2' fill='%236E7480'%3EBOX GAMES%3C/text%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:60% auto;
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
+.b2-c .b2-art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;color:transparent}
+.b2-c .b2-art:after{content:"";position:absolute;inset:auto 0 0 0;height:58%;
+ background:linear-gradient(180deg,rgba(4,5,7,0),rgba(4,5,7,.42))}
+.b2-c .b2-nm{position:absolute;inset:auto 6px 6px 6px;z-index:2;font-size:13px;font-weight:700;line-height:1.34;padding:4px 6px;
+ background:rgba(8,10,14,.74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:7px;
+ color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.95),0 2px 10px rgba(0,0,0,.7);display:-webkit-box;-webkit-line-clamp:3;
+ -webkit-box-orient:vertical;overflow:hidden;unicode-bidi:plaintext;text-align:start}
+.b2-c .b2-nm.long{font-size:12px;line-height:1.3;-webkit-line-clamp:4}
+.b2-tab{position:sticky;bottom:0;height:48px;display:flex;border-top:1px solid var(--line);background:var(--bg);z-index:7}
+.b2-tab a{flex:1;display:grid;place-items:center;font-size:10px;color:var(--mut);font-weight:600}
+.b2-tab a.on{color:var(--acc)}
+/* game page */
+.b2-gbar{height:44px;display:flex;align-items:center;gap:9px;padding:0 12px;border-bottom:1px solid var(--line)}
+.b2-gbar .b2-bk{width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;
+ color:var(--mut);font-size:15px;line-height:1}
+.b2-gbar .b2-mk{font-weight:800;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--txt)}
+[dir=rtl] .b2-gbar .b2-mk{letter-spacing:0;text-transform:none;font-size:12.5px}
+.b2-gbar .b2-r{margin-inline-start:auto;display:flex;gap:4px}
+.b2-gcard{margin:12px 12px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0E1013}
+.b2-gcard .stage{position:relative;top:auto;border:0;border-radius:0;box-shadow:none;background:#05060A;margin:0}
+.b2-gcard .stage-bar{position:absolute;inset:0 0 auto 0;z-index:5;background:linear-gradient(180deg,rgba(4,5,7,.62),rgba(4,5,7,0));
+ border:0;padding:8px 9px;justify-content:flex-end;gap:7px}
+.b2-gcard .stage-bar .chip,.b2-gcard .stage-bar .stage-title{display:none}
+.b2-gcard .stage-bar .bar-btn[hidden]{display:none}
+.b2-gcard .stage-bar .bar-btn{background:rgba(9,14,26,.55);border:1px solid rgba(255,255,255,.16);border-radius:6px;
+ width:32px;height:32px;display:grid;place-items:center;color:#EAF0F7;backdrop-filter:blur(6px);font-size:12px;padding:0}
+.b2-gcard .stage-bar .bar-btn .expand-label{display:none}
+.b2-gcard .stage-bar #closeBtn{font-size:0}
+.b2-gcard .stage-bar #closeBtn::before{content:"\2715";font-size:12px}
+.b2-gh{padding:12px 12px 0}
+.b2-gh h1{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--txt)}
+[dir=rtl] .b2-gh h1{letter-spacing:0;font-size:18px}
+.b2-gh .b2-k{font-size:11px;color:var(--mut);margin-top:4px}
+.b2-glede{font-size:12.5px;color:#B9BEC7;padding:8px 12px 0;max-width:70ch}
+.b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
+ border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
+.b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
+.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
+[dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
+.b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
+.b2-ctl{margin:10px 12px 0;border:1px solid var(--line);border-radius:10px;background:var(--sf);padding:10px}
+.b2-ctl h2{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700;margin-bottom:7px}
+[dir=rtl] .b2-ctl h2{letter-spacing:0;font-size:11px;text-transform:none}
+.b2-ctl .ctrl{display:flex;align-items:center;gap:9px;font-size:12px;color:#C9CDD4;padding:3px 0}
+.b2-ctl kbd{background:#1D2026;border:1px solid #33373E;border-radius:4px;padding:1px 5px;font-size:11px;font-family:inherit;color:#E6E9EE}
+.b2-nxhead{display:flex;justify-content:space-between;align-items:baseline;padding:14px 12px 6px;font-size:11px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-weight:700}
+[dir=rtl] .b2-nxhead{letter-spacing:0;text-transform:none;font-size:12px}
+.b2-nxhead a{color:var(--acc);letter-spacing:0;text-transform:none;font-size:11.5px}
+.b2-nx{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.b2-nx a{display:flex;align-items:center;gap:10px;background:var(--bg);padding:8px 12px}
+.b2-nx img{width:38px;height:38px;border-radius:6px;flex:0 0 auto;display:block}
+.b2-nx b{font-size:12.5px;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.b2-nx i{display:block;font-size:10.5px;color:var(--mut);font-style:normal}
+.article{max-width:70ch;margin:18px auto 0;padding:0 12px;color:#C6CAD2}
+.article h2.sec{font-size:15px;color:var(--txt);margin:18px 0 6px;border:0;padding:0}
+.article p{font-size:13px;line-height:1.65;margin:7px 0}
+.article ul{margin:7px 0 7px 18px;font-size:13px;line-height:1.6}
+.article strong{color:var(--txt)}
+.article figure{margin:10px 0}
+.article img{border-radius:8px}
+.article figcaption{font-size:11px;color:var(--mut);margin-top:4px}
+.article .shots-row{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.faq details{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0;background:var(--sf)}
+.faq summary{font-size:12.5px;font-weight:650;cursor:pointer}
+.faq p{font-size:12.5px;color:#B9BEC7}
+.foot{max-width:70ch;margin:26px auto 0;padding:18px 12px 76px;border-top:1px solid var(--line);color:var(--mut)}
+.foot-cols{display:grid;grid-template-columns:1fr;gap:14px}
+.foot-brand{font-weight:800;color:var(--txt)}
+.foot-h{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:5px}
+.foot a{display:block;font-size:12px;padding:2px 0;color:#B9BEC7}
+.foot-note,.foot-legal{font-size:11px;color:var(--mut)}
+.foot-legal{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.bnav{background:rgba(10,10,11,.97);border-top:1px solid var(--line)}
+.bnav a{font-size:10px;line-height:1.1;letter-spacing:.02em;color:var(--mut);padding:6px 0;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none}
+.bnav a svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke-width .12s}
+[dir=rtl] .bnav a{letter-spacing:0;font-size:11px}
+.bnav a.on{color:var(--acc)}
+.bnav a.on svg{stroke-width:2.5}
+@media(min-width:760px){
+ .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
+ .b2-chips{top:56px;padding:10px 24px}
+ .b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
+ [dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
+ .b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}
+ .b2-c .b2-nm{font-size:13px;inset:auto 9px 8px 9px}
+ .b2-lead{padding:14px 24px 9px}
+ .b2-lead p{font-size:13.5px}
+ .b2-gcard{width:min(calc(100% - 48px), calc(72vh * var(--gr,1.4)));margin:16px auto 0}
+ .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
+ .b2-glede{padding:8px 24px 0;margin:0 auto}
+ .b2-fx{grid-template-columns:repeat(5,minmax(0,1fr));margin:12px auto 0;max-width:70ch}
+ .b2-ctl{margin:10px auto 0;max-width:70ch}
+ .b2-nxhead{padding:14px 24px 8px}
+ .b2-nx{grid-template-columns:repeat(4,1fr)}
+ .b2-tab{display:none}
+ .foot-cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+"""
+
+
+GTAG_SRC = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>'
+GTAG_DEFERRED = ('<script>(function(){function l(){var s=document.createElement("script");s.async=true;'
+                 's.src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC";'
+                 'document.head.appendChild(s);}'
+                 'if(document.readyState==="complete"){setTimeout(l,0);}'
+                 'else{window.addEventListener("load",l,{once:true});}})();</script>')
+EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}\n"
+             ".b2-intro{margin:0 12px 14px;max-width:76ch;color:#c3bee0;font-size:14.5px;line-height:1.6}\n"
+             # landscape with a game playing: the frame takes the screen and the page chrome steps out of the way
+             "body.land-full .stage-bar{position:absolute;top:0;left:0;right:0;z-index:5;border-bottom:0;"
+             "background:linear-gradient(180deg,rgba(10,10,11,.82),rgba(10,10,11,0));justify-content:flex-end;pointer-events:none;"
+             "padding:max(6px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 6px max(10px,env(safe-area-inset-left))}\n"
+             "body.land-full .stage-bar>*{pointer-events:auto}\n"
+             "body.land-full .stage-bar .stage-title,body.land-full .stage-bar .chip{display:none}\n"
+             "body.land-full .stage-frame{flex:0 0 auto;margin:0}\n"
+             "body.land-full .stage-foot,body.land-full .turn-cue{display:none}\n"
+             "body.land-full .hdr,body.land-full .foot,body.land-full .bnav,body.land-full .crumbs,"
+             "body.land-full .igrid,body.land-full .more-link,body.land-full .side,body.land-full .article,"
+             "body.land-full .faq,body.land-full .b2-intro{display:none!important}\n")
+# Cards below the fold carry their image in data-src and are started by this observer
+# with a 300px margin. The link, the alt text and the name stay in the document, so the
+# crawl sees every game; only the image bytes wait.
+EXTRA_JS = ("<script>document.addEventListener('DOMContentLoaded',function(){"
+            "var L=document.querySelectorAll('img[data-src]');if(!L.length)return;"
+            "function set(i){var s=i.getAttribute('data-src'),ss=i.getAttribute('data-srcset');"
+            "if(ss)i.setAttribute('srcset',ss);if(s)i.setAttribute('src',s);}"
+            "if(!('IntersectionObserver' in window)){Array.prototype.forEach.call(L,set);return;}"
+            "var io=new IntersectionObserver(function(es){es.forEach(function(e){"
+            "if(e.isIntersecting){set(e.target);io.unobserve(e.target);}});},{rootMargin:'300px 0px'});"
+            "Array.prototype.forEach.call(L,function(i){io.observe(i);});});</script>")
+
+
+def defer_gtag(head):
+    """Load gtag after the load event so it is off the critical path.
+
+    The inline dataLayer + config stay inline, so the pageview is queued and sent
+    the moment the library arrives; only the 180 KB download moves.
+    """
+    return head.replace(GTAG_SRC, GTAG_DEFERRED)
+
+
+def esc(s):
+    return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
+
+
+def card(g, lang, eager=False):
+    lng = " long" if len(g["name"][lang]) > 26 else ""
+    nm = esc(g["name"][lang])
+    if eager:
+        img = ('<img src="/assets/icons/%s-240.webp" srcset="/assets/icons/%s-120.webp 120w, '
+               '/assets/icons/%s-240.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
+               'width="240" height="240" loading="eager" fetchpriority="high" decoding="async">'
+               % (g["slug"], g["slug"], g["slug"], nm))
+    else:
+        img = ('<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" '
+               'data-src="/assets/icons/%s-240.webp" data-srcset="/assets/icons/%s-120.webp 120w, '
+               '/assets/icons/%s-240.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
+               'width="240" height="240" fetchpriority="low" decoding="async">'
+               % (g["slug"], g["slug"], g["slug"], nm))
+    return ('<a class="b2-c" href="/game/%s/"><span class="b2-art">%s</span>'
+            '<span class="b2-nm%s">%s</span></a>' % (g["slug"], img, lng, nm))
+
+def langpills(lang, kind, slug=None):
+    out = []
+    for code, txt in (("en", "EN"), ("ar", "ع"), ("fr", "FR")):
+        path = {"home": "/%s/", "game": "/%s/game/%s/"}[kind]
+        href = (path % (code, slug)) if kind == "game" else (path % code)
+        if code == "en":
+            href = ("/game/%s/" % slug) if kind == "game" else "/"
+        out.append('<a class="b2-lg%s" href="%s" hreflang="%s">%s</a>' % (" on" if code == lang else "", href, code, txt))
+    return '<span class="b2-lgs">%s</span>' % "".join(out)
+
+
+def head_common(lang, kind, slug=None):
+    t = T[lang]
+    brand = "Box" if kind == "home" else t["brand"]
+    return ('<header class="b2-hd"><a class="b2-bm" href="/%s">%s</a>'
+            '<a class="b2-srch" href="/%ssearch/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" '
+            'stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>%s</a>'
+            '%s</header>' % ("" if lang == "en" else lang + "/", brand,
+                             "" if lang == "en" else lang + "/", t["search"], langpills(lang, kind, slug)))
+
+
+def chips(lang, active):
+    t = T[lang]
+    order_ = [("all", t["all"], COUNTS["all"], "/games/" if lang == "en" else "/%s/games/" % lang)]
+    for k in ("arcade", "puzzle", "cards"):
+        order_.append((k, LABEL[k][lang], COUNTS[k], "/category/%s/" % k if lang == "en" else "/%s/category/%s/" % (lang, k)))
+    return '<div class="b2-chips">%s</div>' % "".join(
+        '<a class="b2-ch%s" href="%s"><span>%s</span><b>%d</b></a>' % (" on" if k == active else "", h, nm, n)
+        for k, nm, n, h in order_)
+
+
+def read_src(path):
+    return subprocess.run(["git", "show", "%s:%s" % (SRC, path)], cwd=str(ROOT),
+                          capture_output=True, text=True, check=True).stdout
+
+
+NOINDEX = os.environ.get("B2_NOINDEX") == "1"
+
+
+CHIPS_JS = '<script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>'
+
+
+TAB_ICONS = [('<span class="ic">🏠</span>', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.7v11h12.8v-11"/></svg>'),
+             ('<span class="ic">🎮</span>', '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="3.2" y="13.6" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="13.6" width="7.2" height="7.2" rx="1.6"/></svg>'),
+             ('<span class="ic">🔍</span>', '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg>')]
+
+
+def lede(s):
+    """The approved intro paragraph, which the old template carried under the h1."""
+    m = re.search(r'<p class="lede">.*?</p>', s, re.S)
+    return m.group(0) if m else ""
+
+
+def write_out(path, s):
+    if NOINDEX and path.endswith(".html"):
+        s = re.sub(r'<meta name="robots" content="[^"]*">',
+                   '<meta name="robots" content="noindex,nofollow">', s, count=1)
+    if path.endswith('.html'):
+        for _old, _new in TAB_ICONS:
+            s = s.replace(_old, _new)
+    if path.endswith('.html'):
+        s = s.replace('site.25be5ea169.js"', 'site.25be5ea169.js?v=2"')
+    if path.endswith('.html') and CHIPS_JS not in s:
+        s = s.replace('</body>', CHIPS_JS + chr(10) + '</body>', 1)
+    p = ROOT / path
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(s, encoding="utf-8")
+
+
+def build_home(lang):
+    path = {"en": "index.html", "ar": "ar/index.html", "fr": "fr/index.html"}[lang]
+    s = read_src(path)
+    body_at = s.index("<body")
+    head = s[:body_at]
+    body_open = s[s.index("<body"):s.index(">", body_at) + 1]
+    # kept blocks from the original home
+    h1 = re.search(r'<h1 class="pageh1">.*?</h1>', s, re.S).group(0)
+    ends_at = s.index('<div class="ends">')
+    foot_at = s.index('<footer class="foot">')
+    kept_tail = s[ends_at:foot_at]
+    bnav_at = re.search(r'<nav class="bnav"', s).start()
+    footer = s[foot_at:bnav_at]
+    tail = s[bnav_at:]
+    t = T[lang]
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
+    out.append(head_common(lang, "home"))
+    out.append(h1.replace('class="pageh1"', 'class="b2-ph1"'))
+    out.append(chips(lang, "all"))
+    out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p><a href="%s">%s</a></div>'
+               % (COUNTS["all"], t["games"], t["install"],
+                  "/games/" if lang == "en" else "/%s/games/" % lang, t["sort"]))
+    intro = lede(s)
+    if intro:
+        out.append(intro.replace('class="lede"', 'class="b2-intro"'))
+    out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)))
+    out.append('<div class="homefoot">%s%s%s</div>' % (kept_tail, footer, tail))
+    write_out(path, "".join(out))
+
+
+def build_cat(lang, cat):
+    path = {"en": "category/%s/index.html", "ar": "ar/category/%s/index.html",
+            "fr": "fr/category/%s/index.html"}[lang] % cat
+    s = read_src(path)
+    body_at = s.index("<body")
+    head = s[:body_at]
+    body_open = s[s.index("<body"):s.index(">", body_at) + 1]
+    h1 = re.search(r"<h1[^>]*>.*?</h1>", s, re.S).group(0)
+    foot_at = s.index('<footer class="foot">')
+    bnav_at = re.search(r'<nav class="bnav"', s).start()
+    footer = s[foot_at:bnav_at]
+    tail = s[bnav_at:]
+    t = T[lang]
+    games = [g for g in ORDER if g["cat"] == cat]
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
+    out.append(head_common(lang, "home"))
+    out.append(h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1) if "<h1 class=" not in h1
+               else re.sub(r'class="[^"]*"', 'class="b2-ph1 b2-ph1v"', h1, count=1))
+    out.append(chips(lang, cat))
+    out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p><a href="%s">%s</a></div>'
+               % (len(games), t["games"], t["install"],
+                  "/games/" if lang == "en" else "/%s/games/" % lang, t["all"]))
+    intro = lede(s)
+    if intro:
+        out.append(intro.replace('class="lede"', 'class="b2-intro"'))
+    out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(games)))
+    out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
+    write_out(path, "".join(out))
+
+
+def build_all(lang):
+    path = {"en": "games/index.html", "ar": "ar/games/index.html", "fr": "fr/games/index.html"}[lang]
+    s = read_src(path)
+    body_at = s.index("<body")
+    head = s[:body_at]
+    body_open = s[s.index("<body"):s.index(">", body_at) + 1]
+    h1 = re.search(r"<h1[^>]*>.*?</h1>", s, re.S).group(0)
+    lede = re.search(r'<p class="lede">.*?</p>', s, re.S)
+    lede = lede.group(0) if lede else ""
+    foot_at = s.index('<footer class="foot">')
+    bnav_at = re.search(r'<nav class="bnav"', s).start()
+    footer = s[foot_at:bnav_at]
+    tail = s[bnav_at:]
+    t = T[lang]
+    if "<h1 class=" in h1:
+        h1 = re.sub(r'class="[^"]*"', 'class="b2-ph1 b2-ph1v"', h1, count=1)
+    else:
+        h1 = h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1)
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
+    out.append(head_common(lang, "home"))
+    out.append(h1)
+    out.append(chips(lang, "all"))
+    out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p></div>'
+               % (COUNTS["all"], t["games"], t["install"]))
+    if lede:
+        out.append(lede.replace('class="lede"', 'class="b2-sub"'))
+    out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)))
+    out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
+    write_out(path, "".join(out))
+
+
+def build_game(lang, g):
+    path = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}[lang] % g["slug"]
+    s = read_src(path)
+    body_at = s.index("<body")
+    head = s[:body_at]
+    if g["slug"] in CATEGORY_FIX:
+        head = head.replace('"genre": "Fun"', '"genre": "Arcade"')
+        head = re.sub(r'(/category/)fun/', r'\\1arcade/', head)
+    body_open = s[s.index("<body"):s.index(">", body_at) + 1]
+    h1 = re.search(r"<h1>.*?</h1>", s, re.S).group(0)
+    lede = re.search(r'<p class="lede">.*?</p>', s, re.S)
+    lede = lede.group(0) if lede else ""
+    stage_at = s.index('<div class="stage')
+    aside_at = s.index('<aside class="side">')
+    stage = s[stage_at:aside_at]
+    aside = s[aside_at:s.index("</aside>") + len("</aside>")]
+    article_at = s.index('<div class="article">')
+    foot_at = s.index('<footer class="foot">')
+    article = s[article_at:foot_at]
+    bnav_at = re.search(r'<nav class="bnav"', s).start()
+    footer = s[foot_at:bnav_at]
+    tail = s[bnav_at:]
+    # facts from the page's own info rows, nothing added and nothing dropped
+    rows = re.findall(r'<div class="info-row"><b>(.*?)</b><span>(.*?)</span></div>', aside, re.S)
+    if g["slug"] in CATEGORY_FIX:
+        rows = [(a, (LABEL[g["cat"]][lang] if a.strip() in ("Category", "Catégorie", "الفئة") else b)) for a, b in rows]
+    facts = "".join('<div><b>%s</b><span>%s</span></div>' % (a, b) for a, b in rows)
+    facts += '<div class="b2-fxpad" aria-hidden="true"></div>' * (-len(rows) % 3)
+    cards = aside.split('<div class="info-card">')
+    ctl_html = ""
+    if len(cards) >= 3:                      # the last card is the controls card
+        seg = cards[-1]
+        seg = seg[:seg.rindex('</div>')]     # drop that card's own closing tag
+        h2 = re.search(r'<h2>(.*?)</h2>', seg, re.S).group(1)
+        seg = re.sub(r'^\s*<h2>.*?</h2>', '', seg, flags=re.S)
+        ctl_html = '<div class="b2-ctl"><h2>%s</h2>%s</div>' % (h2, seg.rstrip())
+    cat = g["cat"]
+    same = [x for x in ORDER if x["cat"] == cat and x["slug"] != g["slug"]]
+    if len(same) < 12:
+        seen = {g["slug"]} | {x["slug"] for x in same}
+        same += [x for x in ORDER if x["slug"] not in seen][:12 - len(same)]
+    t = T[lang]
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
+    cat_href = ("/category/%s/" % cat if lang == "en" else "/%s/category/%s/" % (lang, cat)) \
+        if cat in ("puzzle", "arcade", "cards") else ("/games/" if lang == "en" else "/%s/games/" % lang)
+    out.append('<div class="b2-gbar"><a class="b2-bk" href="%s" aria-label="%s">&#8249;</a>'
+               '<a class="b2-mk" href="/%s">%s</a>%s</div>'
+               % (cat_href, t["all"], "" if lang == "en" else lang + "/", T[lang]["brand"],
+                  langpills(lang, "game", g["slug"])))
+    gr = re.search(r"--garr:([0-9.]+)", stage)
+    out.append('<div class="b2-gcard"%s>%s</div>'
+               % (' style="--gr:%s"' % gr.group(1) if gr else "", stage))
+    out.append('<div class="b2-gh">%s<div class="b2-k">%s</div></div>' % (h1, LABEL[cat][lang]))
+    if lede:
+        out.append(lede.replace('class="lede"', 'class="b2-glede"'))
+    out.append('<div class="b2-fx">%s</div>' % facts)
+    out.append(ctl_html)
+    out.append('<div class="b2-nxhead"><span>%s</span><a href="%s">%s %s</a></div>'
+               % (t["next"], cat_href, t["moreof"], LABEL[cat][lang]))
+    out.append('<div class="b2-nx">%s</div>' % "".join(
+        '<a href="/game/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/%s-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
+        '<span><b>%s</b><i>%s</i></span></a>' % (x["slug"], x["slug"], esc(x["name"][lang]), LABEL[cat][lang])
+        for x in same))
+    out.append(article)
+    out.append(footer)
+    out.append(tail)
+    write_out(path, "".join(out))
+
+
+def main():
+    what = sys.argv[1] if len(sys.argv) > 1 else "all"
+    if what in ("all", "home"):
+        for lang in ("en", "ar", "fr"):
+            build_home(lang)
+            print("home", lang)
+        for lang in ("en", "ar", "fr"):
+            build_all(lang)
+        print("all games pages 3")
+    if what in ("all", "cat"):
+        for lang in ("en", "ar", "fr"):
+            for cat in ("puzzle", "arcade", "cards"):
+                build_cat(lang, cat)
+        print("category pages 9")
+    if what in ("all", "game"):
+        n = 0
+        for lang in ("en", "ar", "fr"):
+            for g in GAMES:
+                build_game(lang, g)
+                n += 1
+        print("game pages", n)
+
+
+if __name__ == "__main__":
+    main()

@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="986afcf33859145b791b00187f2ed09deb346ec5">
+<meta name="build" content="e5ede0a75b82e95c886d59297c11f72097989012">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Duckling Rush.io - العب Duckling Rush.io مجانًا على الإنترنت</title>
 <meta name="description" content="العب Duckling Rush.io مجانًا على الإنترنت بلا تحميل. اسبح في بركة بدور أمّ، والتقط البطّ الصغير التائه، واسرق من الأمهات المنافسة، وأنهِ الجولة بأطول صفّ.">
@@ -52,32 +52,161 @@
 
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('bg_engine_ok')==='1'){Array.prototype.forEach.call(document.querySelectorAll('.sz[data-cached]'),function(e){e.textContent=e.dataset.cached;});}}catch(e){}});
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>
+<script>(function(){function l(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC";document.head.appendChild(s);}if(document.readyState==="complete"){setTimeout(l,0);}else{window.addEventListener("load",l,{once:true});}})();</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQQ0YD6HRC");</script>
-</head>
-<body data-lang="ar" data-ar="https://boxgames.online/ar/game/duckling-rush-io/" data-fr="https://boxgames.online/fr/game/duckling-rush-io/">
-<div class="wrap">
-<header class="hdr">
-  <a class="brand" href="../../">بوكس جيمز</a>
-  <nav class="hnav" aria-label="sections">
-    <a href="../../games/">كل الألعاب</a>
-    <a href="../../category/arcade/">أركيد</a>
-    <a href="../../category/puzzle/">ألغاز وذكاء</a>
-    <a href="../../category/cards/">ورق</a>
-  </nav>
-  <nav class="langs" aria-label="اللغة"><a href="/game/duckling-rush-io/">EN</a><a href="/ar/game/duckling-rush-io/" class="on">عربي</a><a href="/fr/game/duckling-rush-io/">FR</a></nav>
-  <a class="hsearch" href="../../search/" aria-label="بحث">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
-  </a>
-</header>
+<style>
+*{box-sizing:border-box}
+:root{--bg1:#0A0A0B;--bg2:#0A0A0B;--card:#141518;--line:#26282D;--txt:#EDEEF0;--dim:#8A8F98;--acc:#C6F94D;--teal:#2dd4bf;
+ --bg:#0A0A0B;--sf:#141518;--mut:#8A8F98}
+html,body{background:#0A0A0B}
+body{color:var(--txt);font-family:'Noto Sans','Noto Sans Arabic',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.4}
+[dir=rtl] body{font-family:'Noto Sans Arabic','Noto Sans',sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.b2-hd{height:50px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);
+ position:sticky;top:0;background:var(--bg);z-index:9}
+.b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+[dir=rtl] .b2-bm{letter-spacing:0;text-transform:none;font-size:15px}
+.b2-srch{flex:1;display:flex;align-items:center;gap:7px;height:32px;background:var(--sf);border:1px solid var(--line);
+ border-radius:4px;padding:0 9px;color:var(--mut);font-size:12px;min-width:0}
+.b2-lgs{margin-inline-start:auto;display:flex;gap:4px}
+.b2-lg{height:32px;min-width:32px;padding:0 7px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;
+ font-size:11px;font-weight:700;color:var(--mut);letter-spacing:.04em}
+.b2-lg.on{color:var(--txt);border-color:#3a3d44}
+.b2-ph1v{position:static;width:auto;height:auto;margin:0;clip:auto;overflow:visible;padding:12px 12px 0;font-size:15px;font-weight:750}
+.b2-ph1{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+[dir=rtl] .b2-ph1{letter-spacing:0;font-size:16px}
+.b2-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 12px;
+ border-bottom:1px solid var(--line);position:sticky;top:50px;background:var(--bg);z-index:8;
+}
+.b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
+[dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),rgba(0,0,0,.15) 100%)}
+.b2-chips::-webkit-scrollbar{display:none}
+.b2-ch{flex:0 0 auto;height:28px;display:flex;align-items:center;gap:6px;padding:0 7px;border:1px solid var(--line);
+ border-radius:4px;font-size:11.5px;font-weight:600;color:var(--mut);background:var(--sf);white-space:nowrap}
+.b2-ch b{font-variant-numeric:tabular-nums;font-weight:700;color:#5E646E}
+.b2-ch.on{background:var(--acc);border-color:var(--acc);color:#0A0A0B}
+.b2-ch.on b{color:#3F5210}
+.b2-lead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:11px 12px 7px}
+.b2-lead p{font-size:12.5px;color:var(--mut)}
+.b2-lead p b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}
+.b2-lead a{font-size:11.5px;font-weight:700;color:var(--acc);white-space:nowrap}
+.b2-sub{margin:0;padding:0 12px 10px;font-size:12.5px;line-height:1.5;color:var(--mut)}
+.b2-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}
+.b2-c{min-width:0;display:block;position:relative}
+.b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--sf);
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 24'%3E%3Ctext x='60' y='17' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-size='13' font-weight='800' letter-spacing='1.2' fill='%236E7480'%3EBOX GAMES%3C/text%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:60% auto;
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
+.b2-c .b2-art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;color:transparent}
+.b2-c .b2-art:after{content:"";position:absolute;inset:auto 0 0 0;height:58%;
+ background:linear-gradient(180deg,rgba(4,5,7,0),rgba(4,5,7,.42))}
+.b2-c .b2-nm{position:absolute;inset:auto 6px 6px 6px;z-index:2;font-size:13px;font-weight:700;line-height:1.34;padding:4px 6px;
+ background:rgba(8,10,14,.74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:7px;
+ color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.95),0 2px 10px rgba(0,0,0,.7);display:-webkit-box;-webkit-line-clamp:3;
+ -webkit-box-orient:vertical;overflow:hidden;unicode-bidi:plaintext;text-align:start}
+.b2-c .b2-nm.long{font-size:12px;line-height:1.3;-webkit-line-clamp:4}
+.b2-tab{position:sticky;bottom:0;height:48px;display:flex;border-top:1px solid var(--line);background:var(--bg);z-index:7}
+.b2-tab a{flex:1;display:grid;place-items:center;font-size:10px;color:var(--mut);font-weight:600}
+.b2-tab a.on{color:var(--acc)}
+/* game page */
+.b2-gbar{height:44px;display:flex;align-items:center;gap:9px;padding:0 12px;border-bottom:1px solid var(--line)}
+.b2-gbar .b2-bk{width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;
+ color:var(--mut);font-size:15px;line-height:1}
+.b2-gbar .b2-mk{font-weight:800;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--txt)}
+[dir=rtl] .b2-gbar .b2-mk{letter-spacing:0;text-transform:none;font-size:12.5px}
+.b2-gbar .b2-r{margin-inline-start:auto;display:flex;gap:4px}
+.b2-gcard{margin:12px 12px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0E1013}
+.b2-gcard .stage{position:relative;top:auto;border:0;border-radius:0;box-shadow:none;background:#05060A;margin:0}
+.b2-gcard .stage-bar{position:absolute;inset:0 0 auto 0;z-index:5;background:linear-gradient(180deg,rgba(4,5,7,.62),rgba(4,5,7,0));
+ border:0;padding:8px 9px;justify-content:flex-end;gap:7px}
+.b2-gcard .stage-bar .chip,.b2-gcard .stage-bar .stage-title{display:none}
+.b2-gcard .stage-bar .bar-btn[hidden]{display:none}
+.b2-gcard .stage-bar .bar-btn{background:rgba(9,14,26,.55);border:1px solid rgba(255,255,255,.16);border-radius:6px;
+ width:32px;height:32px;display:grid;place-items:center;color:#EAF0F7;backdrop-filter:blur(6px);font-size:12px;padding:0}
+.b2-gcard .stage-bar .bar-btn .expand-label{display:none}
+.b2-gcard .stage-bar #closeBtn{font-size:0}
+.b2-gcard .stage-bar #closeBtn::before{content:"¹5";font-size:12px}
+.b2-gh{padding:12px 12px 0}
+.b2-gh h1{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--txt)}
+[dir=rtl] .b2-gh h1{letter-spacing:0;font-size:18px}
+.b2-gh .b2-k{font-size:11px;color:var(--mut);margin-top:4px}
+.b2-glede{font-size:12.5px;color:#B9BEC7;padding:8px 12px 0;max-width:70ch}
+.b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
+ border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
+.b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
+.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
+[dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
+.b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
+.b2-ctl{margin:10px 12px 0;border:1px solid var(--line);border-radius:10px;background:var(--sf);padding:10px}
+.b2-ctl h2{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700;margin-bottom:7px}
+[dir=rtl] .b2-ctl h2{letter-spacing:0;font-size:11px;text-transform:none}
+.b2-ctl .ctrl{display:flex;align-items:center;gap:9px;font-size:12px;color:#C9CDD4;padding:3px 0}
+.b2-ctl kbd{background:#1D2026;border:1px solid #33373E;border-radius:4px;padding:1px 5px;font-size:11px;font-family:inherit;color:#E6E9EE}
+.b2-nxhead{display:flex;justify-content:space-between;align-items:baseline;padding:14px 12px 6px;font-size:11px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-weight:700}
+[dir=rtl] .b2-nxhead{letter-spacing:0;text-transform:none;font-size:12px}
+.b2-nxhead a{color:var(--acc);letter-spacing:0;text-transform:none;font-size:11.5px}
+.b2-nx{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.b2-nx a{display:flex;align-items:center;gap:10px;background:var(--bg);padding:8px 12px}
+.b2-nx img{width:38px;height:38px;border-radius:6px;flex:0 0 auto;display:block}
+.b2-nx b{font-size:12.5px;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.b2-nx i{display:block;font-size:10.5px;color:var(--mut);font-style:normal}
+.article{max-width:70ch;margin:18px auto 0;padding:0 12px;color:#C6CAD2}
+.article h2.sec{font-size:15px;color:var(--txt);margin:18px 0 6px;border:0;padding:0}
+.article p{font-size:13px;line-height:1.65;margin:7px 0}
+.article ul{margin:7px 0 7px 18px;font-size:13px;line-height:1.6}
+.article strong{color:var(--txt)}
+.article figure{margin:10px 0}
+.article img{border-radius:8px}
+.article figcaption{font-size:11px;color:var(--mut);margin-top:4px}
+.article .shots-row{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.faq details{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0;background:var(--sf)}
+.faq summary{font-size:12.5px;font-weight:650;cursor:pointer}
+.faq p{font-size:12.5px;color:#B9BEC7}
+.foot{max-width:70ch;margin:26px auto 0;padding:18px 12px 76px;border-top:1px solid var(--line);color:var(--mut)}
+.foot-cols{display:grid;grid-template-columns:1fr;gap:14px}
+.foot-brand{font-weight:800;color:var(--txt)}
+.foot-h{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:5px}
+.foot a{display:block;font-size:12px;padding:2px 0;color:#B9BEC7}
+.foot-note,.foot-legal{font-size:11px;color:var(--mut)}
+.foot-legal{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.bnav{background:rgba(10,10,11,.97);border-top:1px solid var(--line)}
+.bnav a{font-size:10px;line-height:1.1;letter-spacing:.02em;color:var(--mut);padding:6px 0;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none}
+.bnav a svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke-width .12s}
+[dir=rtl] .bnav a{letter-spacing:0;font-size:11px}
+.bnav a.on{color:var(--acc)}
+.bnav a.on svg{stroke-width:2.5}
+@media(min-width:760px){
+ .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
+ .b2-chips{top:56px;padding:10px 24px}
+ .b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
+ [dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
+ .b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}
+ .b2-c .b2-nm{font-size:13px;inset:auto 9px 8px 9px}
+ .b2-lead{padding:14px 24px 9px}
+ .b2-lead p{font-size:13.5px}
+ .b2-gcard{width:min(calc(100% - 48px), calc(72vh * var(--gr,1.4)));margin:16px auto 0}
+ .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
+ .b2-glede{padding:8px 24px 0;margin:0 auto}
+ .b2-fx{grid-template-columns:repeat(5,minmax(0,1fr));margin:12px auto 0;max-width:70ch}
+ .b2-ctl{margin:10px auto 0;max-width:70ch}
+ .b2-nxhead{padding:14px 24px 8px}
+ .b2-nx{grid-template-columns:repeat(4,1fr)}
+ .b2-tab{display:none}
+ .foot-cols{grid-template-columns:1.4fr 1fr 1fr}
+}
 
-<nav class="crumbs" aria-label="breadcrumb">
-  <a href="../../">بوكس جيمز</a> ‹ <a href="../../category/puzzle/">ألغاز وذكاء</a> ‹ <span>Duckling Rush.io</span>
-</nav>
-<h1>Duckling Rush.io عبر الإنترنت – العب Duckling Rush.io مجاناً وبدون تحميل</h1>
-<p class="lede">بركة واحدة وخمس أمّهات بطّ وكثير من البطّ الصغير. الصفّ الذي يسير خلفك هو نتيجتك، وكل منافس في الماء يحاول أخذه منك.</p>
-<div class="layout">
-  <div class="stage stage-port" id="stage" style="--gar:405/720;--garr:1.77778;--garp:0.56250;--gpos:405/720;--gposr:0.56250">
+.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}
+.b2-intro{margin:0 12px 14px;max-width:76ch;color:#c3bee0;font-size:14.5px;line-height:1.6}
+body.land-full .stage-bar{position:absolute;top:0;left:0;right:0;z-index:5;border-bottom:0;background:linear-gradient(180deg,rgba(10,10,11,.82),rgba(10,10,11,0));justify-content:flex-end;pointer-events:none;padding:max(6px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 6px max(10px,env(safe-area-inset-left))}
+body.land-full .stage-bar>*{pointer-events:auto}
+body.land-full .stage-bar .stage-title,body.land-full .stage-bar .chip{display:none}
+body.land-full .stage-frame{flex:0 0 auto;margin:0}
+body.land-full .stage-foot,body.land-full .turn-cue{display:none}
+body.land-full .hdr,body.land-full .foot,body.land-full .bnav,body.land-full .crumbs,body.land-full .igrid,body.land-full .more-link,body.land-full .side,body.land-full .article,body.land-full .faq,body.land-full .b2-intro{display:none!important}
+</style><script>document.addEventListener('DOMContentLoaded',function(){var L=document.querySelectorAll('img[data-src]');if(!L.length)return;function set(i){var s=i.getAttribute('data-src'),ss=i.getAttribute('data-srcset');if(ss)i.setAttribute('srcset',ss);if(s)i.setAttribute('src',s);}if(!('IntersectionObserver' in window)){Array.prototype.forEach.call(L,set);return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){set(e.target);io.unobserve(e.target);}});},{rootMargin:'300px 0px'});Array.prototype.forEach.call(L,function(i){io.observe(i);});});</script>
+</head>
+<body data-lang="ar" data-ar="https://boxgames.online/ar/game/duckling-rush-io/" data-fr="https://boxgames.online/fr/game/duckling-rush-io/"><div class="b2-gbar"><a class="b2-bk" href="/ar/category/arcade/" aria-label="كل الألعاب">&#8249;</a><a class="b2-mk" href="/ar/">بوكس جيمز</a><span class="b2-lgs"><a class="b2-lg" href="/game/duckling-rush-io/" hreflang="en">EN</a><a class="b2-lg on" href="/ar/game/duckling-rush-io/" hreflang="ar">ع</a><a class="b2-lg" href="/fr/game/duckling-rush-io/" hreflang="fr">FR</a></span></div><div class="b2-gcard" style="--gr:1.77778"><div class="stage stage-port" id="stage" style="--gar:405/720;--garr:1.77778;--garp:0.56250;--gpos:405/720;--gposr:0.56250">
     <div class="stage-bar">
       <span class="chip">أركيد</span>
       <h2 class="stage-title">Duckling Rush.io</h2>
@@ -99,39 +228,9 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
     
   </div>
   
-  <aside class="side">
-    <div class="info-card">
-      <h2>عن هذه اللعبة</h2>
-      <div class="info-row"><b>الفئة</b><span>أركيد</span></div>
-      <div class="info-row"><b>اللاعبون</b><span>لاعب واحد</span></div>
-      <div class="info-row"><b>الجهاز</b><span>المتصفّح – هاتف وحاسب</span></div>
-      <div class="info-row"><b>السعر</b><span>مجاني بالكامل</span></div>
-      <div class="info-row"><b>التحكّم</b><span>فأرة أو إصبع</span></div>
-    </div>
-    <div class="info-card">
-      <h2>التحكّم</h2>
+  </div><div class="b2-gh"><h1>Duckling Rush.io عبر الإنترنت – العب Duckling Rush.io مجاناً وبدون تحميل</h1><div class="b2-k">أركيد</div></div><p class="b2-glede">بركة واحدة وخمس أمّهات بطّ وكثير من البطّ الصغير. الصفّ الذي يسير خلفك هو نتيجتك، وكل منافس في الماء يحاول أخذه منك.</p><div class="b2-fx"><div><b>الفئة</b><span>أركيد</span></div><div><b>اللاعبون</b><span>لاعب واحد</span></div><div><b>الجهاز</b><span>المتصفّح – هاتف وحاسب</span></div><div><b>السعر</b><span>مجاني بالكامل</span></div><div><b>التحكّم</b><span>فأرة أو إصبع</span></div><div class="b2-fxpad" aria-hidden="true"></div></div><div class="b2-ctl"><h2>التحكّم</h2>
       <div class="ctrl"><span>🖱️</span><span>فأرة أو إصبع</span></div>
-      <div class="ctrl"><span>👆</span><span>أمسك واسحب للتوجيه، والمس QUACK للدفعة</span></div>
-    </div>
-  </aside>
-</div>
-<h2 class="sec">ألعاب أخرى قد تعجبك</h2>
-<div class="igrid rail-grid">
-<a class="icard" href="../../../game/save-the-planet/"><img src="../../../assets/icons/save-the-planet-120.webp" srcset="../../../assets/icons/save-the-planet-120.webp 120w, ../../../assets/icons/save-the-planet-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Save The Planet" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Save The Planet</span></a>
-<a class="icard" href="../../../game/lipuzz-water-sort-puzzle/"><img src="../../../assets/icons/lipuzz-water-sort-puzzle-120.webp" srcset="../../../assets/icons/lipuzz-water-sort-puzzle-120.webp 120w, ../../../assets/icons/lipuzz-water-sort-puzzle-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Lipuzz - Water Sort Puzzle" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Lipuzz - Water Sort Puzzle</span></a>
-<a class="icard" href="../../../game/draw-save-puzzle/"><img src="../../../assets/icons/draw-save-puzzle-120.webp" srcset="../../../assets/icons/draw-save-puzzle-120.webp 120w, ../../../assets/icons/draw-save-puzzle-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Draw Save Puzzle" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Draw Save Puzzle</span></a>
-<a class="icard" href="../../../game/rotative-pipes-puzzle/"><img src="../../../assets/icons/rotative-pipes-puzzle-120.webp" srcset="../../../assets/icons/rotative-pipes-puzzle-120.webp 120w, ../../../assets/icons/rotative-pipes-puzzle-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Rotative Pipes Puzzle" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Rotative Pipes Puzzle</span></a>
-<a class="icard" href="../../../game/prism-match-3d/"><img src="../../../assets/icons/prism-match-3d-120.webp" srcset="../../../assets/icons/prism-match-3d-120.webp 120w, ../../../assets/icons/prism-match-3d-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Prism Match 3D" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Prism Match 3D</span></a>
-<a class="icard" href="../../../game/jewel-legend/"><img src="../../../assets/icons/jewel-legend-120.webp" srcset="../../../assets/icons/jewel-legend-120.webp 120w, ../../../assets/icons/jewel-legend-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Jewel Legend" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Jewel Legend</span></a>
-<a class="icard" href="../../../game/petdoku/"><img src="../../../assets/icons/petdoku-120.webp" srcset="../../../assets/icons/petdoku-120.webp 120w, ../../../assets/icons/petdoku-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="PetDoku" width="120" height="120" loading="lazy" decoding="async"><span class="nm">PetDoku</span></a>
-<a class="icard" href="../../../game/minesweeper/"><img src="../../../assets/icons/minesweeper-120.webp" srcset="../../../assets/icons/minesweeper-120.webp 120w, ../../../assets/icons/minesweeper-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Minesweeper" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Minesweeper</span></a>
-<a class="icard" href="../../../game/kobadoo-shapes/"><img src="../../../assets/icons/kobadoo-shapes-120.webp" srcset="../../../assets/icons/kobadoo-shapes-120.webp 120w, ../../../assets/icons/kobadoo-shapes-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Kobadoo Shapes" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Kobadoo Shapes</span></a>
-<a class="icard" href="../../../game/2048-x2-merge-blocks/"><img src="../../../assets/icons/2048-x2-merge-blocks-120.webp" srcset="../../../assets/icons/2048-x2-merge-blocks-120.webp 120w, ../../../assets/icons/2048-x2-merge-blocks-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="2048 X2 Merge Blocks" width="120" height="120" loading="lazy" decoding="async"><span class="nm">2048 X2 Merge Blocks</span></a>
-<a class="icard" href="../../../game/rope-bowing-puzzle/"><img src="../../../assets/icons/rope-bowing-puzzle-120.webp" srcset="../../../assets/icons/rope-bowing-puzzle-120.webp 120w, ../../../assets/icons/rope-bowing-puzzle-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Rope Bowing Puzzle" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Rope Bowing Puzzle</span></a>
-<a class="icard" href="../../../game/my-parking-lot/"><img src="../../../assets/icons/my-parking-lot-120.webp" srcset="../../../assets/icons/my-parking-lot-120.webp 120w, ../../../assets/icons/my-parking-lot-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="My Parking Lot" width="120" height="120" loading="lazy" decoding="async"><span class="nm">My Parking Lot</span></a>
-</div>
-<p class="more-link"><a href="../../games/">كل الألعاب<span class="chev">›</span></a></p>
-<div class="article">
+      <div class="ctrl"><span>👆</span><span>أمسك واسحب للتوجيه، والمس QUACK للدفعة</span></div></div><div class="b2-nxhead"><span>التالي</span><a href="/ar/category/arcade/">المزيد في أركيد</a></div><div class="b2-nx"><a href="/game/snake/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/snake-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Snake</b><i>أركيد</i></span></a><a href="/game/moto-x3m-spooky-land/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/moto-x3m-spooky-land-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Moto X3M: Spooky Land</b><i>أركيد</i></span></a><a href="/game/basketball-stars/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/basketball-stars-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Basketball Stars</b><i>أركيد</i></span></a><a href="/game/football-masters/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/football-masters-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Football Masters</b><i>أركيد</i></span></a><a href="/game/swipy-basketball/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/swipy-basketball-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Swipy Basketball</b><i>أركيد</i></span></a><a href="/game/helix-blitz/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/helix-blitz-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Helix Blitz</b><i>أركيد</i></span></a><a href="/game/drag-racing-club/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/drag-racing-club-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Drag Racing Club</b><i>أركيد</i></span></a><a href="/game/bouncy-dunk/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/bouncy-dunk-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Bouncy Dunk</b><i>أركيد</i></span></a><a href="/game/football-heads/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/football-heads-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Football Heads</b><i>أركيد</i></span></a><a href="/game/speed-pool-king/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/speed-pool-king-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Speed Pool King</b><i>أركيد</i></span></a><a href="/game/go-chicken-go/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/go-chicken-go-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Go Chicken Go</b><i>أركيد</i></span></a><a href="/game/moto-maniac-2/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/moto-maniac-2-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Moto Maniac 2</b><i>أركيد</i></span></a><a href="/game/tennis-open-2020/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/tennis-open-2020-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Tennis Open 2020</b><i>أركيد</i></span></a><a href="/game/fidget-spinner-mania/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/fidget-spinner-mania-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Fidget Spinner Mania</b><i>أركيد</i></span></a><a href="/game/vegan-quest/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/vegan-quest-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Vegan Quest</b><i>أركيد</i></span></a><a href="/game/street-ball-jam/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/street-ball-jam-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Street Ball Jam</b><i>أركيد</i></span></a><a href="/game/basket-champs/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/basket-champs-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Basket Champs</b><i>أركيد</i></span></a><a href="/game/foot-chinko/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/foot-chinko-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Foot Chinko</b><i>أركيد</i></span></a><a href="/game/just-golf/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/just-golf-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Just Golf</b><i>أركيد</i></span></a><a href="/game/penalty-shooters/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/penalty-shooters-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Penalty Shooters</b><i>أركيد</i></span></a><a href="/game/beach-bowling-3d/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/beach-bowling-3d-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Beach Bowling 3D</b><i>أركيد</i></span></a><a href="/game/fit-cats/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/fit-cats-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Fit Cats</b><i>أركيد</i></span></a><a href="/game/bubble-shooter-pop/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/bubble-shooter-pop-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Bubble Shooter Pop</b><i>أركيد</i></span></a><a href="/game/bus-parking-out/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/bus-parking-out-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Bus Parking Out</b><i>أركيد</i></span></a><a href="/game/pour-coffee/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/pour-coffee-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Pour Coffee</b><i>أركيد</i></span></a><a href="/game/saguaro/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/saguaro-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Saguaro</b><i>أركيد</i></span></a><a href="/game/merge-dragons/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/merge-dragons-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Merge Dragons</b><i>أركيد</i></span></a><a href="/game/epic-duck/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/epic-duck-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Epic Duck</b><i>أركيد</i></span></a><a href="/game/portal/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/portal-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Portal</b><i>أركيد</i></span></a><a href="/game/ice-ball-run/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/ice-ball-run-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Ice Ball Run</b><i>أركيد</i></span></a><a href="/game/breakit/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/breakit-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Breakit</b><i>أركيد</i></span></a><a href="/game/dispatch-panic/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/dispatch-panic-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Dispatch Panic</b><i>أركيد</i></span></a><a href="/game/microplastics-feeding/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/microplastics-feeding-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Microplastics Feeding</b><i>أركيد</i></span></a><a href="/game/rolling-donut/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/rolling-donut-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Rolling Donut</b><i>أركيد</i></span></a><a href="/game/hungry-sheep/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/hungry-sheep-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Hungry Sheep</b><i>أركيد</i></span></a><a href="/game/triangle-way/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/triangle-way-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Triangle Way</b><i>أركيد</i></span></a><a href="/game/buba-jumpe/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/buba-jumpe-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Buba Jump</b><i>أركيد</i></span></a><a href="/game/ran-and-jump-jambo-runner/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/ran-and-jump-jambo-runner-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Run &amp; Jump Jumbo Runner</b><i>أركيد</i></span></a><a href="/game/planet-escape/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/planet-escape-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Planet Escape</b><i>أركيد</i></span></a><a href="/game/size-up/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/size-up-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Size Up</b><i>أركيد</i></span></a><a href="/game/paco-paco/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/paco-paco-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Paco Paco</b><i>أركيد</i></span></a><a href="/game/football-panda/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/football-panda-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Football Panda</b><i>أركيد</i></span></a><a href="/game/kaiten-sushi/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/kaiten-sushi-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Kaiten Sushi</b><i>أركيد</i></span></a><a href="/game/slope-racing-3d/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/slope-racing-3d-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Slope Racing 3d</b><i>أركيد</i></span></a><a href="/game/gold-miner/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/gold-miner-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Gold Mine</b><i>أركيد</i></span></a><a href="/game/idle-gold-miner/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/idle-gold-miner-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Idle Gold Miner</b><i>أركيد</i></span></a><a href="/game/super-watermelon/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/super-watermelon-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Super Watermelon</b><i>أركيد</i></span></a><a href="/game/bricks-breaker-deluxe/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/bricks-breaker-deluxe-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Bricks Breaker Deluxe</b><i>أركيد</i></span></a><a href="/game/just-bubbles/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/just-bubbles-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Just Bubbles</b><i>أركيد</i></span></a><a href="/game/faily-skater/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/faily-skater-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Faily Skater</b><i>أركيد</i></span></a><a href="/game/scampurr/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/scampurr-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Scampurr</b><i>أركيد</i></span></a><a href="/game/fruit-merge-reloaded/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/fruit-merge-reloaded-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Fruit Merge Reloaded</b><i>أركيد</i></span></a><a href="/game/ocean-crash/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/ocean-crash-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Ocean Crash</b><i>أركيد</i></span></a></div><div class="article">
 <h2 class="sec">ما هي لعبة Duckling Rush.io</h2>
 <p>Duckling Rush.io لعبة ساحة في بركة، وفيها صفّ يسير خلفك. أنت أمّ بطّة، والبطّ الصغير يتبعك في خطّ يطول كلّما مررت فوق واحد تائه. والبركة مشتركة: أمّهات أخريات يفعلن الشيء نفسه، وإذا قطعت خطّ إحداهنّ أخذت الذيل الذي خلفه معك. وفي نهاية الجولة يفوز صاحب أطول خطّ بالخبز.</p>
 <p>يضع المزوّد مدة الجولة عند تسعين ثانية، وهي مدة مناسبة للعبة كهذه: طويلة بما يكفي لبناء شيء، وقصيرة بما يجعل خسارته تؤلم لثانية واحدة قبل أن تبدأ الجولة التالية.</p>
@@ -197,11 +296,12 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
   <p class="foot-legal">© 2026 بوكس جيمز · <a href="../../faq/">الأسئلة الشائعة</a> · <a href="../../about/">عن الموقع</a> · <a href="../../privacy/">الخصوصية</a> · <a href="../../terms/">الشروط</a></p>
 </footer>
 <nav class="bnav" aria-label="main">
-  <a href="../../"><span class="ic">🏠</span>الرئيسية</a>
-  <a href="../../games/" class="on"><span class="ic">🎮</span>كل الألعاب</a>
-  <a href="../../search/"><span class="ic">🔍</span>بحث</a>
+  <a href="../../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.7v11h12.8v-11"/></svg>الرئيسية</a>
+  <a href="../../games/" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="3.2" y="13.6" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="13.6" width="7.2" height="7.2" rx="1.6"/></svg>كل الألعاب</a>
+  <a href="../../search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg>بحث</a>
 </nav>
 </div>
-<script src="../../../assets/site.25be5ea169.js"></script>
+<script src="../../../assets/site.25be5ea169.js?v=2"></script>
+<script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>
 </body>
 </html>

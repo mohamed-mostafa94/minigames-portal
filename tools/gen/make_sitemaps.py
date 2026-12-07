@@ -6,13 +6,18 @@ hreflang alternates, so nothing is added or dropped. Writes the index back to
 sitemap.xml plus sitemap-games.xml, sitemap-categories.xml and sitemap-pages.xml,
 with each game URL carrying its poster as an image entry.
 
+The flat sitemap is read from the content commit named in SRC, never from the working
+tree, so a rerun splits the same URL set instead of splitting its own output.
+
 Run:  python3 tools/gen/make_sitemaps.py
 """
 import re
 import pathlib
+import subprocess
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(".")
+SRC = "986afcf33859145b791b00187f2ed09deb346ec5"
 BASE = "https://boxgames.online"
 SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 XH = "{http://www.w3.org/1999/xhtml}"
@@ -44,7 +49,9 @@ def kind(loc):
 
 
 def main():
-    root = ET.parse(ROOT / "sitemap.xml").getroot()
+    flat = subprocess.run(["git", "show", "%s:sitemap.xml" % SRC], cwd=str(ROOT),
+                          capture_output=True, text=True, check=True).stdout
+    root = ET.fromstring(flat)
     buckets = {"games": [], "categories": [], "pages": []}
     missing_poster = []
     for url in root.findall("sm:url", NS):
