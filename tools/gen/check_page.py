@@ -128,7 +128,10 @@ def check(slug):
 CONTROL_WORDS = {
     "finger": ("finger", "doigt", "إصبع"),
     "mouse": ("mouse", "souris", "فأرة"),
-    "arrows": ("arrow", "flèche", "سهم", "أسهم"),
+    # keyboard arrows only: "tap an arrow" is a game piece and "a double arrow" is a
+    # button, so the bare word is not a control claim in any of the three languages
+    "arrows": ("arrow key", "arrow keys", "flèche du clavier", "flèches du clavier",
+               "أسهم لوحة المفاتيح", "سهم لوحة المفاتيح"),
     "keyboard": ("keyboard", "clavier", "لوحة مفاتيح"),
 }
 PLATFORM_WORDS = {
@@ -147,6 +150,13 @@ def allowance(slug):
         if parts[0] == slug:
             return set(x.strip() for x in parts[1].split(",")), set(x.strip() for x in parts[2].split(","))
     return None, None
+
+def allowance_orientation(slug):
+    for line in (ROOT / "tools" / "gen" / "control-allowance.tsv").read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#") and line.split("	")[0] == slug:
+            parts = line.split("	")
+            return parts[4].strip() if len(parts) > 4 and parts[4].strip() else "portrait"
+    return None
 
 NEGATIONS = ("not", "n't", "cannot", "never", "no longer", "pas ", "n'", "jamais",
              "لا ", "لم ", "ليس", "غير", "بدون", "دون")
@@ -185,6 +195,24 @@ def cross_lang(slug):
             if line and not line.startswith("#") and line.split("\t")[0] == slug:
                 parts = line.split("\t")
                 cap = parts[3].strip() if len(parts) > 3 else "phone"
+        # a landscape game carries the turn-the-phone cue while it plays; a portrait one must not
+        orient = allowance_orientation(slug)
+        has_cue = '<p class="turn-cue"' in s
+        if orient == "landscape" and not has_cue:
+            bad.append("%s: allowance says landscape but the stage carries no turn-the-phone cue" % rel)
+        if orient == "portrait" and has_cue:
+            bad.append("%s: allowance says portrait but the stage carries a turn-the-phone cue" % rel)
+        # a computer-only game must not offer a phone a button that starts it
+        has_gate = 'class="gate"' in s
+        if allow_p == {"desktop"}:
+            if not has_gate:
+                bad.append("%s: allowance says desktop only but the poster has no phone gate" % rel)
+            if 'aria-disabled' not in s or 'matchMedia("(max-width:820px)")' not in s:
+                bad.append("%s: the phone gate has no guard script, so a tap could still start the game" % rel)
+            if '.poster .gate{display:none}' not in s:
+                bad.append("%s: the phone gate has no css" % rel)
+        elif has_gate:
+            bad.append("%s: the poster carries a phone gate but the allowance allows a phone" % rel)
         has_req = 'class="play-req"' in s
         sub = re.search(r'<span class="play-sub">([^<]*)</span>', s)
         sub_text = sub.group(1) if sub else ""

@@ -1,11 +1,17 @@
 # What a rendered page may claim about input and device, per game.
-# slug	controls	platform
+# slug	controls	platform	caption	orientation
 # controls tokens: finger, mouse, arrows, keyboard
 # platform tokens: mobile, tablet, desktop
-# 4th column: caption - phone (the stage card says plays right here) or computer (it says so and asks for a keyboard)
-jewel-blocks	finger	mobile,tablet	phone
-super-candy-jewels	finger,mouse	mobile,tablet,desktop	phone
-princess-rescue-fruit-connect	finger	mobile,tablet	phone
-underwater	finger	mobile,tablet	phone
-ocean-crash	finger	mobile,tablet	phone
-tiny-tomb	keyboard,arrows	desktop	computer
+# caption: phone (the stage card says plays right here) or computer (it says so and asks for a keyboard)
+# orientation: landscape (the stage carries the turn-the-phone cue while it plays) or portrait
+jewel-blocks	finger	mobile,tablet	phone	portrait
+super-candy-jewels	finger,mouse	mobile,tablet,desktop	phone	portrait
+princess-rescue-fruit-connect	finger	mobile,tablet	phone	portrait
+underwater	finger	mobile,tablet	phone	landscape
+ocean-crash	finger	mobile,tablet	phone	portrait
+tiny-tomb	keyboard,arrows	desktop	computer	portrait
+spin-unlock	mouse,finger	mobile,desktop	phone	landscape
+erase-the-extra-part	mouse,finger	mobile,desktop	phone	landscape
+scampurr	mouse,finger	mobile,desktop	phone	landscape
+house-design-match-3	mouse,finger	mobile,desktop	phone	landscape
+arrow-escape-maze-puzzle	mouse,finger	mobile,desktop	phone	landscape

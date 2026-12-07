@@ -567,6 +567,30 @@ def allowance_caption(slug):
             return parts[3].strip() if len(parts) > 3 else "phone"
     return "phone"
 
+def _allowance_parts(slug):
+    f = ROOT / "tools" / "gen" / "control-allowance.tsv"
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if parts[0] == slug:
+            return parts
+    return None
+
+def allowance_orientation(slug):
+    """portrait or landscape, as the allowance file records it."""
+    parts = _allowance_parts(slug)
+    if parts and len(parts) > 4 and parts[4].strip():
+        return parts[4].strip()
+    return "portrait"
+
+def allowance_platform(slug):
+    """The device tokens the allowance file allows."""
+    parts = _allowance_parts(slug)
+    if parts and len(parts) > 2:
+        return {x.strip() for x in parts[2].split(",") if x.strip()}
+    return {"mobile", "tablet", "desktop"}
+
 CAPTION = {
     "en": "Free • No download • Runs in the browser on a computer",
     "ar": "مجانية • بدون تحميل • تعمل في المتصفّح على حاسب",
@@ -580,6 +604,37 @@ NEEDS = {
 PLAYREQ_CSS = ('.poster .play-req{position:relative;z-index:1;font-size:12.5px;font-weight:700;'
                'color:#ffd9a0;background:rgba(255,202,40,.16);border:1px solid rgba(255,202,40,.5);'
                'border-radius:999px;padding:5px 12px;margin:0 10px;text-align:center;max-width:92%}')
+
+CUE = {
+    "en": "Turn your phone sideways to play this one",
+    "ar": "أدر هاتفك إلى الوضع الأفقي لتلعب هذه اللعبة",
+    "fr": "Tournez votre téléphone en mode paysage pour jouer à ce jeu",
+}
+OPEN = {
+    "en": "Open boxgames.online on a computer to play this one",
+    "ar": "افتح boxgames.online على حاسب لتلعب هذه اللعبة",
+    "fr": "Ouvrez boxgames.online sur un ordinateur pour jouer à ce jeu",
+}
+# A game the allowance says is a computer game must not offer a phone a button that
+# starts it: below the desktop breakpoint the poster shows the requirement and the
+# way to the game instead of a play circle, and nothing loads the frame.
+GATE_CSS = (
+    '.poster .gate{display:none}'
+    '@media (max-width:820px){'
+    '.poster{pointer-events:none;cursor:default}'
+    '.poster .play-circle,.poster .play-label,.poster .play-sub,.poster .play-req{display:none !important}'
+    '.poster .gate{display:flex;flex-direction:column;align-items:center;gap:10px;position:relative;z-index:2;padding:0 16px;text-align:center}'
+    '.poster .gate b{font-size:13px;font-weight:700;color:#ffd9a0;background:rgba(255,202,40,.16);border:1px solid rgba(255,202,40,.5);border-radius:999px;padding:6px 12px;max-width:100%}'
+    '.poster .gate span{font-size:13px;line-height:1.5;color:#f2efff;text-shadow:0 2px 8px rgba(0,0,0,.8)}'
+    '}')
+GATE_JS = ('<script>function gatePhone(){var p=document.getElementById("poster");if(!p)return;'
+           'var small=window.matchMedia("(max-width:820px)").matches;'
+           'if(small){p.setAttribute("aria-disabled","true");}else{p.removeAttribute("aria-disabled");}}'
+           'gatePhone();window.addEventListener("resize",gatePhone);'
+           'document.addEventListener("click",function(e){'
+           'var t=e.target,p=t&&t.closest?t.closest(".poster"):null;'
+           'if(p&&window.matchMedia("(max-width:820px)").matches){e.preventDefault();e.stopPropagation();}},true);'
+           '</script>')
 
 def build(slug, lang, dry=False):
     spec = SPECS[slug]
@@ -645,6 +700,12 @@ def build(slug, lang, dry=False):
     once(r"--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+", geom, "geometry")
     land = pw > ph
     once(r'class="stage stage-(?:port|land)"', 'class="stage stage-%s"' % ("land" if land else "port"), "stage class")
+    # a landscape game in a portrait phone says so, with the bar every other page uses
+    if allowance_orientation(slug) == "landscape":
+        once(r'(<div class="stage-frame">)',
+             '<p class="turn-cue" role="note"><span aria-hidden="true">\u21bb</span> %s</p>\n    <div class="stage-frame">' % CUE[lang],
+             "turn-the-phone cue")
+        once(r'<body ', '<body class="rot-play" ', "body rot-play")
     # a game the allowance says needs a computer must say so before the tap, not after it
     if allowance_caption(slug) == "computer":
         once(r'<span class="play-sub">[^<]*</span>',
@@ -653,6 +714,13 @@ def build(slug, lang, dry=False):
              '<span class="play-req">%s</span>\n        <span class="play-circle">' % NEEDS[lang],
              "stage requirement line")
         once(r'</style>', PLAYREQ_CSS + '</style>', "play-req css")
+    # a computer-only game is not launchable on a phone at all: no circle, no frame
+    if allowance_platform(slug) == {"desktop"}:
+        once(r'(<span class="play-sub">[^<]*</span>)',
+             lambda m: m.group(1) + '\n        <span class="gate"><b>%s</b><span>%s</span></span>' % (NEEDS[lang], OPEN[lang]),
+             "phone gate")
+        once(r'</style>', GATE_CSS + '</style>', "gate css")
+        once(r'</body>', GATE_JS + '\n</body>', "gate guard")
     once(r'(<span class="chip">)[^<]*(</span>)', lambda m: m.group(1) + spec["category"][LANGS.index(lang)] + m.group(2), "stage chip")
     if spec.get("crumb_href"):
         # only the crumb inside the breadcrumb nav; the header and footer carry category links too
