@@ -187,7 +187,9 @@ def build(slug, lang, dry=False):
     gar = f"{pw}/{ph}"
     garr = "%.5f" % (ph / pw)
     garp = "%.5f" % (pw / ph)
-    geom = f"--gar:{gar};--garr:{garr};--garp:{garp};--gpos:{ph}/{pw};--gposr:{garr}"
+    # --gpos sizes the stage, so it must be the same pair as --gar (w/h), with
+    # --gposr its w/h decimal. A turned pair here crops the poster badly.
+    geom = f"--gar:{gar};--garr:{garr};--garp:{garp};--gpos:{gar};--gposr:{garp}"
     once(r"--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+", geom, "geometry")
     land = pw > ph
     once(r'class="stage stage-(?:port|land)"', 'class="stage stage-%s"' % ("land" if land else "port"), "stage class")
@@ -281,6 +283,17 @@ def build(slug, lang, dry=False):
         out = ROOT / OUT[lang] / slug / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(s, encoding="utf-8")
+    # refuse a page whose stage ratio was written turned against the poster
+    written = out.read_text(encoding="utf-8")
+    w_gar = re.findall(r"--gar:(\d+/\d+)", written)
+    w_gpos = re.findall(r"--gpos:(\d+/\d+)", written)
+    w_garp = re.findall(r"--garp:([\d.]+)", written)
+    w_gposr = re.findall(r"--gposr:([\d.]+)", written)
+    if not (len(w_gar) == len(w_gpos) == len(w_garp) == len(w_gposr) == 1):
+        raise SystemExit(f"{slug}:{lang}: geometry declarations are not single, refusing")
+    if w_gpos[0] != w_gar[0] or w_gposr[0] != w_garp[0]:
+        raise SystemExit(f"{slug}:{lang}: --gpos {w_gpos[0]} / --gposr {w_gposr[0]} disagree "
+                         f"with --gar {w_gar[0]} / --garp {w_garp[0]}, refusing")
     print(f"  {lang}: {out} {len(s)} bytes, body words {words}")
     return out
 
