@@ -30,3 +30,4 @@ screw-sort-3d-screw-puzzle	pass	main 7 Dec	portrait 405x720, gameId Z8STR8; fram
 merge-for-renovation	pass	main 7 Dec	portrait 405x720, gameId N7V4AT; frame shows counters 200/50/10 with a +30 badge, cake quest card, crate grid numbered 2,3,4,5,8, tooltip [Level 3] Mixer after a merge
 falling-fruits	pass	main 7 Dec	portrait 405x720, gameId 7S91IF; mid-play capture score 12, x2 badge, merged 8 tile, timer 9:41, HUD visible
 princess-rescue-fruit-connect	pass	touch harness 12-07	responds to touch; the mouse is provisional
+underwater	pass	touch harness 12-23	1.781 landscape strip; a finger drag moved the moves counter 15 to 14 and the seahorse counter 20 to 16, board changed

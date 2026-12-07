@@ -1,0 +1,38 @@
+==TITLE
+Underwater Adventures: Match 3
+==DESC
+Échangez des tuiles marines voisines, alignez-en trois d'une même sorte, et videz la grille avant la fin des coups.
+==LEDE
+Un ruban Moves qui affiche 14, deux compteurs à 16 et 20, et une grille large de huit avec des tortues, des pieuvres, des étoiles de mer et des hippocampes. Underwater Adventures: Match 3 est un jeu d'alignement joué dans un cadre paysage.
+==ALT
+underwater adventures match 3
+==ARTICLE
+<h2 class="sec">Ce qu'est Underwater Adventures: Match 3</h2>
+<p>Underwater Adventures: Match 3 est un jeu d'alignement sur une grille marine. Un tour est l'échange de deux tuiles voisines, et trois pièces d'une même sorte alignées disparaissent. L'éditeur le décrit comme un jeu où l'on échange des tuiles pour aligner des symboles marins, vide la grille et progresse dans des niveaux sous-marins, avec des bonus qui viennent des gros alignements, ce qui correspond à ce que montre le cadre.</p>
+<p>Le cadre est en paysage, plus large que haut, et le jeu entier tient dedans : une colonne de compteurs à gauche, la grille au milieu, une colonne de bonus à droite.</p>
+<h2 class="sec">L'écran tel que l'image le montre</h2>
+<p>En haut à gauche, un ruban rouge qui affiche Moves, avec 14 en dessous. À côté, une carte blanche avec deux compteurs : un hippocampe rouge avec 16 et une étoile jaune avec 20. Sous la carte, un badge de pièces qui affiche 200. En haut à droite, un engrenage bleu unique sur un bouton rond.</p>
+<p>La grille occupe le milieu du cadre sur un panneau bleu, et l'eau derrière est turquoise, traversée par la lumière qui descend.</p>
+<h2 class="sec">Les tuiles de la grille</h2>
+<p>Quatre sortes remplissent la grille : des tortues vertes vues de dessus, des pieuvres violettes, des étoiles de mer jaunes et des hippocampes rouges. La grille fait huit cases de large et huit de haut sur l'image, sans trou, donc un échange est possible presque partout.</p>
+<p>Deux de ces sortes sont celles que demandent les compteurs du haut : l'hippocampe et l'étoile. C'est l'objectif que montre le cadre, et les nombres à côté indiquent ce qui est déjà réuni.</p>
+<h2 class="sec">Le ruban des coups et les deux compteurs</h2>
+<p>Moves à 14 est la limite de la partie : chaque échange en coûte un, qu'il aligne quelque chose ou non. Les deux compteurs en sont séparés. Chacun compte une sorte de tuile, et les nombres 16 et 20 se tiennent à côté de l'hippocampe et de l'étoile.</p>
+<p>L'écran répond donc à trois questions à la fois, et c'est pourquoi il se lit de gauche à droite : combien de coups restent, ce qui est réuni de chaque sorte, et combien de pièces on possède.</p>
+<h2 class="sec">Les trois bonus de droite</h2>
+<p>Sur le bord droit, trois boutons carrés, chacun avec un prix en pièces en dessous : 50, 100 et 200. Le premier porte une forme bleue, le deuxième un poisson-globe violet, le troisième un coquillage rose. Le badge de pièces à gauche affiche 200, donc les deux premiers sont à portée de ce qui est en main et le troisième coûte exactement le solde.</p>
+<p>L'image ne montre pas ce que chacun fait en jeu, donc rien ici ne l'affirme. Elle montre une liste de prix et un solde.</p>
+<h2 class="sec">La sirène de gauche</h2>
+<p>Une sirène se tient dans le coin inférieur gauche : cheveux turquoise qui tirent vers le violet, un haut blanc avec une étoile jaune, un short vert, des boucles d'oreilles rouges et une pince coquillage dans les cheveux. Elle est dessinée en grand, environ un tiers de la hauteur du cadre, et elle ne participe pas à la grille.</p>
+<p>C'est le visage du jeu et non une pièce, ce qui vaut la peine d'être dit clairement, parce qu'un lecteur peut se demander si elle fait partie des tuiles.</p>
+<h2 class="sec">Comment on y joue ici</h2>
+<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Le contrôle est un glissement : une tuile est tirée sur une voisine et les deux s'échangent, ce qui a été essayé sur cette version au doigt, et le compteur de coups est passé de 15 à 14 tandis que celui de l'hippocampe passait de 20 à 16.</p>
+<p>La souris n'a pas été essayée, donc le site indique l'appareil comme téléphone et tablette et le contrôle au doigt. Le cadre est en paysage, donc un téléphone tenu à l'horizontale.</p>
+==FAQ
+<details><summary>Underwater Adventures: Match 3 est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Faites glisser une tuile sur une voisine pour les échanger. Trois pièces d'une même sorte alignées disparaissent, et chaque échange coûte un des coups du ruban Moves en haut à gauche.</p></details>
+<details><summary>Quelles sont les tuiles de la grille ?</summary><p>Quatre sortes : des tortues vertes, des pieuvres violettes, des étoiles de mer jaunes et des hippocampes rouges. La grille fait huit cases de large et huit de haut sur l'image.</p></details>
+<details><summary>Que sont les compteurs 16 et 20 ?</summary><p>Ils comptent deux sortes de tuiles pour l'objectif, l'hippocampe et l'étoile, et les nombres à côté indiquent ce qui est déjà réuni.</p></details>
+<details><summary>Que sont les trois boutons de droite ?</summary><p>Des bonus à 50, 100 et 200 pièces, avec une forme bleue, un poisson-globe violet et un coquillage rose. Le badge de pièces à gauche affiche 200.</p></details>
+<details><summary>Qui est la sirène ?</summary><p>Le personnage dessiné dans le coin inférieur gauche, cheveux turquoise et violets, une étoile sur son haut. Ce n'est pas une tuile et elle ne participe pas à la grille.</p></details>
+<details><summary>Fonctionne-t-il à la souris ?</summary><p>Cela n'a pas été essayé. Ce qui a été essayé, c'est le glissement au doigt, qui a fait bouger le compteur de coups et celui de l'hippocampe, et c'est pourquoi le site indique téléphone et tablette et un contrôle au doigt.</p></details>

@@ -1,0 +1,38 @@
+==TITLE
+Underwater Adventures: Match 3
+==DESC
+Swap neighbouring sea tiles, line three of a kind up, and clear the board before the moves run out.
+==LEDE
+A Moves ribbon reading 14, two collection counters at 16 and 20, and an eight-wide grid of turtles, octopuses, starfish and seahorses. Underwater Adventures: Match 3 is a match-three game played in a landscape frame.
+==ALT
+underwater adventures match 3
+==ARTICLE
+<h2 class="sec">What Underwater Adventures: Match 3 is</h2>
+<p>Underwater Adventures: Match 3 is a match-three game set on a sea board. A turn is a swap of two neighbouring tiles, and three of a kind in a line clear. The publisher describes it as swapping tiles to align sea symbols, clearing the board and moving through underwater levels, with power-ups for bigger matches, which is the same picture the frame gives.</p>
+<p>The frame is landscape, wider than it is tall, and the whole game fits inside it: a column of counters on the left, the board in the middle, a column of boosters on the right.</p>
+<h2 class="sec">The screen as the picture shows it</h2>
+<p>Top left is a red ribbon that reads Moves, with 14 under it. Beside it sits a white card with two counters: a red seahorse with 16 and a yellow star with 20. Under the card is a coin badge reading 200. Top right is a single blue gear on a round button.</p>
+<p>The board fills the middle of the frame on a blue panel, and the water behind it is turquoise with light coming down from above.</p>
+<h2 class="sec">The tiles on the board</h2>
+<p>Four kinds fill the grid: green turtles seen from above, purple octopuses, yellow starfish and red seahorses. The grid is eight wide and eight deep in the picture and there are no gaps, so a swap is available almost everywhere.</p>
+<p>Two of those kinds are also what the counters at the top are asking for: the seahorse counter and the star counter. That is the goal the frame shows, and the numbers beside them are what has been collected so far.</p>
+<h2 class="sec">The moves ribbon and the two counters</h2>
+<p>Moves at 14 is the limit on the run: every swap spends one, whether or not it clears a line. The two counters are separate from it. Each counts one kind of tile, and the numbers 16 and 20 sit beside the seahorse and the star.</p>
+<p>So the screen answers three questions at once, which is why it is worth reading left to right: how many moves are left, what has been gathered of each kind, and how many coins you hold.</p>
+<h2 class="sec">The three boosters on the right</h2>
+<p>Down the right edge are three square buttons, each with a coin cost under it: 50, 100 and 200. The first shows a blue shape, the second a purple pufferfish, the third a pink shell. The coin badge on the left reads 200, so the top two are within reach of what is held and the third costs exactly the balance.</p>
+<p>The frame does not show what any of them does in play, so nothing here claims it. What it shows is a price list and a balance.</p>
+<h2 class="sec">The mermaid on the left</h2>
+<p>A mermaid stands in the bottom left corner: teal hair shading into purple, a white top with a yellow star on it, green shorts, red earrings and a shell clip in her hair. She is drawn large, roughly a third of the frame's height, and she takes no part in the board.</p>
+<p>She is the game's face rather than a piece, which is worth saying plainly because a reader looking at the picture may wonder whether she is one of the tiles.</p>
+<h2 class="sec">How it plays here</h2>
+<p>The game runs inside the frame on the site, in the browser, with nothing to install and no sign-up. The control is a drag: a tile is pulled onto a neighbouring one and the two swap, and that was tried on this build with a finger and the moves counter went from 15 to 14 and the seahorse counter from 20 to 16.</p>
+<p>A mouse has not been tried, so the site records the device as phone and tablet and the control as a finger. The frame is landscape, which means a phone held sideways.</p>
+==FAQ
+<details><summary>Is Underwater Adventures: Match 3 free?</summary><p>Yes. It runs in the browser on the site with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Drag a tile onto a neighbouring one to swap them. Three of a kind in a line clear, and every swap spends one of the moves in the ribbon at the top left.</p></details>
+<details><summary>What are the tiles on the board?</summary><p>Four kinds: green turtles, purple octopuses, yellow starfish and red seahorses. The grid is eight wide and eight deep in the picture.</p></details>
+<details><summary>What are the 16 and 20 counters?</summary><p>They count two kinds of tile for the goal, the seahorse and the star, and the numbers beside them are what has been gathered so far.</p></details>
+<details><summary>What are the three buttons on the right?</summary><p>Boosters priced at 50, 100 and 200 coins, with a blue shape, a purple pufferfish and a pink shell on them. The coin badge on the left reads 200.</p></details>
+<details><summary>Who is the mermaid?</summary><p>The character drawn in the bottom left corner, teal and purple hair with a star on her top. She is not a tile and takes no part in the board.</p></details>
+<details><summary>Does it work with a mouse?</summary><p>That has not been tried. What was tried is the drag with a finger, which moved the moves counter and the seahorse counter, so the site records phone and tablet and a finger control.</p></details>
