@@ -25,3 +25,9 @@
 .shelf-count{font-size:var(--fs-label);font-weight:var(--fw-ui);color:var(--muted);margin-inline-start:6px}
 .ends{margin:var(--s5) 0 var(--s6)}
 .ends .pill{background:var(--accent);color:var(--accent-ink);font-weight:var(--fw-title)}
+/* 7. spacing rhythm: two section gaps, one grid gap, everywhere */
+h2.sec{margin:var(--s6) 0 var(--s3)}
+.article h3{margin-top:var(--s5)}
+.article figure,.shots-row figure{margin:var(--s5) 0}
+.foot{margin-top:var(--s7)}
+@media (min-width:900px){h2.sec{margin-top:var(--s7)}}

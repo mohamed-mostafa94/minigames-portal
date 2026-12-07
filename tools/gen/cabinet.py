@@ -63,8 +63,8 @@ BAND = """
   .stage.band .band-bd{position:absolute;inset:calc(-1 * var(--band-backdrop-bleed));z-index:1;
     background-size:cover;background-position:center;background-repeat:no-repeat;
     filter:blur(var(--band-backdrop-blur)) brightness(var(--band-backdrop-dim)) saturate(1.1)}
-  body:has(.layout) .stage.band .stage-frame{position:relative;z-index:2;height:100%;width:auto;
-    aspect-ratio:var(--gpos);margin:0 auto;max-width:100%;background:transparent}
+  body:has(.layout) .stage.band .stage-frame{position:relative;z-index:2;height:100% !important;width:auto;
+    aspect-ratio:var(--gpos);margin:0 auto;max-width:100%;background:transparent;flex:0 0 auto}
   .stage.band .stage-frame iframe{position:absolute;inset:0;width:100%;height:100%}
   .stage.band .poster{position:absolute;inset:0}
   .stage.band .stage-bar{position:static;display:contents}
@@ -123,14 +123,14 @@ def band_markup(html):
     """Add the band class and the blurred backdrop the band shows behind the poster."""
     if 'class="band-bd"' in html:
         return html
-    m = re.search(r'<div class="stage (stage-[a-z]+)" id="stage"', html)
+    m = re.search(r'<div class="stage ((?:stage-[a-z]+ ?)+)" id="stage"', html)
     if not m:
         return html
-    html = html[:m.start()] + '<div class="stage %s band" id="stage"' % m.group(1) + html[m.end():]
+    html = html[:m.start()] + '<div class="stage %s band" id="stage"' % m.group(1).strip() + html[m.end():]
     pm = re.search(r'<img class="poster-bg" src="([^"]+)"', html)
     if not pm:
         return html
-    opener = re.search(r'(<div class="stage stage-[a-z]+ band" id="stage"[^>]*>\n)', html)
+    opener = re.search(r'(<div class="stage (?:stage-[a-z]+ )+band" id="stage"[^>]*>\n)', html)
     if not opener:
         return html
     bd = '    <div class="band-bd" aria-hidden="true" style="background-image:url(\'%s\')"></div>\n' % pm.group(1)

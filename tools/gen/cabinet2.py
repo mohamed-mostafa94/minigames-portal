@@ -22,12 +22,18 @@ LINK = '<link rel="stylesheet" href="/assets/cabinet-listing.css">'
 T = {
     "en": dict(all="All", two="Two-player", empty="No two-player games here. Clear the filter.",
                count="{n} games, no install, nothing to download",
+               lede="Pick any tile and it starts on this page. No sign-up and no payment.",
+               match="{n} games match \u201c{q}\u201d",
                label="Categories", emptycat="No games in this category."),
     "ar": dict(all="الكل", two="لاعبان", empty="لا توجد ألعاب للاعبين هنا. أزل التصفية.",
                count="{n} لعبة، بلا تثبيت وبلا تنزيل",
+               lede="اختر أي بطاقة وتبدأ اللعبة هنا. بلا تسجيل وبلا دفع.",
+               match="{n} لعبة تطابق \u201c{q}\u201d",
                label="الفئات", emptycat="لا توجد ألعاب في هذه الفئة."),
     "fr": dict(all="Tout", two="Deux joueurs", empty="Aucun jeu à deux joueurs ici. Retirez le filtre.",
                count="{n} jeux, sans installation, rien à télécharger",
+               lede="Choisissez une vignette et le jeu démarre ici. Sans inscription et sans paiement.",
+               match="{n} jeux correspondent à \u00ab {q} \u00bb",
                label="Catégories", emptycat="Aucun jeu dans cette catégorie."),
 }
 HOME = {"en": ROOT / "index.html", "ar": ROOT / "ar" / "index.html", "fr": ROOT / "fr" / "index.html"}
@@ -68,6 +74,12 @@ CSS = """
 .shelf-count{font-size:var(--fs-label);font-weight:var(--fw-ui);color:var(--muted);margin-inline-start:6px}
 .ends{margin:var(--s5) 0 var(--s6)}
 .ends .pill{background:var(--accent);color:var(--accent-ink);font-weight:var(--fw-title)}
+/* 7. spacing rhythm: two section gaps, one grid gap, everywhere */
+h2.sec{margin:var(--s6) 0 var(--s3)}
+.article h3{margin-top:var(--s5)}
+.article figure,.shots-row figure{margin:var(--s5) 0}
+.foot{margin-top:var(--s7)}
+@media (min-width:900px){h2.sec{margin-top:var(--s7)}}
 """
 
 CHIP = re.compile(r'<span class="chip">([^<]*)</span>')
@@ -135,6 +147,8 @@ def apply(lang, dry=False):
                 % (html.escape(c, quote=True), "1" if two else "0", slug))
     page = re.sub(r'<a class="icard"(?: data-cat="[^"]*")?(?: data-two="[^"]*")? href="\.\./game/([^/]+)/"', tag, page)
 
+    if 'class="chips"' in page:
+        page = re.sub(r'<div class="chips"[^>]*>.*?</div>', chips, page, count=1, flags=re.S)
     if 'class="chips"' not in page:
         page = page.replace('<div class="igrid">', chips + '\n<div class="attrline">'
                             '<button class="attr-toggle" type="button" id="twoToggle" aria-pressed="false">'
@@ -146,8 +160,12 @@ def apply(lang, dry=False):
                   lambda m: m.group(1) + t["two"] + " · " + str(two_total) + m.group(2), page, count=1)
     page = re.sub(r'(<p class="empty" id="emptyState" hidden>)[^<]*(</p>)',
                   lambda m: m.group(1) + t["empty"] + m.group(2), page, count=1)
+    page = page.replace('<p class="count-line">', '<p class="count-line" id="countLine">')
     if 'class="count-line"' not in page:
-        page = re.sub(r'(</h1>\n)', r'\1<p class="count-line">' + t["count"].format(n=len(slugs)) + "</p>\n", page, count=1)
+        page = re.sub(r'(</h1>\n)', r'\1<p class="count-line" id="countLine">' + t["count"].format(n=len(slugs)) + "</p>\n", page, count=1)
+    page = re.sub(r'<p class="lede">[^<]*</p>', '<p class="lede">' + t["lede"] + "</p>", page, count=1)
+    if 'id="cabFilter"' in page:
+        page = re.sub(r'<script id="cabFilter">.*?</script>', '', page, count=1, flags=re.S)
     if 'id="cabFilter"' not in page:
         js = """<script id="cabFilter">
 (function(){
@@ -155,7 +173,7 @@ def apply(lang, dry=False):
  var cards=[].slice.call(g.querySelectorAll('.icard'));
  var chips=[].slice.call(document.querySelectorAll('.chip-l'));
  var tg=document.getElementById('twoToggle'), empty=document.getElementById('emptyState');
- var cat='all', two=false, LABEL=%s;
+ var cat='all', two=false, LABEL=%s, COUNT=%s;
  function view(){return cards.filter(function(c){return cat==='all'||c.dataset.cat===cat;});}
  function apply(){
   var v=view(), shown=0;
@@ -165,13 +183,14 @@ def apply(lang, dry=False):
    tg.setAttribute('aria-pressed', String(two));
    tg.textContent=LABEL+' · '+n+(cat==='all'?'':' of '+v.length);}
   if(empty){empty.hidden=shown>0; empty.textContent=two?%s:%s;}
+  var cl=document.getElementById('countLine'); if(cl){cl.textContent=COUNT.replace('{n}',shown);}
  }
  chips.forEach(function(b){b.addEventListener('click',function(){cat=b.dataset.cat; apply();});});
  if(tg){tg.addEventListener('click',function(){two=!two; apply();});}
  apply();
 })();
 </script>
-""" % (repr(t["two"]), repr(t["empty"]), repr(t["emptycat"]))
+""" % (repr(t["two"]), repr(t["count"]), repr(t["empty"]), repr(t["emptycat"]))
         page = page.replace("</body>", js + "</body>", 1)
 
     if not dry:
@@ -214,6 +233,70 @@ def apply_home(lang, dry=False):
     return dict(home=lang, new=len(new), played=len(played), two=len(two), total=len(order))
 
 
+SEARCH = {"en": ROOT / "search" / "index.html", "ar": ROOT / "ar" / "search" / "index.html",
+          "fr": ROOT / "fr" / "search" / "index.html"}
+
+
+def apply_search(lang, dry=False):
+    p = SEARCH[lang]
+    page = p.read_text(encoding="utf-8")
+    if "cabinet-listing.css" not in page:
+        page = page.replace("</head>", LINK + "\n</head>", 1)
+    if 'id="searchCount"' not in page:
+        page = page.replace('<div class="igrid" id="res">',
+                            '<p class="count-line" id="searchCount" hidden></p>\n<div class="igrid" id="res">', 1)
+    t = T[lang]
+    new = """(function(){
+  var q = document.getElementById('q'), res = document.getElementById('res'),
+      none = document.getElementById('none'), cnt = document.getElementById('searchCount');
+  var tiles = Array.prototype.slice.call(res.querySelectorAll('.icard'));
+  var MATCH = %s;
+  function run(){
+    var v = q.value.trim().toLowerCase(), armed = v.length >= 2, shown = 0;
+    tiles.forEach(function(t){
+      var hit = armed && t.getAttribute('data-name').indexOf(v) > -1;
+      t.style.display = hit ? '' : 'none'; if (hit) shown++;
+    });
+    res.style.display = armed ? '' : 'none';
+    if (cnt) { cnt.hidden = !armed; cnt.textContent = armed ? MATCH.replace('{n}', shown).replace('{q}', v) : ''; }
+    if (none) { none.hidden = !(armed && shown === 0); }
+  }
+  var initial = new URLSearchParams(location.search).get('q') || '';
+  if (initial) { q.value = initial; }
+  q.addEventListener('input', run);
+  run();
+})();""" % repr(t["match"])
+    import re as _re
+    page = _re.sub(r'\(function\(\)\{\s*var q = document\.getElementById\(' + "'q'" + r'\).*?\}\)\(\);',
+                   new, page, count=1, flags=_re.S)
+    if not dry:
+        p.write_text(page, encoding="utf-8")
+    return dict(search=lang, hasCount='id="searchCount"' in page)
+
+
+FUN_FIX = {"en": ("Fun", "Puzzle & Brain"), "ar": ("مرح", "ألغاز وذكاء"), "fr": ("Fun", "Réflexion")}
+
+
+def migrate_fun(dry=False):
+    """fruit-merge-reloaded was the only game in a category of one with no page behind it."""
+    out = []
+    for lang, (old, new) in FUN_FIX.items():
+        d = ROOT / ("game" if lang == "en" else f"{lang}/game") / "fruit-merge-reloaded"
+        p = d / "index.html"
+        if not p.exists():
+            continue
+        s = p.read_text(encoding="utf-8")
+        before = s
+        s = s.replace('<span class="chip">%s</span>' % old, '<span class="chip">%s</span>' % new)
+        s = s.replace('<b>Category</b><span>%s</span>' % old, '<b>Category</b><span>%s</span>' % new)
+        s = s.replace('<b>الفئة</b><span>%s</span>' % old, '<b>الفئة</b><span>%s</span>' % new)
+        s = s.replace('<b>Catégorie</b><span>%s</span>' % old, '<b>Catégorie</b><span>%s</span>' % new)
+        if s != before and not dry:
+            p.write_text(s, encoding="utf-8")
+        out.append((lang, s != before))
+    return dict(fun=out)
+
+
 CAT2 = {}
 
 
@@ -230,6 +313,11 @@ def main():
         CSS_PATH.write_text(CSS.strip() + "\n", encoding="utf-8")
     for lang in ("en", "ar", "fr"):
         print(apply(lang, dry))
+    print(migrate_fun(dry))
+    for lang in ("en", "ar", "fr"):
+        print(apply(lang, dry))
+    for lang in ("en", "ar", "fr"):
+        print(apply_search(lang, dry))
     load_cat()
     for lang in ("en", "ar", "fr"):
         print(apply_home(lang, dry))

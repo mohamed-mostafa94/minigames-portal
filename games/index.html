@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="21dadaf2a4b362d79c840a492c0c079edfa5b6cd">
+<meta name="build" content="dc1c003ff3e0fcfe1050d955789fd2f46bd80b63">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>All games | Box Games</title>
 <meta name="description" content="Every game in one place: pick one and start instantly, free and with nothing to install.">
@@ -69,14 +69,13 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
   <a href="../">Box Games</a> ‹ <span>All games</span>
 </nav>
 <h1>All games</h1>
-<p class="count-line">144 games, no install, nothing to download</p>
-<p class="lede">Every game in one place: pick one and start instantly, free and with nothing to install.</p>
+<p class="count-line" id="countLine">144 games, no install, nothing to download</p>
+<p class="lede">Pick any tile and it starts on this page. No sign-up and no payment.</p>
 <div class="chips" role="group" aria-label="Categories">
 <button class="chip-l" type="button" data-cat="all" aria-pressed="true">All 144</button>
-<button class="chip-l" type="button" data-cat="Puzzle &amp; Brain" aria-pressed="false">Puzzle & Brain 83</button>
+<button class="chip-l" type="button" data-cat="Puzzle &amp; Brain" aria-pressed="false">Puzzle & Brain 84</button>
 <button class="chip-l" type="button" data-cat="Arcade" aria-pressed="false">Arcade 53</button>
 <button class="chip-l" type="button" data-cat="Cards" aria-pressed="false">Cards 7</button>
-<button class="chip-l" type="button" data-cat="Fun" aria-pressed="false">Fun 1</button>
 </div>
 <div class="attrline"><button class="attr-toggle" type="button" id="twoToggle" aria-pressed="false">Two-player · 4</button></div>
 <p class="empty" id="emptyState" hidden>No two-player games here. Clear the filter.</p>
@@ -201,7 +200,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <a class="icard" data-cat="Puzzle &amp; Brain" data-two="0" href="../game/sands-of-anubis/"><img src="../assets/icons/sands-of-anubis-120.webp" srcset="../assets/icons/sands-of-anubis-120.webp 120w, ../assets/icons/sands-of-anubis-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Sands of Anubis" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Sands of Anubis</span></a>
 <a class="icard" data-cat="Arcade" data-two="0" href="../game/scampurr/"><img src="../assets/icons/scampurr-120.webp" srcset="../assets/icons/scampurr-120.webp 120w, ../assets/icons/scampurr-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Scampurr" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Scampurr</span></a>
 <a class="icard" data-cat="Arcade" data-two="0" href="../game/duckling-rush-io/"><img src="../assets/icons/duckling-rush-io-120.webp" srcset="../assets/icons/duckling-rush-io-120.webp 120w, ../assets/icons/duckling-rush-io-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Duckling Rush.io" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Duckling Rush.io</span></a>
-<a class="icard" data-cat="Fun" data-two="0" href="../game/fruit-merge-reloaded/"><img src="../assets/icons/fruit-merge-reloaded-120.webp" srcset="../assets/icons/fruit-merge-reloaded-120.webp 120w, ../assets/icons/fruit-merge-reloaded-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Fruit Merge Reloaded" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Fruit Merge Reloaded</span></a>
+<a class="icard" data-cat="Puzzle &amp; Brain" data-two="0" href="../game/fruit-merge-reloaded/"><img src="../assets/icons/fruit-merge-reloaded-120.webp" srcset="../assets/icons/fruit-merge-reloaded-120.webp 120w, ../assets/icons/fruit-merge-reloaded-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Fruit Merge Reloaded" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Fruit Merge Reloaded</span></a>
 <a class="icard" data-cat="Puzzle &amp; Brain" data-two="0" href="../game/the-lost-city-puzzle-match-3/"><img src="../assets/icons/the-lost-city-puzzle-match-3-120.webp" srcset="../assets/icons/the-lost-city-puzzle-match-3-120.webp 120w, ../assets/icons/the-lost-city-puzzle-match-3-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="The Lost City Match 3" width="120" height="120" loading="lazy" decoding="async"><span class="nm">The Lost City Match 3</span></a>
 <a class="icard" data-cat="Puzzle &amp; Brain" data-two="0" href="../game/jewel-aquarium/"><img src="../assets/icons/jewel-aquarium-120.webp" srcset="../assets/icons/jewel-aquarium-120.webp 120w, ../assets/icons/jewel-aquarium-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Jewel Aquarium" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Jewel Aquarium</span></a>
 <a class="icard" data-cat="Puzzle &amp; Brain" data-two="0" href="../game/sweet-candy-mania/"><img src="../assets/icons/sweet-candy-mania-120.webp" srcset="../assets/icons/sweet-candy-mania-120.webp 120w, ../assets/icons/sweet-candy-mania-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Sweet Candy Mania" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Sweet Candy Mania</span></a>
@@ -255,13 +254,15 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
   <a href="../search/"><span class="ic">🔍</span>Search</a>
 </nav>
 </div>
+
+
 <script id="cabFilter">
 (function(){
  var g=document.getElementById('grid'); if(!g) return;
  var cards=[].slice.call(g.querySelectorAll('.icard'));
  var chips=[].slice.call(document.querySelectorAll('.chip-l'));
  var tg=document.getElementById('twoToggle'), empty=document.getElementById('emptyState');
- var cat='all', two=false, LABEL='Two-player';
+ var cat='all', two=false, LABEL='Two-player', COUNT='{n} games, no install, nothing to download';
  function view(){return cards.filter(function(c){return cat==='all'||c.dataset.cat===cat;});}
  function apply(){
   var v=view(), shown=0;
@@ -271,6 +272,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
    tg.setAttribute('aria-pressed', String(two));
    tg.textContent=LABEL+' · '+n+(cat==='all'?'':' of '+v.length);}
   if(empty){empty.hidden=shown>0; empty.textContent=two?'No two-player games here. Clear the filter.':'No games in this category.';}
+  var cl=document.getElementById('countLine'); if(cl){cl.textContent=COUNT.replace('{n}',shown);}
  }
  chips.forEach(function(b){b.addEventListener('click',function(){cat=b.dataset.cat; apply();});});
  if(tg){tg.addEventListener('click',function(){two=!two; apply();});}

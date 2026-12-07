@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="21dadaf2a4b362d79c840a492c0c079edfa5b6cd">
+<meta name="build" content="dc1c003ff3e0fcfe1050d955789fd2f46bd80b63">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>ابحث عن لعبة | بوكس جيمز</title>
 <meta name="description" content="ابحث عن اللعبة بالاسم ثم اضغط عليها للعب.">
@@ -48,6 +48,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQQ0YD6HRC");</script>
 <link rel="stylesheet" href="/assets/cabinet.css">
+<link rel="stylesheet" href="/assets/cabinet-listing.css">
 </head>
 <body data-lang="ar" data-ar="https://boxgames.online/ar/search/" data-fr="https://boxgames.online/fr/search/">
 <div class="wrap">
@@ -71,6 +72,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <h1>ابحث عن لعبة</h1>
 <p class="lede">ابحث عن اللعبة بالاسم ثم اضغط عليها للعب.</p>
 <input id="q" class="searchin" type="search" placeholder="اكتب اسم اللعبة" autocomplete="off">
+<p class="count-line" id="searchCount" hidden></p>
 <div class="igrid" id="res">
 <a class="icard" data-name="snake" href="../game/snake/"><img src="../../assets/icons/snake-120.webp" srcset="../../assets/icons/snake-120.webp 120w, ../../assets/icons/snake-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Snake" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Snake</span></a>
 <a class="icard" data-name="2048" href="../game/2048/"><img src="../../assets/icons/2048-120.webp" srcset="../../assets/icons/2048-120.webp 120w, ../../assets/icons/2048-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="2048" width="120" height="120" loading="lazy" decoding="async"><span class="nm">2048</span></a>
@@ -219,12 +221,19 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 </nav>
 <script>
 (function(){
-  var q = document.getElementById('q'), res = document.getElementById('res'), none = document.getElementById('none');
+  var q = document.getElementById('q'), res = document.getElementById('res'),
+      none = document.getElementById('none'), cnt = document.getElementById('searchCount');
   var tiles = Array.prototype.slice.call(res.querySelectorAll('.icard'));
+  var MATCH = '{n} لعبة تطابق “{q}”';
   function run(){
-    var v = q.value.trim().toLowerCase(), shown = 0;
-    tiles.forEach(function(t){ var hit = !v || t.getAttribute('data-name').indexOf(v) > -1; t.style.display = hit ? '' : 'none'; if (hit) shown++; });
-    none.hidden = shown > 0;
+    var v = q.value.trim().toLowerCase(), armed = v.length >= 2, shown = 0;
+    tiles.forEach(function(t){
+      var hit = armed && t.getAttribute('data-name').indexOf(v) > -1;
+      t.style.display = hit ? '' : 'none'; if (hit) shown++;
+    });
+    res.style.display = armed ? '' : 'none';
+    if (cnt) { cnt.hidden = !armed; cnt.textContent = armed ? MATCH.replace('{n}', shown).replace('{q}', v) : ''; }
+    if (none) { none.hidden = !(armed && shown === 0); }
   }
   var initial = new URLSearchParams(location.search).get('q') || '';
   if (initial) { q.value = initial; }
