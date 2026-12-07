@@ -243,6 +243,9 @@ GTAG_DEFERRED = ('<script>(function(){function l(){var s=document.createElement(
                  'else{window.addEventListener("load",l,{once:true});}})();</script>')
 EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}\n"
              ".b2-intro{margin:0 12px 14px;max-width:76ch;color:#c3bee0;font-size:14.5px;line-height:1.6}\n"
+             # the intro lives inside the tile grid so the first tiles are above the fold at 390
+             ".b2-g>.b2-intro,.b2-g>.b2-sub{grid-column:1/-1;order:-3;margin:2px 0 8px;max-width:76ch;padding:0 2px}\n"
+             "@media (min-width:760px){.b2-g>.b2-intro,.b2-g>.b2-sub{order:-1;margin:6px 0 10px;padding:0}}\n"
              # landscape with a game playing: the frame takes the screen and the page chrome steps out of the way
              "body.land-full .stage-bar{position:absolute;top:0;left:0;right:0;z-index:5;border-bottom:0;"
              "background:linear-gradient(180deg,rgba(10,10,11,.82),rgba(10,10,11,0));justify-content:flex-end;pointer-events:none;"
@@ -564,6 +567,28 @@ def write_out(path, s):
     p.write_text(s, encoding="utf-8")
 
 
+def grid_block(cards, intro_html=None, split_mobile=6, split_desk=20):
+    """The tile grid, with the page intro inside it instead of above it.
+
+    At 390 the paragraph sat between the count line and the grid and pushed the first
+    tile below the fold. It now comes after two rows of tiles on mobile (three columns,
+    so six tiles) and after two rows of ten on desktop. The heading and the count line
+    stay where they were and every word of the paragraph stays on the page; only its
+    position changes. Negative order values sort the leading tiles ahead of the
+    paragraph, so the markup stays a single grid with no second wrapper.
+    """
+    if not intro_html:
+        return '<div class="b2-g">%s</div>' % "".join(cards)
+    parts = []
+    for i, c in enumerate(cards):
+        if i < split_desk:
+            c = c.replace('<a class="b2-c"', '<a class="b2-c" style="order:%d"'
+                          % (-4 if i < split_mobile else -2), 1)
+        parts.append(c)
+    parts.insert(split_mobile, intro_html)
+    return '<div class="b2-g">%s</div>' % "".join(parts)
+
+
 def build_home(lang):
     path = {"en": "index.html", "ar": "ar/index.html", "fr": "fr/index.html"}[lang]
     s = read_src(path)
@@ -587,9 +612,8 @@ def build_home(lang):
                % (COUNTS["all"], t["games"], t["install"],
                   "/games/" if lang == "en" else "/%s/games/" % lang, t["sort"]))
     intro = lede(s)
-    if intro:
-        out.append(intro.replace('class="lede"', 'class="b2-intro"'))
-    out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)))
+    out.append(grid_block([card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)],
+                          intro.replace('class="lede"', 'class="b2-intro"') if intro else None))
     out.append('<div class="homefoot">%s%s%s</div>' % (kept_tail, footer, tail))
     write_out(path, "".join(out))
 
@@ -671,9 +695,8 @@ def build_all(lang):
     out.append(chips(lang, "all"))
     out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p></div>'
                % (COUNTS["all"], t["games"], t["install"]))
-    if lede:
-        out.append(lede.replace('class="lede"', 'class="b2-sub"'))
-    out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)))
+    out.append(grid_block([card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)],
+                          lede.replace('class="lede"', 'class="b2-sub"') if lede else None))
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
     write_out(path, "".join(out))
 
