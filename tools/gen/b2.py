@@ -605,11 +605,17 @@ def build_game(lang, g):
     # --garr and --garp disagree between pages, --gposr matches the rendered frame on every page checked
     gm = re.search(r"--gposr:([0-9.]+)", stage) or re.search(r"--garr:([0-9.]+)", stage)
     style = ' style="--gcardr:%s"' % gm.group(1) if gm else ""
+    # The notice card is a branch of the page, not a piece of copy: it hides the frame and shows the
+    # turn cue in its place. So the card is only allowed where a cue line exists to fill it. Without
+    # this guard, any page that loses its cue silently becomes a card carrying the game name and no
+    # way to start the game (7 Dec, the ten "all" games). A page with no cue line keeps its frame.
+    has_cue_line = 'class="up-cue"' in stage or 'class="turn-cue"' in stage
     cls = "b2-gcard b2-gcard-narrow" if (gm and float(gm.group(1)) < 1) else "b2-gcard"
-    if g["slug"] in CUE_LIES:
+    if gm and float(gm.group(1)) < 0.889 and not has_cue_line:
+        # a portrait frame with no notice to show: give it the screen height instead of a 169px strip
         cls += " b2-all"
     # a capped frame under 200px wide is not a playable size on a landscape screen: show the cover instead
-    if gm and float(gm.group(1)) < 0.889 and g["slug"] not in CUE_LIES:
+    if gm and float(gm.group(1)) < 0.889 and has_cue_line:
         name = re.search(r'class="poster" id="poster" aria-label="([^"]+)"', stage)
         if name:
             cls += " b2-gcard-cover"
