@@ -232,7 +232,10 @@ EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}
              "body.rot-full .turn-cue{position:fixed;left:0;right:0;top:50%;transform:translateY(-50%);z-index:7;"
              "display:flex!important;justify-content:center;text-align:center;background:transparent;border:0;"
              "font-size:17px;padding:0 24px;line-height:1.45}\n"
-             "body.rot-play .turn-cue{margin-top:0}\n")
+             "body.rot-play .turn-cue{margin-top:0}\n"
+             # phone: the approved intro stays whole, but it takes less room above the grid so a row of games survives the fold
+             "@media (max-width:430px){.b2-intro{font-size:12.5px;line-height:1.4;margin:0 10px 6px;max-width:100%}"
+             ".b2-lead{padding:6px 10px 4px}.b2-chips{padding:6px 10px}.b2-g{gap:8px;padding:0 10px 12px}}\n")
 # Cards below the fold carry their image in data-src and are started by this observer
 # with a 300px margin. The link, the alt text and the name stay in the document, so the
 # crawl sees every game; only the image bytes wait.
