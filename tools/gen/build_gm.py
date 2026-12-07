@@ -333,8 +333,10 @@ if __name__ == "__main__":
     if slug not in SPECS:
         raise SystemExit(f"no spec for {slug}")
     v = verdict_for(slug)
-    if v in ("drop", "hold"):
-        raise SystemExit(f"REFUSED: {slug} is marked {v} in tools/gen/game-verdicts.tsv; it may not be published")
+    # only an explicit pass may be built: hold, drop, pending and a missing row all refuse
+    if v != "pass":
+        raise SystemExit(f"REFUSED: {slug} is marked {v or 'no verdict'} in tools/gen/game-verdicts.tsv; "
+                         "only a pass may be published")
     print(f"building {slug}{' (dry)' if dry else ''}")
     for lang in LANGS:
         build(slug, lang, dry)
