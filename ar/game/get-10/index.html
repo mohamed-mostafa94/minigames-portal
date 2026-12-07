@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="f3c2a0a7de191736feef248eb10b6839e523a4ef">
+<meta name="build" content="e5ede0a75b82e95c886d59297c11f72097989012">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>العب Get 10 عبر الإنترنت مجاناً وبدون تحميل</title>
 <meta name="description" content="العب Get 10 عبر الإنترنت مجاناً وبدون تحميل. لوح 5×5 من المربّعات المرقّمة: اسحب عبر الأرقام المتجاورة لمحوها ورفع النقاط.">
@@ -179,6 +179,14 @@ a{color:inherit;text-decoration:none}
 [dir=rtl] .bnav a{letter-spacing:0;font-size:11px}
 .bnav a.on{color:var(--acc)}
 .bnav a.on svg{stroke-width:2.5}
+@media(min-width:760px) and (max-height:420px) and (orientation:landscape){
+ .b2-gcard.b2-gcard-cover{position:relative;width:min(calc(100% - 48px),560px);height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:26px 56px}
+ .b2-gcard.b2-gcard-cover .stage{position:static;width:100%;height:auto;background:none;border:0;box-shadow:none}
+ .b2-gcard.b2-gcard-cover .stage-frame{display:none!important}
+ .b2-gcard.b2-gcard-cover .turn-cue,.b2-gcard.b2-gcard-cover .up-cue{background:none;border:0;padding:0;font-weight:400;font-size:15px;line-height:1.4;white-space:normal}
+ .b2-gcard.b2-gcard-cover .stage-bar{position:absolute;inset-block-start:8px;inset-inline-end:8px;inset-inline-start:auto;inset-block-end:auto;background:none;width:auto}
+ .b2-gcard.b2-gcard-cover::after{content:attr(data-name);font-size:14px;color:#8b93a1}
+}
 @media(min-width:760px){
  .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
  .b2-chips{top:56px;padding:10px 24px}
@@ -191,12 +199,6 @@ a{color:inherit;text-decoration:none}
  .b2-gcard{width:min(calc(100% - 48px), calc(72vh * var(--gcardr,1.4)));margin:16px auto 0}
  .b2-gcard.b2-gcard-narrow{width:min(calc(100% - 48px), 560px)}
  .b2-gcard.b2-gcard-narrow .stage{width:100%}
- .b2-gcard.b2-gcard-cover{position:relative;width:min(calc(100% - 48px),560px);height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 56px}
- .b2-gcard.b2-gcard-cover .stage{position:static;width:100%;background:none;border:0;box-shadow:none}
- .b2-gcard.b2-gcard-cover .stage-frame{display:none!important}
- .b2-gcard.b2-gcard-cover .turn-cue,.b2-gcard.b2-gcard-cover .up-cue{background:none;border:0;padding:0;font-weight:400;font-size:15px;line-height:1.4;white-space:normal}
- .b2-gcard.b2-gcard-cover .stage-bar{position:absolute;inset-block-start:8px;inset-inline-end:8px;inset-inline-start:auto;inset-block-end:auto;background:none;width:auto}
- .b2-gcard.b2-gcard-cover::after{content:attr(data-name);font-size:14px;color:#8b93a1}
  .b2-gcard.b2-gcard-narrow .stage-frame{max-width:calc((72vh - 56px) * var(--gcardr,1));margin-inline:auto}
  .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
  .b2-glede{padding:8px 24px 0;margin:0 auto}
