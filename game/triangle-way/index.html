@@ -163,10 +163,11 @@ a{color:inherit;text-decoration:none}
 .foot-note,.foot-legal{font-size:11px;color:var(--mut)}
 .foot-legal{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 .bnav{background:rgba(10,10,11,.97);border-top:1px solid var(--line)}
-.bnav .ic{display:none}
-.bnav a{font-size:10px;letter-spacing:.02em;color:var(--mut);padding:15px 0;display:grid;place-items:center}
+.bnav a{font-size:10px;line-height:1.1;letter-spacing:.02em;color:var(--mut);padding:6px 0;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none}
+.bnav a svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke-width .12s}
 [dir=rtl] .bnav a{letter-spacing:0;font-size:11px}
 .bnav a.on{color:var(--acc)}
+.bnav a.on svg{stroke-width:2.5}
 @media(min-width:760px){
  .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
  .b2-chips{top:56px;padding:10px 24px}
@@ -284,9 +285,9 @@ a{color:inherit;text-decoration:none}
   <p class="foot-legal">© 2026 Box Games · <a href="../../faq/">FAQ</a> · <a href="../../about/">About</a> · <a href="../../privacy/">Privacy</a> · <a href="../../terms/">Terms</a></p>
 </footer>
 <nav class="bnav" aria-label="main">
-  <a href="../../"><span class="ic">🏠</span>Home</a>
-  <a href="../../games/" class="on"><span class="ic">🎮</span>All games</a>
-  <a href="../../search/"><span class="ic">🔍</span>Search</a>
+  <a href="../../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.7v11h12.8v-11"/></svg>Home</a>
+  <a href="../../games/" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="3.2" y="13.6" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="13.6" width="7.2" height="7.2" rx="1.6"/></svg>All games</a>
+  <a href="../../search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg>Search</a>
 </nav>
 </div>
 <script src="../../assets/site.25be5ea169.js"></script>
