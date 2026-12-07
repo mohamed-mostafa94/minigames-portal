@@ -31,3 +31,5 @@ merge-for-renovation	pass	main 7 Dec	portrait 405x720, gameId N7V4AT; frame show
 falling-fruits	pass	main 7 Dec	portrait 405x720, gameId 7S91IF; mid-play capture score 12, x2 badge, merged 8 tile, timer 9:41, HUD visible
 princess-rescue-fruit-connect	pass	touch harness 12-07	responds to touch; the mouse is provisional
 underwater	pass	touch harness 12-23	1.781 landscape strip; a finger drag moved the moves counter 15 to 14 and the seahorse counter 20 to 16, board changed
+ocean-crash	pass	touch harness 12-27	0.732 drawn band, portrait; the down button drops the piece and it locks; arrows and rotate could not be separated from gravity, so the page does not claim them
+tiny-tomb	pass	touch harness 12-27	0.751 portrait, keyboard only; a held ArrowRight moved the explorer

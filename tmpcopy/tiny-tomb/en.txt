@@ -1,0 +1,35 @@
+==TITLE
+Tiny Tomb
+==DESC
+Walk an explorer through a tomb of cubed rooms, collect coins and keys, and keep the three hearts.
+==LEDE
+An isometric grass room floating in a green haze, a coin counter at 000, a key counter at 0, and three red hearts in the corner. Tiny Tomb is a room-by-room tomb explorer, and it wants a keyboard.
+==ALT
+tiny tomb
+==ARTICLE
+<h2 class="sec">What Tiny Tomb is</h2>
+<p>Tiny Tomb is an explorer game set in a blocky tomb cut into cubed rooms. The publisher describes waking up as an explorer in a tomb divided into many cubed rooms, moving around with the little equipment you start with, finding treasures as you explore, and looking for a way out that you can take others with you through.</p>
+<p>The frame shows that idea at its smallest scale: one room, floating on its own, with the explorer standing in the middle of it.</p>
+<h2 class="sec">The screen as the picture shows it</h2>
+<p>The room is drawn isometrically on a green haze, with the grass block it sits on visible at its edges. Top left are two counters: a coin with 000 beside it and a key with 0 beside it. Top right are three red pixel hearts.</p>
+<p>In the lower middle of the frame, below the room, is a large white cartoon hand with a finger pointing down. It is the game's own tutorial pointer rather than anything the capture added, and it is worth naming so it is not mistaken for a stray cursor.</p>
+<h2 class="sec">Inside the room</h2>
+<p>The room is walled in green stone with grass on the floor, and it holds a small set of objects: a chest, a ladder or door standing against the left wall, two small pools of water let into the floor, a scatter of flowers and plants, and a gold nugget on the ground near the right wall. The explorer stands at the centre, facing away from the camera.</p>
+<p>Every one of those objects is a thing to walk to, which is what makes a single room a whole level in this game: the contents are the level, not the size of the map.</p>
+<h2 class="sec">The keyboard is the control</h2>
+<p>Movement is by keyboard. The publisher lists arrow keys and a mouse hold, and says the keyboard is the more precise of the two. What was tried here is the keyboard: an arrow key was held and the explorer moved.</p>
+<p>That has one consequence worth stating plainly, because a reader on a phone needs it before they start: a phone has no keyboard, so the page records the device as a computer and the control as the keyboard, and nothing else.</p>
+<h2 class="sec">Hearts, coins and keys</h2>
+<p>Three red hearts sit in the top right corner, drawn in pixels. The coin counter reads 000 and the key counter reads 0, so nothing has been collected yet in the picture.</p>
+<p>Coins and keys are the two things the HUD bothers to count, and the frame shows a chest and a door in the same room as both, which is enough to say what the room is for without inventing a rule for it.</p>
+<h2 class="sec">How it plays here</h2>
+<p>The game runs inside the frame on the site, in the browser, with nothing to install and no sign-up. The frame is portrait, and the control is the keyboard: arrow keys walk the explorer around the room.</p>
+<p>Because a keyboard is required, the site records the device as a computer rather than a phone or a tablet. A mouse was not tried, so the page does not claim one.</p>
+==FAQ
+<details><summary>Is Tiny Tomb free?</summary><p>Yes. It runs in the browser on the site with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Walk the explorer around a cubed tomb room with the arrow keys, collecting what the room holds. The publisher describes exploring room by room and looking for a way out.</p></details>
+<details><summary>Does it work on a phone?</summary><p>No. The control is a keyboard, and a phone has none, so the site records the device as a computer. A phone reader would see the game and be unable to move.</p></details>
+<details><summary>What do the counters at the top show?</summary><p>A coin counter reading 000 and a key counter reading 0, with three red hearts beside them in the top right corner.</p></details>
+<details><summary>What is in the room?</summary><p>A chest, a ladder or door against the left wall, two small water pools in the floor, flowers, a gold nugget, and the explorer standing in the middle.</p></details>
+<details><summary>What is the white hand in the picture?</summary><p>The game's own tutorial pointer, pointing down at the room. It is part of the game, not a cursor left behind by a screenshot.</p></details>
+<details><summary>Does it work with a mouse?</summary><p>A mouse was not tried here. The publisher also lists holding a mouse button, which was not tried either, so the page claims the keyboard only.</p></details>

@@ -1,0 +1,35 @@
+==TITLE
+Ocean Crash
+==DESC
+Drop three-piece blocks into the water, match three animals, and keep the grid from filling to the top.
+==LEDE
+SCORE 0 across the top, NEXT and HOLD down the right edge, and four round buttons along the bottom. Ocean Crash is a falling-block game set on a wreck, drawn in portrait.
+==ALT
+ocean crash
+==ARTICLE
+<h2 class="sec">What Ocean Crash is</h2>
+<p>Ocean Crash is a falling-block game with animals for pieces. The publisher's own description is that the goal is to stop the grid filling for as long as possible, that three-piece blocks are directed into the grid to match three or more animals of the same type, and that the game ends when blocks fill every row.</p>
+<p>That is exactly the shape of the frame: a grid of dotted cells over a sunken wreck, a stack of pieces in the middle of it, and the pieces still to come listed down the right side.</p>
+<h2 class="sec">The screen as the picture shows it</h2>
+<p>SCORE 0 sits across the top of the grid. Down the right edge are four things in a column: a round X button, a round speaker button, a NEXT box holding three pieces, and a HOLD box below it, empty and dark.</p>
+<p>The water behind is blue and lit from above, with a broken ship's hull lying across the middle, seaweed along the bottom, and a field of small dotted cells where the pieces land.</p>
+<h2 class="sec">The pieces</h2>
+<p>Four kinds are visible in the frame: a spiky round fish with wide eyes, a green rounded creature, a red crab, and a yellow starfish. A column of them is stacked in the middle of the grid in the picture, with a single starfish sitting at the top of the stack and one more piece above the top edge, not yet dropped.</p>
+<p>Three pieces sit in the NEXT box: a yellow starfish, the spiky fish, and another yellow starfish. The HOLD box is empty, which is what an unused hold slot looks like at the start of a run.</p>
+<h2 class="sec">The four buttons along the bottom</h2>
+<p>Inside the bottom of the playing band are four round blue buttons, left to right: an arrow pointing left, a circular arrow pair for rotating, an arrow pointing down, and an arrow pointing right.</p>
+<p>The page records only what was tried: the down arrow drops the piece and it locks where it lands. The left and right arrows and the rotate button are drawn on the screen, and the frame shows a stack that was built with them, but a test could not separate them from gravity, so the Controls line does not claim them.</p>
+<h2 class="sec">NEXT and HOLD</h2>
+<p>NEXT shows the three pieces coming after the one in play, and HOLD is the slot that keeps a piece for later. Both are drawn as boxes on the right edge, and neither is filled beyond what the picture shows.</p>
+<p>Reading them together is the useful part: the next three pieces are known before they arrive, which is what makes planning a stack possible in a game where the grid only ever gets fuller.</p>
+<h2 class="sec">How it plays here</h2>
+<p>The game runs inside the frame on the site, in the browser, with nothing to install and no sign-up. The frame is portrait, so it wants a phone held upright, and the control that was verified is a tap on the down button: the piece dropped, and it locked.</p>
+<p>A mouse has not been tried, so the site records the device as phone and tablet and the control as a finger. What the page does not say is that the side arrows or the rotate button work, because that was not proved.</p>
+==FAQ
+<details><summary>Is Ocean Crash free?</summary><p>Yes. It runs in the browser on the site with no download, no sign-up and no payment.</p></details>
+<details><summary>How do you play it?</summary><p>Pieces fall into the grid and you place them to match three or more animals of the same type. Tap the down button to drop the piece, and it locks where it lands.</p></details>
+<details><summary>When does the game end?</summary><p>The publisher says the game ends when blocks fill every row of the grid, so the aim is to keep the grid from filling for as long as possible.</p></details>
+<details><summary>What are the pieces?</summary><p>Four kinds in the picture: a spiky round fish with wide eyes, a green rounded creature, a red crab and a yellow starfish.</p></details>
+<details><summary>What are NEXT and HOLD?</summary><p>NEXT lists the three pieces coming after the one in play, and HOLD is the slot that keeps a piece for later. The HOLD box is empty in the picture.</p></details>
+<details><summary>Do the side arrows and the rotate button work?</summary><p>They are drawn on the screen, but a test could not separate them from gravity, so the site does not claim them. What was proved is the down button, which drops and locks the piece.</p></details>
+<details><summary>Does it work with a mouse?</summary><p>That has not been tried. What was tried is the tap on the down button with a finger, which is why the site records phone and tablet and a finger control.</p></details>

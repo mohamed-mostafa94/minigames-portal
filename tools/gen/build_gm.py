@@ -104,6 +104,41 @@ SPECS = {
         control=("Finger", "إصبع", "Doigt"),
         control2=("Drag a tile onto a neighbouring one to swap them", "اسحب قطعة إلى قطعة مجاورة لتبديلهما", "Faites glisser une tuile sur une voisine pour les échanger"),
     ),
+    "ocean-crash": dict(
+        title="Ocean Crash",
+        alt="ocean crash",
+        category=("Arcade", "أركيد", "Arcade"),
+        crumb_href="../../category/arcade/",
+        embed="https://play.gamepix.com/ocean-crash/embed?sid=99N79",
+        w=780, h=1066,
+        poster=(780, 1066),
+        fig=("Ocean Crash: SCORE 0 across the top of a dotted grid over a sunken wreck, a stack of animal pieces built up the middle, an X button, a speaker button, a NEXT box holding a starfish, a spiky fish and a starfish, and an empty HOLD box down the right edge, and four round blue buttons along the bottom inside the band, left, rotate, down and right",
+             "Ocean Crash: SCORE 0 في أعلى شبكة منقّطة فوق حطام سفينة غارق، وكومة من قطع حيوانات مبنية في الوسط، وزر X وزر صوت وصندوق NEXT فيه نجمة بحر وسمكة شوكية ونجمة بحر، وصندوق HOLD فارغ على الحافة اليمنى، وأربعة أزرار زرقاء مستديرة في أسفل الشريط: يسار وتدوير وأسفل ويمين",
+             "Ocean Crash : SCORE 0 en haut d'une grille en pointillés au-dessus d'une épave engloutie, une pile de pièces animales montée au milieu, un bouton X, un bouton son, une boîte NEXT avec une étoile de mer, un poisson épineux et une étoile de mer, et une boîte HOLD vide sur le bord droit, et quatre boutons bleus ronds en bas dans la bande : gauche, rotation, bas et droite"),
+        genre_en="Arcade",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and tablet", "المتصفّح – هاتف وجهاز لوحي", "Navigateur – mobile et tablette"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Finger", "إصبع", "Doigt"),
+        control2=("Tap the down button to drop the piece", "اضغط الزر السفلي لإسقاط القطعة", "Appuyez sur le bouton du bas pour faire tomber la pièce"),
+    ),
+    "tiny-tomb": dict(
+        title="Tiny Tomb",
+        alt="tiny tomb",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://play.gamepix.com/tiny-tomb/embed?sid=99N79",
+        w=780, h=1039,
+        poster=(780, 1039),
+        fig=("Tiny Tomb: one isometric grass room walled in green stone floating on a green haze, a coin counter reading 000 and a key counter reading 0 in the top left, three red pixel hearts in the top right, a chest, a ladder against the left wall, two small water pools, flowers and a gold nugget inside, the explorer standing in the middle, and the game's own white cartoon hand pointing down below the room",
+             "Tiny Tomb: غرفة عشبية واحدة بزاوية مسوّرة بحجر أخضر تطفو على ضباب أخضر، وفي العليا اليسرى عدّاد عملات يقرأ 000 وعدّاد مفاتيح يقرأ 0، وفي العليا اليمنى ثلاثة قلوب حمراء، وداخلها صندوق وسلّم عند الجدار الأيسر وبِركتا ماء وزهور وقطعة ذهب، والمنقّب واقف في الوسط، وتحت الغرفة يد كرتونية بيضاء من اللعبة تشير إلى الأسفل",
+             "Tiny Tomb : une salle d'herbe isométrique entourée de pierre verte qui flotte sur une brume verte, un compteur de pièces à 000 et un compteur de clés à 0 en haut à gauche, trois cœurs rouges en pixels en haut à droite, un coffre, une échelle contre le mur gauche, deux petites flaques, des fleurs et une pépite d'or à l'intérieur, l'explorateur debout au milieu, et la main blanche de dessin animé du jeu qui pointe vers le bas sous la salle"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – desktop", "المتصفّح – حاسب", "Navigateur – ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Keyboard", "لوحة مفاتيح", "Clavier"),
+        control2=("Arrow keys walk the explorer around the room", "أسهم لوحة المفاتيح تُمشي المنقّب في الغرفة", "Les flèches du clavier déplacent l'explorateur dans la salle"),
+    ),
     "spin-unlock": dict(
         title="Spin Unlock",
         alt="spin unlock",
@@ -625,7 +660,13 @@ def build(slug, lang, dry=False):
     }[lang]
     # the icon has to follow the words: a finger-only game must not show a mouse
     first = spec["control"][li]
-    icon = "🖱️" if any(w in first.lower() for w in ("mouse", "souris")) or "فأرة" in first else "👆"
+    low = first.lower()
+    if any(w in low for w in ("mouse", "souris")) or "فأرة" in first:
+        icon = "🖱️"
+    elif any(w in low for w in ("keyboard", "clavier")) or "مفاتيح" in first:
+        icon = "⌨️"
+    else:
+        icon = "👆"
     ctrl = ('<div class="ctrl"><span>%s</span><span>%s</span></div>\n      <div class="ctrl"><span>👆</span><span>%s</span></div>'
             % (icon, first, spec["control2"][li]))
     aside = ('<aside class="side">\n    <div class="info-card">\n      <h2>%s</h2>\n'

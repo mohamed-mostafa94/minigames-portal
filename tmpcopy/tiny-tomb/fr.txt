@@ -1,0 +1,35 @@
+==TITLE
+Tiny Tomb
+==DESC
+Faites avancer un explorateur dans un tombeau de salles cubiques, ramassez pièces et clés, et gardez les trois cœurs.
+==LEDE
+Une salle d'herbe en vue isométrique qui flotte dans une brume verte, un compteur de pièces à 000, un compteur de clés à 0, et trois cœurs rouges dans le coin. Tiny Tomb est un jeu d'exploration salle par salle, et il demande un clavier.
+==ALT
+tiny tomb
+==ARTICLE
+<h2 class="sec">Ce qu'est Tiny Tomb</h2>
+<p>Tiny Tomb est un jeu d'exploration dans un tombeau cubique découpé en salles. L'éditeur décrit un réveil en explorateur dans un tombeau divisé en nombreuses salles cubiques, des déplacements avec le peu d'équipement du départ, des trésors trouvés au fil de l'exploration, et la recherche d'une sortie par laquelle emmener ceux qui sont enfermés comme vous.</p>
+<p>Le cadre montre cette idée à sa plus petite échelle : une seule salle, qui flotte seule, avec l'explorateur debout au milieu.</p>
+<h2 class="sec">L'écran tel que l'image le montre</h2>
+<p>La salle est dessinée en isométrie sur une brume verte, et les bords du bloc d'herbe sur lequel elle repose sont visibles. En haut à gauche, deux compteurs : une pièce avec 000 à côté et une clé avec 0. En haut à droite, trois cœurs rouges en pixels.</p>
+<p>Dans le bas du cadre, sous la salle, une grande main blanche de dessin animé pointe un doigt vers le bas. C'est le repère de tutoriel du jeu et non un ajout de la capture, et cela vaut la peine d'être nommé pour qu'on ne le prenne pas pour un curseur égaré.</p>
+<h2 class="sec">À l'intérieur de la salle</h2>
+<p>La salle est entourée de pierre verte avec de l'herbe au sol, et elle contient un petit ensemble d'objets : un coffre, une échelle ou une porte contre le mur gauche, deux petites flaques d'eau dans le sol, des fleurs et des plantes dispersées, et une pépite d'or au sol près du mur droit. L'explorateur se tient au centre, tourné vers l'extérieur.</p>
+<p>Chacun de ces objets est une chose vers laquelle marcher, et c'est ce qui fait d'une seule salle un niveau entier ici : le contenu fait le niveau, pas la taille de la carte.</p>
+<h2 class="sec">Le clavier est le contrôle</h2>
+<p>Le déplacement se fait au clavier. L'éditeur liste les flèches du clavier et un maintien de la souris, et dit que le clavier est le plus précis des deux. Ce qui a été essayé ici, c'est le clavier : une flèche a été maintenue et l'explorateur a bougé.</p>
+<p>Cela a une conséquence à dire clairement, parce qu'un lecteur sur téléphone en a besoin avant de commencer : un téléphone n'a pas de clavier, donc le site indique l'appareil comme ordinateur et le contrôle comme le clavier, et rien d'autre.</p>
+<h2 class="sec">Cœurs, pièces et clés</h2>
+<p>Trois cœurs rouges occupent le coin supérieur droit, dessinés en pixels. Le compteur de pièces affiche 000 et celui des clés 0, donc rien n'a encore été ramassé sur l'image.</p>
+<p>Pièces et clés sont les deux choses que l'affichage prend la peine de compter, et le cadre montre un coffre et une porte dans la même salle que les deux, ce qui suffit à dire à quoi sert la salle sans inventer de règle.</p>
+<h2 class="sec">Comment on y joue ici</h2>
+<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Le cadre est en portrait, et le contrôle est le clavier : les flèches font marcher l'explorateur dans la salle.</p>
+<p>Parce qu'un clavier est nécessaire, le site indique l'appareil comme ordinateur et non téléphone ou tablette. La souris n'a pas été essayée, donc la page n'en revendique pas.</p>
+==FAQ
+<details><summary>Tiny Tomb est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Faites marcher l'explorateur dans une salle cubique avec les flèches du clavier et ramassez ce qu'elle contient. L'éditeur décrit une exploration salle par salle et la recherche d'une sortie.</p></details>
+<details><summary>Fonctionne-t-il sur téléphone ?</summary><p>Non. Le contrôle est un clavier et un téléphone n'en a pas, donc le site indique l'appareil comme ordinateur. Un lecteur sur téléphone verrait le jeu sans pouvoir bouger.</p></details>
+<details><summary>Que montrent les compteurs du haut ?</summary><p>Un compteur de pièces à 000 et un compteur de clés à 0, avec trois cœurs rouges à côté dans le coin supérieur droit.</p></details>
+<details><summary>Que contient la salle ?</summary><p>Un coffre, une échelle ou une porte contre le mur gauche, deux petites flaques d'eau dans le sol, des fleurs, une pépite d'or, et l'explorateur au milieu.</p></details>
+<details><summary>Qu'est-ce que la main blanche de l'image ?</summary><p>Le repère de tutoriel du jeu, qui pointe vers la salle. Il fait partie du jeu et n'est pas un curseur laissé par la capture.</p></details>
+<details><summary>Fonctionne-t-il à la souris ?</summary><p>La souris n'a pas été essayée ici. L'éditeur mentionne aussi un maintien de la souris, qui n'a pas été essayé non plus, donc la page ne revendique que le clavier.</p></details>

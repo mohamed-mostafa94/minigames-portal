@@ -1,0 +1,35 @@
+==TITLE
+Ocean Crash
+==DESC
+Faites tomber des blocs de trois pièces dans l'eau, alignez trois animaux, et empêchez la grille de se remplir.
+==LEDE
+SCORE 0 en haut, NEXT et HOLD sur le bord droit, et quatre boutons ronds le long du bas. Ocean Crash est un jeu de blocs qui tombent, posé sur une épave et dessiné en portrait.
+==ALT
+ocean crash
+==ARTICLE
+<h2 class="sec">Ce qu'est Ocean Crash</h2>
+<p>Ocean Crash est un jeu de blocs qui tombent, avec des animaux pour pièces. La description de l'éditeur dit que le but est d'empêcher la grille de se remplir le plus longtemps possible, que des blocs de trois pièces sont dirigés dans la grille pour aligner trois animaux identiques ou plus, et que la partie se termine quand les blocs remplissent toutes les rangées.</p>
+<p>C'est exactement la forme du cadre : une grille de cases en pointillés au-dessus d'une épave, une pile de pièces en son milieu, et les pièces à venir listées sur le côté droit.</p>
+<h2 class="sec">L'écran tel que l'image le montre</h2>
+<p>SCORE 0 s'affiche en haut de la grille. Sur le bord droit, quatre éléments en colonne : un bouton X rond, un bouton son rond, une boîte NEXT qui contient trois pièces, et une boîte HOLD en dessous, vide et sombre.</p>
+<p>L'eau derrière est bleue et éclairée par le haut, avec une coque de navire brisée en travers du milieu, des algues au fond, et un champ de petites cases en pointillés là où les pièces se posent.</p>
+<h2 class="sec">Les pièces</h2>
+<p>Quatre sortes sont visibles dans le cadre : un poisson rond et épineux aux grands yeux, une créature verte arrondie, un crabe rouge et une étoile de mer jaune. Une pile s'élève au milieu de la grille sur l'image, avec une étoile de mer seule au sommet et une pièce de plus au-dessus du bord supérieur, pas encore tombée.</p>
+<p>Trois pièces occupent la boîte NEXT : une étoile de mer jaune, le poisson épineux, et une autre étoile de mer jaune. La boîte HOLD est vide, ce qui est l'aspect d'un emplacement de réserve jamais utilisé.</p>
+<h2 class="sec">Les quatre boutons du bas</h2>
+<p>Dans le bas de la bande de jeu, quatre boutons bleus ronds, de gauche à droite : une flèche vers la gauche, une double flèche circulaire pour tourner, une flèche vers le bas, et une flèche vers la droite.</p>
+<p>La page n'enregistre que ce qui a été essayé : la flèche du bas fait tomber la pièce et elle se verrouille là où elle atterrit. Les flèches latérales et le bouton de rotation sont dessinés à l'écran, et l'image montre une pile construite avec eux, mais un test n'a pas pu les séparer de la gravité, donc la ligne Commandes ne les revendique pas.</p>
+<h2 class="sec">NEXT et HOLD</h2>
+<p>NEXT montre les trois pièces qui suivent celle en jeu, et HOLD est l'emplacement qui garde une pièce pour plus tard. Les deux sont dessinés comme des boîtes sur le bord droit, et ni l'une ni l'autre ne contient plus que ce que montre l'image.</p>
+<p>Les lire ensemble est la partie utile : les trois pièces suivantes sont connues avant d'arriver, et c'est ce qui rend un empilement planifiable dans un jeu où la grille ne fait que se remplir.</p>
+<h2 class="sec">Comment on y joue ici</h2>
+<p>Le jeu tourne dans le cadre sur le site, dans le navigateur, sans installation et sans inscription. Le cadre est en portrait, donc un téléphone tenu droit, et le contrôle vérifié est un appui sur le bouton du bas : la pièce est tombée et s'est verrouillée.</p>
+<p>La souris n'a pas été essayée, donc le site indique téléphone et tablette et un contrôle au doigt. Ce que la page ne dit pas, c'est que les flèches latérales ou la rotation fonctionnent, parce que cela n'a pas été prouvé.</p>
+==FAQ
+<details><summary>Ocean Crash est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur sur le site, sans téléchargement, sans inscription et sans paiement.</p></details>
+<details><summary>Comment y jouer ?</summary><p>Les pièces tombent dans la grille et vous les placez pour aligner trois animaux identiques ou plus. Appuyez sur le bouton du bas pour faire tomber la pièce, elle se verrouille où elle atterrit.</p></details>
+<details><summary>Quand la partie se termine-t-elle ?</summary><p>L'éditeur indique que la partie se termine quand les blocs remplissent toutes les rangées, donc le but est d'empêcher la grille de se remplir le plus longtemps possible.</p></details>
+<details><summary>Quelles sont les pièces ?</summary><p>Quatre sortes sur l'image : un poisson rond et épineux aux grands yeux, une créature verte arrondie, un crabe rouge et une étoile de mer jaune.</p></details>
+<details><summary>Que sont NEXT et HOLD ?</summary><p>NEXT liste les trois pièces qui suivent celle en jeu, et HOLD est l'emplacement qui garde une pièce pour plus tard. La boîte HOLD est vide sur l'image.</p></details>
+<details><summary>Les flèches latérales et la rotation fonctionnent-elles ?</summary><p>Elles sont dessinées à l'écran, mais un test n'a pas pu les séparer de la gravité, donc le site ne les revendique pas. Ce qui est prouvé, c'est le bouton du bas, qui fait tomber et verrouille la pièce.</p></details>
+<details><summary>Fonctionne-t-il à la souris ?</summary><p>Cela n'a pas été essayé. Ce qui a été essayé, c'est l'appui au doigt sur le bouton du bas, et c'est pourquoi le site indique téléphone et tablette et un contrôle au doigt.</p></details>

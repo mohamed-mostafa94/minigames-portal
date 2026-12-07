@@ -90,8 +90,10 @@ def check(slug):
         pre = "../../../" if lang in ("ar", "fr") else "../../"
         if spec and 'data-src="%splay-ext/' % pre not in s:
             bad.append("%s: play-ext path is not %s" % (rel, pre))
-        if spec and 'href="../../category/puzzle/"' not in s:
-            bad.append("%s: breadcrumb crumb is not ../../category/puzzle/" % rel)
+        if spec:
+            want = spec.get("crumb_href") or "../../category/puzzle/"
+            if 'href="%s"' % want not in s:
+                bad.append("%s: breadcrumb crumb is not %s" % (rel, want))
         if spec and 'src="%sassets/shots/%s-1-v1.webp"' % (pre, slug) not in s:
             bad.append("%s: figure/poster asset path is not %sassets" % (rel, pre))
         figm = re.search(r"<figure>.*?</figure>", s, re.S)
