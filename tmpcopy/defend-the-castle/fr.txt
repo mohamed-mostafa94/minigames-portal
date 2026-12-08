@@ -1,0 +1,28 @@
+==TITLE
+Defend the Castle - jeu de défense de château gratuit en ligne
+==DESC
+Un jeu de tower defense où l'or et le bois achètent les murs, les archers et les canons qui tiennent un château face à trente vagues d'ennemis.
+==LEDE
+Un jeu de tower defense où l'or et le bois achètent les murs, les archers et les canons qui tiennent un château face à trente vagues d'ennemis.
+==ALT
+defend the castle
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Defend the Castle est un jeu de stratégie militaire : tenir un seul château face à un siège qui ne s'arrête pas. Le résumé de l'éditeur, c'est toute la boucle : on construit des murs, on déploie des canons et des archers, et tout se paie en or et en bois. Si le château tient encore après trente vagues, l'ennemi lève le siège et la partie est gagnée.</p>
+<h2 class="sec">Deux ressources, et une troisième qui s'épuise</h2>
+<p>L'or et le bois sont les monnaies. Les mines produisent l'or, les bûcherons produisent le bois, et les deux occupent une case du plateau : chaque bâtiment d'économie est une case qui ne défend rien. La troisième ressource, c'est la vie du château, la barre au milieu de la bande du bas ; à zéro, la partie est finie. Une vague qui passe ne termine pas la partie, elle consomme la vie qui manquera à la vingtième.</p>
+<h2 class="sec">Les tours, et le prix sur chaque carte</h2>
+<p>La bande du bas est le menu de construction : mur, archer, canon, bûcheron, mine, chacun avec sa touche (W, A, C, M et G au clavier) et son prix affiché sur la carte. L'archer et le canon sont les deux qui tirent. Le mur est la chose bon marché qu'on met devant eux pour qu'ils tirent plus longtemps. Le conseil de l'éditeur est de mélanger les trois plutôt que d'empiler un seul type, et cela se vérifie en jeu : une ligne d'archers seule se fait déborder par tout ce qui est blindé, et des canons seuls sont trop lents contre un essaim.</p>
+<h2 class="sec">Les vagues partent quand vous décidez</h2>
+<p>Rien n'avance avant que vous appuyiez sur Start Wave, ou sur la barre d'espace au clavier. C'est le rythme du jeu : entre deux vagues, vous prenez tout le temps qu'il faut pour dépenser, améliorer et réorganiser, puis vous vous engagez. Si vous aimez réfléchir avant qu'un combat commence, c'est le moment le plus confortable.</p>
+<h2 class="sec">Sur téléphone</h2>
+<p>C'est un jeu en portrait, dessiné pour un téléphone tenu droit, et l'éditeur le liste pour ordinateur, mobile et tablette. Sur un écran tactile, un appui fait ce que fait la souris : choisir une carte, la poser, l'améliorer. Cette page le lance dans le même cadre vertical sur n'importe quel appareil.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu multijoueur et il n'y a rien à télécharger : il tourne dans le navigateur. Pas de carte de campagne, pas d'histoire, seulement la vague suivante. La page de l'éditeur affiche une note de 9,6 sur 300 votes.</p>
+==FAQ
+<details><summary>Comment gagne-t-on ?</summary><p>En tenant trente vagues. Après la trentième, l'ennemi lève le siège et la partie est gagnée.</p></details>
+<details><summary>Comment perd-on ?</summary><p>Quand la vie du château tombe à zéro. Une vague qui passe coûte de la vie sans terminer la partie tout de suite.</p></details>
+<details><summary>Quels sont les contrôles ?</summary><p>La souris ou un appui pour construire, améliorer et interagir, la barre d'espace pour lancer une vague, W, A et C pour choisir le mur, l'archer et le canon, U pour améliorer la tour sélectionnée et Q pour le pouvoir spécial.</p></details>
+<details><summary>Jouable sur téléphone ?</summary><p>Oui. Le jeu est en portrait et un appui remplace la souris. L'éditeur le liste pour ordinateur, mobile et tablette.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>Économie ou défense d'abord ?</summary><p>Une mine et un bûcheron tôt paient tout ce qui vient après, mais chaque case qu'ils prennent est une case sans tour. L'astuce de l'éditeur : monter les deux économies, puis mélanger murs, archers et canons plutôt que de compter sur un seul type.</p></details>

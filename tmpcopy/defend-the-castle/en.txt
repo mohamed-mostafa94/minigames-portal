@@ -1,0 +1,28 @@
+==TITLE
+Defend the Castle - free online tower defense game
+==DESC
+A tower defense game where gold and wood buy the walls, archers and cannons that hold one castle against thirty waves of enemies.
+==LEDE
+A tower defense game where gold and wood buy the walls, archers and cannons that hold one castle against thirty waves of enemies.
+==ALT
+defend the castle
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Defend the Castle is a military strategy game about holding one castle against a siege that does not stop. The publisher's summary is the whole loop: you build walls and deploy cannons and archers, and you pay for all of it in gold and wood. Thirty waves in, if the castle is still standing, the enemy lifts the siege and the game is won.</p>
+<h2 class="sec">Two resources, and a third that runs out</h2>
+<p>Gold and wood are the currencies. Mines produce gold, woodcutters produce wood, and both take a plot of ground on the board, so every economy building is a plot you did not spend on defence. The third resource is the castle's health, shown in the middle of the bottom strip; when it reaches zero the game is over. A wave that leaks through does not end the game, it spends the health you will want in wave twenty.</p>
+<h2 class="sec">The towers, and what the cards cost</h2>
+<p>The strip along the bottom is the build menu: wall, archer, cannon, woodcutter, mine, each with its own key (W, A, C, M and G on a keyboard) and each showing its price on the card. Archers and cannons are the two that shoot. A wall is the cheap thing you put in front of them so they get more shots. The publisher's own advice is to mix all three rather than stack one, and it holds up in play: one line of archers gets overrun by anything armoured, and cannons alone are too slow for a swarm.</p>
+<h2 class="sec">Waves come when you say so</h2>
+<p>Nothing advances until you press Start Wave, or the space bar on a keyboard. That is the pacing: between waves you have as long as you like to spend, upgrade and rearrange, and then you commit. If you like to think before a fight starts, this is the friendliest part of the game.</p>
+<h2 class="sec">On a phone</h2>
+<p>It is a portrait game, drawn for a phone held upright, and the publisher lists it for desktop, mobile and tablet. On a touch screen a tap does what a mouse does: pick a card, place it, upgrade it. The page here plays it in the same portrait frame on any device.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a multiplayer game and there is nothing to download: it runs in the browser. There is no campaign map and no story, only the next wave. The publisher's page shows a rating of 9.6 from 300 votes.</p>
+==FAQ
+<details><summary>How do I win?</summary><p>Survive thirty waves. After the thirtieth the enemy lifts the siege and the game is won.</p></details>
+<details><summary>How do I lose?</summary><p>When the castle's health reaches zero. Leaks cost health rather than ending the game straight away.</p></details>
+<details><summary>What are the controls?</summary><p>Mouse or tap to build, upgrade and interact, space bar to start a wave, W, A and C to pick the wall, archer and cannon, U to upgrade the selected tower and Q for the special power.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>Yes. It is a portrait game and a tap does everything a mouse does. The publisher lists it for desktop, mobile and tablet.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with nothing to install and no account.</p></details>
+<details><summary>Should I build economy buildings or defences first?</summary><p>A mine and a woodcutter early pay for everything after them, but every plot they take is a plot without a tower. The publisher's hint is to build both economies and then mix walls, archers and cannons rather than leaning on one.</p></details>

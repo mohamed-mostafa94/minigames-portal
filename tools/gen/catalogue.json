@@ -3074,6 +3074,7 @@
         "fr": "Zombie Fortress Defense Empire"
       }
     },
-  {"slug": "punch-master", "cat": "sports", "label": null, "title": {"en": "Punch Master! – free online boxing game", "ar": "Punch Master! – لعبة ملاكمة مجانية اونلاين", "fr": "Punch Master! – jeu de boxe gratuit en ligne"}, "listed_in": ["sports"], "name": {"en": "Punch Master!", "ar": "Punch Master!", "fr": "Punch Master!"}}
+  {"slug": "punch-master", "cat": "sports", "label": null, "title": {"en": "Punch Master! – free online boxing game", "ar": "Punch Master! – لعبة ملاكمة مجانية اونلاين", "fr": "Punch Master! – jeu de boxe gratuit en ligne"}, "listed_in": ["sports"], "name": {"en": "Punch Master!", "ar": "Punch Master!", "fr": "Punch Master!"}},
+  {"slug": "defend-the-castle", "cat": "strategy", "label": null, "title": {"en": "Defend the Castle - free online tower defense game", "ar": "Defend the Castle - لعبة دفاع عن القلعة مجانية اونلاين", "fr": "Defend the Castle - jeu de défense de château gratuit en ligne"}, "listed_in": ["strategy"], "name": {"en": "Defend the Castle", "ar": "Defend the Castle", "fr": "Defend the Castle"}}
 ]
 }
