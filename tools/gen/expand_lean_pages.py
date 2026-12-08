@@ -82,6 +82,8 @@ def apply_fixes():
     changed = 0
     for path, old, new in FIXES:
         p = ROOT / path
+        if not p.exists():          # the cards shelf was removed from the site
+            continue
         t = p.read_text(encoding="utf-8")
         if new in t and old not in t:
             continue
