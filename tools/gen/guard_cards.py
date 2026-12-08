@@ -18,11 +18,14 @@ SKIP = ("tools", "assets", "dist", ".git", "node_modules")
 PLAIN_PATHS = ["/category/cards/", "/ar/category/cards/", "/fr/category/cards/"] + [
     "%s/game/%s/" % (pre, s)
     for pre in ("", "/ar", "/fr")
-    for s in ("solitaire-master", "solitaire-golf", "pyramid-solitaire-classic",
+    for s in ("solitaire-golf", "pyramid-solitaire-classic",
               "solitaire-tripeaks-harvest", "solitaire-zero-21", "card-sequence")
 ]
+# The owner kept exactly one card game - solitaire-master, the classic solitaire, filed
+# under Puzzle - and ordered every other card game and the cards section gone for good.
+KEPT = {"solitaire-master"}
 CARD_SLUGS = {
-    "solitaire-master", "solitaire-golf", "pyramid-solitaire-classic",
+    "solitaire-golf", "pyramid-solitaire-classic",
     "solitaire-tripeaks-harvest", "solitaire-zero-21", "spider-solitaire",
     "card-sequence", "card-pyramid-solitaire-classic",
 }
@@ -88,6 +91,21 @@ def main():
             pass
     for path in stale:
         bad.append("%s still answers 200 to a plain request (edge cache, needs a purge)" % path)
+    # A published game with no tile files shows up on the home grid as a dark box with its
+    # name on it. That happened to eleven games before this check existed.
+    import json
+    catf = ROOT / "tools" / "gen" / "catalogue.json"
+    if catf.exists():
+        cat = json.loads(catf.read_text(encoding="utf-8"))
+        for g in cat.get("games", []):
+            slug = g["slug"]
+            live = (ROOT / "game" / slug / "index.html").exists()
+            if not live:
+                continue
+            for n in (240, 120):
+                f = ROOT / "assets" / "icons" / ("%s-%d.v2.webp" % (slug, n))
+                if not f.exists():
+                    bad.append("%s is published but has no %dpx tile (%s)" % (slug, n, f.name))
     if bad:
         print("REFUSED: the cards section must not exist, and these put it back:")
         for b in sorted(set(bad)):

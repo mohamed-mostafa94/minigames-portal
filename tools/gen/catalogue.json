@@ -2947,6 +2947,24 @@
     "ar": "World of War Tanks",
     "fr": "World of War Tanks"
    }
+  },
+  {
+   "slug": "solitaire-master",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Solitaire Master online – play Solitaire Master free in your browser",
+    "ar": "Solitaire Master عبر الإنترنت – العب Solitaire Master مجاناً في متصفحك",
+    "fr": "Solitaire Master en ligne – jouez à Solitaire Master gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Solitaire Master",
+    "ar": "Solitaire Master",
+    "fr": "Solitaire Master"
+   }
   }
  ]
 }

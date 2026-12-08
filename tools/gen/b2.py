@@ -421,6 +421,9 @@ TAG_GAMES = ("boxing-stars", "punch-boxing-for-dummy", "boxing-hero-punch-champi
 TAG_LABEL = {"en": "Box games", "ar": "\u0628\u0648\u0643\u0633 \u062c\u064a\u0645", "fr": "Jeux de boxe"}
 
 
+# The front of the home grid: a game the owner asked for at tile one, then a boxing game so
+# the tag is reachable from the first screen. Everything else keeps the catalogue order.
+FRONT_FIRST = ("combat-landing", "boxing-stars")
 TAG_OF = {s: TAG_SLUG for s in TAG_GAMES}
 
 
@@ -708,9 +711,19 @@ def build_home(lang):
     out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p><a href="%s">%s</a></div>'
                % (COUNTS["all"], t["games"], t["install"],
                   "/games/" if lang == "en" else "/%s/games/" % lang, t["sort"]))
-    out.append(grid_block([card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)],
-                          '<p class="b2-intro">%s</p>' % HOME_INTRO[lang]))
-    out.append(tag_row(lang))
+    # The owner set the order himself: the box games row is the second row of the grid, not a
+    # block under it, and the front shelf itself carries a boxing game so anyone landing finds
+    # one without scrolling. Both are one grid with order values, so nothing is duplicated.
+    front = [BY[x] for x in FRONT_FIRST if x in BY]
+    seen = {g["slug"] for g in front}
+    ordered = front + [g for g in ORDER if g["slug"] not in seen]
+    cards = [card(g, lang, eager=(i < 6)) for i, g in enumerate(ordered)]
+    parts = [c.replace('<a class="b2-c"', '<a class="b2-c" style="order:%d"' % (-5 if i < 3 else -3), 1)
+             for i, c in enumerate(cards)]
+    parts.insert(3, tag_row(lang).replace(
+        '<section class="b2-tr">', '<section class="b2-tr" style="order:-4;grid-column:1/-1">', 1))
+    parts.insert(4, '<p class="b2-intro" style="order:-2">%s</p>' % HOME_INTRO[lang])
+    out.append('<div class="b2-g">%s</div>' % "".join(parts))
     out.append('<div class="homefoot">%s%s%s</div>' % (kept_tail, footer, tail))
     write_out(path, "".join(out))
 
