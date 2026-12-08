@@ -1,18 +1,34 @@
 ==TITLE
-Boxing Hero Punch Champions : jeu de boxe gratuit en ligne
+Boxing Hero: Punch Champions - le tour du monde de Mike
 ==DESC
-Boxing Hero Punch Champions est un jeu de boxe gratuit dans le navigateur, signé Playtouch : entrez sur le ring sous les lumières de la salle et remportez vos combats. Sans téléchargement.
+Un jeu de boxe 2D à six touches, une carte du monde d'adversaires, et un jeune boxeur nommé Mike qui veut le titre : gardez, travaillez le corps, puis lâchez.
 ==LEDE
-Un jeu de boxe de salle qui se joue dans le navigateur, dès le premier gong.
+Un jeu de boxe 2D à six touches, une carte du monde d'adversaires, et un jeune boxeur nommé Mike qui veut le titre. Gardez, travaillez le corps, puis lâchez l'uppercut.
 ==ALT
 boxing hero punch champions
 ==ARTICLE
-<h2 class="sec">Ce qu'est Boxing Hero Punch Champions</h2>
-<p>Un jeu de boxe conçu pour le navigateur par Playtouch. Il s'ouvre sur un ring sous les projecteurs avec un public derrière les cordes, le titre du jeu au milieu et un bouton de lecture au centre. Un sélecteur de langue et un bouton de son se trouvent en haut.</p>
-<h2 class="sec">Comment on y joue</h2>
-<p>Vous affrontez un adversaire sur le ring : portez vos coups, parez, restez en mouvement et gagnez le combat avant l'autre boxeur. Les combats sont courts, les commandes restent à l'écran et rien n'est à installer.</p>
-<h2 class="sec">Avec quoi on y joue</h2>
-<p>Un doigt sur téléphone ou tablette, ou une souris sur ordinateur.</p>
+<h2 class="sec">Ce que c'est</h2>
+<p>Boxing Hero: Punch Champions est un jeu de boxe 2D avec une histoire. Vous êtes Mike, un nouveau boxeur sur le circuit mondial, pas satisfait de combattre dans sa ville, qui veut voyager et trouver les meilleurs adversaires. L'éditeur le présente à la fois comme une simulation de boxe et comme le récit d'un champion, et la structure suit : une carte du monde, une liste d'adversaires, un combat à la fois jusqu'au titre.</p>
+<h2 class="sec">Six touches, et tout le vocabulaire du ring</h2>
+<p>Les commandes sont courtes et précises. S et D déplacent à gauche et à droite, E garde, J frappe au corps, K frappe à la tête, I lance un uppercut. À l'écran, des boutons existent pour chaque action, et l'éditeur indique qu'on peut cliquer dessus au bouton gauche, ce qui est la façon d'y jouer sur téléphone. C'est tout le répertoire : pas de jab, pas de crochet, pas de corps à corps, et le déplacement est volontairement limité, parce que, selon l'éditeur, qui ne garde pas son calme dans un petit espace perd.</p>
+<h2 class="sec">Les règles à l'écran</h2>
+<p>Les deux barres de vie sont en haut avec le chrono au milieu, et les coups disponibles s'affichent en bas. Trois chutes et c'est un TKO, ce qui mérite d'être lu deux fois : ce n'est pas la barre de vie qui termine le combat, c'est la troisième fois qu'on tombe. Survivre à une mauvaise reprise devient donc une compétence, parce qu'une chute dont on se relève coûte cher mais pas tout.</p>
+<h2 class="sec">Corps, tête et la jauge d'uppercut</h2>
+<p>La description technique de l'éditeur est la partie la plus utile de la page : alterner corps et tête. Frapper toujours la même cible laisse l'adversaire se poser, et changer le force à réagir. En plus, la jauge d'uppercut se remplit pendant le combat, et quand elle est prête on peut la lâcher pour de gros dégâts. Un combat a donc un rythme : construire, alterner, et dépenser l'uppercut au bon moment plutôt qu'au premier.</p>
+<h2 class="sec">La carte, et pourquoi on ne saute pas d'adversaire</h2>
+<p>Une carte du monde s'affiche avec la liste des adversaires en bas de l'écran. Battre l'un débloque le suivant, et on ne peut pas avancer avant d'avoir battu le dernier adversaire atteint. C'est une barrière stricte, et c'est pourquoi le jeu est une suite et non un menu de défis : le combattant suivant est celui qu'on a mérité d'affronter.</p>
+<h2 class="sec">Comment apprendre un adversaire</h2>
+<p>Les conseils portent sur la patience, ce qui convient à un jeu à six touches. Les adversaires ont des tactiques différentes, donc l'éditeur conseille de rester défensif un moment pour voir comment ils bougent avant de s'engager. Travaillez l'esquive et la garde pour trouver ce qui marche, et quand l'adversaire est inactif, testez-le avec des coups rapides pour voir sa réponse. C'est une leçon de boxe autant qu'un conseil de jeu.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>C'est une aventure solo, pas un jeu de versus. La FAQ de l'éditeur le dit : il y a différents boxeurs en compétition, mais on les bat tous seul sur la route du titre. La ligne des langues est vague, indiquant seulement que le jeu couvre la majorité des langues premières : mieux vaut vérifier que supposer.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le développeur est Playtouch. Le jeu est fait sous Construct 2 et tourne dans le navigateur en portrait, sur ordinateur et téléphone, et il existe aussi sur iOS et Android. Il est sorti en mars 2023 et a été mis à jour en avril 2025. La note affichée est de 6,6 sur environ 235 votes, la plus basse des trois jeux de boxe ici, ce qui vaut la peine d'être su avant de juger sur la couverture.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut une boxe lisible avec une petite progression et une carte, et que six touches suffisent. Pas à qui cherche un versus, une simulation profonde, ou une interface garantie en français.</p>
 ==FAQ
-<details><summary>Boxing Hero Punch Champions est-il gratuit ?</summary><p>Oui, il se joue gratuitement dans le navigateur, sans téléchargement ni compte.</p></details>
-<details><summary>Qui l'a fait ?</summary><p>Playtouch, dont le nom figure sur l'écran de titre.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>S et D déplacent, E garde, J frappe au corps, K frappe à la tête et I lance un uppercut. Des boutons à l'écran existent pour chaque action.</p></details>
+<details><summary>Comment gagne-t-on un combat ?</summary><p>Par knockout. Trois chutes font un TKO, donc survivre à une mauvaise reprise compte encore.</p></details>
+<details><summary>À quoi sert la jauge d'uppercut ?</summary><p>Elle se remplit pendant le combat. Quand elle est prête, on peut la lâcher pour de gros dégâts.</p></details>
+<details><summary>Peut-on sauter un adversaire ?</summary><p>Non. Battre l'un débloque le suivant, et on ne peut pas avancer sans battre l'adversaire en cours.</p></details>
+<details><summary>Y a-t-il un mode versus ?</summary><p>Non. La FAQ de l'éditeur parle d'une aventure solo pour battre tous les prétendants.</p></details>
+<details><summary>En quelle langue est l'interface ?</summary><p>La page dit seulement qu'elle couvre la majorité des langues premières, ce qui est trop vague pour le promettre. À vérifier.</p></details>

@@ -1,18 +1,32 @@
 ==TITLE
-Punch Boxing for Dummy: Free Online Boxing Game
+Punch Boxing for Dummy - You Move, He Swings
 ==DESC
-Punch Boxing for Dummy is a free browser boxing game: drag your boxer around the ring and punch a training dummy until its health bar empties. No download.
+A 3D boxing game where the boxers are clumsy on purpose and you only control the walking: get in range, let him swing, try not to be there for the reply.
 ==LEDE
-A browser boxing game about landing punches on a dummy that hits back.
+A 3D boxing game where the boxers are clumsy on purpose and you only control the walking. Get in range, let him swing, and try not to be there when the other fist arrives.
 ==ALT
 punch boxing for dummy
 ==ARTICLE
-<h2 class="sec">What Punch Boxing for Dummy is</h2>
-<p>A small boxing game you play in the browser. You get a boxer, the other corner gets a red training dummy, and each of you has a green health bar above your head. The round is over when one bar is empty.</p>
-<h2 class="sec">How it plays</h2>
-<p>Drag on the screen to move your boxer around the ring, and punch when you are close enough to land it. The dummy does not stand still: it swings back, so the fight is about moving in, landing, and getting out before the counter. A shop button sits on the ring for upgrades.</p>
-<h2 class="sec">What you play it with</h2>
-<p>A finger on a phone or tablet, or a mouse on a desktop. Nothing to install and no account.</p>
+<h2 class="sec">What it is</h2>
+<p>Punch Boxing for Dummy is a 3D boxing game built around a joke: the fighters are not sharp athletes. The publisher's description says it plainly, that some boxers are uncoordinated, that these ones cannot hold a proper stance, and that they are still willing to take and dish out hits. Your character is a person who has put on gloves and walked in to swing as hard as he can, and the other boxers intend to do the same to him.</p>
+<h2 class="sec">You move, he swings</h2>
+<p>This is the one thing to understand before you start. You do not throw the punches. Your boxer swings on his own when he gets into range, and he deals damage on contact. What you control is where he stands. The publisher lists two ways to do it: hold the left mouse button and drag the cursor to move him, or use W, A, S and D, or the arrow keys. Everything else is automatic, which means every fight is won or lost by your feet rather than your timing.</p>
+<h2 class="sec">The countdown, the charge, and the arena</h2>
+<p>You and your opponent start facing each other in the centre, a countdown runs, and then the two of you can charge in and start swinging. Health bars sit above both heads and the first one to empty loses. The arena changes between fights, and some arenas are not empty: objects block the way, and there are items you can pick up, including weapons, that deal extra damage.</p>
+<h2 class="sec">Range against speed</h2>
+<p>The publisher's tips contain the only real decision in the game, and it is a trade. Picking up an object gives you more reach but slows your attack speed, so the choice depends on the opponent in front of you: a slow opponent can be kept at the end of a long weapon, and a fast one will punish the slower swing. The other tip is about geometry. Move so that your fists swing wide into the target, because a clean hit is worth more than a hit that glances.</p>
+<h2 class="sec">Skins, coins and the end of a run</h2>
+<p>The main menu lets you pick a skin for your boxer, unlocked through coins or through unlocks as you go. The other thing to know is harsh but simple: the game ends whenever you lose a fight. There is no career to salvage and no second life in the same run. You start again, and the coins and skins you have collected stay with you.</p>
+<h2 class="sec">What the publisher is honest about</h2>
+<p>Two answers on the page are worth repeating. On accuracy, it says it is unlikely that sanctioned boxing has fighters this sloppy. On difficulty, it explains where the challenge lives: since your boxer attacks on his own, the hard part is moving him into range without walking into counterattacks. That is a fair summary of the game, and it tells you whether you will enjoy it.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>It is listed for the browser on desktop and mobile, in portrait, and the page gives English as the only language. The engine is not specified and no developer is named. The rating is 7 from 85 votes, which is a small and lukewarm sample. The page also contradicts itself on dates: the game details say April 2023 for both release and last update, while a FAQ further down says March 2024 and October 2024. Treat the dates as unclear rather than pick one.</p>
+<h2 class="sec">The name is part of the joke</h2>
+<p>The page calls it Punch Boxing for Dummy in the title and Punch Boxing for Dummies in the how-to, which tells you how seriously to take the rest. It is a comic boxing game, and the comedy is the clumsy fighter rather than a scripted joke.</p>
 ==FAQ
-<details><summary>Is Punch Boxing for Dummy free?</summary><p>Yes. It plays free in the browser with no download or sign-up.</p></details>
-<details><summary>How do you move your boxer?</summary><p>Drag on the screen. The game shows a drag-to-move cue when the round starts.</p></details>
+<details><summary>Who throws the punches?</summary><p>Your boxer does, automatically, when he is in range. You control his movement only.</p></details>
+<details><summary>What are the controls?</summary><p>Hold the left mouse button and drag the cursor to move, or use W, A, S and D or the arrow keys.</p></details>
+<details><summary>What happens when a health bar empties?</summary><p>The fight ends. If yours empties, the game is over and you start again.</p></details>
+<details><summary>Do the pickups help?</summary><p>They give more range but slow your attack speed. The publisher says to weigh that against the opponent you are facing.</p></details>
+<details><summary>Is it a realistic boxing game?</summary><p>No. The publisher itself says it is unlikely that real sanctioned boxing has fighters this sloppy.</p></details>
+<details><summary>When was it released?</summary><p>The page disagrees with itself: April 2023 in the details, March 2024 in the FAQ. Treat the date as unclear.</p></details>

@@ -1,18 +1,32 @@
 ==TITLE
-Boxing Hero Punch Champions: Free Online Boxing Game
+Boxing Hero: Punch Champions - Mike's World Tour
 ==DESC
-Boxing Hero Punch Champions is a free browser boxing game from Playtouch: step into the ring under the arena lights and fight your way through the card. No download.
+A 2D boxing game with six keys, a world map of opponents, and a young fighter called Mike who wants the title: guard, work the body, then unload the uppercut.
 ==LEDE
-An arena boxing game you play in the browser, from the first bell.
+A 2D boxing game with six keys, a world map of opponents, and a young fighter called Mike who wants the title. Guard, work the body, then unload the uppercut.
 ==ALT
 boxing hero punch champions
 ==ARTICLE
-<h2 class="sec">What Boxing Hero Punch Champions is</h2>
-<p>A boxing game built for the browser by Playtouch. It opens on a ring under arena lights with a crowd behind the ropes, the game's title across the middle and a play button in the centre. A language switch and a sound toggle sit at the top.</p>
-<h2 class="sec">How it plays</h2>
-<p>You box an opponent in the ring. Punch, block and keep moving, and win the fight before the other boxer wins it. Fights are short, the controls are on the screen, and there is nothing to install.</p>
-<h2 class="sec">What you play it with</h2>
-<p>A finger on a phone or tablet, or a mouse on a desktop.</p>
+<h2 class="sec">What it is</h2>
+<p>Boxing Hero: Punch Champions is a 2D boxing game with a story attached. You are Mike, a new boxer on the world circuit who is not satisfied with fighting in his hometown and wants to travel and find the best opponents. The publisher frames it as a boxing simulator and a fighting champion story at once, and the structure follows that: a world map, a roster of opponents, and one fight at a time until the title.</p>
+<h2 class="sec">Six keys, and the whole vocabulary of the ring</h2>
+<p>The controls are small and specific. S and D move you left and right, E guards, J throws a body blow, K throws a head blow, and I throws an uppercut. On screen there are also buttons for each action, and the publisher says you can click them with the left mouse button, which is how it plays on a phone. That is the entire moveset. There is no jab, no hook, no clinch, and the movement is deliberately limited: the publisher's reasoning is that if you cannot keep composure in a small space, you lose.</p>
+<h2 class="sec">The rules on the screen</h2>
+<p>Both health bars sit at the top with the timer in the middle, and the available moves are shown at the bottom. Three knockdowns and it is a TKO, which is worth reading twice: it is not a health bar that ends the fight, it is the third time you go down. That makes surviving a bad round a real skill, because a knockdown you get up from costs you a lot but not everything.</p>
+<h2 class="sec">Body, head, and the uppercut meter</h2>
+<p>The publisher's description of the technique is the most useful part of the page: alternate between the body and the head. Fighting one target only lets an opponent settle, and switching forces a reaction. On top of that, the uppercut meter fills as the fight goes on, and when it is ready you can unload it for high damage. So a fight has a rhythm: build, switch, and spend the uppercut at the right moment rather than the first moment.</p>
+<h2 class="sec">The map, and why you cannot skip ahead</h2>
+<p>You are shown a world map with the roster of opponents along the bottom of the screen. Beating one unlocks the next, and you cannot move on until the latest opponent is beaten. That is a hard gate, and it is the reason the game is a sequence rather than a menu of challenges: the fighter you meet next is the one you have earned the right to meet.</p>
+<h2 class="sec">How to learn an opponent</h2>
+<p>The tips are about patience, which suits a game with six keys. Different opponents use different tactics, so the publisher suggests staying defensive for a while to see how they move before committing. Practise dodging and guarding to find what works, and when your opponent is idle, test them with quick punches to see how they answer. That is a boxing lesson as much as a game tip, and it is the closest this page comes to teaching technique.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is a single-player adventure, not a versus game. The publisher's own FAQ says that directly: there are different boxers competing, but you are beating them all on your own path to the title. The languages line on the page is vague, saying only that it covers the majority of first languages, so treat the interface language as something to check rather than assume.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>The developer is Playtouch. It is built in Construct 2 and runs in the browser in portrait, on desktop and mobile, and it also exists on iOS and Android. It came out in March 2023 and was last updated in April 2025. The rating shown is 6.6 from around 235 votes, the lowest of the three boxing games here, which is worth knowing before you judge it by its cover.</p>
 ==FAQ
-<details><summary>Is Boxing Hero Punch Champions free?</summary><p>Yes. It plays free in the browser, with no download and no account.</p></details>
-<details><summary>Who makes it?</summary><p>Playtouch, whose name is on the game's title screen.</p></details>
+<details><summary>What are the controls?</summary><p>S and D move, E guards, J is a body blow, K is a head blow and I is an uppercut. There are on-screen buttons for each.</p></details>
+<details><summary>How do you win a fight?</summary><p>By knockout. Three knockdowns is a TKO, so surviving a bad round still matters.</p></details>
+<details><summary>What does the uppercut meter do?</summary><p>It fills during the fight. When it is ready you can unload it for high damage.</p></details>
+<details><summary>Can I skip an opponent?</summary><p>No. Beating one unlocks the next, and you cannot move on until the current opponent is beaten.</p></details>
+<details><summary>Is there a versus mode?</summary><p>No. The publisher's FAQ says it is a single-player adventure to beat every contender.</p></details>
+<details><summary>What language is the interface?</summary><p>The page says only that it covers the majority of first languages, which is too vague to promise. Check before you rely on it.</p></details>

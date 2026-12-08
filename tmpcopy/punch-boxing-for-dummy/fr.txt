@@ -1,18 +1,32 @@
 ==TITLE
-Punch Boxing for Dummy : jeu de boxe gratuit en ligne
+Punch Boxing for Dummy : vous bougez, il frappe
 ==DESC
-Punch Boxing for Dummy est un jeu de boxe gratuit dans le navigateur : faites glisser votre boxeur dans le ring et frappez un mannequin jusqu'à vider sa barre de vie. Sans téléchargement.
+Un jeu de boxe 3D où les boxeurs sont maladroits exprès et où vous ne contrôlez que la marche : entrez à portée, laissez-le frapper, évitez le retour.
 ==LEDE
-Un jeu de boxe dans le navigateur, où l'on frappe un mannequin qui riposte.
+Un jeu de boxe 3D où les boxeurs sont maladroits exprès et où vous ne contrôlez que la marche. Entrez à portée, laissez-le frapper, et évitez le retour.
 ==ALT
 punch boxing for dummy
 ==ARTICLE
-<h2 class="sec">Ce qu'est Punch Boxing for Dummy</h2>
-<p>Un petit jeu de boxe qui se joue dans le navigateur. Vous avez un boxeur, l'autre coin a un mannequin d'entraînement rouge, et chacun porte une barre de vie verte au-dessus de la tête. Le round se termine quand une des deux barres est vide.</p>
-<h2 class="sec">Comment on y joue</h2>
-<p>Faites glisser sur l'écran pour déplacer votre boxeur dans le ring, et frappez quand vous êtes assez près. Le mannequin ne reste pas immobile : il riposte, donc le combat consiste à entrer, frapper et ressortir avant la réponse. Un bouton boutique se trouve sur le ring pour les améliorations.</p>
-<h2 class="sec">Avec quoi on y joue</h2>
-<p>Un doigt sur téléphone ou tablette, une souris sur ordinateur. Rien à installer, aucun compte.</p>
+<h2 class="sec">Ce que c'est</h2>
+<p>Punch Boxing for Dummy est un jeu de boxe 3D construit sur une blague : les combattants ne sont pas des athlètes précis. L'éditeur le dit franchement, certains boxeurs sont mal coordonnés, ceux-ci ne tiennent pas une garde correcte, et ils sont pourtant prêts à encaisser et à rendre les coups. Votre personnage a mis des gants et est entré pour frapper de toutes ses forces, et les autres comptent lui faire la même chose.</p>
+<h2 class="sec">Vous bougez, il frappe</h2>
+<p>C'est la seule chose à comprendre avant de commencer. Vous ne lancez pas les coups. Votre boxeur frappe tout seul quand il arrive à portée, et inflige des dégâts au contact. Ce que vous contrôlez, c'est l'endroit où il se tient. L'éditeur donne deux façons de le faire : maintenir le clic gauche et glisser le curseur, ou utiliser W, A, S, D ou les flèches. Tout le reste est automatique, donc chaque combat se gagne ou se perd par les pieds, pas par le timing.</p>
+<h2 class="sec">Le compte à rebours, la charge et l'arène</h2>
+<p>Vous commencez face à face au centre, un compte à rebours tombe, puis vous pouvez charger et commencer à échanger. Les barres de vie sont au-dessus des deux têtes et la première vide perd. L'arène change d'un combat à l'autre, et certaines ne sont pas vides : des objets barrent le passage, et il y a des choses à ramasser, dont des armes, qui infligent des dégâts supplémentaires.</p>
+<h2 class="sec">Portée contre vitesse</h2>
+<p>Les conseils de l'éditeur contiennent la seule vraie décision du jeu, et c'est un échange. Ramasser un objet donne plus de portée mais ralentit la vitesse d'attaque : le choix dépend de l'adversaire. Un adversaire lent se garde au bout d'une arme longue, un rapide punira le coup plus lent. L'autre conseil est une question de géométrie : bougez pour que vos poings partent larges vers la cible, parce qu'un coup propre vaut mieux qu'un coup qui effleure.</p>
+<h2 class="sec">Apparences, pièces et fin de partie</h2>
+<p>Le menu principal permet de choisir une apparence pour votre boxeur, débloquée avec des pièces ou au fil des déblocages. L'autre point est dur mais simple : le jeu se termine dès que vous perdez un combat. Pas de carrière à sauver, pas de seconde vie dans la même partie. On recommence, et les pièces et apparences restent.</p>
+<h2 class="sec">Ce que l'éditeur reconnaît</h2>
+<p>Deux réponses de la page valent d'être répétées. Sur la fidélité, il dit qu'il est peu probable que la boxe encadrée ait des combattants aussi maladroits. Sur la difficulté, il explique où elle se trouve : puisque votre boxeur attaque seul, le plus dur est de le placer à portée sans marcher dans les contres. C'est un résumé honnête du jeu, et il dit si vous allez vous y amuser.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le jeu est donné pour le navigateur sur ordinateur et téléphone, en portrait, et la page ne liste que l'anglais. Le moteur n'est pas précisé et aucun développeur n'est nommé. La note est de 7 sur 85 votes, un échantillon petit et tiède. La page se contredit aussi sur les dates : les détails donnent avril 2023 pour la sortie et la mise à jour, une FAQ plus bas dit mars 2024 et octobre 2024. Mieux vaut considérer les dates comme floues.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut dix minutes de boxe comique et maladroite, et que recommencer à zéro ne dérange pas. Pas à qui cherche une boxe sérieuse ou technique, une histoire, ni à qui veut lancer les coups lui-même.</p>
 ==FAQ
-<details><summary>Punch Boxing for Dummy est-il gratuit ?</summary><p>Oui, il se joue gratuitement dans le navigateur, sans téléchargement ni inscription.</p></details>
-<details><summary>Comment déplace-t-on son boxeur ?</summary><p>En glissant sur l'écran ; le jeu affiche l'indication au début du round.</p></details>
+<details><summary>Qui lance les coups ?</summary><p>Votre boxeur, automatiquement, quand il est à portée. Vous ne contrôlez que son déplacement.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>Maintenir le clic gauche et glisser le curseur, ou utiliser W, A, S, D ou les flèches.</p></details>
+<details><summary>Que se passe-t-il quand une barre de vie se vide ?</summary><p>Le combat se termine. Si c'est la vôtre, la partie est finie et vous recommencez.</p></details>
+<details><summary>Les objets ramassés aident-ils ?</summary><p>Ils donnent plus de portée mais ralentissent la vitesse d'attaque. L'éditeur conseille de peser cela selon l'adversaire.</p></details>
+<details><summary>Est-ce réaliste ?</summary><p>Non. L'éditeur lui-même doute que la boxe encadrée ait des combattants aussi maladroits.</p></details>
+<details><summary>Quand est-il sorti ?</summary><p>La page se contredit : avril 2023 dans les détails, mars 2024 dans la FAQ. La date reste floue.</p></details>

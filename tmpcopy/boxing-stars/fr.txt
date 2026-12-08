@@ -1,18 +1,34 @@
 ==TITLE
-Boxing Stars : jeu de boxe gratuit en ligne
+Boxing Stars : taper pour frapper, monter au classement
 ==DESC
-Boxing Stars est un jeu de boxe gratuit dans le navigateur : choisissez votre boxeur, entrez sur le ring et portez vos coups contre un adversaire qui riposte. Sans téléchargement, sur ordinateur et mobile.
+Un ring de boxe dans un onglet : on tape pour frapper, bloquer et esquiver, puis la jauge de fatigue décide si l'on peut continuer ou s'il faut reculer.
 ==LEDE
-Un jeu de boxe dans le navigateur, avec un ring, deux boxeurs et une cloche.
+Un ring de boxe dans un onglet : on tape pour frapper, bloquer et esquiver, puis la jauge de fatigue décide si l'on peut continuer.
 ==ALT
 boxing stars
 ==ARTICLE
-<h2 class="sec">Ce qu'est Boxing Stars</h2>
-<p>Boxing Stars est un jeu de boxe gratuit qui se joue dans le navigateur. Il s'ouvre sur un ring éclairé par des projecteurs, un boxeur ganté et une carte verte avec un bouton de lecture, un bouton d'information et un sélecteur de langue. Ensuite vous affrontez un adversaire sur le ring : portez vos coups, gardez votre garde et restez debout plus longtemps que l'autre boxeur.</p>
-<h2 class="sec">Comment on y joue</h2>
-<p>Les coups se donnent en cliquant ou en touchant l'écran. Le jeu est pensé pour de courtes sessions : un combat dure environ deux minutes et les commandes restent visibles à l'écran. Un bouton de son se trouve dans le coin pour jouer au calme.</p>
-<h2 class="sec">Avec quoi on y joue</h2>
-<p>Une souris sur ordinateur, un doigt sur téléphone ou tablette. Rien à installer, aucun compte à créer.</p>
+<h2 class="sec">Ce que c'est</h2>
+<p>Boxing Stars est un jeu de boxe dans le navigateur où l'on grimpe une échelle d'adversaires, un combat plus dur que le précédent. On ne gère ni une carrière ni un camp d'entraînement : on est sur le ring, et l'éditeur décrit la tâche comme un travail de mouvements et de stratégies affinés à chaque combat jusqu'à viser le titre. Un petit jeu avec une promesse simple : un combat, puis un combat plus dur.</p>
+<h2 class="sec">Trois gestes et une jauge</h2>
+<p>Les commandes sont des tapes : taper pour frapper, pour bloquer, pour esquiver. C'est toute l'entrée, donc la profondeur doit venir d'ailleurs, et elle vient de la jauge de fatigue. L'éditeur conseille de la surveiller et d'équilibrer attaque et défense, parce qu'un boxeur qui envoie tout finit par manquer de quoi envoyer. La page parle aussi d'enchaînements : la tape n'est pas la décision intéressante, l'ordre des tapes l'est.</p>
+<h2 class="sec">Les récompenses, et ce qu'elles font</h2>
+<p>Les combats paient des récompenses, et l'éditeur précise les deux choses qu'elles achètent : des améliorations de compétences et l'accès à des combats plus durs. Le jeu devient donc une boucle et non une liste de combats. On gagne, on progresse, et l'adversaire suivant a le droit d'être plus dur parce qu'on est meilleur. Une défaite n'est donc pas la fin du jeu, seulement la fin de ce combat.</p>
+<h2 class="sec">Ce qu'il ne prétend pas être</h2>
+<p>Rien sur la page de l'éditeur ne décrit une technique de boxe réelle. Pas de garde à tenir, pas de ciblage tête ou corps, pas de jeu de jambes à apprendre, pas d'adversaires nommés ni de salles. C'est un jeu de boxe arcade : rapide, lisible, fait pour un écran qu'on tape. Si vous cherchez un jeu qui enseigne la différence entre un direct et un crochet, ce n'est pas celui-là, et il ne prétend pas l'être.</p>
+<h2 class="sec">Comment se passe une session</h2>
+<p>Une session est courte. On ouvre, on combat, on prend les récompenses, et soit on dépense et on recommence, soit on s'arrête. C'est une bonne forme pour un onglet, et une mauvaise si vous voulez une longue soirée. Le dernier conseil de l'éditeur porte sur la pratique plutôt que sur le talent : une pratique régulière fait la différence, ce qui ici veut dire apprendre le rythme de sa propre fatigue.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le jeu est fait sous Phaser et tourne dans le navigateur sur ordinateur et téléphone, en paysage. Il est sorti en septembre 2021 et a été mis à jour en avril 2025. La note affichée est de 8,2 sur environ 1 150 votes. La page ne nomme pas de développeur et ne décrit ni histoire ni liste de combattants nommés.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut une partie de boxe immédiate, sans tutoriel ni gestion. Pas à qui cherche une simulation avec garde, ciblage et déplacement, ni une campagne avec des visages et des salles.</p>
+<h2 class="sec">L'échelle, c'est le jeu</h2>
+<p>L'éditeur présente Boxing Stars comme une montée : les adversaires durcissent, on affine son jeu, et le sommet s'appelle le titre. C'est la structure de tout le jeu. Pas de monde ouvert, pas de calendrier à planifier : un prochain adversaire, une récompense, une raison de la dépenser, puis la même chose un cran plus haut.</p>
+<h2 class="sec">Pourquoi les tapes conviennent au navigateur</h2>
+<p>Un jeu de boxe au clavier demande d'apprendre six touches avant de s'amuser. Un jeu construit sur des tapes ne demande rien, ce qui compte quand la session dure trois minutes sur un téléphone. Le prix à payer, c'est la précision : on ne place pas un crochet au corps d'une tape. Le gain, c'est que le premier combat est jouable tout de suite.</p>
 ==FAQ
-<details><summary>Boxing Stars est-il gratuit ?</summary><p>Oui. C'est un jeu gratuit dans le navigateur, sans téléchargement ni inscription.</p></details>
-<details><summary>Peut-on y jouer sur téléphone ?</summary><p>Oui, il fonctionne dans le navigateur sur téléphone et tablette, comme sur ordinateur.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>Des tapes : pour frapper, bloquer et esquiver. L'éditeur ne liste aucune autre entrée.</p></details>
+<details><summary>À quoi sert la jauge de fatigue ?</summary><p>Elle limite ce qu'on peut attaquer. L'éditeur conseille de la surveiller et d'équilibrer attaque et défense.</p></details>
+<details><summary>Que paient les récompenses ?</summary><p>Des améliorations de compétences et l'accès à des combats plus durs, selon l'éditeur.</p></details>
+<details><summary>Est-ce une simulation de boxe ?</summary><p>Non. La page ne décrit ni garde, ni ciblage tête ou corps, ni jeu de jambes. C'est un jeu d'arcade construit sur des tapes.</p></details>
+<details><summary>Peut-on affronter une autre personne ?</summary><p>La page décrit une échelle d'adversaires à gravir et ne mentionne pas de jeu contre d'autres personnes.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est donné pour le navigateur sur ordinateur et téléphone, en paysage, et les commandes sont des tapes.</p></details>
