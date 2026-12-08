@@ -1,0 +1,34 @@
+==TITLE
+Supercars Zombie Driving : nettoyer les rues
+==DESC
+Une seule voiture en état, une ville pleine de morts-vivants, et un compteur à droite qui dit combien il en reste : conduisez, et ne vous arrêtez pour rien.
+==LEDE
+Une seule voiture en état, une ville pleine de morts-vivants, et un compteur à droite qui dit combien il en reste. Conduisez, et ne vous arrêtez pour rien.
+==ALT
+supercars zombie driving
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Supercars Zombie Driving est un jeu de conduite 3D où l'arme, c'est la voiture. Vous avez trouvé l'une des rares machines de la ville qui roule encore, et elle se trouve être rapide, ce qui compte puisque la circulation qui la ralentissait avant n'existe plus. L'éditeur le formule ainsi : vous auriez pu partir au loin, et vous choisissez de rester pour utiliser la voiture sur les zombies.</p>
+<h2 class="sec">La voiture, c'est tout le combat</h2>
+<p>On peut descendre et courir à pied, le jeu le permet, mais l'éditeur est clair : on est bien plus en sécurité et bien plus rapide en voiture. C'est aussi votre seul moyen d'attaque et de défense : foncer sur un zombie le tue, et on voit que ça marche au corps qui s'affaisse. La voiture est décrite comme plus solide qu'elle n'en a l'air, donc un mauvais virage n'est pas forcément la fin de la partie. À pied, la santé s'affiche en bas à gauche, et si elle tombe à zéro le niveau recommence.</p>
+<h2 class="sec">La boucle, quartier par quartier</h2>
+<p>On commence dans une partie de la ville avec une voiture à proximité. Le nombre de zombies restant à tuer est affiché à droite, l'objectif n'est donc jamais flou. Nettoyez ce quartier et vous pouvez rouler vers le suivant pour recommencer. C'est la forme du jeu entier : un quartier, un compteur, une voiture, et une route vers le quartier d'après.</p>
+<h2 class="sec">La conduite, la vraie difficulté</h2>
+<p>La voiture est rapide et l'éditeur la dit invulnérable : le danger ne vient donc pas des zombies, mais de votre conduite. La vitesse et le dessin qui la rendent dévastatrice la rendent aussi difficile à contrôler, et la page met en garde précisément sur les virages et sur la conduite en terrain surélevé. Le détail utile concerne les portières : les zombies ne peuvent pas les ouvrir, donc s'arrêter pour reprendre le contrôle ne coûte que du temps. Qui traite cette voiture comme une voiture de course passera la partie dans les murs.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu de course, et l'éditeur le dit directement : les belles voitures et la vitesse sont là, mais le but est de tuer des zombies avec une voiture. Il n'y a pas non plus de multijoueur local ou en ligne, donc rien ici n'est une course contre un ami. Si vous en voulez davantage, l'éditeur note qu'une suite est sortie plus tard.</p>
+<h2 class="sec">Commandes</h2>
+<p>W ou flèche haut accélère, S ou bas ralentit, recule ou va en arrière, A et D ou les flèches latérales dirigent. F fait entrer et sortir de la voiture, l'espace saute, C fait s'accroupir et Maj sprinte, ce sont les gestes à pied.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le développeur est G55.co. Le jeu tourne sous Unity dans le navigateur, en paysage, sur ordinateur et téléphone. La page ne liste que l'anglais. Il est sorti en avril 2023, et la dernière mise à jour indiquée porte la même date : le jeu n'a pas été corrigé depuis sa sortie. La note est de 8,8 sur environ 500 votes, un petit échantillon.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut dix minutes de destruction sans complication et aime maîtriser une voiture difficile. Pas à qui cherche de vraies courses, une histoire, des parties entre amis, ou un jeu long. La page décrit des quartiers, un compteur et une voiture, rien de plus.</p>
+<h2 class="sec">Le compteur compte plus que la vitesse</h2>
+<p>Le nombre à droite est le seul tableau de bord du jeu, et il change la façon de conduire. Quand il est haut, on traverse la foule tout droit. Quand il est bas, on chasse les derniers, et chasser veut dire tourner, et c'est là que la voiture cesse d'être invulnérable en pratique.</p>
+==FAQ
+<details><summary>Quelles sont les commandes ?</summary><p>W ou haut pour accélérer, S ou bas pour ralentir et reculer, A et D ou les flèches pour diriger, F pour entrer et sortir de la voiture, l'espace pour sauter, C pour s'accroupir et Maj pour sprinter.</p></details>
+<details><summary>Que doit-on faire ?</summary><p>Tuer tous les zombies du quartier en cours. Le compteur à droite indique ce qu'il reste, puis on roule vers la zone suivante.</p></details>
+<details><summary>Que se passe-t-il si la santé tombe à zéro ?</summary><p>Le niveau recommence. La santé s'affiche en bas à gauche quand on est à pied.</p></details>
+<details><summary>Est-ce un jeu de course ?</summary><p>Non. L'éditeur précise que les voitures et la vitesse sont là, mais que le but est de tuer des zombies avec une voiture.</p></details>
+<details><summary>Peut-on jouer à deux ?</summary><p>Non. L'éditeur indique qu'il n'y a pas de multijoueur, ni local ni en ligne.</p></details>
+<details><summary>Comment garder le contrôle de la voiture ?</summary><p>En ralentissant. Les zombies ne peuvent pas ouvrir les portières, donc s'arrêter pour reprendre le contrôle ne coûte que du temps.</p></details>

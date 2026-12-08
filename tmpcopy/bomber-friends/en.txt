@@ -1,0 +1,34 @@
+==TITLE
+Bomber Friends - Maze Bombs and Robot Quests
+==DESC
+A small figure, big bombs, and a maze of blocks hiding both the way out and the things that want you dead: a top-down arcade game, one level a minute.
+==LEDE
+Small figure, big bombs, and a maze full of blocks that are hiding both the way out and the things that want you dead. A top-down arcade game you can finish a level of in a minute.
+==ALT
+bomber friends
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Bomber Friends is a 2D top-down game played with the arrow keys. You are a small humanoid dropped on one side of an enclosed level built from two kinds of block: solid ones you cannot break, and patterned ones you can. Your bombs explode in four directions, which is how you clear the breakable blocks, kill the enemies, and eventually find the way out. The goal of every level is the same: remove all the enemies and leave.</p>
+<h2 class="sec">Five numbers decide the run</h2>
+<p>Your character has five stats, each with its own icon: a sword for attack, a heart for health, a bomb for capacity, a flame for range, and a boot for speed. Blowing up blocks uncovers icons that raise these for the rest of the level, so the map itself is the upgrade path. The bombs you can carry at once and the reach of their blast matter more than anything else you pick up, because both decide whether you can open a corridor without standing in it.</p>
+<h2 class="sec">Gems, gold and the skull</h2>
+<p>Gold bars and coins drop as you break things, and gold buys items, including gems. Gems are the permanent side of the game: outside the levels you place them in slots for your different stats, and those improvements stay. What you should not pick up is the skull, which the publisher says curses you.</p>
+<h2 class="sec">The key, and the way out</h2>
+<p>The exit is locked until you find the key, and the key is inside the breakable blocks. That turns the end of a level into a search rather than a race: you are working out where the key can be while the enemies are still moving. The publisher's own warning about bombs is worth taking seriously. A placed bomb is an obstacle, so you cannot walk over it, and the classic way to lose a level is to trap yourself in a corner you opened yourself.</p>
+<h2 class="sec">Robot Quest and how you look</h2>
+<p>The main campaign is not the only set of levels. Robot Quest is a science-fiction branch with its own levels, and the publisher describes them as much larger than the campaign ones. There is also a place to change how your humanoid looks, which is where the customisation sits.</p>
+<h2 class="sec">Friends, and what that word means here</h2>
+<p>The name promises company and the browser version does not deliver it. The publisher's own answer is that the web version is a single-player campaign, while the app versions add a versus mode and online play. If you are here for the browser game, expect to play alone, and expect a keyboard: the game lists one control scheme, arrows to move, A to place a bomb, B to taunt, and Y to zoom in and out.</p>
+<h2 class="sec">Why the bomb matters more than the enemy</h2>
+<p>Every death in this game is your own bomb. The enemies walk a fixed space, the blocks do not move, and the blast is the only thing on the map that behaves differently depending on where you are standing. Learning the reach of your own explosion, and learning to place a bomb while you are already walking away from it, is the whole skill. The publisher's tip says the same thing more politely: get into the habit of placing bombs as you retreat.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>The page lists the developer as Hyperkani, English as the only language, and the game as a browser title that also exists on iOS and Android. It came out in May 2017 and was updated in April 2025, which is a long life for a browser arcade game. The rating shown is 8.6 from around 18,000 votes, a much bigger sample than most games in this catalogue get. No engine is listed.</p>
+<h2 class="sec">Who it suits</h2>
+<p>It suits a player who wants a level they can finish while waiting for something else, and who does not mind losing the same level three times to their own bomb. It does not suit anyone looking for a story, a difficulty curve that holds your hand, or company: the browser game is solo, whatever the name says.</p>
+==FAQ
+<details><summary>Can I play with friends?</summary><p>Not in the browser version. The publisher says the web game is a single-player campaign, while the app versions add a versus mode and online play.</p></details>
+<details><summary>What are the controls?</summary><p>Arrow keys move, A places a bomb, B taunts, and Y zooms in and out. The publisher lists this as the only control scheme.</p></details>
+<details><summary>What do the five icons mean?</summary><p>Sword is attack, heart is health, bomb is capacity, flame is range, and boot is speed. Picking up the matching icon raises that stat for the level.</p></details>
+<details><summary>What do gems do?</summary><p>They are permanent. Outside the levels you place them in slots for your stats, and the improvements stay.</p></details>
+<details><summary>What is the skull?</summary><p>An icon the publisher says curses you. Avoid it.</p></details>
+<details><summary>What is Robot Quest?</summary><p>A science-fiction set of levels with its own collection, described by the publisher as much larger than the campaign levels.</p></details>

@@ -1,0 +1,32 @@
+==TITLE
+World of WarTanks : missions de chars et duels 5v5
+==DESC
+Les flèches pour conduire, l'espace pour tirer, et un garage qui ne s'ouvre qu'à force de gagner : un jeu de chars dans le navigateur. et les étoiles.
+==LEDE
+Les flèches pour conduire, l'espace pour tirer, et un garage qui ne s'ouvre qu'à force de gagner. Un jeu de chars dans le navigateur, bâti sur des missions et des étoiles.
+==ALT
+world of wartanks
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>World of WarTanks est un jeu de chars dans le navigateur, avec un accent sur la stratégie. On conduit un char, on prend des missions, et on dépense ce que ces missions rapportent en meilleur blindage. L'éditeur décrit deux façons de jouer : les défis de survie, et les escarmouches compétitives à cinq contre cinq. Les deux reposent sur les mêmes deux idées : un char à l'arrêt est un char mort, et un char d'origine ne tiendra pas longtemps.</p>
+<h2 class="sec">Deux commandes, et rien d'autre</h2>
+<p>L'éditeur donne tout le schéma en une phrase : les flèches pour conduire, l'espace pour tirer. C'est la liste complète de la page, et cela vaut la peine d'être su avant de commencer, parce que cela dit de quel genre de jeu il s'agit. Pas de boîte de vitesses, pas de tourelle à gérer, pas de type de munition à choisir. On conduit et on tire, et les décisions se prennent avant la partie plutôt que pendant.</p>
+<h2 class="sec">Les étoiles sont toute l'économie</h2>
+<p>Terminez une mission et vous récoltez des étoiles. Les étoiles débloquent des chars et paient les améliorations, et les améliorations augmentent ce que l'éditeur appelle vos capacités de combat. La liste des missions devient donc la vraie progression : le char qu'on amène en escarmouche est le relevé des missions terminées, pas un choix fait le premier jour dans un menu. Le conseil qui en découle est celui de l'éditeur : améliorez régulièrement, parce que la survie en dépend.</p>
+<h2 class="sec">Les deux modes</h2>
+<p>Les défis de survie sont le mode où la pression vient de la durée, et les escarmouches 5v5 celui où elle vient des autres chars. L'éditeur qualifie le second de compétitif. Ce que la page ne dit pas, c'est si les cinq autres chars sont conduits par des gens ou par l'ordinateur, et sur un site où plusieurs jeux de tir de cette forme se révèlent être du solo contre des bots, la question mérite d'être posée avant de juger le matchmaking. Prenez le 5v5 pour une bataille d'équipe et vérifiez dans la première minute.</p>
+<h2 class="sec">Rester en mouvement</h2>
+<p>De tous les conseils de la page, une phrase ressort : gardez votre char en mouvement pour limiter les dégâts. Dans un jeu de chars, ce n'est pas une remarque en passant, c'est la différence entre deux façons de jouer. Un char qui s'arrête pour viser proprement est un char qui a décidé d'échanger des tirs, et échanger des tirs avec plus gros que soi, c'est la fin de mission anticipée.</p>
+<h2 class="sec">Ce que la page omet</h2>
+<p>Elle ne nomme pas le développeur, ne liste pas les langues, ne dit pas si le jeu est gratuit ou s'il porte des publicités et des achats, et ne décrit ni histoire ni carte de campagne. Ce qu'elle décrit, c'est la boucle, les deux modes, l'économie des étoiles et les deux habitudes qui vous gardent en vie. Le reste serait de la supposition, donc il n'est pas ici.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le jeu tourne sous Unity dans le navigateur, en paysage, sur ordinateur et téléphone. Il est sorti en septembre 2022 et a été mis à jour en avril 2025. La note affichée est de 8,8 sur environ 1 350 votes.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime construire son char sur plusieurs sessions et accepte de partir d'un char faible pour monter. Pas à qui cherche une simulation de chars avec systèmes et munitions, ni une histoire. La page décrit un jeu de missions et d'améliorations, il n'y a pas à en attendre autre chose.</p>
+==FAQ
+<details><summary>Quelles sont les commandes ?</summary><p>Les flèches conduisent le char et l'espace tire. C'est toute la liste de la page de l'éditeur.</p></details>
+<details><summary>Comment débloquer de meilleurs chars ?</summary><p>Avec des étoiles. Les missions en rapportent, les étoiles débloquent des chars et paient les améliorations, et celles-ci augmentent vos capacités de combat.</p></details>
+<details><summary>Quels modes existe-t-il ?</summary><p>Les défis de survie et les escarmouches compétitives à cinq contre cinq.</p></details>
+<details><summary>Le 5v5 se joue-t-il contre des joueurs ?</summary><p>La page le dit compétitif mais ne précise pas si les autres chars sont humains ou pilotés par l'ordinateur. À vérifier dès la première partie.</p></details>
+<details><summary>Quel est le meilleur conseil ?</summary><p>Rester en mouvement. L'éditeur indique que le mouvement limite les dégâts subis.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>La page ne le dit pas. Elle n'indique ni prix, ni publicités, ni achats.</p></details>

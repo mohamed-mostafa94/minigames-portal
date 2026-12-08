@@ -2893,6 +2893,60 @@
     "ar": "Parkour Craft",
     "fr": "Parkour Craft"
    }
+  },
+  {
+   "slug": "bomber-friends",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Bomber Friends online – play Bomber Friends free in your browser",
+    "ar": "Bomber Friends عبر الإنترنت – العب Bomber Friends مجاناً في متصفحك",
+    "fr": "Bomber Friends en ligne – jouez à Bomber Friends gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Bomber Friends",
+    "ar": "Bomber Friends",
+    "fr": "Bomber Friends"
+   }
+  },
+  {
+   "slug": "supercars-zombie-driving",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Supercars Zombie Driving online – play Supercars Zombie Driving free in your browser",
+    "ar": "Supercars Zombie Driving عبر الإنترنت – العب Supercars Zombie Driving مجاناً في متصفحك",
+    "fr": "Supercars Zombie Driving en ligne – jouez à Supercars Zombie Driving gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Supercars Zombie Driving",
+    "ar": "Supercars Zombie Driving",
+    "fr": "Supercars Zombie Driving"
+   }
+  },
+  {
+   "slug": "world-of-wartanks",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "World of War Tanks online – play World of War Tanks free in your browser",
+    "ar": "World of War Tanks عبر الإنترنت – العب World of War Tanks مجاناً في متصفحك",
+    "fr": "World of War Tanks en ligne – jouez à World of War Tanks gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "World of War Tanks",
+    "ar": "World of War Tanks",
+    "fr": "World of War Tanks"
+   }
   }
  ]
 }

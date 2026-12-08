@@ -1,0 +1,32 @@
+==TITLE
+Supercars Zombie Driving - Clear the Streets
+==DESC
+One working car, one city full of the undead, and a counter on the right telling you how many are left: drive, and do not stop for anything, not even once.
+==LEDE
+One working car, one city full of the undead, and a counter on the right telling you how many are left. Drive, and do not stop for anything.
+==ALT
+supercars zombie driving
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Supercars Zombie Driving is a 3D driving game where the weapon is the car. You have found one of the few machines in the city that still runs, and it happens to be a fast one, which matters because the traffic that used to slow it down is gone. The publisher's framing is that you could have driven away, and instead you stay and use the car on the zombies.</p>
+<h2 class="sec">The car is the whole fight</h2>
+<p>You can get out and run around on foot, and the game allows it, but the publisher is clear that you are much safer and faster in the car. It is also your only means of attack and defence: driving into a zombie kills it, and you can tell it worked because the body goes limp. The car is described as sturdier than it looks, so a bad turn is not automatically the end of the run. On foot, your health sits in the bottom left corner, and if it runs out the level restarts.</p>
+<h2 class="sec">The loop, area by area</h2>
+<p>You start in one part of the city with a car nearby. The number of zombies you still have to kill is on the right side of the screen, so the objective is never in doubt. Clear that part of the city and you can drive on to the next area and start again. That is the shape of the whole game: a district, a counter, a car, and a road to the next district.</p>
+<h2 class="sec">Handling, which is the actual difficulty</h2>
+<p>The car is fast and the publisher calls it invulnerable, so the danger is not the zombies. It is your own driving. The same speed and design that make it devastating make it hard to control, and the page warns specifically about turning and about driving over elevated terrain. The useful detail is the one about the doors: zombies cannot open them, so stopping to slow down and regain control costs you nothing but time. A player who treats the car like a racing car will spend the run in walls.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a racing game, and the publisher says so directly: the fancy cars and the speed are there, but the point is killing zombies with a car. There is also no local or online multiplayer, so nothing here is a race against a friend. If you want more of it after finishing, the publisher notes that a sequel was released later.</p>
+<h2 class="sec">Controls</h2>
+<p>W or the up arrow accelerates, S or down slows, reverses or moves back, A and D or the left and right arrows steer. F gets you in and out of the car, the spacebar jumps, C crouches and Shift sprints, which are the moves you have on foot.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>The developer is G55.co. It runs on Unity in the browser, in landscape, on desktop and mobile. The page lists English only. It came out in April 2023, and the last update listed is the same date, so the game has not been patched since release. The rating is 8.8 from around 500 votes, which is a small sample.</p>
+<h2 class="sec">Why the counter matters more than the speed</h2>
+<p>The number on the right is the only scoreboard the game gives you, and it changes how you drive. When it is high you can afford to sweep through a crowd in a straight line. When it is low you are hunting the last few, and hunting means turning, and turning is where the car stops being invulnerable in practice. Most runs go wrong at the end of an area, not the start.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>W or up to accelerate, S or down to slow and reverse, A and D or the arrows to steer, F to enter and exit the car, space to jump, C to crouch and Shift to sprint.</p></details>
+<details><summary>What am I trying to do?</summary><p>Kill every zombie in the current part of the city. The counter on the right shows how many are left, then you drive to the next area.</p></details>
+<details><summary>What happens if my health runs out?</summary><p>The level restarts. Your health shows in the bottom left corner when you are on foot.</p></details>
+<details><summary>Is it a racing game?</summary><p>No. The publisher says the cars and speed are there, but the point is killing zombies with a car.</p></details>
+<details><summary>Can I play with someone else?</summary><p>No. The publisher says there are no local or online multiplayer options.</p></details>
+<details><summary>How do I keep control of the car?</summary><p>Slow down. The zombies cannot open the doors, so stopping to regain control costs you only time.</p></details>

@@ -1,0 +1,34 @@
+==TITLE
+Bomber Friends : bombes en labyrinthe et quêtes robots
+==DESC
+Un petit personnage, de grosses bombes, et un labyrinthe de blocs qui cachent la sortie comme ce qui veut vous voir disparaître : un jeu d'arcade vu de dessus.
+==LEDE
+Un petit personnage, de grosses bombes, et un labyrinthe de blocs qui cachent à la fois la sortie et ce qui veut vous voir disparaître. Un jeu d'arcade vu de dessus, un niveau par minute.
+==ALT
+bomber friends
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Bomber Friends est un jeu 2D vu de dessus qui se joue aux flèches du clavier. Vous êtes un petit personnage posé d'un côté d'un niveau fermé, fait de deux sortes de blocs : les solides, que vous ne cassez pas, et les autres, à motifs, que vous cassez. Vos bombes explosent dans quatre directions, et c'est ainsi que vous ouvrez les blocs, tuez les ennemis et finissez par trouver la sortie. L'objectif est le même à chaque niveau : éliminer tous les ennemis et sortir.</p>
+<h2 class="sec">Cinq chiffres décident la partie</h2>
+<p>Le personnage a cinq statistiques, chacune avec son icône : une épée pour l'attaque, un cœur pour la santé, une bombe pour la capacité, une flamme pour la portée, une botte pour la vitesse. Faire sauter des blocs révèle des icônes qui augmentent ces valeurs pour le reste du niveau : la carte elle-même est le chemin d'amélioration. Le nombre de bombes que vous portez et la portée de l'explosion comptent plus que tout le reste, parce que les deux décident si vous pouvez ouvrir un couloir sans rester dedans.</p>
+<h2 class="sec">Gemmes, or et crâne</h2>
+<p>Des lingots et des pièces tombent quand vous cassez, et l'or achète des objets, dont des gemmes. Les gemmes sont la part permanente du jeu : hors des niveaux, vous les placez dans des emplacements liés à vos statistiques, et les améliorations restent. Ce qu'il ne faut pas ramasser, c'est le crâne, dont l'éditeur dit qu'il vous maudit.</p>
+<h2 class="sec">La clé, et la sortie</h2>
+<p>La sortie reste fermée jusqu'à ce que vous trouviez la clé, et la clé se trouve dans les blocs cassables. La fin d'un niveau devient donc une recherche plutôt qu'une course : vous cherchez où la clé peut être pendant que les ennemis bougent encore. L'avertissement de l'éditeur sur les bombes mérite d'être pris au sérieux. Une bombe posée est un obstacle qu'on ne franchit pas, et la façon classique de perdre un niveau est de s'enfermer dans un coin qu'on a ouvert soi-même.</p>
+<h2 class="sec">Robot Quest et votre apparence</h2>
+<p>La campagne n'est pas la seule série de niveaux. Robot Quest est une branche de science-fiction avec ses propres niveaux, que l'éditeur décrit comme bien plus grands que ceux de la campagne. Il y a aussi un endroit pour changer l'apparence du personnage : c'est là que se trouve la personnalisation.</p>
+<h2 class="sec">Des amis, et ce que le mot veut dire ici</h2>
+<p>Le nom promet de la compagnie, et la version navigateur n'en donne pas. La réponse de l'éditeur est claire : la version web est une campagne solo, tandis que les versions applicatives ajoutent un mode affrontement et du jeu en ligne. Si vous venez pour le jeu dans le navigateur, attendez-vous à jouer seul, et à un clavier : le jeu ne liste qu'un schéma de commandes, les flèches pour bouger, A pour poser une bombe, B pour provoquer, Y pour zoomer.</p>
+<h2 class="sec">Pourquoi la bombe compte plus que l'ennemi</h2>
+<p>Chaque mort dans ce jeu vient de votre propre bombe. Les ennemis suivent un espace fixe, les blocs ne bougent pas, et l'explosion est la seule chose sur la carte qui se comporte différemment selon l'endroit où vous vous tenez. Connaître la portée de sa propre explosion, et poser une bombe en reculant déjà, voilà toute la compétence. Le conseil de l'éditeur dit la même chose plus poliment : prenez l'habitude de poser des bombes en battant en retraite.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>La page donne Hyperkani comme développeur, l'anglais comme seule langue, et le jeu comme un titre navigateur également présent sur iOS et Android. Il est sorti en mai 2017 et a été mis à jour en avril 2025, ce qui est une longue vie pour un jeu d'arcade web. La note affichée est de 8,6 sur environ 18 000 votes, un échantillon bien plus large que la plupart des jeux de ce catalogue. Aucun moteur n'est indiqué.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut un niveau qu'on termine en attendant autre chose, et que cela ne gêne pas de perdre trois fois le même niveau à cause de sa propre bombe. Pas à qui cherche une histoire, une difficulté qui tient la main, ou de la compagnie : le jeu navigateur est solo, quoi qu'en dise le nom.</p>
+==FAQ
+<details><summary>Peut-on jouer avec des amis ?</summary><p>Pas dans la version navigateur. L'éditeur indique que le jeu web est une campagne solo, tandis que les versions applicatives ajoutent un mode affrontement et du jeu en ligne.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>Les flèches déplacent, A pose une bombe, B provoque, Y zoome. L'éditeur présente cela comme le seul schéma disponible.</p></details>
+<details><summary>Que veulent dire les cinq icônes ?</summary><p>Épée pour l'attaque, cœur pour la santé, bombe pour la capacité, flamme pour la portée, botte pour la vitesse. Ramasser l'icône correspondante augmente la valeur pour le niveau.</p></details>
+<details><summary>À quoi servent les gemmes ?</summary><p>Elles sont permanentes. Hors des niveaux, on les place dans des emplacements liés aux statistiques, et les améliorations restent.</p></details>
+<details><summary>Qu'est-ce que le crâne ?</summary><p>Une icône dont l'éditeur dit qu'elle vous maudit. À éviter.</p></details>
+<details><summary>Qu'est-ce que Robot Quest ?</summary><p>Une série de niveaux de science-fiction avec sa propre collection, décrite par l'éditeur comme bien plus grande que celle de la campagne.</p></details>

@@ -1,0 +1,32 @@
+==TITLE
+World of WarTanks - Tank Missions and 5v5 Skirmishes
+==DESC
+Arrows to drive, space to fire, and a garage that only opens if you keep winning: a browser tank game built around missions, stars and upgrades. No download.
+==LEDE
+Arrows to drive, space to fire, and a garage that only opens if you keep winning. A browser tank game built around missions, stars and upgrades.
+==ALT
+world of wartanks
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>World of WarTanks is a browser tank game with a strategy emphasis. You drive a tank, you take missions, and you spend what those missions pay you on better armour. The publisher describes two ways to play: survival challenges, and competitive 5v5 skirmishes. Both run on the same two ideas, which are that a stationary tank is a dead tank and that a stock tank will not last long.</p>
+<h2 class="sec">Two controls, and nothing else listed</h2>
+<p>The publisher gives the whole control scheme in one sentence: arrow keys to drive the tank, the spacebar to fire. That is the complete list on the page, and it is worth knowing before you start, because it tells you what kind of game this is. There is no gear selector, no turret traverse to manage, no ammunition type to choose. You drive and you shoot, and the decisions happen before the match rather than during it.</p>
+<h2 class="sec">Stars are the whole economy</h2>
+<p>Finish a mission and you collect stars. Stars unlock tanks and pay for upgrades, and upgrades raise what the publisher calls your battle capabilities. That makes the mission list the real progression system: the tank you bring into a skirmish is a record of how many missions you have finished, not something you picked off a menu on day one. The advice that follows from it is the publisher's own: upgrade regularly, because survival depends on it.</p>
+<h2 class="sec">The two modes</h2>
+<p>Survival challenges are the mode where the pressure comes from lasting, and 5v5 skirmishes are the mode where it comes from other tanks. The publisher calls the second one competitive. What the page does not say is whether the other five tanks are driven by people or by the computer, and on a site where several shooters of this shape turn out to be single-player against bots, that is a question worth asking before you judge the matchmaking. Treat the 5v5 as a team battle and find out in the first minute.</p>
+<h2 class="sec">Keep moving</h2>
+<p>Of all the advice on the page, one line stands out: keep your tank in motion to minimise damage. In a tank game that is not a throwaway tip, it is the difference between the two ways to play. A tank that stops to aim carefully is a tank that has decided to trade shots, and trading shots with something bigger than you is how a mission ends early.</p>
+<h2 class="sec">What the page leaves out</h2>
+<p>It does not name the developer, it does not list languages, it does not say whether the game is free or carries ads or purchases, and it does not describe a story or a campaign map. What it does describe is the loop, the two modes, the star economy and the two habits that keep you alive. Everything else in this article would be guesswork, so it is not here.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>It runs on Unity in the browser, in landscape, on desktop and mobile. It came out in September 2022 and was last updated in April 2025. The rating shown on the page is 8.8 from around 1,350 votes.</p>
+<h2 class="sec">Why the mission list matters more than the garage</h2>
+<p>A garage full of tanks is only useful if you can afford to drive them, and in this game stars are the only currency the page mentions. That means the honest way to read the progression is backwards: the skirmishes you want to win later are paid for by the missions you grind now. A player who jumps straight into the 5v5 with a stock tank is not testing their skill, they are testing the ladder.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>Arrow keys drive the tank and the spacebar fires. That is the entire control list on the publisher's page.</p></details>
+<details><summary>How do I unlock better tanks?</summary><p>By earning stars. Missions pay stars, stars unlock tanks and buy upgrades, and upgrades raise your battle capabilities.</p></details>
+<details><summary>What modes are there?</summary><p>Survival challenges and competitive 5v5 skirmishes.</p></details>
+<details><summary>Is the 5v5 against other players?</summary><p>The page calls it competitive but does not say whether the other tanks are people or the computer. Worth checking in your first match.</p></details>
+<details><summary>What is the best tip?</summary><p>Keep moving. The publisher says staying in motion minimises the damage you take.</p></details>
+<details><summary>Is it free?</summary><p>The page does not say. It lists no price, no ads and no purchases.</p></details>
