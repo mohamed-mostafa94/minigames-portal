@@ -893,6 +893,13 @@ GATE_JS = ('<script>function gatePhone(){var p=document.getElementById("poster")
            'if(p&&window.matchMedia("(max-width:820px)").matches){e.preventDefault();e.stopPropagation();}},true);'
            '</script>')
 
+# A tag link on the games the tag covers, so the tag page is reachable from the pages
+# it lists, not only from the shelf and the home row.
+TAGS = {"boxing-stars": "box-games", "punch-boxing-for-dummy": "box-games",
+        "boxing-hero-punch-champions": "box-games"}
+TAGLBL = {"en": "More box games", "ar": "\u0627\u0644\u0645\u0632\u064a\u062f \u0645\u0646 \u0623\u0644\u0639\u0627\u0628 \u0628\u0648\u0643\u0633 \u062c\u064a\u0645", "fr": "Plus de jeux de boxe"}
+
+
 def build(slug, lang, dry=False):
     spec = SPECS[slug]
     p = parse_copy(slug, lang)
@@ -995,6 +1002,13 @@ def build(slug, lang, dry=False):
     once(r'(<iframe id="gameFrame"[^>]*?title=")[^"]*(")', lambda m: m.group(1) + spec["title"] + m.group(2), "frame title")
     # copy blocks
     once(r'(<p class="lede">).*?(</p>)', lambda m: m.group(1) + p["LEDE"] + m.group(2), "lede")
+    tg = TAGS.get(slug)
+    if tg:
+        once(r'(<p class="lede">.*?</p>)',
+             lambda m: m.group(1) + '\n  <p class="taglink" style="margin:10px 0 0;font-size:13.5px">'
+             '<a style="color:#ff7a45;font-weight:600" href="/%stag/%s/">%s</a></p>'
+             % ("" if lang == "en" else lang + "/", tg, TAGLBL[lang]),
+             "tag link")
     if '<p class="altnames">' in s:
         raise SystemExit(f"{slug}:{lang}: the raw altnames line is back in the template; it is not page content")
     once(r'<div class="article">.*?\n</div>', '<div class="article">\n' + p["ARTICLE"] + '\n</div>', "article")

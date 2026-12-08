@@ -43,6 +43,9 @@ STEPS = [
     # Last, because it names the script bundle after its own content: it must see the final
     # assets/site.js that the steps above patch.
     "version_assets.py",
+    # The tag pages copy the shell of the shelf they sit beside, so they are built last:
+    # every footer and header correction above is already in the page they read.
+    "build_tag.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose

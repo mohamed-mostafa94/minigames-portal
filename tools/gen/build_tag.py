@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Build the box-games tag page: /tag/box-games/ in English, Arabic and French.
+
+A tag is not a category. Boxing games keep Sports as their category and still carry
+this tag, so the page lives at /tag/<slug>/ rather than /category/<slug>/. The shell
+is the Sports category page in the same language (header, chips, footer, bottom nav
+are the ones every page already carries); the title, description, h1, intro and grid
+are the tag's own.
+
+    python3 tools/gen/build_tag.py
+"""
+import pathlib
+import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import b2
+
+SLUG = b2.TAG_SLUG
+GAMES = b2.TAG_GAMES
+
+TAG = {
+    "en": {
+        "h1": "Box games you can play in your browser",
+        "title": "Free Boxing Games Online, No Download | Box Games",
+        "desc": "Boxing games you open in a browser tab: a ring built on taps, a fight where you only "
+                "do the walking, and one with a guard, a body blow and an uppercut. No download, no account.",
+        "intro": "Boxing arrives here in more than one shape: a ring built on taps, a fight where all you "
+                 "do is walk, and one where you hold a guard and work the body. Every game below opens in "
+                 "the page you are already on, with no download and no account, and each game page carries "
+                 "the controls, how to play, a few tips and a screenshot taken inside the game.",
+    },
+    "ar": {
+        "h1": "\u0628\u0648\u0643\u0633 \u062c\u064a\u0645: \u0623\u0644\u0639\u0627\u0628 \u0645\u0644\u0627\u0643\u0645\u0629 \u062a\u064f\u0644\u0639\u0628 \u0641\u064a \u0627\u0644\u0645\u062a\u0635\u0641\u062d",
+        "title": "\u0623\u0644\u0639\u0627\u0628 \u0645\u0644\u0627\u0643\u0645\u0629 \u0645\u062c\u0627\u0646\u064a\u0629 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 | \u0628\u0648\u0643\u0633 \u062c\u064a\u0645\u0632",
+        "desc": "\u0623\u0644\u0639\u0627\u0628 \u0645\u0644\u0627\u0643\u0645\u0629 \u062a\u0641\u062a\u062d\u0647\u0627 \u0641\u064a \u0627\u0644\u0645\u062a\u0635\u0641\u062d: \u062d\u0644\u0628\u0629 \u0645\u0628\u0646\u064a\u0629 \u0639\u0644\u0649 \u0627\u0644\u0646\u0642\u0631\u060c \u0648\u0642\u062a\u0627\u0644 \u0644\u0627 \u062a\u062a\u062d\u0643\u0645 \u0641\u064a\u0647 \u0625\u0644\u0627 \u0628\u0627\u0644\u0633\u064a\u0631\u060c \u0648\u062b\u0627\u0644\u062b\u0629 \u0641\u064a\u0647\u0627 \u0635\u062f \u0648\u0644\u0643\u0645\u0629 \u0644\u0644\u062c\u0633\u062f \u0648\u0644\u0643\u0645\u0629 \u0635\u0627\u0639\u062f\u0629. \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 \u0648\u0628\u062f\u0648\u0646 \u062d\u0633\u0627\u0628.",
+        "intro": "\u0627\u0644\u0645\u0644\u0627\u0643\u0645\u0629 \u0647\u0646\u0627 \u062a\u0623\u062a\u064a \u0639\u0644\u0649 \u0623\u0643\u062b\u0631 \u0645\u0646 \u0634\u0643\u0644: \u062d\u0644\u0628\u0629 \u0645\u0628\u0646\u064a\u0629 \u0639\u0644\u0649 \u0627\u0644\u0646\u0642\u0631\u060c \u0648\u0642\u062a\u0627\u0644 \u0643\u0644 \u0645\u0627 \u062a\u0641\u0639\u0644\u0647 \u0641\u064a\u0647 \u0647\u0648 \u0627\u0644\u0633\u064a\u0631\u060c \u0648\u0642\u062a\u0627\u0644 \u062a\u062d\u062a\u0641\u0638 \u0641\u064a\u0647 \u0628\u0627\u0644\u0635\u062f \u0648\u062a\u0639\u0645\u0644 \u0639\u0644\u0649 \u0627\u0644\u062c\u0633\u062f. \u0643\u0644 \u0644\u0639\u0628\u0629 \u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u0635\u0641\u062d\u0629 \u062a\u064f\u0641\u062a\u062d \u0641\u064a \u0627\u0644\u0635\u0641\u062d\u0629 \u0627\u0644\u062a\u064a \u0623\u0646\u062a \u0641\u064a\u0647\u0627\u060c \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 \u0648\u0628\u062f\u0648\u0646 \u062d\u0633\u0627\u0628\u060c \u0648\u0644\u0643\u0644 \u0644\u0639\u0628\u0629 \u0635\u0641\u062d\u062a\u0647\u0627 \u0627\u0644\u062e\u0627\u0635\u0629 \u0628\u0627\u0644\u062a\u062d\u0643\u0645 \u0648\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0644\u0639\u0628 \u0648\u0628\u0639\u0636 \u0627\u0644\u0646\u0635\u0627\u0626\u062d \u0648\u0635\u0648\u0631\u0629 \u0645\u0646 \u062f\u0627\u062e\u0644 \u0627\u0644\u0644\u0639\u0628\u0629.",
+    },
+    "fr": {
+        "h1": "Jeux de boxe \u00e0 jouer dans le navigateur",
+        "title": "Jeux de boxe gratuits en ligne, sans t\u00e9l\u00e9chargement | Box Games",
+        "desc": "Des jeux de boxe qui s'ouvrent dans un onglet : un ring \u00e0 tapes, un combat o\u00f9 l'on ne "
+                "fait que marcher, et un avec garde, coup au corps et uppercut. Sans t\u00e9l\u00e9chargement, sans compte.",
+        "intro": "La boxe arrive ici sous plusieurs formes : un ring construit sur des tapes, un combat o\u00f9 "
+                 "tout se joue \u00e0 la marche, et un o\u00f9 l'on tient sa garde et travaille le corps. Chaque jeu "
+                 "ci-dessous s'ouvre dans la page o\u00f9 tu es d\u00e9j\u00e0, sans t\u00e9l\u00e9chargement ni compte, et chaque "
+                 "page de jeu donne les commandes, les r\u00e8gles, quelques astuces et une capture prise dans le jeu.",
+    },
+}
+
+SRC = {"en": "category/sports/index.html", "ar": "ar/category/sports/index.html",
+       "fr": "fr/category/sports/index.html"}
+
+
+def build(lang):
+    t = TAG[lang]
+    s = (b2.ROOT / SRC[lang]).read_text(encoding="utf-8")
+
+    def u(l):
+        return "https://boxgames.online" + b2.tag_href(l)
+
+    s = re.sub(r"<title>.*?</title>", lambda m: "<title>%s</title>" % t["title"], s, count=1, flags=re.S)
+    for pat in (r'(<meta name="description" content=")[^"]*(")',
+                r'(<meta property="og:description" content=")[^"]*(")',
+                r'(<meta name="twitter:description" content=")[^"]*(")'):
+        s, n = re.subn(pat, lambda m: m.group(1) + t["desc"] + m.group(2), s, count=1)
+        if n != 1:
+            raise SystemExit("%s: description slot %s matched %d" % (lang, pat, n))
+    for pat in (r'(<meta property="og:title" content=")[^"]*(")',
+                r'(<meta name="twitter:title" content=")[^"]*(")'):
+        s, n = re.subn(pat, lambda m: m.group(1) + t["title"] + m.group(2), s, count=1)
+        if n != 1:
+            raise SystemExit("%s: title slot %s matched %d" % (lang, pat, n))
+    s, n = re.subn(r'<link rel="canonical" href="[^"]+"', '<link rel="canonical" href="%s"' % u(lang), s, count=1)
+    if n != 1:
+        raise SystemExit("%s: no canonical" % lang)
+    s = re.sub(r'(<link rel="alternate" hreflang=")(en|ar|fr|x-default)(" href=")[^"]+(")',
+               lambda m: m.group(1) + m.group(2) + m.group(3)
+               + u("en" if m.group(2) in ("en", "x-default") else m.group(2)) + m.group(4), s)
+    s = re.sub(r'(<meta property="og:url" content=")[^"]+(")',
+               lambda m: m.group(1) + u(lang) + m.group(2), s, count=1)
+
+    body_at = s.index("<body")
+    head = s[:body_at]
+    body_open = s[s.index("<body"):s.index(">", body_at) + 1]
+    foot_at = s.index('<footer class="foot">')
+    bnav_at = re.search(r'<nav class="bnav"', s).start()
+    footer = s[foot_at:bnav_at]
+    tail = s[bnav_at:]
+
+    tt = b2.T[lang]
+    games = [b2.BY[x] for x in GAMES if x in b2.BY]
+    if not games:
+        raise SystemExit("no tagged game has a page")
+    out = [head, body_open, b2.head_common(lang, "tag", SLUG),
+           '<h1 class="b2-ph1 b2-ph1v">%s</h1>' % t["h1"],
+           b2.chips(lang, None),
+           '<div class="b2-lead"><p><b>%d</b> %s, %s</p><a href="%s">%s</a></div>'
+           % (len(games), tt["games"], tt["install"],
+              "/games/" if lang == "en" else "/%s/games/" % lang, tt["all"]),
+           '<p class="b2-catprose">%s</p>' % t["intro"],
+           '<div class="b2-g">%s</div>' % "".join(b2.card(g, lang, eager=(i < 6)) for i, g in enumerate(games)),
+           '<div class="homefoot">%s%s</div>' % (footer, tail)]
+    b2.write_out(b2.tag_href(lang).lstrip("/") + "index.html", "".join(out))
+    print("%s: %s (%d games)" % (lang, b2.tag_href(lang), len(games)))
+
+
+if __name__ == "__main__":
+    for lang in ("en", "ar", "fr"):
+        build(lang)

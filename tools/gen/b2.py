@@ -301,6 +301,13 @@ EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100
               "height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--gpos,3/4);margin:auto}"
               "body.playing .stage-frame iframe{width:100%;height:100%}")
 EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}"
+EXTRA_CSS += (".b2-tr{margin:0 0 18px}"
+              ".b2-tr h2{margin:0 0 10px;padding:0 12px;font-size:1.05rem;line-height:1.3}"
+              ".b2-tr h2 a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,122,69,.55)}"
+              ".b2-trg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}"
+              "@media(min-width:760px){.b2-trg{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}}"
+              ".b2-taglink{margin:10px 0 0;font-size:13.5px}"
+              ".b2-taglink a{color:#ff7a45;font-weight:600}")
 # A 404 has to read as one and hand the reader the way out. The address that brought them
 # here can be at any depth, so the form and both links are absolute.
 EXTRA_CSS += (".b2-nf{display:flex;gap:8px;margin:14px 12px 0;max-width:520px}"
@@ -373,6 +380,8 @@ def langpills(lang, kind, slug=None):
             href = "/%scategory/%s/" % (pre, slug)
         elif kind == "games":
             href = "/%sgames/" % pre
+        elif kind == "tag":
+            href = "/%stag/%s/" % (pre, slug)
         else:
             href = "/%s" % pre
         out.append('<a class="b2-lg%s" href="%s" hreflang="%s">%s</a>' % (" on" if code == lang else "", href, code, txt))
@@ -402,6 +411,29 @@ def chips(lang, active):
     return '<div class="b2-chips">%s</div>' % "".join(
         '<a class="b2-ch%s" href="%s"><span>%s</span><b>%d</b></a>' % (" on" if k == active else "", h, nm, n)
         for k, nm, n, h in order_)
+
+
+# A tag is not a category: it cuts across the shelves (boxing games sit in Sports) and it
+# gets its own page at /tag/<slug>/ in all three languages. The games listed here are the
+# ones whose pages actually exist; a tag page never lists a game that has no page.
+TAG_SLUG = "box-games"
+TAG_GAMES = ("boxing-stars", "punch-boxing-for-dummy", "boxing-hero-punch-champions")
+TAG_LABEL = {"en": "Box games", "ar": "\u0628\u0648\u0643\u0633 \u062c\u064a\u0645", "fr": "Jeux de boxe"}
+
+
+TAG_OF = {s: TAG_SLUG for s in TAG_GAMES}
+
+
+def tag_href(lang):
+    return "/%stag/%s/" % ("" if lang == "en" else lang + "/", TAG_SLUG)
+
+
+def tag_row(lang):
+    gs = [BY[s] for s in TAG_GAMES if s in BY]
+    if not gs:
+        return ""
+    return ('<section class="b2-tr"><h2><a href="%s">%s</a></h2><div class="b2-trg">%s</div></section>'
+            % (tag_href(lang), TAG_LABEL[lang], "".join(card(g, lang) for g in gs)))
 
 
 OLD_SHAPE_MARK = '<p class="lede">'
@@ -678,6 +710,7 @@ def build_home(lang):
                   "/games/" if lang == "en" else "/%s/games/" % lang, t["sort"]))
     out.append(grid_block([card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)],
                           '<p class="b2-intro">%s</p>' % HOME_INTRO[lang]))
+    out.append(tag_row(lang))
     out.append('<div class="homefoot">%s%s%s</div>' % (kept_tail, footer, tail))
     write_out(path, "".join(out))
 
@@ -756,6 +789,8 @@ def build_cat(lang, cat):
     # delete the block everywhere rather than write new copy for the other shelves (7 Dec)
     del intro
     out.append('<p class="b2-catprose">%s</p>' % PROSE[cat][lang])
+    if cat == "sports":
+        out.append('<p class="b2-taglink"><a href="%s">%s</a></p>' % (tag_href(lang), TAG_LABEL[lang]))
     out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(games)))
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
     write_out(path, "".join(out))
@@ -1013,6 +1048,8 @@ def build_game(lang, g):
     out.append('<div class="b2-gh">%s<div class="b2-k">%s</div></div>' % (h1, LABEL[cat][lang]))
     if lede:
         out.append(lede.replace('class="lede"', 'class="b2-glede"'))
+    if g["slug"] in TAG_OF:
+        out.append('<p class="b2-taglink"><a href="%s">%s</a></p>' % (tag_href(lang), TAG_LABEL[lang]))
     out.append('<div class="b2-fx">%s</div>' % facts)
     out.append(ctl_html)
     out.append('<div class="b2-nxhead"><span>%s</span><a href="%s">%s %s</a></div>'
