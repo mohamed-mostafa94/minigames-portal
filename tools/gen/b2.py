@@ -29,6 +29,19 @@ def _kb_slugs():
 
 
 KB = _kb_slugs()
+
+# The computer games section: keyboard and mouse games keep their own shelf, because a phone
+# cannot drive them. It has its own page in three languages and a chip in the nav on every page.
+PC_SLUG = "computer-games"
+PC_LABEL = {"en": "Computer games", "ar": "ألعاب كمبيوتر", "fr": "Jeux sur ordinateur"}
+
+
+def pc_href(lang):
+    return "/%s%s/" % ("" if lang == "en" else lang + "/", PC_SLUG)
+
+
+PC_GAMES = tuple(g["slug"] for g in CAT["games"]
+                 if g["slug"] in KB and (ROOT / "game" / g["slug"] / "index.html").exists())
 GAMES = CAT["games"]
 # One game's own page filed itself under "Fun", a category page that was taken down by
 # instruction. The owner's agent put it in Arcade on 7 Dec; the page's own claim is
@@ -462,6 +475,7 @@ def chips(lang, active):
     order_ = [("all", t["all"], COUNTS["all"], "/games/" if lang == "en" else "/%s/games/" % lang)]
     for k in SHOWN:
         order_.append((k, LABEL[k][lang], COUNTS[k], "/category/%s/" % k if lang == "en" else "/%s/category/%s/" % (lang, k)))
+    order_.append(("pc", PC_LABEL[lang], len(PC_GAMES), pc_href(lang)))
     return '<div class="b2-chips">%s</div>' % "".join(
         '<a class="b2-ch%s" href="%s"><span>%s</span><b>%d</b></a>' % (" on" if k == active else "", h, nm, n)
         for k, nm, n, h in order_)

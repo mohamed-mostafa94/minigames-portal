@@ -46,6 +46,7 @@ STEPS = [
     # The tag pages copy the shell of the shelf they sit beside, so they are built last:
     # every footer and header correction above is already in the page they read.
     "build_tag.py",
+    "build_computer.py",
     # Last of all: the cards section was deleted by instruction and has come back twice,
     # so a build that reintroduces it fails here instead of shipping.
     # The sitemaps name the pages that exist: regenerate them from the tree before the

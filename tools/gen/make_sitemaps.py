@@ -112,6 +112,17 @@ def main():
         print("dropped %d URLs whose page no longer exists: %s"
               % (len(dropped), ", ".join(sorted(dropped)[:8])))
 
+    # The computer games section is a page the catalogue does not describe: it collects games
+    # that keep their own shelf. It is listed here in three languages with its alternates.
+    sec = {"en": "%s/computer-games/" % BASE, "ar": "%s/ar/computer-games/" % BASE,
+           "fr": "%s/fr/computer-games/" % BASE}
+    if (ROOT / "computer-games" / "index.html").exists():
+        alts = [("en", sec["en"]), ("ar", sec["ar"]), ("fr", sec["fr"]), ("x-default", sec["en"])]
+        for lang in ("en", "ar", "fr"):
+            if sec[lang] not in have:
+                buckets["pages"].append((sec[lang], None, alts, None))
+                have.add(sec[lang])
+
     for k, items in buckets.items():
         out = [HEAD]
         for loc, lastmod, alts, poster in items:
