@@ -1,5 +1,5 @@
 ==TITLE
-Yenemy : le secret des Bermudes, survie et clans
+Yenemy
 ==DESC
 Un jeu de survie dans le navigateur : cultiver une île, vendre dans d'autres ports, et prendre les châteaux ennemis avec son clan pour écraser leur temple.
 ==LEDE
@@ -8,7 +8,7 @@ Un jeu de survie dans le navigateur, sur une île que vous partagez avec tous le
 yenemy
 ==ARTICLE
 <h2 class="sec">Ce qu'est Yenemy</h2>
-<p>Yenemy : le secret des Bermudes est un jeu de survie qui tourne dans le navigateur, sur une île que vous partagez avec tous ceux qui jouent en même temps. Trois choses avancent ensemble. Vous vous nourrissez. Vous bâtissez une ferme qui devient une économie. Et vous affrontez d'autres clans pour leurs châteaux. L'éditeur parle de survie exigeante, de combats entre joueurs et de gestion de ferme, et ce mélange est le jeu entier, pas un mode à choisir dans un menu. Il n'y a pas de salle d'attente : vous entrez, vous rejoignez un clan, et vous êtes sur la carte.</p>
+<p>Yenemy est un jeu de survie qui tourne dans le navigateur, sur une île que vous partagez avec tous ceux qui jouent en même temps. Trois choses avancent ensemble. Vous vous nourrissez. Vous bâtissez une ferme qui devient une économie. Et vous affrontez d'autres clans pour leurs châteaux. L'éditeur parle de survie exigeante, de combats entre joueurs et de gestion de ferme, et ce mélange est le jeu entier, pas un mode à choisir dans un menu. Il n'y a pas de salle d'attente : vous entrez, vous rejoignez un clan, et vous êtes sur la carte.</p>
 <h2 class="sec">L'île, c'est le long terme</h2>
 <p>La ferme n'est pas décorative. Vous cultivez, vous vendez la récolte dans d'autres ports, ou vous la transformez en marchandises qui se vendent plus cher. Le commerce améliore votre réputation, la réputation rapporte des pièces, et les pièces achètent des améliorations royales. Une pelle vous laisse déterrer des graines, des parchemins, des grès et des orbes pour votre île-ferme. Les batailles paient en cristaux et en parchemins, et ce sont eux qui permettent à votre compagnon d'inventer des usines. C'est ainsi qu'une petite île devient quelque chose qui ressemble à un continent. Rien de tout cela ne tient en une soirée. C'est la partie du jeu pour laquelle on revient.</p>
 <h2 class="sec">Clans, châteaux et temples</h2>

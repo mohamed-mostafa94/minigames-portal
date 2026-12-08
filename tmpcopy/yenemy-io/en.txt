@@ -1,5 +1,5 @@
 ==TITLE
-Yenemy: The Bermuda Secret - Survival and Clan Wars
+Yenemy
 ==DESC
 A browser survival game where you farm a small island, trade at other ports, and storm enemy castles with your clan to crush their temple and take the loot.
 ==LEDE
@@ -8,7 +8,7 @@ A survival game you play in the browser, on an island you share with everyone el
 yenemy
 ==ARTICLE
 <h2 class="sec">What Yenemy is</h2>
-<p>Yenemy: The Bermuda Secret is a browser survival game where you share an island with everyone else playing. Three things run at the same time. You keep yourself fed. You build a farm that turns into an economy. And you fight other clans over their castles. The publisher calls it hardcore survival with PvP and farm management, and that combination is the whole game rather than a mode you pick. There is no lobby to wait in: you join, you attach yourself to a clan, and you are on the map.</p>
+<p>Yenemy is a browser survival game where you share an island with everyone else playing. Three things run at the same time. You keep yourself fed. You build a farm that turns into an economy. And you fight other clans over their castles. The publisher calls it hardcore survival with PvP and farm management, and that combination is the whole game rather than a mode you pick. There is no lobby to wait in: you join, you attach yourself to a clan, and you are on the map.</p>
 <h2 class="sec">The island is the long game</h2>
 <p>The farm is not decoration. You grow crops and sell them at other ports, or process them into goods that sell for more. Trading raises your reputation, reputation earns coins, and coins buy Royal Upgrades. A shovel lets you dig seeds, scrolls, sandstones and orbs out of the ground for your Farm Island. Battles pay in crystals and scrolls, and those let your Companion invent factories. That is how a small island grows into something that reads like a continent. None of it happens in one sitting. It is the part of the game you come back for.</p>
 <h2 class="sec">Clans, castles and temples</h2>
