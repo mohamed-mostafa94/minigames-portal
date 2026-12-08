@@ -3289,6 +3289,24 @@
     "ar": "Break Ice",
     "fr": "Break Ice"
    }
+  },
+  {
+   "slug": "morphit",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Morphit - free online shape-shifting arcade game",
+    "ar": "Morphit - لعبة أركيد مجانية لتغيير الشكل",
+    "fr": "Morphit - jeu d'arcade gratuit de transformation"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Morphit",
+    "ar": "Morphit",
+    "fr": "Morphit"
+   }
   }
  ]
 }

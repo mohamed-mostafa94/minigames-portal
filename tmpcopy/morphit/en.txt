@@ -1,0 +1,27 @@
+==TITLE
+Morphit - free online shape-shifting arcade game
+==DESC
+A portrait runner where the cube changes shape to fit the barrier ahead. Three buttons, one gap at a time, and the next shape has to be chosen before you reach it.
+==LEDE
+A portrait runner where the cube changes shape to fit the barrier ahead. Three buttons, one gap at a time, and the next shape has to be chosen before you reach it.
+==ALT
+morphit
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Morphit is an endless runner with a twist: you do not dodge the obstacles, you change shape to fit through them. The publisher describes it as an obstacle course where the whole skill is reacting fast enough to match the barrier coming at you, and calls it a test of precision rather than speed.</p>
+<h2 class="sec">Three buttons, three shapes</h2>
+<p>Three buttons labelled R, C and S sit at the bottom of the screen and each one morphs the cube into a different form. You watch the gate ahead, pick the shape that matches its hole, and press before you get there. Get it wrong and the cube does not fit.</p>
+<h2 class="sec">Why anticipation is the game</h2>
+<p>The publisher's own advice is the right one: anticipate early. Waiting until the gate is close leaves no time to correct, and the whole difficulty comes from reading the road ahead while the last morph is still settling. Nothing is timed except your own reaction.</p>
+<h2 class="sec">Reading the screen</h2>
+<p>The road runs diagonally across a bright orange and yellow world, with green blocks stacked at the top, a pink ball rolling along, and the purple gate ahead of you. The number of the level sits in the middle of the road. Your cube is the flat orange shape at the bottom right, and the button strip is always under your thumb.</p>
+<h2 class="sec">On a phone or a computer</h2>
+<p>It is a portrait game, and the publisher lists it for desktop and mobile. On a phone the three buttons are where your thumb already is, which is why it works so well held upright. This page runs it in a portrait frame.</p>
+<h2 class="sec">What it is not</h2>
+<p>There is no story, no upgrade and no timer: it is the next gate, then the one after that. It runs in the browser with no install and no account. The publisher's page shows a rating of 9 from 349 votes.</p>
+==FAQ
+<details><summary>How do I play?</summary><p>Press one of the three buttons, R, C or S, to morph the cube into the shape that fits the gate ahead.</p></details>
+<details><summary>What do the buttons do?</summary><p>Each one changes the cube into a different form; only one of them fits the hole in the next barrier.</p></details>
+<details><summary>What is the trick to it?</summary><p>Anticipate. Change shape early enough that the cube has settled before it reaches the gate.</p></details>
+<details><summary>Is it portrait only?</summary><p>It is a portrait game and it is listed for mobile and desktop alike.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

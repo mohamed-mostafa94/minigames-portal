@@ -1,0 +1,27 @@
+==TITLE
+Morphit - jeu d'arcade gratuit de transformation
+==DESC
+Un runner en portrait où le cube change de forme pour passer la barrière suivante. Trois boutons, une ouverture à la fois, et la forme suivante se choisit avant d'y arriver.
+==LEDE
+Un runner en portrait où le cube change de forme pour passer la barrière suivante. Trois boutons, une ouverture à la fois, et la forme suivante se choisit avant d'y arriver.
+==ALT
+morphit
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Morphit est un runner sans fin avec une idée à part : on n'esquive pas les obstacles, on change de forme pour passer dedans. L'éditeur le décrit comme un parcours d'obstacles où toute la compétence est de réagir assez vite pour correspondre à la barrière qui arrive, et parle d'un test de précision plus que de vitesse.</p>
+<h2 class="sec">Trois boutons, trois formes</h2>
+<p>Trois boutons R, C et S sont en bas de l'écran et chacun transforme le cube en une forme différente. On regarde la porte qui vient, on choisit la forme qui correspond à son ouverture et on appuie avant de l'atteindre. Une erreur et le cube ne passe pas.</p>
+<h2 class="sec">Pourquoi l'anticipation est tout le jeu</h2>
+<p>Le conseil de l'éditeur est le bon : anticipez tôt. Attendre que la porte soit proche ne laisse aucun temps de correction, et toute la difficulté vient de lire la route devant soi pendant que la transformation précédente se termine. Rien n'est chronométré sinon votre propre réaction.</p>
+<h2 class="sec">Lire l'écran</h2>
+<p>La route file en diagonale dans un monde orange et jaune très clair, avec des blocs verts empilés en haut, une balle rose qui roule, et la porte violette devant vous. Le numéro du niveau est au milieu de la route. Votre cube est la forme orange aplatie en bas à droite, et la rangée de boutons reste sous le pouce.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>C'est un jeu en portrait, listé par l'éditeur pour ordinateur et mobile. Sur téléphone, les trois boutons sont là où le pouce se trouve déjà, d'où son efficacité tenu droit. Cette page le lance dans un cadre vertical.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Pas d'histoire, pas d'amélioration et pas de chrono : la porte suivante, puis celle d'après. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 9 sur 349 votes.</p>
+==FAQ
+<details><summary>Comment jouer ?</summary><p>Appuyez sur l'un des trois boutons, R, C ou S, pour transformer le cube dans la forme qui passe la porte suivante.</p></details>
+<details><summary>Que font les boutons ?</summary><p>Chacun donne au cube une forme différente ; une seule correspond à l'ouverture de la barrière suivante.</p></details>
+<details><summary>Quelle est l'astuce ?</summary><p>Anticiper : changez de forme assez tôt pour que le cube soit stabilisé avant la porte.</p></details>
+<details><summary>Est-ce uniquement en portrait ?</summary><p>C'est un jeu en portrait, listé pour mobile comme pour ordinateur.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>
