@@ -51,6 +51,7 @@ STEPS = [
     # so a build that reintroduces it fails here instead of shipping.
     # The sitemaps name the pages that exist: regenerate them from the tree before the
     # cards guard reads them, so a removed game cannot linger in a sitemap.
+    "fix_footer_cards.py",
     "make_sitemaps.py",
     "guard_cards.py",
 ]
