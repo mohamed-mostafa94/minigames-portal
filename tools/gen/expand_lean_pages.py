@@ -3,8 +3,8 @@
 
 1. the ten lean pages (thirty pages, three languages) go to article length: tips,
    who-it-suits and a fuller FAQ, in each page's own language.
-2. Turbo Crash Test is the publisher's name for turbo-dismounting: title, H1, lede,
-   metadata and alt agree on it.
+2. (retired 8 December 2026) the rename of turbo-dismounting to the publisher's name is
+   gone: the owner ruled the game's own name wins, and that fix must not be reintroduced.
 3. Stickman Street Fighting 3D carries its 3D in the title tag too.
 4. the arcade intro stops claiming most arcade games are landscape.
 5. the cards intro counts the shelf as it is: five solitaire, one dominoes, one card memory.
@@ -20,13 +20,9 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 FIXES = [
-    # 2. the publisher's own name, in the places we name the game ourselves
-    ("game/turbo-dismounting/index.html", "Turbo Dismounting - Play Turbo Dismounting Free", "Turbo Crash Test - Play Turbo Crash Test Free"),
-    ("ar/game/turbo-dismounting/index.html", "Turbo Dismounting - العب Turbo Dismounting مجانًا", "Turbo Crash Test - العب Turbo Crash Test مجانًا"),
-    ("fr/game/turbo-dismounting/index.html", "Turbo Dismounting - Joue gratuitement en ligne", "Turbo Crash Test - Joue gratuitement en ligne"),
-    ("game/turbo-dismounting/index.html", "Turbo Dismounting is a stickman game", "Turbo Crash Test is a stickman game"),
-    ("ar/game/turbo-dismounting/index.html", "Turbo Dismounting", "Turbo Crash Test"),
-    ("fr/game/turbo-dismounting/index.html", "Turbo Dismounting", "Turbo Crash Test"),
+    # 2. (retired 8 December 2026) the rename of turbo-dismounting to the publisher's
+    #    "Turbo Crash Test" is removed: the owner ruled the game's own name, "Turbo
+    #    Dismounting", wins and the publisher's name is a single line in the body.
     # 2b. the alt describes the lettering without naming a title that disagrees with the page
     ("game/turbo-dismounting/index.html", "the game's title screen, TURBO DISMOUNTING in thin dark capitals across the top",
      "the game's title screen with its name in thin dark capitals across the top"),

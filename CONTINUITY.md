@@ -253,3 +253,11 @@ rollback artifact is rebuilt from the tracked file list when it is needed.
 
 A docs-only commit after the deploy (this file) does not change a page, so the tag
 stays correct.
+
+## Device metadata (8 December 2026)
+
+The publisher's `mobileFriendly` flag is not reliable: on 8 December three of the ten new
+pages came back mobile-friendly from the GamePix API while the game's own controls are a
+keyboard and mouse. The platform row follows the controls the game actually uses, so a
+keyboard game is desktop whatever the publisher's flag says. Do not sweep those rows back
+toward the publisher.
