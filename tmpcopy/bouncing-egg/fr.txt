@@ -1,0 +1,25 @@
+==TITLE
+Bouncing Egg - jeu de tape en pixel art, gratuit
+==DESC
+Un oeuf en pixel sur un visage noir géant, une tape qui fait tourner la plateforme en dessous, et un score en bas qui ne monte que si votre timing tient.
+==LEDE
+Un oeuf en pixel sur un visage noir géant, une tape qui fait tourner la plateforme en dessous, et un score en bas qui ne monte que si votre timing tient.
+==ALT
+bouncing egg
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un jeu de timing à une tape, en pixel art plat. Un oeuf est posé sur le bord d'un immense cercle noir au visage boudeur. Chaque tape fait tourner les plateformes sous lui et l'oeuf saute le long du bord. Bien placé, les gemmes sur sa tête tournent et le score monte ; mal placé, il tombe.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Tapez n'importe où sur l'écran. Il n'y a rien à diriger ni à glisser : tout le jeu est le rythme de vos tapes, et l'éditeur conseille de commencer doucement pour trouver le tempo avant d'accélérer.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Des formes en pixel plat sur un fond rose de bulles : un cercle noir à deux yeux, un petit oeuf avec une gemme violette, le score en bleu en bas et deux boutons ronds pour le son et l'accueil. Simple exprès, et lisible sur un petit écran.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Tapez au doigt ou cliquez à la souris, d'une main, sans clavier. Le jeu est vertical : cette page lui donne un cadre haut et il se joue pareil sur téléphone et sur ordinateur. La page de l'éditeur affiche une note de 8.8 sur 261 votes.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ni plateforme ni puzzle : il n'y a rien à résoudre et rien à explorer, juste la tape suivante. Sans installation, sans compte, sans chrono.</p>
+==FAQ
+<details><summary>Comment jouer ?</summary><p>Tapez n'importe où sur l'écran. Chaque tape fait tourner les plateformes sous l'oeuf.</p></details>
+<details><summary>Peut-on perdre ?</summary><p>Oui. Une tape mal placée fait tomber l'oeuf et la partie s'arrête.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Oui, le jeu est vertical et tout le contrôle tient en une tape.</p></details>
+<details><summary>Un clavier ?</summary><p>Non, seulement la tape ou le clic.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>

@@ -1,0 +1,25 @@
+==TITLE
+Bouncing Egg - free online pixel tapping game
+==DESC
+A pixel egg on top of a giant black face, a tap that turns the platform under it, and a score at the bottom that only goes up if your timing holds.
+==LEDE
+A pixel egg on top of a giant black face, a tap that turns the platform under it, and a score at the bottom that only goes up if your timing holds.
+==ALT
+bouncing egg
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A one-tap timing game in flat pixel art. An egg sits on the rim of a huge black circle with a grumpy face. Every tap turns the platforms under it, and the egg hops along the rim. Land it right and the gems on its head turn and the score climbs; mistime it and it falls.</p>
+<h2 class="sec">How you play</h2>
+<p>Tap anywhere on the screen. There is nothing to steer and nothing to drag: the whole game is the rhythm of your taps, and the publisher's own advice is to start slow and find the beat before you speed up.</p>
+<h2 class="sec">How it looks</h2>
+<p>Flat pixel shapes on a pink bubble backdrop: a black circle with two eyes, a small egg with a purple gem, the score in blue at the bottom and two round buttons for sound and home. Plain on purpose, and it reads clearly on a small screen.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Tap with a finger or click with a mouse, one hand, no keyboard. It is a portrait game, so this page gives it a tall frame and it plays the same on a phone and on a desktop. The publisher's page shows a rating of 8.8 from 261 votes.</p>
+<h2 class="sec">What it is not</h2>
+<p>Not a platformer and not a puzzle: there is nothing to solve and nowhere to explore, just the next tap. No install, no account, no timer.</p>
+==FAQ
+<details><summary>How do I play?</summary><p>Tap anywhere on the screen. Each tap turns the platforms under the egg.</p></details>
+<details><summary>Can I lose?</summary><p>Yes. A mistimed tap drops the egg and the run ends.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, it is built portrait and the whole control is a tap.</p></details>
+<details><summary>Is there a keyboard?</summary><p>No, it is tap or click only.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

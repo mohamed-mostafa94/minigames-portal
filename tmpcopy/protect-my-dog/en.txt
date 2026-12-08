@@ -1,0 +1,26 @@
+==TITLE
+Protect My Dog (Save the Dog) - free online draw-to-protect puzzle
+==DESC
+Also known as Save the Dog: a beehive drops bees on a puppy in a box, and the only tool you have is a line you draw with your finger. It holds a few seconds, then falls.
+==LEDE
+Also known as Save the Dog: a beehive drops bees on a puppy in a box, and the only tool you have is a line you draw with your finger. It holds a few seconds, then falls.
+==ALT
+protect my dog
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A draw-to-protect puzzle. A dog's face sits in a small box near the bottom of the screen, a beehive hangs above it, and bees drop from it. You drag to draw a black barrier between the two, and the barrier holds for a few seconds before it falls away.</p>
+<h2 class="sec">Also known as Save the Dog</h2>
+<p>The game is licensed as Protect My Dog, and its own splash screen reads SAVE THE DOG, so both names point at the same thing. If you have seen it called Save the Dog elsewhere, this is that game.</p>
+<h2 class="sec">The timer and the stars</h2>
+<p>Each level runs a ten-second clock across the top, with three stars under it. Survive and you keep them; let a bee through and the level ends with a red X and LEVEL FAILED, and you can start it again straight away.</p>
+<h2 class="sec">How you play</h2>
+<p>Drag anywhere in the play field to draw your line, and it springs into place. The hint button in the top left shows the intended answer if you are stuck, and the back arrow returns to the level list.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Mouse or finger: press, draw, release. It plays on a phone in either orientation and on a desktop, so this page gives it a wide frame. The publisher's page shows a rating of 7.8 from 93 votes.</p>
+==FAQ
+<details><summary>Is this the same game as Save the Dog?</summary><p>Yes. It is licensed as Protect My Dog and its splash screen reads SAVE THE DOG.</p></details>
+<details><summary>How do I draw the barrier?</summary><p>Drag across the play field and release. The line appears where you drew it and holds a few seconds.</p></details>
+<details><summary>How long is a level?</summary><p>Ten seconds, with three stars for surviving it.</p></details>
+<details><summary>What happens if a bee gets through?</summary><p>The level ends with a red X and LEVEL FAILED, and you can restart it.</p></details>
+<details><summary>Is there a hint?</summary><p>Yes, the hint button in the top left corner.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

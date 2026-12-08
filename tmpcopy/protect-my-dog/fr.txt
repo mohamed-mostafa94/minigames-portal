@@ -1,0 +1,26 @@
+==TITLE
+Protect My Dog (Save the Dog) - puzzle de dessin, gratuit
+==DESC
+Aussi connu sous le nom de Save the Dog : une ruche lâche des abeilles sur un chiot dans une boîte, et votre seul outil est un trait que vous dessinez au doigt. Il tient quelques secondes, puis tombe.
+==LEDE
+Aussi connu sous le nom de Save the Dog : une ruche lâche des abeilles sur un chiot dans une boîte, et votre seul outil est un trait que vous dessinez au doigt. Il tient quelques secondes, puis tombe.
+==ALT
+protect my dog
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un puzzle de dessin et de protection. Un visage de chien est posé dans une petite boîte vers le bas de l'écran, une ruche pend au-dessus et des abeilles en tombent. Faites glisser pour tracer une barrière noire entre les deux : elle tient quelques secondes, puis s'efface.</p>
+<h2 class="sec">Aussi connu sous le nom de Save the Dog</h2>
+<p>Le jeu est sous licence Protect My Dog, et son propre écran de démarrage affiche SAVE THE DOG : les deux noms désignent la même chose. Si vous l'avez vu sous le nom Save the Dog ailleurs, c'est ce jeu.</p>
+<h2 class="sec">Le chrono et les étoiles</h2>
+<p>Chaque niveau dure dix secondes, avec trois étoiles en dessous. Survivez et vous les gardez ; laissez passer une abeille et le niveau se termine sur une croix rouge et LEVEL FAILED, avec un redémarrage immédiat.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Glissez n'importe où dans l'aire de jeu pour tracer votre trait, il se met en place. Le bouton indice en haut à gauche montre la solution prévue, et la flèche de retour ramène à la liste des niveaux.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Souris ou doigt : appuyer, dessiner, relâcher. Il tourne sur téléphone dans les deux orientations et sur ordinateur, donc cette page lui donne un cadre large. La page de l'éditeur affiche une note de 7.8 sur 93 votes.</p>
+==FAQ
+<details><summary>Est-ce le même jeu que Save the Dog ?</summary><p>Oui. Il est sous licence Protect My Dog et son écran de démarrage affiche SAVE THE DOG.</p></details>
+<details><summary>Comment tracer la barrière ?</summary><p>Glissez dans l'aire de jeu et relâchez. Le trait apparaît là où vous l'avez dessiné et tient quelques secondes.</p></details>
+<details><summary>Combien de temps dure un niveau ?</summary><p>Dix secondes, avec trois étoiles à la clé.</p></details>
+<details><summary>Et si une abeille passe ?</summary><p>Le niveau se termine sur une croix rouge et LEVEL FAILED, et vous pouvez le relancer.</p></details>
+<details><summary>Y a-t-il un indice ?</summary><p>Oui, le bouton indice en haut à gauche.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>

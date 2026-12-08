@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "arcade": 26,
-  "puzzle": 75,
+  "arcade": 27,
+  "puzzle": 76,
   "racing": 8,
   "sports": 17,
   "two-player": 2,
   "action": 18,
   "shooting": 8,
   "strategy": 4,
-  "all": 158
+  "all": 160
  },
  "games": [
   {
@@ -3432,6 +3432,42 @@
     "en": "Snow Mo-Cannon Shooting Game",
     "ar": "Snow Mo-Cannon Shooting Game",
     "fr": "Snow Mo-Cannon Shooting Game"
+   }
+  },
+  {
+   "slug": "bouncing-egg",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Bouncing Egg - free online pixel tapping game",
+    "ar": "Bouncing Egg - لعبة نقر بكسل مجانية",
+    "fr": "Bouncing Egg - jeu de tape en pixel art, gratuit"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Bouncing Egg",
+    "ar": "Bouncing Egg",
+    "fr": "Bouncing Egg"
+   }
+  },
+  {
+   "slug": "protect-my-dog",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Protect My Dog (Save the Dog) - free online draw-to-protect puzzle",
+    "ar": "Protect My Dog (Save the Dog) - لغز رسم لحماية الكلب، مجاني",
+    "fr": "Protect My Dog (Save the Dog) - puzzle de dessin, gratuit"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Protect My Dog",
+    "ar": "Protect My Dog",
+    "fr": "Protect My Dog"
    }
   }
  ]
