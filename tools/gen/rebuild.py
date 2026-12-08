@@ -48,6 +48,9 @@ STEPS = [
     "build_tag.py",
     # Last of all: the cards section was deleted by instruction and has come back twice,
     # so a build that reintroduces it fails here instead of shipping.
+    # The sitemaps name the pages that exist: regenerate them from the tree before the
+    # cards guard reads them, so a removed game cannot linger in a sitemap.
+    "make_sitemaps.py",
     "guard_cards.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,

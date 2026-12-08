@@ -55,6 +55,7 @@ def main():
     root = ET.fromstring(flat)
     buckets = {"games": [], "categories": [], "pages": []}
     missing_poster = []
+    dropped = []
     for url in root.findall("sm:url", NS):
         loc = url.find("sm:loc", NS).text.strip()
         k = kind(loc)
@@ -62,6 +63,11 @@ def main():
         alts = [(l.get("hreflang"), l.get("href")) for l in url.findall("xhtml:link", NS)]
         poster = None
         slug = slug_of(loc)
+        if not (ROOT / path_of(loc).strip("/") / "index.html").exists():
+            # A sitemap names pages that exist. A removed card game or cards section now
+            # 301s to /games/, so its URL must not be listed in any language.
+            dropped.append(loc)
+            continue
         if slug:
             for rel in ("assets/shots/%s-1-v1.webp" % slug,
                         "assets/shots/%s-1.webp" % slug,
@@ -101,6 +107,10 @@ def main():
                 buckets["games"].append((locs[lang], None, alts, poster))
                 have.add(locs[lang])
         added.append(slug)
+
+    if dropped:
+        print("dropped %d URLs whose page no longer exists: %s"
+              % (len(dropped), ", ".join(sorted(dropped)[:8])))
 
     for k, items in buckets.items():
         out = [HEAD]
