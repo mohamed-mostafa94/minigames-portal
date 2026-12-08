@@ -411,9 +411,17 @@ def check_page(art, lang, html, faq, cat):
     if not brand:
         problems.append("no brand could be read off the title")
     else:
-        for m in re.finditer(r"<h[123][^>]*>(.*?)</h[123]>", html, re.S):
-            if brand.lower() in m.group(1).lower():
-                problems.append("brand inside a heading: %s" % re.sub("<[^>]+>", "", m.group(1)))
+        # The page type itself is "Games like <brand>", so the h1 names the brand by
+        # design. Every other heading is still checked, and the brand still may not
+        # appear as our own product name anywhere.
+        allowed_prefix = ("games like", "ألعاب زي", "jeux comme")
+        for m in re.finditer(r"<(h[123])[^>]*>(.*?)</\1>", html, re.S):
+            text = re.sub("<[^>]+>", "", m.group(2)).strip()
+            if brand.lower() not in text.lower():
+                continue
+            if m.group(1) == "h1" and text.lower().startswith(allowed_prefix):
+                continue
+            problems.append("brand inside a heading: %s" % text)
         for m in re.finditer(r"(play|our|download)\s+(?:%s)" % re.escape(brand), html, re.I):
             problems.append("brand in our own voice: %r" % m.group(0))
     return problems
