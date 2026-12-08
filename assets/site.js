@@ -198,7 +198,12 @@
       // While a game is running it owns the viewport: no header, no card, no bands. This is what the
       // provider's own player does, and what the game is drawn for: it gets the whole box and the player
       // inside sizes the game to it. The chosen ratio still rules the card the visitor lands on.
-      W=window.innerWidth; H=window.innerHeight-bh-fh-barIn;
+      // The stage carries the phone's safe-area padding, so the box a game may use is the stage's own
+      // client box, not the raw viewport: a game's top bar must not land under the status bar or a notch.
+      var padT=parseFloat(cs.paddingTop)||0, padB=parseFloat(cs.paddingBottom)||0;
+      var padL=parseFloat(cs.paddingLeft)||0, padR=parseFloat(cs.paddingRight)||0;
+      W=Math.max(0, window.innerWidth-padL-padR);
+      H=Math.max(0, window.innerHeight-padT-padB-bh-fh-barIn);
     } else {
       var top=stage.getBoundingClientRect().top;
       var availW=Math.max(200, stage.clientWidth-2);
