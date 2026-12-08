@@ -3,8 +3,8 @@
 <head>
 <meta name="robots" content="noindex,follow">
 <meta charset="utf-8">
-<meta name="build" content="d8d5033cf">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="build" content="63c3e1c9d27166d863dd66178dc0a57511c6b096">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Page not found | Box Games</title>
 <meta name="description" content="That address does not exist on Box Games. Everything we have is one tap away.">
 <link rel="canonical" href="https://boxgames.online/404">
@@ -120,14 +120,14 @@ a{color:inherit;text-decoration:none}
 .b2-gcard .stage{position:relative;top:auto;border:0;border-radius:0;box-shadow:none;background:#05060A;margin:0}
 .b2-gcard .stage .up-cue,.b2-gcard .stage .turn-cue{white-space:normal;padding-inline:56px;text-align:center;line-height:1.35}
 .b2-gcard .stage-bar{position:absolute;inset:0 0 auto 0;z-index:5;background:linear-gradient(180deg,rgba(4,5,7,.62),rgba(4,5,7,0));
- border:0;padding:8px 9px;justify-content:flex-end;gap:7px}
+ border:0;padding:calc(8px + env(safe-area-inset-top)) calc(9px + env(safe-area-inset-right)) 8px calc(9px + env(safe-area-inset-left));justify-content:flex-end;gap:7px}
 .b2-gcard .stage-bar .chip,.b2-gcard .stage-bar .stage-title{display:none}
 .b2-gcard .stage-bar .bar-btn[hidden]{display:none}
-.b2-gcard .stage-bar .bar-btn{background:rgba(9,14,26,.55);border:1px solid rgba(255,255,255,.16);border-radius:6px;
- width:32px;height:32px;display:grid;place-items:center;color:#EAF0F7;backdrop-filter:blur(6px);font-size:12px;padding:0}
+.b2-gcard .stage-bar .bar-btn{background:rgba(9,14,26,.55);border:1px solid rgba(255,255,255,.16);border-radius:12px;
+ width:44px;height:44px;display:grid;place-items:center;color:#EAF0F7;backdrop-filter:blur(6px);font-size:12px;padding:0}
 .b2-gcard .stage-bar .bar-btn .expand-label{display:none}
-.b2-gcard .stage-bar #closeBtn{font-size:0}
-.b2-gcard .stage-bar #closeBtn::before{content:"¹5";font-size:12px}
+.b2-gcard .stage-bar #closeBtn{font-size:0;background:rgba(9,14,26,.88);border-color:rgba(255,255,255,.45);box-shadow:0 4px 16px rgba(0,0,0,.5)}
+.b2-gcard .stage-bar #closeBtn::before{content:"\2715";font-size:19px;line-height:1;font-weight:600}
 .b2-gh{padding:12px 12px 0}
 .b2-gh h1{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--txt)}
 [dir=rtl] .b2-gh h1{letter-spacing:0;font-size:18px}
@@ -201,6 +201,10 @@ a{color:inherit;text-decoration:none}
  .b2-gcard.b2-gcard-narrow{width:min(calc(100% - 48px), 560px)}
  .b2-gcard.b2-gcard-narrow .stage{width:100%}
  .b2-gcard.b2-gcard-narrow .stage-frame{max-width:calc((72vh - 56px) * var(--gcardr,1));margin-inline:auto}
+ .b2-gcard.b2-gcard-narrow .stage{width:min(100%,calc((72vh - 56px) * var(--gcardr,1) + 2px));max-width:100%}
+ body:has(>.homefoot){display:flex;flex-direction:column;min-height:100dvh}
+ body:has(>.homefoot)>.homefoot{margin-top:auto}
+ @media(min-width:760px) and (max-width:960px){.b2-g{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
  .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
  .b2-glede{padding:8px 24px 0;margin:0 auto}
  .b2-fx{grid-template-columns:repeat(5,minmax(0,1fr));margin:12px auto 0;max-width:70ch}
@@ -213,6 +217,8 @@ a{color:inherit;text-decoration:none}
 
 .b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}
 .b2-intro{margin:0 12px 14px;max-width:76ch;color:#c3bee0;font-size:14.5px;line-height:1.6}
+.b2-g>.b2-intro,.b2-g>.b2-sub{grid-column:1/-1;order:-3;margin:2px 0 8px;max-width:76ch;padding:0 2px}
+@media (min-width:760px){.b2-g>.b2-intro,.b2-g>.b2-sub{order:-1;margin:6px 0 10px;padding:0}}
 body.land-full .stage-bar{position:absolute;top:0;left:0;right:0;z-index:5;border-bottom:0;background:linear-gradient(180deg,rgba(10,10,11,.82),rgba(10,10,11,0));justify-content:flex-end;pointer-events:none;padding:max(6px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 6px max(10px,env(safe-area-inset-left))}
 body.land-full .stage-bar>*{pointer-events:auto}
 body.land-full .stage-bar .stage-title,body.land-full .stage-bar .chip{display:none}
@@ -230,8 +236,8 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <meta property="og:image:alt" content="Page not found | Box Games">
 <meta name="twitter:image" content="https://boxgames.online/assets/og/default.jpg">
 <meta name="twitter:image:alt" content="Page not found | Box Games">
-<style data-fx="fit">.b2-gcard.b2-gcard-narrow .stage{width:min(100%,calc((72vh - 56px) * var(--gcardr,1) + 2px));max-width:100%}body:has(>.homefoot){display:flex;flex-direction:column;min-height:100dvh}body:has(>.homefoot)>.homefoot{margin-top:auto}</style><style data-fx="zoom">html{-webkit-text-size-adjust:100%;text-size-adjust:100%}a,button,summary,label,input,select,textarea,[role="button"],.poster,.icard,.tile{touch-action:manipulation;-ms-touch-action:manipulation}</style></head>
-<body data-lang="en" data-ar="https://boxgames.online/ar/404" data-fr="https://boxgames.online/fr/404"><header class="b2-hd"><a class="b2-bm" href="/">Box Games</a><form class="b2-srch" role="search" action="/search/" method="get"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><input class="b2-sq" type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off"></form><span class="b2-lgs"><a class="b2-lg on" href="/" hreflang="en">EN</a><a class="b2-lg" href="/ar/" hreflang="ar">ع</a><a class="b2-lg" href="/fr/" hreflang="fr">FR</a></span></header><h1 class="b2-ph1 b2-ph1v">Page not found</h1><p class="b2-intro">That address does not exist on Box Games. Everything we have is one tap away.</p><form class="b2-nf" role="search" action="/search/" method="get"><input class="b2-nf-q" type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off"><button class="b2-nf-b" type="submit">Search</button></form><p class="b2-nf-links"><a href="/">Home</a> <span aria-hidden="true">·</span> <a href="/games/">All games</a></p><div class="b2-chips"><a class="b2-ch on" href="/games/"><span>All games</span><b>154</b></a><a class="b2-ch" href="/category/arcade/"><span>Arcade</span><b>64</b></a><a class="b2-ch" href="/category/puzzle/"><span>Puzzle & brain</span><b>83</b></a><a class="b2-ch" href="/category/cards/"><span>Cards</span><b>7</b></a></div><p class="crosslinks"><a href="/">Home<span class="chev">›</span></a> <a href="/games/">All games<span class="chev">›</span></a> <a href="/search/">Search<span class="chev">›</span></a></p><nav class="bnav" aria-label="main">
+</head>
+<body data-lang="en" data-ar="https://boxgames.online/ar/404" data-fr="https://boxgames.online/fr/404"><header class="b2-hd"><a class="b2-bm" href="/">Box Games</a><form class="b2-srch" role="search" action="/search/" method="get"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><input class="b2-sq" type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off"></form><span class="b2-lgs"><a class="b2-lg on" href="/" hreflang="en">EN</a><a class="b2-lg" href="/ar/" hreflang="ar">ع</a><a class="b2-lg" href="/fr/" hreflang="fr">FR</a></span></header><h1 class="b2-ph1 b2-ph1v">Page not found</h1><p class="b2-intro">That address does not exist on Box Games. Everything we have is one tap away.</p><form class="b2-nf" role="search" action="/search/" method="get"><input class="b2-nf-q" type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off"><button class="b2-nf-b" type="submit">Search</button></form><p class="b2-nf-links"><a href="/">Home</a> <span aria-hidden="true">·</span> <a href="/games/">All games</a></p><div class="b2-chips"><a class="b2-ch on" href="/games/"><span>All games</span><b>154</b></a><a class="b2-ch" href="/category/arcade/"><span>Arcade</span><b>65</b></a><a class="b2-ch" href="/category/puzzle/"><span>Puzzle & brain</span><b>83</b></a><a class="b2-ch" href="/category/cards/"><span>Cards</span><b>7</b></a></div><p class="crosslinks"><a href="/">Home<span class="chev">›</span></a> <a href="/games/">All games<span class="chev">›</span></a> <a href="/search/">Search<span class="chev">›</span></a></p><nav class="bnav" aria-label="main">
   <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.7v11h12.8v-11"/></svg>Home</a>
   <a href="/games/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="3.2" y="13.6" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="13.6" width="7.2" height="7.2" rx="1.6"/></svg>All games</a>
   <a href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg>Search</a>
