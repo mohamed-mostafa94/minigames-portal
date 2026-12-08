@@ -1,0 +1,28 @@
+==TITLE
+Space Tower Defense - free online 3D tower defense
+==DESC
+Build towers on a rocky map, hold the road against ten waves and keep the base alive. Health and energy on the left, wave progress on the right, and every tower upgradeable twice.
+==LEDE
+Build towers on a rocky map, hold the road against ten waves and keep the base alive. Health and energy on the left, wave progress on the right, and every tower upgradeable twice.
+==ALT
+space tower defense
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Space Tower Defense is a 3D tower defense game. Enemy vehicles come down a fixed route towards your base and your job is to make that route as expensive as possible. The publisher sets it in the far future, on an advanced Earth or another planet entirely, and hands you the defensive perimeter.</p>
+<h2 class="sec">Building</h2>
+<p>Pick a tower from the strip along the bottom and put it on an open square of the map, the ones with the green outlines. You start with a small amount of energy, which is what limits your first few towers, and each one fires on its own once it is down. Click a tower and you can upgrade it, twice, or sell it back.</p>
+<h2 class="sec">The two numbers that matter</h2>
+<p>Health and energy sit in the top left, wave progress in the top right. When the wave bar fills, that wave is over. If an enemy reaches the marked area on the path you lose health, and at zero you restart the level. That is the whole loop: spend, place, hold, upgrade.</p>
+<h2 class="sec">The camera and the controls</h2>
+<p>The arrow keys move the camera around the map so you can see the whole route, and the mouse handles the tower strip and placing. On a phone it is a tap and a drag. This page gives it a landscape frame.</p>
+<h2 class="sec">What actually works</h2>
+<p>The publisher's advice is worth taking: cover the bends and junctions, where a tower gets the most shots at the same enemy, and build more towers before you start upgrading the ones you have. Energy is generous enough that you can sell and rebuild when a lane is going badly.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a base builder and nothing is hidden behind a timer: place, hold the wave, place again. It runs in the browser with no install and no account. The publisher's page shows a rating of 8.2 from 363 votes.</p>
+==FAQ
+<details><summary>How do I place a tower?</summary><p>Pick one from the strip along the bottom and put it on an open square marked with a green outline.</p></details>
+<details><summary>How do I move the camera?</summary><p>With the arrow keys. That is how you see the rest of the route before you commit your energy.</p></details>
+<details><summary>How many waves?</summary><p>Ten on a level, shown as the wave counter in the top right; when the bar fills the wave is over.</p></details>
+<details><summary>Can I upgrade towers?</summary><p>Yes. Click a placed tower to upgrade it, up to twice, or to sell it.</p></details>
+<details><summary>What happens if I lose?</summary><p>If your health reaches zero you restart the level.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

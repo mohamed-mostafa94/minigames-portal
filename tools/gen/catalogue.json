@@ -8,8 +8,8 @@
   "two-player": 2,
   "action": 17,
   "shooting": 6,
-  "strategy": 2,
-  "all": 152
+  "strategy": 3,
+  "all": 153
  },
  "games": [
   {
@@ -3324,6 +3324,24 @@
     "en": "Castel War 3D",
     "ar": "Castel War 3D",
     "fr": "Castel War 3D"
+   }
+  },
+  {
+   "slug": "space-tower-defense",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Space Tower Defense - free online 3D tower defense",
+    "ar": "Space Tower Defense - لعبة دفاع بالأبراج ثلاثية الأبعاد مجانية",
+    "fr": "Space Tower Defense - tower defense 3D gratuit en ligne"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Space Tower Defense",
+    "ar": "Space Tower Defense",
+    "fr": "Space Tower Defense"
    }
   }
  ]

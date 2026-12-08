@@ -1,0 +1,28 @@
+==TITLE
+Space Tower Defense - tower defense 3D gratuit en ligne
+==DESC
+Bâtissez des tours sur une carte rocheuse, tenez la route face à dix vagues et gardez la base en vie. Vie et énergie à gauche, progression de vague à droite, et chaque tour s'améliore deux fois.
+==LEDE
+Bâtissez des tours sur une carte rocheuse, tenez la route face à dix vagues et gardez la base en vie. Vie et énergie à gauche, progression de vague à droite, et chaque tour s'améliore deux fois.
+==ALT
+space tower defense
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Space Tower Defense est un tower defense 3D. Des véhicules ennemis descendent un itinéraire fixe vers votre base et votre travail est de rendre cet itinéraire aussi coûteux que possible. L'éditeur situe l'action dans un futur lointain, sur une Terre très avancée ou sur une autre planète, et vous confie le périmètre défensif.</p>
+<h2 class="sec">Construire</h2>
+<p>Choisissez une tour dans la bande du bas et posez-la sur une case libre de la carte, celles qui ont un contour vert. On commence avec peu d'énergie, ce qui limite les premières tours, et chacune tire toute seule une fois posée. Un clic sur une tour permet de l'améliorer, deux fois, ou de la revendre.</p>
+<h2 class="sec">Les deux chiffres qui comptent</h2>
+<p>La vie et l'énergie sont en haut à gauche, la progression de vague en haut à droite. Quand la barre de vague se remplit, la vague est finie. Si un ennemi atteint la zone marquée sur le chemin, vous perdez de la vie, et à zéro il faut relancer le niveau. C'est toute la boucle : dépenser, poser, tenir, améliorer.</p>
+<h2 class="sec">La caméra et les contrôles</h2>
+<p>Les flèches déplacent la caméra sur la carte pour voir tout le trajet, et la souris gère la bande de tours et le placement. Sur téléphone, c'est un appui et un glissement. Cette page lui donne un cadre horizontal.</p>
+<h2 class="sec">Ce qui marche vraiment</h2>
+<p>Le conseil de l'éditeur vaut la peine : couvrez les virages et les jonctions, où une tour touche le plus souvent le même ennemi, et construisez plus de tours avant d'améliorer celles que vous avez. L'énergie est assez généreuse pour revendre et reconstruire quand une voie tourne mal.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu de construction de base et rien n'est derrière un chrono : poser, tenir la vague, poser encore. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 8,2 sur 363 votes.</p>
+==FAQ
+<details><summary>Comment poser une tour ?</summary><p>Prenez-en une dans la bande du bas et posez-la sur une case libre au contour vert.</p></details>
+<details><summary>Comment déplacer la caméra ?</summary><p>Avec les flèches, pour voir le reste du trajet avant de dépenser votre énergie.</p></details>
+<details><summary>Combien de vagues ?</summary><p>Dix par niveau, affichées en haut à droite ; quand la barre se remplit, la vague est finie.</p></details>
+<details><summary>Peut-on améliorer les tours ?</summary><p>Oui. Cliquez une tour posée pour l'améliorer, deux fois au maximum, ou pour la vendre.</p></details>
+<details><summary>Que se passe-t-il si je perds ?</summary><p>Si votre vie tombe à zéro, le niveau recommence.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>
