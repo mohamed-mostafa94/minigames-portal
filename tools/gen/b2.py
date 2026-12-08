@@ -760,10 +760,94 @@ PROSE = {
     },
 }
 
+CAT_TITLE = {
+ "en": {"action": "Free Action Games Online, No Download | Box Games",
+        "arcade": "Free Arcade Games Online, No Download | Box Games",
+        "puzzle": "Free Puzzle and Brain Games Online | Box Games",
+        "sports": "Free Sports Games Online, No Download | Box Games",
+        "racing": "Free Racing Games Online, No Download | Box Games",
+        "shooting": "Free Shooting Games Online, No Download | Box Games",
+        "strategy": "Free Strategy Games Online, No Download | Box Games",
+        "two-player": "Free Two Player Games Online, No Download | Box Games"},
+ "ar": {"action": "\u0623\u0644\u0639\u0627\u0628 \u0623\u0643\u0634\u0646 \u0645\u062c\u0627\u0646\u064a\u0629 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 | \u0628\u0648\u0643\u0633 \u062c\u064a\u0645\u0632",
+        "arcade": "\u0623\u0644\u0639\u0627\u0628 \u0623\u0631\u0643\u064a\u062f \u0645\u062c\u0627\u0646\u064a\u0629 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 | \u0628\u0648\u0643\u0633 \u062c\u064a\u0645\u0632",
+        "puzzle": "\u0623\u0644\u0639\u0627\u0628 \u0623\u0644\u063a\u0627\u0632 \u0648\u0630\u0643\u0627\u0621 \u0645\u062c\u0627\u0646\u064a\u0629 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 | \u0628\u0648\u0643\u0633 \u062c\u064a\u0645\u0632",
+        "sports": "\u0623\u0644\u0639\u0627\u0628 \u0631\u064a\u0627\u0636\u0629 \u0645\u062c\u0627\u0646\u064a\u0629 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 | \u0628\u0648\u0643\u0633 \u062c\u064a\u0645\u0632",
+        "racing": "\u0623\u0644\u0639\u0627\u0628 \u0633\u0628\u0627\u0642\u0627\u062a \u0645\u062c\u0627\u0646\u064a\u0629 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 | \u0628\u0648\u0643\u0633 \u062c\u064a\u0645\u0632",
+        "shooting": "\u0623\u0644\u0639\u0627\u0628 \u062a\u0635\u0648\u064a\u0628 \u0645\u062c\u0627\u0646\u064a\u0629 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 | \u0628\u0648\u0643\u0633 \u062c\u064a\u0645\u0632",
+        "strategy": "\u0623\u0644\u0639\u0627\u0628 \u0627\u0633\u062a\u0631\u0627\u062a\u064a\u062c\u064a\u0629 \u0645\u062c\u0627\u0646\u064a\u0629 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 | \u0628\u0648\u0643\u0633 \u062c\u064a\u0645\u0632",
+        "two-player": "\u0623\u0644\u0639\u0627\u0628 \u0644\u0634\u062e\u0635\u064a\u0646 \u0645\u062c\u0627\u0646\u064a\u0629 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 | \u0628\u0648\u0643\u0633 \u062c\u064a\u0645\u0632"},
+ "fr": {"action": "Jeux d'action gratuits en ligne, sans t\u00e9l\u00e9chargement | Box Games",
+        "arcade": "Jeux d'arcade gratuits en ligne, sans t\u00e9l\u00e9chargement | Box Games",
+        "puzzle": "Jeux de r\u00e9flexion gratuits en ligne | Box Games",
+        "sports": "Jeux de sport gratuits en ligne, sans t\u00e9l\u00e9chargement | Box Games",
+        "racing": "Jeux de course gratuits en ligne, sans t\u00e9l\u00e9chargement | Box Games",
+        "shooting": "Jeux de tir gratuits en ligne, sans t\u00e9l\u00e9chargement | Box Games",
+        "strategy": "Jeux de strat\u00e9gie gratuits en ligne, sans t\u00e9l\u00e9chargement | Box Games",
+        "two-player": "Jeux \u00e0 deux gratuits en ligne, sans t\u00e9l\u00e9chargement | Box Games"},
+}
+
+CAT_DESC = {
+ "en": {"action": "Parkour runs, jumpers, skaters and stickman fights: short action games built on movement and timing. No download, plays on a phone.",
+        "arcade": "Fast, classic arcade games built on reflexes and focus: start a run in a second and try to beat your best score.",
+        "puzzle": "Number and block puzzles, physics puzzles, sort-and-pour boards and board classics such as checkers and tic-tac-toe.",
+        "sports": "Sports games in the browser: boxing, basketball, football, tennis, golf and pool. No download, works on a phone or a computer.",
+        "racing": "Racing games you play in a browser tab: hill climbs, drag racing, motorbikes and parking challenges. No download, no account.",
+        "shooting": "Shooting games in the browser: stickman fights, zombie waves and war fronts. Short rounds, quick to start, no download.",
+        "strategy": "Strategy and tower defence games you play in the browser: place, plan, then hold the line. No download, no account.",
+        "two-player": "Games built for two people on one device: take turns or share the screen. No download, works on a phone."},
+ "ar": {"action": "\u062c\u0631\u064a \u0648\u0642\u0641\u0632 \u0648\u062a\u0632\u0644\u062c \u0648\u0642\u062a\u0627\u0644 \u0633\u062a\u064a\u0643\u0645\u0627\u0646: \u0623\u0644\u0639\u0627\u0628 \u0623\u0643\u0634\u0646 \u0642\u0635\u064a\u0631\u0629 \u062c\u0648\u0647\u0631\u0647\u0627 \u0627\u0644\u062d\u0631\u0643\u0629 \u0648\u0627\u0644\u062a\u0648\u0642\u064a\u062a\u060c \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644 \u0648\u062a\u064f\u0644\u0639\u0628 \u0639\u0644\u0649 \u0627\u0644\u0647\u0627\u062a\u0641.",
+        "arcade": "\u0623\u0644\u0639\u0627\u0628 \u0623\u0631\u0643\u064a\u062f \u0633\u0631\u064a\u0639\u0629 \u0645\u0628\u0646\u064a\u0629 \u0639\u0644\u0649 \u0631\u062f \u0627\u0644\u0641\u0639\u0644 \u0648\u0627\u0644\u062a\u0631\u0643\u064a\u0632: \u0627\u0628\u062f\u0623 \u0627\u0644\u062c\u0648\u0644\u0629 \u0641\u064a \u062b\u0627\u0646\u064a\u0629 \u0648\u062d\u0627\u0648\u0644 \u062a\u062d\u0637\u064a\u0645 \u0623\u0641\u0636\u0644 \u0646\u062a\u064a\u062c\u0629 \u0644\u0643.",
+        "puzzle": "\u0623\u0644\u063a\u0627\u0632 \u0623\u0631\u0642\u0627\u0645 \u0648\u0645\u0643\u0639\u0628\u0627\u062a\u060c \u0648\u0623\u0644\u063a\u0627\u0632 \u0641\u064a\u0632\u064a\u0627\u0626\u064a\u0629\u060c \u0648\u0644\u0648\u062d\u0627\u062a \u0641\u0631\u0632 \u0648\u0633\u0643\u0628\u060c \u0648\u0643\u0644\u0627\u0633\u064a\u0643\u064a\u0627\u062a \u0645\u062b\u0644 \u0627\u0644\u062f\u0627\u0645\u0627 \u0648\u0625\u0643\u0633 \u0623\u0648.",
+        "sports": "\u0623\u0644\u0639\u0627\u0628 \u0631\u064a\u0627\u0636\u0629 \u0641\u064a \u0627\u0644\u0645\u062a\u0635\u0641\u062d: \u0645\u0644\u0627\u0643\u0645\u0629 \u0648\u0643\u0631\u0629 \u0633\u0644\u0629 \u0648\u0643\u0631\u0629 \u0642\u062f\u0645 \u0648\u062a\u0646\u0633 \u0648\u063a\u0648\u0644\u0641 \u0648\u0628\u064a\u0644\u064a\u0627\u0631\u062f\u0648\u060c \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644.",
+        "racing": "\u0623\u0644\u0639\u0627\u0628 \u0633\u0628\u0627\u0642\u0627\u062a \u0641\u064a \u062a\u0628\u0648\u064a\u0628 \u0627\u0644\u0645\u062a\u0635\u0641\u062d: \u062a\u0633\u0644\u0642 \u062a\u0644\u0627\u0644 \u0648\u0633\u0628\u0627\u0642 \u0633\u0631\u064a\u0639 \u0648\u062f\u0631\u0627\u062c\u0627\u062a \u0648\u062a\u062d\u062f\u064a\u0627\u062a \u0631\u0643\u0646 \u0627\u0644\u0633\u064a\u0627\u0631\u0627\u062a\u060c \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644.",
+        "shooting": "\u0623\u0644\u0639\u0627\u0628 \u062a\u0635\u0648\u064a\u0628 \u0641\u064a \u0627\u0644\u0645\u062a\u0635\u0641\u062d: \u0642\u062a\u0627\u0644 \u0633\u062a\u064a\u0643\u0645\u0627\u0646 \u0648\u0645\u0648\u062c\u0627\u062a \u0632\u0648\u0645\u0628\u064a \u0648\u062c\u0628\u0647\u0627\u062a \u062d\u0631\u0628\u064a\u0629\u060c \u062c\u0648\u0644\u0627\u062a \u0642\u0635\u064a\u0631\u0629 \u0648\u0628\u062f\u0627\u064a\u0629 \u0633\u0631\u064a\u0639\u0629.",
+        "strategy": "\u0623\u0644\u0639\u0627\u0628 \u0627\u0633\u062a\u0631\u0627\u062a\u064a\u062c\u064a\u0629 \u0648\u062f\u0641\u0627\u0639 \u0639\u0646 \u0627\u0644\u0623\u0628\u0631\u0627\u062c \u0641\u064a \u0627\u0644\u0645\u062a\u0635\u0641\u062d: \u0631\u062a\u0651\u0628 \u062b\u0645 \u062e\u0637\u0651\u0637 \u062b\u0645 \u0627\u062d\u0641\u0638 \u0627\u0644\u062e\u0637\u060c \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644.",
+        "two-player": "\u0623\u0644\u0639\u0627\u0628 \u0645\u0635\u0645\u0645\u0629 \u0644\u0634\u062e\u0635\u064a\u0646 \u0639\u0644\u0649 \u062c\u0647\u0627\u0632 \u0648\u0627\u062d\u062f: \u0628\u0627\u0644\u0623\u062f\u0648\u0627\u0631 \u0623\u0648 \u0628\u062a\u0642\u0627\u0633\u0645 \u0627\u0644\u0634\u0627\u0634\u0629\u060c \u0628\u062f\u0648\u0646 \u062a\u062d\u0645\u064a\u0644."},
+ "fr": {"action": "Courses de parkour, sauteurs, skateurs et combats de stickmen : des jeux d'action courts, faits de mouvement et de timing. Sans t\u00e9l\u00e9chargement.",
+        "arcade": "Des jeux d'arcade rapides et classiques, fond\u00e9s sur les r\u00e9flexes : une partie d\u00e9marre en une seconde, \u00e0 toi de battre ton score.",
+        "puzzle": "Puzzles de chiffres et de blocs, casse-t\u00eates physiques, plateaux \u00e0 trier et \u00e0 verser, et des classiques comme les dames et le morpion.",
+        "sports": "Des jeux de sport dans le navigateur : boxe, basket, football, tennis, golf et billard. Sans t\u00e9l\u00e9chargement, sur t\u00e9l\u00e9phone ou ordinateur.",
+        "racing": "Des jeux de course dans un onglet : mont\u00e9es en c\u00f4te, dragster, motos et d\u00e9fis de stationnement. Sans t\u00e9l\u00e9chargement.",
+        "shooting": "Des jeux de tir dans le navigateur : combats de stickmen, vagues de zombies et fronts de guerre. Parties courtes, d\u00e9part imm\u00e9diat.",
+        "strategy": "Des jeux de strat\u00e9gie et de tower defense dans le navigateur : placer, pr\u00e9voir, puis tenir la ligne. Sans t\u00e9l\u00e9chargement.",
+        "two-player": "Des jeux pens\u00e9s pour deux personnes sur un seul appareil : au tour par tour ou \u00e0 \u00e9cran partag\u00e9. Sans t\u00e9l\u00e9chargement."},
+}
+
+
+def retarget_head(s, lang, path_for, title, desc):
+    """Give a page its own title, description, canonical and language alternates.
+
+    The shelf pages that were born from the saved source carried the Arcade page's
+    title, description and canonical, so seven of the eight shelves told Google they
+    were the Arcade page. Every field that names the page is rewritten here.
+    """
+    s = re.sub(r"<title>.*?</title>", lambda m: "<title>%s</title>" % title, s, count=1, flags=re.S)
+    for pat in (r'(<meta name="description" content=")[^"]*(")',
+                r'(<meta property="og:description" content=")[^"]*(")',
+                r'(<meta name="twitter:description" content=")[^"]*(")'):
+        s = re.sub(pat, lambda m: m.group(1) + desc + m.group(2), s, count=1)
+    for pat in (r'(<meta property="og:title" content=")[^"]*(")',
+                r'(<meta name="twitter:title" content=")[^"]*(")'):
+        s = re.sub(pat, lambda m: m.group(1) + title + m.group(2), s, count=1)
+    s = re.sub(r'<link rel="canonical" href="[^"]+"',
+               '<link rel="canonical" href="%s"' % path_for(lang), s, count=1)
+    s = re.sub(r'(<link rel="alternate" hreflang=")(en|ar|fr|x-default)(" href=")[^"]+(")',
+               lambda m: m.group(1) + m.group(2) + m.group(3)
+               + path_for("en" if m.group(2) in ("en", "x-default") else m.group(2)) + m.group(4), s)
+    s = re.sub(r'(<meta property="og:url" content=")[^"]+(")',
+               lambda m: m.group(1) + path_for(lang) + m.group(2), s, count=1)
+    return s
+
+
 def build_cat(lang, cat):
     path = {"en": "category/%s/index.html", "ar": "ar/category/%s/index.html",
             "fr": "fr/category/%s/index.html"}[lang] % cat
     s = read_cat_src(lang, cat)
+    s = retarget_head(s, lang,
+                      lambda l: "https://boxgames.online/" + ("" if l == "en" else l + "/")
+                      + "category/%s/" % cat,
+                      CAT_TITLE[lang][cat], CAT_DESC[lang][cat])
     body_at = s.index("<body")
     head = s[:body_at]
     body_open = s[s.index("<body"):s.index(">", body_at) + 1]
