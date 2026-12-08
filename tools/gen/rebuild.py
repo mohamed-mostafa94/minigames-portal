@@ -39,6 +39,7 @@ STEPS = [
     "fix_home_h1.py",
     "fix_controls_copy.py",
     "fix_player_controls.py",
+    "prefetch_engine.py",
     # Last, because it names the script bundle after its own content: it must see the final
     # assets/site.js that the steps above patch.
     "version_assets.py",
