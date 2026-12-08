@@ -1,0 +1,30 @@
+==TITLE
+Tower Crush - free online tower war game
+==DESC
+Two towers, four floors each, and a duel that ends when one of them is rubble. Pick the floors you want to attack with, aim them at the other tower, and spend power-ups on repairs and fire.
+==LEDE
+Two towers, four floors each, and a duel that ends when one of them is rubble. Pick the floors you want to attack with, aim them at the other tower, and spend power-ups on repairs and fire.
+==ALT
+tower crush
+==ARTICLE
+<h2 class="sec">How to start it</h2>
+<p>Press on a button and move the mouse a few pixels before you let go. A dead-still click does nothing on this game's menus. Once the level is open, the same press-and-move picks your floors.</p>
+<h2 class="sec">What it is</h2>
+<p>Tower Crush is a two-tower duel. Your tower has four floors with a bearded owner sitting on the top one, and so does his. Each floor can carry one weapon, and the fight is over when every floor on one side is gone. Take his down first.</p>
+<h2 class="sec">How a fight goes</h2>
+<p>Select the floors you want to fire with, then select the floor you want them to hit. They keep firing on their own until they are destroyed, and a floor that falls takes its weapon with it and drops its owner down a level. Health bars for both towers sit along the top of the screen.</p>
+<h2 class="sec">Power-ups</h2>
+<p>Between the two health bars there is a meter that charges. You carry three power-ups at a time and they share one cooldown, so the choice is which to spend and when. They run from repairs on your own floors to fire raining down on his, and he has the same meter.</p>
+<h2 class="sec">Between levels</h2>
+<p>A shop sits between fights. There you add floors, strengthen them, buy weapons and upgrade them, and equip different power-ups. Gold comes from winning, and the stars you earn say how much of your tower was still standing.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Click a floor to select it, or press and drag across several to take them all. Click one of his floors to set the target. It plays with a mouse or a finger in a landscape frame; on a phone it is a tap and a drag. The publisher's page shows a rating of 8.6 from 2.72k votes.</p>
+<h2 class="sec">What it is not</h2>
+<p>Not a builder where you place blocks, and not a real-time strategy map: one tower against one tower, four floors each, and a shop between rounds. No install, no account.</p>
+==FAQ
+<details><summary>Why does nothing happen when I click a menu button?</summary><p>Press and move the mouse a couple of pixels before releasing. The menus ignore a completely still click.</p></details>
+<details><summary>How do I attack?</summary><p>Select the floors you want to fire with, then click a floor on the enemy tower to set it as the target. They fire on their own from there.</p></details>
+<details><summary>Can I select several floors at once?</summary><p>Yes, press and drag across them.</p></details>
+<details><summary>How many floors?</summary><p>Four to start with, and the shop lets you add and upgrade more.</p></details>
+<details><summary>What happens when a floor is destroyed?</summary><p>Its weapon goes with it and the owner drops down a level. Lose every floor and the fight is over.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

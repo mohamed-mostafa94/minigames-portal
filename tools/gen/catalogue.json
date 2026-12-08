@@ -8,8 +8,8 @@
   "two-player": 2,
   "action": 17,
   "shooting": 8,
-  "strategy": 3,
-  "all": 155
+  "strategy": 4,
+  "all": 156
  },
  "games": [
   {
@@ -3378,6 +3378,24 @@
     "en": "FPS Sniper Shooting",
     "ar": "FPS Sniper Shooting",
     "fr": "FPS Sniper Shooting"
+   }
+  },
+  {
+   "slug": "tower-crush",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Tower Crush - free online tower war game",
+    "ar": "Tower Crush - لعبة حرب الأبراج المجانية",
+    "fr": "Tower Crush - jeu de guerre de tours gratuit en ligne"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Tower Crush",
+    "ar": "Tower Crush",
+    "fr": "Tower Crush"
    }
   }
  ]

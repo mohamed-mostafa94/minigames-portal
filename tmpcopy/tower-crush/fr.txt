@@ -1,0 +1,30 @@
+==TITLE
+Tower Crush - jeu de guerre de tours gratuit en ligne
+==DESC
+Deux tours, quatre étages chacune, et un duel qui finit quand l'une tombe en ruine. Choisissez les étages qui attaquent, visez la tour adverse et dépensez vos bonus en réparations et en feu.
+==LEDE
+Deux tours, quatre étages chacune, et un duel qui finit quand l'une tombe en ruine. Choisissez les étages qui attaquent, visez la tour adverse et dépensez vos bonus en réparations et en feu.
+==ALT
+tower crush
+==ARTICLE
+<h2 class="sec">Comment démarrer</h2>
+<p>Appuyez sur un bouton et déplacez la souris de quelques pixels avant de relâcher. Un clic parfaitement immobile ne fait rien sur les menus de ce jeu. Une fois le niveau ouvert, le même appui qui bouge choisit vos étages.</p>
+<h2 class="sec">Ce que c'est</h2>
+<p>Tower Crush est un duel entre deux tours. La vôtre a quatre étages avec un propriétaire barbu tout en haut, et la sienne aussi. Chaque étage porte une arme, et le combat se termine quand tous les étages d'un côté ont disparu. Faites tomber les siens d'abord.</p>
+<h2 class="sec">Comment se passe un combat</h2>
+<p>Sélectionnez les étages qui tirent, puis sélectionnez l'étage à frapper. Ils tirent seuls ensuite jusqu'à être détruits, et un étage qui tombe emporte son arme et fait descendre son propriétaire d'un niveau. Les barres de vie des deux tours sont en haut de l'écran.</p>
+<h2 class="sec">Les bonus</h2>
+<p>Entre les deux barres de vie, une jauge se charge. Vous portez trois bonus à la fois et ils partagent un seul temps de recharge : tout est de choisir lequel et quand. Ils vont de la réparation de vos étages à la pluie de feu sur les siens, et il a la même jauge.</p>
+<h2 class="sec">Entre les niveaux</h2>
+<p>Une boutique se tient entre deux combats. Vous y ajoutez des étages, les renforcez, achetez des armes et les améliorez, et équipez d'autres bonus. L'or vient des victoires, et les étoiles disent ce qu'il restait debout de votre tour.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Cliquez un étage pour le sélectionner, ou appuyez et glissez sur plusieurs pour les prendre tous. Cliquez un de ses étages pour fixer la cible. Cela se joue à la souris ou au doigt dans un cadre horizontal ; sur téléphone, un appui et un glissement. La page de l'éditeur affiche une note de 8,6 sur 2,72k votes.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Pas un jeu de construction de blocs, pas une carte de stratégie en temps réel : une tour contre une tour, quatre étages chacune, et une boutique entre les manches. Sans installation ni compte.</p>
+==FAQ
+<details><summary>Pourquoi rien ne se passe quand je clique un bouton du menu ?</summary><p>Appuyez et déplacez la souris de deux pixels avant de relâcher. Les menus ignorent un clic parfaitement immobile.</p></details>
+<details><summary>Comment attaquer ?</summary><p>Sélectionnez les étages qui tirent, puis cliquez un étage de la tour ennemie pour le désigner comme cible. Ils tirent seuls ensuite.</p></details>
+<details><summary>Peut-on sélectionner plusieurs étages ?</summary><p>Oui, appuyez et glissez dessus.</p></details>
+<details><summary>Combien d'étages ?</summary><p>Quatre au départ, et la boutique permet d'en ajouter et de les améliorer.</p></details>
+<details><summary>Que se passe-t-il quand un étage est détruit ?</summary><p>Son arme part avec lui et le propriétaire descend d'un niveau. Perdez tous les étages et le combat est fini.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>
