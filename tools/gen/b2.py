@@ -269,10 +269,10 @@ a{color:inherit;text-decoration:none}
  .b2-lead{padding:14px 24px 9px}
  .b2-lead p{font-size:13.5px}
  .b2-gcard{width:min(calc(100% - 48px), calc(72vh * var(--gcardr,1.4)));margin:16px auto 0}
- .b2-gcard.b2-gcard-narrow{width:min(calc(100% - 48px), 560px)}
+ .b2-gcard.b2-gcard-narrow{width:fit-content;max-width:calc(100% - 48px);margin-inline:auto}
  .b2-gcard.b2-gcard-narrow .stage{width:100%}
- .b2-gcard.b2-gcard-narrow .stage-frame{max-width:calc((72vh - 56px) * var(--gcardr,1));margin-inline:auto}
- .b2-gcard.b2-gcard-narrow .stage{width:min(100%,calc((72vh - 56px) * var(--gcardr,1) + 2px));max-width:100%}
+ .b2-gcard.b2-gcard-narrow .stage-frame{max-width:none;margin-inline:auto}
+ .b2-gcard.b2-gcard-narrow .stage{width:calc((100dvh - 150px) * var(--garp, var(--gcardr,1)) + 2px);max-width:calc(100vw - 48px);margin-inline:auto}
  body:has(>.homefoot){display:flex;flex-direction:column;min-height:100dvh}
  body:has(>.homefoot)>.homefoot{margin-top:auto}
  @media(min-width:760px) and (max-width:960px){.b2-g{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}

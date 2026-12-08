@@ -22,6 +22,7 @@ STEPS = [
     "fix_nextup.py",
     "fix_expand.py",
     "fix_fit.py",
+    "fix_stage_wide.py",
     "fix_search.py",
     "fix_expand_height.py",
     "fix_grid_narrow.py",
