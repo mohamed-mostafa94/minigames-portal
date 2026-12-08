@@ -645,6 +645,15 @@ def grid_block(cards, intro_html=None, split_mobile=6, split_desk=20):
     return '<div class="b2-g">%s</div>' % "".join(parts)
 
 
+
+# The home intro is written here rather than inherited from the old page: it must not
+# describe the site as small or new, and it must not mention a shelf that no longer exists.
+HOME_INTRO = {
+ "en": "Box Games is a free online games portal you play in the browser: nothing to download, no account, no payment. A game opens in the page you are already on, so it is one tap away on a phone, a tablet or a computer. The shelves cover action, arcade, puzzle, racing, shooting, strategy and sports, boxing included, in English, Arabic and French. Each game has its own page with the controls, how to play, a few tips and a screenshot from inside the game.",
+ "ar": "بوكس جيمز بوابة ألعاب أونلاين مجانية تلعبها في المتصفح: بدون تحميل، وبدون حساب، وبدون دفع. اللعبة تفتح في الصفحة التي أنت فيها، فتصل إلى اللعب بلمسة واحدة على الهاتف أو الجهاز اللوحي أو الكمبيوتر. الأقسام تغطي الأكشن والأركيد والألغاز والسباقات والتصويب والاستراتيجية والرياضة ومنها الملاكمة، بالعربية والإنجليزية والفرنسية. ولكل لعبة صفحتها الخاصة بالتحكم وطريقة اللعب وبعض النصائح وصورة من داخل اللعبة.",
+ "fr": "Box Games est un portail de jeux en ligne gratuits, jouables directement dans le navigateur : rien à télécharger, pas de compte, pas de paiement. Le jeu s'ouvre dans la page où tu es déjà, donc il est à un tap sur un téléphone, une tablette ou un ordinateur. Les rayons couvrent l'action, l'arcade, la réflexion, la course, le tir, la stratégie et le sport, boxe comprise, en français, en arabe et en anglais. Chaque jeu a sa page avec les commandes, les règles, quelques astuces et une capture d'écran du jeu.",
+}
+
 def build_home(lang):
     path = {"en": "index.html", "ar": "ar/index.html", "fr": "fr/index.html"}[lang]
     s = read_src(path)
@@ -667,9 +676,8 @@ def build_home(lang):
     out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p><a href="%s">%s</a></div>'
                % (COUNTS["all"], t["games"], t["install"],
                   "/games/" if lang == "en" else "/%s/games/" % lang, t["sort"]))
-    intro = lede(s)
     out.append(grid_block([card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)],
-                          intro.replace('class="lede"', 'class="b2-intro"') if intro else None))
+                          '<p class="b2-intro">%s</p>' % HOME_INTRO[lang]))
     out.append('<div class="homefoot">%s%s%s</div>' % (kept_tail, footer, tail))
     write_out(path, "".join(out))
 
