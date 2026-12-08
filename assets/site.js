@@ -46,8 +46,8 @@
   function stageFrame(){ return stage.querySelector('.stage-frame'); }
   // From the tap until the game paints the stage would otherwise be black. The backdrop is the game's own
   // artwork with its name and a loading line, held until the player signals ready, the player is touched,
-  // or a cap passes. After 10s it steps back to a small strip at the bottom so a game that has already
-  // painted is never hidden behind it.
+  // or a cap passes. After 4s it steps back to a small strip at the bottom so a game that has already
+  // painted is never hidden behind it, and the hard cap is 8s.
   var loadEl=null, loadCap=0, loadSlow=0;
   var LOAD_TXT={en:['Loading the game…','Still loading…'],ar:['جارٍ تحميل اللعبة…','ما زال التحميل جارياً…'],fr:['Chargement du jeu…','Chargement en cours…']};
   var FIT_TXT={en:'Fitting the game to your screen…',ar:'جارٍ ضبط اللعبة على الشاشة…',fr:'Adaptation du jeu à votre écran…'};
@@ -71,8 +71,8 @@
     if(line){ var lx=loadEl.querySelector('.bg-load-line'); if(lx) lx.textContent=line; }
     clearTimeout(loadCap); clearTimeout(loadSlow);
     loadSlow=setTimeout(function(){ document.body.classList.add('load-slow');
-      var l=loadEl?loadEl.querySelector('.bg-load-line'):null; if(l) l.textContent=LOAD_TXT[loadLang()][1]; },10000);
-    loadCap=setTimeout(hideLoad,20000);
+      var l=loadEl?loadEl.querySelector('.bg-load-line'):null; if(l) l.textContent=LOAD_TXT[loadLang()][1]; },4000);
+    loadCap=setTimeout(hideLoad,8000);
   }
   function hideLoad(){ clearTimeout(loadCap); clearTimeout(loadSlow); document.body.classList.remove('load-slow'); if(loadEl) loadEl.hidden=true; }
   // dvh is the first choice in CSS, but an Android browser older than dvh support ignores it and the

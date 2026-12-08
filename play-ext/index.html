@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="1430db7f0b30f034efab20699a429c6d0833c702">
+<meta name="build" content="df670509ed5c74e5dabdb3b9c9dc7beffadd495c">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Box Games</title>
 <style>
@@ -260,7 +260,10 @@ if (!u || !/^https:\/\//.test(u)) {
   // paint signal, so say ready on the first touch or key press inside it, or 12s after its frame loaded:
   // by then the player has drawn its own splash and the portal backdrop is only in the way.
   const postReady = () => { try { parent.postMessage({ bg: 'ready' }, '*'); } catch (e) {} };
-  frame.addEventListener('load', () => { setTimeout(postReady, 12000); }, { once: true });
+  // the provider player puts its own splash up as soon as its frame loads, so hand the stage back
+  // after a short settle. The 12s guess held our backdrop over a game that was already on screen.
+  // It stays as a backstop for a frame that loads but never settles.
+  frame.addEventListener('load', () => { setTimeout(postReady, 700); setTimeout(postReady, 12000); }, { once: true });
   window.addEventListener('blur', () => { if (document.activeElement === frame) postReady(); });
   window.addEventListener('pointerdown', () => setTimeout(postReady, 300), { once: true, passive: true });
   // The portal re-fits us when fullscreen goes on or off, and covers the stage while the browser
