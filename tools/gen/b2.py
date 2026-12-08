@@ -345,9 +345,11 @@ EXTRA_CSS += (".b2-c.kb .b2-art:before{content:'PC';position:absolute;top:6px;le
               "font:700 9.5px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
               "border-radius:3px;padding:3px 4px;pointer-events:none}"
               "html[lang='ar'] .b2-c.kb .b2-art:before{content:'حاسب'}"
-              "@media (max-width:820px){.b2-g .b2-c.kb{display:none !important}}")
+              "@media (max-width:820px){body:has(#rnd) .b2-g .b2-c.kb{display:none !important}}")
 # On a phone a keyboard-only game does not appear on the home page at all; it lives in the
 # computer games section, which is the only home for it there. Desktop is unchanged.
+# The hide is scoped to the home page by #rnd, the home page's own Random game pill: every other
+# page, /computer-games/ above all, shows these tiles on a phone with the PC marker.
 EXTRA_CSS += (".b2-art{background:#0A0A0B url(/assets/fallback-tile.svg) center/78% no-repeat}"
               ".b2-art.bx{background-image:url(/assets/fallback-tile-boxing.svg)}")
 EXTRA_CSS += (".b2-tr{margin:0 0 18px}"
