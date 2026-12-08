@@ -329,7 +329,7 @@ EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}
 EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * var(--gposr,0.75)));"
               "height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--gpos,3/4);margin:auto}"
               "body.playing .stage-frame iframe{width:100%;height:100%}")
-EXTRA_CSS += (".b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--txt)}.b2-g .b2-grph a{color:inherit;text-decoration:none}")
+EXTRA_CSS += (".b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--txt)}.b2-g .b2-grph a{color:inherit;text-decoration:none}.b2-g .b2-catstart{grid-column-start:1}")
 EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}"
 # A tile whose image is missing or fails shows the site mark on the palette, never a black
 # box with a name in it. Boxing tiles carry their own mark until the owner's artwork lands.
@@ -814,7 +814,12 @@ def build_home(lang):
         seq += [card(g, lang) for g in lead]
         seq.append('<h2 class="b2-grph"><a href="%s">%s</a></h2>' % (tag_href(lang), TAG_LABEL[lang]))
         seq += [card(g, lang) for g in row]
-        seq += [card(g, lang) for g in rest[len(lead):]]
+        # The shelf holds boxing games and nothing else, so the catalogue must not carry on along the
+        # same line: the first tile after it starts a new row. A short shelf is honest, padding it is not.
+        tail = [card(g, lang) for g in rest[len(lead):]]
+        if tail:
+            tail[0] = tail[0].replace('class="b2-c', 'class="b2-c b2-catstart', 1)
+        seq += tail
     else:
         seq += [card(g, lang) for g in rest]
     out.append('<p class="b2-intro">%s</p>' % HOME_INTRO[lang])
