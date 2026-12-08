@@ -2755,6 +2755,24 @@
     "ar": "Mad Racing: Hill Climb",
     "fr": "Mad Racing: Hill Climb"
    }
+  },
+  {
+   "slug": "boxing-stars",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Boxing Stars – free online boxing game, no download",
+    "ar": "Boxing Stars – لعبة ملاكمة مجانية اونلاين بدون تحميل",
+    "fr": "Boxing Stars – jeu de boxe gratuit en ligne, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Boxing Stars",
+    "ar": "Boxing Stars",
+    "fr": "Boxing Stars"
+   }
   }
  ]
 }

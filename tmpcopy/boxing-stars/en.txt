@@ -1,0 +1,18 @@
+==TITLE
+Boxing Stars: Free Online Boxing Game
+==DESC
+Boxing Stars is a free browser boxing game: pick your boxer, step into the ring and throw punches at an opponent who hits back. No download, plays on desktop and mobile.
+==LEDE
+A browser boxing game with a ring, two boxers and a bell.
+==ALT
+boxing stars
+==ARTICLE
+<h2 class="sec">What Boxing Stars is</h2>
+<p>Boxing Stars is a free boxing game you play in the browser. It opens on a floodlit ring, a boxer in gloves and a green title card with a play button, an info button and a language switch. From there you fight an opponent in the ring: throw punches, keep your guard up, and stay standing longer than the other boxer does.</p>
+<h2 class="sec">How it plays</h2>
+<p>Punches are thrown by clicking or tapping the screen. The game is built for short sessions, so a fight lasts a couple of minutes and the controls are on screen rather than hidden behind a manual. There is a sound toggle in the corner if you want the ring quiet.</p>
+<h2 class="sec">What you play it with</h2>
+<p>A mouse on desktop, a finger on a phone or tablet. Nothing to install and no account to make.</p>
+==FAQ
+<details><summary>Is Boxing Stars free?</summary><p>Yes. It is a free browser game and needs no download or sign-up.</p></details>
+<details><summary>Can you play it on a phone?</summary><p>Yes. It runs in the browser on a phone or tablet as well as on a desktop.</p></details>

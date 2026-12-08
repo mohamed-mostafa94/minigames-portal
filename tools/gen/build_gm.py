@@ -37,6 +37,23 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "boxing-stars": dict(
+        title="Boxing Stars",
+        alt="boxing stars",
+        category=("Action & Arcade", "أكشن وأركيد", "Action & Arcade"),
+        embed="https://play.gamepix.com/boxing-stars/embed?sid=99N79",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Boxing Stars: a floodlit ring seen from above, a green BOXING STARS title card with six white stars, a blue PLAY button beneath it, an info button on the left and a language button on the right, and a sound toggle in the top right corner",
+             "بوكسنج ستارز: حلبة مضاءة بمصابيح تُرى من الأعلى، وبطاقة عنوان خضراء مكتوب عليها BOXING STARS وتحتها ست نجوم بيضاء، وزر تشغيل أزرق تحت البطاقة، وزر معلومات على اليسار وزر لغة على اليمين، وزر للصوت في الركن الأعلى الأيمن",
+             "Boxing Stars : un ring éclairé par des projecteurs vu d'en haut, une carte de titre verte BOXING STARS avec six étoiles blanches, un bouton PLAY bleu en dessous, un bouton d'information à gauche et un bouton de langue à droite, et un bouton de son dans le coin supérieur droit"),
+        genre_en="Action & Arcade",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Click or tap to throw a punch", "انقر أو المس لتوجيه لكمة", "Cliquez ou touchez pour porter un coup"),
+    ),
     "super-candy-jewels": dict(
         title="Super Candy Jewels",
         alt="super candy jewels",

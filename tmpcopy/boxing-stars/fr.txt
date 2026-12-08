@@ -1,0 +1,18 @@
+==TITLE
+Boxing Stars : jeu de boxe gratuit en ligne
+==DESC
+Boxing Stars est un jeu de boxe gratuit dans le navigateur : choisissez votre boxeur, entrez sur le ring et portez vos coups contre un adversaire qui riposte. Sans téléchargement, sur ordinateur et mobile.
+==LEDE
+Un jeu de boxe dans le navigateur, avec un ring, deux boxeurs et une cloche.
+==ALT
+boxing stars
+==ARTICLE
+<h2 class="sec">Ce qu'est Boxing Stars</h2>
+<p>Boxing Stars est un jeu de boxe gratuit qui se joue dans le navigateur. Il s'ouvre sur un ring éclairé par des projecteurs, un boxeur ganté et une carte verte avec un bouton de lecture, un bouton d'information et un sélecteur de langue. Ensuite vous affrontez un adversaire sur le ring : portez vos coups, gardez votre garde et restez debout plus longtemps que l'autre boxeur.</p>
+<h2 class="sec">Comment on y joue</h2>
+<p>Les coups se donnent en cliquant ou en touchant l'écran. Le jeu est pensé pour de courtes sessions : un combat dure environ deux minutes et les commandes restent visibles à l'écran. Un bouton de son se trouve dans le coin pour jouer au calme.</p>
+<h2 class="sec">Avec quoi on y joue</h2>
+<p>Une souris sur ordinateur, un doigt sur téléphone ou tablette. Rien à installer, aucun compte à créer.</p>
+==FAQ
+<details><summary>Boxing Stars est-il gratuit ?</summary><p>Oui. C'est un jeu gratuit dans le navigateur, sans téléchargement ni inscription.</p></details>
+<details><summary>Peut-on y jouer sur téléphone ?</summary><p>Oui, il fonctionne dans le navigateur sur téléphone et tablette, comme sur ordinateur.</p></details>
