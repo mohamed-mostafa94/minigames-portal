@@ -1,0 +1,26 @@
+==TITLE
+Jouez à 10x10! gratuitement en ligne
+==DESC
+Des blocs, une grille et des lignes qui s’effacent dans les deux sens : placez ce qu’on vous donne et empêchez le plateau de se remplir. Gratuit, sans compte.
+==LEDE
+Une ligne s’efface, une colonne s’efface, et la pièce suivante doit bien se caser : tout le jeu est là.
+==ALT
+10x10!
+==ARTICLE
+<h2 class="sec">Ce qu’est 10x10!</h2>
+<p>Un puzzle de blocs sur une grille. On vous donne des blocs et vous les placez, et une ligne ou une colonne complète disparaît. Les deux directions sont le point important : une colonne s’efface comme une ligne, ce qui offre plus de sorties sur un plateau serré qu’un puzzle qui n’efface que dans un sens.</p>
+<h2 class="sec">Prévoir le coup suivant</h2>
+<p>Le conseil de l’éditeur est de prévoir, parce que certains blocs ne se casent pas facilement. C’est une description honnête de l’endroit où se trouve la difficulté : ni dans la vitesse, ni dans une horloge, mais dans la pièce qui ne trouve aucune place.</p>
+<h2 class="sec">Le bouton gravité</h2>
+<p>Il y a un bouton gravité, que l’éditeur dit utilisable une seule fois, proposé comme la sortie quand vous vous sentez bloqué. Ce qu’il fait au plateau n’est pas décrit : prenez-le pour un seul secours, pas pour un outil sur lequel s’appuyer.</p>
+<h2 class="sec">Sur téléphone</h2>
+<p>Conçu en portrait et déclaré pour téléphone comme pour ordinateur.</p>
+<h2 class="sec">Ce que ça vous coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement, sans compte et sans paiement.</p>
+==FAQ
+<details><summary>Comment joue-t-on à 10x10! ?</summary><p>Vous placez les blocs qu’on vous donne sur la grille. Une ligne ou une colonne complète s’efface, et le plateau reste jouable tant que vous trouvez de la place pour la pièce suivante.</p></details>
+<details><summary>À quoi sert le bouton gravité ?</summary><p>L’éditeur le propose comme la sortie quand on se sent bloqué et précise qu’il ne sert qu’une fois. Il ne dit pas ce qu’il change sur le plateau.</p></details>
+<details><summary>Que se passe-t-il quand une ligne ou une colonne se remplit ?</summary><p>Elle disparaît. La règle de l’éditeur est que les lignes et colonnes remplies s’effacent, à l’horizontale comme à la verticale.</p></details>
+<details><summary>Combien de fois peut-on utiliser le bouton gravité ?</summary><p>Une seule fois. L’éditeur le propose comme issue quand vous vous sentez bloqué.</p></details>
+<details><summary>Y a-t-il une limite de temps ?</summary><p>L’éditeur n’en décrit aucune. La pression vient du placement des blocs donnés, dont certains ne se casent pas facilement.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est conçu en portrait et déclaré pour téléphone comme pour ordinateur.</p></details>

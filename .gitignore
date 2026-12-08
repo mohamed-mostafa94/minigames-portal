@@ -1,2 +1,4 @@
 deploy.zip
 dist/
+__pycache__/
+*.pyc

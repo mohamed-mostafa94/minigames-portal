@@ -1,0 +1,34 @@
+==TITLE
+Zoo Boom : le puzzle animalier au clic
+==DESC
+Des animaux pressés en carrés, un soigneur avec une pagaille et une souris : cliquez un groupe qui se touche, laissez tomber le reste, et comptez vos coups.
+==LEDE
+Un zoo dont les animaux ont été tassés en blocs. Cliquez un groupe, dégagez-le, laissez le reste descendre.
+==ALT
+zoo boom
+==ARTICLE
+<h2 class="sec">Ce qu’est Zoo Boom</h2>
+<p>Zoo Boom est un puzzle d’alignement en 2D consacré au tri d’animaux. Vous êtes un soigneur qui arrive dans un zoo tenu selon des méthodes peu ordinaires : tous les animaux ont été entassés dans un espace exigu et forcés de devenir des carrés pour tenir ensemble. L’éditeur précise qu’ils ne sont pas fâchés les uns contre les autres. Ils veulent de la place, et c’est à vous de les trier.</p>
+<h2 class="sec">Comment se fait un alignement</h2>
+<p>Cliquez un animal qui touche au moins un autre animal du même type. Tous ceux de ce type qui se touchent disparaissent, et les blocs au-dessus descendent pour combler le vide. Les blocs ne s’alignent pas tout seuls : le groupe que vous dégagez en premier est votre décision.</p>
+<h2 class="sec">Plateaux, objectifs et coups</h2>
+<p>La forme des plateaux change d’un niveau à l’autre, ce qui modifie la disposition des animaux et la portée d’un bonus. Chaque niveau demande d’aligner les animaux requis et de réunir certains objets en un nombre limité de coups, en marquant le plus de points possible pour obtenir le plus d’étoiles. L’éditeur conseille de former de grands groupes, les plus susceptibles de faire apparaître un bonus.</p>
+<h2 class="sec">Les bonus qui apparaissent sur le plateau</h2>
+<p>Certains animaux portent un symbole. Alignez-les et un bonus apparaît sur le plateau. Il y en a trois : l’abeille efface toute une ligne ou toute une colonne, la mouffette efface un gros paquet de blocs dans une zone, et la roue efface tous les blocs du type qu’elle indique.</p>
+<h2 class="sec">Les bonus que vous emportez</h2>
+<p>Quatre autres s’emportent dans un niveau : le filet pour un seul bloc, la perceuse pour une colonne entière vers le bas, la fusée pour une colonne entière de droite à gauche, et le dé qui remélange tous les blocs. La liste de fonctions de l’éditeur appelle le troisième une fusée et sa ligne de détail un rocher ; il s’agit du même effaceur de colonne. Les bonus d’inventaire s’achètent avec des pièces ou s’obtiennent dans les coffres.</p>
+<h2 class="sec">Étoiles, pièces et coffres</h2>
+<p>Terminer des niveaux et aligner certains blocs rapporte des étoiles et des pièces. Les niveaux et les étoiles ouvrent des coffres sur le menu principal, et ces coffres contiennent des bonus et d’autres récompenses. Les pièces achètent des bonus à emporter dans un niveau.</p>
+<h2 class="sec">Avec quoi on joue</h2>
+<p>La souris. Le curseur se déplace sur le plateau, le bouton gauche sélectionne un alignement ou déclenche un bonus, et certains bonus se placent en amenant le curseur sur la cible.</p>
+<h2 class="sec">Détails</h2>
+<p>Développeur Famobi. Plateformes : navigateur web sur ordinateur et mobile, plus Android. L’interface est en anglais, allemand, français, turc, ukrainien et russe.</p>
+<h2 class="sec">Est-ce un jeu en ligne</h2>
+<p>L’éditeur indique que le jeu propose des éléments en ligne, comme de nouveaux événements, des compétitions et des récompenses quotidiennes, et qu’ils sont plus présents dans la version application.</p>
+==FAQ
+<details><summary>Comment faire un alignement dans Zoo Boom ?</summary><p>Cliquez un animal qui touche au moins un autre animal du même type. Tout ce qui se touche de ce type disparaît et les blocs au-dessus descendent.</p></details>
+<details><summary>Faut-il une souris ?</summary><p>Oui. Le curseur se déplace sur le plateau, le bouton gauche sélectionne un alignement ou active un bonus, et certains bonus se déplacent vers leur cible au curseur.</p></details>
+<details><summary>Quels sont les bonus du plateau ?</summary><p>Abeille, mouffette et roue. L’abeille efface une ligne ou une colonne entière, la mouffette efface un gros paquet de blocs dans une zone, la roue efface tous les blocs du type qu’elle indique.</p></details>
+<details><summary>Quels sont les bonus d’inventaire ?</summary><p>Filet, perceuse, fusée et dé : un bloc, une colonne vers le bas, une colonne de droite à gauche, et un remélange du plateau entier.</p></details>
+<details><summary>Comment gagne-t-on des étoiles et des pièces ?</summary><p>En terminant des niveaux et en alignant certains blocs. Les niveaux et les étoiles ouvrent des coffres sur le menu principal, et les pièces achètent des bonus à emporter en niveau.</p></details>
+<details><summary>Zoo Boom est-il un jeu en ligne ?</summary><p>L’éditeur indique des éléments en ligne comme de nouveaux événements, des compétitions et des récompenses quotidiennes, plus présents dans la version application.</p></details>

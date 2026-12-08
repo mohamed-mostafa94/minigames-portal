@@ -1,0 +1,26 @@
+==TITLE
+Jouez à Billiard Blitz Challenge gratuitement en ligne
+==DESC
+Du billard contre le chrono : orientez la queue, réglez la puissance et empochez un maximum de boules avant la fin du temps. Les poches étoilées paient.
+==LEDE
+Un chrono, une queue et le plus de boules possible : les poches étoilées sont celles qui gardent le niveau en vie.
+==ALT
+billiard blitz challenge
+==ARTICLE
+<h2 class="sec">Ce qu’est Billiard Blitz Challenge</h2>
+<p>Un jeu de billard bâti autour d’un chronomètre plutôt qu’autour d’une partie en deux camps. Chaque niveau accorde un temps limité, et il faut empocher le plus de boules possible avant la fin. Ce n’est pas un match contre un adversaire : c’est une course au score, une queue à la main.</p>
+<h2 class="sec">Queue et puissance</h2>
+<p>Deux réglages avant chaque coup : la direction de la queue et la puissance derrière elle. C’est tout ce que l’éditeur décrit comme commandes, et cela suffit, parce que la pression vient du chrono et non d’un rival.</p>
+<h2 class="sec">Les poches étoilées</h2>
+<p>Certaines poches portent une étoile. Y faire entrer une boule rapporte du temps supplémentaire, et c’est l’astuce qui maintient une partie en vie : les poches qui paient valent la visée, même quand une poche plus proche ferait l’affaire.</p>
+<h2 class="sec">Pas pour téléphone</h2>
+<p>L’éditeur déclare ce jeu pour ordinateur et non pour téléphone, et l’orientation est paysage. Sur téléphone, la description dit non, et cette page ne dira pas le contraire.</p>
+<h2 class="sec">Ce que ça vous coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement, sans compte et sans paiement. Un niveau dure ce que dure son chrono, ce qui en fait un jeu de tentatives courtes plutôt que de longues sessions.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Billiard Blitz Challenge ?</summary><p>Vous réglez la direction de la queue et la puissance du coup, et vous empochez le plus de boules possible avant la fin du temps du niveau.</p></details>
+<details><summary>Comment gagner du temps ?</summary><p>En faisant entrer une boule dans une poche marquée d’une étoile. Ces poches rapportent du temps en plus du coup.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Non. L’éditeur le déclare pour ordinateur uniquement, pas pour téléphone.</p></details>
+<details><summary>Comment viser et tirer ?</summary><p>Vous réglez la direction de la queue et la puissance du coup, puis vous tirez.</p></details>
+<details><summary>Comment marque-t-on ?</summary><p>En empochant le plus de billes possible avant la fin du temps du niveau.</p></details>
+<details><summary>Les poches comptent-elles ?</summary><p>Oui. Empocher une bille dans une poche marquée d’une étoile rapporte du temps bonus.</p></details>

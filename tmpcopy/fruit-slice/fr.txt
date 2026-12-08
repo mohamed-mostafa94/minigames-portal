@@ -1,0 +1,30 @@
+==TITLE
+Fruit Slice : servez des jus en tranchant les fruits
+==DESC
+Des fruits lancés en l’air, une lame guidée à la souris et des clients qui attendent leur jus : tranchez les mélanges, gare aux bombes, et montez les niveaux.
+==LEDE
+Des fruits en l’air, une lame sur la souris. Coupez le bon mélange, servez le jus, gardez vos vies.
+==ALT
+fruit slice
+==ARTICLE
+<h2 class="sec">Ce qu’est Fruit Slice</h2>
+<p>Un jeu d’arcade de découpe doublé d’un service. Vous tranchez les fruits lancés en l’air, et les combinaisons coupées deviennent des jus pour les clients.</p>
+<h2 class="sec">Comment on dirige la lame</h2>
+<p>À la souris. Faites-la glisser sur l’écran : la lame suit et coupe les fruits qu’elle traverse.</p>
+<h2 class="sec">Combinaisons et clients</h2>
+<p>Des combinaisons différentes donnent des saveurs différentes, et servir aux clients les saveurs qu’ils préfèrent rapporte des points et fait monter les niveaux.</p>
+<h2 class="sec">Le rythme</h2>
+<p>Les fruits sont lancés plus vite à mesure que vous avancez, ce que l’éditeur présente comme le test des réflexes et de la précision. Anticiper la trajectoire du fruit suivant est son propre conseil.</p>
+<h2 class="sec">Bombes et vies</h2>
+<p>Des bombes peuvent surgir au hasard parmi les fruits. En toucher une coûte des vies : la prudence fait partie du jeu, ce n’est pas une option.</p>
+<h2 class="sec">Points supplémentaires</h2>
+<p>Trancher plusieurs fois le même fruit rapporte des points en plus, selon l’éditeur.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>En portrait, déclaré pour téléphone et ordinateur, joué dans le navigateur.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Fruit Slice ?</summary><p>Tranchez les fruits lancés en l’air. Vous faites glisser la souris sur l’écran pour déplacer la lame et couper.</p></details>
+<details><summary>Comment obtenir des points en plus ?</summary><p>En tranchant plusieurs fois le même fruit. L’éditeur indique que les coupes multiples sur un fruit rapportent des points supplémentaires.</p></details>
+<details><summary>Que font les bombes ?</summary><p>Elles peuvent apparaître au hasard parmi les fruits, et en toucher une coûte des vies.</p></details>
+<details><summary>Le rythme s’accélère-t-il ?</summary><p>Oui. Les fruits sont lancés plus vite à mesure que vous progressez.</p></details>
+<details><summary>À quoi servent les jus ?</summary><p>Servir aux clients les saveurs qu’ils préfèrent rapporte des points et fait monter les niveaux.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est conçu en portrait et déclaré pour téléphone comme pour ordinateur.</p></details>

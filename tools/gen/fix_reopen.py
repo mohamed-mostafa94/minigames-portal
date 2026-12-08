@@ -35,15 +35,20 @@ def sub(old, new, tag):
     done.append(tag)
 
 
-# 1. state for the blank timer, the tap guard and the frame watchdog
-sub(
+# 1. state for the blank timer, the tap guard and the frame watchdog.
+# The anchor stays in the file after the insert, so the guard below is what makes a
+# second run a no-op instead of a second copy of the declaration.
+if "var blankT=0, lastStart=0, fLoaded=false, loadWatch=0;" in s:
+    done.append("player state vars (already)")
+else:
+    sub(
     "      isTouch=window.matchMedia('(pointer: coarse)').matches, started=false;",
     "      isTouch=window.matchMedia('(pointer: coarse)').matches, started=false;\n"
     "  // blankT: the timer that blanks the frame after a close. lastStart: the one-tap guard.\n"
     "  // fLoaded/loadWatch: a frame that never fires load gets one more try.\n"
     "  var blankT=0, lastStart=0, fLoaded=false, loadWatch=0;",
     "player state vars",
-)
+    )
 
 # 2. start() begins from a clean state and reloads a blank frame every time
 sub(

@@ -1,0 +1,34 @@
+==TITLE
+Zoo Boom: Click-to-Match Animal Puzzle
+==DESC
+Animals squeezed into squares, a zoo keeper with a mess to sort and one mouse: click a group that touches and let the rest fall into place. Limited moves.
+==LEDE
+A zoo whose animals have been pressed into blocks. Click a group, clear it, and let the rest fall.
+==ALT
+zoo boom
+==ARTICLE
+<h2 class="sec">What Zoo Boom is</h2>
+<p>Zoo Boom is a 2D matching puzzle about sorting animals. You are a zoo keeper who arrives at a zoo run with unusual caretaking practices: every animal has been stuffed into a confined space and forced to become a square so they fit together. The publisher is clear that the animals are not unhappy with each other. They want more space, and sorting them out is the job.</p>
+<h2 class="sec">How a match is made</h2>
+<p>Click an animal that is touching at least one other animal of the same type. Every animal of that type in contact disappears, and the blocks above fall to fill the space. Blocks do not match themselves, so which group you clear first is your decision.</p>
+<h2 class="sec">Boards, goals and moves</h2>
+<p>Boards change shape from level to level, which changes how the animals are arranged and how far a power-up reaches. Each level asks you to match the required animals and earn certain items within limited moves, while scoring as much as you can to collect the most stars. The publisher's tip is to build larger groups, since those are the ones most likely to spawn a power-up.</p>
+<h2 class="sec">Power-ups that appear on the board</h2>
+<p>Some animals carry symbols. Match them and a power-up spawns on the board. Three kinds exist: a Bee clears every animal in one row or column, a Skunk clears a large chunk of blocks in one area, and a Wheel clears every block of the type it shows.</p>
+<h2 class="sec">Power-ups you carry in</h2>
+<p>Four more can be taken into a level: a Net for any single block, a Drill for a full column downward, a Rocket for a full column from right to left, and a Die that rearranges every block. The publisher's feature list calls the third a Rocket and its detail line calls it a Rock; both mean the same column clearer. Inventory power-ups are bought with coins or earned from chests.</p>
+<h2 class="sec">Stars, coins and chests</h2>
+<p>Completing levels and matching certain blocks earns stars and coins. Levels and stars unlock chests on the main menu, and the chests hold power-ups and other rewards. Coins buy power-ups to carry into a level.</p>
+<h2 class="sec">What you play it with</h2>
+<p>The mouse. The cursor moves across the board, the left button selects a match or sets off a power-up, and some power-ups are placed by moving the cursor to the target before you release them.</p>
+<h2 class="sec">Details</h2>
+<p>Developer Famobi. Platforms are the web browser on PC and mobile, plus Android. The interface is in English, German, French, Turkish, Ukrainian and Russian.</p>
+<h2 class="sec">Is it online</h2>
+<p>The publisher says the game does offer online elements, such as new events, competitions and daily rewards, and that these are more prevalent in the app version.</p>
+==FAQ
+<details><summary>How do you make a match in Zoo Boom?</summary><p>Click an animal that is touching at least one other animal of the same type. Everything of that type in contact disappears and the blocks above fall in.</p></details>
+<details><summary>Do you need a mouse?</summary><p>Yes. The cursor moves over the board, the left button selects a match or activates a power-up, and some power-ups are moved to their target with the cursor.</p></details>
+<details><summary>What are the board power-ups?</summary><p>Bee, Skunk and Wheel. The Bee clears a full row or column, the Skunk clears a large chunk of blocks in one area, and the Wheel clears every block of the type it shows.</p></details>
+<details><summary>What are the inventory power-ups?</summary><p>Net, Drill, Rocket and Die: one block, a column downward, a column from right to left, and a reshuffle of the whole board.</p></details>
+<details><summary>How do you earn stars and coins?</summary><p>By completing levels and matching certain blocks. Stars and levels unlock chests on the main menu, and coins buy power-ups to take into a level.</p></details>
+<details><summary>Is Zoo Boom an online game?</summary><p>The publisher says it offers online elements such as new events, competitions and daily rewards, and that these are more prevalent in the app version.</p></details>

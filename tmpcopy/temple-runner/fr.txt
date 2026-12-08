@@ -1,0 +1,26 @@
+==TITLE
+Jouez à Temple Runner gratuitement en ligne
+==DESC
+Un runner sans fin classique : la course est automatique, l’esquive non. Bougez, sautez et glissez pour ramasser des pièces, sans droit à l’erreur. Gratuit.
+==LEDE
+Des pièces à ramasser, des obstacles à lire et un rythme qui monte : le jeu court tout seul, vous faites le reste.
+==ALT
+temple runner
+==ARTICLE
+<h2 class="sec">Ce qu’est Temple Runner</h2>
+<p>Temple Runner est un runner sans fin de forme classique. Vous courez le plus loin et le plus vite possible, la course se fait toute seule, et le jeu tient donc entièrement à ce que vous faites autour.</p>
+<h2 class="sec">Les gestes</h2>
+<p>Les flèches gauche et droite vous déplacent latéralement, haut et bas font sauter et glisser. L’éditeur ne liste que le clavier. Il déclare le jeu pour téléphone sans décrire les commandes tactiles : la première minute sur téléphone consiste à les chercher, pas à suivre une consigne.</p>
+<h2 class="sec">Les pièces</h2>
+<p>Les pièces sont la seule chose sur la piste vers laquelle on va au lieu de l’éviter. La description dit qu’on les ramasse et ne dit pas à quoi elles servent : lisez-les comme une part du score jusqu’à ce que le jeu dise le contraire.</p>
+<h2 class="sec">Le rythme</h2>
+<p>Plus une course dure, plus elle devient rapide et chaotique. L’éditeur est aussi direct sur l’échec que sur l’accélération : un mauvais geste et vous percutez un obstacle, puis vous repartez de zéro. Une course est donc une ligne continue, pas un cumul.</p>
+<h2 class="sec">Ce que ça vous coûte</h2>
+<p>Gratuit dans le navigateur, rien à installer. Conçu en portrait et déclaré pour téléphone comme pour ordinateur : la même page fonctionne sur les deux.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Temple Runner ?</summary><p>La course est automatique. Vous vous déplacez à gauche et à droite pour éviter les obstacles et ramasser des pièces, et vous sautez ou glissez quand un obstacle l’exige.</p></details>
+<details><summary>Faut-il un clavier ?</summary><p>Non. L’éditeur déclare le jeu pour téléphone, mais ne décrit que les commandes au clavier : les commandes tactiles se découvrent plutôt qu’elles ne s’annoncent.</p></details>
+<details><summary>Le personnage court-il tout seul ?</summary><p>Oui. La course est automatique : vous déplacez le personnage à gauche et à droite, et vous sautez ou glissez quand un obstacle l’exige.</p></details>
+<details><summary>Que se passe-t-il si vous heurtez un obstacle ?</summary><p>Vous le percutez et repartez de zéro. L’éditeur le dit sans détour : un faux pas et vous recommencez.</p></details>
+<details><summary>Ramasse-t-on quelque chose en courant ?</summary><p>Des pièces. Les ramasser est l’une des deux choses que la description vous donne à faire en évitant les obstacles.</p></details>
+<details><summary>Le jeu devient-il plus dur ?</summary><p>Oui. Plus la partie dure, plus elle devient rapide et chaotique.</p></details>

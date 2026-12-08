@@ -1,0 +1,28 @@
+==TITLE
+Yummy Tales: Match-3 Farm Puzzle With Oscar the Dog
+==DESC
+Oscar the dog, a farm full of hungry animals and a board of fruit and vegetables: match three to feed them and clear each level before the moves run out.
+==LEDE
+A farm where the animals are waiting and the fruit is the food. Match, feed, move on, more than 900 levels of it.
+==ALT
+yummy tales
+==ARTICLE
+<h2 class="sec">What Yummy Tales is</h2>
+<p>Yummy Tales is a match-3 puzzle game set on a farm. You play alongside Oscar, a dog, and the job is to feed the farm animals by matching fruits and vegetables. A match clears those pieces from the board, and clearing them is what feeds the animals.</p>
+<h2 class="sec">How a level is played</h2>
+<p>Swap two adjacent fruits or vegetables to line up at least three of the same kind. The matched pieces leave the board and the animals are fed. Progress and difficulty climb with every level. Moves are limited, and the publisher's advice is to plan them: using fewer moves yields a higher score.</p>
+<h2 class="sec">Over 900 levels</h2>
+<p>The publisher's count is more than 900 levels, described as challenging. Goals change as you go, and the publisher's tip is to keep an eye on the level goal so you know whether you are on track.</p>
+<h2 class="sec">Daily missions</h2>
+<p>The game has a daily mission and challenge system. Completing missions earns rewards, and the gifts that come from them can be deployed later, deliberately, for better results. The description does not say what the rewards are.</p>
+<h2 class="sec">Oscar and the tone</h2>
+<p>Oscar is the guide, called a smart little dog by the publisher. The game is built around cute characters with a puzzle layer on top, so it asks for a little planning rather than matching alone.</p>
+<h2 class="sec">On a phone or a desktop</h2>
+<p>Built landscape, marked for phones and for desktop, and played in the browser.</p>
+==FAQ
+<details><summary>How do you play Yummy Tales?</summary><p>Swap adjacent fruits or vegetables to match at least three of the same kind. That feeds the animals and clears the matched pieces from the board.</p></details>
+<details><summary>Are the moves limited?</summary><p>Yes. Each level gives you a limited number of moves, and the publisher's advice is to plan them, because using fewer yields a higher score.</p></details>
+<details><summary>How many levels are there?</summary><p>More than 900, described by the publisher as challenging.</p></details>
+<details><summary>What do daily missions give you?</summary><p>Rewards. The publisher says the gifts from completed missions can be used strategically for better results, without listing them.</p></details>
+<details><summary>Who is Oscar?</summary><p>The dog who guides you through the game. The publisher calls him a smart little companion.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is built landscape and marked for phones as well as desktop, and it runs in the browser.</p></details>

@@ -1,0 +1,28 @@
+==TITLE
+Candy Match Saga 2 - Play Free Online
+==DESC
+Swap neighbouring candies, hit the level's goal, and do it before the moves run out. A move limit rather than a clock is what makes it a puzzle. Free.
+==LEDE
+A board of candies, a goal to reach, and a count of moves that will not wait for you.
+==ALT
+candy match saga 2
+==ARTICLE
+<h2 class="sec">What Candy Match Saga 2 is</h2>
+<p>A match 3 puzzle adventure built on a move limit rather than a clock. Every level sets a goal, you swap neighbouring candies to make matches, and the level ends when the goal is met or when the moves are gone.</p>
+<h2 class="sec">Why the limit matters</h2>
+<p>With unlimited swaps, any board falls eventually. The publisher's design is the opposite: a fixed number of moves, so the same board can be played well or badly, and the difference is planning rather than luck. Read the goal before you start swapping, because it decides what a good move even is.</p>
+<h2 class="sec">Power-ups and special candies</h2>
+<p>Power-ups unlock as you go, and special candies combine into stronger effects than either does alone. The boards change too: the publisher calls them magical, which is its way of saying that what a board wants from you varies from level to level.</p>
+<h2 class="sec">Who it is for</h2>
+<p>Easy to play, and every level a fresh puzzle, in the publisher's summary. That is a fair description of the genre, and it tells you what kind of game this is: one for a queue or a coffee, not for an evening.</p>
+<h2 class="sec">On a phone</h2>
+<p>Built portrait and marked for phones and for desktop, which suits a board you play one-handed.</p>
+<h2 class="sec">What it costs you</h2>
+<p>Free in the browser, with no download, no account and no payment.</p>
+==FAQ
+<details><summary>How do you play Candy Match Saga 2?</summary><p>Swap two neighbouring candies to make a match, and complete the level's goal before your moves run out. Power-ups unlock as you go, and special candies combine into stronger effects.</p></details>
+<details><summary>Is there a timer?</summary><p>The record gives a limit on moves, not a clock. What you run out of is moves.</p></details>
+<details><summary>How many levels are there?</summary><p>The publisher does not give a number. It describes a world of levels, each one a fresh puzzle.</p></details>
+<details><summary>What are special candies?</summary><p>Candies that combine into stronger effects than either does alone. The publisher does not list the combinations.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is built portrait and marked for phones as well as desktop.</p></details>
+<details><summary>What happens when the moves run out?</summary><p>The level ends. The publisher's framing is that the goal has to be met before the moves are gone, so the limit is the puzzle.</p></details>

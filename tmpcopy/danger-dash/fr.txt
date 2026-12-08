@@ -1,0 +1,28 @@
+==TITLE
+Jouez à Danger Dash gratuitement en ligne
+==DESC
+Un runner dans une jungle de ruines hantées : changez de voie, sautez et glissez entre les pièges, et la piste accélère tant que vous tenez le rythme. Gratuit.
+==LEDE
+Gauche, droite, saut, glissade : quatre gestes contre une jungle de pièges, et le jeu accélère tant que vous tenez.
+==ALT
+danger dash
+==ARTICLE
+<h2 class="sec">Ce qu’est Danger Dash</h2>
+<p>Danger Dash est un runner situé dans une jungle et des ruines anciennes, que l’éditeur qualifie de hantées, avec une cité perdue pour terrain. Vous êtes lâché dedans et vous courez : obstacles, pièges et barrières arrivent sur vous, et la course est un long problème d’esquive plutôt qu’un monde à explorer.</p>
+<h2 class="sec">Les quatre gestes</h2>
+<p>Gauche et droite pour esquiver, haut pour sauter, bas pour glisser. L’éditeur donne deux jeux de commandes, les flèches du clavier et des gestes de balayage, et c’est à signaler clairement : le jeu vous dit comment y jouer sur l’appareil que vous tenez, téléphone ou ordinateur.</p>
+<h2 class="sec">La vitesse</h2>
+<p>Le jeu accélère à mesure que vous avancez. C’est le seul réglage de difficulté que la description nomme, et cela veut dire que la première minute n’est pas un échantillon honnête : l’obstacle confortable au départ arrive plus tard avec moins de temps pour le lire.</p>
+<h2 class="sec">Les conseils de l’éditeur</h2>
+<p>Apprenez le motif de ce qui vient, car le timing est toute la compétence. L’éditeur affirme aussi que survivre plus longtemps augmente le score de façon exponentielle : c’est une affirmation sur son propre barème, pas quelque chose que cette page peut vérifier. Les bonus figurent parmi les fonctions, sans description de ce que fait l’un d’eux.</p>
+<h2 class="sec">Portrait, téléphone, ordinateur</h2>
+<p>Conçu en portrait et déclaré pour téléphone comme pour ordinateur. Sur téléphone, les balayages sont ceux du jeu ; au clavier, les flèches font le même travail.</p>
+<h2 class="sec">Ce que ça vous coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement, sans compte et sans paiement. Le score est la distance tenue, donc la boucle est courte : une course, puis une autre.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Danger Dash ?</summary><p>Avec les flèches du clavier ou en balayant l’écran : gauche et droite pour esquiver, haut pour sauter, bas pour glisser sous une barrière.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>L’éditeur le déclare pour téléphone et donne les balayages comme commandes tactiles ; le jeu tourne aussi dans le navigateur d’un ordinateur.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>Les flèches du clavier ou des gestes de balayage. La description s’en sert pour aller à gauche et à droite, sauter les obstacles et glisser sous les barrières.</p></details>
+<details><summary>Le jeu accélère-t-il ?</summary><p>Oui. Il accélère à mesure que vous avancez, et l’éditeur conseille d’apprendre le rythme des obstacles à venir.</p></details>
+<details><summary>Quels sont les bonus ?</summary><p>L’éditeur annonce une variété de bonus qui aident à survivre, sans les nommer ni dire ce que fait chacun.</p></details>
+<details><summary>Comment le score est-il compté ?</summary><p>À la distance. Survivre plus longtemps augmente le score, et l’éditeur décrit cette hausse comme exponentielle.</p></details>

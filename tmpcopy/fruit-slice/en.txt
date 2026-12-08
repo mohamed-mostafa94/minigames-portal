@@ -1,0 +1,30 @@
+==TITLE
+Fruit Slice: Serve Juice by Slicing Fruit
+==DESC
+Fruit tossed in the air, a sword moved with the mouse and customers waiting on their juice: slice the blends, watch out for bombs, and climb through the levels.
+==LEDE
+Fruit in the air, a blade on the mouse. Cut the right mix, serve the juice, keep your lives.
+==ALT
+fruit slice
+==ARTICLE
+<h2 class="sec">What Fruit Slice is</h2>
+<p>An arcade slicing game with a serving job attached. You slice fruits as they are tossed into the air, and the combinations you cut become juice blends for customers.</p>
+<h2 class="sec">How you control the sword</h2>
+<p>With the mouse. Drag it across the screen and the blade follows, cutting whatever fruit it passes through.</p>
+<h2 class="sec">Combinations and customers</h2>
+<p>Different fruit combinations produce different juice flavours, and serving customers the flavours they prefer earns points and moves you up through the levels.</p>
+<h2 class="sec">The pace</h2>
+<p>Fruits are thrown more rapidly as you progress, which the publisher frames as the test of reflexes and precision. Predicting the trajectory of the next fruit is the publisher's own tip.</p>
+<h2 class="sec">Bombs and lives</h2>
+<p>Bombs can pop up randomly among the fruit. Hitting one costs you lives, so the caution is part of the game rather than an optional extra.</p>
+<h2 class="sec">Extra points</h2>
+<p>Multiple slices on a single fruit earn extra points, according to the publisher.</p>
+<h2 class="sec">On a phone or a desktop</h2>
+<p>Portrait, marked for phones and desktop, played in the browser.</p>
+==FAQ
+<details><summary>How do you play Fruit Slice?</summary><p>Slice the fruit as it is tossed into the air. You drag the mouse across the screen to move the sword and cut.</p></details>
+<details><summary>How do you get extra points?</summary><p>By slicing the same fruit more than once. The publisher says multiple slices on one fruit earn extra points.</p></details>
+<details><summary>What do the bombs do?</summary><p>They can appear randomly among the fruit, and hitting one costs you lives.</p></details>
+<details><summary>Does it get faster?</summary><p>Yes. Fruits are thrown more rapidly as you progress through the game.</p></details>
+<details><summary>What are the juices for?</summary><p>Serving customers the flavours they prefer earns points and moves you up in levels.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is built portrait and marked for phones as well as desktop.</p></details>

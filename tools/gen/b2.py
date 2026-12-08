@@ -26,6 +26,9 @@ BY = {g["slug"]: g for g in GAMES}
 COUNTS = dict(COUNTS)
 for _c in ("puzzle", "arcade", "cards"):
     COUNTS[_c] = sum(1 for g in GAMES if g["cat"] == _c)
+# "all" is the number of tiles the grid actually carries: derived, never read from the file,
+# which drifted by one every time a game was appended by hand.
+COUNTS["all"] = len(GAMES)
 
 LABEL = {"puzzle": {"en": "Puzzle & brain", "ar": "ألغاز وذكاء", "fr": "Réflexion"},
          "arcade": {"en": "Arcade", "ar": "أركيد", "fr": "Arcade"},
@@ -971,11 +974,22 @@ def main():
         print("search pages 3")
     if what in ("all", "game"):
         n = 0
+        skipped = []
         for lang in ("en", "ar", "fr"):
             for g in GAMES:
-                build_game(lang, g)
+                # A page that was born from the template has no old-shape source to
+                # reshape. build_gm.py owns those pages, so b2 skips them by name
+                # instead of aborting the whole run at the first one.
+                try:
+                    build_game(lang, g)
+                except SystemExit:
+                    skipped.append(g["slug"])
+                    continue
                 n += 1
         print("game pages", n)
+        if skipped:
+            print("skipped %d games with no old-shape source: %s"
+                  % (len(set(skipped)), ", ".join(sorted(set(skipped)))))
 
 
 if __name__ == "__main__":

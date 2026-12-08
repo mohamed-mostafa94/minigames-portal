@@ -1,0 +1,27 @@
+==TITLE
+Hex FRVR - Play Hex FRVR Free Online
+==DESC
+Drag blocks onto the board, build lines in three directions, and clear more than one at once for a combo bonus. Made by Chris Benjaminsen. Free to play.
+==LEDE
+Three directions to build a line in, and a bonus for clearing several at once: the third direction is the one to watch.
+==ALT
+hex frvr
+==ARTICLE
+<h2 class="sec">What Hex FRVR is</h2>
+<p>A block puzzle built on dragging and dropping. You drag blocks onto the screen, you complete lines, and a full line is destroyed. The publisher's own summary is that it is easy to understand and fun to master, which is the right pair of claims for a puzzle of this kind.</p>
+<h2 class="sec">The three directions</h2>
+<p>Lines clear in any of the three primary directions. That is the rule the game turns on: a line here is not only a row across the board, and building one takes a moment longer to see than in a puzzle with two directions.</p>
+<h2 class="sec">Combos</h2>
+<p>Destroy several lines at the same time and you get combo bonuses. The publisher does not say how the bonus is scored, so take it as a reward for the multiple clear rather than as a documented multiplier.</p>
+<h2 class="sec">On a phone or a computer</h2>
+<p>Built landscape and marked for phones and for desktop. Dragging a block is a natural touch gesture, which is worth knowing if you are deciding which device to open it on.</p>
+<p>Hmm "which is worth knowing" - fine, it's a soft claim about dragging being natural on touch. OK.</p>
+<h2 class="sec">What it costs you</h2>
+<p>Free in the browser, with no download, no account and no payment.</p>
+==FAQ
+<details><summary>How do you play Hex FRVR?</summary><p>You drag blocks onto the board and complete lines to destroy them, in any of the three primary directions. Clearing several lines at once earns a combo bonus.</p></details>
+<details><summary>Who made it?</summary><p>Chris Benjaminsen.</p></details>
+<details><summary>How many directions do the lines run in?</summary><p>Three, the primary directions on a hex grid. A full line in any of them is destroyed.</p></details>
+<details><summary>How do you get combo bonuses?</summary><p>By destroying several lines at the same time. The publisher calls those bonuses amazing and ties them to simultaneous clears.</p></details>
+<details><summary>How do you place a block?</summary><p>By dragging and dropping it onto the board.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is built landscape and marked for phones as well as desktop.</p></details>

@@ -1,0 +1,28 @@
+==TITLE
+Yummy Tales : match 3 à la ferme avec Oscar
+==DESC
+Oscar le chien, une ferme d’animaux affamés et un plateau de fruits et légumes : alignez-en trois pour les nourrir et finir le niveau avant la fin des coups.
+==LEDE
+Une ferme où les animaux attendent et où le fruit est le repas. Alignez, nourrissez, avancez : plus de 900 niveaux sur ce principe.
+==ALT
+yummy tales
+==ARTICLE
+<h2 class="sec">Ce qu’est Yummy Tales</h2>
+<p>Yummy Tales est un jeu de match 3 dans une ferme. Vous jouez aux côtés d’Oscar, un chien, et votre tâche est de nourrir les animaux de la ferme en alignant des fruits et des légumes. L’alignement retire ces pièces du plateau, et c’est ce retrait qui nourrit les animaux.</p>
+<h2 class="sec">Comment se joue un niveau</h2>
+<p>Échangez deux fruits ou légumes voisins pour aligner au moins trois pièces identiques. Les pièces alignées quittent le plateau et les animaux sont nourris. La progression et la difficulté montent à chaque niveau. Les coups sont limités, et l’éditeur conseille de les préparer : moins de coups utilisés donne un meilleur score.</p>
+<h2 class="sec">Plus de 900 niveaux</h2>
+<p>L’éditeur annonce plus de 900 niveaux, qu’il décrit comme exigeants. Les objectifs changent en cours de route, et son conseil est de garder l’œil sur l’objectif du niveau pour savoir si vous êtes dans le rythme.</p>
+<h2 class="sec">Les missions quotidiennes</h2>
+<p>Le jeu propose un système de missions et de défis quotidiens. Les terminer rapporte des récompenses, et les cadeaux obtenus peuvent être utilisés plus tard, à dessein, pour de meilleurs résultats. La description ne dit pas ce que sont ces récompenses.</p>
+<h2 class="sec">Oscar et le ton</h2>
+<p>Oscar est le guide, un petit chien futé selon l’éditeur. Le jeu s’appuie sur des personnages mignons et une couche de puzzle, donc il demande un peu de préparation et pas seulement de l’alignement.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>Conçu en paysage, déclaré pour téléphone comme pour ordinateur, et joué dans le navigateur.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Yummy Tales ?</summary><p>Échangez des fruits ou légumes voisins pour aligner au moins trois pièces identiques. Cela nourrit les animaux et retire les pièces alignées du plateau.</p></details>
+<details><summary>Les coups sont-ils limités ?</summary><p>Oui. Chaque niveau donne un nombre limité de coups, et l’éditeur conseille de les préparer, car en utiliser moins donne un meilleur score.</p></details>
+<details><summary>Combien y a-t-il de niveaux ?</summary><p>Plus de 900, décrits par l’éditeur comme exigeants.</p></details>
+<details><summary>Que rapportent les missions quotidiennes ?</summary><p>Des récompenses. L’éditeur indique que les cadeaux des missions terminées servent ensuite, avec discernement, à de meilleurs résultats, sans les détailler.</p></details>
+<details><summary>Qui est Oscar ?</summary><p>Le chien qui vous guide dans le jeu. L’éditeur le présente comme un petit compagnon futé.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est conçu en paysage, déclaré pour téléphone comme pour ordinateur, et tourne dans le navigateur.</p></details>

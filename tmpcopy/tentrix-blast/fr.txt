@@ -1,0 +1,27 @@
+==TITLE
+Jouez à TenTrix Blast gratuitement en ligne
+==DESC
+Des formes uniques, une grille à remplir et des lignes à compléter pour marquer. La description est courte et cette page n’invente pas les règles omises.
+==LEDE
+Placez les formes qu’on vous donne, complétez les lignes, marquez les points : la description s’arrête là.
+==ALT
+tentrix blast
+==ARTICLE
+<h2 class="sec">Ce qu’est TenTrix Blast</h2>
+<p>Un puzzle de blocs. La description de l’éditeur est courte : vous remplissez une grille de formes uniques, vous les placez avec soin, et vous complétez des lignes pour marquer des points. C’est toute la boucle telle qu’elle est donnée.</p>
+<h2 class="sec">Ce que la description ne dit pas</h2>
+<p>Ni taille de grille, ni liste de pièces, ni commandes, ni chronomètre. Si vous avez déjà joué à un puzzle de blocs, vous reconnaîtrez la forme du jeu ; au-delà du placement et des lignes complétées, la description n’ajoute rien, et cette page ne comblera pas le vide à sa place.</p>
+<p>Cela vaut la peine d’être su avant d’ouvrir le jeu. Il y a peut-être un chronomètre, un aperçu de la pièce suivante ou une rotation, mais rien de tout cela n’est énoncé, donc rien n’en est promis ici.</p>
+<h2 class="sec">Ce qu’il annonce</h2>
+<p>Des graphismes améliorés, des versions variées, et le fait d’être plus qu’un puzzle ordinaire : une expérience stratégique plutôt qu’un jeu simple. Ce sont les mots de l’éditeur sur son propre jeu, et aucune page ne peut les vérifier. La première minute vous en dira plus que l’annonce.</p>
+<h2 class="sec">Sur téléphone</h2>
+<p>Conçu en portrait et déclaré pour téléphone comme pour ordinateur : le plateau tient sur un écran de téléphone sans qu’on tourne l’appareil.</p>
+<h2 class="sec">Ce que ça vous coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement, sans compte et sans paiement. Il s’ouvre dans la page où vous êtes déjà.</p>
+==FAQ
+<details><summary>Comment joue-t-on à TenTrix Blast ?</summary><p>Vous remplissez une grille avec les formes qu’on vous donne, vous les placez pour compléter des lignes, et vous marquez des points sur les lignes complétées.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. L’éditeur le conçoit en portrait et le déclare pour téléphone comme pour ordinateur.</p></details>
+<details><summary>Comment marque-t-on des points ?</summary><p>En complétant des lignes. Vous remplissez une grille avec les formes données, et c’est la ligne complétée qui rapporte.</p></details>
+<details><summary>Qu’est-ce qui en fait plus qu’un puzzle ordinaire ?</summary><p>L’éditeur affirme que placer les formes avec discernement en fait une expérience stratégique, pas un simple puzzle.</p></details>
+<details><summary>En existe-t-il plusieurs versions ?</summary><p>L’éditeur évoque des versions variées et des graphismes améliorés, sans dire lesquelles.</p></details>
+<details><summary>Le jeu est-il chronométré ?</summary><p>L’éditeur ne décrit aucun chronomètre. Ce qu’il met en avant, c’est placer les formes et compléter des lignes.</p></details>

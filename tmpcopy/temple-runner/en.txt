@@ -1,0 +1,26 @@
+==TITLE
+Temple Runner - Play Temple Runner Free Online
+==DESC
+A classic endless runner: the running is automatic, the avoiding is not. Move, jump and slide for coins, and one wrong move sends you back to the start.
+==LEDE
+Coins to collect, obstacles to read and a pace that climbs: the game runs itself, you do the rest.
+==ALT
+temple runner
+==ARTICLE
+<h2 class="sec">What Temple Runner is</h2>
+<p>Temple Runner is an endless runner in the classic shape. You run as far and as fast as you can, the running happens by itself, and the game is therefore entirely about what you do around it.</p>
+<h2 class="sec">The moves</h2>
+<p>The left and right arrows move you across, up and down make you jump and slide. The publisher lists keyboard controls only. It marks the game for phones but does not describe the touch controls, so the first minute on a phone is spent finding them rather than following instructions.</p>
+<h2 class="sec">The coins</h2>
+<p>Coins are the one thing on the track you move towards instead of away from. The description says you collect them and says nothing about what they are for, so read them as part of the score until the game tells you otherwise.</p>
+<h2 class="sec">The pace</h2>
+<p>The longer a run goes on, the faster and more chaotic it gets. The publisher is as direct about failing as about speeding up: one wrong move and you smash into an obstacle and have to start over. A run is a single unbroken line, not an accumulation.</p>
+<h2 class="sec">What it costs you</h2>
+<p>Free in the browser, with nothing to install. It is built portrait and marked for phones and for desktop, so the same page works on either.</p>
+==FAQ
+<details><summary>How do you play Temple Runner?</summary><p>The running is automatic. You move left and right to avoid obstacles and collect coins, and you jump or slide when an obstacle needs it.</p></details>
+<details><summary>Do you need a keyboard?</summary><p>No. The publisher marks the game for phones, though it only describes the keyboard controls, so the touch controls are something you find rather than something you are told.</p></details>
+<details><summary>Does the character run on its own?</summary><p>Yes. The running happens automatically: you move the character left and right, and jump or slide when an obstacle calls for it.</p></details>
+<details><summary>What happens if you hit an obstacle?</summary><p>You smash into it and start over. The publisher puts it plainly: one wrong move and you begin again.</p></details>
+<details><summary>Do you collect anything as you run?</summary><p>Coins. Collecting them is one of the two things the description gives you to do while dodging.</p></details>
+<details><summary>Does it get harder?</summary><p>Yes. The longer a run goes on, the faster and more chaotic it gets.</p></details>

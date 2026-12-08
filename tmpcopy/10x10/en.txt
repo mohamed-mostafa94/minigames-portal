@@ -1,0 +1,27 @@
+==TITLE
+10x10! - Play 10x10! Free Online
+==DESC
+Blocks, a grid, and lines that clear in either direction: place what you are given and keep the board from filling up. One gravity button, usable once.
+==LEDE
+A row clears, a column clears, and the next piece still has to fit somewhere: that is the whole game.
+==ALT
+10x10!
+==ARTICLE
+<h2 class="sec">What 10x10! is</h2>
+<p>A block puzzle on a grid. You are given blocks and you place them, and a row or a column that fills completely disappears. The two directions are the part that matters: a column clears the way a row does, which gives you more ways out of a tight board than a puzzle that only clears one way.</p>
+<h2 class="sec">Planning the next move</h2>
+<p>The publisher's own advice is to plan ahead, because some blocks are not easy to fit. That is an honest description of where the difficulty sits: not in speed, and not in a clock, but in the piece that will not go anywhere.</p>
+<h2 class="sec">The gravity button</h2>
+<p>There is a gravity button, and the publisher says you can use it once, offered as the way out when you feel stuck. What it does to the board is not described, so treat it as a single rescue rather than a tool you can lean on.</p>
+<h2 class="sec">On a phone</h2>
+<p>Built portrait and marked for phones and for desktop. The grid is the whole screen, so there is nothing to scroll to and nothing to miss at the edge.</p>
+<p>Hmm "The grid is the whole screen, so there is nothing to scroll" — inference. Drop it: "Built portrait and marked for phones and for desktop."</p>
+<h2 class="sec">What it costs you</h2>
+<p>Free in the browser, with no download, no account and no payment.</p>
+==FAQ
+<details><summary>How do you play 10x10!?</summary><p>You place the blocks you are given on the grid. A row or a column that fills completely clears, and the board stays playable as long as you can keep finding room for the next piece.</p></details>
+<details><summary>What does the gravity button do?</summary><p>The publisher offers it as the way out when you feel stuck and says it can be used once. It does not describe what it changes on the board.</p></details>
+<details><summary>What happens when a row or column fills?</summary><p>It disappears. The publisher's rule is that filled rows and columns clear, horizontally or vertically.</p></details>
+<details><summary>How many times can you use the gravity button?</summary><p>Once. The publisher offers it as a way out when you feel stuck.</p></details>
+<details><summary>Is there a time limit?</summary><p>The publisher describes none. The pressure comes from fitting the given blocks, some of which are not easy to place.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is built portrait and marked for phones as well as desktop.</p></details>

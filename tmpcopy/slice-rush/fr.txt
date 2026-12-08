@@ -1,0 +1,28 @@
+==TITLE
+Slice Rush : trancher au sabre, jeu de réflexes
+==DESC
+Un sabre virtuel, des ingrédients en mouvement et un test de réflexes : tranchez à chaque manche, marquez le plus possible, évitez les pièges explosifs.
+==LEDE
+Un sabre dans des ingrédients qui volent. Continuez à trancher, à marquer, et ne coupez pas les bombes.
+==ALT
+slice rush
+==ARTICLE
+<h2 class="sec">Ce qu’est Slice Rush</h2>
+<p>Un jeu de découpe avec un sabre virtuel. Vous tranchez une série d’ingrédients en mouvement, et l’éditeur le présente comme un test de vitesse et de précision pour ceux qui pensent vite.</p>
+<h2 class="sec">Comment se déroule une manche</h2>
+<p>Chaque manche apporte de nouveaux défis. Trancher est à la fois la façon d’avancer et celle de marquer : continuez à couper pour progresser et pousser le score aussi haut que possible.</p>
+<h2 class="sec">Les bombes</h2>
+<p>Des pièges explosifs sont mêlés aux ingrédients. L’éditeur conseille de les éviter et les qualifie de sournois : le danger n’est pas toujours là où on l’attend.</p>
+<h2 class="sec">Vitesse et précision</h2>
+<p>Les deux sont demandées. Le jeu exige des réflexes rapides et des coupes nettes, et l’éditeur le décrit comme un jeu nerveux plutôt que lent.</p>
+<h2 class="sec">Ce que la description laisse de côté</h2>
+<p>Pas de liste d’ingrédients, pas de nombre de manches, pas de barème. Le texte couvre le sabre, les ingrédients en mouvement, les manches, le score et les bombes, et s’arrête là.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>En paysage, déclaré pour téléphone et ordinateur, joué dans le navigateur.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Slice Rush ?</summary><p>Maniez le sabre virtuel et tranchez les ingrédients en mouvement. Trancher fait avancer la manche et monter le score.</p></details>
+<details><summary>Que sont les bombes ?</summary><p>Des pièges explosifs mêlés aux ingrédients. La consigne de l’éditeur est de les éviter pendant que vous tranchez.</p></details>
+<details><summary>Le jeu devient-il plus dur ?</summary><p>Chaque manche apporte de nouveaux défis, et le jeu teste la vitesse et la précision tout du long.</p></details>
+<details><summary>Comment marque-t-on ?</summary><p>En tranchant. L’objectif annoncé est de continuer à trancher et de marquer le plus possible.</p></details>
+<details><summary>Qu’est-ce qu’une manche ?</summary><p>Un tour de jeu avec ses propres défis. L’éditeur dit que chaque manche en apporte de nouveaux, sans les détailler.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est conçu en paysage et déclaré pour téléphone comme pour ordinateur.</p></details>

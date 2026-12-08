@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Rebuild the whole site and then re-apply every page-level correction.
+
+b2.py regenerates each page from the B2 template plus catalogue.json, so it wipes
+every correction that was ever applied to a rendered page by an exact-string pass.
+Those corrections are the reviewer's fixes, and they must be a build step, not a
+one-off repair: this script is that step.
+
+    python3 tools/gen/rebuild.py            # b2, then every fix in creation order
+    python3 tools/gen/rebuild.py --list     # print the step list, run nothing
+
+Running it twice in a row must leave the tree unchanged: that is the proof that a
+rebuild no longer drops the corrections.
+"""
+import subprocess, sys, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+STEPS = [
+    "b2.py",
+    # Structural corrections. Each of these is safe to run on every build: it finds
+    # its rule and rewrites it, or reports it is already there.
+    "fix_nextup.py",
+    "fix_expand.py",
+    "fix_fit.py",
+    "fix_search.py",
+    "fix_expand_height.py",
+    "fix_grid_narrow.py",
+    "expand_lean_pages.py",
+    "fix_close_btn.py",
+    "fix_fs_frame.py",
+    "clip_stage.py",
+    "fix_reopen.py",
+    "fix_tile_names.py",
+    "fix_expand_back.py",
+    "fix_poster_fit.py",
+    "fix_family_friendly.py",
+    "fix_footer_tail.py",
+    "fix_home_h1.py",
+]
+# Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
+# fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
+# old wording no longer exists anywhere b2 writes (b2's own text fixes carry the
+# corrected sentences), so they refuse rather than run. They stay in git as history.
+
+def main():
+    if "--list" in sys.argv:
+        print("\n".join(STEPS))
+        return
+    for name in STEPS:
+        r = subprocess.run([sys.executable, str(ROOT / "tools" / "gen" / name)],
+                           capture_output=True, text=True, cwd=str(ROOT))
+        tail = [l for l in (r.stdout or "").strip().splitlines() if l.strip()]
+        last = tail[-1] if tail else ""
+        if r.returncode != 0:
+            print("%-26s FAILED rc=%d" % (name, r.returncode))
+            print((r.stderr or r.stdout)[-1500:])
+            raise SystemExit(1)
+        print("%-26s ok  %s" % (name, last[:110]))
+
+if __name__ == "__main__":
+    main()

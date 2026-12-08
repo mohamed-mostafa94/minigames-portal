@@ -1,0 +1,26 @@
+==TITLE
+Jouez à Hex FRVR gratuitement en ligne
+==DESC
+Glissez des blocs sur le plateau, construisez des lignes dans trois directions et effacez-en plusieurs d’un coup pour un bonus. Par Chris Benjaminsen.
+==LEDE
+Trois directions pour bâtir une ligne, et un bonus pour en effacer plusieurs d’un coup : la troisième est celle à surveiller.
+==ALT
+hex frvr
+==ARTICLE
+<h2 class="sec">Ce qu’est Hex FRVR</h2>
+<p>Un puzzle de blocs bâti sur le glisser-déposer. On glisse des blocs sur l’écran, on complète des lignes, et une ligne pleine est détruite. L’éditeur le résume comme facile à comprendre et plaisant à maîtriser, ce qui est la bonne paire de promesses pour un puzzle de ce genre.</p>
+<h2 class="sec">Les trois directions</h2>
+<p>Les lignes s’effacent dans n’importe laquelle des trois directions principales. C’est la règle autour de laquelle tout tourne : ici une ligne n’est pas seulement une rangée en travers du plateau, et la construire demande un instant de plus que dans un puzzle à deux directions.</p>
+<h2 class="sec">Les combos</h2>
+<p>Détruire plusieurs lignes en même temps donne des bonus de combo. L’éditeur ne dit pas comment le bonus est calculé : prenez-le comme une récompense pour l’effacement multiple, pas comme un multiplicateur documenté.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>Conçu en paysage et déclaré pour téléphone comme pour ordinateur. Glisser un bloc est un geste tactile naturel, ce qui vaut la peine d’être su si vous hésitez sur l’appareil.</p>
+<h2 class="sec">Ce que ça vous coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement, sans compte et sans paiement.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Hex FRVR ?</summary><p>Vous glissez des blocs sur le plateau et complétez des lignes pour les détruire, dans l’une des trois directions principales. Effacer plusieurs lignes d’un coup rapporte un bonus de combo.</p></details>
+<details><summary>Qui l’a fait ?</summary><p>Chris Benjaminsen.</p></details>
+<details><summary>Dans combien de directions vont les lignes ?</summary><p>Trois, les directions principales d’une grille hexagonale. Une ligne complète dans l’une d’elles est détruite.</p></details>
+<details><summary>Comment obtient-on les bonus de combo ?</summary><p>En détruisant plusieurs lignes en même temps. L’éditeur qualifie ces bonus de spectaculaires et les lie aux effacements simultanés.</p></details>
+<details><summary>Comment place-t-on une pièce ?</summary><p>En la faisant glisser sur le plateau et en la déposant.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est conçu en paysage et déclaré pour téléphone comme pour ordinateur.</p></details>

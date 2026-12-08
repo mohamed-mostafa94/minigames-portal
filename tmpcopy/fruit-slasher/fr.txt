@@ -1,0 +1,26 @@
+==TITLE
+Fruit Slasher : couper des fruits en 3D
+==DESC
+Touchez l’écran et coupez les fruits avec des armes tribales en 3D, en marquant des points qui deviennent des boissons fruitées. La description s’arrête là.
+==LEDE
+Une touche, une lame, un fruit en 3D. Coupez et marquez ; le reste, la description vous le laisse.
+==ALT
+fruit slasher
+==ARTICLE
+<h2 class="sec">Ce qu’est Fruit Slasher</h2>
+<p>Un jeu de découpe en 3D. Les fruits se coupent avec des armes tribales, et le cadre de l’éditeur est simple : touchez l’écran et coupez.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Touchez l’écran du doigt et coupez le fruit. C’est tout ce que la description dit des commandes.</p>
+<h2 class="sec">Score et boissons</h2>
+<p>Couper rapporte des points, et l’éditeur lie le score à la préparation de boissons fruitées. Il ne dit pas ce que font ces boissons ni comment elles sont servies.</p>
+<h2 class="sec">Ce que la description laisse de côté</h2>
+<p>Pas de nombre de niveaux, pas de liste d’armes, pas de règles de temps, et aucune mention de bombes ou d’autres dangers. La fiche est courte et la page reste courte avec elle.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>En paysage, déclaré pour téléphone et ordinateur, joué dans le navigateur.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Fruit Slasher ?</summary><p>Touchez l’écran pour couper le fruit. L’éditeur ne décrit aucune autre commande.</p></details>
+<details><summary>Est-ce vraiment de la 3D ?</summary><p>Oui. L’éditeur parle d’un jeu de découpe en 3D et décrit des fruits coupés en 3D.</p></details>
+<details><summary>Quelles sont les armes ?</summary><p>Des armes tribales. L’éditeur les nomme comme un ensemble sans les détailler.</p></details>
+<details><summary>Sur quoi marque-t-on ?</summary><p>En coupant des fruits. L’éditeur lie un score élevé à la préparation de boissons fruitées, sans décrire leur effet.</p></details>
+<details><summary>Y a-t-il des niveaux ?</summary><p>La description n’en mentionne aucun : ni nombre de niveaux, ni objectif de manche, ni chronomètre.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est conçu en paysage et déclaré pour téléphone comme pour ordinateur.</p></details>
