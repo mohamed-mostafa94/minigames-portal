@@ -46,6 +46,9 @@ STEPS = [
     # The tag pages copy the shell of the shelf they sit beside, so they are built last:
     # every footer and header correction above is already in the page they read.
     "build_tag.py",
+    # Last of all: the cards section was deleted by instruction and has come back twice,
+    # so a build that reintroduces it fails here instead of shipping.
+    "guard_cards.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
