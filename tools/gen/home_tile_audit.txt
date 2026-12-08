@@ -4,9 +4,9 @@
 done  combat-landing
 done  boxing-stars
 clear cat-clicker stickman-street-fighting stickman-archero-fight
-cand  boxing-hero-punch-champions
-cand  basketball-stars
-cand  bomber-friends
+done  boxing-hero-punch-champions
+done  basketball-stars
+done  bomber-friends
 cand  fractal-combat-x
 cand  ww2-call-of-sniper
 cand  yenemy-io
