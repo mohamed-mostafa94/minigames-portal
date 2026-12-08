@@ -1,0 +1,26 @@
+==TITLE
+Jelly Mash - puzzle de gelées à taper, gratuit
+==DESC
+Un plateau de gelées souriantes en six couleurs, et un seul geste : tapez un groupe connecté de la même couleur et tout le groupe disparaît. Les gros groupes font monter le multiplicateur.
+==LEDE
+Un plateau de gelées souriantes en six couleurs, et un seul geste : tapez un groupe connecté de la même couleur et tout le groupe disparaît. Les gros groupes font monter le multiplicateur.
+==ALT
+jelly mash
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un puzzle où l'on tape pour vider. Huit colonnes de gelées souriantes en six couleurs remplissent le plateau, avec le score en haut, un compteur d'objectif à côté et un badge multiplicateur qui change en cours de partie. Un bac court le long du bas de l'écran.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Tapez une gelée qui touche une autre de la même couleur : le groupe connecté disparaît d'un coup. Les gelées au-dessus descendent et le plateau se remplit par le haut, donc chaque bonne tape réorganise tout ce qui est dessous. Deux tapes qui vident beaucoup valent mieux que beaucoup de tapes qui vident peu : c'est toute la compétence du jeu.</p>
+<h2 class="sec">Le multiplicateur</h2>
+<p>Le badge de la barre du haut indique ce que vaudra votre prochaine prise. Il baisse quand le plateau se remplit et remonte quand vous videz un gros groupe : la partie consiste à le tenir haut plutôt qu'à survivre.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Lumineux et sympathique : chaque gelée a sa couleur et son visage, sur un plateau bleu avec un arc-en-ciel, des nuages et des collines vertes derrière. Les couleurs se distinguent facilement, ce qui compte quand on cherche un groupe vite.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Une tape au doigt ou un clic à la souris, sans glisser et sans clavier. Le jeu est vertical et remplit un écran de téléphone 390x844 de bord à bord. La page de l'éditeur affiche une note de 7.4 sur 46 votes.</p>
+==FAQ
+<details><summary>Comment vider les gelées ?</summary><p>Tapez une gelée qui touche une autre de la même couleur : tout le groupe connecté disparaît.</p></details>
+<details><summary>À quoi sert le badge en haut ?</summary><p>C'est le multiplicateur : il indique ce que vaudra votre prochaine prise et change avec le plateau.</p></details>
+<details><summary>Les gelées tombent-elles ?</summary><p>Oui. Les trous se remplissent par le haut, donc chaque tape change le plateau en dessous.</p></details>
+<details><summary>Y a-t-il une meilleure façon de marquer ?</summary><p>Videz le plus gros groupe possible plutôt que de petites paires ; l'astuce de l'éditeur dit la même chose.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Oui, il remplit un écran 390x844 et le contrôle tient en une tape.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>

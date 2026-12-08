@@ -1,0 +1,26 @@
+==TITLE
+Jelly Mash - free online tap-to-clear jelly puzzle
+==DESC
+A board of grinning jellies in six colours, and one move: tap a connected group of the same colour and the whole group goes. Clear bigger groups to push the multiplier higher.
+==LEDE
+A board of grinning jellies in six colours, and one move: tap a connected group of the same colour and the whole group goes. Clear bigger groups to push the multiplier higher.
+==ALT
+jelly mash
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A tap-to-clear puzzle. Eight columns of grinning jellies in six colours fill the board, with your score at the top, a goal counter beside it and a multiplier badge that changes as you play. There is a tray along the bottom of the screen.</p>
+<h2 class="sec">How you play</h2>
+<p>Tap any jelly that touches another of the same colour and the connected group clears at once. The jellies above drop down and the board refills from the top, so a good tap rearranges everything under it. Two taps that clear a lot beat many taps that clear a few, which is the whole skill of the game.</p>
+<h2 class="sec">The multiplier</h2>
+<p>The badge in the top bar shows what your next clear is worth. It falls as the board fills and climbs when you clear a large group, so the run is about holding it up rather than surviving.</p>
+<h2 class="sec">How it looks</h2>
+<p>Bright and friendly: each jelly has its own colour and its own face, on a blue board with a rainbow, clouds and green hills behind it. The colours are easy to tell apart, which matters when you are hunting for a group at speed.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>One tap with a finger or a click with a mouse, no dragging and no keyboard. It is a portrait game and it fills a 390x844 phone screen edge to edge. The publisher's page shows a rating of 7.4 from 46 votes.</p>
+==FAQ
+<details><summary>How do I clear jellies?</summary><p>Tap a jelly that touches another of the same colour. The whole connected group clears.</p></details>
+<details><summary>What does the badge at the top do?</summary><p>It is your multiplier: it shows what your next clear is worth and changes as the board fills and empties.</p></details>
+<details><summary>Do the jellies fall?</summary><p>Yes. Cleared gaps fill from above, so every tap changes the board underneath it.</p></details>
+<details><summary>Is there a best way to score?</summary><p>Clear the biggest group you can find rather than tapping small pairs; the publisher's own tip is the same.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, it fills a 390x844 screen and the control is a single tap.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "arcade": 28,
-  "puzzle": 77,
+  "puzzle": 78,
   "racing": 8,
   "sports": 17,
   "two-player": 2,
   "action": 18,
   "shooting": 8,
   "strategy": 4,
-  "all": 162
+  "all": 163
  },
  "games": [
   {
@@ -3504,6 +3504,24 @@
     "en": "Tiny Boxes",
     "ar": "Tiny Boxes",
     "fr": "Tiny Boxes"
+   }
+  },
+  {
+   "slug": "jelly-mash",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Jelly Mash - free online tap-to-clear jelly puzzle",
+    "ar": "Jelly Mash - لغز تفريغ الهلام بلمسة، مجاني",
+    "fr": "Jelly Mash - puzzle de gelées à taper, gratuit"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Jelly Mash",
+    "ar": "Jelly Mash",
+    "fr": "Jelly Mash"
    }
   }
  ]
