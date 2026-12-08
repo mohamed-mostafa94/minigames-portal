@@ -616,7 +616,7 @@ def build_home(lang):
     t = T[lang]
     out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
     out.append(head_common(lang, "home"))
-    out.append(h1.replace('class="pageh1"', 'class="b2-ph1"'))
+    out.append(h1.replace('class="pageh1"', 'class="b2-ph1 b2-ph1v"'))
     out.append(chips(lang, "all"))
     out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p><a href="%s">%s</a></div>'
                % (COUNTS["all"], t["games"], t["install"],
