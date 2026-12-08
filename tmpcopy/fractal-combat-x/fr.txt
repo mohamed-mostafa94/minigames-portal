@@ -1,0 +1,32 @@
+==TITLE
+Fractal Combat X : combat aérien au-dessus d'une planète
+==DESC
+Des flèches vertes pour les cibles, des flèches rouges pour les missiles qui arrivent, et un avion dans la boutique que vous ne pouvez pas encore payer.
+==LEDE
+Des flèches vertes pour les cibles, des flèches rouges pour les missiles qui arrivent, et un avion dans la boutique que vous ne pouvez pas encore payer.
+==ALT
+fractal combat x
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Fractal Combat X est un jeu de combat aérien 3D situé au-dessus d'une autre planète, où l'on pilote des avions pour une force futuriste dans des ciels inconnus. L'éditeur est prudent sur la vitesse : le jeu, dit-il, réduit un peu le rythme par rapport aux avions les plus rapides pour que le joueur puisse encaisser cette puissance. C'est une description juste de ce qu'on obtient : un jeu de vol rapide mais lisible, pas une simulation.</p>
+<h2 class="sec">Comment se déroule une mission</h2>
+<p>Il s'agit d'abattre des cibles, et le jeu les signale de deux façons. Une cible hors du champ est marquée par des flèches vertes au bord du réticule, qui indiquent où tourner. Une cible en vue reçoit un marqueur vert. On la garde dans le viseur jusqu'à confirmation de l'accrochage, puis on tire un missile. Les tirs adverses fonctionnent à l'envers : quand un missile ennemi est hors écran, une flèche rouge dit d'où il vient. Trop de dégâts et vous êtes abattu, la mission recommence.</p>
+<h2 class="sec">Le clavier plutôt que la souris</h2>
+<p>Le jeu accepte la souris ou le clavier, et l'éditeur recommande le clavier parce que l'interface à l'écran devient encombrante. Cela vaut la peine d'être su avant le premier vol, parce que cela décide si les cinq premières minutes paraissent maladroites ou naturelles. Le schéma est court : W ou flèche haut pour monter, S ou bas pour descendre, A et D pour diriger, et l'espace pour tirer. Une option d'inversion existe pour les touches de montée et de descente, mentionnée dans la liste des commandes.</p>
+<h2 class="sec">Crédits, avions et cinq améliorations</h2>
+<p>Les missions paient des crédits, dépensés dans le hall. Deux choses à acheter. D'abord des avions dans la boutique, chacun avec ses forces et ses faiblesses : un achat change de caractère plus qu'il n'améliore. Ensuite des améliorations pour l'avion qu'on pilote, et l'éditeur en liste cinq : moteur pour la vitesse, missiles pour la puissance, contrôle pour la maniabilité, blindage pour la défense, et électronique pour la capacité. Cette dernière s'oublie facilement et vaut la peine d'être retenue, car c'est la capacité qui permet de continuer à tirer.</p>
+<h2 class="sec">Trois façons de choisir une mission</h2>
+<p>L'histoire et le jeu rapide sont toujours ouverts, et l'éditeur les décrit comme le moyen de commencer et de gagner des crédits vite. Les missions quotidiennes sont la troisième voie, et ce sont elles qui ont des conditions : elles tournent, et elles exigent un certain type d'avion avec certaines améliorations avant de vous laisser entrer. La liste quotidienne est donc un objectif vers lequel construire, pas un menu à parcourir.</p>
+<h2 class="sec">Voler pour ne pas se faire abattre</h2>
+<p>Les conseils de l'éditeur sont plus précis qu'à l'ordinaire, et ils font la différence entre une partie courte et une longue. Ne perdez pas votre cible de vue, car le pilote qui la perd perd la mission. Volez selon des trajectoires variées pour qu'un missile ne puisse pas vous suivre en ligne droite. Essayez de garder plusieurs cibles à l'écran. Et quand un missile approche, piquez. Rien de tout cela n'exige un joystick ou une main sûre : c'est un jeu de lecture de flèches et de sang-froid.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le développeur est OYK Games. Le jeu tourne dans le navigateur sur ordinateur et téléphone, en paysage, et il existe sur Android ; l'éditeur note qu'une version iOS est fournie par une autre société, NEWTYPE K.K. La page ne liste que l'anglais. Il est sorti en octobre 2020 et a été mis à jour en avril 2025. La note est de 8,8 sur environ 22 000 votes, l'un des plus gros échantillons du site.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut du combat aérien rapide sans simulation lourde, et qui aime bâtir son avion sur plusieurs missions. Pas à qui cherche une simulation avec procédures de décollage, ni une histoire profonde. La page décrit des missions, des crédits et des améliorations : c'est ce qu'on reçoit.</p>
+==FAQ
+<details><summary>Quelles sont les commandes ?</summary><p>W ou haut pour monter, S ou bas pour descendre, A et D pour diriger, l'espace pour tirer. L'éditeur recommande le clavier plutôt que la souris.</p></details>
+<details><summary>Comment savoir où sont les cibles ?</summary><p>Les flèches vertes autour du réticule indiquent les cibles hors écran, et un marqueur vert montre celle qui est en vue. Accrochez avant de tirer.</p></details>
+<details><summary>Comment savoir qu'un missile arrive ?</summary><p>Une flèche rouge apparaît quand un missile ennemi est hors écran. L'éditeur conseille de piquer quand il approche.</p></details>
+<details><summary>À quoi servent les crédits ?</summary><p>À des avions dans la boutique, chacun avec ses forces et ses faiblesses, et à cinq améliorations : moteur, missiles, contrôle, blindage et électronique.</p></details>
+<details><summary>Quelle différence entre les types de mission ?</summary><p>L'histoire et le jeu rapide sont toujours ouverts. Les missions quotidiennes tournent et exigent un avion précis avec certaines améliorations.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>L'éditeur liste le navigateur sur ordinateur et téléphone, et signale que la version iOS est fournie par une autre société.</p></details>

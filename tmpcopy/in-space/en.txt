@@ -1,0 +1,32 @@
+==TITLE
+In Space - A Soldier Against the Bug Swarm
+==DESC
+One soldier, a metal floor, and bugs arriving from every direction: a top-down survival shooter where every level you gain is a choice to make quickly.
+==LEDE
+One soldier, a metal floor, and bugs arriving from every direction. A top-down survival shooter where every level you gain is a choice you have to make quickly.
+==ALT
+in space
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>In Space is a 2D top-down survival shooter about a soldier who has arrived in space and found the place full of alien bugs. The publisher calls it a survivors-like, and that is accurate: you are alone against a swarm that never stops, you get stronger as you kill, and the run ends when your health does. You are trained, you have armour and future weapons, and none of that makes charging into the middle of them a good idea.</p>
+<h2 class="sec">The run, start to finish</h2>
+<p>You spawn in the middle of a metal area and the bugs come in from all sides, homing on your position. You move and you fire while you have ammunition, and when it runs out you need a few moments to reload, which is the worst few moments of the run. Kill enough and you level up, and each level gives you one upgrade to choose from. Health and experience sit in the top left, and the levels of your upgrades run across the top of the screen, so the state of your run is always visible.</p>
+<h2 class="sec">Upgrades, gems and the suit</h2>
+<p>The upgrades you pick during a run are temporary by nature, because the run is. The permanent side is the gems: you collect them, and you spend them in the shop on your suit before you start a new run. That is the structure of the genre, and it is worth knowing before your first death, because a failed run that collected gems was not wasted.</p>
+<h2 class="sec">Three habits that keep a run alive</h2>
+<p>The publisher's tips are specific and they are the difference between two minutes and ten. Keep moving, always. Try to keep the bugs coming at you from one direction rather than letting them surround you. And improve your weapon early, because a swarm absorbs shots and a weak weapon disappears into it. There is a fourth, smaller one: the crates you break open for health respawn slowly, so do not treat them as an unlimited supply.</p>
+<h2 class="sec">What the game does with time</h2>
+<p>As a run goes on, the bugs get bigger and more dangerous. Nothing tells you when the change is coming, which is the pressure the genre runs on: the longer you last, the less the same tactics work. The publisher's own framing is that you can get stronger but so will the bugs.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>The developer is PitiGameDev, it is built in Construct 3, and it runs in the browser on desktop and mobile, in landscape, and on Android. The page lists English only. The rating is 8.8 from around 740 votes. On the date there is a small disagreement inside the page itself: the game details say January 2023, while the FAQ says it was released in December 2022. Either way it has been out for years, and the FAQ notes that the Steam version is listed as Early Access, which suggests more content is planned rather than finished.</p>
+<h2 class="sec">The reload is the whole danger</h2>
+<p>Ammunition is the only clock that matters in a run. While you are firing, you are safe enough; the moment the weapon empties you have a few seconds where the swarm keeps coming and you cannot answer it. Good players do not reload in the middle of a group, they back off first and reload on the way out. If you take one habit from this page, take that one.</p>
+<h2 class="sec">What a good run looks like</h2>
+<p>A good run is not the one where you kill the most. It is the one where you keep a lane open, upgrade the weapon before the swarm thickens, and come out with gems in your pocket even if you die. The score you leave with is the suit you start the next run in.</p>
+==FAQ
+<details><summary>What kind of game is it?</summary><p>A 2D top-down survival shooter. You fight a growing swarm of alien bugs alone, and the run ends when your health does.</p></details>
+<details><summary>What are the controls?</summary><p>The cursor aims, the left mouse button fires, and W, A, S and D or the arrow keys move.</p></details>
+<details><summary>How do I get stronger?</summary><p>Two ways. Killing enough bugs levels you up and you pick one upgrade, and gems you collect buy permanent suit upgrades in the shop before a new run.</p></details>
+<details><summary>What are the best tips?</summary><p>Keep moving, keep the swarm coming from one direction, and upgrade your weapon early. Crates give health but respawn slowly.</p></details>
+<details><summary>What happens when I run out of ammo?</summary><p>You reload, which takes a few moments. It is the most dangerous part of a run.</p></details>
+<details><summary>When was it released?</summary><p>The page says January 2023 in its details and December 2022 in its FAQ. It has been out for years either way.</p></details>

@@ -1,0 +1,32 @@
+==TITLE
+Counter Stickman - Stickman Battles in 3D Arenas
+==DESC
+Stick figures with real weapons, arenas that do not forgive a slow reflex, and a level ladder that gets sharper as you climb it, one mission at a time.
+==LEDE
+Stick figures with real weapons, arenas that do not forgive a slow reflex, and a level ladder that gets sharper as you climb it.
+==ALT
+counter stickman
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Counter Stickman, listed on its page as Battle Simulator - Counter Stickman, is a 3D arena shooter with stick figures for soldiers. The publisher describes commanding stickmen in battles, using different weapons and strategies to defeat opponents in dynamic arenas. As levels progress, it says, the game demands sharper tactics and quicker reflexes, and every decision shapes how an encounter ends.</p>
+<h2 class="sec">One fighter or a squad</h2>
+<p>The description talks about commanding stickmen, plural, which sounds like a squad you move around a battlefield. The how-to describes something narrower: navigate with the left joystick, aim and fire with the right. That is the control scheme of a single fighter, not of a group of them. The page never settles the question, so treat the honest answer as unknown. What the page does establish is that you fight in person, with a weapon in your hands and a stick to aim it with.</p>
+<h2 class="sec">What each level asks</h2>
+<p>Three things, according to the publisher, and they are all about position rather than speed. Each level requires strategic movement, precise shooting, and the use of cover. It also asks you to surprise your foes, and to pay attention to the environment for the best results. Read together, that is a game that rewards arriving from an angle the enemy has not covered, rather than one that rewards running into the open and firing first.</p>
+<h2 class="sec">What it looks like when you open it</h2>
+<p>The game opens on its own Mission 1 arena, with a weapon ladder and a live score on the screen. That is worth knowing because it tells you the shape of the session before you commit: you start in a numbered mission rather than a menu, the weapons are presented as a ladder you climb, and the score is visible while you fight. If you were expecting a long tutorial, this is not that.</p>
+<h2 class="sec">The difficulty ramp</h2>
+<p>The publisher is explicit that the ramp exists. Levels get harder, and the way they get harder is by asking for sharper tactics and quicker reflexes at the same time. That is a specific kind of difficulty: not more enemies, but less time to think about them. If you find the first levels slow, the game's own description says the pace changes.</p>
+<h2 class="sec">What the page leaves out</h2>
+<p>It does not name the developer, it does not list languages, it does not say whether the game is free or carries ads, and it does not describe a story or say how many levels there are. It also does not say whether the opponents in the arena are driven by the computer or by other players, which is the question a reader will ask first. This article will not guess at any of it.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>It runs on Unity in the browser, in landscape, on desktop and mobile. It came out in November 2020 and was last updated in April 2025, which is a long run for a browser game. The rating shown on the page is 8.8 from around 9,300 votes, one of the larger samples in this catalogue.</p>
+<h2 class="sec">The mission ladder</h2>
+<p>Starting on Mission 1 rather than in a lobby tells you how the game expects to be played: as a series of short, numbered fights, each a little less forgiving than the last. The weapon ladder on the same screen is the other half of that. You are meant to feel the difference between the weapon you have and the one above it, which is what turns a set of arenas into something you keep returning to.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>The publisher describes a left joystick to navigate and a right side to aim and fire, which reads as touch controls for a single fighter.</p></details>
+<details><summary>Do I control one stickman or a squad?</summary><p>The page does not settle it. The description says command stickmen, the how-to describes one fighter's controls.</p></details>
+<details><summary>How does the difficulty change?</summary><p>The publisher says levels demand sharper tactics and quicker reflexes as they progress.</p></details>
+<details><summary>What helps most in a level?</summary><p>Strategic movement, precise shooting, using cover, and surprising your enemies. The publisher also says to watch the environment.</p></details>
+<details><summary>Is it free?</summary><p>The page does not say. It lists no price, no ads and no purchases.</p></details>
+<details><summary>Who made it, and in what languages?</summary><p>The page does not say, so this article does not guess.</p></details>

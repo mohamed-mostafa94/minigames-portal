@@ -1,0 +1,34 @@
+==TITLE
+Run Gun Robots : sauter, tirer, glisser
+==DESC
+Trois verbes, un niveau qui défile et plein de machines, et des pièces qui ne valent que si vous tenez assez longtemps pour les dépenser quelque part.
+==LEDE
+Trois verbes, un niveau qui défile et plein de machines, et des pièces qui ne valent que si vous tenez assez longtemps pour les dépenser.
+==ALT
+run gun robots
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Run Gun Robots est un jeu d'action à défilement latéral situé sur un champ de bataille robotique, et le résumé de l'éditeur est court : traverser les niveaux, tirer sur les ennemis mécaniques, éviter les pièges. Ce qu'il demande, ce sont des réflexes plutôt que de la planification. On est léger sur ses appuis, ou on n'est plus là.</p>
+<h2 class="sec">Trois verbes, trois façons de les tenir</h2>
+<p>Tout le répertoire tient en trois gestes : sauter, tirer, glisser. Ce sont eux qui font passer les obstacles d'un niveau, et l'éditeur liste trois façons de les commander : le tactile, le clavier, ou une manette. C'est large pour un jeu de navigateur, et cela veut dire que le même jeu se joue comme vos mains en ont l'habitude.</p>
+<h2 class="sec">Les pièces, et à quoi elles servent</h2>
+<p>Les ennemis vaincus laissent des pièces. Elles se dépensent en puissance de feu et en compétences, donc la partie ne consiste pas seulement à survivre au niveau devant soi, mais à ce que ce niveau rapporte pour le suivant. L'éditeur le formule simplement : récolter des pièces pour augmenter la puissance de feu et améliorer ses compétences, en restant léger sur ses appuis.</p>
+<h2 class="sec">Les deux compétences à travailler</h2>
+<p>De tout ce qu'elle pouvait mettre en avant, la page en a choisi deux. La première est le timing du saut, parce que c'est ainsi qu'on évite les pièges. La seconde est l'attaque enchaînée sur les ennemis, dont l'éditeur dit qu'elle rapporte des points bonus. Ni l'une ni l'autre n'est une technique secrète. Ce sont les deux choses qui séparent un joueur qui passe un niveau d'un joueur qui le passe avec quelque chose à montrer.</p>
+<h2 class="sec">Ce qu'on voit en démarrant</h2>
+<p>Le jeu s'ouvre sur un bouton de lecture, puis un écran de sélection de niveau, et choisir un niveau vous dépose dans un stage à défilement latéral où le personnage avance quand on pousse dans cette direction. Cela vaut la peine d'être su, parce que cela dit la forme de la session : des niveaux courts choisis dans une liste, et non une longue course unique. Si vous attendiez une histoire en ouverture, il n'y en a pas sur le chemin.</p>
+<h2 class="sec">Ce que la page omet</h2>
+<p>Elle ne nomme pas le développeur, ne liste pas les langues, ne dit pas si le jeu est gratuit ou s'il porte des publicités et des achats, et ne précise ni le nombre de niveaux ni l'histoire, s'il y en a une. Le dossier donne la boucle, les commandes, l'économie et deux compétences à travailler ; cet article ne remplit pas le reste avec des suppositions.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le jeu est fait sous Construct 3 et tourne dans le navigateur sur ordinateur et téléphone, en paysage. Il est sorti en août 2021 et sa dernière mise à jour est datée de septembre 2021 : il n'a pas changé depuis des années, ce qui vaut la peine d'être su avant de juger les visuels. La note affichée est de 8,6 sur environ 300 votes, un petit échantillon.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut un jeu rapide pour un moment libre, et qui aime refaire un niveau jusqu'à le passer. Pas à qui cherche une histoire, une longue progression ou des parties avec d'autres. La page ne promet rien de tel, inutile de l'attendre.</p>
+<h2 class="sec">Pourquoi le glissement compte le plus</h2>
+<p>Sauter est le geste qu'on apprend d'abord, et c'est celui que l'éditeur met en avant pour les pièges. Glisser est celui qui garde la vitesse pendant qu'un danger passe au-dessus de vous, et dans un niveau qui défile quoi qu'il arrive, garder sa vitesse revient à rester en vie. Si un passage vous tue toujours au même endroit, la réponse est souvent un saut là où il fallait glisser.</p>
+==FAQ
+<details><summary>Quelles sont les commandes ?</summary><p>Le tactile, le clavier ou une manette. Les gestes sont sauter, tirer et glisser.</p></details>
+<details><summary>Comment gagner des pièces ?</summary><p>En battant des ennemis. Les pièces vont dans la puissance de feu et les compétences.</p></details>
+<details><summary>Que travailler en premier ?</summary><p>Le timing du saut pour éviter les pièges, et les attaques enchaînées qui, selon l'éditeur, rapportent des points bonus.</p></details>
+<details><summary>Comment lancer une partie ?</summary><p>On appuie sur lecture, on choisit un niveau dans l'écran de sélection, et on arrive dans un stage à défilement latéral.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>La page ne le dit pas. Elle n'indique ni prix, ni publicités, ni achats.</p></details>
+<details><summary>Qui l'a fait, et en quelles langues ?</summary><p>La page ne le dit pas, et cet article ne devine pas.</p></details>

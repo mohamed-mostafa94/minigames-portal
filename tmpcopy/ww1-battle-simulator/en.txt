@@ -1,0 +1,32 @@
+==TITLE
+WW1 Battle Simulator - Deploy, Then Watch
+==DESC
+You do not fire a shot here: you buy soldiers, put them where you think they belong, and press play while the line does the rest, for better or worse.
+==LEDE
+You do not fire a shot in this one. You buy soldiers, put them where you think they belong, and press play while the line does the rest.
+==ALT
+ww1 battle simulator
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>WW1 Battle Simulator is a 3D isometric strategy game set in the second half of the First World War, played with the mouse. Where most games of the period put you inside one soldier, this one puts you above the battlefield with a budget. You choose units, place them on open ground, and then watch whether your plan was any good.</p>
+<h2 class="sec">Deploying a unit</h2>
+<p>Click a unit's icon with the left mouse button, move the cursor to an empty part of the battlefield, and click again to place it. Your money sits at the bottom centre of the screen, and the cost of each unit is printed under its icon, so the limit is not how many soldiers you want but how many you can pay for. When everything is placed, press Play.</p>
+<h2 class="sec">What happens after Play</h2>
+<p>Your units advance on their own and attack when they come into range. You do not steer them, and there is no second wave of orders: the battle is the result of the deployment you just made. If your soldiers fall before the enemy does, you retry the battle. That is the whole tension of the game, and it happens before the fighting starts rather than during it.</p>
+<h2 class="sec">Unit types, and why the mix matters</h2>
+<p>The publisher divides the roster by weapon. Units with pistols and rifles have the least health but the longest range, and some of them carry grenades. Units with shotguns and launchers have a shorter reach but take far more punishment and hit harder. A tank, if you can afford one, will run through a squad. Nothing here is balanced in a way that lets one type do everything, which is why the game is about the shape of the line rather than the strength of one soldier.</p>
+<h2 class="sec">Stars, and what a good win looks like</h2>
+<p>Each battle is scored on the same three things: win, win quickly, and win without losing many soldiers. The publisher's description of the target is the most stars with a quick victory and few casualties. That is a harder goal than survival, and it changes how you deploy. A line that grinds out a win after three minutes with half its men gone is a worse result than a line that breaks the enemy in one push.</p>
+<h2 class="sec">Building a line</h2>
+<p>The publisher's own advice is balance, and it is specific: once you have variety, put the tougher units in front and keep the long-range attackers behind them. If you can afford more than one tank, that is the shortest road to rolling a battle. The obvious mistake is spending everything on riflemen because their range looks good on paper, then watching them die at close quarters with nobody in front of them.</p>
+<h2 class="sec">Progression, money and unlocks</h2>
+<p>You start with a single unit type. Winning battles unlocks more, and both winning battles and killing enemy soldiers add to the money you have to spend in the next deployment. That makes the first few battles the ones that decide how quickly the game opens up for you.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>The developer is GO AWAY, it runs on Unity in the browser, in landscape, on desktop and mobile, and it also exists on Android. The page lists English only. It came out in August 2022 and was last updated in April 2025, and the rating shown is 8.8 from around 2,000 votes. The publisher's own FAQ says there is no online or local multiplayer, so this is a single-player game about beating a scripted army.</p>
+==FAQ
+<details><summary>Can I fight other players?</summary><p>No. The publisher's FAQ says this version has no online or local multiplayer.</p></details>
+<details><summary>Do I control the soldiers during the battle?</summary><p>No. You deploy them and press Play. They advance and attack on their own, and you cannot redirect them.</p></details>
+<details><summary>What decides my score?</summary><p>Winning, winning quickly, and finishing with few casualties. The publisher's target is the most stars with a quick victory and few casualties.</p></details>
+<details><summary>Which units should go in front?</summary><p>The tougher ones. The publisher advises putting shotgun and launcher units ahead and keeping rifle and pistol units behind them.</p></details>
+<details><summary>How do I unlock more units?</summary><p>By winning battles. You also earn money for battles won and soldiers defeated, and money is what pays for the next deployment.</p></details>
+<details><summary>Is there multiplayer?</summary><p>No. It is a single-player game against the computer's army.</p></details>

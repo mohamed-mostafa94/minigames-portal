@@ -1,0 +1,34 @@
+==TITLE
+Counter Stickman : des bonshommes en arène 3D
+==DESC
+Des bonshommes bâtons avec de vraies armes, des arènes qui ne pardonnent pas un réflexe lent, et une échelle de niveaux qui durcit à mesure qu'on monte.
+==LEDE
+Des bonshommes bâtons avec de vraies armes, des arènes qui ne pardonnent pas un réflexe lent, et une échelle de niveaux qui durcit à mesure qu'on monte.
+==ALT
+counter stickman
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Counter Stickman, titré sur sa page Battle Simulator - Counter Stickman, est un jeu de tir en arène 3D dont les soldats sont des bonshommes bâtons. L'éditeur décrit un commandement de bonshommes au combat, avec des armes et des stratégies différentes pour battre des adversaires dans des arènes changeantes. Il ajoute qu'au fil des niveaux, le jeu exige des tactiques plus fines et des réflexes plus rapides, et que chaque décision pèse sur la fin de la rencontre.</p>
+<h2 class="sec">Un combattant ou une escouade</h2>
+<p>La description parle de commander des bonshommes, au pluriel, ce qui évoque une escouade à déplacer sur un champ de bataille. Le mode d'emploi décrit plus étroitement : un joystick gauche pour se déplacer, un côté droit pour viser et tirer. C'est le schéma d'un seul combattant, pas d'un groupe. La page ne tranche jamais, donc la réponse honnête est qu'on ne sait pas. Ce qu'elle établit, c'est qu'on se bat soi-même, une arme en main et un bâton pour viser.</p>
+<h2 class="sec">Ce que demande chaque niveau</h2>
+<p>Trois choses selon l'éditeur, et toutes portent sur la position plutôt que sur la vitesse. Chaque niveau exige un déplacement stratégique, un tir précis, et l'usage des couverts. Il demande aussi de surprendre ses adversaires et de surveiller l'environnement pour obtenir le meilleur résultat. Ensemble, cela décrit un jeu qui récompense l'arrivée par un angle que l'ennemi ne couvre pas, plutôt qu'un jeu qui récompense la course à découvert.</p>
+<h2 class="sec">À quoi cela ressemble à l'ouverture</h2>
+<p>Le jeu s'ouvre sur sa propre arène de mission 1, avec une échelle d'armes et un score en direct à l'écran. Cela vaut la peine d'être su, parce que cela dit la forme de la session avant de s'engager : on commence dans une mission numérotée et non dans un menu, les armes se présentent comme une échelle à gravir, et le score reste visible pendant le combat. Si vous attendiez un long tutoriel, ce n'est pas cela.</p>
+<h2 class="sec">La montée de difficulté</h2>
+<p>L'éditeur est explicite : la montée existe. Les niveaux durcissent, et ils durcissent en demandant à la fois des tactiques plus fines et des réflexes plus rapides. C'est un type de difficulté précis : pas plus d'ennemis, mais moins de temps pour y penser. Si les premiers niveaux vous paraissent lents, la description du jeu dit elle-même que le rythme change.</p>
+<h2 class="sec">Ce que la page omet</h2>
+<p>Elle ne nomme pas le développeur, ne liste pas les langues, ne dit pas si le jeu est gratuit ou s'il porte des publicités, ne décrit pas d'histoire et ne donne pas le nombre de niveaux. Elle ne dit pas non plus si les adversaires de l'arène sont pilotés par l'ordinateur ou par d'autres joueurs, qui est la première question qu'un lecteur se pose. Cet article ne devine rien de tout cela.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le jeu tourne sous Unity dans le navigateur, en paysage, sur ordinateur et téléphone. Il est sorti en novembre 2020 et a été mis à jour en avril 2025, ce qui est long pour un jeu web. La note affichée est de 8,8 sur environ 9 300 votes, l'un des plus gros échantillons de ce catalogue.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime les petites arènes rapides et les niveaux en série, et accepte d'apprendre le placement en perdant. Pas à qui cherche une histoire, une longue campagne ou des parties entre amis. La page ne promet rien de tel, mieux vaut ne pas l'attendre.</p>
+<h2 class="sec">L'échelle des missions</h2>
+<p>Commencer sur la mission 1 plutôt que dans un salon dit comment le jeu veut être joué : une série de combats courts et numérotés, chacun un peu moins indulgent que le précédent. L'échelle d'armes au même écran en est l'autre moitié.</p>
+==FAQ
+<details><summary>Quelles sont les commandes ?</summary><p>L'éditeur décrit un joystick gauche pour se déplacer et un côté droit pour viser et tirer, ce qui se lit comme des commandes tactiles pour un seul combattant.</p></details>
+<details><summary>Contrôle-t-on un bonhomme ou une escouade ?</summary><p>La page ne tranche pas. La description parle de commander des bonshommes, le mode d'emploi décrit les commandes d'un seul combattant.</p></details>
+<details><summary>Comment la difficulté évolue-t-elle ?</summary><p>L'éditeur indique que les niveaux exigent des tactiques plus fines et des réflexes plus rapides à mesure qu'on avance.</p></details>
+<details><summary>Qu'est-ce qui aide le plus dans un niveau ?</summary><p>Le déplacement stratégique, le tir précis, l'usage des couverts et la surprise. L'éditeur conseille aussi de surveiller l'environnement.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>La page ne le dit pas. Elle n'indique ni prix, ni publicités, ni achats.</p></details>
+<details><summary>Qui l'a fait, et en quelles langues ?</summary><p>La page ne le dit pas, et cet article ne devine pas.</p></details>

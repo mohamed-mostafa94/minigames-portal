@@ -1,0 +1,34 @@
+==TITLE
+Run Gun Robots - Jump, Shoot, Slide
+==DESC
+Three verbs, a jump, a shot and a slide, a scrolling level full of machines, and coins that only matter if you live long enough to spend them on upgrades.
+==LEDE
+Three verbs, a scrolling level full of machines, and coins that only matter if you survive long enough to spend them.
+==ALT
+run gun robots
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Run Gun Robots is a side-scrolling action game set on a robotic battlefield, and the publisher's summary is short: move through the levels, shoot mechanical enemies, and avoid the hazards. What it asks for is reflexes rather than planning. You are light on your feet or you are not there any more.</p>
+<h2 class="sec">Three verbs and three ways to hold them</h2>
+<p>The whole moveset is jump, shoot and slide. Those three carry you through the obstacles in a level, and the publisher lists three ways to control them: touch, keyboard, or a gamepad. That is a generous spread for a browser game, and it means the same game can be played the way you already hold your hands.</p>
+<h2 class="sec">Coins, and what they are for</h2>
+<p>Defeated enemies drop coins. Coins are spent on your firepower and on your skills, so the run is not only about surviving the level in front of you, it is about what the level pays toward the next one. The publisher's framing is straightforward: collect coins to boost firepower and improve skills, and stay light-footed while you do it.</p>
+<h2 class="sec">The two skills worth practising</h2>
+<p>Of everything the page could have highlighted, it picked two. The first is jump timing, because that is how you dodge the traps. The second is combo attacks on enemies, which the publisher says earn bonus points. Neither is a secret technique. They are the two things that separate a player who gets through a level from a player who gets through it with something to show for it.</p>
+<h2 class="sec">What you see when you start</h2>
+<p>The game opens on a play button, then a stage selection screen, and choosing a stage drops you into a side-scrolling level where the character moves through the map as you press in that direction. That is worth knowing because it tells you the shape of the session: short stages, chosen from a list, rather than one long run. If you were expecting a story to open with, there is none on the way in.</p>
+<h2 class="sec">What the page leaves out</h2>
+<p>It does not name the developer, it does not list languages, it does not say whether the game is free or carries ads or purchases, and it does not say how many stages there are or what the story is, if there is one. The record gives the loop, the controls, the economy and two skills to practise, and this article does not fill the rest with guesses.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>It is built in Construct 3 and runs in the browser on desktop and mobile, in landscape. It came out in August 2021 and its last update is listed as September 2021, so it has not changed in years, which is worth knowing before you judge the visuals. The rating shown is 8.6 from around 300 votes, a small sample.</p>
+<h2 class="sec">Why the slide is the move that matters</h2>
+<p>Jumping is the move everyone learns first, and it is the one the publisher highlights for traps. Sliding is the one that keeps your speed while a hazard passes over you, and in a level that scrolls whether you are ready or not, keeping speed is the same as staying alive. If a stage keeps killing you in the same place, the answer is usually that you jumped when you should have slid.</p>
+<h2 class="sec">A stage, from the button to the end</h2>
+<p>A stage is short. You pick it from the list, you land at the start, and the level moves under you while machines come at you from the front. Coins come from the enemies you drop, so a careful run that kills everything pays better than a fast run that dodges it all, and the score you leave with is the upgrade you start the next stage with.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>Touch, keyboard or a gamepad. The moves are jump, shoot and slide.</p></details>
+<details><summary>How do I get coins?</summary><p>By defeating enemies. The coins go into firepower and skills.</p></details>
+<details><summary>What should I practise first?</summary><p>Jump timing, to dodge traps, and combo attacks on enemies, which the publisher says earn bonus points.</p></details>
+<details><summary>How do I start a game?</summary><p>Press play, pick a stage from the stage selection screen, and you drop into a side-scrolling level.</p></details>
+<details><summary>Is it free?</summary><p>The page does not say. It lists no price, no ads and no purchases.</p></details>
+<details><summary>Who made it, and in what languages?</summary><p>The page does not say, so this article does not guess.</p></details>

@@ -1,0 +1,30 @@
+==TITLE
+Fractal Combat X - Jet Combat Above Another Planet
+==DESC
+Green arrows for the targets you can shoot down, red arrows for the missiles coming at you, and a jet in the shop you cannot afford yet, not on day one.
+==LEDE
+Green arrows for the targets you can shoot, red arrows for the missiles coming at you, and a jet you cannot afford yet in the shop.
+==ALT
+fractal combat x
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Fractal Combat X is a 3D flight combat game set above another planet, where you fly jets for a futuristic force and take on missions in unfamiliar skies. The publisher is careful about the speed: it says the game dials things back a little from the fastest jets so that a player can process all that power. That is a fair description of what you get, a flight game that is quick but readable rather than a simulation.</p>
+<h2 class="sec">How a mission actually works</h2>
+<p>The job is to shoot down targets, and the game tells you where they are in two ways. A target outside your view is marked by green arrows around the edge of your crosshairs, pointing the way to turn. A target in view gets a green marker. You keep it in your sights until a lock-on is confirmed, then you fire a missile. Incoming fire works the same way in reverse: when an enemy missile is off screen, a red arrow tells you which direction it is coming from. Take too much damage and you are shot down and the mission restarts.</p>
+<h2 class="sec">Keyboard over mouse</h2>
+<p>The game accepts a mouse or a keyboard, and the publisher recommends the keyboard because the on-screen interface gets cumbersome. That is worth knowing before your first flight, because it decides whether the first five minutes feel clumsy or natural. The scheme is small: W or the up arrow to climb, S or down to descend, A and D to steer, and the spacebar to fire. There is also an inversion option for the climb and descend keys, which the publisher mentions in the control list.</p>
+<h2 class="sec">Credits, jets and five upgrades</h2>
+<p>Missions pay credits, and credits are spent in the lobby. Two things to spend them on. First, new jets in the shop, each with its own strengths and weaknesses, so a purchase is a change of character rather than a straight upgrade. Second, upgrades to the jet you already fly, and the publisher lists five: engine for speed, missiles for power, control for movement, armour for defence, and electronics for capacity. That last one is easy to forget and worth remembering, because capacity is what lets you keep firing.</p>
+<h2 class="sec">Three ways to pick a mission</h2>
+<p>Story and Quick Play are always open, and both are described as a way to start playing and earn credits quickly. Daily missions are the third route, and they are the ones with conditions: they cycle, and they ask for a certain type of jet with certain upgrades before you are allowed in. That makes the daily list a target to build toward rather than a menu to browse.</p>
+<h2 class="sec">Flying so you do not get shot down</h2>
+<p>The publisher's tips are unusually specific, and they are the difference between a short run and a long one. Do not lose sight of your target, because the pilot who does loses. Fly in patterns so missiles cannot track you in a straight line. Try to keep more than one target on screen at a time. And when a missile gets close, dive. None of that requires a joystick or a steady hand, which is the point: this is a game about reading arrows and keeping your nerve.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>The developer is OYK Games. It runs in the browser on desktop and mobile, in landscape, and it exists on Android; the publisher notes that an iOS version is provided by a different company, NEWTYPE K.K. The page lists English only. It came out in October 2020 and was last updated in April 2025. The rating is 8.8 from around 22,000 votes, one of the biggest samples on the site.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>W or up to climb, S or down to descend, A and D to steer, spacebar to fire missiles. The publisher recommends the keyboard over the mouse.</p></details>
+<details><summary>How do I know where the targets are?</summary><p>Green arrows around your crosshairs point to targets off screen, and a green marker shows one in view. Lock on before you fire.</p></details>
+<details><summary>How do I know a missile is coming?</summary><p>A red arrow appears when an enemy missile is off screen. The publisher's advice is to dive when it gets close.</p></details>
+<details><summary>What can I spend credits on?</summary><p>New jets in the shop, each with its own strengths and weaknesses, and five upgrades: engine, missiles, control, armour and electronics.</p></details>
+<details><summary>What is the difference between the mission types?</summary><p>Story and Quick Play are always open. Daily missions cycle and require a certain jet with certain upgrades.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The publisher lists browser on desktop and mobile. It notes the iOS version is provided by a different company.</p></details>

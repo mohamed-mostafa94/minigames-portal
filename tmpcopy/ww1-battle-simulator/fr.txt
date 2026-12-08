@@ -1,0 +1,34 @@
+==TITLE
+WW1 Battle Simulator : déployer, puis regarder
+==DESC
+Ici, vous ne tirez pas un seul coup : vous achetez des soldats, vous les placez où vous croyez qu'ils doivent être, puis vous lancez la bataille et regardez.
+==LEDE
+Ici, vous ne tirez pas un seul coup. Vous achetez des soldats, vous les placez là où vous croyez qu'ils doivent être, et vous lancez la bataille.
+==ALT
+ww1 battle simulator
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>WW1 Battle Simulator est un jeu de stratégie 3D en vue isométrique situé dans la seconde moitié de la Première Guerre mondiale, et il se joue à la souris. Là où la plupart des jeux de la période vous mettent dans la peau d'un soldat, celui-ci vous place au-dessus du champ de bataille avec un budget. Vous choisissez des unités, vous les posez sur le terrain libre, et vous regardez si votre plan tenait debout.</p>
+<h2 class="sec">Déployer une unité</h2>
+<p>Cliquez sur l'icône d'une unité avec le bouton gauche, amenez le curseur sur une partie vide du champ de bataille, puis cliquez de nouveau pour la poser. Votre argent s'affiche en bas au centre, et le coût de chaque unité est écrit sous son icône : la limite n'est donc pas le nombre de soldats que vous voulez, mais le nombre que vous pouvez payer. Quand tout est posé, appuyez sur Play.</p>
+<h2 class="sec">Ce qui se passe après Play</h2>
+<p>Vos unités avancent d'elles-mêmes et attaquent à portée. Vous ne les pilotez pas, et il n'y a pas de seconde vague d'ordres : la bataille est le résultat du déploiement que vous venez de faire. Si vos soldats tombent avant ceux d'en face, la bataille recommence. Toute la tension du jeu est là, et elle se joue avant le combat plutôt que pendant.</p>
+<h2 class="sec">Types d'unités, et pourquoi le mélange compte</h2>
+<p>L'éditeur classe les unités par arme. Celles au pistolet et au fusil ont le moins de vie mais la plus grande portée, et certaines portent des grenades. Celles au fusil à pompe et au lanceur ont une portée plus courte, mais encaissent bien plus et frappent plus fort. Un char, si vous pouvez le payer, traverse une escouade. Rien ici n'est équilibré pour qu'un seul type fasse tout, et c'est pourquoi le jeu porte sur la forme de la ligne et non sur la force d'un soldat.</p>
+<h2 class="sec">Les étoiles, et ce qu'est une bonne victoire</h2>
+<p>Chaque bataille se juge sur trois choses à la fois : gagner, gagner vite, et gagner sans perdre beaucoup de soldats. L'objectif décrit par l'éditeur est le plus grand nombre d'étoiles avec une victoire rapide et peu de pertes. C'est plus dur que survivre, et cela change la façon de déployer. Une ligne qui arrache une victoire en trois minutes avec la moitié de ses hommes au tapis vaut moins qu'une ligne qui casse l'ennemi d'un seul élan.</p>
+<h2 class="sec">Construire une ligne</h2>
+<p>Le conseil de l'éditeur est l'équilibre, et il est précis : dès que vous avez de la variété, mettez les unités les plus solides devant et gardez les tirs à longue portée derrière. Si vous pouvez payer plus d'un char, c'est le chemin le plus court pour écraser une bataille. L'erreur évidente est de tout dépenser en fusiliers parce que leur portée fait bonne impression sur le papier, puis de les regarder mourir au corps à corps sans personne devant eux.</p>
+<h2 class="sec">Progression, argent et déblocages</h2>
+<p>On commence avec un seul type d'unité. Gagner des batailles en débloque d'autres, et gagner des batailles comme tuer des soldats ennemis augmente l'argent disponible pour le déploiement suivant. Les premières batailles décident donc de la vitesse à laquelle le jeu s'ouvre.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le développeur est GO AWAY, le jeu tourne sous Unity dans le navigateur, en paysage, sur ordinateur et téléphone, et il existe aussi sur Android. La page ne liste que l'anglais. Il est sorti en août 2022 et a été mis à jour en avril 2025, et la note affichée est de 8,8 sur environ 2 000 votes. La FAQ de l'éditeur indique qu'il n'y a pas de multijoueur, ni en ligne ni en local : c'est un jeu solo contre une armée scriptée.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime planifier puis regarder son plan tenir ou s'effondrer, sans vouloir piloter chaque soldat à la main. Pas à qui cherche une arme entre les mains, une histoire, une longue campagne, ou une partie contre un ami.</p>
+==FAQ
+<details><summary>Peut-on affronter d'autres joueurs ?</summary><p>Non. La FAQ de l'éditeur précise que cette version n'a pas de multijoueur, ni en ligne ni en local.</p></details>
+<details><summary>Contrôle-t-on les soldats pendant la bataille ?</summary><p>Non. On les déploie, on appuie sur Play, et ils avancent et attaquent seuls. Impossible de changer leurs ordres.</p></details>
+<details><summary>Qu'est-ce qui décide du score ?</summary><p>Gagner, gagner vite, et finir avec peu de pertes. L'objectif de l'éditeur est le plus d'étoiles avec une victoire rapide et peu de pertes.</p></details>
+<details><summary>Quelles unités mettre devant ?</summary><p>Les plus solides. L'éditeur conseille de placer les fusils à pompe et les lanceurs devant, et de garder les fusils et pistolets derrière.</p></details>
+<details><summary>Comment débloquer d'autres unités ?</summary><p>En gagnant des batailles. On gagne aussi de l'argent pour les batailles remportées et les soldats ennemis tués, et cet argent paie le déploiement suivant.</p></details>
+<details><summary>Y a-t-il du multijoueur ?</summary><p>Non. C'est un jeu solo contre l'armée de l'ordinateur.</p></details>

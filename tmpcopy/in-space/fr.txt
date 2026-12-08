@@ -1,0 +1,32 @@
+==TITLE
+In Space : un soldat face à l'essaim
+==DESC
+Un soldat, un sol de métal, et des insectes qui arrivent de partout : un jeu de survie et de tir vu de dessus, où chaque niveau gagné est un choix à faire vite.
+==LEDE
+Un soldat, un sol de métal, et des insectes qui arrivent de partout. Un jeu de survie vu de dessus où chaque niveau gagné est un choix à faire vite.
+==ALT
+in space
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>In Space est un jeu de survie et de tir 2D vu de dessus : un soldat arrive dans l'espace et trouve l'endroit envahi d'insectes extraterrestres. L'éditeur parle de survivors-like, et c'est exact : vous êtes seul face à un essaim qui ne s'arrête pas, vous devenez plus fort à force de tuer, et la partie se termine avec votre santé. Vous êtes entraîné, vous avez une armure et des armes futuristes, et rien de tout cela ne rend une charge au milieu d'eux raisonnable.</p>
+<h2 class="sec">La partie, du début à la fin</h2>
+<p>Vous apparaissez au milieu d'une zone de métal et les insectes arrivent de tous les côtés, en se dirigeant vers votre position. Vous bougez et vous tirez tant que vous avez des munitions ; quand il n'y en a plus, il faut quelques instants pour recharger, et ce sont les pires instants de la partie. Tuez assez et vous montez de niveau, et chaque niveau offre une amélioration à choisir. La santé et l'expérience sont en haut à gauche, et le niveau de vos améliorations s'affiche en haut de l'écran : l'état de la partie reste visible.</p>
+<h2 class="sec">Améliorations, gemmes et combinaison</h2>
+<p>Les améliorations choisies pendant une partie sont temporaires, comme la partie elle-même. Le côté permanent, ce sont les gemmes : vous les récoltez et vous les dépensez dans la boutique sur votre combinaison avant une nouvelle partie. C'est la structure du genre, et cela vaut la peine d'être su avant la première mort, parce qu'une partie perdue qui a rapporté des gemmes n'était pas une partie perdue.</p>
+<h2 class="sec">Trois habitudes qui gardent une partie en vie</h2>
+<p>Les conseils de l'éditeur sont précis, et ils font la différence entre deux minutes et dix. Bougez sans arrêt. Essayez de faire venir les insectes d'une seule direction au lieu de les laisser vous encercler. Et améliorez votre arme tôt, parce qu'un essaim absorbe les tirs et qu'une arme faible s'y perd. Il y en a un quatrième, plus petit : les caisses qu'on casse pour de la santé reviennent lentement, donc ce n'est pas une réserve infinie.</p>
+<h2 class="sec">Ce que le jeu fait du temps</h2>
+<p>Au fil d'une partie, les insectes grossissent et deviennent plus dangereux. Rien n'annonce le changement, et c'est la pression sur laquelle repose le genre : plus vous tenez, moins les mêmes tactiques fonctionnent. L'éditeur le dit ainsi : vous pouvez devenir plus fort, mais les insectes aussi.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le développeur est PitiGameDev, le jeu est fait sous Construct 3, il tourne dans le navigateur sur ordinateur et téléphone, en paysage, et sur Android. La page ne liste que l'anglais. La note est de 8,8 sur environ 740 votes. Sur la date, la page se contredit un peu : les détails disent janvier 2023, la FAQ dit décembre 2022. Dans les deux cas, le jeu a des années, et la FAQ note que la version Steam est en accès anticipé, donc du contenu est prévu plutôt que terminé.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime partir faible et bâtir sa puissance partie après partie, en acceptant de perdre beaucoup au début. Pas à qui cherche une histoire, une progression rapide, ou des parties entre amis. La page décrit un soldat, des insectes et des gemmes, rien de plus.</p>
+<h2 class="sec">Le rechargement, c'est le vrai danger</h2>
+<p>Les munitions sont la seule horloge qui compte. Tant que vous tirez, ça va ; dès que l'arme se vide, il reste quelques secondes pendant lesquelles l'essaim continue d'arriver et vous ne pouvez pas répondre. On ne recharge pas au milieu du groupe : on recule d'abord, on recharge en sortant.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Un jeu de survie et de tir 2D vu de dessus. On affronte seul un essaim d'insectes, et la partie s'arrête avec la santé.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>Le curseur vise, le clic gauche tire, et W, A, S, D ou les flèches déplacent.</p></details>
+<details><summary>Comment devenir plus fort ?</summary><p>De deux façons. Tuer assez d'insectes fait monter de niveau et donne une amélioration à choisir, et les gemmes récoltées achètent des améliorations permanentes de combinaison dans la boutique.</p></details>
+<details><summary>Quels sont les meilleurs conseils ?</summary><p>Bouger sans arrêt, faire venir l'essaim d'une seule direction, et améliorer son arme tôt. Les caisses donnent de la santé mais reviennent lentement.</p></details>
+<details><summary>Que se passe-t-il quand je n'ai plus de munitions ?</summary><p>On recharge, ce qui prend quelques instants. C'est le moment le plus dangereux d'une partie.</p></details>
+<details><summary>Quand est-il sorti ?</summary><p>La page dit janvier 2023 dans ses détails et décembre 2022 dans sa FAQ. Dans les deux cas, il est sorti depuis des années.</p></details>
