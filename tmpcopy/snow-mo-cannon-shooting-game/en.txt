@@ -17,3 +17,10 @@ snow mo-cannon shooting game
 <p>Snow, pine trees and a knitted-hat army: this one is seasonal. It is a good pick for a dark December evening, and it plays the same in July if you want the snow without the cold.</p>
 <h2 class="sec">Controls and screens</h2>
 <p>Drag and release with a finger or a mouse, and tap the ammo balls to switch colour. It is a portrait game, so this page gives it a tall frame and it plays the same on a phone and on a desktop. The publisher's page shows a rating of 8.2 from 37 votes.</p>
+==FAQ
+<details><summary>How do I fire?</summary><p>Drag to aim, then release. The longer the drag, the stronger the shot.</p></details>
+<details><summary>How do I change the snowball?</summary><p>Tap one of the coloured balls along the bottom of the screen.</p></details>
+<details><summary>What do I do between waves?</summary><p>Spend the upgrade on the cannon. The publisher suggests doing it every time rather than saving it.</p></details>
+<details><summary>Is it playable on a phone?</summary><p>Yes, it is built portrait and the drag gesture works on a touchscreen.</p></details>
+<details><summary>How do I get back to the menu?</summary><p>The house button in the top left corner.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

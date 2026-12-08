@@ -17,3 +17,10 @@ snow mo-cannon shooting game
 <p>Neige, sapins et une armée en bonnets tricotés : ce jeu est saisonnier. Bon choix pour une soirée de décembre, et il tourne aussi bien en juillet si vous voulez la neige sans le froid.</p>
 <h2 class="sec">Contrôles et écran</h2>
 <p>Glissez et relâchez au doigt ou à la souris, et touchez les boules pour changer de couleur. Le jeu est vertical : cette page lui donne un cadre haut et il se joue pareil sur téléphone et sur ordinateur. La page de l'éditeur affiche une note de 8.2 sur 37 votes.</p>
+==FAQ
+<details><summary>Comment tirer ?</summary><p>Glissez pour viser puis relâchez. Plus le glissement est long, plus le tir est puissant.</p></details>
+<details><summary>Comment changer de boule ?</summary><p>Touchez l'une des boules colorées en bas de l'écran.</p></details>
+<details><summary>Que faire entre les vagues ?</summary><p>Dépensez l'amélioration du canon. L'éditeur conseille de le faire à chaque fois plutôt que d'économiser.</p></details>
+<details><summary>Jouable sur téléphone ?</summary><p>Oui, le jeu est vertical et le geste de glissement fonctionne au doigt.</p></details>
+<details><summary>Comment revenir au menu ?</summary><p>Le bouton maison dans le coin en haut à gauche.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>
