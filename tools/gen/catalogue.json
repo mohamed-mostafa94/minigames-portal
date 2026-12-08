@@ -2785,6 +2785,114 @@
     "ar": "Golf Orbit",
     "fr": "Golf Orbit"
    }
+  },
+  {
+   "slug": "yenemy-io",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Yenemy online – play Yenemy free in your browser",
+    "ar": "Yenemy عبر الإنترنت – العب Yenemy مجاناً في متصفحك",
+    "fr": "Yenemy en ligne – jouez à Yenemy gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Yenemy",
+    "ar": "Yenemy",
+    "fr": "Yenemy"
+   }
+  },
+  {
+   "slug": "ww2-call-of-sniper",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "WW2 Call of Sniper online – play WW2 Call of Sniper free in your browser",
+    "ar": "WW2 Call of Sniper عبر الإنترنت – العب WW2 Call of Sniper مجاناً في متصفحك",
+    "fr": "WW2 Call of Sniper en ligne – jouez à WW2 Call of Sniper gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "WW2 Call of Sniper",
+    "ar": "WW2 Call of Sniper",
+    "fr": "WW2 Call of Sniper"
+   }
+  },
+  {
+   "slug": "battle-shot-elite",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Battle Shot Elite online – play Battle Shot Elite free in your browser",
+    "ar": "Battle Shot Elite عبر الإنترنت – العب Battle Shot Elite مجاناً في متصفحك",
+    "fr": "Battle Shot Elite en ligne – jouez à Battle Shot Elite gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Battle Shot Elite",
+    "ar": "Battle Shot Elite",
+    "fr": "Battle Shot Elite"
+   }
+  },
+  {
+   "slug": "frontline-assault",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Frontline Assault online – play Frontline Assault free in your browser",
+    "ar": "Frontline Assault عبر الإنترنت – العب Frontline Assault مجاناً في متصفحك",
+    "fr": "Frontline Assault en ligne – jouez à Frontline Assault gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Frontline Assault",
+    "ar": "Frontline Assault",
+    "fr": "Frontline Assault"
+   }
+  },
+  {
+   "slug": "strykon",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Strykon online – play Strykon free in your browser",
+    "ar": "Strykon عبر الإنترنت – العب Strykon مجاناً في متصفحك",
+    "fr": "Strykon en ligne – jouez à Strykon gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Strykon",
+    "ar": "Strykon",
+    "fr": "Strykon"
+   }
+  },
+  {
+   "slug": "parkourcraft",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Parkour Craft online – play Parkour Craft free in your browser",
+    "ar": "Parkour Craft عبر الإنترنت – العب Parkour Craft مجاناً في متصفحك",
+    "fr": "Parkour Craft en ligne – jouez à Parkour Craft gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Parkour Craft",
+    "ar": "Parkour Craft",
+    "fr": "Parkour Craft"
+   }
   }
  ]
 }

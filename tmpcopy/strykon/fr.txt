@@ -1,0 +1,32 @@
+==TITLE
+Strykon : survivre et marquer dans une arène web
+==DESC
+Dans l'arène, tout le monde est armé et tout le monde chasse : un jeu de tir dans le navigateur où le tableau des scores est une liste de survivants..
+==LEDE
+Dans l'arène, tout le monde est armé et tout le monde chasse. Un jeu de tir dans le navigateur où le tableau des scores est une liste de survivants.
+==ALT
+strykon
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Strykon est un jeu de tir 3D à la première personne au clavier et à la souris, dans une arène compétitive où chaque soldat a des armes et une armure et cherche à qui les servir. L'éditeur parle de points de survie : vous êtes un soldat parmi ceux qui sont entrés là, et seuls les survivants ressortent. Mieux vous jouez, plus la récompense est grande et plus vos chances sont bonnes à la bataille suivante.</p>
+<h2 class="sec">Missions ou multijoueur</h2>
+<p>Le menu principal offre deux routes. Les missions demandent d'éliminer un nombre fixé d'ennemis, et si vous tombez pendant l'une d'elles, elle repart du début. Le multijoueur vous place dans des parties contre d'autres soldats, en match à mort par équipe ou en chacun pour soi, et là vous réapparaissez quelques secondes après votre mort au lieu de recommencer. Commencez par les missions, et la raison est celle de l'éditeur : elles font sentir les commandes et elles paient vite.</p>
+<h2 class="sec">L'écran pendant le combat</h2>
+<p>La santé et l'armure sont en bas, les informations d'arme en bas à droite, le chrono et les informations de partie en haut à droite, la mini-carte en haut à gauche. Une partie se termine quand le meilleur score est atteint ou quand le temps est écoulé. Les tirs directs affichent la barre de vie de l'ennemi au-dessus de sa tête, ce qui indique s'il faut continuer à tirer ou décrocher, et chaque élimination compte un point.</p>
+<h2 class="sec">Commandes</h2>
+<p>Le curseur regarde et vise, le clic gauche tire, le clic droit donne une visée précise. WASD ou les flèches déplacent, la molette ou les touches numériques changent d'arme, R recharge, Espace saute et C fait s'accroupir.</p>
+<h2 class="sec">Jouer pour survivre, pas pour briller</h2>
+<p>Le conseil de l'éditeur est net : restez en mouvement et ne vous exposez jamais. Dans une arène où tout le monde chasse, s'arrêter pour cadrer un tir parfait est la façon dont une bonne partie se termine. L'autre moitié, c'est la préparation. Le menu principal contient une récompense quotidienne et une liste de tâches bonus, et l'éditeur conseille de les faire pour s'entraîner et pour les récompenses qui permettent d'améliorer son équipement. Qui ignore le menu se bat avec l'équipement du départ.</p>
+<h2 class="sec">Peut-on jouer avec des amis ?</h2>
+<p>La page indique des éléments en ligne et multijoueur, puis répond directement à la question des amis : toutes les parties sont choisies au hasard. On peut donc jouer des parties, mais pas en organiser une avec une personne précise. La page ne dit pas non plus si les soldats rencontrés sont des gens ou l'ordinateur, et comme un autre jeu de tir du même développeur sur le même site se révèle être du solo contre des bots, mieux vaut le vérifier dès la première partie que de le supposer.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le développeur est Lucky Try. Le jeu tourne sous Unity dans le navigateur, en paysage, sur ordinateur et téléphone, et il existe aussi sur Android. La page liste l'anglais, l'espagnol, l'allemand, le français, le coréen et le russe. Il est sorti en août 2024 et a été mis à jour en avril 2025. Il est gratuit, avec publicités et achats intégrés, et la note affichée est de 8,8 sur 138 votes, un petit échantillon.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime le rythme rapide, les parties courtes et un tableau qui bouge, et qui accepte de partir faible pour monter. Pas à qui cherche une histoire, un vrai classement du skill humain, ou une partie arrangée avec un ami. La page le dit elle-même, inutile de le découvrir en perdant.</p>
+==FAQ
+<details><summary>Quelles sont les commandes ?</summary><p>Curseur pour viser, clic gauche pour tirer, clic droit pour une visée précise, WASD ou flèches pour bouger, molette ou touches numériques pour changer d'arme, R pour recharger, Espace pour sauter et C pour s'accroupir.</p></details>
+<details><summary>Quelle différence entre missions et multijoueur ?</summary><p>En mission, on élimine un nombre fixé d'ennemis et on recommence si on meurt. En multijoueur, on joue en match à mort par équipe ou en chacun pour soi et on réapparaît quelques secondes après.</p></details>
+<details><summary>Peut-on jouer avec des amis ?</summary><p>Non. L'éditeur indique des éléments multijoueur mais précise que toutes les parties sont choisies au hasard.</p></details>
+<details><summary>La partie se termine-t-elle au score ou au chrono ?</summary><p>Aux deux : quand le meilleur score est atteint ou quand le temps est écoulé.</p></details>
+<details><summary>Par quoi commencer ?</summary><p>Par les missions pour apprendre les commandes et gagner vite, et par les tâches bonus du menu principal pour l'entraînement et les récompenses.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, avec publicités et achats intégrés.</p></details>

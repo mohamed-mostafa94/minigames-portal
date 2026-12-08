@@ -1,0 +1,32 @@
+==TITLE
+Battle Shot Elite : tir en équipe contre des bots
+==DESC
+Deux équipes, deux drapeaux, et un tableau des scores qui ne vous dira pas que les autres soldats sont des machines : un jeu de tir qui imite le jeu en ligne.
+==LEDE
+Deux équipes, deux drapeaux, et un tableau des scores qui ne vous dira pas que les autres soldats sont des machines. Un jeu de tir dans le navigateur qui ressemble au jeu en ligne sans l'être.
+==ALT
+battle shot elite
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Battle Shot Elite est un jeu de tir 3D à la première personne construit autour de parties en équipe : le match à mort par équipe, où deux équipes s'éliminent pour marquer, et la capture du drapeau, où chaque camp ramène le drapeau adverse à sa base. Le jeu tourne dans le navigateur, en paysage, et l'éditeur le donne pour ordinateur et téléphone.</p>
+<h2 class="sec">Ce qu'il faut savoir avant de commencer</h2>
+<p>Le jeu comporte des éléments en ligne et imite le multijoueur, mais la réponse de l'éditeur est claire : c'est du solo contre des bots. Cela change la lecture de tout le reste. Les coéquipiers qui apparaissent à côté de vous ne sont pas des gens, les adversaires qui vous traquent ne sont pas des gens, et le classement que vous grimpez n'est pas une hiérarchie de skill humain. Prenez-le comme un terrain d'entraînement avec une équipe autour de vous et c'est un bon moment. Attendez-vous à de vrais adversaires et vous verrez vite la différence.</p>
+<h2 class="sec">La partie, écran par écran</h2>
+<p>La santé et l'armure sont en bas de l'écran, le compteur d'arme en bas à droite, les scores et le chrono en haut à droite, et la carte en haut à gauche. La partie se termine quand le temps est écoulé, il y a donc toujours une horloge au-dessus de votre épaule. Les barres de vie ennemies apparaissent au-dessus d'eux une fois touchés, ce qui indique s'il faut finir une cible ou la laisser. Si vous êtes éliminé, vous réapparaissez quelques secondes plus tard dans le même combat.</p>
+<h2 class="sec">Argent, équipement et objectifs annexes</h2>
+<p>Le menu principal, c'est l'économie du jeu. On y prend une récompense quotidienne en argent, on y lit une liste d'objectifs facultatifs à remplir en parallèle, et on dépense l'argent dans la boutique en équipement pour son soldat. Ces objectifs comptent plus qu'ils n'en ont l'air : ils donnent une forme à la session au-delà de la course au chrono.</p>
+<h2 class="sec">Commandes</h2>
+<p>Le curseur regarde et vise, le clic gauche tire, le clic droit donne une visée précise. W ou la flèche haut avance, S ou la flèche bas recule, A et D ou les flèches latérales déplacent sur le côté. La molette ou les touches numériques changent d'arme, R recharge, Espace saute, et C fait s'accroupir.</p>
+<h2 class="sec">Comment gagner une manche</h2>
+<p>Le conseil de l'éditeur est de ne pas jouer en loup solitaire, et dans un mode en équipe ce n'est pas de la sensiblerie, c'est de l'arithmétique : deux tireurs qui surveillent deux angles battent un tireur qui en surveille un. Si vous vous séparez, partez par deux ou restez à quelques secondes du groupe. L'autre moitié, c'est la patience avec le chrono. Les points viennent des éliminations et de l'objectif, et une équipe qui court après les kills pendant que l'autre rentre le drapeau perd au tableau même en gagnant les fusillades.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le développeur est Lucky Try. Le jeu est sorti en décembre 2024 et a été mis à jour en mars 2025. La page liste l'anglais, l'allemand, l'espagnol, le français, le coréen et le russe, et le jeu existe dans le navigateur et sur Android. Il est gratuit, avec publicités et achats intégrés.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut la forme d'un jeu de tir en équipe sans avoir d'autres personnes dans la partie : les apparitions, les drapeaux, le chrono, la boutique, le tableau des scores, tout au rythme qu'on choisit. Pas à qui cherche de vrais adversaires, ni à qui lit le mot elite sur la boîte comme une promesse de difficulté. Les bots vous tirent dessus, mais ils ne vous surprendront pas comme une personne.</p>
+==FAQ
+<details><summary>Est-ce vraiment en ligne ?</summary><p>Non. L'éditeur indique des éléments en ligne et une imitation du multijoueur, mais c'est un jeu solo contre des bots.</p></details>
+<details><summary>Quels modes existe-t-il ?</summary><p>Le match à mort par équipe, où deux équipes s'éliminent pour marquer, et la capture du drapeau, où chaque camp ramène le drapeau adverse à sa base.</p></details>
+<details><summary>Où est ma santé ?</summary><p>En bas de l'écran, avec l'armure. Compteur d'arme en bas à droite, scores et chrono en haut à droite, carte en haut à gauche.</p></details>
+<details><summary>À quoi servent les récompenses et objectifs quotidiens ?</summary><p>Le menu principal donne une récompense en argent chaque jour et une liste d'objectifs facultatifs. L'argent achète de l'équipement dans la boutique.</p></details>
+<details><summary>Comment progresser ?</summary><p>Restez avec votre équipe ou avancez par deux, et pensez au chrono. Une équipe qui court après les kills peut perdre contre une équipe qui joue l'objectif.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, avec des publicités et des achats intégrés.</p></details>

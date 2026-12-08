@@ -1,0 +1,32 @@
+==TITLE
+Strykon - Survival Points in a Browser Arena
+==DESC
+Everyone in the arena is armed and everyone is hunting: a browser shooter where the scoreboard is a survival list, and the clock never stops running..
+==LEDE
+Everyone in the arena is armed, and everyone is hunting. A browser shooter where the scoreboard is a survival list and the clock is always running.
+==ALT
+strykon
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Strykon is a 3D first-person shooter played with the mouse and keyboard, set in a competitive arena where every soldier has weapons and armour and is looking for someone to use them on. The publisher's framing is survival points: you are one of many soldiers who wandered in, and only the survivors walk out. The better you do, the more you are rewarded, and the better your odds in the next battle.</p>
+<h2 class="sec">Missions or multiplayer</h2>
+<p>The main menu gives you two routes. Missions ask you to eliminate a set number of enemies, and if you are eliminated during one, the mission restarts from the beginning. Multiplayer puts you into matches against other soldiers, in Team Deathmatch or Free-For-All, and there you respawn a few seconds after dying instead of restarting. Choose missions first, and the reason is the publisher's own: they let you feel the controls and they pay quickly.</p>
+<h2 class="sec">The screen while you fight</h2>
+<p>Health and armour sit at the bottom, weapon information at the bottom right, the timer and match information in the top right, and the mini-map in the top left. A match ends when the high score is reached or the timer runs out. Direct hits show an enemy's health bar above their head, which tells you whether to keep firing or break off, and every elimination counts as a point.</p>
+<h2 class="sec">Controls</h2>
+<p>The cursor looks and aims, the left button fires, the right button gives a precise aim. WASD or the arrow keys move, the mouse wheel or number keys cycle weapons, R reloads, Space jumps, and C crouches.</p>
+<h2 class="sec">Playing to survive rather than to look good</h2>
+<p>The publisher's advice is blunt and worth following: keep moving, and never leave yourself exposed. In an arena where everyone is hunting, standing still to line up a perfect shot is how a good run ends. The other half of it is preparation. The main menu carries a daily check-in reward and a list of bonus tasks, and the publisher suggests doing those tasks for practice and for the rewards that let you upgrade your gear. A player who ignores the menu is fighting with the equipment they started with.</p>
+<h2 class="sec">Can you play with friends?</h2>
+<p>The publisher's page says the game has online and multiplayer elements, and then answers the friends question directly: all the matches are chosen randomly. So you can play matches, and you cannot arrange to play one with a particular person. The page also does not say whether the soldiers you meet are people or the computer, and given that another shooter from the same developer on the same site turns out to be single-player against bots, that is worth checking in your first match rather than assuming.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>The developer is Lucky Try. It runs on Unity in the browser, in landscape, on desktop and mobile, and it exists on Android too. The page lists English, Spanish, German, French, Korean and Russian. It came out in August 2024 and was last updated in April 2025. It is free, with ads and in-game purchases, and the rating shown is 8.8 from 138 votes, which is a small sample.</p>
+<h2 class="sec">What survival points do to the way you play</h2>
+<p>A kill-based scoreboard rewards aggression, and a survival-based one rewards staying alive long enough to be there at the end. The difference shows up in the small decisions: whether to chase a wounded enemy around a corner, whether to hold a position you already control, whether to reload now or after one more burst. The publisher's advice about never leaving yourself exposed is the same idea stated as a rule.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>Cursor to aim, left button to fire, right button for a precise aim, WASD or arrows to move, the wheel or number keys to change weapons, R to reload, Space to jump and C to crouch.</p></details>
+<details><summary>What is the difference between missions and multiplayer?</summary><p>In a mission you eliminate a set number of enemies and restart if you die. In multiplayer you play Team Deathmatch or Free-For-All and respawn a few seconds after being eliminated.</p></details>
+<details><summary>Can I play with friends?</summary><p>No. The publisher says the game has multiplayer elements but that all matches are chosen randomly.</p></details>
+<details><summary>Does the match end on a score or a timer?</summary><p>Either. It ends when the high score is reached or when the timer runs out.</p></details>
+<details><summary>What should I do first?</summary><p>Play missions to learn the controls and earn quickly, and complete the bonus tasks on the main menu for practice and rewards.</p></details>
+<details><summary>Is it free?</summary><p>Yes, with ads and in-game purchases.</p></details>

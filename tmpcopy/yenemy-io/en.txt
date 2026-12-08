@@ -1,0 +1,28 @@
+==TITLE
+Yenemy: The Bermuda Secret - Survival and Clan Wars
+==DESC
+A browser survival game where you farm a small island, trade at other ports, and storm enemy castles with your clan to crush their temple and take the loot.
+==LEDE
+A survival game you play in the browser, on an island you share with everyone else: feed yourself, grow a farm into a trading port, and storm enemy castles with your clan.
+==ALT
+yenemy
+==ARTICLE
+<h2 class="sec">What Yenemy is</h2>
+<p>Yenemy: The Bermuda Secret is a browser survival game where you share an island with everyone else playing. Three things run at the same time. You keep yourself fed. You build a farm that turns into an economy. And you fight other clans over their castles. The publisher calls it hardcore survival with PvP and farm management, and that combination is the whole game rather than a mode you pick. There is no lobby to wait in: you join, you attach yourself to a clan, and you are on the map.</p>
+<h2 class="sec">The island is the long game</h2>
+<p>The farm is not decoration. You grow crops and sell them at other ports, or process them into goods that sell for more. Trading raises your reputation, reputation earns coins, and coins buy Royal Upgrades. A shovel lets you dig seeds, scrolls, sandstones and orbs out of the ground for your Farm Island. Battles pay in crystals and scrolls, and those let your Companion invent factories. That is how a small island grows into something that reads like a continent. None of it happens in one sitting. It is the part of the game you come back for.</p>
+<h2 class="sec">Clans, castles and temples</h2>
+<p>Clans fight in grand battles, and the target is the temple. You storm the enemy castle, break through, and crush their temple to take what is inside. The other half of that job is defence: you build and repair your own clan's castle so nobody does the same to you. The publisher's live feed shows the shape of it. A grand battle ends with a few dozen survivors, and the loot is divided among the players still standing. When a temple goes down, the clan gets a protection window before it can be hit again. Individual players climb a rank list, and clans move through ages; the feed has shown clans entering the Stone Age.</p>
+<h2 class="sec">Staying alive</h2>
+<p>Food comes off the map. You pick berry bushes and harvest nuts from trees, and you do not want to be caught in a fight on an empty stomach: the publisher's own tip is to avoid fights when you are low on food. Energy runs the other way. The more you have, the faster it restores, so a full bar comes back quickly and a low one crawls. There are beasts to fight, gear to dig up, coal to gather on the Snow Islands, and gold sitting in lava that you can steal if you are willing to go near it. Kill an Imp and you get sulfur for gunpowder. Smelt gold or dig ingots out of the sand and you can summon a Dragon or craft a Labrys. Two places to respect: lava and swamps, especially at night, which is where the publisher tells you to stay away.</p>
+<h2 class="sec">Controls</h2>
+<p>On a desktop keyboard, WASD or the arrow keys move, Space jumps or dashes, the left mouse button attacks and gathers, and the right mouse button attacks automatically. R crafts, B builds, K opens skills. On a phone the same actions sit on the screen: a swipe joystick to move, a hit button to attack and gather, a jump button to jump and dash. The game is built to run in a browser on desktop, phone and tablet, in landscape.</p>
+<h2 class="sec">What the page cannot tell you</h2>
+<p>The publisher's page does not say what anything inside the game costs, how many players share one island, or how long a grand battle lasts. It also does not explain how the ages unlock beyond showing clans moving into them. What it does say clearly is what the game asks of you: food, energy, a clan, and the patience to build something over more than one evening.</p>
+==FAQ
+<details><summary>Do I need to install anything?</summary><p>No. It runs in a browser on desktop, phone or tablet, and it is built for landscape.</p></details>
+<details><summary>Is Yenemy free?</summary><p>The publisher's page does not list a price. The game opens and runs in the browser with no download; what anything inside it costs is not stated on the page we worked from.</p></details>
+<details><summary>Can I play on my own?</summary><p>You can survive alone, but the big fights are clan work. You storm a castle with clanmates, and you defend your own temple with them.</p></details>
+<details><summary>What happens when a temple is destroyed?</summary><p>The attackers take the loot inside, and the clan gets a protection window before it can be hit again.</p></details>
+<details><summary>How do I get a Dragon?</summary><p>Smelt gold or dig ingots out of the sand. The publisher lists the Dragon and the Labrys as the two things that crafting gets you.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. A swipe joystick, a hit button and a jump button replace the keyboard and mouse, and the game is made for landscape.</p></details>

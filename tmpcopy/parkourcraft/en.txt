@@ -1,0 +1,34 @@
+==TITLE
+ParkourCraft - Blocky Jumping Courses
+==DESC
+Small platforms, loose physics, and a chest at the end of every course: a blocky platformer about landing the jump you already planned, or falling again.
+==LEDE
+Small platforms, loose physics, and a chest at the end of every course. A blocky platformer about landing the jump you already planned.
+==ALT
+parkourcraft
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>ParkourCraft is a 3D platformer built from cubes, and the job is simple to describe: get from the start of a course to the chest at the end. The publisher's own framing is that blocky worlds are not famous for smooth movement, and the charm here is in working within that. You run, you jump, and you find out whether the gap you picked was the right one.</p>
+<h2 class="sec">The course, and the only real threat</h2>
+<p>The levels are platforming courses and the danger is the drop. Fall into the hazards below and you are teleported back to the start of the level, which is the whole penalty. Platforms get smaller as you go and they sit at different heights, so the jumps get tighter without the rules changing. At the end there is a treasure chest, and you hit it to take the cash inside.</p>
+<h2 class="sec">The physics, and why they matter</h2>
+<p>This is the part worth reading before you start. The publisher says friction is weaker here than you would expect and the physics are looser for a more fluid feel, which cuts both ways: you keep more speed, and you slide further than your instincts say you will. The cubes make it easy to line a jump up, and the loose physics make it easy to overshoot it anyway. Both statements are the publisher's, and together they explain most of the deaths in the game.</p>
+<h2 class="sec">Positioning over speed</h2>
+<p>The publisher is careful about the word parkour: it calls this mainly platforming with positioning skill rather than full parkour. That is a useful distinction, because it tells you what to practise. You are not chaining wall runs or timing a flow of movement; you are working out where to stand, which edge to leave from, and how much run-up a gap needs.</p>
+<h2 class="sec">Controls</h2>
+<p>The mouse looks around, the left button attacks and interacts, W, A, S and D move, and the spacebar jumps. That is the entire list, and the wide camera angle is there to help: you can see where you are going and what is coming next without fighting the view.</p>
+<h2 class="sec">One thing to know before you open it</h2>
+<p>The publisher lists this version for the browser on desktop, not mobile, and the game details list English, Turkish and Russian. It also answers a question you will probably have: there is another version of this game that is an online player-versus-player affair, and this one is not it. This is a single-player obstacle course, and nothing here is a race against another person.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>The developer is Begma. It runs on Unity in the browser, in landscape. It came out in August 2022 and was last updated in April 2025. The rating shown is 8.4 from around 1,700 votes, which is a solid sample and a slightly lower score than most of the games around it, which fits a game that asks for precision.</p>
+<h2 class="sec">Why the wide camera is doing you a favour</h2>
+<p>The publisher mentions a wide perspective, and in a game where every mistake sends you back to the start, that is not decoration. You can see the next two platforms before you commit to the first jump, which means most of your planning happens while you are still standing safely on the current block. A narrow camera would turn every jump into a guess.</p>
+<h2 class="sec">How a course is built</h2>
+<p>Each course is a run of platforms that gets less generous as it goes. The blocks stay the same size on screen, the gaps do not. Elevation is the second variable: a platform can be higher or lower than the one before it, and a jump that worked on the flat stops working when the landing is a step up.</p>
+==FAQ
+<details><summary>What do I do in each level?</summary><p>Reach the end of the course and hit the treasure chest to take the cash inside.</p></details>
+<details><summary>What happens if I fall?</summary><p>You are teleported back to the start of the level. That is the only penalty.</p></details>
+<details><summary>Why do I keep overshooting jumps?</summary><p>The publisher says friction is weaker than usual and the physics are looser for a fluid feel, so you slide further than you expect.</p></details>
+<details><summary>Is it full parkour?</summary><p>No. The publisher calls it mainly platforming with positioning skill rather than full parkour.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The page lists the browser version for desktop, not mobile. It also lists English, Turkish and Russian.</p></details>
+<details><summary>Is it multiplayer?</summary><p>No. The publisher notes a different version of the game is online PvP, but this one is a single-player obstacle course.</p></details>

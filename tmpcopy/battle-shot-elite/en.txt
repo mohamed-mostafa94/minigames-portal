@@ -1,0 +1,32 @@
+==TITLE
+Battle Shot Elite - Team Shooter Against Bots
+==DESC
+Two teams, two flags, and a scoreboard that will not tell you the other soldiers are machines: a browser shooter that looks like online play and is not.
+==LEDE
+Two teams, two flags, and a scoreboard that will not tell you the other soldiers are machines. A browser shooter that looks like online play and is not.
+==ALT
+battle shot elite
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Battle Shot Elite is a 3D first-person shooter built around team matches: Team Deathmatch, where two teams try to eliminate each other for points, and Capture the Flag, where each side tries to take the other's flag back to base. It is a browser game, it plays in landscape, and the publisher lists it for desktop and mobile.</p>
+<h2 class="sec">The thing you should know before you start</h2>
+<p>The game has online elements and it imitates multiplayer, but the publisher's own answer is that it is single-player against bots. That changes how you should read everything else. The teammates who spawn beside you are not people, the opponents hunting you are not people, and the leaderboard you are climbing is not a ranking of human skill. Play it as a training-ground shooter with a team around you and it is a good time. Play it expecting real opponents and you will notice the difference quickly.</p>
+<h2 class="sec">The match, screen by screen</h2>
+<p>Your health and armour sit at the bottom of the screen, the weapon counter in the bottom right, the scores and the timer in the top right, and the map in the top left. The match ends when the timer runs out, so there is always a clock over your shoulder. Enemy health bars appear above them once they have been hit, which tells you whether to finish a target or leave it. Get eliminated and you respawn after a few seconds, back into the same fight.</p>
+<h2 class="sec">Cash, gear and optional objectives</h2>
+<p>The main menu is where the game's economy lives. You collect a daily reward in cash, you read a list of optional objectives you can complete on the side, and you spend the money in the shop on new gear for your soldier. The objectives matter more than they look: they give a session a shape beyond chasing the timer.</p>
+<h2 class="sec">Controls</h2>
+<p>The cursor looks and aims, the left button fires, the right button gives you a precise aim. W or the up arrow moves forward, S or down moves back, A and D or the left and right arrows move sideways. The mouse wheel or the number keys cycle weapons, R reloads, Space jumps, and C crouches.</p>
+<h2 class="sec">How to actually win a round</h2>
+<p>The publisher's advice is not to be a lone wolf, and in a team mode that is not sentiment, it is arithmetic: two shooters watching two angles beat one shooter watching one. If you do split off, go in pairs or stay within a few seconds of the group. The other half is patience about the clock. Points come from eliminations and from the objective, and a team that chases kills while the other side walks the flag home loses on the scoreboard even when it wins the firefights.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>The developer is Lucky Try. It came out in December 2024 and was last updated in March 2025. The page lists English, German, Spanish, French, Korean and Russian, and it is available in the browser and on Android. It is free to play, with ads and in-game purchases.</p>
+<h2 class="sec">Who it suits</h2>
+<p>It suits a player who wants the shape of a team shooter without other people in the room: the spawns, the flags, the timer, the shop, the scoreboard, all running at your pace. It does not suit someone who wants real opponents, or who reads the word elite on the box as a promise about difficulty. The bots will shoot you, and they will not surprise you the way a person does.</p>
+==FAQ
+<details><summary>Is it really online?</summary><p>No. The publisher says it has online elements and imitates multiplayer, but it is a single-player game against bots.</p></details>
+<details><summary>What modes are there?</summary><p>Team Deathmatch, where two teams eliminate each other for points, and Capture the Flag, where teams steal the opposing flag and bring it home.</p></details>
+<details><summary>Where is my health?</summary><p>At the bottom of the screen, with armour. Weapon counter is bottom right, scores and timer top right, map top left.</p></details>
+<details><summary>What do the daily rewards and objectives do?</summary><p>The main menu gives a daily cash reward and a list of optional objectives. The cash buys gear in the shop.</p></details>
+<details><summary>How do I get better at it?</summary><p>Stay with your team or move in pairs, and remember the timer. A team chasing kills can lose to a team playing the objective.</p></details>
+<details><summary>Is it free?</summary><p>Yes, with ads and in-game purchases.</p></details>

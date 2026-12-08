@@ -1,0 +1,30 @@
+==TITLE
+WW2 Call of Sniper : missions de sniper dans le navigateur
+==DESC
+Un soldat, un fusil, et une carte pleine d'ennemis qui ne vous ont pas encore repéré : un jeu de sniper à la première personne, mission après mission.
+==LEDE
+Un soldat, un fusil, et une carte pleine d'ennemis qui ne vous ont pas encore repéré. Un jeu de sniper à la première personne, dans le navigateur, mission après mission.
+==ALT
+ww2 call of sniper
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>WW2 Call of Sniper est un jeu de tir à la première personne où l'on incarne un sniper de la Seconde Guerre mondiale. Les missions sont solitaires : on arrive dans une zone, on trouve une position, et on la nettoie avant d'être repéré. L'éditeur le dit lui-même, un fusil puissant ne suffit pas, c'est le soldat derrière qui fait la différence. Le jeu tourne dans le navigateur sans téléchargement, en paysage, et l'éditeur le donne pour ordinateur et téléphone.</p>
+<h2 class="sec">Avant d'entrer</h2>
+<p>On ne part pas en mission avec l'arme que le jeu vous tend. D'abord on choisit son équipement, entre une configuration sniper et une configuration d'assaut, ce qui revient à décider à quelle distance on veut combattre. L'argent gagné en mission débloque d'autres armes et d'autres équipements. Ensuite on choisit un type de partie : Bombe, Sniper ou Espace. Chacun change les armes et les cartes, si bien qu'un seul jeu peut en donner l'impression de trois. Seul le mode Bombe est ouvert au départ, le reste vient en jouant.</p>
+<h2 class="sec">Sur le terrain</h2>
+<p>La santé et les munitions sont en haut à droite, le nombre d'ennemis restants en haut à gauche, et le radar juste sous le compteur d'ennemis indique où sont les hostiles et où sont les objets. Ce radar fait la différence entre une mission propre et une fusillade. Les ennemis attaquent dès qu'ils vous détectent, et certains vous détectent bien plus vite que d'autres : les chiens sont ceux à surveiller. Si votre santé tombe à zéro, la mission repart de zéro. Éliminez tous les ennemis et vous êtes payé avant de passer à la suivante. Les conseils de l'éditeur valent d'être répétés parce qu'ils viennent du jeu : scannez la zone à la lunette avant de bouger, attirez les chiens à l'écart du groupe et réglez-les seuls, et ne gaspillez pas vos cartouches.</p>
+<h2 class="sec">Commandes</h2>
+<p>La souris vise et regarde, le clic gauche tire, le clic droit donne une visée précise. WASD déplace, les touches numériques changent d'arme, R recharge, G lance une grenade, Espace saute et Maj sprinte. C'est toute la liste, il n'y a rien d'autre à retenir.</p>
+<h2 class="sec">L'option Équipe</h2>
+<p>L'écran de partie propose une option Équipe, et il est facile d'y voir du jeu avec d'autres personnes. Ce n'est pas le cas. L'éditeur précise qu'elle vous donne un soldat géré par l'ordinateur qui vous suit et vous aide, et rien de plus. Il n'y a pas d'adversaire en ligne ici.</p>
+<h2 class="sec">Ce que l'éditeur reconnaît</h2>
+<p>Deux remarques honnêtes viennent de sa propre page. La première : le jeu ne tourne peut-être pas de la façon la plus fluide, mais l'image reste assez claire pour savoir ce qu'on fait. La seconde porte sur la fidélité : la page dit que le jeu tente de retrouver l'allure et le comportement des fusils anciens, sans prétendre à une simulation. Si vous cherchez un jeu de guerre parfaitement fluide ou une leçon de balistique, ce n'est pas celui-là. Si vous voulez une boucle de missions courte avec une lunette, un radar et une raison d'être prudent, c'est celui-là.</p>
+<h2 class="sec">Comment se déroule une session</h2>
+<p>Une session est courte. On choisit une mission parmi celles qui sont débloquées, on apparaît sur la carte, on scanne, on tire, et soit on nettoie la zone, soit on recommence. Entre deux missions, on dépense ce qu'on a gagné dans l'arme ou l'équipement suivant, et c'est la seule progression du jeu. Il n'y a pas de carte de campagne à étudier ni d'histoire à suivre : les missions sont le contenu.</p>
+==FAQ
+<details><summary>Peut-on jouer avec des amis ?</summary><p>Non. L'option Équipe de l'écran de partie donne un soldat contrôlé par l'ordinateur qui vous suit et vous aide. Il n'y a pas de jeu en ligne.</p></details>
+<details><summary>Quels types de partie existe-t-il ?</summary><p>Bombe, Sniper et Espace. Ils changent les armes et les cartes. Seul Bombe est débloqué au départ.</p></details>
+<details><summary>Peut-on choisir son arme ?</summary><p>Oui. On choisit un équipement sniper ou assaut avant la mission, et l'argent gagné débloque d'autres armes et équipements.</p></details>
+<details><summary>Que se passe-t-il si on meurt ?</summary><p>La mission recommence. En éliminant tous les ennemis de la zone, on est payé et on passe à la suivante.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>L'éditeur le donne pour navigateur sur ordinateur et téléphone, en paysage. La liste de commandes qu'il fournit est au clavier et à la souris.</p></details>
+<details><summary>Est-ce historiquement fidèle ?</summary><p>La réponse de l'éditeur est prudente : le jeu cherche à retrouver l'allure et le comportement des fusils anciens, sans se présenter comme une simulation.</p></details>

@@ -1,0 +1,36 @@
+==TITLE
+ParkourCraft : des parcours en cubes
+==DESC
+Des plateformes étroites, une physique flottante, et un coffre au bout de chaque parcours : un jeu de plateforme en cubes où il s'agit de réussir le saut prévu.
+==LEDE
+Des plateformes étroites, une physique flottante, et un coffre au bout de chaque parcours. Un jeu de plateforme en cubes où il s'agit de réussir le saut prévu.
+==ALT
+parkourcraft
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>ParkourCraft est un jeu de plateforme 3D fait de cubes, et la tâche se résume simplement : aller du départ d'un parcours au coffre à l'arrivée. L'éditeur le dit lui-même, les mondes en blocs ne sont pas réputés pour la fluidité de leurs déplacements, et le charme tient ici au fait de jouer dans ces limites. On court, on saute, et on découvre si l'écart choisi était le bon.</p>
+<h2 class="sec">Le parcours, et le seul vrai danger</h2>
+<p>Les niveaux sont des parcours de plateforme et le danger, c'est la chute. Tomber dans les pièges en dessous vous renvoie au départ du niveau, et c'est toute la punition. Les plateformes rétrécissent à mesure et se placent à des hauteurs différentes : les sauts se resserrent sans que les règles changent. À la fin, un coffre au trésor qu'on frappe pour prendre les pièces.</p>
+<h2 class="sec">La physique, et pourquoi elle compte</h2>
+<p>C'est la partie à lire avant de commencer. L'éditeur indique que le frottement est plus faible qu'on ne l'attend et que la physique est plus lâche pour un rendu plus fluide : cela joue dans les deux sens, on garde plus de vitesse et on glisse plus loin que l'instinct ne le dit. Les cubes facilitent l'alignement d'un saut, et la physique lâche facilite le dépassement. Les deux constats sont de l'éditeur, et ensemble ils expliquent la plupart des morts du jeu.</p>
+<h2 class="sec">La position avant la vitesse</h2>
+<p>L'éditeur est prudent avec le mot parkour : il parle surtout de plateforme avec une compétence de placement, pas de parkour complet. La distinction est utile, parce qu'elle dit quoi travailler. On nenchaîne pas des courses sur les murs ni un enchaînement de mouvements : on décide où se tenir, de quel bord partir, et de l'élan qu'exige un écart.</p>
+<h2 class="sec">Commandes</h2>
+<p>La souris regarde autour, le clic gauche attaque et interagit, W, A, S et D déplacent, et l'espace saute. C'est toute la liste, et l'angle de caméra large est là pour aider : on voit où l'on va et ce qui arrive sans se battre avec la vue.</p>
+<h2 class="sec">À savoir avant d'ouvrir le jeu</h2>
+<p>L'éditeur donne cette version pour le navigateur sur ordinateur, pas sur téléphone, et les détails listent l'anglais, le turc et le russe. Il répond aussi à une question qu'on se posera : une autre version du jeu est un affrontement en ligne entre joueurs, et ce n'est pas celle-ci. Celle-ci est un parcours d'obstacles solo, sans course contre une autre personne.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le développeur est Begma. Le jeu tourne sous Unity dans le navigateur, en paysage. Il est sorti en août 2022 et a été mis à jour en avril 2025. La note affichée est de 8,4 sur environ 1 700 votes, un échantillon solide et un score un peu plus bas que la plupart des jeux voisins, ce qui convient à un jeu qui demande de la précision.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime refaire jusqu'à ce que le saut passe, et que revenir au départ dix fois ne dérange pas. Pas à qui cherche du combat, une histoire, ou des parties entre amis, ni à qui veut jouer sur téléphone, puisque la page ne mentionne que l'ordinateur.</p>
+<h2 class="sec">Le grand angle vous aide</h2>
+<p>L'éditeur mentionne une perspective large, et dans un jeu où chaque erreur renvoie au départ, ce n'est pas décoratif. On voit les deux plateformes suivantes avant de s'engager sur le premier saut, donc l'essentiel du calcul se fait encore debout sur le bloc.</p>
+<h2 class="sec">Le parcours se resserre</h2>
+<p>Les blocs gardent leur taille, les écarts non. L'autre variable est la hauteur : un saut qui passait à plat cesse de passer quand l'arrivée est un cran plus haut.</p>
+==FAQ
+<details><summary>Que fait-on dans un niveau ?</summary><p>On atteint la fin du parcours et on frappe le coffre pour prendre les pièces.</p></details>
+<details><summary>Que se passe-t-il si je tombe ?</summary><p>On est renvoyé au départ du niveau. C'est la seule punition.</p></details>
+<details><summary>Pourquoi je dépasse toujours mes sauts ?</summary><p>L'éditeur indique un frottement plus faible et une physique plus lâche pour la fluidité : on glisse plus loin que prévu.</p></details>
+<details><summary>Est-ce du vrai parkour ?</summary><p>Non. L'éditeur parle surtout de plateforme avec une compétence de placement.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>La page donne la version navigateur pour ordinateur, pas pour téléphone. Elle liste l'anglais, le turc et le russe.</p></details>
+<details><summary>Y a-t-il du multijoueur ?</summary><p>Non. L'éditeur signale qu'une autre version du jeu est un PvP en ligne, mais celle-ci est un parcours d'obstacles solo.</p></details>

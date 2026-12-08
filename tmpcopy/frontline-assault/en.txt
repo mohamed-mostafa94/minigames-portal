@@ -1,0 +1,34 @@
+==TITLE
+Frontline Assault - Battleground Fire Shooter
+==DESC
+You are past the frontline, alone, and the enemy knows the ground better than you do: a browser shooter about clearing a hostile area before it clears you.
+==LEDE
+You are past the frontline, alone, and the enemy knows the ground better than you do. A browser shooter about clearing a hostile area before it clears you.
+==ALT
+frontline assault
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Frontline Assault is a 3D first-person shooter about being dropped past the front line and into enemy ground with no backup coming. The publisher's description is blunt about the position you are in: you are alone, the enemies know the layout better than you do, and the fight starts the moment somebody spots you. What you have instead of numbers is time to look around before you move.</p>
+<h2 class="sec">Surprise is the whole plan</h2>
+<p>The publisher names the element of surprise as your biggest advantage, and the game is built so that it works. Enemies patrol, and they rely mainly on sight rather than sound, which means a soldier who has not turned around yet has not seen you. Pull up the map when you arrive, get the shape of the area, and mark where the patrols are before you take the first shot. Then take them one at a time. That is the loop the game rewards, and it is a different game if you run in firing.</p>
+<h2 class="sec">How a mission runs</h2>
+<p>You spawn in a relatively safe spot and you are free to explore at your own pace. Health sits at the top centre of the screen, and the number of hostiles left is tracked down the left side, so you always know how much of the job remains. When your health reaches zero the mission restarts. Clear every soldier in the area and the mission is done, which pays you and unlocks more missions to choose from.</p>
+<h2 class="sec">Money, weapons and the score at the end</h2>
+<p>Before a mission you can change your primary weapon and the grenades you carry, and both cost money. That money comes from finishing missions, so the first few runs are also the ones that decide what you can bring later. What you earn depends on how the mission went: the publisher pays bonuses for headshots and for finishing with most of your health intact, which quietly pushes you toward the careful style the rest of the game is built around.</p>
+<h2 class="sec">Controls</h2>
+<p>The cursor looks and aims, the left button fires, and the right button gives you a precise aim. W or the up arrow moves forward, S or down moves back, A and D or the left and right arrows move sideways. G throws a grenade, R reloads, Space jumps, and Shift crouches. Note that Shift crouches here rather than sprints, which is the opposite of what most shooters teach your hands.</p>
+<h2 class="sec">Free, offline, and what the page does not promise</h2>
+<p>The game is free to play, with the option of watching ads for extra bonuses. On playing offline, the publisher says there appear to be options to download the files, while adding that it works well in a stable browser, so treat the browser as the supported route. The page also says nothing about playing against other people; everything described here is a single-player mission against patrolling enemies.</p>
+<h2 class="sec">Reading the map before contact</h2>
+<p>The map is not decoration. The publisher's tip is to open it the moment you arrive and mark where the patrols are standing, because the game gives you a free look at the layout before anyone knows you are there. What the map will not do is fight for you. Patrols move, and a mark that was right thirty seconds ago can put you in front of a soldier who has already turned around.</p>
+<h2 class="sec">Details worth knowing</h2>
+<p>It is built on Unity and runs as WebGL in the browser, in landscape, on desktop and mobile. The developer is 9 Pixels, the page lists English as the only language, the game came out in June 2024 and was last updated in April 2025. The player rating shown on the page is 8.6 from 376 votes, which is a small sample.</p>
+<h2 class="sec">Who it suits</h2>
+<p>It suits a player who likes a short, tense mission and does not mind restarting one. It does not suit someone who wants a squad to talk to, a story to follow, or a shooter where the sprint key is the sprint key. The appeal is the ten minutes before the shooting starts.</p>
+==FAQ
+<details><summary>Is it free?</summary><p>Yes. It is free to play, and the publisher says you can watch ads for extra bonuses.</p></details>
+<details><summary>Can I play it offline?</summary><p>The publisher says there appear to be options to download the files, but that it works well in a stable browser. The browser is the safe assumption.</p></details>
+<details><summary>Is there multiplayer?</summary><p>The publisher's page describes single-player missions against patrolling enemies and does not mention playing against other people.</p></details>
+<details><summary>What does Shift do?</summary><p>It crouches. In this game Shift is not sprint.</p></details>
+<details><summary>What happens if my health reaches zero?</summary><p>The mission restarts. You keep the missions you have already unlocked.</p></details>
+<details><summary>How do I earn more money?</summary><p>Finish missions. Your payout depends on how the mission went, with bonuses for headshots and for finishing with most of your health left.</p></details>

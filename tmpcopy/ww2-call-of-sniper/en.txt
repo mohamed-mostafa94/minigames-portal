@@ -1,0 +1,30 @@
+==TITLE
+WW2 Call of Sniper - Solo Sniper Missions in the Browser
+==DESC
+One soldier, one rifle, and a map full of enemies who have not spotted you yet: a first-person sniper game you play in the browser, mission after mission.
+==LEDE
+One soldier, one rifle, and a map full of enemies who have not noticed you yet. A first-person sniper game you play in the browser, mission by mission.
+==ALT
+ww2 call of sniper
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>WW2 Call of Sniper is a first-person shooter about being a sniper in the Second World War. You take solo missions: drop into an area, find a position, and clear it out before you are spotted. The publisher's own framing is that a powerful rifle only helps so much, and the soldier behind it does the rest. It is a browser game rather than a download, it runs in landscape, and the publisher lists it for desktop and mobile.</p>
+<h2 class="sec">Before you go in</h2>
+<p>You do not start a mission with whatever the game hands you. First you pick a loadout, and the choice is between a sniper setup and an assault setup, which is really a choice about how close you intend to get. Cash earned from missions unlocks more weapons and more gear. After that you pick a match type: Bomb, Sniper or Space. Each one changes the weapons and the maps, so the same game can feel like three different ones. Only Bomb is open when you begin; the others come as you play.</p>
+<h2 class="sec">In the field</h2>
+<p>Your health and your ammunition sit in the top right corner, the number of enemies left sits in the top left, and the radar runs just under the enemy counter, showing where hostiles are and where the items are. That radar is the difference between a clean mission and a firefight. Enemies attack once they detect you, and some of them detect you much faster than others: the dogs are the ones to watch. Lose all your health and the mission restarts. Clear every enemy and you get paid and move on to the next one. The publisher's tips are worth repeating because they come from the game itself: use the scope to scan before you move, pull dogs away from the group and deal with them alone, and do not waste rounds.</p>
+<h2 class="sec">Controls</h2>
+<p>The mouse looks and aims, the left button fires, and the right button gives you a precise aim. WASD moves, the number keys cycle weapons, R reloads, G throws a grenade, Space jumps and Shift sprints. That is the whole scheme: no leaning, no prone, nothing to memorise beyond the list.</p>
+<h2 class="sec">The Team option</h2>
+<p>The match screen offers a Team option, and it is easy to read that as playing with other people. It is not. The publisher says it gives you an AI soldier who follows you and helps, and that is all it means. There is no online opponent in this one.</p>
+<h2 class="sec">What the publisher admits</h2>
+<p>Two honest notes come from the publisher's own page. The first is that the game may not run the smoothest, while the visuals stay clear enough to know what you are doing. The second is about accuracy: it says the game makes an attempt at the look and behaviour of older rifles rather than claiming a simulation. If you want a period shooter that runs like glass or teaches you ballistics, this is not that game. If you want a short mission loop with a scope, a radar and a reason to be careful, it is.</p>
+<h2 class="sec">How a session goes</h2>
+<p>A session is short. You pick a mission from the ones you have unlocked, you spawn, you scan, you take your shots, and you either clear the area or restart it. Between missions you spend what you earned on the next weapon or the next piece of gear, and that is the only progression the game offers. There is no campaign map to study and no story to follow: the missions are the content.</p>
+==FAQ
+<details><summary>Can I play with friends?</summary><p>No. The Team option on the match screen gives you an AI soldier who follows and helps you. There is no online play.</p></details>
+<details><summary>What match types are there?</summary><p>Bomb, Sniper and Space. They change the weapons and the maps. Only Bomb is unlocked when you start.</p></details>
+<details><summary>Can I choose my weapon?</summary><p>Yes. You pick a sniper or an assault loadout before the mission, and cash from missions unlocks more weapons and gear.</p></details>
+<details><summary>What happens if I die?</summary><p>You restart the mission. Clear every enemy in the area and you are paid and sent to the next one.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The publisher lists it for browser on desktop and mobile, in landscape. The control list it gives is keyboard and mouse.</p></details>
+<details><summary>Is it historically accurate?</summary><p>The publisher's own answer is careful: the game tries to capture the look and behaviour of older rifles, and it does not claim to be a simulation.</p></details>

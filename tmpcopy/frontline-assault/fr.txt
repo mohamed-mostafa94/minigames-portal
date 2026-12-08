@@ -1,0 +1,34 @@
+==TITLE
+Frontline Assault : combattre en terrain ennemi
+==DESC
+Vous êtes passé derrière la ligne de front, seul, et l'ennemi connaît le terrain mieux que vous : un jeu de tir dans le navigateur, une zone hostile à nettoyer.
+==LEDE
+Vous êtes passé derrière la ligne de front, seul, et l'ennemi connaît le terrain mieux que vous. Un jeu de tir dans le navigateur : nettoyer une zone hostile avant qu'elle ne vous nettoie.
+==ALT
+frontline assault
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Frontline Assault est un jeu de tir 3D à la première personne : on vous dépose derrière la ligne de front, en terrain ennemi, sans renfort à attendre. La description de l'éditeur est directe sur votre situation. Vous êtes seul, les ennemis connaissent les lieux mieux que vous, et le combat commence à la seconde où quelqu'un vous voit. Ce que vous avez à la place du nombre, c'est le temps de regarder autour de vous avant de bouger.</p>
+<h2 class="sec">La surprise fait tout le plan</h2>
+<p>L'éditeur désigne l'effet de surprise comme votre meilleur atout, et le jeu est construit pour que cela marche. Les ennemis patrouillent, et ils se fient surtout à la vue plutôt qu'au bruit : un soldat qui ne s'est pas retourné ne vous a pas vu. Ouvrez la carte en arrivant, prenez la forme de la zone, et repérez les patrouilles avant de tirer le premier coup. Ensuite, traitez-les un par un. C'est la boucle que le jeu récompense, et c'en est un autre si vous entrez en tirant.</p>
+<h2 class="sec">Comment se déroule une mission</h2>
+<p>Vous apparaissez dans un endroit relativement sûr et vous explorez à votre rythme. La santé s'affiche en haut au centre, et le nombre d'hostiles restants est suivi sur le côté gauche, donc vous savez toujours ce qu'il reste à faire. Si la santé tombe à zéro, la mission recommence. Éliminez tous les soldats de la zone et la mission est terminée, ce qui vous paie et débloque d'autres missions.</p>
+<h2 class="sec">Argent, armes et résultat final</h2>
+<p>Avant une mission, vous pouvez changer votre arme principale et les grenades que vous portez, et les deux coûtent de l'argent. Cet argent vient des missions terminées : les premières parties décident donc de ce que vous pourrez emporter ensuite. Le gain dépend du déroulement de la mission. L'éditeur accorde des bonus pour les tirs à la tête et pour avoir terminé avec l'essentiel de sa santé, ce qui pousse discrètement vers le style prudent sur lequel repose tout le reste.</p>
+<h2 class="sec">Commandes</h2>
+<p>Le curseur regarde et vise, le clic gauche tire, le clic droit donne une visée précise. W ou la flèche haut avance, S ou la flèche bas recule, A et D ou les flèches latérales déplacent sur le côté. G lance une grenade, R recharge, Espace saute, et Maj fait s'accroupir. À noter : Maj sert ici à s'accroupir et non à sprinter, l'inverse de ce que la main a appris dans la plupart des jeux de tir.</p>
+<h2 class="sec">Gratuit, hors ligne, et ce que la page ne promet pas</h2>
+<p>Le jeu est gratuit, avec la possibilité de regarder des publicités pour des bonus supplémentaires. Sur le jeu hors ligne, l'éditeur dit qu'il semble exister des options pour télécharger les fichiers, tout en ajoutant qu'il fonctionne bien dans un navigateur stable : considérez le navigateur comme la voie normale. La page ne dit rien non plus du jeu contre d'autres personnes ; tout ce qui est décrit ici est une mission solo contre des ennemis en patrouille.</p>
+<h2 class="sec">Lire la carte avant le contact</h2>
+<p>La carte n'est pas décorative. Le conseil de l'éditeur est de l'ouvrir dès l'arrivée et de repérer où se tiennent les patrouilles, parce que le jeu vous offre un regard gratuit sur les lieux avant que quiconque sache que vous êtes là. Ce que la carte ne fera pas, c'est se battre à votre place. Les patrouilles bougent, et une marque juste il y a trente secondes peut vous mettre devant un soldat déjà retourné.</p>
+<h2 class="sec">Détails à connaître</h2>
+<p>Le jeu est bâti sur Unity et tourne en WebGL dans le navigateur, en paysage, sur ordinateur et téléphone. Le développeur est 9 Pixels, la page ne liste que l'anglais, le jeu est sorti en juin 2024 et a été mis à jour en avril 2025. La note affichée est de 8,6 sur 376 votes, ce qui reste un petit échantillon.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui aime une mission courte et tendue et ne craint pas de la recommencer. Pas à qui cherche une escouade avec qui parler, une histoire à suivre, ou un jeu de tir où la touche de sprint fait sprinter. Tout l'intérêt tient dans les dix minutes qui précèdent les premiers coups de feu.</p>
+==FAQ
+<details><summary>Est-ce gratuit ?</summary><p>Oui. Le jeu est gratuit, et l'éditeur indique qu'on peut regarder des publicités pour des bonus supplémentaires.</p></details>
+<details><summary>Peut-on jouer hors ligne ?</summary><p>L'éditeur dit qu'il semble exister des options pour télécharger les fichiers, mais que le jeu fonctionne bien dans un navigateur stable. Le navigateur est l'hypothèse sûre.</p></details>
+<details><summary>Y a-t-il du multijoueur ?</summary><p>La page de l'éditeur décrit des missions solo contre des ennemis en patrouille et ne mentionne pas de jeu contre d'autres personnes.</p></details>
+<details><summary>À quoi sert Maj ?</summary><p>À s'accroupir. Dans ce jeu, Maj ne fait pas sprinter.</p></details>
+<details><summary>Que se passe-t-il si la santé tombe à zéro ?</summary><p>La mission recommence. Vous gardez les missions déjà débloquées.</p></details>
+<details><summary>Comment gagner plus d'argent ?</summary><p>En terminant des missions. Le paiement dépend de leur déroulement, avec des bonus pour les tirs à la tête et pour avoir terminé avec l'essentiel de sa santé.</p></details>
