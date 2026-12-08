@@ -282,3 +282,11 @@ games run the GamePix player, 6 run the GameMonetize player, and 3 are self-host
 further game directories on disk (box-tower, connect-4, four-colors, master-chess, mini-golf,
 moto-x3m, slope, spider-solitaire, all y8.com embeds) are not in the catalogue, not in the
 sitemap and not served: they answer 404 live.
+
+## Build step: run rebuild.py, never b2.py alone
+
+b2.py regenerates every page from that page's frozen source, so it silently undoes
+page-level fixes: running it alone brought the footer "Cards" link back on 435 pages
+after fix_footer_cards.py had removed it (9 Dec). The fixes are a build step, not a
+one-off repair. Always `python3 tools/gen/rebuild.py`, which runs b2 and then every
+correction in order, ending with the sitemaps and the cards guard.
