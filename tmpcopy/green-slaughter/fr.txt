@@ -1,0 +1,25 @@
+==TITLE
+Green Slaughter - jeu de tir de zombies gratuit sur ordinateur
+==DESC
+Un jeu de tir à défilement latéral : on se déplace au clavier, on vise à la souris, et on tient face à une horde de créatures vertes et bleues avec un hélicoptère derrière soi.
+==LEDE
+Un jeu de tir à défilement latéral : on se déplace au clavier, on vise à la souris, et on tient face à une horde de créatures vertes et bleues avec un hélicoptère derrière soi.
+==ALT
+green slaughter
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Green Slaughter est un jeu de tir à défilement latéral contre une horde de zombies. L'éditeur pose la scène comme un combat pour survivre, avec une panoplie d'armes, des niveaux à traverser et quelque chose de caché sous les tirs. À l'écran : un héros trapu armé d'un fusil, un hélicoptère stationné derrière lui et des créatures qui arrivent des deux côtés.</p>
+<h2 class="sec">Les contrôles, et pourquoi c'est un jeu d'ordinateur</h2>
+<p>Clavier pour se déplacer, souris pour viser et tirer. C'est la ligne de contrôle de l'éditeur, et c'est pourquoi cette page est rangée avec les jeux d'ordinateur : un téléphone n'a pas de clavier pour se déplacer ni de curseur pour viser, et le jeu tourne dans le cadre de l'éditeur, où l'on ne peut pas ajouter de boutons à l'écran. Ouvrez-le sur un portable ou un ordinateur de bureau.</p>
+<h2 class="sec">Comment se passe un combat</h2>
+<p>Les ennemis arrivent de gauche et de droite et il faut continuer à bouger. Le conseil de l'éditeur : viser la tête est bien plus efficace que le corps, ce qui récompense un curseur stable plutôt que rapide. En haut de l'écran : la vie, les vies restantes, les munitions et le score, de quoi savoir en un coup d'œil dans quelle situation vous êtes.</p>
+<h2 class="sec">Niveaux et progression</h2>
+<p>Passer une vague fait avancer, et l'éditeur décrit des niveaux à franchir et des mystères à découvrir en chemin. L'arme du départ n'est pas celle de la fin ; la horde lâche ce qu'il faut si vous pouvez l'atteindre.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu de stratégie et il n'y a rien à construire : viser, bouger, rester en vie. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 8,6 sur 454 votes.</p>
+==FAQ
+<details><summary>Puis-je y jouer sur téléphone ?</summary><p>Non. Il faut un clavier pour se déplacer et une souris pour viser et tirer, c'est pourquoi il figure ici avec les jeux d'ordinateur. Ouvrez-le sur un portable ou un ordinateur de bureau.</p></details>
+<details><summary>Quels sont les contrôles ?</summary><p>Clavier pour se déplacer, souris pour viser et tirer.</p></details>
+<details><summary>Des conseils ?</summary><p>Le conseil de l'éditeur : viser la tête, bien plus efficace que le corps, et ne pas rester immobile.</p></details>
+<details><summary>Y a-t-il plusieurs niveaux ?</summary><p>Oui. On avance en éliminant les ennemis, et l'éditeur décrit des niveaux à traverser.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>

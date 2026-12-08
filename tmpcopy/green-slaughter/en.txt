@@ -1,0 +1,25 @@
+==TITLE
+Green Slaughter - free online zombie shooter for computer
+==DESC
+A side-scrolling zombie shooter: move with the keyboard, aim with the mouse, and hold the line against a horde of green and blue creatures with a helicopter at your back.
+==LEDE
+A side-scrolling zombie shooter: move with the keyboard, aim with the mouse, and hold the line against a horde of green and blue creatures with a helicopter at your back.
+==ALT
+green slaughter
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Green Slaughter is a side-scrolling shooter against a horde of zombies. The publisher sets the scene as a fight for survival with a spread of guns, levels to work through and something hidden underneath the shooting. What you see on screen is a squat hero with a rifle, a helicopter parked behind him, and creatures crowding in from both sides.</p>
+<h2 class="sec">The controls, and why this one is a computer game</h2>
+<p>Keyboard to move, mouse to aim and shoot. That is the publisher's own control line, and it is the reason this page is shelved with the computer games: a phone has no keyboard to move with and no cursor to aim, and the game runs inside the publisher's frame where no on-screen buttons can be added. Open it on a laptop or a desktop.</p>
+<h2 class="sec">How a fight goes</h2>
+<p>Enemies come at you from left and right and you keep moving. The publisher's hint is that aiming for the head is far more efficient than body shots, which rewards a steady cursor over a fast one. The top of the screen carries your health, your remaining lives, your ammo and your score, so a glance tells you how much trouble you are in.</p>
+<h2 class="sec">Levels and progress</h2>
+<p>Beating a wave moves you forward, and the publisher describes levels to clear and mysteries to uncover as you go. The gun you start with is not the gun you finish with; the horde drops what you need if you can reach it.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a strategy game and there is nothing to build: it is aiming, moving and staying alive. It runs in the browser with no install and no account. The publisher's page shows a rating of 8.6 from 454 votes.</p>
+==FAQ
+<details><summary>Can I play it on a phone?</summary><p>No. It needs a keyboard to move and a mouse to aim and shoot, so it is listed here with the computer games. Open it on a laptop or desktop.</p></details>
+<details><summary>What are the controls?</summary><p>Keyboard to move, mouse to aim and fire.</p></details>
+<details><summary>Any tips?</summary><p>The publisher's own hint is to aim for the head, which does far more damage than body shots, and to keep moving.</p></details>
+<details><summary>Is there more than one level?</summary><p>Yes. You advance by clearing enemies, and the publisher describes levels to work through.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

@@ -3217,6 +3217,24 @@
     "ar": "Archer 2023",
     "fr": "Archer 2023"
    }
+  },
+  {
+   "slug": "green-slaughter",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Green Slaughter - free online zombie shooter for computer",
+    "ar": "Green Slaughter - لعبة تصويب زومبي مجانية على الحاسب",
+    "fr": "Green Slaughter - jeu de tir de zombies gratuit sur ordinateur"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Green Slaughter",
+    "ar": "Green Slaughter",
+    "fr": "Green Slaughter"
+   }
   }
  ]
 }
