@@ -36,6 +36,14 @@ Rollback is a redeploy of the previous commit, which is tracked. `deploy.zip` is
 gitignored and is not an artifact to rely on: the previous build tag names the tree
 that was served, and that tree is the commit before the current one.
 
+## A tag that lags
+
+A data-only change (a title string, a catalogue entry, a copy file) can go live
+without a restamp, so the tag can name the content commit one behind the tree
+actually served. That is accepted: the next content commit restamps every page
+naturally. Do not fix a lagging tag by rewriting a pushed commit or force-pushing
+main; a tag that lags is a small lie, a rewritten main is a big one.
+
 ## What a deploy commit is
 
 `tools/gen/stamp_build.py <content sha>` writes the tag, then `deploy.zip` is built from
