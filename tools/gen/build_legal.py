@@ -29,6 +29,15 @@ SPEC = {
         fr=dict(title="Politique de cookies | Box Games", h1="Politique de cookies",
                 desc="Tous les cookies et tout ce que Box Games garde dans votre navigateur, à quoi sert chacun, combien de temps il reste et comment le supprimer."),
     ),
+    "contact": dict(
+        dir="contact",
+        en=dict(title="Contact | Box Games", h1="Contact",
+                desc="How to reach Box Games: take a game down, report something broken, ask about privacy or suggest a game."),
+        ar=dict(title="تواصل معنا | بوكس جيمز", h1="تواصل معنا",
+                desc="كيف تصل إلى بوكس جيمز: رفع لعبة، أو الإبلاغ عن خلل، أو سؤال عن الخصوصية، أو اقتراح لعبة."),
+        fr=dict(title="Contact | Box Games", h1="Contact",
+                desc="Comment joindre Box Games : retirer un jeu, signaler une panne, poser une question de confidentialité ou proposer un jeu."),
+    ),
 }
 
 
@@ -68,6 +77,9 @@ def build(slug, lang):
 
     # 5. the article body
     body = (LEGAL / ("%s-%s.html" % (slug, lang))).read_text(encoding="utf-8").strip()
+    if "__ADDRESS__" in body:
+        raise SystemExit("%s %s: the body still holds __ADDRESS__ - the contact address has not "
+                         "been decided, so this page cannot be built yet" % (slug, lang))
     m = re.search(r'<div class="article">.*?</div>\s*(?=<footer)', t, re.S)
     if not m:
         raise SystemExit("%s %s: no article block in the shell" % (slug, lang))
