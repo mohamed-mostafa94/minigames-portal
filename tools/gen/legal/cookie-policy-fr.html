@@ -1,0 +1,51 @@
+<h2 class="sec">Ce que couvre cette page</h2>
+<p>Les cookies sont de petits fichiers qu'un site demande à votre navigateur de garder pour reconnaître ce même navigateur plus tard. Box Games en utilise très peu, et l'essentiel de ce que le site retient de vous tient dans le stockage local du navigateur plutôt que dans un cookie. Les deux sont décrits ici : à quoi sert chaque élément, combien de temps il reste et comment le supprimer.</p>
+<p>Il n'y a ni compte ni connexion sur Box Games, donc aucun cookie ne vous garde connecté, et rien ici ne construit un profil de vous pour le vendre.</p>
+
+<h2 class="sec">Le seul cookie que le site pose lui-même</h2>
+<p>Quand vous notez un jeu, ou que vous le marquez comme aimé ou non, le site pose un seul cookie first party appelé <code>bgv</code>. Il ne contient qu'un identifiant aléatoire et rien d'autre : ni nom, ni adresse, ni empreinte de l'appareil, ni liste de ce que vous avez joué.</p>
+<p>Il existe pour une seule raison. Les votes sont stockés côté serveur, une ligne par jeu et par visiteur, et sans identifiant une même personne pourrait noter cent fois le même jeu. C'est cet identifiant qui rend votre vote unique et qui garde le compte honnête.</p>
+<p>Le cookie dure un an, porte l'attribut HttpOnly pour que les scripts de la page ne puissent pas le lire, Secure pour qu'il ne circule que sur une connexion chiffrée, et SameSite=Lax pour qu'il ne parte pas avec des requêtes venues d'autres sites. Il n'est posé que si vous votez. Naviguer sur le site, ouvrir un jeu ou lire un article ne pose rien de notre part.</p>
+<p>Si vous l'effacez, les compteurs ne changent pas et rien ne casse : le site cesse simplement de savoir qu'un vote précédent était le vôtre, et vous pourriez donc revoter sur ce jeu.</p>
+
+<h2 class="sec">La mesure d'audience</h2>
+<p>Box Games utilise Google Analytics, identifiant de mesure G-VQQ0YD6HRC, pour savoir combien de personnes viennent, quelles pages elles ouvrent et quels jeux sont joués. C'est là-dessus que se décident l'ordre de la page d'accueil et le choix des prochains ajouts. La mesure tourne sur chaque page du site, celle-ci comprise.</p>
+<p>Google Analytics pose ses propres cookies, en général <code>_ga</code> et un second nommé d'après l'identifiant de mesure, qui durent jusqu'à deux ans. Ils contiennent un identifiant client aléatoire et sont lus par Google, pas par nous. Google agit comme sous-traitant pour ces données selon ses propres conditions, décrites dans la <a href="https://policies.google.com/privacy" rel="noopener nofollow" target="_blank">politique de confidentialité de Google</a>.</p>
+<p>Ce que nous voyons est agrégé : combien de visites, quelles pages, quels pays. Ce que nous ne voyons pas, c'est qui vous êtes.</p>
+
+<h2 class="sec">Ce que posent les jeux</h2>
+<p>Les jeux ne sont pas les nôtres. Chacun est servi dans un cadre par son éditeur, GamePix ou GameMonetize, et tout ce qui se passe dans ce cadre vous lie à l'éditeur. Ces cadres peuvent poser leurs propres cookies, et ce sont eux qui servent la publicité qui paie les jeux.</p>
+<p>Les éditeurs affichent leur propre bandeau de consentement avant d'utiliser leurs cookies publicitaires. Leurs bandeaux sont à eux d'écrire et à eux de respecter ; Box Games ne les masque pas, ne les restyle pas et n'y répond pas à leur place. Leurs politiques décrivent ce qu'ils stockent :</p>
+<ul>
+<li><a href="https://www.gamepix.com/privacy-cookie" rel="noopener nofollow" target="_blank">Politique de confidentialité et de cookies de GamePix</a></li>
+<li><a href="https://gamemonetize.com" rel="noopener nofollow" target="_blank">GameMonetize</a>, qui publie sa politique sur son propre site</li>
+</ul>
+<p>Nos propres pages ne portent aucun script publicitaire. Si vous n'ouvrez jamais un jeu, rien de ce que sert Box Games ne pose de cookie publicitaire.</p>
+
+<h2 class="sec">Ce qui est gardé dans votre navigateur sans être un cookie</h2>
+<p>Trois petites préférences vivent dans le stockage local, qui reste dans votre navigateur et n'est jamais envoyé au serveur :</p>
+<ul>
+<li><code>bg_lang</code> retient la langue que vous avez choisie, pour que la page suivante s'ouvre dans celle-ci.</li>
+<li><code>bg_mute</code> retient si vous avez coupé le son des jeux.</li>
+<li><code>bg_engine_ok</code> retient qu'un cadre de jeu s'est chargé correctement une fois, pour que le site ne refasse pas une vérification déjà faite.</li>
+</ul>
+<p>Aucune ne vous identifie, et effacer les données du navigateur les supprime toutes les trois.</p>
+
+<h2 class="sec">La liste, au même endroit</h2>
+<ul>
+<li><code>bgv</code> : first party, posé seulement quand vous votez, un an, empêche un visiteur de voter deux fois sur le même jeu.</li>
+<li><code>_ga</code> et <code>_ga_&lt;identifiant de mesure&gt;</code> : posés par Google Analytics sur chaque page, jusqu'à deux ans, indiquent à Google que deux visites viennent du même navigateur pour que les comptes ne soient pas gonflés.</li>
+<li>Cookies posés dans un cadre de jeu : posés par GamePix ou GameMonetize, illisibles pour Box Games, couverts par leurs politiques et leurs bandeaux de consentement.</li>
+<li><code>bg_lang</code>, <code>bg_mute</code>, <code>bg_engine_ok</code> : stockage local et non cookies, jamais envoyés au serveur, aucune donnée personnelle.</li>
+</ul>
+
+<h2 class="sec">L'hébergeur</h2>
+<p>Box Games est servi par le réseau de Cloudflare, qui traite chaque requête pour livrer la page et garder le service en ligne, et tient des journaux techniques ordinaires comme tout hébergeur. La <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener nofollow" target="_blank">politique de confidentialité de Cloudflare</a> couvre ce traitement.</p>
+
+<h2 class="sec">Comment les refuser ou les supprimer</h2>
+<p>Tout navigateur permet de voir les cookies qu'un site a stockés, de les supprimer et de les bloquer site par site ou en bloc. Les réglages se trouvent dans les paramètres de confidentialité ou de contenu, et une fenêtre de navigation privée efface tout à sa fermeture.</p>
+<p>Bloquer les cookies ici a deux effets visibles et pas d'autres : les votes sur les jeux ne sont plus enregistrés, et vos choix de langue et de son sont oubliés d'une visite à l'autre. Les jeux se chargent et se jouent quand même.</p>
+<p>Pour la mesure d'audience en particulier, Google publie un module pour navigateur qui empêche Google Analytics de collecter vos visites sur tous les sites qui l'utilisent : <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener nofollow" target="_blank">module de désactivation de Google Analytics</a>.</p>
+
+<h2 class="sec">Si cela change</h2>
+<p>Si le site se met à poser quelque chose de nouveau, ce sera décrit ici au moment où le changement entre en service, pas après. La <a href="../privacy/">page de confidentialité</a> couvre la question plus large de ce qui est collecté et pourquoi, la <a href="../terms/">page des conditions</a> couvre les règles d'usage du site, et la <a href="../contact/">page de contact</a> est l'endroit où poser la question.</p>

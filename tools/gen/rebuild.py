@@ -35,6 +35,7 @@ STEPS = [
     "fix_poster_fit.py",
     "fix_family_friendly.py",
     "fix_footer_tail.py",
+    "fix_footer_legal.py",
     "fix_home_h1.py",
     "fix_controls_copy.py",
 ]
