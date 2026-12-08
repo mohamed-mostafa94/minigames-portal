@@ -31,7 +31,7 @@ JS = (
     'if(c.effectiveType&&/(^|-)2g$/.test(c.effectiveType))return;'
     'var done=false;'
     'function warm(){if(done)return;done=true;'
-    '["/play/index.pck.gz","/shared/index.wasm.gz"].forEach(function(u){'
+    '["/play/index.pck.br","/shared/index.wasm.br"].forEach(function(u){'
     'try{fetch(u,{credentials:"same-origin",priority:"low"}).catch(function(){});}catch(e){}'
     '});}'
     'function arm(){'

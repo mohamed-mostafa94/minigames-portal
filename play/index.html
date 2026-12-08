@@ -124,6 +124,14 @@ body { height:calc(100% - var(--bar)); position:relative; }
 	window.fetch = async function(input, init){
 		const url = (typeof input === 'string') ? input : input.url;
 		if (/\.(wasm|pck)(\?.*)?$/.test(url)) {
+			// Pre-compressed brotli first: the browser decodes it itself, so the 38 MB wasm never
+			// has to be unpacked in JavaScript before the engine can compile it. The host serves
+			// index.wasm.br with its own Content-Encoding, and answers an unknown path with an HTML
+			// page, so a response that is not the binary falls through to the gzip path below.
+			try {
+				const rb = await origFetch(url + '.br', init);
+				if (rb.ok && rb.body && !/text\/html/i.test(rb.headers.get('content-type') || '')) return rb;
+			} catch(e) { /* fall through */ }
 			try {
 				const r = await origFetch(url + '.gz', init);
 				if (r.ok && r.body) {
@@ -175,9 +183,9 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 	const pct = document.getElementById('pct');
 	const totalBytes = (GODOT_CONFIG.fileSizes['index.pck']||0) + (GODOT_CONFIG.fileSizes['../shared/index.wasm']||0);
 	// Progress events count the unpacked payload. What a phone actually downloads is
-	// index.wasm.gz (9.6 MB) plus index.pck.gz (0.2 MB), so the counter shows that number
+	// index.wasm.br (7.9 MB) plus index.pck.br (0.2 MB), so the counter shows that number
 	// and the play button's "10 MB" pill agrees with it.
-	const WIRE_MB = 9.8;
+	const WIRE_MB = 8.1;
 	let initializing = true;
 
 	function setStatusMode(mode) {
