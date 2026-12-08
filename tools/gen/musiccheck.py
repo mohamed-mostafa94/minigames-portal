@@ -23,6 +23,7 @@ Verdicts:
              load: a human has to play it
 """
 import argparse
+import pathlib
 import json
 import re
 import sys
@@ -105,12 +106,33 @@ def main():
         slugs += [l.strip() for l in open(a.file) if l.strip() and not l.startswith("#")]
     if not slugs:
         raise SystemExit("no slugs")
-    rows = [check(s) for s in slugs]
+    done = {}
+    if a.tsv and pathlib.Path(a.tsv).exists():
+        for line in pathlib.Path(a.tsv).read_text(encoding="utf-8").splitlines():
+            f = line.split("\t")
+            if len(f) >= 3:
+                done[f[0]] = line
+        print("resuming: %d already done" % len(done), file=sys.stderr)
+    slugs = [s for s in slugs if s not in done]
+    rows = []
+    import concurrent.futures as cf
+    with cf.ThreadPoolExecutor(max_workers=4) as ex:
+        futs = {ex.submit(check, s): s for s in slugs}
+        for fu in cf.as_completed(futs):
+            try:
+                r = fu.result()
+            except Exception as e:
+                r = {"slug": futs[fu], "title": "", "verdict": "ERROR", "evidence": str(e)[:120]}
+            rows.append(r)
+            if a.tsv:
+                with open(a.tsv, "a", encoding="utf-8") as f:
+                    f.write("%s\t%s\t%s\t%s\n" % (r["slug"], r["title"], r["verdict"], r["evidence"]))
+                    f.flush()
+                print("  + %s %s" % (r["slug"], r["verdict"]), file=sys.stderr, flush=True)
+
     out = ["%s\t%s\t%s\t%s" % (r["slug"], r["title"], r["verdict"], r["evidence"]) for r in rows]
     print("\n".join(out))
-    if a.tsv:
-        with open(a.tsv, "w", encoding="utf-8") as f:
-            f.write("\n".join(out) + "\n")
+
     counts = {}
     for r in rows:
         counts[r["verdict"]] = counts.get(r["verdict"], 0) + 1
