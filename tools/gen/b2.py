@@ -371,14 +371,22 @@ EXTRA_CSS += ".igrid{padding:0 12px}"
 # Cards below the fold carry their image in data-src and are started by this observer
 # with a 300px margin. The link, the alt text and the name stay in the document, so the
 # crawl sees every game; only the image bytes wait.
-EXTRA_JS = ("<script>document.addEventListener('DOMContentLoaded',function(){"
+# Two ways this used to leave a blank tile until a refresh: the loader only ran on
+# DOMContentLoaded, so a page whose parse finished before the listener was attached never
+# started anything, and an element the observer never saw stayed a transparent gif forever.
+# It now runs at once when the document is already parsed. A blanket "load everything after
+# 2.5 seconds" was tried and removed the same hour: on a page with a hundred tiles it pulled
+# every image at once and cost seconds of cold-start time.
+EXTRA_JS = ("<script>(function(){function run(){"
             "var L=document.querySelectorAll('img[data-src]');if(!L.length)return;"
             "function set(i){var s=i.getAttribute('data-src'),ss=i.getAttribute('data-srcset');"
-            "if(ss)i.setAttribute('srcset',ss);if(s)i.setAttribute('src',s);}"
+            "if(ss)i.setAttribute('srcset',ss);if(s)i.setAttribute('src',s);i.removeAttribute('data-src');}"
             "if(!('IntersectionObserver' in window)){Array.prototype.forEach.call(L,set);return;}"
             "var io=new IntersectionObserver(function(es){es.forEach(function(e){"
             "if(e.isIntersecting){set(e.target);io.unobserve(e.target);}});},{rootMargin:'300px 0px'});"
-            "Array.prototype.forEach.call(L,function(i){io.observe(i);});});</script>")
+            "Array.prototype.forEach.call(L,function(i){io.observe(i);});}"
+            "if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run)}"
+            "else{run()}})();</script>")
 
 
 def defer_gtag(head):
