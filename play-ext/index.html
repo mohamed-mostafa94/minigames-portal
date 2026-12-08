@@ -217,7 +217,7 @@ function fit() {
     try { parent.postMessage({ bg: 'aspect', a: aspect, mode: 0, fill: fillPort }, '*'); } catch (e) {}
   }
   frame.style.width = fw + 'px'; frame.style.height = fh + 'px'; frame.style.transform = 'none';
-  if (fillPort && landscapeGame) turnHint();
+  if (fillPort && landscapeGame && q.get('rot')) turnHint();
   rot.style.display = 'none';
 }
 var backbtn = document.getElementById('backbtn');

@@ -12,7 +12,7 @@ def build(slug):
         s = re.sub(r'<script>\s*window\.dataLayer[^<]*</script>\s*', "", s)
         s = s.replace('<meta name="build" content="', '<meta name="build-bundle" content="')
         files["%s/%s/index.html" % (base, slug)] = s
-    assets = ["assets/favicon.svg", "assets/site.afc942a484.js",
+    assets = ["assets/favicon.svg", "assets/site.832e377310.js",
               "assets/shots/%s-1-v1.webp" % slug] + ["assets/icons/%s-120.v2.webp" % i for i in ICONS] + FONTS
     for a in assets: files[a] = (ROOT/a).read_bytes()
     files["play-ext/index.html"] = (ROOT/"play-ext/index.html").read_bytes()

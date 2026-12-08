@@ -119,7 +119,13 @@
   if(expandBtn){ expandBtn.addEventListener('click', function(e){ e.stopPropagation(); setExpanded(!document.body.classList.contains('expanded')); }); }
   document.addEventListener('keydown', function(e){ if((e.key==='Escape'||e.key==='Esc') && document.body.classList.contains('expanded')){ e.preventDefault(); setExpanded(false); } });
   function start(){
-    if(!started){ frame.src=frame.dataset.src; started=true; }
+    if(!started){
+      // a game we have confirmed really needs landscape carries data-rot on <html>; only then does the
+      // player get the turn-your-phone hint, so a working game is never told its phone is the problem
+      var src=frame.dataset.src||'';
+      if(document.documentElement.hasAttribute('data-rot') && src.indexOf('/play-ext/')>-1 && src.indexOf('rot=')<0){
+        src+=(src.indexOf('?')>-1?'&':'?')+'rot=1'; }
+      frame.src=src; started=true; }
     poster.hidden=true;
     showLoad();
     fitBar();
@@ -190,7 +196,7 @@
     var ifr=fr.querySelector('iframe');
     // never rotate the player iframe: touch mapping and the gamepix consent break when it is rotated, so a
     // landscape game in a portrait window gets the prompt instead and the phone's own rotation does the work
-    var portraitLandscape=landscapeGame() && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing');
+    var portraitLandscape=landscapeGame() && window.innerWidth<=window.innerHeight && document.body.classList.contains('playing') && document.documentElement.hasAttribute('data-rot');
     if(portraitLandscape){ document.body.classList.add('rot-play'); } else { document.body.classList.remove('rot-play'); }
     fr.style.aspectRatio='none'; fr.style.flex=selfHosted?'':'0 0 auto'; // embeds get the box we compute; self-hosted keeps its own sizing
     if(ifr){ ifr.style.transform=''; ifr.style.left=''; ifr.style.right=''; ifr.style.bottom=''; ifr.style.top=''; ifr.style.width=''; ifr.style.height=''; ifr.style.position=''; }
@@ -308,4 +314,70 @@
   b.addEventListener('click',function(e){ e.stopPropagation(); m=!m; try{ localStorage.setItem('bg_mute', m?'1':'0'); }catch(x){} paint(); send(); });
   f.addEventListener('load',function(){ send(); setTimeout(send,1500); setTimeout(send,4000); });
   paint();
+})();
+
+// ---- game page signals: stars and like/dislike -------------------------------------------------
+// The widget markup ships hidden. It only becomes visible when /api/sig answers, so a page whose
+// store is not live yet shows nothing rather than a dead control. One vote per visitor per game per
+// kind, stored server-side; the visitor's own choice is remembered locally for the next page view.
+(function(){
+  var box=document.getElementById('sig'); if(!box) return;
+  var g=box.getAttribute('data-g'); if(!g) return;
+  var stars=[].slice.call(box.querySelectorAll('.b2-star'));
+  var votes=[].slice.call(box.querySelectorAll('.b2-vote'));
+  var elAvg=box.querySelector('[data-avg]'), elCnt=box.querySelector('[data-cnt]');
+  var elLike=box.querySelector('[data-like]'), elDis=box.querySelector('[data-dislike]');
+  var LBL={en:'ratings',ar:'\u062a\u0642\u064a\u064a\u0645\u0627\u062a',fr:'notes'};
+  var lang=(document.documentElement.getAttribute('lang')||'en').slice(0,2); if(!LBL[lang]) lang='en';
+  var KEY='bgvote:'+g, mine={};
+  try{ mine=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ mine={}; }
+
+  function paint(d){
+    var st=(d&&d.stars)||{}, rc=(d&&d.react)||{};
+    var avg=+st.avg||0, n=+st.count||0;
+    elAvg.textContent = n ? avg.toFixed(1) : '\u2013';
+    elCnt.textContent = n ? n+' '+LBL[lang] : '';
+    stars.forEach(function(b){
+      var v=+b.getAttribute('data-v');
+      b.classList.toggle('on', n>0 && avg>=v-0.5);
+      b.classList.toggle('mine', +mine.star===v);
+      b.setAttribute('aria-pressed', +mine.star===v?'true':'false');
+    });
+    if(elLike) elLike.textContent=+rc.like||0;
+    if(elDis) elDis.textContent=+rc.dislike||0;
+    votes.forEach(function(b){
+      var on = +mine.react===+b.getAttribute('data-v');
+      b.setAttribute('aria-pressed', on?'true':'false');
+    });
+  }
+  function send(kind,value){
+    if(box.getAttribute('data-busy')) return;
+    box.setAttribute('data-busy','1');
+    fetch('/api/sig',{method:'POST',credentials:'same-origin',
+      headers:{'content-type':'application/json'},body:JSON.stringify({g:g,kind:kind,value:value})})
+      .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+      .then(function(d){
+        if(kind==='star'){ mine.star = value||0; } else { mine.react = value||0; }
+        try{ localStorage.setItem(KEY, JSON.stringify(mine)); }catch(e){}
+        paint(d);
+      })
+      .catch(function(){})
+      .then(function(){ box.removeAttribute('data-busy'); });
+  }
+  stars.forEach(function(b){
+    b.addEventListener('click', function(){
+      var v=+b.getAttribute('data-v');
+      send('star', +mine.star===v?0:v);
+    });
+  });
+  votes.forEach(function(b){
+    b.addEventListener('click', function(){
+      var v=+b.getAttribute('data-v');
+      send('react', +mine.react===v?0:v);
+    });
+  });
+  fetch('/api/sig?g='+encodeURIComponent(g),{credentials:'same-origin'})
+    .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+    .then(function(d){ paint(d); box.hidden=false; })
+    .catch(function(){ /* no store yet: the widget stays hidden */ });
 })();
