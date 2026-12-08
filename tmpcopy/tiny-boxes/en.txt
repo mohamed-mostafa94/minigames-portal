@@ -1,0 +1,26 @@
+==TITLE
+Tiny Boxes - free online block-matching puzzle
+==DESC
+Three grinning blocks on a grass ledge above the sea, a strict move allowance in the top bar, and one goal: line up three of the same before you run out of moves.
+==LEDE
+Three grinning blocks on a grass ledge above the sea, a strict move allowance in the top bar, and one goal: line up three of the same before you run out of moves.
+==ALT
+tiny boxes
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A small block puzzle with a hard limit on moves. Grinning green boxes sit on a grass ledge above the sea, the level number is in the top bar, and next to it the move counter tells you how many swaps you are allowed. Some of the early levels give you a single move.</p>
+<h2 class="sec">How you play</h2>
+<p>Drag one block onto another to move or combine it, then check the counter. Clear the level and a Victory card comes up with an arrow to the next one; the restart and pause buttons sit in the top bar if you want to try again.</p>
+<h2 class="sec">Why the move limit matters</h2>
+<p>With one or two moves allowed, there is no room to shuffle: you have to read the whole board before you touch anything. That is the puzzle, and it is why the levels are short.</p>
+<h2 class="sec">How it looks</h2>
+<p>Bright cartoon cliffs, a flat turquoise sea and grass ledges, with the blocks the only thing that moves. A white pointing hand shows the first drag. It is clean and easy to read on a phone, though the puzzle underneath is thin.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Drag with a finger or a mouse. It is a portrait game and it fills a 390x844 phone screen edge to edge. The publisher's page shows a rating of 7 from 183 votes.</p>
+==FAQ
+<details><summary>How do I move a block?</summary><p>Drag one block onto another to move or combine it.</p></details>
+<details><summary>What is the counter in the top bar?</summary><p>Your move allowance for the level. Some early levels allow a single move.</p></details>
+<details><summary>What happens when I finish a level?</summary><p>A Victory card appears, and its arrow loads the next level with the counter reset.</p></details>
+<details><summary>Can I restart a level?</summary><p>Yes, the restart button in the top bar. The pause button is beside it.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, it fills a 390x844 screen and the drag works on a touchscreen.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

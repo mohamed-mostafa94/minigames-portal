@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "arcade": 27,
+  "arcade": 28,
   "puzzle": 77,
   "racing": 8,
   "sports": 17,
@@ -9,7 +9,7 @@
   "action": 18,
   "shooting": 8,
   "strategy": 4,
-  "all": 161
+  "all": 162
  },
  "games": [
   {
@@ -3486,6 +3486,24 @@
     "en": "Big Donuts Mania",
     "ar": "Big Donuts Mania",
     "fr": "Big Donuts Mania"
+   }
+  },
+  {
+   "slug": "tiny-boxes",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Tiny Boxes - free online block-matching puzzle",
+    "ar": "Tiny Boxes - لغز مطابقة المكعبات المجاني",
+    "fr": "Tiny Boxes - puzzle de blocs à combiner, gratuit"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Tiny Boxes",
+    "ar": "Tiny Boxes",
+    "fr": "Tiny Boxes"
    }
   }
  ]

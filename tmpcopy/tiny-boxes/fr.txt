@@ -1,0 +1,26 @@
+==TITLE
+Tiny Boxes - puzzle de blocs à combiner, gratuit
+==DESC
+Trois blocs souriants sur un rebord herbeux au-dessus de la mer, un quota de coups strict dans la barre du haut, et un objectif : aligner trois identiques avant d'en manquer.
+==LEDE
+Trois blocs souriants sur un rebord herbeux au-dessus de la mer, un quota de coups strict dans la barre du haut, et un objectif : aligner trois identiques avant d'en manquer.
+==ALT
+tiny boxes
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un petit puzzle de blocs avec une limite de coups serrée. Des cubes verts souriants sont posés sur un rebord herbeux au-dessus de la mer, le numéro du niveau est dans la barre du haut et, à côté, le compteur indique combien d'échanges vous avez le droit de faire. Certains premiers niveaux n'en donnent qu'un.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Faites glisser un bloc sur un autre pour le déplacer ou le combiner, puis regardez le compteur. Le niveau terminé, une carte Victory apparaît avec une flèche vers le suivant ; les boutons recommencer et pause sont dans la barre du haut.</p>
+<h2 class="sec">Pourquoi la limite compte</h2>
+<p>Avec un ou deux coups seulement, il n'y a pas de place pour tâtonner : il faut lire tout le plateau avant de toucher quoi que ce soit. C'est là le puzzle, et c'est pourquoi les niveaux sont courts.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Des falaises cartoon lumineuses, une mer turquoise plate et des rebords d'herbe, les blocs étant la seule chose qui bouge. Une main blanche montre le premier glissement. C'est propre et lisible sur téléphone, même si le puzzle dessous reste mince.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Glissez au doigt ou à la souris. Le jeu est vertical et remplit un écran de téléphone 390x844 de bord à bord. La page de l'éditeur affiche une note de 7 sur 183 votes.</p>
+==FAQ
+<details><summary>Comment déplacer un bloc ?</summary><p>Faites glisser un bloc sur un autre pour le déplacer ou le combiner.</p></details>
+<details><summary>À quoi sert le compteur en haut ?</summary><p>C'est votre quota de coups pour le niveau. Certains premiers niveaux n'en accordent qu'un.</p></details>
+<details><summary>Que se passe-t-il à la fin d'un niveau ?</summary><p>Une carte Victory apparaît et sa flèche charge le niveau suivant, compteur remis à zéro.</p></details>
+<details><summary>Peut-on recommencer un niveau ?</summary><p>Oui, avec le bouton recommencer de la barre du haut, à côté de la pause.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Oui, il remplit un écran 390x844 et le glissement fonctionne au doigt.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>
