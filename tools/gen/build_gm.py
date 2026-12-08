@@ -708,6 +708,24 @@ SPECS = {
         control=("Mouse and keyboard", "فأرة ولوحة مفاتيح", "Souris et clavier"),
         control2=("Aim the pistol and fire", "صوّب المسدّس وأطلق النار", "Visez le pistolet et tirez"),
     ),
+    "subway-sprint-3d": dict(
+        title="Subway Sprint 3D",
+        alt="subway sprint 3d",
+        category=('Arcade', 'أركيد', 'Arcade'),
+        embed="https://play.gamepix.com/subway-sprint-3d/embed?sid=99N79",
+        w=620,
+        h=1000,
+        poster=(620, 1000),
+        fig=('Subway Sprint 3D: the runner seen from behind on a three-lane subway track, two trains blocking the left and right lanes ahead of him, grey city blocks on both sides under a pale blue sky, SCORE 000040 in the top left corner, a coin counter reading 0 in the top right, a City 2915m progress bar across the top and a lightning-bolt ability button in the bottom right corner',
+             'Subway Sprint 3D: العدّاء من الخلف على مسار قطار من ثلاث حارات، وقطاران يسدّان الحارتين اليمنى واليسرى أمامه، ومبانٍ رمادية على الجانبين تحت سماء زرقاء باهتة، وفي الأعلى يساراً SCORE 000040، وفي الأعلى يميناً عدّاد عملات يقرأ 0، وشريط تقدّم City 2915m في أعلى الشاشة، وزر قدرة على شكل صاعقة في الركن الأسفل الأيمن',
+             "Subway Sprint 3D : le coureur vu de dos sur une voie de métro à trois couloirs, deux rames bloquant les couloirs de gauche et de droite devant lui, des immeubles gris de chaque côté sous un ciel bleu pâle, SCORE 000040 en haut à gauche, un compteur de pièces affichant 0 en haut à droite, une barre de progression City 2915m en haut de l'écran et un bouton de capacité en forme d'éclair dans le coin inférieur droit"),
+        genre_en="Arcade",
+        players=("Not listed by the publisher", "غير مذكور عند الناشر", "Non indiqué par l'éditeur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Arrow keys, or the on-screen buttons on a phone", "مفاتيح الأسهم، أو الأزرار على الشاشة في الهاتف", "Touches fléchées, ou les boutons à l'écran sur téléphone"),
+        control2=("Change lane, jump and roll", "غيّر الحارة، واقفز، وتدحرج", "Changez de voie, sautez et roulez"),
+    ),
 }
 
 def lang_of(lang):

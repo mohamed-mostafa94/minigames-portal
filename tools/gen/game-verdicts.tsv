@@ -43,3 +43,4 @@ worms-zone	pass	poster capture 12-07	frame renders the live arena with its leade
 stickman-archero-fight	pass	poster capture 12-07	frame renders the level with its health bar and its own W A S D instruction box
 wild-west-gun-game	pass	poster capture 12-07	frame renders the first-person town view with the game's own objective line
 brutal-zombies	pass	poster capture 12-07	frame renders first-person play with the pistol drawn and the health and ammo readouts
+subway-sprint-3d	pass	builder capture 12-08	plays in the frame at 620x1000 on two configs; pressed play, ran, died, restarted; the capture has no overlay, pointer or focus ring

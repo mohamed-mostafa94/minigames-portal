@@ -2719,6 +2719,24 @@
     "ar": "Brutal Zombies",
     "fr": "Brutal Zombies"
    }
+  },
+  {
+   "slug": "subway-sprint-3d",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Subway Sprint 3D - Play Subway Sprint 3D Free Online",
+    "ar": "العب Subway Sprint 3D مجاناً وبدون تحميل",
+    "fr": "Jouez à Subway Sprint 3D gratuitement en ligne"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Subway Sprint 3D",
+    "ar": "Subway Sprint 3D",
+    "fr": "Subway Sprint 3D"
+   }
   }
  ]
 }

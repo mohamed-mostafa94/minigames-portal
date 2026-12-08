@@ -1,0 +1,47 @@
+==TITLE
+Gulper.io - Play Gulper.io Free Online
+
+==DESC
+A competitive snake arena: eat the coloured pellets, outgrow everyone in the room, and remember the wall does not wrap. Mouse and keyboard, or two thumbs.
+
+==LEDE
+Coloured pellets to eat, a wall that kills instead of wrapping, and other players' heads coming at yours.
+
+==ALT
+gulper.io
+
+==ARTICLE
+## What Gulper.io is
+
+Gulper.io is a competitive 2D game built on the old Snake idea, with other players in the arena instead of a walled corridor. You grow by eating the coloured pellets scattered across the floor, and your ranking follows your size: bigger and longer means higher. The publisher calls the result simple, and at the same time fast and intense.
+
+## What ends a run
+
+Two things, and neither is negotiable. The arena is a large circle closed by a barrier on every side, and unlike some versions of this game the edges do not wrap: touch the wall and your Gulper is destroyed. The second is another player's head. Put your head into any part of another Gulper and your run is over.
+
+What does not kill you matters just as much. You take no damage from another player running into your body, and none from crossing your own. A destroyed player breaks into edible particles, so the arena feeds itself: every crash is somebody's meal.
+
+## The controls
+
+On a computer the mouse sets the direction, and the left button, clicked or held, is the speed boost. On a phone a finger slid around the screen sets the direction, and a second finger, held or tapped, gives the boost. The second finger is the part people miss.
+
+## The arena
+
+You are not alone in it. The publisher says you will run into other players whatever the time of day. You can keep to yourself and work the pellets, or race someone, or challenge them to a game of chicken; the game allows all of it.
+
+Its advice for the opening is to keep your distance and concentrate on growing. The edge of the arena is safe for a while and then is not, because a wall on one side and a player on the other leave nowhere to go. If someone pulls alongside you, head for the middle.
+
+## Playing with people you know
+
+Private rooms are made in the nickname field: your name, then @, then a room name, and your friends enter the same room name. That is also the only reliable way to know you are playing humans, because the publisher says it is hard to tell a bot from a player in games of this kind.
+
+## The details
+
+Developer Tonsomar. It runs in a browser on a computer or a phone, and there is an iOS version. The game's own interface is English only, which is worth knowing if you are playing from somewhere else.
+
+==FAQ
+How do you play Gulper.io?
+Eat the pellets to grow, keep your head away from walls and from other snakes, and boost when you need to close a gap or escape one. Ranking follows size and how long you survive.
+
+Can you play with friends?
+Yes. Enter your nickname as name@room in the name field, and everyone who types the same room name joins the same match.

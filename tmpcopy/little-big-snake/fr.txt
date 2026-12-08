@@ -1,0 +1,47 @@
+==TITLE
+Jouez à Little Big Snake gratuitement en ligne
+
+==DESC
+Une arène de serpents avec de la progression derrière : nectar, insectes et bulles à manger, un Repaire et des animaux à débloquer, un insecte où renaître.
+
+==LEDE
+Nectar, insectes et bulles au menu, un Repaire et des animaux derrière, et un insecte pour voler quand le serpent a disparu.
+
+==ALT
+little big snake
+
+==ARTICLE
+## Ce qu’est Little Big Snake
+
+Un jeu de serpents dans une grande arène circulaire, avec d’autres joueurs dedans. Vous commencez petit et inoffensif, et manger est toute la route vers le haut : nectar, insectes, bulles, et les restes des serpents qui se sont écrasés. L’éditeur parle de chaîne alimentaire, et il n’y a pas de place pour tout le monde au sommet.
+
+## Les commandes
+
+Le serpent suit la souris à vitesse constante : diriger, c’est pointer. Un clic du bouton gauche donne une pointe de vitesse, et le maintenir prolonge l’accélération. C’est tout le jeu de commandes : où est la souris, et le bouton est-il enfoncé.
+
+## Ce que vous mangez
+
+Le nectar, ce sont les pastilles lumineuses, dispersées et immobiles. Les insectes, rampants et volants, fuient devant vous et valent plus une fois attrapés. Les bulles rebondissent et doivent être frappées plusieurs fois avant d’éclater en pastilles, et parfois en bonus. Ce qui reste des autres serpents se mange aussi.
+
+## Ce qui vous tue
+
+Les autres serpents et le décor. Votre propre corps se traverse sans risque ; celui d’un autre, non. La moitié intéressante de la règle pointe dans l’autre sens : si vous parvenez à faire foncer un rival dans votre corps, il se défait en pastilles et vous mangez le résultat. Les rochers, les buissons épineux et la bordure de l’arène tuent au contact.
+
+## L’insecte Juja
+
+La mort ne termine pas la partie. Vous revenez en Juja, un insecte proche de la coccinelle, qui vole, ne grossit pas comme un serpent, et peut encore ramasser de quoi faire monter votre score. En l’air, vous êtes hors d’atteinte ; au sol, vous êtes lent, et un clic vous fait atterrir pour ramasser des pastilles. Un autre clic vous renvoie en l’air.
+
+## La progression
+
+Le jeu est bâti dessus. Un Repaire suit votre serpent et débloque bulles et pièces de serpent au fil des parties ; l’Évolution dépense de l’or en améliorations passives ; les Succès paient en Rubis ; les Animaux donnent des bonus passifs ; il y a un tableau des meilleurs scores, du jeu en équipe, et une boutique qui échange des Rubis contre de l’or et des coffres.
+
+## Téléphone et langues
+
+L’éditeur ne déclare pas le jeu pour téléphone ; sa liste de plateformes nomme un navigateur web et Android. Il annonce sept langues d’interface : anglais, néerlandais, russe, vietnamien, indonésien, hindi et espagnol. Par Addicting Games.
+
+==FAQ
+Comment joue-t-on à Little Big Snake ?
+Pointez la souris pour diriger, cliquez pour bondir en avant, et mangez. Restez à l’écart des corps des autres serpents, des rochers, des buissons et de la bordure, et faites plutôt percuter votre corps par les rivaux.
+
+Est-ce jouable sur téléphone ?
+L’éditeur ne le déclare pas pour téléphone et liste un navigateur et Android. Considérez le téléphone comme non confirmé plutôt que pris en charge.
