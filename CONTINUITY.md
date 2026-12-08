@@ -261,3 +261,24 @@ pages came back mobile-friendly from the GamePix API while the game's own contro
 keyboard and mouse. The platform row follows the controls the game actually uses, so a
 keyboard game is desktop whatever the publisher's flag says. Do not sweep those rows back
 toward the publisher.
+
+## The GamePix gate (8 December 2026)
+
+A GamePix game does not always start on the poster tap. Some open the GamePix interstitial
+first, a blurred screen with the game's icon and an "OK, PLAY NOW!" button, and on a browser
+that has never seen GamePix that interstitial also carries GamePix's own vendor consent
+banner ("Some personal data is processed and shared with third party vendors"). Which games
+show the interstitial, and whether the consent banner rides along, depends on the game and on
+what the browser has already accepted. A self-hosted page (the ones under /play/) starts the
+game immediately with no gate and no vendor branding at all.
+
+This is the vendor's behaviour inside its own frame, not ours. Do not suppress, restyle or
+wrap it. What the pages owe the player is an honest description of the game behind it: a
+poster of the frame that actually opens, and copy that describes a siege map as a siege map
+rather than knights the screen never shows.
+
+Counted in the tree on 8 December: of the 154 published games (462 pages with ar and fr), 145
+games run the GamePix player, 6 run the GameMonetize player, and 3 are self-hosted. Eight
+further game directories on disk (box-tower, connect-4, four-colors, master-chess, mini-golf,
+moto-x3m, slope, spider-solitaire, all y8.com embeds) are not in the catalogue, not in the
+sitemap and not served: they answer 404 live.
