@@ -56,6 +56,7 @@ STEPS = [
     # cards guard reads them, so a removed game cannot linger in a sitemap.
     "fix_footer_cards.py",
     "fix_crumbs.py",
+    "fix_footer_cards.py",
     "make_sitemaps.py",
     "guard_cards.py",
 ]
