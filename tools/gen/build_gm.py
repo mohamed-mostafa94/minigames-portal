@@ -92,6 +92,7 @@ SPECS = {
         title="Punch Master!",
         alt="punch master",
         category=("Sports", "رياضة", "Sport"),
+        crumb_href="../../category/sports/",
         embed="https://play.gamepix.com/punch-master/embed?sid=99N79",
         w=800, h=600,
         poster=(800, 600),
