@@ -1,0 +1,27 @@
+==TITLE
+Castel War 3D - free online castle war game
+==DESC
+A 3D war game on a bridge to a castle: hold and drag to move your fighter, take the fight to the enemy and hold the line while the castle waits at the end of the road.
+==LEDE
+A 3D war game on a bridge to a castle: hold and drag to move your fighter, take the fight to the enemy and hold the line while the castle waits at the end of the road.
+==ALT
+castel war 3d
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Castel War 3D is a 3D war game built around a single road. Your fighter starts at one end of a bridge, the castle sits at the other, and the enemy comes down the middle towards you. The publisher describes it as managing resources and deploying troops to hold a stronghold; what you actually do is move, fight, and collect what the road gives you.</p>
+<h2 class="sec">Hold and drag, not click</h2>
+<p>The game's own opening screen says it plainly: hold and drag to move. A plain click does nothing, which is worth knowing before you decide the game is broken. Press, keep the button down, drag in the direction you want to go, and release when you stop. The publisher's line about clicks and taps covers directing units later on.</p>
+<h2 class="sec">What is on the road</h2>
+<p>Blue coins are scattered along the bridge, a health bar rides above your fighter, and enemies come at you on the way to the gate. The camera follows from behind, so the whole fight is a straight line: push forward, take the coins, deal with what is in front of you, and keep an eye on the bar.</p>
+<h2 class="sec">Reading the numbers</h2>
+<p>The publisher's hint is to keep a mix of troops rather than one kind, since the battlefield changes as you go. Resources gathered on the road are what pays for that, so the coins are not decoration.</p>
+<h2 class="sec">On a phone or a computer</h2>
+<p>It runs in the browser on both. A hold and drag is natural on a touch screen, and on a computer it is press, drag, release with the mouse. This page gives it a frame that suits the screen you are on.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a base builder and there is nothing to install: one road, one castle and a fight in between. It runs in the browser with no install and no account. The publisher's page shows a rating of 8.4 from 2,550 votes.</p>
+==FAQ
+<details><summary>How do I move?</summary><p>Hold the mouse button or your finger down and drag in the direction you want to go. The game's own splash says hold and drag to move, and a plain click will not start it.</p></details>
+<details><summary>Why does nothing happen when I click?</summary><p>Because the game wants a drag, not a click. Press, keep holding, move, then release.</p></details>
+<details><summary>What are the blue coins for?</summary><p>They are the resources the publisher describes gathering to pay for troops, so pick them up as you advance.</p></details>
+<details><summary>Is there a health bar?</summary><p>Yes, it sits above your fighter, and the enemies on the bridge are what drain it.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

@@ -1,0 +1,27 @@
+==TITLE
+Castel War 3D - jeu de guerre de château gratuit
+==DESC
+Un jeu de guerre 3D sur un pont qui mène à un château : maintenez et glissez pour déplacer votre combattant, allez au contact et tenez pendant que le château attend au bout de la route.
+==LEDE
+Un jeu de guerre 3D sur un pont qui mène à un château : maintenez et glissez pour déplacer votre combattant, allez au contact et tenez pendant que le château attend au bout de la route.
+==ALT
+castel war 3d
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Castel War 3D est un jeu de guerre 3D construit autour d'une seule route. Votre combattant part d'un bout d'un pont, le château est à l'autre bout, et l'ennemi descend au milieu vers vous. L'éditeur parle de gérer des ressources et de déployer des troupes pour tenir une forteresse ; en pratique, on avance, on se bat et on ramasse ce que la route offre.</p>
+<h2 class="sec">Maintenir et glisser, pas cliquer</h2>
+<p>L'écran d'ouverture du jeu le dit clairement : maintenir et glisser pour se déplacer. Un simple clic ne fait rien, ce qui vaut la peine d'être su avant de croire le jeu cassé. Appuyez, gardez le bouton enfoncé, glissez dans la direction voulue et relâchez. La ligne de l'éditeur sur les clics et les appuis concerne le pilotage des unités plus tard.</p>
+<h2 class="sec">Ce qu'il y a sur la route</h2>
+<p>Des pièces bleues sont semées sur le pont, une barre de vie flotte au-dessus de votre combattant, et les ennemis arrivent vers vous jusqu'à la porte. La caméra suit de derrière : le combat est une ligne droite, avancer, ramasser les pièces, traiter ce qui est devant et surveiller la barre.</p>
+<h2 class="sec">Lire les chiffres</h2>
+<p>Le conseil de l'éditeur est de garder un mélange de troupes plutôt qu'un seul type, le champ de bataille changeant en cours de route. Les ressources ramassées sur la route paient cela, les pièces ne sont donc pas décoratives.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>Il tourne dans le navigateur sur les deux. Maintenir et glisser est naturel au doigt, et sur ordinateur c'est appuyer, glisser, relâcher à la souris. Cette page lui donne un cadre adapté à votre écran.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu de construction de base et il n'y a rien à installer : une route, un château et un combat entre les deux. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 8,4 sur 2 550 votes.</p>
+==FAQ
+<details><summary>Comment se déplacer ?</summary><p>Maintenez le bouton de la souris ou le doigt et glissez dans la direction voulue. L'écran du jeu dit maintenir et glisser pour se déplacer, et un simple clic ne lance rien.</p></details>
+<details><summary>Pourquoi rien ne se passe quand je clique ?</summary><p>Parce que le jeu attend un glissement, pas un clic. Appuyez, maintenez, déplacez, puis relâchez.</p></details>
+<details><summary>À quoi servent les pièces bleues ?</summary><p>Ce sont les ressources que l'éditeur décrit pour payer les troupes ; ramassez-les en avançant.</p></details>
+<details><summary>Y a-t-il une barre de vie ?</summary><p>Oui, au-dessus de votre combattant, et ce sont les ennemis du pont qui la vident.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>

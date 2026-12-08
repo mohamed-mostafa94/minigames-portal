@@ -3307,6 +3307,24 @@
     "ar": "Morphit",
     "fr": "Morphit"
    }
+  },
+  {
+   "slug": "castel-war-3d",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Castel War 3D - free online castle war game",
+    "ar": "Castel War 3D - لعبة حرب القلعة المجانية",
+    "fr": "Castel War 3D - jeu de guerre de château gratuit"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Castel War 3D",
+    "ar": "Castel War 3D",
+    "fr": "Castel War 3D"
+   }
   }
  ]
 }
