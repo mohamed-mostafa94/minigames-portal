@@ -9,7 +9,7 @@ nothing left to match.
 """
 import pathlib
 
-SLUGS = ["combat-landing", "boxing-stars", "boxing-hero-punch-champions", "basketball-stars", "bomber-friends", "yenemy-io"]
+SLUGS = ["combat-landing", "boxing-stars", "boxing-hero-punch-champions", "basketball-stars", "bomber-friends", "yenemy-io", "knockback-knights"]
 OLD = ".v2.webp"
 NEW = ".v3.webp"
 
