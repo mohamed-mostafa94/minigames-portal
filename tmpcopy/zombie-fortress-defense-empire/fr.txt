@@ -1,0 +1,34 @@
+==TITLE
+Zombie Fortress : des archers face aux morts-vivants
+==DESC
+Une forteresse, un mur d'archers, et des vagues de morts-vivants qui durcissent à chaque fois que vous tenez : un jeu de tower defence dans le navigateur.
+==LEDE
+Une forteresse, un mur d'archers, et des vagues de morts-vivants qui durcissent à chaque fois que vous tenez. Un jeu de tower defence dans le navigateur.
+==ALT
+zombie fortress
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Zombie Fortress, titré sur sa page Empire Tower Defense - Zombie Fortress, est un jeu de stratégie où l'on tient une forteresse contre des vagues de morts-vivants. Vous n'êtes pas le soldat sur le rempart, mais celui qui décide où se placent les archers, comment l'argent est dépensé, et quelles unités s'améliorent avant la vague suivante. L'éditeur résume la tâche en une ligne : défendre la forteresse, placer ses archers avec discernement, gérer ses ressources et améliorer ses unités pour tenir face à des assauts de plus en plus durs.</p>
+<h2 class="sec">Trois décisions, répétées</h2>
+<p>Tout le jeu tient dans une courte liste, et l'éditeur nomme chaque point. On choisit où vont les archers, avec ce qu'il appelle des commandes simples. On répartit les ressources pour renforcer ses défenses. Et on améliore ses troupes pendant que les zombies deviennent plus nombreux et plus solides. Il n'y a pas de quatrième levier mentionné. Tout ce que vous faites est l'un de ces trois gestes, refait avec moins de marge d'erreur que la fois précédente.</p>
+<h2 class="sec">Le seul conseil de l'éditeur</h2>
+<p>De tout ce que contient la page, l'éditeur a choisi un conseil à mettre en avant : se concentrer sur l'amélioration des archers pour les rendre plus efficaces face aux ennemis qui avancent. C'est un signal fort sur l'endroit où se trouve la valeur dans l'économie du jeu. Si les archers sont ce qui mérite qu'on y mette ses ressources, la décision intéressante n'est pas de dépenser ou non, mais quelle part du budget va aux unités déjà sur le mur plutôt qu'à du neuf.</p>
+<h2 class="sec">La difficulté, c'est le design</h2>
+<p>La page ne promet ni réglage de difficulté ni ouverture tranquille. Elle promet une montée en puissance : des zombies plus solides et plus nombreux, vague après vague, avec la consigne de planifier ses coups pour assurer la survie de la place forte. Lisez cela comme un avertissement sur le rythme. Une défense qui survit aux premières vagues en dépensant tout ce qu'elle a rencontrera une vague à laquelle elle ne pourra pas répondre : c'est la forme habituelle du genre, et la raison pour laquelle la décision d'amélioration compte plus que celle du placement.</p>
+<h2 class="sec">Ce que la page ne dit pas</h2>
+<p>Certaines choses qu'un lecteur voudrait savoir ne figurent pas sur la page, et cet article ne les inventera pas. Elle ne nomme pas le développeur, ne liste pas les langues, ne dit pas si le jeu est gratuit ou s'il porte des publicités, et ne décrit ni histoire, ni campagne, ni série de cartes. Ce qu'elle donne, c'est la boucle, les trois décisions, et le conseil de mettre ses ressources dans les archers. S'il vous faut le reste avant de commencer, la réponse honnête est que cette page ne peut pas vous le fournir.</p>
+<h2 class="sec">Comment jouer une première partie</h2>
+<p>Commencez par placer vos archers là où vous les voyez travailler, puis regardez quel côté du mur est atteint en premier. Dépensez pour les unités qui combattent déjà avant d'acheter du neuf, puisque le conseil de l'éditeur pointe dans cette direction. Et attendez-vous à la vague qui vous casse : dans un jeu bâti sur la montée en difficulté, la première défaite est la façon d'apprendre à quoi doit ressembler la défense suivante.</p>
+<h2 class="sec">À propos du nom</h2>
+<p>La page donne deux noms accolés, Empire Tower Defense puis Zombie Fortress, et c'est le second que les joueurs retiennent. Nous utilisons Zombie Fortress parce qu'il est le plus court et le plus clair, et parce que le reste décrit le genre plus qu'un produit distinct. C'est un choix éditorial, pas une affirmation de notre part.</p>
+<h2 class="sec">La seule unité que la page nomme</h2>
+<p>Dans la description, le mode d'emploi et le conseil, un seul type d'unité apparaît, et aucun autre : l'archer. Aucune tour décrite, aucun sort, aucun piège, aucun héros. Cela vaut la peine d'être su avant d'ouvrir le jeu, parce que cela dit ce que l'éditeur pense que son jeu est. Quoi que contienne le reste du roster, l'archer est la pièce que la page a choisie d'expliquer.</p>
+<h2 class="sec">Une boucle courte, par construction</h2>
+<p>Pas de campagne sur la page, pas de liste de cartes, pas d'histoire. Ce qui est décrit est une défense unique qui se répète sous une pression croissante, ce à quoi ce genre ressemble quand on le réduit à sa charpente.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Un tower defence. On tient une forteresse contre des vagues de morts-vivants en plaçant des archers, en gérant des ressources et en améliorant ses unités.</p></details>
+<details><summary>Contrôle-t-on un personnage ?</summary><p>Non. On décide où se placent les archers, comment l'argent est dépensé et ce qui s'améliore.</p></details>
+<details><summary>Que recommande l'éditeur ?</summary><p>D'améliorer les archers. La page met ce conseil en avant pour les rendre plus efficaces face aux ennemis qui avancent.</p></details>
+<details><summary>Le jeu devient-il plus dur ?</summary><p>Oui. L'éditeur décrit des assauts de plus en plus difficiles, avec des zombies plus solides et plus nombreux à chaque fois.</p></details>
+<details><summary>Y a-t-il du multijoueur ?</summary><p>La page décrit la défense de votre forteresse et ne mentionne pas de jeu avec ou contre d'autres personnes.</p></details>
+<details><summary>Qui l'a fait, et en quelles langues ?</summary><p>La page ne le dit pas. Elle ne donne ni développeur ni langues, et cet article ne devine ni l'un ni l'autre.</p></details>

@@ -1,0 +1,32 @@
+==TITLE
+Zombie Fortress - Archers Against the Undead
+==DESC
+A fortress, a wall of archers, and waves of the undead that get tougher each time you hold the line: a tower defence game you play in the browser, no download.
+==LEDE
+A fortress, a wall of archers, and waves of the undead that get tougher every time you hold. A tower defence game you play in the browser.
+==ALT
+zombie fortress
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Zombie Fortress, listed on its page as Empire Tower Defense - Zombie Fortress, is a strategy game about holding a stronghold against waves of the undead. You are not the soldier on the wall. You are the person deciding where the archers stand, how the resources are spent, and which units get better before the next wave arrives. The publisher describes the job in one line: defend the fortress, position your archers wisely, manage resources, and improve your units to withstand increasingly difficult onslaughts.</p>
+<h2 class="sec">Three decisions, repeated</h2>
+<p>The whole game comes down to a short list, and the publisher names each item. You select where your archers go, using what it calls simple controls. You allocate resources to boost your defences. And you upgrade your troops while the zombies are getting tougher and more numerous. There is no fourth lever mentioned. Everything you do is one of those three, done again with less room for error than last time.</p>
+<h2 class="sec">The one hint the publisher gives</h2>
+<p>Of everything on the page, the publisher chose one piece of advice to highlight: focus on upgrading archers to increase their efficiency against advancing foes. That is a strong signal about where the value sits in the game's economy. If the archers are the thing worth pouring resources into, then the interesting decision is not whether to spend, but how much of the budget goes to the units already on the wall rather than to something new.</p>
+<h2 class="sec">Difficulty is the design</h2>
+<p>The page does not promise a difficulty setting or a gentle opening. It promises escalation: tougher and more numerous zombies, wave after wave, with the note that you should plan your moves carefully to ensure the survival of your stronghold. Read that as a warning about the pace. A defence that survives the first few waves by spending everything it has will meet a wave it cannot answer, which is the standard shape of the genre and the reason the upgrade decision matters more than the placement decision.</p>
+<h2 class="sec">What the page does not tell you</h2>
+<p>Some things a reader would want are simply not on the page, and this article will not fill them in. It does not name the developer, it does not list the languages, it does not say whether the game is free or carries ads, and it does not describe a story, a campaign, or a set of maps. What it does give is the loop, the three decisions, and the advice to put your resources into archers. If you need to know the rest before you start, the honest answer is that this page cannot tell you.</p>
+<h2 class="sec">How to take a first run</h2>
+<p>Start by placing archers where you can see them working, then watch which side of the wall gets reached first. Spend on the units already fighting before you spend on anything new, because the publisher's own tip points that way. And expect the wave that breaks you: in a game built on escalation, the first loss is how you learn what the next defence has to look like.</p>
+<h2 class="sec">The only unit the page names</h2>
+<p>Across the description, the how-to and the hint, one unit type appears and no other: the archer. There are no towers described, no spells, no traps, no hero. That is worth knowing before you open the game, because it tells you what the publisher thinks the game is about. Whatever else the roster turns out to hold, the archer is the piece the page chose to explain.</p>
+<h2 class="sec">A short loop, by design</h2>
+<p>There is no campaign on the page, no map list, no story. What is described is one defence that repeats under more pressure each round, which is what this genre looks like when it is stripped to its frame.</p>
+==FAQ
+<details><summary>What kind of game is it?</summary><p>A tower defence game. You hold a fortress against waves of the undead by placing archers, managing resources and upgrading units.</p></details>
+<details><summary>Do I control a character?</summary><p>No. You decide where archers stand, how resources are spent, and what gets upgraded.</p></details>
+<details><summary>What does the publisher recommend?</summary><p>Upgrading archers. The page highlights that as the way to make them more effective against advancing foes.</p></details>
+<details><summary>Does it get harder?</summary><p>Yes. The publisher describes increasingly difficult onslaughts, with tougher and more numerous zombies each time.</p></details>
+<details><summary>Is there multiplayer?</summary><p>The page describes a single defence of your fortress and does not mention playing with or against other people.</p></details>
+<details><summary>Who made it, and in what languages?</summary><p>The page does not say. It lists no developer and no languages, so this article does not guess at either.</p></details>

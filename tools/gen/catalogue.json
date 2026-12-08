@@ -3055,6 +3055,24 @@
         "ar": "WW1 Battle Simulator",
         "fr": "WW1 Battle Simulator"
       }
+    },
+    {
+      "slug": "zombie-fortress-defense-empire",
+      "cat": "strategy",
+      "label": null,
+      "title": {
+        "en": "Zombie Fortress Defense Empire online – play Zombie Fortress Defense Empire free in your browser",
+        "ar": "Zombie Fortress Defense Empire عبر الإنترنت – العب Zombie Fortress Defense Empire مجاناً في متصفحك",
+        "fr": "Zombie Fortress Defense Empire en ligne – jouez à Zombie Fortress Defense Empire gratuit, dans votre navigateur"
+      },
+      "listed_in": [
+        "strategy"
+      ],
+      "name": {
+        "en": "Zombie Fortress Defense Empire",
+        "ar": "Zombie Fortress Defense Empire",
+        "fr": "Zombie Fortress Defense Empire"
+      }
     }
   ]
 }
