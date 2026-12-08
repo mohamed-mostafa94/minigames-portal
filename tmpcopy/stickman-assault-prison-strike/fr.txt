@@ -1,0 +1,28 @@
+==TITLE
+Stickman Prison Counter Assault - jeu de tir de bonhommes allumettes gratuit
+==DESC
+Un jeu de tir 3D avec des bonhommes allumettes : les prisonniers tentent de sortir, les gardes de les retenir, dans un match par équipes chronométré au cœur d'une cour de prison.
+==LEDE
+Un jeu de tir 3D avec des bonhommes allumettes : les prisonniers tentent de sortir, les gardes de les retenir, dans un match par équipes chronométré au cœur d'une cour de prison.
+==ALT
+stickman prison counter assault
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Stickman Prison Counter Assault est un jeu de tir 3D sur une évasion : un camp veut sortir des cellules, l'autre est la loi qui tente de l'en empêcher. L'éditeur le présente comme un affrontement entre les bonhommes allumettes qui gardent les cellules et ceux qui veulent s'échapper, et le match est un combat par équipes avec chronomètre.</p>
+<h2 class="sec">Choisir son camp d'abord</h2>
+<p>Avant les tirs, on choisit SWAT ou Prisonniers. Le choix n'est pas décoratif : le SWAT part de l'extérieur, arrivant des véhicules, tandis que les prisonniers partent de l'intérieur du bâtiment. Cela change les dix premières secondes de chaque manche et la façon dont la carte s'ouvre devant vous.</p>
+<h2 class="sec">Comment on tire</h2>
+<p>Le curseur sert à regarder et viser, le bouton gauche de la souris à tirer, W ou la flèche haut pour avancer, S ou la flèche bas pour reculer. Pas de barre de vie ni de compteur de munitions à gérer, et c'est la description de l'éditeur : tout ce qu'il faut, c'est tirer et éviter les tirs. On commence avec un pistolet, les ennemis lâchent de meilleures armes en tombant, et si vous tombez vous réapparaissez dans la zone de départ de votre camp.</p>
+<h2 class="sec">C'est le chrono qui tranche</h2>
+<p>Une manche tourne sur une horloge en haut de l'écran, avec le score de chaque camp à côté. Quand le temps s'arrête, le camp avec le meilleur score gagne. C'est une boucle courte et bruyante plutôt qu'une campagne : pas d'histoire à suivre, pas de déblocages à courir, juste la manche suivante.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>C'est un jeu en paysage, listé par l'éditeur pour ordinateur, mobile et tablette. La souris et le clavier sont la façon prévue de jouer, et des commandes à l'écran existent si vous préférez jouer à la souris seule ou sur un écran tactile. Cette page le lance dans un cadre horizontal.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu de tir tactique et il n'y a rien à débloquer : la manche est courte, la carte est une seule cour de prison et les armes se ramassent au sol. Il tourne dans le navigateur, sans installation. La page de l'éditeur affiche une note de 8,8 sur 1 290 votes.</p>
+==FAQ
+<details><summary>Quels sont les contrôles ?</summary><p>Le curseur pour regarder et viser, le bouton gauche pour tirer, W ou la flèche haut pour avancer, S ou la flèche bas pour reculer. Des commandes à l'écran existent pour jouer à la souris seule.</p></details>
+<details><summary>Quel camp choisir ?</summary><p>Le SWAT part dehors près des véhicules, les prisonniers partent à l'intérieur du bâtiment. Choisissez la position de départ qui vous convient.</p></details>
+<details><summary>Y a-t-il de la vie ou des munitions à gérer ?</summary><p>Non. Rien à suivre de ce côté : il s'agit de tirer et d'éviter les tirs.</p></details>
+<details><summary>Comment finit une manche ?</summary><p>Quand le chrono s'arrête. Le camp avec le meilleur score gagne.</p></details>
+<details><summary>Que se passe-t-il si on m'abat ?</summary><p>Vous réapparaissez rapidement dans la zone de départ de votre camp.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>

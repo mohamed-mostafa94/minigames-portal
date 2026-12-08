@@ -1,0 +1,28 @@
+==TITLE
+Stickman Prison Counter Assault - free online stickman shooter
+==DESC
+A 3D stickman shooter where prisoners break out and the guards try to hold them in, played as a timed team deathmatch inside a prison yard.
+==LEDE
+A 3D stickman shooter where prisoners break out and the guards try to hold them in, played as a timed team deathmatch inside a prison yard.
+==ALT
+stickman prison counter assault
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Stickman Prison Counter Assault is a 3D shooter about a prison break: one side wants out of the cells, the other is the law trying to stop them. The publisher sets it up as a fight between the stickmen guarding the cells and the ones trying to break free, and the match is a team deathmatch on a timer.</p>
+<h2 class="sec">Pick a side first</h2>
+<p>Before the shooting starts you choose SWAT or Prisoners. The choice is not cosmetic: SWAT starts outside, coming in from the vehicles, while the prisoners start inside the building. That changes the first ten seconds of every round, and it changes which way the map opens up in front of you.</p>
+<h2 class="sec">How the shooting works</h2>
+<p>The cursor looks and aims, the left mouse button fires, W or the up arrow moves forward and S or the down arrow moves back. There is no health bar and no ammo counter to manage, which is the publisher's own description: all you have to worry about is firing and not being fired at. You start with a pistol, enemies drop better weapons when they go down, and if you fall you respawn at your side's starting area.</p>
+<h2 class="sec">The timer decides it</h2>
+<p>A round runs on a clock across the top of the screen, with each side's score beside it. When the timer runs out the side with the higher score wins. It is a short, loud loop rather than a campaign: no story to follow, no unlocks to chase, just the next round.</p>
+<h2 class="sec">On a phone or a computer</h2>
+<p>It is a landscape game and the publisher lists it for desktop, mobile and tablet. A mouse and keyboard is the intended way to play, and there are onscreen controls if you would rather play with the mouse alone or on a touch screen. This page runs it in a landscape frame.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a tactical shooter and there is nothing to unlock: the match is short, the map is one prison yard and the weapons come off the floor. It runs in the browser with nothing to install. The publisher's page shows a rating of 8.8 from 1,290 votes.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>Cursor to look and aim, left mouse button to fire, W or the up arrow to move forward, S or the down arrow to move back. Onscreen controls are available if you want to play with the mouse alone.</p></details>
+<details><summary>Which side should I pick?</summary><p>SWAT starts outside at the vehicles, the prisoners start inside the building. Pick the one whose opening position you prefer.</p></details>
+<details><summary>Is there health or ammo to manage?</summary><p>No. There is nothing to track for health or ammo; the game is about firing and not being fired at.</p></details>
+<details><summary>How does a round end?</summary><p>When the timer runs out. The side with the higher score wins.</p></details>
+<details><summary>What happens if I am shot?</summary><p>You respawn quickly at your side's starting area.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>
