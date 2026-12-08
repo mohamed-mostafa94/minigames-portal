@@ -262,6 +262,10 @@ if (!u || !/^https:\/\//.test(u)) {
   frame.addEventListener('load', () => { setTimeout(postReady, 12000); }, { once: true });
   window.addEventListener('blur', () => { if (document.activeElement === frame) postReady(); });
   window.addEventListener('pointerdown', () => setTimeout(postReady, 300), { once: true, passive: true });
+  // The portal re-fits us when fullscreen goes on or off, and covers the stage while the browser
+  // re-composites it. Once our own frame has settled at the new size, say ready so the cover comes off.
+  let refitReady = 0;
+  window.addEventListener('resize', () => { clearTimeout(refitReady); refitReady = setTimeout(postReady, 450); });
   setTimeout(show, 12000); // some games never fire a clean load event
   frame.src = decodeURIComponent(u);
 }

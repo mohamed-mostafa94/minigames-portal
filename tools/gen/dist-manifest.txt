@@ -908,7 +908,7 @@ assets/shots/water-sort-puzzle-1-v1.webp
 assets/shots/watermelon-merging-1-v1.webp
 assets/shots/world-cup-flag-match-1-v1.webp
 assets/shots/yarn-untangled-1-v1.webp
-assets/site.dd4ac2920b.js
+assets/site.174d282a44.js
 assets/site.css
 assets/site.js
 category/arcade/index.html

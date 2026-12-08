@@ -34,8 +34,9 @@
   // painted is never hidden behind it.
   var loadEl=null, loadCap=0, loadSlow=0;
   var LOAD_TXT={en:['Loading the game…','Still loading…'],ar:['جارٍ تحميل اللعبة…','ما زال التحميل جارياً…'],fr:['Chargement du jeu…','Chargement en cours…']};
+  var FIT_TXT={en:'Fitting the game to your screen…',ar:'جارٍ ضبط اللعبة على الشاشة…',fr:'Adaptation du jeu à votre écran…'};
   function loadLang(){ var l=(document.documentElement.getAttribute('lang')||'en').slice(0,2).toLowerCase(); return LOAD_TXT[l]?l:'en'; }
-  function showLoad(){
+  function showLoad(line){
     if(!loadEl){
       var el=document.createElement('div'); el.className='bg-load'; el.setAttribute('aria-live','polite');
       var pbg=poster?poster.querySelector('.poster-bg'):null;
@@ -45,12 +46,13 @@
       var ti=stage.querySelector('.stage-title');
       var nm=document.createElement('p'); nm.className='bg-load-name';
       nm.textContent=ti?ti.textContent.trim():(document.title||'').split(/[–|]/)[0].trim();
-      var ln=document.createElement('p'); ln.className='bg-load-line'; ln.textContent=LOAD_TXT[loadLang()][0];
+      var ln=document.createElement('p'); ln.className='bg-load-line'; ln.textContent=line||LOAD_TXT[loadLang()][0];
       var br=document.createElement('div'); br.className='bg-load-bar'; br.appendChild(document.createElement('i'));
       box.appendChild(nm); box.appendChild(ln); box.appendChild(br); el.appendChild(box);
       (stageFrame()||stage).appendChild(el); loadEl=el;
     }
     loadEl.hidden=false; document.body.classList.remove('load-slow');
+    if(line){ var lx=loadEl.querySelector('.bg-load-line'); if(lx) lx.textContent=line; }
     clearTimeout(loadCap); clearTimeout(loadSlow);
     loadSlow=setTimeout(function(){ document.body.classList.add('load-slow');
       var l=loadEl?loadEl.querySelector('.bg-load-line'):null; if(l) l.textContent=LOAD_TXT[loadLang()][1]; },10000);
@@ -203,6 +205,7 @@
       var availH=Math.max(120, window.innerHeight-top-bh-fh-barIn-8);
       W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
     }
+    if(document.body.classList.contains('playing') && (W<80||H<80)) return; // a transition frame is not a size
     fr.style.width=Math.round(W)+'px'; fr.style.height=Math.round(H+barIn)+'px';
   }
   function overlayLayout(){ if(document.body.classList.contains('playing')) layoutFrame(); }
@@ -213,16 +216,37 @@
   }
   window.addEventListener('message', function(e){
     var d=e.data;
-    if(d && d.bg==='ready'){ hideLoad(); return; }
+    if(d && d.bg==='ready'){ clearTimeout(refitDone); refitDone=0; hideLoad(); return; }
     if(d && d.bg==='aspect' && typeof d.a==='number' && d.a>0){ window.__gar=d.a; window.__fill=!!d.fill; overlayLayout(); }
   });
+  // Entering or leaving fullscreen re-composites the stage and the game's canvas inside it, and for a
+  // moment the browser has no pixels to show: that gap was a black screen. Cover the stage with the game's
+  // own art, re-fit at each settle point of the transition, and drop the cover when the player reports it
+  // has re-laid out its own frame, or 2.5s in.
+  var refitTimers=[], refitDone=0;
+  function refitStage(){
+    if(!document.body.classList.contains('playing')) return;
+    refitTimers.forEach(clearTimeout); refitTimers=[]; clearTimeout(refitDone);
+    var before=frameBox();
+    showLoad(FIT_TXT[loadLang()]||FIT_TXT.en);
+    [0,90,240,520,900,1500].forEach(function(t){ refitTimers.push(setTimeout(function(){ layoutFrame(); fitBar(); }, t)); });
+    requestAnimationFrame(function(){ layoutFrame(); fitBar(); });
+    // the player says ready when its own frame settles; if the box did not even change, the cover has no
+    // reason to sit there, and if it did change we hold the cover long enough for a slow game to redraw
+    refitTimers.push(setTimeout(function(){
+      var now=frameBox();
+      if(before&&now&&before.w===now.w&&before.h===now.h){ clearTimeout(refitDone); refitDone=0; hideLoad(); }
+    }, 1100));
+    refitDone=setTimeout(function(){ refitDone=0; hideLoad(); }, 2200);
+  }
   ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){ document.addEventListener(ev, function(){
     // the phone's own way out (gesture or system button) must land the page back in its normal state
     if(!fsEl() && document.body.classList.contains('expanded')){ setExpanded(false); }
     if(fsEl() && document.body.classList.contains('playing') && landscapeGame()){ lockOrient(true); }
+    refitStage();
   }); });
   window.addEventListener('resize', function(){ layoutFrame(); fitBar(); });
-  window.addEventListener('orientationchange', function(){ setTimeout(function(){ layoutFrame(); fitBar(); },250); });
+  window.addEventListener('orientationchange', function(){ [0,250,600].forEach(function(t){ setTimeout(function(){ layoutFrame(); fitBar(); },t); }); });
   window.addEventListener('popstate', function(){
     if(document.body.classList.contains('playing')||document.body.classList.contains('expanded')){ stopPlayMode(); }
   });
