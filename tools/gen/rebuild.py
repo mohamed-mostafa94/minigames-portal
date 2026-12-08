@@ -36,6 +36,7 @@ STEPS = [
     "fix_family_friendly.py",
     "fix_footer_tail.py",
     "fix_home_h1.py",
+    "fix_controls_copy.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
