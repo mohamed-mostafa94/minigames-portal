@@ -23,16 +23,27 @@ for _g in GAMES:
         _g["cat"] = CATEGORY_FIX[_g["slug"]]
 COUNTS = CAT["counts"]
 BY = {g["slug"]: g for g in GAMES}
+CATS = ("action", "arcade", "puzzle", "sports", "racing", "shooting", "strategy", "two-player")
 COUNTS = dict(COUNTS)
-for _c in ("puzzle", "arcade", "cards"):
+for _c in CATS:
     COUNTS[_c] = sum(1 for g in GAMES if g["cat"] == _c)
+# two-player is a section built from the flag, not a primary category: a game keeps
+# its own category and still appears here when it genuinely plays two on one device.
+COUNTS["two-player"] = sum(1 for g in GAMES if g.get("tp"))
+# A section only reaches the nav and the home page once it holds eight games.
+SHOWN = [c for c in CATS if COUNTS.get(c, 0) >= 8]
 # "all" is the number of tiles the grid actually carries: derived, never read from the file,
 # which drifted by one every time a game was appended by hand.
 COUNTS["all"] = len(GAMES)
 
 LABEL = {"puzzle": {"en": "Puzzle & brain", "ar": "ألغاز وذكاء", "fr": "Réflexion"},
          "arcade": {"en": "Arcade", "ar": "أركيد", "fr": "Arcade"},
-         "cards": {"en": "Cards", "ar": "ورق", "fr": "Cartes"},
+         "action": {"en": "Action", "ar": "أكشن", "fr": "Action"},
+         "sports": {"en": "Sports", "ar": "رياضة", "fr": "Sport"},
+         "racing": {"en": "Racing", "ar": "سباقات", "fr": "Course"},
+         "shooting": {"en": "Shooting", "ar": "تصويب", "fr": "Tir"},
+         "strategy": {"en": "Strategy", "ar": "استراتيجية", "fr": "Stratégie"},
+         "two-player": {"en": "Two player", "ar": "لاعبان", "fr": "Deux joueurs"},
          "fun": {"en": "Fun", "ar": "مرح", "fr": "Détente"}}
 
 T = {
@@ -72,7 +83,7 @@ def order():
         if g["slug"] in FRONT:
             continue
         buckets.setdefault(g["cat"], []).append(g)
-    keys = ["puzzle", "arcade", "cards", "fun"]
+    keys = list(CATS)
     out = []
     while any(buckets.get(k) for k in keys):
         for k in keys:
@@ -386,7 +397,7 @@ def head_common(lang, kind, slug=None):
 def chips(lang, active):
     t = T[lang]
     order_ = [("all", t["all"], COUNTS["all"], "/games/" if lang == "en" else "/%s/games/" % lang)]
-    for k in ("arcade", "puzzle", "cards"):
+    for k in SHOWN:
         order_.append((k, LABEL[k][lang], COUNTS[k], "/category/%s/" % k if lang == "en" else "/%s/category/%s/" % (lang, k)))
     return '<div class="b2-chips">%s</div>' % "".join(
         '<a class="b2-ch%s" href="%s"><span>%s</span><b>%d</b></a>' % (" on" if k == active else "", h, nm, n)
@@ -635,19 +646,44 @@ def build_home(lang):
 # deleted intro that claimed every game page lists keyboard controls.
 PROSE = {
     "puzzle": {
-        "en": "This shelf is the puzzle side of the portal: number and block puzzles, physics puzzles, sort-and-pour boards, and a few board classics such as checkers and tic-tac-toe. Most are played in portrait on a phone, and they reward looking before tapping rather than a fast hand.",
-        "ar": "هذا الرف هو الجانب الذهني من البوابة: ألغاز الأرقام والمكعبات، وألغاز فيزيائية، ولوحات فرز وسكب، وقليل من ألعاب اللوح الكلاسيكية مثل الداما وإكس أو. معظمها يُلعب عموديًا على الهاتف، ويكافئ النظر قبل الضغط لا سرعة اليد.",
-        "fr": "Cette étagère est le versant réflexion du portail : puzzles de chiffres et de blocs, casse-têtes physiques, plateaux à trier et à verser, et quelques classiques comme les dames et le morpion. La plupart se jouent en portrait sur téléphone et récompensent le fait de regarder avant de toucher, pas la vitesse de la main.",
+        "en": "This shelf is the puzzle side of the portal: number and block puzzles, physics puzzles, sort-and-pour boards, and a few board classics such as checkers and tic-tac-toe. They reward looking before tapping rather than a fast hand.",
+        "ar": "هذا الرف هو الجانب الذهني من البوابة: ألغاز الأرقام والمكعبات، وألغاز فيزيائية، ولوحات فرز وسكب، وقليل من ألعاب اللوح الكلاسيكية مثل الداما وإكس أو. ويكافئ النظر قبل الضغط لا سرعة اليد.",
+        "fr": "Cette étagère est le versant réflexion du portail : puzzles de chiffres et de blocs, casse-têtes physiques, plateaux à trier et à verser, et quelques classiques comme les dames et le morpion. Ils récompensent le fait de regarder avant de toucher, pas la vitesse de la main.",
     },
     "arcade": {
-        "en": "The arcade shelf holds the fast ones: runners, racers, sports games, online arenas and shooters, and most of them are played with the phone on its side. Where a game needs a keyboard or a turned phone, its own page says so before you press play.",
-        "ar": "رف الأركيد يحمل السريع: ألعاب الجري والسباقات والرياضة وساحات الأونلاين وألعاب التصويب، ومعظمها يُلعب والهاتف على جانبه. وحين تحتاج اللعبة لوحة مفاتيح أو هاتفًا مائلًا، تقول صفحتها ذلك قبل الضغط على زر اللعب.",
-        "fr": "L'étagère arcade tient les jeux rapides : courses, sports, arènes en ligne et jeux de tir, et la plupart se jouent téléphone sur le côté. Quand un jeu demande un clavier ou un téléphone couché, sa propre page le dit avant de lancer la partie.",
+        "en": "The arcade shelf holds the fast ones: runners, racers, sports games, online arenas and shooters, and each game page says what a game needs before you press play.",
+        "ar": "رف الأركيد يحمل السريع: ألعاب الجري والسباقات والرياضة وساحات الأونلاين وألعاب التصويب، وكل صفحة لعبة تقول ما تحتاجه اللعبة قبل الضغط على زر اللعب.",
+        "fr": "L'étagère arcade tient les jeux rapides : courses, sports, arènes en ligne et jeux de tir, et chaque page de jeu indique ce qu'il faut avant de lancer la partie.",
     },
-    "cards": {
-        "en": "The smallest shelf on the site: six solitaire games and a dominoes game, and nothing else. Every one is turn-based, drawn for portrait, and finished in a single sitting.",
-        "ar": "أصغر رف على الموقع: ستّ ألعاب سوليتير ولعبة دومينو، ولا شيء غيرها. كلّها بالدور، مرسومة عموديًا، وتنتهي في جلسة واحدة.",
-        "fr": "La plus petite étagère du site : six jeux de solitaire et un jeu de dominos, rien d'autre. Tous se jouent au tour par tour, dessinés en portrait, et se terminent en une seule séance.",
+    "action": {
+        "en": "The action shelf: parkour runs, jumpers, skaters and stickman fights. Short, physical games where the point is movement and timing.",
+        "ar": "رف الأكشن: جري وقفز وتزلّج وقتال ستيكمان. ألعاب سريعة وحركية، جوهرها الحركة والتوقيت.",
+        "fr": "L'étagère action : courses de parkour, sauts, glisse et combats de stickmen. Des jeux courts et physiques où tout est mouvement et timing.",
+    },
+    "sports": {
+        "en": "Sport in the browser: football, basketball, golf, tennis, pool and boxing. Real sports rather than shooters with a ball in them.",
+        "ar": "الرياضة في المتصفح: كرة القدم وكرة السلة والغولف والتنس والبلياردو والملاكمة. رياضة حقيقية لا ألعاب تصويب فيها كرة.",
+        "fr": "Le sport dans le navigateur : football, basket, golf, tennis, billard et boxe. Du vrai sport, pas des jeux de tir avec un ballon.",
+    },
+    "racing": {
+        "en": "Racing and driving: hill climbs, drag strips, motorbikes and parking challenges.",
+        "ar": "السباقات والقيادة: صعود التلال، وسباقات الدراغ، والدراجات، وتحديات الركن.",
+        "fr": "Course et conduite : montées de colline, dragsters, motos et défis de stationnement.",
+    },
+    "shooting": {
+        "en": "Shooting games: war fronts, snipers and gunfight arenas.",
+        "ar": "ألعاب التصويب: جبهات حرب وقنّاصة وساحات مواجهات.",
+        "fr": "Jeux de tir : fronts de guerre, snipers et arènes de duels.",
+    },
+    "strategy": {
+        "en": "Strategy: build, plan and out-think the board before you move.",
+        "ar": "الاستراتيجية: ابنِ وخطّط واسبق الخصم في اللوح قبل أن تتحرك.",
+        "fr": "Stratégie : construire, planifier et déjouer le plateau avant de jouer.",
+    },
+    "two-player": {
+        "en": "Games built for two people on one device, taking turns or sharing the screen.",
+        "ar": "ألعاب مصممة لشخصين على جهاز واحد، بالأدوار أو بتقاسم الشاشة.",
+        "fr": "Des jeux conçus pour deux personnes sur un seul appareil, au tour par tour ou à écran partagé.",
     },
 }
 
@@ -664,7 +700,8 @@ def build_cat(lang, cat):
     footer = s[foot_at:bnav_at]
     tail = s[bnav_at:]
     t = T[lang]
-    games = [g for g in ORDER if g["cat"] == cat]
+    games = ([g for g in ORDER if g.get("tp")] if cat == "two-player"
+             else [g for g in ORDER if g["cat"] == cat])
     out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
     out.append(head_common(lang, "cat", cat))
     out.append(h1.replace("<h1", '<h1 class="b2-ph1 b2-ph1v"', 1) if "<h1 class=" not in h1
@@ -905,7 +942,7 @@ def build_game(lang, g):
     t = T[lang]
     out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
     cat_href = ("/category/%s/" % cat if lang == "en" else "/%s/category/%s/" % (lang, cat)) \
-        if cat in ("puzzle", "arcade", "cards") else ("/games/" if lang == "en" else "/%s/games/" % lang)
+        if cat in CATS else ("/games/" if lang == "en" else "/%s/games/" % lang)
     out.append('<div class="b2-gbar"><a class="b2-bk" href="%s" aria-label="%s">&#8249;</a>'
                '<a class="b2-mk" href="/%s">%s</a>%s</div>'
                % (cat_href, t["all"], "" if lang == "en" else lang + "/", T[lang]["brand"],
@@ -961,7 +998,7 @@ def main():
         print("all games pages 3")
     if what in ("all", "cat"):
         for lang in ("en", "ar", "fr"):
-            for cat in ("puzzle", "arcade", "cards"):
+            for cat in SHOWN:
                 build_cat(lang, cat)
         print("category pages 9")
     if what in ("all", "404"):
