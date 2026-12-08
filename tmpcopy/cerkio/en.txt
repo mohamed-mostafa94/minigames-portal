@@ -1,0 +1,26 @@
+==TITLE
+Cerkio - free online one-tap timing puzzle
+==DESC
+One ball, a ring above it, and a tap that has to land at the right moment. Thirty levels of it, each adding a new twist, in a portrait frame you can play with one hand.
+==LEDE
+One ball, a ring above it, and a tap that has to land at the right moment. Thirty levels of it, each adding a new twist, in a portrait frame you can play with one hand.
+==ALT
+cerkio
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Cerkio is a timing puzzle. A ball sits on a ring at the bottom of the screen, a circle waits above it, and a tap sends the ball up. Get the moment right and it lands in the circle. Get it wrong and you lose one of the lives counted in the bottom corner.</p>
+<h2 class="sec">Why it works</h2>
+<p>The whole game is one gesture, so the difficulty has to come from somewhere else: the rings move, the gaps narrow, and each of the thirty-plus levels adds one new element to read before you tap. You learn a level by failing it a couple of times, which is exactly what the publisher suggests.</p>
+<h2 class="sec">How it looks</h2>
+<p>Sharp purple and pink shapes behind white rings, a pale blue ball, and almost nothing else on screen. The soundtrack is quiet and the pace is slow, so it plays more like a breathing exercise than a reflex test.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Tap anywhere to launch the ball, one hand, no keyboard. It is a portrait game: this page gives it a tall frame and it plays the same on a phone as on a desktop. The publisher's page shows a rating of 9 from 353 votes.</p>
+<h2 class="sec">What it is not</h2>
+<p>Not a physics sandbox and not a game of aiming: you never steer the ball, you only choose the instant. No install, no account, no timer pushing you.</p>
+==FAQ
+<details><summary>How do I play?</summary><p>Tap the screen to launch the ball. The tap has to come at the moment the ball will meet the ring.</p></details>
+<details><summary>How many levels?</summary><p>More than thirty, each adding a new element to the puzzle.</p></details>
+<details><summary>Can I play with one hand?</summary><p>Yes, that is the whole control scheme: one tap, anywhere on the screen.</p></details>
+<details><summary>Is it on a phone?</summary><p>It is built portrait, so it fits a phone screen exactly and needs no keyboard.</p></details>
+<details><summary>What happens when I miss?</summary><p>You lose a life, shown in the bottom corner of the screen.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

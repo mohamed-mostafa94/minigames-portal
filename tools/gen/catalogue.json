@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "arcade": 26,
-  "puzzle": 74,
+  "puzzle": 75,
   "racing": 8,
   "sports": 17,
   "two-player": 2,
   "action": 17,
   "shooting": 8,
   "strategy": 4,
-  "all": 156
+  "all": 157
  },
  "games": [
   {
@@ -3396,6 +3396,24 @@
     "en": "Tower Crush",
     "ar": "Tower Crush",
     "fr": "Tower Crush"
+   }
+  },
+  {
+   "slug": "cerkio",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Cerkio - free online one-tap timing puzzle",
+    "ar": "Cerkio - لغز توقيت بلمسة واحدة مجاني",
+    "fr": "Cerkio - puzzle de timing à un doigt, gratuit"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Cerkio",
+    "ar": "Cerkio",
+    "fr": "Cerkio"
    }
   }
  ]

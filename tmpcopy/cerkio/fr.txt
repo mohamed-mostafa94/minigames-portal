@@ -1,0 +1,26 @@
+==TITLE
+Cerkio - puzzle de timing à un doigt, gratuit
+==DESC
+Une balle, un anneau au-dessus, et un appui qui doit tomber au bon moment. Trente niveaux, chacun avec une nouveauté, dans un cadre vertical qui se joue d'une main.
+==LEDE
+Une balle, un anneau au-dessus, et un appui qui doit tomber au bon moment. Trente niveaux, chacun avec une nouveauté, dans un cadre vertical qui se joue d'une main.
+==ALT
+cerkio
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Cerkio est un puzzle de timing. Une balle repose sur un anneau en bas de l'écran, un cercle attend au-dessus, et un appui envoie la balle vers le haut. Le bon moment et elle entre dans le cercle ; le mauvais et vous perdez une vie, comptée dans le coin.</p>
+<h2 class="sec">Pourquoi ça marche</h2>
+<p>Tout le jeu tient en un geste, donc la difficulté vient d'ailleurs : les anneaux bougent, les écarts se resserrent, et chacun des trente et quelques niveaux ajoute un élément à lire avant d'appuyer. On apprend un niveau en le ratant deux fois, ce que l'éditeur conseille lui-même.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Des formes violettes et roses tranchées derrière des anneaux blancs, une balle bleu pâle, et presque rien d'autre. La musique est discrète et le rythme lent : cela ressemble plus à un exercice de respiration qu'à un test de réflexes.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Appuyez n'importe où pour lancer la balle, d'une main, sans clavier. C'est un jeu vertical : cette page lui donne un cadre haut et il se joue pareil sur téléphone et sur ordinateur. La page de l'éditeur affiche une note de 9 sur 353 votes.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Pas un bac à sable physique, pas un jeu de visée : on ne dirige jamais la balle, on choisit seulement l'instant. Sans installation, sans compte, sans chrono qui pousse.</p>
+==FAQ
+<details><summary>Comment jouer ?</summary><p>Appuyez sur l'écran pour lancer la balle, au moment où elle rencontrera l'anneau.</p></details>
+<details><summary>Combien de niveaux ?</summary><p>Plus de trente, chacun ajoutant un élément au puzzle.</p></details>
+<details><summary>Peut-on jouer d'une main ?</summary><p>Oui, c'est tout le contrôle : un appui, n'importe où.</p></details>
+<details><summary>Est-ce fait pour un téléphone ?</summary><p>Le jeu est vertical, il remplit l'écran du téléphone et ne demande pas de clavier.</p></details>
+<details><summary>Que se passe-t-il si je rate ?</summary><p>Vous perdez une vie, affichée dans le coin de l'écran.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>
