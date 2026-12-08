@@ -32,10 +32,9 @@ not a way to answer a question about whether deploying works.
 
 ## Rolling back
 
-Every deploy commit carries its own `deploy.zip`, so the approved artifact can be
-redeployed from the raw URL of that commit without rebuilding anything:
-
-    https://raw.githubusercontent.com/mohamed-mostafa94/minigames-portal/<deploy sha>/deploy.zip
+Rollback is a redeploy of the previous commit, which is tracked. `deploy.zip` is
+gitignored and is not an artifact to rely on: the previous build tag names the tree
+that was served, and that tree is the commit before the current one.
 
 ## What a deploy commit is
 
