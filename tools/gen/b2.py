@@ -13,6 +13,22 @@ import json, os, re, subprocess, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SRC = "1d6ea8395d5d2dc4f8324c2213719547adc53ae5"
 CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
+
+
+def _kb_slugs():
+    """Games the allowance file marks as computer-only, so a phone never leads with them."""
+    f = ROOT / "tools" / "gen" / "control-allowance.tsv"
+    out = set()
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) > 2 and parts[2].strip() == "desktop":
+            out.add(parts[0])
+    return out
+
+
+KB = _kb_slugs()
 GAMES = CAT["games"]
 # One game's own page filed itself under "Fun", a category page that was taken down by
 # instruction. The owner's agent put it in Arcade on 7 Dec; the page's own claim is
@@ -309,6 +325,15 @@ EXTRA_CSS += ("body.bg1{background:radial-gradient(130% 90% at 50% -12%,rgba(198
               "body.bg2{background:radial-gradient(130% 90% at 50% -12%,rgba(45,212,191,.10),rgba(10,10,11,0) 62%),#0A0A0B}"
               "body.bg3{background:radial-gradient(130% 90% at 50% -12%,rgba(129,140,248,.11),rgba(10,10,11,0) 62%),#0A0A0B}"
               "body.bg4{background:radial-gradient(130% 90% at 50% -12%,rgba(251,146,60,.09),rgba(10,10,11,0) 62%),#0A0A0B}")
+# A keyboard game is labelled as a computer game on its tile, and on a phone it never takes a
+# top slot: touch games keep the order they had and the computer games follow them.
+EXTRA_CSS += (".b2-c.kb .b2-art:before{content:'PC';position:absolute;top:6px;left:6px;z-index:3;"
+              "font:700 9.5px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
+              "border-radius:3px;padding:3px 4px;pointer-events:none}"
+              "html[lang='ar'] .b2-c.kb .b2-art:before{content:'حاسب'}"
+              "@media (max-width:820px){.b2-g .b2-c.kb{display:none !important}}")
+# On a phone a keyboard-only game does not appear on the home page at all; it lives in the
+# computer games section, which is the only home for it there. Desktop is unchanged.
 EXTRA_CSS += (".b2-art{background:#0A0A0B url(/assets/fallback-tile.svg) center/78% no-repeat}"
               ".b2-art.bx{background-image:url(/assets/fallback-tile-boxing.svg)}")
 EXTRA_CSS += (".b2-tr{margin:0 0 18px}"
@@ -356,7 +381,7 @@ def esc(s):
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
 
-def card(g, lang, eager=False):
+def _card_body(g, lang, eager=False):
     lng = " long" if len(g["name"][lang]) > 26 else ""
     art = "" if g["slug"] not in TAG_OF else " bx"
     if not ((ROOT / "assets" / "icons" / ("%s-240.v2.webp" % g["slug"])).exists()
@@ -382,6 +407,15 @@ def card(g, lang, eager=False):
                % (g["slug"], g["slug"], g["slug"], nm))
     return ('<a class="b2-c" href="/game/%s/"><span class="b2-art%s">%s</span>'
             '<span class="b2-nm%s">%s</span></a>' % (g["slug"], art, img, lng, nm))
+
+
+def card(g, lang, eager=False):
+    """A computer-only game carries a marker on its tile, and the CSS moves it down the
+    phone grid so touch games lead. Desktop order is untouched."""
+    out = _card_body(g, lang, eager=eager)
+    if g["slug"] in KB:
+        out = out.replace('<a class="b2-c"', '<a class="b2-c kb"', 1)
+    return out
 
 def langpills(lang, kind, slug=None):
     """The language buttons point at this same page in the other language.
@@ -443,7 +477,7 @@ TAG_LABEL = {"en": "Box games", "ar": "\u0628\u0648\u0643\u0633 \u062c\u064a\u06
 
 # The front of the home grid: a game the owner asked for at tile one, then a boxing game so
 # the tag is reachable from the first screen. Everything else keeps the catalogue order.
-FRONT_FIRST = ("combat-landing", "boxing-stars")
+FRONT_FIRST = ("combat-landing", "punch-boxing-for-dummy")
 TAG_OF = {s: TAG_SLUG for s in TAG_GAMES}
 
 
@@ -451,8 +485,10 @@ def tag_href(lang):
     return "/%stag/%s/" % ("" if lang == "en" else lang + "/", TAG_SLUG)
 
 
-def tag_row(lang):
-    gs = [BY[s] for s in TAG_GAMES if s in BY]
+def tag_row(lang, exclude=()):
+    # A game appears once on the home page: whatever the front shelf already shows is
+    # skipped here, so the same tile can never sit in two rows.
+    gs = [BY[s] for s in TAG_GAMES if s in BY and s not in exclude]
     if not gs:
         return ""
     return ('<section class="b2-tr"><h2><a href="%s">%s</a></h2><div class="b2-trg">%s</div></section>'
@@ -735,12 +771,16 @@ def build_home(lang):
     # block under it, and the front shelf itself carries a boxing game so anyone landing finds
     # one without scrolling. Both are one grid with order values, so nothing is duplicated.
     front = [BY[x] for x in FRONT_FIRST if x in BY]
-    seen = {g["slug"] for g in front}
+    # The box games row draws its own tiles, so its games must not come round again in the
+    # grid below it. First occurrence wins: front shelf, then the row, then the rest.
+    front_slugs = {g["slug"] for g in front}
+    row_slugs = {x for x in TAG_GAMES if x in BY} - front_slugs
+    seen = front_slugs | row_slugs
     ordered = front + [g for g in ORDER if g["slug"] not in seen]
     cards = [card(g, lang, eager=(i < 6)) for i, g in enumerate(ordered)]
     parts = [c.replace('<a class="b2-c"', '<a class="b2-c" style="order:%d"' % (-5 if i < 3 else -3), 1)
              for i, c in enumerate(cards)]
-    parts.insert(3, tag_row(lang).replace(
+    parts.insert(3, tag_row(lang, exclude=front_slugs).replace(
         '<section class="b2-tr">', '<section class="b2-tr" style="order:-4;grid-column:1/-1">', 1))
     parts.insert(4, '<p class="b2-intro" style="order:-2">%s</p>' % HOME_INTRO[lang])
     out.append('<div class="b2-g">%s</div>' % "".join(parts))
