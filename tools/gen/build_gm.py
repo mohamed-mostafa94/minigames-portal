@@ -1134,6 +1134,19 @@ NEEDS = {
     "ar": "تحتاج لوحة مفاتيح - العبها على حاسب.",
     "fr": "Nécessite un clavier - à jouer sur ordinateur.",
 }
+# A game whose only input is a mouse must not tell a phone it needs a keyboard.
+NEEDS_MOUSE = {
+    "en": "Needs a mouse - play this one on a computer.",
+    "ar": "تحتاج فأرة - العبها على حاسب.",
+    "fr": "Nécessite une souris - à jouer sur ordinateur.",
+}
+
+
+def needs_text(slug):
+    """The requirement line, worded for the input the allowance actually allows."""
+    parts = _allowance_parts(slug)
+    toks = {x.strip() for x in parts[1].split(",") if x.strip()} if parts and len(parts) > 1 else set()
+    return NEEDS_MOUSE if toks == {"mouse"} else NEEDS
 PLAYREQ_CSS = ('.poster .play-req{position:relative;z-index:1;font-size:12.5px;font-weight:700;'
                'color:#ffd9a0;background:rgba(255,202,40,.16);border:1px solid rgba(255,202,40,.5);'
                'border-radius:999px;padding:5px 12px;margin:0 10px;text-align:center;max-width:92%}')
@@ -1251,14 +1264,14 @@ def build(slug, lang, dry=False):
         once(r'<span class="play-sub">[^<]*</span>',
              '<span class="play-sub">%s</span>' % CAPTION[lang], "stage caption")
         once(r'<span class="play-circle">',
-             '<span class="play-req">%s</span>\n        <span class="play-circle">' % NEEDS[lang],
+             '<span class="play-req">%s</span>\n        <span class="play-circle">' % needs_text(slug)[lang],
              "stage requirement line")
         if PLAYREQ_CSS not in s:
             s = s.replace('</style>', PLAYREQ_CSS + '</style>', 1)
     # a computer-only game is not launchable on a phone at all: no circle, no frame
     if allowance_platform(slug) == {"desktop"}:
         once(r'(<span class="play-sub">[^<]*</span>)',
-             lambda m: m.group(1) + '\n        <span class="gate"><b>%s</b><span>%s</span></span>' % (NEEDS[lang], OPEN[lang]),
+             lambda m: m.group(1) + '\n        <span class="gate"><b>%s</b><span>%s</span></span>' % (needs_text(slug)[lang], OPEN[lang]),
              "phone gate")
         if GATE_CSS not in s:
             s = s.replace('</style>', GATE_CSS + '</style>', 1)
