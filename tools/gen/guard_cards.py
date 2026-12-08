@@ -10,9 +10,17 @@ stale entries in a sitemap, so the rule is enforced here rather than remembered.
 import pathlib
 import re
 import sys
+import urllib.error
+import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SKIP = ("tools", "assets", "dist", ".git", "node_modules")
+PLAIN_PATHS = ["/category/cards/", "/ar/category/cards/", "/fr/category/cards/"] + [
+    "%s/game/%s/" % (pre, s)
+    for pre in ("", "/ar", "/fr")
+    for s in ("solitaire-master", "solitaire-golf", "pyramid-solitaire-classic",
+              "solitaire-tripeaks-harvest", "solitaire-zero-21", "card-sequence")
+]
 CARD_SLUGS = {
     "solitaire-master", "solitaire-golf", "pyramid-solitaire-classic",
     "solitaire-tripeaks-harvest", "solitaire-zero-21", "spider-solitaire",
@@ -33,7 +41,7 @@ def main():
         if m and m.group(1) in CARD_SLUGS:
             bad.append("%s (a card game page)" % s)
     for name in ("sitemap.xml", "sitemap-games.xml", "sitemap-categories.xml",
-                 "sitemap-pages.xml", "_redirects", "robots.txt"):
+                 "sitemap-pages.xml", "robots.txt"):
         f = ROOT / name
         if not f.exists():
             continue
@@ -43,6 +51,43 @@ def main():
         for slug in CARD_SLUGS:
             if "/game/%s/" % slug in t:
                 bad.append("%s still lists /game/%s/" % (name, slug))
+    # In _redirects only the destination matters: sending a dead card URL away is the fix,
+    # pointing anything at the cards section or a card page is the offence.
+    rd = ROOT / "_redirects"
+    if rd.exists():
+        for line in rd.read_text(encoding="utf-8", errors="replace").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            parts = line.split()
+            if len(parts) < 2:
+                continue
+            dest = parts[1]
+            if "/category/cards/" in dest:
+                bad.append("_redirects sends %s to /category/cards/" % parts[0])
+            for slug in CARD_SLUGS:
+                if "/game/%s/" % slug in dest:
+                    bad.append("_redirects sends %s to /game/%s/" % (parts[0], slug))
+    # The edge can keep serving a deleted page from cache while the origin is clean, and a
+    # plain link is what a visitor actually opens. So the guard also asks the live site,
+    # with no query string, and refuses to call the tree clean while a card page still
+    # answers 200 to a plain request.
+    stale = []
+    for path in PLAIN_PATHS:
+        try:
+            # no cache-busting header on purpose: this asks exactly what a visitor's
+            # browser asks, so a stale edge copy shows up here instead of passing
+            req = urllib.request.Request("https://boxgames.online" + path)
+            with urllib.request.urlopen(req, timeout=15) as r:
+                if r.status == 200:
+                    stale.append(path)
+        except urllib.error.HTTPError as e:
+            if e.code == 200:
+                stale.append(path)
+        except Exception:
+            pass
+    for path in stale:
+        bad.append("%s still answers 200 to a plain request (edge cache, needs a purge)" % path)
     if bad:
         print("REFUSED: the cards section must not exist, and these put it back:")
         for b in sorted(set(bad)):
