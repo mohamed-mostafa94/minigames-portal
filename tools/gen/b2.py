@@ -434,6 +434,38 @@ def read_src(path):
 
 
 
+
+# Sections added after the reshape have no page in the old content commit, so their
+# old-shape source lives in tools/gen/cat-src/<lang>/index.html and the h1 is set here.
+CAT_H1 = {
+ "en": {"action": "Free action games to play in your browser",
+        "sports": "Free sports games to play in your browser",
+        "racing": "Free racing games to play in your browser",
+        "shooting": "Free shooting games to play in your browser",
+        "strategy": "Free strategy games to play in your browser",
+        "two-player": "Free two player games to play in your browser"},
+ "ar": {"action": "ألعاب أكشن مجانية تُلعب في متصفحك",
+        "sports": "ألعاب رياضة مجانية تُلعب في متصفحك",
+        "racing": "ألعاب سباقات مجانية تُلعب في متصفحك",
+        "shooting": "ألعاب تصويب مجانية تُلعب في متصفحك",
+        "strategy": "ألعاب استراتيجية مجانية تُلعب في متصفحك",
+        "two-player": "ألعاب لشخصين مجانية تُلعب في متصفحك"},
+ "fr": {"action": "Jeux d'action gratuits à jouer dans votre navigateur",
+        "sports": "Jeux de sport gratuits à jouer dans votre navigateur",
+        "racing": "Jeux de course gratuits à jouer dans votre navigateur",
+        "shooting": "Jeux de tir gratuits à jouer dans votre navigateur",
+        "strategy": "Jeux de stratégie gratuits à jouer dans votre navigateur",
+        "two-player": "Jeux à deux gratuits à jouer dans votre navigateur"},
+}
+
+def read_cat_src(lang, cat):
+    try:
+        return read_src({"en": "category/%s/index.html", "ar": "ar/category/%s/index.html",
+                         "fr": "fr/category/%s/index.html"}[lang] % cat)
+    except SystemExit:
+        tpl = (ROOT / "tools" / "gen" / "cat-src" / lang / "index.html").read_text(encoding="utf-8")
+        return re.sub(r"<h1[^>]*>.*?</h1>", "<h1>%s</h1>" % CAT_H1[lang][cat], tpl, count=1, flags=re.S)
+
 NOINDEX = os.environ.get("B2_NOINDEX") == "1"
 
 
@@ -690,7 +722,7 @@ PROSE = {
 def build_cat(lang, cat):
     path = {"en": "category/%s/index.html", "ar": "ar/category/%s/index.html",
             "fr": "fr/category/%s/index.html"}[lang] % cat
-    s = read_src(path)
+    s = read_cat_src(lang, cat)
     body_at = s.index("<body")
     head = s[:body_at]
     body_open = s[s.index("<body"):s.index(">", body_at) + 1]
