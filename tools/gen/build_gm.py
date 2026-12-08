@@ -37,6 +37,23 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "punch-boxing-for-dummy": dict(
+        title="Punch Boxing for Dummy",
+        alt="punch boxing for dummy",
+        category=("Action & Arcade", "أكشن وأركيد", "Action & Arcade"),
+        embed="https://play.gamepix.com/punch-boxing-for-dummy/embed?sid=99N79",
+        w=426, h=720,
+        poster=(426, 720),
+        fig=("Punch Boxing for Dummy: a portrait ring with a red PUNCH DUMMY header, a blue Player label above a boxer with a green health bar, a red dummy with its own health bar on the right, a yellow SHOP button on the ring, and a DRAG TO MOVE cue with a hand icon at the bottom",
+             "بانش بوكسينج فور دامي: حلبة طولية وفي أعلاها شريط أحمر مكتوب عليه PUNCH DUMMY، وتحته اسم Player بالأزرق فوق ملاكم وشريط صحة أخضر، وعلى اليمين كيس أحمر له شريط صحة، وزر SHOP أصفر على الحلبة، وفي الأسفل إشارة DRAG TO MOVE مع رمز يد",
+             "Punch Boxing for Dummy : un ring vertical avec un bandeau rouge PUNCH DUMMY, l'étiquette Player en bleu au-dessus d'un boxeur avec une barre de vie verte, un mannequin rouge avec sa propre barre de vie à droite, un bouton SHOP jaune sur le ring et une indication DRAG TO MOVE avec une icône de main en bas"),
+        genre_en="Action & Arcade",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Drag to move your boxer around the ring", "اسحب لتحريك ملاكمك داخل الحلبة", "Glissez pour déplacer votre boxeur dans le ring"),
+    ),
     "boxing-stars": dict(
         title="Boxing Stars",
         alt="boxing stars",

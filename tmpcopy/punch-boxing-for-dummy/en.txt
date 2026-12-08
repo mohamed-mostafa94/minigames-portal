@@ -1,0 +1,18 @@
+==TITLE
+Punch Boxing for Dummy: Free Online Boxing Game
+==DESC
+Punch Boxing for Dummy is a free browser boxing game: drag your boxer around the ring and punch a training dummy until its health bar empties. No download.
+==LEDE
+A browser boxing game about landing punches on a dummy that hits back.
+==ALT
+punch boxing for dummy
+==ARTICLE
+<h2 class="sec">What Punch Boxing for Dummy is</h2>
+<p>A small boxing game you play in the browser. You get a boxer, the other corner gets a red training dummy, and each of you has a green health bar above your head. The round is over when one bar is empty.</p>
+<h2 class="sec">How it plays</h2>
+<p>Drag on the screen to move your boxer around the ring, and punch when you are close enough to land it. The dummy does not stand still: it swings back, so the fight is about moving in, landing, and getting out before the counter. A shop button sits on the ring for upgrades.</p>
+<h2 class="sec">What you play it with</h2>
+<p>A finger on a phone or tablet, or a mouse on a desktop. Nothing to install and no account.</p>
+==FAQ
+<details><summary>Is Punch Boxing for Dummy free?</summary><p>Yes. It plays free in the browser with no download or sign-up.</p></details>
+<details><summary>How do you move your boxer?</summary><p>Drag on the screen. The game shows a drag-to-move cue when the round starts.</p></details>

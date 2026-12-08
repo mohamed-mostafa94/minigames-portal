@@ -1,0 +1,18 @@
+==TITLE
+Boxing Hero Punch Champions : jeu de boxe gratuit en ligne
+==DESC
+Boxing Hero Punch Champions est un jeu de boxe gratuit dans le navigateur, signé Playtouch : entrez sur le ring sous les lumières de la salle et remportez vos combats. Sans téléchargement.
+==LEDE
+Un jeu de boxe de salle qui se joue dans le navigateur, dès le premier gong.
+==ALT
+boxing hero punch champions
+==ARTICLE
+<h2 class="sec">Ce qu'est Boxing Hero Punch Champions</h2>
+<p>Un jeu de boxe conçu pour le navigateur par Playtouch. Il s'ouvre sur un ring sous les projecteurs avec un public derrière les cordes, le titre du jeu au milieu et un bouton de lecture au centre. Un sélecteur de langue et un bouton de son se trouvent en haut.</p>
+<h2 class="sec">Comment on y joue</h2>
+<p>Vous affrontez un adversaire sur le ring : portez vos coups, parez, restez en mouvement et gagnez le combat avant l'autre boxeur. Les combats sont courts, les commandes restent à l'écran et rien n'est à installer.</p>
+<h2 class="sec">Avec quoi on y joue</h2>
+<p>Un doigt sur téléphone ou tablette, ou une souris sur ordinateur.</p>
+==FAQ
+<details><summary>Boxing Hero Punch Champions est-il gratuit ?</summary><p>Oui, il se joue gratuitement dans le navigateur, sans téléchargement ni compte.</p></details>
+<details><summary>Qui l'a fait ?</summary><p>Playtouch, dont le nom figure sur l'écran de titre.</p></details>

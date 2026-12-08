@@ -1,0 +1,18 @@
+==TITLE
+Punch Boxing for Dummy : jeu de boxe gratuit en ligne
+==DESC
+Punch Boxing for Dummy est un jeu de boxe gratuit dans le navigateur : faites glisser votre boxeur dans le ring et frappez un mannequin jusqu'à vider sa barre de vie. Sans téléchargement.
+==LEDE
+Un jeu de boxe dans le navigateur, où l'on frappe un mannequin qui riposte.
+==ALT
+punch boxing for dummy
+==ARTICLE
+<h2 class="sec">Ce qu'est Punch Boxing for Dummy</h2>
+<p>Un petit jeu de boxe qui se joue dans le navigateur. Vous avez un boxeur, l'autre coin a un mannequin d'entraînement rouge, et chacun porte une barre de vie verte au-dessus de la tête. Le round se termine quand une des deux barres est vide.</p>
+<h2 class="sec">Comment on y joue</h2>
+<p>Faites glisser sur l'écran pour déplacer votre boxeur dans le ring, et frappez quand vous êtes assez près. Le mannequin ne reste pas immobile : il riposte, donc le combat consiste à entrer, frapper et ressortir avant la réponse. Un bouton boutique se trouve sur le ring pour les améliorations.</p>
+<h2 class="sec">Avec quoi on y joue</h2>
+<p>Un doigt sur téléphone ou tablette, une souris sur ordinateur. Rien à installer, aucun compte.</p>
+==FAQ
+<details><summary>Punch Boxing for Dummy est-il gratuit ?</summary><p>Oui, il se joue gratuitement dans le navigateur, sans téléchargement ni inscription.</p></details>
+<details><summary>Comment déplace-t-on son boxeur ?</summary><p>En glissant sur l'écran ; le jeu affiche l'indication au début du round.</p></details>

@@ -2773,6 +2773,24 @@
     "ar": "Boxing Stars",
     "fr": "Boxing Stars"
    }
+  },
+  {
+   "slug": "punch-boxing-for-dummy",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Punch Boxing for Dummy – free online boxing game, no download",
+    "ar": "Punch Boxing for Dummy – لعبة ملاكمة مجانية اونلاين بدون تحميل",
+    "fr": "Punch Boxing for Dummy – jeu de boxe gratuit en ligne, sans téléchargement"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Punch Boxing for Dummy",
+    "ar": "Punch Boxing for Dummy",
+    "fr": "Punch Boxing for Dummy"
+   }
   }
  ]
 }
