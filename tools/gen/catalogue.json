@@ -6,10 +6,10 @@
   "racing": 8,
   "sports": 17,
   "two-player": 2,
-  "action": 17,
+  "action": 18,
   "shooting": 8,
   "strategy": 4,
-  "all": 157
+  "all": 158
  },
  "games": [
   {
@@ -3414,6 +3414,24 @@
     "en": "Cerkio",
     "ar": "Cerkio",
     "fr": "Cerkio"
+   }
+  },
+  {
+   "slug": "snow-mo-cannon-shooting-game",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Snow Mo-Cannon Shooting Game - free online snowball defence",
+    "ar": "Snow Mo-Cannon Shooting Game - دفاع بكرة ثلج مجاني",
+    "fr": "Snow Mo-Cannon Shooting Game - défense aux boules de neige, gratuit"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Snow Mo-Cannon Shooting Game",
+    "ar": "Snow Mo-Cannon Shooting Game",
+    "fr": "Snow Mo-Cannon Shooting Game"
    }
   }
  ]
