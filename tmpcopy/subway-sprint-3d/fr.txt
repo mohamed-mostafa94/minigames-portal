@@ -22,3 +22,7 @@ subway sprint 3d
 ==FAQ
 <details><summary>Comment joue-t-on à Subway Sprint 3D ?</summary><p>L’éditeur décrit trois gestes : esquiver les rames et les panneaux qui arrivent, glisser sous ce que vous ne pouvez pas sauter, sauter ce que vous ne pouvez pas glisser dessous.</p></details>
 <details><summary>Faut-il le télécharger ?</summary><p>Non. Il tourne dans le navigateur, sur téléphone comme sur ordinateur, et l’éditeur le déclare pour les deux.</p></details>
+<details><summary>Joue-t-on contre d’autres joueurs ?</summary><p>La description ne mentionne ni joueurs, ni salons, ni adversaires. La course est contre la piste.</p></details>
+<details><summary>Qui sont les agents ?</summary><p>L’équipe avec laquelle vous courez. L’éditeur cite Blaze et Shadow et dit que chacun a son style ; la façon de débloquer un agent n’est pas décrite.</p></details>
+<details><summary>À quoi sert la boutique ?</summary><p>Elle figure avec les améliorations parmi les fonctions, sans dire ce qui s’y vend ni ce que change une amélioration.</p></details>
+<details><summary>Est-ce que ça marche sur ordinateur ?</summary><p>Oui. L’éditeur le déclare pour ordinateur comme pour téléphone, et le conçoit en portrait.</p></details>
