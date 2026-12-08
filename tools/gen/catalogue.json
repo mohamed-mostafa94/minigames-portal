@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "arcade": 27,
-  "puzzle": 76,
+  "puzzle": 77,
   "racing": 8,
   "sports": 17,
   "two-player": 2,
   "action": 18,
   "shooting": 8,
   "strategy": 4,
-  "all": 160
+  "all": 161
  },
  "games": [
   {
@@ -3468,6 +3468,24 @@
     "en": "Protect My Dog",
     "ar": "Protect My Dog",
     "fr": "Protect My Dog"
+   }
+  },
+  {
+   "slug": "big-donuts-mania",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Big Donuts Mania - free online match-3 donut puzzle",
+    "ar": "Big Donuts Mania - لغز مطابقة الدونات المجاني",
+    "fr": "Big Donuts Mania - puzzle de donuts match-3, gratuit"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Big Donuts Mania",
+    "ar": "Big Donuts Mania",
+    "fr": "Big Donuts Mania"
    }
   }
  ]

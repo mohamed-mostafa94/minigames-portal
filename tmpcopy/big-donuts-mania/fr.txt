@@ -1,0 +1,26 @@
+==TITLE
+Big Donuts Mania - puzzle de donuts match-3, gratuit
+==DESC
+Un plateau plein de donuts, un chrono de deux minutes et trois compteurs à remplir. Faites glisser un donut sur son voisin pour les échanger et aligner trois identiques avant la fin du temps.
+==LEDE
+Un plateau plein de donuts, un chrono de deux minutes et trois compteurs à remplir. Faites glisser un donut sur son voisin pour les échanger et aligner trois identiques avant la fin du temps.
+==ALT
+big donuts mania
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un puzzle match-3 sur un plateau de donuts. Chaque niveau donne une grille complète de donuts et trois missions dans la barre du haut, par exemple un nombre de chaque couleur à éliminer, avec deux minutes au chrono pour y arriver.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Faites glisser un donut sur celui d'à côté pour échanger les deux. Si l'échange aligne trois donuts identiques ou plus, ils disparaissent, les trous se remplissent par le haut et le compteur correspondant baisse. Si rien ne s'aligne, les deux reviennent en place.</p>
+<h2 class="sec">Les 25 niveaux</h2>
+<p>Le jeu s'ouvre sur une boîte de donuts, puis une grille de 25 niveaux numérotés, puis la carte de mission du niveau choisi, puis le plateau. Les niveaux suivants demandent plus de chaque couleur pour les mêmes deux minutes, donc les échanges doivent s'accélérer.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Le sucre d'abord : donuts rose, vert citron et chocolat sur un fond bleu à damier, un chrono en haut, les trois compteurs de mission à côté et un bouton pause dans le coin. C'est vif et lisible, et les couleurs se distinguent d'un coup d'oeil, ce dont un match-3 a besoin.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Glissez au doigt ou à la souris pour échanger. Le jeu est vertical : il remplit un écran de téléphone en 390x844 et tourne dans une colonne centrée sur ordinateur. La page de l'éditeur affiche une note de 7.8 sur 64 votes.</p>
+==FAQ
+<details><summary>Comment échanger deux donuts ?</summary><p>Faites glisser un donut sur son voisin. Si l'échange aligne trois identiques, ils disparaissent.</p></details>
+<details><summary>Combien de temps dure un niveau ?</summary><p>Deux minutes au chrono.</p></details>
+<details><summary>À quoi servent les compteurs en haut ?</summary><p>Ce sont vos missions : combien de chaque donut il reste à éliminer.</p></details>
+<details><summary>Combien de niveaux ?</summary><p>25, choisis dans une grille après l'écran titre.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Oui. Il remplit un écran 390x844 et le glissement fonctionne au doigt.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>
