@@ -1,0 +1,28 @@
+==TITLE
+Drunken Duel - free online stickman shooting game
+==DESC
+A stickman gunfight where both shooters are too drunk to stand still: you fire with one button and the ragdoll physics decides where the bullet goes.
+==LEDE
+A stickman gunfight where both shooters are too drunk to stand still: you fire with one button and the ragdoll physics decides where the bullet goes.
+==ALT
+drunken duel
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Drunken Duel is a shooting game with two stickmen, two pistols and no aim control at all. The publisher calls it a wacky shooter where you guide a tipsy stickman through gunfights, and the tipsy part is the whole game: both duelists sway, wobble and stagger, and the shot you fire goes wherever the arm happens to be pointing at that moment.</p>
+<h2 class="sec">One button</h2>
+<p>You press one button to fire. That is the entire control scheme. There is no aiming, no moving and no reload: the skill is entirely in the timing, because the arm swings through the target rather than resting on it. The publisher's own hint is to watch the arm movement, and it is the right advice: you are not correcting your aim, you are predicting it.</p>
+<h2 class="sec">Ragdoll physics</h2>
+<p>Both fighters are ragdolls, so a hit does not just remove health, it throws the body around. The publisher describes the motion as unpredictable and the duels as a test of skill as you adjust to the antics, which is honest: two players of equal skill will still lose rounds to a wild arm. The upside is that no two duels look the same.</p>
+<h2 class="sec">One player or two</h2>
+<p>The game opens on a choice of 1P or 2P. In two-player mode the two duelists share one keyboard and one screen, which is how the game is meant to be played: it is a couch duel, not an online match. There is also a selection of other stickman games behind the same menu if you want a different shape of fight.</p>
+<h2 class="sec">On a phone or a computer</h2>
+<p>It is a landscape game and the publisher lists it for desktop, mobile and tablet. Because the whole control is a single button, the mouse and a finger do exactly the same thing, so nothing is lost on a touch screen. This page runs it in a landscape frame.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a precision shooter and it is not a game you can get good at by grinding: the wobble is the difficulty and it never goes away. It runs in the browser with nothing to install. The publisher's page shows a rating of 8.4 from 4,420 votes.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>One button fires. There is no aiming and no movement; you time the shot as the arm swings past the target.</p></details>
+<details><summary>Why do I keep missing?</summary><p>Both duelists are ragdolls and sway constantly, so the pistol is rarely pointing where you want it. The publisher's hint is to watch the arm and fire as it crosses.</p></details>
+<details><summary>Can two people play?</summary><p>Yes. Pick 2P on the title screen and the two duelists share one keyboard and one screen.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is a landscape game and the single fire button works the same with a finger as with a mouse.</p></details>
+<details><summary>Is there an online mode?</summary><p>No. It is a local duel, one player against the computer or two players on the same device.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

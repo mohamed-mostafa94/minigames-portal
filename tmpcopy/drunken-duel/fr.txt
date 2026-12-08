@@ -1,0 +1,28 @@
+==TITLE
+Drunken Duel - jeu de tir de bonhommes allumettes gratuit en ligne
+==DESC
+Un duel de tir entre deux bonhommes allumettes trop ivres pour tenir debout : on tire avec un seul bouton et la physique de ragdoll décide où part la balle.
+==LEDE
+Un duel de tir entre deux bonhommes allumettes trop ivres pour tenir debout : on tire avec un seul bouton et la physique de ragdoll décide où part la balle.
+==ALT
+drunken duel
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Drunken Duel est un jeu de tir avec deux bonhommes allumettes, deux pistolets et aucun contrôle de la visée. L'éditeur le présente comme un jeu de tir loufoque où l'on guide un bonhomme allumettes éméché dans des fusillades, et l'ivresse est tout le jeu : les deux duellistes oscillent, vacillent et titubent, et la balle part là où le bras pointe à cet instant.</p>
+<h2 class="sec">Un seul bouton</h2>
+<p>On appuie sur un bouton pour tirer. C'est tout le contrôle. Pas de visée, pas de déplacement, pas de rechargement : la compétence tient entièrement au timing, parce que le bras traverse la cible au lieu de s'y arrêter. L'astuce de l'éditeur est de surveiller le mouvement du bras, et c'est le bon conseil : on ne corrige pas sa visée, on l'anticipe.</p>
+<h2 class="sec">La physique de ragdoll</h2>
+<p>Les deux combattants sont des ragdolls : un impact ne retire pas seulement de la vie, il projette le corps. L'éditeur décrit un mouvement imprévisible et des duels qui mettent la compétence à l'épreuve le temps de s'adapter, ce qui est honnête : deux joueurs de même niveau perdront des manches à cause d'un bras parti de travers. En échange, deux duels ne se ressemblent jamais.</p>
+<h2 class="sec">Un ou deux joueurs</h2>
+<p>Le jeu s'ouvre sur un choix 1P ou 2P. À deux, les duellistes partagent un clavier et un écran, et c'est ainsi que le jeu se joue : un duel de canapé, pas un match en ligne. Le même menu donne aussi accès à d'autres jeux de bonhommes allumettes si l'on veut une autre forme de combat.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>C'est un jeu en paysage, listé par l'éditeur pour ordinateur, mobile et tablette. Comme tout le contrôle est un seul bouton, la souris et le doigt font exactement la même chose : rien ne se perd sur écran tactile. Cette page le lance dans un cadre horizontal.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu de tir de précision et ce n'est pas un jeu où l'on progresse en insistant : le tangage est la difficulté et il ne disparaît jamais. Il tourne dans le navigateur, sans installation. La page de l'éditeur affiche une note de 8,4 sur 4 420 votes.</p>
+==FAQ
+<details><summary>Quels sont les contrôles ?</summary><p>Un bouton pour tirer. Pas de visée ni de déplacement : on choisit le moment où le bras passe devant la cible.</p></details>
+<details><summary>Pourquoi je rate tout le temps ?</summary><p>Les deux duellistes sont des ragdolls qui oscillent sans arrêt, donc le pistolet pointe rarement où l'on veut. L'astuce de l'éditeur : surveiller le bras et tirer quand il croise la cible.</p></details>
+<details><summary>Peut-on jouer à deux ?</summary><p>Oui. Choisissez 2P sur l'écran titre : les deux duellistes partagent un clavier et un écran.</p></details>
+<details><summary>Ça marche sur téléphone ?</summary><p>Oui, le jeu est en paysage et le bouton de tir unique fonctionne au doigt comme à la souris.</p></details>
+<details><summary>Y a-t-il un mode en ligne ?</summary><p>Non. C'est un duel local : un joueur contre l'ordinateur, ou deux joueurs sur le même appareil.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>
