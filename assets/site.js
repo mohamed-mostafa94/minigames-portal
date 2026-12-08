@@ -6,6 +6,38 @@
   // blankT: the timer that blanks the frame after a close. lastStart: the one-tap guard.
   // fLoaded/loadWatch: a frame that never fires load gets one more try.
   var blankT=0, lastStart=0, fLoaded=false, loadWatch=0;
+
+  // ROTATE GATE. A landscape game on a phone held upright opens into a blank dark box, so the page
+  // says to turn the phone and Play must not load anything until it is turned. This listens at the
+  // document in the capture phase and registers before the poster's own handlers, so it swallows the
+  // tap before any fallback path can open the player. Nothing else is affected: no data-rotgate, no
+  // touch, or a phone already sideways all behave exactly as before.
+  function rotGateOn(){
+    return document.documentElement.hasAttribute('data-rotgate') && isTouch && window.innerWidth<=window.innerHeight;
+  }
+  function rotGateWatch(){
+    document.body.classList.add('rot-gate');
+    if(window.__rotGateOn) return;
+    window.__rotGateOn=1;
+    var onTurn=function(){
+      if(window.innerWidth>window.innerHeight){
+        document.body.classList.remove('rot-gate');
+        window.__rotGateOn=0;
+        window.removeEventListener('resize', onTurn);
+        try{ start(); }catch(e0){}
+      }
+    };
+    window.addEventListener('resize', onTurn);
+  }
+  document.addEventListener('click', function(e){
+    if(!rotGateOn()) return;
+    var t=e.target, hit=false;
+    while(t && t!==document){ if(t.id==='poster'){ hit=true; break; } t=t.parentNode; }
+    if(!hit) return;
+    if(e.preventDefault) e.preventDefault();
+    e.stopImmediatePropagation();
+    rotGateWatch();
+  }, true);
   var exitLabel=closeBtn.textContent;
   // fullscreen and orientation: a real requestFullscreen on the stage, so the site chrome and the
   // browser bar go away on Android Chrome. Every call is guarded: a browser that refuses, or a
