@@ -48,3 +48,20 @@ mad-racing-hill-climb	pass	screenshot harness 12-08	gate ref-clicked, the game's
 boxing-stars	pass	builder play-check 12-08	Reached its own BOXING STARS title card with the PLAY button live; proof /downloads/cloud-browser-20261208-181647.png
 punch-boxing-for-dummy	pass	builder play-check 12-08	In-game on the first frame: Player and Dummy with health bars, DRAG TO MOVE cue, shop button; proof /downloads/cloud-browser-20261208-181731.png
 boxing-hero-punch-champions	pass	builder play-check 12-08	Reached its own BOXING HERO title screen with the play button at a portrait viewport; proof /downloads/cloud-browser-20261208-185858.png
+golf-orbit	play	batch harness 8 Dec 21:39	no Play button, the game is drawing on its own; poster is a screenshot from inside the game (cloud-browser-20261208-193201.png)
+yenemy-io	play	batch harness 8 Dec 21:39	the game's own menu is up (YENEMY, Random Noob Edition); poster is a screenshot from inside the game (cloud-browser-20261208-193306.png)
+ww2-call-of-sniper	play	batch harness 8 Dec 21:39	no Play button, the game is drawing on its own; poster is a screenshot from inside the game (cloud-browser-20261208-193324.png)
+battle-shot-elite	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193358.png)
+bomber-friends	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193415.png)
+counter-stickman	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193430.png)
+fractal-combat-x	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193451.png)
+frontline-assault	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193506.png)
+in-space	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193544.png)
+parkourcraft	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193617.png)
+run-gun-robots	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193659.png)
+strykon	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193721.png)
+supercars-zombie-driving	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193738.png)
+world-of-wartanks	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193754.png)
+ww1-battle-simulator	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193810.png)
+zombie-fortress-defense-empire	play	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193826.png)
+combat-landing	play	batch harness 8 Dec 21:39	the gate was answered, the game's own Play was pressed, and it is flying; poster is a screenshot from inside the game (cloud-browser-20261208-193042.png)
