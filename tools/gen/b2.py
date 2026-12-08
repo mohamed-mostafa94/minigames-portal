@@ -496,7 +496,7 @@ def chips(lang, active):
 # gets its own page at /tag/<slug>/ in all three languages. The games listed here are the
 # ones whose pages actually exist; a tag page never lists a game that has no page.
 TAG_SLUG = "box-games"
-TAG_GAMES = ("boxing-stars", "punch-boxing-for-dummy", "boxing-hero-punch-champions")
+TAG_GAMES = ("boxing-stars", "punch-boxing-for-dummy", "boxing-hero-punch-champions", "punch-master")
 TAG_LABEL = {"en": "Box games", "ar": "\u0628\u0648\u0643\u0633 \u062c\u064a\u0645", "fr": "Jeux de boxe"}
 
 

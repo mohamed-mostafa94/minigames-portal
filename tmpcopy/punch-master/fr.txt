@@ -1,0 +1,32 @@
+==TITLE
+Punch Master! - jeu de boxe gratuit en ligne à la première personne
+==DESC
+Un jeu de boxe 3D à la première personne où tout se joue à la souris : glissez à gauche ou à droite pour un crochet, vers le haut pour un uppercut, vers le bas pour esquiver, et videz la barre de vie de votre adversaire avant qu'il ne vide la vôtre.
+==LEDE
+Un jeu de boxe 3D à la première personne où tout se joue à la souris : glissez à gauche ou à droite pour un crochet, vers le haut pour un uppercut, vers le bas pour esquiver, et videz la barre de vie de votre adversaire avant qu'il ne vide la vôtre.
+==ALT
+punch master
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Punch Master! est un jeu de combat 3D à la première personne : un boxeur grimpe un classement à coups de poing. Vous choisissez une nation à représenter, vous entrez dans une arène de rue et vous affrontez un adversaire tiré au hasard. La règle du concours, telle que l'éditeur la formule, tient en une ligne : seuls les poings comptent, et le dernier debout gagne.</p>
+<h2 class="sec">Tout le répertoire tient dans la souris</h2>
+<p>Maintenez le bouton gauche de la souris et glissez à gauche ou à droite pour un crochet. Glissez vers le haut pour un uppercut, vers le bas pour esquiver. C'est tout, et cela se lit bien : la direction de la main est la direction du coup, donc un combat devient une suite de glissements plutôt qu'une chasse aux touches.</p>
+<h2 class="sec">Les barres de vie, et ce qui termine un combat</h2>
+<p>Votre barre de vie et celle de l'adversaire occupent le haut de l'écran, une de chaque côté. Si la vôtre se vide la première, vous perdez. La boxe ici consiste donc autant à ne pas être touché qu'à toucher : l'esquive est une vraie action, pas un décor, et un combat gagné avec un fil de vie restant a été gagné en bougeant.</p>
+<h2 class="sec">Avant la cloche</h2>
+<p>Le menu principal propose une boutique pour personnaliser l'apparence de votre boxeur, ainsi que le choix du pays que vous représentez. Quand vous êtes prêt, le jeu vous oppose à un adversaire tiré au hasard, et le combat commence dès que vous avez le contrôle du boxeur. Vous pouvez frapper tout de suite ; l'autre boxeur contre-attaque et cherche ses ouvertures au lieu d'attendre.</p>
+<h2 class="sec">Le classement derrière les combats</h2>
+<p>Gagner fait grandir votre réputation, et des adversaires plus solides arrivent avec elle. C'est la boucle : les combats durcissent à mesure que vous devenez connu, donc l'entraînement dont parle l'éditeur, c'est la pratique que vous prenez dans les combats eux-mêmes. Il n'y a pas de campagne séparée à faire d'abord.</p>
+<h2 class="sec">L'élan, le conseil qui compte</h2>
+<p>Le conseil de l'éditeur est de prendre l'élan tôt et de le garder. Les adversaires ne suivent pas de schémas fixes, donc ce que vous contrôlez, c'est la pression : plus vous placez de coups sans laisser à l'autre la possibilité de répondre, plus le combat vous appartient. C'est ce qui ressemble le plus à une tactique ici, et elle est bonne.</p>
+<h2 class="sec">Ce qu'il faut pour jouer</h2>
+<p>Le jeu est fait sous Unity et tourne en WebGL dans un navigateur d'ordinateur, en paysage. L'éditeur le liste pour ordinateur et le jeu ne cache rien : ouvert sur un téléphone, il tombe dans une petite bande avec des bandes noires, donc cette page demande un ordinateur et ne propose pas de bouton de lecture à un téléphone. L'interface est en anglais. La page de l'éditeur affiche une note de 7,4 sur 22 votes.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu tactile, et ce n'est pas un jeu à deux ici : vous affrontez l'ordinateur, un adversaire à la fois. L'éditeur le distribue aussi en application Android, mais ce que cette page ouvre, c'est la version navigateur, sur un ordinateur, à la souris.</p>
+==FAQ
+<details><summary>Quelles sont les commandes ?</summary><p>Maintenez le bouton gauche de la souris et glissez à gauche ou à droite pour un crochet, vers le haut pour un uppercut, vers le bas pour esquiver.</p></details>
+<details><summary>Peut-on y jouer sur téléphone ?</summary><p>Non. L'éditeur le liste comme un jeu de navigateur sur ordinateur, et sur téléphone il s'affiche dans une petite bande avec des bandes noires. Jouez-y sur un ordinateur, à la souris.</p></details>
+<details><summary>Comment gagner un combat ?</summary><p>En vidant la barre de vie de l'adversaire. Si la vôtre se vide la première, vous perdez.</p></details>
+<details><summary>Qui affronte-t-on ?</summary><p>Le jeu tire l'adversaire au hasard. Il n'y a pas de liste de rivaux à choisir, et le combat commence dès que vous contrôlez le boxeur.</p></details>
+<details><summary>Peut-on changer l'apparence du boxeur ?</summary><p>Oui. Le menu principal a une boutique pour personnaliser le boxeur, et on y choisit aussi le pays représenté.</p></details>
+<details><summary>Est-ce un jeu à deux ?</summary><p>Pas ici. Vous affrontez l'ordinateur, un adversaire à la fois.</p></details>

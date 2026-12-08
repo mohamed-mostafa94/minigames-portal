@@ -3073,6 +3073,7 @@
         "ar": "Zombie Fortress Defense Empire",
         "fr": "Zombie Fortress Defense Empire"
       }
-    }
-  ]
+    },
+  {"slug": "punch-master", "cat": "sports", "label": null, "title": {"en": "Punch Master! – free online boxing game", "ar": "Punch Master! – لعبة ملاكمة مجانية اونلاين", "fr": "Punch Master! – jeu de boxe gratuit en ligne"}, "listed_in": ["sports"], "name": {"en": "Punch Master!", "ar": "Punch Master!", "fr": "Punch Master!"}}
+]
 }

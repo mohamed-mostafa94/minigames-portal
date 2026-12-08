@@ -1,0 +1,32 @@
+==TITLE
+Punch Master! - free online first-person boxing game
+==DESC
+A 3D first-person boxing game where the whole moveset is the mouse: drag left or right for a hook, drag up for an uppercut, drag down to dodge, and empty your opponent's health bar before he empties yours.
+==LEDE
+A 3D first-person boxing game where the whole moveset is the mouse: drag left or right for a hook, drag up for an uppercut, drag down to dodge, and empty your opponent's health bar before he empties yours.
+==ALT
+punch master
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Punch Master! is a 3D first-person fighting game about a boxer working his way up a ranking with his fists. You pick one of several nations to represent, step into a street arena, and fight a randomly selected opponent. The publisher's rules for the contest are short: you can only use your fists, and the last one standing wins.</p>
+<h2 class="sec">The moveset is the mouse</h2>
+<p>Hold down the left mouse button and drag left or right for a left or right hook. Drag the mouse up for an uppercut, and drag the mouse down to dodge. That is the whole vocabulary, and it reads well: the direction of your hand is the direction of the punch, so a fight becomes a rhythm of drags rather than a hunt for keys.</p>
+<h2 class="sec">Health bars, and what ends a fight</h2>
+<p>Your health bar and your opponent's sit at the top of the screen, one on each side. If yours empties first you lose the fight. So the boxing is as much about not getting hit as about landing: the dodge is a real move here, not decoration, and a fight won with a sliver of health left was won by moving.</p>
+<h2 class="sec">Before the bell</h2>
+<p>The main menu carries a shop where you customise how your fighter looks, and the choice of which country you represent. When you are ready the game puts you in with an opponent picked at random, and the fight starts as soon as you have control of your fighter. You can swing straight away; the other boxer counterattacks and looks for his own openings rather than waiting.</p>
+<h2 class="sec">The ranking behind the fights</h2>
+<p>Winning grows your reputation, and stronger opponents come with it. That is the loop: the fights get harder as you get better known, so the training the publisher talks about is the practice you get inside the fights themselves. There is no separate campaign to grind through first.</p>
+<h2 class="sec">Momentum is the tip that matters</h2>
+<p>The publisher's own advice is to establish momentum early and keep it. The opponents do not follow set patterns, so the thing you can control is pressure: the more hits you land without giving the other boxer a chance to answer, the more of the fight is yours. That is the closest this game comes to a tactic, and it is a good one.</p>
+<h2 class="sec">What it needs</h2>
+<p>It is built in Unity and runs as WebGL in a desktop browser, in landscape. The publisher lists it for desktop and the game is honest about it: opened on a phone it drops into a small letterboxed strip, so this page asks for a computer and does not offer a phone a play button. The interface is in English. The publisher's page shows a rating of 7.4 from 22 votes.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a touch game, and it is not a two-player game here: you fight the computer, one opponent at a time. The publisher also ships it as an Android app, but what this page opens is the browser version, on a computer, with a mouse.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>Hold the left mouse button and drag left or right for a hook, drag up for an uppercut and drag down to dodge.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>No. The publisher lists it as a desktop browser game, and on a phone it renders as a small letterboxed strip. Play it on a computer with a mouse.</p></details>
+<details><summary>How do you win a fight?</summary><p>By emptying your opponent's health bar. If yours empties first, you lose.</p></details>
+<details><summary>Who do I fight?</summary><p>The game picks an opponent at random. There is no menu of chosen rivals, and the fight starts as soon as you have control of your fighter.</p></details>
+<details><summary>Can I change how my boxer looks?</summary><p>Yes. The main menu has a shop for customising your fighter's appearance, and you also choose which country you represent.</p></details>
+<details><summary>Is it two player?</summary><p>Not here. You fight the computer, one opponent at a time.</p></details>

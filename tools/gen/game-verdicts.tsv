@@ -65,3 +65,4 @@ world-of-wartanks	pass	batch harness 8 Dec 21:39	the game's own frame is up with
 ww1-battle-simulator	pass	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193810.png)
 zombie-fortress-defense-empire	pass	batch harness 8 Dec 21:39	the game's own frame is up with no Play button; poster is a screenshot from inside the game (cloud-browser-20261208-193826.png)
 combat-landing	pass	batch harness 8 Dec 21:39	the gate was answered, the game's own Play was pressed, and it is flying; poster is a screenshot from inside the game (cloud-browser-20261208-193042.png)
+punch-master	pass	builder play-check 12-08	3D first-person street boxing in play: PLAYER vs LVL 1 TUTORIAL health bars, gloves up, mouse-drag punch prompt, coins counter; bare embed at the game's own 800x600 desktop viewport; proof /downloads/cloud-browser-20261208-214702.png
