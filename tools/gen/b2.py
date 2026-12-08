@@ -301,6 +301,10 @@ EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100
               "height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--gpos,3/4);margin:auto}"
               "body.playing .stage-frame iframe{width:100%;height:100%}")
 EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}"
+# A tile whose image is missing or fails shows the site mark on the palette, never a black
+# box with a name in it. Boxing tiles carry their own mark until the owner's artwork lands.
+EXTRA_CSS += (".b2-art{background:#0A0A0B url(/assets/fallback-tile.svg) center/78% no-repeat}"
+              ".b2-art.bx{background-image:url(/assets/fallback-tile-boxing.svg)}")
 EXTRA_CSS += (".b2-tr{margin:0 0 18px}"
               ".b2-tr h2{margin:0 0 10px;padding:0 12px;font-size:1.05rem;line-height:1.3}"
               ".b2-tr h2 a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,122,69,.55)}"
@@ -348,6 +352,16 @@ def esc(s):
 
 def card(g, lang, eager=False):
     lng = " long" if len(g["name"][lang]) > 26 else ""
+    art = "" if g["slug"] not in TAG_OF else " bx"
+    if not ((ROOT / "assets" / "icons" / ("%s-240.v2.webp" % g["slug"])).exists()
+            and (ROOT / "assets" / "icons" / ("%s-120.v2.webp" % g["slug"])).exists()):
+        # no reviewed cover yet: a frame from inside the game stands in, which is the rule
+        poster = "/assets/shots/%s-1-v1.webp" % g["slug"]
+        return ('<a class="b2-c" href="/game/%s/"><span class="b2-art%s">'
+                '<img src="%s" alt="%s" width="240" height="240" loading="%s" decoding="async">'
+                '</span><span class="b2-nm%s">%s</span></a>'
+                % (g["slug"], art, poster, esc(g["name"][lang]),
+                   "eager" if eager else "lazy", lng, esc(g["name"][lang])))
     nm = esc(g["name"][lang])
     if eager:
         img = ('<img src="/assets/icons/%s-240.v2.webp" srcset="/assets/icons/%s-120.v2.webp 120w, '
@@ -360,8 +374,8 @@ def card(g, lang, eager=False):
                '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
                'width="240" height="240" fetchpriority="low" decoding="async">'
                % (g["slug"], g["slug"], g["slug"], nm))
-    return ('<a class="b2-c" href="/game/%s/"><span class="b2-art">%s</span>'
-            '<span class="b2-nm%s">%s</span></a>' % (g["slug"], img, lng, nm))
+    return ('<a class="b2-c" href="/game/%s/"><span class="b2-art%s">%s</span>'
+            '<span class="b2-nm%s">%s</span></a>' % (g["slug"], art, img, lng, nm))
 
 def langpills(lang, kind, slug=None):
     """The language buttons point at this same page in the other language.

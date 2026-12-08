@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Box Games">
+  <rect width="240" height="240" fill="#0A0A0B"/>
+  <rect x="26" y="26" width="188" height="188" rx="26" fill="none" stroke="#ff7a45" stroke-width="10"/>
+  <path d="M60 92h120M60 148h120" stroke="#ff7a45" stroke-width="10" stroke-linecap="round"/>
+  <path d="M120 92v56" stroke="#ff7a45" stroke-width="10" stroke-linecap="round"/>
+  <text x="120" y="212" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#ff7a45" text-anchor="middle">BOX GAMES</text>
+</svg>
