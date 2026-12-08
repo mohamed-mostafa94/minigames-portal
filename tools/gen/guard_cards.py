@@ -14,6 +14,8 @@ import urllib.error
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 SKIP = ("tools", "assets", "dist", ".git", "node_modules")
 PLAIN_PATHS = ["/category/cards/", "/ar/category/cards/", "/fr/category/cards/"] + [
     "%s/game/%s/" % (pre, s)
@@ -27,8 +29,26 @@ KEPT = {"solitaire-master"}
 CARD_SLUGS = {
     "solitaire-golf", "pyramid-solitaire-classic",
     "solitaire-tripeaks-harvest", "solitaire-zero-21", "spider-solitaire",
-    "card-sequence", "card-pyramid-solitaire-classic",
+    "card-sequence", "card-pyramid-solitaire-classic", "domino-legend",
 }
+
+
+# Every removed card slug is checked on the live site, whatever list it joined later, so a
+# page that survives at the edge or answers 404 is caught here and not by a visitor.
+PLAIN_PATHS += ["%s/game/%s/" % (pre, slug)
+                for pre in ("", "/ar", "/fr")
+                for slug in sorted(CARD_SLUGS)
+                if "%s/game/%s/" % (pre, slug) not in PLAIN_PATHS]
+
+
+class _NoFollow(urllib.request.HTTPRedirectHandler):
+    """A redirect is the answer we want, so look at the status instead of following it."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+OPENER = urllib.request.build_opener(_NoFollow)
 
 
 def main():
@@ -76,21 +96,33 @@ def main():
     # with no query string, and refuses to call the tree clean while a card page still
     # answers 200 to a plain request.
     stale = []
+    dead = []
     for path in PLAIN_PATHS:
         try:
             # no cache-busting header on purpose: this asks exactly what a visitor's
             # browser asks, so a stale edge copy shows up here instead of passing
-            req = urllib.request.Request("https://boxgames.online" + path)
-            with urllib.request.urlopen(req, timeout=15) as r:
+            # Cloudflare answers the default Python agent with 403, which used to read as a
+            # clean result. Ask the way a browser asks, and treat a refusal as a failed check.
+            req = urllib.request.Request("https://boxgames.online" + path,
+                                         headers={"User-Agent": UA})
+            with OPENER.open(req, timeout=15) as r:
                 if r.status == 200:
                     stale.append(path)
         except urllib.error.HTTPError as e:
             if e.code == 200:
                 stale.append(path)
+            elif e.code in (301, 302, 307, 308):
+                pass  # sent away from a dead card URL: exactly the fix
+            elif e.code == 404:
+                dead.append(path)
+            elif e.code in (403, 429, 503):
+                dead.append(path + " (the live check was refused, %d: not a clean result)" % e.code)
         except Exception:
             pass
     for path in stale:
         bad.append("%s still answers 200 to a plain request (edge cache, needs a purge)" % path)
+    for path in dead:
+        bad.append("%s answers 404 to a plain request (a removed game must 301 to /games/)" % path)
     # A published game with no tile files shows up on the home grid as a dark box with its
     # name on it. That happened to eleven games before this check existed.
     import json
