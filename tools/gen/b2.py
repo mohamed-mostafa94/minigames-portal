@@ -806,11 +806,17 @@ def build_home(lang):
     # One grid, one tile size, everywhere: the front three, then the box games heading and its
     # tiles, then everything else, in DOM order. No order values, no separate strip - the strip
     # left two tiles stranded at 65% of a tablet row and 272px of a 1280 one.
+    # The front shelf fills the rest of its own line before the heading: a heading right after two
+    # tiles is a full-width row break, and it left eight empty slots across the top of a desktop row.
     seq = [card(g, lang, eager=True) for g in front]
     if row:
+        lead = rest[:max(0, 10 - len(front))]
+        seq += [card(g, lang) for g in lead]
         seq.append('<h2 class="b2-grph"><a href="%s">%s</a></h2>' % (tag_href(lang), TAG_LABEL[lang]))
         seq += [card(g, lang) for g in row]
-    seq += [card(g, lang) for g in rest]
+        seq += [card(g, lang) for g in rest[len(lead):]]
+    else:
+        seq += [card(g, lang) for g in rest]
     out.append('<p class="b2-intro">%s</p>' % HOME_INTRO[lang])
     out.append('<div class="b2-g">%s</div>' % "".join(seq))
     out.append('<div class="homefoot">%s%s%s</div>' % (kept_tail, footer, tail))
