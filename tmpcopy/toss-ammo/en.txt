@@ -1,0 +1,28 @@
+==TITLE
+Toss Ammo - free online ammo-runner war game
+==DESC
+A war game where you never fire a shot: you aim and throw ammo tins to three soldiers who keep their own guns going through twelve escalating operations.
+==LEDE
+A war game where you never fire a shot: you aim and throw ammo tins to three soldiers who keep their own guns going through twelve escalating operations.
+==ALT
+toss ammo
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Toss Ammo is a supply game, not a shooter. Three soldiers hold a line and they fire on their own; your whole job is to keep their magazines full. The publisher's pitch is exactly that: keep three soldiers firing through twelve escalating operations, from the first scouts to shield and radio formations.</p>
+<h2 class="sec">How a throw works</h2>
+<p>A green aiming guide runs from your thrower to the soldier you are aiming at. If the guide is green the soldier can catch it; release and the tin arcs across the ground into his hands. Miss and the tin lands as litter, which is not a total loss: a missed box still blocks enemy fire, so a bad throw is sometimes a small piece of cover.</p>
+<h2 class="sec">The soldiers do the shooting</h2>
+<p>You never aim at an enemy. The three soldiers fire along their own lanes, and the pressure moves from lane to lane as the operation develops. The publisher's advice is to supply low magazines before they run dry and to prioritise the lane under the heaviest pressure, which is the whole skill of the game: reading where the next gap will open and being there with a tin before it does.</p>
+<h2 class="sec">Shields, crossfire and retreats</h2>
+<p>Later operations bring shields, and a shield takes sustained fire rather than one good shot. Two soldiers firing into the same target break it faster than one, which is where the lane juggling pays off. The publisher also notes that well-timed deliveries turn crowded attacks into chain retreats: keep the line fed and the wave in front of it falls back.</p>
+<h2 class="sec">Controls, on a computer and on a phone</h2>
+<p>On a computer, hold the left or right arrow to move the aim smoothly, space to throw, P to pause, M for sound, F for fullscreen and R to retry. On a phone you tap a soldier to supply his lane, drag left or right in the lower play area to aim, and release to throw. The publisher lists it for desktop, mobile and tablet, in landscape and portrait; this page plays it in landscape.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a shooter and it is not a tower defense game: there is nothing to build and no upgrade menu, only the next throw. It runs in the browser with nothing to install. The publisher's page shows a rating of 9.2 from 106 votes.</p>
+==FAQ
+<details><summary>Do I shoot the attackers myself?</summary><p>No. The three soldiers fire on their own. You keep them supplied with ammo.</p></details>
+<details><summary>What happens if I miss a throw?</summary><p>A missed tin can still block enemy shots, so it is cover rather than nothing.</p></details>
+<details><summary>What are the controls on a computer?</summary><p>Left and right arrows to aim, space to throw, P to pause, M to toggle sound, F for fullscreen and R to retry.</p></details>
+<details><summary>What are the controls on a phone?</summary><p>Tap a soldier to supply his lane, drag left or right in the lower play area to aim, and release to throw.</p></details>
+<details><summary>How many operations are there?</summary><p>Twelve, escalating from the first scouts to shield and radio formations.</p></details>
+<details><summary>Is it free?</summary><p>Yes. It runs in the browser with no install and no account.</p></details>

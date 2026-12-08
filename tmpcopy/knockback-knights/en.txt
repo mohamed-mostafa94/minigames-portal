@@ -1,0 +1,28 @@
+==TITLE
+Knockback Knights - free online two-player knight fighting game
+==DESC
+A knight fighting game where your own sword throws you backwards, so every duel is a shoving match on an arena that does most of the damage.
+==LEDE
+A knight fighting game where your own sword throws you backwards, so every duel is a shoving match on an arena that does most of the damage.
+==ALT
+knockback knights
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Knockback Knights is a fighting game with two moves. You hop and you swing, and both of them move you. The publisher's description is blunt about it: two knights, one keyboard, no subtlety. Take the solo ladder against computer knights that each fight differently, or hand half the keyboard to whoever is sitting next to you.</p>
+<h2 class="sec">The recoil is the movement</h2>
+<p>A swing shoves you backwards. That single rule is the game: the recoil off your own sword is half your mobility, so you attack your way across the arena and dodge by hitting air. Once that clicks, the fights stop being about landing hits and start being about where the hit leaves you standing.</p>
+<h2 class="sec">Six arenas that do not hold still</h2>
+<p>The publisher lists six arenas and none of them is a flat, honest floor: crumbling rooftops, iced bridges and catapults with no sense of fairness. A knock-out that the arena does for you still counts, so the ground is a second opponent. Winning is about putting the other knight where the arena can reach him.</p>
+<h2 class="sec">One keyboard, two people</h2>
+<p>Player one hops with W or Z and swings with S. Player two hops with the up arrow and swings with the down arrow. Two players share one keyboard and the same screen, which makes this a couch game rather than an online one: there is no matchmaking and no lobby, just someone next to you.</p>
+<h2 class="sec">On a phone</h2>
+<p>The publisher lists it for desktop, mobile and tablet, in landscape and portrait, and on a touch screen the hop and the swing get their own on-screen buttons. This page plays it in landscape, where two knights and a wall fit the frame properly.</p>
+<h2 class="sec">What it is not</h2>
+<p>There is no story, no shop and no unlock grind: you pick a fight and fight it. It runs in the browser with nothing to install. The publisher's page shows a rating of 9 from 10,250 votes.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>Player one hops with W or Z and swings with S; player two hops with the up arrow and swings with the down arrow. On a phone there are on-screen hop and swing buttons.</p></details>
+<details><summary>Can two people play on one keyboard?</summary><p>Yes. That is the point of it: one keyboard, two players, one screen.</p></details>
+<details><summary>Can I play alone?</summary><p>Yes. There is a solo ladder against computer knights that each fight differently.</p></details>
+<details><summary>Why do I move backwards when I swing?</summary><p>The recoil of your own swing pushes you back. It is half your mobility, so use it to move and to escape.</p></details>
+<details><summary>Does it count if the arena knocks the other knight out?</summary><p>Yes. A knock-out the hazards do for you still counts as yours.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

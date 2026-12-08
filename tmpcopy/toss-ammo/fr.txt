@@ -1,0 +1,28 @@
+==TITLE
+Toss Ammo - jeu de guerre de ravitaillement gratuit en ligne
+==DESC
+Un jeu de guerre où vous ne tirez jamais : vous visez et lancez des caisses de munitions à trois soldats qui font le tir eux-mêmes pendant douze opérations.
+==LEDE
+Un jeu de guerre où vous ne tirez jamais : vous visez et lancez des caisses de munitions à trois soldats qui font le tir eux-mêmes pendant douze opérations.
+==ALT
+toss ammo
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Toss Ammo est un jeu de ravitaillement, pas un jeu de tir. Trois soldats tiennent une ligne et tirent tout seuls ; votre seul travail est de garder leurs chargeurs pleins. Le résumé de l'éditeur le dit tel quel : garder trois soldats en feu pendant douze opérations de plus en plus dures, des premiers éclaireurs aux formations à boucliers et radios.</p>
+<h2 class="sec">Comment se fait un lancer</h2>
+<p>Un guide de visée vert part de votre lanceur vers le soldat visé. Si le guide est vert, le soldat peut attraper la caisse ; au relâchement, la caisse décrit un arc et arrive dans ses mains. Un raté laisse la caisse au sol, ce qui n'est pas perdu : une caisse manquée bloque encore les tirs ennemis, donc un mauvais lancer sert parfois de couverture.</p>
+<h2 class="sec">Ce sont les soldats qui tirent</h2>
+<p>Vous ne visez jamais un ennemi. Les trois soldats tirent dans leurs couloirs, et la pression se déplace d'un couloir à l'autre au fil de l'opération. Le conseil de l'éditeur est de ravitailler les chargeurs bas avant qu'ils ne se vident et de donner la priorité au couloir le plus pressé : c'est toute la compétence du jeu, lire où le trou va s'ouvrir et y être avec une caisse avant qu'il ne s'ouvre.</p>
+<h2 class="sec">Boucliers, feux croisés et retraites</h2>
+<p>Les opérations suivantes amènent des boucliers, et un bouclier cède sous un feu continu plutôt qu'à un bon tir. Deux soldats qui tirent sur la même cible le brisent plus vite qu'un seul, et c'est là que le jeu de couloirs paie. L'éditeur note aussi qu'un ravitaillement bien placé transforme une attaque dense en retraite en chaîne : nourrissez la ligne et la vague recule.</p>
+<h2 class="sec">Les contrôles, sur ordinateur et sur téléphone</h2>
+<p>Sur ordinateur, maintenez la flèche gauche ou droite pour déplacer la visée, espace pour lancer, P pour pause, M pour le son, F pour le plein écran et R pour recommencer. Sur téléphone, touchez un soldat pour ravitailler son couloir, glissez à gauche ou à droite dans la zone basse pour viser, et relâchez pour lancer. L'éditeur le liste pour ordinateur, mobile et tablette, en paysage et en portrait ; cette page le lance en paysage.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu de tir et ce n'est pas un tower defense : il n'y a rien à construire ni à améliorer, seulement le prochain lancer. Il tourne dans le navigateur, sans installation. La page de l'éditeur affiche une note de 9,2 sur 106 votes.</p>
+==FAQ
+<details><summary>Est-ce moi qui tire sur les attaquants ?</summary><p>Non. Les trois soldats tirent d'eux-mêmes. Vous les ravitaillez en munitions.</p></details>
+<details><summary>Que se passe-t-il si je rate un lancer ?</summary><p>Une caisse manquée bloque encore les tirs ennemis : c'est une couverture, pas rien.</p></details>
+<details><summary>Quels contrôles sur ordinateur ?</summary><p>Flèches gauche et droite pour viser, espace pour lancer, P pour pause, M pour le son, F pour le plein écran et R pour recommencer.</p></details>
+<details><summary>Quels contrôles sur téléphone ?</summary><p>Touchez un soldat pour ravitailler son couloir, glissez à gauche ou à droite dans la zone basse pour viser, relâchez pour lancer.</p></details>
+<details><summary>Combien d'opérations ?</summary><p>Douze, des premiers éclaireurs aux formations à boucliers et radios.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui. Tout se passe dans le navigateur, sans installation ni compte.</p></details>

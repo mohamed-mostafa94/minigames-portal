@@ -1,0 +1,28 @@
+==TITLE
+Knockback Knights - jeu de combat de chevaliers à deux gratuit en ligne
+==DESC
+Un jeu de combat de chevaliers où votre propre épée vous repousse : chaque duel devient une poussée sur une arène qui fait l'essentiel des dégâts.
+==LEDE
+Un jeu de combat de chevaliers où votre propre épée vous repousse : chaque duel devient une poussée sur une arène qui fait l'essentiel des dégâts.
+==ALT
+knockback knights
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Knockback Knights est un jeu de combat à deux mouvements. Vous sautez, vous frappez, et les deux vous déplacent. La description de l'éditeur est directe : deux chevaliers, un clavier, aucune finesse. Prenez l'échelle solo contre des chevaliers gérés par l'ordinateur, qui se battent chacun à leur manière, ou tendez la moitié du clavier à la personne d'à côté.</p>
+<h2 class="sec">Le recul, c'est le déplacement</h2>
+<p>Une attaque vous pousse en arrière. Cette seule règle fait le jeu : le recul de votre propre épée représente la moitié de votre mobilité, donc on attaque pour traverser l'arène et on esquive en frappant dans le vide. Une fois ce réflexe pris, les duels cessent d'être une question de toucher et deviennent une question de l'endroit où la frappe vous laisse.</p>
+<h2 class="sec">Six arènes qui ne tiennent pas en place</h2>
+<p>L'éditeur annonce six arènes, et aucune n'est un sol plat et honnête : toits qui s'effritent, ponts gelés, catapultes sans sens de l'équité. Une élimination provoquée par l'arène compte quand même, donc le décor est un second adversaire. Gagner, c'est placer l'autre chevalier là où le décor peut l'atteindre.</p>
+<h2 class="sec">Un clavier, deux joueurs</h2>
+<p>Le joueur un saute avec W ou Z et frappe avec S. Le joueur deux saute avec la flèche haut et frappe avec la flèche bas. Deux joueurs partagent un clavier et un écran : c'est un jeu de canapé, pas un jeu en ligne, sans appariement ni salon, juste quelqu'un à côté de vous.</p>
+<h2 class="sec">Sur téléphone</h2>
+<p>L'éditeur le liste pour ordinateur, mobile et tablette, en paysage et en portrait, et sur écran tactile le saut et la frappe ont leurs propres boutons. Cette page le lance en paysage, où deux chevaliers et un mur tiennent correctement dans le cadre.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Pas d'histoire, pas de boutique, pas de déblocages à farmer : on choisit un combat et on le fait. Il tourne dans le navigateur, sans installation. La page de l'éditeur affiche une note de 9 sur 10 250 votes.</p>
+==FAQ
+<details><summary>Quels sont les contrôles ?</summary><p>Le joueur un saute avec W ou Z et frappe avec S ; le joueur deux saute avec la flèche haut et frappe avec la flèche bas. Sur téléphone, des boutons de saut et de frappe s'affichent.</p></details>
+<details><summary>Deux joueurs sur un seul clavier ?</summary><p>Oui, c'est le principe : un clavier, deux joueurs, un écran.</p></details>
+<details><summary>Peut-on jouer seul ?</summary><p>Oui, il y a une échelle solo contre des chevaliers gérés par l'ordinateur, chacun avec son style.</p></details>
+<details><summary>Pourquoi je recule quand je frappe ?</summary><p>Le recul de votre attaque vous pousse en arrière : c'est la moitié de votre mobilité, servez-vous en pour vous déplacer et pour échapper.</p></details>
+<details><summary>Si l'arène élimine l'autre chevalier, ça compte ?</summary><p>Oui. Une élimination provoquée par les dangers du décor compte pour vous.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>
