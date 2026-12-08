@@ -329,6 +329,7 @@ EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}
 EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * var(--gposr,0.75)));"
               "height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--gpos,3/4);margin:auto}"
               "body.playing .stage-frame iframe{width:100%;height:100%}")
+EXTRA_CSS += (".b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--txt)}.b2-g .b2-grph a{color:inherit;text-decoration:none}")
 EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}"
 # A tile whose image is missing or fails shows the site mark on the palette, never a black
 # box with a name in it. Boxing tiles carry their own mark until the owner's artwork lands.
@@ -796,16 +797,20 @@ def build_home(lang):
     # The box games row draws its own tiles, so its games must not come round again in the
     # grid below it. First occurrence wins: front shelf, then the row, then the rest.
     front_slugs = {g["slug"] for g in front}
-    row_slugs = {x for x in TAG_GAMES if x in BY} - front_slugs
+    row = [BY[x] for x in TAG_GAMES if x in BY and x not in front_slugs]
+    row_slugs = {g["slug"] for g in row}
     seen = front_slugs | row_slugs
-    ordered = front + [g for g in ORDER if g["slug"] not in seen]
-    cards = [card(g, lang, eager=(i < 6)) for i, g in enumerate(ordered)]
-    parts = [c.replace('<a class="b2-c"', '<a class="b2-c" style="order:%d"' % (-5 if i < 3 else -3), 1)
-             for i, c in enumerate(cards)]
-    parts.insert(3, tag_row(lang, exclude=front_slugs).replace(
-        '<section class="b2-tr">', '<section class="b2-tr" style="order:-4;grid-column:1/-1">', 1))
-    parts.insert(4, '<p class="b2-intro" style="order:-2">%s</p>' % HOME_INTRO[lang])
-    out.append('<div class="b2-g">%s</div>' % "".join(parts))
+    rest = [g for g in ORDER if g["slug"] not in seen]
+    # One grid, one tile size, everywhere: the front three, then the box games heading and its
+    # tiles, then everything else, in DOM order. No order values, no separate strip - the strip
+    # left two tiles stranded at 65% of a tablet row and 272px of a 1280 one.
+    seq = [card(g, lang, eager=True) for g in front]
+    if row:
+        seq.append('<h2 class="b2-grph"><a href="%s">%s</a></h2>' % (tag_href(lang), TAG_LABEL[lang]))
+        seq += [card(g, lang) for g in row]
+    seq += [card(g, lang) for g in rest]
+    out.append('<p class="b2-intro">%s</p>' % HOME_INTRO[lang])
+    out.append('<div class="b2-g">%s</div>' % "".join(seq))
     out.append('<div class="homefoot">%s%s%s</div>' % (kept_tail, footer, tail))
     write_out(path, "".join(out))
 
