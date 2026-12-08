@@ -12,7 +12,7 @@ skip  ww2-call-of-sniper  # 8 Dec: canvas WELCOME/TAKE IT modal ignores clicks, 
 done  yenemy-io
 skip  world-of-wartanks  # 8 Dec: canvas Daily Bonus modal, RECEIVE ignores clicks; the scene behind it does respond
 skip  frontline-assault  # 8 Dec: same welcome-cash modal template as ww2-call-of-sniper, GOT IT ignores clicks
-cand  zombie-fortress-defense-empire
+skip  zombie-fortress-defense-empire  # 9 Dec: title-screen PLAY GAME is drawn on one full-frame canvas that receives the clicks (elementFromPoint = CANVAS) and still ignores them; phone width replaces the frame with the keyboard gate
 cand  counter-stickman
 cand  parkourcraft
 cand  in-space
