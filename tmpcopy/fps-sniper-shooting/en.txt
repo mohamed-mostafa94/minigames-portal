@@ -1,0 +1,28 @@
+==TITLE
+FPS Sniper Shooting: Production Facility - free 3D shooter
+==DESC
+A first-person mission in a fenced industrial plant: pick a primary weapon and a difficulty, then clear the hostiles without raising the alarm. Health and energy at the bottom, enemy readings at the top.
+==LEDE
+A first-person mission in a fenced industrial plant: pick a primary weapon and a difficulty, then clear the hostiles without raising the alarm. Health and energy at the bottom, enemy readings at the top.
+==ALT
+fps sniper shooting
+==ARTICLE
+<h2 class="sec">How to start it</h2>
+<p>Press on a menu line and move the mouse a few pixels before you let go. A dead-still click does nothing on these menus. The path in is START, then NEW GAME, then a gun, then START GAME. There is one booster screen in the middle of that: take its START button, and leave its purchase buttons alone, you do not need them to play.</p>
+<h2 class="sec">What it is</h2>
+<p>FPS Sniper Shooting: Production Facility is a 3D shooter that runs in the browser. You start in an open yard outside a fenced plant of tanks, sheds and containers, and the job is to work your way in and clear the hostiles. The publisher's line is that you are not meant to alert them.</p>
+<h2 class="sec">Before the mission</h2>
+<p>You choose a primary weapon, one of three loadouts of weapons and items, and a difficulty. The higher the difficulty the tougher and more alert the enemies are. Then you spawn away from the action and walk in.</p>
+<h2 class="sec">The screen</h2>
+<p>Health and energy sit at the bottom left, your weapon and ammo bottom right, grenades beside them. Enemy readings sit at the top. Sprinting burns energy and it comes back on its own; damage takes health, and at zero you restart the mission.</p>
+<h2 class="sec">Controls</h2>
+<p>Mouse to look and fire, right button for a precise aim, WASD or the arrows to move, G for a grenade, R to reload, Space to jump, Shift to sprint, wheel or number keys to change weapon. A keyboard is required, so this one lives on the computer-games shelf and not on the phone home page.</p>
+<h2 class="sec">What it is not</h2>
+<p>No base building, no account, no install. The publisher's page shows a rating of 8.6 from 628 votes and the engine is Unity.</p>
+==FAQ
+<details><summary>Why does nothing happen when I click?</summary><p>Press and move the mouse a couple of pixels before releasing. These menu buttons ignore a completely still click.</p></details>
+<details><summary>Do I have to watch an ad or buy a booster?</summary><p>No. That screen appears once on the way in; its START button skips it and the game plays the same.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>Not really. It is mouse and keyboard: WASD to move, R to reload, G for grenades. This page gives it a landscape frame and the computer-games shelf.</p></details>
+<details><summary>How many difficulty levels?</summary><p>Four, and enemies get tougher and more alert as you go up.</p></details>
+<details><summary>What happens if I die?</summary><p>Health at zero and you retry the mission.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

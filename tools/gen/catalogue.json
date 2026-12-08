@@ -7,9 +7,9 @@
   "sports": 17,
   "two-player": 2,
   "action": 17,
-  "shooting": 7,
+  "shooting": 8,
   "strategy": 3,
-  "all": 154
+  "all": 155
  },
  "games": [
   {
@@ -3360,6 +3360,24 @@
     "en": "Commando Force 2",
     "ar": "Commando Force 2",
     "fr": "Commando Force 2"
+   }
+  },
+  {
+   "slug": "fps-sniper-shooting",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "FPS Sniper Shooting: Production Facility - free 3D shooter",
+    "ar": "FPS Sniper Shooting: Production Facility - لعبة تصويب ثلاثية الأبعاد مجانية",
+    "fr": "FPS Sniper Shooting: Production Facility - FPS 3D gratuit"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "FPS Sniper Shooting",
+    "ar": "FPS Sniper Shooting",
+    "fr": "FPS Sniper Shooting"
    }
   }
  ]

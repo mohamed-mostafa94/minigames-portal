@@ -1,0 +1,28 @@
+==TITLE
+FPS Sniper Shooting: Production Facility - FPS 3D gratuit
+==DESC
+Une mission à la première personne dans une usine industrielle clôturée : choisissez une arme principale et une difficulté, puis nettoyez les hostiles sans donner l'alerte. Vie et énergie en bas, relevés ennemis en haut.
+==LEDE
+Une mission à la première personne dans une usine industrielle clôturée : choisissez une arme principale et une difficulté, puis nettoyez les hostiles sans donner l'alerte. Vie et énergie en bas, relevés ennemis en haut.
+==ALT
+fps sniper shooting
+==ARTICLE
+<h2 class="sec">Comment démarrer</h2>
+<p>Appuyez sur une ligne du menu et déplacez la souris de quelques pixels avant de relâcher. Un clic immobile ne fait rien sur ces menus. Le chemin : START, puis NEW GAME, puis une arme, puis START GAME. Il y a un écran de bonus au milieu : prenez son bouton START et laissez ses boutons d'achat, vous n'en avez pas besoin pour jouer.</p>
+<h2 class="sec">Ce que c'est</h2>
+<p>FPS Sniper Shooting: Production Facility est un jeu de tir 3D qui tourne dans le navigateur. Vous commencez dans une cour ouverte devant une usine clôturée de cuves, de hangars et de conteneurs, et il faut entrer et nettoyer les hostiles. La ligne de l'éditeur : vous n'êtes pas censé les alerter.</p>
+<h2 class="sec">Avant la mission</h2>
+<p>Vous choisissez une arme principale, un des trois équipements d'armes et d'objets, et une difficulté. Plus la difficulté monte, plus les ennemis sont coriaces et attentifs. Ensuite vous apparaissez loin de l'action et vous avancez.</p>
+<h2 class="sec">L'écran</h2>
+<p>Vie et énergie en bas à gauche, arme et munitions en bas à droite, grenades à côté. Les relevés ennemis sont en haut. Sprinter consomme de l'énergie, qui revient seule ; les dégâts entament la vie, et à zéro la mission recommence.</p>
+<h2 class="sec">Les contrôles</h2>
+<p>Souris pour viser et tirer, bouton droit pour une visée précise, WASD ou flèches pour bouger, G pour une grenade, R pour recharger, Espace pour sauter, Maj pour sprinter, molette ou touches numériques pour changer d'arme. Un clavier est nécessaire : ce jeu vit sur l'étagère des jeux d'ordinateur, pas sur la page d'accueil téléphone.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Pas de construction de base, pas de compte, pas d'installation. La page de l'éditeur affiche une note de 8,6 sur 628 votes et le moteur est Unity.</p>
+==FAQ
+<details><summary>Pourquoi rien ne se passe quand je clique ?</summary><p>Appuyez et déplacez la souris de deux pixels avant de relâcher. Ces boutons ignorent un clic parfaitement immobile.</p></details>
+<details><summary>Faut-il regarder une pub ou acheter un bonus ?</summary><p>Non. Cet écran apparaît une fois sur le chemin ; son bouton START le passe et le jeu est le même.</p></details>
+<details><summary>Puis-je y jouer sur téléphone ?</summary><p>Pas vraiment. C'est souris et clavier : WASD pour bouger, R pour recharger, G pour les grenades. Cette page lui donne un cadre horizontal et l'étagère des jeux d'ordinateur.</p></details>
+<details><summary>Combien de niveaux de difficulté ?</summary><p>Quatre, et les ennemis deviennent plus coriaces et plus attentifs en montant.</p></details>
+<details><summary>Que se passe-t-il si je meurs ?</summary><p>Vie à zéro, et la mission recommence.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>
