@@ -290,3 +290,17 @@ page-level fixes: running it alone brought the footer "Cards" link back on 435 p
 after fix_footer_cards.py had removed it (9 Dec). The fixes are a build step, not a
 one-off repair. Always `python3 tools/gen/rebuild.py`, which runs b2 and then every
 correction in order, ending with the sitemaps and the cards guard.
+
+## Shelf order is quality, not arrival (owner's rule, 9 Dec)
+The owner's instruction: "shelf order follows how good the game is, not when it arrived. New pages
+should not default to the end. Put a game where its quality earns it - a clean, bright, well-playing
+title near the front of its shelf, filler at the back - and the home page shows the best of each
+shelf rather than the newest."
+
+How it works in the build: tools/gen/front-group.json holds `games` (slug -> scoreRanking, 0..1).
+Every scored game sorts into the front block of ORDER by score, which puts it at the top of its own
+shelf and early on the home page; unscored games follow in catalogue order. So a new page is placed
+by ADDING A SCORE to front-group.json, not by appending to catalogue.json and hoping. Filler gets no
+score and stays at the back. Applied 9 Dec: jelly-mash 0.945 (owner: top twelve of the puzzle shelf
+and the first two home rows), cerkio 0.925, tower-crush 0.925; bouncing-egg and tiny-boxes stay
+unscored at the back of arcade because their art and puzzle are thin.
