@@ -1,0 +1,27 @@
+==TITLE
+Seat the Guests - puzzle de placement gratuit
+==DESC
+Un puzzle de placement à un mariage : chaque invité porte un numéro et une couleur, aucune table ne peut répéter un numéro et deux invités de même couleur ne peuvent pas être voisins.
+==LEDE
+Un puzzle de placement à un mariage : chaque invité porte un numéro et une couleur, aucune table ne peut répéter un numéro et deux invités de même couleur ne peuvent pas être voisins.
+==ALT
+seat the guests
+==ARTICLE
+<h2 class="sec">Les règles</h2>
+<p>Seat the Guests est un puzzle de logique dans un mariage. Chaque invité a un numéro de 1 à 6 et une couleur. Une table ne peut pas avoir deux fois le même numéro, et deux invités de la même couleur ne peuvent pas être assis côte à côte. Les niveaux suivants en ajoutent : des couples doivent être ensemble, des rivaux ne peuvent pas partager une table, et certaines chaises cassées ne servent pas du tout.</p>
+<h2 class="sec">Comment on installe les invités</h2>
+<p>Cliquez ou touchez une chaise vide et l'invité qui attend à la porte s'assied. Pour déplacer quelqu'un, cliquez d'abord l'invité assis puis la chaise vide ; touchez l'invité sélectionné une seconde fois pour annuler. Les flèches choisissent aussi une chaise si vous préférez. La carte de droite montre l'invité qui attend maintenant et les trois suivants, de quoi voir venir avant de valider.</p>
+<h2 class="sec">Pourquoi c'est plus dur qu'il n'y paraît</h2>
+<p>Chaque chaise doit satisfaire deux voisins et le numéro de sa table en même temps, et une place qui convient à l'invité de la porte peut bloquer celui d'après. Le conseil de l'éditeur est le bon : vérifiez le numéro et les deux couleurs voisines d'abord, et préparez la table entière avant de placer qui que ce soit. Il n'y a pas de chrono, réfléchir ne coûte rien.</p>
+<h2 class="sec">Comment on perd</h2>
+<p>Pas en manquant de temps, il n'y en a pas. On perd quand l'invité de la porte n'a plus aucune chaise légale et qu'il ne reste plus de coups pour en libérer une. L'écran décompte ceux qui restent à placer : 25 sur 36 au premier niveau.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>C'est un jeu responsive, listé par l'éditeur pour ordinateur, mobile et tablette, dans les deux orientations. Toucher revient à cliquer, et cette page lui donne un cadre adapté à votre écran.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu de match-3 et rien n'est chronométré : c'est un puzzle de placement pur, avec un nombre de coups fixe. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 9,4 sur 202 votes.</p>
+==FAQ
+<details><summary>Quelles sont les règles ?</summary><p>Chaque invité a un numéro de 1 à 6 et une couleur. Aucune table ne répète un numéro, et deux invités de même couleur ne s'assoient pas côte à côte.</p></details>
+<details><summary>Comment asseoir quelqu'un ?</summary><p>Cliquez ou touchez une chaise vide. Pour déplacer un invité, sélectionnez-le puis choisissez la chaise vide ; touchez-le encore pour annuler.</p></details>
+<details><summary>Y a-t-il une limite de temps ?</summary><p>Non. On perd seulement quand l'invité de la porte n'a plus de chaise légale et qu'aucun coup ne peut en libérer une.</p></details>
+<details><summary>Les niveaux changent-ils ?</summary><p>Oui. Les suivants ajoutent des couples à asseoir ensemble, des rivaux qui ne partagent pas une table et des chaises cassées inutilisables.</p></details>
+<details><summary>Fonctionne-t-il sur téléphone ?</summary><p>Oui, toucher revient à cliquer, et l'éditeur le liste pour mobile et tablette comme pour ordinateur.</p></details>

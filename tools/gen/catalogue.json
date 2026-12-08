@@ -3253,6 +3253,24 @@
     "ar": "Gelatino",
     "fr": "Gelatino"
    }
+  },
+  {
+   "slug": "seat-the-guests",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Seat the Guests - free online seating puzzle",
+    "ar": "Seat the Guests - لغز ترتيب الجلوس المجاني",
+    "fr": "Seat the Guests - puzzle de placement gratuit"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Seat the Guests",
+    "ar": "Seat the Guests",
+    "fr": "Seat the Guests"
+   }
   }
  ]
 }

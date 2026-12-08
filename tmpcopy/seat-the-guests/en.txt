@@ -1,0 +1,27 @@
+==TITLE
+Seat the Guests - free online seating puzzle
+==DESC
+A wedding seating puzzle: every guest carries a number and a colour, no table may repeat a number, and no two guests of the same colour may sit side by side.
+==LEDE
+A wedding seating puzzle: every guest carries a number and a colour, no table may repeat a number, and no two guests of the same colour may sit side by side.
+==ALT
+seat the guests
+==ARTICLE
+<h2 class="sec">The rules</h2>
+<p>Seat the Guests is a logic puzzle set at a wedding. Each guest has a number from 1 to 6 and a colour. A table cannot hold the same number twice, and two guests of the same colour cannot sit side by side. Later levels add more: couples have to sit together, rivals cannot share a table, and some chairs are broken and cannot be used at all.</p>
+<h2 class="sec">How you seat them</h2>
+<p>Click or tap an empty chair and the guest waiting at the door sits down. To move someone, click the seated guest first and then the empty chair; tap the selected guest again to cancel the move. Arrow keys also choose a chair if you would rather not use the mouse. The card on the right shows the guest waiting now and the three after that, so you can see what is coming before you commit.</p>
+<h2 class="sec">Why it is harder than it looks</h2>
+<p>Every chair has two neighbours and one table number to satisfy at once, and a seat that works for the guest at the door can trap the one behind them. The publisher's own hint is the right one: check the number and both nearby colours first, and plan the whole table before you place anyone. There is no clock, so thinking costs nothing.</p>
+<h2 class="sec">How you lose</h2>
+<p>Not by running out of time, because there is none. You lose when the guest at the door has no legal chair left and you have no moves left to free one up. The screen counts down how many are still to seat, which on level one starts at 25 of 36.</p>
+<h2 class="sec">On a phone or a computer</h2>
+<p>It is a responsive game and the publisher lists it for desktop, mobile and tablet, in both orientations. Tapping is the same as clicking, and this page gives it a frame that suits the screen you are on.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a match-3 game and nothing is timed: it is a pure seating puzzle with a fixed number of moves. It runs in the browser with no install and no account. The publisher's page shows a rating of 9.4 from 202 votes.</p>
+==FAQ
+<details><summary>What are the rules?</summary><p>Every guest has a number from 1 to 6 and a colour. No table may repeat a number, and no two guests of the same colour may sit next to each other.</p></details>
+<details><summary>How do I seat someone?</summary><p>Click or tap an empty chair. To move a guest, select them first and then pick the empty chair; tap them again to cancel.</p></details>
+<details><summary>Is there a time limit?</summary><p>No. You lose only when the guest at the door has no legal chair and no moves are left to free one.</p></details>
+<details><summary>Do the levels change?</summary><p>Yes. Later levels add couples who must sit together, rivals who cannot share a table, and broken chairs that cannot be used.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, tapping works the same as clicking, and the publisher lists it for mobile and tablet as well as desktop.</p></details>
