@@ -1,0 +1,43 @@
+==TITLE
+Golf Orbit: Hit the Ball as Hard as You Can
+==DESC
+A golfer with more strength than sense, a power meter you stop with a click, and coins to spend on a bigger swing: golf, taken a little less seriously.
+==LEDE
+Golf, minus the patience. You are here to hit the ball very hard and see where it lands.
+==ALT
+golf orbit
+==ARTICLE
+<h2 class="sec">What Golf Orbit is</h2>
+<p>A 2D sports game about hitting a golf ball as far and as hard as you can with the mouse. The publisher's framing is a golfer who has practised a great deal, found an unusual course full of unusual golfers, and discovered that the strength in the swing is the hard part to control. Trees, bunkers and water are treated as the ball's problem rather than yours.</p>
+<p>It is a Unity WebGL game that runs in the browser, and the publisher lists it for desktop and mobile alongside iOS and Android builds.</p>
+<h2 class="sec">The swing, in one click</h2>
+<p>The shot is a power meter. You click the left mouse button to stop the meter at the strength and the angle you want, and the ball goes. That is the whole input: no analogue stick, no drag back and forward, no wind gauge. The skill is timing the click, and the meter is the only thing standing between you and a very long walk.</p>
+<h2 class="sec">Putting</h2>
+<p>Putting is a different motion. You hold the left mouse button and drag the cursor to change the direction, then release to putt. The publisher only offers the putt once the ball has stopped on the green, so the short game is a reward for a good tee shot rather than a separate mode.</p>
+<h2 class="sec">What stops the ball</h2>
+<p>Trees, bunkers and water stop the ball quickly on contact. The publisher's word is rapidly, which is the important part: these are not gentle penalties. A shot that finds a tree is a shot that is over, and the distance you were chasing never happens.</p>
+<h2 class="sec">The Perfect score</h2>
+<p>The meter has a Perfect band, and hitting it lets the ball blast through multiple objects instead of being stopped by the first one. That makes Perfect the shot that ignores the hazards, which is why it is worth chasing even when it is not the most profitable play.</p>
+<h2 class="sec">Coins, gems and the shop</h2>
+<p>Every hit earns rewards. The main menu is where coins and gems are spent: on your golfer's appearance, and on upgrades that improve their power and change how the ball behaves. The publisher does not list the upgrade tiers or their prices, so this page does not quote any.</p>
+<h2 class="sec">Why Perfect is not always the best shot</h2>
+<p>The publisher's own tip runs against instinct. You will want to aim for the Perfect band every time, and it says that is not the most profitable approach. Getting the ball in the hole, for an Eagle or by putting for a Birdie, is worth much more than a long drive that stops in the rough. The other half of the advice is to put coins into golfer Strength as you earn them, because strength raises the base distance rewards you collect on every shot.</p>
+<h2 class="sec">What it is not</h2>
+<p>Golf Orbit has online features, but no ranking system and no way to challenge another player. It is not a multiplayer golf game and it is not a tournament. You are on the course alone, chasing your own distance and your own score.</p>
+<h2 class="sec">Free, with ads</h2>
+<p>The publisher says you can download and play for free on all platforms, and that the game carries ads which multiply rewards and unlock new elements. That is the whole of the business model as described, and it is worth knowing before a session runs long.</p>
+<h2 class="sec">The details</h2>
+<p>Developer TapNation. Platforms are the web browser on PC and mobile, plus iOS and Android. The interface is in English, Italian, Spanish, French, German and Portuguese. The page lists a landscape orientation.</p>
+<h2 class="sec">What the description does not say</h2>
+<p>No hole count, no course list, no scoring table, no club selection, and no statement about how far the longest possible drive goes. Where the publisher is silent, this page stays silent rather than filling the gap with a number that would be wrong.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who wants the fun of a long drive without the seriousness of a golf simulation, and who does not mind that the joke is the point. If you want a course to learn, clubs to choose and a handicap to protect, this is the wrong game and the publisher would agree.</p>
+<h2 class="sec">On a phone or a desktop</h2>
+<p>Browser, iOS and Android, listed for desktop and mobile, in landscape.</p>
+==FAQ
+<details><summary>How do you hit the ball in Golf Orbit?</summary><p>Click the left mouse button to stop the power meter at the strength and angle you want. The ball flies from there.</p></details>
+<details><summary>How do you putt?</summary><p>Once the ball stops on the green, hold the left mouse button and drag the cursor to set the direction, then release to putt.</p></details>
+<details><summary>What stops the ball?</summary><p>Trees, bunkers and water stop it quickly on contact. A Perfect power score lets the ball blast through multiple objects instead.</p></details>
+<details><summary>What do coins and gems buy?</summary><p>Your golfer's appearance, and upgrades to their power and to how the ball behaves. The publisher does not list prices or tiers.</p></details>
+<details><summary>Can you play against other people?</summary><p>No. The publisher says there are online features but no ranking system and no way to challenge other players.</p></details>
+<details><summary>Is it free?</summary><p>Yes. It is free on all platforms, and the publisher says the game carries ads that multiply rewards and unlock new elements.</p></details>

@@ -1,0 +1,43 @@
+==TITLE
+Golf Orbit : frappez la balle aussi fort que possible
+==DESC
+Un golfeur plus fort que raisonnable, une jauge de puissance qu’un simple clic arrête, et des pièces pour un swing plus long : le golf, sans le sérieux.
+==LEDE
+Le golf sans la patience. Vous êtes là pour frapper très fort et voir où la balle tombe.
+==ALT
+golf orbit
+==ARTICLE
+<h2 class="sec">Ce qu’est Golf Orbit</h2>
+<p>Un jeu de sport en 2D où l’on frappe une balle de golf aussi loin et aussi fort que possible à la souris. Le cadre de l’éditeur : un golfeur qui a beaucoup pratiqué, découvert un parcours étrange rempli de golfeurs étranges, et compris que la force du swing est la partie difficile à contrôler. Les arbres, les bunkers et l’eau sont le problème de la balle, pas le vôtre.</p>
+<p>C’est un jeu Unity WebGL qui tourne dans le navigateur, listé pour ordinateur et mobile, aux côtés de versions iOS et Android.</p>
+<h2 class="sec">Le swing, en un clic</h2>
+<p>Le coup, c’est une jauge de puissance. Vous cliquez sur le bouton gauche pour arrêter la jauge à la force et à l’angle voulus, et la balle part. C’est toute la commande : pas de stick, pas de geste de va-et-vient, pas de jauge de vent. La compétence est dans le timing du clic, et la jauge est la seule chose entre vous et une très longue marche.</p>
+<h2 class="sec">Le putting</h2>
+<p>Le putting est un geste différent. Vous maintenez le bouton gauche et faites glisser le curseur pour changer la direction, puis vous relâchez pour putter. L’éditeur ne propose le putt qu’une fois la balle arrêtée sur le green : le petit jeu récompense un bon départ, ce n’est pas un mode à part.</p>
+<h2 class="sec">Ce qui arrête la balle</h2>
+<p>Les arbres, les bunkers et l’eau arrêtent la balle rapidement au contact. Le mot de l’éditeur est « rapidement », et c’est l’essentiel : ce ne sont pas des pénalités douces. Un coup qui trouve un arbre est un coup terminé, et la distance que vous cherchiez n’arrive jamais.</p>
+<h2 class="sec">Le score Perfect</h2>
+<p>La jauge a une zone Perfect, et l’atteindre permet à la balle de traverser plusieurs objets au lieu d’être arrêtée par le premier. C’est donc le coup qui ignore les dangers, et c’est pourquoi il vaut la peine d’être visé même quand ce n’est pas le plus rentable.</p>
+<h2 class="sec">Pièces, gemmes et boutique</h2>
+<p>Chaque coup rapporte des récompenses. Le menu principal est l’endroit où se dépensent pièces et gemmes : sur l’apparence du golfeur, et sur des améliorations qui augmentent sa puissance et changent le comportement de la balle. L’éditeur ne liste ni les paliers ni les prix, donc cette page n’en cite aucun.</p>
+<h2 class="sec">Pourquoi Perfect n’est pas toujours le meilleur coup</h2>
+<p>Le conseil de l’éditeur va contre l’instinct. On veut viser la zone Perfect à chaque fois, et il dit que ce n’est pas l’approche la plus rentable. Mettre la balle dans le trou, pour un Eagle ou en puttant pour un Birdie, vaut bien plus qu’un long drive qui s’arrête dans le rough. L’autre moitié du conseil : mettre ses pièces dans la Force du golfeur au fur et à mesure, car la force augmente les récompenses de distance de base que chaque coup rapporte.</p>
+<h2 class="sec">Ce que le jeu n’est pas</h2>
+<p>Golf Orbit a des fonctions en ligne, mais aucun classement et aucun moyen de défier un autre joueur. Ce n’est ni un golf multijoueur ni un tournoi. Vous êtes seul sur le parcours, à courir après votre distance et votre score.</p>
+<h2 class="sec">Gratuit, avec des publicités</h2>
+<p>L’éditeur indique que le jeu se télécharge et se joue gratuitement sur toutes les plateformes, et qu’il comporte des publicités qui multiplient les récompenses et débloquent des éléments. C’est tout le modèle économique décrit, et cela vaut la peine d’être su avant une longue session.</p>
+<h2 class="sec">Les détails</h2>
+<p>Développeur TapNation. Plateformes : navigateur sur PC et mobile, plus iOS et Android. L’interface est en anglais, italien, espagnol, français, allemand et portugais. La page indique une orientation paysage.</p>
+<h2 class="sec">Ce que la description ne dit pas</h2>
+<p>Pas de nombre de trous, pas de liste de parcours, pas de barème, pas de choix de clubs, et rien sur la distance maximale possible. Là où l’éditeur se tait, cette page se tait aussi, plutôt que de combler le vide avec un chiffre qui serait faux.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut le plaisir d’un long drive sans le sérieux d’une simulation de golf, et que la blague ne dérange pas. Si vous cherchez un parcours à apprendre, des clubs à choisir et un handicap à défendre, c’est le mauvais jeu, et l’éditeur en conviendrait.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>Navigateur, iOS et Android, listé pour ordinateur et mobile, en paysage.</p>
+==FAQ
+<details><summary>Comment frappe-t-on la balle dans Golf Orbit ?</summary><p>Cliquez sur le bouton gauche pour arrêter la jauge de puissance à la force et à l’angle voulus. La balle part de là.</p></details>
+<details><summary>Comment putte-t-on ?</summary><p>Une fois la balle arrêtée sur le green, maintenez le bouton gauche et faites glisser le curseur pour choisir la direction, puis relâchez pour putter.</p></details>
+<details><summary>Qu’est-ce qui arrête la balle ?</summary><p>Les arbres, les bunkers et l’eau l’arrêtent rapidement au contact. Un score Perfect permet à la balle de traverser plusieurs objets.</p></details>
+<details><summary>Que financent les pièces et les gemmes ?</summary><p>L’apparence du golfeur, et des améliorations de sa puissance et du comportement de la balle. L’éditeur ne donne ni prix ni paliers.</p></details>
+<details><summary>Peut-on jouer contre d’autres personnes ?</summary><p>Non. L’éditeur mentionne des fonctions en ligne, mais aucun classement et aucun moyen de défier d’autres joueurs.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui. C’est gratuit sur toutes les plateformes, et l’éditeur indique des publicités qui multiplient les récompenses et débloquent des éléments.</p></details>

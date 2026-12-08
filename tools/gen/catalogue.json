@@ -2767,6 +2767,24 @@
     "ar": "Combat Landing",
     "fr": "Combat Landing"
    }
+  },
+  {
+   "slug": "golf-orbit",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Golf Orbit online – play Golf Orbit free in your browser",
+    "ar": "Golf Orbit عبر الإنترنت – العب Golf Orbit مجاناً في متصفحك",
+    "fr": "Golf Orbit en ligne – jouez à Golf Orbit gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Golf Orbit",
+    "ar": "Golf Orbit",
+    "fr": "Golf Orbit"
+   }
   }
  ]
 }
