@@ -23,6 +23,19 @@
     var g=parseFloat(cs.getPropertyValue('--gposr'))||0;
     if(!g){ g=parseFloat(cs.getPropertyValue('--garr'))||1.3333; } return g>1; }
   var expandBtn=document.getElementById('expandBtn');
+  // The expanded stage shows a back arrow on the same control that collapses it: same exit, clearer
+  // promise. The glyph is injected here so every page gets it from one file, and the label it
+  // announces stays the page's own localized Collapse string.
+  if(expandBtn && !expandBtn.querySelector('.ic-back')){
+    var bsvg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    bsvg.setAttribute('class','ic-back'); bsvg.setAttribute('viewBox','0 0 24 24');
+    bsvg.setAttribute('aria-hidden','true'); bsvg.setAttribute('fill','none');
+    bsvg.setAttribute('stroke','currentColor'); bsvg.setAttribute('stroke-width','2');
+    bsvg.setAttribute('stroke-linecap','round'); bsvg.setAttribute('stroke-linejoin','round');
+    bsvg.innerHTML='<path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/>';
+    var blab=expandBtn.querySelector('.expand-label');
+    if(blab){ expandBtn.insertBefore(bsvg,blab); } else { expandBtn.appendChild(bsvg); }
+  }
   function paintExpand(on){
     if(!expandBtn) return;
     expandBtn.setAttribute('aria-pressed', on?'true':'false');
