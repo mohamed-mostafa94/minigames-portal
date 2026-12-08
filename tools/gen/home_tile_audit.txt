@@ -7,11 +7,11 @@ clear cat-clicker stickman-street-fighting stickman-archero-fight
 done  boxing-hero-punch-champions
 done  basketball-stars
 done  bomber-friends
-cand  fractal-combat-x
-cand  ww2-call-of-sniper
-cand  yenemy-io
-cand  world-of-wartanks
-cand  frontline-assault
+skip  fractal-combat-x  # 8 Dec: canvas menu, the Missions tile ignores clicks at every coordinate tried
+skip  ww2-call-of-sniper  # 8 Dec: canvas WELCOME/TAKE IT modal ignores clicks, keys and waits
+done  yenemy-io
+skip  world-of-wartanks  # 8 Dec: canvas Daily Bonus modal, RECEIVE ignores clicks; the scene behind it does respond
+skip  frontline-assault  # 8 Dec: same welcome-cash modal template as ww2-call-of-sniper, GOT IT ignores clicks
 cand  zombie-fortress-defense-empire
 cand  counter-stickman
 cand  parkourcraft
