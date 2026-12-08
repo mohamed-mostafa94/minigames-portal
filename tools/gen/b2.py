@@ -320,7 +320,12 @@ EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}
              "body.rot-play .turn-cue{margin-top:0}\n"
              # phone: the approved intro stays whole, but it takes less room above the grid so a row of games survives the fold
              "@media (max-width:430px){.b2-intro{font-size:12.5px;line-height:1.4;margin:0 10px 6px;max-width:100%}"
-             ".b2-lead{padding:6px 10px 4px}.b2-chips{padding:6px 10px}.b2-g{gap:8px;padding:0 10px 12px}}\n")
+             ".b2-lead{padding:6px 10px 4px}.b2-chips{padding:6px 10px}.b2-g{gap:8px;padding:0 10px 12px}}\n"
+             # phone held sideways is 390 tall: the games come first, the intro goes under them
+             "@media (max-height:520px) and (orientation:landscape){"
+             ".b2-ph1.b2-ph1v{padding:6px 12px 0;font-size:14px}"
+             ".b2-chips{padding:4px 12px}.b2-lead{padding:2px 12px 6px}.b2-lead p{font-size:12px}"
+             ".b2-g>.b2-intro{order:5;margin:12px 0 4px;font-size:12.5px;line-height:1.45}}\n")
 
 
 # Expanded play: the frame keeps the game's own shape and fits inside the window.
@@ -822,8 +827,10 @@ def build_home(lang):
         seq += rest_cards
     else:
         seq += [card(g, lang) for g in rest]
-    out.append('<p class="b2-intro">%s</p>' % HOME_INTRO[lang])
-    out.append('<div class="b2-g">%s</div>' % "".join(seq))
+    # The intro lives inside the tile grid so a short viewport (phone in landscape) can push it
+    # below the games with one order value. Outside the grid it sat between the strapline and the
+    # first row, and at 844x390 that put the first tile at y=338 - nothing above the fold was a game.
+    out.append('<div class="b2-g"><p class="b2-intro">%s</p>%s</div>' % (HOME_INTRO[lang], "".join(seq)))
     out.append('<div class="homefoot">%s%s%s</div>' % (kept_tail, footer, tail))
     write_out(path, "".join(out))
 
