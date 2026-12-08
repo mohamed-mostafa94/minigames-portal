@@ -742,6 +742,24 @@ SPECS = {
         control=("Mouse and keyboard", "فأرة ولوحة مفاتيح", "Souris et clavier"),
         control2=("Aim and shoot in first person", "صوّب وأطلق من منظور الشخص الأول", "Visez et tirez à la première personne"),
     ),
+    "combat-landing": dict(
+        title="Combat Landing",
+        alt="combat landing",
+        category=("Shooting", "\u062a\u0635\u0648\u064a\u0628", "Tir"),
+        crumb_href="../../category/shooting/",
+        embed="https://play.gamepix.com/combat-landing/embed?sid=99N79",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Combat Landing: the cockpit view of a jet on final approach over a green island ringed by dark water, a runway ahead, a HUD across the top reading Score 0 and Targets 0/8 with a red damage bar, speed and altitude scales down both sides, a compass strip along the top centre and a DESTROY ENEMY FIGHTER prompt at the bottom",
+             "Combat Landing: \u0645\u0646\u0638\u0648\u0631 \u0645\u0646 \u0642\u0645\u0631\u0629 \u0637\u0627\u0626\u0631\u0629 \u062d\u0631\u0628\u064a\u0629 \u0641\u064a \u0645\u062f\u062e\u0644 \u0627\u0644\u0647\u0628\u0648\u0637 \u0641\u0648\u0642 \u062c\u0632\u064a\u0631\u0629 \u062e\u0636\u0631\u0627\u0621 \u064a\u062d\u064a\u0637 \u0628\u0647\u0627 \u0645\u0627\u0621 \u062f\u0627\u0643\u0646\u060c \u0648\u0645\u062f\u0631\u062c \u0647\u0628\u0648\u0637 \u0623\u0645\u0627\u0645\u0647\u0627\u060c \u0648\u0634\u0631\u064a\u0637 \u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0641\u064a \u0627\u0644\u0623\u0639\u0644\u0649 \u064a\u0642\u0631\u0623 Score 0 \u0648 Targets 0/8 \u0645\u0639 \u0634\u0631\u064a\u0637 \u0636\u0631\u0631 \u0623\u062d\u0645\u0631\u060c \u0648\u0645\u0642\u0627\u064a\u064a\u0633 \u0627\u0644\u0633\u0631\u0639\u0629 \u0648\u0627\u0644\u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0644\u0649 \u0627\u0644\u062c\u0627\u0646\u0628\u064a\u0646\u060c \u0648\u0634\u0631\u064a\u0637 \u0628\u0648\u0635\u0644\u0629 \u0641\u064a \u0648\u0633\u0637 \u0627\u0644\u0623\u0639\u0644\u0649\u060c \u0648\u0639\u0628\u0627\u0631\u0629 DESTROY ENEMY FIGHTER \u0641\u064a \u0627\u0644\u0623\u0633\u0641\u0644",
+             "Combat Landing : la vue depuis le cockpit d'un avion de chasse en approche finale au-dessus d'une \u00eele verte entour\u00e9e d'eau sombre, une piste devant, un HUD en haut affichant Score 0 et Targets 0/8 avec une barre de d\u00e9g\u00e2ts rouge, des \u00e9chelles de vitesse et d'altitude sur les deux c\u00f4t\u00e9s, un ruban de boussole en haut au centre et une consigne DESTROY ENEMY FIGHTER en bas"),
+        genre_en="Shooting",
+        players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
+        platform=("Browser \u2013 computer", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0628", "Navigateur \u2013 ordinateur"),
+        price=("Completely free", "\u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644", "Enti\u00e8rement gratuit"),
+        control=("Arrow keys and keyboard", "\u0623\u0633\u0647\u0645 \u0648\u0644\u0648\u062d\u0629 \u0645\u0641\u0627\u062a\u064a\u062d", "Fl\u00e8ches et clavier"),
+        control2=("Arrow keys to fly, space to fire, P to pause", "\u0627\u0644\u0623\u0633\u0647\u0645 \u0644\u0644\u0637\u064a\u0631\u0627\u0646\u060c \u0648\u0627\u0644\u0645\u0633\u0627\u0641\u0629 \u0644\u0644\u0625\u0637\u0644\u0627\u0642\u060c \u0648 P \u0644\u0644\u0625\u064a\u0642\u0627\u0641 \u0627\u0644\u0645\u0624\u0642\u062a", "Fl\u00e8ches pour piloter, espace pour tirer, P pour pause"),
+    ),
     "brutal-zombies": dict(
         title="Brutal Zombies",
         alt="brutal zombies",
@@ -977,13 +995,15 @@ def build(slug, lang, dry=False):
         once(r'<span class="play-circle">',
              '<span class="play-req">%s</span>\n        <span class="play-circle">' % NEEDS[lang],
              "stage requirement line")
-        once(r'</style>', PLAYREQ_CSS + '</style>', "play-req css")
+        if PLAYREQ_CSS not in s:
+            s = s.replace('</style>', PLAYREQ_CSS + '</style>', 1)
     # a computer-only game is not launchable on a phone at all: no circle, no frame
     if allowance_platform(slug) == {"desktop"}:
         once(r'(<span class="play-sub">[^<]*</span>)',
              lambda m: m.group(1) + '\n        <span class="gate"><b>%s</b><span>%s</span></span>' % (NEEDS[lang], OPEN[lang]),
              "phone gate")
-        once(r'</style>', GATE_CSS + '</style>', "gate css")
+        if GATE_CSS not in s:
+            s = s.replace('</style>', GATE_CSS + '</style>', 1)
         once(r'</body>', GATE_JS + '\n</body>', "gate guard")
     once(r'(<span class="chip">)[^<]*(</span>)', lambda m: m.group(1) + spec["category"][LANGS.index(lang)] + m.group(2), "stage chip")
     if spec.get("crumb_href"):

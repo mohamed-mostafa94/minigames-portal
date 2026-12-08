@@ -1,0 +1,39 @@
+==TITLE
+Combat Landing : frapper, rentrer, atterrir
+==DESC
+Frappez les avions ennemis, les drones et les cibles au sol, esquivez les missiles qui reviennent vers vous, puis rentrez et posez l’appareil sur la piste.
+==LEDE
+Le tir est la moitié facile. Chaque mission se termine sur une piste, et la piste se moque du nombre de cibles touchées.
+==ALT
+combat landing
+==ARTICLE
+<h2 class="sec">Ce qu’est Combat Landing</h2>
+<p>Un jeu de combat aérien avec un problème d’atterrissage à la fin. Chaque mission vous envoie frapper des avions de chasse ennemis, des drones et des cibles au sol pendant que des missiles et des tirs reviennent vers vous. Ensuite, vous rentrez et vous vous posez. L’éditeur met l’atterrissage dans le titre et dans la mission : une sortie n’est pas finie tant que les roues ne sont pas au sol.</p>
+<p>Il tourne dans le navigateur sur ordinateur, mobile et tablette, et il est bâti en HTML5 et JavaScript plutôt qu’avec un moteur lourd. La page autorise le paysage et le portrait, ce qui est rare pour un jeu de vol et mérite d’être su avant de commencer sur téléphone.</p>
+<h2 class="sec">La forme d’une mission</h2>
+<p>Chaque sortie suit la même forme en trois temps. Vous décollez avec une série de cibles devant vous, vous les traitez en restant en vie, puis vous rentrez à la base et vous atterrissez. Le temps du milieu ressemble à un jeu de vol arcade classique. Le dernier est celui qui décide vraiment des missions, car l’éditeur traite l’atterrissage comme la fin de la mission, pas comme un épilogue.</p>
+<h2 class="sec">Quatre niveaux, quatre scénarios</h2>
+<p>Il y a quatre niveaux, chacun avec un scénario différent. L’éditeur ne les nomme pas, ne dit pas ce qui change entre eux et ne décrit aucune courbe de difficulté : cette page ne le fait pas non plus. Ce qu’il dit, c’est que les scénarios diffèrent, et c’est la raison de continuer après le premier.</p>
+<h2 class="sec">Les cibles au sol et la règle des dix secondes</h2>
+<p>Les cibles au sol ne vous attendent pas. L’astuce de l’éditeur est qu’elles disparaissent au bout de dix secondes : une cible ignorée est une cible perdue. Cette seule règle change la sensation d’une sortie, car on ne peut pas tourner indéfiniment en choisissant son moment : le chrono au sol tourne déjà.</p>
+<h2 class="sec">Avions et drones ennemis</h2>
+<p>Les cibles aériennes ripostent. La consigne est de détruire les avions et les drones ennemis avant qu’ils ne tirent sur vous, ce qui fait de l’ordre d’engagement la vraie compétence du jeu. Les missiles et les tirs entrants sont l’autre moitié de la menace, et l’éditeur présente leur esquive comme faisant partie de la mission, pas comme un bonus.</p>
+<h2 class="sec">Manquer une cible n’est pas perdre</h2>
+<p>L’une des réponses de l’éditeur règle une question que tout joueur se pose tout de suite : manquer une cible ne met pas fin à la mission. Cela pèse sur votre performance, et la mission continue une fois toutes les cibles traitées. L’échec n’est donc pas un tir manqué, mais être abattu, ou rentrer dans un état tel que l’atterrissage se passe mal.</p>
+<h2 class="sec">Les miles de vol et les améliorations</h2>
+<p>La monnaie, ce sont les miles de vol, gagnés en volant, et ils achètent des améliorations. L’éditeur ne liste ni les améliorations, ni ce qu’elles changent, ni leur prix. Il précise que les miles gagnés en mission sont ce que l’on dépense : une sortie ratée rapporte donc quand même quelque chose.</p>
+<h2 class="sec">Les commandes</h2>
+<p>Sur ordinateur, les flèches pilotent, l’espace tire et P met en pause. Sur mobile, on pilote en glissant le doigt, et relâcher recentre doucement l’appareil. Ce recentrage est la première chose à apprendre sur écran tactile : l’avion ne reste pas où on l’a laissé, donc les petites corrections coûtent moins cher que les longs gestes.</p>
+<h2 class="sec">Ce que la description ne dit pas</h2>
+<p>Aucun appareil à choisir, aucune liste d’armes, aucun barème de score, aucun nom de niveau, et rien sur la durée d’une mission. Là où l’éditeur se tait, cette page se tait aussi, car un chiffre inventé ici resterait faux aussi longtemps que la page existera.</p>
+<h2 class="sec">À qui cela convient</h2>
+<p>À qui veut un jeu de vol court avec une vraie ligne d’arrivée plutôt qu’une course au score sans fin. Quatre niveaux, c’est une petite campagne, et la règle de l’atterrissage donne à chacun une vraie fin. Si vous cherchez un hangar plein d’appareils et un long arbre d’améliorations, ce n’est pas ce jeu.</p>
+<h2 class="sec">Sur téléphone, tablette ou ordinateur</h2>
+<p>Navigateur uniquement, et le jeu est listé pour ordinateur, mobile et tablette. Le paysage convient à un jeu de vol, et le portrait est aussi proposé : un téléphone tenu droit le fera tourner.</p>
+==FAQ
+<details><summary>Quel est le but dans Combat Landing ?</summary><p>Détruire ou survivre à toutes les cibles ennemies, rentrer à la base et se poser sur la piste.</p></details>
+<details><summary>Perd-on une cible manquée ?</summary><p>Non. L’éditeur indique qu’une cible manquée pèse sur la performance, mais la mission continue une fois toutes les cibles traitées.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>Sur ordinateur, les flèches pilotent, l’espace tire et P met en pause. Sur mobile, on glisse pour piloter et relâcher recentre l’appareil.</p></details>
+<details><summary>Combien y a-t-il de niveaux ?</summary><p>Quatre, chacun avec un scénario différent.</p></details>
+<details><summary>À quoi servent les miles de vol ?</summary><p>C’est la monnaie gagnée en volant, et elle achète des améliorations. L’éditeur ne liste ni les améliorations ni leurs prix.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est listé pour ordinateur, mobile et tablette, et il accepte le paysage comme le portrait.</p></details>

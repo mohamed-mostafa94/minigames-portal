@@ -1,0 +1,39 @@
+==TITLE
+Combat Landing: Strike, Return, Land
+==DESC
+Strike enemy jets, drones and ground targets, dodge the missiles and the fire coming back at you, then fly home and land the plane safely on the runway.
+==LEDE
+The shooting is the easy half. Every mission ends with you on a runway, and the runway does not care how many targets you hit.
+==ALT
+combat landing
+==ARTICLE
+<h2 class="sec">What Combat Landing is</h2>
+<p>An aerial combat game with a landing problem at the end of it. Each mission sends you out to strike enemy fighter jets, drones and ground targets while missiles and incoming fire come back at you. Then you fly home and land. The publisher puts the landing in the title and in the mission itself: a sortie is not finished until the wheels are down.</p>
+<p>It runs in the browser on desktop, mobile and tablet, and it is built in HTML5 and JavaScript rather than a heavy engine. The page allows landscape and portrait, which is unusual for a flight game and worth knowing before you start on a phone.</p>
+<h2 class="sec">The shape of a mission</h2>
+<p>Every sortie has the same three-part shape. You take off with a set of targets in front of you, you clear them while staying alive, and then you return to base and land. The middle part is the one that looks like a normal arcade flight game. The last part is where the missions are actually decided, because the publisher treats landing as the end of the mission rather than an epilogue.</p>
+<h2 class="sec">Four levels, four scenarios</h2>
+<p>There are four levels, each with a different scenario. The publisher does not name them, does not say what changes between them and does not describe a difficulty curve, so this page does not either. What it does say is that the scenarios differ, which is the reason to keep playing past the first one.</p>
+<h2 class="sec">Ground targets and the ten-second rule</h2>
+<p>Ground targets do not wait for you. The publisher's own hint is that they disappear after ten seconds, so a ground target you ignore is a target you have lost. That single rule changes how a run feels: you cannot circle and pick your moment indefinitely, because the clock on the ground is already running.</p>
+<h2 class="sec">Enemy planes and drones</h2>
+<p>The air targets shoot back. The instruction is to destroy the enemy planes and drones before they shoot at you, which makes the order you engage them in the real skill of the game. Missiles and incoming fire are the other half of the threat, and avoiding them is described as part of the mission rather than a bonus.</p>
+<h2 class="sec">Missing a target is not a loss</h2>
+<p>One of the publisher's own answers settles a question players ask immediately: missing a target does not end the mission. It hurts your performance, and the mission continues once all the targets are resolved. So the failure state is not a missed shot. It is being shot down, or coming home badly enough that the landing goes wrong.</p>
+<h2 class="sec">Flight miles and upgrades</h2>
+<p>The currency is flight miles, earned by flying, and it buys upgrades. The publisher does not list the upgrades, what they improve or what they cost. What it does say is that the miles you earn in missions are what you spend, so a run that goes badly still pays something.</p>
+<h2 class="sec">The controls</h2>
+<p>On desktop the arrow keys steer, the spacebar fires and P pauses the game. On mobile you steer by dragging, and letting go gently re-centres the plane. That re-centring is the part to learn first on a touchscreen: the plane does not stay where you left it, so small corrections are cheaper than long drags.</p>
+<h2 class="sec">What the description does not say</h2>
+<p>No aircraft to choose from, no weapon list, no scoring table, no level names, and no statement about how long a mission runs. Where the publisher is quiet, this page is quiet too, because a number invented here would be wrong on the page for as long as the page exists.</p>
+<h2 class="sec">Who it suits</h2>
+<p>Anyone who wants a short flight game with a real finish line rather than an endless score chase. Four levels is a small campaign, and the landing rule gives each of them a proper ending. If you want a hangar full of planes and a long upgrade tree, this is not that game.</p>
+<h2 class="sec">On a phone, tablet or desktop</h2>
+<p>Browser only, and it is listed for desktop, mobile and tablet. Landscape suits a flight game, and portrait is offered as well, so a phone held upright will run it.</p>
+==FAQ
+<details><summary>What is the goal in Combat Landing?</summary><p>Destroy or survive all enemy targets, return to base, and land safely on the runway.</p></details>
+<details><summary>Do I lose if I miss a target?</summary><p>No. The publisher says a missed target hurts your performance, but the mission continues once all targets are resolved.</p></details>
+<details><summary>What are the controls?</summary><p>On desktop the arrow keys steer, space fires and P pauses. On mobile you drag to steer, and releasing gently re-centres the plane.</p></details>
+<details><summary>How many levels are there?</summary><p>Four, each with a different scenario.</p></details>
+<details><summary>What are flight miles for?</summary><p>They are the currency you earn by flying, and they buy upgrades. The publisher does not list the upgrades or their prices.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is listed for desktop, mobile and tablet, and it supports landscape and portrait.</p></details>

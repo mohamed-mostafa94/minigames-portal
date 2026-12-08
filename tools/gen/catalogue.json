@@ -2749,6 +2749,24 @@
     "ar": "Boxing Hero Punch Champions",
     "fr": "Boxing Hero Punch Champions"
    }
+  },
+  {
+   "slug": "combat-landing",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Combat Landing online – play Combat Landing free in your browser",
+    "ar": "Combat Landing عبر الإنترنت – العب Combat Landing مجاناً في متصفحك",
+    "fr": "Combat Landing en ligne – jouez à Combat Landing gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Combat Landing",
+    "ar": "Combat Landing",
+    "fr": "Combat Landing"
+   }
   }
  ]
 }
