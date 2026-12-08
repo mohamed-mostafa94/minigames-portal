@@ -1,0 +1,27 @@
+==TITLE
+Archer 2023 - jeu de tir à l'arc gratuit en ligne
+==DESC
+Un jeu de tir à l'arc avec une seule mission : toucher la cible. Tendez l'arc, lâchez au bon moment, et la difficulté monte à chaque point marqué.
+==LEDE
+Un jeu de tir à l'arc avec une seule mission : toucher la cible. Tendez l'arc, lâchez au bon moment, et la difficulté monte à chaque point marqué.
+==ALT
+archer 2023
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Archer 2023 est un jeu de tir à l'arc en portrait, dans un monde clair et lisse fait de cibles et de flèches. L'éditeur le résume simplement : toucher les cibles est toute la tâche, et chaque tir réussi fait monter la difficulté. Pas de déplacement, pas de réticule à promener sur une carte, pas d'histoire entre les tirs.</p>
+<h2 class="sec">Comment se déroule un tir</h2>
+<p>Un clic maintenu tend la corde, et relâcher envoie la flèche. C'est tout le contrôle à la souris, et sur un écran tactile c'est un appui maintenu. Le conseil de l'éditeur : aligner le tir d'abord et rester calme, car c'est la visée rapide et précise qui est récompensée.</p>
+<h2 class="sec">Lire l'écran</h2>
+<p>Une manche montre la cible dans la partie haute de l'écran avec les flèches déjà plantées, le score imprimé sur le bois, et votre prochaine flèche qui attend en bas. Viser, tendre, lâcher, regarder où ça tombe. Puis la cible suivante.</p>
+<h2 class="sec">La courbe de difficulté</h2>
+<p>Chaque réussite rend le tir suivant plus dur, donc le jeu repose sur le timing et une main stable plutôt que sur la vitesse. Un raté coûte le tir, pas la partie, et le score est ce que vous poussez vers le haut.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>C'est un jeu en portrait, listé par l'éditeur pour ordinateur et mobile. Le jeu est le même dans les deux cas : un clic maintenu à la souris, ou un appui maintenu au doigt. Cette page le lance dans un cadre vertical, il tient donc sur un écran de téléphone sans le tourner.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu de chasse et il n'y a rien à débloquer : des cibles, un arc et un score. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 8,2 sur 59 votes.</p>
+==FAQ
+<details><summary>Comment tirer ?</summary><p>Un clic maintenu tend la corde, puis relâchez pour tirer. Sur un écran tactile, appuyez et maintenez, puis levez le doigt.</p></details>
+<details><summary>Le jeu est-il en portrait ?</summary><p>Oui. C'est un jeu en portrait, prévu pour un téléphone tenu verticalement.</p></details>
+<details><summary>Fonctionne-t-il sur téléphone ?</summary><p>Oui, l'éditeur le liste pour mobile comme pour ordinateur, et les contrôles sont un appui maintenu.</p></details>
+<details><summary>Y a-t-il une histoire ou des niveaux à débloquer ?</summary><p>Non. La difficulté monte à chaque tir réussi ; pas d'histoire et rien à débloquer.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>

@@ -3199,6 +3199,24 @@
     "ar": "Stickman Prison Counter Assault",
     "fr": "Stickman Prison Counter Assault"
    }
+  },
+  {
+   "slug": "archer-2023",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Archer 2023 - free online archery game",
+    "ar": "Archer 2023 - لعبة رماية بالقوس مجانية اونلاين",
+    "fr": "Archer 2023 - jeu de tir à l'arc gratuit en ligne"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Archer 2023",
+    "ar": "Archer 2023",
+    "fr": "Archer 2023"
+   }
   }
  ]
 }

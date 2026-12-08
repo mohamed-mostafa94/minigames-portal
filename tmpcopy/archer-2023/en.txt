@@ -1,0 +1,27 @@
+==TITLE
+Archer 2023 - free online archery game
+==DESC
+An archery game with one job: hit the target. Draw the bow, release at the right moment, and the levels keep tightening the aim as the scores climb.
+==LEDE
+An archery game with one job: hit the target. Draw the bow, release at the right moment, and the levels keep tightening the aim as the scores climb.
+==ALT
+archer 2023
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Archer 2023 is a portrait archery game set in a clean, bright world of targets and arrows. The publisher puts it simply: hitting targets is the whole job, and each successful shot pushes the difficulty up. There is no walking, no aiming reticle to drag around a map, and no story between the shots.</p>
+<h2 class="sec">How a shot works</h2>
+<p>Click and hold to draw the bowstring, then release to fire. That is the entire control scheme on a mouse, and on a touch screen it is a tap and hold. The publisher's own advice is to line the shot up first and stay calm, because quick and precise aiming is what gets rewarded.</p>
+<h2 class="sec">Reading the frame</h2>
+<p>A round shows the target in the upper part of the screen with the arrows already in it, the score printed on the wood, and your next arrow waiting at the bottom. Aim, draw, let go, watch where it lands. Then the next target.</p>
+<h2 class="sec">The difficulty curve</h2>
+<p>Each hit makes the next shot harder, so the game leans on timing and a steady hand rather than on speed. Missing costs you the shot, not the run, and the score is the thing you are pushing.</p>
+<h2 class="sec">On a phone or a computer</h2>
+<p>It is a portrait game, and the publisher lists it for both desktop and mobile. It plays the same either way: a mouse click and hold, or a finger tap and hold. This page runs it in a portrait frame, so it fits a phone screen without turning the phone sideways.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a hunting game and there is nothing to unlock: it is targets, a bow and a score. It runs in the browser with no install and no account. The publisher's page shows a rating of 8.2 from 59 votes.</p>
+==FAQ
+<details><summary>How do I shoot?</summary><p>Click and hold to draw the bowstring, then release to fire. On a touch screen, tap and hold, then lift your finger.</p></details>
+<details><summary>Is it played in portrait?</summary><p>Yes. It is a portrait game and it is designed for a phone held upright.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, the publisher lists it for mobile as well as desktop, and the controls are a tap and hold.</p></details>
+<details><summary>Is there a story or levels to unlock?</summary><p>No. The difficulty rises with each successful shot; there is no story and nothing to unlock.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>
