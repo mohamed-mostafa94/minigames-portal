@@ -38,6 +38,10 @@ STEPS = [
     "fix_footer_legal.py",
     "fix_home_h1.py",
     "fix_controls_copy.py",
+    "fix_player_controls.py",
+    # Last, because it names the script bundle after its own content: it must see the final
+    # assets/site.js that the steps above patch.
+    "version_assets.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
