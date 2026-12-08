@@ -3,6 +3,9 @@
   var frame=document.getElementById('gameFrame'), poster=document.getElementById('poster'),
       closeBtn=document.getElementById('closeBtn'),
       isTouch=window.matchMedia('(pointer: coarse)').matches, started=false;
+  // blankT: the timer that blanks the frame after a close. lastStart: the one-tap guard.
+  // fLoaded/loadWatch: a frame that never fires load gets one more try.
+  var blankT=0, lastStart=0, fLoaded=false, loadWatch=0;
   var exitLabel=closeBtn.textContent;
   // fullscreen and orientation: a real requestFullscreen on the stage, so the site chrome and the
   // browser bar go away on Android Chrome. Every call is guarded: a browser that refuses, or a
@@ -119,13 +122,21 @@
   if(expandBtn){ expandBtn.addEventListener('click', function(e){ e.stopPropagation(); setExpanded(!document.body.classList.contains('expanded')); }); }
   document.addEventListener('keydown', function(e){ if((e.key==='Escape'||e.key==='Esc') && document.body.classList.contains('expanded')){ e.preventDefault(); setExpanded(false); } });
   function start(){
-    if(!started){
-      // a game we have confirmed really needs landscape carries data-rot on <html>; only then does the
-      // player get the turn-your-phone hint, so a working game is never told its phone is the problem
-      var src=frame.dataset.src||'';
-      if(document.documentElement.hasAttribute('data-rot') && src.indexOf('/play-ext/')>-1 && src.indexOf('rot=')<0){
-        src+=(src.indexOf('?')>-1?'&':'?')+'rot=1'; }
-      frame.src=src; started=true; }
+    // a close schedules the frame to be blanked 30ms later; a tap inside that window used to set the
+    // frame and then have it wiped back to about:blank, which is a player that never appears
+    clearTimeout(blankT); blankT=0; clearTimeout(loadWatch); loadWatch=0;
+    // a game we have confirmed really needs landscape carries data-rot on <html>; only then does the
+    // player get the turn-your-phone hint, so a working game is never told its phone is the problem
+    var src=frame.dataset.src||'';
+    if(document.documentElement.hasAttribute('data-rot') && src.indexOf('/play-ext/')>-1 && src.indexOf('rot=')<0){
+      src+=(src.indexOf('?')>-1?'&':'?')+'rot=1'; }
+    var cur=frame.getAttribute('src')||'';
+    if(!started || !cur || cur==='about:blank'){
+      fLoaded=false; frame.src=src; started=true;
+      // a frame that never loads is a stuck player, not a slow game: one retry, then leave it alone
+      loadWatch=setTimeout(function(){ loadWatch=0;
+        if(!fLoaded && document.body.classList.contains('playing')){ try{ frame.src=src; }catch(e0){} } }, 4000);
+    }
     poster.hidden=true;
     showLoad();
     fitBar();
@@ -161,7 +172,7 @@
     document.body.classList.remove('playing'); closeBtn.hidden=true; hideLoad(); clearOverlay(); layoutFrame(); fitBar();
     try { if(started && frame){
       try { frame.contentWindow.postMessage({bg:'close'}, '*'); } catch(err2){}
-      setTimeout(function(){ try { frame.src='about:blank'; } catch(err3){} }, 30);
+      blankT=setTimeout(function(){ blankT=0; try { frame.src='about:blank'; } catch(err3){} }, 30);
     } } catch(err){}
     started=false; paintLabel();
     if(poster){ poster.hidden=false; }
@@ -278,9 +289,28 @@
     else if(d.cost){ playLabel.textContent=d.cost; }
   }
   paintLabel();
-  if(frame){ frame.addEventListener('load', function(){ if(started){ markEngine(); paintLabel(); } }); }
-  // the size is on the play control itself and in the loading counter, so one tap goes straight in
-  poster.addEventListener('click', function(){ start(); });
+  if(frame){ frame.addEventListener('load', function(){ fLoaded=true; if(started){ markEngine(); paintLabel(); } }); }
+  // the size is on the play control itself and in the loading counter, so one tap goes straight in.
+  // One tap starts once, and if start() throws the player still opens: the tap can never be a dead end.
+  function startOnce(){
+    var t=Date.now(); if(t-lastStart<350) return; lastStart=t;
+    try{ start(); }catch(e1){}
+    if(isTouch && !document.body.classList.contains('playing')){
+      try{
+        clearTimeout(blankT); blankT=0;
+        var c=frame.getAttribute('src')||'';
+        if(!c || c==='about:blank'){ frame.src=frame.dataset.src||''; started=true; }
+        if(poster) poster.hidden=true;
+        document.body.classList.add('playing'); closeBtn.hidden=false; window.scrollTo(0,0); setTimeout(overlayLayout,0);
+      }catch(e2){}
+    }
+  }
+  poster.addEventListener('click', function(e){ if(e&&e.preventDefault) e.preventDefault(); startOnce(); });
+  // the same tap, caught at the document, so a listener that was lost or blocked cannot kill the control
+  document.addEventListener('click', function(e){
+    var t=e.target;
+    while(t && t!==document){ if(t.id==='poster'){ startOnce(); return; } t=t.parentNode; }
+  }, true);
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
 })();
 
