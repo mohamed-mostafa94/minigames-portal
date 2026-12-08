@@ -1,9 +1,9 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "all": 154,
+  "all": 155,
   "puzzle": 83,
-  "arcade": 63,
+  "arcade": 64,
   "cards": 7,
   "fun": 1
  },
@@ -2736,6 +2736,24 @@
     "en": "Subway Sprint 3D",
     "ar": "Subway Sprint 3D",
     "fr": "Subway Sprint 3D"
+   }
+  },
+  {
+   "slug": "mad-racing-hill-climb",
+   "cat": "arcade",
+   "label": "Arcade",
+   "title": {
+    "en": "Mad Racing: Hill Climb With Two Buttons",
+    "ar": "ماد ريسينغ: تسلّق التلال بزرّين",
+    "fr": "Mad Racing : la montée en deux boutons"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Mad Racing: Hill Climb",
+    "ar": "Mad Racing: Hill Climb",
+    "fr": "Mad Racing: Hill Climb"
    }
   }
  ]

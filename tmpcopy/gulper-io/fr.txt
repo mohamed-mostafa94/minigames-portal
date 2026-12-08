@@ -1,47 +1,30 @@
 ==TITLE
 Jouez à Gulper.io gratuitement en ligne
-
 ==DESC
 Une arène de serpents compétitive : mangez les pastilles colorées, dépassez tout le monde, et le mur ne fait pas le tour. À la souris ou à deux doigts.
-
 ==LEDE
 Des pastilles colorées à manger, un mur qui tue au lieu de boucler, et des têtes de joueurs qui viennent vers la vôtre.
-
 ==ALT
 gulper.io
-
 ==ARTICLE
-## Ce qu’est Gulper.io
-
-Gulper.io est un jeu compétitif en 2D bâti sur l’idée du vieux Snake, mais avec d’autres joueurs dans l’arène à la place d’un couloir fermé. Vous grossissez en mangeant les pastilles colorées dispersées au sol, et votre classement suit votre taille : plus gros et plus long, plus haut. L’éditeur résume le résultat comme simple, et en même temps rapide et tendu.
-
-## Ce qui termine une course
-
-Deux choses, et aucune ne se négocie. L’arène est un grand cercle fermé par une barrière de tous les côtés, et contrairement à certaines versions de ce jeu, les bords ne bouclent pas : toucher le mur détruit votre serpent. La seconde est la tête d’un autre joueur. Enfoncer votre tête dans n’importe quelle partie d’un autre serpent met fin à votre course.
-
-Ce qui ne vous tue pas compte autant. Vous ne subissez aucun dégât quand un joueur fonce dans votre corps, ni quand votre corps se croise lui-même. Un joueur détruit se défait en particules comestibles : l’arène se nourrit d’elle-même, et chaque collision est le repas de quelqu’un.
-
-## Les commandes
-
-Sur ordinateur, la souris donne la direction, et le bouton gauche, cliqué ou maintenu, est l’accélération. Sur téléphone, un doigt glissé sur l’écran donne la direction, et un second doigt, maintenu ou tapé, accélère. C’est ce second doigt que les gens oublient.
-
-## L’arène
-
-Vous n’y êtes pas seul. L’éditeur assure que vous croiserez d’autres joueurs quelle que soit l’heure. Vous pouvez rester dans votre coin et travailler les pastilles, ou courir contre quelqu’un, ou le défier à un jeu de qui cède le premier : le jeu permet tout cela.
-
-Son conseil pour l’ouverture : gardez vos distances et concentrez-vous sur la croissance. Le bord de l’arène est sûr un moment, puis ne l’est plus, parce qu’un mur d’un côté et un joueur de l’autre ne laissent aucune sortie. Si quelqu’un se place à votre hauteur, filez vers le centre.
-
-## Jouer avec des gens que vous connaissez
-
-Les salons privés se créent dans le champ du pseudo : votre nom, puis @, puis un nom de salon, et vos amis saisissent le même nom de salon. C’est aussi le seul moyen fiable de savoir que vous jouez contre des humains, car l’éditeur reconnaît qu’il est difficile de distinguer un bot d’un joueur dans ce genre de jeu.
-
-## Les détails
-
-Développeur : Tonsomar. Le jeu tourne dans un navigateur, sur ordinateur ou téléphone, et il existe une version iOS. L’interface du jeu n’est qu’en anglais, ce qui vaut la peine d’être su si vous jouez d’ailleurs.
-
+<h2 class="sec">Ce qu’est Gulper.io</h2>
+<p>Gulper.io est un jeu compétitif en 2D bâti sur l’idée du vieux Snake, mais avec d’autres joueurs dans l’arène à la place d’un couloir fermé. Vous grossissez en mangeant les pastilles colorées dispersées au sol, et votre classement suit votre taille : plus gros et plus long, plus haut. L’éditeur résume le résultat comme simple, et en même temps rapide et tendu.</p>
+<h2 class="sec">Ce qui termine une course</h2>
+<p>Deux choses, et aucune ne se négocie. L’arène est un grand cercle fermé par une barrière de tous les côtés, et contrairement à certaines versions de ce jeu, les bords ne bouclent pas : toucher le mur détruit votre serpent. La seconde est la tête d’un autre joueur. Enfoncer votre tête dans n’importe quelle partie d’un autre serpent met fin à votre course.</p>
+<p>Ce qui ne vous tue pas compte autant. Vous ne subissez aucun dégât quand un joueur fonce dans votre corps, ni quand votre corps se croise lui-même. Un joueur détruit se défait en particules comestibles : l’arène se nourrit d’elle-même, et chaque collision est le repas de quelqu’un.</p>
+<h2 class="sec">Les commandes</h2>
+<p>Sur ordinateur, la souris donne la direction, et le bouton gauche, cliqué ou maintenu, est l’accélération. Sur téléphone, un doigt glissé sur l’écran donne la direction, et un second doigt, maintenu ou tapé, accélère. C’est ce second doigt que les gens oublient.</p>
+<h2 class="sec">L’arène</h2>
+<p>Vous n’y êtes pas seul. L’éditeur assure que vous croiserez d’autres joueurs quelle que soit l’heure. Vous pouvez rester dans votre coin et travailler les pastilles, ou courir contre quelqu’un, ou le défier à un jeu de qui cède le premier : le jeu permet tout cela.</p>
+<p>Son conseil pour l’ouverture : gardez vos distances et concentrez-vous sur la croissance. Le bord de l’arène est sûr un moment, puis ne l’est plus, parce qu’un mur d’un côté et un joueur de l’autre ne laissent aucune sortie. Si quelqu’un se place à votre hauteur, filez vers le centre.</p>
+<h2 class="sec">Jouer avec des gens que vous connaissez</h2>
+<p>Les salons privés se créent dans le champ du pseudo : votre nom, puis @, puis un nom de salon, et vos amis saisissent le même nom de salon. C’est aussi le seul moyen fiable de savoir que vous jouez contre des humains, car l’éditeur reconnaît qu’il est difficile de distinguer un bot d’un joueur dans ce genre de jeu.</p>
+<h2 class="sec">Les détails</h2>
+<p>Développeur : Tonsomar. Le jeu tourne dans un navigateur, sur ordinateur ou téléphone, et il existe une version iOS. L’interface du jeu n’est qu’en anglais, ce qui vaut la peine d’être su si vous jouez d’ailleurs.</p>
 ==FAQ
-Comment joue-t-on à Gulper.io ?
-Mangez les pastilles pour grossir, gardez votre tête loin des murs et des autres serpents, et accélérez quand il faut combler un écart ou s’en sortir. Le classement suit la taille et la durée de survie.
-
-Peut-on jouer avec des amis ?
-Oui. Saisissez votre pseudo sous la forme nom@salon dans le champ du nom, et tous ceux qui tapent le même nom de salon rejoignent la même partie.
+<details><summary>Comment joue-t-on à Gulper.io ?</summary><p>Mangez les pastilles pour grossir, gardez votre tête loin des murs et des autres serpents, et accélérez quand il faut combler un écart ou s’en sortir. Le classement suit la taille et la durée de survie.</p></details>
+<details><summary>Peut-on jouer avec des amis ?</summary><p>Oui. Saisissez votre pseudo sous la forme nom@salon dans le champ du nom, et tous ceux qui tapent le même nom de salon rejoignent la même partie.</p></details>
+<details><summary>Peut-on jouer tranquillement ?</summary><p>Oui. L’éditeur décrit aussi bien une partie paisible, à manger des granulés et à grandir, qu’une partie agressive : le choix vous revient.</p></details>
+<details><summary>Que mange-t-on ?</summary><p>Des granulés. Les manger est le moyen de grandir et de monter au classement.</p></details>
+<details><summary>Y aura-t-il d’autres joueurs aux heures creuses ?</summary><p>L’éditeur assure que vous croiserez des joueurs quel que soit le moment de la journée.</p></details>
+<details><summary>Peut-on défier un autre serpent directement ?</summary><p>L’éditeur décrit la course aux côtés des autres, ou le défi lancé à l’un d’eux dans un jeu du chat et de la souris pour voir qui cède le premier.</p></details>

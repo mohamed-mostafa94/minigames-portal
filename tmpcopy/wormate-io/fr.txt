@@ -1,43 +1,28 @@
 ==TITLE
 Jouez à Wormate.io gratuitement en ligne
-
 ==DESC
 Une arène de serpents où l’on mange gâteaux, biscuits et oursons gélifiés, et où votre queue tue autant que celle d’un rival. Dans le navigateur, sur PC.
-
 ==LEDE
 Des sucreries au lieu de pastilles, votre propre queue comme premier danger, et un anneau à refermer sur plus petit que vous.
-
 ==ALT
 wormate.io
-
 ==ARTICLE
-## Ce qu’est Wormate.io
-
-Wormate.io fait partie des jeux d’arène où l’on se répand sur une surface partagée, où l’on mange, où l’on grossit et où l’on élimine la concurrence. La différence tient au menu : au lieu de pastilles lumineuses, vous mangez des gâteaux, des biscuits, des oursons gélifiés et d’autres sucreries.
-
-## La seule règle qui vous tue
-
-Votre propre queue est mortelle, et celle d’un rival aussi. La partie longue devient donc un problème de géométrie : plus vous grossissez, plus votre corps occupe l’arène, et plus il est facile de vous enfermer. Le conseil de l’éditeur est exactement celui-là : ne vous enfermez pas.
-
-## La même règle comme arme
-
-Elle joue aussi dans l’autre sens. Un joueur plus petit peut être encerclé et coupé, et l’éditeur nomme là l’option agressive. C’est pourquoi un gros serpent n’est pas seulement une cible plus large : il peut fermer un anneau.
-
-## Comment ça se joue
-
-L’arène est partagée avec d’autres joueurs, et la formule est celle, familière, de cette famille de jeux : grossir, monter au classement, éliminer des rivaux. La description ne donne pas de commandes : attendez-vous à la direction et à l’accélération habituelles du genre, pas à une disposition documentée.
-
-## Sur ordinateur
-
-L’éditeur ne déclare pas le jeu pour téléphone ; il indique le bureau, et l’orientation est paysage. Sur téléphone, considérez-le comme non confirmé plutôt que comme fonctionnel.
-
-## Ce que ça vous coûte
-
-Gratuit dans le navigateur, sans téléchargement ni compte. Il n’y a rien à installer et rien à créer avant que l’arène s’ouvre.
-
+<h2 class="sec">Ce qu’est Wormate.io</h2>
+<p>Wormate.io fait partie des jeux d’arène où l’on se répand sur une surface partagée, où l’on mange, où l’on grossit et où l’on élimine la concurrence. La différence tient au menu : au lieu de pastilles lumineuses, vous mangez des gâteaux, des biscuits, des oursons gélifiés et d’autres sucreries.</p>
+<h2 class="sec">La seule règle qui vous tue</h2>
+<p>Votre propre queue est mortelle, et celle d’un rival aussi. La partie longue devient donc un problème de géométrie : plus vous grossissez, plus votre corps occupe l’arène, et plus il est facile de vous enfermer. Le conseil de l’éditeur est exactement celui-là : ne vous enfermez pas.</p>
+<h2 class="sec">La même règle comme arme</h2>
+<p>Elle joue aussi dans l’autre sens. Un joueur plus petit peut être encerclé et coupé, et l’éditeur nomme là l’option agressive. C’est pourquoi un gros serpent n’est pas seulement une cible plus large : il peut fermer un anneau.</p>
+<h2 class="sec">Comment ça se joue</h2>
+<p>L’arène est partagée avec d’autres joueurs, et la formule est celle, familière, de cette famille de jeux : grossir, monter au classement, éliminer des rivaux. La description ne donne pas de commandes : attendez-vous à la direction et à l’accélération habituelles du genre, pas à une disposition documentée.</p>
+<h2 class="sec">Sur ordinateur</h2>
+<p>L’éditeur ne déclare pas le jeu pour téléphone ; il indique le bureau, et l’orientation est paysage. Sur téléphone, considérez-le comme non confirmé plutôt que comme fonctionnel.</p>
+<h2 class="sec">Ce que ça vous coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement ni compte. Il n’y a rien à installer et rien à créer avant que l’arène s’ouvre.</p>
 ==FAQ
-Comment joue-t-on à Wormate.io ?
-On mange pour grossir et on garde son corps à l’écart de sa propre queue et de celle des autres. Plus on est gros, plus la conduite doit être prudente.
-
-Peut-on éliminer d’autres joueurs ?
-Oui, en les faisant percuter un corps, le vôtre ou celui d’un autre joueur. L’éditeur désigne l’encerclement des plus petits comme la façon de le faire.
+<details><summary>Comment joue-t-on à Wormate.io ?</summary><p>On mange pour grossir et on garde son corps à l’écart de sa propre queue et de celle des autres. Plus on est gros, plus la conduite doit être prudente.</p></details>
+<details><summary>Peut-on éliminer d’autres joueurs ?</summary><p>Oui, en les faisant percuter un corps, le vôtre ou celui d’un autre joueur. L’éditeur désigne l’encerclement des plus petits comme la façon de le faire.</p></details>
+<details><summary>Que mange-t-on ?</summary><p>Des gâteaux, des biscuits, des oursons en gélatine et d’autres sucreries, plutôt que les points lumineux des jeux dont celui-ci descend.</p></details>
+<details><summary>Qu’est-ce qui termine une partie ?</summary><p>Heurter sa propre queue ou celle d’un rival. L’éditeur prévient : ne vous enfermez pas vous-même.</p></details>
+<details><summary>Comment gêner un joueur plus petit ?</summary><p>En l’encerclant. L’éditeur cite précisément ce moyen pour créer un problème à un joueur plus petit.</p></details>
+<details><summary>Est-ce jouable sur téléphone ?</summary><p>L’éditeur ne le déclare pas pour téléphone. Le jeu est listé pour ordinateur, en paysage.</p></details>

@@ -11,7 +11,7 @@ from the pages themselves (see catalogue_build.py). Nothing is typed as a number
 import json, os, re, subprocess, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-SRC = "63c3e1c9d27166d863dd66178dc0a57511c6b096"
+SRC = "1d6ea8395d5d2dc4f8324c2213719547adc53ae5"
 CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
 GAMES = CAT["games"]
 # One game's own page filed itself under "Fun", a category page that was taken down by

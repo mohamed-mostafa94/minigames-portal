@@ -1,43 +1,28 @@
 ==TITLE
 Wormate.io - Play Wormate.io Free Online
-
 ==DESC
 A snake arena where the food is cake, cookies and gummy bears, and your own tail kills as surely as a rival's does. Played in the browser, on a computer.
-
 ==LEDE
 Sweets instead of pellets, your own tail as the main hazard, and a ring you can close around a smaller player.
-
 ==ALT
 wormate.io
-
 ==ARTICLE
-## What Wormate.io is
-
-Wormate.io belongs to the arena games where you spread across a shared surface, eat, grow and knock out the competition. The difference is the menu: instead of glowing pellets you are eating cakes, cookies, gummy bears and other sweets.
-
-## The one rule that kills you
-
-Your own tail is lethal, and so is a rival's. That turns a long run into a geometry problem: the bigger you get, the more of the arena your body occupies, and the easier it is to box yourself in. The publisher's advice is exactly that, do not box yourself in.
-
-## The same rule as a weapon
-
-It works in the other direction too. A smaller player can be encircled and cut off, and the publisher names that as the aggressive option. It is why a big snake is not only a bigger target: it can close a ring.
-
-## How it plays
-
-The arena is shared with other players, and the format is the familiar one for this family of games: grow, move up the ranking, dispatch rivals. The record gives no control scheme, so expect the steering and the boost this kind of game usually has rather than a documented layout.
-
-## On a computer
-
-The publisher does not mark the game for phones; it lists desktop, and the orientation is landscape. On a phone, treat it as unconfirmed rather than as working.
-
-## What it costs you
-
-Free in the browser, with no download and no account. There is nothing to install and nothing to sign up for before the arena opens.
-
+<h2 class="sec">What Wormate.io is</h2>
+<p>Wormate.io belongs to the arena games where you spread across a shared surface, eat, grow and knock out the competition. The difference is the menu: instead of glowing pellets you are eating cakes, cookies, gummy bears and other sweets.</p>
+<h2 class="sec">The one rule that kills you</h2>
+<p>Your own tail is lethal, and so is a rival's. That turns a long run into a geometry problem: the bigger you get, the more of the arena your body occupies, and the easier it is to box yourself in. The publisher's advice is exactly that, do not box yourself in.</p>
+<h2 class="sec">The same rule as a weapon</h2>
+<p>It works in the other direction too. A smaller player can be encircled and cut off, and the publisher names that as the aggressive option. It is why a big snake is not only a bigger target: it can close a ring.</p>
+<h2 class="sec">How it plays</h2>
+<p>The arena is shared with other players, and the format is the familiar one for this family of games: grow, move up the ranking, dispatch rivals. The record gives no control scheme, so expect the steering and the boost this kind of game usually has rather than a documented layout.</p>
+<h2 class="sec">On a computer</h2>
+<p>The publisher does not mark the game for phones; it lists desktop, and the orientation is landscape. On a phone, treat it as unconfirmed rather than as working.</p>
+<h2 class="sec">What it costs you</h2>
+<p>Free in the browser, with no download and no account. There is nothing to install and nothing to sign up for before the arena opens.</p>
 ==FAQ
-How do you play Wormate.io?
-You eat to grow and you keep your body clear of your own tail and of everyone else's. The bigger you are, the more carefully you have to steer.
-
-Can you kill other players?
-Yes, by making them run into a body, yours or another player's. The publisher points at encircling smaller players as the way to do it.
+<details><summary>How do you play Wormate.io?</summary><p>You eat to grow and you keep your body clear of your own tail and of everyone else's. The bigger you are, the more carefully you have to steer.</p></details>
+<details><summary>Can you kill other players?</summary><p>Yes, by making them run into a body, yours or another player's. The publisher points at encircling smaller players as the way to do it.</p></details>
+<details><summary>What do you eat?</summary><p>Cakes, cookies, gummy bears and other candies, rather than the glowing dots of the games this one grew out of.</p></details>
+<details><summary>What ends a run?</summary><p>Bumping into your own tail or a rival's. The publisher's warning is not to box yourself in.</p></details>
+<details><summary>How do you trouble a smaller player?</summary><p>By encircling them. The publisher names that as the way to cause a smaller player a problem.</p></details>
+<details><summary>Is it playable on a phone?</summary><p>The publisher does not mark it for phones. It is listed for desktop, in landscape.</p></details>

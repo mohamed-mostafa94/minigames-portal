@@ -726,6 +726,23 @@ SPECS = {
         control=("Arrow keys, or the on-screen buttons on a phone", "مفاتيح الأسهم، أو الأزرار على الشاشة في الهاتف", "Touches fléchées, ou les boutons à l'écran sur téléphone"),
         control2=("Change lane, jump and roll", "غيّر الحارة، واقفز، وتدحرج", "Changez de voie, sautez et roulez"),
     ),
+    "mad-racing-hill-climb": dict(
+        title="Mad Racing: Hill Climb",
+        alt="mad racing hill climb",
+        category=("Arcade", "أركيد", "Arcade"),
+        embed="https://play.gamepix.com/mad-racing-hill-climb/embed?sid=99N79",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Mad Racing: Hill Climb: a red open-top jeep with a driver inside, seen from the side as it rolls down a grey rocky slope, gold coins on the hillside in front of and behind it, a green star badge below the slope, a teal misty pine forest behind, white flecks in the air, and the checkered flags over the MAD RACING wordmark in the top right corner",
+             "Mad Racing: Hill Climb: سيارة جيب حمراء مكشوفة وفيها سائق، من الجانب وهي تنزل على منحدر صخري رمادي، وعملات ذهبية على المنحدر أمامها وخلفها، وشارة نجمة خضراء أسفل المنحدر، وخلفها غابة صنوبر زرقاء مخضرة في ضباب، ونقاط بيضاء في الهواء، وعلمان مربّعان فوق كلمة MAD RACING في الركن الأعلى الأيمن",
+             "Mad Racing: Hill Climb : une jeep rouge décapotable avec un conducteur, vue de côté, qui descend une pente rocheuse grise, des pièces dorées sur la pente devant et derrière elle, un badge étoile vert en contrebas, une forêt de pins bleu-vert dans la brume derrière, des flocons blancs dans l'air, et les drapeaux à damier au-dessus du logo MAD RACING dans le coin supérieur droit"),
+        genre_en="Arcade",
+        players=("Not listed by the publisher", "غير مذكور عند الناشر", "Non indiqué par l'éditeur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Two on-screen buttons, the accelerator and the brake", "زرّان على الشاشة، دواسة البنزين والفرامل", "Deux boutons à l'écran, l'accélérateur et le frein"),
+        control2=("Balance the two so the car climbs each hill without tipping over", "وازِن بين الزرّين لتصعد السيارة كل تلة دون أن تنقلب", "Équilibrez les deux pour que la voiture monte chaque colline sans se renverser"),
+    ),
 }
 
 def lang_of(lang):

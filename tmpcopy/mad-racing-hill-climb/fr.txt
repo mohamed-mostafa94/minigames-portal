@@ -1,0 +1,30 @@
+==TITLE
+Mad Racing : la montée en deux boutons
+==DESC
+Deux boutons seulement, un accélérateur et un frein, et quinze niveaux de collines hors piste où trouver l’équilibre entre les deux fait vraiment tout le jeu.
+==LEDE
+Accélérez ou freinez. Rien d’autre. Quinze collines pour apprendre la différence.
+==ALT
+mad racing hill climb
+==ARTICLE
+<h2 class="sec">Ce qu’est Mad Racing : Hill Climb</h2>
+<p>Une course de montée hors piste à deux commandes. La description de l’éditeur est étonnamment étroite : gérer l’équilibre entre l’accélérateur et le frein.</p>
+<h2 class="sec">Deux boutons</h2>
+<p>Un accélérateur et un frein, et c’est tout. L’éditeur qualifie les commandes de plutôt simples, et tout le jeu consiste en ce qu’on en fait sur une pente.</p>
+<h2 class="sec">Quinze niveaux</h2>
+<p>Il y a quinze niveaux, chacun d’une difficulté différente. La progression se fait dans les collines et à travers cette échelle de difficulté.</p>
+<h2 class="sec">L’ambiance</h2>
+<p>L’éditeur le présente comme une façon de se détendre en balançant le volant, puis vous envoie hors piste. Le ton est léger, la conduite ne l’est pas.</p>
+<h2 class="sec">Ce que la description laisse de côté</h2>
+<p>Pas de liste de véhicules, pas de chrono, pas d’adversaires, pas de règles de score. La fiche couvre les deux boutons, les quinze niveaux et le terrain.</p>
+<h2 class="sec">Ce que la fiche ne décrit pas</h2>
+<p>Ses dernières lignes décrivent un autre jeu de conduite, sans fin, avec des bidons d’essence et de l’argent. Rien là-dedans ne décrit les quinze montées de ce jeu : la page l’écarte plutôt que de mélanger deux jeux.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>En paysage, déclaré pour téléphone et ordinateur, joué dans le navigateur.</p>
+==FAQ
+<details><summary>Combien y a-t-il de boutons ?</summary><p>Deux : un accélérateur et un frein.</p></details>
+<details><summary>Où est l’habileté ?</summary><p>Dans l’équilibre entre l’accélérateur et le frein sur terrain vallonné. Cet équilibre, c’est le jeu.</p></details>
+<details><summary>Combien y a-t-il de niveaux ?</summary><p>Quinze, chacun d’une difficulté différente.</p></details>
+<details><summary>Sur quel terrain roule-t-on ?</summary><p>Hors piste et vallonné. L’expression de l’éditeur : des conditions hors piste vallonnées.</p></details>
+<details><summary>Est-ce difficile ?</summary><p>Les commandes sont simples, mais les niveaux couvrent plusieurs difficultés et l’équilibre sur une pente est le défi.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est conçu en paysage et déclaré pour téléphone comme pour ordinateur.</p></details>
