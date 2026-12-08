@@ -1,0 +1,28 @@
+==TITLE
+Gelatino - free online popsicle arcade game
+==DESC
+Steer a popsicle down a long hot road, grab ice cubes to stay frozen and dodge the angry suns trying to melt you. One drag, one run, one score.
+==LEDE
+Steer a popsicle down a long hot road, grab ice cubes to stay frozen and dodge the angry suns trying to melt you. One drag, one run, one score.
+==ALT
+gelatino
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Gelatino is a one-thumb arcade game about keeping a popsicle alive on a hot road. The publisher's story is that the popsicle is touring the world to hand out coolness, and the summer heat is doing its best to stop it. Room temperature is enough to wear it down, so the whole game is about staying cold while you keep moving.</p>
+<h2 class="sec">How you steer</h2>
+<p>Drag. Press and hold, move the cursor and the popsicle follows it, with a little lag that you have to get used to. On a touch screen the same gesture is a swipe. It interacts with whatever it touches, so you do not press a button to collect anything: you drive into it.</p>
+<h2 class="sec">Ice keeps you alive, heat eats you</h2>
+<p>Ice cubes appear along the route and restore the popsicle; balls of heat that look like angry suns bounce around and take a large bite out of it when they touch you. The popsicle also melts slowly the whole time, so standing still is not an option. When it melts completely the run ends and you see how far you got.</p>
+<h2 class="sec">Staying on the road</h2>
+<p>The publisher's advice is worth repeating: the popsicle is a little sluggish, so learn its speed before the road gets busy, stay off the rocks and cacti at the edges, and hold the middle where you have room to move either way.</p>
+<h2 class="sec">On a phone or a computer</h2>
+<p>It is a portrait game, and the publisher lists it for desktop and mobile. One finger or one mouse button is all it needs, and this page runs it in a portrait frame, so it fits a phone held upright.</p>
+<h2 class="sec">What it is not</h2>
+<p>There are no levels to unlock and no story to follow beyond the road: it is a score chase, and the score is how far you travelled before you melted. It runs in the browser with no install and no account. The publisher's page shows a rating of 9 from 174 votes.</p>
+==FAQ
+<details><summary>How do I control the popsicle?</summary><p>Press and hold, then drag: the popsicle follows the cursor. On a touch screen, swipe the same way.</p></details>
+<details><summary>What should I collect?</summary><p>Ice cubes. They restore the popsicle, which is melting the whole time.</p></details>
+<details><summary>What should I avoid?</summary><p>The balls of heat that look like angry suns, and the rocks and cacti at the edge of the road.</p></details>
+<details><summary>When does a run end?</summary><p>When the popsicle melts completely. Your score is how far you got.</p></details>
+<details><summary>Is it played in portrait?</summary><p>Yes, it is a portrait game, made for a phone held upright, and it also plays on a computer.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

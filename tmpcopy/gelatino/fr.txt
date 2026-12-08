@@ -1,0 +1,28 @@
+==TITLE
+Gelatino - jeu d'arcade gratuit en ligne
+==DESC
+Pilotez une glace à l'eau sur une longue route brûlante, ramassez des glaçons pour rester gelé et évitez les soleils en colère qui veulent vous faire fondre. Un glissement, une partie, un score.
+==LEDE
+Pilotez une glace à l'eau sur une longue route brûlante, ramassez des glaçons pour rester gelé et évitez les soleils en colère qui veulent vous faire fondre. Un glissement, une partie, un score.
+==ALT
+gelatino
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Gelatino est un jeu d'arcade à un doigt : garder une glace à l'eau en vie sur une route brûlante. L'histoire de l'éditeur est que la glace fait le tour du monde pour distribuer de la fraîcheur, et que la chaleur de l'été fait tout pour l'en empêcher. La température ambiante suffit à l'user, donc tout le jeu consiste à rester au frais en continuant d'avancer.</p>
+<h2 class="sec">Comment on la dirige</h2>
+<p>En glissant. On appuie, on maintient, on déplace le curseur et la glace suit, avec un léger retard auquel il faut s'habituer. Sur un écran tactile, le même geste est un glissement du doigt. Elle interagit avec tout ce qu'elle touche : pas de bouton pour ramasser, on fonce dedans.</p>
+<h2 class="sec">La glace sauve, la chaleur ronge</h2>
+<p>Des glaçons apparaissent sur le trajet et rendent à la glace ce qu'elle a perdu ; des boules de chaleur qui ressemblent à des soleils en colère rebondissent et lui prennent beaucoup quand elles la touchent. Elle fond aussi lentement en permanence, donc rester immobile n'est pas une option. Quand elle a complètement fondu, la partie s'arrête et vous voyez jusqu'où vous êtes allé.</p>
+<h2 class="sec">Rester sur la route</h2>
+<p>Le conseil de l'éditeur mérite d'être répété : la glace répond un peu mollement, alors apprenez sa vitesse avant que la route se charge, restez à l'écart des rochers et des cactus sur les bords, et tenez le milieu, où vous avez de la place pour bouger des deux côtés.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>C'est un jeu en portrait, listé par l'éditeur pour ordinateur et mobile. Un doigt ou un bouton de souris suffit, et cette page le lance dans un cadre vertical : il tient sur un téléphone tenu droit.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Il n'y a pas de niveaux à débloquer ni d'histoire à suivre au-delà de la route : c'est une course au score, et le score est la distance parcourue avant de fondre. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 9 sur 174 votes.</p>
+==FAQ
+<details><summary>Comment diriger la glace ?</summary><p>Appuyez, maintenez et glissez : la glace suit le curseur. Sur un écran tactile, glissez le doigt de la même façon.</p></details>
+<details><summary>Que faut-il ramasser ?</summary><p>Les glaçons. Ils rendent à la glace ce qu'elle perd, puisqu'elle fond en permanence.</p></details>
+<details><summary>Que faut-il éviter ?</summary><p>Les boules de chaleur qui ressemblent à des soleils en colère, et les rochers et cactus au bord de la route.</p></details>
+<details><summary>Quand la partie s'arrête-t-elle ?</summary><p>Quand la glace a complètement fondu. Le score est la distance atteinte.</p></details>
+<details><summary>Le jeu est-il en portrait ?</summary><p>Oui, c'est un jeu en portrait prévu pour un téléphone tenu droit, et il se joue aussi sur ordinateur.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>

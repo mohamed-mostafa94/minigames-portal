@@ -3235,6 +3235,24 @@
     "ar": "Green Slaughter",
     "fr": "Green Slaughter"
    }
+  },
+  {
+   "slug": "gelatino",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Gelatino - free online popsicle arcade game",
+    "ar": "Gelatino - لعبة أركيد مجانية اونلاين",
+    "fr": "Gelatino - jeu d'arcade gratuit en ligne"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Gelatino",
+    "ar": "Gelatino",
+    "fr": "Gelatino"
+   }
   }
  ]
 }
