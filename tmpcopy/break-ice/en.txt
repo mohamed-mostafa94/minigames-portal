@@ -1,0 +1,27 @@
+==TITLE
+Break Ice - free online block breaker puzzle
+==DESC
+A wall of coloured ice, a limited number of hits, and one rule: two or more blocks of the same colour go together. Clear all ten levels without running out of hits.
+==LEDE
+A wall of coloured ice, a limited number of hits, and one rule: two or more blocks of the same colour go together. Clear all ten levels without running out of hits.
+==ALT
+break ice
+==ARTICLE
+<h2 class="sec">The idea</h2>
+<p>Break Ice is a block breaker set in the snow. Each level is a wall of colourful ice and you have a fixed number of hits to take the whole wall down. Click or tap two or more blocks of the same colour and they break; anything above falls into the gap and can join a group that was not connected before.</p>
+<h2 class="sec">Why you have to think first</h2>
+<p>The hits are the whole game: spend them badly and the wall wins. Because the ice falls and re-forms into new groups, the order you break things in matters more than the size of any single break. Bigger groups score more points, which is the tension: the big score now or the group you will need later.</p>
+<h2 class="sec">The controls</h2>
+<p>On a computer, the mouse breaks a group of matching ice, the arrow keys choose a block, Space breaks the chosen group, and R starts again from level one. On a phone you just tap a group, then tap Play or Next to begin a level or move on. This page runs it in a frame that suits the screen you are on.</p>
+<h2 class="sec">What the levels add</h2>
+<p>Later walls bring rocks and ice under white covers, so not every block is available from the start and some are not breakable at all. There are ten levels in total, and the publisher's own hint is to work at the bottom: breaking lower blocks brings matching colours together further up.</p>
+<h2 class="sec">Losing a level</h2>
+<p>If you run out of hits, Retry plays that level again with all of its hits restored, and your score goes back to what it was when the level began. So a bad wall costs you the attempt, not the run.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not a timed game and there is nothing to buy: hits, colours and ten walls. It runs in the browser with no install and no account. The publisher's page shows a rating of 6 from 7 votes.</p>
+==FAQ
+<details><summary>How do I break the ice?</summary><p>Click or tap a group of two or more blocks of the same colour. On a computer you can also pick a block with the arrow keys and press Space.</p></details>
+<details><summary>What happens when blocks break?</summary><p>The blocks above fall into the gap and can join another group, which is why the order matters.</p></details>
+<details><summary>How many levels are there?</summary><p>Ten. Later ones add rocks and ice under white covers.</p></details>
+<details><summary>What if I run out of hits?</summary><p>Retry plays the level again with all its hits, and your score returns to what it was when the level started.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

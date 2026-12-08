@@ -3271,6 +3271,24 @@
     "ar": "Seat the Guests",
     "fr": "Seat the Guests"
    }
+  },
+  {
+   "slug": "break-ice",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Break Ice - free online block breaker puzzle",
+    "ar": "Break Ice - لغز تكسير المكعبات المجاني",
+    "fr": "Break Ice - puzzle de blocs gratuit en ligne"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Break Ice",
+    "ar": "Break Ice",
+    "fr": "Break Ice"
+   }
   }
  ]
 }

@@ -1,0 +1,27 @@
+==TITLE
+Break Ice - puzzle de blocs gratuit en ligne
+==DESC
+Un mur de glace colorée, un nombre de coups limité et une règle : deux blocs ou plus de la même couleur partent ensemble. Terminez les dix niveaux sans manquer de coups.
+==LEDE
+Un mur de glace colorée, un nombre de coups limité et une règle : deux blocs ou plus de la même couleur partent ensemble. Terminez les dix niveaux sans manquer de coups.
+==ALT
+break ice
+==ARTICLE
+<h2 class="sec">L'idée</h2>
+<p>Break Ice est un casse-blocs dans la neige. Chaque niveau est un mur de glace colorée et vous disposez d'un nombre fixe de coups pour abattre tout le mur. Cliquez ou touchez deux blocs ou plus de la même couleur et ils cassent ; ce qui est au-dessus tombe dans le trou et peut rejoindre un groupe qui n'était pas connecté avant.</p>
+<h2 class="sec">Pourquoi il faut réfléchir d'abord</h2>
+<p>Les coups sont tout le jeu : mal dépensés, le mur gagne. Comme la glace tombe et reforme des groupes, l'ordre des cassures compte plus que la taille d'une cassure. Les gros groupes rapportent plus de points, et c'est là la tension : le gros score maintenant ou le groupe dont vous aurez besoin ensuite.</p>
+<h2 class="sec">Les contrôles</h2>
+<p>Sur ordinateur, la souris casse un groupe de glace identique, les flèches choisissent un bloc, Espace casse le groupe choisi et R repart du niveau un. Sur téléphone, on touche un groupe, puis Play ou Next pour commencer un niveau ou passer au suivant. Cette page le lance dans un cadre adapté à votre écran.</p>
+<h2 class="sec">Ce que les niveaux ajoutent</h2>
+<p>Les murs suivants apportent des rochers et de la glace sous des couvercles blancs : tout n'est pas disponible au départ et certains blocs ne se cassent pas. Il y a dix niveaux en tout, et le conseil de l'éditeur est de travailler par le bas, car casser les blocs inférieurs rapproche les couleurs identiques du haut.</p>
+<h2 class="sec">Perdre un niveau</h2>
+<p>Si les coups manquent, Retry rejoue ce niveau avec tous ses coups, et le score revient à ce qu'il était au début du niveau. Un mauvais mur coûte donc la tentative, pas la partie.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un jeu chronométré et il n'y a rien à acheter : des coups, des couleurs et dix murs. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 6 sur 7 votes.</p>
+==FAQ
+<details><summary>Comment casser la glace ?</summary><p>Cliquez ou touchez un groupe de deux blocs ou plus de la même couleur. Sur ordinateur, on peut aussi choisir un bloc aux flèches et appuyer sur Espace.</p></details>
+<details><summary>Que se passe-t-il quand des blocs cassent ?</summary><p>Ceux du dessus tombent dans le trou et peuvent rejoindre un autre groupe, d'où l'importance de l'ordre.</p></details>
+<details><summary>Combien de niveaux ?</summary><p>Dix. Les suivants ajoutent des rochers et de la glace sous des couvercles blancs.</p></details>
+<details><summary>Et si je manque de coups ?</summary><p>Retry rejoue le niveau avec tous ses coups, et le score revient à celui du début du niveau.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>
