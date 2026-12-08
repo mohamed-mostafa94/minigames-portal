@@ -566,7 +566,12 @@ def main():
         return 0
 
     for path, html in sorted(out.items()):
-        dst = ROOT / path.lstrip("/")
+        rel = path.lstrip("/")
+        if rel.endswith("/"):
+            # a page URL is a directory; without this the page is written as a
+            # file named after the slug and serves nothing
+            rel += "index.html"
+        dst = ROOT / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         dst.write_text(html, encoding="utf-8")
         print("wrote %-44s %6d bytes" % (path, len(html)))
