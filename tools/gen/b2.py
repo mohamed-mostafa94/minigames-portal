@@ -1158,10 +1158,13 @@ def main():
             build_all(lang)
         print("all games pages 3")
     if what in ("all", "cat"):
+        # every shelf that has a page is rebuilt, not only the ones the nav shows: a shelf
+        # under the eight-game gate keeps its page (game pages and the sitemap point at it)
+        # and must still carry its own title and canonical rather than the Arcade page's
         for lang in ("en", "ar", "fr"):
-            for cat in SHOWN:
+            for cat in CATS:
                 build_cat(lang, cat)
-        print("category pages 9")
+        print("category pages", 3 * len(CATS))
     if what in ("all", "404"):
         for lang in ("en", "ar", "fr"):
             build_404(lang)
