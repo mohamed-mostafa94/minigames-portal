@@ -37,6 +37,23 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "boxing-hero-punch-champions": dict(
+        title="Boxing Hero Punch Champions",
+        alt="boxing hero punch champions",
+        category=("Sports", "رياضة", "Sport"),
+        embed="https://play.gamepix.com/boxing-hero-punch-champions/embed?sid=99N79",
+        w=480, h=854,
+        poster=(480, 854),
+        fig=("Boxing Hero Punch Champions: a portrait title screen inside a boxing ring under arena lights, a silhouetted crowd behind the ropes, a language button and a sound button at the top, the words BOXING HERO in orange with PUNCH CHAMPIONS on a green plate below, red boxing gloves hanging on the right, a green play button on the canvas and the playtouch name at the bottom",
+             "بوكسينج هيرو بانش تشامبيونز: شاشة عنوان طولية داخل حلبة ملاكمة تحت أضواء الصالة، وجمهور ظلّي خلف الحبال، وزر لغة وزر صوت في الأعلى، وكلمتا BOXING HERO بالبرتقالي وتحتهما PUNCH CHAMPIONS على لوحة خضراء، وقفازا ملاكمة أحمران على اليمين، وزر تشغيل أخضر على أرضية الحلبة، واسم playtouch في الأسفل",
+             "Boxing Hero Punch Champions : un écran de titre vertical dans un ring de boxe sous les projecteurs, une foule en silhouette derrière les cordes, un bouton de langue et un bouton de son en haut, les mots BOXING HERO en orange avec PUNCH CHAMPIONS sur une plaque verte en dessous, des gants de boxe rouges suspendus à droite, un bouton de lecture vert sur le tapis et le nom playtouch en bas"),
+        genre_en="Sports",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
+        control2=("Click or tap the play button, then box", "انقر أو المس زر اللعب ثم ابدأ الملاكمة", "Cliquez ou touchez le bouton de lecture, puis boxez"),
+    ),
     "punch-boxing-for-dummy": dict(
         title="Punch Boxing for Dummy",
         alt="punch boxing for dummy",

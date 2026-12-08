@@ -47,3 +47,4 @@ subway-sprint-3d	pass	builder capture 12-08	plays in the frame at 620x1000 on tw
 mad-racing-hill-climb	pass	screenshot harness 12-08	gate ref-clicked, the game's own title screen with its play button rendered landscape at 1280x720
 boxing-stars	pass	builder play-check 12-08	Reached its own BOXING STARS title card with the PLAY button live; proof /downloads/cloud-browser-20261208-181647.png
 punch-boxing-for-dummy	pass	builder play-check 12-08	In-game on the first frame: Player and Dummy with health bars, DRAG TO MOVE cue, shop button; proof /downloads/cloud-browser-20261208-181731.png
+boxing-hero-punch-champions	pass	builder play-check 12-08	Reached its own BOXING HERO title screen with the play button at a portrait viewport; proof /downloads/cloud-browser-20261208-185858.png

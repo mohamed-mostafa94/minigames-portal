@@ -4,12 +4,12 @@
   "arcade": 26,
   "puzzle": 74,
   "racing": 8,
-  "sports": 16,
+  "sports": 17,
   "two-player": 2,
   "action": 17,
   "shooting": 6,
   "strategy": 2,
-  "all": 151
+  "all": 152
  },
  "games": [
   {
@@ -2730,6 +2730,24 @@
     "en": "Punch Boxing for Dummy",
     "ar": "Punch Boxing for Dummy",
     "fr": "Punch Boxing for Dummy"
+   }
+  },
+  {
+   "slug": "boxing-hero-punch-champions",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Boxing Hero Punch Champions – free online boxing game",
+    "ar": "Boxing Hero Punch Champions – لعبة ملاكمة مجانية اونلاين",
+    "fr": "Boxing Hero Punch Champions – jeu de boxe gratuit en ligne"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Boxing Hero Punch Champions",
+    "ar": "Boxing Hero Punch Champions",
+    "fr": "Boxing Hero Punch Champions"
    }
   }
  ]
