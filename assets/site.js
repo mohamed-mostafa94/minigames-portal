@@ -84,11 +84,14 @@
       overlayLayout(); deskAlign();
       requestFS(stage);
       if(landscapeGame()) lockOrient(true);
+      // before Play there is still a fullscreen to leave, so the exit control is there too
+      if(closeBtn) closeBtn.hidden=false;
       return;
     }
     var y=window.__expandScrollY, box=window.__expandBox, vp=window.__expandVP;
     window.__expandScrollY=undefined; window.__expandBox=undefined; window.__expandVP=undefined;
     document.body.classList.remove('expanded');
+    if(closeBtn && !document.body.classList.contains('playing')) closeBtn.hidden=true;
     paintExpand(false);
     exitFS(); lockOrient(false);
     if(typeof y==='number'){ window.scrollTo(0,y); }
