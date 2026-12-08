@@ -816,10 +816,10 @@ def build_home(lang):
         seq += [card(g, lang) for g in row]
         # The shelf holds boxing games and nothing else, so the catalogue must not carry on along the
         # same line: the first tile after it starts a new row. A short shelf is honest, padding it is not.
-        tail = [card(g, lang) for g in rest[len(lead):]]
-        if tail:
-            tail[0] = tail[0].replace('class="b2-c', 'class="b2-c b2-catstart', 1)
-        seq += tail
+        rest_cards = [card(g, lang) for g in rest[len(lead):]]
+        if rest_cards:
+            rest_cards[0] = rest_cards[0].replace('class="b2-c', 'class="b2-c b2-catstart', 1)
+        seq += rest_cards
     else:
         seq += [card(g, lang) for g in rest]
     out.append('<p class="b2-intro">%s</p>' % HOME_INTRO[lang])
