@@ -1,0 +1,28 @@
+==TITLE
+Squad Tower - free online tower climbing action game
+==DESC
+A level-by-level climbing game where you drag your hero across the tower to fight the squad waiting in each room, and every win adds a weapon or a skin to your kit.
+==LEDE
+A level-by-level climbing game where you drag your hero across the tower to fight the squad waiting in each room, and every win adds a weapon or a skin to your kit.
+==ALT
+squad tower
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Squad Tower mixes strategy with action: you climb a tower one level at a time, and every level is a small fight against the squad standing in it. The publisher's summary is that you use a simple drag-and-drop system to guide your hero, and that is the whole control scheme: point, drag, and your character goes there.</p>
+<h2 class="sec">Dragging instead of a joystick</h2>
+<p>There is no virtual stick and no arrow keys. You put a finger on the hero and drag, and he follows. It is a slower, more deliberate way to move than a twin-stick shooter, and it suits the game: the fights are short and the space is small, so a lot of the skill is choosing the angle you come in from rather than the speed you cross the room at.</p>
+<h2 class="sec">Levels, and what a level is</h2>
+<p>A level opens with your hero in one room and the enemy squad in another, health bars over both, and the fight starts as soon as you move. Clear it and the next level opens on the tower map; the map is a wall of locked doors that unlock one behind the other as you go up. There is no timer and no energy bar to wait on.</p>
+<h2 class="sec">Weapons, skins and the shop</h2>
+<p>Wins and pickups add weapons and character skins, and there is a shop where the coins you collect are spent. The publisher's hint is to upgrade equipment regularly, which is worth taking seriously: the later levels are not won by moving better, they are won by arriving with a better weapon than the squad in the room.</p>
+<h2 class="sec">On a phone or a computer</h2>
+<p>It is a landscape game and the publisher lists it for desktop, mobile and tablet. Because the whole control is a drag, the mouse and the finger do the same thing, so the page plays the same way on both. This page runs it in a landscape frame.</p>
+<h2 class="sec">What it is not</h2>
+<p>It is not an endless runner or a shooter with free aiming: you do not aim, you position. It runs in the browser with nothing to install. The publisher's page shows a rating of 8.6 from 1,820 votes.</p>
+==FAQ
+<details><summary>How do I move?</summary><p>Drag your hero with the mouse or a finger. He follows the drag; there are no keys and no joystick.</p></details>
+<details><summary>Do I aim at the enemies?</summary><p>No. You move and position your hero, and the fighting happens where you put him. The skill is the angle you come in from.</p></details>
+<details><summary>What do I earn?</summary><p>Weapons and character skins, plus coins that are spent in the shop.</p></details>
+<details><summary>Should I upgrade early?</summary><p>The publisher's own hint is to upgrade equipment regularly. The later levels are won with a better weapon more than with better movement.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is a landscape game and the drag works with a finger exactly as it does with a mouse.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

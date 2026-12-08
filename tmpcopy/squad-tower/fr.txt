@@ -1,0 +1,28 @@
+==TITLE
+Squad Tower - jeu d'escalade et de combat gratuit en ligne
+==DESC
+Un jeu d'escalade étage par étage : vous faites glisser votre héros dans la tour pour affronter l'escouade de chaque salle, et chaque victoire ajoute une arme ou une apparence à votre équipement.
+==LEDE
+Un jeu d'escalade étage par étage : vous faites glisser votre héros dans la tour pour affronter l'escouade de chaque salle, et chaque victoire ajoute une arme ou une apparence à votre équipement.
+==ALT
+squad tower
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Squad Tower mêle stratégie et action : vous montez une tour étage par étage, et chaque étage est un petit combat contre l'escouade qui s'y tient. Le résumé de l'éditeur est qu'un simple glisser-déposer guide votre héros, et c'est tout le contrôle : on désigne, on glisse, et le personnage y va.</p>
+<h2 class="sec">Glisser plutôt qu'un joystick</h2>
+<p>Pas de stick virtuel, pas de flèches. Vous posez le doigt sur le héros et vous glissez, il suit. C'est une façon de se déplacer plus lente et plus posée qu'un jeu à deux sticks, et cela convient au jeu : les combats sont courts et l'espace est petit, donc une bonne part de la compétence tient à l'angle par lequel on entre plutôt qu'à la vitesse de traversée.</p>
+<h2 class="sec">Les étages, et ce qu'est un étage</h2>
+<p>Un étage s'ouvre avec votre héros dans une pièce et l'escouade ennemie dans une autre, une barre de vie au-dessus de chacun, et le combat démarre dès que vous bougez. Une fois l'étage nettoyé, le suivant s'ouvre sur la carte de la tour : un mur de portes verrouillées qui s'ouvrent l'une après l'autre à mesure que vous montez. Pas de chrono, pas de barre d'énergie à attendre.</p>
+<h2 class="sec">Armes, apparences et boutique</h2>
+<p>Les victoires et les objets ramassés ajoutent des armes et des apparences, et une boutique dépense les pièces récoltées. L'astuce de l'éditeur est d'améliorer l'équipement régulièrement, et elle vaut la peine : les derniers étages ne se gagnent pas en se déplaçant mieux, mais en arrivant avec une meilleure arme que l'escouade de la salle.</p>
+<h2 class="sec">Sur téléphone ou sur ordinateur</h2>
+<p>C'est un jeu en paysage, listé par l'éditeur pour ordinateur, mobile et tablette. Comme tout le contrôle est un glissement, la souris et le doigt font la même chose ; cette page le lance dans un cadre horizontal sur les deux.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Ce n'est pas un coureur sans fin ni un jeu de tir en visée libre : on ne vise pas, on se place. Il tourne dans le navigateur, sans installation. La page de l'éditeur affiche une note de 8,6 sur 1 820 votes.</p>
+==FAQ
+<details><summary>Comment se déplace-t-on ?</summary><p>En faisant glisser le héros à la souris ou au doigt. Il suit le glissement ; pas de touches ni de joystick.</p></details>
+<details><summary>Est-ce qu'on vise les ennemis ?</summary><p>Non. On déplace et on place son héros, le combat se fait là où on le met. La compétence tient à l'angle d'approche.</p></details>
+<details><summary>Qu'est-ce qu'on gagne ?</summary><p>Des armes et des apparences, plus des pièces dépensées en boutique.</p></details>
+<details><summary>Faut-il améliorer tôt ?</summary><p>L'astuce de l'éditeur est d'améliorer l'équipement régulièrement : les derniers étages se gagnent avec une meilleure arme plus qu'avec un meilleur déplacement.</p></details>
+<details><summary>Ça marche sur téléphone ?</summary><p>Oui, le jeu est en paysage et le glissement au doigt fait exactement ce que fait la souris.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p></details>
