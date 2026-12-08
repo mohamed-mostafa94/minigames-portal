@@ -479,3 +479,6 @@ body.expanded .expand-btn{background:rgba(255,255,255,.14)}
 .article figure img{display:block;margin-left:auto;margin-right:auto}
 .stage-frame { container-type:inline-size; }
 @container (max-width:200px) { .poster .play-label { display:none !important; } }
+
+/* the rotate gate: Play waits on a phone held upright, and the cue the page already carries is the whole message */
+body.rot-gate .turn-cue { display:flex !important; align-items:center; justify-content:center; gap:8px; margin:0; padding:10px 12px; background:rgba(255,202,40,.12); border-bottom:1px solid rgba(255,202,40,.4); color:#ffd9a0; font-size:14px; font-weight:700; text-align:center; line-height:1.35; }

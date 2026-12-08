@@ -138,6 +138,24 @@
   if(expandBtn){ expandBtn.addEventListener('click', function(e){ e.stopPropagation(); setExpanded(!document.body.classList.contains('expanded')); }); }
   document.addEventListener('keydown', function(e){ if((e.key==='Escape'||e.key==='Esc') && document.body.classList.contains('expanded')){ e.preventDefault(); setExpanded(false); } });
   function start(){
+    // a landscape game on a phone held upright opens into a blank dark box, and the page already says
+    // to turn the phone. So Play keeps the poster and the cue, loads nothing, and starts on the turn.
+    if(document.documentElement.hasAttribute('data-rotgate') && isTouch && window.innerWidth<=window.innerHeight){
+      document.body.classList.add('rot-gate');
+      if(!window.__rotGateOn){
+        window.__rotGateOn=1;
+        var onTurn=function(){
+          if(window.innerWidth>window.innerHeight){
+            document.body.classList.remove('rot-gate');
+            window.__rotGateOn=0;
+            window.removeEventListener('resize', onTurn);
+            start();
+          }
+        };
+        window.addEventListener('resize', onTurn);
+      }
+      return;
+    }
     // a close schedules the frame to be blanked 30ms later; a tap inside that window used to set the
     // frame and then have it wiped back to about:blank, which is a player that never appears
     clearTimeout(blankT); blankT=0; clearTimeout(loadWatch); loadWatch=0;

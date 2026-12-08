@@ -50,34 +50,39 @@ else:
     "player state vars",
     )
 
-# 2. start() begins from a clean state and reloads a blank frame every time
-sub(
-    """  function start(){
-    if(!started){
-      // a game we have confirmed really needs landscape carries data-rot on <html>; only then does the
-      // player get the turn-your-phone hint, so a working game is never told its phone is the problem
-      var src=frame.dataset.src||'';
-      if(document.documentElement.hasAttribute('data-rot') && src.indexOf('/play-ext/')>-1 && src.indexOf('rot=')<0){
-        src+=(src.indexOf('?')>-1?'&':'?')+'rot=1'; }
-      frame.src=src; started=true; }""",
-    """  function start(){
-    // a close schedules the frame to be blanked 30ms later; a tap inside that window used to set the
-    // frame and then have it wiped back to about:blank, which is a player that never appears
-    clearTimeout(blankT); blankT=0; clearTimeout(loadWatch); loadWatch=0;
-    // a game we have confirmed really needs landscape carries data-rot on <html>; only then does the
-    // player get the turn-your-phone hint, so a working game is never told its phone is the problem
-    var src=frame.dataset.src||'';
-    if(document.documentElement.hasAttribute('data-rot') && src.indexOf('/play-ext/')>-1 && src.indexOf('rot=')<0){
-      src+=(src.indexOf('?')>-1?'&':'?')+'rot=1'; }
-    var cur=frame.getAttribute('src')||'';
-    if(!started || !cur || cur==='about:blank'){
-      fLoaded=false; frame.src=src; started=true;
-      // a frame that never loads is a stuck player, not a slow game: one retry, then leave it alone
-      loadWatch=setTimeout(function(){ loadWatch=0;
-        if(!fLoaded && document.body.classList.contains('playing')){ try{ frame.src=src; }catch(e0){} } }, 4000);
-    }""",
-    "start clears the blank timer and reloads a blank frame",
-)
+# 2. start() begins from a clean state and reloads a blank frame every time.
+# The installed shape is the signature; once it is there the step is done, whatever else
+# has since been added around it.
+if "clearTimeout(blankT); blankT=0; clearTimeout(loadWatch); loadWatch=0;" in s:
+    done.append("start clears the blank timer and reloads a blank frame (already)")
+else:
+    sub(
+        """  function start(){
+        if(!started){
+          // a game we have confirmed really needs landscape carries data-rot on <html>; only then does the
+          // player get the turn-your-phone hint, so a working game is never told its phone is the problem
+          var src=frame.dataset.src||'';
+          if(document.documentElement.hasAttribute('data-rot') && src.indexOf('/play-ext/')>-1 && src.indexOf('rot=')<0){
+            src+=(src.indexOf('?')>-1?'&':'?')+'rot=1'; }
+          frame.src=src; started=true; }""",
+        """  function start(){
+        // a close schedules the frame to be blanked 30ms later; a tap inside that window used to set the
+        // frame and then have it wiped back to about:blank, which is a player that never appears
+        clearTimeout(blankT); blankT=0; clearTimeout(loadWatch); loadWatch=0;
+        // a game we have confirmed really needs landscape carries data-rot on <html>; only then does the
+        // player get the turn-your-phone hint, so a working game is never told its phone is the problem
+        var src=frame.dataset.src||'';
+        if(document.documentElement.hasAttribute('data-rot') && src.indexOf('/play-ext/')>-1 && src.indexOf('rot=')<0){
+          src+=(src.indexOf('?')>-1?'&':'?')+'rot=1'; }
+        var cur=frame.getAttribute('src')||'';
+        if(!started || !cur || cur==='about:blank'){
+          fLoaded=false; frame.src=src; started=true;
+          // a frame that never loads is a stuck player, not a slow game: one retry, then leave it alone
+          loadWatch=setTimeout(function(){ loadWatch=0;
+            if(!fLoaded && document.body.classList.contains('playing')){ try{ frame.src=src; }catch(e0){} } }, 4000);
+        }""",
+        "start clears the blank timer and reloads a blank frame",
+    )
 
 # 3. one tap, one start, and a tap that cannot be swallowed
 sub(
