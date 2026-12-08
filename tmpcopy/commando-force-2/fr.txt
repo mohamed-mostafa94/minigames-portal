@@ -1,0 +1,28 @@
+==TITLE
+Commando Force 2 - FPS 3D gratuit dans le navigateur
+==DESC
+Un FPS dans le navigateur : des commandos contre des commandos, match par équipes ou chacun pour soi, une arme en main, une mini-carte et un chrono qui clôt la partie. Souris pour viser et tirer, WASD pour bouger.
+==LEDE
+Un FPS dans le navigateur : des commandos contre des commandos, match par équipes ou chacun pour soi, une arme en main, une mini-carte et un chrono qui clôt la partie. Souris pour viser et tirer, WASD pour bouger.
+==ALT
+commando force 2
+==ARTICLE
+<h2 class="sec">Comment démarrer</h2>
+<p>Appuyez sur un bouton du menu et déplacez la souris de quelques pixels avant de relâcher. Un clic parfaitement immobile ne fait rien ici : les boutons répondent à un appui qui bouge, pas à un tapotement. Une fois entré, tout se comporte normalement.</p>
+<h2 class="sec">Ce que c'est</h2>
+<p>Commando Force 2 est un FPS 3D qui tourne dans le navigateur. Vous êtes un commando en uniforme gris avec une arme, et les autres commandos ne sont pas vos amis. Choisissez un mode et la partie démarre : match par équipes ou chacun pour soi, dans une petite carte industrielle de caisses, de murets et de couloirs en béton.</p>
+<h2 class="sec">L'écran</h2>
+<p>Score, classement et chrono en haut, vie et armure en bas, munitions en bas à droite. Une mini-carte ronde en haut à gauche montre les couloirs et les marques rouges des ennemis proches. Quand le temps est écoulé, la partie se termine et le score reste affiché.</p>
+<h2 class="sec">Les contrôles</h2>
+<p>La souris vise, le bouton gauche tire et le droit donne une visée précise. WASD ou les flèches déplacent, la molette ou les touches numériques changent d'arme, R recharge, Espace saute et C s'accroupit. Il faut donc un clavier : c'est un jeu d'ordinateur, et la mise en page téléphone de cette page ne le portera pas.</p>
+<h2 class="sec">Entre deux parties</h2>
+<p>Le menu tient une bourse de pièces, une récompense quotidienne et des missions de saison avec des compteurs : tuer quarante ennemis, utiliser un lance-grenades trois fois, réclamer une récompense pour deux publicités. Un écran d'arsenal se cache derrière le bouton de gauche si vous voulez voir les armes avant de sauter dedans.</p>
+<h2 class="sec">Ce que ce n'est pas</h2>
+<p>Pas de campagne, pas de construction, pas de compte pour jouer. La page de l'éditeur affiche une note de 9 sur 315 votes, et le moteur est Unity.</p>
+==FAQ
+<details><summary>Pourquoi rien ne se passe quand je clique dans le menu ?</summary><p>Appuyez et déplacez la souris de deux pixels avant de relâcher. Les boutons demandent un appui qui bouge ; un clic immobile est ignoré.</p></details>
+<details><summary>Puis-je y jouer sur téléphone ?</summary><p>Mal. C'est un jeu clavier-souris : WASD pour bouger, souris pour viser, R pour recharger. Cette page lui donne un cadre horizontal et l'étagère des jeux d'ordinateur.</p></details>
+<details><summary>Quels modes ?</summary><p>Match par équipes et chacun pour soi.</p></details>
+<details><summary>Comment viser précisément ?</summary><p>Maintenez le bouton droit de la souris.</p></details>
+<details><summary>Comment finit une partie ?</summary><p>Quand le chrono en haut de l'écran arrive à zéro ; le score reste affiché.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>

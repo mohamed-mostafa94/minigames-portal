@@ -1,0 +1,28 @@
+==TITLE
+Commando Force 2 - free online 3D first-person shooter
+==DESC
+A browser FPS with commandos against commandos: team deathmatch or free for all, a rifle in your hands, a minimap, and a match clock that ends it. Mouse to look and fire, WASD to move.
+==LEDE
+A browser FPS with commandos against commandos: team deathmatch or free for all, a rifle in your hands, a minimap, and a match clock that ends it. Mouse to look and fire, WASD to move.
+==ALT
+commando force 2
+==ARTICLE
+<h2 class="sec">How to start it</h2>
+<p>Press on a menu button and move the mouse a few pixels before you let go. A dead-still click does nothing here: the buttons answer a press that moves, not a tap. Once you are in, everything behaves normally.</p>
+<h2 class="sec">What it is</h2>
+<p>Commando Force 2 is a 3D first-person shooter that runs in the browser. You are a commando in a grey uniform with a rifle, and the other commandos are not friendly. Pick a mode and the match starts: team deathmatch or free for all, in a small industrial map of crates, low walls and concrete corridors.</p>
+<h2 class="sec">The screen</h2>
+<p>Score, ranking and the match timer sit along the top, your health and armor along the bottom, ammo bottom right. A round minimap in the top left shows the corridors and the red marks of enemies nearby. When the clock runs out the match ends and the score stands.</p>
+<h2 class="sec">Controls</h2>
+<p>The mouse looks and aims, the left button fires and the right button gives you a precise aim. WASD or the arrow keys move, the mouse wheel or the number keys change weapons, R reloads, Space jumps and C crouches. That means a keyboard: this is a computer game, and the phone layout of this page will not carry it.</p>
+<h2 class="sec">Between matches</h2>
+<p>The menu keeps a purse of coins, a daily reward, and season missions with counters on them: kill forty enemies, use a grenade launcher three times, claim a reward for watching an ad twice. An arsenal screen sits behind the left button if you want to look at the weapons before you drop in.</p>
+<h2 class="sec">What it is not</h2>
+<p>No story campaign, no building, no account needed to play. The publisher's page shows a rating of 9 from 315 votes, and the engine is Unity.</p>
+==FAQ
+<details><summary>Why does nothing happen when I click the menu?</summary><p>Press and move the mouse a couple of pixels before releasing. The buttons need a press that moves; a completely still click is ignored.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>Not well. It is a keyboard and mouse shooter: WASD to move, mouse to aim, R to reload. This page gives it a landscape frame and the computer-games shelf.</p></details>
+<details><summary>What modes are there?</summary><p>Team deathmatch and free for all.</p></details>
+<details><summary>How do I aim precisely?</summary><p>Hold the right mouse button for a precise aim.</p></details>
+<details><summary>How does a match end?</summary><p>When the timer at the top of the screen runs out; the score stays on screen.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

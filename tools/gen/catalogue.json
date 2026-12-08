@@ -7,9 +7,9 @@
   "sports": 17,
   "two-player": 2,
   "action": 17,
-  "shooting": 6,
+  "shooting": 7,
   "strategy": 3,
-  "all": 153
+  "all": 154
  },
  "games": [
   {
@@ -3342,6 +3342,24 @@
     "en": "Space Tower Defense",
     "ar": "Space Tower Defense",
     "fr": "Space Tower Defense"
+   }
+  },
+  {
+   "slug": "commando-force-2",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Commando Force 2 - free online 3D first-person shooter",
+    "ar": "Commando Force 2 - لعبة تصويب ثلاثية الأبعاد مجانية في المتصفح",
+    "fr": "Commando Force 2 - FPS 3D gratuit dans le navigateur"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Commando Force 2",
+    "ar": "Commando Force 2",
+    "fr": "Commando Force 2"
    }
   }
  ]
