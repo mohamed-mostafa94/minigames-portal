@@ -51,7 +51,29 @@ try {
     await send('Page.navigate', { url: url + '?smoke=' + Date.now() });
     await sleep(2500);
     const clicked = await ev(`(function(){var a=[...document.querySelectorAll('a,button')].find(x=>/play/i.test(x.textContent||''));if(!a)return false;a.click();return true;})()`);
-    await sleep(6000);
+    // a frame with a src is not a running game: colony-flow loads 13.5 MB and only then draws.
+    // So wait for the picture to move. Two screenshots a few seconds apart, compared byte for
+    // byte, is the one signal that works across a cross-origin player we cannot read into.
+    await sleep(12000);
+    const a1 = await send('Page.captureScreenshot', { format: 'png', clip: { x: 0, y: 0, width: 390, height: 844, scale: 1 } });
+    await sleep(3500);
+    const a2 = await send('Page.captureScreenshot', { format: 'png', clip: { x: 0, y: 0, width: 390, height: 844, scale: 1 } });
+    let moved = !!(a1.result?.data && a2.result?.data && a1.result.data !== a2.result.data);
+    if (!moved) {
+      // GamePix and some GameMonetize players open on their own splash with their own Play
+      // button, which a visitor presses. Click the middle of the player the way they would,
+      // then look for movement again.
+      const box = JSON.parse(await ev(`(function(){var f=document.querySelector('iframe');if(!f)return '{}';var r=f.getBoundingClientRect();return JSON.stringify({x:Math.round(r.x+r.width/2),y:Math.round(r.y+r.height/2)});})()`) || '{}');
+      if (box.x) {
+        for (const type of ['mousePressed', 'mouseReleased'])
+          await send('Input.dispatchMouseEvent', { type, x: box.x, y: box.y, button: 'left', clickCount: 1 });
+        await sleep(6000);
+        const b1 = await send('Page.captureScreenshot', { format: 'png', clip: { x: 0, y: 0, width: 390, height: 844, scale: 1 } });
+        await sleep(3000);
+        const b2 = await send('Page.captureScreenshot', { format: 'png', clip: { x: 0, y: 0, width: 390, height: 844, scale: 1 } });
+        moved = !!(b1.result?.data && b2.result?.data && b1.result.data !== b2.result.data);
+      }
+    }
     const st = JSON.parse(await ev(`(function(){
       var f=document.querySelector('iframe');
       var out={hasFrame:!!f, src:f?(f.src||''):'', inner:null, err:null};
@@ -64,6 +86,7 @@ try {
     if (!clicked) fails.push(`${kind} ${url}: no Play control found to click`);
     else if (!st.hasFrame) fails.push(`${kind} ${url}: no player frame in the page`);
     else if (!realSrc) fails.push(`${kind} ${url}: no player (wrapper frame src="${st.inner || ''}", canvas=${!!st.canvas})`);
+    else if (!moved) fails.push(`${kind} ${url}: player present but the picture never moved in 15s, so it loaded and did not start`);
     else if (st.err && st.err !== 'gone' && st.err !== 'none') fails.push(`${kind} ${url}: wrapper loading overlay still up (display=${st.err})`);
     else if (exceptions.length) fails.push(`${kind} ${url}: exception on the page: ${exceptions[0]}`);
     else console.log(`ok  ${kind}  ${url}  player=${st.inner ? st.inner.slice(0, 60) : 'canvas'}`);
