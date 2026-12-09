@@ -8,16 +8,21 @@ A ruled notepad page with a board of coloured tiles under it. Slide the figures 
 geom-etrys
 ==ARTICLE
 <h2 class="sec">What it is</h2>
-<p>A match-three puzzle drawn as a notebook. The top half of the screen is a ruled page with a red board beside it, the bottom half is a grid of chunky coloured tiles, and a row of big round arrow buttons sits underneath.</p>
+<p>Geom-etrys is an arcade puzzle played on a drawing of a notebook page. The top half is a ruled sheet with a red board propped beside it, the bottom half is a grid of chunky square tiles, and a row of big round buttons runs along the foot of the screen. The aim the developer sets out is simple to say and hard to do: put three geometric shapes together, clear them off the board, and keep the score climbing.</p>
 <h2 class="sec">How it plays</h2>
-<p>Tiles stack up from the bottom of the grid. Move the figures with the arrow buttons and line three of the same up so they disappear off the board, then keep going as the pile grows. A score line runs under the grid and counts every clear.</p>
+<p>Shapes arrive from the bottom of the grid and stack upward. You move the piece with the arrow buttons and drop it into place, and the moment three of the same shape meet in a line they vanish together, the tiles above slide down and the score line under the grid counts the clear. The board is only so wide, so the pile grows while you look for the shape you need, and a stack that reaches the top ends the run. The developer calls it fast-paced, and it is: the thinking is quick pattern-spotting rather than long planning.</p>
+<h2 class="sec">Where the difficulty comes from</h2>
+<p>There is no timer on the page and nothing rushes you between moves, so the pressure comes from the stack itself. Every piece you park in the wrong column is a column you cannot use later, and the shapes you want often arrive after the ones you did not. Playing flat, keeping the top of the pile low and leaving a gap for the awkward shape is what keeps a run going, which is why the game rewards reflexes and logic at the same time rather than either alone.</p>
 <h2 class="sec">How it looks</h2>
-<p>Warm cardboard browns, a bright red board and tiles with cartoon faces on them. The whole game is drawn upright for a phone, and the buttons are fat enough to hit with a thumb.</p>
+<p>Warm cardboard browns, a bright red board and tiles with cartoon faces on them. The whole thing is drawn upright for a phone and the buttons are fat enough to hit with a thumb, so nothing on the screen is fiddly. The essential design the developer mentions is real: there is no scenery and no decoration between you and the grid.</p>
 <h2 class="sec">Good to know</h2>
-<p>Free in the browser, no install and no account. A tutorial button sits with the other round buttons at the bottom of the screen if you want the moves shown again.</p>
+<p>Free to play in the browser, with no install and no account. A tutorial button sits with the other round buttons at the bottom of the screen, and pressing it shows the moves again if you lose the thread. The game keeps a score rather than a saved board, so a run that goes wrong costs you the score and nothing else, and the developer's own target for you is beating your best.</p>
+<h2 class="sec">Reading the pile</h2>
+<p>A run is decided by what you leave behind rather than by what you clear. Shapes fall into the columns you put them in, so the useful habit is to keep the middle of the board low and leave one side free for the shape that never fits anywhere else. Before you press the button, look at the top two rows and find the pair you are closest to completing: clearing a line you can already see buys room for the next several pieces, while chasing a shape that has not arrived yet usually costs you the space you needed. When the pile is high, take the clear you can see rather than the one you would prefer, because the board does not slow down and the stack only grows.</p>
 ==FAQ
-<details><summary>What kind of game is it?</summary><p>A match-three block puzzle played on a notebook page.</p></details>
-<details><summary>How do I clear tiles?</summary><p>Line three of the same up together and they disappear from the board.</p></details>
-<details><summary>Is there a score?</summary><p>Yes, a score line sits under the grid and counts up as you clear.</p></details>
-<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
-<details><summary>Can I see the moves again?</summary><p>Yes, there is a tutorial button at the bottom of the screen.</p></details>
+<details><summary>What kind of game is Geom-etrys?</summary><p>An arcade puzzle: shapes stack up on a grid and you clear them by putting three of the same together.</p></details>
+<details><summary>How do I clear shapes off the board?</summary><p>Line three of the same shape up and they disappear together; the tiles above slide down and the score counts the clear.</p></details>
+<details><summary>Is there a score to beat?</summary><p>Yes. A score line runs under the grid and counts every clear, and the developer's aim for the player is beating your own high score.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. The game is drawn upright for a phone, and every move is on a button at the bottom of the screen.</p></details>
+<details><summary>Is there a tutorial if I forget the moves?</summary><p>Yes, a tutorial button sits with the other round buttons at the bottom of the screen and shows the moves again.</p></details>
+<details><summary>Who made Geom-etrys?</summary><p>Nocs Studio, the studio named on the game's own listing.</p></details>

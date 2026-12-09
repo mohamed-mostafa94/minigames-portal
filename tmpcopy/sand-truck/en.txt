@@ -8,15 +8,21 @@ A drawn funnel held shut by two pins, sand behind it and a truck waiting underne
 sand truck
 ==ARTICLE
 <h2 class="sec">What it is</h2>
-<p>A puzzle drawn in white line art on a flat pink screen: a funnel at the top, two pins holding its neck shut, and a dump truck parked at the bottom beside a traffic light. The level number sits in the top left corner and a menu button in the top right.</p>
+<p>Sand Truck is a logic puzzle about coloured sand and the pipes it travels through. Each level is a set of pipe mazes with pins holding sand back, and a row of trucks waiting for a colour. Your job is to let the right sand reach the right truck: the developer describes it as guiding vibrant sands through intricate pipe mazes, and that is exactly what the screen shows.</p>
 <h2 class="sec">How it plays</h2>
-<p>You pull the pins. Drag one out of the way and the sand runs down through the neck of the funnel towards the truck below, and when the truck has its load the light goes green and it drives off. The publisher's own description has thirty levels and different coloured sands that belong in different trucks, so the job is getting the right sand to the right one.</p>
+<p>You click a pin and the sand behind it starts to flow. Sand runs along the pipe to wherever the pipe leads, so the puzzle is decided before you click: which pin you pull, and in what order, is what sends a colour into a truck or into the wrong place. Warehouses on the board hold sand temporarily, which lets you park a colour you are not ready to deliver and pull it back out later. The trucks are the destination, and a truck only takes the colour it is waiting for.</p>
+<h2 class="sec">Where the difficulty comes from</h2>
+<p>The developer sets the game at thirty levels and says the complexity climbs as you go. Early boards have room to be careless; later ones do not, because a pipe you open feeds everything behind it and there is no undo. The advice on the game's own listing is worth taking literally: check the truck colours before you touch anything. Reading the board from the trucks backward, deciding what each colour needs and only then choosing a pin, is what keeps a level from ending in a jam.</p>
 <h2 class="sec">How it looks</h2>
-<p>Flat pink background, white outlines for the funnel and the pins, and a small grey dump truck with a traffic light beside it. There is nothing else on screen, and the whole board fits one upright phone.</p>
+<p>Bright sand in distinct colours against a clean board, pipes drawn as plain channels and trucks parked at the ends waiting for their colour. Because the colours are the whole puzzle, the design keeps them separate and easy to tell apart, and the board stays readable while several streams are running at once.</p>
 <h2 class="sec">Good to know</h2>
-<p>Free in the browser, no install and no account. The game never writes its controls on screen; it is played by dragging, which makes a phone the natural way to play it.</p>
+<p>Free in the browser, nothing to install and no account. The developer's hint about checking truck colours first is the single most useful thing to carry into a new level, and the warehouse is there for the moment a colour arrives before the truck that wants it: park it, clear the pipe, and bring it back when the truck is ready.</p>
+<h2 class="sec">Planning a level</h2>
+<p>The order of the pins matters more than the speed you click them. Read the board forward from each sand source rather than backward from the trucks: find the pipe a colour will travel along, see where it lands, and only then decide whether to open it. If two colours share a channel, the one that arrives first decides what the second one does, so the safe sequence is to send the colour whose truck is waiting, then the one you can park in a warehouse, then the rest. A level that looks blocked usually is not: there is a colour sitting in a pipe that has not been released yet, and clearing the path to it is the move.</p>
 ==FAQ
-<details><summary>What kind of game is it?</summary><p>A pin puzzle: pull the pins holding the funnel shut and the sand falls into the truck.</p></details>
-<details><summary>How many levels are there?</summary><p>Thirty, according to the publisher's description.</p></details>
-<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
-<details><summary>Does it work on a phone?</summary><p>Yes, it is drawn for a phone held upright and played by dragging.</p></details>
+<details><summary>What kind of puzzle is Sand Truck?</summary><p>A sand-routing puzzle: coloured sand runs through pipes and has to reach the truck waiting for that colour.</p></details>
+<details><summary>How do I move the sand?</summary><p>Click a pin and the sand behind it starts to flow along the pipe it feeds.</p></details>
+<details><summary>What are the warehouses for?</summary><p>Temporary storage. They hold a colour you are not ready to deliver so you can bring it back out later.</p></details>
+<details><summary>How many levels are there?</summary><p>Thirty, and the developer says each one gets harder than the last.</p></details>
+<details><summary>What is the most common mistake?</summary><p>Opening a pipe before checking which colours the trucks want. The listing's own hint is to check truck colours first.</p></details>
+<details><summary>Does a truck take any colour?</summary><p>No. A truck takes the colour it is waiting for, which is why matching sand to truck is the whole puzzle.</p></details>
