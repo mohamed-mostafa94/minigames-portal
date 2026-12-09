@@ -13,9 +13,10 @@
      the next page load, which is why the game came back at level 1 with 0 of 2,200 done.
      So the save is written twice: localStorage is the fast copy, IndexedDB is the durable one
      and the SDK never touches it. Boot reads both and keeps whichever is newer. */
-  var S = { coins: CFG.START_COINS, furthest: 1, stars: '', sound: true, haptics: true, lang: 'en', ts: 0 };
+  var S = { coins: CFG.START_COINS, furthest: 1, stars: '', sound: true, haptics: true, lang: 'en', ts: 0, session: null };
   function lsGet(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
   function lsSet(k, v) { try { localStorage.setItem(k, String(v)); } catch (e) {} }
+  function lsJSON(k) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
 
   var Save = (function () {
     var dbp = null;
@@ -63,6 +64,7 @@
     if (typeof rec.sound === 'boolean') S.sound = rec.sound;
     if (typeof rec.haptics === 'boolean') S.haptics = rec.haptics;
     if (typeof rec.lang === 'string') S.lang = rec.lang;
+    S.session = (rec.session && typeof rec.session === 'object') ? rec.session : null;
     S.ts = parseInt(rec.ts, 10) || 0;
   }
   function loadSave() {
@@ -73,16 +75,31 @@
       sound: lsGet('am.sound', '1') === '1',
       haptics: lsGet('am.haptics', '1') === '1',
       lang: lsGet('am.lang', ''),
+      session: lsJSON('am.session'),
       ts: lsGet('am.ts', 0)
     });
   }
   function save() {
     S.ts = Date.now();
-    var rec = { coins: S.coins, furthest: S.furthest, stars: S.stars, sound: S.sound, haptics: S.haptics, lang: S.lang, ts: S.ts };
+    var rec = { coins: S.coins, furthest: S.furthest, stars: S.stars, sound: S.sound, haptics: S.haptics, lang: S.lang, session: S.session || null, ts: S.ts };
     lsSet('am.coins', rec.coins); lsSet('am.furthest', rec.furthest); lsSet('am.stars', rec.stars);
     lsSet('am.sound', rec.sound ? '1' : '0'); lsSet('am.haptics', rec.haptics ? '1' : '0'); lsSet('am.lang', rec.lang);
     lsSet('am.ts', rec.ts);
+    lsSet('am.session', rec.session ? JSON.stringify(rec.session) : '');
     Save.write(rec);
+  }
+  /* A level in progress is worth keeping too: a phone reloads a backgrounded page and the player
+     should not lose the arrows he has already cleared. The record holds the level, which arrows
+     are gone, the moves left on a move-limited board and the mistakes so far, and it is rewritten
+     on every cleared arrow. It is dropped the moment the level ends, so a win, a loss or a restart
+     never resumes into a finished or failed board. */
+  function recordSession() {
+    if (!G || G.won || G.failed) return;
+    var removed = [];
+    for (var i = 0; i < G.board.alive.length; i++) if (!G.board.alive[i]) removed.push(i);
+    if (!removed.length || removed.length >= G.level.paths.length) { S.session = null; save(); return; }
+    S.session = { id: G.id, removed: removed, movesLeft: G.movesLeft, mistakes: G.mistakes, ts: Date.now() };
+    save();
   }
   /* The durable copy wins only when it is newer than the localStorage copy, so a save made a
      moment ago in this session is never rolled back by a stale record. */
@@ -525,6 +542,16 @@
       lastBlocker: -1, reward: 0, stars: 0, doubled: false, adShown: false
     };
     refreshFog();
+    var sess = S.session;
+    if (sess && parseInt(sess.id, 10) === id && sess.removed && sess.removed.length && sess.removed.length < level.paths.length) {
+      for (var si = 0; si < sess.removed.length; si++) {
+        var sp = parseInt(sess.removed[si], 10);
+        if (sp >= 0 && sp < level.paths.length && G.board.alive[sp]) G.board.remove(sp);
+      }
+      if (typeof sess.mistakes === 'number') { G.mistakes = sess.mistakes; G.lives = Math.max(1, CFG.LIVES - sess.mistakes); }
+      if (level.twist === 1 && typeof sess.movesLeft === 'number') G.movesLeft = Math.max(0, sess.movesLeft);
+      refreshFog();
+    }
     view.zoom = 1; view.panX = 0; view.panY = 0;
     setBackdrop(id);
     closeSheet(); clearTimeout(winTimer);
@@ -566,6 +593,7 @@
       refreshFog();
       Sfx.play('move'); buzz(8);
       useMove();
+      recordSession();
     } else {
       G.shaking.set(p, performance.now());
       G.lastBlocker = G.board.blocker(p);
@@ -615,6 +643,7 @@
     S.coins += coins; G.reward = coins;
     setStars(G.id, G.stars);
     if (G.id + 1 > S.furthest) S.furthest = Math.min(G.id + 1, Store.count);
+    S.session = null;
     save();
     Sfx.play('win');
     GPX.happy('level_complete');
@@ -624,6 +653,7 @@
   function fail(reason) {
     if (!G || G.won || G.failed) return;
     G.failed = true; G.failReason = reason;
+    S.session = null; save();
     GPX.sad(reason === 0 ? 'game_over' : 'level_failed');
     setTimeout(showFail, 420);
   }
@@ -844,7 +874,7 @@
   $('#lv-next').onclick = function () { page = page + 1; renderLevels(); };
   $('#t-hint').onclick = doHint;
   $('#t-grid').onclick = doGrid;
-  $('#t-restart').onclick = function () { if (G) startLevel(G.id); };
+  $('#t-restart').onclick = function () { if (G) { S.session = null; save(); startLevel(G.id); } };
   $('#g-back').onclick = function () {
     if (!G) { show('home'); return; }
     if (G.won || G.failed) { closeSheet(); show('home'); return; }
