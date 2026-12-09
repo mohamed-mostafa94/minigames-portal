@@ -1,9 +1,9 @@
-"""The Arabic h1 leads with an Arabic term and carries the English name in brackets.
+"""The Arabic h1 leads with an Arabic term and carries the English name after a dash.
 
 176 of the Arabic pages had an h1 that opened with the English name only ("Gold Mine عبر الإنترنت
 – العب مجاناً وبدون تحميل"), which gives an Arabic reader no Arabic term and gives the page no
-Arabic phrase to rank for. The owner's rule is Arabic term first, the English name in brackets,
-then the rest of the line. Descriptors come from two tables: ar_titles.json (its text before the
+Arabic phrase to rank for. The owner's rule is Arabic term first, the English name after a dash,
+then the rest of the line (he chose the dash over brackets on 9 Dec). Descriptors come from two tables: ar_titles.json (its text before the
 dash) for the pages that have one, and ar_h1.json for the rest.
 """
 import json
@@ -37,12 +37,12 @@ def main():
             raise SystemExit("%s: no h1" % slug)
         text = re.sub("<[^>]+>", "", m.group(2)).strip()
         en = NAME[slug]
-        if AR.match(text) and ("(%s)" % en) in text:
-            continue  # already the bracket form
+        if AR.match(text) and ("\u2014 %s " % en) in text:
+            continue  # already the dash form
         mm = re.match(r"^(.*?)\s*عبر الإنترنت(.*)$", text, re.S)
         if not mm:
             raise SystemExit("%s: h1 has no عبر الإنترنت tail: %r" % (slug, text[:60]))
-        new = "%s (%s) عبر الإنترنت%s" % (desc, en, mm.group(2))
+        new = "%s \u2014 %s عبر الإنترنت%s" % (desc, en, mm.group(2))
         s = s[:m.start(2)] + new + s[m.end(2):]
         if s != old:
             p.write_text(s, encoding="utf-8")

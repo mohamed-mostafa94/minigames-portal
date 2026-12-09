@@ -1,9 +1,9 @@
-"""Every Arabic h1 carries the English name once, in brackets, after the Arabic term.
+"""Every Arabic h1 carries the English name once, after a dash, behind the Arabic term.
 
 The owner's rule is that the term Arabic speakers search leads, and the standing rule is that the
 game's own name is on the page. Where a page was re-led into Arabic only, both have to fit, so the
-English name goes in brackets right after the Arabic term: "لعبة كرة السلة (Basketball Stars) عبر
-الإنترنت – ...". That is how people type it anyway.
+English name goes after a dash behind the Arabic term: "لعبة كرة السلة — Basketball Stars عبر
+الإنترنت – ...". The dash is what the owner picked over brackets on 9 Dec.
 
 Only h1s that carry no Latin name are touched, so an h1 that already names the game is left alone.
 """
@@ -37,14 +37,14 @@ def main():
             continue
         for marker in BEFORE:
             if marker in h1:
-                new = h1.replace(marker, " (%s)%s" % (html.escape(en, quote=False), marker), 1)
+                new = h1.replace(marker, " \u2014 %s%s" % (html.escape(en, quote=False), marker), 1)
                 break
         else:
-            new = h1.rstrip() + " (%s)" % html.escape(en, quote=False)
+            new = h1.rstrip() + " \u2014 %s" % html.escape(en, quote=False)
         s = s[:m.start(2)] + new + s[m.end(2):]
         p.write_text(s, encoding="utf-8")
         changed += 1
-    print("ar h1 brackets: %d pages" % changed)
+    print("ar h1 dash: %d pages" % changed)
 
 
 if __name__ == "__main__":
