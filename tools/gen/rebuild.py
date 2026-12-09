@@ -82,6 +82,8 @@ STEPS = [
     "fix_content_leaks.py",
     # The reviewed content batches, applied as exact strings on every build.
     "apply_content_batches.py",
+    "apply_recut.py",
+    "regen_faq_ld.py",
     "fix_ar_titles.py",
     "fix_ar_casing.py",
     "fix_ar_h1_brackets.py",

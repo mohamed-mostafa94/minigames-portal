@@ -1,0 +1,23 @@
+slug,lang,block,old,new
+2048,en,li,Use the arrow keys to slide all tiles in one direction.,The publisher lists the arrow keys: each one slides every tile in that direction.
+2048,en,li,Swipe on the screen in the direction you want the tiles to move.,The publisher lists a swipe in the direction you want the tiles to move.
+tic-tac-toe-mania,en,li,Click or tap the screen to play. Follow the on-screen prompts.,The publisher lists a click or a tap as the only control.
+tic-tac-toe-mania,en,h3,On mobile,DELETE
+tic-tac-toe-mania,en,li,Touch screens work the same way: tap with your finger.,DELETE
+ball-sort-puzzle-game,en,h2,On a phone and on a desktop,The frame
+ball-sort-puzzle-game,en,p,"The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait. On a phone the tubes fill the middle of the screen and a tube is tapped with a thumb. On a desktop it sits in a tall column and a tube is clicked.","The publisher lists it for desktop, mobile and tablet, and it is drawn portrait. The tubes fill the middle of the frame and a tube is selected with a tap or a click."
+basketball-stars,en,li,"Use the arrow keys to move, and the Z key for a special move.",The publisher lists the arrow keys to move and the Z key for a special move.
+basketball-stars,en,li,"On a phone or tablet, use the on-screen controls the game shows.",The publisher lists the on-screen controls the game shows on mobile.
+beach-bowling-3d,en,h2,"One phone, two players","One screen, two players"
+beach-bowling-3d,en,p,"Two-player mode is built for a phone lying flat between two people. Each player takes a row on the scoreboard and three frames, and the game hands the lane back and forth, so nobody has to remember whose turn it is. The lane stays where the last ball left it, which means the second player sees exactly the pin count the first one left behind rather than a fresh rack.","Two-player mode is built for two people sharing one screen. Each player takes a row on the scoreboard and three frames, and the game hands the lane back and forth, so nobody has to remember whose turn it is. The lane stays where the last ball left it, which means the second player sees exactly the pin count the first one left behind rather than a fresh rack."
+blocks,en,li,Drag a piece with the mouse from below the grid and drop it where you want it.,The publisher lists dragging a piece from below the grid and dropping it where you want it.
+blocks,en,li,Drag a piece with your finger from the bottom onto the grid.,The publisher lists the same drag with a finger.
+bouncy-dunk,en,li,Click or tap the screen to play. Follow the on-screen prompts.,The publisher lists a click or a tap as the only control.
+bouncy-dunk,en,h3,On mobile,DELETE
+bouncy-dunk,en,li,Touch screens work the same way: tap with your finger.,DELETE
+breakit,en,h2,Playing it on a phone,The portrait frame
+breakit,en,p,"At phone width the board fills a portrait screen with the score at the top and the paddle at the bottom, and nothing sits over the play area. The menu button in the top right corner is the only thing near the action, and it is small and out of the way.","In a portrait frame the board fills the screen with the score at the top and the paddle at the bottom, and nothing sits over the play area. The menu button in the top right corner is the only thing near the action, and it is small and out of the way."
+bricks-breaker-deluxe,en,h2,On a phone and on a desktop,The frame
+bricks-breaker-deluxe,en,p,"The frame is portrait, so a phone holds it upright with the paddle at the bottom and the HUD across the top, which puts the pause button under a thumb and the board in the middle of your view.","The frame is portrait, with the paddle at the bottom and the HUD across the top, which puts the pause button at one edge and the board in the middle of your view."
+buba-jumpe,en,h2,On a phone and on a desktop,The frame
+buba-jumpe,en,p,"In portrait on a phone the screen is almost all sky and ledges, which suits a game about vertical progress: there is room above Buba to see what is coming and room below to see what he is leaving. A tap anywhere does the same thing, so the game can be played with one thumb and without looking at a button.","In portrait the screen is almost all sky and ledges, which suits a game about vertical progress: there is room above Buba to see what is coming and room below to see what he is leaving. A tap anywhere does the same thing, so the game needs no button to look at."
