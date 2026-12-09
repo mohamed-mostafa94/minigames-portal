@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
-"""Point every page's share tags at its 1200x630 card.
+"""Point every game page's share tags at its 1200x630 card.
 
-A game page gets its own card from assets/og/<slug>.jpg; every other page gets
-assets/og/default.jpg. The card URL, its declared size and its alt text are set
-here, and the twitter image follows the same card, so a timeline never has to
-guess the shape of the image it is about to draw.
+A game page gets its own card from assets/og/<slug>.jpg, in all three
+languages; a game with no card yet falls back to assets/og/default.jpg, which
+is the same 1200x630 shape, so a timeline never has to guess the size of the
+image it is about to draw. The card URL, its declared size and its alt text are
+set here, and the twitter image follows the same card.
 
-    python3 tools/gen/og_cards.py            # every tracked page
-    python3 tools/gen/og_cards.py --check    # report only
+The run ends by asserting its own result: every game page in en, ar and fr
+must carry an assets/og card, og:image:width/height and twitter:image, or the
+build fails here instead of shipping a half-converted set.
+
+    python3 tools/gen/og_cards.py            # game pages, then assert
+    python3 tools/gen/og_cards.py --check    # report only, no writes
 """
 import argparse
 import pathlib
@@ -55,26 +60,74 @@ def fix(s, path):
     return s
 
 
+def game_pages():
+    out = []
+    for pre in ("", "ar/", "fr/"):
+        for d in sorted((ROOT / pre / "game").glob("*/")):
+            f = d / "index.html"
+            if f.exists():
+                out.append(str(f.relative_to(ROOT)))
+    return out
+
+
+REQ = [
+    ('property', 'og:image', None),
+    ('property', 'og:image:width', str(W)),
+    ('property', 'og:image:height', str(H)),
+    ('name', 'twitter:image', None),
+]
+
+
+def audit(files):
+    bad = []
+    for f in files:
+        s = (ROOT / f).read_text(encoding="utf-8")
+        for attr, key, want in REQ:
+            m = re.search(r'<meta %s="%s" content="([^"]*)">' % (attr, re.escape(key)), s)
+            if not m:
+                bad.append((f, key, "missing"))
+                continue
+            got = m.group(1)
+            if want and got != want:
+                bad.append((f, key, got))
+            if key == "og:image" and "/assets/og/" not in got:
+                bad.append((f, key, got))
+    return bad
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
-    files = subprocess.run(["git", "ls-files", "*.html"], cwd=str(ROOT),
-                           capture_output=True, text=True, check=True).stdout.split()
+    files = game_pages()
     changed = 0
     cards = 0
+    fell_back = []
     for f in files:
         p = ROOT / f
         s = p.read_text(encoding="utf-8")
         new = fix(s, f)
-        if card_for(f) != "assets/og/default.jpg":
+        if card_for(f) == "assets/og/default.jpg":
+            fell_back.append(f)
+        else:
             cards += 1
         if new != s:
             changed += 1
             if not a.check:
                 p.write_text(new, encoding="utf-8")
-    print("pages %d, game cards %d, default %d, changed %d"
-          % (len(files), cards, len(files) - cards, changed))
+    print("game pages %d, own card %d, default card %d, changed %d"
+          % (len(files), cards, len(fell_back), changed))
+    if fell_back:
+        slugs = sorted({f.split("/")[-2] for f in fell_back})
+        print("no card yet (%d): %s" % (len(slugs), " ".join(slugs)))
+    if a.check:
+        return
+    bad = audit(files)
+    if bad:
+        for f, key, got in bad[:20]:
+            print("BAD %s %s=%s" % (f, key, got))
+        raise SystemExit("og_cards: %d share-tag problems after the pass" % len(bad))
+    print("assert ok: every game page carries a 1200x630 og card, width, height and twitter:image")
 
 
 if __name__ == "__main__":

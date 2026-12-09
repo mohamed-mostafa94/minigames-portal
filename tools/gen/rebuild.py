@@ -43,6 +43,10 @@ STEPS = [
     "fix_controls_copy.py",
     "fix_player_controls.py",
     "prefetch_engine.py",
+    # Share cards last of the page rewrites: it points every game page's og:image at its
+    # 1200x630 card and asserts the set is complete, so a build that leaves a page on a raw
+    # screenshot fails here rather than shipping.
+    "og_cards.py",
     # Last, because it names the script bundle after its own content: it must see the final
     # assets/site.js that the steps above patch.
     "version_assets.py",
@@ -83,6 +87,8 @@ STEPS = [
     # pages whose section is unpublished point at the games list, not at the dead section
     "fix_unpublished_cat_links.py",
     "guard_cards.py",
+    # Last of all, after every page-rewriting step: a game page that lost its share card stops the build.
+    "check_og.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
