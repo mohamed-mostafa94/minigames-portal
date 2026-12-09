@@ -1,0 +1,98 @@
+[
+ {
+  "slug": "punch-master",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is not a touch game, and it is not a two-player game here: you fight the computer, one opponent at a time. The publisher also ships it as an Android app, but what this page opens is the browser version, on a computer, with a mouse.</p>",
+  "new_text": "<p>It is not a touch game, and it is not a two-player game here: you fight the computer, one opponent at a time. The publisher also ships it as an Android app, but what this page opens is the browser version, on a computer, with a mouse.</p>\n<h2 class=\"sec\">Two sets of dates on the record</h2>\n<p>The publisher's page carries two different histories of this game. The panel at the top gives 5 May 2025 as the release and 4 June 2026 as the last update. The FAQ further down the same page says it was released on 20 April 2021 and last updated on 8 January 2025. The two pairs are four years apart, and nothing on the record says which one belongs to the build in this frame, so this page gives both rather than picking one.</p>",
+  "note": "new section added after the closing paragraph; p-only 482 -> 565, prose 554 -> 637"
+ },
+ {
+  "slug": "punch-master",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Ce n'est pas un jeu tactile, et ce n'est pas un jeu à deux ici : vous affrontez l'ordinateur, un adversaire à la fois. L'éditeur le distribue aussi en application Android, mais ce que cette page ouvre, c'est la version navigateur, sur un ordinateur, à la souris.</p>",
+  "new_text": "<p>Ce n'est pas un jeu tactile, et ce n'est pas un jeu à deux ici : vous affrontez l'ordinateur, un adversaire à la fois. L'éditeur le distribue aussi en application Android, mais ce que cette page ouvre, c'est la version navigateur, sur un ordinateur, à la souris.</p>\n<h2 class=\"sec\">Deux histoires de dates sur la fiche</h2>\n<p>La fiche de l'éditeur affiche une note de 7,4 sur 22 votes, et elle porte deux histoires différentes du jeu. Le panneau en haut donne le 5 mai 2025 comme sortie et le 4 juin 2026 comme dernière mise à jour. La FAQ plus bas sur la même page annonce une sortie le 20 avril 2021 et une dernière mise à jour le 8 janvier 2025. Les deux paires sont séparées de quatre ans, et rien dans la fiche ne dit laquelle correspond à la version de ce cadre, donc cette page donne les deux.</p>",
+  "note": "new section added after the closing paragraph; p-only 479 -> 574, prose 560 -> 655"
+ },
+ {
+  "slug": "punch-master",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>تقييم الناشر 7.4 من 22 صوتاً، والمحرك Unity بتقنية WebGL، والناشر TapNation، وصدرت في أبريل 2021 وآخر تحديث لها في يناير 2025، ولغتها الإنجليزية وحدها، ومنصّتها المتصفّح على الحاسوب. وهذه الأرقام تفسّر شيئين في الصفحة: قلّة المصوّتين تعني أن التقييم لا يحمل وزناً كبيراً، وتاريخ التحديث يعني أن اللعبة ما زالت تُصان.</p>",
+  "new_text": "<p>تقييم الناشر 7.4 من 22 صوتاً، والمحرك Unity بتقنية WebGL، والناشر TapNation، وصدرت في أبريل 2021 وآخر تحديث لها في يناير 2025، ولغتها الإنجليزية وحدها، ومنصّتها المتصفّح على الحاسوب. وهذه الأرقام تفسّر شيئين في الصفحة: قلّة المصوّتين تعني أن التقييم لا يحمل وزناً كبيراً، وتاريخ التحديث يعني أن اللعبة ما زالت تُصان.</p>\n<h2 class=\"sec\">تاريخان على السجل</h2>\n<p>وفي أعلى صفحة الناشر لوحة تعطي تاريخين آخرين: صدور في 5 مايو 2025 وتحديث في 4 يونيو 2026. وبينهما وبين ما في الأسئلة الشائعة أربع سنوات، ولا شيء في الصفحة يقول أيّهما يخصّ النسخة التي تُفتح هنا، فتُذكر المجموعتان معاً.</p>",
+  "note": "new section added after the closing paragraph; p-only 482 -> 522, prose 517 -> 557"
+ },
+ {
+  "slug": "tiny-tomb",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>Because a keyboard is required, the site records the device as a computer rather than a phone or a tablet. A mouse was not tried, so the page does not claim one.</p>",
+  "new_text": "<p>Because a keyboard is required, the site records the device as a computer rather than a phone or a tablet. A mouse was not tried, so the page does not claim one.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is rated 8 from 2,130 votes. It is built in Unity and runs as WebGL in a browser, on desktop and mobile, in portrait, released on 21 July 2020 and last updated on 27 May 2026, which is five years and ten months between the two. The developer named there is Mindsense Games, and the publisher lists nine languages for the game's own text: English, Spanish, French, Portuguese, German, Japanese, Chinese, Turkish and Russian.</p>",
+  "note": "new section added after the closing paragraph; p-only 488 -> 568, prose 562 -> 642"
+ },
+ {
+  "slug": "tiny-tomb",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>يقول الناشر إن المنقّب مكلّف بمهام لجهة غامضة تدور حول الجمع والتدمير والصيد، وإن الركل هو وسيلته: يدفع الشيء بجسده فيكسر الأواني ويهزم الأعداء. ويضيف أن الأعداء لا يهاجمونه إن لم يكن في مجال بصرهم، وأن الأدوات تُلتقط من المنصّات أو تُشترى في المتاجر، بعضها يمنحه عبور الفراغات وبعضها يعمل وحده.</p>",
+  "new_text": "<p>يقول الناشر إن المنقّب مكلّف بمهام لجهة غامضة تدور حول الجمع والتدمير والصيد، وإن الركل هو وسيلته: يدفع الشيء بجسده فيكسر الأواني ويهزم الأعداء. ويضيف أن الأعداء لا يهاجمونه إن لم يكن في مجال بصرهم، وأن الأدوات تُلتقط من المنصّات أو تُشترى في المتاجر، بعضها يمنحه عبور الفراغات وبعضها يعمل وحده.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>وعلى صفحة الناشر تقييم 8 من 2,130 صوتاً. واللعبة مبنية على Unity وتعمل بتقنية WebGL في المتصفّح، على الحاسوب والهاتف، بإطار طولي، صدرت في 21 يوليو 2020 وآخر تحديث في 27 مايو 2026، أي خمس سنوات وعشرة أشهر بين التاريخين. والمطوّر المذكور هناك Mindsense Games، ويذكر الناشر تسع لغات لنصّ اللعبة: الإنجليزية والإسبانية والفرنسية والبرتغالية والألمانية واليابانية والصينية والتركية والروسية.</p>",
+  "note": "new section added after the closing paragraph; p-only 381 -> 441, prose 436 -> 496"
+ },
+ {
+  "slug": "tiny-tomb",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Parce qu'un clavier est nécessaire, le site indique l'appareil comme ordinateur et non téléphone ou tablette. La souris n'a pas été essayée, donc la page n'en revendique pas.</p>",
+  "new_text": "<p>Parce qu'un clavier est nécessaire, le site indique l'appareil comme ordinateur et non téléphone ou tablette. La souris n'a pas été essayée, donc la page n'en revendique pas.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la fiche de l'éditeur, le jeu est noté 8 sur 2 130 votes. Il est fait sous Unity et tourne en WebGL dans un navigateur, sur ordinateur et mobile, en portrait, sorti le 21 juillet 2020 et mis à jour le 27 mai 2026, soit cinq ans et dix mois entre les deux. Le développeur nommé est Mindsense Games, et l'éditeur liste neuf langues pour le texte du jeu : anglais, espagnol, français, portugais, allemand, japonais, chinois, turc et russe.</p>",
+  "note": "new section added after the closing paragraph; p-only 484 -> 564, prose 566 -> 646"
+ },
+ {
+  "slug": "jelly-mash",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It gives no level count, no move limit, no timer and no scoring formula. It does not say whether a level can be failed, or what happens when no clusters are available. It does not describe the jellies themselves beyond their brightness. What the page does establish: shifting, clusters, combos, points, bonuses for bigger matches, and a difficulty that comes from the puzzles rather than from a clock.</p>",
+  "new_text": "<h2 class=\"sec\">Lines in the description</h2>\n<p>The description uses two words for what a good move does: it says you match jellies to create combos and clear lines, and the how-to-play says you form clusters. A cluster is the connected group of one colour. A line is not explained anywhere on the record, and the frame shows no row marker and no line counter, so this page records the word and claims no line rule for it.</p>\n<p>It gives no level count, no move limit, no timer and no scoring formula. It does not say whether a level can be failed, or what happens when no clusters are available. It does not describe the jellies themselves beyond their brightness. What the page does establish: shifting, clusters, combos, points, bonuses for bigger matches, and a difficulty that comes from the puzzles rather than from a clock.</p>",
+  "note": "new section inserted before the closing numbers paragraph; p-only 538 -> 609, prose 601 -> 672"
+ },
+ {
+  "slug": "jelly-mash",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>لا يعطي عدداً للمراحل ولا حدّاً للحركات ولا مؤقتاً ولا معادلة نقاط. ولا يقول إن كانت المرحلة يمكن أن تفشل، ولا ماذا يحدث حين لا تبقى كتل متاحة. ولا يصف الهلامات بأكثر من إشراقها. والذي تثبته الصفحة: إزاحة، وكتل، ومجموعات، ونقاط، ومكافآت للمطابقات الأكبر، وصعوبة تأتي من الألغاز لا من ساعة.</p>",
+  "new_text": "<h2 class=\"sec\">الصفوف في الوصف</h2>\n<p>يستخدم الوصف كلمتين لما تفعله الحركة الجيدة: يقول إنك تطابق الهلام لتصنع كومبو وتزيل صفوفاً، ويقول دليل اللعب إنك تكوّن كتلاً. والكتلة هي المجموعة المتصلة من لون واحد، أما الصف فغير مشروح في أي موضع من السجل، ولا يُظهر الإطار مؤشّر صفوف ولا عدّاداً لها، فتُسجّل الصفحة الكلمة ولا تدّعي لها قاعدة.</p>\n<p>لا يعطي عدداً للمراحل ولا حدّاً للحركات ولا مؤقتاً ولا معادلة نقاط. ولا يقول إن كانت المرحلة يمكن أن تفشل، ولا ماذا يحدث حين لا تبقى كتل متاحة. ولا يصف الهلامات بأكثر من إشراقها. والذي تثبته الصفحة: إزاحة، وكتل، ومجموعات، ونقاط، ومكافآت للمطابقات الأكبر، وصعوبة تأتي من الألغاز لا من ساعة.</p>",
+  "note": "new section inserted before the closing numbers paragraph; p-only 387 -> 439, prose 434 -> 486"
+ },
+ {
+  "slug": "jelly-mash",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Elle ne donne ni nombre de niveaux, ni limite de coups, ni chronomètre, ni formule de score. Elle ne dit pas si un niveau peut être perdu, ni ce qui arrive quand aucune grappe n'est possible. Elle ne décrit pas les gelées au-delà de leur éclat. Ce qu'elle établit : du décalage, des grappes, des combinaisons, des points, des bonus pour les grosses combinaisons, et une difficulté qui vient des énigmes et non d'une horloge.</p>",
+  "new_text": "<h2 class=\"sec\">Les lignes dans la description</h2>\n<p>La fiche emploie deux mots pour ce que fait un bon coup : elle dit qu'on aligne les gelées pour créer des combos et vider des lignes, et le mode d'emploi dit qu'on forme des grappes. Une grappe est le groupe connecté d'une même couleur. La ligne n'est expliquée nulle part dans la fiche, et le cadre ne montre ni repère de rangée ni compteur de lignes, donc cette page enregistre le mot sans lui prêter de règle.</p>\n<p>Elle ne donne ni nombre de niveaux, ni limite de coups, ni chronomètre, ni formule de score. Elle ne dit pas si un niveau peut être perdu, ni ce qui arrive quand aucune grappe n'est possible. Elle ne décrit pas les gelées au-delà de leur éclat. Ce qu'elle établit : du décalage, des grappes, des combinaisons, des points, des bonus pour les grosses combinaisons, et une difficulté qui vient des énigmes et non d'une horloge.</p>",
+  "note": "new section inserted before the closing numbers paragraph; p-only 568 -> 645, prose 629 -> 706"
+ },
+ {
+  "slug": "snow-mo-cannon-shooting-game",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It does not say how many waves a run has, whether the snow characters can be lost permanently, how upgrades are paid for, or whether the game ends when the cannon is overrun. It names bosses without describing one. What the page does establish: a cannon, taps and drags, waves, snowball invaders, upgrades, and bosses that reward having upgraded.</p>",
+  "new_text": "<h2 class=\"sec\">Who made it, and what the page does not say</h2>\n<p>The publisher's page for this game carries a description and a how-to-play paragraph and nothing else: no developer is named, no languages are listed, and there is no FAQ. So this page cannot say who built it, and it does not guess. The absence is in the record rather than in the game: a studio can go unnamed there and still exist.</p>\n<p>It does not say how many waves a run has, whether the snow characters can be lost permanently, how upgrades are paid for, or whether the game ends when the cannon is overrun. It names bosses without describing one. What the page does establish: a cannon, taps and drags, waves, snowball invaders, upgrades, and bosses that reward having upgraded.</p>",
+  "note": "new section inserted before the closing numbers paragraph; p-only 555 -> 617, prose 615 -> 677"
+ },
+ {
+  "slug": "snow-mo-cannon-shooting-game",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>لا يقول كم موجة في الجولة، ولا إن كان يمكن فقدان شخصيات الثلج نهائياً، ولا كيف تُدفع الترقيات، ولا إن كانت اللعبة تنتهي حين يُجتاح المدفع. ويذكر الزعماء دون أن يصف واحداً. والذي تثبته الصفحة: مدفع، ولمس وسحب، وموجات، وغزاة كرات ثلج، وترقيات، وزعماء يكافئون من طوّر مدفعه.</p>",
+  "new_text": "<h2 class=\"sec\">من بناها، وما لا تقوله الصفحة</h2>\n<p>تحمل صفحة الناشر لهذه اللعبة وصفاً وفقرة عن طريقة اللعب ولا شيئاً غير ذلك: لا اسم لمطوّر، ولا قائمة لغات، ولا أسئلة شائعة. فلا تستطيع هذه الصفحة أن تقول من بناها، ولا تخمّن. والغياب في السجل لا في اللعبة: قد يبقى الاستوديو غير مذكور هناك وهو موجود.</p>\n<p>لا يقول كم موجة في الجولة، ولا إن كان يمكن فقدان شخصيات الثلج نهائياً، ولا كيف تُدفع الترقيات، ولا إن كانت اللعبة تنتهي حين يُجتاح المدفع. ويذكر الزعماء دون أن يصف واحداً. والذي تثبته الصفحة: مدفع، ولمس وسحب، وموجات، وغزاة كرات ثلج، وترقيات، وزعماء يكافئون من طوّر مدفعه.</p>",
+  "note": "new section inserted before the closing numbers paragraph; p-only 389 -> 436, prose 434 -> 481"
+ },
+ {
+  "slug": "snow-mo-cannon-shooting-game",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Elle ne dit pas combien de vagues compte une partie, si les bonshommes de neige peuvent être perdus définitivement, comment les améliorations se paient, ni si la partie s'arrête quand le canon est débordé. Elle nomme des boss sans en décrire un seul. Ce qu'elle établit : un canon, des tapes et des glissements, des vagues, des envahisseurs en boules de neige, des améliorations, et des boss qui récompensent celui qui a amélioré.</p>",
+  "new_text": "<h2 class=\"sec\">Qui l'a fait, et ce que la fiche ne dit pas</h2>\n<p>La fiche de l'éditeur pour ce jeu porte une description et un paragraphe de mode d'emploi, et rien d'autre : aucun développeur nommé, aucune liste de langues, pas de FAQ. Cette page ne peut donc pas dire qui l'a construit, et elle ne devine pas. L'absence est dans la fiche et non dans le jeu : un studio peut n'y pas être nommé et exister quand même.</p>\n<p>Elle ne dit pas combien de vagues compte une partie, si les bonshommes de neige peuvent être perdus définitivement, comment les améliorations se paient, ni si la partie s'arrête quand le canon est débordé. Elle nomme des boss sans en décrire un seul. Ce qu'elle établit : un canon, des tapes et des glissements, des vagues, des envahisseurs en boules de neige, des améliorations, et des boss qui récompensent celui qui a amélioré.</p>",
+  "note": "new section inserted before the closing numbers paragraph; p-only 572 -> 637, prose 630 -> 695"
+ }
+]

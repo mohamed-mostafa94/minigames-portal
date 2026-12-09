@@ -1,0 +1,26 @@
+[
+ {
+  "slug": "jelly-mash",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>Jelly Mash is a tap-to-clear puzzle. Eight columns of grinning jellies in six colours fill the board, with your score at the top, a goal counter beside it and a multiplier badge that changes as you play. There is a tray along the bottom of the screen.</p>",
+  "new_text": "<p>Jelly Mash is a tap-to-clear puzzle. Eight columns of grinning jellies in five colours fill the board, with your score at the top, a goal counter beside it and a multiplier badge that changes as you play. There is a tray along the bottom of the screen.</p>",
+  "note": "the frame shows five colours, not six: red, orange, purple, green and black, counted on the shot the page itself loads"
+ },
+ {
+  "slug": "jelly-mash",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>Jelly Mash  لغز تفريغ بلمسة. ثمانية أعمدة من الهلام المبتسم بستة ألوان تملأ اللوحة، والنتيجة في الأعلى، وبجانبها عدّاد الهدف، وشارة مضاعف تتغيّر أثناء اللعب. وفي أسفل الشاشة صينية.</p>",
+  "new_text": "<p>Jelly Mash  لغز تفريغ بلمسة. ثمانية أعمدة من الهلام المبتسم بخمسة ألوان تملأ اللوحة، والنتيجة في الأعلى، وبجانبها عدّاد الهدف، وشارة مضاعف تتغيّر أثناء اللعب. وفي أسفل الشاشة صينية.</p>",
+  "note": "the frame shows five colours, not six: red, orange, purple, green and black, counted on the shot the page itself loads"
+ },
+ {
+  "slug": "jelly-mash",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Jelly Mash est un puzzle où l'on tape pour vider. Huit colonnes de gelées souriantes en six couleurs remplissent le plateau, avec le score en haut, un compteur d'objectif à côté et un badge multiplicateur qui change en cours de partie. Un bac court le long du bas de l'écran.</p>",
+  "new_text": "<p>Jelly Mash est un puzzle où l'on tape pour vider. Huit colonnes de gelées souriantes en cinq couleurs remplissent le plateau, avec le score en haut, un compteur d'objectif à côté et un badge multiplicateur qui change en cours de partie. Un bac court le long du bas de l'écran.</p>",
+  "note": "the frame shows five colours, not six: red, orange, purple, green and black, counted on the shot the page itself loads"
+ }
+]
