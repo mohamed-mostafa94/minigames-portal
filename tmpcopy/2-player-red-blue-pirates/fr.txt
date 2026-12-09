@@ -1,0 +1,25 @@
+==TITLE
+2 Player Red Blue Pirates - jeu de pirates gratuit à deux joueurs en ligne
+==DESC
+Deux pirates jumeaux, un rouge et un bleu, doivent survivre : ramassez 6 bombes et atteignez la porte. Une aventure en pixels pour deux sur un seul écran.
+==LEDE
+Deux pirates jumeaux, un rouge et un bleu, doivent survivre : ramassez 6 bombes et atteignez la porte. Une aventure en pixels pour deux sur un seul écran.
+==ALT
+2 player red blue pirates
+==ARTICLE
+<h2 class="sec">De quoi s'agit-il</h2>
+<p>2 Player Red Blue Pirates est une aventure en pixels pour deux. L'éditeur décrit des pirates jumeaux mignons et pourtant puissants qui doivent survivre : les pirates rouge et bleu ont besoin d'être protégés des ennemis, ils doivent rester forts, et la mission est de ramasser 6 bombes et d'atteindre la porte. Il est classé pirates, deux joueurs, pixel, aventure et évasion, et il fonctionne ici dans un cadre, sans installation ni compte.</p>
+<h2 class="sec">Ce que montre le premier écran</h2>
+<p>Le niveau est une seule longue salle aux murs de brique de tous les côtés, vue de profil. Un minuscule pirate se tient sur le sol à l'extrême gauche et un autre à l'extrême droite, et à chaque bout un bloc surélevé abrite une porte sombre. Entre eux, le sol porte des caisses et des tonneaux en petits tas, quelques créatures vertes et des bombes posées sur les tas et sur de fines étagères. Des formes rondes grises à traînée pâle traversent le haut de la salle. Un bouton de son est en haut à gauche et un bouton de pause en haut à droite.</p>
+<h2 class="sec">Les bombes et la porte</h2>
+<p>Le but, selon l'éditeur, est de ramasser 6 bombes et d'atteindre la porte, et le premier cadre montre les deux : des bombes sur les tas le long du sol et une porte à chaque bout de la salle. Il y a deux pirates et deux portes, ce qui correspond à un niveau où les deux partent des extrémités opposées et se retrouvent au milieu.</p>
+<h2 class="sec">Les ennemis</h2>
+<p>L'éditeur dit que les pirates ont besoin d'être protégés des ennemis et de rester forts. Dans le cadre, les menaces visibles sont les créatures vertes au niveau du sol et les formes rondes qui volent. La description ne dit pas ce que fait chacune, donc cette page ne le dit pas non plus.</p>
+<h2 class="sec">Commandes et joueurs</h2>
+<p>L'éditeur indique le déplacement avec WASD et les flèches, soit un jeu de touches par joueur, avec un double saut possible. Les deux joueurs partagent un écran. Le premier cadre montre une salle assez petite pour que les deux pirates restent toujours en vue, si bien qu'on sait toujours où est son partenaire.</p>
+==FAQ
+<details><summary>Que faut-il ramasser ?</summary><p>6 bombes, selon l'éditeur. Puis atteindre la porte.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>WASD et les flèches, un jeu de touches par joueur, avec un double saut possible, selon l'éditeur.</p></details>
+<details><summary>Combien de joueurs ?</summary><p>Deux, un pirate rouge et un pirate bleu sur le même écran.</p></details>
+<details><summary>Quels sont les ennemis ?</summary><p>L'éditeur dit que les pirates ont besoin d'être protégés des ennemis mais ne les liste pas. Le premier cadre montre des créatures vertes au sol et des formes rondes qui volent dans la salle.</p></details>
+<details><summary>Est-il gratuit ?</summary><p>Oui, il fonctionne dans le navigateur, sans installation ni compte.</p></details>

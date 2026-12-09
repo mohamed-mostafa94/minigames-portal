@@ -1,0 +1,25 @@
+==TITLE
+8Bit Classic PingPong - free online two-player ping pong game
+==DESC
+Classic ping pong in 8-bit pixels for two players: a paddle on each side, a ball between you, and a keyboard game that needs a computer.
+==LEDE
+Classic ping pong in 8-bit pixels for two players: a paddle on each side, a ball between you, and a keyboard game that needs a computer.
+==ALT
+8bit classic pingpong
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>8Bit Classic PingPong is the old paddle-and-ball game in a retro 8-bit look. The publisher's description asks you to compete with your friend in a classic ping-pong game and asks if you are ready for the nostalgia of an 8-bit game. It is tagged as a two-player, arcade, retro and ball game, and it runs here in a frame with nothing to install and no account.</p>
+<h2 class="sec">What the first screen shows</h2>
+<p>The frame is a black screen split by a pale dashed line down the middle. A blue paddle stands at the left edge and a red paddle at the right edge, and a small score number sits at the top of each side. In the screenshot the match has just ended: the big pixel lettering reads "RED PLAYER HAS WON THE GAME!", with PLAY AGAIN and MENU underneath, and the score shows 3 for the red side.</p>
+<h2 class="sec">One paddle each</h2>
+<p>The two colours are how the game separates the players: blue on the left, red on the right. Each player works one paddle, and the end screen names the winning colour, so a rematch is one press on PLAY AGAIN. There is a MENU option too, which takes you back out of the match.</p>
+<h2 class="sec">Why it needs a computer</h2>
+<p>This is a keyboard game with one player per paddle side, so it is built for a computer. The page keeps it off the phone shelves for that reason. It does not claim touch controls, and the publisher's description does not list any key bindings, so this page does not name specific keys.</p>
+<h2 class="sec">The nostalgia part</h2>
+<p>The look is the draw: chunky pixel lettering, flat paddles and a black court, with no characters and nothing to unlock. Ping pong is a game of timing and angle, and with two people at one keyboard it is as simple as that, a rally that gets faster until somebody misses.</p>
+==FAQ
+<details><summary>Can I play on my phone?</summary><p>No. It is played with the keyboard, one player per paddle side, so it needs a computer.</p></details>
+<details><summary>How many players?</summary><p>Two. One paddle on each side, blue on the left and red on the right.</p></details>
+<details><summary>How do I start another match?</summary><p>When a match ends the screen offers PLAY AGAIN and MENU.</p></details>
+<details><summary>Which keys do I use?</summary><p>The publisher does not list the keys, so this page does not guess them. The game is played with the keyboard, one player per paddle side.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

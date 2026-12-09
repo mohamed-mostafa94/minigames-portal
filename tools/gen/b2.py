@@ -52,10 +52,11 @@ for _g in GAMES:
         _g["cat"] = CATEGORY_FIX[_g["slug"]]
 COUNTS = CAT["counts"]
 BY = {g["slug"]: g for g in GAMES}
-# two-player is deliberately absent: the owner's rule is a section only shows once it holds
-# at least eight games, and it holds three. The games keep their mapping; the section page
-# is not built, and /category/two-player/ 301s to the games list until it clears eight.
-CATS = ("action", "arcade", "puzzle", "sports", "racing", "shooting", "strategy")
+# two-player came back on 9 December 2026, when the eight supply-line games landed and the
+# section cleared the owner's eight-game floor. Its shelf is built from the two-player flag
+# (a game keeps its own category and still appears here when it genuinely plays two on one
+# device), so both sources below count the same set.
+CATS = ("action", "arcade", "puzzle", "sports", "racing", "shooting", "strategy", "two-player")
 COUNTS = dict(COUNTS)
 for _c in CATS:
     COUNTS[_c] = sum(1 for g in GAMES if g["cat"] == _c)
@@ -63,7 +64,7 @@ for _c in CATS:
 CAT_OF = {g["slug"]: g["cat"] for g in GAMES}
 # two-player is a section built from the flag, not a primary category: a game keeps
 # its own category and still appears here when it genuinely plays two on one device.
-COUNTS["two-player"] = sum(1 for g in GAMES if g.get("tp"))
+COUNTS["two-player"] = sum(1 for g in GAMES if g.get("tp") or g["cat"] == "two-player")
 # A section only reaches the nav and the home page once it holds eight games.
 SHOWN = [c for c in CATS if COUNTS.get(c, 0) >= 8]
 # "all" is the number of tiles the grid actually carries: derived, never read from the file,
@@ -1134,7 +1135,7 @@ def build_cat(lang, cat):
     footer = s[foot_at:bnav_at]
     tail = s[bnav_at:]
     t = T[lang]
-    games = ([g for g in ORDER if g.get("tp")] if cat == "two-player"
+    games = ([g for g in ORDER if g.get("tp") or g["cat"] == "two-player"] if cat == "two-player"
              else [g for g in ORDER if g["cat"] == cat])
     out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
     out.append(head_common(lang, "cat", cat))

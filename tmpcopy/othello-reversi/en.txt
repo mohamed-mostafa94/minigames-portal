@@ -1,0 +1,25 @@
+==TITLE
+Othello-Reversi - free online two-player board game
+==DESC
+Othello on an 8x8 board: place black and white discs, flip the ones you trap, and finish with the most discs of your colour. Two players, or one against the computer.
+==LEDE
+Othello on an 8x8 board: place black and white discs, flip the ones you trap, and finish with the most discs of your colour. Two players, or one against the computer.
+==ALT
+othello reversi
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Othello, also sold as Reversi, is a strategy board game on an 8x8 grid. Black and white take turns placing discs, and the goal is to have more of your colour showing when the board is full. The publisher lists it as a two-player board and brain game, and the page here opens it in a frame with nothing to install and no account.</p>
+<h2 class="sec">How a move works</h2>
+<p>The game starts with four discs in the middle, two black and two white, set diagonally. A move is only legal if it outflanks at least one of your opponent's discs: the new disc and another disc of yours must sit at the two ends of a straight run of enemy discs. Every disc in that run flips to your colour. If you have no legal move, the turn passes.</p>
+<h2 class="sec">What the first screen shows</h2>
+<p>The frame is a green board with a gold corner mark at each corner and the word OTHELLO above it. The four starting discs sit in the centre, and four small yellow rings mark the squares where the player to move may legally place a disc. Under the board a status box reads "black moves" and a second one counts black: 2, white: 2. Two buttons beside them read "Play vs AI" and "Normal", and a small chart button sits top right.</p>
+<h2 class="sec">Playing the computer</h2>
+<p>The publisher describes an AI opponent with three difficulty levels, smooth disc animations, and a win and loss record kept against the computer. The "Normal" button in the frame is the level selector. For two people the game is tagged as a two-player title, and the board is the same: one player takes black, the other white, and the turn switches between them.</p>
+<h2 class="sec">Where the game is won</h2>
+<p>The corners cannot be outflanked, which is why strong players treat them as the squares worth fighting for, and why grabbing a lot of discs early is often a mistake. The count under the board shows who is ahead at any moment, but it can swing hard in the last few moves. This page makes no claim about how the controls feel on a particular device.</p>
+==FAQ
+<details><summary>Is Othello the same as Reversi?</summary><p>They are very close. The publisher names the game Othello-Reversi and describes the Othello rules: an 8x8 grid, four discs in the centre, and discs flipped when they are outflanked.</p></details>
+<details><summary>Can two people play?</summary><p>Yes. The game is tagged two-player, with black and white taking turns on the same board.</p></details>
+<details><summary>Can I play against the computer?</summary><p>Yes. The publisher lists an AI opponent with three difficulty levels, and the frame has a "Play vs AI" button.</p></details>
+<details><summary>What happens if I have no legal move?</summary><p>The turn passes to the other player, as in standard Othello. The yellow rings on the board show where a legal move exists.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

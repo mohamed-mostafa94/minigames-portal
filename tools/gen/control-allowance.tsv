@@ -87,3 +87,11 @@ evil-invader	keyboard,mouse	desktop	desktop	landscape
 chasinghunters	mouse,finger	mobile,tablet,desktop	phone	portrait
 galactic-pixel-storm	mouse,finger	mobile,tablet,desktop	phone	landscape
 guilty-sniper	mouse,finger	mobile,tablet,desktop	phone	portrait
+othello-reversi	finger	mobile,tablet,desktop	phone	both
+dots-and-boxes-deluxe	finger	mobile,tablet,desktop	phone	landscape
+tennis-1vs1	finger	mobile,tablet,desktop	phone	landscape
+8bit-classic-pingpong	keyboard	desktop	computer	landscape
+pong-with-powers	keyboard	desktop	computer	landscape
+tank-duel	keyboard,finger	mobile,tablet,desktop	phone	landscape
+fire-and-water-stickman	keyboard	desktop	computer	landscape
+2-player-red-blue-pirates	keyboard,finger	mobile,tablet,desktop	phone	landscape

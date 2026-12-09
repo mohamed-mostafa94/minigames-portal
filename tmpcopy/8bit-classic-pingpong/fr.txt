@@ -1,0 +1,25 @@
+==TITLE
+8Bit Classic PingPong - jeu de ping-pong gratuit à deux joueurs en ligne
+==DESC
+Un ping-pong classique en pixels 8 bits pour deux joueurs : une raquette de chaque côté, une balle entre vous, et un jeu au clavier qui demande un ordinateur.
+==LEDE
+Un ping-pong classique en pixels 8 bits pour deux joueurs : une raquette de chaque côté, une balle entre vous, et un jeu au clavier qui demande un ordinateur.
+==ALT
+8bit classic pingpong
+==ARTICLE
+<h2 class="sec">De quoi s'agit-il</h2>
+<p>8Bit Classic PingPong est le vieux jeu de raquettes et de balle dans un look rétro 8 bits. La description de l'éditeur invite à défier un ami dans un ping-pong classique et demande si vous êtes prêt pour la nostalgie d'un jeu 8 bits. Il est classé deux joueurs, arcade, rétro et balle, et il fonctionne ici dans un cadre, sans installation ni compte.</p>
+<h2 class="sec">Ce que montre le premier écran</h2>
+<p>Le cadre est un écran noir coupé par une ligne pointillée pâle au milieu. Une raquette bleue se tient au bord gauche et une raquette rouge au bord droit, avec un petit chiffre de score en haut de chaque côté. Sur la capture, la partie vient de se terminer : les grandes lettres en pixels indiquent "RED PLAYER HAS WON THE GAME!", avec PLAY AGAIN et MENU dessous, et le score est de 3 pour le côté rouge.</p>
+<h2 class="sec">Une raquette chacun</h2>
+<p>Les deux couleurs servent à séparer les joueurs : bleu à gauche, rouge à droite. Chacun gère une raquette, et l'écran de fin nomme la couleur gagnante, si bien qu'une revanche tient en un appui sur PLAY AGAIN. Il y a aussi une option MENU, qui vous ramène hors de la partie.</p>
+<h2 class="sec">Pourquoi il faut un ordinateur</h2>
+<p>C'est un jeu au clavier, avec un joueur par côté de raquette, donc conçu pour un ordinateur. La page le garde pour cette raison hors des étagères du téléphone. Elle n'affirme pas de commandes tactiles, et la description de l'éditeur ne donne aucune touche, donc cette page ne nomme pas de touches précises.</p>
+<h2 class="sec">Le côté nostalgie</h2>
+<p>Le look fait l'attrait : des lettres en gros pixels, des raquettes plates et un terrain noir, sans personnages ni rien à débloquer. Le ping-pong est un jeu de timing et d'angle, et à deux sur un même clavier c'est aussi simple que cela : un échange qui s'accélère jusqu'à ce que l'un de vous rate.</p>
+==FAQ
+<details><summary>Peut-on y jouer sur téléphone ?</summary><p>Non. Il se joue au clavier, un joueur par côté de raquette, donc il faut un ordinateur.</p></details>
+<details><summary>Combien de joueurs ?</summary><p>Deux. Une raquette de chaque côté, bleue à gauche et rouge à droite.</p></details>
+<details><summary>Comment lancer une autre partie ?</summary><p>Quand une partie se termine, l'écran propose PLAY AGAIN et MENU.</p></details>
+<details><summary>Quelles touches utiliser ?</summary><p>L'éditeur n'indique pas les touches, donc cette page ne les devine pas. Le jeu se joue au clavier, un joueur par côté de raquette.</p></details>
+<details><summary>Est-il gratuit ?</summary><p>Oui, il fonctionne dans le navigateur, sans installation ni compte.</p></details>

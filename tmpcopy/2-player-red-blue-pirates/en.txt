@@ -1,0 +1,25 @@
+==TITLE
+2 Player Red Blue Pirates - free online two-player pirate game
+==DESC
+Two twin pirates, one red and one blue, must survive: collect 6 bombs and reach the door. A two-player pixel adventure on one screen.
+==LEDE
+Two twin pirates, one red and one blue, must survive: collect 6 bombs and reach the door. A two-player pixel adventure on one screen.
+==ALT
+2 player red blue pirates
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>2 Player Red Blue Pirates is a pixel adventure for two. The publisher describes cute and yet powerful twin pirates who have to survive: the red and blue pirates need protection from enemies, they must stay strong, and the job is to collect 6 bombs and reach the door. It is tagged as a pirates, two-player, pixel, adventure and escape game, and it runs here in a frame with nothing to install and no account.</p>
+<h2 class="sec">What the first screen shows</h2>
+<p>The level is a single long room with a brick wall on all sides, seen side-on. A tiny pirate stands on the floor at the far left and another at the far right, and at each end a raised block holds a dark doorway. Between them the floor carries crates and barrels in small stacks, a few green creatures, and bombs resting on the stacks and on thin shelves. Round grey shapes with pale trails fly across the upper part of the room. A sound button is at the top left and a pause button at the top right.</p>
+<h2 class="sec">Bombs and the door</h2>
+<p>The goal in the publisher's words is to collect 6 bombs and reach the door, and the first frame shows both: bombs on the stacks along the floor, and a doorway at each end of the room. There are two pirates and two doors, which is the way the level is laid out for a pair to start at opposite ends and meet in the middle.</p>
+<h2 class="sec">Enemies</h2>
+<p>The publisher says the pirates need protection from enemies and need to stay strong. In the frame the green creatures at floor level and the flying round shapes are the visible threats. The description does not say what each one does, so this page does not either.</p>
+<h2 class="sec">Controls and players</h2>
+<p>The publisher lists movement with WASD and the arrow keys, which gives each player a set of keys, and a double jump is available. Two players share one screen. The first frame shows a room small enough that both pirates are always in view, so you can always see where your partner is.</p>
+==FAQ
+<details><summary>What do I have to collect?</summary><p>6 bombs, according to the publisher. Then reach the door.</p></details>
+<details><summary>What are the controls?</summary><p>WASD and the arrow keys, one set for each player, with a double jump available, according to the publisher.</p></details>
+<details><summary>How many players?</summary><p>Two, one red pirate and one blue pirate on the same screen.</p></details>
+<details><summary>What are the enemies?</summary><p>The publisher says the pirates need protection from enemies but does not list them. The first frame shows green creatures on the floor and round shapes flying through the room.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

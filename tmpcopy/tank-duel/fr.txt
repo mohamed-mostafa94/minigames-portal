@@ -1,0 +1,25 @@
+==TITLE
+Tank Duel - jeu de duel de chars gratuit à deux joueurs en ligne
+==DESC
+Une bataille de chars à deux sur un seul écran, ou seul contre l'ordinateur. Les balles ricochent sur les murs, des bonus traînent sur le terrain, et le premier à 5 gagne.
+==LEDE
+Une bataille de chars à deux sur un seul écran, ou seul contre l'ordinateur. Les balles ricochent sur les murs, des bonus traînent sur le terrain, et le premier à 5 gagne.
+==ALT
+tank duel
+==ARTICLE
+<h2 class="sec">De quoi s'agit-il</h2>
+<p>Tank Duel est une petite arène : un char bleu contre un char orange, et le premier à 5 gagne. La description de l'éditeur parle d'une bataille de chars à deux sur un clavier ou contre l'ordinateur, avec des balles qui ricochent, des bonus à ramasser, et précise que c'est mieux avec un ami. Il est classé arcade à deux joueurs et fonctionne ici dans un cadre, sans installation ni compte.</p>
+<h2 class="sec">Ce que montre le premier écran</h2>
+<p>L'arène est un champ vert pâle marqué d'une grille discrète. Deux grandes paires de blocs de mur gris se dressent à gauche et à droite du milieu, et un groupe de cinq caisses en bois forme un plus entre elles. Le char bleu est au bord gauche et le char orange en haut à droite, avec des traces en pointillés derrière lui. Le score affiche 0 : 0 en bleu et orange avec "First to 5" dessous, un bouton de son est en haut à droite et un cercle FIRE estompé en bas à droite.</p>
+<h2 class="sec">Ricochets et abris</h2>
+<p>Les balles rebondissent, donc les murs et les caisses ne sont pas seulement des abris mais des angles. Un tir qui ne peut pas atteindre l'autre char directement peut y arriver par un mur, et c'est vrai aussi des tirs qui reviennent vers vous. Les caisses du centre coupent la ligne droite entre les deux chars, ce qui fait des premières secondes d'une manche une affaire de position plus que de tir.</p>
+<h2 class="sec">À deux ou contre l'ordinateur</h2>
+<p>L'éditeur indique de jouer sur un clavier ou contre l'ordinateur. Sur ordinateur, le char bleu se conduit avec les touches W, A, S et D et tire avec la barre d'espace, et le char orange avec les flèches et tire avec Entrée. Sur écran tactile, on glisse pour conduire et le cercle FIRE dans le coin tire. L'écran de départ du jeu demande de choisir deux joueurs ou l'ordinateur.</p>
+<h2 class="sec">Le premier à 5</h2>
+<p>La ligne de score en haut résume toute la structure du match : le bleu et l'orange comptent jusqu'à 5, et le premier côté qui y arrive gagne. L'éditeur parle aussi de bonus à ramasser sur le terrain, sans dire ce qu'ils font, et cette page ne le dit pas non plus.</p>
+==FAQ
+<details><summary>Peut-on jouer seul ?</summary><p>Oui. L'éditeur indique qu'on peut jouer contre l'ordinateur, et le jeu demande de choisir deux joueurs ou l'ordinateur.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>Sur ordinateur, le bleu conduit avec W, A, S, D et tire avec la barre d'espace, et l'orange conduit avec les flèches et tire avec Entrée. Sur écran tactile, on glisse pour conduire et on utilise le bouton FIRE.</p></details>
+<details><summary>Comment gagner ?</summary><p>Être le premier à atteindre 5. Le score montre le bleu et l'orange avec "First to 5" dessous.</p></details>
+<details><summary>Les balles rebondissent-elles ?</summary><p>Oui, l'éditeur indique des balles qui ricochent.</p></details>
+<details><summary>Est-il gratuit ?</summary><p>Oui, il fonctionne dans le navigateur, sans installation ni compte.</p></details>

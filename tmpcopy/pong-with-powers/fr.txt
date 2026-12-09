@@ -1,0 +1,25 @@
+==TITLE
+Pong with Powers - jeu de Pong avec pouvoirs gratuit à deux joueurs en ligne
+==DESC
+Du Pong avec des bonus : touchez le carré à point d'interrogation pour en ramasser un, appuyez sur Espace pour l'utiliser, et marquez en sortant la balle par l'autre côté. Un jeu au clavier pour deux.
+==LEDE
+Du Pong avec des bonus : touchez le carré à point d'interrogation pour en ramasser un, appuyez sur Espace pour l'utiliser, et marquez en sortant la balle par l'autre côté. Un jeu au clavier pour deux.
+==ALT
+pong with powers
+==ARTICLE
+<h2 class="sec">De quoi s'agit-il</h2>
+<p>Pong with Powers est le jeu de raquettes d'origine avec un changement : il y a des bonus. La description de l'éditeur dit que le but est de marquer le plus de points possible, et qu'on marque quand la balle sort de l'écran par le côté droit, ce qui ajoute un point. L'avertissement est que l'adversaire peut marquer aussi. Le jeu a été fait avec le moteur MicroStudio, et il est classé deux joueurs, balle, cool et arcade.</p>
+<h2 class="sec">Ce que montre le premier écran</h2>
+<p>Le cadre est un écran noir dessiné en traits fins. Une raquette bleu pâle se tient à gauche et une raquette orange à droite, un petit carré orange est la balle, et un carré gris contouré avec un point d'interrogation flotte près du côté droit. En haut de l'écran figure la ligne "Speed: 1.25x", et dessous le score, ici 0 - 1.</p>
+<h2 class="sec">Les bonus</h2>
+<p>Le carré à point d'interrogation est le bonus. Selon l'éditeur, on en obtient un en touchant le carré avec sa balle, et on l'utilise en appuyant sur ESPACE. L'éditeur ne dit pas ce que font les bonus, donc cette page ne le dit pas non plus. Ce que montre le premier écran, c'est que le carré est dans l'espace libre, sur la trajectoire d'un échange, et qu'il faut y envoyer la balle.</p>
+<h2 class="sec">Vitesse et score</h2>
+<p>La ligne "Speed: 1.25x" en haut montre que la vitesse de la balle est un nombre suivi et affiché par le jeu, déjà supérieur à 1 dans ce cadre. Le score dessous est un simple compte des points de chaque côté, si bien qu'on sait toujours qui mène pendant que l'échange s'accélère.</p>
+<h2 class="sec">Clavier, deux joueurs</h2>
+<p>Pour se déplacer, l'éditeur indique d'utiliser les touches W et S ou les flèches du clavier. C'est un jeu au clavier pour deux personnes sur le même ordinateur, ce qui explique que cette page le garde hors des étagères du téléphone. Pas de commandes tactiles à revendiquer et pas de salon en ligne : le second joueur est assis à côté de vous.</p>
+==FAQ
+<details><summary>Comment se déplacer ?</summary><p>Avec les touches W et S ou les flèches, selon l'éditeur.</p></details>
+<details><summary>Comment obtenir un bonus ?</summary><p>Touchez le carré à point d'interrogation avec votre balle. Appuyez sur ESPACE pour utiliser le bonus.</p></details>
+<details><summary>Comment marquer ?</summary><p>En faisant sortir la balle de l'écran par le côté droit, ce qui ajoute 1 point. L'adversaire peut aussi marquer.</p></details>
+<details><summary>Peut-on y jouer sur téléphone ?</summary><p>Non. C'est un jeu au clavier, il faut donc un ordinateur.</p></details>
+<details><summary>Est-il gratuit ?</summary><p>Oui, il fonctionne dans le navigateur, sans installation ni compte.</p></details>

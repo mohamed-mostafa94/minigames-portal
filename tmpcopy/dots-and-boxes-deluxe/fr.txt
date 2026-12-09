@@ -1,0 +1,25 @@
+==TITLE
+Points et carrés - jeu papier-crayon gratuit à deux joueurs en ligne
+==DESC
+Le classique du papier-crayon : tracez à tour de rôle un trait entre deux points, fermez le quatrième côté d'un carré pour le gagner et finissez avec plus de carrés que l'adversaire.
+==LEDE
+Le classique du papier-crayon : tracez à tour de rôle un trait entre deux points, fermez le quatrième côté d'un carré pour le gagner et finissez avec plus de carrés que l'adversaire.
+==ALT
+dots and boxes deluxe
+==ARTICLE
+<h2 class="sec">De quoi s'agit-il</h2>
+<p>Dots and Boxes Deluxe est le jeu classique à deux joueurs sur une grille de points. La description de l'éditeur est courte : tracer des traits, compléter des carrés, marquer des points et déjouer l'adversaire. Il est classé jeu à deux joueurs, de plateau et de réflexion, pour la famille, et il fonctionne ici dans un cadre, sans installation ni compte.</p>
+<h2 class="sec">La seule règle</h2>
+<p>À votre tour, vous tracez un seul trait entre deux points voisins. Si ce trait ferme le quatrième côté d'un carré, le carré est à vous et le jeu vous donne un autre trait. Rien d'autre ne marque. Quand tous les carrés sont pris, celui qui en a le plus gagne : tout l'enjeu est de ne pas être celui qui trace le troisième côté d'un carré et l'offre à l'autre.</p>
+<h2 class="sec">Ce que montre le premier écran</h2>
+<p>Le cadre est une page blanche avec le titre Dots and Boxes Deluxe en haut. Dessous, une barre pâle affiche PLAYER 1 en rouge avec un score de 0, PLAYER 2 en bleu avec un score de 0, et entre les deux une boîte "Player 1's Turn". La grille de points bleus occupe le centre, sept points en largeur et sept en hauteur, et un bouton bleu NEW GAME est en bas.</p>
+<h2 class="sec">Les tailles de grille</h2>
+<p>Le jeu propose trois tailles de grille : 4x4, 7x7 et 11x11. Une petite grille donne une partie courte, souvent décidée par celui qui doit ouvrir un carré le premier. La plus grande donne une longue partie, où des chaînes de carrés se forment sur le plateau et où l'ordre dans lequel on les cède compte plus que n'importe quel trait isolé.</p>
+<h2 class="sec">Deux joueurs, un écran</h2>
+<p>La barre de score nomme deux joueurs, rouge et bleu, et la boîte du tour indique à qui revient le prochain trait : deux personnes peuvent donc partager l'écran en sachant toujours qui joue. Cette page ne dit rien de la sensation de tracer un trait sur tel ou tel appareil. Pour recommencer, il suffit d'appuyer sur NEW GAME.</p>
+==FAQ
+<details><summary>Comment marquer des points ?</summary><p>En traçant le quatrième côté d'un carré. Le carré est à vous, et celui qui ferme un carré rejoue.</p></details>
+<details><summary>Quelles tailles de grille existent ?</summary><p>4x4, 7x7 et 11x11.</p></details>
+<details><summary>Qui gagne ?</summary><p>Celui qui a le plus de carrés quand la grille est pleine.</p></details>
+<details><summary>Peut-on jouer seul ?</summary><p>L'éditeur le décrit comme un jeu à deux joueurs et le cadre affiche deux scores. Il est conçu pour deux personnes qui jouent à tour de rôle.</p></details>
+<details><summary>Est-il gratuit ?</summary><p>Oui, il fonctionne dans le navigateur, sans installation ni compte.</p></details>

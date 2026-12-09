@@ -1,0 +1,25 @@
+==TITLE
+Reversi (Othello) - jeu de plateau gratuit à deux joueurs en ligne
+==DESC
+Othello sur un plateau 8x8 : posez des pions noirs et blancs, retournez ceux que vous encerclez et finissez avec le plus de pions de votre couleur. À deux, ou seul contre l'ordinateur.
+==LEDE
+Othello sur un plateau 8x8 : posez des pions noirs et blancs, retournez ceux que vous encerclez et finissez avec le plus de pions de votre couleur. À deux, ou seul contre l'ordinateur.
+==ALT
+othello reversi
+==ARTICLE
+<h2 class="sec">De quoi s'agit-il</h2>
+<p>Othello, aussi appelé Reversi, est un jeu de plateau et de stratégie sur une grille de 8x8. Noirs et blancs posent des pions à tour de rôle, et le but est d'avoir plus de pions de sa couleur quand le plateau est plein. L'éditeur le classe parmi les jeux de plateau et de réflexion à deux joueurs, et la page l'ouvre dans un cadre, sans installation ni compte.</p>
+<h2 class="sec">Comment fonctionne un coup</h2>
+<p>La partie commence avec quatre pions au centre, deux noirs et deux blancs, placés en diagonale. Un coup n'est permis que s'il encadre au moins un pion adverse : le nouveau pion et un autre pion à vous doivent se trouver aux deux bouts d'une ligne droite de pions adverses. Tous les pions de cette ligne passent à votre couleur. Sans coup permis, le tour passe.</p>
+<h2 class="sec">Ce que montre le premier écran</h2>
+<p>Le cadre est un plateau vert avec un repère doré à chaque coin et le mot OTHELLO au-dessus. Les quatre premiers pions sont au centre, et quatre petits anneaux jaunes marquent les cases où le joueur dont c'est le tour peut poser un pion. Sous le plateau, une boîte d'état affiche "black moves" et une autre compte black: 2, white: 2. Deux boutons, "Play vs AI" et "Normal", sont à côté, et un petit bouton de statistiques se trouve en haut à droite.</p>
+<h2 class="sec">Jouer contre l'ordinateur</h2>
+<p>L'éditeur décrit un adversaire informatique à trois niveaux de difficulté, des animations fluides pour les pions et un bilan des victoires et des défaites contre l'ordinateur. Le bouton "Normal" du cadre sert à choisir le niveau. À deux, le jeu est classé comme un titre à deux joueurs, avec le même plateau : l'un prend les noirs, l'autre les blancs, et le tour passe de l'un à l'autre.</p>
+<h2 class="sec">Où se joue la partie</h2>
+<p>Les coins ne peuvent pas être encerclés, ce qui explique que les bons joueurs les considèrent comme les cases à disputer, et qu'accumuler beaucoup de pions tôt est souvent une erreur. Le compteur sous le plateau indique qui mène à chaque instant, mais il peut basculer fort dans les derniers coups. Cette page ne dit rien de la prise en main sur tel ou tel appareil.</p>
+==FAQ
+<details><summary>Othello et Reversi, est-ce le même jeu ?</summary><p>Ils sont très proches. L'éditeur nomme le jeu Othello-Reversi et décrit les règles d'Othello : une grille 8x8, quatre pions au centre et des pions retournés quand ils sont encerclés.</p></details>
+<details><summary>Peut-on y jouer à deux ?</summary><p>Oui. Le jeu est classé à deux joueurs, noirs et blancs jouant tour à tour sur le même plateau.</p></details>
+<details><summary>Peut-on jouer contre l'ordinateur ?</summary><p>Oui. L'éditeur indique un adversaire informatique à trois niveaux, et le cadre propose un bouton "Play vs AI".</p></details>
+<details><summary>Que se passe-t-il sans coup permis ?</summary><p>Le tour passe à l'autre joueur, comme dans Othello standard. Les anneaux jaunes du plateau montrent où un coup est possible.</p></details>
+<details><summary>Est-il gratuit ?</summary><p>Oui, il fonctionne dans le navigateur, sans installation ni compte.</p></details>

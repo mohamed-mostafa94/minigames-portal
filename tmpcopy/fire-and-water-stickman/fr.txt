@@ -1,0 +1,25 @@
+==TITLE
+Fire and Water Stickman - jeu de plateforme gratuit à deux joueurs en ligne
+==DESC
+Un jeu de plateforme à deux dans un monde de blocs : l'un est le stickman de feu, l'autre celui d'eau, et ensemble vous ramassez les clés et atteignez le portail.
+==LEDE
+Un jeu de plateforme à deux dans un monde de blocs : l'un est le stickman de feu, l'autre celui d'eau, et ensemble vous ramassez les clés et atteignez le portail.
+==ALT
+fire and water stickman
+==ARTICLE
+<h2 class="sec">De quoi s'agit-il</h2>
+<p>Fire and Water Stickman est un jeu de plateforme à deux. La description de l'éditeur place le duo au début d'une aventure : les bonshommes bâtons doivent être rapides et atteindre le portail au plus vite, dans un monde de blocs plein de dangers. Il est classé deux joueurs, stickman, aventure et plateforme, et il fonctionne ici dans un cadre, sans installation ni compte.</p>
+<h2 class="sec">Ce que montre le premier écran</h2>
+<p>Le niveau est construit comme un monde de blocs, avec des dessus d'herbe verte sur de la terre brune, de la pierre grise dessous, des bouleaux et un bassin d'eau. Deux petits bonshommes bâtons se tiennent au bord gauche, un bleu et un orange-rouge, avec au-dessus d'eux un petit schéma de touches montrant W, A, S, D pour l'un et les flèches pour l'autre. Autour du niveau, on voit des disques bleus à ramasser, deux clés dorées, une paire de piques, une lame grise qui tourne et une grille métallique suspendue à un bloc.</p>
+<h2 class="sec">Les clés et le portail</h2>
+<p>L'éditeur dit de trouver les clés dans les maisons et de les ramasser, car sans clés le portail ne s'ouvre pas. Dans le cadre, la barre du haut affiche déjà deux icônes de clé, une rouge et une bleue, à côté d'un compteur de cœurs à 5. Atteindre le portail est le but de chaque niveau, et les clés sont ce qui vous en sépare.</p>
+<h2 class="sec">Les dangers</h2>
+<p>Le monde de blocs est plein de dangers, selon l'éditeur. La description cite les piques et les roues qui tournent, et les deux sont visibles dans le premier cadre : de petites piques grises dans l'herbe et une lame qui tourne près de l'eau. Comme il y a deux personnages et un seul niveau, vous verrez votre partenaire s'y heurter autant que vous.</p>
+<h2 class="sec">Deux joueurs, un clavier</h2>
+<p>L'éditeur indique les commandes WASD plus les flèches, soit un jeu de touches par joueur, avec un double saut possible. La page le traite comme un jeu pour clavier d'ordinateur et le garde hors des étagères du téléphone. Deux personnes partagent un écran et un clavier, et aucun de vous ne peut finir un niveau sans l'autre.</p>
+==FAQ
+<details><summary>Quelles sont les commandes ?</summary><p>WASD pour un joueur et les flèches pour l'autre, selon l'éditeur. Un double saut est possible.</p></details>
+<details><summary>Pourquoi le portail ne s'ouvre-t-il pas ?</summary><p>L'éditeur dit que le portail demande les clés, qu'on trouve dans les maisons du niveau.</p></details>
+<details><summary>Qui joue quel personnage ?</summary><p>L'un est le stickman de feu et l'autre celui d'eau. Dans le premier cadre, ils sont dessinés en orange-rouge et en bleu.</p></details>
+<details><summary>Peut-on y jouer sur téléphone ?</summary><p>Cette page le traite comme un jeu au clavier pour deux sur un ordinateur, il est donc seulement sur l'étagère ordinateur.</p></details>
+<details><summary>Est-il gratuit ?</summary><p>Oui, il fonctionne dans le navigateur, sans installation ni compte.</p></details>

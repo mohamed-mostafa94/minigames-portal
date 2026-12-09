@@ -1,10 +1,12 @@
 # boxgames.online live game slugs
-# generated 2026-12-09T09:59:27Z UTC | 212 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-09T10:14:27Z UTC | 220 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 10x10-block-puzzle-classic
 1941-frozen-front
+2-player-red-blue-pirates
 2048
 2048-x2-merge-blocks
+8bit-classic-pingpong
 archer-2023
 arrow-escape-maze-puzzle
 ball-sort-puzzle-game
@@ -49,6 +51,7 @@ dd-blocky
 defend-the-castle
 dispatch-panic
 dodge-the-bull
+dots-and-boxes-deluxe
 drag-racing-club
 draw-save-puzzle
 draw-the-path-puzzle
@@ -64,6 +67,7 @@ explainable-minesweeper
 faily-skater
 falling-fruits
 fidget-spinner-mania
+fire-and-water-stickman
 fit-cats
 flip-match
 flip-trickster-parkour-simulator
@@ -128,6 +132,7 @@ number-sum
 nut-sort-color-puzzle-game
 nuts-bolts-wood-screw-puzzle
 ocean-crash
+othello-reversi
 pack-the-van
 paco-paco
 parkourcraft
@@ -137,6 +142,7 @@ penguin-splash
 petdoku
 planet-escape
 poly-art
+pong-with-powers
 portal
 pour-coffee
 princess-rescue-fruit-connect
@@ -186,6 +192,8 @@ super-watermelon
 supercars-zombie-driving
 sweet-candy-mania
 swipy-basketball
+tank-duel
+tennis-1vs1
 tennis-open-2020
 tentrix
 the-lost-city-puzzle-match-3

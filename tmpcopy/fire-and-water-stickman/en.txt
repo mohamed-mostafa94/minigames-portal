@@ -1,0 +1,25 @@
+==TITLE
+Fire and Water Stickman - free online two-player platform game
+==DESC
+A two-player platform game in a block world: one player is the fire stickman, the other the water stickman, and together you collect the keys and reach the portal.
+==LEDE
+A two-player platform game in a block world: one player is the fire stickman, the other the water stickman, and together you collect the keys and reach the portal.
+==ALT
+fire and water stickman
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Fire and Water Stickman is a platform game for two. The publisher's description puts the pair at the start of an adventure: the stick figures must be quick and reach the portal as fast as possible, in a block world full of dangers. It is tagged as a two-player stickman, adventure and platformer game, and it runs here in a frame with nothing to install and no account.</p>
+<h2 class="sec">What the first screen shows</h2>
+<p>The level is built like a block world, with green grass tops on brown dirt, grey stone below, birch trees and a pool of water. Two small stick figures stand at the left edge, one blue and one orange-red, with a small key diagram above them showing W, A, S, D for one and the arrow keys for the other. Around the level are blue discs to collect, two gold keys, a pair of spikes, a spinning grey blade and a metal gate hanging from a block.</p>
+<h2 class="sec">Keys and the portal</h2>
+<p>The publisher says to find the keys in the houses and collect them, because without keys the portal will not open. In the frame the top bar already shows two key icons, one red and one blue, next to a heart counter that reads 5. Reaching the portal is the goal of every level, and the keys are what stand between you and it.</p>
+<h2 class="sec">Dangers</h2>
+<p>The block world is full of dangers, in the publisher's words. Spikes and spinning wheels are named in the description, and both are visible in the first frame: small grey spikes in the grass and a spinning blade near the water. Because there are two characters and one level, you will watch your partner hit these as often as you hit them yourself.</p>
+<h2 class="sec">Two players, one keyboard</h2>
+<p>The publisher lists the controls as WASD plus the arrow keys, which is one set of keys for each player, with a double jump available. The page treats this as a game for a computer keyboard, and keeps it off the phone shelves. Two people share one screen and one keyboard, and neither of you can finish a level without the other.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>WASD for one player and the arrow keys for the other, according to the publisher. A double jump is available.</p></details>
+<details><summary>Why will the portal not open?</summary><p>The publisher says the portal needs the keys, which you find in the houses in the level.</p></details>
+<details><summary>Who plays which stickman?</summary><p>One player is the fire stickman and the other the water stickman. In the first frame they are drawn in orange-red and blue.</p></details>
+<details><summary>Can I play on a phone?</summary><p>This page treats it as a keyboard game for two on one computer, so it is on the computer shelf only.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

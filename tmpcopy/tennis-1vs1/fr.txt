@@ -1,0 +1,25 @@
+==TITLE
+Tennis 1vs1 - jeu de tennis rétro gratuit à deux joueurs en ligne
+==DESC
+Un match de tennis rétro en pixels à deux sur un seul écran : une raquette à chaque bout du terrain, une balle à garder en jeu, et le premier à 10 points gagne.
+==LEDE
+Un match de tennis rétro en pixels à deux sur un seul écran : une raquette à chaque bout du terrain, une balle à garder en jeu, et le premier à 10 points gagne.
+==ALT
+tennis 1vs1
+==ARTICLE
+<h2 class="sec">De quoi s'agit-il</h2>
+<p>Tennis 1vs1 est un jeu de tennis au style rétro pour deux personnes. La description de l'éditeur tient en une ligne : jouer un match de tennis en 1 contre 1 avec un ami, montrer son talent et marquer 10 points. Il est classé sport, deux joueurs, balle, arcade et pixel, et il fonctionne ici dans un cadre, sans installation ni compte.</p>
+<h2 class="sec">Ce que montre le premier écran</h2>
+<p>Le terrain est vu de dessus et dessiné en aplats de pixels. Il est d'un vert vif avec des bandes pâles verticales, et un filet tracé comme une fine ligne sombre au milieu, avec un poteau à chaque bout. Une raquette bleue est en haut du terrain et une raquette orange en bas, avec une balle blanche posée juste au-dessus de l'orange. Deux boîtes de score affichent 0 - 0, l'une en bleu et l'autre en orange.</p>
+<h2 class="sec">Le match</h2>
+<p>Chaque joueur possède la raquette d'un bout du terrain, et le but est celui de tout jeu de tennis : renvoyer la balle et faire rater l'autre. L'objectif de l'éditeur est de 10 points. Comme chaque raquette ne couvre qu'un bout du terrain, un point se gagne en plaçant la balle là où l'autre raquette n'est pas.</p>
+<h2 class="sec">Deux sur un écran</h2>
+<p>Le bleu, l'orange et les deux boîtes de score servent à distinguer les deux joueurs. Vous jouez sur le même écran : pas de salon, pas d'attente, pas de match en ligne à trouver, vous passez la seconde raquette à la personne à côté de vous. Cette page n'affirme pas de mode de contrôle ni d'appareil précis, car la description de l'éditeur n'en indique aucun.</p>
+<h2 class="sec">Le style</h2>
+<p>Le style en pixels est voulu et sobre. Pas de personnages, pas de public, pas de menus sur le terrain lui-même, seulement les raquettes, la balle, le filet et les scores. L'écran reste lisible dans un échange rapide, et c'est tout ce que montre le premier écran.</p>
+==FAQ
+<details><summary>Combien de points faut-il pour gagner ?</summary><p>La description de l'éditeur parle de marquer 10 points.</p></details>
+<details><summary>Peut-on jouer contre l'ordinateur ?</summary><p>L'éditeur décrit un match en 1 contre 1 avec un ami. Cette page n'affirme pas de mode solo.</p></details>
+<details><summary>Combien de joueurs ?</summary><p>Deux. Le jeu est classé à deux joueurs et le terrain a une raquette bleue et une raquette orange.</p></details>
+<details><summary>Que signifient les couleurs ?</summary><p>Le bleu et l'orange marquent les deux côtés du terrain et les deux boîtes de score, pour que chaque joueur voie quel score est le sien.</p></details>
+<details><summary>Est-il gratuit ?</summary><p>Oui, il fonctionne dans le navigateur, sans installation ni compte.</p></details>

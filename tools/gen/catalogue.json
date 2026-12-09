@@ -3831,6 +3831,150 @@
     "ar": "Thief Puzzle",
     "fr": "Thief Puzzle"
    }
+  },
+  {
+   "slug": "othello-reversi",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "Othello-Reversi - free online game",
+    "ar": "ريفيرسي (أوثيلو) - لعبة مجانية اونلاين",
+    "fr": "Othello-Reversi - jeu gratuit en ligne"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "Othello-Reversi",
+    "ar": "ريفيرسي (أوثيلو)",
+    "fr": "Othello-Reversi"
+   }
+  },
+  {
+   "slug": "dots-and-boxes-deluxe",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "Dots and Boxes Deluxe - free online game",
+    "ar": "النقاط والمربعات - لعبة مجانية اونلاين",
+    "fr": "Dots and Boxes Deluxe - jeu gratuit en ligne"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "Dots and Boxes Deluxe",
+    "ar": "النقاط والمربعات",
+    "fr": "Dots and Boxes Deluxe"
+   }
+  },
+  {
+   "slug": "tennis-1vs1",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "Tennis 1vs1 - free online game",
+    "ar": "تنس للاعبين - لعبة مجانية اونلاين",
+    "fr": "Tennis 1vs1 - jeu gratuit en ligne"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "Tennis 1vs1",
+    "ar": "تنس للاعبين",
+    "fr": "Tennis 1vs1"
+   }
+  },
+  {
+   "slug": "8bit-classic-pingpong",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "8Bit Classic PingPong - free online game",
+    "ar": "بينغ بونغ كلاسيك - لعبة مجانية اونلاين",
+    "fr": "8Bit Classic PingPong - jeu gratuit en ligne"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "8Bit Classic PingPong",
+    "ar": "بينغ بونغ كلاسيك",
+    "fr": "8Bit Classic PingPong"
+   }
+  },
+  {
+   "slug": "pong-with-powers",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "Pong with Powers - free online game",
+    "ar": "بونغ مع القوى - لعبة مجانية اونلاين",
+    "fr": "Pong with Powers - jeu gratuit en ligne"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "Pong with Powers",
+    "ar": "بونغ مع القوى",
+    "fr": "Pong with Powers"
+   }
+  },
+  {
+   "slug": "tank-duel",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "Tank Duel - free online game",
+    "ar": "مبارزة الدبابات - لعبة مجانية اونلاين",
+    "fr": "Tank Duel - jeu gratuit en ligne"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "Tank Duel",
+    "ar": "مبارزة الدبابات",
+    "fr": "Tank Duel"
+   }
+  },
+  {
+   "slug": "fire-and-water-stickman",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "Fire and Water Stickman - free online game",
+    "ar": "النار والماء - لعبة مجانية اونلاين",
+    "fr": "Fire and Water Stickman - jeu gratuit en ligne"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "Fire and Water Stickman",
+    "ar": "النار والماء",
+    "fr": "Fire and Water Stickman"
+   }
+  },
+  {
+   "slug": "2-player-red-blue-pirates",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "2 Player Red Blue Pirates - free online game",
+    "ar": "القرصان الأحمر والأزرق - لعبة مجانية اونلاين",
+    "fr": "2 Player Red Blue Pirates - jeu gratuit en ligne"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "2 Player Red Blue Pirates",
+    "ar": "القرصان الأحمر والأزرق",
+    "fr": "2 Player Red Blue Pirates"
+   }
   }
  ]
 }

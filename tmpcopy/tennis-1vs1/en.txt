@@ -1,0 +1,25 @@
+==TITLE
+Tennis 1vs1 - free online two-player retro tennis game
+==DESC
+A retro pixel tennis match for two on one screen: one paddle at each end of the court, a ball to keep in play, and the first to 10 points taking the win.
+==LEDE
+A retro pixel tennis match for two on one screen: one paddle at each end of the court, a ball to keep in play, and the first to 10 points taking the win.
+==ALT
+tennis 1vs1
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Tennis 1vs1 is a retro-style tennis game for two people. The publisher's description is one line: play a 1vs1 tennis match with your friend, show your skills and get 10 points. It is tagged as a sports, two-player, ball, arcade and pixel game, and it runs here inside a frame with nothing to install and no account.</p>
+<h2 class="sec">What the first screen shows</h2>
+<p>The court is seen from above and drawn in flat pixel colours. It is bright green with pale stripes running up and down, and a net drawn as a thin dark line across the middle with a post at each end. A blue paddle sits at the top of the court and an orange paddle at the bottom, with a white ball resting just above the orange one. Two score boxes read 0 - 0, one in blue and one in orange.</p>
+<h2 class="sec">The match</h2>
+<p>Each player owns the paddle at one end of the court, and the job is the same as in any tennis game: send the ball back and make the other side miss it. The publisher's target is 10 points. Because each paddle only has to cover one end of the court, a point is won by placing the ball where the other paddle is not.</p>
+<h2 class="sec">Two on one screen</h2>
+<p>The blue and orange colours, and the two score boxes, are the way the game tells the two players apart. Both of you play on the same screen, so there is no lobby, no waiting and no online match to find: you hand the second paddle to whoever is next to you. This page does not claim a particular control method or device for the game, because the publisher's description does not list one.</p>
+<h2 class="sec">The look</h2>
+<p>The pixel style is deliberate and plain. There are no characters, no crowd and no menus on the court itself, only the paddles, the ball, the net and the scores. That keeps the screen easy to read in a fast rally, and it is the whole of what the first screen shows.</p>
+==FAQ
+<details><summary>How many points do I need to win?</summary><p>The publisher's description mentions getting 10 points.</p></details>
+<details><summary>Can I play against the computer?</summary><p>The publisher describes a 1vs1 match with a friend. This page does not claim a single-player mode.</p></details>
+<details><summary>How many players?</summary><p>Two. The game is tagged as a two-player game and the court has a blue paddle and an orange paddle.</p></details>
+<details><summary>What do the colours mean?</summary><p>Blue and orange mark the two sides of the court and the two score boxes, so each player can see which score is theirs.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

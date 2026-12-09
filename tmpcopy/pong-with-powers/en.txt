@@ -1,0 +1,25 @@
+==TITLE
+Pong with Powers - free online two-player Pong game with power-ups
+==DESC
+Pong with power-ups: hit the question-mark square to pick one up, press Space to use it, and score by sending the ball out of the far side. A keyboard game for two.
+==LEDE
+Pong with power-ups: hit the question-mark square to pick one up, press Space to use it, and score by sending the ball out of the far side. A keyboard game for two.
+==ALT
+pong with powers
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>Pong with Powers is the original paddle game with one change: there are power-ups. The publisher's description says your goal is to score as many points as possible, and that you score when the ball leaves the screen through the right side, which adds one point. The warning is that your opponent can score too. The game was made with the MicroStudio engine, and it is tagged as a two-player, ball, cool and arcade game.</p>
+<h2 class="sec">What the first screen shows</h2>
+<p>The frame is a black screen drawn in thin outlines. A pale blue paddle stands on the left and an orange paddle on the right, a small orange square is the ball, and a grey outlined square with a question mark floats near the right side. At the top of the screen is the line "Speed: 1.25x" and below it the score, here 0 - 1.</p>
+<h2 class="sec">The power-ups</h2>
+<p>The question-mark square is the power-up. According to the publisher you acquire one by hitting the square with your ball, and you use it by pressing SPACE. The publisher does not list what the power-ups do, so this page does not either. What the first screen does show is that the square sits in open space, in the path of a rally, where you have to aim the ball at it.</p>
+<h2 class="sec">Speed and score</h2>
+<p>The "Speed: 1.25x" line at the top shows that the ball's speed is a number the game tracks and displays, and in this frame it is already above 1. The score underneath is a plain count of points for each side, so you always know who is ahead while the rally speeds up.</p>
+<h2 class="sec">Keyboard, two players</h2>
+<p>To move, the publisher says to use the W and S keys or the arrow keys on your keyboard. It is a keyboard game for two people on the same computer, which is why this page keeps it off the phone shelves. There is no touch control to claim and no online lobby: the second player sits next to you.</p>
+==FAQ
+<details><summary>How do I move?</summary><p>With the W and S keys or the arrow keys, according to the publisher.</p></details>
+<details><summary>How do I get a power-up?</summary><p>Hit the square with the question mark with your ball. Press SPACE to use the power-up.</p></details>
+<details><summary>How do I score?</summary><p>By making the ball exit the screen through the right side, which adds 1 point. Your opponent can score as well.</p></details>
+<details><summary>Can I play on a phone?</summary><p>No. It is a keyboard game, so it needs a computer.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

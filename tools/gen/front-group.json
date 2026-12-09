@@ -56,7 +56,15 @@
     "galactic-pixel-storm": 0.86841392,
     "guilty-sniper": 0.86248851,
     "sand-truck": 0.7990104,
-    "thief-puzzle": 0.79465284
+    "thief-puzzle": 0.79465284,
+    "othello-reversi": 0.36649675116642644,
+    "dots-and-boxes-deluxe": 0.22103354379068452,
+    "tennis-1vs1": 0.27297163814244113,
+    "8bit-classic-pingpong": 0.16961811606451208,
+    "pong-with-powers": 0.1824719147142765,
+    "tank-duel": 0.15542423966190502,
+    "fire-and-water-stickman": 0.402785417991376,
+    "2-player-red-blue-pirates": 0.4114872444213182
   },
   "note": "Both of these were blank on the first read and both are live records: fractal-combat-x is \"Fractal Combat X\" (gameId L6TL9, scoreRanking 0.90726) and 10-blocks is \"10 Blocks\" (gameId 40621, scoreRanking 0.35751); both embeds answer 200. Neither has a page yet, so these values change no rendered order today.",
   "displayLast": [
