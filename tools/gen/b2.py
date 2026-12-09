@@ -335,6 +335,7 @@ EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100
               "height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--gpos,3/4);margin:auto}"
               "body.playing .stage-frame iframe{width:100%;height:100%}")
 EXTRA_CSS += (".b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--txt)}.b2-g .b2-grph a{color:inherit;text-decoration:none}.b2-g .b2-catstart{grid-column-start:1}")
+EXTRA_CSS += (".b2-more{display:block;margin:20px auto 8px;padding:11px 20px;border-radius:10px;border:1px solid #2C2C33;background:#16161A;color:#E9E9EC;font:inherit;font-weight:700;font-size:14px;cursor:pointer}.b2-more:hover{background:#1E1E24}.b2-nos ul{list-style:none;margin:0;padding:0 12px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.b2-nos li a{color:#C6CAD2;font-size:13.5px;text-decoration:none}")
 EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}"
 # A tile whose image is missing or fails shows the site mark on the palette, never a black
 # box with a name in it. Boxing tiles carry their own mark until the owner's artwork lands.
@@ -744,7 +745,7 @@ def write_out(path, s):
     p.write_text(s, encoding="utf-8")
 
 
-def grid_block(cards, intro_html=None, split_mobile=6, split_desk=20):
+def grid_block(cards, intro_html=None, split_mobile=6, split_desk=20, grid_id=None):
     """The tile grid, with the page intro inside it instead of above it.
 
     At 390 the paragraph sat between the count line and the grid and pushed the first
@@ -754,8 +755,9 @@ def grid_block(cards, intro_html=None, split_mobile=6, split_desk=20):
     position changes. Negative order values sort the leading tiles ahead of the
     paragraph, so the markup stays a single grid with no second wrapper.
     """
+    open_tag = '<div class="b2-g"%s>' % (' id="%s"' % grid_id if grid_id else "")
     if not intro_html:
-        return '<div class="b2-g">%s</div>' % "".join(cards)
+        return open_tag + "%s</div>" % "".join(cards)
     parts = []
     for i, c in enumerate(cards):
         if i < split_desk:
@@ -763,7 +765,7 @@ def grid_block(cards, intro_html=None, split_mobile=6, split_desk=20):
                           % (-4 if i < split_mobile else -2), 1)
         parts.append(c)
     parts.insert(split_mobile, intro_html)
-    return '<div class="b2-g">%s</div>' % "".join(parts)
+    return open_tag + "%s</div>" % "".join(parts)
 
 
 
@@ -960,6 +962,57 @@ def retarget_head(s, lang, path_for, title, desc):
     return s
 
 
+# A big list ships its first 60 tiles as markup and carries the rest as one compact
+# inline list that the page turns into cards as the reader scrolls. The weight that goes
+# away is the markup, not the links: every game past the first 60 also sits in a <noscript>
+# list of plain links, so a crawler or a reader with scripting off still reaches all of them.
+PAGE_SIZE = 60
+MORE_LABEL = {"en": "Show more games", "ar": "اعرض المزيد من الألعاب", "fr": "Afficher plus de jeux"}
+
+MORE_JS = ("<script>(function(){"
+           "var host=document.getElementById('b2more'),data=document.getElementById('b2rest'),"
+           "grid=document.getElementById('b2g');"
+           "if(!host||!data||!grid)return;"
+           "var items=null,at=0,busy=false,io=null;"
+           "function mk(it){var a=document.createElement('a');"
+           "a.className='b2-c'+(it[2]?' kb':'');a.href='/game/'+it[0]+'/';"
+           "var art=document.createElement('span');art.className='b2-art'+(it[3]?' bx':'');"
+           "var im=document.createElement('img');"
+           "im.src='/assets/icons/'+it[0]+'-240.v2.webp';"
+           "im.srcset='/assets/icons/'+it[0]+'-120.v2.webp 120w, /assets/icons/'+it[0]+'-240.v2.webp 240w';"
+           "im.sizes='(min-width:760px) 9vw, 30vw';im.alt=it[1];im.width=240;im.height=240;"
+           "im.loading='lazy';im.decoding='async';art.appendChild(im);"
+           "var nm=document.createElement('span');nm.className='b2-nm'+(it[4]?' long':'');"
+           "nm.textContent=it[1];a.appendChild(art);a.appendChild(nm);return a;}"
+           "function load(){if(busy||!items)return;busy=true;"
+           "var f=document.createDocumentFragment(),end=Math.min(at+60,items.length);"
+           "for(var i=at;i<end;i++)f.appendChild(mk(items[i]));at=end;grid.appendChild(f);"
+           "if(at>=items.length){if(io)io.disconnect();host.parentNode.removeChild(host);}else{busy=false;}}"
+           "function init(){try{items=JSON.parse(data.textContent)}catch(e){items=[]}"
+           "if(!items||!items.length){host.parentNode.removeChild(host);return;}"
+           "if(!('IntersectionObserver' in window)){load();return;}"
+           "io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)load();});},"
+           "{rootMargin:'800px 0px'});io.observe(host);}"
+           "host.addEventListener('click',load);"
+           "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();"
+           "})();</script>")
+
+
+def paged_tail(games, lang):
+    """The rest of a long list: compact data, a scroll trigger, and a no-JS link list."""
+    rest = games[PAGE_SIZE:]
+    if not rest:
+        return ""
+    items = [[g["slug"], g["name"][lang], 1 if g["slug"] in KB else 0,
+              1 if g["slug"] in TAG_OF else 0, 1 if len(g["name"][lang]) > 26 else 0] for g in rest]
+    data = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    nos = "".join('<li><a href="/game/%s/">%s</a></li>' % (g["slug"], esc(g["name"][lang])) for g in rest)
+    return ('<div id="b2more"><button type="button" class="b2-more">%s</button></div>'
+            '<script type="application/json" id="b2rest">%s</script>'
+            '<noscript><ul class="b2-nos">%s</ul></noscript>%s'
+            % (MORE_LABEL[lang], data, nos, MORE_JS))
+
+
 def build_cat(lang, cat):
     path = {"en": "category/%s/index.html", "ar": "ar/category/%s/index.html",
             "fr": "fr/category/%s/index.html"}[lang] % cat
@@ -995,7 +1048,9 @@ def build_cat(lang, cat):
     out.append('<p class="b2-catprose">%s</p>' % PROSE[cat][lang])
     if cat == "sports":
         out.append('<p class="b2-taglink"><a href="%s">%s</a></p>' % (tag_href(lang), TAG_LABEL[lang]))
-    out.append('<div class="b2-g">%s</div>' % "".join(card(g, lang, eager=(i < 6)) for i, g in enumerate(games)))
+    cards = [card(g, lang, eager=(i < 6)) for i, g in enumerate(games)]
+    out.append('<div class="b2-g" id="b2g">%s</div>' % "".join(cards[:PAGE_SIZE]))
+    out.append(paged_tail(games, lang))
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
     write_out(path, "".join(out))
 
@@ -1024,8 +1079,11 @@ def build_all(lang):
     out.append(chips(lang, "all"))
     out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p></div>'
                % (COUNTS["all"], t["games"], t["install"]))
-    out.append(grid_block([card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)],
-                          lede.replace('class="lede"', 'class="b2-sub"') if lede else None))
+    cards = [card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)]
+    out.append(grid_block(cards[:PAGE_SIZE],
+                          lede.replace('class="lede"', 'class="b2-sub"') if lede else None,
+                          grid_id="b2g"))
+    out.append(paged_tail(ORDER, lang))
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
     write_out(path, "".join(out))
 
