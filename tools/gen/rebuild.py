@@ -98,6 +98,7 @@ STEPS = [
     # An article paragraph may not repeat a phrase, and no Arabic page may show a paragraph
     # of Latin text: the re-titling step once prepended the English name on every build.
     "fix_ar_article_lead.py",
+    "fix_dup_paragraphs.py",
     "check_article_prose.py",
     # Again, last of all: og:image:alt is the page title, and the Arabic title and h1 fixers run
     # after version_assets, so a single early pass leaves the alt text on the old title.

@@ -185,6 +185,10 @@ def apply_insert(s, anchor, text):
             continue
         cut = min(ends)
         cut = s.find(">", cut) + 1
+        if " ".join(blocks[0].split()) in s:
+            # Already inserted on an earlier build: the anchor stays where it is, so an insert
+            # row matches again every time. Fourteen copies of one paragraph came from this.
+            return s, 1
         ins = "".join("\n<p>%s</p>" % esc_html(" ".join(b.split())) for b in blocks)
         return s[:cut] + ins + s[cut:], 1
     return s, 0
@@ -239,6 +243,11 @@ def main():
         elif r["kind"] == "insert":
             s, n = apply_insert(s, r["old"], r["new"])
             ok = " ".join(r["new"].split("\n")[0].split()) in s
+        elif r["kind"] == "delete_one":
+            # a duplicated block: remove one copy and leave the other, so success is "an element
+            # was removed", not "the text is gone"
+            s, n = apply_delete(s, r["old"])
+            ok = n > 0
         elif r["kind"] == "delete":
             s, n = apply_delete(s, r["old"])
             if not n:                      # the words sit inside a block that carries more than them
