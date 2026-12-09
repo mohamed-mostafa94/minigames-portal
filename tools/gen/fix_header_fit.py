@@ -29,7 +29,11 @@ STYLE = """<style id="hdr-fit">
  .b2-hd .b2-srch{flex:0 0 34px;width:34px;height:34px;padding:0;justify-content:center;margin-inline-start:auto}
  .b2-hd .b2-srch input.b2-sq{display:none}
  .b2-hd .b2-srch svg{width:16px;height:16px;flex:0 0 16px}
- .b2-gbar{overflow:hidden}
+.b2-gbar{overflow:hidden}
+ .b2-gbar .b2-lgs-dw{display:none}
+ .b2-gbar .b2-srch{flex:0 0 34px;width:34px;height:34px;padding:0;justify-content:center}
+ .b2-gbar .b2-srch input.b2-sq{display:none}
+ .b2-gbar .b2-srch svg{width:16px;height:16px;flex:0 0 16px}
  .b2-lgs{gap:2px}
  .b2-lg{min-width:24px;padding:0 4px;font-size:10px;height:28px}
 }
