@@ -1,4 +1,6 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><title>UNDERRUN</title>
+<!DOCTYPE html><html><head>
+<script>try{var t=localStorage.getItem('bg_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<meta charset="UTF-8"><title>UNDERRUN</title>
 <!--
  _   _ _   _______ _________________ _   _ _   _ 
 | | | | \ | |  _  \  ___| ___ \ ___ \ | | | \ | |
@@ -1947,4 +1949,5 @@ audio_init(function(){
 });
 
 
-</script></body></html>
+</script><script>(function(){var b=document.getElementById('themeBtn');if(!b)return;var L=['system','light','dark'],N={system:'System',light:'Light',dark:'Dark'};function cur(){try{return localStorage.getItem('bg_theme')||'system'}catch(e){return 'system'}}function paint(){b.textContent='Theme: '+N[cur()]}b.addEventListener('click',function(){var c=cur(),n=L[(L.indexOf(c)+1)%3];try{if(n==='system')localStorage.removeItem('bg_theme');else localStorage.setItem('bg_theme',n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script>
+</body></html>

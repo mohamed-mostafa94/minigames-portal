@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+<script>try{var t=localStorage.getItem('bg_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+
 <meta charset="utf-8">
-<meta name="build" content="27db2faf6af4">
-<meta name="deploy-commit" content="98489d99d404">
+<meta name="build" content="b512b07291b2">
+<meta name="deploy-commit" content="b249ee5c3ef7">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="googlebot" content="noindex, nofollow">
@@ -114,8 +116,9 @@
 
 <footer>
   <p>هذه الصفحة غير مفهرسة في محركات البحث، وهي منشورة لقراءتها مباشرة فقط. النسخة الإنجليزية: <a href="/ar/towam-privacy/" rel="noopener">Privacy Policy (English)</a>.</p>
-</footer>
+ <button class="theme-btn" id="themeBtn" type="button">Theme: System</button></footer>
 
 </main>
+<script>(function(){var b=document.getElementById('themeBtn');if(!b)return;var L=['system','light','dark'],N={system:'System',light:'Light',dark:'Dark'};function cur(){try{return localStorage.getItem('bg_theme')||'system'}catch(e){return 'system'}}function paint(){b.textContent='Theme: '+N[cur()]}b.addEventListener('click',function(){var c=cur(),n=L[(L.indexOf(c)+1)%3];try{if(n==='system')localStorage.removeItem('bg_theme');else localStorage.setItem('bg_theme',n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script>
 </body>
 </html>
