@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<script>try{var bgT=localStorage.getItem('bg_theme');if(bgT==='light'||bgT==='dark')document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>
+<script>try{var bgT=localStorage.getItem('bg_theme');if(bgT!=='light'&&bgT!=='dark'){bgT=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>
 
 <link rel="preload" as="fetch" href="/shared/index.wasm.br" crossorigin="anonymous">
 <meta charset="utf-8">
-<meta name="build" content="d3d507400bf4">
-<meta name="deploy-commit" content="a17e16e6074f">
+<meta name="build" content="d708b7d61718">
+<meta name="deploy-commit" content="a3d961fe9cc4">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>لعبة 2048 — حرّك اللوح كله وادمج الأرقام مجاناً في متصفحك</title>
 <meta name="description" content="العب 2048 عبر الإنترنت مجاناً في متصفحك. حرّك البلاطات وادمج الأرقام المتشابهة حتى تصل إلى 2048. شبكة 4x4 أو 5x5، وتعمل على الهاتف والحاسوب.">

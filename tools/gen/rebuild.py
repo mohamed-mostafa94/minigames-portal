@@ -153,6 +153,7 @@ STEPS = [
     "themeify.py",
     # The colour control belongs in the footer, by the owner's decision: the header
     # keeps the wordmark, the languages and the search.
+    "fix_theme_blocks.py",
     "fix_theme_footer.py",
     # The cube, left of the wordmark in the same link, and the search field fit that
     # the header has room for now the colour control is in the footer.

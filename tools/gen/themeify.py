@@ -111,8 +111,7 @@ def fix(s: str) -> str:
 
 
 
-PRE = ('<script>try{var bgT=localStorage.getItem(\'bg_theme\');'
-       'if(bgT===\'light\'||bgT===\'dark\')document.documentElement.setAttribute(\'data-theme\',bgT);}catch(e){}</script>\n')
+PRE = ("<script>try{var bgT=localStorage.getItem('bg_theme');if(bgT!=='light'&&bgT!=='dark'){bgT=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>" + '\n')
 BTN = ' <button class="theme-btn" id="themeBtn" type="button">Theme: System</button>'
 JS = ('<script>(function(){var b=document.getElementById(\'themeBtn\');if(!b)return;'
       'var L=[\'system\',\'light\',\'dark\'],N={system:\'System\',light:\'Light\',dark:\'Dark\'};'
