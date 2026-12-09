@@ -54,8 +54,13 @@ def main():
             # shelf paragraph rather than stacking on top of it
             new_body = line
         else:
-            # the English name belongs in the body once; the page's own opening line stays after it
-            new_body = body if body.startswith(line) else line + " " + body
+            # the English name belongs in the body once. Where the page's own hook also used the
+            # English title, the catalogue carries a reworded hook and that is what follows the line.
+            hook = row.get("ar_hook")
+            if hook:
+                new_body = line + " " + esc(hook)
+            else:
+                new_body = body if body.startswith(line) else line + " " + body
         s = s[:m.start()] + m.group(1) + new_body + m.group(3) + s[m.end():]
         if s != old:
             p.write_text(s, encoding="utf-8")
