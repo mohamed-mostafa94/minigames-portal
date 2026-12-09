@@ -227,16 +227,18 @@ function build() {
     units.length = 0; over = null; elapsed = 0; banner.className = '';
     combat.byKind = {}; combat.shotsByKind = {}; combat.melee = { ayyubid: 0, crusader: 0 }; combat.diedMidSwing = 0; combat.diedSwingMax = 0;
     combat.interrupted = 0; combat.interruptedBy = {}; combat.rankStrikes = 0; combat.swingStarts = {}; combat.arrowBroken = 0;
-    army('ayyubid', listFor('ayyubid'), -SET.gap, 1);
-    army('crusader', listFor('crusader'), SET.gap, -1);
+    // the player commands the Ayyubid line: it stands nearest the camera and the Crusaders are the
+    // enemy in the distance, so a player victory is a Muslim victory by construction
+    army('ayyubid', listFor('ayyubid'), SET.gap, -1);
+    army('crusader', listFor('crusader'), -SET.gap, 1);
     // the horse archers hold at bowshot; everyone else closes
     for (const u of units) if (u.role === 'archer') u.bow = true;
     alignWeapons();
     if (SET.hero !== false) {
     // the hero rides behind Saladin's line, a head taller than the rest
-    const k = spawn('crusader-mounted', 'crusader', 0, SET.gap + 2.4);
+    const k = spawn('crusader-mounted', 'crusader', 0, -(SET.gap + 2.4));
     k.mesh.scale.setScalar(1.05); k.leader = true; k.hp = k.maxHp = 150; k.dmg = 16;
-    const h = spawn(hero(), 'ayyubid', 0, -(SET.gap + 2.4));
+    const h = spawn(hero(), 'ayyubid', 0, SET.gap + 2.4);
     h.mesh.scale.setScalar(1.05); h.hero = true; h.hp = h.maxHp = 150; h.dmg = 16;
     // who holds at bowshot and who closes: the two leaders are the asymmetry under test
     h.bow = SET.heroBow;
