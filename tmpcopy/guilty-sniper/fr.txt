@@ -1,0 +1,22 @@
+==TITLE
+Guilty Sniper - jeu de cibles pixel gratuit en ligne
+==DESC
+Une foule en noir et blanc de petits personnages crânes, un seul coupable, et une rangée limitée de balles pour trouver le bon. Repérez le visage de l'encadré TARGET avant la fin du temps.
+==LEDE
+Une foule en noir et blanc de petits personnages crânes, un seul coupable, et une rangée limitée de balles pour trouver le bon. Repérez le visage de l'encadré TARGET avant la fin du temps.
+==ALT
+guilty sniper
+==ARTICLE
+<h2 class="sec">C'est quoi</h2>
+<p>Un jeu de cibles en pixels, en noir et blanc sur un fond blanc. Une foule de petits personnages crânes coiffés de chapeaux flotte sur l'écran, et un seul est le visage que vous cherchez.</p>
+<h2 class="sec">Comment ça se joue</h2>
+<p>L'encadré TARGET dans le coin montre le visage à trouver, avec un multiplicateur en dessous, et la foule continue de bouger pendant la recherche. La rangée de petites caisses sous le score, c'est vos munitions : elles ne se rechargent pas seules, donc un tir au hasard se paie. Une longue barre à côté du score se vide au fil de la manche.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Net et simple : fond blanc, dessin au trait noir, et le même petit crâne répété avec des chapeaux et des poses différents pour que les mauvais ressemblent presque aux bons. L'interface est en grosses lettres pixel.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. La description de l'éditeur insiste sur la vitesse et sur les munitions plutôt que sur les dégâts : choisissez vos tirs et continuez à chercher.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Un jeu de cibles en pixels : trouvez le visage de l'encadré TARGET dans une foule mouvante.</p></details>
+<details><summary>Les munitions sont-elles limitées ?</summary><p>Oui, la rangée de caisses sous le score, ce sont vos munitions, et elles diminuent.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>Ça marche sur téléphone ?</summary><p>Oui, le jeu est dessiné pour un téléphone tenu à la verticale.</p></details>

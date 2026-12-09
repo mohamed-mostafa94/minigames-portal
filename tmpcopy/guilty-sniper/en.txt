@@ -1,0 +1,22 @@
+==TITLE
+Guilty Sniper - free online pixel target game
+==DESC
+A black-and-white crowd of little skull characters, one of them guilty, and a limited row of bullets to pick the right one out. Find the face in the TARGET box before the time runs out.
+==LEDE
+A black-and-white crowd of little skull characters, one of them guilty, and a limited row of bullets to pick the right one out. Find the face in the TARGET box before the time runs out.
+==ALT
+guilty sniper
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A pixel target game drawn in black and white on a plain white field. A crowd of small skull characters in hats drifts around the screen, and only one of them is the face you are looking for.</p>
+<h2 class="sec">How it plays</h2>
+<p>The TARGET box in the corner shows the face you need, with a multiplier under it, and the crowd keeps moving while you search. A row of small boxes under the score line is your ammunition, and it does not refill by itself, so a wild shot costs you. A long bar runs beside the score and empties as the round goes on.</p>
+<h2 class="sec">How it looks</h2>
+<p>Stark and simple: white background, black line art, and the same little skull figure repeated in different hats and poses so the wrong ones look almost right. The HUD is chunky pixel lettering.</p>
+<h2 class="sec">Good to know</h2>
+<p>Free in the browser, no install and no account. The game's own description puts the emphasis on speed and on watching your ammunition rather than on casualties, so pick your shots and keep looking.</p>
+==FAQ
+<details><summary>What kind of game is it?</summary><p>A pixel target game: find the face shown in the TARGET box among a moving crowd.</p></details>
+<details><summary>Is there limited ammo?</summary><p>Yes, the row of boxes under the score is your ammunition and it runs down.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, it is drawn for a phone held upright.</p></details>
