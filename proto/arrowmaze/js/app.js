@@ -56,7 +56,12 @@
 
   /* ============ GamePix SDK adapter (v3, verified against partners.gamepix.com/sdk/doc/javascript) ============ */
   var GPX = (function () {
-    var g = (typeof window.GamePix !== 'undefined' && window.GamePix) ? window.GamePix : null;
+    /* The network SDK only serves inside the network's own player. On our domain, and on
+       local previews, the adapter is inert: no lifecycle, no ads, no pause handling. The
+       package still ships the SDK tag exactly as the network requires it. */
+    var host = (location.hostname || '').toLowerCase();
+    var ours = /(^|\.)boxgames\.online$/.test(host) || host === 'localhost' || host === '127.0.0.1' || location.protocol === 'file:';
+    var g = (!ours && typeof window.GamePix !== 'undefined' && window.GamePix) ? window.GamePix : null;
     function safe(fn) { try { return fn(); } catch (e) { return null; } }
     return {
       present: !!g,
@@ -608,11 +613,24 @@
   /* An ad call must never hold the game hostage: if the SDK does not answer, move on.
      The SDK pauses the game for an ad and resumes it afterwards; when no player answers the
      resume never arrives, so the call settling is what clears the pause. */
+  function adOnScreen() {
+    var f = document.querySelectorAll('iframe');
+    for (var i = 0; i < f.length; i++) {
+      var r = f[i].getBoundingClientRect();
+      if (r.width > 120 && r.height > 120) return true;
+    }
+    return !!document.querySelector('[id*="gamepix" i], [class*="gamepix" i], [id*="gpx" i]');
+  }
   function raceAd(p, ms, fallback) {
     adInFlight = true;
-    return Promise.race([p, new Promise(function (res) { setTimeout(function () { res(fallback); }, ms); })])
+    var timedOut = false;
+    var timer = new Promise(function (res) { setTimeout(function () { timedOut = true; res(fallback); }, ms); });
+    return Promise.race([p, timer])
       .catch(function () { return fallback; })
       .then(function (r) {
+        /* The call has not answered but an ad is still on screen: keep the pause and let the
+           SDK's resume, or the ceiling, lift it. Clearing here would run the level behind the ad. */
+        if (timedOut && adOnScreen()) return r;
         adInFlight = false;
         clearTimeout(pauseWatchdog); clearTimeout(pauseCeiling);
         clearPause();
