@@ -1,0 +1,482 @@
+{
+ "10x10-block-puzzle-classic": {
+  "src": "b43fa3634cdb0af3698962e807d7acf82f925e9e"
+ },
+ "1941-frozen-front": {
+  "src": "e8a4674f9755d2876ff5d6cf5c5a7161198f16a0"
+ },
+ "2-player-red-blue-pirates": {
+  "src": "4009e733b2ff71a5eaff357741f5ab2c0e1ff519"
+ },
+ "2048": {
+  "src": "09cfc45659876c35e85a08a0bb9539944a75f999"
+ },
+ "2048-x2-merge-blocks": {
+  "src": "7a72762610f673f98096caa04c3b60fc51ec61ae"
+ },
+ "8bit-classic-pingpong": {
+  "src": "cbc58999626cb35b67e4e65cc50ae35115049845"
+ },
+ "archer-2023": {
+  "src": "1237a75975aa7c13c905448f40cd7a73a2292262"
+ },
+ "arrow-escape-maze-puzzle": {
+  "src": "e04d9dd793640c66764e52ef67dd7aa16d8c961f"
+ },
+ "ball-sort-puzzle-game": {
+  "src": "2ffb48d81730f70590181b67ffa89d49b3648c56"
+ },
+ "basket-champs": {
+  "src": "7488cf0672bba33b929fb73613a5db54c144a006"
+ },
+ "basketball-stars": {
+  "src": "01ea258996c4b59e1cb34fe36d75f6a2f85ad7ea"
+ },
+ "battle-shot-elite": {
+  "src": "3e4e56cfeb4a3c00fe46da35d450e13dd7a50b17"
+ },
+ "beach-bowling-3d": {
+  "src": "1a3f65057a5e0812b3d875746edde9eea57329b0"
+ },
+ "big-donuts-mania": {
+  "src": "dcc24fe7e35f4e3a51b2d8bb95d5fdbe627dab11"
+ },
+ "blocks": {
+  "src": "7e9bb45910124f2f9392f7f98d0c9a31ab5da09f"
+ },
+ "bomber-friends": {
+  "src": "8fc29d8f841e9df53934947e030268be43c1966d"
+ },
+ "boost-balloon": {
+  "src": "41b4dfe514320dbae33c5efd2a29ab7edf72eefa"
+ },
+ "bouncing-egg": {
+  "src": "9153916fc9c089f89de54dc0f38f38a9014d983e"
+ },
+ "bouncy-dunk": {
+  "src": "f7ea3439053770a15b4f34e08053cbe9049db129"
+ },
+ "boxing-hero-punch-champions": {
+  "src": "f08e68b9ee57f543cfb70ed7e14f00d587c04ac1"
+ },
+ "boxing-stars": {
+  "src": "c89dcf8d90adf955e0fdc21bc47d186db19d09f8"
+ },
+ "break-ice": {
+  "src": "f70518539eda761835f263bb87ce26b41cb615c0"
+ },
+ "breakit": {
+  "src": "1c2c95fb3e3a5b41d74bd183f2c38a6831deea4b"
+ },
+ "bricks-breaker-deluxe": {
+  "src": "01c5ca53018a6cbfd8818918e1a3cc571fc6f5f9"
+ },
+ "brutal-zombies": {
+  "src": "a143635467a6550e86be0c2fdeb58588bab2cf25"
+ },
+ "buba-jumpe": {
+  "src": "63d4f501549dcce99b4859ccf36ad4517fd81faf"
+ },
+ "bubble-shooter-pop": {
+  "src": "11bab5bfac43d956e84482180f2b6beac024be7f"
+ },
+ "bus-parking-out": {
+  "src": "cbcd0d57da014ba7bcdd01471ff8865cc6ae1089"
+ },
+ "castel-war-3d": {
+  "src": "6fabedd78c3b620243653ac944a7228a8d43b86f"
+ },
+ "cat-clicker": {
+  "src": "5e33b809894a17e72661172b7b13b8e26ceedcd5"
+ },
+ "cerkio": {
+  "src": "f858163850304b0a364b961b5a5d98413227b173"
+ },
+ "chasinghunters": {
+  "src": "39136784551ff04bc29130ab158285f322819be5"
+ },
+ "checkers-legend": {
+  "src": "0c5fe1b89887cfa76ef97452288ab64db0a506f1"
+ },
+ "colony-flow": {
+  "src": "ec836c8a67fb33a9315b450d0f15539bee2e42c3"
+ },
+ "color-blast": {
+  "src": "6c5a040c07d58079034a1f0228780a68e164d923"
+ },
+ "color-blocks": {
+  "src": "1a21426077806f7c2df9e5f3ae3d77ea2e72c13c"
+ },
+ "colored-water-and-pin": {
+  "src": "a787606ff1907d23c4f0557181429369ec005f1d"
+ },
+ "combat-landing": {
+  "src": "09154f0496effed1bfd45650816e7dbad5c835e8"
+ },
+ "commando-force-2": {
+  "src": "1063dee82afee5f74ec1ff3098b5d3bb77b38805"
+ },
+ "connect-3": {
+  "src": "d2c4a6de2b38d2f32b499b51eb63173cf42b60f0"
+ },
+ "counter-stickman": {
+  "src": "f877430f78b2b1b50969854cc5f7ced60643d088"
+ },
+ "cubica": {
+  "src": "d1ddaafcfcc055147157bcf006932ce894963a1c"
+ },
+ "cut-the-rope": {
+  "src": "79fab3560e20ddcbb9b812f19ee38cca6bad4f6f"
+ },
+ "cut-the-rope-experiments": {
+  "src": "aab199d2559c93a9e2759514c7796f1331777686"
+ },
+ "cut-the-rope-magic": {
+  "src": "91837cda771e48273c015d13822f6ab6e7bb92cb"
+ },
+ "daruma-matching": {
+  "src": "4ae4eb830def7917568223e352f3033be5b86af4"
+ },
+ "dd-blocky": {
+  "src": "700bed3fb0670eae549f4c173e6f07da64cafbb6"
+ },
+ "defend-the-castle": {
+  "src": "ce17bde2776a72ef530abb50e33dbe9005074a31"
+ },
+ "dispatch-panic": {
+  "src": "10ebba6b056872a043d83307f144cad2aea3d63c"
+ },
+ "dodge-the-bull": {
+  "src": "9fdfd2c8f6b9efddfeb20d413cf378f4d4e0adef"
+ },
+ "dots-and-boxes-deluxe": {
+  "src": "04fbcaea30d60e7d449e64d8426bb210b7475bb4"
+ },
+ "drag-racing-club": {
+  "src": "a68a04d4f6e016f6690630b73d166764e3d86d46"
+ },
+ "draw-save-puzzle": {
+  "src": "e67f1a4a108101c4810e90ccf16f0b751e9f0e96"
+ },
+ "draw-the-path-puzzle": {
+  "src": "9613412901e7e486a0474b3c5826cc96f8383583"
+ },
+ "drop-planets": {
+  "src": "3535bd48fde54649ca4f564ffbed76d53810c430"
+ },
+ "drop-the-number-merge-game": {
+  "src": "a001aec9b272108b7c7788eed2735e70eacc2083"
+ },
+ "drunken-duel": {
+  "src": "3b1df7b5f485ebed8706a9a030002a5f936e6bc4"
+ },
+ "epic-duck": {
+  "src": "bfb59949ee65a28c4a0cecb0dd41c1e4d90f54b9"
+ },
+ "everything-forge": {
+  "src": "e956d14c2e948ec1a09af93d50b9d6a90d8b8abf"
+ },
+ "evil-invader": {
+  "src": "7514c3b91e68597fbd376452d10d15c23b64ae42"
+ },
+ "explainable-minesweeper": {
+  "src": "d60d2d0f3137a225b72d05dcf9204c89456ead6a"
+ },
+ "faily-skater": {
+  "src": "a5cc7390fede03ed020bcda5411299cd2bdd128e"
+ },
+ "falling-fruits": {
+  "src": "3737bd98c8a0e9b3499a9fb0093b4d738377183b"
+ },
+ "fidget-spinner-mania": {
+  "src": "d71f6d9c4902ea7384169bc256f17b7ae33b4c2e"
+ },
+ "fire-and-water-stickman": {
+  "src": "457d9c7c6be635cc8afd82b77dc2e1938cb58f26"
+ },
+ "fit-cats": {
+  "src": "fb78fe6768432eae397b3547c7112ac42565b713"
+ },
+ "flip-match": {
+  "src": "1c2a1d44e7ed2c19ad9f2e4b43d3ea6743385fb7"
+ },
+ "flip-trickster-parkour-simulator": {
+  "src": "d0e5ec39d0ca5464a9c978b23d61494013acac60"
+ },
+ "foot-chinko": {
+  "src": "e57f7a2fa885c1ec19855304b43615121710466e"
+ },
+ "football-heads": {
+  "src": "3adc5904fbd161363034e216d7db74494f9711a7"
+ },
+ "football-masters": {
+  "src": "d9bd63ae2478c74235c093ae0ea15d77a381d0c2"
+ },
+ "football-panda": {
+  "src": "2ac292072e6c9bdf00b8982d54b778560aa06c9a"
+ },
+ "fps-sniper-shooting": {
+  "src": "69159b6dcdb3d4e93dee96fcd5461b1056626b7d"
+ },
+ "fractal-combat-x": {
+  "src": "95f77cf52aa2290cf5e8a5f174e71ce820c99a30"
+ },
+ "frontline-assault": {
+  "src": "998cc8ad512650b879207060b2d74bfbcf3aef4b"
+ },
+ "fruit-merge-reloaded": {
+  "src": "e5e95a30741e5837a775a298ff1887983e18373a"
+ },
+ "fruitmaster": {
+  "src": "d0812e04ace2e90adf8c3fcb6771d840bee89c3c"
+ },
+ "galactic-pixel-storm": {
+  "src": "f93d3ff7f4f0a4fbf8763695857544bc0d5cf1ea"
+ },
+ "gelatino": {
+  "src": "0f9b379209a8e2b9c16273eeb84ce3a2a7da1f64"
+ },
+ "gemcrafter": {
+  "src": "26021d5049ba1be58be5b3eb018279d9449eceea"
+ },
+ "geom-etrys": {
+  "src": "2ac895ef552a0b7d1a218d7cf013ce97b5560292"
+ },
+ "get-10": {
+  "src": "032339623410826cd2bcdc22c717a3fca6f006c8"
+ },
+ "go-chicken-go": {
+  "src": "2b81ee8039972727f24377273cd096d798742e82"
+ },
+ "gold-miner": {
+  "src": "3c9f418e94d2d7da40f850bbf80ee183e8a52d77"
+ },
+ "golf-orbit": {
+  "src": "2f647feace97fac28e24140f02d335d55cf8c98f"
+ },
+ "good-flower-master": {
+  "src": "0f5e1b5b7b2192cfea26e2c613da7e8ce505af18"
+ },
+ "gravity-merge": {
+  "src": "aafbc2a0f61d0dfd41f069665836e469e945356f"
+ },
+ "green-slaughter": {
+  "src": "0a4395cfdf0502c075d6b7553d581f56e6adb331"
+ },
+ "guilty-sniper": {
+  "src": "fcec7e86aa28532c061ede06a4e39f2c38bdd66b"
+ },
+ "happy-color-sort-puzzle": {
+  "src": "9e1ea549192fd7f8067f6141fea13bdcb23ff554"
+ },
+ "helix-blitz": {
+  "src": "9a7195e817be86f574ee3f7ede12b53bd53f548c"
+ },
+ "house-design-match-3": {
+  "src": "9077e604c84a285e4824d9ffdbf99c447df57382"
+ },
+ "hungry-sheep": {
+  "src": "9612432c0726f88a599f0f7e3bda0f7634d0388a"
+ },
+ "ice-ball-run": {
+  "src": "d825dad7a1c8a2ad6f54d83c51d5e8afd32a715f"
+ },
+ "icy-purple-head": {
+  "src": "9dbb07c16d12cba1e392ffd2bec9d873eceb7ad0"
+ },
+ "idle-gold-miner": {
+  "src": "fd3e2e95300d109e172208d6641ba7c97ac6ac10"
+ },
+ "in-space": {
+  "src": "ce278e2b30df4f27e18f14647864034b99de854c"
+ },
+ "injection-invasion": {
+  "src": "e8df42db8204e21f88b909f4048baca8f46eec96"
+ },
+ "jelly-mash": {
+  "src": "de53a6014d9e50942bbffda4ead9faa4acd8f932"
+ },
+ "jelly-mix-up": {
+  "src": "ebed527e4b50c98065ace703269b6583858c1f6a"
+ },
+ "jewel-aquarium": {
+  "src": "14da5dfbe0a125989dfa739603c27459879743f2"
+ },
+ "jewel-blocks": {
+  "src": "3ec9659e78a60f2e863bd47746a45855fb7f8af8"
+ },
+ "jewel-legend": {
+  "src": "02be88f45adf8a4bfdc4e199d95acecd5567238a"
+ },
+ "just-bubbles": {
+  "src": "6cb54715fc0484ff5efd34a5d7111e84ee8f5c12"
+ },
+ "just-golf": {
+  "src": "9fd0437313fa73820c6f60a77c4f05379acc09d4"
+ },
+ "kaiten-sushi": {
+  "src": "e34778d67637ad6a5b1666a1435f32deea307e5e"
+ },
+ "knockback-knights": {
+  "src": "2e71d2c6c262fd9fcbbda34f7625e554783a26af"
+ },
+ "kobadoo-flags": {
+  "src": "6b334740730785888b8fec68c69c58ed0f19a6c0"
+ },
+ "kobadoo-shapes": {
+  "src": "e8261074c7fee56d9da753798111e654d2e7ddfa"
+ },
+ "laser-maze": {
+  "src": "3c4abf1c2896e910be328e7f99467a46d4787452"
+ },
+ "lipuzz-water-sort-puzzle": {
+  "src": "597d8f31831be7a66b67109bcb98ebc642901013"
+ },
+ "mad-racing-hill-climb": {
+  "src": "24709d91801328320d73a1831ee4f35e9417e6e7"
+ },
+ "mahjong-master-2": {
+  "src": "936bba8e22d144d1389c540a8f5c31b66a9c92d2"
+ },
+ "match-4": {
+  "src": "b20ae0c01df6ad5435d16803d51de2ab54105833"
+ },
+ "merge-3d-match-3-balloons": {
+  "src": "079cb7cc626525071d079d76daaf7af79d472aa4"
+ },
+ "merge-dragons": {
+  "src": "d9f3efa93dda170acc92d92315fb2ff839f24162"
+ },
+ "merge-for-renovation": {
+  "src": "410726d9f83b34b90c9c3fa780a5b39bf2f37fac"
+ },
+ "microplastics-feeding": {
+  "src": "226fadcebfd9342526cc3629ba2f85a732d301f1"
+ },
+ "minesweeper": {
+  "src": "74dac2b4df32e3707ceb71b13d1d0df1a6529f14"
+ },
+ "mini-springs": {
+  "src": "6f5b28961e71d12185681caa686651f021428a14"
+ },
+ "monster-go": {
+  "src": "4963ebf32ef250246d79d8390a8abe61dd90be25"
+ },
+ "morphit": {
+  "src": "4046494939c657a6603be2a8643d66b165de46ea"
+ },
+ "moto-maniac-2": {
+  "src": "43359950919303a2eb3af28546f4f20e0e6503ba"
+ },
+ "moto-x3m-spooky-land": {
+  "src": "7079ade32ea2cc626373207b6c0d84ec25a0d321"
+ },
+ "my-parking-lot": {
+  "src": "315925425e9a3621558ed463df447ef5d861c586"
+ },
+ "nest-quest": {
+  "src": "38cce7c2ef76ad750182e2491ccb17e3b68daf90"
+ },
+ "number-sum": {
+  "src": "dfe4d9cd139e2f4397cdb03266529ab24d3527ec"
+ },
+ "nut-sort-color-puzzle-game": {
+  "src": "30188b2711d81c88f520241e2e3b3139426e6e3c"
+ },
+ "nuts-bolts-wood-screw-puzzle": {
+  "src": "54ca112a387b549bb31b2c1904e78c4c076df19b"
+ },
+ "ocean-crash": {
+  "src": "bb123e566444e953e46be7cd944a3bfb1064fe4c"
+ },
+ "othello-reversi": {
+  "src": "20f2335fe93db0e51fb5476e3e72553b680ac999"
+ },
+ "pack-the-van": {
+  "src": "f393c15a9e7cba1246276d61bb0a34f1e4404e76"
+ },
+ "paco-paco": {
+  "src": "5188a5e69c7ae7a1695fc8f5ac7c2f06cf17027f"
+ },
+ "parkourcraft": {
+  "src": "654d9a47d936e945782c1c12a18d91fcd77c537c"
+ },
+ "parmesan-partisan": {
+  "src": "d8644dada2777e24cd59d917006f44e52d06f5c5"
+ },
+ "penalty-shooters": {
+  "src": "1bea6e3803b676bb718fbff2eb69297b62fb2ded"
+ },
+ "penguin-splash": {
+  "src": "7b409337645fe7feeb92f98df61123f67a30697f"
+ },
+ "petdoku": {
+  "src": "65e86feaa8d4f2ad3df1496aea710a7ed1389e5b"
+ },
+ "planet-escape": {
+  "src": "85b253fa3a55486d47b39bb99d3fd576fb3d91f0"
+ },
+ "poly-art": {
+  "src": "52172a154459be2c3d2a5f7599c79cad2108a8df"
+ },
+ "pong-with-powers": {
+  "src": "09ac8f543215d31429b7404b021f03e3c3b46a5c"
+ },
+ "portal": {
+  "src": "9c844ebb8be92630675ae32ab5a3fe07c3464946"
+ },
+ "pour-coffee": {
+  "src": "4250d65122732b14f4f98f6325757666927ab809"
+ },
+ "princess-rescue-fruit-connect": {
+  "src": "e2b49e135cfe02fa3f0cdfb8246c677f00a76dcc"
+ },
+ "prism-match-3d": {
+  "src": "ad46f282884f596020b6270161bd3ce1c6ca2e43"
+ },
+ "protect-my-dog": {
+  "src": "3041d6d4f80e0c607d14b8f79a9ec6b76afb5cf8"
+ },
+ "pudding-monsters": {
+  "src": "1aa5c6a4999891c9a24fe69882cf3234be769c31"
+ },
+ "pull-the-thread-puzzle": {
+  "src": "9143abf6f6cb9b0e35501f8f6eb90a1e0a640ecf"
+ },
+ "punch-boxing-for-dummy": {
+  "src": "4ed1e370e3544aca508de16feac5387fdf2c1dd5"
+ },
+ "punch-master": {
+  "src": "ac4f77841443eafd5359b675deb6d1b805aa4789"
+ },
+ "puzzle-drive": {
+  "src": "c6217f21ae8b307423b8d8b454708b3eba08689d"
+ },
+ "puzzlebot": {
+  "src": "5ca8679202d3439c99f743de3bbe705685ede213"
+ },
+ "ran-and-jump-jambo-runner": {
+  "src": "baca63cd4350434f32d4ae7ef5de14bc8a1cabb9"
+ },
+ "roll-this-ball": {
+  "src": "18ece7edb429f667959db86055424a9589be41fd"
+ },
+ "rolling-donut": {
+  "src": "5c9cb9043b92760feae04fa01a5060e81dd5d930"
+ },
+ "rope-bowing-puzzle": {
+  "src": "dda5827fe011d80abb9d50a56c07d2b230486ab7"
+ },
+ "rotative-pipes-puzzle": {
+  "src": "c1eab13be8d4d7a17d6e9f7eef02196dd1bffa34"
+ },
+ "run-gun-robots": {
+  "src": "5ab3c410905689f8ef82adcc75a1da7b4b11a4b8"
+ },
+ "saguaro": {
+  "src": "131eb5391456e7081d8b9b93da9181863387bc5b"
+ },
+ "sand-truck": {
+  "src": "12bac6e83dce49fe38bb1442fa7c47a6dccbf2e6"
+ }
+}

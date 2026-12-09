@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 tmpcopy/*/facts.json
 tmpcopy/*/skeleton.txt
+.cache/
