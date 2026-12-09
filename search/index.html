@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="a797fdbfb78d17c81bc0c9368f2ca338ed67e56b">
+<meta name="build" content="e5ede0a75b82e95c886d59297c11f72097989012">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Search games | Box Games</title>
 <meta name="description" content="Find a game by name, then tap it to play.">
@@ -252,7 +252,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 }catch(e){}})();
 
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('bg_engine_ok')==='1'){Array.prototype.forEach.call(document.querySelectorAll('.sz[data-cached]'),function(e){e.textContent=e.dataset.cached;});}}catch(e){}});
-</script><script>(function(){var q=document.getElementById('q'),res=document.getElementById('res'),none=document.getElementById('none'),data=null,busy=false,idx=/assets/data/search-en.json;function card(it){var a=document.createElement('a');a.className='icard';a.setAttribute('data-name',it[1].toLowerCase());a.href='/game/'+it[0]+'/';var im=document.createElement('img');im.src='/assets/icons/'+it[0]+'-120.v2.webp';im.srcset='/assets/icons/'+it[0]+'-120.v2.webp 120w, /assets/icons/'+it[0]+'-240.v2.webp 240w';im.sizes='(min-width:700px) 112px, 84px';im.alt=it[1];im.width=120;im.height=120;im.loading='lazy';im.decoding='async';var nm=document.createElement('span');nm.className='nm';nm.textContent=it[1];a.appendChild(im);a.appendChild(nm);return a;}function draw(){var v=q.value.trim().toLowerCase(),shown=0,f=document.createDocumentFragment();if(!v){res.innerHTML='';return;}for(var i=0;i<data.length;i++){if(data[i][1].toLowerCase().indexOf(v)>-1){f.appendChild(card(data[i]));shown++;if(shown>=120)break;}}res.innerHTML='';res.appendChild(f);none.hidden=shown>0;}function run(){if(data){draw();return;}if(busy)return;busy=true;fetch(idx).then(function(r){return r.json()}).then(function(j){data=j;busy=false;draw();}).catch(function(){busy=false;});}var initial=new URLSearchParams(location.search).get('q')||'';if(initial)q.value=initial;q.addEventListener('input',run);if(initial)run();})();</script><div class="homefoot"><footer class="foot">
+</script><script>(function(){var q=document.getElementById('q'),res=document.getElementById('res'),none=document.getElementById('none'),data=null,busy=false,idx='/assets/data/search-en.json';function card(it){var a=document.createElement('a');a.className='icard';a.setAttribute('data-name',it[1].toLowerCase());a.href='/game/'+it[0]+'/';var im=document.createElement('img');im.src='/assets/icons/'+it[0]+'-120.v2.webp';im.srcset='/assets/icons/'+it[0]+'-120.v2.webp 120w, /assets/icons/'+it[0]+'-240.v2.webp 240w';im.sizes='(min-width:700px) 112px, 84px';im.alt=it[1];im.width=120;im.height=120;im.loading='lazy';im.decoding='async';var nm=document.createElement('span');nm.className='nm';nm.textContent=it[1];a.appendChild(im);a.appendChild(nm);return a;}function draw(){var v=q.value.trim().toLowerCase(),shown=0,f=document.createDocumentFragment();if(!v){res.innerHTML='';return;}for(var i=0;i<data.length;i++){if(data[i][1].toLowerCase().indexOf(v)>-1){f.appendChild(card(data[i]));shown++;if(shown>=120)break;}}res.innerHTML='';res.appendChild(f);none.hidden=shown>0;}function run(){if(data){draw();return;}if(busy)return;busy=true;fetch(idx).then(function(r){return r.json()}).then(function(j){data=j;busy=false;draw();}).catch(function(){busy=false;});}var initial=new URLSearchParams(location.search).get('q')||'';if(initial)q.value=initial;q.addEventListener('input',run);if(initial)run();})();</script><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -280,21 +280,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
   <a href="../games/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="3.2" y="13.6" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="13.6" width="7.2" height="7.2" rx="1.6"/></svg>All games</a>
   <a href="../search/" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg>Search</a>
 </nav>
-<script>
-(function(){
-  var q = document.getElementById('q'), res = document.getElementById('res'), none = document.getElementById('none');
-  var tiles = Array.prototype.slice.call(res.querySelectorAll('.icard'));
-  function run(){
-    var v = q.value.trim().toLowerCase(), shown = 0;
-    tiles.forEach(function(t){ var hit = !v || t.getAttribute('data-name').indexOf(v) > -1; t.style.display = hit ? '' : 'none'; if (hit) shown++; });
-    none.hidden = shown > 0;
-  }
-  var initial = new URLSearchParams(location.search).get('q') || '';
-  if (initial) { q.value = initial; }
-  q.addEventListener('input', run);
-  run();
-})();
-</script>
+
 </div>
 <script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();(function(){var h=0,p=location.pathname;for(var i=0;i<p.length;i++)h=(h*31+p.charCodeAt(i))|0;document.body.className+=" bg"+(((h%4)+4)%4+1)})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("srcset");i.removeAttribute("sizes");i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>
 </body>

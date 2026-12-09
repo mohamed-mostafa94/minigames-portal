@@ -1151,6 +1151,11 @@ def build_search(lang):
     bnav_at = re.search(r'<nav class="bnav"', s).start()
     footer = s[foot_at:bnav_at]
     tail = s[bnav_at:]
+    # the source page's own filter script rides in the tail after the bottom nav and would
+    # fight the new one, so it comes out here
+    tail = re.sub(r"<script>.*?</script>",
+                  lambda m: "" if "getElementById('q')" in m.group(0) else m.group(0),
+                  tail, flags=re.S)
     # The page carries the first 60 tiles as markup so it paints with something in it, and
     # the whole catalogue as one JSON index it fetches the first time somebody types. A
     # <noscript> list keeps every game link crawlable and reachable without scripting.
@@ -1190,7 +1195,7 @@ def build_search(lang):
 SEARCH_JS = ("<script>(function(){"
              "var q=document.getElementById('q'),res=document.getElementById('res'),"
              "none=document.getElementById('none'),data=null,busy=false,"
-             "idx=%(idx)s;"
+             "idx='%(idx)s';"
              "function card(it){var a=document.createElement('a');a.className='icard';"
              "a.setAttribute('data-name',it[1].toLowerCase());a.href='/game/'+it[0]+'/';"
              "var im=document.createElement('img');"
