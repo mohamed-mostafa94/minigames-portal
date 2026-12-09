@@ -83,6 +83,7 @@ STEPS = [
     # The reviewed content batches, applied as exact strings on every build.
     "apply_content_batches.py",
     "fix_ar_titles.py",
+    "fix_ar_casing.py",
     "fix_ar_h1_brackets.py",
     # The Arabic h1 leads with an Arabic term, English name in brackets.
     "fix_ar_h1_lead.py",
