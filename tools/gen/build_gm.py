@@ -1953,7 +1953,12 @@ def build(slug, lang, dry=False):
     if p is None:
         print(f"  {lang}: no copy file, skipped")
         return None
-    tpl = ROOT / OUT[lang] / TEMPLATE_SLUG / "index.html"
+    # The template is the shell every page is copied from. It lives outside the site tree
+    # on purpose: in the tree it was a page that had to 404, and one careless build could
+    # have shipped it. It carries a .tpl extension so the path-fixing steps, which walk
+    # every .html file looking for pages, cannot rewrite its relative links for a depth it
+    # does not sit at. TEMPLATE_SLUG still names the strings inside it that get swapped.
+    tpl = ROOT / "tools" / "gen" / "template" / ("%s.tpl" % lang)
     s = tpl.read_text(encoding="utf-8")
     # the template's own name lives in the nav, breadcrumb, h1 and stage title too
     s = s.replace(TEMPLATE_SLUG, slug)
