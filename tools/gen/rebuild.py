@@ -47,6 +47,8 @@ STEPS = [
     "fix_tower_crush_block_placement.py",
     "fix_play_label.py",
     "fix_controls_copy.py",
+    # The block puzzle is drag-only; its box was copied from a keyboard game.
+    "fix_controls_drag.py",
     "fix_player_controls.py",
     "prefetch_engine.py",
     # Share cards last of the page rewrites: it points every game page's og:image at its
