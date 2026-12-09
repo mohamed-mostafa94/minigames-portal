@@ -304,3 +304,8 @@ by ADDING A SCORE to front-group.json, not by appending to catalogue.json and ho
 score and stays at the back. Applied 9 Dec: jelly-mash 0.945 (owner: top twelve of the puzzle shelf
 and the first two home rows), cerkio 0.925, tower-crush 0.925; bouncing-egg and tiny-boxes stay
 unscored at the back of arcade because their art and puzzle are thin.
+
+## Multiplayer rule (parent, 9 Dec 02:29)
+- Multiplayer is off unless it is a private room code with no matchmaking.
+- A game with open matchmaking stays off even when there is no chat.
+- Decided on master-checkers-multiplayer: online is instant matchmaking against strangers with no chat and no moderation, so it was dropped and never built.

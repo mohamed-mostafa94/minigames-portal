@@ -1,0 +1,25 @@
+==TITLE
+Stickman Simulator Final Battle - jeu de stratégie gratuit en ligne
+==DESC
+Placez des bonhommes sur un champ de bataille en cases, chaque unité coûte des pièces, puis appuyez sur Play et regardez les deux armées se battre en 3D.
+==LEDE
+Placez des bonhommes sur un champ de bataille en cases, chaque unité coûte des pièces, puis appuyez sur Play et regardez les deux armées se battre en 3D.
+==ALT
+stickman simulator final battle
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un jeu de stratégie autour d'une seule décision : qui entre sur le terrain, et où. Vous avez une grille de cases, une rangée d'emplacements d'unités au-dessus et un compteur de pièces dans le coin. Placez vos bonhommes, appuyez sur Play, et la bataille se déroule seule.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Cliquez ou touchez une case pour poser une unité. Chacune coûte des pièces au compteur, donc la grille ne se remplit que jusqu'où va votre argent. Quand vous êtes prêt, Play fait basculer la caméra sur un terrain 3D où les bonhommes noirs rencontrent les rouges, avec des barres de vie au-dessus de la tête.</p>
+<h2 class="sec">Le terrain</h2>
+<p>Le niveau 1 s'ouvre sur un champ vert avec une grille de cases turquoise. La carte d'unité dans le coin montre ce que vous posez et son prix, et les emplacements du haut sont encore verrouillés, marqués d'un point d'interrogation : il reste des choses à débloquer.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Vif et simple avant le combat, puis un terrain blanc et dépouillé quand la bataille démarre, avec de petites silhouettes qui échangent des coups au milieu. Tout se lit d'un coup, ce qui va bien à un jeu où l'on pose une poignée d'unités.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Cliquez ou touchez le terrain, puis appuyez sur Play. Le jeu tourne dans le navigateur sur téléphone, tablette ou ordinateur, en paysage, sans installation ni compte.</p>
+==FAQ
+<details><summary>Comment lancer une bataille ?</summary><p>Posez vos unités sur la grille, puis appuyez sur le bouton Play à droite.</p></details>
+<details><summary>Les unités coûtent-elles quelque chose ?</summary><p>Oui. Chaque unité prend des pièces au compteur du coin.</p></details>
+<details><summary>Est-ce que je contrôle le combat ?</summary><p>Non. Vous préparez le terrain et la bataille se joue seule.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Oui. C'est un jeu en paysage qui se joue au doigt ou au clic.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>

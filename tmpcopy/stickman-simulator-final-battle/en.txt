@@ -1,0 +1,25 @@
+==TITLE
+Stickman Simulator Final Battle - free online strategy game
+==DESC
+Place stickmen on a tiled battlefield, spend coins on every unit you drop, then press Play and watch the two armies fight it out in 3D.
+==LEDE
+Place stickmen on a tiled battlefield, spend coins on every unit you drop, then press Play and watch the two armies fight it out in 3D.
+==ALT
+stickman simulator final battle
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A strategy game built around one decision: who goes on the field, and where. You get a tiled grid, a row of unit slots above it and a coin counter in the corner. Place your stickmen, press Play, and the battle runs on its own.</p>
+<h2 class="sec">How you play</h2>
+<p>Click or tap a tile to place a unit. Each one costs coins from the counter, so the grid fills only as far as your money reaches. When you are ready, press Play and the camera drops into a 3D field where the black stickmen and the red ones meet, with health bars over their heads.</p>
+<h2 class="sec">The board</h2>
+<p>Level 1 opens on a green field with a grid of turquoise tiles. The unit card in the corner shows what you are placing and what it costs, and the slots along the top are still locked and marked with question marks, so there is more to unlock as you go.</p>
+<h2 class="sec">How it looks</h2>
+<p>Bright and simple out of play, then a plain white low-poly field once the fight starts, with small stickman figures trading blows in the middle of it. It is easy to read at a glance, which suits a game about placing a handful of units.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Click or tap on the board, then press Play. It runs in the browser on a phone, a tablet or a computer, in landscape, with no install and no account.</p>
+==FAQ
+<details><summary>How do I start a battle?</summary><p>Place your units on the grid, then press the Play button on the right.</p></details>
+<details><summary>Do units cost anything?</summary><p>Yes. Each unit takes coins from the counter in the corner.</p></details>
+<details><summary>Do I control the fight?</summary><p>No. You set up the board and the battle plays out.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. It is a landscape game that plays with a tap or a click.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>

@@ -8,8 +8,8 @@
   "two-player": 2,
   "action": 18,
   "shooting": 9,
-  "strategy": 4,
-  "all": 167
+  "strategy": 5,
+  "all": 168
  },
  "games": [
   {
@@ -3594,6 +3594,24 @@
     "en": "Mini Springs",
     "ar": "Mini Springs",
     "fr": "Mini Springs"
+   }
+  },
+  {
+   "slug": "stickman-simulator-final-battle",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Stickman Simulator Final Battle - free online strategy game",
+    "ar": "Stickman Simulator Final Battle - لعبة استراتيجية مجانية",
+    "fr": "Stickman Simulator Final Battle - jeu de stratégie gratuit en ligne"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Stickman Simulator Final Battle",
+    "ar": "Stickman Simulator Final Battle",
+    "fr": "Stickman Simulator Final Battle"
    }
   }
  ]
