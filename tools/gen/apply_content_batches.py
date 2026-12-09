@@ -55,6 +55,13 @@ MANIFEST = [
 ] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json", "32_own_build_copy_fixes.json", "34_relive_remaining_six.json", "35_mad_racing_hill_climb_ar.json", "36_arabic_junk_and_short.json", "37_ar_junk_collapse.json", "38_faq_batch1.json", "39_faq_batch2.json", "40_copy_boost_tiny_tomb.json", "41_copy_drunken_guilty.json", "42_copy_galactic_strike.json", "43_copy_injection_mini_pull.json", "44_copy_chasing_evil_parmesan.json", "50_reconciled_4.json", "51_batch1_five.json", "52_batch2_margin.json", "53_jelly_mash_colour.json"]
 
 
+def row_id(r):
+    """A stable name for a row: page, language, block and the exact string it targets."""
+    import hashlib
+    k = "%s|%s|%s|%s" % (r.get("slug"), r.get("lang"), r.get("block"), r.get("old") or "")
+    return hashlib.sha1(k.encode("utf-8")).hexdigest()[:16]
+
+
 def rows():
     """Every batch row, in the order the manifest names it.
 
@@ -418,12 +425,14 @@ def main():
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     applied = already = missing = 0
+    ledger = []
     ambiguous = []
     spanning = []
     misses = []
     for r in rows():
         p = ROOT / (PATH[r["lang"]] % r["slug"])
         if not p.exists():
+            ledger.append((row_id(r), r["slug"], r["lang"], r.get("block"), r.get("_file"), "no-page"))
             missing += 1
             misses.append("%s %s: no page" % (r["slug"], r["lang"]))
             continue
@@ -446,6 +455,7 @@ def main():
             # ambiguous: picking the first occurrence silently puts the paragraph somewhere the
             # batch did not ask for, and nothing downstream can tell. So count before writing.
             if " ".join(r["new"].split("\n")[0].split()) in s:
+                ledger.append((row_id(r), r["slug"], r["lang"], r.get("block"), r.get("_file"), "already"))
                 already += 1          # a previous build already inserted this paragraph
                 continue
             seen = s.count(r["old"])
@@ -473,6 +483,7 @@ def main():
             # second build appended the section a second time. Presence of the new text is the
             # statement that this row has landed, so it is tested first.
             if r["new"] and r["new"] in s:
+                ledger.append((row_id(r), r["slug"], r["lang"], r.get("block"), r.get("_file"), "already"))
                 already += 1
                 continue
             s, n = apply_plain(s, r["old"], r["new"])
@@ -481,16 +492,24 @@ def main():
                 # A row whose old text runs across a heading or a list is left for a re-cut: an
                 # exact string replacement cannot span markup without restructuring the page.
                 spanning.append((r["slug"], r["lang"], r["old"][:70]))
+                ledger.append((row_id(r), r["slug"], r["lang"], r.get("block"), r.get("_file"), "spans"))
                 continue
         if s != before:
+            ledger.append((row_id(r), r["slug"], r["lang"], r.get("block"), r.get("_file"), "applied"))
             if not a.check:
                 p.write_text(s, encoding="utf-8")
             applied += 1
         elif ok:
+            ledger.append((row_id(r), r["slug"], r["lang"], r.get("block"), r.get("_file"), "already"))
             already += 1
         else:
+            ledger.append((row_id(r), r["slug"], r["lang"], r.get("block"), r.get("_file"), "missing"))
             missing += 1
             misses.append("%s %s %s: %r" % (r["slug"], r["lang"], r["kind"], r["old"][:60]))
+    led = ROOT / "tools" / "gen" / "ledger.json"
+    led.write_text(json.dumps([{"id": i, "slug": sl, "lang": la, "block": b, "file": f, "outcome": o}
+                               for i, sl, la, b, f, o in sorted(ledger)],
+                              ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("content batches: applied %d, already right %d, missing %d, across markup %d"
           % (applied, already, missing, len(spanning)))
     for slug, lang, old in spanning:
