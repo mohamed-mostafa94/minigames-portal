@@ -81,7 +81,9 @@ const UP = new THREE.Vector3(0, 1, 0);
 const TYPES = {
     spear:  { hp: 105, dmg: 11, reach: 1.85, cool: 0.95, ranged: false },
     sword:  { hp: 100, dmg: 15, reach: 1.15, cool: 0.62, ranged: false },
-    archer: { hp: 80,  dmg: 14, reach: 1.10, cool: 1.50, ranged: true }
+    archer: { hp: 80,  dmg: 16, reach: 1.10, cool: 1.50, ranged: true,
+              // once a charge lands the archer draws a short blade: he fights badly, not not at all
+              mdmg: 8, mcool: 1.05, mreach: 0.95 }
 };
 // how far past a man's own reach a blow can still land: the target's body, not the weapon.
 // this pad is what decides whether the reach column means anything, so it is one number, named.
@@ -97,9 +99,16 @@ let COMMIT = 0.35;
 // and the man who just landed one needs a beat before he can swing again, so the other man
 // always gets an answer instead of the first blow deciding the fight.
 let RECOVER = 0.45;
+// an arrow knocks a man back a step and breaks his stride, so crossing open ground costs him
+// time and the archer gets another shot. This is the archer's value made positional.
+let ARROW_PUSH = 3.2;
+let ARROW_STAGGER = 0.30;
+// a landed arrow costs the man his next swing start, so disruption is priced per arrow that
+// lands rather than per arrow that happens to arrive inside a windup
+let ARROW_DELAY = 0.55;
 // men stand shoulder to shoulder, close enough that a spear can reach the man fighting the
 // next man along. Without this the second rank has nobody to reach.
-let RANK_SPACING = 1.7;
+let RANK_SPACING = 2.0;
 function roleOf(kind) {
     if (kind.includes('archer')) return 'archer';
     if (kind.includes('spear') || kind.includes('mounted')) return 'spear';
@@ -131,6 +140,8 @@ function spawn(kind, side, x, z) {
         mesh, kind, side, mounted, role, hp: T.hp, maxHp: T.hp,
         speed: SET.speed === 'uniform' ? 1.6 : (SET.speed === 'foot' ? FOOT : (mounted ? MOUNTED : FOOT)), cool: Math.random() * 0.6, dead: false, fall: 0,
         dmg: T.dmg * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid),
+        mdmg: (T.mdmg || T.dmg) * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid),
+        mcool: T.mcool || T.cool,
         swing: 0, style: mesh.userData.style || 'chop',
         reach: T.reach,
         coolBase: T.cool,
@@ -143,8 +154,11 @@ function spawn(kind, side, x, z) {
 function army(side, list, z, dir) {
     const n = list.length;
     list.forEach((kind, i) => {
+        // archers stand behind the line, never in it: choosing archers spends more, it does not
+        // thin the front
+        const back = roleOf(kind) === 'archer' ? 2.8 : 0;
         const x = (i - (n - 1) / 2) * RANK_SPACING + (Math.random() - 0.5) * 1.1;
-        spawn(kind, side, x + (Math.random() - 0.5) * 0.4, z + (Math.random() - 0.5) * 0.9);
+        spawn(kind, side, x + (Math.random() - 0.5) * 0.4, z + (Math.random() - 0.5) * 0.9 - dir * back);
     });
 }
 
@@ -181,7 +195,7 @@ function build() {
     arrows.length = 0; stuck.length = 0;
     units.length = 0; over = null; elapsed = 0; banner.className = '';
     combat.byKind = {}; combat.shotsByKind = {}; combat.melee = { ayyubid: 0, crusader: 0 }; combat.diedMidSwing = 0; combat.diedSwingMax = 0;
-    combat.interrupted = 0; combat.interruptedBy = {}; combat.rankStrikes = 0; combat.swingStarts = {};
+    combat.interrupted = 0; combat.interruptedBy = {}; combat.rankStrikes = 0; combat.swingStarts = {}; combat.arrowBroken = 0;
     army('ayyubid', listFor('ayyubid'), -SET.gap, 1);
     army('crusader', listFor('crusader'), SET.gap, -1);
     // the horse archers hold at bowshot; everyone else closes
@@ -325,7 +339,7 @@ function shoot(u, t) {
     mesh.castShadow = true;
     scene.add(mesh);
     arrows.push({ mesh, from, to, aim, t: 0, dur: Math.max(0.28, dist / 26), peak: 0.35 + dist * 0.035,
-                  dmg: 9, target: t });
+                  dmg: u.dmg, target: t });
 }
 
 // a man who goes down mid-swing must not leave his weapon hanging in the air: the arm and the
@@ -518,8 +532,11 @@ function step(dt) {
             // holding at bowshot: the volley clock decides when this archer looses
         } else {
             u.cool -= dt;
-            if (u.cool <= 0) {
-                u.cool = (u.coolBase || 0.8) + Math.random() * 0.25;
+            if (u.arrowDelay > 0) u.arrowDelay -= dt;
+            if (u.cool <= 0 && !(u.arrowDelay > 0)) {
+                // an archer with a man on him has the blade out, not the bow
+                const inMelee = u.bow && d < 1.5;
+                u.cool = (inMelee ? u.mcool : (u.coolBase || 0.8)) + Math.random() * 0.25;
                 // a long weapon hits whatever its point is on. For a spear that can be the man
                 // fighting the next man along, which is what a second rank is for
                 let victim = t;
@@ -538,7 +555,8 @@ function step(dt) {
                                                victim.mesh.position.z - u.mesh.position.z);
                 alignWeapons();
                 // the blow lands when the weapon reaches the man, not when the swing starts
-                u.pending = { t: victim, dmg: u.dmg * (0.75 + Math.random() * 0.5), done: false };
+                const base = (u.bow && d < 1.5) ? u.mdmg : u.dmg;
+                u.pending = { t: victim, dmg: base * (0.75 + Math.random() * 0.5), done: false };
                 u.swing = 0.0001;
                 combat.swingStarts[u.kind] = (combat.swingStarts[u.kind] || 0) + 1;
             }
@@ -620,6 +638,19 @@ function step(dt) {
             combat.damageEvents = (combat.damageEvents || 0) + 1;
             combat.hits++;
             if (tg.hp <= 0) { tg.dead = true; combat.kills++; if (tg.swing > 0) { combat.diedMidSwing++; combat.diedSwingMax = Math.max(combat.diedSwingMax, +tg.swing.toFixed(2)); stillWeapon(tg); } }
+            if (ARROW_DELAY) tg.arrowDelay = Math.max(tg.arrowDelay || 0, ARROW_DELAY);
+            if (INTERRUPT && tg.swing > 0 && tg.swing < COMMIT) {
+                resetSwing(tg); tg.pending = null; tg.cool = Math.max(tg.cool, 0.25);
+                combat.arrowBroken = (combat.arrowBroken || 0) + 1;
+            }
+            else if (ARROW_PUSH) {
+                // an arrow rocks him back and breaks his stride, so a charge across open ground
+                // costs him the time of another shot
+                const dx = tg.mesh.position.x - ar.from.x, dz = tg.mesh.position.z - ar.from.z;
+                const dl = Math.hypot(dx, dz) || 1;
+                tg.push = { x: (dx / dl) * ARROW_PUSH, z: (dz / dl) * ARROW_PUSH };
+                tg.cool = Math.max(tg.cool || 0, ARROW_STAGGER);
+            }
             snd.thud(snd.ctx.currentTime + 0.005, 0.34 * g, 0.9 + Math.random() * 0.2);
         } else if (outcome === 'block') {
             // a shaft on a shield is a hard, bright tick, not a body thud
@@ -772,6 +803,8 @@ window.__battle = {
     rebuild: () => build(),
     pad: (v) => { if (v !== undefined) REACH_PAD = v; return REACH_PAD; },
     stagger: (v) => { if (v !== undefined) STAGGER = v; return STAGGER; },
+    arrowPush: (v, w) => { if (v !== undefined) ARROW_PUSH = v; if (w !== undefined) ARROW_STAGGER = w; return [ARROW_PUSH, ARROW_STAGGER]; },
+    arrowDelay: (v) => { if (v !== undefined) ARROW_DELAY = v; return ARROW_DELAY; },
     spacing: (v) => { if (v !== undefined) RANK_SPACING = v; return RANK_SPACING; },
     interruptOn: (v) => { if (v !== undefined) INTERRUPT = !!v; return INTERRUPT; },
     commit: (v) => { if (v !== undefined) COMMIT = v; return COMMIT; },
@@ -800,7 +833,7 @@ window.__battle = {
                  hits: combat.melee.ayyubid + combat.melee.crusader,
                  killsNoHit: combat.killsNoHit || 0, damageEvents: combat.damageEvents || 0,
                  interrupted: combat.interrupted || 0, interruptedBy: { ...(combat.interruptedBy || {}) },
-                 rankStrikes: combat.rankStrikes || 0, swingStarts: { ...(combat.swingStarts || {}) },
+                 rankStrikes: combat.rankStrikes || 0, arrowBroken: combat.arrowBroken || 0, swingStarts: { ...(combat.swingStarts || {}) },
                  byKind: { ...combat.byKind } };
     },
     pose: (i, k) => { const u = units[i]; if (!u) return null; u.swing = k; step(0.0001); return u.kind + ' ' + u.style; },

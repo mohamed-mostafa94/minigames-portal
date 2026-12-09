@@ -12,8 +12,13 @@
     color: #2a2115; font-size: 15px; letter-spacing: 0.02em; pointer-events: none; text-shadow: 0 1px 0 rgba(255,255,255,.35); }
   #hud b { font-weight: 650; }
   #hud .sep { opacity: .45; padding: 0 8px; }
-  #banner { position: fixed; left: 0; right: 0; bottom: 16%; text-align: center; color: #2a2115;
-    font-size: 30px; font-weight: 650; letter-spacing: .04em; opacity: 0; transition: opacity .35s; pointer-events: none; }
+  /* the end panel sits in its own band with a scrim, so it never reads as text lying on the men
+     and never collides with the control hint along the bottom */
+  #banner { position: fixed; left: 50%; transform: translateX(-50%); bottom: 4%; text-align: center;
+    color: #2a2115; font-size: 30px; font-weight: 650; letter-spacing: .04em; opacity: 0;
+    transition: opacity .35s; pointer-events: none; padding: 10px 22px 12px; border-radius: 14px;
+    background: rgba(248, 244, 235, .86); box-shadow: 0 2px 14px rgba(60, 45, 25, .12); }
+  #banner.on ~ #hint { opacity: 0; }
   #banner small { display: block; font-size: 14px; font-weight: 400; opacity: .7; margin-top: 6px; letter-spacing: .02em; }
   #banner.on { opacity: 1; }
   #mute { position: fixed; top: max(10px, env(safe-area-inset-top)); right: 10px; z-index: 10;
@@ -31,6 +36,6 @@
 <button id="mute" type="button" aria-pressed="false">Sound: on</button>
 <div id="banner"></div>
 <div id="hint">drag to turn · pinch to zoom · tap to restart</div>
-<script type="module" src="./battle-app.js?v=8d5e7758e0"></script>
+<script type="module" src="./battle-app.js?v=91"></script>
 </body>
 </html>
