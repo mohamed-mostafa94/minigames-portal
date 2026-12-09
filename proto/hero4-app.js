@@ -10,11 +10,13 @@ import { findBones, poseHorse } from './gait.js';
 import { makeWalker } from './walk.js';
 
 const q = new URLSearchParams(location.search);
-const dist = Number(q.get('dist') || 3.4), el = Number(q.get('el') || 14), az = Number(q.get('az') || 190);
-const ty = Number(q.get('ty') || 1.45);
+const narrow = innerWidth < 560;
+const dist = Number(q.get('dist') || (narrow ? 18 : 3.4)), el = Number(q.get('el') || (narrow ? 13 : 14)), az = Number(q.get('az') || (narrow ? 205 : 190));
+const ty = Number(q.get('ty') || (narrow ? 2.6 : 1.45));
 let seatY = Number(q.get('seat') || 1.50), seatZ = Number(q.get('seatz') || -0.28);
 let placeY = null;
 const hud = document.getElementById('hud');
+if (q.get('debug') !== '1') hud.style.display = 'none';   // no readouts on anything that ships
 const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(1); renderer.setSize(innerWidth, innerHeight);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -30,7 +32,7 @@ ex.fillStyle = grd; ex.fillRect(0, 0, 512, 256);
 const envTex = new THREE.CanvasTexture(ec); envTex.mapping = THREE.EquirectangularReflectionMapping; envTex.colorSpace = THREE.SRGBColorSpace;
 scene.environment = envTex;
 scene.add(buildGround()); const sunLight = sun(scene);
-if (q.get('citadel') === '1') {
+if (q.get('citadel') !== '0') {
     const c = citadelScene();
     c.position.set(Number(q.get('cx') || 0), 0, Number(q.get('cz') || 14));
     c.rotation.y = Math.PI;   // gatehouse towards the camera
@@ -208,7 +210,7 @@ loader.load('./models/horse-mit.glb', g => {
             notes.push('kit ' + kit.children.length + ' tack ' + tack.children.length);
             hud.textContent = notes.join('\n');
         }
-        if (q.get('test') === 'seat') {
+        if (q.get('test') === 'seat' || !q.get('test')) {
             notes.push('BR seat');
             // the idle clip is animation-only and its loader callback does not fire on this
             // rig, which left the man in his bind pose all along: pose him directly here
@@ -280,7 +282,7 @@ loader.load('./models/horse-mit.glb', g => {
         man.position.set(0, baseY + Number(q.get('dy') || 0), seatZ);
         // the kit is measured off the bones, so it must be fitted after the man is in place,
         // not before, or the armour sits where the figure used to be
-        if (q.get('test') === 'seat') placeKit();
+        if (q.get('test') === 'seat' || !q.get('test')) placeKit();
 
         // seat diagnostic: where the pelvis sits against the saddle top, and whether the
         // thighs clear the barrel at their own height. Numbers, not eyeballing.
