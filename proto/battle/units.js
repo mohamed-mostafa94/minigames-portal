@@ -874,11 +874,16 @@ function horse({ coat = M.horse, mane = M.horseDark, saddle = M.leather, cloth =
 }
 
 // ---------------------------------------------------------------- weapons
+// real proportion, not eyeballed: a one-handed line spear is about 2.2 m overall with a shaft
+// near 3 cm across. len is the overall length, the butt sits 0.30 m behind the pivot so a length
+// of shaft shows behind the fist, and the head adds 0.22 m on top.
+export const SPEAR_SHAFT_R = 0.0155;
 export function spear(len = 2.2) {
     const g = new THREE.Group();
-    g.add(part(G.cyl, M.wood, { scl: [0.038, len, 0.038], pos: [0, len / 2 - 0.5, 0] }));
-    g.add(part(G.cone, M.steel, { scl: [0.055, 0.34, 0.055], pos: [0, len - 0.44, 0] }));
-    g.add(part(new THREE.TorusGeometry(0.04, 0.012, 5, 10), M.gold, { pos: [0, len - 0.56, 0], rot: [Math.PI / 2, 0, 0] }));
+    const shaftTop = len - 0.22 - 0.30;
+    g.add(part(G.cyl, M.wood, { scl: [SPEAR_SHAFT_R, shaftTop + 0.30, SPEAR_SHAFT_R], pos: [0, (shaftTop - 0.30) / 2, 0] }));
+    g.add(part(G.cone, M.steel, { scl: [0.032, 0.22, 0.032], pos: [0, shaftTop + 0.11, 0] }));
+    g.add(part(new THREE.TorusGeometry(0.026, 0.008, 5, 10), M.gold, { pos: [0, shaftTop - 0.03, 0], rot: [Math.PI / 2, 0, 0] }));
     return g;
 }
 export function sword(len = 0.95) {
@@ -975,7 +980,7 @@ export function buildUnit(kind, v = 0) {
         const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 3, seed: v });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sp = spear(2.3); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1; rig(g, sp, HAND_R, 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
+        const sp = spear(2.2); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1; rig(g, sp, HAND_R, 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
         const sh = roundShield(); sh.position.set(-0.3, 1.06, 0.24); sh.rotation.y = 0.35; g.add(sh);
@@ -1005,7 +1010,7 @@ export function buildUnit(kind, v = 0) {
         });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sp = spear(2.25); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1;
+        const sp = spear(2.2); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1;
         rig(g, sp, HAND_R, 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
@@ -1038,7 +1043,7 @@ export function buildUnit(kind, v = 0) {
         const h = horse({ coat: M.horseDark, mane: M.horseDark, cloth: M.red }); g.userData.hlegs = h.userData.hlegs; g.add(h);
         const b = body({ side: 'crusader', coat: M.mail, seated: true, tone: (v + 2) % 4, helm: 'nasal', seed: v + 1 });
         b.position.set(0, 0.62, 0.02); g.add(b);
-        const sp = spear(2.6); sp.position.set(0.36, 1.78, 0.52); sp.rotation.set(0.35, 0, -0.12); rig(g, sp, [0.40, 1.58, 0.34], 'thrust');
+        const sp = spear(2.45); sp.position.set(0.36, 1.78, 0.52); sp.rotation.set(0.35, 0, -0.12); rig(g, sp, [0.40, 1.58, 0.34], 'thrust');
         const sh = kiteShield(); sh.position.set(-0.37, 1.5, 0.3); sh.rotation.y = 0.28; sh.scale.setScalar(0.86); g.add(sh);
     }
     return g;

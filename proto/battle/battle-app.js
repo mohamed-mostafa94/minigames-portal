@@ -1010,6 +1010,18 @@ window.__battle = {
         }
         return out;
     },
+    spearSize: () => {
+        const out = [];
+        for (const u of units) {
+            const wp = u.mesh.userData.wp;
+            if (!wp || u.style !== 'thrust') continue;
+            u.mesh.updateMatrixWorld(true);
+            const b = new THREE.Box3().setFromObject(wp, true);
+            const sz = new THREE.Vector3(); b.getSize(sz);
+            out.push({ k: u.kind, overall: +Math.max(sz.x, sz.y, sz.z).toFixed(2) });
+        }
+        return out.slice(0, 2);
+    },
     pointCheck: () => {
         const out = [];
         const v = new THREE.Vector3(), g = new THREE.Vector3();
