@@ -51,7 +51,11 @@ CSS = """<style id="pp">
 .pp-bar button{font:inherit;font-size:13px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--txt);cursor:pointer}
 .pp-stage.pp-fs .pp-bar{flex:0 0 auto}
 .pp-frame{position:relative;aspect-ratio:3/4;max-height:78vh;margin:0 auto;background:var(--card)}
-.pp-stage.pp-fs .pp-frame{aspect-ratio:auto;flex:1 1 auto;max-height:none;width:100%}
+.pp-stage.pp-fs .pp-frame{aspect-ratio:auto;flex:1 1 auto;max-height:none;height:auto;min-height:0;width:100%}
+.pp-stage:fullscreen{width:100%;height:100%;margin:0;border:0;border-radius:0;background:var(--bg);display:flex;flex-direction:column}
+.pp-stage:fullscreen .pp-bar{flex:0 0 auto}
+.pp-stage:fullscreen .pp-frame{aspect-ratio:auto;flex:1 1 auto;height:auto;min-height:0;max-height:none;width:100%}
+.pp-stage:fullscreen .pp-frame iframe{height:100%}
 .pp-badge{display:inline-block;margin:12px 0 0}
 .pp-badge img{height:56px;width:auto;display:block}
 @media (max-width:820px),(max-height:520px){
