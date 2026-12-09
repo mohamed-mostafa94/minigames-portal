@@ -1,4 +1,4 @@
-/* Arumiz - web port. Engine ported 1:1 from the Android source
+/* Arrow Maze - web port. Engine ported 1:1 from the Android source
    (com.techtopapp.arrowmaze 1.4 / vc36): Config, LevelStore, Board, Economy, GameState rules. */
 (function () {
   'use strict';

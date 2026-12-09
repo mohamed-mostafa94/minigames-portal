@@ -1,4 +1,4 @@
-/* Arumiz - web build. UI, canvas board, GamePix wiring. */
+/* Arrow Maze - web build. UI, canvas board, GamePix wiring. */
 (function () {
   'use strict';
   var A = window.AM, CFG = A.CFG, DR = A.DR, DC = A.DC, COLORS = A.SNAKE_COLORS;

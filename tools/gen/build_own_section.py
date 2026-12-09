@@ -56,7 +56,7 @@ LIVE = set()
 ITEMS = [
     dict(slug="arrowmiz", kind="web", icon="/assets/own/arrowmiz-icon.png",
          cover="/assets/own/arrowmiz-shot.png", shots=["/assets/own/arrowmiz-shot.png"],
-         name={"en": "Arumiz", "ar": "أروميز", "fr": "Arumiz"},
+         name={"en": "Arrow Maze", "ar": "أرو ميز", "fr": "Arrow Maze"},
          link="/from-box-games/arrowmiz/",
          desc={"en": "An arrow puzzle: read the board, pick the line, and let the arrow open the way. Plays in the browser, no download.",
                "ar": "لغز أسهم: اقرأ اللوحة، اختر الخط، ودع السهم يفتح الطريق. يُلعب في المتصفح بدون تنزيل.",

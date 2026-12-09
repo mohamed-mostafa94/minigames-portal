@@ -14,7 +14,7 @@
  ],
  "langs": {
   "ar": {
-   "hero": "أروميز لعبة ألغاز في المتصفح: لوحة مليئة بأسهم ملوّنة، وكل ضغطة تُخرج سهمًا واحدًا من طريقه. لمن يحب لوحة تفكير قصيرة على الهاتف أو الكمبيوتر، بلا تنزيل وبلا حساب.",
+   "hero": "أرو ميز لعبة ألغاز في المتصفح: لوحة مليئة بأسهم ملوّنة، وكل ضغطة تُخرج سهمًا واحدًا من طريقه. لمن يحب لوحة تفكير قصيرة على الهاتف أو الكمبيوتر، بلا تنزيل وبلا حساب.",
    "what": [
     "اللوحة شبكة أسهم، ولكل سهم اتجاه واحد ثابت. تضغط السهم فينزلق في اتجاه رأسه: إن كان الطريق إلى حافة اللوحة مفتوحًا خرج منها، وإن كان مسدودًا بسهم آخر بقي مكانه.",
     "اللعبة كلها مبنية على هذا: كل سهم يخرج يفتح طريقًا لسهم آخر، والترتيب الذي تختاره هو الحل. فيها ٢٢٠٠ لوحة، تبدأ بثلاثة أسهم في صف واحد، ثم تضيق المساحة وتظهر أسهم منحنية تتجه في أربع جهات.",
@@ -47,7 +47,7 @@
     }
    ],
    "how": [
-    "افتح أروميز في المتصفح واضغط \"العب\"، أو \"أكمل: المرحلة ٢\" للعودة من حيث توقفت.",
+    "افتح أرو ميز في المتصفح واضغط \"العب\"، أو \"أكمل: المرحلة ٢\" للعودة من حيث توقفت.",
     "ابدأ بسهم طريقه إلى حافة اللوحة مفتوح واضغطه؛ ينزلق ويخرج، والعدّاد أعلى الشاشة ينقص واحدًا.",
     "كرّر: كل سهم يخرج يفتح طريقًا لسهم آخر. السهم المسدود لا يتحرك، فلن تخسر محاولة.",
     "إن علقت استخدم زر التلميح، أو أعد اللوحة من زر \"إعادة\".",
@@ -64,7 +64,7 @@
    "faq": [
     {
      "q": "هل أنزّل اللعبة؟",
-     "a": "لا. أروميز تعمل داخل المتصفح على الهاتف والكمبيوتر."
+     "a": "لا. أرو ميز تعمل داخل المتصفح على الهاتف والكمبيوتر."
     },
     {
      "q": "هل تحتاج حسابًا؟",
@@ -90,7 +90,7 @@
    "req": "متصفح حديث على هاتف أو كمبيوتر، وشاشة لمس أو فأرة. لا تنزيل ولا حساب. إصدار الويب: ١.٤."
   },
   "en": {
-   "hero": "Arumiz is a browser puzzle: a board full of coloured arrows, and every tap slides one arrow out of its way. For anyone who likes a short thinking puzzle on a phone or a laptop, with nothing to install and no account.",
+   "hero": "Arrow Maze is a browser puzzle: a board full of coloured arrows, and every tap slides one arrow out of its way. For anyone who likes a short thinking puzzle on a phone or a laptop, with nothing to install and no account.",
    "what": [
     "The board is a grid of arrows, and each arrow has one fixed direction. Tap it and it slides the way its head points: if the path to the edge of the board is clear it leaves, and if another arrow is in the way it stays put.",
     "That is the whole game. Every arrow that leaves opens a path for another one, and the order you choose is the solution. There are 2,200 boards. The first is three arrows in a row; later boards tighten the space and add bent arrows pointing in all four directions.",
@@ -123,7 +123,7 @@
     }
    ],
    "how": [
-    "Open Arumiz in the browser and press Play, or Continue to go back to where you stopped.",
+    "Open Arrow Maze in the browser and press Play, or Continue to go back to where you stopped.",
     "Start with an arrow whose path to the edge of the board is clear and tap it; it slides out and the counter at the top goes down by one.",
     "Keep going: every arrow that leaves opens a path for another one. A blocked arrow does not move, so a wrong tap costs you nothing.",
     "Stuck? Use the hint button, or restart the board from the Restart button.",
@@ -140,7 +140,7 @@
    "faq": [
     {
      "q": "Do I have to install it?",
-     "a": "No. Arumiz runs in the browser on a phone or a computer."
+     "a": "No. Arrow Maze runs in the browser on a phone or a computer."
     },
     {
      "q": "Does it need an account?",
@@ -166,7 +166,7 @@
    "req": "A current browser on a phone or a computer, and a touchscreen or a mouse. No install, no account. The web build I tested is version 1.4."
   },
   "fr": {
-   "hero": "Arumiz est un jeu de réflexion dans le navigateur : un plateau rempli de flèches colorées, et chaque appui fait sortir une flèche de son chemin. Pour qui aime une courte énigme sur téléphone ou ordinateur, sans rien installer et sans compte.",
+   "hero": "Arrow Maze est un jeu de réflexion dans le navigateur : un plateau rempli de flèches colorées, et chaque appui fait sortir une flèche de son chemin. Pour qui aime une courte énigme sur téléphone ou ordinateur, sans rien installer et sans compte.",
    "what": [
     "Le plateau est une grille de flèches, et chaque flèche a une direction fixe. On appuie dessus et elle glisse dans le sens de sa pointe : si le chemin jusqu'au bord du plateau est libre, elle sort ; si une autre flèche la bloque, elle reste en place.",
     "Tout le jeu est là. Chaque flèche qui sort ouvre le passage d'une autre, et l'ordre choisi est la solution. Il y a 2 200 plateaux. Le premier, ce sont trois flèches sur une ligne ; ensuite l'espace se resserre et des flèches coudées pointent dans les quatre directions.",
@@ -199,7 +199,7 @@
     }
    ],
    "how": [
-    "Ouvrez Arumiz dans le navigateur et appuyez sur Jouer, ou sur Continuer pour reprendre où vous vous êtes arrêté.",
+    "Ouvrez Arrow Maze dans le navigateur et appuyez sur Jouer, ou sur Continuer pour reprendre où vous vous êtes arrêté.",
     "Commencez par une flèche dont le chemin jusqu'au bord est libre et appuyez : elle sort, et le compteur en haut diminue d'une unité.",
     "Continuez : chaque flèche qui sort ouvre le passage d'une autre. Une flèche bloquée ne bouge pas, un mauvais appui ne coûte rien.",
     "Bloqué ? Utilisez le bouton d'indice, ou recommencez le plateau avec le bouton Recommencer.",
@@ -216,7 +216,7 @@
    "faq": [
     {
      "q": "Faut-il l'installer ?",
-     "a": "Non. Arumiz fonctionne dans le navigateur, sur téléphone ou ordinateur."
+     "a": "Non. Arrow Maze fonctionne dans le navigateur, sur téléphone ou ordinateur."
     },
     {
      "q": "Faut-il un compte ?",
@@ -243,9 +243,9 @@
   }
  },
  "names": {
-  "en": "Arumiz",
-  "ar": "أروميز",
-  "fr": "Arumiz"
+  "en": "Arrow Maze",
+  "ar": "أرو ميز",
+  "fr": "Arrow Maze"
  },
  "descs": {
   "en": "An arrow puzzle: read the board, pick the line, and let the arrow open the way.",
