@@ -740,7 +740,7 @@ function step(dt) {
 // ---------------------------------------------------------------- camera: one finger, one hand
 // wide by default so the player sees the whole field and the citadel; the same orbit is the
 // zoom-in, and the pinch range is untouched so he can still get right in on a face
-const cam = { yaw: 0, pitch: innerWidth < innerHeight ? 0.50 : 0.56, dist: innerWidth < innerHeight ? 22 : 25, tx: 0, ty: 1.5, tz: 0 };
+const cam = { yaw: 0, pitch: innerWidth < innerHeight ? 0.50 : 0.56, dist: innerWidth < innerHeight ? 12 : 13, tx: 0, ty: 1.5, tz: 0 };
 let pinch0 = 0, dragId = null, lx = 0, ly = 0;
 const canvas = renderer.domElement;
 
@@ -757,13 +757,21 @@ canvas.addEventListener('pointermove', e => {
     if (pointers.size >= 2) {
         const [a, b] = [...pointers.values()];
         const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-        if (pinch0) { cam.dist = Math.max(5, Math.min(44, cam.dist * (pinch0 / d))); cam.manual = true; }
+        if (pinch0) zoomAt((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, pinch0 / d);
         pinch0 = d;
         return;
     }
     if (e.pointerId !== dragId) return;
     const dx = e.clientX - lx, dy = e.clientY - ly;
     lx = e.clientX; ly = e.clientY;
+    if (cam.manual) {
+        // close in and the drag aims: the ground follows the finger
+        const k = cam.dist * 2 * Math.tan(camera.fov * Math.PI / 360) / canvas.clientHeight;
+        cam.tx -= (dx * Math.cos(cam.yaw) - dy * Math.sin(cam.yaw) / Math.max(0.25, Math.cos(cam.pitch))) * k;
+        cam.tz -= (-dx * Math.sin(cam.yaw) - dy * Math.cos(cam.yaw) / Math.max(0.25, Math.cos(cam.pitch))) * k;
+        cam.freeze = false;
+        return;
+    }
     cam.yaw -= dx * 0.006;
     cam.pitch = Math.max(0.18, Math.min(1.15, cam.pitch + dy * 0.004));
 });
@@ -776,28 +784,76 @@ canvas.addEventListener('pointerup', up);
 canvas.addEventListener('pointercancel', up);
 canvas.addEventListener('wheel', e => {
     e.preventDefault();
-    cam.dist = Math.max(5, Math.min(44, cam.dist * (1 + Math.sign(e.deltaY) * 0.08)));
-    cam.manual = true;
+    zoomAt(e.clientX, e.clientY, 1 + Math.sign(e.deltaY) * 0.08);
 }, { passive: false });
 canvas.addEventListener('click', () => { if (over) build(); });
 
+// where a point on the screen meets the ground, so a zoom can close on what the player
+// pointed at instead of on the middle of the field
+const _ray = new THREE.Raycaster(), _ndc = new THREE.Vector2(), _hit = new THREE.Vector3();
+const GROUND_PLANE = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
+function groundAt(clientX, clientY) {
+    const r = canvas.getBoundingClientRect();
+    _ndc.set(((clientX - r.left) / r.width) * 2 - 1, -((clientY - r.top) / r.height) * 2 + 1);
+    _ray.setFromCamera(_ndc, camera);
+    return _ray.ray.intersectPlane(GROUND_PLANE, _hit) ? _hit.clone() : null;
+}
+// zoom about the ground point under the cursor: the point the player is looking at stays put
+function zoomAt(clientX, clientY, factor) {
+    const p = groundAt(clientX, clientY);
+    const before = cam.dist;
+    cam.dist = Math.max(5, Math.min(zoomOutLimit(), cam.dist * factor));
+    // close in on what the player pointed at; pulling back widens the view around the aim, so
+    // the target does not run away from the field as the distance grows
+    if (p && before > 0 && factor < 1) {
+        const k = cam.dist / before;
+        cam.tx = p.x + (cam.tx - p.x) * k;
+        cam.tz = p.z + (cam.tz - p.z) * k;
+    }
+    cam.manual = true;
+    cam.freeze = false;
+    clampAim();
+    return cam.dist;
+}
+
 // the citadel's footprint in world space, used by the camera fit
 const CIT_VIEW = { x: 0, z: -36, r: 17 };
-function fitField() {
-    let minX = CIT_VIEW.x - CIT_VIEW.r, maxX = CIT_VIEW.x + CIT_VIEW.r;
-    let minZ = CIT_VIEW.z - CIT_VIEW.r, maxZ = CIT_VIEW.z + CIT_VIEW.r;
+function fitBox(withCitadel, air) {
+    let minX = Infinity, maxX = -Infinity, minZ = Infinity, maxZ = -Infinity;
     for (const u of units) {
         if (u.dead) continue;
         const p = u.mesh.position;
         minX = Math.min(minX, p.x - 0.7); maxX = Math.max(maxX, p.x + 0.7);
         minZ = Math.min(minZ, p.z - 0.7); maxZ = Math.max(maxZ, p.z + 0.7);
     }
+    if (!isFinite(minX)) { minX = -6; maxX = 6; minZ = -6; maxZ = 6; }
+    if (withCitadel) {
+        minX = Math.min(minX, CIT_VIEW.x - CIT_VIEW.r); maxX = Math.max(maxX, CIT_VIEW.x + CIT_VIEW.r);
+        minZ = Math.min(minZ, CIT_VIEW.z - CIT_VIEW.r); maxZ = Math.max(maxZ, CIT_VIEW.z + CIT_VIEW.r);
+    }
     const cx = (minX + maxX) / 2, cz = (minZ + maxZ) / 2;
-    const r = Math.max(6, 0.5 * Math.hypot(maxX - minX, maxZ - minZ));
+    const r = Math.max(5, 0.5 * Math.hypot(maxX - minX, maxZ - minZ));
     const vFov = camera.fov * Math.PI / 180;
     const hFov = 2 * Math.atan(Math.tan(vFov / 2) * camera.aspect);
-    const d = r / Math.sin(Math.min(vFov, hFov) / 2) * 1.08;
-    return { cx, cz, d: Math.min(110, Math.max(10, d)) };
+    const d = r / Math.sin(Math.min(vFov, hFov) / 2) * air;
+    return { cx, cz, d: Math.min(110, Math.max(6, d)) };
+}
+// the opening frame: the two lines reading at a glance, without the citadel forcing the
+// camera back. The whole battlefield is the far end of the zoom, not the first thing seen.
+const fitMen = () => fitBox(false, 1.30);
+const fitField = () => fitBox(true, 1.08);
+// the far end of the pull-back. The full geometric fit for men plus the whole citadel comes out
+// near 96 m, and at that distance the haze washes the field out, so the limit is the distance at
+// which the castle's towers sit at the top edge and the lines are still readable
+function zoomOutLimit() { return Math.min(60, fitField().d); }
+function clampAim() {
+    const f = fitField();
+    const halfX = 0.5 * Math.hypot(1, 0) * 0; // kept simple below: use the men box
+    const b = fitBox(true, 1.08);
+    const spanX = Math.max(6, Math.abs(b.cx) + 18), spanZ = Math.max(6, Math.abs(b.cz) + 34);
+    cam.tx = Math.max(-spanX, Math.min(spanX, cam.tx));
+    cam.tz = Math.max(-spanZ, Math.min(spanZ, cam.tz));
+    return f;
 }
 
 function placeCamera(dt) {
@@ -812,10 +868,20 @@ function placeCamera(dt) {
         // man plus the castle, aim at the middle of that, and set the distance from the radius it
         // subtends at the narrower of the two field-of-view angles. Holding the scrum instead is
         // what lost the line and cropped the castle.
-        const f = fitField();
-        cam.tx += (f.cx - cam.tx) * Math.min(1, dt * 4);
-        cam.tz += (f.cz - cam.tz) * Math.min(1, dt * 4);
-        if (!cam.manual) cam.dist += (f.d - cam.dist) * Math.min(1, dt * 3);
+        if (!cam.manual) {
+            const f = fitMen();
+            cam.tx += (f.cx - cam.tx) * Math.min(1, dt * 4);
+            cam.tz += (f.cz - cam.tz) * Math.min(1, dt * 4);
+            cam.dist += (f.d - cam.dist) * Math.min(1, dt * 3);
+        }
+        // pulling back stops at the full battlefield, so nothing falls off the edge
+        const lim = zoomOutLimit();
+        if (cam.dist > lim) cam.dist += (lim - cam.dist) * Math.min(1, dt * 6);
+        if (cam.manual && cam.dist > lim - 0.6) {
+            const f = fitField();
+            cam.tx += (f.cx - cam.tx) * Math.min(1, dt * 3);
+            cam.tz += (f.cz - cam.tz) * Math.min(1, dt * 3);
+        }
         cam.zoom = 1;
     }
     const cy = Math.cos(cam.pitch), sy = Math.sin(cam.pitch);
@@ -1028,6 +1094,14 @@ window.__battle = {
         }
         return out;
     },
+    screenOf: (i) => {
+        const u = units[i]; if (!u) return null;
+        u.mesh.updateMatrixWorld(true);
+        const v = new THREE.Vector3(); u.mesh.getWorldPosition(v); v.y += 1.0;
+        v.project(camera);
+        return { x: Math.round((v.x * 0.5 + 0.5) * canvas.clientWidth), y: Math.round((-v.y * 0.5 + 0.5) * canvas.clientHeight) };
+    },
+    camState: () => ({ dist: +cam.dist.toFixed(2), manual: !!cam.manual, tx: +cam.tx.toFixed(2), tz: +cam.tz.toFixed(2), yaw: +cam.yaw.toFixed(2), pitch: +cam.pitch.toFixed(2) }),
     spearSize: () => {
         const out = [];
         for (const u of units) {
