@@ -63,13 +63,44 @@ HTML_RE = re.compile(r"html\s*\{\s*min-height:100%;\s*background:linear-gradient
                      r"(\s*fixed)?;?\s*\}")
 
 
+POSTER_INK = [("color:var(--txt)", "color:#fff"), ("color: var(--txt)", "color:#fff"),
+              ("color:var(--dim)", "color:#e6e1ff"), ("color: var(--dim)", "color:#e6e1ff"),
+              # the poster is a screenshot of a dark game, anchored to the bottom of a taller
+              # frame: the strip above it has to be the game's own dark, not the page's, or the
+              # light theme shows a pale band across the top of every game.
+              ("background-color:var(--bg)", "background-color:#0B1220"),
+              ("background-color: var(--bg)", "background-color:#0B1220")]
+
+
+def keep_poster_ink(s: str, css: bool = False) -> str:
+    """Text drawn over a poster stays light in both themes.
+
+    The play label and its sub-line sit on .poster-veil, a dark scrim over the game's own
+    artwork, and that scrim is dark in both themes on purpose. Repointing their ink at
+    --txt made them near-black on a dark veil in the light theme: the label all but vanished.
+    """
+    def one(block: str) -> str:
+        if ".poster" not in block:
+            return block
+        for a, b in POSTER_INK:
+            block = block.replace(a, b)
+        return block
+
+    rule = re.compile(r"[^{}]+\{[^{}]*\}")
+    if css:
+        return rule.sub(lambda m: one(m.group(0)), s)
+    return re.sub(r"(<style[^>]*>)(.*?)(</style>)",
+                  lambda m: m.group(1) + rule.sub(lambda mm: one(mm.group(0)), m.group(2)) + m.group(3),
+                  s, flags=re.S)
+
+
 def fix(s: str) -> str:
     # assets/site.css writes the same rules with spaces, so match them structurally
     s = ROOT_RE.sub("", s)
     s = HTML_RE.sub("html{min-height:100%;background:var(--bg)}", s)
     for a, b in MAP:
         s = s.replace(a, b)
-    return s
+    return keep_poster_ink(s)
 
 
 
@@ -88,19 +119,70 @@ JS = ('<script>(function(){var b=document.getElementById(\'themeBtn\');if(!b)ret
 SKIP_DIRS = {"tools", "proto", "dist", "node_modules", ".git", "assets", "downloads"}
 
 
-def theme_page(s: str) -> str:
-    """Colours, then the two scripts that let a visitor choose and remember a theme."""
+def relocate(s: str) -> str:
+    """Put the control in the top bar, wherever an earlier build left it.
+
+    It shipped once inside the footer legal line, which on a phone is three screens below the
+    article. A page that already carries it there is moved, not left alone, so a rebuild fixes
+    the pages built before the move.
+    """
+    if BTN.strip() not in s:
+        return s
+    for cls in ('b2-gbar', 'b2-hd', 'hdr'):
+        tag = '<div class="%s"' % cls
+        if tag not in s:
+            continue
+        head, rest = s.split(tag, 1)
+        close = rest.find("</div>")
+        if close < 0:
+            continue
+        if BTN.strip() in rest[:close]:
+            return s
+        # Drop every copy first, then put exactly one in the top bar. Removing "the first"
+        # afterwards deleted the copy just inserted, which is why the button stayed in the footer.
+        body = rest.replace(BTN, "", 1)
+        return head + tag + body[:close] + BTN + body[close:]
+    return s
+
+
+def put_control(s: str) -> str:
+    """Put exactly one theme control on the page, in the top bar when there is one.
+
+    The button used to be added inside the same branch as the head script, so a page that got
+    the script but no button on an earlier run was skipped for ever: the guard saw bg_theme in
+    the page and never came back for the control. The two are separate steps now.
+    """
+    if BTN.strip() in s:
+        return s
+    # The top bar first, beside the language chips: it is the only place a visitor reaches
+    # without scrolling, and it exists on every page built from the shared shell.
+    for tag in ('<div class="b2-gbar"', '<div class="b2-hd"', '<div class="hdr"'):
+        if tag in s:
+            head, rest = s.split(tag, 1)
+            close = rest.find("</div>")
+            if close > 0:
+                return head + tag + rest[:close] + BTN + rest[close:]
+    for closer in ("</header>", "</footer>", "</body>"):
+        if closer in s:
+            return s.replace(closer, BTN + closer, 1)
+    return s
+
+
+def theme_page(s: str, control: bool = True) -> str:
+    """Colours, then the two scripts that let a visitor choose and remember a theme.
+
+    control=False for the engine and player shells under play/ and play-ext/: those documents
+    are the inside of an iframe, they cannot see the page's theme choice, and a button drawn
+    there would sit on top of the game.
+    """
     s = fix(s)
+    s = relocate(s)
     if "<head>" in s and "bg_theme" not in s:
         s = s.replace("<head>", "<head>\n" + PRE, 1)
-        if '<p class="foot-legal">' in s and "</p>" in s.split('<p class="foot-legal">', 1)[1]:
-            head, rest = s.split('<p class="foot-legal">', 1)
-            para, tail = rest.split("</p>", 1)
-            s = head + '<p class="foot-legal">' + para + BTN + "</p>" + tail
-        elif "</footer>" in s:
-            s = s.replace("</footer>", BTN + "</footer>", 1)
-        if "</body>" in s:
-            s = s.replace("</body>", JS + "</body>", 1)
+    if control:
+        s = put_control(s)
+    if "</body>" in s and "getElementById('themeBtn')" not in s:
+        s = s.replace("</body>", JS + "</body>", 1)
     return s
 
 
@@ -122,7 +204,7 @@ def main() -> int:
                 changed.append(str(c.relative_to(ROOT)))
     css = ROOT / "assets" / "site.css"
     s = css.read_text(encoding="utf-8")
-    t = fix(s)
+    t = keep_poster_ink(fix(s), css=True)
     if t != s:
         css.write_text(t, encoding="utf-8")
         changed.append(str(css.relative_to(ROOT)))
@@ -138,7 +220,7 @@ def main() -> int:
         if any(part in SKIP_DIRS for part in rel.parts):
             continue
         raw = f.read_text(encoding="utf-8")
-        t = theme_page(raw)
+        t = theme_page(raw, control=rel.parts[0] not in ("play", "play-ext"))
         if t != raw:
             f.write_text(t, encoding="utf-8")
             pages += 1

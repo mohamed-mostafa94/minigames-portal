@@ -179,6 +179,8 @@ body{color:var(--txt);font-family:'Noto Sans','Noto Sans Arabic',system-ui,sans-
 a{color:inherit;text-decoration:none}
 .theme-btn{background:var(--glass);border:1px solid var(--line);color:var(--txt);font:inherit;font-size:12.5px;padding:4px 10px;border-radius:999px;cursor:pointer}
 .theme-btn:hover{border-color:var(--acc)}
+.b2-gbar .theme-btn{margin-left:6px;font-size:11px;padding:3px 8px}
+[dir=rtl] .b2-gbar .theme-btn{margin-left:0;margin-right:6px}
 .b2-hd{height:50px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);
  position:sticky;top:0;background:var(--bg);z-index:9}
 .b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;flex:0 0 auto;white-space:nowrap}
@@ -254,7 +256,7 @@ a{color:inherit;text-decoration:none}
 .b2-gh h1{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--txt)}
 [dir=rtl] .b2-gh h1{letter-spacing:0;font-size:18px}
 .b2-gh .b2-k{font-size:11px;color:var(--mut);margin-top:4px}
-.b2-glede{font-size:12.5px;color:#B9BEC7;padding:8px 12px 0;max-width:70ch}
+.b2-glede{font-size:12.5px;color:var(--mut);padding:8px 12px 0;max-width:70ch}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
@@ -265,8 +267,8 @@ a{color:inherit;text-decoration:none}
 .b2-ctl{margin:10px 12px 0;border:1px solid var(--line);border-radius:10px;background:var(--sf);padding:10px}
 .b2-ctl h2{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700;margin-bottom:7px}
 [dir=rtl] .b2-ctl h2{letter-spacing:0;font-size:11px;text-transform:none}
-.b2-ctl .ctrl{display:flex;align-items:center;gap:9px;font-size:12px;color:#C9CDD4;padding:3px 0}
-.b2-ctl kbd{background:#1D2026;border:1px solid #33373E;border-radius:4px;padding:1px 5px;font-size:11px;font-family:inherit;color:#E6E9EE}
+.b2-ctl .ctrl{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--dim);padding:3px 0}
+.b2-ctl kbd{background:var(--sf);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:11px;font-family:inherit;color:var(--txt)}
 .b2-nxhead{display:flex;justify-content:space-between;align-items:baseline;padding:14px 12px 6px;font-size:11px;
  letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-nxhead{letter-spacing:0;text-transform:none;font-size:12px}
@@ -276,7 +278,7 @@ a{color:inherit;text-decoration:none}
 .b2-nx img{width:38px;height:38px;border-radius:6px;flex:0 0 auto;display:block}
 .b2-nx b{font-size:12.5px;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .b2-nx i{display:block;font-size:10.5px;color:var(--mut);font-style:normal}
-.article{max-width:70ch;margin:18px auto 0;padding:0 12px;color:#C6CAD2}
+.article{max-width:70ch;margin:18px auto 0;padding:0 12px;color:var(--txt)}
 .article h2.sec{font-size:15px;color:var(--txt);margin:18px 0 6px;border:0;padding:0}
 .article p{font-size:13px;line-height:1.65;margin:7px 0}
 .article ul{margin:7px 0 7px 18px;font-size:13px;line-height:1.6}
@@ -287,15 +289,15 @@ a{color:inherit;text-decoration:none}
 .article .shots-row{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .faq details{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0;background:var(--sf)}
 .faq summary{font-size:12.5px;font-weight:650;cursor:pointer}
-.faq p{font-size:12.5px;color:#B9BEC7}
+.faq p{font-size:12.5px;color:var(--dim)}
 .foot{max-width:70ch;margin:26px auto 0;padding:18px 12px 76px;border-top:1px solid var(--line);color:var(--mut)}
 .foot-cols{display:grid;grid-template-columns:1fr;gap:14px}
 .foot-brand{font-weight:800;color:var(--txt)}
 .foot-h{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:5px}
-.foot a{display:block;font-size:12px;padding:2px 0;color:#B9BEC7}
+.foot a{display:block;font-size:12px;padding:2px 0;color:var(--mut)}
 .foot-note,.foot-legal{font-size:11px;color:var(--mut)}
 .foot-legal{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-.bnav{background:rgba(10,10,11,.97);border-top:1px solid var(--line)}
+.bnav{background:var(--bg);border-top:1px solid var(--line)}
 .bnav a{font-size:10px;line-height:1.1;letter-spacing:.02em;color:var(--mut);padding:6px 0;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none}
 .bnav a svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke-width .12s}
 [dir=rtl] .bnav a{letter-spacing:0;font-size:11px}
@@ -307,7 +309,7 @@ a{color:inherit;text-decoration:none}
  .b2-gcard.b2-gcard-cover .stage-frame{display:none!important}
  .b2-gcard.b2-gcard-cover .turn-cue,.b2-gcard.b2-gcard-cover .up-cue{background:none;border:0;padding:0;font-weight:400;font-size:15px;line-height:1.4;white-space:normal}
  .b2-gcard.b2-gcard-cover .stage-bar{position:absolute;inset-block-start:8px;inset-inline-end:8px;inset-inline-start:auto;inset-block-end:auto;background:none;width:auto}
- .b2-gcard.b2-gcard-cover::after{content:attr(data-name);font-size:14px;color:#8b93a1}
+ .b2-gcard.b2-gcard-cover::after{content:attr(data-name);font-size:14px;color:var(--mut)}
  .b2-gcard.b2-all .stage-frame{max-width:none!important;aspect-ratio:auto!important;height:calc(100dvh - 150px);width:calc((100dvh - 150px) * 1.7778)}
 }
 @media(min-width:760px){
@@ -411,7 +413,7 @@ EXTRA_CSS += (".icard{position:relative}"
 # How long the list is, under the tiles, updated by the loader as more arrive.
 EXTRA_CSS += (".b2-shown{margin:16px 12px 0;font-size:12.5px;color:var(--mut);text-align:center}"
               ".b2-shown b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}")
-EXTRA_CSS += (".b2-more{display:block;margin:20px auto 8px;padding:11px 20px;border-radius:10px;border:1px solid #2C2C33;background:#16161A;color:#E9E9EC;font:inherit;font-weight:700;font-size:14px;cursor:pointer}.b2-more:hover{background:#1E1E24}.b2-nos ul{list-style:none;margin:0;padding:0 12px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.b2-nos li a{color:#C6CAD2;font-size:13.5px;text-decoration:none}")
+EXTRA_CSS += (".b2-more{display:block;margin:20px auto 8px;padding:11px 20px;border-radius:10px;border:1px solid var(--line);background:var(--sf);color:var(--txt);font:inherit;font-weight:700;font-size:14px;cursor:pointer}.b2-more:hover{background:#1E1E24}.b2-nos ul{list-style:none;margin:0;padding:0 12px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.b2-nos li a{color:var(--txt);font-size:13.5px;text-decoration:none}")
 EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}"
 # A tile whose image is missing or fails shows the site mark on the palette, never a black
 # box with a name in it. Boxing tiles carry their own mark until the owner's artwork lands.

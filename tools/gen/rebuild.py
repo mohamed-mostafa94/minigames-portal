@@ -139,6 +139,9 @@ STEPS = [
     "check_badges.py",
     # Every game page must open its own game, on one of the two approved publisher hosts.
     "check_embeds.py",
+    # Colours and the theme choice go on last: b2 copies each page from its own shell in the
+    # tree, so a page rebuilt today still carries yesterday's palette until this runs.
+    "themeify.py",
     "version_assets.py",
     "check_asset_fingerprints.py",
     # Last of all: name the commit in every page. It has to run inside the build, because every
