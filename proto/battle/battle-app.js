@@ -54,7 +54,8 @@ const camera = new THREE.PerspectiveCamera(46, innerWidth / innerHeight, 0.1, 40
 // ---------------------------------------------------------------- units
 const RANGE = 1.5, FOOT = 1.35, MOUNTED = 2.15, ARCH = 13;
 // experiment settings, so the arrival variants run on one build instead of three edited builds
-const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1, dmgMul: { ayyubid: 1, crusader: 1 } };
+const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1, dmgMul: { ayyubid: 1, crusader: 1 },
+    comp: { ayyubid: { spear: 4, sword: 1, archer: 1 }, crusader: { spear: 2, sword: 3, archer: 1 } } };
 const units = [];
 const droppedWeapons = [];
 let over = null;
@@ -75,6 +76,49 @@ const trailGeo = new THREE.CylinderGeometry(0.004, 0.05, 1.5, 5);
 const trailMat = new THREE.MeshBasicMaterial({ color: '#241a12', transparent: true, opacity: 0.42, depthWrite: false });
 const UP = new THREE.Vector3(0, 1, 0);
 
+// three fighting types, each with its own numbers. What a soldier can do comes from his type,
+// so changing the composition changes the fight rather than the picture.
+const TYPES = {
+    spear:  { hp: 105, dmg: 11, reach: 1.85, cool: 0.95, ranged: false },
+    sword:  { hp: 100, dmg: 15, reach: 1.15, cool: 0.62, ranged: false },
+    archer: { hp: 80,  dmg: 14, reach: 1.10, cool: 1.50, ranged: true }
+};
+// how far past a man's own reach a blow can still land: the target's body, not the weapon.
+// this pad is what decides whether the reach column means anything, so it is one number, named.
+let REACH_PAD = 0.9;
+// a landed blow rocks a man back a step. The shove is the same for everyone, which is exactly
+// why reach pays: the man with the longer weapon pushes his opponent out of the shorter one's
+// range while staying inside his own.
+let STAGGER = 3.4;
+let INTERRUPT = true;
+// past this point in the swing a man is committed and his blow lands even if he is hit.
+// only the windup is broken, so being hit costs position and tempo, not the whole exchange.
+let COMMIT = 0.35;
+// and the man who just landed one needs a beat before he can swing again, so the other man
+// always gets an answer instead of the first blow deciding the fight.
+let RECOVER = 0.45;
+// men stand shoulder to shoulder, close enough that a spear can reach the man fighting the
+// next man along. Without this the second rank has nobody to reach.
+let RANK_SPACING = 1.7;
+function roleOf(kind) {
+    if (kind.includes('archer')) return 'archer';
+    if (kind.includes('spear') || kind.includes('mounted')) return 'spear';
+    return 'sword';
+}
+
+// the three types as rigs, per side, so a composition is a list of roles and nothing else
+const KIND = {
+    ayyubid:  { spear: 'ayyubid-spearman', sword: 'ayyubid-swordsman', archer: 'ayyubid-archer' },
+    crusader: { spear: 'crusader-spearman', sword: 'crusader-foot', archer: 'crusader-archer' }
+};
+function listFor(side) {
+    const c = SET.comp[side], out = [];
+    for (const role of ['spear', 'sword', 'archer']) {
+        for (let i = 0; i < (c[role] || 0); i++) out.push(KIND[side][role]);
+    }
+    return out;
+}
+
 let unitSeq = 0;
 function spawn(kind, side, x, z) {
     const mesh = buildUnit(kind, unitSeq++);
@@ -82,13 +126,14 @@ function spawn(kind, side, x, z) {
     mesh.position.set(x, groundHeight(x, z) + 0.02, z);
     mesh.rotation.y = side === 'ayyubid' ? Math.PI : 0;
     scene.add(mesh);
+    const role = roleOf(kind), T = TYPES[role];
     const u = {
-        mesh, kind, side, mounted, hp: mounted ? 130 : 100, maxHp: mounted ? 130 : 100,
+        mesh, kind, side, mounted, role, hp: T.hp, maxHp: T.hp,
         speed: SET.speed === 'uniform' ? 1.6 : (SET.speed === 'foot' ? FOOT : (mounted ? MOUNTED : FOOT)), cool: Math.random() * 0.6, dead: false, fall: 0,
-        dmg: (mounted ? 16 : 10) * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid),
+        dmg: T.dmg * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid),
         swing: 0, style: mesh.userData.style || 'chop',
-        reach: kind.includes('spear') || kind.includes('mounted') ? 1.85 : 1.15,
-        coolBase: kind.includes('spear') ? 0.95 : 0.65,
+        reach: T.reach,
+        coolBase: T.cool,
         lat: (Math.random() - 0.5) * 0.55, pair: null
     };
     units.push(u);
@@ -98,7 +143,7 @@ function spawn(kind, side, x, z) {
 function army(side, list, z, dir) {
     const n = list.length;
     list.forEach((kind, i) => {
-        const x = (i - (n - 1) / 2) * 2.1 + (Math.random() - 0.5) * 1.1;
+        const x = (i - (n - 1) / 2) * RANK_SPACING + (Math.random() - 0.5) * 1.1;
         spawn(kind, side, x + (Math.random() - 0.5) * 0.4, z + (Math.random() - 0.5) * 0.9);
     });
 }
@@ -136,30 +181,13 @@ function build() {
     arrows.length = 0; stuck.length = 0;
     units.length = 0; over = null; elapsed = 0; banner.className = '';
     combat.byKind = {}; combat.shotsByKind = {}; combat.melee = { ayyubid: 0, crusader: 0 }; combat.diedMidSwing = 0; combat.diedSwingMax = 0;
-    army('ayyubid', ['ayyubid-spearman', 'ayyubid-spearman', 'ayyubid-horsearcher', 'ayyubid-spearman',
-                     'ayyubid-spearman', 'ayyubid-horsearcher'], -SET.gap, 1);
-    const cList = ['crusader-mounted', 'crusader-foot', 'crusader-foot', 'crusader-mounted', 'crusader-foot'];
-    for (let e = 0; e < SET.extra; e++) cList.push('crusader-foot');
-    army('crusader', cList, SET.gap, -1);
+    combat.interrupted = 0; combat.interruptedBy = {}; combat.rankStrikes = 0; combat.swingStarts = {};
+    army('ayyubid', listFor('ayyubid'), -SET.gap, 1);
+    army('crusader', listFor('crusader'), SET.gap, -1);
     // the horse archers hold at bowshot; everyone else closes
-    for (const u of units) if (u.kind.includes('horsearcher')) u.bow = true;
+    for (const u of units) if (u.role === 'archer') u.bow = true;
     alignWeapons();
-    // and the Crusader reserve carries bows too, so the exchange goes both ways
-    let cb = 0;
-    // a third Crusader bow: on foot, so the bow counts match three against three
-    const cfoot = units.find(u => u.side === 'crusader' && u.kind === 'crusader-foot');
-    if (cfoot) {
-        cfoot.bow = true;
-        const bw = bow(); bw.position.set(-0.16, 1.36, -0.24); bw.rotation.set(0.2, 0.35, 0.9);
-        cfoot.mesh.add(bw);
-    }
-    for (const u of units) {
-        if (u.kind === 'crusader-mounted' && cb < 2) {
-            u.bow = true; cb++;
-            const bw = bow(); bw.position.set(-0.18, 1.52, -0.34); bw.rotation.set(0.25, 0.4, 1.0);
-            u.mesh.add(bw);
-        }
-    }
+    if (SET.hero !== false) {
     // the hero rides behind Saladin's line, a head taller than the rest
     const k = spawn('crusader-mounted', 'crusader', 0, SET.gap + 2.4);
     k.mesh.scale.setScalar(1.05); k.leader = true; k.hp = k.maxHp = 150; k.dmg = 16;
@@ -179,6 +207,7 @@ function build() {
         new THREE.MeshStandardMaterial({ color: '#c8a13a', roughness: 0.85, side: THREE.DoubleSide }));
     flag.position.set(0.88, 3.3, -0.1); flag.castShadow = true;
     h.mesh.add(pole, flag);
+    }
     hud.innerHTML = counts();
 }
 
@@ -198,7 +227,7 @@ function targetFor(u) {
     let best = null, bd = 1e9, fallback = null, fd = 1e9;
     for (const v of units) {
         if (v.dead || v.side === u.side) continue;
-        const d = u.mesh.position.distanceToSquared(v.mesh.position);
+        const d = (u.px - v.px) ** 2 + (u.pz - v.pz) ** 2;
         if (d < fd) { fd = d; fallback = v; }
         let taken = false;
         for (const o of units) if (o !== u && !o.dead && o.pair === v) { taken = true; break; }
@@ -301,11 +330,17 @@ function shoot(u, t) {
 
 // a man who goes down mid-swing must not leave his weapon hanging in the air: the arm and the
 // weapon go back to their carried pose, so the blade falls with the body instead of outliving it
-function stillWeapon(u) {
+function resetSwing(u) {
     u.swing = 0;
     const arm = u.mesh.userData.arm, wp = u.mesh.userData.wp;
     if (arm) { arm.rotation.x = u.mesh.userData.armRest || 0; arm.rotation.z = 0; }
-    if (wp) { const r = u.mesh.userData.wpRest; wp.rotation.x = r.rx; wp.rotation.z = 0; wp.position.z = r.pz; }
+    if (wp && u.mesh.userData.wpRest) {
+        const r = u.mesh.userData.wpRest;
+        wp.rotation.x = r.rx; wp.rotation.z = 0; wp.position.z = r.pz;
+    }
+}
+function stillWeapon(u) {
+    resetSwing(u);
     dropWeapon(u);
 }
 
@@ -332,25 +367,84 @@ function dropWeapon(u) {
     u.mesh.userData.wp = null;
 }
 
-function resolveStrike(u) {
+// A frame resolves from one snapshot. Every man who reaches contact this frame is collected
+// first, then all of it is applied together: damage to everyone, then deaths, then shoves and
+// broken windups. Nothing here depends on the order the men are stepped in, and two lethal
+// blows in the same frame kill both men instead of letting whichever was processed first win.
+let strikeBatch = [];
+function collectStrike(u) {
     const p = u.pending;
     if (!p || p.done || u.swing < 0.5) return;
     p.done = true;
     const tg = p.t;
     if (!tg || tg.dead) return;
-    const d = u.mesh.position.distanceTo(tg.mesh.position);
-    if (d > (u.reach || 1.6) + 0.9) return;
-    tg.hp -= p.dmg;
-    combat.damageEvents = (combat.damageEvents || 0) + 1;
-    combat.lastStrike = { k: u.kind, v: tg.kind, kx: +u.mesh.position.x.toFixed(2), kz: +u.mesh.position.z.toFixed(2), vx: +tg.mesh.position.x.toFixed(2), vz: +tg.mesh.position.z.toFixed(2), fatal: tg.hp <= 0 };
-    combat.melee[u.side]++; combat.dealt[u.side] += p.dmg;
-    combat.byKind[u.kind] = (combat.byKind[u.kind] || 0) + 1;
-    const dd = Math.hypot(u.mesh.position.x - cam.tx, u.mesh.position.z - cam.tz);
-    if (dd < 26) snd.play('clash', snd.falloff(dd) * 0.5, 0.95 + Math.random() * 0.1);
-    if (tg.hp <= 0) {
+    const d = Math.hypot(u.px - tg.px, u.pz - tg.pz);
+    if (d > (u.reach || 1.6) + REACH_PAD) return;
+    strikeBatch.push({ u, tg, dmg: p.dmg });
+}
+
+function applyStrikes() {
+    if (!strikeBatch.length) return;
+    const batch = strikeBatch;
+    strikeBatch = [];
+    // what each man was doing when the blows landed, read before anything changes
+    const pre = new Map();
+    for (const s of batch) if (!pre.has(s.tg)) pre.set(s.tg, s.tg.swing);
+    // all of the damage first
+    for (const s of batch) {
+        s.tg.hp -= s.dmg;
+        combat.damageEvents = (combat.damageEvents || 0) + 1;
+        combat.melee[s.u.side]++; combat.dealt[s.u.side] += s.dmg;
+        combat.byKind[s.u.kind] = (combat.byKind[s.u.kind] || 0) + 1;
+        // the man who landed one needs a beat before he can swing again, so the man he shoved
+        // always gets an answer instead of one blow deciding the exchange
+        s.u.cool = Math.max(s.u.cool || 0, RECOVER);
+        combat.lastStrike = { k: s.u.kind, v: s.tg.kind, fatal: s.tg.hp <= 0 };
+        if (combat.log) {
+            const a = units[0], c = units[1];
+            combat.log.push([+elapsed.toFixed(2), s.u.side, s.tg.side, +s.dmg.toFixed(1),
+                             a ? +a.hp.toFixed(0) : null, c ? +c.hp.toFixed(0) : null, !!a.dead, !!c.dead]);
+        }
+        const dd = Math.hypot(s.u.mesh.position.x - cam.tx, s.u.mesh.position.z - cam.tz);
+        if (dd < 26) snd.play('clash', snd.falloff(dd) * 0.5, 0.95 + Math.random() * 0.1);
+    }
+    // then every death, including two men who killed each other in the same frame
+    for (const s of batch) {
+        const tg = s.tg;
+        if (tg.hp > 0 || tg.dead) continue;
         tg.dead = true; combat.kills++; combat.killsByHit = (combat.killsByHit || 0) + 1;
         if (tg.swing > 0) { combat.diedMidSwing++; combat.diedSwingMax = Math.max(combat.diedSwingMax, +tg.swing.toFixed(2)); }
         stillWeapon(tg);
+    }
+    // shoves, summed so two blows in one frame do not depend on which was applied first
+    const shove = new Map();
+    for (const s of batch) {
+        const tg = s.tg;
+        if (tg.dead || !STAGGER) continue;
+        const dx = tg.mesh.position.x - s.u.mesh.position.x, dz = tg.mesh.position.z - s.u.mesh.position.z;
+        const dl = Math.hypot(dx, dz) || 1;
+        const acc = shove.get(tg) || { x: 0, z: 0 };
+        acc.x += dx / dl; acc.z += dz / dl;
+        shove.set(tg, acc);
+    }
+    for (const [tg, v] of shove) {
+        const l = Math.hypot(v.x, v.z) || 1;
+        tg.push = { x: (v.x / l) * STAGGER, z: (v.z / l) * STAGGER };
+    }
+    // broken windups last: only a man still in his windup loses the swing, and only once
+    if (INTERRUPT) {
+        const broken = new Set();
+        for (const s of batch) {
+            const tg = s.tg;
+            if (tg.dead || broken.has(tg)) continue;
+            const was = pre.get(tg);
+            if (was > 0 && was < COMMIT) {
+                broken.add(tg);
+                resetSwing(tg); tg.pending = null; tg.cool = Math.max(tg.cool, 0.25);
+                combat.interrupted = (combat.interrupted || 0) + 1;
+                combat.interruptedBy[s.u.kind] = (combat.interruptedBy[s.u.kind] || 0) + 1;
+            }
+        }
     }
 }
 
@@ -359,22 +453,27 @@ function step(dt) {
     const _deadBefore = units.filter(u => u.dead).length;
     const _dmgBefore = combat.damageEvents || 0;
     elapsed += dt;
+    for (const u of units) { u.px = u.mesh.position.x; u.py = u.mesh.position.y; u.pz = u.mesh.position.z; }
     // once a side is archers only it advances: an archer standing off alone is a stalemate
     const meleeLeft = { ayyubid: 0, crusader: 0 };
     for (const u of units) if (!u.dead && !u.bow) meleeLeft[u.side]++;
-    // one volley per side every few seconds: the archers loose together, not one at a time
-    for (const side of ['ayyubid', 'crusader']) {
-        volleyClock[side] -= dt;
-        if (volleyClock[side] > 0) continue;
-        volleyClock[side] = 3.6 + Math.random() * 0.6;
-        let fired = 0;
-        for (const u of units) {
-            if (u.dead || !u.bow || u.side !== side) continue;
-            const t = nearest(u);
-            if (!t) continue;
-            if (u.mesh.position.distanceTo(t.mesh.position) <= ARCH) { shoot(u, t); fired++; }
+    // an archer is a type, not a volley: he looses on his own clock, so losing archers thins
+    // the arrows rather than slowing one shared timer
+    for (const u of units) {
+        if (u.dead) { u.push = null; continue; }
+        if (u.push) {
+            u.mesh.position.x += u.push.x * dt;
+            u.mesh.position.z += u.push.z * dt;
+            const k = 1 - Math.min(1, dt * 7);
+            u.push.x *= k; u.push.z *= k;
+            if (Math.hypot(u.push.x, u.push.z) < 0.15) u.push = null;
+            u.mesh.position.y = groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.02;
         }
-        if (fired) combat.volleys++;
+        if (!u.bow) continue;
+        const t = nearest(u);
+        if (!t) continue;
+        const d = u.mesh.position.distanceTo(t.mesh.position);
+        if (d <= ARCH) { u.cool -= dt; if (u.cool <= 0) { u.cool = u.coolBase + Math.random() * 0.5; shoot(u, t); combat.volleys++; } }
     }
     for (const u of units) {
         if (u.dead) {
@@ -387,7 +486,7 @@ function step(dt) {
         }
         const t = targetFor(u);
         if (!t) continue;
-        tmp.copy(t.mesh.position).sub(u.mesh.position);
+        tmp.set(t.px - u.px, t.py - u.py, t.pz - u.pz);
         const d = tmp.length();
         tmp.y = 0; tmp.normalize();
         const hold = (u.bow && meleeLeft[u.side] > 0) ? ARCH : u.reach;
@@ -421,9 +520,27 @@ function step(dt) {
             u.cool -= dt;
             if (u.cool <= 0) {
                 u.cool = (u.coolBase || 0.8) + Math.random() * 0.25;
+                // a long weapon hits whatever its point is on. For a spear that can be the man
+                // fighting the next man along, which is what a second rank is for
+                let victim = t;
+                if (u.role === 'spear') {
+                    let near = null, nd = 1e9;
+                    for (const v of units) {
+                        if (v.dead || v.side === u.side) continue;
+                        const dd = u.mesh.position.distanceTo(v.mesh.position);
+                        if (dd <= u.reach + 0.45 && dd < nd) { nd = dd; near = v; }
+                    }
+                    if (near) victim = near;
+                }
+                if (victim !== t) combat.rankStrikes = (combat.rankStrikes || 0) + 1;
+                // turn the point onto the man who will take the blow, so what is seen is what lands
+                u.mesh.rotation.y = Math.atan2(victim.mesh.position.x - u.mesh.position.x,
+                                               victim.mesh.position.z - u.mesh.position.z);
+                alignWeapons();
                 // the blow lands when the weapon reaches the man, not when the swing starts
-                u.pending = { t, dmg: u.dmg * (0.75 + Math.random() * 0.5), done: false };
+                u.pending = { t: victim, dmg: u.dmg * (0.75 + Math.random() * 0.5), done: false };
                 u.swing = 0.0001;
+                combat.swingStarts[u.kind] = (combat.swingStarts[u.kind] || 0) + 1;
             }
         }
         // the strike has to be seen: the weapon swings off the same clock that lands the blow
@@ -436,7 +553,7 @@ function step(dt) {
             arm.rotation.x = rest + (u.style === 'thrust' ? -0.85 : -0.95) * ka;
             arm.rotation.z = (u.style === 'thrust' ? 0.26 : -0.18) * ka;
             arm.rotation.y = (u.style === 'thrust' ? -0.22 : 0) * ka;
-            resolveStrike(u);
+            collectStrike(u);
             if (u.swing >= 1) { u.swing = 0; arm.rotation.x = rest; arm.rotation.z = 0; }
         } else if (wp && u.swing > 0) {
             u.swing = Math.min(1, u.swing + dt / 0.30);
@@ -449,13 +566,14 @@ function step(dt) {
                 wp.rotation.x = r.rx - 0.85 * kk;
                 wp.rotation.z = -0.10 * kk;
             }
-            resolveStrike(u);
+            collectStrike(u);
             if (u.swing >= 1) {
                 u.swing = 0;
                 wp.rotation.x = r.rx; wp.rotation.z = 0; wp.position.z = r.pz;
             }
         }
     }
+    applyStrikes();
     for (let i = arrows.length - 1; i >= 0; i--) {
         const ar = arrows[i];
         ar.t += dt / ar.dur;
@@ -638,6 +756,12 @@ frame();
 
 window.__battle = {
     ready: true,
+    comp: () => JSON.parse(JSON.stringify(SET.comp)),
+    compose: (obj) => {
+        if (obj) for (const side of ['ayyubid', 'crusader']) if (obj[side]) Object.assign(SET.comp[side], obj[side]);
+        build();
+        return JSON.parse(JSON.stringify(SET.comp));
+    },
     set: (speed, gap) => { if (speed) SET.speed = speed; if (gap) SET.gap = gap; build(); return { ...SET }; },
     roles: (heroBow, leaderBow) => { SET.heroBow = heroBow; SET.leaderBow = leaderBow; build(); return { ...SET }; },
     dmgMul: (a, c) => { SET.dmgMul = { ayyubid: a, crusader: c }; build(); return { ...SET }; },
@@ -646,6 +770,39 @@ window.__battle = {
     step: n => { for (let i = 0; i < n; i++) step(0.033); return window.__battle.counts(); },
     cam: (yaw, pitch, dist) => { cam.yaw = yaw; cam.pitch = pitch; cam.dist = dist; placeCamera(1); },
     rebuild: () => build(),
+    pad: (v) => { if (v !== undefined) REACH_PAD = v; return REACH_PAD; },
+    stagger: (v) => { if (v !== undefined) STAGGER = v; return STAGGER; },
+    spacing: (v) => { if (v !== undefined) RANK_SPACING = v; return RANK_SPACING; },
+    interruptOn: (v) => { if (v !== undefined) INTERRUPT = !!v; return INTERRUPT; },
+    commit: (v) => { if (v !== undefined) COMMIT = v; return COMMIT; },
+    recover: (v) => { if (v !== undefined) RECOVER = v; return RECOVER; },
+    order: (rev) => { if (rev) units.reverse(); return units.map(u => u.side); },
+    types: (role, obj) => { if (obj) Object.assign(TYPES[role], obj); return { ...TYPES[role] }; },
+    duel: (ak, ck, gap) => {
+        SET.hero = false;
+        SET.gap = gap || 3;
+        SET.comp = { ayyubid: { spear: 0, sword: 0, archer: 0 }, crusader: { spear: 0, sword: 0, archer: 0 } };
+        build();
+        spawn(ak, 'ayyubid', 0, -SET.gap);
+        spawn(ck, 'crusader', 0, SET.gap);
+        for (const u of units) if (u.role === 'archer') u.bow = true;
+        alignWeapons();
+        return units.map(u => u.kind);
+    },
+    logOn: (v) => { combat.log = v ? [] : null; return combat.log; },
+    log: () => (combat.log || []).slice(-30),
+    fight: (maxSec) => {
+        const n = Math.round((maxSec || 60) / 0.033);
+        for (let i = 0; i < n && !over; i++) step(0.033);
+        return { sec: +elapsed.toFixed(1), over: !!over,
+                 alive: { ayyubid: alive('ayyubid'), crusader: alive('crusader') },
+                 melee: { ...combat.melee }, dealt: { ...combat.dealt },
+                 hits: combat.melee.ayyubid + combat.melee.crusader,
+                 killsNoHit: combat.killsNoHit || 0, damageEvents: combat.damageEvents || 0,
+                 interrupted: combat.interrupted || 0, interruptedBy: { ...(combat.interruptedBy || {}) },
+                 rankStrikes: combat.rankStrikes || 0, swingStarts: { ...(combat.swingStarts || {}) },
+                 byKind: { ...combat.byKind } };
+    },
     pose: (i, k) => { const u = units[i]; if (!u) return null; u.swing = k; step(0.0001); return u.kind + ' ' + u.style; },
     sunk: () => {
         const v = new THREE.Vector3();
@@ -767,6 +924,14 @@ window.__battle = {
         cam.yaw = yaw === undefined ? 1.2 : yaw; cam.pitch = pitch === undefined ? 0.22 : pitch;
         placeCamera(1); return [x, z];
     },
+    unitsInfo: () => units.map(u => ({ k: u.kind, role: u.role, reach: u.reach, cool: +u.coolBase.toFixed(2), dmg: +u.dmg.toFixed(0), hp: u.maxHp, ranged: !!u.bow, side: u.side })),
+    solo: (i, keep) => {
+        for (let j = 0; j < units.length; j++) units[j].mesh.visible = !!(j === i || (keep !== undefined && j === keep));
+        return units[i] ? units[i].kind : null;
+    },
+    showAll: () => { for (const u of units) u.mesh.visible = true; },
+    vis: () => units.map((u, i) => [i, u.kind, u.mesh.visible, !!u.mesh.parent,
+        +u.mesh.position.x.toFixed(1), +u.mesh.position.z.toFixed(1)]),
     pick: () => {
         let best = -1, bd = 1e9;
         for (let i = 0; i < units.length; i++) {

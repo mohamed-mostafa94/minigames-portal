@@ -984,6 +984,42 @@ export function buildUnit(kind, v = 0) {
         const sh = kiteShield(); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86); g.add(sh);
         const sw = sword(0.95); sw.position.set(0.28, 1.05, 0.22); sw.rotation.set(-0.5, 0, -0.35); rig(g, sw, [0.08, -0.39, 0.20], 'chop', b.userData.arms.R, [0.2, 1.41, 0]);
     }
+    if (kind === 'ayyubid-swordsman') {
+        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 1, seed: v + 7 });
+        g.userData.legs = b.userData.legs;
+        g.add(b);
+        const sh = roundShield(); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; g.add(sh);
+        const sw = sword(0.98); sw.position.set(0.28, 1.05, 0.22); sw.rotation.set(-0.5, 0, -0.35);
+        rig(g, sw, [0.08, -0.39, 0.20], 'chop', b.userData.arms.R, [0.2, 1.41, 0]);
+    }
+    if (kind === 'crusader-spearman') {
+        const b = body({
+            side: 'crusader', coat: M.mail, tone: (v + 2) % 4, seed: v + 5,
+            helm: ['nasal', 'none', 'nasal'][(v + 1) % 3], beard: v % 2 === 1
+        });
+        g.userData.legs = b.userData.legs;
+        g.add(b);
+        const sp = spear(2.25); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1;
+        rig(g, sp, [0.19, 0.10, 0.20], 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
+        b.userData.arms.R.rotation.x = -0.55;
+        g.userData.armRest = -0.55;
+        const sh = kiteShield(); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.8); g.add(sh);
+    }
+    if (kind === 'ayyubid-archer' || kind === 'crusader-archer') {
+        const crus = kind === 'crusader-archer';
+        const b = crus
+            ? body({ side: 'crusader', coat: M.linen, tone: (v + 3) % 4, seed: v + 9, helm: 'none', beard: v % 2 === 0 })
+            : body({ side: 'ayyubid', coat: M.linenDark, tunic: M.linen, tone: (v + 2) % 4, seed: v + 9 });
+        g.userData.legs = b.userData.legs;
+        g.add(b);
+        // bow held out in front, arm raised: the archer reads as an archer before he looses
+        const bw = bow(); bw.position.set(0.02, 1.42, 0.42); bw.rotation.set(0, Math.PI / 2, 0.12);
+        bw.scale.setScalar(1.05); g.add(bw);
+        const quiver = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.06, 0.52, 8), M.leather);
+        quiver.position.set(-0.16, 1.32, -0.24); quiver.rotation.set(0.28, 0, 0.32); quiver.castShadow = true;
+        g.add(quiver);
+        if (b.userData.arms && b.userData.arms.R) b.userData.arms.R.rotation.x = -1.25;
+    }
     if (kind === 'ayyubid-horsearcher') {
         const h = horse({ cloth: M.linenDark }); g.userData.hlegs = h.userData.hlegs; g.add(h);
         const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, seated: true, tone: v % 4, seed: v + 4 });
