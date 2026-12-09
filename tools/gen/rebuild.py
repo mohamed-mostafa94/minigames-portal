@@ -59,6 +59,8 @@ STEPS = [
     "fix_footer_cards.py",
     "make_sitemaps.py",
     "add_tag_sitemaps.py",
+    # reads the sitemap make_sitemaps.py just wrote, so it can only ever list live pages
+    "add_live_slugs.py",
     "guard_cards.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
