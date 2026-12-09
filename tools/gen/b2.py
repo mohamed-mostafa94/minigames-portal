@@ -360,10 +360,11 @@ EXTRA_CSS += ("@media (max-width:759px){"
 # The computer-only mark, one badge, same shape as the tile's. Arabic says كمبيوتر, the other
 # two say PC. It sits in the corner of the artwork and never over the game's logo.
 EXTRA_CSS += (".icard{position:relative}"
-              ".icard.kb:before{content:'PC';position:absolute;top:4px;left:4px;z-index:3;"
+              ".icard.kb:before{content:'PC only';position:absolute;top:4px;left:4px;z-index:3;"
               "font:700 9px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
               "border-radius:3px;padding:3px 4px;pointer-events:none}"
-              "html[lang='ar'] .icard.kb:before{content:'كمبيوتر';letter-spacing:0;padding:3px 5px}")
+              "html[lang='ar'] .icard.kb:before{content:'كمبيوتر فقط';letter-spacing:0;padding:3px 5px}"
+              "html[lang='fr'] .icard.kb:before{content:'Ordinateur uniquement';letter-spacing:0;padding:3px 5px}")
 # How long the list is, under the tiles, updated by the loader as more arrive.
 EXTRA_CSS += (".b2-shown{margin:16px 12px 0;font-size:12.5px;color:var(--mut);text-align:center}"
               ".b2-shown b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}")
@@ -379,10 +380,11 @@ EXTRA_CSS += ("body.bg1{background:radial-gradient(130% 90% at 50% -12%,rgba(198
               "body.bg4{background:radial-gradient(130% 90% at 50% -12%,rgba(251,146,60,.09),rgba(10,10,11,0) 62%),#0A0A0B}")
 # A keyboard game is labelled as a computer game on its tile, and on a phone it never takes a
 # top slot: touch games keep the order they had and the computer games follow them.
-EXTRA_CSS += (".b2-c.kb .b2-art:before{content:'PC';position:absolute;top:6px;left:6px;z-index:3;"
+EXTRA_CSS += (".b2-c.kb .b2-art:before{content:'PC only';position:absolute;top:6px;left:6px;z-index:3;"
               "font:700 9.5px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
               "border-radius:3px;padding:3px 4px;pointer-events:none}"
-              "html[lang='ar'] .b2-c.kb .b2-art:before{content:'كمبيوتر';letter-spacing:0;padding:3px 5px}"
+              "html[lang='ar'] .b2-c.kb .b2-art:before{content:'كمبيوتر فقط';letter-spacing:0;padding:3px 5px}"
+              "html[lang='fr'] .b2-c.kb .b2-art:before{content:'Ordinateur uniquement';letter-spacing:0;padding:3px 5px}"
               "@media (max-width:820px){body:has(#rnd) .b2-g .b2-c.kb{display:none !important}}")
 # On a phone a keyboard-only game does not appear on the home page at all; it lives in the
 # computer games section, which is the only home for it there. Desktop is unchanged.
@@ -418,6 +420,12 @@ EXTRA_CSS += ".igrid{padding:0 12px}"
 # It now runs at once when the document is already parsed. A blanket "load everything after
 # 2.5 seconds" was tried and removed the same hour: on a page with a hundred tiles it pulled
 # every image at once and cost seconds of cold-start time.
+EXTRA_CSS += (".kbtoast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,20px);z-index:99;"
+              "max-width:min(92vw,460px);padding:11px 16px;border-radius:12px;background:#15171B;"
+              "border:1px solid #C6F94D55;color:#EDEEF0;font:600 13.5px/1.45 system-ui,sans-serif;"
+              "text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.55);opacity:0;pointer-events:none;"
+              "transition:opacity .18s,transform .18s}"
+              ".kbtoast.on{opacity:1;transform:translate(-50%,0)}")
 EXTRA_JS = ("<script>(function(){function run(){"
             "var L=document.querySelectorAll('img[data-src]');if(!L.length)return;"
             "function set(i){var s=i.getAttribute('data-src'),ss=i.getAttribute('data-srcset');"
@@ -427,7 +435,22 @@ EXTRA_JS = ("<script>(function(){function run(){"
             "if(e.isIntersecting){set(e.target);io.unobserve(e.target);}});},{rootMargin:'300px 0px'});"
             "Array.prototype.forEach.call(L,function(i){io.observe(i);});}"
             "if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run)}"
-            "else{run()}})();</script>")
+            "else{run()}})();"
+            # A keyboard game on a touch screen says so instead of opening: the tile stays visible
+            # and labelled, and the tap explains why the game will not run there.
+            "(function(){var T={'en':'This game needs a keyboard. Open it on a computer.',"
+            "'ar':'هذه اللعبة تحتاج لوحة مفاتيح. افتحها على الكمبيوتر.',"
+            "'fr':'Ce jeu n\u00e9cessite un clavier. Ouvrez-le sur un ordinateur.'};"
+            "function L(){var l=(document.documentElement.lang||'en').slice(0,2).toLowerCase();return T[l]?l:'en';}"
+            "function say(m){var d=document.getElementById('kbtoast');"
+            "if(!d){d=document.createElement('div');d.id='kbtoast';d.className='kbtoast';d.setAttribute('role','status');"
+            "document.body.appendChild(d);}"
+            "d.textContent=m;d.className='kbtoast on';clearTimeout(window.__kbt);"
+            "window.__kbt=setTimeout(function(){d.className='kbtoast';},3600);}"
+            "document.addEventListener('click',function(e){"
+            "if(!window.matchMedia||!matchMedia('(pointer:coarse)').matches)return;"
+            "var t=e.target&&e.target.closest?e.target.closest('a.kb'):null;if(!t)return;"
+            "e.preventDefault();say(T[L()]);},true);})();</script>")
 
 
 def defer_gtag(head):
