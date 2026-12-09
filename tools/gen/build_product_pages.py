@@ -54,10 +54,11 @@ CSS = """<style id="pp">
 .pp-stage.pp-fs .pp-frame{aspect-ratio:auto;flex:1 1 auto;max-height:none;width:100%}
 .pp-badge{display:inline-block;margin:12px 0 0}
 .pp-badge img{height:56px;width:auto;display:block}
-@media (max-width:820px){
-.pp{display:flex;flex-direction:column;max-width:none;padding:0 0 24px}
+@media (max-width:820px),(max-height:520px){
+.pp{--pp-hd:50px;--pp-bar:49px;--pp-bn:109px;display:flex;flex-direction:column;max-width:none;padding:0 0 24px}
 .pp-stage{order:-1;margin:0;border:0;border-radius:0}
-.pp-frame{aspect-ratio:auto;height:calc(100svh - 154px);max-height:none;width:100%}
+.pp-frame{aspect-ratio:auto;height:calc(100svh - var(--pp-hd) - var(--pp-bar) - var(--pp-bn) - env(safe-area-inset-bottom,0px));max-height:none;width:100%}
+@media (min-width:700px){.pp{--pp-hd:56px;--pp-bn:0px}}
 .pp-bar{border-radius:0;padding:6px 10px}
 .pp-hero{padding:18px 16px 0}
 .pp>h2,.pp>p,.pp>ol,.pp>.pp-fe,.pp>.pp-gal,.pp>.pp-faq{padding-left:16px;padding-right:16px}
