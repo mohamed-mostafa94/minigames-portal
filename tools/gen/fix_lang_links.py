@@ -24,6 +24,12 @@ SKIP = ("/assets/", "/ar/", "/fr/", "/site.webmanifest", "//")
 ATTR = re.compile(r'(href|action)="(/[^"]*)"')
 LP = re.compile(r'<span class="b2-lgs">.*?</span>', re.S)
 SW = re.compile(r'<a [^>]*hreflang="[^"]*"[^>]*>.*?</a>', re.S)
+# The footer carries its own language switcher, and unlike the header's it has no hreflang
+# attribute to recognise it by. Prefixing its hrefs turned the English link on /fr/search/
+# into /fr/search/: the footer offered the page the visitor was already on. The language
+# column is the only footer column with exactly three anchors, and the sections column next
+# to it has six, so the count is what tells them apart.
+FOOT = re.compile(r'<p class="foot-h">[^<]*</p>\s*(?:<a [^>]*>[^<]*</a>\s*){3}(?=\s*</div>)', re.S)
 
 
 def fix(s, lang):
@@ -35,6 +41,7 @@ def fix(s, lang):
 
     s = LP.sub(hide, s)
     s = SW.sub(hide, s)
+    s = FOOT.sub(hide, s)
 
     count = [0]
 

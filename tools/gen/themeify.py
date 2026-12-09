@@ -28,6 +28,13 @@ MAP = [
     ("#1b1440", "var(--card)"),
     ("#f2efff", "var(--txt)"),
     ("#b9aee8", "var(--dim)"),
+    # two paragraph colours that were written straight into the home intro and the category
+    # prose and never went through the palette. On the light ground they measured 1.64:1 and
+    # 1.51:1, pale lavender-grey on near-white, which is the block he caught on the live site.
+    ("#c3bee0", "var(--dim)"),
+    ("#C3BEE0", "var(--dim)"),
+    ("#C6CAD2", "var(--dim)"),
+    ("#c6cad2", "var(--dim)"),
     ("#3d2a7d", "var(--line)"),
     ("#ffd9c4", "var(--acc)"),
     ("#ffb08a", "var(--acc)"),
