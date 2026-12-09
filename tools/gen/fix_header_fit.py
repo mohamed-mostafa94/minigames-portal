@@ -23,13 +23,15 @@ STYLE = """<style id="hdr-fit">
 .dw-lgs a{flex:1;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:700;color:var(--mut);text-decoration:none}
 .dw-lgs a.on{color:var(--txt);border-color:#3a3d44}
 @media (max-width:430px){
- body:has(.dw-lgs) .b2-lgs{display:none}
- body:has(.dw-lgs) .b2-hd{overflow:hidden;gap:8px;padding:0 10px}
- body:has(.dw-lgs) .b2-hd .b2-bm{flex:0 0 auto;min-width:0}
- body:has(.dw-lgs) .b2-hd .b2-srch{flex:0 0 34px;width:34px;height:34px;padding:0;justify-content:center;margin-inline-start:auto}
- body:has(.dw-lgs) .b2-hd .b2-srch input.b2-sq{display:none}
- body:has(.dw-lgs) .b2-hd .b2-srch svg{width:16px;height:16px;flex:0 0 16px}
- body:has(.dw-lgs) .b2-gbar{overflow:hidden}
+ .b2-hd .b2-lgs-dw{display:none}
+ .b2-hd{overflow:hidden;gap:8px;padding:0 10px}
+ .b2-hd .b2-bm{flex:0 0 auto;min-width:0}
+ .b2-hd .b2-srch{flex:0 0 34px;width:34px;height:34px;padding:0;justify-content:center;margin-inline-start:auto}
+ .b2-hd .b2-srch input.b2-sq{display:none}
+ .b2-hd .b2-srch svg{width:16px;height:16px;flex:0 0 16px}
+ .b2-gbar{overflow:hidden}
+ .b2-lgs{gap:2px}
+ .b2-lg{min-width:24px;padding:0 4px;font-size:10px;height:28px}
 }
 </style>"""
 
@@ -43,10 +45,12 @@ def main():
         m = re.search(r'<span class="b2-lgs">(.*?)</span>', s, re.S)
         if not m:
             continue
-        if 'dw-lgs' not in s and '<aside class="dw"' in s:
+        if '<div class="dw-lgs">' not in s and 'id="navDrawer"' in s:
             row = '<div class="dw-lgs">' + m.group(1) + '</div>'
             row = row.replace('class="b2-lg on"', 'class="on"').replace('class="b2-lg"', '')
-            s = s.replace('</nav></aside>', '</nav>' + row + '</aside>', 1)
+            s, k = re.subn(r'</nav>\s*</aside>', '</nav>' + row + '</aside>', s, count=1)
+            if k:
+                s = s.replace('<span class="b2-lgs">', '<span class="b2-lgs b2-lgs-dw">', 1)
             drawer += 1
         if MARK in s:
             s = re.sub(r'<style id="hdr-fit">.*?</style>', STYLE, s, count=1, flags=re.S)
