@@ -122,6 +122,7 @@ export const M = {
     hoof: new THREE.MeshStandardMaterial({ color: '#2b2723', roughness: 0.6 }),
     eye: new THREE.MeshStandardMaterial({ color: '#1a1512', roughness: 0.3 }),
     white: new THREE.MeshStandardMaterial({ color: '#efe9dd', roughness: 0.8 }),
+    ochre: new THREE.MeshStandardMaterial({ color: '#c8862c', roughness: 0.86, normalMap: clothNormal, normalScale: new THREE.Vector2(0.9, 0.9) }),
     iron: new THREE.MeshStandardMaterial({ color: '#5b6068', metalness: 0.75, roughness: 0.52 }),
     green: new THREE.MeshStandardMaterial({ color: '#3d5540', roughness: 0.88, normalMap: clothNormal, normalScale: new THREE.Vector2(0.9, 0.9) }),
     grass: null
@@ -250,10 +251,64 @@ function limbLoft(a, b, r1, r2, mat, { joint = 0.5, bulge = 1.12, seg = 16 } = {
 // Real facial structure: cranium, brow ridge, sunken eyes with sclera and iris, a nose
 // with bridge, tip and alar wings, cheekbones over hollow cheeks, lips, chin, ears and
 // a beard. Helms and coifs frame the face instead of covering it with a dark void.
+// skin mottle: soft blotches so the surface is not one flat colour
+const skinMottle = (() => {
+    const c = document.createElement('canvas'); c.width = c.height = 256;
+    const x = c.getContext('2d');
+    x.fillStyle = '#ffffff'; x.fillRect(0, 0, 256, 256);
+    for (let i = 0; i < 170; i++) {
+        const px = Math.random() * 256, py = Math.random() * 256, r = 6 + Math.random() * 26;
+        const g = x.createRadialGradient(px, py, 0, px, py, r);
+        const dark = Math.random() > 0.45;
+        g.addColorStop(0, dark ? 'rgba(150,104,74,0.16)' : 'rgba(255,236,214,0.14)');
+        g.addColorStop(1, 'rgba(255,255,255,0)');
+        x.fillStyle = g; x.beginPath(); x.arc(px, py, r, 0, Math.PI * 2); x.fill();
+    }
+    const t = new THREE.CanvasTexture(c);
+    t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(2, 2);
+    return t;
+})();
+// stubble grain: short vertical dashes, used on the jaw and upper lip
+const stubbleGrain = (() => {
+    const c = document.createElement('canvas'); c.width = c.height = 128;
+    const x = c.getContext('2d');
+    x.fillStyle = '#c9bda8'; x.fillRect(0, 0, 128, 128);
+    for (let i = 0; i < 1400; i++) {
+        x.fillStyle = `rgba(40,30,22,${0.25 + Math.random() * 0.5})`;
+        x.fillRect(Math.random() * 128, Math.random() * 128, 1.2, 1.2 + Math.random() * 1.6);
+    }
+    const t = new THREE.CanvasTexture(c);
+    t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(6, 6);
+    return t;
+})();
+// skin relief: pores and broad undulation, so the face is not a smooth plastic surface in sun
+const skinRelief = (() => {
+    const c = document.createElement('canvas'); c.width = c.height = 256;
+    const x = c.getContext('2d');
+    x.fillStyle = '#808080'; x.fillRect(0, 0, 256, 256);
+    for (let i = 0; i < 5200; i++) {
+        const v = Math.random() < 0.5 ? 96 : 168;
+        x.fillStyle = `rgba(${v},${v},${v},0.5)`;
+        x.fillRect(Math.random() * 256, Math.random() * 256, 1.4, 1.4);
+    }
+    for (let i = 0; i < 44; i++) {
+        const px = Math.random() * 256, py = Math.random() * 256, r = 10 + Math.random() * 30;
+        const g = x.createRadialGradient(px, py, 0, px, py, r);
+        const dark = Math.random() > 0.5;
+        g.addColorStop(0, dark ? 'rgba(70,70,70,0.34)' : 'rgba(190,190,190,0.30)');
+        g.addColorStop(1, 'rgba(128,128,128,0)');
+        x.fillStyle = g; x.beginPath(); x.arc(px, py, r, 0, Math.PI * 2); x.fill();
+    }
+    const t = new THREE.CanvasTexture(c);
+    t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(3, 3);
+    return t;
+})();
 const SKIN_TONES = ['#ab7752', '#9d6a46', '#b8825c', '#8e5f3e'];
-const skinMats = SKIN_TONES.map(c => new THREE.MeshStandardMaterial({ color: c, roughness: 0.66 }));
+const skinMats = SKIN_TONES.map(c => new THREE.MeshStandardMaterial({ color: c, map: skinMottle, bumpMap: skinRelief, bumpScale: 2.4, roughness: 0.66, emissive: new THREE.Color('#3a1108'), emissiveIntensity: 0.10 }));
 const faceShadow = new THREE.MeshStandardMaterial({ color: '#6b432c', roughness: 0.88 });
 const lipMat = new THREE.MeshStandardMaterial({ color: '#8a4a3a', roughness: 0.55 });
+const stubbleMat = new THREE.MeshStandardMaterial({ color: '#6b5340', map: stubbleGrain, roughness: 0.95 });
+const flushMat = new THREE.MeshStandardMaterial({ color: '#a9694a', roughness: 0.66, emissive: new THREE.Color('#3a1008'), emissiveIntensity: 0.12 });
 const scleraMat = new THREE.MeshStandardMaterial({ color: '#b8a996', roughness: 0.34 });
 const irisMat = new THREE.MeshStandardMaterial({ color: '#241811', roughness: 0.22 });
 const hairMat = new THREE.MeshStandardMaterial({ color: '#241a12', roughness: 0.92 });
@@ -264,15 +319,22 @@ const slitMat = new THREE.MeshStandardMaterial({ color: '#120f0c', roughness: 0.
 const FACE_GAP = 1.02;
 const AV_ARCS = [Math.PI * 0.5 + FACE_GAP, Math.PI * 2 - FACE_GAP * 2];
 
-export function head({ skin = null, tone = 0, wrap = null, helm = null, beard = true, coif = false, grey = false } = {}) {
+export function head({ skin = null, tone = 0, wrap = null, helm = null, beard = true, coif = false, grey = false, seed = 0 } = {}) {
     const g = new THREE.Group();
     const sk = skin || skinMats[tone % skinMats.length];
     const bm = grey ? hairGrey : hairMat;
+    // every head is a little different: nose length and width, jaw width, eye spacing,
+    // mouth width, so a rank is not one face repeated
+    const s1 = ((seed * 3) % 7) / 6 - 0.5;
+    const s2 = ((seed * 5) % 11) / 10 - 0.5;
+    const s3 = ((seed * 7) % 5) / 4 - 0.5;
+    const noseLen = 1 + s1 * 0.10, noseWide = 1 + s2 * 0.16;
+    const jawW = 1 + s3 * 0.14, eyeGap = 1 + s1 * 0.12, mouthW = 1 + s2 * 0.16;
 
     // cranium, midface, jaw
     g.add(part(G.sphere, sk, { scl: [0.094, 0.113, 0.100], pos: [0, 0.030, -0.010] }));
     g.add(part(G.sphere, sk, { scl: [0.083, 0.089, 0.081], pos: [0, -0.012, 0.016] }));
-    g.add(part(G.sphere, sk, { scl: [0.069, 0.060, 0.062], pos: [0, -0.060, 0.022] }));
+    g.add(part(G.sphere, sk, { scl: [0.069 * jawW, 0.060, 0.062], pos: [0, -0.060, 0.022] }));
 
     // brow ridge, shadowed shelf beneath it
     g.add(part(G.box, sk, { scl: [0.107, 0.019, 0.033], pos: [0, 0.046, 0.068], rot: [0.14, 0, 0] }));
@@ -280,35 +342,89 @@ export function head({ skin = null, tone = 0, wrap = null, helm = null, beard = 
 
     for (const sx of [-1, 1]) {
         // eye: socket, sclera, iris
-        g.add(part(G.sphere, faceShadow, { scl: [0.026, 0.017, 0.012], pos: [sx * 0.037, 0.022, 0.077] }));
-        g.add(part(G.sphere, scleraMat, { scl: [0.0100, 0.0080, 0.0065], pos: [sx * 0.037, 0.020, 0.085] }));
-        g.add(part(G.sphere, irisMat, { scl: [0.0050, 0.0056, 0.0042], pos: [sx * 0.037, 0.020, 0.0895] }));
-        g.add(part(G.box, sk, { scl: [0.024, 0.007, 0.010], pos: [sx * 0.037, 0.0265, 0.084], rot: [0.22, 0, 0] }));
+        // the socket is a soft recession in the skull, not a painted ring
+        g.add(part(G.sphere, faceShadow, { scl: [0.0205, 0.0150, 0.0090], pos: [sx * 0.037, 0.024, 0.0630] }));
+        const ex = sx * 0.036 * eyeGap;
+        g.add(part(G.sphere, scleraMat, { scl: [0.0074, 0.0050, 0.0050], pos: [ex, 0.020, 0.0815] }));
+        g.add(part(G.sphere, irisMat, { scl: [0.0046, 0.0046, 0.0036], pos: [ex, 0.019, 0.0847] }));
+        g.add(part(G.sphere, slitMat, { scl: [0.0019, 0.0021, 0.0016], pos: [ex, 0.019, 0.0870] }));
+        g.add(part(G.sphere, scleraMat, { scl: [0.0011, 0.0011, 0.0009], pos: [ex - sx * 0.0015, 0.0212, 0.0878] }));
+        // upper lid with thickness, and a lid line under the eye
+        g.add(part(G.sphere, sk, { scl: [0.0116, 0.0076, 0.0080], pos: [ex, 0.0262, 0.0812] }));
+        g.add(part(G.box, sk, { scl: [0.021, 0.0030, 0.007], pos: [ex, 0.0122, 0.0835], rot: [-0.15, 0, 0] }));
+        // a warm flush over the cheekbone, and the cheek hollow beside it
+        g.add(part(G.sphere, flushMat, { scl: [0.013, 0.009, 0.011], pos: [sx * 0.048, -0.012, 0.058] }));
         // cheekbone standing proud, hollow under it
         g.add(part(G.sphere, sk, { scl: [0.026, 0.020, 0.024], pos: [sx * 0.051, -0.006, 0.057] }));
         g.add(part(G.sphere, skinMats[(tone + 1) % 4].clone ? new THREE.MeshStandardMaterial({ color: '#94603d', roughness: 0.8 }) : faceShadow, { scl: [0.016, 0.020, 0.008], pos: [sx * 0.047, -0.034, 0.060] }));
         // ear, tucked under the mail when a coif or helm covers it
         if (!coif && !helm) g.add(part(G.sphere, sk, { scl: [0.013, 0.028, 0.021], pos: [sx * 0.093, 0.006, -0.004] }));
         // brow hair
-        g.add(part(G.box, bm, { scl: [0.038, 0.010, 0.012], pos: [sx * 0.036, 0.056, 0.082], rot: [0.12, 0, sx * 0.12] }));
+        for (let k = 0; k < 6; k++) {
+            const t = k / 5;
+            g.add(part(G.box, bm, {
+                scl: [0.0105 - t * 0.0045, 0.0046, 0.0055],
+                pos: [sx * (0.017 + t * 0.033) * eyeGap, 0.0505 - t * 0.0030, 0.0800 - t * 0.0015],
+                rot: [0.20, sx * t * 0.18, sx * (0.16 + t * 0.16)]
+            }));
+        }
     }
 
     // nose: bridge, tip, alar wings, nostrils
-    g.add(part(new THREE.CylinderGeometry(0.0075, 0.0145, 0.058, 10), sk, { pos: [0, -0.002, 0.085], rot: [0.12, 0, 0] }));
-    g.add(part(G.sphere, sk, { scl: [0.0135, 0.0115, 0.0125], pos: [0, -0.031, 0.092] }));
+    g.add(part(new THREE.CylinderGeometry(0.0075, 0.0145 * noseWide, 0.058 * noseLen, 10), sk, { pos: [0, -0.002 - (noseLen - 1) * 0.014, 0.085], rot: [0.12, 0, 0] }));
+    g.add(part(G.sphere, flushMat, { scl: [0.0118 * noseWide, 0.0100, 0.0110], pos: [0, -0.031 - (noseLen - 1) * 0.026, 0.092] }));
     for (const sx of [-1, 1]) {
-        g.add(part(G.sphere, sk, { scl: [0.0095, 0.0080, 0.0090], pos: [sx * 0.0155, -0.032, 0.085] }));
-        g.add(part(G.sphere, slitMat, { scl: [0.0042, 0.0034, 0.0035], pos: [sx * 0.0105, -0.037, 0.090] }));
+        g.add(part(G.sphere, sk, { scl: [0.0095, 0.0080, 0.0090], pos: [sx * 0.0155 * noseWide, -0.032 - (noseLen - 1) * 0.026, 0.085] }));
+        g.add(part(G.sphere, slitMat, { scl: [0.0042, 0.0034, 0.0035], pos: [sx * 0.0105 * noseWide, -0.037 - (noseLen - 1) * 0.026, 0.090] }));
     }
 
-    // mouth and chin
-    g.add(part(G.box, lipMat, { scl: [0.034, 0.007, 0.008], pos: [0, -0.053, 0.079] }));
-    g.add(part(G.sphere, sk, { scl: [0.027, 0.009, 0.010], pos: [0, -0.061, 0.077] }));
-    g.add(part(G.sphere, sk, { scl: [0.030, 0.024, 0.025], pos: [0, -0.085, 0.062] }));
+    g.add(part(G.box, faceShadow, { scl: [0.030, 0.008, 0.008], pos: [0, -0.0405 - (noseLen - 1) * 0.026, 0.0835] }));
+    // mouth: upper lip with a cupid's bow, a lower lip with volume, the crease between them,
+    // the philtrum above and the shadow under the lip
+    g.add(part(G.box, slitMat, { scl: [0.031 * mouthW, 0.0022, 0.006], pos: [0, -0.0538, 0.0812] }));
+    for (const sx of [-1, 1]) {
+        g.add(part(G.sphere, lipMat, { scl: [0.0100 * mouthW, 0.0048, 0.0068], pos: [sx * 0.0095 * mouthW, -0.0490, 0.0805], rot: [0, 0, sx * 0.22] }));
+    }
+    g.add(part(G.sphere, lipMat, { scl: [0.0185 * mouthW, 0.0068, 0.0088], pos: [0, -0.0598, 0.0798] }));
+    g.add(part(G.box, faceShadow, { scl: [0.0075, 0.010, 0.005], pos: [0, -0.0415, 0.0808] }));
+    g.add(part(G.box, faceShadow, { scl: [0.0195 * mouthW, 0.0048, 0.007], pos: [0, -0.0705, 0.0762] }));
+    g.add(part(G.sphere, sk, { scl: [0.029, 0.023, 0.024], pos: [0, -0.0855, 0.0625] }));
 
+    if (!beard) {
+        // stubble: a shadow over the jaw and above the lip, the way a grown man's skin reads
+        g.add(part(G.sphere, stubbleMat, { scl: [0.0735 * jawW, 0.0515, 0.0495], pos: [0, -0.061, 0.026] }));
+        g.add(part(G.box, stubbleMat, { scl: [0.044 * mouthW, 0.011, 0.005], pos: [0, -0.0435, 0.0800] }));
+        for (const sx of [-1, 1]) {
+            g.add(part(G.sphere, stubbleMat, { scl: [0.016, 0.040, 0.026], pos: [sx * 0.066, -0.030, 0.030] }));
+        }
+    }
     if (beard) {
-        g.add(part(G.sphere, bm, { scl: [0.077, 0.052, 0.050], pos: [0, -0.064, 0.020] }));      // jaw beard
-        g.add(part(G.sphere, bm, { scl: [0.045, 0.052, 0.040], pos: [0, -0.100, 0.042] }));      // chin beard
+        // a beard is a broken silhouette, not one mass: overlapping tufts of different
+        // sizes round the jaw, with a few hanging under the chin
+        const seedA = seed * 1.7;
+        // a base mass so the beard is solid, then tufts on the edge so the silhouette
+        // breaks instead of reading as one smooth lump
+        g.add(part(G.sphere, bm, { scl: [0.074 * jawW, 0.050, 0.046], pos: [0, -0.066, 0.024] }));
+        g.add(part(G.sphere, bm, { scl: [0.044, 0.048, 0.038], pos: [0, -0.100, 0.044] }));
+        for (let i = 0; i < 14; i++) {
+            const a = -1.15 + (i / 13) * 2.30;                       // round the jaw line
+            const r = 0.062 * jawW;
+            const jx = Math.sin(a) * r, jz = Math.cos(a) * r * 0.78 + 0.018;
+            const rr = 0.020 + ((i * 7 + seed) % 5) * 0.003;
+            g.add(part(G.sphere, bm, {
+                scl: [rr, rr * 1.15, rr * 0.92],
+                pos: [jx, -0.076 + Math.cos(a) * 0.020, jz],
+                rot: [Math.sin(seedA + i) * 0.2, 0, Math.sin(seedA + i * 1.3) * 0.25]
+            }));
+        }
+        for (let i = 0; i < 5; i++) {
+            const t = (i / 4 - 0.5) * 2;
+            g.add(part(G.sphere, bm, {
+                scl: [0.019, 0.026 + (i % 2) * 0.010, 0.018],
+                pos: [t * 0.024, -0.116 - (i % 2) * 0.008, 0.044 + Math.abs(t) * 0.006],
+                rot: [0.15, 0, t * 0.22]
+            }));
+        }
         g.add(part(G.box, bm, { scl: [0.050, 0.013, 0.015], pos: [0, -0.045, 0.078] }));         // moustache
         for (const sx of [-1, 1]) {
             g.add(part(G.sphere, bm, { scl: [0.019, 0.044, 0.029], pos: [sx * 0.069, -0.028, 0.026] })); // sideburn
@@ -376,7 +492,7 @@ export function head({ skin = null, tone = 0, wrap = null, helm = null, beard = 
 
 // ---------------------------------------------------------------- human body
 // stance: 0 = standing, 1 = seated on a horse
-export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M.mail, tunic = M.linen, trim = M.gold, legDrop = 0.78, tone = 0, helm = null, beard = true, grey = false } = {}) {
+export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M.mail, tunic = M.linen, trim = M.gold, legDrop = 0.78, tone = 0, helm = null, beard = true, grey = false, seed = 0 } = {}) {
     const g = new THREE.Group();
     const hipY = 0.95;
 
@@ -440,10 +556,14 @@ export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M
         wrap: side === 'ayyubid' ? M.green : null,
         helm: helm === null ? (side === 'crusader' ? 'nasal' : null) : (helm === 'none' ? null : helm),
         beard,
-        grey
+        grey,
+        seed
     });
     h.position.set(0, hipY + 0.64, 0.015);
     h.scale.setScalar(0.9);
+    const tilt = Math.abs(Math.round(seed * 5 + tone * 7));
+    h.rotation.y = ((tilt % 7) - 3) * 0.022;
+    h.rotation.z = ((tilt % 5) - 2) * 0.014;
     g.add(h);
 
     // arms: shoulder, elbow, hand. Standing: one arm down, one holding a weapon.
@@ -597,12 +717,12 @@ export function kiteShield() {
     shape.quadraticCurveTo(-0.3, -0.35, -0.3, 0.05);
     shape.lineTo(-0.3, 0.4);
     const geo = new THREE.ExtrudeGeometry(shape, { depth: 0.05, bevelEnabled: true, bevelSize: 0.018, bevelThickness: 0.018, bevelSegments: 3, curveSegments: 8 });
-    const face = new THREE.Mesh(geo, M.white);
+    const face = new THREE.Mesh(geo, M.red);
     face.castShadow = true; face.receiveShadow = true;
     g.add(face);
-    // red cross
-    g.add(part(G.box, M.red, { scl: [0.075, 0.72, 0.02], pos: [0, -0.05, 0.06] }));
-    g.add(part(G.box, M.red, { scl: [0.44, 0.075, 0.02], pos: [0, 0.1, 0.06] }));
+    // white cross on a red field, so the Crusader side reads at play distance
+    g.add(part(G.box, M.white, { scl: [0.085, 0.72, 0.02], pos: [0, -0.05, 0.06] }));
+    g.add(part(G.box, M.white, { scl: [0.44, 0.085, 0.02], pos: [0, 0.1, 0.06] }));
     // rim + boss
     g.add(part(new THREE.TorusGeometry(0.1, 0.02, 6, 14), M.steelWorn, { pos: [0, 0.06, 0.06] }));
     return g;
@@ -610,7 +730,7 @@ export function kiteShield() {
 export function roundShield() {
     const g = new THREE.Group();
     const r = 0.2;   // buckler: sits on the forearm, smaller than the torso
-    g.add(part(new THREE.CylinderGeometry(r, r, 0.03, 22), M.leather, { rot: [Math.PI / 2, 0, 0] }));
+    g.add(part(new THREE.CylinderGeometry(r, r, 0.03, 22), M.ochre, { rot: [Math.PI / 2, 0, 0] }));
     g.add(part(new THREE.TorusGeometry(r, 0.018, 6, 22), M.steelWorn, {}));
     g.add(part(G.sphere, M.steel, { scl: [0.05, 0.04, 0.05], pos: [0, 0, 0.025] }));
     for (let i = 0; i < 8; i++) {
@@ -652,7 +772,7 @@ export function buildUnit(kind, v = 0) {
     const mounted = kind.includes('horsearcher') || kind.includes('mounted');
     g.add(contactShadow(mounted ? 0.85 : 0.42, mounted ? 0.22 : 0.4));
     if (kind === 'ayyubid-spearman') {
-        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 3 });
+        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 3, seed: v });
         g.userData.legs = b.userData.legs;
         g.add(b);
         const sp = spear(2.3); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1; g.add(sp);
@@ -660,7 +780,7 @@ export function buildUnit(kind, v = 0) {
     }
     if (kind === 'crusader-foot') {
         const b = body({
-            side: 'crusader', coat: M.mail, tone: (v + 1) % 4,
+            side: 'crusader', coat: M.mail, tone: (v + 1) % 4, seed: v + 2,
             helm: ['nasal', 'none', 'nasal'][v % 3], beard: v % 2 === 0
         });
         g.userData.legs = b.userData.legs;
@@ -670,7 +790,7 @@ export function buildUnit(kind, v = 0) {
     }
     if (kind === 'ayyubid-horsearcher') {
         const h = horse({ cloth: M.linenDark }); g.userData.hlegs = h.userData.hlegs; g.add(h);
-        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, seated: true, tone: v % 4 });
+        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, seated: true, tone: v % 4, seed: v + 4 });
         b.position.set(0, 0.62, 0.02); g.add(b);
         const bw = bow(); bw.position.set(0.2, 1.86, 0.52); bw.rotation.set(0.1, 1.35, 0); g.add(bw);
         // quiver at the hip
@@ -678,7 +798,7 @@ export function buildUnit(kind, v = 0) {
     }
     if (kind === 'crusader-mounted') {
         const h = horse({ coat: M.horseDark, mane: M.horseDark, cloth: M.red }); g.userData.hlegs = h.userData.hlegs; g.add(h);
-        const b = body({ side: 'crusader', coat: M.mail, seated: true, tone: (v + 2) % 4, helm: 'nasal' });
+        const b = body({ side: 'crusader', coat: M.mail, seated: true, tone: (v + 2) % 4, helm: 'nasal', seed: v + 1 });
         b.position.set(0, 0.62, 0.02); g.add(b);
         const sp = spear(2.6); sp.position.set(0.36, 1.78, 0.52); sp.rotation.set(0.35, 0, -0.12); g.add(sp);
         const sh = kiteShield(); sh.position.set(-0.37, 1.5, 0.3); sh.rotation.y = 0.28; sh.scale.setScalar(0.86); g.add(sh);

@@ -66,11 +66,11 @@ export function dressTack(horse) {
             if (!hand) continue;
             const sx = s === 'L' ? -1 : 1;
             const bit = mouth.clone().add(V(sx * 0.082, 0, 0));
-            const pts = [hand.clone().add(V(0, -0.015, 0.015))];
-            // the rein rides along the near side of the neck instead of arcing over it
-            if (n1) pts.push(n1.clone().add(V(sx * 0.135, -0.085, 0.02)));
-            if (n2) pts.push(n2.clone().add(V(sx * 0.090, -0.065, 0.02)));
-            pts.push(bit);
+            // a rein is a straight-ish leather from the hand forward to the bit, with one
+            // small sag; it must never arc up over the neck
+            const h0 = hand.clone().add(V(0, -0.015, 0.015));
+            const sag = h0.clone().lerp(bit, 0.45).add(V(sx * 0.03, -0.075, 0));
+            const pts = [h0, sag, bit];
             const curve = new THREE.CatmullRomCurve3(pts);
             const rein = new THREE.Mesh(new THREE.TubeGeometry(curve, 26, 0.0075, 6, false), strap);
             rein.castShadow = true;
@@ -87,16 +87,53 @@ export function dressTack(horse) {
         girth.castShadow = true;
         g.add(girth);
         for (const sx of [-1, 1]) {
-            const top = spine.clone().add(V(sx * 0.20, 0.10, 0.02));
             const foot = P(`Bip01 ${sx < 0 ? 'L' : 'R'} Foot`);
-            const low = foot ? foot.clone().add(V(sx * 0.045, 0.06, 0.10)) : spine.clone().add(V(sx * 0.24, -0.55, 0.02));
-            g.add(tubeBetween(top, low, 0.010, strap));
-            const iron = new THREE.Mesh(new THREE.TorusGeometry(0.055, 0.011, 6, 16), M.steelWorn);
-            iron.position.copy(low).add(V(0, -0.05, 0));
-            iron.rotation.y = Math.PI / 2;
+            // the stirrup iron hangs directly under the sole, and the leather runs from the
+            // saddle's side straight down to it, so the boot sits in the iron
+            const ironC = foot ? foot.clone().add(V(sx * 0.012, -0.085, 0.035)) : spine.clone().add(V(sx * 0.24, -0.55, 0.02));
+            const top = spine.clone().add(V(sx * 0.215, 0.075, 0.03));
+            g.add(tubeBetween(top, ironC.clone().add(V(0, 0.052, 0)), 0.011, strap));
+            const iron = new THREE.Mesh(new THREE.TorusGeometry(0.058, 0.012, 6, 18), M.steelWorn);
+            iron.position.copy(ironC);
+            iron.rotation.set(0, Math.PI / 2, 0);
+            iron.scale.set(1, 0.85, 1);
             iron.castShadow = true;
             g.add(iron);
+            // the tread: a flat bar under the boot sole
+            const tread = new THREE.Mesh(new THREE.BoxGeometry(0.10, 0.012, 0.042), M.steelWorn);
+            tread.position.copy(ironC).add(V(0, -0.048, 0));
+            tread.castShadow = true;
+            g.add(tread);
         }
+    }
+    return g;
+
+    // ---- mane: the model's own mane is a flat card, so build a ragged crest with real
+    // thickness along the neck bones, plus a forelock over the brow
+    const poll = P('horse Head'), withers = P('horse Spine2') || spine;
+    if (poll && withers) {
+        const n1 = P('horse Neck1'), n2 = P('horse Neck2');
+        const crest = new THREE.CatmullRomCurve3(
+            [withers, n1, n2, poll].filter(Boolean).map(v => v.clone().add(V(0, 0.075, 0)))
+        );
+        const hair = new THREE.MeshStandardMaterial({ color: '#4a3524', roughness: 0.92 });
+        for (let i = 0; i < 22; i++) {
+            const t = i / 21;
+            const p = crest.getPoint(t);
+            const tan = crest.getTangent(t);
+            const h = 0.16 - t * 0.055;
+            const strand = new THREE.Mesh(new THREE.BoxGeometry(0.042, h, 0.075), hair);
+            strand.position.copy(p).add(V(0, h * 0.30, 0));
+            strand.rotation.set(-0.35 + Math.sin(i * 2.1) * 0.10, Math.sin(i * 1.7) * 0.10, Math.sin(i * 2.7) * 0.14);
+            strand.castShadow = true;
+            g.add(strand);
+        }
+        // forelock between the ears
+        const fl = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.16, 0.05), hair);
+        fl.position.copy(poll).add(V(0, 0.05, -0.04));
+        fl.rotation.x = -0.5;
+        fl.castShadow = true;
+        g.add(fl);
     }
     return g;
 }

@@ -1,8 +1,9 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
 import * as THREE from './three.module.js';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight } from './units.js';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow } from './units.js';
 import { citadelScene } from './citadel.js';
+import { createSound } from './sound.js';
 
 const q = new URLSearchParams(location.search);
 const hud = document.getElementById('hud');
@@ -28,6 +29,11 @@ scene.environment = envTex;
 
 scene.add(buildGround());
 const sunLight = sun(scene);
+// a warm rake from the camera side: the key sits behind the Ayyubid line, so without this the
+// faces are lit only by sky and fill and read flat at close range
+const rake = new THREE.DirectionalLight('#ffd9b4', 0.32);
+rake.position.set(-10, 6, 12);
+scene.add(rake);
 const sc = sunLight.shadow.camera;
 sc.left = -26; sc.right = 26; sc.top = 26; sc.bottom = -26; sc.far = 90;
 sc.updateProjectionMatrix();
@@ -36,17 +42,37 @@ sunLight.shadow.bias = -0.0009; sunLight.shadow.normalBias = 0.05;
 // the citadel sits behind Saladin's line, so the field has a horizon to fight in front of
 if (q.get('citadel') !== '0') {
     const c = citadelScene();
-    c.position.set(0, 0, -44);
-    c.rotation.y = 0;   // gate faces the field, not away from it
+    // close enough to read as architecture, turned so a corner tower and the return of two walls
+    // show instead of one flat elevation
+    c.position.set(0, 0, -36);
+    c.rotation.y = 0.26;
     scene.add(c);
 }
 
 const camera = new THREE.PerspectiveCamera(46, innerWidth / innerHeight, 0.1, 400);
 
 // ---------------------------------------------------------------- units
-const RANGE = 1.5, FOOT = 1.35, MOUNTED = 2.15;
+const RANGE = 1.5, FOOT = 1.35, MOUNTED = 2.15, ARCH = 13;
+// experiment settings, so the arrival variants run on one build instead of three edited builds
+const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1, dmgMul: { ayyubid: 1, crusader: 1 } };
 const units = [];
 let over = null;
+
+// arrows in flight, and the counters the combat pass is judged on
+const arrows = [];
+const stuck = [];   // shafts left in a shield or the ground, cleared after a few seconds
+const volleyClock = { ayyubid: 1.6, crusader: 2.4 };
+let elapsed = 0;   // battle clock, for the hard limit
+const combat = window.__combat = { shots: 0, volleys: 0, hits: 0, blocks: 0, misses: 0, kills: 0, melee: { ayyubid: 0, crusader: 0 }, dealt: { ayyubid: 0, crusader: 0 }, inFlight: () => arrows.length, stuck: () => stuck.length };
+const arrowGeo = new THREE.CylinderGeometry(0.028, 0.028, 0.85, 5);
+const arrowMat = new THREE.MeshStandardMaterial({ color: '#2a1f14', roughness: 0.85 });
+// a dark fletch at the tail so the arrow still reads at play distance
+const fletchGeo = new THREE.ConeGeometry(0.075, 0.18, 6);
+const fletchMat = new THREE.MeshStandardMaterial({ color: '#1a1410', roughness: 0.95 });
+// a short streak behind the shaft so an arrow still reads as an arrow at 21 m
+const trailGeo = new THREE.CylinderGeometry(0.004, 0.05, 1.5, 5);
+const trailMat = new THREE.MeshBasicMaterial({ color: '#241a12', transparent: true, opacity: 0.42, depthWrite: false });
+const UP = new THREE.Vector3(0, 1, 0);
 
 let unitSeq = 0;
 function spawn(kind, side, x, z) {
@@ -57,8 +83,8 @@ function spawn(kind, side, x, z) {
     scene.add(mesh);
     const u = {
         mesh, kind, side, mounted, hp: mounted ? 130 : 100, maxHp: mounted ? 130 : 100,
-        speed: mounted ? MOUNTED : FOOT, cool: Math.random() * 0.6, dead: false, fall: 0,
-        dmg: mounted ? 16 : 10
+        speed: SET.speed === 'uniform' ? 1.6 : (SET.speed === 'foot' ? FOOT : (mounted ? MOUNTED : FOOT)), cool: Math.random() * 0.6, dead: false, fall: 0,
+        dmg: (mounted ? 16 : 10) * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid)
     };
     units.push(u);
     return u;
@@ -74,17 +100,47 @@ function army(side, list, z, dir) {
 
 const hero = () => 'ayyubid-horsearcher';
 function build() {
+    if (window.__sound) setTimeout(() => window.__sound.horn(0.7), 400);
     for (const u of units) scene.remove(u.mesh);
-    units.length = 0; over = null; banner.className = '';
+    for (const ar of arrows) scene.remove(ar.mesh);
+    for (const s of stuck) scene.remove(s.mesh);
+    arrows.length = 0; stuck.length = 0;
+    units.length = 0; over = null; elapsed = 0; banner.className = '';
     army('ayyubid', ['ayyubid-spearman', 'ayyubid-spearman', 'ayyubid-horsearcher', 'ayyubid-spearman',
-                     'ayyubid-spearman', 'ayyubid-spearman'], -8, 1);
-    army('crusader', ['crusader-mounted', 'crusader-foot', 'crusader-foot', 'crusader-mounted',
-                      'crusader-foot'], 8, -1);
+                     'ayyubid-spearman', 'ayyubid-horsearcher'], -SET.gap, 1);
+    const cList = ['crusader-mounted', 'crusader-foot', 'crusader-foot', 'crusader-mounted', 'crusader-foot'];
+    for (let e = 0; e < SET.extra; e++) cList.push('crusader-foot');
+    army('crusader', cList, SET.gap, -1);
+    // the horse archers hold at bowshot; everyone else closes
+    for (const u of units) if (u.kind.includes('horsearcher')) u.bow = true;
+    // and the Crusader reserve carries bows too, so the exchange goes both ways
+    let cb = 0;
+    // a third Crusader bow: on foot, so the bow counts match three against three
+    const cfoot = units.find(u => u.side === 'crusader' && u.kind === 'crusader-foot');
+    if (cfoot) {
+        cfoot.bow = true;
+        const bw = bow(); bw.position.set(0.22, 1.52, 0.34); bw.rotation.set(0.1, 1.35, 0);
+        cfoot.mesh.add(bw);
+    }
+    for (const u of units) {
+        if (u.kind === 'crusader-mounted' && cb < 2) {
+            u.bow = true; cb++;
+            const bw = bow(); bw.position.set(0.2, 1.86, 0.52); bw.rotation.set(0.1, 1.35, 0);
+            u.mesh.add(bw);
+        }
+    }
     // the hero rides behind Saladin's line, a head taller than the rest
-    const k = spawn('crusader-mounted', 'crusader', 0, 10.4);
+    const k = spawn('crusader-mounted', 'crusader', 0, SET.gap + 2.4);
     k.mesh.scale.setScalar(1.05); k.leader = true; k.hp = k.maxHp = 150; k.dmg = 16;
-    const h = spawn(hero(), 'ayyubid', 0, -10.4);
+    const h = spawn(hero(), 'ayyubid', 0, -(SET.gap + 2.4));
     h.mesh.scale.setScalar(1.05); h.hero = true; h.hp = h.maxHp = 150; h.dmg = 16;
+    // who holds at bowshot and who closes: the two leaders are the asymmetry under test
+    h.bow = SET.heroBow;
+    k.bow = SET.leaderBow;
+    if (k.bow) {
+        const kb = bow(); kb.position.set(0.2, 1.86, 0.52); kb.rotation.set(0.1, 1.35, 0);
+        k.mesh.add(kb);
+    }
     const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 3.1, 6),
         new THREE.MeshStandardMaterial({ color: '#5b4630', roughness: 0.9 }));
     pole.position.set(0.42, 2.2, -0.1); pole.castShadow = true;
@@ -112,8 +168,95 @@ function nearest(u) {
     return best;
 }
 
+const snd = createSound();
+snd.ready.then(list => { window.__sfxList = list; snd.ambience(true); });
+window.__sound = snd;
+// a visible mute control: shows its state, persists across reloads, and the M key is the
+// shortcut for the same action rather than the only way in
+const muteBtn = document.getElementById('mute');
+function paintMute() {
+    const off = snd.isMuted();
+    if (!muteBtn) return;
+    muteBtn.textContent = off ? 'Sound: off' : 'Sound: on';
+    muteBtn.setAttribute('aria-pressed', off ? 'true' : 'false');
+    muteBtn.classList.toggle('off', off);
+}
+function toggleMute() {
+    snd.setMuted(!snd.isMuted());
+    try { localStorage.setItem('sh3d.muted', snd.isMuted() ? '1' : '0'); } catch (e) {}
+    paintMute();
+    return snd.isMuted();
+}
+try { snd.setMuted(localStorage.getItem('sh3d.muted') === '1'); } catch (e) {}
+paintMute();
+if (muteBtn) muteBtn.addEventListener('click', e => { e.stopPropagation(); snd.resume(); toggleMute(); });
+addEventListener('keydown', e => { if (e.key === 'm' || e.key === 'M') toggleMute(); });
+window.__mute = toggleMute;
+addEventListener('pointerdown', () => snd.resume(), { once: true });
+
+// one footfall per half stride on foot, one per quarter stride mounted: the beats come
+// from the same phase that swings the legs, so they cannot drift from the feet
+function footfall(u) {
+    const per = u.mounted ? Math.PI * 0.5 : Math.PI;
+    const k = Math.floor((u.phase || 0) / per);
+    if (u.beat === undefined) { u.beat = k; return; }
+    if (k === u.beat) return;
+    u.beat = k;
+    const d = Math.hypot(u.mesh.position.x - cam.tx, u.mesh.position.z - cam.tz);
+    if (d > 26) return;
+    const g = snd.falloff(d) * (u.mounted ? 0.42 : 0.26);
+    const now = snd.ctx.currentTime + 0.005;
+    if (u.mounted) snd.hoof(now, g, 0.35 + Math.random() * 0.5);
+    else snd.boot(now, g);
+}
+
+// one arrow from u at t: the string releases now, the arrow lands a beat later
+function shoot(u, t) {
+    combat.shots++;
+    const d = Math.hypot(u.mesh.position.x - cam.tx, u.mesh.position.z - cam.tz);
+    const g = snd.falloff(d);
+    const t0 = snd.ctx.currentTime + 0.01;
+    snd.bow(t0, 0.42 * g, 0.94 + Math.random() * 0.12);
+    snd.play('arrow', 0.3 * g, 0.95 + Math.random() * 0.12);
+    const from = new THREE.Vector3(u.mesh.position.x, u.mesh.position.y + (u.mounted ? 2.05 : 1.6), u.mesh.position.z);
+    const to = new THREE.Vector3(t.mesh.position.x, t.mesh.position.y + (t.mounted ? 1.3 : 1.0), t.mesh.position.z);
+    // what the arrow does is decided when it arrives, not now: see the landing branch
+    const aim = to.clone();
+    const dist = from.distanceTo(to);
+    const mesh = new THREE.Mesh(arrowGeo, arrowMat);
+    const fl = new THREE.Mesh(fletchGeo, fletchMat);
+    fl.position.y = -0.42; mesh.add(fl);
+    const tr = new THREE.Mesh(trailGeo, trailMat);
+    tr.position.y = -1.2; mesh.add(tr);
+    mesh.position.copy(from);
+    const dir = new THREE.Vector3().subVectors(to, from).normalize();
+    mesh.quaternion.setFromUnitVectors(UP, dir);
+    mesh.castShadow = true;
+    scene.add(mesh);
+    arrows.push({ mesh, from, to, aim, t: 0, dur: Math.max(0.28, dist / 26), peak: 0.35 + dist * 0.035,
+                  dmg: 9, target: t });
+}
+
 function step(dt) {
     if (over) return;
+    elapsed += dt;
+    // once a side is archers only it advances: an archer standing off alone is a stalemate
+    const meleeLeft = { ayyubid: 0, crusader: 0 };
+    for (const u of units) if (!u.dead && !u.bow) meleeLeft[u.side]++;
+    // one volley per side every few seconds: the archers loose together, not one at a time
+    for (const side of ['ayyubid', 'crusader']) {
+        volleyClock[side] -= dt;
+        if (volleyClock[side] > 0) continue;
+        volleyClock[side] = 3.6 + Math.random() * 0.6;
+        let fired = 0;
+        for (const u of units) {
+            if (u.dead || !u.bow || u.side !== side) continue;
+            const t = nearest(u);
+            if (!t) continue;
+            if (u.mesh.position.distanceTo(t.mesh.position) <= ARCH) { shoot(u, t); fired++; }
+        }
+        if (fired) combat.volleys++;
+    }
     for (const u of units) {
         if (u.dead) {
             if (u.fall < 1) {
@@ -128,10 +271,11 @@ function step(dt) {
         tmp.copy(t.mesh.position).sub(u.mesh.position);
         const d = tmp.length();
         tmp.y = 0; tmp.normalize();
-        if (d > RANGE) {
+        const hold = (u.bow && meleeLeft[u.side] > 0) ? ARCH : RANGE;
+        if (d > hold) {
             const stepLen = u.speed * dt;
             const px = u.mesh.position.x, pz = u.mesh.position.z;
-            u.mesh.position.addScaledVector(tmp, Math.min(stepLen, d - RANGE));
+            u.mesh.position.addScaledVector(tmp, Math.min(stepLen, d - hold));
             const moved = Math.hypot(u.mesh.position.x - px, u.mesh.position.z - pz);
             u.phase = (u.phase || 0) + (moved / (u.mounted ? 1.55 : 0.98)) * Math.PI * 2;
             const bob = Math.abs(Math.sin(u.phase)) * (u.mounted ? 0.028 : 0.022);
@@ -148,29 +292,105 @@ function step(dt) {
                 const off = [0, Math.PI, Math.PI * 0.5, Math.PI * 1.5];
                 hl.forEach((lg, i) => { lg.rotation.x = Math.sin(u.phase + off[i]) * 0.34; });
             }
+            footfall(u);
             const want = Math.atan2(tmp.x, tmp.z);
             let diff = ((want - u.mesh.rotation.y + Math.PI) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2) - Math.PI;
             u.mesh.rotation.y += diff * Math.min(1, dt * 6);
+        } else if (u.bow && d > RANGE) {
+            // holding at bowshot: the volley clock decides when this archer looses
         } else {
             u.cool -= dt;
             if (u.cool <= 0) {
                 u.cool = 0.75 + Math.random() * 0.35;
-                t.hp -= u.dmg * (0.75 + Math.random() * 0.5);
-                if (t.hp <= 0 && !t.dead) { t.dead = true; }
+                const dd = Math.hypot(u.mesh.position.x - cam.tx, u.mesh.position.z - cam.tz);
+                if (dd < 26) snd.play('clash', snd.falloff(dd) * 0.5, 0.95 + Math.random() * 0.1);
+                const dmg = u.dmg * (0.75 + Math.random() * 0.5);
+                t.hp -= dmg;
+                combat.melee[u.side]++; combat.dealt[u.side] += dmg;
+                if (t.hp <= 0 && !t.dead) { t.dead = true; combat.kills++; }
             }
         }
     }
+    for (let i = arrows.length - 1; i >= 0; i--) {
+        const ar = arrows[i];
+        ar.t += dt / ar.dur;
+        const k = Math.min(1, ar.t);
+        ar.mesh.position.lerpVectors(ar.from, ar.to, k);
+        ar.mesh.position.y += ar.peak * 4 * k * (1 - k);
+        if (ar.t < 1) continue;
+        arrows.splice(i, 1);
+        // the shaft stays where it landed for a few seconds instead of blinking out
+        stuck.push({ mesh: ar.mesh, ttl: 5 + Math.random() * 2 });
+        // resolve it here, against the target as it is now: a man who has gone down or
+        // stepped out of the way takes nothing, and the shaft sticks in the ground
+        const tg = ar.target;
+        let outcome = 'miss';
+        if (tg && !tg.dead) {
+            const moved = Math.hypot(tg.mesh.position.x - ar.aim.x, tg.mesh.position.z - ar.aim.z);
+            if (moved <= 1.2) {
+                // a shield only stops what it is turned toward: within ~120 degrees of facing
+                const shielded = /spearman|crusader-foot/.test(tg.kind);
+                const fx = Math.sin(tg.mesh.rotation.y), fz = Math.cos(tg.mesh.rotation.y);
+                let dx = ar.from.x - tg.mesh.position.x, dz = ar.from.z - tg.mesh.position.z;
+                const dl = Math.hypot(dx, dz) || 1; dx /= dl; dz /= dl;
+                const cos = fx * dx + fz * dz;
+                const pBlock = shielded ? (cos > 0.5 ? 0.34 : 0.08) : 0.08;
+                const roll = Math.random();
+                outcome = roll < 0.14 ? 'miss' : (roll < 0.14 + pBlock ? 'block' : 'hit');
+                if (outcome === 'block') {
+                    ar.mesh.position.x = tg.mesh.position.x + (Math.random() - 0.5) * 0.35;
+                    ar.mesh.position.z = tg.mesh.position.z + (Math.random() - 0.5) * 0.35;
+                }
+            }
+        }
+        if (outcome === 'miss') {
+            const ang = Math.random() * Math.PI * 2, r = 0.8 + Math.random() * 1.3;
+            ar.mesh.position.x = ar.aim.x + Math.cos(ang) * r;
+            ar.mesh.position.z = ar.aim.z + Math.sin(ang) * r;
+            ar.mesh.position.y = groundHeight(ar.mesh.position.x, ar.mesh.position.z) + 0.05;
+            ar.mesh.rotateX(Math.PI * 0.5);
+        }
+        const dd = Math.hypot(ar.mesh.position.x - cam.tx, ar.mesh.position.z - cam.tz);
+        const g = snd.falloff(dd);
+        if (outcome === 'hit') {
+            tg.hp -= ar.dmg;
+            combat.hits++;
+            if (tg.hp <= 0) { tg.dead = true; combat.kills++; }
+            snd.thud(snd.ctx.currentTime + 0.005, 0.34 * g, 0.9 + Math.random() * 0.2);
+        } else if (outcome === 'block') {
+            // a shaft on a shield is a hard, bright tick, not a body thud
+            combat.blocks++;
+            snd.play('clash', 0.28 * g, 1.28 + Math.random() * 0.1);
+        } else {
+            combat.misses++;
+            snd.thud(snd.ctx.currentTime + 0.005, 0.22 * g, 1.12 + Math.random() * 0.15);
+        }
+    }
+    for (let i = stuck.length - 1; i >= 0; i--) {
+        stuck[i].ttl -= dt;
+        if (stuck[i].ttl <= 0) { scene.remove(stuck[i].mesh); stuck.splice(i, 1); }
+    }
     hud.innerHTML = counts();
     const a = alive('ayyubid'), c = alive('crusader');
+    if ((a === 0 || c === 0) || (elapsed > 90 && !over)) {
+        if (a > 0 && c > 0) {
+            // still both standing at the limit: the side with more strength left takes it
+            const str = s => units.reduce((n, u) => n + (u.dead || u.side !== s ? 0 : u.hp), 0);
+            over = str('ayyubid') >= str('crusader') ? 'win' : 'lose';
+            banner.innerHTML = (over === 'win' ? 'Victory' : 'Defeat') + '<small>time - resolved on strength - tap to fight again</small>';
+            banner.className = 'on';
+            return;
+        }
+    }
     if (a === 0 || c === 0) {
-        over = c === 0 ? 'win' : 'lose';
-        banner.innerHTML = (over === 'win' ? 'Victory' : 'Defeat') + '<small>tap to fight again</small>';
+        over = (a === 0 && c === 0) ? 'draw' : (c === 0 ? 'win' : 'lose');
+        banner.innerHTML = (over === 'draw' ? 'Both lines broken' : (over === 'win' ? 'Victory' : 'Defeat')) + '<small>tap to fight again</small>';
         banner.className = 'on';
     }
 }
 
 // ---------------------------------------------------------------- camera: one finger, one hand
-const cam = { yaw: 0, pitch: 0.50, dist: innerWidth < innerHeight ? 21 : 23, tx: 0, ty: 1.5, tz: 0 };
+const cam = { yaw: 0, pitch: 0.45, dist: innerWidth < innerHeight ? 13 : 14, tx: 0, ty: 1.5, tz: 0 };
 let pinch0 = 0, dragId = null, lx = 0, ly = 0;
 const canvas = renderer.domElement;
 
@@ -214,17 +434,30 @@ function placeCamera(dt) {
     // keep the fight in frame: aim at the middle of the living
     const live = units.filter(u => !u.dead);
     if (live.length && !cam.freeze) {
+        // weight the target toward men who are actually engaged, so the frame follows the fight
+        // rather than averaging two armies that are still apart
+        // frame the fight itself: when men are engaged, follow their centre; only fall back to
+        // the middle of everything while the two lines are still apart
+        const engaged = [];
+        for (const u of live) {
+            const t = nearest(u);
+            if (t && u.mesh.position.distanceTo(t.mesh.position) < 2.6) engaged.push(u);
+        }
+        const src = engaged.length >= 2 ? engaged : live;
         let x = 0, z = 0;
-        for (const u of live) { x += u.mesh.position.x; z += u.mesh.position.z; }
-        x /= live.length; z /= live.length;
-        cam.tx += (x - cam.tx) * Math.min(1, dt * 2);
-        cam.tz += (z - cam.tz) * Math.min(1, dt * 2);
+        for (const u of src) { x += u.mesh.position.x; z += u.mesh.position.z; }
+        x /= src.length; z /= src.length;
+        cam.tx += (x - cam.tx) * Math.min(1, dt * 4);
+        cam.tz += (z - cam.tz) * Math.min(1, dt * 4);
+        // a small cluster at the end of a fight should fill the frame, not sit in a corner of it
+        cam.zoom = src.length <= 4 ? 0.82 : 1;
     }
     const cy = Math.cos(cam.pitch), sy = Math.sin(cam.pitch);
+    const d = cam.dist * (cam.zoom || 1);
     camera.position.set(
-        cam.tx + Math.sin(cam.yaw) * cy * cam.dist,
-        cam.ty + sy * cam.dist,
-        cam.tz + Math.cos(cam.yaw) * cy * cam.dist
+        cam.tx + Math.sin(cam.yaw) * cy * d,
+        cam.ty + sy * d,
+        cam.tz + Math.cos(cam.yaw) * cy * d
     );
     camera.lookAt(cam.tx, cam.ty, cam.tz);
 }
@@ -251,6 +484,10 @@ frame();
 
 window.__battle = {
     ready: true,
+    set: (speed, gap) => { if (speed) SET.speed = speed; if (gap) SET.gap = gap; build(); return { ...SET }; },
+    roles: (heroBow, leaderBow) => { SET.heroBow = heroBow; SET.leaderBow = leaderBow; build(); return { ...SET }; },
+    dmgMul: (a, c) => { SET.dmgMul = { ayyubid: a, crusader: c }; build(); return { ...SET }; },
+    extra: n => { SET.extra = n; build(); return { ...SET }; },
     counts: () => ({ ayyubid: alive('ayyubid'), crusader: alive('crusader'), over }),
     step: n => { for (let i = 0; i < n; i++) step(0.033); return window.__battle.counts(); },
     cam: (yaw, pitch, dist) => { cam.yaw = yaw; cam.pitch = pitch; cam.dist = dist; placeCamera(1); },

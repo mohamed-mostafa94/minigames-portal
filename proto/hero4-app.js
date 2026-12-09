@@ -13,7 +13,7 @@ const q = new URLSearchParams(location.search);
 const narrow = innerWidth < 560;
 const dist = Number(q.get('dist') || (narrow ? 18 : 3.4)), el = Number(q.get('el') || (narrow ? 13 : 14)), az = Number(q.get('az') || (narrow ? 205 : 190));
 const ty = Number(q.get('ty') || (narrow ? 2.6 : 1.45));
-let seatY = Number(q.get('seat') || 1.50), seatZ = Number(q.get('seatz') || -0.28);
+let seatY = Number(q.get('seat') || 1.50), seatZ = Number(q.get('seatz') || 0.12);
 let placeY = null;
 const hud = document.getElementById('hud');
 if (q.get('debug') !== '1') hud.style.display = 'none';   // no readouts on anything that ships
@@ -167,16 +167,17 @@ loader.load('./models/horse-mit.glb', g => {
         const man = hg.scene;
         man.scale.setScalar(Number(q.get('mscale') || 0.9615));   // 1.82 m -> 1.75 m
         const b = humanBones(man);
-        const th = Number(q.get('thigh') || -1.15), kn = Number(q.get('knee') || 1.25), ax = q.get('axis') || 'x';
-        const splay = Number(q.get('splay') || 0.75);
+        const th = Number(q.get('thigh') || -1.45), kn = Number(q.get('knee') || 1.55), ax = q.get('axis') || 'x';
+        const splay = Number(q.get('splay') || 0.78);
         const angles = {
             'Bip01 L Thigh': { v: th, axis: ax, axis2: 'z', v2: splay },
             'Bip01 R Thigh': { v: th, axis: ax, axis2: 'z', v2: -splay },
             'Bip01 L Calf': { v: kn, axis: ax }, 'Bip01 R Calf': { v: kn, axis: ax },
-            'Bip01 L Foot': { v: -0.3, axis: ax }, 'Bip01 R Foot': { v: -0.3, axis: ax },
-            'Bip01 Spine': { v: 0.12, axis: 'x' }, 'Bip01 Spine1': { v: 0.08, axis: 'x' },
-            'Bip01 L UpperArm': { v: -0.34, axis: 'x' }, 'Bip01 R UpperArm': { v: -0.34, axis: 'x' },
-            'Bip01 L Forearm': { v: -0.90, axis: 'x' }, 'Bip01 R Forearm': { v: -0.90, axis: 'x' }
+            'Bip01 L Foot': { v: -0.15, axis: ax }, 'Bip01 R Foot': { v: -0.15, axis: ax },
+            'Bip01 Spine': { v: 0.16, axis: 'x' }, 'Bip01 Spine1': { v: 0.10, axis: 'x' },
+            'Bip01 L UpperArm': { v: -0.22, axis: 'x', axis2: 'z', v2: 0.25 },
+            'Bip01 R UpperArm': { v: -0.22, axis: 'x', axis2: 'z', v2: -0.25 },
+            'Bip01 L Forearm': { v: -0.80, axis: 'x' }, 'Bip01 R Forearm': { v: -0.80, axis: 'x' }
         };
         const mixer = new THREE.AnimationMixer(man);
         window.__anglesNow = () => JSON.stringify(angles);
@@ -191,6 +192,15 @@ loader.load('./models/horse-mit.glb', g => {
             if (o.thigh !== undefined) { angles['Bip01 L Thigh'].v = o.thigh; angles['Bip01 R Thigh'].v = o.thigh; }
             if (o.knee !== undefined) { angles['Bip01 L Calf'].v = o.knee; angles['Bip01 R Calf'].v = o.knee; }
             if (o.lift) { man.position.y += o.lift; }
+            if (o.armX !== undefined) { angles['Bip01 L UpperArm'].v = o.armX; angles['Bip01 R UpperArm'].v = o.armX; }
+            if (o.armZ !== undefined) {
+                angles['Bip01 L UpperArm'].axis2 = 'z'; angles['Bip01 L UpperArm'].v2 = o.armZ;
+                angles['Bip01 R UpperArm'].axis2 = 'z'; angles['Bip01 R UpperArm'].v2 = -o.armZ;
+            }
+            if (o.fore !== undefined) { angles['Bip01 L Forearm'].v = o.fore; angles['Bip01 R Forearm'].v = o.fore; }
+            if (o.spine !== undefined) { angles['Bip01 Spine'].v = o.spine; }
+            if (o.spine1 !== undefined) { angles['Bip01 Spine1'].v = o.spine1; }
+            if (o.foot !== undefined) { angles['Bip01 L Foot'].v = o.foot; angles['Bip01 R Foot'].v = o.foot; }
             const pc2 = poseClip(man, angles); pc2.duration = 1;
             mixer.stopAllAction();
             mixer.clipAction(pc2).play(); mixer.setTime(0.5);
@@ -280,6 +290,7 @@ loader.load('./models/horse-mit.glb', g => {
             }
         }
         man.position.set(0, baseY + Number(q.get('dy') || 0), seatZ);
+        window.__rider = man;
         // the kit is measured off the bones, so it must be fitted after the man is in place,
         // not before, or the armour sits where the figure used to be
         if (q.get('test') === 'seat' || !q.get('test')) placeKit();
@@ -336,10 +347,17 @@ let walker = null;
 window.__clip = (t, z0, d, e2, tyy, azz, follow) => {
     if (!walker && window.__hb) {
         try { walker = makeWalker(window.__hb); } catch (err) { hud.textContent += '\nWALK ERR ' + err; }
+        if (walker) window.__walker = walker;
+    }
+    window.__gait = (n) => {
+        try { walker = makeWalker(window.__hb, n); window.__walker = walker; } catch (err) { hud.textContent += '\nGAIT ERR ' + err; }
+        return n;
+    };
+    {
     }
     if (walker) { const rz = walker.pose(t); if (window.__horse) window.__horse.position.z = z0 + rz; }
     const A2 = azz * Math.PI / 180, E2 = e2 * Math.PI / 180;
-    const tz = follow ? horse.position.z * follow : 0;
+    const tz = follow ? (window.__horse ? window.__horse.position.z : 0) * follow : 0;
     cam.position.set(Math.sin(A2) * Math.cos(E2) * d, tyy + Math.sin(E2) * d, Math.cos(A2) * Math.cos(E2) * d + tz);
     cam.lookAt(new THREE.Vector3(0, tyy, tz));
     renderer.render(scene, cam);
