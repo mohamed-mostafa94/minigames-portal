@@ -43,6 +43,7 @@ STEPS = [
     "fix_home_h1.py",
     "fix_home_og.py",
     "fix_2048_own_section.py",
+    "fix_tower_crush_block_placement.py",
     "fix_play_label.py",
     "fix_controls_copy.py",
     "fix_player_controls.py",

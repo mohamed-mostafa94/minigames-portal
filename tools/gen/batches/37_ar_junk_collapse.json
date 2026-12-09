@@ -1,0 +1,42 @@
+[
+ {
+  "slug": "big-donuts-mania",
+  "lang": "ar",
+  "kind": "replace",
+  "old_text": "Big Donuts Mania Big Donuts Mania ",
+  "new_text": "",
+  "note": "junk: the name twice more before the first sentence"
+ },
+ {
+  "slug": "protect-my-dog",
+  "lang": "ar",
+  "kind": "replace",
+  "old_text": "Protect My Dog Protect My Dog ",
+  "new_text": "",
+  "note": "junk: the name twice more before the first sentence"
+ },
+ {
+  "slug": "galactic-pixel-storm",
+  "lang": "ar",
+  "kind": "replace",
+  "old_text": "Galactic Pixel Storm Galactic Pixel Storm ",
+  "new_text": "",
+  "note": "junk: the name twice more before the first sentence"
+ },
+ {
+  "slug": "strike-galaxy-attack",
+  "lang": "ar",
+  "kind": "replace",
+  "old_text": "Strike Galaxy Attack Strike Galaxy Attack ",
+  "new_text": "",
+  "note": "junk: the name twice more before the first sentence"
+ },
+ {
+  "slug": "tower-crush",
+  "lang": "ar",
+  "kind": "replace",
+  "old_text": "Tower Crush تبدأ بقائمة: Tower Crush تبدأ بقائمة: ",
+  "new_text": "",
+  "note": "junk: the opening phrase twice more before the first sentence"
+ }
+]

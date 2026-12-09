@@ -45,7 +45,7 @@ MANIFEST = [
     "inventory_1.json",
     "inventory_2.json",
     "openings.json",
-] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json", "32_own_build_copy_fixes.json"]
+] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json", "32_own_build_copy_fixes.json", "34_relive_remaining_six.json", "35_mad_racing_hill_climb_ar.json", "36_arabic_junk_and_short.json", "37_ar_junk_collapse.json"]
 
 
 def rows():
@@ -299,12 +299,32 @@ def apply_plain(s, old, new):
                 key = " ".join(re.sub(r"<[^>]+>", " ", heads[0]).split())
                 already = bool(key) and key in " ".join(re.sub(r"<[^>]+>", " ", s).split())
             if not already:
+                # Fingerprint the part of the row that is NEW, not the head of it. A row that
+                # lengthens a paragraph carries its own old text at the start, so a head-first
+                # fingerprint matches the untouched page and the row is skipped as "already
+                # there" - which is exactly how six page-languages and the 2048 section never
+                # landed while every build reported them as handled.
+                marker = new
+                if old and old in new:
+                    marker = new.split(old, 1)[1] or new
                 # Compare the words, not the markup: a row that closes one FAQ entry and opens
                 # another carries tags at its start, so a paragraph-shaped test cannot see it.
-                key = " ".join(re.sub(r"<[^>]+>", " ", new).split())[:120]
+                key = " ".join(re.sub(r"<[^>]+>", " ", marker).split())[:120]
                 page = " ".join(re.sub(r"<[^>]+>", " ", s).split())
-                already = bool(key) and len(key) > 40 and key in page
-        if new and (new in s or already):
+                already = bool(key) and len(key) > 20 and key in page
+        # "the new text is already on the page" is only true if it is there WHERE THE OLD TEXT
+        # IS. Four Arabic rows were skipped for weeks because their new sentence also appears in
+        # the meta description, so a bare substring test called the body done.
+        in_place = False
+        if new and old:
+            i = s.find(old)
+            j = s.find(new)
+            while j >= 0 and i >= 0:
+                if j <= i < j + len(new):
+                    in_place = True
+                    break
+                j = s.find(new, j + 1)
+        if new and ((new in s and (not old or old not in s or in_place)) or already):
             # The replacement already sits in the page. A row whose new text contains its old
             # text (an opening line that gains the game name) would otherwise match again on
             # every build and stack another copy: that is how thirty copies of a name landed
