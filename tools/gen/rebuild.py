@@ -189,6 +189,8 @@ STEPS = [
     # Last of all: name the commit in every page. It has to run inside the build, because every
     # page-rewriting step above regenerates the head from the templates, which know nothing about
     # the marker. Cloudflare supplies CF_PAGES_COMMIT_SHA; locally it falls back to HEAD.
+    "fix_contact_card.py",
+    "fix_first_screen_eager.py",
     "fix_head_weight.py",
     "fix_lang_switcher.py",
     "fix_asset_refs.py",
