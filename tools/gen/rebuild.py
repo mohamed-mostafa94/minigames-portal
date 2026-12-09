@@ -111,6 +111,10 @@ STEPS = [
     "og_page_cards.py",
     # Last of all, after every page-rewriting step: a game page that lost its share card stops the build.
     "check_og.py",
+    # A page that exists in one language and not the others stops the build.
+    "check_language_parity.py",
+    # Domino Legend is the same game as Domino Battle in a red skin; it stays out of the list.
+    "remove_domino_legend.py",
     # Every tile a page asks for must exist, or the grid shows the placeholder instead of art.
     "check_tiles.py",
     # The control badge, on every game page in every language, from the allowance file:

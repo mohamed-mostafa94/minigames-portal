@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-09T13:50:39Z UTC | 221 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-09T13:54:37Z UTC | 221 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 10x10-block-puzzle-classic
 1941-frozen-front
