@@ -111,6 +111,7 @@ STEPS = [
     # blocked games gated, touch and keyboard games badged and still playable, the rest bare.
     "fix_badges.py",
     # And the badge it wrote must be the one its control scheme earns.
+    "check_duplicate_prose.py",
     "check_badges.py",
     # Every game page must open its own game, on one of the two approved publisher hosts.
     "check_embeds.py",
