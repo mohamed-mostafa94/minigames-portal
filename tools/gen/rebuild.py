@@ -155,6 +155,7 @@ STEPS = [
     # baked into the committed game pages, and themeify is the last step that rewrites pages.
     "fix_stale_stage.py",
     "add_drawer.py",
+    "fix_drawer_labels.py",
     "fix_turn_cue.py",
     "themeify.py",
     # The colour control belongs in the footer, by the owner's decision: the header
