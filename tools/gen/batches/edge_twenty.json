@@ -1,0 +1,226 @@
+[
+ {
+  "slug": "pull-the-thread-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>No timer runs and nothing is collected between nodes, which makes it a quiet game: what changes from one level to the next is how many paths cross each other. The skip chip is the only concession to a board that will not come out.</p>",
+  "new": "<p>No timer runs and nothing is collected between nodes, which makes it a quiet game: what changes from one level to the next is how many paths cross each other. The skip chip is the only concession to a board that will not come out.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 17 September 2020 and last updated on 1 April 2025, which is 4 years and 6 months between the two. It is built in Construct 2.</p>"
+ },
+ {
+  "slug": "pull-the-thread-puzzle",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>Aucun chrono ne tourne et rien ne se ramasse entre les noeuds, ce qui en fait un jeu tranquille : ce qui change d'un niveau à l'autre, c'est le nombre de chemins qui se croisent. La pastille de saut est la seule concession à un plateau qui ne veut pas se résoudre.</p>",
+  "new": "<p>Aucun chrono ne tourne et rien ne se ramasse entre les noeuds, ce qui en fait un jeu tranquille : ce qui change d'un niveau à l'autre, c'est le nombre de chemins qui se croisent. La pastille de saut est la seule concession à un plateau qui ne veut pas se résoudre.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, sorti le 17 septembre 2020 et mis à jour le 1er avril 2025, soit 4 ans et 6 mois entre les deux. Il est construit en Construct 2.</p>"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>That is also why the game reads as calm even though it gets harder: nothing on the screen moves except your aim, and the only thing that changes between shots is the number on the wood.</p>",
+  "new": "<p>That is also why the game reads as calm even though it gets harder: nothing on the screen moves except your aim, and the only thing that changes between shots is the number on the wood.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 17 November 2022 and last updated on 7 August 2024, which is 1 year and 8 months between the two. It is built in Construct 2.</p>"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>يصف الناشر العالم بأنه أنيق ومستقبلي، والشاشة تحمل ذلك بأقلّ ما يمكن: سماء فاتحة، وهدف من جذع خشب، وسهمان في أعلى الهدف، ولا شيء يتحرك في الخلفية. والهدوء البصري جزء من اللعبة لا زينة: كل ما تحتاجه لتصويب جيد حاضر في الإطار، وما ليس ضرورياً غائب عنه.</p>",
+  "new": "<p>يصف الناشر العالم بأنه أنيق ومستقبلي، والشاشة تحمل ذلك بأقلّ ما يمكن: سماء فاتحة، وهدف من جذع خشب، وسهمان في أعلى الهدف، ولا شيء يتحرك في الخلفية. والهدوء البصري جزء من اللعبة لا زينة: كل ما تحتاجه لتصويب جيد حاضر في الإطار، وما ليس ضرورياً غائب عنه.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 17 نوفمبر 2022 وآخر تحديث في 7 أغسطس 2024، أي سنة و8 أشهر بين التاريخين. وبُنيت بمحرّك Construct 2.</p>"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>C'est aussi pourquoi le jeu paraît calme alors qu'il durcit : rien ne bouge à l'écran à part votre visée, et la seule chose qui change d'un tir à l'autre est le chiffre sur le bois.</p>",
+  "new": "<p>C'est aussi pourquoi le jeu paraît calme alors qu'il durcit : rien ne bouge à l'écran à part votre visée, et la seule chose qui change d'un tir à l'autre est le chiffre sur le bois.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, sorti le 17 novembre 2022 et mis à jour le 7 août 2024, soit 1 an et 8 mois entre les deux. Il est construit en Construct 2.</p>"
+ },
+ {
+  "slug": "injection-invasion",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>The description also gives the hero no health bar, so a syringe is not damage to absorb but something to stay out of, which is why survival time is the score: the game measures what you avoided, not what you survived.</p>",
+  "new": "<p>The description also gives the hero no health bar, so a syringe is not damage to absorb but something to stay out of, which is why survival time is the score: the game measures what you avoided, not what you survived.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 26 August 2023 and last updated on 29 August 2023, which is less than a month between the two. It is built in Construct 3.</p>"
+ },
+ {
+  "slug": "injection-invasion",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>لا يذكر الوصف شريط صحة للبطل ولا ضرراً يُستنزف، فالمحقنة ليست إصابة تُحتمل بل شيء يبقى بعيداً عنك. وهذا يفسّر لماذا يكون وقت البقاء هو النقاط: اللعبة لا تقيس ما تحمّلته بل ما تجنّبته، ولا تعطيك فرصة ثانية تُصلح بها الخطأ. ومن هنا أيضاً أن الخطأ لا يُعالَج: تسقط فتخرج من الجولة، ولا شيء يعيدك إلى المنصة التي تركتها.</p>",
+  "new": "<p>لا يذكر الوصف شريط صحة للبطل ولا ضرراً يُستنزف، فالمحقنة ليست إصابة تُحتمل بل شيء يبقى بعيداً عنك. وهذا يفسّر لماذا يكون وقت البقاء هو النقاط: اللعبة لا تقيس ما تحمّلته بل ما تجنّبته، ولا تعطيك فرصة ثانية تُصلح بها الخطأ. ومن هنا أيضاً أن الخطأ لا يُعالَج: تسقط فتخرج من الجولة، ولا شيء يعيدك إلى المنصة التي تركتها.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 26 أغسطس 2023 وآخر تحديث في 29 أغسطس 2023، أي أقل من شهر بين التاريخين. وبُنيت بمحرّك Construct 3.</p>"
+ },
+ {
+  "slug": "injection-invasion",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>La description ne donne non plus aucune barre de vie au héros : la seringue n'est donc pas un dégât à encaisser mais une chose à éviter, et c'est pourquoi le temps de survie fait le score. Le jeu mesure ce que vous avez esquivé, pas ce que vous avez enduré.</p>",
+  "new": "<p>La description ne donne non plus aucune barre de vie au héros : la seringue n'est donc pas un dégât à encaisser mais une chose à éviter, et c'est pourquoi le temps de survie fait le score. Le jeu mesure ce que vous avez esquivé, pas ce que vous avez enduré.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 26 août 2023 et mis à jour le 29 août 2023, soit moins d'un mois entre les deux. Il est construit en Construct 3.</p>"
+ },
+ {
+  "slug": "galactic-pixel-storm",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>A deep starfield, red and black pixels trailing off everything you hit, plain grey and blue panels carrying the numbers, and stars that fill again each time they empty. The art is chunky on purpose, because a target has to be seen and hit inside a screen crowded with rockets.</p>",
+  "new": "<p>A deep starfield, red and black pixels trailing off everything you hit, plain grey and blue panels carrying the numbers, and stars that fill again each time they empty. The art is chunky on purpose, because a target has to be seen and hit inside a screen crowded with rockets.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 26 August 2023 and last updated on 29 August 2023, which is less than a month between the two. It is built in Construct 3.</p>"
+ },
+ {
+  "slug": "galactic-pixel-storm",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>حقل نجوم عميق، وبكسلات حمراء وسوداء تتساقط من كل ما تصيبه، ولوحات رمادية وزرقاء بسيطة تحمل الأرقام، والنجوم تُملأ من جديد كلما فرغت. والفنّ سميك عمداً، لأن الهدف يجب أن يُرى ويُصاب في إطار مزدحم بالطلقات.</p>",
+  "new": "<p>حقل نجوم عميق، وبكسلات حمراء وسوداء تتساقط من كل ما تصيبه، ولوحات رمادية وزرقاء بسيطة تحمل الأرقام، والنجوم تُملأ من جديد كلما فرغت. والفنّ سميك عمداً، لأن الهدف يجب أن يُرى ويُصاب في إطار مزدحم بالطلقات.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 26 أغسطس 2023 وآخر تحديث في 29 أغسطس 2023، أي أقل من شهر بين التاريخين. وبُنيت بمحرّك Construct 3.</p>"
+ },
+ {
+  "slug": "galactic-pixel-storm",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>Un champ d'étoiles profond, des pixels rouges et noirs qui s'échappent de tout ce que vous touchez, des panneaux gris et bleus portant les chiffres, et des étoiles qui se remplissent de nouveau chaque fois qu'elles se vident. Le trait est épais exprès, parce qu'une cible doit se voir et s'atteindre dans un écran saturé de fusées.</p>",
+  "new": "<p>Un champ d'étoiles profond, des pixels rouges et noirs qui s'échappent de tout ce que vous touchez, des panneaux gris et bleus portant les chiffres, et des étoiles qui se remplissent de nouveau chaque fois qu'elles se vident. Le trait est épais exprès, parce qu'une cible doit se voir et s'atteindre dans un écran saturé de fusées.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, sorti le 26 août 2023 et mis à jour le 29 août 2023, soit moins d'un mois entre les deux. Il est construit en Construct 3.</p>"
+ },
+ {
+  "slug": "chasinghunters",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>No mission count, no price list, no statement of how many rounds you start with, and nothing about what happens to your cash when a mission fails. It also lists the game for a mobile browser while describing only mouse controls, and we have not tested a phone, so the page reports that rather than claiming either way.</p>",
+  "new": "<p>No mission count, no price list, no statement of how many rounds you start with, and nothing about what happens to your cash when a mission fails. It also lists the game for a mobile browser while describing only mouse controls, and we have not tested a phone, so the page reports that rather than claiming either way.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 27 October 2023 and last updated on 1 April 2025, which is 1 year and 5 months between the two. The publisher does not name an engine.</p>"
+ },
+ {
+  "slug": "chasinghunters",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>ويُفتح المتجر من الشاشة الرئيسية قبل أن تبدأ المهمة لا أثناءها، فما تشتريه يُستعمل في المهمة التالية.</p>",
+  "new": "<p>ويُفتح المتجر من الشاشة الرئيسية قبل أن تبدأ المهمة لا أثناءها، فما تشتريه يُستعمل في المهمة التالية.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 27 أكتوبر 2023 وآخر تحديث في 1 أبريل 2025، أي سنة و5 أشهر بين التاريخين. ولا يسمّي الناشر محرّكاً لها.</p>"
+ },
+ {
+  "slug": "chasinghunters",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>Pas de nombre de missions, pas de liste de prix, rien sur les balles de départ, rien sur ce que devient l'argent quand une mission échoue. Elle déclare aussi le jeu pour navigateur mobile tout en ne décrivant que des commandes à la souris, et nous n'avons pas testé de téléphone : la page le rapporte sans trancher.</p>",
+  "new": "<p>Pas de nombre de missions, pas de liste de prix, rien sur les balles de départ, rien sur ce que devient l'argent quand une mission échoue. Elle déclare aussi le jeu pour navigateur mobile tout en ne décrivant que des commandes à la souris, et nous n'avons pas testé de téléphone : la page le rapporte sans trancher.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, sorti le 27 octobre 2023 et mis à jour le 1er avril 2025, soit 1 an et 5 mois entre les deux. L'éditeur ne nomme aucun moteur.</p>"
+ },
+ {
+  "slug": "guilty-sniper",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>It gives no number of missions, no scoring formula, no penalty for a wrong shot and no name for the people in the crowd. Its controls are the mouse or touch, so the page plays the same on a phone as on a desktop, and the only thing to learn before the first round is which face you are looking for.</p>",
+  "new": "<p>It gives no number of missions, no scoring formula, no penalty for a wrong shot and no name for the people in the crowd. Its controls are the mouse or touch, so the page plays the same on a phone as on a desktop, and the only thing to learn before the first round is which face you are looking for.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 3 July 2023 and last updated on 6 July 2023, which is less than a month between the two. It is built in Construct 3.</p>"
+ },
+ {
+  "slug": "guilty-sniper",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>في الزاوية العليا زر دائري مكتوب عليه KILL، إلى جانبه زر الصوت. ولا يذكر الناشر هذا الزر ولا يشرح وظيفته، فما تقوله الصفحة عنه هو ما تراه في اللقطة: زر مسمّى في الواجهة، لا قاعدة لعب موثّقة.</p>",
+  "new": "<p>في الزاوية العليا زر دائري مكتوب عليه KILL، إلى جانبه زر الصوت. ولا يذكر الناشر هذا الزر ولا يشرح وظيفته، فما تقوله الصفحة عنه هو ما تراه في اللقطة: زر مسمّى في الواجهة، لا قاعدة لعب موثّقة.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 3 يوليو 2023 وآخر تحديث في 6 يوليو 2023، أي أقل من شهر بين التاريخين. وبُنيت بمحرّك Construct 3.</p>"
+ },
+ {
+  "slug": "guilty-sniper",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>Elle ne donne ni nombre de missions, ni formule de score, ni sanction pour un mauvais tir, ni nom pour les gens de la foule. Ses commandes sont la souris ou le doigt, donc la page se joue pareil sur téléphone et sur ordinateur, et la seule chose à apprendre avant la première manche est le visage que l'on cherche.</p>",
+  "new": "<p>Elle ne donne ni nombre de missions, ni formule de score, ni sanction pour un mauvais tir, ni nom pour les gens de la foule. Ses commandes sont la souris ou le doigt, donc la page se joue pareil sur téléphone et sur ordinateur, et la seule chose à apprendre avant la première manche est le visage que l'on cherche.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, sorti le 3 juillet 2023 et mis à jour le 6 juillet 2023, soit moins d'un mois entre les deux. Il est construit en Construct 3.</p>"
+ },
+ {
+  "slug": "mini-springs",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>It gives no stage count and no scoring, and it does not say whether stages open in order or all at once. What you know going in is that every hazard sends you back and that the flag at the end is the win.</p>",
+  "new": "<p>It gives no stage count and no scoring, and it does not say whether stages open in order or all at once. What you know going in is that every hazard sends you back and that the flag at the end is the win.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 5 December 2023 and last updated on 7 June 2024, which is 6 months between the two. It is built in HTML5 and JavaScript.</p>"
+ },
+ {
+  "slug": "mini-springs",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>الوحل هو الشخصية الوحيدة في اللعبة، ويسمّيه الناشر رخواً وضعيفاً ويقول إن عليك أن تحميه وإنه يحتاج إلى هدايتك. فالمرحلة تُقرأ من أجله: كل نابض وكل شوكة يُقاس بسلامته لا بسرعة الوصول. والمرحلة كلها في شاشة واحدة، وتبدأ من جديد في كل محاولة، فلا شيء يتراكم عليك بين محاولة وأخرى.</p>",
+  "new": "<p>الوحل هو الشخصية الوحيدة في اللعبة، ويسمّيه الناشر رخواً وضعيفاً ويقول إن عليك أن تحميه وإنه يحتاج إلى هدايتك. فالمرحلة تُقرأ من أجله: كل نابض وكل شوكة يُقاس بسلامته لا بسرعة الوصول. والمرحلة كلها في شاشة واحدة، وتبدأ من جديد في كل محاولة، فلا شيء يتراكم عليك بين محاولة وأخرى.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 5 ديسمبر 2023 وآخر تحديث في 7 يونيو 2024، أي 6 أشهر بين التاريخين. وبُنيت بمحرّك HTML5 and JavaScript.</p>"
+ },
+ {
+  "slug": "mini-springs",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>Elle ne donne ni nombre de stages ni score, et ne dit pas si les stages s'ouvrent dans l'ordre ou tous ensemble. Ce que l'on sait en entrant, c'est que chaque danger renvoie au départ et que le drapeau au bout est la victoire.</p>",
+  "new": "<p>Elle ne donne ni nombre de stages ni score, et ne dit pas si les stages s'ouvrent dans l'ordre ou tous ensemble. Ce que l'on sait en entrant, c'est que chaque danger renvoie au départ et que le drapeau au bout est la victoire.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 5 décembre 2023 et mis à jour le 7 juin 2024, soit 6 mois entre les deux. Il est construit en HTML5 and JavaScript.</p>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>One more thing the description leaves open: it names no number of rounds and no win condition beyond the duel itself. The page says that rather than promising a campaign it cannot point to.</p>",
+  "new": "<p>One more thing the description leaves open: it names no number of rounds and no win condition beyond the duel itself. The page says that rather than promising a campaign it cannot point to.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 16 June 2023 and last updated on 1 April 2025, which is 1 year and 9 months between the two. It is built in Unity WebGL.</p>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>والوصف أيضاً لا يذكر عدد الدبابات في الساحة ولا مدة الجولة؛ ما يصفه هو اللحظة التي تلتقي فيها بالعدو، وما بعدها يُترك للّعب.</p>",
+  "new": "<p>والوصف أيضاً لا يذكر عدد الدبابات في الساحة ولا مدة الجولة؛ ما يصفه هو اللحظة التي تلتقي فيها بالعدو، وما بعدها يُترك للّعب.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 16 يونيو 2023 وآخر تحديث في 1 أبريل 2025، أي سنة و9 أشهر بين التاريخين. وبُنيت بمحرّك Unity WebGL.</p>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>Et si la fiche ne dit rien d'un décor au-delà de la salle et des arbres, la page ne le décrit pas non plus.</p>",
+  "new": "<p>Et si la fiche ne dit rien d'un décor au-delà de la salle et des arbres, la page ne le décrit pas non plus.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 16 juin 2023 et mis à jour le 1er avril 2025, soit 1 an et 9 mois entre les deux. Il est construit en Unity WebGL.</p>"
+ },
+ {
+  "slug": "squad-tower",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>The shop is not decoration either: weapons and skins are bought with what the fights give you, and an upgrade changes the next floor before you start it. The real decision in this game is made between floors, not inside one.</p>",
+  "new": "<p>The shop is not decoration either: weapons and skins are bought with what the fights give you, and an upgrade changes the next floor before you start it. The real decision in this game is made between floors, not inside one.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 29 March 2022 and last updated on 13 May 2025, which is 3 years and 1 month between the two. It is built in Construct 3.</p>"
+ },
+ {
+  "slug": "squad-tower",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>وهذا يفسّر لماذا تبدو اللعبة أهدأ مما يتوقعه من يسمع عنها: لا شيء موقوت، والوقت الذي تأخذه في المتجر ليس وقتاً ضائعاً، بل هو الطابق التالي قبل أن يبدأ.</p>",
+  "new": "<p>وهذا يفسّر لماذا تبدو اللعبة أهدأ مما يتوقعه من يسمع عنها: لا شيء موقوت، والوقت الذي تأخذه في المتجر ليس وقتاً ضائعاً، بل هو الطابق التالي قبل أن يبدأ.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 29 مارس 2022 وآخر تحديث في 13 مايو 2025، أي 3 سنوات وشهر بين التاريخين. وبُنيت بمحرّك Construct 3.</p>"
+ },
+ {
+  "slug": "squad-tower",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>La boutique n'est pas décorative non plus : armes et apparences s'achètent avec ce que les combats rapportent, et une amélioration change l'étage suivant avant même qu'il commence. La vraie décision, dans ce jeu, se prend entre les étages et non à l'intérieur. La fiche parle de vagues d'ennemis à repousser étage par étage et de niveaux à conquérir un par un, sans donner ni leur nombre ni la cadence à laquelle les vagues arrivent.</p>",
+  "new": "<p>La boutique n'est pas décorative non plus : armes et apparences s'achètent avec ce que les combats rapportent, et une amélioration change l'étage suivant avant même qu'il commence. La vraie décision, dans ce jeu, se prend entre les étages et non à l'intérieur. La fiche parle de vagues d'ennemis à repousser étage par étage et de niveaux à conquérir un par un, sans donner ni leur nombre ni la cadence à laquelle les vagues arrivent.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 29 mars 2022 et mis à jour le 13 mai 2025, soit 3 ans et 1 mois entre les deux. Il est construit en Construct 3.</p>"
+ },
+ {
+  "slug": "sand-truck",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>The order of the pins matters more than the speed you click them. Read the board forward from each sand source rather than backward from the trucks: find the pipe a colour will travel along, see where it lands, and only then decide whether to open it. If two colours share a channel, the one that arrives first decides what the second one does, so the safe sequence is to send the colour whose truck is waiting, then the one you can park in a warehouse, then the rest. A level that looks blocked usually is not: there is a colour sitting in a pipe that has not been released yet, and clearing the path to it is the move.</p>",
+  "new": "<p>The order of the pins matters more than the speed you click them. Read the board forward from each sand source rather than backward from the trucks: find the pipe a colour will travel along, see where it lands, and only then decide whether to open it. If two colours share a channel, the one that arrives first decides what the second one does, so the safe sequence is to send the colour whose truck is waiting, then the one you can park in a warehouse, then the rest. A level that looks blocked usually is not: there is a colour sitting in a pipe that has not been released yet, and clearing the path to it is the move.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 19 October 2021 and last updated on 4 July 2025, which is 3 years and 8 months between the two. It is built in HTML5 and JavaScript.</p>"
+ },
+ {
+  "slug": "sand-truck",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>والصفحة لا تصف شكل المستودع ولا سعته، وذكرها وحده يغيّر الترتيب: من يعرف أن أمامه مكاناً مؤقتاً يفتح الدبوس الذي لا يستطيع إغلاقه، ومن يظنّ أن كل قطرة تذهب إلى شاحنة يبدأ من الأعلى. والوصف يكتفي بالقول إن كل مرحلة تزيد تعقيداً على التي قبلها، ولا يقول فيمَ تزيد؛ وهذا السكوت نفسه سبب لقراءة اللوحة كلها قبل أول سحبة.</p>",
+  "new": "<p>والصفحة لا تصف شكل المستودع ولا سعته، وذكرها وحده يغيّر الترتيب: من يعرف أن أمامه مكاناً مؤقتاً يفتح الدبوس الذي لا يستطيع إغلاقه، ومن يظنّ أن كل قطرة تذهب إلى شاحنة يبدأ من الأعلى. والوصف يكتفي بالقول إن كل مرحلة تزيد تعقيداً على التي قبلها، ولا يقول فيمَ تزيد؛ وهذا السكوت نفسه سبب لقراءة اللوحة كلها قبل أول سحبة.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 19 أكتوبر 2021 وآخر تحديث في 4 يوليو 2025، أي 3 سنوات و8 أشهر بين التاريخين. وبُنيت بمحرّك HTML5 and JavaScript.</p>"
+ },
+ {
+  "slug": "sand-truck",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>Note de l'éditeur : 8 sur 435 votes. Moteur : HTML5. Plateforme : navigateur, ordinateur et mobile, en orientation portrait. Sortie en octobre 2021, dernière mise à jour en juillet 2025. Ces dates disent une chose utile : un jeu ancien qu'on met encore à jour, donc trente niveaux qui n'ont pas été laissés à moitié faits.</p>",
+  "new": "<p>Note de l'éditeur : 8 sur 435 votes. Moteur : HTML5. Plateforme : navigateur, ordinateur et mobile, en orientation portrait. Sortie en octobre 2021, dernière mise à jour en juillet 2025. Ces dates disent une chose utile : un jeu ancien qu'on met encore à jour, donc trente niveaux qui n'ont pas été laissés à moitié faits.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, sorti le 19 octobre 2021 et mis à jour le 4 juillet 2025, soit 3 ans et 8 mois entre les deux. Il est construit en HTML5 and JavaScript.</p>"
+ },
+ {
+  "slug": "space-tower-defense",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>It gives no number of maps, no enemy types, no difficulty settings and no wave length. What it does say is that the waves get stronger the longer you hold, and that the base's health is what ends the run. The page stays inside that.</p>",
+  "new": "<p>It gives no number of maps, no enemy types, no difficulty settings and no wave length. What it does say is that the waves get stronger the longer you hold, and that the base's health is what ends the run. The page stays inside that.</p>\n<h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 13 June 2022 and last updated on 27 June 2022, which is less than a month between the two. It is built in HTML5 and JavaScript.</p>"
+ },
+ {
+  "slug": "space-tower-defense",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>ولذلك أيضاً يكون التراجع عن بناء قراراً لا فشلاً: الطاقة التي تستعيدها بالبيع تصمد بها الموجة التي تليها، والوصف يذكر أن الطاقة في اللعبة كريمة على نحو يسمح بذلك.</p>",
+  "new": "<p>ولذلك أيضاً يكون التراجع عن بناء قراراً لا فشلاً: الطاقة التي تستعيدها بالبيع تصمد بها الموجة التي تليها، والوصف يذكر أن الطاقة في اللعبة كريمة على نحو يسمح بذلك.</p>\n<h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 13 يونيو 2022 وآخر تحديث في 27 يونيو 2022، أي أقل من شهر بين التاريخين. وبُنيت بمحرّك HTML5 and JavaScript.</p>"
+ },
+ {
+  "slug": "space-tower-defense",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>Elle ne donne ni nombre de cartes, ni types d'ennemis, ni niveaux de difficulté, ni durée de vague. Elle dit que les vagues se renforcent tant qu'on tient, et que la vie de la base est ce qui termine la partie. La page s'en tient là.</p>",
+  "new": "<p>Elle ne donne ni nombre de cartes, ni types d'ennemis, ni niveaux de difficulté, ni durée de vague. Elle dit que les vagues se renforcent tant qu'on tient, et que la vie de la base est ce qui termine la partie. La page s'en tient là.</p>\n<h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 13 juin 2022 et mis à jour le 27 juin 2022, soit moins d'un mois entre les deux. Il est construit en HTML5 and JavaScript.</p>"
+ }
+]

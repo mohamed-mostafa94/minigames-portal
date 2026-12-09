@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "ocean-crash",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>A mouse has not been tried, so the site records the device as phone and tablet and the control as a finger. What the page does not say is that the side arrows or the rotate button work, because that was not proved.</p>",
+  "new": "<p>A mouse has not been tried, so the site records the device as phone and tablet and the control as a finger. What the page does not say is that the side arrows or the rotate button work, because that was not proved.</p>\n<h2 class=\"sec\">The numbers on the page</h2>\n<p>Rating 7.2 from 305 votes, listed for browser on desktop and mobile, portrait, released on 2 July 2026 and updated on 6 July 2026. The publisher does not name an engine for it, which is the one field on that panel left blank.</p>"
+ },
+ {
+  "slug": "ocean-crash",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>أما الفأرة فلم تُجرَّب، ولهذا تسجّل الصفحة الجهاز بالهاتف والجهاز اللوحي والتحكّم بالإصبع. والذي لا تقوله الصفحة أن السهمين الجانبيين أو زر التدوير يعملان، لأن ذلك لم يُثبت.</p>",
+  "new": "<p>أما الفأرة فلم تُجرَّب، ولهذا تسجّل الصفحة الجهاز بالهاتف والجهاز اللوحي والتحكّم بالإصبع. والذي لا تقوله الصفحة أن السهمين الجانبيين أو زر التدوير يعملان، لأن ذلك لم يُثبت.</p>\n<h2 class=\"sec\">أرقام الصفحة</h2>\n<p>تقييم 7.2 من 305 تصويتات، ومعروضة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 2 يوليو 2026 وتحدّثت في 6 يوليو 2026. ولا يسمّي الناشر محرّكًا لها، وهو الحقل الوحيد المتروك فارغًا في تلك اللوحة.</p>"
+ },
+ {
+  "slug": "ocean-crash",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>La souris n'a pas été essayée, donc le site indique téléphone et tablette et un contrôle au doigt. Ce que la page ne dit pas, c'est que les flèches latérales ou la rotation fonctionnent, parce que cela n'a pas été prouvé.</p>",
+  "new": "<p>La souris n'a pas été essayée, donc le site indique téléphone et tablette et un contrôle au doigt. Ce que la page ne dit pas, c'est que les flèches latérales ou la rotation fonctionnent, parce que cela n'a pas été prouvé.</p>\n<h2 class=\"sec\">Les chiffres de la page</h2>\n<p>Note de 7,2 sur 305 votes, proposé pour navigateur sur ordinateur et mobile, en portrait, sorti le 2 juillet 2026 et mis à jour le 6 juillet 2026. L'éditeur ne nomme aucun moteur, et c'est le seul champ laissé vide sur ce panneau.</p>"
+ },
+ {
+  "slug": "toss-ammo",
+  "lang": "en",
+  "kind": "replace",
+  "old": "<p>Rating 9.2 from 106 votes, built in HTML5 and JavaScript, browser on desktop, mobile and tablet, landscape and portrait, released on 16 October 2026 and updated the same day. A nine from just over a hundred votes is a strong first reading for a supply game, and the same-day update suggests the launch build is still the only build.</p>",
+  "new": "<p>Rating 9.2 from 106 votes, built in HTML5 and JavaScript, browser on desktop, mobile and tablet, landscape and portrait, released on 16 October 2026 and updated the same day. A nine from just over a hundred votes is a strong first reading for a supply game, and the same-day update suggests the launch build is still the only build.</p>\n<h2 class=\"sec\">What the description does not say</h2>\n<p>It gives no ammo count, no number of throws, no lives, no score and no difficulty setting, and it never says what happens if a lane is left unsupplied for long enough. It names scouts, shields and radio formations as the enemies and stops there, so the page describes those three and claims no others.</p>"
+ },
+ {
+  "slug": "toss-ammo",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "<p>تقييم 9.2 من 106 تصويتاً، والمحرك HTML5 وجافاسكربت، ولعبة متصفح على الحاسوب والهاتف والجهاز اللوحي، بالوضعين الأفقي والطولي، صدرت في 16 أكتوبر 2026 وتحدّثت في اليوم نفسه. وتسعة من مئة تصويت قراءة أولى قوية للعبة إمداد، والتحديث في اليوم نفسه يوحي بأن نسخة الإطلاق هي النسخة الوحيدة حتى الآن.</p>",
+  "new": "<p>تقييم 9.2 من 106 تصويتاً، والمحرك HTML5 وجافاسكربت، ولعبة متصفح على الحاسوب والهاتف والجهاز اللوحي، بالوضعين الأفقي والطولي، صدرت في 16 أكتوبر 2026 وتحدّثت في اليوم نفسه. وتسعة من مئة تصويت قراءة أولى قوية للعبة إمداد، والتحديث في اليوم نفسه يوحي بأن نسخة الإطلاق هي النسخة الوحيدة حتى الآن.</p>\n<h2 class=\"sec\">ما لا يقوله الوصف</h2>\n<p>لا يذكر عدد الطلقات ولا عدد الرميات ولا أرواحًا ولا نقاطًا ولا اختيار صعوبة، ولا يقول ما يحدث إن بقي مسار بلا تموين وقتًا كافيًا. ويسمّي الكشّافين والدروع وتشكيلات اللاسلكي أعداءً ثم يقف، فالصفحة تصف هؤلاء الثلاثة ولا تدّعي غيرهم.</p>"
+ },
+ {
+  "slug": "toss-ammo",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "<p>Note de 9,2 sur 106 votes, réalisé en HTML5 et JavaScript, dans le navigateur sur ordinateur, mobile et tablette, en paysage et en portrait, sorti le 16 octobre 2026 et mis à jour le jour même. Un neuf sur un peu plus de cent votes est une première lecture solide pour un jeu d'approvisionnement, et la mise à jour du jour même suggère que la version de lancement est encore la seule.</p>",
+  "new": "<p>Note de 9,2 sur 106 votes, réalisé en HTML5 et JavaScript, dans le navigateur sur ordinateur, mobile et tablette, en paysage et en portrait, sorti le 16 octobre 2026 et mis à jour le jour même. Un neuf sur un peu plus de cent votes est une première lecture solide pour un jeu d'approvisionnement, et la mise à jour du jour même suggère que la version de lancement est encore la seule.</p>\n<h2 class=\"sec\">Ce que la description ne dit pas</h2>\n<p>Elle ne donne ni nombre de munitions, ni nombre de lancers, ni vies, ni score, ni réglage de difficulté, et elle ne dit jamais ce qui arrive si une voie reste sans ravitaillement assez longtemps. Elle nomme les éclaireurs, les boucliers et les formations radio comme ennemis et s'arrête là : la page décrit ces trois-là et n'en affirme aucun autre.</p>"
+ }
+]

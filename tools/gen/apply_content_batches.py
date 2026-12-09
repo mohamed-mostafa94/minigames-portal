@@ -49,6 +49,9 @@ MANIFEST = [
     "inventory_1.json",
     "inventory_2.json",
     "openings.json",
+    "edge_twenty.json",
+    "edge_margin_2.json",
+    "kept_followups_3.json",
 ] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json", "32_own_build_copy_fixes.json", "34_relive_remaining_six.json", "35_mad_racing_hill_climb_ar.json", "36_arabic_junk_and_short.json", "37_ar_junk_collapse.json", "38_faq_batch1.json", "39_faq_batch2.json", "40_copy_boost_tiny_tomb.json", "41_copy_drunken_guilty.json", "42_copy_galactic_strike.json", "43_copy_injection_mini_pull.json", "44_copy_chasing_evil_parmesan.json"]
 
 
@@ -455,6 +458,13 @@ def main():
                 s, n = apply_plain(s, r["old"], "")
             ok = r["old"] not in s
         else:
+            # An append row carries the paragraph it appends to, so its new text contains its
+            # old text. "Old is gone" cannot tell that row apart from an unapplied one, and the
+            # second build appended the section a second time. Presence of the new text is the
+            # statement that this row has landed, so it is tested first.
+            if r["new"] and r["new"] in s:
+                already += 1
+                continue
             s, n = apply_plain(s, r["old"], r["new"])
             ok = (r["new"] in s) if r["new"] else (r["old"] not in s)
             if not ok and r["new"]:
