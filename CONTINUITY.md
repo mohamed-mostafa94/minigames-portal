@@ -349,3 +349,45 @@ The rule: when you report that something did or did not change, name the file th
 what its state is, not the page that renders it. A page is evidence of one page. The set lives in
 the allowance file, the batch files, the string tables, the version directory. If a reference
 points at an older version of a thing, the thing is not shipped, however finished it looks on disk.
+
+## Infrastructure: the Cloudflare cache rule for the engine (9 Dec)
+
+Recorded so it can be undone cleanly. Zone boxgames.online, account
+fe283904279170c4406de508cc52767f, rules at
+https://dash.cloudflare.com/fe283904279170c4406de508cc52767f/boxgames.online/caching/rules
+
+- Name "Engine brotli: wasm and pck", order 1, status Active. It is the only cache
+  rule on the zone, and the zone had no cache rule of any kind before it.
+- Expression:
+  (starts_with(http.request.uri.path, "/shared/") and ends_with(http.request.uri.path, ".wasm.br"))
+  or (starts_with(http.request.uri.path, "/play/") and ends_with(http.request.uri.path, ".pck.br"))
+- Action: Eligible for cache, Edge TTL "Ignore cache-control header and use this TTL",
+  one year (31536000 seconds).
+- Undo: set it to inactive or delete it. Nothing else on the zone depends on it and
+  there is no earlier rule to restore.
+- Why: /shared/index.wasm.br is 7,889,576 bytes on the wire and /play/index.pck.br is
+  184,667, and every engine game start pulled both from the origin.
+- Effect, measured on plain URLs with no cache-buster: /shared/index.wasm.br MISS, MISS,
+  HIT age 8; /play/index.pck.br MISS, HIT age 7, HIT age 14.
+
+## Wasm optimisation: tried and closed (9 Dec)
+
+Do not reopen this without new evidence.
+
+- /shared/index.wasm.br is 39,514,754 bytes unpacked and 7,889,576 bytes on the wire.
+  Sections: code 34,491,939; data 4,718,874; element 223,799; function 71,942; type
+  5,690; import 2,321; export 105; custom sections 0 bytes. The engine build already
+  drops names and debug info, so there is nothing left to strip.
+- wasm-opt -O1 on the unpacked module produced 39,540,582 bytes, which is 25,828 bytes
+  larger than the input.
+- wasm-opt -Oz did not finish inside a 110-second window on the 39.5 MB module and was
+  killed. By instruction it was not retried with a longer window.
+- Conclusion: wasm-opt has no win here. The cache rule above is the whole fix for engine
+  load time, and the three engine games share one wasm and one pck.
+
+## Castle proto: drums.html removed (9 Dec)
+
+The sound pack carried a dev page, proto/battle/drums.html: 574 bytes, it imported
+./sound.js and exposed window.__drums.render(sec), which renders a drum WAV offline.
+Nothing in the pack linked to it, so it was reachable only by typing the URL. Removed in
+commit bb1d31fa3f; the served path now returns 404.
