@@ -1,6 +1,7 @@
 (function(){
   var stage=document.getElementById('stage'); if(!stage) return;
   var frame=document.getElementById('gameFrame'), poster=document.getElementById('poster'),
+    everStarted=false,
       closeBtn=document.getElementById('closeBtn'),
       isTouch=window.matchMedia('(pointer: coarse)').matches, started=false;
   // blankT: the timer that blanks the frame after a close. lastStart: the one-tap guard.
@@ -241,7 +242,9 @@
       blankT=setTimeout(function(){ blankT=0; try { frame.src='about:blank'; } catch(err3){} }, 30);
     } } catch(err){}
     started=false; paintLabel();
-    if(poster){ poster.hidden=false; }
+    // the cover is a one-time gate: once the provider's player has started, it never returns.
+    // closing after that reloads the page, which is the only honest way back to a clean cover.
+    if(poster){ if(everStarted){ poster.hidden=true; } else { poster.hidden=false; } }
     if(typeof window.__playScrollY==='number'){ (function(y){ [0,60,200,420].forEach(function(t){ setTimeout(function(){ window.scrollTo(0,y); }, t); }); })(window.__playScrollY); window.__playScrollY=undefined; }
   }
   function layoutFrame(){
@@ -377,7 +380,10 @@
     var t=e.target;
     while(t && t!==document){ if(t.id==='poster'){ startOnce(); return; } t=t.parentNode; }
   }, true);
-  closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{ stopPlayMode(); }catch(err){} });
+  closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{
+    // once the game has started the cover is gone for good: closing returns to a clean page
+    if(everStarted){ location.reload(); return; }
+    stopPlayMode(); }catch(err){} });
 })();
 
 
