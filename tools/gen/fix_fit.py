@@ -30,7 +30,7 @@ CSS = (
 
 changed = []
 for p in sorted(pathlib.Path(".").rglob("*.html")):
-    if ".git" in p.parts:
+    if ".git" in p.parts or p.parts[0] == "proto":
         continue
     s = p.read_text(encoding="utf-8")
     if MARK in s:
@@ -43,5 +43,5 @@ for p in sorted(pathlib.Path(".").rglob("*.html")):
 
 print("patched", len(changed), "files")
 left = [str(p) for p in pathlib.Path(".").rglob("*.html")
-        if ".git" not in p.parts and MARK not in p.read_text(encoding="utf-8")]
+        if ".git" not in p.parts and p.parts[0] != "proto" and MARK not in p.read_text(encoding="utf-8")]
 print("missing marker after run:", len(left))

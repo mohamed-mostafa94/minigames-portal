@@ -72,7 +72,7 @@ BLOCK = re.compile(r'<style data-fx="playerctl">.*?</style>', re.S)
 
 def html_files():
     out = subprocess.run(["git", "ls-files", "*.html"], capture_output=True, text=True, check=True).stdout
-    return [f for f in out.split() if not f.startswith(("tools/", "tmpcopy/", "node_modules/"))]
+    return [f for f in out.split() if not f.startswith(("tools/", "tmpcopy/", "node_modules/", "proto/"))]
 
 
 def patch(path):
