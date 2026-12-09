@@ -153,7 +153,11 @@ a{color:inherit;text-decoration:none}
 .b2-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 12px;box-sizing:border-box;max-width:100%;
  border-bottom:1px solid var(--line);position:sticky;top:50px;background:var(--bg);z-index:8;
 }
-.b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 46px),rgba(0,0,0,0) 100%)}
+.b2-chipwrap{position:relative}
+.b2-chipwrap::after{content:'';position:absolute;top:0;bottom:0;inset-inline-end:0;width:44px;pointer-events:none;opacity:0;z-index:9;transition:opacity .15s;background:linear-gradient(to right,rgba(26,16,58,0),rgba(26,16,58,.97))}
+.b2-chipwrap[data-more="1"]::after{opacity:1}
+[dir=rtl] .b2-chipwrap::after{background:linear-gradient(to left,rgba(26,16,58,0),rgba(26,16,58,.97))}
+.b2-chips[data-more="1"]{}
 [dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 46px),rgba(0,0,0,0) 100%)}
 .b2-chips::-webkit-scrollbar{display:none}
 .b2-ch{flex:0 0 auto;height:28px;display:flex;align-items:center;gap:6px;padding:0 7px;border:1px solid var(--line);
@@ -519,7 +523,7 @@ def chips(lang, active):
     for k in SHOWN:
         order_.append((k, LABEL[k][lang], COUNTS[k], "/category/%s/" % k if lang == "en" else "/%s/category/%s/" % (lang, k)))
     order_.append(("pc", PC_LABEL[lang], len(PC_GAMES), pc_href(lang)))
-    return '<div class="b2-chips">%s</div>' % "".join(
+    return '<div class="b2-chipwrap"><div class="b2-chips">%s</div></div>' % "".join(
         '<a class="b2-ch%s" href="%s"><span>%s</span><b>%d</b></a>' % (" on" if k == active else "", h, nm, n)
         for k, nm, n, h in order_)
 
@@ -625,7 +629,7 @@ def read_cat_src(lang, cat):
 NOINDEX = os.environ.get("B2_NOINDEX") == "1"
 
 
-CHIPS_JS = '<script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();(function(){var h=0,p=location.pathname;for(var i=0;i<p.length;i++)h=(h*31+p.charCodeAt(i))|0;document.body.className+=" bg"+(((h%4)+4)%4+1)})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("srcset");i.removeAttribute("sizes");i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>'
+CHIPS_JS = '<script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0");var w=e.parentNode;if(w&&w.className==="b2-chipwrap")w.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();(function(){var h=0,p=location.pathname;for(var i=0;i<p.length;i++)h=(h*31+p.charCodeAt(i))|0;document.body.className+=" bg"+(((h%4)+4)%4+1)})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("srcset");i.removeAttribute("sizes");i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>'
 
 
 TAB_ICONS = [('<span class="ic">🏠</span>', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.7v11h12.8v-11"/></svg>'),
