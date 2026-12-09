@@ -29,7 +29,8 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_gm import control_state, state_note, needs_text, INFO_CSS, PLAYREQ_CSS  # noqa: E402
+from build_gm import (control_state, state_note, needs_text, INFO_CSS, PLAYREQ_CSS,  # noqa: E402
+                      GATE_CSS, GATE_JS)
 
 LANGS = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
 NOTE_RE = re.compile(r'\s*<span class="ctl-note[^"]*">[^<]*</span>')
@@ -38,6 +39,12 @@ NOTE_RE = re.compile(r'\s*<span class="ctl-note[^"]*">[^<]*</span>')
 # above the Play circle. Same treatment as the badge: strip ours, then write what the
 # allowance earns.
 REQ_RE = re.compile(r'\s*<span class="play-req">[^<]*</span>')
+# The phone gate: a span with the requirement inside it, a stylesheet rule that hides the
+# poster's play circle and turns the poster itself inert below 820px, and a script that sets
+# aria-disabled on it. All three belong to a blocked game and to nothing else. When a game's
+# state changes they have to come off together, or a phone keeps an unpressable poster and a
+# message about a keyboard it does not need.
+GATE_RE = re.compile(r'\s*<span class="gate">[\s\S]{0,600}?</span></span>')
 # The badge's own style block, marked the way every other page fixer marks its own, so a
 # changed rule replaces the old one instead of stacking beside it.
 MARK = 'data-fx="badges"'
@@ -58,6 +65,8 @@ def main():
             before = p.read_text(encoding="utf-8")
             s = NOTE_RE.sub("", STYLE_RE.sub("", REQ_RE.sub("", before)))
             st = control_state(slug)
+            if st != "blocked":
+                s = GATE_RE.sub("", s).replace(GATE_CSS, "").replace(GATE_JS, "").replace(PLAYREQ_CSS, "")
             note = state_note(slug, lang)
             if st == "blocked":
                 if '<span class="play-circle">' not in s:

@@ -45,7 +45,7 @@ MANIFEST = [
     "inventory_1.json",
     "inventory_2.json",
     "openings.json",
-] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json"]
+] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json"]
 
 
 def rows():
@@ -88,8 +88,8 @@ def rows():
     out = norm
     last = {}
     for i, r in enumerate(out):
-        last[(r.get("slug"), r.get("lang"), r.get("block"))] = i
-    return [r for i, r in enumerate(out) if last[(r.get("slug"), r.get("lang"), r.get("block"))] == i]
+        last[(r.get("slug"), r.get("lang"), r.get("block"), r.get("old"))] = i
+    return [r for i, r in enumerate(out) if last[(r.get("slug"), r.get("lang"), r.get("block"), r.get("old"))] == i]
 
 
 def apply_answer(s, q, new):

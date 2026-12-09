@@ -1,0 +1,194 @@
+[
+ {
+  "slug": "boost-balloon",
+  "lang": "en",
+  "block": "spec",
+  "old_text": "Browser – desktop with a keyboard",
+  "new_text": "Browser – desktop and mobile",
+  "note": "platform line"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "en",
+  "block": "spec",
+  "old_text": "<b>Controls</b><span>Hold Space to boost</span>",
+  "new_text": "<b>Controls</b><span>Hold Space, or tap and hold on a phone</span>",
+  "note": "controls cell"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "en",
+  "block": "spec",
+  "old_text": "<div class=\"ctrl\"><span>👆</span><span>Hold Space to boost</span></div>",
+  "new_text": "<div class=\"ctrl\"><span>⌨️</span><span>Hold Space or Enter to boost; P pauses and R restarts</span></div>\n      <div class=\"ctrl\"><span>👆</span><span>On a phone, tap and hold anywhere to boost, and let go to fall</span></div>",
+  "note": "controls list"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "en",
+  "block": "article",
+  "old_text": "Keyboard only, on a desktop: hold Space. It is a landscape game that fills a wide screen, and it is free in the browser with no install and no account.",
+  "new_text": "On a desktop you hold Space or Enter to boost and let go to fall, with P to pause and R to restart; on a phone you tap and hold anywhere and let go to fall. It is a portrait game on a phone and fills a wide screen on a desktop, and it is free in the browser with no install and no account.",
+  "note": "article control and orientation"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "en",
+  "block": "faq",
+  "old_text": "<details><summary>What is the control?</summary><p>Hold Space to boost. That is the whole control set the game gives you.</p></details>",
+  "new_text": "<details><summary>What is the control?</summary><p>Hold Space or Enter on a desktop. On a phone, tap and hold anywhere to boost and let go to fall, and the publisher lists a Retry and a Pause button for restarting and pausing.</p></details>",
+  "note": "faq control answer"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "en",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"Hold Space to boost. That is the whole control set the game gives you.\"",
+  "new_text": "\"text\": \"Hold Space or Enter on a desktop. On a phone, tap and hold anywhere to boost and let go to fall, and the publisher lists a Retry and a Pause button for restarting and pausing.\"",
+  "note": "faq control answer (markup)"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "en",
+  "block": "faq",
+  "old_text": "<details><summary>Can I play it on a phone?</summary><p>No. It is built for a keyboard on a desktop.</p></details>",
+  "new_text": "<details><summary>Can I play it on a phone?</summary><p>Yes. The publisher lists it for desktop and mobile: hold Space or Enter on a desktop, tap and hold on a phone, and it is a portrait game there.</p></details>",
+  "note": "faq phone answer"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "en",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"No. It is built for a keyboard on a desktop.\"",
+  "new_text": "\"text\": \"Yes. The publisher lists it for desktop and mobile: hold Space or Enter on a desktop, tap and hold on a phone, and it is a portrait game there.\"",
+  "note": "faq phone answer (markup)"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "ar",
+  "block": "spec",
+  "old_text": "المتصفّح – حاسوب بلوحة مفاتيح",
+  "new_text": "المتصفّح – حاسوب وهاتف",
+  "note": "platform line"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "ar",
+  "block": "spec",
+  "old_text": "<b>التحكّم</b><span>استمر بالضغط على المسافة للاندفاع</span>",
+  "new_text": "<b>التحكّم</b><span>المسافة، أو لمسة مطوّلة على الهاتف</span>",
+  "note": "controls cell"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "ar",
+  "block": "spec",
+  "old_text": "<div class=\"ctrl\"><span>👆</span><span>استمر بالضغط على المسافة للاندفاع</span></div>",
+  "new_text": "<div class=\"ctrl\"><span>⌨️</span><span>استمر بالضغط على المسافة أو Enter للاندفاع، وP للإيقاف وR لإعادة اللعب</span></div>\n      <div class=\"ctrl\"><span>👆</span><span>على الهاتف المس أي مكان مطوّلاً للاندفاع، وارفع إصبعك لتهبط</span></div>",
+  "note": "controls list"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "ar",
+  "block": "article",
+  "old_text": "لوحة مفاتيح فقط على حاسوب: استمر بالضغط على المسافة. اللعبة أفقية وتملأ شاشة عريضة، وهي مجانية في المتصفح بلا تثبيت ولا حساب.",
+  "new_text": "على الحاسوب تستمر بالضغط على المسافة أو Enter للاندفاع وترفع لتهبط، وP للإيقاف وR لإعادة اللعب. وعلى الهاتف تلمس أي مكان مطوّلاً ثم ترفع إصبعك. اللعبة بإطار طولي على الهاتف وتملأ شاشة عريضة على الحاسوب، وهي مجانية في المتصفح بلا تثبيت ولا حساب.",
+  "note": "article control and orientation"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "ar",
+  "block": "faq",
+  "old_text": "<details><summary>ما التحكم؟</summary><p>استمر بالضغط على المسافة للاندفاع. هذا كل ما تعطيه اللعبة من تحكم.</p></details>",
+  "new_text": "<details><summary>ما التحكم؟</summary><p>على الحاسوب استمر بالضغط على المسافة أو Enter. وعلى الهاتف المس أي مكان مطوّلاً للاندفاع وارفع إصبعك لتهبط، ولدى اللعبة زر إعادة وزر إيقاف.</p></details>",
+  "note": "faq control answer"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "ar",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"استمر بالضغط على المسافة للاندفاع. هذا كل ما تعطيه اللعبة من تحكم.\"",
+  "new_text": "\"text\": \"على الحاسوب استمر بالضغط على المسافة أو Enter. وعلى الهاتف المس أي مكان مطوّلاً للاندفاع وارفع إصبعك لتهبط، ولدى اللعبة زر إعادة وزر إيقاف.\"",
+  "note": "faq control answer (markup)"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "ar",
+  "block": "faq",
+  "old_text": "<details><summary>هل تعمل على الهاتف؟</summary><p>لا. مصممة للوحة مفاتيح على حاسوب.</p></details>",
+  "new_text": "<details><summary>هل تعمل على الهاتف؟</summary><p>نعم. يذكرها الناشر للحاسوب والهاتف: مسافة أو Enter على الحاسوب، ولمس مطوّل على الهاتف، وهي بإطار طولي هناك.</p></details>",
+  "note": "faq phone answer"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "ar",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"لا. مصممة للوحة مفاتيح على حاسوب.\"",
+  "new_text": "\"text\": \"نعم. يذكرها الناشر للحاسوب والهاتف: مسافة أو Enter على الحاسوب، ولمس مطوّل على الهاتف، وهي بإطار طولي هناك.\"",
+  "note": "faq phone answer (markup)"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "fr",
+  "block": "spec",
+  "old_text": "Navigateur – ordinateur avec clavier",
+  "new_text": "Navigateur – ordinateur et mobile",
+  "note": "platform line"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "fr",
+  "block": "spec",
+  "old_text": "<b>Commandes</b><span>Maintenez Espace pour accélérer</span>",
+  "new_text": "<b>Commandes</b><span>Espace, ou un appui maintenu sur téléphone</span>",
+  "note": "controls cell"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "fr",
+  "block": "spec",
+  "old_text": "<div class=\"ctrl\"><span>👆</span><span>Maintenez Espace pour accélérer</span></div>",
+  "new_text": "<div class=\"ctrl\"><span>⌨️</span><span>Maintenez Espace ou Entrée pour accélérer, P pour la pause, R pour rejouer</span></div>\n      <div class=\"ctrl\"><span>👆</span><span>Sur téléphone, maintenez le doigt n'importe où pour monter, relâchez pour descendre</span></div>",
+  "note": "controls list"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "fr",
+  "block": "article",
+  "old_text": "Clavier uniquement, sur ordinateur : maintenez Espace. Le jeu est horizontal, remplit un écran large, et se joue gratuitement dans le navigateur, sans installation ni compte.",
+  "new_text": "Sur ordinateur, maintenez Espace ou Entrée pour monter et relâchez pour descendre, avec P pour la pause et R pour rejouer. Sur téléphone, maintenez le doigt n'importe où et relâchez pour descendre. Le jeu est en portrait sur téléphone et remplit un écran large sur ordinateur, et il se joue gratuitement dans le navigateur, sans installation ni compte.",
+  "note": "article control and orientation"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "fr",
+  "block": "faq",
+  "old_text": "<details><summary>Quel est le contrôle ?</summary><p>Maintenez Espace pour accélérer. C'est tout ce que le jeu propose.</p></details>",
+  "new_text": "<details><summary>Quel est le contrôle ?</summary><p>Maintenez Espace ou Entrée sur ordinateur. Sur téléphone, maintenez le doigt n'importe où pour monter et relâchez pour descendre, avec un bouton Rejouer et un bouton Pause.</p></details>",
+  "note": "faq control answer"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "fr",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"Maintenez Espace pour accélérer. C'est tout ce que le jeu propose.\"",
+  "new_text": "\"text\": \"Maintenez Espace ou Entrée sur ordinateur. Sur téléphone, maintenez le doigt n'importe où pour monter et relâchez pour descendre, avec un bouton Rejouer et un bouton Pause.\"",
+  "note": "faq control answer (markup)"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "fr",
+  "block": "faq",
+  "old_text": "<details><summary>Sur téléphone ?</summary><p>Non. Il est prévu pour un clavier sur ordinateur.</p></details>",
+  "new_text": "<details><summary>Sur téléphone ?</summary><p>Oui. L'éditeur le donne pour ordinateur et mobile : Espace ou Entrée sur ordinateur, un appui maintenu sur téléphone, et un jeu en portrait sur téléphone.</p></details>",
+  "note": "faq phone answer"
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "fr",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"Non. Il est prévu pour un clavier sur ordinateur.\"",
+  "new_text": "\"text\": \"Oui. L'éditeur le donne pour ordinateur et mobile : Espace ou Entrée sur ordinateur, un appui maintenu sur téléphone, et un jeu en portrait sur téléphone.\"",
+  "note": "faq phone answer (markup)"
+ }
+]

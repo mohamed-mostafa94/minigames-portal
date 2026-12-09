@@ -1,0 +1,186 @@
+[
+ {
+  "slug": "dodge-the-bull",
+  "lang": "fr",
+  "block": "article",
+  "old_text": "Le jeu est horizontal, remplit un écran large",
+  "new_text": "Le jeu est en portrait sur téléphone et remplit un écran large sur ordinateur",
+  "note": "orientation claim"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "fr",
+  "block": "spec",
+  "old_text": "<b>Commandes</b><span>Les flèches déplacent d'un pas</span>",
+  "new_text": "<b>Commandes</b><span>Les flèches, ou un appui sur téléphone</span>",
+  "note": "controls cell"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "fr",
+  "block": "spec",
+  "old_text": "<b>Plateforme</b><span>Navigateur – ordinateur avec clavier</span>",
+  "new_text": "<b>Plateforme</b><span>Navigateur – ordinateur et mobile</span>",
+  "note": "platform line"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "ar",
+  "block": "spec",
+  "old_text": "<b>التحكّم</b><span>الأسهم تحرّك خطوة واحدة</span>",
+  "new_text": "<b>التحكّم</b><span>الأسهم، أو لمسة على الهاتف</span>",
+  "note": "controls cell"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "ar",
+  "block": "spec",
+  "old_text": "<b>الجهاز</b><span>المتصفّح – حاسوب بلوحة مفاتيح</span>",
+  "new_text": "<b>الجهاز</b><span>المتصفّح – حاسوب وهاتف</span>",
+  "note": "platform line"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "en",
+  "block": "spec",
+  "old_text": "<b>Controls</b><span>Arrow keys move one step</span>",
+  "new_text": "<b>Controls</b><span>Arrow keys, or a tap on a phone</span>",
+  "note": "controls cell"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "en",
+  "block": "spec",
+  "old_text": "Browser – desktop with a keyboard",
+  "new_text": "Browser – desktop and mobile",
+  "note": "platform line"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "en",
+  "block": "spec",
+  "old_text": "<div class=\"ctrl\"><span>⌨️</span><span>Arrow keys move one step</span></div>",
+  "new_text": "<div class=\"ctrl\"><span>⌨️</span><span>Arrow keys move one step; P pauses and M mutes</span></div>\n      <div class=\"ctrl\"><span>👆</span><span>On a phone, tap inside the ring and the clown steps toward that spot</span></div>",
+  "note": "controls list"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "en",
+  "block": "article",
+  "old_text": "Keyboard only, on a desktop: the arrow keys move one step.",
+  "new_text": "On a desktop the arrow keys move one step, with P to pause and M to mute; on a phone you tap inside the ring and the clown steps toward your finger.",
+  "note": "article control sentence"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "en",
+  "block": "article",
+  "old_text": "It is a landscape game that fills a wide screen",
+  "new_text": "It is a portrait game on a phone and fills a wide screen on a desktop",
+  "note": "orientation claim"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "en",
+  "block": "faq",
+  "old_text": "<details><summary>What are the controls?</summary><p>The arrow keys, one step per press.</p></details>",
+  "new_text": "<details><summary>What are the controls?</summary><p>On a desktop the arrow keys step once per press, with P for pause and M for mute. On a phone you tap inside the ring and the clown steps toward that spot.</p></details>",
+  "note": "What are the controls?"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "en",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"The arrow keys, one step per press.\"",
+  "new_text": "\"text\": \"On a desktop the arrow keys step once per press, with P for pause and M for mute. On a phone you tap inside the ring and the clown steps toward that spot.\"",
+  "note": "What are the controls? (markup)"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "en",
+  "block": "faq",
+  "old_text": "<details><summary>Can I play it on a phone?</summary><p>No. It is built for a keyboard on a desktop.</p></details>",
+  "new_text": "<details><summary>Can I play it on a phone?</summary><p>Yes. The publisher lists it for desktop and mobile: taps inside the ring on a phone, arrow keys on a desktop, and it is a portrait game on a phone.</p></details>",
+  "note": "Can I play it on a phone?"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "en",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"No. It is built for a keyboard on a desktop.\"",
+  "new_text": "\"text\": \"Yes. The publisher lists it for desktop and mobile: taps inside the ring on a phone, arrow keys on a desktop, and it is a portrait game on a phone.\"",
+  "note": "Can I play it on a phone? (markup)"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "ar",
+  "block": "faq",
+  "old_text": "<details><summary>ما التحكم؟</summary><p>الأسهم، خطوة واحدة لكل ضغطة.</p></details>",
+  "new_text": "<details><summary>ما التحكم؟</summary><p>على الحاسوب تحرّك الأسهم خطوة واحدة لكل ضغطة، وP للإيقاف المؤقت وM لكتم الصوت. وعلى الهاتف تلمس داخل الحلبة فيخطو المهرّج نحو موضع اللمس.</p></details>",
+  "note": "ما التحكم؟"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "ar",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"الأسهم، خطوة واحدة لكل ضغطة.\"",
+  "new_text": "\"text\": \"على الحاسوب تحرّك الأسهم خطوة واحدة لكل ضغطة، وP للإيقاف المؤقت وM لكتم الصوت. وعلى الهاتف تلمس داخل الحلبة فيخطو المهرّج نحو موضع اللمس.\"",
+  "note": "ما التحكم؟ (markup)"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "ar",
+  "block": "faq",
+  "old_text": "<details><summary>هل تعمل على الهاتف؟</summary><p>لا. مصممة للوحة مفاتيح على حاسوب.</p></details>",
+  "new_text": "<details><summary>هل تعمل على الهاتف؟</summary><p>نعم. يذكرها الناشر للحاسوب والهاتف: لمس داخل الحلبة على الهاتف، وأسهم على الحاسوب، وهي لعبة بإطار طولي على الهاتف.</p></details>",
+  "note": "هل تعمل على الهاتف؟"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "ar",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"لا. مصممة للوحة مفاتيح على حاسوب.\"",
+  "new_text": "\"text\": \"نعم. يذكرها الناشر للحاسوب والهاتف: لمس داخل الحلبة على الهاتف، وأسهم على الحاسوب، وهي لعبة بإطار طولي على الهاتف.\"",
+  "note": "هل تعمل على الهاتف؟ (markup)"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "fr",
+  "block": "article",
+  "old_text": "Clavier uniquement, sur ordinateur : les flèches déplacent d'un pas.",
+  "new_text": "Sur ordinateur, les flèches déplacent d'un pas, avec P pour mettre en pause et M pour couper le son. Sur téléphone, on touche dans l'arène et le clown avance vers ce point.",
+  "note": "article control sentence"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "fr",
+  "block": "faq",
+  "old_text": "<details><summary>Quels sont les contrôles ?</summary><p>Les flèches, un pas par appui.</p></details>",
+  "new_text": "<details><summary>Quels sont les contrôles ?</summary><p>Sur ordinateur, les flèches déplacent d'un pas par appui, avec P pour la pause et M pour le son. Sur téléphone, on touche dans l'arène et le clown avance vers ce point.</p></details>",
+  "note": "Quels sont les contrôles ?"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "fr",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"Les flèches, un pas par appui.\"",
+  "new_text": "\"text\": \"Sur ordinateur, les flèches déplacent d'un pas par appui, avec P pour la pause et M pour le son. Sur téléphone, on touche dans l'arène et le clown avance vers ce point.\"",
+  "note": "Quels sont les contrôles ? (markup)"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "fr",
+  "block": "faq",
+  "old_text": "<details><summary>Sur téléphone ?</summary><p>Non. Il est prévu pour un clavier sur ordinateur.</p></details>",
+  "new_text": "<details><summary>Sur téléphone ?</summary><p>Oui. L'éditeur le donne pour ordinateur et mobile : des appuis dans l'arène sur téléphone, les flèches sur ordinateur, et un jeu en portrait sur téléphone.</p></details>",
+  "note": "Sur téléphone ?"
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "fr",
+  "block": "faq-markup",
+  "old_text": "\"text\": \"Non. Il est prévu pour un clavier sur ordinateur.\"",
+  "new_text": "\"text\": \"Oui. L'éditeur le donne pour ordinateur et mobile : des appuis dans l'arène sur téléphone, les flèches sur ordinateur, et un jeu en portrait sur téléphone.\"",
+  "note": "Sur téléphone ? (markup)"
+ }
+]
