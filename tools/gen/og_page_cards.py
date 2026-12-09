@@ -52,7 +52,12 @@ def main():
         for lang in LANGS:
             p = path_of(kind, slug, lang)
             card = CARDS / ("%s-%s-%s.jpg" % (kind or "page", slug, lang))
-            if not p.exists() or not card.exists():
+            if not p.exists():
+                # No page to point at: /fr/games-like/ is answered by a redirect to the
+                # English hub, so there is no French page and no French card to make.
+                # Missing pages in general are check_language_parity's business, not this step's.
+                continue
+            if not card.exists():
                 bad.append((str(p.relative_to(ROOT)), card.name))
                 continue
             s = p.read_text(encoding="utf-8")

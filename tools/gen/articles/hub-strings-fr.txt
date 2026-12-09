@@ -1,0 +1,13 @@
+# French strings for the /games-like/ hub page.
+# Same order as the en and ar sets; labels carry the fr prefix the way the others carry en and ar.
+# {brand} stays a placeholder and appears once, in fr.disclaimer.
+# The disclaimer uses "avec {brand}" rather than "à {brand}" so a name carrying its own article, such as Les Sims, drops in without needing a contraction.
+
+fr.hub.title	Jeux comme les plus connus : alternatives gratuites dans le navigateur
+fr.hub.h1	Des jeux comme les plus connus
+fr.hub.desc	Les jeux les plus connus coûtent de l'argent ou demandent une installation. Ces pages rassemblent les jeux gratuits dans le navigateur qui s'en approchent le plus, et disent clairement ce qui manque à chacun d'eux.
+fr.hub.intro	Une recherche sur un jeu connu se termine le plus souvent par la même envie : l'avoir tout de suite, dans un onglet. Chaque page ci-dessous prend un jeu connu, liste les jeux de navigateur qui s'en approchent le plus et énonce les différences au lieu de les cacher. Aucun d'eux n'est le jeu nommé dans son titre, et nous n'avons aucun lien avec ces jeux ni avec leurs propriétaires.
+fr.hub.heading	Les pages
+fr.hub.nav_label	Jeux comme les plus connus
+fr.disclaimer	Nous n'avons aucun lien d'affiliation avec {brand}, ni avec ses propriétaires. Nous n'hébergeons pas le jeu : ce que nous listons ici, ce sont d'autres jeux qui se jouent dans un navigateur.
+fr.faq_heading	Questions fréquentes
