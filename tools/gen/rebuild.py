@@ -151,6 +151,10 @@ STEPS = [
     "check_embeds.py",
     # Colours and the theme choice go on last: b2 copies each page from its own shell in the
     # tree, so a page rebuilt today still carries yesterday's palette until this runs.
+    # Our rotate cue is a pre-play hint: the rule that re-showed it during play, on top of the
+    # publisher's own rotate message, is off. It sits here because it edits the CSS already
+    # baked into the committed game pages, and themeify is the last step that rewrites pages.
+    "fix_turn_cue.py",
     "themeify.py",
     # The colour control belongs in the footer, by the owner's decision: the header
     # keeps the wordmark, the languages and the search.
