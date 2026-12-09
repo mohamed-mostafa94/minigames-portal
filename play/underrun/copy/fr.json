@@ -1,0 +1,130 @@
+{
+ "slug": "underrun",
+ "lang": "fr",
+ "page_path": "/fr/game/underrun/",
+ "embed_path": "/play/underrun/index.html",
+ "meta_title": "UNDERRUN - Jouez au shooter de couloirs dans votre navigateur, gratuitement",
+ "h1": "UNDERRUN",
+ "tagline": "UNDERRUN en ligne – un shooter sombre dans les couloirs d'un ordinateur, gratuit dans votre navigateur",
+ "category": "Arcade",
+ "summary": "Un shooter vu de dessus dans un système informatique qui tombe en panne. Nettoyez les couloirs, relancez les systèmes hors ligne, recommencez.",
+ "facts": [
+  {
+   "label": "Catégorie",
+   "value": "Arcade"
+  },
+  {
+   "label": "Contrôles",
+   "value": "Clavier et souris"
+  },
+  {
+   "label": "Plateforme",
+   "value": "Navigateur sur ordinateur"
+  },
+  {
+   "label": "Prix",
+   "value": "Entièrement gratuit"
+  },
+  {
+   "label": "Parties",
+   "value": "Courtes, relance immédiate"
+  }
+ ],
+ "controls": [
+  {
+   "icon": "⌨",
+   "text": "Les flèches, ou W A S D, pour se déplacer"
+  },
+  {
+   "icon": "🖱",
+   "text": "Déplacez la souris pour viser et maintenez le bouton gauche pour tirer"
+  }
+ ],
+ "headings": {
+  "controls": "Contrôles",
+  "what_it_is": "Ce que c'est",
+  "how_it_plays": "Comment ça se joue",
+  "what_makes_it_good": "Ce qui le rend bon",
+  "how_to_do_well": "Comment bien jouer",
+  "who_it_suits": "Pour qui c'est",
+  "how_to_play": "Comment jouer",
+  "desktop": "Sur ordinateur",
+  "mobile": "Sur mobile",
+  "faq": "Questions fréquentes"
+ },
+ "sections": {
+  "what_it_is": [
+   "UNDERRUN est un shooter vu de dessus, situé dans un système informatique qui a commencé à lâcher. Vous êtes le processus envoyé pour le nettoyer : des salles et des couloirs, des programmes hostiles, et un terminal en haut de l'écran qui vous dit sans arrêt combien de systèmes sont encore hors ligne. Dominic Szablewski l'a créé pour le concours js13k de 2018, où tout le jeu doit tenir en treize kilo-octets, et il tient.",
+   "Cette contrainte décide de tout. Pas d'intro interminable ni de menu où se perdre : la page démarre comme une machine en panne, imprime quelques lignes, puis vous jette dans la première salle. Une partie dure quelques minutes, mourir ne coûte rien, et les niveaux sont générés, donc la suivante est une autre carte."
+  ],
+  "how_it_plays": [
+   "Vous voyez le niveau de dessus. Le personnage tire là où pointe la souris, et la caméra vous suit de salle en salle par des couloirs. Les programmes hostiles arrivent sur les côtés : de petites araignées qui foncent, des sentinelles qui ripostent, et des choses plus grosses qui encaissent plus d'une balle.",
+   "Dans chaque niveau, il faut trouver les systèmes hors ligne et les relancer. Le compteur en haut indique combien il en reste. La santé est une barre, et les bonus sont assez rares pour que chaque coup se sente.",
+   "Quand vous mourez, le niveau repart aussitôt. Rien à débloquer, rien à perdre, et c'est pour ça que le jeu marche comme une pause de cinq minutes plutôt que comme une campagne."
+  ],
+  "what_makes_it_good": [
+   "L'ambiance fait une grande partie du travail. L'écran est sombre, les ennemis brillent, et le terminal vous parle par phrases machines hachées. On lit ça comme un journal système avec un jeu accroché dessus.",
+   "La limite des treize kilo-octets le rend rapide aussi. Pas d'écran de chargement, rien à installer : tout arrive avec la page et démarre."
+  ],
+  "how_to_do_well": {
+   "points": [
+    "Ne restez pas immobile. S'arrêter dans un couloir, c'est finir la partie : les araignées arrivent des deux côtés et vous ne pouvez pas vous retourner assez vite.",
+    "Visez avant d'entrer dans une salle, pas après. Vous tirez là où est le pointeur, donc le garder sur la porte pendant l'approche fait gagner la demi-seconde qui compte.",
+    "Reculez dans les couloirs. Ce sont des points de passage étroits, et les ennemis y entrent un par un.",
+    "Regardez le compteur, pas une horloge. Il n'y a pas de chrono. La pression vient de la barre de vie et du nombre de systèmes encore hors ligne.",
+    "Tuez les petits d'abord. Une araignée qui vous atteint coûte de la vie et meurt en un tir."
+   ],
+   "closing": "Si vous tournez dans la même salle avec une barre de vie à moitié vide, sortez. Chaque niveau est généré, il y a donc presque toujours un autre chemin vers les systèmes que vous n'avez pas encore relancés."
+  },
+  "who_it_suits": [
+   "Pour qui aime les twin-stick shooters et n'a pas besoin d'une histoire. Les contrôles tiennent en deux gestes, les parties sont courtes, et la difficulté est honnête : on meurt parce que quelque chose vous a atteint, pas parce que le jeu a caché une information.",
+   "Ce n'est pas un jeu de téléphone. Il n'y a aucun contrôle tactile, il faut donc un ordinateur avec clavier et souris. Pour quelque chose qui se joue avec un doigt, le rayon puzzles est plus indiqué."
+  ],
+  "how_to_play": {
+   "desktop": [
+    "Déplacez-vous avec les flèches, ou avec W, A, S et D.",
+    "Pointez la souris là où vous voulez tirer et maintenez le bouton gauche.",
+    "Trouvez les systèmes hors ligne de chaque niveau et relancez-les. Le compteur en haut indique combien il en reste.",
+    "Quand vous mourez, le niveau repart tout seul."
+   ],
+   "mobile": [
+    "Ce jeu demande un clavier et une souris. Il ne tourne pas sur téléphone ni sur tablette."
+   ]
+  },
+  "faq": [
+   {
+    "q": "UNDERRUN est-il gratuit ?",
+    "a": "Oui. Il se joue dans le navigateur, sans installation, sans compte et sans paiement."
+   },
+   {
+    "q": "Combien de temps dure une partie ?",
+    "a": "Quelques minutes. Les niveaux sont générés, donc une partie qui se passe mal peut être relancée et se jouera autrement tout de suite."
+   },
+   {
+    "q": "Puis-je y jouer sur mon téléphone ?",
+    "a": "Non. Il n'y a pas de contrôles tactiles, il faut un clavier et une souris."
+   },
+   {
+    "q": "La progression est-elle sauvegardée ?",
+    "a": "Non. Chaque partie repart du premier niveau. Il n'y a pas de progression à perdre, c'est le principe."
+   }
+  ]
+ },
+ "screenshot": {
+  "src": "screenshot.png",
+  "caption": "Dans le couloir : programmes hostiles, bonus lumineux et un terminal qui compte les systèmes encore hors ligne.",
+  "alt": "Capture d'écran : UNDERRUN de Dominic Szablewski, licence MIT"
+ },
+ "credits_html": "<p class=\"game-credits\">UNDERRUN par <a href=\"https://phoboslab.org/\" rel=\"nofollow noopener\" target=\"_blank\">Dominic Szablewski</a>. Musique de <a href=\"https://no-fate.net/\" rel=\"nofollow noopener\" target=\"_blank\">Andreas Lösch</a>. Licence : <a href=\"https://github.com/phoboslab/underrun/blob/master/LICENSE.md\" rel=\"nofollow noopener\" target=\"_blank\">MIT</a>. <a href=\"https://github.com/phoboslab/underrun\" rel=\"nofollow noopener\" target=\"_blank\">Source</a>.</p>",
+ "credits_required_by_licence": false,
+ "related": [
+  {
+   "text": "Block Puzzle",
+   "href": "/fr/game/blocks/"
+  },
+  {
+   "text": "Minesweeper",
+   "href": "/fr/game/minesweeper/"
+  }
+ ]
+}

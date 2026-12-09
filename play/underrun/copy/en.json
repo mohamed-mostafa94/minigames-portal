@@ -1,0 +1,130 @@
+{
+ "slug": "underrun",
+ "lang": "en",
+ "page_path": "/game/underrun/",
+ "embed_path": "/play/underrun/index.html",
+ "meta_title": "UNDERRUN - Play the Sci-Fi Corridor Shooter Free in Your Browser",
+ "h1": "UNDERRUN",
+ "tagline": "UNDERRUN online – a dark corridor shooter you can play free in your browser",
+ "category": "Arcade",
+ "summary": "A top-down shooter inside a failing computer system. Clear the corridors, bring the offline systems back up, die, go again.",
+ "facts": [
+  {
+   "label": "Category",
+   "value": "Arcade"
+  },
+  {
+   "label": "Controls",
+   "value": "Keyboard and mouse"
+  },
+  {
+   "label": "Platform",
+   "value": "Desktop browser"
+  },
+  {
+   "label": "Price",
+   "value": "Completely free"
+  },
+  {
+   "label": "Runs",
+   "value": "Short, restart instantly"
+  }
+ ],
+ "controls": [
+  {
+   "icon": "⌨",
+   "text": "Arrow keys, or W A S D, to move"
+  },
+  {
+   "icon": "🖱",
+   "text": "Move the mouse to aim and hold the left button to fire"
+  }
+ ],
+ "headings": {
+  "controls": "Controls",
+  "what_it_is": "What UNDERRUN is",
+  "how_it_plays": "How it plays",
+  "what_makes_it_good": "What makes it good",
+  "how_to_do_well": "How to do well",
+  "who_it_suits": "Who it suits",
+  "how_to_play": "How to play",
+  "desktop": "On desktop",
+  "mobile": "On mobile",
+  "faq": "Frequently asked questions"
+ },
+ "sections": {
+  "what_it_is": [
+   "UNDERRUN is a top-down shooter set inside a computer system that has started to fail. You are the process sent in to clean it up: rooms and corridors, hostile programs, and a terminal at the top of the screen that keeps telling you how many systems are still offline. Dominic Szablewski made it for the 2018 js13k competition, where the whole game has to fit in thirteen kilobytes, and it does.",
+   "That limit shapes how it feels. There is no long intro and no menu to get lost in: the page boots like a broken machine, prints a few lines of text, and drops you into the first room. A run lasts a few minutes, dying costs nothing, and the levels are generated, so the next run is a different map."
+  ],
+  "how_it_plays": [
+   "You see the level from above. Your character fires wherever the mouse is pointing, and the camera follows you through rooms joined by corridors. Hostile programs come at you from the sides: small spiders that rush, sentries that shoot back, and larger things that take more than one hit.",
+   "The job in each level is to find the offline systems and bring them back up. The counter at the top of the screen shows how many are left. Health is a bar, and pickups are rare enough that you feel every hit.",
+   "When you die the level restarts on the spot. There is nothing to unlock and nothing to lose, which is why it works as a five minute break rather than a campaign."
+  ],
+  "what_makes_it_good": [
+   "The atmosphere does a lot of the work. The screen is dark, the enemies glow, and the terminal keeps talking to you in clipped machine sentences. It reads like a system log with a game attached.",
+   "The thirteen kilobyte limit also makes it fast. No loading screen, nothing to install: the whole thing arrives with the page and starts."
+  ],
+  "how_to_do_well": {
+   "points": [
+    "Keep moving. Standing still in a corridor is how a run ends: spiders close in from both sides and you cannot turn fast enough.",
+    "Aim before you enter a room, not after. You fire where the pointer is, so having it on the doorway as you approach saves the half second that matters.",
+    "Back out of rooms. Corridors are chokepoints, and enemies file into them one at a time.",
+    "Watch the counter, not a clock. There is no timer. The only pressure is the health bar and the number of systems still offline.",
+    "Kill the small ones first. A spider that reaches you costs health and dies in one shot."
+   ],
+   "closing": "If you find yourself circling the same room with the health bar half empty, leave it. Each level is generated, so there is usually another route to the systems you have not rebooted yet."
+  },
+  "who_it_suits": [
+   "It suits anyone who likes twin-stick shooters and does not need a story. The controls are two things, the runs are short, and the difficulty is honest: you die because something reached you, not because the game hid something.",
+   "It does not suit a phone. There are no touch controls at all, so this is one for a computer with a keyboard and a mouse. If you want something you can play with one finger, the puzzle shelf is the better place to look."
+  ],
+  "how_to_play": {
+   "desktop": [
+    "Move with the arrow keys, or with W, A, S and D.",
+    "Point the mouse where you want to shoot and hold the left button to fire.",
+    "Find the offline systems in each level and bring them back up. The counter at the top shows how many are left.",
+    "When you die, the level restarts by itself."
+   ],
+   "mobile": [
+    "This one needs a keyboard and a mouse. It does not run on a phone or a tablet."
+   ]
+  },
+  "faq": [
+   {
+    "q": "Is UNDERRUN free?",
+    "a": "Yes. It plays in the browser with nothing to install, no account and no payment."
+   },
+   {
+    "q": "How long is a run?",
+    "a": "A few minutes. Levels are generated, so a run that goes badly can be restarted and will play differently straight away."
+   },
+   {
+    "q": "Can I play it on my phone?",
+    "a": "No. It has no touch controls, so it needs a keyboard and a mouse."
+   },
+   {
+    "q": "Does it save my progress?",
+    "a": "No. Every run starts from the first level. There is no progress to lose, which is the point."
+   }
+  ]
+ },
+ "screenshot": {
+  "src": "screenshot.png",
+  "caption": "Inside the corridor: hostile programs, glowing pickups, and a terminal counting the systems still offline.",
+  "alt": "Screenshot: UNDERRUN by Dominic Szablewski, MIT licence"
+ },
+ "credits_html": "<p class=\"game-credits\">UNDERRUN by <a href=\"https://phoboslab.org/\" rel=\"nofollow noopener\" target=\"_blank\">Dominic Szablewski</a>. Music by <a href=\"https://no-fate.net/\" rel=\"nofollow noopener\" target=\"_blank\">Andreas Lösch</a>. Licence: <a href=\"https://github.com/phoboslab/underrun/blob/master/LICENSE.md\" rel=\"nofollow noopener\" target=\"_blank\">MIT</a>. <a href=\"https://github.com/phoboslab/underrun\" rel=\"nofollow noopener\" target=\"_blank\">Source</a>.</p>",
+ "credits_required_by_licence": false,
+ "related": [
+  {
+   "text": "Block Puzzle",
+   "href": "/game/blocks/"
+  },
+  {
+   "text": "Minesweeper",
+   "href": "/game/minesweeper/"
+  }
+ ]
+}

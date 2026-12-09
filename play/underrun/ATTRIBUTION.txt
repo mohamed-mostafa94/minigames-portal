@@ -1,0 +1,13 @@
+ATTRIBUTION - UNDERRUN
+
+PLAIN TEXT LINE (credits block, and the screenshot alt text basis)
+UNDERRUN by Dominic Szablewski. Music by Andreas Lösch (no-fate.net). MIT licence. Source: https://github.com/phoboslab/underrun
+
+HTML (ready to paste, one paragraph, class game-credits)
+<p class="game-credits">UNDERRUN by <a href="https://phoboslab.org/" rel="nofollow noopener" target="_blank">Dominic Szablewski</a>. Music by Andreas Lösch (<a href="https://no-fate.net/">no-fate.net</a>). Licence: <a href="https://github.com/phoboslab/underrun/blob/master/LICENSE.md" rel="nofollow noopener" target="_blank">MIT</a>. <a href="https://github.com/phoboslab/underrun" rel="nofollow noopener" target="_blank">Source</a>.</p>
+
+SCREENSHOT ALT TEXT
+Screenshot: UNDERRUN by Dominic Szablewski, MIT
+
+WHAT THIS LICENCE DEMANDS OF US
+MIT asks exactly one thing of us: the copyright notice and the permission notice travel with the copies we distribute. The LICENSE file in this bundle does that, and it is all the licence requires. A visible credit is our choice, not a condition, and we credit anyway because it is the right thing to do and because the same page shape carries a licence-mandated credit for one of the other games.

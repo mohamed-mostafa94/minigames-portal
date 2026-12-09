@@ -1,0 +1,131 @@
+{
+ "slug": "coil",
+ "lang": "fr",
+ "page_path": "/fr/game/coil/",
+ "embed_path": "/play/coil/index.html",
+ "meta_title": "Coil - Jouez au jeu de réflexes au trait lumineux, gratuitement",
+ "h1": "Coil",
+ "tagline": "Coil en ligne – un jeu de réflexes à une main, où votre trait est le piège",
+ "category": "Arcade",
+ "summary": "Pilotez un trait lumineux et refermez-le autour des orbes avant qu'elles explosent. Une main, souris ou doigt, manches courtes.",
+ "facts": [
+  {
+   "label": "Catégorie",
+   "value": "Arcade"
+  },
+  {
+   "label": "Contrôles",
+   "value": "Souris, ou un doigt sur écran tactile"
+  },
+  {
+   "label": "Plateforme",
+   "value": "Navigateur, ordinateur et tactile"
+  },
+  {
+   "label": "Prix",
+   "value": "Entièrement gratuit"
+  },
+  {
+   "label": "Manches",
+   "value": "Courtes, score remis à zéro"
+  }
+ ],
+ "controls": [
+  {
+   "icon": "🖱",
+   "text": "Déplacez la souris pour piloter le trait"
+  },
+  {
+   "icon": "👆",
+   "text": "Sur écran tactile, faites glisser un doigt pour piloter"
+  }
+ ],
+ "headings": {
+  "controls": "Contrôles",
+  "what_it_is": "Ce que c'est",
+  "how_it_plays": "Comment ça se joue",
+  "what_makes_it_good": "Ce qui le rend bon",
+  "how_to_do_well": "Comment bien jouer",
+  "who_it_suits": "Pour qui c'est",
+  "how_to_play": "Comment jouer",
+  "desktop": "Sur ordinateur",
+  "mobile": "Sur mobile",
+  "faq": "Questions fréquentes"
+ },
+ "sections": {
+  "what_it_is": [
+   "Coil est un jeu de réflexes bâti sur une seule idée : vous êtes une ligne. Où que vous alliez, le trait suit, et toute orbe que vous parvenez à enfermer dans une boucle est détruite. Les orbes ne vous attendent pas. Laissez-en une seule et elle explose, et la manche devient plus dure à partir de là.",
+   "Hakim El Hattab l'a créé comme expérience de navigateur, et ça y ressemble encore, au meilleur sens : un écran sombre, une ligne fine et lumineuse, et un fond qui se déforme autour du trait quand vous bougez."
+  ],
+  "how_it_plays": [
+   "Il n'y a qu'une commande : l'endroit où vous pointez. Le trait suit le pointeur et referme une boucle quand il se croise lui-même. Une orbe prise dans cette boucle meurt. En attraper deux ou trois dans la même boucle fait bondir le score bien plus que de les prendre une par une.",
+   "La barre d'énergie en haut est votre vie. Elle descend pendant la partie et ne se recharge pas toute seule, donc une manche est une course entre votre visée et l'énergie qui reste. À zéro, la manche est finie et le score reste.",
+   "Le score monte en continu tant que vous enfermez quelque chose, et le multiplicateur grandit à chaque orbe prise dans la même boucle : le jeu récompense une boucle audacieuse plutôt que vingt prudentes."
+  ],
+  "what_makes_it_good": [
+   "C'est l'un des rares jeux de navigateur qui n'a besoin d'aucune explication. Bougez le pointeur, regardez la ligne, compris en trois secondes. Tout le reste est de l'entraînement.",
+   "Sa sobriété le fait tenir. Un écran, une couleur, une idée, aucune amélioration et aucun menu. Cela veut aussi dire qu'il se charge instantanément et tourne sur presque tout."
+  ],
+  "how_to_do_well": {
+   "points": [
+    "Gardez des boucles courtes. Un cercle serré autour d'une orbe est plus sûr qu'un grand mouvement qui traverse l'écran en trois secondes.",
+    "Rassemblez plutôt que poursuivre. Les orbes qui dérivent près l'une de l'autre valent l'attente, et une boucle autour de deux vaut mieux que deux boucles autour d'une.",
+    "Restez loin des bords. Le trait ne peut pas sortir de l'aire de jeu, donc une boucle qui touche un mur est une boucle impossible à fermer.",
+    "Regardez la barre d'énergie, pas le score. Le score est un résultat, la barre d'énergie est la décision.",
+    "Quand deux orbes sont proches, prenez le risque. Le multiplicateur est la seule façon de faire monter le score vite."
+   ],
+   "closing": "Si une manche part mal, fermez-la tôt au lieu de la défendre. Le score repart à zéro à chaque essai, et l'énergie que vous ne dépensez pas dans une manche perdue sert à une meilleure."
+  },
+  "who_it_suits": [
+   "Pour qui a deux minutes et une main libre. C'est une bonne pause de bureau et un bon premier jeu de navigateur pour quelqu'un qui n'y joue pas, parce qu'il n'y a rien à apprendre sinon où pointer.",
+   "Ce n'est pas pour qui cherche de la profondeur ou de la progression. Un seul mode, rien à débloquer, et le score est la seule chose qui change d'une manche à l'autre."
+  ],
+  "how_to_play": {
+   "desktop": [
+    "Cliquez sur Start Game.",
+    "Déplacez la souris pour piloter le trait.",
+    "Refermez le trait autour des orbes pour les détruire. Deux orbes ou plus dans une boucle rapportent beaucoup plus.",
+    "Surveillez la barre d'énergie en haut. Quand elle se vide, la manche est finie."
+   ],
+   "mobile": [
+    "Le jeu lit directement le tactile sur le canvas, donc un doigt fonctionne comme la souris.",
+    "L'aire de jeu a une largeur fixe : un téléphone tenu à l'horizontale lui convient mieux."
+   ]
+  },
+  "faq": [
+   {
+    "q": "Coil est-il gratuit ?",
+    "a": "Oui. Il tourne dans le navigateur, sans installation ni compte."
+   },
+   {
+    "q": "Comment marquer des points ?",
+    "a": "Refermez le trait en boucle autour d'une orbe. Plusieurs orbes dans la même boucle multiplient le score."
+   },
+   {
+    "q": "Pourquoi ma manche s'est-elle arrêtée ?",
+    "a": "La barre d'énergie en haut s'est vidée. Elle descend pendant la partie et ne se recharge pas."
+   },
+   {
+    "q": "Est-ce que ça marche sur téléphone ?",
+    "a": "Le canvas accepte le tactile, donc un doigt pilote le trait. Un téléphone à l'horizontale convient mieux à l'aire de jeu."
+   }
+  ]
+ },
+ "screenshot": {
+  "src": "screenshot.png",
+  "caption": "Le trait se referme autour de deux orbes : le multiplicateur grimpe pendant que la barre d'énergie descend.",
+  "alt": "Capture d'écran : Coil de Hakim El Hattab, licence MIT"
+ },
+ "credits_html": "<p class=\"game-credits\">Coil par <a href=\"https://hakim.se/\" rel=\"nofollow noopener\" target=\"_blank\">Hakim El Hattab</a>. Licence : <a href=\"https://github.com/leereilly/Coil/blob/master/LICENSE\" rel=\"nofollow noopener\" target=\"_blank\">MIT</a>. <a href=\"https://github.com/leereilly/Coil\" rel=\"nofollow noopener\" target=\"_blank\">Source</a>.</p>",
+ "credits_required_by_licence": false,
+ "related": [
+  {
+   "text": "Block Puzzle",
+   "href": "/fr/game/blocks/"
+  },
+  {
+   "text": "Minesweeper",
+   "href": "/fr/game/minesweeper/"
+  }
+ ]
+}

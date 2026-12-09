@@ -1,0 +1,134 @@
+{
+ "slug": "sorades",
+ "lang": "en",
+ "page_path": "/game/sorades/",
+ "embed_path": "/play/sorades/index.html",
+ "meta_title": "Starship SORADES 13K - Play the Free Space Shooter in Your Browser",
+ "h1": "Starship SORADES 13K",
+ "tagline": "Starship SORADES 13K online – a vertical space shooter in thirteen kilobytes",
+ "category": "Arcade",
+ "summary": "A vertical space shooter: thirteen waves, one small ship, arrow keys and the X key. Built for js13kGames in 2012.",
+ "facts": [
+  {
+   "label": "Category",
+   "value": "Arcade"
+  },
+  {
+   "label": "Controls",
+   "value": "Keyboard: arrow keys and X"
+  },
+  {
+   "label": "Platform",
+   "value": "Desktop browser"
+  },
+  {
+   "label": "Price",
+   "value": "Completely free"
+  },
+  {
+   "label": "Length",
+   "value": "Thirteen waves"
+  }
+ ],
+ "controls": [
+  {
+   "icon": "⌨",
+   "text": "The arrow keys steer the ship"
+  },
+  {
+   "icon": "✕",
+   "text": "X fires"
+  },
+  {
+   "icon": "⛶",
+   "text": "F switches to full screen"
+  }
+ ],
+ "headings": {
+  "controls": "Controls",
+  "what_it_is": "What Starship SORADES 13K is",
+  "how_it_plays": "How it plays",
+  "what_makes_it_good": "What makes it good",
+  "how_to_do_well": "How to do well",
+  "who_it_suits": "Who it suits",
+  "how_to_play": "How to play",
+  "desktop": "On desktop",
+  "mobile": "On mobile",
+  "faq": "Frequently asked questions"
+ },
+ "sections": {
+  "what_it_is": [
+   "Starship SORADES 13K is a vertical scrolling shooter: your ship at the bottom, waves of enemies coming down, and a score at the end of it. The author describes it as a scrolling shooter in the vein of Raptor: Call of the Shadows and Warning Forever, and asks whether you can survive thirteen waves.",
+   "Thiemo Mättig made it for the first js13kGames competition in 2012, where the whole game has to fit in thirteen kilobytes. Every ship, bullet and explosion you see is drawn by code rather than loaded as a picture, which is why the whole thing arrives in a fraction of a second."
+  ],
+  "how_it_plays": [
+   "The ship moves with the arrow keys and fires with X. There is no auto-fire and no second weapon to manage: hold the key and keep the ship where the bullets are not.",
+   "The game runs in waves. Each wave sends more and faster enemies, and clearing one brings the next. Between them you get a moment to breathe and to pick up what the last wave dropped.",
+   "One hit costs you, and the screen fills up quickly, so the game is about position more than reflexes: where you are on the screen decides how much time you have to react."
+  ],
+  "what_makes_it_good": [
+   "It does one thing and does it properly. No upgrade screen, no story, no menu beyond the title: the ship appears, the first wave starts, and you are playing within a second of the page loading.",
+   "The thirteen kilobyte limit is visible in the best way. Everything is simple vector shapes on a dark grid, and that plainness is why it is still readable at speed, when the screen is full of bullets."
+  ],
+  "how_to_do_well": {
+   "points": [
+    "Sit low and to one side. The middle of the screen is where most of the fire converges, and the bottom edge gives you the most time to see what is coming.",
+    "Keep firing. There is no penalty for holding X, and a wave cleared early is a wave that stops shooting at you.",
+    "Move in small steps. Long sweeps across the screen take you through the places you were avoiding.",
+    "Learn the wave order. The same waves come in the same order, so the second attempt is easier than the first.",
+    "Use full screen. F gives you a bigger play area, and at this speed the extra pixels matter."
+   ],
+   "closing": "If a wave keeps killing you, stop trying to dodge everything and find the one corner where the fire is thinnest. In this kind of shooter, a safe position beats a fast reaction every time."
+  },
+  "who_it_suits": [
+   "It suits anyone who grew up with arcade shooters, and anyone who wants to see what a game can be when it is squeezed into thirteen kilobytes. A round is short enough to fit between two other things.",
+   "It needs a keyboard. There are no touch controls, so it is a desktop game, and the ship is small enough on a phone screen that it would not work even with them."
+  ],
+  "how_to_play": {
+   "desktop": [
+    "Steer with the arrow keys.",
+    "Hold X to fire.",
+    "Press F for full screen. The play area is bigger and the bullets are easier to read.",
+    "Survive thirteen waves."
+   ],
+   "mobile": [
+    "This one needs a keyboard. It does not run on a phone or a tablet."
+   ]
+  },
+  "faq": [
+   {
+    "q": "Is Starship SORADES 13K free?",
+    "a": "Yes. It plays in the browser with nothing to install, no account and no payment."
+   },
+   {
+    "q": "How long is a game?",
+    "a": "Thirteen waves. A good run is a few minutes; a bad one is much shorter."
+   },
+   {
+    "q": "Why is it called 13K?",
+    "a": "Because the whole game, graphics and sound included, fits in thirteen kilobytes. It was made for the js13kGames competition in 2012."
+   },
+   {
+    "q": "Can I play it on my phone?",
+    "a": "No. It needs a keyboard for the arrow keys and the fire button."
+   }
+  ]
+ },
+ "screenshot": {
+  "src": "screenshot.png",
+  "caption": "Wave one: the ship on the grid, and the credit strip the licence requires under the canvas.",
+  "alt": "Screenshot: Starship SORADES 13K by Thiemo Mättig, CC BY-SA 3.0 DE"
+ },
+ "credits_html": "<p class=\"game-credits\">Starship SORADES 13K by <a href=\"https://maettig.com/\" rel=\"nofollow noopener\" target=\"_blank\">Thiemo Mättig</a>. Sound effects by <a href=\"http://www.sven-gramatke.de/\" rel=\"nofollow noopener\" target=\"_blank\">Sven Gramatke</a>. Licence: <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/\" rel=\"nofollow noopener\" target=\"_blank\">CC BY-SA 3.0 DE</a>. <a href=\"https://github.com/maettig/starship-sorades-13k\" rel=\"nofollow noopener\" target=\"_blank\">Source</a>.</p>",
+ "credits_required_by_licence": true,
+ "related": [
+  {
+   "text": "Block Puzzle",
+   "href": "/game/blocks/"
+  },
+  {
+   "text": "Minesweeper",
+   "href": "/game/minesweeper/"
+  }
+ ]
+}

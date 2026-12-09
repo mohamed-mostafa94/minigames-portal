@@ -1,0 +1,134 @@
+{
+ "slug": "sorades",
+ "lang": "fr",
+ "page_path": "/fr/game/sorades/",
+ "embed_path": "/play/sorades/index.html",
+ "meta_title": "Starship SORADES 13K - Jouez au shoot'em up spatial gratuitement",
+ "h1": "Starship SORADES 13K",
+ "tagline": "Starship SORADES 13K en ligne – un shoot'em up vertical en treize kilo-octets",
+ "category": "Arcade",
+ "summary": "Un shoot'em up vertical : treize vagues, un petit vaisseau, les flèches et la touche X. Créé pour js13kGames en 2012.",
+ "facts": [
+  {
+   "label": "Catégorie",
+   "value": "Arcade"
+  },
+  {
+   "label": "Contrôles",
+   "value": "Clavier : flèches et X"
+  },
+  {
+   "label": "Plateforme",
+   "value": "Navigateur sur ordinateur"
+  },
+  {
+   "label": "Prix",
+   "value": "Entièrement gratuit"
+  },
+  {
+   "label": "Durée",
+   "value": "Treize vagues"
+  }
+ ],
+ "controls": [
+  {
+   "icon": "⌨",
+   "text": "Les flèches pilotent le vaisseau"
+  },
+  {
+   "icon": "✕",
+   "text": "X tire"
+  },
+  {
+   "icon": "⛶",
+   "text": "F passe en plein écran"
+  }
+ ],
+ "headings": {
+  "controls": "Contrôles",
+  "what_it_is": "Ce que c'est",
+  "how_it_plays": "Comment ça se joue",
+  "what_makes_it_good": "Ce qui le rend bon",
+  "how_to_do_well": "Comment bien jouer",
+  "who_it_suits": "Pour qui c'est",
+  "how_to_play": "Comment jouer",
+  "desktop": "Sur ordinateur",
+  "mobile": "Sur mobile",
+  "faq": "Questions fréquentes"
+ },
+ "sections": {
+  "what_it_is": [
+   "Starship SORADES 13K est un shoot'em up vertical : votre vaisseau en bas, des vagues d'ennemis qui descendent, et un score au bout. Son auteur le décrit comme un shoot'em up dans l'esprit de Raptor: Call of the Shadows et de Warning Forever, et demande si vous survivez à treize vagues.",
+   "Thiemo Mättig l'a créé pour la première édition de js13kGames en 2012, où tout le jeu doit tenir en treize kilo-octets. Chaque vaisseau, balle et explosion est dessiné par le code et non chargé comme une image, et c'est pourquoi tout arrive en une fraction de seconde."
+  ],
+  "how_it_plays": [
+   "Le vaisseau se déplace avec les flèches et tire avec X. Pas de tir automatique, pas de deuxième arme à gérer : gardez la touche enfoncée et gardez le vaisseau là où les balles ne sont pas.",
+   "Le jeu avance par vagues. Chacune envoie des ennemis plus nombreux et plus rapides, et la fin de l'une amène la suivante. Entre les deux, un instant pour respirer et récupérer ce que la vague a laissé.",
+   "Un seul coup se paie, et l'écran se remplit vite : le jeu tient donc à la position plus qu'aux réflexes. L'endroit où vous êtes décide du temps dont vous disposez pour réagir."
+  ],
+  "what_makes_it_good": [
+   "Il fait une chose et la fait bien. Pas d'écran d'amélioration, pas d'histoire, pas de menu après le titre : le vaisseau apparaît, la première vague démarre, et vous jouez une seconde après le chargement de la page.",
+   "La limite des treize kilo-octets se voit de la meilleure façon. Tout est en formes vectorielles simples sur une grille sombre, et cette sobriété est ce qui le garde lisible à toute vitesse, quand l'écran est plein de balles."
+  ],
+  "how_to_do_well": {
+   "points": [
+    "Restez bas et sur un côté. Le centre de l'écran est là où convergent la plupart des tirs, et le bord inférieur vous donne le plus de temps pour voir venir.",
+    "Tirez sans arrêt. Maintenir X ne coûte rien, et une vague terminée tôt est une vague qui cesse de tirer sur vous.",
+    "Déplacez-vous par petits pas. Les grands mouvements d'un bord à l'autre vous font traverser les endroits que vous évitiez.",
+    "Apprenez l'ordre des vagues. Elles reviennent dans le même ordre, donc la deuxième tentative est plus facile que la première.",
+    "Passez en plein écran. F donne une aire de jeu plus grande, et à cette vitesse les pixels en plus comptent."
+   ],
+   "closing": "Si une vague vous tue à chaque fois, arrêtez d'essayer d'esquiver et cherchez le seul coin où les tirs sont les plus rares. Dans ce genre de jeu, une position sûre bat un réflexe rapide à tous les coups."
+  },
+  "who_it_suits": [
+   "Pour qui a grandi avec les shoot'em up d'arcade, et pour qui veut voir ce qu'un jeu peut être quand on le comprime en treize kilo-octets. Une partie est assez courte pour tenir entre deux autres choses.",
+   "Il faut un clavier. Il n'y a pas de contrôles tactiles, c'est donc un jeu d'ordinateur, et le vaisseau serait de toute façon trop petit sur un écran de téléphone."
+  ],
+  "how_to_play": {
+   "desktop": [
+    "Pilotez avec les flèches.",
+    "Maintenez X pour tirer.",
+    "Appuyez sur F pour le plein écran. L'aire de jeu est plus grande et les balles plus lisibles.",
+    "Survivez à treize vagues."
+   ],
+   "mobile": [
+    "Ce jeu demande un clavier. Il ne tourne pas sur téléphone ni sur tablette."
+   ]
+  },
+  "faq": [
+   {
+    "q": "Starship SORADES 13K est-il gratuit ?",
+    "a": "Oui. Il se joue dans le navigateur, sans installation, sans compte et sans paiement."
+   },
+   {
+    "q": "Combien de temps dure une partie ?",
+    "a": "Treize vagues. Une bonne partie prend quelques minutes, une mauvaise beaucoup moins."
+   },
+   {
+    "q": "Pourquoi 13K dans le titre ?",
+    "a": "Parce que tout le jeu, graphismes et sons compris, tient en treize kilo-octets. Il a été fait pour le concours js13kGames de 2012."
+   },
+   {
+    "q": "Puis-je y jouer sur mon téléphone ?",
+    "a": "Non. Il faut un clavier pour les flèches et la touche de tir."
+   }
+  ]
+ },
+ "screenshot": {
+  "src": "screenshot.png",
+  "caption": "Première vague : le vaisseau sur la grille, et la ligne de crédits que la licence impose sous le canvas.",
+  "alt": "Capture d'écran : Starship SORADES 13K de Thiemo Mättig, licence CC BY-SA 3.0 DE"
+ },
+ "credits_html": "<p class=\"game-credits\">Starship SORADES 13K par <a href=\"https://maettig.com/\" rel=\"nofollow noopener\" target=\"_blank\">Thiemo Mättig</a>. Effets sonores de <a href=\"http://www.sven-gramatke.de/\" rel=\"nofollow noopener\" target=\"_blank\">Sven Gramatke</a>. Licence : <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/\" rel=\"nofollow noopener\" target=\"_blank\">CC BY-SA 3.0 DE</a>. <a href=\"https://github.com/maettig/starship-sorades-13k\" rel=\"nofollow noopener\" target=\"_blank\">Source</a>.</p>",
+ "credits_required_by_licence": true,
+ "related": [
+  {
+   "text": "Block Puzzle",
+   "href": "/fr/game/blocks/"
+  },
+  {
+   "text": "Minesweeper",
+   "href": "/fr/game/minesweeper/"
+  }
+ ]
+}

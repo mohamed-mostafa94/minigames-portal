@@ -1,0 +1,20 @@
+ATTRIBUTION - Starship SORADES 13K
+
+PLAIN TEXT LINE (credits block, and the screenshot alt text basis)
+Starship SORADES 13K by Thiemo Mättig. Sound effects by Sven Gramatke. Licensed CC BY-SA 3.0 DE. Source: https://github.com/maettig/starship-sorades-13k
+
+HTML (ready to paste, one paragraph, class game-credits)
+<p class="game-credits">Starship SORADES 13K by <a href="https://maettig.com/" rel="nofollow noopener" target="_blank">Thiemo Mättig</a>. Sound effects by <a href="http://www.sven-gramatke.de/">Sven Gramatke</a>. Licence: <a href="https://creativecommons.org/licenses/by-sa/3.0/de/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0 DE</a>. <a href="https://github.com/maettig/starship-sorades-13k" rel="nofollow noopener" target="_blank">Source</a>.</p>
+
+SCREENSHOT ALT TEXT
+Screenshot: Starship SORADES 13K by Thiemo Mättig, CC BY-SA 3.0 DE
+
+WHAT THIS LICENCE DEMANDS OF US
+This is the only one of the four whose licence asks anything of us on a page we control.
+1. Attribution: name the original author, the title of the work and the licence, with a link to the licence, at least as prominent as the other credits on the page. That is the credits block in this bundle, one per language.
+2. The licence text or its URI travels with every copy. The LICENSE file does that and the page links the deed.
+3. No DRM and no extra terms on the game files. We add none.
+4. No wording that implies the author endorses our site. The credit is worded neutrally.
+Share-alike does not reach our page or our site. Under CC BY-SA 3.0 a Collection is the work included in its entirety and unmodified alongside other separate works, and section 4(a) says the licence applies to the work as incorporated but does not make the collection subject to the licence. This bundle is unmodified, so the obligation stops at the game files.
+The one place the licence follows an image rather than a page: our page screenshot and the tile are reproductions of the game, so the credit goes in the image alt text as well as the credits line.
+If this game is ever renamed, it becomes an Adaptation instead of a Collection, and then the renamed files have to be released under the same licence and the change has to be marked. That is why the name is not being changed.

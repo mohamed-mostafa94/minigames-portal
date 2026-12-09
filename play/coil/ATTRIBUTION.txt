@@ -1,0 +1,13 @@
+ATTRIBUTION - Coil
+
+PLAIN TEXT LINE (credits block, and the screenshot alt text basis)
+Coil by Hakim El Hattab. MIT licence. Source: https://github.com/leereilly/Coil
+
+HTML (ready to paste, one paragraph, class game-credits)
+<p class="game-credits">Coil by <a href="https://hakim.se/" rel="nofollow noopener" target="_blank">Hakim El Hattab</a>. Licence: <a href="https://github.com/leereilly/Coil/blob/master/LICENSE" rel="nofollow noopener" target="_blank">MIT</a>. <a href="https://github.com/leereilly/Coil" rel="nofollow noopener" target="_blank">Source</a>.</p>
+
+SCREENSHOT ALT TEXT
+Screenshot: Coil by Hakim El Hattab, MIT
+
+WHAT THIS LICENCE DEMANDS OF US
+MIT asks exactly one thing of us: the copyright notice and the permission notice travel with the copies we distribute. The LICENSE file in this bundle does that, and it is all the licence requires. A visible credit is our choice, not a condition.
