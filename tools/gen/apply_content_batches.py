@@ -74,7 +74,10 @@ def rows():
             r = dict(r)
             r["old"] = r.pop("old_text", r.get("old", ""))
             r["new"] = r.pop("new_text", r.get("new", ""))
-            r["kind"] = "answer" if (r.get("block") or "").lower() in ("faq", "answer") else "replace"
+            # these rows carry whole block markup in old_text and new_text, so they are plain
+            # replacements even where the block sits in the FAQ: apply_answer takes a question
+            # string, not a paragraph, and routing them there loses every one of them.
+            r["kind"] = "replace"
         norm.append(r)
     out = norm
     last = {}
