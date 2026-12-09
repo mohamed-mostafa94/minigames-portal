@@ -63,6 +63,9 @@ STEPS = [
     "build_static.py",
     "fix_lang_links.py",
     "add_live_slugs.py",
+    # The owner's keyword rows: title, h1 and the phrase the opening paragraph carries,
+    # on the twelve listing pages. Runs after every other fixer so nothing rewrites it.
+    "fix_kw_rows.py",
     "guard_cards.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,

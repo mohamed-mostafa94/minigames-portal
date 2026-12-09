@@ -1,0 +1,86 @@
+[
+ {
+  "path": "index.html",
+  "title": "Free Online Games to Play in Your Browser | Box Games",
+  "h1": "Free online games you can play right in your browser",
+  "intro_class": "b2-intro",
+  "intro_text": "Box Games is a portal of free browser games: nothing to download, no account, no payment. A game opens in the page you are already on, so it is one tap away on a phone, a tablet or a computer. The shelves cover action, arcade, puzzle, racing, shooting, strategy and sports, boxing included, in English, Arabic and French. Each game has its own page with the controls, how to play, a few tips and a screenshot from inside the game."
+ },
+ {
+  "path": "games/index.html",
+  "title": "Free Browser Games: the Full List | Box Games",
+  "h1": "Every free browser game in one list",
+  "intro_class": "b2-sub",
+  "intro_text": "Every game in one place: pick one and start instantly. These are games without download, free and with no account, from quick arcade runs to puzzles that take an evening, and each one opens in the page you are already on."
+ },
+ {
+  "path": "category/arcade/index.html",
+  "title": "Free Arcade Games Online, No Download | Box Games",
+  "h1": "Free arcade games to play in your browser",
+  "intro_class": "b2-catprose",
+  "intro_text": "The arcade shelf holds the fast ones: runners, racers, sports games, online arenas and shooters, all playable with no download and no install. Each game page says what a game needs before you press play."
+ },
+ {
+  "path": "category/puzzle/index.html",
+  "title": "Free Puzzle and Brain Games Online | Box Games",
+  "h1": "Free puzzle and brain games to play in your browser",
+  "intro_class": "b2-catprose",
+  "intro_text": "This shelf is where the brain games and the puzzle games sit side by side: number and block puzzles, physics puzzles, sort-and-pour boards, and a few board classics such as checkers and tic-tac-toe. They reward looking before tapping rather than a fast hand."
+ },
+ {
+  "path": "ar/index.html",
+  "title": "ألعاب أونلاين مجانية بدون تحميل | بوكس جيمز",
+  "h1": "العب أونلاين مجانًا: ألعاب بدون تحميل في المتصفح",
+  "intro_class": "b2-intro",
+  "intro_text": "العاب متصفح مجانية في بوكس جيمز: بدون تحميل، وبدون حساب، وبدون دفع. اللعبة تفتح في الصفحة التي أنت فيها، فتصل إلى اللعب بلمسة واحدة على الهاتف أو الجهاز اللوحي أو الكمبيوتر. الأقسام تغطي الأكشن والأركيد والألغاز والسباقات والتصويب والاستراتيجية والرياضة ومنها الملاكمة، بالعربية والإنجليزية والفرنسية. ولكل لعبة صفحتها الخاصة بالتحكم وطريقة اللعب وبعض النصائح وصورة من داخل اللعبة."
+ },
+ {
+  "path": "ar/games/index.html",
+  "title": "كل الألعاب المجانية: أركيد وألغاز | بوكس جيمز",
+  "h1": "كل الألعاب",
+  "intro_class": "b2-sub",
+  "intro_text": "جميع ألعابنا في مكان واحد: العاب متصفح بدون تحميل، اختر لعبة وابدأ فوراً، مجاناً وبدون تثبيت أو حساب. من جولات الأركيد السريعة إلى ألغاز تأخذ ليلتك، وكل لعبة تفتح في الصفحة التي أنت فيها."
+ },
+ {
+  "path": "ar/category/arcade/index.html",
+  "title": "ألعاب أكشن وسيارات مجانية أونلاين | بوكس جيمز",
+  "h1": "ألعاب أكشن مجانية تلعبها من المتصفح",
+  "intro_class": "b2-catprose",
+  "intro_text": "رف الأركيد يحمل السريع: ألعاب الجري وألعاب سيارات والرياضة وساحات الأونلاين وألعاب التصويب، وكل صفحة لعبة تقول ما تحتاجه اللعبة قبل الضغط على زر اللعب."
+ },
+ {
+  "path": "ar/category/puzzle/index.html",
+  "title": "ألعاب ذكاء وألغاز مجانية أونلاين | بوكس جيمز",
+  "h1": "ألعاب ذكاء مجانية تلعبها من المتصفح",
+  "intro_class": "b2-catprose",
+  "intro_text": "هذا الرف هو الجانب الذهني من البوابة: ألعاب ذكاء، وألغاز الأرقام والمكعبات، وألغاز فيزيائية، ولوحات فرز وسكب، وقليل من ألعاب اللوح الكلاسيكية مثل الداما وإكس أو. ويكافئ النظر قبل الضغط لا سرعة اليد."
+ },
+ {
+  "path": "fr/index.html",
+  "title": "Jeux en ligne gratuits, sans installation | Box Games",
+  "h1": "Jeux en ligne gratuits, jouables dans ton navigateur",
+  "intro_class": "b2-intro",
+  "intro_text": "Box Games est un portail de jeux sans téléchargement, jouables directement dans le navigateur : pas de compte, pas de paiement. Le jeu s'ouvre dans la page où tu es déjà, donc il est à un tap sur un téléphone, une tablette ou un ordinateur. Les rayons couvrent l'action, l'arcade, la réflexion, la course, le tir, la stratégie et le sport, boxe comprise, en français, en arabe et en anglais. Chaque jeu a sa page avec les commandes, les règles, quelques astuces et une capture d'écran du jeu."
+ },
+ {
+  "path": "fr/games/index.html",
+  "title": "Tous les jeux gratuits du site | Box Games",
+  "h1": "Tous les jeux, sur une seule page",
+  "intro_class": "b2-sub",
+  "intro_text": "Tous nos jeux au même endroit : des jeux sans téléchargement, gratuits et sans compte. Choisis-en un et joue tout de suite, de la partie d'arcade rapide au casse-tête qui prend la soirée, et chaque jeu s'ouvre dans la page où tu es."
+ },
+ {
+  "path": "fr/category/arcade/index.html",
+  "title": "Jeux de course et de sport gratuits | Box Games",
+  "h1": "Jeux de course et de sport, jouables dans ton navigateur",
+  "intro_class": "b2-catprose",
+  "intro_text": "Cette étagère tient les jeux rapides : courses, sports, arènes en ligne et jeux de tir, et chaque page de jeu indique ce qu'il faut avant de lancer la partie."
+ },
+ {
+  "path": "fr/category/puzzle/index.html",
+  "title": "Jeux de réflexion gratuits en ligne | Box Games",
+  "h1": "Jeux de réflexion gratuits, jouables dans ton navigateur",
+  "intro_class": "b2-catprose",
+  "intro_text": "Cette étagère est le versant réflexion du portail : jeux de réflexion, jeux de puzzle, casse-têtes physiques, plateaux à trier et à verser, et quelques classiques comme les dames et le morpion. Ils récompensent le fait de regarder avant de toucher, pas la vitesse de la main."
+ }
+]
