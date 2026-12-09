@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head><!--BOXGUARD--><script>if(!/[?&]g=/.test(location.search)){location.replace("/games/");}</script>
 <meta charset="utf-8">
-<meta name="build" content="054490c6058f22a51bf076b0451c010c6a2a18f5">
+<meta name="build" content="44e05e7e2222378e2f2364b186525533dc13d840">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>بوكس جيمز</title>
 <style>
@@ -72,15 +72,18 @@ body { height:calc(100% - var(--bar)); position:relative; }
   document.documentElement.lang = L;
   document.documentElement.dir = (L === 'ar') ? 'rtl' : 'ltr';
   var T = {
-    en: {load:'Loading…', hint:'The first load takes a moment; after that it opens fast.',
+    en: {load:'Loading…', dl:'Downloading the game engine', start:'Starting the game…',
+         hint:'The first load takes a moment; after that it opens fast.',
          err:'This game is not opening right now. Try again in a moment.',
          rot:'Rotate your phone for a better view', fs:'⛶ Fullscreen',
          land:'↻ Play landscape', port:'↕ Portrait'},
-    ar: {load:'جارٍ التحميل…', hint:'التحميل الأول يستغرق لحظات، وبعدها تفتح اللعبة بسرعة.',
+    ar: {load:'جارٍ التحميل…', dl:'جارٍ تنزيل محرك اللعبة', start:'جارٍ تشغيل اللعبة…',
+         hint:'التحميل الأول يستغرق لحظات، وبعدها تفتح اللعبة بسرعة.',
          err:'اللعبة لا تعمل الآن. حاول مرة أخرى بعد قليل.',
          rot:'أدر الهاتف أفقيًا لتحصل على عرض أفضل', fs:'⛶ ملء الشاشة',
          land:'↻ العرض الأفقي', port:'↕ العرض الرأسي'},
-    fr: {load:'Chargement…', hint:"Le premier chargement prend un instant, ensuite le jeu s'ouvre vite.",
+    fr: {load:'Chargement…', dl:'Téléchargement du moteur du jeu', start:'Démarrage du jeu…',
+         hint:"Le premier chargement prend un instant, ensuite le jeu s'ouvre vite.",
          err:'Ce jeu ne se lance pas pour le moment. Réessayez dans un instant.',
          rot:'Tournez le téléphone pour une meilleure vue', fs:'⛶ Plein écran',
          land:'↻ Paysage', port:'↕ Portrait'}
@@ -219,6 +222,10 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 					const p = Math.min(100, Math.round(current / total * 100));
 					barFill.style.width = p + '%';
 					pct.textContent = p + '%  ·  ' + (p/100*WIRE_MB).toFixed(1) + ' / ' + WIRE_MB + ' MB';
+					// say what is happening: downloading while bytes move, starting once they are in,
+					// so the frame never reads as frozen at 100 percent
+					const lt = document.getElementById('loadtxt'), T = window.__T || {};
+					if (lt) lt.textContent = (p >= 100 ? (T.start || 'Starting the game…') : (T.dl || 'Downloading the game engine'));
 				} else {
 					barFill.style.width = '100%';
 					pct.textContent = '';
