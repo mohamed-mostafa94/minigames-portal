@@ -265,6 +265,7 @@ def main():
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     applied = already = missing = 0
+    ambiguous = []
     spanning = []
     misses = []
     for r in rows():
@@ -282,6 +283,19 @@ def main():
             s, n = apply_question(s, r["old"], r["new"])
             ok = r["new"] in s and r["old"] not in s
         elif r["kind"] == "insert":
+            # Presence is not uniqueness. An anchor that occurs more than once makes the insert
+            # ambiguous: picking the first occurrence silently puts the paragraph somewhere the
+            # batch did not ask for, and nothing downstream can tell. So count before writing.
+            if " ".join(r["new"].split("\n")[0].split()) in s:
+                already += 1          # a previous build already inserted this paragraph
+                continue
+            seen = s.count(r["old"])
+            if seen > 1:
+                missing += 1
+                misses.append("%s %s insert: anchor occurs %d times, refusing to guess"
+                              % (r["slug"], r["lang"], seen))
+                ambiguous.append((r["slug"], r["lang"], seen, r["old"][:60]))
+                continue
             s, n = apply_insert(s, r["old"], r["new"])
             ok = " ".join(r["new"].split("\n")[0].split()) in s
         elif r["kind"] == "delete_one":
