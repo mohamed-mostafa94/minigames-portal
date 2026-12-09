@@ -268,13 +268,6 @@
  {
   "slug": "buba-jumpe",
   "lang": "en",
-  "kind": "replace",
-  "old": "On a phone and on a desktop In portrait on a phone the screen is almost all sky and ledges, which suits a game about vertical progress: there is room above Buba to see what is coming and room below to see what he is leaving.",
-  "new": "In portrait the screen is almost all sky and ledges, which suits a game about vertical progress: there is room above Buba to see what is coming and room below to see what he is leaving."
- },
- {
-  "slug": "buba-jumpe",
-  "lang": "en",
   "kind": "delete",
   "old": "On a desktop the mouse click stands in for the tap, and the game is no harder for it.",
   "new": ""

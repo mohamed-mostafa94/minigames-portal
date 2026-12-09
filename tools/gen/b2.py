@@ -367,7 +367,7 @@ EXTRA_CSS += (".icard{position:relative}"
               "font:700 9px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
               "border-radius:3px;padding:3px 4px;pointer-events:none}"
               "html[lang='ar'] .icard.kb:before{content:'كمبيوتر فقط';letter-spacing:0;padding:3px 5px}"
-              "html[lang='fr'] .icard.kb:before{content:'Ordinateur uniquement';letter-spacing:0;padding:3px 5px}")
+              "html[lang='fr'] .icard.kb:before{content:'PC uniquement';white-space:nowrap;letter-spacing:0;padding:3px 5px}")
 # How long the list is, under the tiles, updated by the loader as more arrive.
 EXTRA_CSS += (".b2-shown{margin:16px 12px 0;font-size:12.5px;color:var(--mut);text-align:center}"
               ".b2-shown b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}")
@@ -387,7 +387,7 @@ EXTRA_CSS += (".b2-c.kb .b2-art:before{content:'PC only';position:absolute;top:6
               "font:700 9.5px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
               "border-radius:3px;padding:3px 4px;pointer-events:none}"
               "html[lang='ar'] .b2-c.kb .b2-art:before{content:'كمبيوتر فقط';letter-spacing:0;padding:3px 5px}"
-              "html[lang='fr'] .b2-c.kb .b2-art:before{content:'Ordinateur uniquement';letter-spacing:0;padding:3px 5px}"
+              "html[lang='fr'] .b2-c.kb .b2-art:before{content:'PC uniquement';white-space:nowrap;letter-spacing:0;padding:3px 5px}"
               "@media (max-width:820px){body:has(#rnd) .b2-g .b2-c.kb{display:none !important}}")
 # On a phone a keyboard-only game does not appear on the home page at all; it lives in the
 # computer games section, which is the only home for it there. Desktop is unchanged.
@@ -425,7 +425,7 @@ EXTRA_CSS += ".igrid{padding:0 12px}"
 # It now runs at once when the document is already parsed. A blanket "load everything after
 # 2.5 seconds" was tried and removed the same hour: on a page with a hundred tiles it pulled
 # every image at once and cost seconds of cold-start time.
-EXTRA_CSS += (".kbtoast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,20px);z-index:99;"
+EXTRA_CSS += (".kbtoast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,20px);z-index:99;"
               "max-width:min(92vw,460px);padding:11px 16px;border-radius:12px;background:#15171B;"
               "border:1px solid #C6F94D55;color:#EDEEF0;font:600 13.5px/1.45 system-ui,sans-serif;"
               "text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.55);opacity:0;pointer-events:none;"
