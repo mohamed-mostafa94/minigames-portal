@@ -78,10 +78,10 @@ pull-the-thread-puzzle	finger	mobile,tablet,desktop	phone	portrait
 mini-springs	keyboard	desktop	computer	landscape	
 stickman-simulator-final-battle	finger,mouse	mobile,tablet,desktop	phone	landscape	
 parmesan-partisan	mouse,finger	mobile,tablet,desktop	phone	landscape	
-boost-balloon	keyboard,finger	mobile,tablet,desktop	phone	portrait	
+boost-balloon	keyboard	desktop	desktop	landscape	
 strike-galaxy-attack	mouse,finger	mobile,tablet,desktop	phone	portrait	
 injection-invasion	finger,mouse	mobile,tablet,desktop	phone	landscape	
-dodge-the-bull	keyboard,finger	mobile,tablet,desktop	phone	portrait	
+dodge-the-bull	keyboard	desktop	desktop	landscape	
 geom-etrys	finger,mouse	mobile,tablet,desktop	phone	portrait	
 evil-invader	keyboard,mouse	desktop	computer	landscape	
 chasinghunters	mouse,finger	mobile,tablet,desktop	phone	portrait	
@@ -93,5 +93,5 @@ tennis-1vs1	finger	mobile,tablet,desktop	phone	landscape
 8bit-classic-pingpong	keyboard	desktop	computer	landscape	
 pong-with-powers	keyboard	desktop	computer	landscape	
 tank-duel	keyboard,finger	mobile,tablet,desktop	phone	landscape	
-fire-and-water-stickman	keyboard,finger	mobile,tablet,desktop	phone	landscape	
+fire-and-water-stickman	keyboard	desktop	computer	landscape	
 2-player-red-blue-pirates	keyboard,finger	mobile,tablet,desktop	phone	landscape	

@@ -30,7 +30,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from build_gm import (control_state, state_note, needs_text, INFO_CSS, PLAYREQ_CSS,  # noqa: E402
-                      GATE_CSS, GATE_JS)
+                      GATE_CSS, GATE_JS, OPEN)
 
 LANGS = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
 NOTE_RE = re.compile(r'\s*<span class="ctl-note[^"]*">[^<]*</span>')
@@ -76,6 +76,19 @@ def main():
                               '<span class="play-req">%s</span>\n        <span class="play-circle">'
                               % needs_text(slug)[lang], 1)
                 s = s.replace('</style>', STYLE_REQ + '</style>', 1)
+                # A game that was touch and is now blocked has no gate, because a touch page
+                # never carried one and the strip above only removes ours. A blocked game with
+                # no gate opens on a phone and cannot be played, which is the state this step
+                # exists to prevent.
+                if '<span class="gate">' not in s and '</button>' in s:
+                    gate = ('\n        <span class="gate"><b>%s</b><span>%s</span></span>'
+                            % (needs_text(slug)[lang], OPEN[lang]))
+                    i = s.rfind('</button>')
+                    s = s[:i] + gate + s[i:]
+                    if GATE_CSS not in s:
+                        s = s.replace('</style>', GATE_CSS + '</style>', 1)
+                    if GATE_JS not in s:
+                        s = s.replace('</body>', GATE_JS + '</body>', 1)
             elif note:
                 if '<span class="play-circle">' not in s:
                     print("  %s: no play circle to put the badge beside, skipped" % p.relative_to(ROOT))
