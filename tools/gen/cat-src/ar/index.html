@@ -63,6 +63,8 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 .foot-theme button{background:none;border:0;color:var(--txt);font:inherit;font-size:12.5px;padding:8px 15px;min-height:36px;cursor:pointer}
 .foot-theme button+button{border-inline-start:1px solid var(--line)}
 .foot-theme button[aria-pressed="true"]{background:var(--acc);color:#0A0A0B;font-weight:700}
+:root[data-theme="light"] .foot-theme button[aria-pressed="true"]{color:#fff}
+@media (prefers-color-scheme:light){:root:not([data-theme]) .foot-theme button[aria-pressed="true"]{color:#fff}}
 .foot-theme button:hover:not([aria-pressed="true"]){color:var(--acc)}
 </style></head>
 <body data-lang="ar" data-ar="https://boxgames.online/ar/category/arcade/" data-fr="https://boxgames.online/fr/category/arcade/">

@@ -445,7 +445,7 @@ EXTRA_CSS += (".b2-tr{margin:0 0 18px}"
               ".b2-trg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}"
               "@media(min-width:760px){.b2-trg{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}}"
               ".b2-taglink{margin:10px 0 0;font-size:13.5px}"
-              ".b2-taglink a{color:#ff7a45;font-weight:600}")
+              ".b2-taglink a{color:var(--acc);font-weight:600}")
 # A 404 has to read as one and hand the reader the way out. The address that brought them
 # here can be at any depth, so the form and both links are absolute.
 EXTRA_CSS += (".b2-nf{display:flex;gap:8px;margin:14px 12px 0;max-width:520px}"

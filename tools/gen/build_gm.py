@@ -2381,7 +2381,7 @@ def build(slug, lang, dry=False):
     if tg:
         once(r'(<p class="lede">.*?</p>)',
              lambda m: m.group(1) + '\n  <p class="taglink" style="margin:10px 0 0;font-size:13.5px">'
-             '<a style="color:#ff7a45;font-weight:600" href="/%stag/%s/">%s</a></p>'
+             '<a style="color:var(--acc);font-weight:600" href="/%stag/%s/">%s</a></p>'
              % ("" if lang == "en" else lang + "/", tg, TAGLBL[lang]),
              "tag link")
     if '<p class="altnames">' in s:
