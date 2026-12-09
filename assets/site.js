@@ -266,7 +266,12 @@
     if(!chosen){ chosen=parseFloat(cs.getPropertyValue('--gposr'))||0; }
     if(!chosen){ chosen=(window.innerWidth>window.innerHeight)?1.5:0.8; }
     var a=chosen;
-    if(!selfHosted && window.__gar>0){
+    // A page served through /play-ext/ is the publisher's shell, and while its consent overlay is up
+    // the shell reports its own window shape (measured 2.6 on 1941 Frozen Front), not the game's. The
+    // container owns the shape there: it comes from the game's own w/h, the box is right from the first
+    // paint, and the overlay simply fills it. A report is trusted only when it comes from the game.
+    var viaExt=((frame.getAttribute('data-src')||frame.getAttribute('src')||'').indexOf('/play-ext/')>-1);
+    if(!selfHosted && !viaExt && window.__gar>0){
       if(Math.abs(window.__gar-chosen)>0.08 && !window.__garLogged){ window.__garLogged=1;
         try{ console.log('bg-ratio-mismatch', location.pathname, 'reported', window.__gar, 'feed', chosen); }catch(e){} }
       a=window.__gar; // the shape the player actually paints
