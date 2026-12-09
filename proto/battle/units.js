@@ -957,7 +957,9 @@ function rig(g, weapon, hand, style, arm = null, shoulder = [0, 0, 0]) {
     const ox = shoulder[0] + hand[0], oy = shoulder[1] + hand[1], oz = shoulder[2] + hand[2];
     weapon.position.x -= ox; weapon.position.y -= oy; weapon.position.z -= oz;
     // grip below the middle of a spear, so the point reaches and the butt sits behind the hand
-    if (style === 'thrust') { weapon.position.y += 0.10; weapon.rotation.y -= 0.22; p.rotation.x = 1.571; }
+    // grip well up the shaft: the forward hand sits about 0.85 m from the butt, so a length of
+    // shaft shows behind the fist and the weapon reads as a spear rather than a lance under the arm
+    if (style === 'thrust') { weapon.position.y -= 0.35; weapon.rotation.y -= 0.22; p.rotation.x = 1.571; }
     p.add(weapon);
     if (arm) { arm.add(p); g.userData.arm = arm; } else g.add(p);
     g.userData.wp = p;
@@ -974,9 +976,9 @@ export function buildUnit(kind, v = 0) {
         g.userData.legs = b.userData.legs;
         g.add(b);
         const sp = spear(2.3); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1; rig(g, sp, HAND_R, 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
-        b.userData.arms.R.rotation.x = -0.55;
-        g.userData.armRest = -0.55;
-        const sh = roundShield(); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; g.add(sh);
+        b.userData.arms.R.rotation.x = -0.88;
+        g.userData.armRest = -0.88;
+        const sh = roundShield(); sh.position.set(-0.3, 1.06, 0.24); sh.rotation.y = 0.35; g.add(sh);
     }
     if (kind === 'crusader-foot') {
         const b = body({
@@ -1005,9 +1007,9 @@ export function buildUnit(kind, v = 0) {
         g.add(b);
         const sp = spear(2.25); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1;
         rig(g, sp, HAND_R, 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
-        b.userData.arms.R.rotation.x = -0.55;
-        g.userData.armRest = -0.55;
-        const sh = kiteShield(); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.8); g.add(sh);
+        b.userData.arms.R.rotation.x = -0.88;
+        g.userData.armRest = -0.88;
+        const sh = kiteShield(); sh.position.set(-0.31, 1.08, 0.18); sh.rotation.y = 0.22; sh.scale.setScalar(0.8); g.add(sh);
     }
     if (kind === 'ayyubid-archer' || kind === 'crusader-archer') {
         const crus = kind === 'crusader-archer';
