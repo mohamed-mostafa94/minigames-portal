@@ -11,7 +11,9 @@ FIX = ('<style id="stageFix">'
        'aspect-ratio:var(--gar,4/3)!important;height:auto!important;'
        'min-height:0!important;flex:0 0 auto!important;width:100%!important;display:block!important}'
        '.b2-gcard .stage{height:auto!important;min-height:0!important}'
-       '@media (min-width:900px){.b2-gcard .stage-frame{max-height:calc(100dvh - 140px)!important;'
+       '@media (min-width:900px){'
+       '.b2-gcard .stage-frame,.b2-gcard.b2-gcard-cover .stage-frame,.b2-gcard.b2-gcard-narrow .stage-frame,'
+       '.b2-gcard.b2-all .stage-frame{max-height:calc(100dvh - 140px)!important;'
        'max-width:calc((100dvh - 140px) * var(--garr,1.3333))!important;margin-inline:auto!important}}'
        '</style>')
 
