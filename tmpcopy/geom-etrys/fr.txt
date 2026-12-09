@@ -1,0 +1,23 @@
+==TITLE
+Geom-etrys - jeu de puzzle gratuit pour aligner des blocs
+==DESC
+Une page de carnet lignée, une planche de tuiles colorées en dessous. Faites glisser les pièces jusqu'à ce que trois identiques se touchent, et la ligne s'efface du papier.
+==LEDE
+Une page de carnet lignée, une planche de tuiles colorées en dessous. Faites glisser les pièces jusqu'à ce que trois identiques se touchent, et la ligne s'efface du papier.
+==ALT
+geom-etrys
+==ARTICLE
+<h2 class="sec">C'est quoi</h2>
+<p>Un puzzle de type match-three dessiné comme un carnet. La moitié haute de l'écran est une page lignée avec une planche rouge à côté, la moitié basse est une grille de tuiles colorées épaisses, et une rangée de gros boutons ronds en dessous.</p>
+<h2 class="sec">Comment ça se joue</h2>
+<p>Les tuiles s'empilent depuis le bas de la grille. Déplacez les pièces avec les boutons fléchés et alignez trois identiques pour qu'elles disparaissent de la planche, puis continuez à mesure que le tas grossit. Une ligne de score sous la grille compte chaque alignement.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Des bruns chaleureux de carton, une planche rouge vif et des tuiles à visages de dessin animé. Le jeu est dessiné à la verticale pour un téléphone, et les boutons sont assez gros pour le pouce.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. Un bouton tutoriel se trouve avec les autres boutons ronds en bas de l'écran si vous voulez revoir les commandes.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Un puzzle d'alignement de blocs joué sur une page de carnet.</p></details>
+<details><summary>Comment faire disparaître les tuiles ?</summary><p>Alignez trois tuiles identiques et elles quittent la planche.</p></details>
+<details><summary>Y a-t-il un score ?</summary><p>Oui, une ligne de score sous la grille monte à chaque alignement.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>Peut-on revoir les commandes ?</summary><p>Oui, il y a un bouton tutoriel en bas de l'écran.</p></details>

@@ -1,0 +1,23 @@
+==TITLE
+Evil Invader - free online jungle shooter
+==DESC
+A soldier alone in a sandy jungle clearing while grey clawed creatures crawl in from the edges. Three hearts, one pistol, and more of them with every level.
+==LEDE
+A soldier alone in a sandy jungle clearing while grey clawed creatures crawl in from the edges. Three hearts, one pistol, and more of them with every level.
+==ALT
+evil invader
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A top-down shooter set in a jungle clearing. You are one soldier in green camouflage with a pistol, and the clearing fills up with crawling grey creatures that come at you from the palm line.</p>
+<h2 class="sec">How it plays</h2>
+<p>Three hearts sit at the top of the screen and a stone counter beside them climbs as the round goes on. Clear the creatures in front of you, keep moving so nothing reaches your back, and take the power-ups that drop to widen your arsenal. Each level sends a bigger swarm than the last.</p>
+<h2 class="sec">How it looks</h2>
+<p>Warm orange sand, palm leaves across the top and bottom, and a stone-and-moss HUD. The creatures are drawn in grey with long claws, and the soldier is small enough that the clearing feels wide.</p>
+<h2 class="sec">Good to know</h2>
+<p>Free in the browser, no install and no account. The title screen keeps your score and your high score side by side, so the next run has something to beat.</p>
+==FAQ
+<details><summary>What kind of game is it?</summary><p>A top-down jungle shooter against waves of crawling creatures.</p></details>
+<details><summary>How do I lose?</summary><p>You start with three hearts, and the creatures take them off you when they reach you.</p></details>
+<details><summary>Does it get harder?</summary><p>Yes, each level brings a bigger swarm than the one before.</p></details>
+<details><summary>Is there a high score?</summary><p>Yes, the title screen shows your score next to your high score.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>

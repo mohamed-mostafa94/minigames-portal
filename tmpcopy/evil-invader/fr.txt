@@ -1,0 +1,23 @@
+==TITLE
+Evil Invader - jeu de tir gratuit dans la jungle
+==DESC
+Un soldat seul dans une clairière sableuse de jungle pendant que des créatures grises à griffes rampent depuis les bords. Trois cœurs, un pistolet, et toujours plus d'ennemis à chaque niveau.
+==LEDE
+Un soldat seul dans une clairière sableuse de jungle pendant que des créatures grises à griffes rampent depuis les bords. Trois cœurs, un pistolet, et toujours plus d'ennemis à chaque niveau.
+==ALT
+evil invader
+==ARTICLE
+<h2 class="sec">C'est quoi</h2>
+<p>Un jeu de tir vu du dessus dans une clairière de jungle. Vous êtes un soldat en camouflage vert avec un pistolet, et la clairière se remplit de créatures grises rampantes qui arrivent depuis la ligne de palmiers.</p>
+<h2 class="sec">Comment ça se joue</h2>
+<p>Trois cœurs en haut de l'écran et, à côté, un compteur de pierre qui monte au fil de la partie. Éliminez les créatures devant vous, restez en mouvement pour que rien n'arrive dans votre dos, et ramassez les bonus qui tombent pour élargir votre arsenal. Chaque niveau envoie une nuée plus grosse que la précédente.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Du sable orange chaud, des feuilles de palmier en haut et en bas, une interface de pierre et de mousse. Les créatures sont grises avec de longues griffes, et le soldat est assez petit pour que la clairière paraisse large.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. L'écran de titre garde votre score à côté de votre meilleur score, de quoi avoir un objectif à battre.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Un jeu de tir vu du dessus dans la jungle, contre des vagues de créatures rampantes.</p></details>
+<details><summary>Comment perd-on ?</summary><p>Vous commencez avec trois cœurs, et les créatures vous les prennent quand elles vous atteignent.</p></details>
+<details><summary>Le jeu devient-il plus dur ?</summary><p>Oui, chaque niveau amène une nuée plus grosse que la précédente.</p></details>
+<details><summary>Y a-t-il un meilleur score ?</summary><p>Oui, l'écran de titre affiche votre score à côté de votre meilleur score.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
