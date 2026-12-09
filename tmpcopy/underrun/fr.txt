@@ -1,0 +1,44 @@
+==TITLE
+UNDERRUN - Jeu de tir sombre dans les couloirs, gratuit
+
+==DESC
+Un jeu de tir vu de haut dans un système informatique défaillant : remettez les systèmes en marche, survivez aux couloirs, recommencez. Clavier et souris.
+
+==LEDE
+Vous êtes un processus envoyé dans une machine qui ne fonctionne plus correctement. Quatre niveaux, cinq points de vie, et un terminal qui annonce sans arrêt combien de systèmes sont encore en panne.
+
+==ALT
+Screenshot: UNDERRUN by Dominic Szablewski, MIT licence
+
+==ARTICLE
+<h2 class="sec">Ce qu'est UNDERRUN</h2>
+<p>Un jeu de tir vu de haut, situé dans un système informatique qui a commencé à lâcher. On avance dans des salles reliées par des couloirs, des programmes hostiles arrivent, et le travail consiste à trouver les systèmes hors ligne et à les remettre en route. Dominic Szablewski l'a réalisé pour le concours js13k de 2018, où le jeu entier doit tenir dans treize kilo-octets, et c'est le cas.</p>
+<p>La page démarre comme démarrerait une machine en panne : un terminal écrit quelques lignes, on clique, et l'on se retrouve dans une salle avec quelque chose qui bouge au fond. Pas de menu, pas d'écran de réglages, pas de tutoriel.</p>
+<h2 class="sec">Le noir est le parti pris</h2>
+<p>UNDERRUN est un jeu vraiment sombre, et cette obscurité est voulue, pas un défaut. Les salles sont éclairées par plaques, vos tirs portent la lumière avec eux, et l'essentiel de ce qu'il faut voir apparaît comme une lueur au bord de l'écran avant d'apparaître comme une forme. Le résultat, c'est que les couloirs ressemblent à des couloirs : on regarde dans un passage et on décide d'y entrer ou non, ce qui est exactement la décision autour de laquelle le jeu est construit.</p>
+<p>Si l'écran paraît noir au départ, c'est le jeu et non un chargement raté. Donnez-lui le clic qu'il demande et le terminal finira de démarrer.</p>
+<h2 class="sec">Cinq points de vie, un à la fois</h2>
+<p>Vous avez cinq points de vie, dessinés en haut de l'écran sous forme de cinq petits segments. Presque tout ce qui vous touche en prend un. Une trousse de soins rend un segment et n'apparaît que sur environ une tuile sur cent, donc l'arithmétique d'une partie est simple : vous pouvez être touché cinq fois, et la carte n'est pas généreuse quand il s'agit de rendre ces points.</p>
+<p>C'est pourquoi le jeu récompense la patience plutôt que la vitesse. Entrer dans une salle dont on ne voit pas le fond, c'est ainsi qu'une partie se termine ; reculer dans un couloir pour que les choses viennent une par une, c'est ainsi qu'elle continue.</p>
+<h2 class="sec">Deux sortes d'ennemis, et les deux bougent</h2>
+<p>Les petits foncent sur vous. Ils tombent vite, mais ils arrivent en nombre et par les côtés, et c'est pourquoi rester immobile pour viser est le plus court chemin vers la perte d'un segment.</p>
+<p>L'autre sorte est une sentinelle qui garde ses distances et riposte. Elle demande une longue rafale, comparée aux petits, et elle ne viendra pas d'elle-même dans votre ligne de tir : le combat consiste donc à réduire la distance ou à lui couper sa ligne.</p>
+<h2 class="sec">L'objectif est un nombre en haut de l'écran</h2>
+<p>Chaque niveau contient un ensemble de systèmes hors ligne, et le terminal les compte au démarrage : il scanne, annonce combien il en a trouvés, puis cela devient votre problème. Touchez un système et il redémarre, le compteur baisse, et le terminal écrit une ligne à ce sujet.</p>
+<p>Quand le dernier revient, le terminal annonce que tous les systèmes sont en ligne et qu'il calcule votre position pour le saut suivant. C'est toute la progression : quatre niveaux, puis une fin plutôt qu'un couloir de plus.</p>
+<h2 class="sec">Les cartes ne changent pas</h2>
+<p>Chaque niveau est construit à partir d'une graine fixe qui lui est propre, donc la disposition est la même à votre deuxième partie qu'à la première. Cela compte plus qu'il n'y paraît : vous n'apprenez pas à improviser, vous apprenez ce bâtiment, et un chemin trouvé lors d'une tentative ratée est toujours là à la suivante. Cela veut aussi dire que mourir coûte peu et sert à quelque chose : vous perdez la partie et gardez la carte.</p>
+<h2 class="sec">Commandes</h2>
+<p>Déplacement avec les flèches ou avec W A S D. Visée à la souris, et le bouton gauche maintenu pour tirer ; le tir part dans la direction du pointeur et non dans celle du corps, donc on peut avancer d'un côté et tirer de l'autre.</p>
+<p>Il n'y a aucun contrôle tactile dans le jeu. Sur un téléphone ou une tablette, la page se charge et le terminal démarre, mais rien à l'écran ne permet de se diriger : c'est un jeu pour un ordinateur avec clavier et souris.</p>
+<h2 class="sec">Ce qu'il n'a pas</h2>
+<p>Pas d'histoire au-delà des lignes sèches du terminal, pas d'améliorations, pas de progression sauvegardée, pas de réglage de difficulté. Une partie dure deux ou trois minutes et se termine soit au niveau suivant, soit par le rechargement de celui où l'on était. Ce qu'il a à la place, c'est une forme : une salle noire, un nombre qui doit atteindre zéro, et une arme qui tire exactement là où vous pointez.</p>
+
+==FAQ
+<details><summary>UNDERRUN est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur, sans installation, sans compte et sans paiement.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>Les flèches ou W A S D pour se déplacer, la souris pour viser, et le bouton gauche maintenu pour tirer. Il n'y a pas de contrôle tactile.</p></details>
+<details><summary>Pourquoi le jeu est-il si sombre ?</summary><p>L'obscurité est voulue. Les salles sont éclairées par plaques, vos tirs portent la lumière, et le noir est ce qui fait d'un couloir une décision plutôt qu'un couloir.</p></details>
+<details><summary>Combien y a-t-il de niveaux ?</summary><p>Quatre, puis une fin. Chacun garde la même disposition à chaque partie.</p></details>
+<details><summary>Combien ai-je de points de vie ?</summary><p>Cinq, affichés en cinq segments en haut de l'écran. La plupart des coups en prennent un, et une trousse de soins en rend un.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Non. Le jeu se joue au clavier et à la souris et n'a aucun contrôle tactile.</p></details>
+

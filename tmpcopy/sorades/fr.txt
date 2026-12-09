@@ -1,0 +1,45 @@
+==TITLE
+Starship SORADES 13K - Jeu de tir spatial vertical gratuit
+
+==DESC
+Un jeu de tir spatial vertical en treize kilo-octets : des vagues d'ennemis, quatre sortes de bonus, un petit vaisseau. Flèches et X, clavier obligatoire.
+
+==LEDE
+Votre vaisseau est près du bas d'une grille sombre, les ennemis descendent par vagues, et le jeu entier a été écrit pour tenir dans treize kilo-octets. Il se joue aux flèches et avec une seule touche de tir.
+
+==ALT
+Screenshot: Starship SORADES 13K by Thiemo Mättig, CC BY-SA 3.0 DE
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Starship SORADES 13K</h2>
+<p>Un jeu de tir à défilement vertical : le vaisseau en bas de l'écran, des vagues d'ennemis qui descendent du haut, et un score dans le coin. Thiemo Mättig l'a réalisé pour le premier concours js13kGames en 2012, où le jeu entier doit tenir dans treize kilo-octets, et c'est le cas. Les effets sonores sont de Sven Gramatke, et le jeu est sous licence CC BY-SA 3.0 DE.</p>
+<p>Rien dedans n'est un fichier image. Chaque vaisseau, chaque balle et chaque explosion est dessiné par le code sur une toile pendant la partie, ce qui explique que tout arrive en une fraction de seconde et que l'aspect soit plat et lumineux : grille sombre, contours fins, et des formes qui restent lisibles quand l'écran se remplit de feu.</p>
+<p>La description de l'auteur est une question : arriverez-vous à survivre à treize vagues ?</p>
+<h2 class="sec">Un coup coûte de l'énergie, pas une vie</h2>
+<p>Le vaisseau a une barre d'énergie qui part de 100, et non un stock de vies. Toucher un ennemi ou une torpille retire de l'énergie, et quand la barre atteint zéro le vaisseau explose et la partie se termine sur un GAME OVER à l'écran. La barre est dessinée en bas de l'écran, donc l'œil y est déjà.</p>
+<p>Il y a un second coût, plus lourd. Si vous portez plus de deux niveaux d'arme au moment où vous êtes touché, le coup en retire un. Les dégâts vous font donc reculer deux fois : en énergie et en puissance de feu, et c'est la seconde qu'on sent.</p>
+<h2 class="sec">Quatre sortes de bonus, et ce que fait chacune</h2>
+<p>Les ennemis lâchent des marqueurs en mourant, et chacun vaut dix points en plus de son effet.</p>
+<p>Le signe plus fait monter le niveau de votre arme, jusqu'à quatre au maximum, et un niveau plus haut signifie plus de balles par pression. Le E rend cinq points d'énergie, jusqu'au plafond de cent. Le S ajoute un bouclier, et les boucliers s'additionnent au lieu de se remplacer. Le B est le grand : il retire un point de vie à chaque ennemi de l'écran, efface toutes les torpilles en vol et fait clignoter l'écran en blanc un instant.</p>
+<h2 class="sec">Les vagues grossissent, et les points arrivent à la fin d'une vague</h2>
+<p>Une vague se termine quand le dernier ennemi meurt. La nettoyer paie un bonus de mille points par vague déjà survécue, puis la suivante arrive avec plus de vaisseaux et de plus coriaces, parce que le nombre d'ennemis et leur vie augmentent avec le compteur de vagues.</p>
+<p>C'est toute la boucle, et elle est honnête : pas de boss, pas d'écran d'amélioration, pas de boutique. Le vaisseau avec lequel on finit est celui avec lequel on a commencé, à ce que les bonus et les coups lui ont fait.</p>
+<h2 class="sec">Deux choses pour les mains</h2>
+<p>Les flèches déplacent le vaisseau et la touche X tire. La barre d'espace tire aussi, ainsi que C, Y, Z et 0, l'auteur laissant de la place au clavier que l'on a sous la main. WASD déplace également, et les touches du pavé numérique à droite font le même travail que les flèches.</p>
+<p>F passe en plein écran et P, ou Échap, met en pause. La pause est refusée une fois le vaisseau détruit, petit détail qui indique que le jeu a été écrit par quelqu'un qui y a pensé.</p>
+<h2 class="sec">Il faut un clavier</h2>
+<p>Il n'y a aucun contrôle tactile dans ce jeu, et aucun bouton à l'écran. Sur un téléphone ou une tablette la page se charge et le vaisseau apparaît, mais rien ne le dirige, donc il ne se jouera pas. C'est un jeu de clavier, et le petit vaisseau sur un petit écran serait déjà difficile à lire même si les commandes étaient là.</p>
+<h2 class="sec">Ce qu'il n'a pas</h2>
+<p>Pas d'histoire, pas d'améliorations qui restent, pas de score sauvegardé, pas de réglage de difficulté. Une partie dure quelques minutes et se termine quand l'énergie s'arrête, et la page propose alors la phrase qu'elle imprime pour la partager : combien de vagues vous avez survécues et combien de points vous avez faits.</p>
+<p>Ce qu'il a à la place, c'est une forme qui n'a pas vieilli : une grille, un petit vaisseau, et une vague de choses qui descendent vers lui. La limite des treize kilo-octets n'est pas une curiosité ici, c'est la raison pour laquelle le jeu se lit nettement dans la vitesse.</p>
+<h2 class="sec">Le crédit</h2>
+<p>Starship SORADES 13K de Thiemo Mättig, effets sonores de Sven Gramatke, sous licence CC BY-SA 3.0 DE. Le code est sur github.com/maettig/starship-sorades-13k et le texte de la licence sur creativecommons.org/licenses/by-sa/3.0/de/.</p>
+
+==FAQ
+<details><summary>Starship SORADES 13K est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur, sans installation, sans compte et sans paiement.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>Les flèches déplacent le vaisseau, X tire, F passe en plein écran et P ou Échap met en pause. WASD déplace aussi, et la barre d'espace tire aussi.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Non. Il se joue au clavier et n'a aucun contrôle tactile.</p></details>
+<details><summary>À quoi servent les bonus ?</summary><p>Le plus monte le niveau de l'arme, E rend de l'énergie, S ajoute un bouclier, et B blesse tous les ennemis de l'écran et efface les torpilles en vol.</p></details>
+<details><summary>Combien y a-t-il de vagues ?</summary><p>Les vagues arrivent et grossissent sans fin ; le défi de l'auteur est d'en survivre treize.</p></details>
+<details><summary>Que se passe-t-il quand je suis touché ?</summary><p>Vous perdez de l'énergie, et si vous portez plus de deux niveaux d'arme vous en perdez un aussi.</p></details>
+

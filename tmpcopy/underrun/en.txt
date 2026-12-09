@@ -1,0 +1,44 @@
+==TITLE
+UNDERRUN - Play the Dark Corridor Shooter Free
+
+==DESC
+A top-down shooter inside a failing computer system: bring the offline systems back online, survive the corridors, and go again. Keyboard and mouse only.
+
+==LEDE
+You are a process sent into a machine that has stopped working properly. Four levels, five points of health, and a terminal that keeps telling you how many systems are still down.
+
+==ALT
+Screenshot: UNDERRUN by Dominic Szablewski, MIT licence
+
+==ARTICLE
+<h2 class="sec">What UNDERRUN is</h2>
+<p>A shooter seen from above, set inside a computer system that has begun to fail. You move through rooms joined by corridors, hostile programs come at you, and the job is to find the systems that have gone offline and bring them back up. Dominic Szablewski made it for the 2018 js13k competition, where the whole game has to fit in thirteen kilobytes, and it does.</p>
+<p>The page boots the way a broken machine would: a terminal prints a few lines, you click, and then you are standing in a room with something moving at the end of it. There is no menu, no settings screen and no tutorial.</p>
+<h2 class="sec">The dark is the design</h2>
+<p>UNDERRUN is a genuinely dark game, and that darkness is the point rather than a fault. Rooms are lit in patches, your own shots throw light as they travel, and most of what you need to see is a glow at the edge of the frame before it is a shape. The result is that the corridors feel like corridors: you are looking down a passage and deciding whether to walk into it, which is exactly the decision the game is built around.</p>
+<p>If the screen looks black at first, that is the game and not a failed load. Give it the click it asks for and the terminal will finish booting.</p>
+<h2 class="sec">Five points of health, and one at a time</h2>
+<p>You have five points of health, drawn at the top of the screen as five small segments. Almost everything that touches you takes one. A health pickup gives one segment back and only appears on about one tile in a hundred, so the arithmetic of a run is simple: you can be hit five times, and the map is not generous about giving those back.</p>
+<p>That is why the game rewards patience over speed. Walking into a room you cannot see the far side of is how a run ends, and backing into a corridor so that things have to come at you one at a time is how it continues.</p>
+<h2 class="sec">Two kinds of enemy, and both of them move</h2>
+<p>The small ones rush you. They die quickly, but they arrive in numbers and they arrive from the sides, which is why standing still to aim is the fastest way to lose a segment.</p>
+<p>The other kind is a sentry that keeps its distance and shoots back. It takes a long burst to put down compared with the small ones, and it will not walk into your line of fire for you, so the fight becomes about closing the distance while it is reloading or breaking its line.</p>
+<h2 class="sec">The objective is a number at the top of the screen</h2>
+<p>Each level holds a set of offline systems, and the terminal counts them when the level starts: it scans, reports how many it found, and then it is your problem. Touch a system and it reboots, the counter drops, and the terminal prints a line about it.</p>
+<p>When the last one comes back the terminal announces that all systems are online and that it is triangulating your position for the next hop. That is the whole progression: four levels of it, and then an ending rather than another corridor.</p>
+<h2 class="sec">The maps do not change</h2>
+<p>Each level is built from a fixed seed of its own, so the layout is the same on your second run as it was on your first. This matters more than it sounds: you are not learning to improvise, you are learning this building, and a route you found on a failed attempt is still there on the next one. It also means that dying is cheap and useful. You lose the run and keep the map.</p>
+<h2 class="sec">Controls</h2>
+<p>Move with the arrow keys or with W A S D. Aim with the mouse and hold the left button to fire; the shot leaves the gun in the direction the pointer sits, not the direction you are facing, so you can move one way and shoot another.</p>
+<p>There are no touch controls anywhere in the game. On a phone or a tablet the page will load and the terminal will boot, but there is nothing on the screen to steer with, so this one is for a computer with a keyboard and a mouse.</p>
+<h2 class="sec">What it does not have</h2>
+<p>No story beyond the terminal's clipped lines, no upgrades, no saved progress, no difficulty setting. A run lasts a few minutes and ends either in the next level or in a reload of the one you were on. What it has instead is a shape: a dark room, a number that has to reach zero, and a weapon that fires exactly where you point it.</p>
+
+==FAQ
+<details><summary>Is UNDERRUN free?</summary><p>Yes. It runs in the browser with no install, no account and no payment.</p></details>
+<details><summary>What are the controls?</summary><p>The arrow keys or W A S D to move, the mouse to aim, and the left mouse button held down to fire. There are no touch controls.</p></details>
+<details><summary>Why is the game so dark?</summary><p>The darkness is deliberate. Rooms are lit in patches and your shots carry light, and the dark is what makes a corridor a decision rather than a corridor.</p></details>
+<details><summary>How many levels are there?</summary><p>Four, and then an ending. Each one is the same layout every time you play it.</p></details>
+<details><summary>How much health do I have?</summary><p>Five points, shown as five segments at the top of the screen. Most hits take one, and a health pickup gives one back.</p></details>
+<details><summary>Does it work on a phone?</summary><p>No. The game is played with a keyboard and a mouse and has no touch controls.</p></details>
+

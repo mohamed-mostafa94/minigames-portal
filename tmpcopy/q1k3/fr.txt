@@ -1,0 +1,43 @@
+==TITLE
+Q1K3 - Jeu de tir 3D gratuit dans le navigateur
+
+==DESC
+Un jeu de tir à la première personne dans une seule page : deux cartes, des clés à trouver, trois armes, cinq sortes d'ennemis. Clavier et souris uniquement.
+
+==LEDE
+Un jeu de tir qui tient dans treize kilo-octets et qui a pourtant une carte à explorer, des portes à clé et des ennemis qui ripostent. Il demande un clavier et une souris, donc un téléphone ne peut pas y jouer.
+
+==ALT
+Screenshot: Q1K3 by Dominic Szablewski, MIT licence
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Q1K3</h2>
+<p>Un jeu de tir à la première personne qui tourne dans un onglet de navigateur sans rien installer, réalisé par Dominic Szablewski pour le concours js13k de 2021, où le jeu entier doit tenir dans treize kilo-octets. La licence est MIT, la musique est d'Andreas Lösch, et le jeu lui-même est une seule page qui s'ouvre sur un écran de titre où il est écrit CLICK TO START.</p>
+<p>La page dessine dans une toile de 320 pixels de large sur 180 de haut, puis l'agrandit avec un rendu en gros pixels, si bien que l'aspect est volontairement grossier : textures épaisses, bords nets, ennemis qu'on lit comme des formes avant de les lire comme des monstres. Sous cet aspect, c'est un vrai jeu de tir, avec de la vie, des munitions, des portes et une sortie.</p>
+<h2 class="sec">Il faut un clavier et une souris, et c'est la première chose à savoir</h2>
+<p>Q1K3 n'a aucun contrôle tactile. Le code écoute les touches, le mouvement de la souris et ses boutons, rien d'autre : un téléphone ou une tablette charge la page, affiche l'écran de titre, puis n'a rien à lui donner. Il n'y a ni manette à l'écran ni repli au toucher pour se déplacer.</p>
+<p>Il faut aussi WebGL, que possède tout navigateur de bureau actuel. Si vous lisez ceci sur un téléphone, la réponse honnête est que ce jeu n'est pas pour cet appareil, et que le rayon arcade en propose qui le sont.</p>
+<h2 class="sec">Deux cartes, pas un couloir</h2>
+<p>Le jeu contient deux cartes, jouées dans l'ordre. Terminez la première et la seconde se charge ; terminez la seconde et l'écran affiche THE END. Mourir ne renvoie pas à la première carte : la carte en cours se recharge après une pause de deux secondes, donc un mauvais combat coûte l'avancement dans cette carte, pas la partie entière.</p>
+<p>Chaque carte est un lieu continu et non un couloir qui finit sur une porte. Les salles reviennent sur elles-mêmes, et une porte qu'on ne peut pas encore ouvrir est en général le signal d'aller voir ailleurs d'abord.</p>
+<h2 class="sec">Trois armes, et la première ne tombe jamais à court</h2>
+<p>On commence avec un fusil à munitions illimitées. Le compteur dans le coin affiche un symbole d'infini au lieu d'un nombre tant qu'on le tient, ce qui en fait l'arme sur laquelle on peut toujours compter.</p>
+<p>Deux autres se ramassent sur la carte : une mitrailleuse à clous rapide chargée de cent coups, et un lance-grenades de dix. Les munitions ramassées en rajoutent cinquante clous ou dix grenades, donc l'arme lourde reste une décision et pas une habitude. La vie démarre à 100 et une trousse de soins en rend 25.</p>
+<h2 class="sec">Cinq sortes d'ennemis</h2>
+<p>Le jeu embarque cinq types d'ennemis, et l'écart entre eux est large. Le plus léger tombe en deux coups, le plus lourd demande un long combat et lance des projectiles pendant ce temps. Plusieurs attaquent à distance au lieu d'attendre qu'on vienne les chercher, et c'est pourquoi rester immobile pour viser est le plus court chemin vers de la vie perdue qu'on ne récupérera pas.</p>
+<h2 class="sec">Clés, portes et sortie</h2>
+<p>Une clé au sol affiche YOU GOT THE KEY quand on la touche, et une porte verrouillée affiche YOU NEED THE KEY tant qu'on n'en a pas. La sortie est un endroit où l'on marche, pas un bouton qu'on presse.</p>
+<h2 class="sec">Les commandes en entier</h2>
+<p>Déplacement avec W A S D ou les flèches. Visée à la souris. Le bouton gauche tire, le bouton droit saute, et la barre d'espace saute aussi, donc les deux mains peuvent le faire. Q et E changent d'arme, et la molette de la souris aussi.</p>
+<p>La page porte trois réglages sous la toile : un curseur de vitesse de souris de 1 à 50 qui démarre à 10, une case à cocher pour inverser l'axe vertical, et un bouton plein écran. Rien dans la table des touches n'est assigné à une pause ou à un menu, donc une partie est continue du clic jusqu'à la fin.</p>
+<h2 class="sec">Ce qu'il n'a pas</h2>
+<p>Pas d'histoire, pas de cinématiques, pas de choix de difficulté, pas de progression sauvegardée. Il s'ouvre sur le jeu lui-même, ce qui est la forme obligée d'un jeu de treize kilo-octets : il n'y a pas de place pour autre chose que le jeu. Ce qu'il y a, c'est un petit jeu de tir complet qu'on termine en une séance et qui se joue mieux à la deuxième, quand on sait quelle porte ouvre la clé.</p>
+
+==FAQ
+<details><summary>Q1K3 est-il gratuit ?</summary><p>Oui. Il tourne dans le navigateur, sans installation, sans compte et sans paiement.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ou tablette ?</summary><p>Non. Q1K3 demande un clavier et une souris et n'a aucun contrôle tactile, donc il ne se joue pas sur téléphone.</p></details>
+<details><summary>Quelles sont les commandes ?</summary><p>W A S D ou les flèches pour se déplacer, la souris pour viser, le bouton gauche pour tirer, le bouton droit ou la barre d'espace pour sauter, et Q, E ou la molette pour changer d'arme.</p></details>
+<details><summary>Combien y a-t-il de niveaux ?</summary><p>Deux cartes, jouées dans l'ordre. Terminer la seconde termine le jeu.</p></details>
+<details><summary>Que se passe-t-il quand je meurs ?</summary><p>La carte en cours se recharge après une courte pause, et on la recommence depuis le début.</p></details>
+<details><summary>Faut-il installer quelque chose ?</summary><p>Non. C'est une page avec WebGL, et tout navigateur de bureau actuel en dispose.</p></details>
+

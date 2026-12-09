@@ -18,7 +18,7 @@ import re
 import subprocess
 import sys
 
-SKIP_PREFIXES = ("tools/", "tmpcopy/", "node_modules/", "assets/", "proto/")
+SKIP_PREFIXES = ("tools/", "tmpcopy/", "node_modules/", "assets/", "proto/", "play/")
 TAG = '<meta name="build" content="%s">'
 TAG_RE = re.compile(r'^<meta name="build" content="[^"]*">\n', re.M)
 # The fingerprint above answers "did the pages change". This one answers "did the deploy happen":

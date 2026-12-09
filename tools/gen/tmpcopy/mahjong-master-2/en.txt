@@ -1,0 +1,69 @@
+==TITLE
+Mahjong Master 2 - Play Mahjong Solitaire Free Online
+
+==DESC
+Pair identical tiles to clear the board, but only tiles that nothing sits on and nothing blocks can be taken. A hint shows a move when you are stuck. Free.
+
+==LEDE
+A board of mahjong tiles, a pair to find at a time, and an arrangement that decides which of them you are allowed to touch.
+
+==ALT
+mahjong master 2
+
+==ARTICLE
+## What Mahjong Master 2 is
+
+A tile-matching solitaire game played on a laid-out board. You clear the board by pairing identical tiles and removing them, and the publisher is specific about which tiles count: only the ones free from constraints, meaning nothing lying over them and nothing blocking them in. That single rule is the game. The tiles do not move, nothing falls, and there is no clock running. What changes is which tiles have become reachable.
+
+## The board is the puzzle
+
+Most matching games ask you to find a pair. This one asks you to find a pair you are allowed to take. In the first minute the difference looks small, because the outer tiles are all free and the pairs are easy. It stops looking small when the board is half gone and the tiles you need are underneath the ones you have been saving.
+
+That is why the publisher's advice is about order rather than speed. Plan moves that free key tiles early on. A key tile is one that other tiles are resting on, and freeing it is worth more than clearing a pair at the edge that nothing depended on.
+
+## When you are stuck
+
+There is a hint feature, and the publisher describes exactly what it does: it points out possible moves when you are at an impasse. That is a narrower promise than it sounds. A hint that shows a legal move is not a hint that shows the right one, and the publisher's own tip says so: use the hint if you are stuck, but pause to strategise first.
+
+Read together, those two lines describe the intended way to use it. The hint is for when you genuinely cannot see a move, not for when you cannot decide between two.
+
+## Levels that get harder
+
+Finishing a board opens a tougher one. The description says the puzzles grow in difficulty as the levels advance and that they prompt strategic choices, which in this genre usually means the arrangement gets tighter rather than the tiles getting faster. Nothing in the description suggests a timer or a move limit, and the difficulty is described entirely in terms of the board.
+
+## On a phone
+
+Built portrait, and marked for phones as well as desktop. The control is a mouse or a touchscreen, and picking a tile is the whole of it, so there is no reason to prefer one device over the other. A portrait board on a portrait screen is the shape this game was drawn for.
+
+## What the description does not say
+
+It gives no level count, no timer, no scoring, no move limit, and no explanation of what happens when no moves remain on a board. It does not describe a shuffle or a reshuffle. What the page does establish is enough to start: identical tiles, pairs, the freedom rule, boards that get harder, and a hint that shows a move rather than the move.
+
+## What it costs you
+
+Free in the browser, with no download, no account and no payment.
+
+## Reading a board before you touch it
+
+The first move on any board is a look rather than a click. Free tiles sit at the edges and on the top layer, so the pairs available at the start are the pairs the layout is offering, not the pairs the level needs. Work out which tiles are holding others up, and take the matching pair that releases one of them.
+
+That habit is what carries a board. A player who takes whatever pair is easiest spends the easy pairs first and reaches the last third of the board with nothing to take, while a player who frees a buried tile on the second move still has options on the twentieth.
+
+==FAQ
+How do you play Mahjong Master 2?
+Pick two identical tiles to remove them, and keep going until the board is clear. You can only take tiles that are free, meaning nothing is lying over them and nothing is blocking them in.
+
+Which tiles can I take?
+Only the free ones. The publisher states the rule as tiles free from constraints like overlay or blockades, so a covered tile and a blocked tile both stay where they are until the tiles around them are gone.
+
+Is there a timer?
+No timer is described. The pressure in this game is the arrangement of the board, not a clock.
+
+What does the hint button do?
+It points out possible moves when you are stuck. The publisher's tip is to pause and think before you use it, because a possible move is not necessarily the right one.
+
+Does it work on a phone?
+Yes. It is built portrait and marked for phones as well as desktop, and it is played by picking tiles with a mouse or a touchscreen.
+
+Is it free?
+Yes. It plays in the browser with no download, no account and no payment.

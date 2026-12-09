@@ -1,0 +1,75 @@
+==TITLE
+Coil - Jeu d'adresse au trait, gratuit dans le navigateur
+
+==DESC
+Pilotez un trait et fermez-le en boucle autour des orbes bleus avant qu'ils explosent. Une bombe rouge dans la boucle coûte 30 d'énergie. Gratuit, sans compte.
+
+==LEDE
+Pas de bouton de tir, pas de saut. Un trait, un pointeur qui le mène, et une règle qui tue tout ce que le trait parvient à refermer autour de lui.
+
+==ALT
+Screenshot: Coil by Hakim El Hattab, MIT licence
+
+==ARTICLE
+## Ce qu'est Coil
+
+Un jeu d'arcade qui consiste à piloter un seul trait. Le pointeur déplace la tête du trait, le trait s'étire derrière elle, et quand la tête croise son propre sillage la boucle se ferme. Tout ce qui se trouve dans cette boucle meurt. C'est toute la règle, et le jeu l'énonce sur son propre écran de départ : enfermez les orbes bleus avant qu'ils explosent, et gagnez des points bonus en en enfermant plusieurs d'un coup.
+
+Hakim El Hattab l'a créé et publié sous licence MIT. Le jeu tourne à partir de fichiers statiques dans le navigateur, sans compte, sans installation et sans aucune requête réseau.
+
+## La boucle est le seul geste
+
+Il n'y a rien à presser. La seule décision, encore et encore, c'est où va la tête du trait, et la boucle est ce que cette décision produit. Pour prendre un orbe, il faut dessiner une forme fermée autour de lui avec le même trait qui essaie de ne pas toucher les bords.
+
+Et la forme doit être petite. Le sillage est une queue courte de longueur fixe, pas un serpent sans fin : une boucle ne se ferme que si la tête revient croiser le dernier tronçon de trait derrière elle. Un grand balayage d'un bord à l'autre ne peut pas se fermer, quelle que soit son allure, parce qu'au moment où la tête revient, le début du balayage n'existe plus.
+
+## L'énergie, et l'addition qui termine une manche
+
+La barre en haut à gauche porte le mot ENERGY et démarre pleine à 100. Enfermer un orbe bleu rapporte un point. Un orbe bleu qui arrive au bout de sa vie en coûte trente. Enfermer une bombe rouge en coûte trente et remet le multiplicateur à son plancher.
+
+Cette asymétrie est la courbe de difficulté, et le calcul vaut la peine avant la première manche. L'énergie ne se gagne pas plus vite qu'au compte-gouttes d'un point par orbe, alors qu'un seul orbe laissé expirer coûte un mois de bonne conduite. Trois orbes qui expirent terminent une manche partie à pleine énergie. Un orbe vit environ huit secondes, donc le plateau est toujours à une demi-minute de la fin.
+
+## Les bombes sont le piège, pas le chronomètre
+
+Les bombes rouges sont le second type d'objet sur le plateau, et elles se comportent à l'inverse des orbes bleus dans les deux sens. Laissée tranquille, une bombe s'efface quand son temps est écoulé et ne coûte rien. Enfermée, elle prend trente d'énergie et fait retomber le multiplicateur.
+
+La bombe n'est donc pas une menace à éliminer, c'est un trou autour duquel il ne faut pas fermer sa boucle. Le moment délicat est celui où une bombe dérive près d'un orbe convoité, parce qu'une boucle assez large pour l'orbe peut l'être aussi pour les deux.
+
+## La difficulté arrive en mouvement
+
+Une manche s'ouvre sur deux orbes et un plateau immobile. Leur nombre grimpe au fil de la manche, et au bout de deux secondes les orbes se mettent à dériver et à rebondir sur les bords. La disposition bien rangée qu'on lisait au premier instant disparaît presque tout de suite, et le plateau devient un ensemble de cibles mobiles qui ne restent pas où on les a laissées.
+
+## Trois chiffres dans le coin
+
+L'affichage est discret : énergie, temps écoulé, score. Le temps monte et rien ne s'arrête à une limite de temps ; la manche se termine quand l'énergie tombe à zéro. Le score bouge de deux façons à la fois, une progression lente pour être resté en vie et trente points par orbe enfermé, multipliés par un facteur qui monte à chaque orbe pris dans la même boucle et plafonne à quatre.
+
+## Commandes, et le téléphone
+
+Sur ordinateur, l'aire de jeu fait 900 sur 510 et la souris pilote. Sur écran tactile, le jeu étire l'aire de jeu à la fenêtre et lit le doigt directement sur la toile, si bien qu'un glissement déplace la tête du trait exactement comme la souris. Un téléphone tenu en travers est plus proche de la forme d'origine, mais la version tactile remplit la fenêtre qu'on lui donne.
+
+## Sur une machine lente
+
+Six secondes après le début d'une manche, le jeu mesure sa propre cadence. Si la moyenne est descendue sous trente images par seconde, il propose de désactiver les effets de grille, la toile de fond animée derrière l'aire de jeu. Un clic les coupe et le jeu lui-même ne change pas, ce qui est une proposition raisonnable de la part d'un jeu joué sur téléphone.
+
+## Ce qu'il n'a pas
+
+Pas de niveaux, pas de déblocages, pas de score sauvegardé, pas de second mode. Appuyer sur le bouton de départ remet le score à zéro, donc chaque manche repart à égalité, et la seule chose qui passe d'une manche à l'autre, c'est ce que vous avez appris sur les petites boucles. C'est un jeu de deux minutes, et il se termine quand l'énergie se termine.
+
+==FAQ
+Coil est-il gratuit ?
+Oui. Il tourne dans le navigateur, sans installation, sans compte et sans paiement.
+
+Comment détruire un orbe ?
+Dessinez une boucle fermée autour de lui. Le trait se ferme quand la tête croise son propre sillage, et tout ce qui est dans la boucle meurt à cet instant.
+
+Pourquoi ma manche s'est-elle arrêtée ?
+L'énergie est tombée à zéro. La barre part de 100, un orbe bleu qui expire en prend 30, et enfermer une bombe rouge en prend 30 aussi.
+
+À quoi servent les bombes rouges ?
+À rien si on les laisse tranquilles, elles s'effacent à la fin de leur temps. Les enfermer coûte 30 d'énergie et remet le multiplicateur à zéro.
+
+Combien de temps vit un orbe ?
+Environ huit secondes, et c'est pourquoi trois orbes manqués terminent une manche commencée avec toute l'énergie.
+
+Est-ce que ça marche sur téléphone ?
+Oui. La toile lit le toucher directement, un glissement du doigt pilote le trait, et l'aire de jeu remplit la fenêtre.

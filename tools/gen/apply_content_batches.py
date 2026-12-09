@@ -45,7 +45,7 @@ MANIFEST = [
     "inventory_1.json",
     "inventory_2.json",
     "openings.json",
-] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json"]
+] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json"]
 
 
 def rows():
@@ -57,12 +57,18 @@ def rows():
     row for the same slug, language and block, the later one wins - that is how a corrected batch
     replaces the row it supersedes.
     """
+    # The badge pass is appended here, not written into the list above, so this line lands
+    # whatever the list above ends with. It goes last on purpose: 10_backfill_12 writes the
+    # text this batch rewrites, so this batch has to run after it.
+    manifest = list(MANIFEST)
+    if "24_badge_fire_water.json" not in manifest:
+        manifest.append("24_badge_fire_water.json")
     present = {p.name for p in BATCH.glob("*.json")}
-    unknown = sorted(present - set(MANIFEST))
+    unknown = sorted(present - set(manifest))
     if unknown:
         raise SystemExit("apply_content_batches: batch file not in the manifest: %s" % ", ".join(unknown))
     out = []
-    for name in MANIFEST:
+    for name in manifest:
         f = BATCH / name
         if f.exists():
             out += json.loads(f.read_text(encoding="utf-8"))

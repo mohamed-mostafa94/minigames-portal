@@ -267,10 +267,10 @@ SPECS = {
         fig=("Fire and Water Stickman: a block world level with grass-topped dirt, grey stone, birch trees and a pool of water, two small stickmen at the left edge, one blue and one orange-red, a small key diagram above them showing W A S D and the arrow keys, blue discs and two gold keys to collect, grey spikes, a spinning blade, a metal gate hanging from a block, and a top bar with pause and menu buttons, two key icons and a heart counter at 5", "Fire and Water Stickman: مرحلة في عالم من المكعبات بأسطح عشبية فوق تراب بني وحجر رمادي وأشجار بتولا وبركة ماء، وشخصيتان عصويتان صغيرتان عند الحافة اليسرى، زرقاء وبرتقالية حمراء، وفوقهما رسم مفاتيح صغير يُظهر W A S D ومفاتيح الأسهم، وأقراص زرقاء ومفتاحان ذهبيان للجمع، وأشواك رمادية وشفرة دوّارة وبوابة معدنية معلّقة من مكعب، وشريط أعلى فيه زرا إيقاف مؤقت وقائمة وأيقونتا مفتاح وعدّاد قلوب عند 5", "Fire and Water Stickman : un niveau en monde de blocs avec des dessus d'herbe sur de la terre brune, de la pierre grise, des bouleaux et un bassin d'eau, deux petits bonshommes bâtons au bord gauche, un bleu et un orange-rouge, un petit schéma de touches au-dessus montrant W A S D et les flèches, des disques bleus et deux clés dorées à ramasser, des piques grises, une lame qui tourne, une grille métallique suspendue à un bloc, et une barre du haut avec pause, menu, deux icônes de clé et un compteur de cœurs à 5"),
         genre_en="Platform",
         players=("2 players", "لاعبان", "2 joueurs"),
-        platform=("Browser – desktop", "المتصفّح – حاسب", "Navigateur – ordinateur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
         price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
-        control=("Keyboard", "لوحة مفاتيح", "Clavier"),
-        control2=("WASD for one player and the arrow keys for the other, with a double jump", "WASD لأحد اللاعبين ومفاتيح الأسهم للآخر، مع قفزة مزدوجة", "WASD pour un joueur et les flèches pour l'autre, avec un double saut"),
+        control=("Keyboard or finger", "لوحة مفاتيح أو إصبع", "Clavier ou doigt"),
+        control2=("WASD for one player and the arrow keys for the other, with a double jump, and on a phone a touch on the screen", "WASD لأحد اللاعبين ومفاتيح الأسهم للآخر، مع قفزة مزدوجة، وعلى الهاتف لمسة على الشاشة", "WASD pour un joueur et les flèches pour l'autre, avec un double saut ; sur téléphone, un toucher de l'écran"),
     ),
     "2-player-red-blue-pirates": dict(
         title="2 Player Red Blue Pirates",
@@ -1106,6 +1106,23 @@ SPECS = {
         price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
         control=("Mouse or finger", "فأرة أو إصبع", "Souris ou doigt"),
         control2=("Drag across the part you want to erase", "اسحب على الجزء الذي تريد محوه", "Faites glisser sur la partie à effacer"),
+    ),
+    "mahjong-master-2": dict(
+        title="Mahjong Master 2",
+        alt="mahjong master 2",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        embed="https://play.gamepix.com/mahjong-master-2/embed?sid=99N79",
+        w=390, h=844,
+        poster=(292, 632),
+        fig=("Mahjong Master 2, level one: nine mahjong tiles laid out in three rows on a green felt table, bamboo and circle suits with a red eight-character tile among them, a three-star level bar at the top with two stars filled, a pause button bottom left, and a shuffle counter reading 5x beside its button",
+             "ماهجونغ ماستر 2، المرحلة الأولى: تسع قطع ماهجونغ في ثلاثة صفوف على طاولة جوخ خضراء، من أطقم الخيزران والدوائر وبينها قطعة حمراء بالرقم ثمانية، وشريط ثلاث نجوم في الأعلى نجمتان منه مملوءتان، وزر إيقاف مؤقت أسفل اليسار، وعدّاد خلط يقرأ 5x إلى جانب زرّه",
+             "Mahjong Master 2, niveau un : neuf tuiles de mah-jong en trois rangées sur une table de feutre verte, séries bambou et cercles avec une tuile rouge à huit caractères, une barre de trois étoiles en haut dont deux sont remplies, un bouton pause en bas à gauche et un compteur de mélange affichant 5x"),
+        genre_en="Puzzle & Brain",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Tap or click", "المس أو اضغط", "Touchez ou cliquez"),
+        control2=("Tap a tile, then tap its matching pair to clear them", "المس قطعة ثم المس القطعة المطابقة لها لإزالتهما", "Touchez une tuile puis sa paire pour les retirer"),
     ),
     "sands-of-anubis": dict(
         title="Sands of Anubis",
@@ -2061,12 +2078,124 @@ NEEDS_MOUSE = {
     "fr": "Nécessite une souris - à jouer sur ordinateur.",
 }
 
+# The third state, and the two shapes it takes. A badge that tells the visitor
+# something true and still lets them start the game: the touch game where the
+# keyboard is only the desktop path, and the keyboard game the publisher still
+# lists for phones. Neither of these gates anything.
+INFO_TOUCH = {
+    "en": "Plays on touch - the keyboard is optional",
+    "ar": "تعمل باللمس - لوحة المفاتيح اختيارية",
+    "fr": "Se joue au doigt - le clavier est facultatif",
+}
+INFO_KEYS = {
+    "en": "Needs a keyboard - best on a computer",
+    "ar": "تحتاج لوحة مفاتيح - الأفضل على حاسب",
+    "fr": "Nécessite un clavier - mieux sur ordinateur",
+}
+# Absolute, in the poster's top inline-start corner: it must not reflow the Play
+# button (measured at 390x844 and 320x568 the circle stays at its own y), and the
+# poster is a still, so a corner label is the one place that covers no control.
+INFO_CSS = ('.poster .ctl-note{position:absolute;top:8px;inset-inline-start:8px;z-index:3;'
+            'font-size:11.5px;font-weight:700;border-radius:999px;padding:4px 10px;'
+            'max-width:calc(100% - 16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'
+            'color:#bff3e8;background:rgba(13,7,36,.82);border:1px solid rgba(45,212,191,.55)}'
+            '.poster .ctl-note.warn{color:#ffd9a0;border-color:rgba(255,202,40,.55)}')
+
+# The third state, and the two shapes it takes. A badge that tells the visitor
+# something true and still lets them start the game: the touch game where the
+# keyboard is only the desktop path, and the keyboard game the publisher still
+# lists for phones. Neither of these gates anything.
+INFO_TOUCH = {
+    "en": "Plays on touch - the keyboard is optional",
+    "ar": "تعمل باللمس - لوحة المفاتيح اختيارية",
+    "fr": "Se joue au doigt - le clavier est facultatif",
+}
+INFO_KEYS = {
+    "en": "Needs a keyboard - best on a computer",
+    "ar": "تحتاج لوحة مفاتيح - الأفضل على حاسب",
+    "fr": "Nécessite un clavier - mieux sur ordinateur",
+}
+
 
 def needs_text(slug):
     """The requirement line, worded for the input the allowance actually allows."""
     parts = _allowance_parts(slug)
     toks = {x.strip() for x in parts[1].split(",") if x.strip()} if parts and len(parts) > 1 else set()
     return NEEDS_MOUSE if toks == {"mouse"} else NEEDS
+
+KEYS = {"keyboard", "arrows"}
+
+
+def control_state(slug):
+    """The badge state the allowance implies, and the only place it is decided.
+
+    blocked  no touch path and a desktop-only platform: the page says so before the
+             tap and, below the desktop breakpoint, does not start the game.
+    touch    a finger token and a keyboard token: solo play works on touch and the
+             keyboard is the optional path (a second player, or a desktop). The page
+             says so and still starts.
+    keys     a keyboard token and no finger token, but the allowance still lists a
+             phone platform: the page warns and still starts. Blocking a game the
+             publisher lists for phones is the publisher's call, not ours.
+    none     everything else: nothing to warn about.
+    """
+    parts = _allowance_parts(slug)
+    if parts is None:
+        return "none"
+    toks = {x.strip() for x in parts[1].split(",") if x.strip()}
+    plat = {x.strip() for x in parts[2].split(",") if x.strip()} if len(parts) > 2 else set()
+    if "finger" not in toks and plat == {"desktop"}:
+        return "blocked"
+    if toks & KEYS:
+        return "touch" if "finger" in toks else "keys"
+    return "none"
+
+
+def state_note(slug, lang):
+    """The non-blocking badge markup for the two informational states, or ''."""
+    st = control_state(slug)
+    if st == "touch":
+        return '<span class="ctl-note">%s</span>' % INFO_TOUCH[lang]
+    if st == "keys":
+        return '<span class="ctl-note warn">%s</span>' % INFO_KEYS[lang]
+    return ""
+
+KEYS = {"keyboard", "arrows"}
+
+
+def control_state(slug):
+    """The badge state the allowance implies, and the only place it is decided.
+
+    blocked  no touch path and a desktop-only platform: the page says so before the
+             tap and, below the desktop breakpoint, does not start the game.
+    touch    a finger token and a keyboard token: solo play works on touch and the
+             keyboard is the optional path (a second player, or a desktop). The page
+             says so and still starts.
+    keys     a keyboard token and no finger token, but the allowance still lists a
+             phone platform: the page warns and still starts. Blocking a game the
+             publisher lists for phones is the publisher's call, not ours.
+    none     everything else: nothing to warn about.
+    """
+    parts = _allowance_parts(slug)
+    if parts is None:
+        return "none"
+    toks = {x.strip() for x in parts[1].split(",") if x.strip()}
+    plat = {x.strip() for x in parts[2].split(",") if x.strip()} if len(parts) > 2 else set()
+    if "finger" not in toks and plat == {"desktop"}:
+        return "blocked"
+    if toks & KEYS:
+        return "touch" if "finger" in toks else "keys"
+    return "none"
+
+
+def state_note(slug, lang):
+    """The non-blocking badge line for the two informational states."""
+    st = control_state(slug)
+    if st == "touch":
+        return '<span class="ctl-note">%s</span>' % INFO_TOUCH[lang]
+    if st == "keys":
+        return '<span class="ctl-note warn">%s</span>' % INFO_KEYS[lang]
+    return ""
 PLAYREQ_CSS = ('.poster .play-req{position:relative;z-index:1;font-size:12.5px;font-weight:700;'
                'color:#ffd9a0;background:rgba(255,202,40,.16);border:1px solid rgba(255,202,40,.5);'
                'border-radius:999px;padding:5px 12px;margin:0 10px;text-align:center;max-width:92%}')
@@ -2143,6 +2272,7 @@ def build(slug, lang, dry=False):
             raise SystemExit(f"{slug}:{lang}: {what} matched {n} times, need 1")
         s = re.sub(pattern, repl, s, count=1, flags=re.S)
 
+    state = control_state(slug)
     # head
     once(r"<title>.*?</title>", "<title>%s</title>" % p["TITLE"], "title")
     d = p["DESC"]
@@ -2186,7 +2316,7 @@ def build(slug, lang, dry=False):
              "turn-the-phone cue")
         once(r'<body ', '<body class="rot-play" ', "body rot-play")
     # a game the allowance says needs a computer must say so before the tap, not after it
-    if allowance_caption(slug) == "computer":
+    if state == "blocked":
         once(r'<span class="play-sub">[^<]*</span>',
              '<span class="play-sub">%s</span>' % CAPTION[lang], "stage caption")
         once(r'<span class="play-circle">',
@@ -2202,6 +2332,11 @@ def build(slug, lang, dry=False):
         if GATE_CSS not in s:
             s = s.replace('</style>', GATE_CSS + '</style>', 1)
         once(r'</body>', GATE_JS + '\n</body>', "gate guard")
+    # the informational states: a badge in the poster, and the Play button stays
+    if state in ("touch", "keys"):
+        once(r'<span class="play-circle">', state_note(slug, lang) + '\n        <span class="play-circle">', "stage note")
+        if INFO_CSS not in s:
+            s = s.replace('</style>', INFO_CSS + '</style>', 1)
     once(r'(<span class="chip">)[^<]*(</span>)', lambda m: m.group(1) + spec["category"][LANGS.index(lang)] + m.group(2), "stage chip")
     if spec.get("crumb_href"):
         # only the crumb inside the breadcrumb nav; the header and footer carry category links too

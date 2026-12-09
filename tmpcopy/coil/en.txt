@@ -1,0 +1,41 @@
+==TITLE
+Coil - Play the Reflex Trail Game Free in Your Browser
+
+==DESC
+Steer one glowing line and close it into a loop around blue orbs before they explode. A red bomb inside the loop costs you. Free, no install, mouse or finger.
+
+==LEDE
+There is no fire button and no jump. There is a line, a pointer that leads it, and a rule that kills whatever the line manages to close itself around.
+
+==ALT
+Screenshot: Coil by Hakim El Hattab, MIT licence
+
+==ARTICLE
+<h2 class="sec">What Coil is</h2>
+<p>An arcade game about steering one line. Your pointer moves the head of the line, the line trails behind it, and when the head crosses the trail the loop closes. Whatever is inside that loop dies. That is the whole rule, and the game states it on its own start screen: enclose the blue orbs before they explode, and gain bonus points for enclosing several at once.</p>
+<p>Hakim El Hattab made it and released it under the MIT licence. It runs from static files in the browser with no account, no install and no network call.</p>
+<h2 class="sec">The loop is the only verb</h2>
+<p>There is nothing to press. The single decision, over and over, is where the head of the line goes next, and the loop is what that decision produces. To take an orb you have to draw a closed shape around it with the same line that is trying not to run into a wall.</p>
+<p>The shape has to be small. The trail is a fixed short tail rather than an endless snake, so a loop only closes if the head comes back across the last stretch of line behind it. A wide sweep across the board cannot close, however good it looks, because by the time the head comes round the beginning of the sweep is no longer there.</p>
+<h2 class="sec">Energy, and the arithmetic that ends a round</h2>
+<p>The bar at the top left is labelled ENERGY and starts full at 100. Enclosing a blue orb adds one point. A blue orb that reaches the end of its life takes thirty. Enclosing a red bomb takes thirty and resets the multiplier.</p>
+<p>That asymmetry is the difficulty curve, and it is worth doing the sum before the first round. Energy cannot be earned faster than a trickle of one point per orb, while a single orb left to expire costs a month of good play. Three orbs timing out will end a round that started full. An orb lives roughly eight seconds, so the board is always about half a minute away from being over.</p>
+<h2 class="sec">Bombs are the trap, not the timer</h2>
+<p>The red bombs are the second kind of object on the board, and they behave differently from the blue orbs in both directions. Left alone, a bomb fades out when its time runs out and costs nothing. Enclosed, it takes thirty energy and drops the multiplier back to its floor.</p>
+<p>So the bomb is not a threat you have to clear. It is a hole you must not draw your loop around, and the awkward moment is the one where a bomb drifts close to a blue orb you wanted, because a loop big enough for the orb may be big enough for both.</p>
+<h2 class="sec">Difficulty arrives as movement</h2>
+<p>A round opens with a couple of orbs on a still board. The count grows as the round runs, and after two seconds the orbs begin to drift and bounce off the edges. The tidy arrangement you read in the first moment is gone almost immediately, and from then on the board is a set of moving targets that will not stay where you left them.</p>
+<h2 class="sec">Three numbers in the corner</h2>
+<p>The heads-up display is small: energy, elapsed time, score. Time counts upward and nothing ends at a time limit; the round ends when energy reaches zero. The score moves in two ways at once, a slow tick for staying alive and thirty points per orb enclosed, multiplied by a factor that climbs with each orb taken in the same loop and stops at four.</p>
+<h2 class="sec">Controls, and the phone</h2>
+<p>On a desktop the playfield is a fixed 900 by 510 and the mouse steers. On a touch screen the game sizes the playfield to the window and reads the finger directly on the canvas, so a drag moves the head of the line exactly as the mouse does. A phone held sideways is closest to the shape the board was designed at, but the touch build fills whatever window it is given.</p>
+<h2 class="sec">On a slow machine</h2>
+<p>Six seconds into a round the game checks its own frame rate. If the average has dropped under thirty frames a second it offers to disable the grid effects, the animated background behind the playfield. One click turns them off and the game itself is unchanged, which is a reasonable thing for a game to offer on a phone.</p>
+<h2 class="sec">What it does not have</h2>
+<p>No levels, no unlocks, no saved score, no second mode. Pressing start resets the score to nothing, so every round begins level, and the only thing that carries between rounds is what you learned about drawing small loops. It is a two-minute game and it ends when the energy does.</p>
+
+==FAQ
+<details><summary>Is Coil free to play? Yes. It runs in the browser with nothing to install, no account and no payment.</summary><p>How do I destroy an orb? Draw a closed loop around it. The line closes when the head crosses its own trail, and everything inside the loop dies at that moment.</p></details>
+<details><summary>Why did my round end? Energy reached zero. The bar starts at 100, a blue orb that expires takes 30, and enclosing a red bomb takes 30 as well.</summary><p>What do the red bombs do? Nothing if you leave them alone; they fade out when their time runs out. Enclosing one costs 30 energy and resets your score multiplier.</p></details>
+<details><summary>How long does an orb last? Roughly eight seconds before it expires, which is why three missed orbs end a round that started with full energy.</summary><p>Does it work on a phone? Yes. The canvas reads touch directly, so a finger drag steers the line, and the playfield fills the window.</p></details>
+

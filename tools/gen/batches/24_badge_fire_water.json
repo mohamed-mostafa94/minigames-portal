@@ -1,0 +1,50 @@
+[
+ {
+  "slug": "fire-and-water-stickman",
+  "lang": "en",
+  "block": "body",
+  "kind": "replace",
+  "old": "<p>The publisher lists the controls as WASD plus the arrow keys, which is one set of keys for each player, with a double jump available. The page treats this as a game for a computer keyboard, and keeps it off the phone shelves. Two people share one screen and one keyboard, and neither of you can finish a level without the other.</p>",
+  "new": "<p>The publisher lists the controls as WASD plus the arrow keys, which is one set of keys for each player, with a double jump available, and on a phone a touch on the screen. Two people share one screen, and on a computer one keyboard, and neither of you can finish a level without the other.</p>"
+ },
+ {
+  "slug": "fire-and-water-stickman",
+  "lang": "en",
+  "block": "faq",
+  "kind": "answer",
+  "old": "Can I play on a phone?",
+  "new": "Yes. The publisher lists WASD and the arrow keys for the two players on a computer, and a touch on the screen on a phone, so the game runs on a phone and on a computer."
+ },
+ {
+  "slug": "fire-and-water-stickman",
+  "lang": "ar",
+  "block": "body",
+  "kind": "replace",
+  "old": "<p>يذكر الناشر التحكم بمفاتيح WASD مع مفاتيح الأسهم، أي مجموعة مفاتيح لكل لاعب، مع قفزة مزدوجة. تعدّها الصفحة لعبة للوحة مفاتيح الحاسوب وتُبقيها بعيدًا عن رفوف الهاتف. يتشارك شخصان شاشة ولوحة مفاتيح واحدة، ولا يستطيع أحدكما إنهاء مرحلة دون الآخر.</p>",
+  "new": "<p>يذكر الناشر التحكم بمفاتيح WASD مع مفاتيح الأسهم، أي مجموعة مفاتيح لكل لاعب، مع قفزة مزدوجة، وعلى الهاتف لمسة على الشاشة. يتشارك شخصان شاشة واحدة، وعلى الحاسب لوحة مفاتيح واحدة، ولا يستطيع أحدكما إنهاء مرحلة دون الآخر.</p>"
+ },
+ {
+  "slug": "fire-and-water-stickman",
+  "lang": "ar",
+  "block": "faq",
+  "kind": "answer",
+  "old": "هل يمكنني اللعب على الهاتف؟",
+  "new": "نعم. يذكر الناشر مفاتيح WASD ومفاتيح الأسهم للاعبين على الحاسب، ولمسة على الشاشة على الهاتف، فتعمل اللعبة على الهاتف وعلى الحاسب."
+ },
+ {
+  "slug": "fire-and-water-stickman",
+  "lang": "fr",
+  "block": "body",
+  "kind": "replace",
+  "old": "<p>L'éditeur indique les commandes WASD plus les flèches, soit un jeu de touches par joueur, avec un double saut possible. La page le traite comme un jeu pour clavier d'ordinateur et le garde hors des étagères du téléphone. Deux personnes partagent un écran et un clavier, et aucun de vous ne peut finir un niveau sans l'autre.</p>",
+  "new": "<p>L'éditeur indique les commandes WASD plus les flèches, soit un jeu de touches par joueur, avec un double saut possible, et sur téléphone un toucher de l'écran. Deux personnes partagent un écran, et sur ordinateur un clavier, et aucun de vous ne peut finir un niveau sans l'autre.</p>"
+ },
+ {
+  "slug": "fire-and-water-stickman",
+  "lang": "fr",
+  "block": "faq",
+  "kind": "answer",
+  "old": "Peut-on y jouer sur téléphone ?",
+  "new": "Oui. L'éditeur indique WASD et les flèches pour les deux joueurs sur ordinateur, et un toucher de l'écran sur téléphone : le jeu tourne sur téléphone comme sur ordinateur."
+ }
+]

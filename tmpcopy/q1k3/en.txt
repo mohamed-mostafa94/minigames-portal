@@ -1,0 +1,43 @@
+==TITLE
+Q1K3 - Play the Free 3D Shooter in Your Browser
+
+==DESC
+A complete 3D shooter in one browser page: two maps, keys to find, three weapons, five kinds of enemy. Keyboard and mouse only, with no touch controls.
+
+==LEDE
+A shooter that fits in thirteen kilobytes and still has a map to explore, doors that need keys, and enemies that shoot back. It needs a keyboard and a mouse, so a phone cannot play it.
+
+==ALT
+Screenshot: Q1K3 by Dominic Szablewski, MIT licence
+
+==ARTICLE
+<h2 class="sec">What Q1K3 is</h2>
+<p>A first-person shooter that runs in a browser tab with nothing installed, made by Dominic Szablewski for the 2021 js13k competition, where the whole game has to fit in thirteen kilobytes. It is MIT licensed, the music is by Andreas Lösch, and the game itself is a single page that opens on a title screen reading CLICK TO START.</p>
+<p>The page draws into a canvas 320 pixels wide and 180 high and scales it up with pixelated rendering, so the look is deliberately coarse: chunky textures, hard edges, and enemies that read as shapes before they read as monsters. Underneath that look the game is a real shooter with health, ammo, doors and a way out.</p>
+<h2 class="sec">It needs a keyboard and a mouse, and this is the first thing to know</h2>
+<p>Q1K3 has no touch controls. The code listens for keys, mouse movement and mouse buttons, and nothing else, so a phone or a tablet loads the page, shows the start screen, and then has nothing to give it. There are no on-screen sticks and no tap-to-move fallback.</p>
+<p>It also needs WebGL, which every current desktop browser has. If you are reading this on a phone, the honest answer is that this one is not for that device; the arcade shelf has games that are.</p>
+<h2 class="sec">Two maps, not one corridor</h2>
+<p>The game ships two maps and plays them in order. Clear the first and the second loads; clear the second and the screen says THE END. Dying does not send you back to the first map, it reloads the map you were on after a two-second pause, so a bad fight costs you the progress inside that map rather than the whole run.</p>
+<p>Each map is one continuous place rather than a corridor with a door at the end. Rooms loop back on themselves, and a door you cannot open yet is usually the game telling you to go another way first.</p>
+<h2 class="sec">Three weapons, and the first one never runs dry</h2>
+<p>You start with a shotgun that has unlimited ammunition. The counter in the corner shows an infinity symbol instead of a number while you are holding it, which makes it the weapon you can always fall back on.</p>
+<p>Two more are found on the map as pickups: a rapid nailgun with a hundred rounds in it, and a grenade launcher with ten. Ammunition pickups top them up by fifty nails or ten grenades, so the heavy weapon stays a decision rather than a habit. Health starts at 100 and health pickups restore 25.</p>
+<h2 class="sec">Five kinds of enemy</h2>
+<p>The game carries five enemy types, and the range between them is wide. The lightest dies to a couple of hits and the heaviest takes a long fight and throws projectiles at you while you are having it. Several of them attack at range rather than waiting to be walked into, which is why standing still to line up a shot is the fastest way to lose health you cannot get back.</p>
+<h2 class="sec">Keys, doors and the way out</h2>
+<p>A key on the floor prints YOU GOT THE KEY when you touch it, and a locked door prints YOU NEED THE KEY until you have one. The exit is a thing you walk into rather than a button you press.</p>
+<h2 class="sec">The controls in full</h2>
+<p>Move with W A S D or the arrow keys. Look with the mouse. The left button fires and the right button jumps, and Space jumps too, so either hand can do it. Q and E change weapon, and so does the mouse wheel.</p>
+<p>The page also carries three settings under the canvas: a mouse speed slider from 1 to 50 that starts at 10, an invert checkbox for players who want the vertical axis the other way round, and a fullscreen button. The key map has nothing bound to pause or to a menu, so a run is continuous from the click to the end.</p>
+<h2 class="sec">What it does not have</h2>
+<p>No story, no cutscenes, no difficulty setting, no saved progress. It opens on the thing itself, which is the shape a thirteen-kilobyte game has to take: there is no room for anything that is not the game. What is there is a small, complete shooter that you can finish in one sitting and that plays better on the second run, when you know which door the key opens.</p>
+
+==FAQ
+<details><summary>Is Q1K3 free?</summary><p>Yes. It runs in the browser with no install, no account and no payment.</p></details>
+<details><summary>Does it work on a phone or a tablet?</summary><p>No. Q1K3 needs a keyboard and a mouse and has no touch controls at all, so it will not play on a phone.</p></details>
+<details><summary>What are the controls?</summary><p>W A S D or the arrow keys to move, the mouse to look, the left button to fire, the right button or Space to jump, and Q, E or the mouse wheel to change weapon.</p></details>
+<details><summary>How many levels are there?</summary><p>Two maps, played in order. Finishing the second ends the game.</p></details>
+<details><summary>What happens when I die?</summary><p>The map you were on reloads after a short pause, and you start it again from the beginning.</p></details>
+<details><summary>Do I need to install anything?</summary><p>No. It is one page with WebGL, and every current desktop browser has that.</p></details>
+

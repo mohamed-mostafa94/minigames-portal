@@ -1,0 +1,41 @@
+==TITLE
+Mahjong Master 2 - Solitaire Mahjong gratuit en ligne
+
+==DESC
+Associez des tuiles identiques pour vider le plateau, mais seules les tuiles sans rien dessus ni rien qui les bloque sont prenables. Un indice. Gratuit.
+
+==LEDE
+Un plateau de tuiles de mahjong, une paire à trouver à la fois, et une disposition qui décide desquelles vous avez le droit de toucher.
+
+==ALT
+mahjong master 2
+
+==ARTICLE
+<h2 class="sec">Ce qu'est Mahjong Master 2</h2>
+<p>Un jeu de solitaire par associations, joué sur un plateau déjà disposé. On vide le plateau en associant des tuiles identiques et en les retirant, et l'éditeur est précis sur celles qui comptent : seulement les tuiles libres de contraintes, c'est-à-dire sans rien au-dessus d'elles et sans rien qui les bloque. Cette seule règle fait le jeu. Les tuiles ne bougent pas, rien ne tombe, et aucune horloge ne tourne. Ce qui change, c'est quelles tuiles sont devenues accessibles.</p>
+<h2 class="sec">Le plateau est l'énigme</h2>
+<p>La plupart des jeux d'association demandent de trouver une paire. Celui-ci demande de trouver une paire qu'on a le droit de prendre. Dans la première minute, la différence paraît mince, parce que les tuiles des bords sont toutes libres et les paires faciles. Elle cesse de paraître mince quand la moitié du plateau a disparu et que les tuiles qu'il vous faut dorment sous celles que vous gardiez.</p>
+<p>C'est pourquoi le conseil de l'éditeur porte sur l'ordre et non sur la vitesse : prévoyez les coups qui libèrent tôt les tuiles clés. Une tuile clé est celle sur laquelle d'autres reposent, et la libérer vaut plus que retirer une paire au bord dont rien ne dépendait.</p>
+<h2 class="sec">Lire un plateau avant d'y toucher</h2>
+<p>Le premier coup, sur n'importe quel plateau, est un regard et non un clic. Les tuiles libres sont sur les bords et sur la couche supérieure, donc les paires disponibles au départ sont celles que la disposition propose, pas celles dont le niveau a besoin. Repérez les tuiles qui en soutiennent d'autres, et prenez la paire qui en libère une.</p>
+<p>Cette habitude porte un plateau jusqu'au bout. Celui qui prend la paire la plus facile dépense les paires faciles d'abord et arrive au dernier tiers sans rien à prendre, alors que celui qui libère une tuile enterrée au deuxième coup a encore des options au vingtième.</p>
+<h2 class="sec">Quand vous êtes bloqué</h2>
+<p>Le jeu a un bouton d'indice, et l'éditeur décrit exactement ce qu'il fait : il signale les coups possibles quand vous êtes dans une impasse. C'est une promesse plus étroite qu'elle n'en a l'air. Un indice qui montre un coup autorisé n'est pas un indice qui montre le bon, et l'astuce de l'éditeur le dit elle-même : servez-vous de l'indice si vous êtes bloqué, mais arrêtez-vous pour réfléchir d'abord.</p>
+<p>Lus ensemble, ces deux points décrivent l'usage prévu. L'indice est pour celui qui ne voit aucun coup, pas pour celui qui hésite entre deux.</p>
+<h2 class="sec">Des niveaux qui se durcissent</h2>
+<p>Terminer un plateau en ouvre un plus difficile. La fiche dit que les énigmes gagnent en difficulté au fil des niveaux et qu'elles demandent des choix stratégiques, ce qui, dans ce genre, veut dire d'habitude que la disposition se resserre et non que les tuiles accélèrent. Rien dans la fiche ne suggère de chronomètre ni de limite de coups, et la difficulté est décrite entièrement par le plateau.</p>
+<h2 class="sec">Sur un téléphone</h2>
+<p>Conçu en portrait et annoncé pour téléphone comme pour ordinateur. La commande est la souris ou l'écran tactile, et choisir une tuile, c'est tout : il n'y a donc aucune raison de préférer un appareil à l'autre. Un plateau vertical sur un écran vertical, c'est la forme pour laquelle ce jeu a été dessiné.</p>
+<h2 class="sec">Ce que la fiche ne dit pas</h2>
+<p>Elle ne donne ni nombre de niveaux, ni chronomètre, ni score, ni limite de coups, et elle n'explique pas ce qui arrive quand plus aucun coup n'est possible sur un plateau. Elle ne décrit ni mélange ni redistribution. Ce qu'elle établit suffit pour commencer : des tuiles identiques, des paires, la règle de liberté, des plateaux qui se durcissent, et un indice qui montre un coup et non le coup.</p>
+<h2 class="sec">Ce que ça vous coûte</h2>
+<p>Gratuit dans le navigateur, sans installation, sans compte et sans paiement.</p>
+
+==FAQ
+<details><summary>Comment jouer à Mahjong Master 2 ?</summary><p>Choisissez deux tuiles identiques pour les retirer, et continuez jusqu'à ce que le plateau soit vide. Vous ne pouvez prendre que des tuiles libres, c'est-à-dire sans rien au-dessus d'elles et sans rien qui les bloque.</p></details>
+<details><summary>Quelles tuiles puis-je prendre ?</summary><p>Seulement les libres. L'éditeur énonce la règle comme des tuiles sans contraintes, comme un recouvrement ou un blocage : une tuile couverte et une tuile bloquée restent en place tant que les tuiles autour d'elles ne sont pas parties.</p></details>
+<details><summary>Y a-t-il un chronomètre ?</summary><p>Aucun chronomètre n'est décrit. La pression vient de la disposition du plateau, pas d'une horloge.</p></details>
+<details><summary>À quoi sert le bouton d'indice ?</summary><p>Il signale les coups possibles quand vous êtes bloqué. L'astuce de l'éditeur est de s'arrêter pour réfléchir avant de s'en servir, parce qu'un coup possible n'est pas forcément le bon.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu est en portrait et annoncé pour téléphone comme pour ordinateur, et il se joue en choisissant les tuiles à la souris ou au doigt.</p></details>
+<details><summary>Est-ce que c'est gratuit ?</summary><p>Oui. Il se joue dans le navigateur, sans installation, sans compte et sans paiement.</p></details>
+

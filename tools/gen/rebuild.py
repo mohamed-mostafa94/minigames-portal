@@ -107,6 +107,11 @@ STEPS = [
     "check_og.py",
     # Every tile a page asks for must exist, or the grid shows the placeholder instead of art.
     "check_tiles.py",
+    # The control badge, on every game page in every language, from the allowance file:
+    # blocked games gated, touch and keyboard games badged and still playable, the rest bare.
+    "fix_badges.py",
+    # And the badge it wrote must be the one its control scheme earns.
+    "check_badges.py",
     # Every game page must open its own game, on one of the two approved publisher hosts.
     "check_embeds.py",
     # Last of all: name the commit in every page. It has to run inside the build, because every

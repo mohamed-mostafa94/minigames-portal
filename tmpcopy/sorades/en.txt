@@ -1,0 +1,45 @@
+==TITLE
+Starship SORADES 13K - Free Vertical Space Shooter
+
+==DESC
+A vertical space shooter in thirteen kilobytes: waves of enemies coming down, four kinds of pickup, one small ship. Arrow keys and X, keyboard required.
+
+==LEDE
+Your ship sits near the bottom of a dark grid, enemies descend in waves, and the whole thing was written to fit in thirteen kilobytes. It is played with arrow keys and one fire key.
+
+==ALT
+Screenshot: Starship SORADES 13K by Thiemo Mättig, CC BY-SA 3.0 DE
+
+==ARTICLE
+<h2 class="sec">What Starship SORADES 13K is</h2>
+<p>A vertical scrolling shooter: your ship low on the screen, waves of enemies coming down from the top, and a score in the corner. Thiemo Mättig made it for the first js13kGames competition in 2012, where the whole game has to fit in thirteen kilobytes, and it does. The sound effects are by Sven Gramatke, and the game is licensed CC BY-SA 3.0 DE.</p>
+<p>Nothing in it is a picture file. Every ship, bullet and explosion is drawn by code onto a canvas as the game runs, which is why the whole thing arrives in a fraction of a second and why the look is flat and bright: dark grid, thin outlines, and shapes that stay readable when the screen fills with fire.</p>
+<p>The author's own description of it is a question: are you able to survive thirteen waves?</p>
+<h2 class="sec">One hit costs energy, not a life</h2>
+<p>The ship has an energy bar that starts at 100 rather than a set of lives. Touching an enemy or a torpedo takes energy away, and when the bar reaches zero the ship explodes and the run is over with a GAME OVER on the screen. The bar is drawn at the bottom of the screen, so your eye is already there.</p>
+<p>There is a second cost that matters more. If you are carrying more than two weapon levels when you are hit, the hit takes one away. Damage therefore sets you back twice: energy and firepower, and the second one is the one you feel.</p>
+<h2 class="sec">Four kinds of pickup, and what each one does</h2>
+<p>Enemies drop markers as they die, and each one is worth ten points on top of its effect.</p>
+<p>The plus sign raises your weapon level, up to a maximum of four, and a higher level means more bullets per press. The E restores five points of energy, up to the cap of a hundred. The S adds a shield, and shields stack rather than replace each other. The B is the big one: it takes a point of health off every enemy on the screen, wipes every torpedo in flight, and flashes the whole screen white for a moment.</p>
+<h2 class="sec">The waves get bigger, and the points come at the end of one</h2>
+<p>A wave ends when the last enemy in it dies. Clearing one pays a bonus of a thousand points for every wave you have already survived, and then the next wave arrives with more ships in it and tougher ones, because the number of enemies and their health both scale with the wave counter.</p>
+<p>That is the whole loop, and it is honest about itself: there is no boss, no upgrade screen and no shop. The ship you finish with is the same ship you started with, plus or minus whatever the pickups and the hits did to it.</p>
+<h2 class="sec">Two things to do with your hands</h2>
+<p>The arrow keys move the ship and the X key fires. Space fires too, and so do C, Y, Z and 0, which is the author leaving room for whatever keyboard someone happens to have. WASD works for movement as well, and the number pad keys on the right hand side do the same job as the arrows.</p>
+<p>F switches to full screen and P, or Escape, pauses. Pause is refused once the ship is dead, which is a small detail that tells you the game was written by someone who thought about it.</p>
+<h2 class="sec">It needs a keyboard</h2>
+<p>There is no touch control in this game at all, and no on-screen buttons. On a phone or a tablet the page loads and the ship appears, but there is nothing to steer it with, so it will not play. This is a keyboard game, and the small ship on a small screen would be hard to read even if the controls were there.</p>
+<h2 class="sec">What it does not have</h2>
+<p>No story, no upgrades that persist, no saved score, no difficulty setting. A run is a few minutes long and ends when the energy does, at which point the page offers you the sentence it prints for a share: how many waves you survived and how many points you got.</p>
+<p>What it has instead is a shape that has not aged: a grid, a small ship, and a wave of things coming down towards it. The thirteen kilobyte limit is not a curiosity here, it is the reason the game reads clearly at speed.</p>
+<h2 class="sec">The credit</h2>
+<p>Starship SORADES 13K by Thiemo Mättig, sound effects by Sven Gramatke, licensed CC BY-SA 3.0 DE. The source is at github.com/maettig/starship-sorades-13k, and the licence deed is at creativecommons.org/licenses/by-sa/3.0/de/.</p>
+
+==FAQ
+<details><summary>Is Starship SORADES 13K free?</summary><p>Yes. It runs in the browser with no install, no account and no payment.</p></details>
+<details><summary>What are the controls?</summary><p>The arrow keys move the ship, X fires, F switches to full screen and P or Escape pauses. WASD also moves, and Space also fires.</p></details>
+<details><summary>Does it work on a phone?</summary><p>No. It is played with a keyboard and has no touch controls.</p></details>
+<details><summary>What do the pickups do?</summary><p>The plus raises your weapon level, E restores energy, S adds a shield, and B damages every enemy on the screen and clears the torpedoes in flight.</p></details>
+<details><summary>How many waves are there?</summary><p>The waves keep coming and getting bigger; the author's challenge is to survive thirteen of them.</p></details>
+<details><summary>What happens when I am hit?</summary><p>You lose energy, and if you are carrying more than two weapon levels you also lose one of them.</p></details>
+
