@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="5b0dd5922e7c">
-<meta name="deploy-commit" content="f6a031619964">
+<meta name="build" content="9c32c51f60ba">
+<meta name="deploy-commit" content="36a3b929ea5b">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Jouez à Bricks Breaker Deluxe gratuitement en ligne</title>
 <meta name="description" content="Jouez à Bricks Breaker Deluxe en ligne gratuitement, sans téléchargement. Faites glisser la raquette pour renvoyer la balle dans un mur de briques néon et le…">
@@ -64,18 +64,18 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
    system unless the visitor has chosen, and the choice is an attribute on <html> written
    before the first paint, so there is no flash and no second stylesheet. */
 :root{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;--line:#DDE1E8;
- --txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--teal:#0F766E;
+ --txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;
  --glass:rgba(17,24,39,.05);color-scheme:light}
 @media (prefers-color-scheme:dark){
  :root:not([data-theme="light"]){--bg1:#0B1220;--bg2:#0E1730;--bg:#0B1220;--card:#141C31;--sf:#141C31;
-  --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--teal:#2DD4BF;
+  --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--onacc:#0A0A0B;--teal:#2DD4BF;
  --glass:var(--glass);color-scheme:dark}
 }
 :root[data-theme="dark"]{--bg1:#0B1220;--bg2:#0E1730;--bg:#0B1220;--card:#141C31;--sf:#141C31;
- --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--teal:#2DD4BF;
+ --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--onacc:#0A0A0B;--teal:#2DD4BF;
  --glass:var(--glass);color-scheme:dark}
 :root[data-theme="light"]{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;
- --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--teal:#0F766E;color-scheme:light}
+ --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;color-scheme:light}
 html,body{background:var(--bg)}
 body{color:var(--txt);font-family:'Noto Sans','Noto Sans Arabic',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.4}
 [dir=rtl] body{font-family:'Noto Sans Arabic','Noto Sans',sans-serif;line-height:1.55}
@@ -271,9 +271,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 .foot-theme .ft-b{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
 .foot-theme button{background:none;border:0;color:var(--txt);font:inherit;font-size:12.5px;padding:8px 15px;min-height:36px;cursor:pointer}
 .foot-theme button+button{border-inline-start:1px solid var(--line)}
-.foot-theme button[aria-pressed="true"]{background:var(--acc);color:#0A0A0B;font-weight:700}
-:root[data-theme="light"] .foot-theme button[aria-pressed="true"]{color:#fff}
-@media (prefers-color-scheme:light){:root:not([data-theme]) .foot-theme button[aria-pressed="true"]{color:#fff}}
+.foot-theme button[aria-pressed="true"]{background:var(--acc);color:var(--onacc,#0A0A0B);font-weight:700}
 .foot-theme button:hover:not([aria-pressed="true"]){color:var(--acc)}
 </style><style id="hdr-mark">
 .b2-bm,.b2-mk{display:inline-flex;align-items:center;gap:8px}

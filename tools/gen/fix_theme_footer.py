@@ -27,9 +27,7 @@ STYLE = """<style id="foot-theme">
 .foot-theme .ft-b{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
 .foot-theme button{background:none;border:0;color:var(--txt);font:inherit;font-size:12.5px;padding:8px 15px;min-height:36px;cursor:pointer}
 .foot-theme button+button{border-inline-start:1px solid var(--line)}
-.foot-theme button[aria-pressed="true"]{background:var(--acc);color:#0A0A0B;font-weight:700}
-:root[data-theme="light"] .foot-theme button[aria-pressed="true"]{color:#fff}
-@media (prefers-color-scheme:light){:root:not([data-theme]) .foot-theme button[aria-pressed="true"]{color:#fff}}
+.foot-theme button[aria-pressed="true"]{background:var(--acc);color:var(--onacc,#0A0A0B);font-weight:700}
 .foot-theme button:hover:not([aria-pressed="true"]){color:var(--acc)}
 </style>"""
 
