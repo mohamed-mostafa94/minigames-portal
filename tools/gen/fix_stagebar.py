@@ -6,7 +6,7 @@ import pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 FIX = ('<style id="stageBarFix">@media (max-width:820px){'
-       'html body .b2-gcard .stage-bar{position:absolute!important;top:0!important;inset-inline-end:0!important;'
+       'html body .b2-gcard .stage-bar{position:absolute!important;top:auto!important;bottom:6px!important;inset-inline-end:6px!important;'
        'inset-inline-start:auto!important;width:auto!important;height:auto!important;min-height:0!important;'
        'padding:6px!important;margin:0!important;display:flex!important;align-items:center!important;'
        'gap:6px!important;background:none!important;border:0!important;box-shadow:none!important;z-index:9!important}'
