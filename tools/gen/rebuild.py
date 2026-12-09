@@ -124,6 +124,10 @@ STEPS = [
     "remove_domino_legend.py",
     # Mahjong Master 2 has no hint button; the publisher's listing promised one.
     "fix_mahjong_hint_claim.py",
+    # The shelf and tag builders copy markup that already carries a tile version, so a tile
+    # re-framed after that markup was written stayed pinned to the old file. Run the pointer again
+    # after them: it is idempotent and only ever moves a reference to the newest file on disk.
+    "fix_tile_versions.py",
     # Every tile a page asks for must exist, or the grid shows the placeholder instead of art.
     "check_tiles.py",
     # The control badge, on every game page in every language, from the allowance file:
