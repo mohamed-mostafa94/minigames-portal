@@ -55,6 +55,7 @@ STEPS = [
     # The block puzzle is drag-only; its box was copied from a keyboard game.
     "fix_controls_drag.py",
     "fix_player_controls.py",
+    "fix_overscroll.py",
     "prefetch_engine.py",
     # Share cards last of the page rewrites: it points every game page's og:image at its
     # 1200x630 card and asserts the set is complete, so a build that leaves a page on a raw

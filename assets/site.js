@@ -302,7 +302,10 @@
       W=availW; H=W/a; if(H>availH){ H=availH; W=H*a; }
     }
     if(document.body.classList.contains('playing') && (W<80||H<80)) return; // a transition frame is not a size
-    fr.style.width=Math.round(W)+'px'; fr.style.height=Math.round(H+barIn)+'px';
+    // set with !important: several page sheets carry a height or aspect-ratio for .stage-frame with
+    // !important, and a plain inline value loses to them (measured: inline 388x259, painted 390x150).
+    fr.style.setProperty('width',Math.round(W)+'px','important');
+    fr.style.setProperty('height',Math.round(H+barIn)+'px','important');
   }
   function overlayLayout(){ if(document.body.classList.contains('playing')) layoutFrame(); }
 
