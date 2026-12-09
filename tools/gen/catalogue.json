@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "arcade": 28,
+  "arcade": 29,
   "puzzle": 78,
   "racing": 8,
   "sports": 17,
@@ -9,7 +9,7 @@
   "action": 18,
   "shooting": 8,
   "strategy": 4,
-  "all": 163
+  "all": 164
  },
  "games": [
   {
@@ -3522,6 +3522,24 @@
     "en": "Jelly Mash",
     "ar": "Jelly Mash",
     "fr": "Jelly Mash"
+   }
+  },
+  {
+   "slug": "fruitmaster",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "FruitMaster - free online fruit slicer",
+    "ar": "FruitMaster - لعبة تقطيع الفاكهة المجانية",
+    "fr": "FruitMaster - jeu de découpe de fruits, gratuit"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "FruitMaster",
+    "ar": "FruitMaster",
+    "fr": "FruitMaster"
    }
   }
  ]

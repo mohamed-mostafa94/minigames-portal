@@ -1,0 +1,26 @@
+==TITLE
+FruitMaster - jeu de découpe de fruits, gratuit
+==DESC
+Des fruits suspendus au-dessus d'un plan de travail et un couteau qui suit votre doigt. Glissez à travers, remplissez le blender et le verre de jus, et faites avancer la barre de niveau.
+==LEDE
+Des fruits suspendus au-dessus d'un plan de travail et un couteau qui suit votre doigt. Glissez à travers, remplissez le blender et le verre de jus, et faites avancer la barre de niveau.
+==ALT
+fruitmaster
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un jeu de découpe de fruits. Des oranges flottent au-dessus d'un plan de travail bleu-vert, un couteau attend sur le rebord, et le score, la barre de niveau et un compteur de pièces courent en haut de l'écran. Coupez les fruits : les morceaux tombent dans le blender à gauche et dans le verre de jus à droite.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Glissez le doigt ou la souris à travers les fruits et le couteau suit votre geste. Il n'y a rien à presser et pas de clavier : tout le jeu est le tracé de votre doigt. Le blender se remplit à mesure que vous coupez et la barre de niveau avance.</p>
+<h2 class="sec">Le score</h2>
+<p>Chaque fruit coupé ajoute au score et des pièces tombent en cours de partie. À la fin de la manche, une carte affiche le niveau, le score et le meilleur score, avec un bouton pour recommencer et un pour personnaliser le couteau.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Plat et calme : une pièce bleu-vert profond, des oranges vives, un couteau chromé et un blender qui se remplit de jus. Rien ne charge l'écran, donc c'est lisible d'un coup d'oeil sur téléphone, même si la palette est sombre.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Glissez au doigt ou à la souris. Le jeu est vertical, remplit un écran de téléphone 390x844 de bord à bord et fonctionne hors ligne. La page de l'éditeur affiche une note de 7.6 sur 52 votes.</p>
+==FAQ
+<details><summary>Comment couper les fruits ?</summary><p>Glissez à travers : le couteau suit votre geste.</p></details>
+<details><summary>Faut-il un clavier ?</summary><p>Non. C'est tactile ou souris uniquement.</p></details>
+<details><summary>À quoi sert le blender ?</summary><p>Il se remplit à mesure que vous coupez, à côté du verre de jus et des pièces ramassées.</p></details>
+<details><summary>Fonctionne-t-il hors ligne ?</summary><p>Oui, une fois la page chargée, il joue sans connexion.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Oui, il remplit un écran 390x844 et le glissement est tout le contrôle.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>
