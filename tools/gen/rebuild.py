@@ -122,6 +122,7 @@ STEPS = [
     # as the home card or as a raw screenshot.
     "og_page_cards.py",
     # Last of all, after every page-rewriting step: a game page that lost its share card stops the build.
+    "fix_share_card.py",
     "check_og.py",
     # A page that exists in one language and not the others stops the build.
     "check_language_parity.py",
