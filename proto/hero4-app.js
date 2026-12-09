@@ -195,7 +195,9 @@ loader.load('./models/horse-mit.glb', g => {
             man.traverse(o2 => { if (o2.isSkinnedMesh) o2.skeleton.update(); });
             return window.__seat ? window.__seat() : null;
         };
+        const kneeX = () => { horse.updateMatrixWorld(true); const pw = b['Bip01 L Calf'].getWorldPosition(new THREE.Vector3()); return +horse.worldToLocal(pw.clone()).x.toFixed(3); };
         function placeKit() {
+            window.__knee2 = kneeX();
             if (q.get('noarm') === '1') return;
             horse.updateMatrixWorld(true);
             man.updateMatrixWorld(true);
@@ -208,41 +210,29 @@ loader.load('./models/horse-mit.glb', g => {
         }
         if (q.get('test') === 'seat') {
             notes.push('BR seat');
-            // idle first for a natural upper body, then our seat clip on top of the legs and spine
-            loader.load('./models/idle-mit.glb', c => { try {
-                // the idle clip also carries thigh tracks: playing both halves the seat pose,
-                // so the idle runs once and is then cleared and the seat clip alone drives the body
-                const idleAct = mixer.clipAction(c.animations[0]);
-                idleAct.play(); mixer.setTime(0.5);
-                const pc = poseClip(man, angles);
-                pc.duration = 1;
-                mixer.stopAllAction();
-                mixer.clipAction(pc).play();
-                mixer.setTime(Number(q.get('t') || 0.5));
-                // the mixer leaves the idle clip's cached values on some bones, so the seat
-                // pose is written straight onto the bones afterwards, where nothing can undo it
-                for (const tr of pc.tracks) {
-                    const node = man.getObjectByName(tr.name.split('.')[0]);
-                    if (node && /quaternion$/.test(tr.name)) node.quaternion.fromArray(tr.values, 0);
-                }
-                man.traverse(o => { if (o.isSkinnedMesh) o.skeleton.update(); });
-                const mb2 = trueBounds(man);
-                const seatTopY = seatY - 0.06 + 0.2 * 0.40;
-                const pel = b['Bip01 Pelvis'];
-                if (q.get('seatmode') === 'boot') {
-                    placeY = Number(q.get('boot') || 0.86) - mb2.min.y;
-                } else if (pel) {
-                    man.updateMatrixWorld(true);
-                    const py = man.worldToLocal(pel.getWorldPosition(new THREE.Vector3())).y;
-                    placeY = seatTopY + Number(q.get('seatlift') || 0.08) - py;
-                    notes.push('pelvis local ' + py.toFixed(3));
-                }
-                man.position.y = placeY;
-                notes.push('seat pelvis ' + (pel ? pel.getWorldPosition(new THREE.Vector3()).y.toFixed(2) : 'none') + ' saddleTop ' + seatTopY.toFixed(2));
-                } catch (err) { notes.push('SEAT ERR ' + err.message); hud.textContent = notes.join('\n'); }
-                hud.textContent = notes.join('\n');
-                placeKit();
-            });
+            // the idle clip is animation-only and its loader callback does not fire on this
+            // rig, which left the man in his bind pose all along: pose him directly here
+            const pc = poseClip(man, angles);
+            pc.duration = 1;
+            mixer.clipAction(pc).play();
+            mixer.setTime(Number(q.get('t') || 0.5));
+            man.traverse(o => { if (o.isSkinnedMesh) o.skeleton.update(); });
+            for (const tr of pc.tracks) {
+                const node = man.getObjectByName(tr.name.split('.')[0]);
+                if (node && /quaternion$/.test(tr.name)) node.quaternion.fromArray(tr.values, 0);
+            }
+            window.__knee1 = kneeX();
+            const mb2 = trueBounds(man);
+            const seatTopY = seatY - 0.06 + 0.2 * 0.40;
+            const pel = b['Bip01 Pelvis'];
+            if (q.get('seatmode') === 'boot') {
+                placeY = Number(q.get('boot') || 0.86) - mb2.min.y;
+            } else if (pel) {
+                man.updateMatrixWorld(true);
+                const py = man.worldToLocal(pel.getWorldPosition(new THREE.Vector3())).y;
+                placeY = seatTopY + Number(q.get('seatlift') || 0.08) - py;
+            }
+            notes.push('seat pose applied ' + (placeY === null ? 'none' : placeY.toFixed(2)));
         } else if (q.get('test') !== 'pose') {
             notes.push('BR clip');
             const clipName = q.get('clip') || 'idle';
@@ -288,6 +278,9 @@ loader.load('./models/horse-mit.glb', g => {
             }
         }
         man.position.set(0, baseY + Number(q.get('dy') || 0), seatZ);
+        // the kit is measured off the bones, so it must be fitted after the man is in place,
+        // not before, or the armour sits where the figure used to be
+        if (q.get('test') === 'seat') placeKit();
 
         // seat diagnostic: where the pelvis sits against the saddle top, and whether the
         // thighs clear the barrel at their own height. Numbers, not eyeballing.
