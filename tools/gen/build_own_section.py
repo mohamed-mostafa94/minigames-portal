@@ -134,7 +134,7 @@ def cta(it, lang):
 def card(it, lang):
     t = T[lang]
     kind = t["kind_web"] if it["kind"] == "web" else t["kind_app"]
-    tail = cta(it, lang)
+    tail = ('<a class="ow-btn" href="%s">%s</a>' % (it["link"], t["play"])) if it["link"] else cta(it, lang)
     return ('<article class="ow-card"><div class="ow-shot"><img src="%s" alt=""></div>'
             '<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="%s" alt="">'
             '<span class="ow-kind">%s</span></div><p class="ow-nm">%s</p><p class="ow-desc">%s</p>%s</div></article>'
