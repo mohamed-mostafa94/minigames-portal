@@ -170,6 +170,26 @@ def apply_delete(s, old):
     return s, n
 
 
+def apply_insert(s, anchor, text):
+    """A lengthening row: its paragraphs go in after the block that carries the anchor text."""
+    blocks = [b.strip() for b in re.split(r"\n\s*\n", text) if b.strip()]
+    if not blocks:
+        return s, 0
+    for av in variants(anchor):
+        pos = s.find(av)
+        if pos < 0:
+            continue
+        ends = [s.find("</%s>" % t, pos) for t in ("p", "li", "h2", "h3", "div")]
+        ends = [e for e in ends if e >= 0]
+        if not ends:
+            continue
+        cut = min(ends)
+        cut = s.find(">", cut) + 1
+        ins = "".join("\n<p>%s</p>" % esc_html(" ".join(b.split())) for b in blocks)
+        return s[:cut] + ins + s[cut:], 1
+    return s, 0
+
+
 def apply_plain(s, old, new):
     n = 0
     for ov in variants(old):
@@ -209,6 +229,9 @@ def main():
         elif r["kind"] == "question":
             s, n = apply_question(s, r["old"], r["new"])
             ok = r["new"] in s and r["old"] not in s
+        elif r["kind"] == "insert":
+            s, n = apply_insert(s, r["old"], r["new"])
+            ok = " ".join(r["new"].split("\n")[0].split()) in s
         elif r["kind"] == "delete":
             s, n = apply_delete(s, r["old"])
             if not n:                      # the words sit inside a block that carries more than them
