@@ -77,6 +77,8 @@ STEPS = [
     "fix_content_leaks.py",
     "fix_ar_titles.py",
     "fix_ar_h1_brackets.py",
+    # The Arabic h1 leads with an Arabic term, English name in brackets.
+    "fix_ar_h1_lead.py",
     "fix_load_hints.py",
     "guard_cards.py",
 ]
