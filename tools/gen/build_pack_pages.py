@@ -47,8 +47,8 @@ def build(row, lang):
     shell = SHELL[lang].read_text(encoding="utf-8")
     s = shell
     # drop the donor's facts and instructions: we did not check this game's players or controls
-    s = strip(s, r'<div><b>Players</b><span>[^<]*</span></div>')
-    s = strip(s, r'<div><b>Controls</b><span>[^<]*</span></div>')
+    for lab in ("Players", "Controls", "Joueurs", "Commandes", "اللاعبون", "التحكّم", "التحكم"):
+        s = re.sub(r'<div><b>%s</b><span>[^<]*</span></div>' % lab, '', s)
     s = strip(s, r'<div class="b2-ctl">.*?</div>\s*(?=<div class="b2-nxhead")')
     s = strip(s, r'<a class="b2-bk"[^>]*>.*?</a>')
     # drop the prose we do not have
