@@ -738,7 +738,9 @@ function step(dt) {
 }
 
 // ---------------------------------------------------------------- camera: one finger, one hand
-const cam = { yaw: 0, pitch: innerWidth < innerHeight ? 0.30 : 0.45, dist: innerWidth < innerHeight ? 13 : 14, tx: 0, ty: 1.5, tz: 0 };
+// wide by default so the player sees the whole field and the citadel; the same orbit is the
+// zoom-in, and the pinch range is untouched so he can still get right in on a face
+const cam = { yaw: 0, pitch: innerWidth < innerHeight ? 0.50 : 0.56, dist: innerWidth < innerHeight ? 22 : 25, tx: 0, ty: 1.5, tz: 0 };
 let pinch0 = 0, dragId = null, lx = 0, ly = 0;
 const canvas = renderer.domElement;
 
@@ -786,19 +788,17 @@ function placeCamera(dt) {
         // rather than averaging two armies that are still apart
         // frame the fight itself: when men are engaged, follow their centre; only fall back to
         // the middle of everything while the two lines are still apart
-        const engaged = [];
-        for (const u of live) {
-            const t = nearest(u);
-            if (t && u.mesh.position.distanceTo(t.mesh.position) < 2.6) engaged.push(u);
-        }
-        const src = engaged.length >= 2 ? engaged : live;
+        // hold the whole field rather than chasing the men who are trading blows: a wide camera
+        // that follows the scrum loses the line it is meant to show
+        const src = live;
         let x = 0, z = 0;
         for (const u of src) { x += u.mesh.position.x; z += u.mesh.position.z; }
         x /= src.length; z /= src.length;
+        // bias the aim toward the citadel, so the castle the player is fighting for stays in the
+        // top of the frame instead of being cropped off the edge
         cam.tx += (x - cam.tx) * Math.min(1, dt * 4);
-        cam.tz += (z - cam.tz) * Math.min(1, dt * 4);
-        // a small cluster at the end of a fight should fill the frame, not sit in a corner of it
-        cam.zoom = src.length <= 4 ? 0.82 : 1;
+        cam.tz += ((z - 5) - cam.tz) * Math.min(1, dt * 4);
+        cam.zoom = 1;
     }
     const cy = Math.cos(cam.pitch), sy = Math.sin(cam.pitch);
     const d = cam.dist * (cam.zoom || 1);
