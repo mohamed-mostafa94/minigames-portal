@@ -85,7 +85,7 @@ def main() -> int:
         print("check_links: ok  %d internal links, every one resolves in the tree" % len(links))
         return 0
     bad = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
         for u, code in zip(links, ex.map(status, links)):
             if code != 200:
                 bad[u] = code

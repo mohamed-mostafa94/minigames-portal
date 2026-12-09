@@ -1433,8 +1433,12 @@ def build_404(lang):
     # the language switch in its header pointed at three URLs that do not exist. A visitor could
     # click the language link and land on another 404.
     page = "".join(out)
+    # /404.html itself answers 308 on the edge (Pages rewrites .html to the pretty route), so the
+    # only URL that is a real destination here is the home page of the same language: a visitor who
+    # switches language on a 404 wants the site, not another 404. The page is noindex,nofollow, so
+    # the canonical and the alternates cost nothing by pointing there too.
     for pre in ("/fr", "/ar", ""):
-        page = page.replace("boxgames.online%s/404\"" % pre, "boxgames.online%s/404.html\"" % pre)
+        page = page.replace("boxgames.online%s/404\"" % pre, "boxgames.online%s/\"" % pre)
     write_out(path, page)
 
 
