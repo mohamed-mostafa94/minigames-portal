@@ -1,0 +1,25 @@
+==TITLE
+Injection Invasion - free online platformer
+==DESC
+A small blue-haired hero hops across floating grass platforms outside a hospital while giant syringes fly past. Three arrow buttons along the bottom do the work.
+==LEDE
+A small blue-haired hero hops across floating grass platforms outside a hospital while giant syringes fly past. Three arrow buttons along the bottom do the work.
+==ALT
+injection invasion
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A side-scrolling platformer. A small hero with spiky blue hair and a dark jacket stands in a green field, a hospital building behind him, and the way forward is a set of grass-topped platforms hanging in the air.</p>
+<h2 class="sec">How you play</h2>
+<p>Three arrow buttons sit along the bottom of the screen, left, right and up, and they are the whole control set: run with the sideways arrows and hop with the up arrow. The score sits at the top, with a home button and a sound button in the corners.</p>
+<h2 class="sec">What you are dodging</h2>
+<p>Oversized syringes fly across the screen as obstacles, drawn blue and white against the sky, and the platforms are spaced so that a mistimed hop drops you out of the run.</p>
+<h2 class="sec">How it looks</h2>
+<p>Bright and friendly: a blue sky, a dark hospital block with lit windows, green grass on brown earth, and a cartoon hero with big eyes. It reads at a glance, which is what a runner needs.</p>
+<h2 class="sec">Good to know</h2>
+<p>Free in the browser, no install and no account. It is drawn for a phone in landscape, with the buttons where a thumb can reach them.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>Three arrow buttons on screen: left, right and up.</p></details>
+<details><summary>What are the obstacles?</summary><p>Oversized syringes flying across the screen.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>Yes, the arrow buttons are on the screen and it is drawn for landscape.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
+<details><summary>What is the score for?</summary><p>It counts your run; it sits at the top of the screen.</p></details>

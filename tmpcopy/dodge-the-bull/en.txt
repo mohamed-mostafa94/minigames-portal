@@ -1,0 +1,25 @@
+==TITLE
+Dodge the Bull - free online one-step arcade game
+==DESC
+You are a tiny clown in a bull ring. Move one step at a time and make the angry bull hit the fence, or the yellow gate for bonus points, to unlock new plazas.
+==LEDE
+You are a tiny clown in a bull ring. Move one step at a time and make the angry bull hit the fence, or the yellow gate for bonus points, to unlock new plazas.
+==ALT
+dodge the bull
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A bull ring seen from above, a tiny clown standing in the middle of the sand, and an angry bull that charges straight at him. One step in the wrong direction and it is over.</p>
+<h2 class="sec">How you play</h2>
+<p>The game says it in its own words: you are a tiny clown, and you make the angry bull hit the fence or the yellow gate for bonus points to unlock new plazas. Each press of an arrow key moves you one step, so the whole game is reading the bull's line before it charges.</p>
+<h2 class="sec">The screen</h2>
+<p>The ring is drawn from above, sand in the middle and a wall of painted barrels around it, with the clown as a small blue figure on the sand. The score sits at the top with two hearts, a pause button and a sound button.</p>
+<h2 class="sec">How it looks</h2>
+<p>Warm sand and bright sky blue, thick dark outlines and a bull drawn like a cartoon villain. It is friendly and easy to read, and the arena layout makes the bull's line obvious at a glance.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Keyboard only, on a desktop: the arrow keys move one step. It is a landscape game that fills a wide screen, and it is free in the browser with no install and no account.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>The arrow keys, one step per press.</p></details>
+<details><summary>What am I trying to do?</summary><p>Make the bull hit the fence, or the yellow gate for bonus points.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>No. It is built for a keyboard on a desktop.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
+<details><summary>What are the hearts for?</summary><p>They are the lives you have in the ring.</p></details>

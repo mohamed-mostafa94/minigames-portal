@@ -1,0 +1,25 @@
+==TITLE
+Dodge the Bull - jeu d'arcade gratuit, un pas à la fois
+==DESC
+Vous êtes un minuscule clown dans une arène de taureaux. Avancez d'un pas à la fois et faites foncer le taureau dans la barrière, ou dans la porte jaune pour des points bonus, afin de débloquer de nouvelles places.
+==LEDE
+Vous êtes un minuscule clown dans une arène de taureaux. Avancez d'un pas à la fois et faites foncer le taureau dans la barrière, ou dans la porte jaune pour des points bonus, afin de débloquer de nouvelles places.
+==ALT
+dodge the bull
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Une arène de taureaux vue d'en haut, un minuscule clown debout au milieu du sable et un taureau furieux qui charge droit sur lui. Un pas du mauvais côté et c'est fini.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Le jeu le dit lui-même : vous êtes un minuscule clown et vous faites foncer le taureau dans la barrière, ou dans la porte jaune pour des points bonus qui débloquent de nouvelles places. Chaque appui sur une flèche vous déplace d'un pas, donc tout le jeu consiste à lire la ligne du taureau avant qu'il charge.</p>
+<h2 class="sec">L'écran</h2>
+<p>L'arène est dessinée d'en haut, du sable au centre et un mur de barils peints tout autour, avec le clown en petite silhouette bleue sur le sable. Le score est en haut avec deux cœurs, un bouton pause et un bouton son.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Sable chaud et ciel bleu vif, contours épais et sombres, et un taureau dessiné comme un méchant de cartoon. C'est sympathique et facile à lire, et la disposition de l'arène rend la ligne du taureau évidente.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Clavier uniquement, sur ordinateur : les flèches déplacent d'un pas. Le jeu est horizontal, remplit un écran large, et se joue gratuitement dans le navigateur, sans installation ni compte.</p>
+==FAQ
+<details><summary>Quels sont les contrôles ?</summary><p>Les flèches, un pas par appui.</p></details>
+<details><summary>Quel est le but ?</summary><p>Faire foncer le taureau dans la barrière, ou dans la porte jaune pour des points bonus.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Non. Il est prévu pour un clavier sur ordinateur.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>À quoi servent les cœurs ?</summary><p>Ce sont les vies dont vous disposez dans l'arène.</p></details>

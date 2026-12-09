@@ -1,0 +1,25 @@
+==TITLE
+Injection Invasion - jeu de plateforme gratuit en ligne
+==DESC
+Un petit héros aux cheveux bleus saute de plateforme en plateforme devant un hôpital pendant que des seringues géantes passent. Trois boutons fléchés en bas font le travail.
+==LEDE
+Un petit héros aux cheveux bleus saute de plateforme en plateforme devant un hôpital pendant que des seringues géantes passent. Trois boutons fléchés en bas font le travail.
+==ALT
+injection invasion
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un jeu de plateforme à défilement latéral. Un petit héros aux cheveux bleus en bataille et à la veste sombre se tient dans un champ vert, un hôpital derrière lui, et le chemin passe par des plateformes herbeuses suspendues en l'air.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Trois boutons fléchés sont en bas de l'écran, gauche, droite et haut, et c'est tout le contrôle : on court avec les flèches latérales et on saute avec la flèche du haut. Le score est en haut, avec un bouton accueil et un bouton son dans les coins.</p>
+<h2 class="sec">Ce qu'il faut éviter</h2>
+<p>Des seringues surdimensionnées traversent l'écran comme obstacles, dessinées en bleu et blanc sur le ciel, et les plateformes sont espacées pour qu'un saut mal lancé vous sorte de la course.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Lumineux et sympathique : ciel bleu, bloc d'hôpital sombre aux fenêtres allumées, herbe verte sur terre brune et un héros cartoon aux grands yeux. Tout se lit d'un coup d'œil, ce qu'il faut à un jeu de course.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. Le jeu est dessiné pour un téléphone en paysage, avec les boutons à portée de pouce.</p>
+==FAQ
+<details><summary>Quels sont les contrôles ?</summary><p>Trois boutons fléchés à l'écran : gauche, droite et haut.</p></details>
+<details><summary>Quels sont les obstacles ?</summary><p>Des seringues surdimensionnées qui traversent l'écran.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Oui, les boutons sont à l'écran et le jeu est dessiné pour le paysage.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>À quoi sert le score ?</summary><p>Il compte votre course ; il est en haut de l'écran.</p></details>

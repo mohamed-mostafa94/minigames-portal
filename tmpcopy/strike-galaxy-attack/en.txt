@@ -1,0 +1,25 @@
+==TITLE
+Strike Galaxy Attack - free online space shooter
+==DESC
+Squadrons of bird-like aliens wheel across a nebula sky while your ship fires up the screen from the bottom. Wave counter, power meter and three star targets per level.
+==LEDE
+Squadrons of bird-like aliens wheel across a nebula sky while your ship fires up the screen from the bottom. Wave counter, power meter and three star targets per level.
+==ALT
+strike galaxy attack
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A vertical space shooter. Your ship sits at the bottom of a tall, narrow screen and streams fire upward while formations of orange and purple bird-like aliens sweep across a nebula backdrop.</p>
+<h2 class="sec">How it plays</h2>
+<p>Waves come at you in formation and a WAVE 1/3 counter tells you where you are in the set. Coins and score sit in the corner, a LEVEL line and a POWER meter fill as you go, and a pause button waits in the top corner.</p>
+<h2 class="sec">The level map</h2>
+<p>Adventure mode opens on a map of hex nodes floating in space, with the first one lit. Picking a level brings up a card with three star targets for that level and a START button, so you can see what is left to beat.</p>
+<h2 class="sec">How it looks</h2>
+<p>Bright cartoon aliens against deep blue nebula cloud, with fat yellow bolts for your shots. The whole game is drawn to fit a phone held upright, and it reads clearly at that size.</p>
+<h2 class="sec">Good to know</h2>
+<p>Free in the browser, no install and no account. It opens on a title screen with Adventure and a second mode that unlocks as you level up.</p>
+==FAQ
+<details><summary>What kind of game is it?</summary><p>A vertical space shooter: your ship at the bottom, waves of aliens coming down.</p></details>
+<details><summary>How many waves are there?</summary><p>The counter reads out of three per level.</p></details>
+<details><summary>What are the stars for?</summary><p>Each level card shows three star targets to beat.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
+<details><summary>Is there another mode?</summary><p>Yes, a second mode on the title screen that unlocks at level 5.</p></details>

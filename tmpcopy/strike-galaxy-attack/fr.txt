@@ -1,0 +1,25 @@
+==TITLE
+Strike Galaxy Attack - jeu de tir spatial gratuit en ligne
+==DESC
+Des escadrilles d'extraterrestres en forme d'oiseaux traversent un ciel de nébuleuse pendant que votre vaisseau tire vers le haut depuis le bas de l'écran. Compteur de vagues, jauge de puissance et trois objectifs étoiles par niveau.
+==LEDE
+Des escadrilles d'extraterrestres en forme d'oiseaux traversent un ciel de nébuleuse pendant que votre vaisseau tire vers le haut depuis le bas de l'écran. Compteur de vagues, jauge de puissance et trois objectifs étoiles par niveau.
+==ALT
+strike galaxy attack
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un jeu de tir spatial vertical. Votre vaisseau reste en bas d'un écran haut et étroit et arrose vers le haut pendant que des formations d'extraterrestres orange et violets, en forme d'oiseaux, balaient une nébuleuse.</p>
+<h2 class="sec">Comment ça se joue</h2>
+<p>Les vagues arrivent en formation et un compteur WAVE 1/3 dit où vous en êtes. Les pièces et le score sont dans le coin, une ligne LEVEL et une jauge POWER se remplissent au fil de la partie, et un bouton pause attend en haut.</p>
+<h2 class="sec">La carte des niveaux</h2>
+<p>Le mode aventure s'ouvre sur une carte de nœuds hexagonaux flottant dans l'espace, le premier allumé. Choisir un niveau affiche une carte avec trois objectifs étoiles et un bouton START, pour voir ce qu'il reste à battre.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Des extraterrestres cartoon vifs sur un nuage de nébuleuse bleu profond, avec de gros éclairs jaunes pour vos tirs. Le jeu est dessiné pour un téléphone tenu à la verticale et se lit nettement à cette taille.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. Il s'ouvre sur un écran titre avec Adventure et un second mode qui se débloque en montant de niveau.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Un jeu de tir spatial vertical : votre vaisseau en bas, des vagues d'extraterrestres qui descendent.</p></details>
+<details><summary>Combien de vagues ?</summary><p>Le compteur indique trois par niveau.</p></details>
+<details><summary>À quoi servent les étoiles ?</summary><p>Chaque carte de niveau montre trois objectifs étoiles à battre.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>Y a-t-il un autre mode ?</summary><p>Oui, un second mode sur l'écran titre qui se débloque au niveau 5.</p></details>

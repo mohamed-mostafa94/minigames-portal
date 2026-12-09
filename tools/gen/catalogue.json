@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "arcade": 32,
+  "arcade": 35,
   "puzzle": 79,
   "racing": 8,
   "sports": 17,
@@ -9,7 +9,7 @@
   "action": 18,
   "shooting": 9,
   "strategy": 5,
-  "all": 170
+  "all": 173
  },
  "games": [
   {
@@ -3648,6 +3648,60 @@
     "en": "Boost Balloon",
     "ar": "Boost Balloon",
     "fr": "Boost Balloon"
+   }
+  },
+  {
+   "slug": "strike-galaxy-attack",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Strike Galaxy Attack - free online space shooter",
+    "ar": "Strike Galaxy Attack - لعبة إطلاق نار فضائية مجانية",
+    "fr": "Strike Galaxy Attack - jeu de tir spatial gratuit en ligne"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Strike Galaxy Attack",
+    "ar": "Strike Galaxy Attack",
+    "fr": "Strike Galaxy Attack"
+   }
+  },
+  {
+   "slug": "injection-invasion",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Injection Invasion - free online platformer",
+    "ar": "Injection Invasion - لعبة منصات مجانية",
+    "fr": "Injection Invasion - jeu de plateforme gratuit en ligne"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Injection Invasion",
+    "ar": "Injection Invasion",
+    "fr": "Injection Invasion"
+   }
+  },
+  {
+   "slug": "dodge-the-bull",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Dodge the Bull - free online one-step arcade game",
+    "ar": "Dodge the Bull - لعبة آركيد مجانية بخطوة واحدة",
+    "fr": "Dodge the Bull - jeu d'arcade gratuit, un pas à la fois"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Dodge the Bull",
+    "ar": "Dodge the Bull",
+    "fr": "Dodge the Bull"
    }
   }
  ]
