@@ -2047,6 +2047,18 @@ def _allowance_parts(slug):
             return parts
     return None
 
+def allowance_evidence(slug):
+    """What a check actually observed, as the allowance file records it.
+
+    Empty means nobody watched the game being played on the device the row
+    lists, so the row cannot support a capability claim on the page.
+    """
+    parts = _allowance_parts(slug)
+    if parts and len(parts) > 5:
+        return parts[5].strip()
+    return ""
+
+
 def allowance_orientation(slug):
     """portrait or landscape, as the allowance file records it."""
     parts = _allowance_parts(slug)
@@ -2147,7 +2159,12 @@ def control_state(slug):
     if "finger" not in toks and plat == {"desktop"}:
         return "blocked"
     if toks & KEYS:
-        return "touch" if "finger" in toks else "keys"
+        if "finger" not in toks:
+            return "keys"
+        # A touch claim says what a phone can do, so it needs a check behind it.
+        # No evidence cell, no badge: the page says nothing rather than something
+        # nobody verified. The game still starts on every device.
+        return "touch" if allowance_evidence(slug) else "none"
     return "none"
 
 
@@ -2184,7 +2201,12 @@ def control_state(slug):
     if "finger" not in toks and plat == {"desktop"}:
         return "blocked"
     if toks & KEYS:
-        return "touch" if "finger" in toks else "keys"
+        if "finger" not in toks:
+            return "keys"
+        # A touch claim says what a phone can do, so it needs a check behind it.
+        # No evidence cell, no badge: the page says nothing rather than something
+        # nobody verified. The game still starts on every device.
+        return "touch" if allowance_evidence(slug) else "none"
     return "none"
 
 

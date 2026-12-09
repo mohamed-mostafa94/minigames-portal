@@ -326,3 +326,13 @@ unscored at the back of arcade because their art and puzzle are thin.
 - Multiplayer is off unless it is a private room code with no matchmaking.
 - A game with open matchmaking stays off even when there is no chat.
 - Decided on master-checkers-multiplayer: online is instant matchmaking against strangers with no chat and no moderation, so it was dropped and never built.
+
+## When you say a set did not change, name the file you checked
+
+A rendered page is evidence of what one page shows. It is never evidence about a set.
+The set lives in the file that computes it: control-allowance.tsv for what a page may
+claim about input and device, the batches under tools/gen/batches for copy, the string
+tables for titles. Twice in one day two lanes reported "nothing touched the list" after
+reading a page that renders from it, and both times the list had in fact changed. So a
+report that a set is unchanged says which file was read and what its row count or hash
+was, not which page looked right.
