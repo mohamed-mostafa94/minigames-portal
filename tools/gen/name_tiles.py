@@ -22,7 +22,14 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SLUGS = ["snake", "2048", "blocks", "colony-flow", "spin-unlock",
-         "erase-the-extra-part", "sands-of-anubis", "scampurr", "duckling-rush-io"]
+         "erase-the-extra-part", "sands-of-anubis", "scampurr", "duckling-rush-io",
+         # Their publisher icon carries no illustration: a flat 1VS1 badge, a black frame with
+         # two bars, a dark ring. Their own in-play art reads better at 120px than the icon does.
+         "tennis-1vs1", "8bit-classic-pingpong", "pong-with-powers"]
+# Square art cut from the game's own frame, when the icon is the problem rather than the name.
+ART = {"tennis-1vs1": "/tmp/tileart/tennis-1vs1.png",
+       "8bit-classic-pingpong": "/tmp/tileart/8bit-classic-pingpong.png",
+       "pong-with-powers": "/tmp/tileart/pong-with-powers.png"}
 # Their art already carries the title, so typesetting it again prints it twice.
 TITLE_IN_ART = {"2048", "spin-unlock", "sands-of-anubis", "scampurr", "duckling-rush-io"}
 
@@ -41,6 +48,11 @@ SHOT_FIRST = {"blocks"}  # its icon is almost black; a frame from the game reads
 
 def base_art(slug, size):
     """The game's own square art, at the requested size."""
+    if slug in ART:
+        import pathlib as _p
+        f = _p.Path(ART[slug])
+        if f.exists():
+            return Image.open(f).convert("RGB").resize((size, size), Image.LANCZOS)
     if slug in SHOT_FIRST:
         for shot in sorted((ROOT / "assets" / "shots").glob("%s-*.webp" % slug)):
             try:
