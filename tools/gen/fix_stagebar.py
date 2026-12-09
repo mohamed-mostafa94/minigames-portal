@@ -6,16 +6,17 @@ import pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 FIX = ('<style id="stageBarFix">@media (max-width:820px){'
-       '.stage-bar{position:absolute!important;top:0!important;inset-inline-end:0!important;'
+       'html body .b2-gcard .stage-bar{position:absolute!important;top:0!important;inset-inline-end:0!important;'
        'inset-inline-start:auto!important;width:auto!important;height:auto!important;min-height:0!important;'
        'padding:6px!important;margin:0!important;display:flex!important;align-items:center!important;'
-       'gap:6px!important;background:none!important;border:0!important;box-shadow:none!important;z-index:9}'
-       '.stage{position:relative!important}'
-       '.stage-bar .stage-title,.stage-bar .chip,.stage-bar .mute-btn{display:none!important}'
-       '.stage-bar .bar-btn{width:34px!important;height:34px!important;min-width:34px!important;padding:0!important;'
-       'border-radius:10px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;'
-       'background:rgba(9,14,26,.55)!important;border:1px solid rgba(255,255,255,.18)!important}'
-       '.stage-bar .bar-btn svg{width:17px!important;height:17px!important}'
+       'gap:6px!important;background:none!important;border:0!important;box-shadow:none!important;z-index:9!important}'
+       'html body .b2-gcard .stage-bar .stage-title,html body .b2-gcard .stage-bar .chip,'
+       'html body .b2-gcard .stage-bar .mute-btn{display:none!important}'
+       'html body .b2-gcard .stage-bar .bar-btn{position:static!important;width:34px!important;height:34px!important;'
+       'min-width:34px!important;padding:0!important;border-radius:10px!important;display:inline-flex!important;'
+       'align-items:center!important;justify-content:center!important;background:rgba(9,14,26,.55)!important;'
+       'border:1px solid rgba(255,255,255,.18)!important}'
+       'html body .b2-gcard .stage-bar .bar-btn svg{width:17px!important;height:17px!important}'
        '}'
        '</style>')
 
