@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "arcade": 30,
+  "arcade": 32,
   "puzzle": 79,
   "racing": 8,
   "sports": 17,
@@ -9,7 +9,7 @@
   "action": 18,
   "shooting": 9,
   "strategy": 5,
-  "all": 168
+  "all": 170
  },
  "games": [
   {
@@ -3612,6 +3612,42 @@
     "en": "Stickman Simulator Final Battle",
     "ar": "Stickman Simulator Final Battle",
     "fr": "Stickman Simulator Final Battle"
+   }
+  },
+  {
+   "slug": "parmesan-partisan",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Parmesan Partisan - free online cartoon action game",
+    "ar": "Parmesan Partisan - لعبة أكشن كرتونية مجانية",
+    "fr": "Parmesan Partisan - jeu d'action cartoon gratuit en ligne"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Parmesan Partisan",
+    "ar": "Parmesan Partisan",
+    "fr": "Parmesan Partisan"
+   }
+  },
+  {
+   "slug": "boost-balloon",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Boost Balloon - free online one-button game",
+    "ar": "Boost Balloon - لعبة زر واحد مجانية",
+    "fr": "Boost Balloon - jeu à un seul bouton, gratuit en ligne"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Boost Balloon",
+    "ar": "Boost Balloon",
+    "fr": "Boost Balloon"
    }
   }
  ]

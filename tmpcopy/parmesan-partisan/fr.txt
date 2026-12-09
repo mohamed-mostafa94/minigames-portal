@@ -1,0 +1,23 @@
+==TITLE
+Parmesan Partisan - jeu d'action cartoon gratuit en ligne
+==DESC
+Un partisan en cape rouge, un bâton à la main, tient une arène de pierre pendant que des souris armées d'épées arrivent des deux côtés. De l'action cartoon avec des cœurs, des pièces et des boutons d'objets en haut.
+==LEDE
+Un partisan en cape rouge, un bâton à la main, tient une arène de pierre pendant que des souris armées d'épées arrivent des deux côtés. De l'action cartoon avec des cœurs, des pièces et des boutons d'objets en haut.
+==ALT
+parmesan partisan
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un jeu d'arène cartoon. Vous êtes le partisan : une petite silhouette en cape rouge bordée de jaune, un bâton dans la main, sur un sol de pierres rondes et grises, pendant que des souris en manteau sombre avancent avec des épées.</p>
+<h2 class="sec">Ce que montre l'écran</h2>
+<p>En haut : trois petites silhouettes rouges, un compteur de pièces, un bouton pause, un compteur qui part de zéro et trois boutons d'objets, deux cartes, une fiole et un aimant. Les souris portent une marque rouge et blanche sur la tête, ce qui permet de les repérer d'un coup d'œil.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Dessiné plutôt que modélisé : aplats de couleur, contours épais, un visage jaune chaud contre la cape rouge et un sol de pierre qui s'assombrit vers les bords. C'est gai et il n'y a pas de sang, donc cela se lit comme de l'action cartoon.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. Le jeu s'ouvre sur une carte de titre au nom du jeu puis entre directement dans l'arène.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Un jeu d'arène cartoon : un partisan au bâton face à des souris armées d'épées.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>Les dessins conviennent-ils aux enfants ?</summary><p>Oui. Le trait est cartoon et plat, et il n'y a pas de sang.</p></details>
+<details><summary>À quoi servent les compteurs en haut ?</summary><p>Aux vies, aux pièces, au compteur de manches et à trois objets, à côté du bouton pause.</p></details>
+<details><summary>Faut-il télécharger quelque chose ?</summary><p>Non. Le jeu tourne dans le navigateur.</p></details>

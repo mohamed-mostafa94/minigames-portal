@@ -1,0 +1,25 @@
+==TITLE
+Boost Balloon - jeu à un seul bouton, gratuit en ligne
+==DESC
+Maintenez Espace pour faire monter une montgolfière dans un ciel lumineux, en évitant les oiseaux et un avion de ligne, et ramassez des pièces en chemin.
+==LEDE
+Maintenez Espace pour faire monter une montgolfière dans un ciel lumineux, en évitant les oiseaux et un avion de ligne, et ramassez des pièces en chemin.
+==ALT
+boost balloon
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un jeu d'ascension à un seul bouton. Une montgolfière rouge et orange monte dans un ciel bleu pâle aux nuages doux, et la seule chose à faire est de tenir une touche pour la pousser plus haut.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Le jeu le dit clairement en bas de l'écran : maintenez Espace pour accélérer, et évitez les oiseaux et les avions. Des oiseaux violets aux grands yeux traversent le ciel et un avion de ligne blanc arrive par la droite, avec une pièce ou deux suspendues en chemin.</p>
+<h2 class="sec">L'écran</h2>
+<p>En haut : le score, le niveau, le compteur de pièces, une barre de vie et un bouton pause. Le ballon montre les dégâts sur le moment, et la barre du haut dit ce qu'il reste.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Lumineux et doux : un dégradé chaud derrière le ciel, des nuages arrondis, un ballon rayé et sa nacelle. Assez gentil pour un jeune joueur, assez net pour se lire d'un coup d'œil.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Clavier uniquement, sur ordinateur : maintenez Espace. Le jeu est horizontal, remplit un écran large, et se joue gratuitement dans le navigateur, sans installation ni compte.</p>
+==FAQ
+<details><summary>Quel est le contrôle ?</summary><p>Maintenez Espace pour accélérer. C'est tout ce que le jeu propose.</p></details>
+<details><summary>Que faut-il éviter ?</summary><p>Les oiseaux et les avions, comme l'indique l'indication du jeu.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Non. Il est prévu pour un clavier sur ordinateur.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>À quoi sert la barre de vie ?</summary><p>Elle montre les dégâts que le ballon peut encore encaisser.</p></details>

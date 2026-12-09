@@ -1,0 +1,25 @@
+==TITLE
+Boost Balloon - free online one-button game
+==DESC
+Hold Space to boost a hot-air balloon up through a bright sky, dodging birds and a passenger plane while collecting coins.
+==LEDE
+Hold Space to boost a hot-air balloon up through a bright sky, dodging birds and a passenger plane while collecting coins.
+==ALT
+boost balloon
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A one-button climbing game. A red and orange hot-air balloon rises through a pale blue sky of soft clouds, and the only thing you do is hold a key to push it higher.</p>
+<h2 class="sec">How you play</h2>
+<p>The game puts it plainly along the bottom of the screen: hold Space to boost, and avoid the birds and the planes. Purple birds with big eyes drift across the sky and a white passenger plane comes in from the right, and a coin or two hangs in the air on the way up.</p>
+<h2 class="sec">The screen</h2>
+<p>Along the top: your score, the level, a coin count, a health bar and a pause button. The balloon shows the damage it takes in the moment it happens, and the bar at the top is what tells you how much is left.</p>
+<h2 class="sec">How it looks</h2>
+<p>Bright and soft: a warm gradient behind the sky, rounded clouds, a striped balloon and a basket underneath. It is friendly enough for a young player and clear enough to read at a glance.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Keyboard only, on a desktop: hold Space. It is a landscape game that fills a wide screen, and it is free in the browser with no install and no account.</p>
+==FAQ
+<details><summary>What is the control?</summary><p>Hold Space to boost. That is the whole control set the game gives you.</p></details>
+<details><summary>What do I have to avoid?</summary><p>Birds and planes, as the game's own hint says.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>No. It is built for a keyboard on a desktop.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
+<details><summary>What is the health bar for?</summary><p>It shows how much damage the balloon can still take.</p></details>

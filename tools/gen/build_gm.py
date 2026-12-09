@@ -676,6 +676,40 @@ SPECS = {
                   "كل وحدة تنزلها تخصم عملات من العدّاد في الزاوية",
                   "Chaque unité posée dépense des pièces du compteur dans le coin"),
     ),
+    "parmesan-partisan": dict(
+        title="Parmesan Partisan",
+        alt="parmesan partisan",
+        category=("Arcade", "أركيد", "Arcade"),
+        crumb_href="../../category/arcade/",
+        embed="https://play.gamepix.com/parmesan-partisan/embed?sid=99N79",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Parmesan Partisan: a robed partisan in red and yellow holding a staff in a stone arena, two white mice with swords closing in, and a row of counters along the top with lives, coins, a pause button and three item buttons",
+             "Parmesan Partisan: مقاتل برداء أحمر وأصفر يحمل عصا في حلبة حجرية، وفأران أبيضان بسيفين يقتربان منه، وصفّ من العدّادات في الأعلى للأرواح والعملات وزر الإيقاف وثلاثة أزرار أدوات",
+             "Parmesan Partisan : un partisan en cape rouge et jaune tenant un bâton dans une arène de pierre, deux souris blanches armées d'épées qui se rapprochent, et une rangée de compteurs en haut avec vies, pièces, bouton pause et trois boutons d'objets"),
+        genre_en="Arcade",
+        players=("Not listed by the publisher", "غير مذكور من الناشر", "Non précisé par l'éditeur"),
+        platform=("Browser", "المتصفّح", "Navigateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+    ),
+    "boost-balloon": dict(
+        title="Boost Balloon",
+        alt="boost balloon",
+        category=("Arcade", "أركيد", "Arcade"),
+        crumb_href="../../category/arcade/",
+        embed="https://play.gamepix.com/boost-balloon/embed?sid=99N79",
+        w=1280, h=720,
+        poster=(1172, 931),
+        fig=("Boost Balloon: a red and orange hot-air balloon rising through a bright sky of soft clouds, purple birds and a white passenger plane above it, a coin in the air, and a row of counters along the top for score, level, coins, health and pause",
+             "Boost Balloon: منطاد أحمر برتقالي يرتفع في سماء مشرقة بسحاب ناعم، وفوقه طيور بنفسجية وطائرة ركاب بيضاء، وعملة في الهواء، وصفّ عدّادات في الأعلى للنقاط والمرحلة والعملات والصحة والإيقاف",
+             "Boost Balloon : une montgolfière rouge et orange qui monte dans un ciel lumineux aux nuages doux, des oiseaux violets et un avion de ligne blanc au-dessus, une pièce en l'air, et une rangée de compteurs en haut pour le score, le niveau, les pièces, la vie et la pause"),
+        genre_en="Arcade",
+        players=("Not listed by the publisher", "غير مذكور من الناشر", "Non précisé par l'éditeur"),
+        platform=("Browser – desktop with a keyboard", "المتصفّح – حاسوب بلوحة مفاتيح", "Navigateur – ordinateur avec clavier"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Hold Space to boost", "استمر بالضغط على المسافة للاندفاع", "Maintenez Espace pour accélérer"),
+        control2=("Avoid birds and planes", "تجنّب الطيور والطائرات", "Évitez les oiseaux et les avions"),
+    ),
     "super-candy-jewels": dict(
         title="Super Candy Jewels",
         alt="super candy jewels",
@@ -1920,19 +1954,23 @@ def build(slug, lang, dry=False):
                 or "مفاتيح" in text or "أسهم" in text or "سهم" in text):
             return "⌨️"
         return "👆"
-    first = spec["control"][li]
-    ctrl = ('<div class="ctrl"><span>%s</span><span>%s</span></div>\n      <div class="ctrl"><span>%s</span><span>%s</span></div>'
-            % (icon_for(first), first, icon_for(spec["control2"][li]), spec["control2"][li]))
+    ctrl_row = ""
+    ctrl_card = ""
+    if "control" in spec:
+        first = spec["control"][li]
+        ctrl = ('<div class="ctrl"><span>%s</span><span>%s</span></div>\n      <div class="ctrl"><span>%s</span><span>%s</span></div>'
+                % (icon_for(first), first, icon_for(spec["control2"][li]), spec["control2"][li]))
+        ctrl_row = '      <div class="info-row"><b>%s</b><span>%s</span></div>\n' % (h_controls, spec["control"][li])
+        ctrl_card = '    <div class="info-card">\n      <h2>%s</h2>\n      %s\n    </div>\n' % (h_controls, ctrl)
     aside = ('<aside class="side">\n    <div class="info-card">\n      <h2>%s</h2>\n'
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
              '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
-             '      <div class="info-row"><b>%s</b><span>%s</span></div>\n'
-             '    </div>\n    <div class="info-card">\n      <h2>%s</h2>\n      %s\n    </div>\n  </aside>'
+             '%s    </div>\n%s  </aside>'
              % (h_about, h_cat, spec["category"][li], h_players, spec["players"][li],
                 h_platform, spec["platform"][li], h_price, spec["price"][li],
-                h_controls, spec["control"][li], h_controls, ctrl))
+                ctrl_row, ctrl_card))
     once(r'<aside class="side">.*?</aside>', aside, "aside")
     # structured data
     faq_json = []

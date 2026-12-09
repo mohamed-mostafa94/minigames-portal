@@ -44,7 +44,9 @@
   "cerkio": 0.925,
   "tower-crush": 0.925,
   "fruitmaster": 0.9,
-  "pull-the-thread-puzzle": 0.93
+  "pull-the-thread-puzzle": 0.93,
+  "parmesan-partisan": 0.88,
+  "boost-balloon": 0.9
  },
  "note": "Both of these were blank on the first read and both are live records: fractal-combat-x is \"Fractal Combat X\" (gameId L6TL9, scoreRanking 0.90726) and 10-blocks is \"10 Blocks\" (gameId 40621, scoreRanking 0.35751); both embeds answer 200. Neither has a page yet, so these values change no rendered order today.",
  "displayLast": [

@@ -1,0 +1,23 @@
+==TITLE
+Parmesan Partisan - free online cartoon action game
+==DESC
+A robed partisan with a staff holds a stone arena while sword-carrying mice close in from both sides. Cartoon action with hearts, coins and item buttons along the top.
+==LEDE
+A robed partisan with a staff holds a stone arena while sword-carrying mice close in from both sides. Cartoon action with hearts, coins and item buttons along the top.
+==ALT
+parmesan partisan
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A cartoon arena game. You are the partisan: a small figure in a red cloak with yellow trim, a staff in his hand, standing on a floor of round grey stones while mice in dark coats come at him with swords.</p>
+<h2 class="sec">What the screen shows</h2>
+<p>Along the top sit three small red figures, a coin count, a pause button, a counter that starts at zero, and three item buttons: a pair of cards, a bottle and a magnet. The mice carry a red and white mark on their heads, which is how you tell them apart at a glance.</p>
+<h2 class="sec">How it looks</h2>
+<p>Drawn rather than rendered: flat colours, thick outlines, a warm yellow face against the red cloak, and a stone floor that fades to shadow at the edges. It is cheerful and there is no blood, so it reads as cartoon action rather than anything grim.</p>
+<h2 class="sec">Good to know</h2>
+<p>Free to play in the browser with no install and no account. It opens on a title card with the game's name and drops straight into the arena.</p>
+==FAQ
+<details><summary>What kind of game is it?</summary><p>A cartoon arena game: a robed partisan with a staff against sword-carrying mice.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
+<details><summary>Is the art suitable for children?</summary><p>Yes. It is drawn in a flat cartoon style and there is no blood in it.</p></details>
+<details><summary>What are the counters at the top?</summary><p>Lives, coins, a round counter and three item buttons, alongside the pause button.</p></details>
+<details><summary>Do I need to download anything?</summary><p>No. It runs in the browser.</p></details>
