@@ -1,0 +1,25 @@
+==TITLE
+War of Tanks 3D - bataille de chars gratuite en ligne
+==DESC
+Un duel de chars dans un champ ouvert. Conduisez, orientez la tourelle et tirez sur les blindés cachés dans les arbres, avec une barre de vie, un compte de munitions et un réticule à l'écran.
+==LEDE
+Un duel de chars dans un champ ouvert. Conduisez, orientez la tourelle et tirez sur les blindés cachés dans les arbres, avec une barre de vie, un compte de munitions et un réticule à l'écran.
+==ALT
+war of tanks 3d
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Une bataille de chars en 3D à la première personne. Vous êtes dans la caisse d'un char sur un vaste champ vert bordé d'arbres, sous un ciel bas, et un char ennemi avance entre les troncs. Un compteur d'étoiles, un chiffre de vie et le compte de munitions occupent les coins, avec un réticule au centre de l'écran.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Conduisez avec W, A, S, D, orientez le canon avec les flèches et tirez avec Espace. E zoome et Q change d'arme. La caisse et le canon bougent séparément : on peut rouler dans une direction et couvrir une autre, et c'est tout l'intérêt du jeu.</p>
+<h2 class="sec">L'écran</h2>
+<p>Le compteur d'étoiles en haut à gauche additionne ce que vous détruisez, la croix en haut à droite est votre vie, et le chiffre en dessous vos munitions restantes. Rechargez avant de vous retrouver à sec en terrain ouvert.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Sourd et poussiéreux : des chars olive, une herbe pâle, des arbres dans la brume, un soleil bas. Rien n'encombre l'écran et l'ennemi se détache nettement dès que la tourelle est dessus.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Clavier et souris sur ordinateur. Le jeu est horizontal, remplit un écran large, et se joue gratuitement dans le navigateur, sans installation ni compte.</p>
+==FAQ
+<details><summary>Quels sont les contrôles ?</summary><p>W, A, S, D pour conduire, les flèches pour le canon, Espace pour tirer, E pour zoomer et Q pour changer d'arme.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Non. Il est prévu pour un clavier sur ordinateur.</p></details>
+<details><summary>C'est quoi le chiffre en haut à droite ?</summary><p>Votre vie. Le chiffre en dessous indique les munitions restantes.</p></details>
+<details><summary>Le canon peut-il viser ailleurs que la direction de marche ?</summary><p>Oui. La caisse et la tourelle tournent séparément : on roule d'un côté et on couvre de l'autre.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>

@@ -7,9 +7,9 @@
   "sports": 17,
   "two-player": 2,
   "action": 18,
-  "shooting": 8,
+  "shooting": 9,
   "strategy": 4,
-  "all": 164
+  "all": 165
  },
  "games": [
   {
@@ -3540,6 +3540,24 @@
     "en": "FruitMaster",
     "ar": "FruitMaster",
     "fr": "FruitMaster"
+   }
+  },
+  {
+   "slug": "war-of-tanks-3d",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "War of Tanks 3D - free online tank battle",
+    "ar": "War of Tanks 3D - معركة دبابات مجانية على الإنترنت",
+    "fr": "War of Tanks 3D - bataille de chars gratuite en ligne"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "War of Tanks 3D",
+    "ar": "War of Tanks 3D",
+    "fr": "War of Tanks 3D"
    }
   }
  ]
