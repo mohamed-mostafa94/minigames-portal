@@ -227,7 +227,7 @@ a{color:inherit;text-decoration:none}
 /* The name sits under the tile, never on it: the cover art carries the logo, and the
  label box was sitting on top of it. Two lines, muted, ellipsised when even two lines
  will not hold it: at 390 a quarter of the names were losing their ending on one line. */
-.b2-c .b2-nm{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.22;
+.b2-c .b2-nm{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:normal;
  margin:6px 2px 0;padding:0;font-size:12px;font-weight:600;line-height:1.25;color:var(--mut);
  overflow-wrap:break-word;unicode-bidi:plaintext;text-align:start}
 .b2-tab{position:sticky;bottom:0;height:48px;display:flex;border-top:1px solid var(--line);background:var(--bg);z-index:7}
