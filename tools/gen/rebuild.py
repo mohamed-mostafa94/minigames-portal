@@ -60,6 +60,7 @@ STEPS = [
     "make_sitemaps.py",
     "add_tag_sitemaps.py",
     # reads the sitemap make_sitemaps.py just wrote, so it can only ever list live pages
+    "fix_lang_links.py",
     "add_live_slugs.py",
     "guard_cards.py",
 ]

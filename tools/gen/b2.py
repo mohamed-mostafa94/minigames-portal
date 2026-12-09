@@ -434,10 +434,10 @@ def _card_body(g, lang, eager=False):
             and (ROOT / "assets" / "icons" / ("%s-120.v2.webp" % g["slug"])).exists()):
         # no reviewed cover yet: a frame from inside the game stands in, which is the rule
         poster = "/assets/shots/%s-1-v1.webp" % g["slug"]
-        return ('<a class="b2-c" href="/game/%s/"><span class="b2-art%s">'
+        return ('<a class="b2-c" href="%sgame/%s/"><span class="b2-art%s">'
                 '<img src="%s" alt="%s" width="240" height="240" loading="%s" decoding="async">'
                 '</span><span class="b2-nm%s">%s</span></a>'
-                % (g["slug"], art, poster, esc(g["name"][lang]),
+                % (LANG_PREFIX[lang] + "/", g["slug"], art, poster, esc(g["name"][lang]),
                    "eager" if eager else "lazy", lng, esc(g["name"][lang])))
     nm = esc(g["name"][lang])
     if eager:
@@ -451,8 +451,9 @@ def _card_body(g, lang, eager=False):
                '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
                'width="240" height="240" fetchpriority="low" decoding="async">'
                % (g["slug"], g["slug"], g["slug"], nm))
-    return ('<a class="b2-c" href="/game/%s/"><span class="b2-art%s">%s</span>'
-            '<span class="b2-nm%s">%s</span></a>' % (g["slug"], art, img, lng, nm))
+    return ('<a class="b2-c" href="%sgame/%s/"><span class="b2-art%s">%s</span>'
+            '<span class="b2-nm%s">%s</span></a>'
+            % (LANG_PREFIX[lang] + "/", g["slug"], art, img, lng, nm))
 
 
 def card(g, lang, eager=False):
@@ -1015,6 +1016,7 @@ PAGE_SIZE = 60
 MORE_LABEL = {"en": "Show more games", "ar": "اعرض المزيد من الألعاب", "fr": "Afficher plus de jeux"}
 # A long list says how long it is. A phone visitor who scrolls 60 tiles otherwise has no way to
 # know the shelf holds 212. The number in the first <b> is the one the loader updates.
+LANG_PREFIX = {"en": "", "ar": "/ar", "fr": "/fr"}
 SHOWN_LINE = {"en": 'Showing <b id="b2shn">%d</b> of <b>%d</b>',
          "ar": 'يظهر <b id="b2shn">%d</b> من <b>%d</b>',
          "fr": 'Affichage de <b id="b2shn">%d</b> sur <b>%d</b>'}
@@ -1025,7 +1027,7 @@ MORE_JS = ("<script>(function(){"
            "if(!host||!data||!grid)return;"
            "var items=null,at=0,busy=false;"
            "function mk(it){var a=document.createElement('a');"
-           "a.className='b2-c'+(it[2]?' kb':'');a.href='/game/'+it[0]+'/';"
+           "a.className='b2-c'+(it[2]?' kb':'');a.href='__GP__'+it[0]+'/';"
            "var art=document.createElement('span');art.className='b2-art'+(it[3]?' bx':'');"
            "var im=document.createElement('img');"
            "im.src='/assets/icons/'+it[0]+'-240.v2.webp';"
@@ -1061,9 +1063,9 @@ def paged_tail(games, lang):
     items = [[g["slug"], g["name"][lang], 1 if g["slug"] in KB else 0,
               1 if g["slug"] in TAG_OF else 0, 1 if len(g["name"][lang]) > 26 else 0] for g in rest]
     data = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    nos = "".join('<li><a href="/game/%s/">%s</a></li>' % (g["slug"], esc(g["name"][lang])) for g in rest)
+    nos = "".join('<li><a href="%sgame/%s/">%s</a></li>' % (LANG_PREFIX[lang] + "/", g["slug"], esc(g["name"][lang])) for g in rest)
     shown = SHOWN_LINE[lang] % (PAGE_SIZE, len(games))
-    js = MORE_JS.replace("__PS__", str(PAGE_SIZE))
+    js = MORE_JS.replace("__PS__", str(PAGE_SIZE)).replace("__GP__", LANG_PREFIX[lang] + "/game/")
     return ('<p class="b2-shown" id="b2shown">%s</p>'
             '<div id="b2more"><button type="button" class="b2-more">%s</button></div>'
             '<script type="application/json" id="b2rest">%s</script>'
@@ -1208,16 +1210,16 @@ def build_search(lang):
     tiles = []
     for g in ORDER:
         nm = g["name"][lang]
-        tiles.append('<a class="icard" data-name="%s" href="/game/%s/">'
+        tiles.append('<a class="icard" data-name="%s" href="%sgame/%s/">'
                      '<img src="/assets/icons/%s-120.v2.webp" srcset="/assets/icons/%s-120.v2.webp 120w, '
                      '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="%s" '
                      'width="120" height="120" loading="lazy" decoding="async"><span class="nm">%s</span></a>'
-                     % (attr(nm.lower()), g["slug"], g["slug"], g["slug"], g["slug"], attr(nm), esc(nm)))
+                     % (attr(nm.lower()), LANG_PREFIX[lang] + "/", g["slug"], g["slug"], g["slug"], g["slug"], attr(nm), esc(nm)))
     index = [[g["slug"], g["name"][lang]] for g in ORDER]
     idx_path = ROOT / "assets" / "data" / ("search-%s.json" % lang)
     idx_path.parent.mkdir(parents=True, exist_ok=True)
     idx_path.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    nos = "".join('<li><a href="/game/%s/">%s</a></li>' % (g["slug"], esc(g["name"][lang])) for g in ORDER[PAGE_SIZE:])
+    nos = "".join('<li><a href="%sgame/%s/">%s</a></li>' % (LANG_PREFIX[lang] + "/", g["slug"], esc(g["name"][lang])) for g in ORDER[PAGE_SIZE:])
     out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
     out.append(head_common(lang, "search"))
     out.append(h1)
@@ -1228,7 +1230,8 @@ def build_search(lang):
     out.append(none_el)
     out.append('<noscript><ul class="b2-nos">%s</ul></noscript>' % nos)
     out.append("".join([x for x in keep if "getElementById('q')" not in x]))
-    out.append(SEARCH_JS % {"idx": attr("/assets/data/search-%s.json" % lang), "n": len(index)})
+    out.append(SEARCH_JS % {"idx": attr("/assets/data/search-%s.json" % lang), "n": len(index),
+                       "gp": LANG_PREFIX[lang] + "/game/"})
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
     # this page's own field sits directly under the header, so the header's box would be a second one
     out.append('<style>.b2-hd .b2-srch{display:none}</style>')
@@ -1243,7 +1246,7 @@ SEARCH_JS = ("<script>(function(){"
              "none=document.getElementById('none'),data=null,busy=false,"
              "idx='%(idx)s';"
              "function card(it){var a=document.createElement('a');a.className='icard';"
-             "a.setAttribute('data-name',it[1].toLowerCase());a.href='/game/'+it[0]+'/';"
+             "a.setAttribute('data-name',it[1].toLowerCase());a.href='%(gp)s'+it[0]+'/';"
              "var im=document.createElement('img');"
              "im.src='/assets/icons/'+it[0]+'-120.v2.webp';"
              "im.srcset='/assets/icons/'+it[0]+'-120.v2.webp 120w, /assets/icons/'+it[0]+'-240.v2.webp 240w';"
@@ -1426,8 +1429,8 @@ def build_game(lang, g):
     out.append('<div class="b2-nxhead"><span>%s</span><a href="%s">%s %s</a></div>'
                % (t["next"], cat_href, t["moreof"], LABEL[cat][lang]))
     out.append('<div class="b2-nx">%s</div>' % "".join(
-        '<a href="/game/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/%s-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
-        '<span><b>%s</b><i>%s</i></span></a>' % (x["slug"], x["slug"], esc(x["name"][lang]), LABEL[cat][lang])
+        '<a href="%sgame/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/%s-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
+        '<span><b>%s</b><i>%s</i></span></a>' % (LANG_PREFIX[lang] + "/", x["slug"], x["slug"], esc(x["name"][lang]), LABEL[cat][lang])
         for x in same))
     out.append(article)
     out.append(footer)
