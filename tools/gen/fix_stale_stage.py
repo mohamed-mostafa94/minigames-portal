@@ -2,15 +2,17 @@
 """Some game pages are stale builds: they carry an older stylesheet whose narrow-card rule
 collapses the game frame to zero height, so the page shows no game at all on a phone.
 This puts the frame back to the game's own aspect ratio without touching the rest of the page."""
-import pathlib
+import pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 MARK = 'body.playing .stage{position:fixed!important'
 FIX = ('<style id="stageFix">'
        '.b2-gcard .stage-frame,.b2-gcard.b2-gcard-narrow .stage-frame{'
-       'aspect-ratio:var(--gar,4/3)!important;height:auto!important;max-height:none!important;'
+       'aspect-ratio:var(--gar,4/3)!important;height:auto!important;'
        'min-height:0!important;flex:0 0 auto!important;width:100%!important;display:block!important}'
        '.b2-gcard .stage{height:auto!important;min-height:0!important}'
+       '@media (min-width:900px){.b2-gcard .stage-frame{max-height:calc(100dvh - 140px)!important;'
+       'max-width:calc((100dvh - 140px) * var(--garr,1.3333))!important;margin-inline:auto!important}}'
        '</style>')
 
 
@@ -22,6 +24,10 @@ def main() -> int:
             continue
         stale += 1
         if 'id="stageFix"' in t:
+            new = re.sub(r'<style id="stageFix">.*?</style>', FIX, t, flags=re.S)
+            if new != t:
+                p.write_text(new, encoding="utf-8")
+                fixed += 1
             continue
         p.write_text(t.replace('</head>', FIX + '</head>', 1), encoding='utf-8')
         fixed += 1

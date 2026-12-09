@@ -14,12 +14,6 @@ COLOURS = (
     ("--txt:#EDEEF0", "--txt:#E8ECF5"),
     ("#B9BEC7", "var(--dim)"),
 )
-CAP = ('<style id="oldFix">@media (min-width:900px){'
-       '.stage-frame{max-height:calc(100dvh - 140px)!important;'
-       'max-width:calc((100dvh - 140px) * var(--garr,1.3333))!important;margin-inline:auto!important}}'
-       '</style>')
-
-
 def main() -> int:
     pages = hits = 0
     for p in sorted(ROOT.rglob("*.html")):
@@ -33,8 +27,6 @@ def main() -> int:
         new = t
         for a, b in COLOURS:
             new = new.replace(a, b)
-        if 'id="oldFix"' not in new:
-            new = new.replace("</head>", CAP + "</head>", 1)
         if new != t:
             p.write_text(new, encoding="utf-8")
             hits += 1
