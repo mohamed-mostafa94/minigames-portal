@@ -10,6 +10,11 @@ nothing left to match.
 import pathlib
 
 SLUGS = ["combat-landing", "boxing-stars", "boxing-hero-punch-champions", "basketball-stars", "bomber-friends", "yenemy-io", "knockback-knights", "drunken-duel", "green-slaughter"]
+# Tiles rebuilt from the publisher's cover art (tools/gen/cover_tiles.py) are named -v3, so
+# the pages have to point at them. Read from the directory rather than a list that would go
+# stale: whatever has a v3 tile is referenced as v3, and a game without one keeps its icon.
+_icons = pathlib.Path(__file__).resolve().parents[2] / "assets" / "icons"
+SLUGS += sorted({p.name[:-len("-240.v3.webp")] for p in _icons.glob("*-240.v3.webp")} - set(SLUGS))
 OLD = ".v2.webp"
 NEW = ".v3.webp"
 
