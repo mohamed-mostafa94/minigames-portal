@@ -1,4 +1,17 @@
-"""Give the site script a name that changes whenever its content changes.
+"""Give every script and stylesheet a URL that changes whenever its content changes.
+
+Two halves, one rule: the URL of a local .js or .css file carries a fingerprint of that
+file's bytes, so a changed file is a new URL and an unchanged one keeps its cache.
+
+  The site bundle gets a new filename: assets/site.js is copied to
+  assets/site.<sha1[:10]>.js and every page points at that name.
+  Every other local script and stylesheet keeps its name and carries ?v=<sha1[:10]>,
+  which is what proto/*-app.js and site.css need because their names never change.
+
+A hand-incremented number in the query is the fault this replaces: ?v=69 on
+battle-app.js survived several builds that changed the script, so visitors kept the old
+file from the edge and reviewers saw a build that was not the one on disk.
+
 
 The pages loaded /assets/site.25be5ea169.js and _headers marks /assets/site.*.js immutable for a year.
 That name was a fixed string in the template, so the edge cached the file the first time it was asked
@@ -11,6 +24,7 @@ that name, so a changed script is a new URL, and an unchanged one keeps its immu
 Idempotent: the same script content always produces the same name.
 """
 import hashlib
+import os
 import pathlib
 import re
 import subprocess
@@ -20,12 +34,41 @@ REF = re.compile(r'assets/site\.[0-9a-f]{10}\.js(\?v=\d+)?')
 SKIP_PREFIXES = ("tools/", "tmpcopy/", "node_modules/")
 
 
+# Every local script and stylesheet reference on a page: relative, root-relative, with or
+# without a query. Group 1 is the part before the name, 2 the name, 3 any query.
+ASSET_REF = re.compile(r'(\b(?:src|href)=")([^":]+?\.(?:js|css))(?:\?[^"]*)?(")')
+SKIP_DIRS = ("dist/", "tools/", "node_modules/", "tmpcopy/")
+
+
+def asset_hash(name):
+    f = pathlib.Path(name)
+    if not f.is_file():
+        return None
+    return hashlib.sha1(f.read_bytes()).hexdigest()[:10]
+
+
+def resolve(page, ref):
+    """The file on disk a page's reference points at, or None when it is not ours to touch."""
+    if ref.startswith(("http://", "https://", "//", "data:", "mailto:")):
+        return None
+    if ref.startswith("/"):
+        p = pathlib.Path(ref.lstrip("/"))
+    else:
+        p = pathlib.Path(os.path.normpath(os.path.join(os.path.dirname(page), ref)))
+    s = str(p)
+    if s.startswith("..") or s.startswith(SKIP_DIRS):
+        return None
+    return s
+
+
 def html_files():
     out = subprocess.run(["git", "ls-files", "*.html"], capture_output=True, text=True, check=True).stdout
     return [f for f in out.split() if not f.startswith(SKIP_PREFIXES)]
 
 
 def main():
+    # 1. The site bundle keeps its content in its filename, because _headers marks
+    #    /assets/site.*.js immutable for a year.
     data = SRC.read_bytes()
     name = "assets/site.%s.js" % hashlib.sha1(data).hexdigest()[:10]
     target = pathlib.Path(name)
@@ -39,10 +82,36 @@ def main():
         new = REF.sub(name, s)
         if new != s:
             p.write_text(new, encoding="utf-8")
-            counts["changed"] = counts.get("changed", 0) + 1
-        else:
-            counts["already"] = counts.get("already", 0) + 1
-    print("script name %s: %s" % (name, " ".join("%s=%d" % (k, v) for k, v in sorted(counts.items()))))
+            counts["bundle"] = counts.get("bundle", 0) + 1
+
+    # 2. Every local script and stylesheet carries ?v=<hash of its own bytes>, so a
+    #    changed file is a new URL whatever its name does.
+    refs = {}
+    missed = set()
+    for f in html_files():
+        p = pathlib.Path(f)
+        s = p.read_text(encoding="utf-8")
+
+        def sub(m):
+            ref = m.group(2)
+            disk = resolve(f, ref)
+            if disk is None:
+                return m.group(0)
+            h = asset_hash(disk)
+            if h is None:
+                missed.add(ref)
+                return m.group(0)
+            refs[disk] = h
+            return "%s%s?v=%s%s" % (m.group(1), ref, h, m.group(3))
+
+        new = ASSET_REF.sub(sub, s)
+        if new != s:
+            p.write_text(new, encoding="utf-8")
+            counts["query"] = counts.get("query", 0) + 1
+    print("fingerprints: %d files, %d html rewritten, %d unresolved refs%s"
+          % (len(refs), len(html_files()), len(missed),
+             (": " + ", ".join(sorted(missed)[:5])) if missed else ""))
+    print("  " + " ".join("%s=%d" % (k, v) for k, v in sorted(counts.items())))
 
 
 if __name__ == "__main__":

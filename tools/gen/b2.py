@@ -809,8 +809,6 @@ def write_out(path, s):
         for _old, _new in TEXT_FIXES:
             s = s.replace(_old, _new)
         s = fix_h1_name(s)
-    if path.endswith('.html'):
-        s = s.replace('site.25be5ea169.js"', 'site.25be5ea169.js?v=2"')
     if path in ("index.html", "ar/index.html", "fr/index.html"):
         lang = "" if path == "index.html" else path.split("/")[0]
         s = fix_random_pill(s, lang)

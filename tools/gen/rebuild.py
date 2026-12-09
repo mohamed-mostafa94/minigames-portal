@@ -54,7 +54,6 @@ STEPS = [
     "og_cards.py",
     # Last, because it names the script bundle after its own content: it must see the final
     # assets/site.js that the steps above patch.
-    "version_assets.py",
     # The tag pages copy the shell of the shelf they sit beside, so they are built last:
     # every footer and header correction above is already in the page they read.
     "build_tag.py",
@@ -128,6 +127,8 @@ STEPS = [
     "check_badges.py",
     # Every game page must open its own game, on one of the two approved publisher hosts.
     "check_embeds.py",
+    "version_assets.py",
+    "check_asset_fingerprints.py",
     # Last of all: name the commit in every page. It has to run inside the build, because every
     # page-rewriting step above regenerates the head from the templates, which know nothing about
     # the marker. Cloudflare supplies CF_PAGES_COMMIT_SHA; locally it falls back to HEAD.
