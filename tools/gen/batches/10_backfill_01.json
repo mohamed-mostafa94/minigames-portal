@@ -1,0 +1,107 @@
+[
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>Keyboard and mouse on a desktop. It is a landscape game that fills a wide screen, and it is free to play in the browser with no install and no account.</p>",
+  "new_text": "<p>Keyboard and mouse on a desktop. It is a landscape game that fills a wide screen, and it is free to play in the browser with no install and no account.</p>\n<h2 class=\"sec\">The first minute</h2>\n<p>The publisher's description is specific about how a round opens: the controls are read out in one quick screen and then you are moving. Between that moment and the first sight of the enemy there is a grace period, and it is worth using. You can fire practice shots at nothing, look over the ground, and decide which way you want to approach before anything is shooting back.</p>\n<p>That opening also tells you what kind of game this is. Nothing is timed, nothing is announced, and the enemy tank comes forward through the trees at its own pace. Spend the grace period driving in a straight line towards it and you meet it head on with a full gun and no plan.</p>\n<h2 class=\"sec\">Keeping the hull moving</h2>\n<p>The tank gives you protection, and the publisher is careful to say it is not invincible. That one sentence decides how you play: standing still to aim is the move that loses the duel, because a stationary hull is the easiest thing on the field to hit. Driving and aiming are separate, so you can keep the hull moving while the turret holds a line on the enemy.</p>\n<p>The description also says the game restarts quickly, with no waiting between attempts. That matters more than it sounds: a fast retry is what lets you try a different approach on the second run instead of repeating the first.</p>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "en",
+  "block": "faq",
+  "old_text": "<p>Yes, it runs in the browser with no install and no account.</p>",
+  "new_text": "<p>Yes, it runs in the browser with no install and no account.</p>\n<details><summary>Can I practise before the enemy arrives?</summary><p>Yes. The description says there is a grace period before you meet the enemy, and that you can fire practice shots and look over the terrain to plan a route while it lasts.</p></details>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>لوحة مفاتيح وفأرة على حاسوب. اللعبة أفقية وتملأ شاشة عريضة، وهي مجانية في المتصفح بلا تثبيت ولا حساب.</p>",
+  "new_text": "<p>لوحة مفاتيح وفأرة على حاسوب. اللعبة أفقية وتملأ شاشة عريضة، وهي مجانية في المتصفح بلا تثبيت ولا حساب.</p>\n<h2 class=\"sec\">الدقيقة الأولى</h2>\n<p>يقول وصف الناشر إن الشاشة الأولى تعرض التحكم في قراءة سريعة ثم تبدأ فوراً. وبين تلك اللحظة وأول ظهور للعدو مهلة، وهي تستحق أن تُستغل: أطلق بعض القذائف على لا شيء، وانظر في الأرض، وقرّر من أي جهة تقترب قبل أن يصوّب إليك أحد.</p>\n<p>وهذه البداية تقول لك أي لعبة هذه. لا شيء موقوت ولا شيء يُعلَن، والدبابة المعادية تتقدّم بين الأشجار على إيقاعها. وإن قضيت المهلة تسير في خط مستقيم نحوها، لقيتها وجهاً لوجه بمدفع ممتلئ وبلا خطة.</p>\n<h2 class=\"sec\">الهيكل لا يتوقّف</h2>\n<p>الدبابة تحميك، ويحرص الناشر على القول إنها ليست منيعة. وهذه الجملة وحدها تحدّد طريقة لعبك: الوقوف للتصويب هو الحركة التي تخسر بها المبارزة، لأن الهيكل الساكن أسهل ما في الساحة إصابة. والقيادة والتصويب منفصلان، فتستطيع أن تُبقي الهيكل متحركاً والمدفع على خطه نحو العدو.</p>\n<p>ويقول الوصف إن اللعبة تعيدك سريعاً، بلا انتظار بين المحاولات. وهذا أهم مما يبدو: إعادة سريعة هي ما يجعلك تجرّب مدخلاً آخر في المحاولة الثانية بدل أن تعيد الأولى. ## ما لا يذكره الوصف</p>\n<p>الوصف يصف مبارزة دبابة واحدة في ساحة، ولا يذكر لاعبين آخرين ولا شبكة ولا حملة ولا ترقيات. وكل ما تعرفه الصفحة عن اللعبة هو ما في هذه الأسطر: هيكل وبرج، وصحة وقذائف، ونجوم تُحصى. ومن ينتظر تقدّماً أو أسلحة تُفتح فلن يجده موصوفاً هنا، والصفحة لا تخترع له شيئاً.</p>\n<h2 class=\"sec\">ما لا يذكره الوصف</h2>\n<p>الوصف يصف مبارزة دبابة واحدة في ساحة، ولا يذكر لاعبين آخرين ولا شبكة ولا حملة ولا ترقيات. وكل ما تعرفه الصفحة عن اللعبة هو ما في هذه الأسطر: هيكل وبرج، وصحة وقذائف، ونجوم تُحصى. ومن ينتظر تقدّماً أو أسلحة تُفتح فلن يجده موصوفاً هنا، والصفحة لا تخترع له شيئاً.</p>\n<p>والوصف أيضاً لا يذكر عدد الدبابات في الساحة ولا مدة الجولة؛ ما يصفه هو اللحظة التي تلتقي فيها بالعدو، وما بعدها يُترك للّعب.</p>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "ar",
+  "block": "faq",
+  "old_text": "<p>نعم، تعمل في المتصفح بلا تثبيت ولا حساب.</p>",
+  "new_text": "<p>نعم، تعمل في المتصفح بلا تثبيت ولا حساب.</p>\n<details><summary>هل أستطيع التجربة قبل وصول العدو؟</summary><p>نعم. يقول الوصف إن هناك مهلة قبل لقاء العدو، وإنك تستطيع خلالها إطلاق قذائف تجريبية والنظر في الأرض لتخطيط طريقك.</p></details>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Clavier et souris sur ordinateur. Le jeu est horizontal, remplit un écran large, et se joue gratuitement dans le navigateur, sans installation ni compte.</p>",
+  "new_text": "<p>Clavier et souris sur ordinateur. Le jeu est horizontal, remplit un écran large, et se joue gratuitement dans le navigateur, sans installation ni compte.</p>\n<h2 class=\"sec\">La première minute</h2>\n<p>La fiche de l'éditeur est précise sur l'ouverture d'une partie : les commandes s'affichent en un écran rapide, puis on roule. Entre ce moment et la première apparition de l'ennemi il y a un répit, et il vaut la peine d'être utilisé. On peut tirer des coups d'essai dans le vide, regarder le terrain et choisir par où arriver avant que quoi que ce soit ne riposte.</p>\n<p>Ce début dit aussi à quel genre de jeu on a affaire. Rien n'est chronométré, rien n'est annoncé, et le char adverse avance entre les arbres à son rythme. Passer le répit à rouler droit vers lui, c'est le rencontrer de face avec un canon plein et aucun plan.</p>\n<h2 class=\"sec\">Garder la caisse en mouvement</h2>\n<p>Le char protège, et l'éditeur prend soin de dire qu'il n'est pas invulnérable. Cette phrase décide de la façon de jouer : s'arrêter pour viser est le mouvement qui perd le duel, parce qu'une caisse immobile est la chose la plus facile à toucher sur le terrain. Conduite et visée sont séparées : on garde la caisse en mouvement pendant que la tourelle tient sa ligne.</p>\n<p>La fiche indique aussi que le jeu relance vite, sans attente entre les tentatives. Cela compte plus qu'il n'y paraît : une reprise rapide, c'est ce qui permet d'essayer une autre approche au deuxième essai au lieu de répéter le premier.</p>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "fr",
+  "block": "faq",
+  "old_text": "<p>Oui, dans le navigateur, sans installation ni compte.</p>",
+  "new_text": "<p>Oui, dans le navigateur, sans installation ni compte.</p>\n<details><summary>Peut-on s'entraîner avant l'arrivée de l'ennemi ?</summary><p>Oui. La fiche mentionne un répit avant la rencontre, et précise qu'on peut tirer des coups d'essai et étudier le terrain pour préparer son itinéraire.</p></details>"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is not a hunting game and there is nothing to unlock: it is targets, a bow and a score. It runs in the browser with no install and no account. The publisher's page shows a rating of 8.2 from 59 votes.</p>",
+  "new_text": "<p>It is not a hunting game and there is nothing to unlock: it is targets, a bow and a score. It runs in the browser with no install and no account. The publisher's page shows a rating of 8.2 from 59 votes.</p>\n<h2 class=\"sec\">What the description says about the shot</h2>\n<p>Two lines in the publisher's description are worth keeping. Quick and precise aiming is rewarded more than a slow, safe shot, and staying calm is named as something that improves your performance. Both point the same way: the game asks for a decision made in the half second before you let go, not for a long and careful aim.</p>\n<p>The description gives no number of levels, no target count and no timer. What it does say is that the difficulty rises with every target hit, so the ceiling is your own accuracy rather than a stage list.</p>"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "en",
+  "block": "faq",
+  "old_text": "<p>Yes, it runs in the browser with no install and no account.</p>",
+  "new_text": "<p>Yes, it runs in the browser with no install and no account.</p>\n<details><summary>Is there a timer?</summary><p>The description does not mention one. What it describes is the difficulty rising with each target hit, so the pressure comes from your own accuracy rather than from a clock.</p></details>"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>ليست لعبة صيد ولا شيء فيها يُفتح: أهداف وقوس ونقاط. تعمل في المتصفح بلا تثبيت ولا حساب. وتعرض صفحة الناشر تقييمًا قدره 8.2 من 59 تصويتًا.</p>",
+  "new_text": "<p>ليست لعبة صيد ولا شيء فيها يُفتح: أهداف وقوس ونقاط. تعمل في المتصفح بلا تثبيت ولا حساب. وتعرض صفحة الناشر تقييمًا قدره 8.2 من 59 تصويتًا.</p>\n<h2 class=\"sec\">ما يقوله الناشر عن الطلقة</h2>\n<p>في الوصف سطران يستحقان البقاء. الأول أن التصويب السريع والدقيق يُكافأ أكثر من الطلقة البطيئة الآمنة، والثاني أن الهدوء يُحسّن أداءك. والاسمان يشيران إلى الشيء نفسه: اللعبة تطلب قراراً في نصف الثانية التي تسبق الإفلات، لا تصويباً طويلاً حذراً.</p>\n<p>ولا يذكر الوصف عدداً للمراحل ولا عدداً للأهداف ولا مؤقتاً. والذي يقوله إن الصعوبة ترتفع مع كل هدف تصيبه، فالسقف هو دقتك أنت لا قائمة مراحل.</p>\n<h2 class=\"sec\">من أين تأتي الصعوبة</h2>\n<p>الصعوبة في هذه اللعبة ليست عدواً يتقدّم ولا وقتاً ينفد، بل شرط واحد: الهدف التالي أصعب من الذي أصبته. ويعني ذلك أن أول عشر طلقات ليست تمريناً، بل هي المنحدر نفسه؛ فمن يتعلّم فيها أن يثبّت النقرة قبل السحب يجد ما بعدها محتملاً، ومن يُسرع يجمع إخفاقات لا يعرف سببها.</p>\n<p>ولذلك تكون الطلقة الجيدة هنا هادئة الشكل: سحب ثابت، ونَفَس ممسوك، وإفلات في اللحظة التي يستقر فيها المؤشر. ولا شيء آخر في اللعبة ينتظر منك شيئاً. ## الطابع</p>\n<p>يصف الناشر العالم بأنه أنيق ومستقبلي، والشاشة تحمل ذلك بأقلّ ما يمكن: سماء فاتحة، وهدف من جذع خشب، وسهمان في أعلى الهدف، ولا شيء يتحرك في الخلفية. والهدوء البصري جزء من اللعبة لا زينة: كل ما تحتاجه لتصويب جيد حاضر في الإطار، وما ليس ضرورياً غائب عنه.</p>"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "ar",
+  "block": "faq",
+  "old_text": "<p>لا. الصعوبة ترتفع مع كل إصابة ناجحة، ولا قصة ولا شيء يُفتح.</p>",
+  "new_text": "<p>لا. الصعوبة ترتفع مع كل إصابة ناجحة، ولا قصة ولا شيء يُفتح.</p>\n<details><summary>هل هناك مؤقت؟</summary><p>لا يذكر الوصف مؤقتاً. الذي يصفه هو ارتفاع الصعوبة مع كل إصابة، فالضغط من دقتك أنت لا من ساعة.</p></details>\n<details><summary>ما الذي يقوله الناشر عن الهدوء؟</summary><p>يقول إن الهدوء يُحسّن الأداء، وإن التصويب السريع والدقيق يُكافأ أكثر. أي أن اللعبة تكافئ القرار في اللحظة لا التصويب الطويل.</p></details>"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Ce n'est pas un jeu de chasse et il n'y a rien à débloquer : des cibles, un arc et un score. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 8,2 sur 59 votes.</p>",
+  "new_text": "<p>Ce n'est pas un jeu de chasse et il n'y a rien à débloquer : des cibles, un arc et un score. Il tourne dans le navigateur, sans installation ni compte. La page de l'éditeur affiche une note de 8,2 sur 59 votes.</p>\n<h2 class=\"sec\">Ce que la fiche dit du tir</h2>\n<p>Deux lignes de la description méritent d'être gardées. Une visée rapide et précise est mieux récompensée qu'un tir lent et prudent, et le calme est présenté comme ce qui améliore la performance. Les deux vont dans le même sens : le jeu demande une décision prise dans la demi-seconde qui précède le lâcher, pas une visée longue et appliquée.</p>\n<p>La fiche ne donne ni nombre de niveaux, ni nombre de cibles, ni chronomètre. Elle dit que la difficulté monte à chaque cible touchée : le plafond, c'est donc votre précision, pas une liste de niveaux.</p>"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "fr",
+  "block": "faq",
+  "old_text": "<p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p>",
+  "new_text": "<p>Oui, tout se passe dans le navigateur, sans installation ni compte.</p>\n<details><summary>Y a-t-il un chronomètre ?</summary><p>La fiche n'en mentionne pas. Elle décrit la difficulté qui monte à chaque cible touchée : la pression vient de votre précision, pas d'une horloge.</p></details>"
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>Landscape, marked for phones and desktop, played in the browser.</p>",
+  "new_text": "<p>Landscape, marked for phones and desktop, played in the browser.</p>\n<h2 class=\"sec\">Balancing on a slope</h2>\n<p>The publisher's own hint contains the whole technique: modulate your speed for stability on the difficult slopes. That is a different instruction from going faster or slower. On a steep climb the accelerator lifts the front of the car, and on a descent the brake is what keeps the wheels down, so the two buttons are less a throttle and a brake than two ends of one balance.</p>\n<p>The description also warns about flipping, which is the failure this balance prevents. A car does not need a big mistake to go over; a held accelerator on a crest is enough. The habit that survives the fifteen levels is a short press and a look at what the hill does next, rather than a long one.</p>\n<h2 class=\"sec\">The view from the side</h2>\n<p>The frame the page shows is a side view: a red open jeep with a driver, on a rocky grey slope, a pine forest in the fog behind, and gold coins lying on the slope in front of the car. The camera stays to the side, which is what makes a two-button control readable: you can see the angle of the car against the angle of the ground, and that angle is the thing you are managing.</p>\n<p>Nothing in that frame suggests a speedometer or a lap time, and the description mentions neither.</p>"
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>بالوضع الأفقي، مصنّفة للهواتف وللحاسوب، وتُعلب في المتصفح.</p>",
+  "new_text": "<p>بالوضع الأفقي، مصنّفة للهواتف وللحاسوب، وتُعلب في المتصفح.</p>\n<h2 class=\"sec\">التوازن على المنحدر</h2>\n<p>نصيحة الناشر تحمل التقنية كلها: وازن سرعتك لتبقى ثابتاً على المنحدرات الصعبة. وهي ليست نصيحة بالسرعة ولا بالبطء، بل بشيء ثالث. في الصعود الحاد ترفع الدواسة مقدّمة السيارة، وفي النزول يحفظ الفرامل العجلات على الأرض، فالزرّان ليسا دواسة وفرامل بقدر ما هما طرفا توازن واحد.</p>\n<p>ويحذّر الوصف من الانقلاب، وهو ما يمنعه هذا التوازن. والسيارة لا تحتاج خطأً كبيراً لتقلب: ضغط مستمر على الدواسة فوق قمة تلّ يكفي. والعادة التي تصمد في المستويات الخمسة عشر هي ضغطة قصيرة ونظرة إلى ما يفعله التلّ بعدها، لا ضغطة طويلة.</p>\n<h2 class=\"sec\">المنظر من الجانب</h2>\n<p>الإطار الذي تعرضه الصفحة منظر جانبي: جيب أحمر مكشوف وفيه سائق، على منحدر صخري رمادي، وخلفه غابة صنوبر في الضباب، وعملات ذهبية ملقاة على المنحدر أمام السيارة. والكاميرا تبقى على الجانب، وهذا ما يجعل تحكّماً بزرّين مقروءاً: ترى زاوية السيارة أمام زاوية الأرض، وتلك الزاوية هي ما تديره.</p>\n<p>ولا شيء في ذلك الإطار يشير إلى عدّاد سرعة أو زمن لفّة، والوصف لا يذكر أياً منهما. ## بين الأركيد والقيادة</p>\n<p>يصف الناشر اللعبة بأنها مزيج من إثارة الأركيد ومهارة القيادة، وهذا بالضبط ما تفعله بزرّين. الإثارة في نزول التلّ بسرعة، والمهارة في معرفة متى ترفع قدمك. ومن يلعبها كأركيد صرف ينقلب في أول منحدر، ومن يلعبها كتدريب قيادة يملّ. والمسافة بين الاثنين هي اللعبة، والمستويات الخمسة عشر هي التي تعلّمك أين تقع.</p>\n<p>ولا مؤقت ولا خصم يدفعك إلى السرعة؛ الضغط كله من الأرض ومن ميل السيارة. ولهذا يصفها الناشر بالاسترخاء: لا شيء يطاردك، والخطأ الوحيد هو الانقلاب، وهو خطأ تراه قادماً.</p>\n<h2 class=\"sec\">بين الأركيد والقيادة</h2>\n<p>يصف الناشر اللعبة بأنها مزيج من إثارة الأركيد ومهارة القيادة، وهذا بالضبط ما تفعله بزرّين. الإثارة في نزول التلّ بسرعة، والمهارة في معرفة متى ترفع قدمك. ومن يلعبها كأركيد صرف ينقلب في أول منحدر، ومن يلعبها كتدريب قيادة يملّ. والمسافة بين الاثنين هي اللعبة، والمستويات الخمسة عشر هي التي تعلّمك أين تقع.</p>\n<p>ولا مؤقت ولا خصم يدفعك إلى السرعة؛ الضغط كله من الأرض ومن ميل السيارة. ولهذا يصفها الناشر بالاسترخاء: لا شيء يطاردك، والخطأ الوحيد هو الانقلاب، وهو خطأ تراه قادماً.</p>\n<p>والأرض هي الخصم في هذا الوصف: ظروف وعرة متعرّجة، وتلال، وميل يقرّر إن كانت السيارة تعبر أم تنقلب. ومن يبحث عن خصم يسبقه أو مؤقّت يضغطه لن يجده في هذه الأسطر، والصفحة تقول ذلك بدل أن تخترعه.</p>"
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>En paysage, déclaré pour téléphone et ordinateur, joué dans le navigateur.</p>",
+  "new_text": "<p>En paysage, déclaré pour téléphone et ordinateur, joué dans le navigateur.</p>\n<h2 class=\"sec\">L'équilibre sur une pente</h2>\n<p>L'astuce de l'éditeur contient toute la technique : modulez votre vitesse pour rester stable sur les pentes difficiles. Ce n'est pas la même consigne que d'aller plus vite ou plus lentement. Dans une montée raide, l'accélérateur lève l'avant de la voiture ; dans une descente, le frein garde les roues au sol. Les deux boutons ne sont donc pas un accélérateur et un frein, mais les deux extrémités d'un même équilibre.</p>\n<p>La description avertit aussi du retournement, et c'est exactement ce que cet équilibre évite. Il ne faut pas une grosse faute pour passer par-dessus : un accélérateur maintenu sur une crête suffit. L'habitude qui tient sur les quinze niveaux, c'est une pression courte et un coup d'œil à ce que fait la colline ensuite.</p>\n<h2 class=\"sec\">La vue de côté</h2>\n<p>L'image que montre la page est une vue de profil : une jeep rouge décapotée avec un conducteur, sur une pente rocheuse grise, une forêt de pins dans la brume derrière, et des pièces dorées posées sur la pente devant la voiture. La caméra reste sur le côté, et c'est ce qui rend le contrôle à deux boutons lisible : on voit l'angle de la voiture par rapport à l'angle du sol, et c'est cet angle qu'on gère.</p>\n<p>Rien dans cette image n'évoque un compteur de vitesse ou un temps au tour, et la description ne mentionne ni l'un ni l'autre.</p>"
+ }
+]

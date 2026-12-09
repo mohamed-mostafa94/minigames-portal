@@ -38,11 +38,38 @@ def variants(t):
     return seen
 
 
+MANIFEST = [
+    "device_claims_1.json",
+    "device_claims_2.json",
+    "device_claims_3_fixes.json",
+    "inventory_1.json",
+    "inventory_2.json",
+    "openings.json",
+] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json"]
+
+
 def rows():
+    """Every batch row, in the order the manifest names it.
+
+    Order is a decision, not an accident of filename sorting: a row whose text an earlier file has
+    already rewritten never matches again, so the manifest is explicit and a batch file that is not
+    in it stops the build rather than being applied somewhere unpredictable. Where two files carry a
+    row for the same slug, language and block, the later one wins - that is how a corrected batch
+    replaces the row it supersedes.
+    """
+    present = {p.name for p in BATCH.glob("*.json")}
+    unknown = sorted(present - set(MANIFEST))
+    if unknown:
+        raise SystemExit("apply_content_batches: batch file not in the manifest: %s" % ", ".join(unknown))
     out = []
-    for f in sorted(BATCH.glob("*.json")):
-        out += json.loads(f.read_text(encoding="utf-8"))
-    return out
+    for name in MANIFEST:
+        f = BATCH / name
+        if f.exists():
+            out += json.loads(f.read_text(encoding="utf-8"))
+    last = {}
+    for i, r in enumerate(out):
+        last[(r.get("slug"), r.get("lang"), r.get("block"))] = i
+    return [r for i, r in enumerate(out) if last[(r.get("slug"), r.get("lang"), r.get("block"))] == i]
 
 
 def apply_answer(s, q, new):
