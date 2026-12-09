@@ -68,7 +68,10 @@ COUNTS["two-player"] = sum(1 for g in GAMES if g.get("tp"))
 SHOWN = [c for c in CATS if COUNTS.get(c, 0) >= 8]
 # "all" is the number of tiles the grid actually carries: derived, never read from the file,
 # which drifted by one every time a game was appended by hand.
-COUNTS["all"] = len(GAMES)
+# A game only reaches a visitor through a shelf that is actually built. A game whose category is
+# not published (two-player while the section is down) has a page but no way in, so it must not be
+# counted: the number on the chip has to equal the games a visitor can reach.
+COUNTS["all"] = sum(1 for g in GAMES if g["cat"] in CATS)
 
 LABEL = {"puzzle": {"en": "Puzzle & brain", "ar": "ألغاز وذكاء", "fr": "Réflexion"},
          "arcade": {"en": "Arcade", "ar": "أركيد", "fr": "Arcade"},
