@@ -66,6 +66,17 @@ def rows():
         f = BATCH / name
         if f.exists():
             out += json.loads(f.read_text(encoding="utf-8"))
+    # The backfill files spell the same fields differently; normalise them into the shape the
+    # runner already applies rather than teaching every branch a second vocabulary.
+    norm = []
+    for r in out:
+        if "kind" not in r:
+            r = dict(r)
+            r["old"] = r.pop("old_text", r.get("old", ""))
+            r["new"] = r.pop("new_text", r.get("new", ""))
+            r["kind"] = "answer" if (r.get("block") or "").lower() in ("faq", "answer") else "replace"
+        norm.append(r)
+    out = norm
     last = {}
     for i, r in enumerate(out):
         last[(r.get("slug"), r.get("lang"), r.get("block"))] = i
