@@ -66,8 +66,17 @@ def counts(lang):
             continue
         h = p.read_text(encoding='utf-8', errors='ignore')
         n = len({m for m in re.findall(r'href="[^"]*/game/([a-z0-9-]+)/"', h)})
-        t = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
-        name = re.sub(r'<[^>]+>', '', t.group(1)).strip() if t else c.title()
+        name = None
+        g = re.search(r'href="[^"]*/game/([a-z0-9-]+)/"', h)
+        if g:
+            gp = base / "game" / g.group(1) / "index.html"
+            if gp.exists():
+                ch = re.search(r'class="chip"[^>]*>(.*?)<', gp.read_text(encoding='utf-8', errors='ignore'), re.S)
+                if ch:
+                    name = re.sub(r'<[^>]+>', '', ch.group(1)).strip()
+        if not name:
+            t = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
+            name = re.sub(r'<[^>]+>', '', t.group(1)).strip() if t else c.title()
         out.append((c, name, n))
     return out
 
@@ -94,7 +103,7 @@ def main() -> int:
         dw = drawer(lang)
         for p in base.rglob("*.html"):
             rel = p.relative_to(base)
-            if rel.parts and rel.parts[0] in {"tools", "proto", "node_modules"}:
+            if rel.parts and rel.parts[0] in {"tools", "proto", "node_modules", "ar", "fr"}:
                 continue
             pages += 1
             t = p.read_text(encoding='utf-8', errors='ignore')

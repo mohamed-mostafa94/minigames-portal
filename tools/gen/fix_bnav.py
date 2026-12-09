@@ -6,6 +6,9 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 FIX = ('<style id="bnavFix">'
+       'html,body{overflow-x:clip!important;max-width:100%!important}'
+       '.dw:not(.open){visibility:hidden}'
+       '.dw-scrim:not(.on){visibility:hidden}'
        '.bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important;flex-wrap:nowrap!important;'
        'padding:3px 2px calc(3px + env(safe-area-inset-bottom))!important}'
        '.bnav a,.bnav button{min-width:0!important;min-height:46px!important;padding:3px 0!important;'
