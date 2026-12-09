@@ -104,8 +104,9 @@ export function createSound() {
     const files = {
         attack: [1, 2, 3, 4, 5, 6].map(i => `sword_attack_${i}.ogg`),
         clash: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(i => `clash_${i}.ogg`),
-        ambience: ['ambience_battle.ogg'],
-        horn: ['horn_call.ogg'],
+        // the recorded ambience loop and the horn are both off at his request: no music, and the
+        // percussion bed will be his own war drum file when it arrives
+
         arrow: [1, 2, 3].map(i => `arrow_flight_0${i}.ogg`)
     };
     const buf = {};
@@ -169,7 +170,11 @@ export function createSound() {
         }
     }
     let ambGain = null, drumTimer = null, drumNext = 0;
+    // Held: the synthesised bed was rejected as "still musical", so nothing plays under the battle
+    // until his war drum file arrives. The synthesis stays for the offline sample renderer only.
+    const DRUM_BED_SYNTH = false;
     function ambience(on = true, level = 0.5) {
+        if (!DRUM_BED_SYNTH) return false;
         if (!ambGain) {
             ambGain = ctx.createGain(); ambGain.gain.value = 0; ambGain.connect(master);
         }

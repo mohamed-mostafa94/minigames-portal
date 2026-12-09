@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><title>war drums</title></head>
+<body style="background:#111;color:#ddd;font:14px system-ui">
+<p id="hud">war drum bed renderer</p>
+<script type="module">
+import { createSound } from './sound.js';
+const hud = document.getElementById('hud');
+const s = createSound();
+window.__drums = {
+    ready: true,
+    render: async (sec) => { hud.textContent = 'rendering ' + sec + 's'; const b = await s.renderDrumsWav(sec, 22050); hud.textContent = 'done ' + b.length; return b; }
+};
+hud.textContent = 'ready';
+</script></body></html>
