@@ -334,6 +334,14 @@ EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 200px}
 EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * var(--gposr,0.75)));"
               "height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--gpos,3/4);margin:auto}"
               "body.playing .stage-frame iframe{width:100%;height:100%}")
+# A shelf whose cards do not fill its last row used to leave an empty cell that read as a
+# broken tile: a keyboard game is hidden on a phone, so a shelf of three showed two, and the
+# next shelf's heading starts on a fresh row. On phones the grid becomes a wrapping flex row
+# so every line fills: three cards stay three across, and a shorter line spreads its cards to
+# fill the width. Capped at half width so a lone trailing card never becomes a banner.
+EXTRA_CSS += ("@media (max-width:759px){.b2-g{display:flex;flex-wrap:wrap;gap:8px}"
+              ".b2-g>.b2-c{flex:1 1 calc(33.333% - 6px);max-width:calc(50% - 4px);min-width:0}"
+              ".b2-g>.b2-grph,.b2-g>.b2-intro,.b2-g>.b2-sub{flex:1 1 100%;max-width:none}}")
 EXTRA_CSS += (".b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--txt)}.b2-g .b2-grph a{color:inherit;text-decoration:none}.b2-g .b2-catstart{grid-column-start:1}")
 EXTRA_CSS += (".b2-more{display:block;margin:20px auto 8px;padding:11px 20px;border-radius:10px;border:1px solid #2C2C33;background:#16161A;color:#E9E9EC;font:inherit;font-weight:700;font-size:14px;cursor:pointer}.b2-more:hover{background:#1E1E24}.b2-nos ul{list-style:none;margin:0;padding:0 12px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.b2-nos li a{color:#C6CAD2;font-size:13.5px;text-decoration:none}")
 EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}"
