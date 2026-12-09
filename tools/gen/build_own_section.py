@@ -24,24 +24,29 @@ T = {
         "title": "From Box Games - our own games and apps",
         "h1": "From Box Games",
         "lede": "Games and apps we build ourselves. The games run here in the browser; the apps are our own Android builds.",
-        "games": "Games", "apps": "Apps", "play": "Play online", "soon": "In closed testing",
+        "games": "Games", "apps": "Apps", "play": "Play online", "soon": "Coming soon to Google Play", "store": "Google Play",
         "kind_web": "Web game", "kind_app": "Android",
     },
     "ar": {
         "title": "أعمالنا - ألعابنا وتطبيقاتنا",
         "h1": "أعمالنا",
         "lede": "ألعاب وتطبيقات نطوّرها بأنفسنا. الألعاب تعمل هنا في المتصفح، والتطبيقات على أندرويد.",
-        "games": "الألعاب", "apps": "التطبيقات", "play": "العب الآن", "soon": "في اختبار مغلق",
+        "games": "الألعاب", "apps": "التطبيقات", "play": "العب الآن", "soon": "قريباً على جوجل بلاي", "store": "جوجل بلاي",
         "kind_web": "لعبة متصفح", "kind_app": "أندرويد",
     },
     "fr": {
         "title": "Par Box Games - nos jeux et applications",
         "h1": "Par Box Games",
         "lede": "Des jeux et des applications que nous développons nous-mêmes. Les jeux se jouent ici dans le navigateur, les applications sur Android.",
-        "games": "Jeux", "apps": "Applications", "play": "Jouer maintenant", "soon": "En test fermé",
+        "games": "Jeux", "apps": "Applications", "play": "Jouer maintenant", "soon": "Bientôt sur Google Play", "store": "Google Play",
         "kind_web": "Jeu web", "kind_app": "Android",
     },
 }
+
+# The app call to action is one component, not a label: until a listing is public the slot is
+# empty and it renders as a non-clickable pill; publishing an app is adding its package id here
+# and the same component becomes the store link.
+STORE = {"alnaji": None, "nazim": None, "mushafi": None, "towam": None}
 
 # slug, store title (verbatim, per language), icon, cover, extra shots, kind, link, desc per language
 ITEMS = [
@@ -117,11 +122,19 @@ def span(s, a, b, start=0):
     return i, j
 
 
+def cta(it, lang):
+    """The app call to action: a store link once the listing is public, a pill until then."""
+    t = T[lang]
+    pkg = STORE.get(it["slug"])
+    if pkg:
+        return '<a class="ow-btn" href="https://play.google.com/store/apps/details?id=%s">%s</a>' % (pkg, t["store"])
+    return '<span class="ow-soon" data-store-id="">%s</span>' % t["soon"]
+
+
 def card(it, lang):
     t = T[lang]
     kind = t["kind_web"] if it["kind"] == "web" else t["kind_app"]
-    tail = ('<a class="ow-btn" href="%s">%s</a>' % (it["link"], t["play"])) if it["link"] else \
-           ('<span class="ow-soon">%s</span>' % t["soon"])
+    tail = cta(it, lang)
     return ('<article class="ow-card"><div class="ow-shot"><img src="%s" alt=""></div>'
             '<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="%s" alt="">'
             '<span class="ow-kind">%s</span></div><p class="ow-nm">%s</p><p class="ow-desc">%s</p>%s</div></article>'
@@ -146,7 +159,7 @@ def item_main(it, lang):
             '<span class="ow-kind">%s</span></div></div><p class="ow-lede">%s</p>%s'
             '<p><span class="ow-soon">%s</span></p></main>'
             % (it["icon"], it["name"][lang], kind, it["desc"][lang], '<div class="ow-shots">%s</div>' % shots,
-               t["soon"] if it["kind"] == "app" else t["play"]))
+               cta(it, lang) if it["kind"] == "app" else t["play"]))
 
 
 def play_main(it, lang):
