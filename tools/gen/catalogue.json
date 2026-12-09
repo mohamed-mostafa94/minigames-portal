@@ -2,8 +2,8 @@
   "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
   "counts": {
     "action": 23,
-    "all": 207,
-    "arcade": 40,
+    "all": 208,
+    "arcade": 41,
     "puzzle": 83,
     "racing": 9,
     "shooting": 20,
@@ -3738,6 +3738,24 @@
         "en": "Evil Invader",
         "ar": "Evil Invader",
         "fr": "Evil Invader"
+      }
+    },
+    {
+      "slug": "chasinghunters",
+      "cat": "arcade",
+      "label": null,
+      "title": {
+        "en": "ChasingHunters - free online western shooter",
+        "ar": "ChasingHunters - لعبة إطلاق نار مجانية في الغرب",
+        "fr": "ChasingHunters - jeu de tir western gratuit en ligne"
+      },
+      "listed_in": [
+        "arcade"
+      ],
+      "name": {
+        "en": "ChasingHunters",
+        "ar": "ChasingHunters",
+        "fr": "ChasingHunters"
       }
     }
   ]

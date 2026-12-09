@@ -1,0 +1,23 @@
+==TITLE
+ChasingHunters - jeu de tir western gratuit en ligne
+==DESC
+Une place de ville western poussiéreuse, un chasseur de primes avec un fusil et des hors-la-loi à découvert. Visez, tirez et abattez le bandit avant la fin de la manche.
+==LEDE
+Une place de ville western poussiéreuse, un chasseur de primes avec un fusil et des hors-la-loi à découvert. Visez, tirez et abattez le bandit avant la fin de la manche.
+==ALT
+chasing hunters
+==ARTICLE
+<h2 class="sec">C'est quoi</h2>
+<p>Un jeu de tir western en formes low-poly. Vous êtes le chasseur au grand chapeau, le fusil sur l'épaule, au bord d'une place de ville désertique, et les hors-la-loi sont à découvert devant vous.</p>
+<h2 class="sec">Comment ça se joue</h2>
+<p>Le bouton de visée est en bas de l'écran et le jeu vous demande de l'appuyer. Deux portraits et un compteur de cibles occupent le haut de l'écran, avec le total de ce que vous avez ramassé, pour voir ce qu'il reste à éliminer dans la manche. Entre les manches, la ville en accueille davantage.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Des formes plates en sable du désert et ciel pâle : un château d'eau, un moulin, des cactus et des caisses en bois autour d'une place clôturée, et des personnages cartoon qui restent lisibles à la taille d'un téléphone.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. Le jeu est dessiné pour un téléphone tenu à la verticale, et tout ce qu'il faut est à l'écran.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Un jeu de tir western dans une ville désertique en formes low-poly.</p></details>
+<details><summary>Comment viser ?</summary><p>Le jeu demande d'appuyer sur le bouton de visée, en bas de l'écran.</p></details>
+<details><summary>Qui joue-t-on ?</summary><p>Un chasseur de primes au grand chapeau avec un fusil, lancé après les hors-la-loi de la place.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>Ça marche sur téléphone ?</summary><p>Oui, le jeu est dessiné pour un téléphone tenu à la verticale.</p></details>

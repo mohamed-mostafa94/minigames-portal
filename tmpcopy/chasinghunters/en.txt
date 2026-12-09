@@ -1,0 +1,23 @@
+==TITLE
+ChasingHunters - free online western shooter
+==DESC
+A dusty western town square, a bounty hunter with a rifle and outlaws standing in the open. Aim, fire and take the bad guy down before the round is over.
+==LEDE
+A dusty western town square, a bounty hunter with a rifle and outlaws standing in the open. Aim, fire and take the bad guy down before the round is over.
+==ALT
+chasing hunters
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A low-poly western arcade shooter. You are the hunter in the wide hat with a rifle over your shoulder, standing at the near edge of a desert town square, and the outlaws are out in the open in front of you.</p>
+<h2 class="sec">How it plays</h2>
+<p>The aim button sits at the bottom of the screen and the game asks you to press it. Two portraits and a target counter sit along the top with a running tally of what you have collected, so you can see what is left to clear in the round. Between rounds the town fills up with more of them.</p>
+<h2 class="sec">How it looks</h2>
+<p>Flat low-poly shapes in desert sand and pale sky: a water tower, a windmill, cactus and wooden crates around a fenced square, and cartoon characters who read clearly at phone size.</p>
+<h2 class="sec">Good to know</h2>
+<p>Free in the browser, no install and no account. It is drawn for a phone held upright, and everything you need is on the screen.</p>
+==FAQ
+<details><summary>What kind of game is it?</summary><p>A western arcade shooter set in a low-poly desert town.</p></details>
+<details><summary>How do I aim?</summary><p>The game asks you to press the aim button, which sits at the bottom of the screen.</p></details>
+<details><summary>Who am I playing?</summary><p>A bounty hunter in a wide hat with a rifle, after the outlaws in the square.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, it is drawn for a phone held upright.</p></details>
