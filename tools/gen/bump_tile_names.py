@@ -17,6 +17,8 @@ _icons = pathlib.Path(__file__).resolve().parents[2] / "assets" / "icons"
 SLUGS += sorted({p.name[:-len("-240.v3.webp")] for p in _icons.glob("*-240.v3.webp")} - set(SLUGS))
 OLD = ".v2.webp"
 NEW = ".v3.webp"
+# Tiles composed for games with no cover (tools/gen/name_tiles.py) are -v4.
+V4 = sorted({p.name[:-len("-240.v4.webp")] for p in _icons.glob("*-240.v4.webp")})
 
 changed = 0
 for p in sorted(pathlib.Path(".").rglob("*.html")):
@@ -27,6 +29,10 @@ for p in sorted(pathlib.Path(".").rglob("*.html")):
     for slug in SLUGS:
         for size in (120, 240):
             s = s.replace("%s-%d%s" % (slug, size, OLD), "%s-%d%s" % (slug, size, NEW))
+    for slug in V4:
+        for size in (120, 240):
+            for old in (".v2.webp", ".v3.webp"):
+                s = s.replace("%s-%d%s" % (slug, size, old), "%s-%d.v4.webp" % (slug, size))
     if s != o:
         p.write_text(s, encoding="utf-8")
         changed += 1
