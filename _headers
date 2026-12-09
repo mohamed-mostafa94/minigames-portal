@@ -28,6 +28,7 @@
 /play/index.pck.br
   Content-Type: application/octet-stream
   Content-Encoding: br
+  Cache-Control: public, max-age=31536000, immutable
 
 # app installers: Android package type, short cache so a replaced build is picked up,
 # and kept out of search results. Nothing links here until a build is actually published.
