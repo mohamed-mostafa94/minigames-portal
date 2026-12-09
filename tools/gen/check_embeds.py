@@ -4,7 +4,7 @@
 Every game page carries one iframe, id="gameFrame", whose data-src is one of three shapes:
   /play/?g=<slug>                      our own engine player, for the games we built
   play-ext/?u=<play.gamepix.com/<slug>/embed?sid=99N79>   a publisher embed that names the game
-  play-ext/?u=<html5.gamemonetize.co/<id>>                 a publisher embed that carries an id
+  play-ext/?u=<html5.gamemonetize.games/<id>>                 a publisher embed that carries an id
 
 This asserts the page's own slug appears where the shape carries a slug, and that the frame host is
 one of the two approved ones. A page that points at another game, or at a host nobody approved, stops
@@ -16,7 +16,7 @@ import sys
 import urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-HOSTS = ("play.gamepix.com", "html5.gamemonetize.co")
+HOSTS = ("play.gamepix.com", "html5.gamemonetize.games")
 FRAME = re.compile(r'id="gameFrame"[^>]*data-src="([^"]+)"')
 IDENTITIES = ROOT / "tools" / "gen" / "embed-identities.tsv"
 

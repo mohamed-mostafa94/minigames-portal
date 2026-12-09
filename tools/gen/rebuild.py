@@ -19,6 +19,7 @@ STEPS = [
     "b2.py",
     # Our own titles: generated, so the shared steps below give them the palette, the
     # colour control, the bottom bar and the language switch like any other page.
+    "fix_gm_host.py",
     "add_nav_own.py",
     "build_own_section.py",
     # Structural corrections. Each of these is safe to run on every build: it finds

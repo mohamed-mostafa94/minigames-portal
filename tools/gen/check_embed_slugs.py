@@ -16,7 +16,7 @@ import pathlib
 import urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-HOSTS = ("play.gamepix.com", "html5.gamemonetize.co")
+HOSTS = ("play.gamepix.com", "html5.gamemonetize.games")
 PATH = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}
 
 
@@ -46,7 +46,7 @@ def main():
                 bad_host.append("%s/%s: %s" % (lang, slug, host))
             elif host == "play.gamepix.com" and "/%s/" % slug not in url:
                 bad_slug.append("%s/%s: %s" % (lang, slug, url))
-            elif host == "html5.gamemonetize.co":
+            elif host == "html5.gamemonetize.games":
                 # GameMonetize addresses a game by an opaque hash, so the slug cannot be read out
                 # of the URL: those pages are listed until the hash-to-slug table exists.
                 unmapped.append("%s/%s" % (lang, slug))
