@@ -32,6 +32,23 @@ def head_sha():
     return subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
 
 
+def content_digest():
+    """A tag that changes whenever the built pages change.
+
+    The tag used to name a commit, so two deploys with different content could carry the same
+    tag: the tag was written before the commit that contained it existed. This hashes the built
+    output itself - every page with its own tag line removed - so the tag is a fingerprint of what
+    a visitor actually receives.
+    """
+    import hashlib
+    h = hashlib.sha256()
+    for path in sorted(html_files()):
+        with open(path, encoding="utf-8") as fh:
+            body = TAG_RE.sub("", fh.read(), count=1)
+        h.update(path.encode("utf-8") + b"\0" + body.encode("utf-8") + b"\0")
+    return h.hexdigest()[:12]
+
+
 def stamp(path, sha):
     with open(path, encoding="utf-8") as fh:
         src = fh.read()
@@ -49,7 +66,7 @@ def main():
     ap.add_argument("sha", nargs="?", help="build sha; defaults to HEAD")
     ap.add_argument("--check", action="store_true", help="verify only, write nothing")
     args = ap.parse_args()
-    sha = (args.sha or head_sha()).strip()
+    sha = (args.sha or content_digest()).strip()
     if not re.fullmatch(r"[0-9a-f]{7,40}", sha):
         sys.exit("not a hex sha: %r" % sha)
     counts = {}

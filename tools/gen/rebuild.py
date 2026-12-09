@@ -25,6 +25,7 @@ STEPS = [
     "fix_stage_wide.py",
     "fix_rotgate.py",
     "bump_tile_names.py",
+    "fix_tile_versions.py",
     "fix_search.py",
     "fix_expand_height.py",
     "fix_grid_narrow.py",
@@ -79,6 +80,8 @@ STEPS = [
     # Arabic title tags: the Arabic name leads (table in ar_titles.json).
     # Our own editorial notes that leaked into the articles.
     "fix_content_leaks.py",
+    # The reviewed content batches, applied as exact strings on every build.
+    "apply_content_batches.py",
     "fix_ar_titles.py",
     "fix_ar_h1_brackets.py",
     # The Arabic h1 leads with an Arabic term, English name in brackets.
@@ -92,6 +95,8 @@ STEPS = [
     "og_cards.py",
     # Last of all, after every page-rewriting step: a game page that lost its share card stops the build.
     "check_og.py",
+    # Every tile a page asks for must exist, or the grid shows the placeholder instead of art.
+    "check_tiles.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose

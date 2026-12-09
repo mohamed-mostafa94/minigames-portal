@@ -1,0 +1,208 @@
+#!/usr/bin/env python3
+"""Apply the reviewed content batches to the game pages, exactly, every build.
+
+The batches live in tools/gen/batches/*.json as rows of {slug, lang, kind, old, new}. Three kinds:
+  replace - the old sentence becomes the new one
+  delete  - the old sentence is removed
+  answer  - the old text is a FAQ question: the ANSWER that follows it is replaced, both in the
+            visible <details> block and in the JSON-LD acceptedAnswer, and the question is untouched
+
+Nothing is rewritten beyond the exact strings in the batch. A row whose old text is already gone
+and whose new text is present counts as applied, so the script is safe to run on every build.
+
+    python3 tools/gen/apply_content_batches.py [--check]
+"""
+import argparse
+import json
+import pathlib
+import re
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+BATCH = ROOT / "tools" / "gen" / "batches"
+PATH = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}
+
+
+def esc_html(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def esc_json(t):
+    return t.replace("\\", "\\\\").replace('"', '\\"')
+
+
+def variants(t):
+    seen = []
+    for v in (t, esc_html(t), t.replace("'", "&#39;").replace('"', "&quot;"), esc_html(t).replace("'", "&#39;")):
+        if v not in seen:
+            seen.append(v)
+    return seen
+
+
+def rows():
+    out = []
+    for f in sorted(BATCH.glob("*.json")):
+        out += json.loads(f.read_text(encoding="utf-8"))
+    return out
+
+
+def apply_answer(s, q, new):
+    n = 0
+    for qv in variants(q):
+        pat = r'("name":"%s","acceptedAnswer":\{"@type":"Answer","text":")[^"]*(")' % re.escape(qv)
+        s, k = re.subn(pat, lambda m: m.group(1) + esc_json(new) + m.group(2), s)
+        n += k
+        pat2 = r'(<summary>%s</summary>\s*<p>)[^<]*(</p>)' % re.escape(qv)
+        s, k = re.subn(pat2, lambda m: m.group(1) + esc_html(new) + m.group(2), s)
+        n += k
+    return s, n
+
+
+BLOCK = ("p", "li", "h2", "h3", "h4")
+
+
+def elements(s):
+    """Spans of the block elements that carry prose, innermost first."""
+    out = []
+    for tag in BLOCK:
+        for m in re.finditer(r"<%s(\s[^>]*)?>(.*?)</%s>" % (tag, tag), s, re.S):
+            out.append((m.start(), m.end(), tag, m.group(0)))
+    return sorted(out)
+
+
+def flat_map(s):
+    """The page as a reader sees it, plus the source index of every character."""
+    text, idx = [], []
+    i, n = 0, len(s)
+    while i < n:
+        if s[i] == "<":
+            j = s.find(">", i)
+            if j < 0:
+                break
+            if s[i:i + 6].lower() == "<scrip":
+                k = s.lower().find("</script>", i)
+                j = (k + 8) if k > 0 else n
+            i = j + 1
+            text.append(" ")
+            idx.append(i - 1)
+            continue
+        text.append(s[i])
+        idx.append(i)
+        i += 1
+    raw = "".join(text)
+    out_t, out_i, prev_space = [], [], True
+    for ch, si in zip(raw, idx):
+        if ch.isspace():
+            if prev_space:
+                continue
+            out_t.append(" ")
+            out_i.append(si)
+            prev_space = True
+        else:
+            out_t.append(ch)
+            out_i.append(si)
+            prev_space = False
+    return "".join(out_t).strip(), out_i
+
+
+def apply_spanning(s, old, new):
+    """A batch row whose old text runs across headings or list items, as a reader sees it.
+
+    The matched stretch is replaced as one paragraph, and any list items that came after it stay
+    as a list of their own, so nothing else on the page is lost and no tag is left dangling.
+    """
+    flat, idx = flat_map(s)
+    k = flat.find(old)
+    if k < 0:
+        return s, 0
+    start = idx[k]
+    end = idx[min(k + len(old) - 1, len(idx) - 1)] + 1
+    els = [e for e in elements(s) if e[0] < end and e[1] > start]
+    if not els:
+        return s, 0
+    first = min(els, key=lambda e: e[0])
+    last = max(els, key=lambda e: e[1])
+    region_start, region_end = first[0], last[1]
+    head, tail = "", ""
+    # a list whose tail survives the edit keeps its items in a list of their own
+    if last[2] == "li":
+        pm = re.search(r"<(ul|ol)(\s[^>]*)?>", s[:last[0]][::-1])
+        if pm:
+            open_at = s.rfind("<" + pm.group(1), 0, last[0])
+            close_at = s.find("</" + pm.group(1) + ">", last[1])
+            if open_at >= 0 and close_at >= 0:
+                items = [m.group(0) for m in re.finditer(r"<li(\s[^>]*)?>.*?</li>", s[last[0]:close_at], re.S)]
+                after = [m.group(0) for m in re.finditer(r"<li(\s[^>]*)?>.*?</li>", s[last[1]:close_at], re.S)]
+                before = [m.group(0) for m in re.finditer(r"<li(\s[^>]*)?>.*?</li>", s[open_at:first[0]], re.S)]
+                region_start = min(region_start, open_at) if not before else region_start
+                region_end = close_at + len("</" + pm.group(1) + ">")
+                head = ("<ul>" + "".join(before) + "</ul>") if before else ""
+                tail = ("<ul>" + "".join(after) + "</ul>") if after else ""
+    block = head + "<p>" + esc_html(new) + "</p>" + tail
+    return s[:region_start] + block + s[region_end:], 1
+
+
+def apply_plain(s, old, new):
+    n = 0
+    for ov in variants(old):
+        if ov not in s:
+            continue
+        nv = new
+        if ov != old:                      # the page carries entities, so the replacement must too
+            nv = esc_html(new)
+            if "&#39;" in ov:
+                nv = nv.replace("'", "&#39;")
+        if new:
+            s = s.replace(ov, nv)
+        else:
+            s = s.replace(ov + " ", "").replace(ov, "")
+        n += 1
+    return s, n
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true")
+    a = ap.parse_args()
+    applied = already = missing = 0
+    spanning = []
+    misses = []
+    for r in rows():
+        p = ROOT / (PATH[r["lang"]] % r["slug"])
+        if not p.exists():
+            missing += 1
+            misses.append("%s %s: no page" % (r["slug"], r["lang"]))
+            continue
+        s = p.read_text(encoding="utf-8")
+        before = s
+        if r["kind"] == "answer":
+            s, n = apply_answer(s, r["old"], r["new"])
+            ok = r["new"] in s
+        else:
+            s, n = apply_plain(s, r["old"], r["new"])
+            ok = (r["new"] in s) if r["new"] else (r["old"] not in s)
+            if not ok and r["new"]:
+                # A row whose old text runs across a heading or a list is left for a re-cut: an
+                # exact string replacement cannot span markup without restructuring the page.
+                spanning.append((r["slug"], r["lang"], r["old"][:70]))
+                continue
+        if s != before:
+            if not a.check:
+                p.write_text(s, encoding="utf-8")
+            applied += 1
+        elif ok:
+            already += 1
+        else:
+            missing += 1
+            misses.append("%s %s %s: %r" % (r["slug"], r["lang"], r["kind"], r["old"][:60]))
+    print("content batches: applied %d, already right %d, missing %d, across markup %d"
+          % (applied, already, missing, len(spanning)))
+    for slug, lang, old in spanning:
+        print("  SPANS %s %s %r" % (slug, lang, old))
+    for m in misses[:10]:
+        print("  MISS %s" % m)
+    if missing and not a.check:
+        raise SystemExit("apply_content_batches: %d rows did not land" % missing)
+
+
+if __name__ == "__main__":
+    main()

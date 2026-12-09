@@ -284,7 +284,7 @@
   },
   {
    "slug": "checkers-legend",
-   "cat": "two-player",
+   "cat": "puzzle",
    "label": null,
    "title": {
     "en": "Checkers Legend online – play Checkers Legend free, no download",
@@ -292,6 +292,7 @@
     "fr": "Checkers Legend en ligne – jouez à Checkers Legend gratuit, sans téléchargement"
    },
    "listed_in": [
+    "puzzle",
     "two-player"
    ],
    "name": {
@@ -375,7 +376,7 @@
   },
   {
    "slug": "tic-tac-toe-mania",
-   "cat": "two-player",
+   "cat": "puzzle",
    "label": null,
    "title": {
     "en": "Tic Tac Toe Mania online – play Tic Tac Toe Mania free, no download",
@@ -383,6 +384,7 @@
     "fr": "Tic Tac Toe Mania en ligne – jouez à Tic Tac Toe Mania gratuit, sans téléchargement"
    },
    "listed_in": [
+    "puzzle",
     "two-player"
    ],
    "name": {
@@ -2882,7 +2884,7 @@
    "label": null,
    "title": {
     "en": "Parkour Craft online – play Parkour Craft free in your browser",
-    "ar": "Parkour Craft عبر الإنترنت – العب Parkour Craft مجاناً في متصفحك",
+    "ar": "ParkourCraft عبر الإنترنت – العب ParkourCraft مجاناً في متصفحك",
     "fr": "Parkour Craft en ligne – jouez à Parkour Craft gratuit, dans votre navigateur"
    },
    "listed_in": [
@@ -2890,7 +2892,7 @@
    ],
    "name": {
     "en": "Parkour Craft",
-    "ar": "Parkour Craft",
+    "ar": "ParkourCraft",
     "fr": "Parkour Craft"
    }
   },
@@ -2936,7 +2938,7 @@
    "label": null,
    "title": {
     "en": "World of War Tanks online – play World of War Tanks free in your browser",
-    "ar": "World of War Tanks عبر الإنترنت – العب World of War Tanks مجاناً في متصفحك",
+    "ar": "World of WarTanks عبر الإنترنت – العب World of WarTanks مجاناً في متصفحك",
     "fr": "World of War Tanks en ligne – jouez à World of War Tanks gratuit, dans votre navigateur"
    },
    "listed_in": [
@@ -2944,7 +2946,7 @@
    ],
    "name": {
     "en": "World of War Tanks",
-    "ar": "World of War Tanks",
+    "ar": "World of WarTanks",
     "fr": "World of War Tanks"
    }
   },
@@ -3130,7 +3132,7 @@
   },
   {
    "slug": "knockback-knights",
-   "cat": "two-player",
+   "cat": "action",
    "label": null,
    "title": {
     "en": "Knockback Knights - free online game",
@@ -3138,6 +3140,7 @@
     "fr": "Knockback Knights - jeu gratuit en ligne"
    },
    "listed_in": [
+    "action",
     "two-player"
    ],
    "name": {

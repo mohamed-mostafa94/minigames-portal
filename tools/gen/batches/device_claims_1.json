@@ -1,0 +1,282 @@
+[
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "en",
+  "kind": "delete",
+  "old": "On a desktop the same drag works with a mouse and the board stays centred, so nothing about the game changes with the device.",
+  "new": ""
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "en",
+  "kind": "answer",
+  "old": "Does it work on a phone?",
+  "new": "Yes. The board is drawn tall and narrow so it fits a phone in portrait, and the publisher lists it for desktop and mobile."
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "en",
+  "kind": "delete",
+  "old": "The same drag works with a mouse on a desktop.",
+  "new": ""
+ },
+ {
+  "slug": "2048",
+  "lang": "en",
+  "kind": "replace",
+  "old": "How to play On desktop Use the arrow keys to slide all tiles in one direction.",
+  "new": "On desktop, the publisher lists the arrow keys: each one slides every tile in that direction."
+ },
+ {
+  "slug": "2048",
+  "lang": "en",
+  "kind": "replace",
+  "old": "On mobile Swipe on the screen in the direction you want the tiles to move.",
+  "new": "On mobile, the publisher lists a swipe in the direction you want the tiles to move."
+ },
+ {
+  "slug": "tic-tac-toe-mania",
+  "lang": "en",
+  "kind": "delete",
+  "old": "On a touch screen you use a finger, on a desktop you click, and the squares are large enough that a mistap is unlikely.",
+  "new": ""
+ },
+ {
+  "slug": "tic-tac-toe-mania",
+  "lang": "en",
+  "kind": "replace",
+  "old": "How to play On desktop Click or tap the screen to play.",
+  "new": "How to play The publisher lists a click or a tap as the only control."
+ },
+ {
+  "slug": "tic-tac-toe-mania",
+  "lang": "en",
+  "kind": "delete",
+  "old": "On mobile Touch screens work the same way: tap with your finger.",
+  "new": ""
+ },
+ {
+  "slug": "tic-tac-toe-mania",
+  "lang": "en",
+  "kind": "replace",
+  "old": "Hand the phone to a friend and play two players on one screen.",
+  "new": "Two players share one screen, which is the mode the publisher describes for both desktop and mobile."
+ },
+ {
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "old": "It is built in Construct 3 and runs in the browser on desktop, mobile and tablet.",
+  "new": "It is built in Construct 3, and the publisher lists it for desktop, mobile and tablet."
+ },
+ {
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "old": "Every input is a single tap or click on an arrow, so a phone held either way plays the same and nothing has to be dragged or held.",
+  "new": "Every input is a single tap or click on an arrow, so nothing has to be dragged or held."
+ },
+ {
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "en",
+  "kind": "answer",
+  "old": "Does it work on a phone?",
+  "new": "Yes. The publisher lists it for desktop, mobile and tablet."
+ },
+ {
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "old": "It plays in the browser on desktop, mobile and tablet in landscape or portrait, and every move is a single tap or click.",
+  "new": "The publisher lists it for desktop, mobile and tablet, and every move is a single tap or click."
+ },
+ {
+  "slug": "ball-sort-puzzle-game",
+  "lang": "en",
+  "kind": "replace",
+  "old": "On a phone and on a desktop The game runs in a browser on desktop, mobile and tablet, and it is drawn portrait.",
+  "new": "The publisher lists it for desktop, mobile and tablet, and it is drawn portrait."
+ },
+ {
+  "slug": "ball-sort-puzzle-game",
+  "lang": "en",
+  "kind": "delete",
+  "old": "On a phone the tubes fill the middle of the screen and a tube is tapped with a thumb.",
+  "new": ""
+ },
+ {
+  "slug": "ball-sort-puzzle-game",
+  "lang": "en",
+  "kind": "replace",
+  "old": "On a desktop it sits in a tall column and a tube is clicked.",
+  "new": "The publisher lists a click on a tube as the only control."
+ },
+ {
+  "slug": "ball-sort-puzzle-game",
+  "lang": "en",
+  "kind": "answer",
+  "old": "Does it work on a phone?",
+  "new": "Yes. The publisher lists it for desktop, mobile and tablet."
+ },
+ {
+  "slug": "ball-sort-puzzle-game",
+  "lang": "en",
+  "kind": "replace",
+  "old": "The game is drawn in portrait and built for desktop, mobile and tablet browsers, and the only control is a tap on a tube.",
+  "new": "The game is drawn in portrait, the publisher lists it for desktop, mobile and tablet, and the only control is a tap on a tube."
+ },
+ {
+  "slug": "basket-champs",
+  "lang": "en",
+  "kind": "replace",
+  "old": "It is the kind of game that fits a bus ride: one turn is short, the arc is readable on a phone, and the whole tournament is built out of turns you can take with a thumb.",
+  "new": "It is the kind of game that fits a bus ride: one turn is short, and the whole tournament is built out of turns."
+ },
+ {
+  "slug": "basketball-stars",
+  "lang": "en",
+  "kind": "replace",
+  "old": "How to play On desktop Use the arrow keys to move, and the Z key for a special move.",
+  "new": "How to play The publisher lists the arrow keys to move and the Z key for a special move."
+ },
+ {
+  "slug": "basketball-stars",
+  "lang": "en",
+  "kind": "replace",
+  "old": "On mobile On a phone or tablet, use the on-screen controls the game shows.",
+  "new": "On mobile the publisher lists the on-screen controls the game shows."
+ },
+ {
+  "slug": "basketball-stars",
+  "lang": "en",
+  "kind": "replace",
+  "old": "Play the computer alone, or pass the keyboard to a friend for one-on-one on the same machine.",
+  "new": "Play the computer alone, or take one-on-one against a friend on the same machine."
+ },
+ {
+  "slug": "beach-bowling-3d",
+  "lang": "en",
+  "kind": "delete",
+  "old": "What it offers is a clean, quick round that looks good on a phone held sideways, and it delivers that every time.",
+  "new": ""
+ },
+ {
+  "slug": "beach-bowling-3d",
+  "lang": "en",
+  "kind": "replace",
+  "old": "One phone, two players Two-player mode is built for a phone lying flat between two people.",
+  "new": "One screen, two players Two-player mode is built for two people sharing one screen."
+ },
+ {
+  "slug": "beach-bowling-3d",
+  "lang": "en",
+  "kind": "replace",
+  "old": "The title screen offers a single-player button and a two-player button, and the scoreboard at the top of the lane carries a row for each player with three frames to a game, so two people can share one phone.",
+  "new": "The title screen offers a single-player button and a two-player button, and the scoreboard at the top of the lane carries a row for each player with three frames to a game, so two people can share one screen."
+ },
+ {
+  "slug": "blocks",
+  "lang": "en",
+  "kind": "replace",
+  "old": "How to play On desktop Drag a piece with the mouse from below the grid and drop it where you want it.",
+  "new": "How to play The publisher lists dragging a piece from below the grid and dropping it where you want it."
+ },
+ {
+  "slug": "blocks",
+  "lang": "en",
+  "kind": "replace",
+  "old": "On mobile Drag a piece with your finger from the bottom onto the grid.",
+  "new": "On mobile the publisher lists the same drag with a finger."
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "en",
+  "kind": "replace",
+  "old": "How to play On desktop Click or tap the screen to play.",
+  "new": "How to play The publisher lists a click or a tap as the only control."
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "en",
+  "kind": "delete",
+  "old": "On mobile Touch screens work the same way: tap with your finger.",
+  "new": ""
+ },
+ {
+  "slug": "breakit",
+  "lang": "en",
+  "kind": "replace",
+  "old": "It was made in GDevelop, runs in a browser on desktop and mobile, and plays in portrait.",
+  "new": "It was made in GDevelop, the publisher lists it for desktop and mobile, and it plays in portrait."
+ },
+ {
+  "slug": "breakit",
+  "lang": "en",
+  "kind": "replace",
+  "old": "On a phone that means a finger on the screen, dragging to set a line and lifting to fire.",
+  "new": "That means dragging to set a line and lifting to fire."
+ },
+ {
+  "slug": "breakit",
+  "lang": "en",
+  "kind": "replace",
+  "old": "Playing it on a phone At phone width the board fills a portrait screen with the score at the top and the paddle at the bottom, and nothing sits over the play area.",
+  "new": "In a portrait frame the board fills the screen with the score at the top and the paddle at the bottom, and nothing sits over the play area."
+ },
+ {
+  "slug": "breakit",
+  "lang": "en",
+  "kind": "replace",
+  "old": "Because the game is played with a drag and a release, a phone is a reasonable way to play it: your thumb sets the line, your thumb lets go.",
+  "new": "Because the game is played with a drag and a release, one gesture is the whole control: you set the line, then you let go."
+ },
+ {
+  "slug": "bricks-breaker-deluxe",
+  "lang": "en",
+  "kind": "replace",
+  "old": "It is the one part of the HUD you can press, and it sits where a thumb would land on a phone held in one hand.",
+  "new": "It is the one part of the HUD you can press, and it sits at the top of the frame."
+ },
+ {
+  "slug": "bricks-breaker-deluxe",
+  "lang": "en",
+  "kind": "replace",
+  "old": "On a phone and on a desktop The frame is portrait, so a phone holds it upright with the paddle at the bottom and the HUD across the top, which puts the pause button under a thumb and the board in the middle of your view.",
+  "new": "The frame is portrait, with the paddle at the bottom and the HUD across the top, which puts the pause button at one edge and the board in the middle of your view."
+ },
+ {
+  "slug": "bricks-breaker-deluxe",
+  "lang": "en",
+  "kind": "delete",
+  "old": "On a desktop the same frame opens as a tall window, and the drag becomes a press and a movement with a mouse.",
+  "new": ""
+ },
+ {
+  "slug": "bricks-breaker-deluxe",
+  "lang": "en",
+  "kind": "replace",
+  "old": "It suits a phone, because the frame is portrait and the field fills it, and it suits short sessions, because a step counter and a single ball make a run easy to pick up and put down.",
+  "new": "It suits short sessions, because a step counter and a single ball make a run easy to pick up and put down."
+ },
+ {
+  "slug": "buba-jumpe",
+  "lang": "en",
+  "kind": "replace",
+  "old": "It came out on 21 October 2022 and was updated on 1 April 2025, it plays in a browser on desktop and mobile in portrait, and players rate it 8.4 from 148 votes.",
+  "new": "It came out on 21 October 2022 and was updated on 1 April 2025, the publisher lists it for desktop and mobile in portrait, and players rate it 8.4 from 148 votes."
+ },
+ {
+  "slug": "buba-jumpe",
+  "lang": "en",
+  "kind": "replace",
+  "old": "On a phone and on a desktop In portrait on a phone the screen is almost all sky and ledges, which suits a game about vertical progress: there is room above Buba to see what is coming and room below to see what he is leaving.",
+  "new": "In portrait the screen is almost all sky and ledges, which suits a game about vertical progress: there is room above Buba to see what is coming and room below to see what he is leaving."
+ },
+ {
+  "slug": "buba-jumpe",
+  "lang": "en",
+  "kind": "delete",
+  "old": "On a desktop the mouse click stands in for the tap, and the game is no harder for it.",
+  "new": ""
+ }
+]

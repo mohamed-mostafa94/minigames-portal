@@ -1,0 +1,450 @@
+[
+ {
+  "slug": "tentrix",
+  "lang": "en",
+  "kind": "replace",
+  "old": "Two orange pieces settled on the floor of the well, with the grid still empty above them.",
+  "new": "Tentrix is a falling-block puzzle played in a well ten cells wide."
+ },
+ {
+  "slug": "tentrix",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "قطعتان برتقاليتان على أرضية البئر، والشبكة ما زالت فارغة فوقهما.",
+  "new": "Tentrix لغز مكعبات هابطة في بئر بعرض عشر خانات."
+ },
+ {
+  "slug": "tentrix",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Deux pièces orange posées au fond du puits, la grille encore vide au-dessus.",
+  "new": "Tentrix est un puzzle de blocs qui tombent, joué dans un puits large de dix cases."
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "سباق تسلّق تلال على طرق وعرة بتحكّم من زرّين.",
+  "new": "Mad Racing: Hill Climb سباق تسلّق تلال على طرق وعرة بتحكّم من زرّين."
+ },
+ {
+  "slug": "falling-fruits",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A merging puzzle on a grid of fruit tiles.",
+  "new": "Falling Fruits is a merging puzzle on a grid of fruit tiles."
+ },
+ {
+  "slug": "falling-fruits",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "أحجية دمج على شبكة من بلاطات الفواكه.",
+  "new": "Falling Fruits أحجية دمج على شبكة من بلاطات الفواكه."
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "حلبة ثيران من الأعلى، ومهرّج صغير واقف في وسط الرمل، وثور غاضب يندفع نحوه مباشرة.",
+  "new": "Dodge the Bull حلبة ثيران من الأعلى، ومهرّج صغير واقف في وسط الرمل، وثور غاضب يندفع نحوه مباشرة."
+ },
+ {
+  "slug": "dodge-the-bull",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Une arène de taureaux vue d'en haut, un minuscule clown debout au milieu du sable et un taureau furieux qui charge droit sur lui.",
+  "new": "Dodge the Bull est une arène de taureaux vue d'en haut, un minuscule clown debout au milieu du sable et un taureau furieux qui charge droit sur lui."
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A one-button climbing game.",
+  "new": "Boost Balloon is a one-button climbing game."
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة صعود بزر واحد.",
+  "new": "Boost Balloon لعبة صعود بزر واحد."
+ },
+ {
+  "slug": "boost-balloon",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Un jeu d'ascension à un seul bouton.",
+  "new": "Boost Balloon est un jeu d'ascension à un seul bouton."
+ },
+ {
+  "slug": "evil-invader",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A top-down shooter set in a jungle clearing.",
+  "new": "Evil Invader is a top-down shooter set in a jungle clearing."
+ },
+ {
+  "slug": "evil-invader",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة إطلاق نار من الأعلى في فسحة داخل الأدغال.",
+  "new": "Evil Invader لعبة إطلاق نار من الأعلى في فسحة داخل الأدغال."
+ },
+ {
+  "slug": "evil-invader",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Un jeu de tir vu du dessus dans une clairière de jungle.",
+  "new": "Evil Invader est un jeu de tir vu du dessus dans une clairière de jungle."
+ },
+ {
+  "slug": "strike-galaxy-attack",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A vertical space shooter.",
+  "new": "Strike Galaxy Attack is a vertical space shooter."
+ },
+ {
+  "slug": "strike-galaxy-attack",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة إطلاق نار عمودية.",
+  "new": "Strike Galaxy Attack لعبة إطلاق نار عمودية."
+ },
+ {
+  "slug": "strike-galaxy-attack",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Un jeu de tir spatial vertical.",
+  "new": "Strike Galaxy Attack est un jeu de tir spatial vertical."
+ },
+ {
+  "slug": "galactic-pixel-storm",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة إطلاق نار فضائية بفنّ البكسل.",
+  "new": "Galactic Pixel Storm لعبة إطلاق نار فضائية بفنّ البكسل."
+ },
+ {
+  "slug": "guilty-sniper",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A pixel target game drawn in black and white on a plain white field.",
+  "new": "Guilty Sniper is a pixel target game drawn in black and white on a plain white field."
+ },
+ {
+  "slug": "guilty-sniper",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة أهداف بكسليّة بالأبيض والأسود على أرضية بيضاء بسيطة.",
+  "new": "Guilty Sniper لعبة أهداف بكسليّة بالأبيض والأسود على أرضية بيضاء بسيطة."
+ },
+ {
+  "slug": "guilty-sniper",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Un jeu de cibles en pixels, en noir et blanc sur un fond blanc.",
+  "new": "Guilty Sniper est un jeu de cibles en pixels, en noir et blanc sur un fond blanc."
+ },
+ {
+  "slug": "injection-invasion",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A side-scrolling platformer.",
+  "new": "Injection Invasion is a side-scrolling platformer."
+ },
+ {
+  "slug": "injection-invasion",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة منصات جانبية.",
+  "new": "Injection Invasion لعبة منصات جانبية."
+ },
+ {
+  "slug": "injection-invasion",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Un jeu de plateforme à défilement latéral.",
+  "new": "Injection Invasion est un jeu de plateforme à défilement latéral."
+ },
+ {
+  "slug": "jelly-mash",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A tap-to-clear puzzle.",
+  "new": "Jelly Mash is a tap-to-clear puzzle."
+ },
+ {
+  "slug": "jelly-mash",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لغز تفريغ بلمسة.",
+  "new": "Jelly Mash لغز تفريغ بلمسة."
+ },
+ {
+  "slug": "jelly-mash",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Un puzzle où l'on tape pour vider.",
+  "new": "Jelly Mash est un puzzle où l'on tape pour vider."
+ },
+ {
+  "slug": "parmesan-partisan",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A cartoon arena game.",
+  "new": "Parmesan Partisan is a cartoon arena game."
+ },
+ {
+  "slug": "parmesan-partisan",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة حلبة كرتونية.",
+  "new": "Parmesan Partisan لعبة حلبة كرتونية."
+ },
+ {
+  "slug": "parmesan-partisan",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Un jeu d'arène cartoon.",
+  "new": "Parmesan Partisan est un jeu d'arène cartoon."
+ },
+ {
+  "slug": "chasinghunters",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A low-poly western arcade shooter.",
+  "new": "ChasingHunters is a low-poly western arcade shooter."
+ },
+ {
+  "slug": "chasinghunters",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة إطلاق نار غربية بأشكال هندسية بسيطة.",
+  "new": "ChasingHunters لعبة إطلاق نار غربية بأشكال هندسية بسيطة."
+ },
+ {
+  "slug": "chasinghunters",
+  "lang": "fr",
+  "kind": "replace",
+  "old": "Un jeu de tir western en formes low-poly.",
+  "new": "ChasingHunters est un jeu de tir western en formes low-poly."
+ },
+ {
+  "slug": "protect-my-dog",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لغز رسم وحماية.",
+  "new": "Protect My Dog لغز رسم وحماية."
+ },
+ {
+  "slug": "commando-force-2",
+  "lang": "en",
+  "kind": "replace",
+  "old": "Press on a menu button and move the mouse a few pixels before you let go.",
+  "new": "Commando Force 2 opens on a menu: press a button and move the mouse a few pixels before you let go."
+ },
+ {
+  "slug": "commando-force-2",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "اضغط على زر في القائمة وحرّك الفأرة بضع بكسل قبل أن تترك.",
+  "new": "Commando Force 2 تبدأ بقائمة: اضغط على زر وحرّك الفأرة بضع بكسل قبل أن تترك."
+ },
+ {
+  "slug": "fps-sniper-shooting",
+  "lang": "en",
+  "kind": "replace",
+  "old": "Press on a menu line and move the mouse a few pixels before you let go.",
+  "new": "FPS Sniper Shooting opens on a menu: press a button and move the mouse a few pixels before you let go."
+ },
+ {
+  "slug": "fps-sniper-shooting",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "اضغط على سطر في القائمة وحرّك الفأرة بضع بكسل قبل أن تترك.",
+  "new": "FPS Sniper Shooting تبدأ بقائمة: اضغط على زر وحرّك الفأرة بضع بكسل قبل أن تترك."
+ },
+ {
+  "slug": "fruitmaster",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A fruit slicer.",
+  "new": "Fruit Master is a fruit slicer."
+ },
+ {
+  "slug": "fruitmaster",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة تقطيع فاكهة.",
+  "new": "Fruit Master لعبة تقطيع فاكهة."
+ },
+ {
+  "slug": "tower-crush",
+  "lang": "en",
+  "kind": "replace",
+  "old": "Press on a button and move the mouse a few pixels before you let go.",
+  "new": "Tower Crush opens on a menu: press a button and move the mouse a few pixels before you let go."
+ },
+ {
+  "slug": "tower-crush",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "اضغط على زر وحرّك الفأرة بضع بكسل قبل أن تترك.",
+  "new": "Tower Crush تبدأ بقائمة: اضغط على زر وحرّك الفأرة بضع بكسل قبل أن تترك."
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A first-person tank battle in 3D.",
+  "new": "War of Tanks 3D is a first-person tank battle in 3D."
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "معركة دبابات ثلاثية الأبعاد من منظور الشخص الأول.",
+  "new": "War of Tanks 3D معركة دبابات ثلاثية الأبعاد من منظور الشخص الأول."
+ },
+ {
+  "slug": "big-donuts-mania",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A match-3 puzzle on a donut tray.",
+  "new": "Big Donuts Mania is a match-3 puzzle on a donut tray."
+ },
+ {
+  "slug": "big-donuts-mania",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لغز مطابقة على صينية دونات.",
+  "new": "Big Donuts Mania لغز مطابقة على صينية دونات."
+ },
+ {
+  "slug": "combat-landing",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة قتال جوي ومشكلتها في نهايتها: الهبوط.",
+  "new": "Combat Landing لعبة قتال جوي ومشكلتها في نهايتها: الهبوط."
+ },
+ {
+  "slug": "draw-save-puzzle",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة ألغاز فيزيائية بقلم رسم.",
+  "new": "Draw Save Puzzle لعبة ألغاز فيزيائية بقلم رسم."
+ },
+ {
+  "slug": "draw-the-path-puzzle",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لغز رسم فيه كرة تتدحرج.",
+  "new": "Draw The Path لغز رسم فيه كرة تتدحرج."
+ },
+ {
+  "slug": "geom-etrys",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "أحجية مطابقة مرسومة على شكل دفتر.",
+  "new": "Geom-etrys أحجية مطابقة مرسومة على شكل دفتر."
+ },
+ {
+  "slug": "golf-orbit",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة رياضية ثنائية الأبعاد عن ضرب كرة الغولف بأبعد مسافة وأقصى قوة بالفأرة.",
+  "new": "Golf Orbit لعبة رياضية ثنائية الأبعاد عن ضرب كرة الغولف بأبعد مسافة وأقصى قوة بالفأرة."
+ },
+ {
+  "slug": "mini-springs",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A pixel platformer.",
+  "new": "Mini Springs is a pixel platformer."
+ },
+ {
+  "slug": "mini-springs",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة منصات ببكسلات كبيرة.",
+  "new": "Mini Springs لعبة منصات ببكسلات كبيرة."
+ },
+ {
+  "slug": "pull-the-thread-puzzle",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لغز لفّ خيط على لوح داكن.",
+  "new": "Pull the Thread لغز لفّ خيط على لوح داكن."
+ },
+ {
+  "slug": "sand-truck",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "أحجية مرسومة بخطوط بيضاء على شاشة وردية مسطّحة: قمع في الأعلى، ودبوسان يمسكان عنقه، وشاحنة قلّاب واقفة في الأسفل بجانب إشارة مرور.",
+  "new": "Sand Truck أحجية مرسومة بخطوط بيضاء على شاشة وردية مسطّحة: قمع في الأعلى، ودبوسان يمسكان عنقه، وشاحنة قلّاب واقفة في الأسفل بجانب إشارة مرور."
+ },
+ {
+  "slug": "slope-racing-3d",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة جري لا نهاية له، لكن العدّاء هنا كرة.",
+  "new": "Slope Racing 3D لعبة جري لا نهاية له، لكن العدّاء هنا كرة."
+ },
+ {
+  "slug": "snow-mo-cannon-shooting-game",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة دفاع بموجات في غابة شتوية.",
+  "new": "Snow Mo Cannon Shooting لعبة دفاع بموجات في غابة شتوية."
+ },
+ {
+  "slug": "stickman-simulator-final-battle",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A strategy game built around one decision: who goes on the field, and where.",
+  "new": "Stickman Simulator is a strategy game built around one decision: who goes on the field, and where."
+ },
+ {
+  "slug": "stickman-simulator-final-battle",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة استراتيجية تدور حول قرار واحد: من ينزل إلى الساحة، وأين.",
+  "new": "Stickman Simulator لعبة استراتيجية تدور حول قرار واحد: من ينزل إلى الساحة، وأين."
+ },
+ {
+  "slug": "thief-puzzle",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "أحجية بشخصيات العصا مرسومة بكتل ألوان كرتونية مسطّحة: سماء بيضاء وجدار بلون رملي ورصيف رمادي، واللصّ واقف على الحافة، وفي الأسفل مارّة ينظر إلى هاتفه.",
+  "new": "Thief Puzzle أحجية بشخصيات العصا مرسومة بكتل ألوان كرتونية مسطّحة: سماء بيضاء وجدار بلون رملي ورصيف رمادي، واللصّ واقف على الحافة، وفي الأسفل مارّة ينظر إلى هاتفه."
+ },
+ {
+  "slug": "tiny-boxes",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A small block puzzle with a hard limit on moves.",
+  "new": "Tiny Boxes is a small block puzzle with a hard limit on moves."
+ },
+ {
+  "slug": "tiny-boxes",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لغز مكعبات صغير بحدّ صارم على الحركات.",
+  "new": "Tiny Boxes لغز مكعبات صغير بحدّ صارم على الحركات."
+ },
+ {
+  "slug": "bouncing-egg",
+  "lang": "en",
+  "kind": "replace",
+  "old": "A one-tap timing game in flat pixel art.",
+  "new": "Bouncing Egg is a one-tap timing game in flat pixel art."
+ },
+ {
+  "slug": "bouncing-egg",
+  "lang": "ar",
+  "kind": "replace",
+  "old": "لعبة توقيت بلمسة واحدة برسوم بكسل مسطحة.",
+  "new": "Bouncing Egg لعبة توقيت بلمسة واحدة برسوم بكسل مسطحة."
+ }
+]
