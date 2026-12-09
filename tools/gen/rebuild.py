@@ -96,6 +96,9 @@ STEPS = [
     "fix_ar_h1_brackets.py",
     # The Arabic h1 leads with an Arabic term, English name in brackets.
     "fix_ar_h1_lead.py",
+    # The game keeps its English name in every language, and the title tag is where a search
+    # result shows it: runs after every other title writer, before the guards.
+    "fix_title_en_name.py",
     "fix_load_hints.py",
     # pages whose section is unpublished point at the games list, not at the dead section
     "fix_unpublished_cat_links.py",
