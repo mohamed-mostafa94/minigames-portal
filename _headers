@@ -41,3 +41,5 @@
 # ignored, so the header is what keeps it out of an index if the URL ever leaks
 /proto/arrowmaze/*
   X-Robots-Tag: noindex
+/proto/battle/*
+  X-Robots-Tag: noindex

@@ -953,7 +953,7 @@ function rig(g, weapon, hand, style, arm = null, shoulder = [0, 0, 0]) {
     const ox = shoulder[0] + hand[0], oy = shoulder[1] + hand[1], oz = shoulder[2] + hand[2];
     weapon.position.x -= ox; weapon.position.y -= oy; weapon.position.z -= oz;
     // grip below the middle of a spear, so the point reaches and the butt sits behind the hand
-    if (style === 'thrust') { weapon.position.y += 0.25; weapon.rotation.y += 0.22; p.rotation.x = -1.571; }
+    if (style === 'thrust') { weapon.position.y += 0.25; weapon.rotation.y -= 0.22; p.rotation.x = 1.571; }
     p.add(weapon);
     if (arm) { arm.add(p); g.userData.arm = arm; } else g.add(p);
     g.userData.wp = p;

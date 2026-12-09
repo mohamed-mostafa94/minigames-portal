@@ -1,0 +1,12 @@
+# downloaded model assets: source URL + licence live in ASSETS.md instead of in git
+models/
+*.glb
+*.fbx
+*.gltf
+*.zip
+
+# build output and local scratch
+node_modules/
+dist/
+build/
+*.log

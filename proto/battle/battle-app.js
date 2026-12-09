@@ -103,6 +103,28 @@ function army(side, list, z, dir) {
     });
 }
 
+// every weapon is aligned to the man who holds it, from the orientation of the pivot's parent,
+// so the point leads whichever rig it hangs from instead of relying on a hand-tuned sign
+function alignWeapons() {
+    const q = new THREE.Quaternion(), pq = new THREE.Quaternion(), dir = new THREE.Vector3();
+    for (const u of units) {
+        const wp = u.mesh.userData.wp;
+        if (!wp || !wp.parent) continue;
+        u.mesh.updateMatrixWorld(true);
+        wp.parent.getWorldQuaternion(pq).invert();
+        const ry = u.mesh.rotation.y;
+        dir.set(Math.sin(ry), 0, Math.cos(ry));
+        if (u.style !== 'thrust') dir.y = 0.85;      // a sword is carried raised, a spear levelled
+        else dir.y = 0.06;
+        dir.applyQuaternion(pq).normalize();
+        q.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
+        wp.quaternion.copy(q);
+        const e = new THREE.Euler().setFromQuaternion(q, 'XYZ');
+        u.mesh.userData.wpRest = { pz: wp.position.z, rx: e.x, rz: e.z };
+        wp.rotation.set(e.x, e.y, e.z);
+    }
+}
+
 const hero = () => 'ayyubid-horsearcher';
 function build() {
     if (window.__sound) setTimeout(() => window.__sound.horn(0.7), 400);
@@ -121,6 +143,7 @@ function build() {
     army('crusader', cList, SET.gap, -1);
     // the horse archers hold at bowshot; everyone else closes
     for (const u of units) if (u.kind.includes('horsearcher')) u.bow = true;
+    alignWeapons();
     // and the Crusader reserve carries bows too, so the exchange goes both ways
     let cb = 0;
     // a third Crusader bow: on foot, so the bow counts match three against three
@@ -309,8 +332,32 @@ function dropWeapon(u) {
     u.mesh.userData.wp = null;
 }
 
+function resolveStrike(u) {
+    const p = u.pending;
+    if (!p || p.done || u.swing < 0.5) return;
+    p.done = true;
+    const tg = p.t;
+    if (!tg || tg.dead) return;
+    const d = u.mesh.position.distanceTo(tg.mesh.position);
+    if (d > (u.reach || 1.6) + 0.9) return;
+    tg.hp -= p.dmg;
+    combat.damageEvents = (combat.damageEvents || 0) + 1;
+    combat.lastStrike = { k: u.kind, v: tg.kind, kx: +u.mesh.position.x.toFixed(2), kz: +u.mesh.position.z.toFixed(2), vx: +tg.mesh.position.x.toFixed(2), vz: +tg.mesh.position.z.toFixed(2), fatal: tg.hp <= 0 };
+    combat.melee[u.side]++; combat.dealt[u.side] += p.dmg;
+    combat.byKind[u.kind] = (combat.byKind[u.kind] || 0) + 1;
+    const dd = Math.hypot(u.mesh.position.x - cam.tx, u.mesh.position.z - cam.tz);
+    if (dd < 26) snd.play('clash', snd.falloff(dd) * 0.5, 0.95 + Math.random() * 0.1);
+    if (tg.hp <= 0) {
+        tg.dead = true; combat.kills++; combat.killsByHit = (combat.killsByHit || 0) + 1;
+        if (tg.swing > 0) { combat.diedMidSwing++; combat.diedSwingMax = Math.max(combat.diedSwingMax, +tg.swing.toFixed(2)); }
+        stillWeapon(tg);
+    }
+}
+
 function step(dt) {
     if (over) return;
+    const _deadBefore = units.filter(u => u.dead).length;
+    const _dmgBefore = combat.damageEvents || 0;
     elapsed += dt;
     // once a side is archers only it advances: an archer standing off alone is a stalemate
     const meleeLeft = { ayyubid: 0, crusader: 0 };
@@ -374,13 +421,8 @@ function step(dt) {
             u.cool -= dt;
             if (u.cool <= 0) {
                 u.cool = (u.coolBase || 0.8) + Math.random() * 0.25;
-                const dd = Math.hypot(u.mesh.position.x - cam.tx, u.mesh.position.z - cam.tz);
-                if (dd < 26) snd.play('clash', snd.falloff(dd) * 0.5, 0.95 + Math.random() * 0.1);
-                const dmg = u.dmg * (0.75 + Math.random() * 0.5);
-                t.hp -= dmg;
-                combat.melee[u.side]++; combat.dealt[u.side] += dmg;
-                combat.byKind[u.kind] = (combat.byKind[u.kind] || 0) + 1;
-                if (t.hp <= 0 && !t.dead) { t.dead = true; combat.kills++; if (t.swing > 0) { combat.diedMidSwing++; combat.diedSwingMax = Math.max(combat.diedSwingMax, +t.swing.toFixed(2)); stillWeapon(t); } }
+                // the blow lands when the weapon reaches the man, not when the swing starts
+                u.pending = { t, dmg: u.dmg * (0.75 + Math.random() * 0.5), done: false };
                 u.swing = 0.0001;
             }
         }
@@ -394,6 +436,7 @@ function step(dt) {
             arm.rotation.x = rest + (u.style === 'thrust' ? -0.85 : -0.95) * ka;
             arm.rotation.z = (u.style === 'thrust' ? 0.26 : -0.18) * ka;
             arm.rotation.y = (u.style === 'thrust' ? -0.22 : 0) * ka;
+            resolveStrike(u);
             if (u.swing >= 1) { u.swing = 0; arm.rotation.x = rest; arm.rotation.z = 0; }
         } else if (wp && u.swing > 0) {
             u.swing = Math.min(1, u.swing + dt / 0.30);
@@ -406,6 +449,7 @@ function step(dt) {
                 wp.rotation.x = r.rx - 0.85 * kk;
                 wp.rotation.z = -0.10 * kk;
             }
+            resolveStrike(u);
             if (u.swing >= 1) {
                 u.swing = 0;
                 wp.rotation.x = r.rx; wp.rotation.z = 0; wp.position.z = r.pz;
@@ -455,6 +499,7 @@ function step(dt) {
         const g = snd.falloff(dd);
         if (outcome === 'hit') {
             tg.hp -= ar.dmg;
+            combat.damageEvents = (combat.damageEvents || 0) + 1;
             combat.hits++;
             if (tg.hp <= 0) { tg.dead = true; combat.kills++; if (tg.swing > 0) { combat.diedMidSwing++; combat.diedSwingMax = Math.max(combat.diedSwingMax, +tg.swing.toFixed(2)); stillWeapon(tg); } }
             snd.thud(snd.ctx.currentTime + 0.005, 0.34 * g, 0.9 + Math.random() * 0.2);
@@ -474,6 +519,10 @@ function step(dt) {
     for (let i = droppedWeapons.length - 1; i >= 0; i--) {
         droppedWeapons[i].ttl -= dt;
         if (droppedWeapons[i].ttl <= 0) { scene.remove(droppedWeapons[i].mesh); droppedWeapons.splice(i, 1); }
+    }
+    const _deadAfter = units.filter(u => u.dead).length;
+    if (_deadAfter > _deadBefore && (combat.damageEvents || 0) === _dmgBefore) {
+        combat.killsNoHit = (combat.killsNoHit || 0) + (_deadAfter - _deadBefore);
     }
     hud.innerHTML = counts();
     const a = alive('ayyubid'), c = alive('crusader');
@@ -693,6 +742,30 @@ window.__battle = {
         }
         const d = Math.hypot(pts[0.5][3] - pts[0.05][3], pts[0.5][5] - pts[0.05][5]);
         return { kind: u.kind, style: u.style, box: pts, tipMoveXZ: +d.toFixed(3) };
+    },
+    pointCheck: () => {
+        const out = [];
+        const v = new THREE.Vector3(), g = new THREE.Vector3();
+        for (const u of units) {
+            const wp = u.mesh.userData.wp;
+            if (!wp) continue;
+            u.mesh.updateMatrixWorld(true);
+            wp.getWorldPosition(g);
+            const len = u.style === 'thrust' ? 1.5 : 0.75;
+            v.set(0, len, 0);
+            wp.localToWorld(v);
+            const dx = v.x - g.x, dz = v.z - g.z;
+            const m = Math.hypot(dx, dz) || 1;
+            const ry = u.mesh.rotation.y;
+            const fx = Math.sin(ry), fz = Math.cos(ry);
+            out.push({ k: u.kind, style: u.style, dot: +((dx / m) * fx + (dz / m) * fz).toFixed(2) });
+        }
+        return out;
+    },
+    focusAt: (x, z, dist, yaw, pitch) => {
+        cam.freeze = true; cam.tx = x; cam.tz = z; cam.dist = dist || 5;
+        cam.yaw = yaw === undefined ? 1.2 : yaw; cam.pitch = pitch === undefined ? 0.22 : pitch;
+        placeCamera(1); return [x, z];
     },
     pick: () => {
         let best = -1, bd = 1e9;

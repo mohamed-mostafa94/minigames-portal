@@ -1,0 +1,25 @@
+<!doctype html><html><body><pre id="out">loading</pre>
+<script type="module">
+import * as THREE from './three.module.js';
+import { GLTFLoader } from './GLTFLoader.js';
+import { MeshoptDecoder } from './meshopt_decoder.module.js';
+const out = document.getElementById('out');
+new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load('./models/horse-mit.glb', (g) => {
+    const root = g.scene; root.updateMatrixWorld(true);
+    const rows = [];
+    let nBones = 0;
+    root.traverse(o => {
+        if (o.isBone) {
+            nBones++;
+            const m = new THREE.Matrix4().extractRotation(o.matrixWorld);
+            const ax = new THREE.Vector3(1,0,0).applyMatrix4(m).toArray().map(v=>v.toFixed(2));
+            const ay = new THREE.Vector3(0,1,0).applyMatrix4(m).toArray().map(v=>v.toFixed(2));
+            const az = new THREE.Vector3(0,0,1).applyMatrix4(m).toArray().map(v=>v.toFixed(2));
+            const p = new THREE.Vector3().setFromMatrixPosition(o.matrixWorld).toArray().map(v=>v.toFixed(2));
+            if (/Thigh|UpperArm|Calf|Forearm|Tail$|Neck$|Spine$/.test(o.name))
+                rows.push(`${o.name} pos[${p}] X[${ax}] Y[${ay}] Z[${az}]`);
+        }
+    });
+    out.textContent = 'bones ' + nBones + '\n' + rows.join('\n');
+}, undefined, e => { out.textContent = 'ERR ' + e; });
+</script></body></html>

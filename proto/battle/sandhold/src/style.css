@@ -1,0 +1,358 @@
+html, body, #root { margin: 0; min-height: 100%; }
+/* The File title is Arabic, which flips the document to RTL; the page itself reads left to right. */
+html, body { direction: ltr; text-align: left; }
+body { background: var(--ds-page); }
+.file-nav { display: flex; flex-wrap: wrap; gap: 20px; border-bottom: 1px solid var(--ds-hairline); }
+.file-nav a { padding: 10px 0; color: var(--ds-ink-2); text-decoration: none; }
+.file-nav a[aria-current="page"] { color: var(--ds-ink); box-shadow: inset 0 -1px 0 var(--ds-ink); }
+@media (max-width: 600px) { .file-nav a { display: inline-flex; align-items: center; min-height: 44px; } }
+
+/* Sandhold prototype */
+
+.sh-stage {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 4px 0 8px;
+}
+
+.sh-keeps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.sh-keep {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 4px 8px;
+    font-size: 13px;
+    color: var(--ds-ink-2);
+}
+
+.sh-keep-label { grid-column: 1 / -1; }
+.sh-keep-hp { font-weight: 600; color: var(--ds-ink); font-variant-numeric: tabular-nums; }
+
+.sh-bar {
+    display: block;
+    height: 8px;
+    border-radius: 4px;
+    background: var(--ds-hairline);
+    overflow: hidden;
+}
+
+.sh-bar-fill {
+    display: block;
+    height: 100%;
+    border-radius: 4px;
+    transition: width 180ms linear;
+}
+
+.sh-field {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #f1dcc3;
+    box-shadow: inset 0 0 0 1px var(--ds-hairline);
+}
+
+.sh-canvas {
+    display: block;
+    width: 100%;
+    touch-action: manipulation;
+}
+
+.sh-over {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    text-align: center;
+    background: rgba(37, 31, 33, 0.74);
+    color: #fff;
+}
+
+.sh-over-title {
+    margin: 0;
+    font-family: var(--ds-font-display, inherit);
+    font-size: 22px;
+    letter-spacing: -0.02em;
+}
+
+.sh-over-line {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.85;
+    font-variant-numeric: tabular-nums;
+}
+
+.sh-over-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.sh-status {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 14px;
+    font-size: 13px;
+    color: var(--ds-ink-2);
+    font-variant-numeric: tabular-nums;
+}
+
+.sh-gold {
+    font-weight: 600;
+    color: var(--ds-ink);
+}
+
+.sh-units {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.sh-unit {
+    position: relative;
+    min-height: 56px;
+    padding: 8px 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    border: 1px solid var(--ds-hairline);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--ds-ink);
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.sh-unit:hover:not(:disabled) { border-color: var(--ds-ink-4); }
+.sh-unit:active:not(:disabled) { background: #faf7f4; }
+
+.sh-unit.is-off {
+    color: var(--ds-ink-4);
+    text-decoration: line-through;
+    cursor: default;
+}
+
+.sh-unit-name { font-weight: 600; }
+.sh-unit-cost { font-size: 13px; color: inherit; }
+.sh-unit-key {
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    font-size: 11px;
+    color: var(--ds-ink-4);
+    text-decoration: none;
+}
+
+.sh-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.sh-button {
+    min-height: 48px;
+    padding: 8px 6px;
+    border: 1px solid var(--ds-hairline);
+    border-radius: 4px;
+    background: #fff;
+    color: var(--ds-ink);
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.sh-button:disabled { color: var(--ds-ink-4); cursor: default; }
+.sh-button b { font-weight: 600; }
+
+.sh-button--primary {
+    background: var(--ds-ink);
+    border-color: var(--ds-ink);
+    color: #fff;
+}
+
+.sh-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+
+.sh-button-sub { font-size: 12px; color: var(--ds-ink-2); }
+.sh-button:disabled .sh-button-sub { color: inherit; }
+
+.sh-ability {
+    width: 100%;
+    min-height: 48px;
+    border-color: var(--ds-ink-4);
+}
+
+.sh-ability.is-active { border-color: var(--ds-teal); color: var(--ds-teal); }
+.sh-ability-state { font-size: 12px; color: var(--ds-ink-2); }
+.sh-ability.is-active .sh-ability-state { color: var(--ds-teal); }
+
+.sh-link {
+    margin-left: auto;
+    padding: 4px 2px;
+    min-height: 32px;
+    border: 0;
+    background: none;
+    color: var(--ds-ink-2);
+    font: inherit;
+    font-size: 13px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.sh-message {
+    margin: 0;
+    min-height: 20px;
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--ds-ink-2);
+}
+
+.sh-pick-intro {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: var(--ds-ink-2);
+}
+
+.sh-pick-grid {
+    display: grid;
+    gap: 10px;
+}
+
+.sh-pick-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px;
+    text-align: left;
+    border: 1px solid var(--ds-hairline);
+    border-radius: 12px;
+    background: #fff;
+    color: var(--ds-ink);
+    font: inherit;
+    cursor: pointer;
+}
+
+.sh-pick-card:hover { border-color: var(--ds-ink-4); }
+
+.sh-pick-name {
+    font-family: var(--ds-font-display, inherit);
+    font-size: 19px;
+    letter-spacing: -0.02em;
+}
+
+.sh-pick-blurb { font-size: 14px; color: var(--ds-ink-2); }
+
+.sh-pick-row { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--ds-ink-2); }
+.sh-pick-unit b { color: var(--ds-ink); }
+
+.sh-pick-ability { font-size: 13px; color: var(--ds-ink-2); }
+.sh-pick-ability b { color: var(--ds-teal); }
+
+.sh-unit:focus-visible,
+.sh-button:focus-visible,
+.sh-pick-card:focus-visible {
+    outline: 2px solid var(--ds-teal);
+    outline-offset: 2px;
+}
+
+@media (min-width: 720px) {
+    .sh-pick-grid { grid-template-columns: 1fr 1fr; }
+    .sh-stage { gap: 12px; }
+    .sh-keep { font-size: 14px; }
+    .sh-units { gap: 10px; }
+    .sh-actions { grid-template-columns: repeat(4, 1fr); }
+    .sh-unit { min-height: 60px; font-size: 15px; }
+    .sh-button { font-size: 15px; }
+}
+
+/* Campaign / open battles */
+
+.sh-modes {
+    display: flex;
+    gap: 18px;
+    border-bottom: 1px solid var(--ds-hairline);
+    margin: 2px 0 10px;
+}
+
+.sh-mode {
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 8px 0 7px;
+    font: inherit;
+    font-size: 15px;
+    color: var(--ds-ink-2);
+    cursor: pointer;
+}
+
+.sh-mode.is-on {
+    color: var(--ds-ink);
+    border-bottom-color: var(--ds-teal);
+    font-weight: 600;
+}
+
+.sh-mode:focus-visible { outline: 2px solid var(--ds-teal); outline-offset: 2px; }
+
+.sh-mode-note { font-size: 13.5px; color: var(--ds-ink-2); margin: 0 0 14px; }
+
+.sh-scenarios { display: grid; gap: 10px; }
+
+.sh-scenario {
+    border: 1px solid var(--ds-hairline);
+    border-radius: 12px;
+    padding: 14px 16px;
+    background: color-mix(in srgb, var(--ds-page) 70%, #fff 30%);
+}
+
+.sh-scenario.is-locked { opacity: 0.72; }
+
+.sh-scenario-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+
+.sh-scenario-num {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ds-ink-2);
+    border: 1px solid var(--ds-hairline);
+    border-radius: 999px;
+    padding: 2px 9px;
+}
+
+.sh-scenario-name { font-family: var(--ds-font-display, inherit); font-size: 18px; }
+.sh-scenario-ar { font-size: 15px; color: var(--ds-ink-2); }
+.sh-scenario-date { font-size: 12.5px; color: var(--ds-ink-2); }
+.sh-scenario-line { font-size: 14px; color: var(--ds-ink-2); margin: 8px 0 12px; line-height: 1.55; }
+.sh-scenario-play { justify-self: start; }
+.sh-scenario-tag { font-size: 12.5px; color: var(--ds-ink-2); font-style: italic; }
+
+.sh-pick .sh-link { justify-self: start; margin-top: 4px; }
+
+/* The File title is Arabic and the page shell turns RTL; this wrapper keeps the
+   English page reading left to right. It mirrors .file-card's own column layout
+   so the section rhythm stays the same. */
+.sh-page {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    min-width: 0;
+    direction: ltr;
+    text-align: left;
+}

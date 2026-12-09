@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body>
+<pre id="out">start</pre>
+<script>
+window.addEventListener('error', e => { document.getElementById('out').textContent += '\nERROR: ' + (e.message || e.error) + ' @ ' + (e.filename||'') + ':' + (e.lineno||''); });
+window.addEventListener('unhandledrejection', e => { document.getElementById('out').textContent += '\nREJECT: ' + (e.reason && (e.reason.stack || e.reason.message) || e.reason); });
+</script>
+<script type="module">
+try {
+  await import('./unit3-app.js');
+  document.getElementById('out').textContent += '\nmodule loaded';
+} catch (err) {
+  document.getElementById('out').textContent += '\nIMPORT ERROR: ' + (err && (err.stack || err.message) || err);
+}
+</script>
+</body></html>
