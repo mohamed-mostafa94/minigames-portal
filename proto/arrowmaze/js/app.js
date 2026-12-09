@@ -86,6 +86,16 @@
     };
   })();
 
+  /* One rule for every ad-backed control: anything that trades a view for a reward carries
+     data-ad, and is removed outright whenever the network adapter is inert, so a dead
+     "watch ad" button can never reach a player. A control added later only has to be tagged. */
+  function stripAdUI(root) {
+    if (GPX.present) return;
+    var els = (root || document).querySelectorAll('[data-ad]');
+    for (var i = els.length - 1; i >= 0; i--) { if (els[i].parentNode) els[i].parentNode.removeChild(els[i]); }
+  }
+  stripAdUI(document);
+
   /* ============ sound + haptics ============ */
   var Sfx = {
     ctx: null, buf: {}, muted: false,
@@ -183,14 +193,15 @@
     $('#shop-title').textContent = t('shop');
     $('#shop-coins').textContent = S.coins;
     var tier = Eco.tier(Store.get(Math.min(S.furthest, Store.count)).paths.length);
-    $('#shop-ad-t').textContent = t('watch_for_coins', Eco.adCoins(tier));
-    $('#shop-ad-s').textContent = t('shop');
+    var sa = $('#shop-ad-t'), ss = $('#shop-ad-s');
+    if (sa) sa.textContent = t('watch_for_coins', Eco.adCoins(tier));
+    if (ss) ss.textContent = t('shop');
     $('#shop-prices').innerHTML =
       row(t('hint'), Eco.hintCost(tier)) + row(t('skip_level_short'), Eco.skipCost(tier)) + row(t('grid'), Eco.gridCost(tier));
     $('#shop-note').textContent = t('about_body');
     function row(a, b) { return '<div class="price-row"><span>' + a + '</span><b>' + b + ' <span class="coin" style="width:11px;height:11px"></span></b></div>'; }
   }
-  $('#shop-ad').onclick = function () {
+  if ($('#shop-ad')) $('#shop-ad').onclick = function () {
     raceAd(GPX.reward(), 15000, { success: false }).then(function (r) {
       if (!r || !r.success) { toast(t('ad_not_ready')); return; }
       var tier = Eco.tier(Store.get(Math.min(S.furthest, Store.count)).paths.length);
@@ -241,6 +252,7 @@
   var modalOpen = false;
   function openSheet(html, acts) {
     var sheet = $('#sheet'); sheet.innerHTML = html;
+    stripAdUI(sheet);
     $('#overlay').classList.remove('hide'); modalOpen = true;
     $$('#sheet [data-act]').forEach(function (b) {
       b.onclick = function () { var fn = acts && acts[b.dataset.act]; if (fn) fn(); };
@@ -560,7 +572,7 @@
       '<div class="stars">' + starsHtml(G.stars) + '</div>' +
       '<div class="coins-line"><span class="coin"></span>' + t('coins_earned', G.reward) + '</div>' +
       (canNext ? '<button class="btn primary" data-act="next">' + t('next_level') + '</button>' : '') +
-      '<button class="btn ghost" data-act="double">' + t('double_coins') + '</button>' +
+      '<button class="btn ghost" data-act="double" data-ad>' + t('double_coins') + '</button>' +
       '<button class="btn ghost" data-act="again">' + t('restart') + '</button>' +
       '<button class="btn ghost" data-act="home">' + t('home') + '</button>',
       {
@@ -585,7 +597,7 @@
     var nextId = Math.min(G.id + 1, Store.count);
     openSheet(
       '<h3>' + title + '</h3><p>' + t('fail_note') + '</p>' +
-      (G.failReason === 0 ? '<button class="btn ghost" data-act="lives">' + t('more_lives', CFG.MORE_LIVES_FROM_AD) + '</button>' : '') +
+      (G.failReason === 0 ? '<button class="btn ghost" data-act="lives" data-ad>' + t('more_lives', CFG.MORE_LIVES_FROM_AD) + '</button>' : '') +
       '<button class="btn primary" data-act="retry">' + t('restart_level') + '</button>' +
       '<button class="btn ghost" data-act="skip">' + t('skip_coins', skip) + '</button>' +
       '<button class="btn ghost" data-act="home">' + t('home') + '</button>',
