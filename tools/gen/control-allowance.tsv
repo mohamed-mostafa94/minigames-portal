@@ -78,10 +78,10 @@ pull-the-thread-puzzle	finger	mobile,tablet,desktop	phone	portrait
 mini-springs	keyboard	desktop	computer	landscape	
 stickman-simulator-final-battle	finger,mouse	mobile,tablet,desktop	phone	landscape	
 parmesan-partisan	mouse,finger	mobile,tablet,desktop	phone	landscape	
-boost-balloon	keyboard	desktop	desktop	landscape	
+boost-balloon	keyboard,finger	mobile,tablet,desktop	phone	landscape	a pointer press on the balloon changed its state and the score, one button held; the game's own page says tap and hold on a phone; observed in a desktop-UA browser with a mouse, not on a phone
 strike-galaxy-attack	mouse,finger	mobile,tablet,desktop	phone	portrait	
 injection-invasion	finger,mouse	mobile,tablet,desktop	phone	landscape	
-dodge-the-bull	keyboard	desktop	desktop	landscape	
+dodge-the-bull	keyboard,finger	mobile,tablet,desktop	phone	landscape	a pointer press inside the ring moved the clown and scored; the game's own page says to tap inside the ring on a phone; observed in a desktop-UA browser with a mouse, not on a phone
 geom-etrys	finger,mouse	mobile,tablet,desktop	phone	portrait	
 evil-invader	keyboard,mouse	desktop	computer	landscape	
 chasinghunters	mouse,finger	mobile,tablet,desktop	phone	portrait	
@@ -93,5 +93,5 @@ tennis-1vs1	finger	mobile,tablet,desktop	phone	landscape
 8bit-classic-pingpong	keyboard	desktop	computer	landscape	
 pong-with-powers	keyboard	desktop	computer	landscape	
 tank-duel	keyboard,finger	mobile,tablet,desktop	phone	landscape	
-fire-and-water-stickman	keyboard	desktop	computer	landscape	
+fire-and-water-stickman	keyboard,finger	mobile,tablet,desktop	phone	landscape	a pointer press on the on-screen right arrow moved the character, after the game's own central play button; the canvas draws its own directional arrows, so the game is designed for tapping; observed in a desktop-UA browser with a mouse, not on a phone
 2-player-red-blue-pirates	keyboard,finger	mobile,tablet,desktop	phone	landscape	
