@@ -192,6 +192,7 @@ STEPS = [
     "fix_contact_card.py",
     "fix_first_screen_eager.py",
     "fix_head_weight.py",
+    "fix_critical_css.py",
     "fix_lang_switcher.py",
     "fix_asset_refs.py",
     "stamp_build.py",

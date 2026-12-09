@@ -6938,6 +6938,1545 @@
     "puzzle"
    ],
    "pack": "15"
+  },
+  {
+   "slug": "save-the-earth-with-slaps",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Save The Earth With Slaps",
+    "ar": "Save The Earth With Slaps",
+    "fr": "Save The Earth With Slaps"
+   },
+   "title": {
+    "en": "Save The Earth With Slaps",
+    "ar": "Save The Earth With Slaps",
+    "fr": "Save The Earth With Slaps"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "blocky-squirrel",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Blocky Squirrel",
+    "ar": "Blocky Squirrel",
+    "fr": "Blocky Squirrel"
+   },
+   "title": {
+    "en": "Blocky Squirrel",
+    "ar": "Blocky Squirrel",
+    "fr": "Blocky Squirrel"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "water-sort-color-puzzle-game",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Water Sort - Color Puzzle Game",
+    "ar": "Water Sort - Color Puzzle Game",
+    "fr": "Water Sort - Color Puzzle Game"
+   },
+   "title": {
+    "en": "Water Sort - Color Puzzle Game",
+    "ar": "Water Sort - Color Puzzle Game",
+    "fr": "Water Sort - Color Puzzle Game"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "rocket-balance",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Rocket Balance",
+    "ar": "Rocket Balance",
+    "fr": "Rocket Balance"
+   },
+   "title": {
+    "en": "Rocket Balance",
+    "ar": "Rocket Balance",
+    "fr": "Rocket Balance"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "fish-evolution1",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Fish Evolution",
+    "ar": "Fish Evolution",
+    "fr": "Fish Evolution"
+   },
+   "title": {
+    "en": "Fish Evolution",
+    "ar": "Fish Evolution",
+    "fr": "Fish Evolution"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "off-the-track",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Off the Track",
+    "ar": "Off the Track",
+    "fr": "Off the Track"
+   },
+   "title": {
+    "en": "Off the Track",
+    "ar": "Off the Track",
+    "fr": "Off the Track"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "don-t-spill-the-water",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Don't Spill the Water",
+    "ar": "Don't Spill the Water",
+    "fr": "Don't Spill the Water"
+   },
+   "title": {
+    "en": "Don't Spill the Water",
+    "ar": "Don't Spill the Water",
+    "fr": "Don't Spill the Water"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "nuts-and-bolts-screw-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Nuts And Bolts Screw Puzzle",
+    "ar": "Nuts And Bolts Screw Puzzle",
+    "fr": "Nuts And Bolts Screw Puzzle"
+   },
+   "title": {
+    "en": "Nuts And Bolts Screw Puzzle",
+    "ar": "Nuts And Bolts Screw Puzzle",
+    "fr": "Nuts And Bolts Screw Puzzle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "escape-the-temple",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Escape The Sewer",
+    "ar": "Escape The Sewer",
+    "fr": "Escape The Sewer"
+   },
+   "title": {
+    "en": "Escape The Sewer",
+    "ar": "Escape The Sewer",
+    "fr": "Escape The Sewer"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "flying-triangle",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Flying Triangle",
+    "ar": "Flying Triangle",
+    "fr": "Flying Triangle"
+   },
+   "title": {
+    "en": "Flying Triangle",
+    "ar": "Flying Triangle",
+    "fr": "Flying Triangle"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "the-tribal-warrior-of-fortune",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "The Tribal Warrior of Fortune",
+    "ar": "The Tribal Warrior of Fortune",
+    "fr": "The Tribal Warrior of Fortune"
+   },
+   "title": {
+    "en": "The Tribal Warrior of Fortune",
+    "ar": "The Tribal Warrior of Fortune",
+    "fr": "The Tribal Warrior of Fortune"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "merge-shapes",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Merge Shapes",
+    "ar": "Merge Shapes",
+    "fr": "Merge Shapes"
+   },
+   "title": {
+    "en": "Merge Shapes",
+    "ar": "Merge Shapes",
+    "fr": "Merge Shapes"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "cat-drop",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Cat Drop",
+    "ar": "Cat Drop",
+    "fr": "Cat Drop"
+   },
+   "title": {
+    "en": "Cat Drop",
+    "ar": "Cat Drop",
+    "fr": "Cat Drop"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "snaklaus",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Snaklaus",
+    "ar": "Snaklaus",
+    "fr": "Snaklaus"
+   },
+   "title": {
+    "en": "Snaklaus",
+    "ar": "Snaklaus",
+    "fr": "Snaklaus"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "the-visitor",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "The Visitor",
+    "ar": "The Visitor",
+    "fr": "The Visitor"
+   },
+   "title": {
+    "en": "The Visitor",
+    "ar": "The Visitor",
+    "fr": "The Visitor"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "bubble-up-endless",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Bubble Up Endless",
+    "ar": "Bubble Up Endless",
+    "fr": "Bubble Up Endless"
+   },
+   "title": {
+    "en": "Bubble Up Endless",
+    "ar": "Bubble Up Endless",
+    "fr": "Bubble Up Endless"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "knight-bridge",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Knight Bridge",
+    "ar": "Knight Bridge",
+    "fr": "Knight Bridge"
+   },
+   "title": {
+    "en": "Knight Bridge",
+    "ar": "Knight Bridge",
+    "fr": "Knight Bridge"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "2048-cube",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "2048 Cube Merge Block",
+    "ar": "2048 Cube Merge Block",
+    "fr": "2048 Cube Merge Block"
+   },
+   "title": {
+    "en": "2048 Cube Merge Block",
+    "ar": "2048 Cube Merge Block",
+    "fr": "2048 Cube Merge Block"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "galaxy-wars",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Galaxy Wars",
+    "ar": "Galaxy Wars",
+    "fr": "Galaxy Wars"
+   },
+   "title": {
+    "en": "Galaxy Wars",
+    "ar": "Galaxy Wars",
+    "fr": "Galaxy Wars"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "jumpy-noob",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Jumpy Noob",
+    "ar": "Jumpy Noob",
+    "fr": "Jumpy Noob"
+   },
+   "title": {
+    "en": "Jumpy Noob",
+    "ar": "Jumpy Noob",
+    "fr": "Jumpy Noob"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "jump-up-arcade",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Jump Up Arcade",
+    "ar": "Jump Up Arcade",
+    "fr": "Jump Up Arcade"
+   },
+   "title": {
+    "en": "Jump Up Arcade",
+    "ar": "Jump Up Arcade",
+    "fr": "Jump Up Arcade"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "brick-breack-2025",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Brick-Break 2025",
+    "ar": "Brick-Break 2025",
+    "fr": "Brick-Break 2025"
+   },
+   "title": {
+    "en": "Brick-Break 2025",
+    "ar": "Brick-Break 2025",
+    "fr": "Brick-Break 2025"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "magic-15-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Magic 15 Puzzle",
+    "ar": "Magic 15 Puzzle",
+    "fr": "Magic 15 Puzzle"
+   },
+   "title": {
+    "en": "Magic 15 Puzzle",
+    "ar": "Magic 15 Puzzle",
+    "fr": "Magic 15 Puzzle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "tiled-farm-swipe-and-solve",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Tiled Farm - Swipe and Solve",
+    "ar": "Tiled Farm - Swipe and Solve",
+    "fr": "Tiled Farm - Swipe and Solve"
+   },
+   "title": {
+    "en": "Tiled Farm - Swipe and Solve",
+    "ar": "Tiled Farm - Swipe and Solve",
+    "fr": "Tiled Farm - Swipe and Solve"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "goods-sort-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Goods Sort Puzzle",
+    "ar": "Goods Sort Puzzle",
+    "fr": "Goods Sort Puzzle"
+   },
+   "title": {
+    "en": "Goods Sort Puzzle",
+    "ar": "Goods Sort Puzzle",
+    "fr": "Goods Sort Puzzle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "brick-frenzy",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Brick Frenzy",
+    "ar": "Brick Frenzy",
+    "fr": "Brick Frenzy"
+   },
+   "title": {
+    "en": "Brick Frenzy",
+    "ar": "Brick Frenzy",
+    "fr": "Brick Frenzy"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "cartoon-pimple-pop",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Cartoon Pimple Pop",
+    "ar": "Cartoon Pimple Pop",
+    "fr": "Cartoon Pimple Pop"
+   },
+   "title": {
+    "en": "Cartoon Pimple Pop",
+    "ar": "Cartoon Pimple Pop",
+    "fr": "Cartoon Pimple Pop"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "blocks-arcade",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Blocks Arcade",
+    "ar": "Blocks Arcade",
+    "fr": "Blocks Arcade"
+   },
+   "title": {
+    "en": "Blocks Arcade",
+    "ar": "Blocks Arcade",
+    "fr": "Blocks Arcade"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "hoop-sort-fever",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Hoop Sort Fever",
+    "ar": "Hoop Sort Fever",
+    "fr": "Hoop Sort Fever"
+   },
+   "title": {
+    "en": "Hoop Sort Fever",
+    "ar": "Hoop Sort Fever",
+    "fr": "Hoop Sort Fever"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "alex-meets-ally-autumn",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Alex Meets Ally Autumn",
+    "ar": "Alex Meets Ally Autumn",
+    "fr": "Alex Meets Ally Autumn"
+   },
+   "title": {
+    "en": "Alex Meets Ally Autumn",
+    "ar": "Alex Meets Ally Autumn",
+    "fr": "Alex Meets Ally Autumn"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "rogue-survivors",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Rogue Survivors",
+    "ar": "Rogue Survivors",
+    "fr": "Rogue Survivors"
+   },
+   "title": {
+    "en": "Rogue Survivors",
+    "ar": "Rogue Survivors",
+    "fr": "Rogue Survivors"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "vik-the-climber",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "VIK The Climber",
+    "ar": "VIK The Climber",
+    "fr": "VIK The Climber"
+   },
+   "title": {
+    "en": "VIK The Climber",
+    "ar": "VIK The Climber",
+    "fr": "VIK The Climber"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "avatar-maker",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Avatar Maker",
+    "ar": "Avatar Maker",
+    "fr": "Avatar Maker"
+   },
+   "title": {
+    "en": "Avatar Maker",
+    "ar": "Avatar Maker",
+    "fr": "Avatar Maker"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "boca-moca-freelancer",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Boca Moca Freelancer",
+    "ar": "Boca Moca Freelancer",
+    "fr": "Boca Moca Freelancer"
+   },
+   "title": {
+    "en": "Boca Moca Freelancer",
+    "ar": "Boca Moca Freelancer",
+    "fr": "Boca Moca Freelancer"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "landmine-cube",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Landmine Cube",
+    "ar": "Landmine Cube",
+    "fr": "Landmine Cube"
+   },
+   "title": {
+    "en": "Landmine Cube",
+    "ar": "Landmine Cube",
+    "fr": "Landmine Cube"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "hop-ball",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Hop Ball",
+    "ar": "Hop Ball",
+    "fr": "Hop Ball"
+   },
+   "title": {
+    "en": "Hop Ball",
+    "ar": "Hop Ball",
+    "fr": "Hop Ball"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "construction-simulator",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Construction Simulator",
+    "ar": "Construction Simulator",
+    "fr": "Construction Simulator"
+   },
+   "title": {
+    "en": "Construction Simulator",
+    "ar": "Construction Simulator",
+    "fr": "Construction Simulator"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "hexa-stack-sort",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Hexa Stack Sort",
+    "ar": "Hexa Stack Sort",
+    "fr": "Hexa Stack Sort"
+   },
+   "title": {
+    "en": "Hexa Stack Sort",
+    "ar": "Hexa Stack Sort",
+    "fr": "Hexa Stack Sort"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "santa-gravity",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Santa Gravity",
+    "ar": "Santa Gravity",
+    "fr": "Santa Gravity"
+   },
+   "title": {
+    "en": "Santa Gravity",
+    "ar": "Santa Gravity",
+    "fr": "Santa Gravity"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "fruit-merge-pro",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Fruit Merge Pro",
+    "ar": "Fruit Merge Pro",
+    "fr": "Fruit Merge Pro"
+   },
+   "title": {
+    "en": "Fruit Merge Pro",
+    "ar": "Fruit Merge Pro",
+    "fr": "Fruit Merge Pro"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "portal-slingshot",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Portal Slingshot",
+    "ar": "Portal Slingshot",
+    "fr": "Portal Slingshot"
+   },
+   "title": {
+    "en": "Portal Slingshot",
+    "ar": "Portal Slingshot",
+    "fr": "Portal Slingshot"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "fly-arcade",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Fly Arcade",
+    "ar": "Fly Arcade",
+    "fr": "Fly Arcade"
+   },
+   "title": {
+    "en": "Fly Arcade",
+    "ar": "Fly Arcade",
+    "fr": "Fly Arcade"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "bolts-and-nuts",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Bolts and nuts",
+    "ar": "Bolts and nuts",
+    "fr": "Bolts and nuts"
+   },
+   "title": {
+    "en": "Bolts and nuts",
+    "ar": "Bolts and nuts",
+    "fr": "Bolts and nuts"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "rootbeer-floater",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Rootbeer Floater",
+    "ar": "Rootbeer Floater",
+    "fr": "Rootbeer Floater"
+   },
+   "title": {
+    "en": "Rootbeer Floater",
+    "ar": "Rootbeer Floater",
+    "fr": "Rootbeer Floater"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "the-squared",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "The Squared",
+    "ar": "The Squared",
+    "fr": "The Squared"
+   },
+   "title": {
+    "en": "The Squared",
+    "ar": "The Squared",
+    "fr": "The Squared"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "one-odd-out",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "One Odd Out",
+    "ar": "One Odd Out",
+    "fr": "One Odd Out"
+   },
+   "title": {
+    "en": "One Odd Out",
+    "ar": "One Odd Out",
+    "fr": "One Odd Out"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "16"
+  },
+  {
+   "slug": "stickman-hook-online",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Hook",
+    "ar": "Hook",
+    "fr": "Hook"
+   },
+   "title": {
+    "en": "Hook",
+    "ar": "Hook",
+    "fr": "Hook"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "fail-run-online",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Fail Run Online",
+    "ar": "Fail Run Online",
+    "fr": "Fail Run Online"
+   },
+   "title": {
+    "en": "Fail Run Online",
+    "ar": "Fail Run Online",
+    "fr": "Fail Run Online"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "fireball-vs-ice-cream",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Fireball Vs Ice Cream",
+    "ar": "Fireball Vs Ice Cream",
+    "fr": "Fireball Vs Ice Cream"
+   },
+   "title": {
+    "en": "Fireball Vs Ice Cream",
+    "ar": "Fireball Vs Ice Cream",
+    "fr": "Fireball Vs Ice Cream"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "brick-out-candy-online",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Brick Out Candy",
+    "ar": "Brick Out Candy",
+    "fr": "Brick Out Candy"
+   },
+   "title": {
+    "en": "Brick Out Candy",
+    "ar": "Brick Out Candy",
+    "fr": "Brick Out Candy"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "flip-bird-online-game",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Flip Bird",
+    "ar": "Flip Bird",
+    "fr": "Flip Bird"
+   },
+   "title": {
+    "en": "Flip Bird",
+    "ar": "Flip Bird",
+    "fr": "Flip Bird"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "save-the-galaxy-online-game",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Save the Galaxy",
+    "ar": "Save the Galaxy",
+    "fr": "Save the Galaxy"
+   },
+   "title": {
+    "en": "Save the Galaxy",
+    "ar": "Save the Galaxy",
+    "fr": "Save the Galaxy"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "snake-io-war",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Snake IO War",
+    "ar": "Snake IO War",
+    "fr": "Snake IO War"
+   },
+   "title": {
+    "en": "Snake IO War",
+    "ar": "Snake IO War",
+    "fr": "Snake IO War"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "alien-blocks-online-game",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Alien Blocks",
+    "ar": "Alien Blocks",
+    "fr": "Alien Blocks"
+   },
+   "title": {
+    "en": "Alien Blocks",
+    "ar": "Alien Blocks",
+    "fr": "Alien Blocks"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "magic-circle-online",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Magic Circle Online",
+    "ar": "Magic Circle Online",
+    "fr": "Magic Circle Online"
+   },
+   "title": {
+    "en": "Magic Circle Online",
+    "ar": "Magic Circle Online",
+    "fr": "Magic Circle Online"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "mini-train-io",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Mini Train io",
+    "ar": "Mini Train io",
+    "fr": "Mini Train io"
+   },
+   "title": {
+    "en": "Mini Train io",
+    "ar": "Mini Train io",
+    "fr": "Mini Train io"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "4-games-for-2-player",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "4 Games For 2 Player",
+    "ar": "4 Games For 2 Player",
+    "fr": "4 Games For 2 Player"
+   },
+   "title": {
+    "en": "4 Games For 2 Player",
+    "ar": "4 Games For 2 Player",
+    "fr": "4 Games For 2 Player"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "room-sort-floor-plan",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Room Sort - Floor Plan",
+    "ar": "Room Sort - Floor Plan",
+    "fr": "Room Sort - Floor Plan"
+   },
+   "title": {
+    "en": "Room Sort - Floor Plan",
+    "ar": "Room Sort - Floor Plan",
+    "fr": "Room Sort - Floor Plan"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "santa-runner-online",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Santa Runner Online",
+    "ar": "Santa Runner Online",
+    "fr": "Santa Runner Online"
+   },
+   "title": {
+    "en": "Santa Runner Online",
+    "ar": "Santa Runner Online",
+    "fr": "Santa Runner Online"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "sky-color-online-game",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Sky Color",
+    "ar": "Sky Color",
+    "fr": "Sky Color"
+   },
+   "title": {
+    "en": "Sky Color",
+    "ar": "Sky Color",
+    "fr": "Sky Color"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "pro-obunga-vs-noob-and-hacker",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Pro Obunga vs Noob and Hacker",
+    "ar": "Pro Obunga vs Noob and Hacker",
+    "fr": "Pro Obunga vs Noob and Hacker"
+   },
+   "title": {
+    "en": "Pro Obunga vs Noob and Hacker",
+    "ar": "Pro Obunga vs Noob and Hacker",
+    "fr": "Pro Obunga vs Noob and Hacker"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "fast-finders-io",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Fast Finders IO",
+    "ar": "Fast Finders IO",
+    "fr": "Fast Finders IO"
+   },
+   "title": {
+    "en": "Fast Finders IO",
+    "ar": "Fast Finders IO",
+    "fr": "Fast Finders IO"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "spacer-miner-endless-battle",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Space Miner - Endless Battle",
+    "ar": "Space Miner - Endless Battle",
+    "fr": "Space Miner - Endless Battle"
+   },
+   "title": {
+    "en": "Space Miner - Endless Battle",
+    "ar": "Space Miner - Endless Battle",
+    "fr": "Space Miner - Endless Battle"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "fireboy-and-watergirl-online",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Fireboy and Watergirl Online",
+    "ar": "Fireboy and Watergirl Online",
+    "fr": "Fireboy and Watergirl Online"
+   },
+   "title": {
+    "en": "Fireboy and Watergirl Online",
+    "ar": "Fireboy and Watergirl Online",
+    "fr": "Fireboy and Watergirl Online"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "battle-space",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Battle Space",
+    "ar": "Battle Space",
+    "fr": "Battle Space"
+   },
+   "title": {
+    "en": "Battle Space",
+    "ar": "Battle Space",
+    "fr": "Battle Space"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "sudoku-online",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Sudoku Online",
+    "ar": "Sudoku Online",
+    "fr": "Sudoku Online"
+   },
+   "title": {
+    "en": "Sudoku Online",
+    "ar": "Sudoku Online",
+    "fr": "Sudoku Online"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "escape-tunnle-room",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Escape Tunnel Room",
+    "ar": "Escape Tunnel Room",
+    "fr": "Escape Tunnel Room"
+   },
+   "title": {
+    "en": "Escape Tunnel Room",
+    "ar": "Escape Tunnel Room",
+    "fr": "Escape Tunnel Room"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "sheep-vs-wolf",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Sheep vs Wolf",
+    "ar": "Sheep vs Wolf",
+    "fr": "Sheep vs Wolf"
+   },
+   "title": {
+    "en": "Sheep vs Wolf",
+    "ar": "Sheep vs Wolf",
+    "fr": "Sheep vs Wolf"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "arkanoid-vs-jack",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Arkanoid Vs Jack",
+    "ar": "Arkanoid Vs Jack",
+    "fr": "Arkanoid Vs Jack"
+   },
+   "title": {
+    "en": "Arkanoid Vs Jack",
+    "ar": "Arkanoid Vs Jack",
+    "fr": "Arkanoid Vs Jack"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "snowboard-game-party",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Snowboard Game Party",
+    "ar": "Snowboard Game Party",
+    "fr": "Snowboard Game Party"
+   },
+   "title": {
+    "en": "Snowboard Game Party",
+    "ar": "Snowboard Game Party",
+    "fr": "Snowboard Game Party"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "princess-vs-shark",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Princess vs Shark",
+    "ar": "Princess vs Shark",
+    "fr": "Princess vs Shark"
+   },
+   "title": {
+    "en": "Princess vs Shark",
+    "ar": "Princess vs Shark",
+    "fr": "Princess vs Shark"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "noob-vs-bacon-jumping",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Noob vs Bacon Jumping",
+    "ar": "Noob vs Bacon Jumping",
+    "fr": "Noob vs Bacon Jumping"
+   },
+   "title": {
+    "en": "Noob vs Bacon Jumping",
+    "ar": "Noob vs Bacon Jumping",
+    "fr": "Noob vs Bacon Jumping"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "battle-space-legacy",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Battle Space Legacy",
+    "ar": "Battle Space Legacy",
+    "fr": "Battle Space Legacy"
+   },
+   "title": {
+    "en": "Battle Space Legacy",
+    "ar": "Battle Space Legacy",
+    "fr": "Battle Space Legacy"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "noob-baby-vs-pro-baby",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Noob Baby vs Pro Baby",
+    "ar": "Noob Baby vs Pro Baby",
+    "fr": "Noob Baby vs Pro Baby"
+   },
+   "title": {
+    "en": "Noob Baby vs Pro Baby",
+    "ar": "Noob Baby vs Pro Baby",
+    "fr": "Noob Baby vs Pro Baby"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "tob-vs-kov-2",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Tob vs Kov 2",
+    "ar": "Tob vs Kov 2",
+    "fr": "Tob vs Kov 2"
+   },
+   "title": {
+    "en": "Tob vs Kov 2",
+    "ar": "Tob vs Kov 2",
+    "fr": "Tob vs Kov 2"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "pothole-party",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Pothole Party",
+    "ar": "Pothole Party",
+    "fr": "Pothole Party"
+   },
+   "title": {
+    "en": "Pothole Party",
+    "ar": "Pothole Party",
+    "fr": "Pothole Party"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "hero-vs-traps",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Hero vs Traps",
+    "ar": "Hero vs Traps",
+    "fr": "Hero vs Traps"
+   },
+   "title": {
+    "en": "Hero vs Traps",
+    "ar": "Hero vs Traps",
+    "fr": "Hero vs Traps"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "dinosaurs-vs-asteroids",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Dinosaurs vs Asteroids",
+    "ar": "Dinosaurs vs Asteroids",
+    "fr": "Dinosaurs vs Asteroids"
+   },
+   "title": {
+    "en": "Dinosaurs vs Asteroids",
+    "ar": "Dinosaurs vs Asteroids",
+    "fr": "Dinosaurs vs Asteroids"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "tob-vs-kov",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Tob vs Kov",
+    "ar": "Tob vs Kov",
+    "fr": "Tob vs Kov"
+   },
+   "title": {
+    "en": "Tob vs Kov",
+    "ar": "Tob vs Kov",
+    "fr": "Tob vs Kov"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "stickman-party-electric",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Stickman Party Electric",
+    "ar": "Stickman Party Electric",
+    "fr": "Stickman Party Electric"
+   },
+   "title": {
+    "en": "Stickman Party Electric",
+    "ar": "Stickman Party Electric",
+    "fr": "Stickman Party Electric"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
+   "slug": "ninja-vs-pirate",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Ninja Vs Pirate",
+    "ar": "Ninja Vs Pirate",
+    "fr": "Ninja Vs Pirate"
+   },
+   "title": {
+    "en": "Ninja Vs Pirate",
+    "ar": "Ninja Vs Pirate",
+    "fr": "Ninja Vs Pirate"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
   }
  ]
 }
