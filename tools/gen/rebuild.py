@@ -167,6 +167,7 @@ STEPS = [
     "fix_hdr_mark.py",
     # A tree that lost the theme must not get a build tag: this is the check that
     # would have caught the 20:05 build before it was pushed.
+    "fix_bnav.py",
     "check_theme.py",
     # Two top-level bindings of the same name in one page stop that page's script
     # parsing at all. That is what broke the play wrapper at 21:10 today: the theme
