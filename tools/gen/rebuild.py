@@ -29,7 +29,6 @@ STEPS = [
     "fix_expand.py",
     "fix_fit.py",
     "fix_stage_wide.py",
-    "fix_rotgate.py",
     "bump_tile_names.py",
     "make_tiles.py",
     "fix_tile_versions.py",
