@@ -246,7 +246,7 @@
   /* ============ board rendering ============ */
   var canvas = $('#board'), ctx = canvas.getContext('2d');
   var view = { zoom: 1, panX: 0, panY: 0 };
-  var G = null, paused = false, raf = 0, winTimer = 0;
+  var G = null, paused = false, raf = 0, winTimer = 0, adInFlight = false;
 
   function cellSize(bw, bh) {
     var lv = G.level;
@@ -605,10 +605,19 @@
     );
   }
   var winsSinceAd = 0;
-  /* An ad call must never hold the game hostage: if the SDK does not answer, move on. */
+  /* An ad call must never hold the game hostage: if the SDK does not answer, move on.
+     The SDK pauses the game for an ad and resumes it afterwards; when no player answers the
+     resume never arrives, so the call settling is what clears the pause. */
   function raceAd(p, ms, fallback) {
+    adInFlight = true;
     return Promise.race([p, new Promise(function (res) { setTimeout(function () { res(fallback); }, ms); })])
-      .catch(function () { return fallback; });
+      .catch(function () { return fallback; })
+      .then(function (r) {
+        adInFlight = false;
+        clearTimeout(pauseWatchdog); clearTimeout(pauseCeiling);
+        clearPause();
+        return r;
+      });
   }
   function maybeInterstitial() {
     winsSinceAd++;
@@ -766,8 +775,18 @@
   }
 
   /* ============ lifecycle ============ */
-  GPX.on('pause', function () { paused = true; Sfx.setMuted(true); });
-  GPX.on('resume', function () { paused = false; Sfx.setMuted(!S.sound); requestFrame(); });
+  var pauseWatchdog = 0, pauseCeiling = 0;
+  function clearPause() { paused = false; Sfx.setMuted(!S.sound); requestFrame(); }
+  function holdPause() {
+    paused = true; Sfx.setMuted(true);
+    clearTimeout(pauseWatchdog); clearTimeout(pauseCeiling);
+    /* A pause with no ad behind it that never gets a resume would leave the board deaf for good. */
+    pauseWatchdog = setTimeout(function () { if (!adInFlight) clearPause(); }, 10000);
+    /* Last-resort ceiling, well past any real ad: no pause may outlive this, whatever the SDK does. */
+    pauseCeiling = setTimeout(clearPause, 45000);
+  }
+  GPX.on('pause', holdPause);
+  GPX.on('resume', function () { clearTimeout(pauseWatchdog); clearTimeout(pauseCeiling); clearPause(); });
   document.addEventListener('visibilitychange', function () {
     paused = document.hidden;
     if (!document.hidden) requestFrame();
