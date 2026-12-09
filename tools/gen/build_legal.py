@@ -83,7 +83,10 @@ def build(slug, lang):
     m = re.search(r'<div class="article">.*?</div>\s*(?=<footer)', t, re.S)
     if not m:
         raise SystemExit("%s %s: no article block in the shell" % (slug, lang))
-    t = t[:m.start()] + '<div class="article">\n' + body + '\n</div>\n' + t[m.end():]
+    # the h1 lives inside the article block in the current shell, so replacing the block
+    # takes the heading with it: put it back, in the shell's own heading style
+    t = (t[:m.start()] + '<div class="article">\n<h1 class="b2-ph1 b2-ph1v">' + spec["h1"] + '</h1>\n'
+         + body + '\n</div>\n' + t[m.end():])
 
     out = out_for(lang, slug)
     out.parent.mkdir(parents=True, exist_ok=True)
