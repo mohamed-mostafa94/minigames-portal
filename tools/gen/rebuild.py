@@ -122,6 +122,9 @@ STEPS = [
     "check_language_parity.py",
     # Domino Legend is the same game as Domino Battle in a red skin; it stays out of the list.
     "remove_domino_legend.py",
+    # A catalogue entry is a promise that a page exists. This drops any entry whose
+    # game page is not in the tree, the way Domino Legend had to be removed by hand.
+    "fix_games_itemlist.py",
     # Mahjong Master 2 has no hint button; the publisher's listing promised one.
     "fix_mahjong_hint_claim.py",
     # The shelf and tag builders copy markup that already carries a tile version, so a tile
@@ -158,6 +161,10 @@ STEPS = [
     "check_theme_bindings.py",
     "version_assets.py",
     "check_asset_fingerprints.py",
+    # A link to a page that is not there is a dead end a visitor finds before we do. This
+    # resolves every internal link against the tree; the same script with --live fetches
+    # each one from the edge and belongs to the daily open-check.
+    "check_links.py",
     # Last of all: name the commit in every page. It has to run inside the build, because every
     # page-rewriting step above regenerates the head from the templates, which know nothing about
     # the marker. Cloudflare supplies CF_PAGES_COMMIT_SHA; locally it falls back to HEAD.

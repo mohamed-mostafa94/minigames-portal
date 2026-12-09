@@ -1429,7 +1429,13 @@ def build_404(lang):
     # page it inherits none of the search styling and paints as a bare white field
     out.append('<style>.b2-hd .b2-srch{display:none}</style>')
     out.append("</body></html>\n")
-    write_out(path, "".join(out))
+    # the 404 is served as 404.html, not as a /404 route, so its canonical, its hreflang set and
+    # the language switch in its header pointed at three URLs that do not exist. A visitor could
+    # click the language link and land on another 404.
+    page = "".join(out)
+    for pre in ("/fr", "/ar", ""):
+        page = page.replace("boxgames.online%s/404\"" % pre, "boxgames.online%s/404.html\"" % pre)
+    write_out(path, page)
 
 
 def build_game(lang, g):
