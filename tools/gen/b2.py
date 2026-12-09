@@ -56,6 +56,8 @@ CATS = ("action", "arcade", "puzzle", "sports", "racing", "shooting", "strategy"
 COUNTS = dict(COUNTS)
 for _c in CATS:
     COUNTS[_c] = sum(1 for g in GAMES if g["cat"] == _c)
+# A related-games row labels the game it shows, never the page it sits on.
+CAT_OF = {g["slug"]: g["cat"] for g in GAMES}
 # two-player is a section built from the flag, not a primary category: a game keeps
 # its own category and still appears here when it genuinely plays two on one device.
 COUNTS["two-player"] = sum(1 for g in GAMES if g.get("tp"))
@@ -293,7 +295,7 @@ GTAG_DEFERRED = ('<script>(function(){function l(){var s=document.createElement(
                  'document.head.appendChild(s);}'
                  'if(document.readyState==="complete"){setTimeout(l,0);}'
                  'else{window.addEventListener("load",l,{once:true});}})();</script>')
-EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 236px}\n"
+EXTRA_CSS = ("\n.b2-c{content-visibility:visible}\n"
              ".b2-intro{margin:0 12px 14px;max-width:76ch;color:#c3bee0;font-size:14.5px;line-height:1.6}\n"
              # the intro lives inside the tile grid so the first tiles are above the fold at 390
              ".b2-g>.b2-intro,.b2-g>.b2-sub{grid-column:1/-1;order:-3;margin:2px 0 8px;max-width:76ch;padding:0 2px}\n"
@@ -348,6 +350,13 @@ EXTRA_CSS += (".b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;fo
 EXTRA_CSS += ("@media (max-width:759px){"
               ".b2-chips[data-more=\"1\"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 34px),rgba(0,0,0,0) 100%)}"
               "[dir=rtl] .b2-chips[data-more=\"1\"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 34px),rgba(0,0,0,0) 100%)}}")
+# The computer-only mark, one badge, same shape as the tile's. Arabic says كمبيوتر, the other
+# two say PC. It sits in the corner of the artwork and never over the game's logo.
+EXTRA_CSS += (".icard{position:relative}"
+              ".icard.kb:before{content:'PC';position:absolute;top:4px;left:4px;z-index:3;"
+              "font:700 9px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
+              "border-radius:3px;padding:3px 4px;pointer-events:none}"
+              "html[lang='ar'] .icard.kb:before{content:'كمبيوتر';letter-spacing:0;padding:3px 5px}")
 # How long the list is, under the tiles, updated by the loader as more arrive.
 EXTRA_CSS += (".b2-shown{margin:16px 12px 0;font-size:12.5px;color:var(--mut);text-align:center}"
               ".b2-shown b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}")
@@ -366,7 +375,7 @@ EXTRA_CSS += ("body.bg1{background:radial-gradient(130% 90% at 50% -12%,rgba(198
 EXTRA_CSS += (".b2-c.kb .b2-art:before{content:'PC';position:absolute;top:6px;left:6px;z-index:3;"
               "font:700 9.5px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
               "border-radius:3px;padding:3px 4px;pointer-events:none}"
-              "html[lang='ar'] .b2-c.kb .b2-art:before{content:'حاسب'}"
+              "html[lang='ar'] .b2-c.kb .b2-art:before{content:'كمبيوتر';letter-spacing:0;padding:3px 5px}"
               "@media (max-width:820px){body:has(#rnd) .b2-g .b2-c.kb{display:none !important}}")
 # On a phone a keyboard-only game does not appear on the home page at all; it lives in the
 # computer games section, which is the only home for it there. Desktop is unchanged.
@@ -1210,12 +1219,13 @@ def build_search(lang):
     tiles = []
     for g in ORDER:
         nm = g["name"][lang]
-        tiles.append('<a class="icard" data-name="%s" href="%sgame/%s/">'
+        tiles.append('<a class="icard%s" data-name="%s" href="%sgame/%s/">'
                      '<img src="/assets/icons/%s-120.v2.webp" srcset="/assets/icons/%s-120.v2.webp 120w, '
                      '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="%s" '
                      'width="120" height="120" loading="lazy" decoding="async"><span class="nm">%s</span></a>'
-                     % (attr(nm.lower()), LANG_PREFIX[lang] + "/", g["slug"], g["slug"], g["slug"], g["slug"], attr(nm), esc(nm)))
-    index = [[g["slug"], g["name"][lang]] for g in ORDER]
+                     % (" kb" if g["slug"] in KB else "", attr(nm.lower()), LANG_PREFIX[lang] + "/",
+                        g["slug"], g["slug"], g["slug"], g["slug"], attr(nm), esc(nm)))
+    index = [[g["slug"], g["name"][lang], 1 if g["slug"] in KB else 0] for g in ORDER]
     idx_path = ROOT / "assets" / "data" / ("search-%s.json" % lang)
     idx_path.parent.mkdir(parents=True, exist_ok=True)
     idx_path.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -1245,7 +1255,7 @@ SEARCH_JS = ("<script>(function(){"
              "var q=document.getElementById('q'),res=document.getElementById('res'),"
              "none=document.getElementById('none'),data=null,busy=false,"
              "idx='%(idx)s';"
-             "function card(it){var a=document.createElement('a');a.className='icard';"
+             "function card(it){var a=document.createElement('a');a.className='icard'+(it[2]?' kb':'');"
              "a.setAttribute('data-name',it[1].toLowerCase());a.href='%(gp)s'+it[0]+'/';"
              "var im=document.createElement('img');"
              "im.src='/assets/icons/'+it[0]+'-120.v2.webp';"
@@ -1430,7 +1440,9 @@ def build_game(lang, g):
                % (t["next"], cat_href, t["moreof"], LABEL[cat][lang]))
     out.append('<div class="b2-nx">%s</div>' % "".join(
         '<a href="%sgame/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/%s-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
-        '<span><b>%s</b><i>%s</i></span></a>' % (LANG_PREFIX[lang] + "/", x["slug"], x["slug"], esc(x["name"][lang]), LABEL[cat][lang])
+        '<span><b>%s</b>%s</span></a>'
+        % (LANG_PREFIX[lang] + "/", x["slug"], x["slug"], esc(x["name"][lang]),
+           ('<i>%s</i>' % LABEL[CAT_OF[x["slug"]]][lang]) if CAT_OF.get(x["slug"]) in LABEL else "")
         for x in same))
     out.append(article)
     out.append(footer)
