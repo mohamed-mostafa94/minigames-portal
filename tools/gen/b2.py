@@ -339,7 +339,9 @@ EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100
 # next shelf's heading starts on a fresh row. On phones the grid becomes a wrapping flex row
 # so every line fills: three cards stay three across, and a shorter line spreads its cards to
 # fill the width. Capped at half width so a lone trailing card never becomes a banner.
+EXTRA_CSS += ".b2-g .b2-br{display:none}"
 EXTRA_CSS += ("@media (max-width:759px){.b2-g{display:flex;flex-wrap:wrap;gap:8px}"
+              ".b2-g>.b2-br{display:block;flex:1 1 100%;height:0;margin:0;padding:0}"
               ".b2-g>.b2-c{flex:1 1 calc(33.333% - 6px);max-width:calc(50% - 4px);min-width:0}"
               ".b2-g>.b2-grph,.b2-g>.b2-intro,.b2-g>.b2-sub{flex:1 1 100%;max-width:none}}")
 EXTRA_CSS += (".b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--txt)}.b2-g .b2-grph a{color:inherit;text-decoration:none}.b2-g .b2-catstart{grid-column-start:1}")
@@ -833,7 +835,20 @@ def build_home(lang):
     # tiles is a full-width row break, and it left eight empty slots across the top of a desktop row.
     seq = [card(g, lang, eager=True) for g in front]
     if row:
-        lead = rest[:max(0, 10 - len(front))]
+        # The front shelf fills one row of ten on a desktop and three rows of three on a phone,
+        # because a keyboard game is hidden there. Ten cards with one keyboard game gives nine on
+        # a phone: three full rows. Ten with two gives eight, and the empty cell that left read as
+        # a broken tile. So at most one keyboard game is allowed into the front row.
+        want = max(0, 10 - len(front))
+        lead, seen_kb = [], any(g["slug"] in KB for g in front)
+        for g in rest:
+            if len(lead) >= want:
+                break
+            if g["slug"] in KB:
+                if seen_kb:
+                    continue
+                seen_kb = True
+            lead.append(g)
         seq += [card(g, lang) for g in lead]
         seq.append('<h2 class="b2-grph"><a href="%s">%s</a></h2>' % (tag_href(lang), TAG_LABEL[lang]))
         seq += [card(g, lang) for g in row]
@@ -842,6 +857,10 @@ def build_home(lang):
         rest_cards = [card(g, lang) for g in rest[len(lead):]]
         if rest_cards:
             rest_cards[0] = rest_cards[0].replace('class="b2-c', 'class="b2-c b2-catstart', 1)
+            # On a phone the grid is a wrapping flex row, where grid-column-start does nothing,
+            # so the catalogue would run on beside the boxing shelf. The marker breaks the line
+            # there, and does nothing at all at desktop widths.
+            seq.append('<i class="b2-br" aria-hidden="true"></i>')
         seq += rest_cards
     else:
         seq += [card(g, lang) for g in rest]
