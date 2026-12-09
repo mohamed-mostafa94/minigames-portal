@@ -4,8 +4,8 @@
 <script>try{var bgT=localStorage.getItem('bg_theme');if(bgT!=='light'&&bgT!=='dark'){bgT=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>
 
 <meta charset="utf-8">
-<meta name="build" content="8122a3f3d521">
-<meta name="deploy-commit" content="111778211e39">
+<meta name="build" content="694a1f7bc2b9">
+<meta name="deploy-commit" content="d7328912e058">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Online Computer Games - Play Free in Your Browser | Box Games</title>
 <meta name="description" content="Online computer games that open in a browser tab: shooters flown with the arrow keys, a survival game aimed with the mouse, and a war simulator where you place your units and press play. No download, no account, keyboard and mouse only.">
@@ -333,26 +333,6 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 </nav>
 </div>
 <script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0");var w=e.parentNode;if(w&&w.className==="b2-chipwrap")w.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();(function(){var h=0,p=location.pathname;for(var i=0;i<p.length;i++)h=(h*31+p.charCodeAt(i))|0;document.body.className+=" bg"+(((h%4)+4)%4+1)})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("srcset");i.removeAttribute("sizes");i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>
-<div class="dw-scrim" id="dwScrim" hidden></div><aside class="dw" id="navDrawer" role="dialog" aria-modal="true" aria-label="Categories" hidden><div class="dw-h"><span>Categories</span><button class="dw-x" type="button" aria-label="Close">&times;</button></div><nav class="dw-list"><a href="/category/action/">Action<span>23</span></a><a href="/category/arcade/">Arcade<span>180</span></a><a href="/category/puzzle/">Puzzle<span>187</span></a><a href="/category/sports/">Sports<span>19</span></a><a href="/category/racing/">Racing<span>9</span></a><a href="/category/shooting/">Shooting<span>20</span></a><a href="/category/strategy/">Strategy<span>10</span></a><a href="/category/two-player/">Two player<span>11</span></a><a class="dw-own" href="/from-box-games/">From Box Games</a></nav><div class="dw-lgs"><a class="on" href="/computer-games/" hreflang="en">EN</a><a  href="/ar/computer-games/" hreflang="ar">ع</a><a  href="/fr/computer-games/" hreflang="fr">FR</a></div></aside><script id="dwJs">(function(){
-var b=document.getElementById('menuBtn'),d=document.getElementById('navDrawer'),s=document.getElementById('dwScrim');
-if(!b||!d||!s) return;
-var last=null;
-function open(){last=document.activeElement;s.hidden=false;d.hidden=false;requestAnimationFrame(function(){s.classList.add('on');d.classList.add('open');});b.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';var f=d.querySelector('a,button');if(f)f.focus();}
-function close(){s.classList.remove('on');d.classList.remove('open');b.setAttribute('aria-expanded','false');document.body.style.overflow='';setTimeout(function(){s.hidden=true;d.hidden=true;},220);if(last&&last.focus)last.focus();}
-b.addEventListener('click',function(){d.classList.contains('open')?close():open();});
-s.addEventListener('click',close);
-d.querySelector('.dw-x').addEventListener('click',close);
-d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){close();});});
-document.addEventListener('keydown',function(e){
- if(e.key==='Escape'&&d.classList.contains('open')){e.preventDefault();close();}
- if(e.key==='Tab'&&d.classList.contains('open')){
-  var f=d.querySelectorAll('a,button'),first=f[0],lastEl=f[f.length-1];
-  if(e.shiftKey&&document.activeElement===first){e.preventDefault();lastEl.focus();}
-  else if(!e.shiftKey&&document.activeElement===lastEl){e.preventDefault();first.focus();}
- }
-});
-})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Arcade", "url": "https://boxgames.online/category/arcade/", "inLanguage": "en", "isPartOf": {"@id": "https://boxgames.online/#website"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Box Games", "item": "https://boxgames.online/"}, {"@type": "ListItem", "position": 2, "name": "Arcade"}]}}</script>
 <style id="hdr-fit">
 .dw-lgs{display:flex;gap:8px;padding:12px 16px 4px;border-top:1px solid var(--line);margin-top:8px}
 .dw-lgs a{flex:1;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:700;color:var(--mut);text-decoration:none}
@@ -372,6 +352,26 @@ document.addEventListener('keydown',function(e){
  .b2-lgs{gap:2px}
  .b2-lg{min-width:24px;padding:0 4px;font-size:10px;height:28px}
 }
-</style></body>
+</style><div class="dw-scrim" id="dwScrim" hidden></div><aside class="dw" id="navDrawer" role="dialog" aria-modal="true" aria-label="Categories" hidden><div class="dw-h"><span>Categories</span><button class="dw-x" type="button" aria-label="Close">&times;</button></div><nav class="dw-list"><a href="/category/action/">Action<span>23</span></a><a href="/category/arcade/">Arcade<span>180</span></a><a href="/category/puzzle/">Puzzle<span>187</span></a><a href="/category/sports/">Sports<span>19</span></a><a href="/category/racing/">Racing<span>9</span></a><a href="/category/shooting/">Shooting<span>20</span></a><a href="/category/strategy/">Strategy<span>10</span></a><a href="/category/two-player/">Two player<span>11</span></a><a class="dw-own" href="/from-box-games/">From Box Games</a></nav><div class="dw-lgs"><a class="on" href="/computer-games/" hreflang="en">EN</a><a  href="/ar/computer-games/" hreflang="ar">ع</a><a  href="/fr/computer-games/" hreflang="fr">FR</a></div></aside><script id="dwJs">(function(){
+var b=document.getElementById('menuBtn'),d=document.getElementById('navDrawer'),s=document.getElementById('dwScrim');
+if(!b||!d||!s) return;
+var last=null;
+function open(){last=document.activeElement;s.hidden=false;d.hidden=false;requestAnimationFrame(function(){s.classList.add('on');d.classList.add('open');});b.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';var f=d.querySelector('a,button');if(f)f.focus();}
+function close(){s.classList.remove('on');d.classList.remove('open');b.setAttribute('aria-expanded','false');document.body.style.overflow='';setTimeout(function(){s.hidden=true;d.hidden=true;},220);if(last&&last.focus)last.focus();}
+b.addEventListener('click',function(){d.classList.contains('open')?close():open();});
+s.addEventListener('click',close);
+d.querySelector('.dw-x').addEventListener('click',close);
+d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){close();});});
+document.addEventListener('keydown',function(e){
+ if(e.key==='Escape'&&d.classList.contains('open')){e.preventDefault();close();}
+ if(e.key==='Tab'&&d.classList.contains('open')){
+  var f=d.querySelectorAll('a,button'),first=f[0],lastEl=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();lastEl.focus();}
+  else if(!e.shiftKey&&document.activeElement===lastEl){e.preventDefault();first.focus();}
+ }
+});
+})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Arcade", "url": "https://boxgames.online/category/arcade/", "inLanguage": "en", "isPartOf": {"@id": "https://boxgames.online/#website"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Box Games", "item": "https://boxgames.online/"}, {"@type": "ListItem", "position": 2, "name": "Arcade"}]}}</script>
+</body>
 </html>
 </div></div>

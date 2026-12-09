@@ -40,13 +40,26 @@ STYLE = """<style id="hdr-fit">
 </style>"""
 
 
+PLACEHOLDER = {"ar": ("Search games", "ابحث عن لعبة"),
+               "fr": ("Search games", "Rechercher un jeu")}
+
+
+def localise(s, lang):
+    """The game bar carried the English placeholder onto the Arabic and French pages."""
+    if lang not in PLACEHOLDER:
+        return s
+    en, loc = PLACEHOLDER[lang]
+    return s.replace('placeholder="%s"' % en, 'placeholder="%s"' % loc).replace(
+        'aria-label="%s"' % en, 'aria-label="%s"' % loc)
+
+
 def main():
     n = drawer = 0
     for p in sorted(ROOT.rglob('*.html')):
         if 'tools/' in str(p.relative_to(ROOT)):
             continue
         s = p.read_text(encoding='utf-8')
-        m = re.search(r'<span class="b2-lgs">(.*?)</span>', s, re.S)
+        m = re.search(r'<span class="b2-lgs[^"]*">(.*?)</span>', s, re.S)
         if not m:
             continue
         if '<div class="dw-lgs">' not in s and 'id="navDrawer"' in s:
@@ -56,6 +69,8 @@ def main():
             if k:
                 s = s.replace('<span class="b2-lgs">', '<span class="b2-lgs b2-lgs-dw">', 1)
             drawer += 1
+        lang = 'ar' if str(p.relative_to(ROOT)).startswith('ar/') else ('fr' if str(p.relative_to(ROOT)).startswith('fr/') else 'en')
+        s = localise(s, lang)
         if MARK in s:
             s = re.sub(r'<style id="hdr-fit">.*?</style>', STYLE, s, count=1, flags=re.S)
         else:
