@@ -1,0 +1,146 @@
+[
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "What ends a run?",
+  "new": "Filling the grid. The publisher states that if the grid fills up the game is over, and nothing else ends a run, so a bad placement costs you space rather than the game.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "How do I clear a row or a column?",
+  "new": "By filling it. A line clears when every cell in it is occupied, and the publisher lists clearing rows and columns as the way you score. A line that is only half full gives nothing and keeps the space it holds.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "Why does nothing move on its own?",
+  "new": "Because there is no clock and no piece falls. The board only changes when you drag a piece into it, so the pressure comes from the space you have already spent, not from time.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "Which shapes arrive, and what does that mean for space?",
+  "new": "Small ones: two squares, three in a line, an L, and a square of four. The publisher's tip is to leave room for the big blocks, which comes to the same thing as keeping a flat line free for a long bar.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "Where should the first pieces go?",
+  "new": "Against the edges. A piece set against a wall has one side that can never be boxed in, and it is the middle columns that fill first and that trap a long bar with nowhere to lie.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "en",
+  "kind": "faq_del",
+  "old": "Does it work on a phone?",
+  "new": "",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "ما الذي ينهي الجولة؟",
+  "new": "امتلاء الشبكة. تقول صفحة الناشر إن اللعبة تنتهي إذا امتلأت الشبكة، ولا شيء غير ذلك ينهيها، فالوضعية السيئة تكلفك مساحة لا الجولة.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "كيف أمسح صفاً أو عموداً؟",
+  "new": "بملئه. يمسح الخط حين تشغل كل خلاياه، والناشر يعدّ مسح الصفوف والأعمدة طريقة التسجيل. والخط المملوء نصفه لا يمنح شيئاً ويحتفظ بالمساحة التي يشغلها.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "لماذا لا يتحرك شيء من تلقاء نفسه؟",
+  "new": "لأن لا ساعة ولا قطعة تسقط. اللوح لا يتغير إلا حين تسحب قطعة إليه، فالضغط يأتي من المساحة التي أنفقتها لا من الوقت.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "أي أشكال تأتي، وماذا يعني ذلك للمساحة؟",
+  "new": "أشكال صغيرة: مربعان، وثلاثة في خط، وشكل L، ومربع من أربع خلايا. ونصيحة الناشر أن تترك مكاناً للقطع الكبيرة، وهي نفسها إبقاء خط مسطح فارغ لقطعة طويلة.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "أين توضع القطع الأولى؟",
+  "new": "على الحواف. القطعة الملتصقة بالحائط لها جهة لا تُحاصَر أبداً، وأعمدة الوسط هي التي تمتلئ أولاً والتي تحبس القطعة الطويلة بلا موضع.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "ar",
+  "kind": "faq_del",
+  "old": "هل تعمل على الهاتف؟",
+  "new": "",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Qu'est-ce qui met fin à une partie ?",
+  "new": "Le remplissage de la grille. L'éditeur précise que la partie est terminée si la grille se remplit, et rien d'autre ne l'arrête : un mauvais placement coûte de l'espace, pas la partie.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Comment effacer une ligne ou une colonne ?",
+  "new": "En la remplissant. Une ligne s'efface quand toutes ses cases sont occupées, et l'éditeur présente l'effacement des lignes et des colonnes comme la façon de marquer. Une ligne à moitié pleine ne rapporte rien et garde la place qu'elle occupe.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Pourquoi rien ne bouge tout seul ?",
+  "new": "Parce qu'il n'y a ni chrono ni pièce qui tombe. Le plateau ne change que lorsque vous y faites glisser une pièce : la pression vient de l'espace déjà dépensé, pas du temps.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Quelles formes arrivent, et qu'est-ce que cela change pour la place ?",
+  "new": "De petites formes : deux carrés, trois en ligne, un L et un carré de quatre cases. L'éditeur conseille de laisser de la place aux grosses pièces, ce qui revient à garder une ligne plate libre pour une longue barre.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Où placer les premières pièces ?",
+  "new": "Contre les bords. Une pièce posée contre un mur a un côté qui ne peut jamais être enfermé, et ce sont les colonnes du milieu qui se remplissent d'abord et qui piègent une longue barre sans place.",
+  "block": "faq"
+ },
+ {
+  "slug": "10x10-block-puzzle-classic",
+  "lang": "fr",
+  "kind": "faq_del",
+  "old": "Est-ce que ça marche sur téléphone ?",
+  "new": "",
+  "block": "faq"
+ }
+]

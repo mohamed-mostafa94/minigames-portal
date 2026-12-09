@@ -1,0 +1,290 @@
+[
+ {
+  "slug": "bouncy-dunk",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "What do the coins buy?",
+  "new": "Ball styles. The publisher lists coins earned from a streak as the way you unlock new ball styles and the harder stages that come with them, so the reward is a different look plus more to survive.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "Why does the ball bounce off the rim instead of dropping in?",
+  "new": "Because the physics are deliberately bouncy, as the name says. A shot that meets the rim keeps travelling, so the publisher's advice is to predict the arc of the shot rather than aim at the hoop.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "Does the game get faster?",
+  "new": "Yes. The publisher says the tempo rises as you go, and the green bar is the thing that shortens. The hoop stays where it is, so what changes is the time you get between shots.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "How long does one run last?",
+  "new": "Under a minute. The green bar is the only clock in the game and it empties quickly, and the publisher pitches the game as a short break or a long high-score session.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "ماذا تشتري العملات؟",
+  "new": "أنماط الكرة. تذكر صفحة الناشر أن العملات التي تكسبها من السلسلة هي طريقك إلى أنماط كرة جديدة وإلى المراحل الأصعب التي تأتي معها، فالمكافأة شكل مختلف ووقت أطول تصمد فيه.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "لماذا ترتد الكرة عن الحلقة بدل أن تدخل؟",
+  "new": "لأن الفيزياء مرنة عن قصد كما يقول الاسم. الطلقة التي تلقى الحلقة تستمر في الحركة، ولذلك ينصح الناشر بتوقّع قوس الطلقة لا بالتسديد نحو الحلقة.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "هل تصير اللعبة أسرع؟",
+  "new": "نعم. تقول صفحة الناشر إن الإيقاع يتصاعد كلما تقدمت، والشريط الأخضر هو ما يقصر. الحلقة تبقى في مكانها، فالذي يتغير هو الوقت المتاح بين طلقة وأخرى.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "كم تدوم الجولة الواحدة؟",
+  "new": "أقل من دقيقة. الشريط الأخضر هو الساعة الوحيدة في اللعبة ويفرغ سريعاً، والناشر يقدم اللعبة كاستراحة قصيرة أو كجلسة مطاردة لأعلى نتيجة.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "À quoi servent les pièces ?",
+  "new": "Aux styles de balle. L'éditeur indique que les pièces gagnées grâce à une série servent à débloquer de nouveaux styles de balle et les niveaux plus durs qui vont avec : la récompense est un autre look et un peu plus de temps avant de perdre.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Pourquoi la balle rebondit-elle sur l'anneau au lieu d'entrer ?",
+  "new": "Parce que la physique est volontairement rebondissante, comme le nom l'annonce. Un tir qui touche l'anneau continue sa course, et l'éditeur conseille donc d'anticiper la trajectoire plutôt que de viser le panier.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Le jeu accélère-t-il ?",
+  "new": "Oui. L'éditeur indique que le rythme monte au fil de la partie, et c'est la barre verte qui raccourcit. L'anneau ne bouge pas : ce qui change est le temps dont vous disposez entre deux tirs.",
+  "block": "faq"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Combien de temps dure une partie ?",
+  "new": "Moins d'une minute. La barre verte est le seul chrono du jeu et elle se vide vite ; l'éditeur présente le jeu comme une pause courte ou une longue chasse au meilleur score.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "How do I capture a piece?",
+  "new": "By jumping it. A capture is a diagonal jump over an enemy piece into the empty square beyond, and the publisher gives clearing the enemy pieces off the board as the way to win.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "How do I win?",
+  "new": "By clearing the board of enemy pieces. The publisher states the win that way rather than as a count of moves or a score, so the game ends when the other side has nothing left to move.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "Does the game show where I can move?",
+  "new": "Yes. Tapping or clicking a piece brings up its legal destinations and you choose one; you are not expected to work the diagonals out in your head before touching the board.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "What does the computer play like?",
+  "new": "It plays at three levels, Easy, Medium and Hard. The board and the rules do not change between them, so the difference is how well it answers what you do.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "كيف آسر قطعة؟",
+  "new": "بالقفز فوقها. الأسر قفزة قطرية فوق قطعة الخصم إلى المربع الفارغ الذي يليها، وصفحة الناشر تجعل إخلاء اللوح من قطع الخصم هو طريق الفوز.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "كيف أفوز؟",
+  "new": "بإخلاء اللوح من قطع الخصم. الناشر يذكر الفوز بهذه الصيغة لا بعدد نقلات ولا بنقاط، فتنتهي الجولة حين لا يبقى للطرف الآخر ما يحركه.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "هل تُظهر اللعبة أين يمكنني التحرك؟",
+  "new": "نعم. لمس القطعة أو النقر عليها يُظهر وجهاتها المسموحة ثم تختار واحدة، ولست مطالباً بحساب الأقطار في رأسك قبل أن تلمس اللوح.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "كيف يلعب الحاسوب؟",
+  "new": "يلعب على ثلاثة مستويات: سهل ومتوسط وصعب. واللوح والقواعد لا تتغير بينها، فالفرق في جودة ردّه على ما تفعله.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Comment capturer une pièce ?",
+  "new": "En sautant par-dessus. Une capture est un saut diagonal au-dessus d'une pièce adverse vers la case vide qui suit, et l'éditeur donne l'élimination des pièces adverses comme la façon de gagner.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Comment gagne-t-on ?",
+  "new": "En vidant le plateau des pièces adverses. L'éditeur formule la victoire ainsi, et non en nombre de coups ou en points : la partie se termine quand l'autre camp n'a plus rien à déplacer.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Le jeu montre-t-il où je peux aller ?",
+  "new": "Oui. Un clic ou un toucher sur une pièce fait apparaître ses destinations légales, puis vous en choisissez une ; vous n'avez pas à calculer les diagonales de tête avant de toucher le plateau.",
+  "block": "faq"
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Comment joue l'ordinateur ?",
+  "new": "À trois niveaux : facile, moyen et difficile. Le plateau et les règles ne changent pas entre eux, seule change la qualité de sa réponse à ce que vous faites.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "How do I shoot?",
+  "new": "Aim with the mouse or a finger and release to fire. The publisher's hint is to keep the aim steady, because a rushed release sends the ball off line and the ball is what does the damage.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "Do the blocks fall?",
+  "new": "Yes, and not on a fixed schedule. The publisher describes the blocks as falling unpredictably, which is why reading the pattern matters more than reacting to each one.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "What makes a level harder?",
+  "new": "Speed. The publisher says the blocks speed up as you advance, so the same aim that worked on an early level arrives late on a later one.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "en",
+  "kind": "faq_add",
+  "old": "When did Breakit come out?",
+  "new": "The publisher lists 10 March 2025 for the release and 27 May 2026 for the last update, and names GDevelop as the engine it was built in.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "كيف أطلق؟",
+  "new": "تصوّب بالفأرة أو بإصبعك وتفلت لتطلق. ونصيحة الناشر أن تُبقي التصويب ثابتاً، لأن الإفلات المتعجل يخرج الكرة عن الخط، والكرة هي التي تُحدث الأثر.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "هل تسقط المكعبات؟",
+  "new": "نعم، وليس بوتيرة ثابتة. تصف صفحة الناشر المكعبات بأنها تسقط بلا نمط متوقع، ولهذا تكون قراءة النمط أهم من الاستجابة لكل مكعب على حدة.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "ما الذي يجعل المستوى أصعب؟",
+  "new": "السرعة. تقول صفحة الناشر إن المكعبات تتسارع كلما تقدمت، فالتصويب نفسه الذي نفع في مستوى مبكر يصل متأخراً في مستوى لاحق.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "ar",
+  "kind": "faq_add",
+  "old": "متى صدر Breakit؟",
+  "new": "تذكر صفحة الناشر 10 مارس 2025 تاريخاً للإصدار و27 مايو 2026 لآخر تحديث، وتسمي GDevelop محرك البناء.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Comment tirer ?",
+  "new": "Visez à la souris ou au doigt puis relâchez pour tirer. L'éditeur conseille de garder la visée stable, car un relâchement précipité envoie la balle hors de l'axe, et c'est la balle qui fait le travail.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Les blocs tombent-ils ?",
+  "new": "Oui, et pas à un rythme fixe. L'éditeur décrit des blocs qui tombent de façon imprévisible, ce qui rend la lecture du motif plus utile que la réaction bloc par bloc.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Qu'est-ce qui rend un niveau plus dur ?",
+  "new": "La vitesse. L'éditeur indique que les blocs accélèrent à mesure que vous avancez : la même visée qui marchait au début arrive trop tard plus loin.",
+  "block": "faq"
+ },
+ {
+  "slug": "breakit",
+  "lang": "fr",
+  "kind": "faq_add",
+  "old": "Quand Breakit est-il sorti ?",
+  "new": "L'éditeur donne le 10 mars 2025 pour la sortie et le 27 mai 2026 pour la dernière mise à jour, et nomme GDevelop comme moteur.",
+  "block": "faq"
+ }
+]

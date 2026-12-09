@@ -9,13 +9,6 @@
  {
   "slug": "10x10-block-puzzle-classic",
   "lang": "en",
-  "kind": "answer",
-  "old": "Does it work on a phone?",
-  "new": "Yes. The board is drawn tall and narrow so it fits a phone in portrait, and the publisher lists it for desktop and mobile."
- },
- {
-  "slug": "10x10-block-puzzle-classic",
-  "lang": "en",
   "kind": "delete",
   "old": "The same drag works with a mouse on a desktop.",
   "new": ""

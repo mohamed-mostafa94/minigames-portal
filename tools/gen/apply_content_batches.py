@@ -6,6 +6,10 @@ The batches live in tools/gen/batches/*.json as rows of {slug, lang, kind, old, 
   delete  - the old sentence is removed
   answer  - the old text is a FAQ question: the ANSWER that follows it is replaced, both in the
             visible <details> block and in the JSON-LD acceptedAnswer, and the question is untouched
+  faq_add - old is a new question, new is its answer: the entry is appended to that page's FAQ and
+            to the FAQPage JSON-LD in the same pass, so the two cannot drift apart
+  faq_del - old is a question: its <details> block and its JSON-LD entry both go, so the page does
+            not keep an answer under a heading that is gone
 
 Nothing is rewritten beyond the exact strings in the batch. A row whose old text is already gone
 and whose new text is present counts as applied, so the script is safe to run on every build.
@@ -45,7 +49,7 @@ MANIFEST = [
     "inventory_1.json",
     "inventory_2.json",
     "openings.json",
-] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json", "32_own_build_copy_fixes.json", "34_relive_remaining_six.json", "35_mad_racing_hill_climb_ar.json", "36_arabic_junk_and_short.json", "37_ar_junk_collapse.json"]
+] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json", "32_own_build_copy_fixes.json", "34_relive_remaining_six.json", "35_mad_racing_hill_climb_ar.json", "36_arabic_junk_and_short.json", "37_ar_junk_collapse.json", "38_faq_batch1.json", "39_faq_batch2.json"]
 
 
 def rows():
@@ -230,6 +234,54 @@ def apply_spanning(s, old, new):
     return s[:region_start] + block + s[region_end:], 1
 
 
+FAQ_LD = ('{"@type":"Question","name":"%s","acceptedAnswer":{"@type":"Answer","text":"%s"}}')
+
+
+def faq_visible(s, q):
+    return "<summary>%s</summary>" % esc_html(q) in s or "<summary>%s</summary>" % q in s
+
+
+def faq_add(s, q, a):
+    """Append one FAQ entry to the visible list and to the FAQPage JSON-LD."""
+    if faq_visible(s, q):
+        return s, 1                      # already there: a rebuild must not add it twice
+    i = s.find('<div class="faq"')
+    if i < 0:
+        return s, 0
+    j = s.find("</div>", i)
+    if j < 0:
+        return s, 0
+    block = ('\n  <details>\n    <summary>%s</summary>\n    <p>%s</p>\n  </details>'
+             % (esc_html(q), esc_html(a)))
+    s = s[:j].rstrip("\n") + block + "\n" + s[j:]
+    entry = FAQ_LD % (esc_json(q), esc_json(a))
+    m = re.search(r'"mainEntity":\[(.*?)\]\}', s, re.S)
+    if m:
+        inner = m.group(1)
+        if '"name":"%s"' % esc_json(q) not in inner:
+            add = (entry if not inner.strip() else "," + entry)
+            s = s[:m.end(1)] + add + s[m.end(1):]
+    return s, 1
+
+
+def faq_del(s, q):
+    """Remove one FAQ entry: the visible block and its JSON-LD question."""
+    n = 0
+    for qv in variants(q):
+        pat = r'[ \t]*<details>\s*<summary>%s</summary>.*?</details>[ \t]*\n?' % re.escape(qv)
+        s, k = re.subn(pat, "", s, count=1, flags=re.S)
+        if k:
+            n += k
+            break
+    for qv in variants(q):
+        pat = r',?\{"@type":"Question","name":"%s","acceptedAnswer":\{"@type":"Answer","text":"[^"]*"\}\}' % re.escape(esc_json(q) if qv == q else qv)
+        s, k = re.subn(pat, "", s, count=1)
+        n += k
+        if k:
+            break
+    return s, n
+
+
 def apply_question(s, old, new):
     """A FAQ question that lives in the structured data: the question itself changes."""
     n = 0
@@ -367,6 +419,12 @@ def main():
         if r["kind"] == "answer":
             s, n = apply_answer(s, r["old"], r["new"])
             ok = r["new"] in s
+        elif r["kind"] == "faq_add":
+            s, n = faq_add(s, r["old"], r["new"])
+            ok = faq_visible(s, r["old"])
+        elif r["kind"] == "faq_del":
+            s, n = faq_del(s, r["old"])
+            ok = not faq_visible(s, r["old"])
         elif r["kind"] == "question":
             s, n = apply_question(s, r["old"], r["new"])
             ok = r["new"] in s and r["old"] not in s

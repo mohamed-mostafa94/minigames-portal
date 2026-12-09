@@ -79,7 +79,7 @@ mini-springs	keyboard	desktop	computer	landscape
 stickman-simulator-final-battle	finger,mouse	mobile,tablet,desktop	phone	landscape	
 parmesan-partisan	mouse,finger	mobile,tablet,desktop	phone	landscape	
 boost-balloon	keyboard,finger	mobile,tablet,desktop	phone	landscape	a pointer press on the balloon changed its state and the score, one button held; the game's own page says tap and hold on a phone; observed in a desktop-UA browser with a mouse, not on a phone
-strike-galaxy-attack	mouse,finger	mobile,tablet,desktop	phone	portrait	
+strike-galaxy-attack	keyboard	desktop	computer	portrait	publisher's own control list names the keyboard only, W A S D or arrows, and lists no touch control for the browser build
 injection-invasion	finger,mouse	mobile,tablet,desktop	phone	landscape	
 dodge-the-bull	keyboard,finger	mobile,tablet,desktop	phone	landscape	a pointer press inside the ring moved the clown and scored; the game's own page says to tap inside the ring on a phone; observed in a desktop-UA browser with a mouse, not on a phone
 geom-etrys	finger,mouse	mobile,tablet,desktop	phone	portrait	
