@@ -1,0 +1,22 @@
+==TITLE
+Sand Truck - jeu d'énigme à épingles gratuit en ligne
+==DESC
+Un entonnoir dessiné, retenu par deux épingles, du sable derrière et un camion qui attend en dessous. Retirez les épingles, laissez le sable tomber dans le bon camion et le feu passe au vert.
+==LEDE
+Un entonnoir dessiné, retenu par deux épingles, du sable derrière et un camion qui attend en dessous. Retirez les épingles, laissez le sable tomber dans le bon camion et le feu passe au vert.
+==ALT
+sand truck
+==ARTICLE
+<h2 class="sec">C'est quoi</h2>
+<p>Une énigme dessinée au trait blanc sur un écran rose uni : un entonnoir en haut, deux épingles qui retiennent son col, et un camion benne garé en bas à côté d'un feu. Le numéro du niveau est dans le coin supérieur gauche et un bouton menu dans le coin supérieur droit.</p>
+<h2 class="sec">Comment ça se joue</h2>
+<p>On retire les épingles. Faites glisser l'une d'elles de côté et le sable descend par le col de l'entonnoir vers le camion en dessous ; quand le chargement est complet, le feu passe au vert et le camion repart. La description de l'éditeur annonce trente niveaux et des sables de couleurs différentes destinés à des camions différents : il s'agit donc d'amener le bon sable au bon camion.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Fond rose uni, entonnoir et épingles en traits blancs, et un petit camion benne gris avec son feu à côté. Rien d'autre à l'écran, et tout le plateau tient sur un téléphone à la verticale.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. Le jeu n'écrit jamais ses commandes à l'écran ; tout se joue au glissement, ce qui fait du téléphone la façon naturelle d'y jouer.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Une énigme à épingles : retirez celles qui retiennent l'entonnoir et le sable tombe dans le camion.</p></details>
+<details><summary>Combien y a-t-il de niveaux ?</summary><p>Trente, d'après la description de l'éditeur.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui, c'est dessiné pour un téléphone à la verticale et ça se joue au glissement.</p></details>

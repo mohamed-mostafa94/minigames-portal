@@ -1828,6 +1828,22 @@ SPECS = {
         control=("Two on-screen buttons, the accelerator and the brake", "زرّان على الشاشة، دواسة البنزين والفرامل", "Deux boutons à l'écran, l'accélérateur et le frein"),
         control2=("Balance the two so the car climbs each hill without tipping over", "وازِن بين الزرّين لتصعد السيارة كل تلة دون أن تنقلب", "Équilibrez les deux pour que la voiture monte chaque colline sans se renverser"),
     ),
+    "sand-truck": dict(
+        title="Sand Truck",
+        alt="sand truck",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        crumb_href="../../category/puzzle/",
+        embed="https://play.gamepix.com/sand-truck/embed?sid=99N79",
+        w=559, h=993,
+        poster=(559, 993),
+        fig=("Sand Truck: a flat pink screen with a white funnel shape at the top held shut by two pins, a small grey dump truck parked at the bottom beside a traffic light showing green, a LEVEL 1 label in the top left corner and a menu button in the top right",
+             "Sand Truck: شاشة وردية مسطّحة وفي أعلاها قمع أبيض يسدّ عنقه دبوسان، وفي الأسفل شاحنة قلّاب رمادية صغيرة بجانب إشارة مرور ضوءها أخضر، وعبارة LEVEL 1 في أعلى اليسار وزر قائمة في أعلى اليمين",
+             "Sand Truck : un écran rose uni avec un entonnoir blanc en haut retenu par deux épingles, un petit camion benne gris garé en bas à côté d'un feu passé au vert, l'inscription LEVEL 1 dans le coin supérieur gauche et un bouton menu dans le coin supérieur droit"),
+        genre_en="Puzzle",
+        players=("Not listed by the publisher", "غير مذكور عند الناشر", "Non indiqué par l'éditeur"),
+        platform=("Browser – phone, tablet or computer", "المتصفّح – هاتف أو جهاز لوحي أو حاسوب", "Navigateur – téléphone, tablette ou ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+    ),
 }
 
 def lang_of(lang):

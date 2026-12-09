@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-09T01:57:20Z UTC | 210 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-09T02:03:44Z UTC | 211 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 10x10-block-puzzle-classic
 1941-frozen-front
@@ -155,6 +155,7 @@ rope-bowing-puzzle
 rotative-pipes-puzzle
 run-gun-robots
 saguaro
+sand-truck
 sands-of-anubis
 save-the-planet
 scampurr
