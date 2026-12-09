@@ -29,11 +29,8 @@ CAT_LABEL_FR = {"action": "Action", "arcade": "Arcade", "puzzle": "Puzzle", "spo
 
 
 def rows():
-    out = {}
-    for f in ("/downloads/batch-1-e68ce4c0.json", "/downloads/batch-2-5be47a0b.json"):
-        for r in json.load(open(f)):
-            out[r["slug"]] = r
-    return out
+    """Every pack row we hold, keyed by slug, from tools/gen/pack_rows.json."""
+    return json.loads((ROOT / "tools" / "gen" / "pack_rows.json").read_text(encoding="utf-8"))
 
 
 def strip(html, pattern):
