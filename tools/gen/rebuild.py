@@ -169,6 +169,7 @@ STEPS = [
     # would have caught the 20:05 build before it was pushed.
     "fix_old_template.py",
     "fix_pageveil.py",
+    "fix_stagebar.py",
     "fix_acc2.py",
     "fix_bnav.py",
     "check_theme.py",
