@@ -512,8 +512,8 @@ FRONT_FIRST = ("combat-landing", "punch-boxing-for-dummy")
 TAG_OF = {s: TAG_SLUG for s in TAG_GAMES}
 
 
-def tag_href(lang):
-    return "/%stag/%s/" % ("" if lang == "en" else lang + "/", TAG_SLUG)
+def tag_href(lang, slug=None):
+    return "/%stag/%s/" % ("" if lang == "en" else lang + "/", slug or TAG_SLUG)
 
 
 def tag_row(lang, exclude=()):

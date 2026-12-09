@@ -48,16 +48,56 @@ TAG = {
     },
 }
 
+TAG_M3 = {
+    "en": {
+        "h1": "Match 3 games you can play in your browser",
+        "title": "Free Match 3 Games Online, No Download | Box Games",
+        "desc": "Match 3 games you open in a browser tab: jewels, fruit, candy and 3D boards where "
+                "three in a row clears the tiles. No download, no account.",
+        "intro": "Match 3 is the shelf where three of the same is the whole idea: line them up, clear "
+                 "them, and keep the board from filling. Some are classic jewel boards, some swap fruit "
+                 "on a grid, and a few are drawn in 3D so the pieces roll instead of sitting still. Every "
+                 "game below opens in the page you are on, with no download and no account.",
+    },
+    "ar": {
+        "h1": "ألعاب مطابقة الثلاث التي تُلعب في المتصفح",
+        "title": "ألعاب مطابقة الثلاث المجانية أونلاين بدون تحميل | بوكس جيمز",
+        "desc": "ألعاب مطابقة الثلاث تفتحها في تبويب المتصفح: جواهر وفواكه وحلوى ولوحات ثلاثية الأبعاد، "
+                "ثلاث قطع متشابهة تُزيل المربّعات. بدون تحميل وبدون حساب.",
+        "intro": "مطابقة الثلاث هي الرف الذي تقوم فكرته على ثلاث قطع متشابهة: صفّها، أزلها، ولا تدع اللوحة "
+                 "تمتلئ. بعضها لوحات جواهر كلاسيكية، وبعضها تبديل فواكه على شبكة، وقليل منها مرسوم بثلاثة "
+                 "أبعاد فتتدحرج القطع بدل أن تثبت. كل لعبة في هذه الصفحة تفتح في الصفحة التي أنت فيها، "
+                 "بلا تحميل ولا حساب.",
+    },
+    "fr": {
+        "h1": "Jeux de match 3 à jouer dans le navigateur",
+        "title": "Jeux de match 3 gratuits en ligne, sans téléchargement | Box Games",
+        "desc": "Des jeux de match 3 qui s'ouvrent dans un onglet : bijoux, fruits, bonbons et plateaux "
+                "en 3D où trois pièces identiques effacent les tuiles. Sans téléchargement, sans compte.",
+        "intro": "Le match 3, c'est l'étagère où trois pièces identiques font toute l'idée : les aligner, "
+                 "les effacer, et empêcher le plateau de se remplir. Certains sont des plateaux de bijoux "
+                 "classiques, d'autres échangent des fruits sur une grille, et quelques-uns sont dessinés "
+                 "en 3D pour que les pièces roulent au lieu de rester immobiles. Chaque jeu ci-dessous "
+                 "s'ouvre dans la page où tu es, sans téléchargement ni compte.",
+    },
+}
+
+MATCH3_GAMES = ("super-chains", "match-4", "daruma-matching", "prism-match-3d", "jewel-legend",
+                "connect-3", "fruit-merge-reloaded", "the-lost-city-puzzle-match-3", "jewel-aquarium",
+                "sweet-candy-mania", "gemcrafter", "merge-3d-match-3-balloons", "cubica",
+                "good-flower-master", "house-design-match-3", "super-candy-jewels",
+                "princess-rescue-fruit-connect", "underwater", "geom-etrys")
+
 SRC = {"en": "category/sports/index.html", "ar": "ar/category/sports/index.html",
        "fr": "fr/category/sports/index.html"}
 
 
-def build(lang):
-    t = TAG[lang]
+def build(lang, slug, copy, slugs):
+    t = copy[lang]
     s = (b2.ROOT / SRC[lang]).read_text(encoding="utf-8")
 
     def u(l):
-        return "https://boxgames.online" + b2.tag_href(l)
+        return "https://boxgames.online" + b2.tag_href(l, slug)
 
     s = re.sub(r"<title>.*?</title>", lambda m: "<title>%s</title>" % t["title"], s, count=1, flags=re.S)
     for pat in (r'(<meta name="description" content=")[^"]*(")',
@@ -89,10 +129,10 @@ def build(lang):
     tail = s[bnav_at:]
 
     tt = b2.T[lang]
-    games = [b2.BY[x] for x in GAMES if x in b2.BY]
+    games = [b2.BY[x] for x in slugs if x in b2.BY]
     if not games:
         raise SystemExit("no tagged game has a page")
-    out = [head, body_open, b2.head_common(lang, "tag", SLUG),
+    out = [head, body_open, b2.head_common(lang, "tag", slug),
            '<h1 class="b2-ph1 b2-ph1v">%s</h1>' % t["h1"],
            b2.chips(lang, None),
            '<div class="b2-lead"><p><b>%d</b> %s, %s</p><a href="%s">%s</a></div>'
@@ -101,10 +141,13 @@ def build(lang):
            '<p class="b2-catprose">%s</p>' % t["intro"],
            '<div class="b2-g">%s</div>' % "".join(b2.card(g, lang, eager=(i < 6)) for i, g in enumerate(games)),
            '<div class="homefoot">%s%s</div>' % (footer, tail)]
-    b2.write_out(b2.tag_href(lang).lstrip("/") + "index.html", "".join(out))
-    print("%s: %s (%d games)" % (lang, b2.tag_href(lang), len(games)))
+    b2.write_out(b2.tag_href(lang, slug).lstrip("/") + "index.html", "".join(out))
+    print("%s: %s (%d games)" % (lang, b2.tag_href(lang, slug), len(games)))
 
+
+TAGS = [(SLUG, TAG, GAMES), ("match-3", TAG_M3, MATCH3_GAMES)]
 
 if __name__ == "__main__":
-    for lang in ("en", "ar", "fr"):
-        build(lang)
+    for slug, copy, slugs in TAGS:
+        for lang in ("en", "ar", "fr"):
+            build(lang, slug, copy, slugs)
