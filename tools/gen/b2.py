@@ -390,6 +390,8 @@ EXTRA_CSS += (".b2-c.kb .b2-art:before{content:'PC only';position:absolute;top:6
 # computer games section, which is the only home for it there. Desktop is unchanged.
 # The hide is scoped to the home page by #rnd, the home page's own Random game pill: every other
 # page, /computer-games/ above all, shows these tiles on a phone with the PC marker.
+EXTRA_CSS += ("@media (max-width:900px){.b2-chips{padding:8px 12px;gap:4px}"
+              ".b2-chips>*{padding-left:10px;padding-right:10px}}")
 EXTRA_CSS += (".b2-art{background:#0A0A0B url(/assets/fallback-tile.svg) center/78% no-repeat}"
               ".b2-art.bx{background-image:url(/assets/fallback-tile-boxing.svg)}")
 EXTRA_CSS += (".b2-tr{margin:0 0 18px}"
