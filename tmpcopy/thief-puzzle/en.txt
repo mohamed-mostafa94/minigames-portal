@@ -1,0 +1,22 @@
+==TITLE
+Thief Puzzle - free online stickman puzzle game
+==DESC
+A stickman thief on a ledge, a briefcase on the pavement below, and a green dashed guide you drag to reach it. Take the loot without touching anything that gives you away.
+==LEDE
+A stickman thief on a ledge, a briefcase on the pavement below, and a green dashed guide you drag to reach it. Take the loot without touching anything that gives you away.
+==ALT
+thief puzzle
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A stickman puzzle drawn in flat cartoon blocks of colour: white sky, a tan wall and a grey pavement, with the thief standing up on the ledge and a passer-by below looking at a phone. The level number sits in the bottom left corner, with a back arrow top left and a gear top right.</p>
+<h2 class="sec">How it plays</h2>
+<p>You drag the green dashed guide, and the thief's arm follows it down towards the briefcase. The puzzle is the route rather than the reach: the publisher's description has levels built around laser grids, motion sensors and patrolling enemies, so a wrong line sets off an alarm and you start again.</p>
+<h2 class="sec">How it looks</h2>
+<p>Flat colour blocks, thick black stick limbs and one bright green line to show where the arm is going. The passer-by in the hat, the briefcase and the sign are all drawn in the same simple style, so the whole board reads at a glance.</p>
+<h2 class="sec">Good to know</h2>
+<p>Free in the browser, no install and no account. The publisher says the early levels are gentle and the later ones bring in guards and sensors, so the difficulty climbs as it goes.</p>
+==FAQ
+<details><summary>What kind of game is it?</summary><p>A stickman puzzle: drag the green guide so the thief's arm reaches the loot without setting anything off.</p></details>
+<details><summary>How do I control it?</summary><p>Drag the green dashed guide with your finger or the mouse.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, the publisher lists it for phone and computer, and it is played by dragging.</p></details>

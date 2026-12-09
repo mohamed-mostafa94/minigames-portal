@@ -2,9 +2,9 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 23,
-  "all": 211,
+  "all": 212,
   "arcade": 43,
-  "puzzle": 84,
+  "puzzle": 85,
   "racing": 9,
   "shooting": 20,
   "sports": 19,
@@ -3810,6 +3810,24 @@
     "en": "Sand Truck",
     "ar": "Sand Truck",
     "fr": "Sand Truck"
+   }
+  },
+  {
+   "slug": "thief-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Thief Puzzle - free online stickman puzzle game",
+    "ar": "Thief Puzzle - لعبة أحجية مجانية بشخصيات العصا",
+    "fr": "Thief Puzzle - jeu d'énigme gratuit avec des personnages bâtons"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Thief Puzzle",
+    "ar": "Thief Puzzle",
+    "fr": "Thief Puzzle"
    }
   }
  ]

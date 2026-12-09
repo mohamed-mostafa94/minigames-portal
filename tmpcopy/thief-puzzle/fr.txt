@@ -1,0 +1,22 @@
+==TITLE
+Thief Puzzle - jeu d'énigme gratuit avec des personnages bâtons
+==DESC
+Un voleur en personnage bâton sur un rebord, une mallette sur le trottoir en dessous et un guide vert en pointillés à faire glisser jusqu'à elle. Prenez le butin sans rien toucher qui vous trahisse.
+==LEDE
+Un voleur en personnage bâton sur un rebord, une mallette sur le trottoir en dessous et un guide vert en pointillés à faire glisser jusqu'à elle. Prenez le butin sans rien toucher qui vous trahisse.
+==ALT
+thief puzzle
+==ARTICLE
+<h2 class="sec">C'est quoi</h2>
+<p>Une énigme en personnages bâtons dessinée en aplats de couleur : ciel blanc, mur beige et trottoir gris, avec le voleur debout sur le rebord et un passant en bas qui regarde son téléphone. Le numéro du niveau est dans le coin inférieur gauche, une flèche retour en haut à gauche et un engrenage en haut à droite.</p>
+<h2 class="sec">Comment ça se joue</h2>
+<p>On fait glisser le guide vert en pointillés, et le bras du voleur le suit vers la mallette. L'énigme tient au trajet plutôt qu'à la portée : la description de l'éditeur annonce des niveaux bâtis autour de grilles laser, de détecteurs de mouvement et de gardes en patrouille, si bien qu'un tracé de travers déclenche l'alarme et fait recommencer.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Des aplats de couleur, des membres noirs épais façon bâton et une seule ligne vert vif qui montre où va le bras. Le passant au chapeau, la mallette et le panneau sont dessinés dans le même style simple, et tout le plateau se lit d'un coup d'œil.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. L'éditeur annonce des premiers niveaux tranquilles et des suivants avec gardes et détecteurs, la difficulté montant au fil des tableaux.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Une énigme en personnages bâtons : faites glisser le guide vert pour que le bras du voleur atteigne le butin sans rien déclencher.</p></details>
+<details><summary>Comment le contrôle-t-on ?</summary><p>En faisant glisser le guide vert en pointillés au doigt ou à la souris.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui, l'éditeur le liste pour téléphone et ordinateur, et tout se joue au glissement.</p></details>

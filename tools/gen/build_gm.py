@@ -1844,6 +1844,24 @@ SPECS = {
         platform=("Browser – phone, tablet or computer", "المتصفّح – هاتف أو جهاز لوحي أو حاسوب", "Navigateur – téléphone, tablette ou ordinateur"),
         price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
     ),
+    "thief-puzzle": dict(
+        title="Thief Puzzle",
+        alt="thief puzzle",
+        category=("Puzzle & Brain", "ألغاز وذكاء", "Réflexion"),
+        crumb_href="../../category/puzzle/",
+        embed="https://play.gamepix.com/thief-puzzle/embed?sid=99N79",
+        w=1920, h=993,
+        poster=(1920, 993),
+        fig=("Thief Puzzle: a flat cartoon street with a stickman thief standing on a tan ledge at the top and a green dashed guide running from his arm down to a briefcase on the pavement, a passer-by in a hat holding a phone below him, a blue sign on a post to the right, a Level 1 label in the bottom left corner, a back arrow top left and a gear top right",
+             "Thief Puzzle: شارع كرتوني مسطّح يقف فيه لصّ من شخصيات العصا على حافة رملية في الأعلى، وخط أخضر متقطّع ينزل من ذراعه إلى حقيبة على الرصيف، وتحته مارّة بقبعة يمسك هاتفه، وعلى اليمين لوحة زرقاء على عمود، وفي أسفل اليسار عبارة Level 1 وسهم رجوع في أعلى اليسار وترس في أعلى اليمين",
+             "Thief Puzzle : une rue cartoon en aplats avec un voleur en personnage bâton debout sur un rebord beige en haut et un guide vert en pointillés qui descend de son bras jusqu'à une mallette sur le trottoir, un passant au chapeau tenant un téléphone en dessous, un panneau bleu sur un poteau à droite, l'inscription Level 1 dans le coin inférieur gauche, une flèche retour en haut à gauche et un engrenage en haut à droite"),
+        genre_en="Puzzle",
+        players=("Not listed by the publisher", "غير مذكور عند الناشر", "Non indiqué par l'éditeur"),
+        platform=("Browser – phone, tablet or computer", "المتصفّح – هاتف أو جهاز لوحي أو حاسوب", "Navigateur – téléphone, tablette ou ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Drag the green guide to move the thief's arm", "اسحب الخط الأخضر لتحرّك ذراع اللصّ", "Faites glisser le guide vert pour déplacer le bras du voleur"),
+        control2=("The line is the route, so keep it clear of the guards and the sensors", "الخط هو المسار، فاجعله بعيداً عن الحرّاس والحسّاسات", "La ligne est le trajet : gardez-la à l'écart des gardes et des détecteurs"),
+    ),
 }
 
 def lang_of(lang):
