@@ -46,7 +46,11 @@ T = {
 # The app call to action is one component, not a label: until a listing is public the slot is
 # empty and it renders as a non-clickable pill; publishing an app is adding its package id here
 # and the same component becomes the store link.
-STORE = {"alnaji": None, "nazim": None, "mushafi": None, "towam": None}
+STORE = {"alnaji": "app.alnaji.survivor", "nazim": "com.nazim.files",
+         "mushafi": "com.mustafa.mushafi", "towam": "com.dualspace.app"}
+# A package id on its own is not a licence to link: every one of these listings answers 404 to a
+# signed-out visitor today. Publishing an app is adding its slug here, which flips the pill to a link.
+LIVE = set()
 
 # slug, store title (verbatim, per language), icon, cover, extra shots, kind, link, desc per language
 ITEMS = [
@@ -125,10 +129,10 @@ def span(s, a, b, start=0):
 def cta(it, lang):
     """The app call to action: a store link once the listing is public, a pill until then."""
     t = T[lang]
-    pkg = STORE.get(it["slug"])
-    if pkg:
+    pkg = STORE.get(it["slug"]) or ""
+    if pkg and it["slug"] in LIVE:
         return '<a class="ow-btn" href="https://play.google.com/store/apps/details?id=%s">%s</a>' % (pkg, t["store"])
-    return '<span class="ow-soon" data-store-id="">%s</span>' % t["soon"]
+    return '<span class="ow-soon" data-store-id="%s">%s</span>' % (pkg, t["soon"])
 
 
 def card(it, lang):
