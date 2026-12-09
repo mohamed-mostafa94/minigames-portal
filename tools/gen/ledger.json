@@ -69,7 +69,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "04c67352d132d948",
@@ -85,7 +85,7 @@
   "lang": "ar",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "06703f0646262bf3",
@@ -141,7 +141,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0a87339ffe7d02c4",
@@ -149,7 +149,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0a90f37a7578268a",
@@ -165,7 +165,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0b51c631fe6ecb5c",
@@ -189,7 +189,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0c37ae3aa181645a",
@@ -197,7 +197,7 @@
   "lang": "fr",
   "block": "body",
   "file": "56_thin_seven.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0cee71dc033bf4be",
@@ -213,7 +213,7 @@
   "lang": "fr",
   "block": "body",
   "file": "52_batch2_margin.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0d2193423894964c",
@@ -229,7 +229,7 @@
   "lang": "en",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0dfa222e1f7d2a86",
@@ -237,7 +237,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0dfe4cd52ffc63bd",
@@ -245,7 +245,7 @@
   "lang": "en",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0eeeca8fca02c42f",
@@ -253,7 +253,7 @@
   "lang": "en",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "0f1ca7a0790c8123",
@@ -261,7 +261,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "104efc99b1291ad6",
@@ -269,7 +269,7 @@
   "lang": "en",
   "block": "body",
   "file": "edge_margin_2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "10fcbe559e061ed2",
@@ -341,7 +341,7 @@
   "lang": "fr",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "1693dae25b1786ab",
@@ -349,7 +349,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "182594acf3fecd33",
@@ -365,7 +365,7 @@
   "lang": "en",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "19f94b692db50af2",
@@ -381,7 +381,7 @@
   "lang": "ar",
   "block": "body",
   "file": "edge_margin_2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "1a393bee7d66f9a7",
@@ -397,7 +397,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "1c4899a5366b4dce",
@@ -421,7 +421,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "1ceb57926437802b",
@@ -453,7 +453,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "2145c6c6de9527b4",
@@ -461,7 +461,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "216fb774e0695204",
@@ -501,7 +501,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "22b83641170b5217",
@@ -589,7 +589,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "29aa83d71613fe2c",
@@ -661,7 +661,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "2d2e27ceaa4eba34",
@@ -669,7 +669,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "2dbb4cae4cc67a79",
@@ -693,7 +693,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "2e144ed57212ed6d",
@@ -701,7 +701,7 @@
   "lang": "en",
   "block": "body",
   "file": "32_own_build_copy_fixes.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "2e528b0c3826ddac",
@@ -725,7 +725,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "2eed1a3e5793e762",
@@ -757,7 +757,7 @@
   "lang": "en",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "30ea70f87745d3d9",
@@ -781,7 +781,7 @@
   "lang": "en",
   "block": "body",
   "file": "10_backfill_03.json",
-  "outcome": "applied"
+  "outcome": "spans"
  },
  {
   "id": "33e42282b8a9a47d",
@@ -797,7 +797,7 @@
   "lang": "fr",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "34ad81201e3f7f66",
@@ -861,7 +861,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "3875f92df6895e1a",
@@ -869,7 +869,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "39987f5fe254df46",
@@ -901,7 +901,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "3ae97e5b2a4d762c",
@@ -933,7 +933,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "3cbd7f3dca4a93da",
@@ -965,7 +965,7 @@
   "lang": "en",
   "block": "body",
   "file": "50_reconciled_4.json",
-  "outcome": "applied"
+  "outcome": "spans"
  },
  {
   "id": "40d710d2b77fb86a",
@@ -1013,7 +1013,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "447af7a72536923e",
@@ -1029,7 +1029,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "453aff129481ae4e",
@@ -1125,7 +1125,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "49bf2b69175712e7",
@@ -1149,7 +1149,7 @@
   "lang": "en",
   "block": "body",
   "file": "openings.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "4ae29b932ac628a3",
@@ -1157,7 +1157,7 @@
   "lang": "fr",
   "block": "body",
   "file": "edge_margin_2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "4b257eba36480d50",
@@ -1165,7 +1165,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "4b8612db4e27fa8d",
@@ -1173,7 +1173,7 @@
   "lang": "en",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "4ba0b4324d38d856",
@@ -1181,7 +1181,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "4c5b4cc4b2308f69",
@@ -1197,7 +1197,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "4cc9bcdd76a3878d",
@@ -1261,7 +1261,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "4ff2fafd56ae9a67",
@@ -1285,7 +1285,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "5167848906189dc6",
@@ -1397,7 +1397,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "58918d0b6a318b29",
@@ -1437,7 +1437,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "5c24f7fdf4cf02a4",
@@ -1477,7 +1477,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "5e74aa031a95d54d",
@@ -1485,7 +1485,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "5e854a562d0ec050",
@@ -1509,7 +1509,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "60b5ad437438387c",
@@ -1541,7 +1541,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "621d836231607e5e",
@@ -1557,7 +1557,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "62ed79f8f504ecf5",
@@ -1597,7 +1597,7 @@
   "lang": "ar",
   "block": "body",
   "file": "40_copy_boost_tiny_tomb.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "6616de8f54f9419f",
@@ -1661,7 +1661,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "6bb211af018fa4fe",
@@ -1677,7 +1677,7 @@
   "lang": "fr",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "6ce6acd092cdf239",
@@ -1693,7 +1693,7 @@
   "lang": "ar",
   "block": "body",
   "file": "50_reconciled_4.json",
-  "outcome": "applied"
+  "outcome": "spans"
  },
  {
   "id": "6dfb5b0bb17e34be",
@@ -1733,7 +1733,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "6f5c1ad2ad14d2b2",
@@ -1757,7 +1757,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "701137fdb5bd8ce8",
@@ -1765,7 +1765,7 @@
   "lang": "en",
   "block": "body",
   "file": "32_own_build_copy_fixes.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "70ce338d102cc40b",
@@ -1789,7 +1789,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "73a3e7bf0ee606a7",
@@ -1821,7 +1821,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "742f514a0d13629e",
@@ -1845,7 +1845,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "75a032c7a4ad40ab",
@@ -1877,7 +1877,7 @@
   "lang": "fr",
   "block": "body",
   "file": "openings.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "76d929de7aeec7c0",
@@ -1893,7 +1893,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "77da3f8b229fd8c5",
@@ -1917,7 +1917,7 @@
   "lang": "fr",
   "block": "body",
   "file": "50_reconciled_4.json",
-  "outcome": "applied"
+  "outcome": "spans"
  },
  {
   "id": "7b6c2462d4746968",
@@ -1933,7 +1933,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "7bcccbabc47ff51f",
@@ -1973,7 +1973,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "7fd057684c3d8abe",
@@ -2005,7 +2005,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "80b191c129ce5dd7",
@@ -2077,7 +2077,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "87d0edd78e72cf35",
@@ -2133,7 +2133,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "8b4ec9a19dc66aab",
@@ -2189,7 +2189,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "8f72dac9e16a3131",
@@ -2205,7 +2205,7 @@
   "lang": "fr",
   "block": "body",
   "file": "10_backfill_03.json",
-  "outcome": "applied"
+  "outcome": "spans"
  },
  {
   "id": "8fd4b364e37904ae",
@@ -2229,7 +2229,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "90226f66da226518",
@@ -2237,7 +2237,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "90ec57e246b31deb",
@@ -2245,7 +2245,7 @@
   "lang": "ar",
   "block": "body",
   "file": "52_batch2_margin.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "91320473abf2ed2a",
@@ -2269,7 +2269,7 @@
   "lang": "en",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "925220114cdd0a70",
@@ -2285,7 +2285,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "939e2eba865409a5",
@@ -2309,7 +2309,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "9533b2bf87489f66",
@@ -2333,7 +2333,7 @@
   "lang": "en",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "99062dd58c738e49",
@@ -2413,7 +2413,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "9e1c1de7f90e5e3f",
@@ -2421,7 +2421,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "9eb04b0d0c7e0118",
@@ -2445,7 +2445,7 @@
   "lang": "ar",
   "block": "body",
   "file": "35_mad_racing_hill_climb_ar.json",
-  "outcome": "applied"
+  "outcome": "spans"
  },
  {
   "id": "a240bfe5dd0e389c",
@@ -2469,7 +2469,7 @@
   "lang": "ar",
   "block": "body",
   "file": "openings.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "a33ebb4ab8ce2fa9",
@@ -2573,7 +2573,7 @@
   "lang": "ar",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "ac0117cbb64ede2f",
@@ -2597,7 +2597,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "ad21e9131b5bd90d",
@@ -2613,7 +2613,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "adc05129a84abc6d",
@@ -2661,7 +2661,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "affd4b29e3a545a0",
@@ -2757,7 +2757,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "b4069d47990d4620",
@@ -2805,7 +2805,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "b773689bac227e4b",
@@ -2917,7 +2917,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "beb93014402a43d1",
@@ -2965,7 +2965,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c0c5a9b5821f5e8e",
@@ -3021,7 +3021,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c4da4cf1c9638c92",
@@ -3029,7 +3029,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c56e55defd231538",
@@ -3037,7 +3037,7 @@
   "lang": "ar",
   "block": "body",
   "file": "56_thin_seven.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c5b3419119531ee6",
@@ -3069,7 +3069,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c76c10cd53770874",
@@ -3077,7 +3077,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c7a7fa67b2218c93",
@@ -3109,7 +3109,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c8253d476b2be3c6",
@@ -3117,7 +3117,7 @@
   "lang": "en",
   "block": "body",
   "file": "56_thin_seven.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c8402d2d654f7488",
@@ -3125,7 +3125,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c8584daa1e96a582",
@@ -3133,7 +3133,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "c8966cf30fda035e",
@@ -3197,7 +3197,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "cccf5ba5067246fe",
@@ -3213,7 +3213,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "cd3d22907879f8de",
@@ -3245,7 +3245,7 @@
   "lang": "en",
   "block": "body",
   "file": "openings.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "cf1872e2c42798b3",
@@ -3253,7 +3253,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "cfcab35ec3ff7622",
@@ -3269,7 +3269,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "d08e10d98a184939",
@@ -3293,7 +3293,7 @@
   "lang": "en",
   "block": "body",
   "file": "52_batch2_margin.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "d15d02cb2c3f2e3b",
@@ -3309,7 +3309,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "d2a493ed2b0c9b9b",
@@ -3341,7 +3341,7 @@
   "lang": "en",
   "block": "body",
   "file": "32_own_build_copy_fixes.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "d4b20b5b7a7b6e8f",
@@ -3381,7 +3381,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "d78407bbe5df1b8b",
@@ -3389,7 +3389,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "d79440c0902c4970",
@@ -3421,7 +3421,7 @@
   "lang": "fr",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "d9e0e6feabda8938",
@@ -3429,7 +3429,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "d9e78f41dac932a1",
@@ -3477,7 +3477,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "dcfd820a0c1e0c8c",
@@ -3509,7 +3509,7 @@
   "lang": "ar",
   "block": "body",
   "file": "openings.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "dea2718356010b3f",
@@ -3549,7 +3549,7 @@
   "lang": "en",
   "block": "faq",
   "file": "38_faq_batch1.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "e0e6a3f3750b50f7",
@@ -3597,7 +3597,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "e2d60236584f954b",
@@ -3637,7 +3637,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "e4d99d5d7189e6d9",
@@ -3653,7 +3653,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "e52d71cab0940620",
@@ -3661,7 +3661,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "e54d1f477a825d90",
@@ -3685,7 +3685,7 @@
   "lang": "ar",
   "block": "body",
   "file": "55_reanchor_device_parity.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "e817d5cf7a033ca4",
@@ -3741,7 +3741,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "ea0494aa05411382",
@@ -3765,7 +3765,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "ec8f7bcfad2c054a",
@@ -3773,7 +3773,7 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "ece7fe6ae689e00a",
@@ -3805,7 +3805,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "ef9d018aebfc82e6",
@@ -3821,7 +3821,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "f121199e107df829",
@@ -3869,7 +3869,7 @@
   "lang": "ar",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "f713967cfd22364f",
@@ -3925,7 +3925,7 @@
   "lang": "en",
   "block": "body",
   "file": "54_reanchor_device.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "fc89d933f82bdcfe",
@@ -3965,7 +3965,7 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "fdd2d006de00a922",
@@ -3973,7 +3973,7 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
-  "outcome": "applied"
+  "outcome": "already"
  },
  {
   "id": "fe6dc54189c58bbc",
