@@ -171,10 +171,11 @@ a{color:inherit;text-decoration:none}
  box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
 .b2-c .b2-art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;color:transparent}
 /* The name sits under the tile, never on it: the cover art carries the logo, and the
- label box was sitting on top of it. One line, muted, ellipsised when it does not fit. */
-.b2-c .b2-nm{display:block;margin:6px 2px 0;padding:0;font-size:12px;font-weight:600;line-height:1.25;
- color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
- unicode-bidi:plaintext;text-align:start}
+ label box was sitting on top of it. Two lines, muted, ellipsised when even two lines
+ will not hold it: at 390 a quarter of the names were losing their ending on one line. */
+.b2-c .b2-nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+ margin:6px 2px 0;padding:0;font-size:12px;font-weight:600;line-height:1.25;color:var(--mut);
+ overflow-wrap:break-word;unicode-bidi:plaintext;text-align:start}
 .b2-tab{position:sticky;bottom:0;height:48px;display:flex;border-top:1px solid var(--line);background:var(--bg);z-index:7}
 .b2-tab a{flex:1;display:grid;place-items:center;font-size:10px;color:var(--mut);font-weight:600}
 .b2-tab a.on{color:var(--acc)}
@@ -260,8 +261,8 @@ a{color:inherit;text-decoration:none}
 @media(min-width:760px){
  .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
  .b2-chips{top:56px;padding:10px 24px}
- .b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
- [dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 40px),rgba(0,0,0,.1) 100%)}
+ .b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 48px),rgba(0,0,0,0) 100%)}
+ [dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 48px),rgba(0,0,0,0) 100%)}
  .b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}
  .b2-c .b2-nm{font-size:12.5px;margin-top:7px}
  .b2-lead{padding:14px 24px 9px}
@@ -292,7 +293,7 @@ GTAG_DEFERRED = ('<script>(function(){function l(){var s=document.createElement(
                  'document.head.appendChild(s);}'
                  'if(document.readyState==="complete"){setTimeout(l,0);}'
                  'else{window.addEventListener("load",l,{once:true});}})();</script>')
-EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 218px}\n"
+EXTRA_CSS = ("\n.b2-c{content-visibility:auto;contain-intrinsic-size:auto 236px}\n"
              ".b2-intro{margin:0 12px 14px;max-width:76ch;color:#c3bee0;font-size:14.5px;line-height:1.6}\n"
              # the intro lives inside the tile grid so the first tiles are above the fold at 390
              ".b2-g>.b2-intro,.b2-g>.b2-sub{grid-column:1/-1;order:-3;margin:2px 0 8px;max-width:76ch;padding:0 2px}\n"
@@ -343,6 +344,13 @@ EXTRA_CSS += ("@media (max-width:759px){.b2-g{display:flex;flex-wrap:wrap;gap:8p
               ".b2-g>.b2-c{flex:1 1 calc(33.333% - 6px);max-width:calc(50% - 4px);min-width:0}"
               ".b2-g>.b2-grph,.b2-g>.b2-intro,.b2-g>.b2-sub{flex:1 1 100%;max-width:none}}")
 EXTRA_CSS += (".b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--txt)}.b2-g .b2-grph a{color:inherit;text-decoration:none}.b2-g .b2-catstart{grid-column-start:1}")
+# The chip row scrolls sideways on a phone too, and without a fade the last chip just looks cut.
+EXTRA_CSS += ("@media (max-width:759px){"
+              ".b2-chips[data-more=\"1\"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 34px),rgba(0,0,0,0) 100%)}"
+              "[dir=rtl] .b2-chips[data-more=\"1\"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 34px),rgba(0,0,0,0) 100%)}}")
+# How long the list is, under the tiles, updated by the loader as more arrive.
+EXTRA_CSS += (".b2-shown{margin:16px 12px 0;font-size:12.5px;color:var(--mut);text-align:center}"
+              ".b2-shown b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}")
 EXTRA_CSS += (".b2-more{display:block;margin:20px auto 8px;padding:11px 20px;border-radius:10px;border:1px solid #2C2C33;background:#16161A;color:#E9E9EC;font:inherit;font-weight:700;font-size:14px;cursor:pointer}.b2-more:hover{background:#1E1E24}.b2-nos ul{list-style:none;margin:0;padding:0 12px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.b2-nos li a{color:#C6CAD2;font-size:13.5px;text-decoration:none}")
 EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}"
 # A tile whose image is missing or fails shows the site mark on the palette, never a black
@@ -852,7 +860,11 @@ def build_home(lang):
         seq += [card(g, lang) for g in row]
         # The shelf holds boxing games and nothing else, so the catalogue must not carry on along the
         # same line: the first tile after it starts a new row. A short shelf is honest, padding it is not.
-        rest_cards = [card(g, lang) for g in rest[len(lead):]]
+        # The lead skips a second keyboard game, so it is NOT a prefix of rest: slicing rest by
+        # len(lead) re-emitted the last tile of the lead at the top of the catalogue, which is how
+        # war-the-knights and worms-zone each appeared twice on the home grid. Exclude by slug.
+        lead_slugs = {g["slug"] for g in lead}
+        rest_cards = [card(g, lang) for g in rest if g["slug"] not in lead_slugs]
         if rest_cards:
             rest_cards[0] = rest_cards[0].replace('class="b2-c', 'class="b2-c b2-catstart', 1)
             # On a phone the grid is a wrapping flex row, where grid-column-start does nothing,
@@ -1001,6 +1013,11 @@ def retarget_head(s, lang, path_for, title, desc):
 # list of plain links, so a crawler or a reader with scripting off still reaches all of them.
 PAGE_SIZE = 60
 MORE_LABEL = {"en": "Show more games", "ar": "اعرض المزيد من الألعاب", "fr": "Afficher plus de jeux"}
+# A long list says how long it is. A phone visitor who scrolls 60 tiles otherwise has no way to
+# know the shelf holds 212. The number in the first <b> is the one the loader updates.
+SHOWN_LINE = {"en": 'Showing <b id="b2shn">%d</b> of <b>%d</b>',
+         "ar": 'يظهر <b id="b2shn">%d</b> من <b>%d</b>',
+         "fr": 'Affichage de <b id="b2shn">%d</b> sur <b>%d</b>'}
 
 MORE_JS = ("<script>(function(){"
            "var host=document.getElementById('b2more'),data=document.getElementById('b2rest'),"
@@ -1020,6 +1037,7 @@ MORE_JS = ("<script>(function(){"
            "function load(){if(busy||!items)return;busy=true;"
            "var f=document.createDocumentFragment(),end=Math.min(at+60,items.length);"
            "for(var i=at;i<end;i++)f.appendChild(mk(items[i]));at=end;grid.appendChild(f);"
+           "var sn=document.getElementById('b2shn');if(sn)sn.textContent=__PS__+at;"
            "if(at>=items.length){host.parentNode.removeChild(host);return;}"
            "busy=false;setTimeout(tick,0);}"
            "function tick(){if(!items||!host.parentNode)return;"
@@ -1044,10 +1062,13 @@ def paged_tail(games, lang):
               1 if g["slug"] in TAG_OF else 0, 1 if len(g["name"][lang]) > 26 else 0] for g in rest]
     data = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     nos = "".join('<li><a href="/game/%s/">%s</a></li>' % (g["slug"], esc(g["name"][lang])) for g in rest)
-    return ('<div id="b2more"><button type="button" class="b2-more">%s</button></div>'
+    shown = SHOWN_LINE[lang] % (PAGE_SIZE, len(games))
+    js = MORE_JS.replace("__PS__", str(PAGE_SIZE))
+    return ('<p class="b2-shown" id="b2shown">%s</p>'
+            '<div id="b2more"><button type="button" class="b2-more">%s</button></div>'
             '<script type="application/json" id="b2rest">%s</script>'
             '<noscript><ul class="b2-nos">%s</ul></noscript>%s'
-            % (MORE_LABEL[lang], data, nos, MORE_JS))
+            % (shown, MORE_LABEL[lang], data, nos, js))
 
 
 def build_cat(lang, cat):
