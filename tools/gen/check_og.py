@@ -33,6 +33,33 @@ def main():
                 bad.append((str(f.relative_to(ROOT)), "height"))
             if not tw or tw.group(1) != img.group(1):
                 bad.append((str(f.relative_to(ROOT)), "twitter:image"))
+
+    # The pages that are not games: a section, a tag or a static page whose share image is the
+    # home card, a raw screenshot or a missing file stops the build here.
+    LANGS = ("en", "ar", "fr")
+    SECTIONS = ("action", "arcade", "puzzle", "racing", "shooting", "sports", "strategy", "two-player")
+    TAGS = ("box-games",)
+    STATIC = ("games", "about", "contact", "privacy", "terms", "cookie-policy", "faq",
+              "computer-games", "games-like")
+    jobs = ([("category", s) for s in SECTIONS] + [("tag", s) for s in TAGS] + [("", s) for s in STATIC])
+    for kind, slug in jobs:
+        for lang in LANGS:
+            parts = ([] if lang == "en" else [lang]) + ([kind] if kind else []) + [slug, "index.html"]
+            f = ROOT.joinpath(*parts)
+            if not f.exists():
+                continue
+            total += 1
+            s = f.read_text(encoding="utf-8")
+            img = re.search(r'<meta property="og:image" content="([^"]*)"', s)
+            if not img or "/assets/og/pages/" not in img.group(1):
+                bad.append((str(f.relative_to(ROOT)), "og:image"))
+                continue
+            rel = img.group(1).split("boxgames.online/", 1)[-1]
+            if not (ROOT / rel).exists():
+                bad.append((str(f.relative_to(ROOT)), "card exists on disk"))
+            if '<meta property="og:image:width" content="1200">' not in s:
+                bad.append((str(f.relative_to(ROOT)), "og:image:width"))
+
     if bad:
         for f, k in bad[:20]:
             print("BAD %s %s" % (f, k))

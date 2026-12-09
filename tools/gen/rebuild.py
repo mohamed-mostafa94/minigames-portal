@@ -106,6 +106,9 @@ STEPS = [
     # Again, last of all: og:image:alt is the page title, and the Arabic title and h1 fixers run
     # after version_assets, so a single early pass leaves the alt text on the old title.
     "og_cards.py",
+    # The same, for the pages that are not games: a section, a tag or a static page that shares
+    # as the home card or as a raw screenshot.
+    "og_page_cards.py",
     # Last of all, after every page-rewriting step: a game page that lost its share card stops the build.
     "check_og.py",
     # Every tile a page asks for must exist, or the grid shows the placeholder instead of art.
