@@ -122,7 +122,7 @@ def main():
     for path in stale:
         bad.append("%s still answers 200 to a plain request (edge cache, needs a purge)" % path)
     for path in dead:
-        bad.append("%s answers 404 to a plain request (a removed game must 301 to /games/)" % path)
+        bad.append("%s answers 404 to a plain request (a removed card game must 301 to solitaire-master in the visitor's own language)" % path)
     # A published game with no tile files shows up on the home grid as a dark box with its
     # name on it. That happened to eleven games before this check existed.
     import json

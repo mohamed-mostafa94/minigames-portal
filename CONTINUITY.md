@@ -54,6 +54,23 @@ language as query parameters. A page is a description of a game plus a frame tha
 sitemaps are part of the deployment, not decoration. `ads.txt` carries a three-line
 GameMonetize block that must not be lost if the file is ever regenerated.
 
+## Redirects: the host applies about the first hundred rules, and says nothing
+
+`_redirects` is applied at the edge by Pages, and it is not applied in full. Measured on
+9 December 2026: a 112-rule file had every rule listed on the deployment's own Redirects
+tab, and the first 101 took effect, and nothing after that did. The tail behaved as if the
+rule did not exist — a removed page answered 404, or a stale edge copy came back as 200 —
+with no warning in the build log or the dashboard. It reads exactly like a caching fault.
+
+So keep the file well under a hundred rules, and after any bulk addition check the rules at
+the end of the file with curl, not just the first few. The way to stay small is one trailing
+splat per source, which covers the bare and the trailing-slash form in a single rule:
+
+    /game/some-dead-slug* /game/solitaire-master/ 301
+
+Verify from outside and read the `Location` header, not the status code: a 301 to the wrong
+place looks exactly like a 301 to the right one.
+
 ## The generators, and what each one owns
 
     tools/gen/build_gm.py <slug>
