@@ -109,6 +109,10 @@ STEPS = [
     "check_tiles.py",
     # Every game page must open its own game, on one of the two approved publisher hosts.
     "check_embeds.py",
+    # Last of all: name the commit in every page. It has to run inside the build, because every
+    # page-rewriting step above regenerates the head from the templates, which know nothing about
+    # the marker. Cloudflare supplies CF_PAGES_COMMIT_SHA; locally it falls back to HEAD.
+    "stamp_build.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
