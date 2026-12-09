@@ -71,6 +71,12 @@ STEPS = [
     "fix_ar_retitle.py",
     # Start the 7.9MB wasm (our own games) and the GamePix player origin (the rest) with the
     # page instead of two documents later.
+    # The Arabic h1 carries the English name once, in brackets after the Arabic term.
+    # Arabic title tags: the Arabic name leads (table in ar_titles.json).
+    # Our own editorial notes that leaked into the articles.
+    "fix_content_leaks.py",
+    "fix_ar_titles.py",
+    "fix_ar_h1_brackets.py",
     "fix_load_hints.py",
     "guard_cards.py",
 ]
