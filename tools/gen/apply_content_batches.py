@@ -270,7 +270,21 @@ def apply_plain(s, old, new):
     for ov in variants(old):
         if ov not in s:
             continue
-        if new and new in s:
+        already = False
+        if new:
+            # A row that carries headings is a block of sections. Its first heading is the
+            # fingerprint: headings are unique on a page, so if that heading is already there the
+            # block is already there. Checking the whole new text failed whenever a build
+            # re-rendered so much as a quote mark, and the block went in again on every rebuild.
+            heads = re.findall(r"<h2[^>]*>(.*?)</h2>", new, re.S)
+            if heads:
+                key = " ".join(re.sub(r"<[^>]+>", " ", heads[0]).split())
+                already = bool(key) and key in " ".join(re.sub(r"<[^>]+>", " ", s).split())
+            else:
+                first = re.split(r"\n\s*\n|<p>", new.strip())[0]
+                first = " ".join(re.sub(r"<[^>]+>", " ", first).split())[:80]
+                already = bool(first) and len(first) > 25 and first in " ".join(re.sub(r"<[^>]+>", " ", s).split())
+        if new and (new in s or already):
             # The replacement already sits in the page. A row whose new text contains its old
             # text (an opening line that gains the game name) would otherwise match again on
             # every build and stack another copy: that is how thirty copies of a name landed
