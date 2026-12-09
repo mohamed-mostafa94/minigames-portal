@@ -84,8 +84,32 @@ def rows():
             # replacements even where the block sits in the FAQ: apply_answer takes a question
             # string, not a paragraph, and routing them there loses every one of them.
             r["kind"] = "replace"
+        # A row that names no block is a body row. Without this, the same row delivered twice
+        # under different spellings (one naming block "body", one leaving it out) looked like two
+        # different rows, both applied, and the page carried its sections twice.
+        r["block"] = r.get("block") or "body"
         norm.append(r)
     out = norm
+    # A re-issued row supersedes the row it replaces even when the two spell the old text a
+    # little differently: same page, same language, same block, and one new text inside the
+    # other. The longer rewrite wins. Without this, a re-issue and its original both applied and
+    # the page carried the same paragraphs twice.
+    groups = {}
+    for i, r in enumerate(out):
+        groups.setdefault((r.get("slug"), r.get("lang"), r.get("block")), []).append(i)
+    drop = set()
+    for key, idxs in groups.items():
+        for a in idxs:
+            for b in idxs:
+                if a == b:
+                    continue
+                na = (out[a].get("new") or "").strip()
+                nb = (out[b].get("new") or "").strip()
+                if na and nb and na != nb and na in nb:
+                    drop.add(a)
+                elif na and nb and na == nb and a < b:
+                    drop.add(a)
+    out = [r for i, r in enumerate(out) if i not in drop]
     last = {}
     for i, r in enumerate(out):
         last[(r.get("slug"), r.get("lang"), r.get("block"), r.get("old"))] = i
@@ -263,6 +287,10 @@ def apply_plain(s, old, new):
         else:
             s = s.replace(ov + " ", "").replace(ov, "")
         n += 1
+        # One form is enough. The old text stays inside the new one when a row lengthens the
+        # paragraph it replaces, so carrying on to the next spelling of the same string matched
+        # again inside the text just written and the page got the section twice.
+        break
     return s, n
 
 
