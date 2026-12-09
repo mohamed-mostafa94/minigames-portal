@@ -45,7 +45,7 @@ MANIFEST = [
     "inventory_1.json",
     "inventory_2.json",
     "openings.json",
-] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json"]
+] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json"]
 
 
 def rows():
@@ -71,7 +71,9 @@ def rows():
     for name in manifest:
         f = BATCH / name
         if f.exists():
-            out += json.loads(f.read_text(encoding="utf-8"))
+            for row in json.loads(f.read_text(encoding="utf-8")):
+                row["_file"] = name
+                out.append(row)
     # The backfill files spell the same fields differently; normalise them into the shape the
     # runner already applies rather than teaching every branch a second vocabulary.
     norm = []
@@ -94,6 +96,21 @@ def rows():
     # little differently: same page, same language, same block, and one new text inside the
     # other. The longer rewrite wins. Without this, a re-issue and its original both applied and
     # the page carried the same paragraphs twice.
+    # A row may name the files it supersedes. That is a statement rather than an inference:
+    # the row drops every row from those files for the same page and language.
+    for r in out:
+        sup = r.get("supersedes") or []
+        if isinstance(sup, str):
+            sup = [sup]
+        for name in sup:
+            base = name.split("/")[-1]
+            drop_idx = [i for i, x in enumerate(out)
+                        if i not in () and x is not r
+                        and x.get("slug") == r.get("slug") and x.get("lang") == r.get("lang")
+                        and any(f in (x.get("_file") or "") for f in [base])]
+            for i in drop_idx:
+                out[i] = dict(out[i], _superseded=True)
+    out = [r for r in out if not r.get("_superseded")]
     groups = {}
     for i, r in enumerate(out):
         groups.setdefault((r.get("slug"), r.get("lang"), r.get("block")), []).append(i)
@@ -280,10 +297,12 @@ def apply_plain(s, old, new):
             if heads:
                 key = " ".join(re.sub(r"<[^>]+>", " ", heads[0]).split())
                 already = bool(key) and key in " ".join(re.sub(r"<[^>]+>", " ", s).split())
-            else:
-                first = re.split(r"\n\s*\n|<p>", new.strip())[0]
-                first = " ".join(re.sub(r"<[^>]+>", " ", first).split())[:80]
-                already = bool(first) and len(first) > 25 and first in " ".join(re.sub(r"<[^>]+>", " ", s).split())
+            if not already:
+                # Compare the words, not the markup: a row that closes one FAQ entry and opens
+                # another carries tags at its start, so a paragraph-shaped test cannot see it.
+                key = " ".join(re.sub(r"<[^>]+>", " ", new).split())[:120]
+                page = " ".join(re.sub(r"<[^>]+>", " ", s).split())
+                already = bool(key) and len(key) > 40 and key in page
         if new and (new in s or already):
             # The replacement already sits in the page. A row whose new text contains its old
             # text (an opening line that gains the game name) would otherwise match again on
