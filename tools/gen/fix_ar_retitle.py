@@ -15,6 +15,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+ARABIC = re.compile(r"[\u0600-\u06FF]")
 ROWS = json.loads((ROOT / "tools" / "gen" / "ar_retitle.json").read_text(encoding="utf-8"))
 
 
@@ -60,7 +61,21 @@ def main():
             if hook:
                 new_body = line + " " + esc(hook)
             else:
-                new_body = body if body.startswith(line) else line + " " + body
+                # The English name belongs in the body once. Strip any run of it the page already
+                # carries before putting a single copy in front: this step runs on every build, and
+                # the old check only caught a body that started with the line, so a page built
+                # thirty times ended up carrying thirty copies of the name in front of its text.
+                # The Arabic sentence is what belongs under the heading, with the English name
+                # once in front of it. Everything Latin stacked ahead of the first Arabic letter
+                # is the accumulated junk, so the paragraph is rebuilt from that letter onwards.
+                m_ar = ARABIC.search(body)
+                if m_ar:
+                    rest = body[m_ar.start():]
+                else:
+                    rest = body
+                    while rest.startswith(line):
+                        rest = rest[len(line):].lstrip()
+                new_body = rest if line in rest else line + " " + rest
         s = s[:m.start()] + m.group(1) + new_body + m.group(3) + s[m.end():]
         if s != old:
             p.write_text(s, encoding="utf-8")

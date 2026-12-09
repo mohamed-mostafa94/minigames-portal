@@ -195,6 +195,13 @@ def apply_plain(s, old, new):
     for ov in variants(old):
         if ov not in s:
             continue
+        if new and new in s:
+            # The replacement already sits in the page. A row whose new text contains its old
+            # text (an opening line that gains the game name) would otherwise match again on
+            # every build and stack another copy: that is how thirty copies of a name landed
+            # above the Arabic on twenty-two pages.
+            n += 1
+            continue
         nv = new
         if ov != old:                      # the page carries entities, so the replacement must too
             nv = esc_html(new)
