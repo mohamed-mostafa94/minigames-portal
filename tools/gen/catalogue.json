@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "arcade": 29,
+  "arcade": 30,
   "puzzle": 79,
   "racing": 8,
   "sports": 17,
@@ -9,7 +9,7 @@
   "action": 18,
   "shooting": 9,
   "strategy": 4,
-  "all": 166
+  "all": 167
  },
  "games": [
   {
@@ -3576,6 +3576,24 @@
     "en": "Pull the Thread Puzzle",
     "ar": "Pull the Thread Puzzle",
     "fr": "Pull the Thread Puzzle"
+   }
+  },
+  {
+   "slug": "mini-springs",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Mini Springs - free online pixel platformer",
+    "ar": "Mini Springs - لعبة منصات بكسل مجانية",
+    "fr": "Mini Springs - jeu de plateforme pixel, gratuit en ligne"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Mini Springs",
+    "ar": "Mini Springs",
+    "fr": "Mini Springs"
    }
   }
  ]

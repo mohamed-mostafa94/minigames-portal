@@ -1,0 +1,25 @@
+==TITLE
+Mini Springs - jeu de plateforme pixel, gratuit en ligne
+==DESC
+Un petit slime violet sur un rebord en pixels, des ressorts pour rebondir et un choix de stages. Bougez à gauche et à droite, laissez les ressorts faire le saut, et atteignez la fin du stage.
+==LEDE
+Un petit slime violet sur un rebord en pixels, des ressorts pour rebondir et un choix de stages. Bougez à gauche et à droite, laissez les ressorts faire le saut, et atteignez la fin du stage.
+==ALT
+mini springs
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un jeu de plateforme en pixels. On joue un petit slime violet sur un rebord vert flottant, un ciel bleu pâle derrière, et le stage est fait de blocs, de ressorts et de vides. Un écran de sélection ouvre le premier stage et laisse les autres en attente.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>A et D, ou les flèches gauche et droite, déplacent le slime. C'est tout ce que le jeu propose : les ressorts font rebondir, donc le timing d'un élan vers un ressort est le vrai problème. Il n'y a pas de touche de saut.</p>
+<h2 class="sec">Les stages</h2>
+<p>Chaque stage est une petite salle de rebords et de ressorts, et la sélection ramène à tout ce qui a déjà été ouvert. Une option speedrun sur l'écran titre attend ceux qui veulent courir après un temps.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Vif et en blocs : un champ vert plat, un ciel bleu pâle, un slime violet et des ressorts violets. Tout se lit d'un coup et le stage entier tient sur un écran.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Clavier uniquement, sur ordinateur : A et D ou les flèches. Le jeu est horizontal, remplit un écran large, et se joue gratuitement dans le navigateur, sans installation ni compte.</p>
+==FAQ
+<details><summary>Quels sont les contrôles ?</summary><p>A et D, ou les flèches gauche et droite.</p></details>
+<details><summary>Y a-t-il un bouton de saut ?</summary><p>Non. Les ressorts font rebondir le slime.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Non. Il est prévu pour un clavier sur ordinateur.</p></details>
+<details><summary>Peut-on refaire un stage ?</summary><p>Oui, la sélection ramène à tout stage déjà ouvert.</p></details>
+<details><summary>Y a-t-il un mode chronométré ?</summary><p>Oui, l'écran titre propose une option speedrun.</p></details>

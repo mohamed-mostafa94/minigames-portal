@@ -1,0 +1,25 @@
+==TITLE
+Mini Springs - free online pixel platformer
+==DESC
+A small purple slime on a pixel ledge, with springs to bounce off and a stage select to work through. Move left and right, let the springs do the bouncing, and reach the end of the stage.
+==LEDE
+A small purple slime on a pixel ledge, with springs to bounce off and a stage select to work through. Move left and right, let the springs do the bouncing, and reach the end of the stage.
+==ALT
+mini springs
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A pixel platformer. You play a small purple slime on a floating green ledge with a pale blue sky behind it, and the stage is built from blocks, springs and open gaps. A stage select offers the first stage open and the rest waiting.</p>
+<h2 class="sec">How you play</h2>
+<p>A and D, or the left and right arrows, move the slime. That is the whole control set the game gives you: the springs do the bouncing, so the timing of a run into a spring is the puzzle. There is no jump key to press.</p>
+<h2 class="sec">The stages</h2>
+<p>Each stage is a small room of ledges and springs, and the stage select lets you go back over anything you have already opened. A speedrun option on the title screen is there if you want to chase a time instead.</p>
+<h2 class="sec">How it looks</h2>
+<p>Bright and blocky: a flat green field, a pale blue sky, a purple slime and purple springs. It reads clearly at a glance and the whole stage fits on one screen.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Keyboard only, on a desktop: A and D or the arrow keys. It is a landscape game that fills a wide screen, and it is free to play in the browser with no install and no account.</p>
+==FAQ
+<details><summary>What are the controls?</summary><p>A and D, or the left and right arrow keys.</p></details>
+<details><summary>Is there a jump button?</summary><p>No. The springs bounce the slime for you.</p></details>
+<details><summary>Can I play it on a phone?</summary><p>No. It is built for a keyboard on a desktop.</p></details>
+<details><summary>Can I replay a stage?</summary><p>Yes, the stage select takes you back to any stage you have already opened.</p></details>
+<details><summary>Is there a timed mode?</summary><p>Yes, the title screen offers a speedrun option.</p></details>
