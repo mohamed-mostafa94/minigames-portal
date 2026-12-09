@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "evil-invader",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>The publisher calls it an arcade shooter and says nothing about a story, a map, a save or a menu beyond levelling up. So the round is the unit of the game: you start, the swarm grows, you level, and you either die or clear it, and the score and high score on the title screen are the only record the page describes.</p>",
+  "new_text": "<p>The publisher calls it an arcade shooter and says nothing about a story, a map, a save or a menu beyond levelling up. So the round is the unit of the game: you start, the swarm grows, you level, and you either die or clear it, and the score and high score on the title screen are the only record the page describes.</p><h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 13 June 2023 and last updated on 14 June 2023, the day after it went up. It is built in Construct 3.</p>",
+  "note": "one section added: the publisher panel, with the rating quoted here because this page did not carry it; p-only 481 -> 522, prose 537 -> 578"
+ },
+ {
+  "slug": "evil-invader",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>L'éditeur parle d'un jeu de tir d'arcade et ne mentionne ni histoire, ni carte, ni sauvegarde, ni menu au-delà de la montée de niveau. La manche est donc l'unité du jeu : on commence, la vague grossit, on monte de niveau, puis on meurt ou on nettoie, et le score et le meilleur score de l'écran-titre sont la seule trace que la page décrive.</p>",
+  "new_text": "<p>L'éditeur parle d'un jeu de tir d'arcade et ne mentionne ni histoire, ni carte, ni sauvegarde, ni menu au-delà de la montée de niveau. La manche est donc l'unité du jeu : on commence, la vague grossit, on monte de niveau, puis on meurt ou on nettoie, et le score et le meilleur score de l'écran-titre sont la seule trace que la page décrive.</p><h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 13 juin 2023 et mis à jour le 14 juin 2023, le lendemain de sa mise en ligne. Il est construit en Construct 3.</p>",
+  "note": "one section added: the publisher panel, with the rating quoted here because this page did not carry it; p-only 490 -> 534, prose 548 -> 592"
+ },
+ {
+  "slug": "parmesan-partisan",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>For all the description says about the rats, it says almost nothing about the figure you control: he is armed, he points and he shoots, and that is the whole account. No health, no movement and no way of losing him are described, so the page reports the arena and the cheese and does not claim what happens to the partisan when a rat gets past him.</p>",
+  "new_text": "<p>For all the description says about the rats, it says almost nothing about the figure you control: he is armed, he points and he shoots, and that is the whole account. No health, no movement and no way of losing him are described, so the page reports the arena and the cheese and does not claim what happens to the partisan when a rat gets past him.</p><h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 11 May 2023 and last updated on 12 May 2023, the day after it went up. It is built in Construct 3, and the rating there is 9 from 133 votes.</p>",
+  "note": "one section added: the publisher panel, with the rating quoted here because this page did not carry it; p-only 499 -> 549, prose 540 -> 590"
+ },
+ {
+  "slug": "parmesan-partisan",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>ويقول الوصف إن الغزو لا ينتهي: الجرذان تأتي أفواجاً بعد أفواج، ولا يذكر الوصف فوجاً أخيراً ولا نصراً يُعلن في نهايته. فالساحة تُفرَّغ وتُملأ من جديد بدل أن تُحسم مرة واحدة، وهذا ما يفسّر وصفه بأن اللعبة تختبر السرعة والتخطيط معاً: أنت لا تحلّ مشكلة واحدة، بل تعيد الحل كل فوج.</p>",
+  "new_text": "<p>ويقول الوصف إن الغزو لا ينتهي: الجرذان تأتي أفواجاً بعد أفواج، ولا يذكر الوصف فوجاً أخيراً ولا نصراً يُعلن في نهايته. فالساحة تُفرَّغ وتُملأ من جديد بدل أن تُحسم مرة واحدة، وهذا ما يفسّر وصفه بأن اللعبة تختبر السرعة والتخطيط معاً: أنت لا تحلّ مشكلة واحدة، بل تعيد الحل كل فوج.</p><h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 11 مايو 2023 وآخر تحديث في 12 مايو 2023، أي في اليوم التالي لظهورها. وبُنيت بمحرّك Construct 3، والتقييم هناك 9 من 133 صوتاً.</p>",
+  "note": "one section added: the publisher panel, with the rating quoted here because this page did not carry it; p-only 387 -> 424, prose 415 -> 452"
+ },
+ {
+  "slug": "parmesan-partisan",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Pour tout ce que la description dit des rats, elle ne dit presque rien de la figure que l'on contrôle : il est armé, il pointe et il tire, et c'est tout. Aucune vie, aucun déplacement, aucune façon de le perdre n'est décrite, donc la page rapporte l'arène et le fromage sans affirmer ce qui arrive au partisan si un rat passe. La question que se pose le lecteur avant de commencer, celle de savoir s'il peut être battu, reste sans réponse dans le texte.</p>",
+  "new_text": "<p>Pour tout ce que la description dit des rats, elle ne dit presque rien de la figure que l'on contrôle : il est armé, il pointe et il tire, et c'est tout. Aucune vie, aucun déplacement, aucune façon de le perdre n'est décrite, donc la page rapporte l'arène et le fromage sans affirmer ce qui arrive au partisan si un rat passe. La question que se pose le lecteur avant de commencer, celle de savoir s'il peut être battu, reste sans réponse dans le texte.</p><h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 11 mai 2023 et mis à jour le 12 mai 2023, le lendemain de sa mise en ligne. Il est construit en Construct 3, et la note y est de 9 sur 133 votes.</p>",
+  "note": "one section added: the publisher panel, with the rating quoted here because this page did not carry it; p-only 512 -> 566, prose 553 -> 607"
+ },
+ {
+  "slug": "drunken-duel",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>Two players on one keyboard is the shape it was built for, and the rounds are short enough that losing one costs nothing. That makes it a party game more than a practice game: no campaign, no unlock, no rank to protect, only the next duel.</p>",
+  "new_text": "<p>Two players on one keyboard is the shape it was built for, and the rounds are short enough that losing one costs nothing. That makes it a party game more than a practice game: no campaign, no unlock, no rank to protect, only the next duel.</p><h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 16 November 2021 and last updated on 1 April 2025, which is 3 years and 4 months between the two. It is built in Construct 3, and the rating there is 8.4 from 4,420 votes.</p>",
+  "note": "one section added: the publisher panel, with the rating quoted here because this page did not carry it; p-only 513 -> 567, prose 581 -> 635"
+ },
+ {
+  "slug": "drunken-duel",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>لا يذكر الناشر طول الجولة ولا مقدار الصحة ولا أسلحة أخرى ولا إعدادات غير اختيار 1P و2P، ولا يقول إن كان المتبارزان يختلفان في شيء. فالمبارزة تُقرأ متكافئة: المسدس نفسه، والترنّح نفسه، والطاولة نفسها بينكما.</p>",
+  "new_text": "<p>لا يذكر الناشر طول الجولة ولا مقدار الصحة ولا أسلحة أخرى ولا إعدادات غير اختيار 1P و2P، ولا يقول إن كان المتبارزان يختلفان في شيء. فالمبارزة تُقرأ متكافئة: المسدس نفسه، والترنّح نفسه، والطاولة نفسها بينكما.</p><h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 16 نوفمبر 2021 وآخر تحديث في 1 أبريل 2025، أي 3 سنوات و4 أشهر بين التاريخين. وبُنيت بمحرّك Construct 3، والتقييم هناك 8.4 من 4,420 تصويتاً.</p>",
+  "note": "one section added: the publisher panel, with the rating quoted here because this page did not carry it; p-only 384 -> 423, prose 419 -> 458"
+ },
+ {
+  "slug": "drunken-duel",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Deux joueurs sur un clavier, c'est la forme pour laquelle il est fait, et les manches sont assez courtes pour qu'en perdre une ne coûte rien. C'est donc un jeu de soirée plus qu'un jeu d'entraînement : pas de campagne, pas de déblocage, pas de rang à protéger, seulement le duel suivant.</p>",
+  "new_text": "<p>Deux joueurs sur un clavier, c'est la forme pour laquelle il est fait, et les manches sont assez courtes pour qu'en perdre une ne coûte rien. C'est donc un jeu de soirée plus qu'un jeu d'entraînement : pas de campagne, pas de déblocage, pas de rang à protéger, seulement le duel suivant.</p><h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 16 novembre 2021 et mis à jour le 1er avril 2025, soit 3 ans et 4 mois entre les deux. Il est construit en Construct 3, et la note y est de 8,4 sur 4 420 votes.</p>",
+  "note": "one section added: the publisher panel, with the rating quoted here because this page did not carry it; p-only 507 -> 564, prose 570 -> 627"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>Two square flags stand above the words MAD RACING in the top corner of that frame, a green star badge sits at the bottom of the slope, and white specks drift in the air. None of it is a gauge or a countdown; it is the scene the car is driving through, and it is the reason the game reads as a place rather than a track.</p>",
+  "new_text": "<p>In that frame two square flags stand over the words MAD RACING in the top corner, a green star badge sits at the foot of the slope, and white specks drift in the air. Nothing there is a gauge or a countdown. It is the scene the car drives through, which is why the game reads as a place rather than a track.</p><h2 class=\"sec\">The panel under the game</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 16 May 2022 and last updated on 22 August 2022, which is 3 months between the two. It is built in Construct 3.</p>",
+  "note": "one row for the final paragraph: it replaces that paragraph with a rewritten version carrying the same facts plus the publisher panel, so the row consumes its anchor and nothing is appended to text that already contains it; p-only 459 -> 497, prose 526 -> 564"
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>علمَان مربّعان يقفان فوق كلمتي MAD RACING في زاوية ذلك الإطار، وشارة نجمة خضراء عند أسفل المنحدر، ونقاط بيضاء تنجرف في الهواء. ولا شيء من ذلك مقياس أو عدّ تنازلي؛ إنه المشهد الذي تسير فيه السيارة، وهو سبب قراءة اللعبة كمكان لا كمضمار. والعملات ظاهرة في الإطار ولا يذكر الوصف لها عدداً ولا قيمة، فلا يُبنى عليها حكم في الاقتصاد.</p>",
+  "new_text": "<p>في ذلك الإطار يقف علمان مربّعان فوق كلمتي MAD RACING في الزاوية العليا، وشارة نجمة خضراء عند أسفل المنحدر، ونقاط بيضاء تنجرف في الهواء. ولا شيء هناك مقياس ولا عدّ تنازلي؛ إنه المشهد الذي تسير فيه السيارة، ولهذا تُقرأ اللعبة كمكان لا كمضمار.</p><h2 class=\"sec\">لوحة البيانات تحت اللعبة</h2>\n<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 16 مايو 2022 وآخر تحديث في 22 أغسطس 2022، أي 3 أشهر بين التاريخين. وبُنيت بمحرّك Construct 3.</p>",
+  "note": "one row for the final paragraph: it replaces that paragraph with a rewritten version carrying the same facts plus the publisher panel, so the row consumes its anchor and nothing is appended to text that already contains it; p-only 386 -> 400, prose 412 -> 426"
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Deux drapeaux carrés surmontent les mots MAD RACING dans le coin de cette image, un badge étoile vert se tient au bas de la pente, et des points blancs flottent dans l'air. Rien de tout cela n'est une jauge ou un compte à rebours : c'est le décor que traverse la voiture, et c'est ce qui fait ressembler le jeu à un endroit plutôt qu'à une piste.</p>",
+  "new_text": "<p>Dans cette image, deux drapeaux carrés surmontent les mots MAD RACING dans le coin, un badge étoile vert se tient au bas de la pente et des points blancs flottent dans l'air. Rien là n'est une jauge ni un compte à rebours : c'est le décor que la voiture traverse, et c'est pourquoi le jeu se lit comme un lieu plutôt que comme une piste.</p><h2 class=\"sec\">Le panneau sous le jeu</h2>\n<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 16 mai 2022 et mis à jour le 22 août 2022, soit 3 mois entre les deux. Il est construit en Construct 3.</p>",
+  "note": "one row for the final paragraph: it replaces that paragraph with a rewritten version carrying the same facts plus the publisher panel, so the row consumes its anchor and nothing is appended to text that already contains it; p-only 463 -> 504, prose 528 -> 569"
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "ar",
+  "block": "heading",
+  "old_text": "<h2 class=\"sec\">ما هي Mad Racing: Hill Climb</h2>",
+  "new_text": "<h2 class=\"sec\">ما هي Mad Racing: Hill Climb</h2>",
+  "note": "heading only: the name was translated, and game names stay in English in every language; p-only 386 -> 386, prose 412 -> 412"
+ },
+ {
+  "slug": "pull-the-thread-puzzle",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>تقييم الناشر 7.6 من 1.03 ألف صوت، والمحرك Construct 2، ومعروضة للحاسوب والهاتف بإطار طولي، صدرت في 17 سبتمبر 2020 وتحدّثت في 1 أبريل 2025. وأربع سنوات ونصف بين الإصدار والتحديث الأخير عمر طويل للعبة متصفح، ويوحي بأنها ما زالت تُلعب.</p>",
+  "new_text": "<p>تقييم الناشر 7.6 من 1.03 ألف صوت، والمحرك Construct 2، ومعروضة للحاسوب والهاتف بإطار طولي، صدرت في 17 سبتمبر 2020 وتحدّثت في 1 أبريل 2025، أي أربع سنوات ونصف بين التاريخين. وتحديث بعد كل هذا الوقت في لعبة متصفح يوحي بأنها ما زالت تُلعب، وأن ما تصفه الصفحة اليوم ليس نسخة الإطلاق.</p>",
+  "note": "supersedes both earlier rows for this paragraph: the numbers row already applied and the edge panel row that was retired. One row, rewritten so it consumes its anchor; p-only 397 -> 408, prose 432 -> 443"
+ }
+]
