@@ -1,0 +1,65 @@
+"""Arabic re-titling: the searched Arabic phrase in the title and the h1, the English name once in
+the body.
+
+The copy writer's catalogue (37 rows: 36 game pages and the ألغاز وذكاء shelf) is the single source
+for these pages, and the owner's rule is that a game people search for in Arabic carries its Arabic
+name in the title, with the English name appearing once in the body. The old Arabic pages led with
+the English name - "العب Snake", "العب 2048" - so an Arabic search had nothing to match.
+
+The strings live in ar_retitle.json so they are one table rather than 37 page edits, and this runs
+in the build steps so a rebuild cannot lose them.
+"""
+import html
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+ROWS = json.loads((ROOT / "tools" / "gen" / "ar_retitle.json").read_text(encoding="utf-8"))
+
+
+def esc(s):
+    return html.escape(s, quote=False)
+
+
+def main():
+    changed = 0
+    missing = []
+    for row in ROWS:
+        p = ROOT / row["file"]
+        if not p.exists():
+            missing.append(row["file"])
+            continue
+        s = old = p.read_text(encoding="utf-8")
+        s, n_t = re.subn(r"<title>.*?</title>", "<title>%s</title>" % esc(row["ar_title"]), s,
+                         count=1, flags=re.S)
+        s, n_h = re.subn(r"(<h1[^>]*>).*?(</h1>)",
+                         lambda m: m.group(1) + esc(row["ar_h1"]) + m.group(2), s, count=1, flags=re.S)
+        for name, n in (("title", n_t), ("h1", n_h)):
+            if n != 1:
+                raise SystemExit("%s: %s not found exactly once" % (row["file"], name))
+
+        cls = row["glede"]
+        m = re.search(r'(<p class="%s">)(.*?)(</p>)' % cls, s, re.S)
+        if not m:
+            raise SystemExit("%s: paragraph p.%s not found" % (row["file"], cls))
+        body = m.group(2)
+        line = esc(row["ar_body_line"])
+        if row["kind"] == "category":
+            # a shelf has no product name to introduce, so the catalogue line replaces the
+            # shelf paragraph rather than stacking on top of it
+            new_body = line
+        else:
+            # the English name belongs in the body once; the page's own opening line stays after it
+            new_body = body if body.startswith(line) else line + " " + body
+        s = s[:m.start()] + m.group(1) + new_body + m.group(3) + s[m.end():]
+        if s != old:
+            p.write_text(s, encoding="utf-8")
+            changed += 1
+    if missing:
+        raise SystemExit("REFUSED: pages absent: %s" % ", ".join(missing))
+    print("ar retitle: %d pages, %d changed" % (len(ROWS), changed))
+
+
+if __name__ == "__main__":
+    main()

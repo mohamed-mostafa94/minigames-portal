@@ -66,6 +66,9 @@ STEPS = [
     # The owner's keyword rows: title, h1 and the phrase the opening paragraph carries,
     # on the twelve listing pages. Runs after every other fixer so nothing rewrites it.
     "fix_kw_rows.py",
+    # Arabic re-titling catalogue: searched Arabic phrase in title and h1, English name once in
+    # the body. Runs after the keyword rows so it owns the pages its file covers.
+    "fix_ar_retitle.py",
     "guard_cards.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
