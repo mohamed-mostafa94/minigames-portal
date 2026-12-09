@@ -512,6 +512,14 @@ FRONT_FIRST = ("combat-landing", "punch-boxing-for-dummy")
 TAG_OF = {s: TAG_SLUG for s in TAG_GAMES}
 
 
+# The puzzle shelf is the only one long enough to need splitting. These three cut it by
+# what the games actually are, and each one has its own page under /tag/. The shelf itself
+# still lists every puzzle game: the row is a shortcut, not a replacement.
+PUZZLE_TAGS = (("match-3", {"en": "Match 3", "ar": "مطابقة الثلاث", "fr": "Match 3"}),
+               ("block-puzzles", {"en": "Block puzzles", "ar": "ألعاب المكعّبات", "fr": "Jeux de blocs"}),
+               ("number-puzzles", {"en": "Number puzzles", "ar": "ألعاب الأرقام", "fr": "Jeux de chiffres"}))
+
+
 def tag_href(lang, slug=None):
     return "/%stag/%s/" % ("" if lang == "en" else lang + "/", slug or TAG_SLUG)
 
@@ -1052,6 +1060,9 @@ def build_cat(lang, cat):
     out.append('<p class="b2-catprose">%s</p>' % PROSE[cat][lang])
     if cat == "sports":
         out.append('<p class="b2-taglink"><a href="%s">%s</a></p>' % (tag_href(lang), TAG_LABEL[lang]))
+    if cat == "puzzle":
+        out.append('<p class="b2-taglink">%s</p>' % " · ".join(
+            '<a href="%s">%s</a>' % (tag_href(lang, slug), label[lang]) for slug, label in PUZZLE_TAGS))
     cards = [card(g, lang, eager=(i < 6)) for i, g in enumerate(games)]
     out.append('<div class="b2-g" id="b2g">%s</div>' % "".join(cards[:PAGE_SIZE]))
     out.append(paged_tail(games, lang))

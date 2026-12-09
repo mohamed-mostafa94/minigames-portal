@@ -88,6 +88,77 @@ MATCH3_GAMES = ("super-chains", "match-4", "daruma-matching", "prism-match-3d", 
                 "good-flower-master", "house-design-match-3", "super-candy-jewels",
                 "princess-rescue-fruit-connect", "underwater", "geom-etrys")
 
+TAG_BLOCK = {
+    "en": {
+        "h1": "Block puzzle games you can play in your browser",
+        "title": "Free Block Puzzle Games Online, No Download | Box Games",
+        "desc": "Block puzzles you open in a browser tab: drop the pieces, fill the rows and keep the "
+                "board clear. No download, no account.",
+        "intro": "Block puzzles are the ones where pieces come at you and the board fills from the "
+                 "bottom: drag them into place, complete a row, and watch it clear. A few are ten-by-ten "
+                 "grids, one is a falling-block stacker, and one asks you to pack a van. Every game below "
+                 "opens in the page you are on, with no download and no account.",
+    },
+    "ar": {
+        "h1": "ألعاب المكعّبات التي تُلعب في المتصفح",
+        "title": "ألعاب مكعّبات مجانية أونلاين بدون تحميل | بوكس جيمز",
+        "desc": "ألعاب مكعّبات تفتحها في تبويب المتصفح: أنزل القطع، أكمل الصفوف، وحافظ على اللوحة "
+                "خالية. بدون تحميل وبدون حساب.",
+        "intro": "ألعاب المكعّبات هي التي تأتيك فيها القطع وتمتلئ اللوحة من الأسفل: اسحبها إلى مكانها، "
+                 "أكمل صفاً، وشاهده يختفي. بعضها شبكات عشرة في عشرة، وواحد منها تكديس قطع متساقطة، "
+                 "وآخر يطلب منك تعبئة شاحنة. كل لعبة في هذه الصفحة تفتح في الصفحة التي أنت فيها، "
+                 "بلا تحميل ولا حساب.",
+    },
+    "fr": {
+        "h1": "Jeux de blocs à jouer dans le navigateur",
+        "title": "Jeux de blocs gratuits en ligne, sans téléchargement | Box Games",
+        "desc": "Des jeux de blocs qui s'ouvrent dans un onglet : poser les pièces, compléter les lignes "
+                "et garder le plateau dégagé. Sans téléchargement, sans compte.",
+        "intro": "Les jeux de blocs sont ceux où les pièces arrivent et où le plateau se remplit par le "
+                 "bas : on les glisse en place, on complète une ligne, et elle s'efface. Certains sont des "
+                 "grilles dix sur dix, un autre empile des pièces qui tombent, et un dernier demande de "
+                 "remplir une camionnette. Chaque jeu ci-dessous s'ouvre dans la page où tu es, sans "
+                 "téléchargement ni compte.",
+    },
+}
+
+BLOCK_GAMES = ("blocks", "dd-blocky", "pack-the-van", "10x10-block-puzzle-classic", "tentrix",
+               "jewel-blocks", "2048-x2-merge-blocks", "break-ice")
+
+TAG_NUM = {
+    "en": {
+        "h1": "Number puzzle games you can play in your browser",
+        "title": "Free Number Puzzle Games Online, No Download | Box Games",
+        "desc": "Number puzzles you open in a browser tab: merge the tiles, add up to ten, and fill a "
+                "sudoku grid. No download, no account.",
+        "intro": "Number puzzles put the arithmetic on the board: drop matching numbers together until "
+                 "they merge, add up to exactly ten, or work a sudoku grid. They are the quiet end of the "
+                 "shelf, and the ones below all open in the page you are on, with no download and no account.",
+    },
+    "ar": {
+        "h1": "ألعاب الأرقام التي تُلعب في المتصفح",
+        "title": "ألعاب أرقام وألغاز مجانية أونلاين بدون تحميل | بوكس جيمز",
+        "desc": "ألعاب أرقام تفتحها في تبويب المتصفح: ادمج المربّعات، اجمع حتى عشرة، واملأ شبكة "
+                "سودوكو. بدون تحميل وبدون حساب.",
+        "intro": "ألعاب الأرقام تضع الحساب على اللوحة: أنزل الأرقام المتشابهة حتى تندمج، أو اجمع حتى "
+                 "عشرة بالضبط، أو اعمل على شبكة سودوكو. وهي الطرف الهادئ من الرف، وكلها في هذه الصفحة "
+                 "تفتح في الصفحة التي أنت فيها، بلا تحميل ولا حساب.",
+    },
+    "fr": {
+        "h1": "Jeux de chiffres à jouer dans le navigateur",
+        "title": "Jeux de chiffres et de logique gratuits en ligne | Box Games",
+        "desc": "Des jeux de chiffres qui s'ouvrent dans un onglet : fusionner les tuiles, additionner "
+                "jusqu'à dix, remplir une grille de sudoku. Sans téléchargement, sans compte.",
+        "intro": "Les jeux de chiffres mettent le calcul sur le plateau : faire tomber des nombres "
+                 "identiques jusqu'à la fusion, additionner jusqu'à dix pile, ou remplir une grille de "
+                 "sudoku. C'est le bout tranquille de l'étagère, et tous ceux ci-dessous s'ouvrent dans la "
+                 "page où tu es, sans téléchargement ni compte.",
+    },
+}
+
+NUM_GAMES = ("2048", "drop-the-number-merge-game", "2048-x2-merge-blocks", "get-10", "number-sum",
+             "sudoku", "drop-planets", "watermelon-merging")
+
 SRC = {"en": "category/sports/index.html", "ar": "ar/category/sports/index.html",
        "fr": "fr/category/sports/index.html"}
 
@@ -145,7 +216,8 @@ def build(lang, slug, copy, slugs):
     print("%s: %s (%d games)" % (lang, b2.tag_href(lang, slug), len(games)))
 
 
-TAGS = [(SLUG, TAG, GAMES), ("match-3", TAG_M3, MATCH3_GAMES)]
+TAGS = [(SLUG, TAG, GAMES), ("match-3", TAG_M3, MATCH3_GAMES),
+        ("block-puzzles", TAG_BLOCK, BLOCK_GAMES), ("number-puzzles", TAG_NUM, NUM_GAMES)]
 
 if __name__ == "__main__":
     for slug, copy, slugs in TAGS:

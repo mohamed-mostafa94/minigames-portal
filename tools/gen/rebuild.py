@@ -58,6 +58,7 @@ STEPS = [
     "fix_crumbs.py",
     "fix_footer_cards.py",
     "make_sitemaps.py",
+    "add_tag_sitemaps.py",
     "guard_cards.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
