@@ -5817,6 +5817,1127 @@
     "arcade"
    ],
    "pack": "14"
+  },
+  {
+   "slug": "merge-ant-insect-fusion",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Merge Ant: Insect Fusion",
+    "ar": "Merge Ant: Insect Fusion",
+    "fr": "Merge Ant: Insect Fusion"
+   },
+   "title": {
+    "en": "Merge Ant: Insect Fusion",
+    "ar": "Merge Ant: Insect Fusion",
+    "fr": "Merge Ant: Insect Fusion"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "epic-gaul",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Epic Gaul",
+    "ar": "Epic Gaul",
+    "fr": "Epic Gaul"
+   },
+   "title": {
+    "en": "Epic Gaul",
+    "ar": "Epic Gaul",
+    "fr": "Epic Gaul"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "crazy-gravity",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Crazy Gravity",
+    "ar": "Crazy Gravity",
+    "fr": "Crazy Gravity"
+   },
+   "title": {
+    "en": "Crazy Gravity",
+    "ar": "Crazy Gravity",
+    "fr": "Crazy Gravity"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "color-tower",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Color Tower",
+    "ar": "Color Tower",
+    "fr": "Color Tower"
+   },
+   "title": {
+    "en": "Color Tower",
+    "ar": "Color Tower",
+    "fr": "Color Tower"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "chocolate-block",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Candy Blocks Game",
+    "ar": "Candy Blocks Game",
+    "fr": "Candy Blocks Game"
+   },
+   "title": {
+    "en": "Candy Blocks Game",
+    "ar": "Candy Blocks Game",
+    "fr": "Candy Blocks Game"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "valiant-knight",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Valiant Knight",
+    "ar": "Valiant Knight",
+    "fr": "Valiant Knight"
+   },
+   "title": {
+    "en": "Valiant Knight",
+    "ar": "Valiant Knight",
+    "fr": "Valiant Knight"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "balls-collect-bounce-and-build",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Balls Collect - Bounce & Build!",
+    "ar": "Balls Collect - Bounce & Build!",
+    "fr": "Balls Collect - Bounce & Build!"
+   },
+   "title": {
+    "en": "Balls Collect - Bounce & Build!",
+    "ar": "Balls Collect - Bounce & Build!",
+    "fr": "Balls Collect - Bounce & Build!"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "trick-shot-world-challenge",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Trick Shot - World Challenge",
+    "ar": "Trick Shot - World Challenge",
+    "fr": "Trick Shot - World Challenge"
+   },
+   "title": {
+    "en": "Trick Shot - World Challenge",
+    "ar": "Trick Shot - World Challenge",
+    "fr": "Trick Shot - World Challenge"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "merge-cooking-game",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Merge Cooking Game",
+    "ar": "Merge Cooking Game",
+    "fr": "Merge Cooking Game"
+   },
+   "title": {
+    "en": "Merge Cooking Game",
+    "ar": "Merge Cooking Game",
+    "fr": "Merge Cooking Game"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "time-dungeon",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Time Dungeon",
+    "ar": "Time Dungeon",
+    "fr": "Time Dungeon"
+   },
+   "title": {
+    "en": "Time Dungeon",
+    "ar": "Time Dungeon",
+    "fr": "Time Dungeon"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "super-oscar",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Super Oscar",
+    "ar": "Super Oscar",
+    "fr": "Super Oscar"
+   },
+   "title": {
+    "en": "Super Oscar",
+    "ar": "Super Oscar",
+    "fr": "Super Oscar"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "the-world-of-bob",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "The World Of Bob",
+    "ar": "The World Of Bob",
+    "fr": "The World Of Bob"
+   },
+   "title": {
+    "en": "The World Of Bob",
+    "ar": "The World Of Bob",
+    "fr": "The World Of Bob"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "block-breaker",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Block Breaker",
+    "ar": "Block Breaker",
+    "fr": "Block Breaker"
+   },
+   "title": {
+    "en": "Block Breaker",
+    "ar": "Block Breaker",
+    "fr": "Block Breaker"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "ulimitate-maze",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Ultimate Maze",
+    "ar": "Ultimate Maze",
+    "fr": "Ultimate Maze"
+   },
+   "title": {
+    "en": "Ultimate Maze",
+    "ar": "Ultimate Maze",
+    "fr": "Ultimate Maze"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "screw-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Screw Puzzle : Nuts & Bolts",
+    "ar": "Screw Puzzle : Nuts & Bolts",
+    "fr": "Screw Puzzle : Nuts & Bolts"
+   },
+   "title": {
+    "en": "Screw Puzzle : Nuts & Bolts",
+    "ar": "Screw Puzzle : Nuts & Bolts",
+    "fr": "Screw Puzzle : Nuts & Bolts"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "don-t-drop-the-cup",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Don't Drop The Cup",
+    "ar": "Don't Drop The Cup",
+    "fr": "Don't Drop The Cup"
+   },
+   "title": {
+    "en": "Don't Drop The Cup",
+    "ar": "Don't Drop The Cup",
+    "fr": "Don't Drop The Cup"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "duck-escape",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Duck Escape",
+    "ar": "Duck Escape",
+    "fr": "Duck Escape"
+   },
+   "title": {
+    "en": "Duck Escape",
+    "ar": "Duck Escape",
+    "fr": "Duck Escape"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "magic-kingdom-hex-match",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Magic Kingdom. Hex Match",
+    "ar": "Magic Kingdom. Hex Match",
+    "fr": "Magic Kingdom. Hex Match"
+   },
+   "title": {
+    "en": "Magic Kingdom. Hex Match",
+    "ar": "Magic Kingdom. Hex Match",
+    "fr": "Magic Kingdom. Hex Match"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "ropeway-master",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Ropeway Master",
+    "ar": "Ropeway Master",
+    "fr": "Ropeway Master"
+   },
+   "title": {
+    "en": "Ropeway Master",
+    "ar": "Ropeway Master",
+    "fr": "Ropeway Master"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "queen-of-the-maze",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Queen of the Maze",
+    "ar": "Queen of the Maze",
+    "fr": "Queen of the Maze"
+   },
+   "title": {
+    "en": "Queen of the Maze",
+    "ar": "Queen of the Maze",
+    "fr": "Queen of the Maze"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "candy-bounce",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Candy Bounce",
+    "ar": "Candy Bounce",
+    "fr": "Candy Bounce"
+   },
+   "title": {
+    "en": "Candy Bounce",
+    "ar": "Candy Bounce",
+    "fr": "Candy Bounce"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "fall-pumpkin",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Fall Pumpkin",
+    "ar": "Fall Pumpkin",
+    "fr": "Fall Pumpkin"
+   },
+   "title": {
+    "en": "Fall Pumpkin",
+    "ar": "Fall Pumpkin",
+    "fr": "Fall Pumpkin"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "desert-block-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Desert Block Puzzle",
+    "ar": "Desert Block Puzzle",
+    "fr": "Desert Block Puzzle"
+   },
+   "title": {
+    "en": "Desert Block Puzzle",
+    "ar": "Desert Block Puzzle",
+    "fr": "Desert Block Puzzle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "santas-secret-gift",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Santas Secret Gift",
+    "ar": "Santas Secret Gift",
+    "fr": "Santas Secret Gift"
+   },
+   "title": {
+    "en": "Santas Secret Gift",
+    "ar": "Santas Secret Gift",
+    "fr": "Santas Secret Gift"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "choosethecolor",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "ChooseTheColor",
+    "ar": "ChooseTheColor",
+    "fr": "ChooseTheColor"
+   },
+   "title": {
+    "en": "ChooseTheColor",
+    "ar": "ChooseTheColor",
+    "fr": "ChooseTheColor"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "arrow-legacy",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Arrow Legacy",
+    "ar": "Arrow Legacy",
+    "fr": "Arrow Legacy"
+   },
+   "title": {
+    "en": "Arrow Legacy",
+    "ar": "Arrow Legacy",
+    "fr": "Arrow Legacy"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "somersault-ninja-samurai-ninja-jump",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Somersault Ninja-Samurai Ninja Jump",
+    "ar": "Somersault Ninja-Samurai Ninja Jump",
+    "fr": "Somersault Ninja-Samurai Ninja Jump"
+   },
+   "title": {
+    "en": "Somersault Ninja-Samurai Ninja Jump",
+    "ar": "Somersault Ninja-Samurai Ninja Jump",
+    "fr": "Somersault Ninja-Samurai Ninja Jump"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "labyrinth",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "100 Seconds Labyrinth",
+    "ar": "100 Seconds Labyrinth",
+    "fr": "100 Seconds Labyrinth"
+   },
+   "title": {
+    "en": "100 Seconds Labyrinth",
+    "ar": "100 Seconds Labyrinth",
+    "fr": "100 Seconds Labyrinth"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "jump-jump-arcade",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Jump Jump Arcade",
+    "ar": "Jump Jump Arcade",
+    "fr": "Jump Jump Arcade"
+   },
+   "title": {
+    "en": "Jump Jump Arcade",
+    "ar": "Jump Jump Arcade",
+    "fr": "Jump Jump Arcade"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "jump-the-block",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Jump the Block",
+    "ar": "Jump the Block",
+    "fr": "Jump the Block"
+   },
+   "title": {
+    "en": "Jump the Block",
+    "ar": "Jump the Block",
+    "fr": "Jump the Block"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "level-eaten",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Level EATEN!",
+    "ar": "Level EATEN!",
+    "fr": "Level EATEN!"
+   },
+   "title": {
+    "en": "Level EATEN!",
+    "ar": "Level EATEN!",
+    "fr": "Level EATEN!"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "hexa-sort-3d",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Hexa Sort 3D",
+    "ar": "Hexa Sort 3D",
+    "fr": "Hexa Sort 3D"
+   },
+   "title": {
+    "en": "Hexa Sort 3D",
+    "ar": "Hexa Sort 3D",
+    "fr": "Hexa Sort 3D"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "xmas-furious",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Xmas Furious",
+    "ar": "Xmas Furious",
+    "fr": "Xmas Furious"
+   },
+   "title": {
+    "en": "Xmas Furious",
+    "ar": "Xmas Furious",
+    "fr": "Xmas Furious"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "push-the-block",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Push the block",
+    "ar": "Push the block",
+    "fr": "Push the block"
+   },
+   "title": {
+    "en": "Push the block",
+    "ar": "Push the block",
+    "fr": "Push the block"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "two-for-2-match-the-numbers",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Two x2",
+    "ar": "Two x2",
+    "fr": "Two x2"
+   },
+   "title": {
+    "en": "Two x2",
+    "ar": "Two x2",
+    "fr": "Two x2"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "ghost-float",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Ghost Float",
+    "ar": "Ghost Float",
+    "fr": "Ghost Float"
+   },
+   "title": {
+    "en": "Ghost Float",
+    "ar": "Ghost Float",
+    "fr": "Ghost Float"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "stone-miner-idle",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Stone Miner Idle",
+    "ar": "Stone Miner Idle",
+    "fr": "Stone Miner Idle"
+   },
+   "title": {
+    "en": "Stone Miner Idle",
+    "ar": "Stone Miner Idle",
+    "fr": "Stone Miner Idle"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "ice-cream-truck",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Ice Cream Truck",
+    "ar": "Ice Cream Truck",
+    "fr": "Ice Cream Truck"
+   },
+   "title": {
+    "en": "Ice Cream Truck",
+    "ar": "Ice Cream Truck",
+    "fr": "Ice Cream Truck"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "blockminer-run",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Blockminer Run",
+    "ar": "Blockminer Run",
+    "fr": "Blockminer Run"
+   },
+   "title": {
+    "en": "Blockminer Run",
+    "ar": "Blockminer Run",
+    "fr": "Blockminer Run"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "happy-fruit-game",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Happy Fruit Game",
+    "ar": "Happy Fruit Game",
+    "fr": "Happy Fruit Game"
+   },
+   "title": {
+    "en": "Happy Fruit Game",
+    "ar": "Happy Fruit Game",
+    "fr": "Happy Fruit Game"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "katana-fruits",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Katana Fruits",
+    "ar": "Katana Fruits",
+    "fr": "Katana Fruits"
+   },
+   "title": {
+    "en": "Katana Fruits",
+    "ar": "Katana Fruits",
+    "fr": "Katana Fruits"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "physical-balls-2048",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Physical Balls 2048",
+    "ar": "Physical Balls 2048",
+    "fr": "Physical Balls 2048"
+   },
+   "title": {
+    "en": "Physical Balls 2048",
+    "ar": "Physical Balls 2048",
+    "fr": "Physical Balls 2048"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "color-bouncer-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Color Bouncer Puzzle",
+    "ar": "Color Bouncer Puzzle",
+    "fr": "Color Bouncer Puzzle"
+   },
+   "title": {
+    "en": "Color Bouncer Puzzle",
+    "ar": "Color Bouncer Puzzle",
+    "fr": "Color Bouncer Puzzle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "rings-rotate",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Rings Rotate",
+    "ar": "Rings Rotate",
+    "fr": "Rings Rotate"
+   },
+   "title": {
+    "en": "Rings Rotate",
+    "ar": "Rings Rotate",
+    "fr": "Rings Rotate"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "puzzles-fantastic-creatures",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Puzzles - Fantastic Creatures",
+    "ar": "Puzzles - Fantastic Creatures",
+    "fr": "Puzzles - Fantastic Creatures"
+   },
+   "title": {
+    "en": "Puzzles - Fantastic Creatures",
+    "ar": "Puzzles - Fantastic Creatures",
+    "fr": "Puzzles - Fantastic Creatures"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "dot-link-puzzle-game-connect-the-dots",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Dot Link Puzzle - Connect the Dots",
+    "ar": "Dot Link Puzzle - Connect the Dots",
+    "fr": "Dot Link Puzzle - Connect the Dots"
+   },
+   "title": {
+    "en": "Dot Link Puzzle - Connect the Dots",
+    "ar": "Dot Link Puzzle - Connect the Dots",
+    "fr": "Dot Link Puzzle - Connect the Dots"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "tribe-escape",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Tribe Escape",
+    "ar": "Tribe Escape",
+    "fr": "Tribe Escape"
+   },
+   "title": {
+    "en": "Tribe Escape",
+    "ar": "Tribe Escape",
+    "fr": "Tribe Escape"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "flying-bat",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Flying Bat",
+    "ar": "Flying Bat",
+    "fr": "Flying Bat"
+   },
+   "title": {
+    "en": "Flying Bat",
+    "ar": "Flying Bat",
+    "fr": "Flying Bat"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "super-retro-ping-pong",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Super Retro Ping-Pong",
+    "ar": "Super Retro Ping-Pong",
+    "fr": "Super Retro Ping-Pong"
+   },
+   "title": {
+    "en": "Super Retro Ping-Pong",
+    "ar": "Super Retro Ping-Pong",
+    "fr": "Super Retro Ping-Pong"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "unlock-the-pattern",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Unlock the Pattern",
+    "ar": "Unlock the Pattern",
+    "fr": "Unlock the Pattern"
+   },
+   "title": {
+    "en": "Unlock the Pattern",
+    "ar": "Unlock the Pattern",
+    "fr": "Unlock the Pattern"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "turn-on-the-green-lights",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Turn On the Green Lights",
+    "ar": "Turn On the Green Lights",
+    "fr": "Turn On the Green Lights"
+   },
+   "title": {
+    "en": "Turn On the Green Lights",
+    "ar": "Turn On the Green Lights",
+    "fr": "Turn On the Green Lights"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "glass-quest",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Glass Quest",
+    "ar": "Glass Quest",
+    "fr": "Glass Quest"
+   },
+   "title": {
+    "en": "Glass Quest",
+    "ar": "Glass Quest",
+    "fr": "Glass Quest"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "invaders-destruction",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Invaders Destruction",
+    "ar": "Invaders Destruction",
+    "fr": "Invaders Destruction"
+   },
+   "title": {
+    "en": "Invaders Destruction",
+    "ar": "Invaders Destruction",
+    "fr": "Invaders Destruction"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "power-grid",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Power Grid",
+    "ar": "Power Grid",
+    "fr": "Power Grid"
+   },
+   "title": {
+    "en": "Power Grid",
+    "ar": "Power Grid",
+    "fr": "Power Grid"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "captain-space",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Captain Space",
+    "ar": "Captain Space",
+    "fr": "Captain Space"
+   },
+   "title": {
+    "en": "Captain Space",
+    "ar": "Captain Space",
+    "fr": "Captain Space"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "network-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Network - Puzzle",
+    "ar": "Network - Puzzle",
+    "fr": "Network - Puzzle"
+   },
+   "title": {
+    "en": "Network - Puzzle",
+    "ar": "Network - Puzzle",
+    "fr": "Network - Puzzle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "push-out-puzzle-adventure",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Push Out - Puzzle Adventure",
+    "ar": "Push Out - Puzzle Adventure",
+    "fr": "Push Out - Puzzle Adventure"
+   },
+   "title": {
+    "en": "Push Out - Puzzle Adventure",
+    "ar": "Push Out - Puzzle Adventure",
+    "fr": "Push Out - Puzzle Adventure"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "lasers-and-slimes",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Lasers and Slimes",
+    "ar": "Lasers and Slimes",
+    "fr": "Lasers and Slimes"
+   },
+   "title": {
+    "en": "Lasers and Slimes",
+    "ar": "Lasers and Slimes",
+    "fr": "Lasers and Slimes"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "15"
+  },
+  {
+   "slug": "finger-heart-monster-refill",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Finger Heart Monster Refill",
+    "ar": "Finger Heart Monster Refill",
+    "fr": "Finger Heart Monster Refill"
+   },
+   "title": {
+    "en": "Finger Heart Monster Refill",
+    "ar": "Finger Heart Monster Refill",
+    "fr": "Finger Heart Monster Refill"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "15"
   }
  ]
 }
