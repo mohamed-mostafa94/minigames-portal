@@ -13,14 +13,24 @@ ROOT = Path(__file__).resolve().parents[2]
 PAGES = sorted(list((ROOT / "game").glob("*/index.html")) +
                list((ROOT / "ar" / "game").glob("*/index.html")) +
                list((ROOT / "fr" / "game").glob("*/index.html")))
-SIZE = re.compile(r"\s*[-\u2013]\s*10\s*(?:MB|Mo|ميجابايت)\b")
+LABEL = re.compile(r'class="play-label" id="playLabel"[^>]*>[^<]*')
+WORDS = {"ar": "العب", "fr": "Jouer"}
+
+
+def plain(page, word):
+    """One word, the same in every state: a button that says Play is correct whichever state it is in."""
+    def repl(m):
+        return ('class="play-label" id="playLabel" data-cost="%s" data-loading="%s" '
+                'data-cached="%s">%s' % (word, word, word, word))
+    return LABEL.sub(repl, page)
 
 
 def main():
     changed = 0
     for page in PAGES:
         s = page.read_text(encoding="utf-8")
-        new = SIZE.sub("", s)
+        lang = "ar" if "/ar/" in str(page) else ("fr" if "/fr/" in str(page) else "en")
+        new = plain(s, WORDS.get(lang, "Play"))
         if new != s:
             page.write_text(new, encoding="utf-8")
             changed += 1

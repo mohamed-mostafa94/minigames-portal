@@ -45,7 +45,7 @@ MANIFEST = [
     "inventory_1.json",
     "inventory_2.json",
     "openings.json",
-] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json"]
+] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json", "32_own_build_copy_fixes.json"]
 
 
 def rows():
@@ -78,10 +78,11 @@ def rows():
     # runner already applies rather than teaching every branch a second vocabulary.
     norm = []
     for r in out:
-        if "kind" not in r:
-            r = dict(r)
+        r = dict(r)
+        if "old_text" in r or "new_text" in r:
             r["old"] = r.pop("old_text", r.get("old", ""))
             r["new"] = r.pop("new_text", r.get("new", ""))
+        if "kind" not in r:
             # these rows carry whole block markup in old_text and new_text, so they are plain
             # replacements even where the block sits in the FAQ: apply_answer takes a question
             # string, not a paragraph, and routing them there loses every one of them.

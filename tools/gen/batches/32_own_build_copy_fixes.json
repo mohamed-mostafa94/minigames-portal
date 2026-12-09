@@ -1,0 +1,26 @@
+[
+ {
+  "slug": "snake",
+  "lang": "en",
+  "block": "body",
+  "kind": "replace",
+  "old_text": "A round lasts as long as you can keep the snake out of its own body, which at the start is about twenty seconds and later is a matter of nerve.",
+  "new_text": "A round lasts as long as you can keep the snake out of its own body."
+ },
+ {
+  "slug": "snake",
+  "lang": "en",
+  "block": "body",
+  "kind": "replace",
+  "old_text": " Most players find the walled mode easier to start with and the open mode easier to survive in.",
+  "new_text": ""
+ },
+ {
+  "slug": "blocks",
+  "lang": "en",
+  "block": "body",
+  "kind": "replace",
+  "old_text": "Block Puzzle is the calm one. A ten by ten grid, three pieces at a time offered to you at the bottom of the screen, and one simple job: drag a piece onto the grid to fill rows and columns.",
+  "new_text": "Block Puzzle is the calm one. This one is our own build for the browser: a ten by ten grid, three pieces at a time offered to you at the bottom of the screen, and one simple job: drag a piece onto the grid to fill rows and columns."
+ }
+]
