@@ -33,8 +33,9 @@ def main():
         def sub(m):
             slug, size, ver = m.group(1), m.group(2), int(m.group(3))
             key = (slug, size)
-            if (ICONS / m.group(0)).exists():
-                return m.group(0)          # the file the page asks for is there: leave it alone
+            # Point at the newest version even when the old file still exists: the newest tile is
+            # the current art, and a page left on v3 kept serving the unframed icons after the
+            # house frame shipped as v4. Only a slug with nothing on disk is left as it is.
             if key not in cache:
                 cache[key] = newest(slug, size)
             n = cache[key]

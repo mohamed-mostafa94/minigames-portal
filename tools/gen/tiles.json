@@ -478,5 +478,226 @@
  },
  "sand-truck": {
   "src": "12bac6e83dce49fe38bb1442fa7c47a6dccbf2e6"
+ },
+ "save-the-planet": {
+  "src": "a58a2970bcb4e77b9b423eba640560270ed44c5d"
+ },
+ "scampurr": {
+  "src": "94663ca3d5718e6bf2948abaa53b351ec1ae828b"
+ },
+ "screw-drop-match": {
+  "src": "dd8d8e00e669ce622bcfb5065ed4313cc0d67b1d"
+ },
+ "seat-the-guests": {
+  "src": "78bf71d103c55930c7cd9e220b1663fd59d6441d"
+ },
+ "size-up": {
+  "src": "73ad705d529ba00a229fa2b621f777d0cdd0a8be"
+ },
+ "slope-racing-3d": {
+  "src": "259f9fd145f74bddaa6a3ae616d249e06b12df6a"
+ },
+ "snake": {
+  "src": "b2a8b9fd4bcc55973059830710cef59fb94efb30"
+ },
+ "snow-mo-cannon-shooting-game": {
+  "src": "449050d5c2524c1b06847aa48162ad809f18ce89"
+ },
+ "solitaire-master": {
+  "src": "a0e303f45bd3ac218f277e1e7625024c0910db9e"
+ },
+ "space-tower-defense": {
+  "src": "5e6d4a142a479cede866e239d57d1944bc379187"
+ },
+ "speed-pool-king": {
+  "src": "0311d51b03e6ee9516912731a912b56d54964151"
+ },
+ "spin-unlock": {
+  "src": "ed5df80047e5674d006e9e06a9d9d4d3e466d6f8"
+ },
+ "spooky-merge": {
+  "src": "dbbdae394e6b81dac8540b7b890909d5f1418c2e"
+ },
+ "squad-tower": {
+  "src": "348cbfa5bef13cd9134feced1e650a9d4372f46c"
+ },
+ "stickman-archero-fight": {
+  "src": "360bae5bdcdcc68edf57a20944dcdac5c4f78987"
+ },
+ "stickman-assault-prison-strike": {
+  "src": "da9655abe57dfefd9afb9ab36c6badc848622f2c"
+ },
+ "stickman-simulator-final-battle": {
+  "src": "385c8c470c9e88aa0d59978417281392ead25d04"
+ },
+ "stickman-street-fighting": {
+  "src": "e927d5675eeedb6855e424a88ca964fa8b6343e5"
+ },
+ "street-ball-jam": {
+  "src": "fe2936930428e5ac5cf08647bd80fd94744adf7a"
+ },
+ "strike-galaxy-attack": {
+  "src": "9645be3c27a69d34a5fb7c722d92b4ff3532410c"
+ },
+ "strykon": {
+  "src": "56e3f2c298dd421e49f798b90b53f8fb7699d7ec"
+ },
+ "subway-sprint-3d": {
+  "src": "de74fce4988f17a6587e13a1cf4cc87f592412c2"
+ },
+ "sudoku": {
+  "src": "df54b452edd3e1a7f0642744af256d607a1c57f6"
+ },
+ "super-candy-jewels": {
+  "src": "8a86328e8085aeba331d74c4e19531416706f7dd"
+ },
+ "super-chains": {
+  "src": "2be1c6da9c6b31e0fca013f37cdbe64ddab3f995"
+ },
+ "super-watermelon": {
+  "src": "1e9872eaaf39c94fe464aad99615a4e9cfeaada8"
+ },
+ "supercars-zombie-driving": {
+  "src": "302b7167c4fa8afa6f1cc5aefbd60a8f8dd60638"
+ },
+ "sweet-candy-mania": {
+  "src": "6c65b96ad1045b317777f2a2fdf3594e1c7a92fc"
+ },
+ "swipy-basketball": {
+  "src": "b1df0fa83529ee0a25cf3f1e4a6b14f017e5a98c"
+ },
+ "tank-duel": {
+  "src": "852113983c13f158101fe2406b986a87cf2d0582"
+ },
+ "tennis-1vs1": {
+  "src": "b582f4ae2aaf7ac156e095a1dba4916e8a3ea777"
+ },
+ "tennis-open-2020": {
+  "src": "43e0f3ff479cec453f2f8ede89bd1664ae7c9395"
+ },
+ "tentrix": {
+  "src": "9623f6bfe38d8fae7d07d4e4c121cd069263ef11"
+ },
+ "the-lost-city-puzzle-match-3": {
+  "src": "773215a8c5b7bcf8189a311121ee4895eb4d4086"
+ },
+ "thief-puzzle": {
+  "240": 4,
+  "src": "ef2ec0174d194c46e2f67e37e68fae157919af72"
+ },
+ "tic-tac-toe-mania": {
+  "120": 4,
+  "240": 4,
+  "src": "6f7a1a0b6003b281331b0339c4b573ee58761e31"
+ },
+ "tiny-boxes": {
+  "120": 4,
+  "240": 4,
+  "src": "4eb3299dcfdb7b798d5ebf59e0acc0c6a8a88cac"
+ },
+ "tiny-tomb": {
+  "120": 4,
+  "240": 4,
+  "src": "56809cad19e3e68ca57953637ac567f53fc57722"
+ },
+ "toss-ammo": {
+  "120": 4,
+  "240": 4,
+  "src": "b065059db05d45e1afec751b48f3d168af57296d"
+ },
+ "tower-crush": {
+  "120": 4,
+  "240": 4,
+  "src": "7434fd7c6330939d610d825dd01e8dbcab8fc3ec"
+ },
+ "triangle-way": {
+  "120": 4,
+  "240": 4,
+  "src": "3e9aaecfb4475524938e8fb557bf494bfe708cab"
+ },
+ "turbo-dismounting": {
+  "120": 4,
+  "240": 4,
+  "src": "0371075d3fd1843646f9e841c9a63fa47146610e"
+ },
+ "underwater": {
+  "120": 4,
+  "240": 4,
+  "src": "8a09cb28e1dcbd5fd8e899d1e9a384bdbcf8a62d"
+ },
+ "vegan-quest": {
+  "120": 4,
+  "240": 4,
+  "src": "2938143448e241766c0cacfdc5efb8dcedcf1126"
+ },
+ "vinyl-sort": {
+  "120": 4,
+  "240": 4,
+  "src": "385216ea6c0a2862add9db8ba4b163a2639d7f59"
+ },
+ "war-of-tanks-3d": {
+  "120": 4,
+  "240": 4,
+  "src": "769f8973edba984c67bfb7e0af4c72441f16759c"
+ },
+ "war-the-knights": {
+  "120": 4,
+  "240": 4,
+  "src": "f531e867a81862c4e5c2d31c426218854b0b39f7"
+ },
+ "water-sort-puzzle": {
+  "120": 4,
+  "240": 4,
+  "src": "54bda668d8f289c500957d3af7bc127663b63bfe"
+ },
+ "watermelon-merging": {
+  "120": 4,
+  "240": 4,
+  "src": "a805cfb6b269363bbea5c8b77815503a5d937bd4"
+ },
+ "wild-west-gun-game": {
+  "120": 4,
+  "240": 4,
+  "src": "d3492588f4cf75af5a26575d32a8721c3259cd91"
+ },
+ "world-cup-flag-match": {
+  "120": 4,
+  "240": 4,
+  "src": "d8fc72f28a28cacf78a695ec6d04f301e58c8e9b"
+ },
+ "world-of-wartanks": {
+  "120": 4,
+  "240": 4,
+  "src": "34b60e69924dd8d94b80caa1d0b2e5aa904c52e5"
+ },
+ "worms-zone": {
+  "120": 4,
+  "240": 4,
+  "src": "9268f20812a93b92ae2774ebb84051938964a885"
+ },
+ "ww1-battle-simulator": {
+  "120": 4,
+  "240": 4,
+  "src": "ee27def0db71c83eb23ffcdb78ac6d4581c0cdbb"
+ },
+ "ww2-call-of-sniper": {
+  "120": 4,
+  "240": 4,
+  "src": "8c92bf13924c4c062c2dc26a49fda968304749bd"
+ },
+ "yarn-untangled": {
+  "120": 4,
+  "240": 4,
+  "src": "a0508cac76dfecb5d3230d467cf043b4bd80b2d3"
+ },
+ "yenemy-io": {
+  "120": 4,
+  "240": 4,
+  "src": "d70cf2893fbf6cb124a256455ffcc7d02dad2776"
+ },
+ "zombie-fortress-defense-empire": {
+  "120": 4,
+  "240": 4,
+  "src": "6384cbf667f3ae51f31dfa1a724bbfedb4292456"
  }
 }
