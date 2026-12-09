@@ -97,6 +97,8 @@ STEPS = [
     "check_og.py",
     # Every tile a page asks for must exist, or the grid shows the placeholder instead of art.
     "check_tiles.py",
+    # Every game page must open its own game, on one of the two approved publisher hosts.
+    "check_embeds.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose

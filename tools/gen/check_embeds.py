@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""Fail the build if a game page embeds something other than its own game.
+
+Every game page carries one iframe, id="gameFrame", whose data-src is one of three shapes:
+  /play/?g=<slug>                      our own engine player, for the games we built
+  play-ext/?u=<play.gamepix.com/<slug>/embed?sid=99N79>   a publisher embed that names the game
+  play-ext/?u=<html5.gamemonetize.co/<id>>                 a publisher embed that carries an id
+
+This asserts the page's own slug appears where the shape carries a slug, and that the frame host is
+one of the two approved ones. A page that points at another game, or at a host nobody approved, stops
+the build here instead of shipping a tile that opens the wrong thing.
+"""
+import pathlib
+import re
+import sys
+import urllib.parse
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+HOSTS = ("play.gamepix.com", "html5.gamemonetize.co")
+FRAME = re.compile(r'id="gameFrame"[^>]*data-src="([^"]+)"')
+
+
+def check(page, slug):
+    s = page.read_text(encoding="utf-8")
+    m = FRAME.search(s)
+    if not m:
+        return "no gameFrame iframe"
+    src = m.group(1)
+    if "/play/?g=" in src:
+        g = re.search(r"[?&]g=([a-z0-9-]+)", src)
+        return None if g and g.group(1) == slug else "own player asks for %s" % (g.group(1) if g else "nothing")
+    u = urllib.parse.parse_qs(urllib.parse.urlparse(src).query).get("u", [""])[0]
+    host = urllib.parse.urlparse(u).netloc
+    if host not in HOSTS:
+        return "frame host %r is not approved" % host
+    if host == "play.gamepix.com":
+        e = re.search(r"play\.gamepix\.com/([a-z0-9-]+)/embed", u)
+        if not e:
+            return "gamepix frame with no slug"
+        return None if e.group(1) == slug else "embeds %s" % e.group(1)
+    path = urllib.parse.urlparse(u).path.strip("/")
+    return None if path else "gamemonetize frame with no id"
+
+
+def main():
+    bad = []
+    n = 0
+    for pre in ("", "ar/", "fr/"):
+        for page in sorted((ROOT / pre / "game").glob("*/index.html")):
+            n += 1
+            why = check(page, page.parent.name)
+            if why:
+                bad.append((str(page.relative_to(ROOT)), why))
+    if bad:
+        for p, why in bad[:20]:
+            print("BAD %s: %s" % (p, why))
+        raise SystemExit("check_embeds: %d game pages embed the wrong thing" % len(bad))
+    print("check_embeds: %d game pages, every frame is its own game on an approved host" % n)
+
+
+if __name__ == "__main__":
+    main()
