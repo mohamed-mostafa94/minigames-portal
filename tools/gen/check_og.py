@@ -24,6 +24,9 @@ def main():
             if not img or "/assets/og/" not in img.group(1):
                 bad.append((str(f.relative_to(ROOT)), "og:image"))
                 continue
+            rel = img.group(1).split("boxgames.online/", 1)[-1]
+            if not (ROOT / rel).exists():
+                bad.append((str(f.relative_to(ROOT)), "card exists on disk"))
             if '<meta property="og:image:width" content="1200">' not in s:
                 bad.append((str(f.relative_to(ROOT)), "width"))
             if '<meta property="og:image:height" content="630">' not in s:

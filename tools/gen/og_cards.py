@@ -90,8 +90,13 @@ def audit(files):
             got = m.group(1)
             if want and got != want:
                 bad.append((f, key, got))
-            if key == "og:image" and "/assets/og/" not in got:
-                bad.append((f, key, got))
+            if key == "og:image":
+                if "/assets/og/" not in got:
+                    bad.append((f, key, got))
+                # the card has to exist on disk: a share tag that 404s is worse than the default card
+                rel = got.split("boxgames.online/", 1)[-1]
+                if not (ROOT / rel).exists():
+                    bad.append((f, "card exists on disk", rel))
     return bad
 
 

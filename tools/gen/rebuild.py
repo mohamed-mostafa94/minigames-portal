@@ -87,6 +87,9 @@ STEPS = [
     # pages whose section is unpublished point at the games list, not at the dead section
     "fix_unpublished_cat_links.py",
     "guard_cards.py",
+    # Again, last of all: og:image:alt is the page title, and the Arabic title and h1 fixers run
+    # after version_assets, so a single early pass leaves the alt text on the old title.
+    "og_cards.py",
     # Last of all, after every page-rewriting step: a game page that lost its share card stops the build.
     "check_og.py",
 ]
