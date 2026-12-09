@@ -390,7 +390,7 @@ function step(dt) {
 }
 
 // ---------------------------------------------------------------- camera: one finger, one hand
-const cam = { yaw: 0, pitch: 0.45, dist: innerWidth < innerHeight ? 13 : 14, tx: 0, ty: 1.5, tz: 0 };
+const cam = { yaw: 0, pitch: innerWidth < innerHeight ? 0.30 : 0.45, dist: innerWidth < innerHeight ? 13 : 14, tx: 0, ty: 1.5, tz: 0 };
 let pinch0 = 0, dragId = null, lx = 0, ly = 0;
 const canvas = renderer.domElement;
 
