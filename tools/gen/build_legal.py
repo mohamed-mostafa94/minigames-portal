@@ -72,7 +72,7 @@ def build(slug, lang):
     t = t.replace(old_desc, spec["desc"])
 
     # 4. h1 text: also the crumb label and the ld+json name
-    old_h1 = re.search(r"<h1>([^<]*)</h1>", src).group(1)
+    old_h1 = re.search(r"<h1[^>]*>([^<]*)</h1>", src).group(1)
     t = t.replace(old_h1, spec["h1"])
 
     # 5. the article body
