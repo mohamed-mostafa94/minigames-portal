@@ -14,7 +14,7 @@ import pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 CARD = re.compile(r'<a class="b2-c"[^>]*>.*?</a>', re.S)
 IMG = re.compile(r'<img\b[^>]*>', re.S)
-FIRST = 6
+FIRST = 12
 
 
 def promote(img):
