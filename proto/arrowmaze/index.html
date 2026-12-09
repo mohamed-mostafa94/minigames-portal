@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#421B86">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="googlebot" content="noindex,nofollow,noarchive">
+<title>Arrow Maze</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23421B86'/%3E%3Cpath d='M14 22h16l-5-5M50 32H31l5-5M14 44h22l-5-5' fill='none' stroke='%23fff' stroke-width='4.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>window.GamePixConfig = { lifecycle: 'manual' };</script>
+<script src="https://integration.gamepix.com/sdk/v3/gamepix.sdk.js"></script>
+</head>
+<body>
+<div id="bg"></div>
+<div id="bgveil"></div>
+
+<div id="app">
+
+  <section class="screen" id="s-home">
+    <div class="topbar">
+      <button class="pill" id="home-coins"><span class="coin"></span><b id="home-coins-n">50</b></button>
+      <button class="icon-btn" id="home-settings" aria-label="Settings">
+        <svg viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.5-2-3.4-2.3 1a7.6 7.6 0 0 0-1.7-1L15 3.5H9L8.6 6a7.6 7.6 0 0 0-1.7 1l-2.3-1-2 3.4L4.6 11a7.6 7.6 0 0 0 0 2l-2 1.5 2 3.4 2.3-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h6l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.3 1 2-3.4-2-1.5Z"/></svg>
+      </button>
+    </div>
+    <div class="home-mid">
+      <div class="mark">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="1" y="1" width="62" height="62" rx="15" fill="#fff" opacity=".92"/>
+          <path d="M14 20h16l-5-5" fill="none" stroke="#7A4FE0" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M50 27H31l5-5" fill="none" stroke="#1ED3C0" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 45h22l-5-5" fill="none" stroke="#8A3FFC" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1 id="home-title">Arrow Maze</h1>
+      <p class="tagline" id="home-tagline"></p>
+    </div>
+    <div class="home-btns">
+      <button class="btn primary big" id="btn-play"></button>
+      <div class="row2">
+        <button class="btn ghost" id="btn-levels"></button>
+        <button class="btn ghost" id="btn-shop"></button>
+      </div>
+      <p class="tiny" id="home-progress"></p>
+    </div>
+  </section>
+
+  <section class="screen" id="s-levels">
+    <header class="bar">
+      <button class="icon-btn back" data-go="home"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <h2 id="lv-title"></h2>
+      <span class="spacer"></span>
+    </header>
+    <div class="grid-wrap"><div id="lv-grid" class="lv-grid"></div></div>
+    <footer class="pager">
+      <button class="btn ghost sm" id="lv-prev">‹</button>
+      <span id="lv-page"></span>
+      <button class="btn ghost sm" id="lv-next">›</button>
+    </footer>
+  </section>
+
+  <section class="screen" id="s-shop">
+    <header class="bar">
+      <button class="icon-btn back" data-go="home"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <h2 id="shop-title"></h2>
+      <span class="spacer"></span>
+    </header>
+    <div class="pad">
+      <div class="balance"><span class="coin big"></span><b id="shop-coins">0</b></div>
+      <button class="card-btn" id="shop-ad"><span class="card-ic"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M10 9.5l5 2.5-5 2.5z" fill="#421B86" stroke="none"/></svg></span><span class="card-tx"><b id="shop-ad-t"></b><small id="shop-ad-s"></small></span></button>
+      <div class="price-list" id="shop-prices"></div>
+      <p class="tiny" id="shop-note"></p>
+    </div>
+  </section>
+
+  <section class="screen" id="s-settings">
+    <header class="bar">
+      <button class="icon-btn back" data-go="home"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <h2 id="set-title"></h2>
+      <span class="spacer"></span>
+    </header>
+    <div class="pad">
+      <div class="set-row"><span id="set-sound-l"></span><button class="switch" id="set-sound"><i></i></button></div>
+      <div class="set-row"><span id="set-haptics-l"></span><button class="switch" id="set-haptics"><i></i></button></div>
+      <div class="set-col"><span id="set-lang-l"></span><div id="lang-list" class="lang-list"></div></div>
+      <div class="set-col"><span id="set-about-l"></span><p class="tiny" id="set-about-b"></p><p class="tiny" id="set-version"></p></div>
+      <button class="btn danger" id="set-reset"></button>
+    </div>
+  </section>
+
+  <section class="screen" id="s-game">
+    <header class="ghead">
+      <button class="icon-btn back" id="g-back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="gtitle"><span id="g-level"></span><span class="chip hide" id="g-chip"></span><span class="chip peak hide" id="g-chip2"></span></div>
+      <button class="pill" id="g-coins"><span class="coin"></span><b id="g-coins-n">0</b></button>
+    </header>
+    <div class="ghud">
+      <div class="stat"><svg class="sic" viewBox="0 0 24 24"><path d="M3 12h11l-3-3M3 18h11l-3-3M3 6h11l-3-3"/></svg><b id="g-arrows">0</b></div>
+      <div class="stat" id="g-lives"></div>
+      <div class="stat hide" id="g-timer"></div>
+    </div>
+    <div class="boardwrap"><canvas id="board"></canvas></div>
+    <footer class="gfoot">
+      <button class="tool" id="t-hint">
+        <svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3Z"/></svg>
+        <small id="t-hint-n"></small>
+      </button>
+      <button class="tool" id="t-restart">
+        <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v5h5"/></svg>
+        <small id="t-restart-n"></small>
+      </button>
+      <button class="tool" id="t-grid">
+        <svg viewBox="0 0 24 24"><path d="M4 4h.01M12 4h.01M20 4h.01M4 12h.01M12 12h.01M20 12h.01M4 20h.01M12 20h.01M20 20h.01" stroke-width="2.6"/></svg>
+        <small id="t-grid-n"></small>
+      </button>
+    </footer>
+  </section>
+
+</div>
+
+<div id="overlay" class="hide"><div class="sheet" id="sheet"></div></div>
+<div id="toast" class="hide"></div>
+<div id="loader"><div class="lwrap"><div class="lmark"></div><div class="lbar"><i id="lprog"></i></div></div></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
