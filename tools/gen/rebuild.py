@@ -151,6 +151,11 @@ STEPS = [
     # A tree that lost the theme must not get a build tag: this is the check that
     # would have caught the 20:05 build before it was pushed.
     "check_theme.py",
+    # Two top-level bindings of the same name in one page stop that page's script
+    # parsing at all. That is what broke the play wrapper at 21:10 today: the theme
+    # bootstrap's var t against the wrapper's own const t, and the frame URL was
+    # valid the whole time, so nothing else could see it.
+    "check_theme_bindings.py",
     "version_assets.py",
     "check_asset_fingerprints.py",
     # Last of all: name the commit in every page. It has to run inside the build, because every
