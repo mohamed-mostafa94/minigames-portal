@@ -168,6 +168,7 @@ STEPS = [
     # A tree that lost the theme must not get a build tag: this is the check that
     # would have caught the 20:05 build before it was pushed.
     "fix_pageveil.py",
+    "fix_acc2.py",
     "fix_bnav.py",
     "check_theme.py",
     # Two top-level bindings of the same name in one page stop that page's script
