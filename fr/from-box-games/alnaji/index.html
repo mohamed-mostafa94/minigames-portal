@@ -4,8 +4,8 @@
 <script>try{var bgT=localStorage.getItem('bg_theme');if(bgT!=='light'&&bgT!=='dark'){bgT=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>
 
 <meta charset="utf-8">
-<meta name="build" content="23f70ff089c1">
-<meta name="deploy-commit" content="a80b990adcd1">
+<meta name="build" content="d23f712b27e2">
+<meta name="deploy-commit" content="57d159452240">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Alnaji: Zombie Waves - Par Box Games</title>
 <meta name="description" content="Des jeux et des applications que nous développons nous-mêmes. Les jeux se jouent ici dans le navigateur, les applications sur Android.">
@@ -357,7 +357,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 </nav>
 </div>
 <script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0");var w=e.parentNode;if(w&&w.className==="b2-chipwrap")w.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();(function(){var h=0,p=location.pathname;for(var i=0;i<p.length;i++)h=(h*31+p.charCodeAt(i))|0;document.body.className+=" bg"+(((h%4)+4)%4+1)})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("srcset");i.removeAttribute("sizes");i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>
-<div class="dw-scrim" id="dwScrim" hidden></div><aside class="dw" id="navDrawer" role="dialog" aria-modal="true" aria-label="Catégories" hidden><div class="dw-h"><span>Catégories</span><button class="dw-x" type="button" aria-label="Fermer">&times;</button></div><nav class="dw-list"><a href="/fr/category/action/">Action<span>23</span></a><a href="/fr/category/arcade/">Arcade<span>180</span></a><a href="/fr/category/puzzle/">Puzzle<span>187</span></a><a href="/fr/category/sports/">Sport<span>19</span></a><a href="/fr/category/racing/">Course<span>9</span></a><a href="/fr/category/shooting/">Tir<span>20</span></a><a href="/fr/category/strategy/">Stratégie<span>10</span></a><a href="/fr/category/two-player/">Deux joueurs<span>11</span></a><a class="dw-own" href="/fr/from-box-games/">Nos créations</a></nav></aside><script id="dwJs">(function(){
+<div class="dw-scrim" id="dwScrim" hidden></div><aside class="dw" id="navDrawer" role="dialog" aria-modal="true" aria-label="Catégories" hidden><div class="dw-h"><span>Catégories</span><button class="dw-x" type="button" aria-label="Fermer">&times;</button></div><nav class="dw-list"><a href="/fr/category/action/">Action<span>23</span></a><a href="/fr/category/arcade/">Arcade<span>180</span></a><a href="/fr/category/puzzle/">Puzzle<span>187</span></a><a href="/fr/category/sports/">Sport<span>19</span></a><a href="/fr/category/racing/">Course<span>9</span></a><a href="/fr/category/shooting/">Tir<span>20</span></a><a href="/fr/category/strategy/">Stratégie<span>10</span></a><a href="/fr/category/two-player/">Deux joueurs<span>11</span></a><a class="dw-own" href="/fr/from-box-games/">Nos créations</a></nav><div class="dw-lgs"><a  href="/from-box-games/alnaji/" hreflang="en">EN</a><a  href="/ar/from-box-games/alnaji/" hreflang="ar">ع</a><a class="on" href="/fr/from-box-games/alnaji/" hreflang="fr">FR</a></div></aside><script id="dwJs">(function(){
 var b=document.getElementById('menuBtn'),d=document.getElementById('navDrawer'),s=document.getElementById('dwScrim');
 if(!b||!d||!s) return;
 var last=null;
@@ -376,6 +376,19 @@ document.addEventListener('keydown',function(e){
  }
 });
 })();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Alnaji: Zombie Waves","url":"https://boxgames.online/fr/from-box-games/alnaji/","description":"Tenez tête à des vagues de zombies, arène après arène.","applicationCategory":"MobileApplication","operatingSystem":"Android"}</script></body>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Alnaji: Zombie Waves","url":"https://boxgames.online/fr/from-box-games/alnaji/","description":"Tenez tête à des vagues de zombies, arène après arène.","applicationCategory":"MobileApplication","operatingSystem":"Android"}</script><style id="hdr-fit">
+.dw-lgs{display:flex;gap:8px;padding:12px 16px 4px;border-top:1px solid var(--line);margin-top:8px}
+.dw-lgs a{flex:1;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:700;color:var(--mut);text-decoration:none}
+.dw-lgs a.on{color:var(--txt);border-color:#3a3d44}
+@media (max-width:430px){
+ body:has(.dw-lgs) .b2-lgs{display:none}
+ body:has(.dw-lgs) .b2-hd{overflow:hidden;gap:8px;padding:0 10px}
+ body:has(.dw-lgs) .b2-hd .b2-bm{flex:0 0 auto;min-width:0}
+ body:has(.dw-lgs) .b2-hd .b2-srch{flex:0 0 34px;width:34px;height:34px;padding:0;justify-content:center;margin-inline-start:auto}
+ body:has(.dw-lgs) .b2-hd .b2-srch input.b2-sq{display:none}
+ body:has(.dw-lgs) .b2-hd .b2-srch svg{width:16px;height:16px;flex:0 0 16px}
+ body:has(.dw-lgs) .b2-gbar{overflow:hidden}
+}
+</style></body>
 </html>
 </div>

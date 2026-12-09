@@ -194,6 +194,7 @@ STEPS = [
     "fix_head_weight.py",
     "fix_critical_css.py",
     "fix_lang_switcher.py",
+    "fix_header_fit.py",
     "fix_asset_refs.py",
     "stamp_build.py",
 ]
