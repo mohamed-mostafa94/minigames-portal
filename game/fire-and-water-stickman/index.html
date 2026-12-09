@@ -52,7 +52,7 @@
 
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('bg_engine_ok')==='1'){Array.prototype.forEach.call(document.querySelectorAll('.sz[data-cached]'),function(e){e.textContent=e.dataset.cached;});}}catch(e){}});
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>
+<script>(function(){function l(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC";document.head.appendChild(s);}if(document.readyState==="complete"){setTimeout(l,0);}else{window.addEventListener("load",l,{once:true});}})();</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQQ0YD6HRC");</script>
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -60,29 +60,191 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <meta name="twitter:image" content="https://boxgames.online/assets/og/default.jpg">
 <meta name="twitter:image:alt" content="Fire and Water Stickman - free online two-player platform game">
 <style data-fx="fit">.b2-gcard.b2-gcard-narrow .stage{width:min(100%,calc((72vh - 56px) * var(--gcardr,1) + 2px));max-width:100%}body:has(>.homefoot){display:flex;flex-direction:column;min-height:100dvh}body:has(>.homefoot)>.homefoot{margin-top:auto}@media (min-width:821px){.b2-gcard.b2-gcard-narrow{width:fit-content;max-width:calc(100% - 48px);margin-inline:auto}.b2-gcard.b2-gcard-narrow .stage{width:calc((100dvh - 150px) * var(--garp, var(--gcardr,1)) + 2px);max-width:calc(100vw - 48px);margin-inline:auto}.b2-gcard.b2-gcard-narrow .stage-frame{max-width:none;margin-inline:auto}}</style><style data-fx="stage">/* CONTINUITY.md, "The game frame: one sizing rule": the stage is the viewport, the card adds nothing, the bar overlays the frame, and the frame size comes from the script, never from an image or a vh formula */.b2-gcard{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:none!important}.b2-gcard .stage{width:100%!important;max-width:none!important;padding:0!important;background:#05060A!important;border:0!important;border-radius:0!important;box-shadow:none!important}.b2-gcard .stage-frame,.b2-gcard.b2-gcard-cover .stage-frame,.b2-gcard.b2-all .stage-frame,.b2-gcard.b2-gcard-narrow .stage-frame,body.playing .b2-gcard .stage-frame{display:block!important;max-width:none!important;max-height:none!important;min-height:0!important;aspect-ratio:auto!important;flex:0 0 auto!important;margin:auto!important;background:transparent!important}.b2-gcard .stage-frame>img,.b2-gcard .stage-frame>iframe{width:100%!important;height:100%!important;object-fit:contain!important}.b2-gcard .stage-bar{position:absolute!important;top:0!important;left:0!important;right:0!important;z-index:6;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))!important;border:0!important}body.playing .stage{position:fixed!important;inset:0!important;width:100%!important;height:100%!important}.bg-load{position:absolute;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none}.bg-load[hidden]{display:none}.bg-load-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s}.bg-load-veil{position:absolute;inset:0;background:linear-gradient(rgba(5,6,10,.3),rgba(5,6,10,.86));transition:opacity .5s}.bg-load-box{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;padding:12px 16px;text-align:center;transition:opacity .35s}.bg-load-name{margin:0;font-weight:700;font-size:20px;line-height:1.25;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.6)}.bg-load-line{margin:0;font-size:14px;line-height:1.3;color:#eae7f7;opacity:.92}.bg-load-bar{width:132px;height:4px;border-radius:999px;background:rgba(255,255,255,.24);overflow:hidden}.bg-load-bar i{display:block;width:40%;height:100%;border-radius:999px;background:#b6f24a;animation:bgload 1.15s ease-in-out infinite}@keyframes bgload{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}body.load-slow .bg-load-bg,body.load-slow .bg-load-veil{opacity:0}body.load-slow .bg-load-box{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:rgba(5,6,10,.74);border-radius:14px;padding:8px 14px;gap:4px}body.load-slow .bg-load-name{font-size:14px}body.load-slow .bg-load-line{font-size:12px}body.playing.rot-play .turn-cue{display:flex!important;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:7;margin:0;max-width:320px;padding:18px 20px;border-radius:16px;background:rgba(5,6,10,.86);color:#fff;font-weight:700;font-size:16px;line-height:1.35;text-align:center;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(255,255,255,.14)}body.rot-play .bg-load-box{display:none}/* Close is a real touch target on a phone: the in-flow bar clears the status bar and cutout in portrait, the floating buttons clear the cutout in landscape. */@media (max-width:820px) and (orientation:portrait){body.playing .b2-gcard .stage-bar{padding:calc(8px + env(safe-area-inset-top)) calc(9px + env(safe-area-inset-right)) 8px calc(9px + env(safe-area-inset-left))!important}}@media (orientation:landscape) and (max-height:520px){body.playing .stage .stage-bar .expand-btn{top:calc(8px + env(safe-area-inset-top));inset-inline-end:calc(104px + env(safe-area-inset-right))}body.playing .stage .stage-bar .mute-btn{top:calc(8px + env(safe-area-inset-top));inset-inline-end:calc(92px + env(safe-area-inset-right))}}</style><style data-fx="fsframe">/* fullscreen and Expand: the frame is placed inside the stage, so its height never depends on the flex chain or on a percentage of an auto-height parent */body.expanded .stage-frame,body.playing .stage:fullscreen .stage-frame{position:absolute!important;top:60px!important;left:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;max-width:none!important;max-height:none!important;min-height:0!important;aspect-ratio:auto!important;margin:0!important;flex:none!important;display:block!important;border:0!important;border-radius:0!important}body.playing.expanded .stage-frame,body.playing .stage:fullscreen .stage-frame{top:0!important}body.expanded .stage-frame iframe,body.playing .stage:fullscreen .stage-frame iframe{position:absolute!important;top:0!important;left:0!important;width:100%!important;height:100%!important;display:block!important}body.playing .stage:fullscreen,body.playing.expanded .stage{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)!important}</style><style data-fx="zoom">html{-webkit-text-size-adjust:100%;text-size-adjust:100%}a,button,summary,label,input,select,textarea,[role="button"],.poster,.icard,.tile{touch-action:manipulation;-ms-touch-action:manipulation}</style><style data-fx="clip">/* nothing inside the frame paints outside it */.stage-frame{overflow:hidden!important;max-width:100%!important;max-height:100%!important}.stage-frame>iframe,.stage-frame>img,.stage-frame>canvas,.stage-frame>.bg-load{max-width:100%!important;max-height:100%!important}/* the player gives the game the safe area, not the raw viewport */body.playing .stage{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)!important}body.playing .stage:fullscreen,body.playing.expanded .stage{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)!important}/* the next-up strip overflows its own box at four columns: the labels are nowrap and the grid items refused to shrink, so the whole page scrolled sideways. With zoom off that would be a hard pan. */.b2-nx{overflow:hidden!important}.b2-nx a{min-width:0!important}.b2-nx b{min-width:0}</style><style data-fx="sig">/* the game's own artwork is the page backdrop, veiled so the copy keeps its contrast */.b2-pagebg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;z-index:-2;opacity:.5;filter:blur(3px) saturate(1.08);transform:scale(1.06);pointer-events:none}.b2-pageveil{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(21,11,51,.62) 0%,rgba(21,11,51,.86) 40%,rgba(21,11,51,.95) 100%)}body.playing .b2-pagebg,body.playing .b2-pageveil{display:none}.b2-sig{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 12px 2px}.b2-sig[hidden]{display:none}.b2-stars{display:flex;align-items:center;gap:1px}.b2-star{background:none;border:0;padding:3px 2px;font-size:23px;line-height:1;color:rgba(255,255,255,.26);cursor:pointer;font-family:inherit;touch-action:manipulation}.b2-star.on{color:#ffca28}.b2-star:focus-visible{outline:2px solid var(--acc2,#8b5cf6);outline-offset:1px;border-radius:6px}.b2-avg{display:flex;align-items:baseline;gap:6px;margin-inline-start:6px}.b2-avg b{font-size:14px;font-weight:800}.b2-avg span{font-size:11.5px;color:var(--mut,#b9aee8)}.b2-react{display:flex;gap:8px;margin-inline-start:auto}.b2-react button{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid var(--line,#3d2a7d);color:inherit;font:inherit;font-size:12.5px;padding:6px 11px;border-radius:999px;cursor:pointer;touch-action:manipulation}.b2-react button[aria-pressed="true"]{border-color:var(--acc,#ff7a45);background:rgba(255,122,69,.18)}.b2-react svg{width:15px;height:15px;fill:currentColor}.b2-react span{font-variant-numeric:tabular-nums;opacity:.85}@media (max-width:420px){.b2-react{margin-inline-start:0}}/* a rotate instruction is only for a game we have confirmed needs it: data-rot on <html>. A wrong instruction on a working game is worse than none. */html:not([data-rot]) .turn-cue,html:not([data-rot]) .up-cue{display:none!important}</style><style data-fx="backctl">/* expanded but not yet playing: the exit control is at the top left of the bar and it is on top */body.expanded:not(.playing) #closeBtn{position:absolute!important;left:12px!important;right:auto!important;top:8px!important;bottom:auto!important;z-index:7!important;display:grid!important}</style><style data-fx="playerctl">/* one control layout in every state: the bar is in the flow above the frame, never on the game */.stage-bar{position:relative!important;inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;z-index:auto!important;display:flex!important;align-items:center;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;flex:0 0 auto!important;padding:8px 10px!important;gap:7px;background:rgba(13,7,36,.97)!important;border-bottom:1px solid var(--line)!important}/* Close leads the bar, at the inline start so it is left in English and French and right in Arabic */.stage-bar #closeBtn{order:-1;margin-inline-start:0!important;margin-inline-end:auto!important}.stage-bar .bar-btn,.stage-bar .mute-btn,.stage-bar .expand-btn{position:static!important;inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;z-index:auto!important;width:auto!important;height:auto!important;min-width:44px;min-height:44px}.stage-bar .mute-btn{margin-inline-start:auto!important;margin-inline-end:0!important}body.expanded:not(.playing) #closeBtn{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;z-index:auto!important;display:grid!important}/* in the expanded stage the exit control reads as a back arrow: the X and the arrow do the same job */.expand-btn .ic-back{display:none}.expand-btn[aria-pressed="true"] .ic-collapse{display:none}.expand-btn[aria-pressed="true"] .ic-back{display:block}/* the frame always starts below the bar, and only a stage that is not expanded is laid out in the page */body.expanded .stage-frame{top:61px!important}body.playing.expanded .stage-frame{top:61px!important}body.playing:not(.expanded) .stage-frame{position:relative!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important}/* a phone plays in the page: no full-height takeover, so no black bands above and below */@media (max-width:820px) and (orientation:portrait){body.playing{overflow:auto}body.playing .stage{position:relative!important;inset:auto!important;width:auto!important;max-width:none!important;height:auto!important;padding:0!important;background:none!important}body.playing .stage-frame{flex:0 0 auto!important;width:100%!important;height:auto!important;max-height:none!important;margin:0!important;aspect-ratio:var(--garp,var(--gar,4/3))!important}body.playing .stage-frame iframe{position:relative!important;width:100%!important;height:100%!important}body.playing .crumbs,body.playing .lede,body.playing .altnames{display:block!important}body.playing h1{font-size:24px!important;line-height:1.5!important;margin:6px 0 2px!important}}/* sideways phone: the bar takes its row out of the frame height instead of floating over the game */@media (orientation:landscape) and (max-height:520px){.stage-bar{padding:4px 8px!important}body.playing .stage-frame,body:has(.layout).playing .stage-frame{height:calc(100dvh - 52px)!important;max-height:calc(100dvh - 52px)!important}}</style>
-</head>
-<body class="rot-play" data-lang="en" data-ar="https://boxgames.online/ar/game/fire-and-water-stickman/" data-fr="https://boxgames.online/fr/game/fire-and-water-stickman/"><img class="b2-pagebg" src="../../assets/shots/fire-and-water-stickman-1-v1.webp" alt="" aria-hidden="true" decoding="async"><div class="b2-pageveil" aria-hidden="true"></div>
-<div class="wrap">
-<header class="hdr">
-  <a class="brand" href="../../">Box Games</a>
-  <nav class="hnav" aria-label="sections">
-    <a href="../../games/">All games</a>
-    <a href="../../category/arcade/">Arcade</a>
-    <a href="../../category/puzzle/">Puzzle & Brain</a>
-  </nav>
-  <nav class="langs" aria-label="Language"><a href="/game/fire-and-water-stickman/" class="on">EN</a><a href="/ar/game/fire-and-water-stickman/">عربي</a><a href="/fr/game/fire-and-water-stickman/">FR</a></nav>
-  <a class="hsearch" href="../../search/" aria-label="Search">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
-  </a>
-</header>
+<style>
+*{box-sizing:border-box}
+:root{--bg1:#0A0A0B;--bg2:#0A0A0B;--card:#141518;--line:#26282D;--txt:#EDEEF0;--dim:#8A8F98;--acc:#C6F94D;--teal:#2dd4bf;
+ --bg:#0A0A0B;--sf:#141518;--mut:#8A8F98}
+html,body{background:#0A0A0B}
+body{color:var(--txt);font-family:'Noto Sans','Noto Sans Arabic',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.4}
+[dir=rtl] body{font-family:'Noto Sans Arabic','Noto Sans',sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.b2-hd{height:50px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);
+ position:sticky;top:0;background:var(--bg);z-index:9}
+.b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;flex:0 0 auto;white-space:nowrap}
+@media (max-width:430px){.b2-bm{font-size:12px;letter-spacing:.06em}.b2-srch{min-width:0;flex:0 1 auto;overflow:hidden}}
+[dir=rtl] .b2-bm{letter-spacing:0;text-transform:none;font-size:15px}
+.b2-srch{flex:1;display:flex;align-items:center;gap:7px;height:32px;background:var(--sf);border:1px solid var(--line);border-radius:4px;padding:0 9px;color:var(--mut);font-size:12px;min-width:0}
+.b2-srch input.b2-sq{flex:1;min-width:0;height:20px;line-height:20px;font-size:13px;background:none;border:0;outline:none;color:inherit;padding:0;appearance:none;-webkit-appearance:none}
+.b2-srch input.b2-sq::placeholder{color:inherit;opacity:.7}
+.b2-srch input.b2-sq::-webkit-search-cancel-button{display:none}
+.b2-lgs{margin-inline-start:auto;display:flex;gap:4px}
+.b2-lg{height:32px;min-width:32px;padding:0 7px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;
+ font-size:11px;font-weight:700;color:var(--mut);letter-spacing:.04em}
+.b2-lg.on{color:var(--txt);border-color:#3a3d44}
+.b2-ph1.b2-ph1v{position:static;width:auto;height:auto;margin:0;clip:auto;overflow:visible;padding:12px 12px 0;font-size:15px;font-weight:750;white-space:normal}
+[dir=rtl] .b2-ph1.b2-ph1v{letter-spacing:0;font-size:16px}
+.b2-ph1{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+[dir=rtl] .b2-ph1{letter-spacing:0;font-size:16px}
+.b2-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 12px;box-sizing:border-box;max-width:100%;
+ border-bottom:1px solid var(--line);position:sticky;top:50px;background:var(--bg);z-index:8;
+}
+.b2-chipwrap{position:relative}
+.b2-chipwrap::after{content:'';position:absolute;top:0;bottom:0;inset-inline-end:0;width:44px;pointer-events:none;opacity:0;z-index:9;transition:opacity .15s;background:linear-gradient(to right,rgba(26,16,58,0),rgba(26,16,58,.97))}
+.b2-chipwrap[data-more="1"]::after{opacity:1}
+[dir=rtl] .b2-chipwrap::after{background:linear-gradient(to left,rgba(26,16,58,0),rgba(26,16,58,.97))}
+.b2-chips[data-more="1"]{}
+[dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 46px),rgba(0,0,0,0) 100%)}
+.b2-chips::-webkit-scrollbar{display:none}
+.b2-ch{flex:0 0 auto;height:28px;display:flex;align-items:center;gap:6px;padding:0 7px;border:1px solid var(--line);
+ border-radius:4px;font-size:11.5px;font-weight:600;color:var(--mut);background:var(--sf);white-space:nowrap}
+.b2-ch b{font-variant-numeric:tabular-nums;font-weight:700;color:#5E646E}
+.b2-ch.on{background:var(--acc);border-color:var(--acc);color:#0A0A0B}
+.b2-ch.on b{color:#3F5210}
+.b2-lead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:11px 12px 7px}
+.b2-lead p{font-size:12.5px;color:var(--mut)}
+.b2-lead p b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}
+.b2-lead a{font-size:11.5px;font-weight:700;color:var(--acc);white-space:nowrap}
+.b2-sub{margin:0;padding:0 12px 10px;font-size:12.5px;line-height:1.5;color:var(--mut)}
+.b2-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}
+.b2-c{min-width:0;display:block;position:relative}
+.b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--sf);
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 24'%3E%3Ctext x='60' y='17' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-size='13' font-weight='800' letter-spacing='1.2' fill='%236E7480'%3EBOX GAMES%3C/text%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:60% auto;
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
+.b2-c .b2-art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;color:transparent}
+/* The name sits under the tile, never on it: the cover art carries the logo, and the
+ label box was sitting on top of it. Two lines, muted, ellipsised when even two lines
+ will not hold it: at 390 a quarter of the names were losing their ending on one line. */
+.b2-c .b2-nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+ margin:6px 2px 0;padding:0;font-size:12px;font-weight:600;line-height:1.25;color:var(--mut);
+ overflow-wrap:break-word;unicode-bidi:plaintext;text-align:start}
+.b2-tab{position:sticky;bottom:0;height:48px;display:flex;border-top:1px solid var(--line);background:var(--bg);z-index:7}
+.b2-tab a{flex:1;display:grid;place-items:center;font-size:10px;color:var(--mut);font-weight:600}
+.b2-tab a.on{color:var(--acc)}
+/* game page */
+.b2-gbar{height:44px;display:flex;align-items:center;gap:9px;padding:0 12px;border-bottom:1px solid var(--line)}
+.b2-gbar .b2-bk{width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;
+ color:var(--mut);font-size:15px;line-height:1}
+.b2-gbar .b2-mk{font-weight:800;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--txt)}
+[dir=rtl] .b2-gbar .b2-mk{letter-spacing:0;text-transform:none;font-size:12.5px}
+.b2-gbar .b2-r{margin-inline-start:auto;display:flex;gap:4px}
+.b2-gcard{margin:12px 12px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0E1013}
+.b2-gcard .stage{position:relative;top:auto;border:0;border-radius:0;box-shadow:none;background:#05060A;margin:0}
+.b2-gcard .stage .up-cue,.b2-gcard .stage .turn-cue{white-space:normal;padding-inline:56px;text-align:center;line-height:1.35}
+.b2-gcard .stage-bar{position:absolute;inset:0 0 auto 0;z-index:5;background:linear-gradient(180deg,rgba(4,5,7,.62),rgba(4,5,7,0));
+ border:0;padding:calc(8px + env(safe-area-inset-top)) calc(9px + env(safe-area-inset-right)) 8px calc(9px + env(safe-area-inset-left));justify-content:flex-end;gap:7px}
+.b2-gcard .stage-bar .chip,.b2-gcard .stage-bar .stage-title{display:none}
+.b2-gcard .stage-bar .bar-btn[hidden]{display:none}
+.b2-gcard .stage-bar .bar-btn{background:rgba(9,14,26,.55);border:1px solid rgba(255,255,255,.16);border-radius:12px;
+ width:44px;height:44px;display:grid;place-items:center;color:#EAF0F7;backdrop-filter:blur(6px);font-size:12px;padding:0}
+.b2-gcard .stage-bar .bar-btn .expand-label{display:none}
+.b2-gcard .stage-bar #closeBtn{font-size:0;background:rgba(9,14,26,.88);border-color:rgba(255,255,255,.45);box-shadow:0 4px 16px rgba(0,0,0,.5)}
+.b2-gcard .stage-bar #closeBtn::before{content:"\2715";font-size:19px;line-height:1;font-weight:600}
+.b2-gh{padding:12px 12px 0}
+.b2-gh h1{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--txt)}
+[dir=rtl] .b2-gh h1{letter-spacing:0;font-size:18px}
+.b2-gh .b2-k{font-size:11px;color:var(--mut);margin-top:4px}
+.b2-glede{font-size:12.5px;color:#B9BEC7;padding:8px 12px 0;max-width:70ch}
+.b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
+ border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
+.b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
+.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
+[dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
+.b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
+.b2-ctl{margin:10px 12px 0;border:1px solid var(--line);border-radius:10px;background:var(--sf);padding:10px}
+.b2-ctl h2{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700;margin-bottom:7px}
+[dir=rtl] .b2-ctl h2{letter-spacing:0;font-size:11px;text-transform:none}
+.b2-ctl .ctrl{display:flex;align-items:center;gap:9px;font-size:12px;color:#C9CDD4;padding:3px 0}
+.b2-ctl kbd{background:#1D2026;border:1px solid #33373E;border-radius:4px;padding:1px 5px;font-size:11px;font-family:inherit;color:#E6E9EE}
+.b2-nxhead{display:flex;justify-content:space-between;align-items:baseline;padding:14px 12px 6px;font-size:11px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-weight:700}
+[dir=rtl] .b2-nxhead{letter-spacing:0;text-transform:none;font-size:12px}
+.b2-nxhead a{color:var(--acc);letter-spacing:0;text-transform:none;font-size:11.5px}
+.b2-nx{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.b2-nx a{display:flex;align-items:center;gap:10px;background:var(--bg);padding:8px 12px}
+.b2-nx img{width:38px;height:38px;border-radius:6px;flex:0 0 auto;display:block}
+.b2-nx b{font-size:12.5px;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.b2-nx i{display:block;font-size:10.5px;color:var(--mut);font-style:normal}
+.article{max-width:70ch;margin:18px auto 0;padding:0 12px;color:#C6CAD2}
+.article h2.sec{font-size:15px;color:var(--txt);margin:18px 0 6px;border:0;padding:0}
+.article p{font-size:13px;line-height:1.65;margin:7px 0}
+.article ul{margin:7px 0 7px 18px;font-size:13px;line-height:1.6}
+.article strong{color:var(--txt)}
+.article figure{margin:10px 0}
+.article img{border-radius:8px}
+.article figcaption{font-size:11px;color:var(--mut);margin-top:4px}
+.article .shots-row{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.faq details{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0;background:var(--sf)}
+.faq summary{font-size:12.5px;font-weight:650;cursor:pointer}
+.faq p{font-size:12.5px;color:#B9BEC7}
+.foot{max-width:70ch;margin:26px auto 0;padding:18px 12px 76px;border-top:1px solid var(--line);color:var(--mut)}
+.foot-cols{display:grid;grid-template-columns:1fr;gap:14px}
+.foot-brand{font-weight:800;color:var(--txt)}
+.foot-h{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:5px}
+.foot a{display:block;font-size:12px;padding:2px 0;color:#B9BEC7}
+.foot-note,.foot-legal{font-size:11px;color:var(--mut)}
+.foot-legal{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.bnav{background:rgba(10,10,11,.97);border-top:1px solid var(--line)}
+.bnav a{font-size:10px;line-height:1.1;letter-spacing:.02em;color:var(--mut);padding:6px 0;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none}
+.bnav a svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke-width .12s}
+[dir=rtl] .bnav a{letter-spacing:0;font-size:11px}
+.bnav a.on{color:var(--acc)}
+.bnav a.on svg{stroke-width:2.5}
+@media(min-width:760px) and (max-height:420px) and (orientation:landscape){
+ .b2-gcard.b2-gcard-cover{position:relative;width:min(calc(100% - 48px),560px);height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:26px 56px}
+ .b2-gcard.b2-gcard-cover .stage{position:static;width:100%;height:auto;background:none;border:0;box-shadow:none}
+ .b2-gcard.b2-gcard-cover .stage-frame{display:none!important}
+ .b2-gcard.b2-gcard-cover .turn-cue,.b2-gcard.b2-gcard-cover .up-cue{background:none;border:0;padding:0;font-weight:400;font-size:15px;line-height:1.4;white-space:normal}
+ .b2-gcard.b2-gcard-cover .stage-bar{position:absolute;inset-block-start:8px;inset-inline-end:8px;inset-inline-start:auto;inset-block-end:auto;background:none;width:auto}
+ .b2-gcard.b2-gcard-cover::after{content:attr(data-name);font-size:14px;color:#8b93a1}
+ .b2-gcard.b2-all .stage-frame{max-width:none!important;aspect-ratio:auto!important;height:calc(100dvh - 150px);width:calc((100dvh - 150px) * 1.7778)}
+}
+@media(min-width:760px){
+ .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
+ .b2-chips{top:56px;padding:10px 24px}
+ .b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 48px),rgba(0,0,0,0) 100%)}
+ [dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 48px),rgba(0,0,0,0) 100%)}
+ .b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}
+ .b2-c .b2-nm{font-size:12.5px;margin-top:7px}
+ .b2-lead{padding:14px 24px 9px}
+ .b2-lead p{font-size:13.5px}
+ .b2-gcard{width:min(calc(100% - 48px), calc(72vh * var(--gcardr,1.4)));margin:16px auto 0}
+ .b2-gcard.b2-gcard-narrow{width:fit-content;max-width:calc(100% - 48px);margin-inline:auto}
+ .b2-gcard.b2-gcard-narrow .stage{width:100%}
+ .b2-gcard.b2-gcard-narrow .stage-frame{max-width:none;margin-inline:auto}
+ .b2-gcard.b2-gcard-narrow .stage{width:calc((100dvh - 150px) * var(--garp, var(--gcardr,1)) + 2px);max-width:calc(100vw - 48px);margin-inline:auto}
+ body:has(>.homefoot){display:flex;flex-direction:column;min-height:100dvh}
+ body:has(>.homefoot)>.homefoot{margin-top:auto}
+ @media(min-width:760px) and (max-width:960px){.b2-g{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
+ .b2-gh{padding:14px 24px 0;max-width:70ch;margin:0 auto}
+ .b2-glede{padding:8px 24px 0;margin:0 auto}
+ .b2-fx{grid-template-columns:repeat(5,minmax(0,1fr));margin:12px auto 0;max-width:70ch}
+ .b2-ctl{margin:10px auto 0;max-width:70ch}
+ .b2-nxhead{padding:14px 24px 8px}
+ .b2-nx{grid-template-columns:repeat(4,1fr)}
+ .b2-tab{display:none}
+ .foot-cols{grid-template-columns:1.4fr 1fr 1fr}
+}
 
-<nav class="crumbs" aria-label="breadcrumb">
-  <a href="../../">Box Games</a> ‹ <a href="../../category/two-player/">Two Player</a> ‹ <span>Fire and Water Stickman</span>
-</nav>
-<h1>Fire and Water Stickman online – play free, no download</h1>
-<p class="lede">A two-player platform game in a block world: one player is the fire stickman, the other the water stickman, and together you collect the keys and reach the portal.</p>
-<div class="b2-sig" id="sig" data-g="fire-and-water-stickman" hidden><div class="b2-stars" role="group" aria-label="Rate this game"><button type="button" class="b2-star" data-v="1" aria-label="1/5">★</button><button type="button" class="b2-star" data-v="2" aria-label="2/5">★</button><button type="button" class="b2-star" data-v="3" aria-label="3/5">★</button><button type="button" class="b2-star" data-v="4" aria-label="4/5">★</button><button type="button" class="b2-star" data-v="5" aria-label="5/5">★</button></div><div class="b2-avg"><b data-avg>–</b><span data-cnt></span></div><div class="b2-react"><button type="button" class="b2-vote" data-v="1" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11h3v10H2zM7 21h9.6a3 3 0 0 0 2.9-2.3l1.4-6A2 2 0 0 0 19 10h-4.6l.7-3.6A2.5 2.5 0 0 0 12.7 3L7 11z"/></svg><span data-like>0</span></button><button type="button" class="b2-vote" data-v="-1" aria-pressed="false" aria-label="Dislike"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 13h-3V3h3zM17 3H7.4a3 3 0 0 0-2.9 2.3l-1.4 6A2 2 0 0 0 5 14h4.6l-.7 3.6A2.5 2.5 0 0 0 11.3 21L17 13z"/></svg><span data-dislike>0</span></button></div></div><div class="layout">
-  <div class="stage stage-land" id="stage" style="--gar:844/390;--garr:0.46209;--garp:2.16410;--gpos:844/390;--gposr:2.16410">
+.b2-c{content-visibility:visible}
+.b2-intro{margin:0 12px 14px;max-width:76ch;color:#c3bee0;font-size:14.5px;line-height:1.6}
+.b2-g>.b2-intro,.b2-g>.b2-sub{grid-column:1/-1;order:-3;margin:2px 0 8px;max-width:76ch;padding:0 2px}
+@media (min-width:760px){.b2-g>.b2-intro,.b2-g>.b2-sub{order:-1;margin:6px 0 10px;padding:0}}
+body.land-full .stage-bar{position:absolute;top:0;left:0;right:0;z-index:5;border-bottom:0;background:linear-gradient(180deg,rgba(10,10,11,.82),rgba(10,10,11,0));justify-content:flex-end;pointer-events:none;padding:max(6px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 6px max(10px,env(safe-area-inset-left))}
+body.land-full .stage-bar>*{pointer-events:auto}
+body.land-full .stage-bar .stage-title,body.land-full .stage-bar .chip{display:none}
+body.land-full .stage-frame{flex:0 0 auto;margin:0}
+body.land-full .stage-foot,body.land-full .turn-cue{display:none}
+body.land-full .hdr,body.land-full .foot,body.land-full .bnav,body.land-full .crumbs,body.land-full .igrid,body.land-full .more-link,body.land-full .side,body.land-full .article,body.land-full .faq,body.land-full .b2-intro{display:none!important}
+body.rot-full .stage-frame{display:none!important}
+body.rot-full .stage{background-color:#0d0b1e;background-repeat:no-repeat}
+body.rot-full .turn-cue{position:fixed;left:0;right:0;top:50%;transform:translateY(-50%);z-index:7;display:flex!important;justify-content:center;text-align:center;background:transparent;border:0;font-size:17px;padding:0 24px;line-height:1.45}
+body.rot-play .turn-cue{margin-top:0}
+@media (max-width:430px){.b2-intro{font-size:12.5px;line-height:1.4;margin:0 10px 6px;max-width:100%}.b2-lead{padding:6px 10px 4px}.b2-chips{padding:6px 10px}.b2-g{gap:8px;padding:0 10px 12px}}
+@media (max-height:520px) and (orientation:landscape){.b2-ph1.b2-ph1v{padding:6px 12px 0;font-size:14px}.b2-chips{padding:4px 12px}.b2-lead{padding:2px 12px 6px}.b2-lead p{font-size:12px}.b2-g>.b2-intro{order:5;margin:12px 0 4px;font-size:12.5px;line-height:1.45}}
+body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * var(--gposr,0.75)));height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--gpos,3/4);margin:auto}body.playing .stage-frame iframe{width:100%;height:100%}.b2-g .b2-br{display:none}@media (max-width:759px){.b2-g{display:flex;flex-wrap:wrap;gap:8px}.b2-g>.b2-br{display:block;flex:1 1 100%;height:0;margin:0;padding:0}.b2-g>.b2-c{flex:1 1 calc(33.333% - 6px);max-width:calc(50% - 4px);min-width:0}.b2-g>.b2-grph,.b2-g>.b2-intro,.b2-g>.b2-sub{flex:1 1 100%;max-width:none}}.b2-g .b2-grph{grid-column:1/-1;margin:14px 0 0;font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--txt)}.b2-g .b2-grph a{color:inherit;text-decoration:none}.b2-g .b2-catstart{grid-column-start:1}@media (max-width:759px){.b2-chips[data-more="1"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 34px),rgba(0,0,0,0) 100%)}[dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 34px),rgba(0,0,0,0) 100%)}}.icard{position:relative}.icard.kb:before{content:'PC only';position:absolute;top:4px;left:4px;z-index:3;font:700 9px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;border-radius:3px;padding:3px 4px;pointer-events:none}html[lang='ar'] .icard.kb:before{content:'كمبيوتر فقط';letter-spacing:0;padding:3px 5px}html[lang='fr'] .icard.kb:before{content:'PC uniquement';white-space:nowrap;letter-spacing:0;padding:3px 5px}.b2-shown{margin:16px 12px 0;font-size:12.5px;color:var(--mut);text-align:center}.b2-shown b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}.b2-more{display:block;margin:20px auto 8px;padding:11px 20px;border-radius:10px;border:1px solid #2C2C33;background:#16161A;color:#E9E9EC;font:inherit;font-weight:700;font-size:14px;cursor:pointer}.b2-more:hover{background:#1E1E24}.b2-nos ul{list-style:none;margin:0;padding:0 12px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.b2-nos li a{color:#C6CAD2;font-size:13.5px;text-decoration:none}.b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;color:#C6CAD2;max-width:78ch}body.bg1{background:radial-gradient(130% 90% at 50% -12%,rgba(198,249,77,.09),rgba(10,10,11,0) 62%),#0A0A0B}body.bg2{background:radial-gradient(130% 90% at 50% -12%,rgba(45,212,191,.10),rgba(10,10,11,0) 62%),#0A0A0B}body.bg3{background:radial-gradient(130% 90% at 50% -12%,rgba(129,140,248,.11),rgba(10,10,11,0) 62%),#0A0A0B}body.bg4{background:radial-gradient(130% 90% at 50% -12%,rgba(251,146,60,.09),rgba(10,10,11,0) 62%),#0A0A0B}.b2-c.kb .b2-art:before{content:'PC only';position:absolute;top:6px;left:6px;z-index:3;font:700 9.5px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;border-radius:3px;padding:3px 4px;pointer-events:none}html[lang='ar'] .b2-c.kb .b2-art:before{content:'كمبيوتر فقط';letter-spacing:0;padding:3px 5px}html[lang='fr'] .b2-c.kb .b2-art:before{content:'PC uniquement';white-space:nowrap;letter-spacing:0;padding:3px 5px}@media (max-width:820px){body:has(#rnd) .b2-g .b2-c.kb{display:none !important}}@media (max-width:900px){.b2-chips{padding:8px 12px;gap:4px}.b2-chips>*{padding-left:10px;padding-right:10px}}.b2-art{background:#0A0A0B url(/assets/fallback-tile.svg) center/78% no-repeat}.b2-art.bx{background-image:url(/assets/fallback-tile-boxing.svg)}.b2-tr{margin:0 0 18px}.b2-tr h2{margin:0 0 10px;padding:0 12px;font-size:1.05rem;line-height:1.3}.b2-tr h2 a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,122,69,.55)}.b2-trg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}@media(min-width:760px){.b2-trg{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px 12px;padding:0 24px 24px}}.b2-taglink{margin:10px 0 0;font-size:13.5px}.b2-taglink a{color:#ff7a45;font-weight:600}.b2-nf{display:flex;gap:8px;margin:14px 12px 0;max-width:520px}.b2-nf-q{flex:1;min-width:0;height:42px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--sf);color:var(--txt);font-size:15px;font-family:inherit}.b2-nf-b{flex:0 0 auto;height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--acc);color:#0A0A0B;font-weight:700;font-size:14px;font-family:inherit;cursor:pointer}.b2-nf-links{margin:12px 12px 0;font-size:14px;color:var(--dim)}.b2-nf-links a{color:var(--acc);text-decoration:none}.igrid{padding:0 12px}.kbtoast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,20px);z-index:99;max-width:min(92vw,460px);padding:11px 16px;border-radius:12px;background:#15171B;border:1px solid #C6F94D55;color:#EDEEF0;font:600 13.5px/1.45 system-ui,sans-serif;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.kbtoast.on{opacity:1;transform:translate(-50%,0)}</style><script>(function(){function run(){var L=document.querySelectorAll('img[data-src]');if(!L.length)return;function set(i){var s=i.getAttribute('data-src'),ss=i.getAttribute('data-srcset');if(ss)i.setAttribute('srcset',ss);if(s)i.setAttribute('src',s);i.removeAttribute('data-src');}if(!('IntersectionObserver' in window)){Array.prototype.forEach.call(L,set);return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){set(e.target);io.unobserve(e.target);}});},{rootMargin:'300px 0px'});Array.prototype.forEach.call(L,function(i){io.observe(i);});}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run)}else{run()}})();(function(){var T={'en':'This game needs a keyboard. Open it on a computer.','ar':'هذه اللعبة تحتاج لوحة مفاتيح. افتحها على الكمبيوتر.','fr':'Ce jeu nécessite un clavier. Ouvrez-le sur un ordinateur.'};function L(){var l=(document.documentElement.lang||'en').slice(0,2).toLowerCase();return T[l]?l:'en';}function say(m){var d=document.getElementById('kbtoast');if(!d){d=document.createElement('div');d.id='kbtoast';d.className='kbtoast';d.setAttribute('role','status');document.body.appendChild(d);}d.textContent=m;d.className='kbtoast on';clearTimeout(window.__kbt);window.__kbt=setTimeout(function(){d.className='kbtoast';},3600);}document.addEventListener('click',function(e){if(!window.matchMedia||!matchMedia('(pointer:coarse)').matches)return;var t=e.target&&e.target.closest?e.target.closest('a.kb'):null;if(!t)return;e.preventDefault();say(T[L()]);},true);})();</script>
+</head>
+<body class="rot-play" data-lang="en" data-ar="https://boxgames.online/ar/game/fire-and-water-stickman/" data-fr="https://boxgames.online/fr/game/fire-and-water-stickman/"><div class="b2-gbar"><a class="b2-bk" href="/category/two-player/" aria-label="All games">&#8249;</a><a class="b2-mk" href="/">Box Games</a><span class="b2-lgs"><a class="b2-lg on" href="/game/fire-and-water-stickman/" hreflang="en">EN</a><a class="b2-lg" href="/ar/game/fire-and-water-stickman/" hreflang="ar">ع</a><a class="b2-lg" href="/fr/game/fire-and-water-stickman/" hreflang="fr">FR</a></span></div><div class="b2-gcard" style="--gcardr:2.16410"><div class="stage stage-land" id="stage" style="--gar:844/390;--garr:0.46209;--garp:2.16410;--gpos:844/390;--gposr:2.16410">
     <div class="stage-bar">
       <span class="chip">Two Player</span>
       <h2 class="stage-title">Fire and Water Stickman</h2>
@@ -108,39 +270,9 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
     
   </div>
   
-  <aside class="side">
-    <div class="info-card">
-      <h2>About this game</h2>
-      <div class="info-row"><b>Category</b><span>Two Player</span></div>
-      <div class="info-row"><b>Players</b><span>2 players</span></div>
-      <div class="info-row"><b>Platform</b><span>Browser – desktop</span></div>
-      <div class="info-row"><b>Price</b><span>Completely free</span></div>
-      <div class="info-row"><b>Controls</b><span>Keyboard</span></div>
-    </div>
-    <div class="info-card">
-      <h2>Controls</h2>
+  </div><div class="b2-gh"><h1>Fire and Water Stickman online – play free, no download</h1><div class="b2-k">Two player</div></div><p class="b2-glede">A two-player platform game in a block world: one player is the fire stickman, the other the water stickman, and together you collect the keys and reach the portal.</p><div class="b2-fx"><div><b>Category</b><span>Two Player</span></div><div><b>Players</b><span>2 players</span></div><div><b>Platform</b><span>Browser – desktop</span></div><div><b>Price</b><span>Completely free</span></div><div><b>Controls</b><span>Keyboard</span></div><div class="b2-fxpad" aria-hidden="true"></div></div><div class="b2-ctl"><h2>Controls</h2>
       <div class="ctrl"><span>⌨️</span><span>Keyboard</span></div>
-      <div class="ctrl"><span>⌨️</span><span>WASD for one player and the arrow keys for the other, with a double jump</span></div>
-    </div>
-  </aside>
-</div>
-<h2 class="sec">More games you will like</h2>
-<div class="igrid rail-grid">
-<a class="icard" href="../../game/epic-duck/"><img src="../../assets/icons/epic-duck-120.v3.webp" srcset="../../assets/icons/epic-duck-120.v3.webp 120w, ../../assets/icons/epic-duck-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Epic Duck" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Epic Duck</span></a>
-<a class="icard" href="../../game/portal/"><img src="../../assets/icons/portal-120.v3.webp" srcset="../../assets/icons/portal-120.v3.webp 120w, ../../assets/icons/portal-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Portal" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Portal</span></a>
-<a class="icard" href="../../game/ice-ball-run/"><img src="../../assets/icons/ice-ball-run-120.v3.webp" srcset="../../assets/icons/ice-ball-run-120.v3.webp 120w, ../../assets/icons/ice-ball-run-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Ice Ball Run" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Ice Ball Run</span></a>
-<a class="icard" href="../../game/breakit/"><img src="../../assets/icons/breakit-120.v3.webp" srcset="../../assets/icons/breakit-120.v3.webp 120w, ../../assets/icons/breakit-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Breakit" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Breakit</span></a>
-<a class="icard" href="../../game/dispatch-panic/"><img src="../../assets/icons/dispatch-panic-120.v3.webp" srcset="../../assets/icons/dispatch-panic-120.v3.webp 120w, ../../assets/icons/dispatch-panic-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Dispatch Panic" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Dispatch Panic</span></a>
-<a class="icard" href="../../game/microplastics-feeding/"><img src="../../assets/icons/microplastics-feeding-120.v3.webp" srcset="../../assets/icons/microplastics-feeding-120.v3.webp 120w, ../../assets/icons/microplastics-feeding-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Microplastics Feeding" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Microplastics Feeding</span></a>
-<a class="icard" href="../../game/rolling-donut/"><img src="../../assets/icons/rolling-donut-120.v3.webp" srcset="../../assets/icons/rolling-donut-120.v3.webp 120w, ../../assets/icons/rolling-donut-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Rolling Donut" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Rolling Donut</span></a>
-<a class="icard" href="../../game/hungry-sheep/"><img src="../../assets/icons/hungry-sheep-120.v3.webp" srcset="../../assets/icons/hungry-sheep-120.v3.webp 120w, ../../assets/icons/hungry-sheep-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Hungry Sheep" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Hungry Sheep</span></a>
-<a class="icard" href="../../game/size-up/"><img src="../../assets/icons/size-up-120.v3.webp" srcset="../../assets/icons/size-up-120.v3.webp 120w, ../../assets/icons/size-up-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Size Up" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Size Up</span></a>
-<a class="icard" href="../../game/save-the-planet/"><img src="../../assets/icons/save-the-planet-120.v3.webp" srcset="../../assets/icons/save-the-planet-120.v3.webp 120w, ../../assets/icons/save-the-planet-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Save The Planet" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Save The Planet</span></a>
-<a class="icard" href="../../game/paco-paco/"><img src="../../assets/icons/paco-paco-120.v3.webp" srcset="../../assets/icons/paco-paco-120.v3.webp 120w, ../../assets/icons/paco-paco-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Paco Paco" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Paco Paco</span></a>
-<a class="icard" href="../../game/football-panda/"><img src="../../assets/icons/football-panda-120.v3.webp" srcset="../../assets/icons/football-panda-120.v3.webp 120w, ../../assets/icons/football-panda-240.v3.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="Football Panda" width="120" height="120" loading="lazy" decoding="async"><span class="nm">Football Panda</span></a>
-</div>
-<p class="more-link"><a href="../../games/">All games<span class="chev">›</span></a></p>
-<div class="article">
+      <div class="ctrl"><span>⌨️</span><span>WASD for one player and the arrow keys for the other, with a double jump</span></div></div><div class="b2-nxhead"><span>Next up</span><a href="/category/two-player/">More in Two player</a></div><div class="b2-nx"><a href="/game/2-player-red-blue-pirates/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/2-player-red-blue-pirates-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>2 Player Red Blue Pirates</b><i>Two player</i></span></a><a href="/game/othello-reversi/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/othello-reversi-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Othello-Reversi</b><i>Two player</i></span></a><a href="/game/tennis-1vs1/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/tennis-1vs1-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Tennis 1vs1</b><i>Two player</i></span></a><a href="/game/dots-and-boxes-deluxe/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/dots-and-boxes-deluxe-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Dots and Boxes Deluxe</b><i>Two player</i></span></a><a href="/game/pong-with-powers/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/pong-with-powers-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Pong with Powers</b><i>Two player</i></span></a><a href="/game/8bit-classic-pingpong/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/8bit-classic-pingpong-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>8Bit Classic PingPong</b><i>Two player</i></span></a><a href="/game/tank-duel/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/tank-duel-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Tank Duel</b><i>Two player</i></span></a><a href="/game/knockback-knights/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/knockback-knights-120.v3.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Knockback Knights</b><i>Two player</i></span></a><a href="/game/war-the-knights/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/war-the-knights-120.v3.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>War the Knights</b><i>Two player</i></span></a><a href="/game/basketball-stars/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/basketball-stars-120.v3.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Basketball Stars</b><i>Two player</i></span></a><a href="/game/flip-trickster-parkour-simulator/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/flip-trickster-parkour-simulator-120.v3.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Flip Trickster - Parkour Simulator</b><i>Two player</i></span></a><a href="/game/dodge-the-bull/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/dodge-the-bull-120.v3.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async"><span><b>Dodge the Bull</b><i>Two player</i></span></a></div><div class="article">
 <h2 class="sec">What it is</h2>
 <p>Fire and Water Stickman is a platform game for two. The publisher's description puts the pair at the start of an adventure: the stick figures must be quick and reach the portal as fast as possible, in a block world full of dangers. It is tagged as a two-player stickman, adventure and platformer game, and it runs here in a frame with nothing to install and no account.</p>
 <figure><img src="../../assets/shots/fire-and-water-stickman-1-v1.webp" width="844" height="390" loading="lazy" alt="Fire and Water Stickman: a block world level with grass-topped dirt, grey stone, birch trees and a pool of water, two small stickmen at the left edge, one blue and one orange-red, a small key diagram above them showing W A S D and the arrow keys, blue discs and two gold keys to collect, grey spikes, a spinning blade, a metal gate hanging from a block, and a top bar with pause and menu buttons, two key icons and a heart counter at 5" style="max-width:min(844px,100%)"><figcaption>Fire and Water Stickman: a block world level with grass-topped dirt, grey stone, birch trees and a pool of water, two small stickmen at the left edge, one blue and one orange-red, a small key diagram above them showing W A S D and the arrow keys, blue discs and two gold keys to collect, grey spikes, a spinning blade, a metal gate hanging from a block, and a top bar with pause and menu buttons, two key icons and a heart counter at 5</figcaption></figure>
@@ -184,14 +316,15 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
   <p class="foot-legal">© 2026 Box Games · <a href="../../faq/">FAQ</a> · <a href="../../about/">About</a> · <a href="../../privacy/">Privacy</a> · <a href="../../cookie-policy/">Cookies</a> · <a href="../../terms/">Terms</a></p>
 </footer>
 <nav class="bnav" aria-label="main">
-  <a href="../../"><span class="ic">🏠</span>Home</a>
-  <a href="../../games/" class="on"><span class="ic">🎮</span>All games</a>
-  <a href="../../search/"><span class="ic">🔍</span>Search</a>
+  <a href="../../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.7v11h12.8v-11"/></svg>Home</a>
+  <a href="../../games/" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="3.2" y="13.6" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="13.6" width="7.2" height="7.2" rx="1.6"/></svg>All games</a>
+  <a href="../../search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg>Search</a>
 </nav>
 </div>
 <script src="../../assets/site.d6d5157faf.js"></script>
 <script data-fx="warm">(function(){function slow(){try{var c=navigator.connection;if(!c)return false;if(c.saveData)return true;var t=c.effectiveType||"";return t.indexOf("2g")>-1||t.indexOf("3g")>-1;}catch(e){return false;}}function warm(){if(window.__bgwarm)return;window.__bgwarm=1;var f=["/shared/index.js","/shared/index.wasm.gz","/play/index.pck.gz"];for(var i=0;i<f.length;i++){(function(u){try{fetch(u,{cache:"force-cache",priority:"low"}).then(function(r){if(!r.ok||!r.body)return;var rd=r.body.getReader();var pump=function(){rd.read().then(function(x){if(!x.done)pump();},function(){});};pump();}).catch(function(){});}catch(e){}})(f[i]);}}var selfHosted=!!document.querySelector(".stage.stage-self");var p=location.pathname.replace(/index\.html$/,"");var home=(p==="/"||p==="/ar/"||p==="/fr/"||p==="/ar"||p==="/fr");if(selfHosted){warm();}else if(home&&!slow()){if("requestIdleCallback" in window){requestIdleCallback(function(){setTimeout(warm,900);},{timeout:6000});}else{setTimeout(warm,5000);}}})();</script>
 
 <script>function gatePhone(){var p=document.getElementById("poster");if(!p)return;var small=window.matchMedia("(max-width:820px)").matches;if(small){p.setAttribute("aria-disabled","true");}else{p.removeAttribute("aria-disabled");}}gatePhone();window.addEventListener("resize",gatePhone);document.addEventListener("click",function(e){var t=e.target,p=t&&t.closest?t.closest(".poster"):null;if(p&&window.matchMedia("(max-width:820px)").matches){e.preventDefault();e.stopPropagation();}},true);</script>
+<script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0");var w=e.parentNode;if(w&&w.className==="b2-chipwrap")w.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();(function(){var h=0,p=location.pathname;for(var i=0;i<p.length;i++)h=(h*31+p.charCodeAt(i))|0;document.body.className+=" bg"+(((h%4)+4)%4+1)})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("srcset");i.removeAttribute("sizes");i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>
 </body>
 </html>
