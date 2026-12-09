@@ -1,0 +1,25 @@
+==TITLE
+Pull the Thread Puzzle - casse-tête de fil, gratuit en ligne
+==DESC
+Un fil rayé pend en haut du plateau avec une bobine au bout. Faites glisser la bobine et enroulez le fil dans les noeuds annulaires jusqu'à vider le plateau.
+==LEDE
+Un fil rayé pend en haut du plateau avec une bobine au bout. Faites glisser la bobine et enroulez le fil dans les noeuds annulaires jusqu'à vider le plateau.
+==ALT
+pull the thread puzzle
+==ARTICLE
+<h2 class="sec">Ce que c'est</h2>
+<p>Un casse-tête de fil sur un plateau sombre. Un fil rayé pend d'une barre en haut avec une bobine blanche au bout, et des noeuds annulaires marqués d'une croix occupent le plateau. Une barre de progression court en haut, avec une pastille de niveau juste en dessous.</p>
+<h2 class="sec">Comment on joue</h2>
+<p>Faites glisser la bobine : le fil suit votre doigt en temps réel, se courbe et traîne derrière. Enroulez le fil sur un noeud et le noeud disparaît. Videz le plateau pour terminer le niveau.</p>
+<h2 class="sec">Le plateau</h2>
+<p>Chaque niveau est un petit agencement de noeuds avec un seul fil à disposition, et les niveaux se resserrent au fil des tableaux. Une grille de niveaux vous ramène à tout ce que vous avez déjà ouvert.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Presque rien à l'écran : un plateau presque noir, un fil rayé rose et blanc, des anneaux blancs. Le fil est la seule chose lumineuse, donc tout se lit d'un coup même sur un petit téléphone.</p>
+<h2 class="sec">Contrôles et écran</h2>
+<p>Toucher ou glisser, rien d'autre. Pas de clavier, pas de bouton à presser en jeu. Le jeu est vertical et remplit un écran de téléphone 390x844 avec tous les contrôles visibles.</p>
+==FAQ
+<details><summary>Comment faire disparaître un noeud ?</summary><p>Enroulez le fil dessus : le noeud s'efface quand le fil le traverse.</p></details>
+<details><summary>Faut-il un clavier ?</summary><p>Non. Uniquement le glissement.</p></details>
+<details><summary>Puis-je revenir à un niveau ouvert ?</summary><p>Oui, la grille des niveaux ramène à tout niveau déjà atteint.</p></details>
+<details><summary>Sur téléphone ?</summary><p>Oui, il est conçu en vertical et remplit un écran 390x844.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, dans le navigateur, sans installation ni compte.</p></details>

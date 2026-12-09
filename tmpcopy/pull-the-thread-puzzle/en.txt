@@ -1,0 +1,25 @@
+==TITLE
+Pull the Thread Puzzle - free online threading puzzle
+==DESC
+A candy-striped thread hangs from the top of the board with a spool on the end. Drag the spool and wind the thread through the ring nodes until the board is clear.
+==LEDE
+A candy-striped thread hangs from the top of the board with a spool on the end. Drag the spool and wind the thread through the ring nodes until the board is clear.
+==ALT
+pull the thread puzzle
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A threading puzzle on a dark board. A striped thread hangs from a bar at the top with a white spool on the end, and ring nodes sit on the board with a cross in the middle. A progress bar runs across the top and a level chip sits under it.</p>
+<h2 class="sec">How you play</h2>
+<p>Drag the spool and the thread follows your finger in real time, bending and trailing behind it. Wind the thread onto a node and the node clears. Clear the board to finish the level.</p>
+<h2 class="sec">The board</h2>
+<p>Each level is a small arrangement of nodes with one thread to work with, and the levels get tighter as you go. A level grid lets you jump back to anything you have already opened.</p>
+<h2 class="sec">How it looks</h2>
+<p>Almost nothing on the screen: a near-black board, a pink and white striped thread, white rings. The thread is the only bright thing on it, so it reads instantly even on a small phone.</p>
+<h2 class="sec">Controls and screens</h2>
+<p>Touch or drag, and nothing else. No keyboard, no buttons to press during play. It is a portrait game and it fills a 390x844 phone screen with every control in view.</p>
+==FAQ
+<details><summary>How do I clear a node?</summary><p>Wind the thread onto it. The node clears when the thread passes through it.</p></details>
+<details><summary>Do I need a keyboard?</summary><p>No. It is drag only.</p></details>
+<details><summary>Can I go back to a level I opened?</summary><p>Yes, the level grid lets you jump back to any level you have already reached.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, it is built portrait and fills a 390x844 screen.</p></details>
+<details><summary>Is it free?</summary><p>Yes, it runs in the browser with no install and no account.</p></details>

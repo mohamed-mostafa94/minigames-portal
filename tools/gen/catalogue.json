@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "arcade": 29,
-  "puzzle": 78,
+  "puzzle": 79,
   "racing": 8,
   "sports": 17,
   "two-player": 2,
   "action": 18,
   "shooting": 9,
   "strategy": 4,
-  "all": 165
+  "all": 166
  },
  "games": [
   {
@@ -3558,6 +3558,24 @@
     "en": "War of Tanks 3D",
     "ar": "War of Tanks 3D",
     "fr": "War of Tanks 3D"
+   }
+  },
+  {
+   "slug": "pull-the-thread-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Pull the Thread Puzzle - free online threading puzzle",
+    "ar": "Pull the Thread Puzzle - لغز لف الخيط المجاني",
+    "fr": "Pull the Thread Puzzle - casse-tête de fil, gratuit en ligne"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Pull the Thread Puzzle",
+    "ar": "Pull the Thread Puzzle",
+    "fr": "Pull the Thread Puzzle"
    }
   }
  ]
