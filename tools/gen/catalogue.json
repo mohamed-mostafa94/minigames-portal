@@ -2,8 +2,8 @@
   "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
   "counts": {
     "action": 23,
-    "all": 208,
-    "arcade": 41,
+    "all": 209,
+    "arcade": 42,
     "puzzle": 83,
     "racing": 9,
     "shooting": 20,
@@ -3756,6 +3756,24 @@
         "en": "ChasingHunters",
         "ar": "ChasingHunters",
         "fr": "ChasingHunters"
+      }
+    },
+    {
+      "slug": "galactic-pixel-storm",
+      "cat": "arcade",
+      "label": null,
+      "title": {
+        "en": "Galactic Pixel Storm - free online pixel space shooter",
+        "ar": "Galactic Pixel Storm - لعبة إطلاق نار فضائية بكسليّة مجانية",
+        "fr": "Galactic Pixel Storm - jeu de tir spatial pixel gratuit"
+      },
+      "listed_in": [
+        "arcade"
+      ],
+      "name": {
+        "en": "Galactic Pixel Storm",
+        "ar": "Galactic Pixel Storm",
+        "fr": "Galactic Pixel Storm"
       }
     }
   ]

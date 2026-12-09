@@ -1,0 +1,23 @@
+==TITLE
+Galactic Pixel Storm - jeu de tir spatial pixel gratuit
+==DESC
+Un petit vaisseau en bas d'un champ d'étoiles qui lance des fusées sur de grands cibles en pixels jusqu'à les faire éclater pixel par pixel. Niveaux, étoiles, carburant et améliorations.
+==LEDE
+Un petit vaisseau en bas d'un champ d'étoiles qui lance des fusées sur de grands cibles en pixels jusqu'à les faire éclater pixel par pixel. Niveaux, étoiles, carburant et améliorations.
+==ALT
+galactic pixel storm
+==ARTICLE
+<h2 class="sec">C'est quoi</h2>
+<p>Un jeu de tir spatial en pixel art. Votre vaisseau se tient vers le bas de l'écran sous un champ d'étoiles, des figures en pixels surdimensionnées flottent au-dessus, et vos fusées les entament quelques pixels à la fois.</p>
+<h2 class="sec">Comment ça se joue</h2>
+<p>Un panneau de niveau, une barre de niveau suivant et un bouton pause occupent le haut de l'écran, avec un compteur de temps et trois étoiles en dessous. Votre vaisseau porte une barre de carburant et un bouton fusée en bas : une manche se joue donc entre tirer et ne pas vider le réservoir. La cible se choisit avant la manche parmi trois ensembles : outils et blocs, personnages, animaux.</p>
+<h2 class="sec">À quoi ça ressemble</h2>
+<p>Du pixel art épais sur un champ d'étoiles profond, avec des pixels rouges et noirs qui s'échappent de ce que vous touchez. Les panneaux sont gris et bleus, et les étoiles se remplissent quand la manche se passe bien.</p>
+<h2 class="sec">Bon à savoir</h2>
+<p>Gratuit dans le navigateur, sans installation ni compte. L'éditeur annonce trois types de vaisseaux et des bonus à ramasser en cours de partie, et le jeu s'ouvre sur un écran de titre avec un bouton Start.</p>
+==FAQ
+<details><summary>Quel genre de jeu est-ce ?</summary><p>Un jeu de tir spatial en pixel art : votre vaisseau lance des fusées sur de grandes cibles en pixels.</p></details>
+<details><summary>Sur quoi peut-on tirer ?</summary><p>Trois ensembles sont proposés avant la manche : outils et blocs, personnages, animaux.</p></details>
+<details><summary>Y a-t-il du carburant ?</summary><p>Oui, une barre de carburant en bas de l'écran, à côté du bouton fusée.</p></details>
+<details><summary>Peut-on avoir de meilleurs vaisseaux ?</summary><p>L'éditeur annonce trois types de vaisseaux et des bonus à ramasser en jouant.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui, gratuit dans le navigateur, sans installation ni compte.</p></details>

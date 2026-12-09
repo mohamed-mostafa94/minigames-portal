@@ -1,0 +1,23 @@
+==TITLE
+Galactic Pixel Storm - free online pixel space shooter
+==DESC
+A small ship at the bottom of a starfield, firing rockets at big blocky pixel targets until they break apart pixel by pixel. Levels, stars, fuel and upgrades.
+==LEDE
+A small ship at the bottom of a starfield, firing rockets at big blocky pixel targets until they break apart pixel by pixel. Levels, stars, fuel and upgrades.
+==ALT
+galactic pixel storm
+==ARTICLE
+<h2 class="sec">What it is</h2>
+<p>A pixel-art space shooter. Your spacecraft sits near the bottom of the screen under a starfield while oversized pixel figures float above it, and your rockets chip them away a few pixels at a time.</p>
+<h2 class="sec">How it plays</h2>
+<p>A Level panel, a Next level bar and a pause button run along the top, with a time counter and three stars beneath them. Your ship carries a fuel bar and a rocket button at the bottom, so a round is a balance between shooting and keeping the tank from running dry. Targets are chosen before a round from three sets: Tools &amp; Blocks, Characters and Animals.</p>
+<h2 class="sec">How it looks</h2>
+<p>Chunky pixel art on a deep starfield, with red and black pixels trailing off whatever you hit. The panels are plain grey and blue, and the stars fill in as the round goes well.</p>
+<h2 class="sec">Good to know</h2>
+<p>Free in the browser, no install and no account. The publisher lists three ship types to fly and power-ups to pick up as you go, and the game opens on a title screen with a Start button.</p>
+==FAQ
+<details><summary>What kind of game is it?</summary><p>A pixel-art space shooter: your ship fires rockets at big pixel targets.</p></details>
+<details><summary>What can I shoot at?</summary><p>Three sets are offered before a round: Tools &amp; Blocks, Characters and Animals.</p></details>
+<details><summary>Is there fuel?</summary><p>Yes, a fuel bar runs along the bottom of the screen next to the rocket button.</p></details>
+<details><summary>Can I get better ships?</summary><p>The publisher lists three ship types and power-ups you pick up while you play.</p></details>
+<details><summary>Is it free?</summary><p>Yes, free in the browser with no install and no account.</p></details>
