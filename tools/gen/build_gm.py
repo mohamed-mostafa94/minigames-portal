@@ -148,7 +148,10 @@ SPECS = {
         title="Knockback Knights",
         alt="knockback knights",
         category=("Two Player", "لاعبان", "Deux joueurs"),
-        crumb_href="../../category/two-player/",
+        # the two-player section is unpublished until it holds eight games, so the crumb goes
+        # to the list that actually holds this game rather than to a section that 301s away
+        crumb_label=("All games", "كل الألعاب", "Tous les jeux"),
+        crumb_href="../../games/",
         embed="https://play.gamepix.com/knockback-knights/embed?sid=99N79",
         w=1280, h=720,
         poster=(1280, 720),
@@ -2081,7 +2084,8 @@ def build(slug, lang, dry=False):
         m = re.search(pat, s, flags=re.S)
         if not m:
             raise SystemExit(f"{slug}:{lang}: no breadcrumb crumb to rewrite")
-        s = s[:m.start()] + m.group(1) + '<a href="%s">%s</a>' % (spec["crumb_href"], spec["category"][LANGS.index(lang)]) + s[m.end():]
+        lab = spec.get("crumb_label", spec["category"])
+        s = s[:m.start()] + m.group(1) + '<a href="%s">%s</a>' % (spec["crumb_href"], lab[LANGS.index(lang)]) + s[m.end():]
     # the embed
     pp = "../../../play-ext" if lang in ("ar", "fr") else "../../play-ext"
     src = ("%s/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1"
@@ -2169,7 +2173,7 @@ def build(slug, lang, dry=False):
             node["itemListElement"][-1]["name"] = spec["title"]
             if spec.get("crumb_href"):
                 crumb = node["itemListElement"][1]
-                crumb["name"] = spec["category"][LANGS.index(lang)]
+                crumb["name"] = spec.get("crumb_label", spec["category"])[LANGS.index(lang)]
                 crumb["item"] = "https://boxgames.online" + spec["crumb_href"].replace("../../", "/")
     s = re.sub(r'(<script type="application/ld\+json">).*?(</script>)',
                lambda mm: mm.group(1) + json.dumps(js, ensure_ascii=False) + mm.group(2), s, count=1, flags=re.S)

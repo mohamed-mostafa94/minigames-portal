@@ -80,6 +80,8 @@ STEPS = [
     # The Arabic h1 leads with an Arabic term, English name in brackets.
     "fix_ar_h1_lead.py",
     "fix_load_hints.py",
+    # pages whose section is unpublished point at the games list, not at the dead section
+    "fix_unpublished_cat_links.py",
     "guard_cards.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,

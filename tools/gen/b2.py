@@ -1443,8 +1443,16 @@ def build_game(lang, g):
         out.append('<p class="b2-taglink"><a href="%s">%s</a></p>' % (tag_href(lang), TAG_LABEL[lang]))
     out.append('<div class="b2-fx">%s</div>' % facts)
     out.append(ctl_html)
+    # a section that is not published (fewer than eight games) must not be linked as if it
+    # were: the row points at the games list and says so
+    if cat in CATS:
+        row_href, row_label = cat_href, LABEL[cat][lang]
+    else:
+        row_href = LANG_PREFIX[lang] + "/games/"
+        row_label = {"en": "All games", "ar": "\u0643\u0644 \u0627\u0644\u0623\u0644\u0639\u0627\u0628",
+                     "fr": "Tous les jeux"}[lang]
     out.append('<div class="b2-nxhead"><span>%s</span><a href="%s">%s %s</a></div>'
-               % (t["next"], cat_href, t["moreof"], LABEL[cat][lang]))
+               % (t["next"], row_href, t["moreof"], row_label))
     out.append('<div class="b2-nx">%s</div>' % "".join(
         '<a href="%sgame/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/%s-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
         '<span><b>%s</b>%s</span></a>'
