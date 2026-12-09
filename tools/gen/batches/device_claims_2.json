@@ -1,0 +1,402 @@
+[
+ {
+  "slug": "buba-jumpe",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "Buba Jump suits the thirty-second break: one character, one tap, one more ledge, and a coin count that quietly rewards the attempt. It is gentle to look at and unforgiving to play, which is the combination that keeps a small arcade game on a phone for a long time.",
+  "new": "Buba Jump suits the thirty-second break: one character, one tap, one more ledge, and a coin count that quietly rewards the attempt."
+ },
+ {
+  "slug": "bubble-shooter-pop",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "A gear at the top right opens the settings. An eye at the bottom right is the view control: it lets you see the board without your thumb over it, which on a phone is the difference between aiming and guessing.",
+  "new": "A gear at the top right opens the settings. An eye at the bottom right is the view control: it lets you look at the board without your hand over it."
+ },
+ {
+  "slug": "bubble-shooter-pop",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "This is a short-session game. One stage is a couple of minutes, the whole board fits a phone screen with no scrolling, and nothing needs two hands. It also works with a mouse at desktop width, where the dotted guide is easier to line up precisely.",
+  "new": "This is a short-session game. One stage is a couple of minutes, the whole board fits a phone screen with no scrolling, and nothing needs two hands. The dotted guide works with a mouse as well."
+ },
+ {
+  "slug": "bus-parking-out",
+  "lang": "en",
+  "kind": "replace",
+  "block": "h2",
+  "old": "How it plays on a phone",
+  "new": "The frame"
+ },
+ {
+  "slug": "bus-parking-out",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "The lot is wide and short, so it suits a phone held sideways. The drag is a single thumb movement, the vehicles are large enough to grab, and nothing needs a second hand or a keyboard.",
+  "new": "The lot is wide and short, which suits a landscape frame. The drag is a single thumb movement, the vehicles are large enough to grab, and nothing needs a second hand or a keyboard."
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "Checkers Legend is the board game you already know, on a phone, against the computer or against a person sitting next to you. Eight squares by eight, pieces on the dark squares, moves along the diagonals, captures by jumping. You tap a piece and then tap where it goes, and the board does the rest.",
+  "new": "Checkers Legend is the board game you already know, played against the computer or against a person sitting next to you. Eight squares by eight, pieces on the dark squares, moves along the diagonals, captures by jumping. You tap a piece and then tap where it goes, and the board does the rest."
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "The two-player mode is the other half of the game. Passing one phone between two people is the oldest way to play a board game, and it removes the computer's habits from the equation entirely.",
+  "new": "The two-player mode is the other half of the game. Passing one screen between two people is the oldest way to play a board game, and it removes the computer's habits from the equation entirely."
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "Yes. Pass the device between moves, or play the computer on Easy, Medium or Hard.",
+  "new": "Yes. Pass one screen between moves, or play the computer on Easy, Medium or Hard."
+ },
+ {
+  "slug": "colony-flow",
+  "lang": "en",
+  "kind": "replace",
+  "block": "h2",
+  "old": "On a phone and on a desktop",
+  "new": "The frame"
+ },
+ {
+  "slug": "colony-flow",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "The game is built at 640 by 1138, which is a tall portrait shape, so it is made for a phone held upright. In that position the drawing fills the width comfortably, the belt sits under the thumb, and the power-ups along the bottom edge are close enough to reach without moving your grip.",
+  "new": "The game is built at 640 by 1138, which is a tall portrait shape. In that position the drawing fills the width comfortably, the belt sits under the thumb, and the power-ups along the bottom edge are close enough to reach without moving your grip."
+ },
+ {
+  "slug": "colony-flow",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "On a desktop the frame stays portrait and the whole board fits without scrolling, but you are working a tall narrow strip inside a wide screen. It runs perfectly well with a mouse, and the drag is the same gesture, though the layout will feel more natural on a phone than on a monitor.",
+  "new": "The frame stays portrait and the whole board fits without scrolling. It runs perfectly well with a mouse, and the drag is the same gesture, though the layout will feel more natural on a phone than on a monitor."
+ },
+ {
+  "slug": "colony-flow",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "On a desktop the frame stays portrait and the whole board fits without scrolling, but you are working a tall narrow strip inside a wide screen. It runs perfectly well with a mouse, and the drag is the same gesture, though the layout will feel more natural on a phone than on a monitor.",
+  "new": "On a desktop the frame stays portrait and the whole board fits without scrolling, but you are working a tall narrow strip inside a wide screen. The drag is the same gesture with a mouse."
+ },
+ {
+  "slug": "colony-flow",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "No. It runs in the browser here, on a phone or a desktop, and nothing has to be installed to play it.",
+  "new": "No. The publisher lists it for desktop and mobile, and nothing has to be installed to play it."
+ },
+ {
+  "slug": "color-blast",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "Color Blast is a one-hand game. The board is tall and narrow, the blocks are large enough to hit with a thumb, and a level fits into a few minutes. It runs in the browser at phone width without a scroll, and the same taps work with a mouse on a desktop screen.",
+  "new": "Color Blast is a one-hand game. The board is tall and narrow, the blocks are large enough to hit with a thumb, and a level fits into a few minutes. It runs in the browser without a scroll at phone width, and the same taps work with a mouse."
+ },
+ {
+  "slug": "color-blocks",
+  "lang": "en",
+  "kind": "replace",
+  "block": "h2",
+  "old": "On a phone and on a desktop",
+  "new": "The frame"
+ },
+ {
+  "slug": "color-blocks",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "The frame is portrait, which is the shape a phone has when held upright. The score sits at the top, the grid fills the middle and the tray waits below it, so a thumb can drag a piece from the bottom to the board without covering the grid.",
+  "new": "The frame is portrait. The score sits at the top, the grid fills the middle and the tray waits below it, so a thumb can drag a piece from the bottom to the board without covering the grid."
+ },
+ {
+  "slug": "color-blocks",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "On a desktop the same frame opens as a tall window, and the drag is made with a mouse: press on the piece, move it over the grid and release.",
+  "new": "The drag is made with a mouse or a finger: press on the piece, move it over the grid and release."
+ },
+ {
+  "slug": "colored-water-and-pin",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "It came out on 13 January 2022 and was updated on 24 March 2025, so the version you play is a little over three years younger than the game that launched. It is built in Construct 3, plays in a browser on desktop and mobile, and is made for a phone held upright. Players rate it 8 from 132 votes.",
+  "new": "It came out on 13 January 2022 and was updated on 24 March 2025, so the version you play is a little over three years younger than the game that launched. It is built in Construct 3, the publisher lists it for desktop and mobile, and it is drawn portrait. Players rate it 8 from 132 votes."
+ },
+ {
+  "slug": "colored-water-and-pin",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "It also fits the shape of a phone screen. The play area is tall and narrow, the reservoir sits at the top and the flask at the bottom, and the water travels down the long axis of the display. On a desktop the same layout works, with a mouse doing the dragging and a little more precision available for the pins that sit close together, but the game was clearly drawn for the upright screen.",
+  "new": "It also fits the shape of a phone screen. The play area is tall and narrow, the reservoir sits at the top and the flask at the bottom, and the water travels down the long axis of the display. The drag is the same with a mouse."
+ },
+ {
+  "slug": "connect-3",
+  "lang": "en",
+  "kind": "replace",
+  "block": "h2",
+  "old": "On a phone and on a desktop",
+  "new": "The frame"
+ },
+ {
+  "slug": "connect-3",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "The frame is taller than it is wide, which is the shape a phone has when held upright. The board fills the width, so the tiles stay big enough to tell a hexagon from a dot.",
+  "new": "The frame is taller than it is wide. The board fills the width, so the tiles stay big enough to tell a hexagon from a dot."
+ },
+ {
+  "slug": "connect-3",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "On a desktop the same frame opens as a tall window, and the click is made with a mouse. The eight by eight board keeps its shape.",
+  "new": "The click is made with a mouse. The eight by eight board keeps its shape."
+ },
+ {
+  "slug": "cubica",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "The game runs in a browser on desktop, mobile and tablet, and the provider lists it as both landscape and portrait. On a phone the board fills the screen and a cube is tapped with a thumb; on a desktop it sits in the middle of the window and a cube is clicked.",
+  "new": "The game runs in a browser on desktop, mobile and tablet, and the provider lists it as both landscape and portrait. The board fills the screen and a cube is selected with a tap or a click."
+ },
+ {
+  "slug": "cut-the-rope",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "It is less good if you want speed, reflex pressure or a story. Nothing here is timed and nothing is chasing you; the pressure is the shape of the level and your own wish to leave with three stars. And because there is only one control, it plays the same on a phone as on a desktop, which is rarer than it sounds.",
+  "new": "It is less good if you want speed, reflex pressure or a story. Nothing here is timed and nothing is chasing you; the pressure is the shape of the level and your own wish to leave with three stars. And because there is only one control, there is nothing else to learn before you play."
+ },
+ {
+  "slug": "cut-the-rope",
+  "lang": "en",
+  "kind": "replace",
+  "block": "li",
+  "old": "Tap, click or swipe across a rope to cut it.",
+  "new": "The publisher lists a tap, a click or a swipe across the rope to cut it."
+ },
+ {
+  "slug": "cut-the-rope",
+  "lang": "en",
+  "kind": "delete",
+  "block": "h3",
+  "old": "On mobile",
+  "new": ""
+ },
+ {
+  "slug": "cut-the-rope",
+  "lang": "en",
+  "kind": "delete",
+  "block": "li",
+  "old": "Touch screens work the same way: swipe over the rope with your finger.",
+  "new": ""
+ },
+ {
+  "slug": "cut-the-rope-experiments",
+  "lang": "en",
+  "kind": "replace",
+  "block": "li",
+  "old": "Tap, click or swipe across a rope to cut it.",
+  "new": "The publisher lists a tap, a click or a swipe across the rope to cut it."
+ },
+ {
+  "slug": "cut-the-rope-experiments",
+  "lang": "en",
+  "kind": "delete",
+  "block": "h3",
+  "old": "On mobile",
+  "new": ""
+ },
+ {
+  "slug": "cut-the-rope-experiments",
+  "lang": "en",
+  "kind": "delete",
+  "block": "li",
+  "old": "Touch screens work the same way: swipe over the rope with your finger.",
+  "new": ""
+ },
+ {
+  "slug": "cut-the-rope-magic",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "Cut the Rope: Magic suits anyone who likes a small puzzle with a clean answer. It is short enough for a queue and deep enough for a long sitting, and because there is one control it plays the same on a phone as on a desktop.",
+  "new": "Cut the Rope: Magic suits anyone who likes a small puzzle with a clean answer. It is short enough for a queue and deep enough for a long sitting."
+ },
+ {
+  "slug": "cut-the-rope-magic",
+  "lang": "en",
+  "kind": "replace",
+  "block": "li",
+  "old": "Tap, click or swipe across a rope to cut it.",
+  "new": "The publisher lists a tap, a click or a swipe across the rope to cut it."
+ },
+ {
+  "slug": "cut-the-rope-magic",
+  "lang": "en",
+  "kind": "delete",
+  "block": "h3",
+  "old": "On mobile",
+  "new": ""
+ },
+ {
+  "slug": "cut-the-rope-magic",
+  "lang": "en",
+  "kind": "delete",
+  "block": "li",
+  "old": "Touch screens work the same way: swipe over the rope with your finger.",
+  "new": ""
+ },
+ {
+  "slug": "daruma-matching",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "Daruma Matching suits anyone who already likes match-three and wants a version that plays in a phone's portrait screen with one thumb. It also suits a player who likes the look of a game as much as the rules: the dolls are drawn with real faces, the palette is warm, and the stone wall behind the board keeps the colours readable.",
+  "new": "Daruma Matching suits anyone who already likes match-three and wants a version that plays in a portrait screen. It also suits a player who likes the look of a game as much as the rules: the dolls are drawn with real faces, the palette is warm, and the stone wall behind the board keeps the colours readable."
+ },
+ {
+  "slug": "dd-blocky",
+  "lang": "en",
+  "kind": "replace",
+  "block": "li",
+  "old": "Drag the pieces with the mouse and drop them into place.",
+  "new": "The publisher lists dragging the pieces and dropping them into place."
+ },
+ {
+  "slug": "dd-blocky",
+  "lang": "en",
+  "kind": "delete",
+  "block": "h3",
+  "old": "On mobile",
+  "new": ""
+ },
+ {
+  "slug": "dd-blocky",
+  "lang": "en",
+  "kind": "delete",
+  "block": "li",
+  "old": "On touch screens, drag the pieces with your finger.",
+  "new": ""
+ },
+ {
+  "slug": "dispatch-panic",
+  "lang": "en",
+  "kind": "replace",
+  "block": "h2",
+  "old": "Playing it on a phone",
+  "new": "The frame"
+ },
+ {
+  "slug": "dispatch-panic",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "The game is built for landscape, and the tutorial card and the office are laid out for a wide screen. It is worth knowing before you start that the controls are written for a keyboard and a mouse, so a phone is not the shape the game was designed around: there is no on-screen stick or button drawn in the frame shown here.",
+  "new": "The game is built for landscape, and the tutorial card and the office are laid out for a wide frame. It is worth knowing before you start that the controls are written for a keyboard and a mouse, so a phone is not the shape the game was designed around: there is no on-screen stick or button drawn in the frame shown here."
+ },
+ {
+  "slug": "draw-save-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "It is built in Unity and runs in a browser on desktop and mobile, drawn for a screen held sideways. GamePix lists it at 8.6 from 406 votes, a solid score on a modest number of votes, and it carries the provider's drawing, stickman and puzzle tags. It was released on 2 January 2023 and last updated on 1 April 2025.",
+  "new": "It is built in Unity, the publisher lists it for desktop and mobile, and it is drawn for a landscape frame. GamePix lists it at 8.6 from 406 votes, a solid score on a modest number of votes, and it carries the provider's drawing, stickman and puzzle tags. It was released on 2 January 2023 and last updated on 1 April 2025."
+ },
+ {
+  "slug": "draw-save-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "block": "h2",
+  "old": "Drawing on a phone",
+  "new": "Drawing"
+ },
+ {
+  "slug": "draw-save-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "Drawing is the one control where a finger is genuinely better than a mouse. The line follows your hand, a short stroke is easy to place, and you can see what you are drawing under your fingertip rather than beside a cursor. On a touchscreen the game is played entirely with one thumb.",
+  "new": "Drawing is the one control that needs a continuous gesture rather than a press. The line follows your hand, a short stroke is easy to place, and you can see what you are drawing under your fingertip rather than beside a cursor. On a touchscreen the game is played entirely with one thumb."
+ },
+ {
+  "slug": "draw-save-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "The game is drawn for a screen held sideways, and the level layout is wide: platforms left and right, a pit in the middle. On a phone that means turning the device. In a tall window the scene is small and the drawing area shrinks with it.",
+  "new": "The game is drawn for a screen held sideways, and the level layout is wide: platforms left and right, a pit in the middle. In a tall window the scene is small and the drawing area shrinks with it."
+ },
+ {
+  "slug": "draw-the-path-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "It is built in Construct 2 and runs in the browser on desktop and mobile, in a portrait play area.",
+  "new": "It is built in Construct 2, the publisher lists it for desktop and mobile, and it plays in a portrait area."
+ },
+ {
+  "slug": "draw-the-path-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "The instruction says touch, hold and swipe, which is how a line is drawn: press at the ball, keep the finger down, drag the route, then let go. On a desktop the same gesture works with the mouse held down.",
+  "new": "The instruction says touch, hold and swipe, which is how a line is drawn: press at the ball, keep the finger down, drag the route, then let go. The same gesture works with the mouse held down."
+ },
+ {
+  "slug": "draw-the-path-puzzle",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "It also suits a phone held upright: the play area is a tall band in the middle, one thumb draws the line, and the level restarts with a single tap.",
+  "new": "The play area is a tall band in the middle, the line is drawn with one finger, and the level restarts with a single tap."
+ },
+ {
+  "slug": "drop-planets",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "Drop Planets suits anyone who likes a puzzle with a physical feel: one input, visible consequences, and a run that ends because of a decision rather than a reflex. It works in short bursts because a run is short, and it works on a phone because the whole game is one vertical column.",
+  "new": "Drop Planets suits anyone who likes a puzzle with a physical feel: one input, visible consequences, and a run that ends because of a decision rather than a reflex. It works in short bursts because a run is short, and the whole game is one vertical column."
+ },
+ {
+  "slug": "drop-the-number-merge-game",
+  "lang": "en",
+  "kind": "replace",
+  "block": "p",
+  "old": "Drop The Number suits short sessions and one hand. The portrait board fills most of a phone screen, the numbers are large enough to read at a glance, and a run takes a minute or two. On a desktop the same tap works with a mouse, and the board stays centred and readable.",
+  "new": "Drop The Number suits short sessions and one hand. The board is portrait, the numbers are large enough to read at a glance, and a run takes a minute or two. On a desktop the same tap works with a mouse, and the board stays centred and readable."
+ },
+ {
+  "slug": "checkers-legend",
+  "lang": "en",
+  "kind": "question",
+  "block": "faq-schema",
+  "old": "Can two people play Checkers Legend on one phone?",
+  "new": "Can two people play Checkers Legend on one screen?"
+ }
+]

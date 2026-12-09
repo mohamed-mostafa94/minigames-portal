@@ -141,6 +141,35 @@ def apply_spanning(s, old, new):
     return s[:region_start] + block + s[region_end:], 1
 
 
+def apply_question(s, old, new):
+    """A FAQ question that lives in the structured data: the question itself changes."""
+    n = 0
+    for ov in variants(old):
+        nv = new if ov == old else esc_json(new)
+        s, k = re.subn(r'("name":")%s(")' % re.escape(ov), lambda m: m.group(1) + nv + m.group(2), s)
+        n += k
+        s, k = re.subn(r'(<summary>)%s(</summary>)' % re.escape(ov), lambda m: m.group(1) + esc_html(new) + m.group(2), s)
+        n += k
+    return s, n
+
+
+def apply_delete(s, old):
+    """A row that removes a whole block: the heading or list item goes, not just its words."""
+    n = 0
+    for ov in variants(old):
+        for tag in ("li", "h2", "h3", "h4", "p"):
+            pat = r'[ \t]*<%s(\s[^>]*)?>\s*%s\s*</%s>[ \t]*\n?' % (tag, re.escape(ov), tag)
+            s, k = re.subn(pat, "", s, count=1)
+            if k:
+                n += k
+                break
+        if n:
+            break
+    if n:
+        s = re.sub(r'\n?<(ul|ol)(\s[^>]*)?>\s*</\1>', "", s)
+    return s, n
+
+
 def apply_plain(s, old, new):
     n = 0
     for ov in variants(old):
@@ -177,6 +206,14 @@ def main():
         if r["kind"] == "answer":
             s, n = apply_answer(s, r["old"], r["new"])
             ok = r["new"] in s
+        elif r["kind"] == "question":
+            s, n = apply_question(s, r["old"], r["new"])
+            ok = r["new"] in s and r["old"] not in s
+        elif r["kind"] == "delete":
+            s, n = apply_delete(s, r["old"])
+            if not n:                      # the words sit inside a block that carries more than them
+                s, n = apply_plain(s, r["old"], "")
+            ok = r["old"] not in s
         else:
             s, n = apply_plain(s, r["old"], r["new"])
             ok = (r["new"] in s) if r["new"] else (r["old"] not in s)
