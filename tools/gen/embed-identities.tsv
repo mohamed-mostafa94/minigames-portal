@@ -1,0 +1,8 @@
+# What each publisher embed presented when we loaded it, read out of the frame itself (its own document title), not inferred from the hash.
+# hash	slug	observed identity	source
+7qdtf4cuegwu0yyoff2vrpporeb350ft	colony-flow	Colony Flow	document.title, 2026-12-09
+vuj35pjyhr7b8cd85gk2f28p351exqwn	duckling-rush-io	Duckling Rush.io	document.title, 2026-12-09
+p2my1v1gytx425ym0gd1rqh66x2cpe85	sands-of-anubis	Sands of Anubis	document.title, 2026-12-09
+w6gg431z5602fk9aw7au6nnijmz31k44	scampurr	Scampurr	document.title, 2026-12-09
+tomaqfpg5l98810hidkyiypg9fkk85jh	spin-unlock	Spin Unlock	document.title, 2026-12-09
+40j98jc2cyizwzevhlf25l92mcaoa8z4	erase-the-extra-part	UNVERIFIED	Unity WebGL, 51 MB of build files all present, no frame within 10s

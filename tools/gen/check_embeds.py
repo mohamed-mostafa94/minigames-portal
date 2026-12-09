@@ -18,6 +18,23 @@ import urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 HOSTS = ("play.gamepix.com", "html5.gamemonetize.co")
 FRAME = re.compile(r'id="gameFrame"[^>]*data-src="([^"]+)"')
+IDENTITIES = ROOT / "tools" / "gen" / "embed-identities.tsv"
+
+
+def identities():
+    """hash -> (slug, observed identity), recorded once from the frame itself.
+
+    A GameMonetize URL carries an opaque hash, so the page's slug cannot be read out of it. The
+    binding below was read off the frame on 2026-12-09, so a page whose slug disagrees with it, or a
+    hash nobody has ever recorded, is a real difference rather than an assumption about the hash.
+    """
+    out = {}
+    for line in IDENTITIES.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        h, slug, ident, _src = line.split("\t")
+        out[h] = (slug, ident)
+    return out
 
 
 def check(page, slug):
@@ -39,7 +56,20 @@ def check(page, slug):
             return "gamepix frame with no slug"
         return None if e.group(1) == slug else "embeds %s" % e.group(1)
     path = urllib.parse.urlparse(u).path.strip("/")
-    return None if path else "gamemonetize frame with no id"
+    if not path:
+        return "gamemonetize frame with no id"
+    known = IDENTITIES_LOADED.get(path)
+    if known is None:
+        return "gamemonetize hash %s has never been seen presenting a game" % path
+    if known[0] != slug:
+        return "hash %s presents %s (%s)" % (path, known[1], known[0])
+    if known[1] == "UNVERIFIED":
+        UNVERIFIED.append(slug)
+    return None
+
+
+IDENTITIES_LOADED = identities()
+UNVERIFIED = []
 
 
 def main():
@@ -55,6 +85,9 @@ def main():
         for p, why in bad[:20]:
             print("BAD %s: %s" % (p, why))
         raise SystemExit("check_embeds: %d game pages embed the wrong thing" % len(bad))
+    if UNVERIFIED:
+        print("check_embeds: WARN %d page(s) embed a game we have never seen present a frame: %s"
+              % (len(set(UNVERIFIED)), ", ".join(sorted(set(UNVERIFIED)))))
     print("check_embeds: %d game pages, every frame is its own game on an approved host" % n)
 
 
