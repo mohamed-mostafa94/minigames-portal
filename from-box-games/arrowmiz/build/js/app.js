@@ -7,20 +7,90 @@
   var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
   /* ============ saved state ============ */
-  var S = { coins: CFG.START_COINS, furthest: 1, stars: '', sound: true, haptics: true, lang: 'en' };
+  /* The network SDK is loaded on this page because the network requires the tag, and on this
+     domain it ends its start-up by calling localStorage.clear(): it lifts its own record into
+     memory, then wipes the origin. A save kept only in localStorage is therefore destroyed on
+     the next page load, which is why the game came back at level 1 with 0 of 2,200 done.
+     So the save is written twice: localStorage is the fast copy, IndexedDB is the durable one
+     and the SDK never touches it. Boot reads both and keeps whichever is newer. */
+  var S = { coins: CFG.START_COINS, furthest: 1, stars: '', sound: true, haptics: true, lang: 'en', ts: 0 };
   function lsGet(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
   function lsSet(k, v) { try { localStorage.setItem(k, String(v)); } catch (e) {} }
+
+  var Save = (function () {
+    var dbp = null;
+    function db() {
+      if (dbp) return dbp;
+      dbp = new Promise(function (res) {
+        try {
+          if (!window.indexedDB) return res(null);
+          var rq = indexedDB.open('arumiz-save', 1);
+          rq.onupgradeneeded = function () { try { rq.result.createObjectStore('kv'); } catch (e) {} };
+          rq.onsuccess = function () { res(rq.result); };
+          rq.onerror = function () { res(null); };
+          rq.onblocked = function () { res(null); };
+        } catch (e) { res(null); }
+      });
+      return dbp;
+    }
+    return {
+      read: function () {
+        return db().then(function (d) {
+          if (!d) return null;
+          return new Promise(function (res) {
+            try {
+              var rq = d.transaction('kv', 'readonly').objectStore('kv').get('save');
+              rq.onsuccess = function () { res(rq.result || null); };
+              rq.onerror = function () { res(null); };
+            } catch (e) { res(null); }
+          });
+        }).catch(function () { return null; });
+      },
+      write: function (rec) {
+        return db().then(function (d) {
+          if (!d) return;
+          try { d.transaction('kv', 'readwrite').objectStore('kv').put(rec, 'save'); } catch (e) {}
+        }).catch(function () {});
+      }
+    };
+  })();
+
+  function applySave(rec) {
+    if (!rec) return;
+    S.coins = Math.max(0, parseInt(rec.coins, 10) || 0);
+    S.furthest = Math.max(1, parseInt(rec.furthest, 10) || 1);
+    S.stars = typeof rec.stars === 'string' ? rec.stars : '';
+    if (typeof rec.sound === 'boolean') S.sound = rec.sound;
+    if (typeof rec.haptics === 'boolean') S.haptics = rec.haptics;
+    if (typeof rec.lang === 'string') S.lang = rec.lang;
+    S.ts = parseInt(rec.ts, 10) || 0;
+  }
   function loadSave() {
-    S.coins = Math.max(0, parseInt(lsGet('am.coins', CFG.START_COINS), 10) || 0);
-    S.furthest = Math.max(1, parseInt(lsGet('am.furthest', 1), 10) || 1);
-    S.stars = lsGet('am.stars', '');
-    S.sound = lsGet('am.sound', '1') === '1';
-    S.haptics = lsGet('am.haptics', '1') === '1';
-    S.lang = lsGet('am.lang', '');
+    applySave({
+      coins: lsGet('am.coins', CFG.START_COINS),
+      furthest: lsGet('am.furthest', 1),
+      stars: lsGet('am.stars', ''),
+      sound: lsGet('am.sound', '1') === '1',
+      haptics: lsGet('am.haptics', '1') === '1',
+      lang: lsGet('am.lang', ''),
+      ts: lsGet('am.ts', 0)
+    });
   }
   function save() {
-    lsSet('am.coins', S.coins); lsSet('am.furthest', S.furthest); lsSet('am.stars', S.stars);
-    lsSet('am.sound', S.sound ? '1' : '0'); lsSet('am.haptics', S.haptics ? '1' : '0'); lsSet('am.lang', S.lang);
+    S.ts = Date.now();
+    var rec = { coins: S.coins, furthest: S.furthest, stars: S.stars, sound: S.sound, haptics: S.haptics, lang: S.lang, ts: S.ts };
+    lsSet('am.coins', rec.coins); lsSet('am.furthest', rec.furthest); lsSet('am.stars', rec.stars);
+    lsSet('am.sound', rec.sound ? '1' : '0'); lsSet('am.haptics', rec.haptics ? '1' : '0'); lsSet('am.lang', rec.lang);
+    lsSet('am.ts', rec.ts);
+    Save.write(rec);
+  }
+  /* The durable copy wins only when it is newer than the localStorage copy, so a save made a
+     moment ago in this session is never rolled back by a stale record. */
+  function restoreSave() {
+    return Save.read().then(function (rec) {
+      if (rec && (parseInt(rec.ts, 10) || 0) > (S.ts || 0)) applySave(rec);
+      save();
+    }).catch(function () {});
   }
   function starsOf(id) { return parseInt((S.stars || '').charAt(id - 1) || '0', 10) || 0; }
   function setStars(id, n) {
@@ -848,6 +918,13 @@
         fetch('assets/twists.txt').then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; })
       ]);
     }
+    /* The durable save is read before the home screen is drawn, so Continue and the
+       completed count are already the restored ones on the first frame. */
+    dataP = Promise.all([dataP, restoreSave()]).then(function (r) {
+      S.lang = pickLang();
+      Sfx.setMuted(!S.sound);
+      return r[0];
+    });
     dataP.then(function (res) {
       GPX.loading(55);
       Store.init(res[0], res[1]);
