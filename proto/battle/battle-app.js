@@ -66,14 +66,17 @@ const stuck = [];   // shafts left in a shield or the ground, cleared after a fe
 const volleyClock = { ayyubid: 1.6, crusader: 2.4 };
 let elapsed = 0;   // battle clock, for the hard limit
 const combat = window.__combat = { diedMidSwing: 0, diedSwingMax: 0, shots: 0, volleys: 0, hits: 0, blocks: 0, misses: 0, kills: 0, melee: { ayyubid: 0, crusader: 0 }, dealt: { ayyubid: 0, crusader: 0 }, byKind: {}, shotsByKind: {}, inFlight: () => arrows.length, stuck: () => stuck.length };
-const arrowGeo = new THREE.CylinderGeometry(0.028, 0.028, 0.85, 5);
-const arrowMat = new THREE.MeshStandardMaterial({ color: '#2a1f14', roughness: 0.85 });
-// a dark fletch at the tail so the arrow still reads at play distance
-const fletchGeo = new THREE.ConeGeometry(0.075, 0.18, 6);
-const fletchMat = new THREE.MeshStandardMaterial({ color: '#1a1410', roughness: 0.95 });
-// a short streak behind the shaft so an arrow still reads as an arrow at 21 m
-const trailGeo = new THREE.CylinderGeometry(0.004, 0.05, 1.5, 5);
-const trailMat = new THREE.MeshBasicMaterial({ color: '#241a12', transparent: true, opacity: 0.42, depthWrite: false });
+// a real arrow: a slim shaft, an iron head, three fletches, and a streak thin enough that it
+// stops being the thing the eye picks up when you are close to it
+const arrowGeo = new THREE.CylinderGeometry(0.011, 0.011, 0.70, 6);
+const arrowMat = new THREE.MeshStandardMaterial({ color: '#4a3620', roughness: 0.8 });
+const headGeo = new THREE.ConeGeometry(0.021, 0.10, 6);
+const headMat = new THREE.MeshStandardMaterial({ color: '#6d6a63', roughness: 0.45, metalness: 0.35 });
+const fletchGeo = new THREE.ConeGeometry(0.040, 0.13, 4);
+const fletchMat = new THREE.MeshStandardMaterial({ color: '#2b2118', roughness: 0.95 });
+// the streak exists only so an arrow is not invisible at 21 m; it is a hair, not a plank
+const trailGeo = new THREE.CylinderGeometry(0.0015, 0.010, 0.85, 4);
+const trailMat = new THREE.MeshBasicMaterial({ color: '#2a1f16', transparent: true, opacity: 0.22, depthWrite: false });
 const UP = new THREE.Vector3(0, 1, 0);
 
 // three fighting types, each with its own numbers. What a soldier can do comes from his type,
@@ -329,10 +332,14 @@ function shoot(u, t) {
     const aim = to.clone();
     const dist = from.distanceTo(to);
     const mesh = new THREE.Mesh(arrowGeo, arrowMat);
+    const hd = new THREE.Mesh(headGeo, headMat);
+    hd.position.y = 0.38; mesh.add(hd);
     const fl = new THREE.Mesh(fletchGeo, fletchMat);
-    fl.position.y = -0.42; mesh.add(fl);
+    fl.position.y = -0.30; mesh.add(fl);
+    const fl2 = new THREE.Mesh(fletchGeo, fletchMat);
+    fl2.position.y = -0.30; fl2.rotation.z = Math.PI / 2; fl2.scale.setScalar(0.8); mesh.add(fl2);
     const tr = new THREE.Mesh(trailGeo, trailMat);
-    tr.position.y = -1.2; mesh.add(tr);
+    tr.position.y = -0.72; mesh.add(tr);
     mesh.position.copy(from);
     const dir = new THREE.Vector3().subVectors(to, from).normalize();
     mesh.quaternion.setFromUnitVectors(UP, dir);
