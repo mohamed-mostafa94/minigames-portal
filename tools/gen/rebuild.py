@@ -69,6 +69,9 @@ STEPS = [
     # Arabic re-titling catalogue: searched Arabic phrase in title and h1, English name once in
     # the body. Runs after the keyword rows so it owns the pages its file covers.
     "fix_ar_retitle.py",
+    # Start the 7.9MB wasm (our own games) and the GamePix player origin (the rest) with the
+    # page instead of two documents later.
+    "fix_load_hints.py",
     "guard_cards.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
