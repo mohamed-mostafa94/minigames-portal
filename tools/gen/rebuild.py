@@ -22,6 +22,7 @@ STEPS = [
     "fix_gm_host.py",
     "add_nav_own.py",
     "build_own_section.py",
+    "build_product_pages.py",
     # Structural corrections. Each of these is safe to run on every build: it finds
     # its rule and rewrites it, or reports it is already there.
     "fix_nextup.py",

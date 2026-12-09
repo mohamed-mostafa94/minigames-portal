@@ -1,0 +1,260 @@
+{
+ "slug": "arrowmiz",
+ "version": "1.4",
+ "play": "/from-box-games/arrowmiz/",
+ "shots": [
+  {
+   "img": "/assets/own/arrowmiz-home.png",
+   "key": "home"
+  },
+  {
+   "img": "/assets/own/arrowmiz-shot.png",
+   "key": "board"
+  }
+ ],
+ "langs": {
+  "ar": {
+   "hero": "أروميز لعبة ألغاز في المتصفح: لوحة مليئة بأسهم ملوّنة، وكل ضغطة تُخرج سهمًا واحدًا من طريقه. لمن يحب لوحة تفكير قصيرة على الهاتف أو الكمبيوتر، بلا تنزيل وبلا حساب.",
+   "what": [
+    "اللوحة شبكة أسهم، ولكل سهم اتجاه واحد ثابت. تضغط السهم فينزلق في اتجاه رأسه: إن كان الطريق إلى حافة اللوحة مفتوحًا خرج منها، وإن كان مسدودًا بسهم آخر بقي مكانه.",
+    "اللعبة كلها مبنية على هذا: كل سهم يخرج يفتح طريقًا لسهم آخر، والترتيب الذي تختاره هو الحل. فيها ٢٢٠٠ لوحة، تبدأ بثلاثة أسهم في صف واحد، ثم تضيق المساحة وتظهر أسهم منحنية تتجه في أربع جهات.",
+    "أعلى الشاشة عدّاد يقول كم سهمًا بقي، وأسفل اللوحة زر تلميح وزر إعادة وزر لإظهار شبكة الصفوف والأعمدة. إتمام اللوحة يمنحك نجومًا وعملات تصرفها في المتجر."
+   ],
+   "features": [
+    {
+     "name": "٢٢٠٠ لوحة متدرجة",
+     "desc": "من لوحة بثلاثة أسهم إلى لوحات مزدحمة بأسهم منحنية، والانتقال بينها من شبكة \"كل المراحل\"."
+    },
+    {
+     "name": "ضغطة واحدة لكل سهم",
+     "desc": "لا سحب ولا إيماءات؛ تضغط سهمًا طريقه مفتوح فينزلق ويخرج."
+    },
+    {
+     "name": "عملات من اللعب وحده",
+     "desc": "كل لوحة مكتملة تمنحك عملات، وتصرفها في المتجر: تلميح بـ٢٠، تخطي مرحلة بـ٦٠، وخيار الشبكة بـ٥. لا شيء في المتجر يُشترى بمال حقيقي."
+    },
+    {
+     "name": "شبكة المراحل",
+     "desc": "٥٠ مرحلة في كل صفحة، المرحلة المكتملة تظهر بنجومها والحالية محدّدة."
+    },
+    {
+     "name": "إظهار الشبكة",
+     "desc": "زر يرسم خطوط الصفوف والأعمدة فوق اللوحة، يفيد في اللوحات المزدحمة."
+    },
+    {
+     "name": "عشر لغات واجهة",
+     "desc": "العربية والإنجليزية والفرنسية والإسبانية والألمانية والبرتغالية والتركية والروسية والإندونيسية والهندية، مع مفتاحين للصوت والاهتزاز."
+    }
+   ],
+   "how": [
+    "افتح أروميز في المتصفح واضغط \"العب\"، أو \"أكمل: المرحلة ٢\" للعودة من حيث توقفت.",
+    "ابدأ بسهم طريقه إلى حافة اللوحة مفتوح واضغطه؛ ينزلق ويخرج، والعدّاد أعلى الشاشة ينقص واحدًا.",
+    "كرّر: كل سهم يخرج يفتح طريقًا لسهم آخر. السهم المسدود لا يتحرك، فلن تخسر محاولة.",
+    "إن علقت استخدم زر التلميح، أو أعد اللوحة من زر \"إعادة\".",
+    "عند الإتمام تظهر النجوم والعملات، ومنها إلى المرحلة التالية أو إلى \"كل المراحل\"."
+   ],
+   "caps": {
+    "board": "لوحة المرحلة: العدّاد أعلى الشاشة، وأسفل اللوحة زر التلميح وزر الإعادة وزر إظهار الشبكة.",
+    "home": "الرئيسية: العملات أعلى الشاشة، وزر \"العب\" أو \"أكمل: المرحلة ٢\"، وأسفله \"كل المراحل\" و\"المتجر\"، وسطر تقدّمك \"١ من ٢٢٠٠ مرحلة\".",
+    "done": "لوحة مكتملة: \"أكملت المرحلة!\" مع النجوم والعملات المكتسبة، وأزرار المرحلة التالية والإعادة والرئيسية.",
+    "levels": "كل المراحل: شبكة من ٥٠ مرحلة في الصفحة، المرحلة المكتملة بنجومها.",
+    "shop": "المتجر: تلميح بـ٢٠ عملة، تخطي مرحلة بـ٦٠، خيار الشبكة بـ٥.",
+    "settings": "الإعدادات: مفتاحا الصوت والاهتزاز، وقائمة اللغات العشر."
+   },
+   "faq": [
+    {
+     "q": "هل أنزّل اللعبة؟",
+     "a": "لا. أروميز تعمل داخل المتصفح على الهاتف والكمبيوتر."
+    },
+    {
+     "q": "هل تحتاج حسابًا؟",
+     "a": "لا حساب ولا تسجيل؛ تفتح الصفحة وتلعب."
+    },
+    {
+     "q": "ماذا يحدث لو ضغطت سهمًا مسدودًا؟",
+     "a": "لا شيء؛ السهم لا يتحرك ولا تُلغى اللوحة، وتعاود من زر \"إعادة\" متى شئت."
+    },
+    {
+     "q": "هل العملات بفلوس؟",
+     "a": "لا. تُكسب من إتمام المراحل فقط، والمتجر يصرفها على تلميح أو تخطي مرحلة أو خيار الشبكة."
+    },
+    {
+     "q": "هل تقدّمي محفوظ؟",
+     "a": "يبقى في المتصفح الذي تلعب عليه، ويعود زر \"أكمل: المرحلة ٢\" من حيث توقفت. وفي الإعدادات \"إعادة ضبط تقدّم اللعبة\"."
+    },
+    {
+     "q": "هل الواجهة بالعربية؟",
+     "a": "نعم، ومعها تسع لغات أخرى تختارها من الإعدادات."
+    }
+   ],
+   "req": "متصفح حديث على هاتف أو كمبيوتر، وشاشة لمس أو فأرة. لا تنزيل ولا حساب. إصدار الويب: ١.٤."
+  },
+  "en": {
+   "hero": "Arumiz is a browser puzzle: a board full of coloured arrows, and every tap slides one arrow out of its way. For anyone who likes a short thinking puzzle on a phone or a laptop, with nothing to install and no account.",
+   "what": [
+    "The board is a grid of arrows, and each arrow has one fixed direction. Tap it and it slides the way its head points: if the path to the edge of the board is clear it leaves, and if another arrow is in the way it stays put.",
+    "That is the whole game. Every arrow that leaves opens a path for another one, and the order you choose is the solution. There are 2,200 boards. The first is three arrows in a row; later boards tighten the space and add bent arrows pointing in all four directions.",
+    "A counter at the top of the screen shows how many arrows are left, and under the board sit a hint button, a restart button and a grid button. Finishing a board gives you stars and coins to spend in the shop."
+   ],
+   "features": [
+    {
+     "name": "2,200 boards",
+     "desc": "From three arrows to crowded boards with bent arrows. You move between them from the All levels grid."
+    },
+    {
+     "name": "One tap per arrow",
+     "desc": "No dragging, no gestures: tap an arrow with a clear path and it slides out."
+    },
+    {
+     "name": "Coins you earn by playing",
+     "desc": "Every finished board pays coins, and the shop spends them on a hint (20), a level skip (60) and the grid option (5). Nothing in the shop costs real money."
+    },
+    {
+     "name": "The All levels grid",
+     "desc": "50 levels a page, finished levels show their stars, the current one is marked."
+    },
+    {
+     "name": "Grid overlay",
+     "desc": "One button draws the row and column lines over the board, which helps on crowded boards."
+    },
+    {
+     "name": "Ten interface languages",
+     "desc": "Arabic, English, French, Spanish, German, Portuguese, Turkish, Russian, Indonesian and Hindi, with sound and haptics switches."
+    }
+   ],
+   "how": [
+    "Open Arumiz in the browser and press Play, or Continue to go back to where you stopped.",
+    "Start with an arrow whose path to the edge of the board is clear and tap it; it slides out and the counter at the top goes down by one.",
+    "Keep going: every arrow that leaves opens a path for another one. A blocked arrow does not move, so a wrong tap costs you nothing.",
+    "Stuck? Use the hint button, or restart the board from the Restart button.",
+    "When the board is done you get stars and coins, and from there the next level or All levels."
+   ],
+   "caps": {
+    "board": "A level board: the arrows-left counter at the top; under the board the hint, restart and grid buttons.",
+    "home": "Home: your coins at the top, a Play button or Continue, then All levels and Shop, and your progress line (1 of 2,200 levels done).",
+    "done": "Level complete: \"Level complete!\" with the stars and the coins earned, and buttons for the next level, restart and home.",
+    "levels": "All levels: 50 levels a page, finished levels showing their stars.",
+    "shop": "Shop: a hint for 20 coins, a level skip for 60, the grid option for 5.",
+    "settings": "Settings: sound and haptics switches, and the list of ten languages."
+   },
+   "faq": [
+    {
+     "q": "Do I have to install it?",
+     "a": "No. Arumiz runs in the browser on a phone or a computer."
+    },
+    {
+     "q": "Does it need an account?",
+     "a": "No account and no sign-up; open the page and play."
+    },
+    {
+     "q": "What happens if I tap an arrow that is blocked?",
+     "a": "Nothing. The arrow stays put and the board is not lost, and Restart is there whenever you want it."
+    },
+    {
+     "q": "Do the coins cost money?",
+     "a": "No. You earn them by finishing boards, and the shop spends them on a hint, a level skip or the grid option."
+    },
+    {
+     "q": "Is my progress saved?",
+     "a": "It stays in the browser you play in, and Continue takes you back to where you stopped. Settings has a Reset game progress button."
+    },
+    {
+     "q": "Is the interface in Arabic?",
+     "a": "Yes, and in nine other languages you pick in Settings."
+    }
+   ],
+   "req": "A current browser on a phone or a computer, and a touchscreen or a mouse. No install, no account. The web build I tested is version 1.4."
+  },
+  "fr": {
+   "hero": "Arumiz est un jeu de réflexion dans le navigateur : un plateau rempli de flèches colorées, et chaque appui fait sortir une flèche de son chemin. Pour qui aime une courte énigme sur téléphone ou ordinateur, sans rien installer et sans compte.",
+   "what": [
+    "Le plateau est une grille de flèches, et chaque flèche a une direction fixe. On appuie dessus et elle glisse dans le sens de sa pointe : si le chemin jusqu'au bord du plateau est libre, elle sort ; si une autre flèche la bloque, elle reste en place.",
+    "Tout le jeu est là. Chaque flèche qui sort ouvre le passage d'une autre, et l'ordre choisi est la solution. Il y a 2 200 plateaux. Le premier, ce sont trois flèches sur une ligne ; ensuite l'espace se resserre et des flèches coudées pointent dans les quatre directions.",
+    "Un compteur en haut de l'écran indique les flèches restantes, et sous le plateau se trouvent un bouton d'indice, un bouton pour recommencer et un bouton pour la grille. Un plateau terminé rapporte des étoiles et des pièces à dépenser dans la boutique."
+   ],
+   "features": [
+    {
+     "name": "2 200 plateaux",
+     "desc": "De trois flèches aux plateaux chargés de flèches coudées ; on passe de l'un à l'autre depuis la grille « Tous les niveaux »."
+    },
+    {
+     "name": "Un appui par flèche",
+     "desc": "Ni glissement ni geste : on appuie sur une flèche dont le chemin est libre et elle sort."
+    },
+    {
+     "name": "Des pièces gagnées en jouant",
+     "desc": "Chaque plateau terminé en rapporte, et la boutique les dépense en indice (20), en saut de niveau (60) et en option grille (5). Rien dans la boutique ne coûte d'argent réel."
+    },
+    {
+     "name": "La grille « Tous les niveaux »",
+     "desc": "50 niveaux par page, les niveaux terminés affichent leurs étoiles, le niveau en cours est signalé."
+    },
+    {
+     "name": "Superposition de la grille",
+     "desc": "Un bouton dessine les lignes de rangées et de colonnes sur le plateau, utile quand il est chargé."
+    },
+    {
+     "name": "Dix langues d'interface",
+     "desc": "Arabe, anglais, français, espagnol, allemand, portugais, turc, russe, indonésien et hindi, avec deux interrupteurs pour le son et les vibrations."
+    }
+   ],
+   "how": [
+    "Ouvrez Arumiz dans le navigateur et appuyez sur Jouer, ou sur Continuer pour reprendre où vous vous êtes arrêté.",
+    "Commencez par une flèche dont le chemin jusqu'au bord est libre et appuyez : elle sort, et le compteur en haut diminue d'une unité.",
+    "Continuez : chaque flèche qui sort ouvre le passage d'une autre. Une flèche bloquée ne bouge pas, un mauvais appui ne coûte rien.",
+    "Bloqué ? Utilisez le bouton d'indice, ou recommencez le plateau avec le bouton Recommencer.",
+    "Le plateau terminé, les étoiles et les pièces s'affichent, puis le niveau suivant ou « Tous les niveaux »."
+   ],
+   "caps": {
+    "board": "Un plateau : le compteur de flèches restantes en haut ; sous le plateau, les boutons indice, recommencer et grille.",
+    "home": "Accueil : vos pièces en haut, un bouton Jouer ou Continuer, puis Tous les niveaux et Boutique, et votre progression (1 niveau sur 2 200 terminé).",
+    "done": "Plateau terminé : « Niveau terminé ! » avec les étoiles et les pièces gagnées, et les boutons niveau suivant, recommencer, accueil.",
+    "levels": "Tous les niveaux : 50 niveaux par page, les niveaux terminés avec leurs étoiles.",
+    "shop": "Boutique : un indice pour 20 pièces, un saut de niveau pour 60, l'option grille pour 5.",
+    "settings": "Réglages : les interrupteurs son et vibrations, et la liste des dix langues."
+   },
+   "faq": [
+    {
+     "q": "Faut-il l'installer ?",
+     "a": "Non. Arumiz fonctionne dans le navigateur, sur téléphone ou ordinateur."
+    },
+    {
+     "q": "Faut-il un compte ?",
+     "a": "Ni compte ni inscription ; on ouvre la page et on joue."
+    },
+    {
+     "q": "Que se passe-t-il si j'appuie sur une flèche bloquée ?",
+     "a": "Rien. La flèche reste en place et le plateau n'est pas perdu ; Recommencer est disponible à tout moment."
+    },
+    {
+     "q": "Les pièces coûtent-elles de l'argent ?",
+     "a": "Non. Elles se gagnent en terminant des plateaux, et la boutique les dépense en indice, en saut de niveau ou en option grille."
+    },
+    {
+     "q": "Ma progression est-elle enregistrée ?",
+     "a": "Elle reste dans le navigateur où vous jouez, et Continuer vous ramène où vous vous êtes arrêté. Les réglages contiennent un bouton de remise à zéro de la progression."
+    },
+    {
+     "q": "L'interface est-elle en arabe ?",
+     "a": "Oui, et en neuf autres langues à choisir dans les réglages."
+    }
+   ],
+   "req": "Un navigateur à jour sur téléphone ou ordinateur, et un écran tactile ou une souris. Aucune installation, aucun compte. La version web que j'ai testée porte le numéro 1.4."
+  }
+ },
+ "names": {
+  "en": "Arumiz",
+  "ar": "أروميز",
+  "fr": "Arumiz"
+ },
+ "descs": {
+  "en": "An arrow puzzle: read the board, pick the line, and let the arrow open the way.",
+  "ar": "لغز أسهم: اقرأ اللوحة، اختر الخط، ودع السهم يفتح الطريق.",
+  "fr": "Un puzzle de flèches : lisez le plateau, choisissez la ligne, et laissez la flèche ouvrir le chemin."
+ },
+ "art": {
+  "en": "/assets/own/arrowmiz-shot.png",
+  "ar": "/assets/own/arrowmiz-shot.png",
+  "fr": "/assets/own/arrowmiz-shot.png"
+ }
+}
