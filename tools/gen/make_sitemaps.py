@@ -123,6 +123,42 @@ def main():
                 buckets["pages"].append((sec[lang], None, alts, None))
                 have.add(sec[lang])
 
+    # Categories are the authority on disk, not the frozen flat sitemap: that file predates
+    # action, sports, racing, shooting, strategy and two-player, so five live sections were
+    # invisible to search while their pages answered 200. Every category directory that exists
+    # is listed here in every language it exists in, and the build fails if the sitemap and the
+    # tree ever disagree again.
+    cat_slugs = sorted(p.parent.name for p in (ROOT / "category").glob("*/index.html"))
+    listed = set()
+    for loc, _l, _a, _p in buckets["categories"]:
+        m = re.match(r"^(?:/(ar|fr))?/category/([a-z0-9-]+)/$", path_of(loc))
+        if m:
+            listed.add(m.group(2))
+    for slug in cat_slugs:
+        locs = {"en": "%s/category/%s/" % (BASE, slug), "ar": "%s/ar/category/%s/" % (BASE, slug),
+                "fr": "%s/fr/category/%s/" % (BASE, slug)}
+        alts = [("en", locs["en"]), ("ar", locs["ar"]), ("fr", locs["fr"]), ("x-default", locs["en"])]
+        for lang in ("en", "ar", "fr"):
+            rel = ("ar/category/%s/index.html" % slug) if lang == "ar" else (
+                  ("fr/category/%s/index.html" % slug) if lang == "fr" else
+                  ("category/%s/index.html" % slug))
+            if not (ROOT / rel).exists():
+                continue
+            if locs[lang] not in have:
+                buckets["categories"].append((locs[lang], None, alts, None))
+                have.add(locs[lang])
+    sm_cats = set()
+    for loc, _l, _a, _p in buckets["categories"]:
+        m = re.match(r"^(?:/(ar|fr))?/category/([a-z0-9-]+)/$", path_of(loc))
+        if m:
+            sm_cats.add(m.group(2))
+    if sm_cats != set(cat_slugs):
+        raise SystemExit("REFUSED: sitemap categories %s do not match the live sections %s"
+                         % (sorted(sm_cats), cat_slugs))
+    print("categories: %d live sections x their languages = %d URLs"
+          % (len(cat_slugs), sum(1 for l, _m, _a, _p in buckets["categories"]
+                                 if re.match(r"^(?:/(ar|fr))?/category/", path_of(l)))))
+
     for k, items in buckets.items():
         out = [HEAD]
         for loc, lastmod, alts, poster in items:

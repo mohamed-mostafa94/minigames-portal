@@ -77,3 +77,11 @@
 /game/four-colors/ /games/ 301
 /fr/game/four-colors/ /games/ 301
 /ar/game/four-colors/ /games/ 301
+
+# the two-player section is unpublished until it holds eight games
+/category/two-player /games/ 301
+/category/two-player/ /games/ 301
+/ar/category/two-player /ar/games/ 301
+/ar/category/two-player/ /ar/games/ 301
+/fr/category/two-player /fr/games/ 301
+/fr/category/two-player/ /fr/games/ 301

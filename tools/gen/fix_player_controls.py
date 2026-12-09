@@ -77,6 +77,10 @@ def html_files():
 
 def patch(path):
     p = pathlib.Path(path)
+    if not p.exists():
+        # git still lists a page that was removed in the working tree (an unpublished section,
+        # for one), and a rebuild must not die on it
+        return "gone"
     s = p.read_text(encoding="utf-8")
     if "</head>" not in s:
         return "no head"

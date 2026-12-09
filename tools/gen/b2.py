@@ -52,7 +52,10 @@ for _g in GAMES:
         _g["cat"] = CATEGORY_FIX[_g["slug"]]
 COUNTS = CAT["counts"]
 BY = {g["slug"]: g for g in GAMES}
-CATS = ("action", "arcade", "puzzle", "sports", "racing", "shooting", "strategy", "two-player")
+# two-player is deliberately absent: the owner's rule is a section only shows once it holds
+# at least eight games, and it holds three. The games keep their mapping; the section page
+# is not built, and /category/two-player/ 301s to the games list until it clears eight.
+CATS = ("action", "arcade", "puzzle", "sports", "racing", "shooting", "strategy")
 COUNTS = dict(COUNTS)
 for _c in CATS:
     COUNTS[_c] = sum(1 for g in GAMES if g["cat"] == _c)
