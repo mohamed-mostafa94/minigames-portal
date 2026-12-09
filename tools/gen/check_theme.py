@@ -34,7 +34,7 @@ def main():
         missing = []
         if "bg_theme" not in s:
             missing.append("palette")
-        if 'id="themeBtn"' not in s:
+        if 'id="themeBtn"' not in s and 'id="themeSeg"' not in s:
             missing.append("control")
         if missing:
             bad.append((str(p.relative_to(ROOT)), ",".join(missing)))

@@ -55,7 +55,15 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VQQ0YD6HRC"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQQ0YD6HRC");</script>
 <style data-fx="fit">.b2-gcard.b2-gcard-narrow .stage{width:min(100%,calc((72vh - 56px) * var(--gcardr,1) + 2px));max-width:100%}body:has(>.homefoot){display:flex;flex-direction:column;min-height:100dvh}body:has(>.homefoot)>.homefoot{margin-top:auto}@media (min-width:821px){.b2-gcard.b2-gcard-narrow{width:fit-content;max-width:calc(100% - 48px);margin-inline:auto}.b2-gcard.b2-gcard-narrow .stage{width:calc((100dvh - 150px) * var(--garp, var(--gcardr,1)) + 2px);max-width:calc(100vw - 48px);margin-inline:auto}.b2-gcard.b2-gcard-narrow .stage-frame{max-width:none;margin-inline:auto}}</style><meta name="twitter:image" content="https://boxgames.online/assets/og/home.jpg">
-</head>
+<style id="foot-theme">
+.foot-theme{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:16px 0 6px}
+.foot-theme .ft-l{font-size:12.5px;font-weight:700;color:var(--dim)}
+.foot-theme .ft-b{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.foot-theme button{background:none;border:0;color:var(--txt);font:inherit;font-size:12.5px;padding:8px 15px;min-height:36px;cursor:pointer}
+.foot-theme button+button{border-inline-start:1px solid var(--line)}
+.foot-theme button[aria-pressed="true"]{background:var(--acc);color:#0A0A0B;font-weight:700}
+.foot-theme button:hover:not([aria-pressed="true"]){color:var(--acc)}
+</style></head>
 <body data-lang="en" data-ar="https://boxgames.online/ar/category/arcade/" data-fr="https://boxgames.online/fr/category/arcade/">
 <div class="wrap">
 <header class="hdr">
@@ -154,7 +162,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
       <a href="/fr/games/">Français</a>
     </div>
   </div>
-  <p class="foot-legal">© 2026 Box Games · <a href="../../../../faq/">FAQ</a> · <a href="../../../../about/">About</a> · <a href="../../../../privacy/">Privacy</a> · <a href="../../../../cookie-policy/">Cookies</a> · <a href="../../../../terms/">Terms</a></p>
+  <div class="foot-theme"><span class="ft-l">Colour</span><span class="ft-b" id="themeSeg" role="group" aria-label="Colour theme"><button type="button" data-t="system" aria-pressed="true">System</button><button type="button" data-t="light" aria-pressed="false">Light</button><button type="button" data-t="dark" aria-pressed="false">Dark</button></span></div><script>(function(){var g=document.getElementById('themeSeg');if(!g)return;var K='bg_theme';function cur(){try{return localStorage.getItem(K)||'system'}catch(e){return 'system'}}function paint(){var c=cur();[].forEach.call(g.querySelectorAll('[data-t]'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-t')===c?'true':'false');});}g.addEventListener('click',function(e){var b=e.target.closest('[data-t]');if(!b)return;var n=b.getAttribute('data-t');try{if(n==='system')localStorage.removeItem(K);else localStorage.setItem(K,n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script><p class="foot-legal">© 2026 Box Games · <a href="../../../../faq/">FAQ</a> · <a href="../../../../about/">About</a> · <a href="../../../../privacy/">Privacy</a> · <a href="../../../../cookie-policy/">Cookies</a> · <a href="../../../../terms/">Terms</a> · <a href="../../../../contact/">Contact</a></p>
 </footer>
 <nav class="bnav" aria-label="main">
   <a href="../../"><span class="ic">🏠</span>Home</a>

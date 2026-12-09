@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="1bfcd68909f2">
-<meta name="deploy-commit" content="dddcdbf4c62a">
+<meta name="build" content="28c2b68da5ed">
+<meta name="deploy-commit" content="c0a79786af0f">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Fidget Spinner Mania — لعبة السبنر الدوّار — مجاناً في متصفحك</title>
 <meta name="description" content="العب Fidget Spinner Mania عبر الإنترنت مجاناً وبدون تحميل. حرّك السبينر بأقصى سرعة، وراكم عدد الدورات في الدقيقة واصرفه على سبينرات جديدة.">
@@ -266,8 +266,16 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <meta property="og:image:alt" content="Fidget Spinner Mania — لعبة السبنر الدوّار — مجاناً في متصفحك">
 <meta name="twitter:image" content="https://boxgames.online/assets/og/fidget-spinner-mania.jpg">
 <meta name="twitter:image:alt" content="Fidget Spinner Mania — لعبة السبنر الدوّار — مجاناً في متصفحك">
-</head>
-<body data-lang="ar" data-ar="https://boxgames.online/ar/game/fidget-spinner-mania/" data-fr="https://boxgames.online/fr/game/fidget-spinner-mania/"><div class="b2-gbar"><a class="b2-bk" href="/ar/category/arcade/" aria-label="كل الألعاب">&#8249;</a><a class="b2-mk" href="/ar/">بوكس جيمز</a><span class="b2-lgs"><a class="b2-lg" href="/game/fidget-spinner-mania/" hreflang="en">EN</a><a class="b2-lg on" href="/ar/game/fidget-spinner-mania/" hreflang="ar">ع</a><a class="b2-lg" href="/fr/game/fidget-spinner-mania/" hreflang="fr">FR</a></span> <button class="theme-btn" id="themeBtn" type="button">Theme: System</button></div><div class="b2-gcard" style="--gcardr:1.77778"><div class="stage stage-land" id="stage" style="--gar:480/320;--garr:1.50000;--garp:0.66667;--gpos:800/450;--gposr:1.77778">
+<style id="foot-theme">
+.foot-theme{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:16px 0 6px}
+.foot-theme .ft-l{font-size:12.5px;font-weight:700;color:var(--dim)}
+.foot-theme .ft-b{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.foot-theme button{background:none;border:0;color:var(--txt);font:inherit;font-size:12.5px;padding:8px 15px;min-height:36px;cursor:pointer}
+.foot-theme button+button{border-inline-start:1px solid var(--line)}
+.foot-theme button[aria-pressed="true"]{background:var(--acc);color:#0A0A0B;font-weight:700}
+.foot-theme button:hover:not([aria-pressed="true"]){color:var(--acc)}
+</style></head>
+<body data-lang="ar" data-ar="https://boxgames.online/ar/game/fidget-spinner-mania/" data-fr="https://boxgames.online/fr/game/fidget-spinner-mania/"><div class="b2-gbar"><a class="b2-bk" href="/ar/category/arcade/" aria-label="كل الألعاب">&#8249;</a><a class="b2-mk" href="/ar/">بوكس جيمز</a><span class="b2-lgs"><a class="b2-lg" href="/game/fidget-spinner-mania/" hreflang="en">EN</a><a class="b2-lg on" href="/ar/game/fidget-spinner-mania/" hreflang="ar">ع</a><a class="b2-lg" href="/fr/game/fidget-spinner-mania/" hreflang="fr">FR</a></span> </div><div class="b2-gcard" style="--gcardr:1.77778"><div class="stage stage-land" id="stage" style="--gar:480/320;--garr:1.50000;--garp:0.66667;--gpos:800/450;--gposr:1.77778">
     <div class="stage-bar">
       <span class="chip">أركيد</span>
       <h2 class="stage-title">Fidget Spinner Mania</h2>
@@ -358,7 +366,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
       <a href="/fr/game/fidget-spinner-mania/">Français</a>
     </div>
   </div>
-  <p class="foot-legal">© 2026 بوكس جيمز · <a href="../../faq/">الأسئلة الشائعة</a> · <a href="../../about/">عن الموقع</a> · <a href="../../privacy/">الخصوصية</a> · <a href="../../cookie-policy/">الكوكيز</a> · <a href="../../terms/">الشروط</a></p>
+  <div class="foot-theme"><span class="ft-l">اللون</span><span class="ft-b" id="themeSeg" role="group" aria-label="نمط الألوان"><button type="button" data-t="system" aria-pressed="true">النظام</button><button type="button" data-t="light" aria-pressed="false">فاتح</button><button type="button" data-t="dark" aria-pressed="false">داكن</button></span></div><script>(function(){var g=document.getElementById('themeSeg');if(!g)return;var K='bg_theme';function cur(){try{return localStorage.getItem(K)||'system'}catch(e){return 'system'}}function paint(){var c=cur();[].forEach.call(g.querySelectorAll('[data-t]'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-t')===c?'true':'false');});}g.addEventListener('click',function(e){var b=e.target.closest('[data-t]');if(!b)return;var n=b.getAttribute('data-t');try{if(n==='system')localStorage.removeItem(K);else localStorage.setItem(K,n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script><p class="foot-legal">© 2026 بوكس جيمز · <a href="../../faq/">الأسئلة الشائعة</a> · <a href="../../about/">عن الموقع</a> · <a href="../../privacy/">الخصوصية</a> · <a href="../../cookie-policy/">الكوكيز</a> · <a href="../../terms/">الشروط</a> · <a href="../../contact/">اتصل بنا</a></p>
 </footer>
 <nav class="bnav" aria-label="main">
   <a href="../../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.7v11h12.8v-11"/></svg>الرئيسية</a>
@@ -368,6 +376,6 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 </div>
 <script src="../../../assets/site.d6d5157faf.js?v=d6d5157faf"></script>
 <script>(function(){var r=document.querySelectorAll(".b2-chips");function f(){for(var i=0;i<r.length;i++){var e=r[i],m=e.scrollLeft<0?-e.scrollLeft:e.scrollLeft,more=e.scrollWidth-e.clientWidth-m>1;if(more!==(e.getAttribute("data-more")==="1"))e.setAttribute("data-more",more?"1":"0");var w=e.parentNode;if(w&&w.className==="b2-chipwrap")w.setAttribute("data-more",more?"1":"0")}}f();addEventListener("resize",f);addEventListener("load",f);for(var j=0;j<r.length;j++)r[j].addEventListener("scroll",f,{passive:true})})();(function(){var h=0,p=location.pathname;for(var i=0;i<p.length;i++)h=(h*31+p.charCodeAt(i))|0;document.body.className+=" bg"+(((h%4)+4)%4+1)})();addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG")g(t)},true);function g(i){if(i.getAttribute("data-rt")){i.style.visibility="hidden";return}i.setAttribute("data-rt","1");setTimeout(function(){var s=i.getAttribute("src");if(!s||s.indexOf("data:")==0)return;i.removeAttribute("srcset");i.removeAttribute("sizes");i.removeAttribute("src");i.setAttribute("src",s+(s.indexOf("?")<0?"?r=1":"&r=1"))},900)}function h(){var a=document.querySelectorAll(".b2-art img");for(var k=0;k<a.length;k++){if(a[k].complete&&a[k].naturalWidth===0&&!a[k].getAttribute("data-rt"))g(a[k])}}addEventListener("load",h);setTimeout(h,2500);</script>
-<script>(function(){var b=document.getElementById('themeBtn');if(!b)return;var L=['system','light','dark'],N={system:'System',light:'Light',dark:'Dark'};function cur(){try{return localStorage.getItem('bg_theme')||'system'}catch(e){return 'system'}}function paint(){b.textContent='Theme: '+N[cur()]}b.addEventListener('click',function(){var c=cur(),n=L[(L.indexOf(c)+1)%3];try{if(n==='system')localStorage.removeItem('bg_theme');else localStorage.setItem('bg_theme',n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script>
+
 </body>
 </html>
