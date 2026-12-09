@@ -1,5 +1,7 @@
-/*
-  Cache-Control: public, max-age=0, must-revalidate
+# No catch-all Cache-Control: Cloudflare concatenates the values of every matching rule and the
+# browser obeys the first one, so a /* max-age=0 here would put max-age=0 in front of the
+# immutable rules below (that is what happened to index.wasm.br). Pages already serves HTML with
+# max-age=0, must-revalidate by default, so the catch-all is not needed.
 
 /assets/site.*.js
   Cache-Control: public, max-age=31536000, immutable
@@ -14,8 +16,18 @@
 /shared/*
   Cache-Control: public, max-age=31536000, immutable
 
-/play/*
+# the play frame itself, not the binaries beside it: /play/* would also match index.pck.br and
+# put max-age=0 in front of its immutable rule
+/play/index.html
   Cache-Control: public, max-age=0, must-revalidate
+
+/shared/index.wasm.br
+  Content-Type: application/wasm
+  Content-Encoding: br
+
+/play/index.pck.br
+  Content-Type: application/octet-stream
+  Content-Encoding: br
 
 # app installers: Android package type, short cache so a replaced build is picked up,
 # and kept out of search results. Nothing links here until a build is actually published.
@@ -23,15 +35,3 @@
   Content-Type: application/vnd.android.package-archive
   Cache-Control: public, max-age=300, must-revalidate
   X-Robots-Tag: noindex, nofollow
-
-# the Godot binaries ship pre-compressed with brotli and carry their own Content-Encoding, so the
-# browser decodes them natively instead of the play frame unpacking 38 MB in JavaScript
-/shared/index.wasm.br
-  Content-Type: application/wasm
-  Content-Encoding: br
-  Cache-Control: public, max-age=31536000, immutable
-
-/play/index.pck.br
-  Content-Type: application/octet-stream
-  Content-Encoding: br
-  Cache-Control: public, max-age=31536000, immutable
