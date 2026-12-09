@@ -360,6 +360,20 @@ def apply_insert(s, anchor, text):
     return s, 0
 
 
+def ambiguous_anchor(s, r):
+    """True when the row cannot say which occurrence it means.
+
+    A sentence that appears twice is not an anchor. Replacing the first match puts the copy
+    somewhere the batch never asked for and leaves the sentence it targeted still on the page,
+    which reads as if the edit was made when it was not. A row that means one specific occurrence
+    says so with "occurrence".
+    """
+    old = r.get("old") or ""
+    if not old or r.get("occurrence"):
+        return False
+    return s.count(old) > 1
+
+
 def apply_plain(s, old, new):
     n = 0
     for ov in variants(old):
@@ -439,7 +453,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
-    applied = already = missing = 0
+    applied = already = missing = ambig_n = 0
     ledger = []
     ambiguous = []
     spanning = []
@@ -501,6 +515,17 @@ def main():
                 ledger.append((row_id(r), r["slug"], r["lang"], r.get("block"), r.get("_file"), "already"))
                 already += 1
                 continue
+            # An anchor that occurs more than once is not an anchor. Replacing the first match
+            # puts the copy somewhere the batch never asked for, and the page then reads as if the
+            # edit was made while the sentence it targeted is still there: that is worse than a
+            # row that does not land. A row may carry "occurrence" (1-based) when it means a
+            # specific one, and "context" is honoured by the spanning pass.
+            seen = s.count(r["old"]) if r["old"] else 0
+            if ambiguous_anchor(s, r):
+                ledger.append((row_id(r), r["slug"], r["lang"], r.get("block"), r.get("_file"), "ambiguous"))
+                ambig_n += 1
+                misses.append("%s %s: anchor occurs %d times, refused" % (r["slug"], r["lang"], seen))
+                continue
             s, n = apply_plain(s, r["old"], r["new"])
             ok = (r["new"] in s) if r["new"] else (r["old"] not in s)
             if not ok and r["new"]:
@@ -525,8 +550,8 @@ def main():
     led.write_text(json.dumps([{"id": i, "slug": sl, "lang": la, "block": b, "file": f, "outcome": o}
                                for i, sl, la, b, f, o in sorted(ledger)],
                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print("content batches: applied %d, already right %d, missing %d, across markup %d"
-          % (applied, already, missing, len(spanning)))
+    print("content batches: applied %d, already right %d, missing %d, ambiguous %d, across markup %d"
+          % (applied, already, missing, ambig_n, len(spanning)))
     for slug, lang, old in spanning:
         print("  SPANS %s %s %r" % (slug, lang, old))
     for m in misses[:10]:

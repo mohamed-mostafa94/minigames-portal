@@ -101,7 +101,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
-  "outcome": "already"
+  "outcome": "ambiguous"
  },
  {
   "id": "07a6ac01c10e1beb",
@@ -509,7 +509,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
-  "outcome": "already"
+  "outcome": "ambiguous"
  },
  {
   "id": "23185e265e9f79f6",
@@ -1245,7 +1245,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
-  "outcome": "already"
+  "outcome": "ambiguous"
  },
  {
   "id": "4f36b16c32244e52",
@@ -1685,7 +1685,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
-  "outcome": "already"
+  "outcome": "ambiguous"
  },
  {
   "id": "6d0b998291abe123",
@@ -2677,7 +2677,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
-  "outcome": "already"
+  "outcome": "ambiguous"
  },
  {
   "id": "b0fec2104d71ce31",
@@ -2837,7 +2837,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_1.json",
-  "outcome": "already"
+  "outcome": "ambiguous"
  },
  {
   "id": "b83bcf7fb6b67456",
@@ -2901,7 +2901,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_1.json",
-  "outcome": "already"
+  "outcome": "ambiguous"
  },
  {
   "id": "bd17dddc6f1df23b",
@@ -3461,7 +3461,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
-  "outcome": "already"
+  "outcome": "ambiguous"
  },
  {
   "id": "dc2456cae373d386",
@@ -3949,7 +3949,7 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_1.json",
-  "outcome": "already"
+  "outcome": "ambiguous"
  },
  {
   "id": "fcf5249549f94588",
