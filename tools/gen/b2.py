@@ -11,6 +11,23 @@ from the pages themselves (see catalogue_build.py). Nothing is typed as a number
 import json, os, re, subprocess, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+
+_ICONV = {}
+def icon_ver(slug):
+    """The newest tile version on disk for a slug, as 'v4'.
+
+    The paged grid and the search cards build their icon URLs in the browser, so the version
+    cannot be baked into a full path there. It has to be carried in the row data instead:
+    fix_tile_versions rewrites complete references and cannot see a concatenated one.
+    """
+    if slug not in _ICONV:
+        best = None
+        for f in (ROOT / "assets" / "icons").glob("%s-240.v*.webp" % slug):
+            m = re.search(r"\.v(\d+)\.webp$", f.name)
+            if m and (best is None or int(m.group(1)) > best):
+                best = int(m.group(1))
+        _ICONV[slug] = "v%d" % best if best else "v2"
+    return _ICONV[slug]
 SRC = "1d6ea8395d5d2dc4f8324c2213719547adc53ae5"
 CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
 
@@ -1079,8 +1096,9 @@ MORE_JS = ("<script>(function(){"
            "a.className='b2-c'+(it[2]?' kb':'');a.href='__GP__'+it[0]+'/';"
            "var art=document.createElement('span');art.className='b2-art'+(it[3]?' bx':'');"
            "var im=document.createElement('img');"
-           "im.src='/assets/icons/'+it[0]+'-240.v2.webp';"
-           "im.srcset='/assets/icons/'+it[0]+'-120.v2.webp 120w, /assets/icons/'+it[0]+'-240.v2.webp 240w';"
+           "var v=it[5]||'v2';"
+           "im.src='/assets/icons/'+it[0]+'-240.'+v+'.webp';"
+           "im.srcset='/assets/icons/'+it[0]+'-120.'+v+'.webp 120w, /assets/icons/'+it[0]+'-240.'+v+'.webp 240w';"
            "im.sizes='(min-width:760px) 9vw, 30vw';im.alt=it[1];im.width=240;im.height=240;"
            "im.loading='lazy';im.decoding='async';art.appendChild(im);"
            "var nm=document.createElement('span');nm.className='b2-nm'+(it[4]?' long':'');"
@@ -1110,7 +1128,8 @@ def paged_tail(games, lang):
     if not rest:
         return ""
     items = [[g["slug"], g["name"][lang], 1 if g["slug"] in KB else 0,
-              1 if g["slug"] in TAG_OF else 0, 1 if len(g["name"][lang]) > 26 else 0] for g in rest]
+              1 if g["slug"] in TAG_OF else 0, 1 if len(g["name"][lang]) > 26 else 0,
+              icon_ver(g["slug"])] for g in rest]
     data = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     nos = "".join('<li><a href="%sgame/%s/">%s</a></li>' % (LANG_PREFIX[lang] + "/", g["slug"], esc(g["name"][lang])) for g in rest)
     shown = SHOWN_LINE[lang] % (PAGE_SIZE, len(games))
@@ -1265,7 +1284,7 @@ def build_search(lang):
                      'width="120" height="120" loading="lazy" decoding="async"><span class="nm">%s</span></a>'
                      % (" kb" if g["slug"] in KB else "", attr(nm.lower()), LANG_PREFIX[lang] + "/",
                         g["slug"], g["slug"], g["slug"], g["slug"], attr(nm), esc(nm)))
-    index = [[g["slug"], g["name"][lang], 1 if g["slug"] in KB else 0] for g in ORDER]
+    index = [[g["slug"], g["name"][lang], 1 if g["slug"] in KB else 0, icon_ver(g["slug"])] for g in ORDER]
     idx_path = ROOT / "assets" / "data" / ("search-%s.json" % lang)
     idx_path.parent.mkdir(parents=True, exist_ok=True)
     idx_path.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -1298,8 +1317,9 @@ SEARCH_JS = ("<script>(function(){"
              "function card(it){var a=document.createElement('a');a.className='icard'+(it[2]?' kb':'');"
              "a.setAttribute('data-name',it[1].toLowerCase());a.href='%(gp)s'+it[0]+'/';"
              "var im=document.createElement('img');"
-             "im.src='/assets/icons/'+it[0]+'-120.v2.webp';"
-             "im.srcset='/assets/icons/'+it[0]+'-120.v2.webp 120w, /assets/icons/'+it[0]+'-240.v2.webp 240w';"
+             "var v=it[3]||'v2';"
+             "im.src='/assets/icons/'+it[0]+'-120.'+v+'.webp';"
+             "im.srcset='/assets/icons/'+it[0]+'-120.'+v+'.webp 120w, /assets/icons/'+it[0]+'-240.'+v+'.webp 240w';"
              "im.sizes='(min-width:700px) 112px, 84px';im.alt=it[1];im.width=120;im.height=120;"
              "im.loading='lazy';im.decoding='async';"
              "var nm=document.createElement('span');nm.className='nm';nm.textContent=it[1];"

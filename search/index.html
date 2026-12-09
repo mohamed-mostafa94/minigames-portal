@@ -2,8 +2,8 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="dbb560cadc49">
-<meta name="deploy-commit" content="8b19332f24dc">
+<meta name="build" content="436b3a73f507">
+<meta name="deploy-commit" content="40c21df9275b">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Search games | Box Games</title>
 <meta name="description" content="Find a game by name, then tap it to play.">
@@ -256,7 +256,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 }catch(e){}})();
 
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('bg_engine_ok')==='1'){Array.prototype.forEach.call(document.querySelectorAll('.sz[data-cached]'),function(e){e.textContent=e.dataset.cached;});}}catch(e){}});
-</script><script>(function(){var q=document.getElementById('q'),res=document.getElementById('res'),none=document.getElementById('none'),data=null,busy=false,idx='/assets/data/search-en.json';function card(it){var a=document.createElement('a');a.className='icard'+(it[2]?' kb':'');a.setAttribute('data-name',it[1].toLowerCase());a.href='/game/'+it[0]+'/';var im=document.createElement('img');im.src='/assets/icons/'+it[0]+'-120.v2.webp';im.srcset='/assets/icons/'+it[0]+'-120.v2.webp 120w, /assets/icons/'+it[0]+'-240.v2.webp 240w';im.sizes='(min-width:700px) 112px, 84px';im.alt=it[1];im.width=120;im.height=120;im.loading='lazy';im.decoding='async';var nm=document.createElement('span');nm.className='nm';nm.textContent=it[1];a.appendChild(im);a.appendChild(nm);return a;}function draw(){var v=q.value.trim().toLowerCase(),shown=0,f=document.createDocumentFragment();if(!v){res.innerHTML='';return;}for(var i=0;i<data.length;i++){if(data[i][1].toLowerCase().indexOf(v)>-1){f.appendChild(card(data[i]));shown++;if(shown>=120)break;}}res.innerHTML='';res.appendChild(f);none.hidden=shown>0;}function run(){if(data){draw();return;}if(busy)return;busy=true;fetch(idx).then(function(r){return r.json()}).then(function(j){data=j;busy=false;draw();}).catch(function(){busy=false;});}var initial=new URLSearchParams(location.search).get('q')||'';if(initial)q.value=initial;q.addEventListener('input',run);if(initial)run();})();</script><div class="homefoot"><footer class="foot">
+</script><script>(function(){var q=document.getElementById('q'),res=document.getElementById('res'),none=document.getElementById('none'),data=null,busy=false,idx='/assets/data/search-en.json';function card(it){var a=document.createElement('a');a.className='icard'+(it[2]?' kb':'');a.setAttribute('data-name',it[1].toLowerCase());a.href='/game/'+it[0]+'/';var im=document.createElement('img');var v=it[3]||'v2';im.src='/assets/icons/'+it[0]+'-120.'+v+'.webp';im.srcset='/assets/icons/'+it[0]+'-120.'+v+'.webp 120w, /assets/icons/'+it[0]+'-240.'+v+'.webp 240w';im.sizes='(min-width:700px) 112px, 84px';im.alt=it[1];im.width=120;im.height=120;im.loading='lazy';im.decoding='async';var nm=document.createElement('span');nm.className='nm';nm.textContent=it[1];a.appendChild(im);a.appendChild(nm);return a;}function draw(){var v=q.value.trim().toLowerCase(),shown=0,f=document.createDocumentFragment();if(!v){res.innerHTML='';return;}for(var i=0;i<data.length;i++){if(data[i][1].toLowerCase().indexOf(v)>-1){f.appendChild(card(data[i]));shown++;if(shown>=120)break;}}res.innerHTML='';res.appendChild(f);none.hidden=shown>0;}function run(){if(data){draw();return;}if(busy)return;busy=true;fetch(idx).then(function(r){return r.json()}).then(function(j){data=j;busy=false;draw();}).catch(function(){busy=false;});}var initial=new URLSearchParams(location.search).get('q')||'';if(initial)q.value=initial;q.addEventListener('input',run);if(initial)run();})();</script><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
