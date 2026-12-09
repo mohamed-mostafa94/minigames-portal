@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Build a page for a pack row: the provider's own title, their own poster, their own embed.
+
+The pack rows carry a slug, a category, an embed URL and a title. There is no prose in them and we do
+not invent any, so a pack page is the shell every game page has (stage, player, title, rating, next up,
+footer) with the article and the FAQ left out rather than filled with words nobody wrote. The poster is
+the provider's own cover art, already downloaded to assets/shots/<slug>-1-v1.webp.
+
+Usage:
+  python3 tools/gen/build_pack_pages.py crazy-knife [more slugs...]
+"""
+import json, re, sys, pathlib
+from urllib.parse import quote
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+SHELL = ROOT / "game" / "1941-frozen-front" / "index.html"
+OUT = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
+CAT_LABEL = {"action": "Action", "arcade": "Arcade", "puzzle": "Puzzle", "sports": "Sports",
+             "racing": "Racing", "shooting": "Shooting", "strategy": "Strategy",
+             "two-player": "Two Player"}
+CAT_LABEL_AR = {"action": "أكشن", "arcade": "أركيد", "puzzle": "ألغاز", "sports": "رياضة",
+                "racing": "سباقات", "shooting": "رماية", "strategy": "استراتيجية",
+                "two-player": "لاعبان"}
+CAT_LABEL_FR = {"action": "Action", "arcade": "Arcade", "puzzle": "Puzzle", "sports": "Sport",
+                "racing": "Course", "shooting": "Tir", "strategy": "Stratégie",
+                "two-player": "Deux joueurs"}
+
+
+def rows():
+    out = {}
+    for f in ("/downloads/batch-1-e68ce4c0.json", "/downloads/batch-2-5be47a0b.json"):
+        for r in json.load(open(f)):
+            out[r["slug"]] = r
+    return out
+
+
+def strip(html, pattern):
+    return re.sub(pattern, "", html, count=1, flags=re.S)
+
+
+def build(row, lang):
+    slug = row["slug"]
+    title = row["title"]
+    w, h = int(row["w"]), int(row["h"])
+    shell = SHELL.read_text(encoding="utf-8")
+    s = shell
+    # drop the prose we do not have
+    s = strip(s, r'<p class="b2-glede">.*?</p>')
+    s = strip(s, r'<div class="article">.*?</div>\s*(?=<div class="faq")')
+    s = strip(s, r'<div class="faq">.*?</div>\s*(?=</div><footer|<footer)')
+    # stage shape and poster
+    s = s.replace("stage-land", "stage-land" if w >= h else "stage-port")
+    s = re.sub(r'--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+',
+               "--gar:%d/%d;--garr:%.5f;--garp:%.5f;--gpos:%d/%d;--gposr:%.5f"
+               % (w, h, w / h, h / w, w, h, w / h), s, count=1)
+    s = s.replace("assets/shots/1941-frozen-front-1-v1.webp", "assets/shots/%s-1-v1.webp" % slug)
+    s = re.sub(r'(<img class="poster-bg"[^>]*?)width="\d+" height="\d+"', r'\1width="%d" height="%d"' % (w, h), s, count=1)
+    s = s.replace('alt="1941 Frozen Front"', 'alt="%s"' % title)
+    s = s.replace('title="1941 Frozen Front"', 'title="%s"' % title)
+    s = s.replace("1941 Frozen Front", title)
+    # embed
+    embed = row["u"]
+    new_src = "../../play-ext/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1" % (quote(embed, safe=""), quote(title, safe=""), w, h, lang)
+    s = re.sub(r'data-src="[^"]*play-ext[^"]*"', 'data-src="%s"' % new_src, s, count=1)
+    # title, meta, canonical
+    label = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]
+    s = re.sub(r"<title>.*?</title>", "<title>%s</title>" % title.replace("&", "&amp;"), s, count=1, flags=re.S)
+    s = re.sub(r'<meta name="description" content="[^"]*"',
+               '<meta name="description" content="%s">' % title.replace('"', "&quot;"), s, count=1)
+    s = re.sub(r'<h1[^>]*>.*?</h1>', '<h1>%s</h1>' % title, s, count=1, flags=re.S)
+    s = re.sub(r'<div class="b2-k">.*?</div>', '<div class="b2-k">%s</div>' % label, s, count=1, flags=re.S)
+    s = re.sub(r'<span class="chip">.*?</span>', '<span class="chip">%s</span>' % label, s, count=1, flags=re.S)
+    s = s.replace('data-g="1941-frozen-front"', 'data-g="%s"' % slug)
+    # every remaining donor path, and the graph fields that named the donor
+    s = s.replace("1941-frozen-front", slug)
+    s = re.sub(r'"alternateName":\s*\[[^\]]*\],?', '', s, count=1)
+    # the FAQ node describes questions the page no longer carries: drop it, and name the game in the graph
+    def fix_graph(mm):
+        try:
+            d = json.loads(mm.group(1))
+        except Exception:
+            return mm.group(0)
+        g = [n for n in d.get("@graph", []) if n.get("@type") != "FAQPage"]
+        for n in g:
+            if n.get("@type") == "VideoGame":
+                n["name"] = title
+                n["url"] = "https://boxgames.online" + ("/" if lang == "en" else "/" + lang) + "/game/" + slug + "/"
+        d["@graph"] = g
+        return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
+    s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', fix_graph, s, count=1, flags=re.S)
+    dest = ROOT / OUT[lang] / slug / "index.html"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(s, encoding="utf-8")
+    return dest
+
+
+def main():
+    R = rows()
+    made = []
+    for slug in sys.argv[1:]:
+        row = R.get(slug)
+        if not row:
+            print("no row for", slug); continue
+        for lang in ("en", "ar", "fr"):
+            made.append(build(row, lang))
+    for p in made:
+        print("built", p.relative_to(ROOT))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,4 +1,9 @@
 {
+ "100-doors-escape-puzzle": {
+  "120": 2,
+  "240": 2,
+  "src": "e7fff23b4ecc1be3f376ef0b51b19159ef316c55"
+ },
  "10x10-block-puzzle-classic": {
   "src": "b43fa3634cdb0af3698962e807d7acf82f925e9e"
  },
@@ -16,6 +21,11 @@
  },
  "8bit-classic-pingpong": {
   "src": "cbc58999626cb35b67e4e65cc50ae35115049845"
+ },
+ "alien-bouncing": {
+  "120": 2,
+  "240": 2,
+  "src": "7ed2439685721e7c4e70137d5da0b387ae68e55a"
  },
  "archer-2023": {
   "src": "1237a75975aa7c13c905448f40cd7a73a2292262"
@@ -50,6 +60,11 @@
  "boost-balloon": {
   "src": "41b4dfe514320dbae33c5efd2a29ab7edf72eefa"
  },
+ "bouncing-blob": {
+  "120": 2,
+  "240": 2,
+  "src": "b511170d224537bf5817f0e1c2a6342f1e27b37f"
+ },
  "bouncing-egg": {
   "src": "9153916fc9c089f89de54dc0f38f38a9014d983e"
  },
@@ -65,8 +80,18 @@
  "break-ice": {
   "src": "f70518539eda761835f263bb87ce26b41cb615c0"
  },
+ "break-the-candy": {
+  "120": 2,
+  "240": 2,
+  "src": "cf74478e80c6af408be12bf71e08fbb1f95bc8b7"
+ },
  "breakit": {
   "src": "1c2c95fb3e3a5b41d74bd183f2c38a6831deea4b"
+ },
+ "brick-breaker-classic-arcade-fun": {
+  "120": 2,
+  "240": 2,
+  "src": "9b1f22d71124f8d5e1b814ab8695a096f7be5d0d"
  },
  "bricks-breaker-deluxe": {
   "src": "01c5ca53018a6cbfd8818918e1a3cc571fc6f5f9"
@@ -83,6 +108,16 @@
  "bus-parking-out": {
   "src": "cbcd0d57da014ba7bcdd01471ff8865cc6ae1089"
  },
+ "bushman-bamboo": {
+  "120": 2,
+  "240": 2,
+  "src": "c748f1a0c23e9c27ba0e887f10ed5b27eb97e6db"
+ },
+ "cartoon-bricks": {
+  "120": 2,
+  "240": 2,
+  "src": "d497e89c7fc7f9a8a397f2966178b6531a8b9e12"
+ },
  "castel-war-3d": {
   "src": "6fabedd78c3b620243653ac944a7228a8d43b86f"
  },
@@ -98,6 +133,21 @@
  "checkers-legend": {
   "src": "0c5fe1b89887cfa76ef97452288ab64db0a506f1"
  },
+ "circle-fish": {
+  "120": 2,
+  "240": 2,
+  "src": "e895058fbc34ff56bf684c40f895f263624c1485"
+ },
+ "clockhead": {
+  "120": 2,
+  "240": 2,
+  "src": "dd6c36d0322e254d17dbe776771a34feb8c248a4"
+ },
+ "collect-the-gift": {
+  "120": 2,
+  "240": 2,
+  "src": "47ab40be60fb0c93e4b09a4f373e112a38863ab0"
+ },
  "colony-flow": {
   "src": "ec836c8a67fb33a9315b450d0f15539bee2e42c3"
  },
@@ -106,6 +156,11 @@
  },
  "color-blocks": {
   "src": "1a21426077806f7c2df9e5f3ae3d77ea2e72c13c"
+ },
+ "color-pumpkin-match": {
+  "120": 2,
+  "240": 2,
+  "src": "df1237570fb43d1b28d23f1da8a00fec3a321370"
  },
  "colored-water-and-pin": {
   "src": "a787606ff1907d23c4f0557181429369ec005f1d"
@@ -122,6 +177,16 @@
  "counter-stickman": {
   "src": "f877430f78b2b1b50969854cc5f7ced60643d088"
  },
+ "crazy-knife": {
+  "120": 2,
+  "240": 2,
+  "src": "4d1bfbd005fa9adbbd5bc98d515aec4ef9d5b52c"
+ },
+ "crime-detective-spot-differencs": {
+  "120": 2,
+  "240": 2,
+  "src": "5f9f36d089da10dd41365f082e11a9698853169d"
+ },
  "cubica": {
   "src": "d1ddaafcfcc055147157bcf006932ce894963a1c"
  },
@@ -136,6 +201,11 @@
  },
  "daruma-matching": {
   "src": "4ae4eb830def7917568223e352f3033be5b86af4"
+ },
+ "dash-heroes-labyrinth": {
+  "120": 2,
+  "240": 2,
+  "src": "04c103857aa9855239974225acfa0ab001c6b63f"
  },
  "dd-blocky": {
   "src": "700bed3fb0670eae549f4c173e6f07da64cafbb6"
@@ -161,6 +231,11 @@
  "draw-the-path-puzzle": {
   "src": "9613412901e7e486a0474b3c5826cc96f8383583"
  },
+ "draw-to-home-draw-the-line": {
+  "120": 2,
+  "240": 2,
+  "src": "711b99243bca98b8c20f3eee32c996f59903655c"
+ },
  "drop-planets": {
   "src": "3535bd48fde54649ca4f564ffbed76d53810c430"
  },
@@ -169,6 +244,11 @@
  },
  "drunken-duel": {
   "src": "3b1df7b5f485ebed8706a9a030002a5f936e6bc4"
+ },
+ "eatable-fishes": {
+  "120": 2,
+  "240": 2,
+  "src": "9ee06b687270fd7c69a95ca1ee3057f14eacc16c"
  },
  "epic-duck": {
   "src": "bfb59949ee65a28c4a0cecb0dd41c1e4d90f54b9"
@@ -184,6 +264,11 @@
  },
  "faily-skater": {
   "src": "a5cc7390fede03ed020bcda5411299cd2bdd128e"
+ },
+ "falling-blocks-2048": {
+  "120": 2,
+  "240": 2,
+  "src": "4fb9b292e097c00aecf047af11518f762c545700"
  },
  "falling-fruits": {
   "src": "3737bd98c8a0e9b3499a9fb0093b4d738377183b"
@@ -202,6 +287,11 @@
  },
  "flip-trickster-parkour-simulator": {
   "src": "d0e5ec39d0ca5464a9c978b23d61494013acac60"
+ },
+ "floppy-paper": {
+  "120": 2,
+  "240": 2,
+  "src": "0f02f7959982f3d9fbfad84dba76c821f7901c2c"
  },
  "foot-chinko": {
   "src": "e57f7a2fa885c1ec19855304b43615121710466e"
@@ -233,6 +323,16 @@
  "galactic-pixel-storm": {
   "src": "f93d3ff7f4f0a4fbf8763695857544bc0d5cf1ea"
  },
+ "galaxy-bricks-breaker": {
+  "120": 2,
+  "240": 2,
+  "src": "0e9d3709d3ae2e83d7f71e4ee6c1bdd66d4ca800"
+ },
+ "galaxy-bricks-neon-brick-breaker": {
+  "120": 2,
+  "240": 2,
+  "src": "9b9853493dce117eeec550445f20ad47b55b7109"
+ },
  "gelatino": {
   "src": "0f9b379209a8e2b9c16273eeb84ce3a2a7da1f64"
  },
@@ -241,6 +341,11 @@
  },
  "geom-etrys": {
   "src": "2ac895ef552a0b7d1a218d7cf013ce97b5560292"
+ },
+ "geometry-maze-maps": {
+  "120": 2,
+  "240": 2,
+  "src": "b8e3278b9cfc2f12695e123b87e2de1dd3f77de2"
  },
  "get-10": {
   "src": "032339623410826cd2bcdc22c717a3fca6f006c8"
@@ -308,6 +413,21 @@
  "jewel-legend": {
   "src": "02be88f45adf8a4bfdc4e199d95acecd5567238a"
  },
+ "join-pusher-3d": {
+  "120": 2,
+  "240": 2,
+  "src": "99d0e15fcb4e6873fb48399ceab52815e88e0362"
+ },
+ "join-scroll-run": {
+  "120": 2,
+  "240": 2,
+  "src": "92d53a2660b473744838de26c15654c3b9d5236f"
+ },
+ "jump-drop-shell": {
+  "120": 2,
+  "240": 2,
+  "src": "89f2d58f83564fe3b4b9be125a02192d5ce19133"
+ },
  "just-bubbles": {
   "src": "6cb54715fc0484ff5efd34a5d7111e84ee8f5c12"
  },
@@ -326,11 +446,21 @@
  "kobadoo-shapes": {
   "src": "e8261074c7fee56d9da753798111e654d2e7ddfa"
  },
+ "labo-brick-train-game-for-kids": {
+  "120": 2,
+  "240": 2,
+  "src": "79611010a4b21fc47a3e4c70b35a4eb50289bc79"
+ },
  "laser-maze": {
   "src": "3c4abf1c2896e910be328e7f99467a46d4787452"
  },
  "lipuzz-water-sort-puzzle": {
   "src": "597d8f31831be7a66b67109bcb98ebc642901013"
+ },
+ "lollipop-match": {
+  "120": 2,
+  "240": 2,
+  "src": "8dfa4e36e10b9811dd8727408d8ac19dc6eb4a6d"
  },
  "mad-racing-hill-climb": {
   "src": "24709d91801328320d73a1831ee4f35e9417e6e7"
@@ -370,6 +500,11 @@
  },
  "moto-x3m-spooky-land": {
   "src": "7079ade32ea2cc626373207b6c0d84ec25a0d321"
+ },
+ "mummy-land": {
+  "120": 2,
+  "240": 2,
+  "src": "43e66ad483bc99cee38e4633941dadbc23099a24"
  },
  "my-parking-lot": {
   "src": "315925425e9a3621558ed463df447ef5d861c586"
@@ -425,6 +560,11 @@
  "portal": {
   "src": "9c844ebb8be92630675ae32ab5a3fe07c3464946"
  },
+ "potion-frenzy-color-sorting-game": {
+  "120": 2,
+  "240": 2,
+  "src": "aa98d39da90b916e425c4b4653bbc51e6bb7a12d"
+ },
  "pour-coffee": {
   "src": "4250d65122732b14f4f98f6325757666927ab809"
  },
@@ -455,8 +595,18 @@
  "puzzlebot": {
   "src": "5ca8679202d3439c99f743de3bbe705685ede213"
  },
+ "queens": {
+  "120": 2,
+  "240": 2,
+  "src": "685e89e71235ffa3e210627f307478536f7f2601"
+ },
  "ran-and-jump-jambo-runner": {
   "src": "baca63cd4350434f32d4ae7ef5de14bc8a1cabb9"
+ },
+ "rigth-time": {
+  "120": 2,
+  "240": 2,
+  "src": "5b74c0e0973efcb491edefb14b00940ac5f2dd47"
  },
  "roll-this-ball": {
   "src": "18ece7edb429f667959db86055424a9589be41fd"
@@ -470,8 +620,18 @@
  "rotative-pipes-puzzle": {
   "src": "c1eab13be8d4d7a17d6e9f7eef02196dd1bffa34"
  },
+ "rule-out-the-dangerous-circle": {
+  "120": 2,
+  "240": 2,
+  "src": "7420cfabee880b82c5a8f8b327986842433fb902"
+ },
  "run-gun-robots": {
   "src": "5ab3c410905689f8ef82adcc75a1da7b4b11a4b8"
+ },
+ "safety-sheriff-labrador": {
+  "120": 2,
+  "240": 2,
+  "src": "dabc93847d67ad161e6b1649ade1249e02375546"
  },
  "saguaro": {
   "src": "131eb5391456e7081d8b9b93da9181863387bc5b"
@@ -494,6 +654,16 @@
  "size-up": {
   "src": "73ad705d529ba00a229fa2b621f777d0cdd0a8be"
  },
+ "skeleton-knight-game": {
+  "120": 2,
+  "240": 2,
+  "src": "1a10e0e7e0108872ed385f0e2b6a013d7c66dcd6"
+ },
+ "slime-color": {
+  "120": 2,
+  "240": 2,
+  "src": "8230074a60de8dbcd3e7d65d6e1a6bd744511000"
+ },
  "slope-racing-3d": {
   "src": "259f9fd145f74bddaa6a3ae616d249e06b12df6a"
  },
@@ -505,6 +675,21 @@
  },
  "solitaire-master": {
   "src": "a0e303f45bd3ac218f277e1e7625024c0910db9e"
+ },
+ "sorting-balls-puzzle": {
+  "120": 2,
+  "240": 2,
+  "src": "a739ff67b5dc5f7c4eeee0a233b2e525f54263a8"
+ },
+ "space-cord": {
+  "120": 2,
+  "240": 2,
+  "src": "91baa029dab8bf5ea7a28e1cd7e3197b3a3dbf5c"
+ },
+ "space-miner": {
+  "120": 2,
+  "240": 2,
+  "src": "f0dcd4324cb6616262e071e6d12d0f7da2b4f094"
  },
  "space-tower-defense": {
   "src": "5e6d4a142a479cede866e239d57d1944bc379187"
@@ -526,6 +711,11 @@
  },
  "stickman-assault-prison-strike": {
   "src": "da9655abe57dfefd9afb9ab36c6badc848622f2c"
+ },
+ "stickman-rescue-draw-2-save": {
+  "120": 2,
+  "240": 2,
+  "src": "bacb1d0649a73cd67ff97f5c4b5957fb9a926e0d"
  },
  "stickman-simulator-final-battle": {
   "src": "385c8c470c9e88aa0d59978417281392ead25d04"
@@ -566,6 +756,11 @@
  "swipy-basketball": {
   "src": "b1df0fa83529ee0a25cf3f1e4a6b14f017e5a98c"
  },
+ "tall-and-rush": {
+  "120": 2,
+  "240": 2,
+  "src": "623872a674ba074584cf54e6a8c20caa7252f8ee"
+ },
  "tank-duel": {
   "src": "852113983c13f158101fe2406b986a87cf2d0582"
  },
@@ -578,12 +773,22 @@
  "tentrix": {
   "src": "9623f6bfe38d8fae7d07d4e4c121cd069263ef11"
  },
+ "tetrablocks-puzzle": {
+  "120": 2,
+  "240": 2,
+  "src": "0ba9098f6ea30aeb8f84db2a925228e911f65ca0"
+ },
  "the-lost-city-puzzle-match-3": {
   "src": "773215a8c5b7bcf8189a311121ee4895eb4d4086"
  },
  "thief-puzzle": {
   "240": 4,
   "src": "ef2ec0174d194c46e2f67e37e68fae157919af72"
+ },
+ "throw-fast": {
+  "120": 2,
+  "240": 2,
+  "src": "4df880d05f48767218f1d881f5e2aa7272c60002"
  },
  "tic-tac-toe-mania": {
   "120": 4,
@@ -610,6 +815,11 @@
   "240": 4,
   "src": "7434fd7c6330939d610d825dd01e8dbcab8fc3ec"
  },
+ "triangle-trip-flappybird": {
+  "120": 2,
+  "240": 2,
+  "src": "9f0d21dcfd4b798ca517edadb268bd63928a3b20"
+ },
  "triangle-way": {
   "120": 4,
   "240": 4,
@@ -619,6 +829,11 @@
   "120": 4,
   "240": 4,
   "src": "0371075d3fd1843646f9e841c9a63fa47146610e"
+ },
+ "ufo-run": {
+  "120": 2,
+  "240": 2,
+  "src": "b036a3201b76b3165584bbb7c9fb37850d8953fd"
  },
  "underwater": {
   "120": 4,
@@ -645,6 +860,11 @@
   "240": 4,
   "src": "f531e867a81862c4e5c2d31c426218854b0b39f7"
  },
+ "warriors-vs-evil-spirits": {
+  "120": 2,
+  "240": 2,
+  "src": "727528feafad82932eab1661bec6c39a5569d2bb"
+ },
  "water-sort-puzzle": {
   "120": 4,
   "240": 4,
@@ -659,6 +879,11 @@
   "120": 4,
   "240": 4,
   "src": "d3492588f4cf75af5a26575d32a8721c3259cd91"
+ },
+ "wizard-santa-jump": {
+  "120": 2,
+  "240": 2,
+  "src": "c62a3f887edde33f822212f8fbe93856b8646b6e"
  },
  "world-cup-flag-match": {
   "120": 4,

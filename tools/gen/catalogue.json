@@ -3993,6 +3993,861 @@
     "ar": "Zombie Fortress Defense Empire",
     "fr": "Zombie Fortress Defense Empire"
    }
+  },
+  {
+   "slug": "crazy-knife",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Crazy Knife",
+    "ar": "Crazy Knife",
+    "fr": "Crazy Knife"
+   },
+   "title": {
+    "en": "Crazy Knife",
+    "ar": "Crazy Knife",
+    "fr": "Crazy Knife"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "bushman-bamboo",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Bushman Bamboo",
+    "ar": "Bushman Bamboo",
+    "fr": "Bushman Bamboo"
+   },
+   "title": {
+    "en": "Bushman Bamboo",
+    "ar": "Bushman Bamboo",
+    "fr": "Bushman Bamboo"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "slime-color",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Slime Color",
+    "ar": "Slime Color",
+    "fr": "Slime Color"
+   },
+   "title": {
+    "en": "Slime Color",
+    "ar": "Slime Color",
+    "fr": "Slime Color"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "safety-sheriff-labrador",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Safety Sheriff Labrador",
+    "ar": "Safety Sheriff Labrador",
+    "fr": "Safety Sheriff Labrador"
+   },
+   "title": {
+    "en": "Safety Sheriff Labrador",
+    "ar": "Safety Sheriff Labrador",
+    "fr": "Safety Sheriff Labrador"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "tall-and-rush",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Tall and Rush",
+    "ar": "Tall and Rush",
+    "fr": "Tall and Rush"
+   },
+   "title": {
+    "en": "Tall and Rush",
+    "ar": "Tall and Rush",
+    "fr": "Tall and Rush"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "collect-the-gift",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Collect the Gift",
+    "ar": "Collect the Gift",
+    "fr": "Collect the Gift"
+   },
+   "title": {
+    "en": "Collect the Gift",
+    "ar": "Collect the Gift",
+    "fr": "Collect the Gift"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "break-the-candy",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Break the Candy",
+    "ar": "Break the Candy",
+    "fr": "Break the Candy"
+   },
+   "title": {
+    "en": "Break the Candy",
+    "ar": "Break the Candy",
+    "fr": "Break the Candy"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "falling-blocks-2048",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Falling Blocks 2048 - 2D",
+    "ar": "Falling Blocks 2048 - 2D",
+    "fr": "Falling Blocks 2048 - 2D"
+   },
+   "title": {
+    "en": "Falling Blocks 2048 - 2D",
+    "ar": "Falling Blocks 2048 - 2D",
+    "fr": "Falling Blocks 2048 - 2D"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "mummy-land",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Mummy Land",
+    "ar": "Mummy Land",
+    "fr": "Mummy Land"
+   },
+   "title": {
+    "en": "Mummy Land",
+    "ar": "Mummy Land",
+    "fr": "Mummy Land"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "labo-brick-train-game-for-kids",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Labo Brick Train Game For Kids",
+    "ar": "Labo Brick Train Game For Kids",
+    "fr": "Labo Brick Train Game For Kids"
+   },
+   "title": {
+    "en": "Labo Brick Train Game For Kids",
+    "ar": "Labo Brick Train Game For Kids",
+    "fr": "Labo Brick Train Game For Kids"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "wizard-santa-jump",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Wizard Santa Jump",
+    "ar": "Wizard Santa Jump",
+    "fr": "Wizard Santa Jump"
+   },
+   "title": {
+    "en": "Wizard Santa Jump",
+    "ar": "Wizard Santa Jump",
+    "fr": "Wizard Santa Jump"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "galaxy-bricks-neon-brick-breaker",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Galaxy Bricks",
+    "ar": "Galaxy Bricks",
+    "fr": "Galaxy Bricks"
+   },
+   "title": {
+    "en": "Galaxy Bricks",
+    "ar": "Galaxy Bricks",
+    "fr": "Galaxy Bricks"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "queens",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Queens",
+    "ar": "Queens",
+    "fr": "Queens"
+   },
+   "title": {
+    "en": "Queens",
+    "ar": "Queens",
+    "fr": "Queens"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "brick-breaker-classic-arcade-fun",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Brick Breaker Classic Arcade Fun",
+    "ar": "Brick Breaker Classic Arcade Fun",
+    "fr": "Brick Breaker Classic Arcade Fun"
+   },
+   "title": {
+    "en": "Brick Breaker Classic Arcade Fun",
+    "ar": "Brick Breaker Classic Arcade Fun",
+    "fr": "Brick Breaker Classic Arcade Fun"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "warriors-vs-evil-spirits",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Warriors VS Evil Spirits",
+    "ar": "Warriors VS Evil Spirits",
+    "fr": "Warriors VS Evil Spirits"
+   },
+   "title": {
+    "en": "Warriors VS Evil Spirits",
+    "ar": "Warriors VS Evil Spirits",
+    "fr": "Warriors VS Evil Spirits"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "clockhead",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Clock Head",
+    "ar": "Clock Head",
+    "fr": "Clock Head"
+   },
+   "title": {
+    "en": "Clock Head",
+    "ar": "Clock Head",
+    "fr": "Clock Head"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "throw-fast",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Throw Fast",
+    "ar": "Throw Fast",
+    "fr": "Throw Fast"
+   },
+   "title": {
+    "en": "Throw Fast",
+    "ar": "Throw Fast",
+    "fr": "Throw Fast"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "galaxy-bricks-breaker",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Galaxy Bricks Breaker",
+    "ar": "Galaxy Bricks Breaker",
+    "fr": "Galaxy Bricks Breaker"
+   },
+   "title": {
+    "en": "Galaxy Bricks Breaker",
+    "ar": "Galaxy Bricks Breaker",
+    "fr": "Galaxy Bricks Breaker"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "rule-out-the-dangerous-circle",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Rule out - The Dangerous Circle",
+    "ar": "Rule out - The Dangerous Circle",
+    "fr": "Rule out - The Dangerous Circle"
+   },
+   "title": {
+    "en": "Rule out - The Dangerous Circle",
+    "ar": "Rule out - The Dangerous Circle",
+    "fr": "Rule out - The Dangerous Circle"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "stickman-rescue-draw-2-save",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Stickman Rescue Draw 2 Save",
+    "ar": "Stickman Rescue Draw 2 Save",
+    "fr": "Stickman Rescue Draw 2 Save"
+   },
+   "title": {
+    "en": "Stickman Rescue Draw 2 Save",
+    "ar": "Stickman Rescue Draw 2 Save",
+    "fr": "Stickman Rescue Draw 2 Save"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "geometry-maze-maps",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Geometry Maze Maps",
+    "ar": "Geometry Maze Maps",
+    "fr": "Geometry Maze Maps"
+   },
+   "title": {
+    "en": "Geometry Maze Maps",
+    "ar": "Geometry Maze Maps",
+    "fr": "Geometry Maze Maps"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "ufo-run",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Ufo Run",
+    "ar": "Ufo Run",
+    "fr": "Ufo Run"
+   },
+   "title": {
+    "en": "Ufo Run",
+    "ar": "Ufo Run",
+    "fr": "Ufo Run"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "cartoon-bricks",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Cartoon Bricks",
+    "ar": "Cartoon Bricks",
+    "fr": "Cartoon Bricks"
+   },
+   "title": {
+    "en": "Cartoon Bricks",
+    "ar": "Cartoon Bricks",
+    "fr": "Cartoon Bricks"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "potion-frenzy-color-sorting-game",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Potion Frenzy-Color Sorting Game",
+    "ar": "Potion Frenzy-Color Sorting Game",
+    "fr": "Potion Frenzy-Color Sorting Game"
+   },
+   "title": {
+    "en": "Potion Frenzy-Color Sorting Game",
+    "ar": "Potion Frenzy-Color Sorting Game",
+    "fr": "Potion Frenzy-Color Sorting Game"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "join-pusher-3d",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Join Pusher 3D",
+    "ar": "Join Pusher 3D",
+    "fr": "Join Pusher 3D"
+   },
+   "title": {
+    "en": "Join Pusher 3D",
+    "ar": "Join Pusher 3D",
+    "fr": "Join Pusher 3D"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "draw-to-home-draw-the-line",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Draw to Home - Draw the Line",
+    "ar": "Draw to Home - Draw the Line",
+    "fr": "Draw to Home - Draw the Line"
+   },
+   "title": {
+    "en": "Draw to Home - Draw the Line",
+    "ar": "Draw to Home - Draw the Line",
+    "fr": "Draw to Home - Draw the Line"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "rigth-time",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Right Time",
+    "ar": "Right Time",
+    "fr": "Right Time"
+   },
+   "title": {
+    "en": "Right Time",
+    "ar": "Right Time",
+    "fr": "Right Time"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "alien-bouncing",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Alien Bouncing",
+    "ar": "Alien Bouncing",
+    "fr": "Alien Bouncing"
+   },
+   "title": {
+    "en": "Alien Bouncing",
+    "ar": "Alien Bouncing",
+    "fr": "Alien Bouncing"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "lollipop-match",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Lollipop Match",
+    "ar": "Lollipop Match",
+    "fr": "Lollipop Match"
+   },
+   "title": {
+    "en": "Lollipop Match",
+    "ar": "Lollipop Match",
+    "fr": "Lollipop Match"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "100-doors-escape-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "100 Doors Escape Puzzle",
+    "ar": "100 Doors Escape Puzzle",
+    "fr": "100 Doors Escape Puzzle"
+   },
+   "title": {
+    "en": "100 Doors Escape Puzzle",
+    "ar": "100 Doors Escape Puzzle",
+    "fr": "100 Doors Escape Puzzle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "crime-detective-spot-differencs",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Crime Detective - Spot Differences",
+    "ar": "Crime Detective - Spot Differences",
+    "fr": "Crime Detective - Spot Differences"
+   },
+   "title": {
+    "en": "Crime Detective - Spot Differences",
+    "ar": "Crime Detective - Spot Differences",
+    "fr": "Crime Detective - Spot Differences"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "sorting-balls-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Sorting Balls - Puzzle",
+    "ar": "Sorting Balls - Puzzle",
+    "fr": "Sorting Balls - Puzzle"
+   },
+   "title": {
+    "en": "Sorting Balls - Puzzle",
+    "ar": "Sorting Balls - Puzzle",
+    "fr": "Sorting Balls - Puzzle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "eatable-fishes",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Eatable Fishes",
+    "ar": "Eatable Fishes",
+    "fr": "Eatable Fishes"
+   },
+   "title": {
+    "en": "Eatable Fishes",
+    "ar": "Eatable Fishes",
+    "fr": "Eatable Fishes"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "join-scroll-run",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Join Scroll Run",
+    "ar": "Join Scroll Run",
+    "fr": "Join Scroll Run"
+   },
+   "title": {
+    "en": "Join Scroll Run",
+    "ar": "Join Scroll Run",
+    "fr": "Join Scroll Run"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "tetrablocks-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Tetrablocks Puzzle",
+    "ar": "Tetrablocks Puzzle",
+    "fr": "Tetrablocks Puzzle"
+   },
+   "title": {
+    "en": "Tetrablocks Puzzle",
+    "ar": "Tetrablocks Puzzle",
+    "fr": "Tetrablocks Puzzle"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "circle-fish",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Circle Fish",
+    "ar": "Circle Fish",
+    "fr": "Circle Fish"
+   },
+   "title": {
+    "en": "Circle Fish",
+    "ar": "Circle Fish",
+    "fr": "Circle Fish"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "color-pumpkin-match",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Color Pumpkin Match",
+    "ar": "Color Pumpkin Match",
+    "fr": "Color Pumpkin Match"
+   },
+   "title": {
+    "en": "Color Pumpkin Match",
+    "ar": "Color Pumpkin Match",
+    "fr": "Color Pumpkin Match"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "triangle-trip-flappybird",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Triangle Trip",
+    "ar": "Triangle Trip",
+    "fr": "Triangle Trip"
+   },
+   "title": {
+    "en": "Triangle Trip",
+    "ar": "Triangle Trip",
+    "fr": "Triangle Trip"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "dash-heroes-labyrinth",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Dash Heroes: Labyrinth",
+    "ar": "Dash Heroes: Labyrinth",
+    "fr": "Dash Heroes: Labyrinth"
+   },
+   "title": {
+    "en": "Dash Heroes: Labyrinth",
+    "ar": "Dash Heroes: Labyrinth",
+    "fr": "Dash Heroes: Labyrinth"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "space-cord",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Space Cord",
+    "ar": "Space Cord",
+    "fr": "Space Cord"
+   },
+   "title": {
+    "en": "Space Cord",
+    "ar": "Space Cord",
+    "fr": "Space Cord"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "space-miner",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Space Miner",
+    "ar": "Space Miner",
+    "fr": "Space Miner"
+   },
+   "title": {
+    "en": "Space Miner",
+    "ar": "Space Miner",
+    "fr": "Space Miner"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "jump-drop-shell",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Jump Drop Shell",
+    "ar": "Jump Drop Shell",
+    "fr": "Jump Drop Shell"
+   },
+   "title": {
+    "en": "Jump Drop Shell",
+    "ar": "Jump Drop Shell",
+    "fr": "Jump Drop Shell"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "bouncing-blob",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Bouncing Blobs",
+    "ar": "Bouncing Blobs",
+    "fr": "Bouncing Blobs"
+   },
+   "title": {
+    "en": "Bouncing Blobs",
+    "ar": "Bouncing Blobs",
+    "fr": "Bouncing Blobs"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "skeleton-knight-game",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Skeleton Knight",
+    "ar": "Skeleton Knight",
+    "fr": "Skeleton Knight"
+   },
+   "title": {
+    "en": "Skeleton Knight",
+    "ar": "Skeleton Knight",
+    "fr": "Skeleton Knight"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
+  },
+  {
+   "slug": "floppy-paper",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Floppy Paper",
+    "ar": "Floppy Paper",
+    "fr": "Floppy Paper"
+   },
+   "title": {
+    "en": "Floppy Paper",
+    "ar": "Floppy Paper",
+    "fr": "Floppy Paper"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "b1b2"
   }
  ]
 }
