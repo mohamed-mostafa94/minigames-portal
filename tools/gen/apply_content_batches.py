@@ -45,7 +45,7 @@ MANIFEST = [
     "inventory_1.json",
     "inventory_2.json",
     "openings.json",
-] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json"]
+] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json"]
 
 
 def rows():
