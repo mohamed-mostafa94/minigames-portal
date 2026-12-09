@@ -156,12 +156,29 @@ ORDER = order()
 
 CSS = """
 *{box-sizing:border-box}
-:root{--bg1:#0A0A0B;--bg2:#0A0A0B;--card:#141518;--line:#26282D;--txt:#EDEEF0;--dim:#8A8F98;--acc:#C6F94D;--teal:#2dd4bf;
- --bg:#0A0A0B;--sf:#141518;--mut:#8A8F98}
-html,body{background:#0A0A0B}
+/* Two themes, one set of names. Every colour on the site comes from these variables, so a
+   theme is a second block of values and nothing else. Light is the base; dark follows the
+   system unless the visitor has chosen, and the choice is an attribute on <html> written
+   before the first paint, so there is no flash and no second stylesheet. */
+:root{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;--line:#DDE1E8;
+ --txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--teal:#0F766E;
+ --glass:rgba(17,24,39,.05);color-scheme:light}
+@media (prefers-color-scheme:dark){
+ :root:not([data-theme="light"]){--bg1:#0B1220;--bg2:#0E1730;--bg:#0B1220;--card:#141C31;--sf:#141C31;
+  --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--teal:#2DD4BF;
+ --glass:rgba(255,255,255,.06);color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg1:#0B1220;--bg2:#0E1730;--bg:#0B1220;--card:#141C31;--sf:#141C31;
+ --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--teal:#2DD4BF;
+ --glass:rgba(255,255,255,.06);color-scheme:dark}
+:root[data-theme="light"]{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;
+ --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--teal:#0F766E;color-scheme:light}
+html,body{background:var(--bg)}
 body{color:var(--txt);font-family:'Noto Sans','Noto Sans Arabic',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.4}
 [dir=rtl] body{font-family:'Noto Sans Arabic','Noto Sans',sans-serif;line-height:1.55}
 a{color:inherit;text-decoration:none}
+.theme-btn{background:var(--glass);border:1px solid var(--line);color:var(--txt);font:inherit;font-size:12.5px;padding:4px 10px;border-radius:999px;cursor:pointer}
+.theme-btn:hover{border-color:var(--acc)}
 .b2-hd{height:50px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);
  position:sticky;top:0;background:var(--bg);z-index:9}
 .b2-bm{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;flex:0 0 auto;white-space:nowrap}
@@ -192,7 +209,7 @@ a{color:inherit;text-decoration:none}
 .b2-ch{flex:0 0 auto;height:28px;display:flex;align-items:center;gap:6px;padding:0 7px;border:1px solid var(--line);
  border-radius:4px;font-size:11.5px;font-weight:600;color:var(--mut);background:var(--sf);white-space:nowrap}
 .b2-ch b{font-variant-numeric:tabular-nums;font-weight:700;color:#5E646E}
-.b2-ch.on{background:var(--acc);border-color:var(--acc);color:#0A0A0B}
+.b2-ch.on{background:var(--acc);border-color:var(--acc);color:var(--bg)}
 .b2-ch.on b{color:#3F5210}
 .b2-lead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:11px 12px 7px}
 .b2-lead p{font-size:12.5px;color:var(--mut)}
@@ -387,7 +404,7 @@ EXTRA_CSS += ("@media (max-width:759px){"
 # two say PC. It sits in the corner of the artwork and never over the game's logo.
 EXTRA_CSS += (".icard{position:relative}"
               ".icard.kb:before{content:'PC only';position:absolute;top:4px;left:4px;z-index:3;"
-              "font:700 9px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
+              "font:700 9px/1 system-ui,sans-serif;letter-spacing:.06em;color:var(--bg);background:#C6F94D;"
               "border-radius:3px;padding:3px 4px;pointer-events:none}"
               "html[lang='ar'] .icard.kb:before{content:'كمبيوتر فقط';letter-spacing:0;padding:3px 5px}"
               "html[lang='fr'] .icard.kb:before{content:'PC uniquement';white-space:nowrap;letter-spacing:0;padding:3px 5px}")
@@ -400,14 +417,14 @@ EXTRA_CSS += ".b2-catprose{margin:0 12px 12px;font-size:13.5px;line-height:1.65;
 # box with a name in it. Boxing tiles carry their own mark until the owner's artwork lands.
 # Backgrounds rotate: four washes in the site's own colours over the same near-black, one per
 # page, picked from the path so a page keeps its colour instead of flickering on every load.
-EXTRA_CSS += ("body.bg1{background:radial-gradient(130% 90% at 50% -12%,rgba(198,249,77,.09),rgba(10,10,11,0) 62%),#0A0A0B}"
-              "body.bg2{background:radial-gradient(130% 90% at 50% -12%,rgba(45,212,191,.10),rgba(10,10,11,0) 62%),#0A0A0B}"
-              "body.bg3{background:radial-gradient(130% 90% at 50% -12%,rgba(129,140,248,.11),rgba(10,10,11,0) 62%),#0A0A0B}"
-              "body.bg4{background:radial-gradient(130% 90% at 50% -12%,rgba(251,146,60,.09),rgba(10,10,11,0) 62%),#0A0A0B}")
+EXTRA_CSS += ("body.bg1{background:radial-gradient(130% 90% at 50% -12%,rgba(198,249,77,.09),rgba(10,10,11,0) 62%),var(--bg)}"
+              "body.bg2{background:radial-gradient(130% 90% at 50% -12%,rgba(45,212,191,.10),rgba(10,10,11,0) 62%),var(--bg)}"
+              "body.bg3{background:radial-gradient(130% 90% at 50% -12%,rgba(129,140,248,.11),rgba(10,10,11,0) 62%),var(--bg)}"
+              "body.bg4{background:radial-gradient(130% 90% at 50% -12%,rgba(251,146,60,.09),rgba(10,10,11,0) 62%),var(--bg)}")
 # A keyboard game is labelled as a computer game on its tile, and on a phone it never takes a
 # top slot: touch games keep the order they had and the computer games follow them.
 EXTRA_CSS += (".b2-c.kb .b2-art:before{content:'PC only';position:absolute;top:6px;left:6px;z-index:3;"
-              "font:700 9.5px/1 system-ui,sans-serif;letter-spacing:.06em;color:#0A0A0B;background:#C6F94D;"
+              "font:700 9.5px/1 system-ui,sans-serif;letter-spacing:.06em;color:var(--bg);background:#C6F94D;"
               "border-radius:3px;padding:3px 4px;pointer-events:none}"
               "html[lang='ar'] .b2-c.kb .b2-art:before{content:'كمبيوتر فقط';letter-spacing:0;padding:3px 5px}"
               "html[lang='fr'] .b2-c.kb .b2-art:before{content:'PC uniquement';white-space:nowrap;letter-spacing:0;padding:3px 5px}"
@@ -418,7 +435,7 @@ EXTRA_CSS += (".b2-c.kb .b2-art:before{content:'PC only';position:absolute;top:6
 # page, /computer-games/ above all, shows these tiles on a phone with the PC marker.
 EXTRA_CSS += ("@media (max-width:900px){.b2-chips{padding:8px 12px;gap:4px}"
               ".b2-chips>*{padding-left:10px;padding-right:10px}}")
-EXTRA_CSS += (".b2-art{background:#0A0A0B url(/assets/fallback-tile.svg) center/78% no-repeat}"
+EXTRA_CSS += (".b2-art{background:var(--bg) url(/assets/fallback-tile.svg) center/78% no-repeat}"
               ".b2-art.bx{background-image:url(/assets/fallback-tile-boxing.svg)}")
 EXTRA_CSS += (".b2-tr{margin:0 0 18px}"
               ".b2-tr h2{margin:0 0 10px;padding:0 12px;font-size:1.05rem;line-height:1.3}"
@@ -433,7 +450,7 @@ EXTRA_CSS += (".b2-nf{display:flex;gap:8px;margin:14px 12px 0;max-width:520px}"
               ".b2-nf-q{flex:1;min-width:0;height:42px;padding:0 12px;border-radius:10px;border:1px solid var(--line);"
               "background:var(--sf);color:var(--txt);font-size:15px;font-family:inherit}"
               ".b2-nf-b{flex:0 0 auto;height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);"
-              "background:var(--acc);color:#0A0A0B;font-weight:700;font-size:14px;font-family:inherit;cursor:pointer}"
+              "background:var(--acc);color:var(--bg);font-weight:700;font-size:14px;font-family:inherit;cursor:pointer}"
               ".b2-nf-links{margin:12px 12px 0;font-size:14px;color:var(--dim)}"
               ".b2-nf-links a{color:var(--acc);text-decoration:none}")
 # The search results grid sat flush against the screen edges on a phone, so the first and last
@@ -450,7 +467,7 @@ EXTRA_CSS += ".igrid{padding:0 12px}"
 # every image at once and cost seconds of cold-start time.
 EXTRA_CSS += (".kbtoast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,20px);z-index:99;"
               "max-width:min(92vw,460px);padding:11px 16px;border-radius:12px;background:#15171B;"
-              "border:1px solid #C6F94D55;color:#EDEEF0;font:600 13.5px/1.45 system-ui,sans-serif;"
+              "border:1px solid #C6F94D55;color:var(--txt);font:600 13.5px/1.45 system-ui,sans-serif;"
               "text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.55);opacity:0;pointer-events:none;"
               "transition:opacity .18s,transform .18s}"
               ".kbtoast.on{opacity:1;transform:translate(-50%,0)}")

@@ -157,7 +157,8 @@ function spawn(kind, side, x, z) {
     const mesh = buildUnit(kind, unitSeq++);
     const mounted = kind.includes('mounted') || kind.includes('horsearcher');
     mesh.position.set(x, groundHeight(x, z) + 0.02, z);
-    mesh.rotation.y = side === 'ayyubid' ? Math.PI : 0;
+    // face the enemy: the Ayyubid line stands at negative z looking toward +z, and the reverse
+    mesh.rotation.y = side === 'ayyubid' ? 0 : Math.PI;
     scene.add(mesh);
     const cp = contactPatch(mounted ? 1.7 : 1.05, mounted ? 2.2 : 1.05, mounted ? 0.55 : 0.62);
     cp.position.set(x, groundHeight(x, z) + 0.015, z);
@@ -192,25 +193,27 @@ function army(side, list, z, dir) {
 
 // every weapon is aligned to the man who holds it, from the orientation of the pivot's parent,
 // so the point leads whichever rig it hangs from instead of relying on a hand-tuned sign
-function alignWeapons() {
-    const q = new THREE.Quaternion(), pq = new THREE.Quaternion(), dir = new THREE.Vector3();
-    for (const u of units) {
-        const wp = u.mesh.userData.wp;
-        if (!wp || !wp.parent) continue;
-        u.mesh.updateMatrixWorld(true);
-        wp.parent.getWorldQuaternion(pq).invert();
-        const ry = u.mesh.rotation.y;
-        dir.set(Math.sin(ry), 0, Math.cos(ry));
-        if (u.style !== 'thrust') dir.y = 0.85;      // a sword is carried raised, a spear levelled
-        else dir.y = 0.06;
-        dir.applyQuaternion(pq).normalize();
-        q.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
-        wp.quaternion.copy(q);
-        const e = new THREE.Euler().setFromQuaternion(q, 'XYZ');
-        u.mesh.userData.wpRest = { pz: wp.position.z, rx: e.x, rz: e.z };
-        wp.rotation.set(e.x, e.y, e.z);
-    }
+const _q = new THREE.Quaternion(), _pq = new THREE.Quaternion(), _dir = new THREE.Vector3();
+const _yUp = new THREE.Vector3(0, 1, 0), _eul = new THREE.Euler();
+function alignOne(u) {
+    const wp = u.mesh.userData.wp;
+    if (!wp || !wp.parent) return;
+    u.mesh.updateMatrixWorld(true);
+    wp.parent.getWorldQuaternion(_pq).invert();
+    const ry = u.mesh.rotation.y;
+    _dir.set(Math.sin(ry), 0, Math.cos(ry));
+    if (u.style !== 'thrust') _dir.y = 0.85;      // a sword is carried raised, a spear levelled
+    else _dir.y = 0.06;
+    _dir.applyQuaternion(_pq).normalize();
+    _q.setFromUnitVectors(_yUp, _dir);
+    wp.quaternion.copy(_q);
+    _eul.setFromQuaternion(_q, 'XYZ');
+    u.mesh.userData.wpRest = { pz: wp.position.z, rx: _eul.x, rz: _eul.z };
+    wp.rotation.set(_eul.x, _eul.y, _eul.z);
 }
+// a man turns to face his enemy all through the fight; his weapon has to turn with him or the
+// shaft ends up pointing where he used to look
+function alignWeapons() { for (const u of units) alignOne(u); }
 
 const hero = () => 'ayyubid-horsearcher';
 function build() {
@@ -560,6 +563,9 @@ function step(dt) {
             const want = Math.atan2(tmp.x, tmp.z);
             let diff = ((want - u.mesh.rotation.y + Math.PI) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2) - Math.PI;
             u.mesh.rotation.y += diff * Math.min(1, dt * 6);
+            // the shaft follows the shoulders: re-aim while he turns, but not mid-swing, where the
+            // arm's own rotation is what carries the point forward
+            if (Math.abs(diff) > 0.01 && !(u.swing > 0)) alignOne(u);
         } else if (u.bow && d > RANGE) {
             // holding at bowshot: the volley clock decides when this archer looses
         } else {
@@ -973,6 +979,29 @@ window.__battle = {
         }
         const d = Math.hypot(pts[0.5][3] - pts[0.05][3], pts[0.5][5] - pts[0.05][5]);
         return { kind: u.kind, style: u.style, box: pts, tipMoveXZ: +d.toFixed(3) };
+    },
+    grip: () => {
+        const out = [];
+        const a = new THREE.Vector3(), b = new THREE.Vector3(), v = new THREE.Vector3(), d = new THREE.Vector3(), w = new THREE.Vector3();
+        for (const u of units) {
+            const wp = u.mesh.userData.wp, arm = u.mesh.userData.arm;
+            if (!wp) continue;
+            u.mesh.updateMatrixWorld(true);
+            a.set(0, 0, 0); wp.localToWorld(a);
+            b.set(0, 1, 0); wp.localToWorld(b);
+            d.copy(b).sub(a).normalize();
+            if (arm) { v.set(0.01, -0.44, 0.29); arm.localToWorld(v); } else wp.getWorldPosition(v);
+            w.copy(v).sub(a);
+            const along = w.dot(d);
+            const perp = w.copy(v).sub(a.clone().addScaledVector(d, along)).length();
+            const ry = u.mesh.rotation.y;
+            out.push({
+                k: u.kind, style: u.style, ry: +ry.toFixed(2),
+                handOffShaft: +perp.toFixed(3), handAlong: +along.toFixed(2),
+                shaftVsFacing: +((Math.sin(ry) * d.x + Math.cos(ry) * d.z) / Math.hypot(d.x, d.z) || 0).toFixed(2)
+            });
+        }
+        return out;
     },
     pointCheck: () => {
         const out = [];

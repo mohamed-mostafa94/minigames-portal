@@ -751,9 +751,10 @@ export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M
             g.add(part(G.sphere, M.leather, { scl: [0.04, 0.05, 0.04], pos: [sx * 0.2, shoulderY - 0.36, 0.37] }));
         }
     } else {
-        g.add(limbLoft([-0.2, shoulderY, 0], [-0.25, shoulderY - 0.26, 0.02], 0.062, 0.046, coat, { joint: 0.48 }));
-        g.add(limbLoft([-0.25, shoulderY - 0.26, 0.02], [-0.24, shoulderY - 0.5, 0.06], 0.046, 0.036, coat, { joint: 0.5 }));
-        g.add(part(G.sphere, M.leather, { scl: [0.042, 0.055, 0.042], pos: [-0.24, shoulderY - 0.53, 0.07] }));
+        // left arm carried forward to the shield, so the shield hangs off a hand instead of the air
+        g.add(limbLoft([-0.2, shoulderY, 0], [-0.26, shoulderY - 0.22, 0.10], 0.062, 0.046, coat, { joint: 0.48 }));
+        g.add(limbLoft([-0.26, shoulderY - 0.22, 0.10], [-0.29, shoulderY - 0.26, 0.16], 0.046, 0.036, coat, { joint: 0.5 }));
+        g.add(part(G.sphere, M.leather, { scl: [0.042, 0.055, 0.042], pos: [-0.30, shoulderY - 0.26, 0.17] }));
         const armR = new THREE.Group();
         armR.position.set(0.2, shoulderY, 0);
         armR.add(limbLoft([0, 0, 0], [0.07, -0.24, 0.1], 0.062, 0.046, coat, { joint: 0.48 }));
@@ -947,13 +948,16 @@ function contactShadow(radius = 0.6, strength = 0.55) {
 }
 
 // ---------------------------------------------------------------- units
+// where the right hand actually is inside the arm group: the weapon pivot belongs here, or the
+// shaft floats beside the fist instead of through it
+const HAND_R = [0.01, -0.44, 0.29];
 function rig(g, weapon, hand, style, arm = null, shoulder = [0, 0, 0]) {
     const p = new THREE.Group();
     p.position.set(hand[0], hand[1], hand[2]);
     const ox = shoulder[0] + hand[0], oy = shoulder[1] + hand[1], oz = shoulder[2] + hand[2];
     weapon.position.x -= ox; weapon.position.y -= oy; weapon.position.z -= oz;
     // grip below the middle of a spear, so the point reaches and the butt sits behind the hand
-    if (style === 'thrust') { weapon.position.y += 0.25; weapon.rotation.y -= 0.22; p.rotation.x = 1.571; }
+    if (style === 'thrust') { weapon.position.y += 0.10; weapon.rotation.y -= 0.22; p.rotation.x = 1.571; }
     p.add(weapon);
     if (arm) { arm.add(p); g.userData.arm = arm; } else g.add(p);
     g.userData.wp = p;
@@ -969,7 +973,7 @@ export function buildUnit(kind, v = 0) {
         const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 3, seed: v });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sp = spear(2.3); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1; rig(g, sp, [0.19, 0.10, 0.20], 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
+        const sp = spear(2.3); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1; rig(g, sp, HAND_R, 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
         b.userData.arms.R.rotation.x = -0.55;
         g.userData.armRest = -0.55;
         const sh = roundShield(); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; g.add(sh);
@@ -982,7 +986,7 @@ export function buildUnit(kind, v = 0) {
         g.userData.legs = b.userData.legs;
         g.add(b);
         const sh = kiteShield(); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86); g.add(sh);
-        const sw = sword(0.95); sw.position.set(0.28, 1.05, 0.22); sw.rotation.set(-0.5, 0, -0.35); rig(g, sw, [0.08, -0.39, 0.20], 'chop', b.userData.arms.R, [0.2, 1.41, 0]);
+        const sw = sword(0.95); sw.position.set(0.28, 1.05, 0.22); sw.rotation.set(-0.5, 0, -0.35); rig(g, sw, HAND_R, 'chop', b.userData.arms.R, [0.2, 1.41, 0]);
     }
     if (kind === 'ayyubid-swordsman') {
         const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 1, seed: v + 7 });
@@ -990,7 +994,7 @@ export function buildUnit(kind, v = 0) {
         g.add(b);
         const sh = roundShield(); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; g.add(sh);
         const sw = sword(0.98); sw.position.set(0.28, 1.05, 0.22); sw.rotation.set(-0.5, 0, -0.35);
-        rig(g, sw, [0.08, -0.39, 0.20], 'chop', b.userData.arms.R, [0.2, 1.41, 0]);
+        rig(g, sw, HAND_R, 'chop', b.userData.arms.R, [0.2, 1.41, 0]);
     }
     if (kind === 'crusader-spearman') {
         const b = body({
@@ -1000,7 +1004,7 @@ export function buildUnit(kind, v = 0) {
         g.userData.legs = b.userData.legs;
         g.add(b);
         const sp = spear(2.25); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1;
-        rig(g, sp, [0.19, 0.10, 0.20], 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
+        rig(g, sp, HAND_R, 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
         b.userData.arms.R.rotation.x = -0.55;
         g.userData.armRest = -0.55;
         const sh = kiteShield(); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.8); g.add(sh);
