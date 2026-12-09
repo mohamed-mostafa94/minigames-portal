@@ -1151,6 +1151,9 @@ def build_search(lang):
     bnav_at = re.search(r'<nav class="bnav"', s).start()
     footer = s[foot_at:bnav_at]
     tail = s[bnav_at:]
+    # The page carries the first 60 tiles as markup so it paints with something in it, and
+    # the whole catalogue as one JSON index it fetches the first time somebody types. A
+    # <noscript> list keeps every game link crawlable and reachable without scripting.
     tiles = []
     for g in ORDER:
         nm = g["name"][lang]
@@ -1159,20 +1162,60 @@ def build_search(lang):
                      '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="%s" '
                      'width="120" height="120" loading="lazy" decoding="async"><span class="nm">%s</span></a>'
                      % (attr(nm.lower()), g["slug"], g["slug"], g["slug"], g["slug"], attr(nm), esc(nm)))
+    index = [[g["slug"], g["name"][lang]] for g in ORDER]
+    idx_path = ROOT / "assets" / "data" / ("search-%s.json" % lang)
+    idx_path.parent.mkdir(parents=True, exist_ok=True)
+    idx_path.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    nos = "".join('<li><a href="/game/%s/">%s</a></li>' % (g["slug"], esc(g["name"][lang])) for g in ORDER[PAGE_SIZE:])
     out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
     out.append(head_common(lang, "search"))
     out.append(h1)
     out.append('<form class="b2-sform" role="search" action="/%ssearch/" method="get">'
                '<input class="searchin" id="q" name="q" type="search" placeholder="%s" aria-label="%s" '
                'autocomplete="off"></form>' % ("" if lang == "en" else lang + "/", attr(placeholder), attr(aria)))
-    out.append('<div class="igrid" id="res">%s</div>' % "".join(tiles))
+    out.append('<div class="igrid" id="res">%s</div>' % "".join(tiles[:PAGE_SIZE]))
     out.append(none_el)
-    out.append("".join(keep))
+    out.append('<noscript><ul class="b2-nos">%s</ul></noscript>' % nos)
+    out.append("".join([x for x in keep if "getElementById('q')" not in x]))
+    out.append(SEARCH_JS % {"idx": attr("/assets/data/search-%s.json" % lang), "n": len(index)})
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
     # this page's own field sits directly under the header, so the header's box would be a second one
     out.append('<style>.b2-hd .b2-srch{display:none}</style>')
     write_out(path, "".join(out))
 
+
+# /search/ filters one JSON index instead of a page full of tiles. The index is fetched the
+# first time somebody types (and again never), so the page costs 60 tiles and one small file
+# rather than 210 tiles of markup. ?q= still works, and an empty box shows the first 60.
+SEARCH_JS = ("<script>(function(){"
+             "var q=document.getElementById('q'),res=document.getElementById('res'),"
+             "none=document.getElementById('none'),data=null,busy=false,"
+             "idx=%(idx)s;"
+             "function card(it){var a=document.createElement('a');a.className='icard';"
+             "a.setAttribute('data-name',it[1].toLowerCase());a.href='/game/'+it[0]+'/';"
+             "var im=document.createElement('img');"
+             "im.src='/assets/icons/'+it[0]+'-120.v2.webp';"
+             "im.srcset='/assets/icons/'+it[0]+'-120.v2.webp 120w, /assets/icons/'+it[0]+'-240.v2.webp 240w';"
+             "im.sizes='(min-width:700px) 112px, 84px';im.alt=it[1];im.width=120;im.height=120;"
+             "im.loading='lazy';im.decoding='async';"
+             "var nm=document.createElement('span');nm.className='nm';nm.textContent=it[1];"
+             "a.appendChild(im);a.appendChild(nm);return a;}"
+             "function draw(){"
+             "var v=q.value.trim().toLowerCase(),shown=0,f=document.createDocumentFragment();"
+             "if(!v){res.innerHTML='';return;}"
+             "for(var i=0;i<data.length;i++){"
+             "if(data[i][1].toLowerCase().indexOf(v)>-1){f.appendChild(card(data[i]));shown++;"
+             "if(shown>=120)break;}}"
+             "res.innerHTML='';res.appendChild(f);none.hidden=shown>0;}"
+             "function run(){if(data){draw();return;}"
+             "if(busy)return;busy=true;"
+             "fetch(idx).then(function(r){return r.json()}).then(function(j){data=j;busy=false;draw();})"
+             ".catch(function(){busy=false;});}"
+             "var initial=new URLSearchParams(location.search).get('q')||'';"
+             "if(initial)q.value=initial;"
+             "q.addEventListener('input',run);"
+             "if(initial)run();"
+             "})();</script>")
 
 SEARCH_BTN = {"en": "Search", "ar": "ابحث", "fr": "Chercher"}
 
