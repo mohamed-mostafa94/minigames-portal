@@ -284,7 +284,7 @@
   },
   {
    "slug": "checkers-legend",
-   "cat": "two-player",
+   "cat": "puzzle",
    "label": null,
    "title": {
     "en": "Checkers Legend online – play Checkers Legend free, no download",
@@ -292,6 +292,7 @@
     "fr": "Checkers Legend en ligne – jouez à Checkers Legend gratuit, sans téléchargement"
    },
    "listed_in": [
+    "puzzle",
     "two-player"
    ],
    "name": {
@@ -375,7 +376,7 @@
   },
   {
    "slug": "tic-tac-toe-mania",
-   "cat": "two-player",
+   "cat": "puzzle",
    "label": null,
    "title": {
     "en": "Tic Tac Toe Mania online – play Tic Tac Toe Mania free, no download",
@@ -383,6 +384,7 @@
     "fr": "Tic Tac Toe Mania en ligne – jouez à Tic Tac Toe Mania gratuit, sans téléchargement"
    },
    "listed_in": [
+    "puzzle",
     "two-player"
    ],
    "name": {
