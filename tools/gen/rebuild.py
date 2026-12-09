@@ -41,6 +41,7 @@ STEPS = [
     "fix_footer_tail.py",
     "fix_footer_legal.py",
     "fix_home_h1.py",
+    "fix_home_og.py",
     "fix_controls_copy.py",
     "fix_player_controls.py",
     "prefetch_engine.py",
