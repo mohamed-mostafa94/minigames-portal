@@ -1130,10 +1130,14 @@ export function buildGround() {
 export function skyDome() {
     const t = tex(64, 256, (ctx, w, h) => {
         const grd = ctx.createLinearGradient(0, 0, 0, h);
-        grd.addColorStop(0, '#9fb0b8');
-        grd.addColorStop(0.4, '#c2ccd0');
-        grd.addColorStop(0.62, '#d5d6cd');
-        grd.addColorStop(1, '#cdcabb');
+        // deep at the zenith, warm haze at the horizon, so the sky has depth and the ground
+        // meets it in a band of light instead of a hard line
+        grd.addColorStop(0, '#7d9cb4');
+        grd.addColorStop(0.3, '#a8bfca');
+        grd.addColorStop(0.55, '#cfd4c9');
+        grd.addColorStop(0.72, '#e6d9bd');
+        grd.addColorStop(0.86, '#dfd0b4');
+        grd.addColorStop(1, '#cdc3ab');
         ctx.fillStyle = grd; ctx.fillRect(0, 0, w, h);
     });
     const mesh = new THREE.Mesh(
@@ -1143,22 +1147,24 @@ export function skyDome() {
     return mesh;
 }
 
+// one sun, a soft sky and a weak bounce. The old rig had four lights at high intensity, which
+// is why nothing cast a shadow you could see: everything was filled in from every side.
 export function sun(scene) {
-    const hemi = new THREE.HemisphereLight('#dfe7ea', '#8b8163', 1.05);
+    const hemi = new THREE.HemisphereLight('#cfe0ea', '#8a7a58', 0.62);
     scene.add(hemi);
-    // cool fill from the opposite side so the shadow side still reads
-    const fill = new THREE.DirectionalLight('#b6c6d4', 0.42);
+    // a weak cool bounce from the sky side, so a shadow side is dark rather than black
+    const fill = new THREE.DirectionalLight('#b9c9d8', 0.16);
     fill.position.set(9, 7, -6);
     scene.add(fill);
-    const dir = new THREE.DirectionalLight('#f7f0e1', 1.9);
-    dir.position.set(-8, 11, -4);
+    const dir = new THREE.DirectionalLight('#ffeacb', 2.35);
+    dir.position.set(-11, 15, -7);
     dir.castShadow = true;
     dir.shadow.mapSize.set(2048, 2048);
     const c = dir.shadow.camera;
-    c.left = -12; c.right = 12; c.top = 12; c.bottom = -12; c.near = 0.5; c.far = 40;
-    dir.shadow.bias = -0.0004;
-    dir.shadow.normalBias = 0.02;
-    dir.shadow.radius = 5;
+    c.left = -26; c.right = 26; c.top = 26; c.bottom = -26; c.near = 0.5; c.far = 90;
+    dir.shadow.bias = -0.0007;
+    dir.shadow.normalBias = 0.03;
+    dir.shadow.radius = 3;
     scene.add(dir);
     scene.add(dir.target);
     return dir;

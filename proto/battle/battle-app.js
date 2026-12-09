@@ -29,15 +29,33 @@ scene.environment = envTex;
 
 scene.add(buildGround());
 const sunLight = sun(scene);
-// a warm rake from the camera side: the key sits behind the Ayyubid line, so without this the
-// faces are lit only by sky and fill and read flat at close range
-const rake = new THREE.DirectionalLight('#ffd9b4', 0.32);
-rake.position.set(-10, 6, 12);
-scene.add(rake);
-const sc = sunLight.shadow.camera;
-sc.left = -26; sc.right = 26; sc.top = 26; sc.bottom = -26; sc.far = 90;
-sc.updateProjectionMatrix();
-sunLight.shadow.bias = -0.0009; sunLight.shadow.normalBias = 0.05;
+// the sun's shadow camera follows what the camera is looking at, so the shadows stay sharp
+// where the fight is instead of being pinned to the middle of the map
+const sunTarget = new THREE.Vector3(0, 0, 0);
+const SUN_OFFSET = new THREE.Vector3(-11, 15, -7);
+
+// contact darkening: a soft dark patch where a body meets the ground. A shadow map alone
+// leaves a man looking pasted on, because the darkest part of the contact is under his feet.
+const contactTex = (() => {
+    const c = document.createElement('canvas'); c.width = c.height = 64;
+    const g = c.getContext('2d');
+    const rad = g.createRadialGradient(32, 32, 2, 32, 32, 32);
+    rad.addColorStop(0, 'rgba(40,30,18,0.85)');
+    rad.addColorStop(0.45, 'rgba(45,34,20,0.42)');
+    rad.addColorStop(1, 'rgba(50,38,22,0)');
+    g.fillStyle = rad; g.fillRect(0, 0, 64, 64);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+})();
+const contactMat = new THREE.MeshBasicMaterial({ map: contactTex, transparent: true, depthWrite: false, opacity: 0.62 });
+const contactGeo = new THREE.PlaneGeometry(1, 1);
+function contactPatch(w, h, opacity) {
+    const m = new THREE.Mesh(contactGeo, opacity === undefined ? contactMat : contactMat.clone());
+    if (opacity !== undefined) m.material.opacity = opacity;
+    m.rotation.x = -Math.PI / 2;
+    m.scale.set(w, h, 1);
+    m.renderOrder = 2;
+    return m;
+}
 
 // the citadel sits behind Saladin's line, so the field has a horizon to fight in front of
 if (q.get('citadel') !== '0') {
@@ -47,6 +65,9 @@ if (q.get('citadel') !== '0') {
     c.position.set(0, groundHeight(0, -36), -36);
     c.rotation.y = 0.26;
     scene.add(c);
+    const base = contactPatch(46, 34, 0.34);
+    base.position.set(0, groundHeight(0, -36) + 0.02, -36);
+    scene.add(base);
 }
 
 const camera = new THREE.PerspectiveCamera(46, innerWidth / innerHeight, 0.1, 400);
@@ -138,6 +159,9 @@ function spawn(kind, side, x, z) {
     mesh.position.set(x, groundHeight(x, z) + 0.02, z);
     mesh.rotation.y = side === 'ayyubid' ? Math.PI : 0;
     scene.add(mesh);
+    const cp = contactPatch(mounted ? 1.7 : 1.05, mounted ? 2.2 : 1.05, mounted ? 0.55 : 0.62);
+    cp.position.set(x, groundHeight(x, z) + 0.015, z);
+    scene.add(cp);
     const role = roleOf(kind), T = TYPES[role];
     const u = {
         mesh, kind, side, mounted, role, hp: T.hp, maxHp: T.hp,
@@ -148,6 +172,7 @@ function spawn(kind, side, x, z) {
         swing: 0, style: mesh.userData.style || 'chop',
         reach: T.reach,
         coolBase: T.cool,
+        contact: cp,
         lat: (Math.random() - 0.5) * 0.55, pair: null
     };
     units.push(u);
@@ -190,7 +215,7 @@ function alignWeapons() {
 const hero = () => 'ayyubid-horsearcher';
 function build() {
     if (window.__sound) setTimeout(() => window.__sound.horn(0.7), 400);
-    for (const u of units) scene.remove(u.mesh);
+    for (const u of units) { scene.remove(u.mesh); if (u.contact) scene.remove(u.contact); }
     for (const ar of arrows) scene.remove(ar.mesh);
     for (const s of stuck) scene.remove(s.mesh);
     for (const d of droppedWeapons) scene.remove(d.mesh);
@@ -788,6 +813,15 @@ function frame() {
     if (paused) acc = 0;
     else while (acc > 0.033) { step(0.033); acc -= 0.033; }
     placeCamera(dt);
+    // the sun follows the point the camera is looking at, and every contact patch is pinned to
+    // the ground under its man, including after he has fallen
+    sunTarget.set(cam.tx, 0, cam.tz);
+    sunLight.target.position.copy(sunTarget);
+    sunLight.position.copy(sunTarget).add(SUN_OFFSET);
+    for (const u of units) {
+        if (!u.contact) continue;
+        u.contact.position.set(u.mesh.position.x, groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.015, u.mesh.position.z);
+    }
     renderer.render(scene, camera);
 }
 frame();
