@@ -4,6 +4,18 @@
 <h2 class="sec">Write to us</h2>
 <p>Email <a href="mailto:contact@boxgames.online">contact@boxgames.online</a>. It is the only channel, and it reaches the same inbox for everything below. Write in English, Arabic or French; all three are read.</p>
 <p>A reply is not instant. Most messages are answered within a few days, and a game that has to come down comes down faster than that.</p>
+<h2 class="sec">Or write from here</h2>
+<p>If you would rather not open your own mail app, fill this in and it goes to the same inbox. Your address is used only to reply to you.</p>
+<form class="bgf" id="bg-contact" novalidate>
+  <div class="bgf-row"><label for="bgf-name">Your name</label><input id="bgf-name" name="name" type="text" maxlength="100" autocomplete="name" required></div>
+  <div class="bgf-row"><label for="bgf-email">Your email</label><input id="bgf-email" name="email" type="email" maxlength="254" autocomplete="email" required></div>
+  <div class="bgf-row"><label for="bgf-message">Your message</label><textarea id="bgf-message" name="message" rows="7" maxlength="5000" required></textarea></div>
+  <div class="bgf-hp" aria-hidden="true"><label for="bgf-web">Website</label><input id="bgf-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+  <button class="bgf-send" type="submit">Send message</button>
+  <p class="bgf-status" id="bgf-status" role="status" aria-live="polite"></p>
+</form>
+<p class="bgf-fallback">If the form does not work, write to <a href="mailto:contact@boxgames.online">contact@boxgames.online</a> instead. Nothing is lost that way.</p>
+
 
 <h2 class="sec">If you own a game and want it off the site</h2>
 <p>Every game here is embedded from its provider, GamePix or GameMonetize, and runs inside a frame on the provider's servers. Nothing is copied, rehosted or modified. If you hold the rights to a game and you want it removed, write with the game's name and the page address, and it comes off the site. No argument and no paperwork needed beyond knowing which game you mean.</p>
@@ -25,3 +37,47 @@
 
 <h2 class="sec">Who you are writing to</h2>
 <p>Box Games is an independent site, not a company with a support department. The person reading the inbox is the person who builds the pages, so a clear message with the page address in it gets a real answer faster than a long one without.</p>
+<style>
+.bgf{margin:18px 0 8px;max-width:640px}
+.bgf-row{margin:0 0 14px}
+.bgf label{display:block;font-weight:600;margin:0 0 6px}
+.bgf input,.bgf textarea{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(128,128,128,.45);border-radius:8px;background:transparent;color:inherit;font:inherit}
+.bgf textarea{resize:vertical}
+.bgf input:focus,.bgf textarea:focus{outline:2px solid currentColor;outline-offset:1px}
+.bgf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.bgf-send{margin-top:4px;padding:11px 20px;border:0;border-radius:8px;background:#e8b64c;color:#1b1b1b;font:inherit;font-weight:700;cursor:pointer}
+.bgf-send[disabled]{opacity:.6;cursor:default}
+.bgf-status{margin:12px 0 0;font-weight:600;min-height:1.2em}
+.bgf-status.err{color:#e2694f}
+.bgf-fallback{margin:10px 0 0;font-size:.95em;opacity:.85}
+</style>
+<script>window.BGF_TEXT={"lang": "en", "name": "Write your name.", "email": "That email address does not look right.", "short": "Write a little more, at least a sentence.", "sending": "Sending...", "sent": "Thank you, your message has been sent. A reply comes to the address you gave.", "rate": "That is a lot of messages from here in a short time. Try again later, or write to contact@boxgames.online.", "fail": "The message did not send. Write to contact@boxgames.online instead, and it will reach the same inbox."};</script>
+<script>
+(function(){
+  var f=document.getElementById('bg-contact');
+  if(!f) return;
+  var s=document.getElementById('bgf-status');
+  var b=f.querySelector('.bgf-send');
+  var L=window.BGF_TEXT;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    s.className='bgf-status'; s.textContent='';
+    var name=f.elements['name'].value.trim(), email=f.elements['email'].value.trim(), message=f.elements['message'].value.trim();
+    if(!name){s.className='bgf-status err';s.textContent=L.name;return;}
+    if(!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(email)){s.className='bgf-status err';s.textContent=L.email;return;}
+    if(message.length<10){s.className='bgf-status err';s.textContent=L.short;return;}
+    b.disabled=true; s.textContent=L.sending;
+    fetch('/api/contact',{method:'POST',headers:{'content-type':'application/json'},
+      body:JSON.stringify({name:name,email:email,message:message,website:f.elements['website'].value,lang:L.lang,page:location.pathname})})
+    .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
+    .then(function(x){
+      b.disabled=false;
+      if(x.ok&&x.j.ok){f.reset();s.className='bgf-status';s.textContent=L.sent;return;}
+      var c=x.j&&x.j.error;
+      s.className='bgf-status err';
+      s.textContent=(c==='rate_ip'||c==='rate_address')?L.rate:L.fail;
+    })
+    .catch(function(){b.disabled=false;s.className='bgf-status err';s.textContent=L.fail;});
+  });
+})();
+</script>
