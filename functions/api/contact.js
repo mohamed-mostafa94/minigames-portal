@@ -13,7 +13,9 @@
 //
 // Failure is always visible to the sender: the page shows the address to write to instead.
 
-const CONTACT_TO = 'almostafa20151@gmail.com';
+// The inbox the form writes to. Env CONTACT_TO overrides it, which is how the delivery test
+// runs against a second address without editing code; production leaves it unset.
+const DEFAULT_CONTACT_TO = 'almostafa20151@gmail.com';
 const CONTACT_FROM = 'contact@boxgames.online';
 const ACCOUNT_ID = 'fe283904279170c4406de508cc52767f';
 
@@ -117,7 +119,7 @@ export const onRequestPost = async ({ request, env }) => {
         'content-type': 'application/json'
       },
       body: JSON.stringify({
-        to: CONTACT_TO,
+        to: env.CONTACT_TO || DEFAULT_CONTACT_TO,
         from: { address: CONTACT_FROM, name: 'Box Games contact form' },
         reply_to: email,
         subject: 'Box Games contact form: ' + name.slice(0, 60),
