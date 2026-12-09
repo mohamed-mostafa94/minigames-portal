@@ -150,7 +150,7 @@ SPECS = {
         category=("Two Player", "لاعبان", "Deux joueurs"),
         # the two-player section is unpublished until it holds eight games, so the crumb goes
         # to the list that actually holds this game rather than to a section that 301s away
-        crumb_label=("All games", "كل الألعاب", "Tous les jeux"),
+        crumb_label=("Games", "الألعاب", "Jeux"),
         crumb_href="../../games/",
         embed="https://play.gamepix.com/knockback-knights/embed?sid=99N79",
         w=1280, h=720,

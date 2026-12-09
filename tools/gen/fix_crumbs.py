@@ -38,7 +38,7 @@ for slug, spec in SPECS.items():
             items = node.get("itemListElement") or []
             if len(items) < 2:
                 continue
-            want_name = spec["category"][i]
+            want_name = spec.get("crumb_label", spec["category"])[i]
             want_item = "https://boxgames.online" + href.replace("../../", "/")
             if items[1].get("name") != want_name or items[1].get("item") != want_item:
                 items[1]["name"] = want_name
