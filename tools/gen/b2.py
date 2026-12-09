@@ -34,6 +34,11 @@ KB = _kb_slugs()
 # cannot drive them. It has its own page in three languages and a chip in the nav on every page.
 PC_SLUG = "computer-games"
 PC_LABEL = {"en": "Computer games", "ar": "ألعاب كمبيوتر", "fr": "Jeux sur ordinateur"}
+# The PC list is a tag over the same catalogue, not a shelf of its own, so its chip says so
+# and carries no number: a chip row of section counts must never read as an addition.
+PC_TAG_LABEL = {"en": "Computer games (tag)",
+                "ar": "\u0623\u0644\u0639\u0627\u0628 \u0643\u0645\u0628\u064a\u0648\u062a\u0631 (\u0648\u0633\u0645)",
+                "fr": "Jeux sur ordinateur (\u00e9tiquette)"}
 
 
 def pc_href(lang):
@@ -551,12 +556,13 @@ def head_common(lang, kind, slug=None):
 
 def chips(lang, active):
     t = T[lang]
-    order_ = [("all", t["all"], COUNTS["all"], "/games/" if lang == "en" else "/%s/games/" % lang)]
+    order_ = [("all", t["all"], None, "/games/" if lang == "en" else "/%s/games/" % lang)]
     for k in SHOWN:
         order_.append((k, LABEL[k][lang], COUNTS[k], "/category/%s/" % k if lang == "en" else "/%s/category/%s/" % (lang, k)))
-    order_.append(("pc", PC_LABEL[lang], len(PC_GAMES), pc_href(lang)))
+    order_.append(("pc", PC_TAG_LABEL[lang], None, pc_href(lang)))
     return '<div class="b2-chipwrap"><div class="b2-chips">%s</div></div>' % "".join(
-        '<a class="b2-ch%s" href="%s"><span>%s</span><b>%d</b></a>' % (" on" if k == active else "", h, nm, n)
+        '<a class="b2-ch%s" href="%s"><span>%s</span>%s</a>' % (" on" if k == active else "", h, nm,
+                                                               "" if n is None else "<b>%d</b>" % n)
         for k, nm, n, h in order_)
 
 
