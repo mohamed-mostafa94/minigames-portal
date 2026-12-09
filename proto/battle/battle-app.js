@@ -757,7 +757,7 @@ canvas.addEventListener('pointermove', e => {
     if (pointers.size >= 2) {
         const [a, b] = [...pointers.values()];
         const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-        if (pinch0) cam.dist = Math.max(5, Math.min(44, cam.dist * (pinch0 / d)));
+        if (pinch0) { cam.dist = Math.max(5, Math.min(44, cam.dist * (pinch0 / d))); cam.manual = true; }
         pinch0 = d;
         return;
     }
@@ -777,8 +777,28 @@ canvas.addEventListener('pointercancel', up);
 canvas.addEventListener('wheel', e => {
     e.preventDefault();
     cam.dist = Math.max(5, Math.min(44, cam.dist * (1 + Math.sign(e.deltaY) * 0.08)));
+    cam.manual = true;
 }, { passive: false });
 canvas.addEventListener('click', () => { if (over) build(); });
+
+// the citadel's footprint in world space, used by the camera fit
+const CIT_VIEW = { x: 0, z: -36, r: 17 };
+function fitField() {
+    let minX = CIT_VIEW.x - CIT_VIEW.r, maxX = CIT_VIEW.x + CIT_VIEW.r;
+    let minZ = CIT_VIEW.z - CIT_VIEW.r, maxZ = CIT_VIEW.z + CIT_VIEW.r;
+    for (const u of units) {
+        if (u.dead) continue;
+        const p = u.mesh.position;
+        minX = Math.min(minX, p.x - 0.7); maxX = Math.max(maxX, p.x + 0.7);
+        minZ = Math.min(minZ, p.z - 0.7); maxZ = Math.max(maxZ, p.z + 0.7);
+    }
+    const cx = (minX + maxX) / 2, cz = (minZ + maxZ) / 2;
+    const r = Math.max(6, 0.5 * Math.hypot(maxX - minX, maxZ - minZ));
+    const vFov = camera.fov * Math.PI / 180;
+    const hFov = 2 * Math.atan(Math.tan(vFov / 2) * camera.aspect);
+    const d = r / Math.sin(Math.min(vFov, hFov) / 2) * 1.08;
+    return { cx, cz, d: Math.min(110, Math.max(10, d)) };
+}
 
 function placeCamera(dt) {
     // keep the fight in frame: aim at the middle of the living
@@ -788,16 +808,14 @@ function placeCamera(dt) {
         // rather than averaging two armies that are still apart
         // frame the fight itself: when men are engaged, follow their centre; only fall back to
         // the middle of everything while the two lines are still apart
-        // hold the whole field rather than chasing the men who are trading blows: a wide camera
-        // that follows the scrum loses the line it is meant to show
-        const src = live;
-        let x = 0, z = 0;
-        for (const u of src) { x += u.mesh.position.x; z += u.mesh.position.z; }
-        x /= src.length; z /= src.length;
-        // bias the aim toward the citadel, so the castle the player is fighting for stays in the
-        // top of the frame instead of being cropped off the edge
-        cam.tx += (x - cam.tx) * Math.min(1, dt * 4);
-        cam.tz += ((z - 5) - cam.tz) * Math.min(1, dt * 4);
+        // fit the whole field AND the citadel inside the frame: take the bounds of every living
+        // man plus the castle, aim at the middle of that, and set the distance from the radius it
+        // subtends at the narrower of the two field-of-view angles. Holding the scrum instead is
+        // what lost the line and cropped the castle.
+        const f = fitField();
+        cam.tx += (f.cx - cam.tx) * Math.min(1, dt * 4);
+        cam.tz += (f.cz - cam.tz) * Math.min(1, dt * 4);
+        if (!cam.manual) cam.dist += (f.d - cam.dist) * Math.min(1, dt * 3);
         cam.zoom = 1;
     }
     const cy = Math.cos(cam.pitch), sy = Math.sin(cam.pitch);
