@@ -56,6 +56,7 @@ const RANGE = 1.5, FOOT = 1.35, MOUNTED = 2.15, ARCH = 13;
 // experiment settings, so the arrival variants run on one build instead of three edited builds
 const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1, dmgMul: { ayyubid: 1, crusader: 1 } };
 const units = [];
+const droppedWeapons = [];
 let over = null;
 
 // arrows in flight, and the counters the combat pass is judged on
@@ -85,7 +86,10 @@ function spawn(kind, side, x, z) {
         mesh, kind, side, mounted, hp: mounted ? 130 : 100, maxHp: mounted ? 130 : 100,
         speed: SET.speed === 'uniform' ? 1.6 : (SET.speed === 'foot' ? FOOT : (mounted ? MOUNTED : FOOT)), cool: Math.random() * 0.6, dead: false, fall: 0,
         dmg: (mounted ? 16 : 10) * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid),
-        swing: 0, style: mesh.userData.style || 'chop'
+        swing: 0, style: mesh.userData.style || 'chop',
+        reach: kind.includes('spear') || kind.includes('mounted') ? 1.85 : 1.15,
+        coolBase: kind.includes('spear') ? 0.95 : 0.65,
+        lat: (Math.random() - 0.5) * 0.55, pair: null
     };
     units.push(u);
     return u;
@@ -94,7 +98,7 @@ function spawn(kind, side, x, z) {
 function army(side, list, z, dir) {
     const n = list.length;
     list.forEach((kind, i) => {
-        const x = (i - (n - 1) / 2) * 2.1;
+        const x = (i - (n - 1) / 2) * 2.1 + (Math.random() - 0.5) * 1.1;
         spawn(kind, side, x + (Math.random() - 0.5) * 0.4, z + (Math.random() - 0.5) * 0.9);
     });
 }
@@ -105,6 +109,8 @@ function build() {
     for (const u of units) scene.remove(u.mesh);
     for (const ar of arrows) scene.remove(ar.mesh);
     for (const s of stuck) scene.remove(s.mesh);
+    for (const d of droppedWeapons) scene.remove(d.mesh);
+    droppedWeapons.length = 0;
     arrows.length = 0; stuck.length = 0;
     units.length = 0; over = null; elapsed = 0; banner.className = '';
     combat.byKind = {}; combat.shotsByKind = {}; combat.melee = { ayyubid: 0, crusader: 0 }; combat.diedMidSwing = 0; combat.diedSwingMax = 0;
@@ -127,7 +133,7 @@ function build() {
     for (const u of units) {
         if (u.kind === 'crusader-mounted' && cb < 2) {
             u.bow = true; cb++;
-            const bw = bow(); bw.position.set(0.2, 1.86, 0.52); bw.rotation.set(0.1, 1.35, 0);
+            const bw = bow(); bw.position.set(-0.18, 1.52, -0.34); bw.rotation.set(0.25, 0.4, 1.0);
             u.mesh.add(bw);
         }
     }
@@ -160,6 +166,36 @@ function counts() {
 
 // ---------------------------------------------------------------- simulation
 const tmp = new THREE.Vector3();
+// who this man fights: assigned once, kept while both are alive, and re-paired only when the
+// opponent dies. With nobody unengaged within reach of him he holds his ground rather than
+// sprinting across the field, which is what turns the end of a battle into a knot.
+function targetFor(u) {
+    if (u.pair && !u.pair.dead) return u.pair;
+    u.pair = null;
+    let best = null, bd = 1e9, fallback = null, fd = 1e9;
+    for (const v of units) {
+        if (v.dead || v.side === u.side) continue;
+        const d = u.mesh.position.distanceToSquared(v.mesh.position);
+        if (d < fd) { fd = d; fallback = v; }
+        let taken = false;
+        for (const o of units) if (o !== u && !o.dead && o.pair === v) { taken = true; break; }
+        if (!taken && d < bd) { bd = d; best = v; }
+    }
+    // pairing has to be mutual, or a man chases an opponent who is chasing someone else and
+    // the two of them never close
+    if (best) {
+        u.pair = best;
+        if (!best.pair || best.pair.dead) best.pair = u;
+        return best;
+    }
+    if (fallback && fd < 20) {
+        u.pair = fallback;
+        if (!fallback.pair || fallback.pair.dead) fallback.pair = u;
+        return fallback;
+    }
+    return null;
+}
+
 function nearest(u) {
     let best = null, bd = 1e9;
     for (const v of units) {
@@ -247,6 +283,30 @@ function stillWeapon(u) {
     const arm = u.mesh.userData.arm, wp = u.mesh.userData.wp;
     if (arm) { arm.rotation.x = u.mesh.userData.armRest || 0; arm.rotation.z = 0; }
     if (wp) { const r = u.mesh.userData.wpRest; wp.rotation.x = r.rx; wp.rotation.z = 0; wp.position.z = r.pz; }
+    dropWeapon(u);
+}
+
+// a dead man lets go: the weapon leaves the hand and lies on the sand beside him, so a fallen
+// body never leaves a spear hanging at standing hand height where its owner used to be
+const _up = new THREE.Vector3(1, 0, 0);
+function dropWeapon(u) {
+    const wp = u.mesh.userData.wp;
+    if (!wp || wp.userData.droppedWeapon) return;
+    const w = new THREE.Vector3();
+    wp.getWorldPosition(w);
+    const gh = groundHeight(w.x, w.z);
+    scene.attach(wp);
+    wp.userData.droppedWeapon = true;
+    // splayed away from the body and dead flat, so a dropped weapon never reads as another
+    // stuck arrow standing in the sand
+    const ang = Math.random() * Math.PI * 2, out = 0.55 + Math.random() * 0.5;
+    const dx = w.x + Math.cos(ang) * out, dz = w.z + Math.sin(ang) * out;
+    wp.position.set(dx, groundHeight(dx, dz) + 0.045, dz);
+    const yaw = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), Math.random() * Math.PI * 2);
+    const tilt = new THREE.Quaternion().setFromAxisAngle(_up, Math.PI / 2 + (Math.random() - 0.5) * 0.07);
+    wp.quaternion.copy(yaw).multiply(tilt);
+    droppedWeapons.push({ mesh: wp, ttl: 12 });
+    u.mesh.userData.wp = null;
 }
 
 function step(dt) {
@@ -278,13 +338,13 @@ function step(dt) {
             }
             continue;
         }
-        const t = nearest(u);
+        const t = targetFor(u);
         if (!t) continue;
         tmp.copy(t.mesh.position).sub(u.mesh.position);
         const d = tmp.length();
         tmp.y = 0; tmp.normalize();
-        const hold = (u.bow && meleeLeft[u.side] > 0) ? ARCH : RANGE;
-        if (d > hold) {
+        const hold = (u.bow && meleeLeft[u.side] > 0) ? ARCH : u.reach;
+        if (d > hold + 0.05) {
             const stepLen = u.speed * dt;
             const px = u.mesh.position.x, pz = u.mesh.position.z;
             u.mesh.position.addScaledVector(tmp, Math.min(stepLen, d - hold));
@@ -313,7 +373,7 @@ function step(dt) {
         } else {
             u.cool -= dt;
             if (u.cool <= 0) {
-                u.cool = 0.75 + Math.random() * 0.35;
+                u.cool = (u.coolBase || 0.8) + Math.random() * 0.25;
                 const dd = Math.hypot(u.mesh.position.x - cam.tx, u.mesh.position.z - cam.tz);
                 if (dd < 26) snd.play('clash', snd.falloff(dd) * 0.5, 0.95 + Math.random() * 0.1);
                 const dmg = u.dmg * (0.75 + Math.random() * 0.5);
@@ -328,11 +388,12 @@ function step(dt) {
         const wp = u.mesh.userData.wp;
         const arm = u.mesh.userData.arm;
         if (arm && u.swing > 0) {
-            u.swing = Math.min(1, u.swing + dt / 0.30);
-            const ka = Math.sin(u.swing * Math.PI);
+            u.swing = Math.min(1, u.swing + dt / (u.style === 'thrust' ? 0.38 : 0.30));
+            const ka = Math.min(1, Math.sin(u.swing * Math.PI) * 1.35);
             const rest = u.mesh.userData.armRest || 0;
-            arm.rotation.x = rest + (u.style === 'thrust' ? -0.30 : -0.95) * ka;
-            arm.rotation.z = (u.style === 'thrust' ? 0.16 : -0.18) * ka;
+            arm.rotation.x = rest + (u.style === 'thrust' ? -0.85 : -0.95) * ka;
+            arm.rotation.z = (u.style === 'thrust' ? 0.26 : -0.18) * ka;
+            arm.rotation.y = (u.style === 'thrust' ? -0.22 : 0) * ka;
             if (u.swing >= 1) { u.swing = 0; arm.rotation.x = rest; arm.rotation.z = 0; }
         } else if (wp && u.swing > 0) {
             u.swing = Math.min(1, u.swing + dt / 0.30);
@@ -409,6 +470,10 @@ function step(dt) {
     for (let i = stuck.length - 1; i >= 0; i--) {
         stuck[i].ttl -= dt;
         if (stuck[i].ttl <= 0) { scene.remove(stuck[i].mesh); stuck.splice(i, 1); }
+    }
+    for (let i = droppedWeapons.length - 1; i >= 0; i--) {
+        droppedWeapons[i].ttl -= dt;
+        if (droppedWeapons[i].ttl <= 0) { scene.remove(droppedWeapons[i].mesh); droppedWeapons.splice(i, 1); }
     }
     hud.innerHTML = counts();
     const a = alive('ayyubid'), c = alive('crusader');
@@ -533,6 +598,139 @@ window.__battle = {
     cam: (yaw, pitch, dist) => { cam.yaw = yaw; cam.pitch = pitch; cam.dist = dist; placeCamera(1); },
     rebuild: () => build(),
     pose: (i, k) => { const u = units[i]; if (!u) return null; u.swing = k; step(0.0001); return u.kind + ' ' + u.style; },
+    sunk: () => {
+        const v = new THREE.Vector3();
+        const out = [];
+        for (const u of units) {
+            if (!u.dead) continue;
+            const gh = groundHeight(u.mesh.position.x, u.mesh.position.z);
+            const wp = u.mesh.userData.wp;
+            let wy = null;
+            if (wp) { wp.getWorldPosition(v); wy = +v.y.toFixed(2); }
+            out.push([u.kind.slice(0, 10), +u.mesh.position.y.toFixed(2), +gh.toFixed(2), wy]);
+        }
+        return out;
+    },
+    orphans: () => {
+        const wps = [];
+        scene.traverse(o => { if (o.userData && o.userData.wp) wps.push(o.userData.wp); });
+        const v = new THREE.Vector3();
+        const far = [];
+        let attached = 0;
+        for (const w of wps) {
+            w.getWorldPosition(v);
+            let near = 1e9;
+            for (const u of units) {
+                const d = Math.hypot(v.x - u.mesh.position.x, v.z - u.mesh.position.z);
+                if (d < near) near = d;
+            }
+            const owned = units.some(u => w.parent === u.mesh || w.parent === u.mesh.userData.arm);
+            if (owned) attached++;
+            else far.push({ p: [+v.x.toFixed(1), +v.y.toFixed(2), +v.z.toFixed(1)], near: +near.toFixed(2), kind: (w.parent && w.parent.parent && w.parent.parent.userData && w.parent.parent.userData.kind) || '?' });
+        }
+        return { wpCount: wps.length, units: units.length, attached, orphans: far };
+    },
+    wpaudit: () => {
+        const v = new THREE.Vector3();
+        let dropped = 0;
+        scene.traverse(o => { if (o.userData && o.userData.droppedWeapon) dropped++; });
+        return { dropped, rows: units.map(u => {
+            const wp = u.mesh.userData.wp;
+            let d = null, wy = null;
+            if (wp) { wp.getWorldPosition(v); d = +Math.hypot(v.x - u.mesh.position.x, v.z - u.mesh.position.z).toFixed(2); wy = +v.y.toFixed(2); }
+            return { k: u.kind, dead: !!u.dead, wp: !!wp, d, wy };
+        }) };
+    },
+    diagStuck: (v) => { for (const s of stuck) s.mesh.visible = v; return stuck.length; },
+    pairFocus: (dist) => {
+        let best = -1, bd = 1e9, bt = null;
+        for (let i = 0; i < units.length; i++) {
+            const u = units[i];
+            if (u.dead || !u.mesh.userData.wp) continue;
+            const t = nearest(u);
+            if (!t || t.dead) continue;
+            const d = u.mesh.position.distanceTo(t.mesh.position);
+            if (d < 2.2 && d < bd) { bd = d; best = i; bt = t; }
+        }
+        if (best < 0) return null;
+        const u = units[best];
+        cam.freeze = true;
+        cam.tx = (u.mesh.position.x + bt.mesh.position.x) / 2;
+        cam.tz = (u.mesh.position.z + bt.mesh.position.z) / 2;
+        cam.ty = 1.3; cam.dist = dist || 7; cam.yaw = 0; cam.pitch = 0.34;
+        placeCamera(1);
+        return { i: best, mine: u.kind, theirs: bt.kind, d: +bd.toFixed(2) };
+    },
+    swingAt: (i, k) => {
+        const u = units[i];
+        if (!u) return null;
+        const arm = u.mesh.userData.arm, wp = u.mesh.userData.wp, rest = u.mesh.userData.armRest || 0;
+        const ka = Math.min(1, Math.sin(k * Math.PI) * 1.35);
+        if (arm) {
+            arm.rotation.x = rest + (u.style === 'thrust' ? -0.85 : -0.95) * ka;
+            arm.rotation.z = (u.style === 'thrust' ? 0.26 : -0.18) * ka;
+            arm.rotation.y = (u.style === 'thrust' ? -0.22 : 0) * ka;
+        } else if (wp) {
+            const r = u.mesh.userData.wpRest;
+            if (u.style === 'thrust') { wp.rotation.x = r.rx - 1.50 * ka; wp.position.z = r.pz + 0.34 * ka; }
+            else { wp.rotation.x = r.rx - 0.85 * ka; wp.rotation.z = -0.10 * ka; }
+        }
+        return u.kind + ' ' + u.style + ' k=' + k + ' ka=' + ka.toFixed(2) + ' armx=' + (arm ? arm.rotation.x.toFixed(2) : 'none');
+    },
+    unitKinds: () => units.map((u, i) => ({ i, k: u.kind, dead: !!u.dead })),
+    tipTravel: (i) => {
+        const u = units[i];
+        if (!u) return null;
+        const wp = u.mesh.userData.wp;
+        if (!wp) return null;
+        const b = new THREE.Box3();
+        const pts = {};
+        for (const k of [0.05, 0.5, 0.95]) {
+            window.__battle.swingAt(i, k);
+            u.mesh.updateMatrixWorld(true);
+            b.setFromObject(wp);
+            pts[k] = [+b.min.x.toFixed(2), +b.min.y.toFixed(2), +b.min.z.toFixed(2), +b.max.x.toFixed(2), +b.max.y.toFixed(2), +b.max.z.toFixed(2)];
+        }
+        const d = Math.hypot(pts[0.5][3] - pts[0.05][3], pts[0.5][5] - pts[0.05][5]);
+        return { kind: u.kind, style: u.style, box: pts, tipMoveXZ: +d.toFixed(3) };
+    },
+    pick: () => {
+        let best = -1, bd = 1e9;
+        for (let i = 0; i < units.length; i++) {
+            const u = units[i];
+            if (u.dead || !u.mesh.userData.wp) continue;
+            const t = nearest(u);
+            if (!t || t.dead) continue;
+            const d = u.mesh.position.distanceTo(t.mesh.position);
+            if (d < 2.2 && d < bd) { bd = d; best = i; }
+        }
+        return best;
+    },
+    focus: (i, dist) => {
+        const u = units[i];
+        if (!u) return null;
+        cam.freeze = true;
+        cam.tx = u.mesh.position.x; cam.tz = u.mesh.position.z;
+        cam.dist = dist || 9;
+        placeCamera(1);
+        return u.kind;
+    },
+    unfreeze: () => { cam.freeze = false; },
+    pairs: () => {
+        const live = units.filter(u => !u.dead);
+        const paired = live.filter(u => u.pair && !u.pair.dead).length;
+        let nn = 0, n = 0;
+        for (const u of live) {
+            let bd = 1e9;
+            for (const v of live) if (v !== u) bd = Math.min(bd, u.mesh.position.distanceTo(v.mesh.position));
+            if (bd < 1e8) { nn += bd; n++; }
+        }
+        const dd = [];
+        for (const u of live) if (u.pair && !u.pair.dead) dd.push(u.mesh.position.distanceTo(u.pair.mesh.position));
+        const engaged = live.filter(u => u.pair && !u.pair.dead && u.mesh.position.distanceTo(u.pair.mesh.position) <= u.reach + 0.15).length;
+        const near = live.filter(u => u.pair && !u.pair.dead && u.mesh.position.distanceTo(u.pair.mesh.position) <= 2.6).length;
+        return { live: live.length, paired, engaged, near, meanNeighbour: +(nn / Math.max(1, n)).toFixed(2), meanPairDist: +(dd.reduce((a, b) => a + b, 0) / Math.max(1, dd.length)).toFixed(2) };
+    },
     weaponCheck: () => {
         const v = new THREE.Vector3(), c = new THREE.Vector3();
         const out = [];

@@ -336,3 +336,16 @@ tables for titles. Twice in one day two lanes reported "nothing touched the list
 reading a page that renders from it, and both times the list had in fact changed. So a
 report that a set is unchanged says which file was read and what its row count or hash
 was, not which page looked right.
+
+## A reference is not the thing it points at (second time today, 9 Dec)
+
+fix_tile_versions only moved a page's tile reference when the file it asked for was missing, so
+the framed tiles could sit on disk as v4 for hours while every page still pointed at the unframed
+v3. The generator was wired in and the site still showed the publishers' raw artwork. The same
+shape of mistake happened with the control-allowance list earlier the same day: a lane read the
+rendered page and reported that a set had not changed.
+
+The rule: when you report that something did or did not change, name the file that computes it and
+what its state is, not the page that renders it. A page is evidence of one page. The set lives in
+the allowance file, the batch files, the string tables, the version directory. If a reference
+points at an older version of a thing, the thing is not shipped, however finished it looks on disk.
