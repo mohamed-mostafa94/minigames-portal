@@ -348,9 +348,17 @@ window.__clip = (t, z0, d, e2, tyy, azz, follow) => {
 window.__orbit = (cx, cz, tyy, d, e2, azz) => {
     hud.style.display = 'none';
     const A2 = azz * Math.PI / 180, E2 = e2 * Math.PI / 180;
-    cam.position.set(cx + Math.sin(A2) * Math.cos(E2) * d, tyy + Math.sin(E2) * d, cz + Math.cos(A2) * Math.cos(E2) * d);
-    cam.lookAt(new THREE.Vector3(cx, tyy, cz));
-    renderer.render(scene, cam);
+    // hold the shot for a moment: a loader callback that finishes later re-renders the
+    // scene with its own camera and would otherwise wipe a single-frame orbit
+    const place = () => {
+        cam.position.set(cx + Math.sin(A2) * Math.cos(E2) * d, tyy + Math.sin(E2) * d, cz + Math.cos(A2) * Math.cos(E2) * d);
+        cam.lookAt(new THREE.Vector3(cx, tyy, cz));
+        renderer.render(scene, cam);
+    };
+    place();
+    let n = 0;
+    const hold = () => { place(); if (++n < 120) requestAnimationFrame(hold); };
+    requestAnimationFrame(hold);
     return 'orbit';
 };
 window.__report = () => (walker ? walker.report().join(' | ') : 'no walker');

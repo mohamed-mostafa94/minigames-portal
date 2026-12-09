@@ -37,7 +37,7 @@ sunLight.shadow.bias = -0.0009; sunLight.shadow.normalBias = 0.05;
 if (q.get('citadel') !== '0') {
     const c = citadelScene();
     c.position.set(0, 0, -44);
-    c.rotation.y = Math.PI;
+    c.rotation.y = 0;   // gate faces the field, not away from it
     scene.add(c);
 }
 
@@ -48,14 +48,15 @@ const RANGE = 1.5, FOOT = 1.35, MOUNTED = 2.15;
 const units = [];
 let over = null;
 
+let unitSeq = 0;
 function spawn(kind, side, x, z) {
-    const mesh = buildUnit(kind);
+    const mesh = buildUnit(kind, unitSeq++);
     const mounted = kind.includes('mounted') || kind.includes('horsearcher');
     mesh.position.set(x, groundHeight(x, z) + 0.02, z);
     mesh.rotation.y = side === 'ayyubid' ? Math.PI : 0;
     scene.add(mesh);
     const u = {
-        mesh, side, mounted, hp: mounted ? 130 : 100, maxHp: mounted ? 130 : 100,
+        mesh, kind, side, mounted, hp: mounted ? 130 : 100, maxHp: mounted ? 130 : 100,
         speed: mounted ? MOUNTED : FOOT, cool: Math.random() * 0.6, dead: false, fall: 0,
         dmg: mounted ? 16 : 10
     };
@@ -129,8 +130,24 @@ function step(dt) {
         tmp.y = 0; tmp.normalize();
         if (d > RANGE) {
             const stepLen = u.speed * dt;
+            const px = u.mesh.position.x, pz = u.mesh.position.z;
             u.mesh.position.addScaledVector(tmp, Math.min(stepLen, d - RANGE));
-            u.mesh.position.y = groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.02;
+            const moved = Math.hypot(u.mesh.position.x - px, u.mesh.position.z - pz);
+            u.phase = (u.phase || 0) + (moved / (u.mounted ? 1.55 : 0.98)) * Math.PI * 2;
+            const bob = Math.abs(Math.sin(u.phase)) * (u.mounted ? 0.028 : 0.022);
+            u.mesh.position.y = groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.02 + bob;
+            // the stride is driven by distance travelled, so the feet keep up with the ground
+            const legs = u.mesh.userData.legs;
+            if (legs) {
+                const a = Math.sin(u.phase) * 0.52;
+                if (legs.L) legs.L.rotation.x = a;
+                if (legs.R) legs.R.rotation.x = -a;
+            }
+            const hl = u.mesh.userData.hlegs;
+            if (hl && hl.length === 4) {
+                const off = [0, Math.PI, Math.PI * 0.5, Math.PI * 1.5];
+                hl.forEach((lg, i) => { lg.rotation.x = Math.sin(u.phase + off[i]) * 0.34; });
+            }
             const want = Math.atan2(tmp.x, tmp.z);
             let diff = ((want - u.mesh.rotation.y + Math.PI) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2) - Math.PI;
             u.mesh.rotation.y += diff * Math.min(1, dt * 6);
@@ -153,7 +170,7 @@ function step(dt) {
 }
 
 // ---------------------------------------------------------------- camera: one finger, one hand
-const cam = { yaw: 0, pitch: 0.55, dist: innerWidth < innerHeight ? 26 : 26, tx: 0, ty: 1.5, tz: 0 };
+const cam = { yaw: 0, pitch: 0.50, dist: innerWidth < innerHeight ? 21 : 23, tx: 0, ty: 1.5, tz: 0 };
 let pinch0 = 0, dragId = null, lx = 0, ly = 0;
 const canvas = renderer.domElement;
 
@@ -170,7 +187,7 @@ canvas.addEventListener('pointermove', e => {
     if (pointers.size >= 2) {
         const [a, b] = [...pointers.values()];
         const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-        if (pinch0) cam.dist = Math.max(8, Math.min(44, cam.dist * (pinch0 / d)));
+        if (pinch0) cam.dist = Math.max(5, Math.min(44, cam.dist * (pinch0 / d)));
         pinch0 = d;
         return;
     }
@@ -189,14 +206,14 @@ canvas.addEventListener('pointerup', up);
 canvas.addEventListener('pointercancel', up);
 canvas.addEventListener('wheel', e => {
     e.preventDefault();
-    cam.dist = Math.max(8, Math.min(44, cam.dist * (1 + Math.sign(e.deltaY) * 0.08)));
+    cam.dist = Math.max(5, Math.min(44, cam.dist * (1 + Math.sign(e.deltaY) * 0.08)));
 }, { passive: false });
 canvas.addEventListener('click', () => { if (over) build(); });
 
 function placeCamera(dt) {
     // keep the fight in frame: aim at the middle of the living
     const live = units.filter(u => !u.dead);
-    if (live.length) {
+    if (live.length && !cam.freeze) {
         let x = 0, z = 0;
         for (const u of live) { x += u.mesh.position.x; z += u.mesh.position.z; }
         x /= live.length; z /= live.length;
@@ -220,11 +237,13 @@ addEventListener('resize', () => {
 build();
 const clock = new THREE.Clock();
 let acc = 0;
+let paused = false;
 function frame() {
     requestAnimationFrame(frame);
     const dt = Math.min(0.05, clock.getDelta());
     acc += dt;
-    while (acc > 0.033) { step(0.033); acc -= 0.033; }
+    if (paused) acc = 0;
+    else while (acc > 0.033) { step(0.033); acc -= 0.033; }
     placeCamera(dt);
     renderer.render(scene, camera);
 }
@@ -235,5 +254,15 @@ window.__battle = {
     counts: () => ({ ayyubid: alive('ayyubid'), crusader: alive('crusader'), over }),
     step: n => { for (let i = 0; i < n; i++) step(0.033); return window.__battle.counts(); },
     cam: (yaw, pitch, dist) => { cam.yaw = yaw; cam.pitch = pitch; cam.dist = dist; placeCamera(1); },
-    rebuild: () => build()
+    rebuild: () => build(),
+    pause: v => { paused = v !== false; return paused; },
+    face: (i, d = 2.0, turn = 0, pitch = 0.10, hy = 1.60) => {
+        const u = units[i]; if (!u) return null;
+        const p = u.mesh.position;
+        paused = true; cam.freeze = true; cam.tx = p.x; cam.tz = p.z; cam.ty = p.y + hy;
+        u.mesh.rotation.y = 0;
+        cam.dist = d; cam.yaw = turn; cam.pitch = pitch;
+        placeCamera(1);
+        return { kind: u.kind, x: +p.x.toFixed(2), y: +p.y.toFixed(2), z: +p.z.toFixed(2), rot: +u.mesh.rotation.y.toFixed(2) };
+    }
 };

@@ -192,13 +192,14 @@ function drape({ rTop, rBot, h, y0, folds = 7, amp = 0.03, thetaStart = 0, theta
 
 
 // lofted surface: rings of (y, radiusX, radiusZ) joined into one smooth form
-function loft(rings, { seg = 28, mat, folds = 0, amp = 0, ao = 0.26 } = {}) {
+function loft(rings, { seg = 28, mat, folds = 0, amp = 0, ao = 0.26, arc = null } = {}) {
     const pos = [], idx = [], uv = [], col = [];
     const n = rings.length;
+    const a0 = arc ? arc[0] : 0, aLen = arc ? arc[1] : Math.PI * 2;
     for (let i = 0; i < n; i++) {
         const r = rings[i];
         for (let u = 0; u <= seg; u++) {
-            const a = (u / seg) * Math.PI * 2;
+            const a = a0 + (u / seg) * aLen;
             const f = folds ? 1 + Math.sin(a * folds) * amp * (r.flare || 1) : 1;
             pos.push(Math.cos(a) * r.rx * f, r.y, Math.sin(a) * r.rz * f);
             uv.push(u / seg, i / (n - 1));
@@ -246,64 +247,136 @@ function limbLoft(a, b, r1, r2, mat, { joint = 0.5, bulge = 1.12, seg = 16 } = {
 }
 
 // ---------------------------------------------------------------- human head
-// shaped skull, brow ridge, nose, jaw, ears, eye sockets
-export function head({ skin = M.skin, wrap = null, helm = null, beard = null, coif = false } = {}) {
+// Real facial structure: cranium, brow ridge, sunken eyes with sclera and iris, a nose
+// with bridge, tip and alar wings, cheekbones over hollow cheeks, lips, chin, ears and
+// a beard. Helms and coifs frame the face instead of covering it with a dark void.
+const SKIN_TONES = ['#ab7752', '#9d6a46', '#b8825c', '#8e5f3e'];
+const skinMats = SKIN_TONES.map(c => new THREE.MeshStandardMaterial({ color: c, roughness: 0.66 }));
+const faceShadow = new THREE.MeshStandardMaterial({ color: '#6b432c', roughness: 0.88 });
+const lipMat = new THREE.MeshStandardMaterial({ color: '#8a4a3a', roughness: 0.55 });
+const scleraMat = new THREE.MeshStandardMaterial({ color: '#b8a996', roughness: 0.34 });
+const irisMat = new THREE.MeshStandardMaterial({ color: '#241811', roughness: 0.22 });
+const hairMat = new THREE.MeshStandardMaterial({ color: '#241a12', roughness: 0.92 });
+const hairGrey = new THREE.MeshStandardMaterial({ color: '#6b625a', roughness: 0.92 });
+const slitMat = new THREE.MeshStandardMaterial({ color: '#120f0c', roughness: 0.95 });
+
+// open at the face: the arc runs from just left of the nose round the back to just right
+const FACE_GAP = 1.02;
+const AV_ARCS = [Math.PI * 0.5 + FACE_GAP, Math.PI * 2 - FACE_GAP * 2];
+
+export function head({ skin = null, tone = 0, wrap = null, helm = null, beard = true, coif = false, grey = false } = {}) {
     const g = new THREE.Group();
-    if (coif) {
-        // mail hood: open at the face, hanging as an aventail onto the shoulders
-        const hood = new THREE.SphereGeometry(1, 26, 18, Math.PI * 0.62, Math.PI * 1.76, 0, Math.PI * 0.62);
-        g.add(part(hood, M.mail, { scl: [0.118, 0.135, 0.126], pos: [0, 0.012, -0.004] }));
-        const av = [
-            { y: 0.02, rx: 0.118, rz: 0.126 },
-            { y: -0.06, rx: 0.128, rz: 0.132 },
-            { y: -0.14, rx: 0.148, rz: 0.146 },
-            { y: -0.20, rx: 0.185, rz: 0.17 },
-            { y: -0.235, rx: 0.215, rz: 0.19 }
-        ];
-        g.add(loft(av, { seg: 30, mat: M.mail, folds: 9, amp: 0.012, ao: 0.2 }));
-        // the face gap: a dark hollow so no mask-like face shows through
-        g.add(part(G.sphere, new THREE.MeshStandardMaterial({ color: '#2a2018', roughness: 0.9 }), { scl: [0.072, 0.088, 0.06], pos: [0, -0.005, 0.055] }));
-    }
-    const skinDark = new THREE.MeshStandardMaterial({ color: '#8a5f3f', roughness: 0.7 });
-    g.add(part(G.sphere, skin, { scl: [0.1, 0.122, 0.112], pos: [0, 0.02, 0] }));
-    g.add(part(G.sphere, skin, { scl: [0.082, 0.072, 0.088], pos: [0, -0.05, 0.014] }));
-    g.add(part(G.box, skin, { scl: [0.075, 0.03, 0.04], pos: [0, -0.088, 0.062] }));
-    // restraint: a shadowed socket under the brow, a small nose wedge, no eye whites, no mouth
-    g.add(part(G.box, skin, { scl: [0.116, 0.026, 0.045], pos: [0, 0.05, 0.074] }));                 // brow ridge
-    g.add(part(G.box, skinDark, { scl: [0.1, 0.022, 0.03], pos: [0, 0.03, 0.082], rot: [0.25, 0, 0] })); // shadow under the brow
+    const sk = skin || skinMats[tone % skinMats.length];
+    const bm = grey ? hairGrey : hairMat;
+
+    // cranium, midface, jaw
+    g.add(part(G.sphere, sk, { scl: [0.094, 0.113, 0.100], pos: [0, 0.030, -0.010] }));
+    g.add(part(G.sphere, sk, { scl: [0.083, 0.089, 0.081], pos: [0, -0.012, 0.016] }));
+    g.add(part(G.sphere, sk, { scl: [0.069, 0.060, 0.062], pos: [0, -0.060, 0.022] }));
+
+    // brow ridge, shadowed shelf beneath it
+    g.add(part(G.box, sk, { scl: [0.107, 0.019, 0.033], pos: [0, 0.046, 0.068], rot: [0.14, 0, 0] }));
+    g.add(part(G.box, faceShadow, { scl: [0.096, 0.022, 0.010], pos: [0, 0.027, 0.081] }));
+
     for (const sx of [-1, 1]) {
-        g.add(part(G.sphere, M.eye, { scl: [0.013, 0.009, 0.008], pos: [sx * 0.04, 0.016, 0.089] }));    // eye in shadow
-        g.add(part(G.sphere, skin, { scl: [0.02, 0.032, 0.02], pos: [sx * 0.098, 0.0, 0.006] }));        // ear
-        g.add(part(G.sphere, skin, { scl: [0.018, 0.02, 0.02], pos: [sx * 0.056, -0.03, 0.068] }));      // cheekbone
+        // eye: socket, sclera, iris
+        g.add(part(G.sphere, faceShadow, { scl: [0.026, 0.017, 0.012], pos: [sx * 0.037, 0.022, 0.077] }));
+        g.add(part(G.sphere, scleraMat, { scl: [0.0100, 0.0080, 0.0065], pos: [sx * 0.037, 0.020, 0.085] }));
+        g.add(part(G.sphere, irisMat, { scl: [0.0050, 0.0056, 0.0042], pos: [sx * 0.037, 0.020, 0.0895] }));
+        g.add(part(G.box, sk, { scl: [0.024, 0.007, 0.010], pos: [sx * 0.037, 0.0265, 0.084], rot: [0.22, 0, 0] }));
+        // cheekbone standing proud, hollow under it
+        g.add(part(G.sphere, sk, { scl: [0.026, 0.020, 0.024], pos: [sx * 0.051, -0.006, 0.057] }));
+        g.add(part(G.sphere, skinMats[(tone + 1) % 4].clone ? new THREE.MeshStandardMaterial({ color: '#94603d', roughness: 0.8 }) : faceShadow, { scl: [0.016, 0.020, 0.008], pos: [sx * 0.047, -0.034, 0.060] }));
+        // ear, tucked under the mail when a coif or helm covers it
+        if (!coif && !helm) g.add(part(G.sphere, sk, { scl: [0.013, 0.028, 0.021], pos: [sx * 0.093, 0.006, -0.004] }));
+        // brow hair
+        g.add(part(G.box, bm, { scl: [0.038, 0.010, 0.012], pos: [sx * 0.036, 0.056, 0.082], rot: [0.12, 0, sx * 0.12] }));
     }
-    g.add(part(new THREE.CylinderGeometry(0.006, 0.026, 0.062, 10), skin, { pos: [0, -0.016, 0.096], rot: [0.18, 0, 0] })); // nose wedge
+
+    // nose: bridge, tip, alar wings, nostrils
+    g.add(part(new THREE.CylinderGeometry(0.0075, 0.0145, 0.058, 10), sk, { pos: [0, -0.002, 0.085], rot: [0.12, 0, 0] }));
+    g.add(part(G.sphere, sk, { scl: [0.0135, 0.0115, 0.0125], pos: [0, -0.031, 0.092] }));
+    for (const sx of [-1, 1]) {
+        g.add(part(G.sphere, sk, { scl: [0.0095, 0.0080, 0.0090], pos: [sx * 0.0155, -0.032, 0.085] }));
+        g.add(part(G.sphere, slitMat, { scl: [0.0042, 0.0034, 0.0035], pos: [sx * 0.0105, -0.037, 0.090] }));
+    }
+
+    // mouth and chin
+    g.add(part(G.box, lipMat, { scl: [0.034, 0.007, 0.008], pos: [0, -0.053, 0.079] }));
+    g.add(part(G.sphere, sk, { scl: [0.027, 0.009, 0.010], pos: [0, -0.061, 0.077] }));
+    g.add(part(G.sphere, sk, { scl: [0.030, 0.024, 0.025], pos: [0, -0.085, 0.062] }));
+
     if (beard) {
-        g.add(part(G.sphere, beard, { scl: [0.078, 0.085, 0.072], pos: [0, -0.08, 0.026] }));
-        g.add(part(G.box, beard, { scl: [0.07, 0.026, 0.02], pos: [0, -0.05, 0.078] }));
+        g.add(part(G.sphere, bm, { scl: [0.077, 0.052, 0.050], pos: [0, -0.064, 0.020] }));      // jaw beard
+        g.add(part(G.sphere, bm, { scl: [0.045, 0.052, 0.040], pos: [0, -0.100, 0.042] }));      // chin beard
+        g.add(part(G.box, bm, { scl: [0.050, 0.013, 0.015], pos: [0, -0.045, 0.078] }));         // moustache
+        for (const sx of [-1, 1]) {
+            g.add(part(G.sphere, bm, { scl: [0.019, 0.044, 0.029], pos: [sx * 0.069, -0.028, 0.026] })); // sideburn
+        }
     }
+
+    // turban over a steel cap, spike at the crown, tails at the back
     if (wrap) {
-        g.add(part(G.sphere, wrap, { scl: [0.112, 0.098, 0.118], pos: [0, 0.085, -0.006] }));
-        g.add(part(new THREE.TorusGeometry(0.1, 0.017, 8, 24), wrap, {
-            pos: [0, 0.048, -0.006], rot: [Math.PI * 0.5 - 0.12, 0, 0], scl: [1.02, 1.02, 1.0]
+        // cloth wound round a steel cap: a lofted cone with real folds, a band at the brow,
+        // and the tail hanging at the back
+        const tw = [
+            { y: 0.056, rx: 0.098, rz: 0.100 },
+            { y: 0.074, rx: 0.108, rz: 0.110 },
+            { y: 0.092, rx: 0.114, rz: 0.116 },
+            { y: 0.110, rx: 0.110, rz: 0.112 },
+            { y: 0.128, rx: 0.098, rz: 0.100 },
+            { y: 0.146, rx: 0.078, rz: 0.080 },
+            { y: 0.160, rx: 0.050, rz: 0.052 },
+            { y: 0.170, rx: 0.020, rz: 0.022 }
+        ];
+        g.add(loft(tw, { seg: 34, mat: wrap, folds: 9, amp: 0.045, ao: 0.16 }));
+        g.add(part(new THREE.TorusGeometry(0.101, 0.016, 8, 26), wrap, {
+            pos: [0, 0.055, -0.004], rot: [Math.PI * 0.5 - 0.06, 0, 0]
         }));
-        g.add(part(new THREE.TorusGeometry(0.094, 0.015, 8, 24), wrap, {
-            pos: [0, 0.078, -0.008], rot: [Math.PI * 0.5 - 0.18, 0.2, 0], scl: [1.0, 1.0, 0.96]
-        }));
-        g.add(part(G.box, wrap, { scl: [0.05, 0.15, 0.028], pos: [0.05, -0.04, -0.088], rot: [0.22, 0, 0.16] }));
+        g.add(part(new THREE.CylinderGeometry(0.009, 0.020, 0.070, 10), M.steel, { pos: [0, 0.168, -0.008] }));
+        g.add(part(G.sphere, M.steel, { scl: [0.015, 0.015, 0.015], pos: [0, 0.132, -0.008] }));
+        g.add(part(G.box, wrap, { scl: [0.040, 0.150, 0.026], pos: [0.045, -0.045, -0.092], rot: [0.20, 0, 0.14] }));
     }
-    if (helm) {
-        g.add(part(G.sphere, M.mail, { scl: [0.108, 0.12, 0.112], pos: [0, 0.03, -0.004] }));
-        g.add(part(G.cyl, M.mail, { scl: [0.108, 0.1, 0.108], pos: [0, -0.03, -0.01] }));
-        g.add(part(new THREE.CylinderGeometry(0.012, 0.1, 0.14, 18), M.steel, { pos: [0, 0.14, -0.006] }));
-        g.add(part(new THREE.TorusGeometry(0.1, 0.011, 6, 22), M.steelWorn, { pos: [0, 0.075, -0.006], rot: [Math.PI * 0.5, 0, 0] }));
-        g.add(part(G.box, M.steel, { scl: [0.018, 0.075, 0.02], pos: [0, 0.035, 0.104] }));
+
+    // mail hood, only when there is no helm to sit over it
+    if (coif && !helm) {
+        const hood = new THREE.SphereGeometry(1, 26, 18, Math.PI * 0.70, Math.PI * 1.60, 0, Math.PI * 0.60);
+        g.add(part(hood, M.mail, { scl: [0.114, 0.126, 0.118], pos: [0, 0.026, -0.010] }));
+
+    }
+
+    // nasal helm: dome, brow band with rivets, nasal bar
+    if (helm === 'nasal') {
+        g.add(part(new THREE.SphereGeometry(1, 28, 16, 0, Math.PI * 2, 0, Math.PI * 0.52), M.steelWorn, {
+            scl: [0.103, 0.108, 0.103], pos: [0, 0.052, -0.006]
+        }));
+        g.add(part(new THREE.TorusGeometry(0.101, 0.008, 6, 28), M.steelWorn, {
+            pos: [0, 0.049, -0.006], rot: [Math.PI * 0.5, 0, 0]
+        }));
+        g.add(part(G.box, M.steel, { scl: [0.015, 0.086, 0.019], pos: [0, 0.004, 0.096], rot: [0.10, 0, 0] }));
+        for (let i = 0; i < 10; i++) {
+            const a = (i / 10) * Math.PI * 2;
+            g.add(part(G.sphere, M.steel, { scl: [0.0052, 0.0052, 0.0052], pos: [Math.sin(a) * 0.101, 0.049, Math.cos(a) * 0.101 - 0.006] }));
+        }
+    }
+
+    // aventail: mail hanging from the helm rim, open across the face
+    if (coif || helm) {
+        const av = [
+            { y: 0.034, rx: 0.066, rz: 0.068 },
+            { y: -0.022, rx: 0.092, rz: 0.094 },
+            { y: -0.104, rx: 0.122, rz: 0.114 },
+            { y: -0.172, rx: 0.160, rz: 0.132 },
+            { y: -0.212, rx: 0.196, rz: 0.150 }
+        ];
+        g.add(loft(av, { seg: 26, mat: M.mail, folds: 9, amp: 0.010, ao: 0.22, arc: AV_ARCS }));
     }
     return g;
 }
 
 // ---------------------------------------------------------------- human body
 // stance: 0 = standing, 1 = seated on a horse
-export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M.mail, tunic = M.linen, trim = M.gold, legDrop = 0.78 } = {}) {
+export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M.mail, tunic = M.linen, trim = M.gold, legDrop = 0.78, tone = 0, helm = null, beard = true, grey = false } = {}) {
     const g = new THREE.Group();
     const hipY = 0.95;
 
@@ -362,11 +435,12 @@ export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M
     // neck
     g.add(part(G.cyl, M.skin, { scl: [0.055, 0.09, 0.055], pos: [0, hipY + 0.53, 0.01] }));
     const h = head({
-        skin: M.skin,
+        tone,
         coif: true,
         wrap: side === 'ayyubid' ? M.green : null,
-        helm: side === 'crusader' ? true : null,
-        beard: side === 'ayyubid' ? M.horseDark : null
+        helm: helm === null ? (side === 'crusader' ? 'nasal' : null) : (helm === 'none' ? null : helm),
+        beard,
+        grey
     });
     h.position.set(0, hipY + 0.64, 0.015);
     h.scale.setScalar(0.9);
@@ -402,14 +476,21 @@ export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M
         }
     } else {
         const legMat = side === 'crusader' ? M.mailDark : M.trews;
+        // each leg hangs from its own hip pivot, so a march cycle can swing it
+        const legsU = {};
         for (const sx of [-1, 1]) {
-            g.add(limbLoft([sx * 0.1, hipY - 0.02, 0], [sx * 0.125, hipY - 0.44, 0.03], 0.092, 0.062, legMat, { joint: 0.55, bulge: 1.1 }));
-            g.add(limbLoft([sx * 0.125, hipY - 0.44, 0.03], [sx * 0.135, hipY - 0.85, 0.01], 0.062, 0.042, legMat, { joint: 0.35 }));
-            // boot: ankle, instep, toe
-            g.add(part(G.cyl, M.boot, { scl: [0.062, 0.17, 0.068], pos: [sx * 0.135, hipY - 0.88, 0.02] }));
-            g.add(part(G.cyl, M.boot, { scl: [0.072, 0.05, 0.078], pos: [sx * 0.135, hipY - 0.79, 0.02] }));
-            g.add(part(G.box, M.boot, { scl: [0.115, 0.07, 0.27], pos: [sx * 0.135, hipY - 0.965, 0.075] }));
+            const hip = new THREE.Group();
+            hip.position.set(sx * 0.1, hipY - 0.02, 0);
+            hip.add(limbLoft([0, 0, 0], [sx * 0.025, -0.42, 0.03], 0.092, 0.062, legMat, { joint: 0.55, bulge: 1.1 }));
+            hip.add(limbLoft([sx * 0.025, -0.42, 0.03], [sx * 0.035, -0.83, 0.01], 0.062, 0.042, legMat, { joint: 0.35 }));
+            hip.add(part(G.cyl, M.boot, { scl: [0.062, 0.17, 0.068], pos: [sx * 0.035, -0.86, 0.02] }));
+            hip.add(part(G.cyl, M.boot, { scl: [0.072, 0.05, 0.078], pos: [sx * 0.035, -0.77, 0.02] }));
+            hip.add(part(G.box, M.boot, { scl: [0.115, 0.07, 0.27], pos: [sx * 0.035, -0.945, 0.075] }));
+            g.add(hip);
+            legsU[sx < 0 ? 'L' : 'R'] = hip;
         }
+        g.userData.legs = legsU;
+    
     }
     return g;
 }
@@ -454,15 +535,23 @@ function horse({ coat = M.horse, mane = M.horseDark, saddle = M.leather, cloth =
         [0.2, 0.44, 1], [-0.2, 0.44, 1],
         [0.21, -0.5, -1], [-0.21, -0.5, -1]
     ];
+    const hlegs = [];
     legs.forEach(([x, z, front]) => {
         const kneeY = bodyY - 0.62, fetY = bodyY - 1.02;
         const kneeZ = z + (front > 0 ? 0.02 : -0.10);
-        g.add(limb([x, bodyY - 0.16, z], [x, kneeY, kneeZ], 0.095, 0.062, coat));            // forearm / thigh
-        g.add(part(G.sphere, coat, { scl: [0.07, 0.075, 0.075], pos: [x, kneeY, kneeZ] }));   // knee / hock
-        g.add(limb([x, kneeY, kneeZ], [x, fetY, z + (front > 0 ? 0.01 : 0.06)], 0.052, 0.042, coat));
-        g.add(part(G.sphere, coat, { scl: [0.05, 0.05, 0.05], pos: [x, fetY, z + (front > 0 ? 0.01 : 0.06)] }));
-        g.add(part(G.cyl, M.hoof, { scl: [0.062, 0.085, 0.072], pos: [x, fetY - 0.07, z + (front > 0 ? 0.015 : 0.07)] }));
+        const topY = bodyY - 0.16;
+        const leg = new THREE.Group();
+        leg.position.set(x, topY, z);
+        leg.add(limb([0, 0, 0], [0, kneeY - topY, kneeZ - z], 0.095, 0.062, coat));
+        leg.add(part(G.sphere, coat, { scl: [0.07, 0.075, 0.075], pos: [0, kneeY - topY, kneeZ - z] }));
+        leg.add(limb([0, kneeY - topY, kneeZ - z], [0, fetY - topY, (front > 0 ? 0.01 : 0.06)], 0.052, 0.042, coat));
+        leg.add(part(G.sphere, coat, { scl: [0.05, 0.05, 0.05], pos: [0, fetY - topY, (front > 0 ? 0.01 : 0.06)] }));
+        leg.add(part(G.cyl, M.hoof, { scl: [0.062, 0.085, 0.072], pos: [0, fetY - 0.07 - topY, (front > 0 ? 0.015 : 0.07)] }));
+        g.add(leg);
+        hlegs.push(leg);
     });
+    g.userData.hlegs = hlegs;
+
     // tail: dock then a falling sheet of hair
     g.add(limb([0, bodyY + 0.18, -0.86], [0, bodyY + 0.05, -0.98], 0.05, 0.035, mane));
     g.add(part(G.box, mane, { scl: [0.08, 0.7, 0.12], pos: [0, bodyY - 0.32, -1.0], rot: [0.12, 0, 0] }));
@@ -558,33 +647,38 @@ function contactShadow(radius = 0.6, strength = 0.55) {
 }
 
 // ---------------------------------------------------------------- units
-export function buildUnit(kind) {
+export function buildUnit(kind, v = 0) {
     const g = new THREE.Group();
     const mounted = kind.includes('horsearcher') || kind.includes('mounted');
     g.add(contactShadow(mounted ? 0.85 : 0.42, mounted ? 0.22 : 0.4));
     if (kind === 'ayyubid-spearman') {
-        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark });
+        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 3 });
+        g.userData.legs = b.userData.legs;
         g.add(b);
         const sp = spear(2.3); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1; g.add(sp);
         const sh = roundShield(); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; g.add(sh);
     }
     if (kind === 'crusader-foot') {
-        const b = body({ side: 'crusader', coat: M.mail });
+        const b = body({
+            side: 'crusader', coat: M.mail, tone: (v + 1) % 4,
+            helm: ['nasal', 'none', 'nasal'][v % 3], beard: v % 2 === 0
+        });
+        g.userData.legs = b.userData.legs;
         g.add(b);
         const sh = kiteShield(); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86); g.add(sh);
         const sw = sword(0.95); sw.position.set(0.28, 1.05, 0.22); sw.rotation.set(-0.5, 0, -0.35); g.add(sw);
     }
     if (kind === 'ayyubid-horsearcher') {
-        const h = horse({ cloth: M.linenDark }); g.add(h);
-        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, seated: true });
+        const h = horse({ cloth: M.linenDark }); g.userData.hlegs = h.userData.hlegs; g.add(h);
+        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, seated: true, tone: v % 4 });
         b.position.set(0, 0.62, 0.02); g.add(b);
         const bw = bow(); bw.position.set(0.2, 1.86, 0.52); bw.rotation.set(0.1, 1.35, 0); g.add(bw);
         // quiver at the hip
         g.add(part(G.cyl, M.leather, { scl: [0.07, 0.42, 0.07], pos: [-0.34, 1.55, -0.22], rot: [0.5, 0, 0.4] }));
     }
     if (kind === 'crusader-mounted') {
-        const h = horse({ coat: M.horseDark, mane: M.horseDark, cloth: M.red }); g.add(h);
-        const b = body({ side: 'crusader', coat: M.mail, seated: true });
+        const h = horse({ coat: M.horseDark, mane: M.horseDark, cloth: M.red }); g.userData.hlegs = h.userData.hlegs; g.add(h);
+        const b = body({ side: 'crusader', coat: M.mail, seated: true, tone: (v + 2) % 4, helm: 'nasal' });
         b.position.set(0, 0.62, 0.02); g.add(b);
         const sp = spear(2.6); sp.position.set(0.36, 1.78, 0.52); sp.rotation.set(0.35, 0, -0.12); g.add(sp);
         const sh = kiteShield(); sh.position.set(-0.37, 1.5, 0.3); sh.rotation.y = 0.28; sh.scale.setScalar(0.86); g.add(sh);
