@@ -13,7 +13,9 @@ import json, re, sys, pathlib
 from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-SHELL = ROOT / "game" / "1941-frozen-front" / "index.html"
+SHELL = {"en": ROOT / "game" / "1941-frozen-front" / "index.html",
+         "ar": ROOT / "ar" / "game" / "1941-frozen-front" / "index.html",
+         "fr": ROOT / "fr" / "game" / "1941-frozen-front" / "index.html"}
 OUT = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
 CAT_LABEL = {"action": "Action", "arcade": "Arcade", "puzzle": "Puzzle", "sports": "Sports",
              "racing": "Racing", "shooting": "Shooting", "strategy": "Strategy",
@@ -42,7 +44,7 @@ def build(row, lang):
     slug = row["slug"]
     title = row["title"]
     w, h = int(row["w"]), int(row["h"])
-    shell = SHELL.read_text(encoding="utf-8")
+    shell = SHELL[lang].read_text(encoding="utf-8")
     s = shell
     # drop the donor's facts and instructions: we did not check this game's players or controls
     s = strip(s, r'<div><b>Players</b><span>[^<]*</span></div>')
@@ -72,6 +74,9 @@ def build(row, lang):
     s = re.sub(r"<title>.*?</title>", "<title>%s</title>" % title.replace("&", "&amp;"), s, count=1, flags=re.S)
     s = re.sub(r'<meta name="description" content="[^"]*"',
                '<meta name="description" content="%s">' % title.replace('"', "&quot;"), s, count=1)
+    # any social meta still naming the donor becomes the provider's title
+    s = re.sub(r'(<meta (?:property|name)="(?:og|twitter):[a-z:]+" content=")[^"]*(1941|Frozen Front|المتجمدة)[^"]*(")',
+               lambda m: m.group(1) + title + m.group(3), s)
     s = re.sub(r'<h1[^>]*>.*?</h1>', '<h1>%s</h1>' % title, s, count=1, flags=re.S)
     s = re.sub(r'<div class="b2-k">.*?</div>', '<div class="b2-k">%s</div>' % label, s, count=1, flags=re.S)
     s = re.sub(r'<span class="chip">.*?</span>', '<span class="chip">%s</span>' % label, s, count=1, flags=re.S)
