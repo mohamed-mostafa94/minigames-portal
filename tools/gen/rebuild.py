@@ -142,6 +142,9 @@ STEPS = [
     # Colours and the theme choice go on last: b2 copies each page from its own shell in the
     # tree, so a page rebuilt today still carries yesterday's palette until this runs.
     "themeify.py",
+    # A tree that lost the theme must not get a build tag: this is the check that
+    # would have caught the 20:05 build before it was pushed.
+    "check_theme.py",
     "version_assets.py",
     "check_asset_fingerprints.py",
     # Last of all: name the commit in every page. It has to run inside the build, because every
