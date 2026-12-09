@@ -1550,14 +1550,14 @@ SPECS = {
         control2=("W or the up arrow to accelerate, S to slow or reverse, A and D to steer, F to get in and out of the car, spacebar to jump", "W \u0623\u0648 \u0627\u0644\u0633\u0647\u0645 \u0627\u0644\u0623\u0639\u0644\u0649 \u0644\u0644\u062a\u0633\u0631\u064a\u0639\u060c \u0648 S \u0644\u0644\u062a\u0628\u0627\u0637\u0624 \u0623\u0648 \u0627\u0644\u0631\u062c\u0648\u0639\u060c \u0648 A \u0648 D \u0644\u0644\u062a\u0648\u062c\u064a\u0647\u060c \u0648 F \u0644\u0644\u0635\u0639\u0648\u062f \u0648\u0627\u0644\u0646\u0632\u0648\u0644 \u0645\u0646 \u0627\u0644\u0633\u064a\u0627\u0631\u0629\u060c \u0648\u0645\u0633\u0627\u0641\u0629 \u0644\u0644\u0642\u0641\u0632", "W ou la fl\u00e8che haut pour acc\u00e9l\u00e9rer, S pour ralentir ou reculer, A et D pour diriger, F pour entrer et sortir de la voiture, espace pour sauter"),
     ),
     "world-of-wartanks": dict(
-        title="World of War Tanks",
-        alt="world of war tanks",
+        title="World of WarTanks",
+        alt="world of wartanks",
         category=("Action", "\u0623\u0643\u0634\u0646", "Action"),
         crumb_href="../../category/action/",
         embed="https://play.gamepix.com/world-of-wartanks/embed?sid=99N79",
         w=1280, h=720,
         poster=(1280, 720),
-        fig=("World of War Tanks: a grey tank named 34 PULSAR standing on a green field under a pale sky, seen from the front left with its gun barrel forward, and a small MADE WITH Unity logo in the bottom right corner", "World of War Tanks: \u062f\u0628\u0627\u0628\u0629 \u0631\u0645\u0627\u062f\u064a\u0629 \u0628\u0627\u0633\u0645 34 PULSAR \u0639\u0644\u0649 \u0623\u0631\u0636 \u062e\u0636\u0631\u0627\u0621 \u062a\u062d\u062a \u0633\u0645\u0627\u0621 \u0634\u0627\u062d\u0628\u0629\u060c \u062a\u064f\u0631\u0649 \u0645\u0646 \u0627\u0644\u0623\u0645\u0627\u0645 \u0625\u0644\u0649 \u0627\u0644\u064a\u0633\u0627\u0631 \u0648\u0645\u062f\u0641\u0639\u0647\u0627 \u0625\u0644\u0649 \u0627\u0644\u0623\u0645\u0627\u0645\u060c \u0648\u0634\u0639\u0627\u0631 MADE WITH Unity \u0635\u063a\u064a\u0631 \u0641\u064a \u0627\u0644\u0623\u0633\u0641\u0644 \u064a\u0645\u064a\u0646\u0627\u064b", "World of War Tanks : un char gris nomm\u00e9 34 PULSAR sur un terrain vert sous un ciel p\u00e2le, vu de l'avant gauche avec son canon vers l'avant, et un petit logo MADE WITH Unity en bas \u00e0 droite"),
+        fig=("World of WarTanks: a grey tank named 34 PULSAR standing on a green field under a pale sky, seen from the front left with its gun barrel forward, and a small MADE WITH Unity logo in the bottom right corner", "World of WarTanks: \u062f\u0628\u0627\u0628\u0629 \u0631\u0645\u0627\u062f\u064a\u0629 \u0628\u0627\u0633\u0645 34 PULSAR \u0639\u0644\u0649 \u0623\u0631\u0636 \u062e\u0636\u0631\u0627\u0621 \u062a\u062d\u062a \u0633\u0645\u0627\u0621 \u0634\u0627\u062d\u0628\u0629\u060c \u062a\u064f\u0631\u0649 \u0645\u0646 \u0627\u0644\u0623\u0645\u0627\u0645 \u0625\u0644\u0649 \u0627\u0644\u064a\u0633\u0627\u0631 \u0648\u0645\u062f\u0641\u0639\u0647\u0627 \u0625\u0644\u0649 \u0627\u0644\u0623\u0645\u0627\u0645\u060c \u0648\u0634\u0639\u0627\u0631 MADE WITH Unity \u0635\u063a\u064a\u0631 \u0641\u064a \u0627\u0644\u0623\u0633\u0641\u0644 \u064a\u0645\u064a\u0646\u0627\u064b", "World of WarTanks : un char gris nomm\u00e9 34 PULSAR sur un terrain vert sous un ciel p\u00e2le, vu de l'avant gauche avec son canon vers l'avant, et un petit logo MADE WITH Unity en bas \u00e0 droite"),
         genre_en="Action",
         players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
         platform=("Browser \u2013 computer", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0628", "Navigateur \u2013 ordinateur"),
@@ -1744,13 +1744,13 @@ SPECS = {
                   "Souris uniquement : cliquez une compétence ou une arme, puis le terrain là où l'action doit se produire"),
     ),
     "parkourcraft": dict(
-        title="Parkour Craft",
-        alt="parkour craft",
+        title="ParkourCraft",
+        alt="parkourcraft",
         category=("Arcade", "\u0623\u0631\u0643\u064a\u062f", "Arcade"),
         embed="https://play.gamepix.com/parkourcraft/embed?sid=99N79",
         w=1280, h=720,
         poster=(1280, 720),
-        fig=("Parkour Craft: a blocky Minecraft-style lava chamber in orange and red, a square-jawed character standing on a stone ledge in the middle, the PARKOUR CRAFT logo across the top and LET'S GO, Options and Controls buttons beneath it", "Parkour Craft: \u063a\u0631\u0641\u0629 \u062d\u0645\u0645 \u0628\u0623\u0633\u0644\u0648\u0628 Minecraft \u0627\u0644\u0645\u0643\u0639\u0651\u0628 \u0628\u0627\u0644\u0628\u0631\u062a\u0642\u0627\u0644\u064a \u0648\u0627\u0644\u0623\u062d\u0645\u0631\u060c \u0648\u0634\u062e\u0635\u064a\u0629 \u0645\u0631\u0628\u0639\u0629 \u0627\u0644\u0641\u0643 \u062a\u0642\u0641 \u0639\u0644\u0649 \u062d\u0627\u0641\u0629 \u062d\u062c\u0631\u064a\u0629 \u0641\u064a \u0627\u0644\u0648\u0633\u0637\u060c \u0648\u0634\u0639\u0627\u0631 PARKOUR CRAFT \u0641\u064a \u0627\u0644\u0623\u0639\u0644\u0649 \u0648\u062a\u062d\u062a\u0647 \u0623\u0632\u0631\u0627\u0631 LET'S GO \u0648 Options \u0648 Controls", "Parkour Craft : une salle de lave en blocs fa\u00e7on Minecraft, orange et rouge, un personnage \u00e0 la m\u00e2choire carr\u00e9e debout sur un rebord de pierre au milieu, le logo PARKOUR CRAFT en haut et les boutons LET'S GO, Options et Controls en dessous"),
+        fig=("ParkourCraft: a blocky Minecraft-style lava chamber in orange and red, a square-jawed character standing on a stone ledge in the middle, the PARKOUR CRAFT logo across the top and LET'S GO, Options and Controls buttons beneath it", "ParkourCraft: \u063a\u0631\u0641\u0629 \u062d\u0645\u0645 \u0628\u0623\u0633\u0644\u0648\u0628 Minecraft \u0627\u0644\u0645\u0643\u0639\u0651\u0628 \u0628\u0627\u0644\u0628\u0631\u062a\u0642\u0627\u0644\u064a \u0648\u0627\u0644\u0623\u062d\u0645\u0631\u060c \u0648\u0634\u062e\u0635\u064a\u0629 \u0645\u0631\u0628\u0639\u0629 \u0627\u0644\u0641\u0643 \u062a\u0642\u0641 \u0639\u0644\u0649 \u062d\u0627\u0641\u0629 \u062d\u062c\u0631\u064a\u0629 \u0641\u064a \u0627\u0644\u0648\u0633\u0637\u060c \u0648\u0634\u0639\u0627\u0631 PARKOUR CRAFT \u0641\u064a \u0627\u0644\u0623\u0639\u0644\u0649 \u0648\u062a\u062d\u062a\u0647 \u0623\u0632\u0631\u0627\u0631 LET'S GO \u0648 Options \u0648 Controls", "ParkourCraft : une salle de lave en blocs fa\u00e7on Minecraft, orange et rouge, un personnage \u00e0 la m\u00e2choire carr\u00e9e debout sur un rebord de pierre au milieu, le logo PARKOUR CRAFT en haut et les boutons LET'S GO, Options et Controls en dessous"),
         genre_en="Arcade",
         players=("1 player", "\u0644\u0627\u0639\u0628 \u0648\u0627\u062d\u062f", "1 joueur"),
         platform=("Browser \u2013 computer", "\u0627\u0644\u0645\u062a\u0635\u0641\u0651\u062d \u2013 \u062d\u0627\u0633\u0628", "Navigateur \u2013 ordinateur"),
@@ -1996,10 +1996,11 @@ def build(slug, lang, dry=False):
     s = tpl.read_text(encoding="utf-8")
     # the template's own name lives in the nav, breadcrumb, h1 and stage title too
     s = s.replace(TEMPLATE_SLUG, slug)
-    H1 = {"en": "%s online – play %s free, no download",
-          "ar": "%s عبر الإنترنت – العب %s مجاناً وبدون تحميل",
-          "fr": "%s en ligne – jouez à %s gratuit, sans téléchargement"}[lang]
-    s = re.sub(r"<h1>.*?</h1>", lambda m: "<h1>%s</h1>" % (H1 % (spec["title"], spec["title"])), s, count=1, flags=re.S)
+    # the name appears once in the h1, not twice: "X online – play free, no download"
+    H1 = {"en": "%s online – play free, no download",
+          "ar": "%s عبر الإنترنت – العب مجاناً وبدون تحميل",
+          "fr": "%s en ligne – jouez gratuitement, sans téléchargement"}[lang]
+    s = re.sub(r"<h1>.*?</h1>", lambda m: "<h1>%s</h1>" % (H1 % spec["title"]), s, count=1, flags=re.S)
     s = s.replace(TEMPLATE_TITLE, spec["title"])
     # The related grid at the bottom keeps the template's tiles as they are: those
     # are other games, and none of them is the page being built. So nothing is

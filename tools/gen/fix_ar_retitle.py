@@ -39,10 +39,14 @@ def main():
             if n != 1:
                 raise SystemExit("%s: %s not found exactly once" % (row["file"], name))
 
-        cls = row["glede"]
-        m = re.search(r'(<p class="%s">)(.*?)(</p>)' % cls, s, re.S)
+        # the intro paragraph's class differs by page (b2-glede on most game pages, a plain
+        # "lede" on the ones build_gm wrote without the shell pass, b2-catprose on the shelf)
+        for cls in (row["glede"], "b2-glede", "lede", "b2-catprose"):
+            m = re.search(r'(<p class="%s">)(.*?)(</p>)' % cls, s, re.S)
+            if m:
+                break
         if not m:
-            raise SystemExit("%s: paragraph p.%s not found" % (row["file"], cls))
+            raise SystemExit("%s: no intro paragraph found" % row["file"])
         body = m.group(2)
         line = esc(row["ar_body_line"])
         if row["kind"] == "category":
