@@ -32,14 +32,6 @@
   "outcome": "already"
  },
  {
-  "id": "0155d505fa2088ca",
-  "slug": "buba-jumpe",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
   "id": "01b45912d2ee04f9",
   "slug": "war-of-tanks-3d",
   "lang": "en",
@@ -53,22 +45,6 @@
   "lang": "en",
   "block": "body",
   "file": "10_backfill_11.json",
-  "outcome": "already"
- },
- {
-  "id": "01e1c782940916d6",
-  "slug": "cut-the-rope-experiments",
-  "lang": "en",
-  "block": "h3",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
-  "id": "02d75cf7c47d70ec",
-  "slug": "checkers-legend",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -88,11 +64,11 @@
   "outcome": "already"
  },
  {
-  "id": "045e9a430fc20ea0",
-  "slug": "draw-save-puzzle",
+  "id": "045b6a101eeb207a",
+  "slug": "drop-planets",
   "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
+  "block": "body",
+  "file": "54_reanchor_device.json",
   "outcome": "already"
  },
  {
@@ -101,14 +77,6 @@
   "lang": "ar",
   "block": "body",
   "file": "26_backfill_fix_ar_three.json",
-  "outcome": "already"
- },
- {
-  "id": "054855d8ba5a906e",
-  "slug": "cut-the-rope",
-  "lang": "en",
-  "block": "h3",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -136,11 +104,11 @@
   "outcome": "already"
  },
  {
-  "id": "073ea60255aafdc3",
-  "slug": "dd-blocky",
-  "lang": "en",
-  "block": "h3",
-  "file": "device_claims_2.json",
+  "id": "07a6ac01c10e1beb",
+  "slug": "mini-springs",
+  "lang": "fr",
+  "block": "body",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -168,14 +136,6 @@
   "outcome": "already"
  },
  {
-  "id": "0834caf17a5da61f",
-  "slug": "10x10-block-puzzle-classic",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
   "id": "0917d3ff1f961269",
   "slug": "checkers-legend",
   "lang": "fr",
@@ -184,11 +144,27 @@
   "outcome": "already"
  },
  {
+  "id": "0a87339ffe7d02c4",
+  "slug": "cut-the-rope-magic",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "0a90f37a7578268a",
   "slug": "drunken-duel",
   "lang": "ar",
   "block": "p",
   "file": "device_claims_3_fixes.json",
+  "outcome": "already"
+ },
+ {
+  "id": "0aa2e6845cf4ec7f",
+  "slug": "blocks",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
@@ -213,6 +189,14 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
+  "outcome": "already"
+ },
+ {
+  "id": "0c37ae3aa181645a",
+  "slug": "mad-racing-hill-climb",
+  "lang": "fr",
+  "block": "body",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -280,27 +264,11 @@
   "outcome": "already"
  },
  {
-  "id": "0f22064d379ab4d5",
-  "slug": "cut-the-rope-magic",
-  "lang": "en",
-  "block": "li",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "104efc99b1291ad6",
   "slug": "ocean-crash",
   "lang": "en",
   "block": "body",
   "file": "edge_margin_2.json",
-  "outcome": "already"
- },
- {
-  "id": "107339da38e3c2f2",
-  "slug": "cut-the-rope",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -320,27 +288,11 @@
   "outcome": "already"
  },
  {
-  "id": "125a28011a201ae3",
-  "slug": "color-blast",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "135774570cffdeae",
   "slug": "archer-2023",
   "lang": "fr",
   "block": "faq",
   "file": "31_faq_nesting_fix.json",
-  "outcome": "already"
- },
- {
-  "id": "137e7320cf2021f0",
-  "slug": "bouncy-dunk",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
   "outcome": "already"
  },
  {
@@ -357,7 +309,7 @@
   "lang": "ar",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "14e44cdf5a087b7f",
@@ -392,19 +344,11 @@
   "outcome": "already"
  },
  {
-  "id": "16683954e4ad1b0e",
-  "slug": "snow-mo-cannon-shooting-game",
+  "id": "1693dae25b1786ab",
+  "slug": "draw-save-puzzle",
   "lang": "en",
   "block": "body",
-  "file": "10_backfill_07.json",
-  "outcome": "spans"
- },
- {
-  "id": "16a70da7f76bb0f9",
-  "slug": "ball-sort-puzzle-game",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
+  "file": "54_reanchor_device.json",
   "outcome": "already"
  },
  {
@@ -448,6 +392,14 @@
   "outcome": "already"
  },
  {
+  "id": "1b3b70ad2d84f171",
+  "slug": "connect-3",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "1c4899a5366b4dce",
   "slug": "2-player-red-blue-pirates",
   "lang": "ar",
@@ -464,12 +416,12 @@
   "outcome": "already"
  },
  {
-  "id": "1cdbe1ccec1a9178",
-  "slug": "snow-mo-cannon-shooting-game",
+  "id": "1cc0c71942cce9cc",
+  "slug": "drop-planets",
   "lang": "fr",
   "block": "body",
-  "file": "10_backfill_07.json",
-  "outcome": "spans"
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
  },
  {
   "id": "1ceb57926437802b",
@@ -477,14 +429,6 @@
   "lang": "ar",
   "block": "body",
   "file": "51_batch1_five.json",
-  "outcome": "already"
- },
- {
-  "id": "1d6f8c9d48bc5065",
-  "slug": "ball-sort-puzzle-game",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
   "outcome": "already"
  },
  {
@@ -509,6 +453,14 @@
   "lang": "fr",
   "block": "faq",
   "file": "39_faq_batch2.json",
+  "outcome": "already"
+ },
+ {
+  "id": "2145c6c6de9527b4",
+  "slug": "2048",
+  "lang": "en",
+  "block": "body",
+  "file": "54_reanchor_device.json",
   "outcome": "already"
  },
  {
@@ -565,23 +517,7 @@
   "lang": "en",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
- },
- {
-  "id": "23786e7ae125733e",
-  "slug": "cut-the-rope-magic",
-  "lang": "en",
-  "block": "li",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
-  "id": "23d935e71b41273d",
-  "slug": "cut-the-rope",
-  "lang": "en",
-  "block": "li",
-  "file": "device_claims_2.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "2429c59373c8b5ad",
@@ -598,14 +534,6 @@
   "block": "body",
   "file": "10_backfill_02.json",
   "outcome": "already"
- },
- {
-  "id": "249272698837bfac",
-  "slug": "blocks",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
  },
  {
   "id": "2501bb5669828f76",
@@ -637,6 +565,14 @@
   "lang": "en",
   "block": "body",
   "file": "10_backfill_10.json",
+  "outcome": "already"
+ },
+ {
+  "id": "27d0d0a0eaef59ad",
+  "slug": "injection-invasion",
+  "lang": "en",
+  "block": "body",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -688,14 +624,6 @@
   "outcome": "spans"
  },
  {
-  "id": "2a1bcea53fd711ac",
-  "slug": "basketball-stars",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
- },
- {
   "id": "2b19e482eca2160f",
   "slug": "archer-2023",
   "lang": "fr",
@@ -720,22 +648,6 @@
   "outcome": "already"
  },
  {
-  "id": "2b82061e1c78a34b",
-  "slug": "beach-bowling-3d",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
- },
- {
-  "id": "2ba69237e8a3f7ac",
-  "slug": "tic-tac-toe-mania",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
   "id": "2c101cd50be7fc8b",
   "slug": "tower-crush",
   "lang": "ar",
@@ -744,12 +656,12 @@
   "outcome": "already"
  },
  {
-  "id": "2c27b850baaeb3cf",
-  "slug": "dodge-the-bull",
-  "lang": "fr",
+  "id": "2d125cfa83b2ca46",
+  "slug": "colony-flow",
+  "lang": "en",
   "block": "body",
-  "file": "10_backfill_05.json",
-  "outcome": "spans"
+  "file": "54_reanchor_device.json",
+  "outcome": "already"
  },
  {
   "id": "2d2e27ceaa4eba34",
@@ -758,14 +670,6 @@
   "block": "faq",
   "file": "39_faq_batch2.json",
   "outcome": "already"
- },
- {
-  "id": "2d60057053d25d74",
-  "slug": "basketball-stars",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
  },
  {
   "id": "2dbb4cae4cc67a79",
@@ -784,20 +688,20 @@
   "outcome": "already"
  },
  {
+  "id": "2e0e3eeb091b2840",
+  "slug": "cut-the-rope-magic",
+  "lang": "en",
+  "block": "body",
+  "file": "54_reanchor_device.json",
+  "outcome": "already"
+ },
+ {
   "id": "2e144ed57212ed6d",
   "slug": "snake",
   "lang": "en",
   "block": "body",
   "file": "32_own_build_copy_fixes.json",
   "outcome": "already"
- },
- {
-  "id": "2e320625559aa408",
-  "slug": "ball-sort-puzzle-game",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
  },
  {
   "id": "2e528b0c3826ddac",
@@ -816,6 +720,14 @@
   "outcome": "spans"
  },
  {
+  "id": "2ed14dac4df44129",
+  "slug": "bouncy-dunk",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "2eed1a3e5793e762",
   "slug": "war-of-tanks-3d",
   "lang": "en",
@@ -824,19 +736,19 @@
   "outcome": "already"
  },
  {
-  "id": "2f910b7c77a89e37",
-  "slug": "drop-the-number-merge-game",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "2fac72ae08428ee9",
   "slug": "archer-2023",
   "lang": "en",
   "block": "faq-markup",
   "file": "31_faq_nesting_fix.json",
+  "outcome": "already"
+ },
+ {
+  "id": "2fae44c71b8ced6e",
+  "slug": "injection-invasion",
+  "lang": "fr",
+  "block": "body",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -862,14 +774,6 @@
   "block": "p",
   "file": "24_tower_crush_en_fr.json",
   "outcome": "already"
- },
- {
-  "id": "33935d92e359d1da",
-  "slug": "snow-mo-cannon-shooting-game",
-  "lang": "ar",
-  "block": "body",
-  "file": "10_backfill_07.json",
-  "outcome": "spans"
  },
  {
   "id": "33b3822cb6459c08",
@@ -901,14 +805,6 @@
   "lang": "ar",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "already"
- },
- {
-  "id": "351ab8e313501aec",
-  "slug": "beach-bowling-3d",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
   "outcome": "spans"
  },
  {
@@ -920,19 +816,19 @@
   "outcome": "spans"
  },
  {
+  "id": "35f579acaaf4ea76",
+  "slug": "archer-2023",
+  "lang": "en",
+  "block": "body",
+  "file": "56_thin_seven.json",
+  "outcome": "already"
+ },
+ {
   "id": "362fbb1cbc6cc95a",
   "slug": "dodge-the-bull",
   "lang": "fr",
   "block": "article",
   "file": "27_dodge_the_bull_phone_fix.json",
-  "outcome": "already"
- },
- {
-  "id": "36579e8ee3733a11",
-  "slug": "mad-racing-hill-climb",
-  "lang": "ar",
-  "block": "body",
-  "file": "openings.json",
   "outcome": "already"
  },
  {
@@ -1024,12 +920,28 @@
   "outcome": "already"
  },
  {
+  "id": "3bdb0736d0268cf7",
+  "slug": "injection-invasion",
+  "lang": "ar",
+  "block": "body",
+  "file": "56_thin_seven.json",
+  "outcome": "already"
+ },
+ {
+  "id": "3bf2b68d2b288929",
+  "slug": "beach-bowling-3d",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "3cbd7f3dca4a93da",
   "slug": "galactic-pixel-storm",
   "lang": "en",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "3cf5fbbc81e16d57",
@@ -1037,14 +949,6 @@
   "lang": "en",
   "block": "body",
   "file": "51_batch1_five.json",
-  "outcome": "already"
- },
- {
-  "id": "3d8768f0a360f96d",
-  "slug": "breakit",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
   "outcome": "already"
  },
  {
@@ -1061,14 +965,6 @@
   "lang": "en",
   "block": "body",
   "file": "50_reconciled_4.json",
-  "outcome": "already"
- },
- {
-  "id": "4010514a0b7fa4d2",
-  "slug": "blocks",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
   "outcome": "spans"
  },
  {
@@ -1120,14 +1016,6 @@
   "outcome": "already"
  },
  {
-  "id": "44312d2011f79925",
-  "slug": "arrow-escape-maze-puzzle",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
   "id": "447af7a72536923e",
   "slug": "squad-tower",
   "lang": "en",
@@ -1136,11 +1024,11 @@
   "outcome": "already"
  },
  {
-  "id": "44d56f5b76ca2d0f",
-  "slug": "cut-the-rope-experiments",
-  "lang": "en",
-  "block": "li",
-  "file": "device_claims_2.json",
+  "id": "4486d109d33241a3",
+  "slug": "draw-save-puzzle",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
@@ -1158,22 +1046,6 @@
   "block": "body",
   "file": "openings.json",
   "outcome": "already"
- },
- {
-  "id": "45cf2157a2e94345",
-  "slug": "buba-jumpe",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
-  "id": "461a421a93cc893c",
-  "slug": "draw-save-puzzle",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "spans"
  },
  {
   "id": "46323e8223127561",
@@ -1240,14 +1112,6 @@
   "outcome": "already"
  },
  {
-  "id": "48fa96761f4bef8e",
-  "slug": "connect-3",
-  "lang": "en",
-  "block": "h2",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "490da1b2ac71f9c3",
   "slug": "big-donuts-mania",
   "lang": "ar",
@@ -1304,14 +1168,6 @@
   "outcome": "already"
  },
  {
-  "id": "4b382bf07782932f",
-  "slug": "basket-champs",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
   "id": "4b8612db4e27fa8d",
   "slug": "subway-sprint-3d",
   "lang": "en",
@@ -1336,6 +1192,14 @@
   "outcome": "already"
  },
  {
+  "id": "4c79d4205bffab96",
+  "slug": "connect-3",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "4cc9bcdd76a3878d",
   "slug": "snow-mo-cannon-shooting-game",
   "lang": "ar",
@@ -1349,14 +1213,6 @@
   "lang": "ar",
   "block": "body",
   "file": "42_copy_galactic_strike.json",
-  "outcome": "already"
- },
- {
-  "id": "4d3a6fd4bd787e86",
-  "slug": "colony-flow",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -1400,6 +1256,14 @@
   "outcome": "spans"
  },
  {
+  "id": "4f7da1290f08a4cc",
+  "slug": "blocks",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "4ff2fafd56ae9a67",
   "slug": "war-of-tanks-3d",
   "lang": "ar",
@@ -1432,27 +1296,11 @@
   "outcome": "already"
  },
  {
-  "id": "51ac980449b0c75e",
-  "slug": "dispatch-panic",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "51e4c963e59029b1",
   "slug": "squad-tower",
   "lang": "fr",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
- },
- {
-  "id": "522091c3ed320050",
-  "slug": "draw-save-puzzle",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -1486,14 +1334,6 @@
   "block": "body",
   "file": "openings.json",
   "outcome": "already"
- },
- {
-  "id": "548cdc603117ce65",
-  "slug": "ball-sort-puzzle-game",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
  },
  {
   "id": "557c77b0452b267d",
@@ -1536,11 +1376,11 @@
   "outcome": "already"
  },
  {
-  "id": "57ab305b23cd3bdd",
-  "slug": "bricks-breaker-deluxe",
-  "lang": "en",
+  "id": "5755231fa71f23fa",
+  "slug": "mini-springs",
+  "lang": "ar",
   "block": "body",
-  "file": "device_claims_1.json",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -1592,14 +1432,6 @@
   "outcome": "already"
  },
  {
-  "id": "5b0cddd266c536af",
-  "slug": "basketball-stars",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
   "id": "5bdf155c3aba549a",
   "slug": "checkers-legend",
   "lang": "ar",
@@ -1640,12 +1472,12 @@
   "outcome": "already"
  },
  {
-  "id": "5d56d957bb181a30",
-  "slug": "colony-flow",
+  "id": "5d2f6a5776e35671",
+  "slug": "basketball-stars",
   "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "spans"
+  "block": "body",
+  "file": "54_reanchor_device.json",
+  "outcome": "already"
  },
  {
   "id": "5e74aa031a95d54d",
@@ -1733,7 +1565,7 @@
   "lang": "ar",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "6347af7479321817",
@@ -1752,14 +1584,6 @@
   "outcome": "already"
  },
  {
-  "id": "640079fc8069232c",
-  "slug": "dd-blocky",
-  "lang": "en",
-  "block": "li",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "6451721066d26e4c",
   "slug": "archer-2023",
   "lang": "ar",
@@ -1773,14 +1597,6 @@
   "lang": "ar",
   "block": "body",
   "file": "40_copy_boost_tiny_tomb.json",
-  "outcome": "already"
- },
- {
-  "id": "65dbdabcda34b6ad",
-  "slug": "10x10-block-puzzle-classic",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
   "outcome": "already"
  },
  {
@@ -1824,14 +1640,6 @@
   "outcome": "already"
  },
  {
-  "id": "68621604a2f071d5",
-  "slug": "bubble-shooter-pop",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "69d5d1ea778bef2f",
   "slug": "squad-tower",
   "lang": "ar",
@@ -1845,22 +1653,6 @@
   "lang": "en",
   "block": "body",
   "file": "10_backfill_06.json",
-  "outcome": "already"
- },
- {
-  "id": "6ab83fe6323b0fc6",
-  "slug": "bus-parking-out",
-  "lang": "en",
-  "block": "h2",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
-  "id": "6add2526d7b893cf",
-  "slug": "color-blocks",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -1901,15 +1693,7 @@
   "lang": "ar",
   "block": "body",
   "file": "50_reconciled_4.json",
-  "outcome": "already"
- },
- {
-  "id": "6d839a983c3255cf",
-  "slug": "cubica",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "6dfb5b0bb17e34be",
@@ -1968,6 +1752,14 @@
   "outcome": "already"
  },
  {
+  "id": "6ffec42bfc7a1070",
+  "slug": "tic-tac-toe-mania",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "701137fdb5bd8ce8",
   "slug": "snake",
   "lang": "en",
@@ -1984,35 +1776,11 @@
   "outcome": "already"
  },
  {
-  "id": "71b1f267b2f343e7",
-  "slug": "bouncy-dunk",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
- },
- {
   "id": "7235129aa9570650",
   "slug": "jelly-mash",
   "lang": "fr",
   "block": "body",
   "file": "53_jelly_mash_colour.json",
-  "outcome": "already"
- },
- {
-  "id": "725030c416bde192",
-  "slug": "ball-sort-puzzle-game",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
-  "id": "72f755d724dcf13e",
-  "slug": "checkers-legend",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -2048,6 +1816,14 @@
   "outcome": "already"
  },
  {
+  "id": "7429555e5562f002",
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "742f514a0d13629e",
   "slug": "cerkio",
   "lang": "en",
@@ -2061,14 +1837,6 @@
   "lang": "fr",
   "block": "body",
   "file": "openings.json",
-  "outcome": "already"
- },
- {
-  "id": "74a41a2e8ae1d2df",
-  "slug": "draw-the-path-puzzle",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -2120,12 +1888,20 @@
   "outcome": "already"
  },
  {
+  "id": "772d4a411a38e498",
+  "slug": "2048",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "77da3f8b229fd8c5",
   "slug": "mini-springs",
   "lang": "ar",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "78150b9a744d75ff",
@@ -2141,15 +1917,7 @@
   "lang": "fr",
   "block": "body",
   "file": "50_reconciled_4.json",
-  "outcome": "already"
- },
- {
-  "id": "79eb87d33411b095",
-  "slug": "colored-water-and-pin",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "7b6c2462d4746968",
@@ -2200,35 +1968,11 @@
   "outcome": "already"
  },
  {
-  "id": "7ca16b5a066e24e9",
-  "slug": "arrow-escape-maze-puzzle",
-  "lang": "en",
+  "id": "7db91c83fe2fc1b8",
+  "slug": "bouncy-dunk",
+  "lang": "ar",
   "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
-  "id": "7caa6a0a6d506676",
-  "slug": "colony-flow",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
-  "id": "7f1e73516edafda2",
-  "slug": "beach-bowling-3d",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
-  "id": "7f5718baa0a1200f",
-  "slug": "breakit",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
@@ -2256,11 +2000,11 @@
   "outcome": "already"
  },
  {
-  "id": "806abbe36a4e4a51",
-  "slug": "dd-blocky",
-  "lang": "en",
-  "block": "li",
-  "file": "device_claims_2.json",
+  "id": "804a27247a4f2487",
+  "slug": "colony-flow",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
@@ -2277,7 +2021,7 @@
   "lang": "en",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "83625afde0bbda54",
@@ -2293,7 +2037,7 @@
   "lang": "en",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "8495629c3e305f45",
@@ -2328,12 +2072,20 @@
   "outcome": "already"
  },
  {
+  "id": "86806af83d006284",
+  "slug": "drop-planets",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "87d0edd78e72cf35",
   "slug": "mini-springs",
   "lang": "fr",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "8883b6141d3a0ffe",
@@ -2373,15 +2125,7 @@
   "lang": "ar",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
- },
- {
-  "id": "8ad4168ce5ffc1e4",
-  "slug": "draw-save-puzzle",
-  "lang": "en",
-  "block": "h2",
-  "file": "device_claims_2.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "8b4309459b256dc7",
@@ -2408,12 +2152,12 @@
   "outcome": "spans"
  },
  {
-  "id": "8c48cb2195feeacc",
-  "slug": "connect-3",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "spans"
+  "id": "8c6c7f5758e85f1e",
+  "slug": "galactic-pixel-storm",
+  "lang": "fr",
+  "block": "body",
+  "file": "56_thin_seven.json",
+  "outcome": "already"
  },
  {
   "id": "8c8e0de9e084813f",
@@ -2429,22 +2173,6 @@
   "lang": "fr",
   "block": "body",
   "file": "10_backfill_08.json",
-  "outcome": "already"
- },
- {
-  "id": "8cf7d18ad7ebb374",
-  "slug": "cut-the-rope-magic",
-  "lang": "en",
-  "block": "h3",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
-  "id": "8d3278b0a1d080d2",
-  "slug": "connect-3",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -2504,6 +2232,14 @@
   "outcome": "already"
  },
  {
+  "id": "90226f66da226518",
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "90ec57e246b31deb",
   "slug": "tiny-tomb",
   "lang": "ar",
@@ -2520,27 +2256,11 @@
   "outcome": "already"
  },
  {
-  "id": "915d266a1fe6d1e4",
-  "slug": "checkers-legend",
-  "lang": "en",
-  "block": "faq-schema",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "915f3bd9a616c48d",
   "slug": "injection-invasion",
   "lang": "fr",
   "block": "body",
   "file": "43_copy_injection_mini_pull.json",
-  "outcome": "already"
- },
- {
-  "id": "917390e9f9969bf6",
-  "slug": "bubble-shooter-pop",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -2552,14 +2272,6 @@
   "outcome": "already"
  },
  {
-  "id": "923b89830b208a40",
-  "slug": "checkers-legend",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "925220114cdd0a70",
   "slug": "pull-the-thread-puzzle",
   "lang": "fr",
@@ -2568,12 +2280,12 @@
   "outcome": "already"
  },
  {
-  "id": "9273c4290c628371",
-  "slug": "war-of-tanks-3d",
-  "lang": "ar",
+  "id": "92b6eb819879e2f8",
+  "slug": "ball-sort-puzzle-game",
+  "lang": "fr",
   "block": "body",
-  "file": "10_backfill_01.json",
-  "outcome": "spans"
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
  },
  {
   "id": "939e2eba865409a5",
@@ -2592,6 +2304,14 @@
   "outcome": "already"
  },
  {
+  "id": "9526a2b0018b8d54",
+  "slug": "2048",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "9533b2bf87489f66",
   "slug": "sand-truck",
   "lang": "fr",
@@ -2605,14 +2325,6 @@
   "lang": "en",
   "block": "p",
   "file": "24_tower_crush_en_fr.json",
-  "outcome": "already"
- },
- {
-  "id": "9777cf0b443f4816",
-  "slug": "bricks-breaker-deluxe",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
   "outcome": "already"
  },
  {
@@ -2684,7 +2396,7 @@
   "slug": "toss-ammo",
   "lang": "en",
   "block": "body",
-  "file": "edge_margin_2.json",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -2696,27 +2408,19 @@
   "outcome": "spans"
  },
  {
-  "id": "9d94ca83c43c6e34",
-  "slug": "cut-the-rope-magic",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "spans"
- },
- {
-  "id": "9da79a26a3177b13",
-  "slug": "daruma-matching",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
+  "id": "9d36d71ea62d320f",
+  "slug": "tic-tac-toe-mania",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
-  "id": "9e4517a2f8665c32",
-  "slug": "bricks-breaker-deluxe",
+  "id": "9e1c1de7f90e5e3f",
+  "slug": "bouncy-dunk",
   "lang": "en",
   "block": "body",
-  "file": "device_claims_1.json",
+  "file": "54_reanchor_device.json",
   "outcome": "already"
  },
  {
@@ -2733,22 +2437,6 @@
   "lang": "ar",
   "block": "spec",
   "file": "28_boost_balloon_phone_fix.json",
-  "outcome": "already"
- },
- {
-  "id": "9f925672186fa8ee",
-  "slug": "colored-water-and-pin",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
-  "id": "a00a001d4804f66c",
-  "slug": "breakit",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
   "outcome": "already"
  },
  {
@@ -2845,7 +2533,7 @@
   "lang": "fr",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "a782c182e30022de",
@@ -2853,14 +2541,6 @@
   "lang": "fr",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
- },
- {
-  "id": "a8a726d24fcab75d",
-  "slug": "buba-jumpe",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -2876,7 +2556,7 @@
   "slug": "toss-ammo",
   "lang": "fr",
   "block": "body",
-  "file": "edge_margin_2.json",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -2885,15 +2565,7 @@
   "lang": "ar",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
- },
- {
-  "id": "aacd5f6eed994706",
-  "slug": "draw-the-path-puzzle",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "ab61f06c66644202",
@@ -2933,6 +2605,14 @@
   "lang": "ar",
   "block": "faq-markup",
   "file": "28_boost_balloon_phone_fix.json",
+  "outcome": "already"
+ },
+ {
+  "id": "ad941246afe3b0d2",
+  "slug": "connect-3",
+  "lang": "en",
+  "block": "body",
+  "file": "54_reanchor_device.json",
   "outcome": "already"
  },
  {
@@ -3088,14 +2768,6 @@
   "outcome": "already"
  },
  {
-  "id": "b46e9dfda74ca6fb",
-  "slug": "mad-racing-hill-climb",
-  "lang": "ar",
-  "block": "body",
-  "file": "kept_followups_3.json",
-  "outcome": "spans"
- },
- {
   "id": "b478fa8b0b1636c3",
   "slug": "bouncing-egg",
   "lang": "en",
@@ -3160,14 +2832,6 @@
   "outcome": "already"
  },
  {
-  "id": "b7ea2ce6fd30b4df",
-  "slug": "arrow-escape-maze-puzzle",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
- },
- {
   "id": "b80f38976fe56171",
   "slug": "subway-sprint-3d",
   "lang": "ar",
@@ -3181,7 +2845,7 @@
   "lang": "en",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "b92862b97a04c7d9",
@@ -3189,6 +2853,14 @@
   "lang": "fr",
   "block": "body",
   "file": "10_backfill_09.json",
+  "outcome": "already"
+ },
+ {
+  "id": "b93496fe7f85c7a4",
+  "slug": "chasinghunters",
+  "lang": "ar",
+  "block": "body",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -3288,6 +2960,14 @@
   "outcome": "already"
  },
  {
+  "id": "c0b904d8c523e0eb",
+  "slug": "color-blocks",
+  "lang": "en",
+  "block": "body",
+  "file": "54_reanchor_device.json",
+  "outcome": "already"
+ },
+ {
   "id": "c0c5a9b5821f5e8e",
   "slug": "snow-mo-cannon-shooting-game",
   "lang": "en",
@@ -3304,20 +2984,12 @@
   "outcome": "spans"
  },
  {
-  "id": "c18c6729e2df11cc",
-  "slug": "drop-planets",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "spans"
- },
- {
-  "id": "c2109308e9f6b739",
-  "slug": "jelly-mash",
+  "id": "c30d63cac2d0391a",
+  "slug": "galactic-pixel-storm",
   "lang": "ar",
   "block": "body",
-  "file": "10_backfill_07.json",
-  "outcome": "spans"
+  "file": "56_thin_seven.json",
+  "outcome": "already"
  },
  {
   "id": "c3728439e0a17efc",
@@ -3330,14 +3002,6 @@
  {
   "id": "c3d42094d4d91baf",
   "slug": "chasinghunters",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_1.json",
-  "outcome": "already"
- },
- {
-  "id": "c3e5e9741e0b8f10",
-  "slug": "mad-racing-hill-climb",
   "lang": "ar",
   "block": "body",
   "file": "inventory_1.json",
@@ -3368,6 +3032,14 @@
   "outcome": "already"
  },
  {
+  "id": "c56e55defd231538",
+  "slug": "mad-racing-hill-climb",
+  "lang": "ar",
+  "block": "body",
+  "file": "56_thin_seven.json",
+  "outcome": "already"
+ },
+ {
   "id": "c5b3419119531ee6",
   "slug": "fire-and-water-stickman",
   "lang": "en",
@@ -3384,28 +3056,28 @@
   "outcome": "already"
  },
  {
+  "id": "c5e43b9166ef01ef",
+  "slug": "galactic-pixel-storm",
+  "lang": "en",
+  "block": "body",
+  "file": "56_thin_seven.json",
+  "outcome": "already"
+ },
+ {
+  "id": "c67e5175e3e4213b",
+  "slug": "beach-bowling-3d",
+  "lang": "en",
+  "block": "body",
+  "file": "54_reanchor_device.json",
+  "outcome": "already"
+ },
+ {
   "id": "c76c10cd53770874",
   "slug": "bouncy-dunk",
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
   "outcome": "already"
- },
- {
-  "id": "c784149ea93a2642",
-  "slug": "tic-tac-toe-mania",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
- },
- {
-  "id": "c7847821d5842ffb",
-  "slug": "jelly-mash",
-  "lang": "en",
-  "block": "body",
-  "file": "10_backfill_07.json",
-  "outcome": "spans"
  },
  {
   "id": "c7a7fa67b2218c93",
@@ -3440,11 +3112,19 @@
   "outcome": "already"
  },
  {
-  "id": "c8506adc50257548",
-  "slug": "tic-tac-toe-mania",
+  "id": "c8253d476b2be3c6",
+  "slug": "mad-racing-hill-climb",
   "lang": "en",
   "block": "body",
-  "file": "device_claims_1.json",
+  "file": "56_thin_seven.json",
+  "outcome": "already"
+ },
+ {
+  "id": "c8402d2d654f7488",
+  "slug": "color-blocks",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
@@ -3512,6 +3192,14 @@
   "outcome": "already"
  },
  {
+  "id": "cc22bf7a1493bd96",
+  "slug": "tic-tac-toe-mania",
+  "lang": "en",
+  "block": "body",
+  "file": "54_reanchor_device.json",
+  "outcome": "already"
+ },
+ {
   "id": "cccf5ba5067246fe",
   "slug": "pull-the-thread-puzzle",
   "lang": "ar",
@@ -3576,19 +3264,19 @@
   "outcome": "already"
  },
  {
+  "id": "d06ab334e87e893a",
+  "slug": "colony-flow",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "d08e10d98a184939",
   "slug": "pull-the-thread-puzzle",
   "lang": "en",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
- },
- {
-  "id": "d0d507ea0c4b8f59",
-  "slug": "dispatch-panic",
-  "lang": "en",
-  "block": "h2",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -3616,11 +3304,11 @@
   "outcome": "already"
  },
  {
-  "id": "d2005b4349527bed",
-  "slug": "war-of-tanks-3d",
+  "id": "d15ec11898f5f5e1",
+  "slug": "color-blocks",
   "lang": "ar",
-  "block": "faq",
-  "file": "10_backfill_01.json",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
@@ -3637,7 +3325,7 @@
   "lang": "fr",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "d40daaed9c48a658",
@@ -3669,7 +3357,7 @@
   "lang": "fr",
   "block": "body",
   "file": "edge_twenty.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "d4d6bc336a310e4e",
@@ -3677,15 +3365,7 @@
   "lang": "en",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "already"
- },
- {
-  "id": "d52bc79495fadf32",
-  "slug": "draw-the-path-puzzle",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "d626186a1a17b946",
@@ -3696,20 +3376,28 @@
   "outcome": "already"
  },
  {
+  "id": "d75b21522affbcd0",
+  "slug": "basketball-stars",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
+  "id": "d78407bbe5df1b8b",
+  "slug": "cut-the-rope-magic",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "d79440c0902c4970",
   "slug": "snow-mo-cannon-shooting-game",
   "lang": "ar",
   "block": "body",
   "file": "openings.json",
   "outcome": "already"
- },
- {
-  "id": "d7ecd9ee4692e5f0",
-  "slug": "2048",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
  },
  {
   "id": "d88a7dd4f7d2efee",
@@ -3728,20 +3416,20 @@
   "outcome": "already"
  },
  {
-  "id": "d990c60ed928bf3d",
-  "slug": "cut-the-rope-experiments",
-  "lang": "en",
-  "block": "li",
-  "file": "device_claims_2.json",
+  "id": "d9740f5ff608ceb0",
+  "slug": "beach-bowling-3d",
+  "lang": "fr",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
-  "id": "d9ab0d193d35f1a8",
-  "slug": "jelly-mash",
-  "lang": "fr",
+  "id": "d9e0e6feabda8938",
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "en",
   "block": "body",
-  "file": "10_backfill_07.json",
-  "outcome": "spans"
+  "file": "54_reanchor_device.json",
+  "outcome": "already"
  },
  {
   "id": "d9e78f41dac932a1",
@@ -3773,6 +3461,22 @@
   "lang": "ar",
   "block": "body",
   "file": "inventory_2.json",
+  "outcome": "already"
+ },
+ {
+  "id": "dc2456cae373d386",
+  "slug": "chasinghunters",
+  "lang": "en",
+  "block": "body",
+  "file": "56_thin_seven.json",
+  "outcome": "already"
+ },
+ {
+  "id": "dc96487ce25ddf13",
+  "slug": "basketball-stars",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
@@ -3808,22 +3512,6 @@
   "outcome": "already"
  },
  {
-  "id": "de124b875fca60f9",
-  "slug": "color-blocks",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "spans"
- },
- {
-  "id": "de5a27b36fe6910c",
-  "slug": "arrow-escape-maze-puzzle",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
- },
- {
   "id": "dea2718356010b3f",
   "slug": "bouncing-egg",
   "lang": "ar",
@@ -3844,7 +3532,7 @@
   "slug": "toss-ammo",
   "lang": "ar",
   "block": "body",
-  "file": "edge_margin_2.json",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -3853,14 +3541,6 @@
   "lang": "ar",
   "block": "body",
   "file": "36_arabic_junk_and_short.json",
-  "outcome": "already"
- },
- {
-  "id": "e077346ab7dab252",
-  "slug": "cut-the-rope",
-  "lang": "en",
-  "block": "li",
-  "file": "device_claims_2.json",
   "outcome": "already"
  },
  {
@@ -3976,6 +3656,14 @@
   "outcome": "already"
  },
  {
+  "id": "e52d71cab0940620",
+  "slug": "draw-save-puzzle",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
+  "outcome": "already"
+ },
+ {
   "id": "e54d1f477a825d90",
   "slug": "sand-truck",
   "lang": "ar",
@@ -3992,11 +3680,11 @@
   "outcome": "already"
  },
  {
-  "id": "e66eec6c51b6b445",
-  "slug": "color-blocks",
-  "lang": "en",
-  "block": "h2",
-  "file": "device_claims_2.json",
+  "id": "e686ae8f2a5e6650",
+  "slug": "ball-sort-puzzle-game",
+  "lang": "ar",
+  "block": "body",
+  "file": "55_reanchor_device_parity.json",
   "outcome": "already"
  },
  {
@@ -4032,14 +3720,6 @@
   "outcome": "already"
  },
  {
-  "id": "e8b5bdee3981b8f3",
-  "slug": "tic-tac-toe-mania",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
   "id": "e8ecd5e49de594d6",
   "slug": "parmesan-partisan",
   "lang": "en",
@@ -4048,19 +3728,19 @@
   "outcome": "already"
  },
  {
-  "id": "e904a72f45a87b25",
-  "slug": "bricks-breaker-deluxe",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
   "id": "e98d0159d34169e6",
   "slug": "cerkio",
   "lang": "ar",
   "block": "body",
   "file": "26_backfill_fix_ar_three.json",
+  "outcome": "already"
+ },
+ {
+  "id": "e9f156968042626f",
+  "slug": "ball-sort-puzzle-game",
+  "lang": "en",
+  "block": "body",
+  "file": "54_reanchor_device.json",
   "outcome": "already"
  },
  {
@@ -4088,28 +3768,12 @@
   "outcome": "already"
  },
  {
-  "id": "ebf8990c6b276f4e",
-  "slug": "breakit",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "already"
- },
- {
   "id": "ec8f7bcfad2c054a",
   "slug": "checkers-legend",
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
   "outcome": "already"
- },
- {
-  "id": "ecac11ba43ca97c7",
-  "slug": "2048",
-  "lang": "en",
-  "block": "body",
-  "file": "device_claims_1.json",
-  "outcome": "spans"
  },
  {
   "id": "ece7fe6ae689e00a",
@@ -4125,6 +3789,14 @@
   "lang": "fr",
   "block": "body",
   "file": "25_backfill_14.json",
+  "outcome": "spans"
+ },
+ {
+  "id": "ee3cada00670f1d0",
+  "slug": "archer-2023",
+  "lang": "fr",
+  "block": "body",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -4173,6 +3845,14 @@
   "lang": "fr",
   "block": "body",
   "file": "edge_twenty.json",
+  "outcome": "spans"
+ },
+ {
+  "id": "f3a9c7d163480f9a",
+  "slug": "archer-2023",
+  "lang": "ar",
+  "block": "body",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -4232,14 +3912,6 @@
   "outcome": "already"
  },
  {
-  "id": "fa5435e43ce148db",
-  "slug": "colony-flow",
-  "lang": "en",
-  "block": "h2",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "fbe4fba2a9373c92",
   "slug": "mad-racing-hill-climb",
   "lang": "ar",
@@ -4248,11 +3920,27 @@
   "outcome": "spans"
  },
  {
+  "id": "fc7d4b2b65dbf611",
+  "slug": "blocks",
+  "lang": "en",
+  "block": "body",
+  "file": "54_reanchor_device.json",
+  "outcome": "already"
+ },
+ {
   "id": "fc89d933f82bdcfe",
   "slug": "archer-2023",
   "lang": "en",
   "block": "faq",
   "file": "31_faq_nesting_fix.json",
+  "outcome": "already"
+ },
+ {
+  "id": "fca9ec74da2baa41",
+  "slug": "chasinghunters",
+  "lang": "fr",
+  "block": "body",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  },
  {
@@ -4280,14 +3968,6 @@
   "outcome": "already"
  },
  {
-  "id": "fd685ba013e172d2",
-  "slug": "bus-parking-out",
-  "lang": "en",
-  "block": "p",
-  "file": "device_claims_2.json",
-  "outcome": "already"
- },
- {
   "id": "fdd2d006de00a922",
   "slug": "checkers-legend",
   "lang": "fr",
@@ -4309,6 +3989,14 @@
   "lang": "en",
   "block": "body",
   "file": "openings.json",
+  "outcome": "already"
+ },
+ {
+  "id": "ff7fadb605793229",
+  "slug": "mini-springs",
+  "lang": "en",
+  "block": "body",
+  "file": "56_thin_seven.json",
   "outcome": "already"
  }
 ]

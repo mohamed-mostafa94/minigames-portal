@@ -1,0 +1,114 @@
+[
+ {
+  "slug": "2048",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is not for someone who wants speed, action or a story, and it can be quietly frustrating when a random 4 lands in the one square that ruins a careful board. If you want a puzzle with a physical feel rather than a numerical one, try our block puzzle or Mini Golf.</p>",
+  "new_text": "<p>Speed, action and a story are the three things it does not offer, and it can be quietly frustrating when a random 4 lands in the one square that ruins a careful board. If you want a puzzle with a physical feel rather than a numerical one, try our block puzzle or Mini Golf.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait. The engine field reads Not Specified, so the record does not name one.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 769 -> 804"
+ },
+ {
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It also suits a phone in one hand: one tap per decision, no scrolling, no reading, and the level number in the corner to tell you how far you have come.</p>",
+  "new_text": "<p>A phone in one hand also suits it: one tap per decision, no scrolling, no reading, and the level number in the corner to tell you how far you have come.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape and portrait both, so it turns to fit the device. It is built in Construct 3.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 1242 -> 1279"
+ },
+ {
+  "slug": "ball-sort-puzzle-game",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It also suits a short break. A level is a few taps, there is nothing to install and no account to make, and the whole board is on one screen.</p>",
+  "new_text": "<p>A short break also suits it. A level is a few taps, there is nothing to install and no account to make, and the whole board is on one screen.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait. It is built in Cocos.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 1130 -> 1156"
+ },
+ {
+  "slug": "basketball-stars",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is less suited to players who want depth, a career mode or realistic basketball. This is arcade basketball: the ball behaves consistently but the game is about tempo and positioning rather than set plays. That narrowness is the appeal. You will know after one game whether you want another, and usually you do.</p>",
+  "new_text": "<p>Depth, a career mode and realistic basketball are what it is least suited to. This is arcade basketball: the ball behaves consistently but the game is about tempo and positioning rather than set plays. That narrowness is the appeal. You will know after one game whether you want another, and usually you do.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape. The engine field reads Not Specified, so the record does not name one.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 623 -> 656"
+ },
+ {
+  "slug": "beach-bowling-3d",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>That is what makes the shared screen work: you are not playing two separate games, you are playing one lane twice. A player who leaves a single pin standing hands over an easier spare than one who scatters the rack.</p>",
+  "new_text": "<p>What makes the shared screen work is this: you are not playing two separate games, you are playing one lane twice. A player who leaves a single pin standing hands over an easier spare than one who scatters the rack.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait. The engine field reads Not Specified, so the record does not name one.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 673 -> 707"
+ },
+ {
+  "slug": "blocks",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is not for someone who wants speed, levels or a story, and the difficulty curve is entirely self-inflicted: the game never gets faster, you simply run out of room. If you want the same spatial thinking with a snake chasing you, Snake on this site is the same idea with consequences.</p>",
+  "new_text": "<p>Speed, levels and a story are not what it is for, and the difficulty curve is entirely self-inflicted: the game never gets faster, you simply run out of room. If you want the same spatial thinking with a snake chasing you, Snake on this site is the same idea with consequences.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape. It is built in HTML5 and JavaScript.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 752 -> 779"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is a poor fit if you want depth, variety or a basketball game with players on it. This is a tap-and-score loop with one hoop and one bar, and it never becomes anything else. What it does well is fill a minute with a small, clean challenge that you can put down the moment the bar empties.</p>",
+  "new_text": "<p>Depth, variety and a basketball game with players on it are what it is a poor fit for. This is a tap-and-score loop with one hoop and one bar, and it never becomes anything else. What it does well is fill a minute with a small, clean challenge that you can put down the moment the bar empties.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait. The engine field reads Not Specified, so the record does not name one.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 636 -> 670"
+ },
+ {
+  "slug": "colony-flow",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is not a puzzle for someone who wants a hard logic grid. There is no deduction chain here and nothing to solve on paper: the difficulty is in reading a picture quickly and keeping the order of the belt in your head. If that sounds like a pleasant way to spend a break, it is exactly that.</p>",
+  "new_text": "<p>A hard logic grid is not what this puzzle is. There is no deduction chain here and nothing to solve on paper: the difficulty is in reading a picture quickly and keeping the order of the belt in your head. If that sounds like a pleasant way to spend a break, it is exactly that.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape and portrait both. The engine field reads Not Specified, so the record does not name one.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 1119 -> 1153"
+ },
+ {
+  "slug": "color-blocks",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is a poor fit for anyone who wants a story or a fast screen. There is a score, a pause button, a grid and a tray, and the pleasure is in finding where the next piece goes.</p>",
+  "new_text": "<p>A story or a fast screen is what it is a poor fit for. There is a score, a pause button, a grid and a tray, and the pleasure is in finding where the next piece goes.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait. The engine field reads Not Specified, so the record does not name one.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 883 -> 916"
+ },
+ {
+  "slug": "connect-3",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>What this game does not have is a story or a crowded screen. What it gives you is a board, a score and the steady work of finding the next line.</p>",
+  "new_text": "<p>A story and a crowded screen are what this game does not have. What it gives you is a board, a score and the steady work of finding the next line.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape and portrait both. It is built in HTML5 and JavaScript.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 1016 -> 1047"
+ },
+ {
+  "slug": "cut-the-rope-magic",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is not for players who want speed, action or a story. No clock is running and no one is competing with you for time; what keeps you on a level is the three empty star slots at the top of it. What you get is a long, quiet series of small problems, which is a narrower pleasure than it sounds and a hard one to find done well.</p>",
+  "new_text": "<p>Speed, action and a story are not what it is for. No clock is running and no one is competing with you for time; what keeps you on a level is the three empty star slots at the top of it. What you get is a long, quiet series of small problems, which is a narrower pleasure than it sounds and a hard one to find done well.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait. The engine field reads Not Specified, so the record does not name one.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 635 -> 668"
+ },
+ {
+  "slug": "draw-save-puzzle",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>Play it here in the browser, or press Expand on the bar above the game to fill the window with it. Nothing to install, no account needed.</p>",
+  "new_text": "<p>You can play it here in the browser, or press Expand on the bar above the game to fill the window with it. Nothing to install, no account needed.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape. It is built in Unity and runs as WebGL.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 1212 -> 1244"
+ },
+ {
+  "slug": "drop-planets",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>It is not for someone who wants speed or a story, and it is not a game to play while talking to someone, since a single careless drop can cost a run you had been building for a minute. If you like this kind of slow stacking problem, our block puzzle and our bubble puzzles are close relatives.</p>",
+  "new_text": "<p>Speed and a story are not what it is for, and it is not a game to play while talking to someone, since a single careless drop can cost a run you had been building for a minute. If you like this kind of slow stacking problem, our block puzzle and our bubble puzzles are close relatives.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait. It is built in HTML5 and JavaScript.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 848 -> 875"
+ },
+ {
+  "slug": "tic-tac-toe-mania",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>What it does have is replayability of a narrow kind: the positions are few, but they come up fast, and a round costs nothing but the time it takes to tap four squares.</p>",
+  "new_text": "<p>What it has is replayability of a narrow kind: the positions are few, but they come up fast, and a round costs nothing but the time it takes to tap four squares.</p>\n<h2 class=\"sec\">What it runs on</h2>\n<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait. The engine field reads Not Specified, so the record does not name one.</p>",
+  "note": "re-anchored replacement of device_claims rows; the paragraph is reworded at its opening so the new text does not contain the old; p-only 986 -> 1019"
+ }
+]

@@ -1,0 +1,170 @@
+[
+ {
+  "slug": "mini-springs",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 5 December 2023 and last updated on 7 June 2024, which is 6 months between the two. It is built in HTML5 and JavaScript.</p>",
+  "new_text": "<p>The publisher lists the game for the browser on desktop and mobile, in landscape, released on 5 December 2023 and last updated on 7 June 2024, which is 6 months between the two. It is built in HTML5 and JavaScript. The one field the publisher leaves empty is languages: the details give the browser on computer and mobile as the platform and say nothing about what languages the game's own text appears in, so this page does not claim any.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 524 -> 561, prose 572 -> 609"
+ },
+ {
+  "slug": "mini-springs",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 5 ديسمبر 2023 وآخر تحديث في 7 يونيو 2024، أي 6 أشهر بين التاريخين. وبُنيت بمحرّك HTML5 and JavaScript.</p>",
+  "new_text": "<p>يذكر الناشر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 5 ديسمبر 2023 وآخر تحديث في 7 يونيو 2024، أي 6 أشهر بين التاريخين. وبُنيت بمحرّك HTML5 and JavaScript. والحقل الوحيد الذي يتركه الناشر فارغاً هو اللغات: تذكر التفاصيل المتصفّح على الحاسوب والهاتف منصّةً ولا تقول شيئاً عن اللغات التي يظهر بها نصّ اللعبة، فلا تدّعي الصفحة شيئاً.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 403 -> 430, prose 433 -> 460"
+ },
+ {
+  "slug": "mini-springs",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 5 décembre 2023 et mis à jour le 7 juin 2024, soit 6 mois entre les deux. Il est construit en HTML5 and JavaScript.</p>",
+  "new_text": "<p>L'éditeur annonce le jeu pour le navigateur sur ordinateur et mobile, en paysage, sorti le 5 décembre 2023 et mis à jour le 7 juin 2024, soit 6 mois entre les deux. Il est construit en HTML5 and JavaScript. Le seul champ que l'éditeur laisse vide, ce sont les langues : les détails donnent le navigateur sur ordinateur et mobile comme plateforme et ne disent rien des langues dans lesquelles le texte du jeu apparaît, donc cette page n'en revendique aucune.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 509 -> 545, prose 554 -> 590"
+ },
+ {
+  "slug": "injection-invasion",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 26 August 2023 and last updated on 29 August 2023, which is less than a month between the two. It is built in Construct 3.</p>",
+  "new_text": "<p>The publisher lists the game for the browser on desktop and mobile, in landscape, released on 26 August 2023 and last updated on 29 August 2023, which is less than a month between the two. It is built in Construct 3. Three days between release and update is a fix window rather than a second release, and the publisher's details name no developer and no languages, so the record cannot say who built it or what languages it speaks.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 552 -> 587, prose 592 -> 627"
+ },
+ {
+  "slug": "injection-invasion",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 26 أغسطس 2023 وآخر تحديث في 29 أغسطس 2023، أي أقل من شهر بين التاريخين. وبُنيت بمحرّك Construct 3.</p>",
+  "new_text": "<p>يذكر الناشر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 26 أغسطس 2023 وآخر تحديث في 29 أغسطس 2023، أي أقل من شهر بين التاريخين. وبُنيت بمحرّك Construct 3. والثلاثة أيام بين الإصدار والتحديث نافذة إصلاح لا إصدار ثانٍ، وتفاصيل الناشر لا تسمّي مطوّراً ولا تذكر لغات، فلا يستطيع السجل أن يقول من بناها ولا بأي لغات تتكلّم.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 398 -> 425, prose 428 -> 455"
+ },
+ {
+  "slug": "injection-invasion",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 26 août 2023 et mis à jour le 29 août 2023, soit moins d'un mois entre les deux. Il est construit en Construct 3.</p>",
+  "new_text": "<p>L'éditeur annonce le jeu pour le navigateur sur ordinateur et mobile, en paysage, sorti le 26 août 2023 et mis à jour le 29 août 2023, soit moins d'un mois entre les deux. Il est construit en Construct 3. Trois jours entre la sortie et la mise à jour, c'est une fenêtre de correction plutôt qu'une seconde sortie, et les détails de l'éditeur ne nomment ni développeur ni langues : la fiche ne peut donc pas dire qui l'a construit ni quelles langues il parle.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 545 -> 585, prose 585 -> 625"
+ },
+ {
+  "slug": "galactic-pixel-storm",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 26 August 2023 and last updated on 29 August 2023, which is less than a month between the two. It is built in Construct 3.</p>",
+  "new_text": "<p>The publisher lists the game for the browser on desktop and mobile, in portrait, released on 26 August 2023 and last updated on 29 August 2023, which is less than a month between the two. It is built in Construct 3. Both dates are the same as Injection Invasion's on the same publisher's site, and both are built in Construct 3, so the two shipped in the same week. Neither record names a developer or a language.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 540 -> 573, prose 607 -> 640"
+ },
+ {
+  "slug": "galactic-pixel-storm",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 26 أغسطس 2023 وآخر تحديث في 29 أغسطس 2023، أي أقل من شهر بين التاريخين. وبُنيت بمحرّك Construct 3.</p>",
+  "new_text": "<p>يذكر الناشر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 26 أغسطس 2023 وآخر تحديث في 29 أغسطس 2023، أي أقل من شهر بين التاريخين. وبُنيت بمحرّك Construct 3. والتاريخان نفسهما في لعبة Injection Invasion على موقع الناشر نفسه، وكلتاهما مبنية بـ Construct 3، فالعبتان صدرتا في الأسبوع نفسه. ولا يسمّي أي من السجلين مطوّراً ولا لغة.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 385 -> 411, prose 432 -> 458"
+ },
+ {
+  "slug": "galactic-pixel-storm",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, sorti le 26 août 2023 et mis à jour le 29 août 2023, soit moins d'un mois entre les deux. Il est construit en Construct 3.</p>",
+  "new_text": "<p>L'éditeur annonce le jeu pour le navigateur sur ordinateur et mobile, en portrait, sorti le 26 août 2023 et mis à jour le 29 août 2023, soit moins d'un mois entre les deux. Il est construit en Construct 3. Les deux dates sont celles d'Injection Invasion sur le même site d'éditeur, et les deux sont faites sous Construct 3 : elles sont sorties la même semaine. Aucune des deux fiches ne nomme de développeur ni de langue.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 556 -> 588, prose 621 -> 653"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 17 November 2022 and last updated on 7 August 2024, which is 1 year and 8 months between the two. It is built in Construct 2.</p>",
+  "new_text": "<p>The publisher lists the game for the browser on desktop and mobile, in portrait, released on 17 November 2022 and last updated on 7 August 2024, which is 1 year and 8 months between the two. It is built in Construct 2. One year and eight months separate the release from the only update on the record, and the details name no developer and no languages, so the page says neither.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 544 -> 570, prose 593 -> 619"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 17 نوفمبر 2022 وآخر تحديث في 7 أغسطس 2024، أي سنة و8 أشهر بين التاريخين. وبُنيت بمحرّك Construct 2.</p>",
+  "new_text": "<p>يذكر الناشر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 17 نوفمبر 2022 وآخر تحديث في 7 أغسطس 2024، أي سنة و8 أشهر بين التاريخين. وبُنيت بمحرّك Construct 2. وسنة وثمانية أشهر تفصل الإصدار عن التحديث الوحيد في السجل، ولا تسمّي التفاصيل مطوّراً ولا لغات، فالصفحة لا تقول أياً منهما.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 405 -> 424, prose 433 -> 452"
+ },
+ {
+  "slug": "archer-2023",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, sorti le 17 novembre 2022 et mis à jour le 7 août 2024, soit 1 an et 8 mois entre les deux. Il est construit en Construct 2.</p>",
+  "new_text": "<p>L'éditeur annonce le jeu pour le navigateur sur ordinateur et mobile, en portrait, sorti le 17 novembre 2022 et mis à jour le 7 août 2024, soit 1 an et 8 mois entre les deux. Il est construit en Construct 2. Un an et huit mois séparent la sortie de l'unique mise à jour de la fiche, et les détails ne nomment ni développeur ni langues : la page ne dit ni l'un ni l'autre.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 536 -> 564, prose 580 -> 608"
+ },
+ {
+  "slug": "chasinghunters",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 27 October 2023 and last updated on 1 April 2025, which is 1 year and 5 months between the two. The publisher does not name an engine.</p>",
+  "new_text": "<p>The publisher lists the game for the browser on desktop and mobile, in portrait, released on 27 October 2023 and last updated on 1 April 2025, which is 1 year and 5 months between the two. The publisher does not name an engine. Two fields are worth quoting as they stand: the engine field reads Not Specified rather than naming one, and the language list holds a single entry, English. No developer is named.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 584 -> 612, prose 651 -> 679"
+ },
+ {
+  "slug": "chasinghunters",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 27 أكتوبر 2023 وآخر تحديث في 1 أبريل 2025، أي سنة و5 أشهر بين التاريخين. ولا يسمّي الناشر محرّكاً لها.</p>",
+  "new_text": "<p>يذكر الناشر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار رأسي، صدرت في 27 أكتوبر 2023 وآخر تحديث في 1 أبريل 2025، أي سنة و5 أشهر بين التاريخين. ولا يسمّي الناشر محرّكاً لها. وحقلان يستحقّان النقل كما هما: حقل المحرّك يقرأ Not Specified بدل أن يسمّي محرّكاً، وقائمة اللغات فيها مدخل واحد هو الإنجليزية. ولا اسم لمطوّر.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 398 -> 420, prose 434 -> 456"
+ },
+ {
+  "slug": "chasinghunters",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, sorti le 27 octobre 2023 et mis à jour le 1er avril 2025, soit 1 an et 5 mois entre les deux. L'éditeur ne nomme aucun moteur.</p>",
+  "new_text": "<p>L'éditeur annonce le jeu pour le navigateur sur ordinateur et mobile, en portrait, sorti le 27 octobre 2023 et mis à jour le 1er avril 2025, soit 1 an et 5 mois entre les deux. L'éditeur ne nomme aucun moteur. Deux champs méritent d'être cités tels quels : le champ moteur affiche Not Specified au lieu d'en nommer un, et la liste des langues ne contient qu'une entrée, l'anglais. Aucun développeur n'est nommé.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 573 -> 600, prose 644 -> 671"
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 16 May 2022 and last updated on 22 August 2022, which is 3 months between the two. It is built in Construct 3.</p>",
+  "new_text": "<p>The publisher lists the game for the browser on desktop and mobile, in landscape, released on 16 May 2022 and last updated on 22 August 2022, which is 3 months between the two. It is built in Construct 3. The details name no developer and no languages, so the record stops at the three months between its two dates.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 497 -> 514, prose 564 -> 581"
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>على صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 16 مايو 2022 وآخر تحديث في 22 أغسطس 2022، أي 3 أشهر بين التاريخين. وبُنيت بمحرّك Construct 3.</p>",
+  "new_text": "<p>يذكر الناشر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، صدرت في 16 مايو 2022 وآخر تحديث في 22 أغسطس 2022، أي 3 أشهر بين التاريخين. وبُنيت بمحرّك Construct 3. ولا تسمّي التفاصيل مطوّراً ولا لغات، فيقف السجل عند الأشهر الثلاثة بين تاريخيه.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 400 -> 411, prose 426 -> 437"
+ },
+ {
+  "slug": "mad-racing-hill-climb",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 16 mai 2022 et mis à jour le 22 août 2022, soit 3 mois entre les deux. Il est construit en Construct 3.</p>",
+  "new_text": "<p>L'éditeur annonce le jeu pour le navigateur sur ordinateur et mobile, en paysage, sorti le 16 mai 2022 et mis à jour le 22 août 2022, soit 3 mois entre les deux. Il est construit en Construct 3. Les détails ne nomment ni développeur ni langues : la fiche s'arrête aux trois mois entre ses deux dates.</p>",
+  "note": "continuation of the closing panel paragraph, reworded at its opening so the new text does not contain the old; one row per paragraph; p-only 504 -> 517, prose 569 -> 582"
+ },
+ {
+  "slug": "toss-ammo",
+  "lang": "en",
+  "block": "body",
+  "old_text": "<p>Rating 9.2 from 106 votes, built in HTML5 and JavaScript, browser on desktop, mobile and tablet, landscape and portrait, released on 16 October 2026 and updated the same day. A nine from just over a hundred votes is a strong first reading for a supply game, and the same-day update suggests the launch build is still the only build.</p>",
+  "new_text": "<p>A rating of 9.2 from 106 votes, built in HTML5 and JavaScript, browser on desktop, mobile and tablet, landscape and portrait, released on 16 October 2026 and updated the same day. A nine from just over a hundred votes is a strong first reading for a supply game, and the same-day update suggests the launch build is still the only build. The details name no developer and no languages, so the record cannot say who built it or what languages the game itself speaks.</p>",
+  "note": "continuation of the numbers paragraph, opening reworded so the new text does not contain the old; p-only 546 -> 571, prose 633 -> 658"
+ },
+ {
+  "slug": "toss-ammo",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>تقييم 9.2 من 106 تصويتاً، والمحرك HTML5 وجافاسكربت، ولعبة متصفح على الحاسوب والهاتف والجهاز اللوحي، بالوضعين الأفقي والطولي، صدرت في 16 أكتوبر 2026 وتحدّثت في اليوم نفسه. وتسعة من مئة تصويت قراءة أولى قوية للعبة إمداد، والتحديث في اليوم نفسه يوحي بأن نسخة الإطلاق هي النسخة الوحيدة حتى الآن.</p>",
+  "new_text": "<p>التقييم 9.2 من 106 تصويتات، والمحرك HTML5 وجافاسكربت، ولعبة متصفح على الحاسوب والهاتف والجهاز اللوحي، بالوضعين الأفقي والطولي، صدرت في 16 أكتوبر 2026 وتحدّثت في اليوم نفسه. وتسعة من مئة تصويت قراءة أولى قوية للعبة إمداد، والتحديث في اليوم نفسه يوحي بأن نسخة الإطلاق هي النسخة الوحيدة حتى الآن. ولا تسمّي التفاصيل مطوّراً ولا لغات، فلا يستطيع السجل أن يقول من بناها ولا بأي لغات تتكلّم اللعبة.</p>",
+  "note": "continuation of the numbers paragraph, opening reworded so the new text does not contain the old; p-only 397 -> 415, prose 432 -> 450"
+ },
+ {
+  "slug": "toss-ammo",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Note de 9,2 sur 106 votes, réalisé en HTML5 et JavaScript, dans le navigateur sur ordinateur, mobile et tablette, en paysage et en portrait, sorti le 16 octobre 2026 et mis à jour le jour même. Un neuf sur un peu plus de cent votes est une première lecture solide pour un jeu d'approvisionnement, et la mise à jour du jour même suggère que la version de lancement est encore la seule.</p>",
+  "new_text": "<p>La note affichée est de 9,2 sur 106 votes. Le jeu est réalisé en HTML5 et JavaScript, dans le navigateur sur ordinateur, mobile et tablette, en paysage et en portrait, sorti le 16 octobre 2026 et mis à jour le jour même. Un neuf sur un peu plus de cent votes est une première lecture solide pour un jeu d'approvisionnement, et la mise à jour du jour même suggère que la version de lancement est encore la seule. Les détails ne nomment ni développeur ni langues : la fiche ne peut donc pas dire qui l'a construit ni quelles langues le jeu parle.</p>",
+  "note": "continuation of the numbers paragraph, opening reworded so the new text does not contain the old; p-only 569 -> 599, prose 660 -> 690"
+ }
+]

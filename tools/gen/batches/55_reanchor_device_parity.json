@@ -1,0 +1,226 @@
+[
+ {
+  "slug": "2048",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>هذه نسخة مبنية لهذا الموقع وتعمل داخل المتصفح، وأهم ما فيها أنها تترك لك اختيار حجم الشبكة من الأزرار فوق اللوحة: كلاسيكية 4×4، أو أوسع 5×5.</p>",
+  "new_text": "<p>نسخة مبنية لهذا الموقع تعمل داخل المتصفح، وأهم ما فيها أنها تترك لك اختيار حجم الشبكة من الأزرار فوق اللوحة: كلاسيكية 4×4، أو أوسع 5×5. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار طولي، وحقل المحرّك يقرأ Not Specified فلا يسمّي السجل محرّكاً.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 690 -> 709"
+ },
+ {
+  "slug": "2048",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Ce n'est pas pour qui cherche de la vitesse, de l'action ou une histoire, et cela peut être discrètement frustrant quand un 4 aléatoire tombe sur la seule case qui ruine un plateau soigné. Pour un puzzle plus physique que numérique, essayez notre jeu de blocs ou Mini Golf.</p>",
+  "new_text": "<p>Qui cherche de la vitesse, de l'action ou une histoire n'y trouvera pas son compte, et cela peut être discrètement frustrant quand un 4 aléatoire tombe sur la seule case qui ruine un plateau soigné. Pour un puzzle plus physique que numérique, essayez notre jeu de blocs ou Mini Golf. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, et le champ moteur affiche Not Specified : la fiche ne nomme donc aucun moteur.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 769 -> 802"
+ },
+ {
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>ويناسب أيضاً هاتفاً في يد واحدة: لمسة لكل قرار، بلا تمرير وبلا قراءة، ورقم المرحلة في الزاوية يقول أين وصلت.</p>",
+  "new_text": "<p>هاتف في يد واحدة يناسبه أيضاً: لمسة لكل قرار، بلا تمرير وبلا قراءة، ورقم المرحلة في الزاوية يقول أين وصلت. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بالإطارين الأفقي والطولي، وبُنيت بمحرّك Construct 3.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 815 -> 831"
+ },
+ {
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Cela convient aussi à un téléphone tenu d'une main : un toucher par décision, pas de défilement, pas de lecture, et le numéro de niveau dans le coin pour dire où vous en êtes.</p>",
+  "new_text": "<p>Un téléphone tenu d'une main lui convient aussi : un toucher par décision, pas de défilement, pas de lecture, et le numéro de niveau dans le coin pour dire où vous en êtes. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage et en portrait, Il est construit en Construct 3.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 1318 -> 1344"
+ },
+ {
+  "slug": "ball-sort-puzzle-game",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>وتناسب أيضاً استراحة قصيرة. المرحلة بضع لمسات، ولا شيء يُثبَّت ولا حساب يُنشأ، واللوح كلّه على شاشة واحدة.</p>",
+  "new_text": "<p>استراحة قصيرة تناسبها أيضاً. المرحلة بضع لمسات، ولا شيء يُثبَّت ولا حساب يُنشأ، واللوح كلّه على شاشة واحدة. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار طولي، وبُنيت بمحرّك Cocos.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 651 -> 665"
+ },
+ {
+  "slug": "ball-sort-puzzle-game",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Cela convient aussi à une courte pause. Un niveau, c'est quelques touchers, il n'y a rien à installer et pas de compte à créer, et tout le plateau tient sur un écran.</p>",
+  "new_text": "<p>Une courte pause lui convient aussi. Un niveau, c'est quelques touchers, il n'y a rien à installer et pas de compte à créer, et tout le plateau tient sur un écran. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, Il est construit en Cocos.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 1111 -> 1133"
+ },
+ {
+  "slug": "basketball-stars",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>وهي أقل مناسبة لمن يريد عمقاً أو مسار مسيرة أو كرة سلة واقعية. هذه كرة سلة أركيد: الكرة تتصرف بثبات، لكن اللعبة عن الإيقاع والتموضع لا عن الجمل الخططية. وهذا الضيق هو الجاذبية نفسها. ستعرف بعد مباراة واحدة إن كنت تريد أخرى، وفي الغالب تريد.</p>",
+  "new_text": "<p>من يريد عمقاً أو مسار مسيرة أو كرة سلة واقعية يجدها أقل مناسبة. هذه كرة سلة أركيد: الكرة تتصرف بثبات، لكن اللعبة عن الإيقاع والتموضع لا عن الجمل الخططية. وهذا الضيق هو الجاذبية نفسها. ستعرف بعد مباراة واحدة إن كنت تريد أخرى، وفي الغالب تريد. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، وحقل المحرّك يقرأ Not Specified فلا يسمّي السجل محرّكاً.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 605 -> 625"
+ },
+ {
+  "slug": "basketball-stars",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>C'est moins fait pour ceux qui cherchent de la profondeur, un mode carrière ou du basket réaliste. C'est du basket d'arcade : le ballon se comporte de façon régulière, mais le jeu porte sur le tempo et le placement, pas sur des systèmes de jeu. Cette étroitesse est justement l'attrait. On sait après une partie si on en veut une autre, et en général on en veut une autre.</p>",
+  "new_text": "<p>Ceux qui cherchent de la profondeur, un mode carrière ou du basket réaliste y trouveront moins leur compte. C'est du basket d'arcade : le ballon se comporte de façon régulière, mais le jeu porte sur le tempo et le placement, pas sur des systèmes de jeu. Cette étroitesse est justement l'attrait. On sait après une partie si on en veut une autre, et en général on en veut une autre. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, et le champ moteur affiche Not Specified : la fiche ne nomme donc aucun moteur.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 679 -> 712"
+ },
+ {
+  "slug": "beach-bowling-3d",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>ولوحة النتائج في أعلى المسار تحمل صفًّا لكل لاعب وثلاث رميات في الشوط، فحين يلعب شخصان على هاتف واحد يرى كل منهما أين وقف الآخر قبل أن يرمي، وهذا وحده يغيّر طريقة اللعب في الشوط الأخير.</p>",
+  "new_text": "<p>في أعلى المسار تحمل لوحة النتائج صفًّا لكل لاعب وثلاث رميات في الشوط، فحين يلعب شخصان على هاتف واحد يرى كل منهما أين وقف الآخر قبل أن يرمي، وهذا وحده يغيّر طريقة اللعب في الشوط الأخير. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار طولي، وحقل المحرّك يقرأ Not Specified فلا يسمّي السجل محرّكاً.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 613 -> 633"
+ },
+ {
+  "slug": "beach-bowling-3d",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>C’est ce qui rend l’écran partagé intéressant : ce n’est pas deux parties séparées, c’est une seule piste jouée deux fois. Laisser une quille seule offre un spare plus facile que de disperser le jeu.</p>",
+  "new_text": "<p>Ce qui rend l’écran partagé intéressant, c’est ceci : ce n’est pas deux parties séparées, c’est une seule piste jouée deux fois. Laisser une quille seule offre un spare plus facile que de disperser le jeu. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, et le champ moteur affiche Not Specified : la fiche ne nomme donc aucun moteur.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 668 -> 701"
+ },
+ {
+  "slug": "blocks",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>أما من يريد سرعة أو مراحل أو حكاية فهي ليست لهم، ومنحنى الصعوبة فيها من صنعك أنت: اللعبة لا تُسرع أبداً، أنت فقط تنفد منك المساحة، وكل شبكة تمتلئ هي درس في المكان الذي كان يجب أن تتركه فارغاً وإن أردت التفكير المكاني نفسه مع ثعبان يطاردك، فإن Snake على الموقع هي الفكرة ذاتها لكن بعواقب: خطأ واحد في التخطيط هناك يُنهي الجولة فوراً، بينما هنا يبقى لديك متسع لتصحيحه.</p>",
+  "new_text": "<p>من يريد سرعة أو مراحل أو حكاية لا يجدها هنا، ومنحنى الصعوبة فيها من صنعك أنت: اللعبة لا تُسرع أبداً، أنت فقط تنفد منك المساحة، وكل شبكة تمتلئ هي درس في المكان الذي كان يجب أن تتركه فارغاً وإن أردت التفكير المكاني نفسه مع ثعبان يطاردك، فإن Snake على الموقع هي الفكرة ذاتها لكن بعواقب: خطأ واحد في التخطيط هناك يُنهي الجولة فوراً، بينما هنا يبقى لديك متسع لتصحيحه. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، وبُنيت بـ HTML5 وجافاسكربت.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 817 -> 831"
+ },
+ {
+  "slug": "blocks",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Ce n'est pas pour qui cherche de la vitesse, des niveaux ou une histoire, et la courbe de difficulté vient entièrement de vous : le jeu n'accélère jamais, vous manquez simplement de place. Si vous voulez la même réflexion spatiale avec un serpent aux trousses, Snake sur ce site propose la même idée avec des conséquences.</p>",
+  "new_text": "<p>Qui cherche de la vitesse, des niveaux ou une histoire n'y trouvera pas son compte, et la courbe de difficulté vient entièrement de vous : le jeu n'accélère jamais, vous manquez simplement de place. Si vous voulez la même réflexion spatiale avec un serpent aux trousses, Snake sur ce site propose la même idée avec des conséquences. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, Il est construit en HTML5 et JavaScript.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 730 -> 756"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>وهي خيار ضعيف إن كنت تريد عمقاً أو تنويعاً أو لعبة كرة سلة فيها لاعبون. هذه حلقة نقر وتسجيل بسلة واحدة وشريط واحد، ولا تصبح شيئاً آخر أبداً. وما تجيده هو ملء دقيقة بتحدٍ صغير نظيف تستطيع تركه في اللحظة التي يفرغ فيها الشريط.</p>",
+  "new_text": "<p>إن كنت تريد عمقاً أو تنويعاً أو لعبة كرة سلة فيها لاعبون فهي خيار ضعيف. هذه حلقة نقر وتسجيل بسلة واحدة وشريط واحد، ولا تصبح شيئاً آخر أبداً. وما تجيده هو ملء دقيقة بتحدٍ صغير نظيف تستطيع تركه في اللحظة التي يفرغ فيها الشريط. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار طولي، وحقل المحرّك يقرأ Not Specified فلا يسمّي السجل محرّكاً.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 600 -> 620"
+ },
+ {
+  "slug": "bouncy-dunk",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>C'est un mauvais choix si vous cherchez de la profondeur, de la variété ou un jeu de basket avec des joueurs dessus. C'est une boucle de tape et de score avec un panier et une barre, et cela ne devient jamais autre chose. Ce qu'il fait bien, c'est remplir une minute d'un défi petit et net qu'on peut poser dès que la barre se vide.</p>",
+  "new_text": "<p>Si vous cherchez de la profondeur, de la variété ou un jeu de basket avec des joueurs dessus, c'est un mauvais choix. C'est une boucle de tape et de score avec un panier et une barre, et cela ne devient jamais autre chose. Ce qu'il fait bien, c'est remplir une minute d'un défi petit et net qu'on peut poser dès que la barre se vide. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, et le champ moteur affiche Not Specified : la fiche ne nomme donc aucun moteur.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 631 -> 663"
+ },
+ {
+  "slug": "colony-flow",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>وهي ليست لعبة تفكير لمن يريد شبكة منطق صعبة. لا سلسلة استنتاج هنا ولا شيء يُحلّ على ورق: الصعوبة في قراءة صورة بسرعة وفي حفظ ترتيب الحزام في ذهنك. وإن كان هذا يبدو طريقة لطيفة لأخذ استراحة، فهو بالضبط ذلك.</p>",
+  "new_text": "<p>من يريد شبكة منطق صعبة لن يجدها لعبة تفكير. لا سلسلة استنتاج هنا ولا شيء يُحلّ على ورق: الصعوبة في قراءة صورة بسرعة وفي حفظ ترتيب الحزام في ذهنك. وإن كان هذا يبدو طريقة لطيفة لأخذ استراحة، فهو بالضبط ذلك. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بالإطارين الأفقي والطولي، وحقل المحرّك يقرأ Not Specified فلا يسمّي السجل محرّكاً.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 780 -> 801"
+ },
+ {
+  "slug": "colony-flow",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Ce n'est pas un jeu de réflexion pour qui cherche une grille logique difficile. Il n'y a pas de chaîne de déduction ici et rien à résoudre sur papier : la difficulté est de lire une image vite et de garder l'ordre du tapis en tête. Si cela ressemble à une façon agréable de prendre une pause, c'est exactement cela.</p>",
+  "new_text": "<p>Qui cherche une grille logique difficile ne trouvera pas ici un jeu de réflexion. Il n'y a pas de chaîne de déduction ici et rien à résoudre sur papier : la difficulté est de lire une image vite et de garder l'ordre du tapis en tête. Si cela ressemble à une façon agréable de prendre une pause, c'est exactement cela. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage et en portrait, et le champ moteur affiche Not Specified : la fiche ne nomme donc aucun moteur.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 1137 -> 1172"
+ },
+ {
+  "slug": "color-blocks",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>أما من يريد حركة سريعة أو تحدياً بالوقت، فهذه ليست وجهتها. هنا اليد تتحرك ببطء، والعين تعمل أكثر منها.</p>",
+  "new_text": "<p>من يريد حركة سريعة أو تحدياً بالوقت، فليست هذه وجهته. هنا اليد تتحرك ببطء، والعين تعمل أكثر منها. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار طولي، وحقل المحرّك يقرأ Not Specified فلا يسمّي السجل محرّكاً.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 923 -> 942"
+ },
+ {
+  "slug": "color-blocks",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Ceux qui cherchent un jeu à l'histoire riche ou aux décors changeants passeront leur chemin. Ici, une grille sombre, des blocs lumineux et un bac suffisent.</p>",
+  "new_text": "<p>Un jeu à l'histoire riche ou aux décors changeants, ce n'est pas ici qu'on le trouvera. Ici, une grille sombre, des blocs lumineux et un bac suffisent. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, et le champ moteur affiche Not Specified : la fiche ne nomme donc aucun moteur.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 1070 -> 1103"
+ },
+ {
+  "slug": "connect-3",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>أما من يريد قصة أو حركة سريعة أو تحدياً بالوقت، فهذه ليست وجهتها. هنا العين تعمل أكثر من اليد، واللعبة تطلب أن تنظر قبل أن تنقر.</p>",
+  "new_text": "<p>من يريد قصة أو حركة سريعة أو تحدياً بالوقت، فليست هذه وجهته. هنا العين تعمل أكثر من اليد، واللعبة تطلب أن تنظر قبل أن تنقر. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بالإطارين الأفقي والطولي، وبُنيت بـ HTML5 وجافاسكربت.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 917 -> 932"
+ },
+ {
+  "slug": "connect-3",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Ceux qui cherchent un jeu à histoire ou à décors changeants passeront leur chemin. Ici, une grille, sept symboles et un clic à la fois suffisent.</p>",
+  "new_text": "<p>Un jeu à histoire ou à décors changeants, ce n'est pas ici qu'on le trouvera. Ici, une grille, sept symboles et un clic à la fois suffisent. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage et en portrait, Il est construit en HTML5 et JavaScript.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 1051 -> 1080"
+ },
+ {
+  "slug": "cut-the-rope-magic",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>وهي ليست لمن يريد سرعة أو حركة أو حكاية. لا ساعة تعمل هنا ولا أحد ينافسك على الوقت؛ الذي يبقيك في المرحلة هو المواضع الثلاثة الفارغة في أعلاها. وما تحصل عليه سلسلة طويلة هادئة من المشكلات الصغيرة، وهي متعة أضيق مما تبدو وصعبة المنال حين تُصنع جيداً.</p>",
+  "new_text": "<p>لمن يريد سرعة أو حركة أو حكاية ليست هذه. لا ساعة تعمل هنا ولا أحد ينافسك على الوقت؛ الذي يبقيك في المرحلة هو المواضع الثلاثة الفارغة في أعلاها. وما تحصل عليه سلسلة طويلة هادئة من المشكلات الصغيرة، وهي متعة أضيق مما تبدو وصعبة المنال حين تُصنع جيداً. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار طولي، وحقل المحرّك يقرأ Not Specified فلا يسمّي السجل محرّكاً.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 620 -> 640"
+ },
+ {
+  "slug": "cut-the-rope-magic",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Ce n'est pas pour ceux qui veulent de la vitesse, de l'action ou une histoire. Aucun chrono ne tourne et personne ne joue contre vous : ce qui vous retient sur un niveau, ce sont les trois emplacements d'étoiles vides en haut de l'écran. Ce que vous obtenez, c'est une longue suite tranquille de petits problèmes, un plaisir plus étroit qu'il n'y paraît et difficile à trouver bien fait.</p>",
+  "new_text": "<p>Pour qui veut de la vitesse, de l'action ou une histoire, ce n'est pas ici. Aucun chrono ne tourne et personne ne joue contre vous : ce qui vous retient sur un niveau, ce sont les trois emplacements d'étoiles vides en haut de l'écran. Ce que vous obtenez, c'est une longue suite tranquille de petits problèmes, un plaisir plus étroit qu'il n'y paraît et difficile à trouver bien fait. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, et le champ moteur affiche Not Specified : la fiche ne nomme donc aucun moteur.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 680 -> 712"
+ },
+ {
+  "slug": "draw-save-puzzle",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>العبها هنا في المتصفح، أو افتحها في نافذة مستقلة من الزرّ أعلى الصفحة. لا تثبيت ولا حساب.</p>",
+  "new_text": "<p>يمكنك لعبها هنا في المتصفح، أو فتحها في نافذة مستقلة من الزرّ أعلى الصفحة. لا تثبيت ولا حساب. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار أفقي، وبُنيت على Unity وتعمل بتقنية WebGL.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 745 -> 763"
+ },
+ {
+  "slug": "draw-save-puzzle",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Jouez-y ici dans le navigateur, ou appuyez sur Agrandir dans la barre au-dessus du jeu pour lui donner toute la fenêtre. Rien à installer, aucun compte.</p>",
+  "new_text": "<p>Vous pouvez y jouer ici dans le navigateur, ou appuyer sur Agrandir dans la barre au-dessus du jeu pour lui donner toute la fenêtre. Rien à installer, aucun compte. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, Il est construit sous Unity et tourne en WebGL.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 1181 -> 1211"
+ },
+ {
+  "slug": "drop-planets",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>ولا تناسب من يريد سرعة أو قصة، وليست لعبة تُلعب وأنت تتحدث إلى أحد، لأن سقطة متسرعة واحدة قد تكلفك جولة كنت تبنيها منذ دقيقة. وإن كنت تحب هذا النوع من مسائل الترتيب البطيء، فلعبة المكعبات وألعاب الفقاعات عندنا قريبة منها.</p>",
+  "new_text": "<p>ومن يريد سرعة أو قصة لا تناسبه، وليست لعبة تُلعب وأنت تتحدث إلى أحد، لأن سقطة متسرعة واحدة قد تكلفك جولة كنت تبنيها منذ دقيقة. وإن كنت تحب هذا النوع من مسائل الترتيب البطيء، فلعبة المكعبات وألعاب الفقاعات عندنا قريبة منها. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار طولي، وبُنيت بـ HTML5 وجافاسكربت.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 641 -> 656"
+ },
+ {
+  "slug": "drop-planets",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Ce n'est pas un jeu pour qui veut de la vitesse ou une histoire, et ce n'est pas un jeu à faire en parlant à quelqu'un, puisqu'un seul largage distrait peut coûter une partie construite depuis une minute. Si vous aimez ce genre de problème d'empilement lent, notre jeu de blocs et nos jeux de bulles sont des proches parents.</p>",
+  "new_text": "<p>Qui veut de la vitesse ou une histoire n'y trouvera pas son jeu, et ce n'est pas un jeu à faire en parlant à quelqu'un, puisqu'un seul largage distrait peut coûter une partie construite depuis une minute. Si vous aimez ce genre de problème d'empilement lent, notre jeu de blocs et nos jeux de bulles sont des proches parents. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, Il est construit en HTML5 et JavaScript.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 845 -> 869"
+ },
+ {
+  "slug": "tic-tac-toe-mania",
+  "lang": "ar",
+  "block": "body",
+  "old_text": "<p>ويستحق وضع اللاعبين أن يُجرَّب بقاعدة بسيطة بين الطرفين: يفكر كل منهما قبل النقر لا بعده. فبما أن المربع لا يعود فارغاً، يصبح التمهل لحظة قبل اللمس أفضل حيلة متاحة، وهو أيضاً ما يجعل الهزيمة مفهومة والفوز مستحقاً.</p>",
+  "new_text": "<p>ووضع اللاعبين يستحق أن يُجرَّب بقاعدة بسيطة بين الطرفين: يفكر كل منهما قبل النقر لا بعده. فبما أن المربع لا يعود فارغاً، يصبح التمهل لحظة قبل اللمس أفضل حيلة متاحة، وهو أيضاً ما يجعل الهزيمة مفهومة والفوز مستحقاً. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار طولي، وحقل المحرّك يقرأ Not Specified فلا يسمّي السجل محرّكاً.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 640 -> 660"
+ },
+ {
+  "slug": "tic-tac-toe-mania",
+  "lang": "fr",
+  "block": "body",
+  "old_text": "<p>Il convient mal si vous cherchez de la profondeur ou une progression. Le morpion offre très peu de positions, et dès que l'on connaît les réflexes du centre et des coins, la plupart des parties entre joueurs attentifs finissent à égalité. Aucun niveau à débloquer, aucun score à poursuivre à l'écran : le plaisir vient du duel rapide lui-même. Pour un jeu de réflexion plus long dans la même famille, Connect 4 ou les échecs demandent bien davantage.</p>",
+  "new_text": "<p>Si vous cherchez de la profondeur ou une progression, il convient mal. Le morpion offre très peu de positions, et dès que l'on connaît les réflexes du centre et des coins, la plupart des parties entre joueurs attentifs finissent à égalité. Aucun niveau à débloquer, aucun score à poursuivre à l'écran : le plaisir vient du duel rapide lui-même. Pour un jeu de réflexion plus long dans la même famille, Connect 4 ou les échecs demandent bien davantage. Sur la fiche de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en portrait, et le champ moteur affiche Not Specified : la fiche ne nomme donc aucun moteur.</p>",
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 697 -> 729"
+ }
+]

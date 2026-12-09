@@ -52,7 +52,19 @@ MANIFEST = [
     "edge_twenty.json",
     "edge_margin_2.json",
     "kept_followups_3.json",
-] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json", "32_own_build_copy_fixes.json", "34_relive_remaining_six.json", "35_mad_racing_hill_climb_ar.json", "36_arabic_junk_and_short.json", "37_ar_junk_collapse.json", "38_faq_batch1.json", "39_faq_batch2.json", "40_copy_boost_tiny_tomb.json", "41_copy_drunken_guilty.json", "42_copy_galactic_strike.json", "43_copy_injection_mini_pull.json", "44_copy_chasing_evil_parmesan.json", "50_reconciled_4.json", "51_batch1_five.json", "52_batch2_margin.json", "53_jelly_mash_colour.json"]
+] + ["10_backfill_%02d.json" % i for i in range(1, 14)] + ["23_backfill_fix_sand_truck_ar.json", "24_tower_crush_en_fr.json", "24_tower_crush_en_fr.json", "25_backfill_14.json", "26_backfill_fix_ar_three.json", "27_dodge_the_bull_phone_fix.json", "28_boost_balloon_phone_fix.json", "30_recut_fire_water_ar.json", "31_faq_nesting_fix.json", "32_own_build_copy_fixes.json", "34_relive_remaining_six.json", "35_mad_racing_hill_climb_ar.json", "36_arabic_junk_and_short.json", "37_ar_junk_collapse.json", "38_faq_batch1.json", "39_faq_batch2.json", "40_copy_boost_tiny_tomb.json", "41_copy_drunken_guilty.json", "42_copy_galactic_strike.json", "43_copy_injection_mini_pull.json", "44_copy_chasing_evil_parmesan.json", "50_reconciled_4.json", "51_batch1_five.json", "52_batch2_margin.json", "53_jelly_mash_colour.json", "54_reanchor_device.json", "55_reanchor_device_parity.json", "56_thin_seven.json"]
+
+
+RETIRED = ROOT / "tools" / "gen" / "retired_rows.json"
+
+
+def retired():
+    """Rows the lane has withdrawn, by id, with the reason. A retired row is not applied and not
+    reported as missing: its content either landed from a later row or was rewritten into a shape
+    the applier can actually land. The file is the record; the ledger is regenerated each build."""
+    if not RETIRED.exists():
+        return {}
+    return json.loads(RETIRED.read_text(encoding="utf-8"))
 
 
 def row_id(r):
@@ -142,6 +154,9 @@ def rows():
                 elif na and nb and na == nb and a < b:
                     drop.add(a)
     out = [r for i, r in enumerate(out) if i not in drop]
+    ret = retired()
+    if ret:
+        out = [r for r in out if row_id(r) not in ret]
     last = {}
     for i, r in enumerate(out):
         last[(r.get("slug"), r.get("lang"), r.get("block"), r.get("old"))] = i
