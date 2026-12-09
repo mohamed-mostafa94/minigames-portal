@@ -127,17 +127,60 @@ export function createSound() {
         return s;
     }
 
-    // ---- ambience bed: one loop, faded in, low in the mix
-    let amb = null, ambGain = null;
-    function ambience(on = true, level = 0.16) {
-        if (!buf.ambience || !buf.ambience.length) return false;
-        if (!amb) {
-            amb = ctx.createBufferSource();
-            amb.buffer = buf.ambience[0]; amb.loop = true;
-            ambGain = ctx.createGain(); ambGain.gain.value = 0;
-            amb.connect(ambGain).connect(master);
-            amb.start();
+    // ---- war drums: the bed under the battle. Percussion only, no melody, no score, no
+    // recorded loop. A deep membrane hit for the pulse, a tighter hit for the answering beats
+    // and a dry wooden tick on the off-beats, scheduled a little ahead of the clock.
+    function drumHit(c, dest, t, gain, pitch, tight) {
+        const o = c.createOscillator(), g = c.createGain();
+        o.type = 'sine';
+        o.frequency.setValueAtTime(150 * pitch, t);
+        o.frequency.exponentialRampToValueAtTime(tight ? 62 : 40, t + (tight ? 0.10 : 0.20));
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(gain, t + 0.006);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + (tight ? 0.26 : 0.52));
+        o.connect(g).connect(dest);
+        o.start(t); o.stop(t + (tight ? 0.3 : 0.6));
+        // the skin, not the tone: a short band of noise over the first few milliseconds
+        const n = c.createBufferSource(), nb = c.createBuffer(1, Math.floor(c.sampleRate * 0.05), c.sampleRate);
+        const d = nb.getChannelData(0);
+        for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 3);
+        n.buffer = nb;
+        const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = tight ? 1400 : 380; bp.Q.value = 0.9;
+        const ng = c.createGain(); ng.gain.value = gain * (tight ? 0.5 : 0.32);
+        n.connect(bp).connect(ng).connect(dest);
+        n.start(t); n.stop(t + 0.06);
+    }
+    // one bar is 3.6 s: deep, answer, answer, deep, and two off-beat ticks
+    const DRUM_BAR = 3.6;
+    const DRUM_STEPS = [
+        [0.00, 1.00, 0.78, 0],
+        [0.90, 0.55, 1.00, 1],
+        [1.80, 0.60, 0.92, 0],
+        [2.25, 0.42, 1.05, 1],
+        [2.70, 0.86, 0.82, 0],
+        [3.15, 0.34, 1.20, 1]
+    ];
+    function scheduleDrums(c, dest, from, to, level) {
+        for (let bar = Math.floor(from / DRUM_BAR); bar * DRUM_BAR < to; bar++) {
+            for (const [at, g, pitch, tight] of DRUM_STEPS) {
+                const t = bar * DRUM_BAR + at;
+                if (t >= from && t < to) drumHit(c, dest, t, g * level, pitch, tight);
+            }
         }
+    }
+    let ambGain = null, drumTimer = null, drumNext = 0;
+    function ambience(on = true, level = 0.5) {
+        if (!ambGain) {
+            ambGain = ctx.createGain(); ambGain.gain.value = 0; ambGain.connect(master);
+        }
+        if (on && !drumTimer) {
+            drumNext = ctx.currentTime + 0.1;
+            drumTimer = setInterval(() => {
+                const to = ctx.currentTime + 0.35;
+                if (to > drumNext) { scheduleDrums(ctx, ambGain, drumNext, to, level); drumNext = to; }
+            }, 120);
+        }
+        if (!on && drumTimer) { clearInterval(drumTimer); drumTimer = null; }
         ambGain.gain.cancelScheduledValues(ctx.currentTime);
         ambGain.gain.setTargetAtTime(on ? level : 0, ctx.currentTime, 0.6);
         return on;
@@ -147,22 +190,35 @@ export function createSound() {
     const falloff = d => 1 / (1 + Math.max(0, d - 3) / 7);
 
     // the horn opens the battle, and the bed ducks under it so the call is not buried
-    function horn(level = 0.7) {
-        const src = play('horn', level, 1);
-        if (!src) return false;
-        if (ambGain) {
-            const t0 = ctx.currentTime, g = ambGain.gain;
-            g.cancelScheduledValues(t0);
-            g.setValueAtTime(g.value, t0);
-            g.linearRampToValueAtTime(0.04, t0 + 0.15);
-            g.setValueAtTime(0.04, t0 + 4.2);
-            g.linearRampToValueAtTime(0.16, t0 + 5.2);
+    // no horn: he asked for percussion only, so the battle opens on the drums themselves
+    function horn() { return false; }
+
+    // render the drum bed offline so the bed itself can be heard outside the game
+    async function renderDrumsWav(seconds = 20, rate = 22050) {
+        const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+        const oc = new OAC(1, Math.floor(rate * seconds), rate);
+        const out = oc.createGain(); out.gain.value = 1; out.connect(oc.destination);
+        scheduleDrums(oc, out, 0, seconds, 0.62);
+        const rendered = await oc.startRendering();
+        const data = rendered.getChannelData(0);
+        const n = data.length, buf = new ArrayBuffer(44 + n * 2), dv = new DataView(buf);
+        const ws = (o, str) => { for (let i = 0; i < str.length; i++) dv.setUint8(o + i, str.charCodeAt(i)); };
+        ws(0, 'RIFF'); dv.setUint32(4, 36 + n * 2, true); ws(8, 'WAVE'); ws(12, 'fmt ');
+        dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, 1, true);
+        dv.setUint32(24, rate, true); dv.setUint32(28, rate * 2, true); dv.setUint16(32, 2, true);
+        dv.setUint16(34, 16, true); ws(36, 'data'); dv.setUint32(40, n * 2, true);
+        for (let i = 0; i < n; i++) {
+            const v = Math.max(-1, Math.min(1, data[i]));
+            dv.setInt16(44 + i * 2, v < 0 ? v * 0x8000 : v * 0x7fff, true);
         }
-        return true;
+        const bytes = new Uint8Array(buf);
+        let bin = '';
+        for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+        return btoa(bin);
     }
 
     function resume() { if (ctx.state === 'suspended') ctx.resume(); return ctx.state; }
 
-    return { ctx, ready, resume, hoof, boot, bow, thud, play, ambience, horn, setMuted, isMuted: () => muted, falloff,
+    return { ctx, ready, resume, hoof, boot, bow, thud, play, ambience, horn, renderDrumsWav, setMuted, isMuted: () => muted, falloff,
         getAmb: () => (ambGain ? +ambGain.gain.value.toFixed(3) : null) };
 }
