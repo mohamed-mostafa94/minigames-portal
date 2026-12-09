@@ -44,6 +44,11 @@ def build(row, lang):
     w, h = int(row["w"]), int(row["h"])
     shell = SHELL.read_text(encoding="utf-8")
     s = shell
+    # drop the donor's facts and instructions: we did not check this game's players or controls
+    s = strip(s, r'<div><b>Players</b><span>[^<]*</span></div>')
+    s = strip(s, r'<div><b>Controls</b><span>[^<]*</span></div>')
+    s = strip(s, r'<div class="b2-ctl">.*?</div>\s*(?=<div class="b2-nxhead")')
+    s = strip(s, r'<a class="b2-bk"[^>]*>.*?</a>')
     # drop the prose we do not have
     s = strip(s, r'<p class="b2-glede">.*?</p>')
     s = strip(s, r'<div class="article">.*?</div>\s*(?=<div class="faq")')
@@ -88,6 +93,9 @@ def build(row, lang):
         d["@graph"] = g
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
     s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', fix_graph, s, count=1, flags=re.S)
+    if lang != "en":
+        # the page sits one directory deeper under /ar/ and /fr/, so every relative path gains a level
+        s = s.replace("../../", "../../../")
     dest = ROOT / OUT[lang] / slug / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(s, encoding="utf-8")
