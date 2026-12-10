@@ -2338,6 +2338,15 @@ def build(slug, lang, dry=False):
     once(r'(<meta property="og:url" content=")[^"]+(")', lambda m: m.group(1) + url_for(lang) + m.group(2), "og:url")
     # poster: shot path, preload, og:image, natural size
     s = s.replace('assets/shots/%s-1-v1.webp' % TEMPLATE_SLUG, 'assets/shots/%s-1-v1.webp' % slug)
+    # a poster keeps its filename when the art is replaced, so the CDN keeps serving the old bytes.
+    # The file's own modification time rides along as a version, which busts the cache on every change.
+    _poster = ROOT / "assets" / "shots" / ("%s-1-v1.webp" % slug)
+    if _poster.exists():
+        _v = int(_poster.stat().st_mtime)
+        s = s.replace('src="../../assets/shots/%s-1-v1.webp"' % slug,
+                      'src="../../assets/shots/%s-1-v1.webp?v=%d"' % (slug, _v))
+        s = s.replace('src="../../../assets/shots/%s-1-v1.webp"' % slug,
+                      'src="../../../assets/shots/%s-1-v1.webp?v=%d"' % (slug, _v))
     pw, ph = poster_px(slug)
     if tuple(spec.get("poster") or ()) != (pw, ph):
         print("  %s: note: spec poster %s disagrees with the file %dx%d; the file wins"
