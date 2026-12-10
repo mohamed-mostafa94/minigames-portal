@@ -49,7 +49,7 @@ def section(lang, N):
             '<a class="b2-c" href="%s"><span class="b2-art"><img loading="lazy" decoding="async" '
             'src="%s" alt="%s" width="480" height="480" style="object-fit:cover"></span>'
             '<span class="b2-nm%s" style="min-height:2.7em;line-height:1.35;overflow-wrap:anywhere">%s</span></a>' % (href, icon, nm.replace('"', "&quot;"), long, nm))
-    return (MARK + '<section class="feat"><h2 class="b2-grph">%s</h2>'
+    return (MARK + '<section class="feat" style="padding:0 10px"><h2 class="b2-grph">%s</h2>'
             '<div class="feat-row" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch">%s</div>'
             '</section>' % (HEAD[lang], "".join(cards)))
 

@@ -513,6 +513,13 @@ def esc(s):
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
 
+def _card_href(g, lang):
+    """Where the card opens. Our own games live under /from-box-games/, so the catalogue can
+    carry the path; everything else is the game page built from the slug."""
+    path = g.get("href")
+    return LANG_PREFIX[lang] + path if path else "%s/game/%s/" % (LANG_PREFIX[lang], g["slug"])
+
+
 def _card_body(g, lang, eager=False):
     lng = " long" if len(g["name"][lang]) > 26 else ""
     art = "" if g["slug"] not in TAG_OF else " bx"
@@ -520,10 +527,10 @@ def _card_body(g, lang, eager=False):
             and (ROOT / "assets" / "icons" / ("%s-120.v2.webp" % g["slug"])).exists()):
         # no reviewed cover yet: a frame from inside the game stands in, which is the rule
         poster = "/assets/shots/%s-1-v1.webp" % g["slug"]
-        return ('<a class="b2-c" href="%sgame/%s/"><span class="b2-art%s">'
+        return ('<a class="b2-c" href="%s"><span class="b2-art%s">'
                 '<img src="%s" alt="%s" width="240" height="240" loading="%s" decoding="async">'
                 '</span><span class="b2-nm%s">%s</span></a>'
-                % (LANG_PREFIX[lang] + "/", g["slug"], art, poster, esc(g["name"][lang]),
+                % (_card_href(g, lang), art, poster, esc(g["name"][lang]),
                    "eager" if eager else "lazy", lng, esc(g["name"][lang])))
     nm = esc(g["name"][lang])
     if eager:
@@ -537,9 +544,9 @@ def _card_body(g, lang, eager=False):
                '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
                'width="240" height="240" fetchpriority="low" decoding="async">'
                % (g["slug"], g["slug"], g["slug"], nm))
-    return ('<a class="b2-c" href="%sgame/%s/"><span class="b2-art%s">%s</span>'
+    return ('<a class="b2-c" href="%s"><span class="b2-art%s">%s</span>'
             '<span class="b2-nm%s">%s</span></a>'
-            % (LANG_PREFIX[lang] + "/", g["slug"], art, img, lng, nm))
+            % (_card_href(g, lang), art, img, lng, nm))
 
 
 def card(g, lang, eager=False):
