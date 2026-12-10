@@ -471,6 +471,9 @@ EXTRA_CSS += ".igrid{padding:0 12px}"
 # 2.5 seconds" was tried and removed the same hour: on a page with a hundred tiles it pulled
 # every image at once and cost seconds of cold-start time.
 EXTRA_CSS += (".kbtoast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,20px);z-index:99;"
+_pc = ROOT / "tools" / "gen" / "poster_css.css"
+if _pc.exists():
+    EXTRA_CSS = EXTRA_CSS + _pc.read_text(encoding="utf-8")
               "max-width:min(92vw,460px);padding:11px 16px;border-radius:12px;background:#15171B;"
               "border:1px solid #C6F94D55;color:var(--txt);font:600 13.5px/1.45 system-ui,sans-serif;"
               "text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.55);opacity:0;pointer-events:none;"
