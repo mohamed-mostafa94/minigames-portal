@@ -30,6 +30,8 @@ def icon_ver(slug):
     return _ICONV[slug]
 SRC = "1d6ea8395d5d2dc4f8324c2213719547adc53ae5"
 CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
+_gp = ROOT / "tools" / "gen" / "game_patch.css"
+GAME_PATCH = _gp.read_text(encoding="utf-8") if _gp.exists() else ""
 
 
 def _kb_slugs():
@@ -1520,7 +1522,8 @@ def build_game(lang, g):
         seen = {g["slug"]} | {x["slug"] for x in same}
         same += [x for x in ORDER if x["slug"] not in seen][:12 - len(same)]
     t = T[lang]
-    out = [defer_gtag(head).replace("</head>", "<style>%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, EXTRA_JS)), body_open]
+    head = re.sub(r"<style[^>]*>.*?</style>", "", head, flags=re.S)
+    out = [defer_gtag(head).replace("</head>", "<style>%s%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, GAME_PATCH, EXTRA_JS)), body_open]
     cat_href = ("/category/%s/" % cat if lang == "en" else "/%s/category/%s/" % (lang, cat)) \
         if cat in CATS else ("/games/" if lang == "en" else "/%s/games/" % lang)
     out.append('<div class="b2-gbar"><a class="b2-bk" href="%s" aria-label="%s">&#8249;</a>'
