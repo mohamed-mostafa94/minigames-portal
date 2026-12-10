@@ -1,63 +1,40 @@
-# Saladin battle prototype: web build for /proto/battle (tag b10dec-a)
+# Saladin battle prototype: web build for /proto/battle (tag b10dec-b)
 
-Replace the contents of `/proto/battle/` with these files. Page: `/proto/battle/battle`.
+Replace the contents of /proto/battle/ with these files. Page: /proto/battle/battle.
 
-**Deploy as-is. Do not recompute the cache-buster.** The tag `b10dec-a` appears in three
-places that must agree: the script tag in battle.html, the `window.__PAGE_BUILD` line in
-battle.html, and the query string on every import inside the JavaScript modules. If you
-rebuild the files, bump all of them together.
+**Deploy as-is. Do not recompute the cache-buster.** The tag `b10dec-b` must stay identical in
+all of these places: the script tag in battle.html, the `window.__PAGE_BUILD` line in
+battle.html, and the `?v=b10dec-b` on every import inside battle-app.js, units.js and
+citadel.js. If any one of them is changed alone, a phone can pair a new file with a cached old
+one, which is what produced the earlier "snd.bedStart is not a function".
 
-## Why the page showed "snd.bedStart is not a function"
+## New in this build: battle speed control
 
-That was a stale-cache mismatch, not a bad package. battle-app.js imported ./sound.js with no
-version on it, so when the new app loaded the phone reused its cached copy of the sound module
-from the previous build. That older copy predates the drum bed and has no bedStart. New app
-plus old sound module equals that error.
+A visible pill at the bottom right of the battle, "Speed 1x". Tapping it cycles 0.5x, 1x, 2x,
+3x; the keyboard S does the same. The choice is remembered between visits. The simulation runs
+on a fixed step, so the multiplier only changes how many steps a frame is worth; no rule, no
+damage, no cooldown changes. There is a cap of 24 steps per frame so a slow device at 3x cannot
+spiral into a frozen page.
 
-This build removes the possibility:
+Measured on the page: six rendered frames advanced the battle 0.30 s at 1x and 0.89 s at 3x,
+a ratio of 2.97. The label and the colour change with the setting (green when faster, red when
+slower).
 
-* every import carries ?v=b10dec-a, so a cached submodule from an earlier build can never be
-  paired with this one;
-* the page and the script carry the same build tag, and if they ever disagree the HUD says
-  "error: stale cache, page <x> script <y>, reload with cache cleared" instead of failing deep
-  inside the code;
-* startup errors print on the HUD line as "error: <message> @ <file>:<line>";
-* if nothing throws but nothing draws, after 8 seconds the HUD says
-  "still loading after 8s (stage: ...)" naming the last stage reached: module, sound, built,
-  frame;
-* audio can no longer block the battle. If a device refuses to build the audio graph the game
-  runs silently. Tested by forcing the audio constructor to throw.
+## Still in the build from before
 
-## What else is in this build
-
-1. Spear held in the fist at every point of the attack: origin at the grip, attached directly
-   to the hand, no offset. Measured on the page: fist 0.00 m off the shaft at rest and
-   mid-thrust; spear 1.99 m (mounted 2.45 m).
-
-2. New thrust: arm lifts 0.20 rad, spear drives 0.46 m along its own shaft.
-
-3. Every death drops the weapon: it leaves the hand and lands flat on the sand beside the body,
-   splayed away. Covers all death paths including arrow kills.
-
-4. The fallen keep falling after the battle is decided (they used to freeze upright on the
-   victory screen with a spear in hand).
-
-5. Death pose with weight: the body tips with the fall accelerating, the limbs follow it down,
-   the legs come down a beat behind the torso, and he lands, rocks and settles with a small roll
-   to one side. Measured on the page, top of a fallen man above the sand: 0.39 to 0.56 m, against
-   1.3 to 1.8 m when a limb was left up.
-
-6. Archers carry six arrows and close when the quiver is empty.
-
-7. Battle time cap raised from 90 s to 240 s.
-
-8. Drum lead-in bed sfx/drums_horde.ogg: plays before the clash, stops at the first strike,
-   starts on the first tap. The drum file is one constant: sound.js line ~198,
-   const BED_FILE = 'drums_horde.ogg'; The pick is still the user's.
+* spear held in the fist, grip at the shaft, new thrust along the shaft
+* every death drops the weapon, including arrow kills
+* the fallen finish their fall after the battle is decided
+* death pose with weight: body tips, limbs follow, legs arrive late, lands and settles
+* archers close after a six-arrow quiver
+* battle cap 240 s
+* drum lead-in bed, stopped at the first strike, started on the first tap
+* startup error line, 8-second stage line, and an audio guard so a device that refuses audio
+  still plays the battle
 
 ## Verification
 
-Checked on the running page at 390 x 844: page renders and fights, snd.bedStart is a function,
-build tags match, grip offsets and spear length measured in the page, drum bed level read from
-the live audio graph across the clash, fall height measured, drop and pose checked in captured
-frames. Not verified: the user's own phone, which is what the HUD line is for.
+On the running page at 390 x 844: the control renders bottom right clear of the hint and the
+sound pill, the taps cycle 1x to 2x to 3x to 0.5x with the label following, and the simulation
+advance was measured across a fixed number of frames at two speeds. No console errors beyond a
+missing favicon.

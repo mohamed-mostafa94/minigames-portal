@@ -27,6 +27,14 @@
     padding: 10px 14px; min-height: 44px; display: flex; align-items: center; -webkit-tap-highlight-color: transparent; backdrop-filter: blur(3px); }
   #mute.off { color: #7a3a2a; border-color: rgba(122,58,42,.45); background: rgba(250,240,232,.8); }
   #mute:active { transform: scale(.97); }
+  /* pace control: his ask, a visible control in the battle that changes the speed of the fight */
+  #speed { position: fixed; right: 10px; bottom: max(46px, calc(env(safe-area-inset-bottom) + 38px)); z-index: 10;
+    font: inherit; font-size: 12px; letter-spacing: .01em; color: #2a2115; cursor: pointer;
+    background: rgba(250,246,236,.72); border: 1px solid rgba(42,33,21,.28); border-radius: 999px;
+    padding: 10px 14px; min-height: 44px; display: flex; align-items: center; -webkit-tap-highlight-color: transparent; backdrop-filter: blur(3px); }
+  #speed.fast { color: #2a4a2a; border-color: rgba(42,74,42,.45); background: rgba(236,246,236,.85); }
+  #speed.slow { color: #7a3a2a; border-color: rgba(122,58,42,.45); background: rgba(250,240,232,.8); }
+  #speed:active { transform: scale(.97); }
   #hint { position: fixed; left: 0; right: 0; bottom: max(14px, env(safe-area-inset-bottom)); text-align: center;
     color: #3a2f20; font-size: 12px; opacity: .55; pointer-events: none; }
 </style>
@@ -34,10 +42,11 @@
 <body>
 <div id="hud">loading</div>
 <button id="mute" type="button" aria-pressed="false">Sound: on</button>
+<button id="speed" type="button" aria-label="Battle speed">Speed 1x</button>
 <div id="banner"></div>
 <div id="hint">drag to turn · pinch to zoom · tap to restart</div>
 <script>
-window.__PAGE_BUILD = "b10dec-a";
+window.__PAGE_BUILD = "b10dec-b";
 </script>
 <script>
 // If the page cannot start, say so on the page instead of sitting on "loading" with no reason.
@@ -64,6 +73,6 @@ window.__PAGE_BUILD = "b10dec-a";
   }, 8000);
 })();
 </script>
-<script type="module" src="./battle-app.js?v=076c3d51f2"></script>
+<script type="module" src="./battle-app.js?v=b10dec-b"></script>
 </body>
 </html>

@@ -1,11 +1,11 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-a';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode } from './units.js?v=b10dec-a';
-import { citadelScene } from './citadel.js?v=b10dec-a';
-import { createSound } from './sound.js?v=b10dec-a';
+import * as THREE from './three.module.js?v=b10dec-b';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode } from './units.js?v=b10dec-b';
+import { citadelScene } from './citadel.js?v=b10dec-b';
+import { createSound } from './sound.js?v=b10dec-b';
 
-const BUILD = 'b10dec-a';
+const BUILD = 'b10dec-b';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -13,6 +13,10 @@ if (window.__PAGE_BUILD && window.__PAGE_BUILD !== BUILD) {
     const h0 = document.getElementById('hud');
     if (h0) h0.textContent = 'error: stale cache, page ' + window.__PAGE_BUILD + ' script ' + BUILD + ', reload with cache cleared';
 }
+// pace of the fight: a visible control, not a constant. The sim runs on a fixed step, so the
+// multiplier only changes how many steps a frame is worth; nothing in the rules changes.
+const SPEEDS = [0.5, 1, 2, 3];
+let speedMul = 1;
 const q = new URLSearchParams(location.search);
 const hud = document.getElementById('hud');
 const banner = document.getElementById('banner');
@@ -367,6 +371,30 @@ paintMute();
 if (muteBtn) muteBtn.addEventListener('click', e => { e.stopPropagation(); snd.resume(); toggleMute(); });
 addEventListener('keydown', e => { if (e.key === 'm' || e.key === 'M') toggleMute(); });
 window.__mute = toggleMute;
+// the pace control: tap to cycle slow, normal, faster, fastest
+const speedBtn = document.getElementById('speed');
+function paintSpeed() {
+    if (!speedBtn) return;
+    speedBtn.textContent = 'Speed ' + (speedMul === 1 ? '1x' : speedMul + 'x');
+    speedBtn.classList.toggle('fast', speedMul > 1);
+    speedBtn.classList.toggle('slow', speedMul < 1);
+    speedBtn.setAttribute('aria-label', 'Battle speed ' + speedMul + ' times');
+}
+function setSpeed(v) {
+    speedMul = SPEEDS.includes(v) ? v : 1;
+    try { localStorage.setItem('sh3d.speed', String(speedMul)); } catch (e) {}
+    paintSpeed();
+    return speedMul;
+}
+function cycleSpeed() {
+    const i = SPEEDS.indexOf(speedMul);
+    return setSpeed(SPEEDS[(i + 1) % SPEEDS.length]);
+}
+try { const st = parseFloat(localStorage.getItem('sh3d.speed')); if (SPEEDS.includes(st)) speedMul = st; } catch (e) {}
+paintSpeed();
+if (speedBtn) speedBtn.addEventListener('click', e => { e.stopPropagation(); snd.resume(); cycleSpeed(); });
+addEventListener('keydown', e => { if (e.key === 's' || e.key === 'S') cycleSpeed(); });
+window.__speed = cycleSpeed;
 addEventListener('pointerdown', () => { snd.resume(); if (!clashBegun) snd.bedStart(0.5); }, { once: true });
 
 // one footfall per half stride on foot, one per quarter stride mounted: the beats come
@@ -1017,9 +1045,14 @@ let paused = false;
 function frame() {
     requestAnimationFrame(frame);
     const dt = Math.min(0.05, clock.getDelta());
-    acc += dt;
+    acc += dt * speedMul;
     if (paused) acc = 0;
-    else while (acc > 0.033) { step(0.033); acc -= 0.033; }
+    else {
+        // a cap on steps per frame: a slow device at 3x must not spiral into a frozen page
+        let n = 0;
+        while (acc > 0.033 && n < 24) { step(0.033); acc -= 0.033; n++; }
+        if (n >= 24) acc = 0;
+    }
     placeCamera(dt);
     // the sun follows the point the camera is looking at, and every contact patch is pinned to
     // the ground under its man, including after he has fallen
@@ -1051,6 +1084,7 @@ window.__battle = {
     step: n => { for (let i = 0; i < n; i++) step(0.033); return window.__battle.counts(); },
     cam: (yaw, pitch, dist) => { cam.yaw = yaw; cam.pitch = pitch; cam.dist = dist; placeCamera(1); },
     rebuild: () => build(),
+    speed: (v) => (v === undefined ? speedMul : setSpeed(v)),
     pad: (v) => { if (v !== undefined) REACH_PAD = v; return REACH_PAD; },
     stagger: (v) => { if (v !== undefined) STAGGER = v; return STAGGER; },
     arrowPush: (v, w) => { if (v !== undefined) ARROW_PUSH = v; if (w !== undefined) ARROW_STAGGER = w; return [ARROW_PUSH, ARROW_STAGGER]; },
