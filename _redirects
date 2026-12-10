@@ -75,3 +75,13 @@
 /ar/game/mini-golf/ /ar/category/arcade/ 301
 /ar/game/connect-4 /ar/category/puzzle/ 301
 /ar/game/connect-4/ /ar/category/puzzle/ 301
+# Cartoon Bricks and Brick Breaker Classic Arcade Fun are one game listed twice: same Unity
+# loader, same opening screen ("Welcome to Cartoon Bricks!"), same mechanics, listings a day
+# apart. Brick Breaker Classic Arcade Fun is the page that stays, so the duplicate's address
+# answers 301 in the visitor's own language instead of serving a second copy of the same game.
+/game/cartoon-bricks /game/brick-breaker-classic-arcade-fun/ 301
+/game/cartoon-bricks/ /game/brick-breaker-classic-arcade-fun/ 301
+/ar/game/cartoon-bricks /ar/game/brick-breaker-classic-arcade-fun/ 301
+/ar/game/cartoon-bricks/ /ar/game/brick-breaker-classic-arcade-fun/ 301
+/fr/game/cartoon-bricks /fr/game/brick-breaker-classic-arcade-fun/ 301
+/fr/game/cartoon-bricks/ /fr/game/brick-breaker-classic-arcade-fun/ 301

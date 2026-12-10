@@ -4449,25 +4449,6 @@
    "pack": "b1b2"
   },
   {
-   "slug": "cartoon-bricks",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Cartoon Bricks",
-    "ar": "Cartoon Bricks",
-    "fr": "Cartoon Bricks"
-   },
-   "title": {
-    "en": "Cartoon Bricks",
-    "ar": "Cartoon Bricks",
-    "fr": "Cartoon Bricks"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "b1b2"
-  },
-  {
    "slug": "potion-frenzy-color-sorting-game",
    "cat": "arcade",
    "label": null,

@@ -49,6 +49,27 @@ def kind(loc):
     return "pages"
 
 
+def git_dates():
+    """path -> the date of the last commit that touched it, from one pass over the log.
+
+    A lastmod copied from a sitemap frozen at an old commit tells Google a page has not changed
+    since that commit, which is checkable and false: every page here is rebuilt and re-stamped
+    each deploy. The date of the commit that last wrote the file is the honest one.
+    """
+    out = subprocess.run(["git", "log", "--pretty=format:C%cs", "--name-only"], cwd=str(ROOT),
+                         capture_output=True, text=True, check=True).stdout
+    dates, cur = {}, None
+    for line in out.splitlines():
+        if line.startswith("C"):
+            cur = line[1:].strip()
+        elif line.strip() and cur:
+            dates.setdefault(line.strip(), cur)  # the log is newest first
+    return dates
+
+
+DATES = git_dates()
+
+
 def main():
     flat = subprocess.run(["git", "show", "%s:sitemap.xml" % SRC], cwd=str(ROOT),
                           capture_output=True, text=True, check=True).stdout
@@ -77,7 +98,9 @@ def main():
                     break
             else:
                 missing_poster.append(slug)
-        buckets[k].append((loc, lastmod.text.strip() if lastmod is not None else None, alts, poster))
+        rel = path_of(loc).strip("/") + "/index.html"
+        date = DATES.get(rel) or (lastmod.text.strip() if lastmod is not None else None)
+        buckets[k].append((loc, date, alts, poster))
 
     # The flat sitemap was frozen at the commit in SRC, before the ten front-group arcade pages
     # were built. The catalogue is the authority for which games the site lists, so a game it
@@ -104,7 +127,8 @@ def main():
             missing_poster.append(slug)
         for lang in ("en", "ar", "fr"):
             if locs[lang] not in have:
-                buckets["games"].append((locs[lang], None, alts, poster))
+                buckets["games"].append((locs[lang], DATES.get(
+                    "%sgame/%s/index.html" % ("" if lang == "en" else lang + "/", slug)), alts, poster))
                 have.add(locs[lang])
         added.append(slug)
 
