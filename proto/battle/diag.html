@@ -7,10 +7,13 @@
 .thm .thm-b{display:none}
 .thm .thm-b[aria-pressed="true"]{display:grid;width:44px;height:44px;background:transparent}
 .thm .thm-b[aria-pressed="true"] svg{width:20px;height:20px}
-.thm[data-open="1"]{z-index:70}
-.thm[data-open="1"] .thm-b{display:grid;position:absolute;top:100%;inset-inline-end:0;width:44px;height:44px;background:var(--card,#fff);border:1px solid var(--line,#DDE1E8);border-radius:8px;z-index:71}
-.thm[data-open="1"] .thm-b[data-t="light"]{top:calc(100% + 46px)}
-.thm[data-open="1"] .thm-b[data-t="dark"]{top:calc(100% + 92px)}}</style></head><body>
+.thm[data-open="1"]{z-index:80}
+.thm[data-open="1"]::before{content:"";position:absolute;top:100%;inset-inline-end:0;width:46px;height:142px;background:var(--bg2,var(--bg,#fff));border:1px solid var(--line,#DDE1E8);border-radius:10px;box-shadow:0 12px 28px rgba(0,0,0,.34);z-index:80}
+.thm[data-open="1"] .thm-b{display:grid;position:absolute;inset-inline-end:1px;width:44px;height:44px;background:transparent;border:0;border-radius:0;z-index:81}
+.thm[data-open="1"] .thm-b[data-t="system"]{top:calc(100% + 2px)}
+.thm[data-open="1"] .thm-b[data-t="light"]{top:calc(100% + 48px)}
+.thm[data-open="1"] .thm-b[data-t="dark"]{top:calc(100% + 94px)}
+.thm[data-open="1"] .thm-b + .thm-b{box-shadow:0 -1px 0 var(--line,#DDE1E8)}}</style></head><body>
 <pre id="out">start</pre>
 <script>
 window.addEventListener('error', e => { document.getElementById('out').textContent += '\nERROR: ' + (e.message || e.error) + ' @ ' + (e.filename||'') + ':' + (e.lineno||''); });
