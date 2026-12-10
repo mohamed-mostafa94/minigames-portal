@@ -176,6 +176,8 @@ STEPS = [
     "fix_bnav.py",
     # A pack page describes its own game: 155 of them carried the donor's WW2 copy.
     "fix_pack_descriptions.py",
+    # Share tags point at each game's own card, not the site logo.
+    "fix_og_cards.py",
     "check_theme.py",
     # Two top-level bindings of the same name in one page stop that page's script
     # parsing at all. That is what broke the play wrapper at 21:10 today: the theme
