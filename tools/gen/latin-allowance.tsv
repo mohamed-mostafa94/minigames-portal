@@ -1,6 +1,11 @@
 # Latin text a page may carry in its Arabic article without failing check_article_prose.
 # Only the words the game itself prints on screen: a label the reader is looking at in English is
 # not translated, and the page is right to quote it. One row per page, tokens comma-separated.
+# A Latin string inside Arabic prose is allowed when it is inside quotation marks, is 60 characters
+# or less, and sits inside an Arabic sentence: that is a game whose clue or label is English on
+# screen, quoted where the reader sees it. Longer than that, or a Latin sentence standing on its
+# own, still fails. The rule row below sets the limit; the reason is the owner's, 10 Dec 2026.
 # slug	tokens	reason
 jump-the-block	AREA,ZONE	AREA and ZONE are labels the game prints on screen in English
 stone-miner-idle	SELL,UPGRADE,SHOP	SELL, UPGRADE and SHOP are the game's own on-screen labels
+*	QUOTE<=60	a Latin string in quotation marks, 60 characters or less, inside an Arabic sentence

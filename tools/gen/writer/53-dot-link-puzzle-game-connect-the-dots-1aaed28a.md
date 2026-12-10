@@ -13,7 +13,7 @@ Order: English, Arabic, French. HTML blocks ready to paste. Meta title and meta 
 <h2>The title screen</h2>
 <p>The game arrives in a tall column, the shape it wants on a phone. A blue bar runs across the top with a green gear button at the left and a star with a zero beside it at the right. Under the bar is a neon board graphic with the name of the game lettered across it in pink and blue inside a red frame, and under that a white panel with one wide blue button marked PLAY!. The star and the gear are the only controls on the screen, and neither is labelled in words.</p>
 <h2>Five sizes of board behind one menu</h2>
-<p>PLAY! does not start a puzzle. It opens a screen headed BUNDLES, with the same blue bar, a green back arrow and the star counter. A white panel holds a row of cards, and above them a line with an arrow on each side of the word BASIC. Each card is a blue rounded row with a star at its left, a name, a board size and a progress bar reading zero of something: BEGINNER at 5x5 with 0 of 50, EASY PEASY at 6x6 with 0 of 150, NOT SO BAD at 7x7 with 0 of 150, CHALLENGING at 8x8 with 0 of 150, and PRETTY HARD at 9x9 with 0 of 150. A sixth card is cut off by the bottom edge of the panel. So the game sorts its levels by the size of the grid and counts the puzzles in each size, and the arrows beside BASIC suggest further bundles beyond this one, though this page will not claim what sits behind them.</p>
+<p>PLAY! does not start a puzzle. It opens a screen headed BUNDLES, with the same blue bar, a green back arrow and the star counter. A white panel holds a row of cards, and above them a line with an arrow on each side of the word BASIC. Each card is a blue rounded row with a star at its left, a name, a board size and a progress bar sitting at zero: BEGINNER at 5x5, then EASY PEASY at 6x6, NOT SO BAD at 7x7, CHALLENGING at 8x8 and PRETTY HARD at 9x9. The counts rise with the grid, fifty puzzles in the first bundle and a hundred and fifty in each of the others, and a sixth card is cut off by the bottom edge of the panel. So the game sorts its levels by the size of the grid, and the arrows beside BASIC suggest further bundles beyond this one, though this page will not claim what sits behind them.</p>
 <h2>The level grid</h2>
 <p>Pressing BEGINNER opens a grid of mint-green tiles numbered from one upward, five to a row and running past thirty-five, each tile with a small blue play triangle in its corner. The header changes to BEGINNER, with the word BASIC above it, the gear and the back arrow at the left and the star at the right. Only the first tile opens; the rest wait.</p>
 <h2>Level 1, square by square</h2>
@@ -48,7 +48,7 @@ Order: English, Arabic, French. HTML blocks ready to paste. Meta title and meta 
 <h3>What happens if two lines cross?</h3>
 <p>The newer line takes the cells and the older one is cut back to a stub at its dot. The board does not refuse the crossing, so the order you draw in is part of the puzzle.</p>
 <h3>How many levels are there?</h3>
-<p>The menu lists five sizes: 5x5 with 50 puzzles, and 6x6, 7x7, 8x8 and 9x9 with 150 each. Only the first level is open at the start.</p>
+<p>The menu lists five sizes of board, from the smallest to the largest, each with its own count of puzzles on its card. Only the first level is open at the start.</p>
 
 ---
 
@@ -63,7 +63,7 @@ Order: English, Arabic, French. HTML blocks ready to paste. Meta title and meta 
 <h2>شاشة العنوان</h2>
 <p>تظهر اللعبة في عمود طويل، وهو الشكل الذي تريده على الهاتف. شريط أزرق يعبر الأعلى، وفي يساره زر ترس أخضر، وفي يمينه نجمة بجانبها صفر. تحت الشريط رسم لوح نيون مكتوب عليه اسم اللعبة بالوردي والأزرق داخل إطار أحمر، وتحته لوحة بيضاء بزر أزرق عريض واحد مكتوب عليه PLAY!. والنجمة والترس هما العنصران الوحيدان في الشاشة، ولا كلمة تشرح أيًّا منهما.</p>
 <h2>خمسة أحجام للوح خلف قائمة واحدة</h2>
-<p>زر PLAY! لا يبدأ لغزًا، بل يفتح شاشة عنوانها BUNDLES، بالشريط الأزرق نفسه وسهم رجوع أخضر وعدّاد النجمة. لوحة بيضاء تضم صفًّا من البطاقات، وفوقها سطر بسهم على كل جانب من كلمة BASIC. كل بطاقة صف أزرق مستدير الحواف، فيه نجمة على اليسار واسم وحجم لوح وشريط تقدّم يقرأ صفرًا من شيء: BEGINNER بحجم 5x5 وصفر من 50، وEASY PEASY بحجم 6x6 وصفر من 150، وNOT SO BAD بحجم 7x7 وصفر من 150، وCHALLENGING بحجم 8x8 وصفر من 150، وPRETTY HARD بحجم 9x9 وصفر من 150. وبطاقة سادسة يقطعها حدّ اللوحة السفلي. فاللعبة ترتّب مستوياتها بحجم الشبكة وتحصي ألغاز كل حجم، والسهمان بجانب BASIC يوحيان بحزم أخرى بعد هذه، ولا تزعم هذه الصفحة ما وراءها.</p>
+<p>زر PLAY! لا يبدأ لغزًا، بل يفتح شاشة عنوانها BUNDLES، بالشريط الأزرق نفسه وسهم رجوع أخضر وعدّاد النجمة. لوحة بيضاء تضم صفًّا من البطاقات، وفوقها سطر بسهم على كل جانب من كلمة BASIC. كل بطاقة صف أزرق مستدير الحواف، فيه نجمة على اليسار واسم وحجم لوح وشريط تقدّم واقف عند الصفر: BEGINNER بحجم 5x5، ثم EASY PEASY بحجم 6x6، وNOT SO BAD بحجم 7x7، وCHALLENGING بحجم 8x8، وPRETTY HARD بحجم 9x9. والأعداد تصعد مع الشبكة، خمسون لغزًا في الحزمة الأولى ومئة وخمسون في كل من الباقيات، وبطاقة سادسة يقطعها حدّ اللوحة السفلي. فاللعبة ترتّب مستوياتها بحجم الشبكة، والسهمان بجانب BASIC يوحيان بحزم أخرى بعد هذه، ولا تزعم هذه الصفحة ما وراءها.</p>
 <h2>شبكة المستويات</h2>
 <p>الضغط على BEGINNER يفتح شبكة من المربّعات الخضراء الفاتحة مرقّمة من واحد صاعدًا، خمسة في الصف وتتجاوز الخمسة والثلاثين، وفي زاوية كل مربّع مثلث تشغيل أزرق صغير. ويتغيّر العنوان إلى BEGINNER وفوقه كلمة BASIC، ومع الترس وسهم الرجوع على اليسار والنجمة على اليمين. المربّع الأول وحده يُفتح، والباقي ينتظر.</p>
 <h2>المستوى الأول، خانة بخانة</h2>
@@ -98,7 +98,7 @@ Order: English, Arabic, French. HTML blocks ready to paste. Meta title and meta 
 <h3>ماذا يحدث إن تقاطع خطّان؟</h3>
 <p>الخط الأحدث يأخذ الخانات ويُقصّ الأقدم إلى جزء صغير عند نقطته. فاللوح لا يرفض العبور، وترتيب الرسم جزء من اللغز.</p>
 <h3>كم عدد المستويات؟</h3>
-<p>تسرد القائمة خمسة أحجام: 5x5 وفيه 50 لغزًا، و6x6 و7x7 و8x8 و9x9 وفي كل منها 150. والمستوى الأول وحده مفتوح في البداية.</p>
+<p>تسرد القائمة خمسة أحجام للوح، من الأصغر إلى الأكبر، ولكل منها عدده من الألغاز على بطاقته. والمستوى الأول وحده مفتوح في البداية.</p>
 
 ---
 
@@ -113,7 +113,7 @@ Order: English, Arabic, French. HTML blocks ready to paste. Meta title and meta 
 <h2>L'écran de titre</h2>
 <p>Le jeu arrive dans une colonne étroite, la forme qu'il demande sur un téléphone. Une barre bleue traverse le haut, avec un bouton engrenage vert à gauche et une étoile suivie d'un zéro à droite. Sous la barre, un graphisme de plateau néon porte le nom du jeu en rose et bleu dans un cadre rouge, et sous lui un panneau blanc avec un large bouton bleu marqué PLAY!. L'étoile et l'engrenage sont les seules commandes de l'écran, et aucun mot ne les explique.</p>
 <h2>Cinq tailles de plateau derrière un seul menu</h2>
-<p>PLAY! ne lance pas une partie : il ouvre un écran intitulé BUNDLES, avec la même barre bleue, une flèche de retour verte et le compteur d'étoiles. Un panneau blanc porte une rangée de cartes, et au-dessus une ligne avec une flèche de chaque côté du mot BASIC. Chaque carte est une rangée bleue arrondie avec une étoile à gauche, un nom, une taille de grille et une barre de progression à zéro sur quelque chose : BEGINNER en 5x5 à 0 sur 50, EASY PEASY en 6x6 à 0 sur 150, NOT SO BAD en 7x7 à 0 sur 150, CHALLENGING en 8x8 à 0 sur 150, et PRETTY HARD en 9x9 à 0 sur 150. Une sixième carte est coupée par le bord bas du panneau. Le jeu classe donc ses niveaux par taille de grille et compte les puzzles de chaque taille, et les flèches à côté de BASIC suggèrent d'autres ensembles au-delà, sans que cette page affirme ce qu'ils contiennent.</p>
+<p>PLAY! ne lance pas une partie : il ouvre un écran intitulé BUNDLES, avec la même barre bleue, une flèche de retour verte et le compteur d'étoiles. Un panneau blanc porte une rangée de cartes, et au-dessus une ligne avec une flèche de chaque côté du mot BASIC. Chaque carte est une rangée bleue arrondie avec une étoile à gauche, un nom, une taille de grille et une barre de progression arrêtée à zéro : BEGINNER en 5x5, puis EASY PEASY en 6x6, NOT SO BAD en 7x7, CHALLENGING en 8x8 et PRETTY HARD en 9x9. Les nombres montent avec la grille, cinquante puzzles dans le premier ensemble et cent cinquante dans chacun des autres, et une sixième carte est coupée par le bord bas du panneau. Le jeu classe donc ses niveaux par taille de grille, et les flèches à côté de BASIC suggèrent d'autres ensembles au-delà, sans que cette page affirme ce qu'ils contiennent.</p>
 <h2>La grille des niveaux</h2>
 <p>Appuyer sur BEGINNER ouvre une grille de tuiles vert menthe numérotées à partir de un, cinq par rangée et au-delà de trente-cinq, chaque tuile avec un petit triangle de lecture bleu dans un coin. L'en-tête devient BEGINNER, avec le mot BASIC au-dessus, l'engrenage et la flèche de retour à gauche et l'étoile à droite. Seule la première tuile s'ouvre ; les autres attendent.</p>
 <h2>Le niveau 1, case par case</h2>
@@ -148,6 +148,6 @@ Order: English, Arabic, French. HTML blocks ready to paste. Meta title and meta 
 <h3>Que se passe-t-il si deux lignes se croisent ?</h3>
 <p>La plus récente prend les cases et l'ancienne est coupée jusqu'à un moignon à son point. Le plateau ne refuse pas le croisement, donc l'ordre de dessin fait partie du puzzle.</p>
 <h3>Combien y a-t-il de niveaux ?</h3>
-<p>Le menu annonce cinq tailles : 5x5 avec 50 puzzles, puis 6x6, 7x7, 8x8 et 9x9 avec 150 chacune. Seul le premier niveau est ouvert au départ.</p>
+<p>Le menu annonce cinq tailles de plateau, de la plus petite à la plus grande, chacune avec son compte de puzzles sur sa carte. Seul le premier niveau est ouvert au départ.</p>
 
 ---

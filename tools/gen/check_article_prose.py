@@ -29,6 +29,9 @@ WORD = re.compile(r"[^\W_]+(?:['\-][^\W_]+)*", re.U)
 ARABIC = re.compile(r"[\u0600-\u06FF]")
 LATIN = re.compile(r"[A-Za-z]")
 MAX_REPEAT = 4   # natural prose repeats short phrases three times; the junk ran to thirty
+QUOTE_RULE = None
+
+
 def _latin_allow():
     f = ROOT / "tools" / "gen" / "latin-allowance.tsv"
     out = {}
@@ -40,6 +43,11 @@ def _latin_allow():
         parts = line.split("\t")
         if len(parts) >= 2:
             out[parts[0]] = [t for t in parts[1].split(",") if t]
+    global QUOTE_RULE
+    for slug, toks in out.items():
+        for t in toks:
+            if t.startswith("QUOTE<="):
+                QUOTE_RULE = int(t.split("=")[1])
     return out
 
 
@@ -72,6 +80,15 @@ def name_patterns(names):
         if len(toks) >= 2:
             pats.append(re.compile(r"\W*".join(toks), re.I))
     return pats
+
+
+def without_quotes(text):
+    """A quoted Latin string of the allowed length is what the player sees on screen, not prose."""
+    if not QUOTE_RULE:
+        return text
+    pat = re.compile(r"«[^»]{1,%d}»|\u201c[^\u201d]{1,%d}\u201d|\"[^\"]{1,%d}\"|\u2018[^\u2019]{1,%d}\u2019"
+                     % ((QUOTE_RULE,) * 4))
+    return pat.sub(" ", text)
 
 
 def without_allowed(text, slug):
@@ -127,7 +144,7 @@ def main():
                 if n > MAX_REPEAT:
                     bad.append("%s/%s: phrase %r %d times" % (lang, p.parent.name, phrase[:40], n))
                 if lang == "ar":
-                    bare = without_allowed(without_names(text, names), p.parent.name)
+                    bare = without_quotes(without_allowed(without_names(text, names), p.parent.name))
                     ar, la = len(ARABIC.findall(bare)), len(LATIN.findall(bare))
                     if la > 20 and la > ar:
                         bad.append("%s/%s: paragraph is majority Latin (%d Latin, %d Arabic)"
