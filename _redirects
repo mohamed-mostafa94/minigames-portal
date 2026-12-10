@@ -94,3 +94,12 @@
 /ar/game/join-pusher-3d/ /ar/games/ 301
 /fr/game/join-pusher-3d /fr/games/ 301
 /fr/game/join-pusher-3d/ /fr/games/ 301
+# Join Scroll Run never started either: two clean sessions of ninety seconds each left the loader
+# at 99% and the game's own title screen sitting on "Loading...". It comes off the site and its
+# addresses point at the games list in their own language instead of answering 404.
+/game/join-scroll-run /games/ 301
+/game/join-scroll-run/ /games/ 301
+/ar/game/join-scroll-run /ar/games/ 301
+/ar/game/join-scroll-run/ /ar/games/ 301
+/fr/game/join-scroll-run /fr/games/ 301
+/fr/game/join-scroll-run/ /fr/games/ 301

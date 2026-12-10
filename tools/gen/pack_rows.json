@@ -447,20 +447,6 @@
   "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
   "consent_gated_unplayed": true
  },
- "join-scroll-run": {
-  "slug": "join-scroll-run",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/join-scroll-run/embed?sid=99N79",
-  "title": "Join Scroll Run",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/join-scroll-run/embed?sid=99N79",
-  "checked_at": "2026-12-09T21:39:41.554Z",
-  "verdict": "CONSENT-GATED",
-  "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
-  "consent_gated_unplayed": true
- },
  "tetrablocks-puzzle": {
   "slug": "tetrablocks-puzzle",
   "cat": "puzzle",

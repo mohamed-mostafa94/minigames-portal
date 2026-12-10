@@ -4620,25 +4620,6 @@
    "pack": "b1b2"
   },
   {
-   "slug": "join-scroll-run",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Join Scroll Run",
-    "ar": "Join Scroll Run",
-    "fr": "Join Scroll Run"
-   },
-   "title": {
-    "en": "Join Scroll Run",
-    "ar": "Join Scroll Run",
-    "fr": "Join Scroll Run"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "b1b2"
-  },
-  {
    "slug": "tetrablocks-puzzle",
    "cat": "puzzle",
    "label": null,
