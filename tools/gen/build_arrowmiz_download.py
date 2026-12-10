@@ -156,12 +156,18 @@ def build(lang):
         # older <header class="hdr"> shell.
         i0 = gh0.find('<div class="b2-gbar">')
         if i0 != -1:
-            # the top bar runs from the hamburger's div to the start of the page content; take
-            # the whole run rather than guessing at its closing tag, which cut inside the bar
-            ends = [gh0.find(k, i0) for k in ('<nav class="crumbs"', '<div class="b2-gcard"', '<main')]
-            ends = [e for e in ends if e != -1]
-            if ends:
-                chrome = gh0[i0:min(ends)]
+            # the whole top bar sits inside the b2-gbar div: the hamburger, the mark and
+            # wordmark, the globe and its menu, the search form and the language row. Find that
+            # div's own closing tag by counting depth; cutting at the first </span> landed inside
+            # the bar and nested the page content under it.
+            depth, d_end = 0, -1
+            for m0 in re.finditer(r"<(/?)div\b[^>]*>", gh0[i0:]):
+                depth += -1 if m0.group(1) else 1
+                if depth == 0:
+                    d_end = i0 + m0.end()
+                    break
+            if d_end != -1:
+                chrome = gh0[i0:d_end]
                 # the language links in that bar stay on this page type
                 def _lg(am):
                     tag = am.group(0)
