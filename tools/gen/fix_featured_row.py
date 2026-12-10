@@ -48,10 +48,14 @@ def section(lang, N):
         cards.append(
             # eager, because these four sit above the fold: lazy let the browser defer them and the
             # card painted the hexagon placeholder until they arrived, which read as a lost logo.
-            # The flat background is the same reason: no hexagon behind a featured card at all.
-            '<a class="b2-c" href="%s"><span class="b2-art">'
-            '<img loading="eager" fetchpriority="high" decoding="async" style="object-fit:cover;aspect-ratio:1/1" '
-            'src="%s" alt="%s" width="480" height="480" style="object-fit:cover"></span>'
+            # The frame is explicit - border and inset padding on the card - so a card does not
+            # depend on whether the publisher's art drew its own border: two cards in this row
+            # looked framed and two looked bare when the frame came from the artwork.
+            '<a class="b2-c" href="%s"><span class="b2-art" style="border:1px solid var(--line);'
+            'padding:6px;border-radius:12px;background:var(--bg1);display:block">'
+            '<img loading="eager" fetchpriority="high" decoding="async" '
+            'src="%s" alt="%s" width="480" height="480" '
+            'style="object-fit:cover;aspect-ratio:1/1;border-radius:8px;display:block"></span>'
             '<span class="b2-nm%s" style="min-height:2.7em;line-height:1.35;overflow-wrap:anywhere">%s</span></a>' % (href, icon, nm.replace('"', "&quot;"), long, nm))
     return (MARK + '<section class="feat" style="padding:0 10px"><h2 class="b2-grph">%s</h2>'
             '<div class="feat-row" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch">%s</div>'
