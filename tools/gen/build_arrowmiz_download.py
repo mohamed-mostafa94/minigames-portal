@@ -90,6 +90,9 @@ def build(lang):
     tpl = (ROOT / "tools" / "gen" / "template" / ("%s.tpl" % lang)).read_text(encoding="utf-8")
     # the template is written for one slug; every path and name in it has to become this game's
     tpl = tpl.replace("box-tower", SLUG).replace("Box Tower", NAME[lang])
+    # the site's palette is the light one; the game pages get there through their own controls,
+    # this page type states it, so it cannot render in the dark default
+    tpl = tpl.replace('<html lang="%s"' % lang, '<html lang="%s" data-theme="light"' % lang, 1)
     url = {"en": "https://boxgames.online/download/%s/", "ar": "https://boxgames.online/ar/download/%s/",
            "fr": "https://boxgames.online/fr/download/%s/"}[lang] % SLUG
     game = {"en": "https://boxgames.online/game/%s/", "ar": "https://boxgames.online/ar/game/%s/",
