@@ -224,6 +224,10 @@ STEPS = [
     "fix_lang_menu.py",
     "fix_search_open.py",
     "fix_asset_refs.py",
+    # A page that reaches the end of a build without the site's chrome ships as a plain wordmark
+    # where every other page has the hamburger, the mark and the globe. That happened twice
+    # today and nothing complained, so it is a gate now.
+    "check_b2_chrome.py",
     "stamp_build.py",
     # last, so it inherits the chrome the earlier passes build
     "build_arrowmiz_download.py",
