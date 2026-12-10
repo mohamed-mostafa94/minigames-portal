@@ -6843,25 +6843,6 @@
    "pack": "15"
   },
   {
-   "slug": "finger-heart-monster-refill",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Finger Heart Monster Refill",
-    "ar": "Finger Heart Monster Refill",
-    "fr": "Finger Heart Monster Refill"
-   },
-   "title": {
-    "en": "Finger Heart Monster Refill",
-    "ar": "Finger Heart Monster Refill",
-    "fr": "Finger Heart Monster Refill"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "15"
-  },
-  {
    "slug": "counter-vs-terrorist-strike",
    "cat": "shooting",
    "label": null,

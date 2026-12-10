@@ -2048,20 +2048,6 @@
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
   "multiplayer": false
  },
- "finger-heart-monster-refill": {
-  "slug": "finger-heart-monster-refill",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/finger-heart-monster-refill/embed?sid=99N79",
-  "title": "Finger Heart Monster Refill",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/finger-heart-monster-refill/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:19.511Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
-  "multiplayer": false
- },
  "save-the-earth-with-slaps": {
   "slug": "save-the-earth-with-slaps",
   "cat": "arcade",
