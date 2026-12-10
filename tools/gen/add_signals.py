@@ -23,7 +23,9 @@ CSS = ('<style data-fx="sig">'
  'background:linear-gradient(180deg,rgba(21,11,51,.62) 0%,rgba(21,11,51,.86) 40%,rgba(21,11,51,.95) 100%)}'
  'body.playing .b2-pagebg{display:none}'
  '.b2-sig{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 12px 2px}'
- '.b2-sig[hidden]{display:none}'
+ '.b2-sig[hidden]{display:none}',
+ # an average with no votes yet must not print a placeholder dash on its own line
+ '.b2-avg b:empty,.b2-avg span:empty{display:none}'
  '.b2-stars{display:flex;align-items:center;gap:1px}'
  '.b2-star{background:none;border:0;padding:3px 2px;font-size:23px;line-height:1;color:rgba(255,255,255,.26);'
  'cursor:pointer;font-family:inherit;touch-action:manipulation}'
@@ -51,7 +53,7 @@ def block(slug, lang):
                     for i in range(1, 6))
     return ('<div class="b2-sig" id="sig" data-g="%s" hidden>'
             '<div class="b2-stars" role="group" aria-label="%s">%s</div>'
-            '<div class="b2-avg"><b data-avg>–</b><span data-cnt></span></div>'
+            '<div class="b2-avg"><b data-avg></b><span data-cnt></span></div>'
             '<div class="b2-react">'
             '<button type="button" class="b2-vote" data-v="1" aria-pressed="false" aria-label="%s">%s<span data-like>0</span></button>'
             '<button type="button" class="b2-vote" data-v="-1" aria-pressed="false" aria-label="%s">%s<span data-dislike>0</span></button>'
