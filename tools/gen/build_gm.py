@@ -41,6 +41,24 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "train-drift": dict(
+        title="Train Drift",
+        alt="train drift",
+        category=("Racing", "سباقات", "Course"),
+        embed="https://play.gamepix.com/train-drift/embed?sid=99N79",
+        w=480, h=320,
+        poster=(780, 519),
+        fig=("Train Drift: a blue cartoon train with a pink-red front and lit windows running on black rails, white speed lines bursting out across a red background",
+             "Train Drift: قطار كرتوني أزرق بواجهة وردية حمراء ونوافذ مضاءة يسير على قضبان سوداء، وخطوط سرعة بيضاء تنتشر على خلفية حمراء",
+             "Train Drift : un train de dessin animé bleu à l'avant rose-rouge et aux fenêtres éclairées, sur des rails noirs, des lignes de vitesse blanches jaillissant sur un fond rouge"),
+        genre_en="Racing",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Finger or mouse", "إصبع أو فأرة", "Doigt ou souris"),
+        h1={"en": 'Train Drift: steering a train off its rails for coins', "ar": 'Train Drift: قطار تنحرف به عن القضبان لتجمع العملات', "fr": 'Train Drift : faire sortir un train de ses rails pour des pièces'},
+        control2=("Press to nudge the train over and swing it off the rails", "اضغط لتدفع القطار جانباً وتخرجه عن القضبان", "Appuyez pour déporter le train et le faire sortir des rails"),
+    ),
     "russian-car-drift-3d": dict(
         title="Russian Car Drift 3D",
         alt="russian car drift 3d",
