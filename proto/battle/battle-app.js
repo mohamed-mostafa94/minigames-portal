@@ -1,11 +1,11 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-g';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-g';
-import { citadelScene } from './citadel.js?v=b10dec-g';
-import { createSound } from './sound.js?v=b10dec-g';
+import * as THREE from './three.module.js?v=b10dec-h';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-h';
+import { citadelScene } from './citadel.js?v=b10dec-h';
+import { createSound } from './sound.js?v=b10dec-h';
 
-const BUILD = 'b10dec-g';
+const BUILD = 'b10dec-h';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -24,6 +24,7 @@ const startEl = document.getElementById('start');
 const startBtn = document.getElementById('start-btn');
 const startArmies = document.getElementById('start-armies');
 const startNote = document.getElementById('start-note');
+const chargeBtn = document.getElementById('charge');
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
@@ -90,6 +91,10 @@ const camera = new THREE.PerspectiveCamera(46, innerWidth / innerHeight, 0.1, 40
 
 // ---------------------------------------------------------------- units
 const RANGE = 1.5, FOOT = 1.35, MOUNTED = 2.15, ARCH = 13;
+// the charge: his one order in a battle. A sprint that lands the first blow hard, and men who
+// arrive winded. Pressed into a fresh line it costs him; pressed into a worn one it breaks it
+const CHARGE_WINDOW = 2.6, CHARGE_SPEED = 1.9, CHARGE_HIT = 4.0;
+const WINDED_TIME = 4, WINDED_TAKE = 1.25, WINDED_DEAL = 0.8;
 // an archer carries a fixed quiver. When it is empty he closes with the line, so the fight is not
 // decided by one man standing off at bowshot after everyone else is dead
 const QUIVER = 6;
@@ -97,7 +102,7 @@ const QUIVER = 6;
 // The line he commands fights a little above itself, by the same fraction whichever side it is.
 // One rule, not two: taking the Crusader side is a hard fight he can win, and swapping back to the
 // Ayyubids does not make him weaker than he was a moment ago.
-let LEAD_EDGE = 1.18;
+let LEAD_EDGE = 0.75;
 const dmgFor = side => SET.dmgMul[side] * (side === SET.playerSide ? LEAD_EDGE : 1);
 const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1, dmgMul: { ayyubid: 1, crusader: 1 },
     // Hattin: Saladin's army was the larger, mounted and supplied, against a Crusader army on foot,
@@ -114,6 +119,7 @@ let over = null;
 // the battle does not begin by itself: the opening beat holds it until he taps, which also gives
 // the phone the gesture it needs before it will play any sound at all
 let started = false;
+let chargeUsed = false;   // one charge a battle: the button is spent the moment he presses it
 
 // arrows in flight, and the counters the combat pass is judged on
 const arrows = [];
@@ -331,6 +337,8 @@ function build() {
     banner.innerHTML = '';
     // a new battle starts on the framed shot. This is the only thing that re-centres the camera:
     // never a timer, never the render loop, never the end of a drag
+    chargeUsed = false;
+    if (chargeBtn) chargeBtn.classList.add('hide');
     cam.manual = false; cam.freeze = false;
     cam.yaw = 0; cam.pitch = innerWidth < innerHeight ? 0.50 : 0.56;
     cam.yawS = cam.yaw; cam.pitchS = cam.pitch;
@@ -392,14 +400,41 @@ function openBeat() {
     // the swap is a challenge, never a claim about what happened at Hattin
     startNote.textContent = p === 'crusader'
         ? 'You lead the Crusaders. Do what they could not at Hattin.'
-        : 'Command the Ayyubid line.';
+        : 'Command the Ayyubid line. You have one order: the charge.';
     startEl.classList.remove('off');
+}
+
+// the order: everyone still standing on his side sprints, the first blow each lands in the window
+// is the impact, and when the window closes they are winded for a few seconds
+function releaseCharge() {
+    if (!started || over || chargeUsed) return false;
+    chargeUsed = true;
+    if (chargeBtn) chargeBtn.classList.add('hide');
+    const p = SET.playerSide;
+    // the impact only belongs to a man already at grips with the enemy. Give the order while the
+    // lines are apart and the sprint buys nothing but a winded line
+    let engaged = 0;
+    for (const u of units) {
+        if (u.dead || u.side !== p) continue;
+        u.charge = CHARGE_WINDOW;
+        const t = nearest(u);
+        const at = t ? Math.hypot(u.mesh.position.x - t.mesh.position.x, u.mesh.position.z - t.mesh.position.z) : 99;
+        u.impact = at <= u.reach + 0.45;
+        if (u.impact) engaged++;
+    }
+    combat.chargeEngaged = engaged;
+    combat.chargeAt = +elapsed.toFixed(1);
+    combat.chargeEnemy = alive(other(p));
+    try { if (window.__sound && window.__sound.tap) window.__sound.tap(); } catch (err) { }
+    return true;
 }
 
 function beginBattle() {
     if (started) return;
     started = true;
     startEl.classList.add('off');
+    chargeUsed = false;
+    if (chargeBtn) { chargeBtn.innerHTML = 'Charge<span class="pip">1</span>'; chargeBtn.classList.remove('spent'); chargeBtn.classList.remove('hide'); }
     try { if (window.__sound) { window.__sound.tap(); window.__sound.bedStart(0.5); } } catch (err) { }
     acc = 0;
     try { clock.getDelta(); } catch (err) { }
@@ -453,6 +488,7 @@ function endBattle() {
         + `<div class="row"><button type="button" data-act="again" class="primary">Again</button>`
         + `<button type="button" data-act="swap">Swap sides</button></div>`
         + `<div class="swapnote">${p === 'ayyubid' ? 'Lead the Crusaders. Do what they could not at Hattin.' : 'Back to the Ayyubid line.'}</div>`;
+    if (chargeBtn) chargeBtn.classList.add('hide');
     banner.className = 'on';
 }
 
@@ -568,6 +604,7 @@ function cycleSpeed() {
 try { const st = parseFloat(localStorage.getItem('sh3d.speed')); if (SPEEDS.includes(st)) speedMul = st; } catch (e) {}
 paintSpeed();
 if (speedBtn) speedBtn.addEventListener('click', e => { e.stopPropagation(); snd.resume(); cycleSpeed(); });
+if (chargeBtn) chargeBtn.addEventListener('click', e => { e.stopPropagation(); snd.resume(); releaseCharge(); });
 addEventListener('keydown', e => { if (e.key === 's' || e.key === 'S') cycleSpeed(); });
 window.__speed = cycleSpeed;
 addEventListener('pointerdown', () => { snd.resume(); if (!clashBegun) snd.bedStart(0.5); }, { once: true });
@@ -696,6 +733,7 @@ function applyStrikes() {
     for (const s of batch) if (!pre.has(s.tg)) pre.set(s.tg, s.tg.swing);
     // all of the damage first
     for (const s of batch) {
+        if (s.tg.winded > 0) s.dmg *= WINDED_TAKE;
         s.tg.hp -= s.dmg;
         combat.damageEvents = (combat.damageEvents || 0) + 1;
         combat.melee[s.u.side]++; combat.dealt[s.u.side] += s.dmg;
@@ -824,6 +862,11 @@ function step(dt) {
     const _dmgBefore = combat.damageEvents || 0;
     elapsed += dt;
     for (const u of units) { u.px = u.mesh.position.x; u.py = u.mesh.position.y; u.pz = u.mesh.position.z; }
+    // the charge window, then the winded spell that follows it
+    for (const u of units) {
+        if (u.charge > 0) { u.charge = Math.max(0, u.charge - dt); if (u.charge === 0) u.winded = WINDED_TIME; }
+        else if (u.winded > 0) u.winded = Math.max(0, u.winded - dt);
+    }
     // once a side is archers only it advances: an archer standing off alone is a stalemate
     const meleeLeft = { ayyubid: 0, crusader: 0 };
     for (const u of units) if (!u.dead && !u.bow) meleeLeft[u.side]++;
@@ -856,7 +899,7 @@ function step(dt) {
         // in the line. An empty quiver sends him in with everyone else
         const hold = (u.bow && meleeLeft[u.side] > 0 && (u.shots || 0) < (u.quiver || QUIVER)) ? ARCH : u.reach;
         if (d > hold + 0.05) {
-            const stepLen = u.speed * dt;
+            const stepLen = u.speed * (u.charge > 0 ? CHARGE_SPEED : 1) * (u.winded > 0 ? 0.85 : 1) * dt;
             const px = u.mesh.position.x, pz = u.mesh.position.z;
             u.mesh.position.addScaledVector(tmp, Math.min(stepLen, d - hold));
             const moved = Math.hypot(u.mesh.position.x - px, u.mesh.position.z - pz);
@@ -909,7 +952,9 @@ function step(dt) {
                                                victim.mesh.position.z - u.mesh.position.z);
                 alignWeapons();
                 // the blow lands when the weapon reaches the man, not when the swing starts
-                const base = (u.bow && d < 1.5) ? u.mdmg : u.dmg;
+                let base = (u.bow && d < 1.5) ? u.mdmg : u.dmg;
+                if (u.impact && u.charge > 0) { base *= CHARGE_HIT; u.impact = false; }
+                if (u.winded > 0) base *= WINDED_DEAL;
                 u.pending = { t: victim, dmg: base * (0.75 + Math.random() * 0.5), done: false };
                 u.swing = 0.0001;
                 combat.swingStarts[u.kind] = (combat.swingStarts[u.kind] || 0) + 1;
@@ -1272,6 +1317,10 @@ window.__battle = {
     roles: (heroBow, leaderBow) => { SET.heroBow = heroBow; SET.leaderBow = leaderBow; build(); return { ...SET }; },
     dmgMul: (a, c) => { SET.dmgMul = { ayyubid: a, crusader: c }; build(); return { ...SET }; },
     edge: (v) => { if (v !== undefined) { LEAD_EDGE = v; build(); } return LEAD_EDGE; },
+    charge: () => releaseCharge(),
+    chargeState: () => ({ used: chargeUsed, at: combat.chargeAt || null, enemyAtPress: combat.chargeEnemy,
+        window: CHARGE_WINDOW, engaged: combat.chargeEngaged || 0, charging: units.filter(u => u.charge > 0).length,
+        winded: units.filter(u => u.winded > 0).length }),
     extra: n => { SET.extra = n; build(); return { ...SET }; },
     counts: () => ({ ayyubid: alive('ayyubid'), crusader: alive('crusader'), over }),
     side: (v) => { if (v) { SET.playerSide = v; build(); } return SET.playerSide; },
