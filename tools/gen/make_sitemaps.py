@@ -69,6 +69,59 @@ def git_dates():
 
 DATES = git_dates()
 
+# A page's own content lives in these files, not in the HTML the build writes: the game's entry in
+# the catalogue, its row of facts, its tile, and the writer's article. The date that belongs in a
+# sitemap is the last commit that changed one of those for that game. Every build rewrites and
+# re-stamps all 1,131 pages, so the last commit that touched a built page is always the deploy
+# itself, and a sitemap that says everything changed today, every day, is one Google learns to
+# ignore.
+SRC_FILES = ("tools/gen/catalogue.json", "tools/gen/pack_rows.json", "tools/gen/tiles.json")
+SLUG_ALIAS = {"zombie-war-2026": "alnaji", "asteroids-survival": "space-survival"}
+
+
+def _json_at(commit, path):
+    r = subprocess.run(["git", "show", "%s:%s" % (commit, path)], cwd=str(ROOT),
+                       capture_output=True, text=True)
+    if r.returncode:
+        return None
+    try:
+        return json.loads(r.stdout)
+    except ValueError:
+        return None
+
+
+def _by_slug(obj):
+    if not isinstance(obj, dict):
+        return {}
+    if isinstance(obj.get("games"), list):
+        return {g["slug"]: g for g in obj["games"] if isinstance(g, dict) and "slug" in g}
+    return {k: v for k, v in obj.items() if isinstance(v, dict)}
+
+
+def source_dates():
+    """slug -> date of the last commit that changed that game's own source or article."""
+    dates = {}
+    for path in SRC_FILES:
+        log = subprocess.run(["git", "log", "--pretty=format:%H %cs", "--", path], cwd=str(ROOT),
+                             capture_output=True, text=True, check=True).stdout
+        for line in log.splitlines():
+            if not line.strip():
+                continue
+            commit, date = line.split()
+            now, was = _by_slug(_json_at(commit, path)), _by_slug(_json_at(commit + "^", path))
+            for slug in set(now) | set(was):
+                if now.get(slug) != was.get(slug):
+                    dates.setdefault(slug, date)  # newest first
+    for rel, date in DATES.items():
+        m = re.match(r"^tools/gen/writer/(.+?)(?:-[0-9a-f]{8})?\.md$", rel)
+        if m:
+            slug = SLUG_ALIAS.get(m.group(1), m.group(1))
+            dates[slug] = max(dates.get(slug, ""), date)
+    return dates
+
+
+CONTENT = source_dates()
+
 
 def main():
     flat = subprocess.run(["git", "show", "%s:sitemap.xml" % SRC], cwd=str(ROOT),
@@ -99,7 +152,8 @@ def main():
             else:
                 missing_poster.append(slug)
         rel = path_of(loc).strip("/") + "/index.html"
-        date = DATES.get(rel) or (lastmod.text.strip() if lastmod is not None else None)
+        date = (CONTENT.get(slug) if slug else None) or DATES.get(rel) or (
+            lastmod.text.strip() if lastmod is not None else None)
         buckets[k].append((loc, date, alts, poster))
 
     # The flat sitemap was frozen at the commit in SRC, before the ten front-group arcade pages
@@ -127,7 +181,7 @@ def main():
             missing_poster.append(slug)
         for lang in ("en", "ar", "fr"):
             if locs[lang] not in have:
-                buckets["games"].append((locs[lang], DATES.get(
+                buckets["games"].append((locs[lang], CONTENT.get(slug) or DATES.get(
                     "%sgame/%s/index.html" % ("" if lang == "en" else lang + "/", slug)), alts, poster))
                 have.add(locs[lang])
         added.append(slug)
@@ -182,6 +236,22 @@ def main():
     print("categories: %d live sections x their languages = %d URLs"
           % (len(cat_slugs), sum(1 for l, _m, _a, _p in buckets["categories"]
                                  if re.match(r"^(?:/(ar|fr))?/category/", path_of(l)))))
+
+    # A section page is as fresh as the freshest game on it; /games/ as fresh as the whole
+    # catalogue. Its own HTML changes every build, so its own file date says nothing.
+    cat_date, overall = {}, max(CONTENT.values()) if CONTENT else None
+    for g in catalogue["games"]:
+        d = CONTENT.get(g["slug"])
+        if not d:
+            continue
+        for c in {g.get("cat")} | set(g.get("listed_in") or []):
+            if c:
+                cat_date[c] = max(cat_date.get(c, ""), d)
+    for i, (loc, _l, alts, poster) in enumerate(buckets["categories"]):
+        m = re.match(r"^(?:/(ar|fr))?/(?:category/([a-z0-9-]+)|games)/$", path_of(loc))
+        d = cat_date.get(m.group(2)) if m and m.group(2) else overall
+        if d:
+            buckets["categories"][i] = (loc, d, alts, poster)
 
     for k, items in buckets.items():
         out = [HEAD]
