@@ -491,10 +491,9 @@
     .then(function(r){ if(!r.ok) throw 0; return r.json(); })
     .then(function(d){
       paint(d);
-      // a game nobody has rated shows no rating area at all: hidden, not a dash, not a zero
-      var n=+((d&&d.stars&&d.stars.count)||0), rc=(d&&d.react)||{};
-      var any=(+rc.like||0)+(+rc.dislike||0);
-      box.hidden = !(n || any);
+      // the block always shows once the store answers: the thumbs are how a game gets its first
+      // vote. Only the average is conditional, and paint() leaves it empty when nobody has rated.
+      box.hidden=false;
     })
     .catch(function(){ /* no store yet: the widget stays hidden */ });
 })();
