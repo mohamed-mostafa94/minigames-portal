@@ -17,11 +17,11 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 CSS = ('<style data-fx="dayframe">'
  '/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and'
  '   stage carries a line heavy enough to survive a phone screen at arm\'s length */'
- 'html[data-theme="light"]{--bg:#EDEFF3}'
- '[data-theme="light"] .stage{background:#fff;border-color:#C3CAD6;'
+ 'html[data-theme="light"]{--bg:#E6E9EF}'
+ '[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;'
  'box-shadow:0 10px 28px rgba(16,24,40,.12)}'
  '[data-theme="light"] .stage-frame{background:#fff}'
- '[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #C3CAD6}'
+ '[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}'
  '</style>')
 
 

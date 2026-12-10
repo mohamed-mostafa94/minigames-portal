@@ -1,18 +1,14 @@
 #!/usr/bin/env python3
-"""The category chip and the visible breadcrumb must agree with the catalogue.
+"""The Category chip and the "More in <category>" rail must both come from the catalogue.
 
-A game filed as puzzle in the catalogue whose page says Arcade is on the wrong shelf: the visitor
-who wants a puzzle never sees it there. The catalogue is the single source of truth, and the chip,
-the visible breadcrumb and the JSON-LD all take their category from it. The label for a category in
-a language is the one the builder already draws (b2.LABEL), so nothing is invented here.
+A game the catalogue files as puzzle whose chip says Arcade and whose rail says "More in Arcade"
+is on the wrong shelf in two places at once: the visitor who wants a puzzle never sees it, and the
+link that should take them to puzzles takes them to arcade. The catalogue is the single source for
+the category; b2.LABEL is the single source for the label, so the casing cannot drift either.
+
+Both surfaces are rewritten together: fixing the href and leaving the text is the bug, not the fix.
 
     python3 tools/gen/fix_category.py [--check]
-
-NOT WIRED, AND NOT SAFE YET: the CRUMB pattern below matches the first /category/ link in the page,
-which is the "More in <category>" rail link, not the breadcrumb. Run against the tree it rewrote
-463 pages and put the wrong text on that rail link; it was reverted. Fix the selector (the
-breadcrumb is the nav with class b2-crumb or the crumbs block) before this is wired into rebuild.py.
-The count it produces is still the number to work from.
 """
 import json
 import pathlib
@@ -21,19 +17,18 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "gen"))
-from b2 import LABEL  # noqa: E402  the one place the site's category labels are defined
+from b2 import LABEL  # noqa: E402
 
 CAT_OF = {g["slug"]: g.get("cat") for g in
           json.loads((ROOT / "tools" / "gen" / "catalogue.json").read_text())["games"]}
-CRUMB = re.compile(r'<a href="(/(?:ar/|fr/)?category/([a-z0-9-]+)/)"[^>]*>([^<]+)</a>')
 CHIP = re.compile(r'(<div><b>(?:Category|الفئة|Catégorie)</b><span>)([^<]+)(</span></div>)')
+RAIL = re.compile(r'(<div class="b2-nxhead"><span>[^<]*</span><a href=")([^"]*)(">)([^<]*)(</a>)')
 LANGS = (("game", "", "en"), ("ar/game", "/ar", "ar"), ("fr/game", "/fr", "fr"))
 
 
 def main() -> int:
     check = "--check" in sys.argv
-    wrong = fixed = 0
-    samples = []
+    wrong, fixed, samples = 0, 0, []
     for base, pre, lang in LANGS:
         for f in sorted((ROOT / base).glob("*/index.html")):
             slug = f.parent.name
@@ -42,28 +37,30 @@ def main() -> int:
             if not cat or not want:
                 continue
             s = f.read_text(encoding="utf-8")
-            m, chip = CRUMB.search(s), CHIP.search(s)
-            if not m or not chip:
+            chip, rail = CHIP.search(s), RAIL.search(s)
+            if not chip or not rail:
                 continue
-            bad_crumb = m.group(2) != cat
-            bad_chip = chip.group(2).strip() != want
-            if not (bad_crumb or bad_chip):
+            old_cat = rail.group(2).rstrip("/").split("/")[-1]
+            old_label = LABEL.get(old_cat, {}).get(lang, "")
+            text = rail.group(4)
+            prefix = text[:-len(old_label)] if old_label and text.endswith(old_label) else text
+            bad = (chip.group(2).strip() != want) or (rail.group(2) != "%s/category/%s/" % (pre, cat)) \
+                or (text != prefix + want)
+            if not bad:
                 continue
             wrong += 1
-            if len(samples) < 10:
-                samples.append((slug, pre or "en", m.group(2), cat, chip.group(2).strip(), want))
+            if len(samples) < 8:
+                samples.append((slug, pre or "en", chip.group(2).strip(), old_cat, cat, want))
             if check:
                 continue
-            if bad_crumb:
-                s = s[:m.start()] + ('<a href="%s/category/%s/"%s>%s</a>' % (pre, cat, m.group(0)[m.group(0).index(">"):], want)) + s[m.end():]
-                m, chip = CRUMB.search(s), CHIP.search(s)
-            if chip and chip.group(2).strip() != want:
-                s = CHIP.sub(lambda x: x.group(1) + want + x.group(3), s, count=1)
+            s = CHIP.sub(lambda x: x.group(1) + want + x.group(3), s, count=1)
+            s = RAIL.sub(lambda x: x.group(1) + "%s/category/%s/" % (pre, cat) + x.group(3) +
+                         prefix + want + x.group(5), s, count=1)
             f.write_text(s, encoding="utf-8")
             fixed += 1
-    print("fix_category: %d pages disagree with the catalogue%s" % (wrong, " (check only)" if check else ""))
-    for w in samples:
-        print("  %-28s %-3s crumb %-9s -> %-9s chip %-16s -> %s" % w)
+    print("fix_category: %d pages with a chip or rail off the catalogue%s" % (wrong, " (check only)" if check else ""))
+    for x in samples:
+        print("  %-28s %-3s chip %-16s rail %-9s -> %-9s label %s" % x)
     if not check:
         print("fix_category: %d pages rewritten" % fixed)
     return 0
