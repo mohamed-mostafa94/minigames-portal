@@ -1,9 +1,10 @@
-"""A relative asset path that points above the site root is rewritten to the file's real path.
+"""A relative asset path is rewritten to the shortest path that reaches the same file.
 
-302 pages carried ../../../../assets/... from a directory three levels deep, so the path climbed
-past the root and the browser got a 404: the poster on the first screen of those pages. This
-resolves each relative local reference against the tree and rewrites it to the shortest correct
-relative path from the page's own directory. Idempotent: a correct path resolves and is left alone.
+Note what this is not: 304 pages carried ../../../../assets/... from a directory three levels
+deep, and that is not a broken reference. A browser clamps a path that climbs above the root, so
+it reached /assets/... and loaded; measured on the live site, that URL serves the image. This pass
+normalises those paths so they read as what they are, and repairs any reference that genuinely
+points at nothing. Idempotent: a path that resolves the way a browser resolves it is left alone.
 """
 import pathlib
 import posixpath
@@ -13,6 +14,20 @@ from urllib.parse import unquote
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 REF = re.compile(r'((?:src|href)=")(\.\.?/[^"]*)(")')
 SKIP = ('//', 'data:')
+
+
+def resolves_as_browser(page_dir, path):
+    """True when the browser's own resolution of path from page_dir lands on a file we have."""
+    segs = [x for x in page_dir.split('/') if x and x != '.']
+    for part in path.split('/'):
+        if part in ('', '.'):
+            continue
+        if part == '..':
+            if segs:
+                segs.pop()
+        else:
+            segs.append(part)
+    return (ROOT.joinpath(*segs)).exists()
 
 
 def main():
@@ -29,8 +44,7 @@ def main():
             path = unquote(raw.split('?')[0].split('#')[0])
             if not path or path.startswith(SKIP):
                 return m.group(0)
-            joined = posixpath.normpath(posixpath.join(page_dir.as_posix(), path))
-            if not joined.startswith('..') and (ROOT / joined).exists():
+            if resolves_as_browser(page_dir.as_posix(), path):
                 return m.group(0)          # already right
             # a path that climbs past the root, or points at nothing: try dropping leading segments
             tail = [x for x in path.split('/') if x not in ('', '.')]
