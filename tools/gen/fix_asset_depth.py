@@ -54,6 +54,8 @@ def main():
             parts = path.split('/')
             for cut in range(1, len(parts)):
                 cand = '/'.join(parts[cut:])
+                if not cand:      # a bare '/' ref: nothing to repoint
+                    continue
                 if (ROOT / cand).exists():
                     rel = posixpath.relpath(cand, page_dir.as_posix())
                     if raw.endswith('/') and not rel.endswith('/'):

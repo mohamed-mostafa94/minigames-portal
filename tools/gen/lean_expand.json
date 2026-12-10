@@ -158,25 +158,5 @@
    "faq_html": "<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>La page indique un navigateur d'ordinateur et une souris, et le cadre est en paysage. Un téléphone tourné montre la carte au mieux si tu veux essayer.</p></details><details><summary>Qui l'a fait ?</summary><p>La fiche de l'éditeur porte le jeu et son nom. Cette page ne décrit que ce que le jeu montre lui-même.</p></details>",
    "faq_marker": "Est-ce que ça marche sur téléphone ?"
   }
- },
- "wild-west-gun-game": {
-  "en": {
-   "html": "<h2 class=\"sec\">Tips for the street fight</h2><ul> <li>Aim at what is in front of you before you fire. The bandits keep coming and a missed shot is a second you do not get back.</li> <li>Keep the middle of the street in view. The crates and the tree are cover for them, not for you.</li> <li>Watch which weapon you are carrying. New ones come from clearing enemies, so the longer you last the better the gun.</li> <li>Do not stand still between waves. The next one starts where the last one ended.</li> <li>The order on screen is the objective: shoot all bandits in town. Everything else is a way of doing that.</li> </ul><p>A run is a straight line: enemies arrive, you shoot them, and the weapon you earn makes the next arrival easier to answer.</p> <h2 class=\"sec\">Who it suits</h2> <p>Wild West Gun Game suits someone who wants a quick shooter with no story and no map to learn.</p> <p>It is built for a desktop. The page lists a mouse and a keyboard, and no phone controls are claimed.</p>",
-   "marker": "<h2 class=\"sec\">Tips for the street fight</h2><ul> <li>Aim at what is in front of you befo",
-   "faq_html": "<details><summary>What is the goal?</summary><p>The screen states it: shoot all bandits in town.</p></details><details><summary>How do I get better weapons?</summary><p>By clearing enemies. The publisher ties new weapons to surviving longer.</p></details><details><summary>Does it work on a phone?</summary><p>The page lists a mouse and a keyboard, so it is a desktop game.</p></details>",
-   "faq_marker": "What is the goal?"
-  },
-  "ar": {
-   "html": "<h2 class=\"sec\">نصائح لمعركة الشارع</h2><ul> <li>صوّب على ما أمامك قبل أن تطلق. قطّاع الطرق يتواصلون، والطلقة الضائعة ثانية لا تعود.</li> <li>أبقِ وسط الشارع في نظرك. الصناديق والشجرة غطاء لهم لا لك.</li> <li>راقب السلاح الذي تحمله. السلاح الجديد يأتي من تنظيف الأعداء، فكلما طال صمودك تحسّن السلاح.</li> <li>لا تقف ساكنًا بين الموجات. الموجة التالية تبدأ حيث انتهت السابقة.</li> <li>الأمر المكتوب على الشاشة هو الهدف: أطلق النار على كل قطّاع الطرق في البلدة. وما عدا ذلك وسيلة لتنفيذه.</li> </ul><p>الجولة خط مستقيم: الأعداء يصلون، وأنت تطلق عليهم، والسلاح الذي تكسبه يجعل الوصول التالي أسهل في الردّ.</p> <h2 class=\"sec\">لمن تناسبها</h2> <p>تناسب من يريد لعبة تصويب سريعة بلا قصة وبلا خريطة يتعلّمها.</p> <p>وهي مبنية للحاسب. الصفحة تذكر فأرة ولوحة مفاتيح، ولا تدّعي تحكّمًا بالهاتف.</p>",
-   "marker": "<h2 class=\"sec\">نصائح لمعركة الشارع</h2><ul> <li>صوّب على ما أمامك قبل أن تطلق. قطّاع الطر",
-   "faq_html": "<details><summary>ما الهدف؟</summary><p>الشاشة تقوله: أطلق النار على كل قطّاع الطرق في البلدة.</p></details><details><summary>كيف أحصل على أسلحة أفضل؟</summary><p>بتنظيف الأعداء. الناشر يربط الأسلحة الجديدة بطول الصمود.</p></details><details><summary>هل تعمل على الهاتف؟</summary><p>الصفحة تذكر فأرة ولوحة مفاتيح، فهي لعبة حاسب.</p></details>",
-   "faq_marker": "ما الهدف؟"
-  },
-  "fr": {
-   "html": "<h2 class=\"sec\">Conseils pour la fusillade</h2><ul> <li>Vise ce qui est devant toi avant de tirer. Les bandits arrivent sans arrêt et un tir manqué est une seconde que tu ne récupères pas.</li> <li>Garde le milieu de la rue en vue. Les caisses et l'arbre sont un abri pour eux, pas pour toi.</li> <li>Surveille l'arme que tu portes. Les nouvelles viennent du nettoyage des ennemis : plus tu tiens longtemps, meilleure est l'arme.</li> <li>Ne reste pas immobile entre deux vagues. La suivante commence là où la précédente s'est arrêtée.</li> <li>L'ordre affiché à l'écran est l'objectif : abats tous les bandits de la ville. Le reste n'est qu'un moyen de le faire.</li> </ul><p>Une partie est une ligne droite : les ennemis arrivent, tu tires, et l'arme que tu gagnes rend l'arrivée suivante plus facile à traiter.</p> <h2 class=\"sec\">À qui ça convient</h2> <p>Wild West Gun Game convient à qui veut un jeu de tir rapide, sans histoire et sans carte à apprendre.</p> <p>Il est fait pour un ordinateur. La page indique une souris et un clavier, et aucune commande tactile n'est annoncée.</p>",
-   "marker": "<h2 class=\"sec\">Conseils pour la fusillade</h2><ul> <li>Vise ce qui est devant toi avant d",
-   "faq_html": "<details><summary>Quel est l'objectif ?</summary><p>L'écran le dit : abats tous les bandits de la ville.</p></details><details><summary>Comment avoir de meilleures armes ?</summary><p>En nettoyant les ennemis. L'éditeur lie les nouvelles armes au temps de survie.</p></details><details><summary>Est-ce que ça marche sur téléphone ?</summary><p>La page indique une souris et un clavier : c'est un jeu d'ordinateur.</p></details>",
-   "faq_marker": "Quel est l'objectif ?"
-  }
  }
 }

@@ -83,8 +83,6 @@ STEPS = [
     # and their order cannot be dropped by a later step.
     "fix_head_stray_gt.py",
     # Last of all: the featured row, so no later step that rewrites a homepage can drop it.
-    "fix_featured_row.py",
-    "check_featured_row.py",
     "build_tag.py",
     "build_computer.py",
     # Last of all: the cards section was deleted by instruction and has come back twice,
@@ -258,6 +256,9 @@ STEPS = [
     "check_sitemaps.py",
     "stamp_build.py",
     # last, so it inherits the chrome the earlier passes build
+    # Last of all: a two-half build drops the row if anything after it rewrites the homepage.
+    "fix_featured_row.py",
+    "check_featured_row.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose

@@ -601,9 +601,15 @@ def head_common(lang, kind, slug=None):
             '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" '
             'stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>'
             '<input class="b2-sq" type="search" name="q" placeholder="%s" aria-label="%s" autocomplete="off">'
-            '</form></header>' % ("" if lang == "en" else lang + "/", brand,
+            '</form>%s</header>' % ("" if lang == "en" else lang + "/", brand,
                                   langpills(lang, kind, slug),
-                                  "" if lang == "en" else lang + "/", t["search"], t["search"]))
+                                  "" if lang == "en" else lang + "/", t["search"], t["search"],
+                                  # the section pages carry a drawer, so they need the button that
+                                  # opens it: a menu nobody can reach shipped on all three
+                                  ('<button class="mnu-btn" id="menuBtn" type="button" aria-label="%s" '
+                                   'aria-expanded="false" aria-controls="navDrawer"><svg viewBox="0 0 24 24" '
+                                   'aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>'
+                                   % {"en": "Menu", "ar": "القائمة", "fr": "Menu"}[lang]) if kind == "pc" else ""))
 
 
 def chips(lang, active):

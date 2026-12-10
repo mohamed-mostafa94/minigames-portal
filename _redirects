@@ -112,3 +112,12 @@
 /game/worms-zone* /category/shooting/ 301
 /ar/game/worms-zone* /ar/category/shooting/ 301
 /fr/game/worms-zone* /fr/category/shooting/ 301
+/game/level-eaten* /category/puzzle/ 301
+/ar/game/level-eaten* /ar/category/puzzle/ 301
+/fr/game/level-eaten* /fr/category/puzzle/ 301
+/game/bomber-friends* /category/arcade/ 301
+/ar/game/bomber-friends* /ar/category/arcade/ 301
+/fr/game/bomber-friends* /fr/category/arcade/ 301
+/game/wild-west-gun-game* /category/shooting/ 301
+/ar/game/wild-west-gun-game* /ar/category/shooting/ 301
+/fr/game/wild-west-gun-game* /fr/category/shooting/ 301

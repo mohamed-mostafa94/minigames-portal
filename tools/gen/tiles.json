@@ -154,9 +154,6 @@
   "240": 2,
   "src": "a511a87b869df5df9d53325d3c7bb060f3f8d546"
  },
- "bomber-friends": {
-  "src": "8fc29d8f841e9df53934947e030268be43c1966d"
- },
  "boost-balloon": {
   "src": "41b4dfe514320dbae33c5efd2a29ab7edf72eefa"
  },
@@ -923,11 +920,6 @@
   "120": 2,
   "240": 2,
   "src": "ed0df929c665db93e04b792c6d1dd01b80677985"
- },
- "level-eaten": {
-  "120": 2,
-  "240": 2,
-  "src": "64bf947b66a36dddf2459a4b4c68d2ee48fc0946"
  },
  "line-creator-match-3-puzzle": {
   "120": 2,
@@ -1819,11 +1811,6 @@
   "120": 4,
   "240": 4,
   "src": "a805cfb6b269363bbea5c8b77815503a5d937bd4"
- },
- "wild-west-gun-game": {
-  "120": 4,
-  "240": 4,
-  "src": "d3492588f4cf75af5a26575d32a8721c3259cd91"
  },
  "within-the-borders": {
   "120": 2,
