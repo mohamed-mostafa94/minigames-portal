@@ -22,8 +22,8 @@ ORDER = ["alnaji", "arrowmiz", "counter-vs-terrorist-strike", "protect-my-dog"]
 CARD = {
     # The generated tile for alnaji is a grey placeholder (tiles.json has no real art for it),
     # so the card uses the app icon itself, which is the game's own art.
-    "alnaji": ("/game/alnaji/", "/assets/own/alnaji-cover-3x4.png"),
-    "arrowmiz": ("/from-box-games/arrowmiz/", "/assets/own/arrowmiz-cover-3x4.png"),
+    "alnaji": ("/game/alnaji/", "/assets/own/alnaji-cover-square.png"),
+    "arrowmiz": ("/from-box-games/arrowmiz/", "/assets/own/house-AM-640.png"),
     "counter-vs-terrorist-strike": ("/game/counter-vs-terrorist-strike/",
                                     "/assets/icons/counter-vs-terrorist-strike-240.v1.webp"),
     "protect-my-dog": ("/game/protect-my-dog/", "/assets/icons/protect-my-dog-240.v4.webp"),
@@ -47,7 +47,7 @@ def section(lang, N):
         long = ' long' if len(nm) > 14 else ''
         cards.append(
             '<a class="b2-c" href="%s"><span class="b2-art"><img loading="lazy" decoding="async" '
-            'src="%s" alt="%s" width="240" height="240"></span>'
+            'src="%s" alt="%s" width="240" height="240" style="object-fit:contain"></span>'
             '<span class="b2-nm%s" style="min-height:2.7em;line-height:1.35;overflow-wrap:anywhere">%s</span></a>' % (href, icon, nm.replace('"', "&quot;"), long, nm))
     return (MARK + '<section class="feat"><h2 class="b2-grph">%s</h2>'
             '<div class="feat-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:stretch">%s</div>'
