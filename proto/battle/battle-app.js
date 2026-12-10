@@ -1,11 +1,11 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-c';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode } from './units.js?v=b10dec-c';
-import { citadelScene } from './citadel.js?v=b10dec-c';
-import { createSound } from './sound.js?v=b10dec-c';
+import * as THREE from './three.module.js?v=b10dec-d';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-d';
+import { citadelScene } from './citadel.js?v=b10dec-d';
+import { createSound } from './sound.js?v=b10dec-d';
 
-const BUILD = 'b10dec-c';
+const BUILD = 'b10dec-d';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -267,7 +267,13 @@ function clashBegin() {
 function build() {
     clashBegun = false;
     if (window.__sound) window.__sound.bedStart(0.5);
-    for (const u of units) { scene.remove(u.mesh); if (u.contact) scene.remove(u.contact); }
+    // a rebuild hands the old men back to the GPU before building new ones: the merged bodies,
+    // the head parts, the shields and each man's contact shadow are his own geometry and texture,
+    // and without this every restart keeps them alive
+    for (const u of units) {
+        scene.remove(u.mesh); disposeUnit(u.mesh);
+        if (u.contact) { scene.remove(u.contact); disposeUnit(u.contact); }
+    }
     for (const ar of arrows) scene.remove(ar.mesh);
     for (const s of stuck) scene.remove(s.mesh);
     for (const d of droppedWeapons) scene.remove(d.mesh);

@@ -1,6 +1,6 @@
 // Own-art unit models: figures built from parametric geometry in code.
 // Proportions follow a real human (~1.8 m) and a real horse (~2.4 m long, 1.6 m at the withers).
-import * as THREE from './three.module.js?v=b10dec-c';
+import * as THREE from './three.module.js?v=b10dec-d';
 
 // ---------------------------------------------------------------- materials
 function tex(w, h, draw) {
@@ -663,6 +663,7 @@ export function head({ skin = null, tone = 0, wrap = null, helm = null, beard = 
         ];
         g.add(loft(av, { seg: 26, mat: M.mail, folds: 9, amp: 0.010, ao: 0.22, arc: AV_ARCS }));
     }
+    mergeByMaterial(g);
     return g;
 }
 
@@ -802,6 +803,7 @@ export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M
         g.userData.legs = legsU;
     
     }
+    mergeByMaterial(g);
     return g;
 }
 
@@ -966,9 +968,83 @@ function contactShadow(radius = 0.6, strength = 0.55) {
     ctx.fillStyle = g; ctx.fillRect(0, 0, 128, 128);
     const t = new THREE.CanvasTexture(c);
     const m = new THREE.Mesh(new THREE.PlaneGeometry(radius * 2, radius * 2), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false }));
+    m.userData.perUnit = true;   // its canvas texture belongs to this man and dies with him
     m.rotation.x = -Math.PI / 2;
     m.position.y = 0.012;
     return m;
+}
+
+// ---------------------------------------------------------------- merging
+// A man is about forty separate meshes, and forty draws times sixty men is what a phone chokes
+// on. Everything that never moves relative to the body is folded into one mesh per material;
+// arms, legs, weapons and the instanced lamellar stay separate because they animate.
+const SHARED_GEOS = new Set(Object.values(G));
+
+function mergeGeos(list) {
+    let n = 0;
+    for (const g of list) n += g.attributes.position.count;
+    const pos = new Float32Array(n * 3), nor = new Float32Array(n * 3), uv = new Float32Array(n * 2);
+    let o = 0;
+    for (const g of list) {
+        pos.set(g.attributes.position.array, o * 3);
+        nor.set(g.attributes.normal.array, o * 3);
+        uv.set(g.attributes.uv.array, o * 2);
+        o += g.attributes.position.count;
+        g.dispose();
+    }
+    const out = new THREE.BufferGeometry();
+    out.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    out.setAttribute('normal', new THREE.BufferAttribute(nor, 3));
+    out.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+    out.computeBoundingSphere();
+    out.computeBoundingBox();
+    return out;
+}
+
+// fold the plain meshes directly under grp into one mesh per material. Groups (arms, legs, head)
+// and instanced meshes are left alone.
+function mergeByMaterial(grp) {
+    if (!grp || grp.userData.merged) return grp;
+    grp.updateMatrixWorld(true);
+    const inv = new THREE.Matrix4().copy(grp.matrixWorld).invert();
+    const m = new THREE.Matrix4();
+    const buckets = new Map(), kill = [];
+    for (const c of grp.children.slice()) {
+        if (!c.isMesh || c.isInstancedMesh) continue;
+        if (!c.geometry || !c.geometry.attributes || !c.geometry.attributes.position) continue;
+        const g = c.geometry.index ? c.geometry.toNonIndexed() : c.geometry.clone();
+        m.multiplyMatrices(inv, c.matrixWorld);
+        g.applyMatrix4(m);
+        if (!g.attributes.normal) g.computeVertexNormals();
+        if (!g.attributes.uv) g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(g.attributes.position.count * 2), 2));
+        const key = c.material.uuid;
+        if (!buckets.has(key)) buckets.set(key, { mat: c.material, geos: [] });
+        buckets.get(key).geos.push(g);
+        kill.push(c);
+    }
+    if (!kill.length) return grp;
+    for (const c of kill) grp.remove(c);
+    for (const { mat, geos } of buckets.values()) {
+        const mesh = new THREE.Mesh(mergeGeos(geos), mat);
+        mesh.castShadow = true; mesh.receiveShadow = true;
+        grp.add(mesh);
+    }
+    grp.userData.merged = true;
+    return grp;
+}
+
+// a rebuild must give the GPU its memory back: the merged bodies, the head parts, the shields
+// and each man's contact shadow are all his own, and none of it is reachable once he is removed
+export function disposeUnit(root) {
+    root.traverse(o => {
+        if (!o.isMesh) return;
+        if (o.isInstancedMesh && o.dispose) o.dispose();
+        if (o.geometry && !SHARED_GEOS.has(o.geometry)) o.geometry.dispose();
+        if (o.userData && o.userData.perUnit && o.material) {
+            if (o.material.map) o.material.map.dispose();
+            o.material.dispose();
+        }
+    });
 }
 
 // ---------------------------------------------------------------- units
@@ -1012,7 +1088,7 @@ export function buildUnit(kind, v = 0, variant = null) {
         rig(g, spear(2.0), HAND_R, 'thrust', b.userData.arms.R);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
-        const sh = roundShield(LOOK.face); sh.position.set(-0.3, 1.06, 0.24); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh);
+        const sh = mergeByMaterial(roundShield(LOOK.face)); sh.position.set(-0.3, 1.06, 0.24); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh);
     }
     if (kind === 'crusader-foot') {
         const b = body({
@@ -1021,14 +1097,14 @@ export function buildUnit(kind, v = 0, variant = null) {
         });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sh = kiteShield(LOOK.face, LOOK.cross); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86 * LOOK.sh); g.add(sh);
+        const sh = mergeByMaterial(kiteShield(LOOK.face, LOOK.cross)); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86 * LOOK.sh); g.add(sh);
         rig(g, sword(0.95), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'ayyubid-swordsman') {
         const b = body({ side: 'ayyubid', coat: LOOK.coat, tunic: LOOK.tunic, wrap: LOOK.wrap, tone: v % 4, grey: v % 5 === 1, seed: v + 7 });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sh = roundShield(LOOK.face); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh);
+        const sh = mergeByMaterial(roundShield(LOOK.face)); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh);
         rig(g, sword(0.98), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'crusader-spearman') {
@@ -1041,7 +1117,7 @@ export function buildUnit(kind, v = 0, variant = null) {
         rig(g, spear(2.0), HAND_R, 'thrust', b.userData.arms.R);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
-        const sh = kiteShield(LOOK.face, LOOK.cross); sh.position.set(-0.31, 1.08, 0.18); sh.rotation.y = 0.22; sh.scale.setScalar(0.8 * LOOK.sh); g.add(sh);
+        const sh = mergeByMaterial(kiteShield(LOOK.face, LOOK.cross)); sh.position.set(-0.31, 1.08, 0.18); sh.rotation.y = 0.22; sh.scale.setScalar(0.8 * LOOK.sh); g.add(sh);
     }
     if (kind === 'ayyubid-archer' || kind === 'crusader-archer') {
         const crus = kind === 'crusader-archer';
