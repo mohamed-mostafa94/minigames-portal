@@ -48,9 +48,20 @@ def set_meta(s, attr, key, value):
     return s.replace("</head>", tag + "\n</head>", 1)
 
 
+def canonical_of(s):
+    """The page's own URL, as its canonical link states it."""
+    m = re.search(r'<link rel="canonical" href="([^"]+)"', s)
+    return m.group(1) if m else None
+
+
 def fix(s, path):
     card = BASE + "/" + card_for(path)
     alt = title_of(s).replace('"', "&quot;")
+    url = canonical_of(s)
+    if url:
+        # og:url is the page's canonical, never its title: a share card that names the
+        # game as its own URL gives the timeline nothing to open.
+        s = set_meta(s, "property", "og:url", url)
     s = set_meta(s, "property", "og:image", card)
     s = set_meta(s, "property", "og:image:width", str(W))
     s = set_meta(s, "property", "og:image:height", str(H))
@@ -72,6 +83,7 @@ def game_pages():
 
 REQ = [
     ('property', 'og:image', None),
+    ('property', 'og:url', None),
     ('property', 'og:image:width', str(W)),
     ('property', 'og:image:height', str(H)),
     ('name', 'twitter:image', None),
@@ -89,6 +101,8 @@ def audit(files):
                 continue
             got = m.group(1)
             if want and got != want:
+                bad.append((f, key, got))
+            if key == "og:url" and not got.startswith(BASE + "/game/") and not got.startswith(BASE + "/ar/game/") and not got.startswith(BASE + "/fr/game/"):
                 bad.append((f, key, got))
             if key == "og:image":
                 if "/assets/og/" not in got:

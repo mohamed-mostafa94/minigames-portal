@@ -203,6 +203,9 @@ STEPS = [
     "fix_stagebar.py",
     "fix_acc2.py",
     "fix_bnav.py",
+    # The bar is one bar now, and every asset a page asks for has to exist: this reads the
+    # game pages out of sitemap-games.xml and fails the build on a 404 or a three-item bar.
+    "check_game_assets.py",
     # A pack page describes its own game: 155 of them carried the donor's WW2 copy.
     "fix_pack_descriptions.py",
     # Share tags point at each game's own card, not the site logo.
