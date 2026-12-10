@@ -24,7 +24,7 @@ ORDER = ("en", "fr", "ar")
 
 STYLE = """<style id="lang-menu">
 .b2-lgw{position:relative;display:block}
-.b2-gbar .b2-lgs-dw{display:none}
+.b2-gbar .b2-lgs-dw,.b2-hd .b2-lgs-dw{display:none}
 .b2-lgb{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--txt);font:700 11px/1 inherit;letter-spacing:.02em;cursor:pointer}
 .b2-lgb:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .b2-lgm[hidden]{display:none!important}
@@ -67,7 +67,7 @@ def main():
         if str(rel).startswith(("tools/", "tmpcopy/")):
             continue
         s = p.read_text(encoding="utf-8")
-        if 'class="b2-gbar"' not in s:
+        if 'class="b2-gbar"' not in s and 'class="b2-hd"' not in s:
             continue
         lang = lang_of(rel, s)
         A = alts(s)
@@ -80,14 +80,18 @@ def main():
         block = ('<div class="b2-lgw"><button class="b2-lgb" id="langBtn" type="button" aria-haspopup="true" '
                  'aria-expanded="false" aria-controls="langMenu" aria-label="Language">%s</button>'
                  '<ul class="b2-lgm" id="langMenu" hidden>%s</ul></div>' % (cur, items))
-        s = re.sub(r'<div class="b2-lgw">.*?</ul></div>', '', s, count=1, flags=re.S)
+        # every copy, not just the first: an earlier insertion point left duplicates behind
+        s = re.sub(r'<div class="b2-lgw">.*?</ul></div>', '', s, flags=re.S)
         # The button sits between the logo and the search box: in RTL that reads search,
         # language, then logo and menu; in LTR the same order mirrored. The search box does
         # not move.
-        m = re.search(r'(<div class="b2-gbar">.*?<a class="b2-mk"[^>]*>.*?</a>)', s, re.S)
-        if not m:
+        # The search form is in the bar on every template (home, game, category, static), so it
+        # is the anchor: the button goes immediately before it, which puts it between the logo
+        # and the search box in both directions.
+        i = s.find('<form class="b2-srch"')
+        if i < 0:
             continue
-        s = s[:m.end(1)] + block + s[m.end(1):]
+        s = s[:i] + block + s[i:]
         # style once per page, before </head>
         if STYLE_MARK in s:
             s = re.sub(r'<style id="lang-menu">.*?</style>', STYLE, s, count=1, flags=re.S)

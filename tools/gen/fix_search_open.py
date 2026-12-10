@@ -18,13 +18,13 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 STYLE_MARK = 'id="srch-open"'
 STYLE = """<style id="srch-open">
 @media (max-width:430px){
- .b2-gbar{position:relative}
- .b2-gbar .b2-srch.b2-sqopen{position:absolute;inset-inline:8px;top:5px;bottom:5px;width:auto;flex:1 1 auto;padding:0 10px;justify-content:flex-start;gap:8px;background:var(--bg,#0b111a);border:1px solid var(--line);border-radius:10px;z-index:70}
- .b2-gbar .b2-srch.b2-sqopen input.b2-sq{display:block;flex:1 1 auto;width:auto;min-width:0}
- .b2-gbar .b2-srch.b2-sqopen svg{flex:0 0 16px}
+ .b2-gbar,.b2-hd{position:relative}
+ .b2-gbar .b2-srch.b2-sqopen,.b2-hd .b2-srch.b2-sqopen{position:absolute;inset-inline:8px;top:5px;bottom:5px;width:auto;flex:1 1 auto;padding:0 10px;justify-content:flex-start;gap:8px;background:var(--bg,#0b111a);border:1px solid var(--line);border-radius:10px;z-index:70}
+ .b2-gbar .b2-srch.b2-sqopen,.b2-hd .b2-srch.b2-sqopen input.b2-sq{display:block;flex:1 1 auto;width:auto;min-width:0}
+ .b2-gbar .b2-srch.b2-sqopen,.b2-hd .b2-srch.b2-sqopen svg{flex:0 0 16px}
 }
 </style>"""
-SCRIPT = """<script data-fx="srchopen">(function(){var f=document.querySelector(".b2-gbar .b2-srch");if(!f)return;var i=f.querySelector("input.b2-sq");
+SCRIPT = """<script data-fx="srchopen">(function(){var f=document.querySelector(".b2-hd .b2-srch, .b2-gbar .b2-srch");if(!f)return;var i=f.querySelector("input.b2-sq");
 function open(){f.classList.add("b2-sqopen");if(i){i.hidden=false;setTimeout(function(){try{i.focus();}catch(e){}},0);}}
 function close(){f.classList.remove("b2-sqopen");if(i)i.blur();}
 f.addEventListener("click",function(e){if(window.innerWidth>430)return;if(f.classList.contains("b2-sqopen")){if(e.target===i||e.target.tagName==="INPUT")return;e.preventDefault();if(!i.value.trim())return;}else{e.preventDefault();open();}});
@@ -40,7 +40,7 @@ def main():
         if str(rel).startswith(("tools/", "tmpcopy/")):
             continue
         s = p.read_text(encoding="utf-8")
-        if 'class="b2-gbar"' not in s:
+        if 'class="b2-gbar"' not in s and 'class="b2-hd"' not in s:
             continue
         if STYLE_MARK in s:
             s = re.sub(r'<style id="srch-open">.*?</style>', STYLE, s, count=1, flags=re.S)
