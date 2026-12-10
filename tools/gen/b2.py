@@ -1518,9 +1518,11 @@ def build_game(lang, g):
                '<a class="b2-mk" href="/%s">%s</a>%s</div>'
                % (cat_href, t["all"], "" if lang == "en" else lang + "/", T[lang]["brand"],
                   langpills(lang, "game", g["slug"])))
-    # the card is sized from the shape the stage frame actually paints, --gposr (width/height);
-    # --garr and --garp disagree between pages, --gposr matches the rendered frame on every page checked
-    gm = re.search(r"--gposr:([0-9.]+)", stage) or re.search(r"--garr:([0-9.]+)", stage)
+    # the card is sized from the shape the frame actually paints, which is the embed's ratio
+    # --garp (width/height). It was --gposr, the poster's ratio, so on a page whose poster was
+    # captured in another shape the card held the frame to that shape and the aspect-ratio rule
+    # had nothing to say: with both width and height constrained, the box followed the card.
+    gm = re.search(r"--garp:([0-9.]+)", stage) or re.search(r"--gposr:([0-9.]+)", stage) or re.search(r"--garr:([0-9.]+)", stage)
     style = ' style="--gcardr:%s"' % gm.group(1) if gm else ""
     # The notice card is a branch of the page, not a piece of copy: it hides the frame and shows the
     # turn cue in its place. So the card is only allowed where a cue line exists to fill it. Without
