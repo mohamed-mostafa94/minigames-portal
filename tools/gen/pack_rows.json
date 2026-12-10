@@ -3186,5 +3186,23 @@
   "verdict": "PASS",
   "verdict_reason": "reaches real gameplay at 390x844 on the free path (free weapon, Dust map, Easy, Level 1); landscape; pointer sequence, touch unproven",
   "owner_pick": true
+ },
+ "alnaji": {
+  "slug": "alnaji",
+  "cat": "action",
+  "host": "boxgames.online",
+  "u": "https://boxgames.online/from-box-games/alnaji/build/index.html",
+  "title": "Zombie War 2026",
+  "title_i18n": {
+   "en": "Zombie War 2026",
+   "ar": "حرب الزومبي",
+   "fr": "Zombie War 2026"
+  },
+  "w": 1080,
+  "h": 1920,
+  "provider_url_checked": "/from-box-games/alnaji/build/index.html (our own build, hosted same-origin)",
+  "checked_at": "2026-12-10T03:30:00.000Z",
+  "verdict": "OWN",
+  "verdict_reason": "our own web build of Al-Naji; portrait 1080x1920 screenshots; splash keeps its Arabic name"
  }
 }

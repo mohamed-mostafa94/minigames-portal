@@ -45,7 +45,7 @@ def strip(html, pattern):
 
 def build(row, lang):
     slug = row["slug"]
-    title = row["title"]
+    title = (row.get("title_i18n") or {}).get(lang) or row["title"]
     w, h = int(row["w"]), int(row["h"])
     shell = SHELL[lang].read_text(encoding="utf-8")
     s = shell

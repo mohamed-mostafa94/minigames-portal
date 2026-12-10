@@ -48,6 +48,14 @@ def check(page, slug):
         return None if g and g.group(1) == slug else "own player asks for %s" % (g.group(1) if g else "nothing")
     u = urllib.parse.parse_qs(urllib.parse.urlparse(src).query).get("u", [""])[0]
     host = urllib.parse.urlparse(u).netloc
+    # Our own web builds are hosted on this site, not on a publisher, so they are the one
+    # same-origin exception: the path must name the game under /from-box-games/ and the
+    # page's slug must be in it, so a page still cannot point at somebody else's game.
+    if host == "boxgames.online":
+        path = urllib.parse.urlparse(u).path
+        if not path.startswith("/from-box-games/"):
+            return "same-origin frame outside /from-box-games/: %s" % path
+        return None if slug in path else "own build %r does not name %s" % (path, slug)
     if host not in HOSTS:
         return "frame host %r is not approved" % host
     if host == "play.gamepix.com":

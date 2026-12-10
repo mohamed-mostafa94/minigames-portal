@@ -158,7 +158,7 @@ var I18N_TABLE={
 "k156":{ar:"+٨٪ لكل مستوى",en:"+8% per level"},
 "k157":{ar:"+٦٪ لكل مستوى",en:"+6% per level"},
 "k158":{ar:"+٢ لكل مستوى",en:"+2 per level"},
-"k159":{ar:"الناجي",en:"Zombie Squad"},
+"k159":{ar:"حرب الزومبي",en:"Zombie War 2026"},
 "k160":{ar:"الناجي",en:"Alnaji"},
 "k161":{ar:"اصمد… الموجات قادمة",en:"Hold on… the waves are coming"},
 "k162":{ar:"⚠ مرحلة زعيم!",en:"⚠ Boss level!"},
