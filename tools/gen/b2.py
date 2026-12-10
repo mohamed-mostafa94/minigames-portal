@@ -1561,6 +1561,14 @@ def build_game(lang, g):
             else:
                 style = ' data-name="%s"' % name.group(1)
     out.append('<div class="%s"%s>%s</div>' % (cls, style, stage))
+    _info = GAME_INFO.get(g["slug"])
+    if _info:
+        _td = 'padding:8px 12px;text-align:start;vertical-align:top;border-top:1px solid var(--line);color:var(--txt)'
+        _th = 'padding:8px 12px;text-align:start;vertical-align:top;border-top:1px solid var(--line);font-weight:600;color:var(--dim);white-space:nowrap;width:38%'
+        out.append('<table class="b2-info" style="width:min(calc(100% - 24px),760px);margin:10px auto 0;'
+                   'border-collapse:collapse;background:var(--card);border:1px solid var(--line);'
+                   'border-radius:12px;overflow:hidden;font-size:14px"><tbody>%s</tbody></table>'
+                   % ''.join('<tr><th scope="row" style="%s">%s</th><td style="%s">%s</td></tr>' % (_th, a, _td, b) for a, b in _info))
     out.append('<div class="b2-gh">%s<div class="b2-k">%s</div></div>' % (h1, LABEL[cat][lang]))
     if lede:
         out.append(lede.replace('class="lede"', 'class="b2-glede"'))
@@ -1592,6 +1600,8 @@ def build_game(lang, g):
     write_out(path, "".join(out))
 
 
+_gi = ROOT / "tools" / "gen" / "game_info.json"
+GAME_INFO = json.loads(_gi.read_text(encoding="utf-8")) if _gi.exists() else {}
 _pb = ROOT / "tools" / "gen" / "publishers.json"
 PUBLISHERS = json.loads(_pb.read_text(encoding="utf-8")) if _pb.exists() else {}
 _tp = ROOT / "tools" / "gen" / "thm_toggle.html"
