@@ -32,6 +32,9 @@ SRC = "1d6ea8395d5d2dc4f8324c2213719547adc53ae5"
 CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
 _gp = ROOT / "tools" / "gen" / "game_patch.css"
 GAME_PATCH = _gp.read_text(encoding="utf-8") if _gp.exists() else ""
+_pc = ROOT / "tools" / "gen" / "poster_css.css"
+if _pc.exists():
+    EXTRA_CSS = EXTRA_CSS + _pc.read_text(encoding="utf-8")
 
 
 def _kb_slugs():
@@ -1484,6 +1487,8 @@ def build_game(lang, g):
     h1 = re.search(r"<h1>.*?</h1>", s, re.S).group(0)
     lede = re.search(r'<p class="lede">.*?</p>', s, re.S)
     lede = lede.group(0) if lede else ""
+    _sig_at = s.find('<div class="b2-sig')
+    sig = s[_sig_at:stage_at] if 0 <= _sig_at < s.index('<div class="stage') else ''
     stage_at = s.index('<div class="stage')
     aside_at = s.index('<aside class="side">')
     stage = s[stage_at:aside_at]
@@ -1558,6 +1563,8 @@ def build_game(lang, g):
     out.append('<div class="b2-gh">%s<div class="b2-k">%s</div></div>' % (h1, LABEL[cat][lang]))
     if lede:
         out.append(lede.replace('class="lede"', 'class="b2-glede"'))
+    if sig:
+        out.append(sig)
     if g["slug"] in TAG_OF:
         out.append('<p class="b2-taglink"><a href="%s">%s</a></p>' % (tag_href(lang), TAG_LABEL[lang]))
     out.append('<div class="b2-fx">%s</div>' % facts)
