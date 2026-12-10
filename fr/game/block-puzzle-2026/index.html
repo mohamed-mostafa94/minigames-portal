@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="6f3c75e5a2b6">
-<meta name="deploy-commit" content="7cdf9d9059c4">
+<meta name="build" content="df08b77217bd">
+<meta name="deploy-commit" content="e3e72e18f4fd">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Block Puzzle 2026: pick a piece, tap a square, keep the board open — Block Puzzle 2026 : choisissez une pièce, touchez une case, gardez le plateau ouvert</title>
 <meta name="description" content="Block Puzzle 2026 est le genre tranquille du jeu de réflexion : une grille, trois pièces à la fois, et tout le temps qu&#x27;on veut pour décider où chacune va.">
@@ -330,7 +330,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
     <div class="stage-frame">
       <iframe id="gameFrame" data-src="../../../play-ext?u=https%3A%2F%2Fhtml5.gamemonetize.games%2Fj8qjqgko1ynjal8ndyg5q2jrj5reaznj%2F&t=Block%20Puzzle%202026&w=600&h=800&l=fr&nr=1" title="Block Puzzle 2026" allowfullscreen></iframe>
       <button class="poster" id="poster" aria-label="Block Puzzle 2026">
-        <img class="poster-bg" src="/assets/icons/block-puzzle-2026-240.v2.webp" width="240" height="240" alt="" fetchpriority="high" decoding="async">
+        <img class="poster-bg" src="../../assets/shots/block-puzzle-2026-1-v1.webp" width="600" height="1200" alt="" fetchpriority="high" decoding="async">
         <span class="poster-veil" aria-hidden="true"></span>
         <span class="play-circle"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
         <span class="play-label">Jouer</span>
@@ -664,6 +664,9 @@ if(i){i.addEventListener("keydown",function(e){if(e.key==="Escape")close();});i.
 <style data-fx="stagebar-hud">/* the portal chrome (close and fullscreen) floats at the top of the stage; while playing on a phone the frame starts below it, so the buttons cannot sit on the game's own HUD */
 @media (max-width:760px){
  body.playing .stage-frame{top:100px!important}
+}
+@media all{
+ .poster-bg{object-fit:cover!important;object-position:center top!important}
 }
 </style></body>
 </html>
