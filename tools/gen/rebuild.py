@@ -164,6 +164,7 @@ STEPS = [
     # re-framed after that markup was written stayed pinned to the old file. Run the pointer again
     # after them: it is idempotent and only ever moves a reference to the newest file on disk.
     "fix_tile_versions.py",
+    "restore_card_art.py",
     # Every tile a page asks for must exist, or the grid shows the placeholder instead of art.
     "check_tiles.py",
     # The control badge, on every game page in every language, from the allowance file:
