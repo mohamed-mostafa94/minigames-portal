@@ -1,10 +1,18 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode } from './units.js';
-import { citadelScene } from './citadel.js';
-import { createSound } from './sound.js';
+import * as THREE from './three.module.js?v=b10dec-a';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode } from './units.js?v=b10dec-a';
+import { citadelScene } from './citadel.js?v=b10dec-a';
+import { createSound } from './sound.js?v=b10dec-a';
 
+const BUILD = 'b10dec-a';
+window.__BUILD = BUILD;
+// a page and a script from different builds is how a phone ends up calling a function that
+// its cached sound module does not have; say it plainly rather than failing on some line
+if (window.__PAGE_BUILD && window.__PAGE_BUILD !== BUILD) {
+    const h0 = document.getElementById('hud');
+    if (h0) h0.textContent = 'error: stale cache, page ' + window.__PAGE_BUILD + ' script ' + BUILD + ', reload with cache cleared';
+}
 const q = new URLSearchParams(location.search);
 const hud = document.getElementById('hud');
 const banner = document.getElementById('banner');
