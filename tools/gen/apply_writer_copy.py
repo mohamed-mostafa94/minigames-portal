@@ -23,6 +23,14 @@ ALLOW = ROOT / "tools" / "gen" / "thin_allowlist.json"
 START, END = "<!-- writer:start -->", "<!-- writer:end -->"
 # A file named for the page it describes, except where the writer used the game's own title.
 SLUG_FIX = {"zombie-war-2026": "alnaji", "asteroids-survival": "space-survival"}
+def _slugs():
+    try:
+        cat = json.loads((ROOT / "tools" / "gen" / "catalogue.json").read_text(encoding="utf-8"))
+        rows = cat if isinstance(cat, list) else cat["games"]
+        return {r["slug"] for r in rows}
+    except Exception:
+        return set()
+SLUGS = _slugs()
 FAQ_HEAD = {"en": "Frequently asked questions", "ar": "الأسئلة الشائعة", "fr": "Questions fréquentes"}
 
 
@@ -39,8 +47,14 @@ def inline(t):
 def slug_of(path):
     stem = path.stem
     stem = re.sub(r"-[0-9a-f]{8}$", "", stem)
-    stem = re.sub(r"^\d+-", "", stem)  # the writer numbers the series: 01-alnaji
-    return SLUG_FIX.get(stem, stem)
+    # A slug can begin with a number (100-doors-escape-puzzle), so an exact slug wins
+    # before the series number is stripped: the writer numbers files 01-alnaji.
+    if stem in SLUGS or SLUG_FIX.get(stem, stem) in SLUGS:
+        return SLUG_FIX.get(stem, stem)
+    bare = re.sub(r"^\d+-", "", stem)
+    if bare in SLUGS:
+        return SLUG_FIX.get(bare, bare)
+    return SLUG_FIX.get(bare, bare)
 
 
 HTML_HEAD = {"english": "en", "en": "en", "arabic": "ar", "ar": "ar",
