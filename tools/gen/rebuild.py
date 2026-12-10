@@ -72,6 +72,8 @@ STEPS = [
     # and their order cannot be dropped by a later step.
     "fix_head_stray_gt.py",
     "fix_featured_row.py",
+    # Our own games: the 9:16 frame master behind the play button.
+    "fix_own_poster.py",
     "build_tag.py",
     "build_computer.py",
     # Last of all: the cards section was deleted by instruction and has come back twice,

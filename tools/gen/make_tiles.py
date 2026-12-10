@@ -42,7 +42,7 @@ SIZES = (120, 240)
 
 
 # Our own games have no publisher icon to fetch: their art is in the repo.
-OWN = {"alnaji": ROOT / "assets" / "own" / "alnaji-icon.png"}
+OWN = {"alnaji": ROOT / "assets" / "own" / "alnaji-cover-square.png"}
 
 
 def raw(slug):

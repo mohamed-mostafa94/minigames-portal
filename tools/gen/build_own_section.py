@@ -56,7 +56,7 @@ LIVE = set()
 ITEMS = [
     dict(slug="arrowmiz", kind="web", icon="/assets/own/arrowmiz-icon.png",
          cover="/assets/own/arrowmiz-shot.png", shots=["/assets/own/arrowmiz-shot.png"],
-         name={"en": "Arrow Maze 2026", "ar": "أروميز 2026", "fr": "Arrow Maze 2026"},
+         name={"en": "Arrow Maze 2026", "ar": "أروميز 2026", "fr": "Labyrinthe des flèches 2026"},
          link="/from-box-games/arrowmiz/",
          desc={"en": "An arrow puzzle: read the board, pick the line, and let the arrow open the way. Plays in the browser, no download.",
                "ar": "لغز أسهم: اقرأ اللوحة، اختر الخط، ودع السهم يفتح الطريق. يُلعب في المتصفح بدون تنزيل.",
@@ -64,7 +64,7 @@ ITEMS = [
     dict(slug="alnaji", kind="app", icon="/assets/own/alnaji-icon.png",
          cover="/assets/own/alnaji-shot.png",
          shots=["/assets/own/alnaji-shot.png", "/assets/own/alnaji-shot2.png", "/assets/own/alnaji-shot3.png"],
-         name={"en": "Zombie War 2026", "ar": "حرب الزومبي", "fr": "Zombie War 2026"},
+         name={"en": "Zombie War 2026", "ar": "حرب الزومبي", "fr": "Guerre des zombies 2026"},
          link=None,
          desc={"en": "Hold the line against waves of the undead, one arena at a time. Plays in the browser; the Android build is in closed testing.",
                "ar": "صمود أمام موجات الزومبي، ساحة بعد ساحة. تُلعب في المتصفح، ونسخة أندرويد في الاختبار المغلق.",

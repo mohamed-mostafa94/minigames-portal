@@ -22,8 +22,8 @@ ORDER = ["alnaji", "arrowmiz", "counter-vs-terrorist-strike", "protect-my-dog"]
 CARD = {
     # The generated tile for alnaji is a grey placeholder (tiles.json has no real art for it),
     # so the card uses the app icon itself, which is the game's own art.
-    "alnaji": ("/game/alnaji/", "/assets/own/alnaji-icon.png"),
-    "arrowmiz": ("/from-box-games/arrowmiz/", "/assets/own/arrowmiz-icon.png"),
+    "alnaji": ("/game/alnaji/", "/assets/own/alnaji-cover-3x4.png"),
+    "arrowmiz": ("/from-box-games/arrowmiz/", "/assets/own/arrowmiz-cover-3x4.png"),
     "counter-vs-terrorist-strike": ("/game/counter-vs-terrorist-strike/",
                                     "/assets/icons/counter-vs-terrorist-strike-240.v1.webp"),
     "protect-my-dog": ("/game/protect-my-dog/", "/assets/icons/protect-my-dog-240.v4.webp"),
@@ -35,7 +35,7 @@ def names():
     rows = cat if isinstance(cat, list) else cat["games"]
     out = {r["slug"]: r["name"] for r in rows if r.get("slug") in CARD}
     # Our own page is not in the catalogue's name table under this slug.
-    out.setdefault("arrowmiz", {"en": "Arrow Maze 2026", "ar": "أروميز 2026", "fr": "Arrow Maze 2026"})
+    out.setdefault("arrowmiz", {"en": "Arrow Maze 2026", "ar": "أروميز 2026", "fr": "Labyrinthe des flèches 2026"})
     return out
 
 
