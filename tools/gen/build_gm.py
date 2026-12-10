@@ -14,6 +14,9 @@ Usage:
 """
 import re, json, sys, pathlib
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import b2chrome  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 TEMPLATE_SLUG = "box-tower"
 TEMPLATE_TITLE = "Box Tower"
@@ -2512,6 +2515,10 @@ def build(slug, lang, dry=False):
     else:
         out = ROOT / OUT[lang] / slug / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
+    # A page cloned from the template keeps the template's old header shell, and no chrome pass
+    # will dress it because they only look for a page that already has the b2 bar. Put the bar on
+    # here, from a page b2.py built, so this family ships the same chrome as every other page.
+    s = b2chrome.apply(s, lang, slug)
     out.write_text(s, encoding="utf-8")
     # The frame renders at --gpos, so --gpos must be the poster file's own pixel
     # pair: any other pair crops or letterboxes the poster. --gar is a different
