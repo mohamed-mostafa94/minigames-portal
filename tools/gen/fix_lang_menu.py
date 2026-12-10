@@ -77,9 +77,15 @@ def main():
         items = "".join(
             '<li><a href="%s" hreflang="%s"%s>%s</a></li>' % (A[l], l, ' class="on"' if l == lang else "", CODES[l])
             for l in ORDER if l in A)
+        # One small icon, not a labelled button: a globe, and the current language is the one
+        # marked inside the menu it opens.
+        globe = ('<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" '
+                 'stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/>'
+                 '<path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/>'
+                 '</svg>')
         block = ('<div class="b2-lgw"><button class="b2-lgb" id="langBtn" type="button" aria-haspopup="true" '
                  'aria-expanded="false" aria-controls="langMenu" aria-label="Language">%s</button>'
-                 '<ul class="b2-lgm" id="langMenu" hidden>%s</ul></div>' % (cur, items))
+                 '<ul class="b2-lgm" id="langMenu" hidden>%s</ul></div>' % (globe, items))
         # every copy, not just the first: an earlier insertion point left duplicates behind
         s = re.sub(r'<div class="b2-lgw">.*?</ul></div>', '', s, flags=re.S)
         # The button sits between the logo and the search box: in RTL that reads search,
