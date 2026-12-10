@@ -18,7 +18,8 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import b2  # noqa: E402  (the shell helpers live there)
 
-PAGES = ["about", "cookie-policy", "faq", "games-like", "privacy", "terms", "towam-privacy", "contact"]
+PAGES = ["about", "cookie-policy", "faq", "games-like", "games-like/subway-surfers", "privacy", "terms",
+         "towam-privacy", "contact"]
 PATH = {"en": "%s/index.html", "ar": "ar/%s/index.html", "fr": "fr/%s/index.html"}
 
 
