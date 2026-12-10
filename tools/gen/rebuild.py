@@ -103,6 +103,10 @@ STEPS = [
     # The reviewed content batches, applied as exact strings on every build.
     "apply_content_batches.py",
     "apply_recut.py",
+    # A finished writer file becomes the page article, FAQ and controls, word for word.
+    # Runs after the batch patches so a corrected file replaces the old text, and before
+    # the FAQ schema step so the JSON-LD is built from the questions now on the page.
+    "apply_writer_copy.py",
     "regen_faq_ld.py",
     "fix_ar_titles.py",
     "fix_ar_casing.py",

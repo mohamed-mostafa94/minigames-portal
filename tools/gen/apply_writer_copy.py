@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+"""Put a writer's finished article on its three game pages, exactly as written.
+
+Each file in tools/gen/writer/ is one game: a title line, then ## EN, ## AR and ## FR blocks.
+Inside a block: **Meta title:**, **Meta description:**, then ### sections of paragraphs. A section
+called Questions is a list of **Question?** followed by its answer, and becomes the page's FAQ.
+
+Nothing here rewrites the writer's words: headings, sentences and answers are copied through, only
+wrapped in the page's own markup (<h2 class="sec">, <p>, <details>/<summary>). A page's article is
+replaced as a whole between markers, so a corrected file simply replaces the old text.
+
+    python3 tools/gen/apply_writer_copy.py [--only SLUG ...] [--check]
+"""
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+SRC = ROOT / "tools" / "gen" / "writer"
+PATH = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}
+ALLOW = ROOT / "tools" / "gen" / "thin_allowlist.json"
+START, END = "<!-- writer:start -->", "<!-- writer:end -->"
+# A file named for the page it describes, except where the writer used the game's own title.
+SLUG_FIX = {"zombie-war-2026": "alnaji", "asteroids-survival": "space-survival"}
+FAQ_HEAD = {"en": "Frequently asked questions", "ar": "الأسئلة الشائعة", "fr": "Questions fréquentes"}
+
+
+def esc(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def inline(t):
+    """**bold** becomes <strong>, the only markup the writer uses inside a sentence."""
+    t = esc(t)
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+
+
+def slug_of(path):
+    stem = path.stem
+    stem = re.sub(r"-[0-9a-f]{8}$", "", stem)
+    return SLUG_FIX.get(stem, stem)
+
+
+def parse(text):
+    """{lang: {title, desc, blocks}} from one writer file."""
+    out = {}
+    parts = re.split(r"^## (EN|AR|FR)\s*$", text, flags=re.M)
+    # parts[0] is the title line before the first ##; then lang, body, lang, body...
+    for i in range(1, len(parts), 2):
+        lang, body = parts[i].lower(), parts[i + 1]
+        title = re.search(r"^\*\*Meta title:\*\*\s*(.+)$", body, re.M)
+        desc = re.search(r"^\*\*Meta description:\*\*\s*(.+)$", body, re.M)
+        # drop the two meta lines so they do not become paragraphs
+        body = re.sub(r"^\*\*Meta (?:title|description):\*\*.*$", "", body, flags=re.M)
+        blocks, mode, buf = [], None, []
+
+        def flush():
+            if buf and mode:
+                blocks.append((mode, "\n".join(buf).strip()))
+
+        for line in body.splitlines():
+            m = re.match(r"^###\s+(.+?)\s*$", line)
+            if m:
+                flush()
+                buf = [m.group(1)]
+                mode = "h"
+                flush()
+                mode, buf = "p", []
+                continue
+            if not line.strip():
+                flush()
+                buf = []
+                continue
+            buf.append(line.strip())
+        flush()
+        out[lang] = {"title": (title.group(1).strip() if title else None),
+                     "desc": (desc.group(1).strip() if desc else None),
+                     "blocks": blocks}
+    return out
+
+
+def is_faq(head):
+    h = head.strip().lower()
+    return h in ("questions", "faq") or h.startswith(("أسئلة", "questions", "faq"))
+
+
+def render(lang, data):
+    """The article markup for one language, in the page's own structure."""
+    html, in_faq, faq_open = [], False, False
+    for kind, text in data["blocks"]:
+        if kind == "h":
+            if in_faq and faq_open:
+                html.append("</div>")
+                faq_open = False
+            in_faq = is_faq(text)
+            head = FAQ_HEAD[lang] if in_faq else text
+            html.append('<h2 class="sec">%s</h2>' % esc(head))
+            if in_faq:
+                html.append('<div class="faq">')
+                faq_open = True
+            continue
+        if in_faq:
+            m = re.match(r"^\*\*(.+?)\*\*\s*(.*)$", text, re.S)
+            if m:
+                q, a = m.group(1).strip(), m.group(2).strip()
+                html.append("<details><summary>%s</summary><p>%s</p></details>" % (esc(q), inline(a)))
+            else:
+                html.append("<p>%s</p>" % inline(text))
+        else:
+            html.append("<p>%s</p>" % inline(text))
+    if faq_open:
+        html.append("</div>")
+    body = "\n".join(html)
+    return '%s\n<div class="article">\n%s\n</div>\n%s' % (START, body, END)
+
+
+def apply(lang, slug, data, check=False):
+    p = ROOT / (PATH[lang] % slug)
+    if not p.exists():
+        return "no page"
+    s = p.read_text(encoding="utf-8")
+    if data["title"]:
+        s = re.sub(r"<title>.*?</title>", "<title>%s</title>" % esc(data["title"]), s, count=1, flags=re.S)
+    if data["desc"]:
+        # the tag's own ">" is kept: a second one would end the head early
+        s = re.sub(r'<meta name="description" content="[^"]*"(?=>)',
+                   '<meta name="description" content="%s"' % data["desc"].replace('"', "&quot;"), s, count=1)
+        s = re.sub(r'(<meta property="og:description" content=")[^"]*(")',
+                   lambda m: m.group(1) + esc(data["desc"]) + m.group(2), s, count=1)
+    block = render(lang, data)
+    if START in s:
+        s = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda m: block, s, count=1, flags=re.S)
+    else:
+        i = s.find("<footer")
+        if i < 0:
+            return "no footer anchor"
+        s = s[:i] + block + "\n" + s[i:]
+    if not check:
+        p.write_text(s, encoding="utf-8")
+    return "ok"
+
+
+def main():
+    only = None
+    if "--only" in sys.argv:
+        only = set(sys.argv[sys.argv.index("--only") + 1:])
+    check = "--check" in sys.argv
+    allow = json.loads(ALLOW.read_text())
+    done = []
+    for f in sorted(SRC.glob("*.md")):
+        slug = slug_of(f)
+        if only and slug not in only:
+            continue
+        data = parse(f.read_text(encoding="utf-8"))
+        if set(data) != {"en", "ar", "fr"}:
+            print("%-34s SKIP: languages found %s" % (slug, sorted(data)))
+            continue
+        res = [apply(lang, slug, data[lang], check) for lang in ("en", "ar", "fr")]
+        if any(r != "ok" for r in res):
+            print("%-34s SKIP: %s" % (slug, res))
+            continue
+        if slug in allow:
+            allow.remove(slug)
+        done.append(slug)
+    if not check:
+        ALLOW.write_text(json.dumps(sorted(set(allow)), ensure_ascii=False, indent=0) + "\n")
+    print("writer copy applied to %d games: %s" % (len(done), ", ".join(done) if done else "-"))
+
+
+if __name__ == "__main__":
+    main()
