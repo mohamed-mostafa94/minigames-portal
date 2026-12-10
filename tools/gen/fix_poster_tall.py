@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""On a phone the poster state gets real height.
+"""On a phone the poster is cropped from its middle.
 
 The frame renders at the game's box while the poster shows, which on a 390 phone is a 219-293px
 strip for a landscape game: a band, not a picture. This pass gives the poster state a 4:5 box on
@@ -19,10 +19,9 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 CSS = ('<style data-fx="postertall">'
- '/* phone, before play: the poster takes real height instead of a thin band */'
+ '/* phone, before play: the poster is cropped from its middle, not pinned to one edge */'
  '@media (max-width:759px){'
- 'body:not(.playing):not(.expanded):not(.rot-full):not(.land-full) .stage-frame{'
- 'aspect-ratio:4/5!important;height:auto!important}'
+ 'body:not(.playing) .stage-port .poster-bg{object-position:50% 50%!important}'
  '}'
  '</style>')
 
