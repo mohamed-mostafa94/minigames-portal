@@ -85,6 +85,8 @@ def build(lang):
     body.append('<div class="faq">%s</div>' % "".join(details))
 
     tpl = (ROOT / "tools" / "gen" / "template" / ("%s.tpl" % lang)).read_text(encoding="utf-8")
+    # the template is written for one slug; every path and name in it has to become this game's
+    tpl = tpl.replace("box-tower", SLUG).replace("Box Tower", NAME[lang])
     url = {"en": "https://boxgames.online/download/%s/", "ar": "https://boxgames.online/ar/download/%s/",
            "fr": "https://boxgames.online/fr/download/%s/"}[lang] % SLUG
     game = {"en": "https://boxgames.online/game/%s/", "ar": "https://boxgames.online/ar/game/%s/",
@@ -143,6 +145,9 @@ def build(lang):
     # the h1 and lede are ours now; drop the template's
     page = re.sub(r"<h1>.*?</h1>\s*<p class=\"lede\">.*?</p>\s*", "", page, count=1, flags=re.S)
 
+    # the chrome's relative links are written for a page two levels deep; ar/ and fr/ sit three
+    if lang != "en":
+        page = page.replace('"../../', '"../../../')
     out = ROOT / ("" if lang == "en" else lang + "/") / "download" / SLUG / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")
