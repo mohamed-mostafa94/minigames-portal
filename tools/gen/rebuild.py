@@ -232,6 +232,7 @@ STEPS = [
     # where every other page has the hamburger, the mark and the globe. That happened twice
     # today and nothing complained, so it is a gate now.
     "check_b2_chrome.py",
+    "check_gamepix_version.py",
     "stamp_build.py",
     # last, so it inherits the chrome the earlier passes build
     "build_arrowmiz_download.py",
