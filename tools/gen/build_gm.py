@@ -41,6 +41,24 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "ramp-racing": dict(
+        title="Ramp Racing",
+        alt="ramp racing",
+        category=("Racing", "سباقات", "Course"),
+        embed="https://play.gamepix.com/ramp-racing/embed?sid=99N79",
+        w=480, h=320,
+        poster=(780, 519),
+        fig=("Ramp Racing: a red low-poly supercar with black wheels seen from above on a light wood-grain surface, a blue strip along the top corner",
+             "Ramp Racing: سيارة خارقة حمراء منخفضة التفاصيل بعجلات سوداء، بمنظر من الأعلى على سطح بلون الخشب الفاتح، مع شريط أزرق في الزاوية العليا",
+             "Ramp Racing : une supercar rouge en low poly aux roues noires, vue de dessus sur une surface claire à veinures de bois, avec une bande bleue dans le coin supérieur"),
+        genre_en="Racing",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Arrow keys, or a swipe on a phone", "أسهم لوحة المفاتيح، أو سحب على الهاتف", "Touches fléchées, ou un glissement sur téléphone"),
+        h1={"en": 'Ramp Racing: a white coupe, a tan road and a two-minute wait', "ar": 'Ramp Racing: كوبيه بيضاء وطريق رملي وانتظار دقيقتين', "fr": "Ramp Racing : un coupé blanc, une route de sable et deux minutes d'attente"},
+        control2=("Steer with the arrows or swipe to race", "قُد بالأسهم أو بالسحب لتتسابق", "Pilotez avec les flèches ou en glissant le doigt"),
+    ),
     "zigzag-car": dict(
         title="ZigZag Car",
         alt="zigzag car",

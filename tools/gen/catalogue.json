@@ -6875,6 +6875,24 @@
     "ar": "ZigZag Car",
     "fr": "ZigZag Car"
    }
+  },
+  {
+   "slug": "ramp-racing",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Ramp Racing - free online racing game",
+    "ar": "Ramp Racing - لعبة سباقات مجانية على الإنترنت",
+    "fr": "Ramp Racing - jeu de course gratuit en ligne"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Ramp Racing",
+    "ar": "Ramp Racing",
+    "fr": "Ramp Racing"
+   }
   }
  ]
 }
