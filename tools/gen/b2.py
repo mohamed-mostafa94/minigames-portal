@@ -1533,9 +1533,14 @@ def build_game(lang, g):
     cat_href = ("/category/%s/" % cat if lang == "en" else "/%s/category/%s/" % (lang, cat)) \
         if cat in CATS else ("/games/" if lang == "en" else "/%s/games/" % lang)
     _hdr = head_common(lang, "game", g["slug"])
+    # the bar reads left to right as: menu, wordmark, language pills, search, theme. The menu button
+    # used to sit after the search box, and the pills were pushed to the far edge by an auto margin
+    # meant for a bar with no menu in front of them, which is why the pills vanished at 390.
+    _hdr = _hdr.replace('<header class="b2-hd">', '<header class="b2-hd">' + MNUBTN, 1)
     if THM_HTML:
-        _hdr = _hdr.replace("</header>", MNUBTN + THM_HTML.replace('data-l="en"', 'data-l="%s"' % lang) + "</header>", 1)
+        _hdr = _hdr.replace("</header>", THM_HTML.replace('data-l="en"', 'data-l="%s"' % lang) + "</header>", 1)
     out.append(_hdr)
+    out.append('<style>.b2-hd .b2-lgs{margin-inline-start:0}.b2-hd .mnu-btn{flex:0 0 auto}</style>')
     # the card is sized from the shape the frame actually paints, which is the embed's ratio
     # --garp (width/height). It was --gposr, the poster's ratio, so on a page whose poster was
     # captured in another shape the card held the frame to that shape and the aspect-ratio rule
