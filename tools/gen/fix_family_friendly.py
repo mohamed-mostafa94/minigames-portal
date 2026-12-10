@@ -22,15 +22,16 @@ def edit(path, slug):
     p = ROOT / path
     t = p.read_text(encoding="utf-8")
     if slug in DROP:
-        old = FIELD + ", "
-        if old not in t:
-            if FIELD not in t:
-                return "already dropped"
+        # fix_jsonld writes the field last, so it can sit with the comma on either side.
+        for old in (FIELD + ", ", ", " + FIELD):
+            if old in t:
+                if t.count(old) != 1:
+                    raise SystemExit("%s: %d occurrences" % (path, t.count(old)))
+                p.write_text(t.replace(old, ""), encoding="utf-8")
+                return "dropped"
+        if FIELD in t:
             raise SystemExit("%s: field present but not comma-separated as expected" % path)
-        if t.count(old) != 1:
-            raise SystemExit("%s: %d occurrences" % (path, t.count(old)))
-        p.write_text(t.replace(old, ""), encoding="utf-8")
-        return "dropped"
+        return "already dropped"
     if slug in TRUE_STAYS:
         return "true stays"
     if '"isFamilyFriendly": false' in t:
