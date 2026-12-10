@@ -55,6 +55,7 @@ STEPS = [
     "fix_tile_frame.py",
     "fix_embed_encode.py",
     "fix_play_hint.py",
+    "fix_cover_swap.py",
     "fix_family_friendly.py",
     "fix_footer_tail.py",
     "fix_footer_legal.py",
