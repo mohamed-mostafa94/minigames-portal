@@ -1,9 +1,9 @@
-# Saladin battle prototype: web build for /proto/battle (tag b10dec-h)
+# Saladin battle prototype: web build for /proto/battle (tag b10dec-k)
 
 Replace the contents of /proto/battle/ with these files. Page: /proto/battle/battle.
 
-**Deploy as-is.** The tag `b10dec-h` is the same in the script tag in battle.html, the
-`window.__PAGE_BUILD` line, and the `?v=b10dec-h` on every import inside battle-app.js, units.js
+**Deploy as-is.** The tag `b10dec-k` is the same in the script tag in battle.html, the
+`window.__PAGE_BUILD` line, and the `?v=b10dec-k` on every import inside battle-app.js, units.js
 and citadel.js (including each file's import of three.module.js). The asset step rewrites the
 local script URL to a sha1 of the bytes, which is expected; the build is proved by
 `window.__PAGE_BUILD`, the four module imports carrying the tag, and that fingerprint.
@@ -39,6 +39,17 @@ makes the order matter. Measured, Ayyubid side, six runs each, at 0.75:
 
 For reference at 0.80 the same three ways gave never 4 of 6, start 1 of 6, contact 6 of 6 - the
 order was optional there, which is why the number is 0.75 and not 0.80.
+
+## Layout fixes on top of h (nothing about the fight changed)
+
+- The end panel is capped at 340px and at most `100vw - 24px`, and its detail and record lines wrap
+  inside the card, so a long summary line cannot run past the panel edge on a narrow phone.
+- The camera hint along the bottom is a small soft pill with dark text at 92% instead of 55% brown
+  over sand: "drag to turn · pinch to zoom" reads over the ground, over grass and over men.
+- The Speed button hides while the verdict is up, because it had nothing to control and it sat on
+  top of the panel's last line.
+- The survivor line reads "0 of your 31 men still standing" instead of "0 of 31 of your men".
+No change to the simulation, the charge, the timing or LEAD_EDGE (0.75).
 
 ## Carried over from b10dec-g
 

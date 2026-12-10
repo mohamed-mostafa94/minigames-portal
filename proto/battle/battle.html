@@ -15,6 +15,7 @@
   /* the end panel sits in its own band with a scrim, so it never reads as text lying on the men
      and never collides with the control hint along the bottom */
   #banner { position: fixed; left: 50%; transform: translateX(-50%); bottom: 4%; text-align: center;
+    box-sizing: border-box; max-width: min(340px, calc(100vw - 24px)); width: max-content;
     color: #2a2115; font-size: 30px; font-weight: 650; letter-spacing: .04em; opacity: 0;
     transition: opacity .35s; pointer-events: none; padding: 10px 22px 12px; border-radius: 14px;
     background: rgba(248, 244, 235, .86); box-shadow: 0 2px 14px rgba(60, 45, 25, .12); }
@@ -35,6 +36,7 @@
   #speed.fast { color: #2a4a2a; border-color: rgba(42,74,42,.45); background: rgba(236,246,236,.85); }
   #speed.slow { color: #7a3a2a; border-color: rgba(122,58,42,.45); background: rgba(250,240,232,.8); }
   #speed:active { transform: scale(.97); }
+  #speed.hide { display: none; }
   /* the one order he gives: a single button, one use a battle, and the timing is the whole point */
   #charge { position: fixed; left: 10px; bottom: max(46px, calc(env(safe-area-inset-bottom) + 38px)); z-index: 10;
     font: inherit; font-size: 13px; font-weight: 600; letter-spacing: .04em; color: #f6efe0; cursor: pointer;
@@ -46,10 +48,16 @@
     line-height: 1; opacity: .92; }
   #charge:active { transform: scale(.97); }
   #charge.hide { display: none; }
-  #hint { position: fixed; left: 0; right: 0; bottom: max(14px, env(safe-area-inset-bottom)); text-align: center;
-    color: #3a2f20; font-size: 12px; opacity: .55; pointer-events: none; }
+  /* the one line that tells him the camera moves under his finger: it has to read over sand,
+     grass and men, so it sits on its own soft pill instead of 55% brown on the ground */
+  #hint { position: fixed; left: 50%; transform: translateX(-50%); bottom: max(14px, env(safe-area-inset-bottom));
+    color: #2a2115; font-size: 12px; opacity: .92; pointer-events: none; white-space: nowrap;
+    padding: 5px 13px; border-radius: 999px; background: rgba(248,244,235,.62);
+    box-shadow: 0 1px 5px rgba(60,45,25,.14); backdrop-filter: blur(2px);
+    -webkit-text-size-adjust: 100%; text-size-adjust: 100%; line-height: 1.2; }
   /* the opening beat: the field and the two lines behind it, named, before anything is lost */
   #start { position: fixed; inset: 0; z-index: 30; display: flex; flex-direction: column;
+    box-sizing: border-box; overflow: hidden;
     align-items: center; justify-content: center; gap: 6px; padding: 24px;
     background: linear-gradient(180deg, rgba(38,30,18,.55) 0%, rgba(38,30,18,.20) 45%, rgba(38,30,18,.62) 100%);
     color: #f6efe0; text-align: center; transition: opacity .35s; }
@@ -64,7 +72,9 @@
   #banner { pointer-events: none; }
   #banner.on { pointer-events: auto; }
   #banner .detail { font-size: 13px; font-weight: 400; opacity: .75; margin-top: 6px; letter-spacing: .01em; }
-  #banner .record { font-size: 12px; font-weight: 400; opacity: .6; margin-top: 4px; }
+  #banner .record { font-size: 12px; font-weight: 400; opacity: .6; margin-top: 4px;
+    overflow-wrap: break-word; word-break: normal; }
+  #banner .detail { overflow-wrap: break-word; }
   #banner .row { display: flex; gap: 10px; justify-content: center; margin-top: 12px; }
   #banner .row button { font: inherit; font-size: 14px; color: #2a2115; background: rgba(255,255,255,.7);
     border: 1px solid rgba(42,33,21,.3); border-radius: 999px; padding: 11px 18px; min-height: 44px; cursor: pointer;
@@ -73,7 +83,7 @@
   #banner .row button:active { transform: scale(.98); }
   #banner .swapnote { font-size: 12px; font-weight: 400; opacity: .62; margin-top: 8px; max-width: 290px; line-height: 1.35; }
 </style>
-<style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:#16230A}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style></head>
+</head>
 <body>
 <div id="hud">loading</div>
 <button id="mute" type="button" aria-pressed="false">Sound: on</button>
@@ -88,7 +98,7 @@
 </div>
 <div id="hint">drag to turn · pinch to zoom</div>
 <script>
-window.__PAGE_BUILD = "b10dec-h";
+window.__PAGE_BUILD = "b10dec-k";
 </script>
 <script>
 // If the page cannot start, say so on the page instead of sitting on "loading" with no reason.
@@ -115,6 +125,6 @@ window.__PAGE_BUILD = "b10dec-h";
   }, 8000);
 })();
 </script>
-<script type="module" src="./battle-app.js?v=2283719a84"></script>
+<script type="module" src="./battle-app.js?v=b10dec-k"></script>
 </body>
 </html>

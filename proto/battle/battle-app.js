@@ -1,11 +1,11 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-h';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-h';
-import { citadelScene } from './citadel.js?v=b10dec-h';
-import { createSound } from './sound.js?v=b10dec-h';
+import * as THREE from './three.module.js?v=b10dec-k';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-k';
+import { citadelScene } from './citadel.js?v=b10dec-k';
+import { createSound } from './sound.js?v=b10dec-k';
 
-const BUILD = 'b10dec-h';
+const BUILD = 'b10dec-k';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -434,6 +434,7 @@ function beginBattle() {
     started = true;
     startEl.classList.add('off');
     chargeUsed = false;
+    if (speedBtn) speedBtn.classList.remove('hide');
     if (chargeBtn) { chargeBtn.innerHTML = 'Charge<span class="pip">1</span>'; chargeBtn.classList.remove('spent'); chargeBtn.classList.remove('hide'); }
     try { if (window.__sound) { window.__sound.tap(); window.__sound.bedStart(0.5); } } catch (err) { }
     acc = 0;
@@ -483,12 +484,13 @@ function endBattle() {
         : won ? (p === 'crusader' ? 'The Crusaders could not do this at Hattin. You did.' : 'Hattin, 4 July 1187')
               : (p === 'crusader' ? 'The field is theirs' : 'Hattin, 4 July 1187');
     banner.innerHTML = `<div>${head}</div><small>${sub}</small>`
-        + `<div class="detail">${pa} of ${total} of your men still standing · ${secs.toFixed(1)} s of battle · Speed ${speedMul}x</div>`
+        + `<div class="detail">${pa} of your ${total} men still standing · ${secs.toFixed(1)} s of battle · Speed ${speedMul}x</div>`
         + `<div class="record">${recLine}</div>`
         + `<div class="row"><button type="button" data-act="again" class="primary">Again</button>`
         + `<button type="button" data-act="swap">Swap sides</button></div>`
         + `<div class="swapnote">${p === 'ayyubid' ? 'Lead the Crusaders. Do what they could not at Hattin.' : 'Back to the Ayyubid line.'}</div>`;
     if (chargeBtn) chargeBtn.classList.add('hide');
+    if (speedBtn) speedBtn.classList.add('hide');
     banner.className = 'on';
 }
 
