@@ -424,6 +424,11 @@
  "cut-the-rope-magic": {
   "src": "91837cda771e48273c015d13822f6ab6e7bb92cb"
  },
+ "cycle-extreme": {
+  "120": 1,
+  "240": 1,
+  "src": "7013bb0c61dc7c49f0dce5e41aa075faa64a64e2"
+ },
  "daruma-matching": {
   "src": "4ae4eb830def7917568223e352f3033be5b86af4"
  },

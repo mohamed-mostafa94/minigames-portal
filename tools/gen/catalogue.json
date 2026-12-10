@@ -6947,6 +6947,24 @@
     "ar": "Super Bike Racing",
     "fr": "Super Bike Racing"
    }
+  },
+  {
+   "slug": "cycle-extreme",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Cycle Extreme: a mountain bike on a red rock mesa, a running clock and a rider thrown twice",
+    "ar": "Cycle Extreme: دراجة جبلية على هضبة صخرية حمراء وساعة تعمل وراكب يُقذف مرتين",
+    "fr": "Cycle Extreme: un VTT sur une mesa de grès rouge, une horloge qui tourne et un pilote projeté deux fois"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Cycle Extreme",
+    "ar": "Cycle Extreme",
+    "fr": "Cycle Extreme"
+   }
   }
  ]
 }
