@@ -389,6 +389,12 @@
       }catch(e2){}
     }
   }
+  poster.addEventListener('click', function(e){ if(e&&e.preventDefault) e.preventDefault(); startOnce(); });
+  // the same tap, caught at the document, so a listener that was lost or blocked cannot kill the control
+  document.addEventListener('click', function(e){
+    var t=e.target;
+    while(t && t!==document){ if(t.id==='poster'){ startOnce(); return; } t=t.parentNode; }
+  }, true);
   // The player loads while the poster is still up, so the first tap reveals a player that is already
   // there instead of starting a cold load. It does not remove the publisher's consent card or the
   // game's own Play: those are theirs. The poster stays in front until a tap, so nothing is played at
@@ -397,12 +403,6 @@
     var preload=frame.getAttribute('data-src')||'';
     if(preload){ try{ frame.src=preload; started=true; }catch(eP){} }
   }
-  poster.addEventListener('click', function(e){ if(e&&e.preventDefault) e.preventDefault(); startOnce(); });
-  // the same tap, caught at the document, so a listener that was lost or blocked cannot kill the control
-  document.addEventListener('click', function(e){
-    var t=e.target;
-    while(t && t!==document){ if(t.id==='poster'){ startOnce(); return; } t=t.parentNode; }
-  }, true);
   closeBtn.addEventListener('click', function(e){ e.stopPropagation(); try{
     // once the game has started the cover is gone for good: closing returns to a clean page
     if(everStarted){ location.reload(); return; }
