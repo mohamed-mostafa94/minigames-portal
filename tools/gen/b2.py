@@ -1472,6 +1472,26 @@ def build_404(lang):
     write_out(path, page)
 
 
+def page_article(s):
+    """The per-game article that the old page carried under its info card: the opening
+    paragraph and every <h2 class="sec"> section after it, up to the first plain <h2>
+    (the "More games you will like" row). A page with no such section has no article,
+    and then this returns nothing rather than a generic block of copy."""
+    i = s.find('<h2 class="sec"')
+    if i < 0:
+        return ""
+    start = s.rfind('<p', 0, i)
+    if start < 0:
+        start = i
+    m = re.compile(r'<h2>').search(s, i)
+    end = m.start() if m else len(s)
+    for stop in ('<footer', '<div class="foot'):
+        k = s.find(stop, i)
+        if k > 0:
+            end = min(end, k)
+    return s[start:end].strip()
+
+
 def build_game(lang, g):
     path = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}[lang] % g["slug"]
     s = read_src(path)
@@ -1540,6 +1560,11 @@ def build_game(lang, g):
     if THM_HTML:
         _hdr = _hdr.replace("</header>", THM_HTML.replace('data-l="en"', 'data-l="%s"' % lang) + "</header>", 1)
     out.append(_hdr)
+    out.append('<style>.b2-art{max-width:760px;margin:16px auto 0;padding:0 12px;font-size:13.5px;'
+               'line-height:1.55;color:var(--mut)}'
+               '.b2-art h2{font-size:15px;line-height:1.3;margin:18px 0 6px;color:var(--txt)}'
+               '.b2-art p{margin:0 0 10px}.b2-art ul,.b2-art ol{margin:0 0 10px;padding-inline-start:20px}'
+               '@media(min-width:760px){.b2-art{padding:0 24px}}</style>')
     out.append('<style>.b2-hd .b2-lgs{margin-inline-start:0}.b2-hd .mnu-btn{flex:0 0 auto}'
                '@media (max-width:430px){.b2-hd{gap:6px;padding:0 8px}.b2-hd .b2-lgs{display:flex}'
                '.b2-hd .mnu-btn{width:30px;min-width:30px;padding:0}'
@@ -1570,6 +1595,9 @@ def build_game(lang, g):
             else:
                 style = ' data-name="%s"' % name.group(1)
     out.append('<div class="%s"%s>%s</div>' % (cls, style, stage))
+    _art = page_article(s)
+    if _art:
+        out.append('<section class="b2-art">%s</section>' % _art)
     _info = GAME_INFO.get(g["slug"])
     if _info:
         _td = 'padding:8px 12px;text-align:start;vertical-align:top;border-top:1px solid var(--line);color:var(--txt)'
