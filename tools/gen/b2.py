@@ -1473,22 +1473,29 @@ def build_404(lang):
 
 
 def page_article(s):
-    """The per-game article that the old page carried under its info card: the opening
-    paragraph and every <h2 class="sec"> section after it, up to the first plain <h2>
-    (the "More games you will like" row). A page with no such section has no article,
-    and then this returns nothing rather than a generic block of copy."""
+    """The per-game article that the old page carried beside its info card: the opening
+    paragraph and every <h2 class="sec"> section after it, up to the plain <h2> that
+    starts the "More games you will like" row. A page with no such section has no
+    article, and then this returns nothing rather than a generic block of copy.
+    The opening paragraph is found with <p[\s>] so it cannot start inside a <path>."""
     i = s.find('<h2 class="sec"')
     if i < 0:
         return ""
-    start = s.rfind('<p', 0, i)
-    if start < 0:
+    j = s.rfind('</aside>', 0, i)
+    start = j + len('</aside>') if j > 0 else 0
+    m = re.compile(r'<p[\s>]').search(s, start, i)
+    if m:
+        start = m.start()
+    elif j > 0:
+        start = j + len('</aside>')
+    else:
         start = i
-    m = re.compile(r'<h2>').search(s, i)
-    end = m.start() if m else len(s)
+    k = s.find('<h2>', i)
+    end = k if k > 0 else len(s)
     for stop in ('<footer', '<div class="foot'):
-        k = s.find(stop, i)
-        if k > 0:
-            end = min(end, k)
+        t = s.find(stop, i)
+        if t > 0:
+            end = min(end, t)
     return s[start:end].strip()
 
 
