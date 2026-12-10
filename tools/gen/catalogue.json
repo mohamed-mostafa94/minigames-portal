@@ -13,6 +13,24 @@
  },
  "games": [
   {
+   "slug": "alnaji",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Zombie War 2026 – play our zombie survival game in your browser",
+    "ar": "حرب الزومبي – العب لعبة النجاة من الزومبي في متصفحك",
+    "fr": "Guerre des zombies 2026 – jouez à notre jeu de survie zombie dans votre navigateur"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Zombie War 2026",
+    "ar": "حرب الزومبي",
+    "fr": "Guerre des zombies 2026"
+   }
+  },
+  {
    "slug": "10x10-block-puzzle-classic",
    "cat": "puzzle",
    "label": null,
@@ -6938,24 +6956,6 @@
     "shooting"
    ],
    "pack": "own-pick"
-  },
-  {
-   "slug": "alnaji",
-   "cat": "action",
-   "label": null,
-   "title": {
-    "en": "Zombie War 2026 – play our zombie survival game in your browser",
-    "ar": "حرب الزومبي – العب لعبة النجاة من الزومبي في متصفحك",
-    "fr": "Guerre des zombies 2026 – jouez à notre jeu de survie zombie dans votre navigateur"
-   },
-   "listed_in": [
-    "action"
-   ],
-   "name": {
-    "en": "Zombie War 2026",
-    "ar": "حرب الزومبي",
-    "fr": "Guerre des zombies 2026"
-   }
   }
  ]
 }

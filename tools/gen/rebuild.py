@@ -71,9 +71,9 @@ STEPS = [
     # The featured row is rewritten late, after every homepage rewrite, so the four cards
     # and their order cannot be dropped by a later step.
     "fix_head_stray_gt.py",
+    # Last of all: the featured row, so no later step that rewrites a homepage can drop it.
     "fix_featured_row.py",
-    # Our own games: the 9:16 frame master behind the play button.
-    "fix_own_poster.py",
+    "check_featured_row.py",
     "build_tag.py",
     "build_computer.py",
     # Last of all: the cards section was deleted by instruction and has come back twice,
@@ -108,6 +108,7 @@ STEPS = [
     # A finished writer file becomes the page article, FAQ and controls, word for word.
     # Runs after the batch patches so a corrected file replaces the old text, and before
     # the FAQ schema step so the JSON-LD is built from the questions now on the page.
+    "fix_featured_tiles.py",
     "apply_writer_copy.py",
     "regen_faq_ld.py",
     "fix_ar_titles.py",
