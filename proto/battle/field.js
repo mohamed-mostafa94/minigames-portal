@@ -10,7 +10,7 @@
 //   import { buildGround, skyDome, sun, SUN_OFFSET, groundHeight, createField } from './field.js';
 //   field.dust.foot(x, z, mounted) / field.dust.contact(x, y, z, power) / field.dust.fall(x, z) /
 //   field.dust.arrow(x, z) / field.kick(v) and field.update(dt, camera, cam) once a frame.
-import * as THREE from './three.module.js?v=b10dec-s';
+import * as THREE from './three.module.js?v=b10dec-t';
 
 // ---------------------------------------------------------------- small helpers
 function tex(w, h, draw) {

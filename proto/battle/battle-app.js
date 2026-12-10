@@ -1,12 +1,12 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-s';
-import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b10dec-s';
-import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-s';
-import { citadelScene } from './citadel.js?v=b10dec-s';
-import { createSound } from './sound.js?v=b10dec-s';
+import * as THREE from './three.module.js?v=b10dec-t';
+import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b10dec-t';
+import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-t';
+import { citadelScene } from './citadel.js?v=b10dec-t';
+import { createSound } from './sound.js?v=b10dec-t';
 
-const BUILD = 'b10dec-s';
+const BUILD = 'b10dec-t';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -1304,7 +1304,7 @@ function separateRanks() {
             for (let j = i + 1; j < units.length; j++) {
                 const b = units[j]; if (b.dead) continue;
                 const pa = a.mesh.position, pb = b.mesh.position;
-                const min = a.mounted && b.mounted ? 1.10 : a.mounted || b.mounted ? 0.89 : 0.62;
+                const min = a.mounted && b.mounted ? 1.60 : a.mounted || b.mounted ? 1.35 : 0.62;
                 const dz = pb.z - pa.z, dx = pb.x - pa.x;
                 if (Math.abs(dx) >= min || Math.abs(dz) >= min) continue;
                 const d = Math.hypot(dx, dz);
