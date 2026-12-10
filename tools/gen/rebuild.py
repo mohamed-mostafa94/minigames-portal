@@ -235,7 +235,6 @@ STEPS = [
     "check_gamepix_version.py",
     "stamp_build.py",
     # last, so it inherits the chrome the earlier passes build
-    "build_arrowmiz_download.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose

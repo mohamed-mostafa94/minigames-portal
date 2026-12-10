@@ -104,6 +104,21 @@ document.addEventListener('keydown',function(e){
 })();</script>"""
 
 
+def install_block(c, data, lang):
+    """The Play listing detail the download page carried, moved here when that page was retired.
+
+    It renders only when the listing is public, and its words are the writer's own, kept in the
+    copy file: this page is now the canonical download page, so the how-to-install line and the
+    store questions live here instead of on a second page with the same job.
+    """
+    ins = c.get("install") or {}
+    if not (data.get("store") or {}).get("public") or not ins.get("p"):
+        return ""
+    body = "".join("<p>%s</p>" % x for x in ins["p"])
+    head = ('<h2 id="install">%s</h2>' % ins["h"]) if ins.get("h") else ""
+    return head + body + badge(data, lang)
+
+
 def main() -> int:
     made = []
     for f in sorted(COPY.glob("*.json")):
@@ -122,7 +137,7 @@ def main() -> int:
                     '<div class="pp-stage" id="ppStage"><div class="pp-bar"><span class="pp-t">%s</span>'
                     '<button type="button" id="ppExpand" data-off="%s">%s</button><button type="button" id="ppFull">%s</button></div>'
                     '<div class="pp-frame"><iframe id="ppFrame" src="/from-box-games/%s/build/" title="%s" allowfullscreen loading="lazy"></iframe></div></div>'
-                    '<h2>%s</h2>%s'
+                    '<h2>%s</h2>%s%s'
                     '<h2>%s</h2><div class="pp-fe">%s</div>'
                     '<h2>%s</h2><ol>%s</ol>'
                     '<h2>%s</h2><div class="pp-gal">%s</div>'
@@ -134,7 +149,7 @@ def main() -> int:
                        badge(data, lang), data["art"][lang], t["game"],
                        (c["name"] if "name" in c else data["names"][lang]), t["collapse"], t["expand"], t["full"], slug,
                        (c["name"] if "name" in c else data["names"][lang]),
-                       t["what"], "".join("<p>%s</p>" % p for p in c["what"]),
+                       t["what"], "".join("<p>%s</p>" % p for p in c["what"]), install_block(c, data, lang),
                        t["features"], "".join('<div><b>%s</b><span>%s</span></div>' % (x["name"], x["desc"]) for x in c["features"]),
                        t["how"], "".join("<li>%s</li>" % s for s in c["how"]),
                        t["shots"], shots,

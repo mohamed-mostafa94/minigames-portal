@@ -201,6 +201,19 @@ def main():
                 buckets["pages"].append((sec[lang], None, alts, None))
                 have.add(sec[lang])
 
+    # Arrow Maze's download page moved into our own section: /download/arrowmiz/ now 301s to
+    # /from-box-games/arrowmiz/, which is the canonical page for it in all three languages and
+    # carries the store detail and the store questions. A canonical page belongs in the sitemap.
+    dl = {"en": "%s/from-box-games/arrowmiz/" % BASE, "ar": "%s/ar/from-box-games/arrowmiz/" % BASE,
+          "fr": "%s/fr/from-box-games/arrowmiz/" % BASE}
+    if (ROOT / "from-box-games/arrowmiz/index.html").exists():
+        alts = [("en", dl["en"]), ("ar", dl["ar"]), ("fr", dl["fr"]), ("x-default", dl["en"])]
+        for lang in ("en", "ar", "fr"):
+            rel = ("ar/" if lang == "ar" else "fr/" if lang == "fr" else "") + "from-box-games/arrowmiz/index.html"
+            if (ROOT / rel).exists() and dl[lang] not in have:
+                buckets["pages"].append((dl[lang], None, alts, None))
+                have.add(dl[lang])
+
     # Categories are the authority on disk, not the frozen flat sitemap: that file predates
     # action, sports, racing, shooting, strategy and two-player, so five live sections were
     # invisible to search while their pages answered 200. Every category directory that exists

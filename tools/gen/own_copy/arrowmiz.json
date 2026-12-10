@@ -85,9 +85,27 @@
     {
      "q": "هل الواجهة بالعربية؟",
      "a": "نعم، ومعها تسع لغات أخرى تختارها من الإعدادات."
+    },
+    {
+     "q": "هل تحميل لعبة أروميز 2026 مجاني؟",
+     "a": "لا يذكر الوصف سعرًا ولا يعرض شراءً، واللعبة تحمل إعلانات."
+    },
+    {
+     "q": "من أين أحمّلها؟",
+     "a": "من قائمة Google Play أعلاه، وهي باسم Arrow Maze - Brain Puzzle من Eslam Games. لا متجر آخر، ولا ملف APK على هذا الموقع."
+    },
+    {
+     "q": "هل يعمل التطبيق بلا إنترنت؟",
+     "a": "يقول الوصف إن اللعبة تعمل بلا اتصال، وإن الاتصال لا يُحتاج إلا لإعلانات المكافأة الاختيارية. هذا ما يقوله الوصف."
     }
    ],
-   "req": "متصفح حديث على هاتف أو كمبيوتر، وشاشة لمس أو فأرة. لا تنزيل ولا حساب. إصدار الويب: ١.٤."
+   "req": "متصفح حديث على هاتف أو كمبيوتر، وشاشة لمس أو فأرة. لا تنزيل ولا حساب. إصدار الويب: ١.٤.",
+   "install": {
+    "h": "كيف تثبّتها",
+    "p": [
+     "افتح رابط Google Play أعلاه على هاتفك، واضغط «تثبيت»، ثم افتح التطبيق. هذا كل ما في الأمر، ولا نصف شاشات متجر لم نرها."
+    ]
+   }
   },
   "en": {
    "hero": "Arrow Maze is a browser puzzle: a board full of coloured arrows, and every tap slides one arrow out of its way. For anyone who likes a short thinking puzzle on a phone or a laptop, with nothing to install and no account.",
@@ -161,9 +179,27 @@
     {
      "q": "Is the interface in Arabic?",
      "a": "Yes, and in nine other languages you pick in Settings."
+    },
+    {
+     "q": "Is Arrow Maze 2026 free to download?",
+     "a": "The listing gives no price and shows no purchase, and the game carries ads."
+    },
+    {
+     "q": "Where do I download it?",
+     "a": "From the Google Play listing above, by Eslam Games. No other store, and no APK on this site."
+    },
+    {
+     "q": "Does the app work without internet?",
+     "a": "The listing says it plays offline, and that a connection is only needed for the optional reward ads. That is the listing's claim."
     }
    ],
-   "req": "A current browser on a phone or a computer, and a touchscreen or a mouse. No install, no account. The web build I tested is version 1.4."
+   "req": "A current browser on a phone or a computer, and a touchscreen or a mouse. No install, no account. The web build I tested is version 1.4.",
+   "install": {
+    "h": "How to install it",
+    "p": [
+     "Open the Google Play link above on your phone, tap Install, then open the app. That is the whole process, and we do not describe store screens we have not seen."
+    ]
+   }
   },
   "fr": {
    "hero": "Arrow Maze est un jeu de réflexion dans le navigateur : un plateau rempli de flèches colorées, et chaque appui fait sortir une flèche de son chemin. Pour qui aime une courte énigme sur téléphone ou ordinateur, sans rien installer et sans compte.",
@@ -237,9 +273,27 @@
     {
      "q": "L'interface est-elle en arabe ?",
      "a": "Oui, et en neuf autres langues à choisir dans les réglages."
+    },
+    {
+     "q": "Télécharger Arrow Maze 2026 est-il gratuit ?",
+     "a": "La fiche ne donne pas de prix et n'affiche aucun achat, et le jeu contient des publicités."
+    },
+    {
+     "q": "Où le télécharger ?",
+     "a": "Sur la fiche Google Play ci-dessus, par Eslam Games. Pas d'autre boutique, et pas d'APK sur ce site."
+    },
+    {
+     "q": "L'application fonctionne-t-elle sans internet ?",
+     "a": "La fiche dit qu'il fonctionne hors ligne, et qu'une connexion n'est nécessaire que pour les publicités de récompense facultatives. C'est ce que dit la fiche."
     }
    ],
-   "req": "Un navigateur à jour sur téléphone ou ordinateur, et un écran tactile ou une souris. Aucune installation, aucun compte. La version web que j'ai testée porte le numéro 1.4."
+   "req": "Un navigateur à jour sur téléphone ou ordinateur, et un écran tactile ou une souris. Aucune installation, aucun compte. La version web que j'ai testée porte le numéro 1.4.",
+   "install": {
+    "h": "Comment l'installer",
+    "p": [
+     "Ouvrez le lien Google Play ci-dessus sur votre téléphone, appuyez sur Installer, puis ouvrez l'application. C'est tout, et nous ne décrivons pas des écrans de boutique que nous n'avons pas vus."
+    ]
+   }
   }
  },
  "names": {
