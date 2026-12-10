@@ -121,3 +121,4 @@ coil	pass	four bundles batch 2026-12-09	built from upstream source (https://gith
 sorades	pass	four bundles batch 2026-12-09	built from upstream source (https://github.com/maettig/starship-sorades-13k), played with real input; 27.75% of the frame changed
 mahjong-master-2	pass	lean pack 8 pack 2 play check	bare GamePix embed at 390x844 portrait, gate clicked, press-and-travel gestures on TAP TO CONTINUE / PLAY / EASY / level 1, screenshot taken during live play
 minigolf-master	pass	parent queue 10 Dec	Writer file 73: OK PLAY NOW card, 23 s to the title screen, one drag per shot, no defects. Portrait GamePix embed.
+head-ball-hyper-casual-game	pass	parent queue 10 Dec	Writer file 74: OK PLAY NOW card, load under twenty seconds, twelve players, one tap to head the ball, no defects. Landscape GamePix embed.

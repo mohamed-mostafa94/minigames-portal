@@ -41,6 +41,24 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "head-ball-hyper-casual-game": dict(
+        title="Head Ball Hyper Casual Game",
+        alt="head ball hyper casual game",
+        category=("Sports", "رياضة", "Sport"),
+        embed="https://play.gamepix.com/head-ball-hyper-casual-game/embed?sid=99N79",
+        w=480, h=320,
+        poster=(780, 519),
+        fig=("Head Ball Hyper Casual Game: six cartoon players in white shirts numbered 1, 11, 6, 12, 3 and 9 standing in a row in front of a goal net, a football in the air above their heads, a red-pink wall behind them on a dark navy background",
+             "Head Ball Hyper Casual Game: ستة لاعبين كرتونيين بقمصان بيضاء تحمل الأرقام 1 و11 و6 و12 و3 و9 يقفون في صف أمام شبكة مرمى، وكرة قدم في الهواء فوق رؤوسهم، وجدار أحمر وردي خلفهم على خلفية كحلية داكنة",
+             "Head Ball Hyper Casual Game : six joueurs de dessin animé en maillot blanc numérotés 1, 11, 6, 12, 3 et 9 alignés devant un filet de but, un ballon en l'air au-dessus de leurs têtes, un mur rouge-rose derrière eux sur un fond bleu marine"),
+        genre_en="Sports",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Finger or mouse", "إصبع أو فأرة", "Doigt ou souris"),
+        h1={"en": 'Head Ball Hyper Casual Game: a wall of heads, one floating ball and a tap', "ar": 'هيد بول هايبر كاجوال جيم: جدار من الرؤوس، وكرة واحدة تطفو، ونقرة واحدة', "fr": 'Head Ball Hyper Casual Game : un mur de têtes, un ballon qui flotte et un seul clic'},
+        control2=("Tap to make the nearest player jump", "المس لتجعل أقرب لاعب يقفز", "Touchez pour faire sauter le joueur le plus proche"),
+    ),
     "minigolf-master": dict(
         title="Minigolf Master",
         alt="minigolf master",

@@ -6803,6 +6803,24 @@
     "ar": "ميني جولف ماستر",
     "fr": "Minigolf Master"
    }
+  },
+  {
+   "slug": "head-ball-hyper-casual-game",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Head Ball Hyper Casual Game - free online football game",
+    "ar": "هيد بول هايبر كاجوال جيم - لعبة كرة قدم مجانية على الإنترنت",
+    "fr": "Head Ball Hyper Casual Game - jeu de football gratuit en ligne"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Head Ball Hyper Casual Game",
+    "ar": "هيد بول هايبر كاجوال جيم",
+    "fr": "Head Ball Hyper Casual Game"
+   }
   }
  ]
 }

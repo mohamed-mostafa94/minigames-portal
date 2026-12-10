@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-10T14:39:01Z UTC | 369 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-10T14:45:05Z UTC | 370 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -156,6 +156,7 @@ green-slaughter
 guilty-sniper
 happy-color-sort-puzzle
 happy-fruit-game
+head-ball-hyper-casual-game
 helix-blitz
 house-design-match-3
 hungry-sheep
