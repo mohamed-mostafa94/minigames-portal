@@ -1484,9 +1484,9 @@ def build_game(lang, g):
     h1 = re.search(r"<h1>.*?</h1>", s, re.S).group(0)
     lede = re.search(r'<p class="lede">.*?</p>', s, re.S)
     lede = lede.group(0) if lede else ""
-    _sig_at = s.find('<div class="b2-sig')
-    sig = s[_sig_at:stage_at] if 0 <= _sig_at < s.index('<div class="stage') else ''
     stage_at = s.index('<div class="stage')
+    _sig_at = s.find('<div class="b2-sig')
+    sig = s[_sig_at:stage_at] if 0 <= _sig_at < stage_at else ''
     aside_at = s.index('<aside class="side">')
     stage = s[stage_at:aside_at]
     if g["slug"] in CUE_LIES:
