@@ -36,6 +36,23 @@
 <button id="mute" type="button" aria-pressed="false">Sound: on</button>
 <div id="banner"></div>
 <div id="hint">drag to turn · pinch to zoom · tap to restart</div>
-<script type="module" src="./battle-app.js?v=36610e1952"></script>
+<script>
+/* If the scene cannot start, say so instead of sitting on "loading" for ever. The battle is live once
+   #hud stops reading "loading" - the app replaces it with the score. Anything thrown before that is
+   shown with its reason, so a phone that cannot run it tells us why. */
+(function(){
+  var why = '';
+  window.addEventListener('error', function(e){ why = (e.message || 'script error').slice(0,120); });
+  window.addEventListener('unhandledrejection', function(e){
+    why = String((e.reason && e.reason.message) || e.reason || 'a file failed to load').slice(0,120); });
+  setTimeout(function(){
+    var h = document.getElementById('hud');
+    if (!h || h.textContent.trim() !== 'loading') return;
+    h.innerHTML = 'The battle could not start on this device.' +
+      '<br><small>' + (why ? why.replace(/[<>]/g,'') : 'Reload to try again.') + '</small>';
+  }, 8000);
+})();
+</script>
+<script type="module" src="./battle-app.js?v=18592c4333"></script>
 </body>
 </html>
