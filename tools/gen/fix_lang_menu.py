@@ -24,7 +24,7 @@ ORDER = ("en", "fr", "ar")
 
 STYLE = """<style id="lang-menu">
 .b2-lgw{position:relative;display:block}
-.b2-gbar .b2-lgs-dw,.b2-hd .b2-lgs-dw{display:none}
+.b2-gbar .b2-lgs,.b2-hd .b2-lgs{display:none}
 .b2-lgb{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--txt);font:700 11px/1 inherit;letter-spacing:.02em;cursor:pointer}
 .b2-lgb:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .b2-lgm[hidden]{display:none!important}
