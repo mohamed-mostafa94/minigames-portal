@@ -1885,6 +1885,11 @@
   "240": 4,
   "src": "d70cf2893fbf6cb124a256455ffcc7d02dad2776"
  },
+ "zigzag-car": {
+  "120": 1,
+  "240": 1,
+  "src": "6360fcf5651bfb13f2b4aa282b66c30928d945cf"
+ },
  "zombie-fortress-defense-empire": {
   "120": 4,
   "240": 4,

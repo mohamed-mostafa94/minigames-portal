@@ -41,6 +41,24 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "zigzag-car": dict(
+        title="ZigZag Car",
+        alt="zigzag car",
+        category=("Arcade", "أركيد", "Arcade"),
+        embed="https://play.gamepix.com/zigzag-car/embed?sid=99N79",
+        w=480, h=854,
+        poster=(480, 854),
+        fig=("ZigZag Car: a yellow zigzag ribbon road running across a dark starry sky with cyan light streaks, a small red car on the road with white dust puffs behind it",
+             "ZigZag Car: طريق أصفر متعرّج يشق سماءً داكنة مليئة بالنجوم وخطوط ضوء سماوية، وسيارة حمراء صغيرة عليه مع نفثات غبار بيضاء خلفها",
+             "ZigZag Car : une route en ruban jaune en zigzag sur un ciel sombre étoilé traversé de traînées de lumière cyan, une petite voiture rouge dessus avec des volutes de poussière blanche derrière elle"),
+        genre_en="Arcade",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Finger or mouse", "إصبع أو فأرة", "Doigt ou souris"),
+        h1={"en": 'ZigZag Car: tapping a car along a zigzag ribbon in the dark', "ar": 'ZigZag Car: سيارة تنقرها على شريط متعرّج في العتمة', "fr": 'ZigZag Car : faire avancer une voiture au tap sur un ruban en zigzag'},
+        control2=("Tap to flip the car at each bend", "المس لتحويل السيارة عند كل منعطف", "Touchez pour faire pivoter la voiture à chaque virage"),
+    ),
     "train-drift": dict(
         title="Train Drift",
         alt="train drift",

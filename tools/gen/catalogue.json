@@ -6857,6 +6857,24 @@
     "ar": "Train Drift",
     "fr": "Train Drift"
    }
+  },
+  {
+   "slug": "zigzag-car",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "ZigZag Car - free online zigzag driving game",
+    "ar": "ZigZag Car - لعبة قيادة متعرّجة مجانية على الإنترنت",
+    "fr": "ZigZag Car - jeu de conduite en zigzag gratuit en ligne"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "ZigZag Car",
+    "ar": "ZigZag Car",
+    "fr": "ZigZag Car"
+   }
   }
  ]
 }
