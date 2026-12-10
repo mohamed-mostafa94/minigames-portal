@@ -18,8 +18,8 @@ import re
 CSS = ('<style data-fx="stageori">'
  '/* the frame follows the game, not the flex chain: height comes from the aspect */'
  '@media (max-width:820px){'
- '.b2-gcard .stage-frame,.b2-gcard.b2-gcard-cover .stage-frame,'
- '.b2-gcard.b2-gcard-narrow .stage-frame,body.playing .b2-gcard .stage-frame{'
+ 'html body .b2-gcard .stage-frame,html body .b2-gcard.b2-gcard-cover .stage-frame,'
+ 'html body .b2-gcard.b2-gcard-narrow .stage-frame,html body.playing .b2-gcard .stage-frame{'
  'height:auto!important;max-height:none!important;width:100%!important;'
  'aspect-ratio:var(--gpos,var(--gar,4/3))!important}'
  '}'
@@ -53,7 +53,7 @@ def main():
                 p.write_text(new, encoding='utf-8')
                 replaced += 1
         else:
-            p.write_text(s.replace('</head>', CSS + '</head>', 1), encoding='utf-8')
+            p.write_text(s.replace('</body>', CSS + '</body>', 1), encoding='utf-8')
             added += 1
     print('stage orientation rule added:', added, 'replaced:', replaced)
 
