@@ -6,11 +6,18 @@ so a page built thirty times carried thirty copies of the name in front of its A
 visitors saw a wall of English under the first heading. Two cheap rules catch that shape:
 
   * no paragraph in an article may repeat the same three-or-more-word phrase more than three times
-  * no Arabic page may carry an article paragraph that is majority Latin letters
+  * no Arabic page may carry a prose paragraph, FAQ answer or FAQ heading that is majority Latin
+    letters once the game's own name has been removed from the string
+
+The name is removed first because the page is required to carry the game's real English name, in the
+meta title and in headings like "كيف تلعب Blockminer Run؟". Counting the name as Latin text failed
+that line while its Arabic was what was left, and passed a heading that was simply the English word
+"Questions" sitting untranslated. Stripping the name separates the two.
 
     python3 tools/gen/check_article_prose.py
 """
 import html
+import json
 import re
 import pathlib
 import sys
@@ -22,7 +29,71 @@ WORD = re.compile(r"[^\W_]+(?:['\-][^\W_]+)*", re.U)
 ARABIC = re.compile(r"[\u0600-\u06FF]")
 LATIN = re.compile(r"[A-Za-z]")
 MAX_REPEAT = 4   # natural prose repeats short phrases three times; the junk ran to thirty
+def _latin_allow():
+    f = ROOT / "tools" / "gen" / "latin-allowance.tsv"
+    out = {}
+    if not f.exists():
+        return out
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) >= 2:
+            out[parts[0]] = [t for t in parts[1].split(",") if t]
+    return out
+
+
+ALLOW = _latin_allow()
+CAT = {g["slug"]: g for g in json.loads((ROOT / "tools" / "gen" / "catalogue.json")
+                                        .read_text(encoding="utf-8"))["games"]}
 NGRAMS = (3, 4, 5, 6)
+
+
+def names_for(slug, page):
+    """The game's own name as this page carries it: the catalogue name and the page's h1."""
+    out = []
+    g = CAT.get(slug) or {}
+    nm = (g.get("name") or {}).get("en") or ""
+    if nm:
+        out.append(nm)
+    h = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
+    if h:
+        t = re.sub(r"<[^>]+>", " ", h.group(1))
+        out.append(re.sub(r"\s+", " ", t).strip())
+    return sorted({x for x in out if len(x) >= 4}, key=len, reverse=True)
+
+
+def name_patterns(names):
+    """Each name as a regex that tolerates the punctuation a heading may add: "Stickman Rescue -
+    Draw 2 Save" must be stripped from "ما هي Stickman Rescue - Draw 2 Save؟"."""
+    pats = []
+    for nm in names:
+        toks = [re.escape(t) for t in re.findall(r"[^\W_]+", nm, re.U)]
+        if len(toks) >= 2:
+            pats.append(re.compile(r"\W*".join(toks), re.I))
+    return pats
+
+
+def without_allowed(text, slug):
+    for tok in ALLOW.get(slug, []):
+        text = re.sub(r"(?<![^\W_])%s(?![^\W_])" % re.escape(tok), " ", text, flags=re.I)
+    return text
+
+
+def without_names(text, names):
+    for nm in names:
+        text = re.sub(re.escape(nm), " ", text, flags=re.I)
+    for pat in name_patterns(names):
+        text = pat.sub(" ", text)
+    return text
+
+
+def blocks(article):
+    """Prose paragraphs and FAQ summaries: the two places Arabic can carry pasted English."""
+    for m in re.finditer(r"<p(\s[^>]*)?>(.*?)</p>", article, re.S):
+        yield re.sub(r"<[^>]+>", " ", m.group(2))
+    for m in re.finditer(r"<summary[^>]*>(.*?)</summary>", article, re.S):
+        yield re.sub(r"<[^>]+>", " ", m.group(1))
 
 
 def paragraphs(article):
@@ -50,12 +121,14 @@ def main():
             m = re.search(r'<div class="article">(.*?)\n</div>', page, re.S)
             if not m:
                 continue
-            for text in paragraphs(m.group(1)):
+            names = names_for(p.parent.name, page)
+            for text in blocks(m.group(1)):
                 n, phrase = repeated_phrase(text)
                 if n > MAX_REPEAT:
                     bad.append("%s/%s: phrase %r %d times" % (lang, p.parent.name, phrase[:40], n))
                 if lang == "ar":
-                    ar, la = len(ARABIC.findall(text)), len(LATIN.findall(text))
+                    bare = without_allowed(without_names(text, names), p.parent.name)
+                    ar, la = len(ARABIC.findall(bare)), len(LATIN.findall(bare))
                     if la > 20 and la > ar:
                         bad.append("%s/%s: paragraph is majority Latin (%d Latin, %d Arabic)"
                                    % (lang, p.parent.name, la, ar))

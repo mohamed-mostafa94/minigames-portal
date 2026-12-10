@@ -45,7 +45,9 @@ def main():
         if rel.startswith(BY_REDIRECT):
             tail = rel.replace("index.html", "")
             src, dst = "/fr/" + tail, "/" + tail
-            if ("%s %s 301" % (src, dst)) not in redirects:
+            # either the exact pair or the single trailing splat that covers bare and slash form
+            if ("%s %s 301" % (src, dst)) not in redirects and \
+                    ("%s %s 301" % (src.rstrip("/") + "*", dst)) not in redirects:
                 bad.append((rel, "en,ar", "fr", "excused by redirect but _redirects has no %s %s" % (src, dst)))
             else:
                 by_redirect.append(rel)

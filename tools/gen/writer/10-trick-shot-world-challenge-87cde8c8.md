@@ -72,7 +72,7 @@ Order: English, Arabic, French. HTML blocks ready to paste. Written from a play 
 <p>ولا تناسب من يريد تحريك شخصية. لا شيء يُقاد هنا، بل شيء يُصوَّب.</p>
 <h2>الخلاصة</h2>
 <p>Trick Shot - World Challenge سحبة إصبع لكل طلقة، وكوب، وقوس معاينة يساعد. مجانية، وتُفتح في المتصفح، وفيها أفضل نتيجة تنتظر من يتجاوزها.</p>
-<h2>Questions</h2>
+<h2>أسئلة</h2>
 <h3>هل Trick Shot - World Challenge مجانية؟</h3>
 <p>نعم. تُلعب في المتصفح على الحاسوب والهاتف واللوحي، بالطول، دون تثبيت شيء.</p>
 <h3>كيف أطلق؟</h3>

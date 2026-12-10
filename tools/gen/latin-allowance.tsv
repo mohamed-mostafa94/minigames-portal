@@ -1,0 +1,6 @@
+# Latin text a page may carry in its Arabic article without failing check_article_prose.
+# Only the words the game itself prints on screen: a label the reader is looking at in English is
+# not translated, and the page is right to quote it. One row per page, tokens comma-separated.
+# slug	tokens	reason
+jump-the-block	AREA,ZONE	AREA and ZONE are labels the game prints on screen in English
+stone-miner-idle	SELL,UPGRADE,SHOP	SELL, UPGRADE and SHOP are the game's own on-screen labels

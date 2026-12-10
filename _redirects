@@ -3,74 +3,42 @@
 
 # Dead card games: the five that used to be in the grid go to the one card game we kept.
 # Kept near the top: the end of this file was not being applied.
-/game/solitaire-tripeaks-harvest /game/solitaire-master/ 301
-/game/solitaire-tripeaks-harvest/ /game/solitaire-master/ 301
-/game/solitaire-zero-21 /game/solitaire-master/ 301
-/game/solitaire-zero-21/ /game/solitaire-master/ 301
-/game/card-sequence /game/solitaire-master/ 301
-/game/card-sequence/ /game/solitaire-master/ 301
-/game/solitaire-golf /game/solitaire-master/ 301
-/game/solitaire-golf/ /game/solitaire-master/ 301
-/game/pyramid-solitaire-classic /game/solitaire-master/ 301
-/game/pyramid-solitaire-classic/ /game/solitaire-master/ 301
-/ar/game/solitaire-tripeaks-harvest /ar/game/solitaire-master/ 301
-/ar/game/solitaire-tripeaks-harvest/ /ar/game/solitaire-master/ 301
-/ar/game/solitaire-zero-21 /ar/game/solitaire-master/ 301
-/ar/game/solitaire-zero-21/ /ar/game/solitaire-master/ 301
-/ar/game/card-sequence /ar/game/solitaire-master/ 301
-/ar/game/card-sequence/ /ar/game/solitaire-master/ 301
-/ar/game/solitaire-golf /ar/game/solitaire-master/ 301
-/ar/game/solitaire-golf/ /ar/game/solitaire-master/ 301
-/ar/game/pyramid-solitaire-classic /ar/game/solitaire-master/ 301
-/ar/game/pyramid-solitaire-classic/ /ar/game/solitaire-master/ 301
-/fr/game/solitaire-tripeaks-harvest /fr/game/solitaire-master/ 301
-/fr/game/solitaire-tripeaks-harvest/ /fr/game/solitaire-master/ 301
-/fr/game/solitaire-zero-21 /fr/game/solitaire-master/ 301
-/fr/game/solitaire-zero-21/ /fr/game/solitaire-master/ 301
-/fr/game/card-sequence /fr/game/solitaire-master/ 301
-/fr/game/card-sequence/ /fr/game/solitaire-master/ 301
-/fr/game/solitaire-golf /fr/game/solitaire-master/ 301
-/fr/game/solitaire-golf/ /fr/game/solitaire-master/ 301
-/fr/game/pyramid-solitaire-classic /fr/game/solitaire-master/ 301
-/fr/game/pyramid-solitaire-classic/ /fr/game/solitaire-master/ 301
-/game/basket-random /games/ 301
-/game/basket-random/ /games/ 301
+/game/solitaire-tripeaks-harvest* /game/solitaire-master/ 301
+/game/solitaire-zero-21* /game/solitaire-master/ 301
+/game/card-sequence* /game/solitaire-master/ 301
+/game/solitaire-golf* /game/solitaire-master/ 301
+/game/pyramid-solitaire-classic* /game/solitaire-master/ 301
+/ar/game/solitaire-tripeaks-harvest* /ar/game/solitaire-master/ 301
+/ar/game/solitaire-zero-21* /ar/game/solitaire-master/ 301
+/ar/game/card-sequence* /ar/game/solitaire-master/ 301
+/ar/game/solitaire-golf* /ar/game/solitaire-master/ 301
+/ar/game/pyramid-solitaire-classic* /ar/game/solitaire-master/ 301
+/fr/game/solitaire-tripeaks-harvest* /fr/game/solitaire-master/ 301
+/fr/game/solitaire-zero-21* /fr/game/solitaire-master/ 301
+/fr/game/card-sequence* /fr/game/solitaire-master/ 301
+/fr/game/solitaire-golf* /fr/game/solitaire-master/ 301
+/fr/game/pyramid-solitaire-classic* /fr/game/solitaire-master/ 301
+/game/basket-random* /games/ 301
 /ar/game/basket-random/ /ar/games/ 301
 /fr/game/basket-random/ /fr/games/ 301
-/game/8ball /games/ 301
-/game/8ball/ /games/ 301
+/game/8ball* /games/ 301
 /ar/game/8ball/ /ar/games/ 301
 /fr/game/8ball/ /fr/games/ 301
-/game/ran-and-jump-jumbo-runner /game/ran-and-jump-jambo-runner/ 301
-/game/ran-and-jump-jumbo-runner/ /game/ran-and-jump-jambo-runner/ 301
-/ar/game/ran-and-jump-jumbo-runner /ar/game/ran-and-jump-jambo-runner/ 301
-/ar/game/ran-and-jump-jumbo-runner/ /ar/game/ran-and-jump-jambo-runner/ 301
-/fr/game/ran-and-jump-jumbo-runner /fr/game/ran-and-jump-jambo-runner/ 301
-/fr/game/ran-and-jump-jumbo-runner/ /fr/game/ran-and-jump-jambo-runner/ 301
-/category/puzzle-brain /category/puzzle/ 301
-/category/puzzle-brain/ /category/puzzle/ 301
-/ar/category/puzzle-brain /ar/category/puzzle/ 301
-/ar/category/puzzle-brain/ /ar/category/puzzle/ 301
-/fr/category/puzzle-brain /fr/category/puzzle/ 301
-/fr/category/puzzle-brain/ /fr/category/puzzle/ 301
-/category/puzzles /category/puzzle/ 301
-/category/puzzles/ /category/puzzle/ 301
-/ar/category/puzzles /ar/category/puzzle/ 301
-/ar/category/puzzles/ /ar/category/puzzle/ 301
-/fr/category/puzzles /fr/category/puzzle/ 301
-/fr/category/puzzles/ /fr/category/puzzle/ 301
-/category/brain /category/puzzle/ 301
-/category/brain/ /category/puzzle/ 301
-/ar/category/brain /ar/category/puzzle/ 301
-/ar/category/brain/ /ar/category/puzzle/ 301
-/fr/category/brain /fr/category/puzzle/ 301
-/fr/category/brain/ /fr/category/puzzle/ 301
-/game/screw-sort-3d-screw-puzzle /category/puzzle/ 301
-/game/screw-sort-3d-screw-puzzle/ /category/puzzle/ 301
-/ar/game/screw-sort-3d-screw-puzzle /ar/category/puzzle/ 301
-/ar/game/screw-sort-3d-screw-puzzle/ /ar/category/puzzle/ 301
-/fr/game/screw-sort-3d-screw-puzzle /fr/category/puzzle/ 301
-/fr/game/screw-sort-3d-screw-puzzle/ /fr/category/puzzle/ 301
+/game/ran-and-jump-jumbo-runner* /game/ran-and-jump-jambo-runner/ 301
+/ar/game/ran-and-jump-jumbo-runner* /ar/game/ran-and-jump-jambo-runner/ 301
+/fr/game/ran-and-jump-jumbo-runner* /fr/game/ran-and-jump-jambo-runner/ 301
+/category/puzzle-brain* /category/puzzle/ 301
+/ar/category/puzzle-brain* /ar/category/puzzle/ 301
+/fr/category/puzzle-brain* /fr/category/puzzle/ 301
+/category/puzzles* /category/puzzle/ 301
+/ar/category/puzzles* /ar/category/puzzle/ 301
+/fr/category/puzzles* /fr/category/puzzle/ 301
+/category/brain* /category/puzzle/ 301
+/ar/category/brain* /ar/category/puzzle/ 301
+/fr/category/brain* /fr/category/puzzle/ 301
+/game/screw-sort-3d-screw-puzzle* /category/puzzle/ 301
+/ar/game/screw-sort-3d-screw-puzzle* /ar/category/puzzle/ 301
+/fr/game/screw-sort-3d-screw-puzzle* /fr/category/puzzle/ 301
 # Those dead card URLs now answer 410 from functions/_middleware.js instead of landing on a
 # different card game: the redirect made a visitor who asked for Spider Solitaire read the
 # Solitaire Master page. The category spellings still go to Puzzle.
@@ -86,12 +54,10 @@
 # and the commit that publishes the page deletes them.
 
 # the two-player section is unpublished until it holds eight games
-/fr/games-like /games-like/ 301
-/fr/games-like/ /games-like/ 301
+/fr/games-like* /games-like/ 301
 # one build, one URL: the prototype is linked as /proto/battle/battle, so the directory
 # entry points at it rather than serving a second copy of the same page
-/proto/battle /proto/battle/battle 301
-/proto/battle/ /proto/battle/battle 301
+/proto/battle* /proto/battle/battle 301
 
 # Stale addresses Google still holds, found by URL Inspection on 10 December. Each one answers
 # 404 today, so a visitor arriving from search gets an error page. The two game addresses whose
@@ -104,53 +70,36 @@
 /fr/game/slope/ /fr/game/slope-racing-3d/ 301
 /fr/game/moto-x3m /fr/game/moto-x3m-spooky-land/ 301
 /fr/game/moto-x3m/ /fr/game/moto-x3m-spooky-land/ 301
-/ar/game/mini-golf /ar/category/arcade/ 301
-/ar/game/mini-golf/ /ar/category/arcade/ 301
-/ar/game/connect-4 /ar/category/puzzle/ 301
-/ar/game/connect-4/ /ar/category/puzzle/ 301
+/ar/game/mini-golf* /ar/category/arcade/ 301
+/ar/game/connect-4* /ar/category/puzzle/ 301
 # Cartoon Bricks and Brick Breaker Classic Arcade Fun are one game listed twice: same Unity
 # loader, same opening screen ("Welcome to Cartoon Bricks!"), same mechanics, listings a day
 # apart. Brick Breaker Classic Arcade Fun is the page that stays, so the duplicate's address
 # answers 301 in the visitor's own language instead of serving a second copy of the same game.
-/game/cartoon-bricks /game/brick-breaker-classic-arcade-fun/ 301
-/game/cartoon-bricks/ /game/brick-breaker-classic-arcade-fun/ 301
-/ar/game/cartoon-bricks /ar/game/brick-breaker-classic-arcade-fun/ 301
-/ar/game/cartoon-bricks/ /ar/game/brick-breaker-classic-arcade-fun/ 301
-/fr/game/cartoon-bricks /fr/game/brick-breaker-classic-arcade-fun/ 301
-/fr/game/cartoon-bricks/ /fr/game/brick-breaker-classic-arcade-fun/ 301
+/game/cartoon-bricks* /game/brick-breaker-classic-arcade-fun/ 301
+/ar/game/cartoon-bricks* /ar/game/brick-breaker-classic-arcade-fun/ 301
+/fr/game/cartoon-bricks* /fr/game/brick-breaker-classic-arcade-fun/ 301
 # Join Pusher 3D never painted: two clean sessions, ninety seconds each, left an empty grey loader
 # bar. That is the game, so it comes off the site and its addresses point at the games list rather
 # than answering 404 to anything already linking to them.
-/game/join-pusher-3d /games/ 301
-/game/join-pusher-3d/ /games/ 301
-/ar/game/join-pusher-3d /ar/games/ 301
-/ar/game/join-pusher-3d/ /ar/games/ 301
-/fr/game/join-pusher-3d /fr/games/ 301
-/fr/game/join-pusher-3d/ /fr/games/ 301
+/game/join-pusher-3d* /games/ 301
+/ar/game/join-pusher-3d* /ar/games/ 301
+/fr/game/join-pusher-3d* /fr/games/ 301
 # Join Scroll Run never started either: two clean sessions of ninety seconds each left the loader
 # at 99% and the game's own title screen sitting on "Loading...". It comes off the site and its
 # addresses point at the games list in their own language instead of answering 404.
-/game/join-scroll-run /games/ 301
-/game/join-scroll-run/ /games/ 301
-/ar/game/join-scroll-run /ar/games/ 301
-/ar/game/join-scroll-run/ /ar/games/ 301
-/fr/game/join-scroll-run /fr/games/ 301
-/fr/game/join-scroll-run/ /fr/games/ 301
-/game/collect-the-gift /games/ 301
-/game/collect-the-gift/ /games/ 301
-/ar/game/collect-the-gift /ar/games/ 301
-/ar/game/collect-the-gift/ /ar/games/ 301
-/fr/game/collect-the-gift /fr/games/ 301
-/fr/game/collect-the-gift/ /fr/games/ 301
-/game/labo-brick-train-game-for-kids /games/ 301
-/game/labo-brick-train-game-for-kids/ /games/ 301
-/ar/game/labo-brick-train-game-for-kids /ar/games/ 301
-/ar/game/labo-brick-train-game-for-kids/ /ar/games/ 301
-/fr/game/labo-brick-train-game-for-kids /fr/games/ 301
-/fr/game/labo-brick-train-game-for-kids/ /fr/games/ 301
-/download/arrowmiz /from-box-games/arrowmiz/ 301
-/download/arrowmiz/ /from-box-games/arrowmiz/ 301
-/ar/download/arrowmiz /ar/from-box-games/arrowmiz/ 301
-/ar/download/arrowmiz/ /ar/from-box-games/arrowmiz/ 301
-/fr/download/arrowmiz /fr/from-box-games/arrowmiz/ 301
-/fr/download/arrowmiz/ /fr/from-box-games/arrowmiz/ 301
+/game/join-scroll-run* /games/ 301
+/ar/game/join-scroll-run* /ar/games/ 301
+/fr/game/join-scroll-run* /fr/games/ 301
+/game/collect-the-gift* /games/ 301
+/ar/game/collect-the-gift* /ar/games/ 301
+/fr/game/collect-the-gift* /fr/games/ 301
+/game/labo-brick-train-game-for-kids* /games/ 301
+/ar/game/labo-brick-train-game-for-kids* /ar/games/ 301
+/fr/game/labo-brick-train-game-for-kids* /fr/games/ 301
+/download/arrowmiz* /from-box-games/arrowmiz/ 301
+/ar/download/arrowmiz* /ar/from-box-games/arrowmiz/ 301
+/fr/download/arrowmiz* /fr/from-box-games/arrowmiz/ 301
+/game/grow-a-garden-obby* /games/ 301
+/ar/game/grow-a-garden-obby* /ar/games/ 301
+/fr/game/grow-a-garden-obby* /fr/games/ 301
