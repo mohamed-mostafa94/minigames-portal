@@ -1,15 +1,11 @@
-# b10dec-r: the striking reads, and the dead fall
+# b10dec-s: blows to the head count, the lance reaches, and no more dead-locked endgames
 
-Based on b10dec-q, which is the version on the link. Everything in this build is in the fight itself.
+Based on b10dec-r, which is on the link. Three changes, all in the fight.
 
-Contact is measured against the drawn pose: a blow is tested as a swept segment of the weapon against the other man's body and shield after the pose is set, so a swing that passes in front of a man lands nothing, and the numbers are applied after all the poses are in. Men brake on the approach and take a recovery step instead of sliding, and ranks keep their distance so bodies do not pass through one another.
+The body a blow is measured against now includes the head. It used to stop at the chest, so a sword or a lance that passed through a man's head and shoulders did nothing at all: that is why the mounted lancer missed at arm's length, where his point rides high over a man on foot. With the head in the box the lance lands: in a full battle the mounted leader went from 3 landed blows and 12 that hit nothing to 15 landed and 6, and the misses that remain are at 1.9 m, where he really is out of reach.
 
-A man who goes down now carries the pose and the direction of the blow into the ground: his knees buckle, his weight takes him over the way he was already turning, he lands, rocks and settles, and the weapon leaves his hand at the buckle and falls flat on the sand with the dust and a dull knock of the body. Nothing is left standing on the victory screen, and dropped gear is cleaned up.
+A man with no opponent to pair with holds his ground up to 20 m, which left the last few survivors of a broken line standing while the winners waited. Once a side is down to six men the line closes on them wherever they are, so a battle ends on the field instead of on the clock. Across six seeded fights every one now finishes in 33 to 48 seconds; before this, two of the six ran into the two-minute limit with a handful of men still standing.
 
-Arrows and stones fly the whole way as one continuous arc with the point leading, and what they hit is decided where they arrive: the shield if it is turned toward the shaft, the body if it is not, the ground otherwise, and the shaft stays where it went in. An archer or a slinger with a man on him puts the bow away and draws a short blade, so he fights badly at arm's length instead of swinging a bow at nothing.
+The rest is r: drawn-pose contact, falls that carry the pose and the direction of the blow into the ground, weapons dropped flat, continuous arrows and stones that stick where they hit, archers and slingers drawing a blade, impact sound by material, the 0.9 s verdict beat, and q's drums, hooves, birds and bow audio unchanged.
 
-Sound on impact now follows what the blow landed on: a shield rings (recorded clash over a low knock), a body does not (a short dull bite and a body thud), a man on a horse puts more weight through it, and a spear goes in with less of a crack than a sword. The drum loop, hoofbeats, distant birds and the bow release then flight are q's, unchanged: drums on the approach, a short fade at the first melee, no restart.
-
-The verdict panel waits a beat, so the last man's fall is seen instead of being covered by the panel.
-
-Local browser verification at 390x844: a 31-man charge by thumb tap at contact, drag and pinch, a full battle to a verdict on both sides, 358 melee strikes landed with 167 of them on shields and 96 swings that visibly missed and did no damage, 41 dead all lying flat with no weapon left hanging, and no orphaned gear. Seeded six-run comparison on both sides against q: the Ayyubid side is winnable (2 of 3 from the Ayyubid chair), the Crusader chair lost all three in both builds. Not deployed.
+Local browser verification at 390x844: page and app tag b10dec-s, 356 melee blows landed with 165 on shields and 97 visible misses that did nothing, 39.6 s to a verdict, no orphaned gear. Six seeded fights both sides: Ayyubid chair won 3 of 3, Crusader chair lost 3 of 3 (that side's weakness is a balance decision, unchanged by this build).

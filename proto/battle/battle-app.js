@@ -1,12 +1,12 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-r';
-import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b10dec-r';
-import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-r';
-import { citadelScene } from './citadel.js?v=b10dec-r';
-import { createSound } from './sound.js?v=b10dec-r';
+import * as THREE from './three.module.js?v=b10dec-s';
+import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b10dec-s';
+import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-s';
+import { citadelScene } from './citadel.js?v=b10dec-s';
+import { createSound } from './sound.js?v=b10dec-s';
 
-const BUILD = 'b10dec-r';
+const BUILD = 'b10dec-s';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -712,7 +712,10 @@ function targetFor(u) {
         if (!best.pair || best.pair.dead) best.pair = u;
         return best;
     }
-    if (fallback && fd < 20) {
+    // with only a handful of the enemy left, nobody holds his ground: the line closes on the
+    // remnant instead of standing in the middle of the field waiting for it
+    const enemyLeft = units.reduce((n, v) => n + (!v.dead && v.side !== u.side ? 1 : 0), 0);
+    if (fallback && (fd < 20 || enemyLeft <= 6)) {
         u.pair = fallback;
         if (!fallback.pair || fallback.pair.dead) fallback.pair = u;
         return fallback;
@@ -1062,7 +1065,7 @@ let strikeBatch = [];
 // use a short swept segment; a spear only checks the head, not the full shaft.
 const hitRay = new THREE.Ray(), rayDir = new THREE.Vector3(), localA = new THREE.Vector3(), localB = new THREE.Vector3();
 const hitPoint = new THREE.Vector3(), toLocal = new THREE.Matrix4();
-const torsoBox = new THREE.Box3(new THREE.Vector3(-0.25, 0.69, -0.17), new THREE.Vector3(0.25, 1.52, 0.19));
+const torsoBox = new THREE.Box3(new THREE.Vector3(-0.25, 0.69, -0.17), new THREE.Vector3(0.25, 1.76, 0.19));
 const shieldBox = new THREE.Box3(new THREE.Vector3(-0.22, -0.25, -0.075), new THREE.Vector3(0.22, 0.28, 0.09));
 const lerpA = new THREE.Vector3(), lerpB = new THREE.Vector3();
 const riderBox = new THREE.Box3(new THREE.Vector3(-0.34, 1.13, -0.32), new THREE.Vector3(0.34, 2.15, 0.29));
@@ -1477,6 +1480,12 @@ function step(dt) {
                 if (u.pending && !u.pending.done && u.mesh.userData.wp) {
                     combat.bladeMisses++;
                     combat.missesBy[u.kind] = (combat.missesBy[u.kind] || 0) + 1;
+                    // where the miss happened, so a weapon that cannot reach can be told from
+                    // one that was stepped away from
+                    if (u.mounted) {
+                        const v = u.pending.t;
+                        (combat.missAt || (combat.missAt = [])).push(+u.mesh.position.distanceTo(v.mesh.position).toFixed(2));
+                    }
                 }
                 pose = null; resetSwing(u);
             }
@@ -1829,6 +1838,7 @@ frame();
 window.__battle = {
     ready: true,
     blades: () => combat.blades || 0,
+    missAt: () => combat.missAt || [],
     contactStats: () => ({shield:combat.shieldTouches || 0, misses:combat.bladeMisses || 0,
         strikes:combat.melee.ayyubid + combat.melee.crusader, byKind:combat.byKind, missByKind:combat.missesBy, minPreSolve:combat.minPreSeparation}),
     fieldDust: () => field.dust.live(),
