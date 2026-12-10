@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Arrow Maze's download page: /download/arrowmiz/ in three languages.
+
+Its own page type, not a copy of the game page: head and chrome come from the page template, the
+body is the writer's download copy. No stage, no player, no rating block, no related rail. The
+canonical points at the download page itself and the only game-page reference is one plain link.
+"""
+import html
+import pathlib
+import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+COPY = pathlib.Path("/downloads/arrowmiz-download-copy-4b8e12da-fc525670.md")
+PLAY = "https://play.google.com/store/apps/details?id=com.techtopapp.arrowmaze"
+SLUG = "arrowmiz"
+NAME = {"en": "Arrow Maze 2026", "ar": "أروميز 2026", "fr": "Labyrinthe des flèches 2026"}
+TITLE_LBL = {"en": "Title", "ar": "العنوان", "fr": "Titre"}
+DESC_LBL = {"en": "Meta description", "ar": "وصف الصفحة", "fr": "Méta description"}
+
+
+def blocks():
+    raw = COPY.read_text(encoding="utf-8")
+    out = {}
+    for lang, head in (("ar", "## AR"), ("en", "## EN"), ("fr", "## FR")):
+        start = raw.index(head)
+        nxt = min([raw.index(h, start + 1) for h in ("## AR", "## EN", "## FR") if raw.find(h, start + 1) > 0] or [len(raw)])
+        out[lang] = raw[start:nxt]
+    return out
+
+
+def field(block, label):
+    m = re.search(r"\*\*%s\s*[:：]\*\*\s*(.+)" % re.escape(label), block)
+    return m.group(1).strip() if m else ""
+
+
+def sections(block):
+    parts = re.split(r"\n###\s*", block)
+    return [p.strip() for p in parts[1:]]
+
+
+def paragraphs(text):
+    out = []
+    for chunk in re.split(r"\n\s*\n", text.strip()):
+        chunk = " ".join(chunk.split())
+        if not chunk or chunk.startswith("**Canonical"):
+            continue
+        chunk = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", chunk)
+        chunk = re.sub(r"(https?://[^\s<]+)", r'<a href="\1">\1</a>', chunk)
+        out.append("<p>%s</p>" % chunk)
+    return out
+
+
+def esc(t):
+    """Light escape: the apostrophe in a French title belongs in the title, not as &#x27;."""
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def build(lang):
+    blk = blocks()[lang]
+    title = field(blk, TITLE_LBL[lang])
+    desc = field(blk, DESC_LBL[lang])
+    secs = sections(blk)
+    intro, what, install, back, faq = secs[0], secs[1], secs[2], secs[3], secs[4]
+
+    body = ["<h1>%s</h1>" % esc(title)]
+    body += paragraphs(intro)
+    # section headings: keep the writer's own heading line for each section
+    for s in (what, install, back):
+        head, _, rest = s.partition("\n")
+        body.append('<h2 class="sec">%s</h2>' % " ".join(head.split()))
+        body += paragraphs(rest)
+    details = []
+    for chunk in re.split(r"\n\s*\n", faq.split("\n", 1)[1].strip()):
+        chunk = " ".join(chunk.split())
+        if not chunk or chunk.startswith("**Canonical"):
+            continue
+        m = re.match(r"\*\*(.+?)\*\*\s*(.*)$", chunk)
+        if m:
+            details.append("<details><summary>%s</summary><p>%s</p></details>" % (m.group(1), m.group(2)))
+        elif details:
+            details[-1] = details[-1].replace("</p></details>", " %s</p></details>" % chunk)
+    body.append('<div class="faq">%s</div>' % "".join(details))
+
+    tpl = (ROOT / "tools" / "gen" / "template" / ("%s.tpl" % lang)).read_text(encoding="utf-8")
+    url = {"en": "https://boxgames.online/download/%s/", "ar": "https://boxgames.online/ar/download/%s/",
+           "fr": "https://boxgames.online/fr/download/%s/"}[lang] % SLUG
+    game = {"en": "https://boxgames.online/game/%s/", "ar": "https://boxgames.online/ar/game/%s/",
+            "fr": "https://boxgames.online/fr/game/%s/"}[lang] % SLUG
+    alts = {"en": "https://boxgames.online/download/%s/", "ar": "https://boxgames.online/ar/download/%s/",
+            "fr": "https://boxgames.online/fr/download/%s/"}
+    alts = {k: v % SLUG for k, v in alts.items()}
+
+    # head: the page's own title, description, canonical and alternates
+    tpl = re.sub(r"<title>.*?</title>", "<title>%s</title>" % esc(title), tpl, count=1, flags=re.S)
+    tpl = re.sub(r'<meta name="description" content="[^"]*">',
+                 '<meta name="description" content="%s">' % html.escape(desc, quote=True), tpl, count=1)
+    tpl = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, tpl, count=1)
+    tpl = re.sub(r'<link rel="alternate" hreflang="en" href="[^"]*">',
+                 '<link rel="alternate" hreflang="en" href="%s">' % alts["en"], tpl, count=1)
+    tpl = re.sub(r'<link rel="alternate" hreflang="ar" href="[^"]*">',
+                 '<link rel="alternate" hreflang="ar" href="%s">' % alts["ar"], tpl, count=1)
+    tpl = re.sub(r'<link rel="alternate" hreflang="fr" href="[^"]*">',
+                 '<link rel="alternate" hreflang="fr" href="%s">' % alts["fr"], tpl, count=1)
+    tpl = re.sub(r'<link rel="alternate" hreflang="x-default" href="[^"]*">',
+                 '<link rel="alternate" hreflang="x-default" href="%s">' % alts["en"], tpl, count=1)
+    tpl = re.sub(r'<meta property="og:title" content="[^"]*">',
+                 '<meta property="og:title" content="%s">' % esc(title).replace('"', "&quot;"), tpl, count=1)
+    tpl = re.sub(r'<meta property="og:description" content="[^"]*">',
+                 '<meta property="og:description" content="%s">' % html.escape(desc, quote=True), tpl, count=1)
+    tpl = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="%s">' % url, tpl, count=1)
+    tpl = re.sub(r'<meta name="twitter:title" content="[^"]*">',
+                 '<meta name="twitter:title" content="%s">' % esc(title).replace('"', "&quot;"), tpl, count=1)
+    tpl = re.sub(r'<meta name="twitter:description" content="[^"]*">',
+                 '<meta name="twitter:description" content="%s">' % html.escape(desc, quote=True), tpl, count=1)
+    # no game here: the poster preload and the VideoGame markup both go
+    tpl = re.sub(r'<link rel="preload" as="image"[^>]*>\n?', "", tpl, count=1)
+    tpl = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', "", tpl, count=1, flags=re.S)
+    # the language switcher points at the download page in the other two languages
+    tpl = re.sub(r'<nav class="langs"[^>]*>.*?</nav>',
+                 '<nav class="langs" aria-label="Language"><a href="%s"%s>EN</a><a href="%s"%s>AR</a>'
+                 '<a href="%s"%s>FR</a></nav>' % (
+                     alts["en"], ' class="on"' if lang == "en" else "",
+                     alts["ar"], ' class="on"' if lang == "ar" else "",
+                     alts["fr"], ' class="on"' if lang == "fr" else ""), tpl, count=1, flags=re.S)
+    tpl = re.sub(r'<body data-lang="[^"]*" data-ar="[^"]*" data-fr="[^"]*"',
+                 '<body data-lang="%s" data-ar="%s" data-fr="%s"' % (lang, alts["ar"], alts["fr"]), tpl, count=1)
+    # breadcrumb: Home / Download
+    tpl = re.sub(r'<nav class="crumbs"[^>]*>.*?</nav>',
+                 '<nav class="crumbs" aria-label="breadcrumb"><a href="%s">%s</a> ‹ <span>%s</span></nav>' % (
+                     "../../../" if lang != "en" else "../../",
+                     {"en": "Box Games", "ar": "بوكس جيمز", "fr": "Box Games"}[lang],
+                     html.escape(title)), tpl, count=1, flags=re.S)
+
+    # cut the game body: keep up to the lede, then our own content, then the footer
+    cut_from = tpl.index('<div class="b2-sig"')
+    cut_to = tpl.index('<footer class="foot">')
+    page = tpl[:cut_from] + "\n".join(body) + '\n<p class="more-link"><a href="%s">%s<span class="chev">›</span></a></p>\n' % (
+        game, {"en": "Play it in the browser instead", "ar": "العبها في المتصفح بدلًا من ذلك",
+               "fr": "Jouer dans le navigateur à la place"}[lang]) + tpl[cut_to:]
+    # the h1 and lede are ours now; drop the template's
+    page = re.sub(r"<h1>.*?</h1>\s*<p class=\"lede\">.*?</p>\s*", "", page, count=1, flags=re.S)
+
+    out = ROOT / ("" if lang == "en" else lang + "/") / "download" / SLUG / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding="utf-8")
+    return out, len(details), title
+
+
+for lang in ("en", "ar", "fr"):
+    p, nfaq, t = build(lang)
+    print("%s: %s  faq=%d  title=%s" % (lang, p, nfaq, t[:60]))

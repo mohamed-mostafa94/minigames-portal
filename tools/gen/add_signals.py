@@ -17,11 +17,8 @@ THUMB_DN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 13h-3V3h3zM
 
 CSS = ('<style data-fx="sig">'
  '/* the game\'s own artwork is the page backdrop, veiled so the copy keeps its contrast */'
- '.b2-pagebg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;'
- 'z-index:-2;opacity:.5;filter:blur(3px) saturate(1.08);transform:scale(1.06);pointer-events:none}'
- '.b2-pageveil{position:fixed;inset:0;z-index:-1;pointer-events:none;'
- 'background:linear-gradient(180deg,rgba(21,11,51,.62) 0%,rgba(21,11,51,.86) 40%,rgba(21,11,51,.95) 100%)}'
- 'body.playing .b2-pagebg{display:none}'
+ # the page-wide artwork backdrop and its veil are not emitted here any more: the owner had them
+ # removed, and this step used to put them back on every build after the pass that took them out.
  '.b2-sig{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 12px 2px}'
  '.b2-sig[hidden]{display:none}',
  # an average with no votes yet must not print a placeholder dash on its own line
@@ -81,8 +78,7 @@ def main():
         b = re.search(r'<body[^>]*>', s)
         if not b:
             continue
-        back = ('<img class="b2-pagebg" src="%s" alt="" aria-hidden="true" decoding="async">'
-                '<div class="b2-pageveil" aria-hidden="true"></div>' % art) if art else ''
+        back = ''
         s = s[:b.end()] + back + s[b.end():]
         # widget before the facts grid; the older template has no facts grid, so it goes above the layout
         i = s.find('<div class="b2-fx">')
