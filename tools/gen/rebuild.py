@@ -263,6 +263,7 @@ STEPS = [
     "fix_shared_path.py",
     "fix_brand_latin.py",
     "fix_tile_frame.py",
+    "fix_density.py",
     "fix_featured_row.py",
     "check_featured_row.py",
 ]

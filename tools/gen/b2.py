@@ -210,7 +210,7 @@ a{color:inherit;text-decoration:none}
  border-radius:4px;font-size:11.5px;font-weight:600;color:var(--mut);background:var(--sf);white-space:nowrap}
 .b2-ch b{font-variant-numeric:tabular-nums;font-weight:700;color:inherit;opacity:.9}
 .b2-ch.on{background:var(--acc);border-color:var(--acc);color:var(--bg)}
-.b2-ch.on b{color:#3F5210}
+.b2-ch.on b{color:inherit}
 .b2-lead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:11px 12px 7px}
 .b2-lead p{font-size:12.5px;color:var(--mut)}
 .b2-lead p b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:750}

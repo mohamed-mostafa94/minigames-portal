@@ -25,7 +25,7 @@ CSS = ('<style data-fx="dayframe">'
  '/* text that was hardcoded for a dark card and went invisible on a white one: measured at a'
  '   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */'
  '[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}'
- '[data-theme="light"] .b2-ch.on b{color:#16230A}'
+ '[data-theme="light"] .b2-ch.on b{color:inherit}'
  '/* the stage bar sits on a dark gradient in both themes, so its text is light in both */'
  '.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}'
  '</style>')

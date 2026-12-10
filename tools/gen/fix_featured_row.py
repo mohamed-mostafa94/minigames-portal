@@ -71,8 +71,9 @@ def section(lang, N):
            '.feat-row{display:grid;gap:8px;align-items:stretch;'
            'grid-template-columns:repeat(2,minmax(0,1fr))}'
            '@media(min-width:560px){.feat-row{grid-template-columns:repeat(4,minmax(0,1fr))}}'
-           '@media(min-width:1024px){.feat-row{grid-template-columns:repeat(%d,minmax(0,1fr))}}'
-           '</style>' % wide)
+           '@media(min-width:1024px){.feat-row{grid-template-columns:repeat(8,minmax(0,1fr))}}'
+           '@media(min-width:1280px){.feat-row{grid-template-columns:repeat(10,minmax(0,1fr))}}'
+           '</style>')
     return (MARK + css + '<section class="feat"><h2 class="b2-grph">%s</h2>'
             '<div class="feat-row">%s</div>'
             '</section>' % (HEAD[lang], "".join(cards)))
