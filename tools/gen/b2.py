@@ -53,9 +53,7 @@ PC_SLUG = "computer-games"
 PC_LABEL = {"en": "Computer games", "ar": "ألعاب كمبيوتر", "fr": "Jeux sur ordinateur"}
 # The PC list is a tag over the same catalogue, not a shelf of its own, so its chip says so
 # and carries no number: a chip row of section counts must never read as an addition.
-PC_TAG_LABEL = {"en": "Computer games (tag)",
-                "ar": "\u0623\u0644\u0639\u0627\u0628 \u0643\u0645\u0628\u064a\u0648\u062a\u0631 (\u0648\u0633\u0645)",
-                "fr": "Jeux sur ordinateur (\u00e9tiquette)"}
+PC_TAG_LABEL = {"en": "Computer games", "ar": "\u0623\u0644\u0639\u0627\u0628 \u0643\u0645\u0628\u064a\u0648\u062a\u0631", "fr": "Jeux PC"}
 
 
 def pc_href(lang):
@@ -611,7 +609,9 @@ def head_common(lang, kind, slug=None):
 
 def chips(lang, active):
     t = T[lang]
-    order_ = [("all", t["all"], None, "/games/" if lang == "en" else "/%s/games/" % lang)]
+    # every chip in the row carries a number, so the first one does too: a chip with no number
+    # beside chips that have one reads as a chip that failed to load
+    order_ = [("all", t["all"], COUNTS["all"], "/games/" if lang == "en" else "/%s/games/" % lang)]
     for k in SHOWN:
         order_.append((k, LABEL[k][lang], COUNTS[k], "/category/%s/" % k if lang == "en" else "/%s/category/%s/" % (lang, k)))
     order_.append(("pc", PC_TAG_LABEL[lang], None, pc_href(lang)))

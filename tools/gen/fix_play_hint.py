@@ -18,9 +18,9 @@ TEXT = {
 }
 
 CSS = ('<style data-fx="playhint">'
- '.stage-bar .play-hint{display:none;margin:0;padding:0 2px;font-size:12.5px;line-height:1.35;'
+ '.stage-bar .play-hint{display:inline-block;margin:0;padding:0 2px;font-size:12.5px;line-height:1.35;'
  'color:var(--dim,#9aa3b2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:58vw}'
- 'body.playing .stage-bar .play-hint{display:inline-block}'
+ 'body.playing .stage-bar .play-hint{display:none}'
  '</style>')
 
 JS = ('<script data-fx="playhint">(function(){var b=document.querySelector(".stage-bar");'
@@ -29,8 +29,7 @@ JS = ('<script data-fx="playhint">(function(){var b=document.querySelector(".sta
  'if(b.querySelector(".play-hint"))return;'
  'var el=document.createElement("span");el.className="play-hint";el.setAttribute("role","note");'
  'el.textContent=%s;b.appendChild(el);'
- 'var t=0;new MutationObserver(function(){if(document.body.classList.contains("playing")&&!t){'
- 't=setTimeout(function(){el.remove()},9000)}}).observe(document.body,{attributes:true,attributeFilter:["class"]});'
+ ''
  '})();</script>')
 
 OLD_CSS = re.compile(r'<style data-fx="playhint">.*?</style>', re.S)
@@ -48,7 +47,11 @@ def main():
         if p.parts[0] in ('dist', 'proto', 'play-ext'):
             continue
         s = p.read_text(encoding='utf-8')
-        qualifies = bool(re.search(r'data-src="[^"]*play-ext', s))
+        # our own games are served through play-ext too, so the test is the publisher, not the shell:
+        # a self-hosted build opens its own title screen and has no OK, PLAY NOW card
+        m = re.search(r'id="gameFrame"[^>]*data-src="([^"]*)"', s)
+        qualifies = bool(m and 'play-ext' in m.group(1) and
+                         ('play.gamepix.com' in m.group(1) or 'gamemonetize' in m.group(1)))
         if not qualifies:
             # a page that is not a publisher embed carries nothing: a self-hosted game opens in one tap
             if OLD_JS.search(s):
