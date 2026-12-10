@@ -41,8 +41,20 @@ def main():
     checked = 0
     files = {}
     bad = []
+    ANY_REF = re.compile(r'\b(?:src|href)="([^"]*)"')
+    DOUBLED = re.compile(r'assets/site\.[0-9a-f]{10}\.js[0-9a-f]')
     for f in html_files():
         s = pathlib.Path(f).read_text(encoding="utf-8")
+        # A reference this pass cannot parse is not a pass: a name the versioning step ran over
+        # twice, like site.5e752432a1.jse752432a1, never reached the loop below and shipped.
+        for m in ANY_REF.finditer(s):
+            v = m.group(1)
+            if not re.search(r"\.(?:js|css)", v) or v.startswith(("http://", "https://", "//", "data:", "mailto:")):
+                continue
+            if DOUBLED.search(v):
+                bad.append("%s -> %s (the fingerprint is in the name twice)" % (f, v))
+            elif ASSET_REF.match('src="%s"' % v) is None:
+                bad.append("%s -> %s (not a readable script or stylesheet reference)" % (f, v))
         for m in ASSET_REF.finditer(s):
             ref, query = m.group(1), m.group(2)
             disk = resolve(f, ref)
@@ -54,6 +66,12 @@ def main():
             want = hashlib.sha1(pathlib.Path(disk).read_bytes()).hexdigest()[:10]
             checked += 1
             files[disk] = want
+            # the site bundle carries its fingerprint in the name (site.<hash>.js) and needs no
+            # query; everything else carries it as ?v=<hash>. Accepting only the query form made
+            # this check pass or fail on the order of the steps around it.
+            named = re.search(r"site\.([0-9a-f]{10})\.js$", ref)
+            if named and named.group(1) == want:
+                continue
             if query != "v=" + want:
                 bad.append("%s -> %s?%s (want v=%s)" % (f, ref, query or "", want))
     if bad:
