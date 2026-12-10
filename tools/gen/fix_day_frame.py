@@ -10,15 +10,18 @@ Day mode only, and only where an image sits in a frame:
 Nothing here changes the dark theme, which already separates its images from the page.
 """
 import pathlib
+import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 CSS = ('<style data-fx="dayframe">'
- '/* day theme: give the image a surface and an edge against a near-white page */'
- '[data-theme="light"] .stage{background:#fff;border-color:#D3D8E0;'
- 'box-shadow:0 10px 28px rgba(16,24,40,.10)}'
+ '/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and'
+ '   stage carries a line heavy enough to survive a phone screen at arm\'s length */'
+ 'html[data-theme="light"]{--bg:#EDEFF3}'
+ '[data-theme="light"] .stage{background:#fff;border-color:#C3CAD6;'
+ 'box-shadow:0 10px 28px rgba(16,24,40,.12)}'
  '[data-theme="light"] .stage-frame{background:#fff}'
- '[data-theme="light"] .b2-art{background:#fff;border:1px solid #D3D8E0}'
+ '[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #C3CAD6}'
  '</style>')
 
 
@@ -28,8 +31,9 @@ def main() -> int:
         if ".git" in f.parts:
             continue
         s = f.read_text(encoding="utf-8")
-        if "</head>" not in s or 'data-fx="dayframe"' in s:
+        if "</head>" not in s:
             continue
+        s = re.sub(r'<style data-fx="dayframe">.*?</style>', "", s, count=1, flags=re.S)
         f.write_text(s.replace("</head>", CSS + "</head>", 1), encoding="utf-8")
         n += 1
     print("fix_day_frame: %d pages" % n)
