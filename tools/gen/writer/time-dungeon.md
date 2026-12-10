@@ -5,7 +5,7 @@ Order: English, Arabic, French. HTML blocks ready to paste. Written on 10 Decemb
 ## English
 
 <h1>Time Dungeon: a pixel knight, a dungeon of traps, and a keyboard</h1>
-<p>Time Dungeon is a pixel-art dungeon game from 2021 with a knight, a sword and a run of rooms that want him dead. It is a keyboard game rather than a tapping one, and it plays in landscape.</p>
+<p>Time Dungeon is a pixel-art dungeon game from 2021 with a knight, a sword and a run of rooms that want him dead. It needs a keyboard: there is no touch control, so it will not play on a phone, and the site marks it desktop-only. It plays in landscape.</p>
 <h2>What the game is</h2>
 <p>The publisher describes a pixelated journey through dungeons full of traps and sneaky enemies, with strategic planning and quick reflexes both needed, and each level bringing new obstacles and twists to keep the adventure fresh.</p>
 <p>It is built in Construct 3, plays in landscape, and runs in the browser on desktop and mobile. The tone is arcade: a best score on the title screen, and a run that ends when you stop being careful.</p>
@@ -43,7 +43,7 @@ Order: English, Arabic, French. HTML blocks ready to paste. Written on 10 Decemb
 ## العربية
 
 <h1>Time Dungeon: فارس بكسل وزنزانة أفخاخ ولوحة مفاتيح</h1>
-<p>Time Dungeon لعبة زنزانة بفن البكسل من 2021، فيها فارس وسيف وسلسلة غرف تريد قتله. وهي لعبة لوحة مفاتيح لا لعبة نقر، وتُلعب بالعرض.</p>
+<p>Time Dungeon لعبة زنزانة بفن البكسل من 2021، فيها فارس وسيف وسلسلة غرف تريد قتله. وتحتاج لوحة مفاتيح: لا تحكّم باللمس، فلن تُلعب على هاتف، والموقع يضعها في خانة الحاسوب فقط. وتُلعب بالعرض.</p>
 <h2>ما هي اللعبة</h2>
 <p>يصف الناشر رحلة مبكسلة عبر زنازين مليئة بالأفخاخ وأعداء مخاتلين، تحتاج تخطيطاً واستجابة سريعة معاً، وكل مرحلة تجلب عوائق وتحوّلات جديدة لتبقى المغامرة طازجة.</p>
 <p>مبنية في Construct 3، وتُلعب بالعرض، وتعمل في المتصفح على الحاسوب والهاتف. والنبرة أركيد: أفضل نتيجة على شاشة العنوان، وجولة تنتهي حين تتوقّف عن الحذر.</p>
@@ -81,7 +81,7 @@ Order: English, Arabic, French. HTML blocks ready to paste. Written on 10 Decemb
 ## Français
 
 <h1>Time Dungeon : un chevalier en pixels, un donjon de pièges, et un clavier</h1>
-<p>Time Dungeon est un jeu de donjon en pixel art de 2021, avec un chevalier, une épée et une suite de salles qui veulent sa peau. C&#x27;est un jeu au clavier plutôt qu&#x27;au tap, et il se joue en paysage.</p>
+<p>Time Dungeon est un jeu de donjon en pixel art de 2021, avec un chevalier, une épée et une suite de salles qui veulent sa peau. Il faut un clavier : il n&#x27;y a pas de commande tactile, donc il ne se joue pas sur téléphone, et le site le classe comme réservé à l&#x27;ordinateur. Il se joue en paysage.</p>
 <h2>Ce qu&#x27;est le jeu</h2>
 <p>L&#x27;éditeur décrit un voyage pixélisé dans des donjons pleins de pièges et d&#x27;ennemis sournois, avec planification et réflexes rapides tous deux nécessaires, et chaque niveau apportant de nouveaux obstacles et rebondissements pour garder l&#x27;aventure vivante.</p>
 <p>Il est construit sous Construct 3, se joue en paysage, et tourne dans le navigateur sur ordinateur et mobile. Le ton est arcade : un meilleur score sur l&#x27;écran titre, et une partie qui se termine quand vous cessez d&#x27;être prudent.</p>

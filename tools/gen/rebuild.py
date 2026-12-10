@@ -229,6 +229,7 @@ STEPS = [
     "fix_day_frame.py",
     "fix_jsonld.py",
     "fix_category.py",
+    "fix_kb_list.py",
     "fix_arrowmiz_geom.py",
     "fix_poster_tall.py",
     "fix_asset_refs.py",
