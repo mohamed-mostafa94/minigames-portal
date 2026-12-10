@@ -65,7 +65,8 @@
   "tank-duel": 0.15542423966190502,
   "fire-and-water-stickman": 0.402785417991376,
   "2-player-red-blue-pirates": 0.4114872444213182,
-  "alnaji": 1.0
+  "alnaji": 1.0,
+  "arrowmiz": 0.999
  },
  "note": "Both of these were blank on the first read and both are live records: fractal-combat-x is \"Fractal Combat X\" (gameId L6TL9, scoreRanking 0.90726) and 10-blocks is \"10 Blocks\" (gameId 40621, scoreRanking 0.35751); both embeds answer 200. Neither has a page yet, so these values change no rendered order today. Our own game is given the top score so it leads the front block, and with it /games/ and its category; the publisher games keep their scoreRanking order below it.",
  "displayLast": [

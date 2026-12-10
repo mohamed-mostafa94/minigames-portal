@@ -31,6 +31,24 @@
    }
   },
   {
+   "slug": "arrowmiz",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Arrow Maze 2026 - a browser arrow puzzle",
+    "ar": "أروميز 2026 – لغز أسهم في المتصفح",
+    "fr": "Labyrinthe des flèches 2026 – un puzzle de flèches dans le navigateur"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Arrow Maze 2026",
+    "ar": "أروميز 2026",
+    "fr": "Labyrinthe des flèches 2026"
+   }
+  },
+  {
    "slug": "10x10-block-puzzle-classic",
    "cat": "puzzle",
    "label": null,

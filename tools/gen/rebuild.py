@@ -18,6 +18,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 STEPS = [
     # Our own games lead every list, whatever order a feed refresh left behind.
     "fix_own_first.py",
+    # Arrow Maze's own game page, from the writer's copy.
+    "build_arrowmiz_page.py",
     "b2.py",
     # The 410 list for games we took down lives in functions/_middleware.js; regenerate
     # it from removed_slugs.json so a new removal is a 410 and not a 404.

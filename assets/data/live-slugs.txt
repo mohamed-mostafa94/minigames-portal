@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-10T03:10:27Z UTC | 377 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-10T03:18:12Z UTC | 378 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -14,6 +14,7 @@ andys-factory
 archer-2023
 arrow-escape-maze-puzzle
 arrow-legacy
+arrowmiz
 ball-sort-puzzle-game
 balloon-slicer
 balls-collect-bounce-and-build
