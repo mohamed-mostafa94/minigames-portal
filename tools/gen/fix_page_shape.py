@@ -20,6 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 CHECK = "--check" in sys.argv
 PAGES = sorted(p for p in ROOT.glob("*/index.html"))
 PAGES += sorted(p for p in ROOT.glob("*/*/index.html"))
+PAGES += sorted(p for p in ROOT.glob("*/*/*/index.html"))
 PAGES = [p for p in PAGES if "assets" not in p.parts]
 
 BG_RULE = re.compile(r"\.b2-pagebg\{[^}]*\}", re.S)
