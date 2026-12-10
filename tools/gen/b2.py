@@ -1640,8 +1640,6 @@ def build_game(lang, g):
         _tbl += 'border-collapse:collapse;background:var(--card);border:1px solid var(--line);'
         _tbl += 'border-radius:12px;overflow:hidden;font-size:14px"><tbody>' + _rows + '</tbody></table>'
         out.append(_tbl)
-    if _art:
-        out.append('<section class="b2-art">%s</section>' % _art)
     out.append('<div class="b2-gh">%s<div class="b2-k">%s</div></div>' % (h1, LABEL[cat][lang]))
     if lede:
         out.append(lede.replace('class="lede"', 'class="b2-glede"'))
@@ -1651,6 +1649,10 @@ def build_game(lang, g):
         out.append('<p class="b2-taglink"><a href="%s">%s</a></p>' % (tag_href(lang), TAG_LABEL[lang]))
     out.append('<div class="b2-fx">%s</div>' % facts)
     out.append(ctl_html)
+    # the article sits under everything the page says about the game, so the title and
+    # the facts read first and the long copy follows them
+    if _art:
+        out.append('<section class="b2-art">%s</section>' % _art)
     # a section that is not published (fewer than eight games) must not be linked as if it
     # were: the row points at the games list and says so
     if cat in CATS:
