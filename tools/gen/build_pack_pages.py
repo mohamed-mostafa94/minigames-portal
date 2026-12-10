@@ -89,6 +89,19 @@ def build(row, lang):
     s = s.replace('data-g="1941-frozen-front"', 'data-g="%s"' % slug)
     # every remaining donor path, and the graph fields that named the donor
     s = s.replace("1941-frozen-front", slug)
+    # The donor's category is its own. The breadcrumb and the facts row must name this
+    # row's category instead, in this page's language, or the crumb contradicts the chip.
+    lab = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]
+    s = re.sub(r'<div><b>([^<]*)</b><span>Shooting</span></div>',
+               lambda m: '<div><b>%s</b><span>%s</span></div>' % (m.group(1), lab), s)
+
+    def _fix_ld(m):
+        blk = m.group(1)
+        blk = blk.replace('"name": "Shooting"', '"name": %s' % json.dumps(lab, ensure_ascii=False))
+        blk = re.sub(r'(https://boxgames\.online(?:/[a-z]{2})?/category/)shooting/',
+                     lambda mm: mm.group(1) + row["cat"] + '/', blk)
+        return '<script type="application/ld+json">%s</script>' % blk
+    s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', _fix_ld, s, flags=re.S)
     s = re.sub(r'"alternateName":\s*\[[^\]]*\],?', '', s, count=1)
     # the FAQ node describes questions the page no longer carries: drop it, and name the game in the graph
     def fix_graph(mm):
