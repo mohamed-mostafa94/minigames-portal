@@ -191,6 +191,59 @@ export function createSound() {
         return on;
     }
 
+    // ---- war drums: the bed that leads the army in. A licensed CC0 loop (Horde War Drums by
+    // William Hector, OpenGameArt, 8 bars at 130 BPM, whole file loops cleanly) and nothing else:
+    // it starts when the battle opens, plays alone while the lines close, and clears out the
+    // moment steel meets steel, because two beds fighting the clash is what he called awful.
+    const BED_FILE = 'drums_horde.ogg';
+    let bedBuf = null, bedSrc = null, bedGain = null, bedWanted = 0;
+    const bedReady = fetch(SFX + BED_FILE)
+        .then(r => (r.ok ? r.arrayBuffer() : null))
+        .then(a => (a ? ctx.decodeAudioData(a) : null))
+        .catch(() => null)
+        .then(b => {
+            bedBuf = b;
+            if (b && bedWanted) bedStart(bedWanted);
+            return b ? b.duration : 0;
+        });
+    let bedRetry = null;
+    function bedStart(level = 0.55) {
+        if (!bedBuf) {
+            // the loop is still decoding: remember the request and keep looking, so the bed starts
+            // whichever of the two finishes first
+            bedWanted = level;
+            if (!bedRetry) bedRetry = setInterval(() => {
+                if (!bedBuf) return;
+                clearInterval(bedRetry); bedRetry = null;
+                if (bedWanted) bedStart(bedWanted);
+            }, 250);
+            return false;
+        }
+        bedStop(0);
+        bedWanted = level;                    // set after the stop, which clears it
+        bedGain = ctx.createGain();
+        bedGain.gain.value = 0.0001;
+        bedSrc = ctx.createBufferSource();
+        bedSrc.buffer = bedBuf;
+        bedSrc.loop = true;
+        bedSrc.connect(bedGain).connect(master);
+        bedSrc.start();
+        bedGain.gain.setTargetAtTime(level, ctx.currentTime, 0.22);
+        return true;
+    }
+    function bedStop(fade = 0.45) {
+        bedWanted = 0;
+        if (!bedSrc) return false;
+        const s = bedSrc, g = bedGain;
+        bedSrc = null; bedGain = null;
+        g.gain.cancelScheduledValues(ctx.currentTime);
+        g.gain.setTargetAtTime(0.0001, ctx.currentTime, Math.max(0.02, fade / 3));
+        setTimeout(() => { try { s.stop(); } catch (e) {} }, fade * 1000 + 300);
+        return true;
+    }
+    // the bed's own level, so a check can say what it is doing without listening to it
+    const bedLevel = () => (bedGain ? +bedGain.gain.value.toFixed(3) : 0);
+
     // ---- distance falloff, so the far side of the field is quieter than the near
     const falloff = d => 1 / (1 + Math.max(0, d - 3) / 7);
 
@@ -224,6 +277,13 @@ export function createSound() {
 
     function resume() { if (ctx.state === 'suspended') ctx.resume(); return ctx.state; }
 
-    return { ctx, ready, resume, hoof, boot, bow, thud, play, ambience, horn, renderDrumsWav, setMuted, isMuted: () => muted, falloff,
+    // what the player actually hears, for the record: the master bus as a stream
+    function tap() {
+        const d = ctx.createMediaStreamDestination();
+        master.connect(d);
+        return d.stream;
+    }
+
+    return { ctx, ready, bedReady, resume, hoof, boot, bow, thud, play, ambience, horn, bedStart, bedStop, bedLevel, hasBuf: () => !!bedBuf, tap, renderDrumsWav, setMuted, isMuted: () => muted, falloff,
         getAmb: () => (ambGain ? +ambGain.gain.value.toFixed(3) : null) };
 }

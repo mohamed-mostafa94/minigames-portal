@@ -74,6 +74,9 @@ const camera = new THREE.PerspectiveCamera(46, innerWidth / innerHeight, 0.1, 40
 
 // ---------------------------------------------------------------- units
 const RANGE = 1.5, FOOT = 1.35, MOUNTED = 2.15, ARCH = 13;
+// an archer carries a fixed quiver. When it is empty he closes with the line, so the fight is not
+// decided by one man standing off at bowshot after everyone else is dead
+const QUIVER = 6;
 // experiment settings, so the arrival variants run on one build instead of three edited builds
 const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1, dmgMul: { ayyubid: 1, crusader: 1 },
     // Hattin: Saladin's army was the larger, mounted and supplied, against a Crusader army on foot,
@@ -212,17 +215,23 @@ function alignOne(u) {
     _dir.applyQuaternion(_pq).normalize();
     _q.setFromUnitVectors(_yUp, _dir);
     wp.quaternion.copy(_q);
-    _eul.setFromQuaternion(_q, 'XYZ');
-    u.mesh.userData.wpRest = { pz: wp.position.z, rx: _eul.x, rz: _eul.z };
-    wp.rotation.set(_eul.x, _eul.y, _eul.z);
 }
 // a man turns to face his enemy all through the fight; his weapon has to turn with him or the
 // shaft ends up pointing where he used to look
 function alignWeapons() { for (const u of units) alignOne(u); }
 
 const hero = () => 'ayyubid-horsearcher';
+// the drum bed leads the army in and stops when steel meets steel, so it never competes with the
+// clash he called awful. clashBegun latches once per battle.
+let clashBegun = false;
+function clashBegin() {
+    if (clashBegun) return;
+    clashBegun = true;
+    if (window.__sound) window.__sound.bedStop(0.45);
+}
 function build() {
-    if (window.__sound) setTimeout(() => window.__sound.horn(0.7), 400);
+    clashBegun = false;
+    if (window.__sound) window.__sound.bedStart(0.5);
     for (const u of units) { scene.remove(u.mesh); if (u.contact) scene.remove(u.contact); }
     for (const ar of arrows) scene.remove(ar.mesh);
     for (const s of stuck) scene.remove(s.mesh);
@@ -311,7 +320,7 @@ function nearest(u) {
 }
 
 const snd = createSound();
-snd.ready.then(list => { window.__sfxList = list; snd.ambience(true); });
+snd.ready.then(list => { window.__sfxList = list; snd.ambience(true); snd.bedStart(0.5); });
 window.__sound = snd;
 // a visible mute control: shows its state, persists across reloads, and the M key is the
 // shortcut for the same action rather than the only way in
@@ -334,7 +343,7 @@ paintMute();
 if (muteBtn) muteBtn.addEventListener('click', e => { e.stopPropagation(); snd.resume(); toggleMute(); });
 addEventListener('keydown', e => { if (e.key === 'm' || e.key === 'M') toggleMute(); });
 window.__mute = toggleMute;
-addEventListener('pointerdown', () => snd.resume(), { once: true });
+addEventListener('pointerdown', () => { snd.resume(); if (!clashBegun) snd.bedStart(0.5); }, { once: true });
 
 // one footfall per half stride on foot, one per quarter stride mounted: the beats come
 // from the same phase that swings the legs, so they cannot drift from the feet
@@ -354,6 +363,7 @@ function footfall(u) {
 
 // one arrow from u at t: the string releases now, the arrow lands a beat later
 function shoot(u, t) {
+    u.shots = (u.shots || 0) + 1;
     combat.shots++;
     combat.shotsByKind[u.kind] = (combat.shotsByKind[u.kind] || 0) + 1;
     const d = Math.hypot(u.mesh.position.x - cam.tx, u.mesh.position.z - cam.tz);
@@ -390,10 +400,8 @@ function resetSwing(u) {
     u.swing = 0;
     const arm = u.mesh.userData.arm, wp = u.mesh.userData.wp;
     if (arm) { arm.rotation.x = u.mesh.userData.armRest || 0; arm.rotation.z = 0; }
-    if (wp && u.mesh.userData.wpRest) {
-        const r = u.mesh.userData.wpRest;
-        wp.rotation.x = r.rx; wp.rotation.z = 0; wp.position.z = r.pz;
-    }
+    // the grip goes back into the fist; the shaft is re-aimed the next time he turns
+    if (wp && u.mesh.userData.wpRestPos) wp.position.copy(u.mesh.userData.wpRestPos);
 }
 function stillWeapon(u) {
     resetSwing(u);
@@ -463,6 +471,7 @@ function applyStrikes() {
         }
         const dd = Math.hypot(s.u.mesh.position.x - cam.tx, s.u.mesh.position.z - cam.tz);
         if (dd < 26) snd.play('clash', snd.falloff(dd) * 0.5, 0.95 + Math.random() * 0.1);
+        clashBegin();   // the first blow struck is the clash: the drums get out of the way here
     }
     // then every death, including two men who killed each other in the same frame
     for (const s of batch) {
@@ -505,7 +514,17 @@ function applyStrikes() {
 }
 
 function step(dt) {
-    if (over) return;
+    // the fallen keep falling after the battle is decided: a man left standing upright on the
+    // victory screen is a defect anyone can see, and it is where a spear seems to hang in the air
+    if (over) {
+        for (const u of units) {
+            if (!u.dead || u.fall >= 1) continue;
+            u.fall = Math.min(1, u.fall + dt * 3.2);
+            u.mesh.rotation.x = -Math.PI * 0.5 * u.fall;
+            u.mesh.position.y = groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.02 - 0.05 * u.fall;
+        }
+        return;
+    }
     const _deadBefore = units.filter(u => u.dead).length;
     const _dmgBefore = combat.damageEvents || 0;
     elapsed += dt;
@@ -545,7 +564,9 @@ function step(dt) {
         tmp.set(t.px - u.px, t.py - u.py, t.pz - u.pz);
         const d = tmp.length();
         tmp.y = 0; tmp.normalize();
-        const hold = (u.bow && meleeLeft[u.side] > 0) ? ARCH : u.reach;
+        // an archer keeps to bowshot while he still has shafts in the quiver and his side has men
+        // in the line. An empty quiver sends him in with everyone else
+        const hold = (u.bow && meleeLeft[u.side] > 0 && (u.shots || 0) < QUIVER) ? ARCH : u.reach;
         if (d > hold + 0.05) {
             const stepLen = u.speed * dt;
             const px = u.mesh.position.x, pz = u.mesh.position.z;
@@ -613,26 +634,36 @@ function step(dt) {
             u.swing = Math.min(1, u.swing + dt / (u.style === 'thrust' ? 0.38 : 0.30));
             const ka = Math.min(1, Math.sin(u.swing * Math.PI) * 1.35);
             const rest = u.mesh.userData.armRest || 0;
-            arm.rotation.x = rest + (u.style === 'thrust' ? -0.85 : -0.95) * ka;
-            arm.rotation.z = (u.style === 'thrust' ? 0.26 : -0.18) * ka;
-            arm.rotation.y = (u.style === 'thrust' ? -0.22 : 0) * ka;
+            if (u.style === 'thrust') {
+                // a spear is thrust, not swung: the arm only lifts a little and the weapon runs
+                // forward along its own shaft, so the point goes at the man instead of sweeping
+                // up into the air with the arm. The fist slides along the shaft it still holds.
+                arm.rotation.x = rest - 0.20 * ka;
+                arm.rotation.z = 0.10 * ka;
+                if (wp) { wp.position.copy(u.mesh.userData.wpRestPos); wp.translateY(0.46 * ka); }
+            } else {
+                arm.rotation.x = rest - 0.95 * ka;
+                arm.rotation.z = -0.18 * ka;
+            }
             collectStrike(u);
-            if (u.swing >= 1) { u.swing = 0; arm.rotation.x = rest; arm.rotation.z = 0; }
+            if (u.swing >= 1) {
+                u.swing = 0; arm.rotation.x = rest; arm.rotation.z = 0;
+                if (wp) wp.position.copy(u.mesh.userData.wpRestPos);
+            }
         } else if (wp && u.swing > 0) {
             u.swing = Math.min(1, u.swing + dt / 0.30);
             const kk = Math.sin(u.swing * Math.PI);
-            const r = u.mesh.userData.wpRest;
             if (u.style === 'thrust') {
-                wp.rotation.x = r.rx - 1.50 * kk;
-                wp.position.z = r.pz + 0.34 * kk;
+                // a mounted lancer has no arm group: the lance runs forward along its shaft
+                wp.position.copy(u.mesh.userData.wpRestPos);
+                wp.translateY(0.42 * kk);
             } else {
-                wp.rotation.x = r.rx - 0.85 * kk;
-                wp.rotation.z = -0.10 * kk;
+                wp.rotation.x -= 0.85 * kk;
             }
             collectStrike(u);
             if (u.swing >= 1) {
                 u.swing = 0;
-                wp.rotation.x = r.rx; wp.rotation.z = 0; wp.position.z = r.pz;
+                wp.position.copy(u.mesh.userData.wpRestPos);
             }
         }
     }
@@ -682,7 +713,13 @@ function step(dt) {
             tg.hp -= ar.dmg;
             combat.damageEvents = (combat.damageEvents || 0) + 1;
             combat.hits++;
-            if (tg.hp <= 0) { tg.dead = true; combat.kills++; if (tg.swing > 0) { combat.diedMidSwing++; combat.diedSwingMax = Math.max(combat.diedSwingMax, +tg.swing.toFixed(2)); stillWeapon(tg); } }
+            if (tg.hp <= 0) {
+                // a man shot down lets go of his spear exactly like a man cut down: every death
+                // goes through stillWeapon, or the weapon is left standing where he was
+                tg.dead = true; combat.kills++;
+                if (tg.swing > 0) { combat.diedMidSwing++; combat.diedSwingMax = Math.max(combat.diedSwingMax, +tg.swing.toFixed(2)); }
+                stillWeapon(tg);
+            }
             if (ARROW_DELAY) tg.arrowDelay = Math.max(tg.arrowDelay || 0, ARROW_DELAY);
             if (INTERRUPT && tg.swing > 0 && tg.swing < COMMIT) {
                 resetSwing(tg); tg.pending = null; tg.cool = Math.max(tg.cool, 0.25);
@@ -720,7 +757,7 @@ function step(dt) {
     }
     hud.innerHTML = counts();
     const a = alive('ayyubid'), c = alive('crusader');
-    if ((a === 0 || c === 0) || (elapsed > 90 && !over)) {
+    if ((a === 0 || c === 0) || (elapsed > 240 && !over)) {
         if (a > 0 && c > 0) {
             // still both standing at the limit: the side with more strength left takes it
             const str = s => units.reduce((n, u) => n + (u.dead || u.side !== s ? 0 : u.hp), 0);
@@ -1044,13 +1081,15 @@ window.__battle = {
         const arm = u.mesh.userData.arm, wp = u.mesh.userData.wp, rest = u.mesh.userData.armRest || 0;
         const ka = Math.min(1, Math.sin(k * Math.PI) * 1.35);
         if (arm) {
-            arm.rotation.x = rest + (u.style === 'thrust' ? -0.85 : -0.95) * ka;
-            arm.rotation.z = (u.style === 'thrust' ? 0.26 : -0.18) * ka;
-            arm.rotation.y = (u.style === 'thrust' ? -0.22 : 0) * ka;
+            if (u.style === 'thrust') {
+                arm.rotation.x = rest - 0.20 * ka; arm.rotation.z = 0.10 * ka;
+                if (wp) { wp.position.copy(u.mesh.userData.wpRestPos); wp.translateY(0.46 * ka); }
+            } else {
+                arm.rotation.x = rest - 0.95 * ka; arm.rotation.z = -0.18 * ka;
+            }
         } else if (wp) {
-            const r = u.mesh.userData.wpRest;
-            if (u.style === 'thrust') { wp.rotation.x = r.rx - 1.50 * ka; wp.position.z = r.pz + 0.34 * ka; }
-            else { wp.rotation.x = r.rx - 0.85 * ka; wp.rotation.z = -0.10 * ka; }
+            if (u.style === 'thrust') { wp.position.copy(u.mesh.userData.wpRestPos); wp.translateY(0.42 * ka); }
+            else { wp.rotation.x -= 0.85 * ka; }
         }
         return u.kind + ' ' + u.style + ' k=' + k + ' ka=' + ka.toFixed(2) + ' armx=' + (arm ? arm.rotation.x.toFixed(2) : 'none');
     },
@@ -1102,6 +1141,15 @@ window.__battle = {
         return { x: Math.round((v.x * 0.5 + 0.5) * canvas.clientWidth), y: Math.round((-v.y * 0.5 + 0.5) * canvas.clientHeight) };
     },
     camState: () => ({ dist: +cam.dist.toFixed(2), manual: !!cam.manual, tx: +cam.tx.toFixed(2), tz: +cam.tz.toFixed(2), yaw: +cam.yaw.toFixed(2), pitch: +cam.pitch.toFixed(2) }),
+    // what the drum bed is doing right now, for a check that can be stated as a number
+    bedState: () => ({
+        clashBegun,
+        level: window.__sound ? window.__sound.bedLevel() : null,
+        t: window.__sound ? +window.__sound.ctx.currentTime.toFixed(2) : null,
+        elapsed: +elapsed.toFixed(2)
+    }),
+    // where the fallen are, so a check can point a camera at a body and its dropped weapon
+    deadAt: () => units.filter(u => u.dead).map(u => [u.kind, +u.mesh.position.x.toFixed(2), +u.mesh.position.z.toFixed(2)]),
     spearSize: () => {
         const out = [];
         for (const u of units) {
@@ -1122,8 +1170,7 @@ window.__battle = {
             if (!wp) continue;
             u.mesh.updateMatrixWorld(true);
             wp.getWorldPosition(g);
-            const len = u.style === 'thrust' ? 1.5 : 0.75;
-            v.set(0, len, 0);
+            v.set(0, u.mesh.userData.tip || 0.75, 0);
             wp.localToWorld(v);
             const dx = v.x - g.x, dz = v.z - g.z;
             const m = Math.hypot(dx, dz) || 1;

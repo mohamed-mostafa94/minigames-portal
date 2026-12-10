@@ -874,16 +874,23 @@ function horse({ coat = M.horse, mane = M.horseDark, saddle = M.leather, cloth =
 }
 
 // ---------------------------------------------------------------- weapons
-// real proportion, not eyeballed: a one-handed line spear is about 2.2 m overall with a shaft
-// near 3 cm across. len is the overall length, the butt sits 0.30 m behind the pivot so a length
-// of shaft shows behind the fist, and the head adds 0.22 m on top.
+// A spear's origin is the point where the fist closes on the shaft, not the butt. Every other
+// part is measured from the hand: `grip` metres of shaft run behind the fist and the rest, head
+// included, runs in front of it. Because the shaft passes through the origin, the hand is on the
+// weapon by construction and no offset has to be chased when the arm moves. A line spear for a
+// man on foot is 2.0 m: the point stands a head above the ground, not a lance's length over him.
 export const SPEAR_SHAFT_R = 0.0155;
-export function spear(len = 2.2) {
+export function spear(len = 2.0, grip = 0.62) {
     const g = new THREE.Group();
-    const shaftTop = len - 0.22 - 0.30;
-    g.add(part(G.cyl, M.wood, { scl: [SPEAR_SHAFT_R, shaftTop + 0.30, SPEAR_SHAFT_R], pos: [0, (shaftTop - 0.30) / 2, 0] }));
-    g.add(part(G.cone, M.steel, { scl: [0.032, 0.22, 0.032], pos: [0, shaftTop + 0.11, 0] }));
-    g.add(part(new THREE.TorusGeometry(0.026, 0.008, 5, 10), M.gold, { pos: [0, shaftTop - 0.03, 0], rot: [Math.PI / 2, 0, 0] }));
+    const head = 0.20;                       // socket to point
+    const front = len - grip - head;         // shaft ahead of the fist
+    g.add(part(G.cyl, M.wood, { scl: [SPEAR_SHAFT_R, front + grip, SPEAR_SHAFT_R], pos: [0, (front - grip) / 2, 0] }));
+    g.add(part(G.cone, M.steel, { scl: [0.030, head, 0.030], pos: [0, front + head / 2, 0] }));
+    g.add(part(new THREE.TorusGeometry(0.024, 0.008, 5, 10), M.gold, { pos: [0, front - 0.02, 0], rot: [Math.PI / 2, 0, 0] }));
+    // a steel shoe on the butt, so the back end reads as a finished spear and not a cut stick
+    g.add(part(G.cone, M.steel, { scl: [0.021, 0.07, 0.021], pos: [0, -grip + 0.035, 0], rot: [Math.PI, 0, 0] }));
+    g.userData.tip = len - grip;             // metres of point ahead of the fist
+    g.userData.butt = -grip;                 // metres of shaft behind it
     return g;
 }
 export function sword(len = 0.95) {
@@ -956,20 +963,19 @@ function contactShadow(radius = 0.6, strength = 0.55) {
 // where the right hand actually is inside the arm group: the weapon pivot belongs here, or the
 // shaft floats beside the fist instead of through it
 const HAND_R = [0.01, -0.44, 0.29];
-function rig(g, weapon, hand, style, arm = null, shoulder = [0, 0, 0]) {
+// The weapon hangs off the hand: a pivot group sits exactly where the fist closes, and the
+// weapon is dropped into it with no offset, because the weapon's own origin is its grip. The
+// shaft therefore runs through the fist at every arm pose, and the point travels with the arm.
+function rig(g, weapon, hand, style, arm = null) {
     const p = new THREE.Group();
     p.position.set(hand[0], hand[1], hand[2]);
-    const ox = shoulder[0] + hand[0], oy = shoulder[1] + hand[1], oz = shoulder[2] + hand[2];
-    weapon.position.x -= ox; weapon.position.y -= oy; weapon.position.z -= oz;
-    // grip below the middle of a spear, so the point reaches and the butt sits behind the hand
-    // grip well up the shaft: the forward hand sits about 0.85 m from the butt, so a length of
-    // shaft shows behind the fist and the weapon reads as a spear rather than a lance under the arm
-    if (style === 'thrust') { weapon.position.y -= 0.35; weapon.rotation.y -= 0.22; p.rotation.x = 1.571; }
     p.add(weapon);
     if (arm) { arm.add(p); g.userData.arm = arm; } else g.add(p);
     g.userData.wp = p;
-    g.userData.wpRest = { pz: p.position.z, rx: p.rotation.x };
+    g.userData.wpRestPos = p.position.clone();
     g.userData.style = style;
+    g.userData.tip = weapon.userData.tip || 0.75;
+    g.userData.butt = weapon.userData.butt || -0.15;
 }
 
 export function buildUnit(kind, v = 0) {
@@ -980,7 +986,7 @@ export function buildUnit(kind, v = 0) {
         const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 3, seed: v });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sp = spear(2.2); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1; rig(g, sp, HAND_R, 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
+        rig(g, spear(2.0), HAND_R, 'thrust', b.userData.arms.R);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
         const sh = roundShield(); sh.position.set(-0.3, 1.06, 0.24); sh.rotation.y = 0.35; g.add(sh);
@@ -993,15 +999,14 @@ export function buildUnit(kind, v = 0) {
         g.userData.legs = b.userData.legs;
         g.add(b);
         const sh = kiteShield(); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86); g.add(sh);
-        const sw = sword(0.95); sw.position.set(0.28, 1.05, 0.22); sw.rotation.set(-0.5, 0, -0.35); rig(g, sw, HAND_R, 'chop', b.userData.arms.R, [0.2, 1.41, 0]);
+        rig(g, sword(0.95), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'ayyubid-swordsman') {
         const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 1, seed: v + 7 });
         g.userData.legs = b.userData.legs;
         g.add(b);
         const sh = roundShield(); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; g.add(sh);
-        const sw = sword(0.98); sw.position.set(0.28, 1.05, 0.22); sw.rotation.set(-0.5, 0, -0.35);
-        rig(g, sw, HAND_R, 'chop', b.userData.arms.R, [0.2, 1.41, 0]);
+        rig(g, sword(0.98), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'crusader-spearman') {
         const b = body({
@@ -1010,8 +1015,7 @@ export function buildUnit(kind, v = 0) {
         });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sp = spear(2.2); sp.position.set(0.24, 1.5, 0.28); sp.rotation.z = -0.1;
-        rig(g, sp, HAND_R, 'thrust', b.userData.arms.R, [0.2, 1.41, 0]);
+        rig(g, spear(2.0), HAND_R, 'thrust', b.userData.arms.R);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
         const sh = kiteShield(); sh.position.set(-0.31, 1.08, 0.18); sh.rotation.y = 0.22; sh.scale.setScalar(0.8); g.add(sh);
@@ -1043,7 +1047,8 @@ export function buildUnit(kind, v = 0) {
         const h = horse({ coat: M.horseDark, mane: M.horseDark, cloth: M.red }); g.userData.hlegs = h.userData.hlegs; g.add(h);
         const b = body({ side: 'crusader', coat: M.mail, seated: true, tone: (v + 2) % 4, helm: 'nasal', seed: v + 1 });
         b.position.set(0, 0.62, 0.02); g.add(b);
-        const sp = spear(2.45); sp.position.set(0.36, 1.78, 0.52); sp.rotation.set(0.35, 0, -0.12); rig(g, sp, [0.40, 1.58, 0.34], 'thrust');
+        // the lance is gripped in the rider's forward hand, which sits at the reins in his lap
+        rig(g, spear(2.45, 0.85), [0.2, 1.67, 0.39], 'thrust');
         const sh = kiteShield(); sh.position.set(-0.37, 1.5, 0.3); sh.rotation.y = 0.28; sh.scale.setScalar(0.86); g.add(sh);
     }
     return g;
