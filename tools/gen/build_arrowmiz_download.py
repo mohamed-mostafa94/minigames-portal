@@ -156,10 +156,12 @@ def build(lang):
         # older <header class="hdr"> shell.
         i0 = gh0.find('<div class="b2-gbar">')
         if i0 != -1:
-            j0 = gh0.find("</form>", i0)
-            k0 = gh0.find("</span>", gh0.find('class="b2-lgs', j0))
-            if j0 != -1 and k0 != -1:
-                chrome = gh0[i0:k0 + 7]
+            # the top bar runs from the hamburger's div to the start of the page content; take
+            # the whole run rather than guessing at its closing tag, which cut inside the bar
+            ends = [gh0.find(k, i0) for k in ('<nav class="crumbs"', '<div class="b2-gcard"', '<main')]
+            ends = [e for e in ends if e != -1]
+            if ends:
+                chrome = gh0[i0:min(ends)]
                 # the language links in that bar stay on this page type
                 def _lg(am):
                     tag = am.group(0)
