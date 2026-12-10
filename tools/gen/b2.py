@@ -208,7 +208,7 @@ a{color:inherit;text-decoration:none}
 .b2-chips::-webkit-scrollbar{display:none}
 .b2-ch{flex:0 0 auto;height:28px;display:flex;align-items:center;gap:6px;padding:0 7px;border:1px solid var(--line);
  border-radius:4px;font-size:11.5px;font-weight:600;color:var(--mut);background:var(--sf);white-space:nowrap}
-.b2-ch b{font-variant-numeric:tabular-nums;font-weight:700;color:#5E646E}
+.b2-ch b{font-variant-numeric:tabular-nums;font-weight:700;color:inherit;opacity:.9}
 .b2-ch.on{background:var(--acc);border-color:var(--acc);color:var(--bg)}
 .b2-ch.on b{color:#3F5210}
 .b2-lead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:11px 12px 7px}
