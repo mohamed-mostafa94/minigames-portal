@@ -1,11 +1,11 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-d';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-d';
-import { citadelScene } from './citadel.js?v=b10dec-d';
-import { createSound } from './sound.js?v=b10dec-d';
+import * as THREE from './three.module.js?v=b10dec-e';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-e';
+import { citadelScene } from './citadel.js?v=b10dec-e';
+import { createSound } from './sound.js?v=b10dec-e';
 
-const BUILD = 'b10dec-d';
+const BUILD = 'b10dec-e';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -280,6 +280,12 @@ function build() {
     droppedWeapons.length = 0;
     arrows.length = 0; stuck.length = 0;
     units.length = 0; over = null; elapsed = 0; banner.className = '';
+    // a new battle starts on the framed shot. This is the only thing that re-centres the camera:
+    // never a timer, never the render loop, never the end of a drag
+    cam.manual = false; cam.freeze = false;
+    cam.yaw = 0; cam.pitch = innerWidth < innerHeight ? 0.50 : 0.56;
+    cam.yawS = cam.yaw; cam.pitchS = cam.pitch;
+    cam.dist = innerWidth < innerHeight ? 12 : 13;
     combat.byKind = {}; combat.shotsByKind = {}; combat.melee = { ayyubid: 0, crusader: 0 }; combat.diedMidSwing = 0; combat.diedSwingMax = 0;
     combat.interrupted = 0; combat.interruptedBy = {}; combat.rankStrikes = 0; combat.swingStarts = {}; combat.arrowBroken = 0;
     // the player commands the Ayyubid line: it stands nearest the camera and the Crusaders are the
@@ -927,11 +933,14 @@ function step(dt) {
 // wide by default so the player sees the whole field and the citadel; the same orbit is the
 // zoom-in, and the pinch range is untouched so he can still get right in on a face
 const cam = { yaw: 0, pitch: innerWidth < innerHeight ? 0.50 : 0.56, dist: innerWidth < innerHeight ? 12 : 13, tx: 0, ty: 1.5, tz: 0 };
+// how far the view turns per pixel of finger. A full swipe across a phone turns about a half
+// turn, which is the range that feels like the field is in his hand rather than on a lever
+const DRAG_YAW = 0.008, DRAG_PITCH = 0.006;
 let pinch0 = 0, dragId = null, lx = 0, ly = 0;
 const canvas = renderer.domElement;
 
 canvas.addEventListener('pointerdown', e => {
-    canvas.setPointerCapture(e.pointerId);
+    try { canvas.setPointerCapture(e.pointerId); } catch {}
     if (dragId === null) { dragId = e.pointerId; lx = e.clientX; ly = e.clientY; }
     else pinch0 = 0;
     pointers.set(e.pointerId, [e.clientX, e.clientY]);
@@ -950,16 +959,14 @@ canvas.addEventListener('pointermove', e => {
     if (e.pointerId !== dragId) return;
     const dx = e.clientX - lx, dy = e.clientY - ly;
     lx = e.clientX; ly = e.clientY;
-    if (cam.manual) {
-        // close in and the drag aims: the ground follows the finger
-        const k = cam.dist * 2 * Math.tan(camera.fov * Math.PI / 360) / canvas.clientHeight;
-        cam.tx -= (dx * Math.cos(cam.yaw) - dy * Math.sin(cam.yaw) / Math.max(0.25, Math.cos(cam.pitch))) * k;
-        cam.tz -= (-dx * Math.sin(cam.yaw) - dy * Math.cos(cam.yaw) / Math.max(0.25, Math.cos(cam.pitch))) * k;
-        cam.freeze = false;
-        return;
-    }
-    cam.yaw -= dx * 0.006;
-    cam.pitch = Math.max(0.18, Math.min(1.15, cam.pitch + dy * 0.004));
+    // One finger turns the camera, and nothing turns it back. Taking the camera by hand ends the
+    // automatic framing for the rest of the battle: before this, every frame pulled the aim back
+    // to the middle of the field, which is what made a drag read as "it goes right, then comes
+    // back on its own". The finger is the only thing that moves the view now.
+    cam.manual = true;
+    cam.freeze = false;
+    cam.yaw -= dx * DRAG_YAW;
+    cam.pitch = Math.max(0.18, Math.min(1.15, cam.pitch + dy * DRAG_PITCH));
 });
 function up(e) {
     pointers.delete(e.pointerId);
@@ -1074,12 +1081,19 @@ function placeCamera(dt) {
         }
         cam.zoom = 1;
     }
-    const cy = Math.cos(cam.pitch), sy = Math.sin(cam.pitch);
+    // light damping on the angle that is actually drawn: it takes the jitter out of a slow,
+    // uneven finger without ever pulling the camera toward a default. It follows the target the
+    // drag sets and stops where the drag stops.
+    if (cam.yawS === undefined) { cam.yawS = cam.yaw; cam.pitchS = cam.pitch; }
+    const ks = Math.min(1, Math.max(0, dt) * 22);
+    cam.yawS += (cam.yaw - cam.yawS) * ks;
+    cam.pitchS += (cam.pitch - cam.pitchS) * ks;
+    const cy = Math.cos(cam.pitchS), sy = Math.sin(cam.pitchS);
     const d = cam.dist * (cam.zoom || 1);
     camera.position.set(
-        cam.tx + Math.sin(cam.yaw) * cy * d,
+        cam.tx + Math.sin(cam.yawS) * cy * d,
         cam.ty + sy * d,
-        cam.tz + Math.cos(cam.yaw) * cy * d
+        cam.tz + Math.cos(cam.yawS) * cy * d
     );
     camera.lookAt(cam.tx, cam.ty, cam.tz);
 }
@@ -1143,7 +1157,7 @@ window.__battle = {
         return { n: units.length, by, stones: units.filter(u => u.stone).length };
     },
     step: n => { for (let i = 0; i < n; i++) step(0.033); return window.__battle.counts(); },
-    cam: (yaw, pitch, dist) => { cam.yaw = yaw; cam.pitch = pitch; cam.dist = dist; placeCamera(1); },
+    cam: (yaw, pitch, dist) => { cam.yaw = yaw; cam.pitch = pitch; cam.yawS = yaw; cam.pitchS = pitch; cam.dist = dist; placeCamera(1); },
     rebuild: () => build(),
     speed: (v) => (v === undefined ? speedMul : setSpeed(v)),
     pad: (v) => { if (v !== undefined) REACH_PAD = v; return REACH_PAD; },
@@ -1310,7 +1324,7 @@ window.__battle = {
         v.project(camera);
         return { x: Math.round((v.x * 0.5 + 0.5) * canvas.clientWidth), y: Math.round((-v.y * 0.5 + 0.5) * canvas.clientHeight) };
     },
-    camState: () => ({ dist: +cam.dist.toFixed(2), manual: !!cam.manual, tx: +cam.tx.toFixed(2), tz: +cam.tz.toFixed(2), yaw: +cam.yaw.toFixed(2), pitch: +cam.pitch.toFixed(2) }),
+    camState: () => ({ dist: +cam.dist.toFixed(2), manual: !!cam.manual, tx: +cam.tx.toFixed(2), tz: +cam.tz.toFixed(2), yaw: +cam.yaw.toFixed(3), yawS: +(cam.yawS ?? cam.yaw).toFixed(3), pitch: +cam.pitch.toFixed(3), pitchS: +(cam.pitchS ?? cam.pitch).toFixed(3) }),
     // what the drum bed is doing right now, for a check that can be stated as a number
     bedState: () => ({
         clashBegun,

@@ -46,7 +46,7 @@
 <div id="banner"></div>
 <div id="hint">drag to turn · pinch to zoom · tap to restart</div>
 <script>
-window.__PAGE_BUILD = "b10dec-d";
+window.__PAGE_BUILD = "b10dec-e";
 </script>
 <script>
 // If the page cannot start, say so on the page instead of sitting on "loading" with no reason.
@@ -73,6 +73,21 @@ window.__PAGE_BUILD = "b10dec-d";
   }, 8000);
 })();
 </script>
-<script type="module" src="./battle-app.js?v=c972489e05"></script>
+<script type="module" src="./battle-app.js?v=b10dec-e"></script>
+<script>
+/* ?fps=1 shows a frame-time readout: the only way to get a real number off a phone. */
+(function(){ if(!/[?&]fps=1/.test(location.search)) return;
+  var d=document.createElement('div');
+  d.id='fpsHud';
+  d.style.cssText='position:fixed;left:8px;bottom:8px;z-index:9999;font:12px/1.25 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;background:rgba(0,0,0,.55);padding:4px 7px;border-radius:6px;pointer-events:none';
+  d.textContent='fps ...';
+  document.body.appendChild(d);
+  var last=performance.now(), n=0;
+  function tick(now){ n++; var dt=now-last;
+    if(dt>=500){ d.textContent='fps '+Math.round(n*1000/dt)+' \u00b7 '+Math.round(dt/n*10)/10+' ms'; n=0; last=now; }
+    requestAnimationFrame(tick); }
+  requestAnimationFrame(tick);
+})();
+</script>
 </body>
 </html>
