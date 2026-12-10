@@ -1510,9 +1510,9 @@ def lang_menu(hdr):
     if not m:
         return hdr
     links = m.group(1).replace('>\u0639<', '>\u0639\u0631\u0628\u064a<')
-    btn = ('<button class="b2-lgb" id="langBtn" type="button" aria-label="Language" '
-           'aria-expanded="false" aria-controls="langMenu">%s</button>' % GLOBE_SVG)
-    menu = '<div class="b2-lmenu" id="langMenu" hidden>%s</div>' % links
+    btn = ('<details class="b2-lang"><summary class="b2-lgb" aria-label="Language">%s</summary>'
+           % GLOBE_SVG)
+    menu = '<div class="b2-lmenu">%s</div></details>' % links
     return hdr[:m.start()] + btn + menu + hdr[m.end():]
 
 
@@ -1590,27 +1590,21 @@ def build_game(lang, g):
                '.b2-art h2{font-size:15px;line-height:1.3;margin:18px 0 6px;color:var(--txt)}'
                '.b2-art p{margin:0 0 10px}.b2-art ul,.b2-art ol{margin:0 0 10px;padding-inline-start:20px}'
                '@media(min-width:760px){.b2-art{padding:0 24px}}</style>')
-    out.append('<style>.b2-hd{position:relative;gap:8px}'
+    out.append('<style>.b2-hd{gap:8px}'
                '.b2-hd .mnu-btn{flex:0 0 auto;width:30px;min-width:30px;padding:0}'
                '.b2-hd .b2-bm{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}'
-               '.b2-lgb{flex:0 0 auto;width:30px;height:30px;display:grid;place-items:center;'
-               'background:none;border:1px solid var(--line);border-radius:4px;color:var(--mut);cursor:pointer;padding:0}'
-               '.b2-lgb:hover,.b2-lgb[aria-expanded="true"]{color:var(--txt);border-color:var(--acc)}'
-               '.b2-lmenu{position:absolute;top:46px;inset-inline-start:8px;z-index:40;min-width:132px;'
+               '.b2-lang{position:relative;flex:0 0 auto}'
+               '.b2-lang>summary{list-style:none;width:30px;height:30px;display:grid;place-items:center;'
+               'border:1px solid var(--line);border-radius:4px;color:var(--mut);cursor:pointer}'
+               '.b2-lang>summary::-webkit-details-marker{display:none}'
+               '.b2-lang[open]>summary{color:var(--txt);border-color:var(--acc)}'
+               '.b2-lmenu{position:absolute;top:38px;inset-inline-start:0;z-index:40;min-width:132px;'
                'background:var(--card);border:1px solid var(--line);border-radius:10px;padding:5px;'
                'display:flex;flex-direction:column;gap:2px;box-shadow:0 10px 26px rgba(0,0,0,.22)}'
-               '.b2-lmenu[hidden]{display:none}'
                '.b2-lmenu a{padding:7px 12px;border-radius:7px;font-size:13px;color:var(--txt);text-decoration:none}'
                '.b2-lmenu a:hover{background:var(--sf)}.b2-lmenu a.on{background:var(--sf);font-weight:700}'
                '@media (max-width:430px){.b2-hd{gap:6px;padding:0 8px}'
                '.b2-hd .b2-bm{font-size:12px;letter-spacing:.04em}}</style>')
-    out.append('<script>(function(){var b=document.getElementById("langBtn"),m=document.getElementById("langMenu");'
-               'if(!b||!m)return;b.addEventListener("click",function(e){e.stopPropagation();'
-               'var o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false")});'
-               'document.addEventListener("click",function(){if(!m.hidden){m.hidden=true;'
-               'b.setAttribute("aria-expanded","false")}});'
-               'document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden){'
-               'm.hidden=true;b.setAttribute("aria-expanded","false")}})})();</script>')
     # the card is sized from the shape the frame actually paints, which is the embed's ratio
     # --garp (width/height). It was --gposr, the poster's ratio, so on a page whose poster was
     # captured in another shape the card held the frame to that shape and the aspect-ratio rule
@@ -1637,8 +1631,6 @@ def build_game(lang, g):
                 style = ' data-name="%s"' % name.group(1)
     out.append('<div class="%s"%s>%s</div>' % (cls, style, stage))
     _art = page_article(s)
-    if _art:
-        out.append('<section class="b2-art">%s</section>' % _art)
     _info = GAME_INFO.get(g["slug"])
     if _info:
         _td = 'padding:8px 12px;text-align:start;vertical-align:top;border-top:1px solid var(--line);color:var(--txt)'
@@ -1648,6 +1640,8 @@ def build_game(lang, g):
         _tbl += 'border-collapse:collapse;background:var(--card);border:1px solid var(--line);'
         _tbl += 'border-radius:12px;overflow:hidden;font-size:14px"><tbody>' + _rows + '</tbody></table>'
         out.append(_tbl)
+    if _art:
+        out.append('<section class="b2-art">%s</section>' % _art)
     out.append('<div class="b2-gh">%s<div class="b2-k">%s</div></div>' % (h1, LABEL[cat][lang]))
     if lede:
         out.append(lede.replace('class="lede"', 'class="b2-glede"'))
