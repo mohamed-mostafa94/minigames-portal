@@ -13,12 +13,12 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 COPY = ROOT / "tools/gen/own_copy"
 L = {"en": {"what": "What it is", "features": "Main features", "how": "How to play",
             "shots": "Screenshots", "faq": "Questions", "req": "Requirements",
-            "play": "Play now", "game": "Play Arrow Maze", "expand": "Expand", "full": "Fullscreen", "collapse": "Collapse"},
+            "play": "Play now", "game": "Play Arrow Maze 2026", "expand": "Expand", "full": "Fullscreen", "collapse": "Collapse"},
      "ar": {"what": "ما هي", "features": "الميزات", "how": "كيف تلعب", "shots": "صور من اللعبة",
             "faq": "الأسئلة الشائعة", "req": "المتطلبات", "play": "العب الآن", "game": "العب أرو ميز", "expand": "تكبير", "full": "ملء الشاشة", "collapse": "تصغير"},
      "fr": {"what": "Ce que c'est", "features": "Fonctionnalités", "how": "Comment jouer",
             "shots": "Captures", "faq": "Questions", "req": "Configuration requise",
-            "play": "Jouer maintenant", "game": "Jouer à Arrow Maze", "expand": "Agrandir", "full": "Plein écran", "collapse": "Réduire"}}
+            "play": "Jouer maintenant", "game": "Jouer à Arrow Maze 2026", "expand": "Agrandir", "full": "Plein écran", "collapse": "Réduire"}}
 
 CSS = """<style id="pp">
 .pp{max-width:900px;margin:0 auto;padding:20px 16px 40px}
