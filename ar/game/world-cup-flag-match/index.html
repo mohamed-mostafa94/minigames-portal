@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="594449274bc8">
-<meta name="deploy-commit" content="83750da48b8d">
+<meta name="build" content="5ca39d72adfc">
+<meta name="deploy-commit" content="2ce266aac098">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>World Cup Flag Match — لعبة مطابقة أعلام المونديال — مجاناً في متصفحك</title>
 <meta name="description" content="العب World Cup Flag Match عبر الإنترنت مجاناً وبدون تحميل. بادل الأعلام المتجاورة على اللوح لتصطفّ ثلاثة من البلد نفسه أو أكثر، وأزلها لتكسب نقاطاً.">
@@ -478,5 +478,5 @@ function close(){f.classList.remove("b2-sqopen");if(i)i.blur();}
 f.addEventListener("click",function(e){if(window.innerWidth>430)return;if(f.classList.contains("b2-sqopen")){if(e.target===i||e.target.tagName==="INPUT")return;e.preventDefault();if(!i.value.trim())return;}else{e.preventDefault();open();}});
 f.addEventListener("submit",function(e){if(window.innerWidth<=430&&!(i&&i.value.trim()))e.preventDefault();});
 if(i){i.addEventListener("keydown",function(e){if(e.key==="Escape")close();});i.addEventListener("blur",function(){if(!i.value.trim())close();});}
-})();</script></body>
+})();</script><style data-fx="playhint">.stage-bar .play-hint{display:none;margin:0;padding:0 2px;font-size:12.5px;line-height:1.35;color:var(--dim,#9aa3b2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:58vw}body.playing .stage-bar .play-hint{display:inline-block}</style><script data-fx="playhint">(function(){var b=document.querySelector(".stage-bar");var f=document.getElementById("gameFrame");if(!b||!f)return;var s=f.getAttribute("data-src")||"";if(s.indexOf("/play-ext/")<0)return;if(b.querySelector(".play-hint"))return;var el=document.createElement("span");el.className="play-hint";el.setAttribute("role","note");el.textContent="دوس OK, PLAY NOW جوه اللعبة";b.appendChild(el);var t=0;new MutationObserver(function(){if(document.body.classList.contains("playing")&&!t){t=setTimeout(function(){el.remove()},9000)}}).observe(document.body,{attributes:true,attributeFilter:["class"]});})();</script></body>
 </html>
