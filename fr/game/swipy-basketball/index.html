@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="b409c8199751">
-<meta name="deploy-commit" content="173672f7d27f">
+<meta name="build" content="ef216ba9c68b">
+<meta name="deploy-commit" content="3b4025b579aa">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Jouez à Swipy Basketball gratuitement en ligne</title>
 <meta name="description" content="Jouez à Swipy Basketball en ligne gratuitement, sans téléchargement. Balayez le ballon vers le panier.">
@@ -205,14 +205,14 @@ a{color:inherit;text-decoration:none}
 [dir=rtl] .bnav a{letter-spacing:0;font-size:11px}
 .bnav a.on{color:var(--acc)}
 .bnav a.on svg{stroke-width:2.5}
-@media(min-width:760px) and (max-height:420px) and (orientation:landscape){
+@media(min-width:760px) and (max-height:420px) and (orientation:landscape) and (pointer:fine){
  .b2-gcard.b2-gcard-cover{position:relative;width:min(calc(100% - 48px),560px);height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:26px 56px}
  .b2-gcard.b2-gcard-cover .stage{position:static;width:100%;height:auto;background:none;border:0;box-shadow:none}
  .b2-gcard.b2-gcard-cover .stage-frame{display:none!important}
  .b2-gcard.b2-gcard-cover .turn-cue,.b2-gcard.b2-gcard-cover .up-cue{background:none;border:0;padding:0;font-weight:400;font-size:15px;line-height:1.4;white-space:normal}
  .b2-gcard.b2-gcard-cover .stage-bar{position:absolute;inset-block-start:8px;inset-inline-end:8px;inset-inline-start:auto;inset-block-end:auto;background:none;width:auto}
  .b2-gcard.b2-gcard-cover::after{content:attr(data-name);font-size:14px;color:var(--mut)}
- .b2-gcard.b2-all .stage-frame{max-width:none!important;aspect-ratio:auto!important;height:calc(100dvh - 150px);width:calc((100dvh - 150px) * 1.7778)}
+ .b2-gcard.b2-all .stage-frame{max-width:none!important;aspect-ratio:var(--gar,1.7778)!important;height:calc(100dvh - 150px);width:calc((100dvh - 150px) * var(--gar,1.7778))}
 }
 @media(min-width:760px){
  .b2-hd{height:56px;padding:0 24px}.b2-bm{font-size:15px}
