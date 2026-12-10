@@ -238,6 +238,28 @@ def main():
             if locs[lang] not in have:
                 buckets["categories"].append((locs[lang], None, alts, None))
                 have.add(locs[lang])
+    # Tag pages are the authority on disk, exactly like categories: every /tag/ directory that
+    # exists is listed here in every language it exists in. This used to be a separate step that
+    # ran after make_sitemaps.py, which meant any rebuild that regenerated the sitemaps dropped
+    # the tag URLs; they are generated here, in the pass that writes the file.
+    tag_slugs = sorted(p.parent.name for p in (ROOT / "tag").glob("*/index.html"))
+    tag_urls = 0
+    for slug in tag_slugs:
+        locs = {"en": "%s/tag/%s/" % (BASE, slug), "ar": "%s/ar/tag/%s/" % (BASE, slug),
+                "fr": "%s/fr/tag/%s/" % (BASE, slug)}
+        alts = [("en", locs["en"]), ("ar", locs["ar"]), ("fr", locs["fr"]), ("x-default", locs["en"])]
+        for lang in ("en", "ar", "fr"):
+            rel = (("ar/tag/%s/index.html" % slug) if lang == "ar" else
+                   ("fr/tag/%s/index.html" % slug) if lang == "fr" else
+                   ("tag/%s/index.html" % slug))
+            if not (ROOT / rel).exists():
+                continue
+            if locs[lang] not in have:
+                buckets["pages"].append((locs[lang], DATES.get(rel), alts, None))
+                have.add(locs[lang])
+                tag_urls += 1
+    print("tags: %d live tag pages, %d URLs" % (len(tag_slugs), tag_urls))
+
     sm_cats = set()
     for loc, _l, _a, _p in buckets["categories"]:
         m = re.match(r"^(?:/(ar|fr))?/category/([a-z0-9-]+)/$", path_of(loc))
