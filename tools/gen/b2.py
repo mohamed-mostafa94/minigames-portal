@@ -1508,11 +1508,11 @@ def build_game(lang, g):
             ("Not listed by the publisher", "غير مذكور من الناشر", "Non précisé par l'éditeur")]
     if g["slug"] in CATEGORY_FIX:
         rows = [(a, (LABEL[g["cat"]][lang] if a.strip() in ("Category", "Catégorie", "الفئة") else b)) for a, b in rows]
-    facts = "".join('<div><b>%s</b><span>%s</span></div>' % (a, b) for a, b in rows)
     if not any(a.strip().lower() == 'publisher' for a, _ in rows):
         _pub = PUBLISHERS.get(g['slug'])
         if _pub:
             rows = rows + [('Publisher', _pub)]
+    facts = "".join('<div><b>%s</b><span>%s</span></div>' % (a, b) for a, b in rows)
     facts += '<div class="b2-fxpad" aria-hidden="true"></div>' * (-len(rows) % 3)
     cards = aside.split('<div class="info-card">')
     ctl_html = ""
