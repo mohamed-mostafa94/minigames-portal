@@ -274,7 +274,10 @@ if (!u || !/^https:\/\//.test(u)) {
   let refitReady = 0;
   window.addEventListener('resize', () => { clearTimeout(refitReady); refitReady = setTimeout(postReady, 450); });
   setTimeout(show, 12000); // some games never fire a clean load event
-  frame.src = decodeURIComponent(u);
+  var _s = decodeURIComponent(u);
+  // Our own builds read the page language: pass it in the URL as well as in html lang.
+  if (/\/from-box-games\//.test(_s) && !/[?&]lang=/.test(_s)) _s += (_s.indexOf("?") < 0 ? "?" : "&") + "lang=" + L;
+  frame.src = _s;
 // A provider player that has already painted its splash does not re-initialise when the box it lives in
 // changes shape: he rotates the phone on the splash, our box turns landscape, and the splash stays where
 // it was with its button out of reach. Until the game has had a chance to start, a rotation re-requests
@@ -290,7 +293,10 @@ window.addEventListener('orientationchange', function () {
     wasLandscape = now;
     if (rotReloads || Date.now() - loadedAt > 90000) return;
     rotReloads++;
-    frame.src = decodeURIComponent(u);
+    var _s = decodeURIComponent(u);
+  // Our own builds read the page language: pass it in the URL as well as in html lang.
+  if (/\/from-box-games\//.test(_s) && !/[?&]lang=/.test(_s)) _s += (_s.indexOf("?") < 0 ? "?" : "&") + "lang=" + L;
+  frame.src = _s;
   }, 320);
 });
 }
