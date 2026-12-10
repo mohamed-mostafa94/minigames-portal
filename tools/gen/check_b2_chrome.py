@@ -30,7 +30,7 @@ def pages():
 
 
 def main():
-    old_shell, no_bar, no_mark = [], [], []
+    old_shell, no_bar, no_mark, no_menu = [], [], [], []
     files = pages()
     for f in files:
         s = (ROOT / f).read_text(encoding="utf-8")
@@ -41,7 +41,11 @@ def main():
             no_bar.append(f)
         if has_bar and "mark.svg" not in s:
             no_mark.append(f)
-    bad = old_shell + no_bar + no_mark
+        # A drawer with no button to open it is a menu the visitor cannot reach. That shipped on
+        # Arrow Maze and its download page on 10 Dec, on every page type but those.
+        if 'id="navDrawer"' in s and 'id="menuBtn"' not in s:
+            no_menu.append(f)
+    bad = old_shell + no_bar + no_mark + no_menu
     if bad:
         print("check_b2_chrome: %d of %d pages are not carrying the chrome" % (len(bad), len(files)))
         for f in old_shell[:10]:
@@ -50,8 +54,10 @@ def main():
             print("  no b2 top bar:      %s" % f)
         for f in no_mark[:10]:
             print("  no mark.svg:        %s" % f)
+        for f in no_menu[:10]:
+            print("  drawer, no button:  %s" % f)
         sys.exit(1)
-    print("check_b2_chrome: %d pages, every one carries the b2 top bar and the mark" % len(files))
+    print("check_b2_chrome: %d pages, every one carries the b2 top bar, the mark and a way into its drawer" % len(files))
 
 
 if __name__ == "__main__":
