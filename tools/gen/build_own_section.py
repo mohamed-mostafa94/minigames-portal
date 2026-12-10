@@ -55,7 +55,7 @@ LIVE = set()
 # slug, store title (verbatim, per language), icon, cover, extra shots, kind, link, desc per language
 ITEMS = [
     dict(slug="arrowmiz", kind="web", icon="/assets/own/arrowmiz-icon.png",
-         cover="/assets/own/arrowmiz-shot.png", shots=["/assets/own/arrowmiz-shot.png"],
+         cover="/assets/own/arrowmiz-cover-3x4-v2.png", shots=["/assets/own/arrowmiz-shot.png"],
          name={"en": "Arrow Maze 2026", "ar": "أروميز 2026", "fr": "Labyrinthe des flèches 2026"},
          link="/from-box-games/arrowmiz/",
          desc={"en": "An arrow puzzle: read the board, pick the line, and let the arrow open the way. Plays in the browser, no download.",

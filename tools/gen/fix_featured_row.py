@@ -22,7 +22,7 @@ ORDER = ["alnaji", "arrowmiz", "counter-vs-terrorist-strike", "protect-my-dog"]
 CARD = {
     # The generated tile for alnaji is a grey placeholder (tiles.json has no real art for it),
     # so the card uses the app icon itself, which is the game's own art.
-    "alnaji": ("/game/alnaji/", "/assets/icons/alnaji-480.v2.webp"),
+    "alnaji": ("/game/alnaji/", "/assets/icons/alnaji-480.v3.webp"),
     "arrowmiz": ("/from-box-games/arrowmiz/", "/assets/icons/arrowmiz-480.v3.webp"),
     "counter-vs-terrorist-strike": ("/game/counter-vs-terrorist-strike/",
                                     "/assets/icons/counter-vs-terrorist-strike-480.v2.webp"),
