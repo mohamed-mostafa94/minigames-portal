@@ -1,11 +1,11 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-k';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-k';
-import { citadelScene } from './citadel.js?v=b10dec-k';
-import { createSound } from './sound.js?v=b10dec-k';
+import * as THREE from './three.module.js?v=b10dec-l';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-l';
+import { citadelScene } from './citadel.js?v=b10dec-l';
+import { createSound } from './sound.js?v=b10dec-l';
 
-const BUILD = 'b10dec-k';
+const BUILD = 'b10dec-l';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -672,6 +672,123 @@ function shoot(u, t) {
                   dmg: u.dmg, target: t });
 }
 
+// ---- how a blow is shaped ---------------------------------------------------------
+// A swing that leaves rest and comes back on the same sine reads as a wave: the blade is never
+// further back than it is forward, the body never turns, and two men at the meeting point look
+// like figures sliding into each other. A blow has three beats. He loads it back and up, he
+// drives it down through the other man, and his weight carries him past it before he recovers.
+// The body turns with the arm and the step comes with the turn, so the blow has something
+// behind it instead of an arm waving on a stationary trunk.
+const SWING_WIND = 0.34;    // phase where the weapon is furthest back
+const SWING_HIT = 0.62;     // phase where the blade is on the man
+const CONTACT_AT = 0.56;    // the blow is collected here, coming down onto him
+const FLINCH_TIME = 0.30;   // how long a struck man rocks back from it
+
+function swingCurve(p) {
+    // w: how far into the wind-up, s: how far into the strike and its follow-through
+    if (p < SWING_WIND) { const k = p / SWING_WIND; return { w: 1 - (1 - k) * (1 - k), s: 0 }; }
+    if (p < SWING_HIT) { const k = (p - SWING_WIND) / (SWING_HIT - SWING_WIND); return { w: 1 - k, s: k * k }; }
+    // the blade stops on him for a beat before he recovers it: that hold is what the eye reads as
+    // the blow having weight behind it, and it is the difference between a hit and a pass
+    const k = (p - SWING_HIT) / (1 - SWING_HIT);
+    if (k < 0.14) return { w: 0, s: 1 };
+    const q = (k - 0.14) / 0.86;
+    return { w: 0, s: 1 - q * q };
+}
+
+// one pose for the arm, the weapon and the body from one phase, so the blade, the shoulders and
+// the step cannot drift apart
+function swingPose(u, p) {
+    const arm = u.mesh.userData.arm, wp = u.mesh.userData.wp, rest = u.mesh.userData.armRest || 0;
+    const thrust = u.style === 'thrust';
+    const { w, s } = swingCurve(p);
+    if (arm) {
+        if (thrust) {
+            // the arm barely moves: the point goes where the shaft runs, and the shaft is aimed
+            // at the man. Drawing the arm back and dipping it in only steadies the butt of it
+            arm.rotation.x = rest + 0.10 * w - 0.06 * s;
+            arm.rotation.z = 0.05 * w - 0.04 * s;
+        } else {
+            // the arm lifts and pulls back over the shoulder, then drives down through the man's
+            // guard. On this rig a negative x is the arm going up: the old swing only ever raised
+            // the blade, which is why it read as waving it about rather than striking
+            arm.rotation.x = rest - 0.62 * w + 0.20 * s;
+            arm.rotation.z = -0.20 * w + 0.24 * s;
+        }
+    }
+    if (wp && u.mesh.userData.wpRestPos) {
+        wp.position.copy(u.mesh.userData.wpRestPos);
+        // a spear runs forward through the fist; a sword's grip only rides a little
+        const run = thrust ? (-0.30 * w + 0.74 * s) : (-0.12 * w + 0.20 * s);
+        if (run) wp.translateY(run);
+    } else if (wp) {
+        // a mounted lancer has no arm group: the lance itself is what moves
+        if (u.mesh.userData.wpRestRotX === undefined) u.mesh.userData.wpRestRotX = wp.rotation.x;
+        wp.rotation.x = u.mesh.userData.wpRestRotX + (thrust ? 0 : (0.30 * w - 0.95 * s));
+    }
+    return {
+        yaw: thrust ? (0.16 * w - 0.24 * s) : (0.20 * w - 0.34 * s),
+        lean: thrust ? (0.07 * s) : (0.11 * s - 0.03 * w),
+        lunge: thrust ? (0.10 * s) : (0.08 * s)
+    };
+}
+
+// the body inside the unit: turning it and putting weight on the front foot moves the man
+// without moving the root he stands on, so distance and reach stay exactly where they were
+function bodyPose(u, yaw, lean, lunge) {
+    const b = u.mesh.userData.body;
+    if (!b) return;
+    if (u.mesh.userData.bodyRestZ === undefined) u.mesh.userData.bodyRestZ = b.position.z;
+    b.rotation.y = yaw;
+    b.rotation.x = lean;
+    b.position.z = u.mesh.userData.bodyRestZ + lunge;
+}
+
+// dust and a bright tick where the steel lands. Without it the blow itself is invisible: what
+// the eye reads as contact is something thrown off the point of impact.
+const dustTex = (() => {
+    const c = document.createElement('canvas'); c.width = c.height = 64;
+    const g = c.getContext('2d');
+    const rad = g.createRadialGradient(32, 32, 1, 32, 32, 31);
+    rad.addColorStop(0, 'rgba(255,248,226,0.95)');
+    rad.addColorStop(0.42, 'rgba(214,199,168,0.48)');
+    rad.addColorStop(1, 'rgba(196,180,148,0)');
+    g.fillStyle = rad; g.fillRect(0, 0, 64, 64);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+})();
+const PUFFS = [];
+for (let i = 0; i < 28; i++) {
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: dustTex, transparent: true, depthWrite: false, opacity: 0 }));
+    sp.visible = false; sp.renderOrder = 3; scene.add(sp);
+    PUFFS.push({ sp, t: 0, life: 0, vx: 0, vy: 0, vz: 0, size: 0.3, peak: 0.5 });
+}
+let puffCursor = 0;
+function puff(x, y, z, n, size, life, peak, bright) {
+    for (let i = 0; i < n; i++) {
+        const p = PUFFS[puffCursor++ % PUFFS.length];
+        p.sp.visible = true;
+        p.sp.position.set(x + (Math.random() - 0.5) * 0.16, y + (Math.random() - 0.5) * 0.16, z + (Math.random() - 0.5) * 0.16);
+        p.vx = (Math.random() - 0.5) * 0.8; p.vy = 0.3 + Math.random() * 0.5; p.vz = (Math.random() - 0.5) * 0.8;
+        p.t = 0; p.life = life * (0.75 + Math.random() * 0.5);
+        p.size = size * (0.8 + Math.random() * 0.5); p.peak = peak;
+        p.sp.material.color.set(bright ? '#fff6dc' : '#cbbd9c');
+        p.sp.scale.setScalar(p.size * 0.5);
+        p.sp.material.opacity = 0;
+    }
+}
+function stepPuffs(dt) {
+    for (const p of PUFFS) {
+        if (!p.sp.visible) continue;
+        p.t += dt;
+        if (p.t >= p.life) { p.sp.visible = false; p.sp.material.opacity = 0; continue; }
+        const k = p.t / p.life;
+        p.sp.position.x += p.vx * dt; p.sp.position.y += p.vy * dt; p.sp.position.z += p.vz * dt;
+        p.vy -= 0.9 * dt;
+        p.sp.scale.setScalar(p.size * (0.5 + 1.5 * k));
+        p.sp.material.opacity = p.peak * (k < 0.18 ? k / 0.18 : 1 - (k - 0.18) / 0.82);
+    }
+}
+
 // a man who goes down mid-swing must not leave his weapon hanging in the air: the arm and the
 // weapon go back to their carried pose, so the blade falls with the body instead of outliving it
 function resetSwing(u) {
@@ -680,6 +797,9 @@ function resetSwing(u) {
     if (arm) { arm.rotation.x = u.mesh.userData.armRest || 0; arm.rotation.z = 0; }
     // the grip goes back into the fist; the shaft is re-aimed the next time he turns
     if (wp && u.mesh.userData.wpRestPos) wp.position.copy(u.mesh.userData.wpRestPos);
+    else if (wp && u.mesh.userData.wpRestRotX !== undefined) wp.rotation.x = u.mesh.userData.wpRestRotX;
+    bodyPose(u, 0, 0, 0);
+    u.flinch = 0;
 }
 function stillWeapon(u) {
     resetSwing(u);
@@ -717,7 +837,7 @@ function dropWeapon(u) {
 let strikeBatch = [];
 function collectStrike(u) {
     const p = u.pending;
-    if (!p || p.done || u.swing < 0.5) return;
+    if (!p || p.done || u.swing < CONTACT_AT) return;
     p.done = true;
     const tg = p.t;
     if (!tg || tg.dead) return;
@@ -737,6 +857,14 @@ function applyStrikes() {
     for (const s of batch) {
         if (s.tg.winded > 0) s.dmg *= WINDED_TAKE;
         s.tg.hp -= s.dmg;
+        // he takes it in the body: a rock back away from the blow, a turn off the line of it, and
+        // what the steel knocks off the point of impact. This is the recoil, and without it a
+        // man whose hit points fell is a man whose hit points fell
+        s.tg.flinch = FLINCH_TIME;
+        s.tg.flinchSide = Math.random() < 0.5 ? -1 : 1;
+        const hy = s.tg.mesh.position.y + (s.tg.mounted ? 1.55 : 1.28);
+        puff(s.tg.mesh.position.x, hy, s.tg.mesh.position.z, 2, 0.26, 0.42, 0.5, false);
+        puff(s.tg.mesh.position.x, hy, s.tg.mesh.position.z, 1, 0.13, 0.11, 0.95, true);
         combat.damageEvents = (combat.damageEvents || 0) + 1;
         combat.melee[s.u.side]++; combat.dealt[s.u.side] += s.dmg;
         combat.byKind[s.u.kind] = (combat.byKind[s.u.kind] || 0) + 1;
@@ -851,6 +979,7 @@ function layDead(u, dt) {
 }
 
 function step(dt) {
+    stepPuffs(dt);
     // the fallen keep falling after the battle is decided: a man left standing upright on the
     // victory screen is a defect anyone can see, and it is where a spear seems to hang in the air
     if (over) {
@@ -959,48 +1088,35 @@ function step(dt) {
                 if (u.winded > 0) base *= WINDED_DEAL;
                 u.pending = { t: victim, dmg: base * (0.75 + Math.random() * 0.5), done: false };
                 u.swing = 0.0001;
+                // no two men swing on the same clock: a rank that moves as one machine is the
+                // other half of why the line reads as figures rather than men
+                u.swingDur = (u.style === 'thrust' ? 0.40 : 0.32) * (0.88 + Math.random() * 0.26);
+                const w0 = u.mesh.userData.wp;
+                if (w0 && u.mesh.userData.wpRestRotX === undefined) u.mesh.userData.wpRestRotX = w0.rotation.x;
                 combat.swingStarts[u.kind] = (combat.swingStarts[u.kind] || 0) + 1;
             }
         }
-        // the strike has to be seen: the weapon swings off the same clock that lands the blow
-        const wp = u.mesh.userData.wp;
-        const arm = u.mesh.userData.arm;
-        if (arm && u.swing > 0) {
-            u.swing = Math.min(1, u.swing + dt / (u.style === 'thrust' ? 0.38 : 0.30));
-            const ka = Math.min(1, Math.sin(u.swing * Math.PI) * 1.35);
-            const rest = u.mesh.userData.armRest || 0;
-            if (u.style === 'thrust') {
-                // a spear is thrust, not swung: the arm only lifts a little and the weapon runs
-                // forward along its own shaft, so the point goes at the man instead of sweeping
-                // up into the air with the arm. The fist slides along the shaft it still holds.
-                arm.rotation.x = rest - 0.20 * ka;
-                arm.rotation.z = 0.10 * ka;
-                if (wp) { wp.position.copy(u.mesh.userData.wpRestPos); wp.translateY(0.46 * ka); }
-            } else {
-                arm.rotation.x = rest - 0.95 * ka;
-                arm.rotation.z = -0.18 * ka;
-            }
-            collectStrike(u);
-            if (u.swing >= 1) {
-                u.swing = 0; arm.rotation.x = rest; arm.rotation.z = 0;
-                if (wp) wp.position.copy(u.mesh.userData.wpRestPos);
-            }
-        } else if (wp && u.swing > 0) {
-            u.swing = Math.min(1, u.swing + dt / 0.30);
-            const kk = Math.sin(u.swing * Math.PI);
-            if (u.style === 'thrust') {
-                // a mounted lancer has no arm group: the lance runs forward along its shaft
-                wp.position.copy(u.mesh.userData.wpRestPos);
-                wp.translateY(0.42 * kk);
-            } else {
-                wp.rotation.x -= 0.85 * kk;
-            }
-            collectStrike(u);
-            if (u.swing >= 1) {
-                u.swing = 0;
-                wp.position.copy(u.mesh.userData.wpRestPos);
-            }
+        // the strike has to be seen: one curve drives the weapon, the arm and the body off the
+        // same clock that lands the blow
+        let pose = null;
+        if (u.swing > 0) {
+            const dur = u.swingDur || (u.style === 'thrust' ? 0.40 : 0.32);
+            u.swing = Math.min(1, u.swing + dt / dur);
+            pose = swingPose(u, u.swing);
+            if (u.swing >= CONTACT_AT) collectStrike(u);
+            if (u.swing >= 1) { pose = null; resetSwing(u); }
         }
+        // the body turns with the blow and comes down onto the front foot; a man who has just
+        // been hit rocks back off it and turns off the line of the next one
+        let yaw = 0, lean = 0, lunge = 0;
+        if (pose) { yaw += pose.yaw; lean += pose.lean; lunge += pose.lunge; }
+        if (u.flinch > 0) {
+            u.flinch = Math.max(0, u.flinch - dt);
+            const fk = Math.sin((1 - u.flinch / FLINCH_TIME) * Math.PI);
+            lean -= 0.26 * fk;
+            yaw += 0.12 * fk * (u.flinchSide || 1);
+        }
+        bodyPose(u, yaw, lean, lunge);
     }
     applyStrikes();
     for (let i = arrows.length - 1; i >= 0; i--) {
@@ -1053,6 +1169,9 @@ function step(dt) {
         const g = snd.falloff(dd);
         if (outcome === 'hit') {
             tg.hp -= ar.dmg;
+            tg.flinch = FLINCH_TIME * 0.8;
+            tg.flinchSide = Math.random() < 0.5 ? -1 : 1;
+            puff(ar.mesh.position.x, ar.mesh.position.y, ar.mesh.position.z, 1, 0.18, 0.3, 0.4, false);
             combat.damageEvents = (combat.damageEvents || 0) + 1;
             combat.hits++;
             if (tg.hp <= 0) {
@@ -1444,21 +1563,89 @@ window.__battle = {
     swingAt: (i, k) => {
         const u = units[i];
         if (!u) return null;
-        const arm = u.mesh.userData.arm, wp = u.mesh.userData.wp, rest = u.mesh.userData.armRest || 0;
-        const ka = Math.min(1, Math.sin(k * Math.PI) * 1.35);
-        if (arm) {
-            if (u.style === 'thrust') {
-                arm.rotation.x = rest - 0.20 * ka; arm.rotation.z = 0.10 * ka;
-                if (wp) { wp.position.copy(u.mesh.userData.wpRestPos); wp.translateY(0.46 * ka); }
-            } else {
-                arm.rotation.x = rest - 0.95 * ka; arm.rotation.z = -0.18 * ka;
-            }
-        } else if (wp) {
-            if (u.style === 'thrust') { wp.position.copy(u.mesh.userData.wpRestPos); wp.translateY(0.42 * ka); }
-            else { wp.rotation.x -= 0.85 * ka; }
-        }
-        return u.kind + ' ' + u.style + ' k=' + k + ' ka=' + ka.toFixed(2) + ' armx=' + (arm ? arm.rotation.x.toFixed(2) : 'none');
+        const pose = swingPose(u, k);
+        bodyPose(u, pose.yaw, pose.lean, pose.lunge);
+        const arm = u.mesh.userData.arm;
+        const c = swingCurve(k);
+        return u.kind + ' ' + u.style + ' k=' + k + ' w=' + c.w.toFixed(2) + ' s=' + c.s.toFixed(2) +
+               ' armx=' + (arm ? arm.rotation.x.toFixed(2) : 'none') + ' yaw=' + pose.yaw.toFixed(2) +
+               ' lean=' + pose.lean.toFixed(2) + ' lunge=' + pose.lunge.toFixed(3);
     },
+    // where the weapon tip actually is at each phase of a blow, so the arc can be measured
+    // rather than argued about: travel, the high point of the wind-up, the low point at contact
+    tipArc: (i, phases) => {
+        const u = units[i];
+        if (!u) return null;
+        const wp = u.mesh.userData.wp;
+        if (!wp) return null;
+        const b = new THREE.Box3(), out = [], v = new THREE.Vector3(), c = new THREE.Vector3();
+        // how far the weapon reaches in front of the man, and at what height: that is what has to
+        // arrive on the other man at the moment the blow lands
+        const fx = Math.sin(u.mesh.rotation.y), fz = Math.cos(u.mesh.rotation.y);
+        for (const k of (phases || [0, 0.17, 0.34, 0.48, 0.62, 0.78, 0.95])) {
+            window.__battle.swingAt(i, k);
+            u.mesh.updateMatrixWorld(true);
+            b.setFromObject(wp);
+            b.getCenter(v);
+            let best = -1e9, bestY = 0;
+            for (let ci = 0; ci < 8; ci++) {
+                c.set(ci & 1 ? b.max.x : b.min.x, ci & 2 ? b.max.y : b.min.y, ci & 4 ? b.max.z : b.min.z);
+                const f = (c.x - u.mesh.position.x) * fx + (c.z - u.mesh.position.z) * fz;
+                if (f > best) { best = f; bestY = c.y; }
+            }
+            out.push({ k, y: +v.y.toFixed(2), miny: +b.min.y.toFixed(2), maxy: +b.max.y.toFixed(2),
+                       reach: +best.toFixed(2), tipY: +bestY.toFixed(2) });
+        }
+        window.__battle.swingAt(i, 0);
+        return { kind: u.kind, style: u.style, arc: out };
+    },
+    flinchAt: (i, k) => {
+        const u = units[i];
+        if (!u) return null;
+        const b = u.mesh.userData.body;
+        if (!b) return 'no body group';
+        const fk = Math.sin(k * Math.PI);
+        bodyPose(u, 0.12 * fk, -0.26 * fk, 0);
+        return 'lean=' + b.rotation.x.toFixed(2) + ' yaw=' + b.rotation.y.toFixed(2);
+    },
+    bodies: () => units.filter(u => u.mesh.userData.body).length,
+    noBody: () => units.filter(u => !u.mesh.userData.body).map(u => u.kind),
+    // stop the fight on one beat of one blow, side on, so the swing can be looked at: the striker
+    // at phase k, and the man he is fighting rocking back by fk
+    holdPair: (k, fk, kindRe) => {
+        const re = kindRe ? new RegExp(kindRe) : null;
+        let u = null, bd = 1e9;
+        for (const v of units) {
+            if (v.dead || !v.pair || v.pair.dead || v.bow) continue;
+            if (re && !re.test(v.kind)) continue;
+            const d = v.mesh.position.distanceTo(v.pair.mesh.position);
+            // a pair with a gap between them reads: two men already overlapping read as one man
+            if (d > 1.1 && d < 2.5 && d < bd) { bd = d; u = v; }
+        }
+        if (!u) return 'no pair';
+        paused = true;
+        // aim the weapons as the fight does at the start of a blow, so the blade points where it
+        // would really point instead of where it was left pointing
+        alignWeapons();
+        const pose = swingPose(u, k);
+        bodyPose(u, pose.yaw, pose.lean, pose.lunge);
+        const tg = u.pair;
+        if (fk !== undefined && fk !== null) {
+            const s = Math.sin(Math.max(0, Math.min(1, fk)) * Math.PI);
+            bodyPose(tg, 0.12 * s, -0.26 * s, 0);
+        }
+        // the two men only: the rest of the line stands in front of any camera close enough to
+        // see a blade, so for this frame it is cleared out and put back by resume()
+        for (const v of units) v.mesh.visible = (v === u || v === tg);
+        const ax = Math.atan2(tg.mesh.position.x - u.mesh.position.x, tg.mesh.position.z - u.mesh.position.z);
+        cam.freeze = true;
+        cam.tx = (u.mesh.position.x + tg.mesh.position.x) / 2;
+        cam.tz = (u.mesh.position.z + tg.mesh.position.z) / 2;
+        cam.ty = 1.35; cam.dist = 4.4; cam.yaw = ax - Math.PI * 0.5; cam.yawS = cam.yaw; cam.pitch = 0.12;
+        placeCamera(1);
+        return { k, mine: u.kind, style: u.style, theirs: tg.kind, d: +bd.toFixed(2), yaw: +cam.yaw.toFixed(2) };
+    },
+    resume: () => { paused = false; cam.freeze = false; for (const v of units) v.mesh.visible = true; return true; },
     unitKinds: () => units.map((u, i) => ({ i, k: u.kind, dead: !!u.dead })),
     tipTravel: (i) => {
         const u = units[i];

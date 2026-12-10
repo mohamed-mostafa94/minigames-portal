@@ -1,70 +1,44 @@
-# Saladin battle prototype: web build for /proto/battle (tag b10dec-k)
+# b10dec-l — the blows are struck, not waved
 
-Replace the contents of /proto/battle/ with these files. Page: /proto/battle/battle.
+Same fight, same rules, same charge, same balance point (LEAD_EDGE 0.75). What changed is how a
+blow is drawn: what the arm and the body do from the moment a man decides to strike until he is
+back on his guard.
 
-**Deploy as-is.** The tag `b10dec-k` is the same in the script tag in battle.html, the
-`window.__PAGE_BUILD` line, and the `?v=b10dec-k` on every import inside battle-app.js, units.js
-and citadel.js (including each file's import of three.module.js). The asset step rewrites the
-local script URL to a sha1 of the bytes, which is expected; the build is proved by
-`window.__PAGE_BUILD`, the four module imports carrying the tag, and that fingerprint.
+## What was wrong
 
-## New in this build: one order he gives
+The swing ran off one sine curve, out and back from the carried pose. Two consequences:
 
-A single Charge button, bottom left, one use a battle, with a small `1` pip on it so the
-once-only reads before he presses rather than after.
+- The arm rotated the same way at the start and the end, so the blade was never further back than
+  it was forward. On this rig the old curve only ever **raised** the blade (the sign of the arm
+  rotation put it up at the middle of every swing), so a man appeared to lift his sword and lower
+  it again rather than strike with it.
+- The body never moved. The arm swung on a stationary trunk, and the man who was hit showed no
+  reaction at all: his hit points dropped and nothing else.
 
-What it does: every man still standing on his side sprints for 2.6 s at 1.9x. The first blow a
-man lands inside that window is the impact, at 4x damage - **but only for men who were already at
-grips with an enemy when the order was given**. When the window closes his men are winded for 4 s:
-they take 25% more, deal 20% less and move slower.
+## What it does now
 
-That single rule is what makes the timing a decision rather than a bonus. Give the order while the
-lines are apart and the sprint buys a winded line and nothing else. Give it as the ranks meet, when
-18 to 25 of his men are engaged, and they land the impact into a line that cannot answer.
+- **Three beats.** Wind-up (blade back and up over the shoulder), strike (down and across, contact
+  at 56% of the swing), then a short hold on the man and a recovery. Measured on the served build
+  with the weapon's own bounding box, a sword blow now:
+  - pulls the blade back to 0.60 m in front of the man and up to 2.19 m at the top of the wind-up,
+  - arrives 1.47 m in front of him with the blade between 0.96 and 1.46 m, i.e. on the other man's
+    body, not in the air in front of his own feet (the old curve had the blade down at 0.34 m and
+    only 0.77 m forward at the moment of contact).
+- **The body goes with it.** The shoulders and hips turn through the blow (up to 0.34 rad) and his
+  weight comes onto the front foot (8 cm), inside the unit, so distance and reach are untouched.
+- **The man who is hit reacts.** He rocks back off the blow (up to 0.26 rad) and turns off the line
+  of it, with the rock settling over 0.3 s. An arrow hit does the same, smaller.
+- **Contact is visible.** Two dust puffs and a bright tick where the steel lands, at chest height on
+  the man taking it. Without something thrown off the point of impact the blow itself is invisible.
+- **No two men swing on one clock.** Each blow runs 0.88–1.14× the base duration, so a rank stops
+  moving as one machine.
+- Spear thrusts keep the shaft running forward through the fist (0.74 m of travel) and now draw it
+  back 0.30 m first, so the point has somewhere to come from.
 
-The battlefield is the signal, not the button: the two front ranks meeting and stopping, weapons
-coming up, the first men going down and the clash starting are the same fact as "men are engaged".
-The button never changes appearance for the right moment; it carries the once-only pip and nothing
-else.
+## Numbers from the served build
 
-`LEAD_EDGE` in battle-app.js is 0.75: the commanded line fights 25% under itself, which is what
-makes the order matter. Measured, Ayyubid side, six runs each, at 0.75:
-
-- never press: 1 win of 6
-- press the instant the battle starts: 0 wins of 6, and the engaged count at the press was 0 in
-  every run
-- press as the ranks meet (t 7.4-11.7 s, 18-25 engaged): 6 wins of 6, leaving him 3 to 22 standing
-- press late, when the enemy is already down to 15 of 29 (t 17-23 s, only 5-8 of his own men still
-  engaged): 3 wins of 6
-
-For reference at 0.80 the same three ways gave never 4 of 6, start 1 of 6, contact 6 of 6 - the
-order was optional there, which is why the number is 0.75 and not 0.80.
-
-## Layout fixes on top of h (nothing about the fight changed)
-
-- The end panel is capped at 340px and at most `100vw - 24px`, and its detail and record lines wrap
-  inside the card, so a long summary line cannot run past the panel edge on a narrow phone.
-- The camera hint along the bottom is a small soft pill with dark text at 92% instead of 55% brown
-  over sand: "drag to turn · pinch to zoom" reads over the ground, over grass and over men.
-- The Speed button hides while the verdict is up, because it had nothing to control and it sat on
-  top of the panel's last line.
-- The survivor line reads "0 of your 31 men still standing" instead of "0 of 31 of your men".
-No change to the simulation, the charge, the timing or LEAD_EDGE (0.75).
-
-## Carried over from b10dec-g
-
-The start card holds the fight until he taps Begin (the tap is also the sound unlock); the end
-panel with Victory or Defeat, the date, survivors, time, speed, the record for that side and the
-Again and Swap sides buttons; records kept per side in localStorage; the swap that turns the camera
-behind the other line and reads "You changed the outcome" if he wins from the Crusader side, never
-claiming the Crusaders won at Hattin; the record line naming which record fell; and everything from
-f and before - six looks a side, shared geometry, disposal on restart, the camera that stays where
-his finger leaves it, the spear in the fist, the drum lead-in, the engagement fix, the death pose.
-
-## Measured on the page (headless Chrome, 390x844, device pixel ratio 2)
-
-- b10dec-g was verified live at boxgames.online: start card holds (counts static, sim time 0), tap
-  begins, victory in 22.5 s with 24 of 31 standing, swap works, no console errors, no
-  "Multiple instances of Three.js".
-- The charge builds were measured with the same harness at the edge noted above.
-- Not measured: frame rate on a real phone. Do not quote a software-rasteriser number.
+- Two full fights at 0.75, unforced Ayyubid: 41.3 s (0 v 6) and 39.9 s (0 v 8); 498 and 473 melee
+  blows; 42 and 35 broken wind-ups; 228 and 215 rank strikes.
+- Charge pressed at contact: fired, 31 men charging, 25 engaged.
+- No console errors. Body group found on 58 of 60 units (the two mounted kinds carry the rider in
+  their own group, so they keep the arm and weapon animation and skip the body turn).

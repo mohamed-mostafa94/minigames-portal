@@ -1,6 +1,6 @@
 // Own-art unit models: figures built from parametric geometry in code.
 // Proportions follow a real human (~1.8 m) and a real horse (~2.4 m long, 1.6 m at the withers).
-import * as THREE from './three.module.js?v=b10dec-k';
+import * as THREE from './three.module.js?v=b10dec-l';
 
 // ---------------------------------------------------------------- materials
 function tex(w, h, draw) {
@@ -1199,6 +1199,10 @@ export function buildUnit(kind, v = 0, variant = null) {
         rig(g, spear(2.45, 0.85), [0.2, 1.67, 0.39], 'thrust');
         const sh = kiteShield(); sh.position.set(-0.37, 1.5, 0.3); sh.rotation.y = 0.28; sh.scale.setScalar(0.86); g.add(sh);
     }
+    // the man's own body group, kept where the app can find it: a blow turns his shoulders and
+    // hips and brings his weight onto the front foot, and that has to happen inside the unit so
+    // the root he stands on still decides distance, reach and where his feet are on the ground
+    for (const c of g.children) if (c.userData && c.userData.arms) { g.userData.body = c; break; }
     return g;
 }
 
