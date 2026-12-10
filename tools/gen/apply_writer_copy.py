@@ -49,10 +49,22 @@ def parse(text):
     # parts[0] is the title line before the first ##; then lang, body, lang, body...
     for i in range(1, len(parts), 2):
         lang, body = parts[i].lower(), parts[i + 1]
-        title = re.search(r"^\*\*Meta title:\*\*\s*(.+)$", body, re.M)
-        desc = re.search(r"^\*\*Meta description:\*\*\s*(.+)$", body, re.M)
-        # drop the two meta lines so they do not become paragraphs
-        body = re.sub(r"^\*\*Meta (?:title|description):\*\*.*$", "", body, flags=re.M)
+        # The two bold-labelled lines before the first section are the page title and its
+        # description. The writer labels them in the block's own language - "Meta title" in EN and
+        # FR, "عنوان الصفحة" in AR - so the position decides, not the words. Matching the English
+        # label alone silently dropped every Arabic title and leaked both label lines into the
+        # article as paragraphs.
+        head, sep, rest = body.partition("\n### ")
+        found, kept = [], []
+        for line in head.splitlines():
+            m = re.match(r"^\*\*(.+?):\*\*\s*(.+)$", line)
+            if m and len(found) < 2:
+                found.append(m.group(2).strip())
+                continue
+            kept.append(line)
+        title = found[0] if len(found) > 0 else None
+        desc = found[1] if len(found) > 1 else None
+        body = "\n".join(kept) + (("\n### " + rest) if sep else "")
         blocks, mode, buf = [], None, []
 
         def flush():
@@ -74,8 +86,7 @@ def parse(text):
                 continue
             buf.append(line.strip())
         flush()
-        out[lang] = {"title": (title.group(1).strip() if title else None),
-                     "desc": (desc.group(1).strip() if desc else None),
+        out[lang] = {"title": title, "desc": desc,
                      "blocks": blocks}
     return out
 

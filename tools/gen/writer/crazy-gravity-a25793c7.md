@@ -17,7 +17,7 @@ The listing tags it Arcade, Skill, Escape and Robots, builds it in Construct 3, 
 
 Our check reached the running game. Before that it showed a studio card, "jm neto" in red pixel letters over a pixel-art gamepad with "game dev" in blue beneath it, and then a menu on a starry sky: the title in blue with a bright swoosh around it, a white-suited figure with a black visor walking in a spotlight on the left, a white rocket with blue fins and yellow flame on the right, and three lines to choose from, PLAY, NEW GAME and CREDITS.
 
-One thing worth saying plainly, because the listing and the screen differ: the publisher calls the character a robot. What walks across the menu and stands in Level 1 is a figure in a white suit with a black visor and a yellow panel on its chest, which reads as an astronaut. Both descriptions are on the record.
+One thing worth saying plainly, because the listing and the screen differ: the publisher calls the character a robot. What walks across the menu and stands in Level 1 is a figure in a white suit with a black visor and a yellow panel on its chest, which reads as an astronaut. We are not choosing between them.
 
 ### How it plays
 

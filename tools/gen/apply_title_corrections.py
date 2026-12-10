@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""The writer's corrected meta titles, applied after every other step that writes a title.
+
+Two batches arrived: Arabic titles for the pages that had none of their own, and English titles
+trimmed to 60 characters. They live in meta_title_corrections.json as {slug: {en, ar}} so a rebuild
+cannot lose them, and this runs after fix_ar_titles.py and fix_title_en_name.py, the two steps that
+would otherwise write a different title over the writer's.
+
+Idempotent: a page already carrying the corrected title is not rewritten.
+"""
+import html
+import json
+import pathlib
+import re
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+TABLE = ROOT / "tools" / "gen" / "meta_title_corrections.json"
+PATH = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html"}
+
+
+def main():
+    table = json.loads(TABLE.read_text(encoding="utf-8"))
+    changed = 0
+    for slug, pair in table.items():
+        for lang in ("en", "ar"):
+            title = pair.get(lang)
+            if not title:
+                continue
+            p = ROOT / (PATH[lang] % slug)
+            if not p.exists():
+                raise SystemExit("REFUSED: %s has no %s page" % (slug, lang))
+            s = p.read_text(encoding="utf-8")
+            s2, n = re.subn(r"<title>.*?</title>",
+                            "<title>%s</title>" % html.escape(title, quote=False),
+                            s, count=1, flags=re.S)
+            if n != 1:
+                raise SystemExit("%s: title not found exactly once" % p)
+            if s2 != s:
+                p.write_text(s2, encoding="utf-8")
+                changed += 1
+    print("title corrections: %d pages in the table, %d changed" % (len(table), changed))
+
+
+if __name__ == "__main__":
+    main()

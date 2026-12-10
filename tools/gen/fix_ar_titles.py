@@ -39,6 +39,8 @@ def main():
         if not p.exists():
             raise SystemExit("REFUSED: %s has no Arabic page" % slug)
         s = old = p.read_text(encoding="utf-8")
+        if "<!-- writer:start -->" in s:
+            continue  # the writer's own Arabic title wins over this table
         m = re.search(r"<title>(.*?)</title>", s, re.S)
         cur = m.group(1) if m else ""
         if AR.match(cur.strip()) and "العب" not in cur and len(cur) <= 65:
