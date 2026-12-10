@@ -150,10 +150,53 @@ def build(lang):
     gp0 = ROOT / ("" if lang == "en" else lang + "/") / "game" / SLUG / "index.html"
     if gp0.exists():
         gh0 = gp0.read_text(encoding="utf-8")
-        for pat in (r'<header class="hdr">.*?</header>', r'<nav class="bnav"[^>]*>.*?</nav>'):
-            m0 = re.search(pat, gh0, re.S)
-            if m0:
-                page = re.sub(pat, lambda _m: m0.group(0), page, count=1, flags=re.S)
+        # the header the site actually serves is the B2 top bar: the hamburger, the mark and
+        # wordmark, the globe, the search form and the language row. It is not a <header>
+        # element, so it is lifted whole from the game page and swapped in for the template's
+        # older <header class="hdr"> shell.
+        i0 = gh0.find('<div class="b2-gbar">')
+        if i0 != -1:
+            j0 = gh0.find("</form>", i0)
+            k0 = gh0.find("</span>", gh0.find('class="b2-lgs', j0))
+            if j0 != -1 and k0 != -1:
+                chrome = gh0[i0:k0 + 7]
+                # the language links in that bar stay on this page type
+                def _lg(am):
+                    tag = am.group(0)
+                    mc = re.search(r'hreflang="([a-z]{2})"', tag)
+                    if not mc:
+                        return tag
+                    code = mc.group(1)
+                    tag = re.sub(r'href="[^"]*"', 'href="%s"' % alts.get(code, alts["en"]), tag, count=1)
+                    tag = re.sub(r'class="([^"]*)"',
+                                 lambda cm: 'class="%s"' % (cm.group(1).replace(" on", "") + (" on" if code == lang else "")),
+                                 tag, count=1)
+                    return tag
+                chrome = re.sub(r'<a\b[^>]*>', _lg, chrome)
+                if re.search(r'<header class="hdr">.*?</header>', page, re.S):
+                    page = re.sub(r'<header class="hdr">.*?</header>', lambda _m: chrome, page, count=1, flags=re.S)
+                elif 'class="b2-gbar"' in page:
+                    page = re.sub(r'<div class="b2-gbar">.*?</form>', lambda _m: chrome, page, count=1, flags=re.S)
+        # the bottom bar
+        m0 = re.search(r'<nav class="bnav"[^>]*>.*?</nav>', gh0, re.S)
+        if m0 and re.search(r'<nav class="bnav"[^>]*>.*?</nav>', page, re.S):
+            page = re.sub(r'<nav class="bnav"[^>]*>.*?</nav>', lambda _m: m0.group(0), page, count=1, flags=re.S)
+        # the drawer the hamburger opens
+        dw = re.search(r'<div class="dw-scrim"[^>]*></div>\s*<aside class="dw"[^>]*>.*?</aside>', gh0, re.S)
+        if dw and 'id="navDrawer"' not in page:
+            page = page.replace('</body>', dw.group(0) + '\n</body>', 1)
+        # the two scripts the chrome's buttons run on: the drawer and the globe's menu
+        for m0 in re.finditer(r'<script[^>]*(?:id="dwJs"|data-fx="langmenu")[^>]*>.*?</script>', gh0, re.S):
+            blk = m0.group(0)
+            if blk in page:
+                continue
+            page = page.replace('</body>', blk + '\n</body>', 1)
+        # the style blocks that chrome is drawn with; the template's older copy has none of them
+        for m0 in re.finditer(r'<style[^>]*>.*?</style>', gh0, re.S):
+            blk = m0.group(0)
+            if blk in page or not any(k in blk for k in ('.b2-hd', '.b2-gbar', '.b2-bmk', '.dw-scrim', '.mnu-btn', '.b2-lgm')):
+                continue
+            page = page.replace('</head>', blk + '\n</head>', 1)
     # no depth rewrite: <lang>/download/<slug>/ sits at the same depth as <lang>/game/<slug>/,
     # so the chrome's relative links resolve to the same place on both page types
     # the language switcher keeps the labels and the on-state the chrome gives it, and only its
@@ -174,6 +217,15 @@ def build(lang):
             return '<a href="%s"%s>%s</a>' % (alts[key], on, am.group(1))
         return re.sub(r"<a\b[^>]*>(.*?)</a>", _a, nav, flags=re.S)
     page = re.sub(r'<nav class="langs"[^>]*>.*?</nav>', _langs, page, count=1, flags=re.S)
+    # the globe opens a menu of the same three languages; its links stay on this page type
+    def _langmenu(m):
+        menu = m.group(0)
+        def _a(am):
+            code = (re.search(r'hreflang="([a-z]{2})"', am.group(0)) or [None, "en"])[1]
+            on = ' class="on"' if code == lang else ""
+            return '<a href="%s" hreflang="%s"%s>%s</a>' % (alts.get(code, alts["en"]), code, on, am.group(1))
+        return re.sub(r'<a\b[^>]*>(.*?)</a>', _a, menu, flags=re.S)
+    page = re.sub(r'<ul class="b2-lgm"[^>]*>.*?</ul>', _langmenu, page, count=1, flags=re.S)
     # the site's light theme and the bottom-nav spacing live in style blocks the game page gets
     # from later build steps. This page type takes the same blocks rather than restyling itself,
     # so it cannot drift from the rest of the site.
@@ -189,6 +241,14 @@ def build(lang):
             m = re.search(r'<style id="%s">.*?</style>' % bid, gh, re.S)
             if m and m.group(0) not in page:
                 page = page.replace("</head>", m.group(0) + "\n</head>", 1)
+    # the template's script reference is stale and, on this page type, unfingerprinted: the
+    # asset pass runs before this step. Take the game page's own reference instead, so this page
+    # loads the same script the rest of the site does.
+    if gp.exists():
+        mjs = re.search(r'<script[^>]+src="([^"]*assets/site[^"]*\.js[^"]*)"', gp.read_text(encoding="utf-8"))
+        if mjs:
+            page = re.sub(r'(<script[^>]+src=")[^"]*assets/site[^"]*\.js[^"]*(")',
+                          lambda m: m.group(1) + mjs.group(1) + m.group(2), page, count=1)
     # the page is built last in the run, after the stamp is written, so it takes the stamp the
     # game page carries rather than the template's stale one
     if gp.exists():
