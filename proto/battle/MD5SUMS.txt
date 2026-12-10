@@ -1,9 +1,11 @@
-f645266eef58a0a6828731cd28769e0d  battle.html
-78bf9013100133a7ff388f50c879101b  battle-app.js
-468ba65e5e3b0f6118ded63bd912ca55  units.js
-688a1921d00347ef0177d197cbce4c56  sound.js
-5478e232c438513c73d2f3b338fe3b20  citadel.js
+7d3561e81af28aef4a4a9bc288527d29  battle.html
+4b2a0d13d943fbdf2c49b9f336c0c839  battle-app.js
+be9917c9f8391023b3db2ab9e0e03d4e  units.js
+d63deec3a5772592a3b1750ff23f7e81  soldiers.js
+ac5fb7299281e0dab8df20b40d3de945  sound.js
+74c270ce689cd18e742315084c963338  citadel.js
 a762b8588c6abf23cb87624360d014c4  three.module.js
+d4bf94dc96cff77a43e3371972c41674  field.js
 13408f9039437afa5d8f8b33ceea3ecf  sfx/arrow_flight_01.ogg
 cc80cb27f3138a1f23aa7adda5ab1544  sfx/arrow_flight_02.ogg
 5a2d57575c03160459b8c12e245ea410  sfx/arrow_flight_03.ogg

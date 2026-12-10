@@ -1,6 +1,8 @@
 // Own-art unit models: figures built from parametric geometry in code.
 // Proportions follow a real human (~1.8 m) and a real horse (~2.4 m long, 1.6 m at the withers).
-import * as THREE from './three.module.js?v=b10dec-l';
+import * as THREE from './three.module.js?v=b10dec-q';
+import { sword, saif, kiteShield, roundShield, nasalHelm, greatHelm, kettleHat, spangenHelm, turban, linkPalette } from './soldiers.js?v=b10dec-q';
+export { sword, saif, kiteShield, roundShield };
 
 // ---------------------------------------------------------------- materials
 function tex(w, h, draw) {
@@ -129,6 +131,8 @@ export const M = {
     rock: new THREE.MeshStandardMaterial({ color: '#8b8478', roughness: 0.96, flatShading: true }),
     grass: null
 };
+// the kit's builders take the game's own materials, so a helm folds into the head's draw calls
+linkPalette(M);
 
 // ---------------------------------------------------------------- primitives
 const G = {
@@ -605,30 +609,7 @@ export function head({ skin = null, tone = 0, wrap = null, helm = null, beard = 
         }
     }
 
-    // turban over a steel cap, spike at the crown, tails at the back
-    if (wrap) {
-        // cloth wound round a steel cap: a lofted cone with real folds, a band at the brow,
-        // and the tail hanging at the back
-        const tw = [
-            { y: 0.040, rx: 0.082, rz: 0.086 },
-            { y: 0.052, rx: 0.096, rz: 0.098 },
-            { y: 0.074, rx: 0.108, rz: 0.110 },
-            { y: 0.092, rx: 0.114, rz: 0.116 },
-            { y: 0.110, rx: 0.110, rz: 0.112 },
-            { y: 0.128, rx: 0.098, rz: 0.100 },
-            { y: 0.146, rx: 0.078, rz: 0.080 },
-            { y: 0.160, rx: 0.050, rz: 0.052 },
-            { y: 0.170, rx: 0.020, rz: 0.022 }
-        ];
-        g.add(loft(tw, { seg: 34, mat: wrap, folds: 9, amp: 0.045, ao: 0.16 }));
-        g.add(part(new THREE.TorusGeometry(0.101, 0.016, 8, 26), wrap, {
-            pos: [0, 0.055, -0.004], rot: [Math.PI * 0.5 - 0.06, 0, 0]
-        }));
-        g.add(part(new THREE.CylinderGeometry(0.009, 0.020, 0.070, 10), M.steel, { pos: [0, 0.168, -0.008] }));
-        g.add(part(G.sphere, M.steel, { scl: [0.015, 0.015, 0.015], pos: [0, 0.132, -0.008] }));
-        // tail: hung clear behind the skull, below the wrap
-        g.add(part(G.box, wrap, { scl: [0.026, 0.110, 0.016], pos: [0.030, -0.040, -0.132], rot: [0.30, 0, 0.08] }));
-    }
+    if (wrap) turban(g, wrap);
 
     // mail hood, only when there is no helm to sit over it
     if (coif && !helm) {
@@ -637,31 +618,13 @@ export function head({ skin = null, tone = 0, wrap = null, helm = null, beard = 
 
     }
 
-    // nasal helm: dome, brow band with rivets, nasal bar
-    if (helm === 'nasal') {
-        g.add(part(new THREE.SphereGeometry(1, 28, 16, 0, Math.PI * 2, 0, Math.PI * 0.52), M.steelWorn, {
-            scl: [0.103, 0.108, 0.103], pos: [0, 0.052, -0.006]
-        }));
-        g.add(part(new THREE.TorusGeometry(0.101, 0.008, 6, 28), M.steelWorn, {
-            pos: [0, 0.049, -0.006], rot: [Math.PI * 0.5, 0, 0]
-        }));
-        g.add(part(G.box, M.steel, { scl: [0.015, 0.086, 0.019], pos: [0, 0.004, 0.096], rot: [0.10, 0, 0] }));
-        for (let i = 0; i < 10; i++) {
-            const a = (i / 10) * Math.PI * 2;
-            g.add(part(G.sphere, M.steel, { scl: [0.0052, 0.0052, 0.0052], pos: [Math.sin(a) * 0.101, 0.049, Math.cos(a) * 0.101 - 0.006] }));
-        }
-    }
+    if (helm === 'nasal') nasalHelm(g);
 
-    // great helm: a flat-topped barrel over the whole head with a slit to see through. Same
-    // cylinders and boxes as everything else, but it changes a silhouette in a rank, which is
-    // what the eye needs when sixty men stand in rows
-    if (helm === 'great') {
-        g.add(part(G.cyl, M.steelWorn, { scl: [0.108, 0.135, 0.112], pos: [0, 0.035, -0.004] }));
-        g.add(part(G.cyl, M.steel, { scl: [0.11, 0.018, 0.114], pos: [0, 0.108, -0.004] }));
-        g.add(part(G.box, M.eye, { scl: [0.15, 0.014, 0.02], pos: [0, 0.052, 0.099] }));
-        g.add(part(G.box, M.steel, { scl: [0.018, 0.095, 0.018], pos: [0, 0.0, 0.104] }));
-        g.add(part(G.box, M.steel, { scl: [0.026, 0.03, 0.014], pos: [0, -0.058, 0.096] }));
-    }
+    // great helm, kettle hat, riveted cap: the three steel silhouettes that tell a knight from
+    // a sergeant from a man in the third rank
+    if (helm === 'great') greatHelm(g);
+    if (helm === 'kettle') kettleHat(g);
+    if (helm === 'spangen') spangenHelm(g);
 
     // aventail: mail hanging from the helm rim, open across the face
     if (coif || helm) {
@@ -928,47 +891,6 @@ export function spear(len = 2.0, grip = 0.62) {
     g.userData.butt = -grip;                 // metres of shaft behind it
     return g;
 }
-export function sword(len = 0.95) {
-    const g = new THREE.Group();
-    g.add(part(G.box, M.blade, { scl: [0.082, len, 0.026], pos: [0, len / 2, 0] }));
-    g.add(part(G.box, M.blade, { scl: [0.060, 0.13, 0.020], pos: [0, len - 0.02, 0] }));
-    g.add(part(G.box, M.gold, { scl: [0.25, 0.042, 0.05], pos: [0, 0.01, 0] }));
-    g.add(part(G.cyl, M.leather, { scl: [0.022, 0.14, 0.022], pos: [0, -0.07, 0] }));
-    g.add(part(G.sphere, M.gold, { scl: [0.035, 0.035, 0.035], pos: [0, -0.15, 0] }));
-    return g;
-}
-export function kiteShield(face = M.red, cross = true) {
-    const g = new THREE.Group();
-    const shape = new THREE.Shape();
-    shape.moveTo(-0.3, 0.4); shape.lineTo(0.3, 0.4); shape.lineTo(0.3, 0.05);
-    shape.quadraticCurveTo(0.3, -0.35, 0, -0.62);
-    shape.quadraticCurveTo(-0.3, -0.35, -0.3, 0.05);
-    shape.lineTo(-0.3, 0.4);
-    const geo = new THREE.ExtrudeGeometry(shape, { depth: 0.05, bevelEnabled: true, bevelSize: 0.018, bevelThickness: 0.018, bevelSegments: 3, curveSegments: 8 });
-    const skin = new THREE.Mesh(geo, face);
-    skin.castShadow = true; skin.receiveShadow = true;
-    g.add(skin);
-    // white cross on a red field, so the Crusader side reads at play distance
-    if (cross) {
-        g.add(part(G.box, M.white, { scl: [0.085, 0.72, 0.02], pos: [0, -0.05, 0.06] }));
-        g.add(part(G.box, M.white, { scl: [0.44, 0.085, 0.02], pos: [0, 0.1, 0.06] }));
-    }
-    // rim + boss
-    g.add(part(new THREE.TorusGeometry(0.1, 0.02, 6, 14), M.steelWorn, { pos: [0, 0.06, 0.06] }));
-    return g;
-}
-export function roundShield(face = M.ochre) {
-    const g = new THREE.Group();
-    const r = 0.2;   // buckler: sits on the forearm, smaller than the torso
-    g.add(part(new THREE.CylinderGeometry(r, r, 0.03, 22), face, { rot: [Math.PI / 2, 0, 0] }));
-    g.add(part(new THREE.TorusGeometry(r, 0.018, 6, 22), M.steelWorn, {}));
-    g.add(part(G.sphere, M.steel, { scl: [0.05, 0.04, 0.05], pos: [0, 0, 0.025] }));
-    for (let i = 0; i < 8; i++) {
-        const a = (i / 8) * Math.PI * 2;
-        g.add(part(G.sphere, M.steel, { scl: [0.014, 0.014, 0.012], pos: [Math.cos(a) * r * 0.82, Math.sin(a) * r * 0.82, 0.02] }));
-    }
-    return g;
-}
 export function bow() {
     const g = new THREE.Group();
     const curve = new THREE.EllipseCurve(0, 0, 0.5, 0.5, Math.PI * 0.62, Math.PI * 1.38, false, 0);
@@ -1095,21 +1017,33 @@ export function buildUnit(kind, v = 0, variant = null) {
     // three looks per side. A rank of thirty identical men reads as one man copied along the
     // line, so the coat, the head cloth or helm, and the shield change down the rank: the same
     // soldier drawn three ways, mixed so neighbours never match
-    const vs = variant === null ? v % 6 : ((variant % 6) + 6) % 6;
+    const vs = variant === null ? v % 9 : ((variant % 9) + 9) % 9;
     const LOOK = kind.startsWith('crusader')
-        ? [ { coat: M.mail, surcoat: M.white, helm: 'nasal', wrap: null, sh: 1.0, face: M.red, cross: true, shield: 'kite' },
-            { coat: M.mailDark, surcoat: M.red, helm: 'none', wrap: null, sh: 1.12, face: M.red, cross: true, shield: 'kite' },
-            { coat: M.linen, surcoat: M.linenDark, helm: 'none', wrap: M.white, sh: 0.85, face: M.ochre, cross: false, shield: 'kite' },
-            { coat: M.mail, surcoat: M.linenDark, helm: 'great', wrap: null, sh: 1.0, face: M.red, cross: true, shield: 'kite' },
-            { coat: M.mailDark, surcoat: M.white, helm: 'none', wrap: M.linen, sh: 1.0, face: M.ochre, cross: false, shield: 'round' },
-            { coat: M.mail, surcoat: M.white, helm: 'nasal', wrap: null, sh: 1.08, face: M.red, cross: true, shield: 'kite', cloak: M.red } ][vs]
-        : [ { coat: M.linen, tunic: M.linenDark, wrap: M.green, sh: 1.0, face: M.ochre, shield: 'round' },
-            { coat: M.ochre, tunic: M.linen, wrap: M.linen, sh: 1.15, face: M.leather, shield: 'round' },
-            { coat: M.green, tunic: M.ochre, wrap: M.linenDark, sh: 0.85, face: M.steelWorn, shield: 'round' },
-            { coat: M.linenDark, tunic: M.linen, wrap: M.white, sh: 1.0, face: M.ochre, shield: 'round', cloak: M.green },
-            { coat: M.ochre, tunic: M.green, wrap: M.green, sh: 0.9, face: M.leather, shield: 'round', helm: 'nasal' },
-            { coat: M.linen, tunic: M.ochre, wrap: M.linenDark, sh: 1.2, face: M.ochre, shield: 'kite', cross: false, cloak: M.leather } ][vs];
-    const makeShield = (L) => mergeByMaterial(L.shield === 'round' ? roundShield(L.face) : kiteShield(L.face, L.cross));
+        ? [
+            { rank: 0, coat: M.mail, surcoat: M.white, helm: 'great', sh: 1.00, base: '#9c2b23', charge: 'cross', ink: '#efe9dd', shield: 'kite', cloak: M.white },
+            { rank: 0, coat: M.mailDark, surcoat: M.red, helm: 'great', sh: 1.06, base: '#efe9dd', charge: 'cross', ink: '#9c2b23', shield: 'kite', cloak: M.red },
+            { rank: 1, coat: M.mail, surcoat: M.linenDark, helm: 'nasal', sh: 1.00, base: '#9c2b23', charge: 'cross', ink: '#efe9dd', shield: 'kite' },
+            { rank: 1, coat: M.mailDark, surcoat: M.red, helm: 'kettle', sh: 1.12, base: '#c8862c', charge: 'border', ink: '#efe9dd', shield: 'kite' },
+            { rank: 1, coat: M.mail, surcoat: M.white, helm: 'nasal', sh: 0.98, base: '#efe9dd', charge: 'bend', ink: '#9c2b23', shield: 'kite', cloak: M.red },
+            { rank: 2, coat: M.linen, surcoat: M.linenDark, helm: 'kettle', sh: 1.10, base: '#9c2b23', charge: 'plain', ink: '#efe9dd', shield: 'kite' },
+            { rank: 2, coat: M.linen, surcoat: M.ochre, helm: 'none', wrap: M.linen, sh: 0.88, base: '#c8862c', charge: 'border', ink: '#3d2a18', shield: 'kite' },
+            { rank: 2, coat: M.linenDark, surcoat: M.white, helm: 'none', wrap: M.white, sh: 1.04, base: '#efe9dd', charge: 'chevron', ink: '#9c2b23', shield: 'kite' },
+            { rank: 1, coat: M.mailDark, surcoat: M.linen, helm: 'nasal', sh: 1.02, base: '#9c2b23', charge: 'cross', ink: '#efe9dd', shield: 'kite', cloak: M.linenDark }
+        ][vs]
+        : [
+            { rank: 0, coat: M.mail, tunic: M.ochre, wrap: M.green, sh: 1.00, base: '#6b4a2c', charge: 'rays', ink: '#c39a48', shield: 'round', cloak: M.green },
+            { rank: 0, coat: M.mail, tunic: M.green, helm: 'spangen', sh: 1.04, base: '#6b4a2c', charge: 'rings', ink: '#c39a48', shield: 'round', cloak: M.linenDark },
+            { rank: 1, coat: M.ochre, tunic: M.linen, wrap: M.linen, sh: 1.12, base: '#8a4a2a', charge: 'rays', ink: '#e8dcc2', shield: 'round' },
+            { rank: 1, coat: M.green, tunic: M.ochre, wrap: M.linenDark, sh: 0.96, base: '#6b4a2c', charge: 'rings', ink: '#c8862c', shield: 'round' },
+            { rank: 1, coat: M.mail, tunic: M.linen, helm: 'spangen', sh: 1.00, base: '#5a3b24', charge: 'rays', ink: '#e8dcc2', shield: 'round' },
+            { rank: 2, coat: M.linen, tunic: M.linenDark, wrap: M.white, sh: 1.06, base: '#8a4a2a', charge: 'rings', ink: '#e8dcc2', shield: 'round' },
+            { rank: 2, coat: M.linenDark, tunic: M.ochre, wrap: M.ochre, sh: 0.92, base: '#6b4a2c', charge: 'plain', ink: '#e8dcc2', shield: 'round' },
+            { rank: 2, coat: M.ochre, tunic: M.green, helm: 'none', wrap: M.green, sh: 1.14, base: '#8a4a2a', charge: 'rays', ink: '#c39a48', shield: 'round' },
+            { rank: 0, coat: M.mailDark, tunic: M.white, wrap: M.white, sh: 1.02, base: '#5a3b24', charge: 'rings', ink: '#c39a48', shield: 'round', cloak: M.leather }
+        ][vs];
+    const makeShield = (L) => (L.shield === 'round'
+        ? roundShield({ base: L.base, charge: L.charge, chargeColor: L.ink })
+        : kiteShield({ base: L.base, charge: L.charge, chargeColor: L.ink }));
     g.add(contactShadow(mounted ? 0.85 : 0.42, mounted ? 0.22 : 0.4));
     if (kind === 'ayyubid-spearman') {
         const b = body({ side: 'ayyubid', coat: LOOK.coat, tunic: LOOK.tunic, wrap: LOOK.wrap, cloak: LOOK.cloak || null, helm: LOOK.helm || null, tone: v % 4, grey: v % 5 === 3, seed: v });
@@ -1128,14 +1062,14 @@ export function buildUnit(kind, v = 0, variant = null) {
         g.userData.legs = b.userData.legs;
         g.add(b);
         const sh = makeShield(LOOK); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86 * LOOK.sh); g.add(sh);
-        rig(g, sword(0.95), HAND_R, 'chop', b.userData.arms.R);
+        rig(g, sword(0.80), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'ayyubid-swordsman') {
         const b = body({ side: 'ayyubid', coat: LOOK.coat, tunic: LOOK.tunic, wrap: LOOK.wrap, cloak: LOOK.cloak || null, helm: LOOK.helm || null, tone: v % 4, grey: v % 5 === 1, seed: v + 7 });
         g.userData.legs = b.userData.legs;
         g.add(b);
         const sh = makeShield(LOOK); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh);
-        rig(g, sword(0.98), HAND_R, 'chop', b.userData.arms.R);
+        rig(g, saif(0.78), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'crusader-spearman') {
         const b = body({
@@ -1197,7 +1131,7 @@ export function buildUnit(kind, v = 0, variant = null) {
         b.position.set(0, 0.62, 0.02); g.add(b);
         // the lance is gripped in the rider's forward hand, which sits at the reins in his lap
         rig(g, spear(2.45, 0.85), [0.2, 1.67, 0.39], 'thrust');
-        const sh = kiteShield(); sh.position.set(-0.37, 1.5, 0.3); sh.rotation.y = 0.28; sh.scale.setScalar(0.86); g.add(sh);
+        const sh = kiteShield({ base: '#9c2b23', charge: 'cross', chargeColor: '#efe9dd' }); sh.position.set(-0.37, 1.5, 0.3); sh.rotation.y = 0.28; sh.scale.setScalar(0.86); g.add(sh);
     }
     // the man's own body group, kept where the app can find it: a blow turns his shoulders and
     // hips and brings his weight onto the front foot, and that has to happen inside the unit so

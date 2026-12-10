@@ -1,11 +1,12 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-l';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-l';
-import { citadelScene } from './citadel.js?v=b10dec-l';
-import { createSound } from './sound.js?v=b10dec-l';
+import * as THREE from './three.module.js?v=b10dec-q';
+import { M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-q';
+import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-q';
+import { citadelScene } from './citadel.js?v=b10dec-q';
+import { createSound } from './sound.js?v=b10dec-q';
 
-const BUILD = 'b10dec-l';
+const BUILD = 'b10dec-q';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -25,6 +26,164 @@ const startBtn = document.getElementById('start-btn');
 const startArmies = document.getElementById('start-armies');
 const startNote = document.getElementById('start-note');
 const chargeBtn = document.getElementById('charge');
+const cards = document.getElementById('deploy-cards');
+const cells = document.getElementById('deploy-cells');
+const hitLayer = document.getElementById('hit-labels');
+const squads = [];
+const slots = [];
+const hitLabels = [];
+let selectedSquad = -1;
+let dragSquad = null;
+let hitCursor = 0;
+const screenPoint = new THREE.Vector3();
+
+function drawSquad(sq) {
+    const at = slots[sq.slot];
+    const per = Math.ceil(sq.men.length / Math.ceil(sq.men.length / 4));
+    sq.men.forEach((u, i) => {
+        const row = Math.floor(i / per), c = i % per;
+        const count = Math.min(per, sq.men.length - row * per);
+        const x = at.x + (c - (count - 1) / 2) * 1.23;
+        const z = at.z + (row - (Math.ceil(sq.men.length / per) - 1) / 2) * 1.14 * at.dir;
+        u.mesh.position.set(x, groundHeight(x, z) + 0.02, z);
+    });
+}
+
+function paintDeployment(hover = -1) {
+    cards.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(i === selectedSquad)));
+    slots.forEach((slot, i) => {
+        const occupant = squads.find(sq => sq.slot === i);
+        slot.btn.textContent = occupant ? occupant.short : '+';
+        slot.btn.classList.toggle('empty', !occupant);
+        slot.btn.classList.toggle('hover', i === hover);
+        slot.btn.setAttribute('aria-label', `${i < 3 ? 'Front' : 'Rear'} square ${i % 3 + 1}: ${occupant?.name ?? 'empty'}`);
+    });
+}
+
+function moveSquad(i, j) {
+    const sq = squads[i], at = slots[j];
+    if (!sq || !at || started) return;
+    const old = sq.slot, occupant = squads.find(v => v !== sq && v.slot === j);
+    if (occupant) { occupant.slot = old; drawSquad(occupant); }
+    sq.slot = j; drawSquad(sq);
+    selectedSquad = -1;
+    paintDeployment();
+}
+
+function resetDeployment() {
+    selectedSquad = -1;
+    dragSquad = null;
+    squads.length = slots.length = 0;
+    cards.replaceChildren(); cells.replaceChildren();
+    const my = units.filter(u => u.side === SET.playerSide);
+    const dir = SET.playerSide === 'ayyubid' ? 1 : -1;
+    const gap = SET.gap;
+    for (let i = 0; i < 6; i++) {
+        const btn = document.createElement('button');
+        btn.type = 'button'; btn.className = 'deploy-cell'; btn.dataset.slot = i;
+        btn.addEventListener('click', () => {
+            if (selectedSquad >= 0) moveSquad(selectedSquad, i);
+            else {
+                selectedSquad = squads.findIndex(sq => sq.slot === i);
+                paintDeployment();
+            }
+        });
+        slots.push({ x: (i % 3 - 1) * 4.65 * dir, z: (gap + (i < 3 ? -2.35 : 4.1)) * dir, dir, btn });
+        cells.appendChild(btn);
+    }
+    const groups = [
+        ['Spears', 'SP', 0, u => !u.mounted && u.role === 'spear'],
+        ['Swords', 'SW', 2, u => !u.mounted && u.role === 'sword'],
+        ['Ranged', 'RA', 4, u => !u.mounted && u.role !== 'spear' && u.role !== 'sword'],
+        ['Leader', 'LD', 5, u => u.mounted],
+    ];
+    for (const [name, short, slot, filter] of groups) {
+        const men = my.filter(filter);
+        if (!men.length) continue;
+        const sq = { name, short, slot, men }, i = squads.push(sq) - 1;
+        drawSquad(sq);
+        const btn = document.createElement('button'), count = document.createElement('b');
+        btn.className = 'squad-card'; btn.type = 'button'; btn.textContent = name;
+        count.textContent = men.length; btn.appendChild(count); cards.appendChild(btn);
+        btn.addEventListener('click', e => { if (!e.detail) { selectedSquad = i; paintDeployment(); } });
+        btn.addEventListener('pointerdown', e => {
+            if (dragSquad || e.button !== 0) return;
+            btn.setPointerCapture(e.pointerId);
+            dragSquad = { id: e.pointerId, i, x: e.clientX, y: e.clientY, moved: false };
+            selectedSquad = i; paintDeployment();
+        });
+        const slotUnder = e => {
+            const hit = document.elementFromPoint(e.clientX, e.clientY)?.closest('.deploy-cell');
+            if (hit) return Number(hit.dataset.slot);
+            if (document.getElementById('deploy-tray').contains(document.elementFromPoint(e.clientX, e.clientY))) return -1;
+            let j = -1, best = 46;
+            slots.forEach((at, k) => {
+                if (at.btn.hidden) return;
+                const r = at.btn.getBoundingClientRect(), d = Math.hypot(e.clientX - r.x - r.width / 2, e.clientY - r.y - r.height / 2);
+                if (d < best) { best = d; j = k; }
+            });
+            return j;
+        };
+        let lastHover = -1;
+        btn.addEventListener('pointermove', e => {
+            if (dragSquad?.id !== e.pointerId) return;
+            if (Math.hypot(e.clientX - dragSquad.x, e.clientY - dragSquad.y) > 7) dragSquad.moved = true;
+            if (!dragSquad.moved) return;
+            const j = slotUnder(e);
+            if (j !== lastHover) { lastHover = j; paintDeployment(j); }
+        });
+        const release = e => {
+            if (dragSquad?.id !== e.pointerId) return;
+            const j = dragSquad.moved && e.type === 'pointerup' ? slotUnder(e) : -1;
+            dragSquad = null; lastHover = -1;
+            if (j >= 0) moveSquad(i, j); else paintDeployment();
+        };
+        btn.addEventListener('pointerup', release);
+        btn.addEventListener('pointercancel', release);
+        btn.addEventListener('lostpointercapture', release);
+    }
+    paintDeployment();
+}
+
+function drawDeployment() {
+    camera.updateMatrixWorld();
+    const trayTop = document.getElementById('deploy-tray').offsetTop;
+    for (const at of slots) {
+        screenPoint.set(at.x, groundHeight(at.x, at.z) + 0.10, at.z).project(camera);
+        const x = (screenPoint.x + 1) * innerWidth / 2, y = (1 - screenPoint.y) * innerHeight / 2;
+        at.btn.hidden = screenPoint.z > 1;
+        at.btn.style.left = `${Math.max(27, Math.min(innerWidth - 27, x))}px`;
+        at.btn.style.top = `${Math.max(113, Math.min(trayTop - 26, y))}px`;
+    }
+}
+
+function resetHitLabels() {
+    for (const h of hitLabels) { h.life = 0; h.el.hidden = true; }
+    hitCursor = 0;
+}
+function showHit(u, damage) {
+    const i = hitCursor++ % 48;
+    if (!hitLabels[i]) {
+        const el = document.createElement('span'); hitLayer.appendChild(el);
+        hitLabels[i] = { el };
+    }
+    const h = hitLabels[i], p = u.mesh.position;
+    h.x = p.x; h.y = p.y + (u.mounted ? 2.0 : 1.55); h.z = p.z;
+    h.life = elapsed + 0.58;
+    h.el.textContent = Math.max(1, Math.round(damage));
+}
+function drawHitLabels() {
+    for (const h of hitLabels) {
+        if (over || h.life <= elapsed) { h.el.hidden = true; continue; }
+        const t = (h.life - elapsed) / 0.58;
+        screenPoint.set(h.x, h.y + (1 - t) * 0.9, h.z).project(camera);
+        h.el.hidden = screenPoint.z > 1 || Math.abs(screenPoint.x) > 1 || Math.abs(screenPoint.y) > 1;
+        if (h.el.hidden) continue;
+        const x = (screenPoint.x + 1) * innerWidth / 2, y = (1 - screenPoint.y) * innerHeight / 2;
+        h.el.style.transform = `translate(${x}px, ${y}px) translateX(-50%)`;
+        h.el.style.opacity = Math.min(1, t * 2.6);
+    }
+}
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
@@ -49,7 +208,7 @@ const sunLight = sun(scene);
 // the sun's shadow camera follows what the camera is looking at, so the shadows stay sharp
 // where the fight is instead of being pinned to the middle of the map
 const sunTarget = new THREE.Vector3(0, 0, 0);
-const SUN_OFFSET = new THREE.Vector3(-11, 15, -7);
+const field = createField(scene, { renderer, groundHeight });
 
 // contact darkening: a soft dark patch where a body meets the ground. A shadow map alone
 // leaves a man looking pasted on, because the darkest part of the contact is under his feet.
@@ -119,6 +278,7 @@ let over = null;
 // the battle does not begin by itself: the opening beat holds it until he taps, which also gives
 // the phone the gesture it needs before it will play any sound at all
 let started = false;
+let paused = false;
 let chargeUsed = false;   // one charge a battle: the button is spent the moment he presses it
 
 // arrows in flight, and the counters the combat pass is judged on
@@ -198,7 +358,8 @@ function listFor(side) {
 let unitSeq = 0;
 function spawn(kind, side, x, z, variant) {
     const seq = unitSeq++;
-    const vv = variant === undefined ? seq % 6 : variant;
+    // nine looks a side now: six would hide the last three and the ranks would repeat
+    const vv = variant === undefined ? seq % 9 : variant;
     const stone = kind.includes('sling');
     const mesh = buildUnit(kind, seq, vv);
     const mounted = kind.includes('mounted') || kind.includes('horsearcher');
@@ -310,16 +471,27 @@ function alignOne(u) {
 function alignWeapons() { for (const u of units) alignOne(u); }
 
 const hero = () => 'ayyubid-horsearcher';
-// the drum bed leads the army in and stops when steel meets steel, so it never competes with the
-// clash he called awful. clashBegun latches once per battle.
-let clashBegun = false;
-function clashBegin() {
-    if (clashBegun) return;
-    clashBegun = true;
-    if (window.__sound) window.__sound.bedStop(0.45);
+let openSoundBeat = 0;
+const OPEN_SOUND = [0.18, 0.80, 2.32, 4.70];
+function approachSound() {
+    const t = OPEN_SOUND[openSoundBeat];
+    if (t === undefined || elapsed < t || snd.drumState()?.locked !== false) return;
+    const cue = openSoundBeat++, at = snd.ctx.currentTime + 0.01;
+    if (cue === 1 || cue === 3) snd.bird(at, cue === 1 ? 0.027 : 0.022, cue === 1 ? 1 : 0.83);
+    else {
+        const hs = units.filter(u => u.mounted && !u.dead);
+        if (hs.length) {
+            const u = hs[cue === 0 ? 0 : hs.length - 1], p = u.mesh.position;
+            const g = snd.falloff(Math.hypot(p.x - cam.tx, p.z - cam.tz));
+            snd.horseShift(at, 0.15 * g);
+        }
+    }
 }
 function build() {
-    clashBegun = false;
+    openSoundBeat = 0;
+    snd.resetDrums();
+    field.reset();
+    paused = false;
     started = false;
     // a rebuild hands the old men back to the GPU before building new ones: the merged bodies,
     // the head parts, the shields and each man's contact shadow are his own geometry and texture,
@@ -339,6 +511,7 @@ function build() {
     // never a timer, never the render loop, never the end of a drag
     chargeUsed = false;
     if (chargeBtn) chargeBtn.classList.add('hide');
+    if (speedBtn) speedBtn.classList.add('hide');
     cam.manual = false; cam.freeze = false;
     cam.yaw = 0; cam.pitch = innerWidth < innerHeight ? 0.50 : 0.56;
     cam.yawS = cam.yaw; cam.pitchS = cam.pitch;
@@ -381,6 +554,8 @@ function build() {
     SET.startCount = { ayyubid: units.filter(u => u.side === 'ayyubid').length,
                        crusader: units.filter(u => u.side === 'crusader').length };
     hud.innerHTML = counts();
+    resetHitLabels();
+    resetDeployment();
     openBeat();
 }
 
@@ -399,8 +574,8 @@ function openBeat() {
     startArmies.innerHTML = `${SIDE_NAME[p]} ${c[p]}` + `<span class="sep">·</span>` + `${c[e]} ${SIDE_NAME[e]}`;
     // the swap is a challenge, never a claim about what happened at Hattin
     startNote.textContent = p === 'crusader'
-        ? 'You lead the Crusaders. Do what they could not at Hattin.'
-        : 'Command the Ayyubid line. You have one order: the charge.';
+        ? 'Do what they could not at Hattin. Drag or tap to deploy.'
+        : 'Drag a squad to a square, or tap the squad then the square.';
     startEl.classList.remove('off');
 }
 
@@ -432,11 +607,13 @@ function releaseCharge() {
 function beginBattle() {
     if (started) return;
     started = true;
+    snd.resume();
+    snd.startDrums(() => +elapsed.toFixed(3));
     startEl.classList.add('off');
     chargeUsed = false;
     if (speedBtn) speedBtn.classList.remove('hide');
     if (chargeBtn) { chargeBtn.innerHTML = 'Charge<span class="pip">1</span>'; chargeBtn.classList.remove('spent'); chargeBtn.classList.remove('hide'); }
-    try { if (window.__sound) { window.__sound.tap(); window.__sound.bedStart(0.5); } } catch (err) { }
+    try { if (window.__sound) { window.__sound.tap(); } } catch (err) { }
     acc = 0;
     try { clock.getDelta(); } catch (err) { }
 }
@@ -448,6 +625,7 @@ function saveRecord(r) { try { localStorage.setItem('sh3d.record', JSON.stringif
 
 function endBattle() {
     if (over) return;
+    snd.cutoffDrums(+elapsed.toFixed(3), 'battle-ended');
     const p = SET.playerSide, e = other(p);
     const pa = alive(p), ea = alive(e);
     let won;
@@ -549,10 +727,9 @@ window.__stage = 'sound';
 // "loading" because a sound could not be built is worse than a silent battle
 function silentSound() {
     const noop = () => null, p = Promise.resolve(0);
-    return { ctx: { currentTime: 0, state: 'closed' }, ready: p, bedReady: p,
+    return { ctx: { currentTime: 0, state: 'closed' }, ready: p,
         resume: () => {}, hoof: noop, boot: noop, bow: noop, thud: noop, play: noop,
-        ambience: () => false, horn: noop, bedStart: () => false, bedStop: () => false,
-        bedLevel: () => 0, hasBuf: () => false, tap: () => {}, renderDrumsWav: noop,
+        tap: () => {}, resetDrums: noop, startDrums: noop, cutoffDrums: noop, drumState: noop, bird: noop, horseShift: noop,
         setMuted: v => v, isMuted: () => true, falloff: () => 0 };
 }
 let snd;
@@ -561,7 +738,7 @@ try { snd = createSound(); } catch (err) {
     window.__audioError = String((err && err.message) || err);
     console.warn('audio off:', err);
 }
-snd.ready.then(list => { window.__sfxList = list; snd.ambience(true); snd.bedStart(0.5); });
+snd.ready.then(list => { window.__sfxList = list; });
 window.__sound = snd;
 // a visible mute control: shows its state, persists across reloads, and the M key is the
 // shortcut for the same action rather than the only way in
@@ -609,7 +786,7 @@ if (speedBtn) speedBtn.addEventListener('click', e => { e.stopPropagation(); snd
 if (chargeBtn) chargeBtn.addEventListener('click', e => { e.stopPropagation(); snd.resume(); releaseCharge(); });
 addEventListener('keydown', e => { if (e.key === 's' || e.key === 'S') cycleSpeed(); });
 window.__speed = cycleSpeed;
-addEventListener('pointerdown', () => { snd.resume(); if (!clashBegun) snd.bedStart(0.5); }, { once: true });
+addEventListener('pointerdown', () => { snd.resume(); }, { once: true });
 
 // one footfall per half stride on foot, one per quarter stride mounted: the beats come
 // from the same phase that swings the legs, so they cannot drift from the feet
@@ -625,6 +802,7 @@ function footfall(u) {
     const now = snd.ctx.currentTime + 0.005;
     if (u.mounted) snd.hoof(now, g, 0.35 + Math.random() * 0.5);
     else snd.boot(now, g);
+    field.dust.foot(u.mesh.position.x, u.mesh.position.z, u.mounted);
 }
 
 // one arrow from u at t: the string releases now, the arrow lands a beat later
@@ -635,8 +813,14 @@ function shoot(u, t) {
     const d = Math.hypot(u.mesh.position.x - cam.tx, u.mesh.position.z - cam.tz);
     const g = snd.falloff(d);
     const t0 = snd.ctx.currentTime + 0.01;
-    snd.bow(t0, 0.42 * g, 0.94 + Math.random() * 0.12);
-    snd.play('arrow', 0.3 * g, 0.95 + Math.random() * 0.12);
+    const releasePitch = 0.94 + Math.random() * 0.12, flightPitch = 0.95 + Math.random() * 0.12;
+    if (!u.stone) {
+        snd.bow(t0, 0.60 * g, releasePitch);
+        snd.play('arrow', 0.34 * g, flightPitch, t0 + 0.065);
+    } else {
+        // Keep the simulation random stream aligned with p's sample selection.
+        Math.random(); Math.random();
+    }
     if (u.stone) snd.thud(t0, 0.16 * g, 0.72 + Math.random() * 0.1);
     const stone = !!u.stone;
     const from = new THREE.Vector3(u.mesh.position.x, u.mesh.position.y + (u.mounted ? 2.05 : (stone ? 1.75 : 1.6)), u.mesh.position.z);
@@ -850,6 +1034,7 @@ function applyStrikes() {
     if (!strikeBatch.length) return;
     const batch = strikeBatch;
     strikeBatch = [];
+    snd.cutoffDrums(+elapsed.toFixed(3));
     // what each man was doing when the blows landed, read before anything changes
     const pre = new Map();
     for (const s of batch) if (!pre.has(s.tg)) pre.set(s.tg, s.tg.swing);
@@ -857,6 +1042,7 @@ function applyStrikes() {
     for (const s of batch) {
         if (s.tg.winded > 0) s.dmg *= WINDED_TAKE;
         s.tg.hp -= s.dmg;
+        showHit(s.tg, s.dmg);
         // he takes it in the body: a rock back away from the blow, a turn off the line of it, and
         // what the steel knocks off the point of impact. This is the recoil, and without it a
         // man whose hit points fell is a man whose hit points fell
@@ -879,7 +1065,9 @@ function applyStrikes() {
         }
         const dd = Math.hypot(s.u.mesh.position.x - cam.tx, s.u.mesh.position.z - cam.tz);
         if (dd < 26) snd.play('clash', snd.falloff(dd) * 0.5, 0.95 + Math.random() * 0.1);
-        clashBegin();   // the first blow struck is the clash: the drums get out of the way here
+        if (dd < 26) field.dust.contact(s.tg.mesh.position.x, s.tg.mesh.position.y + 1.15,
+            s.tg.mesh.position.z, Math.min(0.82, 0.24 + s.dmg / 34));
+        if (dd < 14) field.kick(Math.min(0.05, 0.012 + s.dmg / 900) * (1 - dd / 14));
     }
     // then every death, including two men who killed each other in the same frame
     for (const s of batch) {
@@ -948,6 +1136,7 @@ function layDead(u, dt) {
     if (u.fall >= 1) return;
     u.fallT = (u.fallT || 0) + dt;
     const t = u.fallT;
+    if (t >= FALL_TIP && t - dt < FALL_TIP) field.dust.fall(u.mesh.position.x, u.mesh.position.z);
     const k = Math.min(1, t / FALL_TIP);
     let ang = -(Math.PI * 0.5) * Math.pow(k, 1.7);   // the tip accelerates: he is falling, not leaning
     let dip = 0;
@@ -979,6 +1168,7 @@ function layDead(u, dt) {
 }
 
 function step(dt) {
+    if (!started) return;
     stepPuffs(dt);
     // the fallen keep falling after the battle is decided: a man left standing upright on the
     // victory screen is a defect anyone can see, and it is where a spear seems to hang in the air
@@ -992,6 +1182,7 @@ function step(dt) {
     const _deadBefore = units.filter(u => u.dead).length;
     const _dmgBefore = combat.damageEvents || 0;
     elapsed += dt;
+    approachSound();
     for (const u of units) { u.px = u.mesh.position.x; u.py = u.mesh.position.y; u.pz = u.mesh.position.z; }
     // the charge window, then the winded spell that follows it
     for (const u of units) {
@@ -1164,11 +1355,13 @@ function step(dt) {
             ar.mesh.position.z = ar.aim.z + Math.sin(ang) * r;
             ar.mesh.position.y = groundHeight(ar.mesh.position.x, ar.mesh.position.z) + 0.05;
             ar.mesh.rotateX(Math.PI * 0.5);
+            field.dust.arrow(ar.mesh.position.x, ar.mesh.position.z);
         }
         const dd = Math.hypot(ar.mesh.position.x - cam.tx, ar.mesh.position.z - cam.tz);
         const g = snd.falloff(dd);
         if (outcome === 'hit') {
             tg.hp -= ar.dmg;
+            showHit(tg, ar.dmg);
             tg.flinch = FLINCH_TIME * 0.8;
             tg.flinchSide = Math.random() < 0.5 ? -1 : 1;
             puff(ar.mesh.position.x, ar.mesh.position.y, ar.mesh.position.z, 1, 0.18, 0.3, 0.4, false);
@@ -1232,6 +1425,7 @@ let pinch0 = 0, dragId = null, lx = 0, ly = 0;
 const canvas = renderer.domElement;
 
 canvas.addEventListener('pointerdown', e => {
+    if (!started) return;
     try { canvas.setPointerCapture(e.pointerId); } catch {}
     if (dragId === null) { dragId = e.pointerId; lx = e.clientX; ly = e.clientY; }
     else pinch0 = 0;
@@ -1239,6 +1433,7 @@ canvas.addEventListener('pointerdown', e => {
 });
 const pointers = new Map();
 canvas.addEventListener('pointermove', e => {
+    if (!started) return;
     if (!pointers.has(e.pointerId)) return;
     pointers.set(e.pointerId, [e.clientX, e.clientY]);
     if (pointers.size >= 2) {
@@ -1269,7 +1464,7 @@ canvas.addEventListener('pointerup', up);
 canvas.addEventListener('pointercancel', up);
 canvas.addEventListener('wheel', e => {
     e.preventDefault();
-    zoomAt(e.clientX, e.clientY, 1 + Math.sign(e.deltaY) * 0.08);
+    if (started) zoomAt(e.clientX, e.clientY, 1 + Math.sign(e.deltaY) * 0.08);
 }, { passive: false });
 canvas.addEventListener('click', () => { if (over) build(); });
 
@@ -1346,6 +1541,13 @@ function clampAim() {
 }
 
 function placeCamera(dt) {
+    if (!started && !cam.freeze) {
+        const dir = SET.playerSide === 'ayyubid' ? 1 : -1;
+        const d = innerWidth / innerHeight < 0.55 ? 41 : 31;
+        camera.position.set(0, d * 0.83, (SET.gap * 0.52 + d * 0.56) * dir);
+        camera.lookAt(0, 0, SET.gap * 0.52 * dir);
+        return;
+    }
     // keep the fight in frame: aim at the middle of the living
     const live = units.filter(u => !u.dead);
     if (live.length && !cam.freeze) {
@@ -1399,7 +1601,6 @@ build();
 window.__stage = 'built';
 const clock = new THREE.Clock();
 let acc = 0;
-let paused = false;
 function frame() {
     requestAnimationFrame(frame);
     const dt = Math.min(0.05, clock.getDelta());
@@ -1412,6 +1613,7 @@ function frame() {
         if (n >= 24) acc = 0;
     }
     placeCamera(dt);
+    if (started) field.update(dt, camera, cam);
     // the sun follows the point the camera is looking at, and every contact patch is pinned to
     // the ground under its man, including after he has fallen
     sunTarget.set(cam.tx, 0, cam.tz);
@@ -1422,12 +1624,15 @@ function frame() {
         u.contact.position.set(u.mesh.position.x, groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.015, u.mesh.position.z);
     }
     renderer.render(scene, camera);
+    if (!started) drawDeployment();
+    drawHitLabels();
     window.__stage = 'frame';
 }
 frame();
 
 window.__battle = {
     ready: true,
+    fieldDust: () => field.dust.live(),
     comp: () => JSON.parse(JSON.stringify(SET.comp)),
     compose: (obj) => {
         if (obj) for (const side of ['ayyubid', 'crusader']) if (obj[side]) Object.assign(SET.comp[side], obj[side]);
@@ -1694,13 +1899,6 @@ window.__battle = {
         return { x: Math.round((v.x * 0.5 + 0.5) * canvas.clientWidth), y: Math.round((-v.y * 0.5 + 0.5) * canvas.clientHeight) };
     },
     camState: () => ({ dist: +cam.dist.toFixed(2), manual: !!cam.manual, tx: +cam.tx.toFixed(2), tz: +cam.tz.toFixed(2), yaw: +cam.yaw.toFixed(3), yawS: +(cam.yawS ?? cam.yaw).toFixed(3), pitch: +cam.pitch.toFixed(3), pitchS: +(cam.pitchS ?? cam.pitch).toFixed(3) }),
-    // what the drum bed is doing right now, for a check that can be stated as a number
-    bedState: () => ({
-        clashBegun,
-        level: window.__sound ? window.__sound.bedLevel() : null,
-        t: window.__sound ? +window.__sound.ctx.currentTime.toFixed(2) : null,
-        elapsed: +elapsed.toFixed(2)
-    }),
     // where the fallen are, so a check can point a camera at a body and its dropped weapon
     deadAt: () => units.filter(u => u.dead).map(u => [u.kind, +u.mesh.position.x.toFixed(2), +u.mesh.position.z.toFixed(2)]),
     spearSize: () => {
