@@ -191,6 +191,53 @@ def build(lang):
             if blk in page:
                 continue
             page = page.replace('</body>', blk + '\n</body>', 1)
+        # the style blocks that chrome is drawn with. The game page's main stylesheet also
+        # carries the stage, the grid and the page-level body rules, so only the rules that name
+        # the chrome are lifted out of it; the chrome-only blocks are taken whole.
+        KEYS = (".b2-hd", ".b2-gbar", ".b2-mk", ".b2-bmk", ".b2-lg", ".b2-srch", ".b2-sq",
+                ".b2-bm", ".mnu-btn", ".dw-scrim", ".dw-", ".dw{", "#navDrawer")
+        def chunks(css):
+            out, depth, buf = [], 0, ""
+            for ch in css:
+                buf += ch
+                if ch == "{":
+                    depth += 1
+                elif ch == "}":
+                    depth -= 1
+                    if depth == 0:
+                        out.append(buf)
+                        buf = ""
+            if buf.strip():
+                out.append(buf)
+            return out
+        def keep(css):
+            kept = []
+            for c in chunks(css):
+                head = c.split("{", 1)[0]
+                if head.strip().startswith("@media") or head.strip().startswith("@supports"):
+                    inner = c[c.find("{") + 1:c.rfind("}")]
+                    sub = keep(inner)
+                    if sub:
+                        kept.append(head + "{" + sub + "}")
+                elif any(k in head for k in KEYS):
+                    kept.append(c)
+            return "".join(kept)
+        for m0 in re.finditer(r'<style([^>]*)>(.*?)</style>', gh0, re.S):
+            attrs, body = m0.group(1), m0.group(2)
+            whole = ('dwCss' in attrs) or ('hdr-mark' in attrs)
+            css = body if whole else keep(body)
+            if not css.strip():
+                continue
+            tag = "<style%s>%s</style>" % (attrs, css)
+            if tag in page:
+                continue
+            page = page.replace('</head>', tag + '\n</head>', 1)
+        # the two scripts the chrome's buttons run on: the drawer and the globe's menu
+        for m0 in re.finditer(r'<script[^>]*(?:id="dwJs"|data-fx="langmenu")[^>]*>.*?</script>', gh0, re.S):
+            blk = m0.group(0)
+            if blk in page:
+                continue
+            page = page.replace('</body>', blk + '\n</body>', 1)
         # the style blocks that chrome is drawn with; the template's older copy has none of them
         for m0 in re.finditer(r'<style[^>]*>.*?</style>', gh0, re.S):
             blk = m0.group(0)
