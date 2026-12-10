@@ -75,8 +75,11 @@ def build(row, lang):
     # title, meta, canonical
     label = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]
     s = re.sub(r"<title>.*?</title>", "<title>%s</title>" % title.replace("&", "&amp;"), s, count=1, flags=re.S)
-    s = re.sub(r'<meta name="description" content="[^"]*"',
-               '<meta name="description" content="%s">' % title.replace('"', "&quot;"), s, count=1)
+    # The pattern stops before the tag's own closing ">", so the replacement must not add a
+    # second one: a doubled ">" ends the head early and every following <link> lands in the
+    # body, which renders as a stray ">" glyph at the top of the page.
+    s = re.sub(r'<meta name="description" content="[^"]*"(?=>)',
+               '<meta name="description" content="%s"' % title.replace('"', "&quot;"), s, count=1)
     # any social meta still naming the donor becomes the provider's title
     s = re.sub(r'(<meta (?:property|name)="(?:og|twitter):[a-z:]+" content=")[^"]*(1941|Frozen Front|المتجمدة)[^"]*(")',
                lambda m: m.group(1) + title + m.group(3), s)

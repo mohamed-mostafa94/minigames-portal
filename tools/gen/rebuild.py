@@ -68,6 +68,10 @@ STEPS = [
     # assets/site.js that the steps above patch.
     # The tag pages copy the shell of the shelf they sit beside, so they are built last:
     # every footer and header correction above is already in the page they read.
+    # The featured row is rewritten late, after every homepage rewrite, so the four cards
+    # and their order cannot be dropped by a later step.
+    "fix_head_stray_gt.py",
+    "fix_featured_row.py",
     "build_tag.py",
     "build_computer.py",
     # Last of all: the cards section was deleted by instruction and has come back twice,
