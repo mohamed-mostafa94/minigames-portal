@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>try{var bgT=localStorage.getItem('bg_theme');if(bgT!=='light'&&bgT!=='dark'){bgT=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>
+
 <meta charset="utf-8">
-<meta name="build" content="b9bb8c81b7c5">
-<meta name="deploy-commit" content="3ffd28f421eb">
+<meta name="build" content="f514838795fa">
+<meta name="deploy-commit" content="d6c24c97b02b">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#421B86">
 <title>Arrow Maze</title>
@@ -13,7 +15,8 @@
   --accent:#421B86; --accent2:#7A4FE0; --ink:#383B4D; --soft:#F9F8FE; --line:#D9D6FC; --muted:#6B6F85;
   --teal:#1ED3C0; --danger:#C0392B;
   --pad:14px;
-}
+}[data-theme="light"]{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;
+ --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;color-scheme:light}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none}
 body{
@@ -164,7 +167,7 @@ h2{font-size:clamp(17px,4.6vw,22px);color:var(--accent)}
 </style>
 <script>window.GamePixConfig = { lifecycle: 'manual' };</script>
 <script src="https://integration.gamepix.com/sdk/v3/gamepix.sdk.js"></script>
-</head>
+<style data-fx="fit">.b2-gcard.b2-gcard-narrow .stage{width:min(100%,calc((72vh - 56px) * var(--gcardr,1) + 2px));max-width:100%}body:has(>.homefoot){display:flex;flex-direction:column;min-height:100dvh}body:has(>.homefoot)>.homefoot{margin-top:auto}@media (min-width:821px){.b2-gcard.b2-gcard-narrow{width:fit-content;max-width:calc(100% - 48px);margin-inline:auto}.b2-gcard.b2-gcard-narrow .stage{width:calc((100dvh - 150px) * var(--garp, var(--gcardr,1)) + 2px);max-width:calc(100vw - 48px);margin-inline:auto}.b2-gcard.b2-gcard-narrow .stage-frame{max-width:none;margin-inline:auto}}</style></head>
 <body>
 <div id="bg"></div>
 <div id="bgveil"></div>
@@ -205,7 +208,7 @@ h2{font-size:clamp(17px,4.6vw,22px);color:var(--accent)}
       <button class="icon-btn back" data-go="home"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
       <h2 id="lv-title"></h2>
       <span class="spacer"></span>
-    </header>
+     <button class="theme-btn" id="themeBtn" type="button">Theme: System</button></header>
     <div class="grid-wrap"><div id="lv-grid" class="lv-grid"></div></div>
     <footer class="pager">
       <button class="btn ghost sm" id="lv-prev">‹</button>
@@ -1477,5 +1480,6 @@ window.I18N={
 })();
 
 </script>
+<script>(function(){var b=document.getElementById('themeBtn');if(!b)return;var L=['system','light','dark'],N={system:'System',light:'Light',dark:'Dark'};function cur(){try{return localStorage.getItem('bg_theme')||'system'}catch(e){return 'system'}}function paint(){b.textContent='Theme: '+N[cur()]}b.addEventListener('click',function(){var c=cur(),n=L[(L.indexOf(c)+1)%3];try{if(n==='system')localStorage.removeItem('bg_theme');else localStorage.setItem('bg_theme',n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script>
 </body>
 </html>

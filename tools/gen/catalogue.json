@@ -3923,24 +3923,6 @@
    }
   },
   {
-   "slug": "worms-zone",
-   "cat": "shooting",
-   "label": null,
-   "title": {
-    "en": "Worms Zone online – play Worms Zone free, no download",
-    "ar": "Worms Zone عبر الإنترنت – العب Worms Zone مجاناً وبدون تحميل",
-    "fr": "Worms Zone en ligne – jouez à Worms Zone gratuit, sans téléchargement"
-   },
-   "listed_in": [
-    "shooting"
-   ],
-   "name": {
-    "en": "Worms Zone",
-    "ar": "Worms Zone",
-    "fr": "Worms Zone"
-   }
-  },
-  {
    "slug": "ww1-battle-simulator",
    "cat": "strategy",
    "label": null,

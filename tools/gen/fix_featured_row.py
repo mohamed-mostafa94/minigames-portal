@@ -46,7 +46,11 @@ def section(lang, N):
         nm = N[slug][lang]
         long = ' long' if len(nm) > 14 else ''
         cards.append(
-            '<a class="b2-c" href="%s"><span class="b2-art"><img loading="lazy" decoding="async" '
+            # eager, because these four sit above the fold: lazy let the browser defer them and the
+            # card painted the hexagon placeholder until they arrived, which read as a lost logo.
+            # The flat background is the same reason: no hexagon behind a featured card at all.
+            '<a class="b2-c" href="%s"><span class="b2-art" style="background:var(--sf)">'
+            '<img loading="eager" fetchpriority="high" decoding="async" '
             'src="%s" alt="%s" width="480" height="480" style="object-fit:cover"></span>'
             '<span class="b2-nm%s" style="min-height:2.7em;line-height:1.35;overflow-wrap:anywhere">%s</span></a>' % (href, icon, nm.replace('"', "&quot;"), long, nm))
     return (MARK + '<section class="feat" style="padding:0 10px"><h2 class="b2-grph">%s</h2>'
