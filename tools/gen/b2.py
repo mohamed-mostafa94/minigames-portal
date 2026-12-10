@@ -218,10 +218,14 @@ a{color:inherit;text-decoration:none}
 .b2-sub{margin:0;padding:0 12px 10px;font-size:12.5px;line-height:1.5;color:var(--mut)}
 .b2-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}
 .b2-c{min-width:0;display:block;position:relative}
-.b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--sf);
+.b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:12px;overflow:hidden;background:#fff;
  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Cg transform='translate(65 65) scale(4.5833)'%3E%3Cpath d='M12 1.5 22 6.8v10.4L12 22.5 2 17.2V6.8z' fill='%237A4FE0'/%3E%3Cpath d='M12 1.5 22 6.8 12 12.2 2 6.8z' fill='%231ED3C0'/%3E%3Cpath d='M12 12.2 22 6.8v10.4L12 22.5z' fill='%235B35B8'/%3E%3C/g%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:60% auto;
- box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
-.b2-c .b2-art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;color:transparent}
+ /* one card frame, everywhere a game card appears: a 4px white mat with a 1px edge, and the
+ art cropped inside it so a border a publisher painted into the artwork falls outside the box.
+ The mat thickness is one number, so our full-bleed covers and a publisher's bordered art read
+ the same width. */
+ border:4px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.14)}
+.b2-c .b2-art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;color:transparent;transform:scale(1.06);transform-origin:center}
 /* The name sits under the tile, never on it: the cover art carries the logo, and the
  label box was sitting on top of it. Two lines, muted, ellipsised when even two lines
  will not hold it: at 390 a quarter of the names were losing their ending on one line. */

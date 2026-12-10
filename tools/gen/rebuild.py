@@ -53,7 +53,6 @@ STEPS = [
     "fix_expand_back.py",
     "fix_poster_fit.py",
     "fix_stage_orientation.py",
-    "fix_tile_frame.py",
     "fix_embed_encode.py",
     "fix_play_hint.py",
     "fix_cover_swap.py",
@@ -261,6 +260,7 @@ STEPS = [
     "stamp_build.py",
     # last, so it inherits the chrome the earlier passes build
     # Last of all: a two-half build drops the row if anything after it rewrites the homepage.
+    "fix_tile_frame.py",
     "fix_featured_row.py",
     "check_featured_row.py",
 ]

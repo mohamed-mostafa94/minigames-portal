@@ -17,6 +17,10 @@ CSS = ('<style data-fx="tileframe">'
  '.b2-c .b2-art{position:relative;container-type:inline-size}'
  '.b2-c .b2-art::after{content:"";position:absolute;inset:0;border-radius:inherit;'
  'box-shadow:inset 0 0 0 calc(4.6cqw) #FAF4E1;pointer-events:none;z-index:3}'
+ '/* the art is cropped inside the card so a border a publisher painted into the image falls'
+ '   outside the visible box: without this a GamePix cover shows its own white edge plus the'
+ '   cream band and reads twice as thick as our full-bleed art */'
+ '.b2-c .b2-art img{transform:scale(1.1);transform-origin:center}'
  '</style>')
 
 OLD = re.compile(r'<style data-fx="tileframe">.*?</style>', re.S)
@@ -28,7 +32,7 @@ def main():
         if p.parts[0] in ('dist', 'proto'):
             continue
         s = p.read_text(encoding='utf-8')
-        if 'class="b2-art"' not in s:
+        if 'b2-art' not in s:
             continue
         if OLD.search(s):
             new = OLD.sub(lambda m: CSS, s, count=1)
