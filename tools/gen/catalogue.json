@@ -6965,6 +6965,24 @@
     "ar": "Cycle Extreme",
     "fr": "Cycle Extreme"
    }
+  },
+  {
+   "slug": "fish-rain",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Fish Rain - Free Fishing Game",
+    "ar": "Fish Rain - لعبة صيد سمك مجانية",
+    "fr": "Fish Rain - jeu de pêche gratuit"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Fish Rain",
+    "ar": "Fish Rain",
+    "fr": "Fish Rain"
+   }
   }
  ]
 }

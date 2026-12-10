@@ -3093,5 +3093,19 @@
   "checked_at": "2026-12-10T03:30:00.000Z",
   "verdict": "OWN",
   "verdict_reason": "our own web build of Al-Naji; portrait 1080x1920 screenshots; splash keeps its Arabic name"
+ },
+ "fish-rain": {
+  "slug": "fish-rain",
+  "cat": "sports",
+  "host": "play.gamepix.com",
+  "u": "https://play.gamepix.com/fish-rain/embed?sid=99N79",
+  "title": "Fish Rain",
+  "w": 800,
+  "h": 600,
+  "provider_url_checked": "https://play.gamepix.com/fish-rain/embed?sid=99N79",
+  "checked_at": "2026-12-10T10:49:00.000Z",
+  "verdict": "PLAYS",
+  "verdict_reason": "Play-checked 10 Dec 12:49: starts and plays. In-game shop icons bounce back to the title screen.",
+  "consent_gated_unplayed": false
  }
 }
