@@ -13,6 +13,7 @@ Usage:
   python3 tools/gen/build_gm.py spin-unlock --dry      # writes to /tmp/build-preview
 """
 import re, json, sys, pathlib
+from urllib.parse import quote, quote_plus
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import b2chrome  # noqa: E402
@@ -2408,9 +2409,11 @@ def build(slug, lang, dry=False):
         s = s[:m.start()] + m.group(1) + '<a href="%s">%s</a>' % (spec["crumb_href"], lab[LANGS.index(lang)]) + s[m.end():]
     # the embed
     pp = "../../../play-ext" if lang in ("ar", "fr") else "../../play-ext"
+    # the whole embed URL is one value: encode ? and & inside it as well, or play-ext reads the
+    # tail of the game's own query as its own parameters (107 pages carried that defect).
     src = ("%s/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1"
-           % (pp, spec["embed"].replace(":", "%3A").replace("/", "%2F"),
-              spec["title"].replace(" ", "+"), spec["w"], spec["h"], lang))
+           % (pp, quote(spec["embed"], safe=""), quote_plus(spec["title"]),
+              spec["w"], spec["h"], lang))
     once(r'data-src="[^"]*play-ext[^"]*"', 'data-src="%s"' % src, "embed")
     once(r'(<iframe id="gameFrame"[^>]*?title=")[^"]*(")', lambda m: m.group(1) + spec["title"] + m.group(2), "frame title")
     # copy blocks

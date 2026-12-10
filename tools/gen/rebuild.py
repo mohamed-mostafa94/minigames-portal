@@ -53,6 +53,7 @@ STEPS = [
     "fix_poster_fit.py",
     "fix_stage_orientation.py",
     "fix_tile_frame.py",
+    "fix_embed_encode.py",
     "fix_family_friendly.py",
     "fix_footer_tail.py",
     "fix_footer_legal.py",
