@@ -13,7 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 FALSE = ["1941-frozen-front", "brutal-zombies", "stickman-archero-fight",
          "stickman-street-fighting", "war-the-knights", "wild-west-gun-game"]
 TRUE_STAYS = ["cat-clicker", "flip-trickster-parkour-simulator", "turbo-dismounting"]
-DROP = []  # worms-zone retired to the shooting category on 10 Dec; its page is gone
+DROP = []
 LANGS = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
 FIELD = '"isFamilyFriendly": true'
 

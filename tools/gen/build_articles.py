@@ -268,13 +268,13 @@ def chrome(lang, up, crumb, h1, active, arurl):
     L = LANG[lang]
     if lang == "en":
         nav = [("All games", up + "games/"), ("Arcade", up + "category/arcade/"),
-               ("Puzzle &amp; Brain", up + "category/puzzle/"), ("Cards", up + "category/cards/")]
+               ("Puzzle &amp; Brain", up + "category/puzzle/"), ("Cards", up + "games/")]
         search = "Search"
         home = "Box Games"
         brand = "Box Games"
     else:
         nav = [("كل الألعاب", up + "games/"), ("أركيد", up + "category/arcade/"),
-               ("ألغاز وذكاء", up + "category/puzzle/"), ("ورق", up + "category/cards/")]
+               ("ألغاز وذكاء", up + "category/puzzle/"), ("ورق", up + "games/")]
         search = "بحث"
         home = "بوكس جيمز"
         brand = "بوكس جيمز"
@@ -303,7 +303,7 @@ def chrome(lang, up, crumb, h1, active, arurl):
 def foot(lang, up):
     if lang == "en":
         sections = [("Home", up), ("All games", up + "games/"), ("Arcade", up + "category/arcade/"),
-                    ("Puzzle &amp; Brain", up + "category/puzzle/"), ("Cards", up + "category/cards/"),
+                    ("Puzzle &amp; Brain", up + "category/puzzle/"), ("Cards", up + "games/"),
                     ("Search", up + "search/")]
         heads = ("Sections", "Languages")
         note = "Free, light and fast browser games. Nothing to install."
@@ -313,7 +313,7 @@ def foot(lang, up):
         brand = "Box Games"
     else:
         sections = [("الرئيسية", up), ("كل الألعاب", up + "games/"), ("أركيد", up + "category/arcade/"),
-                    ("ألغاز وذكاء", up + "category/puzzle/"), ("ورق", up + "category/cards/"),
+                    ("ألغاز وذكاء", up + "category/puzzle/"), ("ورق", up + "games/"),
                     ("بحث", up + "search/")]
         heads = ("الأقسام", "اللغات")
         note = "ألعاب متصفح مجانية، خفيفة وسريعة، بدون تثبيت."

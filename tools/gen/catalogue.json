@@ -6749,6 +6749,42 @@
     "shooting"
    ],
    "pack": "own-pick"
+  },
+  {
+   "slug": "bomber-friends",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Bomber Friends online – play Bomber Friends free in your browser",
+    "ar": "Bomber Friends عبر الإنترنت – العب Bomber Friends مجاناً في متصفحك",
+    "fr": "Bomber Friends en ligne – jouez à Bomber Friends gratuit, dans votre navigateur"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Bomber Friends",
+    "ar": "Bomber Friends",
+    "fr": "Bomber Friends"
+   }
+  },
+  {
+   "slug": "wild-west-gun-game",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Wild West Gun Game online – play Wild West Gun Game free, no download",
+    "ar": "Wild West Gun Game عبر الإنترنت – العب Wild West Gun Game مجاناً وبدون تحميل",
+    "fr": "Wild West Gun Game en ligne – jouez à Wild West Gun Game gratuit, sans téléchargement"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Wild West Gun Game",
+    "ar": "Wild West Gun Game",
+    "fr": "Wild West Gun Game"
+   }
   }
  ]
 }

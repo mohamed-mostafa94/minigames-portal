@@ -154,6 +154,9 @@
   "240": 2,
   "src": "a511a87b869df5df9d53325d3c7bb060f3f8d546"
  },
+ "bomber-friends": {
+  "src": "8fc29d8f841e9df53934947e030268be43c1966d"
+ },
  "boost-balloon": {
   "src": "41b4dfe514320dbae33c5efd2a29ab7edf72eefa"
  },
@@ -1811,6 +1814,11 @@
   "120": 4,
   "240": 4,
   "src": "a805cfb6b269363bbea5c8b77815503a5d937bd4"
+ },
+ "wild-west-gun-game": {
+  "120": 4,
+  "240": 4,
+  "src": "d3492588f4cf75af5a26575d32a8721c3259cd91"
  },
  "within-the-borders": {
   "120": 2,

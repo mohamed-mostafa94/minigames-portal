@@ -259,6 +259,7 @@ STEPS = [
     # Last of all: a two-half build drops the row if anything after it rewrites the homepage.
     "fix_featured_row.py",
     "check_featured_row.py",
+    "fix_cards_link.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
