@@ -41,8 +41,14 @@ BAND, RADIUS, SS = 0.045, 0.20, 4
 SIZES = (120, 240)
 
 
+# Our own games have no publisher icon to fetch: their art is in the repo.
+OWN = {"alnaji": ROOT / "assets" / "own" / "alnaji-icon.png"}
+
+
 def raw(slug):
     """The publisher's icon bytes, cached so a rebuild does not need the network."""
+    if slug in OWN:
+        return OWN[slug].read_bytes()
     f = CACHE / ("%s.png" % slug)
     if f.exists():
         return f.read_bytes()
