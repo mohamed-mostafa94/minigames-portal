@@ -6911,6 +6911,24 @@
     "ar": "Head the Ball",
     "fr": "Head the Ball"
    }
+  },
+  {
+   "slug": "parking-solution",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Traffic Solution - free online parking puzzle",
+    "ar": "Traffic Solution - لعبة ألغاز ركن السيارات مجانية على الإنترنت",
+    "fr": "Traffic Solution - jeu de parking gratuit en ligne"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Traffic Solution",
+    "ar": "Traffic Solution",
+    "fr": "Traffic Solution"
+   }
   }
  ]
 }
