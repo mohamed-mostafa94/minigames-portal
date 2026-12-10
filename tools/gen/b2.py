@@ -1528,10 +1528,7 @@ def build_game(lang, g):
     out = [defer_gtag(head).replace("</head>", "<style>%s%s%s</style>%s\n</head>" % (CSS, EXTRA_CSS, GAME_PATCH, EXTRA_JS)), body_open]
     cat_href = ("/category/%s/" % cat if lang == "en" else "/%s/category/%s/" % (lang, cat)) \
         if cat in CATS else ("/games/" if lang == "en" else "/%s/games/" % lang)
-    out.append('<div class="b2-gbar"><a class="b2-bk" href="%s" aria-label="%s">&#8249;</a>'
-               '<a class="b2-mk" href="/%s">%s</a>%s</div>'
-               % (cat_href, t["all"], "" if lang == "en" else lang + "/", T[lang]["brand"],
-                  langpills(lang, "game", g["slug"])))
+    out.append(head_common(lang, "game", g["slug"]))
     # the card is sized from the shape the frame actually paints, which is the embed's ratio
     # --garp (width/height). It was --gposr, the poster's ratio, so on a page whose poster was
     # captured in another shape the card held the frame to that shape and the aspect-ratio rule
