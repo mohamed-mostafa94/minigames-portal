@@ -6938,6 +6938,25 @@
     "puzzle"
    ],
    "pack": "15"
+  },
+  {
+   "slug": "counter-vs-terrorist-strike",
+   "cat": "shooting",
+   "label": null,
+   "name": {
+    "en": "Counter Vs Terrorist Strike",
+    "ar": "Counter Vs Terrorist Strike",
+    "fr": "Counter Vs Terrorist Strike"
+   },
+   "title": {
+    "en": "Counter Vs Terrorist Strike",
+    "ar": "Counter Vs Terrorist Strike",
+    "fr": "Counter Vs Terrorist Strike"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "pack": "own-pick"
   }
  ]
 }

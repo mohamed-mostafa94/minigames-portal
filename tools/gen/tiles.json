@@ -377,6 +377,11 @@
  "counter-stickman": {
   "src": "f877430f78b2b1b50969854cc5f7ced60643d088"
  },
+ "counter-vs-terrorist-strike": {
+  "120": 1,
+  "240": 1,
+  "src": "33d1d703cc07b0cbf8d2c6185db0e72917358943"
+ },
  "crazy-chicken-jump": {
   "120": 2,
   "240": 2,

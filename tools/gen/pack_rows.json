@@ -3172,5 +3172,19 @@
   "checked_at": "2026-12-09T22:03:31.505Z",
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
+ },
+ "counter-vs-terrorist-strike": {
+  "slug": "counter-vs-terrorist-strike",
+  "cat": "shooting",
+  "host": "play.gamepix.com",
+  "u": "https://play.gamepix.com/counter-vs-terrorist-strike/embed?sid=99N79",
+  "title": "Counter Vs Terrorist Strike",
+  "w": 800,
+  "h": 600,
+  "provider_url_checked": "https://play.gamepix.com/counter-vs-terrorist-strike/embed?sid=99N79",
+  "checked_at": "2026-12-10T01:07:31.000Z",
+  "verdict": "PASS",
+  "verdict_reason": "reaches real gameplay at 390x844 on the free path (free weapon, Dust map, Easy, Level 1); landscape; pointer sequence, touch unproven",
+  "owner_pick": true
  }
 }

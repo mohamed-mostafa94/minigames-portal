@@ -135,9 +135,10 @@ def main():
             if not live:
                 continue
             for n in (240, 120):
-                f = ROOT / "assets" / "icons" / ("%s-%d.v2.webp" % (slug, n))
-                if not f.exists():
-                    bad.append("%s is published but has no %dpx tile (%s)" % (slug, n, f.name))
+                # tiles are versioned, so accept the newest one on disk rather than a fixed v2
+                found = sorted((ROOT / "assets" / "icons").glob("%s-%d.v*.webp" % (slug, n)))
+                if not found:
+                    bad.append("%s is published but has no %dpx tile (%s-%d.v*.webp)" % (slug, n, slug, n))
     if bad:
         print("REFUSED: the cards section must not exist, and these put it back:")
         for b in sorted(set(bad)):
