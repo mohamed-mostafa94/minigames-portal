@@ -70,7 +70,9 @@ def main():
         slug = parts[-2]
         lang = parts[0] if parts[0] in ('ar', 'fr') else 'en'
         s = p.read_text(encoding='utf-8')
-        if 'b2-gcard' not in s or 'id="sig"' in s:
+        # pages that carry the widget keep it; pages that do not are left alone, because adding
+        # it to 424 more pages is a decision the owner has parked, not a build step
+        if 'b2-gcard' not in s or 'id="sig"' in s or 'b2-sig' not in s:
             continue
         m = re.search(r'class="poster-bg" src="([^"]+)"', s)
         art = m.group(1) if m else ''

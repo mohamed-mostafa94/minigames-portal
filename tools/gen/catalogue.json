@@ -4126,25 +4126,6 @@
    "pack": "b1b2"
   },
   {
-   "slug": "collect-the-gift",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Collect the Gift",
-    "ar": "Collect the Gift",
-    "fr": "Collect the Gift"
-   },
-   "title": {
-    "en": "Collect the Gift",
-    "ar": "Collect the Gift",
-    "fr": "Collect the Gift"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "b1b2"
-  },
-  {
    "slug": "break-the-candy",
    "cat": "arcade",
    "label": null,
@@ -4198,25 +4179,6 @@
    },
    "listed_in": [
     "arcade"
-   ],
-   "pack": "b1b2"
-  },
-  {
-   "slug": "labo-brick-train-game-for-kids",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Labo Brick Train Game For Kids",
-    "ar": "Labo Brick Train Game For Kids",
-    "fr": "Labo Brick Train Game For Kids"
-   },
-   "title": {
-    "en": "Labo Brick Train Game For Kids",
-    "ar": "Labo Brick Train Game For Kids",
-    "fr": "Labo Brick Train Game For Kids"
-   },
-   "listed_in": [
-    "puzzle"
    ],
    "pack": "b1b2"
   },

@@ -69,20 +69,6 @@
   "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
   "consent_gated_unplayed": true
  },
- "collect-the-gift": {
-  "slug": "collect-the-gift",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/collect-the-gift/embed?sid=99N79",
-  "title": "Collect the Gift",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/collect-the-gift/embed?sid=99N79",
-  "checked_at": "2026-12-09T21:43:26.622Z",
-  "verdict": "CONSENT-GATED",
-  "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
-  "consent_gated_unplayed": true
- },
  "break-the-candy": {
   "slug": "break-the-candy",
   "cat": "arcade",
@@ -121,20 +107,6 @@
   "h": 600,
   "provider_url_checked": "https://play.gamepix.com/mummy-land/embed?sid=99N79",
   "checked_at": "2026-12-09T21:43:59.801Z",
-  "verdict": "CONSENT-GATED",
-  "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
-  "consent_gated_unplayed": true
- },
- "labo-brick-train-game-for-kids": {
-  "slug": "labo-brick-train-game-for-kids",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/labo-brick-train-game-for-kids/embed?sid=99N79",
-  "title": "Labo Brick Train Game For Kids",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/labo-brick-train-game-for-kids/embed?sid=99N79",
-  "checked_at": "2026-12-09T21:44:10.884Z",
   "verdict": "CONSENT-GATED",
   "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
   "consent_gated_unplayed": true
