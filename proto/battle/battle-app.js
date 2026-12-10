@@ -1,11 +1,11 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-f';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-f';
-import { citadelScene } from './citadel.js?v=b10dec-f';
-import { createSound } from './sound.js?v=b10dec-f';
+import * as THREE from './three.module.js?v=b10dec-g';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-g';
+import { citadelScene } from './citadel.js?v=b10dec-g';
+import { createSound } from './sound.js?v=b10dec-g';
 
-const BUILD = 'b10dec-f';
+const BUILD = 'b10dec-g';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -20,6 +20,10 @@ let speedMul = 1;
 const q = new URLSearchParams(location.search);
 const hud = document.getElementById('hud');
 const banner = document.getElementById('banner');
+const startEl = document.getElementById('start');
+const startBtn = document.getElementById('start-btn');
+const startArmies = document.getElementById('start-armies');
+const startNote = document.getElementById('start-note');
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
@@ -90,16 +94,26 @@ const RANGE = 1.5, FOOT = 1.35, MOUNTED = 2.15, ARCH = 13;
 // decided by one man standing off at bowshot after everyone else is dead
 const QUIVER = 6;
 // experiment settings, so the arrival variants run on one build instead of three edited builds
+// The line he commands fights a little above itself, by the same fraction whichever side it is.
+// One rule, not two: taking the Crusader side is a hard fight he can win, and swapping back to the
+// Ayyubids does not make him weaker than he was a moment ago.
+let LEAD_EDGE = 1.18;
+const dmgFor = side => SET.dmgMul[side] * (side === SET.playerSide ? LEAD_EDGE : 1);
 const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1, dmgMul: { ayyubid: 1, crusader: 1 },
     // Hattin: Saladin's army was the larger, mounted and supplied, against a Crusader army on foot,
     // in the open, short of water. The Ayyubid line therefore fields one more spearman than the
     // Crusader line. Measured over 12 default fights: 11 Ayyubid wins, 1 loss. An extra ARCHER
     // instead was tried first and gave 12/12, a shooting gallery, so the historical edge is carried
     // by the size of the line rather than by archery volume.
-    comp: { ayyubid: { spear: 16, sword: 9, archer: 3, sling: 2 }, crusader: { spear: 10, sword: 13, archer: 3, sling: 2 } } };
+    comp: { ayyubid: { spear: 16, sword: 9, archer: 3, sling: 2 }, crusader: { spear: 10, sword: 13, archer: 3, sling: 2 } },
+    // whose line he commands. The camera, the head count and the verdict all follow this
+    playerSide: 'ayyubid' };
 const units = [];
 const droppedWeapons = [];
 let over = null;
+// the battle does not begin by itself: the opening beat holds it until he taps, which also gives
+// the phone the gesture it needs before it will play any sound at all
+let started = false;
 
 // arrows in flight, and the counters the combat pass is judged on
 const arrows = [];
@@ -193,8 +207,8 @@ function spawn(kind, side, x, z, variant) {
     const u = {
         mesh, kind, side, mounted, role, hp: T.hp, maxHp: T.hp,
         speed: SET.speed === 'uniform' ? 1.6 : (SET.speed === 'foot' ? FOOT : (mounted ? MOUNTED : FOOT)), cool: Math.random() * 0.6, dead: false, fall: 0,
-        dmg: T.dmg * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid),
-        mdmg: (T.mdmg || T.dmg) * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid),
+        dmg: T.dmg * dmgFor(side),
+        mdmg: (T.mdmg || T.dmg) * dmgFor(side),
         mcool: T.mcool || T.cool,
         swing: 0, style: mesh.userData.style || 'chop',
         reach: T.reach,
@@ -204,9 +218,43 @@ function spawn(kind, side, x, z, variant) {
         lat: (Math.random() - 0.5) * 0.55, pair: null
     };
     // a stone is a slower, heavier throw than an arrow: it hits harder and takes longer to load
-    if (stone) { u.dmg = 14 * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid); u.coolBase = 2.5; u.quiver = QUIVER * 2; }
+    if (stone) { u.dmg = 14 * dmgFor(side); u.coolBase = 2.5; u.quiver = QUIVER * 2; }
     units.push(u);
     return u;
+}
+
+// Men of the same kind and the same look are built from identical shapes, so the army holds one
+// copy of each shape and every man points at it. The bodies are already merged per material, so
+// this is a handful of geometries per look instead of a set per man: sixty men, six looks, six
+// copies in GPU memory rather than sixty.
+function shareGeometries() {
+    const canon = new Map();
+    let dropped = 0;
+    for (const u of units) {
+        u.mesh.traverse(o => {
+            if (!o.isMesh || o.isInstancedMesh || !o.geometry) return;
+            const g = o.geometry, at = g.attributes.position;
+            if (!at) return;
+            const arr = at.array;
+            let h = 2166136261;
+            for (let i = 0; i < arr.length; i++) { h ^= Math.round(arr[i] * 1000); h = Math.imul(h, 16777619); }
+            const key = arr.length + ':' + (h >>> 0);
+            const hit = canon.get(key);
+            if (!hit) { canon.set(key, g); return; }
+            if (hit === g) return;
+            // a hash can collide, so the fold is confirmed on the first and last vertices before
+            // any man is pointed at another man's geometry
+            const b = hit.attributes.position.array;
+            let same = b.length === arr.length;
+            for (let i = 0; same && i < 12; i++) if (b[i] !== arr[i]) same = false;
+            for (let i = 0; same && i < 12; i++) if (b[b.length - 1 - i] !== arr[arr.length - 1 - i]) same = false;
+            if (!same) return;
+            o.geometry = hit;
+            g.dispose();
+            dropped++;
+        });
+    }
+    return { unique: canon.size, dropped };
 }
 
 // a bigger army stands in ranks rather than one long line: a single row of thirty men is wider
@@ -266,7 +314,7 @@ function clashBegin() {
 }
 function build() {
     clashBegun = false;
-    if (window.__sound) window.__sound.bedStart(0.5);
+    started = false;
     // a rebuild hands the old men back to the GPU before building new ones: the merged bodies,
     // the head parts, the shields and each man's contact shadow are his own geometry and texture,
     // and without this every restart keeps them alive
@@ -280,12 +328,17 @@ function build() {
     droppedWeapons.length = 0;
     arrows.length = 0; stuck.length = 0;
     units.length = 0; over = null; elapsed = 0; banner.className = '';
+    banner.innerHTML = '';
     // a new battle starts on the framed shot. This is the only thing that re-centres the camera:
     // never a timer, never the render loop, never the end of a drag
     cam.manual = false; cam.freeze = false;
     cam.yaw = 0; cam.pitch = innerWidth < innerHeight ? 0.50 : 0.56;
     cam.yawS = cam.yaw; cam.pitchS = cam.pitch;
     cam.dist = innerWidth < innerHeight ? 12 : 13;
+    // behind his own line: the Ayyubid line stands at +z and the Crusader line at -z, so the
+    // camera turns around when he takes the other side
+    cam.yaw = SET.playerSide === 'crusader' ? Math.PI : 0;
+    cam.yawS = cam.yaw;
     combat.byKind = {}; combat.shotsByKind = {}; combat.melee = { ayyubid: 0, crusader: 0 }; combat.diedMidSwing = 0; combat.diedSwingMax = 0;
     combat.interrupted = 0; combat.interruptedBy = {}; combat.rankStrikes = 0; combat.swingStarts = {}; combat.arrowBroken = 0;
     // the player commands the Ayyubid line: it stands nearest the camera and the Crusaders are the
@@ -294,6 +347,7 @@ function build() {
     army('crusader', listFor('crusader'), -SET.gap, 1);
     // the horse archers hold at bowshot; everyone else closes
     for (const u of units) if (u.role === 'archer') u.bow = true;
+    window.__geoShare = shareGeometries();
     alignWeapons();
     if (SET.hero !== false) {
     // the hero rides behind Saladin's line, a head taller than the rest
@@ -316,13 +370,99 @@ function build() {
     flag.position.set(0.88, 3.3, -0.1); flag.castShadow = true;
     h.mesh.add(pole, flag);
     }
+    SET.startCount = { ayyubid: units.filter(u => u.side === 'ayyubid').length,
+                       crusader: units.filter(u => u.side === 'crusader').length };
     hud.innerHTML = counts();
+    openBeat();
 }
 
 const alive = side => units.filter(u => !u.dead && u.side === side).length;
+const SIDE_NAME = { ayyubid: 'Ayyubid', crusader: 'Crusader' };
+const other = s => (s === 'ayyubid' ? 'crusader' : 'ayyubid');
+// his side always reads first, whichever line he is commanding
 function counts() {
-    return `Ayyubid ${alive('ayyubid')}` + `<span class="sep">·</span>` + `${alive('crusader')} Crusader`;
+    const p = SET.playerSide, e = other(p);
+    return `${SIDE_NAME[p]} ${alive(p)}` + `<span class="sep">·</span>` + `${alive(e)} ${SIDE_NAME[e]}`;
 }
+
+// ---------------------------------------------------------------- the opening beat and the verdict
+function openBeat() {
+    const p = SET.playerSide, e = other(p), c = SET.startCount || { ayyubid: 0, crusader: 0 };
+    startArmies.innerHTML = `${SIDE_NAME[p]} ${c[p]}` + `<span class="sep">·</span>` + `${c[e]} ${SIDE_NAME[e]}`;
+    // the swap is a challenge, never a claim about what happened at Hattin
+    startNote.textContent = p === 'crusader'
+        ? 'You lead the Crusaders. Do what they could not at Hattin.'
+        : 'Command the Ayyubid line.';
+    startEl.classList.remove('off');
+}
+
+function beginBattle() {
+    if (started) return;
+    started = true;
+    startEl.classList.add('off');
+    try { if (window.__sound) { window.__sound.tap(); window.__sound.bedStart(0.5); } } catch (err) { }
+    acc = 0;
+    try { clock.getDelta(); } catch (err) { }
+}
+
+function loadRecord() {
+    try { return JSON.parse(localStorage.getItem('sh3d.record') || '{}') || {}; } catch (err) { return {}; }
+}
+function saveRecord(r) { try { localStorage.setItem('sh3d.record', JSON.stringify(r)); } catch (err) { } }
+
+function endBattle() {
+    if (over) return;
+    const p = SET.playerSide, e = other(p);
+    const pa = alive(p), ea = alive(e);
+    let won;
+    if (pa > 0 && ea > 0) {
+        // still both standing at the limit: the side with more strength left takes the field
+        const str = s => units.reduce((n, u) => n + (u.dead || u.side !== s ? 0 : u.hp), 0);
+        won = str(p) >= str(e);
+    } else won = ea === 0 && pa > 0;
+    over = (pa === 0 && ea === 0) ? 'draw' : (won ? 'win' : 'lose');
+
+    const total = (SET.startCount && SET.startCount[p]) || 0;
+    const lost = Math.max(0, total - pa);
+    const secs = elapsed;
+    // three numbers to beat, kept on his phone, per side because the two sides are not the same fight
+    const rec = loadRecord();
+    const mine = rec[p] || {};
+    let beatTime = false, beatLosses = false;
+    if (won) {
+        if (mine.time === undefined || secs < mine.time) { mine.time = +secs.toFixed(1); beatTime = true; }
+        if (mine.losses === undefined || lost < mine.losses) { mine.losses = lost; beatLosses = true; }
+        rec[p] = mine; saveRecord(rec);
+    }
+    const recLine = (mine.time === undefined)
+        ? 'No record yet for this side'
+        : `Best ${mine.time.toFixed(1)} s` + (mine.losses !== undefined ? ` · fewest losses ${mine.losses}` : '')
+          + (beatTime && beatLosses ? ' · new best time and fewest losses'
+             : beatTime ? ' · new best time'
+             : beatLosses ? ' · fewest losses yet' : '');
+
+    const head = over === 'draw' ? 'Both lines broken'
+        : won ? (p === 'crusader' ? 'You changed the outcome' : 'Victory')
+              : 'Defeat';
+    const sub = over === 'draw' ? 'Hattin, 4 July 1187'
+        : won ? (p === 'crusader' ? 'The Crusaders could not do this at Hattin. You did.' : 'Hattin, 4 July 1187')
+              : (p === 'crusader' ? 'The field is theirs' : 'Hattin, 4 July 1187');
+    banner.innerHTML = `<div>${head}</div><small>${sub}</small>`
+        + `<div class="detail">${pa} of ${total} of your men still standing · ${secs.toFixed(1)} s of battle · Speed ${speedMul}x</div>`
+        + `<div class="record">${recLine}</div>`
+        + `<div class="row"><button type="button" data-act="again" class="primary">Again</button>`
+        + `<button type="button" data-act="swap">Swap sides</button></div>`
+        + `<div class="swapnote">${p === 'ayyubid' ? 'Lead the Crusaders. Do what they could not at Hattin.' : 'Back to the Ayyubid line.'}</div>`;
+    banner.className = 'on';
+}
+
+startBtn.addEventListener('click', () => beginBattle());
+banner.addEventListener('click', e => {
+    const b = e.target.closest ? e.target.closest('button') : null;
+    if (!b) return;
+    if (b.dataset && b.dataset.act === 'swap') SET.playerSide = other(SET.playerSide);
+    build();
+});
 
 // ---------------------------------------------------------------- simulation
 const tmp = new THREE.Vector3();
@@ -912,21 +1052,7 @@ function step(dt) {
     }
     hud.innerHTML = counts();
     const a = alive('ayyubid'), c = alive('crusader');
-    if ((a === 0 || c === 0) || (elapsed > 240 && !over)) {
-        if (a > 0 && c > 0) {
-            // still both standing at the limit: the side with more strength left takes it
-            const str = s => units.reduce((n, u) => n + (u.dead || u.side !== s ? 0 : u.hp), 0);
-            over = str('ayyubid') >= str('crusader') ? 'win' : 'lose';
-            banner.innerHTML = (over === 'win' ? 'Victory' : 'Defeat') + '<small>time - resolved on strength - tap to fight again</small>';
-            banner.className = 'on';
-            return;
-        }
-    }
-    if (a === 0 || c === 0) {
-        over = (a === 0 && c === 0) ? 'draw' : (c === 0 ? 'win' : 'lose');
-        banner.innerHTML = (over === 'draw' ? 'Both lines broken' : (over === 'win' ? 'Victory' : 'Defeat')) + '<small>tap to fight again</small>';
-        banner.className = 'on';
-    }
+    if (!over && (a === 0 || c === 0 || elapsed > 240)) endBattle();
 }
 
 // ---------------------------------------------------------------- camera: one finger, one hand
@@ -1111,8 +1237,8 @@ let paused = false;
 function frame() {
     requestAnimationFrame(frame);
     const dt = Math.min(0.05, clock.getDelta());
-    acc += dt * speedMul;
-    if (paused) acc = 0;
+    if (started) acc += dt * speedMul;
+    if (!started || paused) acc = 0;
     else {
         // a cap on steps per frame: a slow device at 3x must not spiral into a frozen page
         let n = 0;
@@ -1145,8 +1271,13 @@ window.__battle = {
     set: (speed, gap) => { if (speed) SET.speed = speed; if (gap) SET.gap = gap; build(); return { ...SET }; },
     roles: (heroBow, leaderBow) => { SET.heroBow = heroBow; SET.leaderBow = leaderBow; build(); return { ...SET }; },
     dmgMul: (a, c) => { SET.dmgMul = { ayyubid: a, crusader: c }; build(); return { ...SET }; },
+    edge: (v) => { if (v !== undefined) { LEAD_EDGE = v; build(); } return LEAD_EDGE; },
     extra: n => { SET.extra = n; build(); return { ...SET }; },
     counts: () => ({ ayyubid: alive('ayyubid'), crusader: alive('crusader'), over }),
+    side: (v) => { if (v) { SET.playerSide = v; build(); } return SET.playerSide; },
+    begin: () => { beginBattle(); return { started, over }; },
+    record: () => loadRecord(),
+    endState: () => ({ over, started, banner: banner.className, html: banner.innerHTML.slice(0, 400), start: startEl.className, hud: hud.textContent }),
     stats: () => ({ calls: renderer.info.render.calls, tris: renderer.info.render.triangles,
         geos: renderer.info.memory.geometries, texs: renderer.info.memory.textures, men: units.length }),
     proj: () => arrows.map(a => ({ stone: !!a.stone, t: +a.t.toFixed(2),

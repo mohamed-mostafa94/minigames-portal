@@ -1,6 +1,6 @@
 // Own-art unit models: figures built from parametric geometry in code.
 // Proportions follow a real human (~1.8 m) and a real horse (~2.4 m long, 1.6 m at the withers).
-import * as THREE from './three.module.js?v=b10dec-f';
+import * as THREE from './three.module.js?v=b10dec-g';
 
 // ---------------------------------------------------------------- materials
 function tex(w, h, draw) {

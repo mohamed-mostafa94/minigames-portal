@@ -37,16 +37,46 @@
   #speed:active { transform: scale(.97); }
   #hint { position: fixed; left: 0; right: 0; bottom: max(14px, env(safe-area-inset-bottom)); text-align: center;
     color: #3a2f20; font-size: 12px; opacity: .55; pointer-events: none; }
+  /* the opening beat: the field and the two lines behind it, named, before anything is lost */
+  #start { position: fixed; inset: 0; z-index: 30; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 6px; padding: 24px;
+    background: linear-gradient(180deg, rgba(38,30,18,.55) 0%, rgba(38,30,18,.20) 45%, rgba(38,30,18,.62) 100%);
+    color: #f6efe0; text-align: center; transition: opacity .35s; }
+  #start.off { opacity: 0; pointer-events: none; }
+  #start h1 { margin: 0; font-size: 30px; font-weight: 650; letter-spacing: .02em; text-shadow: 0 2px 10px rgba(0,0,0,.45); }
+  #start .armies { font-size: 15px; opacity: .88; letter-spacing: .03em; }
+  #start .note { font-size: 13px; opacity: .8; max-width: 300px; line-height: 1.4; margin-top: 2px; }
+  #start button { margin-top: 14px; font: inherit; font-size: 17px; font-weight: 600; letter-spacing: .03em;
+    color: #2a2115; background: rgba(248,244,235,.95); border: 1px solid rgba(42,33,21,.35);
+    border-radius: 999px; padding: 15px 44px; min-height: 52px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  #start button:active { transform: scale(.98); }
+  #banner { pointer-events: none; }
+  #banner.on { pointer-events: auto; }
+  #banner .detail { font-size: 13px; font-weight: 400; opacity: .75; margin-top: 6px; letter-spacing: .01em; }
+  #banner .record { font-size: 12px; font-weight: 400; opacity: .6; margin-top: 4px; }
+  #banner .row { display: flex; gap: 10px; justify-content: center; margin-top: 12px; }
+  #banner .row button { font: inherit; font-size: 14px; color: #2a2115; background: rgba(255,255,255,.7);
+    border: 1px solid rgba(42,33,21,.3); border-radius: 999px; padding: 11px 18px; min-height: 44px; cursor: pointer;
+    -webkit-tap-highlight-color: transparent; }
+  #banner .row button.primary { background: rgba(42,33,21,.86); color: #f6efe0; border-color: transparent; }
+  #banner .row button:active { transform: scale(.98); }
+  #banner .swapnote { font-size: 12px; font-weight: 400; opacity: .62; margin-top: 8px; max-width: 290px; line-height: 1.35; }
 </style>
-<style data-fx="dayframe">/* day theme: the page is a tinted off-white so a white card reads as a card, and every tile and   stage carries a line heavy enough to survive a phone screen at arm's length */html[data-theme="light"]{--bg:#E6E9EF}[data-theme="light"] .stage{background:#fff;border-color:#AEB7C6;box-shadow:0 10px 28px rgba(16,24,40,.12)}[data-theme="light"] .stage-frame{background:#fff}[data-theme="light"] .b2-c .b2-art{background:#fff;border:2px solid #AEB7C6}/* text that was hardcoded for a dark card and went invisible on a white one: measured at a   contrast ratio of 1.59 on a game page and 1.69 on the active category chip */[data-theme="light"] .b2-ctl .ctrl{color:#2A2F3A}[data-theme="light"] .b2-ch.on b{color:#16230A}/* the stage bar sits on a dark gradient in both themes, so its text is light in both */.stage-bar .stage-title,.stage-bar .chip{color:#F2EFFA}</style></head>
+</head>
 <body>
 <div id="hud">loading</div>
 <button id="mute" type="button" aria-pressed="false">Sound: on</button>
 <button id="speed" type="button" aria-label="Battle speed">Speed 1x</button>
 <div id="banner"></div>
-<div id="hint">drag to turn · pinch to zoom · tap to restart</div>
+<div id="start" class="off">
+  <h1 id="start-title">Hattin, 4 July 1187</h1>
+  <div class="armies" id="start-armies"></div>
+  <div class="note" id="start-note"></div>
+  <button id="start-btn" type="button">Begin</button>
+</div>
+<div id="hint">drag to turn · pinch to zoom</div>
 <script>
-window.__PAGE_BUILD = "b10dec-f";
+window.__PAGE_BUILD = "b10dec-g";
 </script>
 <script>
 // If the page cannot start, say so on the page instead of sitting on "loading" with no reason.
@@ -73,6 +103,6 @@ window.__PAGE_BUILD = "b10dec-f";
   }, 8000);
 })();
 </script>
-<script type="module" src="./battle-app.js?v=6f7f6de236"></script>
+<script type="module" src="./battle-app.js?v=b10dec-g"></script>
 </body>
 </html>
