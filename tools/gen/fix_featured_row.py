@@ -51,8 +51,10 @@ def section(lang, N):
             # The frame is explicit - border and inset padding on the card - so a card does not
             # depend on whether the publisher's art drew its own border: two cards in this row
             # looked framed and two looked bare when the frame came from the artwork.
-            '<a class="b2-c" href="%s"><span class="b2-art" style="border:1px solid var(--line);'
-            'padding:6px;border-radius:12px;background:var(--bg1);display:block">'
+            # The card surface is white on a #F4F5F7 page: an inset the same colour as the page
+            # is no inset at all, and a border at --line was too faint to read at phone size.
+            '<a class="b2-c" href="%s"><span class="b2-art" style="border:1px solid rgba(0,0,0,.14);'
+            'padding:6px;border-radius:12px;background:#fff;display:block">'
             '<img loading="eager" fetchpriority="high" decoding="async" '
             'src="%s" alt="%s" width="480" height="480" '
             'style="object-fit:cover;aspect-ratio:1/1;border-radius:8px;display:block"></span>'

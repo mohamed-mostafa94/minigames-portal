@@ -215,6 +215,8 @@ STEPS = [
     # A link to a page that is not there is a dead end a visitor finds before we do. This
     # resolves every internal link against the tree; the same script with --live fetches
     # each one from the edge and belongs to the daily open-check.
+    # the article breadcrumb named a shelf that is now a 301: repoint it before the link check
+    "fix_cards_link.py",
     "check_links.py",
     # Last of all: name the commit in every page. It has to run inside the build, because every
     # page-rewriting step above regenerates the head from the templates, which know nothing about
@@ -259,7 +261,6 @@ STEPS = [
     # Last of all: a two-half build drops the row if anything after it rewrites the homepage.
     "fix_featured_row.py",
     "check_featured_row.py",
-    "fix_cards_link.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
