@@ -55,6 +55,9 @@ SPECS = {
         platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
         price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
         control=("Finger or mouse", "إصبع أو فأرة", "Doigt ou souris"),
+        h1={"en": "Arrow Maze 2026 online – play free in your browser",
+            "ar": "Arrow Maze 2026 عبر الإنترنت – العب مجاناً في المتصفح أو حمّلها على هاتفك",
+            "fr": "Arrow Maze 2026 en ligne – jouez gratuitement dans votre navigateur"},
         control2=("Tap an arrow whose path is clear and it slides off the board", "اضغط سهمًا طريقه مفتوح فينزلق خارج اللوحة", "Touchez une flèche dont le chemin est libre et elle sort du plateau"),
     ),
     "boxing-hero-punch-champions": dict(
@@ -2299,7 +2302,10 @@ def build(slug, lang, dry=False):
     H1 = {"en": "%s online – play free in your browser",
           "ar": "%s عبر الإنترنت – العب مجاناً وبدون تحميل",
           "fr": "%s en ligne – jouez gratuitement, sans téléchargement"}[lang]
-    s = re.sub(r"<h1>.*?</h1>", lambda m: "<h1>%s</h1>" % (H1 % spec["title"]), s, count=1, flags=re.S)
+    # a spec may carry its own h1 per language, for a game whose page must not repeat the
+    # generic claim (arrowmiz has a real Play listing, so "بدون تحميل" is wrong for it)
+    H1 = (spec.get("h1") or {}).get(lang) or (H1 % spec["title"])
+    s = re.sub(r"<h1>.*?</h1>", lambda m: "<h1>%s</h1>" % H1, s, count=1, flags=re.S)
     s = s.replace(TEMPLATE_TITLE, spec["title"])
     # The related grid at the bottom keeps the template's tiles as they are: those
     # are other games, and none of them is the page being built. So nothing is

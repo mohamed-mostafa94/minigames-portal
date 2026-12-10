@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Jouez à Vinyl Sort gratuitement en ligne</title>
 <meta name="description" content="Jouez à Vinyl Sort en ligne gratuitement, sans téléchargement. Rangez les vinyles d'un DJ dans des pochettes de la même couleur.">
@@ -162,7 +162,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -366,7 +366,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>Le jeu est fait en HTML5 et JavaScript, tourne dans un navigateur sur ordinateur et mobile, et l'éditeur le donne comme fonctionnant en paysage comme en portrait. Il est sorti en novembre 2026 et les joueurs lui donnent 9 sur 76 votes, une note élevée sur peu de votes.</p>
 <h2 class="sec">La table devant vous</h2>
 <p>Ce que vous voyez est une table de rangement. Un bac de vinyles noirs occupe le haut, et les pochettes que vous remplissez sont autour. Sur l'image montrée ici, le compteur de niveau et le score tiennent dans un bandeau sombre en haut avec un bouton pause et un bouton son à droite, un repère X3 rouge est posé près du bac, et deux pochettes ouvertes attendent en bas, une rouge et une violette, chacune tenant déjà un vinyle. Un cadre en pointillés à côté indique où viendra la pochette suivante.</p>
-<figure><img src="../../../assets/shots/vinyl-sort-1-v1.webp" width="282" height="600" loading="lazy" alt="Vinyl Sort : LEVEL 1 et SCORE 122 dans un bandeau sombre en haut avec les boutons pause et son à droite, un bac rouge de vinyles noirs avec un X3 rouge à côté, une icône de pochette bleu-vert et une violette à droite, deux pochettes bleu-vert sous le bac, et deux pochettes ouvertes en bas, une rouge et une violette, tenant chacune un vinyle, avec un emplacement vide en pointillés à côté" style="max-width:min(282px,100%)"></figure>
+<figure><img src="../../../assets/shots/vinyl-sort-1-v1.webp" width="282" height="600" loading="lazy" alt="Vinyl Sort : LEVEL 1 et SCORE 122 dans un bandeau sombre en haut avec les boutons pause et son à droite, un bac rouge de vinyles noirs avec un X3 rouge à côté, une icône de pochette bleu-vert et une violette à droite, deux pochettes bleu-vert sous le bac, et deux pochettes ouvertes en bas, une rouge et une violette, tenant chacune un vinyle, avec un emplacement vide en pointillés à côté" style="max-width:min(282px,100%)"><figcaption>Vinyl Sort : LEVEL 1 et SCORE 122 dans un bandeau sombre en haut avec les boutons pause et son à droite, un bac rouge de vinyles noirs avec un X3 rouge à côté, une icône de pochette bleu-vert et une violette à droite, deux pochettes bleu-vert sous le bac, et deux pochettes ouvertes en bas, une rouge et une violette, tenant chacune un vinyle, avec un emplacement vide en pointillés à côté.</figcaption></figure>
 <p>Les vinyles sont codés par couleur, et tout le jeu tient dans la relation entre trois endroits : la pile d'où vous tirez, le plateau où attend un vinyle tiré, et la pochette à laquelle il appartient. Rien d'autre ne se passe. Aucun vinyle ne bouge seul, sauf vers une pochette ouverte pour lui.</p>
 <h2 class="sec">Pourquoi les plateaux sont la vraie règle</h2>
 <p>Si vous pouviez tirer n'importe quel vinyle à tout moment, le jeu serait une corvée de tri. Les plateaux en font un puzzle. Tirez un vinyle dont la pochette n'est pas ouverte et il prend un plateau ; les plateaux sont limités ; et une fois pleins, vous ne pouvez plus rien tirer que ne réclame pas une pochette ouverte.</p>

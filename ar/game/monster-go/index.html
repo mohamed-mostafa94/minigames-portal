@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>لعبة الوحوش — Monster Go مجاناً في متصفحك</title>
 <meta name="description" content="العب Monster Go عبر الإنترنت مجاناً وبدون تحميل. صل المخلوقات المتجاورة من اللون نفسه على شبكة لتمسحها، ثم اسعَ إلى أهداف النجوم على لوحات من 5x5 حتى 10x10.">
@@ -163,7 +163,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -372,7 +372,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>المستوى شبكة من المخلوقات. لكل مخلوق لون من عدد قليل من الألوان، والشبكة مزيج منها، فتبدأ اللوحة مزدحمة. تمرّر إصبعك على الشبكة لتصل مخلوقات اللون نفسه المتجاورة، وعندما ترفع إصبعك تُمحى المخلوقات الموصولة.</p>
 <p>التعليم قصير: اسحب لتصل المكعّبات المتشابهة في اللون، وامسح اللوحة لتتقدّم، والنجوم مكافأة على إنهاء المستوى بسرعة. والنصيحة المهمة: خطّط حركاتك، وابدأ بأطول المسارات، لأن الوصلة الطويلة تمسح أكبر قدر من اللوحة بحركة واحدة.</p>
 <p>اللوحة لا تُعاد تعبئتها من الأعلى كما في ألعاب مطابقة الثلاثة. ما تمسحه هو ما تحصل عليه، فكل مستوى مسألة محدودة بعدد محدود من الحركات. أحجام الشبكات على الخريطة تبدأ من خمسة في خمسة وتصل إلى عشرة في عشرة، والشبكات الكبيرة هي القاعدة نفسها على مربّعات أكثر، وهناك يبدأ التخطيط في إحداث فرق.</p>
-<figure><img src="../../../assets/shots/monster-go-1-v1.webp" width="800" height="720" loading="lazy" alt="خريطة مستويات Monster Go: خلفية زرقاء فاتحة، وكلمة COLLECTED بخط أبيض تحيط بها نجوم ذهبية وتحتها 0/225، وصفّان من أزرار بيضاوية تقرأ EASY فوق 5x5 و6x6 و7x7 ثم MEDIUM فوق 8x8 و9x9 و10x10، وكل واحد منها يُظهر 0/25" style="max-width:min(800px,100%)"></figure>
+<figure><img src="../../../assets/shots/monster-go-1-v1.webp" width="800" height="720" loading="lazy" alt="خريطة مستويات Monster Go: خلفية زرقاء فاتحة، وكلمة COLLECTED بخط أبيض تحيط بها نجوم ذهبية وتحتها 0/225، وصفّان من أزرار بيضاوية تقرأ EASY فوق 5x5 و6x6 و7x7 ثم MEDIUM فوق 8x8 و9x9 و10x10، وكل واحد منها يُظهر 0/25" style="max-width:min(800px,100%)"><figcaption>خريطة مستويات Monster Go: خلفية زرقاء فاتحة، وكلمة COLLECTED بخط أبيض تحيط بها نجوم ذهبية وتحتها 0/225، وصفّان من أزرار بيضاوية تقرأ EASY فوق 5x5 و6x6 و7x7 ثم MEDIUM فوق 8x8 و9x9 و10x10، وكل واحد منها يُظهر 0/25</figcaption></figure>
 <h2 class="sec">ما تعرضه الشاشة</h2>
 <p>الشاشة خريطة المستويات لا الشبكة. عنوان يقول كم نجمة جمعت من مجموع اللعبة كلها، ورقم يقول كم بقي.</p>
 <p>ثم صفوف من أزرار الصعوبة: كل زر يحمل حجم شبكة (خمسة في خمسة، وستة في ستة، وسبعة في سبعة، ثم الأكبر)، وتحت كل حجم عدد مستوياته. كل حجم يحمل خمسة وعشرين مستوى، ولم يُلعب أيها في هذه اللحظة، ولهذا فإن مجموع ما أمامك يساوي الرقم المكتوب في العنوان.</p>

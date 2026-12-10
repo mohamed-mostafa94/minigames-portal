@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Gemcrafter - Jouez à Gemcrafter en ligne gratuitement</title>
 <meta name="description" content="Jouez à Gemcrafter en ligne et gratuitement, sans téléchargement. Faites glisser des gemmes sur un plateau de pierre, alignez-les pour atteindre l'objectif du niveau et gagnez trois étoiles pour la clé magique.">
@@ -162,7 +162,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -366,7 +366,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>Gemcrafter est un jeu d'alignement posé sur un plateau de gemmes taillées. Vous prenez une gemme et vous la posez ailleurs, et toute ligne de trois identiques ou plus disparaît. L'éditeur le décrit comme un casse-tête en 2D traversant plusieurs environnements, et indique que chaque niveau se termine selon sa propre exigence.</p>
 <p>L'alignement est censé faire plaisir ici. L'éditeur met en avant le son et les étincelles, et le cadre le confirme : les gemmes sont dessinées comme des pierres taillées et non comme des bonbons, si bien qu'un alignement se lit comme une cassure plutôt qu'un éclatement.</p>
 <p>Le décor suit la même idée. Le plateau est en dalles de pierre, la barre du haut est en bois, et le cadre doré du conseil en bas du cadre tient de l'atelier plutôt que de la confiserie.</p>
-<figure><img src="../../../assets/shots/gemcrafter-1-v1.webp" width="405" height="720" loading="lazy" alt="Gemcrafter niveau 2 : une barre de bois avec un trophée et un objectif de 410 à gauche, un compteur de coups rond affichant 29 au milieu, un score de 0 à droite et un bouton pause, un plateau de sept colonnes de dalles de pierre portant des gemmes en triangle vert, losange bleu-vert et pentagone violet avec deux pierres grises, la main de curseur posée sur l'une des pierres grises sous une lueur pâle, et un panneau de conseil à bordure dorée en bas" style="max-width:min(405px,100%)"></figure>
+<figure><img src="../../../assets/shots/gemcrafter-1-v1.webp" width="405" height="720" loading="lazy" alt="Gemcrafter niveau 2 : une barre de bois avec un trophée et un objectif de 410 à gauche, un compteur de coups rond affichant 29 au milieu, un score de 0 à droite et un bouton pause, un plateau de sept colonnes de dalles de pierre portant des gemmes en triangle vert, losange bleu-vert et pentagone violet avec deux pierres grises, la main de curseur posée sur l'une des pierres grises sous une lueur pâle, et un panneau de conseil à bordure dorée en bas" style="max-width:min(405px,100%)"><figcaption>Gemcrafter niveau 2 : une barre de bois avec un trophée et un objectif de 410 à gauche, un compteur de coups rond affichant 29 au milieu, un score de 0 à droite et un bouton pause, un plateau de sept colonnes de dalles de pierre portant des gemmes en triangle vert, losange bleu-vert et pentagone violet avec deux pierres grises, la main de curseur posée sur l'une des pierres grises sous une lueur pâle, et un panneau de conseil à bordure dorée en bas</figcaption></figure>
 <h2 class="sec">L'écran dans le cadre</h2>
 <p>Le cadre est vertical. Une barre de bois traverse le haut, divisée en trois panneaux. À gauche, un trophée suivi de 410 indique l'objectif du niveau. Au milieu, un grand compteur rond affiche 29, soit les coups qui restent. À droite, un second trophée suivi de 0 donne le score en cours. Un bouton pause rond ferme la barre à droite.</p>
 <p>Sous la barre vient le plateau : sept colonnes de dalles de pierre, avec des gemmes posées dessus. Les gemmes du cadre sont des triangles verts, des losanges bleu-vert et un pentagone violet. Deux dalles portent une pierre grise au lieu d'une gemme, et la main de curseur repose sur l'une d'elles, éclairée d'une lueur pâle. Un panneau de conseil à bordure dorée occupe le bas du cadre.</p>

@@ -5,7 +5,7 @@ Arrow Maze 2026 - a browser arrow puzzle
 An arrow puzzle: tap a free arrow and it slides off the board, and the order you clear them in is the solution. 2,200 boards, in the browser, no install.
 
 ==LEDE
-Arrow Maze 2026 is a browser puzzle: a board full of coloured arrows, and every tap slides one arrow out of its way. For anyone who likes a short thinking puzzle on a phone or a laptop, with nothing to install and no account.
+Arrow Maze 2026 is a browser puzzle: a board full of coloured arrows, and every tap slides one arrow out of its way. For anyone who likes a short thinking puzzle on a phone or a laptop, with no account.
 
 ==ALT
 Arrow Maze 2026
@@ -14,7 +14,7 @@ Arrow Maze 2026
 <h2 class="sec">What Arrow Maze 2026 is</h2>
 <p>The board is a grid of arrows, and each arrow has one fixed direction. Tap it and it slides the way its head points: if the path to the edge of the board is clear it leaves, and if another arrow is in the way it stays put.</p>
 <p>That is the whole game. Every arrow that leaves opens a path for another one, and the order you choose is the solution. There are 2,200 boards. The first is three arrows in a row; later boards tighten the space and add bent arrows pointing in all four directions.</p>
-<p>It runs in the browser on a phone or a computer, with nothing to install and no account, which is the shape it was built for: a short thinking puzzle you can pick up in a spare minute and put down again.</p>
+<p>It runs in the browser on a phone or a computer, with no account, which is the shape it was built for: a short thinking puzzle you can pick up in a spare minute and put down again.</p>
 <h2 class="sec">One tap, one arrow</h2>
 <p>There is no dragging and there are no gestures. You tap an arrow whose path is clear and it slides out. A blocked arrow does not move, so a wrong tap costs you nothing, and that is worth knowing before the first board: the game never punishes you for touching it.</p>
 <p>What it does test is order. Every arrow that leaves opens the path for another one, so the sequence you choose is the answer. Read the board, find the arrow that is free, and work from there.</p>
@@ -34,10 +34,10 @@ Arrow Maze 2026
 <h2 class="sec">Ten interface languages</h2>
 <p>The interface comes in Arabic, English, French, Spanish, German, Portuguese, Turkish, Russian, Indonesian and Hindi, with switches for sound and for haptics. You choose the language in Settings, so the game's own buttons can be in the language you read.</p>
 <h2 class="sec">What it needs</h2>
-<p>A current browser on a phone or a computer, and a touchscreen or a mouse. No install, no account. The web build is version 1.4. There is also an Android build of the game on Google Play.</p>
+<p>A current browser on a phone or a computer, and a touchscreen or a mouse, and no account. The web build is version 1.4. There is also an Android build of the game on Google Play.</p>
 
 ==FAQ
-<details><summary>Do I have to install it?</summary><p>No. Arrow Maze 2026 runs in the browser on a phone or a computer.</p></details>
+<details><summary>Do I have to install it?</summary><p>No. Arrow Maze 2026 runs in the browser on a phone or a computer. If you want the phone app, it is on Google Play.</p></details>
 <details><summary>Does it need an account?</summary><p>No account and no sign-up; open the page and play.</p></details>
 <details><summary>What happens if I tap an arrow that is blocked?</summary><p>Nothing. The arrow stays put and the board is not lost, and Restart is there whenever you want it.</p></details>
 <details><summary>Do the coins cost money?</summary><p>No. You earn them by finishing boards, and the shop spends them on a hint, a level skip or the grid option.</p></details>

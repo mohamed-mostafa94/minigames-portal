@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Jewel Blocks</title>
 <meta name="description" content="Posez des pièces en forme de joyaux sur une grille de pierre, gardez de la place et visez un meilleur score.">
@@ -162,7 +162,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -365,7 +365,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <h2 class="sec">Ce qu'est Jewel Blocks</h2>
 <p>Jewel Blocks est un jeu de pose de blocs sur une grille de pierre. Les pièces arrivent dans un plateau sous la grille, chacune étant un petit ensemble de joyaux reliés entre eux, et un tour consiste à poser une pièce sur la grille. L'éditeur le décrit comme un défi logique bâti sur les formes de blocs classiques, avec un jeu sans fin et un meilleur score à battre.</p>
 <p>C'est tout, et l'attrait est celui que ce genre de jeu a toujours eu. Il n'y a pas d'horloge à remonter dans l'image et pas d'adversaire à qui répondre. Ce qui vous limite, c'est la place qui reste sur la grille et les pièces qu'on vous donne.</p>
-<figure><img src="../../../assets/shots/jewel-blocks-1-v1.webp" width="780" height="1300" loading="lazy" alt="Jewel Blocks : une grille de pierre sombre large de sept cases avec une colonne de gemmes bleues posée au milieu, un plateau en bois dessous qui porte trois pièces, une paire bleue, un carré violet 2x2 et un trio rose, un compteur de trophées et un minuteur affichant tous deux 0 au-dessus de la grille, un badge 10 sous le plateau, et une main tutorielle qui désigne la grille" style="max-width:min(780px,100%)"></figure>
+<figure><img src="../../../assets/shots/jewel-blocks-1-v1.webp" width="780" height="1300" loading="lazy" alt="Jewel Blocks : une grille de pierre sombre large de sept cases avec une colonne de gemmes bleues posée au milieu, un plateau en bois dessous qui porte trois pièces, une paire bleue, un carré violet 2x2 et un trio rose, un compteur de trophées et un minuteur affichant tous deux 0 au-dessus de la grille, un badge 10 sous le plateau, et une main tutorielle qui désigne la grille" style="max-width:min(780px,100%)"><figcaption>Jewel Blocks : une grille de pierre sombre large de sept cases avec une colonne de gemmes bleues posée au milieu, un plateau en bois dessous qui porte trois pièces, une paire bleue, un carré violet 2x2 et un trio rose, un compteur de trophées et un minuteur affichant tous deux 0 au-dessus de la grille, un badge 10 sous le plateau, et une main tutorielle qui désigne la grille</figcaption></figure>
 <h2 class="sec">L'écran dans l'image</h2>
 <p>L'image est en portrait et la grille en occupe la plus grande partie. En haut, trois éléments : un trophée doré avec un compteur qui affiche 0 à côté, un second compteur dans un panneau rouge qui affiche 0 lui aussi, et un bouton pause bleu dans le coin supérieur droit. Ce sont les deux compteurs qu'on regarde, et ils partent là où part une première partie.</p>
 <p>La grille elle-même est en pierre sombre, large de sept cases, entourée d'un cadre plus clair de blocs sculptés. Dans l'image, une colonne de joyaux bleus large de deux cases est déjà posée au milieu, quatre paires au-dessus de la main tutorielle et quatre en dessous. Le reste de la grille est vide, ce qui est l'allure d'un début : beaucoup de place et aucune raison d'y penser encore.</p>

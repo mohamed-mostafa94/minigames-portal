@@ -4,8 +4,8 @@
 <script>try{var bgT=localStorage.getItem('bg_theme');if(bgT!=='light'&&bgT!=='dark'){bgT=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>
 
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Jeux de réflexion gratuits en ligne | Box Games</title>
 <meta name="description" content="Puzzles de chiffres et de blocs, casse-têtes physiques, plateaux à trier et à verser, et des classiques comme les dames et le morpion.">
@@ -163,7 +163,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}

@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Arrow Escape - Maze Puzzle : jouez gratuitement en ligne</title>
 <meta name="description" content="Jouez à Arrow Escape - Maze Puzzle gratuitement dans votre navigateur, sans téléchargement. Touchez une flèche seulement quand la sortie est libre, regardez-la quitter le plateau et gardez vos trois cœurs.">
@@ -162,7 +162,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -368,7 +368,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>Les étiquettes de l'éditeur sont puzzle, clicker, casual et brain, et la forme tient des quatre : pas de chronomètre, pas de réflexes, un petit plateau et une décision par toucher. La réflexion est dans l'ordre des touchers, pas dans leur vitesse.</p>
 <p>Le jeu est fait sous Construct 3 et tourne dans le navigateur sur ordinateur, mobile et tablette. Rien à installer, aucun compte derrière.</p>
 
-<figure><img src="../../../assets/shots/arrow-escape-maze-puzzle-1-v1.webp" width="800" height="527" loading="lazy" alt="Arrow Escape - Maze Puzzle niveau 3 : un plateau bleu marine sombre avec sept flèches vives imbriquées au centre, une flèche violette à gauche pointée vers le haut dans une colonne dégagée, une longue pièce verte qui court en haut avec sa pointe vers la droite, descend le long du côté gauche puis file vers le bas, une pièce orange en haut à droite qui tourne vers le bas avec sa pointe vers le bas, une courte flèche cyan qui se plie vers le bas, une flèche rose qui se plie vers le haut pour pointer à droite, une flèche rouge en dessous pointée vers la droite dans le montant vert, et une flèche jaune en bas pointée vers la droite, avec trois cœurs sombres sur le bord supérieur" style="max-width:min(800px,100%)"></figure>
+<figure><img src="../../../assets/shots/arrow-escape-maze-puzzle-1-v1.webp" width="800" height="527" loading="lazy" alt="Arrow Escape - Maze Puzzle niveau 3 : un plateau bleu marine sombre avec sept flèches vives imbriquées au centre, une flèche violette à gauche pointée vers le haut dans une colonne dégagée, une longue pièce verte qui court en haut avec sa pointe vers la droite, descend le long du côté gauche puis file vers le bas, une pièce orange en haut à droite qui tourne vers le bas avec sa pointe vers le bas, une courte flèche cyan qui se plie vers le bas, une flèche rose qui se plie vers le haut pour pointer à droite, une flèche rouge en dessous pointée vers la droite dans le montant vert, et une flèche jaune en bas pointée vers la droite, avec trois cœurs sombres sur le bord supérieur" style="max-width:min(800px,100%)"><figcaption>Arrow Escape - Maze Puzzle niveau 3 : un plateau bleu marine sombre avec sept flèches vives imbriquées au centre, une flèche violette à gauche pointée vers le haut dans une colonne dégagée, une longue pièce verte qui court en haut avec sa pointe vers la droite, descend le long du côté gauche puis file vers le bas, une pièce orange en haut à droite qui tourne vers le bas avec sa pointe vers le bas, une courte flèche cyan qui se plie vers le bas, une flèche rose qui se plie vers le haut pour pointer à droite, une flèche rouge en dessous pointée vers la droite dans le montant vert, et une flèche jaune en bas pointée vers la droite, avec trois cœurs sombres sur le bord supérieur</figcaption></figure>
 <h2 class="sec">L'écran dans le cadre</h2>
 <p>Le bleu marine sombre remplit l'écran. Sept flèches vives s'imbriquent au centre : une flèche violette à gauche pointée vers le haut, une longue pièce verte qui court en haut avec sa pointe vers la droite, descend le long du côté gauche puis file vers le bas, une pièce orange en haut à droite qui tourne vers le bas avec sa pointe vers le bas, une courte flèche cyan qui se plie vers le bas, une flèche rose qui se plie vers le haut pour pointer à droite, une flèche rouge en dessous pointée vers la droite, et une flèche jaune en bas pointée vers la droite. Trois cœurs sombres occupent le bord supérieur.</p>
 <p>Rien d'autre n'est sur le plateau. Les pièces partagent les voies, et c'est là toute la difficulté : le montant vert de droite est ce qui retient la flèche rouge, et l'espace en haut entre la pointe verte et la pièce orange est ce qui laisse sortir le vert.</p>

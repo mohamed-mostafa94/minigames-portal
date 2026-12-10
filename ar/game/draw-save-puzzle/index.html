@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Draw Save Puzzle — لعبة ارسم لتُنقذ — مجاناً في متصفحك</title>
 <meta name="description" content="العب Draw Save Puzzle عبر الإنترنت مجاناً وبدون تحميل. ارسم خطاً لالتقاط رجل عصويّ يسقط قبل أن يهبط في الحمم، وحلّ كل مستوى بأقصر خطوة تعمل.">
@@ -163,7 +163,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -376,7 +376,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>المستوى الأول يعرض المشكلة قبل أن يعرض الواجهة: رجل عصويّ يسقط في حفرة، وسؤال واحد مكتوب هو ما تريد اللعبة جوابه: كيف تنقذه.</p>
 <p>وخط متقطّع يعبر الحفرة في الارتفاع الذي يُنتظر أن ترسم فيه، أي أن اللعبة تريك أين يُتوقّع خطك قبل أن ترسمه. ومع ذلك اسم المستوى وصفّ أيقونات دائرية هي أدوات اللعب.</p>
 <p>ولا شيء آخر: لا خلفية ولا زخرفة ولا شخصية مفصّلة. ولوحة بهذا الخلوّ في لغز عن أقصر حلّ ممكن ليست تقليلاً مجانياً، بل هي التصميم نفسه.</p>
-<figure><img src="../../../assets/shots/draw-save-puzzle-1-v1.webp" width="800" height="451" loading="lazy" alt="المستوى الأول من Draw Save Puzzle: رجل عصويّ يسقط فوق حفرة حمم برتقالية عريضة بين منصّتين سوداوين على خلفية كريمية، وخط أحمر متقطّع عبر الحفرة يحدّد موضع الرسم، وسؤال كيف تنقذه وتسمية Level 1 في الأعلى" style="max-width:min(800px,100%)"></figure>
+<figure><img src="../../../assets/shots/draw-save-puzzle-1-v1.webp" width="800" height="451" loading="lazy" alt="المستوى الأول من Draw Save Puzzle: رجل عصويّ يسقط فوق حفرة حمم برتقالية عريضة بين منصّتين سوداوين على خلفية كريمية، وخط أحمر متقطّع عبر الحفرة يحدّد موضع الرسم، وسؤال كيف تنقذه وتسمية Level 1 في الأعلى" style="max-width:min(800px,100%)"><figcaption>المستوى الأول من Draw Save Puzzle: رجل عصويّ يسقط فوق حفرة حمم برتقالية عريضة بين منصّتين سوداوين على خلفية كريمية، وخط أحمر متقطّع عبر الحفرة يحدّد موضع الرسم، وسؤال كيف تنقذه وتسمية Level 1 في الأعلى</figcaption></figure>
 <h2 class="sec">القاعدة التي تحدّد إنهاءك</h2>
 <p>النصيحة المهمة: أبقِ حلولك بسيطة وفعّالة. عملياً يعني ذلك أقصر خطّ يؤدّي الغرض، في المكان الصحيح، ولا شيء أكثر.</p>
 <p>من المُغري أن ترسم شبكة أمان عريضة على الحفرة كلها. وهذا يفشل عادة لسببين: الخط الطويل خطّ مرن، فيصطدم به الرجل ويتدحرج أو ينزلق من طرفه. والخط الذي يغطّي كل شيء يغطّي أيضاً الطريق الذي يحتاجه، فيصير الحلّ السخيّ جداراً.</p>

@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Ocean Crash</title>
 <meta name="description" content="Faites tomber des blocs de trois pièces dans l'eau, alignez trois animaux, et empêchez la grille de se remplir.">
@@ -162,7 +162,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -365,7 +365,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <h2 class="sec">Ce qu'est Ocean Crash</h2>
 <p>Ocean Crash est un jeu de blocs qui tombent, avec des animaux pour pièces. La description de l'éditeur dit que le but est d'empêcher la grille de se remplir le plus longtemps possible, que des blocs de trois pièces sont dirigés dans la grille pour aligner trois animaux identiques ou plus, et que la partie se termine quand les blocs remplissent toutes les rangées.</p>
 <p>C'est exactement la forme du cadre : une grille de cases en pointillés au-dessus d'une épave, une pile de pièces en son milieu, et les pièces à venir listées sur le côté droit.</p>
-<figure><img src="../../../assets/shots/ocean-crash-1-v1.webp" width="780" height="1066" loading="lazy" alt="Ocean Crash : SCORE 0 en haut d'une grille en pointillés au-dessus d'une épave engloutie, une pile de pièces animales montée au milieu, un bouton X, un bouton son, une boîte NEXT avec une étoile de mer, un poisson épineux et une étoile de mer, et une boîte HOLD vide sur le bord droit, et quatre boutons bleus ronds en bas dans la bande : gauche, rotation, bas et droite" style="max-width:min(780px,100%)"></figure>
+<figure><img src="../../../assets/shots/ocean-crash-1-v1.webp" width="780" height="1066" loading="lazy" alt="Ocean Crash : SCORE 0 en haut d'une grille en pointillés au-dessus d'une épave engloutie, une pile de pièces animales montée au milieu, un bouton X, un bouton son, une boîte NEXT avec une étoile de mer, un poisson épineux et une étoile de mer, et une boîte HOLD vide sur le bord droit, et quatre boutons bleus ronds en bas dans la bande : gauche, rotation, bas et droite" style="max-width:min(780px,100%)"><figcaption>Ocean Crash : SCORE 0 en haut d'une grille en pointillés au-dessus d'une épave engloutie, une pile de pièces animales montée au milieu, un bouton X, un bouton son, une boîte NEXT avec une étoile de mer, un poisson épineux et une étoile de mer, et une boîte HOLD vide sur le bord droit, et quatre boutons bleus ronds en bas dans la bande : gauche, rotation, bas et droite</figcaption></figure>
 <h2 class="sec">L'écran tel que l'image le montre</h2>
 <p>SCORE 0 s'affiche en haut de la grille. Sur le bord droit, quatre éléments en colonne : un bouton X rond, un bouton son rond, une boîte NEXT qui contient trois pièces, et une boîte HOLD en dessous, vide et sombre.</p>
 <p>L'eau derrière est bleue et éclairée par le haut, avec une coque de navire brisée en travers du milieu, des algues au fond, et un champ de petites cases en pointillés là où les pièces se posent.</p>

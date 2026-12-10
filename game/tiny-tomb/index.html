@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Tiny Tomb</title>
 <meta name="description" content="Walk an explorer through a tomb of cubed rooms, collect coins and keys, and keep the three hearts.">
@@ -162,7 +162,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -367,7 +367,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <h2 class="sec">What Tiny Tomb is</h2>
 <p>Tiny Tomb is an explorer game set in a blocky tomb cut into cubed rooms. The publisher describes waking up as an explorer in a tomb divided into many cubed rooms, moving around with the little equipment you start with, finding treasures as you explore, and looking for a way out that you can take others with you through.</p>
 <p>The frame shows that idea at its smallest scale: one room, floating on its own, with the explorer standing in the middle of it.</p>
-<figure><img src="../../assets/shots/tiny-tomb-1-v1.webp" width="780" height="1039" loading="lazy" alt="Tiny Tomb: one isometric grass room walled in green stone floating on a green haze, a coin counter reading 000 and a key counter reading 0 in the top left, three red pixel hearts in the top right, a chest, a ladder against the left wall, two small water pools, flowers and a gold nugget inside, the explorer standing in the middle, and the game's own white cartoon hand pointing down below the room" style="max-width:min(780px,100%)"></figure>
+<figure><img src="../../assets/shots/tiny-tomb-1-v1.webp" width="780" height="1039" loading="lazy" alt="Tiny Tomb: one isometric grass room walled in green stone floating on a green haze, a coin counter reading 000 and a key counter reading 0 in the top left, three red pixel hearts in the top right, a chest, a ladder against the left wall, two small water pools, flowers and a gold nugget inside, the explorer standing in the middle, and the game's own white cartoon hand pointing down below the room" style="max-width:min(780px,100%)"><figcaption>Tiny Tomb: one isometric grass room walled in green stone floating on a green haze, a coin counter reading 000 and a key counter reading 0 in the top left, three red pixel hearts in the top right, a chest, a ladder against the left wall, two small water pools, flowers and a gold nugget inside, the explorer standing in the middle, and the game's own white cartoon hand pointing down below the room</figcaption></figure>
 <h2 class="sec">The screen as the picture shows it</h2>
 <p>The room is drawn isometrically on a green haze, with the grass block it sits on visible at its edges. Top left are two counters: a coin with 000 beside it and a key with 0 beside it. Top right are three red pixel hearts.</p>
 <p>In the lower middle of the frame, below the room, is a large white cartoon hand with a finger pointing down. It is the game's own tutorial pointer rather than anything the capture added, and it is worth naming so it is not mistaken for a stray cursor.</p>

@@ -5,7 +5,7 @@ Labyrinthe des flèches 2026 - un puzzle de flèches
 Un puzzle de flèches : appuyez sur une flèche libre et elle sort du plateau, l'ordre choisi fait la solution. 2 200 plateaux, sans installation ni compte.
 
 ==LEDE
-Labyrinthe des flèches 2026 est un jeu de réflexion dans le navigateur : un plateau rempli de flèches colorées, et chaque appui fait sortir une flèche de son chemin. Pour qui aime une courte énigme sur téléphone ou ordinateur, sans rien installer et sans compte.
+Labyrinthe des flèches 2026 est un jeu de réflexion dans le navigateur : un plateau rempli de flèches colorées, et chaque appui fait sortir une flèche de son chemin. Pour qui aime une courte énigme sur téléphone ou ordinateur, sans compte.
 
 ==ALT
 Labyrinthe des flèches 2026
@@ -14,7 +14,7 @@ Labyrinthe des flèches 2026
 <h2 class="sec">Ce qu'est Labyrinthe des flèches 2026</h2>
 <p>Le plateau est une grille de flèches, et chaque flèche a une direction fixe. On appuie dessus et elle glisse dans le sens de sa pointe : si le chemin jusqu'au bord du plateau est libre, elle sort ; si une autre flèche la bloque, elle reste en place.</p>
 <p>Tout le jeu est là. Chaque flèche qui sort ouvre le passage d'une autre, et l'ordre choisi est la solution. Il y a 2 200 plateaux. Le premier, ce sont trois flèches sur une ligne ; ensuite l'espace se resserre et des flèches coudées pointent dans les quatre directions.</p>
-<p>Il tourne dans le navigateur, sur téléphone ou ordinateur, sans rien installer et sans compte : c'est la forme pour laquelle il est fait, une courte énigme qu'on ouvre dans une minute libre et qu'on referme.</p>
+<p>Il tourne dans le navigateur, sur téléphone ou ordinateur, sans compte : c'est la forme pour laquelle il est fait, une courte énigme qu'on ouvre dans une minute libre et qu'on referme.</p>
 <h2 class="sec">Un appui par flèche</h2>
 <p>Ni glissement ni geste. On appuie sur une flèche dont le chemin est libre et elle sort. Une flèche bloquée ne bouge pas, donc un mauvais appui ne coûte rien, et cela vaut la peine de le savoir avant le premier plateau : le jeu ne punit jamais le fait de le toucher.</p>
 <p>Ce qu'il met à l'épreuve, c'est l'ordre. Chaque flèche qui sort ouvre le passage d'une autre, donc la suite que vous choisissez est la réponse. Lisez le plateau, trouvez la flèche libre, et partez de là.</p>
@@ -34,10 +34,10 @@ Labyrinthe des flèches 2026
 <h2 class="sec">Dix langues d'interface</h2>
 <p>L'interface existe en arabe, anglais, français, espagnol, allemand, portugais, turc, russe, indonésien et hindi, avec deux interrupteurs pour le son et les vibrations. La langue se choisit dans les réglages, donc les boutons du jeu peuvent être dans celle que vous lisez.</p>
 <h2 class="sec">Ce qu'il demande</h2>
-<p>Un navigateur à jour sur téléphone ou ordinateur, et un écran tactile ou une souris. Aucune installation, aucun compte. La version web porte le numéro 1.4. Le jeu existe aussi en version Android sur Google Play.</p>
+<p>Un navigateur à jour sur téléphone ou ordinateur, et un écran tactile ou une souris, et aucun compte. La version web porte le numéro 1.4. Le jeu existe aussi en version Android sur Google Play.</p>
 
 ==FAQ
-<details><summary>Faut-il l'installer ?</summary><p>Non. Labyrinthe des flèches 2026 fonctionne dans le navigateur, sur téléphone ou ordinateur.</p></details>
+<details><summary>Faut-il l'installer ?</summary><p>Non. Il fonctionne dans le navigateur, sur téléphone ou ordinateur ; la version téléphone est sur Google Play.</p></details>
 <details><summary>Faut-il un compte ?</summary><p>Ni compte ni inscription ; on ouvre la page et on joue.</p></details>
 <details><summary>Que se passe-t-il si j'appuie sur une flèche bloquée ?</summary><p>Rien. La flèche reste en place et le plateau n'est pas perdu ; Recommencer est disponible à tout moment.</p></details>
 <details><summary>Les pièces coûtent-elles de l'argent ?</summary><p>Non. Elles se gagnent en terminant des plateaux, et la boutique les dépense en indice, en saut de niveau ou en option grille.</p></details>

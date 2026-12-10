@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Jouez à Buba Jump gratuitement en ligne</title>
 <meta name="description" content="Jouez à Buba Jump en ligne gratuitement, sans téléchargement. Touchez pour envoyer Buba d'un rebord enneigé au suivant.">
@@ -162,7 +162,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -369,7 +369,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <h2 class="sec">Un toucher, un atterrissage</h2>
 <p>Vous touchez pour faire sauter Buba sur une plateforme, et une seule chose décide si la partie avance : la précision de l'atterrissage. Il n'y a pas de bouton de course, pas de second saut, rien à viser, donc toute l'entrée tient dans le moment. Un toucher trop tôt envoie Buba trop court ; un toucher trop tard le fait passer au-delà du rebord visé.</p>
 <p>C'est une habileté étroite, et une bonne habileté pour un téléphone, parce qu'elle ne demande pas un pouce stable mais un sens du rythme. Les premières plateformes sont faciles, puis le jeu accélère sans le dire, ce qui est la façon habituelle de monter les enjeux dans un jeu hyper casual.</p>
-<figure><img src="../../../assets/shots/buba-jumpe-1-v1.webp" width="308" height="600" loading="lazy" alt="Buba Jump : un ciel bleu uni avec un halo de soleil blanc en haut à gauche et de petits points blancs, et cinq rebords de neige tassée à des hauteurs différentes, une petite silhouette en pixels en tenue rouge debout sur l'un des rebords du milieu, et un compteur de pièces affichant 0 avec une icône de pièce jaune dans le coin supérieur gauche" style="max-width:min(308px,100%)"></figure>
+<figure><img src="../../../assets/shots/buba-jumpe-1-v1.webp" width="308" height="600" loading="lazy" alt="Buba Jump : un ciel bleu uni avec un halo de soleil blanc en haut à gauche et de petits points blancs, et cinq rebords de neige tassée à des hauteurs différentes, une petite silhouette en pixels en tenue rouge debout sur l'un des rebords du milieu, et un compteur de pièces affichant 0 avec une icône de pièce jaune dans le coin supérieur gauche" style="max-width:min(308px,100%)"><figcaption>Buba Jump : un ciel bleu uni avec un halo de soleil blanc en haut à gauche et de petits points blancs, et cinq rebords de neige tassée à des hauteurs différentes, une petite silhouette en pixels en tenue rouge debout sur l'un des rebords du milieu, et un compteur de pièces affichant 0 avec une icône de pièce jaune dans le coin supérieur gauche.</figcaption></figure>
 <h2 class="sec">Ce que l'écran vous dit</h2>
 <p>Un seul compteur s'affiche, celui des pièces, et il part de zéro. Rien d'autre n'est mesuré : ni temps, ni vies, ni distance. Une partie de saut n'a donc qu'un chiffre à montrer, et c'est celui de ce qu'on ramasse en route.</p>
 <p>Le reste de l'écran est la piste elle-même : cinq rebords de neige tassée à des hauteurs différentes, et c'est leur écart qui fait le niveau. Cet écart se lit avant de sauter, pas pendant. Buba occupe l'un de ces rebords, et le suivant est la seule chose à viser.</p>

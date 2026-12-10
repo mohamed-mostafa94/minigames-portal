@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="991ed71f1e32">
-<meta name="deploy-commit" content="3fc07dfd9cd3">
+<meta name="build" content="804924178af8">
+<meta name="deploy-commit" content="2c8cee3a0016">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Explainable Minesweeper - Jouez à Explainable Minesweeper en ligne gratuitement</title>
 <meta name="description" content="Jouez à Explainable Minesweeper en ligne et gratuitement, sans téléchargement. Déminage par déduction sur un plateau de 5x5, avec un bouton Hint qui explique le raisonnement du prochain coup sûr.">
@@ -162,7 +162,7 @@ a{color:inherit;text-decoration:none}
 .b2-fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:11px 12px 0;
  border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--line)}
 .b2-fx div{padding:9px 10px;min-width:0;background:var(--sf)}
-.b2-fx .b2-fxpad{background:var(--sf)}
+.b2-fx .b2-fxpad{background:transparent}/* a filler cell must not read as an empty bordered box */
 .b2-fx b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
 [dir=rtl] .b2-fx b{letter-spacing:0;font-size:10.5px;text-transform:none}
 .b2-fx span{font-size:12px;font-weight:650;display:block;margin-top:2px}
@@ -365,7 +365,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <h2 class="sec">Ce qu'est Explainable Minesweeper</h2>
 <p>Explainable Minesweeper est le vieux casse-tête de déminage avec une chose corrigée. L'idée de l'éditeur est qu'une déduction d'un pas suffit à résoudre le plateau, donc rien n'est laissé à pile ou face. Vous découvrez des cases, vous lisez les chiffres, et vous établissez où sont les mines avant de les toucher.</p>
 <p>La seconde moitié de l'idée, c'est l'indice. Un bouton Hint ne se contente pas de marquer une case. Il explique le raisonnement, en neuf langues selon l'éditeur, ce qui transforme un casse-tête qu'on voit ou qu'on ne voit pas en un casse-tête qu'on peut apprendre.</p>
-<figure><img src="../../../assets/shots/explainable-minesweeper-1-v1.webp" width="405" height="720" loading="lazy" alt="Explainable Minesweeper étape 1 : un écran gris foncé avec en haut Stage: 1 et Mines: 8, les boutons Back, New Game et Hint en dessous, une grille de cinq sur cinq cases grises en relief où apparaissent un 1 bleu et un 2 vert, une croix rouge sur une case marquée, et un panneau noir en bas avec un texte jaune expliquant que le 1 marqué A compte une mine parmi les cases voisines" style="max-width:min(405px,100%)"></figure>
+<figure><img src="../../../assets/shots/explainable-minesweeper-1-v1.webp" width="405" height="720" loading="lazy" alt="Explainable Minesweeper étape 1 : un écran gris foncé avec en haut Stage: 1 et Mines: 8, les boutons Back, New Game et Hint en dessous, une grille de cinq sur cinq cases grises en relief où apparaissent un 1 bleu et un 2 vert, une croix rouge sur une case marquée, et un panneau noir en bas avec un texte jaune expliquant que le 1 marqué A compte une mine parmi les cases voisines" style="max-width:min(405px,100%)"><figcaption>Explainable Minesweeper étape 1 : un écran gris foncé avec en haut Stage: 1 et Mines: 8, les boutons Back, New Game et Hint en dessous, une grille de cinq sur cinq cases grises en relief où apparaissent un 1 bleu et un 2 vert, une croix rouge sur une case marquée, et un panneau noir en bas avec un texte jaune expliquant que le 1 marqué A compte une mine parmi les cases voisines</figcaption></figure>
 <h2 class="sec">L'écran dans le cadre</h2>
 <p>Le cadre est vertical et sobre : un fond gris foncé, le plateau au milieu, et rien de décoratif autour. Un bandeau en haut affiche Stage: 1 et Mines: 8, donc l'étape et le nombre de mines restent lisibles en permanence.</p>
 <p>Trois boutons se trouvent sous le bandeau : Back, New Game et Hint. Le plateau est une grille de 5x5 cases grises en relief, du genre de touche qu'on enfonce sur une vieille machine. Deux chiffres y apparaissent, un 1 bleu et un 2 vert, et une case porte une croix rouge, qui est un drapeau déjà posé.</p>
