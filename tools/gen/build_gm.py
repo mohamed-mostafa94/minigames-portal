@@ -2478,6 +2478,37 @@ def build(slug, lang, dry=False):
                 h_platform, spec["platform"][li], h_price, spec["price"][li],
                 ctrl_row, ctrl_card))
     once(r'<aside class="side">.*?</aside>', aside, "aside")
+    # The info table sits directly under the game, in the page's language, built from the same
+    # values the aside carries: category, players, platform, price, controls, plus who publishes
+    # it. A field the spec does not carry is left out of the table rather than filled in.
+    h_pub = {"en": "Publisher", "ar": "\u0627\u0644\u0646\u0627\u0634\u0631", "fr": "\u00c9diteur"}[lang]
+    trows = [(h_cat, spec["category"][li]), (h_players, spec["players"][li]),
+             (h_platform, spec["platform"][li]), (h_price, spec["price"][li])]
+    if "control" in spec:
+        trows.append((h_controls, spec["control"][li]))
+    # a value that only says the publisher did not list it is an empty field with an excuse in
+    # it: the row goes, the same rule the aside follows
+    trows = [(a, b) for a, b in trows if b.strip() not in
+             ("Not listed by the publisher", "\u063a\u064a\u0631 \u0645\u0630\u0643\u0648\u0631 \u0645\u0646 \u0627\u0644\u0646\u0627\u0634\u0631",
+              "Non pr\u00e9cis\u00e9 par l'\u00e9diteur")]
+    own = str(spec.get("embed", "")).startswith(("/", "own", "from-box-games"))
+    trows.append((h_pub, "Box Games" if own else "GamePix"))
+    _cell = ('padding:8px 12px;text-align:start;vertical-align:top;'
+             'border-top:1px solid var(--line)')
+    info_table = ('<table class="b2-info" style="width:min(calc(100%% - 24px),760px);margin:10px auto 0;'
+                  'border-collapse:collapse;background:#fff;border:1px solid var(--line);'
+                  'border-radius:12px;overflow:hidden;font-size:14px">'
+                  '<caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">%s</caption>'
+                  '<tbody>%s</tbody></table>' % (
+                      h_about,
+                      "".join('<tr><th scope="row" style="%s;font-weight:600;color:var(--dim);white-space:nowrap;width:38%%;%s">%s</th>'
+                              '<td style="%s;color:var(--txt)">%s</td></tr>'
+                              % (_cell, "" if i else "border-top:0", a, _cell, b)
+                              for i, (a, b) in enumerate(trows))))
+    if '<div class="b2-gh">' in s:
+        s = s.replace('<div class="b2-gh">', info_table + '<div class="b2-gh">', 1)
+    elif '<div class="article">' in s:
+        s = s.replace('<div class="article">', info_table + '<div class="article">', 1)
     # structured data
     faq_json = []
     for sm, body in re.findall(r'<details><summary>(.*?)</summary><p>(.*?)</p></details>', p["FAQ"], flags=re.S):

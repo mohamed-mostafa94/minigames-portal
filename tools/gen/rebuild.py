@@ -254,6 +254,8 @@ STEPS = [
     # today and nothing complained, so it is a gate now.
     "check_b2_chrome.py",
     "check_gamepix_version.py",
+    # the info table sits under the game on every page: it runs after b2 assembles the body
+    "add_info_table.py",
     "check_content.py",
     "check_sitemaps.py",
     "stamp_build.py",

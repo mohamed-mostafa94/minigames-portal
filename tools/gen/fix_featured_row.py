@@ -51,13 +51,15 @@ def section(lang, N):
             # The frame is explicit - border and inset padding on the card - so a card does not
             # depend on whether the publisher's art drew its own border: two cards in this row
             # looked framed and two looked bare when the frame came from the artwork.
+            # A 1.05 scale inside the clipped card crops the 2-3% that some publishers
+            # paint as a border into the artwork, so every card ends up identical.
             # The card surface is white on a #F4F5F7 page: an inset the same colour as the page
             # is no inset at all, and a border at --line was too faint to read at phone size.
             '<a class="b2-c" href="%s"><span class="b2-art" style="border:1px solid rgba(0,0,0,.14);'
-            'padding:6px;border-radius:12px;background:#fff;display:block">'
+            'padding:6px;border-radius:12px;background:#fff;display:block;overflow:hidden">'
             '<img loading="eager" fetchpriority="high" decoding="async" '
             'src="%s" alt="%s" width="480" height="480" '
-            'style="object-fit:cover;aspect-ratio:1/1;border-radius:8px;display:block"></span>'
+            'style="object-fit:cover;aspect-ratio:1/1;border-radius:8px;display:block;transform:scale(1.05);transform-origin:center"></span>'
             '<span class="b2-nm%s" style="min-height:2.7em;line-height:1.35;overflow-wrap:anywhere">%s</span></a>' % (href, icon, nm.replace('"', "&quot;"), long, nm))
     return (MARK + '<section class="feat" style="padding:0 10px"><h2 class="b2-grph">%s</h2>'
             '<div class="feat-row" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch">%s</div>'
