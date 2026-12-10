@@ -27,6 +27,7 @@ STYLE = """<style id="lang-menu">
 .b2-gbar .b2-lgs-dw{display:none}
 .b2-lgb{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--txt);font:700 11px/1 inherit;letter-spacing:.02em;cursor:pointer}
 .b2-lgb:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.b2-lgm[hidden]{display:none!important}
 .b2-lgm{position:fixed;z-index:60;min-width:92px;margin:0;padding:4px;list-style:none;background:var(--card,#14181f);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.28)}
 .b2-lgm a{display:block;padding:9px 12px;border-radius:7px;font-size:13px;font-weight:700;color:var(--txt);text-decoration:none;text-align:center}
 .b2-lgm a.on{background:rgba(127,127,127,.18)}

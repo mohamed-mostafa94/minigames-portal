@@ -19,9 +19,9 @@ STYLE_MARK = 'id="srch-open"'
 STYLE = """<style id="srch-open">
 @media (max-width:430px){
  .b2-gbar{position:relative}
- .b2-srch.b2-sqopen{position:absolute;inset-inline:8px;top:5px;bottom:5px;width:auto;flex:1 1 auto;padding:0 10px;justify-content:flex-start;gap:8px;background:var(--bg,#0b111a);border:1px solid var(--line);border-radius:10px;z-index:70}
- .b2-srch.b2-sqopen input.b2-sq{display:block;flex:1 1 auto;width:auto;min-width:0}
- .b2-srch.b2-sqopen svg{flex:0 0 16px}
+ .b2-gbar .b2-srch.b2-sqopen{position:absolute;inset-inline:8px;top:5px;bottom:5px;width:auto;flex:1 1 auto;padding:0 10px;justify-content:flex-start;gap:8px;background:var(--bg,#0b111a);border:1px solid var(--line);border-radius:10px;z-index:70}
+ .b2-gbar .b2-srch.b2-sqopen input.b2-sq{display:block;flex:1 1 auto;width:auto;min-width:0}
+ .b2-gbar .b2-srch.b2-sqopen svg{flex:0 0 16px}
 }
 </style>"""
 SCRIPT = """<script data-fx="srchopen">(function(){var f=document.querySelector(".b2-gbar .b2-srch");if(!f)return;var i=f.querySelector("input.b2-sq");
