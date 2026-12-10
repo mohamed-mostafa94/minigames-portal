@@ -48,6 +48,7 @@ STEPS = [
     "fix_fs_frame.py",
     "clip_stage.py",
     "fix_reopen.py",
+    "fix_rot_gate.py",
     "fix_tile_names.py",
     "fix_expand_back.py",
     "fix_poster_fit.py",

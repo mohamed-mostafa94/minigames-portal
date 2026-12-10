@@ -70,6 +70,11 @@ def main():
         slug = parts[-2]
         lang = parts[0] if parts[0] in ('ar', 'fr') else 'en'
         s = p.read_text(encoding='utf-8')
+        # the cue gate is not part of the widget: a page that already carries the widget was
+        # skipped here and never got the rule, so 39 pages showed the cue and 123 hid it
+        if 'html:not([data-rot]) .turn-cue' not in s and 'class="turn-cue"' in s:
+            s = s.replace('</head>', CSS[CSS.index('/* a rotate instruction'):], 1)
+            p.write_text(s, encoding='utf-8')
         # pages that carry the widget keep it; pages that do not are left alone, because adding
         # it to 424 more pages is a decision the owner has parked, not a build step
         if 'b2-gcard' not in s or 'id="sig"' in s or 'b2-sig' not in s:
