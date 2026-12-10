@@ -160,6 +160,11 @@ def build(lang):
     gp = ROOT / ("" if lang == "en" else lang + "/") / "game" / SLUG / "index.html"
     if gp.exists():
         gh = gp.read_text(encoding="utf-8")
+        # the light palette itself: the game page's stylesheet carries it, the page template's older
+        # copy does not, which is why this page type rendered in the dark default
+        pal = re.search(r'\[data-theme="light"\]\{[^}]*\}', gh)
+        if pal and '[data-theme="light"]{--bg1' not in page:
+            page = page.replace("</head>", '<style data-fx="palette">%s</style>\n</head>' % pal.group(0), 1)
         for bid in ("foot-theme", "bnavFix", "headwt"):
             m = re.search(r'<style id="%s">.*?</style>' % bid, gh, re.S)
             if m and m.group(0) not in page:
