@@ -777,11 +777,6 @@
   "240": 2,
   "src": "00525ef95b3856d35754f6524ebf96675f035f2e"
  },
- "hexa-sort-3d": {
-  "120": 2,
-  "240": 2,
-  "src": "3747a80b0a074bbda82e86c02f181c9d6b3f038e"
- },
  "hexa-stack-sort": {
   "120": 2,
   "240": 2,
@@ -1879,11 +1874,6 @@
   "120": 4,
   "240": 4,
   "src": "d70cf2893fbf6cb124a256455ffcc7d02dad2776"
- },
- "your-past": {
-  "120": 2,
-  "240": 2,
-  "src": "af05e3162cefa4effe9dbae5bf9de33ff9653770"
  },
  "zombie-fortress-defense-empire": {
   "120": 4,

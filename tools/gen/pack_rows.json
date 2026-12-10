@@ -1119,19 +1119,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "your-past": {
-  "slug": "your-past",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/your-past/embed?sid=99N79",
-  "title": "Your Past",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/your-past/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:25.269Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "jumperbot": {
   "slug": "jumperbot",
   "cat": "arcade",
@@ -1665,20 +1652,6 @@
   "w": 800,
   "h": 600,
   "provider_url_checked": "https://play.gamepix.com/level-eaten/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:19.446Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
-  "multiplayer": false
- },
- "hexa-sort-3d": {
-  "slug": "hexa-sort-3d",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/hexa-sort-3d/embed?sid=99N79",
-  "title": "Hexa Sort 3D",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/hexa-sort-3d/embed?sid=99N79",
   "checked_at": "2026-12-09T22:03:19.446Z",
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",

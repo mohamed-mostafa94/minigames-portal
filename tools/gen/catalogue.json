@@ -5570,25 +5570,6 @@
    "pack": "14"
   },
   {
-   "slug": "your-past",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Your Past",
-    "ar": "Your Past",
-    "fr": "Your Past"
-   },
-   "title": {
-    "en": "Your Past",
-    "ar": "Your Past",
-    "fr": "Your Past"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "14"
-  },
-  {
    "slug": "jumperbot",
    "cat": "arcade",
    "label": null,
@@ -6323,25 +6304,6 @@
     "en": "Level EATEN!",
     "ar": "Level EATEN!",
     "fr": "Level EATEN!"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "15"
-  },
-  {
-   "slug": "hexa-sort-3d",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Hexa Sort 3D",
-    "ar": "Hexa Sort 3D",
-    "fr": "Hexa Sort 3D"
-   },
-   "title": {
-    "en": "Hexa Sort 3D",
-    "ar": "Hexa Sort 3D",
-    "fr": "Hexa Sort 3D"
    },
    "listed_in": [
     "puzzle"
