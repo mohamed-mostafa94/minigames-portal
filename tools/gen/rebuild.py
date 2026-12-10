@@ -181,6 +181,7 @@ STEPS = [
     # publisher's own rotate message, is off. It sits here because it edits the CSS already
     # baked into the committed game pages, and themeify is the last step that rewrites pages.
     "fix_stale_stage.py",
+    "fix_frame_ratio.py",
     "add_drawer.py",
     "fix_gbar_menu.py",
     "fix_drawer_labels.py",

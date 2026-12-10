@@ -77,6 +77,22 @@ def parse_html(text):
         if not lang:
             continue
         body = parts[i + 1]
+        # The two bold-labelled lines above the first HTML block are the page title and its
+        # description, in this shape too. Position decides, not the words: the writer labels
+        # them in the block's own language, and matching English labels alone silently dropped
+        # every Arabic title. They are read here and taken out of the body so they never land in
+        # the article as stray paragraphs.
+        meta, kept, seen_block = [], [], False
+        for line in body.splitlines():
+            if not seen_block and (line.startswith('<') or line.startswith('#')):
+                seen_block = True
+            if not seen_block:
+                mm = re.match(r"^\*\*(.+?):\*\*\s*(.+)$", line)
+                if mm and len(meta) < 2:
+                    meta.append(mm.group(2).strip())
+                    continue
+            kept.append(line)
+        body = "\n".join(kept)
         m = re.search(r"^###\s*FAQ\s*$", body, flags=re.M | re.I)
         if not m:
             # the other way the writer marks the same thing: an ordinary h2 called Questions
@@ -95,7 +111,9 @@ def parse_html(text):
                 for q, a in rows:
                     html.append("<details><summary>%s</summary>%s</details>" % (q.strip(), a.strip()))
                 html.append("</div>")
-        out[lang] = {"title": None, "desc": None, "blocks": [], "html": "\n".join(html)}
+        out[lang] = {"title": meta[0] if len(meta) > 0 else None,
+                     "desc": meta[1] if len(meta) > 1 else None,
+                     "blocks": [], "html": "\n".join(html)}
     return out
 
 

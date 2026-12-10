@@ -14,8 +14,8 @@ Idempotent: only the form without !important matches.
 """
 import pathlib
 
-OLD = ("body.expanded .stage-frame{aspect-ratio:var(--gpos,var(--gar,4/3)) !important;flex:0 1 auto;"
-       "width:min(100%,calc((100dvh - 56px) * var(--gposr,0.75))) !important;max-width:none !important;"
+OLD = ("body.expanded .stage-frame{aspect-ratio:var(--garp,var(--gar,4/3)) !important;flex:0 1 auto;"
+       "width:min(100%,calc((100dvh - 56px) * var(--garr,0.75))) !important;max-width:none !important;"
        "height:auto;max-height:calc(100dvh - 56px);")
 NEW = OLD.replace("height:auto;", "height:auto !important;")
 

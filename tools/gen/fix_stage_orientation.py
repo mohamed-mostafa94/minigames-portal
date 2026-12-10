@@ -21,7 +21,7 @@ CSS = ('<style data-fx="stageori">'
  'html body .b2-gcard .stage-frame,html body .b2-gcard.b2-gcard-cover .stage-frame,'
  'html body .b2-gcard.b2-gcard-narrow .stage-frame,html body.playing .b2-gcard .stage-frame{'
  'height:auto!important;max-height:none!important;width:100%!important;'
- 'aspect-ratio:var(--gpos,var(--gar,4/3))!important}'
+ 'aspect-ratio:var(--garp,var(--gar,4/3))!important}'
  '}'
  '</style>')
 

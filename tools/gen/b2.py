@@ -382,8 +382,8 @@ EXTRA_CSS = ("\n.b2-c{content-visibility:visible}\n"
 # Expanded play: the frame keeps the game's own shape and fits inside the window.
 # It used to stretch to the full window, which cropped a portrait board on a phone
 # and left a portrait game as a narrow strip inside a wide black box on a desktop.
-EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * var(--gposr,0.75)));"
-              "height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--gpos,3/4);margin:auto}"
+EXTRA_CSS += ("body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * var(--garr,0.75)));"
+              "height:auto;max-height:calc(100dvh - 56px);aspect-ratio:var(--garp,3/4);margin:auto}"
               "body.playing .stage-frame iframe{width:100%;height:100%}")
 # A shelf whose cards do not fill its last row used to leave an empty cell that read as a
 # broken tile: a keyboard game is hidden on a phone, so a shelf of three showed two, and the

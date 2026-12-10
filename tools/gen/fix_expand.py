@@ -19,8 +19,12 @@ VARIANTS = [
     "width:min(100%,calc((100dvh - 56px) * var(--gposr,0.75)));max-width:none;height:auto;"
     "max-height:calc(100dvh - 56px);min-height:0;margin:auto;background:transparent}",
 ]
-NEW = ("body.expanded .stage-frame{aspect-ratio:var(--gpos,var(--gar,4/3)) !important;flex:0 1 auto;"
-       "width:min(100%,calc((100dvh - 56px) * var(--gposr,0.75))) !important;max-width:none !important;"
+# the installed shape, kept as a variant so a page carrying it is rewritten to the embed ratio
+VARIANTS.append("body.expanded .stage-frame{aspect-ratio:var(--gpos,var(--gar,4/3)) !important;flex:0 1 auto;"
+                "width:min(100%,calc((100dvh - 56px) * var(--gposr,0.75))) !important;max-width:none !important;"
+                "height:auto !important;max-height:calc(100dvh - 56px);min-height:0;margin:auto;background:transparent}")
+NEW = ("body.expanded .stage-frame{aspect-ratio:var(--garp,var(--gar,4/3)) !important;flex:0 1 auto;"
+       "width:min(100%,calc((100dvh - 56px) * var(--garr,0.75))) !important;max-width:none !important;"
        "height:auto !important;max-height:calc(100dvh - 56px);min-height:0;margin:auto;background:transparent}")
 
 files = sorted(glob.glob('game/*/index.html') + glob.glob('ar/game/*/index.html') + glob.glob('fr/game/*/index.html'))

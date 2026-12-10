@@ -8,7 +8,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 MARK = 'body.playing .stage{position:fixed!important'
 FIX = ('<style id="stageFix">'
        '.b2-gcard .stage-frame,.b2-gcard.b2-gcard-narrow .stage-frame{'
-       'aspect-ratio:var(--gpos,var(--gar,4/3))!important;height:auto!important;'
+       'aspect-ratio:var(--garp,var(--gar,4/3))!important;height:auto!important;'
        'min-height:0!important;flex:0 0 auto!important;width:100%!important;display:block!important}'
        '.b2-gcard .stage{height:auto!important;min-height:0!important}'
        '@media (min-width:900px){'
