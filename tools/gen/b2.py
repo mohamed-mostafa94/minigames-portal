@@ -1477,6 +1477,10 @@ def build_game(lang, g):
     tail = s[bnav_at:]
     # facts from the page's own info rows, nothing added and nothing dropped
     rows = re.findall(r'<div class="info-row"><b>(.*?)</b><span>(.*?)</span></div>', aside, re.S)
+    # a row whose value is the publisher's "not listed" is an empty field with an excuse in it:
+    # the row goes, and the pad below keeps the strip's shape
+    rows = [(a, b) for a, b in rows if b.strip() not in
+            ("Not listed by the publisher", "غير مذكور من الناشر", "Non précisé par l'éditeur")]
     if g["slug"] in CATEGORY_FIX:
         rows = [(a, (LABEL[g["cat"]][lang] if a.strip() in ("Category", "Catégorie", "الفئة") else b)) for a, b in rows]
     facts = "".join('<div><b>%s</b><span>%s</span></div>' % (a, b) for a, b in rows)

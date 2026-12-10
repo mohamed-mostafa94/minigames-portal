@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""A row that says "Not listed by the publisher" is worse than no row: it is an empty field with
-an excuse in it. Where the publisher gave no player count, the row goes.
+"""A row that says "Not listed by the publisher" is worse than no row: it is an empty field with an
+excuse in it. Where the publisher gave no player count, the row goes and its cell becomes the
+transparent filler the strip already uses for a short row, so the strip keeps its shape.
 
-The three fallback strings are the ones build_gm.py writes for the three languages. A page whose
-Players row carries one of them loses the whole row - label and value - and keeps every other row.
+The three fallback strings are the ones build_gm.py writes for the three languages.
 
 Idempotent.
 """
@@ -12,6 +12,8 @@ import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 FALLBACK = ("Not listed by the publisher", "غير مذكور من الناشر", "Non précisé par l'éditeur")
+LABELS = "Players|اللاعبون|Joueurs"
+FILLER = '<div class="b2-fxpad"></div>'
 
 
 def main() -> int:
@@ -23,10 +25,8 @@ def main() -> int:
                 continue
             s2 = s
             for v in FALLBACK:
-                if v in s2:
-                    s2 = re.sub(r"\s*<(dt|div|span|p|strong)>\s*(?:Players|اللاعبون|Joueurs)\s*</\1>\s*"
-                                r"<(dd|div|span|p)>\s*" + re.escape(v) + r"\s*</\2>", "", s2)
-                    s2 = re.sub(r"<(li|tr)[^>]*>[^<]*" + re.escape(v) + r"[^<]*</\1>", "", s2)
+                s2 = re.sub(r"<div><b>(?:%s)</b><span>\s*%s\s*</span></div>" % (LABELS, re.escape(v)),
+                            FILLER, s2)
             if s2 != s:
                 f.write_text(s2, encoding="utf-8")
                 n += 1
