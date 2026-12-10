@@ -1,11 +1,11 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-b';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode } from './units.js?v=b10dec-b';
-import { citadelScene } from './citadel.js?v=b10dec-b';
-import { createSound } from './sound.js?v=b10dec-b';
+import * as THREE from './three.module.js?v=b10dec-c';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode } from './units.js?v=b10dec-c';
+import { citadelScene } from './citadel.js?v=b10dec-c';
+import { createSound } from './sound.js?v=b10dec-c';
 
-const BUILD = 'b10dec-b';
+const BUILD = 'b10dec-c';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -96,7 +96,7 @@ const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1
     // Crusader line. Measured over 12 default fights: 11 Ayyubid wins, 1 loss. An extra ARCHER
     // instead was tried first and gave 12/12, a shooting gallery, so the historical edge is carried
     // by the size of the line rather than by archery volume.
-    comp: { ayyubid: { spear: 5, sword: 1, archer: 1 }, crusader: { spear: 2, sword: 3, archer: 1 } } };
+    comp: { ayyubid: { spear: 16, sword: 9, archer: 3, sling: 2 }, crusader: { spear: 10, sword: 13, archer: 3, sling: 2 } } };
 const units = [];
 const droppedWeapons = [];
 let over = null;
@@ -119,6 +119,9 @@ const fletchMat = new THREE.MeshStandardMaterial({ color: '#2b2118', roughness: 
 const trailGeo = new THREE.CylinderGeometry(0.0015, 0.010, 0.85, 4);
 const trailMat = new THREE.MeshBasicMaterial({ color: '#2a1f16', transparent: true, opacity: 0.22, depthWrite: false });
 const UP = new THREE.Vector3(0, 1, 0);
+// a thrown stone: rough-cut, tumbling, no shaft and no fletching to read at distance
+const stoneGeo = new THREE.IcosahedronGeometry(0.085, 0);
+const stoneMat = new THREE.MeshStandardMaterial({ color: '#8b8478', roughness: 0.96, flatShading: true });
 
 // three fighting types, each with its own numbers. What a soldier can do comes from his type,
 // so changing the composition changes the fight rather than the picture.
@@ -152,29 +155,32 @@ let ARROW_STAGGER = 0.30;
 let ARROW_DELAY = 0.55;
 // men stand shoulder to shoulder, close enough that a spear can reach the man fighting the
 // next man along. Without this the second rank has nobody to reach.
-let RANK_SPACING = 2.0;
+let RANK_SPACING = 1.55;
 function roleOf(kind) {
-    if (kind.includes('archer')) return 'archer';
+    if (kind.includes('archer') || kind.includes('sling')) return 'archer';
     if (kind.includes('spear') || kind.includes('mounted')) return 'spear';
     return 'sword';
 }
 
 // the three types as rigs, per side, so a composition is a list of roles and nothing else
 const KIND = {
-    ayyubid:  { spear: 'ayyubid-spearman', sword: 'ayyubid-swordsman', archer: 'ayyubid-archer' },
-    crusader: { spear: 'crusader-spearman', sword: 'crusader-foot', archer: 'crusader-archer' }
+    ayyubid:  { spear: 'ayyubid-spearman', sword: 'ayyubid-swordsman', archer: 'ayyubid-archer', sling: 'ayyubid-slinger' },
+    crusader: { spear: 'crusader-spearman', sword: 'crusader-foot', archer: 'crusader-archer', sling: 'crusader-slinger' }
 };
 function listFor(side) {
     const c = SET.comp[side], out = [];
-    for (const role of ['spear', 'sword', 'archer']) {
+    for (const role of ['spear', 'sword', 'archer', 'sling']) {
         for (let i = 0; i < (c[role] || 0); i++) out.push(KIND[side][role]);
     }
     return out;
 }
 
 let unitSeq = 0;
-function spawn(kind, side, x, z) {
-    const mesh = buildUnit(kind, unitSeq++);
+function spawn(kind, side, x, z, variant) {
+    const seq = unitSeq++;
+    const vv = variant === undefined ? seq % 3 : variant;
+    const stone = kind.includes('sling');
+    const mesh = buildUnit(kind, seq, vv);
     const mounted = kind.includes('mounted') || kind.includes('horsearcher');
     mesh.position.set(x, groundHeight(x, z) + 0.02, z);
     // face the enemy: the Ayyubid line stands at negative z looking toward +z, and the reverse
@@ -194,20 +200,37 @@ function spawn(kind, side, x, z) {
         reach: T.reach,
         coolBase: T.cool,
         contact: cp,
+        variant: vv, stone,
         lat: (Math.random() - 0.5) * 0.55, pair: null
     };
+    // a stone is a slower, heavier throw than an arrow: it hits harder and takes longer to load
+    if (stone) { u.dmg = 14 * (side === 'crusader' ? SET.dmgMul.crusader : SET.dmgMul.ayyubid); u.coolBase = 2.5; u.quiver = QUIVER * 2; }
     units.push(u);
     return u;
 }
 
+// a bigger army stands in ranks rather than one long line: a single row of thirty men is wider
+// than the field and nobody in the middle of it ever reaches an enemy
+const ROW_MAX = 12, ROW_DEPTH = 2.25;
 function army(side, list, z, dir) {
-    const n = list.length;
-    list.forEach((kind, i) => {
-        // archers stand behind the line, never in it: choosing archers spends more, it does not
-        // thin the front
-        const back = roleOf(kind) === 'archer' ? 2.8 : 0;
-        const x = (i - (n - 1) / 2) * RANK_SPACING + (Math.random() - 0.5) * 1.1;
-        spawn(kind, side, x + (Math.random() - 0.5) * 0.4, z + (Math.random() - 0.5) * 0.9 - dir * back);
+    const front = list.filter(k => roleOf(k) !== 'archer');
+    const arch = list.filter(k => roleOf(k) === 'archer');
+    const rows = Math.max(1, Math.ceil(front.length / ROW_MAX));
+    const per = Math.ceil(front.length / rows);
+    let i = 0;
+    for (let r = 0; r < rows; r++) {
+        const n = Math.min(per, front.length - i);
+        for (let c = 0; c < n; c++, i++) {
+            const x = (c - (n - 1) / 2) * RANK_SPACING + (Math.random() - 0.5) * 0.5;
+            const zz = z - dir * (r * ROW_DEPTH) + (Math.random() - 0.5) * 0.5;
+            spawn(front[i], side, x, zz);
+        }
+    }
+    // archers stand behind the line, never in it: choosing archers spends more, it does not
+    // thin the front
+    arch.forEach((kind, j) => {
+        const x = (j - (arch.length - 1) / 2) * RANK_SPACING * 1.2 + (Math.random() - 0.5) * 0.5;
+        spawn(kind, side, x, z - dir * (rows * ROW_DEPTH + 2.4) + (Math.random() - 0.5) * 0.5);
     });
 }
 
@@ -423,12 +446,24 @@ function shoot(u, t) {
     const t0 = snd.ctx.currentTime + 0.01;
     snd.bow(t0, 0.42 * g, 0.94 + Math.random() * 0.12);
     snd.play('arrow', 0.3 * g, 0.95 + Math.random() * 0.12);
-    const from = new THREE.Vector3(u.mesh.position.x, u.mesh.position.y + (u.mounted ? 2.05 : 1.6), u.mesh.position.z);
+    if (u.stone) snd.thud(t0, 0.16 * g, 0.72 + Math.random() * 0.1);
+    const stone = !!u.stone;
+    const from = new THREE.Vector3(u.mesh.position.x, u.mesh.position.y + (u.mounted ? 2.05 : (stone ? 1.75 : 1.6)), u.mesh.position.z);
     const to = new THREE.Vector3(t.mesh.position.x, t.mesh.position.y + (t.mounted ? 1.3 : 1.0), t.mesh.position.z);
     // what the arrow does is decided when it arrives, not now: see the landing branch
     const aim = to.clone();
     const dist = from.distanceTo(to);
-    const mesh = new THREE.Mesh(arrowGeo, arrowMat);
+    let mesh;
+    if (stone) {
+        mesh = new THREE.Mesh(stoneGeo, stoneMat);
+        mesh.position.copy(from);
+        mesh.castShadow = true;
+        scene.add(mesh);
+        arrows.push({ mesh, from, to, aim, t: 0, dur: Math.max(0.40, dist / 17), peak: 0.7 + dist * 0.07,
+                      dmg: u.dmg, target: t, stone: true });
+        return;
+    }
+    mesh = new THREE.Mesh(arrowGeo, arrowMat);
     const hd = new THREE.Mesh(headGeo, headMat);
     hd.position.y = 0.38; mesh.add(hd);
     const fl = new THREE.Mesh(fletchGeo, fletchMat);
@@ -667,7 +702,7 @@ function step(dt) {
         tmp.y = 0; tmp.normalize();
         // an archer keeps to bowshot while he still has shafts in the quiver and his side has men
         // in the line. An empty quiver sends him in with everyone else
-        const hold = (u.bow && meleeLeft[u.side] > 0 && (u.shots || 0) < QUIVER) ? ARCH : u.reach;
+        const hold = (u.bow && meleeLeft[u.side] > 0 && (u.shots || 0) < (u.quiver || QUIVER)) ? ARCH : u.reach;
         if (d > hold + 0.05) {
             const stepLen = u.speed * dt;
             const px = u.mesh.position.x, pz = u.mesh.position.z;
@@ -775,10 +810,17 @@ function step(dt) {
         const k = Math.min(1, ar.t);
         ar.mesh.position.lerpVectors(ar.from, ar.to, k);
         ar.mesh.position.y += ar.peak * 4 * k * (1 - k);
+        if (ar.stone) { ar.mesh.rotation.x += dt * 11; ar.mesh.rotation.z += dt * 6; }
         if (ar.t < 1) continue;
         arrows.splice(i, 1);
-        // the shaft stays where it landed for a few seconds instead of blinking out
-        stuck.push({ mesh: ar.mesh, ttl: 5 + Math.random() * 2 });
+        if (ar.stone) {
+            // a stone does not stand in the ground: it drops and is gone
+            ar.mesh.position.y = groundHeight(ar.mesh.position.x, ar.mesh.position.z) + 0.06;
+            stuck.push({ mesh: ar.mesh, ttl: 1.6 + Math.random() });
+        } else {
+            // the shaft stays where it landed for a few seconds instead of blinking out
+            stuck.push({ mesh: ar.mesh, ttl: 5 + Math.random() * 2 });
+        }
         // resolve it here, against the target as it is now: a man who has gone down or
         // stepped out of the way takes nothing, and the shaft sticks in the ground
         const tg = ar.target;
@@ -792,7 +834,7 @@ function step(dt) {
                 let dx = ar.from.x - tg.mesh.position.x, dz = ar.from.z - tg.mesh.position.z;
                 const dl = Math.hypot(dx, dz) || 1; dx /= dl; dz /= dl;
                 const cos = fx * dx + fz * dz;
-                const pBlock = shielded ? (cos > 0.5 ? 0.34 : 0.08) : 0.08;
+                const pBlock = Math.min(0.62, (shielded ? (cos > 0.5 ? 0.34 : 0.08) : 0.08) * (ar.stone ? 1.5 : 1));
                 const roll = Math.random();
                 outcome = roll < 0.14 ? 'miss' : (roll < 0.14 + pBlock ? 'block' : 'hit');
                 if (outcome === 'block') {
@@ -978,7 +1020,11 @@ function fitBox(withCitadel, air) {
 }
 // the opening frame: the two lines reading at a glance, without the citadel forcing the
 // camera back. The whole battlefield is the far end of the zoom, not the first thing seen.
-const fitMen = () => fitBox(false, 1.30);
+// Thirty a side makes a line wider than a phone held upright can show at a size where a man
+// still reads, so the frame holds the men at the size they had at eight a side and lets the
+// outer ranks run past the edge. The whole field is still the far end of the manual pull-back.
+const FIT_MEN_MAX = 34;
+const fitMen = () => { const b = fitBox(false, 1.30); b.d = Math.min(b.d, FIT_MEN_MAX); return b; };
 const fitField = () => fitBox(true, 1.08);
 // the far end of the pull-back. The full geometric fit for men plus the whole citadel comes out
 // near 96 m, and at that distance the haze washes the field out, so the limit is the distance at
@@ -1081,6 +1127,15 @@ window.__battle = {
     dmgMul: (a, c) => { SET.dmgMul = { ayyubid: a, crusader: c }; build(); return { ...SET }; },
     extra: n => { SET.extra = n; build(); return { ...SET }; },
     counts: () => ({ ayyubid: alive('ayyubid'), crusader: alive('crusader'), over }),
+    stats: () => ({ calls: renderer.info.render.calls, tris: renderer.info.render.triangles,
+        geos: renderer.info.memory.geometries, texs: renderer.info.memory.textures, men: units.length }),
+    proj: () => arrows.map(a => ({ stone: !!a.stone, t: +a.t.toFixed(2),
+        x: +a.mesh.position.x.toFixed(2), y: +a.mesh.position.y.toFixed(2), z: +a.mesh.position.z.toFixed(2) })),
+    roster: () => {
+        const by = {};
+        for (const u of units) { const k = u.side + '/' + u.kind + '/v' + u.variant; by[k] = (by[k] || 0) + 1; }
+        return { n: units.length, by, stones: units.filter(u => u.stone).length };
+    },
     step: n => { for (let i = 0; i < n; i++) step(0.033); return window.__battle.counts(); },
     cam: (yaw, pitch, dist) => { cam.yaw = yaw; cam.pitch = pitch; cam.dist = dist; placeCamera(1); },
     rebuild: () => build(),

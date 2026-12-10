@@ -1,6 +1,6 @@
 // Own-art unit models: figures built from parametric geometry in code.
 // Proportions follow a real human (~1.8 m) and a real horse (~2.4 m long, 1.6 m at the withers).
-import * as THREE from './three.module.js?v=b10dec-b';
+import * as THREE from './three.module.js?v=b10dec-c';
 
 // ---------------------------------------------------------------- materials
 function tex(w, h, draw) {
@@ -126,6 +126,7 @@ export const M = {
     ochre: new THREE.MeshStandardMaterial({ color: '#c8862c', roughness: 0.86, normalMap: clothNormal, normalScale: new THREE.Vector2(0.9, 0.9) }),
     iron: new THREE.MeshStandardMaterial({ color: '#5b6068', metalness: 0.75, roughness: 0.52 }),
     green: new THREE.MeshStandardMaterial({ color: '#3d5540', roughness: 0.88, normalMap: clothNormal, normalScale: new THREE.Vector2(0.9, 0.9) }),
+    rock: new THREE.MeshStandardMaterial({ color: '#8b8478', roughness: 0.96, flatShading: true }),
     grass: null
 };
 
@@ -667,7 +668,7 @@ export function head({ skin = null, tone = 0, wrap = null, helm = null, beard = 
 
 // ---------------------------------------------------------------- human body
 // stance: 0 = standing, 1 = seated on a horse
-export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M.mail, tunic = M.linen, trim = M.gold, legDrop = 0.78, tone = 0, helm = null, beard = true, grey = false, seed = 0 } = {}) {
+export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M.mail, tunic = M.linen, trim = M.gold, legDrop = 0.78, tone = 0, helm = null, beard = true, grey = false, seed = 0, surcoat = M.white, wrap = null } = {}) {
     const g = new THREE.Group();
     const hipY = 0.95;
 
@@ -691,22 +692,31 @@ export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M
     g.add(drape({ rTop: 0.19, rBot: 0.28, h: 0.46, y0: hipY + 0.06, folds: 7, amp: 0.026, mat: coat, squashZ: 0.85, thetaStart: Math.PI * 0.56, thetaLength: Math.PI * 0.88, sag: 0.02 }));
 
     if (side === 'ayyubid') {
-        // lamellar: overlapping iron plates laced in rows, wrapped round the torso
+        // lamellar: overlapping iron plates laced in rows, wrapped round the torso.
+        // 253 plates on every Ayyubid man, so at thirty a side the plates alone are thousands of
+        // draws. They never move relative to the torso, so they go in as one instanced draw per
+        // man instead of 253 separate meshes: same armour, one call.
         const rows = 11, cols = 11;
+        const plates = new THREE.InstancedMesh(G.box, M.iron, rows * (cols * 2 + 1));
+        plates.castShadow = true; plates.receiveShadow = true;
+        const _m4 = new THREE.Matrix4(), _q = new THREE.Quaternion(), _e = new THREE.Euler();
+        const _sv = new THREE.Vector3(0.031, 0.058, 0.008), _pv = new THREE.Vector3();
+        let _n = 0;
         for (let r = 0; r < rows; r++) {
             const y = hipY + 0.50 - r * 0.045;
             const rr = 0.185 + Math.sin((r / rows) * Math.PI) * 0.03;
             for (let c = -cols; c <= cols; c++) {
                 const a = c * 0.118;
                 if (Math.abs(a) > 1.45) continue;
-                const px = Math.sin(a) * rr, pz = Math.cos(a) * rr * 0.74;
-                g.add(part(G.box, M.iron, {
-                    scl: [0.031, 0.058, 0.008],
-                    pos: [px, y, pz + 0.004],
-                    rot: [0, -a, 0]
-                }));
+                _pv.set(Math.sin(a) * rr, y, Math.cos(a) * rr * 0.74 + 0.004);
+                _q.setFromEuler(_e.set(0, -a, 0));
+                _m4.compose(_pv, _q, _sv);
+                plates.setMatrixAt(_n++, _m4);
             }
         }
+        plates.count = _n;
+        plates.instanceMatrix.needsUpdate = true;
+        g.add(plates);
         g.add(part(G.box, tunic, { scl: [0.3, 0.5, 0.02], pos: [0, hipY + 0.28, -0.13], rot: [0, 0, 0] })); // back cloth
         g.add(part(G.box, M.leather, { scl: [0.36, 0.05, 0.26], pos: [0, hipY - 0.02, 0] }));            // belt
         g.add(part(G.box, M.gold, { scl: [0.06, 0.06, 0.03], pos: [0, hipY - 0.02, 0.135] }));
@@ -714,8 +724,8 @@ export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M
     } else {
         // Frankish: mail hauberk with a surcoat over it, cross on the chest
         // short surcoat: draped panels with real folds, split at the sides, belted
-        g.add(drape({ rTop: 0.2, rBot: 0.27, h: 0.42, y0: hipY + 0.38, folds: 5, amp: 0.022, mat: M.white, squashZ: 0.8, thetaStart: -Math.PI * 0.42, thetaLength: Math.PI * 0.84, sag: 0.02 }));
-        g.add(drape({ rTop: 0.2, rBot: 0.27, h: 0.42, y0: hipY + 0.38, folds: 5, amp: 0.022, mat: M.white, squashZ: 0.8, thetaStart: Math.PI * 0.58, thetaLength: Math.PI * 0.84, sag: 0.02 }));
+        g.add(drape({ rTop: 0.2, rBot: 0.27, h: 0.42, y0: hipY + 0.38, folds: 5, amp: 0.022, mat: surcoat, squashZ: 0.8, thetaStart: -Math.PI * 0.42, thetaLength: Math.PI * 0.84, sag: 0.02 }));
+        g.add(drape({ rTop: 0.2, rBot: 0.27, h: 0.42, y0: hipY + 0.38, folds: 5, amp: 0.022, mat: surcoat, squashZ: 0.8, thetaStart: Math.PI * 0.58, thetaLength: Math.PI * 0.84, sag: 0.02 }));
         g.add(part(G.box, M.leather, { scl: [0.33, 0.06, 0.28], pos: [0, hipY + 0.02, 0] }));
         g.add(part(G.box, M.red, { scl: [0.045, 0.24, 0.012], pos: [0, hipY + 0.24, 0.14] }));
         g.add(part(G.box, M.red, { scl: [0.17, 0.045, 0.012], pos: [0, hipY + 0.3, 0.14] }));
@@ -728,7 +738,7 @@ export function body({ side = 'ayyubid', type = 'foot', seated = false, coat = M
     const h = head({
         tone,
         coif: true,
-        wrap: side === 'ayyubid' ? M.green : null,
+        wrap: wrap !== null ? wrap : (side === 'ayyubid' ? M.green : null),
         helm: helm === null ? (side === 'crusader' ? 'nasal' : null) : (helm === 'none' ? null : helm),
         beard,
         grey,
@@ -902,7 +912,7 @@ export function sword(len = 0.95) {
     g.add(part(G.sphere, M.gold, { scl: [0.035, 0.035, 0.035], pos: [0, -0.15, 0] }));
     return g;
 }
-export function kiteShield() {
+export function kiteShield(face = M.red, cross = true) {
     const g = new THREE.Group();
     const shape = new THREE.Shape();
     shape.moveTo(-0.3, 0.4); shape.lineTo(0.3, 0.4); shape.lineTo(0.3, 0.05);
@@ -910,20 +920,22 @@ export function kiteShield() {
     shape.quadraticCurveTo(-0.3, -0.35, -0.3, 0.05);
     shape.lineTo(-0.3, 0.4);
     const geo = new THREE.ExtrudeGeometry(shape, { depth: 0.05, bevelEnabled: true, bevelSize: 0.018, bevelThickness: 0.018, bevelSegments: 3, curveSegments: 8 });
-    const face = new THREE.Mesh(geo, M.red);
-    face.castShadow = true; face.receiveShadow = true;
-    g.add(face);
+    const skin = new THREE.Mesh(geo, face);
+    skin.castShadow = true; skin.receiveShadow = true;
+    g.add(skin);
     // white cross on a red field, so the Crusader side reads at play distance
-    g.add(part(G.box, M.white, { scl: [0.085, 0.72, 0.02], pos: [0, -0.05, 0.06] }));
-    g.add(part(G.box, M.white, { scl: [0.44, 0.085, 0.02], pos: [0, 0.1, 0.06] }));
+    if (cross) {
+        g.add(part(G.box, M.white, { scl: [0.085, 0.72, 0.02], pos: [0, -0.05, 0.06] }));
+        g.add(part(G.box, M.white, { scl: [0.44, 0.085, 0.02], pos: [0, 0.1, 0.06] }));
+    }
     // rim + boss
     g.add(part(new THREE.TorusGeometry(0.1, 0.02, 6, 14), M.steelWorn, { pos: [0, 0.06, 0.06] }));
     return g;
 }
-export function roundShield() {
+export function roundShield(face = M.ochre) {
     const g = new THREE.Group();
     const r = 0.2;   // buckler: sits on the forearm, smaller than the torso
-    g.add(part(new THREE.CylinderGeometry(r, r, 0.03, 22), M.ochre, { rot: [Math.PI / 2, 0, 0] }));
+    g.add(part(new THREE.CylinderGeometry(r, r, 0.03, 22), face, { rot: [Math.PI / 2, 0, 0] }));
     g.add(part(new THREE.TorusGeometry(r, 0.018, 6, 22), M.steelWorn, {}));
     g.add(part(G.sphere, M.steel, { scl: [0.05, 0.04, 0.05], pos: [0, 0, 0.025] }));
     for (let i = 0; i < 8; i++) {
@@ -978,53 +990,64 @@ function rig(g, weapon, hand, style, arm = null) {
     g.userData.butt = weapon.userData.butt || -0.15;
 }
 
-export function buildUnit(kind, v = 0) {
+export function buildUnit(kind, v = 0, variant = null) {
     const g = new THREE.Group();
     const mounted = kind.includes('horsearcher') || kind.includes('mounted');
+    // three looks per side. A rank of thirty identical men reads as one man copied along the
+    // line, so the coat, the head cloth or helm, and the shield change down the rank: the same
+    // soldier drawn three ways, mixed so neighbours never match
+    const vs = variant === null ? v % 3 : ((variant % 3) + 3) % 3;
+    const LOOK = kind.startsWith('crusader')
+        ? [ { coat: M.mail, surcoat: M.white, helm: 'nasal', wrap: null, sh: 1.0, face: M.red, cross: true },
+            { coat: M.mailDark, surcoat: M.red, helm: 'none', wrap: null, sh: 1.12, face: M.red, cross: true },
+            { coat: M.linen, surcoat: M.linenDark, helm: 'none', wrap: M.white, sh: 0.85, face: M.ochre, cross: false } ][vs]
+        : [ { coat: M.linen, tunic: M.linenDark, wrap: M.green, sh: 1.0, face: M.ochre },
+            { coat: M.ochre, tunic: M.linen, wrap: M.linen, sh: 1.15, face: M.leather },
+            { coat: M.green, tunic: M.ochre, wrap: M.linenDark, sh: 0.85, face: M.steelWorn } ][vs];
     g.add(contactShadow(mounted ? 0.85 : 0.42, mounted ? 0.22 : 0.4));
     if (kind === 'ayyubid-spearman') {
-        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 3, seed: v });
+        const b = body({ side: 'ayyubid', coat: LOOK.coat, tunic: LOOK.tunic, wrap: LOOK.wrap, tone: v % 4, grey: v % 5 === 3, seed: v });
         g.userData.legs = b.userData.legs;
         g.add(b);
         rig(g, spear(2.0), HAND_R, 'thrust', b.userData.arms.R);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
-        const sh = roundShield(); sh.position.set(-0.3, 1.06, 0.24); sh.rotation.y = 0.35; g.add(sh);
+        const sh = roundShield(LOOK.face); sh.position.set(-0.3, 1.06, 0.24); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh);
     }
     if (kind === 'crusader-foot') {
         const b = body({
-            side: 'crusader', coat: M.mail, tone: (v + 1) % 4, seed: v + 2,
-            helm: ['nasal', 'none', 'nasal'][v % 3], beard: v % 2 === 0
+            side: 'crusader', coat: LOOK.coat, surcoat: LOOK.surcoat, wrap: LOOK.wrap, tone: (v + 1) % 4, seed: v + 2,
+            helm: LOOK.helm, beard: v % 2 === 0
         });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sh = kiteShield(); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86); g.add(sh);
+        const sh = kiteShield(LOOK.face, LOOK.cross); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86 * LOOK.sh); g.add(sh);
         rig(g, sword(0.95), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'ayyubid-swordsman') {
-        const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, tone: v % 4, grey: v % 5 === 1, seed: v + 7 });
+        const b = body({ side: 'ayyubid', coat: LOOK.coat, tunic: LOOK.tunic, wrap: LOOK.wrap, tone: v % 4, grey: v % 5 === 1, seed: v + 7 });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sh = roundShield(); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; g.add(sh);
+        const sh = roundShield(LOOK.face); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh);
         rig(g, sword(0.98), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'crusader-spearman') {
         const b = body({
-            side: 'crusader', coat: M.mail, tone: (v + 2) % 4, seed: v + 5,
-            helm: ['nasal', 'none', 'nasal'][(v + 1) % 3], beard: v % 2 === 1
+            side: 'crusader', coat: LOOK.coat, surcoat: LOOK.surcoat, wrap: LOOK.wrap, tone: (v + 2) % 4, seed: v + 5,
+            helm: LOOK.helm, beard: v % 2 === 1
         });
         g.userData.legs = b.userData.legs;
         g.add(b);
         rig(g, spear(2.0), HAND_R, 'thrust', b.userData.arms.R);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
-        const sh = kiteShield(); sh.position.set(-0.31, 1.08, 0.18); sh.rotation.y = 0.22; sh.scale.setScalar(0.8); g.add(sh);
+        const sh = kiteShield(LOOK.face, LOOK.cross); sh.position.set(-0.31, 1.08, 0.18); sh.rotation.y = 0.22; sh.scale.setScalar(0.8 * LOOK.sh); g.add(sh);
     }
     if (kind === 'ayyubid-archer' || kind === 'crusader-archer') {
         const crus = kind === 'crusader-archer';
         const b = crus
-            ? body({ side: 'crusader', coat: M.linen, tone: (v + 3) % 4, seed: v + 9, helm: 'none', beard: v % 2 === 0 })
-            : body({ side: 'ayyubid', coat: M.linenDark, tunic: M.linen, tone: (v + 2) % 4, seed: v + 9 });
+            ? body({ side: 'crusader', coat: M.linen, surcoat: LOOK.surcoat, wrap: LOOK.wrap, tone: (v + 3) % 4, seed: v + 9, helm: 'none', beard: v % 2 === 0 })
+            : body({ side: 'ayyubid', coat: LOOK.tunic, tunic: LOOK.coat, wrap: LOOK.wrap, tone: (v + 2) % 4, seed: v + 9 });
         g.userData.legs = b.userData.legs;
         g.add(b);
         // bow held out in front, arm raised: the archer reads as an archer before he looses
@@ -1034,6 +1057,25 @@ export function buildUnit(kind, v = 0) {
         quiver.position.set(-0.16, 1.32, -0.24); quiver.rotation.set(0.28, 0, 0.32); quiver.castShadow = true;
         g.add(quiver);
         if (b.userData.arms && b.userData.arms.R) b.userData.arms.R.rotation.x = -1.25;
+    }
+    // a stone thrower: no bow and no shaft, a stone in the raised fist and a pouch at the hip.
+    // He works on the same clock and the same arc as the archers, so a volley of stones and a
+    // volley of arrows leave together and the eye reads two kinds of missile in the air
+    if (kind === 'ayyubid-slinger' || kind === 'crusader-slinger') {
+        const crus = kind === 'crusader-slinger';
+        const b = crus
+            ? body({ side: 'crusader', coat: LOOK.coat, surcoat: LOOK.surcoat, wrap: LOOK.wrap, tone: (v + 1) % 4, seed: v + 13, helm: 'none', beard: v % 2 === 0 })
+            : body({ side: 'ayyubid', coat: LOOK.coat, tunic: LOOK.tunic, wrap: LOOK.wrap, tone: v % 4, seed: v + 13 });
+        g.userData.legs = b.userData.legs;
+        g.add(b);
+        const pouch = part(G.sphere, M.leather, { scl: [0.1, 0.12, 0.08], pos: [-0.24, 0.78, 0.04] });
+        g.add(pouch);
+        const rock = new THREE.Mesh(new THREE.IcosahedronGeometry(0.08, 0), M.rock);
+        rock.castShadow = true;
+        rock.position.set(0.24, 1.62, 0.1);
+        g.add(rock);
+        g.userData.stone = rock;
+        if (b.userData.arms && b.userData.arms.R) b.userData.arms.R.rotation.x = -1.85;
     }
     if (kind === 'ayyubid-horsearcher') {
         const h = horse({ cloth: M.linenDark }); g.userData.hlegs = h.userData.hlegs; g.add(h);
