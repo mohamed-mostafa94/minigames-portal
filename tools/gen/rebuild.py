@@ -260,6 +260,8 @@ STEPS = [
     "stamp_build.py",
     # last, so it inherits the chrome the earlier passes build
     # Last of all: a two-half build drops the row if anything after it rewrites the homepage.
+    "fix_shared_path.py",
+    "fix_brand_latin.py",
     "fix_tile_frame.py",
     "fix_featured_row.py",
     "check_featured_row.py",

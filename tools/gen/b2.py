@@ -218,7 +218,7 @@ a{color:inherit;text-decoration:none}
 .b2-sub{margin:0;padding:0 12px 10px;font-size:12.5px;line-height:1.5;color:var(--mut)}
 .b2-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 12px 14px}
 .b2-c{min-width:0;display:block;position:relative}
-.b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:12px;overflow:hidden;background:#fff;
+.b2-c .b2-art{position:relative;display:block;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--card);
  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Cg transform='translate(65 65) scale(4.5833)'%3E%3Cpath d='M12 1.5 22 6.8v10.4L12 22.5 2 17.2V6.8z' fill='%237A4FE0'/%3E%3Cpath d='M12 1.5 22 6.8 12 12.2 2 6.8z' fill='%231ED3C0'/%3E%3Cpath d='M12 12.2 22 6.8v10.4L12 22.5z' fill='%235B35B8'/%3E%3C/g%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:60% auto;
  /* one card frame, everywhere a game card appears: a 4px white mat with a 1px edge, and the
  art cropped inside it so a border a publisher painted into the artwork falls outside the box.

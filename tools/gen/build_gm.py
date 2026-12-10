@@ -2496,7 +2496,7 @@ def build(slug, lang, dry=False):
     _cell = ('padding:8px 12px;text-align:start;vertical-align:top;'
              'border-top:1px solid var(--line)')
     info_table = ('<table class="b2-info" style="width:min(calc(100%% - 24px),760px);margin:10px auto 0;'
-                  'border-collapse:collapse;background:#fff;border:1px solid var(--line);'
+                  'border-collapse:collapse;background:var(--card);border:1px solid var(--line);'
                   'border-radius:12px;overflow:hidden;font-size:14px">'
                   '<caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">%s</caption>'
                   '<tbody>%s</tbody></table>' % (

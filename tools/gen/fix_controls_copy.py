@@ -42,9 +42,6 @@ DATA = [
     ('turbo-dismounting', 'FR', "La description de l'éditeur tient en une ligne, un jeu de crash avec un stickman, et cette page s'en tient à ce que cette ligne et l'écran titre montrent vraiment.", "La description de l'éditeur fait quatre phrases : un jeu de crash de stickman bâti sur une physique ragdoll, avec des parcours à traverser et des niveaux à débloquer, et cette page s'en tient à cela, aux notes de l'éditeur sur les commandes et à ce que montre l'écran titre."),
     ('turbo-dismounting', 'FR', "Il ne convient pas à qui cherche de la profondeur, et cette page ne prétendra pas le contraire : l'éditeur n'a presque rien publié dessus.", "Il ne convient pas à qui cherche de la profondeur, et cette page ne prétendra pas le contraire : la description de l'éditeur tient en un court paragraphe et ses notes de commandes en trois touches, et c'est tout ce qui est publié."),
     ('turbo-dismounting', 'FR', "Turbo Crash Test convient à qui veut quelques secondes de comédie physique plutôt qu'un jeu à apprendre.", "Turbo Dismounting convient à qui veut quelques secondes de comédie physique plutôt qu'un jeu à apprendre."),
-    ('EN', 'There is no single-player mode in the description.', 'It also describes solo play inside the same arena, slithering around and eating what you find, and it lists four modes: Infinity, Time, Treasure Hunter and Seasonal.'),
-    ('AR', 'ولا يذكر الوصف نمطًا فرديًا.', 'ويذكر أيضًا لعبًا فرديًا داخل الساحة نفسها، تتجول فيه وتأكل ما تجده، ويعدّد أربعة أنماط: Infinity وTime وTreasure Hunter وSeasonal.'),
-    ('FR', 'La description ne mentionne aucun mode solo.', "Elle décrit aussi du jeu en solo dans la même arène, à slalomer en mangeant ce qu'on trouve, et elle liste quatre modes : Infinity, Time, Treasure Hunter et Seasonal."),
     ('brutal-zombies', 'EN', 'The publisher lists none. You play until the zombies get through, and how long you lasted is the result.', 'The publisher describes finishing the game as getting through all the levels and collecting all the weapons, and says nothing beyond that. You play until the zombies get through, and how long you lasted is the result.'),
     ('brutal-zombies', 'AR', 'لا يذكر الناشر نهاية. تلعب حتى يعبر الزومبي، وطول صمودك هو النتيجة.', 'يصف الناشر إتمام اللعبة بأنه المرور على كل المستويات وجمع كل الأسلحة، ولا يقول أكثر من ذلك. وتلعب حتى يعبر الزومبي، وطول صمودك هو النتيجة.'),
     ('brutal-zombies', 'FR', "L'éditeur n'en annonce aucune. Tu joues jusqu'à ce que les zombies passent, et ta durée de survie est le résultat.", "L'éditeur décrit l'achèvement du jeu comme le fait de traverser tous les niveaux et de réunir toutes les armes, et ne dit rien de plus. Tu joues jusqu'à ce que les zombies passent, et ta durée de survie est le résultat."),
@@ -62,7 +59,9 @@ DATA = [
 
 def main():
     bad, changed, already = [], 0, 0
-    for slug, lang, old, new in DATA:
+    for row in DATA:
+        # three-field rows are the yenemy-io pass, which names no slug
+        slug, lang, old, new = ("yenemy-io",) + row if len(row) == 3 else row
         p = ROOT / PAGES[lang].format(s=slug)
         if not p.exists():
             bad.append("%s %s: no file" % (slug, lang)); continue

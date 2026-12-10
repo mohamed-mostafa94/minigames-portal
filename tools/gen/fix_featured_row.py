@@ -60,8 +60,21 @@ def section(lang, N):
             'src="%s" alt="%s" width="480" height="480" '
             '></span>'
             '<span class="b2-nm%s" style="min-height:2.7em;line-height:1.35;overflow-wrap:anywhere">%s</span></a>' % (href, icon, nm.replace('"', "&quot;"), long, nm))
-    return (MARK + '<section class="feat" style="padding:0 10px"><h2 class="b2-grph">%s</h2>'
-            '<div class="feat-row" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch">%s</div>'
+    # The row's columns live in the stylesheet, not in an inline style: an inline
+    # repeat(2,...) is a phone layout with no desktop breakpoint, so on a 1280 window it
+    # drew two half-screen cards. Two on a phone, four from 560, and the desktop count
+    # follows how many cards the rail actually holds (six once it holds six), so the row
+    # never ends in empty columns.
+    wide = min(6, len(ORDER))
+    css = ('<style data-fx="featrow">'
+           '.feat{padding:0 10px}'
+           '.feat-row{display:grid;gap:8px;align-items:stretch;'
+           'grid-template-columns:repeat(2,minmax(0,1fr))}'
+           '@media(min-width:560px){.feat-row{grid-template-columns:repeat(4,minmax(0,1fr))}}'
+           '@media(min-width:1024px){.feat-row{grid-template-columns:repeat(%d,minmax(0,1fr))}}'
+           '</style>' % wide)
+    return (MARK + css + '<section class="feat"><h2 class="b2-grph">%s</h2>'
+            '<div class="feat-row">%s</div>'
             '</section>' % (HEAD[lang], "".join(cards)))
 
 

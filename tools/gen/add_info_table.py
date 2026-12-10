@@ -44,7 +44,7 @@ def table(lang, rows):
                     'white-space:nowrap;width:38%%%s">%s</th><td style="%s;color:var(--txt)">%s</td></tr>'
                     % (CELL, "" if i else ";border-top:0", a, CELL, b))
     return ('<table class="b2-info" style="width:min(calc(100%% - 24px),760px);margin:10px auto 0;'
-            'border-collapse:collapse;background:#fff;border:1px solid var(--line);'
+            'border-collapse:collapse;background:var(--card);border:1px solid var(--line);'
             'border-radius:12px;overflow:hidden;font-size:14px">'
             '<caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">%s</caption>'
             '<tbody>%s</tbody></table>' % (CAP[lang], "".join(body)))
