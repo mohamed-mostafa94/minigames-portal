@@ -126,19 +126,12 @@ def build(lang):
     # no game here: the poster preload and the VideoGame markup both go
     tpl = re.sub(r'<link rel="preload" as="image"[^>]*>\n?', "", tpl, count=1)
     tpl = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', "", tpl, count=1, flags=re.S)
-    # the language switcher points at the download page in the other two languages
-    tpl = re.sub(r'<nav class="langs"[^>]*>.*?</nav>',
-                 '<nav class="langs" aria-label="Language"><a href="%s"%s>EN</a><a href="%s"%s>AR</a>'
-                 '<a href="%s"%s>FR</a></nav>' % (
-                     alts["en"], ' class="on"' if lang == "en" else "",
-                     alts["ar"], ' class="on"' if lang == "ar" else "",
-                     alts["fr"], ' class="on"' if lang == "fr" else ""), tpl, count=1, flags=re.S)
     tpl = re.sub(r'<body data-lang="[^"]*" data-ar="[^"]*" data-fr="[^"]*"',
                  '<body data-lang="%s" data-ar="%s" data-fr="%s"' % (lang, alts["ar"], alts["fr"]), tpl, count=1)
     # breadcrumb: Home / Download
     tpl = re.sub(r'<nav class="crumbs"[^>]*>.*?</nav>',
                  '<nav class="crumbs" aria-label="breadcrumb"><a href="%s">%s</a> ‹ <span>%s</span></nav>' % (
-                     "../../../" if lang != "en" else "../../",
+                     "../../",
                      {"en": "Box Games", "ar": "بوكس جيمز", "fr": "Box Games"}[lang],
                      html.escape(title)), tpl, count=1, flags=re.S)
 
@@ -161,9 +154,17 @@ def build(lang):
             m0 = re.search(pat, gh0, re.S)
             if m0:
                 page = re.sub(pat, lambda _m: m0.group(0), page, count=1, flags=re.S)
-    # the chrome's relative links are written for a page two levels deep; ar/ and fr/ sit three
-    if lang != "en":
-        page = page.replace('"../../', '"../../../')
+    # no depth rewrite: <lang>/download/<slug>/ sits at the same depth as <lang>/game/<slug>/,
+    # so the chrome's relative links resolve to the same place on both page types
+    # the language switcher points at the download page in the other two languages. This runs
+    # after the chrome copy on purpose: the copied header carries the game page's own switcher,
+    # which would send the reader to the game page instead of this one.
+    page = re.sub(r'<nav class="langs"[^>]*>.*?</nav>',
+                  '<nav class="langs" aria-label="Language"><a href="%s"%s>EN</a><a href="%s"%s>AR</a>'
+                  '<a href="%s"%s>FR</a></nav>' % (
+                      alts["en"], ' class="on"' if lang == "en" else "",
+                      alts["ar"], ' class="on"' if lang == "ar" else "",
+                      alts["fr"], ' class="on"' if lang == "fr" else ""), page, count=1, flags=re.S)
     # the site's light theme and the bottom-nav spacing live in style blocks the game page gets
     # from later build steps. This page type takes the same blocks rather than restyling itself,
     # so it cannot drift from the rest of the site.
