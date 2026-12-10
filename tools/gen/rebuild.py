@@ -202,10 +202,6 @@ STEPS = [
     "fix_gbar_search.py",
     "fix_stagebar.py",
     "fix_acc2.py",
-    "fix_bnav.py",
-    # The bar is one bar now, and every asset a page asks for has to exist: this reads the
-    # game pages out of sitemap-games.xml and fails the build on a 404 or a three-item bar.
-    "check_game_assets.py",
     # A pack page describes its own game: 155 of them carried the donor's WW2 copy.
     "fix_pack_descriptions.py",
     # Share tags point at each game's own card, not the site logo.
@@ -274,6 +270,12 @@ STEPS = [
     "fix_density.py",
     "fix_featured_row.py",
     "check_featured_row.py",
+    # The bottom bar is one bar now: four items, absolute hrefs, one current item, written
+    # from one table. It runs here because every earlier step can re-emit a page shell.
+    "fix_bnav.py",
+    # And the guard: the game pages read out of sitemap-games.xml must carry every asset
+    # they name and a four-item bar, or the build fails instead of shipping a 404.
+    "check_game_assets.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
