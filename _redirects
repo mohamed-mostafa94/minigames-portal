@@ -59,3 +59,19 @@
 # entry points at it rather than serving a second copy of the same page
 /proto/battle /proto/battle/battle 301
 /proto/battle/ /proto/battle/battle 301
+
+# Stale addresses Google still holds, found by URL Inspection on 10 December. Each one answers
+# 404 today, so a visitor arriving from search gets an error page. The two game addresses whose
+# game is still here under a longer slug go straight to that page; the two whose game the site
+# does not carry go to the category in the visitor's own language, the same way the dead card
+# URLs are handled above, rather than to a different game that would pretend to be the one asked
+# for. Exact spellings only: a prefix splat on "slope" or "moto-x3m" would swallow the live
+# slope-racing-3d and moto-x3m-spooky-land pages and loop them.
+/fr/game/slope /fr/game/slope-racing-3d/ 301
+/fr/game/slope/ /fr/game/slope-racing-3d/ 301
+/fr/game/moto-x3m /fr/game/moto-x3m-spooky-land/ 301
+/fr/game/moto-x3m/ /fr/game/moto-x3m-spooky-land/ 301
+/ar/game/mini-golf /ar/category/arcade/ 301
+/ar/game/mini-golf/ /ar/category/arcade/ 301
+/ar/game/connect-4 /ar/category/puzzle/ 301
+/ar/game/connect-4/ /ar/category/puzzle/ 301
