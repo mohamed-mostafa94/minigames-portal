@@ -205,7 +205,6 @@ STEPS = [
     # valid the whole time, so nothing else could see it.
     "check_theme_bindings.py",
     "version_assets.py",
-    "check_asset_fingerprints.py",
     # A link to a page that is not there is a dead end a visitor finds before we do. This
     # resolves every internal link against the tree; the same script with --live fetches
     # each one from the edge and belongs to the daily open-check.
@@ -224,6 +223,10 @@ STEPS = [
     "fix_lang_menu.py",
     "fix_search_open.py",
     "fix_asset_refs.py",
+    # After the repair, not before it: version_assets names the bundle and fix_asset_refs cleans up
+    # the second fingerprint it leaves on some pages, so a check placed between them fails a tree
+    # that is about to be repaired.
+    "check_asset_fingerprints.py",
     # A page that reaches the end of a build without the site's chrome ships as a plain wordmark
     # where every other page has the hamburger, the mark and the globe. That happened twice
     # today and nothing complained, so it is a gate now.

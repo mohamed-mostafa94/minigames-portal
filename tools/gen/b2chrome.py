@@ -76,6 +76,18 @@ def apply(s, lang, slug):
     bar = gh[i0:d_end]
     # the bar's links point at the reference game; move them to this one
     bar = bar.replace("game/%s/" % REF_SLUG, "game/%s/" % slug)
+    # On a game page b2.py's own bar carries a back arrow where the hamburger goes, and the drawer
+    # pass swaps it for the hamburger. That pass skips a page that already has the drawer, and this
+    # one does, so the swap has to happen here or the page ships with a back arrow and no menu.
+    if 'id="menuBtn"' not in bar:
+        lbl = {"en": "Menu", "ar": "القائمة", "fr": "Menu"}[lang]
+        btn = ('<button class="mnu-btn" id="menuBtn" type="button" aria-label="%s" aria-expanded="false" '
+               'aria-controls="navDrawer"><svg viewBox="0 0 24 24" aria-hidden="true">'
+               '<path d="M4 7h16M4 12h16M4 17h16"/></svg></button>') % lbl
+        if '<a class="b2-bk"' in bar:
+            bar = re.sub(r'<a class="b2-bk"[^>]*>[^<]*</a>', lambda _m: btn, bar, count=1)
+        else:
+            bar = bar.replace('<div class="b2-gbar">', '<div class="b2-gbar">' + btn, 1)
     if re.search(r'<header class="hdr">.*?</header>', s, re.S):
         s = re.sub(r'<header class="hdr">.*?</header>', lambda _m: bar, s, count=1, flags=re.S)
     else:
