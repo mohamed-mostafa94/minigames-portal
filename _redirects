@@ -38,6 +38,9 @@
 /ar/game/screw-sort-3d-screw-puzzle/ /ar/category/puzzle/ 301
 /fr/game/screw-sort-3d-screw-puzzle /fr/category/puzzle/ 301
 /fr/game/screw-sort-3d-screw-puzzle/ /fr/category/puzzle/ 301
+# Those dead card URLs now answer 410 from functions/_middleware.js instead of landing on a
+# different card game: the redirect made a visitor who asked for Spider Solitaire read the
+# Solitaire Master page. The category spellings still go to Puzzle.
 # The cards section is gone and solitaire-master is the one card game kept. A dead card
 # URL lands on a card game in the visitor's own language, never on the full list, and
 # every spelling of the card category lands on Puzzle in the same language. One trailing
@@ -46,36 +49,12 @@
 /category/card* /category/puzzle/ 301
 /ar/category/card* /ar/category/puzzle/ 301
 /fr/category/card* /fr/category/puzzle/ 301
-/game/solitaire-golf* /game/solitaire-master/ 301
-/game/pyramid-solitaire-classic* /game/solitaire-master/ 301
-/game/solitaire-tripeaks-harvest* /game/solitaire-master/ 301
-/game/solitaire-zero-21* /game/solitaire-master/ 301
-/game/spider-solitaire* /game/solitaire-master/ 301
-/game/card-sequence* /game/solitaire-master/ 301
-/game/card-pyramid-solitaire-classic* /game/solitaire-master/ 301
-/game/four-colors* /game/solitaire-master/ 301
 # Domino is being restored as a live game: its two lines stay exactly as they were,
 # and the commit that publishes the page deletes them.
 /game/domino-legend /games/ 301
 /game/domino-legend/ /games/ 301
-/ar/game/solitaire-golf* /ar/game/solitaire-master/ 301
-/ar/game/pyramid-solitaire-classic* /ar/game/solitaire-master/ 301
-/ar/game/solitaire-tripeaks-harvest* /ar/game/solitaire-master/ 301
-/ar/game/solitaire-zero-21* /ar/game/solitaire-master/ 301
-/ar/game/spider-solitaire* /ar/game/solitaire-master/ 301
-/ar/game/card-sequence* /ar/game/solitaire-master/ 301
-/ar/game/card-pyramid-solitaire-classic* /ar/game/solitaire-master/ 301
-/ar/game/four-colors* /ar/game/solitaire-master/ 301
 /ar/game/domino-legend /games/ 301
 /ar/game/domino-legend/ /games/ 301
-/fr/game/solitaire-golf* /fr/game/solitaire-master/ 301
-/fr/game/pyramid-solitaire-classic* /fr/game/solitaire-master/ 301
-/fr/game/solitaire-tripeaks-harvest* /fr/game/solitaire-master/ 301
-/fr/game/solitaire-zero-21* /fr/game/solitaire-master/ 301
-/fr/game/spider-solitaire* /fr/game/solitaire-master/ 301
-/fr/game/card-sequence* /fr/game/solitaire-master/ 301
-/fr/game/card-pyramid-solitaire-classic* /fr/game/solitaire-master/ 301
-/fr/game/four-colors* /fr/game/solitaire-master/ 301
 /fr/game/domino-legend /games/ 301
 /fr/game/domino-legend/ /games/ 301
 
