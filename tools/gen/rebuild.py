@@ -227,6 +227,7 @@ STEPS = [
     "fix_arrowmiz_poster.py",
     "fix_players_row.py",
     "fix_day_frame.py",
+    "fix_jsonld.py",
     "fix_arrowmiz_geom.py",
     "fix_poster_tall.py",
     "fix_asset_refs.py",
