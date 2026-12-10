@@ -20,7 +20,9 @@ HEAD = {"en": "Featured", "ar": "مميزة", "fr": "À la une"}
 ORDER = ["alnaji", "arrowmiz", "counter-vs-terrorist-strike", "protect-my-dog"]
 # slug -> (href, icon). Arrowmiz is our own page, the rest are game pages.
 CARD = {
-    "alnaji": ("/game/alnaji/", "/assets/icons/alnaji-240.v1.webp"),
+    # The generated tile for alnaji is a grey placeholder (tiles.json has no real art for it),
+    # so the card uses the app icon itself, which is the game's own art.
+    "alnaji": ("/game/alnaji/", "/assets/own/alnaji-icon.png"),
     "arrowmiz": ("/from-box-games/arrowmiz/", "/assets/own/arrowmiz-icon.png"),
     "counter-vs-terrorist-strike": ("/game/counter-vs-terrorist-strike/",
                                     "/assets/icons/counter-vs-terrorist-strike-240.v1.webp"),
@@ -46,9 +48,9 @@ def section(lang, N):
         cards.append(
             '<a class="b2-c" href="%s"><span class="b2-art"><img loading="lazy" decoding="async" '
             'src="%s" alt="%s" width="240" height="240"></span>'
-            '<span class="b2-nm%s">%s</span></a>' % (href, icon, nm.replace('"', "&quot;"), long, nm))
+            '<span class="b2-nm%s" style="min-height:2.7em;line-height:1.35;overflow-wrap:anywhere">%s</span></a>' % (href, icon, nm.replace('"', "&quot;"), long, nm))
     return (MARK + '<section class="feat"><h2 class="b2-grph">%s</h2>'
-            '<div class="feat-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px">%s</div>'
+            '<div class="feat-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:stretch">%s</div>'
             '</section>' % (HEAD[lang], "".join(cards)))
 
 
