@@ -71,7 +71,9 @@ def main():
             continue
         lang = lang_of(rel, s)
         A = alts(s)
-        if len(A) < 3:
+        # Two languages is still a language switch: the games-like family exists in English
+        # and Arabic only, and those pages were shipping with no globe at all.
+        if len(A) < 2:
             continue
         cur = CODES.get(lang, "EN")
         items = "".join(

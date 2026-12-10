@@ -15,7 +15,7 @@ Idempotent: it recomputes every time from the file's own path.
 import pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LP = re.compile(r'<span class="b2-lgs">.*?</span>', re.S)
+LP = re.compile(r'<span class="b2-lgs([^"]*)">.*?</span>', re.S)
 HREF = re.compile(r'<link rel="(canonical|alternate)"[^>]*>')
 ALT = re.compile(r'<link rel="alternate"[^>]*hreflang="[^"]*"[^>]*>\s*')
 
@@ -50,7 +50,7 @@ def main():
         if parts and parts[0] in ("tools", "proto", "node_modules", "downloads", "assets"):
             continue
         t = p.read_text(encoding="utf-8", errors="ignore")
-        if '<span class="b2-lgs">' not in t:
+        if '<span class="b2-lgs' not in t:
             continue
         lang, vs = variants("/".join(parts[:-1]))
         links = []
@@ -59,8 +59,10 @@ def main():
                 continue
             on = " on" if l == lang else ""
             links.append('<a class="b2-lg%s" href="%s" hreflang="%s">%s</a>' % (on, vs[l], hl, label))
-        new = '<span class="b2-lgs">%s</span>' % "".join(links)
-        t2 = LP.sub(lambda m: new, t, count=1)
+        # The span keeps whatever classes it already carries: a page dressed from a game page
+        # has "b2-lgs b2-lgs-dw" there, and matching only the bare class left those pages
+        # switching language to the homepage.
+        t2 = LP.sub(lambda m: '<span class="b2-lgs%s">%s</span>' % (m.group(1), "".join(links)), t, count=1)
         # alternates + canonical from the same paths
         alts = "".join('<link rel="alternate" hreflang="%s" href="https://boxgames.online%s">\n' % (hl, vs[l])
                        for l, hl in (("", "en"), ("ar", "ar"), ("fr", "fr")) if exists(vs[l]))
