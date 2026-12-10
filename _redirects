@@ -51,12 +51,6 @@
 /fr/category/card* /fr/category/puzzle/ 301
 # Domino is being restored as a live game: its two lines stay exactly as they were,
 # and the commit that publishes the page deletes them.
-/game/domino-legend /games/ 301
-/game/domino-legend/ /games/ 301
-/ar/game/domino-legend /games/ 301
-/ar/game/domino-legend/ /games/ 301
-/fr/game/domino-legend /games/ 301
-/fr/game/domino-legend/ /games/ 301
 
 # the two-player section is unpublished until it holds eight games
 /fr/games-like /games-like/ 301
