@@ -84,6 +84,10 @@ STEPS = [
     # Last of all: the featured row, so no later step that rewrites a homepage can drop it.
     "build_tag.py",
     "build_computer.py",
+    # The 29 sub-tag pages and the chips row on the shelves: after build_tag.py, so the
+    # three hand-written tag pages it writes are the ones the row is added to.
+    "build_subtags.py",
+    "fix_subtags.py",
     # Last of all: the cards section was deleted by instruction and has come back twice,
     # so a build that reintroduces it fails here instead of shipping.
     # The sitemaps name the pages that exist: regenerate them from the tree before the
@@ -93,7 +97,6 @@ STEPS = [
     "fix_crumb_lang.py",
     "fix_footer_cards.py",
     "make_sitemaps.py",
-    "add_tag_sitemaps.py",
     # reads the sitemap make_sitemaps.py just wrote, so it can only ever list live pages
     "build_static.py",
     "fix_lang_links.py",

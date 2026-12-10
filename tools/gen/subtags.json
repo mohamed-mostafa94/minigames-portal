@@ -1,0 +1,702 @@
+{
+  "cats": {
+    "sports": {
+      "label": {
+        "en": "Sports",
+        "ar": "رياضة",
+        "fr": "Sport"
+      },
+      "tags": [
+        {
+          "slug": "football-games",
+          "label": {
+            "en": "Football",
+            "ar": "كورة قدم",
+            "fr": "Football"
+          },
+          "games": [
+            "foot-chinko",
+            "football-heads",
+            "football-masters",
+            "football-panda",
+            "penalty-shooters",
+            "head-ball-hyper-casual-game",
+            "head-the-ball"
+          ]
+        },
+        {
+          "slug": "basketball-games",
+          "label": {
+            "en": "Basketball",
+            "ar": "باسكت",
+            "fr": "Basket"
+          },
+          "games": [
+            "basket-champs",
+            "basketball-stars",
+            "bouncy-dunk",
+            "street-ball-jam",
+            "swipy-basketball"
+          ]
+        },
+        {
+          "slug": "box-games",
+          "label": {
+            "en": "Boxing",
+            "ar": "ملاكمة",
+            "fr": "Boxe"
+          },
+          "games": [
+            "boxing-stars",
+            "punch-boxing-for-dummy",
+            "boxing-hero-punch-champions",
+            "punch-master"
+          ]
+        },
+        {
+          "slug": "golf-games",
+          "label": {
+            "en": "Golf",
+            "ar": "جولف",
+            "fr": "Golf"
+          },
+          "games": [
+            "golf-orbit",
+            "just-golf",
+            "minigolf-master"
+          ]
+        }
+      ],
+      "untagged": [
+        "beach-bowling-3d",
+        "speed-pool-king",
+        "tennis-open-2020",
+        "fish-rain"
+      ]
+    },
+    "racing": {
+      "label": {
+        "en": "Racing",
+        "ar": "سباق",
+        "fr": "Course"
+      },
+      "tags": [
+        {
+          "slug": "bike-games",
+          "label": {
+            "en": "Bikes & stunts",
+            "ar": "موتوسيكلات",
+            "fr": "Motos"
+          },
+          "games": [
+            "cycle-extreme",
+            "moto-maniac-2",
+            "moto-x3m-spooky-land",
+            "super-bike-racing",
+            "turbo-dismounting"
+          ]
+        },
+        {
+          "slug": "car-games",
+          "label": {
+            "en": "Cars & drift",
+            "ar": "عربيات ودريفت",
+            "fr": "Voitures"
+          },
+          "games": [
+            "drag-racing-club",
+            "mad-racing-hill-climb",
+            "russian-car-drift-3d",
+            "supercars-zombie-driving",
+            "train-drift"
+          ]
+        }
+      ],
+      "untagged": [
+        "bus-parking-out",
+        "my-parking-lot",
+        "slope-racing-3d",
+        "ramp-racing"
+      ]
+    },
+    "shooting": {
+      "label": {
+        "en": "Shooting",
+        "ar": "تصويب",
+        "fr": "Tir"
+      },
+      "tags": [
+        {
+          "slug": "war-games",
+          "label": {
+            "en": "War & military",
+            "ar": "حروب وعسكرية",
+            "fr": "Guerre"
+          },
+          "games": [
+            "1941-frozen-front",
+            "battle-shot-elite",
+            "commando-force-2",
+            "counter-vs-terrorist-strike",
+            "frontline-assault",
+            "stickman-assault-prison-strike",
+            "strykon",
+            "war-the-knights",
+            "war-of-tanks-3d"
+          ]
+        },
+        {
+          "slug": "sniper-games",
+          "label": {
+            "en": "Snipers & FPS",
+            "ar": "قناصة",
+            "fr": "Sniper"
+          },
+          "games": [
+            "fps-sniper-shooting",
+            "ww2-call-of-sniper",
+            "wild-west-gun-game"
+          ]
+        },
+        {
+          "slug": "air-arcade-shooters",
+          "label": {
+            "en": "Air & arcade shooters",
+            "ar": "طيران وأركيد",
+            "fr": "Tir arcade"
+          },
+          "games": [
+            "archer-2023",
+            "combat-landing",
+            "drunken-duel",
+            "fractal-combat-x",
+            "in-space"
+          ]
+        }
+      ],
+      "untagged": [
+        "brutal-zombies",
+        "green-slaughter",
+        "bubble-shooter-pop"
+      ]
+    },
+    "strategy": {
+      "label": {
+        "en": "Strategy",
+        "ar": "استراتيجية",
+        "fr": "Stratégie"
+      },
+      "tags": [
+        {
+          "slug": "tower-defense",
+          "label": {
+            "en": "Tower defense",
+            "ar": "دفاع الأبراج",
+            "fr": "Tour de défense"
+          },
+          "games": [
+            "defend-the-castle",
+            "space-tower-defense",
+            "tower-crush",
+            "zombie-fortress-defense-empire"
+          ]
+        },
+        {
+          "slug": "battle-simulator",
+          "label": {
+            "en": "War & battle sim",
+            "ar": "محاكاة حروب",
+            "fr": "Simulation de guerre"
+          },
+          "games": [
+            "castel-war-3d",
+            "stickman-simulator-final-battle",
+            "ww1-battle-simulator",
+            "yenemy-io"
+          ]
+        }
+      ],
+      "untagged": [
+        "colony-flow",
+        "everything-forge"
+      ]
+    },
+    "two-player": {
+      "label": {
+        "en": "Two player",
+        "ar": "لاعبين",
+        "fr": "Deux joueurs"
+      },
+      "tags": [
+        {
+          "slug": "pong-tennis",
+          "label": {
+            "en": "Pong & tennis",
+            "ar": "بونج وتنس",
+            "fr": "Pong & tennis"
+          },
+          "games": [
+            "8bit-classic-pingpong",
+            "pong-with-powers",
+            "tennis-1vs1"
+          ]
+        },
+        {
+          "slug": "duel-games",
+          "label": {
+            "en": "Duels & battles",
+            "ar": "مبارزات",
+            "fr": "Duels"
+          },
+          "games": [
+            "2-player-red-blue-pirates",
+            "fire-and-water-stickman",
+            "knockback-knights",
+            "tank-duel"
+          ]
+        }
+      ],
+      "untagged": [
+        "dots-and-boxes-deluxe",
+        "othello-reversi"
+      ]
+    },
+    "action": {
+      "label": {
+        "en": "Action",
+        "ar": "أكشن",
+        "fr": "Action"
+      },
+      "tags": [
+        {
+          "slug": "stickman-fight",
+          "label": {
+            "en": "Stickman fighters",
+            "ar": "ستيكمان",
+            "fr": "Combat stickman"
+          },
+          "games": [
+            "counter-stickman",
+            "stickman-archero-fight",
+            "stickman-street-fighting"
+          ]
+        },
+        {
+          "slug": "runner-games",
+          "label": {
+            "en": "Runners & stunt",
+            "ar": "جري وباركور",
+            "fr": "Course & cascades"
+          },
+          "games": [
+            "buba-jumpe",
+            "faily-skater",
+            "flip-trickster-parkour-simulator",
+            "ran-and-jump-jambo-runner",
+            "subway-sprint-3d"
+          ]
+        },
+        {
+          "slug": "ball-physics",
+          "label": {
+            "en": "Ball & physics",
+            "ar": "كورة وفيزيا",
+            "fr": "Balles & physique"
+          },
+          "games": [
+            "ice-ball-run",
+            "icy-purple-head",
+            "portal",
+            "roll-this-ball",
+            "saguaro"
+          ]
+        },
+        {
+          "slug": "war-zombies",
+          "label": {
+            "en": "War & zombies",
+            "ar": "حروب وزومبي",
+            "fr": "Guerre & zombies"
+          },
+          "games": [
+            "run-gun-robots",
+            "snow-mo-cannon-shooting-game",
+            "toss-ammo",
+            "world-of-wartanks",
+            "alnaji"
+          ]
+        }
+      ],
+      "untagged": [
+        "monster-go",
+        "nest-quest",
+        "penguin-splash",
+        "planet-escape",
+        "puzzlebot",
+        "squad-tower"
+      ]
+    },
+    "puzzle": {
+      "label": {
+        "en": "Puzzle",
+        "ar": "ألغاز",
+        "fr": "Réflexion"
+      },
+      "tags": [
+        {
+          "slug": "match-3",
+          "label": {
+            "en": "Match-3 & merge",
+            "ar": "مطابقة الثلاث والدمج",
+            "fr": "Match 3 & fusion"
+          },
+          "games": [
+            "super-chains",
+            "match-4",
+            "daruma-matching",
+            "prism-match-3d",
+            "jewel-legend",
+            "connect-3",
+            "fruit-merge-reloaded",
+            "the-lost-city-puzzle-match-3",
+            "jewel-aquarium",
+            "sweet-candy-mania",
+            "gemcrafter",
+            "merge-3d-match-3-balloons",
+            "cubica",
+            "good-flower-master",
+            "house-design-match-3",
+            "super-candy-jewels",
+            "princess-rescue-fruit-connect",
+            "underwater",
+            "geom-etrys"
+          ]
+        },
+        {
+          "slug": "sort-and-pour",
+          "label": {
+            "en": "Sort & pour",
+            "ar": "ترتيب وسكب",
+            "fr": "Tri & versement"
+          },
+          "games": [
+            "ball-sort-puzzle-game",
+            "colored-water-and-pin",
+            "happy-color-sort-puzzle",
+            "lipuzz-water-sort-puzzle",
+            "nut-sort-color-puzzle-game",
+            "nuts-bolts-wood-screw-puzzle",
+            "screw-puzzle",
+            "vinyl-sort",
+            "water-sort-puzzle",
+            "water-sort-color-sort-puzzle",
+            "mermaid-water-sort",
+            "sorting-balls-puzzle",
+            "good-flower-master",
+            "yarn-untangled",
+            "spin-unlock",
+            "rings-rotate"
+          ]
+        },
+        {
+          "slug": "block-puzzles",
+          "label": {
+            "en": "Block puzzles",
+            "ar": "ألغاز المربعات",
+            "fr": "Puzzles de blocs"
+          },
+          "games": [
+            "blocks",
+            "dd-blocky",
+            "pack-the-van",
+            "10x10-block-puzzle-classic",
+            "tentrix",
+            "jewel-blocks",
+            "2048-x2-merge-blocks",
+            "break-ice"
+          ]
+        },
+        {
+          "slug": "mazes-paths",
+          "label": {
+            "en": "Mazes & drawing",
+            "ar": "متاهات ورسم",
+            "fr": "Labyrinthes & dessin"
+          },
+          "games": [
+            "arrowmiz",
+            "arrow-escape-maze-puzzle",
+            "draw-save-puzzle",
+            "draw-the-path-puzzle",
+            "draw-to-home-draw-the-line",
+            "laser-maze",
+            "mirrors-puzzle",
+            "rotative-pipes-puzzle",
+            "rope-bowing-puzzle",
+            "pull-the-thread-puzzle",
+            "thief-puzzle",
+            "stickman-rescue-draw-2-save",
+            "ulimitate-maze",
+            "colors-maze",
+            "labyrinth",
+            "queen-of-the-maze",
+            "network-puzzle",
+            "power-grid",
+            "turn-on-the-green-lights",
+            "unlock-the-pattern",
+            "dot-link-puzzle-game-connect-the-dots",
+            "ropeway-master",
+            "push-out-puzzle-adventure",
+            "cut-the-rope",
+            "cut-the-rope-experiments",
+            "cut-the-rope-magic",
+            "protect-my-dog"
+          ]
+        },
+        {
+          "slug": "cards-and-numbers",
+          "label": {
+            "en": "Cards, board & numbers",
+            "ar": "كوتشينة ولوحات وأرقام",
+            "fr": "Cartes, plateau & chiffres"
+          },
+          "games": [
+            "checkers-legend",
+            "mahjong-master-2",
+            "solitaire-master",
+            "tic-tac-toe-mania",
+            "minesweeper",
+            "explainable-minesweeper",
+            "sudoku",
+            "petdoku",
+            "queens",
+            "number-sum",
+            "get-10",
+            "seat-the-guests",
+            "waffle-words",
+            "kobadoo-flags",
+            "kobadoo-shapes",
+            "flip-match"
+          ]
+        },
+        {
+          "slug": "escape-and-hidden",
+          "label": {
+            "en": "Escape & hidden",
+            "ar": "هروب وأشياء مخفية",
+            "fr": "Évasion & objets cachés"
+          },
+          "games": [
+            "100-doors-escape-puzzle",
+            "crime-detective-spot-differencs",
+            "duck-escape",
+            "exit-puzzle",
+            "tiny-tomb",
+            "cubica",
+            "erase-the-extra-part"
+          ]
+        }
+      ],
+      "untagged": []
+    },
+    "arcade": {
+      "label": {
+        "en": "Arcade",
+        "ar": "أركيد",
+        "fr": "Arcade"
+      },
+      "tags": [
+        {
+          "slug": "runners-and-jumpers",
+          "label": {
+            "en": "Runners & jumpers",
+            "ar": "جري وقفز",
+            "fr": "Course & sauts"
+          },
+          "games": [
+            "duckling-rush-io",
+            "epic-duck",
+            "morphit",
+            "size-up",
+            "tall-and-rush",
+            "wizard-santa-jump",
+            "mannequin-head-jumping-challenge",
+            "santa-run",
+            "triangle-trip-flappybird",
+            "flappy-blob",
+            "jumperbot",
+            "bubble-runner",
+            "blockminer-run",
+            "somersault-ninja-samurai-ninja-jump",
+            "jump-jump-arcade",
+            "jump-the-block",
+            "parkourcraft",
+            "injection-invasion",
+            "gelatino",
+            "go-chicken-go",
+            "hungry-sheep",
+            "vegan-quest",
+            "scampurr",
+            "triangle-way",
+            "dash-heroes-labyrinth",
+            "crazy-gravity",
+            "tribe-escape",
+            "stick-man-hook"
+          ]
+        },
+        {
+          "slug": "knight-and-adventure",
+          "label": {
+            "en": "Knight & adventure",
+            "ar": "فرسان ومغامرات",
+            "fr": "Chevaliers & aventure"
+          },
+          "games": [
+            "skeleton-knight-game",
+            "valiant-knight-save-the-princess",
+            "valiant-knight",
+            "epic-gaul",
+            "chief-joust",
+            "time-dungeon",
+            "mummy-land",
+            "arrow-legacy",
+            "king-of-majesty",
+            "undead-crate-boy",
+            "chasinghunters",
+            "guilty-sniper",
+            "warriors-vs-evil-spirits",
+            "dodge-the-bull",
+            "don-t-press-it",
+            "geometry-maze-maps",
+            "zigzag-car",
+            "cartoon-flight",
+            "super-oscar",
+            "bushman-bamboo",
+            "floppy-paper",
+            "flight-in-rain",
+            "parmesan-partisan"
+          ]
+        },
+        {
+          "slug": "retro-and-space",
+          "label": {
+            "en": "Retro & space",
+            "ar": "ريترو وفضاء",
+            "fr": "Rétro & espace"
+          },
+          "games": [
+            "snake",
+            "paco-paco",
+            "evil-invader",
+            "strike-galaxy-attack",
+            "space-cord",
+            "space-miner",
+            "space-survival",
+            "galaxy-challenge",
+            "invaders-destruction",
+            "captain-space",
+            "galactic-pixel-storm",
+            "lasers-and-slimes",
+            "bomber-friends",
+            "ufo-run",
+            "within-the-borders",
+            "rule-out-the-dangerous-circle",
+            "rigth-time",
+            "clockhead",
+            "pulse-arcade",
+            "just-bubbles"
+          ]
+        },
+        {
+          "slug": "bricks-and-balls",
+          "label": {
+            "en": "Bricks & balls",
+            "ar": "طوب وكور",
+            "fr": "Briques & balles"
+          },
+          "games": [
+            "breakit",
+            "bricks-breaker-deluxe",
+            "helix-blitz",
+            "mini-springs",
+            "rolling-donut",
+            "galaxy-bricks-neon-brick-breaker",
+            "brick-breaker-classic-arcade-fun",
+            "block-breaker",
+            "candy-bounce",
+            "rolling-ball-runner",
+            "rolling-going-balls",
+            "medieval-pong",
+            "super-retro-ping-pong",
+            "trick-shot-world-challenge",
+            "alien-bouncing",
+            "bouncing-blob",
+            "bouncing-egg",
+            "boost-balloon"
+          ]
+        },
+        {
+          "slug": "stack-and-drop",
+          "label": {
+            "en": "Stack & drop",
+            "ar": "تراكم وإنزال",
+            "fr": "Empiler & faire tomber"
+          },
+          "games": [
+            "fit-cats",
+            "tiny-boxes",
+            "tower-mania",
+            "color-tower",
+            "ocean-crash",
+            "fall-pumpkin",
+            "fidget-spinner-mania",
+            "santas-secret-gift",
+            "xmas-furious",
+            "christmas-candy-cane",
+            "ghost-float",
+            "safety-sheriff-labrador"
+          ]
+        },
+        {
+          "slug": "merge-and-fruit",
+          "label": {
+            "en": "Merge & fruit",
+            "ar": "دمج وفواكه",
+            "fr": "Fusion & fruits"
+          },
+          "games": [
+            "fruit-merge-reloaded",
+            "fruitmaster",
+            "super-watermelon",
+            "merge-ant-insect-fusion",
+            "candy-buff",
+            "slime-color",
+            "break-the-candy",
+            "fruit-chef",
+            "crazy-knife",
+            "throw-fast",
+            "potion-frenzy-color-sorting-game",
+            "pour-coffee"
+          ]
+        }
+      ],
+      "untagged": [
+        "kaiten-sushi",
+        "microplastics-feeding",
+        "eatable-fishes",
+        "circle-fish",
+        "christmas-fishing",
+        "pigeons-pigeons",
+        "flying-bat",
+        "cat-clicker",
+        "idle-gold-miner",
+        "stone-miner-idle",
+        "gold-miner",
+        "andys-factory",
+        "dispatch-panic",
+        "mob-control",
+        "crowd-enhance"
+      ]
+    }
+  }
+}
