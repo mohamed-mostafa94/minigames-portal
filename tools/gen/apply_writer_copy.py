@@ -64,6 +64,10 @@ def parse_html(text):
             continue
         body = parts[i + 1]
         m = re.search(r"^###\s*FAQ\s*$", body, flags=re.M | re.I)
+        if not m:
+            # the other way the writer marks the same thing: an ordinary h2 called Questions
+            m = re.search(r"<h2>\s*(?:Questions|FAQ|Frequently asked questions|"
+                          r"Questions fr[^<]*|الأسئلة[^<]*)\s*</h2>", body, flags=re.I)
         art, faq = (body[:m.start()], body[m.end():]) if m else (body, "")
         art = re.sub(r"^\s*-{3,}\s*$", "", art, flags=re.M)
         art = re.sub(r"<h1>(.*?)</h1>", r'<h2 class="sec">\1</h2>', art, flags=re.S)

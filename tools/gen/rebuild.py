@@ -224,6 +224,7 @@ STEPS = [
     "fix_lang_menu.py",
     "fix_search_open.py",
     "fix_arrowmiz_dl.py",
+    "fix_arrowmiz_poster.py",
     "fix_poster_tall.py",
     "fix_asset_refs.py",
     # After the repair, not before it: version_assets names the bundle and fix_asset_refs cleans up
