@@ -16,6 +16,7 @@ import subprocess, sys, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STEPS = [
+    "fix_page_shape.py",
     # Our own games lead every list, whatever order a feed refresh left behind.
     "fix_own_first.py",
     # Arrow Maze's own game page, from the writer's copy.

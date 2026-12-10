@@ -46,8 +46,8 @@ SPECS = {
         category=("Puzzle", "ألغاز", "Puzzle"),
         embed="https://boxgames.online/from-box-games/arrowmiz/build/",
         w=800, h=600,
-        poster=(540, 720),
-        fig=("Arrow Maze 2026: a reef of orange clownfish and pale anemone tentacles behind a translucent rounded board, the board filled with interlocking purple, teal and grey arrows that each point one way, and the Box Games mark in the top left corner",
+        poster=(540, 960),
+        fig=("Arrow Maze 2026: a glowing maze of teal, purple and grey arrows floating between dark stone walls under a moonlit sky, every arrow pointing one way",
              "أروميز 2026: شعاب سمك المهرج البرتقالي وشقائق النعمان الباهتة خلف لوحة مستديرة شفافة، واللوحة مليئة بأسهم بنفسجية وفيروزية ورمادية متشابكة يشير كل منها في اتجاه واحد، وعلامة Box Games في أعلى اليسار",
              "Labyrinthe des flèches 2026 : un récif de poissons-clowns orange et de tentacules d'anémone pâles derrière un plateau arrondi translucide, le plateau rempli de flèches violettes, turquoise et grises imbriquées pointant chacune dans une direction, et la marque Box Games en haut à gauche"),
         genre_en="Puzzle",
@@ -2411,9 +2411,12 @@ def build(slug, lang, dry=False):
     # a figure of the poster, the way every other game page carries one
     alt = spec["fig"][LANGS.index(lang)]
     apre = "../../../assets" if lang in ("ar", "fr") else "../../assets"
+    # The alt text belongs in the alt attribute and nowhere else. Printing it again as a
+    # figcaption put a machine-written description of the screenshot into the article body for a
+    # visitor to read, on every page this builder writes.
     fig = ('<figure><img src="' + apre + '/shots/%s-1-v1.webp" width="%d" height="%d" loading="lazy" alt="%s" '
-           'style="max-width:min(%dpx,100%%)"><figcaption>%s</figcaption></figure>\n'
-           % (slug, spec["poster"][0], spec["poster"][1], alt, spec["poster"][0], alt))
+           'style="max-width:min(%dpx,100%%)"></figure>\n'
+           % (slug, spec["poster"][0], spec["poster"][1], alt, spec["poster"][0]))
     hs = [m.start() for m in re.finditer(r'<h2 class="sec">', s)]
     if len(hs) < 3:
         raise SystemExit(f"{slug}:{lang}: only {len(hs)} section headings, cannot place the figure")
