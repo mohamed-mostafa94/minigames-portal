@@ -445,7 +445,8 @@
   function paint(d){
     var st=(d&&d.stars)||{}, rc=(d&&d.react)||{};
     var avg=+st.avg||0, n=+st.count||0;
-    elAvg.textContent = n ? avg.toFixed(1) : '\u2013';
+    // no votes yet: leave the average empty rather than print a placeholder dash
+    elAvg.textContent = n ? avg.toFixed(1) : '';
     elCnt.textContent = n ? n+' '+LBL[lang] : '';
     stars.forEach(function(b){
       var v=+b.getAttribute('data-v');
@@ -488,6 +489,12 @@
   });
   fetch('/api/sig?g='+encodeURIComponent(g),{credentials:'same-origin'})
     .then(function(r){ if(!r.ok) throw 0; return r.json(); })
-    .then(function(d){ paint(d); box.hidden=false; })
+    .then(function(d){
+      paint(d);
+      // a game nobody has rated shows no rating area at all: hidden, not a dash, not a zero
+      var n=+((d&&d.stars&&d.stars.count)||0), rc=(d&&d.react)||{};
+      var any=(+rc.like||0)+(+rc.dislike||0);
+      box.hidden = !(n || any);
+    })
     .catch(function(){ /* no store yet: the widget stays hidden */ });
 })();
