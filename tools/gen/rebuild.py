@@ -223,6 +223,8 @@ STEPS = [
     "fix_header_fit.py",
     "fix_lang_menu.py",
     "fix_search_open.py",
+    "fix_arrowmiz_dl.py",
+    "fix_poster_tall.py",
     "fix_asset_refs.py",
     # After the repair, not before it: version_assets names the bundle and fix_asset_refs cleans up
     # the second fingerprint it leaves on some pages, so a check placed between them fails a tree
@@ -233,6 +235,7 @@ STEPS = [
     # today and nothing complained, so it is a gate now.
     "check_b2_chrome.py",
     "check_gamepix_version.py",
+    "check_content.py",
     "stamp_build.py",
     # last, so it inherits the chrome the earlier passes build
 ]
