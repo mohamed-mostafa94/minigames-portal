@@ -240,6 +240,7 @@ STEPS = [
     "fix_arrowmiz_geom.py",
     "fix_poster_tall.py",
     "fix_asset_refs.py",
+    "fix_doubled_asset_ref.py",
     # After the repair, not before it: version_assets names the bundle and fix_asset_refs cleans up
     # the second fingerprint it leaves on some pages, so a check placed between them fails a tree
     # that is about to be repaired.
