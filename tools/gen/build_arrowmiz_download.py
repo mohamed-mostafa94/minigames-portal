@@ -179,6 +179,13 @@ def build(lang):
             m = re.search(r'<style id="%s">.*?</style>' % bid, gh, re.S)
             if m and m.group(0) not in page:
                 page = page.replace("</head>", m.group(0) + "\n</head>", 1)
+    # the page is built last in the run, after the stamp is written, so it takes the stamp the
+    # game page carries rather than the template's stale one
+    if gp.exists():
+        mst = re.search(r'<meta name="build" content="([^"]+)">', gp.read_text(encoding="utf-8"))
+        if mst:
+            page = re.sub(r'<meta name="build" content="[^"]*">',
+                          '<meta name="build" content="%s">' % mst.group(1), page, count=1)
     out = ROOT / ("" if lang == "en" else lang + "/") / "download" / SLUG / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")
