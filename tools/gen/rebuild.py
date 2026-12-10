@@ -236,6 +236,7 @@ STEPS = [
     "check_b2_chrome.py",
     "check_gamepix_version.py",
     "check_content.py",
+    "check_sitemaps.py",
     "stamp_build.py",
     # last, so it inherits the chrome the earlier passes build
 ]
