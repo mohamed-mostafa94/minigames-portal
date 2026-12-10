@@ -302,10 +302,10 @@
       // On a phone, before play, the poster gets real height instead of the game's own thin band: a 4:5
       // box the art fills and crops inside is a picture, a 219px strip is not. The playing state never
       // comes through here (the stage is fixed by then), so the game still renders at its own ratio.
-      var posterTall = !document.body.classList.contains('playing') &&
-                       !document.body.classList.contains('expanded') &&
-                       window.innerWidth<=759 && window.innerHeight>520;
-      var pa = posterTall ? 0.8 : a;
+      // On a phone the box is the game's own shape: a portrait game fills the width and grows tall, a
+      // landscape one keeps its aspect and letterboxes like a game frame. A fixed 4:5 box here put a
+      // portrait game and a landscape game in the same 388x485 box, which is the white-gutter complaint.
+      var pa = a;
       W=availW; H=W/pa; if(H>availH){ H=availH; W=H*pa; }
     }
     if(document.body.classList.contains('playing') && (W<80||H<80)) return; // a transition frame is not a size
