@@ -1,5 +1,5 @@
 // The citadel from the 3D spike, carried into the game scene.
-import * as THREE from './three.module.js?v=b10dec-u';
+import * as THREE from './three.module.js?v=b10dec-v';
 
 function canvasTexture(w, h, draw) {
     const c = document.createElement('canvas');

@@ -1,12 +1,12 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-u';
-import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b10dec-u';
-import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-u';
-import { citadelScene } from './citadel.js?v=b10dec-u';
-import { createSound } from './sound.js?v=b10dec-u';
+import * as THREE from './three.module.js?v=b10dec-v';
+import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b10dec-v';
+import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-v';
+import { citadelScene } from './citadel.js?v=b10dec-v';
+import { createSound } from './sound.js?v=b10dec-v';
 
-const BUILD = 'b10dec-u';
+const BUILD = 'b10dec-v';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -267,7 +267,7 @@ let LEAD_EDGE = 0.75;
 // fight; commanding the Crusaders means the swap card has promised him that the outcome is his
 // to change, and a promise the numbers do not keep is worse than no promise. So from that chair
 // his men hit at full weight and the smaller line has to be handled properly to win.
-const EDGE_BY_CHAIR = { ayyubid: 0.75, crusader: 1.00 };
+const EDGE_BY_CHAIR = { ayyubid: 0.75, crusader: 0.95 };
 const dmgFor = side => SET.dmgMul[side]
     * (side === SET.playerSide ? (EDGE_BY_CHAIR[SET.playerSide] ?? LEAD_EDGE) : 1);
 const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1, dmgMul: { ayyubid: 1, crusader: 1 },
