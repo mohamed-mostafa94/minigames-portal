@@ -84,13 +84,17 @@ def parse_html(text):
         # the article as stray paragraphs.
         meta, kept, seen_block = [], [], False
         for line in body.splitlines():
-            if not seen_block and (line.startswith('<') or line.startswith('#')):
-                seen_block = True
             if not seen_block:
-                mm = re.match(r"^\*\*(.+?):\*\*\s*(.+)$", line)
+                # the label arrives two ways: a markdown bold line, and the shape the writers
+                # send now, <p><strong>Meta title:</strong> the words</p>. Both are read before
+                # the body starts, so neither can leak into the article as a paragraph.
+                mm = (re.match(r"^\*\*(.+?):\*\*\s*(.+)$", line)
+                      or re.match(r"^<p>\s*<strong>(.+?):</strong>\s*(.+?)\s*(?:</p>)?\s*$", line))
                 if mm and len(meta) < 2:
                     meta.append(mm.group(2).strip())
                     continue
+                if line.startswith('<') or line.startswith('#'):
+                    seen_block = True
             kept.append(line)
         body = "\n".join(kept)
         m = re.search(r"^###\s*FAQ\s*$", body, flags=re.M | re.I)

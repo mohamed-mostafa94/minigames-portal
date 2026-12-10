@@ -21,7 +21,9 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 GAR = re.compile(r"--gar:(\d+)/(\d+);")
 ASPECT = re.compile(r"aspect-ratio:var\(--(?:gpos|garp)(?::[^)]*)?,([^)]*)\)")
-WIDTH = re.compile(r"var\(--(?:gposr|garr),0\.75\)")
+WIDTH = re.compile(r"var\(--(?:gposr|garr),[0-9.]+\)")
+# the nested form: var(--gposr,var(--garr,1.3333)) used as a width multiplier
+WIDTH_NESTED = re.compile(r"var\(--gposr,var\(--garr,[0-9.]+\)\)")
 CARD = re.compile(r"--gcardr:[0-9.]+")
 
 
@@ -39,7 +41,9 @@ def main():
         ratio = '%.5f' % (w / h)
         new = s
         new, n1 = ASPECT.subn('aspect-ratio:var(--gar,%s)' % ratio, new)
+        new, n4 = WIDTH_NESTED.subn(ratio, new)
         new, n2 = WIDTH.subn(ratio, new)
+        n2 += n4
         n3 = 0
         want = '--gcardr:' + ratio
         if CARD.search(new) and want not in new:
