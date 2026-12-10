@@ -156,15 +156,24 @@ def build(lang):
                 page = re.sub(pat, lambda _m: m0.group(0), page, count=1, flags=re.S)
     # no depth rewrite: <lang>/download/<slug>/ sits at the same depth as <lang>/game/<slug>/,
     # so the chrome's relative links resolve to the same place on both page types
-    # the language switcher points at the download page in the other two languages. This runs
-    # after the chrome copy on purpose: the copied header carries the game page's own switcher,
-    # which would send the reader to the game page instead of this one.
-    page = re.sub(r'<nav class="langs"[^>]*>.*?</nav>',
-                  '<nav class="langs" aria-label="Language"><a href="%s"%s>EN</a><a href="%s"%s>AR</a>'
-                  '<a href="%s"%s>FR</a></nav>' % (
-                      alts["en"], ' class="on"' if lang == "en" else "",
-                      alts["ar"], ' class="on"' if lang == "ar" else "",
-                      alts["fr"], ' class="on"' if lang == "fr" else ""), page, count=1, flags=re.S)
+    # the language switcher keeps the labels and the on-state the chrome gives it, and only its
+    # hrefs change: the reader stays on this page type in the language they pick. This runs after
+    # the chrome copy on purpose, because the copied header carries the game page's own switcher.
+    def _langs(m):
+        nav = m.group(0)
+        def pick(text):
+            t = text.strip().upper()
+            if "عربي" in text or t == "AR":
+                return "ar"
+            if t == "FR":
+                return "fr"
+            return "en"
+        def _a(am):
+            key = pick(am.group(1))
+            on = ' class="on"' if key == lang else ""
+            return '<a href="%s"%s>%s</a>' % (alts[key], on, am.group(1))
+        return re.sub(r"<a\b[^>]*>(.*?)</a>", _a, nav, flags=re.S)
+    page = re.sub(r'<nav class="langs"[^>]*>.*?</nav>', _langs, page, count=1, flags=re.S)
     # the site's light theme and the bottom-nav spacing live in style blocks the game page gets
     # from later build steps. This page type takes the same blocks rather than restyling itself,
     # so it cannot drift from the rest of the site.
