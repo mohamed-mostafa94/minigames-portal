@@ -225,6 +225,8 @@ STEPS = [
     "fix_search_open.py",
     "fix_asset_refs.py",
     "stamp_build.py",
+    # last, so it inherits the chrome the earlier passes build
+    "build_arrowmiz_download.py",
 ]
 # Left out on purpose, and why: fix_expand_copy.py, fix_expand_copy2.py,
 # fix_expand_copy3.py and fix_crop_page_refs.py were one-off content patches whose
@@ -244,9 +246,7 @@ def main():
             print("%-26s FAILED rc=%d" % (name, r.returncode))
             print((r.stderr or r.stdout)[-1500:])
             raise SystemExit(1)
-        print("%-26s ok  %s" % (name, last[:110
-    # last, so it inherits the chrome the earlier passes build
-    "build_arrowmiz_download.py",]))
+        print("%-26s ok  %s" % (name, last[:110]))
 
 if __name__ == "__main__":
     main()
