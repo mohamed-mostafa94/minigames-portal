@@ -5078,25 +5078,6 @@
    "pack": "14"
   },
   {
-   "slug": "grow-a-garden-obby",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Grow a Garden Obby",
-    "ar": "Grow a Garden Obby",
-    "fr": "Grow a Garden Obby"
-   },
-   "title": {
-    "en": "Grow a Garden Obby",
-    "ar": "Grow a Garden Obby",
-    "fr": "Grow a Garden Obby"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
-  },
-  {
    "slug": "sea-rush",
    "cat": "puzzle",
    "label": null,

@@ -63,7 +63,9 @@ def resolve(page, ref):
 
 def html_files():
     out = subprocess.run(["git", "ls-files", "*.html"], capture_output=True, text=True, check=True).stdout
-    return [f for f in out.split() if not f.startswith(SKIP_PREFIXES)]
+    # git ls-files also lists pages deleted from the tree but not yet staged, so a
+    # removed game would crash the pass; only files that exist are ours to rewrite.
+    return [f for f in out.split() if not f.startswith(SKIP_PREFIXES) and pathlib.Path(f).is_file()]
 
 
 def main():

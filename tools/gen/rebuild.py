@@ -17,6 +17,9 @@ import subprocess, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STEPS = [
     "b2.py",
+    # The 410 list for games we took down lives in functions/_middleware.js; regenerate
+    # it from removed_slugs.json so a new removal is a 410 and not a 404.
+    "gen_gone.py",
     # Our own titles: generated, so the shared steps below give them the palette, the
     # colour control, the bottom bar and the language switch like any other page.
     "fix_gm_host.py",
