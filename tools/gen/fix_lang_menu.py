@@ -87,7 +87,9 @@ def main():
                  'aria-expanded="false" aria-controls="langMenu" aria-label="Language">%s</button>'
                  '<ul class="b2-lgm" id="langMenu" hidden>%s</ul></div>' % (globe, items))
         # every copy, not just the first: an earlier insertion point left duplicates behind
-        s = re.sub(r'<div class="b2-lgw">.*?</ul></div>', '', s, flags=re.S)
+        # every copy, and tolerate whitespace between </ul> and its </div>: an earlier
+        # insertion left a copy with a space there that this pattern first missed.
+        s = re.sub(r'<div class="b2-lgw">.*?</ul>\s*</div>', '', s, flags=re.S)
         # The button sits between the logo and the search box: in RTL that reads search,
         # language, then logo and menu; in LTR the same order mirrored. The search box does
         # not move.
