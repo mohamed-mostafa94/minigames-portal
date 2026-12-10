@@ -1509,6 +1509,10 @@ def build_game(lang, g):
     if g["slug"] in CATEGORY_FIX:
         rows = [(a, (LABEL[g["cat"]][lang] if a.strip() in ("Category", "Catégorie", "الفئة") else b)) for a, b in rows]
     facts = "".join('<div><b>%s</b><span>%s</span></div>' % (a, b) for a, b in rows)
+    if not any(a.strip().lower() == 'publisher' for a, _ in rows):
+        _pub = PUBLISHERS.get(g['slug'])
+        if _pub:
+            rows = rows + [('Publisher', _pub)]
     facts += '<div class="b2-fxpad" aria-hidden="true"></div>' * (-len(rows) % 3)
     cards = aside.split('<div class="info-card">')
     ctl_html = ""
@@ -1530,7 +1534,7 @@ def build_game(lang, g):
         if cat in CATS else ("/games/" if lang == "en" else "/%s/games/" % lang)
     _hdr = head_common(lang, "game", g["slug"])
     if THM_HTML:
-        _hdr = _hdr.replace("</header>", THM_HTML.replace('data-l="en"', 'data-l="%s"' % lang) + "</header>", 1)
+        _hdr = _hdr.replace("</header>", MNUBTN + THM_HTML.replace('data-l="en"', 'data-l="%s"' % lang) + "</header>", 1)
     out.append(_hdr)
     # the card is sized from the shape the frame actually paints, which is the embed's ratio
     # --garp (width/height). It was --gposr, the poster's ratio, so on a page whose poster was
@@ -1588,8 +1592,11 @@ def build_game(lang, g):
     write_out(path, "".join(out))
 
 
+_pb = ROOT / "tools" / "gen" / "publishers.json"
+PUBLISHERS = json.loads(_pb.read_text(encoding="utf-8")) if _pb.exists() else {}
 _tp = ROOT / "tools" / "gen" / "thm_toggle.html"
 THM_HTML = _tp.read_text(encoding="utf-8").strip() if _tp.exists() else ""
+MNUBTN = ('<button class="mnu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navDrawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>')
 _pc = ROOT / "tools" / "gen" / "poster_css.css"
 if _pc.exists():
     EXTRA_CSS = EXTRA_CSS + _pc.read_text(encoding="utf-8")
