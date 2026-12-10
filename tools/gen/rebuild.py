@@ -244,7 +244,9 @@ def main():
             print("%-26s FAILED rc=%d" % (name, r.returncode))
             print((r.stderr or r.stdout)[-1500:])
             raise SystemExit(1)
-        print("%-26s ok  %s" % (name, last[:110]))
+        print("%-26s ok  %s" % (name, last[:110
+    # last, so it inherits the chrome the earlier passes build
+    "build_arrowmiz_download.py",]))
 
 if __name__ == "__main__":
     main()

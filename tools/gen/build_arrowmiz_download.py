@@ -151,6 +151,16 @@ def build(lang):
     # the h1 and lede are ours now; drop the template's
     page = re.sub(r"<h1>.*?</h1>\s*<p class=\"lede\">.*?</p>\s*", "", page, count=1, flags=re.S)
 
+    # the header and the bottom bar come from the built game page: the chrome the site actually
+    # serves is the one the later build passes rewrite, and the template still carries an older
+    # version of it. Copying it here keeps the two page types identical instead of drifting.
+    gp0 = ROOT / ("" if lang == "en" else lang + "/") / "game" / SLUG / "index.html"
+    if gp0.exists():
+        gh0 = gp0.read_text(encoding="utf-8")
+        for pat in (r'<header class="hdr">.*?</header>', r'<nav class="bnav"[^>]*>.*?</nav>'):
+            m0 = re.search(pat, gh0, re.S)
+            if m0:
+                page = re.sub(pat, lambda _m: m0.group(0), page, count=1, flags=re.S)
     # the chrome's relative links are written for a page two levels deep; ar/ and fr/ sit three
     if lang != "en":
         page = page.replace('"../../', '"../../../')
