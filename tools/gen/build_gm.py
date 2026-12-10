@@ -37,6 +37,26 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    # Our own game. It plays from our build rather than a publisher embed, so the frame is
+    # same-origin and the page can pass the language into it. The copy comes from the writer's
+    # file like every other page; until that file lands this spec builds nothing.
+    "arrowmiz": dict(
+        title="Arrow Maze 2026",
+        alt="arrow maze 2026",
+        category=("Puzzle", "ألغاز", "Puzzle"),
+        embed="https://boxgames.online/from-box-games/arrowmiz/build/",
+        w=800, h=600,
+        poster=(540, 720),
+        fig=("Arrow Maze 2026: a reef of orange clownfish and pale anemone tentacles behind a translucent rounded board, the board filled with interlocking purple, teal and grey arrows that each point one way, and the Box Games mark in the top left corner",
+             "أروميز 2026: شعاب سمك المهرج البرتقالي وشقائق النعمان الباهتة خلف لوحة مستديرة شفافة، واللوحة مليئة بأسهم بنفسجية وفيروزية ورمادية متشابكة يشير كل منها في اتجاه واحد، وعلامة Box Games في أعلى اليسار",
+             "Labyrinthe des flèches 2026 : un récif de poissons-clowns orange et de tentacules d'anémone pâles derrière un plateau arrondi translucide, le plateau rempli de flèches violettes, turquoise et grises imbriquées pointant chacune dans une direction, et la marque Box Games en haut à gauche"),
+        genre_en="Puzzle",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Finger or mouse", "إصبع أو فأرة", "Doigt ou souris"),
+        control2=("Tap an arrow whose path is clear and it slides off the board", "اضغط سهمًا طريقه مفتوح فينزلق خارج اللوحة", "Touchez une flèche dont le chemin est libre et elle sort du plateau"),
+    ),
     "boxing-hero-punch-champions": dict(
         title="Boxing Hero Punch Champions",
         alt="boxing hero punch champions",
