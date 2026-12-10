@@ -205,7 +205,11 @@ STEPS = [
     "fix_head_weight.py",
     "fix_critical_css.py",
     "fix_lang_switcher.py",
+    # The phone header needs a visible language control: one button, a short EN/FR/AR menu,
+    # each entry pointing at this same page in that language. Runs after the header fit.
     "fix_header_fit.py",
+    "fix_lang_menu.py",
+    "fix_search_open.py",
     "fix_asset_refs.py",
     "stamp_build.py",
 ]
