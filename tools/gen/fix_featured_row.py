@@ -17,32 +17,52 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGES = {"en": "index.html", "ar": "ar/index.html", "fr": "fr/index.html"}
 MARK = "<!-- featured-row -->"
 HEAD = {"en": "Featured", "ar": "مميزة", "fr": "À la une"}
-ORDER = ["alnaji", "arrowmiz", "counter-vs-terrorist-strike", "protect-my-dog"]
-# slug -> (href, icon). Arrowmiz is our own page, the rest are game pages.
-CARD = {
-    # The generated tile for alnaji is a grey placeholder (tiles.json has no real art for it),
-    # so the card uses the app icon itself, which is the game's own art.
-    "alnaji": ("/game/alnaji/", "/assets/icons/alnaji-480.v3.webp"),
-    "arrowmiz": ("/from-box-games/arrowmiz/", "/assets/icons/arrowmiz-480.v3.webp"),
-    "counter-vs-terrorist-strike": ("/game/counter-vs-terrorist-strike/",
-                                    "/assets/icons/counter-vs-terrorist-strike-480.v2.webp"),
-    "protect-my-dog": ("/game/protect-my-dog/", "/assets/icons/protect-my-dog-480.v2.webp"),
-}
+# Ten cards: our own games first, then the newest published games in catalogue order, so the
+# row is full and the order only changes when a game is added. A row that stops at four leaves
+# six empty columns on a desktop and reads as broken.
+OWN = ["alnaji", "arrowmiz"]
+HREF = {"alnaji": "/game/alnaji/", "arrowmiz": "/from-box-games/arrowmiz/"}
+ICON = {"alnaji": "/assets/icons/alnaji-480.v3.webp", "arrowmiz": "/assets/icons/arrowmiz-480.v3.webp"}
+ROW = 10
+
+
+def _catalogue():
+    cat = json.loads((ROOT / "tools" / "gen" / "catalogue.json").read_text(encoding="utf-8"))
+    return cat if isinstance(cat, list) else cat["games"]
+
+
+def _tiles():
+    return json.loads((ROOT / "tools" / "gen" / "tiles.json").read_text(encoding="utf-8"))
+
+
+def plan():
+    """(slug, href, icon) for the row: our own two, then the newest catalogue games."""
+    rows = _catalogue()
+    tiles = _tiles()
+    out = [(s, HREF[s], ICON[s]) for s in OWN]
+    for r in reversed(rows):
+        if len(out) >= ROW:
+            break
+        s = r["slug"]
+        if s in OWN:
+            continue
+        t = tiles.get(s) or {}
+        if not t.get("240"):
+            continue          # no art of its own: a card here would be a placeholder
+        out.append((s, "/game/%s/" % s, "/assets/icons/%s-480.v2.webp" % s))
+    return out[:ROW]
 
 
 def names():
-    cat = json.loads((ROOT / "tools" / "gen" / "catalogue.json").read_text(encoding="utf-8"))
-    rows = cat if isinstance(cat, list) else cat["games"]
-    out = {r["slug"]: r["name"] for r in rows if r.get("slug") in CARD}
-    # Our own page is not in the catalogue's name table under this slug.
+    rows = _catalogue()
+    out = {r["slug"]: r["name"] for r in rows if r.get("slug")}
     out.setdefault("arrowmiz", {"en": "Arrow Maze 2026", "ar": "أروميز 2026", "fr": "Labyrinthe des flèches 2026"})
     return out
 
 
 def section(lang, N):
     cards = []
-    for slug in ORDER:
-        href, icon = CARD[slug]
+    for slug, href, icon in plan():
         nm = N[slug][lang]
         long = ' long' if len(nm) > 14 else ''
         cards.append(
@@ -65,7 +85,7 @@ def section(lang, N):
     # drew two half-screen cards. Two on a phone, four from 560, and the desktop count
     # follows how many cards the rail actually holds (six once it holds six), so the row
     # never ends in empty columns.
-    wide = min(6, len(ORDER))
+    wide = min(10, len(plan()))
     css = ('<style data-fx="featrow">'
            '.feat{padding:0 10px}'
            '.feat-row{display:grid;gap:8px;align-items:stretch;'

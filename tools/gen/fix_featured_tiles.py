@@ -12,7 +12,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "gen"))
 import make_tiles  # noqa: E402
 
-SLUGS = ["counter-vs-terrorist-strike", "protect-my-dog", "alnaji", "arrowmiz"]
+import fix_featured_row  # noqa: E402
+SLUGS = [slug for slug, _href, _icon in fix_featured_row.plan()]
 OWN_SRC = {"alnaji": ROOT / "assets" / "own" / "alnaji-tile-src.png",
            "arrowmiz": ROOT / "assets" / "own" / "arrowmiz-tile-src.png"}
 SIZES = (240, 480)
