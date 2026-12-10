@@ -1473,25 +1473,28 @@ def build_404(lang):
 
 
 def page_article(s):
-    """The per-game article the old page carried under its info card: the opening
-    paragraph and every <h2 class="sec"> section after it. The rail grid
-    ("More games you will like") is also a sec heading and comes first, so it is
-    skipped; a page with no section after it has no article and gets no block."""
-    first = None
-    for m in re.finditer(r'<h2 class="sec">(.*?)</h2>', s, re.S):
-        if 'More games you will like' in m.group(1):
-            continue
-        first = m.start()
-        break
-    if first is None:
-        return ""
-    start = first
-    for mm in re.finditer(r'<p[\s>]', s[:first]):
-        start = mm.start()
-    k = s.find('<h2>', first)
-    end = k if k > 0 else len(s)
-    for stop in ('<footer', '<div class="foot'):
-        t = s.find(stop, first)
+    """The per-game article the old page carried under its info card. It is a
+    <div class="article"> on the pages that have one; on the rest it is the run of
+    <h2 class="sec"> sections after the "More games you will like" rail. It stops at
+    the faq, the footer or the bottom nav, so a page tail never rides along."""
+    m = re.search(r'<div class="article">', s)
+    if m:
+        start = m.start()
+    else:
+        first = None
+        for mm in re.finditer(r'<h2 class="sec">(.*?)</h2>', s, re.S):
+            if 'More games you will like' in mm.group(1):
+                continue
+            first = mm.start()
+            break
+        if first is None:
+            return ""
+        start = first
+        for mm in re.finditer(r'<p[\s>]', s[:first]):
+            start = mm.start()
+    end = len(s)
+    for stop in ('<div class="faq"', '<footer', '<nav class="bnav"', '</main>', '<h2>More games'):
+        t = s.find(stop, start + 1)
         if t > 0:
             end = min(end, t)
     return s[start:end].strip()
