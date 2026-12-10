@@ -319,7 +319,23 @@ function nearest(u) {
     return best;
 }
 
-const snd = createSound();
+window.__stage = 'sound';
+// if audio cannot start on this device, the battle still has to run: a page that hangs on
+// "loading" because a sound could not be built is worse than a silent battle
+function silentSound() {
+    const noop = () => null, p = Promise.resolve(0);
+    return { ctx: { currentTime: 0, state: 'closed' }, ready: p, bedReady: p,
+        resume: () => {}, hoof: noop, boot: noop, bow: noop, thud: noop, play: noop,
+        ambience: () => false, horn: noop, bedStart: () => false, bedStop: () => false,
+        bedLevel: () => 0, hasBuf: () => false, tap: () => {}, renderDrumsWav: noop,
+        setMuted: v => v, isMuted: () => true, falloff: () => 0 };
+}
+let snd;
+try { snd = createSound(); } catch (err) {
+    snd = silentSound();
+    window.__audioError = String((err && err.message) || err);
+    console.warn('audio off:', err);
+}
 snd.ready.then(list => { window.__sfxList = list; snd.ambience(true); snd.bedStart(0.5); });
 window.__sound = snd;
 // a visible mute control: shows its state, persists across reloads, and the M key is the
@@ -406,6 +422,7 @@ function resetSwing(u) {
 function stillWeapon(u) {
     resetSwing(u);
     dropWeapon(u);
+    beginFall(u);
 }
 
 // a dead man lets go: the weapon leaves the hand and lies on the sand beside him, so a fallen
@@ -513,15 +530,70 @@ function applyStrikes() {
     }
 }
 
+// a man does not go down as a plank. He tips, his weight takes him over, and his limbs follow
+// the body to the sand instead of staying where the last stride left them: the leg that was
+// swinging forward when he was hit used to end up pointing at the sky, which reads as a doll
+const FALL_TIP = 0.55;   // seconds from the hit to the body flat on the sand
+const FALL_SET = 0.30;   // seconds of the landing rocking to rest
+function beginFall(u) {
+    const legs = u.mesh.userData.legs, arm = u.mesh.userData.arms && u.mesh.userData.arms.R;
+    u.fallT = 0;
+    u.fall = 0;
+    u.fallFrom = {
+        lx: legs && legs.L ? legs.L.rotation.x : 0,
+        rx: legs && legs.R ? legs.R.rotation.x : 0,
+        lz: legs && legs.L ? legs.L.rotation.z : 0,
+        rz: legs && legs.R ? legs.R.rotation.z : 0,
+        ax: arm ? arm.rotation.x : 0,
+        az: arm ? arm.rotation.z : 0
+    };
+    // no two bodies settle the same way: a roll to one side and an arm that falls where it falls
+    const sgn = Math.random() < 0.5 ? -1 : 1;
+    u.dieRoll = sgn * (0.05 + Math.random() * 0.14);
+    u.dieArmZ = sgn * (0.30 + Math.random() * 0.28);
+    u.dieSplay = 0.05 + Math.random() * 0.05;
+}
+function layDead(u, dt) {
+    if (u.fall >= 1) return;
+    u.fallT = (u.fallT || 0) + dt;
+    const t = u.fallT;
+    const k = Math.min(1, t / FALL_TIP);
+    let ang = -(Math.PI * 0.5) * Math.pow(k, 1.7);   // the tip accelerates: he is falling, not leaning
+    let dip = 0;
+    if (t > FALL_TIP) {
+        const s = Math.min(1, (t - FALL_TIP) / FALL_SET);
+        ang = -(Math.PI * 0.5) + 0.05 * Math.sin(s * Math.PI) * (1 - 0.4 * s);  // lands, rocks, settles
+        dip = -0.018 * Math.sin(s * Math.PI);
+    }
+    u.fall = Math.min(1, t / (FALL_TIP + FALL_SET));
+    u.mesh.rotation.x = ang;
+    u.mesh.rotation.z = u.dieRoll * k;
+    const legs = u.mesh.userData.legs, arm = u.mesh.userData.arms && u.mesh.userData.arms.R;
+    const f = u.fallFrom || { lx: 0, rx: 0, lz: 0, rz: 0, ax: 0, az: 0 };
+    // the legs come down a beat behind the torso, so the body reads as heavy
+    const g2 = Math.min(1, Math.max(0, (k - 0.15) / 0.85));
+    if (legs && legs.L) {
+        legs.L.rotation.x = f.lx * (1 - g2);
+        legs.L.rotation.z = f.lz * (1 - g2) - u.dieSplay * g2;
+    }
+    if (legs && legs.R) {
+        legs.R.rotation.x = f.rx * (1 - g2);
+        legs.R.rotation.z = f.rz * (1 - g2) + u.dieSplay * g2;
+    }
+    if (arm) {
+        arm.rotation.x = f.ax * (1 - g2) + 0.05 * g2;
+        arm.rotation.z = f.az * (1 - g2) + u.dieArmZ * g2;
+    }
+    u.mesh.position.y = groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.02 - 0.05 * k + dip;
+}
+
 function step(dt) {
     // the fallen keep falling after the battle is decided: a man left standing upright on the
     // victory screen is a defect anyone can see, and it is where a spear seems to hang in the air
     if (over) {
         for (const u of units) {
-            if (!u.dead || u.fall >= 1) continue;
-            u.fall = Math.min(1, u.fall + dt * 3.2);
-            u.mesh.rotation.x = -Math.PI * 0.5 * u.fall;
-            u.mesh.position.y = groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.02 - 0.05 * u.fall;
+            if (!u.dead) continue;
+            layDead(u, dt);
         }
         return;
     }
@@ -551,14 +623,7 @@ function step(dt) {
         if (d <= ARCH) { u.cool -= dt; if (u.cool <= 0) { u.cool = u.coolBase + Math.random() * 0.5; shoot(u, t); combat.volleys++; } }
     }
     for (const u of units) {
-        if (u.dead) {
-            if (u.fall < 1) {
-                u.fall = Math.min(1, u.fall + dt * 3.2);
-                u.mesh.rotation.x = -Math.PI * 0.5 * u.fall;
-                u.mesh.position.y = groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.02 - 0.05 * u.fall;
-            }
-            continue;
-        }
+        if (u.dead) { layDead(u, dt); continue; }
         const t = targetFor(u);
         if (!t) continue;
         tmp.set(t.px - u.px, t.py - u.py, t.pz - u.pz);
@@ -937,6 +1002,7 @@ addEventListener('resize', () => {
 });
 
 build();
+window.__stage = 'built';
 const clock = new THREE.Clock();
 let acc = 0;
 let paused = false;
@@ -957,6 +1023,7 @@ function frame() {
         u.contact.position.set(u.mesh.position.x, groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.015, u.mesh.position.z);
     }
     renderer.render(scene, camera);
+    window.__stage = 'frame';
 }
 frame();
 

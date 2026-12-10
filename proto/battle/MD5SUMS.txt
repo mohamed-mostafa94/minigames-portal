@@ -1,5 +1,5 @@
-5052bf12eedfd231070eaae8ea7876d1  battle.html
-9a7244d0c9ca93cf6589c9034027319d  battle-app.js
+aed479cc9f328b833f12952f4a90d9e2  battle.html
+2ec069edf866a923cfaa1a61e1b8e643  battle-app.js
 b6338d919f8047a1389134b7ad67c74c  units.js
 688a1921d00347ef0177d197cbce4c56  sound.js
 8aea7f501586c6c8bc6709e9a02fe9b1  citadel.js

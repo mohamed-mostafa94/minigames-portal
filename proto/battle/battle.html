@@ -37,22 +37,30 @@
 <div id="banner"></div>
 <div id="hint">drag to turn · pinch to zoom · tap to restart</div>
 <script>
-/* If the scene cannot start, say so instead of sitting on "loading" for ever. The battle is live once
-   #hud stops reading "loading" - the app replaces it with the score. Anything thrown before that is
-   shown with its reason, so a phone that cannot run it tells us why. */
-(function(){
-  var why = '';
-  window.addEventListener('error', function(e){ why = (e.message || 'script error').slice(0,120); });
-  window.addEventListener('unhandledrejection', function(e){
-    why = String((e.reason && e.reason.message) || e.reason || 'a file failed to load').slice(0,120); });
-  setTimeout(function(){
-    var h = document.getElementById('hud');
-    if (!h || h.textContent.trim() !== 'loading') return;
-    h.innerHTML = 'The battle could not start on this device.' +
-      '<br><small>' + (why ? why.replace(/[<>]/g,'') : 'Reload to try again.') + '</small>';
+// If the page cannot start, say so on the page instead of sitting on "loading" with no reason.
+// This is the only report a phone can give us without a cable attached.
+(function () {
+  var hud = document.getElementById('hud');
+  var first = null;
+  function show(msg) {
+    if (!first) first = msg;
+    if (hud) hud.textContent = 'error: ' + msg;
+  }
+  addEventListener('error', function (e) {
+    var f = e.filename ? ' @ ' + String(e.filename).split('/').pop() + ':' + e.lineno : '';
+    show((e.message || 'script error') + f);
+  });
+  addEventListener('unhandledrejection', function (e) {
+    var r = e.reason;
+    show('promise: ' + ((r && (r.message || r)) || 'unknown'));
+  });
+  setTimeout(function () {
+    if (!hud || hud.textContent !== 'loading') return;
+    hud.textContent = 'still loading after 8s (stage: ' + (window.__stage || 'none') + ')' +
+      (first ? ' | ' + first : '') + (window.__audioError ? ' | audio: ' + window.__audioError : '');
   }, 8000);
 })();
 </script>
-<script type="module" src="./battle-app.js?v=18592c4333"></script>
+<script type="module" src="./battle-app.js?v=2ec069edf8"></script>
 </body>
 </html>
