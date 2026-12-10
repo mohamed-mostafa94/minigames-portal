@@ -2094,7 +2094,7 @@ def allowance_platform(slug):
     return {"mobile", "tablet", "desktop"}
 
 CAPTION = {
-    "en": "Free • No download • Runs in the browser on a computer",
+    "en": "Free • Runs in the browser on a computer",
     "ar": "مجانية • بدون تحميل • تعمل في المتصفّح على حاسب",
     "fr": "Gratuit • Sans téléchargement • Se joue dans le navigateur sur ordinateur",
 }
@@ -2296,7 +2296,7 @@ def build(slug, lang, dry=False):
     # the template's own name lives in the nav, breadcrumb, h1 and stage title too
     s = s.replace(TEMPLATE_SLUG, slug)
     # the name appears once in the h1, not twice: "X online – play free, no download"
-    H1 = {"en": "%s online – play free, no download",
+    H1 = {"en": "%s online – play free in your browser",
           "ar": "%s عبر الإنترنت – العب مجاناً وبدون تحميل",
           "fr": "%s en ligne – jouez gratuitement, sans téléchargement"}[lang]
     s = re.sub(r"<h1>.*?</h1>", lambda m: "<h1>%s</h1>" % (H1 % spec["title"]), s, count=1, flags=re.S)
