@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="21d51c8fbd27">
-<meta name="deploy-commit" content="b70ecbf8a0de">
+<meta name="build" content="77c6b5642c79">
+<meta name="deploy-commit" content="239e63d0e29d">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Arrow Maze 2026 — أروميز 2026 - لغز أسهم في المتصفح</title>
 <meta name="description" content="لغز أسهم: اضغط السهم الذي طريقه مفتوح فيخرج من اللوحة، والترتيب الذي تختاره هو الحل. ٢٢٠٠ لوحة في المتصفح، على الهاتف والكمبيوتر، وبلا تنزيل ولا حساب.">
@@ -187,6 +187,10 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 .stage-ctl #closeBtn[hidden]{display:none!important}
 @media (max-width:820px){html body .stage-ctl .expand-btn{display:inline-flex!important}}
 @media (orientation:landscape) and (max-height:520px){html body .stage-ctl .expand-btn{display:inline-flex!important}}
+/* the control is a 44px round button: one icon at a time, never the expand, collapse and back glyphs stacked */
+.stage-ctl .expand-btn .ic-expand,.stage-ctl .expand-btn .ic-collapse,.stage-ctl .expand-btn .ic-back{display:none!important}
+.stage-ctl .expand-btn[aria-pressed="false"] .ic-expand{display:block!important}
+.stage-ctl .expand-btn[aria-pressed="true"] .ic-back{display:block!important}
 </style>
 </head>
 <body data-lang="ar" data-ar="https://boxgames.online/ar/game/arrowmiz/" data-fr="https://boxgames.online/fr/game/arrowmiz/"><div class="wrap">

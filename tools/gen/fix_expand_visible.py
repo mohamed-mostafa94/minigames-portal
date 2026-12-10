@@ -21,6 +21,10 @@ STYLE = (
     '.stage-ctl #closeBtn[hidden]{display:none!important}\n'
     '@media (max-width:820px){html body .stage-ctl .expand-btn{display:inline-flex!important}}\n'
     '@media (orientation:landscape) and (max-height:520px){html body .stage-ctl .expand-btn{display:inline-flex!important}}\n'
+    '/* the control is a 44px round button: one icon at a time, never the expand, collapse and back glyphs stacked */\n'
+    '.stage-ctl .expand-btn .ic-expand,.stage-ctl .expand-btn .ic-collapse,.stage-ctl .expand-btn .ic-back{display:none!important}\n'
+    '.stage-ctl .expand-btn[aria-pressed="false"] .ic-expand{display:block!important}\n'
+    '.stage-ctl .expand-btn[aria-pressed="true"] .ic-back{display:block!important}\n'
     '</style>\n'
 )
 
@@ -38,7 +42,14 @@ def main():
     for p in pages():
         s = open(p, encoding='utf-8').read()
         if MARK in s:
-            skipped += 1
+            a = s.find('<style data-fx="expandvis">')
+            b = s.find('</style>', a) + len('</style>\n')
+            if s[a:b] == STYLE:
+                skipped += 1
+                continue
+            s = s[:a] + STYLE + s[b:]
+            open(p, 'w', encoding='utf-8').write(s)
+            written += 1
             continue
         i = s.rfind('</head>')
         if i < 0:
