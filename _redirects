@@ -85,3 +85,12 @@
 /ar/game/cartoon-bricks/ /ar/game/brick-breaker-classic-arcade-fun/ 301
 /fr/game/cartoon-bricks /fr/game/brick-breaker-classic-arcade-fun/ 301
 /fr/game/cartoon-bricks/ /fr/game/brick-breaker-classic-arcade-fun/ 301
+# Join Pusher 3D never painted: two clean sessions, ninety seconds each, left an empty grey loader
+# bar. That is the game, so it comes off the site and its addresses point at the games list rather
+# than answering 404 to anything already linking to them.
+/game/join-pusher-3d /games/ 301
+/game/join-pusher-3d/ /games/ 301
+/ar/game/join-pusher-3d /ar/games/ 301
+/ar/game/join-pusher-3d/ /ar/games/ 301
+/fr/game/join-pusher-3d /fr/games/ 301
+/fr/game/join-pusher-3d/ /fr/games/ 301

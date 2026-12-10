@@ -4468,25 +4468,6 @@
    "pack": "b1b2"
   },
   {
-   "slug": "join-pusher-3d",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Join Pusher 3D",
-    "ar": "Join Pusher 3D",
-    "fr": "Join Pusher 3D"
-   },
-   "title": {
-    "en": "Join Pusher 3D",
-    "ar": "Join Pusher 3D",
-    "fr": "Join Pusher 3D"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "b1b2"
-  },
-  {
    "slug": "draw-to-home-draw-the-line",
    "cat": "puzzle",
    "label": null,

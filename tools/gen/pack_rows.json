@@ -335,20 +335,6 @@
   "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
   "consent_gated_unplayed": true
  },
- "join-pusher-3d": {
-  "slug": "join-pusher-3d",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/join-pusher-3d/embed?sid=99N79",
-  "title": "Join Pusher 3D",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/join-pusher-3d/embed?sid=99N79",
-  "checked_at": "2026-12-09T21:37:49.660Z",
-  "verdict": "CONSENT-GATED",
-  "verdict_reason": "provider privacy-consent overlay reached; embed alive; game behind overlay not gameplay-verified",
-  "consent_gated_unplayed": true
- },
  "draw-to-home-draw-the-line": {
   "slug": "draw-to-home-draw-the-line",
   "cat": "puzzle",

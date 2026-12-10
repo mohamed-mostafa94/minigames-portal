@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-10T05:08:50Z UTC | 377 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-10T05:19:53Z UTC | 376 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -175,7 +175,6 @@ jelly-mix-up
 jewel-aquarium
 jewel-blocks
 jewel-legend
-join-pusher-3d
 join-scroll-run
 jump-drop-shell
 jump-jump-arcade
