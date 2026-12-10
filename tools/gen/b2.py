@@ -32,9 +32,6 @@ SRC = "1d6ea8395d5d2dc4f8324c2213719547adc53ae5"
 CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
 _gp = ROOT / "tools" / "gen" / "game_patch.css"
 GAME_PATCH = _gp.read_text(encoding="utf-8") if _gp.exists() else ""
-_pc = ROOT / "tools" / "gen" / "poster_css.css"
-if _pc.exists():
-    EXTRA_CSS = EXTRA_CSS + _pc.read_text(encoding="utf-8")
 
 
 def _kb_slugs():
@@ -471,9 +468,6 @@ EXTRA_CSS += ".igrid{padding:0 12px}"
 # 2.5 seconds" was tried and removed the same hour: on a page with a hundred tiles it pulled
 # every image at once and cost seconds of cold-start time.
 EXTRA_CSS += (".kbtoast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,20px);z-index:99;"
-_pc = ROOT / "tools" / "gen" / "poster_css.css"
-if _pc.exists():
-    EXTRA_CSS = EXTRA_CSS + _pc.read_text(encoding="utf-8")
               "max-width:min(92vw,460px);padding:11px 16px;border-radius:12px;background:#15171B;"
               "border:1px solid #C6F94D55;color:var(--txt);font:600 13.5px/1.45 system-ui,sans-serif;"
               "text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.55);opacity:0;pointer-events:none;"
@@ -1592,6 +1586,11 @@ def build_game(lang, g):
     out.append(footer)
     out.append(tail)
     write_out(path, "".join(out))
+
+
+_pc = ROOT / "tools" / "gen" / "poster_css.css"
+if _pc.exists():
+    EXTRA_CSS = EXTRA_CSS + _pc.read_text(encoding="utf-8")
 
 
 def main():
