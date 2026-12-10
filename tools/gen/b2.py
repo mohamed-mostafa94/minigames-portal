@@ -593,14 +593,17 @@ def head_common(lang, kind, slug=None):
     brand = t["brand"]
     # the search box was an <a> dressed as a text field: it looked typeable and was not. It is a real
     # form now, and /search/ already reads ?q= and filters on it.
-    return ('<header class="b2-hd"><a class="b2-bm" href="/%s">%s</a>'
+    # the language group sits between the wordmark and the search box, which is the header the
+    # home page carried before the dc6d1179ae rebuild swapped the two: the owner noticed the change,
+    # and the mark, the wordmark and the pills belong together at the start of the bar.
+    return ('<header class="b2-hd"><a class="b2-bm" href="/%s">%s</a>%s'
             '<form class="b2-srch" role="search" action="/%ssearch/" method="get">'
             '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" '
             'stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>'
             '<input class="b2-sq" type="search" name="q" placeholder="%s" aria-label="%s" autocomplete="off">'
-            '</form>%s</header>' % ("" if lang == "en" else lang + "/", brand,
-                                    "" if lang == "en" else lang + "/", t["search"], t["search"],
-                                    langpills(lang, kind, slug)))
+            '</form></header>' % ("" if lang == "en" else lang + "/", brand,
+                                  langpills(lang, kind, slug),
+                                  "" if lang == "en" else lang + "/", t["search"], t["search"]))
 
 
 def chips(lang, active):
