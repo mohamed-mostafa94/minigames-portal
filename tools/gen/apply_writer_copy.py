@@ -39,11 +39,52 @@ def inline(t):
 def slug_of(path):
     stem = path.stem
     stem = re.sub(r"-[0-9a-f]{8}$", "", stem)
+    stem = re.sub(r"^\d+-", "", stem)  # the writer numbers the series: 01-alnaji
     return SLUG_FIX.get(stem, stem)
+
+
+HTML_HEAD = {"english": "en", "en": "en", "arabic": "ar", "ar": "ar",
+             "العربية": "ar", "français": "fr", "francais": "fr", "fr": "fr"}
+
+
+def parse_html(text):
+    """{lang: {title, desc, blocks, html}} from a file whose blocks are finished HTML.
+
+    The second writer shape: "## English / ## العربية / ## Français", the article as h1/h2/p/ul,
+    and a "### FAQ" marker followed by <h3>question</h3><p>answer</p> pairs. Nothing is rewritten:
+    the tags are re-wrapped in the page's own structure and the words are left exactly as sent.
+    The article's own <h1> becomes an h2.sec, because the page already has one h1 and a second
+    would give the page two competing headlines.
+    """
+    out = {}
+    parts = re.split(r"^##\s+(.+?)\s*$", text, flags=re.M)
+    for i in range(1, len(parts), 2):
+        lang = HTML_HEAD.get(parts[i].strip().lower().replace("\u2019", "'"))
+        if not lang:
+            continue
+        body = parts[i + 1]
+        m = re.search(r"^###\s*FAQ\s*$", body, flags=re.M | re.I)
+        art, faq = (body[:m.start()], body[m.end():]) if m else (body, "")
+        art = re.sub(r"^\s*-{3,}\s*$", "", art, flags=re.M)
+        art = re.sub(r"<h1>(.*?)</h1>", r'<h2 class="sec">\1</h2>', art, flags=re.S)
+        art = art.replace("<h2>", '<h2 class="sec">')
+        art = re.sub(r"\n{3,}", "\n\n", art).strip()
+        html = [art]
+        if faq.strip():
+            rows = re.findall(r"<h3>(.*?)</h3>\s*((?:<p>.*?</p>\s*)+)", faq, re.S)
+            if rows:
+                html.append('<div class="faq">')
+                for q, a in rows:
+                    html.append("<details><summary>%s</summary>%s</details>" % (q.strip(), a.strip()))
+                html.append("</div>")
+        out[lang] = {"title": None, "desc": None, "blocks": [], "html": "\n".join(html)}
+    return out
 
 
 def parse(text):
     """{lang: {title, desc, blocks}} from one writer file."""
+    if re.search(r"^##\s+(English|العربية|Français)\s*$", text, flags=re.M):
+        return parse_html(text)
     out = {}
     parts = re.split(r"^## (EN|AR|FR)\s*$", text, flags=re.M)
     # parts[0] is the title line before the first ##; then lang, body, lang, body...
@@ -98,6 +139,8 @@ def is_faq(head):
 
 def render(lang, data):
     """The article markup for one language, in the page's own structure."""
+    if data.get("html"):
+        return '%s\n<div class="article">\n%s\n</div>\n%s' % (START, data["html"], END)
     html, in_faq, faq_open = [], False, False
     for kind, text in data["blocks"]:
         if kind == "h":
