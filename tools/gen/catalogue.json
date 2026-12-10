@@ -6785,6 +6785,24 @@
     "ar": "Wild West Gun Game",
     "fr": "Wild West Gun Game"
    }
+  },
+  {
+   "slug": "minigolf-master",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Minigolf Master - free online putting game",
+    "ar": "ميني جولف ماستر - لعبة جولف مجانية على الإنترنت",
+    "fr": "Minigolf Master - jeu de putting gratuit en ligne"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Minigolf Master",
+    "ar": "ميني جولف ماستر",
+    "fr": "Minigolf Master"
+   }
   }
  ]
 }

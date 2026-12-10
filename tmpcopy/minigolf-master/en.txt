@@ -1,0 +1,32 @@
+==TITLE
+Minigolf Master: pull back, let go, and one putt is enough
+==DESC
+Minigolf Master on GamePix: the OK, PLAY NOW card, a twenty-three second load, an Easy set of fifteen holes, par 2 and max 7, a drag with a percentage power meter, the three-star card and how the camera moves.
+==LEDE
+Minigolf Master on GamePix: the OK, PLAY NOW card, a twenty-three second load, an Easy set of fifteen holes, par 2 and max 7, a drag with a percentage power meter, the three-star card and how the camera moves.
+==ALT
+minigolf master
+==ARTICLE
+<p>Minigolf Master is an arcade putting game published on GamePix. The listing there gives it 8 from 294 votes, leaves the engine as Not Specified, lists it for browsers on desktop and mobile, marks it portrait, dates it 25 February 2021 and shows a last update on 1 April 2025. The publisher's description talks about creative obstacles, beating par, realistic physics and unlocking harder courses, and its how-to-play says you adjust the power and direction of a shot with easy controls. That is a fair summary of what I found when I played it in the browser on 10 December 2026, and the control is even simpler than that sounds: one drag per shot.</p>
+<h2 class="sec">The consent card, and a short wait behind it</h2>
+<p>The publisher's consent card comes first, the GamePix mark and the game's icon above a green OK button and the words PLAY NOW, all of it sitting on a blurred golf-course still. I pressed it at 15:46:28. A loading screen with the Mini GOLF Master logo held at 68% at 15:46:37, and the title screen was up at 15:46:51, so about twenty-three seconds from the press to play. That is one of the quicker loads among the games I have timed on this site.</p>
+<h2 class="sec">The title screen</h2>
+<p>A light blue sky with soft clouds, green foliage in the bottom corners, and the MINIGOLF MASTER logo across the top. A square orange play button sits in the middle of the screen, a golf green with a flag and a ball runs along the bottom edge, and a round orange gear button sits in the bottom left corner.</p>
+<h2 class="sec">Choosing a hole</h2>
+<p>Play opens a small stack of difficulty buttons. Easy is on top, and under it sit two padlocked buttons labelled 0/15 and 0/20, each with a star, so the courses beyond Easy stay closed for now. Easy opens a grid of fifteen square orange tiles, five across and three down. Only the top left tile is a play triangle; the other fourteen carry padlocks. Under the grid is a wooden-framed panel reading Hole: 1, Best: - and Par: 2, with a back button in the bottom left and an orange arrow in the bottom right.</p>
+<h2 class="sec">The course, and how a shot works</h2>
+<p>Press the play tile and the camera drops onto a top-down course: grey stone tiles, bushes in green, purple and yellow, and a green fairway with a dark hole cut into it. A popup repeats the hole's numbers and adds one more, Hole: 1, Best: -, Par: 2, Max: 7. Dismiss it and the hole is yours, with a 0/7 counter in the top right and a pause button in the bottom left.</p>
+<p>The shot is a drag. Put the pointer on the ball and pull back, and a hand cursor with concentric rings appears with a percentage beside it, so you can see how much power you have wound up before you let go. Release and the ball travels the opposite way to your pull. Dragging anywhere else on the course moves the camera instead, which is how you look up the fairway, and the camera follows the ball after each stroke.</p>
+<h2 class="sec">Sinking the first hole</h2>
+<p>My first stroke rolled the ball up the fairway and left it short of the hole, and the counter went to 1/7. The second one dropped, so the hole was done in one stroke against a par of two. A card came up reading Hole: 1 with three stars, two of them lit and the third empty, then Continue? with an orange X and an orange check below it. The check took me straight to hole 2, which has its own card, Par: 3 and Max: 7, and its counter back at 0/7.</p>
+<h2 class="sec">Portrait, and how it handles on a phone</h2>
+<p>The game is portrait, as the listing says, so it sits in a narrow column on a wide desktop window and would fill a phone screen properly. There is no keyboard in it at all: every shot is one drag on the ball, and the menus are ordinary buttons. I played with a mouse, where the buttons sometimes wanted a press with a small movement rather than a plain click. On a phone the same drag is what a finger does naturally and the publisher lists it for mobile, so this is one of the batch I would expect to play better on a phone than on a desktop.</p>
+<h2 class="sec">How to start</h2>
+<p>Press OK, PLAY NOW on the publisher's card, give it about twenty-three seconds for the logo screen to give way to the title, then press the orange play button, choose Easy and take the top left tile. Read the hole card, dismiss it, then drag back from the ball and let go. Par is two on the first hole, so one good putt is enough.</p>
+==FAQ
+<details><summary>How long does the game take to load?</summary><p>About twenty-three seconds. I pressed the publisher's OK button at 15:46:28, the logo screen was still at 68% at 15:46:37, and the title screen was up at 15:46:51.</p></details>
+<details><summary>Do I need a keyboard?</summary><p>No. Nothing in the game asks for a key. You aim and hit with one drag on the ball, and the menus are ordinary buttons.</p></details>
+<details><summary>How do I control the power of a shot?</summary><p>Drag from the ball and pull back. A hand cursor with rings appears and a percentage shows how far you have pulled. Let go to strike the ball, which travels away from the direction you pulled.</p></details>
+<details><summary>What do Par and Max mean on the hole card?</summary><p>They are the hole's own labels. The first hole reads Par: 2 and Max: 7, the second reads Par: 3 and Max: 7. The counter in the top right of the course runs against that max: it started at 0/7 and read 1/7 after my first stroke.</p></details>
+<details><summary>How many holes can I play?</summary><p>Easy is a grid of fifteen, with one open and fourteen padlocked. Two further sets sit locked on the difficulty stack, labelled 0/15 and 0/20. I only played the two holes at the start of Easy.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The game is portrait, the publisher lists it for mobile browsers, and every shot is a drag, which suits a finger. I played it with a mouse on a desktop, so the touch build is the part I could not test myself.</p></details>

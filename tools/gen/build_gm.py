@@ -41,6 +41,26 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "minigolf-master": dict(
+        title="Minigolf Master",
+        alt="minigolf master",
+        category=("Sports", "رياضة", "Sport"),
+        embed="https://play.gamepix.com/minigolf-master/embed?sid=99N79",
+        w=480, h=854,
+        poster=(480, 854),
+        fig=("Minigolf Master: a light blue sky with soft clouds over green foliage in the bottom corners, the MINIGOLF MASTER logo across the top, a square orange play button in the middle of the screen, and a golf green with a flag and a ball running along the bottom edge",
+             "Minigolf Master: سماء زرقاء فاتحة بغيوم ناعمة فوق أوراق خضراء في الزاويتين السفليتين، وشعار MINIGOLF MASTER أعلى الشاشة، وزر تشغيل برتقالي مربّع في وسطها، وأرضية جولف بعلم وكرة على طول الحافة السفلية",
+             "Minigolf Master : un ciel bleu clair avec des nuages doux au-dessus d'un feuillage vert dans les coins inférieurs, le logo MINIGOLF MASTER en haut, un bouton de lecture orange carré au milieu de l'écran, et un green de golf avec un drapeau et une balle le long du bord inférieur"),
+        genre_en="Sports",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Finger or mouse", "إصبع أو فأرة", "Doigt ou souris"),
+        h1={"en": "Minigolf Master: pull back, let go, and one putt is enough",
+            "ar": "ميني جولف ماستر: اسحب للخلف وأفلت، وضربة واحدة تكفي",
+            "fr": "Minigolf Master : tirez en arrière, lâchez, et un seul coup suffit"},
+        control2=("Drag back from the ball and let go to putt", "اسحب من الكرة إلى الخلف ثم أفلت لتصوّب", "Tirez la balle vers l'arrière puis relâchez pour putter"),
+    ),
     # Our own game. It plays from our build rather than a publisher embed, so the frame is
     # same-origin and the page can pass the language into it. The copy comes from the writer's
     # file like every other page; until that file lands this spec builds nothing.
