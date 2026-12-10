@@ -66,7 +66,10 @@ def build(lang):
     intro, what, install, back, faq = secs[0], secs[1], secs[2], secs[3], secs[4]
 
     body = ["<h1>%s</h1>" % esc(title)]
-    body += paragraphs(intro)
+    # the copy's opening section carries its own heading; it is a section, not a lede
+    intro_head, _, intro_rest = intro.partition("\n")
+    body.append('<h2 class="sec">%s</h2>' % " ".join(intro_head.split()))
+    body += paragraphs(intro_rest)
     # section headings: keep the writer's own heading line for each section
     for s in (what, install, back):
         head, _, rest = s.partition("\n")
@@ -148,6 +151,16 @@ def build(lang):
     # the chrome's relative links are written for a page two levels deep; ar/ and fr/ sit three
     if lang != "en":
         page = page.replace('"../../', '"../../../')
+    # the site's light theme and the bottom-nav spacing live in style blocks the game page gets
+    # from later build steps. This page type takes the same blocks rather than restyling itself,
+    # so it cannot drift from the rest of the site.
+    gp = ROOT / ("" if lang == "en" else lang + "/") / "game" / SLUG / "index.html"
+    if gp.exists():
+        gh = gp.read_text(encoding="utf-8")
+        for bid in ("foot-theme", "bnavFix", "headwt"):
+            m = re.search(r'<style id="%s">.*?</style>' % bid, gh, re.S)
+            if m and m.group(0) not in page:
+                page = page.replace("</head>", m.group(0) + "\n</head>", 1)
     out = ROOT / ("" if lang == "en" else lang + "/") / "download" / SLUG / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")
