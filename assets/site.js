@@ -389,6 +389,14 @@
       }catch(e2){}
     }
   }
+  // The player loads while the poster is still up, so the first tap reveals a player that is already
+  // there instead of starting a cold load. It does not remove the publisher's consent card or the
+  // game's own Play: those are theirs. The poster stays in front until a tap, so nothing is played at
+  // a visitor who did not ask for it.
+  if(frame && !started){
+    var preload=frame.getAttribute('data-src')||'';
+    if(preload){ try{ frame.src=preload; started=true; }catch(eP){} }
+  }
   poster.addEventListener('click', function(e){ if(e&&e.preventDefault) e.preventDefault(); startOnce(); });
   // the same tap, caught at the document, so a listener that was lost or blocked cannot kill the control
   document.addEventListener('click', function(e){
