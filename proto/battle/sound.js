@@ -103,6 +103,22 @@ export function createSound() {
         o.connect(g).connect(master); o.start(t); o.stop(t + 0.14);
     }
 
+    // a blade going into a man: a short dull crack with no ring in it, and the weight of the
+    // body behind it. A shield gets the recorded clash instead; steel on steel is the only
+    // thing on this field that rings
+    function bite(t, gain = 0.3, pitch = 1, heavy = 0) {
+        markCue('impact-bite', t);
+        const n = ctx.createBufferSource(); n.buffer = noise;
+        const bp = ctx.createBiquadFilter(); bp.type = 'bandpass';
+        bp.frequency.value = 1500 * pitch; bp.Q.value = 0.9;
+        const ng = ctx.createGain();
+        ng.gain.setValueAtTime(0.0001, t);
+        ng.gain.exponentialRampToValueAtTime(gain * (0.75 + 0.45 * heavy), t + 0.003);
+        ng.gain.exponentialRampToValueAtTime(0.0001, t + 0.045 + 0.03 * heavy);
+        n.connect(bp).connect(ng).connect(master); n.start(t); n.stop(t + 0.11);
+        thud(t + 0.004, gain * (0.85 + 0.45 * heavy), 0.78 * pitch);
+    }
+
     // ---- recorded sounds
     const files = {
         attack: [1, 2, 3, 4, 5, 6].map(i => `sword_attack_${i}.ogg`),
@@ -234,5 +250,5 @@ export function createSound() {
         return d.stream;
     }
 
-    return { ctx, ready, drumReady, resetDrums, startDrums, cutoffDrums, drumState, bird, horseShift, cueTimeline, resume, hoof, boot, bow, thud, play, tap, setMuted, isMuted: () => muted, falloff };
+    return { ctx, ready, drumReady, resetDrums, startDrums, cutoffDrums, drumState, bird, horseShift, cueTimeline, resume, hoof, boot, bow, thud, bite, play, tap, setMuted, isMuted: () => muted, falloff };
 }

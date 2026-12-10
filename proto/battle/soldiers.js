@@ -2,7 +2,7 @@
 // as boxes. Every builder here keeps the origin convention the rest of the game relies on: a
 // weapon's origin is the point where the fist closes on it, a shield's origin is its centre,
 // and a helm is added to a head group whose origin is the base of the skull.
-import * as THREE from './three.module.js?v=b10dec-q';
+import * as THREE from './three.module.js?v=b10dec-r';
 
 // ---------------------------------------------------------------- palette
 // Its own materials, so this file stands alone and can be dropped into units.js without
@@ -222,7 +222,9 @@ export function sword(len = 0.95, opts = {}) {
     rivet.position.set(0, guardY - 0.132, 0);
     g.add(rivet);
     g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
-    return mergeGroup(g);
+    const model = mergeGroup(g);
+    model.userData.tip = guardY + len;
+    return model;
 }
 
 // ---------------------------------------------------------------- the saif
@@ -272,7 +274,10 @@ export function saif(len = 0.9) {
     cap.position.set(0, guardY - 0.118, 0);
     g.add(cap);
     g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
-    return mergeGroup(g);
+    const model = mergeGroup(g);
+    model.userData.tip = guardY + len;
+    model.userData.edgeOffset = -bow;
+    return model;
 }
 
 // ---------------------------------------------------------------- shield faces

@@ -1,12 +1,12 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-q';
-import { M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-q';
-import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-q';
-import { citadelScene } from './citadel.js?v=b10dec-q';
-import { createSound } from './sound.js?v=b10dec-q';
+import * as THREE from './three.module.js?v=b10dec-r';
+import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b10dec-r';
+import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-r';
+import { citadelScene } from './citadel.js?v=b10dec-r';
+import { createSound } from './sound.js?v=b10dec-r';
 
-const BUILD = 'b10dec-q';
+const BUILD = 'b10dec-r';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -161,14 +161,14 @@ function resetHitLabels() {
     for (const h of hitLabels) { h.life = 0; h.el.hidden = true; }
     hitCursor = 0;
 }
-function showHit(u, damage) {
+function showHit(u, damage, point) {
     const i = hitCursor++ % 48;
     if (!hitLabels[i]) {
         const el = document.createElement('span'); hitLayer.appendChild(el);
         hitLabels[i] = { el };
     }
     const h = hitLabels[i], p = u.mesh.position;
-    h.x = p.x; h.y = p.y + (u.mounted ? 2.0 : 1.55); h.z = p.z;
+    h.x = point?.x ?? p.x; h.y = point ? point.y + 0.22 : p.y + (u.mounted ? 2.0 : 1.55); h.z = point?.z ?? p.z;
     h.life = elapsed + 0.58;
     h.el.textContent = Math.max(1, Math.round(damage));
 }
@@ -279,6 +279,7 @@ let over = null;
 // the phone the gesture it needs before it will play any sound at all
 let started = false;
 let paused = false;
+let bannerTimer = null;
 let chargeUsed = false;   // one charge a battle: the button is spent the moment he presses it
 
 // arrows in flight, and the counters the combat pass is judged on
@@ -461,7 +462,7 @@ function alignOne(u) {
     const ry = u.mesh.rotation.y;
     _dir.set(Math.sin(ry), 0, Math.cos(ry));
     if (u.style !== 'thrust') _dir.y = 0.85;      // a sword is carried raised, a spear levelled
-    else _dir.y = 0.06;
+    else _dir.y = u.mounted ? -0.19 : 0.06;
     _dir.applyQuaternion(_pq).normalize();
     _q.setFromUnitVectors(_yUp, _dir);
     wp.quaternion.copy(_q);
@@ -488,6 +489,8 @@ function approachSound() {
     }
 }
 function build() {
+    if (bannerTimer) { clearTimeout(bannerTimer); bannerTimer = null; }
+    banner.className = '';
     openSoundBeat = 0;
     snd.resetDrums();
     field.reset();
@@ -501,7 +504,7 @@ function build() {
         if (u.contact) { scene.remove(u.contact); disposeUnit(u.contact); }
     }
     for (const ar of arrows) scene.remove(ar.mesh);
-    for (const s of stuck) scene.remove(s.mesh);
+    for (const s of stuck) s.mesh.removeFromParent();
     for (const d of droppedWeapons) scene.remove(d.mesh);
     droppedWeapons.length = 0;
     arrows.length = 0; stuck.length = 0;
@@ -521,6 +524,8 @@ function build() {
     cam.yaw = SET.playerSide === 'crusader' ? Math.PI : 0;
     cam.yawS = cam.yaw;
     combat.byKind = {}; combat.shotsByKind = {}; combat.melee = { ayyubid: 0, crusader: 0 }; combat.diedMidSwing = 0; combat.diedSwingMax = 0;
+    combat.bladeMisses = combat.shieldTouches = 0;
+    combat.missesBy = Object.create(null);
     combat.interrupted = 0; combat.interruptedBy = {}; combat.rankStrikes = 0; combat.swingStarts = {}; combat.arrowBroken = 0;
     // the player commands the Ayyubid line: it stands nearest the camera and the Crusaders are the
     // enemy in the distance, so a player victory is a Muslim victory by construction
@@ -662,14 +667,17 @@ function endBattle() {
         : won ? (p === 'crusader' ? 'The Crusaders could not do this at Hattin. You did.' : 'Hattin, 4 July 1187')
               : (p === 'crusader' ? 'The field is theirs' : 'Hattin, 4 July 1187');
     banner.innerHTML = `<div>${head}</div><small>${sub}</small>`
-        + `<div class="detail">${pa} of your ${total} men still standing · ${secs.toFixed(1)} s of battle · Speed ${speedMul}x</div>`
+        + `<div class="detail">${pa} of your ${Math.max(total, pa)} men still standing · ${secs.toFixed(1)} s of battle · Speed ${speedMul}x</div>`
         + `<div class="record">${recLine}</div>`
         + `<div class="row"><button type="button" data-act="again" class="primary">Again</button>`
         + `<button type="button" data-act="swap">Swap sides</button></div>`
         + `<div class="swapnote">${p === 'ayyubid' ? 'Lead the Crusaders. Do what they could not at Hattin.' : 'Back to the Ayyubid line.'}</div>`;
     if (chargeBtn) chargeBtn.classList.add('hide');
     if (speedBtn) speedBtn.classList.add('hide');
-    banner.className = 'on';
+    // the panel waits a beat: the last man of the battle is still going down, and a banner over
+    // the top of it hides the one fall everybody is looking at
+    if (bannerTimer) clearTimeout(bannerTimer);
+    bannerTimer = setTimeout(() => { bannerTimer = null; if (over) banner.className = 'on'; }, 900);
 }
 
 startBtn.addEventListener('click', () => beginBattle());
@@ -805,6 +813,29 @@ function footfall(u) {
     field.dust.foot(u.mesh.position.x, u.mesh.position.z, u.mounted);
 }
 
+// a bowman with a man on him: the bow goes down and a short blade comes out. A ranged man with
+// an empty quiver goes in with the rest of the line instead of standing off with nothing to shoot
+function drawBlade(u) {
+    if (u.bladeOut || !u.bow) return;
+    // a man on a horse keeps the bow: a rider's arm cannot reach a man on foot from the saddle,
+    // and a horse archer's answer at the stirrup is another shaft, not a swing at the air
+    if (u.mounted) return;
+    const ud = u.mesh.userData;
+    if (ud.bow) ud.bow.visible = false;
+    if (ud.stone) ud.stone.visible = false;
+    if (!blade(u.mesh)) return;
+    u.bladeOut = true;
+    u.bow = false;
+    u.style = 'chop';
+    u.reach = 1.05;
+    u.cool = Math.max(u.cool || 0, 0.22);
+    // his arm comes down out of the bow carry: left up at the height he drew at, the blade would
+    // swing over the top of a man on foot instead of into him
+    const arm = u.mesh.userData.arm;
+    if (arm) { u.mesh.userData.armRest = -0.95; arm.rotation.x = -0.95; }
+    combat.blades = (combat.blades || 0) + 1;
+}
+
 // one arrow from u at t: the string releases now, the arrow lands a beat later
 function shoot(u, t) {
     u.shots = (u.shots || 0) + 1;
@@ -824,17 +855,22 @@ function shoot(u, t) {
     if (u.stone) snd.thud(t0, 0.16 * g, 0.72 + Math.random() * 0.1);
     const stone = !!u.stone;
     const from = new THREE.Vector3(u.mesh.position.x, u.mesh.position.y + (u.mounted ? 2.05 : (stone ? 1.75 : 1.6)), u.mesh.position.z);
-    const to = new THREE.Vector3(t.mesh.position.x, t.mesh.position.y + (t.mounted ? 1.3 : 1.0), t.mesh.position.z);
-    // what the arrow does is decided when it arrives, not now: see the landing branch
-    const aim = to.clone();
-    const dist = from.distanceTo(to);
+    const target = t.mesh.position;
+    const distance = Math.hypot(target.x - from.x, target.z - from.z);
+    const dur = Math.max(stone ? 0.40 : 0.28, distance / (stone ? 17 : 26));
+    const tx = target.x + (t.vx || 0) * dur * 0.78;
+    const tz = target.z + (t.vz || 0) * dur * 0.78;
+    const wobble = stone ? 0.30 : 0.20;
+    const to = new THREE.Vector3(tx + (Math.random() - 0.5) * wobble,
+        groundHeight(tx, tz) + (t.mounted ? 1.73 : 1.18), tz + (Math.random() - 0.5) * wobble);
+    const tipLast = from.clone();
     let mesh;
     if (stone) {
         mesh = new THREE.Mesh(stoneGeo, stoneMat);
         mesh.position.copy(from);
         mesh.castShadow = true;
         scene.add(mesh);
-        arrows.push({ mesh, from, to, aim, t: 0, dur: Math.max(0.40, dist / 17), peak: 0.7 + dist * 0.07,
+        arrows.push({ mesh, from, to, tipLast, t: 0, dur, peak: 0.68 + distance * 0.045,
                       dmg: u.dmg, target: t, stone: true });
         return;
     }
@@ -852,7 +888,7 @@ function shoot(u, t) {
     mesh.quaternion.setFromUnitVectors(UP, dir);
     mesh.castShadow = true;
     scene.add(mesh);
-    arrows.push({ mesh, from, to, aim, t: 0, dur: Math.max(0.28, dist / 26), peak: 0.35 + dist * 0.035,
+    arrows.push({ mesh, from, to, tipLast, t: 0, dur, peak: 0.35 + distance * 0.035,
                   dmg: u.dmg, target: t });
 }
 
@@ -865,7 +901,7 @@ function shoot(u, t) {
 // behind it instead of an arm waving on a stationary trunk.
 const SWING_WIND = 0.34;    // phase where the weapon is furthest back
 const SWING_HIT = 0.62;     // phase where the blade is on the man
-const CONTACT_AT = 0.56;    // the blow is collected here, coming down onto him
+const CONTACT_START = 0.43, CONTACT_END = 0.74;
 const FLINCH_TIME = 0.30;   // how long a struck man rocks back from it
 
 function swingCurve(p) {
@@ -903,7 +939,7 @@ function swingPose(u, p) {
     if (wp && u.mesh.userData.wpRestPos) {
         wp.position.copy(u.mesh.userData.wpRestPos);
         // a spear runs forward through the fist; a sword's grip only rides a little
-        const run = thrust ? (-0.30 * w + 0.74 * s) : (-0.12 * w + 0.20 * s);
+        const run = thrust ? (-(u.mounted ? 0.45 : 0.64) * w + (u.pending?.thrustRun ?? 0.56) * s) : (-0.12 * w + 0.20 * s);
         if (run) wp.translateY(run);
     } else if (wp) {
         // a mounted lancer has no arm group: the lance itself is what moves
@@ -984,34 +1020,37 @@ function resetSwing(u) {
     else if (wp && u.mesh.userData.wpRestRotX !== undefined) wp.rotation.x = u.mesh.userData.wpRestRotX;
     bodyPose(u, 0, 0, 0);
     u.flinch = 0;
+    u.flinchBack = undefined;
 }
-function stillWeapon(u) {
-    resetSwing(u);
-    dropWeapon(u);
-    beginFall(u);
+function stillWeapon(u, dx = 0, dz = 0) {
+    u.swing = 0; u.pending = null;
+    beginFall(u, dx, dz);
 }
 
-// a dead man lets go: the weapon leaves the hand and lies on the sand beside him, so a fallen
-// body never leaves a spear hanging at standing hand height where its owner used to be
 const _up = new THREE.Vector3(1, 0, 0);
 function dropWeapon(u) {
     const wp = u.mesh.userData.wp;
     if (!wp || wp.userData.droppedWeapon) return;
-    const w = new THREE.Vector3();
-    wp.getWorldPosition(w);
-    const gh = groundHeight(w.x, w.z);
     scene.attach(wp);
     wp.userData.droppedWeapon = true;
-    // splayed away from the body and dead flat, so a dropped weapon never reads as another
-    // stuck arrow standing in the sand
-    const ang = Math.random() * Math.PI * 2, out = 0.55 + Math.random() * 0.5;
-    const dx = w.x + Math.cos(ang) * out, dz = w.z + Math.sin(ang) * out;
-    wp.position.set(dx, groundHeight(dx, dz) + 0.045, dz);
-    const yaw = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), Math.random() * Math.PI * 2);
-    const tilt = new THREE.Quaternion().setFromAxisAngle(_up, Math.PI / 2 + (Math.random() - 0.5) * 0.07);
-    wp.quaternion.copy(yaw).multiply(tilt);
-    droppedWeapons.push({ mesh: wp, ttl: 12 });
+    const from = wp.position.clone(), q = wp.quaternion.clone();
+    const dx = from.x + u.fallDX * 0.36, dz = from.z + u.fallDZ * 0.36;
+    const to = new THREE.Vector3(dx, groundHeight(dx, dz) + 0.07, dz);
+    const qEnd = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0), u.mesh.rotation.y + u.dieRoll);
+    qEnd.multiply(new THREE.Quaternion().setFromAxisAngle(_up, Math.PI / 2));
+    droppedWeapons.push({ mesh: wp, ttl: 12, t: 0, dur: Math.max(0.21, Math.min(0.55, Math.sqrt(Math.max(0, from.y - to.y) / 5.2))), from, to, q, qEnd });
     u.mesh.userData.wp = null;
+}
+function updateDropped(dt) {
+    for (let i = droppedWeapons.length - 1; i >= 0; i--) {
+        const d = droppedWeapons[i]; d.ttl -= dt;
+        if (d.ttl <= 0) { scene.remove(d.mesh); droppedWeapons.splice(i, 1); continue; }
+        if (d.t >= 1) continue;
+        d.t = Math.min(1, d.t + dt / d.dur);
+        d.mesh.position.lerpVectors(d.from, d.to, d.t);
+        d.mesh.position.y = THREE.MathUtils.lerp(d.from.y, d.to.y, d.t * d.t);
+        d.mesh.quaternion.slerpQuaternions(d.q, d.qEnd, d.t);
+    }
 }
 
 // A frame resolves from one snapshot. Every man who reaches contact this frame is collected
@@ -1019,15 +1058,61 @@ function dropWeapon(u) {
 // broken windups. Nothing here depends on the order the men are stepped in, and two lethal
 // blows in the same frame kill both men instead of letting whichever was processed first win.
 let strikeBatch = [];
+// Measure contact against the drawn rigs after everyone's pose is ready. Sword edges
+// use a short swept segment; a spear only checks the head, not the full shaft.
+const hitRay = new THREE.Ray(), rayDir = new THREE.Vector3(), localA = new THREE.Vector3(), localB = new THREE.Vector3();
+const hitPoint = new THREE.Vector3(), toLocal = new THREE.Matrix4();
+const torsoBox = new THREE.Box3(new THREE.Vector3(-0.25, 0.69, -0.17), new THREE.Vector3(0.25, 1.52, 0.19));
+const shieldBox = new THREE.Box3(new THREE.Vector3(-0.22, -0.25, -0.075), new THREE.Vector3(0.22, 0.28, 0.09));
+const lerpA = new THREE.Vector3(), lerpB = new THREE.Vector3();
+const riderBox = new THREE.Box3(new THREE.Vector3(-0.34, 1.13, -0.32), new THREE.Vector3(0.34, 2.15, 0.29));
+const mountBox = new THREE.Box3(new THREE.Vector3(-0.34, 0.69, -0.69), new THREE.Vector3(0.34, 1.48, 0.76));
+const projectilePoint = new THREE.Vector3(), projectileDir = new THREE.Vector3();
+const stoneRoll = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1,0,0), 2.5);
+function hitSurface(a, b, obj, box) {
+    toLocal.copy(obj.matrixWorld).invert();
+    localA.copy(a).applyMatrix4(toLocal); localB.copy(b).applyMatrix4(toLocal);
+    rayDir.subVectors(localB, localA);
+    const len = rayDir.length();
+    if (box.containsPoint(localA)) return hitPoint.copy(a);
+    if (len < 0.0001) return null;
+    hitRay.set(localA, rayDir.multiplyScalar(1 / len));
+    if (!hitRay.intersectBox(box, hitPoint) || hitPoint.distanceTo(localA) > len) return null;
+    return hitPoint.applyMatrix4(obj.matrixWorld);
+}
 function collectStrike(u) {
-    const p = u.pending;
-    if (!p || p.done || u.swing < CONTACT_AT) return;
-    p.done = true;
+    const p = u.pending, wp = u.mesh.userData.wp;
+    if (!p || p.done || !wp || u.swing < (u.style === 'thrust' ? 0.345 : CONTACT_START) || u.swing > CONTACT_END) return;
     const tg = p.t;
-    if (!tg || tg.dead) return;
-    const d = Math.hypot(u.px - tg.px, u.pz - tg.pz);
-    if (d > (u.reach || 1.6) + REACH_PAD) return;
-    strikeBatch.push({ u, tg, dmg: p.dmg });
+    if (!tg || tg.dead || !tg.mesh.visible) { p.done = true; return; }
+    const ud = u.mesh.userData, vd = tg.mesh.userData;
+    wp.updateWorldMatrix(true, false);
+    const tip = p.tip || (p.tip = new THREE.Vector3()), heel = p.heel || (p.heel = new THREE.Vector3());
+    tip.set(ud.edgeOffset || 0, ud.tip, 0).applyMatrix4(wp.matrixWorld);
+    heel.set(0, u.style === 'thrust' ? ud.tip - 0.20 : ud.tip * 0.18, 0).applyMatrix4(wp.matrixWorld);
+    const body = vd.body || tg.mesh, shield = vd.shield;
+    body.updateWorldMatrix(true, false);
+    if (shield) shield.updateWorldMatrix(true, false);
+    let pt = null, kind = 'body';
+    for (let i = p.lastTip ? 1 : 4; i <= 4 && !pt; i++) {
+        const k = i / 4;
+        lerpA.copy(p.lastHeel || heel).lerp(heel, k);
+        lerpB.copy(p.lastTip || tip).lerp(tip, k);
+        if (shield) {
+            pt = hitSurface(lerpB, lerpA, shield, shieldBox);
+            if (pt) { kind = 'shield'; break; }
+        }
+        pt = hitSurface(lerpB, lerpA, body, tg.mounted && body === tg.mesh ? mountBox : torsoBox);
+    }
+    if (!pt) {
+        (p.lastTip ||= new THREE.Vector3()).copy(tip);
+        (p.lastHeel ||= new THREE.Vector3()).copy(heel);
+        return;
+    }
+    p.done = true;
+    const dx = tg.mesh.position.x - u.mesh.position.x, dz = tg.mesh.position.z - u.mesh.position.z;
+    const inv = 1 / (Math.hypot(dx, dz) || 1);
+    strikeBatch.push({ u, tg, dmg: p.dmg, kind, point: pt.clone(), dx: dx * inv, dz: dz * inv });
 }
 
 function applyStrikes() {
@@ -1040,17 +1125,21 @@ function applyStrikes() {
     for (const s of batch) if (!pre.has(s.tg)) pre.set(s.tg, s.tg.swing);
     // all of the damage first
     for (const s of batch) {
+        if (s.u.impact && s.u.charge > 0) { s.dmg *= CHARGE_HIT; s.u.impact = false; }
         if (s.tg.winded > 0) s.dmg *= WINDED_TAKE;
+        if (s.kind === 'shield') combat.shieldTouches = (combat.shieldTouches || 0) + 1;
         s.tg.hp -= s.dmg;
-        showHit(s.tg, s.dmg);
+        showHit(s.tg, s.dmg, s.point);
         // he takes it in the body: a rock back away from the blow, a turn off the line of it, and
         // what the steel knocks off the point of impact. This is the recoil, and without it a
         // man whose hit points fell is a man whose hit points fell
         s.tg.flinch = FLINCH_TIME;
-        s.tg.flinchSide = Math.random() < 0.5 ? -1 : 1;
-        const hy = s.tg.mesh.position.y + (s.tg.mounted ? 1.55 : 1.28);
-        puff(s.tg.mesh.position.x, hy, s.tg.mesh.position.z, 2, 0.26, 0.42, 0.5, false);
-        puff(s.tg.mesh.position.x, hy, s.tg.mesh.position.z, 1, 0.13, 0.11, 0.95, true);
+        const facing = s.tg.mesh.rotation.y;
+        s.tg.flinchSide = Math.sign(s.dx * Math.cos(facing) - s.dz * Math.sin(facing)) || 1;
+        s.tg.flinchBack = -(s.dx * Math.sin(facing) + s.dz * Math.cos(facing));
+        const { x, y, z } = s.point;
+        puff(x, y, z, 2, 0.22, 0.33, 0.45, false);
+        if (s.kind === 'shield') puff(x, y, z, 1, 0.12, 0.10, 0.75, true);
         combat.damageEvents = (combat.damageEvents || 0) + 1;
         combat.melee[s.u.side]++; combat.dealt[s.u.side] += s.dmg;
         combat.byKind[s.u.kind] = (combat.byKind[s.u.kind] || 0) + 1;
@@ -1063,10 +1152,24 @@ function applyStrikes() {
             combat.log.push([+elapsed.toFixed(2), s.u.side, s.tg.side, +s.dmg.toFixed(1),
                              a ? +a.hp.toFixed(0) : null, c ? +c.hp.toFixed(0) : null, !!a.dead, !!c.dead]);
         }
-        const dd = Math.hypot(s.u.mesh.position.x - cam.tx, s.u.mesh.position.z - cam.tz);
-        if (dd < 26) snd.play('clash', snd.falloff(dd) * 0.5, 0.95 + Math.random() * 0.1);
-        if (dd < 26) field.dust.contact(s.tg.mesh.position.x, s.tg.mesh.position.y + 1.15,
-            s.tg.mesh.position.z, Math.min(0.82, 0.24 + s.dmg / 34));
+        // heard from where it happened, not from where the man who swung it is standing
+        const dd = Math.hypot(x - cam.tx, z - cam.tz);
+        if (dd < 26) {
+            const gain = snd.falloff(dd);
+            const t0 = snd.ctx.currentTime + 0.004;
+            // what the blow landed on decides the sound: a shield rings, a body does not. A man
+            // on a horse puts his weight through it, and a spear goes in with less of a crack
+            // than a sword coming down.
+            const heavy = s.u.mounted ? 1 : (s.u.style === 'chop' ? 0.45 : 0);
+            const pitch = s.u.style === 'thrust' ? 1.10 : 0.94;
+            if (s.kind === 'shield') {
+                snd.play('clash', gain * 0.46, 1.03);
+                snd.thud(t0 + 0.004, gain * 0.18, 0.74);
+            } else {
+                snd.bite(t0, 0.34 * gain, pitch, heavy);
+            }
+            field.dust.contact(x, y, z, Math.min(0.82, 0.24 + s.dmg / 34));
+        }
         if (dd < 14) field.kick(Math.min(0.05, 0.012 + s.dmg / 900) * (1 - dd / 14));
     }
     // then every death, including two men who killed each other in the same frame
@@ -1075,22 +1178,21 @@ function applyStrikes() {
         if (tg.hp > 0 || tg.dead) continue;
         tg.dead = true; combat.kills++; combat.killsByHit = (combat.killsByHit || 0) + 1;
         if (tg.swing > 0) { combat.diedMidSwing++; combat.diedSwingMax = Math.max(combat.diedSwingMax, +tg.swing.toFixed(2)); }
-        stillWeapon(tg);
+        stillWeapon(tg, s.dx, s.dz);
     }
     // shoves, summed so two blows in one frame do not depend on which was applied first
     const shove = new Map();
     for (const s of batch) {
         const tg = s.tg;
         if (tg.dead || !STAGGER) continue;
-        const dx = tg.mesh.position.x - s.u.mesh.position.x, dz = tg.mesh.position.z - s.u.mesh.position.z;
-        const dl = Math.hypot(dx, dz) || 1;
         const acc = shove.get(tg) || { x: 0, z: 0 };
-        acc.x += dx / dl; acc.z += dz / dl;
+        acc.x += s.dx; acc.z += s.dz;
         shove.set(tg, acc);
     }
     for (const [tg, v] of shove) {
         const l = Math.hypot(v.x, v.z) || 1;
-        tg.push = { x: (v.x / l) * STAGGER, z: (v.z / l) * STAGGER };
+        const magnitude = STAGGER * (tg.mounted ? 0.55 : 0.70);
+        tg.push = { x: (v.x / l) * magnitude, z: (v.z / l) * magnitude, step: true };
     }
     // broken windups last: only a man still in his windup loses the swing, and only once
     if (INTERRUPT) {
@@ -1101,7 +1203,9 @@ function applyStrikes() {
             const was = pre.get(tg);
             if (was > 0 && was < COMMIT) {
                 broken.add(tg);
-                resetSwing(tg); tg.pending = null; tg.cool = Math.max(tg.cool, 0.25);
+                const flinch = tg.flinch, back = tg.flinchBack;
+                resetSwing(tg); tg.flinch = flinch; tg.flinchBack = back;
+                tg.pending = null; tg.cool = Math.max(tg.cool, 0.25);
                 combat.interrupted = (combat.interrupted || 0) + 1;
                 combat.interruptedBy[s.u.kind] = (combat.interruptedBy[s.u.kind] || 0) + 1;
             }
@@ -1114,8 +1218,16 @@ function applyStrikes() {
 // swinging forward when he was hit used to end up pointing at the sky, which reads as a doll
 const FALL_TIP = 0.55;   // seconds from the hit to the body flat on the sand
 const FALL_SET = 0.30;   // seconds of the landing rocking to rest
-function beginFall(u) {
-    const legs = u.mesh.userData.legs, arm = u.mesh.userData.arms && u.mesh.userData.arms.R;
+function beginFall(u, dx = 0, dz = 0) {
+    const legs = u.mesh.userData.legs, arm = u.mesh.userData.arm;
+    const rot = u.mesh.rotation.y, m = Math.hypot(dx, dz);
+    u.fallDX = m > 0.02 ? dx / m : -Math.sin(rot);
+    u.fallDZ = m > 0.02 ? dz / m : -Math.cos(rot);
+    u.fallSide = u.fallDX * Math.cos(rot) - u.fallDZ * Math.sin(rot);
+    u.fallForward = u.fallDX * Math.sin(rot) + u.fallDZ * Math.cos(rot);
+    u.fallX = u.mesh.position.x; u.fallZ = u.mesh.position.z;
+    u.fallStartPitch = u.mesh.rotation.x;
+    u.fallStartRoll = u.mesh.rotation.z;
     u.fallT = 0;
     u.fall = 0;
     u.fallFrom = {
@@ -1136,19 +1248,31 @@ function layDead(u, dt) {
     if (u.fall >= 1) return;
     u.fallT = (u.fallT || 0) + dt;
     const t = u.fallT;
-    if (t >= FALL_TIP && t - dt < FALL_TIP) field.dust.fall(u.mesh.position.x, u.mesh.position.z);
+    const buckle = 0.15;
+    if (t > 0.105 && t - dt <= 0.105) dropWeapon(u);
+    if (t >= FALL_TIP && t - dt < FALL_TIP) {
+        const p = u.mesh.position, bx = p.x + u.fallDX * 0.61, bz = p.z + u.fallDZ * 0.61;
+        field.dust.fall(bx, bz);
+        const d = Math.hypot(bx - cam.tx, bz - cam.tz);
+        if (d < 24) snd.thud(snd.ctx.currentTime + 0.006, snd.falloff(d) * (u.mounted ? 0.32 : 0.20), 0.66);
+    }
     const k = Math.min(1, t / FALL_TIP);
-    let ang = -(Math.PI * 0.5) * Math.pow(k, 1.7);   // the tip accelerates: he is falling, not leaning
+    let ang = (Math.PI * 0.5) * Math.pow(Math.max(0, (k - buckle) / (1 - buckle)), 1.32);   // the tip accelerates: he is falling, not leaning
     let dip = 0;
     if (t > FALL_TIP) {
         const s = Math.min(1, (t - FALL_TIP) / FALL_SET);
-        ang = -(Math.PI * 0.5) + 0.05 * Math.sin(s * Math.PI) * (1 - 0.4 * s);  // lands, rocks, settles
+        ang = (Math.PI * 0.5) - 0.05 * Math.sin(s * Math.PI) * (1 - 0.4 * s);  // lands, rocks, settles
         dip = -0.018 * Math.sin(s * Math.PI);
     }
     u.fall = Math.min(1, t / (FALL_TIP + FALL_SET));
-    u.mesh.rotation.x = ang;
-    u.mesh.rotation.z = u.dieRoll * k;
-    const legs = u.mesh.userData.legs, arm = u.mesh.userData.arms && u.mesh.userData.arms.R;
+    const mesh = u.mesh;
+    mesh.rotation.order = 'YXZ';
+    mesh.rotation.x = u.fallStartPitch * (1 - k) + ang * u.fallForward;
+    mesh.rotation.z = u.fallStartRoll * (1 - k) - ang * u.fallSide + u.dieRoll * k * 0.35;
+    const sink = 0.16 * Math.sin(Math.PI * Math.min(1, k * 1.45));
+    mesh.position.x = u.fallX + u.fallDX * 0.27 * k;
+    mesh.position.z = u.fallZ + u.fallDZ * 0.27 * k;
+    const legs = u.mesh.userData.legs, arm = u.mesh.userData.arm;
     const f = u.fallFrom || { lx: 0, rx: 0, lz: 0, rz: 0, ax: 0, az: 0 };
     // the legs come down a beat behind the torso, so the body reads as heavy
     const g2 = Math.min(1, Math.max(0, (k - 0.15) / 0.85));
@@ -1164,7 +1288,34 @@ function layDead(u, dt) {
         arm.rotation.x = f.ax * (1 - g2) + 0.05 * g2;
         arm.rotation.z = f.az * (1 - g2) + u.dieArmZ * g2;
     }
-    u.mesh.position.y = groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.02 - 0.05 * k + dip;
+    u.mesh.position.y = groundHeight(u.mesh.position.x, u.mesh.position.z) + 0.02 + 0.14 * k - sink + dip;
+}
+
+// Positional corrections are symmetric and bounded so a crowd settles instead of exploding.
+// Feet absorb the small correction as a step; horses keep a wider envelope than men on foot.
+function separateRanks() {
+    let tightest = Infinity;
+    for (let pass = 0; pass < 3; pass++) {
+        for (let i = 0; i < units.length; i++) {
+            const a = units[i]; if (a.dead) continue;
+            for (let j = i + 1; j < units.length; j++) {
+                const b = units[j]; if (b.dead) continue;
+                const pa = a.mesh.position, pb = b.mesh.position;
+                const min = a.mounted && b.mounted ? 1.10 : a.mounted || b.mounted ? 0.89 : 0.62;
+                const dz = pb.z - pa.z, dx = pb.x - pa.x;
+                if (Math.abs(dx) >= min || Math.abs(dz) >= min) continue;
+                const d = Math.hypot(dx, dz);
+                if (d >= min) continue;
+                const step = (min - d) * 0.5;
+                const x = d > 0.001 ? dx / d * step : step, z = d > 0.001 ? dz / d * step : 0;
+                pa.x -= x; pa.z -= z; pb.x += x; pb.z += z;
+                pa.y = groundHeight(pa.x, pa.z) + 0.02;
+                pb.y = groundHeight(pb.x, pb.z) + 0.02;
+                if (pass === 2) tightest = Math.min(tightest, d);
+            }
+        }
+    }
+    combat.minPreSeparation = tightest;
 }
 
 function step(dt) {
@@ -1173,6 +1324,7 @@ function step(dt) {
     // the fallen keep falling after the battle is decided: a man left standing upright on the
     // victory screen is a defect anyone can see, and it is where a spear seems to hang in the air
     if (over) {
+        updateDropped(dt);
         for (const u of units) {
             if (!u.dead) continue;
             layDead(u, dt);
@@ -1199,6 +1351,12 @@ function step(dt) {
         if (u.push) {
             u.mesh.position.x += u.push.x * dt;
             u.mesh.position.z += u.push.z * dt;
+            const legs = u.mesh.userData.legs;
+            if (u.push.step && legs && u.flinch > 0.13) {
+                const stride = Math.sin(Math.min(1, (0.30 - u.flinch) / 0.17) * Math.PI) * 0.44;
+                legs.L.rotation.x = -0.10 - stride;
+                legs.R.rotation.x = 0.10 + stride * 0.42;
+            }
             const k = 1 - Math.min(1, dt * 7);
             u.push.x *= k; u.push.z *= k;
             if (Math.hypot(u.push.x, u.push.z) < 0.15) u.push = null;
@@ -1214,14 +1372,23 @@ function step(dt) {
         if (u.dead) { layDead(u, dt); continue; }
         const t = targetFor(u);
         if (!t) continue;
+        if (u.swing === 0 && t && !t.dead) {
+            const to = Math.atan2(t.px - u.px, t.pz - u.pz);
+            const delta = Math.atan2(Math.sin(to - u.mesh.rotation.y), Math.cos(to - u.mesh.rotation.y));
+            u.mesh.rotation.y += delta * Math.min(1, dt * 10);
+        }
         tmp.set(t.px - u.px, t.py - u.py, t.pz - u.pz);
-        const d = tmp.length();
+        const d = Math.hypot(tmp.x, tmp.z);
         tmp.y = 0; tmp.normalize();
         // an archer keeps to bowshot while he still has shafts in the quiver and his side has men
         // in the line. An empty quiver sends him in with everyone else
-        const hold = (u.bow && meleeLeft[u.side] > 0 && (u.shots || 0) < (u.quiver || QUIVER)) ? ARCH : u.reach;
+        if (u.bow && (u.shots || 0) >= (u.quiver || QUIVER)) drawBlade(u);
+        const hold = (u.bow && meleeLeft[u.side] > 0 && (u.shots || 0) < (u.quiver || QUIVER)) ? ARCH : (u.style === 'thrust' ? u.reach : u.mesh.userData.wp ? Math.min(u.reach, 0.89) : u.reach);
         if (d > hold + 0.05) {
-            const stepLen = u.speed * (u.charge > 0 ? CHARGE_SPEED : 1) * (u.winded > 0 ? 0.85 : 1) * dt;
+            const closing = d - hold;
+            const brake = hold === ARCH ? 1 : Math.max(0.25, Math.min(1, closing / 0.66));
+            const stepLen = u.speed * (u.charge > 0 ? CHARGE_SPEED : 1) * (u.winded > 0 ? 0.85 : 1) * brake * dt;
+            if (u.flinch > 0.20 && !u.mounted) tmp.multiplyScalar(0.18);
             const px = u.mesh.position.x, pz = u.mesh.position.z;
             u.mesh.position.addScaledVector(tmp, Math.min(stepLen, d - hold));
             const moved = Math.hypot(u.mesh.position.x - px, u.mesh.position.z - pz);
@@ -1249,12 +1416,21 @@ function step(dt) {
             if (Math.abs(diff) > 0.01 && !(u.swing > 0)) alignOne(u);
         } else if (u.bow && d > RANGE) {
             // holding at bowshot: the volley clock decides when this archer looses
+        } else if (u.bow && !u.mesh.userData.wp) {
+            // no blade in his hand: he does not swing a bow at a man. He keeps loosing at
+            // whatever is in front of him, which is what the shot clock above already does
         } else {
+            const legs = u.mesh.userData.legs;
+            if (legs && !(u.push?.step && u.flinch > 0.13)) {
+                if (legs.L) legs.L.rotation.x += (-0.13 - legs.L.rotation.x) * Math.min(1, dt * 15);
+                if (legs.R) legs.R.rotation.x += (0.13 - legs.R.rotation.x) * Math.min(1, dt * 15);
+            }
             u.cool -= dt;
             if (u.arrowDelay > 0) u.arrowDelay -= dt;
             if (u.cool <= 0 && !(u.arrowDelay > 0)) {
                 // an archer with a man on him has the blade out, not the bow
-                const inMelee = u.bow && d < 1.5;
+                if (u.bow && d < 1.7) drawBlade(u);
+                const inMelee = !!u.bladeOut;
                 u.cool = (inMelee ? u.mcool : (u.coolBase || 0.8)) + Math.random() * 0.25;
                 // a long weapon hits whatever its point is on. For a spear that can be the man
                 // fighting the next man along, which is what a second rank is for
@@ -1264,20 +1440,23 @@ function step(dt) {
                     for (const v of units) {
                         if (v.dead || v.side === u.side) continue;
                         const dd = u.mesh.position.distanceTo(v.mesh.position);
-                        if (dd <= u.reach + 0.45 && dd < nd) { nd = dd; near = v; }
+                        if (dd <= u.reach + 0.45 && dd > 0.90 && dd < nd) { nd = dd; near = v; }
                     }
                     if (near) victim = near;
                 }
                 if (victim !== t) combat.rankStrikes = (combat.rankStrikes || 0) + 1;
                 // turn the point onto the man who will take the blow, so what is seen is what lands
-                u.mesh.rotation.y = Math.atan2(victim.mesh.position.x - u.mesh.position.x,
-                                               victim.mesh.position.z - u.mesh.position.z);
-                alignWeapons();
+                const face = Math.atan2(victim.mesh.position.x - u.mesh.position.x, victim.mesh.position.z - u.mesh.position.z);
+                u.mesh.rotation.y = face + (u.style === 'thrust' ? 0.02 : 0.015);
+                alignOne(u);
                 // the blow lands when the weapon reaches the man, not when the swing starts
-                let base = (u.bow && d < 1.5) ? u.mdmg : u.dmg;
-                if (u.impact && u.charge > 0) { base *= CHARGE_HIT; u.impact = false; }
+                let base = u.bladeOut ? u.mdmg : u.dmg;
                 if (u.winded > 0) base *= WINDED_DEAL;
                 u.pending = { t: victim, dmg: base * (0.75 + Math.random() * 0.5), done: false };
+                if (u.style === 'thrust') {
+                    const v = victim.mesh.position, p = u.mesh.position;
+                    u.pending.thrustRun = Math.max(-0.68, Math.min(0.64, Math.hypot(v.x-p.x,v.z-p.z) - (u.mounted ? 1.90 : 1.65)));
+                }
                 u.swing = 0.0001;
                 // no two men swing on the same clock: a rank that moves as one machine is the
                 // other half of why the line reads as figures rather than men
@@ -1294,8 +1473,13 @@ function step(dt) {
             const dur = u.swingDur || (u.style === 'thrust' ? 0.40 : 0.32);
             u.swing = Math.min(1, u.swing + dt / dur);
             pose = swingPose(u, u.swing);
-            if (u.swing >= CONTACT_AT) collectStrike(u);
-            if (u.swing >= 1) { pose = null; resetSwing(u); }
+            if (u.swing >= 1) {
+                if (u.pending && !u.pending.done && u.mesh.userData.wp) {
+                    combat.bladeMisses++;
+                    combat.missesBy[u.kind] = (combat.missesBy[u.kind] || 0) + 1;
+                }
+                pose = null; resetSwing(u);
+            }
         }
         // the body turns with the blow and comes down onto the front foot; a man who has just
         // been hit rocks back off it and turns off the line of the next one
@@ -1304,65 +1488,80 @@ function step(dt) {
         if (u.flinch > 0) {
             u.flinch = Math.max(0, u.flinch - dt);
             const fk = Math.sin((1 - u.flinch / FLINCH_TIME) * Math.PI);
-            lean -= 0.26 * fk;
+            lean -= 0.25 * fk * (u.flinchBack ?? 1);
             yaw += 0.12 * fk * (u.flinchSide || 1);
         }
         bodyPose(u, yaw, lean, lunge);
     }
+    separateRanks();
+    for (const u of units) if (!u.dead) {
+        u.vx = (u.mesh.position.x - u.px) / dt;
+        u.vz = (u.mesh.position.z - u.pz) / dt;
+    }
+    for (const u of units) if (!u.dead) collectStrike(u);
     applyStrikes();
     for (let i = arrows.length - 1; i >= 0; i--) {
         const ar = arrows[i];
         ar.t += dt / ar.dur;
-        const k = Math.min(1, ar.t);
-        ar.mesh.position.lerpVectors(ar.from, ar.to, k);
-        ar.mesh.position.y += ar.peak * 4 * k * (1 - k);
-        if (ar.stone) { ar.mesh.rotation.x += dt * 11; ar.mesh.rotation.z += dt * 6; }
-        if (ar.t < 1) continue;
-        arrows.splice(i, 1);
-        if (ar.stone) {
-            // a stone does not stand in the ground: it drops and is gone
-            ar.mesh.position.y = groundHeight(ar.mesh.position.x, ar.mesh.position.z) + 0.06;
-            stuck.push({ mesh: ar.mesh, ttl: 1.6 + Math.random() });
-        } else {
-            // the shaft stays where it landed for a few seconds instead of blinking out
-            stuck.push({ mesh: ar.mesh, ttl: 5 + Math.random() * 2 });
-        }
-        // resolve it here, against the target as it is now: a man who has gone down or
-        // stepped out of the way takes nothing, and the shaft sticks in the ground
+        const k = ar.t;
+        projectilePoint.lerpVectors(ar.from, ar.to, k);
+        projectilePoint.y += ar.peak * 4 * k * (1 - k);
+        projectileDir.subVectors(ar.to, ar.from);
+        projectileDir.y += ar.peak * 4 * (1 - 2 * k);
+        projectileDir.normalize();
         const tg = ar.target;
-        let outcome = 'miss';
-        if (tg && !tg.dead) {
-            const moved = Math.hypot(tg.mesh.position.x - ar.aim.x, tg.mesh.position.z - ar.aim.z);
-            if (moved <= 1.2) {
-                // a shield only stops what it is turned toward: within ~120 degrees of facing
-                const shielded = /spearman|crusader-foot/.test(tg.kind);
-                const fx = Math.sin(tg.mesh.rotation.y), fz = Math.cos(tg.mesh.rotation.y);
-                let dx = ar.from.x - tg.mesh.position.x, dz = ar.from.z - tg.mesh.position.z;
-                const dl = Math.hypot(dx, dz) || 1; dx /= dl; dz /= dl;
-                const cos = fx * dx + fz * dz;
-                const pBlock = Math.min(0.62, (shielded ? (cos > 0.5 ? 0.34 : 0.08) : 0.08) * (ar.stone ? 1.5 : 1));
-                const roll = Math.random();
-                outcome = roll < 0.14 ? 'miss' : (roll < 0.14 + pBlock ? 'block' : 'hit');
-                if (outcome === 'block') {
-                    ar.mesh.position.x = tg.mesh.position.x + (Math.random() - 0.5) * 0.35;
-                    ar.mesh.position.z = tg.mesh.position.z + (Math.random() - 0.5) * 0.35;
-                }
+        let outcome = '', hit = null, attachTo = null;
+        if (tg && !tg.dead && k > 0.64) {
+            const shield = tg.mesh.userData.shield, body = tg.mesh.userData.body || tg.mesh;
+            if (shield) {
+                shield.updateWorldMatrix(true, false);
+                hit = hitSurface(ar.tipLast, projectilePoint, shield, shieldBox);
+                if (hit) { outcome = 'block'; attachTo = shield; }
+            }
+            if (!hit) {
+                body.updateWorldMatrix(true, false);
+                hit = hitSurface(ar.tipLast, projectilePoint, body, tg.mounted && body === tg.mesh ? riderBox : torsoBox);
+                if (hit) { outcome = 'hit'; attachTo = body; }
             }
         }
-        if (outcome === 'miss') {
-            const ang = Math.random() * Math.PI * 2, r = 0.8 + Math.random() * 1.3;
-            ar.mesh.position.x = ar.aim.x + Math.cos(ang) * r;
-            ar.mesh.position.z = ar.aim.z + Math.sin(ang) * r;
-            ar.mesh.position.y = groundHeight(ar.mesh.position.x, ar.mesh.position.z) + 0.05;
-            ar.mesh.rotateX(Math.PI * 0.5);
-            field.dust.arrow(ar.mesh.position.x, ar.mesh.position.z);
+        const floor = groundHeight(projectilePoint.x, projectilePoint.z) + (ar.stone ? 0.06 : 0.012);
+        if (!hit && projectilePoint.y <= floor) {
+            const f = THREE.MathUtils.clamp((ar.tipLast.y - floor) / Math.max(0.001, ar.tipLast.y - projectilePoint.y), 0, 1);
+            projectilePoint.lerpVectors(ar.tipLast, projectilePoint, f);
+            projectilePoint.y = groundHeight(projectilePoint.x, projectilePoint.z) + (ar.stone ? 0.06 : 0.012);
+            outcome = 'miss';
+        } else if (hit) projectilePoint.copy(hit);
+        ar.tipLast.copy(projectilePoint);
+        ar.mesh.position.copy(projectilePoint);
+        if (ar.stone) { ar.mesh.rotation.x += dt * 11; ar.mesh.rotation.z += dt * 6; }
+        else {
+            ar.mesh.quaternion.setFromUnitVectors(UP, projectileDir);
+            ar.mesh.position.addScaledVector(projectileDir, -0.40);
         }
+        if (!outcome && k < 2.1) continue;
+        arrows.splice(i, 1);
+        if (!outcome) { scene.remove(ar.mesh); continue; }
+        if (attachTo && !ar.stone) {
+            attachTo.attach(ar.mesh);
+            if (ar.mesh.children[3]) ar.mesh.children[3].visible = false;
+            stuck.push({ mesh: ar.mesh, ttl: 4.5 });
+        } else if (ar.stone && outcome !== 'miss') {
+            const start = ar.mesh.position.clone(), end = start.clone().addScaledVector(projectileDir, 0.44);
+            end.y = groundHeight(end.x, end.z) + 0.06;
+            droppedWeapons.push({ mesh: ar.mesh, ttl: 2.2, t: 0, dur: 0.35, from: start, to: end,
+                q: ar.mesh.quaternion.clone(), qEnd: ar.mesh.quaternion.clone().multiply(stoneRoll) });
+        } else {
+            stuck.push({ mesh: ar.mesh, ttl: ar.stone ? 2.2 : 5 });
+            if (ar.mesh.children[3]) ar.mesh.children[3].visible = false;
+        }
+        if (outcome === 'miss') field.dust.arrow(projectilePoint.x, projectilePoint.z);
         const dd = Math.hypot(ar.mesh.position.x - cam.tx, ar.mesh.position.z - cam.tz);
         const g = snd.falloff(dd);
         if (outcome === 'hit') {
             tg.hp -= ar.dmg;
-            showHit(tg, ar.dmg);
+            showHit(tg, ar.dmg, projectilePoint);
             tg.flinch = FLINCH_TIME * 0.8;
+            tg.flinchBack = 1;
             tg.flinchSide = Math.random() < 0.5 ? -1 : 1;
             puff(ar.mesh.position.x, ar.mesh.position.y, ar.mesh.position.z, 1, 0.18, 0.3, 0.4, false);
             combat.damageEvents = (combat.damageEvents || 0) + 1;
@@ -1372,7 +1571,7 @@ function step(dt) {
                 // goes through stillWeapon, or the weapon is left standing where he was
                 tg.dead = true; combat.kills++;
                 if (tg.swing > 0) { combat.diedMidSwing++; combat.diedSwingMax = Math.max(combat.diedSwingMax, +tg.swing.toFixed(2)); }
-                stillWeapon(tg);
+                stillWeapon(tg, ar.to.x - ar.from.x, ar.to.z - ar.from.z);
             }
             if (ARROW_DELAY) tg.arrowDelay = Math.max(tg.arrowDelay || 0, ARROW_DELAY);
             if (INTERRUPT && tg.swing > 0 && tg.swing < COMMIT) {
@@ -1391,7 +1590,7 @@ function step(dt) {
         } else if (outcome === 'block') {
             // a shaft on a shield is a hard, bright tick, not a body thud
             combat.blocks++;
-            snd.play('clash', 0.28 * g, 1.28 + Math.random() * 0.1);
+            snd.play('clash', 0.20 * g, 1.32 + Math.random() * 0.1);
         } else {
             combat.misses++;
             snd.thud(snd.ctx.currentTime + 0.005, 0.22 * g, 1.12 + Math.random() * 0.15);
@@ -1399,12 +1598,9 @@ function step(dt) {
     }
     for (let i = stuck.length - 1; i >= 0; i--) {
         stuck[i].ttl -= dt;
-        if (stuck[i].ttl <= 0) { scene.remove(stuck[i].mesh); stuck.splice(i, 1); }
+        if (stuck[i].ttl <= 0) { stuck[i].mesh.removeFromParent(); stuck.splice(i, 1); }
     }
-    for (let i = droppedWeapons.length - 1; i >= 0; i--) {
-        droppedWeapons[i].ttl -= dt;
-        if (droppedWeapons[i].ttl <= 0) { scene.remove(droppedWeapons[i].mesh); droppedWeapons.splice(i, 1); }
-    }
+    updateDropped(dt);
     const _deadAfter = units.filter(u => u.dead).length;
     if (_deadAfter > _deadBefore && (combat.damageEvents || 0) === _dmgBefore) {
         combat.killsNoHit = (combat.killsNoHit || 0) + (_deadAfter - _deadBefore);
@@ -1632,6 +1828,9 @@ frame();
 
 window.__battle = {
     ready: true,
+    blades: () => combat.blades || 0,
+    contactStats: () => ({shield:combat.shieldTouches || 0, misses:combat.bladeMisses || 0,
+        strikes:combat.melee.ayyubid + combat.melee.crusader, byKind:combat.byKind, missByKind:combat.missesBy, minPreSolve:combat.minPreSeparation}),
     fieldDust: () => field.dust.live(),
     comp: () => JSON.parse(JSON.stringify(SET.comp)),
     compose: (obj) => {
@@ -2017,6 +2216,24 @@ window.__battle = {
         return { kind: u.kind, dead: u.dead, fall: +(u.fall || 0).toFixed(2), swing: u.swing };
     },
     pause: v => { paused = v !== false; return paused; },
+    kill: (i, dx, dz) => {
+        const u = units[i];
+        if (!u || u.dead) return null;
+        u.hp = 0; u.dead = true;
+        stillWeapon(u, dx || 0, dz || 0);
+        return { kind: u.kind, x: +u.mesh.position.x.toFixed(2), z: +u.mesh.position.z.toFixed(2) };
+    },
+    watch: (x, z, dist, yaw, pitch, ty) => {
+        paused = true; cam.freeze = true;
+        cam.tx = x; cam.tz = z; cam.ty = ty === undefined ? 1.1 : ty;
+        cam.dist = dist || 6; cam.yaw = yaw || 0.6; cam.pitch = pitch === undefined ? 0.16 : pitch;
+        placeCamera(1);
+        return { x, z, dist: cam.dist };
+    },
+    where: (i) => {
+        const u = units[i]; if (!u) return null;
+        return { kind: u.kind, dead: !!u.dead, x: +u.mesh.position.x.toFixed(2), z: +u.mesh.position.z.toFixed(2), fall: +(u.fall || 0).toFixed(2) };
+    },
     head: m => { setHeadMode(m); build(); return m; },
     face: (i, d = 2.0, turn = 0, pitch = 0.10, hy = 1.60) => {
         const u = units[i]; if (!u) return null;

@@ -1,7 +1,7 @@
 // Own-art unit models: figures built from parametric geometry in code.
 // Proportions follow a real human (~1.8 m) and a real horse (~2.4 m long, 1.6 m at the withers).
-import * as THREE from './three.module.js?v=b10dec-q';
-import { sword, saif, kiteShield, roundShield, nasalHelm, greatHelm, kettleHat, spangenHelm, turban, linkPalette } from './soldiers.js?v=b10dec-q';
+import * as THREE from './three.module.js?v=b10dec-r';
+import { sword, saif, kiteShield, roundShield, nasalHelm, greatHelm, kettleHat, spangenHelm, turban, linkPalette } from './soldiers.js?v=b10dec-r';
 export { sword, saif, kiteShield, roundShield };
 
 // ---------------------------------------------------------------- materials
@@ -1008,7 +1008,29 @@ function rig(g, weapon, hand, style, arm = null) {
     g.userData.wpRestPos = p.position.clone();
     g.userData.style = style;
     g.userData.tip = weapon.userData.tip || 0.75;
+    g.userData.edgeOffset = weapon.userData.edgeOffset || 0;
     g.userData.butt = weapon.userData.butt || -0.15;
+}
+
+// An archer or a slinger caught at arm's length does not stand there with a bow: he lets it go
+// and draws a short blade. The blade goes on the same pivot the spearmen use, so it is measured
+// against the other man's body exactly like every other weapon on the field.
+export function blade(g) {
+    if (g.userData.wp) return null;
+    const b = g.userData.body;
+    const arm = b && b.userData.arms ? b.userData.arms.R : null;
+    const p = new THREE.Group();
+    p.position.set(HAND_R[0], HAND_R[1], HAND_R[2]);
+    const w = sword(0.52);
+    p.add(w);
+    if (arm) { arm.add(p); g.userData.arm = arm; } else g.add(p);
+    g.userData.wp = p;
+    g.userData.wpRestPos = p.position.clone();
+    g.userData.style = 'chop';
+    g.userData.tip = w.userData.tip || 0.5;
+    g.userData.edgeOffset = w.userData.edgeOffset || 0;
+    g.userData.butt = w.userData.butt || -0.1;
+    return p;
 }
 
 export function buildUnit(kind, v = 0, variant = null) {
@@ -1052,7 +1074,7 @@ export function buildUnit(kind, v = 0, variant = null) {
         rig(g, spear(2.0), HAND_R, 'thrust', b.userData.arms.R);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
-        const sh = makeShield(LOOK); sh.position.set(-0.3, 1.06, 0.24); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh);
+        const sh = makeShield(LOOK); sh.position.set(-0.3, 1.06, 0.24); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh); g.userData.shield = sh;
     }
     if (kind === 'crusader-foot') {
         const b = body({
@@ -1061,14 +1083,14 @@ export function buildUnit(kind, v = 0, variant = null) {
         });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sh = makeShield(LOOK); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86 * LOOK.sh); g.add(sh);
+        const sh = makeShield(LOOK); sh.position.set(-0.31, 1.18, 0.16); sh.rotation.y = 0.22; sh.scale.setScalar(0.86 * LOOK.sh); g.add(sh); g.userData.shield = sh;
         rig(g, sword(0.80), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'ayyubid-swordsman') {
         const b = body({ side: 'ayyubid', coat: LOOK.coat, tunic: LOOK.tunic, wrap: LOOK.wrap, cloak: LOOK.cloak || null, helm: LOOK.helm || null, tone: v % 4, grey: v % 5 === 1, seed: v + 7 });
         g.userData.legs = b.userData.legs;
         g.add(b);
-        const sh = makeShield(LOOK); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh);
+        const sh = makeShield(LOOK); sh.position.set(-0.3, 1.16, 0.22); sh.rotation.y = 0.35; sh.scale.setScalar(LOOK.sh); g.add(sh); g.userData.shield = sh;
         rig(g, saif(0.78), HAND_R, 'chop', b.userData.arms.R);
     }
     if (kind === 'crusader-spearman') {
@@ -1081,7 +1103,7 @@ export function buildUnit(kind, v = 0, variant = null) {
         rig(g, spear(2.0), HAND_R, 'thrust', b.userData.arms.R);
         b.userData.arms.R.rotation.x = -0.88;
         g.userData.armRest = -0.88;
-        const sh = makeShield(LOOK); sh.position.set(-0.31, 1.08, 0.18); sh.rotation.y = 0.22; sh.scale.setScalar(0.8 * LOOK.sh); g.add(sh);
+        const sh = makeShield(LOOK); sh.position.set(-0.31, 1.08, 0.18); sh.rotation.y = 0.22; sh.scale.setScalar(0.8 * LOOK.sh); g.add(sh); g.userData.shield = sh;
     }
     if (kind === 'ayyubid-archer' || kind === 'crusader-archer') {
         const crus = kind === 'crusader-archer';
@@ -1092,7 +1114,7 @@ export function buildUnit(kind, v = 0, variant = null) {
         g.add(b);
         // bow held out in front, arm raised: the archer reads as an archer before he looses
         const bw = bow(); bw.position.set(0.02, 1.42, 0.42); bw.rotation.set(0, Math.PI / 2, 0.12);
-        bw.scale.setScalar(1.05); g.add(bw);
+        bw.scale.setScalar(1.05); g.add(bw); g.userData.bow = bw;
         const quiver = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.06, 0.52, 8), M.leather);
         quiver.position.set(-0.16, 1.32, -0.24); quiver.rotation.set(0.28, 0, 0.32); quiver.castShadow = true;
         g.add(quiver);
@@ -1121,7 +1143,7 @@ export function buildUnit(kind, v = 0, variant = null) {
         const h = horse({ cloth: M.linenDark }); g.userData.hlegs = h.userData.hlegs; g.add(h);
         const b = body({ side: 'ayyubid', coat: M.linen, tunic: M.linenDark, seated: true, tone: v % 4, seed: v + 4 });
         b.position.set(0, 0.62, 0.02); g.add(b);
-        const bw = bow(); bw.position.set(0.2, 1.86, 0.52); bw.rotation.set(0.1, 1.35, 0); g.add(bw);
+        const bw = bow(); bw.position.set(0.2, 1.86, 0.52); bw.rotation.set(0.1, 1.35, 0); g.add(bw); g.userData.bow = bw;
         // quiver at the hip
         g.add(part(G.cyl, M.leather, { scl: [0.07, 0.42, 0.07], pos: [-0.34, 1.55, -0.22], rot: [0.5, 0, 0.4] }));
     }
@@ -1131,7 +1153,7 @@ export function buildUnit(kind, v = 0, variant = null) {
         b.position.set(0, 0.62, 0.02); g.add(b);
         // the lance is gripped in the rider's forward hand, which sits at the reins in his lap
         rig(g, spear(2.45, 0.85), [0.2, 1.67, 0.39], 'thrust');
-        const sh = kiteShield({ base: '#9c2b23', charge: 'cross', chargeColor: '#efe9dd' }); sh.position.set(-0.37, 1.5, 0.3); sh.rotation.y = 0.28; sh.scale.setScalar(0.86); g.add(sh);
+        const sh = kiteShield({ base: '#9c2b23', charge: 'cross', chargeColor: '#efe9dd' }); sh.position.set(-0.37, 1.5, 0.3); sh.rotation.y = 0.28; sh.scale.setScalar(0.86); g.add(sh); g.userData.shield = sh;
     }
     // the man's own body group, kept where the app can find it: a blow turns his shoulders and
     // hips and brings his weight onto the front foot, and that has to happen inside the unit so
