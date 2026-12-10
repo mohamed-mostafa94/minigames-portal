@@ -1497,6 +1497,25 @@ def page_article(s):
     return s[start:end].strip()
 
 
+GLOBE_SVG = ('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" '
+             'stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/>'
+             '<path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>')
+
+
+def lang_menu(hdr):
+    """The language pills took 92px of a 390 bar and pushed the wordmark into the menu
+    button, so the bar read "BOX GAM". They are a globe button with a menu behind it
+    now: same three destinations, one control, and the wordmark keeps its width."""
+    m = re.search(r'<span class="b2-lgs">(.*?)</span>', hdr, re.S)
+    if not m:
+        return hdr
+    links = m.group(1).replace('>\u0639<', '>\u0639\u0631\u0628\u064a<')
+    btn = ('<button class="b2-lgb" id="langBtn" type="button" aria-label="Language" '
+           'aria-expanded="false" aria-controls="langMenu">%s</button>' % GLOBE_SVG)
+    menu = '<div class="b2-lmenu" id="langMenu" hidden>%s</div>' % links
+    return hdr[:m.start()] + btn + menu + hdr[m.end():]
+
+
 def build_game(lang, g):
     path = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}[lang] % g["slug"]
     s = read_src(path)
@@ -1562,6 +1581,7 @@ def build_game(lang, g):
     # used to sit after the search box, and the pills were pushed to the far edge by an auto margin
     # meant for a bar with no menu in front of them, which is why the pills vanished at 390.
     _hdr = _hdr.replace('<header class="b2-hd">', '<header class="b2-hd">' + MNUBTN, 1)
+    _hdr = lang_menu(_hdr)
     if THM_HTML:
         _hdr = _hdr.replace("</header>", THM_HTML.replace('data-l="en"', 'data-l="%s"' % lang) + "</header>", 1)
     out.append(_hdr)
@@ -1570,11 +1590,27 @@ def build_game(lang, g):
                '.b2-art h2{font-size:15px;line-height:1.3;margin:18px 0 6px;color:var(--txt)}'
                '.b2-art p{margin:0 0 10px}.b2-art ul,.b2-art ol{margin:0 0 10px;padding-inline-start:20px}'
                '@media(min-width:760px){.b2-art{padding:0 24px}}</style>')
-    out.append('<style>.b2-hd .b2-lgs{margin-inline-start:0}.b2-hd .mnu-btn{flex:0 0 auto}'
-               '@media (max-width:430px){.b2-hd{gap:6px;padding:0 8px}.b2-hd .b2-lgs{display:flex}'
-               '.b2-hd .mnu-btn{width:30px;min-width:30px;padding:0}'
-               '.b2-hd .b2-bm{font-size:11px;letter-spacing:.02em}'
-               '.b2-hd .b2-lg{min-width:26px;padding:0 4px;font-size:10.5px}}</style>')
+    out.append('<style>.b2-hd{position:relative;gap:8px}'
+               '.b2-hd .mnu-btn{flex:0 0 auto;width:30px;min-width:30px;padding:0}'
+               '.b2-hd .b2-bm{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}'
+               '.b2-lgb{flex:0 0 auto;width:30px;height:30px;display:grid;place-items:center;'
+               'background:none;border:1px solid var(--line);border-radius:4px;color:var(--mut);cursor:pointer;padding:0}'
+               '.b2-lgb:hover,.b2-lgb[aria-expanded="true"]{color:var(--txt);border-color:var(--acc)}'
+               '.b2-lmenu{position:absolute;top:46px;inset-inline-start:8px;z-index:40;min-width:132px;'
+               'background:var(--card);border:1px solid var(--line);border-radius:10px;padding:5px;'
+               'display:flex;flex-direction:column;gap:2px;box-shadow:0 10px 26px rgba(0,0,0,.22)}'
+               '.b2-lmenu[hidden]{display:none}'
+               '.b2-lmenu a{padding:7px 12px;border-radius:7px;font-size:13px;color:var(--txt);text-decoration:none}'
+               '.b2-lmenu a:hover{background:var(--sf)}.b2-lmenu a.on{background:var(--sf);font-weight:700}'
+               '@media (max-width:430px){.b2-hd{gap:6px;padding:0 8px}'
+               '.b2-hd .b2-bm{font-size:12px;letter-spacing:.04em}}</style>')
+    out.append('<script>(function(){var b=document.getElementById("langBtn"),m=document.getElementById("langMenu");'
+               'if(!b||!m)return;b.addEventListener("click",function(e){e.stopPropagation();'
+               'var o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false")});'
+               'document.addEventListener("click",function(){if(!m.hidden){m.hidden=true;'
+               'b.setAttribute("aria-expanded","false")}});'
+               'document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden){'
+               'm.hidden=true;b.setAttribute("aria-expanded","false")}})})();</script>')
     # the card is sized from the shape the frame actually paints, which is the embed's ratio
     # --garp (width/height). It was --gposr, the poster's ratio, so on a page whose poster was
     # captured in another shape the card held the frame to that shape and the aspect-ratio rule
