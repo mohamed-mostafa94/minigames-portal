@@ -128,6 +128,15 @@
     return s;
   }
   function pickLang() {
+    /* The page hosting the game knows which language the visitor is reading and passes it as
+       ?lang=, so the Arabic page opens an Arabic game. It outranks the saved choice and the
+       browser's own language. */
+    var q = (location.search.match(/[?&]lang=([A-Za-z-]{2,5})/) || [])[1];
+    if (q) {
+      q = q.toLowerCase().slice(0, 2);
+      if (q === 'id') q = 'in';
+      if (SUPPORTED.indexOf(q) >= 0) return q;
+    }
     var want = (S.lang || '').toLowerCase();
     if (want && SUPPORTED.indexOf(want) >= 0) return want;
     var g = GPX.lang();
