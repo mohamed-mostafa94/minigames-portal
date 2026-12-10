@@ -520,9 +520,21 @@ def _card_href(g, lang):
     return LANG_PREFIX[lang] + path if path else "%s/game/%s/" % (LANG_PREFIX[lang], g["slug"])
 
 
+# A game that also has a /from-box-games/ page is one game with one image: the same file the
+# featured row uses, so a grid tile, a rail tile and the featured card never disagree.
+CARD_ART = {"arrowmiz": "arrowmiz-480.v3.webp", "alnaji": "alnaji-480.v3.webp"}
+
+
 def _card_body(g, lang, eager=False):
     lng = " long" if len(g["name"][lang]) > 26 else ""
     art = "" if g["slug"] not in TAG_OF else " bx"
+    if g["slug"] in CARD_ART:
+        nm = esc(g["name"][lang])
+        img = ('<img src="/assets/icons/%s" alt="%s" width="480" height="480" loading="%s" '
+               'decoding="async">' % (CARD_ART[g["slug"]], nm, "eager" if eager else "lazy"))
+        return ('<a class="b2-c" href="%s"><span class="b2-art%s">%s</span>'
+                '<span class="b2-nm%s">%s</span></a>'
+                % (_card_href(g, lang), art, img, lng, nm))
     if not ((ROOT / "assets" / "icons" / ("%s-240.v2.webp" % g["slug"])).exists()
             and (ROOT / "assets" / "icons" / ("%s-120.v2.webp" % g["slug"])).exists()):
         # no reviewed cover yet: a frame from inside the game stands in, which is the rule
