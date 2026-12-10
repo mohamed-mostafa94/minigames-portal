@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://play.gamepix.com" crossorigin><link rel="dns-prefetch" href="https://play.gamepix.com"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="5ca39d72adfc">
-<meta name="deploy-commit" content="2ce266aac098">
+<meta name="build" content="56a2f212ca83">
+<meta name="deploy-commit" content="25179e66804b">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Space Cord</title>
 <meta name="description" content="Space Cord is a free arcade game that runs in your browser on phone and desktop. No download and no install.">
@@ -525,6 +525,7 @@ f.addEventListener("click",function(e){if(window.innerWidth>430)return;if(f.clas
 f.addEventListener("submit",function(e){if(window.innerWidth<=430&&!(i&&i.value.trim()))e.preventDefault();});
 if(i){i.addEventListener("keydown",function(e){if(e.key==="Escape")close();});i.addEventListener("blur",function(){if(!i.value.trim())close();});}
 })();</script>
+<style data-fx="playhint">.stage-bar .play-hint{display:none;margin:0;padding:0 2px;font-size:12.5px;line-height:1.35;color:var(--dim,#9aa3b2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:58vw}body.playing .stage-bar .play-hint{display:inline-block}</style><script data-fx="playhint">(function(){var b=document.querySelector(".stage-bar");var f=document.getElementById("gameFrame");if(!b||!f)return;var s=f.getAttribute("data-src")||"";if(s.indexOf("/play-ext/")<0)return;if(b.querySelector(".play-hint"))return;var el=document.createElement("span");el.className="play-hint";el.setAttribute("role","note");el.textContent="Tap OK, PLAY NOW in the game";b.appendChild(el);var t=0;new MutationObserver(function(){if(document.body.classList.contains("playing")&&!t){t=setTimeout(function(){el.remove()},9000)}}).observe(document.body,{attributes:true,attributeFilter:["class"]});})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Space Cord", "url": "https://boxgames.online/game/space-cord/", "description": "Play Space Cord online for free, no download. Space Cord is a free arcade game that runs in your browser on phone and desktop. No download and no install.", "inLanguage": "en", "genre": "Arcade", "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Any", "playMode": "SinglePlayer", "isFamilyFriendly": true, "image": ["https://boxgames.online/assets/shots/space-cord-1-v1.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "Box Games", "url": "https://boxgames.online/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Box Games", "item": "https://boxgames.online/"}, {"@type": "ListItem", "position": 2, "name": "Arcade", "item": "https://boxgames.online/category/arcade/"}, {"@type": "ListItem", "position": 3, "name": "Space Cord"}]}]}</script>
 
 
@@ -587,5 +588,5 @@ if(i){i.addEventListener("keydown",function(e){if(e.key==="Escape")close();});i.
 
 
 
-<style data-fx="playhint">.stage-bar .play-hint{display:none;margin:0;padding:0 2px;font-size:12.5px;line-height:1.35;color:var(--dim,#9aa3b2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:58vw}body.playing .stage-bar .play-hint{display:inline-block}</style><script data-fx="playhint">(function(){var b=document.querySelector(".stage-bar");var f=document.getElementById("gameFrame");if(!b||!f)return;var s=f.getAttribute("data-src")||"";if(s.indexOf("/play-ext/")<0)return;if(b.querySelector(".play-hint"))return;var el=document.createElement("span");el.className="play-hint";el.setAttribute("role","note");el.textContent="Tap OK, PLAY NOW in the game";b.appendChild(el);var t=0;new MutationObserver(function(){if(document.body.classList.contains("playing")&&!t){t=setTimeout(function(){el.remove()},9000)}}).observe(document.body,{attributes:true,attributeFilter:["class"]});})();</script></body>
+</body>
 </html>
