@@ -1540,7 +1540,8 @@ def build_game(lang, g):
     if THM_HTML:
         _hdr = _hdr.replace("</header>", THM_HTML.replace('data-l="en"', 'data-l="%s"' % lang) + "</header>", 1)
     out.append(_hdr)
-    out.append('<style>.b2-hd .b2-lgs{margin-inline-start:0}.b2-hd .mnu-btn{flex:0 0 auto}</style>')
+    out.append('<style>.b2-hd .b2-lgs{margin-inline-start:0}.b2-hd .mnu-btn{flex:0 0 auto}'
+               '@media (max-width:430px){.b2-hd .b2-lgs{display:flex}.b2-hd .b2-lg{min-width:28px;padding:0 5px;font-size:10.5px}}</style>')
     # the card is sized from the shape the frame actually paints, which is the embed's ratio
     # --garp (width/height). It was --gposr, the poster's ratio, so on a page whose poster was
     # captured in another shape the card held the frame to that shape and the aspect-ratio rule
