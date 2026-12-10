@@ -174,6 +174,8 @@ STEPS = [
     "fix_stagebar.py",
     "fix_acc2.py",
     "fix_bnav.py",
+    # A pack page describes its own game: 155 of them carried the donor's WW2 copy.
+    "fix_pack_descriptions.py",
     "check_theme.py",
     # Two top-level bindings of the same name in one page stop that page's script
     # parsing at all. That is what broke the play wrapper at 21:10 today: the theme
