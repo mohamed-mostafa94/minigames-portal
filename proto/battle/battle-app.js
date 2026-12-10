@@ -1,11 +1,11 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-e';
-import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-e';
-import { citadelScene } from './citadel.js?v=b10dec-e';
-import { createSound } from './sound.js?v=b10dec-e';
+import * as THREE from './three.module.js?v=b10dec-f';
+import { buildGround, skyDome, sun, M, buildUnit, groundHeight, bow, setHeadMode, disposeUnit } from './units.js?v=b10dec-f';
+import { citadelScene } from './citadel.js?v=b10dec-f';
+import { createSound } from './sound.js?v=b10dec-f';
 
-const BUILD = 'b10dec-e';
+const BUILD = 'b10dec-f';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -178,7 +178,7 @@ function listFor(side) {
 let unitSeq = 0;
 function spawn(kind, side, x, z, variant) {
     const seq = unitSeq++;
-    const vv = variant === undefined ? seq % 3 : variant;
+    const vv = variant === undefined ? seq % 6 : variant;
     const stone = kind.includes('sling');
     const mesh = buildUnit(kind, seq, vv);
     const mounted = kind.includes('mounted') || kind.includes('horsearcher');
@@ -1369,7 +1369,7 @@ window.__battle = {
         cam.yaw = yaw === undefined ? 1.2 : yaw; cam.pitch = pitch === undefined ? 0.22 : pitch;
         placeCamera(1); return [x, z];
     },
-    unitsInfo: () => units.map(u => ({ k: u.kind, role: u.role, reach: u.reach, cool: +u.coolBase.toFixed(2), dmg: +u.dmg.toFixed(0), hp: u.maxHp, ranged: !!u.bow, side: u.side })),
+    unitsInfo: () => units.map(u => ({ k: u.kind, role: u.role, reach: u.reach, cool: +u.coolBase.toFixed(2), dmg: +u.dmg.toFixed(0), hp: u.maxHp, ranged: !!u.bow, side: u.side, v: u.variant })),
     solo: (i, keep) => {
         for (let j = 0; j < units.length; j++) units[j].mesh.visible = !!(j === i || (keep !== undefined && j === keep));
         return units[i] ? units[i].kind : null;
