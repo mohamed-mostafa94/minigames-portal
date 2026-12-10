@@ -1318,6 +1318,11 @@
  "run-gun-robots": {
   "src": "5ab3c410905689f8ef82adcc75a1da7b4b11a4b8"
  },
+ "russian-car-drift-3d": {
+  "120": 1,
+  "240": 1,
+  "src": "d6fd31c9fc3e701db0a4b04449f304794d2b69c9"
+ },
  "safety-sheriff-labrador": {
   "120": 2,
   "240": 2,

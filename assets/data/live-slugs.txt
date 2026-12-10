@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-10T14:45:05Z UTC | 370 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-10T14:50:08Z UTC | 371 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -266,6 +266,7 @@ ropeway-master
 rotative-pipes-puzzle
 rule-out-the-dangerous-circle
 run-gun-robots
+russian-car-drift-3d
 safety-sheriff-labrador
 saguaro
 sand-truck

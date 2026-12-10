@@ -41,6 +41,24 @@ def poster_px(slug):
 #   --gar / --garr / --garp  aspect ratio for the frame
 #   --gpos / --gposr         poster crop ratio
 SPECS = {
+    "russian-car-drift-3d": dict(
+        title="Russian Car Drift 3D",
+        alt="russian car drift 3d",
+        category=("Racing", "سباقات", "Course"),
+        embed="https://play.gamepix.com/russian-car-drift-3d/embed?sid=99N79",
+        w=480, h=854,
+        poster=(480, 854),
+        fig=("Russian Car Drift 3D: a red car with white stripes drifting inside a beige diamond painted on a dark purple-grey lot, ringed by white low-poly cars and small blocks, seen from above",
+             "Russian Car Drift 3D: سيارة حمراء بخطوط بيضاء تنزلق داخل معيّن بيج مرسوم على أرضية رمادية بنفسجية داكنة، ويحيط بها عدد من السيارات البيضاء منخفضة التفاصيل ومكعبات صغيرة، بمنظر من الأعلى",
+             "Russian Car Drift 3D : une voiture rouge à bandes blanches en dérapage dans un losange beige peint sur un parking gris-violet sombre, entourée de voitures blanches en low poly et de petits blocs, vue de dessus"),
+        genre_en="Racing",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – mobile and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – mobile et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Finger or mouse", "إصبع أو فأرة", "Doigt ou souris"),
+        control2=("Tap either side of the car to drift that way", "المس على أي جانب من السيارة لتنزلق في ذلك الاتجاه", "Touchez de chaque côté de la voiture pour déraper dans cette direction"),
+        h1={"en": 'Russian Car Drift 3D: drifting round a square car park for cash', "ar": 'Russian Car Drift 3D: الانزلاق حول ساحة سيارات مربّعة من أجل المال', "fr": "Russian Car Drift 3D : déraper dans un parking carré pour de l'argent"},
+    ),
     "head-ball-hyper-casual-game": dict(
         title="Head Ball Hyper Casual Game",
         alt="head ball hyper casual game",
