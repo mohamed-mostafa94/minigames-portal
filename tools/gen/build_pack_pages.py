@@ -29,8 +29,14 @@ CAT_LABEL_FR = {"action": "Action", "arcade": "Arcade", "puzzle": "Puzzle", "spo
 
 
 def rows():
-    """Every pack row we hold, keyed by slug, from tools/gen/pack_rows.json."""
-    return json.loads((ROOT / "tools" / "gen" / "pack_rows.json").read_text(encoding="utf-8"))
+    """Every pack row we hold, keyed by slug, from tools/gen/pack_rows.json.
+
+    Slugs in tools/gen/removed_slugs.json are excluded: those games were taken down
+    because nobody ever saw them run, and a rebuild must not bring them back.
+    """
+    allrows = json.loads((ROOT / "tools" / "gen" / "pack_rows.json").read_text(encoding="utf-8"))
+    gone = set(json.loads((ROOT / "tools" / "gen" / "removed_slugs.json").read_text(encoding="utf-8")))
+    return {k: v for k, v in allrows.items() if k not in gone}
 
 
 def strip(html, pattern):

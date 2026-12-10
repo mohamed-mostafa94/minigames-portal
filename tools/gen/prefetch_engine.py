@@ -56,6 +56,9 @@ def main():
     counts = {}
     for f in html_files():
         p = pathlib.Path(f)
+        if not p.exists():
+            # a page we deleted on purpose is still in the index until the deletion is staged
+            continue
         s = p.read_text(encoding="utf-8")
         selfhosted = bool(re.search(r'class="stage[^"]*stage-self', s))
         if BLOCK.search(s):
