@@ -1,12 +1,12 @@
 // Two armies on one field: Saladin's line against the Crusader line.
 // Mobile first: one finger drags the camera round, two fingers pinch the distance.
-import * as THREE from './three.module.js?v=b10dec-t';
-import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b10dec-t';
-import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-t';
-import { citadelScene } from './citadel.js?v=b10dec-t';
-import { createSound } from './sound.js?v=b10dec-t';
+import * as THREE from './three.module.js?v=b10dec-u';
+import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b10dec-u';
+import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b10dec-u';
+import { citadelScene } from './citadel.js?v=b10dec-u';
+import { createSound } from './sound.js?v=b10dec-u';
 
-const BUILD = 'b10dec-t';
+const BUILD = 'b10dec-u';
 window.__BUILD = BUILD;
 // a page and a script from different builds is how a phone ends up calling a function that
 // its cached sound module does not have; say it plainly rather than failing on some line
@@ -262,7 +262,14 @@ const QUIVER = 6;
 // One rule, not two: taking the Crusader side is a hard fight he can win, and swapping back to the
 // Ayyubids does not make him weaker than he was a moment ago.
 let LEAD_EDGE = 0.75;
-const dmgFor = side => SET.dmgMul[side] * (side === SET.playerSide ? LEAD_EDGE : 1);
+// The handicap belongs to the chair, not to the game. Commanding the Ayyubid line means
+// commanding the stronger army, so his men give up a quarter of their weight and the fight is a
+// fight; commanding the Crusaders means the swap card has promised him that the outcome is his
+// to change, and a promise the numbers do not keep is worse than no promise. So from that chair
+// his men hit at full weight and the smaller line has to be handled properly to win.
+const EDGE_BY_CHAIR = { ayyubid: 0.75, crusader: 1.00 };
+const dmgFor = side => SET.dmgMul[side]
+    * (side === SET.playerSide ? (EDGE_BY_CHAIR[SET.playerSide] ?? LEAD_EDGE) : 1);
 const SET = { speed: 'normal', gap: 8, heroBow: true, leaderBow: false, extra: 1, dmgMul: { ayyubid: 1, crusader: 1 },
     // Hattin: Saladin's army was the larger, mounted and supplied, against a Crusader army on foot,
     // in the open, short of water. The Ayyubid line therefore fields one more spearman than the
@@ -1851,7 +1858,11 @@ window.__battle = {
     set: (speed, gap) => { if (speed) SET.speed = speed; if (gap) SET.gap = gap; build(); return { ...SET }; },
     roles: (heroBow, leaderBow) => { SET.heroBow = heroBow; SET.leaderBow = leaderBow; build(); return { ...SET }; },
     dmgMul: (a, c) => { SET.dmgMul = { ayyubid: a, crusader: c }; build(); return { ...SET }; },
-    edge: (v) => { if (v !== undefined) { LEAD_EDGE = v; build(); } return LEAD_EDGE; },
+    edge: (v) => {
+        if (typeof v === 'number') { LEAD_EDGE = v; EDGE_BY_CHAIR.ayyubid = v; EDGE_BY_CHAIR.crusader = v; build(); }
+        else if (v) { Object.assign(EDGE_BY_CHAIR, v); build(); }
+        return { ...EDGE_BY_CHAIR };
+    },
     charge: () => releaseCharge(),
     chargeState: () => ({ used: chargeUsed, at: combat.chargeAt || null, enemyAtPress: combat.chargeEnemy,
         window: CHARGE_WINDOW, engaged: combat.chargeEngaged || 0, charging: units.filter(u => u.charge > 0).length,

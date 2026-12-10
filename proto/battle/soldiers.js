@@ -2,7 +2,7 @@
 // as boxes. Every builder here keeps the origin convention the rest of the game relies on: a
 // weapon's origin is the point where the fist closes on it, a shield's origin is its centre,
 // and a helm is added to a head group whose origin is the base of the skull.
-import * as THREE from './three.module.js?v=b10dec-t';
+import * as THREE from './three.module.js?v=b10dec-u';
 
 // ---------------------------------------------------------------- palette
 // Its own materials, so this file stands alone and can be dropped into units.js without
