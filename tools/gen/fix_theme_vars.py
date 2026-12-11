@@ -20,12 +20,20 @@ start = src.index(":root{--bg1:")
 end = src.index("html,body{background:var(--bg)}")
 BLOCK = src[start:end].strip()
 
+OWNED = [l.strip() for l in (ROOT / "tools/gen/owned-slugs.txt").read_text().split() if l.strip()]
+
 changed = []
 for p in sorted(ROOT.rglob("*.html")):
     if any(x in p.parts for x in SKIP):
         continue
     s = p.read_text(encoding="utf-8", errors="ignore")
-    if "--bg:" in s or "</head>" not in s:
+    if "</head>" not in s or 'data-fx="themevars"' in s:
+        continue
+    # A page that already defines its own colours keeps them; it only gets the block when it
+    # is one of the owner's own games, where the older palette is what reads as "a different
+    # template". Placed last in head so it wins over the older :root.
+    owned = p.parent.name in OWNED and p.parts[-3] == "game" or (len(p.parts) >= 4 and p.parts[-3] == "game" and p.parts[-2] in OWNED)
+    if "--bg:" in s and not owned:
         continue
     p.write_text(s.replace("</head>", '<style data-fx="themevars">%s</style></head>' % BLOCK, 1),
                  encoding="utf-8")
