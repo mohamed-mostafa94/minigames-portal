@@ -19,9 +19,17 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAT = re.compile(r'/assets/icons/([a-z0-9._-]+?)-(\d{3})\.v(\d+)\.(webp|png)')
 DEFAULT = ["computer-games/index.html", "ar/computer-games/index.html", "fr/computer-games/index.html"]
 
+# The newest version on disk wins: a new number is a redrawn tile, and the old number is
+# the older picture. /games/ is not the reference - it can itself be behind (it still
+# carries parkourcraft v2 and flip-trickster v11).
 want = {}
-for m in PAT.finditer((ROOT / "games/index.html").read_text(encoding="utf-8")):
-    want.setdefault((m.group(1), m.group(2)), (m.group(3), m.group(4)))
+for f in (ROOT / "assets" / "icons").iterdir():
+    m = re.match(r'(.+?)-(\d{3})\.v(\d+)\.(webp|png)$', f.name)
+    if not m:
+        continue
+    key, v = (m.group(1), m.group(2)), int(m.group(3))
+    if key not in want or v > int(want[key][0]):
+        want[key] = (str(v), m.group(4))
 
 pages = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("index.html")
          if not any(x in p.parts for x in (".git", "tmpcopy", "node_modules", "dist", "tools"))] \
