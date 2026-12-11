@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-11T11:11:42Z UTC | 464 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-11T11:31:22Z UTC | 465 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -324,6 +324,7 @@ rigth-time
 rings-rotate
 rocket-balance
 rogue-survivors
+roll-rush-ice-cream-tycoon
 roll-this-ball
 rolling-ball-runner
 rolling-donut
