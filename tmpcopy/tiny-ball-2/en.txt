@@ -1,0 +1,44 @@
+==TITLE
+Tiny Ball 2 - Play Tiny Ball 2 Free Online
+==DESC
+Pull the ball back, let go, and use the blocks to reach the star. Yellow blocks bounce you, cracked ones break, blinking ones need timing, and eighty levels across eight worlds are built on that one idea.
+==LEDE
+One ball, one pull, and a star that is never where a straight shot would put it.
+==ALT
+Tiny Ball 2
+==ARTICLE
+<h2 class="sec">What Tiny Ball 2 is</h2>
+<p>A physics puzzle with one ball and one star. The publisher puts the goal in its first line: pull back and shoot the tiny ball to reach the star. Everything else in the game is something standing between the two.</p>
+<p>There is no walking and no jumping. You get a shot, you take it, and you watch what the world does to it. The puzzle is deciding the angle and the power before you let go, because once the ball leaves there is nothing to steer.</p>
+<h2 class="sec">How a shot works</h2>
+<p>Drag back from the ball and release. The distance you pull is the power and the direction you pull against is the angle, which is the same scheme a slingshot game uses. On a keyboard, the arrows or WASD aim and set the power and Space fires. R retries the level, and P or Escape pauses.</p>
+<p>On a phone the publisher allows a drag anywhere on the screen, not only on the ball. That matters more than it sounds: a ball the size of a pea in the middle of a landscape is a small target for a thumb, and letting the drag start anywhere makes the shot possible without covering the level with your hand.</p>
+<h2 class="sec">The blocks, and what each one does</h2>
+<p>The publisher lists the pieces and their behaviour plainly, which is the honest way to describe a puzzle: yellow blocks bounce the ball, cracked blocks break when it hits them, blinking blocks have to be timed, switches open gates, and boosters carry the ball further.</p>
+<p>Those five things make very different puzzles. A bouncer is a gift, because it turns one shot into two or three. A cracked block is a decision, because you can only use it once. A blinking block is a rhythm, and it is the one piece where the correct angle can still fail because you were a moment early. A switch is a door you open from a distance, and a booster is a promise that the level continues past the point where your shot would otherwise stop.</p>
+<h2 class="sec">Eight worlds and eighty levels</h2>
+<p>The game is eighty levels in eight worlds, ten to a world. Each level is scored on how few shots you needed: the publisher's rule is that using few shots earns up to 3 stars, and stars unlock the trophies.</p>
+<p>The world select screen names them all: Sky Gardens, Emerald Canopy, Rose Sanctuary, Frost Citadel, Amber Canyon, Amethyst Depths, Golden Ruins and Midnight Keep. Only Sky Gardens is open when you start, and the other seven carry a padlock. Each world shows its star count out of 30, which is ten levels times three stars, so the count is a straight measure of how cleanly you cleared that world.</p>
+<p>In the frame we captured the ball is already part-way along a green path in Sky Gardens, with the level timer at four seconds, one coin collected, and the first-shot badge still on screen. The scene behind it is a bright sky with floating islands and waterfalls, which is a friendlier look than most physics puzzlers go for and makes a failed shot easier to take.</p>
+<h2 class="sec">Where the difficulty sits</h2>
+<p>Not in speed, and not in a clock you have to beat. The timer counts up rather than down, and the only score that decides your stars is shots used. That means the game rewards thinking and punishes hurrying, which is the right way round for a puzzle.</p>
+<p>The difficulty comes from the geometry. A shot that reaches the star on the fourth bounce is not a shot you can eyeball; you have to read the room, decide which bouncer to use, and accept that the cracked block you need is a one-time surface. Later worlds add more of those pieces at once, and the level stops being a single trick and becomes a route.</p>
+<h2 class="sec">Reading a level before you shoot</h2>
+<p>The habit that pays off in this game is spending the first five seconds doing nothing. Look at where the star sits, then work backwards: which surface can put the ball there, and can the ball reach that surface from the launch point. A route of three bounces is easier to plan from the star than from the ball, because the last bounce is the one that has to be right.</p>
+<p>The cracked blocks are the part people get wrong. They look like ordinary surfaces and they behave like ordinary surfaces exactly once, so a route that needs the same broken block twice is not a route. The blinking blocks are the other trap: the angle can be perfect and the shot still misses because the block was not there when the ball arrived, which is a timing problem and not an aiming problem, and the fix is to wait half a beat rather than to pull harder.</p>
+<h2 class="sec">The screen, and what it tells you</h2>
+<p>Along the top of the level there is the level badge, a timer that counts up, a coin counter and a retry button, with pause at the corner. The timer is information rather than pressure: nothing in the publisher's description scores you on time. The coin counter fills as you collect coins on the way, and the publisher does not say in its description what the coins are spent on, so treat them as a collectible rather than a currency you can plan around.</p>
+<p>Retry is one key, R, and it is the most used key in the game. There is no penalty for restarting a level, which is the right design for a puzzle where a wrong first shot makes the rest of the level pointless.</p>
+<h2 class="sec">What the publisher does not say</h2>
+<p>It does not describe a level editor, a daily challenge, a leaderboard or a second player. It does not put a number on the trophies, and it does not say what opens the seven locked worlds beyond the star counts shown on each one. What it does describe is complete and specific: eighty levels, eight worlds, five kinds of block, and a star rating that rewards the fewest shots. If the game has more than that, the publisher has not claimed it here, and this page will not claim it either.</p>
+<h2 class="sec">What it costs</h2>
+<p>Free in the browser, with no download and no account. The page loads the game from GameMonetize and the game carries its own advertising.</p>
+<h2 class="sec">Who it is for</h2>
+<p>If you liked the sort of physics puzzler where one good shot is the whole level, this is that, with eighty of them. If you want something that moves fast or has a story, the publisher describes neither: the game is a ball, a star, and the blocks in between.</p>
+==FAQ
+<details><summary>How do you play Tiny Ball 2?</summary><p>Drag back from the ball and release to shoot it toward the star. The pull sets the angle and the power. Arrow keys or WASD aim and set power on a keyboard, Space fires, and on a phone you can drag anywhere on the screen.</p></details>
+<details><summary>How many levels are there?</summary><p>Eighty, in eight worlds of ten levels each. The publisher says eighty levels in eight worlds, and the world select screen shows each world's stars out of 30, which is ten levels times three.</p></details>
+<details><summary>What do the different blocks do?</summary><p>Yellow blocks bounce the ball, cracked blocks break when hit, blinking blocks have to be timed, switches open gates, and boosters carry the ball further.</p></details>
+<details><summary>How do you get three stars?</summary><p>By using few shots. The publisher's rule is that a level solved in fewer shots earns up to 3 stars, and the stars unlock the trophies.</p></details>
+<details><summary>Is there a time limit?</summary><p>The timer counts up and is not what scores you. Stars come from the number of shots used.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. You can start the drag anywhere on the screen and release to shoot, so your thumb does not have to sit on the ball. The game is landscape: in portrait the phone asks you to rotate the screen before it starts.</p></details>

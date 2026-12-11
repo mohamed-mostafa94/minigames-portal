@@ -1,0 +1,42 @@
+==TITLE
+Tiny Ball 2 - Jouez à Tiny Ball 2 en ligne gratuitement
+==DESC
+Tirez la balle en arrière, lâchez, et servez-vous des blocs pour atteindre l'étoile. Les blocs jaunes font rebondir, les fissurés se cassent, ceux qui clignotent demandent du timing, et quatre-vingts niveaux dans huit mondes reposent sur cette seule idée.
+==LEDE
+Une balle, un tir, et une étoile qui n'est jamais là où un tir droit la mettrait.
+==ALT
+Tiny Ball 2
+==ARTICLE
+<h2 class="sec">Ce qu'est Tiny Ball 2</h2>
+<p>Un puzzle de physique avec une balle et une étoile. L'éditeur donne le but dès sa première phrase : tirez la petite balle en arrière et lâchez pour atteindre l'étoile. Tout le reste du jeu est ce qui se dresse entre les deux.</p>
+<p>Il n'y a ni marche ni saut. Vous avez un tir, vous le prenez, et vous regardez ce que le décor en fait. Le puzzle consiste à décider de l'angle et de la puissance avant de lâcher, parce qu'une fois la balle partie, il n'y a plus rien à diriger.</p>
+<h2 class="sec">Comment fonctionne un tir</h2>
+<p>Tirez en arrière depuis la balle et lâchez. La distance tirée donne la puissance, et la direction opposée donne l'angle, exactement comme dans un jeu de fronde. Au clavier, les flèches ou WASD visent et règlent la puissance, Espace tire. R recommence le niveau, P ou Échap met en pause.</p>
+<p>Sur téléphone, l'éditeur autorise le glissement n'importe où sur l'écran, pas seulement sur la balle. Cela compte plus qu'il n'y paraît : une balle de la taille d'un petit pois au milieu d'un paysage est une cible minuscule pour un pouce, et pouvoir commencer le geste ailleurs rend le tir possible sans cacher le niveau avec la main.</p>
+<h2 class="sec">Les blocs, et ce que fait chacun</h2>
+<p>L'éditeur énumère les pièces et leur comportement sans détour, ce qui est la façon honnête de décrire un puzzle : les blocs jaunes font rebondir la balle, les blocs fissurés se cassent à l'impact, les blocs clignotants doivent être pris au bon moment, les interrupteurs ouvrent des portes, et les propulseurs emmènent la balle plus loin.</p>
+<p>Ces cinq pièces font des puzzles très différents. Un rebond est un cadeau, parce qu'il transforme un tir en deux ou trois. Un bloc fissuré est une décision, parce qu'on ne l'utilise qu'une fois. Un bloc clignotant est un rythme, et c'est la seule pièce où un angle juste peut encore échouer parce qu'on est arrivé un instant trop tôt. Un interrupteur est une porte ouverte à distance, et un propulseur est la promesse que le niveau continue après le point où le tir se serait arrêté.</p>
+<h2 class="sec">Huit mondes et quatre-vingts niveaux</h2>
+<p>Le jeu compte quatre-vingts niveaux répartis en huit mondes, dix par monde. Chaque niveau est noté au nombre de tirs : la règle de l'éditeur est qu'un faible nombre de tirs rapporte jusqu'à 3 étoiles, et les étoiles débloquent les trophées.</p>
+<p>L'écran de sélection nomme les mondes : Sky Gardens, Emerald Canopy, Rose Sanctuary, Frost Citadel, Amber Canyon, Amethyst Depths, Golden Ruins et Midnight Keep. Seul Sky Gardens est ouvert au départ, les sept autres portent un cadenas. Chaque monde affiche son total d'étoiles sur 30, soit dix niveaux fois trois étoiles, ce qui fait de ce nombre une mesure directe de la propreté de votre passage.</p>
+<p>Sur l'image prise en jeu, la balle est au milieu d'un chemin vert dans Sky Gardens, le chronomètre indique quatre secondes, une pièce est ramassée, et le décor derrière est un ciel clair avec des îles flottantes et des cascades. C'est plus aimable que la moyenne des puzzles de physique, et cela rend un tir raté plus facile à digérer.</p>
+<h2 class="sec">Où se situe la difficulté</h2>
+<p>Ni dans la vitesse, ni dans une horloge à battre. Le chronomètre compte vers l'avant, et la seule chose qui décide de vos étoiles est le nombre de tirs. Le jeu récompense donc la réflexion et punit la précipitation, ce qui est le bon ordre pour un puzzle.</p>
+<p>La difficulté vient de la géométrie. Un tir qui atteint l'étoile au quatrième rebond ne s'estime pas à l'œil : il faut lire la salle, choisir le bon rebond, et accepter que le bloc fissuré dont vous avez besoin soit une surface à usage unique. Les mondes suivants posent plusieurs de ces pièces à la fois, et le niveau cesse d'être une astuce pour devenir un itinéraire.</p>
+<h2 class="sec">Lire un niveau avant de tirer</h2>
+<p>L'habitude qui paie ici est de passer les cinq premières secondes à ne rien faire. Regardez où se trouve l'étoile, puis remontez le raisonnement : quelle surface peut y amener la balle, et la balle peut-elle atteindre cette surface depuis le point de lancement. Un trajet de trois rebonds se planifie plus facilement depuis l'étoile que depuis la balle, parce que le dernier rebond est celui qui doit être juste.</p>
+<p>Les blocs fissurés sont ce que les gens ratent. Ils ressemblent à des surfaces ordinaires et se comportent comme telles exactement une fois, donc un trajet qui a besoin deux fois du même bloc cassé n'est pas un trajet. Les blocs clignotants sont l'autre piège : l'angle peut être parfait et le tir échouer parce que le bloc n'était pas là à l'arrivée de la balle. C'est un problème de timing, pas de visée, et la solution est d'attendre un demi-temps plutôt que de tirer plus fort.</p>
+<h2 class="sec">L'écran, et ce qu'il dit</h2>
+<p>En haut du niveau se trouvent le badge du niveau, un chronomètre qui compte vers l'avant, un compteur de pièces et un bouton de recommencement, avec la pause dans le coin. Le chronomètre est une information et non une pression : rien dans la description de l'éditeur ne vous note au temps. Le compteur se remplit quand vous ramassez des pièces, et l'éditeur ne dit pas à quoi elles servent, alors prenez-les comme un objet à collectionner et non comme une monnaie sur laquelle compter.</p>
+<p>Le recommencement tient à une touche, R, et c'est la touche la plus utilisée du jeu. Redémarrer un niveau ne coûte rien, ce qui est le bon choix pour un puzzle où un premier tir raté suffit à rendre le reste inutile.</p>
+<h2 class="sec">Ce que ça coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement ni compte. La page charge le jeu depuis GameMonetize et le jeu contient sa propre publicité.</p>
+<h2 class="sec">Pour qui</h2>
+<p>Si vous aimez les puzzles de physique où un bon tir fait tout le niveau, c'est celui-là, avec quatre-vingts niveaux. Si vous cherchez du rythme ou une histoire, l'éditeur ne décrit ni l'un ni l'autre : le jeu est une balle, une étoile, et les blocs entre les deux.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Tiny Ball 2 ?</summary><p>Tirez la balle en arrière et lâchez pour l'envoyer vers l'étoile. Le geste fixe l'angle et la puissance. Au clavier, les flèches ou WASD visent et règlent la puissance, Espace tire, et sur téléphone on peut glisser n'importe où sur l'écran.</p></details>
+<details><summary>Combien y a-t-il de niveaux ?</summary><p>Quatre-vingts, dans huit mondes de dix niveaux. L'écran de sélection affiche les étoiles de chaque monde sur 30, soit dix niveaux fois trois.</p></details>
+<details><summary>Que font les différents blocs ?</summary><p>Les jaunes font rebondir la balle, les fissurés se cassent à l'impact, les clignotants doivent être pris au bon moment, les interrupteurs ouvrent des portes et les propulseurs emmènent la balle plus loin.</p></details>
+<details><summary>Comment obtenir trois étoiles ?</summary><p>En utilisant peu de tirs. La règle de l'éditeur est qu'un niveau résolu en moins de tirs rapporte jusqu'à 3 étoiles, et les étoiles débloquent les trophées.</p></details>
+<details><summary>Y a-t-il une limite de temps ?</summary><p>Le chronomètre compte vers l'avant et ne vous note pas. Les étoiles viennent du nombre de tirs utilisés.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le glissement peut commencer n'importe où sur l'écran, donc le pouce n'a pas besoin de rester sur la balle. Le jeu est en paysage : en portrait, le téléphone demande de tourner l'écran avant de commencer.</p></details>

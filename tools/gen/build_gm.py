@@ -2265,6 +2265,27 @@ SPECS = {
             "ar": "Grim Spell: مش هتضغط زرار للهجوم، بس للنجاة",
             "fr": "Grim Spell : on n'appuie jamais pour attaquer, seulement pour survivre"},
     ),
+    "tiny-ball-2": dict(
+        title="Tiny Ball 2",
+        alt="tiny ball 2",
+        category=("Puzzle", "ألغاز", "Puzzle"),
+        embed="https://html5.gamemonetize.co/si3kn783venspzqwrmfg4blxv0gvv0on/",
+        crumb_href="../../category/puzzle/",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Tiny Ball 2 level 1: a smiling yellow ball on a small platform at the left under an arrow, a corridor of green blocks running right with a yellow star standing inside it, a tall column of green blocks on the right, LEVEL 01 and IN 1 SHOT in the top left, a timer reading 00:04 in the top centre, a coin counter with restart and pause buttons across the top, waterfalls and floating stone islands on both sides, and a banner along the bottom reading DRAG BACK · RELEASE TO SHOOT",
+             "Tiny Ball 2 المستوى الأول: كرة صفراء مبتسمة على منصّة صغيرة على الشمال تحت سهم، وممر من مكعبات خضراء يمتد لليمين وفي وسطه نجمة صفراء، وعمود طويل من المكعبات الخضراء على اليمين، وفي أعلى اليسار LEVEL 01 وعبارة IN 1 SHOT، وفي أعلى الوسط مؤقّت يقرأ 00:04، وعدّاد عملات وزرّا إعادة وتوقّف في الأعلى، وشلالات وجزر حجرية طائرة على الجانبين، وشريط في الأسفل يقرأ DRAG BACK · RELEASE TO SHOOT",
+             "Tiny Ball 2 niveau 1 : une balle jaune souriante sur une petite plateforme à gauche sous une flèche, un couloir de blocs verts vers la droite avec une étoile jaune au milieu, une haute colonne de blocs verts à droite, LEVEL 01 et IN 1 SHOT en haut à gauche, un chronomètre affichant 00:04 en haut au centre, un compteur de pièces avec les boutons recommencer et pause en haut, des cascades et des îles de pierre flottantes sur les côtés, et une bannière en bas indiquant DRAG BACK · RELEASE TO SHOOT"),
+        genre_en="Puzzle",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – phone and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – téléphone et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Drag back from the ball and release to shoot; the pull sets the angle and the power", "اسحب من الكورة للخلف وأفلت للضرب، والسحبة هي اللي تحدد الزاوية والقوة", "Glissez la balle vers l'arrière et relâchez pour tirer ; le geste fixe l'angle et la puissance"),
+        control2=("You can start the drag anywhere on the screen, so your thumb does not have to sit on the ball", "تقدر تبدأ السحب من أي مكان على الشاشة، فمش لازم صباعك يبقى على الكورة", "On peut commencer le glissement n'importe où sur l'écran, le pouce n'a pas besoin d'être sur la balle"),
+        h1={"en": "Tiny Ball 2: one pull, one star, and eighty levels built on that",
+            "ar": "Tiny Ball 2: سحبة واحدة ونجمة واحدة وتمانين مستوى مبنيين على الفكرة دي",
+            "fr": "Tiny Ball 2 : un tir, une étoile, et quatre-vingts niveaux bâtis là-dessus"},
+    ),
 
 }
 

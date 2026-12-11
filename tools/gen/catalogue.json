@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 186,
+  "puzzle": 187,
   "shooting": 20,
   "two-player": 11,
   "sports": 25,
@@ -9,7 +9,7 @@
   "action": 25,
   "racing": 16,
   "strategy": 10,
-  "all": 471
+  "all": 472
  },
  "games": [
   {
@@ -8720,6 +8720,24 @@
     "en": "Grim Spell",
     "ar": "Grim Spell",
     "fr": "Grim Spell"
+   }
+  },
+  {
+   "slug": "tiny-ball-2",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Tiny Ball 2: one pull, one star, and eighty levels built on that",
+    "ar": "Tiny Ball 2: سحبة واحدة ونجمة واحدة وتمانين مستوى مبنيين على الفكرة دي",
+    "fr": "Tiny Ball 2 : un tir, une étoile, et quatre-vingts niveaux bâtis là-dessus"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Tiny Ball 2",
+    "ar": "Tiny Ball 2",
+    "fr": "Tiny Ball 2"
    }
   }
  ]
