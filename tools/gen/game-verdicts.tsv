@@ -131,3 +131,4 @@ parking-solution	pass	parent queue 10 Dec	Writer file 203: portrait parking puzz
 super-bike-racing	pass	parent queue 10 Dec	Writer file 204: portrait bike racer, load about four seconds, arrows or swipe to steer.
 cycle-extreme	pass	parent queue 10 Dec	Writer file 205: landscape bike racer, load eighteen to twenty-eight seconds, arrow keys accelerate, crash freezes the frame with a restart that works and a home button that did not.
 fish-rain	pass	parent 10 Dec 17:43	Play-checked 12:49: plays. In-game shop icons bounce back to the title screen; that is a quality note, not a blocker.
+table-tennis-rivals	pass	play-check 11 Dec 23:22	desktop 1280x720: preroll ad ~40s then a live rally at 0-0, first to 7, HUD and crowd rendering. 390x844 touch viewport: swipe up through the ball won a point (score went 0-0 to 1-0), so touch works. Landscape frame.

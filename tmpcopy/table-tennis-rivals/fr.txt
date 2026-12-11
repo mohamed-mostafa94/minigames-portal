@@ -1,0 +1,39 @@
+==TITLE
+Table Tennis Rivals - Jouez au tennis de table en ligne gratuitement
+==DESC
+Un jeu de tennis de table où l'on fait glisser la raquette dans le ballon pour frapper, en choisissant son angle. La plupart des matchs se jouent en 7 points, et le dernier de chaque soirée en trois manches.
+==LEDE
+Trois soirées, quinze rivaux, et une raquette qui ne fait que ce que votre main décide.
+==ALT
+Table Tennis Rivals
+==ARTICLE
+<h2 class="sec">Ce qu'est Table Tennis Rivals</h2>
+<p>Un jeu de tennis de table vu depuis derrière sa propre raquette. L'éditeur résume le principe en une phrase : faites glisser votre main dans le ballon pour frapper. On n'appuie pas sur un bouton en regardant le coup partir. On amène la raquette dans la trajectoire du ballon et on la traverse, et c'est l'angle de ce geste qui décide où le ballon part.</p>
+<p>La plupart des matchs se jouent en une manche à 7 points. L'éditeur dit bien la plupart, et ce mot compte : le dernier match de chaque soirée est plus long, en trois manches gagnantes contre un adversaire nommé.</p>
+<h2 class="sec">Frapper le ballon</h2>
+<p>Sur ordinateur, la raquette suit la souris et l'on monte à travers le ballon pour frapper. Espace ou W sert, P met en pause. Sur téléphone, on fait glisser pour que la raquette suive le doigt, puis on balaie vers le haut dans le ballon pour servir et pour frapper.</p>
+<p>C'est tout le schéma de commandes, et c'est ce qui donne au jeu une sensation de tennis de table plutôt que de casse-briques. Pas de viseur, pas de jauge de puissance, pas de bouton d'effet. La direction vient du geste que vous faites.</p>
+<h2 class="sec">Trois soirées, quinze rivaux</h2>
+<p>Le jeu est découpé en trois soirées, chacune dans sa salle : Club Night, puis Depot Open, puis Railway Cup. Quinze rivaux sont répartis sur les trois, et l'éditeur affirme que chacun joue à sa manière. Sa liste est précise : un adversaire doux et amical, un qui envoie des balles hautes et lentes, un qui coupe bas avec du rétro, un qui frappe tard, un gaucher aux angles serrés, et une paire de jumeaux.</p>
+<p>Cette liste vaut la peine d'être lue avant de jouer, parce qu'elle annonce le type d'ajustement attendu. Une balle haute et lente vous laisse du temps et un rebond généreux. Une coupe basse à rétro ne vous laisse ni l'un ni l'autre, et une raquette traversée du même geste que le point précédent finit dans le filet.</p>
+<h2 class="sec">La fin de chaque soirée</h2>
+<p>Jo Hall attend à la fin de chaque soirée, et ce match se joue en trois manches gagnantes, pas en une manche à 7. Gagnez les trois soirées et le mot de l'éditeur pour la suite est champion.</p>
+<p>Sur l'image prise en jeu, la salle derrière la table est remplie de spectateurs cartoon à plat qui tiennent des pancartes, et les pancartes portent les noms des rivaux : Ollie, Zora, Hedda. Le tableau de score à gauche de la table affiche 0-0 et la banderole au-dessus indique premier à 7. La salle est claire et animée, et elle fait le travail d'un public dans un vrai match de club : donner à chaque point l'impression qu'il compte.</p>
+<h2 class="sec">Les étoiles, les conseils et un match de plus par jour</h2>
+<p>Chaque match est noté sur la manière dont il est gagné. La règle de l'éditeur est que gagner avec un écart plus large rapporte jusqu'à 3 étoiles : un 7-0 vaut plus qu'un 7-6. Après un point perdu, un court conseil indique ce qui n'a pas marché. C'est peu de chose, mais c'est la différence entre un jeu qui punit et un jeu qui apprend : on sait ce qui a raté pendant que le point est encore frais.</p>
+<p>À partir de votre deuxième jour, Zora passe au club pour un match supplémentaire chaque jour. L'éditeur ne dit pas à quoi sert ce match, alors prenez-le comme un bonus et non comme une obligation.</p>
+<p>La progression est sauvegardée dans le navigateur. Il n'y a pas de compte à créer ni de connexion, et l'éditeur ne décrit aucun moyen de déplacer cette sauvegarde d'un appareil à l'autre : elle reste dans le navigateur où vous avez joué.</p>
+<h2 class="sec">Sur téléphone</h2>
+<p>Le jeu est prévu pour le tactile autant que pour la souris. L'éditeur donne une ligne de commandes distincte pour le téléphone, ce qui indique que la version tactile a été construite plutôt que laissée à une émulation de souris : faites glisser la raquette en place, puis balayez vers le haut dans le ballon. Le cadre est en paysage, donc un téléphone tenu droit demandera à être tourné pour que la table tienne correctement.</p>
+<h2 class="sec">Ce que ça coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement, sans compte et sans paiement. La page charge le jeu depuis GameMonetize, et le jeu contient sa propre publicité. Il n'y a rien à installer et rien à souscrire.</p>
+<h2 class="sec">Pour qui</h2>
+<p>Si vous cherchez un tennis de table qui demande une main plutôt qu'un bouton, c'est celui-là, et un match prend deux minutes. Si vous cherchez une carrière profonde avec des entraînements et du matériel, l'éditeur ne décrit rien de tel ici : trois soirées, quinze rivaux, des étoiles par match, et un champion à la fin.</p>
+==FAQ
+<details><summary>Comment joue-t-on à Table Tennis Rivals ?</summary><p>Amenez la raquette dans la trajectoire du ballon et montez à travers pour frapper. L'angle du geste décide de la direction. Sur ordinateur la raquette suit la souris et Espace ou W sert ; sur téléphone on fait glisser la raquette puis on balaie vers le haut dans le ballon.</p></details>
+<details><summary>Combien de points faut-il pour gagner un match ?</summary><p>La plupart des matchs se jouent en une manche à 7 points. L'éditeur dit la plupart et non tous, parce que le dernier match de chaque soirée se joue en trois manches contre Jo Hall.</p></details>
+<details><summary>Combien y a-t-il de rivaux ?</summary><p>Quinze, répartis sur trois soirées. L'éditeur décrit des styles plutôt que des noms : doux et amical, balles hautes et lentes, coupes basses à rétro, frappes tardives, un gaucher aux angles serrés, et une paire de jumeaux.</p></details>
+<details><summary>Quelles sont les trois soirées ?</summary><p>Club Night, puis Depot Open, puis Railway Cup, chacune dans sa salle. Gagner les trois fait de vous le champion.</p></details>
+<details><summary>À quoi servent les étoiles ?</summary><p>Elles notent la manière de gagner. Un écart plus large rapporte jusqu'à 3 étoiles, donc une victoire nette vaut plus qu'une victoire serrée.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. Le jeu a ses propres commandes tactiles : faites glisser la raquette en place, puis balayez vers le haut dans le ballon pour servir et frapper. Le cadre est en paysage, tournez le téléphone.</p></details>
+<details><summary>La progression est-elle sauvegardée ?</summary><p>Oui, dans le navigateur. Il n'y a pas de compte, et l'éditeur ne décrit aucun moyen de transférer la sauvegarde sur un autre appareil.</p></details>

@@ -2222,6 +2222,28 @@ SPECS = {
         control=("Drag the green guide to move the thief's arm", "اسحب الخط الأخضر لتحرّك ذراع اللصّ", "Faites glisser le guide vert pour déplacer le bras du voleur"),
         control2=("The line is the route, so keep it clear of the guards and the sensors", "الخط هو المسار، فاجعله بعيداً عن الحرّاس والحسّاسات", "La ligne est le trajet : gardez-la à l'écart des gardes et des détecteurs"),
     ),
+    "table-tennis-rivals": dict(
+        title="Table Tennis Rivals",
+        alt="table tennis rivals",
+        category=("Sports", "رياضة", "Sport"),
+        embed="https://html5.gamemonetize.co/l9dcpax6kjhn1qirnucqrbsarau40zru/",
+        crumb_href="../../category/sports/",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Table Tennis Rivals: a blue table with a red surround seen from behind the near bat, a rally in progress, flat cartoon spectators packed behind the table and a scoreboard at the left reading 0-0",
+             "Table Tennis Rivals: طاولة زرقاء بإطار أحمر من خلف المضرب القريب، والكرة في وسط التبادل، وجمهور كرتوني مسطّح خلف الطاولة، ولوحة نتيجة على اليسار تقرأ 0-0",
+             "Table Tennis Rivals : une table bleue entourée de rouge vue depuis la raquette du premier plan, un échange en cours, des spectateurs cartoon à plat derrière la table et un tableau de score à gauche affichant 0-0"),
+        genre_en="Sports",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – phone and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – téléphone et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Mouse to aim the bat, Space or W to serve, P to pause", "الفأرة لتوجيه المضرب، وSpace أو W للإرسال، وP للإيقاف", "Souris pour viser, Espace ou W pour servir, P pour la pause"),
+        control2=("On a phone: drag the bat into place, then swipe up through the ball", "على الهاتف: اسحب المضرب إلى مكانه ثم اسحب للأعلى عبر الكرة", "Sur téléphone : faites glisser la raquette, puis balayez vers le haut dans le ballon"),
+        h1={"en": "Table Tennis Rivals: fifteen rivals, three nights, first to seven",
+            "ar": "خمسة عشر منافسًا وثلاث ليالٍ وأول من يصل إلى سبع نقاط في Table Tennis Rivals",
+            "fr": "Table Tennis Rivals : quinze rivaux, trois soirées, premier à sept points"},
+    ),
+
 }
 
 def lang_of(lang):

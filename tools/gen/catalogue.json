@@ -4,12 +4,12 @@
   "puzzle": 186,
   "shooting": 20,
   "two-player": 11,
-  "sports": 24,
+  "sports": 25,
   "arcade": 180,
   "action": 24,
   "racing": 16,
   "strategy": 10,
-  "all": 469
+  "all": 470
  },
  "games": [
   {
@@ -8684,6 +8684,24 @@
     "en": "Jawahir 2026",
     "ar": "لعبة جواهر 2026",
     "fr": "Jawahir 2026"
+   }
+  },
+  {
+   "slug": "table-tennis-rivals",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Table Tennis Rivals: fifteen rivals, three nights, first to seven",
+    "ar": "خمسة عشر منافسًا وثلاث ليالٍ وأول من يصل إلى سبع نقاط في Table Tennis Rivals",
+    "fr": "Table Tennis Rivals : quinze rivaux, trois soirées, premier à sept points"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Table Tennis Rivals",
+    "ar": "Table Tennis Rivals",
+    "fr": "Table Tennis Rivals"
    }
   }
  ]
