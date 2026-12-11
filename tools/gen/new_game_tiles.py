@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Write the two tile files a listing card points at, from the provider's own icon.
+
+Every card on the site references /assets/icons/<slug>-120.v11.webp (120w) and
+/assets/icons/<slug>-240.v11.png (240w). A game whose page was generated but whose
+tiles were never written shows a broken image in every grid, so this fills the gap
+from the provider icon for the same game id that the page embeds.
+
+Idempotent: a slug whose two files already exist is skipped.
+    python3 tools/gen/new_game_tiles.py grim-spell table-tennis-rivals
+"""
+import io, pathlib, re, sys, urllib.request
+from PIL import Image
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools" / "gen"))
+from build_gm import SPECS  # noqa: E402
+
+ICONS = ROOT / "assets" / "icons"
+VER = "v11"
+QUALITY = 82
+
+
+def gid(slug):
+    m = re.search(r"gamemonetize\.co/([a-z0-9]+)/", SPECS[slug]["embed"])
+    if not m:
+        raise SystemExit("no gamemonetize id for %s" % slug)
+    return m.group(1)
+
+
+def main(slugs):
+    for slug in slugs:
+        small = ICONS / ("%s-120.%s.webp" % (slug, VER))
+        big = ICONS / ("%s-240.%s.png" % (slug, VER))
+        if small.exists() and big.exists():
+            print("%-22s tiles already present" % slug)
+            continue
+        url = "https://img.gamemonetize.com/%s/512x512.jpg" % gid(slug)
+        raw = urllib.request.urlopen(url, timeout=30).read()
+        im = Image.open(io.BytesIO(raw)).convert("RGB")
+        if im.width != im.height:
+            side = min(im.size)
+            im = im.crop(((im.width - side) // 2, (im.height - side) // 2,
+                          (im.width + side) // 2, (im.height + side) // 2))
+        im.resize((240, 240), Image.LANCZOS).save(big, optimize=True)
+        im.resize((120, 120), Image.LANCZOS).save(small, "WEBP", quality=QUALITY, method=6)
+        print("%-22s %s %d bytes | %s %d bytes" % (slug, big.name, big.stat().st_size,
+                                                  small.name, small.stat().st_size))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

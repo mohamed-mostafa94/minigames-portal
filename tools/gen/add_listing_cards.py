@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Put every game that has a page into every listing that should show it.
+
+add_games.py did this for the old icard shape and stopped matching when the grids moved
+to b2-c, so two published games (table-tennis-rivals, grim-spell) had a live page, a
+sitemap entry and no card anywhere: reachable from search engines only.
+
+The full set is the English listing grid (games/index.html), which is the page whose job
+is to hold every game. This script adds any game that grid carries to the other listings
+and to the three search indexes, and adds a named slug everywhere. A page that already
+links the slug is left alone, so a rerun changes nothing.
+
+    python3 tools/gen/add_listing_cards.py               # sync every listing to the grid
+    python3 tools/gen/add_listing_cards.py grim-spell    # one named slug everywhere
+"""
+import json, pathlib, re, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools" / "gen"))
+from build_gm import SPECS  # noqa: E402
+
+LANGS = {"": "en", "ar": "ar", "fr": "fr"}
+CATS = {"Action": "action", "Sports": "sports", "Puzzle": "puzzle", "Arcade": "arcade",
+        "Racing": "racing", "Shooting": "shooting", "Strategy": "strategy",
+        "Two player": "two-player", "Computer": "computer-games"}
+
+_raw = json.loads((ROOT / "tools" / "gen" / "catalogue.json").read_text(encoding="utf-8"))
+CAT = {g["slug"]: g for g in (_raw if isinstance(_raw, list) else _raw["games"])}
+
+
+def name(slug, lang):
+    n = (CAT.get(slug, {}).get("name") or {}).get(lang)
+    if n:
+        return n
+    return SPECS[slug]["title"] if slug in SPECS else slug.replace("-", " ").title()
+
+
+def cat_of(slug):
+    if slug in CAT and CAT[slug].get("listed_in"):
+        return CAT[slug]["listed_in"][0]
+    if slug in SPECS:
+        c = SPECS[slug]["category"][0]
+        return CATS.get(c, c.lower())
+    return None
+
+
+def icon_ver(slug):
+    best = None
+    for f in (ROOT / "assets" / "icons").glob("%s-240.v*.*" % slug):
+        m = re.search(r"\.v(\d+)\.(?:png|webp)$", f.name)
+        if m and (best is None or int(m.group(1)) > best):
+            best = int(m.group(1))
+    return "v%d" % best if best else "v2"
+
+
+def card(slug, lang, prefix, ver):
+    return ('<a class="b2-c" href="%sgame/%s/"><span class="b2-art">'
+            '<img loading="lazy" fetchpriority="low" src="/assets/icons/%s-240.%s.png" '
+            'srcset="/assets/icons/%s-120.%s.webp 120w, /assets/icons/%s-240.%s.png 240w" '
+            'sizes="(min-width:760px) 9vw, 30vw" alt="%s" width="240" height="240" '
+            'decoding="async"></span><span class="b2-nm">%s</span></a>'
+            % (prefix, slug, slug, ver, slug, ver, slug, ver, name(slug, lang), name(slug, lang)))
+
+
+def grid_span(s, anchor):
+    at = s.index(anchor)
+    open_at = s.rindex("<div", 0, at)
+    depth, i = 0, open_at
+    while True:
+        nxt_o = s.find("<div", i + 1)
+        nxt_c = s.find("</div>", i + 1)
+        if nxt_c < 0:
+            raise SystemExit("unbalanced grid at %d" % open_at)
+        if 0 <= nxt_o < nxt_c:
+            depth += 1
+            i = nxt_o
+        else:
+            if depth == 0:
+                return open_at, nxt_c
+            depth -= 1
+            i = nxt_c
+
+
+def targets(slug):
+    cat = cat_of(slug)
+    out = []
+    for pre, lang in LANGS.items():
+        p = (pre + "/" if pre else "")
+        out.append((p + "index.html", lang, "/" + p, '<div class="b2-g">'))
+        out.append((p + "games/index.html", lang, "/" + p, 'id="b2g"'))
+        if cat:
+            out.append((p + "category/%s/index.html" % cat, lang, "/" + p, 'id="b2g"'))
+    return out
+
+
+def grid_slugs():
+    s = (ROOT / "games/index.html").read_text(encoding="utf-8")
+    return list(dict.fromkeys(re.findall(r'href="/game/([a-z0-9-]+)/"', s)))
+
+
+def main(argv):
+    want = argv or [s for s in grid_slugs()
+                    if '/game/%s/"' % s not in (ROOT / "index.html").read_text(encoding="utf-8")
+                    or any(True for _ in [0])]
+    if not argv:
+        want = grid_slugs()
+    added = 0
+    for slug in want:
+        ver = icon_ver(slug)
+        touched = []
+        for path, lang, prefix, anchor in targets(slug):
+            p = ROOT / path
+            if not p.exists():
+                print("   %-34s MISSING PAGE" % path)
+                continue
+            s = p.read_text(encoding="utf-8")
+            if ('%sgame/%s/"' % (prefix, slug)) in s:
+                continue
+            a, b = grid_span(s, anchor)
+            p.write_text(s[:b] + card(slug, lang, prefix, ver) + s[b:], encoding="utf-8")
+            touched.append(path)
+        for lang in ("en", "ar", "fr"):
+            jp = ROOT / "assets" / "data" / ("search-%s.json" % lang)
+            data = json.loads(jp.read_text(encoding="utf-8"))
+            if any(row[0] == slug for row in data):
+                continue
+            data.append([slug, name(slug, lang), 0, ver])
+            jp.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            touched.append("search-" + lang)
+        if touched:
+            added += 1
+            print("%-24s %s" % (slug, ", ".join(touched)))
+    print("slugs changed: %d" % added)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
