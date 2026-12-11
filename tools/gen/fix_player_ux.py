@@ -61,17 +61,23 @@ SCRIPT_MUTE = (
 STYLE_DESK = (
     '<style data-fx="dstage">'
     '@media (min-width:1024px){'
-    # the game keeps its own shape and takes the left column, not the middle of a black field
-    '.b2-gcard.b2-gcard-narrow{float:inline-start;width:fit-content;max-width:52%;'
-    'margin:0 0 18px 0;margin-inline-end:22px}'
-    '.b2-gcard.b2-gcard-narrow .stage{width:calc((64vh - 60px) * var(--garp,var(--gcardr,1)) + 2px);'
-    'max-width:100%;margin-inline:0}'
-    # the poster art is shown whole: no crop, no blur
-    '.poster-bg{object-fit:contain!important;object-position:center!important;filter:none!important}'
+    # Only the template that has a game card and a facts table. The owned-game page
+    # (arrowmiz) is a different shape and keeps its own layout.
+    'body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow{float:inline-start;width:fit-content;'
+    'max-width:52%;margin:0 0 18px 0;margin-inline-end:22px}'
+    'body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow .stage{'
+    'width:calc((64vh - 60px) * var(--garp,var(--gcardr,1)) + 2px);max-width:100%;margin-inline:0}'
+    '.poster-bg:not(.poster-bg-blur){object-fit:contain!important;object-position:center!important;'
+    'filter:none!important;-webkit-filter:none!important;transform:none!important}'
+    '.poster-bg-blur{object-fit:cover!important;'
+    'filter:blur(24px) saturate(1.15) brightness(.55)!important;'
+    'transform:scale(1.2)!important;pointer-events:none}'
     '.poster-veil{background:linear-gradient(rgba(13,7,36,.18),rgba(13,7,36,.42))!important}'
-    # everything after the stage is the right column: a block that clears the float
-    '.b2-info,.b2-fx,.b2-ctl,.b2-nxhead,.b2-nx,.b2-glede{display:flow-root}'
-    '.b2-info{width:min(100%,470px)!important;max-width:100%!important;margin-inline:0!important}'
+    'body:has(.b2-gcard) .b2-info,body:has(.b2-gcard) .b2-fx,body:has(.b2-gcard) .b2-ctl,'
+    'body:has(.b2-gcard) .b2-nxhead,body:has(.b2-gcard) .b2-nx,body:has(.b2-gcard) .b2-glede'
+    '{display:flow-root}'
+    'body:has(.b2-gcard) .b2-info{width:min(100%,470px)!important;max-width:100%!important;'
+    'margin-inline:0!important}'
     '}'
     '</style>'
 )

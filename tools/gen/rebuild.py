@@ -86,6 +86,8 @@ STEPS = [
     "remove_rating_widget.py",
     # Player controls inside the frame, the mute button wired, a two-column desktop stage.
     "fix_player_ux.py",
+    # The owned-game page is its own template: no duplicate fact table, working icons.
+    "fix_own_template.py",
     "fix_ld_json.py",
 ]
 
