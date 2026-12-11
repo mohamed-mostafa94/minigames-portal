@@ -1,0 +1,48 @@
+==TITLE
+Jungle Run - Jouez à Jungle Run gratuitement en ligne
+==DESC
+Un runner 3D sans fin dans des ruines de jungle en blocs facettés : trois voies, un chemin de pierre au-dessus d'un canyon, et un compteur de distance qui grimpe jusqu'à ce que quelque chose vous arrête.
+==LEDE
+Un grand chapeau, un sac à dos, et un chemin de pierre entre les temples qui ne s'arrête pas de venir vers vous.
+==ALT
+Jungle Run
+==ARTICLE
+<h2 class="sec">Ce qu'est Jungle Run</h2>
+<p>Un runner sans fin en trois dimensions, fait de blocs aux faces plates qui ressemblent à du papier plié. Vous êtes un aventurier au grand chapeau et au sac à dos, lancé sur un chemin de pierre surélevé au-dessus d'un canyon. La jungle se referme des deux côtés : grands arbres, blocs couverts de mousse, cascades qui tombent au bord du chemin. Il n'y a pas de ligne d'arrivée. Le chemin continue et la vitesse monte jusqu'à ce que vous heurtiez quelque chose.</p>
+<p>L'éditeur le décrit comme un runner 3D rapide et sans fin dans des ruines de jungle anciennes, et c'est exactement cela. Une course, une vie, un seul chiffre qui compte : la distance atteinte en mètres.</p>
+<h2 class="sec">Ce que montre l'écran</h2>
+<p>En haut à gauche se trouve tout le tableau de bord. Une grande distance en mètres qui augmente pendant la course. En dessous, une pièce dorée avec le total ramassé. En dessous, votre vitesse en kilomètres par heure. En dessous encore, deux petits chiffres : votre meilleure course et la dernière.</p>
+<p>Pendant notre session, la distance est passée par 6, 16, 19, 27, 32, 39 et 54 mètres, et la vitesse est restée entre 44 et 47 km/h. Le meilleur score a survécu à un rechargement de la page : il est enregistré sur l'appareil et non dans la session.</p>
+<p>En haut à droite, cinq petits boutons : Pause, Restart, View (caméra à la troisième ou à la première personne), Sound et Menu. Du texte simple sur des pastilles sombres, qui reste en dehors du jeu.</p>
+<h2 class="sec">Les commandes</h2>
+<p>L'éditeur donne deux jeux complets, et les deux sont dans le jeu.</p>
+<p>Au clavier : les flèches gauche et droite, ou A et D, pour changer de voie et pour tourner à une intersection. La flèche haut, W ou espace pour sauter. La flèche bas ou S pour glisser. P met en pause, R redémarre, C change la caméra et M coupe le son.</p>
+<p>Sur un écran tactile : balayez à gauche ou à droite pour changer de voie et pour tourner, vers le haut pour sauter, vers le bas pour glisser.</p>
+<p>Trois voies descendent au milieu du chemin. Des murets bas, des portes de pierre et des piliers les bordent, et l'éditeur précise que vous sautez les murets, que vous glissez sous les portes de pierre et que vous évitez les piliers. À une intersection, il faut balayer à gauche ou à droite pour tourner, sinon vous foncez dans le mur.</p>
+<h2 class="sec">Ce que nous avons vu en jouant</h2>
+<p>Nous avons lancé une course depuis l'écran titre et elle a démarré aussitôt : le personnage court, la distance monte, la vitesse grimpe. Pas de tutoriel, pas de compte à rebours.</p>
+<p>Un balayage rapide vers la gauche a fait passer le personnage de la voie du milieu à celle de gauche, et il y est resté en continuant à courir. C'est tout le contrôle de voie, et cela se lit clairement à l'écran. Des pièces étaient alignées sur le chemin devant, dorées sur la pierre claire, faciles à repérer.</p>
+<p>La course a continué tant que nous la laissions tranquille. Le seul meilleur score enregistré sur la machine de test était de 69 mètres, ce que produit à peu près une course sans aucune commande : le chemin file droit un moment, puis quelque chose vous arrête.</p>
+<h2 class="sec">Le saut, et une remarque honnête sur notre test</h2>
+<p>Nous avons balayé vers le haut et le personnage a quitté le sol en position de saut, jambes repliées et bras écartés, son ombre encore sur le chemin en dessous. Nous n'allons pas prétendre que c'est une confirmation propre. Le navigateur dans lequel nous testons affichait ce jeu à environ trois images par seconde, et à ce rythme un saut de quelques dixièmes de seconde peut tomber entre deux images sans être vu. Nous pouvons donc dire que le balayage a été pris en compte et que le personnage a quitté le sol. Nous ne pouvons pas dire, de nos propres yeux, à quelle hauteur il monte ni s'il passe le muret vers lequel nous courions.</p>
+<p>C'est une limite de notre machine de test, pas un jugement sur le jeu. Sur un téléphone ou un ordinateur ordinaire, il tournera bien plus vite que trois images par seconde. Si le saut vous semble faux sur votre appareil, cela vaut la peine d'être su, et ce n'est pas quelque chose que nous pouvions vérifier ici.</p>
+<h2 class="sec">La vitesse, et pourquoi le chiffre compte</h2>
+<p>L'indication de vitesse n'est pas décorative. Elle monte au fil de la course, donc le même obstacle qui était facile à 44 km/h arrive plus tôt à 50. Tout ce que le jeu demande est une réaction à ce qui vient vers vous, et le temps se raccourcit.</p>
+<h2 class="sec">Pièces, gemmes et bonus</h2>
+<p>L'éditeur liste trois objets à ramasser et trois bonus : des pièces dorées, de rares gemmes bleues, un aimant qui attire les pièces, un bouclier qui encaisse un choc à votre place, et un bonus de pièces doublées. Nous avons vu les pièces sur le chemin. Nous n'avons atteint ni gemme ni bonus dans nos courses, donc nous ne faisons que répéter ce que dit la fiche, sans décrire leur comportement en jeu.</p>
+<h2 class="sec">Sans fin, et ce que cela change pour le score</h2>
+<p>Il n'y a pas de niveaux à terminer. Une course se termine quand vous heurtez quelque chose, et la distance atteinte est comparée à votre meilleure. C'est toute la boucle, et c'est pourquoi le meilleur score est la seule chose qui vaille la peine d'être poursuivie.</p>
+<h2 class="sec">Téléphone ou ordinateur</h2>
+<p>Il tourne dans le navigateur sur les deux, et il est conçu pour un écran en paysage. Sur un téléphone, tenez-le sur le côté. Les balayages sont la voie du téléphone et le clavier celle de l'ordinateur, et les deux sont affichés sur l'écran titre, une politesse que davantage de jeux devraient copier.</p>
+<h2 class="sec">Ce que l'éditeur ne dit pas</h2>
+<p>La fiche ne donne aucun nombre de niveaux, parce qu'il n'y en a pas, et elle ne dit pas combien d'obstacles ou de motifs de pièces existent. Elle ne décrit ni boutique, ni personnage à débloquer, ni quoi que ce soit à acheter avec les pièces. Nous n'allons rien inventer de tout cela.</p>
+<h2 class="sec">Ce que cela coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement et sans compte. Le jeu porte sa propre publicité, dont une annonce avant l'écran titre.</p>
+<h2 class="sec">Pour qui c'est</h2>
+<p>Pour quiconque veut une course qui démarre instantanément et se termine en moins d'une minute, le genre de jeu qui remplit une attente. Il convient à un téléphone tenu en paysage et à un clavier. Il convient mal si vous cherchez une histoire, un niveau à finir ou un jeu lent pour réfléchir.</p>
+==FAQ
+<details><summary>Comment jouer à Jungle Run ?</summary><p>Balayez à gauche ou à droite pour changer de voie et tourner à une intersection, vers le haut pour sauter, vers le bas pour glisser. Au clavier, utilisez les flèches ou A et D, avec espace pour sauter.</p></details>
+<details><summary>Y a-t-il une fin à Jungle Run ?</summary><p>Non. C'est une course sans fin. Vous continuez jusqu'à heurter quelque chose, et la distance atteinte est enregistrée comme votre meilleure.</p></details>
+<details><summary>Le saut fonctionne-t-il ?</summary><p>Sur notre machine de test, le balayage a été pris en compte et le personnage a quitté le sol en position de saut, mais le navigateur affichait le jeu à environ trois images par seconde, trop lent pour suivre un saut. Sur un téléphone ou un ordinateur ordinaire, cela devrait être facile à voir.</p></details>
+<details><summary>Fonctionne-t-il sur téléphone ?</summary><p>Oui, en paysage. L'éditeur indique des commandes tactiles par balayage, et les balayages que nous avons testés ont déplacé le personnage d'une voie à l'autre.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui. Il tourne dans le navigateur sans téléchargement ni compte, et le jeu porte sa propre publicité.</p></details>

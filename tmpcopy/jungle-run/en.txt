@@ -1,0 +1,50 @@
+==TITLE
+Jungle Run - Play Jungle Run Free Online
+==DESC
+An endless 3D runner through low-poly jungle ruins: three lanes, a stone path above a canyon, and a distance counter that keeps climbing until something stops you.
+==LEDE
+A wide hat, a backpack, and a stone path through temple ruins that does not stop coming at you.
+==ALT
+Jungle Run
+==ARTICLE
+<h2 class="sec">What Jungle Run is</h2>
+<p>An endless runner in three dimensions, built out of flat-shaded blocks that look like folded paper. You are an adventurer in a wide hat and a backpack, running along a raised stone path above a canyon. Jungle presses in on both sides: tall trees, mossy blocks, waterfalls spilling past the edge of the path. There is no finish line. The path keeps going and the speed keeps climbing until you hit something.</p>
+<p>The publisher calls it a fast 3D endless runner set in ancient jungle ruins, and that is what it is. One run, one life, one number that matters: how far you got in metres.</p>
+<h2 class="sec">What the screen shows</h2>
+<p>Top left is the whole scoreboard. A large distance in metres counts up as you run. Under it sits a gold coin with a running total. Under that, your speed in kilometres per hour. Under that, two smaller numbers: your best and your last run.</p>
+<p>In our session the distance moved through 6, 16, 19, 27, 32, 39 and 54 metres, and the speed sat between 44 and 47 km/h. The best score survived a page reload, so it is stored on the device rather than held for one session.</p>
+<p>Top right has five small buttons: Pause, Restart, View (third or first person camera), Sound and Menu. They are plain text on dark pills and they stay out of the way of the run.</p>
+<h2 class="sec">The controls</h2>
+<p>The publisher lists two full sets and both are in the game.</p>
+<p>On a keyboard: left and right arrows, or A and D, to change lane and to turn at a junction. Up arrow, W or space to jump. Down arrow or S to slide. P pauses, R restarts, C switches the camera and M mutes the sound.</p>
+<p>On a touchscreen: swipe left or right to change lane and to turn, swipe up to jump, swipe down to slide.</p>
+<p>Three lanes run down the middle of the path. Low walls, stone gates and pillars sit along them, and the publisher says you jump the low walls, slide under the stone gates and dodge the pillars. At a junction you have to swipe left or right to turn, or you run into the wall.</p>
+<p>The junction is the part that punishes a late swipe: the path turns, and the character keeps going straight unless you tell him otherwise.</p>
+<h2 class="sec">What we saw when we played it</h2>
+<p>We started a run from the title screen and it began at once: the character running, the distance counting, the speed climbing. No tutorial, no countdown.</p>
+<p>The title screen prints both control sets before you press anything, which is the first thing a new player needs and the last thing most runners bother to show.</p>
+<p>A quick swipe to the left moved the character out of the middle lane and into the left one, and he stayed there and kept running. That is the whole of the lane control and it reads clearly on screen. Coins sat in a row on the path ahead, gold against the pale stone, easy to spot.</p>
+<p>The run kept going for as long as we left it alone. The one stored best score we found on the test machine was 69 metres, which is about what a run with no input at all produces: the path runs straight for a while, then something stops you.</p>
+<h2 class="sec">The jump, and an honest note about our test</h2>
+<p>We swiped up and the character left the ground in a jump pose, legs tucked and arms out, with his shadow still on the path below him. We are not going to pretend that is a clean confirmation. The browser we test in rendered this game at about three frames per second, and at that rate a jump lasting a few tenths of a second can fall between two frames and never be seen. So we can tell you the swipe registered and the character left the ground. We cannot tell you, from our own eyes, how high he gets or whether he clears the low wall we were running at.</p>
+<p>That is a limit of our test machine, not a claim about the game. On a normal phone or laptop it will run far faster than three frames a second. If the jump feels wrong on your device, that is worth knowing, and it is not something we could check here.</p>
+<h2 class="sec">Speed, and why the number matters</h2>
+<p>The speed readout is not decoration. It climbs as the run goes on, so the same obstacle that was easy at 44 km/h arrives sooner at 50. Everything the game asks of you is a reaction to something coming towards you, and the clock is getting shorter.</p>
+<h2 class="sec">Coins, gems and power-ups</h2>
+<p>The publisher lists three collectibles and three power-ups: gold coins, rare blue gems, a magnet that pulls coins towards you, a shield that takes one crash for you, and a double-coins boost. We saw the coins on the path. We did not reach a gem or a power-up in our runs, so we can only repeat what the listing says about them, not describe how they behave in play.</p>
+<h2 class="sec">Endless, and what that means for a high score</h2>
+<p>There is no set of levels to clear. A run ends when you hit something, and the distance you reached is compared with your best. That is the loop, and it is the reason the best score is the only thing worth chasing.</p>
+<h2 class="sec">Phone or desktop</h2>
+<p>It runs in the browser on both, and it is built for a landscape screen. On a phone, hold it sideways. The swipes are the phone path and the keyboard set is the desktop path, and both are printed on the title screen, which is a courtesy more games should copy.</p>
+<h2 class="sec">What the publisher does not say</h2>
+<p>The listing puts no number on levels, because there are none, and it does not say how many obstacles or coin patterns exist. It does not describe a shop, a character to unlock, or anything you spend coins on. We are not going to invent any of that.</p>
+<h2 class="sec">What it costs</h2>
+<p>Free in the browser, with no download and no account. The game carries its own advertising, including an ad before the title screen.</p>
+<h2 class="sec">Who it is for</h2>
+<p>Anyone who wants a run that starts instantly and ends inside a minute, the kind of game that fills a wait. It suits a phone held sideways and it suits a keyboard. It is a poor fit if you want a story, a level to finish, or a slow game to think in.</p>
+==FAQ
+<details><summary>How do you play Jungle Run?</summary><p>Swipe left or right to change lane and to turn at a junction, swipe up to jump and swipe down to slide. On a keyboard use the arrow keys or A and D, with space to jump.</p></details>
+<details><summary>Is there an end to Jungle Run?</summary><p>No. It is an endless run. You keep going until you hit something, and the distance you reached is saved as your best.</p></details>
+<details><summary>Does the jump work?</summary><p>On our test machine the swipe registered and the character left the ground in a jump pose, but the browser ran the game at about three frames per second, which is too slow to follow a jump. On a normal phone or laptop it should be easy to see.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, in landscape. The publisher lists swipe controls for touch, and the swipes we tested moved the character between lanes.</p></details>
+<details><summary>Is it free?</summary><p>Yes. It runs in the browser with no download and no account, and the game carries its own advertising.</p></details>

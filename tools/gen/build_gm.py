@@ -2309,6 +2309,28 @@ SPECS = {
             "fr": 'Pastel Swipe Trails : une maison pastel, deux murs de carreaux blancs, et un geste qui doit être rapide'},
     ),
 
+    "jungle-run": dict(
+        title="Jungle Run",
+        alt="jungle run",
+        category=("Arcade", "أركيد", "Arcade"),
+        crumb_href="../../category/arcade/",
+        embed="https://html5.gamemonetize.co/jjz8bm7tz6gyjp5anavqu0bux8fuseto/",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=('Jungle Run: a low-poly jungle temple path seen from behind a running adventurer in a wide straw hat and an orange backpack, a long stone walkway stretching away towards a stone gateway arch, low brick walls and pale flat ledges on both sides, thick round-canopy trees and a striped waterfall running down the walls',
+             'Jungle Run: مسار معبد في غابة ثلاثية الأبعاد من ورا مغامر بيجري لابس قبعة قش عريضة وشنطة ضهر برتقالي، وممشى حجري طويل بيمتد ناحية بوابة حجرية، وحواجز طوب واطية وأسطح فاتحة على الجنبين، وشجر مدوّر كثيف وشلال مخطط بينزل على الحيطة',
+             "Jungle Run : un chemin de temple dans une jungle en blocs facettés, vu de derrière un aventurier qui court, chapeau de paille et sac à dos orange, une longue allée de pierre qui s'étire vers une arche de pierre, des murets de briques et des corniches claires de chaque côté, des arbres à canopée ronde et une cascade rayée qui descend sur les murs"),
+        genre_en="Arcade",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – phone and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – téléphone et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Swipe left or right to change lane and to turn at a junction, swipe up to jump and swipe down to slide; on a keyboard the arrow keys or A and D do the same, with space to jump", "اسحب شمال أو يمين لتغيير الحارة واللفّ عند المفترق، واسحب لفوق عشان تنطّ ولتحت عشان تتزحلق؛ وعلى الكيبورد أسهم الاتجاهات أو A وD، وspace للقفز", "Balayez à gauche ou à droite pour changer de voie et tourner à une intersection, vers le haut pour sauter et vers le bas pour glisser ; au clavier les flèches ou A et D, avec espace pour sauter"),
+        control2=("The run starts on its own and the speed climbs, so the same obstacle arrives sooner the longer you survive", "الجولة بتبدأ لوحدها والسرعة بتزيد، فالحاجز نفسه بييجي أسرع كل ما تعيش أطول", "La course démarre toute seule et la vitesse monte, donc le même obstacle arrive plus vite plus vous survivez longtemps"),
+        h1={"en": 'Jungle Run: three lanes, a stone path above a canyon, and a distance counter that does not stop',
+            "ar": 'Jungle Run: تلات حارات ومسار حجر فوق وادي وعدّاد مسافة ما بيقفش',
+            "fr": "Jungle Run : trois voies, un chemin de pierre au-dessus d'un canyon, et un compteur qui ne s'arrête pas"},
+    ),
+
 }
 
 def lang_of(lang):

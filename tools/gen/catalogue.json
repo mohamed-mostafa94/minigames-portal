@@ -8757,6 +8757,24 @@
     "ar": "Pastel Swipe Trails",
     "fr": "Pastel Swipe Trails"
    }
+  },
+  {
+   "slug": "jungle-run",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Jungle Run: three lanes, a stone path above a canyon, and a distance counter that does not stop",
+    "ar": "Jungle Run: تلات حارات ومسار حجر فوق وادي وعدّاد مسافة ما بيقفش",
+    "fr": "Jungle Run : trois voies, un chemin de pierre au-dessus d'un canyon, et un compteur qui ne s'arrête pas"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Jungle Run",
+    "ar": "Jungle Run",
+    "fr": "Jungle Run"
+   }
   }
  ]
 }
