@@ -272,6 +272,9 @@ STEPS = [
     "check_featured_row.py",
     # The bottom bar is one bar now: four items, absolute hrefs, one current item, written
     # from one table. It runs here because every earlier step can re-emit a page shell.
+    # The five-item bar on the pages that never had a site shell (arena, the three privacy
+    # pages). Runs before fix_bnav so the bar those pages get is the same bar everywhere.
+    "add_bottom_bar.py",
     "fix_bnav.py",
     # And the guard: the game pages read out of sitemap-games.xml must carry every asset
     # they name and a four-item bar, or the build fails instead of shipping a 404.

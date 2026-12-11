@@ -152,7 +152,15 @@ def order():
     return front + out
 
 
+# The eight games the owner publishes himself, in the owner's order. They lead every list built
+# from ORDER: the feed knows nothing about them and would file them wherever it likes, and the
+# other lanes keep re-applying this by hand to the rendered pages after each build. Stated once
+# here, a rebuild puts them back where they belong instead of undoing the last hand edit.
+OWN_LEAD = ["2048", "snake", "alnaji", "arrowmiz", "block-puzzle-2026", "snake-2026",
+            "box-games-sudoku", "box-games-jawahir"]
 ORDER = order()
+_lead = [g for _slug in OWN_LEAD for g in ORDER if g["slug"] == _slug]
+ORDER = _lead + [g for g in ORDER if g["slug"] not in OWN_LEAD]
 
 CSS = """
 *{box-sizing:border-box}
@@ -1259,11 +1267,14 @@ def build_all(lang):
     out.append(chips(lang, "all"))
     out.append('<div class="b2-lead"><p><b>%d</b> %s, %s</p></div>'
                % (COUNTS["all"], t["games"], t["install"]))
+    # Every game in the catalogue is in the markup, not the first sixty with the rest behind a
+    # scroll handler. This is the page whose whole job is to hold the set: a listing that only
+    # grows when a script runs shows a fraction of the catalogue to anyone whose script does not
+    # run, and the eight games the owner publishes were among the ones it never reached.
     cards = [card(g, lang, eager=(i < 6)) for i, g in enumerate(ORDER)]
-    out.append(grid_block(cards[:PAGE_SIZE],
+    out.append(grid_block(cards,
                           lede.replace('class="lede"', 'class="b2-sub"') if lede else None,
                           grid_id="b2g"))
-    out.append(paged_tail(ORDER, lang))
     out.append('<div class="homefoot">%s%s</div>' % (footer, tail))
     write_out(path, "".join(out))
 

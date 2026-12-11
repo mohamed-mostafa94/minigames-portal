@@ -45,7 +45,7 @@ a{color:#0b57d0}
 .thm[data-open="1"] .thm-b[data-t="system"]{top:calc(100% + 2px)}
 .thm[data-open="1"] .thm-b[data-t="light"]{top:calc(100% + 48px)}
 .thm[data-open="1"] .thm-b[data-t="dark"]{top:calc(100% + 94px)}
-.thm[data-open="1"] .thm-b + .thm-b{box-shadow:0 -1px 0 var(--line,#DDE1E8)}}</style><style data-fx="cardframe">.b2-c .b2-art{border:0!important}.b2-c .b2-art::after{box-shadow:none!important}.b2-c .b2-art img{transform:none!important}</style></head>
+.thm[data-open="1"] .thm-b + .thm-b{box-shadow:0 -1px 0 var(--line,#DDE1E8)}}</style><style data-fx="cardframe">.b2-c .b2-art{border:0!important}.b2-c .b2-art::after{box-shadow:none!important}.b2-c .b2-art img{transform:none!important}</style><style id="bnavFix">.bnav{--card:#FFFFFF;--line:#DDE1E8;--dim:#5A6270;--acc:#4C7A00}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bnav{--card:#141C31;--line:#25304A;--dim:#93A0B8;--acc:#C6F94D}}:root[data-theme="dark"] .bnav{--card:#141C31;--line:#25304A;--dim:#93A0B8;--acc:#C6F94D}.bnav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--card);border-top:1px solid var(--line);padding:3px 2px calc(3px + env(safe-area-inset-bottom))}.bnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1px;min-width:0;min-height:46px;padding:3px 4px;font-size:8.6px;line-height:1.1;letter-spacing:-.1px;color:var(--dim);text-decoration:none}[dir=rtl] .bnav a{letter-spacing:0}.bnav a.on{color:var(--acc)}.bnav svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.bnav a.on svg{stroke-width:2.5}body{padding-bottom:74px}@media (min-width:700px){.bnav{display:none}body{padding-bottom:0}}</style></head>
 <body>
 <main>
 <section id="en" lang="en" dir="ltr">
@@ -146,5 +146,12 @@ if(s&&!(e.target.closest&&e.target.closest('#thmSeg')))s.removeAttribute('data-o
 paint();
 if(window.matchMedia){var mq=matchMedia('(prefers-color-scheme: dark)');
 var on=function(){if(mode()==='system')document.documentElement.setAttribute('data-theme',resolve('system'))};
-if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)mq.addListener(on)}})();</script></body>
+if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)mq.addListener(on)}})();</script><nav class="bnav" aria-label="main">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.6 12 3.2l9 7.4"/><path d="M5.6 9.7v11h12.8v-11"/></svg>Home</a>
+  <a href="/games/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="3.2" width="7.2" height="7.2" rx="1.6"/><rect x="3.2" y="13.6" width="7.2" height="7.2" rx="1.6"/><rect x="13.6" y="13.6" width="7.2" height="7.2" rx="1.6"/></svg>All games</a>
+  <a href="/computer-games/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.6" y="4.2" width="18.8" height="12" rx="2"/><path d="M8.6 20h6.8M12 16.2V20"/></svg>Computer games</a>
+  <a class="nav-own" href="/from-box-games/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20 7.5v9L12 20.8 4 16.5v-9z"/><path d="M4 7.5l8 4.3 8-4.3M12 11.8v9"/></svg>From Box Games</a>
+  <a href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg>Search</a>
+</nav>
+</body>
 </html>
