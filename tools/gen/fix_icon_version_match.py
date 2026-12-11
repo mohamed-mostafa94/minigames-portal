@@ -22,6 +22,33 @@ DEFAULT = ["computer-games/index.html", "ar/computer-games/index.html", "fr/comp
 # The newest version on disk wins: a new number is a redrawn tile, and the old number is
 # the older picture. /games/ is not the reference - it can itself be behind (it still
 # carries parkourcraft v2 and flip-trickster v11).
+# A failed download saved its error placeholder under a fresh version number, and the
+# newest-wins rule then promoted it: five games (box-games-jawahir, box-games-sudoku,
+# curve-free-kick, neo-traffic-rider-championship, roll-rush-ice-cream-tycoon) went live
+# on a broken-image tile. A file whose md5 is listed here, or that Pillow cannot decode,
+# is never chosen.
+import hashlib
+BROKEN = set()
+_bp = ROOT / "tools" / "gen" / "icon-broken.txt"
+if _bp.exists():
+    for line in _bp.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line and not line.startswith("#"):
+            BROKEN.add(line)
+
+
+def is_art(path):
+    if hashlib.md5(path.read_bytes()).hexdigest() in BROKEN:
+        return False
+    try:
+        from PIL import Image
+        with Image.open(path) as im:
+            im.verify()
+        return True
+    except Exception:
+        return False
+
+
 want = {}
 for f in (ROOT / "assets" / "icons").iterdir():
     m = re.match(r'(.+?)-(\d{3})\.v(\d+)\.(webp|png)$', f.name)
@@ -29,7 +56,8 @@ for f in (ROOT / "assets" / "icons").iterdir():
         continue
     key, v = (m.group(1), m.group(2)), int(m.group(3))
     if key not in want or v > int(want[key][0]):
-        want[key] = (str(v), m.group(4))
+        if is_art(f):
+            want[key] = (str(v), m.group(4))
 
 pages = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("index.html")
          if not any(x in p.parts for x in (".git", "tmpcopy", "node_modules", "dist", "tools"))] \
