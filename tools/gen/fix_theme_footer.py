@@ -41,8 +41,8 @@ SCRIPT = ("<script>(function(){var g=document.getElementById('themeSeg');if(!g)r
           "if(n==='system')document.documentElement.removeAttribute('data-theme');"
           "else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script>")
 
-OLD_BTN = re.compile(r'<button class="theme-btn" id="themeBtn".*?</button>\s*', re.S)
-OLD_SCR = re.compile(r"<script>\(function\(\)\{var b=document\.getElementById\('themeBtn'\).*?</script>", re.S)
+OLD_BTN = re.compile(r' ?<button class="theme-btn" id="themeBtn".*?</button>\s*', re.S)
+OLD_SCR = re.compile(r"<script>\(function\(\)\{var b=document\.getElementById\('themeBtn'\).*?</script>\s*", re.S)
 OLD_STY = re.compile(r'<style id="foot-theme">.*?</style>', re.S)
 OLD_BLK = re.compile(r'<div class="foot-theme">.*?</div>\s*<script>\(function\(\)\{var g=document\.getElementById\(\'themeSeg\'\).*?</script>', re.S)
 

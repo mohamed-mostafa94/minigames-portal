@@ -112,7 +112,8 @@ def fix(s: str) -> str:
 
 
 PRE = ("<script>try{var bgT=localStorage.getItem('bg_theme');if(bgT!=='light'&&bgT!=='dark'){bgT=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',bgT);}catch(e){}</script>" + '\n')
-BTN = ' <button class="theme-btn" id="themeBtn" type="button">Theme: System</button>'
+BTN_CORE = '<button class="theme-btn" id="themeBtn" type="button">Theme: System</button>'
+BTN = ' ' + BTN_CORE
 JS = ('<script>(function(){var b=document.getElementById(\'themeBtn\');if(!b)return;'
       'var L=[\'system\',\'light\',\'dark\'],N={system:\'System\',light:\'Light\',dark:\'Dark\'};'
       'function cur(){try{return localStorage.getItem(\'bg_theme\')||\'system\'}catch(e){return \'system\'}}'
@@ -146,7 +147,7 @@ def relocate(s: str) -> str:
             return s
         # Drop every copy first, then put exactly one in the top bar. Removing "the first"
         # afterwards deleted the copy just inserted, which is why the button stayed in the footer.
-        body = rest.replace(BTN, "", 1)
+        body = rest.replace(BTN, "", 1).replace(BTN_CORE, "", 1)
         return head + tag + body[:close] + BTN + body[close:]
     return s
 
@@ -170,7 +171,9 @@ def put_control(s: str) -> str:
                 return head + tag + rest[:close] + BTN + rest[close:]
     for closer in ("</header>", "</footer>", "</body>"):
         if closer in s:
-            return s.replace(closer, BTN + closer, 1)
+            # No separator space on this path: fix_theme_footer strips the button again, and a
+            # space inserted before it survived every cycle, growing the page by one byte a run.
+            return s.replace(closer, BTN_CORE + closer, 1)
     return s
 
 
