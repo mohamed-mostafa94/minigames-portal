@@ -71,6 +71,7 @@ STEPS = [
     "fix_arrowmiz_poster.py",
     "fix_day_frame.py",
     "add_info_table.py",
+    "add_crumbs.py",
     # Last, so it validates what every other step produced: a block that is not
     # JSON is structured data Google never reads.
     "fix_ld_json.py",
