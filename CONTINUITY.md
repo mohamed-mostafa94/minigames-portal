@@ -391,3 +391,15 @@ The sound pack carried a dev page, proto/battle/drums.html: 574 bytes, it import
 ./sound.js and exposed window.__drums.render(sec), which renders a drum WAV offline.
 Nothing in the pack linked to it, so it was reachable only by typing the URL. Removed in
 commit bb1d31fa3f; the served path now returns 404.
+
+## Build rule: no clock in generated files
+
+Nothing that writes a file the pipeline owns may read the clock (`datetime.now()`,
+`date.today()`, `time.time()`, a wall-clock stamp). A timestamp makes the tree
+impossible to rebuild to the same bytes: run it tomorrow and every stamped file
+differs even though the site did not change. It only shows up when two runs are
+compared, which is why it survived so long.
+
+Dates come from `tools/gen/build_stamp.py` (the commit date being built) or from
+the data itself. `add_games.py` and `build_articles.py` used `date.today()` for
+sitemap `<lastmod>` and were fixed; `make_sitemaps.py` already carries no stamp.

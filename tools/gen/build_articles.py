@@ -38,6 +38,7 @@ import json
 import pathlib
 import re
 import sys
+from build_stamp import build_date  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SRC = ROOT / "tools/gen/articles"
@@ -549,7 +550,7 @@ def main():
         s = a["slug"]
         pairs.append(("/games-like/%s/" % s, "/ar/games-like/%s/" % s))
     new_sitemap = []
-    today = datetime.date.today().isoformat()
+    today = build_date()  # commit date, not the clock: see build_stamp.py
     for en_p, ar_p in pairs:
         alts = ('<xhtml:link rel="alternate" hreflang="en" href="%s"/>'
                 '<xhtml:link rel="alternate" hreflang="ar" href="%s"/>'

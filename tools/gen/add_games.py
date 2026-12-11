@@ -6,6 +6,7 @@ Refuses to add a slug that is already on a listing page, so a rerun is safe.
 import sys, pathlib, datetime
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from build_gm import SPECS
+from build_stamp import build_date  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SIZES = 'sizes="(min-width:700px) 112px, 84px"'
@@ -28,7 +29,7 @@ def card(slug, title, prefix, href, search):
             % (data, href, prefix, slug, prefix, slug, prefix, slug, SIZES, title, title))
 
 def main(slugs):
-    today = datetime.date.today().isoformat()
+    today = build_date()  # commit date, not the clock: see build_stamp.py
     for path, cfg in LISTS.items():
         p = ROOT / path
         s = p.read_text(encoding="utf-8")
