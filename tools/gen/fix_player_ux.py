@@ -71,7 +71,7 @@ STYLE_DESK = (
     '.poster-veil{background:linear-gradient(rgba(13,7,36,.18),rgba(13,7,36,.42))!important}'
     # everything after the stage is the right column: a block that clears the float
     '.b2-info,.b2-fx,.b2-ctl,.b2-nxhead,.b2-nx,.b2-glede{display:flow-root}'
-    '.b2-info{width:auto!important;max-width:100%!important}'
+    '.b2-info{width:min(100%,470px)!important;max-width:100%!important;margin-inline:0!important}'
     '}'
     '</style>'
 )
@@ -82,8 +82,11 @@ STYLE_POSTER = (
     # The poster art is sharp, and it fills its frame: no blur, and no black bands from
     # letterboxing. The frame is a little narrower than the 3:4 art, so cover trims a
     # sliver off the sides instead of banding the top and bottom.
-    '.poster-bg{object-fit:cover!important;object-position:center!important;'
+    '.poster-bg:not(.poster-bg-blur){object-fit:contain!important;object-position:center!important;'
     'filter:none!important;-webkit-filter:none!important;transform:none!important}'
+    # the band behind the poster is the same art, enlarged and blurred, so the frame is never black
+    '.poster-bg-blur{object-fit:cover!important;filter:blur(24px) saturate(1.15) brightness(.55)!important;'
+    'transform:scale(1.2)!important;pointer-events:none}'
     # the two related rows are two rows, not one line on top of itself
     '.b2-nxhead{display:flex!important;flex-wrap:wrap!important;gap:6px 10px!important;'
     'align-items:baseline!important;justify-content:space-between!important}'
@@ -99,6 +102,9 @@ STYLE_POSTER = (
     '</style>'
 )
 
+
+POSTER_BG = re.compile(r'<img class="poster-bg"([^>]*)>')
+
 def game_pages():
     out = []
     for p in glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True):
@@ -110,7 +116,7 @@ def game_pages():
 
 
 def main():
-    added = {"ctl": 0, "mute": 0, "desk": 0, "poster": 0}
+    added = {"ctl": 0, "mute": 0, "desk": 0, "poster": 0, "blur": 0}
     for f in game_pages():
         s = old = open(f, encoding="utf-8", errors="replace").read()
         if 'data-fx="playerctl2"' in s:
@@ -128,13 +134,20 @@ def main():
         elif "</head>" in s:
             s = s.replace("</head>", STYLE_POSTER + "</head>", 1)
             added["poster"] += 1
+        if 'class="poster-bg poster-bg-blur"' not in s:
+            def _dup(m):
+                attrs = m.group(1).replace('fetchpriority="high"', 'aria-hidden="true"')
+                return ('<img class="poster-bg poster-bg-blur"' + attrs + '>'
+                        '<img class="poster-bg"' + m.group(1) + '>')
+            s, n = POSTER_BG.subn(_dup, s, count=1)
+            added["blur"] += n
         if 'data-fx="mute"' not in s and 'id="muteBtn"' in s and "</body>" in s:
             s = s.replace("</body>", SCRIPT_MUTE + "</body>", 1)
             added["mute"] += 1
         if s != old:
             open(f, "w", encoding="utf-8").write(s)
-    print("player ux: %d control, %d desktop, %d poster, %d mute wired"
-          % (added["ctl"], added["desk"], added["poster"], added["mute"]))
+    print("player ux: %d control, %d desktop, %d poster, %d blur backdrop, %d mute wired"
+          % (added["ctl"], added["desk"], added["poster"], added["blur"], added["mute"]))
 
 
 if __name__ == "__main__":
