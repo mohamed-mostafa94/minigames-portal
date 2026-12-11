@@ -19,8 +19,12 @@ row, byte for byte. So the number that matters is how many pages share one templ
     python3 tools/gen/model.py --split game/2048/index.html      # print slots and sizes
     python3 tools/gen/model.py --share game/2048/index.html ...  # how many share one skeleton
 """
+import json
+import pathlib
 import re
 import sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (name, regex). Order matters only in that a field is cut out before anything inside it.
 SLOTS = [
@@ -141,26 +145,45 @@ NON_TEXT = re.compile(r"<(script|style|svg)\b.*?</\1>", re.S | re.I)
 COMMENT = re.compile(r"<!--.*?-->", re.S)
 
 
+# The drawer's category counts are shell data, and the tree's copies are stale: the 2048 page
+# says Arcade 129, Puzzle 150, Sports 21 where the catalogue says 180, 186 and 24. They are
+# generated from the catalogue on every page instead of being carried per page, so a new game
+# moves them everywhere at once.
+CAT = json.loads((ROOT / "tools" / "gen" / "catalogue.json").read_text(encoding="utf-8"))
+COUNTS = CAT["counts"]
+DRAWER = re.compile(r'(<a href="(?:/ar|/fr)?/category/([a-z-]+)/">[^<]*<span>)(\d+)(</span>)')
+
+
+def fix_drawer(html):
+    def sub(m):
+        n = COUNTS.get(m.group(2))
+        return m.group(1) + (str(n) if n is not None else m.group(3)) + m.group(4)
+    return DRAWER.sub(sub, html)
+
+
 def visible(s):
-    """The words a reader sees. Styles, scripts and comments are not words."""
+    """The words a reader sees. Styles, scripts and comments are not words, and neither is a
+    bare glyph like the drawer's close mark: those are chrome, not text."""
     s = NON_TEXT.sub(" ", s)
     s = COMMENT.sub(" ", s)
     s = s.replace("&nbsp;", " ").replace("&amp;", "&")
-    return WS.sub(" ", TAG.sub(" ", s)).strip()
+    words = WS.sub(" ", TAG.sub(" ", s)).strip().split()
+    return " ".join(w for w in words if any(ch.isalnum() for ch in w))
 
 
-def unify(canonical_tpl, page):
+def unify(canonical_tpl, canonical_row, page):
     """Rebuild a page on the canonical shell, keeping its own content fields verbatim.
 
-    Returns (out, keep, lost). `lost` is the number of words of the page's own visible text
-    that the rebuilt page does not have. A page with lost text is a page whose prose lives
-    somewhere this model does not name yet: rebuilding it on the canonical shell would throw
-    that prose away, so the caller must refuse it rather than ship it.
+    Content comes from the page; every shell field (build tags, head shape, viewport,
+    platform line, theme colour, the image preload) comes from the canonical page, so the
+    output has one shell and no field is left unfilled. `lost` is the number of the page's own
+    visible words the rebuilt page does not have; a page that loses any is refused.
     """
-    _tpl, row = split(page)
-    keep = {k: v for k, v in row.items() if k in CONTENT}
+    _tpl, row = split(fix_drawer(page))
+    keep = dict(canonical_row)
+    keep.update({k: v for k, v in row.items() if k in CONTENT})
     out = render(canonical_tpl, keep)
-    before = visible(page).split()
+    before = visible(fix_drawer(page)).split()
     after = set(visible(out).split())
     lost = sum(1 for w in before if w not in after)
     return out, keep, row, lost
@@ -195,17 +218,24 @@ def main(argv):
                 print("  differs:", p, "at byte", d)
         print("share one skeleton: %d / %d" % (ok, len(args)))
         return 0
-    if mode == "--unify":
+    if mode in ("--unify", "--apply"):
+        write = mode == "--apply"
         canon = open(args[0], encoding="utf-8").read()
-        ctpl, _ = split(canon)
+        ctpl, crow = split(fix_drawer(canon))
+        safe = 0
         for p in args[1:]:
             page = open(p, encoding="utf-8").read()
-            out, keep, row, lost = unify(ctpl, page)
+            out, keep, row, lost = unify(ctpl, crow, page)
             have = [k for k in CONTENT if k in row]
             same = all(row.get(k) == keep.get(k) for k in have)
+            ok = lost == 0 and same
+            safe += 1 if ok else 0
+            if write and ok and out != page:
+                open(p, "w", encoding="utf-8").write(out)
             print("%-44s %7d -> %7d  fields %d  fields kept: %-5s  words lost: %d  %s"
                   % (p, len(page), len(out), len(have), same, lost,
-                     "SAFE" if lost == 0 and same else "REFUSED"))
+                     "SAFE" if ok else "REFUSED"))
+        print("safe %d / %d" % (safe, len(args) - 1))
         return 0
     print(__doc__)
     return 2
