@@ -1,0 +1,5 @@
+slugs 117 v9 files written 227 missing 7
+missing ['counter-vs-terrorist-strike-120', 'minigolf-master-120', 'head-ball-hyper-casual-game-120', 'russian-car-drift-3d-120', 'train-drift-120', 'zigzag-car-120', 'ramp-racing-120']
+files rewritten 913 refs replaced 44570
+files still ref v2 for converted slugs 0
+v9 files on disk 658
