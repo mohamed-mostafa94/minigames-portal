@@ -27,7 +27,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-ASSET = "site.rate.9a40945188.js"          # assets/<this>; rename when the script changes
+ASSET = "site.rate.b41f7c2e90.js"          # assets/<this>; rename when the script changes
 TAG = '<script src="/assets/%s?v=%s" defer></script>'
 # in priority order; the first one a page has is where the widget goes
 ANCHORS = ('<p class="b2-glede"', '<div class="b2-fx"', '<h2 class="sec"', '<div class="layout"')

@@ -80,7 +80,12 @@ STEPS = [
     # Last, so it validates what every other step produced: a block that is not
     # JSON is structured data Google never reads.
     "dedupe_home_cards.py",
+    # The peer's visitor rating control. Their step, run here so a rebuild keeps it
+    # instead of regenerating it away; it only inserts a placeholder and a script tag.
+    "add_ratings.py",
     "remove_rating_widget.py",
+    # Player controls inside the frame, the mute button wired, a two-column desktop stage.
+    "fix_player_ux.py",
     "fix_ld_json.py",
 ]
 

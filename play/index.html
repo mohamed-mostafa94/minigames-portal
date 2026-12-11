@@ -181,7 +181,16 @@ if (window.self !== window.top) {
 let __closing = false;
 window.addEventListener('message', function (e) {
   const d = e.data;
-  if (!d || d.bg !== 'close') return;
+  if (!d) return;
+  if (d.bg === 'mute') {
+    try { if (window.Howler) { Howler.mute(!d.on); } } catch (err) {}
+    try {
+      var m = document.querySelectorAll('audio,video');
+      for (var i = 0; i < m.length; i++) m[i].muted = !d.on;
+    } catch (err) {}
+    return;
+  }
+  if (d.bg !== 'close') return;
   __closing = true;
   window.addEventListener('error', function (ev) { if (__closing) { ev.preventDefault(); } }, true);
   try { if (window.Howler) { Howler.mute(true); } } catch (err) {}

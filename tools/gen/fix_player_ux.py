@@ -1,0 +1,107 @@
+"""The player controls on a game page: inside the frame, wired, and a desktop stage.
+
+Three things, all on the game pages, all idempotent:
+
+  1. The stage bar stays in the flow above the frame. site.css floats its buttons
+     with position:fixed against the viewport (inset-inline-end), which in Arabic
+     lands them top-LEFT, outside the frame and over the game. The override below
+     is the same one the player shell already carries.
+
+  2. The mute button does something. It postMessages the player shell, which owns
+     the audio (Howler and any media element), and mirrors its own state. Before
+     this it had no listener anywhere on the site, so it was a dead control.
+
+  3. A desktop stage: on a wide screen the game and the page's facts sit in two
+     columns instead of one phone-width column in the middle of a black field,
+     and the poster art is shown whole instead of cropped.
+
+A phone is not touched: every desktop rule is inside min-width:1024px.
+"""
+import glob
+import os
+import re
+
+ROOT = "/downloads/mp"
+
+STYLE_CTL = (
+    '<style data-fx="playerctl2">'
+    '.stage-bar{position:relative!important;inset:auto!important;top:auto!important;'
+    'right:auto!important;bottom:auto!important;left:auto!important;z-index:auto!important;'
+    'display:flex!important;align-items:center;height:auto!important;min-height:0!important;'
+    'max-height:none!important;overflow:visible!important;flex:0 0 auto!important;'
+    'padding:8px 10px!important;gap:7px;background:rgba(13,7,36,.97)!important;'
+    'border-bottom:1px solid var(--line)!important}'
+    '.stage-bar .bar-btn,.stage-bar .mute-btn,.stage-bar .expand-btn{position:static!important;'
+    'inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;'
+    'left:auto!important;z-index:auto!important;width:auto!important;height:auto!important;'
+    'min-width:44px;min-height:44px}'
+    '.stage-bar #closeBtn{order:-1;margin-inline-start:0!important;margin-inline-end:auto!important}'
+    '.stage-bar .mute-btn{margin-inline-start:auto!important;margin-inline-end:0!important}'
+    '</style>'
+)
+
+SCRIPT_MUTE = (
+    '<script data-fx="mute">'
+    '(function(){var b=document.getElementById("muteBtn"),f=document.getElementById("gameFrame");'
+    'if(!b||!f)return;var on=true;'
+    'function paint(){b.setAttribute("aria-pressed",on?"false":"true");'
+    'b.setAttribute("aria-label",on?"Sound":"Muted");b.setAttribute("title",on?"Sound":"Muted");'
+    'var s=b.querySelector("span");if(s)s.textContent=on?"\\uD83D\\uDD0A":"\\uD83D\\uDD07";}'
+    'b.addEventListener("click",function(){on=!on;paint();'
+    'try{f.contentWindow.postMessage({bg:"mute",on:on},"*");}catch(e){}});'
+    'paint();})();'
+    '</script>'
+)
+
+STYLE_DESK = (
+    '<style data-fx="dstage">'
+    '@media (min-width:1024px){'
+    # the game keeps its own shape and takes the left column, not the middle of a black field
+    '.b2-gcard.b2-gcard-narrow{float:inline-start;width:fit-content;max-width:52%;'
+    'margin:0 0 18px 0;margin-inline-end:22px}'
+    '.b2-gcard.b2-gcard-narrow .stage{width:calc((64vh - 60px) * var(--garp,var(--gcardr,1)) + 2px);'
+    'max-width:100%;margin-inline:0}'
+    # the poster art is shown whole: no crop, no blur
+    '.poster-bg{object-fit:contain!important;object-position:center!important;filter:none!important}'
+    '.poster-veil{background:linear-gradient(rgba(13,7,36,.18),rgba(13,7,36,.42))!important}'
+    # everything after the stage is the right column: a block that clears the float
+    '.b2-info,.b2-fx,.b2-ctl,.b2-nxhead,.b2-nx,.b2-glede{display:flow-root}'
+    '.b2-info{width:auto!important;max-width:100%!important}'
+    '}'
+    '</style>'
+)
+
+
+def game_pages():
+    out = []
+    for p in glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True):
+        parts = os.path.relpath(p, ROOT).split(os.sep)
+        if parts[0] == "dist" or "game" not in parts[:-1]:
+            continue
+        out.append(p)
+    return sorted(out)
+
+
+def main():
+    added = {"ctl": 0, "mute": 0, "desk": 0}
+    for f in game_pages():
+        s = old = open(f, encoding="utf-8", errors="replace").read()
+        if 'data-fx="playerctl2"' not in s and "</head>" in s:
+            s = s.replace("</head>", STYLE_CTL + "</head>", 1)
+            added["ctl"] += 1
+        if 'data-fx="dstage"' in s:
+            s = re.sub(r'<style data-fx="dstage">.*?</style>', STYLE_DESK, s, count=1, flags=re.S)
+        elif "</head>" in s:
+            s = s.replace("</head>", STYLE_DESK + "</head>", 1)
+            added["desk"] += 1
+        if 'data-fx="mute"' not in s and 'id="muteBtn"' in s and "</body>" in s:
+            s = s.replace("</body>", SCRIPT_MUTE + "</body>", 1)
+            added["mute"] += 1
+        if s != old:
+            open(f, "w", encoding="utf-8").write(s)
+    print("player ux: %d pages control style, %d desktop style, %d mute wired"
+          % (added["ctl"], added["desk"], added["mute"]))
+
+
+if __name__ == "__main__":
+    main()
