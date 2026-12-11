@@ -106,7 +106,19 @@ function run(){
  },true);
 }
 if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run)}else{run()}
-})();</script></head>
+})();</script><style data-fx="themevars">:root{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;--line:#DDE1E8;
+ --txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;
+ --glass:rgba(17,24,39,.05);color-scheme:light}
+@media (prefers-color-scheme:dark){
+ :root:not([data-theme="light"]){--bg1:#0B1220;--bg2:#0E1730;--bg:#0B1220;--card:#141C31;--sf:#141C31;
+  --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--onacc:#0A0A0B;--teal:#2DD4BF;
+ --glass:var(--glass);color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg1:#0B1220;--bg2:#0E1730;--bg:#0B1220;--card:#141C31;--sf:#141C31;
+ --line:#25304A;--txt:#E8ECF5;--dim:#93A0B8;--mut:#93A0B8;--acc:#C6F94D;--onacc:#0A0A0B;--teal:#2DD4BF;
+ --glass:var(--glass);color-scheme:dark}
+:root[data-theme="light"]{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;
+ --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;color-scheme:light}</style></head>
 <body data-lang="en" data-ar="https://boxgames.online/ar/game/box-tower/" data-fr="https://boxgames.online/fr/game/box-tower/"><div class="b2-pageveil" aria-hidden="true"></div>
 <div class="wrap">
 <header class="hdr">

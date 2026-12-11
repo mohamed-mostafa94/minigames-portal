@@ -107,6 +107,8 @@ STEPS = [
     # Links that go nowhere: similar-game cards for games the catalogue no longer holds,
     # language-prefixed /shared and asset paths, and icon extensions the file does not have.
     "fix_dead_links.py",
+    # A page without the palette block renders the dark fallback in both themes.
+    "fix_theme_vars.py",
 ]
 
 
