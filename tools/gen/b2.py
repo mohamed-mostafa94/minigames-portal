@@ -690,49 +690,16 @@ def _candidates():
             out.append(rev)
     return out
 
-_CAT = None
-_ABSENT = set()
-def _cat_file(rev, path):
-    """Read one page's source out of a commit, through one long-lived `git cat-file`.
-
-    This used to be `git show rev:path`, which starts a process per page: about 4,200 of
-    them per build, three languages of every game. Measured 11 December 2026 in a
-    blob-filtered clone: `b2.py game` did not finish inside 110 seconds; with one batch
-    process and the absent-commit cache below it finishes in about a second.
-    """
-    global _CAT
-    if _CAT is None or _CAT.poll() is not None:
-        _CAT = subprocess.Popen(["git", "cat-file", "--batch"], cwd=str(ROOT),
-                                stdin=subprocess.PIPE, stdout=subprocess.PIPE)
-    _CAT.stdin.write(("%s:%s\n" % (rev, path)).encode("utf-8"))
-    _CAT.stdin.flush()
-    header = _CAT.stdout.readline()
-    if not header:
-        return None
-    parts = header.split()
-    if len(parts) < 3 or parts[1] == b"missing" or parts[-1] == b"missing":
-        return None
-    size = int(parts[2])
-    data = _CAT.stdout.read(size)
-    _CAT.stdout.read(1)
-    return data.decode("utf-8", "replace")
-
-
 def read_src(path):
     tried = []
     for rev in _candidates():
-        if rev in _ABSENT:
+        r = subprocess.run(["git", "show", "%s:%s" % (rev, path)], cwd=str(ROOT),
+                           capture_output=True, text=True)
+        if r.returncode != 0:
             tried.append("%s: absent" % rev)
             continue
-        text = _cat_file(rev, path)
-        if text is None:
-            # One page per build used to ask again for a commit this clone does not have,
-            # and on a blob-filtered clone each ask was a network round trip.
-            _ABSENT.add(rev)
-            tried.append("%s: absent" % rev)
-            continue
-        if OLD_SHAPE_MARK in text:
-            return text
+        if OLD_SHAPE_MARK in r.stdout:
+            return r.stdout
         tried.append("%s: already reshaped" % rev)
     raise SystemExit("%s: no old-shape source (%s)" % (path, "; ".join(tried)))
 
