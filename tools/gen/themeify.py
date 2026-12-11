@@ -171,9 +171,9 @@ def put_control(s: str) -> str:
                 return head + tag + rest[:close] + BTN + rest[close:]
     for closer in ("</header>", "</footer>", "</body>"):
         if closer in s:
-            # No separator space on this path: fix_theme_footer strips the button again, and a
-            # space inserted before it survived every cycle, growing the page by one byte a run.
-            return s.replace(closer, BTN_CORE + closer, 1)
+            # The separator space is part of what fix_theme_footer strips, so the pair is
+            # exactly invertible: it removes the space it added, never one of the page's own.
+            return s.replace(closer, BTN + closer, 1)
     return s
 
 
