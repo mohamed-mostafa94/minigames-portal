@@ -80,7 +80,10 @@ def main():
                 item = it.get("item")
                 url = item.get("@id") if isinstance(item, dict) else item
                 parts.append('<a href="%s">%s</a>' % (url, name) if url else "<span>%s</span>" % name)
-            nav = '<nav class="crumbs" aria-label="breadcrumb">%s</nav>' % " \u2039 ".join(parts)
+            # The separator points the way the reader moves: left-to-right for en/fr,
+            # right-to-left for ar, so the arrow never points back at where you came from.
+            sep = " \u2039 " if lang_code == "ar" else " \u203a "
+            nav = '<nav class="crumbs" aria-label="breadcrumb">%s</nav>' % sep.join(parts)
             s = old = page.read_text(encoding="utf-8")
             if CRUMB.search(s):
                 s = CRUMB.sub(nav, s, count=1)
