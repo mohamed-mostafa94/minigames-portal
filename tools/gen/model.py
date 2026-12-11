@@ -1,138 +1,132 @@
 #!/usr/bin/env python3
-"""Generate a game page from the tree: one shared skeleton plus one data row per page.
+"""A game page is a shared skeleton plus named fields.
 
-The old build read its pages out of a content commit that does not exist any more, so a
-rebuild replaced the tree with a four-day-old shape. This reads the pages that are in the
-tree instead, and proves it can reproduce them byte for byte.
+The old build read its pages out of a content commit that no longer exists, so a rebuild
+replaced the tree with a four-day-old shape. This reads the pages in the tree and proves
+they can be produced from a skeleton plus a row of named fields.
 
-How it works. The first page becomes the skeleton. Every later page is diffed against the
-skeleton as it stands; each block of lines that differs becomes one placeholder, and that
-page's own block becomes its value in the row. So the skeleton keeps everything the pages
-share (head order, stylesheet, header, player script, footer, bar) and the row keeps
-everything that is that page's own (title, description, copy, facts, neighbours, media).
+Every field is named for what it is: TITLE, DESC, CANONICAL, HREFLANG, the Open Graph and
+Twitter tags, the build tags, the shelf chip, the stage title, the frame, the poster, the
+controls line, the H1, the lede, the article copy, the how-to-play block, the FAQ, the
+structured data. A page splits into a template (the skeleton, with each field's text
+replaced by @@NAME@@) and a row (the field texts). Rendering the template with the row must
+give the page back byte for byte.
 
-    python3 tools/gen/model.py --build-template game/2048/index.html ...
-    python3 tools/gen/model.py --check           # render every page, compare to the tree
+The proof is not that one page round-trips through its own row: that is copying. The proof
+is that a template built from one page renders ANOTHER page, using only that other page's
+row, byte for byte. So the number that matters is how many pages share one template.
 
-A page that renders byte-identical from the skeleton and its row is a page the tree can
-generate. A page that does not is a page whose shape is not shared, and the diff says where.
+    python3 tools/gen/model.py --split game/2048/index.html      # print slots and sizes
+    python3 tools/gen/model.py --share game/2048/index.html ...  # how many share one skeleton
 """
-import difflib
-import json
-import pathlib
 import re
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-TPL = ROOT / "tools" / "gen" / "templates" / "game-skeleton.html"
-ROWS = ROOT / "data" / "games"
+# (name, regex). Order matters only in that a field is cut out before anything inside it.
+SLOTS = [
+    ("BUILD", r'<meta name="build" content="[^"]*">'),
+    ("DEPLOY", r'<meta name="deploy-commit" content="[^"]*">'),
+    ("PRELOAD_IMAGE", r'<link rel="preload" as="image" href="[^"]*"[^>]*>'),
+    # The line that starts the game: our own engine games preload the wasm, the GamePix games
+    # preconnect to the player instead. Same slot, different platform.
+    ("PLATFORM", r'<link rel="(?:preload|preconnect|dns-prefetch)"[^>]*>(?:\s*<link rel="(?:preload|preconnect|dns-prefetch)"[^>]*>)*'),
+    # The stage's aspect comes from the poster, so it is one line of CSS per game.
+    ("ASPECT", r'\.stage-frame\{aspect-ratio:var\(--gar,[^)]*\)\}'),
+    ("ASPECT_WIDE", r'width:min\(100%,calc\(min\(84vh,1000px\) \* [0-9.]+\)\)'),
+    ("ASPECT2", r'aspect-ratio:var\(--gar,[^)]*\)'),
+    ("ASPECT3", r'aspect-ratio:var\(--gar,[^)]*\)'),
+    ("ASPECT4", r'aspect-ratio:var\(--gar,[^)]*\)'),
+    ("VIEWPORT", r'<meta name="viewport" content="[^"]*">'),
+    # The two head shapes in the tree: the older pages write lang before dir on one line, the
+    # newer ones put a blank line after the doctype and write dir first.
+    ("HEAD", r'<!DOCTYPE html>\s*<html[^>]*>'),
+    ("THEME_COLOR", r'<meta name="theme-color" content="[^"]*">'),
+    ("TITLE", r"<title>.*?</title>"),
+    ("DESC", r'<meta name="description" content=".*?">'),
+    ("CANONICAL", r'<link rel="canonical" href="[^"]*">'),
+    ("HREFLANG", r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\s*'
+                 r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\s*'
+                 r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\s*'
+                 r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">'),
+    ("OG_TITLE", r'<meta property="og:title" content=".*?">'),
+    ("OG_DESC", r'<meta property="og:description" content=".*?">'),
+    ("OG_URL", r'<meta property="og:url" content="[^"]*">'),
+    ("OG_IMAGE", r'<meta property="og:image" content="[^"]*">'),
+    ("OG_IMAGE_ALT", r'<meta property="og:image:alt" content=".*?">'),
+    ("TW_TITLE", r'<meta name="twitter:title" content=".*?">'),
+    ("TW_DESC", r'<meta name="twitter:description" content=".*?">'),
+    ("TW_IMAGE", r'<meta name="twitter:image" content="[^"]*">'),
+    ("TW_IMAGE_ALT", r'<meta name="twitter:image:alt" content=".*?">'),
+    ("CHIP", r'<span class="chip">[^<]*</span>'),
+    ("STAGE_TITLE", r'<h2 class="stage-title">.*?</h2>'),
+    ("FRAME", r"<iframe id=\"gameFrame\"[^>]*></iframe>"),
+    ("POSTER", r'<button class="poster"[^>]*>.*?</button>'),
+    ("CUE", r'<p class="up-cue"[^>]*>.*?</p>'),
+    ("CTRL", r'<div class="ctrl">.*?</div>'),
+    ("H1", r"<h1[^>]*>.*?</h1>"),
+    ("LEDE", r'<p class="lede">.*?</p>'),
+    ("JSONLD", r'<script type="application/ld\+json">.*?</script>'),
+]
 
-KEY = "@@K%03d@@"
+# The three regions of prose. Each is one field because it is written per game, not shared.
+REGIONS = [
+    ("COPY", r'<h2 class="sec">.*?(?=<h2 class="sec">How to play</h2>)'),
+    ("HOWTO", r'<h2 class="sec">How to play</h2>.*?(?=<h2 class="sec">Frequently asked)'),
+    ("FAQ", r'<h2 class="sec">Frequently asked questions</h2>.*?(?=<footer class="foot">)'),
+]
+
+
+def split(page):
+    """Page -> (template, row). A field that is not on the page is simply absent."""
+    tpl = page
+    row = {}
+    for name, pat in SLOTS + REGIONS:
+        m = re.search(pat, tpl, re.S)
+        if not m:
+            continue
+        row[name] = m.group(0)
+        tpl = tpl[:m.start()] + "@@%s@@" % name + tpl[m.end():]
+    return tpl, row
 
 
 def render(tpl, row):
     out = tpl
     for k, v in row.items():
-        out = out.replace(k, v)
+        out = out.replace("@@%s@@" % k, v)
     return out
 
 
-def placeholders(tpl):
-    return re.findall(r"@@K\d{3}@@", tpl)
-
-
-def merge(tpl, row, page):
-    """Fold one page into the skeleton. Returns (new_tpl, new_row) or None if impossible."""
-    cur = render(tpl, row)
-    a = cur.splitlines(keepends=True)
-    b = page.splitlines(keepends=True)
-    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
-    new_row = dict(row)
-    out = []
-    n = 0
-    used = set(row)
-    for op, i1, i2, j1, j2 in sm.get_opcodes():
-        if op == "equal":
-            out.extend(a[i1:i2])
-            continue
-        block_a = "".join(a[i1:i2])
-        block_b = "".join(b[j1:j2])
-        if op == "replace" and block_a in used:
-            # The same block already has a placeholder: reuse it only if this page's value
-            # is the same, otherwise the skeleton needs a finer split and we refuse.
-            key = next(k for k in row if row[k] == block_a)
-            if row[key] != block_b:
-                return None
-            out.append(key)
-            continue
-        while KEY % n in used:
-            n += 1
-        key = KEY % n
-        new_row[key] = block_b
-        used.add(key)
-        out.append(key)
-    return "".join(out), new_row
-
-
 def main(argv):
-    if "--check" in argv:
-        tpl = TPL.read_text(encoding="utf-8")
-        ok = bad = 0
-        for p in sorted(ROWS.glob("*.json")):
-            row = json.loads(p.read_text(encoding="utf-8"))
-            page = (ROOT / row["_page"]).read_text(encoding="utf-8")
-            got = render(tpl, row)
-            if got == page:
+    args = [a for a in argv[1:] if a.endswith(".html")]
+    mode = argv[1] if len(argv) > 1 else ""
+    if mode == "--split":
+        page = open(args[0], encoding="utf-8").read()
+        tpl, row = split(page)
+        print("page %d bytes" % len(page))
+        print("skeleton %d bytes, %d fields, variable %d bytes (%.0f%% of the page is skeleton)"
+              % (len(tpl), len(row), len(page) - len(tpl), 100.0 * len(tpl) / len(page)))
+        for k, v in sorted(row.items(), key=lambda kv: -len(kv[1])):
+            print("  %-14s %6d bytes" % (k, len(v)))
+        print("round trip:", render(tpl, row) == page)
+        return 0
+    if mode == "--share":
+        first = None
+        ok = 0
+        for p in args:
+            page = open(p, encoding="utf-8").read()
+            tpl, row = split(page)
+            if first is None:
+                first = tpl
+                print("template from %s: %d bytes, %d fields" % (p, len(tpl), len(row)))
+            if tpl == first:
                 ok += 1
             else:
-                bad += 1
-                print("MISMATCH", row["_page"])
-        print("identical %d / %d" % (ok, ok + bad))
-        return 0 if not bad else 1
-
-    pages = [a for a in argv[1:] if a.endswith(".html")]
-    tpl = (ROOT / pages[0]).read_text(encoding="utf-8")
-    refused = []
-    for _pass in range(4):
-        grew = False
-        for p in pages:
-            page = (ROOT / p).read_text(encoding="utf-8")
-            got = merge(tpl, {}, page)
-            if got is None:
-                if p not in refused:
-                    refused.append(p)
-                continue
-            new_tpl, _row = got
-            if new_tpl != tpl:
-                tpl = new_tpl
-                grew = True
-        if not grew:
-            break
-    rows = {}
-    for p in pages:
-        if p in refused:
-            continue
-        page = (ROOT / p).read_text(encoding="utf-8")
-        got = merge(tpl, {}, page)
-        if got is None or got[0] != tpl:
-            refused.append(p)
-            continue
-        rows[p] = got[1]
-    TPL.parent.mkdir(parents=True, exist_ok=True)
-    TPL.write_text(tpl, encoding="utf-8")
-    ROWS.mkdir(parents=True, exist_ok=True)
-    for p, r in rows.items():
-        r = dict(r)
-        r["_page"] = p
-        slug = p.split("/")[-2]
-        lang = p.split("/")[0] if p.split("/")[0] in ("ar", "fr") else "en"
-        (ROWS / ("%s.%s.json" % (slug, lang))).write_text(
-            json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print("skeleton %d bytes, %d placeholders, %d rows, %d refused"
-          % (len(tpl), len(placeholders(tpl)), len(rows), len(refused)))
-    for p in refused:
-        print("REFUSED", p)
-    return 0
+                d = next((i for i in range(min(len(tpl), len(first))) if tpl[i] != first[i]), None)
+                print("  differs:", p, "at byte", d)
+        print("share one skeleton: %d / %d" % (ok, len(args)))
+        return 0
+    print(__doc__)
+    return 2
 
 
 if __name__ == "__main__":
