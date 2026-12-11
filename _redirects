@@ -118,3 +118,5 @@
 /game/worms-zone* /category/shooting/ 301
 /ar/game/worms-zone* /ar/category/shooting/ 301
 /fr/game/worms-zone* /fr/category/shooting/ 301
+/proto/* /404.html 404
+/tools/* /404.html 404
