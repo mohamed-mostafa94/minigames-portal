@@ -403,3 +403,14 @@ compared, which is why it survived so long.
 Dates come from `tools/gen/build_stamp.py` (the commit date being built) or from
 the data itself. `add_games.py` and `build_articles.py` used `date.today()` for
 sitemap `<lastmod>` and were fixed; `make_sitemaps.py` already carries no stamp.
+
+## An unreferenced asset is not an unused one
+
+Before deleting or ignoring a file because no page names it, remember that a page
+can reach an asset without its filename ever appearing in the HTML: a CSS rule, a
+script that builds a URL from a slug, a srcset, a manifest. On 11 Dec a set of 1,200
+icon files was judged "not referenced by any page, so harmless to delete". Sixty of
+them were the publisher's own artwork and the listing cards were meant to point at
+them; the cards had been falling back to older generated tiles, which is why the art
+looked wrong. The check that works is comparing what the live site actually serves
+against what the tree would serve, not grepping for a filename.
