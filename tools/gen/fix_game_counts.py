@@ -26,10 +26,19 @@ def cat_count(href):
     return len(grid_slugs(p.read_text(encoding="utf-8")))
 
 
+HOME = {"index.html", "ar/index.html", "fr/index.html"}
+
+
+def site_total():
+    return len(grid_slugs((ROOT / "games/index.html").read_text(encoding="utf-8")))
+
+
 def fix(path):
     p = ROOT / path
     s = p.read_text(encoding="utf-8")
-    total = len(grid_slugs(s))
+    # A home page shows a chosen shelf, so its own grid count is not the site total: the line
+    # has to agree with the "All games" chip beside it, which is the site total.
+    total = site_total() if path in HOME else len(grid_slugs(s))
     out = s
     lead = re.search(r'<div class="b2-lead">.*?</div>', out, re.S)
     if lead and total:
