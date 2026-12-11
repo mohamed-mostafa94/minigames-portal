@@ -100,6 +100,10 @@ STEPS = [
     "new_game_tiles.py",
     "add_listing_cards.py",
     "fix_game_counts.py",
+    # The PC-only badge and the noscript fallback links are both generated facts: the class
+    # comes from control-allowance.tsv, the href has to be absolute to work from a shelf URL.
+    "fix_kb_badge.py",
+    "fix_noscript_hrefs.py",
 ]
 
 
