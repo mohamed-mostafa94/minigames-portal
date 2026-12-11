@@ -34,8 +34,13 @@ billiard-blitz-challenge (8-ball-pool).
 5. **Catalogue.** Entry in tools/gen/catalogue.json: slug, cat, label,
    title{en,ar,fr}, listed_in, name{en,ar,fr}. Title casing follows the
    publisher's exact English casing.
-6. **Listing cards.** `python3 tools/gen/add_games.py <slug> ...` adds the
-   icard to the seven listing pages and refuses a slug already listed.
+6. **Tiles, listing cards, counts.** `python3 tools/gen/new_game_tiles.py <slug>`
+   writes the two tile files from the provider icon when the game has none yet,
+   `python3 tools/gen/add_listing_cards.py` puts the card on every listing page and
+   in the three search indexes (idempotent: a page that already links the slug is
+   left alone), and `python3 tools/gen/fix_game_counts.py` recounts every lead and
+   chip number from the grid under it. `add_games.py` is retired: it looked for the
+   old icard markup and crashed.
 7. **Sitemaps.** `python3 tools/gen/make_sitemaps.py` regenerates
    sitemap-games.xml from the catalogue.
 8. **Check.** tools/gen/check_page.py enforces the 550-word floor and bans
