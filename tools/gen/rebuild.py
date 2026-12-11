@@ -89,6 +89,8 @@ STEPS = [
     # The owned-game page is its own template: no duplicate fact table, working icons.
     "fix_own_template.py",
     "fix_ld_json.py",
+    # No page claims a Google Play build unless it links to one.
+    "drop_play_claim.py",
 ]
 
 
