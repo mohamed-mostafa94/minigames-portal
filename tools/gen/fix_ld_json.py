@@ -17,9 +17,17 @@ BLOCK = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re
 DICT_REPR = re.compile(r"\{'en':\s*\"([^\"]*)\",\s*'ar':\s*\"([^\"]*)\",\s*'fr':\s*\"([^\"]*)\"\}")
 
 
+DOUBLE = "https://boxgames.online//"
+
+
 def repair(raw: str) -> str:
     """Replace a pasted dict repr with the English name it was holding."""
     return DICT_REPR.sub(lambda m: m.group(1), raw)
+
+
+def unlink_double(raw: str) -> str:
+    """One slash, not two: a doubled path indexes as a second copy of the page."""
+    return raw.replace(DOUBLE, DOUBLE[:-1])
 
 
 def main() -> int:
@@ -31,9 +39,11 @@ def main() -> int:
         def sub(m):
             nonlocal blocks
             blocks += 1
-            raw = m.group(2)
+            raw = unlink_double(m.group(2))
             try:
                 json.loads(raw)
+                if raw != m.group(2):
+                    return m.group(1) + raw + m.group(3)
                 return m.group(0)
             except ValueError:
                 pass
