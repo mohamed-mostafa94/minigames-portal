@@ -34,7 +34,9 @@ CSS = ('<style data-fx="dayframe">'
 def main() -> int:
     n = 0
     for f in ROOT.rglob("*.html"):
-        if ".git" in f.parts:
+        # proto/ is the other side's runtime, built and routed by them: our shell
+        # classes mean nothing there, so injecting them is noise in someone else's file.
+        if ".git" in f.parts or "proto" in f.parts:
             continue
         s = f.read_text(encoding="utf-8")
         if "</head>" not in s:
