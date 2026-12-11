@@ -173,5 +173,31 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
   <a href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M20 20l-4.4-4.4"/></svg>Search</a>
 </nav>
 </div>
-<style data-fx="tileframe">/* the frame belongs to the card, not to the artwork */.b2-c .b2-art{position:relative;container-type:inline-size}.b2-c .b2-art::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 calc(4.6cqw) #FAF4E1;pointer-events:none;z-index:3}/* the art is cropped inside the card so a border a publisher painted into the image falls   outside the visible box: without this a GamePix cover shows its own white edge plus the   cream band and reads twice as thick as our full-bleed art */.b2-c .b2-art img{transform:scale(1.1);transform-origin:center}</style><style data-fx="density">@media(min-width:760px){.b2-g{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px;padding:0 12px 16px}.b2-g .b2-c .b2-nm{font-size:11.5px}}@media(min-width:1024px){.b2-g{grid-template-columns:repeat(8,minmax(0,1fr))}}@media(min-width:1280px){.b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 10px;padding:0 24px 24px}}</style></body>
+<style data-fx="tileframe">/* the frame belongs to the card, not to the artwork */.b2-c .b2-art{position:relative;container-type:inline-size}.b2-c .b2-art::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 calc(4.6cqw) #FAF4E1;pointer-events:none;z-index:3}/* the art is cropped inside the card so a border a publisher painted into the image falls   outside the visible box: without this a GamePix cover shows its own white edge plus the   cream band and reads twice as thick as our full-bleed art */.b2-c .b2-art img{transform:scale(1.1);transform-origin:center}</style><style data-fx="density">@media(min-width:760px){.b2-g{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px;padding:0 12px 16px}.b2-g .b2-c .b2-nm{font-size:11.5px}}@media(min-width:1024px){.b2-g{grid-template-columns:repeat(8,minmax(0,1fr))}}@media(min-width:1280px){.b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 10px;padding:0 24px 24px}}</style><script data-fx="themesync">(function(){var K='bg_theme';
+function groups(){return [].slice.call(document.querySelectorAll('#thmSeg,#themeSeg'))}
+function mode(){try{var v=localStorage.getItem(K);return (v==='light'||v==='dark')?v:'system'}catch(e){return 'system'}}
+function resolve(m){if(m==='light'||m==='dark')return m;return (window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}
+function paint(){var c=mode();groups().forEach(function(g){[].forEach.call(g.querySelectorAll('[data-t]'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-t')===c?'true':'false')})})}
+function apply(m){try{if(m==='system')localStorage.removeItem(K);else localStorage.setItem(K,m)}catch(e){}
+document.documentElement.setAttribute('data-theme',resolve(m));paint()}
+function closeAll(){groups().forEach(function(x){x.removeAttribute('data-open')})}
+document.addEventListener('click',function(e){
+var b=e.target.closest?e.target.closest('[data-t]'):null;
+if(!b){closeAll();return}
+var g=b.closest('#thmSeg,#themeSeg');if(!g)return;
+e.preventDefault();
+var s=b.closest('#thmSeg');
+if(s&&!s.hasAttribute('data-open')&&b.getAttribute('aria-pressed')==='true'){s.setAttribute('data-open','1');return}
+apply(b.getAttribute('data-t'));closeAll()},false);
+document.addEventListener('keydown',function(e){
+if(e.key!=='Escape'&&e.keyCode!==27)return;
+if(!document.querySelector('#thmSeg[data-open],#themeSeg[data-open]'))return;
+closeAll();var g=document.getElementById('thmSeg');
+if(g){var a=g.querySelector('[aria-pressed="true"]');if(a&&a.focus)a.focus()}
+e.preventDefault()},false);
+window.addEventListener('resize',function(){closeAll()},false);
+paint();
+if(window.matchMedia){var mq=matchMedia('(prefers-color-scheme: dark)');
+var on=function(){if(mode()==='system')document.documentElement.setAttribute('data-theme',resolve('system'))};
+if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)mq.addListener(on)}})();</script></body>
 </html>

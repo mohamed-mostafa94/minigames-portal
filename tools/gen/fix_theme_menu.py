@@ -72,6 +72,12 @@ def main():
             s = STYLE_RE.sub(lambda m: CSS, s, count=1)
         if 'data-fx="themesync"' in s:
             s = SCRIPT_RE.sub(lambda m: JS, s, count=1)
+        # the owned-product template carries the same .thm markup but none of the styling
+        # or the behaviour, so it is given both here
+        if 'data-fx="theme"' not in s and 'class="thm"' in s and "</head>" in s:
+            s = s.replace("</head>", CSS + "</head>", 1)
+        if 'data-fx="themesync"' not in s and 'data-t="' in s and "</body>" in s:
+            s = s.replace("</body>", JS + "</body>", 1)
         if s != old:
             open(f, "w", encoding="utf-8").write(s)
             pages += 1
