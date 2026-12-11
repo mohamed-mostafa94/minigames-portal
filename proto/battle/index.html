@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>صلاح الدين</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; color: #f3ead6; font-family: "Noto Kufi Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+    background: radial-gradient(ellipse at 50% 35%, #6b5434 0%, #3a2c1a 55%, #1d150b 100%); -webkit-user-select: none; user-select: none; }
+  main { height: 100%; display: grid; place-items: center; padding: 12px; box-sizing: border-box; }
+  .wrap { width: min(620px, 100%); text-align: center; }
+  h1 { margin: 0; font-size: clamp(34px, 9vw, 58px); color: #d8b46a; letter-spacing: .03em; text-shadow: 0 3px 18px #000a; }
+  p.sub { margin: 6px 0 18px; opacity: .8; font-size: 14px; }
+  .modes { display: flex; gap: 12px; }
+  a.mode { flex: 1; display: block; text-decoration: none; color: inherit; padding: 16px 12px; border-radius: 16px; border: 1px solid #8d7650;
+    background: rgba(36, 28, 17, .9); box-shadow: 0 6px 22px #0007; }
+  a.mode.main { border-color: #d8b46a; background: rgba(70, 52, 26, .92); }
+  a.mode b { display: block; font-size: 20px; color: #d8b46a; margin-bottom: 6px; }
+  a.mode small { display: block; font-size: 12.5px; line-height: 1.6; opacity: .85; }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 18px; }
+  .langs button { font: inherit; color: inherit; min-height: 38px; padding: 0 14px; border-radius: 19px; border: 1px solid #8d7650; background: rgba(36,28,17,.9); font-size: 13px; cursor: pointer; }
+  .langs button.on { background: #d8b46a; color: #2a2115; font-weight: 700; }
+  @media (max-width: 520px) { .modes { flex-direction: column; } }
+  a.mode:active { transform: scale(.98); }
+</style>
+</head>
+<body>
+<main><div class="wrap">
+  <h1 data-i18n="title">صلاح الدين</h1>
+  <p class="sub" data-i18n="subtitle">حروب الأيوبيين والصليبيين</p>
+  <div class="modes">
+    <a class="mode main" href="castle.html"><b data-i18n="modeCastle">ابنِ قلعتك</b><small data-i18n="modeCastleText">اختار جيشك، وابني قلعتك واقتصادك وسورك، ودافع ضد الكمبيوتر وهاجمه.</small></a>
+    <a class="mode" href="castle.html?mode=battle"><b data-i18n="modeBattle">معركة سريعة</b><small data-i18n="modeBattleText">رتّب فرقك في الميدان واشتبك مع جيش الفرنجة على طول.</small></a>
+  </div>
+  <div class="langs" id="langs"></div>
+</div></main>
+<script type="module">
+import { LANGS, LANG, setLang, paint, L } from './realm/i18n.js?v=b12';
+const box = document.getElementById('langs');
+function draw() {
+  paint(); document.title = L('title');
+  box.innerHTML = LANGS.map(l => `<button data-lang="${l.id}" class="${l.id === LANG ? 'on' : ''}">${l.name}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.onclick = () => { setLang(b.dataset.lang); draw(); });
+}
+draw();
+</script>
+</body>
+</html>

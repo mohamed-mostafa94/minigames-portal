@@ -1328,3 +1328,12 @@ proto/battle/soldiers.js
 proto/battle/sound.js
 proto/battle/three.module.js
 proto/battle/units.js
+proto/battle/castle.html
+proto/battle/index.html
+proto/battle/realm/crowd.js
+proto/battle/realm/defs.js
+proto/battle/realm/game.js
+proto/battle/realm/i18n.js
+proto/battle/realm/models.js
+proto/battle/realm/sound.js
+proto/battle/realm/world.js
