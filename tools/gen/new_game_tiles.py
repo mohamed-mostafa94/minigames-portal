@@ -8,6 +8,7 @@ from the provider icon for the same game id that the page embeds.
 
 Idempotent: a slug whose two files already exist is skipped.
     python3 tools/gen/new_game_tiles.py grim-spell table-tennis-rivals
+    python3 tools/gen/new_game_tiles.py      # every SPECS slug that has no tiles yet
 """
 import io, pathlib, re, sys, urllib.request
 from PIL import Image
@@ -24,19 +25,33 @@ QUALITY = 82
 def gid(slug):
     m = re.search(r"gamemonetize\.co/([a-z0-9]+)/", SPECS[slug]["embed"])
     if not m:
-        raise SystemExit("no gamemonetize id for %s" % slug)
+        raise ValueError("no gamemonetize id")
     return m.group(1)
 
 
+def has_tiles(slug):
+    """Any version counts: a game whose tiles were converted to v8 does not need v11."""
+    return (any(ICONS.glob("%s-120.v*.*" % slug)) and any(ICONS.glob("%s-240.v*.*" % slug)))
+
+
 def main(slugs):
+    if not slugs:
+        slugs = [s for s in SPECS if not has_tiles(s)]
+        if not slugs:
+            print("tiles: every SPECS slug already has both files")
+            return
     for slug in slugs:
         small = ICONS / ("%s-120.%s.webp" % (slug, VER))
         big = ICONS / ("%s-240.%s.png" % (slug, VER))
         if small.exists() and big.exists():
             print("%-22s tiles already present" % slug)
             continue
-        url = "https://img.gamemonetize.com/%s/512x512.jpg" % gid(slug)
-        raw = urllib.request.urlopen(url, timeout=30).read()
+        try:
+            url = "https://img.gamemonetize.com/%s/512x512.jpg" % gid(slug)
+            raw = urllib.request.urlopen(url, timeout=30).read()
+        except Exception as exc:  # a rebuild box without network must still finish
+            print("%-22s SKIPPED: %s" % (slug, exc))
+            continue
         im = Image.open(io.BytesIO(raw)).convert("RGB")
         if im.width != im.height:
             side = min(im.size)

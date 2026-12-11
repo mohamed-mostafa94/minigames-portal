@@ -91,6 +91,12 @@ STEPS = [
     "fix_ld_json.py",
     # No page claims a Google Play build unless it links to one.
     "drop_play_claim.py",
+    # A game page nobody links to is a dead page: the tile files the cards point at, then the
+    # card itself on every listing and in the search index, then the numbers over the grids.
+    # add_games.py is retired: it looked for the old icard markup and crashed on every run.
+    "new_game_tiles.py",
+    "add_listing_cards.py",
+    "fix_game_counts.py",
 ]
 
 
