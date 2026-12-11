@@ -2715,6 +2715,9 @@ def build(slug, lang, dry=False):
                               '<td style="%s;color:var(--txt)">%s</td></tr>'
                               % (_cell, "" if i else "border-top:0", a, _cell, b)
                               for i, (a, b) in enumerate(trows))))
+    # the owned layout already states every one of these facts in its info cards
+    if 'class="info-card"' in s:
+        info_table = ""
     if '<div class="b2-gh">' in s:
         s = s.replace('<div class="b2-gh">', info_table + '<div class="b2-gh">', 1)
     elif '<div class="article">' in s:
