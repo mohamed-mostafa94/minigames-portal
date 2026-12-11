@@ -92,6 +92,9 @@ place looks exactly like a 301 to the right one.
         those tags.
     tools/gen/make_sitemaps.py
         Rebuilds the sitemaps from the pages that exist.
+    tools/gen/add_ratings.py
+        Writes the visitor rating placeholder and its script tag into every game page, in
+        all three languages. See "the visitor rating control" below.
     tools/gen/stamp_build.py <content sha>
         Writes the build tag every page carries, so the served build can be identified.
     tools/gen/catalogue.json
@@ -237,6 +240,38 @@ page whose Arabic reads like translated English is worse than no page.
 
 The gates: whether a game responds to touch, whether it needs a keyboard, whether it is
 worth publishing at all. These are recorded decisions, not settings.
+
+## The visitor rating control (11 December 2026)
+
+Every game page carries one hidden placeholder and one deferred script tag, and nothing else:
+
+    <div class="rt-sig" id="rate" data-g="<slug>" hidden></div>
+    <script src="/assets/site.rate.<hash>.js?v=<hash>" defer></script>
+
+The control itself - its styles, the five stars, the counts and the copy in all three
+languages - is built by that one script, so no page carries a second copy of it. The
+placeholder stays hidden until /api/sig answers with real numbers: a page whose store is down
+shows nothing at all rather than a dead control or a row of empty stars.
+
+The store is `functions/api/sig.js`: one D1 table, one row per visitor per game per kind,
+keyed `(game, visitor, kind)`, so a visitor has at most one star and one like/dislike per game
+and every write is an atomic upsert. The visitor is a `bgv` cookie the endpoint sets on the
+first vote, and a value of 0 removes that vote. Aggregates are cached at the edge for 60
+seconds and carry no per-visitor data. The write rate limit is per isolate and in memory,
+which stops scripted stuffing but is not a global quota.
+
+`tools/gen/add_ratings.py` writes the placeholder and the tag into every game page and is
+idempotent. When the script changes, rename it to the new content hash and run the generator
+again: it replaces the old tag instead of leaving a second one behind.
+
+Why the earlier attempt is not the model for this one: a widget shipped on 759 of 1407 pages,
+drew its stars as the ★ character in a webfont some browsers do not have (so it painted as
+empty boxes), and showed no numbers behind it. The stars here are inline SVG, so no font can
+break them, and the counts come from the store or are not shown.
+
+`tools/gen/add_signals.py` is retired. It still runs the rotate-cue gate, but it no longer
+writes a widget: it only ever added one to a page that already carried `class="b2-sig"`, and
+no page does. Do not point it at the new markup.
 
 ## Accounts
 
