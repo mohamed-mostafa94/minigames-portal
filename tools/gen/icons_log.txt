@@ -1,8 +1,7 @@
-no PIL: No module named 'PIL'
-PIL=False
+PIL=True
 slugs 380
 slugs with icon files 478
 downloaded 375 fail 0
-written 0 skipped_no_icon_file 0
+written 756 skipped_no_icon_file 0
 skipped sample []
-fail sample [('10x10-block-puzzle-classic-120', "[Errno 2] No such file or directory: 'ffmpeg'"), ('10x10-block-puzzle-classic-240', "[Errno 2] No such file or directory: 'ffmpeg'"), ('1941-frozen-front-120', "[Errno 2] No such file or directory: 'ffmpeg'"), ('1941-frozen-front-240', "[Errno 2] No such file or directory: 'ffmpeg'"), ('2-player-red-blue-pirates-120', "[Errno 2] No such file or directory: 'ffmpeg'"), ('2-player-red-blue-pirates-240', "[Errno 2] No such file or directory: 'ffmpeg'"), ('2048-120', "[Errno 2] No such file or directory: 'ffmpeg'"), ('2048-240', "[Errno 2] No such file or directory: 'ffmpeg'"), ('2048-x2-merge-blocks-120', "[Errno 2] No such file or directory: 'ffmpeg'"), ('2048-x2-merge-blocks-240', "[Errno 2] No such file or directory: 'ffmpeg'")]
+fail sample []
