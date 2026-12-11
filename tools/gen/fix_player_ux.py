@@ -35,6 +35,8 @@ STYLE_CTL = (
     'inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;'
     'left:auto!important;z-index:auto!important;width:auto!important;height:auto!important;'
     'min-width:44px;min-height:44px}'
+    # a button the page hid stays hidden: the display rule below would otherwise show it
+    '.stage-bar .bar-btn[hidden],.stage-bar .expand-btn[hidden],.stage-bar .mute-btn[hidden]{display:none!important}'
     '.stage-bar #closeBtn{order:-1;margin-inline-start:0!important;margin-inline-end:auto!important}'
     '.stage-bar .mute-btn{margin-inline-start:auto!important;margin-inline-end:0!important}'
     # the glyph sits in the middle of its button, not a few pixels low
@@ -61,23 +63,37 @@ SCRIPT_MUTE = (
 STYLE_DESK = (
     '<style data-fx="dstage">'
     '@media (min-width:1024px){'
-    # Only the template that has a game card and a facts table. The owned-game page
-    # (arrowmiz) is a different shape and keeps its own layout.
-    'body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow{float:inline-start;width:fit-content;'
-    'max-width:52%;margin:0 0 18px 0;margin-inline-end:22px}'
+    # One centred column. The game is first and as large as the screen height allows;
+    # every other block sits underneath it, never beside it. Floating the card and
+    # flowing the rest around it pushed the whole page to one edge and left the other
+    # half empty, and its flow-root overrides broke the related-games grid.
+    'body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow{float:none!important;'
+    'width:fit-content!important;max-width:calc(100% - 48px)!important;margin:16px auto 0!important}'
+    # --gar is declared on the stage itself, so the width is worked out there and the card
+    # simply wraps it: the frame matches the game, with no letterbox to fill in
+    # the frame takes the shape of what is in it: the poster before play, the game while
+    # playing. A fixed game ratio letterboxed the 4:3 poster art into a portrait frame.
     'body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow .stage{'
-    'width:calc((64vh - 60px) * var(--garp,var(--gcardr,1)) + 2px);max-width:100%;margin-inline:0}'
+    'width:calc(min(80vh,880px) * var(--gar,4/3) + 2px)!important;'
+    'max-width:100%!important;margin-inline:auto!important}'
     '.poster-bg:not(.poster-bg-blur){object-fit:contain!important;object-position:center!important;'
     'filter:none!important;-webkit-filter:none!important;transform:none!important}'
     '.poster-bg-blur{object-fit:cover!important;'
     'filter:blur(24px) saturate(1.15) brightness(.55)!important;'
     'transform:scale(1.2)!important;pointer-events:none}'
     '.poster-veil{background:linear-gradient(rgba(13,7,36,.18),rgba(13,7,36,.42))!important}'
-    'body:has(.b2-gcard) .b2-info,body:has(.b2-gcard) .b2-fx,body:has(.b2-gcard) .b2-ctl,'
-    'body:has(.b2-gcard) .b2-nxhead,body:has(.b2-gcard) .b2-nx,body:has(.b2-gcard) .b2-glede'
-    '{display:flow-root}'
-    'body:has(.b2-gcard) .b2-info{width:min(100%,470px)!important;max-width:100%!important;'
-    'margin-inline:0!important}'
+    # the page reads as one centred column of the same width
+    'body:has(.b2-gcard) .crumbs,body:has(.b2-gcard) .shr,body:has(.b2-gcard) .rt-sig,'
+    'body:has(.b2-gcard) .b2-glede,body:has(.b2-gcard) .b2-fx,body:has(.b2-gcard) .b2-ctl,'
+    'body:has(.b2-gcard) .b2-gh{width:min(calc(100% - 48px),760px)!important;'
+    'max-width:760px!important;margin-inline:auto!important}'
+    'body:has(.b2-gcard) .b2-nxhead,body:has(.b2-gcard) .b2-nx{'
+    'width:min(calc(100% - 48px),1100px)!important;max-width:1100px!important;'
+    'margin-inline:auto!important}'
+    # related games: a grid of rows, not one long stack
+    'body:has(.b2-gcard) .b2-nx{display:grid!important;'
+    'grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:1px!important}'
+    'body:has(.b2-gcard) .b2-nx > a:nth-child(n+9){display:none!important}'
     '}'
     '</style>'
 )
@@ -91,8 +107,11 @@ STYLE_POSTER = (
     '.poster-bg:not(.poster-bg-blur){object-fit:contain!important;object-position:center!important;'
     'filter:none!important;-webkit-filter:none!important;transform:none!important}'
     # the band behind the poster is the same art, enlarged and blurred, so the frame is never black
-    '.poster-bg-blur{object-fit:cover!important;filter:blur(24px) saturate(1.15) brightness(.55)!important;'
-    'transform:scale(1.2)!important;pointer-events:none}'
+    # the band behind the poster is the same art enlarged and blurred, so the frame is never
+    # black: this needs both classes to outrank the contain rule that matches every .poster-bg
+    '.poster-bg.poster-bg-blur{object-fit:cover!important;object-position:50% 50%!important;'
+    'filter:blur(24px) saturate(1.15) brightness(.62)!important;'
+    'transform:scale(1.15)!important;pointer-events:none}'
     # the two related rows are two rows, not one line on top of itself
     '.b2-nxhead{display:flex!important;flex-wrap:wrap!important;gap:6px 10px!important;'
     'align-items:baseline!important;justify-content:space-between!important}'

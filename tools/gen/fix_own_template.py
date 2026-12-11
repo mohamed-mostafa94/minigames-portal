@@ -20,13 +20,23 @@ ROOT = "/downloads/mp"
 STYLE_OWNDESK = (
     '<style data-fx="owndesk">'
     '@media (min-width:1024px){'
-    # this page was capped at 1060px and its frame came out phone-sized on a desktop
-    'body:has(.side) .wrap{max-width:1280px}'
-    'body:has(.side) .layout{grid-template-columns:minmax(0,7fr) minmax(320px,4fr)!important;'
-    'gap:22px!important;align-items:start!important}'
-    'body:has(.side) .stage-frame{height:min(74vh,720px)!important;width:auto!important;'
+    # Same shape as every other game page: one centred column, the game first and as
+    # large as the screen height allows, the info cards underneath it, then the games
+    # that come next as rows. The wide two-column version is gone.
+    'body:has(.side) .wrap{display:block!important}'
+    'body:has(.side) .layout{display:block!important}'
+    'body:has(.side) .layout .stage{'
+    'width:min(calc(100% - 48px),calc(min(80vh,880px) * var(--gar,4/3) + 2px))!important;'
+    'max-width:100%!important;margin:16px auto 0!important;position:relative!important;'
+    'top:0!important;justify-self:auto!important}'
+    'body:has(.side) .stage-frame{height:auto!important;width:100%!important;'
     'max-width:100%!important;aspect-ratio:var(--gar,4/3)!important;margin-inline:auto!important}'
-    'body:has(.side) .stage-frame iframe{width:100%!important;height:100%!important}'
+    'body:has(.side) .side{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;'
+    'gap:14px!important;margin:18px auto 0!important;'
+    'width:min(calc(100% - 48px),1100px)!important}'
+    'body:has(.side) .igrid{grid-template-columns:repeat(8,minmax(0,1fr))!important;'
+    'width:min(calc(100% - 48px),1100px)!important;margin-inline:auto!important}'
+    'body:has(.side) .igrid > :nth-child(n+17){display:none!important}'
     '}'
     '</style>'
 )
@@ -39,6 +49,8 @@ STYLE_ICONS = (
     'stroke-linejoin:round!important}'
     '.bnav svg{width:20px!important;height:20px!important}'
     '.b2-gbar svg,.mnu-btn svg,.b2-lgb svg,.thm-b svg{width:18px!important;height:18px!important}'
+    # the bar sits on a dark strip, so its buttons cannot inherit the page text colour
+    '.stage-bar .bar-btn,.stage-bar .expand-btn,.stage-bar .mute-btn{color:#F2EFFA!important}'
     '</style>'
 )
 
