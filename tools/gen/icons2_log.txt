@@ -1,0 +1,5 @@
+PIL=True
+slugs 380
+slugs to do 375 refs 1531
+written 1531 fail 0
+fail sample []
