@@ -28,7 +28,15 @@ def icon_ver(slug):
                 best = int(m.group(1))
         _ICONV[slug] = "v%d" % best if best else "v2"
     return _ICONV[slug]
-SRC = "1d6ea8395d5d2dc4f8324c2213719547adc53ae5"
+# The commit the template reads its old-shape pages from. It has to be a commit that exists
+# in this repository. The value here was 1d6ea839, a hash that was written once and never
+# pushed: nothing in the repository or on the remote has it, so every page lookup became a
+# failed network fetch (measured 11 December 2026: b2 did not finish in 110 seconds, and the
+# site could not be rebuilt from the repository at all).
+#
+# The default is the last content commit whose pages are still in the old shape, which this
+# repository does hold. Override it with B2_SRC to build from a different content commit.
+SRC = os.environ.get("B2_SRC") or "986afcf33859145b791b00187f2ed09deb346ec5"
 CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
 _gp = ROOT / "tools" / "gen" / "game_patch.css"
 GAME_PATCH = _gp.read_text(encoding="utf-8") if _gp.exists() else ""
