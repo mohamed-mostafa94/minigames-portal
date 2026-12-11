@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-11T11:31:22Z UTC | 465 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-11T11:45:13Z UTC | 466 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -267,6 +267,7 @@ moto-maniac-2
 moto-x3m-spooky-land
 mummy-land
 my-parking-lot
+neo-traffic-rider-championship
 neon-blitz
 nest-quest
 network-puzzle
