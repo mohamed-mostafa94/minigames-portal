@@ -1,0 +1,5 @@
+pip 26.2.2 from /home/codespace/.python/current/lib/python3.14/site-packages/pip (python 3.14)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+PIL 13.0.0
