@@ -79,9 +79,14 @@ STYLE_DESK = (
 
 STYLE_POSTER = (
     '<style data-fx="poster2">'
-    # The poster art is shown whole and sharp at every width: no cover crop, no blur.
-    '.poster-bg{object-fit:contain!important;object-position:center!important;'
+    # The poster art is sharp, and it fills its frame: no blur, and no black bands from
+    # letterboxing. The frame is a little narrower than the 3:4 art, so cover trims a
+    # sliver off the sides instead of banding the top and bottom.
+    '.poster-bg{object-fit:cover!important;object-position:center!important;'
     'filter:none!important;-webkit-filter:none!important;transform:none!important}'
+    # the two related rows are two rows, not one line on top of itself
+    '.b2-nxhead{display:flex!important;flex-wrap:wrap!important;gap:6px 10px!important;'
+    'align-items:baseline!important;justify-content:space-between!important}'
     '.poster-veil{background:linear-gradient(rgba(13,7,36,.22),rgba(13,7,36,.52))!important}'
     # The turn-your-phone cue is a row above the frame, never a strip laid over it.
     '.up-cue{position:relative!important;z-index:3!important;flex:0 0 auto!important;'
