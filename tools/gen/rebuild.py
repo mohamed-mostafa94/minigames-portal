@@ -76,6 +76,7 @@ STEPS = [
     "dedupe_facts_strip.py",
     "fix_card_icons.py",
     "restore_card_art_live.py",
+    "fix_listing_chrome.py",
     # Last, so it validates what every other step produced: a block that is not
     # JSON is structured data Google never reads.
     "fix_ld_json.py",
