@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
         <span class="poster-veil" aria-hidden="true"></span>
         <span class="play-circle"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
         <span class="play-label">العب الآن</span>
-        <span class="play-sub">مجانية • تعمل مباشرة في المتصفح • نسخة الهاتف على Google Play</span>
+        <span class="play-sub">مجانية • تعمل مباشرة في المتصفح</span>
       </button>
     </div>
     
