@@ -79,6 +79,7 @@ STEPS = [
     "fix_listing_chrome.py",
     # Last, so it validates what every other step produced: a block that is not
     # JSON is structured data Google never reads.
+    "remove_rating_widget.py",
     "fix_ld_json.py",
 ]
 
