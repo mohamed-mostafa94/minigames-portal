@@ -60,3 +60,4 @@ body.expanded .stage-bar .chip,body.expanded .stage-bar .stage-title{display:non
 .thm[data-open="1"] .thm-b[data-t="light"]{top:calc(100% + 48px)}
 .thm[data-open="1"] .thm-b[data-t="dark"]{top:calc(100% + 94px)}
 .thm[data-open="1"] .thm-b + .thm-b{box-shadow:0 -1px 0 var(--line,#DDE1E8)}}
+@media(max-width:759px){.stage-frame:has(> .poster:not([hidden])){min-height:236px!important}}
