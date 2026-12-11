@@ -21,6 +21,8 @@ git apply "$PATCH"
 python3 tools/gen/fix_player_ux.py
 python3 tools/gen/fix_kb_gate.py
 python3 tools/gen/fix_theme_vars.py
+python3 tools/gen/fix_chip_fade.py
+python3 tools/gen/fix_icon_version_match.py
 python3 tools/gen/fix_noscript_hrefs.py
 python3 tools/gen/fix_dead_links.py
 python3 tools/gen/add_listing_cards.py

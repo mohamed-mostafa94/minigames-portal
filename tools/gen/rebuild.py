@@ -109,6 +109,9 @@ STEPS = [
     "fix_dead_links.py",
     # A page without the palette block renders the dark fallback in both themes.
     "fix_theme_vars.py",
+    # The chip fade is the page colour, and a card shows the icon the listing shows.
+    "fix_chip_fade.py",
+    "fix_icon_version_match.py",
 ]
 
 
