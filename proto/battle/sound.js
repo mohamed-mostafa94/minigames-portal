@@ -8,25 +8,14 @@ export function createSound() {
     const AC = window.AudioContext || window.webkitAudioContext;
     const ctx = new AC();
     const master = ctx.createGain();
-    const volume = 0.61;
-    master.gain.value = volume;
+    master.gain.value = 0.85;
     const limiter = ctx.createDynamicsCompressor();
     limiter.threshold.value = -3; limiter.knee.value = 3; limiter.ratio.value = 12;
     limiter.attack.value = 0.002; limiter.release.value = 0.18;
     master.connect(limiter).connect(ctx.destination);
 
     let muted = false;
-    const setMuted = v => { muted = v; master.gain.value = muted ? 0 : volume; return muted; };
-
-    let nextContact = -1, nextFall = -1;
-    let lastClash = -1;
-    // Rate limits apply only to audio, not to damage or animation.
-    function contactGain(t, strength) {
-        if (t < nextContact) return 0;
-        nextContact = t + 0.115;
-        const swell = 0.70 + 0.30 * Math.cos(t * 0.87);
-        return strength * swell;
-    }
+    const setMuted = v => { muted = v; master.gain.value = muted ? 0 : 0.85; return muted; };
 
     // a short noise buffer, reused by every synthesised sound
     const noise = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.4), ctx.sampleRate);
@@ -96,12 +85,7 @@ export function createSound() {
         o.connect(g).connect(master); o.start(t); o.stop(t + 0.15);
     }
     // an arrow landing: a dull thud with no ring, so a hit does not read as a sword clash
-    function thud(t, gain = 0.4, pitch = 1, paired = false) {
-        if (!paired) {
-            if (t < nextFall) return;
-            nextFall = t + 0.13;
-        }
-        gain *= 0.47;
+    function thud(t, gain = 0.4, pitch = 1) {
         markCue('impact-thud', t);
         const n = ctx.createBufferSource(); n.buffer = noise;
         const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 700 * pitch;
@@ -123,8 +107,6 @@ export function createSound() {
     // body behind it. A shield gets the recorded clash instead; steel on steel is the only
     // thing on this field that rings
     function bite(t, gain = 0.3, pitch = 1, heavy = 0) {
-        gain = contactGain(t, gain * 0.55);
-        if (!gain) return;
         markCue('impact-bite', t);
         const n = ctx.createBufferSource(); n.buffer = noise;
         const bp = ctx.createBiquadFilter(); bp.type = 'bandpass';
@@ -134,7 +116,7 @@ export function createSound() {
         ng.gain.exponentialRampToValueAtTime(gain * (0.75 + 0.45 * heavy), t + 0.003);
         ng.gain.exponentialRampToValueAtTime(0.0001, t + 0.045 + 0.03 * heavy);
         n.connect(bp).connect(ng).connect(master); n.start(t); n.stop(t + 0.11);
-        thud(t + 0.004, gain * (0.85 + 0.45 * heavy), 0.78 * pitch, true);
+        thud(t + 0.004, gain * (0.85 + 0.45 * heavy), 0.78 * pitch);
     }
 
     // ---- recorded sounds
@@ -153,45 +135,14 @@ export function createSound() {
     function play(kind, gain = 0.6, rate = 1, at) {
         const list = buf[kind];
         if (!list || !list.length) return null;
-        let i = (Math.random() * list.length) | 0;
-        if (kind === 'clash') {
-            gain = contactGain(at ?? ctx.currentTime, gain * 0.54);
-            if (!gain) return null;
-            if (i === lastClash && list.length > 1) i = (i + 1) % list.length;
-            lastClash = i;
-        }
         const s = ctx.createBufferSource();
-        s.buffer = list[i];
+        s.buffer = list[(Math.random() * list.length) | 0];
         s.playbackRate.value = rate * (0.94 + Math.random() * 0.12);
         const g = ctx.createGain(); g.gain.value = gain;
         s.connect(g).connect(master);
         markCue(kind === 'arrow' ? 'arrow-flight' : kind, at ?? ctx.currentTime);
         if (at === undefined) s.start(); else s.start(at);
         return s;
-    }
-
-    const recorded = {};
-    let roundSources = new Set();
-    const loading = {};
-    for (const name of ['neigh','hooves','shout','talk']) {
-        loading[name] = fetch(`${SFX}recorded-${name}.ogg`).then(r => r.ok ? r.arrayBuffer() : null)
-            .then(a => a && ctx.decodeAudioData(a)).then(b => { if (b) recorded[name] = b; }).catch(() => {});
-    }
-    function recordedCue(name, gain, delay = 0) {
-        if (!recorded[name]) {
-            const pending = roundSources, until = performance.now() + 1400;
-            loading[name]?.then(() => {
-                if (pending === roundSources && recorded[name] && performance.now() < until) recordedCue(name, gain, delay);
-            });
-            return false;
-        }
-        const source = ctx.createBufferSource(), amp = ctx.createGain();
-        source.buffer = recorded[name]; amp.gain.value = gain * 0.66;
-        source.connect(amp).connect(master);
-        roundSources.add(source);
-        source.onended = () => { roundSources.delete(source); source.disconnect(); amp.disconnect(); };
-        source.start(ctx.currentTime + delay);
-        return true;
     }
 
     const DRUM_FADE = 0.18;
@@ -239,9 +190,6 @@ export function createSound() {
         return r.arrayBuffer().then(a => ctx.decodeAudioData(a));
     }).catch(() => null);
     function resetDrums() {
-        for (const source of roundSources) { try { source.stop(); } catch {} }
-        roundSources = new Set();
-        nextContact = nextFall = -1; lastClash = -1;
         drumRound++;
         drumOpen = false;
         drumLocked = true;
@@ -262,7 +210,7 @@ export function createSound() {
             const t = ctx.currentTime;
             source.buffer = buffer; source.loop = true;
             gain.gain.setValueAtTime(0, t);
-            gain.gain.linearRampToValueAtTime(0.37, t + 0.12);
+            gain.gain.linearRampToValueAtTime(0.50, t + 0.09);
             source.connect(gain).connect(master);
             token.source = source; token.gain = gain;
             source.onended = () => {
@@ -302,5 +250,5 @@ export function createSound() {
         return d.stream;
     }
 
-    return { ctx, ready, drumReady, resetDrums, startDrums, cutoffDrums, drumState, bird, horseShift, cueTimeline, recordedCue, resume, hoof, boot, bow, thud, bite, play, tap, setMuted, isMuted: () => muted, falloff };
+    return { ctx, ready, drumReady, resetDrums, startDrums, cutoffDrums, drumState, bird, horseShift, cueTimeline, resume, hoof, boot, bow, thud, bite, play, tap, setMuted, isMuted: () => muted, falloff };
 }

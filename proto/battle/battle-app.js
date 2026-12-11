@@ -4,7 +4,7 @@ import * as THREE from './three.module.js?v=b11dec-a';
 import { M, buildUnit, groundHeight, bow, blade, setHeadMode, disposeUnit } from './units.js?v=b11dec-a';
 import { buildGround, skyDome, sun, SUN_OFFSET, createField } from './field.js?v=b11dec-a';
 import { citadelScene } from './citadel.js?v=b11dec-a';
-import { createSound } from './sound.js?v=b18-audio2';
+import { createSound } from './sound.js?v=b11dec-a';
 
 const BUILD = 'b11dec-a';
 window.__BUILD = BUILD;
@@ -483,7 +483,7 @@ function alignOne(u) {
 function alignWeapons() { for (const u of units) alignOne(u); }
 
 const hero = () => 'ayyubid-horsearcher';
-let openSoundBeat = 0, crowdShouted = false;
+let openSoundBeat = 0;
 const OPEN_SOUND = [0.18, 0.80, 2.32, 4.70];
 function approachSound() {
     const t = OPEN_SOUND[openSoundBeat];
@@ -495,8 +495,6 @@ function approachSound() {
         if (hs.length) {
             const u = hs[cue === 0 ? 0 : hs.length - 1], p = u.mesh.position;
             const g = snd.falloff(Math.hypot(p.x - cam.tx, p.z - cam.tz));
-            if (cue === 0) snd.recordedCue('neigh', 0.55 * g);
-            if (cue === 2) snd.recordedCue('hooves', 0.43 * g);
             snd.horseShift(at, 0.15 * g);
         }
     }
@@ -504,7 +502,7 @@ function approachSound() {
 function build() {
     if (bannerTimer) { clearTimeout(bannerTimer); bannerTimer = null; }
     banner.className = '';
-    openSoundBeat = 0; crowdShouted = false;
+    openSoundBeat = 0;
     snd.resetDrums();
     field.reset();
     paused = false;
@@ -627,7 +625,6 @@ function beginBattle() {
     started = true;
     snd.resume();
     snd.startDrums(() => +elapsed.toFixed(3));
-    snd.recordedCue('talk', 0.25, 0.14);
     startEl.classList.add('off');
     chargeUsed = false;
     if (speedBtn) speedBtn.classList.remove('hide');
@@ -754,7 +751,7 @@ function silentSound() {
     const noop = () => null, p = Promise.resolve(0);
     return { ctx: { currentTime: 0, state: 'closed' }, ready: p,
         resume: () => {}, hoof: noop, boot: noop, bow: noop, thud: noop, play: noop,
-        tap: () => {}, resetDrums: noop, startDrums: noop, cutoffDrums: noop, drumState: noop, bird: noop, horseShift: noop, recordedCue: noop,
+        tap: () => {}, resetDrums: noop, startDrums: noop, cutoffDrums: noop, drumState: noop, bird: noop, horseShift: noop,
         setMuted: v => v, isMuted: () => true, falloff: () => 0 };
 }
 let snd;
@@ -1137,7 +1134,6 @@ function applyStrikes() {
     const batch = strikeBatch;
     strikeBatch = [];
     snd.cutoffDrums(+elapsed.toFixed(3));
-    if (!crowdShouted) { crowdShouted = true; snd.recordedCue('shout', 0.49, 0.19); }
     // what each man was doing when the blows landed, read before anything changes
     const pre = new Map();
     for (const s of batch) if (!pre.has(s.tg)) pre.set(s.tg, s.tg.swing);

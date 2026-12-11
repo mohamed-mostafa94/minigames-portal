@@ -27,6 +27,10 @@ TAG_RE = re.compile(r'^<meta name="build" content="[^"]*">\n', re.M)
 COMMIT_TAG = '<meta name="deploy-commit" content="%s">'
 COMMIT_RE = re.compile(r'^<meta name="deploy-commit" content="[^"]*">\n', re.M)
 CHARSET_RE = re.compile(r'^<meta charset="[^"]*">\n', re.M)
+# A vendor build can carry <head> on its own line with no charset meta. Two of the
+# from-box-games pages do, and refusing the whole deploy over them left every other page
+# unstamped. The tag goes right after <head> there instead.
+HEAD_RE = re.compile(r'^[ \t]*<head[^>]*>\n', re.M)
 
 
 def html_files():
@@ -68,7 +72,8 @@ def _put(src, pattern, line, anchor):
 def stamp(path, sha, commit):
     with open(path, encoding="utf-8") as fh:
         src = fh.read()
-    state, src = _put(src, TAG_RE, TAG % sha, CHARSET_RE)
+    anchor = CHARSET_RE if CHARSET_RE.search(src) else HEAD_RE
+    state, src = _put(src, TAG_RE, TAG % sha, anchor)
     if src is None:
         return state, None
     state2, src = _put(src, COMMIT_RE, COMMIT_TAG % commit, TAG_RE)

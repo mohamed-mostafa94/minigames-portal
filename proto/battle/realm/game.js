@@ -1,0 +1,3049 @@
+// صلاح الدين: ابنِ قلعتك. The castle game: a keep, peasants round the fire, workshops whose men
+// walk every load from the work to the store, walls of fired brick, and a computer lord across
+// the river who builds the same way and comes for you.
+import * as THREE from '../three.module.js?v=b11dec-a';
+import * as W from './world.js?v=b25';
+import { createCrowd, createHerds } from './crowd.js?v=b25';
+import { makeBuilding, materials, setStock } from './models.js?v=b25';
+const SIEGE = ['mangonel', 'springald', 'ballista'];
+const NEWT = ['cav', 'slinger', 'naft', 'assassin'];
+import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b25';
+import * as SND from './sound.js?v=b25';
+import { createHeroes } from './hero.js?v=b25';
+import { createFish, createFlocks, graze, boatModel, createWeather } from './life.js?v=b25';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b25';
+const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
+const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
+
+const BUILD = 'b12';
+window.__BUILD = BUILD;
+const $ = (id) => document.getElementById(id);
+const q = new URLSearchParams(location.search);
+// every figure on the field stands for a company of men: the counts the player reads are men
+const MEN = 50;
+const menN = n => (Math.max(0, Math.round(n)) * MEN).toLocaleString('en-US');
+let fpsCap = 30;
+
+// ---------------------------------------------------------------- renderer and scene
+const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.18;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+const FOG = new THREE.Color('#cfc6ad');
+scene.fog = new THREE.Fog(FOG, 110, 300);
+scene.background = FOG;
+const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.5, 700);
+
+// light: a warm afternoon sun from the west, a cool sky, warm bounce off the ground
+const SUN_DIR = new THREE.Vector3(-0.62, 0.62, 0.32).normalize();
+scene.add(new THREE.HemisphereLight('#d4e2ee', '#8a7a58', 0.62));
+const sun = new THREE.DirectionalLight('#ffe0b0', 2.9);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.04;
+const sc = sun.shadow.camera; sc.left = -45; sc.right = 45; sc.top = 45; sc.bottom = -45; sc.near = 1; sc.far = 220;
+scene.add(sun, sun.target);
+const fill = new THREE.DirectionalLight('#b8c8d8', 0.25); fill.position.set(40, 30, -30); scene.add(fill);
+
+function skyDome() {
+    const c = document.createElement('canvas'); c.width = 16; c.height = 256;
+    const x = c.getContext('2d');
+    const g = x.createLinearGradient(0, 0, 0, 256);
+    g.addColorStop(0, '#5b84a8'); g.addColorStop(0.35, '#91aec4'); g.addColorStop(0.5, '#c9cfc6'); g.addColorStop(0.56, '#d8cdb2'); g.addColorStop(1, '#cfc6ad');
+    x.fillStyle = g; x.fillRect(0, 0, 16, 256);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+    const m = new THREE.Mesh(new THREE.SphereGeometry(500, 24, 16), new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, fog: false, depthWrite: false }));
+    m.renderOrder = -10;
+    return m;
+}
+const sky = skyDome();
+scene.add(sky);
+
+// ---------------------------------------------------------------- the land
+const terrain = W.buildTerrain();
+scene.add(terrain);
+const water = W.buildWater();
+scene.add(water);
+W.plantTrees();
+const forest = W.buildForest(W.trees);
+scene.add(forest);
+scene.add(W.buildScatter());
+const crowd = createCrowd(scene);
+const heroes = createHeroes(scene);
+const fishes = createFish(scene, W);
+const flocks = createFlocks(scene);
+const weather = createWeather(scene);
+const sheep = [], camels = [];
+const herdsView = createHerds(scene);
+const MAT = materials();
+
+// land beyond the edge, so the view never runs off into empty sky
+{
+    const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d');
+    x.fillStyle = '#a99a6c'; x.fillRect(0, 0, 256, 256);
+    for (let i = 0; i < 2600; i++) { x.fillStyle = `rgba(${90 + Math.random() * 60},${85 + Math.random() * 50},${50 + Math.random() * 30},0.35)`; x.fillRect(Math.random() * 256, Math.random() * 256, 2 + Math.random() * 4, 2 + Math.random() * 4); }
+    const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(60, 60); t.colorSpace = THREE.SRGBColorSpace;
+    const sh = new THREE.Shape([new THREE.Vector2(-800, -800), new THREE.Vector2(800, -800), new THREE.Vector2(800, 800), new THREE.Vector2(-800, 800)]);
+    const HB = W.HALF - 1; sh.holes.push(new THREE.Path([new THREE.Vector2(-HB, -HB), new THREE.Vector2(-HB, HB), new THREE.Vector2(HB, HB), new THREE.Vector2(HB, -HB)]));
+    const og = new THREE.ShapeGeometry(sh);
+    const uv = og.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, (uv.getX(i) + 800) / 1600, (uv.getY(i) + 800) / 1600);
+    const outer = new THREE.Mesh(og, new THREE.MeshStandardMaterial({ map: t, roughness: 1 }));
+    outer.rotation.x = -Math.PI / 2; outer.position.y = -0.2; outer.receiveShadow = true; outer.renderOrder = -1;
+    scene.add(outer);
+}
+// the day turns slowly (eight minutes) and never too dark to play; the year turns every twenty
+const SEASON_TINT = [['#ffffff'], ['#f2e6a8'], ['#ffaa55'], ['#d6dccc']];
+let seasonI = -1;
+const hemiLight = scene.children.find(o => o.isHemisphereLight);
+const SUN_DAY = new THREE.Color('#ffe0b0'), SUN_DUSK = new THREE.Color('#ff9a5a'), SUN_NIGHT = new THREE.Color('#8aa0d8');
+const FOG_DAY = new THREE.Color(FOG), FOG_NIGHT = new THREE.Color('#5a6478');
+function seasonTick(dt) {
+    if (!S.sides[0]) return;
+    const day = (S.t / 480) % 1;                       // 0 dawn, .25 noon, .5 dusk, .75 night
+    const h = Math.sin(day * Math.PI * 2);             // the sun's height
+    const lightK = 0.55 + 0.45 * Math.max(0, h);       // never darker than about half
+    sun.intensity = 2.9 * (0.35 + 0.65 * Math.max(0, h)) + 0.25;
+    sun.color.copy(SUN_DAY).lerp(h < 0.25 ? (h < 0 ? SUN_NIGHT : SUN_DUSK) : SUN_DAY, h < 0.25 ? Math.min(1, (0.25 - h) * 3) : 0);
+    if (hemiLight) hemiLight.intensity = 0.62 * lightK + 0.1;
+    scene.fog.color.copy(FOG_DAY).lerp(FOG_NIGHT, Math.max(0, -h) * 0.7);
+    scene.background = scene.fog.color;
+    // the season: the foliage colour of the trees
+    const si = Math.floor(S.t / 300) % 4;
+    if (si !== seasonI) {
+        seasonI = si;
+        const [a] = SEASON_TINT[si];
+        for (const m of forest.userData.foliage || []) if (m.material && m.material.color) m.material.color.set(a);
+        if (S.t > 5) toast(L('season' + si));
+    }
+}
+
+// ---------------------------------------------------------------- state
+const S = { t: 0, speed: 1, paused: true, over: false, sides: [], buildings: [], people: [], deer: [], arrows: [], nextId: 1, msg: [],
+    glory: 0, record: { won: 0, lost: 0, streak: 0, attackWins: 0 }, lv: { keep: 1, walls: 1, spear: 1, archer: 1, sword: 1, work: 1, lord: 1 },
+    battle: null, battleN: 0, giftT: 90 };
+// levels: the player's are bought with glory, the computer's grow with the battles fought
+const MAXLV = 5;
+function lvOf(side, key) { return side === 0 ? (S.lv[key] || 1) : Math.min(MAXLV, 1 + Math.floor(S.battleN / 2)); }
+function hpMul(side, key, per) { return 1 + per * (lvOf(side, key) - 1); }
+function buildingMul(side, kind) { return kind === 'keep' ? hpMul(side, 'keep', 0.25) : /wall|gate|tower/.test(kind) ? hpMul(side, 'walls', 0.25) : 1; }
+function troopKey(p) { return p.role === 'lord' ? 'lord' : p.troop; }
+function dmgOf(p) { const tr = TROOPS[p.troop]; return tr.dmg * hpMul(p.side, troopKey(p), p.role === 'lord' ? 0.2 : 0.15); }
+function workMul(side) { return 1 / hpMul(side, 'work', 0.12); }
+const byId = new Map();
+function newSide(id, style, ai) {
+    const res = {};
+    for (const k of Object.keys(RES)) res[k] = 0;
+    Object.assign(res, { gold: 0, wood: 100, bricks: 40, iron: 10, bread: 40, spear: 4, bow: 2 });
+    return { id, style, ai, res, popularity: 62, tax: ai ? 1 : 0, keep: null, fire: null, foodT: 0, armyT: 0, waveT: 0, lord: null, plan: 0, buildT: 0, rally: null, lost: false };
+}
+
+// ---------------------------------------------------------------- buildings
+function footprintCells(i0, j0, w, d) {
+    const out = [];
+    for (let j = j0; j < j0 + d; j++) for (let i = i0; i < i0 + w; i++) out.push([i, j]);
+    return out;
+}
+function centreOf(i0, j0, w, d) {
+    return [-W.HALF + (i0 + w / 2) * W.CELL, -W.HALF + (j0 + d / 2) * W.CELL];
+}
+// why a building cannot stand here, or null when it can
+function placeProblem(side, kind, i0, j0) {
+    const def = DEF[kind];
+    if (i0 < 1 || j0 < 1 || i0 + def.w > W.N - 1 || j0 + def.d > W.N - 1) return L('pOut');
+    let clay = 0, iron = 0, shore = 0;
+    const cells = footprintCells(i0, j0, def.w, def.d);
+    for (const [i, j] of cells) {
+        const k = W.idx(i, j), f = W.flags[k];
+        if (f & (W.F_WATER | W.F_FORD | W.F_EDGE)) return L('pWater');
+        if (W.occ[k] >= 0) return L('pBuilding');
+        if ((f & W.F_TREE) && W.trees[W.treeAt[k]] && W.trees[W.treeAt[k]].alive) return L('pTrees');
+        if (f & W.F_CLAY) clay++;
+        if (f & W.F_IRON) iron++;
+        if (f & W.F_SHORE) shore++;
+    }
+    // woodcutters cost nothing, so a castle can never be stuck without wood; but only so many, more as the work upgrade grows
+    if (def.max) { const cap = maxOf(kind); if (S.buildings.filter(b => b.side === side && b.kind === kind && b.alive).length >= cap) return L('pMax', cap); }
+    if (def.need === 'clay' && clay < cells.length / 2) return L('pClay');
+    if (def.need === 'iron' && iron < cells.length / 2) return L('pIron');
+    if (def.need === 'shore' && !shore) return L('pShore');
+    // own land: within reach of the keep
+    const [x, z] = centreOf(i0, j0, def.w, def.d);
+    const k = S.sides[side].keep;
+    if (k && Math.hypot(x - k.x, z - k.z) > 70) return L('pFar');
+    // the ground must not be too steep
+    let lo = 99, hi = -99;
+    for (const [i, j] of cells) { const [cx, cz] = W.cellCenter(i, j); const h = W.groundHeight(cx, cz); lo = Math.min(lo, h); hi = Math.max(hi, h); }
+    if (hi - lo > (kind === 'mine' ? 6 : 2.4)) return L('pSteep');
+    return null;
+}
+function canAfford(side, cost, times = 1) {
+    const r = S.sides[side].res;
+    for (const [k, v] of Object.entries(cost)) if (r[k] < v * times) return false;
+    return true;
+}
+function pay(side, cost, times = 1) { const r = S.sides[side].res; for (const [k, v] of Object.entries(cost)) r[k] -= v * times; }
+function maxOf(kind) { return DEF[kind].max + 2 * Math.max(0, ((S.lv && S.lv.work) || 1) - 1); }
+function costText(cost) {
+    const parts = Object.entries(cost).filter(([, v]) => v > 0).map(([k, v]) => `${v} ${rn(k)}`);
+    return parts.length ? parts.join(' · ') : L('free');
+}
+
+function addBuilding(side, kind, i0, j0, instant = false) {
+    const def = DEF[kind];
+    const [x, z] = centreOf(i0, j0, def.w, def.d);
+    const cells = footprintCells(i0, j0, def.w, def.d);
+    // level the ground under it to the mean height, and blend the edge
+    let sum = 0;
+    for (const [i, j] of cells) { const [cx, cz] = W.cellCenter(i, j); sum += W.groundHeight(cx, cz); }
+    const y = kind === 'mine' ? W.groundHeight(x, z) : Math.max(W.WATER_Y + 0.15, sum / cells.length);
+    const x0 = x - def.w, x1 = x + def.w, z0 = z - def.d, z1 = z + def.d;
+    if (kind !== 'mine') { W.levelGround(x0, z0, x1, z1, y); W.refreshTerrain(terrain, x0, z0, x1, z1); }
+    const mesh = makeBuilding(kind, S.sides[side].style);
+    mesh.position.set(x, y, z);
+    if (kind === 'wall') {
+        // a wall block turns to run along its neighbours
+        mesh.rotation.y = wallTurn(i0, j0, side);
+    }
+    if (kind === 'dock') {
+        // the jetty points at the nearest open water
+        let best = null, bd = 1e9;
+        for (let a = 0; a < 24; a++) for (const r of [4, 6, 8, 10]) { const px = x + Math.cos(a / 24 * 6.283) * r, pz = z + Math.sin(a / 24 * 6.283) * r; if (W.groundHeight(px, pz) < W.WATER_Y - 0.5 && r < bd) { bd = r; best = [px, pz]; } }
+        if (best) mesh.rotation.y = Math.atan2(best[0] - x, best[1] - z) + Math.PI;
+    }
+    scene.add(mesh);
+    const hp0 = Math.round(def.hp * buildingMul(side, kind));
+    const b = { id: S.nextId++, side, kind, def, i0, j0, x, z, y, mesh, hp: hp0, maxHp: hp0, rise: instant ? 1 : 0, worker: null, alive: true,
+        note: '', t: 0, grow: 0, busy: 0, cells };
+    for (const [i, j] of cells) W.occ[W.idx(i, j)] = b.id;
+    S.buildings.push(b); byId.set(b.id, b);
+    if (kind === 'dock') { const bm = boatModel(); scene.add(bm); b.boat = { mesh: bm, state: 'home', t: 0, x, z, home: null, catch: 0 }; placeBoatHome(b); }
+    if (kind === 'sheepfold') for (let n = 0; n < 7; n++) sheep.push({ fold: b, hx: x, hz: z, x: x + (Math.random() - 0.5) * 5, z: z + (Math.random() - 0.5) * 5, y: y, rot: Math.random() * 6, tx: x, tz: z, t: Math.random() * 4, walk: 0, phase: 0, range: 2.6, speed: 0.6, size: 0.9 + Math.random() * 0.2 });
+    if (!instant) mesh.scale.y = 0.02;
+    // fix the figures already standing where the ground moved
+    for (const p of S.people) if (Math.abs(p.x - x) < def.w + 2 && Math.abs(p.z - z) < def.d + 2) p.y = W.groundHeight(p.x, p.z);
+    return b;
+}
+function wallTurn(i, j) {
+    const n = (a, b) => { const k = W.idx(i + a, j + b); return W.inGrid(i + a, j + b) && W.occ[k] >= 0 && byId.get(W.occ[k]) && /wall|gate|tower/.test(byId.get(W.occ[k]).kind); };
+    return (n(0, 1) || n(0, -1)) && !(n(1, 0) || n(-1, 0)) ? Math.PI / 2 : 0;
+}
+// the point in front of a building's door where a man stands to come and go
+function doorOf(b) {
+    const zf = b.z + b.def.d * W.CELL / 2 + 0.9;
+    return [b.x + (b.kind === 'keep' ? 0 : 0), Math.min(W.HALF - 4, zf)];
+}
+function removeBuilding(b, ruined = false) {
+    if (!b.alive) return;
+    b.alive = false;
+    if (b.boat) { scene.remove(b.boat.mesh); b.boat = null; }
+    for (let i = sheep.length - 1; i >= 0; i--) if (sheep[i].fold === b) sheep.splice(i, 1);
+    for (const [i, j] of b.cells) W.occ[W.idx(i, j)] = -1;
+    if (b.worker) { releaseWorker(b.worker); b.worker = null; }
+    if (ruined) {
+        b.fallT = 0;
+        dust(b.x, b.y + 1, b.z, 14, 2.5);
+    } else { scene.remove(b.mesh); }
+    S.buildings = S.buildings.filter(o => o !== b);
+    if (b.kind === 'keep') {
+        // the keep can fall and the war goes on: it is lost with the lord
+        void 0;
+    }
+}
+function storesOf(side, kind) { return S.buildings.filter(b => b.side === side && b.kind === kind && b.alive && b.rise >= 1); }
+function nearestStore(side, kind, x, z) {
+    let best = null, bd = 1e9;
+    for (const b of storesOf(side, kind)) { const d = Math.hypot(b.x - x, b.z - z); if (d < bd) { bd = d; best = b; } }
+    // no armoury or granary yet: the goods go to the stockpile meanwhile, so nothing waits
+    if (!best && kind !== 'stockpile') return nearestStore(side, 'stockpile', x, z);
+    return best;
+}
+
+// ---------------------------------------------------------------- people
+const ROLE_FIG = { peasant: 'peasant' };
+function addPerson(side, role, x, z, fig = 'peasant') {
+    const p = { id: S.nextId++, side, role, x, z, y: W.groundHeight(x, z), rot: Math.random() * 6, path: null, pi: 0, speed: 2.5, queue: [], act: null,
+        carry: null, carryN: 0, home: null, hp: 40, maxHp: 40, dead: false, deadT: 0, troop: null, cool: 0, target: null, order: null, repath: 0, thinkT: Math.random() };
+    p.fig = crowd.add(fig, x, p.y, z);
+    S.people.push(p);
+    return p;
+}
+function setFig(p, name) { crowd.swap(p.fig, name); }
+function addSoldier(side, troop, x, z) {
+    const tr = TROOPS[troop], sd = S.sides[side];
+    const p = addPerson(side, 'soldier', x, z, tr.fig[sd.style]);
+    p.troop = troop; p.hp = p.maxHp = Math.round(tr.hp * hpMul(side, troop, 0.15)); p.speed = tr.speed; p.post = [x, z];
+    p.rot = side === 0 ? 0.6 : 3.7;
+    return p;
+}
+
+// the cost of stepping onto a cell for this person
+function passFor(p) {
+    const side = p.side, breach = p.role === 'soldier' || p.role === 'lord';
+    return (k) => {
+        const f = W.flags[k];
+        if (f & (W.F_WATER | W.F_EDGE)) return -1;
+        const bid = W.occ[k];
+        if (bid >= 0) {
+            const b = byId.get(bid);
+            if (!b || !b.alive) return 0;
+            if (b.kind === 'campfire') return 0.5;
+            if (b.def.moat) return 4;
+            if (b.kind === 'farm') return 0.3;
+            if (b.def.gate && b.side === side) return 0;
+            if (breach && b.side !== side && p.order === 'attack') return /wall|gate/.test(b.kind) ? 14 : 30;
+            return -1;
+        }
+        return (f & W.F_TREE) ? 0.4 : (f & W.F_FORD ? 1.5 : 0);
+    };
+}
+function walkTo(p, x, z) {
+    const r = W.findPath(p.x, p.z, x, z, passFor(p));
+    p.path = r.pts; p.pi = 0; p.pathCells = r.cells;
+    if (!p.path.length) p.path = [[x, z]];
+    return r.reached;
+}
+// a queue of small steps is how every working man is run: walk here, work so long, call this
+const A = {
+    walk: (x, z) => ({ do: 'walk', x, z }),
+    work: (t, pose = 'work', fx = null, fz = null) => ({ do: 'work', t, pose, fx, fz }),
+    call: (f) => ({ do: 'call', f }),
+    until: (f, note) => ({ do: 'until', f, note })
+};
+function stepPerson(p, dt) {
+    if (!p.act) {
+        p.act = p.queue.shift() || null;
+        if (!p.act) return false;
+        if (p.act.do === 'walk') walkTo(p, p.act.x, p.act.z);
+        if (p.act.do === 'work') p.act.left = p.act.t;
+    }
+    const a = p.act;
+    if (a.do === 'walk') {
+        if (moveAlong(p, dt)) { p.act = null; p.fig.walk = 0; }
+    } else if (a.do === 'work') {
+        p.fig.pose = a.pose; p.fig.walk = 0;
+        p.fig.workT += dt;
+        if (a.fx !== null) faceTo(p, a.fx, a.fz, dt);
+        a.left -= dt;
+        if (a.pose === 'work' && Math.floor((a.left + dt) * 1.75) !== Math.floor(a.left * 1.75)) workSound(p);
+        if (a.left <= 0) { p.act = null; p.fig.pose = 'stand'; }
+    } else if (a.do === 'call') {
+        p.act = null;
+        const ok = a.f(p);
+        if (ok === false) { p.queue.length = 0; }
+    } else if (a.do === 'until') {
+        p.fig.pose = 'stand'; p.fig.walk = 0;
+        a.wait = (a.wait || 0) - dt;
+        if (a.wait <= 0) {
+            a.wait = 0.8;
+            if (a.f(p)) p.act = null; else if (p.home) p.home.note = a.note || '';
+        }
+    }
+    return true;
+}
+function faceTo(p, x, z, dt) {
+    const want = Math.atan2(x - p.x, z - p.z);
+    const d = Math.atan2(Math.sin(want - p.rot), Math.cos(want - p.rot));
+    p.rot += d * Math.min(1, dt * 8);
+}
+// a straight line between two points crosses only open ground
+function clearWay(p, x0, z0, x1, z1) {
+    const pass = p._pass || (p._pass = passFor(p));
+    const d = Math.hypot(x1 - x0, z1 - z0), n = Math.ceil(d / 0.8);
+    for (let i = 1; i < n; i++) {
+        const [ci, cj] = W.cellOf(x0 + (x1 - x0) * i / n, z0 + (z1 - z0) * i / n);
+        if (!W.inGrid(ci, cj)) return false;
+        const c = pass(W.idx(ci, cj));
+        if (c < 0 || c > 1) return false;
+    }
+    return true;
+}
+// a cell this man may not simply walk into: water, a building, or the enemy's wall until it is broken
+function solidFor(p, x, z) {
+    const [i, j] = W.cellOf(x, z);
+    if (!W.inGrid(i, j)) return true;
+    const k = W.idx(i, j), bid = W.occ[k];
+    if (bid < 0) return false;
+    const b = byId.get(bid);
+    if (!b || !b.alive || !/wall|gate|tower/.test(b.kind)) return false;
+    return !(b.def.gate && b.side === p.side);
+}
+function moveAlong(p, dt) {
+    if (!p.path || p.pi >= p.path.length) return true;
+    // skip the next corner when the one after it can be reached in a straight line
+    if (p.pi + 1 < p.path.length && (p.smoothT = (p.smoothT || 0) - dt) <= 0) {
+        p.smoothT = 0.25;
+        const [nx, nz] = p.path[p.pi + 1];
+        if (Math.hypot(nx - p.x, nz - p.z) < 14 && clearWay(p, p.x, p.z, nx, nz)) p.pi++;
+    }
+    const [tx, tz] = p.path[p.pi];
+    const dx = tx - p.x, dz = tz - p.z, d = Math.hypot(dx, dz);
+    const ck = W.idx(...W.cellOf(p.x, p.z)), cb = W.occ[ck] >= 0 ? byId.get(W.occ[ck]) : null;
+    let step = p.speed * dt * (W.flags[ck] & W.F_FORD ? 0.6 : 1) * (cb && cb.def.moat ? 0.35 : 1);
+    const nx = d <= step ? tx : p.x + dx / d * step, nz = d <= step ? tz : p.z + dz / d * step;
+    // never through a wall: a short cut that runs into one becomes a proper path (through the gate or the breach)
+    if ((p.role === 'soldier' || p.role === 'lord') && !p.climb && (W.cellOf(nx, nz)[0] !== W.cellOf(p.x, p.z)[0] || W.cellOf(nx, nz)[1] !== W.cellOf(p.x, p.z)[1]) && solidFor(p, nx, nz) && !solidFor(p, p.x, p.z)) {
+        const cellOnPath = p.pathCells && p.pathCells[p.pi] === W.idx(...W.cellOf(nx, nz));
+        if (!cellOnPath) { if ((p.repath || 0) <= 0) { const last = p.path[p.path.length - 1]; walkTo(p, last[0], last[1]); p.repath = 1; } p.fig.walk = 0; return false; }
+        p.fig.walk = 0; return false;   // the wall on the path: he stands and breaks it (soldierTick does the striking)
+    }
+    const lastStep = p.pi === p.path.length - 1;
+    if (d <= step || (lastStep && d < 0.9 && (p.role === 'soldier' || p.role === 'lord'))) { if (d <= step) { p.x = tx; p.z = tz; } p.pi++; }
+    else { p.x = nx; p.z = nz; }
+    p.y = W.groundHeight(p.x, p.z);
+    if (p.y < W.WATER_Y) p.y = W.WATER_Y - 0.35;   // wading the ford
+    faceTo(p, tx, tz, dt);
+    p.fig.walk = 1;
+    p.fig.phase += step / 0.95 * Math.PI;
+    if (p.fig.pose !== 'stand') p.fig.pose = 'stand';
+    return p.pi >= p.path.length;
+}
+
+// ---------------------------------------------------------------- jobs
+function releaseWorker(p) {
+    p.role = 'peasant'; p.home = null; p.queue.length = 0; p.act = null; p.carry = null;
+    setFig(p, 'peasant');
+    if (p.claim) { p.claim.claimed = null; p.claim = null; }
+}
+function assignWorkers(side) {
+    const sd = S.sides[side];
+    const wanting = S.buildings.filter(b => b.side === side && b.alive && b.rise >= 1 && b.def.job && !b.worker);
+    if (!wanting.length) return;
+    const idle = S.people.filter(p => p.side === side && p.role === 'peasant' && !p.dead && !p.reserved);
+    for (const b of wanting) {
+        if (!idle.length) { b.note = L('nNoWorker'); continue; }
+        idle.sort((a, c) => Math.hypot(a.x - b.x, a.z - b.z) - Math.hypot(c.x - b.x, c.z - b.z));
+        const p = idle.shift();
+        p.role = 'worker'; p.home = b; b.worker = p; b.note = L('nComing');
+        p.queue.length = 0; p.act = null;
+        const [dx, dz] = doorOf(b);
+        p.queue.push(A.walk(dx, dz), A.call(() => { setFig(p, b.def.job); b.note = ''; }));
+    }
+    void sd;
+}
+function storeTrip(p, res, n, kindOverride) {
+    // carry n of res to the nearest store that keeps it; wait at the door when there is none
+    const side = p.side, sk = kindOverride || STORE_OF[res];
+    let store = null;
+    p.queue.push(A.until(() => { store = nearestStore(side, sk, p.x, p.z); return !!store; }, L('nNoStore', bn(sk))));
+    p.queue.push(A.call(() => { const [dx, dz] = doorOf(store); p.queue.unshift(A.walk(dx, dz)); }));
+    p.queue.push(A.call(() => {
+        if (!store.alive) return;
+        S.sides[side].res[res] += n; p.carry = null;
+        if (side === 0) floatText(store.x, store.y + 4, `+${n} ${rn(res)}`);
+    }));
+}
+function fetchTrip(p, inp) {
+    // go to the store that keeps the input and take it, waiting while there is none
+    const side = p.side, [[res, n]] = Object.entries(inp);
+    const sk = STORE_OF[res];
+    let store = null;
+    p.queue.push(A.until(() => { store = nearestStore(side, sk, p.x, p.z); return !!store; }, L('nNoStore', bn(sk))));
+    p.queue.push(A.call(() => { const [dx, dz] = doorOf(store); p.queue.unshift(A.walk(dx, dz)); }));
+    p.queue.push(A.until(() => {
+        if (S.sides[side].res[res] >= n) { S.sides[side].res[res] -= n; p.carry = res === 'wheat' ? 'wheat' : res; return true; }
+        return false;
+    }, L('nWaitFor', rn(res))));
+}
+function planJob(p) {
+    const b = p.home;
+    if (!b || !b.alive) { releaseWorker(p); return; }
+    const k = b.kind, def = b.def;
+    const [hx, hz] = doorOf(b);
+    b.note = '';
+    if (k === 'woodcutter') {
+        const t = nearestTree(b.x, b.z, 48);
+        if (!t) { b.note = L('nNoTrees'); p.queue.push(A.walk(hx, hz), A.work(3, 'stand')); return; }
+        t.claimed = p; p.claim = t;
+        const a = Math.atan2(p.x - t.x, p.z - t.z);
+        p.queue.push(A.walk(t.x + Math.sin(a) * 1.1, t.z + Math.cos(a) * 1.1), A.work(7, 'work', t.x, t.z),
+            A.call(() => { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; t.claimed = null; p.claim = null; p.carry = 'wood'; thud(t.x, t.z); }),
+            A.walk(hx, hz), A.work(2.5, 'work', b.x, b.z), A.call(() => { p.carry = 'wood'; }));
+        storeTrip(p, 'wood', 5);
+        return;
+    }
+    if (k === 'claypit' || k === 'mine') {
+        const a = Math.random() * 6.28;
+        const sx = b.x + Math.cos(a) * 1.2, sz = b.z + Math.sin(a) * 1.2;
+        p.queue.push(A.walk(sx, sz), A.work(k === 'mine' ? 9 : 7, 'work', b.x, b.z), A.call(() => { p.carry = def.out === 'clay' ? 'clay' : 'iron'; }));
+        storeTrip(p, def.out, k === 'mine' ? 2 : 3);
+        return;
+    }
+    if (k === 'garden') {
+        if (b.grow < 1) {
+            // weed and water between the rows while the plants come on
+            for (const [ox, oz] of [[-2, -2], [0.2, -1.2], [2, 0.4], [-1, 1.6]]) p.queue.push(A.walk(b.x + ox, b.z + oz), A.work(3, 'work', b.x + ox, b.z + oz + 1));
+            return;
+        }
+        // the harvest: pick along the rows into the basket
+        for (const [ox, oz] of [[-2, -1.6], [0, 0], [2, 1.6]]) p.queue.push(A.walk(b.x + ox, b.z + oz), A.work(2.2, 'work', b.x + ox, b.z + oz + 0.6));
+        p.queue.push(A.call(() => { b.grow = 0; p.carry = 'veg'; }));
+        storeTrip(p, 'veg', 6);
+        return;
+    }
+    if (k === 'farm') {
+        if (b.grow < 1) {
+            // tend the field: walk the rows with the hoe while the wheat comes up
+            const pts = [[-2.6, -2.6], [2.6, -2.6], [2.6, 2.4], [-2.6, 2.4]];
+            for (const [ox, oz] of pts) p.queue.push(A.walk(b.x + ox, b.z + oz), A.work(3.5, 'work', b.x + ox, b.z + oz + 1));
+            return;
+        }
+        p.queue.push(A.walk(b.x, b.z + 1), A.work(6, 'work', b.x, b.z), A.call(() => { b.grow = 0; p.carry = 'wheat'; }));
+        storeTrip(p, 'wheat', 6);
+        return;
+    }
+    if (k === 'hunter') {
+        const d = nearestDeer(b.x, b.z, 70);
+        if (!d) { b.note = L('nNoGame'); p.queue.push(A.walk(hx, hz), A.work(4, 'stand')); return; }
+        d.hunted = p;
+        p.queue.push(A.call(() => {
+            const a = Math.atan2(p.x - d.x, p.z - d.z);
+            p.queue.unshift(A.walk(d.x + Math.sin(a) * 9, d.z + Math.cos(a) * 9));
+        }), A.call(() => { p.queue.unshift(A.work(1.6, 'aim', d.x, d.z)); }),
+        A.call(() => { shoot(p, null, d); }), A.work(0.9, 'aim', d.x, d.z),
+        A.call(() => { p.queue.unshift(A.walk(d.x + 0.9, d.z)); }), A.work(3, 'work', d.x, d.z),
+        A.call(() => { d.gone = true; d.dead = true; p.carry = 'meat'; }));
+        storeTrip(p, 'meat', 5);
+        return;
+    }
+    if (k === 'dock') {
+        // he waits on the jetty while the boat is out, then carries the catch home
+        p.queue.push(A.walk(hx, hz), A.until(() => b.boat && b.boat.catch > 0, L('nBoatOut')), A.call(() => { b.boat.catch = 0; p.carry = 'fish'; }));
+        storeTrip(p, 'fish', 8);
+        return;
+    }
+    if (k === 'sheepfold') {
+        if (b.grow < 1) { for (const [ox, oz] of [[-2, 1], [2, 0], [0, -1.5]]) p.queue.push(A.walk(b.x + ox, b.z + oz), A.work(4, 'stand', b.x, b.z)); return; }
+        p.queue.push(A.walk(b.x + 1.5, b.z + 1), A.work(4, 'work', b.x, b.z), A.call(() => { b.grow = 0; p.carry = 'meat'; }));
+        storeTrip(p, 'meat', 5);
+        return;
+    }
+    if (k === 'fisher') {
+        const spot = b.fishSpot || (b.fishSpot = shoreSpot(b));
+        if (!spot) { b.note = L('nNoWater'); return; }
+        p.queue.push(A.walk(spot[0], spot[1]), A.work(11, 'fish', spot[2], spot[3]), A.call(() => { p.carry = 'fish'; }));
+        storeTrip(p, 'fish', 3);
+        return;
+    }
+    if (def.inp) {
+        fetchTrip(p, def.inp);
+        p.queue.push(A.walk(hx, hz), A.call(() => { b.busy = def.time * workMul(b.side); p.carry = null; }), A.work(def.time * workMul(b.side), 'work', b.x, b.z),
+            A.call(() => { p.carry = def.out; }));
+        storeTrip(p, def.out, def.outN);
+        return;
+    }
+}
+function nearestTree(x, z, r) {
+    let best = null, bd = r;
+    for (const t of W.trees) {
+        if (!t.alive || t.claimed) continue;
+        const d = Math.hypot(t.x - x, t.z - z);
+        if (d < bd) { bd = d; best = t; }
+    }
+    return best;
+}
+function nearestDeer(x, z, r) {
+    let best = null, bd = r;
+    for (const d of S.deer) {
+        if (d.dead || d.hunted) continue;
+        const dd = Math.hypot(d.x - x, d.z - z);
+        if (dd < bd) { bd = dd; best = d; }
+    }
+    return best;
+}
+function shoreSpot(b) {
+    let best = null, bd = 1e9;
+    const [ci, cj] = W.cellOf(b.x, b.z);
+    for (let j = cj - 8; j <= cj + 8; j++) for (let i = ci - 8; i <= ci + 8; i++) {
+        if (!W.inGrid(i, j)) continue;
+        const k = W.idx(i, j);
+        if (!(W.flags[k] & W.F_SHORE) || W.occ[k] >= 0) continue;
+        const [x, z] = W.cellCenter(i, j);
+        const d = Math.hypot(x - b.x, z - b.z);
+        if (d < bd) {
+            // face the open water next to it
+            for (const [a, c] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) if (W.inGrid(i + a, j + c) && (W.flags[W.idx(i + a, j + c)] & W.F_WATER)) {
+                const [wx, wz] = W.cellCenter(i + a, j + c);
+                best = [x, z, wx, wz]; bd = d;
+            }
+        }
+    }
+    return best;
+}
+
+// ---------------------------------------------------------------- deer
+function placeBoatHome(b) {
+    // the boat's mooring: the first deep water off the end of the jetty
+    const a = b.mesh.rotation.y - Math.PI;
+    for (let r = 3; r < 14; r += 0.5) { const px = b.x + Math.sin(a) * r, pz = b.z + Math.cos(a) * r; if (W.groundHeight(px, pz) < W.WATER_Y - 0.4) { b.boat.home = [px, pz]; break; } }
+    if (!b.boat.home) b.boat.home = [b.x, b.z];
+    b.boat.x = b.boat.home[0]; b.boat.z = b.boat.home[1];
+}
+function waterLine(x0, z0, x1, z1) {
+    const d = Math.hypot(x1 - x0, z1 - z0), n = Math.ceil(d / 1.5);
+    for (let i = 1; i <= n; i++) if (W.groundHeight(x0 + (x1 - x0) * i / n, z0 + (z1 - z0) * i / n) > W.WATER_Y - 0.35) return false;
+    return true;
+}
+function boatsTick(dt) {
+    for (const b of S.buildings) {
+        const bt = b.boat; if (!bt) continue;
+        const m = bt.mesh;
+        if (bt.state === 'home') {
+            if (b.worker && b.rise >= 1 && bt.catch === 0 && (bt.t -= dt) <= 0) {
+                // look for open water a way off that can be reached in a straight run
+                for (let k = 0; k < 30; k++) {
+                    const a = Math.random() * 6.283, r = 12 + Math.random() * 30, tx = bt.home[0] + Math.cos(a) * r, tz = bt.home[1] + Math.sin(a) * r;
+                    if (W.groundHeight(tx, tz) < W.WATER_Y - 0.6 && waterLine(bt.home[0], bt.home[1], tx, tz)) { bt.target = [tx, tz]; bt.state = 'out'; break; }
+                }
+                bt.t = 3;
+            }
+        } else if (bt.state === 'out' || bt.state === 'back') {
+            const [tx, tz] = bt.state === 'out' ? bt.target : bt.home;
+            const dx = tx - bt.x, dz = tz - bt.z, d = Math.hypot(dx, dz), st = 2.6 * dt;
+            if (d <= st) { bt.x = tx; bt.z = tz; if (bt.state === 'out') { bt.state = 'fishing'; bt.t = 14; } else { bt.state = 'home'; bt.catch = 8; bt.t = 6; } }
+            else { bt.x += dx / d * st; bt.z += dz / d * st; const want = Math.atan2(dx, dz); m.rotation.y += Math.atan2(Math.sin(want - m.rotation.y), Math.cos(want - m.rotation.y)) * Math.min(1, dt * 2); }
+        } else if (bt.state === 'fishing') {
+            bt.t -= dt;
+            m.rotation.y += dt * 0.15;
+            if (Math.random() < dt * 0.6) puff(bt.x + (Math.random() - 0.5) * 2, W.WATER_Y + 0.2, bt.z + (Math.random() - 0.5) * 2, 0.5, 0.8, 0.4, 0);
+            if (bt.t <= 0) bt.state = 'back';
+        }
+        m.position.set(bt.x, W.WATER_Y - 0.12 + Math.sin(clock * 1.6 + b.id) * 0.05, bt.z);
+        m.rotation.z = Math.sin(clock * 1.3 + b.id) * 0.04;
+        if (m.userData.sail) m.userData.sail.visible = bt.state === 'out' || bt.state === 'back';
+    }
+}
+// flocks and caravans of camels in the dry country, and by the Ayyubid keep
+function spawnAnimals() {
+    const spots = [[-140, 60], [140, -60], [-60, -140], [60, 140], [-150, -130]];
+    for (const [hx, hz] of spots) {
+        if (W.isWater(hx, hz)) continue;
+        for (let i = 0; i < 4; i++) camels.push({ hx, hz, x: hx + (Math.random() - 0.5) * 8, z: hz + (Math.random() - 0.5) * 8, y: 0, rot: Math.random() * 6, tx: hx, tz: hz, t: Math.random() * 5, walk: 0, phase: 0, range: 12, speed: 0.9, size: 0.95 + Math.random() * 0.1 });
+    }
+    for (const sd of S.sides) if (sd && sd.style === 'ay' && sd.keep) {
+        const hx = sd.keep.x + (sd.id === 0 ? -16 : 16), hz = sd.keep.z + (sd.id === 0 ? -8 : 8);
+        for (let i = 0; i < 3; i++) camels.push({ hx, hz, x: hx + i * 2.4, z: hz, y: 0, rot: 1, tx: hx, tz: hz, t: 9, walk: 0, phase: 0, range: 3, speed: 0.6, size: 1 });
+    }
+}
+function spawnDeer() {
+    if (!camels.length) spawnAnimals();
+    const herds = [[-74, 14], [-8, 70], [-80, -14], [74, -14], [8, -70], [80, 14], [-2, 40], [2, -40], [-130, -40], [130, 40], [-60, 125], [60, -125]];
+    for (const [hx, hz] of herds) for (let i = 0; i < 4; i++) {
+        const x = hx + (Math.random() - 0.5) * 8, z = hz + (Math.random() - 0.5) * 8;
+        if (W.isWater(x, z)) continue;
+        S.deer.push({ x, z, y: W.groundHeight(x, z), rot: Math.random() * 6, hx, hz, tx: x, tz: z, walk: 0, phase: 0, t: Math.random() * 5, dead: false, gone: false, hunted: null });
+    }
+}
+function tickDeer(dt) {
+    for (const d of S.deer) {
+        if (d.dead) continue;
+        d.t -= dt;
+        // startled: anyone walking close sends the deer bounding away, then they settle again
+        d.look = (d.look || Math.random() * 0.6) - dt;
+        if (d.look <= 0 && !d.hunted) {
+            d.look = 0.6;
+            let near = null, nd = 7;
+            for (const p of S.people) { if (p.dead) continue; const k = Math.abs(p.x - d.x) + Math.abs(p.z - d.z); if (k < nd) { nd = k; near = p; } }
+            if (near) {
+                const ax = d.x - near.x, az = d.z - near.z, al = Math.hypot(ax, az) || 1;
+                const tx = d.x + ax / al * 14, tz = d.z + az / al * 14;
+                if (!W.isWater(tx, tz) && Math.abs(tx) < W.HALF - 18 && Math.abs(tz) < W.HALF - 18) { d.tx = tx; d.tz = tz; d.flee = 2.5; d.t = 5; }
+            }
+        }
+        if (d.flee > 0) d.flee -= dt;
+        if (d.t <= 0) {
+            d.t = 3 + Math.random() * 6;
+            const a = Math.random() * 6.28, r = Math.random() * 10;
+            const tx = d.hx + Math.cos(a) * r, tz = d.hz + Math.sin(a) * r;
+            if (!W.isWater(tx, tz)) { d.tx = tx; d.tz = tz; }
+        }
+        const dx = d.tx - d.x, dz = d.tz - d.z, dd = Math.hypot(dx, dz);
+        if (dd > 0.3) {
+            const s = Math.min(dd, (d.flee > 0 ? 5.5 : 1.2) * dt);
+            d.x += dx / dd * s; d.z += dz / dd * s; d.walk = 1; d.phase += s * (d.flee > 0 ? 2.2 : 3.5);
+            if (d.flee <= 0 && dd < 4 && Math.hypot(d.x - d.hx, d.z - d.hz) > 16) { d.hx = d.x; d.hz = d.z; }
+            d.rot = Math.atan2(dx, dz);
+        } else d.walk = 0;
+        d.y = W.groundHeight(d.x, d.z);
+    }
+    // a herd that has been hunted out slowly comes back
+    if (Math.random() < dt * 0.02) {
+        const gone = S.deer.filter(d => d.gone);
+        if (gone.length) { const d = gone[0]; Object.assign(d, { dead: false, gone: false, hunted: null, x: d.hx, z: d.hz }); }
+    }
+}
+
+// ---------------------------------------------------------------- arrows
+const arrowGeo = new THREE.CylinderGeometry(0.012, 0.012, 0.8, 4); arrowGeo.rotateX(Math.PI / 2);
+const arrowMesh = new THREE.InstancedMesh(arrowGeo, new THREE.MeshStandardMaterial({ color: '#5a4630' }), 300);
+arrowMesh.count = 0; arrowMesh.frustumCulled = false; scene.add(arrowMesh);
+const stoneMesh = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.3, 1), new THREE.MeshStandardMaterial({ color: '#7e786c', roughness: 1, flatShading: true }), 40);
+stoneMesh.count = 0; stoneMesh.frustumCulled = false; stoneMesh.castShadow = true; scene.add(stoneMesh);
+const fireMesh = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.3, 1), new THREE.MeshBasicMaterial({ color: '#ffa030' }), 40);
+fireMesh.count = 0; fireMesh.frustumCulled = false; scene.add(fireMesh);
+const boltGeo = new THREE.CylinderGeometry(0.04, 0.04, 2.0, 5); boltGeo.rotateX(Math.PI / 2);
+const boltMesh = new THREE.InstancedMesh(boltGeo, new THREE.MeshStandardMaterial({ color: '#4a3622' }), 40);
+boltMesh.count = 0; boltMesh.frustumCulled = false; scene.add(boltMesh);
+function fireLands(a) {
+    for (let i = 0; i < 6; i++) puff(a.tx + (Math.random() - 0.5) * 2, (a.ty || 0) + 0.4, a.tz + (Math.random() - 0.5) * 2, 1.4, 2.5, 1.4, 1);
+    if (actx) SND.crackle(a.tx, a.tz, 10);
+    if (a.targetB && a.targetB.alive) hurt(a.targetB, a.dmg * 1.5, a.side);
+    for (const o of S.people) if (!o.dead && o.side !== a.side && !o.down && Math.hypot(o.x - a.tx, o.z - a.tz) < 2.4) { hurt(o, a.dmg * 0.6, a.side); o.burn = 4; o.burnBy = a.side; }
+}
+function stoneLands(a) {
+    if (a.targetB && a.targetB.alive) hurt(a.targetB, a.dmg, a.side);
+    dust(a.tx, (a.ty || 0) + 0.3, a.tz, 16, 3);
+    if (actx) fx('crash', a.tx, a.tz, 0.9, () => SND.crash(a.tx, a.tz));
+    if (Math.hypot(a.tx - cam.tx, a.tz - cam.tz) < 30) shake(0.35);
+    for (const o of S.people) if (!o.dead && o.side !== a.side && !o.down && Math.hypot(o.x - a.tx, o.z - a.tz) < 3.2) hurt(o, a.dmg * (1 - Math.hypot(o.x - a.tx, o.z - a.tz) / 4.5), a.side);
+}
+function shoot(from, target, deer = null, fromY = 1.5, dmg = null) {
+    const tx = deer ? deer.x : target.x, tz = deer ? deer.z : target.z;
+    const d = Math.hypot(tx - from.x, tz - from.z);
+    S.arrows.push({ x0: from.x, y0: (from.y || 0) + fromY, z0: from.z, target, deer, tx, tz, ty: (deer ? deer.y + 0.9 : (target.y || 0) + 1.1),
+        t: 0, dur: Math.max(0.35, d / 26), arc: d * 0.12, side: from.side, dmg: dmg ?? (from.troop ? TROOPS[from.troop].dmg : 8) });
+    snd('arrow', from.x, from.z);
+}
+const _m = new THREE.Matrix4(), _q = new THREE.Quaternion(), _v = new THREE.Vector3(), _v2 = new THREE.Vector3(), _s = new THREE.Vector3(1, 1, 1), _up = new THREE.Vector3(0, 0, 1);
+function tickArrows(dt) {
+    let n = 0, ns = 0, nb = 0, nf = 0;
+    S.arrows = S.arrows.filter(a => {
+        a.t += dt;
+        if (a.t < 0) return true;   // the stone is still in the cup while the arm swings
+        const k = Math.min(1, a.t / a.dur);
+        if (a.target && !a.target.dead) { a.tx = a.target.x; a.tz = a.target.z; }
+        const x = a.x0 + (a.tx - a.x0) * k, z = a.z0 + (a.tz - a.z0) * k, y = a.y0 + (a.ty - a.y0) * k + Math.sin(k * Math.PI) * a.arc;
+        const k2 = Math.min(1, k + 0.02);
+        _v2.set(a.x0 + (a.tx - a.x0) * k2 - x, a.y0 + (a.ty - a.y0) * k2 + Math.sin(k2 * Math.PI) * a.arc - y, a.z0 + (a.tz - a.z0) * k2 - z).normalize();
+        _q.setFromUnitVectors(_up, _v2);
+        if (a.heavy === 'fire') { if (nf < 40) { _m.compose(_v.set(x, y, z), _q.identity(), _s.set(0.6, 0.6, 0.6)); fireMesh.setMatrixAt(nf++, _m); _s.set(1, 1, 1); if (Math.random() < 0.4) puff(x, y, z, 0.5, 0.8, 0.3, 1); } }
+        else if (a.heavy === 'pebble') { if (ns < 40) { _m.compose(_v.set(x, y, z), _q.identity(), _s.set(0.25, 0.25, 0.25)); stoneMesh.setMatrixAt(ns++, _m); _s.set(1, 1, 1); } }
+        else if (a.heavy === 'stone') { if (ns < 40) { _q.setFromAxisAngle(_v2.set(1, 0.3, 0).normalize(), a.t * 8); _m.compose(_v.set(x, y, z), _q, _s); stoneMesh.setMatrixAt(ns++, _m); } }
+        else if (a.heavy === 'bolt') { if (nb < 40) { _m.compose(_v.set(x, y, z), _q, _s); boltMesh.setMatrixAt(nb++, _m); } }
+        else if (n < 300) { _m.compose(_v.set(x, y, z), _q, _s); arrowMesh.setMatrixAt(n++, _m); }
+        if (k >= 1) {
+            if (a.heavy === 'stone') { stoneLands(a); return false; }
+            if (a.heavy === 'fire') { fireLands(a); return false; }
+            if (a.deer) { a.deer.dead = true; }
+            else if (a.target && !a.target.dead && a.target.hp !== undefined) hurt(a.target, a.dmg, a.side);
+            return false;
+        }
+        return true;
+    });
+    arrowMesh.count = n; arrowMesh.instanceMatrix.needsUpdate = true;
+    stoneMesh.count = ns; stoneMesh.instanceMatrix.needsUpdate = true;
+    fireMesh.count = nf; fireMesh.instanceMatrix.needsUpdate = true;
+    boltMesh.count = nb; boltMesh.instanceMatrix.needsUpdate = true;
+}
+
+// ---------------------------------------------------------------- smoke and dust
+const SMOKE_MAX = 700;
+const smokeGeo = new THREE.BufferGeometry();
+const sPos = new Float32Array(SMOKE_MAX * 3), sSize = new Float32Array(SMOKE_MAX), sAlpha = new Float32Array(SMOKE_MAX), sTint = new Float32Array(SMOKE_MAX);
+smokeGeo.setAttribute('position', new THREE.BufferAttribute(sPos, 3));
+smokeGeo.setAttribute('aSize', new THREE.BufferAttribute(sSize, 1));
+smokeGeo.setAttribute('aAlpha', new THREE.BufferAttribute(sAlpha, 1));
+smokeGeo.setAttribute('aTint', new THREE.BufferAttribute(sTint, 1));
+const puffTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'); const g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, 'rgba(255,255,255,0.8)'); g.addColorStop(0.5, 'rgba(255,255,255,0.35)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const smokeMat = new THREE.ShaderMaterial({
+    uniforms: { uTex: { value: puffTex }, uH: { value: innerHeight } },
+    vertexShader: `attribute float aSize; attribute float aAlpha; attribute float aTint; varying float vA; varying float vT;
+        uniform float uH; void main(){ vA=aAlpha; vT=aTint; vec4 mv=modelViewMatrix*vec4(position,1.0); gl_PointSize=aSize*uH/max(0.001,-mv.z); gl_Position=projectionMatrix*mv; }`,
+    fragmentShader: `uniform sampler2D uTex; varying float vA; varying float vT; void main(){ vec4 t=texture2D(uTex,gl_PointCoord); if(t.a*vA<0.004) discard; vec3 c=mix(vec3(0.55,0.52,0.48),vec3(0.78,0.68,0.52),vT); gl_FragColor=vec4(c,t.a*vA); }`,
+    transparent: true, depthWrite: false
+});
+const smokePts = new THREE.Points(smokeGeo, smokeMat); smokePts.frustumCulled = false; smokePts.renderOrder = 4; scene.add(smokePts);
+const puffs = [];
+function puff(x, y, z, size, life, vy, tint = 0, vx = 0, vz = 0) {
+    if (puffs.length >= SMOKE_MAX) puffs.shift();
+    puffs.push({ x, y, z, size, life, age: 0, vy, vx, vz, tint });
+}
+function dust(x, y, z, n, s) { for (let i = 0; i < n; i++) puff(x + (Math.random() - 0.5) * s * 2, y + Math.random() * s * 0.5, z + (Math.random() - 0.5) * s * 2, 0.9 + Math.random() * 1.2, 1.8, 0.35, 1, (Math.random() - 0.5) * 0.8, (Math.random() - 0.5) * 0.8); }
+function tickSmoke(dt) {
+    let n = 0;
+    for (let i = puffs.length - 1; i >= 0; i--) {
+        const p = puffs[i];
+        p.age += dt;
+        if (p.age >= p.life) { puffs.splice(i, 1); continue; }
+        p.x += (p.vx + 0.35) * dt; p.y += p.vy * dt; p.z += p.vz * dt;
+    }
+    for (const p of puffs) {
+        const k = p.age / p.life;
+        sPos[n * 3] = p.x; sPos[n * 3 + 1] = p.y; sPos[n * 3 + 2] = p.z;
+        sSize[n] = p.size * (0.5 + k * 1.4); sAlpha[n] = Math.sin(Math.min(1, k * 3) * Math.PI / 2) * (1 - k) * (p.tint > 0.5 ? 0.32 : 0.42); sTint[n] = p.tint;
+        n++;
+    }
+    smokeGeo.setDrawRange(0, n);
+    for (const a of ['position', 'aSize', 'aAlpha', 'aTint']) smokeGeo.attributes[a].needsUpdate = true;
+}
+
+// ---------------------------------------------------------------- floating text
+const labels = $('labels');
+const floaters = [];
+function floatText(x, y, z, text, cls = '') {
+    if (floaters.length > 12) { const o = floaters.shift(); o.el.remove(); }
+    const el = document.createElement('span'); el.textContent = text; if (cls) el.className = cls;
+    labels.appendChild(el);
+    floaters.push({ el, x, y, z, t: 0 });
+}
+function tickFloaters(dt) {
+    for (let i = floaters.length - 1; i >= 0; i--) {
+        const f = floaters[i];
+        f.t += dt;
+        if (f.t > 1.8) { f.el.remove(); floaters.splice(i, 1); continue; }
+        _v.set(f.x, f.y + f.t * 1.2, f.z).project(camera);
+        if (_v.z > 1) { f.el.style.opacity = 0; continue; }
+        f.el.style.transform = `translate(${(_v.x * 0.5 + 0.5) * innerWidth}px, ${(-_v.y * 0.5 + 0.5) * innerHeight}px) translate(-50%,-50%)`;
+        f.el.style.opacity = String(Math.min(1, (1.8 - f.t) * 2));
+    }
+}
+
+// ---------------------------------------------------------------- sound
+let actx = null; const sfxBuf = {};
+function audio() {
+    if (actx) return actx;
+    try {
+        actx = new (window.AudioContext || window.webkitAudioContext)();
+        const load = (name, file) => fetch('sfx/' + file).then(r => r.arrayBuffer()).then(b => actx.decodeAudioData(b)).then(buf => { (sfxBuf[name] = sfxBuf[name] || []).push(buf); }).catch(() => {});
+        for (let i = 1; i <= 3; i++) load('arrow', `arrow_flight_0${i}.ogg`);
+        for (let i = 1; i <= 6; i++) load('clash', `clash_${i}.ogg`);
+        for (let i = 1; i <= 3; i++) load('sword', `sword_attack_${i}.ogg`);
+        // recorded sounds (CC0, see the licence files in sfx/): where one is missing the made-up one plays
+        load('chop', 'chop_1.ogg');
+        for (let i = 1; i <= 3; i++) { load('creak', `creak_${i}.ogg`); load('anvil', `anvil_${i}.ogg`); load('draw', `draw_${i}.ogg`); load('crash', `crash_${i}.ogg`); }
+        for (let i = 1; i <= 6; i++) load('step', `step_${i}.ogg`);
+        for (let i = 1; i <= 2; i++) load('whoosh', `whoosh_${i}.ogg`);
+        load('ratchet', 'ratchet_1.ogg');
+        SND.start(actx);
+    } catch (e) { actx = null; }
+    return actx;
+}
+let muted = false;
+function snd(name, x, z, gain = 0.5) {
+    if (muted || !actx || !sfxBuf[name]) return;
+    const d = Math.hypot(x - cam.tx, z - cam.tz);
+    if (d > 45) return;
+    const list = sfxBuf[name];
+    const src = actx.createBufferSource(); src.buffer = list[(Math.random() * list.length) | 0];
+    const g = actx.createGain(); g.gain.value = gain * Math.max(0, 1 - d / 45) * (40 / Math.max(25, cam.dist));
+    src.playbackRate.value = 0.92 + Math.random() * 0.16;
+    g.gain.value *= 0.45;
+    src.connect(g).connect(SND.bus || actx.destination); src.start();
+}
+// a recorded sound when there is one, the made-up one when not
+function fx(name, x, z, gain, made) { if (sfxBuf[name]) snd(name, x, z, gain); else if (made) made(); }
+// a chop or a hammer blow: a short knock made on the spot
+function workSound(p) {
+    if (!actx) return;
+    const k = p.home ? p.home.kind : '';
+    if (k === 'smith') fx('anvil', p.x, p.z, 0.5, () => SND.anvil(p.x, p.z));
+    else if (k === 'mine') SND.knock(p.x, p.z, true);
+    else if (k === 'farm') SND.swish(p.x, p.z);
+    else if (k === 'bakery') SND.thump(p.x, p.z);
+    else if (k === 'woodcutter') fx('chop', p.x, p.z, 0.6, () => SND.knock(p.x, p.z, false));
+    else SND.knock(p.x, p.z, false);
+}
+// ---- the sounds of the place: what is near the camera is heard, the rest is not
+let soundT = 0;
+function soundTick(dt) {
+    SND.listen(cam.tx, cam.tz, cam.yaw, cam.dist);
+    soundT -= dt;
+    if (soundT > 0 || !actx || !S.sides[0]) return;
+    soundT = 0.25;
+    const ch = p => Math.random() < p * 0.12;
+    for (const b of S.buildings) {
+        if (!b.alive || b.rise < 1) continue;
+        if (Math.abs(b.x - cam.tx) > 50 || Math.abs(b.z - cam.tz) > 50) continue;
+        const busy = b.busy > 0;
+        switch (b.kind) {
+            case 'kiln': if (busy && ch(0.8)) SND.crackle(b.x, b.z, 8); break;
+            case 'bakery': if (busy && ch(0.5)) SND.crackle(b.x, b.z, 5); break;
+            case 'smith': if (busy && ch(0.4)) fx('anvil', b.x, b.z, 0.45, () => SND.anvil(b.x, b.z)); break;
+            case 'spearmaker': case 'bowyer': if (busy && ch(0.5)) SND.knock(b.x, b.z); break;
+            case 'mill': if (busy && ch(0.45)) fx('creak', b.x, b.z, 0.5, () => SND.creak(b.x, b.z)); break;
+            case 'campfire': if (ch(0.6)) SND.crackle(b.x, b.z, 4); break;
+            case 'keep': case 'barracks': if (ch(0.06)) SND.hooves(b.x + 4, b.z + 4); break;
+            case 'fisher': if (b.worker && ch(0.2)) SND.splash(b.x, b.z + 4); break;
+        }
+    }
+    // marching feet
+    const marching = S.people.filter(p => !p.dead && p.role === 'soldier' && p.fig.walk > 0.5 && Math.abs(p.x - cam.tx) < 30 && Math.abs(p.z - cam.tz) < 30);
+    if (marching.length && ch(Math.min(5, marching.length * 0.6))) { const p = marching[Math.random() * marching.length | 0]; snd('step', p.x, p.z, 0.35); }
+    // the fight: men shout, the hurt groan, horses take fright
+    const fighting = S.people.filter(p => !p.dead && (p.role === 'soldier' || p.role === 'lord') && p.target && !p.target.dead && Math.abs(p.x - cam.tx) < 50 && Math.abs(p.z - cam.tz) < 50);
+    if (fighting.length) {
+        if (ch(Math.min(3, fighting.length * 0.2))) { const p = fighting[Math.random() * fighting.length | 0]; snd(Math.random() < 0.5 ? 'clash' : 'sword', p.x, p.z, 0.3); }
+    }
+    if (cam.dist < 90 && ch(0.35)) { const t = W.trees[Math.random() * W.trees.length | 0]; if (t && t.alive && Math.abs(t.x - cam.tx) < 40 && Math.abs(t.z - cam.tz) < 40) SND.bird(t.x, t.z); }
+}
+function thud(x, z) { snd('clash', x, z, 0.0); }
+
+// ---------------------------------------------------------------- combat
+function hurt(target, dmg, bySide) {
+    if (target.dead || !target.alive && target.kind) return;
+    target.hp -= dmg;
+    if (target.kind) {   // a building
+        if (Math.random() < 0.3) dust(target.x, target.y + 2, target.z, 2, 1.5);
+        if (target.side === 0 && S.t - (S.lastAttackNote || -99) > 20) { S.lastAttackNote = S.t; toast(L('tUnderAttack'), true); }
+        if (target.hp <= 0) {
+            if (/wall|gate|tower/.test(target.kind)) removeBuilding(target, true);
+            else target.hp = 1;   // sacked and burning, but standing: it mends after the battle
+        }
+        return;
+    }
+    if (target.hp <= 0 && target.role === 'lord') { lordDown(target); return; }
+    if (target.hp <= 0) kill(target);
+    else if (target.role === 'peasant' || target.role === 'worker') { /* he runs for the fire */ }
+    void bySide;
+}
+// a lord is never killed: struck down, he is carried back to his keep, and his side loses the battle
+function lordDown(p) {
+    if (p.down) return;
+    p.down = true; p.hp = 1; p.target = null; p.targetB = null; p.order = null;
+    const k = S.sides[p.side].keep;
+    walkTo(p, k.x + 2, k.z + 8 * (p.side === 0 ? 1 : -1));
+    if (p.side === 0) toast(L('lordDown'), true);
+}
+function kill(p) {
+    if (p.dead) return;
+    if (S.battle && p.side === 1 && (p.role === 'soldier')) {
+        S.battle.kills++;
+        const k = S.battle.kills;
+        if (k === 1 || k === 5 || k === 10 || k % 10 === 0) floatBig(L('killN', menN(k)));
+    }
+    p.dead = true; p.deadT = 0; p.queue.length = 0; p.act = null; p.carry = null;
+    p.fig.walk = 0; p.fig.pose = 'stand';
+    if (p.home) { p.home.worker = null; p.home = null; }
+    if (p.claim) { p.claim.claimed = null; p.claim = null; }
+    if (p.role === 'lord') defeat(p.side);
+    snd('clash', p.x, p.z, 0.4);
+}
+function enemiesOf(side) { return S.people.filter(o => o.side !== side && !o.dead); }
+function soldierTick(p, dt, foes) {
+    const tr = TROOPS[p.troop];
+    if (p.down) { if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; } return; }
+    if (wallTick(p, dt)) return;
+    const dm = dmgOf(p);
+    p.cool -= dt; p.thinkT -= dt; p.repath -= dt;
+    // pick the nearest foe within reach of sight; soldiers before peasants
+    if (p.thinkT <= 0) {
+        p.thinkT = 0.5 + Math.random() * 0.3;
+        const sight = p.onWall ? (tr.ranged ? 26 : 3) : tr.siege ? tr.range : p.order === 'attack' ? 22 : (tr.ranged ? 20 : 14);
+        let best = null, bd = sight;
+        for (const o of foes) {
+            if (o.down) continue;
+            if (o.onWall && !tr.ranged) continue;   // a man on the wall-walk is out of reach of a blade
+            const d = Math.hypot(o.x - p.x, o.z - p.z) + (o.role === 'soldier' || o.role === 'lord' ? 0 : 6);
+            if (d < bd) { bd = d; best = o; }
+        }
+        // a guard does not chase a man across the map: only those near his post
+        if (best && p.order !== 'attack' && p.post && Math.hypot(best.x - p.post[0], best.z - p.post[1]) > 30) best = null;
+        // men at home go out to meet anyone who comes near the castle
+        if (!best && p.order !== 'attack' && p.role === 'soldier') {
+            const home = W.SEATS[p.side];
+            let bd2 = 1e9;
+            for (const o of foes) {
+                if (o.role !== 'soldier' && o.role !== 'lord') continue;
+                if (Math.hypot(o.x - home.x, o.z - home.z) > 42) continue;
+                const d = Math.hypot(o.x - p.x, o.z - p.z);
+                if (d < bd2) { bd2 = d; best = o; }
+            }
+        }
+        p.target = best;
+        if (!best && p.order === 'attack') {
+            // the enemy's buildings, the keep last
+            const t = p.goalB && p.goalB.alive ? p.goalB : null;
+            p.targetB = t;
+        } else p.targetB = null;
+    }
+    const t = p.target && !p.target.dead && !p.target.down ? p.target : null;
+    if (t) {
+        const d = Math.hypot(t.x - p.x, t.z - p.z);
+        const reach = p.onWall ? (tr.ranged ? tr.range + 8 : 2.8) : tr.range;
+        if (p.onWall && d > reach) { p.fig.walk = 0; p.fig.pose = 'guard'; faceTo(p, t.x, t.z, dt); return; }
+        if (d > reach) {
+            if (d < 7 || !p.path || p.repath <= 0) {
+                if (d < 7) { p.path = [[t.x, t.z]]; p.pi = 0; p.pathCells = null; }
+                else { walkTo(p, t.x, t.z); p.repath = 1.2; }
+            }
+            moveAlong(p, dt);
+            p.fig.pose = 'stand';
+        } else {
+            p.fig.walk = 0; faceTo(p, t.x, t.z, dt);
+            p.fig.pose = tr.ranged ? 'aim' : 'strike'; p.fig.workT += dt;
+            if (p.cool <= 0) {
+                p.cool = tr.cd * (0.85 + Math.random() * 0.3);
+                if (tr.heavy) { if (d >= (tr.minR || 0)) { p.fireT = 1; p.aimRot = Math.atan2(t.x - p.x, t.z - p.z); fireHeavy(p, t, tr.heavy, dm); } }
+                else if (tr.shot === 'pebble') { shoot(p, t, null, 1.5, dm); S.arrows[S.arrows.length - 1].heavy = 'pebble'; }
+                else if (tr.ranged) shoot(p, t, null, 1.5, dm);
+                else { hurt(t, dm * (0.8 + Math.random() * 0.4), p.side); snd(Math.random() < 0.5 ? 'clash' : 'sword', p.x, p.z, 0.35); }
+            }
+        }
+        return;
+    }
+    // no man to fight: march, or break what is in the way, or stand
+    if (p.order === 'attack' || p.order === 'move') {
+        // the wall or gate on the next step of the path is the target now
+        if (p.path && p.pi < p.path.length && p.pathCells) {
+            const k = p.pathCells[p.pi];
+            const bid = k !== undefined ? W.occ[k] : -1;
+            const b = bid >= 0 ? byId.get(bid) : null;
+            if (b && b.alive && !b.def.moat && b.side !== p.side && !(b.def.gate && b.side === p.side)) {
+                const [cx, cz] = W.cellCenter(k % W.N, (k / W.N) | 0);
+                const d = Math.hypot(cx - p.x, cz - p.z);
+                if (d < 3.3) {
+                    p.fig.walk = 0; faceTo(p, cx, cz, dt); p.fig.pose = 'strike'; p.fig.workT += dt;
+                    if (p.cool <= 0) { p.cool = tr.cd; if (tr.heavy) { p.fireT = 1; fireHeavy(p, b, tr.heavy, dm * 2.5, true); } else hurt(b, dm * (tr.ranged ? 0.3 : 1), p.side); if (Math.random() < 0.4) snd('clash', p.x, p.z, 0.25); }
+                    return;
+                }
+            }
+        }
+        if (p.targetB && p.targetB.alive && p.targetB.hp > 1) {
+            const b = p.targetB;
+            const hw = b.def.w * W.CELL / 2 + (tr.ranged ? tr.range - 2 : 1.2), hd = b.def.d * W.CELL / 2 + (tr.ranged ? tr.range - 2 : 1.2);
+            if (Math.abs(p.x - b.x) <= hw && Math.abs(p.z - b.z) <= hd) {
+                p.fig.walk = 0; faceTo(p, b.x, b.z, dt); p.fig.pose = tr.ranged ? 'aim' : 'strike'; p.fig.workT += dt;
+                if (p.cool <= 0) { p.cool = tr.cd; if (tr.heavy) { p.fireT = 1; p.aimRot = Math.atan2(b.x - p.x, b.z - p.z); fireHeavy(p, b, tr.heavy, dm * 2.5, true); } else if (tr.ranged) shoot(p, b, null, 1.5, dm * 0.5); else hurt(b, dm, p.side); }
+                return;
+            }
+            if (!p.path || p.pi >= p.path.length || p.repath <= 0) { walkTo(p, b.x, b.z); p.repath = 4; }
+        }
+        if (p.path && p.pi < p.path.length) { moveAlong(p, dt); return; }
+        if (p.order === 'move') { p.order = null; p.post = [p.x, p.z]; }
+        else if (p.order === 'attack' && !(p.targetB && p.targetB.alive && p.targetB.hp > 1)) {
+            const nb = nextTargetB(p);
+            if (nb) { p.goalB = nb; p.targetB = nb; walkTo(p, nb.x, nb.z); }
+            else p.order = null;
+        }
+    }
+    p.fig.walk = 0; p.fig.pose = 'guard';
+}
+function nextTargetB(p) {
+    // what an attacking army goes for: towers and the keep first, then anything of the enemy's
+    let best = null, bd = 1e9;
+    for (const b of S.buildings) {
+        if (b.side === p.side || !b.alive || b.hp <= 1 || b.kind === 'campfire' || b.kind === 'wall' || b.def.moat) continue;
+        let d = Math.hypot(b.x - p.x, b.z - p.z);
+        if (b.kind === 'keep') d -= 25;
+        if (d < bd) { bd = d; best = b; }
+    }
+    return best;
+}
+function towerTick(b, dt, foesBySide) {
+    b.cool = (b.cool || 0) - dt;
+    if (b.cool > 0 || b.rise < 1) return;
+    let best = null, bd = b.def.range;
+    for (const o of foesBySide[b.side]) { if (o.down) continue; const d = Math.hypot(o.x - b.x, o.z - b.z); if (d < bd) { bd = d; best = o; } }
+    if (best) { b.cool = b.def.cd; shoot({ x: b.x, z: b.z, y: b.y, side: b.side }, best, null, 8, b.def.dmg * hpMul(b.side, b.kind === 'keep' ? 'keep' : 'walls', 0.2)); }
+}
+
+// the mangonel throws a stone into the thick of them; the ballista sends a great bolt at one man
+function heavyTick(b, dt, foesBySide) {
+    b.cool = (b.cool || 0) - dt;
+    if (b.cool > 0 || b.rise < 1) return;
+    const R = b.def.range, minR = b.def.heavy === 'stone' ? 7 : 3;
+    let best = null, bs = -1;
+    for (const o of foesBySide[b.side]) {
+        if (o.down) continue;
+        const d = Math.hypot(o.x - b.x, o.z - b.z);
+        if (d > R || d < minR) continue;
+        // a stone is worth most where men stand thick
+        let s = 1;
+        if (b.def.heavy === 'stone') for (const o2 of foesBySide[b.side]) if (Math.abs(o2.x - o.x) < 3 && Math.abs(o2.z - o.z) < 3) s++;
+        else s = 100 - d;
+        if (s > bs) { bs = s; best = o; }
+    }
+    if (!best) return;
+    b.cool = b.def.cd;
+    b.fireT = 1;
+    b.aimRot = Math.atan2(best.x - b.x, best.z - b.z);
+    fireHeavy({ x: b.x, y: b.y, z: b.z, side: b.side }, best, b.def.heavy, b.def.dmg * hpMul(b.side, 'walls', 0.2));
+}
+
+// ---------------------------------------------------------------- siege engines in the field
+// the engine is a model of its own that rolls in front of its crewman, who pushes it
+function addMachine(p) {
+    const m = makeBuilding(TROOPS[p.troop].model, S.sides[p.side].style);
+    m.position.set(p.x, p.y, p.z);
+    scene.add(m);
+    p.machine = m;
+}
+function syncMachines(dt) {
+    for (const p of S.people) {
+        const m = p.machine; if (!m) continue;
+        const fx = Math.sin(p.rot), fz = Math.cos(p.rot);
+        const x = p.x + fx * 1.9, z = p.z + fz * 1.9;
+        const moved = Math.hypot(x - m.position.x, z - m.position.z);
+        m.position.set(x, W.groundHeight(x, z), z);
+        const want = (p.aimRot !== undefined && p.fig.walk < 0.5 ? p.aimRot : p.rot) + (TROOPS[p.troop].heavy === 'stone' ? Math.PI : 0);
+        const dd = Math.atan2(Math.sin(want - m.rotation.y), Math.cos(want - m.rotation.y)); m.rotation.y += dd * Math.min(1, dt * 3);
+        const u = m.userData;
+        if (u.wheels) for (const w of u.wheels) w.rotation.x += moved / 0.42;
+        if (u.arm) { p.fireT = Math.max(0, (p.fireT || 0) - dt * 0.7); const f = p.fireT; u.arm.rotation.x = f > 0.75 ? -0.55 + (1 - f) * 4 * 1.75 : -0.55 + f / 0.75 * 1.75; u.ammo.visible = !(f > 0.1 && f < 0.95); }
+        else if (u.ammo) { p.fireT = Math.max(0, (p.fireT || 0) - dt); u.ammo.visible = p.fireT < 0.5; }
+        if (p.dead) { m.rotation.z = Math.min(0.5, (p.deadT || 0) * 0.5); }
+    }
+}
+// a stone, a great bolt or a flight of arrows, from a platform or a cart
+function fireHeavy(from, target, kind, dmg, isB = false) {
+    const tx = target.x, tz = target.z, d = Math.hypot(tx - from.x, tz - from.z);
+    if (kind === 'stone') {
+        S.arrows.push({ x0: from.x, y0: (from.y || 0) + 3.2, z0: from.z, target: null, targetB: isB ? target : null, tx: tx + (isB ? 0 : (Math.random() - 0.5) * 2), tz: tz + (isB ? 0 : (Math.random() - 0.5) * 2), ty: target.y || 0,
+            t: -0.45, dur: Math.max(1.2, d / 17), arc: d * 0.4 + 4, side: from.side, dmg, heavy: 'stone' });
+        if (actx) { fx('ratchet', from.x, from.z, 0.5, () => SND.launch(from.x, from.z)); setTimeout(() => fx('whoosh', from.x, from.z, 0.6), 420); }
+    } else if (kind === 'bolt') {
+        S.arrows.push({ x0: from.x, y0: (from.y || 0) + 1.5, z0: from.z, target, tx, tz, ty: (target.y || 0) + 1.1, t: 0, dur: Math.max(0.25, d / 42), arc: d * 0.03, side: from.side, dmg: isB ? dmg * 0.6 : dmg, heavy: 'bolt' });
+        if (actx) SND.twang(from.x, from.z);
+    } else if (kind === 'fire') {   // a pot of burning naphtha, thrown in an arc
+        S.arrows.push({ x0: from.x, y0: (from.y || 0) + 1.7, z0: from.z, target: null, targetB: isB ? target : null, tx: tx + (Math.random() - 0.5) * 1.2, tz: tz + (Math.random() - 0.5) * 1.2, ty: target.y || 0,
+            t: 0, dur: Math.max(0.7, d / 14), arc: d * 0.35 + 1.5, side: from.side, dmg, heavy: 'fire' });
+        if (actx) fx('whoosh', from.x, from.z, 0.35);
+    } else {   // a volley: a dozen arrows on the spot and round it
+        for (let i = 0; i < 12; i++) {
+            const ox = (Math.random() - 0.5) * 6, oz = (Math.random() - 0.5) * 6;
+            const near = isB ? null : S.people.find(o => !o.dead && o.side !== from.side && Math.hypot(o.x - tx - ox, o.z - tz - oz) < 1.2);
+            S.arrows.push({ x0: from.x + (Math.random() - 0.5) * 0.8, y0: (from.y || 0) + 1.6, z0: from.z, target: near || (i === 0 ? target : null), tx: tx + ox, tz: tz + oz, ty: (target.y || 0) + 0.4,
+                t: -Math.random() * 0.15, dur: Math.max(0.5, d / 24), arc: d * 0.18, side: from.side, dmg: isB ? dmg * 0.4 : dmg });
+        }
+        if (actx) { SND.twang(from.x, from.z); snd('arrow', from.x, from.z, 0.6); }
+    }
+}
+
+// ---------------------------------------------------------------- the walls manned
+// soldiers sent up onto the walls stand on the wall-walk: archers shoot further from there, and
+// men below can only reach them with arrows; spearmen up there strike whoever breaks at the wall
+const WALL_TOP = { wall: 4.6, gate: 5.2, tower: 8.1 };
+function manWalls() {
+    const sd = S.sides[0], k = sd.keep;
+    const spots = S.buildings.filter(b => b.side === 0 && b.alive && WALL_TOP[b.kind] && Math.hypot(b.x - k.x, b.z - k.z) < 75);
+    const taken = new Set(S.people.filter(p => p.onWall || p.climb).map(p => (p.onWall || p.climb).id));
+    let n = 0;
+    for (const p of soldiersOf(0)) {
+        if (TROOPS[p.troop].siege || p.onWall || p.climb) continue;
+        let best = null, bd = 1e9;
+        for (const b of spots) {
+            if (taken.has(b.id) && b.kind === 'wall') continue;
+            // archers first to the side that faces the enemy
+            const d = Math.hypot(b.x - p.x, b.z - p.z) - (TROOPS[p.troop].ranged ? Math.hypot(b.x - k.x, b.z - k.z) * 0.2 : 0);
+            if (d < bd) { bd = d; best = b; }
+        }
+        if (!best) break;
+        taken.add(best.id);
+        p.order = null; p.climb = best; p.post = null;
+        walkTo(p, best.x, best.z);
+        n++;
+    }
+    return n;
+}
+function leaveWall(p) {
+    if (!p.onWall && !p.climb) return;
+    if (p.onWall) { const b = p.onWall; p.onWall = null; const [x, z] = doorOf(b); p.x = x; p.z = z; p.y = W.groundHeight(x, z); }
+    p.climb = null;
+}
+function wallTick(p, dt) {
+    if (p.climb) {
+        const b = p.climb;
+        if (!b.alive) { p.climb = null; return false; }
+        if (Math.hypot(b.x - p.x, b.z - p.z) < 1.3 || (!p.path || p.pi >= p.path.length)) {
+            p.onWall = b; p.climb = null; p.path = null;
+            const off = b.kind === 'wall' ? 0 : (Math.random() - 0.5) * 1.6;
+            p.x = b.x + off; p.z = b.z + (Math.random() - 0.5) * (b.kind === 'wall' ? 0.6 : 1.6);
+            p.post = [p.x, p.z];
+        } else { moveAlong(p, dt); return true; }
+    }
+    if (p.onWall) {
+        const b = p.onWall;
+        if (!b.alive) { p.onWall = null; p.y = W.groundHeight(p.x, p.z); hurt(p, 15, 1 - p.side); return false; }
+        p.y = b.y + WALL_TOP[b.kind];
+    }
+    return false;
+}
+
+// ---------------------------------------------------------------- army orders
+function soldiersOf(side) { return S.people.filter(p => p.side === side && !p.dead && (p.role === 'soldier')); }
+function order(side, kind, x, z, targetB = null) {
+    const men = soldiersOf(side);
+    for (const p of men) leaveWall(p);
+    if (kind === 'attack' && targetB && targetB.side !== side && men.length) startBattle(side, men);
+    men.forEach((p, i) => {
+        const a = (i / Math.max(1, men.length)) * Math.PI * 2, r = 1.2 + Math.sqrt(i) * 0.9;
+        const gx = x + Math.cos(a) * r, gz = z + Math.sin(a) * r;
+        p.order = kind; p.goalB = targetB; p.targetB = targetB; p.target = null; p.thinkT = 0;
+        walkTo(p, kind === 'attack' && targetB ? targetB.x : gx, kind === 'attack' && targetB ? targetB.z : gz);
+        p.post = [gx, gz];
+    });
+    return men.length;
+}
+function train(side, troop) {
+    const sd = S.sides[side], tr = TROOPS[troop];
+    const bar = storesOf(side, 'barracks')[0];
+    if (!bar) return L('tNeedBarracks');
+    if (tr.cost) { if (!canAfford(side, tr.cost)) return L('tNeedCost', costText(tr.cost)); }
+    else if (sd.res[tr.weapon] < 1) return L('tNoWeapon', rn(tr.weapon));
+    if (tr.gold && sd.res.gold < tr.gold) return L('tNoGold');
+    const idle = S.people.filter(p => p.side === side && p.role === 'peasant' && !p.dead && !p.reserved);
+    if (!idle.length) return L('tNoPeasants2', sd.pop || 0, sd.cap || 0);
+    if (tr.cost) pay(side, tr.cost); else sd.res[tr.weapon]--;
+    sd.res.gold -= tr.gold || 0;
+    idle.sort((a, b) => Math.hypot(a.x - bar.x, a.z - bar.z) - Math.hypot(b.x - bar.x, b.z - bar.z));
+    const p = idle[0];
+    p.reserved = true; p.queue.length = 0; p.act = null;
+    const [dx, dz] = doorOf(bar);
+    p.queue.push(A.walk(dx, dz), A.work(2, 'stand'), A.call(() => {
+        p.reserved = false; p.role = 'soldier'; p.troop = troop; p.hp = p.maxHp = Math.round(tr.hp * hpMul(side, troop, 0.15)); p.speed = tr.speed;
+        setFig(p, tr.fig[sd.style]);
+        if (tr.siege) {
+            addMachine(p);
+            // two men walk with every engine to guard its crew
+            for (let k = 0; k < 2; k++) {
+                const q = S.people.find(o => o.side === side && o.role === 'peasant' && !o.dead && !o.reserved);
+                if (!q) break;
+                q.queue.length = 0; q.act = null;
+                q.role = 'soldier'; q.troop = 'spear'; q.hp = q.maxHp = Math.round(TROOPS.spear.hp * hpMul(side, 'spear', 0.15)); q.speed = TROOPS.spear.speed;
+                setFig(q, TROOPS.spear.fig[sd.style]);
+                q.escort = p;
+            }
+        }
+        const r = sd.rally || [sd.keep.x + 10, sd.keep.z + 12];
+        const n = soldiersOf(side).length;
+        const gx = r[0] + (n % 6) * 1.3 - 3, gz = r[1] + Math.floor(n / 6) * 1.3;
+        p.post = [gx, gz]; p.order = 'move'; walkTo(p, gx, gz);
+        if (side === 0) toast(L('tJoined', tn(troop), menN(1)));
+    }));
+    return null;
+}
+
+// ---------------------------------------------------------------- the economy clock
+function economyTick(side, dt) {
+    const sd = S.sides[side];
+    if (sd.lost) return;
+    // the treasury: a little gold every moment from the market at the keep
+    // damage mends when this side is not under attack
+    if (!S.battle || S.battle.att === side) for (const b of S.buildings) if (b.side === side && b.alive && b.hp < b.maxHp) b.hp = Math.min(b.maxHp, b.hp + b.maxHp * 0.012 * dt);
+    const pop = S.people.filter(p => p.side === side && !p.dead && (p.role === 'peasant' || p.role === 'worker')).length;
+    const cap = S.buildings.filter(b => b.side === side && b.alive && b.def.pop && b.rise >= 1).reduce((s, b) => s + b.def.pop + (b.kind === 'keep' ? 4 * (lvOf(side, 'keep') - 1) : 0), 0);
+    sd.pop = pop; sd.cap = cap;
+    sd.foodT += dt;
+    if (sd.foodT >= 20) {
+        sd.foodT = 0;
+        // everyone eats: one ration for every four mouths, taken from whatever food there is
+        let need = Math.ceil(pop / 4), kinds = 0;
+        for (const f of FOODS) if (sd.res[f] > 0) kinds++;
+        for (let guard = 0; need > 0 && guard < 50; guard++) {
+            const have = FOODS.filter(f => sd.res[f] > 0);
+            if (!have.length) break;
+            const f = have[guard % have.length]; sd.res[f]--; need--;
+        }
+        let delta = TAX[sd.tax].pop;
+        if (need > 0) { delta -= 8; if (side === 0) toast(L('tHungry'), true); }
+        else delta += 1 + Math.max(0, kinds - 1) * 2;
+        if (cap <= pop) delta -= 1;
+        // a house of prayer gladdens the people; a feast does for a while
+        delta += Math.min(2, S.buildings.filter(b => b.side === side && b.kind === 'worship' && b.alive && b.rise >= 1).length) * 2;
+        if (sd.feastT > 0) delta += 3;
+        sd.popularity = Math.max(0, Math.min(100, sd.popularity + delta));
+        sd.res.gold += Math.round(pop * TAX[sd.tax].gold * (side === 1 ? 1.2 : 1));
+    }
+    // people come when the castle is liked and there is room; they leave when it is hated
+    if (sd.feastT > 0) sd.feastT -= dt;
+    sd.arriveT = (sd.arriveT || 0) + dt;
+    sd.leaveT = (sd.leaveT || 0) + dt;
+    if (sd.arriveT > (sd.popularity >= 70 ? 4 : 7)) {
+        sd.arriveT = 0;
+        if (sd.popularity >= 45 && pop < cap) {
+            const fire = sd.fire;
+            const EB = W.HALF - 6; const ex = Math.max(-EB, Math.min(EB, fire.x + (fire.x < 0 ? -40 : 40))), ez = Math.max(-EB, Math.min(EB, fire.z + (fire.z < 0 ? 40 : -40)));
+            const p = addPerson(side, 'peasant', ex, ez);
+            p.queue.push(A.walk(fire.x + (Math.random() - 0.5) * 5, fire.z + (Math.random() - 0.5) * 5));
+        } else if (sd.popularity < 35 && sd.leaveT > 25) {
+            sd.leaveT = 0;
+            const idle = S.people.find(p => p.side === side && p.role === 'peasant' && !p.dead && !p.reserved);
+            if (idle) { idle.leaving = true; idle.queue.length = 0; idle.act = null; idle.queue.push(A.walk(idle.x < 0 ? -(W.HALF - 4) : W.HALF - 4, idle.z < 0 ? -(W.HALF - 4) : W.HALF - 4), A.call(() => { idle.dead = true; idle.gone = true; })); if (side === 0) toast(L('tLeft')); }
+        }
+    }
+    assignWorkers(side);
+}
+function peasantTick(p, dt) {
+    if (p.queue.length || p.act) { stepPerson(p, dt); return; }
+    // idle round the fire: sit, stand, wander a step
+    const fire = S.sides[p.side].fire;
+    p.idleT = (p.idleT || 0) - dt;
+    if (p.idleT <= 0) {
+        p.idleT = 4 + Math.random() * 8;
+        const a = Math.random() * 6.28, r = 2.6 + Math.random() * 3.5;
+        p.queue.push(A.walk(fire.x + Math.cos(a) * r, fire.z + Math.sin(a) * r), A.call(() => { faceTo(p, fire.x, fire.z, 1); }));
+    }
+    p.fig.walk = 0;
+}
+
+// ---------------------------------------------------------------- the computer lord
+// He builds from a list, each thing near his keep where the land allows it, at a pace set by
+// what he can pay for. Then walls, then an army, then attacks at intervals that shorten.
+const AI_PLAN = [
+    ['woodcutter', -14, 6], ['woodcutter', 14, 8], ['farm', -16, -12], ['hunter', 12, -14], ['house', -8, 14], ['claypit', 0, 0],
+    ['granary', 9, 0], ['kiln', -6, 18], ['farm', 18, -16], ['mill', -20, 0], ['bakery', -12, -4], ['house', 6, 16], ['fisher', 0, 0],
+    ['woodcutter', -20, 14], ['armory', 0, -10], ['spearmaker', 16, 2], ['bowyer', 18, -4], ['barracks', -10, -18], ['house', -16, 18],
+    ['mine', 0, 0], ['smith', 10, 12], ['house', 2, -18], ['WALLS', 0, 0], ['tower', 0, 0], ['tower', 0, 0], ['mangonel', 0, 0], ['ballista', 0, 0], ['farm', -24, -20], ['house', 22, 10],
+    ['bakery', -22, 6], ['spearmaker', 20, 12], ['tower', 0, 0], ['house', -2, 22]
+];
+function findSpot(side, kind, nx, nz, maxR = 40) {
+    const def = DEF[kind];
+    const [ci, cj] = W.cellOf(nx, nz);
+    for (let r = 0; r <= maxR / W.CELL; r++) {
+        for (let a = -r; a <= r; a++) for (const [di, dj] of [[a, -r], [a, r], [-r, a], [r, a]]) {
+            const i0 = ci + di - Math.floor(def.w / 2), j0 = cj + dj - Math.floor(def.d / 2);
+            if (!placeProblem(side, kind, i0, j0)) {
+                // keep a lane free in front of every door
+                const [x, z] = centreOf(i0, j0, def.w, def.d);
+                const [fi, fj] = W.cellOf(x, z + def.d * W.CELL / 2 + 1);
+                if (W.occ[W.idx(fi, fj)] >= 0) continue;
+                return [i0, j0];
+            }
+        }
+    }
+    return null;
+}
+function nearestFlag(x, z, flag) {
+    let best = null, bd = 1e9;
+    for (let j = 0; j < W.N; j++) for (let i = 0; i < W.N; i++) {
+        if (!(W.flags[W.idx(i, j)] & flag)) continue;
+        const [cx, cz] = W.cellCenter(i, j);
+        const d = Math.hypot(cx - x, cz - z);
+        if (d < bd) { bd = d; best = [cx, cz]; }
+    }
+    return best;
+}
+function aiTick(side, dt) {
+    const sd = S.sides[side];
+    if (sd.lost) return;
+    // a small allowance so the computer keeps pace on its own ground
+    sd.res.wood += dt * 0.12; sd.res.gold += dt * 0.25; sd.res.bricks += dt * 0.05;
+    sd.buildT -= dt;
+    if (sd.buildT <= 0 && sd.plan < AI_PLAN.length) {
+        sd.buildT = 9;
+        const [kind, dx, dz] = AI_PLAN[sd.plan];
+        const k = sd.keep;
+        if (kind === 'WALLS') { aiWalls(side); sd.plan++; }
+        else if (canAfford(side, DEF[kind].cost)) {
+            let nx = k.x + dx * (side === 1 ? 1 : -1), nz = k.z + dz * (side === 1 ? 1 : -1);
+            if (DEF[kind].need === 'clay') [nx, nz] = nearestFlag(k.x, k.z, W.F_CLAY) || [nx, nz];
+            if (DEF[kind].need === 'iron') [nx, nz] = nearestFlag(k.x, k.z, W.F_IRON) || [nx, nz];
+            if (DEF[kind].need === 'shore') [nx, nz] = nearestFlag(k.x, k.z, W.F_SHORE) || [nx, nz];
+            if (/tower|mangonel|ballista/.test(kind)) { const ring = sd.ring || []; const pick = ring[(sd.towerN = (sd.towerN || 0) + 1) * 7 % Math.max(1, ring.length)]; if (pick) [nx, nz] = pick; }
+            const spot = findSpot(side, kind, nx, nz, /tower|mangonel|ballista/.test(kind) ? 10 : 40);
+            if (spot) { pay(side, DEF[kind].cost); addBuilding(side, kind, spot[0], spot[1]); }
+            sd.plan++;
+        }
+    }
+    // the army: train whenever there are arms, gold and hands
+    sd.armyT -= dt;
+    if (sd.armyT <= 0) {
+        sd.armyT = 6;
+        // a trickle of arms on top of his own workshops, growing with the game
+        const m = S.t / 60;
+        if (m > 3) { sd.res.spear += 0.22 + m * 0.012; sd.res.bow += 0.14 + m * 0.008; if (m > 9) sd.res.sword += 0.08 + m * 0.006; }
+        const cap = Math.min(120, 6 + Math.floor(m * 2.2));
+        for (const tr of ['sword', 'spear', 'archer']) if (soldiersOf(side).length < cap && !train(side, tr)) break;
+        if (m > 7 && Math.random() < 0.35) { const t = ['cav', 'slinger', 'naft', 'assassin'][Math.random() * 4 | 0]; for (const [r, n] of Object.entries(TROOPS[t].cost)) sd.res[r] = (sd.res[r] || 0) + n; train(side, t); }
+        if (m > 11 && Math.random() < 0.25) { sd.res.iron += 4; sd.res.wood += 30; train(side, Math.random() < 0.5 ? 'mangonel' : 'springald'); }
+    }
+    // waves: the first after about eight minutes, then every four, each a little larger
+    sd.waveT += dt;
+    const first = q.has('fast') ? 60 : 600;
+    const men = soldiersOf(side);
+    const due = sd.waves ? 300 : first;
+    if (side === 1 && !sd.warned && sd.waveT > due - 45 && men.length >= 6) { sd.warned = true; toast(L('tGather', lordOf(sd.style)), true); }
+    if (sd.waveT > due && men.length >= 6) {
+        sd.waveT = 0; sd.waves = (sd.waves || 0) + 1; sd.warned = false;
+        if (side === 1) { S.speed = 1; $('speed').textContent = L('speed', 1); }
+        const foe = S.sides[1 - side].keep;
+        // the first waves are a test of the walls, the later ones are the war
+        const size = 3 + sd.waves * 3;
+        const keepHome = men.slice(0, Math.max(3, men.length - size));
+        const go = men.filter(p => !keepHome.includes(p));
+        for (const p of go) { p.order = 'attack'; p.goalB = foe; p.targetB = foe; walkTo(p, foe.x, foe.z); }
+        startBattle(side, go);
+        if (side === 1) { toast(L('tWave', lordOf(sd.style), menN(go.length)), true); }
+    }
+}
+function aiWalls(side) {
+    // a square ring of brick round the keep's yard, a gate on the side that faces the enemy
+    const sd = S.sides[side], k = sd.keep;
+    const R = 13;
+    const [ci, cj] = W.cellOf(k.x, k.z);
+    sd.ring = [];
+    const cells = [];
+    for (let t = -R; t <= R; t++) cells.push([ci + t, cj - R], [ci + t, cj + R], [ci - R, cj + t], [ci + R, cj + t]);
+    const foe = S.sides[1 - side].keep;
+    const gateDir = [Math.sign(foe.x - k.x), Math.sign(foe.z - k.z)];
+    const gi = ci + (gateDir[0] > 0 ? R : -R), gj = cj;
+    for (const [i, j] of cells) {
+        if (!W.inGrid(i, j)) continue;
+        if (Math.abs(i - gi) <= 1 && Math.abs(j - gj) <= 1) continue;
+        if (placeProblem(side, 'wall', i, j)) continue;
+        addBuilding(side, 'wall', i, j);
+        const [x, z] = W.cellCenter(i, j); sd.ring.push([x, z]);
+    }
+    if (!placeProblem(side, 'gate', gi - (gateDir[0] > 0 ? 0 : 1), gj)) addBuilding(side, 'gate', gi - (gateDir[0] > 0 ? 0 : 1), gj);
+}
+
+// ---------------------------------------------------------------- start and end
+function setupSide(side, style, ai) {
+    const sd = newSide(side, style, ai);
+    S.sides[side] = sd;
+    const seat = W.SEATS[side];
+    const [ci, cj] = W.cellOf(seat.x, seat.z);
+    sd.keep = addBuilding(side, 'keep', ci - 3, cj - 3, true);
+    const dir = side === 0 ? 1 : -1;
+    sd.fire = addBuilding(side, 'campfire', ci - 1 + 8 * dir, cj - 1 + 2 * dir, true);
+    addBuilding(side, 'stockpile', ci - 1 - 6 * dir, cj - 1 + 6 * dir, true);
+    addBuilding(side, 'granary', ci - 1 + 1 * dir, cj - 1 + 8 * dir, true);
+    sd.rally = [sd.keep.x + 10 * dir, sd.keep.z + 12 * dir];
+    for (let i = 0; i < 10; i++) {
+        const a = i / 10 * 6.28;
+        const p = addPerson(side, 'peasant', sd.fire.x + Math.cos(a) * 3.5, sd.fire.z + Math.sin(a) * 3.5);
+        p.rot = Math.atan2(-Math.cos(a), -Math.sin(a));
+    }
+    const lord = addPerson(side, 'lord', sd.keep.x, sd.keep.z + 7.5 * dir, TROOPS.lord.fig[style]);
+    lord.troop = 'lord'; lord.hp = lord.maxHp = Math.round(TROOPS.lord.hp * hpMul(side, 'lord', 0.2)); lord.speed = TROOPS.lord.speed; lord.post = [lord.x, lord.z];
+    sd.lord = lord;
+    // a small guard from the first minute: four spearmen and two archers at the gate
+    ['spear', 'spear', 'spear', 'spear', 'archer', 'archer'].forEach((t, n) => {
+        const gx = sd.rally[0] + (n % 3) * 1.4 * dir - 1.4 * dir, gz = sd.rally[1] + Math.floor(n / 3) * 1.4 * dir;
+        addSoldier(side, t, gx, gz);
+    });
+    if (q.has('rich') && side === 0) S.glory = 10;
+    if (q.has('rich')) Object.assign(sd.res, { gold: 3000, wood: 600, bricks: 400, clay: 50, iron: 30, bow: 10, spear: 10, sword: 6 });
+}
+function defeat(side) {
+    if (S.over) return;
+    S.sides[side].lost = true;
+    S.over = true;
+    try { localStorage.removeItem(SAVE_KEY); } catch (e) { /* storage may be off */ }
+    const won = side === 1;
+    const el = $('end');
+    el.querySelector('h2').textContent = won ? L('won') : L('lost');
+    el.querySelector('p').textContent = won ? L('wonText2', lordOf(S.sides[1].style)) : L('lostText2', lordOf(S.sides[1].style));
+    el.classList.add('on');
+}
+
+// ---------------------------------------------------------------- the camera
+const cam = { tx: W.SEATS[0].x + 6, tz: W.SEATS[0].z + 6, dist: 52, yaw: 0.55, pitch: 0.92, vx: 0, vz: 0 };
+function placeCamera() {
+    const CB = W.HALF - 8; cam.tx = Math.max(-CB, Math.min(CB, cam.tx)); cam.tz = Math.max(-CB, Math.min(CB, cam.tz));
+    cam.dist = Math.max(14, Math.min(200, cam.dist));
+    scene.fog.near = cam.dist + 70; scene.fog.far = cam.dist + 320;
+    const ty = Math.max(0, W.groundHeight(cam.tx, cam.tz));
+    const h = Math.sin(cam.pitch) * cam.dist, r = Math.cos(cam.pitch) * cam.dist;
+    camera.position.set(cam.tx + Math.sin(cam.yaw) * r, ty + h, cam.tz + Math.cos(cam.yaw) * r);
+    camera.lookAt(cam.tx, ty, cam.tz);
+    // the sun's shadow box follows what is on screen
+    const reach = Math.min(90, 26 + cam.dist * 0.55);
+    sc.left = -reach; sc.right = reach; sc.top = reach; sc.bottom = -reach; sc.updateProjectionMatrix();
+    sun.target.position.set(cam.tx, ty, cam.tz);
+    sun.position.copy(sun.target.position).addScaledVector(SUN_DIR, 110);
+    sky.position.copy(camera.position);
+}
+
+// ---------------------------------------------------------------- input
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+function groundAt(cx, cy) {
+    ndc.set(cx / innerWidth * 2 - 1, -(cy / innerHeight) * 2 + 1);
+    ray.setFromCamera(ndc, camera);
+    const hit = ray.intersectObject(terrain, false)[0];
+    return hit ? hit.point : null;
+}
+const touches = new Map();
+let gesture = null;
+const cv = renderer.domElement;
+cv.addEventListener('contextmenu', e => e.preventDefault());
+cv.addEventListener('pointerdown', (e) => {
+    audio();
+    cv.setPointerCapture(e.pointerId);
+    cam.goal = null;
+    if (cine) { cine = false; $('cinebar').classList.remove('on'); }
+    touches.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t0: performance.now(), btn: e.button, touch: e.pointerType !== 'mouse' });
+    if (touches.size === 1 && placing && e.pointerType !== 'mouse' && e.button === 0 && placing.ghosts.length && (!DEF[placing.kind].line || placing.wallStart)) {
+        // a finger that lands on the building picks it up
+        const v = ghostAim.clone().project(camera);
+        const sx = (v.x + 1) / 2 * innerWidth, sy = (1 - v.y) / 2 * innerHeight;
+        const reach = 70 + DEF[placing.kind].w * 8 * 36 / Math.max(20, cam.dist);
+        if (Math.hypot(sx - e.clientX, sy - e.clientY) < reach) { gesture = { multi: false, moved: 0, drag: true, dx: sx - e.clientX, dy: sy - e.clientY }; return; }
+    }
+    if (touches.size === 2) {
+        const [a, b] = [...touches.values()];
+        gesture = { d: Math.hypot(a.x - b.x, a.y - b.y), ang: Math.atan2(b.y - a.y, b.x - a.x), dist: cam.dist, yaw: cam.yaw, multi: true };
+    } else gesture = { multi: false, moved: 0 };
+});
+let dragAt = null;
+cv.addEventListener('pointermove', (e) => {
+    const t = touches.get(e.pointerId);
+    if (!t) {
+        // a mouse with no button down carries the building along
+        if (placing && e.pointerType === 'mouse' && !placing.pinned && (!DEF[placing.kind].line || placing.wallStart)) { const p = groundAt(e.clientX, e.clientY); if (p) aimAt(p); }
+        return;
+    }
+    const dx = e.clientX - t.x, dy = e.clientY - t.y;
+    t.x = e.clientX; t.y = e.clientY;
+    if (touches.size >= 2 && gesture && gesture.multi) {
+        const [a, b] = [...touches.values()];
+        const d = Math.hypot(a.x - b.x, a.y - b.y), ang = Math.atan2(b.y - a.y, b.x - a.x);
+        cam.dist = gesture.dist * gesture.d / Math.max(10, d);
+        cam.yaw = gesture.yaw - (ang - gesture.ang);
+        return;
+    }
+    if (!gesture) return;
+    gesture.moved += Math.hypot(dx, dy);
+    if (gesture.drag && placing) {
+        // the building keeps the same place under the finger, a little above it on a phone so it is not hidden
+        const lift = t.touch ? 34 : 0;
+        const p = groundAt(e.clientX + gesture.dx * 0.6, e.clientY + gesture.dy * 0.6 - lift);
+        if (p) aimAt(p);
+        placing.pinned = true;
+        dragAt = [e.clientX, e.clientY];
+        return;
+    }
+    if (t.btn === 2) { cam.yaw -= dx * 0.008; cam.pitch = Math.max(0.5, Math.min(1.35, cam.pitch + dy * 0.005)); return; }
+    if (gesture.moved > 6) {
+        // drag the ground under the finger
+        const k = cam.dist * 0.0021 * (900 / Math.max(500, innerHeight));
+        const sy = Math.sin(cam.yaw), cy = Math.cos(cam.yaw);
+        cam.tx -= (dx * cy + dy * sy) * k * 1.0;
+        cam.tz -= (-dx * sy + dy * cy) * k * 1.25;
+    }
+});
+function endPointer(e) {
+    const t = touches.get(e.pointerId);
+    touches.delete(e.pointerId);
+    if (!t) return;
+    if (gesture && gesture.drag) { dragAt = null; if (touches.size === 0) gesture = null; return; }
+    if (gesture && !gesture.multi && gesture.moved < 8 && performance.now() - t.t0 < 600 && t.btn !== 2) tap(e.clientX, e.clientY, !t.touch);
+    if (touches.size === 0) gesture = null;
+}
+cv.addEventListener('pointerup', endPointer);
+cv.addEventListener('pointercancel', (e) => { touches.delete(e.pointerId); gesture = null; });
+cv.addEventListener('wheel', (e) => { cam.dist *= Math.exp(e.deltaY * 0.0012); e.preventDefault(); }, { passive: false });
+addEventListener('keydown', (e) => {
+    const k = e.key.toLowerCase(), s = 4;
+    if (k === 'w' || k === 'arrowup') cam.tz -= s; if (k === 's' || k === 'arrowdown') cam.tz += s;
+    if (k === 'a' || k === 'arrowleft') cam.tx -= s; if (k === 'd' || k === 'arrowright') cam.tx += s;
+    if (k === 'q') cam.yaw += 0.1; if (k === 'e') cam.yaw -= 0.1;
+    if (k === 'escape') cancelPlace();
+    if (k === 'p' || k === ' ') { e.preventDefault(); pause(!S.paused); }
+});
+
+// ---------------------------------------------------------------- placing buildings
+
+// ---------------------------------------------------------------- the best ground for each building
+// When a building is chosen the land lights up: a soft gold over every cell it may stand on when it
+// needs special ground (clay, the iron hill, the shore), and three bright beacons on the best spots.
+function glowTex() {
+    const c = document.createElement('canvas'); c.width = c.height = 128;
+    const x = c.getContext('2d');
+    const gr = x.createRadialGradient(64, 64, 8, 64, 64, 63);
+    gr.addColorStop(0, 'rgba(255,226,140,0.6)'); gr.addColorStop(0.55, 'rgba(255,200,90,0.3)'); gr.addColorStop(1, 'rgba(255,190,80,0)');
+    x.fillStyle = gr; x.fillRect(0, 0, 128, 128);
+    x.strokeStyle = 'rgba(255,240,190,0.95)'; x.lineWidth = 5; x.strokeRect(6, 6, 116, 116);
+    return new THREE.CanvasTexture(c);
+}
+const beaconMat = new THREE.MeshBasicMaterial({ map: glowTex(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
+const beamMat = new THREE.MeshBasicMaterial({ color: '#ffd77a', transparent: true, opacity: 0.22, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide });
+const beacons = [];
+for (let n = 0; n < 3; n++) {
+    const g = new THREE.Group();
+    const pad = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), beaconMat); pad.rotation.x = -Math.PI / 2; pad.renderOrder = 4;
+    const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 1.1, 9, 16, 1, true), beamMat); beam.position.y = 4.5;
+    g.add(pad, beam); g.userData.pad = pad; g.userData.beam = beam; g.visible = false; scene.add(g); beacons.push(g);
+}
+const zoneMat = new THREE.MeshBasicMaterial({ color: '#ffd36a', transparent: true, opacity: 0.2, depthWrite: false });
+const zoneGeo = new THREE.PlaneGeometry(W.CELL * 0.94, W.CELL * 0.94); zoneGeo.rotateX(-Math.PI / 2);
+const zone = new THREE.InstancedMesh(zoneGeo, zoneMat, W.N * W.N);
+zone.count = 0; zone.frustumCulled = false; zone.renderOrder = 3; scene.add(zone);
+let bestSpots = [];
+function spotScore(kind, x, z) {
+    const sd = S.sides[0], k = sd.keep;
+    const dk = Math.hypot(x - k.x, z - k.z);
+    const near = (kinds, r = 60) => { let b = r; for (const o of S.buildings) if (o.side === 0 && o.alive && kinds.includes(o.kind)) b = Math.min(b, Math.hypot(o.x - x, o.z - z)); return b; };
+    switch (kind) {
+        case 'woodcutter': {
+            let n = 0; for (const t of W.trees) if (t.alive && Math.abs(t.x - x) < 12 && Math.abs(t.z - z) < 12) n++;
+            return Math.min(n, 30) * 2 - dk * 0.25 - near(['woodcutter'], 20) * -0.3;
+        }
+        case 'hunter': { let n = 0; for (const d of S.deer) if (!d.dead && Math.hypot(d.x - x, d.z - z) < 30) n++; return n * 6 - dk * 0.2; }
+        case 'claypit': case 'mine': case 'fisher': return -dk - near([kind], 30) * -0.4;
+        case 'kiln': return -near(['claypit']) * 1.2 - dk * 0.3;
+        case 'mill': return -near(['farm', 'stockpile']) - dk * 0.2;
+        case 'bakery': return -near(['mill', 'granary']) - dk * 0.2;
+        case 'bowyer': case 'spearmaker': case 'smith': return -near(['armory', 'stockpile']) - dk * 0.3;
+        case 'farm': return -Math.abs(dk - 26) - near(['farm'], 16) * -0.3;
+        case 'house': return -Math.abs(dk - 16);
+        case 'tower': case 'gate': return -Math.abs(dk - 24);
+        case 'barracks': return -Math.abs(dk - 18) - near(['armory']) * 0.5;
+        default: return -Math.abs(dk - 14);
+    }
+}
+function suggest(kind) {
+    const def = DEF[kind];
+    bestSpots = [];
+    zone.count = 0;
+    for (const b of beacons) b.visible = false;
+    if (def.line) return;
+    const cand = [];
+    const special = !!def.need;
+    const m = new THREE.Matrix4();
+    for (let j0 = 1; j0 < W.N - def.d; j0++) for (let i0 = 1; i0 < W.N - def.w; i0++) {
+        if (placeProblem(0, kind, i0, j0)) continue;
+        const [x, z] = centreOf(i0, j0, def.w, def.d);
+        cand.push([spotScore(kind, x, z), i0, j0, x, z]);
+        if (special) for (let a = 0; a < def.w; a++) for (let c = 0; c < def.d; c++) {
+            if (zone.count >= W.N * W.N) continue;
+            const [cx, cz] = W.cellCenter(i0 + a, j0 + c);
+            m.makeTranslation(cx, W.groundHeight(cx, cz) + 0.09, cz);
+            zone.setMatrixAt(zone.count++, m);
+        }
+    }
+    zone.instanceMatrix.needsUpdate = true;
+    cand.sort((a, b) => b[0] - a[0]);
+    for (const c of cand) {
+        if (bestSpots.every(s => Math.hypot(s[3] - c[3], s[4] - c[4]) > 10)) bestSpots.push(c);
+        if (bestSpots.length === 3) break;
+    }
+    bestSpots.forEach((s, n) => {
+        const b = beacons[n];
+        b.position.set(s[3], W.groundHeight(s[3], s[4]) + 0.1, s[4]);
+        b.userData.pad.scale.set(def.w * W.CELL + 1.2, def.d * W.CELL + 1.2, 1);
+        b.visible = true;
+    });
+}
+function clearSuggest() { zone.count = 0; for (const b of beacons) b.visible = false; bestSpots = []; }
+let placing = null;   // { kind, i0, j0, ghost, a: [i,j] for walls, b }
+const ghostMat = new THREE.MeshStandardMaterial({ color: '#7fd07f', transparent: true, opacity: 0.55, depthWrite: false });
+const badMat = new THREE.MeshStandardMaterial({ color: '#e06a5a', transparent: true, opacity: 0.55, depthWrite: false });
+function ghostOf(kind) {
+    const g = makeBuilding(kind, S.sides[0].style);
+    g.traverse(o => { if (o.isMesh) { o.material = ghostMat; o.castShadow = false; } });
+    return g;
+}
+function startPlace(kind) {
+    cancelPlace();
+    const def = DEF[kind];
+    placing = { kind, ghosts: [], cells: [] };
+    // start where the camera looks
+    const [i, j] = W.cellOf(cam.tx, cam.tz);
+    placing.i0 = i - Math.floor(def.w / 2); placing.j0 = j - Math.floor(def.d / 2);
+    suggest(kind);
+    if (bestSpots.length) {
+        // the building starts on the best spot; the view goes there if it is off to one side
+        const s = bestSpots[0];
+        placing.i0 = s[1]; placing.j0 = s[2];
+        if (Math.hypot(s[3] - cam.tx, s[4] - cam.tz) > cam.dist * 0.45) cam.goal = [s[3], s[4]];
+    }
+    $('place').classList.add('on');
+    $('place-name').textContent = bn(kind);
+    $('place-cost').textContent = costText(def.cost) + (def.line ? L('perPiece') : '');
+    $('place-info').textContent = infoOf(kind);
+    $('place-hint').textContent = def.line ? L('pWallStart') : L('pDrag');
+    arrow.visible = true; foot.visible = true;
+    if (def.line) placing.wallStart = null;
+    hidePanels();
+    refreshGhost();
+}
+function cancelPlace() {
+    if (!placing) return;
+    if (placing.moving && !placing.moved) for (const [i, j] of placing.moving.cells) W.occ[W.idx(i, j)] = placing.moving.id;
+    for (const g of placing.ghosts) scene.remove(g);
+    placing = null;
+    arrow.visible = false; foot.visible = false;
+    clearSuggest();
+    $('place').classList.remove('on');
+}
+// the golden arrow and the footprint that follow the building being placed
+const arrow = new THREE.Group();
+{
+    const gold = new THREE.MeshStandardMaterial({ color: '#f2c94c', emissive: '#7a5410', roughness: 0.4, metalness: 0.3 });
+    const head = new THREE.Mesh(new THREE.ConeGeometry(0.75, 1.3, 16), gold); head.rotation.x = Math.PI; head.position.y = 0.65;
+    const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 1.5, 12), gold); shaft.position.y = 2.0;
+    arrow.add(head, shaft); arrow.visible = false; scene.add(arrow);
+}
+const footMat = new THREE.MeshBasicMaterial({ color: '#7fe07f', transparent: true, opacity: 0.32, depthWrite: false });
+const foot = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), footMat);
+foot.rotation.x = -Math.PI / 2; foot.visible = false; foot.renderOrder = 3; scene.add(foot);
+const ghostAim = new THREE.Vector3();
+let ghostTop = 4;
+function refreshGhost() {
+    if (!placing) return;
+    const def = DEF[placing.kind];
+    if (!def.line) {
+        // one building: keep the same ghost and let it glide to the new cell
+        const prob = placeProblem(0, placing.kind, placing.i0, placing.j0);
+        if (!placing.ghosts.length) {
+            const g = ghostOf(placing.kind);
+            const [x, z] = centreOf(placing.i0, placing.j0, def.w, def.d);
+            g.position.set(x, W.groundHeight(x, z) + 0.05, z);
+            scene.add(g); placing.ghosts.push(g);
+            const box = new THREE.Box3().setFromObject(g); ghostTop = Math.max(2.5, box.max.y - box.min.y);
+        }
+        const g = placing.ghosts[0];
+        g.traverse(o => { if (o.isMesh) o.material = prob ? badMat : ghostMat; });
+        const [x, z] = centreOf(placing.i0, placing.j0, def.w, def.d);
+        ghostAim.set(x, W.groundHeight(x, z) + 0.05, z);
+        placing.spots = [[placing.i0, placing.j0]];
+        foot.scale.set(def.w * W.CELL, def.d * W.CELL, 1);
+        footMat.color.set(prob ? '#ff6a50' : '#7fe07f');
+        const afford = placing.moving ? true : canAfford(0, def.cost, 1);
+        $('place-ok').disabled = !!prob || !afford;
+        $('place-why').textContent = !afford ? L('pNoRes') : (prob || '');
+        return;
+    }
+    for (const g of placing.ghosts) scene.remove(g);
+    placing.ghosts = [];
+    let spots = [];
+    if (def.line) {
+        if (!placing.wallStart) { spots = [[placing.i0, placing.j0]]; }
+        else spots = lineCells(placing.wallStart, [placing.i0, placing.j0]);
+    } else spots = [[placing.i0, placing.j0]];
+    placing.spots = spots;
+    let okAll = true, why = '';
+    for (const [i, j] of spots) {
+        const prob = placeProblem(0, placing.kind, i, j);
+        const g = ghostOf(placing.kind);
+        const [x, z] = centreOf(i, j, def.w, def.d);
+        g.position.set(x, W.groundHeight(x, z) + 0.05, z);
+        if (prob) { okAll = false; why = prob; g.traverse(o => { if (o.isMesh) o.material = badMat; }); }
+        scene.add(g); placing.ghosts.push(g);
+    }
+    const last = placing.ghosts[placing.ghosts.length - 1];
+    if (last) { ghostAim.copy(last.position); ghostTop = 4.5; }
+    foot.scale.set(0.001, 0.001, 1);
+    const n = spots.filter(([i, j]) => !placeProblem(0, placing.kind, i, j)).length;
+    const afford = canAfford(0, def.cost, Math.max(1, n));
+    $('place-ok').disabled = !(n > 0 && afford) || (def.line && !placing.wallStart);
+    $('place-why').textContent = !afford ? L('pNoRes') : (okAll ? (def.line && placing.wallStart ? L('pPieces', n) : '') : why);
+}
+function lineCells(a, b) {
+    const out = [];
+    const [i0, j0] = a, [i1, j1] = b;
+    // walls run straight: along the longer axis, then the short leg
+    const di = Math.sign(i1 - i0), dj = Math.sign(j1 - j0);
+    if (Math.abs(i1 - i0) >= Math.abs(j1 - j0)) { for (let i = i0; i !== i1 + di; i += di || 1) { out.push([i, j0]); if (!di) break; } for (let j = j0 + dj; dj && j !== j1 + dj; j += dj) out.push([i1, j]); }
+    else { for (let j = j0; j !== j1 + dj; j += dj || 1) { out.push([i0, j]); if (!dj) break; } for (let i = i0 + di; di && i !== i1 + di; i += di) out.push([i, j1]); }
+    return out.slice(0, 60);
+}
+// moving a building of his to another spot, free of charge
+function startMove(b) {
+    hidePanels();
+    for (const [i, j] of b.cells) W.occ[W.idx(i, j)] = -1;   // its own ground is free while it is being moved
+    startPlace(b.kind);
+    placing.moving = b;
+    $('place-name').textContent = L('moveT', bn(b.kind));
+    $('place-cost').textContent = L('free');
+    $('place-hint').textContent = L('moveHint');
+    refreshGhost();
+}
+function relocate(b, i0, j0) {
+    const def = b.def;
+    const [x, z] = centreOf(i0, j0, def.w, def.d);
+    const cells = footprintCells(i0, j0, def.w, def.d);
+    let sum = 0;
+    for (const [i, j] of cells) { const [cx, cz] = W.cellCenter(i, j); sum += W.groundHeight(cx, cz); }
+    const y = b.kind === 'mine' ? W.groundHeight(x, z) : Math.max(W.WATER_Y + 0.15, sum / cells.length);
+    if (b.kind !== 'mine') { W.levelGround(x - def.w, z - def.d, x + def.w, z + def.d, y); W.refreshTerrain(terrain, x - def.w, z - def.d, x + def.w, z + def.d); }
+    dust(b.x, b.y + 1, b.z, 8, 2);
+    Object.assign(b, { i0, j0, x, z, y, cells });
+    b.mesh.position.set(x, y, z);
+    for (const [i, j] of cells) W.occ[W.idx(i, j)] = b.id;
+    b.fishSpot = null;
+    if (b.kind === 'campfire') for (const p of S.people) if (p.side === 0 && p.role === 'peasant' && !p.dead) walkTo(p, x + (Math.random() - 0.5) * 6, z + (Math.random() - 0.5) * 6);
+    if (b.worker) { const p = b.worker; p.queue.length = 0; p.act = null; p.carry = null; }
+    for (const p of S.people) if (Math.abs(p.x - x) < def.w + 2 && Math.abs(p.z - z) < def.d + 2) p.y = W.groundHeight(p.x, p.z);
+    dust(x, y + 1, z, 8, 2);
+}
+function commitPlace() {
+    if (!placing) return;
+    const def = DEF[placing.kind];
+    if (placing.moving) {
+        const b = placing.moving, [i0, j0] = placing.spots[0];
+        if (placeProblem(0, b.kind, i0, j0)) return;
+        relocate(b, i0, j0);
+        placing.moved = true;
+        cancelPlace();
+        toast(L('moved', bn(b.kind)));
+        return;
+    }
+    let built = 0;
+    for (const [i, j] of placing.spots) {
+        if (placeProblem(0, placing.kind, i, j)) continue;
+        if (!canAfford(0, def.cost)) { toast(L('pRanOut'), true); break; }
+        pay(0, def.cost);
+        addBuilding(0, placing.kind, i, j);
+        built++;
+    }
+    if (built) dust(...centreOf(placing.spots[0][0], placing.spots[0][1], def.w, def.d).flatMap((v, i) => i === 0 ? [v, 0.5] : [v]), 6, 2);
+    const kind = placing.kind;
+    cancelPlace();
+    if (def.line) startPlace(kind);   // keep drawing walls until he says stop
+    refreshBar();
+}
+function aimAt(p) {
+    const def = DEF[placing.kind];
+    const [i, j] = W.cellOf(p.x, p.z);
+    const i0 = def.line ? i : i - Math.floor(def.w / 2) + (def.w % 2 ? 0 : (p.x - W.cellCenter(i, j)[0] > 0 ? 1 : 0));
+    const j0 = def.line ? j : j - Math.floor(def.d / 2) + (def.d % 2 ? 0 : (p.z - W.cellCenter(i, j)[1] > 0 ? 1 : 0));
+    if (i0 === placing.i0 && j0 === placing.j0) return;
+    placing.i0 = i0; placing.j0 = j0;
+    if (!def.line || placing.wallStart) refreshGhost();
+}
+function tap(cx, cy, mouse = false) {
+    const p = groundAt(cx, cy);
+    if (!p) return;
+    if (placing) {
+        const def = DEF[placing.kind];
+        const [i, j] = W.cellOf(p.x, p.z);
+        const build = () => { if (!$('place-ok').disabled) commitPlace(); else toast($('place-why').textContent || L('pNoRes'), true); };
+        if (def.line) {
+            if (!placing.wallStart) { placing.wallStart = [i, j]; placing.i0 = i; placing.j0 = j; placing.pinned = false; $('place-hint').textContent = L('pWallEnd'); refreshGhost(); return; }
+            // the end of the wall: a mouse builds at once, a finger taps the same end again to build
+            const same = placing.pinned && i === placing.i0 && j === placing.j0;
+            placing.i0 = i; placing.j0 = j; refreshGhost();
+            if (mouse || same) { build(); return; }
+            placing.pinned = true; $('place-hint').textContent = L('pWallOk');
+            return;
+        }
+        // one click fixes the building in place; a second click on it builds it
+        const onIt = placing.pinned && i >= placing.i0 && i < placing.i0 + def.w && j >= placing.j0 && j < placing.j0 + def.d;
+        if (onIt) { build(); return; }
+        placing.i0 = i - Math.floor(def.w / 2) + (def.w % 2 ? 0 : (p.x - W.cellCenter(i, j)[0] > 0 ? 1 : 0));
+        placing.j0 = j - Math.floor(def.d / 2) + (def.d % 2 ? 0 : (p.z - W.cellCenter(i, j)[1] > 0 ? 1 : 0));
+        placing.pinned = true;
+        $('place-hint').textContent = L('pPinned');
+        refreshGhost();
+        return;
+    }
+    // a soldier of ours under the finger: select the army
+    const near = S.people.find(o => o.side === 0 && !o.dead && (o.role === 'soldier') && Math.hypot(o.x - p.x, o.z - p.z) < 1.8);
+    if (near) { selectArmy(true); return; }
+    const [i, j] = W.cellOf(p.x, p.z);
+    const bid = W.occ[W.idx(i, j)];
+    const b = bid >= 0 ? byId.get(bid) : null;
+    if (armySel) {
+        if (b && b.side === 1) { order(0, 'attack', b.x, b.z, b); toast(L('aGoing')); marker(b.x, b.z, '#e05a40'); }
+        else {
+            const foe = S.people.find(o => o.side === 1 && !o.dead && Math.hypot(o.x - p.x, o.z - p.z) < 2.5);
+            if (foe) { order(0, 'attack', foe.x, foe.z, nextTargetB({ x: foe.x, z: foe.z, side: 0 })); marker(foe.x, foe.z, '#e05a40'); }
+            else { order(0, 'move', p.x, p.z); marker(p.x, p.z, '#f2d27a'); }
+        }
+        return;
+    }
+    if (b) showInfo(b); else hidePanels();
+}
+const markerMesh = new THREE.Mesh(new THREE.RingGeometry(0.9, 1.25, 24), new THREE.MeshBasicMaterial({ color: '#f2d27a', transparent: true, depthWrite: false }));
+markerMesh.rotation.x = -Math.PI / 2; markerMesh.visible = false; scene.add(markerMesh);
+let markerT = 0;
+function marker(x, z, color) { markerMesh.material.color.set(color); markerMesh.position.set(x, W.groundHeight(x, z) + 0.08, z); markerMesh.visible = true; markerT = 1.2; }
+
+// ---------------------------------------------------------------- the interface
+const bar = $('bar'), tabs = $('tabs'), menu = $('menu');
+let tab = 'castle', armySel = false;
+let barPrev = null;
+function refreshBar() {
+    const sd = S.sides[0];
+    if (!sd) return;
+    const r = sd.res;
+    const food = FOODS.reduce((s, f) => s + r[f], 0);
+    const idleN = S.people.filter(p => p.side === 0 && p.role === 'peasant' && !p.dead && !p.reserved && !p.leaving).length;
+    const arms = WEAPONS.reduce((s, f) => s + r[f], 0);
+    // every count with its name under it, and a green flash when it goes up
+    const items = [
+        ['wood', '🪵', rn('wood'), r.wood], ['clay', '🟫', rn('clay'), r.clay], ['bricks', '🧱', rn('bricks'), r.bricks], ['iron', '⛓️', rn('iron'), r.iron],
+        ['army', '🛡️', L('c_army'), menN(soldiersOf(0).length)], ['food', '🍞', L('c_food'), food], ['arms', '⚔️', L('c_arms'), arms], ['idle', '👷', L('idleShort'), idleN],
+        ['pop', '👥', L('popShort'), `${sd.pop || 0}/${sd.cap || 0}`], ['mood', sd.popularity >= 60 ? '😊' : sd.popularity >= 45 ? '😐' : '😠', L('moodShort'), Math.round(sd.popularity)],
+        ['glory', '⭐', rankOf(), S.glory]];
+    barPrev = barPrev || {};
+    bar.innerHTML = items.map(([k, ic, name, v]) => {
+        const n = typeof v === 'number' ? Math.floor(v) : v;
+        const up = typeof v === 'number' && barPrev[k] !== undefined && n > barPrev[k];
+        const low = (k === 'idle' && !n) || (k === 'mood' && sd.popularity < 50) || (k === 'food' && n < 5);
+        barPrev[k] = n;
+        return `<span class="${up ? 'up' : ''} ${low ? 'low' : ''}"><i>${ic}</i><b>${n}</b><small>${esc(name)}</small></span>`;
+    }).join('');
+    if ($('stock').classList.contains('on')) fillStock();
+    if (openInfo) showInfo(openInfo, true);
+    if (tab === 'army' && menu.dataset.tab === 'army') fillMenu();
+}
+function fillStock() {
+    const r = S.sides[0].res;
+    const sd0 = S.sides[0], idle = S.people.filter(p => p.side === 0 && p.role === 'peasant' && !p.dead && !p.reserved).length;
+    $('stock-list').innerHTML = `<p class="wide">${L('idleLine', idle, sd0.pop || 0, sd0.cap || 0)}</p>` + Object.entries(RES).filter(([k]) => k !== 'gold').map(([k, v]) => `<div><span>${v.icon} ${rn(k)}</span><b>${Math.floor(r[k])}</b></div>`).join('');
+}
+bar.addEventListener('click', () => { $('stock').classList.toggle('on'); fillStock(); });
+$('stock').addEventListener('click', () => $('stock').classList.remove('on'));
+function fillTabs() {
+    const min = $('dock').classList.contains('min');
+    tabs.innerHTML = [...CATS, { id: 'up' }].map(c => `<button data-c="${c.id}" class="${c.id === tab && !min ? 'on' : ''}">${L('c_' + c.id)}</button>`).join('') + `<button class="fold" data-fold>${min ? '▲' : '▼'}</button>`;
+    tabs.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { tab = b.dataset.c; $('dock').classList.remove('min'); fillTabs(); fillMenu(); });
+    tabs.querySelector('[data-fold]').onclick = () => { $('dock').classList.toggle('min'); fillTabs(); };
+}
+// the row of buttons scrolls sideways with the mouse wheel and by dragging it
+{
+    menu.addEventListener('wheel', e => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { menu.scrollBy({ left: e.deltaY * (document.documentElement.dir === 'rtl' ? -1 : 1) }); e.preventDefault(); } }, { passive: false });
+    let down = null, dragged = false;
+    menu.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') { down = { x: e.clientX, s: menu.scrollLeft }; dragged = false; } });
+    addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - down.x; if (Math.abs(dx) > 6) dragged = true; if (dragged) menu.scrollLeft = down.s - dx; });
+    addEventListener('pointerup', () => { down = null; setTimeout(() => { dragged = false; }, 0); });
+    menu.addEventListener('click', e => { if (dragged) { e.stopPropagation(); e.preventDefault(); } }, true);
+}
+function fillMenu() {
+    if (tab !== 'army') menu.dataset.sig = '';
+    menu.dataset.tab = tab;
+    if (tab === 'up') {
+        menu.innerHTML = UPS.map(([k, ic, ex]) => {
+            const lv = S.lv[k], c = upCost(lv), max = lv >= MAXLV;
+            const can = !max && S.glory >= c.glory && canAfford(0, c.res);
+            return `<button class="item up ${can ? '' : 'poor'}" data-up="${k}"><i>${ic}</i><span>${L('u_' + k)}</span><small>${max ? L('lvlMax') : L('lvl', lv, MAXLV)}</small><small>${max ? '' : `⭐${c.glory} · ${costText(c.res)}`}</small><small class="ex">${L(ex)}</small></button>`;
+        }).join('');
+        menu.querySelectorAll('[data-up]').forEach(b => b.onclick = () => upgrade(b.dataset.up));
+        return;
+    }
+    if (tab === 'army') {
+        const sd = S.sides[0];
+        const men = soldiersOf(0);
+        const count = (t) => men.filter(p => p.troop === t).length;
+        const qbBtns = S.qb ? Object.keys(QB_COST).map(t => {
+            const c = QB_COST[t] * qbMany, can = S.qb.sup[0] >= QB_COST[t];
+            return `<button class="item ${can ? '' : 'poor'}" data-raise="${t}"><i>${SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️')}</i><span>${tn(t)}</span><small>📦 ${c}</small><em>${menN(count(t))}</em></button>`;
+        }).join('') + `<button class="item cmd ${qbMany > 1 ? 'on' : ''}" data-cmd="many"><i>✖️</i><span>${L('qbMany')}</span><small>×${qbMany}</small></button>
+            <button class="item cmd ${S.qb.hold ? 'on' : ''}" data-cmd="hold"><i>🛡️</i><span>${L('qbHold')}</span><small>${L('qbHoldSub')}</small></button>` : '';
+        const html = qbBtns + (S.qb ? [] : ['spear', 'archer', 'sword', ...NEWT, ...SIEGE]).map(t => {
+            const tr = TROOPS[t];
+            if (tr.cost) return `<button class="item ${canAfford(0, tr.cost) ? '' : 'poor'}" data-train="${t}"><i>${SICON[t]}</i><span>${tn(t)}</span><small>${costText(tr.cost)}</small><small class="ex">${L('ti_' + t)}</small><em>${menN(count(t))}</em></button>`;
+            return `<button class="item" data-train="${t}"><i>${RES[tr.weapon].icon}</i><span>${tn(t)}</span><small>${L('aTrainSmall', rn(tr.weapon), tr.gold, Math.floor(sd.res[tr.weapon]))}</small><small class="ex">${L('ti_' + t)}</small><em>${menN(count(t))}</em></button>`;
+        }).join('') + `
+            <button class="item cmd ${armySel ? 'on' : ''}" data-cmd="sel"><i>🎯</i><span>${armySel ? L('aSelected') : L('aSelect')}</span><small>${armySel ? L('aTapHint') : L('aCount', menN(men.length))}</small></button>
+            <button class="item cmd" data-cmd="walls" ${S.qb ? 'style="display:none"' : ''}><i>🧱</i><span>${L('aWalls')}</span><small>${L('aWallsSub')}</small></button>
+            <button class="item cmd" data-cmd="home" ${S.qb ? 'style="display:none"' : ''}><i>🏰</i><span>${L('aHome')}</span><small>${L('aHomeSub')}</small></button>
+            ${S.qb ? `<button class="item cmd danger" data-cmd="charge"><i>⚔️</i><span>${L('qbCharge')}</span><small>${L('qbChargeSub')}</small></button>` : ''}
+            <button class="item cmd danger" data-cmd="attack" ${S.qb ? 'style="display:none"' : ''}><i>⚔️</i><span>${L('aAttack')}</span><small>${L('aAttackSub', lordOf(S.sides[1].style))}</small></button>`;
+        // the same buttons are left alone, so a finger on one is not lost when the bar refreshes
+        if (menu.dataset.sig === html) return;
+        menu.dataset.sig = html;
+        menu.innerHTML = html;
+        menu.querySelectorAll('[data-raise]').forEach(b => b.onclick = () => {
+            let n = 0; for (let i = 0; i < qbMany; i++) if (qbRaise(0, b.dataset.raise)) n++;
+            if (!n) toast(L('qbNoSup'), true); else SND.knock && 0;
+            menu.dataset.sig = ''; fillMenu();
+        });
+        menu.querySelectorAll('[data-train]').forEach(b => b.onclick = () => { const why = train(0, b.dataset.train); if (why) toast(why, true); refreshBar(); fillMenu(); });
+        menu.querySelectorAll('[data-cmd]').forEach(b => b.onclick = () => {
+            const c = b.dataset.cmd, sd0 = S.sides[0];
+            if (c === 'sel') selectArmy(!armySel);
+            if (c === 'charge') { S.qb.hold = false; const m = soldiersOf(0); m.forEach(qbSend); toast(L('aSent', menN(m.length))); }
+            if (c === 'many') qbMany = qbMany === 1 ? 5 : 1;
+            if (c === 'hold') { S.qb.hold = !S.qb.hold; if (S.qb.hold) { const [rx, rz] = S.sides[0].rally; soldiersOf(0).forEach((p, i) => { p.order = 'move'; p.goalB = p.targetB = null; walkTo(p, rx + 14 + (i % 4) * 1.5, rz - 10 + (i * 1.3) % 20); }); } else soldiersOf(0).forEach(qbSend); }
+            if (c === 'walls') { const n = manWalls(); toast(n ? L('aWallsOk', menN(n)) : L('aWallsNone'), !n); }
+            if (c === 'home') { order(0, 'move', sd0.rally[0], sd0.rally[1]); selectArmy(false); toast(L('aGoingHome')); }
+            if (c === 'attack') { const n = order(0, 'attack', S.sides[1].keep.x, S.sides[1].keep.z, S.sides[1].keep); selectArmy(false); toast(n ? L('aSent', menN(n)) : L('aNone'), !n); }
+            fillMenu();
+        });
+        return;
+    }
+    menu.innerHTML = Object.entries(DEF).filter(([, d]) => d.cat === tab).map(([k, d]) =>
+        `<button class="item ${canAfford(0, d.cost) ? '' : 'poor'}" data-k="${k}"><i>${ICON[k] || '🏠'}</i><span>${bn(k)}</span><small>${costText(d.cost)}</small>${count(k) && !d.line ? `<em>${count(k)}</em>` : ''}</button>`).join('');
+    menu.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+        const k = b.dataset.k;
+        if (ONE_IS_ENOUGH.includes(k) && count(k) >= 1) toast(L('dupWarn', bn(k), count(k)), true);
+        startPlace(k);
+    });
+}
+const ONE_IS_ENOUGH = ['stockpile', 'granary', 'armory', 'barracks'];
+const SICON = { mangonel: '🪨', springald: '🏹', ballista: '🎯', cav: '🐎', slinger: '🪨', naft: '🔥', assassin: '🗡️' };
+const ICON = { dock: '⛵', sheepfold: '🐑', stable: '🐎', potter: '🏺', garden: '🍅', worship: '🕌', mangonel: '🪨', ballista: '🎯', moat: '〰️', stockpile: '📦', granary: '🏺', armory: '🛡️', house: '🏠', wall: '🧱', tower: '🗼', gate: '🚪', woodcutter: '🪓', claypit: '🟫', kiln: '🔥', mine: '⛏️',
+    farm: '🌾', mill: '🌬️', bakery: '🍞', hunter: '🦌', fisher: '🎣', bowyer: '🏹', spearmaker: '🔱', smith: '⚒️', barracks: '⚔️' };
+function selectArmy(on) {
+    armySel = on;
+    for (const p of soldiersOf(0)) p.fig.scale = on ? 1.08 : 1;
+    if (on) { tab = 'army'; fillTabs(); fillMenu(); toast(L('aSelHint')); }
+    else if (tab === 'army') fillMenu();
+}
+let openInfo = null;
+function showInfo(b, quiet = false) {
+    openInfo = b;
+    const el = $('info');
+    el.classList.add('on');
+    const sd = S.sides[b.side];
+    let body = '';
+    if (b.side !== 0) body = `<p>${L('iEnemy')}</p>`;
+    else if (b.kind === 'keep') {
+        body = `<p>${L('iPop', sd.pop, sd.cap, Math.round(sd.popularity))}</p>
+            <p class="dim">${L('i_keep')}</p>`;
+    } else if (b.kind === 'barracks') {
+        body = `<p>${L('iBarracks')}</p><div class="row">${['spear', 'archer', 'sword'].map(t => `<button data-train="${t}">${tn(t)} (${Math.floor(sd.res[TROOPS[t].weapon])})</button>`).join('')}</div>`;
+    } else {
+        const st = b.rise < 1 ? L('iBuilding') : b.def.job ? (b.worker ? (b.note || L('iWorking')) : (b.note || L('iWaitWorker'))) : infoOf(b.kind);
+        body = `<p>${st}</p>${infoOf(b.kind) && b.def.job ? `<p class="dim">${infoOf(b.kind)}</p>` : ''}`;
+        if (b.kind === 'stockpile' || b.kind === 'granary' || b.kind === 'armory') {
+            const list = Object.entries(STORE_OF).filter(([, s]) => s === b.kind).map(([r]) => `${RES[r].icon} ${Math.floor(sd.res[r])}`).join(' · ');
+            body += `<p>${list}</p>`;
+        }
+    }
+    if (b.kind === 'keep' && b.side === 0) body += `<div class="row"><button data-feast>🎉 ${L('feast')}</button></div><p class="dim">${sd.feastT > 0 ? L('feastOn', Math.ceil(sd.feastT)) : L('feastHint')}</p><p class="dim">${moodWhy(sd)}</p>`;
+    if (b.kind === 'granary' && b.side === 0) body += marketHtml();
+    const hp = b.maxHp ? `<div class="hp"><i style="width:${Math.max(0, b.hp / b.maxHp * 100)}%"></i></div>` : '';
+    const html = `<h3>${bn(b.kind)}</h3>${hp}${body}<div class="row end">${b.side === 0 && !/keep|wall/.test(b.kind) && b.rise >= 1 ? `<button data-move>↔ ${L('move')}</button>` : ''}${b.side === 0 && !/keep|campfire/.test(b.kind) ? `<button class="danger" data-del>${L('demolish')}</button>` : ''}<button data-close>${L('close')}</button></div>`;
+    if (quiet && el.dataset.sig === html) return;
+    el.dataset.sig = html;
+    el.innerHTML = html;
+    const fe = el.querySelector('[data-feast]'); if (fe) fe.onclick = () => feast();
+    el.querySelectorAll('[data-buy]').forEach(x => x.onclick = () => { trade(x.dataset.buy, x.dataset.pay); showInfo(b, true); });
+    el.querySelectorAll('[data-pay]').forEach(x => { if (!x.dataset.buy) x.onclick = () => { marketPay = x.dataset.pay; showInfo(b, true); }; });
+    el.querySelectorAll('[data-tax]').forEach(x => x.onclick = () => { sd.tax = +x.dataset.tax; showInfo(b); });
+    el.querySelectorAll('[data-train]').forEach(x => x.onclick = () => { const why = train(0, x.dataset.train); if (why) toast(why, true); showInfo(b); });
+    const mv = el.querySelector('[data-move]'); if (mv) mv.onclick = () => startMove(b);
+    const del = el.querySelector('[data-del]'); if (del) del.onclick = () => { removeBuilding(b); hidePanels(); };
+    el.querySelector('[data-close]').onclick = hidePanels;
+    if (!quiet) cancelPlace();
+}
+// ---------------------------------------------------------------- the people's mood: why, and how to mend it
+function moodWhy(sd) {
+    const why = [];
+    if (FOODS.every(f => (sd.res[f] || 0) < 1)) why.push(L('whyNoFood'));
+    else if (FOODS.filter(f => sd.res[f] >= 1).length < 2) why.push(L('whyOneFood'));
+    if ((sd.cap || 0) <= (sd.pop || 0)) why.push(L('whyCrowded'));
+    if (!S.buildings.some(b => b.side === 0 && b.kind === 'worship' && b.alive)) why.push(L('whyNoWorship'));
+    return why.length ? L('whyLabel') + ' ' + why.join(' · ') : L('whyHappy');
+}
+function feast() {
+    const sd = S.sides[0];
+    if (sd.feastT > 0) return;
+    // a feast costs twenty rations of whatever food there is
+    let need = 20;
+    const have = FOODS.reduce((s, f) => s + Math.floor(sd.res[f] || 0), 0);
+    if (have < need) { toast(L('feastNo'), true); return; }
+    for (let guard = 0; need > 0 && guard < 200; guard++) { const f = FOODS.filter(x => sd.res[x] >= 1)[guard % 4] || FOODS.find(x => sd.res[x] >= 1); if (!f) break; sd.res[f]--; need--; }
+    sd.popularity = Math.min(100, sd.popularity + 12); sd.feastT = 120;
+    toast(L('feastDone'));
+    const fire = sd.fire; if (fire) for (let i = 0; i < 6; i++) puff(fire.x + (Math.random() - 0.5) * 3, fire.y + 1.5, fire.z + (Math.random() - 0.5) * 3, 1.2, 3, 1.2, 1);
+    refreshBar();
+}
+// ---------------------------------------------------------------- the market at the granary: barter, goods for goods
+const PRICE = { wood: 1, clay: 1, bricks: 2, iron: 6, wheat: 1.5, flour: 2.5, bread: 3, meat: 3, fish: 3, veg: 2.5, bow: 8, spear: 6, sword: 14, horse: 12, firepot: 4 };
+let marketPay = 'wood';
+const LOT = 5;
+function lotCost(buy, pay) { return Math.ceil(PRICE[buy] * LOT * 1.25 / PRICE[pay]); }   // the merchant keeps a quarter
+function marketHtml() {
+    const r = S.sides[0].res;
+    const pays = Object.keys(PRICE).filter(k => r[k] >= 1);
+    if (!pays.includes(marketPay)) marketPay = pays[0] || 'wood';
+    return `<h4 class="mk">🏪 ${L('market')}</h4><p class="dim">${L('marketHint')}</p>
+        <div class="row">${pays.map(k => `<button data-pay="${k}" class="${k === marketPay ? 'on' : ''}">${RES[k].icon} ${Math.floor(r[k])}</button>`).join('')}</div>
+        <div class="row">${Object.keys(PRICE).filter(k => k !== marketPay).map(k => { const c = lotCost(k, marketPay); return `<button data-buy="${k}" data-pay="${marketPay}" class="${r[marketPay] >= c ? '' : 'poor'}">+${LOT} ${RES[k].icon} ← ${c} ${RES[marketPay].icon}</button>`; }).join('')}</div>`;
+}
+function trade(buy, pay) {
+    const r = S.sides[0].res, c = lotCost(buy, pay);
+    if (r[pay] < c) { toast(L('pNoRes'), true); return; }
+    r[pay] -= c; r[buy] += LOT;
+    toast(L('traded', LOT, rn(buy), c, rn(pay)));
+    refreshBar();
+}
+function hidePanels() { openInfo = null; $('info').classList.remove('on'); }
+let toastT = 0;
+function toast(text, bad = false) {
+    const el = $('toast');
+    el.textContent = text; el.className = 'on' + (bad ? ' bad' : '');
+    toastT = 3.2;
+}
+$('place-ok').onclick = commitPlace;
+$('place-no').onclick = cancelPlace;
+$('speed').onclick = () => { S.speed = S.speed === 1 ? 2 : S.speed === 2 ? 4 : 1; $('speed').textContent = L('speed', S.speed); };
+$('mute').onclick = () => { muted = !muted; SND.setMuted(muted); setPref('muted', muted ? '1' : ''); $('mute').textContent = muted ? '🔇' : '🔊'; };
+$('again').onclick = () => location.reload();
+
+// the start screen: language, then side
+paint();
+document.title = L('title') + ': ' + L('modeCastle');
+$('speed').textContent = L('speed', 1);
+// ---------------------------------------------------------------- settings
+// the language follows the phone's own unless he picks another here; sound, picture quality, button size
+const pref = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
+const setPref = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* storage may be off */ } };
+function applyQuality() {
+    const low = pref('quality', 'high') === 'low';
+    renderer.setPixelRatio(low ? 1 : Math.min(devicePixelRatio || 1, 1.75));
+    renderer.shadowMap.enabled = !low;
+    scene.traverse(o => { if (o.material) { const m = Array.isArray(o.material) ? o.material : [o.material]; m.forEach(x => { x.needsUpdate = true; }); } });
+    renderer.setSize(innerWidth, innerHeight);
+}
+function applyUi() {
+    const ui = pref('ui', 'auto');
+    document.body.classList.toggle('compact', ui === 'small' || ui === 'tiny' || (ui === 'auto' && Math.min(innerWidth, innerHeight) < 560));
+    document.body.classList.toggle('tiny', ui === 'tiny');
+    document.body.classList.toggle('portrait', innerHeight > innerWidth);
+}
+addEventListener('resize', () => applyUi());
+// how the phone is held: landscape, portrait, or turn with the phone
+function applyOrient() {
+    const v = pref('orient', 'landscape');
+    try { window.AndroidApp && window.AndroidApp.setOrientation(v); } catch (e) { /* no bridge in the browser */ }
+    try { if (screen.orientation && screen.orientation.lock && v !== 'auto') screen.orientation.lock(v).catch(() => {}); } catch (e) { /* not allowed outside fullscreen */ }
+}
+applyOrient();
+function fillSettings() {
+    const opt = (box, items, cur, fn) => {
+        $(box).innerHTML = items.map(([v, label]) => `<button data-v="${v}" class="${v === cur ? 'on' : ''}">${label}</button>`).join('');
+        $(box).querySelectorAll('[data-v]').forEach(b => b.onclick = () => { fn(b.dataset.v); fillSettings(); });
+    };
+    opt('langs', LANGS.map(l => [l.id, l.name]), LANG, v => {
+        if (v === LANG) return;
+        setLang(v);
+        // keep the game: save it, reload in the new language and carry on where he was
+        if (S.sides[0] && !S.over) { saveGame(); try { sessionStorage.setItem('resume', '1'); } catch (e) { /* storage may be off */ } }
+        const u = new URL(location.href); u.searchParams.delete('lang'); location.replace(u.href);
+    });
+    opt('set-sound', [['on', L('on')], ['off', L('off')]], muted ? 'off' : 'on', v => { muted = v === 'off'; SND.setMuted(muted); $('mute').textContent = muted ? '🔇' : '🔊'; setPref('muted', v === 'off' ? '1' : ''); });
+    opt('set-q', [['high', L('qHigh')], ['low', L('qLow')]], pref('quality', 'high'), v => { setPref('quality', v); applyQuality(); });
+    opt('set-ui', [['auto', L('uiAuto')], ['tiny', L('uiTiny')], ['small', L('uiSmall')], ['large', L('uiLarge')]], pref('ui', 'auto'), v => { setPref('ui', v); applyUi(); });
+    opt('set-orient', [['landscape', L('orLand')], ['portrait', L('orPort')], ['auto', L('orAuto')]], pref('orient', 'landscape'), v => { setPref('orient', v); applyOrient(); });
+    opt('set-fps', [['30', L('fps30')], ['60', L('fps60')]], String(fpsCap), v => { fpsCap = +v; setPref('fps', v); });
+}
+let setWasPaused = false;
+function openSettings() { fillSettings(); setWasPaused = S.paused; S.paused = true; $('settings').classList.add('on'); }
+$('setbtn').onclick = openSettings;
+$('start-set').onclick = openSettings;
+$('set-close').onclick = () => { $('settings').classList.remove('on'); S.paused = setWasPaused; };
+if (pref('muted', '') === '1') { muted = true; $('mute').textContent = '🔇'; }
+if (pref('quality', 'high') === 'low') applyQuality();
+fpsCap = +pref('fps', matchMedia('(pointer: coarse)').matches ? '30' : '60');
+// a phone gets a lighter shadow map; the shadows still show
+if (matchMedia('(pointer: coarse)').matches) { sun.shadow.mapSize.set(1024, 1024); renderer.setPixelRatio(Math.min(devicePixelRatio || 1, pref('quality', 'high') === 'low' ? 1 : 1.35)); }
+applyUi();
+addEventListener('resize', applyUi);
+let chosen = 'ay';
+document.querySelectorAll('#start [data-side]').forEach(b => b.onclick = () => {
+    chosen = b.dataset.side;
+    document.querySelectorAll('#start [data-side]').forEach(x => x.classList.toggle('on', x === b));
+});
+$('go').onclick = () => { audio(); if (QB) openArmyPick(); else begin(chosen); };
+function begin(style) {
+    setupSide(0, style, false);
+    setupSide(1, style === 'ay' ? 'cr' : 'ay', true);
+    spawnDeer();
+    $('start').classList.remove('on');
+    S.paused = false;
+    fillTabs(); fillMenu(); refreshBar();
+    toast(L('beginHint', lordOf(S.sides[1].style)));
+    $('mapwrap').classList.add('on');
+    let seen = false; try { seen = !!localStorage.getItem('lesson1'); } catch (e) { /* storage may be off */ }
+    if (!seen && !q.has('auto')) openLesson();
+}
+
+// ---------------------------------------------------------------- the quick battle
+// Two armies on open ground, no castle and no economy: he picks his men with a budget of points,
+// the computer gets the same budget, and the fight is to the last man.
+const QB = q.get('mode') === 'battle' || location.hash === '#battle';
+$('to-qb').onclick = () => { if (QB) { location.hash = ''; } else { location.hash = 'battle'; } location.reload(); };
+const QB_COST = { spear: 4, archer: 6, sword: 9, slinger: 4, cav: 14, naft: 8, assassin: 10, mangonel: 24, springald: 20, ballista: 20 };
+const QB_BUDGET = 300;
+const qbPick = { spear: 10, archer: 10, sword: 6, slinger: 6, cav: 4, naft: 3, assassin: 2, mangonel: 0, springald: 1, ballista: 0 };
+function qbSpent() { return Object.entries(qbPick).reduce((s, [k, n]) => s + n * QB_COST[k], 0); }
+// the leaders, each with his own colour and his own way of raising an army
+const LEADERS = [
+    { id: 'saladin', style: 'ay', col: '#3f9a4e', plan: ['spear', 'archer', 'sword', 'cav', 'spear', 'archer', 'slinger', 'naft', 'sword', 'springald'] },
+    { id: 'nuraldin', style: 'ay', col: '#2f7fae', plan: ['archer', 'spear', 'archer', 'slinger', 'sword', 'archer', 'cav', 'ballista'] },
+    { id: 'baybars', style: 'ay', col: '#d4a52c', plan: ['cav', 'spear', 'cav', 'archer', 'sword', 'cav', 'naft', 'assassin'] },
+    { id: 'qutuz', style: 'ay', col: '#8e44ad', plan: ['sword', 'spear', 'naft', 'archer', 'assassin', 'sword', 'cav', 'mangonel'] },
+    { id: 'richard', style: 'cr', col: '#c0392b', plan: ['sword', 'cav', 'spear', 'archer', 'sword', 'cav', 'springald'] },
+    { id: 'philip', style: 'cr', col: '#2d5bbf', plan: ['archer', 'spear', 'archer', 'springald', 'sword', 'slinger', 'archer', 'ballista'] },
+    { id: 'barbarossa', style: 'cr', col: '#a8a8b0', plan: ['spear', 'spear', 'sword', 'archer', 'spear', 'cav', 'mangonel'] },
+    { id: 'baldwin', style: 'cr', col: '#e0832a', plan: ['spear', 'archer', 'sword', 'slinger', 'cav', 'naft', 'assassin', 'springald'] }
+];
+const LDR = Object.fromEntries(LEADERS.map(l => [l.id, l]));
+const ldrName = id => L('ld_' + id);
+let qbMe = null, qbFoes = [];
+function openArmyPick() {
+    $('start').classList.remove('on');
+    if (!qbMe) {
+        qbMe = chosen === 'cr' ? 'richard' : 'saladin';
+        qbFoes = [chosen === 'cr' ? 'saladin' : 'richard'];
+    }
+    const draw = () => {
+        const chip = (id, attr, on) => `<button class="ldr ${on ? 'on' : ''}" ${attr}="${id}" style="--c:${LDR[id].col}"><i></i>${ldrName(id)}<small>${L(LDR[id].style === 'ay' ? 'sideAy' : 'sideCr')}</small></button>`;
+        $('qb-left').textContent = L('qbSetup');
+        $('qb-list').innerHTML = `<h4>${L('qbYou')}</h4><div class="ldrs">${LEADERS.map(l => chip(l.id, 'data-me', l.id === qbMe)).join('')}</div>
+            <h4>${L('qbHowMany')}</h4><div class="langs">${[1, 2, 3].map(n => `<button data-n="${n}" class="${qbFoes.length === n ? 'on' : ''}">${n}</button>`).join('')}</div>
+            <h4>${L('qbFoes')}</h4><div class="ldrs">${qbFoes.map((id, i) => chip(id, 'data-foe-' + i, true).replace('data-foe-' + i + '="' + id + '"', 'data-foe="' + i + '"')).join('')}</div>
+            <p class="note">${L('qbFoeTap')}</p>`;
+        $('qb-list').querySelectorAll('[data-me]').forEach(b => b.onclick = () => { qbMe = b.dataset.me; qbFoes = qbFoes.map(f => f === qbMe ? LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id)).id : f); draw(); });
+        $('qb-list').querySelectorAll('[data-n]').forEach(b => b.onclick = () => {
+            const n = +b.dataset.n;
+            while (qbFoes.length < n) qbFoes.push(LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id) && l.style !== LDR[qbMe].style)?.id || LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id)).id);
+            qbFoes.length = n; draw();
+        });
+        // tapping an enemy changes him to the next leader not already on the field
+        $('qb-list').querySelectorAll('[data-foe]').forEach(b => b.onclick = () => {
+            const i = +b.dataset.foe; let j = LEADERS.findIndex(l => l.id === qbFoes[i]);
+            for (let t = 0; t < LEADERS.length; t++) { j = (j + 1) % LEADERS.length; const id = LEADERS[j].id; if (id !== qbMe && !qbFoes.includes(id)) { qbFoes[i] = id; break; } }
+            draw();
+        });
+    };
+    draw();
+    $('qb').classList.add('on');
+}
+$('qb-go').onclick = () => { $('qb').classList.remove('on'); beginQuick(); };
+function enemyArmy() {
+    // the same budget spent the way a general would: a front of spears, archers behind, swords, an engine
+    const out = { spear: 0, archer: 0, sword: 0, slinger: 0, cav: 0, naft: 0, assassin: 0, mangonel: 0, springald: 0, ballista: 0 };
+    let left = QB_BUDGET;
+    const plan = ['springald', 'cav', 'sword', 'spear', 'spear', 'archer', 'slinger', 'naft', 'spear', 'archer', 'assassin', 'cav', 'sword', 'spear', 'slinger'];
+    for (let i = 0; left >= 4; i++) { const k = plan[i % plan.length]; if (QB_COST[k] <= left && !(TROOPS[k].siege && out[k] >= 1)) { out[k]++; left -= QB_COST[k]; } if (i > 200) break; }
+    return out;
+}
+// Quick battle: two camps of barracks face each other across an open field. Supplies come in at
+// the same pace for both; every company he raises marches out of his barracks at the enemy camp.
+// The side that raises men faster and better wins: burn all the enemy's barracks, or have more men
+// on the field when the time runs out.
+const QB_RATE = 6, QB_CAP = 600, QB_TIME = 360;
+const QB_PLAN = ['spear', 'archer', 'spear', 'sword', 'slinger', 'cav', 'archer', 'spear', 'naft', 'sword', 'assassin', 'archer', 'springald', 'cav', 'spear', 'slinger'];
+let qbMany = 1;
+const QB_SPOTS = [[-85, -72], [45, -72], [-20, -108], [-20, -40]];
+const QB_MID = [-20, -72];
+function beginQuick() {
+    const ids = [qbMe, ...qbFoes];
+    ids.forEach((id, side) => {
+        const ld = LDR[id];
+        const sd = newSide(side, ld.style, side > 0);
+        const c = QB_SPOTS[side];
+        sd.keep = { x: c[0], z: c[1], y: 0, hp: 1e9, maxHp: 1e9, alive: false, side, kind: 'keep', def: DEF.keep };
+        sd.rally = c.slice(); sd.leader = id; sd.col = ld.col; sd.plan = 0; sd.aiT = Math.random();
+        S.sides[side] = sd;
+    });
+    // the field and the camps are cleared of trees
+    for (const t of W.trees) if (t.alive && t.x > -112 && t.x < 72 && t.z > -124 && t.z < -30) { forest.userData.clear(t); W.flags[t.k] &= ~W.F_TREE; t.qbCleared = true; }
+    S.qb = { t: 0, over: false, sup: ids.map(() => 90), raised: ids.map(() => 0) };
+    for (let side = 0; side < ids.length; side++) {
+        const [cx, cz] = S.sides[side].rally;
+        // the barracks stand in a line across the way to the middle of the field
+        const dx = QB_MID[0] - cx, dz = QB_MID[1] - cz, dl = Math.hypot(dx, dz), ux = dx / dl, uz = dz / dl;
+        for (const k of [-1, 0, 1]) {
+            const sp = findSpot(side, 'barracks', cx - ux * 6 + -uz * k * 12, cz - uz * 6 + ux * k * 12, 14);
+            if (!sp) continue;
+            const b = addBuilding(side, 'barracks', sp[0], sp[1], true);
+            if (b) { b.maxHp = b.hp = 1600; plantFlag(b, S.sides[side].col); }
+        }
+        for (let i = 0; i < 4; i++) qbRaise(side, i < 3 ? 'spear' : 'archer', true);
+    }
+    S.paused = false;
+    document.body.classList.add('qbmode');
+    tab = 'army'; fillTabs(); fillMenu(); refreshBar();
+    $('mapwrap').classList.add('on');
+    cam.tx = ids.length > 2 ? QB_MID[0] : -20; cam.tz = QB_MID[1]; cam.dist = ids.length > 2 ? 110 : 90; cam.yaw = 0;
+    banner(L('qbTitle'), L('qbStart2'));
+    S.battle = { n: 1, att: 1, men: soldiersOf(1), t: 0, kills: 0 };
+    $('qbhud').classList.add('on');
+}
+// a banner in the leader's colour over each barracks, so the camps are told apart from far off
+function plantFlag(b, col) {
+    const g = new THREE.Group();
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 6, 6), new THREE.MeshStandardMaterial({ color: '#5a4028' }));
+    pole.position.y = 3; g.add(pole);
+    const flag = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 1.3), new THREE.MeshStandardMaterial({ color: col, side: THREE.DoubleSide, roughness: 0.8 }));
+    flag.position.set(1.1, 5.2, 0); g.add(flag);
+    g.position.set(b.def.w * W.CELL / 2 - 0.4, 0, b.def.d * W.CELL / 2 - 0.4);
+    b.mesh.add(g);
+}
+// a ring of the leader's colour under every man on the field
+const RING_N = 1600;
+const ringMesh = new THREE.InstancedMesh((() => { const r = new THREE.RingGeometry(0.42, 0.62, 16); r.rotateX(-Math.PI / 2); return r; })(), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.8, depthWrite: false }), RING_N);
+ringMesh.count = 0; ringMesh.frustumCulled = false; ringMesh.renderOrder = 3; scene.add(ringMesh);
+const ringCol = new THREE.Color(), ringM = new THREE.Matrix4();
+function teamRingsTick() {
+    if (!S.qb) return;
+    let n = 0;
+    for (const p of S.people) {
+        if (p.dead || p.role !== 'soldier' || n >= RING_N) continue;
+        const sc = TROOPS[p.troop].siege ? 2.2 : TROOPS[p.troop].mounted ? 1.5 : 1;
+        ringM.makeScale(sc, 1, sc).setPosition(p.x, p.y + 0.06, p.z);
+        ringMesh.setMatrixAt(n, ringM); ringMesh.setColorAt(n, ringCol.set(S.sides[p.side].col)); n++;
+    }
+    ringMesh.count = n;
+    ringMesh.instanceMatrix.needsUpdate = true; if (ringMesh.instanceColor) ringMesh.instanceColor.needsUpdate = true;
+}
+function qbCamp(side) { return S.buildings.filter(b => b.side === side && b.kind === 'barracks' && b.alive && b.hp > 1); }
+// one company comes out of a barracks and makes for the enemy camp
+function qbRaise(side, k, free = false) {
+    if (!S.qb || S.qb.over) return false;
+    const cost = QB_COST[k];
+    if (!free && S.qb.sup[side] < cost) return false;
+    const camp = qbCamp(side); if (!camp.length) return false;
+    const b = camp[Math.random() * camp.length | 0], face = side === 0 ? 1 : -1;
+    let x = b.x + face * 4 + (Math.random() - 0.5) * 2, z = b.z + (Math.random() - 0.5) * 4;
+    for (let t = 0; t < 10 && W.isWater(x, z); t++) x -= face;
+    if (!free) S.qb.sup[side] -= cost;
+    const p = addSoldier(side, k, x, z);
+    p.rot = face > 0 ? Math.PI / 2 : -Math.PI / 2;
+    if (TROOPS[k].siege) addMachine(p);
+    S.qb.raised[side]++;
+    if (!S.qb.hold || side > 0) qbSend(p);
+    else { p.order = 'move'; walkTo(p, S.sides[0].rally[0] + 14, S.sides[0].rally[1] + (Math.random() - 0.5) * 16); }
+    return true;
+}
+function qbSend(p) {
+    const foe = S.buildings.filter(b => b.side !== p.side && b.kind === 'barracks' && b.alive && b.hp > 1);
+    if (!foe.length) return;
+    let best = foe[0], bd = 1e9;
+    for (const b of foe) { const d = Math.hypot(b.x - p.x, b.z - p.z); if (d < bd) { bd = d; best = b; } }
+    leaveWall(p);
+    p.order = 'attack'; p.goalB = best; p.targetB = best; p.target = null; p.thinkT = 0; p.post = null;
+    walkTo(p, best.x, best.z);
+}
+function qbTick(dt) {
+    if (!S.qb || S.qb.over) return;
+    const Q = S.qb, n = S.sides.length;
+    Q.t += dt;
+    for (let s = 0; s < n; s++) Q.sup[s] = Math.min(QB_CAP, Q.sup[s] + QB_RATE * dt);
+    // every computer leader raises men as fast as his supplies allow, in his own manner
+    for (let s = 1; s < n; s++) {
+        const sd = S.sides[s];
+        if ((sd.aiT -= dt) > 0 || !qbCamp(s).length) continue;
+        sd.aiT = 0.7 + Math.random() * 0.6;
+        const plan = LDR[sd.leader].plan, k = plan[sd.plan % plan.length];
+        if (qbRaise(s, k)) sd.plan++;
+        else if (Q.sup[s] >= QB_COST[k] + 30) sd.plan++;
+    }
+    const men = S.sides.map((_, s) => soldiersOf(s).length), camps = S.sides.map((_, s) => qbCamp(s).length);
+    const left = Math.max(0, QB_TIME - Q.t);
+    if ((Q.hud = (Q.hud || 0) - dt) <= 0) {
+        Q.hud = 0.25;
+        $('qbhud').innerHTML = `<span class="sup">📦 ${Math.floor(Q.sup[0])}</span>` + S.sides.map((sd, s) =>
+            `<span style="color:${sd.col}" class="${camps[s] ? '' : 'out'}">● ${menN(men[s])}·🏚️${camps[s]}</span>`).join('') + `<span>⏱ ${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, '0')}</span>`;
+        fillMenu();
+    }
+    // a leader whose barracks are all down is out of the fight
+    for (let s = 1; s < n; s++) if (!camps[s] && !S.sides[s].out) { S.sides[s].out = true; toast(L('qbOut', ldrName(S.sides[s].leader))); }
+    let won = null;
+    if (camps.slice(1).every(c => !c)) won = true; else if (!camps[0]) won = false;
+    else if (left <= 0) won = men[0] >= Math.max(...men.slice(1));
+    if (won !== null) {
+        Q.over = true; S.battle = null;
+        const best = men.slice(1).reduce((a, m, i) => m > men[a + 1] ? i : a, 0) + 1;
+        $('qbend-h').textContent = won ? L('qbWonH') : L('qbLostH');
+        $('qbend-p').textContent = (won ? L('qbWon3', menN(men[0])) : L('qbLost3', ldrName(S.sides[best].leader), menN(men[best]))) + ' ' + L('qbRaised', menN(Q.raised[0]), menN(Q.raised.slice(1).reduce((a, b) => a + b, 0)));
+        setTimeout(() => $('qbend').classList.add('on'), 1500);
+    }
+}
+// an army advances: the men who fight close go all the way, the archers and engines stop at their range
+function advance(men, cx, cz) {
+    for (const p of men) {
+        leaveWall(p);
+        const tr = TROOPS[p.troop], stop = tr.ranged ? tr.range * 0.8 : 0, d = Math.hypot(cx - p.x, cz - p.z);
+        if (d <= stop + 2) continue;
+        p.order = 'move'; p.post = null;
+        walkTo(p, p.x + (cx - p.x) * (1 - stop / d), p.z + (cz - p.z) * (1 - stop / d));
+    }
+}
+$('qbend-again').onclick = () => location.reload();
+$('qbend-menu').onclick = () => { location.href = 'index.html'; };
+
+// ---------------------------------------------------------------- what to do next
+// one line under the buttons that walks him through the castle the first time, then steps aside
+const GOALS = [
+    { key: 'g1', tab: 'res', kind: 'woodcutter', done: () => has('woodcutter') },
+    { key: 'g2', tab: 'food', kind: 'farm', done: () => has('farm') || has('hunter') || has('fisher') },
+    { key: 'g3', tab: 'res', kind: 'claypit', done: () => has('claypit') },
+    { key: 'g4', tab: 'res', kind: 'kiln', done: () => has('kiln') },
+    { key: 'g5', tab: 'castle', kind: 'house', done: () => count('house') >= 2 },
+    { key: 'g6', tab: 'food', kind: 'mill', done: () => has('bakery') },
+    { key: 'g7', tab: 'arms', kind: 'spearmaker', done: () => (has('spearmaker') || has('bowyer')) && has('armory') },
+    { key: 'g8', tab: 'arms', kind: 'barracks', done: () => has('barracks') && soldiersOf(0).length >= 3 },
+    { key: 'g9', tab: 'castle', kind: 'wall', done: () => count('wall') >= 12 && has('tower') },
+    { key: 'g10b', tab: 'army', kind: '', done: () => S.record.attackWins > 0 }
+];
+function has(k) { return count(k) > 0; }
+function count(k) { return S.buildings.filter(b => b.side === 0 && b.kind === k && b.alive).length; }
+let goalI = 0;
+function tickGoal() {
+    const el = $('goal');
+    while (goalI < GOALS.length && GOALS[goalI].done()) goalI++;
+    if (goalI >= GOALS.length) { el.style.display = 'none'; return; }
+    el.style.display = '';
+    el.innerHTML = `<b>${goalI + 1}/${GOALS.length}</b> ${L(GOALS[goalI].key)}`;
+    // the tab and the button for the next step glow
+    const go = GOALS[goalI];
+    tabs.querySelectorAll('[data-c]').forEach(b => b.classList.toggle('hint', b.dataset.c === go.tab && tab !== go.tab));
+    menu.querySelectorAll('[data-k]').forEach(b => b.classList.toggle('hint', b.dataset.k === go.kind));
+    if (go.tab === 'army') menu.querySelectorAll('[data-cmd=attack]').forEach(b => b.classList.add('hint'));
+}
+$('goal').onclick = () => { const go = GOALS[goalI]; if (!go) return; tab = go.tab; $('dock').classList.remove('min'); fillTabs(); fillMenu(); tickGoal(); };
+
+
+// ---------------------------------------------------------------- battles
+// Every wave, and every assault he sends, is a battle with a result. Nobody's game ends: the side
+// that loses is looted, its keep left burning, and it rebuilds. Wins bring glory for upgrades.
+function startBattle(side, men) {
+    if (S.battle) return;
+    S.battle = { n: ++S.battleN, att: side, men: men.slice(), t: S.t, kills: 0 };
+    // the cry as they set out
+    if (actx) for (let i = 0; i < 4; i++) { const p = men[i % men.length]; setTimeout(() => snd('draw', p.x, p.z, 0.6), i * 140); }
+    banner(L('bStart', S.battleN), side === 0 ? L('bStartA', lordOf(S.sides[1].style)) : L('bStartD', lordOf(S.sides[1].style)));
+}
+let battleT = 0;
+function battleTick(dt) {
+    battleT -= dt;
+    const B = S.battle;
+    if (!B || battleT > 0) return;
+    battleT = 0.5;
+    const def = 1 - B.att;
+    const att = B.men.filter(p => !p.dead);
+    const dk = S.sides[def].keep, dl = S.sides[def].lord, al = S.sides[B.att].lord;
+    if (!att.length) endBattle(def);
+    else if ((dk && dk.hp <= 1) || (dl && dl.down)) endBattle(B.att);
+    else if (al && al.down) endBattle(def);
+    else if (S.t - B.t > 420 || att.every(p => p.order !== 'attack' && Math.hypot(p.x - W.SEATS[B.att].x, p.z - W.SEATS[B.att].z) < 40)) endBattle(def);
+}
+const LOOT_KEYS = ['gold', 'wood', 'bricks', 'clay', 'iron', 'wheat', 'flour', 'bread', 'meat', 'fish', 'bow', 'spear', 'sword'];
+function lootList(obj) { return Object.entries(obj).filter(([, v]) => v >= 1).map(([k, v]) => `${RES[k].icon} ${Math.floor(v)}`).join('  '); }
+function endBattle(winner) {
+    const B = S.battle; if (!B) return;
+    S.battle = null;
+    cine = false; $('cinebar').classList.remove('on');
+    const loser = 1 - winner, won = winner === 0, attacking = B.att === 0;
+    const W0 = S.sides[winner], L0 = S.sides[loser];
+    // the winner of an assault carries off a third of the loser's stores
+    const taken = {};
+    if (winner === B.att) for (const k of LOOT_KEYS) { const v = Math.floor((L0.res[k] || 0) * 0.35); if (v > 0) { taken[k] = v; L0.res[k] -= v; W0.res[k] += v; } }
+    // the attackers who are left go home, the beaten keep is patched up enough to stand
+    for (const p of B.men) if (!p.dead) { p.order = 'move'; p.goalB = null; p.targetB = null; const r = S.sides[p.side].rally; walkTo(p, r[0] + (Math.random() - 0.5) * 6, r[1] + (Math.random() - 0.5) * 6); p.post = null; }
+    for (const sd of S.sides) {
+        if (sd.keep && sd.keep.hp < sd.keep.maxHp * 0.35) sd.keep.hp = sd.keep.maxHp * 0.35;
+        if (sd.lord) { sd.lord.down = false; sd.lord.hp = Math.max(sd.lord.hp, sd.lord.maxHp * 0.5); sd.lord.post = [sd.lord.x, sd.lord.z]; }
+    }
+    // the record and the prize
+    const reward = {};
+    let gl = 0;
+    if (won) {
+        S.record.won++; S.record.streak++;
+        if (attacking) S.record.attackWins++;
+        gl = (attacking ? 2 : 1) + Math.floor(B.n / 4) + (S.record.streak >= 3 ? 1 : 0);
+        reward.iron = 4 + B.n; reward.wood = 40 + 10 * B.n;
+        S.sides[0].res.iron += reward.iron; S.sides[0].res.wood += reward.wood;
+        S.glory += gl;
+    } else { S.record.lost++; S.record.streak = 0; }
+    showResult(B, won, attacking, taken, reward, gl);
+    saveGame();
+}
+// the card with the result
+const pick = a => a[Math.floor(Math.random() * a.length)];
+let resultAd = null;
+function showResult(B, won, attacking, taken, reward, gl) {
+    const foe = lordOf(S.sides[1].style);
+    $('res-h').textContent = won ? L('bWon', B.n) : L('bLost', B.n);
+    $('res-card').className = 'card ' + (won ? 'win' : 'loss');
+    $('res-ic').textContent = won ? '🏆' : '🔥';
+    $('res-p').textContent = won ? (attacking ? L('bAttWon', foe) : L('bDefWon', foe)) : (attacking ? L('bAttLost', foe) : L('bDefLost', foe));
+    const lines = [];
+    if (won) {
+        const got = { ...reward }; if (attacking) for (const [k, v] of Object.entries(taken)) got[k] = (got[k] || 0) + v;
+        lines.push(L('bGot', lootList(got) + `  ⭐ ${gl}`));
+        if (S.record.streak >= 2) lines.push(L('bStreak', S.record.streak));
+    } else if (Object.keys(taken).length) lines.push(L('bTaken', lootList(taken)));
+    lines.push(L('bRecord', S.record.won, S.record.lost));
+    $('res-lines').innerHTML = lines.map(t => `<li>${esc(t)}</li>`).join('');
+    $('res-taunt').textContent = won ? L(pick(['boast1', 'boast2']), foe) : L(pick(['taunt1', 'taunt2', 'taunt3', 'taunt4']), foe);
+    $('res-taunt').className = won ? 'boast' : 'taunt';
+    // one ad offer: double the prize, or win back half the loot, or five soldiers
+    const ads = $('res-ads');
+    ads.innerHTML = '';
+    const offer = (label, fn) => { const b = document.createElement('button'); b.className = 'ad'; b.textContent = label; b.onclick = () => showAd('battle', () => { fn(); b.remove(); toast(L('adOk')); refreshBar(); }); ads.appendChild(b); };
+    if (won) offer(L('adDouble'), () => { const sd = S.sides[0]; sd.res.iron += reward.iron || 0; sd.res.wood += reward.wood || 0; S.glory += gl; if (attacking) for (const [k, v] of Object.entries(taken)) sd.res[k] += v; });
+    else {
+        if (!attacking && Object.keys(taken).length) offer(L('adBack'), () => { for (const [k, v] of Object.entries(taken)) { const h = Math.floor(v / 2); S.sides[0].res[k] += h; S.sides[1].res[k] = Math.max(0, S.sides[1].res[k] - h); } });
+        offer(L('adArmy'), () => { const r = S.sides[0].rally; for (let n = 0; n < 5; n++) addSoldier(0, n < 3 ? 'spear' : 'archer', r[0] + (n % 3) * 1.4 - 1.4, r[1] + Math.floor(n / 3) * 1.4); });
+    }
+    resultWasPaused = S.paused; S.paused = true;
+    $('result').classList.add('on');
+}
+let resultWasPaused = false;
+$('res-go').onclick = () => { $('result').classList.remove('on'); S.paused = resultWasPaused; fillMenu(); refreshBar(); };
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+
+// ---------------------------------------------------------------- rewarded ads
+// In the Android app the page calls AndroidAds.showRewarded(tag) and the app answers by calling
+// window.onAdReward(tag, true/false). In a browser there is no ad: a short stand-in plays instead.
+const pendingAds = {};
+function showAd(tag, onReward) {
+    if (window.AndroidAds && typeof window.AndroidAds.showRewarded === 'function') {
+        pendingAds[tag] = onReward;
+        try { window.AndroidAds.showRewarded(tag); } catch (e) { delete pendingAds[tag]; toast(L('adFail'), true); }
+        return;
+    }
+    const el = $('adfake'); let n = 3;
+    el.querySelector('b').textContent = L('adPlaying') + ' ' + n;
+    el.classList.add('on');
+    const iv = setInterval(() => { n--; el.querySelector('b').textContent = L('adPlaying') + ' ' + n; if (n <= 0) { clearInterval(iv); el.classList.remove('on'); onReward(); } }, 1000);
+}
+window.onAdReward = (tag, ok) => {
+    const f = pendingAds[tag]; delete pendingAds[tag];
+    if (ok && f) f(); else if (!ok) toast(L('adFail'), true);
+};
+$('gift').onclick = () => {
+    if (S.giftT > 0) { const m = Math.floor(S.giftT / 60), s = Math.floor(S.giftT % 60); toast(L('adWait', `${m}:${String(s).padStart(2, '0')}`)); return; }
+    showAd('gift', () => { const r = S.sides[0].res; r.iron += 6; r.wood += 60; r.bricks += 40; S.glory += 1; S.giftT = 240; toast(L('adOk')); refreshBar(); fillMenu(); });
+};
+$('gift').title = L('adGiftText');
+
+// ---------------------------------------------------------------- the battle view
+// the camera rides along with the fighting, low and close, slowly circling
+let cine = false;
+function cineOn() { if (!S.battle) return; cine = true; cam.goal = null; $('cinebar').classList.add('on'); }
+function cineTick(dt) {
+    $('cinebtn').style.display = S.battle ? '' : 'none';
+    if (!cine) return;
+    const B = S.battle;
+    if (!B) { cine = false; $('cinebar').classList.remove('on'); return; }
+    const att = B.men.filter(p => !p.dead);
+    const fighting = att.filter(p => p.target && !p.target.dead);
+    const focus = fighting.length ? fighting : att;
+    if (!focus.length) return;
+    const fx = focus.reduce((a, p) => a + p.x, 0) / focus.length, fz = focus.reduce((a, p) => a + p.z, 0) / focus.length;
+    const k = 1 - Math.exp(-dt * 2.2);
+    cam.tx += (fx - cam.tx) * k; cam.tz += (fz - cam.tz) * k;
+    cam.dist += (17 - cam.dist) * k; cam.pitch += (0.58 - cam.pitch) * k;
+    cam.yaw += dt * 0.12;
+    const mine = soldiersOf(0).length, theirs = soldiersOf(1).filter(p => B.men.includes(p) || Math.hypot(p.x - fx, p.z - fz) < 40).length;
+    $('cine-n').textContent = L('bVs', menN(mine), menN(theirs));
+}
+$('cinebtn').onclick = cineOn;
+$('alert-cine').onclick = cineOn;
+
+// ---------------------------------------------------------------- upgrades
+const UPS = [['keep', '🏰', 'ux_keep'], ['walls', '🧱', 'ux_walls'], ['spear', '🔱', 'ux_troop'], ['archer', '🏹', 'ux_troop'], ['sword', '⚔️', 'ux_troop'], ['work', '⚒️', 'ux_work'], ['lord', '👑', 'ux_lord']];
+const upCost = lv => ({ glory: lv, res: { iron: 3 * lv, bricks: 10 * lv } });
+function upgrade(key) {
+    const lv = S.lv[key];
+    if (lv >= MAXLV) return;
+    const c = upCost(lv), sd = S.sides[0];
+    if (S.glory < c.glory) { toast(L('upNeed'), true); return; }
+    if (!canAfford(0, c.res)) { toast(L('pNoRes'), true); return; }
+    S.glory -= c.glory; pay(0, c.res);
+    const before = (k) => hpMul(0, k, k === 'lord' ? 0.2 : k === 'keep' || k === 'walls' ? 0.25 : 0.15);
+    const m0 = before(key);
+    S.lv[key] = lv + 1;
+    const m1 = before(key), f = m1 / m0;
+    // what stands and who lives now gets stronger too
+    for (const b of S.buildings) if (b.side === 0 && b.alive && ((key === 'keep' && b.kind === 'keep') || (key === 'walls' && /wall|gate|tower/.test(b.kind)))) { b.maxHp = Math.round(b.maxHp * f); b.hp = Math.round(b.hp * f); }
+    for (const p of S.people) if (p.side === 0 && !p.dead && troopKey(p) === key) { p.maxHp = Math.round(p.maxHp * f); p.hp = Math.round(p.hp * f); }
+    toast(L('upDone', L('u_' + key), lv + 1));
+    dust(S.sides[0].keep.x, S.sides[0].keep.y + 6, S.sides[0].keep.z, 10, 2);
+    fillMenu(); refreshBar();
+}
+function rankOf() { const w = S.record.won; return L('rank' + (w >= 10 ? 4 : w >= 6 ? 3 : w >= 3 ? 2 : w >= 1 ? 1 : 0)); }
+
+
+// ---------------------------------------------------------------- the drama: banners, shakes, rings
+function banner(title, sub) {
+    const el = $('banner');
+    el.querySelector('b').textContent = title; el.querySelector('span').textContent = sub || '';
+    el.classList.remove('on'); void el.offsetWidth; el.classList.add('on');
+}
+function floatBig(text) {
+    const el = $('bigfloat');
+    el.textContent = text; el.classList.remove('on'); void el.offsetWidth; el.classList.add('on');
+}
+let shakeA = 0;
+function shake(a) { shakeA = Math.max(shakeA, a); }
+function shakeTick(dt) {
+    if (shakeA <= 0.001) return;
+    camera.position.x += (Math.random() - 0.5) * shakeA; camera.position.y += (Math.random() - 0.5) * shakeA;
+    shakeA *= Math.exp(-dt * 7);
+}
+// a ring under every chosen soldier, and a gold chevron above the lord
+const ringGeo = new THREE.RingGeometry(0.5, 0.68, 20); ringGeo.rotateX(-Math.PI / 2);
+const rings = new THREE.InstancedMesh(ringGeo, new THREE.MeshBasicMaterial({ color: '#7dff8a', transparent: true, opacity: 0.85, depthWrite: false }), 200);
+rings.count = 0; rings.frustumCulled = false; rings.renderOrder = 5; scene.add(rings);
+const chevGeo = new THREE.ConeGeometry(0.16, 0.3, 4); chevGeo.rotateX(Math.PI);
+const chevs = new THREE.InstancedMesh(chevGeo, new THREE.MeshBasicMaterial({ color: '#7dff8a' }), 200);
+chevs.count = 0; chevs.frustumCulled = false; scene.add(chevs);
+function ringsTick() {
+    let n = 0;
+    if (armySel) {
+        const pulse = 1 + Math.sin(clock * 6) * 0.08;
+        for (const p of S.people) {
+            if (n >= 200) break;
+            if (p.side !== 0 || p.dead || p.role !== 'soldier') continue;
+            _m.compose(_v.set(p.x, p.y + 0.06, p.z), _q.identity(), _s.set(pulse, 1, pulse)); rings.setMatrixAt(n, _m);
+            _m.compose(_v.set(p.x, p.y + 2.25 + Math.sin(clock * 4 + p.id) * 0.08, p.z), _q.identity(), _s.set(1, 1, 1)); chevs.setMatrixAt(n, _m);
+            n++;
+        }
+        _s.set(1, 1, 1);
+    }
+    rings.count = n; chevs.count = n;
+    rings.instanceMatrix.needsUpdate = true; chevs.instanceMatrix.needsUpdate = true;
+}
+
+// ---------------------------------------------------------------- the map of the whole land
+// north up: the ground drawn once from the cells, then buildings, men and the view on top
+const mini = $('mini'), mctx = mini.getContext('2d');
+const MS = 160;
+mini.width = mini.height = MS;
+const miniGround = document.createElement('canvas');
+miniGround.width = miniGround.height = W.N;
+{
+    const c = miniGround.getContext('2d'), img = c.createImageData(W.N, W.N);
+    for (let j = 0; j < W.N; j++) for (let i = 0; i < W.N; i++) {
+        const f = W.flags[W.idx(i, j)], [x, z] = W.cellCenter(i, j), h = W.groundHeight(x, z);
+        let col;
+        if (f & W.F_WATER) col = [62, 104, 112];
+        else if (f & W.F_TREE) col = [52, 78, 40];
+        else if (f & W.F_IRON) col = [118, 112, 100];
+        else if (f & W.F_CLAY) col = [160, 96, 62];
+        else { const k = Math.max(0, Math.min(1, (h + 1) / 6)); col = [130 + k * 40, 128 + k * 26, 78 + k * 18]; }
+        const o = (j * W.N + i) * 4; img.data[o] = col[0]; img.data[o + 1] = col[1]; img.data[o + 2] = col[2]; img.data[o + 3] = 255;
+    }
+    c.putImageData(img, 0, 0);
+}
+const toMini = (x, z) => [(x + W.HALF) / (W.HALF * 2) * MS, (z + W.HALF) / (W.HALF * 2) * MS];
+const SIDE_COL = { ay: '#3f8f4e', cr: '#c0392b' };
+let miniT = 0;
+function miniTick(dt) {
+    miniT -= dt;
+    if (miniT > 0 || !S.sides[0]) return;
+    miniT = 0.25;
+    mctx.imageSmoothingEnabled = true;
+    mctx.drawImage(miniGround, 0, 0, MS, MS);
+    for (const b of S.buildings) {
+        if (!b.alive || b.kind === 'campfire') continue;
+        const [x, y] = toMini(b.x, b.z), w = Math.max(2, b.def.w * W.CELL / (W.HALF * 2) * MS), h = Math.max(2, b.def.d * W.CELL / (W.HALF * 2) * MS);
+        mctx.fillStyle = S.qb ? S.sides[b.side].col : b.side === 0 ? '#f2d27a' : SIDE_COL[S.sides[1].style];
+        if (b.kind === 'keep') { mctx.fillStyle = b.side === 0 ? '#fff2b0' : '#ff7a6a'; }
+        mctx.fillRect(x - w / 2, y - h / 2, w, h);
+    }
+    for (const p of S.people) {
+        if (p.dead) continue;
+        const [x, y] = toMini(p.x, p.z);
+        const war = p.role === 'soldier' || p.role === 'lord';
+        mctx.fillStyle = S.qb && war ? S.sides[p.side].col : p.side === 0 ? (war ? '#ffffff' : '#e9dfc0') : (war ? '#ff3b2f' : '#f0a090');
+        const r = p.role === 'lord' ? 3 : war ? 1.8 : 1.1;
+        mctx.fillRect(x - r, y - r, r * 2, r * 2);
+    }
+    // the part of the land on the screen
+    const pts = [[0, 0], [innerWidth, 0], [innerWidth, innerHeight], [0, innerHeight]].map(([cx, cy]) => {
+        ndc.set(cx / innerWidth * 2 - 1, -(cy / innerHeight) * 2 + 1);
+        ray.setFromCamera(ndc, camera);
+        const d = ray.ray.direction, o = ray.ray.origin;
+        const t = d.y < -0.01 ? Math.min(400, (o.y - 0) / -d.y) : 400;
+        return toMini(o.x + d.x * t, o.z + d.z * t);
+    });
+    mctx.strokeStyle = 'rgba(255,255,255,0.9)'; mctx.lineWidth = 1.5;
+    mctx.beginPath(); pts.forEach(([x, y], i) => i ? mctx.lineTo(x, y) : mctx.moveTo(x, y)); mctx.closePath(); mctx.stroke();
+    // the attackers, ringed in red so they are seen from anywhere
+    if (attackers.length) {
+        mctx.strokeStyle = '#ff3b2f'; mctx.lineWidth = 2;
+        const [x, y] = toMini(attackC[0], attackC[1]);
+        mctx.beginPath(); mctx.arc(x, y, 9 + Math.sin(clock * 6) * 2, 0, 6.29); mctx.stroke();
+    }
+}
+function miniGo(e) {
+    const r = mini.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width * W.HALF * 2 - W.HALF, z = (e.clientY - r.top) / r.height * W.HALF * 2 - W.HALF;
+    cam.goal = [x, z];
+}
+mini.addEventListener('pointerdown', e => { e.stopPropagation(); mini.setPointerCapture(e.pointerId); miniGo(e); mini.dataset.down = '1'; });
+mini.addEventListener('pointermove', e => { if (mini.dataset.down) { cam.goal = null; const r = mini.getBoundingClientRect(); cam.tx = (e.clientX - r.left) / r.width * W.HALF * 2 - W.HALF; cam.tz = (e.clientY - r.top) / r.height * W.HALF * 2 - W.HALF; } });
+mini.addEventListener('pointerup', () => { delete mini.dataset.down; });
+$('see-home').onclick = () => { const k = S.sides[0].keep; cam.goal = [k.x + 4, k.z + 4, 52]; };
+$('see-foe').onclick = () => { const k = S.sides[1].keep; cam.goal = [k.x, k.z, 60]; toast(L('tWatch', lordOf(S.sides[1].style))); };
+
+// ---------------------------------------------------------------- the alarm
+// while enemy soldiers are near the castle a red bar says how many, with a way to look and to answer
+let attackers = [], attackC = [0, 0], alertT = 0;
+function alertTick(dt) {
+    alertT -= dt;
+    if (alertT > 0 || !S.sides[1]) return;
+    alertT = 0.5;
+    const home = W.SEATS[0];
+    attackers = S.people.filter(p => p.side === 1 && !p.dead && p.role === 'soldier' && (Math.hypot(p.x - home.x, p.z - home.z) < 55 || p.order === 'attack'));
+    if (attackers.length) {
+        attackC = [attackers.reduce((a, p) => a + p.x, 0) / attackers.length, attackers.reduce((a, p) => a + p.z, 0) / attackers.length];
+        $('alert-text').textContent = L('alertTitle', menN(attackers.length));
+    }
+    $('alert').classList.toggle('on', attackers.length > 0 && !S.over);
+}
+$('alert-see').onclick = () => { if (attackers.length) cam.goal = [attackC[0], attackC[1], 46]; };
+$('alert-def').onclick = () => {
+    if (!attackers.length) return;
+    const n = order(0, 'move', attackC[0], attackC[1]);
+    toast(n ? L('aSent', menN(n)) : L('aNone'), !n);
+    cam.goal = [attackC[0], attackC[1], 46];
+};
+
+// ---------------------------------------------------------------- saving
+// The game is written to the browser's storage: every minute, when he pauses, and when the app
+// goes to the background. Men at work come back as peasants and find their jobs again.
+const SAVE_KEY = 'saladin-save-1';
+function saveGame(quiet = true) {
+    if (!S.sides[0] || S.over || S.qb) return false;
+    const data = {
+        v: 1, n: W.N, t: S.t, goalI, lang: LANG, glory: S.glory, record: S.record, lv: S.lv, battleN: S.battleN, giftT: S.giftT,
+        sides: S.sides.map(sd => ({ style: sd.style, ai: sd.ai, res: sd.res, popularity: sd.popularity, tax: sd.tax, foodT: sd.foodT, armyT: sd.armyT, waveT: sd.waveT,
+            plan: sd.plan, buildT: sd.buildT, waves: sd.waves || 0, towerN: sd.towerN || 0, rally: sd.rally, ring: sd.ring || null, lost: sd.lost })),
+        buildings: S.buildings.filter(b => b.alive).map(b => [b.side, b.kind, b.i0, b.j0, Math.round(b.hp), +b.rise.toFixed(3), +(b.grow || 0).toFixed(3)]),
+        people: S.people.filter(p => !p.dead && !p.reserved).map(p => [p.side, p.role === 'worker' ? 'peasant' : p.role, p.troop, +p.x.toFixed(2), +p.z.toFixed(2), Math.round(p.hp), p.post ? p.post.map(v => +v.toFixed(1)) : null]),
+        felled: W.trees.filter(t => !t.alive).map(t => t.id)
+    };
+    try { localStorage.setItem(SAVE_KEY, JSON.stringify(data)); } catch (e) { return false; }
+    if (!quiet) toast(L('saved'));
+    return true;
+}
+function savedGame() { try { const s = localStorage.getItem(SAVE_KEY); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+function loadGame(data) {
+    S.t = data.t;
+    if (data.lv) { S.glory = data.glory; S.record = data.record; S.lv = data.lv; S.battleN = data.battleN; S.giftT = data.giftT || 0; }
+    data.sides.forEach((o, side) => {
+        const sd = newSide(side, o.style, o.ai);
+        for (const k of Object.keys(RES)) if (typeof o.res[k] !== 'number' || !isFinite(o.res[k])) o.res[k] = 0;
+        Object.assign(sd, { res: o.res, popularity: o.popularity, tax: o.tax, foodT: o.foodT, armyT: o.armyT, waveT: o.waveT, plan: o.plan, buildT: o.buildT,
+            waves: o.waves, towerN: o.towerN, rally: o.rally, ring: o.ring, lost: o.lost });
+        S.sides[side] = sd;
+    });
+    const shift = (W.N - (data.n || 96)) / 2, mapShift = shift * W.CELL;
+    if (!shift) for (const id of data.felled) { const t = W.trees[id]; if (t && t.alive) { t.alive = false; forest.userData.fell(t); W.flags[t.k] &= ~W.F_TREE; } }
+    for (let [side, kind, i0, j0, hp, rise, grow] of data.buildings) {
+        i0 += shift; j0 += shift;
+        if (placeProblem(side, kind, i0, j0) === L('pBuilding')) continue;
+        const b = addBuilding(side, kind, i0, j0, true);
+        b.hp = hp; b.rise = rise; b.grow = grow;
+        if (rise < 1) b.mesh.scale.y = 0.02 + rise * 0.98;
+        if (kind === 'keep') S.sides[side].keep = b;
+        if (kind === 'campfire') S.sides[side].fire = b;
+    }
+    for (const b of S.buildings) if (b.kind === 'wall') b.mesh.rotation.y = wallTurn(b.i0, b.j0);
+    for (const sd of S.sides) if (!sd.keep) {   // the keep had fallen: a stand-in so the AI and the camera still have a centre
+        const [x, z] = [W.SEATS[sd.id].x, W.SEATS[sd.id].z]; sd.keep = { x, z, y: 0, alive: false, side: sd.id, kind: 'keep', def: DEF.keep };
+    }
+    for (const [side, role, troop, x, z, hp, post] of data.people) {
+        const sd = S.sides[side];
+        if (role === 'soldier') { const p = addSoldier(side, troop, x, z); p.hp = hp; if (post) p.post = post; if (TROOPS[troop].siege) addMachine(p); }
+        else if (role === 'lord') {
+            const p = addPerson(side, 'lord', x, z, TROOPS.lord.fig[sd.style]);
+            p.troop = 'lord'; p.maxHp = Math.round(TROOPS.lord.hp * hpMul(side, 'lord', 0.2)); p.hp = hp; p.speed = TROOPS.lord.speed; p.post = post || [x, z]; sd.lord = p;
+        } else addPerson(side, 'peasant', x, z);
+    }
+    spawnDeer();
+    goalI = data.goalI || 0;
+    $('start').classList.remove('on');
+    S.paused = false;
+    fillTabs(); fillMenu(); refreshBar();
+    $('mapwrap').classList.add('on');
+    const k = S.sides[0].keep; cam.tx = k.x + 6; cam.tz = k.z + 6;
+}
+let autoT = 60;
+addEventListener('visibilitychange', () => { if (document.hidden) saveGame(); });
+addEventListener('pagehide', () => saveGame());
+// the pause card
+function pause(on) {
+    if (!S.sides[0] || S.over) return;
+    S.paused = on;
+    $('pause').classList.toggle('on', on);
+    if (on) saveGame();
+}
+$('pausebtn').onclick = () => pause(!S.paused);
+$('p-resume').onclick = () => pause(false);
+$('p-save').onclick = () => { saveGame(false); };
+$('p-exit').onclick = () => { saveGame(); location.href = 'index.html'; };
+$('p-help').onclick = () => { $('pause').classList.remove('on'); openLesson(); lessonWasPaused = true; };
+{
+    const sv = savedGame();
+    if (sv && sv.sides) {
+        $('cont').style.display = '';
+        $('cont-sub').textContent = L('savedAt', Math.max(1, Math.round(sv.t / 60)));
+        $('cont').onclick = () => { audio(); loadGame(sv); };
+    }
+}
+
+// ---------------------------------------------------------------- the lesson
+const LESSON = [['h1t', 'h1', '👑'], ['h2t', 'h2', '🗺️'], ['h3t', 'h3', '🏗️'], ['h4t', 'h4', '📦'], ['h5t', 'h5', '🍞'], ['h6t', 'h6', '⚔️'], ['h7t', 'h7', '🛡️']];
+let lessonI = 0, lessonWasPaused = false;
+function showLesson(i) {
+    lessonI = i;
+    const [t, b, ic] = LESSON[i];
+    $('tut-ic').textContent = ic;
+    $('tut-h').textContent = L(t);
+    $('tut-p').textContent = L(b);
+    $('tut-dots').innerHTML = LESSON.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('');
+    $('tut-next').textContent = i === LESSON.length - 1 ? L('letsGo') : L('next');
+    $('tut-skip').textContent = L('skip');
+    $('tut').classList.add('on');
+}
+function openLesson() { lessonWasPaused = S.paused; S.paused = true; showLesson(0); }
+function closeLesson() { $('tut').classList.remove('on'); S.paused = lessonWasPaused; try { localStorage.setItem('lesson1', '1'); } catch (e) { /* storage may be off */ } }
+$('tut-next').onclick = () => lessonI < LESSON.length - 1 ? showLesson(lessonI + 1) : closeLesson();
+$('tut-skip').onclick = closeLesson;
+$('help').onclick = openLesson;
+
+// ---------------------------------------------------------------- camera buttons
+// for when fingers and the wheel will not do: closer, farther, turn, and back to a steady view
+function camStep(k) {
+    cam.goal = null;
+    if (k === 'in') cam.dist = Math.max(14, cam.dist * 0.8);
+    if (k === 'out') cam.dist = Math.min(200, cam.dist * 1.25);
+    if (k === 'left') cam.yaw += 0.35;
+    if (k === 'right') cam.yaw -= 0.35;
+    if (k === 'reset') { const kp = S.sides[0] && S.sides[0].keep; cam.yaw = 0.55; cam.pitch = 0.92; cam.goal = kp ? [kp.x + 6, kp.z + 6, 52] : [cam.tx, cam.tz, 52]; }
+}
+document.querySelectorAll('#camctl [data-cam]').forEach(b => {
+    let hold = null;
+    const go = () => camStep(b.dataset.cam);
+    b.addEventListener('pointerdown', e => { e.preventDefault(); go(); if (b.dataset.cam !== 'reset') hold = setInterval(go, 140); });
+    const stop = () => { clearInterval(hold); hold = null; };
+    b.addEventListener('pointerup', stop); b.addEventListener('pointerleave', stop); b.addEventListener('pointercancel', stop);
+});
+
+// ---------------------------------------------------------------- the main loop
+let last = performance.now(), barT = 0, ecoT = 0;
+const FIXED = 1 / 30;
+let acc = 0;
+function frame(now) {
+    if (now - last < 1000 / fpsCap - 2) { requestAnimationFrame(frame); return; }
+    const real = Math.min(0.1, (now - last) / 1000);
+    last = now;
+    if (!S.paused && !S.over) {
+        acc += real * S.speed;
+        let steps = 0;
+        while (acc >= FIXED && steps < 8) { simulate(FIXED); acc -= FIXED; steps++; }
+        if (steps >= 8) acc = 0;
+    }
+    animate(real);
+    placeCamera();
+    shakeTick(real);
+    renderer.render(scene, camera);
+    barT -= real;
+    if (barT <= 0 && S.sides[0]) { barT = 0.5; refreshBar(); tickGoal(); }
+    if (!S.paused && !S.over && S.sides[0]) { autoT -= real; if (autoT <= 0) { autoT = 60; saveGame(); } }
+    toastT -= real; if (toastT <= 0) $('toast').className = '';
+    requestAnimationFrame(frame);
+}
+function simulate(dt) {
+    S.t += dt;
+    if (!S.qb) battleTick(dt);
+    if (S.giftT > 0) S.giftT -= dt;
+    ecoT += dt;
+    if (ecoT >= 0.25) { if (!S.qb) { for (let s = 0; s < 2; s++) economyTick(s, ecoT); aiTick(1, ecoT); } ecoT = 0; }
+    qbTick(dt);
+    // buildings rise, crops grow, workshops burn
+    for (const b of S.buildings) {
+        if (b.rise < 1) {
+            b.rise = Math.min(1, b.rise + dt / (b.kind === 'wall' ? 1.2 : 3.5));
+            b.mesh.scale.y = 0.02 + b.rise * 0.98;
+            if (Math.random() < dt * 6) dust(b.x + (Math.random() - 0.5) * b.def.w * 2, b.y + 0.3, b.z + (Math.random() - 0.5) * b.def.d * 2, 1, 0.5);
+        }
+        if (b.kind === 'sheepfold' && b.worker && b.grow < 1) b.grow = Math.min(1, b.grow + dt / 30);
+        if ((b.kind === 'farm' || b.kind === 'garden') && b.worker && b.worker.fig.name === 'farmer' && b.grow < 1) b.grow = Math.min(1, b.grow + dt / (b.kind === 'garden' ? 26 : 32));
+        if (b.busy > 0) b.busy -= dt;
+    }
+    const foes = S.sides.map((_, i) => enemiesOf(i));
+    for (const b of S.buildings) { if (b.kind === 'tower' || b.kind === 'keep') towerTick(b, dt, foes); else if (b.def.heavy) heavyTick(b, dt, foes); }
+    for (let sdI = 0; sdI < S.sides.length; sdI++) {
+        const lord = S.sides[sdI].lord;
+        if (!lord || lord.dead) continue;
+        const close = foes[sdI].some(o => Math.hypot(o.x - lord.x, o.z - lord.z) < 11);
+        if (!close) lord.hp = Math.min(lord.maxHp, lord.hp + 6 * dt);
+        if (sdI === 0 && lord.hp < lord.maxHp * 0.4 && S.t - (S.lordNote || -99) > 25) { S.lordNote = S.t; toast(L('lordLow'), true); }
+    }
+    for (const p of S.people) {
+        if (p.dead) {
+            p.deadT += dt;
+            p.fig.fallen = Math.min(1, p.deadT * 2);
+            if (p.gone || p.deadT > 12) p.remove = true;
+            continue;
+        }
+        if (p.burn > 0) { p.burn -= dt; hurt(p, 5 * dt, p.burnBy); if (Math.random() < dt * 6) puff(p.x, p.y + 1.2, p.z, 0.6, 1, 0.6, 1); if (p.dead) continue; }
+        if (p.role === 'soldier' || p.role === 'lord') soldierTick(p, dt, foes[p.side]);
+        else if (p.role === 'worker') {
+            if (!stepPerson(p, dt)) {
+                if (p.fig.name === 'peasant' && p.home) setFig(p, p.home.def.job);
+                planJob(p);
+            }
+            // a worker caught by an enemy runs for home
+            fleeCheck(p, foes[p.side], dt);
+        } else { peasantTick(p, dt); fleeCheck(p, foes[p.side], dt); }
+    }
+    if (S.people.some(p => p.remove)) {
+        for (const p of S.people) if (p.remove) { crowd.remove(p.fig); if (p.machine) scene.remove(p.machine); }
+        S.people = S.people.filter(p => !p.remove);
+    }
+    separate();
+    tickDeer(dt);
+    tickArrows(dt);
+}
+function fleeCheck(p, foes, dt) {
+    p.fleeT = (p.fleeT || 0) - dt;
+    if (p.fleeT > 0) return;
+    p.fleeT = 1;
+    for (const o of foes) {
+        if (o.role !== 'soldier') continue;
+        if (Math.hypot(o.x - p.x, o.z - p.z) < 6) {
+            const k = S.sides[p.side].keep;
+            p.queue.unshift(A.walk(k.x + (Math.random() - 0.5) * 6, k.z + 8 * (p.side ? -1 : 1)));
+            p.act = null;
+            return;
+        }
+    }
+}
+// men do not stand inside each other
+function separate() {
+    const list = S.people.filter(p => !p.dead && !p.onWall && !p.climb && (p.role === 'soldier' || p.role === 'lord'));
+    for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
+        const a = list[i], b = list[j];
+        const dx = b.x - a.x, dz = b.z - a.z, d = Math.hypot(dx, dz);
+        if (d > 0.001 && d < 0.75) {
+            // two men on the move slip past each other sideways instead of shoving to a stop
+            const am = a.fig.walk > 0.5, bm = b.fig.walk > 0.5;
+            const push = (0.75 - d) * (am && bm ? 0.18 : 0.4);
+            let nx = dx / d, nz = dz / d;
+            if (am && bm && a.side === b.side) { const sx = -Math.cos(a.rot), sz = Math.sin(a.rot); const s = Math.sign(nx * sx + nz * sz) || 1; nx = sx * s; nz = sz * s; }
+            const wa = am && !bm ? 0.3 : 1, wb = bm && !am ? 0.3 : 1;
+            const ax = a.x - nx * push * wa, az = a.z - nz * push * wa, bx = b.x + nx * push * wb, bz = b.z + nz * push * wb;
+            if (!solidFor(a, ax, az) || solidFor(a, a.x, a.z)) { a.x = ax; a.z = az; }
+            if (!solidFor(b, bx, bz) || solidFor(b, b.x, b.z)) { b.x = bx; b.z = bz; }
+        }
+    }
+}
+let clock = 0, stockT = 0, regrowT = 6, wetNow = 0, coverNow = 0.4;
+function animate(dt) {
+    clock += dt;
+    water.userData.tick(clock);
+    forest.userData.tick(dt * (S.paused ? 0 : S.speed));
+    regrowT -= dt * (S.paused ? 0 : S.speed);
+    if (regrowT <= 0) {
+        regrowT = 6;
+        for (const t of W.trees) {
+            if (t.alive || t.grow !== undefined || t.claimed) continue;
+            t.downT = (t.downT || 0) + 6;
+            if (t.downT < 200 || Math.random() > 0.15) continue;
+            if (W.occ[t.k] >= 0) continue;   // a building stands there now
+            t.downT = 0; forest.userData.regrow(t);
+        }
+        // a sapling that has grown past half becomes wood again for the woodcutters
+        for (const t of forest.userData.growing) if (!t.alive && t.grow > 0.6) { t.alive = true; W.flags[t.k] |= W.F_TREE; }
+    }
+    seasonTick(dt);
+    for (const p of S.people) {
+        const f = p.fig;
+        f.x = p.x; f.y = p.y; f.z = p.z; f.rot = p.rot; f.carry = p.carry;
+    }
+    syncMachines(dt);
+    crowd.update(camera);
+    heroes.enabled = pref('quality', 'high') !== 'low';
+    heroes.tick(crowd, { x: cam.tx, z: cam.tz }, cam.dist);
+    herdsView.update(S.deer);
+    const sdt = dt * (S.paused ? 0 : S.speed);
+    graze(sheep, sdt, W); graze(camels, sdt, W);
+    flocks.drawSheep(sheep); flocks.drawCamels(camels);
+    fishes.tick(sdt, (x, z) => { if (Math.abs(x - cam.tx) < 40 && Math.abs(z - cam.tz) < 40) { for (let i = 0; i < 4; i++) puff(x, W.WATER_Y + 0.15, z, 0.35, 0.7, 0.8, 0); if (actx && Math.random() < 0.4) SND.splash(x, z); } });
+    boatsTick(sdt);
+    // the weather follows the season: clear summers, rain in the winter
+    const season = Math.floor(S.t / 300) % 4;
+    const wetWant = season === 3 ? 0.85 : season === 2 ? 0.15 : 0, coverWant = [0.45, 0.2, 0.7, 1][season];
+    wetNow += (wetWant - wetNow) * Math.min(1, dt * 0.3); coverNow += (coverWant - coverNow) * Math.min(1, dt * 0.3);
+    weather.tick(dt, cam.tx, cam.tz, S.sides[0] ? wetNow : 0, coverNow);
+    // the stores show what is in them: each side's goods shared out over its stores of that kind
+    stockT -= dt;
+    if (stockT <= 0) {
+        stockT = 0.4;
+        for (let side = 0; side < S.sides.length; side++) {
+            const sd = S.sides[side];
+            for (const kind of ['stockpile', 'granary', 'armory']) {
+                const list = S.buildings.filter(b => b.side === side && b.kind === kind && b.alive);
+                if (!list.length) continue;
+                for (const [r, st] of Object.entries(STORE_OF)) if (st === kind) {
+                    const each = Math.max(0, sd.res[r] || 0) / list.length;
+                    for (const b of list) setStock(b.mesh, r, each);
+                }
+            }
+        }
+    }
+    // fires flicker, sails turn, flags stir, chimneys smoke while the work is on
+    for (const b of S.buildings) {
+        const u = b.mesh.userData;
+        if (b.hp < b.maxHp * 0.5 && b.rise >= 1 && Math.random() < dt * 4 && cam.dist < 120) puff(b.x + (Math.random() - 0.5) * b.def.w, b.y + 2.5 + Math.random() * 2, b.z + (Math.random() - 0.5) * b.def.d, 1.3, 5, 0.85, 0, 0.2, 0);
+        const working = b.busy > 0 || b.kind === 'campfire' || (b.kind === 'house' && Math.random() < 0.3);
+        if (u.fire) { u.fire.visible = working || b.kind === 'campfire'; u.fire.scale.setScalar(0.85 + Math.sin(clock * 17 + b.id) * 0.12 + Math.random() * 0.06); }
+        if (u.arm) { b.fireT = Math.max(0, (b.fireT || 0) - dt * 0.7); const f = b.fireT; u.arm.rotation.x = f > 0.75 ? -0.55 + (1 - f) * 4 * 1.75 : -0.55 + f / 0.75 * 1.75; u.ammo.visible = !(f > 0.1 && f < 0.95); if (b.aimRot !== undefined) { const want = b.aimRot + Math.PI, dd = Math.atan2(Math.sin(want - b.mesh.rotation.y), Math.cos(want - b.mesh.rotation.y)); b.mesh.rotation.y += dd * Math.min(1, dt * 3); } }
+        if (u.aim && b.aimRot !== undefined) { const want = b.aimRot - b.mesh.rotation.y; const dd = Math.atan2(Math.sin(want - u.aim.rotation.y), Math.cos(want - u.aim.rotation.y)); u.aim.rotation.y += dd * Math.min(1, dt * 5); b.fireT = Math.max(0, (b.fireT || 0) - dt); u.ammo.visible = b.fireT < 0.5; }
+        if (u.sails && b.busy > 0) u.sails.rotation.z -= dt * 1.6 * S.speed;
+        if (u.flags) for (const fl of u.flags) fl.rotation.y = Math.sin(clock * 1.7 + b.id) * 0.25;
+        if (u.smoke && working && Math.random() < dt * 3.5 && cam.dist < 120) {
+            for (const s of u.smoke) { _v.copy(s).applyMatrix4(b.mesh.matrixWorld); puff(_v.x, _v.y, _v.z, 1.0, 4.5, 0.9, 0, (Math.random() - 0.5) * 0.2, (Math.random() - 0.5) * 0.2); }
+        }
+        if (u.crop) {
+            const g = b.grow;
+            if (u.leafy) {
+                u.crop.scale.set(0.3 + g * 0.7, 0.15 + g * 0.85, 0.3 + g * 0.7);
+                u.fruit.visible = g > 0.45; u.fruit.scale.setScalar(Math.max(0.01, (g - 0.45) / 0.55));
+                u.fruitMat.color.setRGB(0.35 + g * 0.45, 0.55 - g * 0.33, 0.15);
+            } else {
+                u.crop.scale.set(1, 0.08 + g * 0.92, 1);
+                u.cropMat.color.setRGB(0.42 + g * 0.36, 0.5 + g * 0.17, 0.22 + g * 0.08);
+            }
+        }
+        if (b.fallT !== undefined) {
+            b.fallT += dt;
+            b.mesh.position.y = b.y - b.fallT * 2.2; b.mesh.rotation.z = Math.sin(b.id) * b.fallT * 0.05;
+            if (b.fallT > 3) { scene.remove(b.mesh); b.fallT = undefined; }
+        }
+    }
+    // a ruined building is gone from the list but still sinks
+    for (const b of ruins) { /* reserved */ void b; }
+    tickSmoke(dt);
+    tickFloaters(dt);
+    if (markerT > 0) { markerT -= dt; markerMesh.material.opacity = Math.min(1, markerT); markerMesh.scale.setScalar(1 + (1.2 - markerT) * 0.4); if (markerT <= 0) markerMesh.visible = false; }
+    smokeMat.uniforms.uH.value = innerHeight;
+    if (placing && placing.ghosts.length && !DEF[placing.kind].line) {
+        const g = placing.ghosts[0], k = 1 - Math.exp(-dt * 16);
+        g.position.lerp(ghostAim, k);
+    }
+    for (const bc of beacons) if (bc.visible) { const p = 0.75 + Math.sin(clock * 4) * 0.25; bc.userData.beam.material.opacity = 0.14 + p * 0.12; bc.userData.beam.scale.set(p, 1, p); }
+    if (arrow.visible) {
+        const base = placing && placing.ghosts.length && !DEF[placing.kind].line ? placing.ghosts[0].position : ghostAim;
+        arrow.position.set(base.x, base.y + ghostTop + 0.8 + Math.abs(Math.sin(clock * 3.2)) * 0.9, base.z);
+        arrow.rotation.y += dt * 1.5;
+        foot.position.set(base.x, base.y + 0.12, base.z);
+    }
+    // a building dragged to the edge of the screen moves the view along
+    if (dragAt) {
+        const m = 46, sp = cam.dist * 0.9 * dt;
+        let ex = 0, ey = 0;
+        if (dragAt[0] < m) ex = -1; else if (dragAt[0] > innerWidth - m) ex = 1;
+        if (dragAt[1] < m + 40) ey = -1; else if (dragAt[1] > innerHeight - m - 120) ey = 1;
+        if (ex || ey) {
+            const sy = Math.sin(cam.yaw), cy = Math.cos(cam.yaw);
+            cam.tx += (ex * cy + ey * sy) * sp; cam.tz += (-ex * sy + ey * cy) * sp;
+            const p = groundAt(dragAt[0], dragAt[1] - 34); if (p) aimAt(p);
+        }
+    }
+    if (cam.goal) {
+        const k = 1 - Math.exp(-dt * 4);
+        cam.tx += (cam.goal[0] - cam.tx) * k; cam.tz += (cam.goal[1] - cam.tz) * k;
+        if (cam.goal[2]) cam.dist += (cam.goal[2] - cam.dist) * k;
+        if (Math.hypot(cam.goal[0] - cam.tx, cam.goal[1] - cam.tz) < 0.3) cam.goal = null;
+    }
+    miniTick(dt);
+    alertTick(dt);
+    cineTick(dt);
+    soundTick(dt);
+    ringsTick(); teamRingsTick();
+}
+const ruins = [];
+addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); });
+camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+placeCamera();
+$('start').classList.add('on');
+$('loading').remove();
+requestAnimationFrame(frame);
+if (QB) { document.body.classList.add('qbmode'); $('go').textContent = L('qbPick'); $('to-qb').textContent = '🏰 ' + L('modeCastle'); }
+if (q.has('auto') && !QB) begin(q.get('auto') === 'cr' ? 'cr' : 'ay');
+else { let r = null; try { r = sessionStorage.getItem('resume'); sessionStorage.removeItem('resume'); } catch (e) { /* storage may be off */ } if (r) { const sv = savedGame(); if (sv) loadGame(sv); } }
+
+// a test hook: lets a script look at the state and step the clock
+window.__game = { S, cam, begin, simulate, order, train, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };
