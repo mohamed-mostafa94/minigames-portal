@@ -126,6 +126,11 @@
   "240": 2,
   "src": "06f77250365d8ba98a104af6899a753b480773da"
  },
+ "block-puzzle-2026": {
+  "120": 12,
+  "240": 12,
+  "src": "f456b1288377d285a61c57e81afad61cfa0afd42"
+ },
  "blockminer-run": {
   "120": 2,
   "240": 2,
@@ -150,9 +155,9 @@
   "src": "d69b6a578baf9da59b572a78b3d5a9011ff63933"
  },
  "bolts-and-nuts": {
-  "120": 2,
-  "240": 2,
-  "src": "a511a87b869df5df9d53325d3c7bb060f3f8d546"
+  "120": 3,
+  "240": 3,
+  "src": "99fef950b7d6823dbb5e159dfe4b72a5ddea2ee7"
  },
  "bomber-friends": {
   "src": "8fc29d8f841e9df53934947e030268be43c1966d"
@@ -170,6 +175,16 @@
  },
  "bouncy-dunk": {
   "src": "f7ea3439053770a15b4f34e08053cbe9049db129"
+ },
+ "box-games-jawahir": {
+  "120": 3,
+  "240": 3,
+  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
+ },
+ "box-games-sudoku": {
+  "120": 3,
+  "240": 3,
+  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
  },
  "boxing-hero-punch-champions": {
   "src": "f08e68b9ee57f543cfb70ed7e14f00d587c04ac1"
@@ -286,7 +301,9 @@
   "src": "39136784551ff04bc29130ab158285f322819be5"
  },
  "checkers-legend": {
-  "src": "0c5fe1b89887cfa76ef97452288ab64db0a506f1"
+  "120": 12,
+  "240": 12,
+  "src": "1d464ef4ac39dd4780c9b96580c71239d21381ab"
  },
  "chief-joust": {
   "120": 2,
@@ -414,6 +431,11 @@
  },
  "cubica": {
   "src": "d1ddaafcfcc055147157bcf006932ce894963a1c"
+ },
+ "curve-free-kick": {
+  "120": 3,
+  "240": 3,
+  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
  },
  "cut-the-rope": {
   "src": "79fab3560e20ddcbb9b812f19ee38cca6bad4f6f"
@@ -556,9 +578,9 @@
   "src": "a5cc7390fede03ed020bcda5411299cd2bdd128e"
  },
  "fall-pumpkin": {
-  "120": 2,
-  "240": 2,
-  "src": "e2e8377a66b3937ad396e5d8b7f5c10dfc0d48fd"
+  "120": 12,
+  "240": 12,
+  "src": "3d13ee634e9374eb9e3a82b60db301f06a93b644"
  },
  "falling-blocks-2048": {
   "120": 2,
@@ -569,9 +591,9 @@
   "src": "3737bd98c8a0e9b3499a9fb0093b4d738377183b"
  },
  "fast-finders-io": {
-  "120": 2,
-  "240": 2,
-  "src": "e286214b0c6ce8e29d44b1bb6a9eb7f6faa1889e"
+  "120": 3,
+  "240": 3,
+  "src": "8afb91eca4feb6c97685e83b8d3d6033021c7f06"
  },
  "fidget-spinner-mania": {
   "src": "d71f6d9c4902ea7384169bc256f17b7ae33b4c2e"
@@ -822,9 +844,9 @@
   "src": "d825dad7a1c8a2ad6f54d83c51d5e8afd32a715f"
  },
  "ice-cream-truck": {
-  "120": 2,
-  "240": 2,
-  "src": "d30b86b3686fb38c914a84f1f522eb024b5f4880"
+  "120": 12,
+  "240": 12,
+  "src": "692bccf155ac8d67f121c3e0b957866ce4cd5134"
  },
  "iceberg": {
   "120": 2,
@@ -908,9 +930,9 @@
   "src": "ca69fbae6175ac16a4c3ececf04a4d87f91cecdd"
  },
  "king-of-majesty": {
-  "120": 2,
-  "240": 2,
-  "src": "d7ff0feba9873f32998f561deb3cc79092441d6f"
+  "120": 12,
+  "240": 12,
+  "src": "eadcdf0db5a39dc09a01e8d1024b26724d5b2e0e"
  },
  "knight-bridge": {
   "120": 2,
@@ -1069,6 +1091,11 @@
  "my-parking-lot": {
   "src": "315925425e9a3621558ed463df447ef5d861c586"
  },
+ "neo-traffic-rider-championship": {
+  "120": 3,
+  "240": 3,
+  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
+ },
  "neon-blitz": {
   "120": 2,
   "240": 2,
@@ -1086,6 +1113,11 @@
   "120": 2,
   "240": 2,
   "src": "673e77f22672d34b551d0ded4a1d2927524f92ce"
+ },
+ "nitrovenant-2": {
+  "120": 3,
+  "240": 3,
+  "src": "00d217ab647da4be893dbab5a070630a5adc6e19"
  },
  "noob-baby-vs-pro-baby": {
   "120": 2,
@@ -1298,6 +1330,11 @@
   "240": 2,
   "src": "3fbff8c1872e3b5020e24cffa9d6636ed3431d86"
  },
+ "roll-rush-ice-cream-tycoon": {
+  "120": 3,
+  "240": 3,
+  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
+ },
  "roll-this-ball": {
   "src": "18ece7edb429f667959db86055424a9589be41fd"
  },
@@ -1341,7 +1378,9 @@
   "src": "7420cfabee880b82c5a8f8b327986842433fb902"
  },
  "run-gun-robots": {
-  "src": "5ab3c410905689f8ef82adcc75a1da7b4b11a4b8"
+  "120": 12,
+  "240": 12,
+  "src": "9a7da352136710742fb2e5c65673d704e47c9283"
  },
  "russian-car-drift-3d": {
   "120": 1,
@@ -1414,7 +1453,9 @@
   "src": "98d29d3b17e5c2d1435770f1111f1ddd421c3e40"
  },
  "seat-the-guests": {
-  "src": "78bf71d103c55930c7cd9e220b1663fd59d6441d"
+  "120": 12,
+  "240": 12,
+  "src": "5cc9dd6f7df2e11aba49b0b0053530bd4344fbcd"
  },
  "sheep-vs-wolf": {
   "120": 2,
@@ -1444,6 +1485,11 @@
  },
  "snake": {
   "src": "b2a8b9fd4bcc55973059830710cef59fb94efb30"
+ },
+ "snake-2026": {
+  "120": 3,
+  "240": 3,
+  "src": "46ccd39a1429561be2baf7938e7481c94b996dc3"
  },
  "snake-io-war": {
   "120": 2,
@@ -1546,7 +1592,9 @@
   "src": "385c8c470c9e88aa0d59978417281392ead25d04"
  },
  "stickman-street-fighting": {
-  "src": "e927d5675eeedb6855e424a88ca964fa8b6343e5"
+  "120": 12,
+  "240": 12,
+  "src": "a0fa4930ebf0a641fe7615d6def15d439303ce40"
  },
  "sticky-balls-match-3-bubble-shooter": {
   "120": 2,
@@ -1606,15 +1654,17 @@
   "src": "302b7167c4fa8afa6f1cc5aefbd60a8f8dd60638"
  },
  "swatch-swap-blocks-puzzle": {
-  "120": 2,
-  "240": 2,
-  "src": "6f9218b655c319164f27a1ffe6a40b8caca7a23c"
+  "120": 12,
+  "240": 12,
+  "src": "e422bf39668cbad99e9801a1e5a1d9279dcf0481"
  },
  "sweet-candy-mania": {
   "src": "6c65b96ad1045b317777f2a2fdf3594e1c7a92fc"
  },
  "swipy-basketball": {
-  "src": "b1df0fa83529ee0a25cf3f1e4a6b14f017e5a98c"
+  "120": 12,
+  "240": 12,
+  "src": "69a93df239426627bc0fda65ed34796b3b9da323"
  },
  "tall-and-rush": {
   "120": 2,
@@ -1628,7 +1678,9 @@
   "src": "b582f4ae2aaf7ac156e095a1dba4916e8a3ea777"
  },
  "tennis-open-2020": {
-  "src": "43e0f3ff479cec453f2f8ede89bd1664ae7c9395"
+  "120": 12,
+  "240": 12,
+  "src": "854fcc905e8926b5f2dff915991e8b45fd501d5e"
  },
  "tentrix": {
   "src": "9623f6bfe38d8fae7d07d4e4c121cd069263ef11"

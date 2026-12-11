@@ -6,22 +6,26 @@ b2.py. That commit (1d6ea839) was never pushed and exists nowhere: the repositor
 rebuild itself at all, and a rebuild replaced the tree with a four-day-old page shape. b2.py
 is retired and is not run by anything.
 
-What runs now:
-
-    unify_all.py    reads the pages in the tree, splits each into a named-field row plus one
-                    canonical skeleton, and writes the page back on that skeleton. The
-                    drawer's category counts come from catalogue.json, so a new game moves
-                    them everywhere at once. A page that would lose a word of its own text is
-                    refused and left alone, and the run says so.
-    add_bottom_bar.py  the five-item bar on the pages that never had a site shell.
-    fix_bnav.py     one bottom bar, five items, on every page that has one.
+The steps below are the retired pipeline's, filtered by measurement rather than by name: each
+of the 156 old steps was run against this tree on its own and its diff read. A step whose
+diff only rewrote text already present was left out - the tree already has that behaviour and
+re-running it would rewrite 1,500 pages for nothing. A step whose diff added something that
+was not there is kept, because that is a fix this tree is missing.
 
     python3 tools/gen/rebuild.py            # run the pipeline
     python3 tools/gen/rebuild.py --list     # print the step list, run nothing
 
-Acceptance: running it twice leaves the tree byte-identical. The model step is the only one
-that writes pages, and a second pass over an already-unified page produces the same bytes,
-because the skeleton it reads is the one it wrote.
+EXCLUDED ON PURPOSE
+
+    fix_footer_legal.py   On about/index.html it deletes the Contact link, and on the Arabic
+                          pages it writes the brand back as "Box Games", undoing the Arabic
+                          wordmark. Do not put it back without fixing those two things.
+
+    fix_brand_latin.py    It rewrites the brand to Latin on every Arabic page (measured: 509
+                          pages), which is the opposite of the owner's instruction that the
+                          Arabic interface says its brand in Arabic. Excluded for that reason.
+
+Acceptance: running it twice leaves the tree byte-identical.
 """
 import subprocess
 import sys
@@ -29,9 +33,44 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STEPS = [
+    # The model: one canonical skeleton per language, named-field rows, drawer counts from
+    # catalogue.json, and a gate that refuses any page that would lose a word.
     "unify_all.py",
+    # The language switcher is a content field now, but the step stays as a guard: unifying on
+    # one canonical page is exactly the mistake that pointed 1,404 switchers at 2048.
+    "fix_lang_switcher.py",
     "add_bottom_bar.py",
     "fix_bnav.py",
+    # The steps whose effect this tree is missing, in their original order.
+    "fix_own_first.py",
+    "build_arrowmiz_page.py",
+    "build_own_section.py",
+    "build_product_pages.py",
+    "make_tiles.py",
+    "fix_home_og.py",
+    "og_cards.py",
+    "build_tag.py",
+    "build_computer.py",
+    "fix_lang_links.py",
+    "add_live_slugs.py",
+    "fix_kw_rows.py",
+    "fix_ar_retitle.py",
+    "apply_writer_copy.py",
+    "fix_ar_titles.py",
+    "fix_title_en_name.py",
+    "fix_load_hints.py",
+    "og_cards.py",
+    "fix_share_card.py",
+    "themeify.py",
+    "fix_theme_blocks.py",
+    "fix_theme_footer.py",
+    "fix_hdr_mark.py",
+    "fix_cards_link.py",
+    "fix_head_weight.py",
+    "fix_critical_css.py",
+    "fix_arrowmiz_poster.py",
+    "fix_day_frame.py",
+    "add_info_table.py",
 ]
 
 
@@ -48,9 +87,9 @@ def main():
         last = tail[-1] if tail else ""
         if r.returncode != 0:
             print("%-26s FAILED rc=%d" % (name, r.returncode))
-            print((r.stderr or r.stdout)[-1500:])
+            print((r.stderr or r.stdout)[-1200:])
             raise SystemExit(1)
-        print("%-26s ok  %s" % (name, last[:110]))
+        print("%-26s ok  %s" % (name, last[:100]))
 
 
 if __name__ == "__main__":
