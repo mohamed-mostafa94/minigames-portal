@@ -405,7 +405,7 @@ document.addEventListener('keydown',function(e){
  .b2-lgs{gap:2px}
  .b2-lg{min-width:24px;padding:0 4px;font-size:10px;height:28px}
 }
-</style><script data-fx="langmenu">(function(){var b=document.getElementById("langBtn"),m=document.getElementById("langMenu");if(!b||!m)return;
+<style id="tile-v2">.b2-art{background-color:#EDEFF3;background-image:url(/assets/fallback-tile-v2.svg)}.b2-art.bx{background-image:url(/assets/fallback-tile-boxing-v2.svg)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .b2-art{background-color:#141C31;background-image:url(/assets/fallback-tile-v2-dark.svg)}:root:not([data-theme="light"]) .b2-art.bx{background-image:url(/assets/fallback-tile-boxing-v2-dark.svg)}}:root[data-theme="dark"] .b2-art{background-color:#141C31;background-image:url(/assets/fallback-tile-v2-dark.svg)}:root[data-theme="dark"] .b2-art.bx{background-image:url(/assets/fallback-tile-boxing-v2-dark.svg)}.b2-c .b2-nm{color:var(--txt)}</style></style><script data-fx="langmenu">(function(){var b=document.getElementById("langBtn"),m=document.getElementById("langMenu");if(!b||!m)return;
 function place(){var r=b.getBoundingClientRect(),w=m.offsetWidth||96;var left=(getComputedStyle(document.documentElement).direction==="rtl")?r.left:r.right-w;left=Math.max(8,Math.min(left,window.innerWidth-w-8));m.style.left=left+"px";m.style.top=(r.bottom+6)+"px";}
 function open(){m.hidden=false;place();b.setAttribute("aria-expanded","true");}
 function close(){m.hidden=true;b.setAttribute("aria-expanded","false");}
