@@ -214,13 +214,17 @@
   #qbhud { display: none; position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 30; gap: 10px; background: rgba(30,24,16,.82); color: #f3e7cc; padding: 6px 12px; border-radius: 12px; font: 700 14px system-ui; white-space: nowrap; }
   #qbhud.on { display: flex; } #qbhud .sup { color: #ffd27a; } #qbhud .me { color: #9be38f; } #qbhud .foe { color: #ff9a8a; }
   body.compact #qbhud { font-size: 12px; padding: 4px 8px; }
-  body.qbmode #alert, body.qbmode #goal, body.qbmode #tabs button:not([data-c=army]):not(.fold), body.qbmode #gift, body.qbmode #bar { display: none; }
+  body.qbmode #alert, body.qbmode #goal, body.qbmode #tabs button:not([data-c=army]):not([data-c=siege]):not(.fold), body.qbmode #gift, body.qbmode #bar { display: none; }
   #stock-list .wide { grid-column: 1 / -1; margin: 0 0 6px; font-size: 12px; line-height: 1.6; color: #f3e2b4; }
   #mm { display: grid; gap: 8px; margin-top: 8px; }
   .mm { display: grid; grid-template-columns: 44px 1fr; grid-template-rows: auto auto; align-items: center; text-align: start; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: linear-gradient(180deg, #4d3c24, #3a2d1b); color: var(--paper); }
   .mm i { grid-row: 1 / 3; font-style: normal; font-size: 26px; } .mm b { font-size: 16px; color: #f3dca2; } .mm small { font-size: 11.5px; opacity: .78; }
   .mmrow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; } .mmrow button { min-height: 38px; border-radius: 10px; border: 1px solid var(--line); background: #2e2416; color: var(--paper); font-size: 13px; }
-  .note.warn { color: #ffcf8a; } #start .gear { display: none; }
+  .note.warn { color: #ffcf8a; } .dfh { margin: 6px 0 2px; color: #e8d4a8; font-size: 13px; }
+  .diffrow button[data-diff=easy].on { background: #8fc06a; color: #1d2a12; } .diffrow button[data-diff=hard].on { background: #c9604a; color: #fff; }
+  #menu .msep { flex: 0 0 2px; align-self: stretch; margin: 4px 2px; background: rgba(141,118,80,.6); border-radius: 1px; }
+  #menu .item small.miss { color: #a5361f; font-weight: 700; opacity: 1; } #menu .item small.okn { color: #3e7a2a; font-weight: 700; opacity: 1; }
+  #menu { scroll-padding-inline: 8px; } #start .gear { display: none; }
   body.compact .mm { padding: 6px 10px; } body.compact .mm b { font-size: 14px; } body.compact .mm i { font-size: 20px; } body.compact .mmrow button { min-height: 30px; font-size: 11px; }
   .go.alt { margin-top: 8px; background: #4a3a24; color: var(--paper); border-color: var(--line); }
   #bar { align-items: center; } #bar span { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.05; min-width: 30px; }
@@ -279,6 +283,7 @@
     <button class="ay on" data-side="ay"><b data-i18n="s_ay">الأيوبيون</b><small data-i18n="sideAyText">مع صلاح الدين<br>حجر رملي وقباب وسيوف مقوّسة</small></button>
     <button class="cr" data-side="cr"><b data-i18n="s_cr">الصليبيون</b><small data-i18n="sideCrText">مع ريتشارد قلب الأسد<br>حجر جيري وقرميد ودروع</small></button>
   </div>
+  <h4 class="dfh" data-i18n="dfTitle">مستوى الصعوبة</h4><div id="diff-new"></div>
   <p class="note warn" id="new-warn" style="display:none" data-i18n="newWarn">⚠️ اللعبة المحفوظة هتتبدّل باللعبة الجديدة</p>
   <button class="go" id="go" data-i18n="start">ابدأ</button>
   <button class="go alt" id="new-back" data-i18n="back">↩ رجوع</button>
@@ -286,12 +291,12 @@
   <button id="to-qb" style="display:none"></button>
   <p class="note" data-i18n="controls">اسحب بصباع واحد عشان تتحرك، وبصباعين عشان تقرّب وتلف.</p>
 </div></div>
-<div id="end"><div class="card"><h2></h2><p></p><button class="go" id="again" data-i18n="playAgain">العب تاني</button></div></div>
+<div id="end"><div class="card"><h2></h2><p></p><button class="go" id="again" data-i18n="playAgain">العب تاني</button><button class="go alt" id="end-menu" data-i18n="mainMenu">🏠 القايمة الرئيسية</button></div></div>
 <script>
 try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.min(innerWidth, innerHeight) < 560)) document.body.classList.add('compact'); } catch (e) { if (Math.min(innerWidth, innerHeight) < 560) document.body.classList.add('compact'); }
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b28"></script>
+<script type="module" src="./realm/game.js?v=b29"></script>
 </body>
 </html>
