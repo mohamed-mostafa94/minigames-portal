@@ -50,7 +50,9 @@ def icon_ver(slug):
         m = re.search(r"\.v(\d+)\.(?:png|webp)$", f.name)
         if m and (best is None or int(m.group(1)) > best):
             best = int(m.group(1))
-    return "v%d" % best if best else "v2"
+    if best is None:
+        raise SystemExit("no icon file on disk for %s: run tools/gen/new_game_tiles.py" % slug)
+    return "v%d" % best
 
 
 def card(slug, lang, prefix, ver):

@@ -46,12 +46,16 @@ def main(slugs):
         if small.exists() and big.exists():
             print("%-22s tiles already present" % slug)
             continue
-        try:
-            url = "https://img.gamemonetize.com/%s/512x512.jpg" % gid(slug)
-            raw = urllib.request.urlopen(url, timeout=30).read()
-        except Exception as exc:  # a rebuild box without network must still finish
-            print("%-22s SKIPPED: %s" % (slug, exc))
-            continue
+        raw = None
+        for name in ("512x512.jpg", "512x384.jpg"):
+            url = "https://img.gamemonetize.com/%s/%s" % (gid(slug), name)
+            try:
+                raw = urllib.request.urlopen(url, timeout=30).read()
+                break
+            except Exception as exc:  # try the provider's other size, then say so
+                last = exc
+        if raw is None:
+            raise SystemExit("no icon downloaded for %s: %s" % (slug, last))
         im = Image.open(io.BytesIO(raw)).convert("RGB")
         if im.width != im.height:
             side = min(im.size)

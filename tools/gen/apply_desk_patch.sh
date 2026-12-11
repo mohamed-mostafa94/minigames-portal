@@ -21,11 +21,11 @@ git apply "$PATCH"
 python3 tools/gen/fix_player_ux.py
 python3 tools/gen/fix_kb_gate.py
 python3 tools/gen/fix_theme_vars.py
+python3 tools/gen/fix_noscript_hrefs.py
 python3 tools/gen/fix_dead_links.py
 python3 tools/gen/add_listing_cards.py
 python3 tools/gen/fix_game_counts.py
 python3 tools/gen/fix_kb_badge.py
-python3 tools/gen/fix_noscript_hrefs.py
 python3 tools/gen/make_cards.py
 python3 tools/gen/og_cards.py
 python3 tools/gen/make_sitemaps.py
