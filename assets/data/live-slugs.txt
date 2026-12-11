@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-11T12:09:11Z UTC | 467 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-11T12:40:45Z UTC | 468 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -44,6 +44,7 @@ boost-balloon
 bouncing-blob
 bouncing-egg
 bouncy-dunk
+box-games-sudoku
 boxing-hero-punch-champions
 boxing-stars
 break-ice
