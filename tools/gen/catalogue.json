@@ -6,10 +6,10 @@
   "two-player": 11,
   "sports": 25,
   "arcade": 180,
-  "action": 24,
+  "action": 25,
   "racing": 16,
   "strategy": 10,
-  "all": 470
+  "all": 471
  },
  "games": [
   {
@@ -8702,6 +8702,24 @@
     "en": "Table Tennis Rivals",
     "ar": "Table Tennis Rivals",
     "fr": "Table Tennis Rivals"
+   }
+  },
+  {
+   "slug": "grim-spell",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Grim Spell: you never press a button to attack, only to survive",
+    "ar": "Grim Spell: مش هتضغط زرار للهجوم، بس للنجاة",
+    "fr": "Grim Spell : on n'appuie jamais pour attaquer, seulement pour survivre"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Grim Spell",
+    "ar": "Grim Spell",
+    "fr": "Grim Spell"
    }
   }
  ]

@@ -1,0 +1,49 @@
+==TITLE
+Grim Spell - Play Grim Spell Free Online
+==DESC
+A survivor game where your spells fire on their own at the nearest enemy and the only thing you control is where the wizard stands. Collect XP gems, pick one of three upgrades, and stay alive.
+==LEDE
+You never press a button to attack. You press keys to not be there when the horde arrives.
+==ALT
+Grim Spell
+==ARTICLE
+<h2 class="sec">What Grim Spell is</h2>
+<p>A survival game with a wizard in a cursed land and an endless horde that keeps coming. The publisher is clear about the design in its own description: your spells automatically target nearby enemies, and your job is to move, dodge and stay alive.</p>
+<p>That single decision changes the whole game. In most action games the hard part is aiming and the movement is how you get to the next thing to shoot. Here the shooting takes care of itself and the movement is the entire skill. You are not choosing targets, you are choosing ground, and the ground you chose two seconds ago is now the wrong ground.</p>
+<h2 class="sec">XP gems and the level-up choice</h2>
+<p>Killing things drops XP gems, and picking them up fills a bar. When it fills, the game stops and offers you one of three random upgrades to choose from. That is the whole progression loop, and it is a good one, because a random offer forces a decision rather than a shopping list: you take what you are given, and you decide what your wizard is going to be this run.</p>
+<p>The HUD in the frame we captured shows the pieces plainly: a level badge, a health bar reading 100 out of 100, a gold counter at zero, a timer, and an XP bar at the bottom reading 0 out of 30. The blue diamonds scattered around the wizard are the gems, waiting to be walked over.</p>
+<h2 class="sec">Six spells, and the numbers behind them</h2>
+<p>The publisher lists six spells to unlock, and the upgrades behind them are the ordinary survivor-game stats: damage, speed, health, critical chance and pickup range. It also mentions more, without naming them, so treat that list as the core rather than the limit.</p>
+<p>Pickup range is the stat worth understanding early. Gems do not fly to you at the start, so a wider pickup radius means you spend less time walking into dangerous ground to collect the thing that makes you stronger. It is the least exciting upgrade on the list and often the one that keeps a run going.</p>
+<h2 class="sec">What you fight</h2>
+<p>Goblins, skeletons, orcs and ghosts, plus bosses. That is the publisher's list, and it is a fair summary of the shape of a run: the early waves are the cheap enemies, the middle is where the crowd gets thick enough that standing still stops being an option, and the boss is the check on whether your build actually works.</p>
+<h2 class="sec">Gold, and the permanent upgrades</h2>
+<p>You earn gold as you play, and the publisher says it buys permanent upgrades. That is the standard structure of the genre: a run ends, you keep the gold, and the next run starts slightly stronger. It also means the game has a long tail, because the numbers you are chasing are not only inside a single run.</p>
+<p>The menu carries a FREE GOLD line that gives 100 once, which is a small head start rather than a currency you can farm.</p>
+<h2 class="sec">Boss Attack mode</h2>
+<p>There is a second mode that skips the horde and puts you against bosses. In the screen we opened it shows a points total of ten, a tab for bosses and a tab for skills, and a list of five bosses: the Goblin King, the Death Knight, the Plague Lich, the Frost Wyrm and the Storm Titan. The Goblin King is the one open at the start, at plus ten points, and the other four carry padlocks.</p>
+<p>The publisher calls it a test of your skills, and that is what it is: no waves to build up on, just the fight you came for. If the survival mode is about lasting, this mode is about whether the build you have learned to play can actually finish something.</p>
+<h2 class="sec">Controls</h2>
+<p>On a computer: WASD, the arrow keys or ZQSD on an AZERTY keyboard to move. The spells need no input at all. On a level-up, 1, 2 or 3, or A, D and Enter, chooses the upgrade, and P pauses. Menus confirm with Enter or Space, and the buttons take a mouse click.</p>
+<p>On a phone the publisher says you drag anywhere on the screen to move, which is the right call for a game where the only input is direction. Your thumb does not have to find a virtual stick in a corner.</p>
+<h2 class="sec">How a run tends to go</h2>
+<p>The first minute is quiet by design. A few of the cheap enemies drift in, the spells handle them, and the gems start to add up. This is the part where a new player walks in a straight line and an experienced one starts thinking about where the next wave will come from.</p>
+<p>The middle is where the game changes character. The crowd thickens, the space between the enemies closes, and the movement you were doing for fun becomes the only thing keeping the health bar off zero. Because nothing is aimed, the mistake that kills you is almost always positional: a step into a gap that closed, a detour for a gem that was not worth it.</p>
+<p>The end of a run is the boss, and the publisher frames it as the check on whether your build works. That is honest: in this kind of game a build that clears a crowd can still lose to a single target, and the boss is where you find out.</p>
+<h2 class="sec">Choosing between the three</h2>
+<p>The offer is random and it is only three, so most of the decisions are about what you give up rather than what you take. Damage and critical chance make the horde thinner. Health buys you one more mistake. Speed makes the gaps easier to reach. Pickup range makes every gem cheaper to collect. The interesting part is that none of those is a wrong answer, and the run tells you quickly which one you were short of.</p>
+<h2 class="sec">The look of it</h2>
+<p>It is pixel art, top down, and the frame we captured is a green field with tufts of grass, the wizard small in the middle of it, and the HUD laid out along the top. The scale is deliberate: the wizard is a small figure on a large field, which is what makes the horde feel like a horde when it arrives. A settings gear sits in the top corner, and the gold counter sits under the health bar where you can see what the run has earned so far.</p>
+<h2 class="sec">What it costs</h2>
+<p>Free in the browser, with no download and no account. The page loads the game from GameMonetize and the game carries its own advertising.</p>
+<h2 class="sec">Who it is for</h2>
+<p>If you know the survivor genre, this is a clean version of it: automatic attacks, gems, three choices at each level, bosses at the end. If you want to aim your own spells, this is not that game, and the publisher says so in its first sentence.</p>
+==FAQ
+<details><summary>How do you attack in Grim Spell?</summary><p>You do not press anything to attack. The publisher's rule is that spells cast automatically at the nearest enemy. You move, dodge and stay alive.</p></details>
+<details><summary>What are the XP gems for?</summary><p>They fill the XP bar. When it fills you level up and choose one of three random upgrades.</p></details>
+<details><summary>How many spells are there?</summary><p>Six to unlock, according to the publisher, with upgrades for damage, speed, health, critical chance and pickup range.</p></details>
+<details><summary>What enemies will I fight?</summary><p>Goblins, skeletons, orcs and ghosts, plus bosses.</p></details>
+<details><summary>What is Boss Attack mode?</summary><p>A second mode that skips the waves and puts you straight against a boss. The boss list shows the Goblin King open at the start, with the Death Knight, Plague Lich, Frost Wyrm and Storm Titan locked.</p></details>
+<details><summary>Does gold carry between runs?</summary><p>Yes. The publisher says gold buys permanent upgrades, so what you earn in a run stays with you.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes. You drag anywhere on the screen to move, and the spells fire on their own.</p></details>

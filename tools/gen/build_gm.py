@@ -2244,6 +2244,28 @@ SPECS = {
             "fr": "Table Tennis Rivals : quinze rivaux, trois soirées, premier à sept points"},
     ),
 
+    "grim-spell": dict(
+        title="Grim Spell",
+        alt="grim spell",
+        category=("Action", "أكشن", "Action"),
+        embed="https://html5.gamemonetize.co/ntarb0si3u09hs06ikfzrs3az3nj5289/",
+        crumb_href="../../category/action/",
+        w=800, h=600,
+        poster=(800, 600),
+        fig=("Grim Spell: a small armoured wizard in a dark cloak standing in a green field with grass tufts, a health bar and level badge at the top left, a zeroed timer at the top and a row of blue XP gems lying on the ground around him",
+             "Grim Spell: ساحر صغير في رداء داكن ودرع يقف في حقل أخضر به خصلات عشب، وشريط صحة ولافتة مستوى في أعلى اليسار، ومؤقّت على صفر في الأعلى، وصف من جواهر الخبرة الزرقاء ملقاة على الأرض حوله",
+             "Grim Spell : un petit sorcier en armure et cape sombre dans un champ vert avec des touffes d'herbe, une barre de vie et un badge de niveau en haut à gauche, un chronomètre à zéro en haut, et des gemmes d'XP bleues au sol autour de lui"),
+        genre_en="Action",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – phone and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – téléphone et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("WASD or the arrow keys to move, 1 2 3 or A D Enter to pick an upgrade, P to pause", "WASD أو الأسهم للحركة، و1 2 3 أو A D Enter لاختيار ترقية، وP للإيقاف", "WASD ou les flèches pour se déplacer, 1 2 3 ou A D Enter pour choisir une amélioration, P pour la pause"),
+        control2=("Spells fire on their own at the nearest enemy; on a phone you drag anywhere to move", "الضربات تخرج وحدها على أقرب عدو، وعلى الهاتف تسحب في أي مكان للحركة", "Les sorts partent seuls vers l'ennemi le plus proche ; sur téléphone on glisse n'importe où pour se déplacer"),
+        h1={"en": "Grim Spell: you never press a button to attack, only to survive",
+            "ar": "Grim Spell: مش هتضغط زرار للهجوم، بس للنجاة",
+            "fr": "Grim Spell : on n'appuie jamais pour attaquer, seulement pour survivre"},
+    ),
+
 }
 
 def lang_of(lang):

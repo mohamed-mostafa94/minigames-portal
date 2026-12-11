@@ -1,0 +1,43 @@
+==TITLE
+Grim Spell - Jouez à Grim Spell en ligne gratuitement
+==DESC
+Un jeu de survie où vos sorts partent seuls vers l'ennemi le plus proche et où la seule chose que vous contrôlez est l'endroit où se tient le sorcier. Ramassez des gemmes d'XP, choisissez une amélioration sur trois, restez en vie.
+==LEDE
+On n'appuie jamais sur une touche pour attaquer. On appuie pour ne pas être là quand la horde arrive.
+==ALT
+Grim Spell
+==ARTICLE
+<h2 class="sec">Ce qu'est Grim Spell</h2>
+<p>Un jeu de survie avec un sorcier dans une terre maudite et une horde qui n'arrête pas d'arriver. L'éditeur est clair sur le principe : vos sorts ciblent automatiquement les ennemis proches, et votre travail consiste à bouger, esquiver et rester en vie.</p>
+<p>Ce seul choix change tout le jeu. Dans la plupart des jeux d'action, le difficile est de viser et le déplacement sert à rejoindre la prochaine cible. Ici, le tir se débrouille seul et le déplacement est toute la compétence. Vous ne choisissez pas des cibles, vous choisissez un terrain, et le terrain choisi il y a deux secondes est déjà le mauvais.</p>
+<h2 class="sec">Gemmes d'XP et choix d'amélioration</h2>
+<p>Tuer des ennemis laisse des gemmes d'XP, et les ramasser remplit une barre. Quand elle est pleine, le jeu s'arrête et propose une amélioration parmi trois, tirées au hasard. C'est toute la boucle de progression, et elle est bonne, parce qu'une offre aléatoire impose une décision plutôt qu'une liste de courses : on prend ce qui vient et on décide ce que sera ce sorcier pour cette partie.</p>
+<p>L'interface de l'image prise en jeu montre les éléments sans détour : un badge de niveau, une barre de vie à 100 sur 100, un compteur d'or à zéro, un chronomètre, et une barre d'XP en bas à 0 sur 30. Les losanges bleus autour du sorcier sont les gemmes, en attente d'un passage dessus.</p>
+<h2 class="sec">Six sorts, et les chiffres derrière</h2>
+<p>L'éditeur annonce six sorts à débloquer, et les améliorations derrière sont les statistiques habituelles du genre : dégâts, vitesse, vie, chance de coup critique et portée de ramassage. Il en mentionne d'autres sans les nommer, alors prenez cette liste comme le socle et non comme la limite.</p>
+<p>La portée de ramassage est la statistique à comprendre tôt. Les gemmes ne volent pas vers vous au départ, donc une portée plus large signifie moins de temps passé à marcher sur un terrain dangereux pour récupérer ce qui vous rend plus fort. C'est l'amélioration la moins spectaculaire de la liste et souvent celle qui tient une partie en vie.</p>
+<h2 class="sec">Ce que vous affrontez</h2>
+<p>Des gobelins, des squelettes, des orques et des fantômes, plus des boss. C'est la liste de l'éditeur, et c'est un bon résumé de la forme d'une partie : les premières vagues sont les ennemis bon marché, le milieu est le moment où la foule devient assez dense pour que rester sur place cesse d'être une option, et le boss vérifie si votre construction tient vraiment.</p>
+<h2 class="sec">L'or et les améliorations permanentes</h2>
+<p>Vous gagnez de l'or en jouant, et l'éditeur dit qu'il achète des améliorations permanentes. C'est la structure habituelle du genre : une partie se termine, l'or reste, et la suivante commence un peu plus forte. Cela veut aussi dire que le jeu a une longue traîne, parce que les chiffres que vous poursuivez ne sont pas seulement à l'intérieur d'une partie.</p>
+<p>Le menu porte une ligne FREE GOLD qui donne 100 une seule fois, ce qui est un petit départ avancé et non une monnaie à cultiver.</p>
+<h2 class="sec">Le mode Boss Attack</h2>
+<p>Un second mode saute la horde et vous place devant un boss. Sur l'écran que nous avons ouvert, il affiche un total de dix points, un onglet boss et un onglet compétences, et une liste de cinq boss : le Goblin King, le Death Knight, le Plague Lich, le Frost Wyrm et le Storm Titan. Le Goblin King est le seul ouvert au départ, à plus dix points, et les quatre autres portent un cadenas.</p>
+<p>L'éditeur l'appelle un test de vos compétences, et c'est exactement cela : pas de vagues pour monter en puissance, juste le combat pour lequel vous êtes venu. Si le mode survie consiste à durer, ce mode consiste à savoir si la construction que vous avez apprise à jouer peut finir quelque chose.</p>
+<h2 class="sec">Commandes</h2>
+<p>Sur ordinateur : WASD, les flèches ou ZQSD sur un clavier AZERTY pour se déplacer. Les sorts ne demandent aucune entrée. Au passage de niveau, 1, 2 ou 3, ou A, D et Entrée choisissent l'amélioration, et P met en pause. Les menus confirment avec Entrée ou Espace, et les boutons prennent un clic de souris.</p>
+<p>Sur téléphone, l'éditeur indique un glissement n'importe où sur l'écran pour se déplacer, ce qui est le bon choix pour un jeu dont la seule entrée est une direction. Le pouce n'a pas à chercher un joystick virtuel dans un coin.</p>
+<h2 class="sec">L'allure du jeu</h2>
+<p>C'est du pixel art, vue de dessus, et l'image prise en jeu montre un champ vert avec des touffes d'herbe, le sorcier petit au milieu, et l'interface alignée en haut. L'échelle est voulue : le sorcier est une petite silhouette dans un grand champ, et c'est ce qui donne à la horde sa masse quand elle arrive. Un engrenage de réglages occupe le coin, et le compteur d'or se trouve sous la barre de vie, là où l'on voit ce que la partie a rapporté.</p>
+<h2 class="sec">Ce que ça coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement ni compte. La page charge le jeu depuis GameMonetize et le jeu contient sa propre publicité.</p>
+<h2 class="sec">Pour qui</h2>
+<p>Si vous connaissez le genre survie, c'est une version propre : attaques automatiques, gemmes, trois choix à chaque niveau, des boss à la fin. Si vous voulez viser vos sorts vous-même, ce n'est pas ce jeu, et l'éditeur le dit dès sa première phrase.</p>
+==FAQ
+<details><summary>Comment attaque-t-on dans Grim Spell ?</summary><p>On n'appuie sur rien pour attaquer. La règle de l'éditeur est que les sorts se lancent automatiquement vers l'ennemi le plus proche. On bouge, on esquive et on reste en vie.</p></details>
+<details><summary>À quoi servent les gemmes d'XP ?</summary><p>Elles remplissent la barre d'XP. Quand elle est pleine, vous montez de niveau et choisissez une amélioration parmi trois, tirées au hasard.</p></details>
+<details><summary>Combien y a-t-il de sorts ?</summary><p>Six à débloquer selon l'éditeur, avec des améliorations de dégâts, de vitesse, de vie, de chance de coup critique et de portée de ramassage.</p></details>
+<details><summary>Quels ennemis affronte-t-on ?</summary><p>Des gobelins, des squelettes, des orques et des fantômes, plus des boss.</p></details>
+<details><summary>Qu'est-ce que le mode Boss Attack ?</summary><p>Un second mode qui saute les vagues et vous met devant un boss. La liste montre le Goblin King ouvert au départ, avec le Death Knight, le Plague Lich, le Frost Wyrm et le Storm Titan verrouillés.</p></details>
+<details><summary>L'or est-il conservé entre les parties ?</summary><p>Oui. L'éditeur indique que l'or achète des améliorations permanentes, donc ce que vous gagnez reste avec vous.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui. On glisse n'importe où sur l'écran pour se déplacer, et les sorts partent seuls.</p></details>
