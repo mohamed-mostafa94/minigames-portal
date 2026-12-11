@@ -2,14 +2,16 @@
 // walk every load from the work to the store, walls of fired brick, and a computer lord across
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import * as W from './world.js?v=b12';
-import { createCrowd, createHerds } from './crowd.js?v=b12';
-import { makeBuilding, materials, setStock } from './models.js?v=b12';
+import * as W from './world.js?v=b25';
+import { createCrowd, createHerds } from './crowd.js?v=b25';
+import { makeBuilding, materials, setStock } from './models.js?v=b25';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const NEWT = ['cav', 'slinger', 'naft', 'assassin'];
-import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b12';
-import * as SND from './sound.js?v=b12';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b12';
+import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b25';
+import * as SND from './sound.js?v=b25';
+import { createHeroes } from './hero.js?v=b25';
+import { createFish, createFlocks, graze, boatModel, createWeather } from './life.js?v=b25';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b25';
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
@@ -71,6 +73,11 @@ const forest = W.buildForest(W.trees);
 scene.add(forest);
 scene.add(W.buildScatter());
 const crowd = createCrowd(scene);
+const heroes = createHeroes(scene);
+const fishes = createFish(scene, W);
+const flocks = createFlocks(scene);
+const weather = createWeather(scene);
+const sheep = [], camels = [];
 const herdsView = createHerds(scene);
 const MAT = materials();
 
@@ -158,6 +165,8 @@ function placeProblem(side, kind, i0, j0) {
         if (f & W.F_IRON) iron++;
         if (f & W.F_SHORE) shore++;
     }
+    // woodcutters cost nothing, so a castle can never be stuck without wood; but only so many, more as the work upgrade grows
+    if (def.max) { const cap = maxOf(kind); if (S.buildings.filter(b => b.side === side && b.kind === kind && b.alive).length >= cap) return L('pMax', cap); }
     if (def.need === 'clay' && clay < cells.length / 2) return L('pClay');
     if (def.need === 'iron' && iron < cells.length / 2) return L('pIron');
     if (def.need === 'shore' && !shore) return L('pShore');
@@ -177,6 +186,7 @@ function canAfford(side, cost, times = 1) {
     return true;
 }
 function pay(side, cost, times = 1) { const r = S.sides[side].res; for (const [k, v] of Object.entries(cost)) r[k] -= v * times; }
+function maxOf(kind) { return DEF[kind].max + 2 * Math.max(0, ((S.lv && S.lv.work) || 1) - 1); }
 function costText(cost) {
     const parts = Object.entries(cost).filter(([, v]) => v > 0).map(([k, v]) => `${v} ${rn(k)}`);
     return parts.length ? parts.join(' · ') : L('free');
@@ -198,12 +208,20 @@ function addBuilding(side, kind, i0, j0, instant = false) {
         // a wall block turns to run along its neighbours
         mesh.rotation.y = wallTurn(i0, j0, side);
     }
+    if (kind === 'dock') {
+        // the jetty points at the nearest open water
+        let best = null, bd = 1e9;
+        for (let a = 0; a < 24; a++) for (const r of [4, 6, 8, 10]) { const px = x + Math.cos(a / 24 * 6.283) * r, pz = z + Math.sin(a / 24 * 6.283) * r; if (W.groundHeight(px, pz) < W.WATER_Y - 0.5 && r < bd) { bd = r; best = [px, pz]; } }
+        if (best) mesh.rotation.y = Math.atan2(best[0] - x, best[1] - z) + Math.PI;
+    }
     scene.add(mesh);
     const hp0 = Math.round(def.hp * buildingMul(side, kind));
     const b = { id: S.nextId++, side, kind, def, i0, j0, x, z, y, mesh, hp: hp0, maxHp: hp0, rise: instant ? 1 : 0, worker: null, alive: true,
         note: '', t: 0, grow: 0, busy: 0, cells };
     for (const [i, j] of cells) W.occ[W.idx(i, j)] = b.id;
     S.buildings.push(b); byId.set(b.id, b);
+    if (kind === 'dock') { const bm = boatModel(); scene.add(bm); b.boat = { mesh: bm, state: 'home', t: 0, x, z, home: null, catch: 0 }; placeBoatHome(b); }
+    if (kind === 'sheepfold') for (let n = 0; n < 7; n++) sheep.push({ fold: b, hx: x, hz: z, x: x + (Math.random() - 0.5) * 5, z: z + (Math.random() - 0.5) * 5, y: y, rot: Math.random() * 6, tx: x, tz: z, t: Math.random() * 4, walk: 0, phase: 0, range: 2.6, speed: 0.6, size: 0.9 + Math.random() * 0.2 });
     if (!instant) mesh.scale.y = 0.02;
     // fix the figures already standing where the ground moved
     for (const p of S.people) if (Math.abs(p.x - x) < def.w + 2 && Math.abs(p.z - z) < def.d + 2) p.y = W.groundHeight(p.x, p.z);
@@ -221,6 +239,8 @@ function doorOf(b) {
 function removeBuilding(b, ruined = false) {
     if (!b.alive) return;
     b.alive = false;
+    if (b.boat) { scene.remove(b.boat.mesh); b.boat = null; }
+    for (let i = sheep.length - 1; i >= 0; i--) if (sheep[i].fold === b) sheep.splice(i, 1);
     for (const [i, j] of b.cells) W.occ[W.idx(i, j)] = -1;
     if (b.worker) { releaseWorker(b.worker); b.worker = null; }
     if (ruined) {
@@ -489,6 +509,18 @@ function planJob(p) {
         storeTrip(p, 'meat', 5);
         return;
     }
+    if (k === 'dock') {
+        // he waits on the jetty while the boat is out, then carries the catch home
+        p.queue.push(A.walk(hx, hz), A.until(() => b.boat && b.boat.catch > 0, L('nBoatOut')), A.call(() => { b.boat.catch = 0; p.carry = 'fish'; }));
+        storeTrip(p, 'fish', 8);
+        return;
+    }
+    if (k === 'sheepfold') {
+        if (b.grow < 1) { for (const [ox, oz] of [[-2, 1], [2, 0], [0, -1.5]]) p.queue.push(A.walk(b.x + ox, b.z + oz), A.work(4, 'stand', b.x, b.z)); return; }
+        p.queue.push(A.walk(b.x + 1.5, b.z + 1), A.work(4, 'work', b.x, b.z), A.call(() => { b.grow = 0; p.carry = 'meat'; }));
+        storeTrip(p, 'meat', 5);
+        return;
+    }
     if (k === 'fisher') {
         const spot = b.fishSpot || (b.fishSpot = shoreSpot(b));
         if (!spot) { b.note = L('nNoWater'); return; }
@@ -543,7 +575,61 @@ function shoreSpot(b) {
 }
 
 // ---------------------------------------------------------------- deer
+function placeBoatHome(b) {
+    // the boat's mooring: the first deep water off the end of the jetty
+    const a = b.mesh.rotation.y - Math.PI;
+    for (let r = 3; r < 14; r += 0.5) { const px = b.x + Math.sin(a) * r, pz = b.z + Math.cos(a) * r; if (W.groundHeight(px, pz) < W.WATER_Y - 0.4) { b.boat.home = [px, pz]; break; } }
+    if (!b.boat.home) b.boat.home = [b.x, b.z];
+    b.boat.x = b.boat.home[0]; b.boat.z = b.boat.home[1];
+}
+function waterLine(x0, z0, x1, z1) {
+    const d = Math.hypot(x1 - x0, z1 - z0), n = Math.ceil(d / 1.5);
+    for (let i = 1; i <= n; i++) if (W.groundHeight(x0 + (x1 - x0) * i / n, z0 + (z1 - z0) * i / n) > W.WATER_Y - 0.35) return false;
+    return true;
+}
+function boatsTick(dt) {
+    for (const b of S.buildings) {
+        const bt = b.boat; if (!bt) continue;
+        const m = bt.mesh;
+        if (bt.state === 'home') {
+            if (b.worker && b.rise >= 1 && bt.catch === 0 && (bt.t -= dt) <= 0) {
+                // look for open water a way off that can be reached in a straight run
+                for (let k = 0; k < 30; k++) {
+                    const a = Math.random() * 6.283, r = 12 + Math.random() * 30, tx = bt.home[0] + Math.cos(a) * r, tz = bt.home[1] + Math.sin(a) * r;
+                    if (W.groundHeight(tx, tz) < W.WATER_Y - 0.6 && waterLine(bt.home[0], bt.home[1], tx, tz)) { bt.target = [tx, tz]; bt.state = 'out'; break; }
+                }
+                bt.t = 3;
+            }
+        } else if (bt.state === 'out' || bt.state === 'back') {
+            const [tx, tz] = bt.state === 'out' ? bt.target : bt.home;
+            const dx = tx - bt.x, dz = tz - bt.z, d = Math.hypot(dx, dz), st = 2.6 * dt;
+            if (d <= st) { bt.x = tx; bt.z = tz; if (bt.state === 'out') { bt.state = 'fishing'; bt.t = 14; } else { bt.state = 'home'; bt.catch = 8; bt.t = 6; } }
+            else { bt.x += dx / d * st; bt.z += dz / d * st; const want = Math.atan2(dx, dz); m.rotation.y += Math.atan2(Math.sin(want - m.rotation.y), Math.cos(want - m.rotation.y)) * Math.min(1, dt * 2); }
+        } else if (bt.state === 'fishing') {
+            bt.t -= dt;
+            m.rotation.y += dt * 0.15;
+            if (Math.random() < dt * 0.6) puff(bt.x + (Math.random() - 0.5) * 2, W.WATER_Y + 0.2, bt.z + (Math.random() - 0.5) * 2, 0.5, 0.8, 0.4, 0);
+            if (bt.t <= 0) bt.state = 'back';
+        }
+        m.position.set(bt.x, W.WATER_Y - 0.12 + Math.sin(clock * 1.6 + b.id) * 0.05, bt.z);
+        m.rotation.z = Math.sin(clock * 1.3 + b.id) * 0.04;
+        if (m.userData.sail) m.userData.sail.visible = bt.state === 'out' || bt.state === 'back';
+    }
+}
+// flocks and caravans of camels in the dry country, and by the Ayyubid keep
+function spawnAnimals() {
+    const spots = [[-140, 60], [140, -60], [-60, -140], [60, 140], [-150, -130]];
+    for (const [hx, hz] of spots) {
+        if (W.isWater(hx, hz)) continue;
+        for (let i = 0; i < 4; i++) camels.push({ hx, hz, x: hx + (Math.random() - 0.5) * 8, z: hz + (Math.random() - 0.5) * 8, y: 0, rot: Math.random() * 6, tx: hx, tz: hz, t: Math.random() * 5, walk: 0, phase: 0, range: 12, speed: 0.9, size: 0.95 + Math.random() * 0.1 });
+    }
+    for (const sd of S.sides) if (sd && sd.style === 'ay' && sd.keep) {
+        const hx = sd.keep.x + (sd.id === 0 ? -16 : 16), hz = sd.keep.z + (sd.id === 0 ? -8 : 8);
+        for (let i = 0; i < 3; i++) camels.push({ hx, hz, x: hx + i * 2.4, z: hz, y: 0, rot: 1, tx: hx, tz: hz, t: 9, walk: 0, phase: 0, range: 3, speed: 0.6, size: 1 });
+    }
+}
 function spawnDeer() {
+    if (!camels.length) spawnAnimals();
     const herds = [[-74, 14], [-8, 70], [-80, -14], [74, -14], [8, -70], [80, 14], [-2, 40], [2, -40], [-130, -40], [130, 40], [-60, 125], [60, -125]];
     for (const [hx, hz] of herds) for (let i = 0; i < 4; i++) {
         const x = hx + (Math.random() - 0.5) * 8, z = hz + (Math.random() - 0.5) * 8;
@@ -555,6 +641,19 @@ function tickDeer(dt) {
     for (const d of S.deer) {
         if (d.dead) continue;
         d.t -= dt;
+        // startled: anyone walking close sends the deer bounding away, then they settle again
+        d.look = (d.look || Math.random() * 0.6) - dt;
+        if (d.look <= 0 && !d.hunted) {
+            d.look = 0.6;
+            let near = null, nd = 7;
+            for (const p of S.people) { if (p.dead) continue; const k = Math.abs(p.x - d.x) + Math.abs(p.z - d.z); if (k < nd) { nd = k; near = p; } }
+            if (near) {
+                const ax = d.x - near.x, az = d.z - near.z, al = Math.hypot(ax, az) || 1;
+                const tx = d.x + ax / al * 14, tz = d.z + az / al * 14;
+                if (!W.isWater(tx, tz) && Math.abs(tx) < W.HALF - 18 && Math.abs(tz) < W.HALF - 18) { d.tx = tx; d.tz = tz; d.flee = 2.5; d.t = 5; }
+            }
+        }
+        if (d.flee > 0) d.flee -= dt;
         if (d.t <= 0) {
             d.t = 3 + Math.random() * 6;
             const a = Math.random() * 6.28, r = Math.random() * 10;
@@ -563,8 +662,9 @@ function tickDeer(dt) {
         }
         const dx = d.tx - d.x, dz = d.tz - d.z, dd = Math.hypot(dx, dz);
         if (dd > 0.3) {
-            const s = Math.min(dd, 1.2 * dt);
-            d.x += dx / dd * s; d.z += dz / dd * s; d.walk = 1; d.phase += s * 3.5;
+            const s = Math.min(dd, (d.flee > 0 ? 5.5 : 1.2) * dt);
+            d.x += dx / dd * s; d.z += dz / dd * s; d.walk = 1; d.phase += s * (d.flee > 0 ? 2.2 : 3.5);
+            if (d.flee <= 0 && dd < 4 && Math.hypot(d.x - d.hx, d.z - d.hz) > 16) { d.hx = d.x; d.hz = d.z; }
             d.rot = Math.atan2(dx, dz);
         } else d.walk = 0;
         d.y = W.groundHeight(d.x, d.z);
@@ -1811,7 +1911,12 @@ function fillMenu() {
         const sd = S.sides[0];
         const men = soldiersOf(0);
         const count = (t) => men.filter(p => p.troop === t).length;
-        const html = (S.qb ? [] : ['spear', 'archer', 'sword', ...NEWT, ...SIEGE]).map(t => {
+        const qbBtns = S.qb ? Object.keys(QB_COST).map(t => {
+            const c = QB_COST[t] * qbMany, can = S.qb.sup[0] >= QB_COST[t];
+            return `<button class="item ${can ? '' : 'poor'}" data-raise="${t}"><i>${SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️')}</i><span>${tn(t)}</span><small>📦 ${c}</small><em>${menN(count(t))}</em></button>`;
+        }).join('') + `<button class="item cmd ${qbMany > 1 ? 'on' : ''}" data-cmd="many"><i>✖️</i><span>${L('qbMany')}</span><small>×${qbMany}</small></button>
+            <button class="item cmd ${S.qb.hold ? 'on' : ''}" data-cmd="hold"><i>🛡️</i><span>${L('qbHold')}</span><small>${L('qbHoldSub')}</small></button>` : '';
+        const html = qbBtns + (S.qb ? [] : ['spear', 'archer', 'sword', ...NEWT, ...SIEGE]).map(t => {
             const tr = TROOPS[t];
             if (tr.cost) return `<button class="item ${canAfford(0, tr.cost) ? '' : 'poor'}" data-train="${t}"><i>${SICON[t]}</i><span>${tn(t)}</span><small>${costText(tr.cost)}</small><small class="ex">${L('ti_' + t)}</small><em>${menN(count(t))}</em></button>`;
             return `<button class="item" data-train="${t}"><i>${RES[tr.weapon].icon}</i><span>${tn(t)}</span><small>${L('aTrainSmall', rn(tr.weapon), tr.gold, Math.floor(sd.res[tr.weapon]))}</small><small class="ex">${L('ti_' + t)}</small><em>${menN(count(t))}</em></button>`;
@@ -1825,11 +1930,18 @@ function fillMenu() {
         if (menu.dataset.sig === html) return;
         menu.dataset.sig = html;
         menu.innerHTML = html;
+        menu.querySelectorAll('[data-raise]').forEach(b => b.onclick = () => {
+            let n = 0; for (let i = 0; i < qbMany; i++) if (qbRaise(0, b.dataset.raise)) n++;
+            if (!n) toast(L('qbNoSup'), true); else SND.knock && 0;
+            menu.dataset.sig = ''; fillMenu();
+        });
         menu.querySelectorAll('[data-train]').forEach(b => b.onclick = () => { const why = train(0, b.dataset.train); if (why) toast(why, true); refreshBar(); fillMenu(); });
         menu.querySelectorAll('[data-cmd]').forEach(b => b.onclick = () => {
             const c = b.dataset.cmd, sd0 = S.sides[0];
             if (c === 'sel') selectArmy(!armySel);
-            if (c === 'charge') { const t = soldiersOf(1); if (t.length) { const cx = t.reduce((s, p) => s + p.x, 0) / t.length, cz = t.reduce((s, p) => s + p.z, 0) / t.length; advance(soldiersOf(0), cx, cz); toast(L('aSent', menN(soldiersOf(0).length))); } }
+            if (c === 'charge') { S.qb.hold = false; const m = soldiersOf(0); m.forEach(qbSend); toast(L('aSent', menN(m.length))); }
+            if (c === 'many') qbMany = qbMany === 1 ? 5 : 1;
+            if (c === 'hold') { S.qb.hold = !S.qb.hold; if (S.qb.hold) { const [rx, rz] = S.sides[0].rally; soldiersOf(0).forEach((p, i) => { p.order = 'move'; p.goalB = p.targetB = null; walkTo(p, rx + 14 + (i % 4) * 1.5, rz - 10 + (i * 1.3) % 20); }); } else soldiersOf(0).forEach(qbSend); }
             if (c === 'walls') { const n = manWalls(); toast(n ? L('aWallsOk', menN(n)) : L('aWallsNone'), !n); }
             if (c === 'home') { order(0, 'move', sd0.rally[0], sd0.rally[1]); selectArmy(false); toast(L('aGoingHome')); }
             if (c === 'attack') { const n = order(0, 'attack', S.sides[1].keep.x, S.sides[1].keep.z, S.sides[1].keep); selectArmy(false); toast(n ? L('aSent', menN(n)) : L('aNone'), !n); }
@@ -1847,7 +1959,7 @@ function fillMenu() {
 }
 const ONE_IS_ENOUGH = ['stockpile', 'granary', 'armory', 'barracks'];
 const SICON = { mangonel: '🪨', springald: '🏹', ballista: '🎯', cav: '🐎', slinger: '🪨', naft: '🔥', assassin: '🗡️' };
-const ICON = { stable: '🐎', potter: '🏺', garden: '🍅', worship: '🕌', mangonel: '🪨', ballista: '🎯', moat: '〰️', stockpile: '📦', granary: '🏺', armory: '🛡️', house: '🏠', wall: '🧱', tower: '🗼', gate: '🚪', woodcutter: '🪓', claypit: '🟫', kiln: '🔥', mine: '⛏️',
+const ICON = { dock: '⛵', sheepfold: '🐑', stable: '🐎', potter: '🏺', garden: '🍅', worship: '🕌', mangonel: '🪨', ballista: '🎯', moat: '〰️', stockpile: '📦', granary: '🏺', armory: '🛡️', house: '🏠', wall: '🧱', tower: '🗼', gate: '🚪', woodcutter: '🪓', claypit: '🟫', kiln: '🔥', mine: '⛏️',
     farm: '🌾', mill: '🌬️', bakery: '🍞', hunter: '🦌', fisher: '🎣', bowyer: '🏹', spearmaker: '🔱', smith: '⚒️', barracks: '⚔️' };
 function selectArmy(on) {
     armySel = on;
@@ -1965,8 +2077,18 @@ function applyQuality() {
 }
 function applyUi() {
     const ui = pref('ui', 'auto');
-    document.body.classList.toggle('compact', ui === 'small' || (ui === 'auto' && Math.min(innerWidth, innerHeight) < 560));
+    document.body.classList.toggle('compact', ui === 'small' || ui === 'tiny' || (ui === 'auto' && Math.min(innerWidth, innerHeight) < 560));
+    document.body.classList.toggle('tiny', ui === 'tiny');
+    document.body.classList.toggle('portrait', innerHeight > innerWidth);
 }
+addEventListener('resize', () => applyUi());
+// how the phone is held: landscape, portrait, or turn with the phone
+function applyOrient() {
+    const v = pref('orient', 'landscape');
+    try { window.AndroidApp && window.AndroidApp.setOrientation(v); } catch (e) { /* no bridge in the browser */ }
+    try { if (screen.orientation && screen.orientation.lock && v !== 'auto') screen.orientation.lock(v).catch(() => {}); } catch (e) { /* not allowed outside fullscreen */ }
+}
+applyOrient();
 function fillSettings() {
     const opt = (box, items, cur, fn) => {
         $(box).innerHTML = items.map(([v, label]) => `<button data-v="${v}" class="${v === cur ? 'on' : ''}">${label}</button>`).join('');
@@ -1981,7 +2103,8 @@ function fillSettings() {
     });
     opt('set-sound', [['on', L('on')], ['off', L('off')]], muted ? 'off' : 'on', v => { muted = v === 'off'; SND.setMuted(muted); $('mute').textContent = muted ? '🔇' : '🔊'; setPref('muted', v === 'off' ? '1' : ''); });
     opt('set-q', [['high', L('qHigh')], ['low', L('qLow')]], pref('quality', 'high'), v => { setPref('quality', v); applyQuality(); });
-    opt('set-ui', [['auto', L('uiAuto')], ['small', L('uiSmall')], ['large', L('uiLarge')]], pref('ui', 'auto'), v => { setPref('ui', v); applyUi(); });
+    opt('set-ui', [['auto', L('uiAuto')], ['tiny', L('uiTiny')], ['small', L('uiSmall')], ['large', L('uiLarge')]], pref('ui', 'auto'), v => { setPref('ui', v); applyUi(); });
+    opt('set-orient', [['landscape', L('orLand')], ['portrait', L('orPort')], ['auto', L('orAuto')]], pref('orient', 'landscape'), v => { setPref('orient', v); applyOrient(); });
     opt('set-fps', [['30', L('fps30')], ['60', L('fps60')]], String(fpsCap), v => { fpsCap = +v; setPref('fps', v); });
 }
 let setWasPaused = false;
@@ -2024,19 +2147,50 @@ const QB_COST = { spear: 4, archer: 6, sword: 9, slinger: 4, cav: 14, naft: 8, a
 const QB_BUDGET = 300;
 const qbPick = { spear: 10, archer: 10, sword: 6, slinger: 6, cav: 4, naft: 3, assassin: 2, mangonel: 0, springald: 1, ballista: 0 };
 function qbSpent() { return Object.entries(qbPick).reduce((s, [k, n]) => s + n * QB_COST[k], 0); }
+// the leaders, each with his own colour and his own way of raising an army
+const LEADERS = [
+    { id: 'saladin', style: 'ay', col: '#3f9a4e', plan: ['spear', 'archer', 'sword', 'cav', 'spear', 'archer', 'slinger', 'naft', 'sword', 'springald'] },
+    { id: 'nuraldin', style: 'ay', col: '#2f7fae', plan: ['archer', 'spear', 'archer', 'slinger', 'sword', 'archer', 'cav', 'ballista'] },
+    { id: 'baybars', style: 'ay', col: '#d4a52c', plan: ['cav', 'spear', 'cav', 'archer', 'sword', 'cav', 'naft', 'assassin'] },
+    { id: 'qutuz', style: 'ay', col: '#8e44ad', plan: ['sword', 'spear', 'naft', 'archer', 'assassin', 'sword', 'cav', 'mangonel'] },
+    { id: 'richard', style: 'cr', col: '#c0392b', plan: ['sword', 'cav', 'spear', 'archer', 'sword', 'cav', 'springald'] },
+    { id: 'philip', style: 'cr', col: '#2d5bbf', plan: ['archer', 'spear', 'archer', 'springald', 'sword', 'slinger', 'archer', 'ballista'] },
+    { id: 'barbarossa', style: 'cr', col: '#a8a8b0', plan: ['spear', 'spear', 'sword', 'archer', 'spear', 'cav', 'mangonel'] },
+    { id: 'baldwin', style: 'cr', col: '#e0832a', plan: ['spear', 'archer', 'sword', 'slinger', 'cav', 'naft', 'assassin', 'springald'] }
+];
+const LDR = Object.fromEntries(LEADERS.map(l => [l.id, l]));
+const ldrName = id => L('ld_' + id);
+let qbMe = null, qbFoes = [];
 function openArmyPick() {
     $('start').classList.remove('on');
+    if (!qbMe) {
+        qbMe = chosen === 'cr' ? 'richard' : 'saladin';
+        qbFoes = [chosen === 'cr' ? 'saladin' : 'richard'];
+    }
     const draw = () => {
-        $('qb-left').textContent = L('qbPoints', QB_BUDGET - qbSpent(), QB_BUDGET);
-        $('qb-list').innerHTML = Object.keys(QB_COST).map(k => `<div class="qbrow"><span>${SICON[k] || (TROOPS[k].weapon ? RES[TROOPS[k].weapon].icon : '⚔️')} ${tn(k)} <small>(${QB_COST[k]})</small></span>
-            <button data-m="${k}">−</button><b>${menN(qbPick[k])}</b><button data-p="${k}">+</button></div>`).join('') + `<p class="note">${L('qbMen', menN(Object.values(qbPick).reduce((a, b) => a + b, 0)), MEN)}</p>`;
-        $('qb-list').querySelectorAll('[data-m]').forEach(b => b.onclick = () => { const k = b.dataset.m; if (qbPick[k] > 0) qbPick[k]--; draw(); });
-        $('qb-list').querySelectorAll('[data-p]').forEach(b => b.onclick = () => { const k = b.dataset.p; if (qbSpent() + QB_COST[k] <= QB_BUDGET) qbPick[k]++; draw(); });
+        const chip = (id, attr, on) => `<button class="ldr ${on ? 'on' : ''}" ${attr}="${id}" style="--c:${LDR[id].col}"><i></i>${ldrName(id)}<small>${L(LDR[id].style === 'ay' ? 'sideAy' : 'sideCr')}</small></button>`;
+        $('qb-left').textContent = L('qbSetup');
+        $('qb-list').innerHTML = `<h4>${L('qbYou')}</h4><div class="ldrs">${LEADERS.map(l => chip(l.id, 'data-me', l.id === qbMe)).join('')}</div>
+            <h4>${L('qbHowMany')}</h4><div class="langs">${[1, 2, 3].map(n => `<button data-n="${n}" class="${qbFoes.length === n ? 'on' : ''}">${n}</button>`).join('')}</div>
+            <h4>${L('qbFoes')}</h4><div class="ldrs">${qbFoes.map((id, i) => chip(id, 'data-foe-' + i, true).replace('data-foe-' + i + '="' + id + '"', 'data-foe="' + i + '"')).join('')}</div>
+            <p class="note">${L('qbFoeTap')}</p>`;
+        $('qb-list').querySelectorAll('[data-me]').forEach(b => b.onclick = () => { qbMe = b.dataset.me; qbFoes = qbFoes.map(f => f === qbMe ? LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id)).id : f); draw(); });
+        $('qb-list').querySelectorAll('[data-n]').forEach(b => b.onclick = () => {
+            const n = +b.dataset.n;
+            while (qbFoes.length < n) qbFoes.push(LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id) && l.style !== LDR[qbMe].style)?.id || LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id)).id);
+            qbFoes.length = n; draw();
+        });
+        // tapping an enemy changes him to the next leader not already on the field
+        $('qb-list').querySelectorAll('[data-foe]').forEach(b => b.onclick = () => {
+            const i = +b.dataset.foe; let j = LEADERS.findIndex(l => l.id === qbFoes[i]);
+            for (let t = 0; t < LEADERS.length; t++) { j = (j + 1) % LEADERS.length; const id = LEADERS[j].id; if (id !== qbMe && !qbFoes.includes(id)) { qbFoes[i] = id; break; } }
+            draw();
+        });
     };
     draw();
     $('qb').classList.add('on');
 }
-$('qb-go').onclick = () => { if (qbSpent() < 1 || qbSpent() > QB_BUDGET) return; $('qb').classList.remove('on'); beginQuick(chosen); };
+$('qb-go').onclick = () => { $('qb').classList.remove('on'); beginQuick(); };
 function enemyArmy() {
     // the same budget spent the way a general would: a front of spears, archers behind, swords, an engine
     const out = { spear: 0, archer: 0, sword: 0, slinger: 0, cav: 0, naft: 0, assassin: 0, mangonel: 0, springald: 0, ballista: 0 };
@@ -2045,55 +2199,136 @@ function enemyArmy() {
     for (let i = 0; left >= 4; i++) { const k = plan[i % plan.length]; if (QB_COST[k] <= left && !(TROOPS[k].siege && out[k] >= 1)) { out[k]++; left -= QB_COST[k]; } if (i > 200) break; }
     return out;
 }
-function beginQuick(style) {
-    // two sides with no castle; the field is the open ground on the near bank
-    for (let side = 0; side < 2; side++) {
-        const sd = newSide(side, side === 0 ? style : (style === 'ay' ? 'cr' : 'ay'), side === 1);
-        const c = side === 0 ? [-62, 22] : [-18, 40];
+// Quick battle: two camps of barracks face each other across an open field. Supplies come in at
+// the same pace for both; every company he raises marches out of his barracks at the enemy camp.
+// The side that raises men faster and better wins: burn all the enemy's barracks, or have more men
+// on the field when the time runs out.
+const QB_RATE = 6, QB_CAP = 600, QB_TIME = 360;
+const QB_PLAN = ['spear', 'archer', 'spear', 'sword', 'slinger', 'cav', 'archer', 'spear', 'naft', 'sword', 'assassin', 'archer', 'springald', 'cav', 'spear', 'slinger'];
+let qbMany = 1;
+const QB_SPOTS = [[-85, -72], [45, -72], [-20, -108], [-20, -40]];
+const QB_MID = [-20, -72];
+function beginQuick() {
+    const ids = [qbMe, ...qbFoes];
+    ids.forEach((id, side) => {
+        const ld = LDR[id];
+        const sd = newSide(side, ld.style, side > 0);
+        const c = QB_SPOTS[side];
         sd.keep = { x: c[0], z: c[1], y: 0, hp: 1e9, maxHp: 1e9, alive: false, side, kind: 'keep', def: DEF.keep };
-        sd.rally = c.slice();
+        sd.rally = c.slice(); sd.leader = id; sd.col = ld.col; sd.plan = 0; sd.aiT = Math.random();
         S.sides[side] = sd;
-    }
-    const place = (side, army) => {
-        const sd = S.sides[side], [cx, cz] = sd.rally, face = side === 0 ? 1 : -1;
-        let n = 0;
-        // ranks: spears in front, swords behind them, archers at the back, engines last
-        for (const k of ['cav', 'spear', 'sword', 'assassin', 'archer', 'slinger', 'naft', 'springald', 'ballista', 'mangonel']) for (let i = 0; i < (army[k] || 0); i++) {
-            const row = { cav: 0, spear: 1, sword: 2, assassin: 2, archer: 3, slinger: 3, naft: 4, springald: 5, ballista: 5, mangonel: 5 }[k], col = n++ % 12;
-            let x = cx + face * (8 - row * 2.2), z = cz + (col - 5.5) * 1.5;
-            for (let t = 0; t < 12 && W.isWater(x, z); t++) { x -= face * 1.5; }
-            const p = addSoldier(side, k, x, z);
-            p.rot = side === 0 ? Math.PI / 2 : -Math.PI / 2;
-            if (TROOPS[k].siege) addMachine(p);
+    });
+    // the field and the camps are cleared of trees
+    for (const t of W.trees) if (t.alive && t.x > -112 && t.x < 72 && t.z > -124 && t.z < -30) { forest.userData.clear(t); W.flags[t.k] &= ~W.F_TREE; t.qbCleared = true; }
+    S.qb = { t: 0, over: false, sup: ids.map(() => 90), raised: ids.map(() => 0) };
+    for (let side = 0; side < ids.length; side++) {
+        const [cx, cz] = S.sides[side].rally;
+        // the barracks stand in a line across the way to the middle of the field
+        const dx = QB_MID[0] - cx, dz = QB_MID[1] - cz, dl = Math.hypot(dx, dz), ux = dx / dl, uz = dz / dl;
+        for (const k of [-1, 0, 1]) {
+            const sp = findSpot(side, 'barracks', cx - ux * 6 + -uz * k * 12, cz - uz * 6 + ux * k * 12, 14);
+            if (!sp) continue;
+            const b = addBuilding(side, 'barracks', sp[0], sp[1], true);
+            if (b) { b.maxHp = b.hp = 1600; plantFlag(b, S.sides[side].col); }
         }
-    };
-    // the battlefield is cleared of trees
-    for (const t of W.trees) if (t.alive && t.x > -80 && t.x < -2 && t.z > 8 && t.z < 56) { forest.userData.clear(t); W.flags[t.k] &= ~W.F_TREE; t.qbCleared = true; }
-    place(0, qbPick); place(1, q.has('mirror') ? { ...qbPick } : enemyArmy());
-    S.qb = { t: 0, over: false };
+        for (let i = 0; i < 4; i++) qbRaise(side, i < 3 ? 'spear' : 'archer', true);
+    }
     S.paused = false;
     document.body.classList.add('qbmode');
     tab = 'army'; fillTabs(); fillMenu(); refreshBar();
     $('mapwrap').classList.add('on');
-    const a = S.sides[0].rally; cam.tx = (a[0] - 18 + 0) * 0.5 + a[0] * 0.5 + 10; cam.tz = 30; cam.dist = 46; cam.yaw = 0.2;
-    banner(L('qbTitle'), L('qbStart'));
+    cam.tx = ids.length > 2 ? QB_MID[0] : -20; cam.tz = QB_MID[1]; cam.dist = ids.length > 2 ? 110 : 90; cam.yaw = 0;
+    banner(L('qbTitle'), L('qbStart2'));
     S.battle = { n: 1, att: 1, men: soldiersOf(1), t: 0, kills: 0 };
+    $('qbhud').classList.add('on');
+}
+// a banner in the leader's colour over each barracks, so the camps are told apart from far off
+function plantFlag(b, col) {
+    const g = new THREE.Group();
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 6, 6), new THREE.MeshStandardMaterial({ color: '#5a4028' }));
+    pole.position.y = 3; g.add(pole);
+    const flag = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 1.3), new THREE.MeshStandardMaterial({ color: col, side: THREE.DoubleSide, roughness: 0.8 }));
+    flag.position.set(1.1, 5.2, 0); g.add(flag);
+    g.position.set(b.def.w * W.CELL / 2 - 0.4, 0, b.def.d * W.CELL / 2 - 0.4);
+    b.mesh.add(g);
+}
+// a ring of the leader's colour under every man on the field
+const RING_N = 1600;
+const ringMesh = new THREE.InstancedMesh((() => { const r = new THREE.RingGeometry(0.42, 0.62, 16); r.rotateX(-Math.PI / 2); return r; })(), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.8, depthWrite: false }), RING_N);
+ringMesh.count = 0; ringMesh.frustumCulled = false; ringMesh.renderOrder = 3; scene.add(ringMesh);
+const ringCol = new THREE.Color(), ringM = new THREE.Matrix4();
+function teamRingsTick() {
+    if (!S.qb) return;
+    let n = 0;
+    for (const p of S.people) {
+        if (p.dead || p.role !== 'soldier' || n >= RING_N) continue;
+        const sc = TROOPS[p.troop].siege ? 2.2 : TROOPS[p.troop].mounted ? 1.5 : 1;
+        ringM.makeScale(sc, 1, sc).setPosition(p.x, p.y + 0.06, p.z);
+        ringMesh.setMatrixAt(n, ringM); ringMesh.setColorAt(n, ringCol.set(S.sides[p.side].col)); n++;
+    }
+    ringMesh.count = n;
+    ringMesh.instanceMatrix.needsUpdate = true; if (ringMesh.instanceColor) ringMesh.instanceColor.needsUpdate = true;
+}
+function qbCamp(side) { return S.buildings.filter(b => b.side === side && b.kind === 'barracks' && b.alive && b.hp > 1); }
+// one company comes out of a barracks and makes for the enemy camp
+function qbRaise(side, k, free = false) {
+    if (!S.qb || S.qb.over) return false;
+    const cost = QB_COST[k];
+    if (!free && S.qb.sup[side] < cost) return false;
+    const camp = qbCamp(side); if (!camp.length) return false;
+    const b = camp[Math.random() * camp.length | 0], face = side === 0 ? 1 : -1;
+    let x = b.x + face * 4 + (Math.random() - 0.5) * 2, z = b.z + (Math.random() - 0.5) * 4;
+    for (let t = 0; t < 10 && W.isWater(x, z); t++) x -= face;
+    if (!free) S.qb.sup[side] -= cost;
+    const p = addSoldier(side, k, x, z);
+    p.rot = face > 0 ? Math.PI / 2 : -Math.PI / 2;
+    if (TROOPS[k].siege) addMachine(p);
+    S.qb.raised[side]++;
+    if (!S.qb.hold || side > 0) qbSend(p);
+    else { p.order = 'move'; walkTo(p, S.sides[0].rally[0] + 14, S.sides[0].rally[1] + (Math.random() - 0.5) * 16); }
+    return true;
+}
+function qbSend(p) {
+    const foe = S.buildings.filter(b => b.side !== p.side && b.kind === 'barracks' && b.alive && b.hp > 1);
+    if (!foe.length) return;
+    let best = foe[0], bd = 1e9;
+    for (const b of foe) { const d = Math.hypot(b.x - p.x, b.z - p.z); if (d < bd) { bd = d; best = b; } }
+    leaveWall(p);
+    p.order = 'attack'; p.goalB = best; p.targetB = best; p.target = null; p.thinkT = 0; p.post = null;
+    walkTo(p, best.x, best.z);
 }
 function qbTick(dt) {
     if (!S.qb || S.qb.over) return;
-    S.qb.t += dt;
-    const mine = soldiersOf(0), theirs = soldiersOf(1);
-    // the computer's men advance on his
-    if ((S.qb.ai = (S.qb.ai || 0) - dt) <= 0 && mine.length) {
-        S.qb.ai = 2.5;
-        const cx = mine.reduce((s, p) => s + p.x, 0) / mine.length, cz = mine.reduce((s, p) => s + p.z, 0) / mine.length;
-        advance(theirs.filter(p => !p.target), cx, cz);
+    const Q = S.qb, n = S.sides.length;
+    Q.t += dt;
+    for (let s = 0; s < n; s++) Q.sup[s] = Math.min(QB_CAP, Q.sup[s] + QB_RATE * dt);
+    // every computer leader raises men as fast as his supplies allow, in his own manner
+    for (let s = 1; s < n; s++) {
+        const sd = S.sides[s];
+        if ((sd.aiT -= dt) > 0 || !qbCamp(s).length) continue;
+        sd.aiT = 0.7 + Math.random() * 0.6;
+        const plan = LDR[sd.leader].plan, k = plan[sd.plan % plan.length];
+        if (qbRaise(s, k)) sd.plan++;
+        else if (Q.sup[s] >= QB_COST[k] + 30) sd.plan++;
     }
-    if (!mine.length || !theirs.length) {
-        S.qb.over = true; S.battle = null;
-        const won = !theirs.length;
+    const men = S.sides.map((_, s) => soldiersOf(s).length), camps = S.sides.map((_, s) => qbCamp(s).length);
+    const left = Math.max(0, QB_TIME - Q.t);
+    if ((Q.hud = (Q.hud || 0) - dt) <= 0) {
+        Q.hud = 0.25;
+        $('qbhud').innerHTML = `<span class="sup">📦 ${Math.floor(Q.sup[0])}</span>` + S.sides.map((sd, s) =>
+            `<span style="color:${sd.col}" class="${camps[s] ? '' : 'out'}">● ${menN(men[s])}·🏚️${camps[s]}</span>`).join('') + `<span>⏱ ${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, '0')}</span>`;
+        fillMenu();
+    }
+    // a leader whose barracks are all down is out of the fight
+    for (let s = 1; s < n; s++) if (!camps[s] && !S.sides[s].out) { S.sides[s].out = true; toast(L('qbOut', ldrName(S.sides[s].leader))); }
+    let won = null;
+    if (camps.slice(1).every(c => !c)) won = true; else if (!camps[0]) won = false;
+    else if (left <= 0) won = men[0] >= Math.max(...men.slice(1));
+    if (won !== null) {
+        Q.over = true; S.battle = null;
+        const best = men.slice(1).reduce((a, m, i) => m > men[a + 1] ? i : a, 0) + 1;
         $('qbend-h').textContent = won ? L('qbWonH') : L('qbLostH');
-        $('qbend-p').textContent = won ? L('qbWon', menN(mine.length)) : L('qbLost', menN(theirs.length));
+        $('qbend-p').textContent = (won ? L('qbWon3', menN(men[0])) : L('qbLost3', ldrName(S.sides[best].leader), menN(men[best]))) + ' ' + L('qbRaised', menN(Q.raised[0]), menN(Q.raised.slice(1).reduce((a, b) => a + b, 0)));
         setTimeout(() => $('qbend').classList.add('on'), 1500);
     }
 }
@@ -2379,7 +2614,7 @@ function miniTick(dt) {
     for (const b of S.buildings) {
         if (!b.alive || b.kind === 'campfire') continue;
         const [x, y] = toMini(b.x, b.z), w = Math.max(2, b.def.w * W.CELL / (W.HALF * 2) * MS), h = Math.max(2, b.def.d * W.CELL / (W.HALF * 2) * MS);
-        mctx.fillStyle = b.side === 0 ? '#f2d27a' : SIDE_COL[S.sides[1].style];
+        mctx.fillStyle = S.qb ? S.sides[b.side].col : b.side === 0 ? '#f2d27a' : SIDE_COL[S.sides[1].style];
         if (b.kind === 'keep') { mctx.fillStyle = b.side === 0 ? '#fff2b0' : '#ff7a6a'; }
         mctx.fillRect(x - w / 2, y - h / 2, w, h);
     }
@@ -2387,7 +2622,7 @@ function miniTick(dt) {
         if (p.dead) continue;
         const [x, y] = toMini(p.x, p.z);
         const war = p.role === 'soldier' || p.role === 'lord';
-        mctx.fillStyle = p.side === 0 ? (war ? '#ffffff' : '#e9dfc0') : (war ? '#ff3b2f' : '#f0a090');
+        mctx.fillStyle = S.qb && war ? S.sides[p.side].col : p.side === 0 ? (war ? '#ffffff' : '#e9dfc0') : (war ? '#ff3b2f' : '#f0a090');
         const r = p.role === 'lord' ? 3 : war ? 1.8 : 1.1;
         mctx.fillRect(x - r, y - r, r * 2, r * 2);
     }
@@ -2602,10 +2837,11 @@ function simulate(dt) {
             b.mesh.scale.y = 0.02 + b.rise * 0.98;
             if (Math.random() < dt * 6) dust(b.x + (Math.random() - 0.5) * b.def.w * 2, b.y + 0.3, b.z + (Math.random() - 0.5) * b.def.d * 2, 1, 0.5);
         }
+        if (b.kind === 'sheepfold' && b.worker && b.grow < 1) b.grow = Math.min(1, b.grow + dt / 30);
         if ((b.kind === 'farm' || b.kind === 'garden') && b.worker && b.worker.fig.name === 'farmer' && b.grow < 1) b.grow = Math.min(1, b.grow + dt / (b.kind === 'garden' ? 26 : 32));
         if (b.busy > 0) b.busy -= dt;
     }
-    const foes = [enemiesOf(0), enemiesOf(1)];
+    const foes = S.sides.map((_, i) => enemiesOf(i));
     for (const b of S.buildings) { if (b.kind === 'tower' || b.kind === 'keep') towerTick(b, dt, foes); else if (b.def.heavy) heavyTick(b, dt, foes); }
     for (let sdI = 0; sdI < S.sides.length; sdI++) {
         const lord = S.sides[sdI].lord;
@@ -2673,7 +2909,7 @@ function separate() {
         }
     }
 }
-let clock = 0, stockT = 0, regrowT = 6;
+let clock = 0, stockT = 0, regrowT = 6, wetNow = 0, coverNow = 0.4;
 function animate(dt) {
     clock += dt;
     water.userData.tick(clock);
@@ -2698,7 +2934,19 @@ function animate(dt) {
     }
     syncMachines(dt);
     crowd.update(camera);
+    heroes.enabled = pref('quality', 'high') !== 'low';
+    heroes.tick(crowd, { x: cam.tx, z: cam.tz }, cam.dist);
     herdsView.update(S.deer);
+    const sdt = dt * (S.paused ? 0 : S.speed);
+    graze(sheep, sdt, W); graze(camels, sdt, W);
+    flocks.drawSheep(sheep); flocks.drawCamels(camels);
+    fishes.tick(sdt, (x, z) => { if (Math.abs(x - cam.tx) < 40 && Math.abs(z - cam.tz) < 40) { for (let i = 0; i < 4; i++) puff(x, W.WATER_Y + 0.15, z, 0.35, 0.7, 0.8, 0); if (actx && Math.random() < 0.4) SND.splash(x, z); } });
+    boatsTick(sdt);
+    // the weather follows the season: clear summers, rain in the winter
+    const season = Math.floor(S.t / 300) % 4;
+    const wetWant = season === 3 ? 0.85 : season === 2 ? 0.15 : 0, coverWant = [0.45, 0.2, 0.7, 1][season];
+    wetNow += (wetWant - wetNow) * Math.min(1, dt * 0.3); coverNow += (coverWant - coverNow) * Math.min(1, dt * 0.3);
+    weather.tick(dt, cam.tx, cam.tz, S.sides[0] ? wetNow : 0, coverNow);
     // the stores show what is in them: each side's goods shared out over its stores of that kind
     stockT -= dt;
     if (stockT <= 0) {
@@ -2784,7 +3032,7 @@ function animate(dt) {
     alertTick(dt);
     cineTick(dt);
     soundTick(dt);
-    ringsTick();
+    ringsTick(); teamRingsTick();
 }
 const ruins = [];
 addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); });

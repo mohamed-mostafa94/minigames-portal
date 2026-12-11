@@ -138,7 +138,7 @@ function classify() {
         if (h < WATER_Y - 0.05) {
             f |= fordNear(x) < 4.2 && dRiver < RIVER_HALF + 2 ? F_FORD : F_WATER;
         }
-        if (Math.max(Math.abs(x), Math.abs(z)) > 86) f |= F_EDGE;
+        if (Math.max(Math.abs(x), Math.abs(z)) > HALF - 14) f |= F_EDGE;
         // clay: the wet banks of the river and of the ponds
         const n = fbm(x * 0.08 + 9, z * 0.08 - 4, 3);
         if (!(f & (F_WATER | F_FORD))) {
@@ -368,15 +368,24 @@ export function buildWater() {
     });
     nrm.colorSpace = THREE.NoColorSpace;
     nrm.repeat.set(24, 24);
+    // two layers of ripples drifting different ways, and the water lighter where it is seen at a slant
+    const nrm2 = nrm.clone(); nrm2.repeat.set(9, 9); nrm2.wrapS = nrm2.wrapT = THREE.RepeatWrapping;
     const mat = new THREE.MeshPhysicalMaterial({
-        color: '#3f6a6e', roughness: 0.08, metalness: 0.0, transparent: true, opacity: 0.86,
-        normalMap: nrm, normalScale: new THREE.Vector2(0.35, 0.35), clearcoat: 1, clearcoatRoughness: 0.1
+        color: '#2f6470', roughness: 0.06, metalness: 0.0, transparent: true, opacity: 0.88,
+        normalMap: nrm, normalScale: new THREE.Vector2(0.32, 0.32), clearcoat: 1, clearcoatRoughness: 0.05,
+        clearcoatNormalMap: nrm2, clearcoatNormalScale: new THREE.Vector2(0.5, 0.5), sheen: 0.4, sheenColor: new THREE.Color('#9fd0d8')
     });
+    mat.onBeforeCompile = (sh) => {
+        sh.fragmentShader = sh.fragmentShader.replace('#include <opaque_fragment>', `
+            float fres = pow(1.0 - clamp(dot(normalize(vViewPosition), vec3(0.0, 0.0, 1.0)) * -1.0 + 1.0, 0.0, 1.0), 3.0);
+            outgoingLight = mix(outgoingLight, vec3(0.62, 0.74, 0.78), clamp(1.0 - abs(normalize(vViewPosition).z), 0.0, 1.0) * 0.35);
+            #include <opaque_fragment>`);
+    };
     const mesh = new THREE.Mesh(new THREE.PlaneGeometry(HALF * 2, HALF * 2, 1, 1), mat);
     mesh.rotation.x = -Math.PI / 2;
     mesh.position.y = WATER_Y;
     mesh.renderOrder = 1;
-    mesh.userData.tick = (t) => { nrm.offset.set(t * 0.012, t * 0.007); };
+    mesh.userData.tick = (t) => { nrm.offset.set(t * 0.012, t * 0.007); nrm2.offset.set(-t * 0.006, t * 0.01); };
     return mesh;
 }
 

@@ -1337,3 +1337,13 @@ proto/battle/realm/i18n.js
 proto/battle/realm/models.js
 proto/battle/realm/sound.js
 proto/battle/realm/world.js
+proto/battle/lib/BufferGeometryUtils.js
+proto/battle/lib/GLTFLoader.js
+proto/battle/lib/SkeletonUtils.js
+proto/battle/models/CREDITS-soldiers.md
+proto/battle/models/CREDITS-worker.md
+proto/battle/models/ayyubid-review.glb
+proto/battle/models/crusader-review.glb
+proto/battle/models/worker-crowd-lod.glb
+proto/battle/realm/hero.js
+proto/battle/realm/life.js

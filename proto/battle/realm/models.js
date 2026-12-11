@@ -843,6 +843,32 @@ B.potter = (s) => workshop(s, (g, M) => {
     smokeSpot(g, -1.0, 1.6, 1.3);
 });
 
+// a fishing jetty: planks on posts running out over the water, nets drying on a frame
+B.dock = (s) => {
+    const M = mats();
+    const g = new THREE.Group();
+    g.add(block(3.6, 0.12, 3.6, M.wood, 0, 0.05, 0));
+    const pier = block(1.4, 0.12, 5.0, M.wood, 0, 0.1, -3.6); g.add(pier);
+    for (const z of [-1.6, -3.4, -5.4]) for (const x of [-0.6, 0.6]) g.add(cylinder(0.08, 0.08, 1.8, M.wood, x, -1.6, z, 6));
+    for (const x of [-1.4, 1.4]) g.add(block(0.08, 1.8, 0.08, M.wood, x, 0, 1.4));
+    g.add(block(2.9, 0.06, 0.06, M.wood, 0, 1.75, 1.4));
+    const net = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 1.4, 8, 4), new THREE.MeshStandardMaterial({ color: '#8a7a5a', roughness: 1, wireframe: true, side: THREE.DoubleSide }));
+    net.position.set(0, 1.05, 1.4); g.add(net);
+    for (let i = 0; i < 3; i++) { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.2, 0.35, 10), M.wood); b.position.set(-1.1 + i * 0.5, 0.3, -0.6); g.add(b); }
+    return g;
+};
+// a sheepfold: a low stone wall round a pen, a shelter and a trough
+B.sheepfold = (s) => {
+    const M = mats();
+    const g = new THREE.Group();
+    const wall = s === 'ay' ? M.sand : M.lime;
+    g.add(block(7.4, 0.06, 7.4, M.soil, 0, -0.02, 0));
+    for (const [x, z, w, d] of [[0, -3.6, 7.4, 0.3], [-3.6, 0, 0.3, 7.4], [3.6, 0, 0.3, 7.4], [-2.4, 3.6, 2.6, 0.3], [2.4, 3.6, 2.6, 0.3]]) g.add(block(w, 0.7, d, wall, x, 0, z));
+    const sh = house(s, 2.4, 2.2, 1.8, { thatch: true }); sh.position.set(-2.0, 0, -2.0); sh.scale.setScalar(0.8); g.add(sh);
+    g.add(block(1.6, 0.35, 0.4, M.wood, 2.0, 0, -2.8));
+    return g;
+};
+
 export const BUILDERS = B;
 export function makeBuilding(kind, style) {
     const g = (B[kind] || B.house)(style);

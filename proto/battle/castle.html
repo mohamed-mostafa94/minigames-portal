@@ -23,11 +23,11 @@
   #tabs button { flex: 1 0 auto; min-height: 32px; padding: 0 14px; border-radius: 10px 10px 4px 4px; background: rgba(38,30,19,.78); border: 1px solid var(--line); font-size: 13px; }
   #tabs button.on { background: var(--gold); color: var(--ink); font-weight: 700; border-color: #f3d79a; }
   #menu { display: flex; gap: 6px; overflow-x: auto; padding: 6px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); pointer-events: auto; scrollbar-width: thin; scrollbar-color: #d8b46a transparent; cursor: grab; }
-  #menu .item { flex: 0 0 auto; width: 84px; min-height: 70px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px;
+  #menu .item { flex: 0 0 auto; width: 74px; min-height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px;
     padding: 6px 4px; border-radius: 10px; background: #e9dcbc; color: var(--ink); border: 1px solid #b9a271; position: relative; }
   #menu .item i { font-style: normal; font-size: 21px; line-height: 1.1; }
   #menu .item span { font-size: 12.5px; font-weight: 700; }
-  #menu[data-tab=army] .item { width: 116px; } #menu .item small.ex { color: #7a4a14; opacity: 1; margin-top: 2px; }
+  #menu[data-tab=army] .item { width: 100px; } #menu .item small.ex { color: #7a4a14; opacity: 1; margin-top: 2px; }
   #menu .item small { font-size: 10px; opacity: .78; line-height: 1.2; text-align: center; }
   #menu .item em { position: absolute; top: 4px; left: 6px; font-style: normal; font-size: 11px; font-weight: 700; background: var(--ink); color: var(--gold); border-radius: 9px; padding: 0 6px; }
   #menu .item.poor { opacity: .5; }
@@ -146,11 +146,19 @@
   body.compact #mini { width: min(92px, 24vh); height: min(92px, 24vh); }
   body.compact #mapwrap { padding: 3px; } body.compact #mapwrap .row button { min-height: 22px; font-size: 10px; }
   body.compact #dock { bottom: max(4px, env(safe-area-inset-bottom)); left: 6px; right: 6px; gap: 3px; }
-  body.compact #tabs button { min-height: 24px; padding: 0 9px; font-size: 11px; border-radius: 8px 8px 3px 3px; }
-  body.compact #menu { padding: 4px; gap: 4px; border-radius: 9px; }
-  body.compact #menu .item { width: 62px; min-height: 48px; padding: 3px 2px; border-radius: 8px; }
-  body.compact #menu[data-tab=army] .item, body.compact #menu .item.up { width: 78px; }
-  body.compact #menu .item i { font-size: 15px; } body.compact #menu .item span { font-size: 10px; line-height: 1.2; } body.compact #menu .item small { font-size: 8.5px; } body.compact #menu .item small.ex { display: none; }
+  body.compact #tabs button { min-height: 21px; padding: 0 8px; font-size: 10.5px; border-radius: 8px 8px 3px 3px; }
+  body.compact #menu { padding: 3px; gap: 3px; border-radius: 8px; }
+  body.tiny #tabs button { min-height: 18px; padding: 0 6px; font-size: 9.5px; }
+  body.tiny #menu .item { width: 46px; min-height: 32px; } body.tiny #menu[data-tab=army] .item, body.tiny #menu .item.up { width: 56px; }
+  body.tiny #menu .item i { font-size: 12px; } body.tiny #menu .item span { font-size: 8.5px; } body.tiny #menu .item small { font-size: 7.5px; }
+  body.tiny #bar { font-size: 10px; } body.tiny #tools button { min-height: 26px; font-size: 10px; }
+  /* held upright: the bar wraps under the buttons, the dock stays narrow at the bottom */
+  body.portrait #bar { left: 6px; right: 6px; top: calc(max(6px, env(safe-area-inset-top)) + 40px); flex-wrap: wrap; justify-content: center; }
+  body.portrait #lcol { top: calc(max(6px, env(safe-area-inset-top)) + 118px); }
+  body.portrait #camctl { bottom: calc(max(8px, env(safe-area-inset-bottom)) + 150px); }
+  body.compact #menu .item { width: 54px; min-height: 40px; padding: 2px 2px; border-radius: 7px; gap: 0; }
+  body.compact #menu[data-tab=army] .item, body.compact #menu .item.up { width: 66px; }
+  body.compact #menu .item i { font-size: 13px; } body.compact #menu .item span { font-size: 9px; line-height: 1.15; } body.compact #menu .item small { font-size: 7.8px; } body.compact #menu .item small.ex { display: none; }
   body.compact #menu .item em { font-size: 9px; padding: 0 4px; top: 2px; left: 3px; }
   body.compact #place { top: calc(max(6px, env(safe-area-inset-top)) + 36px); width: min(230px, 34vw); padding: 5px 8px; }
   body.compact #place h4 { font-size: 12.5px; } body.compact #place p { font-size: 10.5px; margin: 1px 0; } body.compact #place .row button { min-height: 30px; padding: 0 10px; font-size: 12px; }
@@ -169,9 +177,18 @@
   #menu .item em { display: block; }
   #qb, #qbend { position: fixed; inset: 0; z-index: 26; display: none; place-items: center; background: rgba(18,13,6,.6); }
   #qb.on, #qbend.on { display: grid; } #qb .card, #qbend .card { max-height: 94vh; overflow: auto; } #qb h2, #qbend h2 { margin: 0 0 4px; color: var(--gold); }
+  .ldrs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin: 4px 0 8px; }
+  .ldr { position: relative; padding: 6px 4px 5px; padding-inline-start: 17px; border-radius: 9px; border: 1px solid var(--line); background: #3a2d1c; font-size: 12px; font-weight: 700; line-height: 1.25; text-align: start; }
+  .ldr i { position: absolute; top: 7px; inset-inline-start: 5px; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+  .ldr small { display: block; font-weight: 400; font-size: 10px; opacity: .7; } .ldr.on { border-color: var(--c); box-shadow: 0 0 0 2px var(--c) inset; }
+  #qb h4 { margin: 6px 0 2px; font-size: 13px; color: #e8d4a8; } #qbhud .out { opacity: .4; text-decoration: line-through; }
+  body.compact .ldr { font-size: 10.5px; padding: 4px 3px; padding-inline-start: 15px; } body.compact .ldr small { font-size: 9px; }
   .qbrow { display: flex; align-items: center; gap: 8px; padding: 4px 0; border-bottom: 1px solid rgba(141,118,80,.35); } .qbrow span { flex: 1; text-align: start; } .qbrow small { opacity: .7; }
   .qbrow button { width: 38px; height: 34px; border-radius: 9px; border: 1px solid var(--line); background: #4a3a24; font-size: 18px; } .qbrow b { min-width: 26px; }
-  body.qbmode #goal, body.qbmode #tabs button:not([data-c=army]):not(.fold), body.qbmode #gift, body.qbmode #bar { display: none; }
+  #qbhud { display: none; position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 30; gap: 10px; background: rgba(30,24,16,.82); color: #f3e7cc; padding: 6px 12px; border-radius: 12px; font: 700 14px system-ui; white-space: nowrap; }
+  #qbhud.on { display: flex; } #qbhud .sup { color: #ffd27a; } #qbhud .me { color: #9be38f; } #qbhud .foe { color: #ff9a8a; }
+  body.compact #qbhud { font-size: 12px; padding: 4px 8px; }
+  body.qbmode #alert, body.qbmode #goal, body.qbmode #tabs button:not([data-c=army]):not(.fold), body.qbmode #gift, body.qbmode #bar { display: none; }
   #stock-list .wide { grid-column: 1 / -1; margin: 0 0 6px; font-size: 12px; line-height: 1.6; color: #f3e2b4; }
   .go.alt { margin-top: 8px; background: #4a3a24; color: var(--paper); border-color: var(--line); }
   #bar { align-items: center; } #bar span { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.05; min-width: 30px; }
@@ -198,7 +215,8 @@
 <div id="cinebar"><b data-i18n="bView">طور المعركة</b> <span id="cine-n"></span></div>
 <div id="result"><div class="card" id="res-card"><div id="res-ic"></div><h2 id="res-h"></h2><p id="res-p"></p><ul id="res-lines"></ul><p id="res-taunt"></p><div id="res-ads"></div><button class="go" id="res-go" data-i18n="bGo">كمّل</button></div></div>
 <div id="adfake"><b></b></div>
-<div id="settings"><div class="card"><h2 data-i18n="settings">الإعدادات</h2><h4 data-i18n="language">اللغة</h4><div class="langs" id="langs"></div><h4 data-i18n="sound">الصوت</h4><div class="langs" id="set-sound"></div><h4 data-i18n="quality">جودة الرسوم</h4><div class="langs" id="set-q"></div><h4 data-i18n="uiSize">حجم الأزرار</h4><div class="langs" id="set-ui"></div><h4 data-i18n="smooth">السلاسة والبطارية</h4><div class="langs" id="set-fps"></div><button class="go" id="set-close" data-i18n="close">قفل</button></div></div>
+<div id="settings"><div class="card"><h2 data-i18n="settings">الإعدادات</h2><h4 data-i18n="language">اللغة</h4><div class="langs" id="langs"></div><h4 data-i18n="sound">الصوت</h4><div class="langs" id="set-sound"></div><h4 data-i18n="quality">جودة الرسوم</h4><div class="langs" id="set-q"></div><h4 data-i18n="uiSize">حجم الأزرار</h4><div class="langs" id="set-ui"></div><h4 data-i18n="orient">وضع الشاشة</h4><div class="langs" id="set-orient"></div><h4 data-i18n="smooth">السلاسة والبطارية</h4><div class="langs" id="set-fps"></div><button class="go" id="set-close" data-i18n="close">قفل</button></div></div>
+<div id="qbhud"></div>
 <div id="qb"><div class="card"><h2 data-i18n="qbArmy">كوّن جيشك</h2><p id="qb-left"></p><div id="qb-list"></div><button class="go" id="qb-go" data-i18n="qbBegin">ابدأ المعركة</button></div></div>
 <div id="qbend"><div class="card"><h2 id="qbend-h"></h2><p id="qbend-p"></p><div class="prow"><button id="qbend-again" data-i18n="qbAgain">معركة تانية</button><button id="qbend-menu" data-i18n="qbMenu">القايمة</button></div></div></div>
 <div id="camctl"><button data-cam="in">＋</button><button data-cam="out">－</button><button data-cam="left">⟲</button><button data-cam="right">⟳</button><button data-cam="reset">🎯</button></div>
@@ -227,6 +245,6 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b12"></script>
+<script type="module" src="./realm/game.js?v=b25"></script>
 </body>
 </html>

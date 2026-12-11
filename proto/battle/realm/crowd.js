@@ -3,7 +3,7 @@
 // of each kind of figure is one instanced mesh, so a hundred and fifty men cost a few dozen draw
 // calls instead of thousands. The legs and arms swing on their own joints every frame.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b12';
+import { mergeGeos } from './world.js?v=b25';
 
 // ---------------------------------------------------------------- geometry kit
 function colored(geo, hex) {
@@ -381,6 +381,7 @@ export function createCrowd(scene) {
             } else if (f.pose === 'guard') { aR = -0.35 + Math.sin(clockT * 1.3 + f.idle) * 0.03; aL = -0.7; zL = 0.15; eR = -0.35; eL = -0.55; }
             if (f.carry) { aR = -2.75; zR = -0.25; eR = -0.35; }
             if (k.mounted) { aR = f.pose === 'strike' ? -1.3 - Math.max(0, Math.sin(f.workT * 9)) * 0.4 : -0.9; eR = -0.6; zR = -0.05; aL = -0.7; eL = -0.8; }
+            const pz = f.pz || (f.pz = {}); pz.sw = sw + legLean; pz.kL = kneeL; pz.kR = kneeR; pz.aL = aL; pz.aR = aR; pz.eL = eL; pz.eR = eR; pz.look = look; pz.nod = nod; pz.bob = bob;
             limb(f, k.armL, k.foreL, -SHO_X, SHO_Y, aL, zL, ELBOW, eL);
             limb(f, k.armR, k.foreR, SHO_X, SHO_Y, aR, zR, ELBOW, eR);
             if (f.carry && loads[f.carry]) {
@@ -396,12 +397,15 @@ export function createCrowd(scene) {
                 blobs.setMatrixAt(nb++, part);
             }
         }
+        hideLod();
         blobs.count = nb;
         blobs.instanceMatrix.needsUpdate = true;
         for (const k of Object.values(kinds)) for (const p of k.parts) k[p].instanceMatrix.needsUpdate = true;
         for (const im of Object.values(loads)) im.instanceMatrix.needsUpdate = true;
     }
-    return { add, remove, swap, update, figures };
+    // men drawn as full models near the camera are left out of the crowd
+    function hideLod() { for (const f of figures) if (f.lod && f.visible) hide(f); }
+    return { add, remove, swap, update, figures, hideLod };
 }
 
 // ---------------------------------------------------------------- deer
