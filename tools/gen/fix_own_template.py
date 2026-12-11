@@ -17,6 +17,20 @@ import re
 
 ROOT = "/downloads/mp"
 
+STYLE_OWNDESK = (
+    '<style data-fx="owndesk">'
+    '@media (min-width:1024px){'
+    # this page was capped at 1060px and its frame came out phone-sized on a desktop
+    'body:has(.side) .wrap{max-width:1280px}'
+    'body:has(.side) .layout{grid-template-columns:minmax(0,7fr) minmax(320px,4fr)!important;'
+    'gap:22px!important;align-items:start!important}'
+    'body:has(.side) .stage-frame{height:min(74vh,720px)!important;width:auto!important;'
+    'max-width:100%!important;aspect-ratio:var(--gar,4/3)!important;margin-inline:auto!important}'
+    'body:has(.side) .stage-frame iframe{width:100%!important;height:100%!important}'
+    '}'
+    '</style>'
+)
+
 STYLE_ICONS = (
     '<style data-fx="icons">'
     # these paths are drawn, not filled: without this every icon is a black shape
@@ -42,6 +56,11 @@ def main():
             # the page already states its facts in cards; the table is the duplicate
             s, n = TABLE.subn("", s, count=1)
             removed += n
+        if 'class="side"' in s and "</head>" in s:
+            if 'data-fx="owndesk"' in s:
+                s = re.sub(r'<style data-fx="owndesk">.*?</style>', STYLE_OWNDESK, s, count=1, flags=re.S)
+            else:
+                s = s.replace("</head>", STYLE_OWNDESK + "</head>", 1)
         if "</head>" in s and 'data-fx="icons"' in s:
             s = re.sub(r'<style data-fx="icons">.*?</style>', STYLE_ICONS, s, count=1, flags=re.S)
         elif "</head>" in s and 'class="info-card"' in s:
