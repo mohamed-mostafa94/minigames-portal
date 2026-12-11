@@ -69,11 +69,14 @@ SLOTS = [
 ]
 
 # The three regions of prose. Each is one field because it is written per game, not shared.
-REGIONS = [
-    ("COPY", r'<h2 class="sec">.*?(?=<h2 class="sec">How to play</h2>)'),
-    ("HOWTO", r'<h2 class="sec">How to play</h2>.*?(?=<h2 class="sec">Frequently asked)'),
-    ("FAQ", r'<h2 class="sec">Frequently asked questions</h2>.*?(?=<footer class="foot">)'),
-]
+REGIONS = []
+
+# The prose: everything from the first heading or article block down to the footer. One field,
+# because the tree writes it three ways (h2.sec sections, one compact .article block, and a
+# mixture) and a field per shape would leave a page's prose sitting in a skeleton that the
+# canonical shell then throws away.
+PROSE_START = re.compile(r'<h1[^>]*>|<h2 class="sec"|<div class="article"')
+PROSE_END = '<footer class="foot">'
 
 
 def split(page):
@@ -86,6 +89,15 @@ def split(page):
             continue
         row[name] = m.group(0)
         tpl = tpl[:m.start()] + "@@%s@@" % name + tpl[m.end():]
+    end = tpl.find(PROSE_END)
+    if end > 0:
+        start = None
+        for m in PROSE_START.finditer(tpl[:end]):
+            start = m.start()
+            break
+        if start is not None:
+            row["PROSE"] = tpl[start:end]
+            tpl = tpl[:start] + "@@PROSE@@" + tpl[end:]
     return tpl, row
 
 
@@ -94,6 +106,41 @@ def render(tpl, row):
     for k, v in row.items():
         out = out.replace("@@%s@@" % k, v)
     return out
+
+
+# Fields that describe the page's own content, which must survive any unification byte for
+# byte. Everything not listed here is shell and may be taken from the canonical template.
+CONTENT = (
+    "TITLE", "DESC", "CANONICAL", "HREFLANG", "OG_TITLE", "OG_DESC", "OG_URL", "OG_IMAGE",
+    "OG_IMAGE_ALT", "TW_TITLE", "TW_DESC", "TW_IMAGE", "TW_IMAGE_ALT", "CHIP", "STAGE_TITLE",
+    "FRAME", "POSTER", "CUE", "CTRL", "H1", "LEDE", "JSONLD", "PROSE",
+    "ASPECT", "ASPECT2", "ASPECT3", "ASPECT4", "ASPECT_WIDE", "PLATFORM",
+)
+
+
+TAG = re.compile(r"<[^>]+>")
+WS = re.compile(r"\s+")
+
+
+def visible(s):
+    return WS.sub(" ", TAG.sub(" ", s)).strip()
+
+
+def unify(canonical_tpl, page):
+    """Rebuild a page on the canonical shell, keeping its own content fields verbatim.
+
+    Returns (out, keep, lost). `lost` is the number of words of the page's own visible text
+    that the rebuilt page does not have. A page with lost text is a page whose prose lives
+    somewhere this model does not name yet: rebuilding it on the canonical shell would throw
+    that prose away, so the caller must refuse it rather than ship it.
+    """
+    _tpl, row = split(page)
+    keep = {k: v for k, v in row.items() if k in CONTENT}
+    out = render(canonical_tpl, keep)
+    before = visible(page).split()
+    after = set(visible(out).split())
+    lost = sum(1 for w in before if w not in after)
+    return out, keep, row, lost
 
 
 def main(argv):
@@ -124,6 +171,18 @@ def main(argv):
                 d = next((i for i in range(min(len(tpl), len(first))) if tpl[i] != first[i]), None)
                 print("  differs:", p, "at byte", d)
         print("share one skeleton: %d / %d" % (ok, len(args)))
+        return 0
+    if mode == "--unify":
+        canon = open(args[0], encoding="utf-8").read()
+        ctpl, _ = split(canon)
+        for p in args[1:]:
+            page = open(p, encoding="utf-8").read()
+            out, keep, row, lost = unify(ctpl, page)
+            have = [k for k in CONTENT if k in row]
+            same = all(row.get(k) == keep.get(k) for k in have)
+            print("%-44s %7d -> %7d  fields %d  fields kept: %-5s  words lost: %d  %s"
+                  % (p, len(page), len(out), len(have), same, lost,
+                     "SAFE" if lost == 0 and same else "REFUSED"))
         return 0
     print(__doc__)
     return 2
