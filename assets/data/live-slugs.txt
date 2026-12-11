@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated 2026-12-10T15:04:52Z UTC | 457 games | page URL: https://boxgames.online/game/<slug>/
+# generated 2026-12-11T11:11:42Z UTC | 464 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -32,6 +32,7 @@ battle-space-legacy
 beach-bowling-3d
 big-donuts-mania
 block-breaker
+block-puzzle-2026
 blockminer-run
 blocks
 blocks-arcade
@@ -103,6 +104,7 @@ curve-free-kick
 cut-the-rope
 cut-the-rope-experiments
 cut-the-rope-magic
+cycle-extreme
 daruma-matching
 dash-heroes-labyrinth
 dd-blocky
@@ -146,6 +148,7 @@ fire-and-water-stickman
 fireball-vs-ice-cream
 fireboy-and-watergirl-online
 fish-evolution1
+fish-rain
 fit-cats
 flappy-blob
 flight-in-rain
@@ -193,6 +196,7 @@ guilty-sniper
 happy-color-sort-puzzle
 happy-fruit-game
 head-ball-hyper-casual-game
+head-the-ball
 helix-blitz
 hero-vs-traps
 hexa-stack-sort
@@ -267,6 +271,7 @@ neon-blitz
 nest-quest
 network-puzzle
 ninja-vs-pirate
+nitrovenant-2
 noob-baby-vs-pro-baby
 noob-vs-bacon-jumping
 number-sum
@@ -279,6 +284,7 @@ one-odd-out
 othello-reversi
 pack-the-van
 paco-paco
+parking-solution
 parkourcraft
 parmesan-partisan
 penalty-shooters
@@ -386,6 +392,7 @@ strykon
 subway-sprint-3d
 sudoku
 sudoku-online
+super-bike-racing
 super-candy-jewels
 super-chains
 super-oscar
