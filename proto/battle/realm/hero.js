@@ -63,15 +63,19 @@ export function createHeroes(scene, opts = {}) {
         // for each bone we move: its rest rotation, and its parent's rest rotation in model space
         const rig = {};
         for (const n of ['LeftArm', 'RightArm', 'LeftForeArm', 'RightForeArm', 'LeftUpLeg', 'RightUpLeg', 'LeftLeg', 'RightLeg', 'Head', 'Spine1']) {
-            const b = bones[B(':' + n)]; if (!b) continue;
+            const b = bones['mixamorig' + n] || bones['mixamorig:' + n]; if (!b) continue;
             const P = new THREE.Quaternion(); b.parent.getWorldQuaternion(P);
             rig[n] = { b, rest: b.quaternion.clone(), P, Pi: P.clone().invert() };
         }
-        return { root, rig, f: null, holdName: '', hold: null, hand: bones[B(':RightHand')] };
+        const hand = bones.mixamorigRightHand || bones['mixamorig:RightHand'];
+        // the armature may be scaled (Mixamo exports often are), so a held thing is sized back to metres
+        const ws = new THREE.Vector3(); if (hand) hand.getWorldScale(ws);
+        return { root, rig, f: null, holdName: '', hold: null, hand, handInv: hand && ws.x ? 1 / ws.x : 1 };
     }
     // turn a bone by a rotation given in model space, about its own joint
     function turn(r, R) { if (r) r.b.quaternion.copy(r.Pi).multiply(R).multiply(r.P).multiply(r.rest); }
-    const DOWN = 1.45;
+    // the models stand in an A-pose, arms some 40° out from the body: this brings them down to the sides
+    const DOWN = 0.62;
     function pose(h, f) {
         const p = f.pz; if (!p) return;
         const rg = h.rig;
@@ -120,7 +124,7 @@ export function createHeroes(scene, opts = {}) {
                 if (h.holdName !== f.name) {
                     if (h.hold) h.hand.remove(h.hold);
                     h.hold = h.hand ? held(f.name) : null; h.holdName = f.name;
-                    if (h.hold) h.hand.add(h.hold);
+                    if (h.hold) { h.hold.scale.setScalar(h.handInv); h.hand.add(h.hold); }
                 }
                 pose(h, f);
             }

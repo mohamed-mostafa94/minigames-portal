@@ -209,6 +209,17 @@
   #intro-title p { margin: 4px 0 0; color: #f3e7cc; font-size: clamp(13px, 2.6vw, 19px); letter-spacing: 1px; text-shadow: 0 2px 10px #000; }
   #intro-skip { position: absolute; bottom: calc(11vh + 10px); inset-inline-end: 14px; pointer-events: auto; border-radius: 16px; border: 1px solid rgba(232,212,168,.4); background: rgba(20,14,6,.55); color: #e8d4a8; padding: 6px 14px; font-size: 13px; }
   body.intro #dock, body.intro #bar, body.intro #tools, body.intro #lcol, body.intro #camctl, body.intro #toast { display: none !important; }
+  #selbar { position: fixed; left: 8px; right: 8px; bottom: calc(max(8px, env(safe-area-inset-bottom)) + 140px); z-index: 6; display: none; gap: 5px; flex-wrap: wrap; justify-content: center; align-items: center; pointer-events: none; }
+  #selbar.on { display: flex; } #selbar button { pointer-events: auto; border-radius: 16px; border: 1px solid var(--line); background: rgba(38,30,19,.88); color: var(--paper); padding: 4px 10px; font-size: 12.5px; }
+  #selbar button.on { background: #7dbf6a; color: #14210e; border-color: #c4e6a6; } #selbar button b { margin-inline-start: 3px; } #selbar button.x { background: #6a2a1e; }
+  #selbar small { flex-basis: 100%; text-align: center; color: #f3e7cc; font-size: 11px; text-shadow: 0 1px 3px #000; }
+  body.compact #selbar { bottom: calc(max(4px, env(safe-area-inset-bottom)) + 96px); } body.compact #selbar button { padding: 2px 7px; font-size: 11px; }
+  body.selon #toast { bottom: calc(max(8px, env(safe-area-inset-bottom)) + 215px) !important; } body.compact.selon #toast { bottom: calc(max(4px, env(safe-area-inset-bottom)) + 165px) !important; }
+  #selbox { position: fixed; z-index: 7; display: none; border: 2px solid #7dff8a; background: rgba(125,255,138,.12); pointer-events: none; border-radius: 4px; }
+  #menu[data-tab=army] .item, #menu[data-tab=siege] .item { display: grid; grid-template-columns: auto 1fr; column-gap: 5px; align-items: center; justify-items: start; text-align: start; align-content: center; }
+  #menu[data-tab=army] .item i, #menu[data-tab=siege] .item i { grid-row: 1 / span 4; font-size: 22px; } #menu[data-tab=army] .item span, #menu[data-tab=army] .item small, #menu[data-tab=siege] .item span, #menu[data-tab=siege] .item small { grid-column: 2; text-align: start; }
+  #menu .item em.can { background: #3e7a2a; color: #fff; } #menu .item em.can.zero { background: #7a6a55; color: #e8dcc4; }
+  body.compact #menu[data-tab=army] .item i, body.compact #menu[data-tab=siege] .item i { font-size: 16px; }
   .qbrow { display: flex; align-items: center; gap: 8px; padding: 4px 0; border-bottom: 1px solid rgba(141,118,80,.35); } .qbrow span { flex: 1; text-align: start; } .qbrow small { opacity: .7; }
   .qbrow button { width: 38px; height: 34px; border-radius: 9px; border: 1px solid var(--line); background: #4a3a24; font-size: 18px; } .qbrow b { min-width: 26px; }
   #qbhud { display: none; position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 30; gap: 10px; background: rgba(30,24,16,.82); color: #f3e7cc; padding: 6px 12px; border-radius: 12px; font: 700 14px system-ui; white-space: nowrap; }
@@ -258,6 +269,7 @@
 <div id="intro-title"><h1 data-i18n="title">صلاح الدين</h1><p data-i18n="inSub">ابنِ قلعتك · جهّز جيشك · احمِ أرضك</p></div>
 <button id="intro-skip" data-i18n="skip">تخطي ⏭</button></div>
 <div id="qbhud"></div>
+<div id="selbar"></div><div id="selbox"></div>
 <div id="medals"><div class="card"><h2 data-i18n="mdTitle">المهام والنياشين</h2><h4 data-i18n="mdDaily">مهام النهارده</h4><div id="md-daily"></div><h4 data-i18n="mdMedals">النياشين</h4><div id="md-medals"></div><button class="go" id="md-close" data-i18n="close">قفل</button></div></div>
 <div id="qb"><div class="card"><h2 data-i18n="qbArmy">كوّن جيشك</h2><p id="qb-left"></p><div id="qb-list"></div><button class="go" id="qb-go" data-i18n="qbBegin">ابدأ المعركة</button><button class="go alt" id="qb-back" data-i18n="back">↩ رجوع</button></div></div>
 <div id="qbend"><div class="card"><h2 id="qbend-h"></h2><p id="qbend-p"></p><div class="prow"><button id="qbend-again" data-i18n="qbAgain">معركة تانية</button><button id="qbend-menu" data-i18n="qbMenu">القايمة</button></div></div></div>
@@ -297,6 +309,6 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b29"></script>
+<script type="module" src="./realm/game.js?v=b31"></script>
 </body>
 </html>

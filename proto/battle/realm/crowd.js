@@ -3,7 +3,7 @@
 // of each kind of figure is one instanced mesh, so a hundred and fifty men cost a few dozen draw
 // calls instead of thousands. The legs and arms swing on their own joints every frame.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b29';
+import { mergeGeos } from './world.js?v=b31';
 
 // ---------------------------------------------------------------- geometry kit
 function colored(geo, hex) {
@@ -200,6 +200,15 @@ export const ARCH = {
     'cr-naft': { coat: '#5a4a3a', helm: 'nasal', beard: '#5a3a22', right: 'pot', skirt: '#4a3a2a' },
     'cr-lord': { coat: MAIL, sleeve: MAIL, helm: 'crown', beard: '#8a5a2a', right: 'sword', left: 'shield-kite', shield: RED, surcoat: RED, cross: '#e8c54a', cloak: BLUE, hose: MAIL }
 };
+// veterans: as the troop line and the armour are upgraded, the men are better equipped.
+// '+' (level 3): mail coat and a helmet; '++' (level 5): a cloak, a gilded shield and the full helm
+for (const [name, o] of Object.entries(ARCH)) {
+    if (!/^(ay|cr)-/.test(name) || /lord/.test(name)) continue;
+    const ay = name.startsWith('ay');
+    ARCH[name + '+'] = { ...o, coat: MAIL, sleeve: MAIL, helm: o.helm && o.helm !== 'nasal' ? o.helm : ay ? 'cone' : 'nasal', hose: ay ? o.hose : MAIL };
+    ARCH[name + '++'] = { ...ARCH[name + '+'], helm: ay ? 'cone' : 'great', cloak: ay ? '#2f5a3a' : BLUE, shield: o.shield ? '#c9a043' : o.shield,
+        surcoat: ay ? o.surcoat : (o.surcoat || WHITE), cross: ay ? o.cross : (o.cross || RED), skirt: ay ? (o.skirt || '#2f5a3a') : o.skirt, pennant: o.pennant ? '#c9a043' : o.pennant };
+}
 
 // what a man carries home on his shoulder
 const LOADS = {
@@ -230,7 +239,7 @@ export function createCrowd(scene) {
     function kind(name) {
         if (kinds[name]) return kinds[name];
         const o = ARCH[name];
-        const m = /sword|lord/.test(name) ? metalMat : mat;
+        const m = /sword|lord|\+/.test(name) ? metalMat : mat;
         const mk = (geo) => {
             const im = new THREE.InstancedMesh(geo, m, CAP);
             im.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(CAP * 3).fill(1), 3);
