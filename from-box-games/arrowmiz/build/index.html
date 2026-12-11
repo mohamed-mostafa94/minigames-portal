@@ -974,13 +974,19 @@ window.I18N={
       ctx.fillStyle = 'rgba(0,0,0,0.18)'; ctx.fill();
     });
 
-    if (G.cursor && !G.won) {
-      roundRect(G.cursor.c + 0.02, G.cursor.r + 0.02, 0.96, 0.96, 0.3);
+    if (G.hinted >= 0 && !G.won && G.board.alive[G.hinted]) {
+      var suggested = headCellOf(G.hinted);
+      roundRect(suggested.c + 0.02, suggested.r + 0.02, 0.96, 0.96, 0.3);
       ctx.strokeStyle = 'rgba(66,27,134,0.85)';
       ctx.lineWidth = 0.09;
       ctx.setLineDash([0.2, 0.14]);
       ctx.stroke();
       ctx.setLineDash([]);
+    }
+    if (G.cursor && G.keyboardFocus && !G.won) {
+      var x = G.cursor.c + 0.82, y = G.cursor.r + 0.17;
+      ctx.beginPath(); ctx.arc(x, y, 0.12, 0, 2 * Math.PI);
+      ctx.fillStyle = '#21163D'; ctx.fill(); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 0.045; ctx.stroke();
     }
 
     ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -1119,7 +1125,10 @@ window.I18N={
     else if (k === 'ArrowDown' || k === 's' || k === 'S') kbdMove(1, 0);
     else if (k === 'Enter' || k === ' ') kbdFire();
     else handled = false;
-    if (handled) { e.preventDefault(); kbdHint(); }
+    if (handled) {
+      if (G && !modalOpen && !paused && !G.won && !G.failed) { G.keyboardFocus = true; requestFrame(); }
+      e.preventDefault(); kbdHint();
+    }
   });
 
   function tickGame() {
@@ -1367,8 +1376,7 @@ window.I18N={
       if (!moved && dragStart) {
         var c = toCell(e.clientX, e.clientY);
         tapAt(c[0], c[1]);
-        /* a tap moves the keyboard cursor too, so taps and keys can be mixed */
-        if (G) G.cursor = nearestAliveCell({ r: Math.floor(c[1]), c: Math.floor(c[0]) });
+        if (G) { G.keyboardFocus = false; G.cursor = nearestAliveCell({ r: Math.floor(c[1]), c: Math.floor(c[0]) }); requestFrame(); }
       }
       dragStart = null; pinch = null;
     }
