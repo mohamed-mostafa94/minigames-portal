@@ -76,7 +76,7 @@ STYLE_DESK = (
     'body:has(.b2-gcard) .b2-gcard.b2-gcard-narrow .stage{'
     'width:calc(min(80vh,880px) * var(--gar,4/3) + 2px)!important;'
     'max-width:100%!important;margin-inline:auto!important}'
-    '.poster-bg:not(.poster-bg-blur){object-fit:contain!important;object-position:center!important;'
+    '.poster-bg:not(.poster-bg-blur){object-fit:cover!important;object-position:center!important;'
     'filter:none!important;-webkit-filter:none!important;transform:none!important}'
     '.poster-bg-blur{object-fit:cover!important;'
     'filter:blur(24px) saturate(1.15) brightness(.55)!important;'
@@ -104,7 +104,7 @@ STYLE_POSTER = (
     # The poster art is sharp, and it fills its frame: no blur, and no black bands from
     # letterboxing. The frame is a little narrower than the 3:4 art, so cover trims a
     # sliver off the sides instead of banding the top and bottom.
-    '.poster-bg:not(.poster-bg-blur){object-fit:contain!important;object-position:center!important;'
+    '.poster-bg:not(.poster-bg-blur){object-fit:cover!important;object-position:center!important;'
     'filter:none!important;-webkit-filter:none!important;transform:none!important}'
     # the band behind the poster is the same art, enlarged and blurred, so the frame is never black
     # the band behind the poster is the same art enlarged and blurred, so the frame is never
