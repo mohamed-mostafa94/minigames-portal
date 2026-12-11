@@ -8739,6 +8739,24 @@
     "ar": "Tiny Ball 2",
     "fr": "Tiny Ball 2"
    }
+  },
+  {
+   "slug": "pastel-swipe-trails",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Pastel Swipe Trails: one pastel house, two walls of white tiles, and a flick that has to be fast",
+    "ar": "Pastel Swipe Trails: بيت باستيل وحيطة بلاطات أبيض وفليكة لازم تكون سريعة",
+    "fr": "Pastel Swipe Trails : une maison pastel, deux murs de carreaux blancs, et un geste qui doit être rapide"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Pastel Swipe Trails",
+    "ar": "Pastel Swipe Trails",
+    "fr": "Pastel Swipe Trails"
+   }
   }
  ]
 }

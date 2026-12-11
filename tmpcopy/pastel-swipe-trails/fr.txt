@@ -1,0 +1,43 @@
+==TITLE
+Pastel Swipe Trails - Jouez à Pastel Swipe Trails gratuitement en ligne
+==DESC
+Balayez vite pour faire marcher un petit peintre autour d'une maison pastel et colorer chaque carreau du mur. Un geste rapide le déplace et peint ; un glissement lent ne fait rien du tout.
+==LEDE
+Une maison pastel, un mur de carreaux blancs, et un peintre au rouleau qui n'avance que si vous lancez le geste.
+==ALT
+Pastel Swipe Trails
+==ARTICLE
+<h2 class="sec">Ce qu'est Pastel Swipe Trails</h2>
+<p>Un jeu de peinture avec un seul petit personnage, un rouleau, et une maison couverte de carreaux blancs. Le travail consiste à colorer le mur. Il n'y a pas de chronomètre à l'écran, pas de score à poursuivre et rien à combattre. Vous déplacez le peintre sur les carreaux, et les carreaux prennent la couleur sur son passage.</p>
+<p>L'écran de titre annonce le jeu sous le nom de Pastel Painter et demande de toucher pour jouer. Une fois dedans, une pastille affiche LEVEL 1 en haut et FACE 1/2 près du bas du mur, ce qui indique que le niveau est une maison avec plusieurs côtés à peindre et que vous êtes sur le premier.</p>
+<h2 class="sec">Comment le balayage fonctionne vraiment</h2>
+<p>C'est la partie à lire avant de commencer, parce que le jeu ne l'explique pas et que la première minute peut sembler cassée. <strong>Balayez vite.</strong> Un geste rapide fait marcher et peindre le peintre. Un glissement lent et appliqué, du genre qu'on utilise pour poser une pièce d'échecs, ne fait rien : le peintre ne bouge pas et aucun carreau ne change de couleur.</p>
+<p>Nous avons testé les deux exprès. Un glissement lent depuis les pieds du peintre vers le bas du mur, sur plus d'une demi-seconde, n'a rien déplacé. La même distance parcourue d'un geste rapide, le pointeur lancé plutôt que poussé, l'a fait traverser plusieurs carreaux et a laissé une traînée peinte derrière lui. La commande est donc un lancer, pas un glissement. Pensez à lancer une bille plutôt qu'à faire glisser une feuille de papier.</p>
+<p>Une fois ce point acquis, le jeu s'ouvre. Vous lancez le geste dans une direction, le peintre marche dessus, et chaque carreau traversé prend sa couleur. On peut enchaîner les gestes : un pour traverser, un pour tourner le coin, un pour revenir. La traînée se construit derrière lui.</p>
+<h2 class="sec">Le mur, les carreaux et le peintre</h2>
+<p>Le mur est une grille de carreaux carrés, tous blancs au début d'une face. Le peintre est un petit personnage en blocs avec de grands yeux et un rouleau à la main. Les carreaux peints paraissent brillants et légèrement en relief, ce qui permet de lire sa progression d'un coup d'œil, sans compteur.</p>
+<p>Terminer une face revient à couvrir toute la grille. Nous avons constaté qu'un geste droit le long d'une rangée peint la rangée, et que les carreaux les plus récalcitrants sont ceux du milieu, où il faut lancer le geste en travers plutôt que vers le haut. Quand nous avons laissé deux carreaux au centre du mur, le jeu ne tenait aucun compte du nombre de gestes envoyés depuis le bas : il fallait amener le peintre à côté d'eux et le lancer en travers.</p>
+<h2 class="sec">Deux faces sur une même maison</h2>
+<p>Le compteur de faces est le signe le plus clair que le jeu a une structure. Nous avons peint le premier côté de la maison et le compteur est passé de FACE 1/2 à FACE 2/2, la caméra a tourné autour de l'angle de la maison, et un nouveau mur de carreaux blancs est apparu avec une barre de progression en dessous. C'est toute la boucle : une face, puis la suivante, puis le niveau suivant.</p>
+<p>La rotation de la caméra est la récompense, et c'est une bonne récompense. La maison cesse d'être un casse-tête plat et devient un objet autour duquel on tourne, et les couleurs pastel restent douces et lumineuses sur chaque face.</p>
+<h2 class="sec">Rester dans la maison</h2>
+<p>Le seul point de vigilance est le bord inférieur. Si vous lancez le geste vers le bas, le peintre marche devant la maison et sort du cadre, et vos gestes semblent alors ne plus rien faire parce qu'il n'y a plus rien à peindre à l'écran. On croirait le jeu figé. Il ne l'est pas : relancez vers le haut et il revient dans le cadre et reprend la peinture.</p>
+<p>Nous y avons perdu quelques minutes avant de comprendre, et il vaut mieux le savoir à l'avance. Gardez vos gestes vers le mur, pas vers le sol devant la maison. Si l'écran devient silencieux, lancez vers le haut.</p>
+<h2 class="sec">Ce que montre l'écran</h2>
+<p>En haut, une pastille affiche LEVEL 1, et une roue dentée dans le coin ouvre les réglages. En bas du mur, il y a le compteur de faces et une fine barre de progression qui se remplit à mesure que la face se peint. C'est toute l'interface, et cela convient à un jeu aussi calme : rien ne réclame votre attention.</p>
+<p>Pas de chronomètre qui décompte, pas de vies et aucun état d'échec que nous ayons trouvé. Si vous peignez un carreau sans le vouloir, rien ne vous punit, parce que l'objectif est la couverture et non un dessin.</p>
+<h2 class="sec">Téléphone ou ordinateur</h2>
+<p>Le jeu tourne dans le navigateur sur les deux, et il est prévu pour un écran en paysage. Sur téléphone, tenez-le sur le côté et la maison remplit l'écran ; le geste fonctionne au doigt comme à la souris. Nous l'avons confirmé sur une fenêtre au format téléphone en paysage avec de vrais événements tactiles : le peintre a bougé, les carreaux ont pris la couleur et le compteur est passé à la deuxième face.</p>
+<p>Sur ordinateur, c'est un geste à la souris. Un pavé tactile fait l'affaire, même si un geste rapide y demande un peu plus d'effort qu'avec une souris, et le jeu est indulgent sur le point de départ du geste : on peut commencer n'importe où sur l'écran.</p>
+<h2 class="sec">Ce que l'éditeur ne dit pas</h2>
+<p>La fiche décrit le jeu comme un puzzle et donne la taille et le genre, rien de plus. Elle ne donne pas le nombre de niveaux, ni le nombre de faces par maison, ni le nombre de couleurs à débloquer. Elle ne décrit ni score, ni étoiles, ni écran de sélection des niveaux, ni quoi que ce soit à collectionner. Nous n'allons pas inventer ces chiffres. Ce que nous pouvons dire, c'est ce que nous avons vu : LEVEL 1, une maison à deux faces, un compteur qui avance quand la première est finie, et un second mur qui attend.</p>
+<h2 class="sec">Combien ça coûte</h2>
+<p>Gratuit dans le navigateur, sans téléchargement et sans compte. La page charge le jeu depuis GameMonetize, et le jeu contient sa propre publicité avant de démarrer.</p>
+<h2 class="sec">Pour qui</h2>
+<p>Pour qui veut dix minutes tranquilles et un jeu à l'aspect doux qui ne demande qu'une compétence : un geste rapide et assuré. Cela convient à un enfant devant un clavier ou à un pouce sur un téléphone dans une salle d'attente. Cela convient mal si vous cherchez de la vitesse, du danger ou un score à battre, car l'éditeur ne décrit rien de tout cela et nous ne l'avons pas trouvé.</p>
+==FAQ
+<details><summary>Comment jouer à Pastel Swipe Trails ?</summary><p>Balayez rapidement sur l'écran. Le peintre marche dans la direction du geste et peint chaque carreau traversé. Les glissements lents ne s'enregistrent pas : lancez le pointeur au lieu de le pousser.</p></details>
+<details><summary>Pourquoi rien ne se passe quand je glisse ?</summary><p>Vous glissez sans doute trop lentement. La commande demande un geste rapide. Si le peintre est sorti sous la maison et que l'écran semble figé, lancez vers le haut et il revient.</p></details>
+<details><summary>Combien de faces a une maison ?</summary><p>Au premier niveau, le compteur indique FACE 1/2 : la maison a donc deux côtés à peindre. L'éditeur ne précise pas le nombre de niveaux ni le nombre de faces des maisons suivantes.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui, en paysage. Le geste fonctionne au doigt, et le test tactile a déplacé le peintre et peint des carreaux sur un écran au format téléphone.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui. Le jeu tourne dans le navigateur sans téléchargement ni compte, et il contient sa propre publicité.</p></details>

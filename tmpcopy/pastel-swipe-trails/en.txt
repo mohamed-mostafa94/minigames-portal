@@ -1,0 +1,43 @@
+==TITLE
+Pastel Swipe Trails - Play Pastel Swipe Trails Free Online
+==DESC
+Flick to walk a small painter around a pastel house and colour every tile on the wall. Fast swipes move him and paint; slow drags do nothing at all.
+==LEDE
+A pastel house, a wall of white tiles, and a painter with a roller who only moves when you flick.
+==ALT
+Pastel Swipe Trails
+==ARTICLE
+<h2 class="sec">What Pastel Swipe Trails is</h2>
+<p>A painting game with one small character, one roller, and a house covered in plain white tiles. The job is to colour the wall. There is no clock on screen, no score to chase and nothing to fight. You move the painter across the tiles and the tiles take the colour as he passes.</p>
+<p>The title screen calls the game Pastel Painter and asks you to tap to play. Once you are in, the screen reads LEVEL 1 in a pill at the top and FACE 1/2 near the bottom of the wall, which tells you the level is a house with more than one side to paint and that you are on the first of them.</p>
+<h2 class="sec">How the swipe actually works</h2>
+<p>This is the part worth reading before you start, because the game does not explain it and the first minute can feel broken. <strong>Swipe fast.</strong> A quick flick across the screen sends the painter walking and painting. A slow, careful drag, the kind you would use to place a chess piece, does nothing at all: the painter does not budge and no tile changes colour.</p>
+<p>We tested both on purpose. A slow drag from the painter's feet down the wall for more than half a second moved nothing. The same distance covered in a fast flick, with the pointer thrown rather than pushed, moved him across several tiles and left a painted trail behind him. So the control is a throw, not a drag. Think of flicking a marble rather than sliding a piece of paper.</p>
+<p>Once that clicks, the game opens up. You flick in a direction, the painter walks that way over the tiles, and every tile he crosses turns to his colour. You can chain flicks: one to move across, one to turn a corner, one to come back. The trail builds up behind him.</p>
+<h2 class="sec">The wall, the tiles and the painter</h2>
+<p>The wall is a grid of square tiles, all of them white at the start of a face. The painter is a small blocky character with big eyes and a roller in his hand. The tiles he has painted look glossy and slightly raised, so you can read your progress at a glance without a counter.</p>
+<p>Finishing a face is a matter of covering the whole grid. We found that a straight flick along a row paints the row, and that the last stubborn tiles are the ones in the middle, where you have to aim the flick across rather than up. When we left two tiles in the centre of the wall unpainted, the game did not care how many times we flicked at the wall from below; the painter had to be brought alongside them and thrown across.</p>
+<h2 class="sec">Two faces on one house</h2>
+<p>The face counter is the clearest sign the game has structure. We painted the first side of the house and the counter moved from FACE 1/2 to FACE 2/2, the camera swung around the corner of the house, and a fresh wall of white tiles appeared with a progress bar underneath it. That is the whole loop: one side, then the next, then the next level.</p>
+<p>The turn of the camera is the reward, and it is a good one. The house stops being a flat puzzle and becomes an object you are walking around, and the pastel colours stay soft and bright on every side.</p>
+<h2 class="sec">Stay inside the house</h2>
+<p>The one thing to be careful about is the bottom edge. Flick downwards and the painter will walk off the front of the house and out of the frame, and then your flicks appear to do nothing because there is nothing on screen to paint. This looks like the game has frozen. It has not: flick back upwards and he walks back into view and carries on painting.</p>
+<p>We lost a couple of minutes to this before working it out, and it is worth knowing in advance. Keep your flicks pointing at the wall, not at the ground in front of the house. If the screen goes quiet, flick up.</p>
+<h2 class="sec">What the screen shows</h2>
+<p>At the top there is a pill reading LEVEL 1, and a gear in the corner for settings. At the bottom of the wall there is the FACE counter and a thin progress bar that fills as the face gets painted. That is the entire interface, which suits a game this calm: nothing is asking for your attention.</p>
+<p>There is no timer counting down, no lives and no fail state that we could find. If you paint a tile you did not mean to paint, nothing punishes you for it, because the goal is coverage rather than a picture.</p>
+<h2 class="sec">Phone or desktop</h2>
+<p>It runs in the browser on both, and the game is built for a landscape screen. On a phone, hold it sideways and the house fills the display; the flick works with a finger in the same way it works with a mouse. We confirmed that on a phone-sized landscape viewport with real touch events: the painter moved, the tiles took colour, and the face counter advanced to the second face.</p>
+<p>On a desktop it is a mouse flick. A trackpad works, though a quick flick with a trackpad takes a little more effort than with a mouse, and the game is forgiving about where the flick starts, so you can begin anywhere on the screen.</p>
+<h2 class="sec">What the publisher does not say</h2>
+<p>The listing describes the game as a puzzle and gives the size and the genre, and that is all. It does not put a number on how many levels there are, how many faces each house has, or how many colours the painter unlocks. It does not describe scoring, stars, a level select screen or anything to collect. We are not going to invent those numbers here. What we can say is what we saw: LEVEL 1, a house with two faces, a counter that moved when the first one was finished, and a second wall waiting.</p>
+<h2 class="sec">What it costs</h2>
+<p>Free in the browser, no download, no account. The page loads the game from GameMonetize, and the game carries its own advertising before it starts.</p>
+<h2 class="sec">Who it is for</h2>
+<p>Anyone who wants ten quiet minutes and a soft-looking game that asks for one skill: a quick, confident flick. It is a good fit for a child at a keyboard or a thumb on a phone in a waiting room. It is a poor fit if you want speed, danger or a score to beat, because the publisher has not described any of those and we did not find them.</p>
+==FAQ
+<details><summary>How do you play Pastel Swipe Trails?</summary><p>Swipe quickly across the screen. The painter walks in the direction of the flick and paints every tile he crosses. Slow drags do not register, so throw the pointer rather than push it.</p></details>
+<details><summary>Why is nothing happening when I drag?</summary><p>You are probably dragging too slowly. The control needs a fast flick. If the painter has walked off the bottom of the house and the screen looks frozen, flick upwards and he comes back.</p></details>
+<details><summary>How many faces does a house have?</summary><p>On the first level the counter reads FACE 1/2, so the house has two sides to paint. The publisher does not say how many levels there are or how many faces later houses have.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, in landscape. The flick works with a finger, and the touch test moved the painter and painted tiles on a phone-sized screen.</p></details>
+<details><summary>Is it free?</summary><p>Yes. It runs in the browser with no download and no account, and the game carries its own advertising.</p></details>

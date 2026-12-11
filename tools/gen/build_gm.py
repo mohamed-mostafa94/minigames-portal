@@ -2287,6 +2287,28 @@ SPECS = {
             "fr": "Tiny Ball 2 : un tir, une étoile, et quatre-vingts niveaux bâtis là-dessus"},
     ),
 
+    "pastel-swipe-trails": dict(
+        title="Pastel Swipe Trails",
+        alt="pastel swipe trails",
+        category=("Puzzle", "ألغاز", "Puzzle"),
+        embed="https://html5.gamemonetize.co/toazoh46r2u44xbtm7heb835i39jtuv0/",
+        crumb_href="../../category/puzzle/",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=('Pastel Swipe Trails: a pastel house seen from the front with a dark grey roof and a pale sky behind, a grid of square wall tiles mostly painted mint green with two still white in the middle, a small green painter with big eyes and a roller standing at the bottom right, LEVEL 1 in a pill at the top and FACE 1/2 above a progress bar at the bottom',
+             'Pastel Swipe Trails: بيت باستيل من قدّامه، بسقف رمادي غامق وسما فاتحة وراه، وشبكة بلاطات مربعة معظمها متلوّن أخضر فستقي وبلاطتين لسه أبيض في النص، ورسّام صغير أخضر بعينين كبيرتين ورول واقف تحت على اليمين، وLEVEL 1 في كبسولة فوق وFACE 1/2 فوق شريط تقدّم تحت',
+             "Pastel Swipe Trails : une maison pastel vue de face avec un toit gris foncé et un ciel pâle derrière, une grille de carreaux dont la plupart sont peints en vert menthe et deux encore blancs au milieu, un petit peintre vert aux grands yeux avec un rouleau en bas à droite, LEVEL 1 dans une pastille en haut et FACE 1/2 au-dessus d'une barre de progression en bas"),
+        genre_en="Puzzle",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – phone and desktop", "المتصفّح – هاتف وحاسب", "Navigateur – téléphone et ordinateur"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Swipe quickly across the screen to walk the painter and paint the tiles; a slow drag does nothing", "اسحب بسرعة على الشاشة عشان الرسّام يمشي ويلوّن البلاطات؛ السحب البطيء مابيعملش حاجة", "Balayez rapidement l'écran pour faire marcher le peintre et peindre les carreaux ; un glissement lent ne fait rien"),
+        control2=("Keep your flicks on the wall: a flick downwards walks the painter off the front of the house, and a flick upwards brings him back", "خلّي فليكاتك على الحيطة: الفليكة لتحت بتطلّع الرسّام من قدّام البيت، وفليكة لفوق بترجّعه", "Gardez vos gestes vers le mur : un geste vers le bas fait sortir le peintre devant la maison, un geste vers le haut le ramène"),
+        h1={"en": 'Pastel Swipe Trails: one pastel house, two walls of white tiles, and a flick that has to be fast',
+            "ar": 'Pastel Swipe Trails: بيت باستيل وحيطة بلاطات أبيض وفليكة لازم تكون سريعة',
+            "fr": 'Pastel Swipe Trails : une maison pastel, deux murs de carreaux blancs, et un geste qui doit être rapide'},
+    ),
+
 }
 
 def lang_of(lang):
