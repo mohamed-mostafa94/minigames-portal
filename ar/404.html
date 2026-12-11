@@ -103,9 +103,9 @@ a{color:inherit;text-decoration:none}
  border-bottom:1px solid var(--line);position:sticky;top:50px;background:var(--bg);z-index:8;
 }
 .b2-chipwrap{position:relative}
-.b2-chipwrap::after{content:'';position:absolute;top:0;bottom:0;inset-inline-end:0;width:44px;pointer-events:none;opacity:0;z-index:9;transition:opacity .15s;background:linear-gradient(to right,rgba(26,16,58,0),rgba(26,16,58,.97))}
+.b2-chipwrap::after{content:'';position:absolute;top:0;bottom:0;inset-inline-end:0;width:44px;pointer-events:none;opacity:0;z-index:9;transition:opacity .15s;background:linear-gradient(to right,transparent,var(--bg))}
 .b2-chipwrap[data-more="1"]::after{opacity:1}
-[dir=rtl] .b2-chipwrap::after{background:linear-gradient(to left,rgba(26,16,58,0),rgba(26,16,58,.97))}
+[dir=rtl] .b2-chipwrap::after{background:linear-gradient(to left,transparent,var(--bg))}
 .b2-chips[data-more="1"]{}
 [dir=rtl] .b2-chips[data-more="1"]{mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 46px),rgba(0,0,0,0) 100%)}
 .b2-chips::-webkit-scrollbar{display:none}
