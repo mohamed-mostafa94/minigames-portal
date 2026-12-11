@@ -30,7 +30,8 @@ def rows_html(facts, th, td, publisher):
         s_th = th.replace(";border-top:0", "") if i else th
         out.append('<tr><th scope="row" style="%s">%s</th><td style="%s">%s</td></tr>'
                    % (s_th, label, td, value))
-    if publisher:
+    have = {l.strip().lower() for l, _ in facts}
+    if publisher and publisher[0].strip().lower() not in have:
         out.append('<tr><th scope="row" style="%s">%s</th><td style="%s">%s</td></tr>'
                    % (th.replace(";border-top:0", ""), publisher[0], td, publisher[1]))
     return "".join(out)
