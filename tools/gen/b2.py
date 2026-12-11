@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""Build the B2 template (home + game page) into the site, in three languages.
+"""RETIRED. Not run by anything. Kept for reference only.
+
+This builder regenerated every page from a content commit named in SRC. That commit
+(1d6ea839) was never pushed and exists in no repository, so the site could not be rebuilt
+from the repository at all, and a rebuild replaced the tree with a four-day-old page shape.
+The pipeline is tools/gen/rebuild.py, which reads the pages in the tree through
+unify_all.py. Do not put this back in a build step.
+
+Build the B2 template (home + game page) into the site, in three languages.
 
 Source of truth for the pages being rewritten is the content commit named in SRC,
 never the working tree, so a rerun produces the same output instead of stacking
