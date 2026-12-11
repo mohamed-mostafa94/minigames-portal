@@ -1310,10 +1310,6 @@ proto/battle/sfx/draw_2.ogg
 proto/battle/sfx/draw_3.ogg
 proto/battle/sfx/drums_horde.ogg
 proto/battle/sfx/ratchet_1.ogg
-proto/battle/sfx/recorded-hooves.ogg
-proto/battle/sfx/recorded-neigh.ogg
-proto/battle/sfx/recorded-shout.ogg
-proto/battle/sfx/recorded-talk.ogg
 proto/battle/sfx/step_1.ogg
 proto/battle/sfx/step_2.ogg
 proto/battle/sfx/step_3.ogg
