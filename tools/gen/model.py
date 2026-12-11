@@ -57,8 +57,7 @@ SLOTS = [
     ("TW_DESC", r'<meta name="twitter:description" content=".*?">'),
     ("TW_IMAGE", r'<meta name="twitter:image" content="[^"]*">'),
     ("TW_IMAGE_ALT", r'<meta name="twitter:image:alt" content=".*?">'),
-    ("CHIP", r'<span class="chip">[^<]*</span>'),
-    ("STAGE_TITLE", r'<h2 class="stage-title">.*?</h2>'),
+    ("CHIP", r'<span class="chip">[^<]*</span>'),    ("STAGE_TITLE", r'<h2 class="stage-title">.*?</h2>'),
     ("FRAME", r"<iframe id=\"gameFrame\"[^>]*></iframe>"),
     ("POSTER", r'<button class="poster"[^>]*>.*?</button>'),
     ("CUE", r'<p class="up-cue"[^>]*>.*?</p>'),
@@ -98,13 +97,31 @@ def split(page):
         if start is not None:
             row["PROSE"] = tpl[start:end]
             tpl = tpl[:start] + "@@PROSE@@" + tpl[end:]
+    # The stage: the shelf chip, the title, the frame, the poster and its labels, the controls
+    # line. Every page writes it its own way (the poster labels and the platform facts differ
+    # per game), so it is one field and it is the page's own, not shell.
+    stage_at = tpl.find('<div class="stage-bar">')
+    if stage_at >= 0:
+        stop = tpl.find("@@PROSE@@", stage_at)
+        if stop < 0:
+            stop = tpl.find(PROSE_END, stage_at)
+        if stop > stage_at:
+            row["STAGE"] = tpl[stage_at:stop]
+            tpl = tpl[:stage_at] + "@@STAGE@@" + tpl[stop:]
     return tpl, row
 
 
 def render(tpl, row):
+    """Fill the template. Runs more than once because a field's text can itself hold a
+    placeholder captured earlier (the stage contains the cue), so one pass can leave a
+    literal @@NAME@@ behind."""
     out = tpl
-    for k, v in row.items():
-        out = out.replace("@@%s@@" % k, v)
+    for _ in range(4):
+        before = out
+        for k, v in row.items():
+            out = out.replace("@@%s@@" % k, v)
+        if out == before:
+            break
     return out
 
 
@@ -113,16 +130,22 @@ def render(tpl, row):
 CONTENT = (
     "TITLE", "DESC", "CANONICAL", "HREFLANG", "OG_TITLE", "OG_DESC", "OG_URL", "OG_IMAGE",
     "OG_IMAGE_ALT", "TW_TITLE", "TW_DESC", "TW_IMAGE", "TW_IMAGE_ALT", "CHIP", "STAGE_TITLE",
-    "FRAME", "POSTER", "CUE", "CTRL", "H1", "LEDE", "JSONLD", "PROSE",
+    "FRAME", "POSTER", "CUE", "CTRL", "H1", "LEDE", "JSONLD", "PROSE", "STAGE",
     "ASPECT", "ASPECT2", "ASPECT3", "ASPECT4", "ASPECT_WIDE", "PLATFORM",
 )
 
 
 TAG = re.compile(r"<[^>]+>")
 WS = re.compile(r"\s+")
+NON_TEXT = re.compile(r"<(script|style|svg)\b.*?</\1>", re.S | re.I)
+COMMENT = re.compile(r"<!--.*?-->", re.S)
 
 
 def visible(s):
+    """The words a reader sees. Styles, scripts and comments are not words."""
+    s = NON_TEXT.sub(" ", s)
+    s = COMMENT.sub(" ", s)
+    s = s.replace("&nbsp;", " ").replace("&amp;", "&")
     return WS.sub(" ", TAG.sub(" ", s)).strip()
 
 
