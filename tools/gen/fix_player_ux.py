@@ -37,6 +37,11 @@ STYLE_CTL = (
     'min-width:44px;min-height:44px}'
     '.stage-bar #closeBtn{order:-1;margin-inline-start:0!important;margin-inline-end:auto!important}'
     '.stage-bar .mute-btn{margin-inline-start:auto!important;margin-inline-end:0!important}'
+    # the glyph sits in the middle of its button, not a few pixels low
+    '.stage-bar .bar-btn,.stage-bar .expand-btn,.stage-bar .mute-btn{display:inline-flex!important;'
+    'align-items:center!important;justify-content:center!important;line-height:1!important;'
+    'padding:0 10px!important}'
+    '.stage-bar .bar-btn svg,.stage-bar .mute-btn span{display:block!important;margin:auto!important}'
     '</style>'
 )
 
@@ -72,6 +77,23 @@ STYLE_DESK = (
 )
 
 
+STYLE_POSTER = (
+    '<style data-fx="poster2">'
+    # The poster art is shown whole and sharp at every width: no cover crop, no blur.
+    '.poster-bg{object-fit:contain!important;object-position:center!important;'
+    'filter:none!important;-webkit-filter:none!important;transform:none!important}'
+    '.poster-veil{background:linear-gradient(rgba(13,7,36,.22),rgba(13,7,36,.52))!important}'
+    # The turn-your-phone cue is a row above the frame, never a strip laid over it.
+    '.up-cue{position:relative!important;z-index:3!important;flex:0 0 auto!important;'
+    'inset:auto!important}'
+    '.stage-frame{margin-top:0!important}'
+    '.turn-cue{position:relative!important;inset:auto!important;flex:0 0 auto!important}'
+    # A portrait game never asks the player to turn the phone sideways.
+    '.stage-port .turn-cue{display:none!important}'
+    '.stage-land .up-cue{display:none!important}'
+    '</style>'
+)
+
 def game_pages():
     out = []
     for p in glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True):
@@ -83,10 +105,12 @@ def game_pages():
 
 
 def main():
-    added = {"ctl": 0, "mute": 0, "desk": 0}
+    added = {"ctl": 0, "mute": 0, "desk": 0, "poster": 0}
     for f in game_pages():
         s = old = open(f, encoding="utf-8", errors="replace").read()
-        if 'data-fx="playerctl2"' not in s and "</head>" in s:
+        if 'data-fx="playerctl2"' in s:
+            s = re.sub(r'<style data-fx="playerctl2">.*?</style>', STYLE_CTL, s, count=1, flags=re.S)
+        elif "</head>" in s:
             s = s.replace("</head>", STYLE_CTL + "</head>", 1)
             added["ctl"] += 1
         if 'data-fx="dstage"' in s:
@@ -94,13 +118,18 @@ def main():
         elif "</head>" in s:
             s = s.replace("</head>", STYLE_DESK + "</head>", 1)
             added["desk"] += 1
+        if 'data-fx="poster2"' in s:
+            s = re.sub(r'<style data-fx="poster2">.*?</style>', STYLE_POSTER, s, count=1, flags=re.S)
+        elif "</head>" in s:
+            s = s.replace("</head>", STYLE_POSTER + "</head>", 1)
+            added["poster"] += 1
         if 'data-fx="mute"' not in s and 'id="muteBtn"' in s and "</body>" in s:
             s = s.replace("</body>", SCRIPT_MUTE + "</body>", 1)
             added["mute"] += 1
         if s != old:
             open(f, "w", encoding="utf-8").write(s)
-    print("player ux: %d pages control style, %d desktop style, %d mute wired"
-          % (added["ctl"], added["desk"], added["mute"]))
+    print("player ux: %d control, %d desktop, %d poster, %d mute wired"
+          % (added["ctl"], added["desk"], added["poster"], added["mute"]))
 
 
 if __name__ == "__main__":
