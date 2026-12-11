@@ -21,10 +21,11 @@ def main():
                                   sm.read_text(encoding="utf-8"))))
     if not slugs:
         raise SystemExit("sitemap-games.xml names no game pages; refusing to write an empty list")
-    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    # No wall-clock stamp: this file is pipeline output, and a timestamp made every run differ
+    # from the one before, so two identical builds never produced an identical tree.
     body = "\n".join([
         "# boxgames.online live game slugs",
-        "# generated %s UTC | %d games | page URL: https://boxgames.online/game/<slug>/" % (stamp, len(slugs)),
+        "# generated from sitemap-games.xml | %d games | page URL: https://boxgames.online/game/<slug>/" % len(slugs),
         "# one slug per line; anything here already has a page, do not pack it again",
     ] + slugs) + "\n"
     OUT.parent.mkdir(parents=True, exist_ok=True)
