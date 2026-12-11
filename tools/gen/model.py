@@ -161,6 +161,15 @@ def fix_drawer(html):
     return DRAWER.sub(sub, html)
 
 
+CHROME = re.compile(
+    r"<(header|footer|aside|nav)\b.*?</\1>"
+    r"|<div class=\"b2-hd\".*?</div>"
+    r"|<a class=\"b2-mk\".*?</a>"
+    r"|<div class=\"crumbs\".*?</div>"
+    r"|<nav class=\"bnav\".*?</nav>",
+    re.S | re.I)
+
+
 def visible(s):
     """The words a reader sees. Styles, scripts and comments are not words, and neither is a
     bare glyph like the drawer's close mark: those are chrome, not text."""
@@ -169,6 +178,17 @@ def visible(s):
     s = s.replace("&nbsp;", " ").replace("&amp;", "&")
     words = WS.sub(" ", TAG.sub(" ", s)).strip().split()
     return " ".join(w for w in words if any(ch.isalnum() for ch in w))
+
+
+def content_words(s):
+    """The page's words outside its chrome.
+
+    The header, the drawer and the footer are the shell, and unifying them is the point: the
+    stale pages say the brand in two words where the canonical says it in one, and the
+    language switch is spelled differently page to page. Those are replaced on purpose, so
+    they are not counted as lost content. Everything inside the page body is.
+    """
+    return visible(CHROME.sub(" ", s))
 
 
 def unify(canonical_tpl, canonical_row, page):
@@ -183,8 +203,8 @@ def unify(canonical_tpl, canonical_row, page):
     keep = dict(canonical_row)
     keep.update({k: v for k, v in row.items() if k in CONTENT})
     out = render(canonical_tpl, keep)
-    before = visible(fix_drawer(page)).split()
-    after = set(visible(out).split())
+    before = content_words(fix_drawer(page)).split()
+    after = set(content_words(out).split())
     lost = sum(1 for w in before if w not in after)
     return out, keep, row, lost
 
