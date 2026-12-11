@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>try { location.replace('castle.html' + location.search + location.hash); } catch (e) {}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>صلاح الدين</title>
@@ -35,7 +36,7 @@
   <div class="langs" id="langs"></div>
 </div></main>
 <script type="module">
-import { LANGS, LANG, setLang, paint, L } from './realm/i18n.js?v=b25';
+import { LANGS, LANG, setLang, paint, L } from './realm/i18n.js?v=b28';
 const box = document.getElementById('langs');
 function draw() {
   paint(); document.title = L('title');

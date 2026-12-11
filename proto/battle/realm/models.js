@@ -869,6 +869,74 @@ B.sheepfold = (s) => {
     return g;
 };
 
+// the ram: a roofed frame on four wheels, a great iron-capped log hung on chains inside
+B.ram = () => {
+    const M = mats();
+    const g = new THREE.Group();
+    g.add(block(1.8, 0.14, 3.4, M.wood, 0, 0.42, 0));
+    wheels(g, M, 1.0, 1.25);
+    for (const x of [-0.82, 0.82]) for (const z of [-1.5, 0, 1.5]) g.add(block(0.14, 1.5, 0.14, M.wood, x, 0.56, z));
+    // a pitched roof of hides, wet against fire
+    const hide = new THREE.MeshStandardMaterial({ color: '#6b4a30', roughness: 1 });
+    for (const s of [-1, 1]) { const r = block(1.15, 0.08, 3.7, hide, s * 0.48, 2.25, 0); r.rotation.z = s * -0.62; g.add(r); }
+    const log = new THREE.Group(); log.position.set(0, 1.35, 0);
+    const trunk = cylinder(0.2, 0.2, 3.9, M.wood, 0, 0, 0, 10); trunk.geometry.translate(0, -1.95, 0); trunk.rotation.x = Math.PI / 2;
+    log.add(trunk);
+    const cap = new THREE.Mesh(new THREE.ConeGeometry(0.26, 0.5, 8), M.iron); cap.rotation.x = Math.PI / 2; cap.position.z = 2.15; log.add(cap);
+    for (const z of [-0.8, 0.8]) { const ch = block(0.04, 0.8, 0.04, M.iron, 0, 0.05, z); log.add(ch); }
+    g.add(log);
+    g.userData.log = log;
+    return g;
+};
+// the siege tower: three storeys of timber on wheels, covered in hides, a drawbridge at the top
+B.siegetower = () => {
+    const M = mats();
+    const g = new THREE.Group();
+    g.add(block(2.6, 0.16, 2.6, M.wood, 0, 0.42, 0));
+    wheels(g, M, 1.35, 1.0, 0.48);
+    const hide = new THREE.MeshStandardMaterial({ color: '#7a5636', roughness: 1 });
+    for (let s = 0; s < 3; s++) {
+        const y = 0.58 + s * 2.0, w = 2.4 - s * 0.18;
+        g.add(block(w, 1.9, w, hide, 0, y, 0));
+        g.add(block(w + 0.12, 0.12, w + 0.12, M.wood, 0, y + 1.9, 0));
+        for (const [x, z] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) g.add(block(0.14, 2.0, 0.14, M.wood, x * w / 2, y, z * w / 2));
+    }
+    // arrow slits and the bridge folded up against the front
+    for (let s = 0; s < 3; s++) g.add(block(0.5, 0.18, 0.05, M.dark, 0, 1.4 + s * 2.0, 1.22 - s * 0.09));
+    const bridge = new THREE.Group(); bridge.position.set(0, 6.6, 1.0);
+    bridge.add(block(1.6, 1.9, 0.1, M.wood, 0, 0, 0));
+    g.add(bridge); g.userData.bridge = bridge;
+    // merlons on the top deck
+    for (const [x, z] of [[-0.9, -0.9], [0, -0.9], [0.9, -0.9], [-0.9, 0.9], [0.9, 0.9]]) g.add(block(0.34, 0.45, 0.34, M.wood, x, 6.64, z));
+    return g;
+};
+// ladders carried by two men; set against a wall they stay there
+B.ladder = () => {
+    const M = mats();
+    const g = new THREE.Group();
+    const lad = new THREE.Group(); lad.position.set(0, 1.45, 0);
+    for (const x of [-0.28, 0.28]) { const r = cylinder(0.045, 0.045, 5.4, M.wood, x, 0, 0, 6); r.geometry.translate(0, -2.7, 0); r.rotation.x = Math.PI / 2; lad.add(r); }
+    for (let i = 0; i < 12; i++) { const r = cylinder(0.03, 0.03, 0.56, M.wood, -0.28, 0, -2.5 + i * 0.44, 5); r.rotation.z = Math.PI / 2; r.position.x = 0.28; lad.add(r); }
+    g.add(lad); g.userData.ladder = lad;
+    return g;
+};
+
+// the caravanserai: a walled yard with an arched gate, a shaded gallery, bales and a trough for the camels
+B.khan = (s) => {
+    const M = mats();
+    const g = new THREE.Group();
+    const wall = s === 'ay' ? M.sand : M.lime;
+    g.add(block(5.8, 0.06, 5.8, M.soil, 0, -0.02, 0));
+    for (const [x, z, w, d] of [[0, -2.8, 5.8, 0.4], [-2.8, 0, 0.4, 5.8], [2.8, 0, 0.4, 5.8], [-1.9, 2.8, 2.0, 0.4], [1.9, 2.8, 2.0, 0.4]]) g.add(block(w, 2.0, d, wall, x, 0, z));
+    g.add(block(1.9, 0.6, 0.5, wall, 0, 2.0, 2.8));
+    const arch = new THREE.Mesh(new THREE.TorusGeometry(0.85, 0.16, 6, 12, Math.PI), wall); arch.position.set(0, 2.0, 2.8); g.add(arch);
+    const shade = new THREE.Mesh(new THREE.PlaneGeometry(5, 1.8), M.cloth); shade.rotation.x = -Math.PI / 2 + 0.25; shade.position.set(0, 1.9, -1.9); g.add(shade);
+    for (const x of [-2.2, -0.7, 0.7, 2.2]) g.add(block(0.12, 1.9, 0.12, M.wood, x, 0, -1.1));
+    for (let i = 0; i < 5; i++) { const b = block(0.7, 0.5, 0.5, i % 2 ? M.cloth : M.wood, -1.8 + i * 0.85, 0, -2.2); g.add(b); }
+    g.add(block(1.6, 0.35, 0.45, M.wood, 1.6, 0, 1.4));
+    return g;
+};
+
 export const BUILDERS = B;
 export function makeBuilding(kind, style) {
     const g = (B[kind] || B.house)(style);

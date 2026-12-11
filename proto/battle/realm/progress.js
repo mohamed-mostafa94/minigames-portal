@@ -1,0 +1,64 @@
+// Daily missions and medals. Kept on the phone, apart from any one game: three missions a day that
+// pay glory into a bank the castle game draws on, and medals that stay for good.
+const KEY = 'saladin-progress-1';
+const DAILY_POOL = [
+    { id: 'qbWin', goal: 1 }, { id: 'raised', goal: 40 }, { id: 'burnt', goal: 3 }, { id: 'built', goal: 8 },
+    { id: 'castleWin', goal: 1 }, { id: 'ability', goal: 3 }, { id: 'qbWinMulti', goal: 1 }, { id: 'raised', goal: 80 }
+];
+export const MEDALS = [
+    { id: 'm_first', ic: '⚔️', test: s => s.qbWin >= 1 },
+    { id: 'm_hattin', ic: '🏜️', test: s => s.maps.hattin >= 1 },
+    { id: 'm_quds', ic: '🕌', test: s => s.maps.jerusalem >= 1 },
+    { id: 'm_acre', ic: '⚓', test: s => s.maps.acre >= 1 },
+    { id: 'm_three', ic: '👑', test: s => s.qbWin3 >= 1 },
+    { id: 'm_burner', ic: '🔥', test: s => s.burnt >= 20 },
+    { id: 'm_host', ic: '🛡️', test: s => s.raised >= 200 },
+    { id: 'm_builder', ic: '🏗️', test: s => s.built >= 50 },
+    { id: 'm_keep', ic: '🏰', test: s => s.castleWin >= 5 },
+    { id: 'm_conqueror', ic: '🌟', test: s => s.qbWin >= 10 }
+];
+function load() {
+    let d = null;
+    try { d = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { /* storage off */ }
+    d = d || {};
+    d.stats = Object.assign({ qbWin: 0, qbWin3: 0, qbWinMulti: 0, raised: 0, burnt: 0, built: 0, castleWin: 0, ability: 0, maps: {} }, d.stats || {});
+    d.medals = d.medals || {};
+    d.bank = d.bank || 0;
+    return d;
+}
+let P = load();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) { /* storage off */ } }
+function today() { const t = new Date(); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); }
+// the same three missions all day, new ones tomorrow
+export function daily() {
+    const d = today();
+    if (!P.daily || P.daily.date !== d) {
+        let s = d % 2147483647;
+        const r = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
+        const pool = DAILY_POOL.slice(), list = [];
+        while (list.length < 3 && pool.length) { const m = pool.splice((r() * pool.length) | 0, 1)[0]; if (!list.some(x => x.id === m.id)) list.push({ id: m.id, goal: m.goal, have: 0, claimed: false }); }
+        P.daily = { date: d, list };
+        save();
+    }
+    return P.daily.list;
+}
+let onMedal = null, onMission = null;
+export function listen(medal, mission) { onMedal = medal; onMission = mission; }
+export function event(id, n = 1, extra) {
+    const s = P.stats;
+    if (id === 'map') s.maps[extra] = (s.maps[extra] || 0) + 1;
+    else s[id] = (s[id] || 0) + n;
+    for (const m of daily()) if (m.id === id && m.have < m.goal) { m.have = Math.min(m.goal, m.have + n); if (m.have >= m.goal && onMission) onMission(m); }
+    for (const m of MEDALS) if (!P.medals[m.id] && m.test(s)) { P.medals[m.id] = Date.now(); if (onMedal) onMedal(m); }
+    save();
+}
+export function claim(i) {
+    const m = daily()[i];
+    if (!m || m.claimed || m.have < m.goal) return 0;
+    m.claimed = true; P.bank += 3; save();
+    return 3;
+}
+// glory waiting for the castle game; taken out once
+export function takeBank() { const g = P.bank; P.bank = 0; save(); return g; }
+export function bank() { return P.bank; }
+export function medals() { return P.medals; }

@@ -47,6 +47,7 @@ export const DEF = {
     kiln: { ar: 'مصنع الطوب', w: 2, d: 2, cost: { wood: 15 }, hp: 250, cat: 'res', job: 'craftsman', inp: { clay: 2 }, out: 'bricks', outN: 4, time: 9, info: 'بيحرق الطين ويطلّع طوب للسور والأبراج.' },
     mine: { ar: 'منجم حديد', w: 2, d: 2, cost: { wood: 20 }, hp: 250, cat: 'res', job: 'digger', out: 'iron', need: 'iron', info: 'لازم يتبني على صخر التل.' },
     garden: { ar: 'مزرعة خضار', w: 3, d: 3, cost: { wood: 8 }, hp: 120, cat: 'food', job: 'farmer', out: 'veg' },
+    khan: { ar: 'خان القوافل', w: 3, d: 3, cost: { wood: 40, bricks: 20 }, hp: 500, cat: 'castle' },
     dock: { ar: 'مرسى صيد', w: 2, d: 2, cost: { wood: 30 }, hp: 200, cat: 'food', job: 'fisher', out: 'fish', need: 'shore' },
     sheepfold: { ar: 'حظيرة غنم', w: 4, d: 4, cost: { wood: 20, bricks: 6 }, hp: 260, cat: 'food', job: 'farmer', out: 'meat' },
     farm: { ar: 'مزرعة قمح', w: 4, d: 4, cost: { wood: 10 }, hp: 150, cat: 'food', job: 'farmer', out: 'wheat', info: 'الفلاح بيزرع ويحصد ويودّي القمح للمخزن.' },
@@ -78,6 +79,9 @@ export const TROOPS = {
     naft: { ar: 'رامي النار', cost: { firepot: 1 }, hp: 55, dmg: 16, range: 13, minR: 3, cd: 3.2, speed: 2.7, ranged: true, heavy: 'fire', fig: { ay: 'ay-naft', cr: 'cr-naft' } },
     assassin: { ar: 'الحشّاش', cost: { sword: 1, iron: 2 }, hp: 90, dmg: 32, range: 1.4, cd: 0.85, speed: 4.2, fig: { ay: 'assassin', cr: 'assassin' } },
     mangonel: { ar: 'منجنيق متحرّك', siege: true, model: 'cartMangonel', heavy: 'stone', cost: { wood: 40, iron: 4 }, hp: 260, dmg: 40, range: 34, minR: 8, cd: 6.5, speed: 1.3, ranged: true, fig: { ay: 'craftsman', cr: 'craftsman' } },
+    ram: { ar: 'كبش', siege: true, model: 'ram', breach: 'ram', cost: { wood: 35, iron: 4 }, hp: 650, dmg: 0, bdmg: 110, range: 3, cd: 2.4, speed: 1.1, fig: { ay: 'craftsman', cr: 'craftsman' } },
+    siegetower: { ar: 'برج حصار', siege: true, model: 'siegetower', breach: 'tower', heavy: 'volley', cost: { wood: 60, iron: 6 }, hp: 900, dmg: 8, range: 22, minR: 2, cd: 3.4, speed: 0.9, ranged: true, fig: { ay: 'craftsman', cr: 'craftsman' } },
+    ladder: { ar: 'سلالم', siege: true, model: 'ladder', breach: 'ladder', cost: { wood: 12 }, hp: 90, dmg: 0, range: 3, cd: 3, speed: 1.6, fig: { ay: 'peasant', cr: 'peasant' } },
     springald: { ar: 'منجنيق السهام', siege: true, model: 'springald', heavy: 'volley', cost: { wood: 30, iron: 2 }, hp: 200, dmg: 9, range: 26, minR: 4, cd: 4.5, speed: 1.5, ranged: true, fig: { ay: 'craftsman', cr: 'craftsman' } },
     ballista: { ar: 'قوس ثقيل متحرّك', siege: true, model: 'cartBallista', heavy: 'bolt', cost: { wood: 30, iron: 4 }, hp: 220, dmg: 55, range: 30, minR: 3, cd: 4.2, speed: 1.5, ranged: true, fig: { ay: 'craftsman', cr: 'craftsman' } },
     lord: { ar: 'القائد', hp: 1000, dmg: 24, range: 1.6, cd: 1.0, speed: 2.4, fig: { ay: 'ay-lord', cr: 'cr-lord' } }

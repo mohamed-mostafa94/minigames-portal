@@ -13,8 +13,36 @@ export const SEATS = [
     { x: -46, z: 46 },   // the player, south-west of the river
     { x: 46, z: -46 }    // the computer, north-east
 ];
-export const PONDS = [{ x: -74, z: 60, r: 10 }, { x: 74, z: -60, r: 10 }, { x: -118, z: -96, r: 15 }, { x: 118, z: 96, r: 15 }, { x: -40, z: 130, r: 9 }, { x: 40, z: -130, r: 9 }];
-export const IRON_HILLS = [{ x: -14, z: 80, r: 12 }, { x: 14, z: -80, r: 12 }, { x: -128, z: 34, r: 14 }, { x: 128, z: -34, r: 14 }];
+// ---------------------------------------------------------------- the land itself
+// The castle game is played on the green river valley. A quick battle may be fought on the dry hills of
+// Hattin, round the walled hill of Jerusalem, or on the sea coast at Acre (?map=hattin|jerusalem|acre).
+const MAPS = {
+    green: { river: true, ponds: [{ x: -74, z: 60, r: 10 }, { x: 74, z: -60, r: 10 }, { x: -118, z: -96, r: 15 }, { x: 118, z: 96, r: 15 }, { x: -40, z: 130, r: 9 }, { x: 40, z: -130, r: 9 }],
+        iron: [{ x: -14, z: 80, r: 12 }, { x: 14, z: -80, r: 12 }, { x: -128, z: 34, r: 14 }, { x: 128, z: -34, r: 14 }], hills: [], rough: 1, trees: 1,
+        pal: { a: [118, 130, 70], b: [150, 146, 86], dry: [180, 160, 108] }, tuft: 0.16,
+        spots: [[-85, -72], [45, -72], [-20, -108], [-20, -40]], mid: [-20, -72], clear: [-112, -124, 72, -30] },
+    // dry limestone hills, two horns in the middle, only a few wells and the lake far off in the north-east
+    hattin: { river: false, ponds: [{ x: 118, z: -112, r: 30 }, { x: -46, z: 34, r: 3.4 }, { x: 46, z: -34, r: 3.4 }, { x: -40, z: -50, r: 3 }],
+        iron: [], hills: [{ x: -9, z: -5, r: 11, h: 8 }, { x: 11, z: 7, r: 9, h: 7 }, { x: -110, z: 100, r: 22, h: 6 }, { x: 100, z: 90, r: 18, h: 5 }], rough: 1.6, trees: 0.12,
+        pal: { a: [178, 152, 98], b: [196, 172, 116], dry: [214, 192, 142] }, tuft: 0.11, wells: true, dust: true,
+        spots: [[-80, 0], [80, 0], [0, -80], [0, 80]], mid: [0, 0], clear: [-120, -120, 120, 120] },
+    // olive hills and valleys; the walled city stands on its hill in the north
+    jerusalem: { river: false, ponds: [{ x: 34, z: -96, r: 5 }], iron: [],
+        hills: [{ x: 0, z: -124, r: 30, h: 7, flat: true }, { x: -70, z: -60, r: 26, h: 6 }, { x: 70, z: 70, r: 26, h: 5 }, { x: 90, z: -70, r: 20, h: 6 }, { x: -90, z: 80, r: 22, h: 6 }], rough: 2.2, trees: 0.7,
+        pal: { a: [140, 138, 84], b: [166, 156, 100], dry: [194, 178, 128] }, tuft: 0.14, city: 'jerusalem', cityAt: { x: 0, z: -126, w: 46, d: 36 },
+        spots: [[-80, 10], [80, -10], [0, -78], [0, 90]], mid: [0, 0], clear: [-120, -100, 120, 120] },
+    // the sea to the west, the walled port on the shore, ships riding at anchor
+    acre: { river: false, sea: -94, ponds: [{ x: 90, z: 100, r: 10 }], iron: [], hills: [{ x: 110, z: -60, r: 22, h: 5 }, { x: -62, z: -62, r: 20, h: 1.0, flat: true }], rough: 0.9, trees: 0.45,
+        pal: { a: [146, 146, 88], b: [170, 160, 104], dry: [200, 184, 134] }, tuft: 0.15, city: 'acre', cityAt: { x: -62, z: -62, w: 26, d: 34 },
+        spots: [[-46, 24], [90, 0], [20, -86], [20, 90]], mid: [20, 0], clear: [-80, -120, 130, 120] }
+};
+const _mq = new URLSearchParams(location.search).get('map');
+export const MAP = MAPS[_mq] ? _mq : 'green';
+export const CFG = MAPS[MAP];
+export const PONDS = CFG.ponds;
+export const IRON_HILLS = CFG.iron;
+// the shoreline of the sea at Acre, a little ragged
+export function seaX(z) { return CFG.sea === undefined ? -1e9 : CFG.sea + 7 * Math.sin(z * 0.028) + 3 * Math.sin(z * 0.09 + 2); }
 export const FORDS = [{ x: -26 }, { x: 34 }, { x: -112 }, { x: 108 }];
 
 // ---------------------------------------------------------------- noise
@@ -51,11 +79,19 @@ function fordNear(x) {
     return best;
 }
 const RIVER_HALF = 6.5;
+function riverDist(x, z) { return CFG.river ? Math.abs(z - riverZ(x)) : 999; }
 
 function rawHeight(x, z) {
-    let h = (fbm(x * 0.022 + 3.1, z * 0.022 - 1.7) - 0.5) * 3.2 + (fbm(x * 0.09, z * 0.09, 2) - 0.5) * 0.5;
-    // the bases sit on level ground
-    for (const s of SEATS) {
+    let h = (fbm(x * 0.022 + 3.1, z * 0.022 - 1.7) - 0.5) * 3.2 * CFG.rough + (fbm(x * 0.09, z * 0.09, 2) - 0.5) * 0.5;
+    for (const hl of CFG.hills) {
+        const d = Math.hypot(x - hl.x, z - hl.z) / hl.r;
+        if (d < 1.6) {
+            const k = 1 - d / 1.6;
+            h += hl.flat ? Math.min(1, k * 2.2) * hl.h : Math.pow(k, 1.4) * hl.h + (fbm(x * 0.25, z * 0.25, 2) - 0.5) * 1.4 * k;
+        }
+    }
+    // the bases sit on level ground: the castle seats, or the camps of a battle on a named field
+    for (const s of (MAP === 'green' ? SEATS : CFG.spots.map(([x, z]) => ({ x, z })))) {
         const d = Math.hypot(x - s.x, z - s.z);
         const k = Math.max(0, Math.min(1, (d - 24) / 14));
         h = 0.35 * (1 - k) + h * k;
@@ -72,7 +108,11 @@ function rawHeight(x, z) {
     const e = Math.max(Math.abs(x), Math.abs(z));
     if (e > HALF - 16) h += Math.pow((e - (HALF - 16)) / 16, 2) * 9 * (0.6 + fbm(x * 0.05, z * 0.05, 3));
     // river bed
-    const d = Math.abs(z - riverZ(x));
+    // on the named fields the only water is what the map puts there
+    if (MAP !== 'green') h = Math.max(h, WATER_Y + 0.35 + Math.max(0, h - WATER_Y - 0.35) * 0);
+    const sx = seaX(z);
+    if (x < sx + 14) { const t = Math.min(1, (sx + 14 - x) / 22); h = h * (1 - t) + (WATER_Y - 2.6) * t; }
+    const d = riverDist(x, z);
     const ford = fordNear(x) < 5;
     if (d < RIVER_HALF + 3) {
         const k = Math.max(0, 1 - d / (RIVER_HALF + 3));
@@ -134,7 +174,7 @@ function classify() {
         const [x, z] = cellCenter(i, j);
         let f = 0;
         const h = groundHeight(x, z);
-        const dRiver = Math.abs(z - riverZ(x));
+        const dRiver = riverDist(x, z);
         if (h < WATER_Y - 0.05) {
             f |= fordNear(x) < 4.2 && dRiver < RIVER_HALF + 2 ? F_FORD : F_WATER;
         }
@@ -164,6 +204,14 @@ function classify() {
     }
 }
 classify();
+// a city on the field is scenery: no one walks through it and nothing is built on it
+if (CFG.cityAt) {
+    const c = CFG.cityAt;
+    for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) {
+        const [x, z] = cellCenter(i, j);
+        if (Math.abs(x - c.x) < c.w / 2 + 1 && Math.abs(z - c.z) < c.d / 2 + 1) flags[idx(i, j)] |= F_EDGE;
+    }
+}
 
 // ---------------------------------------------------------------- the path finder
 // A* over the grid, 8 ways. Water is closed (fords are open), buildings are closed, a wall is
@@ -260,7 +308,7 @@ function groundTexture() {
     const S = 1536;
     return canvasTex(S, S, (ctx) => {
         const img = ctx.createImageData(S, S);
-        const grassA = [118, 130, 70], grassB = [150, 146, 86], dry = [180, 160, 108], sand = [204, 186, 140],
+        const grassA = CFG.pal.a, grassB = CFG.pal.b, dry = CFG.pal.dry, sand = [204, 186, 140],
             mud = [112, 96, 70], clay = [158, 92, 60], rock = [124, 118, 108], earth = [150, 128, 92];
         for (let py = 0; py < S; py++) {
             for (let px = 0; px < S; px++) {
@@ -270,14 +318,15 @@ function groundTexture() {
                 let c = lerp3(grassA, grassB, Math.min(1, Math.max(0, n1 * 1.6 - 0.35)));
                 c = lerp3(c, dry, Math.min(1, Math.max(0, (h - 1.0) / 4 + (n2 - 0.5) * 0.6)));
                 const e = Math.max(Math.abs(x), Math.abs(z));
-                if (e > 78) c = lerp3(c, dry, Math.min(1, (e - 78) / 10));
+                if (e > HALF - 20) c = lerp3(c, dry, Math.min(1, (e - HALF + 20) / 10));
+                for (const hl of CFG.hills) { const d = Math.hypot(x - hl.x, z - hl.z) / hl.r; if (d < 1.1 && !hl.flat) c = lerp3(c, rock, Math.max(0, 1 - d) * 0.7 * (0.6 + n2 * 0.5)); }
                 // castle grounds are trodden earth
-                for (const s of SEATS) {
+                for (const s of (MAP === 'green' ? SEATS : [])) {
                     const d = Math.hypot(x - s.x, z - s.z);
                     if (d < 30) c = lerp3(c, earth, Math.max(0, Math.min(1, (30 - d) / 10)) * (0.55 + n2 * 0.4));
                 }
                 // water edges
-                const dr = Math.abs(z - riverZ(x));
+                const dr = Math.min(riverDist(x, z), CFG.sea !== undefined ? Math.max(0, x - seaX(z)) : 999);
                 const wet = Math.max(0, 1 - Math.max(0, h - WATER_Y) / 1.2);
                 c = lerp3(c, dr < 14 ? sand : mud, wet * 0.85);
                 if (h < WATER_Y) c = lerp3(c, mud, 0.6);
@@ -404,17 +453,17 @@ export function plantTrees() {
         for (const s of SEATS) if (Math.hypot(x - s.x, z - s.z) < 30) nearSeat = true;
         if (nearSeat) continue;
         const forest = fbm(x * 0.035 + 20, z * 0.035 - 11, 3);
-        const wetRiver = Math.abs(z - riverZ(x)) < RIVER_HALF + 5;
+        const wetRiver = riverDist(x, z) < RIVER_HALF + 5;
         let wetPond = false;
         for (const p of PONDS) if (Math.hypot(x - p.x, z - p.z) < p.r * 1.6) wetPond = true;
         let p = 0, kind = 0;
-        if (forest > 0.56) { p = (forest - 0.56) * 4.5; kind = rng() < 0.65 ? 0 : 1; }
+        if (forest > 0.56) { p = (forest - 0.56) * 4.5 * CFG.trees; kind = rng() < 0.65 ? 0 : 1; }
         else if ((wetRiver || wetPond) && !(flags[k] & F_CLAY)) { p = 0.09; kind = 2; }
         else p = 0.008;
         if (rng() < p) want.push([x + (rng() - 0.5) * 1.4, z + (rng() - 0.5) * 1.4, kind, k]);
     }
     // two woods kept close to each seat, so the first woodcutter has work within reach
-    const woods = [[-72, 26], [-22, 30], [72, -26], [22, -30]];
+    const woods = MAP === 'green' ? [[-72, 26], [-22, 30], [72, -26], [22, -30]] : [];
     for (const [wx, wz] of woods) for (let n = 0; n < 34; n++) {
         const a = rng() * Math.PI * 2, r = Math.sqrt(rng()) * 11;
         const x = wx + Math.cos(a) * r, z = wz + Math.sin(a) * r;
@@ -632,15 +681,15 @@ export function buildScatter() {
     n = 0;
     const tc = new THREE.Color();
     for (let i = 0; i < 14000 && n < 4000; i++) {
-        const x = (rng() - 0.5) * 176, z = (rng() - 0.5) * 176;
+        const x = (rng() - 0.5) * HALF * 1.8, z = (rng() - 0.5) * HALF * 1.8;
         const h = groundHeight(x, z);
         if (h < WATER_Y + 0.3 || h > 3) continue;
         let near = false; for (const st of SEATS) if (Math.hypot(x - st.x, z - st.z) < 22) near = true;
         if (near) continue;
-        if (fbm(x * 0.06, z * 0.06, 2) < 0.42) continue;
+        if (fbm(x * 0.06, z * 0.06, 2) < (CFG.trees < 0.3 ? 0.55 : 0.42)) continue;
         e.set(0, rng() * 3, 0); q.setFromEuler(e); s.setScalar(0.6 + rng() * 0.9);
         m4.compose(p.set(x, h, z), q, s); tufts.setMatrixAt(n, m4);
-        tc.setHSL(0.16 + rng() * 0.06, 0.28, 0.5 + rng() * 0.14); tufts.setColorAt(n, tc);
+        tc.setHSL(CFG.tuft + rng() * 0.06, CFG.tuft < 0.13 ? 0.22 : 0.28, 0.5 + rng() * 0.14); tufts.setColorAt(n, tc);
         n++;
     }
     tufts.count = n;

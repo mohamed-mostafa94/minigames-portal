@@ -32,7 +32,7 @@
   #menu .item em { position: absolute; top: 4px; left: 6px; font-style: normal; font-size: 11px; font-weight: 700; background: var(--ink); color: var(--gold); border-radius: 9px; padding: 0 6px; }
   #menu .item.poor { opacity: .5; }
   #dock.min #menu { display: none; } #tabs button.fold { flex: 0 0 auto; min-width: 40px; }
-  #menu .item.cmd { background: #d8cbb0; } #menu .item.cmd.on { background: var(--gold); } #menu .item.danger { background: #c9876f; }
+  #menu .item.cmd { background: #d8cbb0; } #menu .item.cmd.on { background: var(--gold); } #menu .item.danger { background: #c9876f; } #menu .item.cmd.gold { background: #f0cf7a; box-shadow: 0 0 0 2px #fff3c4 inset; }
   /* placing a building */
   #place { position: fixed; right: 8px; top: calc(max(8px, env(safe-area-inset-top)) + 52px); z-index: 6; display: none; width: min(270px, 40vw);
     padding: 8px 10px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); text-align: center; }
@@ -126,7 +126,7 @@
   #res-ads { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; } #res-ads .ad { min-height: 44px; border-radius: 10px; border: 1px solid #9fd09a; background: #2f5a3a; font-size: 13.5px; font-weight: 700; }
   @keyframes pop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
   #adfake { position: fixed; inset: 0; z-index: 40; display: none; place-items: center; background: #000c; } #adfake.on { display: grid; } #adfake b { font-size: 22px; color: #fff; }
-  #menu .item.up { width: 118px; }
+  #menu .item.up { width: 118px; } #menu .item.up.adv { background: #e6d3a6; } #menu .item.locked { filter: grayscale(.8); }
   #banner { position: fixed; left: 0; right: 0; top: 30%; z-index: 9; display: none; flex-direction: column; align-items: center; pointer-events: none; padding: 12px; background: linear-gradient(90deg, transparent, rgba(80,14,8,.85) 20%, rgba(80,14,8,.85) 80%, transparent); }
   #banner.on { display: flex; animation: ban 3.2s ease forwards; } #banner b { font-size: 30px; color: #ffd76a; text-shadow: 0 2px 10px #000; } #banner span { font-size: 15px; }
   @keyframes ban { 0% { opacity: 0; transform: scaleY(.2); } 10% { opacity: 1; transform: scaleY(1); } 80% { opacity: 1; } 100% { opacity: 0; } }
@@ -183,6 +183,32 @@
   .ldr small { display: block; font-weight: 400; font-size: 10px; opacity: .7; } .ldr.on { border-color: var(--c); box-shadow: 0 0 0 2px var(--c) inset; }
   #qb h4 { margin: 6px 0 2px; font-size: 13px; color: #e8d4a8; } #qbhud .out { opacity: .4; text-decoration: line-through; }
   body.compact .ldr { font-size: 10.5px; padding: 4px 3px; padding-inline-start: 15px; } body.compact .ldr small { font-size: 9px; }
+  #medals { position: fixed; inset: 0; z-index: 40; display: none; place-items: center; background: rgba(10,8,5,.6); } #medals.on { display: grid; }
+  #medals .card { width: min(560px, 94vw); max-height: 92vh; overflow: auto; } #medals h2 { margin: 0 0 4px; color: var(--gold); } #medals h4 { margin: 8px 0 4px; color: #e8d4a8; }
+  .mrow { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 1px solid rgba(141,118,80,.3); font-size: 13px; } .mrow span { flex: 1.4; text-align: start; }
+  .mbar { flex: 1; height: 8px; border-radius: 4px; background: #2a2116; overflow: hidden; } .mbar i { display: block; height: 100%; background: linear-gradient(90deg, #c9973a, #f3d27a); }
+  .mrow button { border-radius: 8px; border: 1px solid #f3d79a; background: var(--gold); color: var(--ink); font-weight: 700; padding: 4px 10px; } .mrow.done { opacity: .55; }
+  #md-medals { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px; }
+  .medal { border: 1px solid var(--line); border-radius: 10px; padding: 6px 4px; text-align: center; background: #2c2317; filter: grayscale(1); opacity: .45; }
+  .medal.on { filter: none; opacity: 1; border-color: #f3d79a; box-shadow: 0 0 10px rgba(243,210,122,.35); } .medal i { font-style: normal; font-size: 24px; display: block; } .medal b { display: block; font-size: 12px; } .medal small { font-size: 10px; opacity: .75; }
+  .gear.medalg { inset-inline-end: 52px; }
+  #intro { position: fixed; inset: 0; z-index: 45; display: none; pointer-events: none; transition: opacity .9s; }
+  #intro.on { display: block; } #intro.done { opacity: 0; }
+  #intro .lb { position: absolute; left: 0; right: 0; height: 0; background: #000; transition: height 1.4s ease; }
+  #intro .lb.top { top: 0; } #intro .lb.bot { bottom: 0; } body.intro #intro .lb { height: 11vh; }
+  #intro-tap { position: absolute; inset: 0; display: grid; place-content: center; gap: 18px; text-align: center; background: radial-gradient(ellipse at center, #1c140a, #050302); pointer-events: auto; cursor: pointer; transition: opacity 1.6s; }
+  #intro-tap.gone { opacity: 0; pointer-events: none; }
+  #intro-tap b { font-size: clamp(40px, 11vw, 92px); font-family: 'Noto Naskh Arabic', 'Amiri', 'Scheherazade New', serif; background: linear-gradient(180deg, #fff3c4, #e3b448 45%, #9c6b1c); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 4px 18px rgba(227,180,72,.35)); }
+  #intro-tap span { color: #e8d4a8; font-size: 15px; letter-spacing: 1px; animation: introPulse 1.8s ease-in-out infinite; }
+  @keyframes introPulse { 50% { opacity: .35; } }
+  #intro-line { position: absolute; left: 0; right: 0; bottom: 15vh; margin: 0; text-align: center; color: #f3e7cc; font-size: clamp(16px, 3.4vw, 26px); font-family: 'Noto Naskh Arabic', 'Amiri', serif; text-shadow: 0 2px 12px #000, 0 0 2px #000; opacity: 0; transform: translateY(10px); transition: opacity 1.2s, transform 1.2s; }
+  #intro-line.on { opacity: 1; transform: none; }
+  #intro-title { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; opacity: 0; transform: scale(1.12); transition: opacity 2s ease, transform 5s ease-out; }
+  #intro-title.on { opacity: 1; transform: none; }
+  #intro-title h1 { margin: 0; font-size: clamp(54px, 14vw, 130px); font-family: 'Noto Naskh Arabic', 'Amiri', 'Scheherazade New', serif; background: linear-gradient(180deg, #fff6d0, #f0c55a 40%, #a8741e 75%, #6e4a12); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 6px 22px rgba(0,0,0,.7)) drop-shadow(0 0 30px rgba(240,197,90,.35)); }
+  #intro-title p { margin: 4px 0 0; color: #f3e7cc; font-size: clamp(13px, 2.6vw, 19px); letter-spacing: 1px; text-shadow: 0 2px 10px #000; }
+  #intro-skip { position: absolute; bottom: calc(11vh + 10px); inset-inline-end: 14px; pointer-events: auto; border-radius: 16px; border: 1px solid rgba(232,212,168,.4); background: rgba(20,14,6,.55); color: #e8d4a8; padding: 6px 14px; font-size: 13px; }
+  body.intro #dock, body.intro #bar, body.intro #tools, body.intro #lcol, body.intro #camctl, body.intro #toast { display: none !important; }
   .qbrow { display: flex; align-items: center; gap: 8px; padding: 4px 0; border-bottom: 1px solid rgba(141,118,80,.35); } .qbrow span { flex: 1; text-align: start; } .qbrow small { opacity: .7; }
   .qbrow button { width: 38px; height: 34px; border-radius: 9px; border: 1px solid var(--line); background: #4a3a24; font-size: 18px; } .qbrow b { min-width: 26px; }
   #qbhud { display: none; position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 30; gap: 10px; background: rgba(30,24,16,.82); color: #f3e7cc; padding: 6px 12px; border-radius: 12px; font: 700 14px system-ui; white-space: nowrap; }
@@ -190,6 +216,12 @@
   body.compact #qbhud { font-size: 12px; padding: 4px 8px; }
   body.qbmode #alert, body.qbmode #goal, body.qbmode #tabs button:not([data-c=army]):not(.fold), body.qbmode #gift, body.qbmode #bar { display: none; }
   #stock-list .wide { grid-column: 1 / -1; margin: 0 0 6px; font-size: 12px; line-height: 1.6; color: #f3e2b4; }
+  #mm { display: grid; gap: 8px; margin-top: 8px; }
+  .mm { display: grid; grid-template-columns: 44px 1fr; grid-template-rows: auto auto; align-items: center; text-align: start; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: linear-gradient(180deg, #4d3c24, #3a2d1b); color: var(--paper); }
+  .mm i { grid-row: 1 / 3; font-style: normal; font-size: 26px; } .mm b { font-size: 16px; color: #f3dca2; } .mm small { font-size: 11.5px; opacity: .78; }
+  .mmrow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; } .mmrow button { min-height: 38px; border-radius: 10px; border: 1px solid var(--line); background: #2e2416; color: var(--paper); font-size: 13px; }
+  .note.warn { color: #ffcf8a; } #start .gear { display: none; }
+  body.compact .mm { padding: 6px 10px; } body.compact .mm b { font-size: 14px; } body.compact .mm i { font-size: 20px; } body.compact .mmrow button { min-height: 30px; font-size: 11px; }
   .go.alt { margin-top: 8px; background: #4a3a24; color: var(--paper); border-color: var(--line); }
   #bar { align-items: center; } #bar span { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.05; min-width: 30px; }
   #bar span i { font-style: normal; font-size: 13px; } #bar span small { font-size: 9px; opacity: .75; white-space: nowrap; }
@@ -205,8 +237,8 @@
 <body>
 <div id="loading" data-i18n="loading">بيجهّز الأرض…</div>
 <div id="bar"></div>
-<div id="tools"><button id="mute">🔊</button><button id="speed">×1</button><button id="help">?</button><button id="setbtn">⚙</button><button id="pausebtn">⏸</button><button id="gift">🎁</button><button id="cinebtn" style="display:none">🎥</button></div>
-<div id="pause"><div class="card"><h2 data-i18n="paused">اللعبة واقفة</h2><button class="go" id="p-resume" data-i18n="resume">كمّل</button><div class="prow"><button id="p-save" data-i18n="saveGame">احفظ اللعبة</button><button id="p-help" data-i18n="help">إزاي ألعب؟</button><button id="p-exit" data-i18n="saveExit">احفظ واخرج</button></div><p class="note" data-i18n="autoSave"></p></div></div>
+<div id="tools"><button id="mute">🔊</button><button id="speed">×1</button><button id="help">?</button><button id="setbtn">⚙</button><button id="medalbtn">🏅</button><button id="pausebtn">⏸</button><button id="gift">🎁</button><button id="cinebtn" style="display:none">🎥</button></div>
+<div id="pause"><div class="card"><h2 data-i18n="paused">اللعبة واقفة</h2><button class="go" id="p-resume" data-i18n="resume">كمّل</button><div class="prow"><button id="p-save" data-i18n="saveGame">احفظ اللعبة</button><button id="p-help" data-i18n="help">إزاي ألعب؟</button><button id="p-exit" data-i18n="mainMenu">🏠 القايمة الرئيسية</button></div><p class="note" data-i18n="autoSave"></p></div></div>
 <div id="place"><h4 id="place-name"></h4><p id="place-info"></p><p id="place-cost"></p><p id="place-hint"></p><p id="place-why"></p>
   <div class="row"><button class="ok" id="place-ok" data-i18n="buildHere">ابني هنا</button><button id="place-no" data-i18n="cancel">إلغاء</button></div></div>
 <div id="info"></div>
@@ -216,8 +248,14 @@
 <div id="result"><div class="card" id="res-card"><div id="res-ic"></div><h2 id="res-h"></h2><p id="res-p"></p><ul id="res-lines"></ul><p id="res-taunt"></p><div id="res-ads"></div><button class="go" id="res-go" data-i18n="bGo">كمّل</button></div></div>
 <div id="adfake"><b></b></div>
 <div id="settings"><div class="card"><h2 data-i18n="settings">الإعدادات</h2><h4 data-i18n="language">اللغة</h4><div class="langs" id="langs"></div><h4 data-i18n="sound">الصوت</h4><div class="langs" id="set-sound"></div><h4 data-i18n="quality">جودة الرسوم</h4><div class="langs" id="set-q"></div><h4 data-i18n="uiSize">حجم الأزرار</h4><div class="langs" id="set-ui"></div><h4 data-i18n="orient">وضع الشاشة</h4><div class="langs" id="set-orient"></div><h4 data-i18n="smooth">السلاسة والبطارية</h4><div class="langs" id="set-fps"></div><button class="go" id="set-close" data-i18n="close">قفل</button></div></div>
+<div id="intro"><div class="lb top"></div><div class="lb bot"></div>
+<div id="intro-tap"><b data-i18n="title">صلاح الدين</b><span data-i18n="tapStart">اضغط للبدء</span></div>
+<p id="intro-line"></p>
+<div id="intro-title"><h1 data-i18n="title">صلاح الدين</h1><p data-i18n="inSub">ابنِ قلعتك · جهّز جيشك · احمِ أرضك</p></div>
+<button id="intro-skip" data-i18n="skip">تخطي ⏭</button></div>
 <div id="qbhud"></div>
-<div id="qb"><div class="card"><h2 data-i18n="qbArmy">كوّن جيشك</h2><p id="qb-left"></p><div id="qb-list"></div><button class="go" id="qb-go" data-i18n="qbBegin">ابدأ المعركة</button></div></div>
+<div id="medals"><div class="card"><h2 data-i18n="mdTitle">المهام والنياشين</h2><h4 data-i18n="mdDaily">مهام النهارده</h4><div id="md-daily"></div><h4 data-i18n="mdMedals">النياشين</h4><div id="md-medals"></div><button class="go" id="md-close" data-i18n="close">قفل</button></div></div>
+<div id="qb"><div class="card"><h2 data-i18n="qbArmy">كوّن جيشك</h2><p id="qb-left"></p><div id="qb-list"></div><button class="go" id="qb-go" data-i18n="qbBegin">ابدأ المعركة</button><button class="go alt" id="qb-back" data-i18n="back">↩ رجوع</button></div></div>
 <div id="qbend"><div class="card"><h2 id="qbend-h"></h2><p id="qbend-p"></p><div class="prow"><button id="qbend-again" data-i18n="qbAgain">معركة تانية</button><button id="qbend-menu" data-i18n="qbMenu">القايمة</button></div></div></div>
 <div id="camctl"><button data-cam="in">＋</button><button data-cam="out">－</button><button data-cam="left">⟲</button><button data-cam="right">⟳</button><button data-cam="reset">🎯</button></div>
 <div id="banner"><b></b><span></span></div>
@@ -227,16 +265,25 @@
 <div id="toast"></div>
 <div id="labels"></div>
 <div id="dock"><div id="tabs"></div><div id="menu"></div></div>
-<div id="start"><div class="card"><button class="gear" id="start-set">⚙</button>
+<div id="start"><div class="card"><button class="gear" id="start-set">⚙</button><button class="gear medalg" id="start-medals">🏅</button>
   <h1 data-i18n="title">صلاح الدين</h1>
+  <div id="mm">
+    <button class="go cont" id="cont" style="display:none"><span data-i18n="continueGame">كمّل اللعبة المحفوظة</span><small id="cont-sub"></small></button>
+    <button class="mm" id="mm-new"><i>🏰</i><b data-i18n="mmNew">لعبة قلعة جديدة</b><small data-i18n="mmNewSub">ابني قلعتك واقتصادك ودافع عن أرضك</small></button>
+    <button class="mm" id="mm-qb"><i>⚔️</i><b data-i18n="modeBattle">معركة سريعة</b><small data-i18n="mmQbSub">اختار القادة وأرض المعركة والتحالفات</small></button>
+    <div class="mmrow"><button id="mm-medals">🏅 <span data-i18n="mmMedals">المهام</span></button><button id="mm-set">⚙ <span data-i18n="settings">الإعدادات</span></button><button id="mm-intro">🎬 <span data-i18n="mmIntro">الدخلة</span></button></div>
+  </div>
+  <div id="newgame" style="display:none">
   <p data-i18n="intro">ابنِ قلعتك، وأطعم شعبك، واصنع سلاحك، ودافع عن أرضك قدام جيش الناحية التانية من النهر.</p>
   <div class="sides">
     <button class="ay on" data-side="ay"><b data-i18n="s_ay">الأيوبيون</b><small data-i18n="sideAyText">مع صلاح الدين<br>حجر رملي وقباب وسيوف مقوّسة</small></button>
     <button class="cr" data-side="cr"><b data-i18n="s_cr">الصليبيون</b><small data-i18n="sideCrText">مع ريتشارد قلب الأسد<br>حجر جيري وقرميد ودروع</small></button>
   </div>
-  <button class="go cont" id="cont" style="display:none"><span data-i18n="continueGame">كمّل اللعبة المحفوظة</span><small id="cont-sub"></small></button>
+  <p class="note warn" id="new-warn" style="display:none" data-i18n="newWarn">⚠️ اللعبة المحفوظة هتتبدّل باللعبة الجديدة</p>
   <button class="go" id="go" data-i18n="start">ابدأ</button>
-  <button class="go alt" id="to-qb">⚔️ <span data-i18n="modeBattle">معركة سريعة</span></button>
+  <button class="go alt" id="new-back" data-i18n="back">↩ رجوع</button>
+  </div>
+  <button id="to-qb" style="display:none"></button>
   <p class="note" data-i18n="controls">اسحب بصباع واحد عشان تتحرك، وبصباعين عشان تقرّب وتلف.</p>
 </div></div>
 <div id="end"><div class="card"><h2></h2><p></p><button class="go" id="again" data-i18n="playAgain">العب تاني</button></div></div>
@@ -245,6 +292,6 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b25"></script>
+<script type="module" src="./realm/game.js?v=b28"></script>
 </body>
 </html>

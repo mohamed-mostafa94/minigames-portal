@@ -3,7 +3,7 @@
 // of each kind of figure is one instanced mesh, so a hundred and fifty men cost a few dozen draw
 // calls instead of thousands. The legs and arms swing on their own joints every frame.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b25';
+import { mergeGeos } from './world.js?v=b28';
 
 // ---------------------------------------------------------------- geometry kit
 function colored(geo, hex) {

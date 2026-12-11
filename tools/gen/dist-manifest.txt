@@ -1347,3 +1347,4 @@ proto/battle/models/crusader-review.glb
 proto/battle/models/worker-crowd-lod.glb
 proto/battle/realm/hero.js
 proto/battle/realm/life.js
+proto/battle/realm/progress.js

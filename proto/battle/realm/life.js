@@ -2,7 +2,7 @@
 // goats, camels in the dry country, fishing boats, clouds overhead and the winter rain.
 // Everything here is instanced or a single mesh, so it costs a few draw calls.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b25';
+import { mergeGeos } from './world.js?v=b28';
 
 function colored(geo, hex) {
     const g = geo.index ? geo.toNonIndexed() : geo;
@@ -190,6 +190,90 @@ export function createWeather(scene) {
                 p.needsUpdate = true;
                 rain.material.opacity = 0.55 * wet;
             }
+        }
+    };
+}
+
+// ---------------------------------------------------------------- the cities on the named fields
+// Jerusalem: a ring of pale walls and square towers round a crowd of flat roofs, a golden dome in the
+// middle. Acre: walls along the shore, a harbour tower, the port. Built once, as scenery.
+export function cityModel(kind, w, d, groundAt) {
+    const g = new THREE.Group();
+    const stone = new THREE.MeshStandardMaterial({ color: kind === 'acre' ? '#cdbb92' : '#d9ccae', roughness: 0.92 });
+    const dark = new THREE.MeshStandardMaterial({ color: '#a8977a', roughness: 0.95 });
+    const roof = new THREE.MeshStandardMaterial({ color: '#c7b896', roughness: 1 });
+    const gold = new THREE.MeshStandardMaterial({ color: '#e3b448', metalness: 0.75, roughness: 0.3 });
+    const lead = new THREE.MeshStandardMaterial({ color: '#7d8590', metalness: 0.4, roughness: 0.5 });
+    const box = (sx, sy, sz, m, x, z, y0 = 0) => { const b = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), m); b.position.set(x, groundAt(x, z) + y0 + sy / 2 - 0.3, z); b.castShadow = b.receiveShadow = true; g.add(b); return b; };
+    const hw = w / 2, hd = d / 2, H = 7;
+    // the walls with merlons, a square tower every few metres
+    const wallRun = (x0, z0, x1, z1) => {
+        const len = Math.hypot(x1 - x0, z1 - z0), n = Math.ceil(len / 3);
+        for (let i = 0; i < n; i++) {
+            const t = (i + 0.5) / n, x = x0 + (x1 - x0) * t, z = z0 + (z1 - z0) * t;
+            const seg = box(Math.abs(x1 - x0) > 0.1 ? len / n + 0.05 : 1.6, H, Math.abs(z1 - z0) > 0.1 ? len / n + 0.05 : 1.6, stone, x, z);
+            if (i % 2 === 0) box(0.7, 0.8, 0.7, stone, x, z, H);
+            if (i % 6 === 0) { box(4, H + 3, 4, stone, x, z); box(4.4, 0.5, 4.4, dark, x, z, H + 3); }
+        }
+    };
+    wallRun(-hw, -hd, hw, -hd); wallRun(hw, -hd, hw, hd); wallRun(hw, hd, -hw, hd); wallRun(-hw, hd, -hw, -hd);
+    // a gate in the south wall
+    box(6, H + 4, 4, stone, 0, hd); const arch = box(3, 4, 4.2, new THREE.MeshStandardMaterial({ color: '#2a2218' }), 0, hd + 0.05);
+    // the houses: flat roofs at different heights, a few small domes
+    let s = 7;
+    const r = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
+    for (let i = 0; i < 70; i++) {
+        const x = (r() - 0.5) * (w - 8), z = (r() - 0.5) * (d - 8);
+        if (kind === 'jerusalem' && Math.hypot(x, z) < 8) continue;
+        const sx = 2.5 + r() * 3, sz = 2.5 + r() * 3, sy = 3 + r() * 4;
+        box(sx, sy, sz, r() < 0.5 ? roof : stone, x, z);
+        if (r() < 0.2) { const dm = new THREE.Mesh(new THREE.SphereGeometry(Math.min(sx, sz) * 0.38, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), roof); dm.position.set(x, groundAt(x, z) + sy - 0.3, z); g.add(dm); }
+    }
+    if (kind === 'jerusalem') {
+        // the golden dome on its eight-sided hall, on a raised platform
+        box(18, 1.5, 18, dark, 0, 0);
+        const oct = new THREE.Mesh(new THREE.CylinderGeometry(5.2, 5.2, 5, 8), new THREE.MeshStandardMaterial({ color: '#3f6fa8', roughness: 0.6 }));
+        oct.position.set(0, groundAt(0, 0) + 1.2 + 2.5, 0); oct.castShadow = true; g.add(oct);
+        const drum = new THREE.Mesh(new THREE.CylinderGeometry(3.2, 3.2, 2, 16), stone); drum.position.set(0, oct.position.y + 3.5, 0); g.add(drum);
+        const dome = new THREE.Mesh(new THREE.SphereGeometry(3.4, 24, 14, 0, Math.PI * 2, 0, Math.PI / 2), gold); dome.position.set(0, drum.position.y + 1, 0); dome.scale.y = 1.15; dome.castShadow = true; g.add(dome);
+        // a grey dome to the south, the great church to the west
+        const d2 = new THREE.Mesh(new THREE.SphereGeometry(2.6, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2), lead); d2.position.set(2, groundAt(2, 12) + 6, 12); g.add(d2); box(8, 6, 6, stone, 2, 12);
+        box(7, 8, 10, stone, -14, -4); const d3 = new THREE.Mesh(new THREE.SphereGeometry(2.4, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2), lead); d3.position.set(-14, groundAt(-14, -4) + 7.7, -4); g.add(d3);
+        // the citadel tower by the west gate
+        box(6, 14, 6, stone, -hw + 4, hd - 6); box(6.6, 0.6, 6.6, dark, -hw + 4, hd - 6, 14);
+    } else {
+        // the tower of flies out on the harbour mole, the great tower of the citadel
+        box(8, 16, 8, stone, -hw + 5, -hd + 6); box(8.8, 0.6, 8.8, dark, -hw + 5, -hd + 6, 16);
+        for (let i = 0; i < 6; i++) box(3, 1.5, 3, dark, -hw - 4 - i * 3, 0, -1.2);
+        box(5, 11, 5, stone, -hw - 20, 0, -1.5);
+    }
+    return g;
+}
+
+// ---------------------------------------------------------------- the sandstorm
+// a wall of blowing sand round the camera: streaks of dust driven sideways, and the fog closes in
+export function createDust(scene) {
+    const N = 2400, pos = new Float32Array(N * 3), spd = new Float32Array(N);
+    for (let i = 0; i < N; i++) { pos[i * 3] = (Math.random() - 0.5) * 160; pos[i * 3 + 1] = Math.random() * 22; pos[i * 3 + 2] = (Math.random() - 0.5) * 160; spd[i] = 14 + Math.random() * 16; }
+    const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const c = document.createElement('canvas'); c.width = c.height = 32;
+    const x = c.getContext('2d'), gr = x.createRadialGradient(16, 16, 1, 16, 16, 15);
+    gr.addColorStop(0, 'rgba(226,196,140,0.9)'); gr.addColorStop(1, 'rgba(226,196,140,0)'); x.fillStyle = gr; x.fillRect(0, 0, 32, 32);
+    const mat = new THREE.PointsMaterial({ size: 1.4, map: new THREE.CanvasTexture(c), transparent: true, opacity: 0, depthWrite: false, color: '#e2c48c' });
+    const pts = new THREE.Points(geo, mat); pts.frustumCulled = false; pts.visible = false; scene.add(pts);
+    return {
+        tick(dt, k, camX, camZ, groundY) {
+            pts.visible = k > 0.02;
+            if (!pts.visible) return;
+            mat.opacity = 0.55 * k;
+            pts.position.set(camX, groundY, camZ);
+            const p = geo.attributes.position;
+            for (let i = 0; i < N; i++) {
+                let px = p.getX(i) + spd[i] * dt, pz = p.getZ(i) + spd[i] * 0.25 * dt;
+                if (px > 80) px -= 160; if (pz > 80) pz -= 160;
+                p.setX(i, px); p.setZ(i, pz);
+            }
+            p.needsUpdate = true;
         }
     };
 }
