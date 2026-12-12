@@ -9,7 +9,7 @@ page supplies the shell only (header, stage, share, footer), and the build
 refuses to write a page that fails the publish checks.
 """
 import json, re, sys, pathlib, html
-from urllib.parse import quote, urlencode, urlsplit, parse_qs
+from urllib.parse import quote, urlencode, urlsplit, parse_qs, urljoin
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DONOR = {'en': ROOT / 'game' / '1941-frozen-front' / 'index.html',
@@ -25,6 +25,7 @@ LBL = {'en': {'category': 'Category', 'players': 'Players', 'platform': 'Platfor
        'ar': {'category': 'التصنيف', 'players': 'اللاعبون', 'platform': 'المنصة', 'controls': 'التحكم'},
        'fr': {'category': 'Catégorie', 'players': 'Joueurs', 'platform': 'Plateforme', 'controls': 'Commandes'}}
 CATALOGUE = None
+MORE_LABEL = {"en": "More in", "ar": "المزيد في", "fr": "Dans la catégorie"}
 
 
 def _display_name(slug, lang):
@@ -127,6 +128,51 @@ def identity_errors(page, block, lang):
     return errs
 
 
+def category_errors(page, block, lang):
+    cat = block['category'].strip().lower()
+    expected = ('/' if lang == 'en' else '/' + lang + '/') + 'category/' + cat + '/'
+    canon = BASE + ('' if lang == 'en' else lang + '/') + 'game/' + block['slug'] + '/'
+    label = category_label(lang, cat)
+    errors = []
+    def links_ok(url):
+        u = urlsplit(urljoin(canon, html.unescape(url)))
+        return u.netloc == urlsplit(BASE).netloc and u.path == expected
+
+    for kind, region in [('visible breadcrumb', r'<nav class="crumbs"[^>]*>(.*?)</nav>'),
+                         ('More in', r'<div class="b2-nxhead">(.*?)</div>')]:
+        section = re.search(region, page, re.S)
+        links = re.findall(r'href="([^"]*category/[^"]*)"', section.group(1)) if section else []
+        if len(links) != 1 or not links_ok(links[0]):
+            errors.append(f'{kind} category href must target {expected}, got {links}')
+    scripts = re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)
+    try:
+        nodes = [item for raw in scripts for data in [json.loads(raw)]
+                 for item in (data if isinstance(data, list) else (data.get('@graph') or [data]))]
+    except (AttributeError, ValueError):
+        return errors + ['invalid JSON-LD']
+    crumbs = [el for item in nodes if item.get('@type') == 'BreadcrumbList'
+              for el in item.get('itemListElement', []) if el.get('position') == 2]
+    if len(crumbs) != 1 or not links_ok(crumbs[0].get('item', '')) or crumbs[0].get('name') != label:
+        errors.append(f'JSON-LD breadcrumb must target {expected} and name {label}')
+    games = [item for item in nodes if item.get('@type') == 'VideoGame']
+    if len(games) != 1 or games[0].get('genre') != label:
+        errors.append(f'JSON-LD VideoGame genre must be {label}')
+    faq = [item.get('mainEntity') for item in nodes if item.get('@type') == 'FAQPage']
+    if faq != [faq_schema(block['faq'][lang])]:
+        errors.append('JSON-LD FAQ disagrees with the block')
+    frames = re.findall(r'<iframe id="gameFrame" data-src="([^"]*)"', page)
+    p = parse_qs(urlsplit(html.unescape(frames[0])).query) if len(frames) == 1 else {}
+    width, height = block.get('player_size', [800, 600])
+    if p.get('w') != [str(width)] or p.get('h') != [str(height)]:
+        errors.append(f'gameFrame dimensions must equal {width}x{height} from the block')
+    return errors
+
+
+def faq_schema(pairs):
+    return [{'@type': 'Question', 'name': plain(q),
+             'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in pairs]
+
+
 def build(slug, lang, dest_root):
     b = json.loads((ROOT / 'tools' / 'gen' / 'games' / (slug + '.json')).read_text(encoding='utf-8'))
     s = DONOR[lang].read_text(encoding='utf-8')
@@ -137,6 +183,10 @@ def build(slug, lang, dest_root):
     cat = category_label(lang, cat_slug)
     prefix = '' if lang == 'en' else lang + '/'
     canon = '%s%sgame/%s/' % (BASE, prefix, slug)
+    cat_url = '%s%scategory/%s/' % (BASE, prefix, cat_slug)
+    player_w, player_h = b.get('player_size', [800, 600])
+    if not all(type(i) is int and i > 0 for i in (player_w, player_h)):
+        raise SystemExit(f'REFUSED {slug}/{lang}: invalid player_size')
 
     # ---- identity: every slot from the block
     s = re.sub(r'<title>.*?</title>', lambda m: '<title>%s</title>' % html.escape(meta['title']), s, count=1, flags=re.S)
@@ -158,14 +208,14 @@ def build(slug, lang, dest_root):
     # ---- breadcrumb: one category, the same one as everywhere else
     s = re.sub(r'(?s)<nav class="crumbs".*?</nav>',
                '<nav class="crumbs" aria-label="breadcrumb"><a href="%s">Box Games</a> › '
-               '<a href="%scategory/racing/">%s</a> › <span>%s</span></nav>'
-               % (BASE, BASE, cat, html.escape(name)), s, count=1)
+               '<a href="%s">%s</a> › <span>%s</span></nav>'
+               % (BASE + prefix, cat_url, cat, html.escape(name)), s, count=1)
 
     # ---- stage: h1, lede, embed, poster, logo
     s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % html.escape(name), s, count=1, flags=re.S)
     s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % html.escape(b['lede'][lang]), s, count=1, flags=re.S)
     depth = '../../' if lang == 'en' else '../../../'
-    embed = depth + 'play-ext/?' + urlencode({'u': b['embed'], 't': name, 'w': 800, 'h': 600, 'l': lang, 'nr': 1})
+    embed = depth + 'play-ext/?' + urlencode({'u': b['embed'], 't': name, 'w': player_w, 'h': player_h, 'l': lang, 'nr': 1})
     s = re.sub(r'(<iframe id="gameFrame" data-src=")[^"]*(")', lambda m: m.group(1) + embed + m.group(2), s, count=1)
     s = re.sub(r'(<iframe[^>]*title=")[^"]*(")', lambda m: m.group(1) + html.escape(name) + m.group(2), s, count=1)
     from PIL import Image as _Im
@@ -229,7 +279,7 @@ def build(slug, lang, dest_root):
 
     # ---- related block: same category only
     s = re.sub(r'(?s)(<div class="b2-nxhead">)(.*?)(</div>)',
-               lambda m: m.group(1) + '<h2>More in %s</h2>' % cat + m.group(3), s, count=1)
+               lambda m: m.group(1) + '<h2>%s <a href="%s">%s</a></h2>' % (MORE_LABEL[lang], cat_url, cat) + m.group(3), s, count=1)
 
     # ---- structured data
     m = re.search(r'(?s)<script type="application/ld\+json">(.*?)</script>', s)
@@ -242,15 +292,16 @@ def build(slug, lang, dest_root):
             it['url'] = canon
             it['image'] = [b['og_image']]
             it['alternateName'] = [name.lower()]
-            if 'genre' in it:
-                it['genre'] = cat
+            it['genre'] = cat
         if it.get('@type') == 'BreadcrumbList':
             for el in it.get('itemListElement', []):
                 if el.get('position') == 2:
                     el['name'] = cat
-                    el['item'] = '%scategory/racing/' % BASE
+                    el['item'] = cat_url
                 if el.get('position') == 3:
                     el['name'] = name
+        if it.get('@type') == 'FAQPage':
+            it['mainEntity'] = faq_schema(b['faq'][lang])
     s = s[:m.start(1)] + json.dumps(data, ensure_ascii=False) + s[m.end(1):]
 
     # ---- share links say this game's name, in every language
@@ -313,7 +364,7 @@ def build(slug, lang, dest_root):
                              % (slug, lang, bad, scan[max(0, i - 70):i + 50].replace('\n', ' ')))
 
     # ---- publish checks: refuse rather than emit a bad page
-    errs = identity_errors(s, b, lang)
+    errs = identity_errors(s, b, lang) + category_errors(s, b, lang)
     mm = re.search(r'(?s)<main\b.*?</main>', s)
     if not mm:
         errs.append('no balanced <main>')
@@ -339,22 +390,6 @@ def build(slug, lang, dest_root):
     for ref in set(re.findall(r'(?:src|srcset|href)="((?:\.\./)+assets/[^"?\s]+)', s)):
         if not (ROOT / OUT[lang] / slug / ref).resolve().exists():
             errs.append('missing asset %s' % ref)
-    cats = set()
-    crumb = re.search(r'(?s)<nav class="crumbs".*?</nav>', s)
-    if crumb:
-        for c in ('Shooting', 'Arcade', 'Racing', 'Puzzle', 'Sports', 'Action', 'Adventure', 'Strategy', 'Casual', 'Board'):
-            if re.search(r'\b%s\b' % c, crumb.group(0)):
-                cats.add(c)
-    tds_now = re.findall(r'<td style="[^"]*">(.*?)</td>', s, re.S)
-    if tds_now:
-        cats.add(plain(tds_now[0]))
-    more = re.search(r'More in ([^<]+)<', s)
-    if more:
-        cats.add(more.group(1).strip())
-    if len(cats) > 1:
-        errs.append('category disagrees: %s | crumb=%r cell=%r more=%r'
-                    % (sorted(cats), plain(crumb.group(0))[:80] if crumb else None,
-                       plain(tds[0].group(2)) if tds else None, more.group(1) if more else None))
     if errs:
         raise SystemExit('REFUSED %s/%s:\n  - %s' % (slug, lang, '\n  - '.join(errs)))
 
