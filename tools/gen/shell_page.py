@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""Build a game page on the new shell - one path for the page shape, whatever the source.
+
+Called by build_gm (GameMonetize and hand-specced games) so a game from any provider lands on the
+same shell build_pack_pages clones. A page that already exists keeps its prose word for word; a
+brand-new game gets the shell without prose, because nobody wrote any.
+
+Slots are filled from the old page; everything else comes from the shell. After each build the
+result is asserted: no trace of the donor, and every referenced asset must exist on disk.
+"""
+
+import json, re, sys, pathlib, glob
+from urllib.parse import quote, unquote
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+SHELL = {l: ROOT / ('' if l == 'en' else l + '/') / 'game' / '1941-frozen-front' / 'index.html'
+         for l in ('en', 'ar', 'fr')}
+OUT = {'en': 'game', 'ar': 'ar/game', 'fr': 'fr/game'}
+ORIENT = {'en': ('Landscape', 'Portrait'), 'ar': ('أفقي', 'عمودي'), 'fr': ('Paysage', 'Portrait')}
+PUB = {'html5.gamemonetize.co': 'GameMonetize', 'play.gamepix.com': 'GamePix'}
+
+
+def grab(pat, text, what):
+    m = re.search(pat, text, re.S)
+    if not m:
+        raise SystemExit('missing %s' % what)
+    return m
+
+
+DUPES = []
+
+
+def build(slug, lang, dest_root, row=None, source=None):
+    src_path = pathlib.Path(source) if source else (ROOT / OUT[lang] / slug / 'index.html')
+    old = src_path.read_text(encoding='utf-8') if src_path.exists() else None
+    s = SHELL[lang].read_text(encoding='utf-8')
+
+    # ---------- from the old page ----------
+    crumbs_old = grab(r'<nav class="crumbs".*?</nav>', old, 'crumbs').group(0)
+    name = grab(r'<span>([^<]*)</span>', crumbs_old, 'name').group(1).strip()
+    cat = grab(r'/category/([a-z-]+)/', crumbs_old, 'cat').group(1)
+    catlab = grab(r'/category/[a-z-]+/">([^<]*)</a>', crumbs_old, 'cat label').group(1)
+    h1 = grab(r'<h1[^>]*>(.*?)</h1>', old, 'h1').group(1)
+    lede = grab(r'<p class="(?:lede|b2-glede)">(.*?)</p>', old, 'lede').group(1)
+    article = grab(r'<div class="article">(.*?)</div>\s*(?=<div class="faq")', old, 'article').group(1)
+    faq = grab(r'<div class="faq">(.*?</details>)', old, 'faq').group(1)
+    title = grab(r'<title>(.*?)</title>', old, 'title').group(1)
+    desc = grab(r'<meta name="description" content="([^"]*)"', old, 'description').group(1)
+    can = grab(r'<link rel="canonical" href="([^"]*)"', old, 'canonical').group(1)
+    poster = grab(r'<img class="poster-bg" src="([^"]+)" width="(\d+)" height="(\d+)"', old, 'poster')
+    psrc, pw, ph = poster.group(1), int(poster.group(2)), int(poster.group(3))
+    logo = re.search(r'<img[^>]*class="poster-logo"[^>]*src="([^"]+)"', old)
+    lsrc = logo.group(1) if logo else None
+    embed = grab(r'<iframe[^>]*data-src="([^"]+)"', old, 'embed').group(1)
+    host = unquote(grab(r'[?&]u=([^&"]+)', embed, 'embed url').group(1))
+    host = re.sub(r'^https?://', '', host).split('/')[0]
+    publisher = PUB.get(host) or ('Box Games' if host == 'boxgames.online' else None)
+    if not publisher:
+        raise SystemExit('%s: unknown publisher host %s' % (slug, host))
+    rows = re.findall(r'<div class="info-row"><b>([^<]*)</b><span>(.*?)</span></div>', old, re.S)
+    facts = {k.strip(): re.sub(r'\s+', ' ', v).strip() for k, v in rows}
+    ctrls = re.findall(r'<div class="ctrl"><span>([^<]*)</span><span>(.*?)</span></div>', old, re.S)
+    orient = ORIENT[lang][0 if pw >= ph else 1]
+
+    # ---------- poster, logo, embed ----------
+    s = s.replace('/assets/posters/1941-frozen-front-l.webp', psrc)
+    s = re.sub(r'(class="poster-bg[^"]*"[^>]*?)width="\d+" height="\d+"',
+               lambda m: '%swidth="%d" height="%d"' % (m.group(1), pw, ph), s)
+    if lsrc:
+        s = re.sub(r'(class="poster-logo"[^>]*?)src="[^"]*"', lambda m: '%ssrc="%s"' % (m.group(1), lsrc), s)
+    else:
+        s = re.sub(r'<img[^>]*class="poster-logo"[^>]*>', '', s)
+    s = re.sub(r'data-src="[^"]*play-ext[^"]*"', lambda m: 'data-src="%s"' % embed, s, count=1)
+    s = re.sub(r'--posr:\d+/\d+', '--posr:%d/%d' % (pw, ph), s, count=1)
+
+    # ---------- facts table: labels stay as the shell writes them, values come from the old page ----------
+    labels = re.findall(r'<th scope="row"[^>]*>([^<]*)</th>', s)
+    if len(labels) != 5:
+        raise SystemExit('%s: %d fact rows, expected 5' % (lang, len(labels)))
+    vals = []
+    for lab in labels:
+        low = lab.strip().lower()
+        if low in ('genre', 'الفئة', 'category', 'catégorie'):
+            vals.append(catlab)
+        elif low in ('plays on', 'fonctionne sur', 'يعمل على', 'platform', 'plateforme'):
+            vals.append(next((v for k, v in facts.items()
+                              if k.lower() in ('platform', 'plateforme', 'الجهاز')), None))
+        elif low in ('الشاشة', 'screen', 'écran'):
+            vals.append(orient)
+        elif low in ('السعر', 'price', 'prix'):
+            vals.append(next((v for k, v in facts.items() if k.lower() in ('price', 'prix', 'السعر')), None))
+        elif low in ('الناشر', 'publisher', 'éditeur'):
+            vals.append(publisher)
+        else:
+            vals.append(None)
+    # a page that is already on the new shell has no info-rows to read: fall back to the
+    # same values every pack page carries, which are the provider's own, not invented
+    PLAT = {'en': 'Browser - mobile and desktop', 'ar': 'المتصفّح - هاتف وحاسب',
+            'fr': 'Navigateur - téléphone et ordinateur'}
+    PRICE = {'en': 'Free, no download', 'ar': 'مجاني', 'fr': 'Gratuit'}
+    vals = [v if v is not None else fallback for v, fallback in
+            zip(vals, (catlab, PLAT[lang], orient, PRICE[lang], publisher))]
+    if None in vals:
+        raise SystemExit('%s/%s: unfilled fact row %s' % (slug, lang, vals))
+    tds = list(re.finditer(r'(<td style="[^"]*">)(.*?)(</td>)', s))
+    if len(tds) != 5:
+        raise SystemExit('%s: %d fact cells, expected 5' % (lang, len(tds)))
+    for m, v in zip(reversed(tds), reversed(vals)):
+        s = s[:m.start(2)] + v + s[m.end(2):]
+
+    # ---------- controls ----------
+    if ctrls:
+        new = ''.join('<div class="ctrl"><span>%s</span><span>%s</span></div>' % (a, b) for a, b in ctrls)
+        s = re.sub(r'(<div class="b2-ctl"><h2>[^<]*</h2>).*?(</div>\s*(?=<div class="b2-nxhead"))',
+                   lambda m: m.group(1) + new + m.group(2), s, count=1, flags=re.S)
+
+    # ---------- the shell carries the writer block twice on 22 pages: keep one ----------
+    def block_end(text, start):
+        depth = 0
+        for m in re.finditer(r'<div\b|</div>', text[start:]):
+            if m.group(0) == '</div>':
+                depth -= 1
+                if depth == 0:
+                    return start + m.end()
+            else:
+                depth += 1
+        raise SystemExit('unbalanced div at %d' % start)
+
+    for cls in ('article', 'faq'):
+        starts = [m.start() for m in re.finditer(r'<div class="%s">' % cls, s)]
+        if len(starts) > 1:
+            DUPES.append((slug, lang, cls, len(starts)))
+            for st in reversed(starts[1:]):
+                s = s[:st] + s[block_end(s, st):]
+
+    # ---------- prose ----------
+    s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % h1, s, count=1, flags=re.S)
+    s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % lede, s, count=1, flags=re.S)
+    s = re.sub(r'<div class="article">.*?</div>\s*(?=<div class="faq")',
+               lambda m: '<div class="article">%s</div>\n' % article, s, count=1, flags=re.S)
+    s = re.sub(r'<div class="faq">.*?</details>', lambda m: '<div class="faq">%s' % faq, s, count=1, flags=re.S)
+
+    # ---------- identity ----------
+    s = re.sub(r'<div class="b2-k">[^<]*</div>', lambda m: '<div class="b2-k">%s</div>' % catlab, s, count=1)
+    s = re.sub(r'<span class="chip">[^<]*</span>', lambda m: '<span class="chip">%s</span>' % catlab, s, count=1)
+    s = re.sub(r'<div class="b2-gcard([^>]*?)data-name="[^"]*"',
+               lambda m: '<div class="b2-gcard%sdata-name="%s"' % (m.group(1), name.replace('"', '&quot;')), s, count=1)
+    sep = grab(r'</a>\s*([‹›])\s*<a', s, 'crumb separator').group(1)
+    s = re.sub(r'<nav class="crumbs".*?</nav>',
+               lambda m: '<nav class="crumbs" aria-label="breadcrumb"><a href="%s">%s</a> %s '
+                         '<a href="%s">%s</a> %s <span>%s</span></nav>'
+                         % (grab(r'<a href="([^"]*)">', m.group(0), 'crumb home').group(1),
+                            grab(r'<a href="[^"]*">([^<]*)</a>', m.group(0), 'crumb home label').group(1),
+                            sep,
+                            'https://boxgames.online%s/category/%s/' % ('' if lang == 'en' else '/' + lang, cat),
+                            catlab, sep, name),
+               s, count=1, flags=re.S)
+
+    # ---------- head ----------
+    s = re.sub(r'<title>.*?</title>', lambda m: '<title>%s</title>' % title, s, count=1, flags=re.S)
+    s = re.sub(r'<meta name="description" content="[^"]*"(?=>)',
+               lambda m: '<meta name="description" content="%s"' % desc.replace('"', '&quot;'), s, count=1)
+    s = re.sub(r'<link rel="canonical" href="[^"]*"', lambda m: '<link rel="canonical" href="%s"' % can, s, count=1)
+    for prop in ('og:title', 'twitter:title'):
+        s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % re.escape(prop),
+                   lambda m: m.group(1) + title.replace('"', '&quot;') + m.group(2), s)
+    for prop in ('og:description', 'twitter:description', 'twitter:image:alt'):
+        s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % re.escape(prop),
+                   lambda m: m.group(1) + (desc if 'description' in prop else name).replace('"', '&quot;') + m.group(2), s)
+    s = re.sub(r'(<meta (?:property|name)="(?:og:url|twitter:url)" content=")[^"]*(")',
+               lambda m: m.group(1) + can + m.group(2), s)
+    abs_poster = psrc if psrc.startswith('http') else 'https://boxgames.online/' + re.sub(r'^(\.\./)+', '', psrc).lstrip('/')
+    for prop in ('og:image', 'twitter:image'):
+        s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % re.escape(prop),
+                   lambda m: m.group(1) + abs_poster + m.group(2), s)
+    s = re.sub(r'(<meta property="og:image:alt" content=")[^"]*(")',
+               lambda m: m.group(1) + name.replace('"', '&quot;') + m.group(2), s)
+
+    # ---------- share links ----------
+    enc_url = quote(can, safe='')
+    enc_txt = quote(re.sub(r'<[^>]+>', '', h1).strip(), safe='')
+    s = re.sub(r'https%3A%2F%2Fboxgames\.online%2F[a-z%0-9-]*(?:%2F[a-z0-9-]+){2,}%2F', enc_url, s)
+    s = re.sub(r'(?<=[?&]text=)[^"&]*(?=["&])', enc_txt, s)
+
+    # ---------- JSON-LD ----------
+    def fix_graph(mm):
+        try:
+            d = json.loads(mm.group(1))
+        except Exception:
+            return mm.group(0)
+        for n in d.get('@graph', []):
+            if n.get('@type') == 'VideoGame':
+                n['name'] = name
+                n['url'] = can
+                n['image'] = [abs_poster]
+                n.pop('alternateName', None)
+                if 'applicationCategory' in n:
+                    n['applicationCategory'] = catlab
+            if n.get('@type') == 'BreadcrumbList':
+                for it in n.get('itemListElement', []):
+                    if it.get('position') == 2 and isinstance(it.get('item'), dict):
+                        it['item']['name'] = catlab
+                        it['item']['@id'] = 'https://boxgames.online%s/category/%s/' % (
+                            '' if lang == 'en' else '/' + lang, cat)
+                    if it.get('position') == 3:
+                        it['name'] = name
+        return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>'
+    s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', fix_graph, s, count=1, flags=re.S)
+
+    # ---------- last: donor identity ----------
+    s = s.replace('1941-frozen-front', slug).replace('1941 Frozen Front', name)
+    s = s.replace('1941%20Frozen%20Front', quote(name, safe=''))
+
+    # ---------- assertions ----------
+    if s.count('class="article"') != 1 or s.count('class="faq"') != 1:
+        raise SystemExit('%s/%s: %d article / %d faq blocks, expected 1 each'
+                         % (slug, lang, s.count('class="article"'), s.count('class="faq"')))
+    shell_art = grab(r'<div class="article">(.*?)</div>\s*(?=<div class="faq")',
+                     SHELL[lang].read_text(encoding='utf-8'), 'shell article').group(1)
+    shell_words = re.findall(r'\S+', re.sub(r'<[^>]+>', ' ', shell_art))
+    shingles = {' '.join(shell_words[i:i + 8]) for i in range(0, max(0, len(shell_words) - 8), 4)}
+    plain = ' '.join(re.findall(r'\S+', re.sub(r'<[^>]+>', ' ', s)))
+    for sh in shingles:
+        if sh in plain:
+            raise SystemExit('%s/%s: donor prose survived: %r' % (slug, lang, sh[:60]))
+    for bad in ('1941', 'Frozen', 'frozen-front', 'gamepix.com%2F1941'):
+        if bad in s:
+            raise SystemExit('%s/%s: donor string survived: %r' % (slug, lang, bad))
+    if can not in s:
+        raise SystemExit('%s/%s: canonical missing' % (slug, lang))
+    for ref in re.findall(r'(?:src|href)="((?:\.\./)+assets/[^"?]+)', s):
+        p = ROOT / OUT[lang] / slug / ref
+        if not p.exists():
+            raise SystemExit('%s/%s: missing asset %s' % (slug, lang, ref))
+
+    dest = pathlib.Path(dest_root) / OUT[lang] / slug / 'index.html'
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(s, encoding='utf-8')
+    return dest
+
+
+if __name__ == '__main__':
+    out = sys.argv[1]
+    for slug in sys.argv[2:]:
+        for lang in ('en', 'ar', 'fr'):
+            print('built', build(slug, lang, out))
+    if DUPES:
+        print('duplicate writer blocks collapsed:', DUPES)

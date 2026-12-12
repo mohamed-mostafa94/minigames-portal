@@ -2608,6 +2608,29 @@ TAGLBL = {"en": "More box games", "ar": "\u0627\u0644\u0645\u0632\u064a\u062f \u
 
 
 def build(slug, lang, dry=False):
+    """Build one page on the new shell.
+
+    The old .tpl templates carried class="layout", so every page they wrote came out in the
+    shape the site no longer uses. A page that already exists keeps its own prose word for
+    word through shell_page; a game with no page yet goes through build_pack_pages, which is
+    the same shell without prose. One path for the shape, whatever the provider.
+    """
+    spec = SPECS[slug]
+    row = {"slug": slug, "cat": spec["cat"], "u": spec["embed"], "title": spec["title"],
+           "w": spec["w"], "h": spec["h"], "host": spec.get("host", "")}
+    dest = ROOT / OUT[lang] / slug / "index.html"
+    import shell_page
+    if dest.exists():
+        out = shell_page.build(slug, lang, ROOT, row=row, source=dest)
+        print(f"  {lang}: {out} (new shell, prose kept)")
+        return out
+    import build_pack_pages
+    out = build_pack_pages.build(row, lang)
+    print(f"  {lang}: {out} (new shell, no prose)")
+    return out
+
+
+def _legacy_build(slug, lang, dry=False):
     spec = SPECS[slug]
     p = parse_copy(slug, lang)
     if p is None:
