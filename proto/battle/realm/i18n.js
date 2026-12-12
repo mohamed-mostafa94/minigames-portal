@@ -352,6 +352,8 @@ const T = {
     selBoxed: ['اخترت {0} راجل — دوس على الأرض أو العدو', '{0} men chosen — tap the ground or the enemy', '{0} hommes choisis', '已选{0}人——点地面或敌人', '{0}人を選択——地面か敵をタップ', '{0} orang dipilih'],
     vetNow: ['⚔️ جنودك بقوا قدامى: دروع زرد وخوذ!', '⚔️ Your men are veterans now: mail and helmets!', '⚔️ Vos hommes sont vétérans : mailles et casques !', '⚔️ 你的士兵成了老兵：锁甲与头盔！', '⚔️ 古参兵に：鎖帷子と兜！', '⚔️ Pasukanmu kini veteran: zirah dan helm!'],
     eliteNow: ['👑 جنود النخبة: عباءات ودروع مدهّبة!', '👑 Elite troops: cloaks and gilded shields!', '👑 Troupes d’élite : capes et boucliers dorés !', '👑 精锐部队：披风与镀金盾！', '👑 精鋭：マントと金の盾！', '👑 Pasukan elite: jubah dan perisai emas!'],
+    selCleared: ['اتلغى التحديد — على الكمبيوتر: كليك يمين علشان تحرّك الجنود', 'Selection cleared — on a computer, right-click to send the men', 'Sélection annulée — clic droit pour envoyer', '已取消选择——电脑上用右键下令', '選択解除——PCでは右クリックで命令', 'Pilihan dibatalkan — klik kanan untuk mengirim'],
+    aSelHintPC: ['كليك يمين على الأرض يروحوا لها أو على العدو يهجموا · كليك شمال يلغي التحديد', 'Right-click the ground to send them or an enemy to attack · left-click to clear', 'Clic droit : envoyer ou attaquer · clic gauche : annuler', '右键地面移动或点敌人进攻 · 左键取消', '右クリックで移動・攻撃、左クリックで解除', 'Klik kanan untuk kirim/serang · klik kiri untuk batal'],
     uiTiny: ['صغير جدًا', 'Tiny', 'Très petit', '很小', 'とても小さい', 'Sangat kecil'],
     orient: ['وضع الشاشة', 'Screen', 'Écran', '屏幕方向', '画面の向き', 'Layar'],
     orLand: ['بالعرض', 'Landscape', 'Paysage', '横屏', '横', 'Lanskap'], orPort: ['بالطول', 'Portrait', 'Portrait', '竖屏', '縦', 'Potret'], orAuto: ['يلف مع الموبايل', 'Turns with the phone', 'Suit le téléphone', '跟随手机', '端末に合わせる', 'Ikuti ponsel'],

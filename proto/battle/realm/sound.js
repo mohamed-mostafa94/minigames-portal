@@ -26,6 +26,27 @@ export function start(ac) {
     src.connect(lp).connect(windGain).connect(out); src.start();
 }
 export function listen(x, z, yaw, dist) { listener = { x, z, yaw, dist }; if (windGain && ctx) windGain.gain.setTargetAtTime(0.006 + Math.min(1, dist / 160) * 0.014, ctx.currentTime, 1.5); }
+// ---- beds: long soft sounds under everything, each with a level set from what is near the camera
+// waves on the shore, leaves in the wind among trees, and the far roar of a battle (no clangs: a murmur)
+const beds = {};
+function bed(name, make) {
+    if (beds[name] || !ctx) return beds[name];
+    const g = ctx.createGain(); g.gain.value = 0;
+    make(g); g.connect(out);
+    return (beds[name] = g);
+}
+function loopNoise(dest, type, f, q) { const s = ctx.createBufferSource(); s.buffer = noise; s.loop = true; s.playbackRate.value = 0.7 + Math.random() * 0.2; const b = ctx.createBiquadFilter(); b.type = type; b.frequency.value = f; b.Q.value = q; s.connect(b).connect(dest); s.start(0, Math.random() * 1.5); return b; }
+function swell(param, base, depth, rate) { const o = ctx.createOscillator(); o.frequency.value = rate; const d = ctx.createGain(); d.gain.value = depth; o.connect(d).connect(param); param.value = base; o.start(); }
+export function ambience(water, trees, battle) {
+    if (!ctx || muted) return;
+    const t = ctx.currentTime;
+    const w = bed('waves', g => { const m = ctx.createGain(); swell(m.gain, 0.6, 0.4, 0.11); loopNoise(m, 'lowpass', 520, 0.6); m.connect(g); });
+    const l = bed('leaves', g => { const m = ctx.createGain(); swell(m.gain, 0.5, 0.45, 0.07); loopNoise(m, 'bandpass', 2400, 0.4); m.connect(g); });
+    const b = bed('battle', g => { const m = ctx.createGain(); swell(m.gain, 0.7, 0.25, 0.23); loopNoise(m, 'lowpass', 340, 0.8); loopNoise(m, 'bandpass', 700, 1.6); m.connect(g); });
+    w.gain.setTargetAtTime(0.05 * water, t, 1.2);
+    l.gain.setTargetAtTime(0.022 * trees, t, 1.5);
+    b.gain.setTargetAtTime(0.09 * battle, t, 1.0);
+}
 
 // where a sound sits: its loudness and its pan, or null when it is too far to hear
 function place(x, z, reach = 42) {

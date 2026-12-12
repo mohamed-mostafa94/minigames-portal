@@ -3,22 +3,22 @@
 // and how a man walks lives here: the height of the ground, the grid and the path finder.
 import * as THREE from '../three.module.js?v=b11dec-a';
 
-export const HALF = 160;             // the map runs from -160 to 160 on both axes (metres)
+export const HALF = 208;             // the map runs from -208 to 208 on both axes (metres)
 export const CELL = 2;               // one grid cell is 2 x 2 m
 export const N = (HALF * 2) / CELL;  // 160 cells a side
 export const WATER_Y = -0.62;
 
 // the two seats. +z is south, toward the camera's default view
 export const SEATS = [
-    { x: -46, z: 46 },   // the player, south-west of the river
-    { x: 46, z: -46 }    // the computer, north-east
+    { x: -72, z: 72 },   // the player, south-west of the river
+    { x: 72, z: -72 }    // the computer, north-east: some 200 m between the two castles
 ];
 // ---------------------------------------------------------------- the land itself
 // The castle game is played on the green river valley. A quick battle may be fought on the dry hills of
 // Hattin, round the walled hill of Jerusalem, or on the sea coast at Acre (?map=hattin|jerusalem|acre).
 const MAPS = {
-    green: { river: true, ponds: [{ x: -74, z: 60, r: 10 }, { x: 74, z: -60, r: 10 }, { x: -118, z: -96, r: 15 }, { x: 118, z: 96, r: 15 }, { x: -40, z: 130, r: 9 }, { x: 40, z: -130, r: 9 }],
-        iron: [{ x: -14, z: 80, r: 12 }, { x: 14, z: -80, r: 12 }, { x: -128, z: 34, r: 14 }, { x: 128, z: -34, r: 14 }], hills: [], rough: 1, trees: 1,
+    green: { river: true, ponds: [{ x: -104, z: 96, r: 10 }, { x: 104, z: -96, r: 10 }, { x: -118, z: -96, r: 15 }, { x: 118, z: 96, r: 15 }, { x: -40, z: 150, r: 9 }, { x: 40, z: -150, r: 9 }, { x: -170, z: -40, r: 13 }, { x: 170, z: 40, r: 13 }],
+        iron: [{ x: -30, z: 104, r: 12 }, { x: 30, z: -104, r: 12 }, { x: -150, z: 50, r: 14 }, { x: 150, z: -50, r: 14 }], hills: [], rough: 1, trees: 1,
         pal: { a: [118, 130, 70], b: [150, 146, 86], dry: [180, 160, 108] }, tuft: 0.16,
         spots: [[-85, -72], [45, -72], [-20, -108], [-20, -40]], mid: [-20, -72], clear: [-112, -124, 72, -30] },
     // dry limestone hills, two horns in the middle, only a few wells and the lake far off in the north-east
@@ -43,7 +43,7 @@ export const PONDS = CFG.ponds;
 export const IRON_HILLS = CFG.iron;
 // the shoreline of the sea at Acre, a little ragged
 export function seaX(z) { return CFG.sea === undefined ? -1e9 : CFG.sea + 7 * Math.sin(z * 0.028) + 3 * Math.sin(z * 0.09 + 2); }
-export const FORDS = [{ x: -26 }, { x: 34 }, { x: -112 }, { x: 108 }];
+export const FORDS = [{ x: -26 }, { x: 34 }, { x: -112 }, { x: 108 }, { x: -172 }, { x: 168 }];
 
 // ---------------------------------------------------------------- noise
 let seed = 1337;
@@ -246,7 +246,7 @@ function pop() {
     return top;
 }
 // passable(k) returns the extra cost of the cell, or -1 when it is closed
-export function findPath(sx, sz, tx, tz, passable, maxNodes = 26000) {
+export function findPath(sx, sz, tx, tz, passable, maxNodes = 42000) {
     const [si, sj] = cellOf(sx, sz), [ti, tj] = cellOf(tx, tz);
     const start = idx(si, sj), goal = idx(ti, tj);
     run++;
@@ -305,7 +305,7 @@ function lerp3(a, b, t) { return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1])
 // sand and mud at the water, red clay on the banks, grey rock on the iron hills, and trodden
 // earth where the castles stand
 function groundTexture() {
-    const S = 1536;
+    const S = 1792;
     return canvasTex(S, S, (ctx) => {
         const img = ctx.createImageData(S, S);
         const grassA = CFG.pal.a, grassB = CFG.pal.b, dry = CFG.pal.dry, sand = [204, 186, 140],
@@ -369,7 +369,7 @@ function detailTexture() {
 }
 
 export function buildTerrain() {
-    const geo = new THREE.PlaneGeometry(HALF * 2, HALF * 2, 240, 240);
+    const geo = new THREE.PlaneGeometry(HALF * 2, HALF * 2, 300, 300);
     geo.rotateX(-Math.PI / 2);
     const pos = geo.attributes.position;
     for (let i = 0; i < pos.count; i++) pos.setY(i, groundHeight(pos.getX(i), pos.getZ(i)));
@@ -463,7 +463,7 @@ export function plantTrees() {
         if (rng() < p) want.push([x + (rng() - 0.5) * 1.4, z + (rng() - 0.5) * 1.4, kind, k]);
     }
     // two woods kept close to each seat, so the first woodcutter has work within reach
-    const woods = MAP === 'green' ? [[-72, 26], [-22, 30], [72, -26], [22, -30]] : [];
+    const woods = MAP === 'green' ? [[-98, 52], [-48, 56], [98, -52], [48, -56]] : [];
     for (const [wx, wz] of woods) for (let n = 0; n < 34; n++) {
         const a = rng() * Math.PI * 2, r = Math.sqrt(rng()) * 11;
         const x = wx + Math.cos(a) * r, z = wz + Math.sin(a) * r;
@@ -483,35 +483,55 @@ export function plantTrees() {
 }
 
 function mergedTreeParts() {
-    // the pine: a dark crown in three lumps; the oak: a rounder, lighter crown; the palm: a
-    // ringed trunk and a fan of fronds. Every part is one geometry with vertex colour.
+    // Aleppo pine: a leaning trunk with bare branches up to a broad, flat-topped crown of separate tufts;
+    // oak: a stout trunk and a full crown of many rounded clumps; date palm: a ringed, curving trunk, a
+    // shock of long drooping fronds and hanging dates. Crowns are shaded darker underneath, lighter on top.
     const parts = {};
-    const trunk = new THREE.CylinderGeometry(0.16, 0.28, 3.2, 7, 1); trunk.translate(0, 1.6, 0);
-    const crownP = new THREE.IcosahedronGeometry(1.7, 1); crownP.scale(1.25, 0.75, 1.25); crownP.translate(0, 3.9, 0);
-    const crownP2 = new THREE.IcosahedronGeometry(1.2, 1); crownP2.scale(1.2, 0.7, 1.1); crownP2.translate(0.7, 4.6, 0.3);
-    const crownO = new THREE.IcosahedronGeometry(1.9, 1); crownO.scale(1.1, 0.85, 1.1); crownO.translate(0, 3.6, 0);
-    jitter(crownP, 0.22); jitter(crownP2, 0.2); jitter(crownO, 0.28);
-    parts.trunk = trunk;
-    parts.pine = mergeGeos([crownP, crownP2]);
-    parts.oak = crownO;
-    const palmTrunk = new THREE.CylinderGeometry(0.17, 0.24, 5.2, 7, 6); palmTrunk.translate(0, 2.6, 0);
+    const shade = (g, y0, y1, lo = 0.62, hi = 1.12) => {
+        const p = g.attributes.position, c = new Float32Array(p.count * 3);
+        for (let i = 0; i < p.count; i++) { const k = Math.max(0, Math.min(1, (p.getY(i) - y0) / (y1 - y0))); const v = lo + (hi - lo) * k; c[i * 3] = v; c[i * 3 + 1] = v; c[i * 3 + 2] = v * 0.96; }
+        g.setAttribute('color', new THREE.BufferAttribute(c, 3)); return g;
+    };
+    const branch = (len, r, x, y, z, ry, rz) => { const b = new THREE.CylinderGeometry(r * 0.55, r, len, 5); b.translate(0, len / 2, 0); b.rotateZ(rz); b.rotateY(ry); b.translate(x, y, z); return b; };
+    // trunks with their branches (shared by pine and oak; the crown sits on top)
+    const trunk = new THREE.CylinderGeometry(0.15, 0.3, 3.4, 7, 3); trunk.translate(0, 1.7, 0);
+    { const p = trunk.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i); p.setX(i, p.getX(i) + Math.sin(y * 0.9) * 0.08 + y * 0.05); } }
+    parts.trunk = mergeGeos([trunk, branch(1.5, 0.09, 0.15, 2.4, 0, 0.4, -0.9), branch(1.3, 0.08, 0.15, 2.7, 0, 2.6, -0.85), branch(1.2, 0.07, 0.15, 3.0, 0, 4.4, -0.8)]);
+    // pine crown: an umbrella of flattened tufts at two levels
+    const tufts = [];
+    const tuft = (r, x, y, z, sy = 0.45) => { const g = new THREE.IcosahedronGeometry(r, r > 1.3 ? 1 : 0); g.scale(1.25, sy, 1.15); g.translate(x, y, z); jitter(g, r * 0.22); tufts.push(g); };
+    tuft(1.55, 0.3, 4.2, 0); tuft(1.15, 1.5, 3.85, 0.6); tuft(1.1, -0.9, 3.9, 0.9); tuft(1.05, 0.9, 3.95, -1.2); tuft(0.95, -0.7, 4.35, -0.9); tuft(0.9, 0.4, 4.75, 0.3, 0.4);
+    parts.pine = shade(mergeGeos(tufts), 3.2, 5.0, 0.55, 0.92);
+    // oak crown: many rounded clumps
+    const clumps = [];
+    const clump = (r, x, y, z) => { const g = new THREE.IcosahedronGeometry(r, r > 1.3 ? 1 : 0); g.scale(1, 0.86, 1); g.translate(x, y, z); jitter(g, r * 0.25); clumps.push(g); };
+    clump(1.5, 0, 3.7, 0); clump(1.15, 1.2, 3.4, 0.4); clump(1.1, -1.1, 3.5, 0.5); clump(1.05, 0.3, 3.4, -1.2); clump(1.0, -0.5, 4.5, -0.4); clump(0.95, 0.7, 4.6, 0.6); clump(0.9, -0.9, 3.0, -0.7); clump(0.85, 1.0, 2.9, -0.6);
+    parts.oak = shade(mergeGeos(clumps), 2.2, 5.3, 0.52, 0.95);
+    // date palm
+    const palmTrunk = new THREE.CylinderGeometry(0.17, 0.26, 5.4, 8, 18); palmTrunk.translate(0, 2.7, 0);
     const pp = palmTrunk.attributes.position;
-    for (let i = 0; i < pp.count; i++) { const y = pp.getY(i); pp.setX(i, pp.getX(i) + Math.pow(y / 5.2, 2) * 0.6); }
+    for (let i = 0; i < pp.count; i++) {
+        const y = pp.getY(i), ring = 1 + 0.12 * Math.abs(Math.sin(y * 6.5));     // the scars of old fronds
+        pp.setX(i, pp.getX(i) * ring + Math.pow(y / 5.4, 2) * 0.7); pp.setZ(i, pp.getZ(i) * ring);
+    }
+    palmTrunk.computeVertexNormals();
     parts.palmTrunk = palmTrunk;
     const fronds = [];
-    for (let i = 0; i < 9; i++) {
-        const f = new THREE.PlaneGeometry(0.55, 2.6, 1, 4);
+    for (let i = 0; i < 14; i++) {
+        const len = 2.4 + (i % 3) * 0.35, f = new THREE.PlaneGeometry(0.62, len, 2, 6);
         const fp = f.attributes.position;
         for (let v = 0; v < fp.count; v++) {
-            const y = fp.getY(v) + 1.3;
-            fp.setZ(v, -Math.pow(y / 2.6, 2) * 1.1);
-            fp.setX(v, fp.getX(v) * (1 - y / 3.2));
+            const y = fp.getY(v) + len / 2, k = y / len;
+            fp.setZ(v, -Math.pow(k, 1.8) * (1.0 + (i % 2) * 0.5));                // the frond arches and droops
+            fp.setX(v, fp.getX(v) * (1 - k * 0.85) * (1 + Math.sin(k * 9) * 0.12));  // and narrows to a point
         }
-        f.rotateX(-Math.PI / 2 + 0.5); f.translate(0, 0, 1.1);
-        f.rotateY(i / 9 * Math.PI * 2);
-        f.translate(0.6, 5.2, 0);
-        fronds.push(f);
+        f.rotateX(-Math.PI / 2 + 0.35 + (i % 3) * 0.18); f.translate(0, 0, len * 0.42);
+        f.rotateY(i / 14 * Math.PI * 2 + (i % 2) * 0.2);
+        f.translate(0.7, 5.35, 0);
+        fronds.push(shade(f, 4.0, 5.6, 0.65, 0.95));
     }
+    // a few hanging bunches of dates
+    for (let i = 0; i < 3; i++) { const d = new THREE.IcosahedronGeometry(0.22, 0); d.scale(1, 1.6, 1); d.translate(0.7 + Math.cos(i * 2.1) * 0.3, 4.95, Math.sin(i * 2.1) * 0.3); const n = d.attributes.position.count, c = new Float32Array(n * 3); for (let k = 0; k < n; k++) { c[k * 3] = 1.6; c[k * 3 + 1] = 0.85; c[k * 3 + 2] = 0.35; } d.setAttribute('color', new THREE.BufferAttribute(c, 3)); fronds.push(d); }
     parts.palm = mergeGeos(fronds);
     const stump = new THREE.CylinderGeometry(0.24, 0.3, 0.4, 7); stump.translate(0, 0.2, 0);
     parts.stump = stump;
@@ -560,9 +580,9 @@ export function buildForest(list) {
     const P = mergedTreeParts();
     const bark = new THREE.MeshStandardMaterial({ color: '#5a4430', roughness: 1 });
     const palmBark = new THREE.MeshStandardMaterial({ color: '#7a6346', roughness: 1 });
-    const pineM = new THREE.MeshStandardMaterial({ color: '#3d5232', roughness: 0.95, flatShading: true });
-    const oakM = new THREE.MeshStandardMaterial({ color: '#56693a', roughness: 0.95, flatShading: true });
-    const frondM = new THREE.MeshStandardMaterial({ color: '#5d7238', roughness: 0.9, side: THREE.DoubleSide });
+    const pineM = new THREE.MeshStandardMaterial({ color: '#3d5232', roughness: 0.95, flatShading: true, vertexColors: true });
+    const oakM = new THREE.MeshStandardMaterial({ color: '#56693a', roughness: 0.95, flatShading: true, vertexColors: true });
+    const frondM = new THREE.MeshStandardMaterial({ color: '#5d7238', roughness: 0.9, side: THREE.DoubleSide, vertexColors: true });
     const cnt = [0, 0, 0];
     for (const t of list) cnt[t.kind]++;
     const mk = (geo, mat, n) => { const m = new THREE.InstancedMesh(geo, mat, Math.max(1, n)); m.castShadow = true; m.receiveShadow = true; m.count = n; return m; };

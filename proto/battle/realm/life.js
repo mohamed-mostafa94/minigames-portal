@@ -2,7 +2,7 @@
 // goats, camels in the dry country, fishing boats, clouds overhead and the winter rain.
 // Everything here is instanced or a single mesh, so it costs a few draw calls.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b31';
+import { mergeGeos } from './world.js?v=b34';
 
 function colored(geo, hex) {
     const g = geo.index ? geo.toNonIndexed() : geo;
@@ -17,7 +17,9 @@ const cyl = (r0, r1, h, y, hex, x = 0, z = 0, rx = 0) => { const g = new THREE.C
 // ---------------------------------------------------------------- fish
 // small silver fish that swim in loops under the surface and now and then leap with a splash
 export function createFish(scene, W, count = 90) {
-    const body = mergeGeos([ball(0.12, 0, 0, 0, '#9fb0aa', 0.45, 0.5, 1.6, 1), (() => { const t = new THREE.ConeGeometry(0.08, 0.14, 4); t.rotateX(-Math.PI / 2); t.translate(0, 0, -0.24); return colored(t, '#7e8e88'); })()]);
+    const body = mergeGeos([ball(0.12, 0, 0, 0, '#a9b9b2', 0.42, 0.5, 1.7, 1), ball(0.1, 0, 0.03, 0, '#4f6660', 0.32, 0.3, 1.5, 1),
+        (() => { const t = new THREE.ConeGeometry(0.09, 0.16, 4); t.rotateX(-Math.PI / 2); t.scale(0.35, 1, 1); t.translate(0, 0, -0.26); return colored(t, '#6c7f79'); })(),
+        (() => { const t = new THREE.ConeGeometry(0.05, 0.08, 3); t.translate(0, 0.07, -0.02); t.scale(0.3, 1, 1.6); return colored(t, '#55665f'); })()]);
     const mat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.35, metalness: 0.35 });
     const mesh = new THREE.InstancedMesh(body, mat, count);
     mesh.frustumCulled = false; scene.add(mesh);
@@ -45,7 +47,8 @@ export function createFish(scene, W, count = 90) {
                     if (f.jump >= 1) { f.jump = -1; onSplash && onSplash(f.x, f.z); }
                 } else if (Math.random() < dt * 0.012) { f.jump = 0; onSplash && onSplash(f.x, f.z); }
                 const sg = Math.sign(f.sp), yaw = Math.atan2(-Math.sin(f.a) * sg, Math.cos(f.a) * sg);
-                e.set(-pitch, yaw, 0, 'YXZ'); q.setFromEuler(e);
+                f.t = (f.t || Math.random() * 9) + dt * (f.jump >= 0 ? 14 : 7);
+                e.set(-pitch, yaw + Math.sin(f.t) * 0.22, Math.sin(f.t * 0.5) * 0.08, 'YXZ'); q.setFromEuler(e);
                 m.compose(v.set(f.x, y, f.z), q, s); mesh.setMatrixAt(i, m);
             }
             mesh.instanceMatrix.needsUpdate = true;
@@ -142,8 +145,15 @@ export function boatModel() {
         const t = new THREE.Mesh(new THREE.SphereGeometry(0.12, 8, 5), new THREE.MeshStandardMaterial({ color: '#e0d6c0' })); t.scale.y = 0.6; t.position.y = 1.07; man.add(t);
         man.position.set(x, 0.3, z); g.add(man);
     }
-    const net = new THREE.Mesh(new THREE.SphereGeometry(0.35, 8, 5), new THREE.MeshStandardMaterial({ color: '#9a8a6a', roughness: 1, wireframe: true })); net.scale.y = 0.4; net.position.set(0, 0.45, -0.3); g.add(net);
-    g.userData.sail = sail;
+    const net = new THREE.Mesh(new THREE.SphereGeometry(0.35, 10, 6), new THREE.MeshStandardMaterial({ color: '#9a8a6a', roughness: 1, wireframe: true, transparent: true, opacity: 0.85 })); net.scale.y = 0.4; net.position.set(0, 0.45, -0.3); g.add(net);
+    const oars = [];
+    for (const s of [-1, 1]) {
+        const pivot = new THREE.Group(); pivot.position.set(s * 0.72, 0.62, 0.2);
+        const oar = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 2.6, 5), wood); oar.rotation.z = s * 1.15; oar.position.set(s * 0.55, -0.28, 0); pivot.add(oar);
+        const blade = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.5, 0.22), wood); blade.position.set(s * 1.12, -0.55, 0); blade.rotation.z = s * 1.15; pivot.add(blade);
+        g.add(pivot); oars.push(pivot);
+    }
+    g.userData.sail = sail; g.userData.net = net; g.userData.oars = oars;
     return g;
 }
 
@@ -276,4 +286,93 @@ export function createDust(scene) {
             p.needsUpdate = true;
         }
     };
+}
+
+// ---------------------------------------------------------------- beasts with joints
+// Deer, sheep and camels drawn from body, neck-and-head, tail and two-part legs, every part instanced.
+// The legs swing at the hip and fold at the knee in a four-beat walk, the body rises and dips with the
+// steps, a beast standing still lowers its head to graze now and then, and the tail flicks.
+function beastKit(scene, spec, cap) {
+    const mat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.92 });
+    const mk = (geo, n) => { const m = new THREE.InstancedMesh(geo, mat, n); m.castShadow = true; m.frustumCulled = false; m.count = 0; scene.add(m); return m; };
+    const body = mk(spec.body, cap), head = mk(spec.head, cap), tail = mk(spec.tail, cap), up = mk(spec.upper, cap * 4), lo = mk(spec.lower, cap * 4);
+    const base = new THREE.Matrix4(), M = new THREE.Matrix4(), M2 = new THREE.Matrix4(), out = new THREE.Matrix4();
+    const q = new THREE.Quaternion(), e = new THREE.Euler(), v = new THREE.Vector3(), one = new THREE.Vector3(1, 1, 1), sc = new THREE.Vector3();
+    const OFF = [0, Math.PI, Math.PI * 1.5, Math.PI * 0.5];   // front left, front right, hind left, hind right
+    let clock = 0;
+    return function draw(list, dt = 0.016) {
+        clock += dt;
+        let n = 0;
+        for (const a of list) {
+            if (n >= cap || a.gone) continue;
+            const w = a.dead ? 0 : Math.min(1, a.walk || 0), ph = a.phase || 0, seed = (a.seed = a.seed || Math.random() * 100);
+            const fast = a.flee > 0 ? 1 : 0;
+            const bob = w * Math.abs(Math.sin(ph)) * spec.bob * (1 + fast);
+            // standing still, the head goes down to the grass and comes up again
+            const graze = a.dead ? 0 : (1 - w) * Math.max(0, Math.sin(clock * 0.35 + seed) * 1.4 - 0.4);
+            e.set(a.dead ? 0 : Math.sin(ph * 2) * 0.03 * w, a.rot, a.dead ? Math.PI / 2 : 0, 'YXZ'); q.setFromEuler(e);
+            base.compose(v.set(a.x, a.y + bob + (a.dead ? spec.deadY : 0), a.z), q, sc.setScalar(a.size || 1));
+            body.setMatrixAt(n, base);
+            e.set(spec.headDown * graze - Math.sin(ph * 2) * 0.05 * w + (a.dead ? 0.4 : 0), Math.sin(clock * 0.6 + seed) * 0.15 * (1 - w), 0); q.setFromEuler(e);
+            M.compose(v.fromArray(spec.neck), q, one); out.multiplyMatrices(base, M); head.setMatrixAt(n, out);
+            e.set(spec.tailUp + Math.sin(clock * (fast ? 9 : 3) + seed) * 0.12, Math.sin(clock * 2.2 + seed) * spec.swish, 0); q.setFromEuler(e);
+            M.compose(v.fromArray(spec.tailAt), q, one); out.multiplyMatrices(base, M); tail.setMatrixAt(n, out);
+            for (let i = 0; i < 4; i++) {
+                const s = ph + OFF[i], front = i < 2;
+                const hip = a.dead ? (front ? -0.5 : 0.5) : Math.sin(s) * spec.swing * w * (1 + fast * 0.5);
+                // the knee folds as the foot comes forward; front knees bend back, hocks forward
+                const fold = a.dead ? 0.3 : Math.max(0, Math.cos(s)) * spec.knee * w * (1 + fast * 0.4);
+                e.set(hip, 0, 0); q.setFromEuler(e);
+                M.compose(v.fromArray(spec.legs[i]), q, one); out.multiplyMatrices(base, M); up.setMatrixAt(n * 4 + i, out);
+                e.set(front ? fold : -fold, 0, 0); q.setFromEuler(e);
+                M2.compose(v.set(0, -spec.upLen[front ? 0 : 1], 0), q, one);
+                out.multiplyMatrices(base, M.multiply(M2)); lo.setMatrixAt(n * 4 + i, out);
+            }
+            n++;
+        }
+        body.count = head.count = tail.count = n; up.count = lo.count = n * 4;
+        for (const m of [body, head, tail, up, lo]) m.instanceMatrix.needsUpdate = true;
+    };
+}
+// a rod from a joint: along +y from the joint, tipped forward by rx and sideways by rz
+const rod = (r0, r1, len, x, y, z, rx, rz, hex) => { const g = new THREE.CylinderGeometry(r1, r0, len, 6); g.translate(0, len / 2, 0); g.rotateZ(rz || 0); g.rotateX(rx || 0); g.translate(x, y, z); return colored(g, hex); };
+const legSeg = (r0, r1, len, hex, hoof) => { const parts = [cyl(r0, r1, len, 0, hex)]; if (hoof) parts.push(cyl(r1 * 1.05, r1 * 1.15, 0.07, -len + 0.06, hoof)); return mergeGeos(parts); };
+export function createBeasts(scene) {
+    // the deer: slim, red-brown with a pale belly and rump, the stag with branching antlers
+    const H = '#8a5a34', B = '#d8c09a', D = '#3a2a1c';
+    const antler = [];
+    for (const s of [-1, 1]) {
+        antler.push(rod(0.03, 0.02, 0.36, s * 0.05, 0.56, 0.26, -0.25, -s * 0.45, '#cdb894'));
+        antler.push(rod(0.02, 0.012, 0.2, s * 0.17, 0.82, 0.2, 0.6, -s * 0.3, '#cdb894'));
+        antler.push(rod(0.02, 0.012, 0.18, s * 0.21, 0.88, 0.18, -0.5, -s * 0.9, '#cdb894'));
+    }
+    const deer = beastKit(scene, {
+        body: mergeGeos([ball(0.3, 0, 1.0, 0, H, 0.95, 0.85, 1.9, 2), ball(0.2, 0, 0.9, 0, B, 0.9, 0.7, 1.6), ball(0.15, 0, 1.05, -0.5, B, 1, 1, 0.5)]),
+        head: mergeGeos([rod(0.12, 0.075, 0.5, 0, -0.05, 0, 0.45, 0, H), ball(0.1, 0, 0.47, 0.32, H, 0.85, 0.85, 1.7), ball(0.045, 0, 0.44, 0.5, D), ball(0.04, 0.08, 0.57, 0.22, H, 0.5, 1.4, 0.5), ball(0.04, -0.08, 0.57, 0.22, H, 0.5, 1.4, 0.5), ...antler]),
+        tail: mergeGeos([rod(0.05, 0.03, 0.16, 0, 0, 0, 2.6, 0, B)]),
+        upper: legSeg(0.05, 0.035, 0.42, H), lower: legSeg(0.03, 0.022, 0.46, H, D),
+        legs: [[0.13, 0.92, 0.45], [-0.13, 0.92, 0.45], [0.12, 0.95, -0.45], [-0.12, 0.95, -0.45]], upLen: [0.42, 0.42],
+        neck: [0, 1.12, 0.48], tailAt: [0, 1.08, -0.6], headDown: 1.1, tailUp: -0.3, swish: 0.25, swing: 0.5, knee: 0.9, bob: 0.04, deadY: 0.3
+    }, 60);
+    // the sheep: a round fleece on thin dark legs, a dark face
+    const W2 = '#ebe4d4', F = '#2b241f';
+    const sheep = beastKit(scene, {
+        body: mergeGeos([ball(0.36, 0, 0.62, 0, W2, 1, 0.85, 1.4, 2), ball(0.22, 0, 0.72, 0.32, W2, 1, 0.9, 1), ball(0.2, 0, 0.66, -0.36, W2)]),
+        head: mergeGeos([ball(0.13, 0, 0.02, 0.18, F, 0.85, 0.95, 1.4), ball(0.12, 0, 0.1, 0.06, W2, 1, 0.8, 0.9), ball(0.05, 0.12, 0.04, 0.12, F, 1.4, 0.5, 0.7), ball(0.05, -0.12, 0.04, 0.12, F, 1.4, 0.5, 0.7)]),
+        tail: mergeGeos([ball(0.07, 0, -0.06, 0, W2, 1, 1.3, 1)]),
+        upper: legSeg(0.045, 0.035, 0.22, W2), lower: legSeg(0.028, 0.024, 0.26, F, '#1a1612'),
+        legs: [[0.14, 0.48, 0.3], [-0.14, 0.48, 0.3], [0.14, 0.48, -0.3], [-0.14, 0.48, -0.3]], upLen: [0.22, 0.22],
+        neck: [0, 0.72, 0.5], tailAt: [0, 0.68, -0.52], headDown: 0.9, tailUp: 0.2, swish: 0.35, swing: 0.45, knee: 0.7, bob: 0.03, deadY: 0.2
+    }, 160);
+    // the camel: long legs with knobbly knees, one hump, a long neck curving up to the head
+    const C = '#c39a68', C2 = '#a57d50';
+    const camel = beastKit(scene, {
+        body: mergeGeos([ball(0.5, 0, 1.72, 0, C, 0.88, 0.76, 1.7, 2), ball(0.36, 0, 2.12, -0.08, C, 0.95, 0.9, 1.25), ball(0.24, 0, 1.62, 0.62, C2, 1, 1, 1), ball(0.2, 0, 1.6, -0.66, C, 1, 1, 0.9)]),
+        head: mergeGeos([rod(0.2, 0.11, 0.95, 0, -0.1, -0.05, 0.42, 0, C), ball(0.13, 0, 0.86, 0.46, C, 0.85, 0.8, 1.8), ball(0.065, 0, 0.82, 0.7, C2), ball(0.035, 0.08, 0.98, 0.36, C2, 0.6, 1.3, 0.6), ball(0.035, -0.08, 0.98, 0.36, C2, 0.6, 1.3, 0.6)]),
+        tail: mergeGeos([rod(0.04, 0.025, 0.5, 0, 0, 0, 2.9, 0, C2)]),
+        upper: mergeGeos([legSeg(0.13, 0.075, 0.62, C), ball(0.085, 0, -0.62, 0, C2)]), lower: legSeg(0.07, 0.055, 0.66, C, '#6a5038'),
+        legs: [[0.17, 1.38, 0.55], [-0.17, 1.38, 0.55], [0.17, 1.4, -0.55], [-0.17, 1.4, -0.55]], upLen: [0.62, 0.62],
+        neck: [0, 1.95, 0.7], tailAt: [0, 1.8, -0.72], headDown: 1.25, tailUp: -0.1, swish: 0.2, swing: 0.4, knee: 0.75, bob: 0.05, deadY: 0.6
+    }, 40);
+    return { deer, sheep, camel };
 }
