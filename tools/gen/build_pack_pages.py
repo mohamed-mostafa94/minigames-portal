@@ -91,6 +91,14 @@ def build(row, lang):
     s = s.replace('alt="1941 Frozen Front"', 'alt="%s"' % title)
     s = s.replace('title="1941 Frozen Front"', 'title="%s"' % title)
     s = s.replace("1941 Frozen Front", title)
+    # the publisher row names the provider that serves this game, not the shell's own
+    PUB = {"play.gamepix.com": "GamePix", "html5.gamemonetize.co": "GameMonetize",
+           "html5.gamemonetize.games": "GameMonetize", "boxgames.online": "Box Games"}
+    pub = PUB.get(row.get("host", "").replace("https://", "").replace("http://", "").rstrip("/"))
+    if pub:
+        s = re.sub(r'(<th scope="row"[^>]*>(?:Publisher|Éditeur|الناشر)</th><td[^>]*>)(.*?)(</td>)',
+                   lambda mm: mm.group(1) + pub + mm.group(3), s)
+
     # the share links carry the donor's headline encoded in text=; the new page must not
     from urllib.parse import quote as _q
     s = re.sub(r'(?<=[?&]text=)[^"&]*(?=["&])', _q(title, safe=""), s)
