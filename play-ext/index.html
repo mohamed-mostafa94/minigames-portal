@@ -345,5 +345,55 @@ window.addEventListener('resize',function(){closeAll()},false);
 paint();
 if(window.matchMedia){var mq=matchMedia('(prefers-color-scheme: dark)');
 var on=function(){if(mode()==='system')document.documentElement.setAttribute('data-theme',resolve('system'))};
-if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)mq.addListener(on)}})();</script></body>
+if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)mq.addListener(on)}})();</script><style id="khRotCss">
+#khRot{position:fixed;inset:0;z-index:2147483000;display:none;align-items:center;justify-content:center;
+ background:rgba(8,11,24,.92);color:#fff;font:600 16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+ text-align:center;padding:24px;box-sizing:border-box}
+#khRot.on{display:flex}
+#khRot .khRotIn{max-width:340px}
+#khRot .khRotIco{width:56px;height:56px;margin:0 auto 14px;display:block;opacity:.9}
+#khRot h2{margin:0 0 6px;font-size:19px;font-weight:800}
+#khRot p{margin:0 0 16px;font-size:14px;opacity:.8;font-weight:500}
+#khRot .khRotBtns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#khRot button{appearance:none;border:0;border-radius:999px;padding:11px 18px;font:700 14px/1 inherit;cursor:pointer}
+#khRot .khRotFs{background:#fff;color:#0b1020}
+#khRot .khRotNo{background:rgba(255,255,255,.14);color:#fff}
+</style>
+<div id="khRot" role="dialog" aria-live="polite" aria-hidden="true">
+ <div class="khRotIn">
+  <svg class="khRotIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+   <rect x="7" y="2" width="10" height="20" rx="2"/><path d="M2.5 8.5A7 7 0 0 1 9 5"/><path d="M2 5.5v3h3"/>
+  </svg>
+  <h2 data-t="title"></h2>
+  <p data-t="body"></p>
+  <div class="khRotBtns"><button class="khRotFs" type="button" data-t="fs"></button><button class="khRotNo" type="button" data-t="no"></button></div>
+ </div>
+</div>
+<script>(function(){
+ var T={en:{title:"Turn your phone sideways",body:"This game is made for landscape. Rotate your phone to play it properly.",fs:"Fullscreen",no:"Not now"},
+        ar:{title:"\u0644\u0641\u0651 \u0627\u0644\u0645\u0648\u0628\u0627\u064a\u0644 \u0639\u0644\u0649 \u0627\u0644\u062c\u0646\u0628",body:"\u0627\u0644\u0644\u0639\u0628\u0629 \u062f\u064a \u0645\u0635\u0645\u0645\u0629 \u0644\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0639\u0631\u064a\u0636\u0629. \u0644\u0641\u0651 \u0627\u0644\u0645\u0648\u0628\u0627\u064a\u0644 \u0639\u0634\u0627\u0646 \u062a\u0644\u0639\u0628\u0647\u0627 \u0635\u062d.",fs:"\u0645\u0644\u0621 \u0627\u0644\u0634\u0627\u0634\u0629",no:"\u0645\u0634 \u062f\u0644\u0648\u0642\u062a\u064a"},
+        fr:{title:"Tournez votre t\u00e9l\u00e9phone",body:"Ce jeu est con\u00e7u pour l'horizontale. Tournez votre t\u00e9l\u00e9phone pour y jouer correctement.",fs:"Plein \u00e9cran",no:"Pas maintenant"}};
+ var q=new URLSearchParams(location.search), lang=(q.get('l')||'en').slice(0,2); if(!T[lang])lang='en';
+ var el=document.getElementById('khRot'); if(!el) return;
+ el.querySelectorAll('[data-t]').forEach(function(n){var k=n.getAttribute('data-t'); if(T[lang][k]) n.textContent=T[lang][k];});
+ document.documentElement.lang=lang; document.documentElement.dir=(lang==='ar')?'rtl':'ltr';
+ function slugOf(){try{var p=parent.location.pathname.split('/').filter(Boolean);var i=p.lastIndexOf('game');return i>=0?p[i+1]:null;}catch(e){return null;}}
+ var slug=slugOf(), orient=null, dismissed=false, data=null;
+ function topWin(){try{return parent&&parent.innerWidth?parent:window}catch(e){return window}}
+ function isPortrait(){var w=topWin();return w.innerHeight>w.innerWidth;}
+ function show(on){ if(on){el.classList.add('on');el.setAttribute('aria-hidden','false');} else {el.classList.remove('on');el.setAttribute('aria-hidden','true');} }
+ function decide(){ show(!!orient && orient==='landscape' && isPortrait() && !dismissed); }
+ function load(){ if(!slug) return; fetch('/assets/data/orientation.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){data=j&&j.games||{};orient=data[slug]||null;decide();}).catch(function(){}); }
+ el.querySelector('[data-t=no]').addEventListener('click',function(e){e.preventDefault();dismissed=true;show(false);});
+ el.querySelector('[data-t=fs]').addEventListener('click',function(e){e.preventDefault();
+  var t=null; try{t=parent.document.getElementById('gameFrame')||parent.document.getElementById('stage')}catch(e){}
+  if(!t){t=document.getElementById('gameFrame')||document.documentElement;}
+  try{ if(t.requestFullscreen) t.requestFullscreen(); else if(t.webkitRequestFullscreen) t.webkitRequestFullscreen(); }catch(err){}
+ });
+ window.addEventListener('resize',decide); window.addEventListener('orientationchange',function(){setTimeout(decide,120)});
+ if(window.matchMedia){var mq=matchMedia('(orientation: portrait)'); var f=function(){decide()}; if(mq.addEventListener)mq.addEventListener('change',f); else if(mq.addListener)mq.addListener(f);}
+ load();
+})();</script>
+
+</body>
 </html>
