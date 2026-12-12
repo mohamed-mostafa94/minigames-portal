@@ -22,6 +22,7 @@
   .studio-load { position: absolute; left: 10%; right: 10%; bottom: 10vh; height: 8px; margin: 0; border-radius: 3px; background: rgba(248,232,205,.14); overflow: hidden; }
   .studio-load i { display: block; height: 100%; width: 0; border-radius: 3px; background: linear-gradient(90deg, #bb783c, #ffe1a9); animation: none; transition: width .12s linear; }
   .studio-pct { position: absolute; left: 0; right: 0; bottom: calc(10vh + 16px); color: #e8c98a; font: 600 14px system-ui, sans-serif; letter-spacing: .05em; }
+  .studio-retry { position: absolute; bottom: 3vh; color: #f8e8cd; background: #2d251b; padding: 8px 12px; border: 1px solid #b47e50; border-radius: 6px; }
   @keyframes studioLoad { 0% { width: 0; } 60% { width: 72%; } 100% { width: 100%; } }
   #jserr { position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 99; display: none; padding: 8px 12px; border-radius: 10px; background: rgba(90,16,10,.92); color: #fff; font: 12px/1.4 system-ui, sans-serif; white-space: pre-wrap; max-height: 40vh; overflow: auto; direction: ltr; text-align: left; }
   @media (prefers-reduced-motion: reduce) { #studio-splash { transition: none; } }
@@ -326,33 +327,56 @@
   if (params.has('mode') || location.hash === '#battle') return;
   try {
     if (sessionStorage.getItem('boxgames-splash-v1') || sessionStorage.getItem('introSeen') || sessionStorage.getItem('resume')) return;
-    sessionStorage.setItem('boxgames-splash-v1', '1');
   } catch (_) { return; }
   window.__boxgamesSplash = 'pending';
   splash.hidden = false;
   // the bar fills over three seconds; the brand leaves once those have passed and the game has loaded
   // the bar runs the whole width, from start to end: it waits short of the end until the game has loaded,
   // then fills to 100% and holds a moment before the opening film
-  const bar = splash.querySelector('.studio-load i'), pct = splash.querySelector('.studio-pct'), t0 = performance.now();
-  let shown = 0, fullAt = 0;
+  const bar = splash.querySelector('.studio-load i'), pct = splash.querySelector('.studio-pct');
+  const t0 = performance.now();
+  let shown = 0, completing = false;
+  const paintProgress = (n) => {
+    if (bar) bar.style.width = n + '%';
+    if (pct) pct.textContent = n + '%';
+  };
+  const done = () => {
+    splash.remove();
+    window.__boxgamesSplash = 'done';
+    try { sessionStorage.setItem('boxgames-splash-v1', '1'); } catch (_) {}
+    document.dispatchEvent(new Event('boxgames-splash-done'));
+  };
+  const finish = () => {
+    if (completing || !window.__gameReady) return;
+    completing = true;
+    clearTimeout(retryAt);
+    const retry = splash.querySelector('.studio-retry');
+    if (retry) retry.remove();
+    setTimeout(() => {
+      paintProgress(100);
+      setTimeout(() => {
+        splash.classList.add('leaving');
+        setTimeout(done, 260);
+      }, 300);
+    }, Math.max(0, 3000 - (performance.now() - t0)));
+  };
+  const retryAt = setTimeout(() => {
+    if (window.__gameReady) { finish(); return; }
+    const button = document.createElement('button');
+    const ar = (params.get('lang') || document.documentElement.lang) === 'ar';
+    button.className = 'studio-retry';
+    button.textContent = ar ? 'التحميل طول. حاول تاني' : 'Loading is taking too long. Retry';
+    button.onclick = () => location.reload();
+    splash.append(button);
+  }, 45000);
+  document.addEventListener('saladin-game-ready', finish, { once: true });
   const step = () => {
-    const now = performance.now(), t = (now - t0) / 3000, ready = !!window.__gameReady || t >= 6;
-    // it counts from the first frame: never ahead of the real loading, never faster than 0→100 in about
-    // three seconds, and while the last slice of loading runs it creeps on instead of standing still
-    const real = ready ? 1 : Math.min(0.97, Math.max(window.__loadP || 0, Math.min(0.6, t * 0.45)));
+    if (window.__gameReady) { finish(); return; }
+    const t = (performance.now() - t0) / 3000;
+    const real = Math.min(0.97, Math.max(window.__loadP || 0, Math.min(0.6, t * 0.45)));
     const goal = Math.min(real, Math.max(t, 0.01));
-    shown = Math.min(1, Math.max(shown + 0.002, shown + (goal - shown) * 0.25));
-    if (!ready) shown = Math.min(shown, 0.99);
-    if (bar) bar.style.width = (shown * 100).toFixed(1) + '%';
-    if (pct) pct.textContent = Math.max(1, Math.round(shown * 100)) + '%';
-    if (shown >= 1 && !fullAt) fullAt = now;
-    if (fullAt && now - fullAt > 300 && t >= 1) {
-      const done = () => { splash.remove(); window.__boxgamesSplash = 'done'; document.dispatchEvent(new Event('boxgames-splash-done')); };
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches) { done(); return; }
-      splash.classList.add('leaving');
-      setTimeout(done, 260);
-      return;
-    }
+    shown = Math.min(0.99, Math.max(shown + 0.002, shown + (goal - shown) * 0.25));
+    paintProgress(Math.max(1, Math.round(shown * 100)));
     requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
@@ -414,7 +438,7 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b42"></script>
+<script type="module" src="./realm/game.js?v=b42h1"></script>
 <script>(function(){var b=document.getElementById('themeBtn');if(!b)return;var L=['system','light','dark'],N={system:'System',light:'Light',dark:'Dark'};function cur(){try{return localStorage.getItem('bg_theme')||'system'}catch(e){return 'system'}}function paint(){b.textContent='Theme: '+N[cur()]}b.addEventListener('click',function(){var c=cur(),n=L[(L.indexOf(c)+1)%3];try{if(n==='system')localStorage.removeItem('bg_theme');else localStorage.setItem('bg_theme',n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script>
 </body>
 </html>

@@ -3747,15 +3747,6 @@ function perfTick(dtMs) {
     else { renderer.shadowMap.enabled = false; scene.traverse(o => { if (o.material) (Array.isArray(o.material) ? o.material : [o.material]).forEach(x => { x.needsUpdate = true; }); }); }
     renderer.setSize(innerWidth, innerHeight);
 }
-// every building model is drawn once into the shader cache while the land is being prepared, so the first
-// house or wall he builds does not freeze the game for a moment while the phone compiles its shaders
-function warmShaders() {
-    const g = new THREE.Group();
-    for (const st of ['ay', 'cr']) for (const k of Object.keys(DEF)) { try { const m = makeBuilding(k, st); m.position.set(cam.tx, -50, cam.tz); g.add(m); } catch (e) { /* a kind with no model */ } }
-    scene.add(g);
-    const done = () => { scene.remove(g); };
-    try { if (renderer.compileAsync) renderer.compileAsync(scene, camera).then(done, done); else { renderer.compile(scene, camera); done(); } } catch (e) { done(); }
-}
 function frame(now) {
     if (now - last < 1000 / fpsCap - 2) { requestAnimationFrame(frame); return; }
     perfTick(now - last);
@@ -4024,9 +4015,6 @@ camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
 placeCamera();
 if (!arriving) hideLoading();
 await W.loadStep(0.95);
-warmShaders();
-requestAnimationFrame(frame);
-window.__gameReady = true;
 // ---------------------------------------------------------------- the opening
 // A dark screen and a tap (which also wakes the sound), then the camera flies in over the land at
 // dawn: the wind, a column of horsemen and spearmen marching under their banners, a few lines of the
@@ -4124,6 +4112,13 @@ if (q.has('auto') && !QB) begin(q.get('auto') === 'cr' ? 'cr' : 'ay');
 if (!QB && !q.has('auto')) { try { const cg = JSON.parse(sessionStorage.getItem('castlego') || 'null'); if (cg) { sessionStorage.removeItem('castlego'); castleMe = cg.me; castleFoe = cg.foe; castleMap = W.MAP; $('start').classList.remove('on'); withLoading(() => begin(null, cg.me, cg.foe)); } } catch (e) { /* a broken note */ } }
 if (QB) { try { const go = JSON.parse(sessionStorage.getItem('qbgo') || 'null'); if (!go) { $('start').classList.remove('on'); openArmyPick(); } if (go) { qbMe = go.me; qbFoes = go.foes; qbAlly = go.ally || 'ffa'; $('start').classList.remove('on'); beginQuick(); } } catch (e) { /* a broken note: the start card stays */ } }
 else { let r = null; try { r = sessionStorage.getItem('resume'); sessionStorage.removeItem('resume'); } catch (e) { /* storage may be off */ } if (r) { const sv = savedGame(); if (sv) loadGame(sv); } }
+
+// Finish the brand handoff before the first heavy scene render on cold devices.
+window.__gameReady = true;
+if (window.__boxgamesSplash === 'pending') {
+    document.addEventListener('boxgames-splash-done', () => requestAnimationFrame(frame), { once: true });
+} else requestAnimationFrame(frame);
+document.dispatchEvent(new Event('saladin-game-ready'));
 
 // a test hook: lets a script look at the state and step the clock
 window.__game = { renderer, scene, troopPortrait, TROOPS, upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };
