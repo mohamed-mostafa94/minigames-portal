@@ -33,6 +33,10 @@ CANON = ('<style data-fx="bnav-clean">'
          '.bnav .on{color:var(--acc)}'
          '@media (min-width:700px){.bnav{display:none}}'
          'body.playing .bnav{display:none}'
+         '/* the bar is 61px at 390 and 67px where the longest label wraps; 84px'
+         ' leaves at least 17px of clear page under it at every width */'
+         'body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}'
+         '@media (min-width:700px){body{padding-bottom:0}}'
          '</style>')
 DEFAULT = ["game/portal/index.html", "ar/game/portal/index.html", "fr/game/portal/index.html"]
 # The pages build_gm.py writes already carry one clean bar; they are not this script's business.
@@ -118,11 +122,16 @@ def main(argv):
     apply_ = "--apply" in argv
     if "--all" in argv:
         paths = []
-        for base in ("game", "ar/game", "fr/game"):
-            for f in sorted((ROOT / base).glob("*/index.html")):
-                if f.parent.name in BUILT_NEW:
+        for f in sorted(ROOT.rglob("*.html")):
+            rel = f.relative_to(ROOT)
+            if rel.parts[0] in ("dist", "tools", "node_modules"):
+                continue
+            try:
+                if 'class="bnav"' not in f.read_text(encoding="utf-8", errors="ignore"):
                     continue
-                paths.append(str(f.relative_to(ROOT)))
+            except OSError:
+                continue
+            paths.append(str(rel))
     else:
         paths = [a for a in argv if not a.startswith("--")] or DEFAULT
     for rel in paths:
