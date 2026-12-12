@@ -116,6 +116,8 @@ STEPS = [
     # pages, and the Cards link. Last, so a page the build just created comes out in it
     # instead of waiting for a second hand pass.
     "unify_a.py",
+    # One <main> container on every page: the hook shared styling hangs on.
+    "unify_main.py",
     # The poster's own logo. add_poster_logo.py inserted it once but is not in this list, so
     # 267 pages a later step rebuilt came back without it. This fills the gap every build.
     "restore_poster_logo.py",
@@ -128,7 +130,7 @@ def main():
         return
     for name in STEPS:
         argv = [sys.executable, str(ROOT / "tools" / "gen" / name)]
-        if name in ("unify_all.py", "unify_a.py", "restore_poster_logo.py"):
+        if name in ("unify_all.py", "unify_a.py", "restore_poster_logo.py", "unify_main.py"):
             argv.append("--apply")
         r = subprocess.run(argv, capture_output=True, text=True, cwd=str(ROOT))
         tail = [l for l in (r.stdout or "").strip().splitlines() if l.strip()]
