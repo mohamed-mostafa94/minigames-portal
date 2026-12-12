@@ -137,14 +137,14 @@
     var y=window.__expandScrollY, box=window.__expandBox, vp=window.__expandVP;
     window.__expandScrollY=undefined; window.__expandBox=undefined; window.__expandVP=undefined;
     document.body.classList.remove('expanded');
-    if(closeBtn && !document.body.classList.contains('playing')) closeBtn.hidden=true;
+    if(closeBtn && !(document.body.classList.contains('playing') || (poster && poster.hidden))) closeBtn.hidden=true;
     paintExpand(false);
     exitFS(); lockOrient(false);
     if(typeof y==='number'){ window.scrollTo(0,y); }
     var sameVP=!!vp && vp[0]===window.innerWidth && vp[1]===window.innerHeight;
     // the saved frame box only describes a playing stage; before Play the frame carries no inline
     // geometry, so restoring it there collapses the stage to zero height and the page loses its game
-    if(box && sameVP && document.body.classList.contains('playing')){
+    if(box && sameVP && (document.body.classList.contains('playing') || (poster && poster.hidden))){
       // collapse lands back on the geometry measured before expanding, never on a fresh re-fit
       applyBox(box);
       if(typeof y==='number'){ requestAnimationFrame(function(){ window.scrollTo(0,y); }); }
