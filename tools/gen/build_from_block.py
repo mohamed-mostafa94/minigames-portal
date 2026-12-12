@@ -180,6 +180,9 @@ def build(slug, lang, dest_root):
             s = s.replace(dname, name)
             s = s.replace(quote(dname, safe=''), quote(name, safe=''))
     s = re.sub(r'(<span class="chip">)[^<]*(</span>)', lambda m: m.group(1) + cat + m.group(2), s, count=1)
+    # the stage card must name this page's own game, not the donor's
+    s = re.sub(r'(<div class="b2-gcard[^"]*"[^>]*data-name=")[^"]*(")',
+               lambda m: m.group(1) + slug + m.group(2), s, count=1)
     host = re.sub(r'^https?://', '', b['embed']).split('/')[0]
     s = s.replace('https://play.gamepix.com', 'https://' + host)
     s = s.replace('play.gamepix.com', host)
