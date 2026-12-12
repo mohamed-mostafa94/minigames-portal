@@ -91,6 +91,35 @@ def build(row, lang):
     s = s.replace('alt="1941 Frozen Front"', 'alt="%s"' % title)
     s = s.replace('title="1941 Frozen Front"', 'title="%s"' % title)
     s = s.replace("1941 Frozen Front", title)
+    # the breadcrumb and the spec table still named the SHELL's category (Shooting/Arcade), so one
+    # page said Shooting, Arcade and Racing at once, and "More in Shooting" listed the wrong games
+    lab_crumb = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]
+    s = re.sub(r'(<nav class="crumbs".*?/category/)[a-z-]+(/[^"]*">)[^<]*(</a>)',
+               lambda m: m.group(1) + row["cat"] + m.group(2) + lab_crumb + m.group(3), s, count=1, flags=re.S)
+    for rowlab in ("Genre", "الفئة", "Catégorie", "Category"):
+        s = re.sub(r'(<th scope="row"[^>]*>%s</th><td[^>]*>)(.*?)(</td>)' % re.escape(rowlab),
+                   lambda m: m.group(1) + lab_crumb + m.group(3), s, count=1)
+    s = re.sub(r'(More in|المزيد في|Plus de)\s*[A-Za-z\u0600-\u06FF]+',
+               lambda m: m.group(1) + " " + lab_crumb, s)
+    # the poster logo still pointed at the SHELL's icon version (<slug>-240.v15.webp), which no
+    # new game has: the page shipped a 404 and the poster showed no logo at all. Point it at the
+    # newest icon that actually exists for this slug, and make og:image an absolute URL of the
+    # poster instead of the game's title with a declared 1200x630 behind nothing.
+    icons = sorted(ROOT.glob("assets/icons/v2/%s-240.webp" % slug)) or \
+            sorted(ROOT.glob("assets/icons/%s-240.*" % slug))
+    if icons:
+        s = re.sub(r'(class="poster-logo"[^>]*?)src="[^"]*"',
+                   lambda m: '%ssrc="/%s"' % (m.group(1), icons[-1].relative_to(ROOT).as_posix()), s)
+    poster = sorted(ROOT.glob("assets/shots/%s-1-v1.webp" % slug))
+    if poster:
+        from PIL import Image as _Img
+        pw, ph = _Img.open(poster[-1]).size
+        abs_poster = "https://boxgames.online/" + poster[-1].relative_to(ROOT).as_posix()
+        for prop in ("og:image", "twitter:image"):
+            s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % re.escape(prop),
+                       lambda m: m.group(1) + abs_poster + m.group(2), s)
+        s = re.sub(r'(<meta property="og:image:width" content=")\d+(")', lambda m: m.group(1)+str(pw)+m.group(2), s)
+        s = re.sub(r'(<meta property="og:image:height" content=")\d+(")', lambda m: m.group(1)+str(ph)+m.group(2), s)
     # the publisher row names the provider that serves this game, not the shell's own
     PUB = {"play.gamepix.com": "GamePix", "html5.gamemonetize.co": "GameMonetize",
            "html5.gamemonetize.games": "GameMonetize", "boxgames.online": "Box Games"}
