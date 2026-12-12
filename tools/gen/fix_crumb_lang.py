@@ -1,61 +1,57 @@
 #!/usr/bin/env python3
-"""Breadcrumb item 2 on every game page keeps the page's language, and never points at a 301.
+"""Point a breadcrumb at the visitor's own language.
 
-The Arabic and French pages carried English category URLs in the JSON-LD (/category/x/ instead of
-/ar/category/x/), and one game still pointed at the taken-down /category/cards/. Runs after fix_crumbs.
+A handful of Arabic and French game pages link their breadcrumb to the English
+category: /ar/game/curve-free-kick/ sends the reader to /category/sports/ and
+loses their language on the way back. Every other page already prefixes the
+category with its language, so this repairs the stragglers rather than
+changing how the breadcrumb is built.
+
+Idempotent: a second run finds nothing to change and prints 0.
 """
-import json, pathlib, re
+import argparse, pathlib, re, sys
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-CAT = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
-CATOF = {g["slug"]: g["cat"] for g in CAT["games"]}
-LIVE = {"action", "arcade", "puzzle", "racing", "shooting", "sports", "strategy"}
-SRC = {"en": ("game", ""), "ar": ("ar/game", "/ar"), "fr": ("fr/game", "/fr")}
-PAT = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
-B = "https://boxgames.online"
-names = {}
-for lang, (d, pre) in SRC.items():          # the category name each language already uses
-    for p in (ROOT / d).glob("*/index.html"):
-        m = PAT.search(p.read_text(encoding="utf-8"))
-        try:
-            for n in json.loads(m.group(2))["@graph"]:
-                if n.get("@type") == "BreadcrumbList" and len(n["itemListElement"]) > 1:
-                    it = n["itemListElement"][1]
-                    mm = re.search(r"/category/([a-z-]+)/", it.get("item", ""))
-                    if mm and mm.group(1) in LIVE:
-                        names.setdefault((lang, mm.group(1)), it["name"])
-        except Exception:
-            pass
-changed = 0
-for lang, (d, pre) in SRC.items():
-    for p in sorted((ROOT / d).glob("*/index.html")):
-        s = p.read_text(encoding="utf-8")
-        m = PAT.search(s)
-        if not m:
-            continue
-        try:
-            js = json.loads(m.group(2))
-        except Exception:
-            continue
-        hit = False
-        for n in js.get("@graph", []):
-            if n.get("@type") != "BreadcrumbList" or len(n["itemListElement"]) < 2:
+LANGS = ("ar", "fr")
+CRUMB = re.compile(r'(<nav[^>]*class="crumbs"[^>]*>.*?</nav>)', re.S | re.I)
+EN_CAT = re.compile(r'(?:https://boxgames\.online)?/category/')
+
+
+def fix(html, lang):
+    def one(m):
+        block = m.group(1)
+        block = re.sub(r'(https://boxgames\.online)/category/', r'\1/%s/category/' % lang, block)
+        block = re.sub(r'href="/category/', 'href="/%s/category/' % lang, block)
+        return block
+    html = CRUMB.sub(one, html)
+    # the BreadcrumbList in JSON-LD carries the same address
+    def ld(m):
+        block = m.group(0)
+        return re.sub(r'(https://boxgames\.online)/category/', r'\1/%s/category/' % lang, block)
+    return re.sub(r'\{[^{}]*"@type": "BreadcrumbList".*?\]\}', ld, html, flags=re.S)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--write", action="store_true")
+    ap.add_argument("--only", nargs="*", default=None)
+    args = ap.parse_args()
+    touched = 0
+    for lang in LANGS:
+        for p in sorted((ROOT / lang / "game").glob("*/index.html")):
+            if args.only and p.parent.name not in args.only:
                 continue
-            it = n["itemListElement"][1]
-            path = it.get("item", "").replace(B, "")
-            for pfx in ("/ar", "/fr"):
-                if path.startswith(pfx + "/"):
-                    path = path[len(pfx):]
-            mm = re.match(r"/category/([a-z-]+)/", path)
-            if mm and mm.group(1) not in LIVE:
-                cat = CATOF.get(p.parent.name)
-                if cat in LIVE:
-                    path = "/category/%s/" % cat
-                    it["name"] = names.get((lang, cat), it["name"])
-            want = B + pre + path
-            if it.get("item") != want:
-                it["item"] = want
-                hit = True
-        if hit:
-            p.write_text(s[:m.start(2)] + json.dumps(js, ensure_ascii=False) + s[m.end(2):], encoding="utf-8")
-            changed += 1
-print("fix_crumb_lang.py      ok  crumb items corrected: %d" % changed)
+            html = p.read_text(encoding="utf-8")
+            new = fix(html, lang)
+            if new == html:
+                continue
+            touched += 1
+            if args.write:
+                p.write_text(new, encoding="utf-8")
+            else:
+                print("would fix", p)
+    print("pages fixed:", touched)
+
+
+if __name__ == "__main__":
+    main()
