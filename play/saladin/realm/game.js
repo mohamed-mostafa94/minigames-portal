@@ -14,7 +14,7 @@ import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b36';
 import * as PR from './progress.js?v=b12';
 import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b44';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b45';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b49_1pc1';
 function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
@@ -1854,7 +1854,7 @@ function economyTick(side, dt) {
     if (sd.arriveT > (sd.popularity >= 70 ? 4 : 7)) {
         sd.arriveT = 0;
         if (sd.popularity >= 45 && pop < cap) {
-            const fire = sd.fire;
+            const fire = sd.fire || sd.keep || W.SEATS[side];
             const EB = W.HALF - 6; const ex = Math.max(-EB, Math.min(EB, fire.x + (fire.x < 0 ? -40 : 40))), ez = Math.max(-EB, Math.min(EB, fire.z + (fire.z < 0 ? 40 : -40)));
             const p = addPerson(side, 'peasant', ex, ez);
             p.queue.push(A.walk(fire.x + (Math.random() - 0.5) * 5, fire.z + (Math.random() - 0.5) * 5));
@@ -1869,7 +1869,7 @@ function economyTick(side, dt) {
 function peasantTick(p, dt) {
     if (p.queue.length || p.act) { stepPerson(p, dt); return; }
     // idle round the fire: sit, stand, wander a step
-    const fire = S.sides[p.side].fire;
+    const fire = S.sides[p.side].fire || S.sides[p.side].keep || W.SEATS[p.side];
     p.idleT = (p.idleT || 0) - dt;
     if (p.idleT <= 0) {
         p.idleT = 4 + Math.random() * 8;
@@ -2259,13 +2259,14 @@ let gesture = null;
 const cv = renderer.domElement;
 cv.addEventListener('contextmenu', e => e.preventDefault());
 let lastMouse = false;
+const desktopMouse = (e) => e.pointerType === 'mouse';
 cv.addEventListener('pointerdown', (e) => {
     audio(); lastMouse = e.pointerType === 'mouse';
     try { cv.setPointerCapture(e.pointerId); } catch (er) { /* a synthetic or lost pointer */ }
     $('selbox').style.display = 'none';
     cam.goal = null;
     if (cine) { cine = false; $('cinebar').classList.remove('on'); }
-    touches.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t0: performance.now(), btn: e.button, touch: e.pointerType !== 'mouse' });
+    touches.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t0: performance.now(), btn: e.button, desktop: desktopMouse(e), touch: e.pointerType !== 'mouse' });
     if (touches.size === 1 && placing && e.pointerType !== 'mouse' && e.button === 0 && placing.ghosts.length && (!DEF[placing.kind].line || placing.wallStart)) {
         // a finger that lands on the building picks it up
         const v = ghostAim.clone().project(camera);
@@ -2370,8 +2371,11 @@ function endPointer(e) {
         if (touches.size === 0) gesture = null;
         return;
     }
-    if (gesture && !gesture.multi && gesture.moved < 8 && performance.now() - t.t0 < 600 && t.btn !== 2) tap(e.clientX, e.clientY, !t.touch);
-    else if (gesture && !gesture.multi && gesture.moved < 8 && t.btn === 2 && armySel) { orderClick = true; tap(e.clientX, e.clientY, true); }
+    if (gesture && !gesture.multi && gesture.moved < 8) {
+        if (t.desktop && t.btn === 2) { if (placing) cancelPlace(); else if (armySel) { selectArmy(false); toast(L('selClearedWebPC')); } else hidePanels(); }
+        else if (performance.now() - t.t0 < 600 && (t.desktop ? t.btn === 0 : t.btn !== 2)) tap(e.clientX, e.clientY, !t.touch, t.desktop);
+        else if (!t.desktop && t.btn === 2 && armySel) tap(e.clientX, e.clientY, true, false, true);
+    }
     if (touches.size === 0) gesture = null;
 }
 cv.addEventListener('pointerup', endPointer);
@@ -2656,8 +2660,7 @@ function aimAt(p) {
     placing.i0 = i0; placing.j0 = j0;
     if (!def.line || placing.wallStart) refreshGhost();
 }
-let orderClick = false;
-function tap(cx, cy, mouse = false) {
+function tap(cx, cy, mouse = false, desktop = false, orderClick = false) {
     const p = groundAt(cx, cy);
     if (!p) return;
     if (placing) {
@@ -2689,8 +2692,8 @@ function tap(cx, cy, mouse = false) {
     const [i, j] = W.cellOf(p.x, p.z);
     const bid = W.occ[W.idx(i, j)];
     const b = bid >= 0 ? byId.get(bid) : null;
-    if (armySel && mouse && !orderClick) { selectArmy(false); toast(L('selCleared')); return; }
-    orderClick = false;
+    if (desktop && b && sameTeam(b.side, 0)) { if (armySel) selectArmy(false); showInfo(b); return; }
+    if (armySel && mouse && !desktop && !orderClick) { selectArmy(false); toast(L('selCleared')); return; }
     if (armySel) {
         const men = chosenMen();
         if (b && !sameTeam(b.side, 0)) { order(0, 'attack', b.x, b.z, b, men); toast(L('aGoing')); marker(b.x, b.z, '#e05a40'); }
@@ -2913,7 +2916,7 @@ function selectArmy(on, quiet = false) {
     armySel = on;
     if (!on) { selTypes.clear(); boxSel = null; }
     for (const p of soldiersOf(0)) p.fig.scale = on ? 1.08 : 1;
-    if (on) { tab = 'army'; fillTabs(); fillMenu(); if (!quiet) toast(L(lastMouse ? 'aSelHintPC' : 'aSelHint')); }
+    if (on) { tab = 'army'; fillTabs(); fillMenu(); if (!quiet) toast(L(lastMouse ? 'aSelHintWebPC' : 'aSelHint')); }
     else if (tab === 'army' || tab === 'siege') fillMenu();
     $('selbar').dataset.sig = ''; fillSelBar();
 }
@@ -2951,7 +2954,7 @@ function showInfo(b, quiet = false) {
     el.querySelectorAll('[data-tax]').forEach(x => x.onclick = () => { sd.tax = +x.dataset.tax; showInfo(b); });
     el.querySelectorAll('[data-train]').forEach(x => x.onclick = () => { const why = train(0, x.dataset.train); if (why) toast(why, true); showInfo(b); });
     // touch: act on pointerdown - the synthetic click comes ~300ms late and the panel may have re-rendered by then
-    const press = (elm, fn) => { if (!elm) return; elm.onpointerdown = (e) => { e.preventDefault(); fn(); }; };
+    const press = (elm, fn) => { if (!elm) return; elm.onpointerdown = (e) => { if (desktopMouse(e) && e.button !== 0) return; e.preventDefault(); fn(); }; };
     press(el.querySelector('[data-move]'), () => startMove(b));
     press(el.querySelector('[data-del]'), () => { removeBuilding(b); hidePanels(); });
     press(el.querySelector('[data-close]'), hidePanels);
@@ -3092,7 +3095,7 @@ document.querySelectorAll('#start [data-side]').forEach(b => b.onclick = () => {
 $('go').onclick = () => {
     audio();
     if (QB) { openArmyPick(); return; }
-    if (S.over || castleMap !== W.MAP) {
+    if (castleMap !== W.MAP || S.sides[0] || S.buildings.length) {
         try { sessionStorage.setItem('castlego', JSON.stringify({ me: castleMe, foe: castleFoe })); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', castleMap); } catch (e) { /* storage off */ }
         const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode');
         u.searchParams.set('map', castleMap);
@@ -3138,6 +3141,7 @@ function drawNewPick() {
     $('newpick').querySelectorAll('[data-nmap]').forEach(b => b.onclick = () => { castleMap = b.dataset.nmap; drawNewPick(); });
 }
 function showMenu(view) {
+    { const sv = savedGame(); $('cont').style.display = sv && sv.sides ? '' : 'none'; if (sv && sv.sides) $('cont-sub').textContent = L('savedAt', Math.max(1, Math.round(sv.t / 60))); }
     if (view === 'new') { drawNewDiff(); drawNewPick(); }
     $('mm').style.display = view === 'new' ? 'none' : '';
     $('newgame').style.display = view === 'new' ? '' : 'none';
@@ -3737,7 +3741,7 @@ function miniGo(e) {
     const x = (e.clientX - r.left) / r.width * W.HALF * 2 - W.HALF, z = (e.clientY - r.top) / r.height * W.HALF * 2 - W.HALF;
     cam.goal = [x, z];
 }
-mini.addEventListener('pointerdown', e => { e.stopPropagation(); mini.setPointerCapture(e.pointerId); miniGo(e); mini.dataset.down = '1'; });
+mini.addEventListener('pointerdown', e => { if (desktopMouse(e) && e.button !== 0) return; e.stopPropagation(); mini.setPointerCapture(e.pointerId); miniGo(e); mini.dataset.down = '1'; });
 mini.addEventListener('pointermove', e => { if (mini.dataset.down) { cam.goal = null; const r = mini.getBoundingClientRect(); cam.tx = (e.clientX - r.left) / r.width * W.HALF * 2 - W.HALF; cam.tz = (e.clientY - r.top) / r.height * W.HALF * 2 - W.HALF; } });
 mini.addEventListener('pointerup', () => { delete mini.dataset.down; });
 $('see-home').onclick = () => { const k = S.sides[0].keep; cam.goal = [k.x + 4, k.z + 4, 52]; };
@@ -3770,8 +3774,9 @@ $('alert-def').onclick = () => {
 // The game is written to the browser's storage: every minute, when he pauses, and when the app
 // goes to the background. Men at work come back as peasants and find their jobs again.
 const SAVE_KEY = 'saladin-save-1';
+let loadingSavedPage = false;
 function saveGame(quiet = true) {
-    if (!S.sides[0] || S.over || S.qb) return false;
+    if (loadingSavedPage || !S.sides[0] || S.over || S.qb) return false;
     const data = {
         v: 1, n: W.N, map: W.MAP, warN: S.warN || 1, t: S.t, diff: S.diff, goalI, lang: LANG, glory: S.glory, record: S.record, lv: S.lv, battleN: S.battleN, giftT: S.giftT,
         sides: S.sides.map(sd => ({ leader: sd.leader, col: sd.col, style: sd.style, ai: sd.ai, res: sd.res, popularity: sd.popularity, tax: sd.tax, foodT: sd.foodT, armyT: sd.armyT, waveT: sd.waveT,
@@ -3880,21 +3885,24 @@ $('p-exit').onclick = () => { if (!S.qb && !S.over) saveGame(); try { sessionSto
 $('p-help').onclick = () => { $('pause').classList.remove('on'); openLesson(); lessonWasPaused = true; };
 {
     const sv = savedGame();
+    $('cont').onclick = () => {
+        audio();
+        const sv = savedGame();
+        if (!sv || !sv.sides) { $('cont').style.display = 'none'; return; }
+        const m = sv.map || 'green';
+        if (m !== W.MAP || S.sides[0] || S.buildings.length) {
+            try { sessionStorage.setItem('loadsave', '1'); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', m); } catch (e) { return; }
+            loadingSavedPage = true;
+            const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode'); u.searchParams.delete('auto');
+            u.searchParams.set('map', m);
+            showLoading(); location.replace(u.href); return;
+        }
+        $('start').classList.remove('on');
+        withLoading(() => loadGame(sv));
+    };
     if (sv && sv.sides) {
         $('cont').style.display = '';
         $('cont-sub').textContent = L('savedAt', Math.max(1, Math.round(sv.t / 60)));
-        $('cont').onclick = () => {
-            audio();
-            const m = sv.map || 'green';
-            if (m !== W.MAP) {   // the save was made on another land: load the page on it, then the save
-                try { sessionStorage.setItem('loadsave', '1'); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', m); } catch (e) { /* storage off */ }
-                const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode');
-                u.searchParams.set('map', m);
-                showLoading(); location.replace(u.href); return;
-            }
-            $('start').classList.remove('on');
-            withLoading(() => loadGame(sv));
-        };
         try { if (sessionStorage.getItem('loadsave')) { sessionStorage.removeItem('loadsave'); if ((sv.map || 'green') === W.MAP) { arriving = true; $('start').classList.remove('on'); withLoading(() => loadGame(sv)); } } } catch (e) { /* storage off */ }
     }
 }
