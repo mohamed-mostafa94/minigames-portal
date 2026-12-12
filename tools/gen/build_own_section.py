@@ -54,39 +54,51 @@ LIVE = set()
 
 # slug, store title (verbatim, per language), icon, cover, extra shots, kind, link, desc per language
 ITEMS = [
-    dict(slug="arrowmiz", kind="web", icon="/assets/own/arrowmiz-icon.png",
-         cover="/assets/own/arrowmiz-cover-3x4-v2.png", shots=["/assets/own/arrowmiz-shot.png"],
+    dict(slug="arrowmiz", kind="web", icon="/assets/own/arrowmiz-icon-256.webp",
+         cover="/assets/own/arrowmiz-cover-3x4-v2-512.webp", shots=["/assets/own/arrowmiz-shot.png"],
          name={"en": "Arrow Maze 2026", "ar": "أروميز 2026", "fr": "Labyrinthe des flèches 2026"},
          link="/from-box-games/arrowmiz/",
          desc={"en": "An arrow puzzle: read the board, pick the line, and let the arrow open the way. Plays in the browser, no download.",
                "ar": "لغز أسهم: اقرأ اللوحة، اختر الخط، ودع السهم يفتح الطريق. يُلعب في المتصفح بدون تنزيل.",
                "fr": "Un puzzle de flèches : lisez le plateau, choisissez la ligne, et laissez la flèche ouvrir le chemin. Se joue dans le navigateur, sans téléchargement."}),
-    dict(slug="alnaji", kind="app", icon="/assets/own/alnaji-icon.png",
-         cover="/assets/own/alnaji-shot.png",
+    dict(slug="saladin", kind="web", page=False, icon="/assets/own/saladin-icon-256.webp",
+         cover="/assets/own/saladin-cover-3x4-v2-512.webp", shots=["/assets/shots/stronghold-saladin-online-1-v1.webp"],
+         name={"en": "Stronghold Saladin Online", "ar": "صلاح الدين", "fr": "Stronghold Saladin Online"},
+         link="/play/saladin/castle",
+         desc={"en": "A low-poly siege game with two modes: build and upgrade a stronghold, or take a six-minute battle where a supply pool decides how big your army gets. Saladin against Richard on an open field.",
+               "ar": "لعبة حصار low-poly بوضعين: تبني قلعتك وتطوّرها، أو معركة ست دقايق بيتحدد فيها حجم جيشك بمخزون الإمداد. صلاح الدين ضد ريتشارد في أرض مفتوحة.",
+               "fr": "Un jeu de siège low-poly à deux modes : bâtir et améliorer une forteresse, ou livrer une bataille de six minutes où les réserves décident de la taille de votre armée."}),
+    dict(slug="jawahir", kind="web", page=False, icon="/assets/own/jawahir-icon-256.webp",
+         cover="/assets/own/jawahir-cover-3x4-v2-512.webp", shots=["/assets/shots/box-games-jawahir-1-en-v1.webp"],
+         name={"en": "Jawahir 2026", "ar": "جواهر 2026", "fr": "Jawahir 2026"},
+         link="/from-box-games/jawahir/build-v1/?lang=en",
+         desc={"en": "A jewel-swap puzzle: tap a gem, then a neighbouring one, to trade places. Line up three or more of the same and they clear. Swiping works too, and a swap that lines nothing up moves back.", "ar": "لغز جواهر: اضغط على جوهرة وبعدين على اللي جنبها تبدّل مكانهم. صفّ تلاتة أو أكتر من نفس النوع فينزلوا. السحب بالصبع شغال كمان، والتبديل اللي مش بيعمل صف بيرجع مكانه.", "fr": "Un puzzle de bijoux : touchez une gemme puis sa voisine pour les échanger. Alignez trois gemmes identiques ou plus et elles disparaissent. Le glissement marche aussi, et un échange sans alignement revient en place."}),
+    dict(slug="alnaji", kind="app", icon="/assets/own/alnaji-icon-256.webp",
+         cover="/assets/own/alnaji-shot-512.webp",
          shots=["/assets/own/alnaji-shot.png", "/assets/own/alnaji-shot2.png", "/assets/own/alnaji-shot3.png"],
          name={"en": "Zombie War 2026", "ar": "حرب الزومبي", "fr": "Guerre des zombies 2026"},
          link=None,
          desc={"en": "Hold the line against waves of the undead, one arena at a time. Plays in the browser; the Android build is in closed testing.",
                "ar": "صمود أمام موجات الزومبي، ساحة بعد ساحة. تُلعب في المتصفح، ونسخة أندرويد في الاختبار المغلق.",
                "fr": "Tenez tête à des vagues de zombies, arène après arène."}),
-    dict(slug="nazim", kind="app", icon="/assets/own/nazim-icon.png",
-         cover="/assets/own/nazim-shot.png",
+    dict(slug="nazim", kind="app", icon="/assets/own/nazim-icon-256.webp",
+         cover="/assets/own/nazim-shot-512.webp",
          shots=["/assets/own/nazim-shot.png", "/assets/own/nazim-shot2.png", "/assets/own/nazim-shot3.png"],
          name={"en": "Nazim", "ar": "نظيم: استعادة الملفات المحذوفة", "fr": "Nazim"},
          link=None,
          desc={"en": "A gallery and a private vault in one app, with a cleaner and file recovery.",
                "ar": "معرض وخزنة خاصة في تطبيق واحد، مع منظف واستعادة للملفات المحذوفة.",
                "fr": "Une galerie et un coffre privé dans une seule application, avec un nettoyeur et la récupération des fichiers supprimés."}),
-    dict(slug="mushafi", kind="app", icon="/assets/own/mushafi-icon.png",
-         cover="/assets/own/mushafi-shot.png",
+    dict(slug="mushafi", kind="app", icon="/assets/own/mushafi-icon-256.webp",
+         cover="/assets/own/mushafi-shot-512.webp",
          shots=["/assets/own/mushafi-shot.png", "/assets/own/mushafi-shot2.png", "/assets/own/mushafi-shot3.png"],
          name={"en": "Mushafi - Holy Quran", "ar": "Mushafi - Holy Quran", "fr": "Mushafi - Holy Quran"},
          link=None,
          desc={"en": "The mushaf in Uthmani script, set to the Madani page layout.",
                "ar": "المصحف بالرسم العثماني على تخطيط المصحف المدني.",
                "fr": "Le Coran en écriture ottomane, sur la mise en page du moushaf de Médine."}),
-    dict(slug="towam", kind="app", icon="/assets/own/towam-icon.png",
-         cover="/assets/own/towam-shot.jpg",
+    dict(slug="towam", kind="app", icon="/assets/own/towam-icon-256.webp",
+         cover="/assets/own/towam-shot-512.webp",
          shots=["/assets/own/towam-shot.jpg", "/assets/own/towam-shot2.jpg", "/assets/own/towam-shot3.jpg"],
          name={"en": "Tawam", "ar": "توأم", "fr": "Tawam"},
          link=None,
@@ -111,6 +123,8 @@ STYLE = """<style id="ow">
 .ow-kind{font-size:11.5px;color:var(--dim);font-weight:600;letter-spacing:.02em;text-transform:uppercase}
 .ow-desc{margin:0;color:var(--dim);font-size:13.5px;line-height:1.55}
 .ow-btn{display:inline-block;margin-top:10px;padding:9px 14px;border-radius:999px;background:var(--acc);color:var(--onacc,#0A0A0B);font-weight:700;font-size:13px;text-decoration:none}
+.ow-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.ow-cta .ow-soon{margin-top:0}
 .ow-soon{margin-top:10px;display:inline-block;font-size:12px;color:var(--dim);border:1px dashed var(--line);border-radius:999px;padding:7px 12px}
 .ow-shots{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));margin:16px 0 0}
 .ow-shots img{width:100%;border-radius:12px;border:1px solid var(--line);background:var(--glass);display:block}
@@ -138,7 +152,11 @@ def cta(it, lang):
 def card(it, lang):
     t = T[lang]
     kind = t["kind_web"] if it["kind"] == "web" else t["kind_app"]
-    tail = ('<a class="ow-btn" href="%s">%s</a>' % (it["link"], t["play"])) if it["link"] else cta(it, lang)
+    if it["kind"] == "web":
+        # a game plays in the browser and also ships to Google Play, so the card carries both
+        tail = '<div class="ow-cta"><a class="ow-btn" href="%s">%s</a>%s</div>' % (it["link"], t["play"], cta(it, lang))
+    else:
+        tail = ('<a class="ow-btn" href="%s">%s</a>' % (it["link"], t["play"])) if it["link"] else cta(it, lang)
     return ('<article class="ow-card"><div class="ow-shot"><img src="%s" alt=""></div>'
             '<div class="ow-body"><div class="ow-top"><img class="ow-icon" src="%s" alt="">'
             '<span class="ow-kind">%s</span></div><p class="ow-nm">%s</p><p class="ow-desc">%s</p>%s</div></article>'
@@ -244,6 +262,8 @@ def main() -> int:
     for lang in LANGS:
         made.append(build(lang, "from-box-games/index.html", section_main(lang), T[lang]["title"]))
     for it in ITEMS:
+        if it.get("page", True) is False:
+            continue  # this game plays somewhere else, so it needs no page of its own
         for lang in LANGS:
             body = play_main(it, lang) if it["kind"] == "web" else item_main(it, lang)
             canon = "https://boxgames.online" + ("/" if lang == "en" else "/%s/" % lang) + "from-box-games/%s/" % it["slug"]
