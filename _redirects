@@ -1,23 +1,9 @@
+/tag/runner-games* /tag/runners-and-jumpers/ 301
+/ar/tag/runner-games* /ar/tag/runners-and-jumpers/ 301
+/fr/tag/runner-games* /fr/tag/runners-and-jumpers/ 301
 /en / 301
 /en/* /:splat 301
 
-# Dead card games: the five that used to be in the grid go to the one card game we kept.
-# Kept near the top: the end of this file was not being applied.
-/game/solitaire-tripeaks-harvest* /game/solitaire-master/ 301
-/game/solitaire-zero-21* /game/solitaire-master/ 301
-/game/card-sequence* /game/solitaire-master/ 301
-/game/solitaire-golf* /game/solitaire-master/ 301
-/game/pyramid-solitaire-classic* /game/solitaire-master/ 301
-/ar/game/solitaire-tripeaks-harvest* /ar/game/solitaire-master/ 301
-/ar/game/solitaire-zero-21* /ar/game/solitaire-master/ 301
-/ar/game/card-sequence* /ar/game/solitaire-master/ 301
-/ar/game/solitaire-golf* /ar/game/solitaire-master/ 301
-/ar/game/pyramid-solitaire-classic* /ar/game/solitaire-master/ 301
-/fr/game/solitaire-tripeaks-harvest* /fr/game/solitaire-master/ 301
-/fr/game/solitaire-zero-21* /fr/game/solitaire-master/ 301
-/fr/game/card-sequence* /fr/game/solitaire-master/ 301
-/fr/game/solitaire-golf* /fr/game/solitaire-master/ 301
-/fr/game/pyramid-solitaire-classic* /fr/game/solitaire-master/ 301
 /game/basket-random* /games/ 301
 /ar/game/basket-random/ /ar/games/ 301
 /fr/game/basket-random/ /fr/games/ 301
@@ -39,9 +25,9 @@
 /game/screw-sort-3d-screw-puzzle* /category/puzzle/ 301
 /ar/game/screw-sort-3d-screw-puzzle* /ar/category/puzzle/ 301
 /fr/game/screw-sort-3d-screw-puzzle* /fr/category/puzzle/ 301
-# Those dead card URLs now answer 410 from functions/_middleware.js instead of landing on a
-# different card game: the redirect made a visitor who asked for Spider Solitaire read the
-# Solitaire Master page. The category spellings still go to Puzzle.
+# The dead card URLs answer 410 from functions/_middleware.js, not a redirect: sending a
+# visitor who asked for Spider Solitaire to Solitaire Master read a different game. The
+# category spellings still go to Puzzle.
 # The cards section is gone and solitaire-master is the one card game kept. A dead card
 # URL lands on a card game in the visitor's own language, never on the full list, and
 # every spelling of the card category lands on Puzzle in the same language. One trailing
@@ -50,8 +36,6 @@
 /category/card* /category/puzzle/ 301
 /ar/category/card* /ar/category/puzzle/ 301
 /fr/category/card* /fr/category/puzzle/ 301
-# Domino is being restored as a live game: its two lines stay exactly as they were,
-# and the commit that publishes the page deletes them.
 
 # the two-player section is unpublished until it holds eight games
 /fr/games-like* /games-like/ 301
@@ -60,7 +44,7 @@
 # 404 today, so a visitor arriving from search gets an error page. The two game addresses whose
 # game is still here under a longer slug go straight to that page; the two whose game the site
 # does not carry go to the category in the visitor's own language, the same way the dead card
-# URLs are handled above, rather than to a different game that would pretend to be the one asked
+# URLs are handled, rather than to a different game that would pretend to be the one asked
 # for. Exact spellings only: a prefix splat on "slope" or "moto-x3m" would swallow the live
 # slope-racing-3d and moto-x3m-spooky-land pages and loop them.
 /fr/game/slope /fr/game/slope-racing-3d/ 301
