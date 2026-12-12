@@ -1348,3 +1348,6 @@ proto/battle/models/worker-crowd-lod.glb
 proto/battle/realm/hero.js
 proto/battle/realm/life.js
 proto/battle/realm/progress.js
+from-box-games/alnaji/build/index.html
+from-box-games/alnaji/build/game.bundle.js
+from-box-games/alnaji/build/i18n.js
