@@ -14,7 +14,7 @@ import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b36';
 import * as PR from './progress.js?v=b12';
 import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b44';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b49_1pc1';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b51pc1';
 function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
@@ -2196,8 +2196,8 @@ function continueWar() {
     S.buildings = S.buildings.filter(b => b.side !== 1);
     const me = S.sides[0].leader || (S.sides[0].style === 'cr' ? 'richard' : 'saladin');
     const pool = LEADERS.filter(l => l.id !== me && l.id !== old.leader);
-    // a lord who looks different: the other dress from the fallen one where there is one
-    const opp = pool.filter(l => l.style !== old.style && l.col !== old.col), list = opp.length ? opp : pool;
+    // the war is always Muslims against Crusaders: the next lord is of the other side from his, not the one just beaten
+    const opp = pool.filter(l => l.style !== LDR[me].style), list = opp.length ? opp : pool;
     const foe = list[Math.floor(Math.random() * list.length)].id;
     const seat = newSeat(old.keep);
     if (seat) { W.SEATS[1].x = seat.x; W.SEATS[1].z = seat.z; }
@@ -3134,10 +3134,10 @@ function drawNewPick() {
     if (!castleMe) { castleMe = chosen === 'cr' ? 'richard' : 'saladin'; castleFoe = LDR[castleMe].style === 'ay' ? 'richard' : 'saladin'; }
     const chip = (id, attr, on) => `<button class="ldr ${on ? 'on' : ''}" ${attr} style="--c:${LDR[id].col}"><i></i>${ldrName(id)}<small>${L(LDR[id].style === 'ay' ? 'sideAy' : 'sideCr')}</small></button>`;
     $('newpick').innerHTML = `<h4>${L('qbYou')}</h4><div class="ldrs">${LEADERS.map(l => chip(l.id, `data-nme="${l.id}"`, l.id === castleMe)).join('')}</div>
-        <h4>${L('cFoe')}</h4><div class="ldrs">${chip(castleFoe, 'data-nfoe="1"', true)}</div><p class="note">${L('cFoeTap')}</p>
+        <h4>${L('cFoe')}</h4><div class="ldrs">${LEADERS.filter(l => l.style !== LDR[castleMe].style).map(l => chip(l.id, `data-nfoe="${l.id}"`, l.id === castleFoe)).join('')}</div>
         <h4>${L('cLand')}</h4><div class="langs">${['green', 'hattin', 'jerusalem', 'acre'].map(m => `<button data-nmap="${m}" class="${castleMap === m ? 'on' : ''}">${L('mp_' + m)}</button>`).join('')}</div><p class="note">${L('mpi_' + castleMap)}</p>`;
-    $('newpick').querySelectorAll('[data-nme]').forEach(b => b.onclick = () => { castleMe = b.dataset.nme; if (castleFoe === castleMe) castleFoe = LEADERS.find(l => l.id !== castleMe && l.style !== LDR[castleMe].style).id; drawNewPick(); });
-    $('newpick').querySelector('[data-nfoe]').onclick = () => { let j = LEADERS.findIndex(l => l.id === castleFoe); do { j = (j + 1) % LEADERS.length; } while (LEADERS[j].id === castleMe); castleFoe = LEADERS[j].id; drawNewPick(); };
+    $('newpick').querySelectorAll('[data-nme]').forEach(b => b.onclick = () => { castleMe = b.dataset.nme; if (castleFoe === castleMe || LDR[castleFoe].style === LDR[castleMe].style) castleFoe = LEADERS.find(l => l.style !== LDR[castleMe].style).id; drawNewPick(); });
+    $('newpick').querySelectorAll('[data-nfoe]').forEach(b => b.onclick = () => { castleFoe = b.dataset.nfoe; drawNewPick(); });
     $('newpick').querySelectorAll('[data-nmap]').forEach(b => b.onclick = () => { castleMap = b.dataset.nmap; drawNewPick(); });
 }
 function showMenu(view) {
@@ -3186,10 +3186,10 @@ function openArmyPick() {
             <h4>${L('qbField')}</h4><div class="langs">${['green', 'hattin', 'jerusalem', 'acre'].map(m => `<button data-map="${m}" class="${qbMap === m ? 'on' : ''}">${L('mp_' + m)}</button>`).join('')}</div><p class="note">${L('mpi_' + qbMap)}</p>
             <h4>${L('dfTitle')}</h4>${diffRow('dr-qb')}
             <h4>${L('qbHowMany')}</h4><div class="langs">${[1, 2, 3].map(n => `<button data-n="${n}" class="${qbFoes.length === n ? 'on' : ''}">${n}</button>`).join('')}</div>
-            <h4>${L('qbFoes')}</h4><div class="ldrs">${qbFoes.map((id, i) => chip(id, 'data-foe-' + i, true).replace('data-foe-' + i + '="' + id + '"', 'data-foe="' + i + '"')).join('')}</div>
-            <p class="note">${L('qbFoeTap')}</p>
+            <h4>${L('qbFoes')}</h4><div class="ldrs">${LEADERS.filter(l => l.id !== qbMe).map(l => chip(l.id, 'data-foe', qbFoes.includes(l.id))).join('')}</div>
+            <p class="note">${L('qbFoePick')}</p>
             ${qbFoes.length > 1 ? `<h4>${L('qbTeams')}</h4><div class="langs">${['ffa', 'vsyou', 'ally'].map(m => `<button data-ally="${m}" class="${qbAlly === m ? 'on' : ''}">${L('al_' + m)}</button>`).join('')}</div><p class="note">${L('ali_' + qbAlly, ldrName(qbFoes[0]))}</p>` : ''}`;
-        $('qb-list').querySelectorAll('[data-me]').forEach(b => b.onclick = () => { qbMe = b.dataset.me; qbFoes = qbFoes.map(f => f === qbMe ? LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id)).id : f); draw(); });
+        $('qb-list').querySelectorAll('[data-me]').forEach(b => b.onclick = () => { qbMe = b.dataset.me; qbFoes = qbFoes.map(f => f === qbMe ? (LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id) && l.style !== LDR[qbMe].style) || LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id))).id : f); draw(); });
         $('qb-list').querySelectorAll('[data-map]').forEach(b => b.onclick = () => { qbMap = b.dataset.map; draw(); });
         wireDiff($('qb-list'), draw);
         $('qb-list').querySelectorAll('[data-ally]').forEach(b => b.onclick = () => { qbAlly = b.dataset.ally; draw(); });
@@ -3198,10 +3198,11 @@ function openArmyPick() {
             while (qbFoes.length < n) qbFoes.push(LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id) && l.style !== LDR[qbMe].style)?.id || LEADERS.find(l => l.id !== qbMe && !qbFoes.includes(l.id)).id);
             qbFoes.length = n; draw();
         });
-        // tapping an enemy changes him to the next leader not already on the field
+        // tap a leader to put him on the field against you, tap again to take him off; at most three
         $('qb-list').querySelectorAll('[data-foe]').forEach(b => b.onclick = () => {
-            const i = +b.dataset.foe; let j = LEADERS.findIndex(l => l.id === qbFoes[i]);
-            for (let t = 0; t < LEADERS.length; t++) { j = (j + 1) % LEADERS.length; const id = LEADERS[j].id; if (id !== qbMe && !qbFoes.includes(id)) { qbFoes[i] = id; break; } }
+            const id = b.dataset.foe, k = qbFoes.indexOf(id);
+            if (k >= 0) { if (qbFoes.length > 1) qbFoes.splice(k, 1); }
+            else { if (qbFoes.length >= 3) qbFoes.shift(); qbFoes.push(id); }
             draw();
         });
     };
