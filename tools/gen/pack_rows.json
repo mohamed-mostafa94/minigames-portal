@@ -3107,5 +3107,17 @@
   "verdict": "PLAYS",
   "verdict_reason": "Play-checked 10 Dec 12:49: starts and plays. In-game shop icons bounce back to the title screen.",
   "consent_gated_unplayed": false
+ },
+ "mudslide-mayhem": {
+  "slug": "mudslide-mayhem",
+  "cat": "racing",
+  "host": "html5.gamemonetize.co",
+  "u": "https://html5.gamemonetize.co/hmvvcwx1bhsfwbngx7efwbo4i17vr3r7/",
+  "title": "Mudslide Mayhem",
+  "w": 800,
+  "h": 600,
+  "provider_url_checked": "https://html5.gamemonetize.co/hmvvcwx1bhsfwbngx7efwbo4i17vr3r7/",
+  "checked_at": "2026-12-12T14:51:00.000Z",
+  "verdict": "pass"
  }
 }

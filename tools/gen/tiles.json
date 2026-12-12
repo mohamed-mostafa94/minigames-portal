@@ -1083,6 +1083,11 @@
  "moto-x3m-spooky-land": {
   "src": "7079ade32ea2cc626373207b6c0d84ec25a0d321"
  },
+ "mudslide-mayhem": {
+  "120": 1,
+  "240": 1,
+  "src": "de65b87cf041c745e59a879368b6722ab4f65d3a"
+ },
  "mummy-land": {
   "120": 2,
   "240": 2,

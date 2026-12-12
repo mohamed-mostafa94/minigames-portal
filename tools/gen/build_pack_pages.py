@@ -43,6 +43,25 @@ def strip(html, pattern):
     return re.sub(pattern, "", html, count=1, flags=re.S)
 
 
+def drop_block(html, cls):
+    """Remove one whole <div class="cls"> element, counting nested divs.
+
+    The patterns this replaces used .*?</div>, which stops at the FIRST inner </div>: the
+    donor's article (9.8 kB, titled after its own game) survived the strip and shipped under
+    the new game's name. Balanced counting is the only way to remove the whole element.
+    """
+    m = re.search(r'<div class="%s">' % cls, html)
+    if not m:
+        return html, 0
+    depth = 0
+    for d in re.finditer(r'<div\b|</div>', html[m.start():]):
+        depth += -1 if d.group(0) == '</div>' else 1
+        if depth == 0:
+            end = m.start() + d.end()
+            return html[:m.start()] + html[end:], 1
+    return html, 0
+
+
 def build(row, lang):
     slug = row["slug"]
     title = (row.get("title_i18n") or {}).get(lang) or row["title"]
@@ -56,8 +75,12 @@ def build(row, lang):
     s = strip(s, r'<a class="b2-bk"[^>]*>.*?</a>')
     # drop the prose we do not have
     s = strip(s, r'<p class="b2-glede">.*?</p>')
-    s = strip(s, r'<div class="article">.*?</div>\s*(?=<div class="faq")')
-    s = strip(s, r'<div class="faq">.*?</div>\s*(?=</div><footer|<footer)')
+    for cls in ("article", "faq"):
+        # the shell carries the writer block twice on 22 pages, so one pass is not enough
+        while True:
+            s, n = drop_block(s, cls)
+            if not n:
+                break
     # stage shape and poster
     s = s.replace("stage-land", "stage-land" if w >= h else "stage-port")
     s = re.sub(r'--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+;--gpos:\d+/\d+;--gposr:[\d.]+',
@@ -68,6 +91,9 @@ def build(row, lang):
     s = s.replace('alt="1941 Frozen Front"', 'alt="%s"' % title)
     s = s.replace('title="1941 Frozen Front"', 'title="%s"' % title)
     s = s.replace("1941 Frozen Front", title)
+    # the share links carry the donor's headline encoded in text=; the new page must not
+    from urllib.parse import quote as _q
+    s = re.sub(r'(?<=[?&]text=)[^"&]*(?=["&])', _q(title, safe=""), s)
     # embed
     embed = row["u"]
     new_src = "../../play-ext/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1" % (quote(embed, safe=""), quote(title, safe=""), w, h, lang)
@@ -80,6 +106,11 @@ def build(row, lang):
     # body, which renders as a stray ">" glyph at the top of the page.
     s = re.sub(r'<meta name="description" content="[^"]*"(?=>)',
                '<meta name="description" content="%s"' % title.replace('"', "&quot;"), s, count=1)
+    # the donor's social copy survives the title swap: og:description, twitter:description and
+    # both image alts describe the DONOR's game (its screens, its tank). They must name this one.
+    for prop in ("og:description", "twitter:description", "og:image:alt", "twitter:image:alt"):
+        s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % re.escape(prop),
+                   lambda m: m.group(1) + title.replace('"', "&quot;") + m.group(2), s)
     # any social meta still naming the donor becomes the provider's title
     s = re.sub(r'(<meta (?:property|name)="(?:og|twitter):[a-z:]+" content=")[^"]*(1941|Frozen Front|المتجمدة)[^"]*(")',
                lambda m: m.group(1) + title + m.group(3), s)
@@ -110,9 +141,15 @@ def build(row, lang):
         except Exception:
             return mm.group(0)
         g = [n for n in d.get("@graph", []) if n.get("@type") != "FAQPage"]
+        DESC = {"en": "Play %s online for free, no download.",
+                "ar": "العب %s أونلاين مجانًا وبدون تحميل.",
+                "fr": "Jouez à %s en ligne gratuitement, sans téléchargement."}
         for n in g:
             if n.get("@type") == "VideoGame":
                 n["name"] = title
+                # the graph still described the donor: its war, its genre, its pitch
+                n["description"] = DESC[lang] % title
+                n["genre"] = label
                 n["url"] = "https://boxgames.online" + ("/" if lang == "en" else "/" + lang) + "/game/" + slug + "/"
         d["@graph"] = g
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
