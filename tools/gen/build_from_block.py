@@ -25,6 +25,25 @@ PLAT = {'en': 'Phone and computer', 'ar': 'هاتف وحاسوب', 'fr': 'Télé
 ORIENT = {'en': 'Landscape', 'ar': 'أفقي', 'fr': 'Paysage'}
 PRICE = {'en': 'Free, no download', 'ar': 'مجاني', 'fr': 'Gratuit'}
 RACING = {'en': 'Racing', 'ar': 'سباقات', 'fr': 'Course'}
+CTRL = {'en': ['Mouse or finger', 'Steer the buggy; near misses and big air fill the nitro'],
+        'ar': ['ماوس أو إصبع', 'وجّه العربة؛ الاقتراب والقفزات الكبيرة هما ما يملأ النيترو'],
+        'fr': ['Souris ou doigt', 'Pilotez le buggy ; les passages au plus près et les gros sauts remplissent la nitro']}
+
+
+LBL = {'en': {'category': 'Category', 'players': 'Players', 'platform': 'Platform', 'controls': 'Controls'},
+       'ar': {'category': 'التصنيف', 'players': 'اللاعبون', 'platform': 'المنصة', 'controls': 'التحكم'},
+       'fr': {'category': 'Catégorie', 'players': 'Joueurs', 'platform': 'Plateforme', 'controls': 'Commandes'}}
+CATALOGUE = None
+
+
+def _display_name(slug, lang):
+    global CATALOGUE
+    if CATALOGUE is None:
+        CATALOGUE = json.loads((ROOT / 'tools' / 'gen' / 'catalogue.json').read_text(encoding='utf-8'))['games']
+    for g in CATALOGUE:
+        if g['slug'] == slug:
+            return g['name'][lang]
+    return slug.replace('-', ' ').title()
 
 
 def racing_label(lang):
@@ -115,6 +134,35 @@ def build(slug, lang, dest_root):
     for m, v in zip(reversed(tds), reversed(cells)):
         s = s[:m.start(2)] + v + s[m.end(2):]
 
+    # ---- the fact strip (category, players, platform, controls)
+    strip = ('<div class="b2-fx" style="grid-template-columns:repeat(4,minmax(0,1fr))">'
+             '<div><b>%s</b><span>%s</span></div>'
+             '<div><b>%s</b><span>1</span></div>'
+             '<div><b>%s</b><span>%s</span></div>'
+             '<div><b>%s</b><span>%s</span></div></div>'
+             % (LBL[lang]['category'], cat, LBL[lang]['players'], LBL[lang]['platform'], PLAT[lang],
+                LBL[lang]['controls'], CTRL[lang][0]))
+    s = re.sub(r'(?s)<div class="b2-fx"[^>]*>.*?</div></div>', lambda m: strip, s, count=1)
+
+    # ---- the controls panel
+    ctl = ('<div class="b2-ctl"><h2>%s</h2>'
+           '<div class="ctrl"><span>&#128433;</span><span>%s</span></div>'
+           '<div class="ctrl"><span>&#128070;</span><span>%s</span></div></div>'
+           % (LBL[lang]['controls'], CTRL[lang][0], CTRL[lang][1]))
+    s = re.sub(r'(?s)<div class="b2-ctl">.*?</div></div>', lambda m: ctl, s, count=1)
+
+    # ---- related cards from this page's own category, or no related block at all
+    cat_slugs = [g['slug'] for g in json.loads((ROOT / 'tools' / 'gen' / 'catalogue.json').read_text(encoding='utf-8'))['games']
+                 if g.get('cat') == 'racing' and g['slug'] != slug][:5]
+    if cat_slugs:
+        cards = ''.join('<a href="%sgame/%s/"><img loading="lazy" src="%sassets/icons/v2/%s-120.webp" alt="" '
+                        'width="38" height="38" decoding="async"><span><b>%s</b><i>%s</i></span></a>'
+                        % ('/' if lang == 'en' else '/' + lang + '/', sl, depth, sl, _display_name(sl, lang), cat)
+                        for sl in cat_slugs)
+        s = re.sub(r'(?s)<div class="b2-nx">.*?</div>', lambda m: '<div class="b2-nx">' + cards + '</div>', s, count=1)
+    else:
+        s = re.sub(r'(?s)<div class="b2-nxhead">.*?</div>\s*<div class="b2-nx">.*?</div>', '', s, count=1)
+
     # ---- related block: same category only
     s = re.sub(r'(?s)(<div class="b2-nxhead">)(.*?)(</div>)',
                lambda m: m.group(1) + '<h2>More in %s</h2>' % cat + m.group(3), s, count=1)
@@ -180,12 +228,17 @@ def build(slug, lang, dest_root):
             s = s.replace(dname, name)
             s = s.replace(quote(dname, safe=''), quote(name, safe=''))
     s = re.sub(r'(<span class="chip">)[^<]*(</span>)', lambda m: m.group(1) + cat + m.group(2), s, count=1)
+    s = re.sub(r'(<div class="b2-k">)[^<]*(</div>)', lambda m: m.group(1) + cat + m.group(2), s, count=1)
+
     # the stage card must name this page's own game, not the donor's
     s = re.sub(r'(<div class="b2-gcard[^"]*"[^>]*data-name=")[^"]*(")',
                lambda m: m.group(1) + slug + m.group(2), s, count=1)
     host = re.sub(r'^https?://', '', b['embed']).split('/')[0]
     s = s.replace('https://play.gamepix.com', 'https://' + host)
     s = s.replace('play.gamepix.com', host)
+
+    if 'Pass & Play' in s or 'Campaigns' in s:
+        raise SystemExit('%s/%s: donor controls text survived' % (slug, lang))
 
     # ---- no trace of the donor
     scan = re.sub(r'(?s)<!--.*?-->|/\*.*?\*/', ' ', s)
