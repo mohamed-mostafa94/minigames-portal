@@ -2,18 +2,18 @@
 // walk every load from the work to the store, walls of fired brick, and a computer lord across
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import * as W from './world.js?v=b31';
-import { createCrowd, createHerds } from './crowd.js?v=b31';
-import { makeBuilding, materials, setStock } from './models.js?v=b31';
+import * as W from './world.js?v=b34';
+import { createCrowd, createHerds } from './crowd.js?v=b34';
+import { makeBuilding, materials, setStock } from './models.js?v=b12';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
 const NEWT = ['cav', 'slinger', 'naft', 'assassin'];
-import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b31';
-import * as SND from './sound.js?v=b31';
-import { createHeroes } from './hero.js?v=b31';
-import * as PR from './progress.js?v=b31';
-import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust } from './life.js?v=b31';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b31';
+import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b12';
+import * as SND from './sound.js?v=b34';
+import { createHeroes } from './hero.js?v=b34';
+import * as PR from './progress.js?v=b12';
+import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b34';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b34';
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
@@ -87,13 +87,12 @@ if (W.CFG.sea !== undefined) for (const [x, z, r] of [[-126, -30, 0.4], [-134, 2
 const crowd = createCrowd(scene);
 const heroes = createHeroes(scene);
 const fishes = createFish(scene, W);
-const flocks = createFlocks(scene);
+const beasts = createBeasts(scene);
 const weather = createWeather(scene);
 const dustStorm = createDust(scene);
 let stormK = 0, stormT = 90 + Math.random() * 60, stormLeft = 0;
 const SAND = new THREE.Color('#c9a878');
 const sheep = [], camels = [];
-const herdsView = createHerds(scene);
 const MAT = materials();
 
 // land beyond the edge, so the view never runs off into empty sky
@@ -420,17 +419,59 @@ function addPerson(side, role, x, z, fig = 'peasant') {
 }
 function setFig(p, name) { crowd.swap(p.fig, name); }
 // the look of a soldier follows his line's level and the armour: level 3 veterans, level 5 elite
+// ---------------------------------------------------------------- troop portraits
+// each kind of soldier drawn once, from the game's own figure (or engine), into a small picture for the buttons
+const portraitCache = {};
+let portraitRig = null;
+function troopPortrait(troop) {
+    const tr = TROOPS[troop]; if (!tr || !S.sides[0]) return '';
+    const name = tr.model ? 'm:' + tr.model : figFor(0, troop);
+    const key = name + ':' + S.sides[0].style;
+    if (portraitCache[key]) return portraitCache[key];
+    try {
+        if (!portraitRig) {
+            const sc = new THREE.Scene();
+            sc.add(new THREE.HemisphereLight('#fff6e0', '#7a6a56', 2.6));
+            const dl = new THREE.DirectionalLight('#ffffff', 3.2); dl.position.set(2.5, 4, 3.5); sc.add(dl); const fl = new THREE.DirectionalLight('#ffe2b0', 1.2); fl.position.set(-3, 2, 2); sc.add(fl);
+            portraitRig = { sc, crowd: createCrowd(sc), cam: new THREE.PerspectiveCamera(28, 1, 0.1, 80), rt: new THREE.WebGLRenderTarget(128, 128, { samples: 4 }) };
+        }
+        const R = portraitRig;
+        let f = null, m = null, h = 1.8;
+        if (tr.model) { m = makeBuilding(tr.model, S.sides[0].style); m.rotation.y = -0.6; R.sc.add(m); const bb = new THREE.Box3().setFromObject(m); h = Math.max(1.5, bb.max.y); }
+        else {
+            f = R.crowd.add(name, 0, 0, 0); f.rot = -0.45; f.pose = 'guard'; f.walk = 0; f.size = 1; f.idle = 0;
+            if (tr.mounted) h = 2.7;
+            R.crowd.update(R.cam);
+        }
+        const dist = tr.model ? h * 2.4 + 2.5 : h * 1.75;
+        R.cam.position.set(0, h * 0.66, dist); R.cam.lookAt(0, h * 0.52, 0); R.cam.updateMatrixWorld();
+        if (f) R.crowd.update(R.cam);
+        const prevT = renderer.getRenderTarget(), prevC = renderer.getClearColor(new THREE.Color()), prevA = renderer.getClearAlpha(), sh = renderer.shadowMap.enabled;
+        renderer.shadowMap.enabled = false;
+        renderer.setRenderTarget(R.rt); renderer.setClearColor(0x000000, 0); renderer.clear(); renderer.render(R.sc, R.cam);
+        const buf = new Uint8Array(128 * 128 * 4); renderer.readRenderTargetPixels(R.rt, 0, 0, 128, 128, buf);
+        renderer.setRenderTarget(prevT); renderer.setClearColor(prevC, prevA); renderer.shadowMap.enabled = sh;
+        if (f) R.crowd.remove(f); if (m) R.sc.remove(m);
+        const c = document.createElement('canvas'); c.width = c.height = 128;
+        const x = c.getContext('2d'), img = x.createImageData(128, 128);
+        for (let y = 0; y < 128; y++) img.data.set(buf.subarray((127 - y) * 512, (128 - y) * 512), y * 512);
+        x.putImageData(img, 0, 0);
+        return (portraitCache[key] = c.toDataURL('image/png'));
+    } catch (e) { return (portraitCache[key] = ''); }
+}
+function troopPic(t) { const u = troopPortrait(t); return u ? `<img class="pt" src="${u}" alt="">` : `<i>${SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️')}</i>`; }
 function figFor(side, troop) {
     const base = TROOPS[troop].fig[S.sides[side].style];
     if (!/^(ay|cr)-/.test(base) || /lord/.test(base)) return base;
     const tier = Math.max(lvOf(side, troop), lvOf(side, 'armor'));
     return tier >= 5 ? base + '++' : tier >= 3 ? base + '+' : base;
 }
-function refit(side) { for (const p of S.people) if (p.side === side && !p.dead && p.role === 'soldier' && TROOPS[p.troop]) { const f = figFor(side, p.troop); if (p.fig.name !== f) setFig(p, f); } }
+function refit(side) { if (side === 0) for (const k in portraitCache) delete portraitCache[k]; for (const p of S.people) if (p.side === side && !p.dead && p.role === 'soldier' && TROOPS[p.troop]) { const f = figFor(side, p.troop); if (p.fig.name !== f) setFig(p, f); } }
 // a castle that is upgraded shows it: banners on the keep, a gilded finial, hangings; pennants on the walls and towers
 function dressBuilding(b) {
     if (!b.mesh || !b.alive) return;
-    const key = b.kind === 'keep' ? 'keep' : /wall|gate|tower/.test(b.kind) ? 'walls' : null;
+    const town = !/keep|wall|gate|tower|farm|garden|moat|campfire|stockpile|sheepfold/.test(b.kind) && !b.def.line;
+    const key = b.kind === 'keep' || town ? 'keep' : /wall|gate|tower/.test(b.kind) ? 'walls' : null;
     if (!key) return;
     const lv = lvOf(b.side, key), u = b.mesh.userData;
     if (u.decoLv === lv) return;
@@ -463,6 +504,21 @@ function dressBuilding(b) {
             const trim = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 0.12), gold); trim.position.set(hang.position.x, top * 0.62 - top * 0.225, cz + hz + 0.07); g.add(trim);
         }
         if (lv >= 5) { const em = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.12, 8, 18, S.sides[b.side].style === 'ay' ? Math.PI * 1.4 : Math.PI * 2), gold); em.position.set(cx, top * 0.85, cz + hz + 0.12); g.add(em); }
+        // from level 3 the keep grows corner turrets, at level 5 a great dome (or spire) crowns it
+        const stoneM = new THREE.MeshStandardMaterial({ color: S.sides[b.side].style === 'ay' ? '#d9c39a' : '#bdb6a8', roughness: 0.9 });
+        if (lv >= 3) for (const [sx, sz] of [[-1, -1], [1, 1], [1, -1], [-1, 1]]) {
+            const tw = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.05, top * 0.95, 10), stoneM); tw.position.set(cx + sx * (hx + 0.2), top * 0.475, cz + sz * (hz + 0.2)); tw.castShadow = true; g.add(tw);
+            const cap = new THREE.Mesh(new THREE.ConeGeometry(1.15, 1.6, 10), lv >= 4 ? gold : new THREE.MeshStandardMaterial({ color: '#7a3a2a', roughness: 0.8 })); cap.position.set(tw.position.x, top * 0.95 + 0.8, tw.position.z); g.add(cap);
+        }
+        if (lv >= 5) {
+            const dome = S.sides[b.side].style === 'ay' ? new THREE.Mesh(new THREE.SphereGeometry(hx * 0.45, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), gold) : new THREE.Mesh(new THREE.ConeGeometry(hx * 0.35, hx * 1.2, 8), gold);
+            dome.position.set(cx, top + (S.sides[b.side].style === 'ay' ? 0.2 : hx * 0.6), cz); dome.castShadow = true; g.add(dome);
+        }
+    } else if (town) {
+        // the town round a strong keep looks better kept: a dressed stone footing, then a pennant, then a gilded finial
+        if (lv >= 3) { const base = new THREE.Mesh(new THREE.BoxGeometry(hx * 2 + 0.25, 0.35, hz * 2 + 0.25), new THREE.MeshStandardMaterial({ color: '#b9ab90', roughness: 0.95 })); base.position.set(cx, 0.12, cz); base.receiveShadow = true; g.add(base); }
+        if (lv >= 4) flag(cx + hx * 0.6, cz + hz * 0.6, 1.4, 0.7);
+        if (lv >= 5) { const fin = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.6, 6), gold); fin.position.set(cx, top + 0.3, cz); g.add(fin); }
     } else if (b.kind === 'tower' && lv >= 2) flag(cx, cz, 2.4, 1.1);
     else if (b.kind === 'gate' && lv >= 2) {
         for (const s of [-1, 1]) { const band = new THREE.Mesh(new THREE.BoxGeometry(hx * 1.6, 0.14, 0.06), new THREE.MeshStandardMaterial({ color: '#3a3a3a', metalness: 0.6, roughness: 0.5 })); band.position.set(cx, top * (0.35 + s * 0.12), cz + hz + 0.05); g.add(band); }
@@ -812,6 +868,13 @@ function boatsTick(dt) {
             if (Math.random() < dt * 0.6) puff(bt.x + (Math.random() - 0.5) * 2, W.WATER_Y + 0.2, bt.z + (Math.random() - 0.5) * 2, 0.5, 0.8, 0.4, 0);
             if (bt.t <= 0) bt.state = 'back';
         }
+        // rowing out and back; at the fishing ground the oars rest and the net is cast and hauled in
+        const u = m.userData, moving = bt.state === 'out' || bt.state === 'back';
+        if (u.oars) u.oars.forEach((o, k) => { const r = moving ? clock * 3.2 : 0; o.rotation.x = Math.sin(r) * 0.55; o.rotation.z = (k ? -1 : 1) * (moving ? 0.15 + Math.cos(r) * 0.18 : 0.35); });
+        if (u.net) {
+            if (bt.state === 'fishing') { const c = (clock * 0.35 + b.id) % 1, out = c < 0.25 ? c / 0.25 : c < 0.75 ? 1 : 1 - (c - 0.75) / 0.25; u.net.position.set(1.0 + out * 1.4, 0.45 - out * 0.55, -0.3); u.net.scale.set(1 + out * 2.2, 0.4 - out * 0.3, 1 + out * 2.2); if (c > 0.24 && c < 0.27 && Math.random() < 0.5) puff(bt.x + 2, W.WATER_Y + 0.1, bt.z, 0.6, 0.8, 0.5, 0); }
+            else { u.net.position.set(0, 0.45, -0.3); u.net.scale.set(1, 0.4, 1); }
+        }
         m.position.set(bt.x, W.WATER_Y - 0.12 + Math.sin(clock * 1.6 + b.id) * 0.05, bt.z);
         m.rotation.z = Math.sin(clock * 1.3 + b.id) * 0.04;
         if (m.userData.sail) m.userData.sail.visible = bt.state === 'out' || bt.state === 'back';
@@ -854,7 +917,7 @@ function caravanTick(dt) {
     }
 }
 function sendCaravan(khan) {
-    const s0 = W.SEATS[0], s1 = W.SEATS[1];
+    const s0 = seatOf(0), s1 = seatOf(1);
     let dx = s0.x - s1.x, dz = s0.z - s1.z; const dl = Math.hypot(dx, dz); dx /= dl; dz /= dl;
     let x = s0.x + dx * 200, z = s0.z + dz * 200;
     const E = W.HALF - 20; x = Math.max(-E, Math.min(E, x)); z = Math.max(-E, Math.min(E, z));
@@ -1087,16 +1150,23 @@ function audio() {
     return actx;
 }
 let muted = false;
+// each kind of sound waits a little before it plays again, so a battle is a rhythm and not a rattle
+const SND_GAP = { clash: 0.45, sword: 0.5, arrow: 0.3, anvil: 1.4, chop: 0.5, step: 0.18, crash: 0.25, creak: 1.5, draw: 0.6, whoosh: 0.4, ratchet: 0.8 };
+const sndLast = {};
 function snd(name, x, z, gain = 0.5) {
     if (muted || !actx || !sfxBuf[name]) return;
     const d = Math.hypot(x - cam.tx, z - cam.tz);
-    if (d > 45) return;
+    if (d > 55) return;
+    const now = actx.currentTime;
+    if (now - (sndLast[name] || -9) < (SND_GAP[name] || 0.15)) return;
+    sndLast[name] = now;
     const list = sfxBuf[name];
     const src = actx.createBufferSource(); src.buffer = list[(Math.random() * list.length) | 0];
-    const g = actx.createGain(); g.gain.value = gain * Math.max(0, 1 - d / 45) * (40 / Math.max(25, cam.dist));
-    src.playbackRate.value = 0.92 + Math.random() * 0.16;
-    g.gain.value *= 0.45;
-    src.connect(g).connect(SND.bus || actx.destination); src.start();
+    const g = actx.createGain(); g.gain.value = gain * Math.pow(Math.max(0, 1 - d / 55), 1.4) * Math.min(1, 40 / Math.max(25, cam.dist)) * 0.4;
+    src.playbackRate.value = 0.9 + Math.random() * 0.18;
+    // far away: dull and soft, as a sound across a field really is
+    const lp = actx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 5200 - Math.min(1, (d + cam.dist * 0.4) / 70) * 4300;
+    src.connect(lp).connect(g).connect(SND.bus || actx.destination); src.start();
 }
 // a recorded sound when there is one, the made-up one when not
 function fx(name, x, z, gain, made) { if (sfxBuf[name]) snd(name, x, z, gain); else if (made) made(); }
@@ -1105,11 +1175,11 @@ function workSound(p) {
     if (!actx) return;
     const k = p.home ? p.home.kind : '';
     if (k === 'smith') fx('anvil', p.x, p.z, 0.5, () => SND.anvil(p.x, p.z));
-    else if (k === 'mine') SND.knock(p.x, p.z, true);
+    else if (k === 'mine') fx('chop', p.x, p.z, 0.35, () => SND.knock(p.x, p.z, true));
     else if (k === 'farm') SND.swish(p.x, p.z);
     else if (k === 'bakery') SND.thump(p.x, p.z);
     else if (k === 'woodcutter') fx('chop', p.x, p.z, 0.6, () => SND.knock(p.x, p.z, false));
-    else SND.knock(p.x, p.z, false);
+    else fx('chop', p.x, p.z, 0.3, () => SND.knock(p.x, p.z, false));
 }
 // ---- the sounds of the place: what is near the camera is heard, the rest is not
 let soundT = 0;
@@ -1126,8 +1196,8 @@ function soundTick(dt) {
         switch (b.kind) {
             case 'kiln': if (busy && ch(0.8)) SND.crackle(b.x, b.z, 8); break;
             case 'bakery': if (busy && ch(0.5)) SND.crackle(b.x, b.z, 5); break;
-            case 'smith': if (busy && ch(0.4)) fx('anvil', b.x, b.z, 0.45, () => SND.anvil(b.x, b.z)); break;
-            case 'spearmaker': case 'bowyer': if (busy && ch(0.5)) SND.knock(b.x, b.z); break;
+            case 'smith': if (busy && ch(0.2)) fx('anvil', b.x, b.z, 0.25, () => SND.anvil(b.x, b.z)); break;
+            case 'spearmaker': case 'bowyer': if (busy && ch(0.3)) fx('chop', b.x, b.z, 0.3, () => SND.knock(b.x, b.z)); break;
             case 'mill': if (busy && ch(0.45)) fx('creak', b.x, b.z, 0.5, () => SND.creak(b.x, b.z)); break;
             case 'campfire': if (ch(0.6)) SND.crackle(b.x, b.z, 4); break;
             case 'keep': case 'barracks': if (ch(0.06)) SND.hooves(b.x + 4, b.z + 4); break;
@@ -1140,9 +1210,16 @@ function soundTick(dt) {
     // the fight: men shout, the hurt groan, horses take fright
     const fighting = S.people.filter(p => !p.dead && (p.role === 'soldier' || p.role === 'lord') && p.target && !p.target.dead && Math.abs(p.x - cam.tx) < 50 && Math.abs(p.z - cam.tz) < 50);
     if (fighting.length) {
-        if (ch(Math.min(3, fighting.length * 0.2))) { const p = fighting[Math.random() * fighting.length | 0]; snd(Math.random() < 0.5 ? 'clash' : 'sword', p.x, p.z, 0.3); }
+        if (ch(Math.min(1.5, fighting.length * 0.08))) { const p = fighting[Math.random() * fighting.length | 0]; snd(Math.random() < 0.5 ? 'clash' : 'sword', p.x, p.z, 0.22); }
     }
-    if (cam.dist < 90 && ch(0.35)) { const t = W.trees[Math.random() * W.trees.length | 0]; if (t && t.alive && Math.abs(t.x - cam.tx) < 40 && Math.abs(t.z - cam.tz) < 40) SND.bird(t.x, t.z); }
+    // the beds: the shore, the trees and the far battle, from what lies round the middle of the view
+    let wat = 0, tr = 0;
+    for (let k = 0; k < 16; k++) { const a = k / 16 * 6.283, r = 6 + (k % 4) * 7, x = cam.tx + Math.cos(a) * r, z = cam.tz + Math.sin(a) * r; if (W.isWater(x, z)) wat++; }
+    for (const t of W.trees) if (t.alive && Math.abs(t.x - cam.tx) < 22 && Math.abs(t.z - cam.tz) < 22) { tr++; if (tr > 30) break; }
+    const near = Math.max(0, 1 - (cam.dist - 20) / 120);
+    const coast = wat > 0 && wat < 16 ? 1 : wat ? 0.4 : 0;
+    SND.ambience(coast * near, Math.min(1, tr / 20) * near, Math.min(1, fighting.length / 25) * Math.max(0.35, near));
+    if (cam.dist < 70 && ch(0.12)) { const t = W.trees[Math.random() * W.trees.length | 0]; if (t && t.alive && Math.abs(t.x - cam.tx) < 30 && Math.abs(t.z - cam.tz) < 30) SND.bird(t.x, t.z); }
 }
 function thud(x, z) { snd('clash', x, z, 0.0); }
 
@@ -1248,6 +1325,8 @@ function breachTick(p, dt, tr, foes) {
     moveAlong(p, dt);
     return true;
 }
+// a blow starts the swing the figure plays: a thrust for spear and lance, a cut for sword and dagger
+function swing(p) { p.fig.swingT = 0; p.fig.thrust = p.troop === 'spear' || p.troop === 'cav'; }
 function soldierTick(p, dt, foes) {
     const tr = TROOPS[p.troop];
     if (p.down) { if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; } return; }
@@ -1273,7 +1352,7 @@ function soldierTick(p, dt, foes) {
         if (best && p.order !== 'attack' && p.post && Math.hypot(best.x - p.post[0], best.z - p.post[1]) > 30) best = null;
         // men at home go out to meet anyone who comes near the castle
         if (!best && p.order !== 'attack' && p.role === 'soldier') {
-            const rl = S.sides[p.side].rally, home = S.qb && rl ? { x: rl[0], z: rl[1] } : W.SEATS[p.side] || { x: p.x, z: p.z };
+            const rl = S.sides[p.side].rally, home = S.qb && rl ? { x: rl[0], z: rl[1] } : seatOf(p.side) || { x: p.x, z: p.z };
             let bd2 = 1e9;
             for (const o of foes) {
                 if (o.role !== 'soldier' && o.role !== 'lord') continue;
@@ -1324,7 +1403,7 @@ function soldierTick(p, dt, foes) {
                 if (tr.heavy) { if (d >= (tr.minR || 0)) { p.fireT = 1; p.aimRot = Math.atan2(t.x - p.x, t.z - p.z); fireHeavy(p, t, tr.heavy, dm); } }
                 else if (tr.shot === 'pebble') { shoot(p, t, null, 1.5, dm); S.arrows[S.arrows.length - 1].heavy = 'pebble'; }
                 else if (tr.ranged) shoot(p, t, null, 1.5, dm);
-                else { hurt(t, dm * (0.8 + Math.random() * 0.4), p.side); snd(Math.random() < 0.5 ? 'clash' : 'sword', p.x, p.z, 0.35); }
+                else { swing(p); hurt(t, dm * (0.8 + Math.random() * 0.4), p.side); snd(Math.random() < 0.5 ? 'clash' : 'sword', p.x, p.z, 0.35); }
             }
         }
         return;
@@ -1341,7 +1420,7 @@ function soldierTick(p, dt, foes) {
                 const d = Math.hypot(cx - p.x, cz - p.z);
                 if (d < 3.3) {
                     p.fig.walk = 0; faceTo(p, cx, cz, dt); p.fig.pose = 'strike'; p.fig.workT += dt;
-                    if (p.cool <= 0) { p.cool = tr.cd; if (tr.heavy) { p.fireT = 1; fireHeavy(p, b, tr.heavy, dm * 2.5, true); } else hurt(b, dm * (tr.ranged ? 0.3 : 1), p.side); if (Math.random() < 0.4) snd('clash', p.x, p.z, 0.25); }
+                    if (p.cool <= 0) { p.cool = tr.cd; if (tr.heavy) { p.fireT = 1; fireHeavy(p, b, tr.heavy, dm * 2.5, true); } else { swing(p); hurt(b, dm * (tr.ranged ? 0.3 : 1), p.side); } if (Math.random() < 0.4) snd('clash', p.x, p.z, 0.25); }
                     return;
                 }
             }
@@ -1351,7 +1430,7 @@ function soldierTick(p, dt, foes) {
             const hw = b.def.w * W.CELL / 2 + (tr.ranged ? tr.range - 2 : 1.2), hd = b.def.d * W.CELL / 2 + (tr.ranged ? tr.range - 2 : 1.2);
             if (Math.abs(p.x - b.x) <= hw && Math.abs(p.z - b.z) <= hd) {
                 p.fig.walk = 0; faceTo(p, b.x, b.z, dt); p.fig.pose = tr.ranged ? 'aim' : 'strike'; p.fig.workT += dt;
-                if (p.cool <= 0) { p.cool = tr.cd; if (tr.heavy) { p.fireT = 1; p.aimRot = Math.atan2(b.x - p.x, b.z - p.z); fireHeavy(p, b, tr.heavy, dm * 2.5, true); } else if (tr.ranged) shoot(p, b, null, 1.5, dm * 0.5); else hurt(b, dm, p.side); }
+                if (p.cool <= 0) { p.cool = tr.cd; if (tr.heavy) { p.fireT = 1; p.aimRot = Math.atan2(b.x - p.x, b.z - p.z); fireHeavy(p, b, tr.heavy, dm * 2.5, true); } else if (tr.ranged) shoot(p, b, null, 1.5, dm * 0.5); else { swing(p); hurt(b, dm, p.side); } }
                 return;
             }
             if (!p.path || p.pi >= p.path.length || p.repath <= 0) { walkTo(p, b.x, b.z); p.repath = 4; }
@@ -1444,7 +1523,6 @@ function fireHeavy(from, target, kind, dmg, isB = false) {
         if (actx) { fx('ratchet', from.x, from.z, 0.5, () => SND.launch(from.x, from.z)); setTimeout(() => fx('whoosh', from.x, from.z, 0.6), 420); }
     } else if (kind === 'bolt') {
         S.arrows.push({ x0: from.x, y0: (from.y || 0) + 1.5, z0: from.z, target, tx, tz, ty: (target.y || 0) + 1.1, t: 0, dur: Math.max(0.25, d / 42), arc: d * 0.03, side: from.side, dmg: isB ? dmg * 0.6 : dmg, heavy: 'bolt' });
-        if (actx) SND.twang(from.x, from.z);
     } else if (kind === 'fire') {   // a pot of burning naphtha, thrown in an arc
         S.arrows.push({ x0: from.x, y0: (from.y || 0) + 1.7, z0: from.z, target: null, targetB: isB ? target : null, tx: tx + (Math.random() - 0.5) * 1.2, tz: tz + (Math.random() - 0.5) * 1.2, ty: target.y || 0,
             t: 0, dur: Math.max(0.7, d / 14), arc: d * 0.35 + 1.5, side: from.side, dmg, heavy: 'fire' });
@@ -1456,7 +1534,7 @@ function fireHeavy(from, target, kind, dmg, isB = false) {
             S.arrows.push({ x0: from.x + (Math.random() - 0.5) * 0.8, y0: (from.y || 0) + 1.6, z0: from.z, target: near || (i === 0 ? target : null), tx: tx + ox, tz: tz + oz, ty: (target.y || 0) + 0.4,
                 t: -Math.random() * 0.15, dur: Math.max(0.5, d / 24), arc: d * 0.18, side: from.side, dmg: isB ? dmg * 0.4 : dmg });
         }
-        if (actx) { SND.twang(from.x, from.z); snd('arrow', from.x, from.z, 0.6); }
+        if (actx) snd('arrow', from.x, from.z, 0.4);
     }
 }
 
@@ -1808,6 +1886,7 @@ function defeat(side) {
 }
 
 // ---------------------------------------------------------------- the camera
+function seatOf(side) { const k = S.sides[side] && S.sides[side].keep; return k ? { x: k.x, z: k.z } : W.SEATS[side]; }
 const cam = { tx: W.SEATS[0].x + 6, tz: W.SEATS[0].z + 6, dist: 52, yaw: 0.55, pitch: 0.92, vx: 0, vz: 0 };
 function placeCamera() {
     const CB = W.HALF - 8; cam.tx = Math.max(-CB, Math.min(CB, cam.tx)); cam.tz = Math.max(-CB, Math.min(CB, cam.tz));
@@ -1837,9 +1916,11 @@ const touches = new Map();
 let gesture = null;
 const cv = renderer.domElement;
 cv.addEventListener('contextmenu', e => e.preventDefault());
+let lastMouse = false;
 cv.addEventListener('pointerdown', (e) => {
-    audio();
+    audio(); lastMouse = e.pointerType === 'mouse';
     try { cv.setPointerCapture(e.pointerId); } catch (er) { /* a synthetic or lost pointer */ }
+    $('selbox').style.display = 'none';
     cam.goal = null;
     if (cine) { cine = false; $('cinebar').classList.remove('on'); }
     touches.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t0: performance.now(), btn: e.button, touch: e.pointerType !== 'mouse' });
@@ -1932,10 +2013,16 @@ function endPointer(e) {
     if (gesture && gesture.box) { finishBox(gesture.box); gesture = null; return; }
     if (gesture && gesture.drag) { dragAt = null; if (touches.size === 0) gesture = null; return; }
     if (gesture && !gesture.multi && gesture.moved < 8 && performance.now() - t.t0 < 600 && t.btn !== 2) tap(e.clientX, e.clientY, !t.touch);
+    else if (gesture && !gesture.multi && gesture.moved < 8 && t.btn === 2 && armySel) { orderClick = true; tap(e.clientX, e.clientY, true); }
     if (touches.size === 0) gesture = null;
 }
 cv.addEventListener('pointerup', endPointer);
-cv.addEventListener('pointercancel', (e) => { touches.delete(e.pointerId); gesture = null; });
+cv.addEventListener('pointercancel', (e) => { touches.delete(e.pointerId); if (gesture && gesture.box) finishBox(gesture.box); else $('selbox').style.display = 'none'; gesture = null; });
+// a finger lifted off the canvas (over a button, outside the window, or a cancelled touch) still ends the box
+for (const ev of ['pointerup', 'pointercancel', 'touchend', 'touchcancel']) addEventListener(ev, () => {
+    if (gesture && gesture.box) { const b = gesture.box; gesture = null; touches.clear(); finishBox(b); }
+    else if ($('selbox').style.display === 'block' && !(gesture && gesture.box)) $('selbox').style.display = 'none';
+}, true);
 cv.addEventListener('wheel', (e) => { cam.dist *= Math.exp(e.deltaY * 0.0012); e.preventDefault(); }, { passive: false });
 addEventListener('keydown', (e) => {
     const k = e.key.toLowerCase(), s = 4;
@@ -2207,6 +2294,7 @@ function aimAt(p) {
     placing.i0 = i0; placing.j0 = j0;
     if (!def.line || placing.wallStart) refreshGhost();
 }
+let orderClick = false;
 function tap(cx, cy, mouse = false) {
     const p = groundAt(cx, cy);
     if (!p) return;
@@ -2239,6 +2327,8 @@ function tap(cx, cy, mouse = false) {
     const [i, j] = W.cellOf(p.x, p.z);
     const bid = W.occ[W.idx(i, j)];
     const b = bid >= 0 ? byId.get(bid) : null;
+    if (armySel && mouse && !orderClick) { selectArmy(false); toast(L('selCleared')); return; }
+    orderClick = false;
     if (armySel) {
         const men = chosenMen();
         if (b && !sameTeam(b.side, 0)) { order(0, 'attack', b.x, b.z, b, men); toast(L('aGoing')); marker(b.x, b.z, '#e05a40'); }
@@ -2276,7 +2366,7 @@ function fillSelBar() {
     const icon = t => SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️');
     const num = t => SIEGE.includes(t) || BREACH.includes(t) ? by[t] : menN(by[t]);
     const html = `<button data-st="*" class="${selTypes.size ? '' : 'on'}">${L('selAll')} <b>${menN(all.length)}</b></button>` +
-        Object.keys(by).map(t => `<button data-st="${t}" class="${selTypes.has(t) ? 'on' : ''}">${icon(t)} ${tn(t)} <b>${num(t)}</b></button>`).join('') +
+        Object.keys(by).map(t => `<button data-st="${t}" class="${selTypes.has(t) ? 'on' : ''}">${troopPortrait(t) ? `<img class="pt" src="${troopPortrait(t)}" alt="">` : icon(t)} ${tn(t)} <b>${num(t)}</b></button>`).join('') +
         `<button data-st="x" class="x">✖</button><small>${boxSel ? L('selBoxHint') : L('selHint')}</small>`;
     if (el.dataset.sig === html) return;
     el.dataset.sig = html; el.innerHTML = html; el.classList.add('on');
@@ -2380,7 +2470,7 @@ function fillMenu() {
         const sep = '<span class="msep"></span>';
         const qbBtns = S.qb ? Object.keys(QB_COST).filter(t => isHeavy(t) === heavyTab).map(t => {
             const c = QB_COST[t] * qbMany, can = S.qb.sup[0] >= QB_COST[t], n = Math.floor(S.qb.sup[0] / QB_COST[t]);
-            return `<button class="item tr ${can ? '' : 'poor'}" data-raise="${t}"><i>${SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️')}</i><span>${tn(t)}</span><small>📦 ${c}</small><em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
+            return `<button class="item tr ${can ? '' : 'poor'}" data-raise="${t}">${troopPic(t)}<span>${tn(t)}</span><small>📦 ${c}</small><em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
         }).join('') : '';
         // every troop says plainly what it needs and what is missing, and where that comes from
         const idleN = S.people.filter(p => p.side === 0 && p.role === 'peasant' && !p.dead && !p.reserved).length;
@@ -2398,7 +2488,7 @@ function fillMenu() {
             const ok = hasBar && idleN > 0 && canAfford(0, need);
             const ic = tr.cost ? SICON[t] : RES[tr.weapon].icon;
             const n = canN(need);
-            return `<button class="item tr ${ok ? '' : 'poor'}" data-train="${t}"><i>${ic}</i><span>${tn(t)}</span><small>${costText(need)}</small>${why(need)}<em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
+            return `<button class="item tr ${ok ? '' : 'poor'}" data-train="${t}">${troopPic(t)}<span>${tn(t)}</span><small>${costText(need)}</small>${why(need)}<em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
         }).join('');
         const html = cmds + sep + qbBtns + troops;
         // the same buttons are left alone, so a finger on one is not lost when the bar refreshes
@@ -2461,7 +2551,7 @@ function selectArmy(on, quiet = false) {
     armySel = on;
     if (!on) { selTypes.clear(); boxSel = null; }
     for (const p of soldiersOf(0)) p.fig.scale = on ? 1.08 : 1;
-    if (on) { tab = 'army'; fillTabs(); fillMenu(); if (!quiet) toast(L('aSelHint')); }
+    if (on) { tab = 'army'; fillTabs(); fillMenu(); if (!quiet) toast(L(lastMouse ? 'aSelHintPC' : 'aSelHint')); }
     else if (tab === 'army' || tab === 'siege') fillMenu();
     $('selbar').dataset.sig = ''; fillSelBar();
 }
@@ -2574,7 +2664,19 @@ function applyQuality() {
     scene.traverse(o => { if (o.material) { const m = Array.isArray(o.material) ? o.material : [o.material]; m.forEach(x => { x.needsUpdate = true; }); } });
     renderer.setSize(innerWidth, innerHeight);
 }
+function applyLogo() {
+    const src = (typeof LANG !== 'undefined' ? LANG : document.documentElement.lang) === 'ar' ? 'img/logo-ar.jpg' : 'img/logo-en.jpg';
+    for (const id of ['menu-logo', 'intro-logo']) { const el = document.getElementById(id); if (el && !el.src.endsWith(src)) el.src = src; }
+}
+// the resource bar starts where the buttons end, however many buttons there are
+function fitBar() {
+    const t = $('tools'); if (!t) return;
+    const r = t.getBoundingClientRect();
+    $('bar').style.left = Math.round(r.right + 8) + 'px';
+}
+addEventListener('resize', () => setTimeout(fitBar, 60));
 function applyUi() {
+    setTimeout(() => { fitBar(); applyLogo(); }, 0);
     const ui = pref('ui', 'auto');
     document.body.classList.toggle('compact', ui === 'small' || ui === 'tiny' || (ui === 'auto' && Math.min(innerWidth, innerHeight) < 560));
     document.body.classList.toggle('tiny', ui === 'tiny');
@@ -2973,7 +3075,7 @@ function battleTick(dt) {
     if (!att.length) endBattle(def);
     else if ((dk && dk.hp <= 1) || (dl && dl.down)) endBattle(B.att);
     else if (al && al.down) endBattle(def);
-    else if (S.t - B.t > 420 || att.every(p => p.order !== 'attack' && Math.hypot(p.x - W.SEATS[B.att].x, p.z - W.SEATS[B.att].z) < 40)) endBattle(def);
+    else if (S.t - B.t > 420 || att.every(p => p.order !== 'attack' && Math.hypot(p.x - seatOf(B.att).x, p.z - seatOf(B.att).z) < 40)) endBattle(def);
 }
 const LOOT_KEYS = ['gold', 'wood', 'bricks', 'clay', 'iron', 'wheat', 'flour', 'bread', 'meat', 'fish', 'bow', 'spear', 'sword'];
 function lootList(obj) { return Object.entries(obj).filter(([, v]) => v >= 1).map(([k, v]) => `${RES[k].icon} ${Math.floor(v)}`).join('  '); }
@@ -3244,7 +3346,7 @@ function alertTick(dt) {
     alertT -= dt;
     if (alertT > 0 || !S.sides[1]) return;
     alertT = 0.5;
-    const home = W.SEATS[0];
+    const home = seatOf(0);
     attackers = S.people.filter(p => p.side === 1 && !p.dead && p.role === 'soldier' && (Math.hypot(p.x - home.x, p.z - home.z) < 55 || p.order === 'attack'));
     if (attackers.length) {
         attackC = [attackers.reduce((a, p) => a + p.x, 0) / attackers.length, attackers.reduce((a, p) => a + p.z, 0) / attackers.length];
@@ -3402,7 +3504,7 @@ function frame(now) {
     shakeTick(real);
     renderer.render(scene, camera);
     barT -= real;
-    if (barT <= 0 && S.sides[0]) { barT = 0.5; refreshBar(); tickGoal(); if (!S.qb && PR.bank() > 0) { const gl = PR.takeBank(); S.glory += gl; toast(L('bankIn', gl)); } }
+    if (barT <= 0 && S.sides[0]) { barT = 0.5; fitBar(); refreshBar(); tickGoal(); if (!S.qb && PR.bank() > 0) { const gl = PR.takeBank(); S.glory += gl; toast(L('bankIn', gl)); } }
     if (!S.paused && !S.over && S.sides[0]) { autoT -= real; if (autoT <= 0) { autoT = 60; saveGame(); } }
     toastT -= real; if (toastT <= 0) $('toast').className = '';
     requestAnimationFrame(frame);
@@ -3524,10 +3626,10 @@ function animate(dt) {
     crowd.update(camera);
     heroes.enabled = pref('quality', 'high') !== 'low';
     heroes.tick(crowd, { x: cam.tx, z: cam.tz }, cam.dist);
-    herdsView.update(S.deer);
+    beasts.deer(S.deer, dt);
     const sdt = dt * (S.paused ? 0 : S.speed);
     graze(sheep, sdt, W); graze(camels, sdt, W);
-    flocks.drawSheep(sheep); flocks.drawCamels(camels);
+    beasts.sheep(sheep, dt); beasts.camel(camels, dt);
     fishes.tick(sdt, (x, z) => { if (Math.abs(x - cam.tx) < 40 && Math.abs(z - cam.tz) < 40) { for (let i = 0; i < 4; i++) puff(x, W.WATER_Y + 0.15, z, 0.35, 0.7, 0.8, 0); if (actx && Math.random() < 0.4) SND.splash(x, z); } });
     boatsTick(sdt);
     caravanTick(sdt);
@@ -3640,16 +3742,19 @@ camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
 placeCamera();
 $('loading').remove();
 requestAnimationFrame(frame);
+window.__gameReady = true;
 // ---------------------------------------------------------------- the opening
 // A dark screen and a tap (which also wakes the sound), then the camera flies in over the land at
 // dawn: the wind, a column of horsemen and spearmen marching under their banners, a few lines of the
 // story, and the name in gold over the castle ground. Once per launch; a tap on "skip" ends it.
+// the flight is laid out round the player's castle ground
+const IS = W.SEATS[0];
 const INTRO = [
-    { t: 0, tx: -40, tz: 30, dist: 135, pitch: 0.34, yaw: -0.75 },
-    { t: 5, tx: -62, tz: 44, dist: 55, pitch: 0.22, yaw: -0.3 },
-    { t: 10, tx: -52, tz: 44, dist: 20, pitch: 0.12, yaw: 0.9 },
-    { t: 14, tx: -46, tz: 46, dist: 70, pitch: 0.45, yaw: 1.2 },
-    { t: 19, tx: -46, tz: 46, dist: 95, pitch: 0.6, yaw: 1.5 }
+    { t: 0, tx: IS.x + 6, tz: IS.z - 16, dist: 135, pitch: 0.34, yaw: -0.75 },
+    { t: 5, tx: IS.x - 16, tz: IS.z - 2, dist: 55, pitch: 0.22, yaw: -0.3 },
+    { t: 10, tx: IS.x - 6, tz: IS.z - 2, dist: 20, pitch: 0.12, yaw: 0.9 },
+    { t: 14, tx: IS.x, tz: IS.z, dist: 70, pitch: 0.45, yaw: 1.2 },
+    { t: 19, tx: IS.x, tz: IS.z, dist: 95, pitch: 0.6, yaw: 1.5 }
 ];
 const INTRO_LINES = [[1.2, 'in1'], [5.2, 'in2'], [9.6, 'in3']];
 let intro = null;
@@ -3668,7 +3773,7 @@ function startIntro() {
     const kinds = ['ay-cav', 'ay-cav', 'ay-spear', 'ay-spear', 'ay-spear', 'ay-archer', 'ay-sword', 'ay-lord'];
     for (let r = 0; r < 14; r++) for (let c = 0; c < 5; c++) {
         const k = r === 0 && c === 2 ? 'ay-lord' : r < 3 ? 'ay-cav' : kinds[2 + ((r + c) % 5)];
-        const x = -70 - r * 2.6 + (Math.random() - 0.5) * 0.6, z = 44 + (c - 2) * 1.8 + (Math.random() - 0.5) * 0.5;
+        const x = IS.x - 24 - r * 2.6 + (Math.random() - 0.5) * 0.6, z = IS.z - 2 + (c - 2) * 1.8 + (Math.random() - 0.5) * 0.5;
         const f = crowd.add(k, x, W.groundHeight(x, z), z);
         f.rot = Math.PI / 2; f.walk = 1; f.pose = k === 'ay-archer' ? 'stand' : 'guard';
         men.push(f);
@@ -3684,7 +3789,7 @@ function endIntro() {
     $('intro').classList.add('done');
     setTimeout(() => $('intro').remove(), 900);
     sun.color.copy(SUN_DAY); sun.intensity = 2.9;
-    cam.tx = W.SEATS[0].x + 6; cam.tz = W.SEATS[0].z + 6; cam.dist = 52; cam.yaw = 0.55; cam.pitch = 0.92;
+    cam.tx = seatOf(0).x + 6; cam.tz = seatOf(0).z + 6; cam.dist = 52; cam.yaw = 0.55; cam.pitch = 0.92;
     $('start').classList.add('on');
 }
 const ease = t => t * t * (3 - 2 * t);
@@ -3717,7 +3822,18 @@ function introTick(dt) {
 }
 $('intro-skip').onclick = (e) => { e.stopPropagation(); endIntro(); };
 $('intro-tap').onclick = () => startIntro();
-if (introWanted()) { $('intro').classList.add('on'); cam.tx = INTRO[0].tx; cam.tz = INTRO[0].tz; cam.dist = INTRO[0].dist; cam.pitch = INTRO[0].pitch; cam.yaw = INTRO[0].yaw; }
+if (introWanted()) {
+    cam.tx = INTRO[0].tx; cam.tz = INTRO[0].tz; cam.dist = INTRO[0].dist; cam.pitch = INTRO[0].pitch; cam.yaw = INTRO[0].yaw;
+    if (window.__boxgamesSplash) {
+        // brand first, film second: no title card in between; a tap during the brand still wakes the sound
+        addEventListener('pointerdown', () => audio(), { once: true, capture: true });
+        const begin0 = () => { $('intro').classList.add('on'); startIntro(); };
+        if (window.__boxgamesSplash === 'done') begin0();
+        else document.addEventListener('boxgames-splash-done', begin0, { once: true });
+    } else {
+        $('intro').classList.add('on');
+    }
+}
 else { $('intro').remove(); $('start').classList.add('on'); }
 if (QB) document.body.classList.add('qbmode');
 if (q.has('auto') && !QB) begin(q.get('auto') === 'cr' ? 'cr' : 'ay');

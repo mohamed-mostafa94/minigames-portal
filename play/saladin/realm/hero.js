@@ -41,9 +41,9 @@ export function createHeroes(scene, opts = {}) {
     const loader = new GLTFLoader();
     const qA = new THREE.Quaternion(), qB = new THREE.Quaternion(), qC = new THREE.Quaternion(), e = new THREE.Euler();
     Promise.all(Object.entries(FILES).map(([k, url]) => new Promise((res) => {
-        fetch(new URL(url, import.meta.url), { method: 'HEAD' }).then(r => {
+        fetch(url, { method: 'HEAD' }).then(r => {
             if (!r.ok) return res();
-            loader.load(new URL(url, import.meta.url).href, g => { src[k] = g.scene; res(); }, undefined, () => res());
+            loader.load(url, g => { src[k] = g.scene; res(); }, undefined, () => res());
         }).catch(() => res());
     }))).then(() => {
         for (const k of Object.keys(src)) {
@@ -91,6 +91,13 @@ export function createHeroes(scene, opts = {}) {
         qA.setFromAxisAngle(X, p.kL); turn(rg.RightLeg, qA);
         qA.setFromAxisAngle(X, p.kR); turn(rg.LeftLeg, qA);
         e.set(p.nod, p.look, 0); qA.setFromEuler(e); turn(rg.Head, qA);
+        // the body turns into a blow and sways with the walk
+        if (rg.Spine1) {
+            const t = f.swingT === undefined ? 9 : f.swingT, k = Math.min(1, t / 0.7);
+            const blow = t < 0.7 ? (f.thrust ? (k < 0.4 ? -k : k < 0.55 ? (k - 0.4) * 6 - 0.4 : 0.5 * (1 - k)) : (k < 0.45 ? -k * 0.8 : k < 0.6 ? (k - 0.45) * 6 - 0.36 : 0.54 * (1 - k))) : 0;
+            const walkTw = Math.sin(f.phase || 0) * 0.07 * Math.min(1, f.walk || 0);
+            e.set(f.pose === 'strike' ? Math.max(0, blow) * 0.25 : 0.04 * Math.min(1, f.walk || 0), (f.pose === 'strike' ? blow * 0.55 : walkTw), 0); qA.setFromEuler(e); turn(rg.Spine1, qA);
+        }
     }
     const X = new THREE.Vector3(1, 0, 0), Z = new THREE.Vector3(0, 0, 1);
 

@@ -3,7 +3,7 @@
 // of each kind of figure is one instanced mesh, so a hundred and fifty men cost a few dozen draw
 // calls instead of thousands. The legs and arms swing on their own joints every frame.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b31';
+import { mergeGeos } from './world.js?v=b34';
 
 // ---------------------------------------------------------------- geometry kit
 function colored(geo, hex) {
@@ -170,6 +170,20 @@ function upperArm(o) {
     return mergeGeos([cyl(0.054, 0.066, 0.3, -0.3, o.sleeve || o.coat, 8), ball(0.052, 0, -ELBOW, 0, o.sleeve || o.coat)]);
 }
 
+// the shape of one blow over time: for a thrust how far the arm is drawn back and driven forward, for a
+// cut how high the blade is raised and how far it has come down; lunge leans the body into it
+function swingCurve(f) {
+    const t = f.swingT === undefined ? 9 : f.swingT, k = Math.min(1, t / 0.7);
+    if (t >= 0.7) return { thrust: f.thrust, back: 0, fwd: 0, up: 0.12, cut: 0, lunge: 0 };
+    if (f.thrust) {
+        const back = k < 0.4 ? k / 0.4 : k < 0.55 ? 1 - (k - 0.4) / 0.15 : 0;
+        const fwd = k < 0.4 ? 0 : k < 0.55 ? (k - 0.4) / 0.15 : 1 - (k - 0.55) / 0.45;
+        return { thrust: true, back, fwd, up: 0, cut: 0, lunge: fwd };
+    }
+    const up = k < 0.45 ? Math.sin(k / 0.45 * Math.PI / 2) : k < 0.6 ? 1 - (k - 0.45) / 0.15 : 0;
+    const cut = k < 0.45 ? 0 : k < 0.6 ? (k - 0.45) / 0.15 : 1 - (k - 0.6) / 0.4;
+    return { thrust: false, back: 0, fwd: 0, up, cut, lunge: cut * 0.8 };
+}
 // ---------------------------------------------------------------- the figures
 const LINEN = '#cdbf9f', LINEN2 = '#a89a78', OCHRE = '#b48a4a', GREEN = '#58683c', MAIL = '#77786f', RED = '#8e2a20', WHITE = '#e6dfcf', BROWN = '#6d4f33', BLUE = '#3d5267';
 export const ARCH = {
@@ -331,12 +345,15 @@ export function createCrowd(scene) {
         }
         for (const im of Object.values(loads)) im.count = 0;
         let nb = 0;
+        const dtC = Math.min(0.1, clockT - (update.last || clockT)); update.last = clockT;
         for (const f of figures) {
+            if (f.swingT !== undefined) f.swingT += dtC;
             if (!f.visible) { hide(f); continue; }
             // a fallen man lies on his side
             // lean into the walk, a little more under a load; breathe and sway a touch when still
             const still = 1 - Math.min(1, f.walk);
-            const leanTo = f.fallen ? 0 : f.walk * 0.07 + (f.carry ? 0.06 : 0) + (f.pose === 'work' ? 0.1 : 0);
+            const sw0 = f.pose === 'strike' ? swingCurve(f) : null;
+            const leanTo = f.fallen ? 0 : f.walk * 0.07 + (f.carry ? 0.06 : 0) + (f.pose === 'work' ? 0.1 : 0) + (sw0 ? sw0.lunge * 0.22 : 0);
             f.lean += (leanTo - f.lean) * 0.15;
             const sway = still * Math.sin(clockT * 0.9 + f.idle) * 0.025;
             e.set((f.fallen ? -Math.PI / 2 * Math.min(1, f.fallen) : 0) + f.lean, f.rot + sway, Math.sin(f.phase) * 0.03 * f.walk, 'YXZ'); q.setFromEuler(e);
@@ -385,8 +402,10 @@ export function createCrowd(scene) {
             } else if (f.pose === 'fish') { aR = -1.1; aL = -0.9; zL = 0.35; eR = -0.2; eL = -0.5; }
             else if (f.pose === 'aim') { aR = -1.45; aL = -1.55; zL = 0.2; zR = -0.3; eR = -0.9; eL = 0; }
             else if (f.pose === 'strike') {
-                const c = Math.max(0, Math.sin(f.workT * 9));
-                aR = -0.6 - c * 1.9; aL = -0.75; eR = -0.6 + c * 0.5; eL = -0.6;
+                // the swing follows the real blow: wind up, strike, recover, then the guard until the next
+                const s = sw0;
+                if (s.thrust) { aR = -1.0 + s.back * 0.55 - s.fwd * 0.75; eR = -1.25 - s.back * 0.3 + s.fwd * 1.15; aL = -1.05 - s.fwd * 0.35; eL = -0.95 + s.fwd * 0.45; zL = 0.2; zR = -0.15; }
+                else { aR = -0.55 - s.up * 2.25 + s.cut * 0.35; zR = -0.1 - s.up * 0.4 + s.cut * 0.45; eR = -0.35 - s.up * 0.55 + s.cut * 0.2; aL = -0.8 + s.cut * 0.2; eL = -0.65; zL = 0.18; }
             } else if (f.pose === 'guard') { aR = -0.35 + Math.sin(clockT * 1.3 + f.idle) * 0.03; aL = -0.7; zL = 0.15; eR = -0.35; eL = -0.55; }
             if (f.carry) { aR = -2.75; zR = -0.25; eR = -0.35; }
             if (k.mounted) { aR = f.pose === 'strike' ? -1.3 - Math.max(0, Math.sin(f.workT * 9)) * 0.4 : -0.9; eR = -0.6; zR = -0.05; aL = -0.7; eL = -0.8; }

@@ -1221,6 +1221,8 @@ play-ext/index.html
 play/index.html
 play/index.pck
 play/index.pck.gz
+play/saladin/img/logo-ar.jpg
+play/saladin/img/logo-en.jpg
 privacy/apps/index.html
 privacy/index.html
 privacy/twin-space/index.html

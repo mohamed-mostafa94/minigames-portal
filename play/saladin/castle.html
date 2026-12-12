@@ -10,6 +10,18 @@
     font-family: "Noto Kufi Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif; -webkit-user-select: none; user-select: none; }
   canvas { display: block; touch-action: none; }
   button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  #studio-splash { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; pointer-events: auto; background: radial-gradient(ellipse at 50% 42%, #2d251b, #151411 62%, #0c0e10); text-align: center; transition: opacity .24s ease; }
+  #studio-splash[hidden] { display: none; }
+  #studio-splash.leaving { opacity: 0; }
+  .studio-mark { width: clamp(68px, 24vmin, 128px); height: auto; color: #e9b977; filter: drop-shadow(0 5px 22px #ba763c55); }
+  .studio-wordmark { margin-top: 14px; color: #f8e8cd; font-size: clamp(26px, 7vw, 54px); font-weight: 740; line-height: 1.1; letter-spacing: -.04em; font-family: system-ui, sans-serif; white-space: nowrap; }
+  .studio-wordmark span { color: #efbc7c; }
+  .studio-rule { display: block; width: 52px; height: 1px; margin: 20px auto 0; background: #b47e50; opacity: .8; }
+  .studio-load { width: min(240px, 56vw); height: 4px; margin: 22px auto 0; border-radius: 3px; background: rgba(248,232,205,.14); overflow: hidden; }
+  .studio-load i { display: block; height: 100%; width: 0; border-radius: 3px; background: linear-gradient(90deg, #bb783c, #ffe1a9); animation: studioLoad 2.9s cubic-bezier(.3,.1,.3,1) forwards; }
+  @keyframes studioLoad { 0% { width: 0; } 60% { width: 72%; } 100% { width: 100%; } }
+  #jserr { position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 99; display: none; padding: 8px 12px; border-radius: 10px; background: rgba(90,16,10,.92); color: #fff; font: 12px/1.4 system-ui, sans-serif; white-space: pre-wrap; max-height: 40vh; overflow: auto; direction: ltr; text-align: left; }
+  @media (prefers-reduced-motion: reduce) { #studio-splash { transition: none; } }
   #loading { position: fixed; inset: 0; display: grid; place-items: center; background: #2b2216; color: var(--gold); font-size: 18px; z-index: 50; }
   /* the resource bar along the top */
   #bar { position: fixed; top: max(8px, env(safe-area-inset-top)); right: 8px; left: 156px; display: flex; flex-wrap: wrap; gap: 4px 10px;
@@ -220,6 +232,23 @@
   #menu[data-tab=army] .item i, #menu[data-tab=siege] .item i { grid-row: 1 / span 4; font-size: 22px; } #menu[data-tab=army] .item span, #menu[data-tab=army] .item small, #menu[data-tab=siege] .item span, #menu[data-tab=siege] .item small { grid-column: 2; text-align: start; }
   #menu .item em.can { background: #3e7a2a; color: #fff; } #menu .item em.can.zero { background: #7a6a55; color: #e8dcc4; }
   body.compact #menu[data-tab=army] .item i, body.compact #menu[data-tab=siege] .item i { font-size: 16px; }
+  .logo-img { display: block; margin: 0 auto; border-radius: 18px; box-shadow: 0 8px 30px rgba(0,0,0,.6), 0 0 0 2px rgba(227,180,72,.55); }
+  #intro-tap .logo-img { width: min(46vh, 70vw); height: auto; }
+  .menu-logo { width: 150px; height: 150px; object-fit: cover; margin-bottom: 4px; }
+  body.compact .menu-logo { width: 92px; height: 92px; border-radius: 12px; }
+  /* army and siege buttons keep one height, whatever the language: long words are clipped, not stacked */
+  #menu[data-tab=army] .item, #menu[data-tab=siege] .item { height: 66px; min-height: 0; overflow: hidden; }
+  #menu[data-tab=army] .item span, #menu[data-tab=siege] .item span { font-size: 12px; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 100%; }
+  #menu[data-tab=army] .item small, #menu[data-tab=siege] .item small { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 10px; }
+  body.compact #menu[data-tab=army] .item, body.compact #menu[data-tab=siege] .item { height: 50px; padding: 2px 4px; }
+  body.compact #menu[data-tab=army] .item span, body.compact #menu[data-tab=siege] .item span { font-size: 10.5px; }
+  body.compact #menu[data-tab=army] .item small, body.compact #menu[data-tab=siege] .item small { font-size: 8.5px; }
+  #bar { overflow: hidden; }
+  #menu .item img.pt { grid-row: 1 / span 4; width: 52px; height: 52px; object-fit: contain; margin: -4px -2px; filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
+  body.compact #menu .item img.pt { width: 42px; height: 42px; } body.tiny #menu .item img.pt { width: 30px; height: 30px; }
+  #selbar button img.pt { width: 26px; height: 26px; object-fit: contain; vertical-align: middle; margin: -6px 0 -6px 2px; }
+  #menu[data-tab=army] .item, #menu[data-tab=siege] .item { width: 128px; } body.compact #menu[data-tab=army] .item, body.compact #menu[data-tab=siege] .item { width: 100px; }
+  body.tiny #menu[data-tab=army] .item, body.tiny #menu[data-tab=siege] .item { width: 88px; height: 44px; }
   .qbrow { display: flex; align-items: center; gap: 8px; padding: 4px 0; border-bottom: 1px solid rgba(141,118,80,.35); } .qbrow span { flex: 1; text-align: start; } .qbrow small { opacity: .7; }
   .qbrow button { width: 38px; height: 34px; border-radius: 9px; border: 1px solid var(--line); background: #4a3a24; font-size: 18px; } .qbrow b { min-width: 26px; }
   #qbhud { display: none; position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 30; gap: 10px; background: rgba(30,24,16,.82); color: #f3e7cc; padding: 6px 12px; border-radius: 12px; font: 700 14px system-ui; white-space: nowrap; }
@@ -262,6 +291,61 @@
 :root[data-theme="light"]{--bg1:#F4F5F7;--bg2:#FFFFFF;--bg:#F4F5F7;--card:#FFFFFF;--sf:#FFFFFF;
  --line:#DDE1E8;--txt:#15181D;--dim:#5A6270;--mut:#5A6270;--acc:#4C7A00;--onacc:#FFFFFF;--teal:#0F766E;color-scheme:light}</style></head>
 <body>
+<div id="jserr"></div>
+<script>
+// if something breaks while the game loads or runs, say so on screen instead of a blank or frozen page
+(() => {
+  const box = document.getElementById('jserr'); let n = 0;
+  const show = (msg) => { if (n++ > 4) return; box.style.display = 'block'; box.textContent += (box.textContent ? '\n' : '') + '⚠ ' + msg; };
+  addEventListener('error', e => { if (e.message) show(e.message + (e.filename ? ' (' + e.filename.split('/').pop() + ':' + e.lineno + ')' : '')); });
+  addEventListener('unhandledrejection', e => show(String(e.reason && (e.reason.stack || e.reason.message) || e.reason).split('\n')[0]));
+  box.addEventListener('click', () => { box.style.display = 'none'; });
+})();
+</script>
+<div id="studio-splash" role="img" aria-label="boxgames.online" dir="ltr" hidden>
+  <div aria-hidden="true">
+    <svg class="studio-mark" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <defs><linearGradient id="studio-copper" x1="22" y1="12" x2="97" y2="107" gradientUnits="userSpaceOnUse"><stop stop-color="#ffe1a9"/><stop offset="1" stop-color="#bb783c"/></linearGradient></defs>
+      <path d="m60 10 43 25v50l-43 25-43-25V35z" stroke="url(#studio-copper)" stroke-width="5" stroke-linejoin="round"/>
+      <path d="m17 35 43 25 43-25M60 110V60" stroke="url(#studio-copper)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m48 28 12-7 12 7-12 7z" fill="#f8cf91"/><path d="m75 64 15-9v23L75 72z" fill="#f8cf91"/>
+    </svg>
+    <div class="studio-wordmark">boxgames<span>.online</span></div>
+    <i class="studio-rule"></i>
+    <div class="studio-load" aria-hidden="true"><i></i></div>
+  </div>
+</div>
+<script>
+// the boxgames.online brand holds about three seconds in place of the Saladin title card, once per
+// session; it cannot be tapped away, and when it leaves, the opening film starts by itself
+(() => {
+  const splash = document.getElementById('studio-splash');
+  const params = new URLSearchParams(location.search);
+  if (params.has('mode') || location.hash === '#battle') return;
+  try {
+    if (sessionStorage.getItem('boxgames-splash-v1') || sessionStorage.getItem('introSeen') || sessionStorage.getItem('resume')) return;
+    sessionStorage.setItem('boxgames-splash-v1', '1');
+  } catch (_) { return; }
+  window.__boxgamesSplash = 'pending';
+  splash.hidden = false;
+  // the bar fills over three seconds; the brand leaves once those have passed and the game has loaded
+  const bar = splash.querySelector('.studio-load i'), t0 = performance.now();
+  if (bar) bar.style.animation = 'none';
+  const step = () => {
+    const t = (performance.now() - t0) / 3000, ready = !!window.__gameReady;
+    if (bar) bar.style.width = (ready ? Math.min(1, t) : Math.min(0.92, t * 0.95)) * 100 + '%';
+    if ((t >= 1 && ready) || t >= 5) {
+      const done = () => { splash.remove(); window.__boxgamesSplash = 'done'; document.dispatchEvent(new Event('boxgames-splash-done')); };
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) { done(); return; }
+      splash.classList.add('leaving');
+      setTimeout(done, 260);
+      return;
+    }
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+})();
+</script>
 <div id="loading" data-i18n="loading">بيجهّز الأرض…</div>
 <div id="bar"></div>
 <div id="tools"><button id="mute">🔊</button><button id="speed">×1</button><button id="help">?</button><button id="setbtn">⚙</button><button id="medalbtn">🏅</button><button id="pausebtn">⏸</button><button id="gift">🎁</button><button id="cinebtn" style="display:none">🎥</button></div>
@@ -276,7 +360,7 @@
 <div id="adfake"><b></b></div>
 <div id="settings"><div class="card"><h2 data-i18n="settings">الإعدادات</h2><h4 data-i18n="language">اللغة</h4><div class="langs" id="langs"></div><h4 data-i18n="sound">الصوت</h4><div class="langs" id="set-sound"></div><h4 data-i18n="quality">جودة الرسوم</h4><div class="langs" id="set-q"></div><h4 data-i18n="uiSize">حجم الأزرار</h4><div class="langs" id="set-ui"></div><h4 data-i18n="orient">وضع الشاشة</h4><div class="langs" id="set-orient"></div><h4 data-i18n="smooth">السلاسة والبطارية</h4><div class="langs" id="set-fps"></div><button class="go" id="set-close" data-i18n="close">قفل</button></div></div>
 <div id="intro"><div class="lb top"></div><div class="lb bot"></div>
-<div id="intro-tap"><b data-i18n="title">صلاح الدين</b><span data-i18n="tapStart">اضغط للبدء</span></div>
+<div id="intro-tap"><img class="logo-img" id="intro-logo" src="img/logo-ar.jpg" alt="صلاح الدين"><span data-i18n="tapStart">اضغط للبدء</span></div>
 <p id="intro-line"></p>
 <div id="intro-title"><h1 data-i18n="title">صلاح الدين</h1><p data-i18n="inSub">ابنِ قلعتك · جهّز جيشك · احمِ أرضك</p></div>
 <button id="intro-skip" data-i18n="skip">تخطي ⏭</button></div>
@@ -294,7 +378,7 @@
 <div id="labels"></div>
 <div id="dock"><div id="tabs"></div><div id="menu"></div></div>
 <div id="start"><div class="card"><button class="gear" id="start-set">⚙</button><button class="gear medalg" id="start-medals">🏅</button>
-  <h1 data-i18n="title">صلاح الدين</h1>
+  <img class="logo-img menu-logo" id="menu-logo" src="img/logo-ar.jpg" alt="صلاح الدين">
   <div id="mm">
     <button class="go cont" id="cont" style="display:none"><span data-i18n="continueGame">كمّل اللعبة المحفوظة</span><small id="cont-sub"></small></button>
     <button class="mm" id="mm-new"><i>🏰</i><b data-i18n="mmNew">لعبة قلعة جديدة</b><small data-i18n="mmNewSub">ابني قلعتك واقتصادك ودافع عن أرضك</small></button>
@@ -321,6 +405,6 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b31"></script>
+<script type="module" src="./realm/game.js?v=b34"></script>
 </body>
 </html>
