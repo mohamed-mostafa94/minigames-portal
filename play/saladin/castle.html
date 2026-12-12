@@ -334,11 +334,15 @@
   const bar = splash.querySelector('.studio-load i'), pct = splash.querySelector('.studio-pct'), t0 = performance.now();
   let shown = 0, fullAt = 0;
   const step = () => {
-    const now = performance.now(), t = (now - t0) / 3000, ready = !!window.__gameReady || t >= 5;
-    const goal = ready ? 1 : Math.min(0.9, t * 0.9);
-    shown = Math.min(goal, shown + (ready ? 0.04 : 0.02));
+    const now = performance.now(), t = (now - t0) / 3000, ready = !!window.__gameReady || t >= 6;
+    // it counts from the first frame: never ahead of the real loading, never faster than 0→100 in about
+    // three seconds, and while the last slice of loading runs it creeps on instead of standing still
+    const real = ready ? 1 : Math.min(0.97, Math.max(window.__loadP || 0, Math.min(0.6, t * 0.45)));
+    const goal = Math.min(real, Math.max(t, 0.01));
+    shown = Math.min(1, Math.max(shown + 0.002, shown + (goal - shown) * 0.25));
+    if (!ready) shown = Math.min(shown, 0.99);
     if (bar) bar.style.width = (shown * 100).toFixed(1) + '%';
-    if (pct) pct.textContent = Math.round(shown * 100) + '%';
+    if (pct) pct.textContent = Math.max(1, Math.round(shown * 100)) + '%';
     if (shown >= 1 && !fullAt) fullAt = now;
     if (fullAt && now - fullAt > 300 && t >= 1) {
       const done = () => { splash.remove(); window.__boxgamesSplash = 'done'; document.dispatchEvent(new Event('boxgames-splash-done')); };
@@ -408,6 +412,6 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b40"></script>
+<script type="module" src="./realm/game.js?v=b41"></script>
 </body>
 </html>

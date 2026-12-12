@@ -3,8 +3,8 @@
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
 import { mergeGeometries } from '../lib/BufferGeometryUtils.js';
-import * as W from './world.js?v=b40';
-import { createCrowd, createHerds } from './crowd.js?v=b40';
+import * as W from './world.js?v=b41';
+import { createCrowd, createHerds } from './crowd.js?v=b41';
 import { makeBuilding, materials, setStock } from './models.js?v=b12';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
@@ -13,7 +13,7 @@ import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './
 import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b36';
 import * as PR from './progress.js?v=b12';
-import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b40';
+import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b41';
 import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b36';
 function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
@@ -70,12 +70,15 @@ scene.add(sky);
 // ---------------------------------------------------------------- the land
 const terrain = W.buildTerrain();
 scene.add(terrain);
+await W.loadStep(0.76);
 const water = W.buildWater();
 scene.add(water);
 W.plantTrees();
+await W.loadStep(0.8);
 const forest = W.buildForest(W.trees);
 scene.add(forest);
 scene.add(W.buildScatter());
+await W.loadStep(0.84);
 // the city and the ships on a named field
 const harbour = [];
 if (W.CFG.cityAt) {
@@ -86,10 +89,12 @@ if (W.CFG.cityAt) {
 if (W.CFG.sea !== undefined) for (const [x, z, r] of [[-126, -30, 0.4], [-134, 20, 2.2], [-122, 70, 1.2], [-140, -90, 2.8]]) {
     const s = boatModel(); s.scale.setScalar(2.6); s.position.set(x, W.WATER_Y - 0.3, z); s.rotation.y = r; scene.add(s); harbour.push(s);
 }
+await W.loadStep(0.87);
 const crowd = createCrowd(scene);
 const heroes = createHeroes(scene);
 const fishes = createFish(scene, W);
 const beasts = createBeasts(scene);
+await W.loadStep(0.9);
 const weather = createWeather(scene);
 const dustStorm = createDust(scene);
 let stormK = 0, stormT = 90 + Math.random() * 60, stormLeft = 0;
@@ -3562,7 +3567,21 @@ function loadGame(data) {
     const k = S.sides[0].keep; cam.tx = k.x + 6; cam.tz = k.z + 6;
 }
 let autoT = 60;
-addEventListener('visibilitychange', () => { if (document.hidden) saveGame(); });
+// leaving the game (home button, another app, screen off) silences it and stops it; coming back carries on.
+// A game that was running is paused, so nothing happens while he is away.
+let awayPaused = false;
+function goAway() {
+    try { if (actx && actx.state === 'running') actx.suspend(); } catch (e) { /* no sound */ }
+    if (S.sides[0] && !S.over && !S.paused) { awayPaused = true; S.paused = true; }
+    saveGame();
+}
+function comeBack() {
+    try { if (actx && actx.state !== 'running' && !document.hidden) actx.resume(); } catch (e) { /* no sound */ }
+    if (awayPaused) { awayPaused = false; pause(true); }   // he finds the pause card and carries on when he likes
+}
+addEventListener('visibilitychange', () => { if (document.hidden) goAway(); else comeBack(); });
+addEventListener('blur', () => { if (document.hidden) goAway(); });
+window.__appPause = goAway; window.__appResume = comeBack;
 addEventListener('pagehide', () => saveGame());
 // the pause card
 // the dark «preparing the land» card: shown over a heavy step so the screen never goes blank or white
@@ -3933,6 +3952,7 @@ addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); ca
 camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
 placeCamera();
 if (!arriving) hideLoading();
+await W.loadStep(0.95);
 warmShaders();
 requestAnimationFrame(frame);
 window.__gameReady = true;

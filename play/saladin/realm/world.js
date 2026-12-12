@@ -150,6 +150,12 @@ function rawHeight(x, z) {
 }
 
 // the height is sampled from a baked table so the mesh, the men and the buildings agree exactly
+// the loading bar: the share of the loading done so far, and a pause for one frame so the bar can be drawn
+export async function loadStep(p) {
+    window.__loadP = Math.max(window.__loadP || 0, p);
+    await new Promise(r => { let done = false; const go = () => { if (!done) { done = true; r(); } }; requestAnimationFrame(() => setTimeout(go, 0)); setTimeout(go, 60); });
+}
+await loadStep(0.03);
 const HN = HALF * 2 + 1;
 const HT = new Float32Array(HN * HN);
 for (let j = 0; j < HN; j++) for (let i = 0; i < HN; i++) {
@@ -221,6 +227,7 @@ function classify() {
     }
 }
 classify();
+await loadStep(0.12);
 // a city on the field is scenery: no one walks through it and nothing is built on it
 if (CFG.cityAt) {
     const c = CFG.cityAt;
@@ -321,13 +328,19 @@ function lerp3(a, b, t) { return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1])
 // the ground colour is painted once into one big texture: grass that dries toward the hills,
 // sand and mud at the water, red clay on the banks, grey rock on the iron hills, and trodden
 // earth where the castles stand
-function groundTexture() {
+// painted in slices with pauses between them, so the loading bar keeps moving while the land is made
+let groundCanvas = null;
+async function paintGround() {
     const S = 1792;
-    return canvasTex(S, S, (ctx) => {
+    const cv = document.createElement('canvas'); cv.width = cv.height = S;
+    const ctx = cv.getContext('2d', { willReadFrequently: true });
+    {
         const img = ctx.createImageData(S, S);
+        let tSlice = performance.now();
         const grassA = CFG.pal.a, grassB = CFG.pal.b, dry = CFG.pal.dry, sand = [204, 186, 140],
             mud = [112, 96, 70], clay = [158, 92, 60], rock = [124, 118, 108], earth = [150, 128, 92];
         for (let py = 0; py < S; py++) {
+            if (performance.now() - tSlice > 30) { await loadStep(0.2 + 0.5 * py / S); tSlice = performance.now(); }
             for (let px = 0; px < S; px++) {
                 const x = -HALF + (px + 0.5) / S * HALF * 2, z = -HALF + (py + 0.5) / S * HALF * 2;
                 const h = groundHeight(x, z);
@@ -369,7 +382,13 @@ function groundTexture() {
             }
         }
         ctx.putImageData(img, 0, 0);
-    }, false);
+    }
+    groundCanvas = cv;
+}
+function groundTexture() {
+    const t = new THREE.CanvasTexture(groundCanvas);
+    t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+    return t;
 }
 // small grain that tiles over the big colour, so the ground has texture up close
 function detailTexture() {
@@ -771,3 +790,6 @@ export function buildScatter() {
     group.add(tufts);
     return group;
 }
+
+await paintGround();
+await loadStep(0.72);
