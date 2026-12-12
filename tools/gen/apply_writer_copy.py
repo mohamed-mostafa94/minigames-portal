@@ -18,6 +18,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SRC = ROOT / "tools" / "gen" / "writer"
+AR_PENDING = SRC.with_name("writer-ar")
 PATH = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}
 ALLOW = ROOT / "tools" / "gen" / "thin_allowlist.json"
 START, END = "<!-- writer:start -->", "<!-- writer:end -->"
@@ -226,10 +227,10 @@ def apply(lang, slug, data, check=False):
     if START in s:
         s = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda m: block, s, count=1, flags=re.S)
     else:
-        i = s.find("<footer")
+        i = s.find("</main>")
         if i < 0:
-            return "no footer anchor"
-        s = s[:i] + block + "\n" + s[i:]
+            return "no main anchor"
+        s = s[:i] + "\n" + block + "\n" + s[i:]
     if not check:
         p.write_text(s, encoding="utf-8")
     return "ok"
@@ -257,6 +258,17 @@ def main():
         if slug in allow:
             allow.remove(slug)
         done.append(slug)
+    # Arabic-first recovery of empty articles. A trilingual writer file takes
+    # precedence, and the slug stays on the allowlist until all languages land.
+    for f in sorted(AR_PENDING.glob("*.html")):
+        slug = f.stem
+        if slug not in SLUGS or slug in done or (only and slug not in only):
+            continue
+        result = apply("ar", slug, {"html": f.read_text(encoding="utf-8").strip(),
+                                    "title": None, "desc": None}, check)
+        if result != "ok":
+            raise SystemExit("Arabic writer copy %s: %s" % (slug, result))
+        print("Arabic writer copy applied: " + slug)
     if not check:
         ALLOW.write_text(json.dumps(sorted(set(allow)), ensure_ascii=False, indent=0) + "\n")
     print("writer copy applied to %d games: %s" % (len(done), ", ".join(done) if done else "-"))
