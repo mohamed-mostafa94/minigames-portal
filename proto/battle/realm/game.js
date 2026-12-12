@@ -410,6 +410,7 @@ function wallTurn(i, j) {
 }
 // the point in front of a building's door where a man stands to come and go
 function doorOf(b) {
+    if (!b) return [0, 0];
     const zf = b.z + b.def.d * W.CELL / 2 + 0.9;
     return [b.x + (b.kind === 'keep' ? 0 : 0), Math.min(W.HALF - 4, zf)];
 }
@@ -846,9 +847,9 @@ function storeTrip(p, res, n, kindOverride) {
     const side = p.side, sk = kindOverride || STORE_OF[res];
     let store = null;
     p.queue.push(A.until(() => { store = nearestStore(side, sk, p.x, p.z); return !!store; }, L('nNoStore', bn(sk))));
-    p.queue.push(A.call(() => { const [dx, dz] = doorOf(store); p.queue.unshift(A.walk(dx, dz)); }));
+    p.queue.push(A.call(() => { if (!store || !store.alive) store = nearestStore(side, sk, p.x, p.z); if (!store) return false; const [dx, dz] = doorOf(store); p.queue.unshift(A.walk(dx, dz)); }));
     p.queue.push(A.call(() => {
-        if (!store.alive) return;
+        if (!store || !store.alive) return;
         S.sides[side].res[res] += n; p.carry = null;
         if (side === 0) floatText(store.x, store.y + 4, `+${n} ${rn(res)}`);
     }));
@@ -859,7 +860,7 @@ function fetchTrip(p, inp) {
     const sk = STORE_OF[res];
     let store = null;
     p.queue.push(A.until(() => { store = nearestStore(side, sk, p.x, p.z); return !!store; }, L('nNoStore', bn(sk))));
-    p.queue.push(A.call(() => { const [dx, dz] = doorOf(store); p.queue.unshift(A.walk(dx, dz)); }));
+    p.queue.push(A.call(() => { if (!store || !store.alive) store = nearestStore(side, sk, p.x, p.z); if (!store) return false; const [dx, dz] = doorOf(store); p.queue.unshift(A.walk(dx, dz)); }));
     p.queue.push(A.until(() => {
         if (S.sides[side].res[res] >= n) { S.sides[side].res[res] -= n; p.carry = res === 'wheat' ? 'wheat' : res; return true; }
         return false;
@@ -1305,6 +1306,7 @@ function audio() {
         for (let i = 1; i <= 6; i++) load('step', `step_${i}.ogg`);
         for (let i = 1; i <= 2; i++) load('whoosh', `whoosh_${i}.ogg`);
         load('ratchet', 'ratchet_1.ogg');
+        load('takbir_film', 'takbir_film.ogg?v=b48'); load('takbir_short', 'takbir_short.ogg?v=b48');   // the owner's own recording of the army's takbir
         SND.start(actx);
     } catch (e) { actx = null; }
     return actx;
@@ -1327,6 +1329,16 @@ function snd(name, x, z, gain = 0.5) {
     // far away: dull and soft, as a sound across a field really is
     const lp = actx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 5200 - Math.min(1, (d + cam.dist * 0.4) / 70) * 4300;
     src.connect(lp).connect(g).connect(SND.bus || actx.destination); src.start();
+}
+// a sound heard over the whole field (the army's takbir in a victory), not from one spot
+let takbirAt = -99;
+function voiceOver(name, gain = 0.9) {
+    if (muted || !actx || !sfxBuf[name]) return false;
+    const src = actx.createBufferSource(); src.buffer = sfxBuf[name][0];
+    const g = actx.createGain(); g.gain.value = gain;
+    src.connect(g).connect(SND.bus || actx.destination); src.start();
+    if (/takbir/.test(name)) takbirAt = actx.currentTime + src.buffer.duration;
+    return true;
 }
 // a recorded sound when there is one, the made-up one when not
 function fx(name, x, z, gain, made) { if (sfxBuf[name]) snd(name, x, z, gain); else if (made) made(); }
@@ -1405,7 +1417,7 @@ function hurt(target, dmg, bySide) {
 // a lord is never killed: struck down, he is carried back to his keep, and his side loses the battle
 function lordDown(p) {
     if (p.down) return;
-    p.down = true; p.hp = 1; p.target = null; p.targetB = null; p.order = null;
+    p.down = true; p.downAt = S.t; p.hp = 1; p.target = null; p.targetB = null; p.order = null;
     const k = S.sides[p.side].keep;
     walkTo(p, k.x + 2, k.z + 8 * (p.side === 0 ? 1 : -1));
     if (p.side === 0) toast(L('lordDown'), true);
@@ -2043,6 +2055,8 @@ function cheer(side, secs) {
     const men = S.people.filter(p => p.side === side && !p.dead && !p.down && (p.role === 'soldier' || p.role === 'lord'));
     for (const p of men) { p.cheerT = secs * (0.8 + Math.random() * 0.4); p.path = null; }
     if (!actx || !men.length) return;
+    if (side === 0 && actx.currentTime > takbirAt - 0.5 && voiceOver('takbir_short', 0.85)) { /* the recorded cry leads; the made-up ones fill in softly */ }
+    if (sfxBuf.takbir_short && side === 0) secs = Math.min(secs, 4);
     const waves = Math.round(secs / 1.6);
     for (let w = 0; w < waves; w++) for (let n = 0; n < 5; n++) setTimeout(() => {
         const p = men[Math.random() * men.length | 0]; if (!p.dead) SND.shout(p.x, p.z);
@@ -2059,6 +2073,7 @@ let FILM = null;
 const smooth = t => t * t * (3 - 2 * t);
 function playFilm(keys, lines, onEnd) {
     FILM = { t: 0, keys, lines, onEnd, shown: -1, shot: false };
+    voiceOver('takbir_film', 0.95);   // the army's takbir runs under the whole film
     cam.goal = null;
     document.body.classList.add('libmode');
     $('lib-date').textContent = ''; $('lib-h').textContent = ''; $('lib-p').textContent = '';
@@ -2100,7 +2115,7 @@ function victoryFilm() {
     const K = S.sides[1].keep, A = armyMid(0), y0 = cam.yaw;
     const me = sideName(S.sides[0]), foe = sideName(S.sides[1]);
     for (const p of S.people) if (p.side === 0 && !p.dead) p.rot = Math.atan2(K.x - p.x, K.z - p.z);
-    cheer(0, 14);
+    setTimeout(() => cheer(0, 14), 0);
     playFilm([
         { at: 0, x: K.x, z: K.z, d: 105, p: 1.0, y: y0 },
         { at: 3.5, x: A.x, z: A.z, d: 42, p: 0.55, y: y0 + 0.8 },
@@ -2116,7 +2131,7 @@ function liberate() {
     if (S.over) return;
     const c = W.CFG.cityAt, col = S.sides[0].col || '#2f7a3a', fk = S.sides[1].keep, A = fk ? { x: fk.x, z: fk.z } : armyMid(0), y0 = 0.35;
     for (const p of S.people) if (p.side === 0 && !p.dead) p.rot = Math.atan2(c.x - p.x, c.z - p.z);
-    cheer(0, 16);
+    setTimeout(() => cheer(0, 16), 0);
     PR.event('castleWin');
     playFilm([
         { at: 0, x: A.x, z: A.z, d: 50, p: 0.55, y: y0 - 0.6 },
@@ -3253,7 +3268,7 @@ function beginQuick() {
     banner(L('mp_' + W.MAP), L('qbStart2'));
     if (W.CFG.wells) setTimeout(() => toast(L('thirstHint')), 6000);
     S.t = 528;   // a battle on the field starts on a summer morning
-    S.battle = { n: 1, att: 1, men: soldiersOf(1), t: 0, kills: 0 };
+    S.battle = { n: 1, att: 1, men: soldiersOf(1), t: S.t, kills: 0 };
     $('qbhud').classList.add('on');
     try { sessionStorage.removeItem('qbgo'); } catch (e) { /* storage off */ }
 }
@@ -3423,6 +3438,7 @@ $('goal').onclick = () => { const go = GOALS[goalI]; if (!go) return; tab = go.t
 function startBattle(side, men) {
     if (S.battle) return;
     S.battle = { n: ++S.battleN, att: side, men: men.slice(), t: S.t, kills: 0 };
+    for (const sd of S.sides) { const l = sd && sd.lord; if (l && l.down) { l.down = false; l.hp = Math.max(l.hp, l.maxHp * 0.5); } }   // a new battle: both lords on their feet
     for (const b of S.buildings) if (b.side !== 0) dressBuilding(b);
     // the cry as they set out
     if (actx) for (let i = 0; i < 4; i++) { const p = men[i % men.length]; setTimeout(() => snd('draw', p.x, p.z, 0.6), i * 140); }
@@ -3441,6 +3457,8 @@ function startBattle(side, men) {
 let battleT = 0;
 function battleTick(dt) {
     battleT -= dt;
+    // a lord struck down outside a battle (a stray arrow, a tower) is back on his feet after a while
+    if (!S.battle) for (const sd of S.sides) { const l = sd && sd.lord; if (l && l.down && S.t - (l.downAt || 0) > 25) { l.down = false; l.hp = Math.max(l.hp, l.maxHp * 0.5); } }
     const B = S.battle;
     if (!B || battleT > 0) return;
     battleT = 0.5;
@@ -3453,10 +3471,13 @@ function battleTick(dt) {
         const near = (p) => dk && Math.hypot(p.x - dk.x, p.z - dk.z) < 26;
         const holding = att.filter(near).length, defenders = S.people.filter(p => p.side === def && !p.dead && !p.down && p.role === 'soldier' && near(p)).length;
         B.holdT = holding >= 4 && defenders === 0 ? (B.holdT || 0) + 0.5 : 0;
-        if ((dk && dk.hp <= 1) || (dl && dl.down) || B.holdT >= 8) { S.battle = null; castleFalls(def); return; }
+        // the keep must really be broken, or its lord struck down in THIS assault, by men who are at the castle
+        const atCastle = att.some(near);
+        const lordFell = dl && dl.down && (dl.downAt || 0) >= B.t;
+        if (atCastle && ((dk && dk.hp <= 1) || lordFell || B.holdT >= 8)) { S.battle = null; castleFalls(def); return; }
     }
     if (!att.length) endBattle(def);
-    else if ((dk && dk.hp <= 1) || (dl && dl.down)) endBattle(B.att);
+    else if ((dk && dk.hp <= 1) || (dl && dl.down && (dl.downAt || 0) >= B.t)) endBattle(B.att);
     else if (al && al.down) endBattle(def);
     else if (S.t - B.t > 420 || att.every(p => p.order !== 'attack' && Math.hypot(p.x - seatOf(B.att).x, p.z - seatOf(B.att).z) < 40)) endBattle(def);
 }

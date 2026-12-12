@@ -1,0 +1,2 @@
+takbir_short.ogg: the owner's recording of a crowd takbir, cleaned (high-pass, noise reduction, presence EQ, compression, light echo, -15 LUFS).
+takbir_film.ogg: an army of about 100 made from the owner's own single-voice takbir (18 pitch/tempo variants, spread in time, distance and space, crowd roar, open-field echo) with the game's CC0 sword sounds and made-up hooves and neighs. Owner-provided voice; no third-party voice recordings.
