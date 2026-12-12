@@ -1,5 +1,5 @@
 # boxgames.online live game slugs
-# generated from sitemap-games.xml | 469 games | page URL: https://boxgames.online/game/<slug>/
+# generated from sitemap-games.xml | 475 games | page URL: https://boxgames.online/game/<slug>/
 # one slug per line; anything here already has a page, do not pack it again
 100-doors-escape-puzzle
 10x10-block-puzzle-classic
@@ -193,6 +193,7 @@ good-flower-master
 goods-sort-puzzle
 gravity-merge
 green-slaughter
+grim-spell
 grow-a-garden-obby
 guilty-sniper
 happy-color-sort-puzzle
@@ -225,6 +226,7 @@ jump-the-block
 jump-up-arcade
 jumperbot
 jumpy-noob
+jungle-run
 just-bubbles
 just-golf
 kaiten-sushi
@@ -290,6 +292,7 @@ paco-paco
 parking-solution
 parkourcraft
 parmesan-partisan
+pastel-swipe-trails
 penalty-shooters
 penguin-splash
 petdoku
@@ -393,6 +396,7 @@ sticky-balls-match-3-bubble-shooter
 stone-miner-idle
 street-ball-jam
 strike-galaxy-attack
+stronghold-saladin-online
 strykon
 subway-sprint-3d
 sudoku
@@ -407,6 +411,7 @@ supercars-zombie-driving
 swatch-swap-blocks-puzzle
 sweet-candy-mania
 swipy-basketball
+table-tennis-rivals
 tall-and-rush
 tank-duel
 tennis-1vs1
@@ -424,6 +429,7 @@ tic-tac-toe-mania
 tiled-farm-swipe-and-solve
 timber-guy
 time-dungeon
+tiny-ball-2
 tiny-boxes
 tiny-tomb
 tob-vs-kov
