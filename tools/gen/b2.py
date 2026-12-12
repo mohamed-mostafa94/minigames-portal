@@ -559,8 +559,8 @@ def _card_body(g, lang, eager=False):
         return ('<a class="b2-c" href="%s"><span class="b2-art%s">%s</span>'
                 '<span class="b2-nm%s">%s</span></a>'
                 % (_card_href(g, lang), art, img, lng, nm))
-    if not ((ROOT / "assets" / "icons" / ("%s-240.v2.webp" % g["slug"])).exists()
-            and (ROOT / "assets" / "icons" / ("%s-120.v2.webp" % g["slug"])).exists()):
+    if not ((ROOT / "assets" / "icons" / "v2" / ("%s-240.webp" % g["slug"])).exists()
+            and (ROOT / "assets" / "icons" / "v2" / ("%s-120.webp" % g["slug"])).exists()):
         # no reviewed cover yet: a frame from inside the game stands in, which is the rule
         poster = "/assets/shots/%s-1-v1.webp" % g["slug"]
         return ('<a class="b2-c" href="%s"><span class="b2-art%s">'
@@ -570,14 +570,14 @@ def _card_body(g, lang, eager=False):
                    "eager" if eager else "lazy", lng, esc(g["name"][lang])))
     nm = esc(g["name"][lang])
     if eager:
-        img = ('<img src="/assets/icons/%s-240.v2.webp" srcset="/assets/icons/%s-120.v2.webp 120w, '
-               '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
+        img = ('<img src="/assets/icons/v2/%s-240.webp" srcset="/assets/icons/v2/%s-120.webp 120w, '
+               '/assets/icons/v2/%s-240.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
                'width="240" height="240" loading="eager" fetchpriority="high" decoding="async">'
                % (g["slug"], g["slug"], g["slug"], nm))
     else:
         img = ('<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" '
-               'data-src="/assets/icons/%s-240.v2.webp" data-srcset="/assets/icons/%s-120.v2.webp 120w, '
-               '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
+               'data-src="/assets/icons/v2/%s-240.webp" data-srcset="/assets/icons/v2/%s-120.webp 120w, '
+               '/assets/icons/v2/%s-240.webp 240w" sizes="(min-width:760px) 9vw, 30vw" alt="%s" '
                'width="240" height="240" fetchpriority="low" decoding="async">'
                % (g["slug"], g["slug"], g["slug"], nm))
     return ('<a class="b2-c" href="%s"><span class="b2-art%s">%s</span>'
@@ -1170,8 +1170,8 @@ MORE_JS = ("<script>(function(){"
            "var art=document.createElement('span');art.className='b2-art'+(it[3]?' bx':'');"
            "var im=document.createElement('img');"
            "var v=it[5]||'v2';"
-           "im.src='/assets/icons/'+it[0]+'-240.'+v+'.webp';"
-           "im.srcset='/assets/icons/'+it[0]+'-120.'+v+'.webp 120w, /assets/icons/'+it[0]+'-240.'+v+'.webp 240w';"
+           "im.src='/assets/icons/v2/'+it[0]+'-240.webp';"
+           "im.srcset='/assets/icons/v2/'+it[0]+'-120.webp 120w, /assets/icons/v2/'+it[0]+'-240.webp 240w';"
            "im.sizes='(min-width:760px) 9vw, 30vw';im.alt=it[1];im.width=240;im.height=240;"
            "im.loading='lazy';im.decoding='async';art.appendChild(im);"
            "var nm=document.createElement('span');nm.className='b2-nm'+(it[4]?' long':'');"
@@ -1355,8 +1355,8 @@ def build_search(lang):
     for g in ORDER:
         nm = g["name"][lang]
         tiles.append('<a class="icard%s" data-name="%s" href="%sgame/%s/">'
-                     '<img src="/assets/icons/%s-120.v2.webp" srcset="/assets/icons/%s-120.v2.webp 120w, '
-                     '/assets/icons/%s-240.v2.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="%s" '
+                     '<img src="/assets/icons/v2/%s-120.webp" srcset="/assets/icons/v2/%s-120.webp 120w, '
+                     '/assets/icons/v2/%s-240.webp 240w" sizes="(min-width:700px) 112px, 84px" alt="%s" '
                      'width="120" height="120" loading="lazy" decoding="async"><span class="nm">%s</span></a>'
                      % (" kb" if g["slug"] in KB else "", attr(nm.lower()), LANG_PREFIX[lang] + "/",
                         g["slug"], g["slug"], g["slug"], g["slug"], attr(nm), esc(nm)))
@@ -1394,8 +1394,8 @@ SEARCH_JS = ("<script>(function(){"
              "a.setAttribute('data-name',it[1].toLowerCase());a.href='%(gp)s'+it[0]+'/';"
              "var im=document.createElement('img');"
              "var v=it[3]||'v2';"
-             "im.src='/assets/icons/'+it[0]+'-120.'+v+'.webp';"
-             "im.srcset='/assets/icons/'+it[0]+'-120.'+v+'.webp 120w, /assets/icons/'+it[0]+'-240.'+v+'.webp 240w';"
+             "im.src='/assets/icons/v2/'+it[0]+'-120.webp';"
+             "im.srcset='/assets/icons/v2/'+it[0]+'-120.webp 120w, /assets/icons/v2/'+it[0]+'-240.webp 240w';"
              "im.sizes='(min-width:700px) 112px, 84px';im.alt=it[1];im.width=120;im.height=120;"
              "im.loading='lazy';im.decoding='async';"
              "var nm=document.createElement('span');nm.className='nm';nm.textContent=it[1];"
@@ -1694,7 +1694,7 @@ def build_game(lang, g):
     out.append('<div class="b2-nxhead"><span>%s</span><a href="%s">%s %s</a></div>'
                % (t["next"], row_href, t["moreof"], row_label))
     out.append('<div class="b2-nx">%s</div>' % "".join(
-        '<a href="%sgame/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/%s-120.v2.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
+        '<a href="%sgame/%s/"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/icons/v2/%s-120.webp" alt="" width="38" height="38" fetchpriority="low" decoding="async">'
         '<span><b>%s</b>%s</span></a>'
         % (LANG_PREFIX[lang] + "/", x["slug"], x["slug"], esc(x["name"][lang]),
            ('<i>%s</i>' % LABEL[CAT_OF[x["slug"]]][lang]) if CAT_OF.get(x["slug"]) in LABEL else "")
