@@ -2,8 +2,8 @@
 // walk every load from the work to the store, walls of fired brick, and a computer lord across
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import * as W from './world.js?v=b36';
-import { createCrowd, createHerds } from './crowd.js?v=b36';
+import * as W from './world.js?v=b38';
+import { createCrowd, createHerds } from './crowd.js?v=b38';
 import { makeBuilding, materials, setStock } from './models.js?v=b12';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
@@ -12,7 +12,7 @@ import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './
 import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b36';
 import * as PR from './progress.js?v=b12';
-import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b36';
+import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b38';
 import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b36';
 function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
@@ -1941,6 +1941,16 @@ cv.addEventListener('pointerdown', (e) => {
         const reach = 70 + DEF[placing.kind].w * 8 * 36 / Math.max(20, cam.dist);
         if (Math.hypot(sx - e.clientX, sy - e.clientY) < reach) { gesture = { multi: false, moved: 0, drag: true, dx: sx - e.clientX, dy: sy - e.clientY }; return; }
     }
+    if (touches.size === 1 && placing && DEF[placing.kind].line && !placing.wallStart && e.pointerType !== 'mouse' && e.button === 0) {
+        // draw a wall with one stroke: it starts where the finger lands, ends where it lifts
+        const p = groundAt(e.clientX, e.clientY);
+        if (p) {
+            const [i, j] = W.cellOf(p.x, p.z);
+            placing.wallStart = [i, j]; placing.i0 = i; placing.j0 = j; placing.pinned = false;
+            $('place-hint').textContent = L('pWallEnd'); refreshGhost();
+            gesture = { multi: false, moved: 0, wallDraw: true }; return;
+        }
+    }
     if (touches.size === 2) {
         const [a, b] = [...touches.values()];
         gesture = { d: Math.hypot(a.x - b.x, a.y - b.y), ang: Math.atan2(b.y - a.y, b.x - a.x), dist: cam.dist, yaw: cam.yaw, multi: true };
@@ -1996,6 +2006,7 @@ cv.addEventListener('pointermove', (e) => {
     }
     if (!gesture) return;
     if (gesture.box) { gesture.box.x1 = e.clientX; gesture.box.y1 = e.clientY; drawBox(gesture.box); return; }
+    if (gesture.wallDraw && placing) { const p = groundAt(e.clientX, e.clientY); if (p) aimAt(p); return; }
     gesture.moved += Math.hypot(dx, dy);
     if (gesture.drag && placing) {
         // the building keeps the same place under the finger, a little above it on a phone so it is not hidden
@@ -2022,6 +2033,11 @@ function endPointer(e) {
     if (gesture && gesture.lp) clearTimeout(gesture.lp);
     if (gesture && gesture.box) { finishBox(gesture.box); gesture = null; return; }
     if (gesture && gesture.drag) { dragAt = null; if (touches.size === 0) gesture = null; return; }
+    if (gesture && gesture.wallDraw) {
+        if (placing) { const p = groundAt(e.clientX, e.clientY); if (p) aimAt(p); placing.pinned = true; $('place-hint').textContent = L('pWallOk'); }
+        if (touches.size === 0) gesture = null;
+        return;
+    }
     if (gesture && !gesture.multi && gesture.moved < 8 && performance.now() - t.t0 < 600 && t.btn !== 2) tap(e.clientX, e.clientY, !t.touch);
     else if (gesture && !gesture.multi && gesture.moved < 8 && t.btn === 2 && armySel) { orderClick = true; tap(e.clientX, e.clientY, true); }
     if (touches.size === 0) gesture = null;

@@ -508,17 +508,25 @@ function mergedTreeParts() {
     // trunks with their branches (shared by pine and oak; the crown sits on top)
     const trunk = new THREE.CylinderGeometry(0.15, 0.3, 3.4, 7, 3); trunk.translate(0, 1.7, 0);
     { const p = trunk.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i); p.setX(i, p.getX(i) + Math.sin(y * 0.9) * 0.08 + y * 0.05); } }
-    parts.trunk = mergeGeos([trunk, branch(1.5, 0.09, 0.15, 2.4, 0, 0.4, -0.9), branch(1.3, 0.08, 0.15, 2.7, 0, 2.6, -0.85), branch(1.2, 0.07, 0.15, 3.0, 0, 4.4, -0.8)]);
+    const flare = new THREE.CylinderGeometry(0.3, 0.52, 0.6, 7); flare.translate(0, 0.3, 0);
+    parts.trunk = mergeGeos([trunk, flare, branch(1.5, 0.09, 0.15, 2.4, 0, 0.4, -0.9), branch(1.3, 0.08, 0.15, 2.7, 0, 2.6, -0.85), branch(1.2, 0.07, 0.15, 3.0, 0, 4.4, -0.8), branch(1.1, 0.06, 0.1, 2.55, 0, 1.6, -0.95), branch(1.0, 0.055, 0.1, 2.85, 0, 3.5, -0.9)]);
     // pine crown: an umbrella of flattened tufts at two levels
     const tufts = [];
-    const tuft = (r, x, y, z, sy = 0.45) => { const g = new THREE.IcosahedronGeometry(r, r > 1.3 ? 1 : 0); g.scale(1.25, sy, 1.15); g.translate(x, y, z); jitter(g, r * 0.22); tufts.push(g); };
-    tuft(1.55, 0.3, 4.2, 0); tuft(1.15, 1.5, 3.85, 0.6); tuft(1.1, -0.9, 3.9, 0.9); tuft(1.05, 0.9, 3.95, -1.2); tuft(0.95, -0.7, 4.35, -0.9); tuft(0.9, 0.4, 4.75, 0.3, 0.4);
-    parts.pine = shade(mergeGeos(tufts), 3.2, 5.0, 0.55, 0.92);
+    const tuft = (r, x, y, z, sy = 0.45, droop = 0) => { const g = new THREE.IcosahedronGeometry(r, r > 1.05 ? 1 : 0); g.scale(1.25, sy, 1.15); g.translate(x, y - droop * r, z); if (droop) g.translate(0, -0.1, 0); jitter(g, r * 0.26); tufts.push(g); };
+    // a drooping skirt, a full middle, and a small cap: the layered umbrella of a stone pine
+    tuft(1.1, 1.6, 3.5, 0.2, 0.34, 0.25); tuft(1.05, -1.4, 3.55, 0.9, 0.34, 0.25); tuft(1.0, 0.2, 3.5, -1.6, 0.34, 0.25); tuft(0.95, -0.3, 3.6, 1.6, 0.34, 0.25); tuft(0.9, 1.2, 3.55, 1.3, 0.34, 0.25);
+    tuft(1.5, 0.3, 4.25, 0); tuft(1.15, 1.45, 4.0, 0.55); tuft(1.1, -0.95, 4.0, 0.85); tuft(1.05, 0.9, 4.05, -1.15); tuft(0.95, -0.7, 4.4, -0.85); tuft(1.0, -1.3, 4.1, -0.2); tuft(0.9, 1.7, 4.2, -0.5);
+    tuft(0.85, 0.35, 4.8, 0.3, 0.4); tuft(0.7, -0.3, 4.95, -0.3, 0.42);
+    parts.pine = shade(mergeGeos(tufts), 3.0, 5.1, 0.5, 0.95);
     // oak crown: many rounded clumps
     const clumps = [];
-    const clump = (r, x, y, z) => { const g = new THREE.IcosahedronGeometry(r, r > 1.3 ? 1 : 0); g.scale(1, 0.86, 1); g.translate(x, y, z); jitter(g, r * 0.25); clumps.push(g); };
-    clump(1.5, 0, 3.7, 0); clump(1.15, 1.2, 3.4, 0.4); clump(1.1, -1.1, 3.5, 0.5); clump(1.05, 0.3, 3.4, -1.2); clump(1.0, -0.5, 4.5, -0.4); clump(0.95, 0.7, 4.6, 0.6); clump(0.9, -0.9, 3.0, -0.7); clump(0.85, 1.0, 2.9, -0.6);
-    parts.oak = shade(mergeGeos(clumps), 2.2, 5.3, 0.52, 0.95);
+    const clump = (r, x, y, z) => { const g = new THREE.IcosahedronGeometry(r, r > 1.0 ? 1 : 0); g.scale(1, 0.86, 1); g.translate(x, y, z); jitter(g, r * 0.28); clumps.push(g); };
+    // low outer ring, a denser middle, and a domed top
+    clump(0.95, 1.7, 2.8, 0.2); clump(0.9, -1.6, 2.85, 0.6); clump(0.95, 0.4, 2.75, -1.7); clump(0.9, -0.5, 2.8, 1.7); clump(0.85, 1.3, 2.9, 1.4); clump(0.85, -1.4, 2.9, -1.1);
+    clump(1.5, 0, 3.7, 0); clump(1.15, 1.2, 3.5, 0.4); clump(1.1, -1.1, 3.55, 0.5); clump(1.05, 0.3, 3.45, -1.2); clump(1.0, -0.5, 4.5, -0.4); clump(0.95, 0.7, 4.6, 0.6); clump(0.9, 0.1, 4.75, 0.2);
+    parts.oak = shade(mergeGeos(clumps), 2.0, 5.3, 0.48, 0.98);
+    const limbs = [branch(1.3, 0.11, 0.05, 3.0, 0, 0.8, -0.75), branch(1.2, 0.1, 0.0, 3.1, 0, 2.9, -0.8), branch(1.1, 0.09, -0.05, 3.0, 0, 4.8, -0.7)];
+    parts.oak = mergeGeos([parts.oak, ...limbs.map(l => shade(l, 2.0, 4.0, 0.5, 0.62))]);
     // date palm
     const palmTrunk = new THREE.CylinderGeometry(0.17, 0.26, 5.4, 8, 18); palmTrunk.translate(0, 2.7, 0);
     const pp = palmTrunk.attributes.position;
@@ -529,8 +537,8 @@ function mergedTreeParts() {
     palmTrunk.computeVertexNormals();
     parts.palmTrunk = palmTrunk;
     const fronds = [];
-    for (let i = 0; i < 14; i++) {
-        const len = 2.4 + (i % 3) * 0.35, f = new THREE.PlaneGeometry(0.62, len, 2, 6);
+    for (let i = 0; i < 18; i++) {
+        const len = 2.2 + (i % 4) * 0.32, f = new THREE.PlaneGeometry(0.62, len, 2, 6);
         const fp = f.attributes.position;
         for (let v = 0; v < fp.count; v++) {
             const y = fp.getY(v) + len / 2, k = y / len;
@@ -538,7 +546,7 @@ function mergedTreeParts() {
             fp.setX(v, fp.getX(v) * (1 - k * 0.85) * (1 + Math.sin(k * 9) * 0.12));  // and narrows to a point
         }
         f.rotateX(-Math.PI / 2 + 0.35 + (i % 3) * 0.18); f.translate(0, 0, len * 0.42);
-        f.rotateY(i / 14 * Math.PI * 2 + (i % 2) * 0.2);
+        f.rotateY(i / 18 * Math.PI * 2 + (i % 2) * 0.2);
         f.translate(0.7, 5.35, 0);
         fronds.push(shade(f, 4.0, 5.6, 0.65, 0.95));
     }

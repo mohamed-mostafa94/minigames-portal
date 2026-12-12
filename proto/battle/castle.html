@@ -231,6 +231,22 @@
   #menu[data-tab=army] .item, #menu[data-tab=siege] .item { display: grid; grid-template-columns: auto 1fr; column-gap: 5px; align-items: center; justify-items: start; text-align: start; align-content: center; }
   #menu[data-tab=army] .item i, #menu[data-tab=siege] .item i { grid-row: 1 / span 4; font-size: 22px; } #menu[data-tab=army] .item span, #menu[data-tab=army] .item small, #menu[data-tab=siege] .item span, #menu[data-tab=siege] .item small { grid-column: 2; text-align: start; }
   #menu .item em.can { background: #3e7a2a; color: #fff; } #menu .item em.can.zero { background: #7a6a55; color: #e8dcc4; }
+  /* troop cards: a framed portrait over a parchment card */
+  #menu[data-tab=army] .item.tr, #menu[data-tab=siege] .item.tr { width: 106px; min-height: 96px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1px;
+    padding: 5px 5px 6px; border-radius: 12px; background: linear-gradient(180deg, #f2e7c8, #e0cd9f); border: 1px solid #a8895a;
+    box-shadow: 0 2px 5px rgba(60,40,15,.28), inset 0 1px 0 #fff8e2; }
+  #menu[data-tab=army] .item.tr img.pt, #menu[data-tab=siege] .item.tr img.pt { width: 52px; height: 52px; margin: 0 0 2px; padding: 3px;
+    background: radial-gradient(circle at 50% 40%, #4a3a26, #2c2115); border: 1px solid #8a6f45; border-radius: 10px;
+    filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
+  #menu[data-tab=army] .item.tr > i, #menu[data-tab=siege] .item.tr > i { font-size: 24px; width: 52px; height: 52px; margin: 0 0 2px; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(circle at 50% 40%, #4a3a26, #2c2115); border: 1px solid #8a6f45; border-radius: 10px; }
+  #menu[data-tab=army] .item.tr span, #menu[data-tab=siege] .item.tr span { font-size: 12px; text-align: center; }
+  #menu[data-tab=army] .item.tr small, #menu[data-tab=siege] .item.tr small { text-align: center; }
+  #menu[data-tab=army] .item.tr em.can, #menu[data-tab=siege] .item.tr em.can { top: 3px; right: 4px; left: auto; }
+  #menu[data-tab=army] .item.tr:active, #menu[data-tab=siege] .item.tr:active { transform: scale(.96); }
+  body.compact #menu[data-tab=army] .item.tr, body.compact #menu[data-tab=siege] .item.tr { width: 70px; min-height: 64px; }
+  body.compact #menu[data-tab=army] .item.tr img.pt, body.compact #menu[data-tab=siege] .item.tr img.pt, body.compact #menu[data-tab=army] .item.tr > i { width: 34px; height: 34px; font-size: 15px; }
+  body.tiny #menu[data-tab=army] .item.tr img.pt, body.tiny #menu[data-tab=siege] .item.tr img.pt, body.tiny #menu[data-tab=army] .item.tr > i { width: 26px; height: 26px; font-size: 12px; }
   body.compact #menu[data-tab=army] .item i, body.compact #menu[data-tab=siege] .item i { font-size: 16px; }
   .logo-img { display: block; margin: 0 auto; border-radius: 18px; box-shadow: 0 8px 30px rgba(0,0,0,.6), 0 0 0 2px rgba(227,180,72,.55); }
   #intro-tap .logo-img { width: min(46vh, 70vw); height: auto; }
@@ -402,6 +418,6 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b37"></script>
+<script type="module" src="./realm/game.js?v=b38"></script>
 </body>
 </html>
