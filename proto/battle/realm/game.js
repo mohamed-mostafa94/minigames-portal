@@ -2,8 +2,9 @@
 // walk every load from the work to the store, walls of fired brick, and a computer lord across
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import * as W from './world.js?v=b39';
-import { createCrowd, createHerds } from './crowd.js?v=b39';
+import { mergeGeometries } from '../lib/BufferGeometryUtils.js';
+import * as W from './world.js?v=b40';
+import { createCrowd, createHerds } from './crowd.js?v=b40';
 import { makeBuilding, materials, setStock } from './models.js?v=b12';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
@@ -12,7 +13,7 @@ import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './
 import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b36';
 import * as PR from './progress.js?v=b12';
-import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b38';
+import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b40';
 import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b36';
 function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
@@ -352,11 +353,11 @@ function addBuilding(side, kind, i0, j0, instant = false) {
     const x0 = x - def.w, x1 = x + def.w, z0 = z - def.d, z1 = z + def.d;
     if (kind !== 'mine') { W.levelGround(x0, z0, x1, z1, y); W.refreshTerrain(terrain, x0, z0, x1, z1); }
     const mesh = makeBuilding(kind, S.sides[side].style);
+    try { mergeStatic(mesh); } catch (e) { /* the building stays in its parts */ }
     mesh.position.set(x, y, z);
-    if (kind === 'wall' || kind === 'gate') {
-        // walls and gates turn to run along their neighbours
-        mesh.rotation.y = wallTurn(i0, j0, side);
-    }
+    // walls turn to run along their neighbours; a gate turns so its passage goes through the wall
+    if (kind === 'wall') mesh.rotation.y = wallTurn(i0, j0);
+    if (kind === 'gate') mesh.rotation.y = gateTurn(i0, j0, def.w, def.d);
     if (kind === 'dock') {
         // the jetty points at the nearest open water
         let best = null, bd = 1e9;
@@ -375,6 +376,8 @@ function addBuilding(side, kind, i0, j0, instant = false) {
         note: '', t: 0, grow: 0, busy: 0, cells };
     for (const [i, j] of cells) W.occ[W.idx(i, j)] = b.id;
     S.buildings.push(b); byId.set(b.id, b); torchDirty = true;
+    // a wall piece laid beside a gate: the gate turns to meet it
+    if (kind === 'wall') for (const o of S.buildings) if (o.kind === 'gate' && o.side === side && Math.abs(o.i0 - i0) <= 3 && Math.abs(o.j0 - j0) <= 3) o.mesh.rotation.y = gateTurn(o.i0, o.j0, o.def.w, o.def.d);
     dressBuilding(b);
     if (kind === 'dock') { const bm = boatModel(); scene.add(bm); b.boat = { mesh: bm, state: 'home', t: 0, x, z, home: null, catch: 0 }; placeBoatHome(b); }
     if (kind === 'sheepfold') for (let n = 0; n < 7; n++) sheep.push({ fold: b, hx: x, hz: z, x: x + (Math.random() - 0.5) * 5, z: z + (Math.random() - 0.5) * 5, y: y, rot: Math.random() * 6, tx: x, tz: z, t: Math.random() * 4, walk: 0, phase: 0, range: 2.6, speed: 0.6, size: 0.9 + Math.random() * 0.2 });
@@ -382,6 +385,18 @@ function addBuilding(side, kind, i0, j0, instant = false) {
     // fix the figures already standing where the ground moved
     for (const p of S.people) if (Math.abs(p.x - x) < def.w + 2 && Math.abs(p.z - z) < def.d + 2) p.y = W.groundHeight(p.x, p.z);
     return b;
+}
+// a gate turns so its passage crosses the wall: it looks at the wall pieces it stands on and those that touch it
+function gateTurn(i0, j0, w = 2, d = 2) {
+    const isWall = (i, j) => { if (!W.inGrid(i, j)) return false; const o = W.occ[W.idx(i, j)]; const b = o >= 0 && byId.get(o); return !!(b && b.alive !== false && /wall|gate|tower/.test(b.kind)); };
+    let alongX = 0, alongZ = 0;
+    for (let j = j0; j < j0 + d; j++) { if (isWall(i0 - 1, j)) alongX++; if (isWall(i0 + w, j)) alongX++; }
+    for (let i = i0; i < i0 + w; i++) { if (isWall(i, j0 - 1)) alongZ++; if (isWall(i, j0 + d)) alongZ++; }
+    // the pieces under it: a column of them is a wall running along z, a row of them along x
+    const cols = new Set(), rows = new Set();
+    for (let j = j0; j < j0 + d; j++) for (let i = i0; i < i0 + w; i++) if (isWall(i, j)) { cols.add(i); rows.add(j); }
+    if (cols.size && rows.size) { if (rows.size > cols.size) alongZ += 2; else if (cols.size > rows.size) alongX += 2; }
+    return alongZ > alongX ? Math.PI / 2 : 0;
 }
 function wallTurn(i, j) {
     const n = (a, b) => { const k = W.idx(i + a, j + b); return W.inGrid(i + a, j + b) && W.occ[k] >= 0 && byId.get(W.occ[k]) && /wall|gate|tower/.test(byId.get(W.occ[k]).kind); };
@@ -438,34 +453,65 @@ function troopPortrait(troop) {
     const name = tr.model ? 'm:' + tr.model : figFor(0, troop);
     const key = name + ':' + S.sides[0].style;
     if (portraitCache[key]) return portraitCache[key];
+    const P = 192;
     try {
         if (!portraitRig) {
+            // a small studio: warm key light from the front-left, a cool rim from behind that lights the edges,
+            // a soft fill, and a sRGB target so the colours come out as they do on the field
             const sc = new THREE.Scene();
-            sc.add(new THREE.HemisphereLight('#fff6e0', '#7a6a56', 2.6));
-            const dl = new THREE.DirectionalLight('#ffffff', 3.2); dl.position.set(2.5, 4, 3.5); sc.add(dl); const fl = new THREE.DirectionalLight('#ffe2b0', 1.2); fl.position.set(-3, 2, 2); sc.add(fl);
-            portraitRig = { sc, crowd: createCrowd(sc), cam: new THREE.PerspectiveCamera(28, 1, 0.1, 80), rt: new THREE.WebGLRenderTarget(128, 128, { samples: 4 }) };
+            sc.add(new THREE.HemisphereLight('#fff3dc', '#6a5a46', 1.9));
+            const key = new THREE.DirectionalLight('#fff0d6', 3.4); key.position.set(-2.2, 3.6, 4); sc.add(key);
+            const rim = new THREE.DirectionalLight('#cfe2ff', 2.6); rim.position.set(2.5, 2.8, -3.5); sc.add(rim);
+            const fill = new THREE.DirectionalLight('#ffd9a8', 0.9); fill.position.set(3, 1, 2); sc.add(fill);
+            const rt = new THREE.WebGLRenderTarget(P, P, { samples: 4 }); rt.texture.colorSpace = THREE.SRGBColorSpace;
+            portraitRig = { sc, crowd: createCrowd(sc), cam: new THREE.PerspectiveCamera(24, 1, 0.1, 120), rt };
         }
         const R = portraitRig;
-        let f = null, m = null, h = 1.8;
-        if (tr.model) { m = makeBuilding(tr.model, S.sides[0].style); m.rotation.y = -0.6; R.sc.add(m); const bb = new THREE.Box3().setFromObject(m); h = Math.max(1.5, bb.max.y); }
-        else {
-            f = R.crowd.add(name, 0, 0, 0); f.rot = -0.45; f.pose = 'guard'; f.walk = 0; f.size = 1; f.idle = 0;
-            if (tr.mounted) h = 2.7;
-            R.crowd.update(R.cam);
+        let f = null, m = null;
+        const look = new THREE.Vector3(), camP = new THREE.Vector3();
+        if (tr.model) {
+            m = makeBuilding(tr.model, S.sides[0].style); m.rotation.y = -0.65; R.sc.add(m);
+            const bb = new THREE.Box3().setFromObject(m), sp = bb.getBoundingSphere(new THREE.Sphere());
+            const d = sp.radius / Math.sin(THREE.MathUtils.degToRad(12)) * 0.86;
+            look.copy(sp.center); camP.set(sp.center.x, sp.center.y + d * 0.42, sp.center.z + d * 0.9);
+        } else {
+            f = R.crowd.add(name, 0, 0, 0); f.rot = -0.5; f.pose = 'guard'; f.walk = 0; f.size = 1; f.idle = 0;
+            const h = tr.mounted ? 2.75 : 1.85, d = h * 1.1 / (2 * Math.tan(THREE.MathUtils.degToRad(12)));
+            look.set(0, h * 0.52, 0); camP.set(0, h * 0.7, d);
         }
-        const dist = tr.model ? h * 2.4 + 2.5 : h * 1.75;
-        R.cam.position.set(0, h * 0.66, dist); R.cam.lookAt(0, h * 0.52, 0); R.cam.updateMatrixWorld();
+        R.cam.position.copy(camP); R.cam.lookAt(look); R.cam.updateMatrixWorld();
         if (f) R.crowd.update(R.cam);
         const prevT = renderer.getRenderTarget(), prevC = renderer.getClearColor(new THREE.Color()), prevA = renderer.getClearAlpha(), sh = renderer.shadowMap.enabled;
         renderer.shadowMap.enabled = false;
         renderer.setRenderTarget(R.rt); renderer.setClearColor(0x000000, 0); renderer.clear(); renderer.render(R.sc, R.cam);
-        const buf = new Uint8Array(128 * 128 * 4); renderer.readRenderTargetPixels(R.rt, 0, 0, 128, 128, buf);
+        const buf = new Uint8Array(P * P * 4); renderer.readRenderTargetPixels(R.rt, 0, 0, P, P, buf);
         renderer.setRenderTarget(prevT); renderer.setClearColor(prevC, prevA); renderer.shadowMap.enabled = sh;
         if (f) R.crowd.remove(f); if (m) R.sc.remove(m);
-        const c = document.createElement('canvas'); c.width = c.height = 128;
-        const x = c.getContext('2d'), img = x.createImageData(128, 128);
-        for (let y = 0; y < 128; y++) img.data.set(buf.subarray((127 - y) * 512, (128 - y) * 512), y * 512);
-        x.putImageData(img, 0, 0);
+        // the figure alone, upright
+        const fig = document.createElement('canvas'); fig.width = fig.height = P;
+        const fx = fig.getContext('2d'), img = fx.createImageData(P, P);
+        for (let y = 0; y < P; y++) img.data.set(buf.subarray((P - 1 - y) * P * 4, (P - y) * P * 4), y * P * 4);
+        fx.putImageData(img, 0, 0);
+        // a painted round: dusk sky over the sand, a glow behind the man, his shadow on the ground, a gilt ring
+        const c = document.createElement('canvas'); c.width = c.height = P;
+        const x = c.getContext('2d'), r = P / 2;
+        x.save(); x.beginPath(); x.arc(r, r, r - 3, 0, Math.PI * 2); x.clip();
+        const sky = x.createLinearGradient(0, 0, 0, P);
+        const ay = S.sides[0].style === 'ay';
+        sky.addColorStop(0, ay ? '#6f8fae' : '#6d7f99'); sky.addColorStop(0.55, ay ? '#e7c995' : '#d9c7a4'); sky.addColorStop(0.62, '#c9a46a'); sky.addColorStop(1, '#8a6a42');
+        x.fillStyle = sky; x.fillRect(0, 0, P, P);
+        const glow = x.createRadialGradient(r, P * 0.45, 4, r, P * 0.45, P * 0.55);
+        glow.addColorStop(0, 'rgba(255,236,190,.85)'); glow.addColorStop(1, 'rgba(255,236,190,0)');
+        x.fillStyle = glow; x.fillRect(0, 0, P, P);
+        x.fillStyle = 'rgba(40,26,12,.38)'; x.beginPath(); x.ellipse(r + 6, P * 0.9, P * (tr.model ? 0.4 : 0.22), P * 0.05, 0, 0, Math.PI * 2); x.fill();
+        x.shadowColor = 'rgba(0,0,0,.45)'; x.shadowBlur = 6; x.shadowOffsetY = 2;
+        x.drawImage(fig, 0, 0);
+        x.restore();
+        const vig = x.createRadialGradient(r, r, r * 0.55, r, r, r);
+        vig.addColorStop(0, 'rgba(0,0,0,0)'); vig.addColorStop(1, 'rgba(30,18,6,.35)');
+        x.fillStyle = vig; x.beginPath(); x.arc(r, r, r - 3, 0, Math.PI * 2); x.fill();
+        const ring = x.createLinearGradient(0, 0, P, P); ring.addColorStop(0, '#f6dc96'); ring.addColorStop(0.5, '#a57a34'); ring.addColorStop(1, '#f0d48a');
+        x.strokeStyle = ring; x.lineWidth = 5; x.beginPath(); x.arc(r, r, r - 3.5, 0, Math.PI * 2); x.stroke();
         return (portraitCache[key] = c.toDataURL('image/png'));
     } catch (e) { return (portraitCache[key] = ''); }
 }
@@ -478,6 +524,40 @@ function figFor(side, troop) {
 }
 function refit(side) { if (side === 0) for (const k in portraitCache) delete portraitCache[k]; for (const p of S.people) if (p.side === side && !p.dead && p.role === 'soldier' && TROOPS[p.troop]) { const f = figFor(side, p.troop); if (p.fig.name !== f) setFig(p, f); } }
 // a castle that is upgraded shows it: banners on the keep, a gilded finial, hangings; pennants on the walls and towers
+// Phones choke on draw calls: a building is dozens of small meshes, so its still parts are baked into one mesh
+// per material. Parts that move or are swapped (doors, flags, arms, the upgrade dress) are named in some
+// userData and stay as they are.
+function mergeStatic(root, skip) {
+    const keep = new Set();
+    const mark = (v) => { if (v && v.isObject3D) v.traverse(o => keep.add(o)); else if (Array.isArray(v)) v.forEach(mark); else if (v && typeof v === 'object' && !v.isMaterial && !v.isBufferGeometry && !v.isTexture) for (const k of Object.keys(v)) if (v[k] && (v[k].isObject3D || Array.isArray(v[k]))) mark(v[k]); };
+    root.traverse(o => { for (const k of Object.keys(o.userData)) mark(o.userData[k]); });
+    if (skip) skip.traverse(o => keep.add(o));
+    root.updateMatrixWorld(true);
+    const inv = new THREE.Matrix4().copy(root.matrixWorld).invert(), m = new THREE.Matrix4();
+    const groups = new Map();
+    root.traverse(o => {
+        if (o === root || keep.has(o) || !o.isMesh || o.isInstancedMesh || o.isSkinnedMesh || Array.isArray(o.material) || !o.visible) return;
+        for (let p = o.parent; p && p !== root; p = p.parent) if (keep.has(p)) return;
+        const geo = o.geometry; if (!geo || !geo.attributes.position || Object.keys(geo.morphAttributes).length) return;
+        const names = Object.keys(geo.attributes).sort().join(',');
+        const key = o.material.uuid + '|' + o.castShadow + o.receiveShadow + '|' + names + '|' + !!geo.index;
+        m.multiplyMatrices(inv, o.matrixWorld);
+        const c = geo.clone(); c.applyMatrix4(m);
+        if (!groups.has(key)) groups.set(key, { mat: o.material, cs: o.castShadow, rs: o.receiveShadow, list: [], src: [] });
+        groups.get(key).list.push(c); groups.get(key).src.push(o);
+    });
+    let made = 0;
+    for (const gr of groups.values()) {
+        if (gr.list.length < 2) { gr.list.forEach(c => c.dispose()); continue; }
+        const merged = mergeGeometries(gr.list, false);
+        gr.list.forEach(c => c.dispose());
+        if (!merged) continue;
+        const mesh = new THREE.Mesh(merged, gr.mat); mesh.castShadow = gr.cs; mesh.receiveShadow = gr.rs; mesh.userData.merged = true;
+        root.add(mesh); made++;
+        for (const o of gr.src) if (o.parent) o.parent.remove(o);
+    }
+    return made;
+}
 function dressBuilding(b) {
     if (!b.mesh || !b.alive) return;
     const town = !/keep|wall|gate|tower|farm|garden|moat|campfire|stockpile|sheepfold/.test(b.kind) && !b.def.line;
@@ -2215,6 +2295,7 @@ function refreshGhost() {
         }
         const g = placing.ghosts[0];
         g.traverse(o => { if (o.isMesh) o.material = prob ? badMat : ghostMat; });
+        if (placing.kind === 'gate') g.rotation.y = gateTurn(placing.i0, placing.j0, def.w, def.d);
         const [x, z] = centreOf(placing.i0, placing.j0, def.w, def.d);
         ghostAim.set(x, W.groundHeight(x, z) + 0.05, z);
         placing.spots = [[placing.i0, placing.j0]];
@@ -2762,7 +2843,8 @@ $('go').onclick = () => {
     if (castleMap !== W.MAP) {
         try { sessionStorage.setItem('castlego', JSON.stringify({ me: castleMe, foe: castleFoe })); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', castleMap); } catch (e) { /* storage off */ }
         const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode');
-        if (castleMap === 'green') u.searchParams.delete('map'); else u.searchParams.set('map', castleMap);
+        u.searchParams.set('map', castleMap);
+        showLoading();
         location.replace(u.href); return;
     }
     begin(null, castleMe, castleFoe);
@@ -3459,7 +3541,7 @@ function loadGame(data) {
         if (kind === 'keep') S.sides[side].keep = b;
         if (kind === 'campfire') S.sides[side].fire = b;
     }
-    for (const b of S.buildings) if (b.kind === 'wall') b.mesh.rotation.y = wallTurn(b.i0, b.j0);
+    for (const b of S.buildings) if (b.kind === 'wall') b.mesh.rotation.y = wallTurn(b.i0, b.j0); else if (b.kind === 'gate') b.mesh.rotation.y = gateTurn(b.i0, b.j0, b.def.w, b.def.d);
     for (const sd of S.sides) if (!sd.keep) {   // the keep had fallen: a stand-in so the AI and the camera still have a centre
         const [x, z] = [W.SEATS[sd.id].x, W.SEATS[sd.id].z]; sd.keep = { x, z, y: 0, alive: false, side: sd.id, kind: 'keep', def: DEF.keep };
     }
@@ -3483,6 +3565,17 @@ let autoT = 60;
 addEventListener('visibilitychange', () => { if (document.hidden) saveGame(); });
 addEventListener('pagehide', () => saveGame());
 // the pause card
+// the dark «preparing the land» card: shown over a heavy step so the screen never goes blank or white
+let arriving = false;
+try { arriving = !!(sessionStorage.getItem('castlego') || sessionStorage.getItem('loadsave')); } catch (e) { /* storage off */ }
+function showLoading() { const el = $('loading'); if (el) el.style.display = ''; }
+function hideLoading() { const el = $('loading'); if (el) el.style.display = 'none'; }
+function withLoading(fn) {
+    showLoading();
+    requestAnimationFrame(() => requestAnimationFrame(() => {   // let the card paint first
+        try { fn(); } finally { requestAnimationFrame(() => requestAnimationFrame(hideLoading)); }
+    }));
+}
 function pause(on) {
     if (!S.sides[0] || S.over) return;
     S.paused = on;
@@ -3505,12 +3598,13 @@ $('p-help').onclick = () => { $('pause').classList.remove('on'); openLesson(); l
             if (m !== W.MAP) {   // the save was made on another land: load the page on it, then the save
                 try { sessionStorage.setItem('loadsave', '1'); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', m); } catch (e) { /* storage off */ }
                 const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode');
-                if (m === 'green') u.searchParams.delete('map'); else u.searchParams.set('map', m);
-                location.replace(u.href); return;
+                u.searchParams.set('map', m);
+                showLoading(); location.replace(u.href); return;
             }
-            loadGame(sv);
+            $('start').classList.remove('on');
+            withLoading(() => loadGame(sv));
         };
-        try { if (sessionStorage.getItem('loadsave') && (sv.map || 'green') === W.MAP) { sessionStorage.removeItem('loadsave'); $('start').classList.remove('on'); setTimeout(() => loadGame(sv), 0); } } catch (e) { /* storage off */ }
+        try { if (sessionStorage.getItem('loadsave')) { sessionStorage.removeItem('loadsave'); if ((sv.map || 'green') === W.MAP) { arriving = true; $('start').classList.remove('on'); withLoading(() => loadGame(sv)); } } } catch (e) { /* storage off */ }
     }
 }
 
@@ -3556,15 +3650,46 @@ document.querySelectorAll('#camctl [data-cam]').forEach(b => {
 let last = performance.now(), barT = 0, ecoT = 0;
 const FIXED = 1 / 30;
 let acc = 0;
+// Smoothness: the sun's shadow is redrawn every other frame, and if the phone still cannot keep up the
+// picture steps down by itself (sharper shadows less often, then fewer pixels, then no shadows), never back up
+// in the same session, so it does not flicker between levels.
+renderer.shadowMap.autoUpdate = false;
+const PERF = { lv: 0, ema: 0, slowT: 0, n: 0, every: 2 };
+function perfTick(dtMs) {
+    PERF.n++;
+    if (renderer.shadowMap.enabled && PERF.n % PERF.every === 0) renderer.shadowMap.needsUpdate = true;
+    if (!S.sides[0] || S.paused || document.hidden || dtMs > 400) return;
+    const target = 1000 / fpsCap;
+    PERF.ema = PERF.ema ? PERF.ema * 0.95 + dtMs * 0.05 : dtMs;
+    PERF.slowT = PERF.ema > target * 1.3 ? PERF.slowT + dtMs / 1000 : Math.max(0, PERF.slowT - dtMs / 2000);
+    if (PERF.slowT < 4 || PERF.lv >= 3) return;
+    PERF.lv++; PERF.slowT = 0; PERF.ema = 0;
+    if (PERF.lv === 1) { PERF.every = 3; renderer.setPixelRatio(Math.min(renderer.getPixelRatio(), 1.15)); }
+    else if (PERF.lv === 2) { renderer.setPixelRatio(1); sun.shadow.mapSize.set(1024, 1024); if (sun.shadow.map) { sun.shadow.map.dispose(); sun.shadow.map = null; } PERF.every = 4; }
+    else { renderer.shadowMap.enabled = false; scene.traverse(o => { if (o.material) (Array.isArray(o.material) ? o.material : [o.material]).forEach(x => { x.needsUpdate = true; }); }); }
+    renderer.setSize(innerWidth, innerHeight);
+}
+// every building model is drawn once into the shader cache while the land is being prepared, so the first
+// house or wall he builds does not freeze the game for a moment while the phone compiles its shaders
+function warmShaders() {
+    const g = new THREE.Group();
+    for (const st of ['ay', 'cr']) for (const k of Object.keys(DEF)) { try { const m = makeBuilding(k, st); m.position.set(cam.tx, -50, cam.tz); g.add(m); } catch (e) { /* a kind with no model */ } }
+    scene.add(g);
+    const done = () => { scene.remove(g); };
+    try { if (renderer.compileAsync) renderer.compileAsync(scene, camera).then(done, done); else { renderer.compile(scene, camera); done(); } } catch (e) { done(); }
+}
 function frame(now) {
     if (now - last < 1000 / fpsCap - 2) { requestAnimationFrame(frame); return; }
+    perfTick(now - last);
     const real = Math.min(0.1, (now - last) / 1000);
     last = now;
     if (!S.paused && !S.over) {
         acc += real * S.speed;
         let steps = 0;
-        while (acc >= FIXED && steps < 8) { simulate(FIXED); acc -= FIXED; steps++; }
-        if (steps >= 8) acc = 0;
+        // a slow phone runs at most four steps a frame and lets the rest go, instead of falling further behind
+        const maxSteps = 4 + Math.ceil(S.speed * 1.2);
+        while (acc >= FIXED && steps < maxSteps) { simulate(FIXED); acc -= FIXED; steps++; }
+        if (steps >= maxSteps) acc = 0;
     }
     animate(real);
     placeCamera();
@@ -3807,7 +3932,8 @@ const ruins = [];
 addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); });
 camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
 placeCamera();
-$('loading').remove();
+if (!arriving) hideLoading();
+warmShaders();
 requestAnimationFrame(frame);
 window.__gameReady = true;
 // ---------------------------------------------------------------- the opening
@@ -3901,12 +4027,12 @@ if (introWanted()) {
         $('intro').classList.add('on');
     }
 }
-else { $('intro').remove(); $('start').classList.add('on'); }
+else { $('intro').remove(); if (!arriving) $('start').classList.add('on'); }
 if (QB) document.body.classList.add('qbmode');
 if (q.has('auto') && !QB) begin(q.get('auto') === 'cr' ? 'cr' : 'ay');
-if (!QB && !q.has('auto')) { try { const cg = JSON.parse(sessionStorage.getItem('castlego') || 'null'); if (cg) { sessionStorage.removeItem('castlego'); castleMe = cg.me; castleFoe = cg.foe; castleMap = W.MAP; setTimeout(() => { $('start').classList.remove('on'); begin(null, cg.me, cg.foe); }, 0); } } catch (e) { /* a broken note */ } }
+if (!QB && !q.has('auto')) { try { const cg = JSON.parse(sessionStorage.getItem('castlego') || 'null'); if (cg) { sessionStorage.removeItem('castlego'); castleMe = cg.me; castleFoe = cg.foe; castleMap = W.MAP; $('start').classList.remove('on'); withLoading(() => begin(null, cg.me, cg.foe)); } } catch (e) { /* a broken note */ } }
 if (QB) { try { const go = JSON.parse(sessionStorage.getItem('qbgo') || 'null'); if (!go) { $('start').classList.remove('on'); openArmyPick(); } if (go) { qbMe = go.me; qbFoes = go.foes; qbAlly = go.ally || 'ffa'; $('start').classList.remove('on'); beginQuick(); } } catch (e) { /* a broken note: the start card stays */ } }
 else { let r = null; try { r = sessionStorage.getItem('resume'); sessionStorage.removeItem('resume'); } catch (e) { /* storage may be off */ } if (r) { const sv = savedGame(); if (sv) loadGame(sv); } }
 
 // a test hook: lets a script look at the state and step the clock
-window.__game = { upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };
+window.__game = { renderer, scene, troopPortrait, TROOPS, upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };

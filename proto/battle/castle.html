@@ -6,7 +6,7 @@
 <title>صلاح الدين: ابنِ قلعتك</title>
 <style>
   :root { --ink: #2a2115; --paper: #f3ead6; --panel: rgba(38, 30, 19, .9); --gold: #d8b46a; --line: #8d7650; }
-  html, body { margin: 0; height: 100%; overflow: hidden; background: #cfc6ad; color: var(--paper);
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #14100a; color: var(--paper);
     font-family: "Noto Kufi Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif; -webkit-user-select: none; user-select: none; }
   canvas { display: block; touch-action: none; }
   button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
@@ -17,8 +17,9 @@
   .studio-wordmark { margin-top: 14px; color: #f8e8cd; font-size: clamp(26px, 7vw, 54px); font-weight: 740; line-height: 1.1; letter-spacing: -.04em; font-family: system-ui, sans-serif; white-space: nowrap; }
   .studio-wordmark span { color: #efbc7c; }
   .studio-rule { display: block; width: 52px; height: 1px; margin: 20px auto 0; background: #b47e50; opacity: .8; }
-  .studio-load { width: min(240px, 56vw); height: 4px; margin: 22px auto 0; border-radius: 3px; background: rgba(248,232,205,.14); overflow: hidden; }
-  .studio-load i { display: block; height: 100%; width: 0; border-radius: 3px; background: linear-gradient(90deg, #bb783c, #ffe1a9); animation: studioLoad 2.9s cubic-bezier(.3,.1,.3,1) forwards; }
+  .studio-load { position: absolute; left: 10%; right: 10%; bottom: 10vh; height: 8px; margin: 0; border-radius: 3px; background: rgba(248,232,205,.14); overflow: hidden; }
+  .studio-load i { display: block; height: 100%; width: 0; border-radius: 3px; background: linear-gradient(90deg, #bb783c, #ffe1a9); animation: none; transition: width .12s linear; }
+  .studio-pct { position: absolute; left: 0; right: 0; bottom: calc(10vh + 16px); color: #e8c98a; font: 600 14px system-ui, sans-serif; letter-spacing: .05em; }
   @keyframes studioLoad { 0% { width: 0; } 60% { width: 72%; } 100% { width: 100%; } }
   #jserr { position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 99; display: none; padding: 8px 12px; border-radius: 10px; background: rgba(90,16,10,.92); color: #fff; font: 12px/1.4 system-ui, sans-serif; white-space: pre-wrap; max-height: 40vh; overflow: auto; direction: ltr; text-align: left; }
   @media (prefers-reduced-motion: reduce) { #studio-splash { transition: none; } }
@@ -311,7 +312,7 @@
     </svg>
     <div class="studio-wordmark">boxgames<span>.online</span></div>
     <i class="studio-rule"></i>
-    <div class="studio-load" aria-hidden="true"><i></i></div>
+    <div class="studio-load" aria-hidden="true"><i></i></div><div class="studio-pct" aria-hidden="true">0%</div>
   </div>
 </div>
 <script>
@@ -328,12 +329,18 @@
   window.__boxgamesSplash = 'pending';
   splash.hidden = false;
   // the bar fills over three seconds; the brand leaves once those have passed and the game has loaded
-  const bar = splash.querySelector('.studio-load i'), t0 = performance.now();
-  if (bar) bar.style.animation = 'none';
+  // the bar runs the whole width, from start to end: it waits short of the end until the game has loaded,
+  // then fills to 100% and holds a moment before the opening film
+  const bar = splash.querySelector('.studio-load i'), pct = splash.querySelector('.studio-pct'), t0 = performance.now();
+  let shown = 0, fullAt = 0;
   const step = () => {
-    const t = (performance.now() - t0) / 3000, ready = !!window.__gameReady;
-    if (bar) bar.style.width = (ready ? Math.min(1, t) : Math.min(0.92, t * 0.95)) * 100 + '%';
-    if ((t >= 1 && ready) || t >= 5) {
+    const now = performance.now(), t = (now - t0) / 3000, ready = !!window.__gameReady || t >= 5;
+    const goal = ready ? 1 : Math.min(0.9, t * 0.9);
+    shown = Math.min(goal, shown + (ready ? 0.04 : 0.02));
+    if (bar) bar.style.width = (shown * 100).toFixed(1) + '%';
+    if (pct) pct.textContent = Math.round(shown * 100) + '%';
+    if (shown >= 1 && !fullAt) fullAt = now;
+    if (fullAt && now - fullAt > 300 && t >= 1) {
       const done = () => { splash.remove(); window.__boxgamesSplash = 'done'; document.dispatchEvent(new Event('boxgames-splash-done')); };
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) { done(); return; }
       splash.classList.add('leaving');
@@ -401,6 +408,6 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b39"></script>
+<script type="module" src="./realm/game.js?v=b40"></script>
 </body>
 </html>

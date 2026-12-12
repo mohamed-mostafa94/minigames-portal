@@ -42,7 +42,10 @@ const MAPS = {
 const _mq = new URLSearchParams(location.search).get('map');
 let _mover = null;
 try { const so = sessionStorage.getItem('mapgo'); if (so && MAPS[so]) { _mover = so; sessionStorage.removeItem('mapgo'); } } catch (e) { /* storage off */ }
-export const MAP = MAPS[_mq] ? _mq : (_mover || 'green');
+// with no land named, a castle game opens on the land of its saved game, so «continue» needs no second load
+let _msave = null;
+try { const qs = new URLSearchParams(location.search); if (!qs.has('mode') && !qs.has('auto') && location.hash !== '#battle') { const sv = JSON.parse(localStorage.getItem('saladin-save-1') || 'null'); if (sv && MAPS[sv.map]) _msave = sv.map; } } catch (e) { /* storage off or a broken save */ }
+export const MAP = MAPS[_mq] ? _mq : (_mover || _msave || 'green');
 export const CFG = MAPS[MAP];
 // a castle game on a named field adds its own ponds and iron hills to the field's
 export const PONDS = CFG.castle ? [...CFG.ponds, ...CFG.castle.ponds] : CFG.ponds;
@@ -388,6 +391,7 @@ export function buildTerrain() {
     const pos = geo.attributes.position;
     for (let i = 0; i < pos.count; i++) pos.setY(i, groundHeight(pos.getX(i), pos.getZ(i)));
     geo.computeVertexNormals();
+    terrainNormals(geo, 0, 0, TSEG, TSEG);   // the same rule the patches use later, so no seams show
     const map = groundTexture();
     const detail = detailTexture();
     const mat = new THREE.MeshStandardMaterial({ map, roughness: 0.96, metalness: 0 });
@@ -406,14 +410,32 @@ export function buildTerrain() {
     return mesh;
 }
 // the terrain mesh follows the height table after a building levels it
-export function refreshTerrain(mesh, x0, z0, x1, z1) {
-    const pos = mesh.geometry.attributes.position;
-    for (let i = 0; i < pos.count; i++) {
-        const x = pos.getX(i), z = pos.getZ(i);
-        if (x >= x0 - 2 && x <= x1 + 2 && z >= z0 - 2 && z <= z1 + 2) pos.setY(i, groundHeight(x, z));
+// only the patch of ground that changed is redrawn: its heights, its normals, and only those rows are sent to
+// the GPU (the whole 90 000-point terrain for every wall piece froze the game while a wall went up)
+const TSEG = 300;
+function terrainNormals(geo, ix0, iz0, ix1, iz1) {
+    const pos = geo.attributes.position, nor = geo.attributes.normal, step = (HALF * 2) / TSEG, R = TSEG + 1;
+    const hy = (ix, iz) => pos.array[(Math.min(TSEG, Math.max(0, iz)) * R + Math.min(TSEG, Math.max(0, ix))) * 3 + 1];
+    for (let iz = iz0; iz <= iz1; iz++) for (let ix = ix0; ix <= ix1; ix++) {
+        const dx = hy(ix - 1, iz) - hy(ix + 1, iz), dz = hy(ix, iz - 1) - hy(ix, iz + 1), ny = 2 * step;
+        const l = Math.hypot(dx, ny, dz), k = (iz * R + ix) * 3;
+        nor.array[k] = dx / l; nor.array[k + 1] = ny / l; nor.array[k + 2] = dz / l;
     }
-    pos.needsUpdate = true;
-    mesh.geometry.computeVertexNormals();
+}
+export function refreshTerrain(mesh, x0, z0, x1, z1) {
+    const geo = mesh.geometry, pos = geo.attributes.position, nor = geo.attributes.normal, step = (HALF * 2) / TSEG, R = TSEG + 1;
+    const cl = v => Math.min(TSEG, Math.max(0, v));
+    const ix0 = cl(Math.floor((x0 - 2 + HALF) / step)), ix1 = cl(Math.ceil((x1 + 2 + HALF) / step));
+    const iz0 = cl(Math.floor((z0 - 2 + HALF) / step)), iz1 = cl(Math.ceil((z1 + 2 + HALF) / step));
+    for (let iz = iz0; iz <= iz1; iz++) for (let ix = ix0; ix <= ix1; ix++) {
+        const i = iz * R + ix;
+        pos.array[i * 3 + 1] = groundHeight(pos.array[i * 3], pos.array[i * 3 + 2]);
+    }
+    const nz0 = cl(iz0 - 1), nz1 = cl(iz1 + 1), nx0 = cl(ix0 - 1), nx1 = cl(ix1 + 1);
+    terrainNormals(geo, nx0, nz0, nx1, nz1);
+    const start = nz0 * R * 3, count = (nz1 - nz0 + 1) * R * 3;
+    if (pos.addUpdateRange) { pos.addUpdateRange(start, count); nor.addUpdateRange(start, count); }
+    pos.needsUpdate = true; nor.needsUpdate = true;
 }
 
 // ---------------------------------------------------------------- water
@@ -597,25 +619,32 @@ export function buildForest(list) {
     const pineM = new THREE.MeshStandardMaterial({ color: '#3d5232', roughness: 0.95, flatShading: true, vertexColors: true });
     const oakM = new THREE.MeshStandardMaterial({ color: '#56693a', roughness: 0.95, flatShading: true, vertexColors: true });
     const frondM = new THREE.MeshStandardMaterial({ color: '#5d7238', roughness: 0.9, side: THREE.DoubleSide, vertexColors: true });
-    const cnt = [0, 0, 0];
-    for (const t of list) cnt[t.kind]++;
-    const mk = (geo, mat, n) => { const m = new THREE.InstancedMesh(geo, mat, Math.max(1, n)); m.castShadow = true; m.receiveShadow = true; m.count = n; return m; };
+    // the forest is cut into square patches, each its own set of instanced meshes, so the camera (and the
+    // sun's shadow camera) draw only the patches in view instead of every tree on the map
+    const NCH = 6, chW = (HALF * 2) / NCH;
+    const chOf = (t) => Math.min(NCH - 1, Math.max(0, Math.floor((t.x + HALF) / chW))) + NCH * Math.min(NCH - 1, Math.max(0, Math.floor((t.z + HALF) / chW)));
+    const per = [];
+    for (let c = 0; c < NCH * NCH; c++) per.push([0, 0, 0, 0]);
+    for (const t of list) { t.ch = chOf(t); per[t.ch][t.kind]++; per[t.ch][3]++; }
+    const mk = (geo, mat, n) => { const m = new THREE.InstancedMesh(geo, mat, Math.max(1, n)); m.castShadow = true; m.receiveShadow = true; m.count = n; m.visible = n > 0; return m; };
     const group = new THREE.Group();
-    const trunks = mk(P.trunk, bark, cnt[0] + cnt[1]);
-    const pines = mk(P.pine, pineM, cnt[0]);
-    const oaks = mk(P.oak, oakM, cnt[1]);
-    const palmT = mk(P.palmTrunk, palmBark, cnt[2]);
-    const palms = mk(P.palm, frondM, cnt[2]);
-    const stumps = mk(P.stump, bark, list.length); stumps.count = 0;
-    group.add(trunks, pines, oaks, palmT, palms, stumps);
+    const chunks = per.map(([a, b, c, all]) => {
+        if (!all) return null;
+        const k = { trunks: mk(P.trunk, bark, a + b), pines: mk(P.pine, pineM, a), oaks: mk(P.oak, oakM, b), palmT: mk(P.palmTrunk, palmBark, c), palms: mk(P.palm, frondM, c), stumps: mk(P.stump, bark, all), nPine: a, dirty: false };
+        k.stumps.count = 0; k.stumps.visible = false;
+        k.all = [k.trunks, k.pines, k.oaks, k.palmT, k.palms];
+        group.add(k.trunks, k.pines, k.oaks, k.palmT, k.palms, k.stumps);
+        return k;
+    });
     const tint = new THREE.Color();
-    const slot = [0, 0, 0];
+    const slots = per.map(() => [0, 0, 0]);
     for (const t of list) {
-        t.slot = slot[t.kind]++;
-        t.trunkSlot = t.kind < 2 ? (t.kind === 0 ? t.slot : cnt[0] + t.slot) : t.slot;
+        t.slot = slots[t.ch][t.kind]++;
+        t.trunkSlot = t.kind < 2 ? (t.kind === 0 ? t.slot : chunks[t.ch].nPine + t.slot) : t.slot;
     }
     const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), s = new THREE.Vector3(), p = new THREE.Vector3();
     const place = (t) => {
+        const k = chunks[t.ch];
         const y = groundHeight(t.x, t.z) - 0.1;
         const fall = t.fallT < 0 ? 0 : Math.min(1, t.fallT / 1.4);
         const growing = t.grow !== undefined && t.grow < 1;
@@ -625,37 +654,49 @@ export function buildForest(list) {
         p.set(t.x, y, t.z);
         m4.compose(p, q, s);
         if (t.kind < 2) {
-            trunks.setMatrixAt(t.trunkSlot, m4);
-            (t.kind === 0 ? pines : oaks).setMatrixAt(t.slot, m4);
+            k.trunks.setMatrixAt(t.trunkSlot, m4);
+            (t.kind === 0 ? k.pines : k.oaks).setMatrixAt(t.slot, m4);
         } else {
-            palmT.setMatrixAt(t.slot, m4); palms.setMatrixAt(t.slot, m4);
+            k.palmT.setMatrixAt(t.slot, m4); k.palms.setMatrixAt(t.slot, m4);
         }
+        k.dirty = true;
     };
     for (const t of list) {
         place(t);
+        const k = chunks[t.ch];
         tint.setHSL(0.24 + (rng() - 0.5) * 0.05, 0.3 + rng() * 0.15, 0.45 + rng() * 0.15);
-        if (t.kind === 0) pines.setColorAt(t.slot, tint);
-        if (t.kind === 1) oaks.setColorAt(t.slot, tint);
-        if (t.kind === 2) palms.setColorAt(t.slot, tint);
+        if (t.kind === 0) k.pines.setColorAt(t.slot, tint);
+        if (t.kind === 1) k.oaks.setColorAt(t.slot, tint);
+        if (t.kind === 2) k.palms.setColorAt(t.slot, tint);
     }
-    for (const m of [pines, oaks, palms]) if (m.instanceColor) m.instanceColor.needsUpdate = true;
+    const flush = () => {
+        for (const k of chunks) if (k && k.dirty) {
+            k.dirty = false;
+            for (const m of k.all) { m.instanceMatrix.needsUpdate = true; m.boundingSphere = null; }
+        }
+    };
+    for (const k of chunks) if (k) for (const m of [k.pines, k.oaks, k.palms]) if (m.instanceColor) m.instanceColor.needsUpdate = true;
+    flush();
+    // a fallen tree's patch keeps a sphere big enough for a falling trunk
     const touched = new Set(), growing = new Set();
+    const foliage = [];
+    for (const k of chunks) if (k) foliage.push(k.pines, k.oaks, k.palms);
     group.userData = {
         fell(t) { t.fallT = 0; t.grow = undefined; touched.add(t); },
         // a felled tree comes back: a sapling that grows to full size over some minutes
-        clear(t) { t.alive = false; t.fallT = 99; t.grow = undefined; place(t); for (const m of [trunks, pines, oaks, palmT, palms]) m.instanceMatrix.needsUpdate = true; },
+        clear(t) { t.alive = false; t.fallT = 99; t.grow = undefined; place(t); flush(); },
         regrow(t) { t.fallT = -1; t.grow = 0.04; growing.add(t); },
         growing,
-        foliage: [pines, oaks, palms],
+        foliage,
         tick(dt) {
             for (const t of touched) {
                 t.fallT += dt;
                 place(t);
                 if (t.fallT > 1.5) {
                     touched.delete(t);
+                    const k = chunks[t.ch];
                     m4.compose(p.set(t.x, groundHeight(t.x, t.z) - 0.05, t.z), q.identity(), s.setScalar(t.s));
-                    stumps.setMatrixAt(stumps.count++, m4);
-                    stumps.instanceMatrix.needsUpdate = true;
+                    if (k.stumps.count < k.stumps.instanceMatrix.count) { k.stumps.setMatrixAt(k.stumps.count++, m4); k.stumps.visible = true; k.stumps.instanceMatrix.needsUpdate = true; k.stumps.boundingSphere = null; }
                 }
             }
             for (const t of growing) {
@@ -663,7 +704,7 @@ export function buildForest(list) {
                 place(t);
                 if (t.grow >= 1) { growing.delete(t); t.grow = undefined; }
             }
-            if (touched.size || growing.size) for (const m of [trunks, pines, oaks, palmT, palms]) m.instanceMatrix.needsUpdate = true;
+            if (touched.size || growing.size) flush();
         }
     };
     return group;
