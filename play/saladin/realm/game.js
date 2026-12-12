@@ -305,7 +305,10 @@ function placeProblem(side, kind, i0, j0) {
     for (const [i, j] of cells) {
         const k = W.idx(i, j), f = W.flags[k];
         if (f & (W.F_WATER | W.F_FORD | W.F_EDGE)) return L('pWater');
-        if (W.occ[k] >= 0) return L('pBuilding');
+        if (W.occ[k] >= 0) {
+            const ob = byId.get(W.occ[k]);
+            if (!(kind === 'gate' && ob && ob.side === side && ob.kind === 'wall' && ob.alive)) return L('pBuilding');
+        }
         if ((f & W.F_TREE) && W.trees[W.treeAt[k]] && W.trees[W.treeAt[k]].alive) return L('pTrees');
         if (f & W.F_CLAY) clay++;
         if (f & W.F_IRON) iron++;
@@ -350,8 +353,8 @@ function addBuilding(side, kind, i0, j0, instant = false) {
     if (kind !== 'mine') { W.levelGround(x0, z0, x1, z1, y); W.refreshTerrain(terrain, x0, z0, x1, z1); }
     const mesh = makeBuilding(kind, S.sides[side].style);
     mesh.position.set(x, y, z);
-    if (kind === 'wall') {
-        // a wall block turns to run along its neighbours
+    if (kind === 'wall' || kind === 'gate') {
+        // walls and gates turn to run along their neighbours
         mesh.rotation.y = wallTurn(i0, j0, side);
     }
     if (kind === 'dock') {
@@ -359,6 +362,12 @@ function addBuilding(side, kind, i0, j0, instant = false) {
         let best = null, bd = 1e9;
         for (let a = 0; a < 24; a++) for (const r of [4, 6, 8, 10]) { const px = x + Math.cos(a / 24 * 6.283) * r, pz = z + Math.sin(a / 24 * 6.283) * r; if (W.groundHeight(px, pz) < W.WATER_Y - 0.5 && r < bd) { bd = r; best = [px, pz]; } }
         if (best) mesh.rotation.y = Math.atan2(best[0] - x, best[1] - z) + Math.PI;
+    }
+    if (kind === 'gate') {
+        // a gate planned over wall pieces takes their place
+        const replaced = new Set();
+        for (const [i, j] of cells) { const o = W.occ[W.idx(i, j)]; if (o >= 0) { const ob = byId.get(o); if (ob && ob.side === side && ob.kind === 'wall' && ob.alive) replaced.add(ob); } }
+        for (const ob of replaced) removeBuilding(ob);
     }
     scene.add(mesh);
     const hp0 = Math.round(def.hp * buildingMul(side, kind));
@@ -2153,7 +2162,7 @@ function startPlace(kind) {
 function cancelPlace() {
     if (!placing) return;
     if (placing.moving && !placing.moved) for (const [i, j] of placing.moving.cells) W.occ[W.idx(i, j)] = placing.moving.id;
-    for (const g of placing.ghosts) scene.remove(g);
+    for (const g of placing.ghosts) killGhost(g);
     placing = null;
     arrow.visible = false; foot.visible = false;
     clearSuggest();
@@ -2172,6 +2181,9 @@ const foot = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), footMat);
 foot.rotation.x = -Math.PI / 2; foot.visible = false; foot.renderOrder = 3; scene.add(foot);
 const ghostAim = new THREE.Vector3();
 let ghostTop = 4;
+// ghosts are throwaway: free their GPU buffers when they leave the scene, or a long wall drag
+// exhausts the context (white screen). Ghost geometries are made fresh per ghost; materials are shared.
+function killGhost(g) { scene.remove(g); g.traverse(o => { if (o.isMesh && o.geometry) o.geometry.dispose(); }); }
 function refreshGhost() {
     if (!placing) return;
     const def = DEF[placing.kind];
@@ -2197,7 +2209,7 @@ function refreshGhost() {
         $('place-why').textContent = !afford ? L('pNoRes') : (prob || '');
         return;
     }
-    for (const g of placing.ghosts) scene.remove(g);
+    for (const g of placing.ghosts) killGhost(g);
     placing.ghosts = [];
     let spots = [];
     if (def.line) {
@@ -2589,9 +2601,11 @@ function showInfo(b, quiet = false) {
     el.querySelectorAll('[data-pay]').forEach(x => { if (!x.dataset.buy) x.onclick = () => { marketPay = x.dataset.pay; showInfo(b, true); }; });
     el.querySelectorAll('[data-tax]').forEach(x => x.onclick = () => { sd.tax = +x.dataset.tax; showInfo(b); });
     el.querySelectorAll('[data-train]').forEach(x => x.onclick = () => { const why = train(0, x.dataset.train); if (why) toast(why, true); showInfo(b); });
-    const mv = el.querySelector('[data-move]'); if (mv) mv.onclick = () => startMove(b);
-    const del = el.querySelector('[data-del]'); if (del) del.onclick = () => { removeBuilding(b); hidePanels(); };
-    el.querySelector('[data-close]').onclick = hidePanels;
+    // touch: act on pointerdown - the synthetic click comes ~300ms late and the panel may have re-rendered by then
+    const press = (elm, fn) => { if (!elm) return; elm.onpointerdown = (e) => { e.preventDefault(); fn(); }; };
+    press(el.querySelector('[data-move]'), () => startMove(b));
+    press(el.querySelector('[data-del]'), () => { removeBuilding(b); hidePanels(); });
+    press(el.querySelector('[data-close]'), hidePanels);
     if (!quiet) cancelPlace();
 }
 // ---------------------------------------------------------------- the people's mood: why, and how to mend it
