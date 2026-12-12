@@ -164,13 +164,17 @@
     // One or two votes is not a rating, it is one or two people. Below MIN_VOTES the block
     // shows the five stars and nothing else, the same as a game nobody has rated.
     var shown = n >= MIN_VOTES;
+    // The visitor's own vote lights the stars up to the star they gave, even on a game with
+    // too few votes for an average. MIN_VOTES still governs the average and the count, so the
+    // general rule does not move: below it nobody is shown a number.
+    var myStar = +mine.star || 0;
     // An unrated game says so instead of five dead stars and nothing else.
-    if (!shown) { msg.textContent = t.first; } else if (msg.textContent === t.first) { msg.textContent = ''; }
+    if (!shown) { msg.textContent = myStar ? '' : t.first; } else if (msg.textContent === t.first) { msg.textContent = ''; }
     avgEl.textContent = shown ? avg.toFixed(1) : '';
     cntEl.textContent = shown ? t.unit(n) : '';
     stars.forEach(function (s) {
       var v = +s.getAttribute('data-v');
-      s.classList.toggle('on', shown && avg >= v - 0.5);
+      s.classList.toggle('on', (shown && avg >= v - 0.5) || myStar >= v);
       s.classList.toggle('mine', +mine.star === v);
       s.setAttribute('aria-pressed', +mine.star === v ? 'true' : 'false');
     });
