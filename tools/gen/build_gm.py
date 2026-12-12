@@ -2336,7 +2336,7 @@ SPECS = {
         alt="stronghold saladin online",
         category=("Strategy", "استراتيجية", "Stratégie"),
         crumb_href="../../category/strategy/",
-        embed="https://boxgames.online/play/saladin/castle.html",
+        embed="https://boxgames.online/play/saladin/castle",
         w=1280, h=720,
         poster=(1280, 720),
         fig=("Stronghold Saladin Online: two low-poly armies locked together on a grassy plain, soldiers with green rings and soldiers with red rings standing inside each other's reach, spearmen holding pikes straight up, horsemen carrying red and white banners, a dead horse on the ground, archers in the foreground with their bows drawn, and the battle HUD across the top showing gold, both armies' soldier counts and a five-minute timer",
