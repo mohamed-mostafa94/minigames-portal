@@ -2,8 +2,8 @@
 // walk every load from the work to the store, walls of fired brick, and a computer lord across
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import * as W from './world.js?v=b38';
-import { createCrowd, createHerds } from './crowd.js?v=b38';
+import * as W from './world.js?v=b39';
+import { createCrowd, createHerds } from './crowd.js?v=b39';
 import { makeBuilding, materials, setStock } from './models.js?v=b12';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
@@ -2760,7 +2760,7 @@ $('go').onclick = () => {
     audio();
     if (QB) { openArmyPick(); return; }
     if (castleMap !== W.MAP) {
-        try { sessionStorage.setItem('castlego', JSON.stringify({ me: castleMe, foe: castleFoe })); sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ }
+        try { sessionStorage.setItem('castlego', JSON.stringify({ me: castleMe, foe: castleFoe })); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', castleMap); } catch (e) { /* storage off */ }
         const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode');
         if (castleMap === 'green') u.searchParams.delete('map'); else u.searchParams.set('map', castleMap);
         location.replace(u.href); return;
@@ -3503,7 +3503,7 @@ $('p-help').onclick = () => { $('pause').classList.remove('on'); openLesson(); l
             audio();
             const m = sv.map || 'green';
             if (m !== W.MAP) {   // the save was made on another land: load the page on it, then the save
-                try { sessionStorage.setItem('loadsave', '1'); sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ }
+                try { sessionStorage.setItem('loadsave', '1'); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', m); } catch (e) { /* storage off */ }
                 const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode');
                 if (m === 'green') u.searchParams.delete('map'); else u.searchParams.set('map', m);
                 location.replace(u.href); return;
