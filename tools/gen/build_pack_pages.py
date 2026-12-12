@@ -101,6 +101,21 @@ def build(row, lang):
                    lambda m: m.group(1) + lab_crumb + m.group(3), s, count=1)
     s = re.sub(r'(More in|المزيد في|Plus de)\s*[A-Za-z\u0600-\u06FF]+',
                lambda m: m.group(1) + " " + lab_crumb, s)
+    # the related cards were the SHELL's neighbours: a Racing page listed 8 Shooting games.
+    # Keep only the cards whose own label is this game's category.
+    m_nx = re.search(r'<div class="b2-nx">(.*?)</div>', s, re.S)
+    if m_nx:
+        cards = re.findall(r'<a href="[^"]*">.*?</a>', m_nx.group(1), re.S)
+        keep = [c for c in cards if re.search(r'<i>\s*%s\s*</i>' % re.escape(lab_crumb), c)]
+        if keep:
+            s = s[:m_nx.start(1)] + "".join(keep) + s[m_nx.end(1):]
+        else:
+            # no neighbour from this category exists on the shell: drop the whole rail rather
+            # than print "More in Racing" over a list of Shooting games
+            s = re.sub(r'<div class="b2-nxhead">.*?</div>\s*<div class="b2-nx">.*?</div>\s*</div>',
+                       "", s, count=1, flags=re.S)
+            s = re.sub(r'<div class="b2-nxhead">.*?</div>\s*<div class="b2-nx">.*?</div>',
+                       "", s, count=1, flags=re.S)
     # the poster logo still pointed at the SHELL's icon version (<slug>-240.v15.webp), which no
     # new game has: the page shipped a 404 and the poster showed no logo at all. Point it at the
     # newest icon that actually exists for this slug, and make og:image an absolute URL of the
