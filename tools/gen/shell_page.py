@@ -212,6 +212,9 @@ def build(slug, lang, dest_root, row=None, source=None):
     s = s.replace('1941%20Frozen%20Front', quote(name, safe=''))
 
     # ---------- assertions ----------
+    if s.count('<main') != 1 or s.count('</main>') != 1:
+        raise SystemExit('%s/%s: %d <main> / %d </main>, expected 1 each'
+                         % (slug, lang, s.count('<main'), s.count('</main>')))
     if s.count('class="article"') != 1 or s.count('class="faq"') != 1:
         raise SystemExit('%s/%s: %d article / %d faq blocks, expected 1 each'
                          % (slug, lang, s.count('class="article"'), s.count('class="faq"')))
