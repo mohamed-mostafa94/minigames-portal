@@ -127,7 +127,12 @@ def build(slug, lang, dest_root):
              % (depth, 'https%3A%2F%2Fhtml5.gamemonetize.co%2Fhmvvcwx1bhsfwbngx7efwbo4i17vr3r7%2F', lang))
     s = re.sub(r'(<iframe id="gameFrame" data-src=")[^"]*(")', lambda m: m.group(1) + embed + m.group(2), s, count=1)
     s = re.sub(r'(<iframe[^>]*title=")[^"]*(")', lambda m: m.group(1) + html.escape(name) + m.group(2), s, count=1)
-    s = re.sub(r'(<img class="poster-bg" src=")[^"]*(")', lambda m: m.group(1) + b['og_image'].replace(BASE, depth) + m.group(2), s, count=1)
+    from PIL import Image as _Im
+    _shot = ROOT / b['og_image'].replace(BASE, '')
+    _w, _h = _Im.open(_shot).size if _shot.exists() else (1600, 1200)
+    s = re.sub(r'<img class="poster-bg"(?![^>]*poster-bg-blur)[^>]*>',
+               lambda m: '<img class="poster-bg" src="%s" width="%d" height="%d" alt="" aria-hidden="true" decoding="async">'
+               % (b['og_image'].replace(BASE, depth), _w, _h), s, count=1)
     s = re.sub(r'(<img[^>]*class="poster-logo"[^>]*src=")[^"]*(")', lambda m: m.group(1) + b['icon']['240'].lstrip('/').replace('assets', depth + 'assets', 1) + m.group(2), s, count=1)
 
     # ---- the article and the FAQ
@@ -148,13 +153,14 @@ def build(slug, lang, dest_root):
     for m, v in zip(reversed(tds), reversed(cells)):
         s = s[:m.start(2)] + v + s[m.end(2):]
 
+
     # ---- the fact strip (category, players, platform, controls)
     strip = ('<div class="b2-fx" style="grid-template-columns:repeat(4,minmax(0,1fr))">'
              '<div><b>%s</b><span>%s</span></div>'
              '<div><b>%s</b><span>1</span></div>'
              '<div><b>%s</b><span>%s</span></div>'
              '<div><b>%s</b><span>%s</span></div></div>'
-             % (LBL[lang]['category'], cat, LBL[lang]['players'], LBL[lang]['platform'], PLAT[lang],
+             % (LBL[lang]['category'], cat, LBL[lang]['players'], LBL[lang]['platform'], plat_cell,
                 LBL[lang]['controls'], CTRL[lang][0]))
     s = re.sub(r'(?s)<div class="b2-fx"[^>]*>.*?</div></div>', lambda m: strip, s, count=1)
 
