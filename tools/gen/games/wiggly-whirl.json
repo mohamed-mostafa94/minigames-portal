@@ -5,6 +5,26 @@
  "developer": "BestCrazyGames",
  "category": "Puzzle",
  "platform": "Computer",
+ "indexable": false,
+ "lede": {
+  "en": "A block-sliding snake puzzle from BestCrazyGames.",
+  "ar": "لغز تحريك البلوكات والثعابين من BestCrazyGames.",
+  "fr": "Un puzzle de blocs et de serpents par BestCrazyGames."
+ },
+ "controls": {
+  "en": [
+   "Mouse",
+   "Drag tiles out of the snakes’ paths."
+  ],
+  "ar": [
+   "ماوس",
+   "اسحب البلوكات بعيدًا عن مسار الثعابين."
+  ],
+  "fr": [
+   "Souris",
+   "Déplacez les blocs pour libérer le passage des serpents."
+  ]
+ },
  "embed": "https://html5.gamemonetize.co/hspzzz6vd9u4bjigt0whgjtyn4uinm8s/",
  "og_image": "https://boxgames.online/assets/shots/wiggly-whirl-1-v1.webp",
  "icon": {

@@ -3,6 +3,25 @@
  "name": "Mudslide Mayhem",
  "publisher": "MGS Studio",
  "category": "Racing",
+ "lede": {
+  "en": "Mudslide Mayhem is a downhill physics racer from MGS Studio: a stripped buggy, a muddy mountain road, and a car that sheds parts on the way down. Thirty-six levels across three worlds, free in the browser.",
+  "ar": "Mudslide Mayhem لعبة سباق فيزياء على منحدرات موحلة من MGS Studio: عربة مكشوفة، طريق جبلي من طين، وسيارة تتفكك وهي نازلة. ستة وثلاثون مستوى في ثلاثة عوالم، مجانًا في المتصفح.",
+  "fr": "Mudslide Mayhem est un jeu de course en descente à physique de MGS Studio : un buggy démonté, une piste boueuse et une voiture qui perd ses pièces en roulant. Trente-six niveaux, trois mondes, gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Mouse or finger",
+   "Steer the buggy; near misses and big air fill the nitro"
+  ],
+  "ar": [
+   "ماوس أو إصبع",
+   "وجّه العربة؛ الاقتراب والقفزات الكبيرة هما ما يملأ النيترو"
+  ],
+  "fr": [
+   "Souris ou doigt",
+   "Pilotez le buggy ; les passages au plus près et les gros sauts remplissent la nitro"
+  ]
+ },
  "embed": "https://html5.gamemonetize.co/hmvvcwx1bhsfwbngx7efwbo4i17vr3r7/",
  "og_image": "https://boxgames.online/assets/shots/mudslide-mayhem-1-v1.webp",
  "icon": {

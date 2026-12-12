@@ -9,7 +9,7 @@ page supplies the shell only (header, stage, share, footer), and the build
 refuses to write a page that fails the publish checks.
 """
 import json, re, sys, pathlib, html
-from urllib.parse import quote
+from urllib.parse import quote, urlencode, urlsplit, parse_qs
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DONOR = {'en': ROOT / 'game' / '1941-frozen-front' / 'index.html',
@@ -17,19 +17,10 @@ DONOR = {'en': ROOT / 'game' / '1941-frozen-front' / 'index.html',
          'fr': ROOT / 'fr' / 'game' / '1941-frozen-front' / 'index.html'}
 OUT = {'en': 'game', 'ar': 'ar/game', 'fr': 'fr/game'}
 BASE = 'https://boxgames.online/'
-LEDE = {
- 'en': "Mudslide Mayhem is a downhill physics racer from MGS Studio: a stripped buggy, a muddy mountain road, and a car that sheds parts on the way down. Thirty-six levels across three worlds, free in the browser.",
- 'ar': "Mudslide Mayhem لعبة سباق فيزياء على منحدرات موحلة من MGS Studio: عربة مكشوفة، طريق جبلي من طين، وسيارة تتفكك وهي نازلة. ستة وثلاثون مستوى في ثلاثة عوالم، مجانًا في المتصفح.",
- 'fr': "Mudslide Mayhem est un jeu de course en descente à physique de MGS Studio : un buggy démonté, une piste boueuse et une voiture qui perd ses pièces en roulant. Trente-six niveaux, trois mondes, gratuit dans le navigateur."}
 PLAT = {'en': 'Phone and computer', 'ar': 'هاتف وحاسوب', 'fr': 'Téléphone et ordinateur'}
 ORIENT = {'en': 'Landscape', 'ar': 'أفقي', 'fr': 'Paysage'}
 PRICE = {'en': 'Free, no download', 'ar': 'مجاني', 'fr': 'Gratuit'}
 RACING = {'en': 'Racing', 'ar': 'سباقات', 'fr': 'Course'}
-CTRL = {'en': ['Mouse or finger', 'Steer the buggy; near misses and big air fill the nitro'],
-        'ar': ['ماوس أو إصبع', 'وجّه العربة؛ الاقتراب والقفزات الكبيرة هما ما يملأ النيترو'],
-        'fr': ['Souris ou doigt', 'Pilotez le buggy ; les passages au plus près et les gros sauts remplissent la nitro']}
-
-
 LBL = {'en': {'category': 'Category', 'players': 'Players', 'platform': 'Platform', 'controls': 'Controls'},
        'ar': {'category': 'التصنيف', 'players': 'اللاعبون', 'platform': 'المنصة', 'controls': 'التحكم'},
        'fr': {'category': 'Catégorie', 'players': 'Joueurs', 'platform': 'Plateforme', 'controls': 'Commandes'}}
@@ -87,11 +78,61 @@ def plain(s):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
 
 
+def identity_errors(page, block, lang):
+    """Validate the rendered markup, rather than the values used to generate it."""
+    from html.parser import HTMLParser
+
+    class Identity(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.frames, self.cards, self.panels = [], [], []
+            self.depth = 0
+
+        def handle_starttag(self, tag, pairs):
+            attrs = dict(pairs)
+            if tag == 'iframe' and attrs.get('id') == 'gameFrame':
+                self.frames.append(attrs.get('data-src') or '')
+            if tag == 'div':
+                classes = (attrs.get('class') or '').split()
+                if 'b2-gcard' in classes:
+                    self.cards.append(attrs.get('data-name'))
+                if self.depth:
+                    self.depth += 1
+                elif 'b2-ctl' in classes:
+                    self.panels.append([])
+                    self.depth = 1
+
+        def handle_endtag(self, tag):
+            if tag == 'div' and self.depth:
+                self.depth -= 1
+
+        def handle_data(self, text):
+            if self.depth and text.strip():
+                self.panels[-1].append(text.strip())
+
+    page_data = Identity()
+    page_data.feed(page)
+    frame = urlsplit(page_data.frames[0]) if len(page_data.frames) == 1 else urlsplit('')
+    params = parse_qs(frame.query)
+    errs = []
+    if frame.path.split('/')[-2:] != ['play-ext', ''] or params.get('u') != [block['embed']]:
+        errs.append('gameFrame embed disagrees with the block')
+    if params.get('t') != [block['name']]:
+        errs.append('gameFrame title disagrees with the block')
+    if page_data.cards != [block['slug']]:
+        errs.append('stage card data-name disagrees with the block')
+    expected = [[LBL[lang]['controls'], '🖱', block['controls'][lang][0], '👆', block['controls'][lang][1]]]
+    if page_data.panels != expected:
+        errs.append('controls panel text disagrees with the block')
+    return errs
+
+
 def build(slug, lang, dest_root):
     b = json.loads((ROOT / 'tools' / 'gen' / 'games' / (slug + '.json')).read_text(encoding='utf-8'))
     s = DONOR[lang].read_text(encoding='utf-8')
     meta = b['meta'][lang]
     name = b['name']
+    controls = tuple(html.escape(x) for x in b['controls'][lang])
     cat_slug = (b.get('category') or 'Racing').strip().lower()
     cat = category_label(lang, cat_slug)
     prefix = '' if lang == 'en' else lang + '/'
@@ -111,7 +152,8 @@ def build(slug, lang, dest_root):
         s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % prop,
                    lambda m: m.group(1) + b['og_image'] + m.group(2), s, count=1)
     s = re.sub(r'<meta name="robots"[^>]*>',
-               '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">', s, count=1)
+               '<meta name="robots" content="%s,follow,max-image-preview:large,max-snippet:-1">'
+               % ('index' if b.get('indexable', True) else 'noindex'), s, count=1)
 
     # ---- breadcrumb: one category, the same one as everywhere else
     s = re.sub(r'(?s)<nav class="crumbs".*?</nav>',
@@ -121,10 +163,9 @@ def build(slug, lang, dest_root):
 
     # ---- stage: h1, lede, embed, poster, logo
     s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % html.escape(name), s, count=1, flags=re.S)
-    s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % LEDE[lang], s, count=1, flags=re.S)
+    s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % html.escape(b['lede'][lang]), s, count=1, flags=re.S)
     depth = '../../' if lang == 'en' else '../../../'
-    embed = ('%splay-ext/?u=%s&t=Mudslide+Mayhem&w=800&h=600&l=%s&nr=1'
-             % (depth, 'https%3A%2F%2Fhtml5.gamemonetize.co%2Fhmvvcwx1bhsfwbngx7efwbo4i17vr3r7%2F', lang))
+    embed = depth + 'play-ext/?' + urlencode({'u': b['embed'], 't': name, 'w': 800, 'h': 600, 'l': lang, 'nr': 1})
     s = re.sub(r'(<iframe id="gameFrame" data-src=")[^"]*(")', lambda m: m.group(1) + embed + m.group(2), s, count=1)
     s = re.sub(r'(<iframe[^>]*title=")[^"]*(")', lambda m: m.group(1) + html.escape(name) + m.group(2), s, count=1)
     from PIL import Image as _Im
@@ -161,14 +202,14 @@ def build(slug, lang, dest_root):
              '<div><b>%s</b><span>%s</span></div>'
              '<div><b>%s</b><span>%s</span></div></div>'
              % (LBL[lang]['category'], cat, LBL[lang]['players'], LBL[lang]['platform'], plat_cell,
-                LBL[lang]['controls'], CTRL[lang][0]))
+                LBL[lang]['controls'], controls[0]))
     s = re.sub(r'(?s)<div class="b2-fx"[^>]*>.*?</div></div>', lambda m: strip, s, count=1)
 
     # ---- the controls panel
     ctl = ('<div class="b2-ctl"><h2>%s</h2>'
            '<div class="ctrl"><span>&#128433;</span><span>%s</span></div>'
            '<div class="ctrl"><span>&#128070;</span><span>%s</span></div></div>'
-           % (LBL[lang]['controls'], CTRL[lang][0], CTRL[lang][1]))
+           % (LBL[lang]['controls'], controls[0], controls[1]))
     s = re.sub(r'(?s)<div class="b2-ctl">.*?</div></div>', lambda m: ctl, s, count=1)
 
     # ---- related cards from this page's own category, or no related block at all
@@ -269,7 +310,7 @@ def build(slug, lang, dest_root):
                              % (slug, lang, bad, scan[max(0, i - 70):i + 50].replace('\n', ' ')))
 
     # ---- publish checks: refuse rather than emit a bad page
-    errs = []
+    errs = identity_errors(s, b, lang)
     mm = re.search(r'(?s)<main\b.*?</main>', s)
     if not mm:
         errs.append('no balanced <main>')
