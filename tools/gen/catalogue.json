@@ -7889,6 +7889,25 @@
    "pack": "17"
   },
   {
+   "slug": "santa-runner-online",
+   "cat": "arcade",
+   "label": null,
+   "name": {
+    "en": "Santa Runner Online",
+    "ar": "Santa Runner Online",
+    "fr": "Santa Runner Online"
+   },
+   "title": {
+    "en": "Santa Runner Online",
+    "ar": "Santa Runner Online",
+    "fr": "Santa Runner Online"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "pack": "17"
+  },
+  {
    "slug": "sky-color-online-game",
    "cat": "arcade",
    "label": null,
