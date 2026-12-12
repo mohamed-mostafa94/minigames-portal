@@ -112,6 +112,10 @@ STEPS = [
     # The chip fade is the page colour, and a card shows the icon the listing shows.
     "fix_chip_fade.py",
     "fix_icon_version_match.py",
+    # The page shape is one shape: header 50, one footer column, a chip bar on the game
+    # pages, and the Cards link. Last, so a page the build just created comes out in it
+    # instead of waiting for a second hand pass.
+    "unify_a.py",
 ]
 
 
@@ -121,7 +125,7 @@ def main():
         return
     for name in STEPS:
         argv = [sys.executable, str(ROOT / "tools" / "gen" / name)]
-        if name == "unify_all.py":
+        if name in ("unify_all.py", "unify_a.py"):
             argv.append("--apply")
         r = subprocess.run(argv, capture_output=True, text=True, cwd=str(ROOT))
         tail = [l for l in (r.stdout or "").strip().splitlines() if l.strip()]
