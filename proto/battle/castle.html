@@ -102,6 +102,18 @@
   #labels { position: fixed; inset: 0; pointer-events: none; z-index: 3; overflow: hidden; }
   #labels span { position: absolute; left: 0; top: 0; font-size: 13px; font-weight: 700; color: #fff1c8; text-shadow: 0 1px 3px #24190e, 0 0 6px #24190e; white-space: nowrap; }
   /* start and end */
+  body.libmode #bar, body.libmode #tools, body.libmode #mapwrap, body.libmode #menu, body.libmode #tabs, body.libmode #goal, body.libmode #toast, body.libmode #banner, body.libmode #selbar, body.libmode #camctl, body.libmode #dock { visibility: hidden; }
+  #lib { position: fixed; inset: 0; z-index: 19; pointer-events: none; display: none; }
+  #lib.on { display: block; }
+  #lib .lbx { position: absolute; left: 0; right: 0; height: 11vh; background: #000; transition: transform .8s ease; }
+  #lib .lbx.t { top: 0; transform: translateY(-100%); } #lib .lbx.b { bottom: 0; transform: translateY(100%); }
+  #lib.on .lbx { transform: none; }
+  #lib .lt { position: absolute; left: 0; right: 0; bottom: 13vh; text-align: center; opacity: 0; transition: opacity 1.4s ease .6s; text-shadow: 0 3px 18px #000, 0 0 2px #000; }
+  #lib.on .lt { opacity: 1; }
+  #lib h1 { margin: 6px 0; font-size: clamp(26px, 6vw, 54px); color: #f3d27a; letter-spacing: .02em; }
+  #lib p { margin: 0 auto; max-width: 80vw; font-size: clamp(13px, 2.4vw, 19px); color: #fff4dc; }
+  #lib small { color: #e9c98a; font-size: clamp(11px, 1.8vw, 15px); letter-spacing: .08em; }
+  #end-pic { width: 100%; max-height: 34vh; object-fit: cover; border-radius: 10px; border: 2px solid #c9a24e; margin-bottom: 6px; }
   #start, #end { position: fixed; inset: 0; z-index: 20; display: none; place-items: center; background: radial-gradient(ellipse at center, rgba(30,22,12,.55), rgba(20,14,6,.85)); }
   #start.on, #end.on { display: grid; }
   .card { width: min(560px, calc(100vw - 24px)); padding: 18px; border-radius: 16px; background: rgba(36,28,17,.94); border: 1px solid var(--line); text-align: center; }
@@ -430,12 +442,13 @@
   <button id="to-qb" style="display:none"></button>
   <p class="note" data-i18n="controls">اسحب بصباع واحد عشان تتحرك، وبصباعين عشان تقرّب وتلف.</p>
 </div></div>
-<div id="end"><div class="card"><h2></h2><p></p><button class="go" id="war-on" data-i18n="warOn" style="display:none">⚔️ كمّل بجيشك ضد عدو جديد</button><button class="go" id="again" data-i18n="playAgain">العب تاني</button><button class="go alt" id="end-new" data-i18n="endNew" style="display:none">🏰 ابدأ لعبة جديدة</button><button class="go alt" id="end-menu" data-i18n="mainMenu">🏠 القايمة الرئيسية</button></div></div>
+<div id="lib"><i class="lbx t"></i><i class="lbx b"></i><div class="lt"><small id="lib-date"></small><h1 id="lib-h"></h1><p id="lib-p"></p></div></div>
+<div id="end"><div class="card"><img id="end-pic" alt="" style="display:none"><h2></h2><p></p><button class="go" id="war-on" data-i18n="warOn" style="display:none">⚔️ كمّل بجيشك ضد عدو جديد</button><button class="go" id="again" data-i18n="playAgain">العب تاني</button><button class="go alt" id="end-new" data-i18n="endNew" style="display:none">🏰 ابدأ لعبة جديدة</button><button class="go alt" id="end-menu" data-i18n="mainMenu">🏠 القايمة الرئيسية</button></div></div>
 <script>
 try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.min(innerWidth, innerHeight) < 560)) document.body.classList.add('compact'); } catch (e) { if (Math.min(innerWidth, innerHeight) < 560) document.body.classList.add('compact'); }
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b43h1"></script>
+<script type="module" src="./realm/game.js?v=b45h1"></script>
 </body>
 </html>

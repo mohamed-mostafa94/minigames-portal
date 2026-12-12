@@ -2,7 +2,7 @@
 // goats, camels in the dry country, fishing boats, clouds overhead and the winter rain.
 // Everything here is instanced or a single mesh, so it costs a few draw calls.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b43';
+import { mergeGeos } from './world.js?v=b44';
 
 function colored(geo, hex) {
     const g = geo.index ? geo.toNonIndexed() : geo;
@@ -352,6 +352,20 @@ export function cityModel(kind, w, d, groundAt) {
         box(7, 8, 10, stone, -14, -4); const d3 = new THREE.Mesh(new THREE.SphereGeometry(2.4, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2), lead); d3.position.set(-14, groundAt(-14, -4) + 7.7, -4); g.add(d3);
         // the citadel tower by the west gate
         box(6, 14, 6, stone, -hw + 4, hd - 6); box(6.6, 0.6, 6.6, dark, -hw + 4, hd - 6, 14);
+        // banners over the holy places and the citadel: the colour of whoever holds the city
+        const cloth = new THREE.MeshStandardMaterial({ color: '#b3241e', roughness: 0.85, side: THREE.DoubleSide });
+        const pole = new THREE.MeshStandardMaterial({ color: '#4a3422', roughness: 1 });
+        const flags = [];
+        const flag = (x, z, y, h, w) => {
+            const p = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, h, 6), pole); p.position.set(x, y + h / 2, z); g.add(p);
+            const f = new THREE.Mesh(new THREE.PlaneGeometry(w, w * 0.62, 6, 1), cloth); f.position.set(x + w / 2, y + h - w * 0.33, z); g.add(f); flags.push(f);
+        };
+        flag(-hw + 4, hd - 6, groundAt(-hw + 4, hd - 6) + 14.6, 5, 3.2);
+        for (const [x, z] of [[-8.5, -8.5], [8.5, 8.5], [8.5, -8.5], [-8.5, 8.5]]) flag(x, z, groundAt(x, z) + 1.5, 6, 2.6);
+        flag(5, 12, groundAt(5, 12) + 6, 4.5, 2.6);
+        g.userData.flags = flags;
+        // whoever takes the city raises his own colour over it
+        g.userData.setOwner = (col) => cloth.color.set(col);
     } else {
         // the tower of flies out on the harbour mole, the great tower of the citadel
         box(8, 16, 8, stone, -hw + 5, -hd + 6); box(8.8, 0.6, 8.8, dark, -hw + 5, -hd + 6, 16);

@@ -3,8 +3,8 @@
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
 import { mergeGeometries } from '../lib/BufferGeometryUtils.js';
-import * as W from './world.js?v=b43';
-import { createCrowd, createHerds } from './crowd.js?v=b43';
+import * as W from './world.js?v=b44';
+import { createCrowd, createHerds } from './crowd.js?v=b44';
 import { makeBuilding, materials, setStock } from './models.js?v=b12';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
@@ -13,8 +13,8 @@ import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './
 import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b36';
 import * as PR from './progress.js?v=b12';
-import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b43';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b43';
+import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b44';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b45';
 function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
@@ -81,9 +81,10 @@ scene.add(W.buildScatter());
 await W.loadStep(0.84);
 // the city and the ships on a named field
 const harbour = [];
+let cityObj = null;
 if (W.CFG.cityAt) {
     const c = W.CFG.cityAt;
-    const city = cityModel(W.CFG.city, c.w, c.d, (x, z) => W.groundHeight(c.x + x, c.z + z));
+    const city = cityObj = cityModel(W.CFG.city, c.w, c.d, (x, z) => W.groundHeight(c.x + x, c.z + z));
     city.position.set(c.x, 0, c.z); scene.add(city);
 }
 if (W.CFG.sea !== undefined) for (const [x, z, r] of [[-126, -30, 0.4], [-134, 20, 2.2], [-122, 70, 1.2], [-140, -90, 2.8]]) {
@@ -577,6 +578,19 @@ function dressBuilding(b) {
     const box = new THREE.Box3().setFromObject(b.mesh); b.mesh.scale.y = sy;
     const p = b.mesh.position, top = box.max.y - p.y, hx = (box.max.x - box.min.x) / 2, hz = (box.max.z - box.min.z) / 2;
     const cx = (box.max.x + box.min.x) / 2 - p.x, cz = (box.max.z + box.min.z) / 2 - p.z;
+    // the height of the roof itself (the tallest point is a turret or a flagpole): rays dropped on the middle
+    // of the building, the middle value taken, so a dome or a finial sits on the roof and does not float
+    let roof = top;
+    {
+        const rc = new THREE.Raycaster(), hits = [], parts = b.mesh.children.filter(o => o !== u.deco);
+        b.mesh.scale.y = 1; b.mesh.updateMatrixWorld(true);
+        for (const fx of [-0.3, 0, 0.3]) for (const fz of [-0.3, 0, 0.3]) {
+            rc.set(new THREE.Vector3(p.x + cx + fx * hx, p.y + top + 5, p.z + cz + fz * hz), new THREE.Vector3(0, -1, 0));
+            const h = rc.intersectObjects(parts, true)[0]; if (h) hits.push(h.point.y - p.y);
+        }
+        b.mesh.scale.y = sy; b.mesh.updateMatrixWorld(true);
+        if (hits.length) { hits.sort((a, c) => a - c); roof = hits[Math.floor(hits.length / 2)]; }
+    }
     const col = (S.sides[b.side] && S.sides[b.side].col) || (S.sides[b.side].style === 'ay' ? '#2f7a3a' : '#a82a20');
     const g = new THREE.Group(); u.deco = g; b.mesh.add(g);
     const cloth = new THREE.MeshStandardMaterial({ color: col, roughness: 0.85, side: THREE.DoubleSide });
@@ -592,7 +606,7 @@ function dressBuilding(b) {
     if (key === 'keep') {
         const n = Math.min(4, lv - 1);
         [[-1, -1], [1, 1], [1, -1], [-1, 1]].slice(0, n).forEach(([sx, sz]) => flag(cx + sx * (hx - 0.6), cz + sz * (hz - 0.6), 3.2, 1.6));
-        if (lv >= 3) { const fin = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.4, 8), gold); fin.position.set(cx, top + 0.7, cz); g.add(fin); }
+        if (lv >= 3 && lv < 5) { const fin = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.4, 8), gold); fin.position.set(cx, roof + 0.7, cz); g.add(fin); }
         if (lv >= 4) for (const s of [-1, 1]) {
             const hang = new THREE.Mesh(new THREE.PlaneGeometry(1.3, top * 0.45), cloth);
             hang.position.set(cx + s * hx * 0.45, top * 0.62, cz + hz + 0.06); g.add(hang);
@@ -607,13 +621,16 @@ function dressBuilding(b) {
         }
         if (lv >= 5) {
             const dome = S.sides[b.side].style === 'ay' ? new THREE.Mesh(new THREE.SphereGeometry(hx * 0.45, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), gold) : new THREE.Mesh(new THREE.ConeGeometry(hx * 0.35, hx * 1.2, 8), gold);
-            dome.position.set(cx, top + (S.sides[b.side].style === 'ay' ? 0.2 : hx * 0.6), cz); dome.castShadow = true; g.add(dome);
+            dome.position.set(cx, roof - 0.15 + (S.sides[b.side].style === 'ay' ? 0 : hx * 0.6), cz); dome.castShadow = true; g.add(dome);
+            // a drum under the dome, and a gilded crescent or cross on its crown
+            const drum = new THREE.Mesh(new THREE.CylinderGeometry(hx * 0.47, hx * 0.5, 0.5, 20), stoneM); drum.position.set(cx, roof + 0.05, cz); g.add(drum);
+            if (S.sides[b.side].style === 'ay') { dome.position.y = roof + 0.3; const fin = new THREE.Mesh(new THREE.ConeGeometry(0.12, 0.9, 6), gold); fin.position.set(cx, roof + 0.3 + hx * 0.45 + 0.4, cz); g.add(fin); }
         }
     } else if (town) {
         // the town round a strong keep looks better kept: a dressed stone footing, then a pennant, then a gilded finial
         if (lv >= 3) { const base = new THREE.Mesh(new THREE.BoxGeometry(hx * 2 + 0.25, 0.35, hz * 2 + 0.25), new THREE.MeshStandardMaterial({ color: '#b9ab90', roughness: 0.95 })); base.position.set(cx, 0.12, cz); base.receiveShadow = true; g.add(base); }
         if (lv >= 4) flag(cx + hx * 0.6, cz + hz * 0.6, 1.4, 0.7);
-        if (lv >= 5) { const fin = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.6, 6), gold); fin.position.set(cx, top + 0.3, cz); g.add(fin); }
+        if (lv >= 5) { const fin = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.6, 6), gold); fin.position.set(cx, roof + 0.3, cz); g.add(fin); }
     } else if (b.kind === 'tower' && lv >= 2) flag(cx, cz, 2.4, 1.1);
     else if (b.kind === 'gate' && lv >= 2) {
         for (const s of [-1, 1]) { const band = new THREE.Mesh(new THREE.BoxGeometry(hx * 1.6, 0.14, 0.06), new THREE.MeshStandardMaterial({ color: '#3a3a3a', metalness: 0.6, roughness: 0.5 })); band.position.set(cx, top * (0.35 + s * 0.12), cz + hz + 0.05); g.add(band); }
@@ -1473,6 +1490,7 @@ function swing(p) { p.fig.swingT = 0; p.fig.thrust = p.troop === 'spear' || p.tr
 function soldierTick(p, dt, foes) {
     const tr = TROOPS[p.troop];
     if (p.down) { if (p.path && p.pi < p.path.length) moveAlong(p, dt); else { p.fig.walk = 0; p.fig.pose = 'stand'; } return; }
+    if (p.cheerT > 0) { p.cheerT -= dt; p.fig.walk = 0; p.fig.pose = 'cheer'; return; }   // the joy of the victory
     if (wallTick(p, dt)) return;
     if (tr.breach) {
         if ((p.order === 'attack' || p.docked) && breachTick(p, dt, tr, foes)) return;
@@ -1999,6 +2017,7 @@ function castleFalls(side) {
     S.fallen = side;
     const k = S.sides[side].keep;
     banner(side === 0 ? L('fallH0') : L('fallH1'), side === 0 ? L('fallP0', sideName(S.sides[1])) : L('fallP1', sideName(S.sides[1])));
+    if (side === 1) cheer(0, 9);
     cam.goal = [k.x, k.z, 70];
     const list = S.buildings.filter(b => b.side === side && b.alive).sort((a, b) => Math.hypot(a.x - k.x, a.z - k.z) - Math.hypot(b.x - k.x, b.z - k.z));
     // the defenders who are left throw down their arms and run
@@ -2012,9 +2031,104 @@ function castleFalls(side) {
             removeBuilding(b, true);
         }
         if (i % 9 === 0) fx('crash', k.x, k.z, 0.4, () => SND.crash(k.x, k.z));
-        if (i < list.length) setTimeout(step, 260); else setTimeout(() => defeat(side, true), 1800);
+        if (i < list.length) setTimeout(step, 260);
+        else if (side === 1 && liberates()) setTimeout(liberate, 1200);
+        else if (side === 1) setTimeout(victoryFilm, 1200);
+        else setTimeout(() => defeat(side, true), 1800);
     };
     setTimeout(step, 900);
+}
+// the victors cheer: arms and weapons up, little jumps, and the cry of the army rolling over the field
+function cheer(side, secs) {
+    const men = S.people.filter(p => p.side === side && !p.dead && !p.down && (p.role === 'soldier' || p.role === 'lord'));
+    for (const p of men) { p.cheerT = secs * (0.8 + Math.random() * 0.4); p.path = null; }
+    if (!actx || !men.length) return;
+    const waves = Math.round(secs / 1.6);
+    for (let w = 0; w < waves; w++) for (let n = 0; n < 5; n++) setTimeout(() => {
+        const p = men[Math.random() * men.length | 0]; if (!p.dead) SND.shout(p.x, p.z);
+    }, w * 1600 + n * 110 + Math.random() * 300);
+}
+// Jerusalem taken by the Ayyubids is the liberation of al-Aqsa: its own scene, its own victory
+function liberates() { return W.MAP === 'jerusalem' && S.sides[0] && S.sides[0].style === 'ay' && !!cityObj; }
+let endPic = '';
+// ---------------------------------------------------------------- the victory film
+// Like the opening: the screen goes wide, the camera flies over the fallen castle, swoops down to the army
+// cheering among the ruins and circles it while the cries roll, lines of text come up, then it pulls away.
+// The camera keys are times in seconds with a place, a distance, a height angle and a turn.
+let FILM = null;
+const smooth = t => t * t * (3 - 2 * t);
+function playFilm(keys, lines, onEnd) {
+    FILM = { t: 0, keys, lines, onEnd, shown: -1, shot: false };
+    cam.goal = null;
+    document.body.classList.add('libmode');
+    $('lib-date').textContent = ''; $('lib-h').textContent = ''; $('lib-p').textContent = '';
+    $('lib').classList.add('on');
+}
+function filmTick(dt) {
+    if (!FILM) return false;
+    const F = FILM; F.t += Math.min(dt, 0.05);
+    const K = F.keys; let i = 0; while (i < K.length - 2 && F.t > K[i + 1].at) i++;
+    const a = K[i], b = K[i + 1], u = smooth(Math.max(0, Math.min(1, (F.t - a.at) / (b.at - a.at))));
+    cam.tx = a.x + (b.x - a.x) * u; cam.tz = a.z + (b.z - a.z) * u; cam.dist = a.d + (b.d - a.d) * u;
+    cam.pitch = a.p + (b.p - a.p) * u; cam.yaw = a.y + (b.y - a.y) * u;
+    // the words come up on their cue; a cue can also call something (the banners change hands, a new cry)
+    for (let n = F.shown + 1; n < F.lines.length && F.t >= F.lines[n].at; n++) {
+        const ln = F.lines[n]; F.shown = n;
+        const lt = document.querySelector('#lib .lt'); lt.style.opacity = '0';
+        setTimeout(() => { if (ln.date !== undefined) $('lib-date').textContent = ln.date; if (ln.h !== undefined) $('lib-h').textContent = ln.h; if (ln.p !== undefined) $('lib-p').textContent = ln.p; lt.style.opacity = ''; }, 350);
+        if (ln.call) ln.call();
+    }
+    // a picture of the best moment for the victory card
+    if (!F.shot && F.t >= (F.shotAt || K[K.length - 1].at * 0.62)) {
+        F.shot = true;
+        try { placeCamera(); renderer.render(scene, camera); endPic = renderer.domElement.toDataURL('image/jpeg', 0.82); } catch (e) { endPic = ''; }
+    }
+    if (F.t >= K[K.length - 1].at) {
+        FILM = null;
+        $('lib').classList.remove('on'); document.body.classList.remove('libmode');
+        F.onEnd && F.onEnd();
+    }
+    return true;
+}
+// the army's middle, where the film comes down to the men
+function armyMid(side) {
+    const men = S.people.filter(p => p.side === side && !p.dead && (p.role === 'soldier' || p.role === 'lord'));
+    if (!men.length) { const k = S.sides[side].keep || W.SEATS[side]; return { x: k.x, z: k.z }; }
+    let x = 0, z = 0; for (const p of men) { x += p.x; z += p.z; } return { x: x / men.length, z: z / men.length };
+}
+function victoryFilm() {
+    const K = S.sides[1].keep, A = armyMid(0), y0 = cam.yaw;
+    const me = sideName(S.sides[0]), foe = sideName(S.sides[1]);
+    for (const p of S.people) if (p.side === 0 && !p.dead) p.rot = Math.atan2(K.x - p.x, K.z - p.z);
+    cheer(0, 14);
+    playFilm([
+        { at: 0, x: K.x, z: K.z, d: 105, p: 1.0, y: y0 },
+        { at: 3.5, x: A.x, z: A.z, d: 42, p: 0.55, y: y0 + 0.8 },
+        { at: 7.5, x: A.x, z: A.z, d: 34, p: 0.45, y: y0 + 2.0 },
+        { at: 11.5, x: (A.x + K.x) / 2, z: (A.z + K.z) / 2, d: 95, p: 0.95, y: y0 + 2.6 }
+    ], [
+        { at: 0.3, date: '', h: L('filmFell', foe), p: '' },
+        { at: 3.4, date: '', h: L('filmWin'), p: L('filmWinP', me), call: () => cheer(0, 9) },
+        { at: 7.6, p: L('filmEnd', me) }
+    ], () => defeat(1, true));
+}
+function liberate() {
+    if (S.over) return;
+    const c = W.CFG.cityAt, col = S.sides[0].col || '#2f7a3a', fk = S.sides[1].keep, A = fk ? { x: fk.x, z: fk.z } : armyMid(0), y0 = 0.35;
+    for (const p of S.people) if (p.side === 0 && !p.dead) p.rot = Math.atan2(c.x - p.x, c.z - p.z);
+    cheer(0, 16);
+    PR.event('castleWin');
+    playFilm([
+        { at: 0, x: A.x, z: A.z, d: 50, p: 0.55, y: y0 - 0.6 },
+        { at: 3.5, x: c.x, z: c.z + 30, d: 85, p: 0.7, y: y0 },
+        { at: 8, x: c.x + 2, z: c.z + 4, d: 52, p: 0.62, y: y0 + 1.3 },
+        { at: 12.5, x: c.x, z: c.z + 10, d: 110, p: 0.95, y: y0 + 2.0 }
+    ], [
+        { at: 0.3, date: L('libDate'), h: '', p: '' },
+        { at: 3.4, h: L('libH'), p: L('libP', sideName(S.sides[0])), call: () => { if (cityObj.userData.setOwner) cityObj.userData.setOwner(col); cheer(0, 10); } },
+        { at: 8.2, p: L('libEndP') }
+    ], () => defeat(1, true));
+    FILM.shotAt = 7.2;
 }
 function defeat(side) {
     if (S.over) return;
@@ -2025,6 +2139,9 @@ function defeat(side) {
     const el = $('end');
     el.querySelector('h2').textContent = won ? L('won') : L('lost');
     el.querySelector('p').textContent = S.fallen !== undefined ? (won ? L('fallWon', sideName(S.sides[1])) : L('fallLost', sideName(S.sides[1]))) : won ? L('wonText2', sideName(S.sides[1])) : L('lostText2', sideName(S.sides[1]));
+    const lib = won && liberates();
+    if (lib) { el.querySelector('h2').textContent = L('libEndH'); el.querySelector('p').textContent = L('libEndP'); }
+    const pic = $('end-pic'); pic.style.display = won && endPic ? '' : 'none'; if (won && endPic) pic.src = endPic;
     if (won) PR.event('castleWin');
     // won: carry the war on against a new lord with the same castle and army, or start again; lost: play again
     $('war-on').style.display = won && !S.qb ? '' : 'none';
@@ -2034,6 +2151,28 @@ function defeat(side) {
 }
 // a new enemy where the fallen castle stood: his own castle, army and stores are kept, the new lord starts a
 // castle of his own on the ruins, a little stronger with every war won
+// somewhere new for the next lord's castle: open dry ground far from his castle and from the ruins
+function newSeat(oldKeep) {
+    const home = S.sides[0].keep || W.SEATS[0], lim = W.HALF - 40;
+    let best = null, bs = -1e9;
+    for (let x = -lim; x <= lim; x += 12) for (let z = -lim; z <= lim; z += 12) {
+        const dh = Math.hypot(x - home.x, z - home.z), dold = oldKeep ? Math.hypot(x - oldKeep.x, z - oldKeep.z) : 999;
+        if (dh < 130 || dold < 60) continue;
+        let bad = false, trees = 0, hmin = 1e9, hmax = -1e9;
+        for (let a = 0; a < 16 && !bad; a++) for (const rr of [0, 10, 20]) {
+            const px = x + Math.cos(a / 16 * 6.283) * rr, pz = z + Math.sin(a / 16 * 6.283) * rr;
+            const [i, j] = W.cellOf(px, pz);
+            if (!W.inGrid(i, j) || W.isWater(px, pz) || (W.flags[W.idx(i, j)] & (W.F_EDGE | W.F_WATER)) || W.occ[W.idx(i, j)] >= 0) { bad = true; break; }
+            if (W.flags[W.idx(i, j)] & W.F_TREE) trees++;
+            const h = W.groundHeight(px, pz); hmin = Math.min(hmin, h); hmax = Math.max(hmax, h);
+        }
+        if (bad || hmax - hmin > 3.5) continue;
+        const s = -trees * 2 - (hmax - hmin) * 6 - Math.abs(dh - 190) * 0.15 + Math.min(dold, 150) * 0.1;
+        if (s > bs) { bs = s; best = { x, z }; }
+    }
+    if (best) for (const t of W.trees) if (t.alive && Math.hypot(t.x - best.x, t.z - best.z) < 26) { forest.userData.clear(t); W.flags[t.k] &= ~W.F_TREE; }
+    return best;
+}
 function continueWar() {
     const old = S.sides[1];
     S.warN = (S.warN || 1) + 1;
@@ -2042,15 +2181,26 @@ function continueWar() {
     S.buildings = S.buildings.filter(b => b.side !== 1);
     const me = S.sides[0].leader || (S.sides[0].style === 'cr' ? 'richard' : 'saladin');
     const pool = LEADERS.filter(l => l.id !== me && l.id !== old.leader);
-    const opp = pool.filter(l => l.style !== LDR[me].style), list = opp.length ? opp : pool;
+    // a lord who looks different: the other dress from the fallen one where there is one
+    const opp = pool.filter(l => l.style !== old.style && l.col !== old.col), list = opp.length ? opp : pool;
     const foe = list[Math.floor(Math.random() * list.length)].id;
+    const seat = newSeat(old.keep);
+    if (seat) { W.SEATS[1].x = seat.x; W.SEATS[1].z = seat.z; }
     setupSide(1, LDR[foe].style, true);
     S.sides[1].leader = foe; S.sides[1].col = LDR[foe].col;
     const extra = 1 + 0.3 * (S.warN - 1);   // each new lord brings more stores
     for (const k of Object.keys(S.sides[1].res)) S.sides[1].res[k] = Math.round(S.sides[1].res[k] * extra);
     // his men come home from the ruins
     const r = S.sides[0].rally;
-    for (const p of S.people) if (p.side === 0 && !p.dead && p.role === 'soldier') { p.order = 'move'; p.goalB = null; p.targetB = null; p.target = null; walkTo(p, r[0] + (Math.random() - 0.5) * 10, r[1] + (Math.random() - 0.5) * 10); p.post = null; }
+    let n = 0;
+    for (const p of S.people) if (p.side === 0 && !p.dead && (p.role === 'soldier' || p.role === 'lord')) {
+        // back at home at once, in ranks by the rally point
+        const x = r[0] + (n % 8) * 1.5 - 5, z = r[1] + Math.floor(n / 8) * 1.5; n++;
+        const ok = !W.isWater(x, z);
+        p.x = ok ? x : r[0]; p.z = ok ? z : r[1]; p.y = W.groundHeight(p.x, p.z);
+        p.order = null; p.goalB = null; p.targetB = null; p.target = null; p.path = null; p.pi = 0; p.cheerT = 0; p.onWall = null; p.climb = null; p.post = [p.x, p.z];
+        if (p.role === 'lord') p.down = false;
+    }
     S.fallen = undefined; S.over = false; S.battle = null; S.sides[0].lost = false;
     $('end').classList.remove('on');
     pathVer++;
@@ -4038,7 +4188,8 @@ function animate(dt) {
             const p = groundAt(dragAt[0], dragAt[1] - 34); if (p) aimAt(p);
         }
     }
-    if (cam.goal) {
+    if (filmTick(dt)) { /* the film holds the camera */ }
+    else if (cam.goal) {
         const k = 1 - Math.exp(-dt * 4);
         cam.tx += (cam.goal[0] - cam.tx) * k; cam.tz += (cam.goal[1] - cam.tz) * k;
         if (cam.goal[2]) cam.dist += (cam.goal[2] - cam.dist) * k;
@@ -4163,4 +4314,4 @@ if (window.__boxgamesSplash === 'pending') {
 document.dispatchEvent(new Event('saladin-game-ready'));
 
 // a test hook: lets a script look at the state and step the clock
-window.__game = { continueWar, renderer, scene, troopPortrait, TROOPS, upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };
+window.__game = { filmT: () => (FILM ? FILM.t : -1), filmSkip: (s) => { if (FILM) FILM.t += s; }, continueWar, renderer, scene, troopPortrait, TROOPS, upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };

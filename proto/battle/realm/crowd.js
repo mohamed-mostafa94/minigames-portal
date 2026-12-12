@@ -3,7 +3,7 @@
 // of each kind of figure is one instanced mesh, so a hundred and fifty men cost a few dozen draw
 // calls instead of thousands. The legs and arms swing on their own joints every frame.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b43';
+import { mergeGeos } from './world.js?v=b44';
 
 // ---------------------------------------------------------------- geometry kit
 function colored(geo, hex) {
@@ -357,7 +357,8 @@ export function createCrowd(scene) {
             f.lean += (leanTo - f.lean) * 0.15;
             const sway = still * Math.sin(clockT * 0.9 + f.idle) * 0.025;
             e.set((f.fallen ? -Math.PI / 2 * Math.min(1, f.fallen) : 0) + f.lean, f.rot + sway, Math.sin(f.phase) * 0.03 * f.walk, 'YXZ'); q.setFromEuler(e);
-            const bob = f.walk ? (Math.abs(Math.cos(f.phase)) - 0.6) * 0.045 : Math.sin(clockT * 1.7 + f.idle) * 0.004;
+            // a cheer: little jumps of joy, each man to his own beat
+            const bob = f.pose === 'cheer' ? Math.max(0, Math.sin(clockT * 6.5 + f.idle * 7)) * 0.16 : f.walk ? (Math.abs(Math.cos(f.phase)) - 0.6) * 0.045 : Math.sin(clockT * 1.7 + f.idle) * 0.004;
             const k = f.k;
             if (k.mounted) {
                 // the horse at a walk or a gallop, the rider sitting up on it
@@ -406,9 +407,13 @@ export function createCrowd(scene) {
                 const s = sw0;
                 if (s.thrust) { aR = -1.0 + s.back * 0.55 - s.fwd * 0.75; eR = -1.25 - s.back * 0.3 + s.fwd * 1.15; aL = -1.05 - s.fwd * 0.35; eL = -0.95 + s.fwd * 0.45; zL = 0.2; zR = -0.15; }
                 else { aR = -0.55 - s.up * 2.25 + s.cut * 0.35; zR = -0.1 - s.up * 0.4 + s.cut * 0.45; eR = -0.35 - s.up * 0.55 + s.cut * 0.2; aL = -0.8 + s.cut * 0.2; eL = -0.65; zL = 0.18; }
+            } else if (f.pose === 'cheer') {
+                // both arms up, the weapon shaken at the sky
+                const pump = (Math.sin(clockT * 6.5 + f.idle * 7) + 1) / 2;
+                aR = -2.75 - pump * 0.35; aL = -2.45 - (1 - pump) * 0.35; zR = -0.25; zL = 0.25; eR = -0.15 - pump * 0.3; eL = -0.2;
             } else if (f.pose === 'guard') { aR = -0.35 + Math.sin(clockT * 1.3 + f.idle) * 0.03; aL = -0.7; zL = 0.15; eR = -0.35; eL = -0.55; }
             if (f.carry) { aR = -2.75; zR = -0.25; eR = -0.35; }
-            if (k.mounted) { aR = f.pose === 'strike' ? -1.3 - Math.max(0, Math.sin(f.workT * 9)) * 0.4 : -0.9; eR = -0.6; zR = -0.05; aL = -0.7; eL = -0.8; }
+            if (k.mounted) { aR = f.pose === 'cheer' ? -2.7 : f.pose === 'strike' ? -1.3 - Math.max(0, Math.sin(f.workT * 9)) * 0.4 : -0.9; eR = -0.6; zR = -0.05; aL = -0.7; eL = -0.8; }
             const pz = f.pz || (f.pz = {}); pz.sw = sw + legLean; pz.kL = kneeL; pz.kR = kneeR; pz.aL = aL; pz.aR = aR; pz.eL = eL; pz.eR = eR; pz.look = look; pz.nod = nod; pz.bob = bob;
             limb(f, k.armL, k.foreL, -SHO_X, SHO_Y, aL, zL, ELBOW, eL);
             limb(f, k.armR, k.foreR, SHO_X, SHO_Y, aR, zR, ELBOW, eR);
