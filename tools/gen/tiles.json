@@ -357,9 +357,7 @@
   "src": "6c5a040c07d58079034a1f0228780a68e164d923"
  },
  "color-blocks": {
-  "120": 14,
-  "240": 14,
-  "src": "bc107cb9aa444e5e848b276fc2ee6d05f8c3e643"
+  "src": "1a21426077806f7c2df9e5f3ae3d77ea2e72c13c"
  },
  "color-bouncer-puzzle": {
   "120": 2,
@@ -412,9 +410,9 @@
   "src": "d19f8709a9ed659eacd14a9b006c8edd01df2374"
  },
  "crazy-gravity": {
-  "120": 14,
-  "240": 14,
-  "src": "1cb6b8c1c51b1bed5d2302916832c21bcc9f331a"
+  "120": 2,
+  "240": 2,
+  "src": "148b5b7588de5b529178e77b324f022009eb2426"
  },
  "crazy-knife": {
   "120": 2,
@@ -527,9 +525,7 @@
   "src": "a001aec9b272108b7c7788eed2735e70eacc2083"
  },
  "drunken-duel": {
-  "120": 14,
-  "240": 14,
-  "src": "42401b48bc2ae1a07ffc52805d6bda3f988ee4e0"
+  "src": "3b1df7b5f485ebed8706a9a030002a5f936e6bc4"
  },
  "duck-escape": {
   "120": 2,
@@ -582,9 +578,9 @@
   "src": "a5cc7390fede03ed020bcda5411299cd2bdd128e"
  },
  "fall-pumpkin": {
-  "120": 16,
-  "240": 16,
-  "src": "e2e8377a66b3937ad396e5d8b7f5c10dfc0d48fd"
+  "120": 12,
+  "240": 12,
+  "src": "3d13ee634e9374eb9e3a82b60db301f06a93b644"
  },
  "falling-blocks-2048": {
   "120": 2,
@@ -670,17 +666,15 @@
   "src": "65d564c0b51919b7288dee4638300e5c6087c4d3"
  },
  "flying-triangle": {
-  "120": 4,
-  "240": 5,
-  "src": "04c22a3bfaafe5aedc510352f0ec56d58a0bb407"
+  "120": 2,
+  "240": 2,
+  "src": "085afeab26ee43c78b7653222faf2ca1797a6e24"
  },
  "foot-chinko": {
   "src": "e57f7a2fa885c1ec19855304b43615121710466e"
  },
  "football-heads": {
-  "120": 15,
-  "240": 15,
-  "src": "1380ae42e89ba30ca5fbc1d440405971f6a42d16"
+  "src": "3adc5904fbd161363034e216d7db74494f9711a7"
  },
  "football-masters": {
   "src": "d9bd63ae2478c74235c093ae0ea15d77a381d0c2"
@@ -695,9 +689,7 @@
   "src": "95f77cf52aa2290cf5e8a5f174e71ce820c99a30"
  },
  "frontline-assault": {
-  "120": 15,
-  "240": 15,
-  "src": "bd842d88def3468317b9482c16ccb3c2e4125183"
+  "src": "998cc8ad512650b879207060b2d74bfbcf3aef4b"
  },
  "fruit-chef": {
   "120": 2,
@@ -793,11 +785,6 @@
  "green-slaughter": {
   "src": "0a4395cfdf0502c075d6b7553d581f56e6adb331"
  },
- "grim-spell": {
-  "120": 14,
-  "240": 14,
-  "src": "4ee7d7fd897c8838054c336dc47466d3e7933cdb"
- },
  "grow-a-garden-obby": {
   "120": 2,
   "240": 2,
@@ -857,9 +844,9 @@
   "src": "d825dad7a1c8a2ad6f54d83c51d5e8afd32a715f"
  },
  "ice-cream-truck": {
-  "120": 14,
-  "240": 15,
-  "src": "d30b86b3686fb38c914a84f1f522eb024b5f4880"
+  "120": 12,
+  "240": 12,
+  "src": "692bccf155ac8d67f121c3e0b957866ce4cd5134"
  },
  "iceberg": {
   "120": 2,
@@ -928,15 +915,8 @@
   "240": 2,
   "src": "07b34fdc98ab88e688869742ec6326df77f1119a"
  },
- "jungle-run": {
-  "120": 16,
-  "240": 16,
-  "src": "008ee642861110ceb31cbd28f9613b1c774a3cc9"
- },
  "just-bubbles": {
-  "120": 12,
-  "240": 13,
-  "src": "900c8b072982de494e6046bb82ba52de27412a6c"
+  "src": "6cb54715fc0484ff5efd34a5d7111e84ee8f5c12"
  },
  "just-golf": {
   "src": "9fd0437313fa73820c6f60a77c4f05379acc09d4"
@@ -1037,9 +1017,9 @@
   "src": "079cb7cc626525071d079d76daaf7af79d472aa4"
  },
  "merge-ant-insect-fusion": {
-  "120": 14,
-  "240": 14,
-  "src": "378e9cdccf2f0cc779bd17dfcb9d75c7adb3459e"
+  "120": 2,
+  "240": 2,
+  "src": "bd4b27394084dd048a099c6f8c27f2429fc58a92"
  },
  "merge-cooking-game": {
   "120": 2,
@@ -1196,11 +1176,6 @@
  "parmesan-partisan": {
   "src": "d8644dada2777e24cd59d917006f44e52d06f5c5"
  },
- "pastel-swipe-trails": {
-  "120": 12,
-  "240": 13,
-  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
- },
  "penalty-shooters": {
   "src": "1bea6e3803b676bb718fbff2eb69297b62fb2ded"
  },
@@ -1243,9 +1218,9 @@
   "src": "efd7e8488c246bdda0e4abaff1fb13a77f79a982"
  },
  "potion-frenzy-color-sorting-game": {
-  "120": 14,
-  "240": 14,
-  "src": "84c6bd5c154e9d7ea444d5062d48b82d43d5d05c"
+  "120": 2,
+  "240": 2,
+  "src": "aa98d39da90b916e425c4b4653bbc51e6bb7a12d"
  },
  "pour-coffee": {
   "src": "4250d65122732b14f4f98f6325757666927ab809"
@@ -1473,9 +1448,9 @@
   "src": "ced809e788572e3d66f958bf522a2c8d1cccc607"
  },
  "sea-rush": {
-  "120": 14,
-  "240": 14,
-  "src": "94f653dd1406557c809fd40b4ffc06ff8932f476"
+  "120": 2,
+  "240": 2,
+  "src": "98d29d3b17e5c2d1435770f1111f1ddd421c3e40"
  },
  "seat-the-guests": {
   "120": 12,
@@ -1517,9 +1492,9 @@
   "src": "46ccd39a1429561be2baf7938e7481c94b996dc3"
  },
  "snake-io-war": {
-  "120": 7,
-  "240": 7,
-  "src": "89e82bd7815b393d4ab36aa70521c708bb9c25c3"
+  "120": 2,
+  "240": 2,
+  "src": "00c8904f32a6b04539448edf41bcea9679a527ea"
  },
  "snaklaus": {
   "120": 2,
@@ -1593,9 +1568,7 @@
   "src": "53c5515b6ab777f46d6d9f254d977ffb1444b4a2"
  },
  "stickman-archero-fight": {
-  "120": 12,
-  "240": 13,
-  "src": "795fe8e2982cc2fc4fe93274211620917ee3a3e4"
+  "src": "360bae5bdcdcc68edf57a20944dcdac5c4f78987"
  },
  "stickman-assault-prison-strike": {
   "src": "da9655abe57dfefd9afb9ab36c6badc848622f2c"
@@ -1638,11 +1611,6 @@
  },
  "strike-galaxy-attack": {
   "src": "9645be3c27a69d34a5fb7c722d92b4ff3532410c"
- },
- "stronghold-saladin-online": {
-  "120": 12,
-  "240": 13,
-  "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
  },
  "strykon": {
   "src": "56e3f2c298dd421e49f798b90b53f8fb7699d7ec"
@@ -1698,11 +1666,6 @@
   "240": 12,
   "src": "69a93df239426627bc0fda65ed34796b3b9da323"
  },
- "table-tennis-rivals": {
-  "120": 12,
-  "240": 13,
-  "src": "e46cff4fbc652ae59d861ae8f7315764017f0cfd"
- },
  "tall-and-rush": {
   "120": 2,
   "240": 2,
@@ -1715,9 +1678,9 @@
   "src": "b582f4ae2aaf7ac156e095a1dba4916e8a3ea777"
  },
  "tennis-open-2020": {
-  "120": 14,
-  "240": 15,
-  "src": "43e0f3ff479cec453f2f8ede89bd1664ae7c9395"
+  "120": 12,
+  "240": 12,
+  "src": "854fcc905e8926b5f2dff915991e8b45fd501d5e"
  },
  "tentrix": {
   "src": "9623f6bfe38d8fae7d07d4e4c121cd069263ef11"
@@ -1779,11 +1742,6 @@
   "240": 2,
   "src": "c2c8359400bb76d99345d385e2237efc6a7d9be8"
  },
- "tiny-ball-2": {
-  "120": 12,
-  "240": 13,
-  "src": "cb2e64116347fb611c18a0f50510e9c944b0863f"
- },
  "tiny-boxes": {
   "120": 4,
   "240": 4,
@@ -1835,9 +1793,9 @@
   "src": "3e9aaecfb4475524938e8fb557bf494bfe708cab"
  },
  "tribe-escape": {
-  "120": 12,
-  "240": 13,
-  "src": "6972cdeacbbd1465d1e3d5efc555b8cf066e300b"
+  "120": 2,
+  "240": 2,
+  "src": "746e8d0650c7f61fbdb37b4db70e45e1d022714a"
  },
  "trick-shot-world-challenge": {
   "120": 2,
@@ -1870,9 +1828,9 @@
   "src": "194d7b0d130fcc32fefbc353b83693892dc60047"
  },
  "undead-crate-boy": {
-  "120": 12,
-  "240": 13,
-  "src": "eba5bbd4f58829865b2d14a21ab0fb5dc651f520"
+  "120": 2,
+  "240": 2,
+  "src": "40ed1865ed2530368de33e8b95d045e257380133"
  },
  "underrun": {
   "120": 2,
@@ -1880,9 +1838,9 @@
   "src": "c4d1420a69ddae5f757a8a94819ee72b74933824"
  },
  "underwater": {
-  "120": 12,
-  "240": 13,
-  "src": "bf9e293b027debcf3fa4467f6cff789ebcdbda58"
+  "120": 4,
+  "240": 4,
+  "src": "8a09cb28e1dcbd5fd8e899d1e9a384bdbcf8a62d"
  },
  "unlock-the-pattern": {
   "120": 2,
