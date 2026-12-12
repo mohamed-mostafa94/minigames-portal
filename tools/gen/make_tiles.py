@@ -21,6 +21,7 @@ on disk, and the new version is one above it. A rebuild that changes nothing wri
 import hashlib
 import io
 import os
+import re
 import json
 import pathlib
 import sys
@@ -106,7 +107,7 @@ def write_webp(img, path):
     return buf.getvalue()
 
 
-def one(slug, rec=None):
+def one(slug, rec=None, changed=None):
     """Frame one game's tiles. Returns (written, below source size, already current, failed)."""
     written = skipped = same = 0
     try:
@@ -134,11 +135,38 @@ def one(slug, rec=None):
         v = (cur[0] + 1) if cur else 1
         (ICONS / ("%s-%d.v%d.webp" % (slug, size, v))).write_bytes(body)
         written += 1
+        if changed is not None:
+            changed[(slug, size)] = v
         if rec is not None:
             rec[str(size)] = v
     if rec is not None:
         rec["src"] = src
     return written, skipped, same, 0
+
+
+def sync_refs(changed):
+    """Point the pages at the versions this run wrote.
+
+    Writing a tile without this leaves a file nothing links to and the page keeps serving the
+    older version: the step does the work and never delivers it. Only the slugs written in this
+    run are touched, so a build that changes nothing rewrites nothing.
+    """
+    if not changed:
+        return 0
+    prefixes = {"/assets/icons/%s-%d.v" % (slug, size): v for (slug, size), v in changed.items()}
+    pages = 0
+    for p in ROOT.rglob("*.html"):
+        rel = p.relative_to(ROOT)
+        if rel.parts and rel.parts[0] in ("tools", "proto", "node_modules", "dist"):
+            continue
+        t = p.read_text(encoding="utf-8", errors="replace")
+        n = t
+        for prefix, v in prefixes.items():
+            n = re.sub(re.escape(prefix) + r"\d+\.webp", "%s%d.webp" % (prefix, v), n)
+        if n != t:
+            p.write_text(n, encoding="utf-8")
+            pages += 1
+    return pages
 
 
 def main():
@@ -163,6 +191,7 @@ def main():
         with ThreadPoolExecutor(max_workers=12) as ex:
             list(ex.map(lambda sl: _safe_raw(sl), missing))
     written = skipped = same = failed = 0
+    changed = {}
     # Sequential on purpose: a process pool hung here, and the whole pass takes about two
     # minutes, which is cheap next to a build that cannot finish.
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
@@ -170,14 +199,15 @@ def main():
         if i and i % 10 == 0:      # bank progress: a long pass must survive being cut short
             MANIFEST.write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         rec = manifest.setdefault(slug, {})
-        w, sk, sa, fa = one(slug, rec)
+        w, sk, sa, fa = one(slug, rec, changed)
         written += w
         skipped += sk
         same += sa
         failed += fa
     MANIFEST.write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    refs = sync_refs(changed)
     print("make_tiles: %d written, %d already current, %d below source size, %d without an icon"
-          % (written, same, skipped, failed))
+          " | refs updated on %d pages" % (written, same, skipped, failed, refs))
 
 
 if __name__ == "__main__":

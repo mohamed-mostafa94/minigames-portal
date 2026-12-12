@@ -121,6 +121,15 @@ STEPS = [
     # The poster's own logo. add_poster_logo.py inserted it once but is not in this list, so
     # 267 pages a later step rebuilt came back without it. This fills the gap every build.
     "restore_poster_logo.py",
+    # unify_all bakes the canonical page's <body> fields into every page, so data-ar and
+    # data-fr end up pointing at 2048 on 1,401 pages. fix_lang_switcher repairs the visible
+    # switcher, the hreflang links and the canonical, but not these two attributes. This runs
+    # last so the attributes are correct whatever any earlier step rewrote.
+    "fix_i18n_data.py",
+    # unify_all also bakes the canonical page's stage style, so --posr says 1600/1200 on a
+    # page whose poster file is 800x500 and the frame crops it. This reads the real poster
+    # and corrects a --posr that is already there; it never adds one.
+    "fix_poster_ratio.py",
 ]
 
 
@@ -130,7 +139,7 @@ def main():
         return
     for name in STEPS:
         argv = [sys.executable, str(ROOT / "tools" / "gen" / name)]
-        if name in ("unify_all.py", "unify_a.py", "restore_poster_logo.py", "unify_main.py"):
+        if name in ("unify_all.py", "unify_a.py", "restore_poster_logo.py", "unify_main.py", "fix_i18n_data.py"):
             argv.append("--apply")
         r = subprocess.run(argv, capture_output=True, text=True, cwd=str(ROOT))
         tail = [l for l in (r.stdout or "").strip().splitlines() if l.strip()]
