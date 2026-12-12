@@ -35,6 +35,9 @@ CANON = ('<style data-fx="bnav-clean">'
          'body.playing .bnav{display:none}'
          '</style>')
 DEFAULT = ["game/portal/index.html", "ar/game/portal/index.html", "fr/game/portal/index.html"]
+# The pages build_gm.py writes already carry one clean bar; they are not this script's business.
+BUILT_NEW = {"arrowmiz", "grim-spell", "jungle-run", "pastel-swipe-trails",
+             "stronghold-saladin-online", "table-tennis-rivals", "tiny-ball-2"}
 
 
 def blocks(css):
@@ -64,6 +67,9 @@ def blocks(css):
 
 def clean_page(path, apply_):
     s = path.read_text(encoding="utf-8")
+    # A page this script already wrote carries its own block; drop it first so a second run
+    # produces the same file instead of stacking a second copy.
+    s = re.sub(r'<style data-fx="bnav-clean">.*?</style>', "", s, flags=re.S)
     removed = 0
     out = s
     for m in reversed(list(re.finditer(r"<style[^>]*>(.*?)</style>", s, re.S))):
@@ -110,7 +116,15 @@ def clean_page(path, apply_):
 
 def main(argv):
     apply_ = "--apply" in argv
-    paths = [a for a in argv if not a.startswith("--")] or DEFAULT
+    if "--all" in argv:
+        paths = []
+        for base in ("game", "ar/game", "fr/game"):
+            for f in sorted((ROOT / base).glob("*/index.html")):
+                if f.parent.name in BUILT_NEW:
+                    continue
+                paths.append(str(f.relative_to(ROOT)))
+    else:
+        paths = [a for a in argv if not a.startswith("--")] or DEFAULT
     for rel in paths:
         p = ROOT / rel
         if not p.exists():
