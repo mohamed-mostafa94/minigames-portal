@@ -323,17 +323,17 @@
    "cat": "arcade",
    "label": null,
    "title": {
-    "en": "Bomber Friends online – play Bomber Friends free in your browser",
-    "ar": "Bomber Friends عبر الإنترنت – العب Bomber Friends مجاناً في متصفحك",
-    "fr": "Bomber Friends en ligne – jouez à Bomber Friends gratuit, dans votre navigateur"
+    "en": "Bomb'Em online – play Bomb'Em free in your browser",
+    "ar": "Bomb'Em عبر الإنترنت – العب Bomb'Em مجاناً في متصفحك",
+    "fr": "Bomb'Em en ligne – jouez à Bomb'Em gratuit, dans votre navigateur"
    },
    "listed_in": [
     "arcade"
    ],
    "name": {
-    "en": "Bomber Friends",
-    "ar": "Bomber Friends",
-    "fr": "Bomber Friends"
+    "en": "Bomb'Em",
+    "ar": "Bomb'Em",
+    "fr": "Bomb'Em"
    }
   },
   {
@@ -1693,17 +1693,17 @@
    "cat": "puzzle",
    "label": null,
    "title": {
-    "en": "Happy Color Sort Puzzle online – play Happy Color Sort Puzzle free, no download",
-    "ar": "Happy Color Sort Puzzle عبر الإنترنت – العب Happy Color Sort Puzzle مجاناً وبدون تحميل",
-    "fr": "Happy Color Sort Puzzle en ligne – jouez à Happy Color Sort Puzzle gratuit, sans téléchargement"
+    "en": "Happy Color Sorting online – play Happy Color Sorting free, no download",
+    "ar": "Happy Color Sorting عبر الإنترنت – العب Happy Color Sorting مجاناً وبدون تحميل",
+    "fr": "Happy Color Sorting en ligne – jouez à Happy Color Sorting gratuit, sans téléchargement"
    },
    "listed_in": [
     "puzzle"
    ],
    "name": {
-    "en": "Happy Color Sort Puzzle",
-    "ar": "Happy Color Sort Puzzle",
-    "fr": "Happy Color Sort Puzzle"
+    "en": "Happy Color Sorting",
+    "ar": "Happy Color Sorting",
+    "fr": "Happy Color Sorting"
    }
   },
   {
@@ -2827,17 +2827,17 @@
    "cat": "action",
    "label": null,
    "title": {
-    "en": "Run & Jump Jumbo Runner online – play Run & Jump Jumbo Runner free, no download",
-    "ar": "Run & Jump Jumbo Runner عبر الإنترنت – العب Run & Jump Jumbo Runner مجاناً وبدون تحميل",
-    "fr": "Run & Jump Jumbo Runner en ligne – jouez à Run & Jump Jumbo Runner gratuit, sans téléchargement"
+    "en": "Jambo Runner online – play Jambo Runner free, no download",
+    "ar": "Jambo Runner عبر الإنترنت – العب Jambo Runner مجاناً وبدون تحميل",
+    "fr": "Jambo Runner en ligne – jouez à Jambo Runner gratuit, sans téléchargement"
    },
    "listed_in": [
     "action"
    ],
    "name": {
-    "en": "Run & Jump Jumbo Runner",
-    "ar": "Run & Jump Jumbo Runner",
-    "fr": "Run & Jump Jumbo Runner"
+    "en": "Jambo Runner",
+    "ar": "Jambo Runner",
+    "fr": "Jambo Runner"
    }
   },
   {
@@ -5879,14 +5879,14 @@
    "cat": "puzzle",
    "label": null,
    "name": {
-    "en": "Merge Cooking Game",
-    "ar": "Merge Cooking Game",
-    "fr": "Merge Cooking Game"
+    "en": "Merge Cooking Games",
+    "ar": "Merge Cooking Games",
+    "fr": "Merge Cooking Games"
    },
    "title": {
-    "en": "Merge Cooking Game",
-    "ar": "Merge Cooking Game",
-    "fr": "Merge Cooking Game"
+    "en": "Merge Cooking Games",
+    "ar": "Merge Cooking Games",
+    "fr": "Merge Cooking Games"
    },
    "listed_in": [
     "puzzle"
@@ -7760,14 +7760,14 @@
    "cat": "arcade",
    "label": null,
    "name": {
-    "en": "Save the Galaxy",
-    "ar": "Save the Galaxy",
-    "fr": "Save the Galaxy"
+    "en": "Save The Earth",
+    "ar": "Save The Earth",
+    "fr": "Save The Earth"
    },
    "title": {
-    "en": "Save the Galaxy",
-    "ar": "Save the Galaxy",
-    "fr": "Save the Galaxy"
+    "en": "Save The Earth",
+    "ar": "Save The Earth",
+    "fr": "Save The Earth"
    },
    "listed_in": [
     "arcade"
