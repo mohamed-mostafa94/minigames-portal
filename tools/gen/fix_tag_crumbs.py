@@ -12,7 +12,7 @@ import argparse, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("", "ar", "fr")
-LD = re.compile(r'"@type": "BreadcrumbList", "itemListElement": (\[.*?\])\}', re.S)
+LD = re.compile(r'"@type":\s*"BreadcrumbList"\s*,\s*"itemListElement":\s*(\[.*?\])\s*\}', re.S)
 
 
 def items(html):
@@ -52,7 +52,12 @@ def main():
             bar = nav(items(html))
             if not bar:
                 continue
-            new, k = re.subn(r"(<main[^>]*>)", r"\1" + bar.replace("\\", "\\\\"), html, count=1)
+            # most pages open the crumb inside <main>; the rebuilt tag shell has no <main>
+            # and puts the heading straight after the header, so that is the seam there.
+            anchor = r"(<main[^>]*>)"
+            if not re.search(anchor, html):
+                anchor = r"(</header>)"
+            new, k = re.subn(anchor, r"\1" + bar.replace("\\", "\\\\"), html, count=1)
             if not k:
                 continue
             n += 1
