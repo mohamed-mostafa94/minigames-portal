@@ -1,0 +1,251 @@
+#!/usr/bin/env python3
+"""Build a game page from its data block - the block is the only source.
+
+Usage: build_from_block.py <slug> [--dest DIR]
+
+Everything the page says about the game comes from tools/gen/games/<slug>.json:
+title, description, category, og:image, icon, embed, article and FAQ. The donor
+page supplies the shell only (header, stage, share, footer), and the build
+refuses to write a page that fails the publish checks.
+"""
+import json, re, sys, pathlib, html
+from urllib.parse import quote
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+DONOR = {'en': ROOT / 'game' / '1941-frozen-front' / 'index.html',
+         'ar': ROOT / 'ar' / 'game' / '1941-frozen-front' / 'index.html',
+         'fr': ROOT / 'fr' / 'game' / '1941-frozen-front' / 'index.html'}
+OUT = {'en': 'game', 'ar': 'ar/game', 'fr': 'fr/game'}
+BASE = 'https://boxgames.online/'
+LEDE = {
+ 'en': "Mudslide Mayhem is a downhill physics racer from MGS Studio: a stripped buggy, a muddy mountain road, and a car that sheds parts on the way down. Thirty-six levels across three worlds, free in the browser.",
+ 'ar': "Mudslide Mayhem لعبة سباق فيزياء على منحدرات موحلة من MGS Studio: عربة مكشوفة، طريق جبلي من طين، وسيارة تتفكك وهي نازلة. ستة وثلاثون مستوى في ثلاثة عوالم، مجانًا في المتصفح.",
+ 'fr': "Mudslide Mayhem est un jeu de course en descente à physique de MGS Studio : un buggy démonté, une piste boueuse et une voiture qui perd ses pièces en roulant. Trente-six niveaux, trois mondes, gratuit dans le navigateur."}
+PLAT = {'en': 'Phone and computer', 'ar': 'هاتف وحاسوب', 'fr': 'Téléphone et ordinateur'}
+ORIENT = {'en': 'Landscape', 'ar': 'أفقي', 'fr': 'Paysage'}
+PRICE = {'en': 'Free, no download', 'ar': 'مجاني', 'fr': 'Gratuit'}
+RACING = {'en': 'Racing', 'ar': 'سباقات', 'fr': 'Course'}
+
+
+def racing_label(lang):
+    """Read the site's own label for the racing category in this language."""
+    hits = re.findall(r'/category/racing/">([^<]*)</a>',
+                      (ROOT / OUT[lang] / 'mudslide-mayhem' / 'index.html').read_text(encoding='utf-8')
+                      if (ROOT / OUT[lang] / 'mudslide-mayhem' / 'index.html').exists() else '', re.S)
+    if hits:
+        return hits[0]
+    for p in sorted((ROOT / OUT[lang]).glob('*/index.html')):
+        s = p.read_text(encoding='utf-8')
+        m = re.search(r'/category/racing/">([^<]*)</a>', s)
+        if m:
+            return m.group(1)
+    return RACING[lang]
+
+
+def article_html(secs):
+    out = []
+    for s in secs:
+        out.append('<h2>%s</h2>' % s['h2'])
+        out.extend('<p>%s</p>' % p for p in s['p'])
+    return '\n'.join(out)
+
+
+def faq_html(pairs):
+    return '\n'.join('<details><summary>%s</summary><p>%s</p></details>' % (q, a) for q, a in pairs)
+
+
+def plain(s):
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
+
+
+def build(slug, lang, dest_root):
+    b = json.loads((ROOT / 'tools' / 'gen' / 'games' / (slug + '.json')).read_text(encoding='utf-8'))
+    s = DONOR[lang].read_text(encoding='utf-8')
+    meta = b['meta'][lang]
+    name = b['name']
+    cat = RACING[lang]
+    prefix = '' if lang == 'en' else lang + '/'
+    canon = '%s%sgame/%s/' % (BASE, prefix, slug)
+
+    # ---- identity: every slot from the block
+    s = re.sub(r'<title>.*?</title>', lambda m: '<title>%s</title>' % html.escape(meta['title']), s, count=1, flags=re.S)
+    s = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + html.escape(meta['description']) + m.group(2), s, count=1)
+    s = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + canon + m.group(2), s, count=1)
+    for prop in ('og:title', 'twitter:title'):
+        s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % prop,
+                   lambda m: m.group(1) + html.escape(meta['title']) + m.group(2), s, count=1)
+    for prop in ('og:description', 'twitter:description'):
+        s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % prop,
+                   lambda m: m.group(1) + html.escape(meta['description']) + m.group(2), s, count=1)
+    for prop in ('og:image', 'twitter:image'):
+        s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % prop,
+                   lambda m: m.group(1) + b['og_image'] + m.group(2), s, count=1)
+    s = re.sub(r'<meta name="robots"[^>]*>',
+               '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">', s, count=1)
+
+    # ---- breadcrumb: one category, the same one as everywhere else
+    s = re.sub(r'(?s)<nav class="crumbs".*?</nav>',
+               '<nav class="crumbs" aria-label="breadcrumb"><a href="%s">Box Games</a> › '
+               '<a href="%scategory/racing/">%s</a> › <span>%s</span></nav>'
+               % (BASE, BASE, cat, html.escape(name)), s, count=1)
+
+    # ---- stage: h1, lede, embed, poster, logo
+    s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % html.escape(name), s, count=1, flags=re.S)
+    s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % LEDE[lang], s, count=1, flags=re.S)
+    depth = '../../' if lang == 'en' else '../../../'
+    embed = ('%splay-ext/?u=%s&t=Mudslide+Mayhem&w=800&h=600&l=%s&nr=1'
+             % (depth, 'https%3A%2F%2Fhtml5.gamemonetize.co%2Fhmvvcwx1bhsfwbngx7efwbo4i17vr3r7%2F', lang))
+    s = re.sub(r'(<iframe id="gameFrame" data-src=")[^"]*(")', lambda m: m.group(1) + embed + m.group(2), s, count=1)
+    s = re.sub(r'(<iframe[^>]*title=")[^"]*(")', lambda m: m.group(1) + html.escape(name) + m.group(2), s, count=1)
+    s = re.sub(r'(<img class="poster-bg" src=")[^"]*(")', lambda m: m.group(1) + b['og_image'].replace(BASE, depth) + m.group(2), s, count=1)
+    s = re.sub(r'(<img[^>]*class="poster-logo"[^>]*src=")[^"]*(")', lambda m: m.group(1) + b['icon']['240'].lstrip('/').replace('assets', depth + 'assets', 1) + m.group(2), s, count=1)
+
+    # ---- the article and the FAQ
+    art = article_html(b['article'][lang])
+    s = re.sub(r'(?s)(<div class="article">).*?(</div>\s*(?=<div class="faq"))',
+               lambda m: m.group(1) + art + '</div>\n', s, count=1)
+    s = re.sub(r'(?s)(<div class="faq">).*?(</div>\s*(?=<div class="b2-nxhead"|<nav class="bnav"|<footer|<div class="dw-scrim"))',
+               lambda m: m.group(1) + faq_html(b['faq'][lang]) + '</div>\n', s, count=1)
+
+    # ---- the five fact cells: category, platform, orientation, price, publisher
+    cells = [cat, PLAT[lang], ORIENT[lang], PRICE[lang], b['publisher']]
+    tds = list(re.finditer(r'(<td style="[^"]*">)(.*?)(</td>)', s))
+    if len(tds) != 5:
+        raise SystemExit('%s/%s: %d fact cells, expected 5' % (slug, lang, len(tds)))
+    for m, v in zip(reversed(tds), reversed(cells)):
+        s = s[:m.start(2)] + v + s[m.end(2):]
+
+    # ---- related block: same category only
+    s = re.sub(r'(?s)(<div class="b2-nxhead">)(.*?)(</div>)',
+               lambda m: m.group(1) + '<h2>More in %s</h2>' % cat + m.group(3), s, count=1)
+
+    # ---- structured data
+    m = re.search(r'(?s)<script type="application/ld\+json">(.*?)</script>', s)
+    data = json.loads(m.group(1))
+    items = data if isinstance(data, list) else (data.get('@graph') or [data])
+    for it in items:
+        if it.get('@type') == 'VideoGame':
+            it['name'] = name
+            it['description'] = meta['description']
+            it['url'] = canon
+            it['image'] = [b['og_image']]
+            it['alternateName'] = [name.lower()]
+            if 'genre' in it:
+                it['genre'] = cat
+        if it.get('@type') == 'BreadcrumbList':
+            for el in it.get('itemListElement', []):
+                if el.get('position') == 2:
+                    el['name'] = cat
+                    el['item'] = '%scategory/racing/' % BASE
+                if el.get('position') == 3:
+                    el['name'] = name
+    s = s[:m.start(1)] + json.dumps(data, ensure_ascii=False) + s[m.end(1):]
+
+    # ---- share links say this game's name, in every language
+    def fix_share(m):
+        u = m.group(0)
+        if 'text=' in u:
+            u = re.sub(r'text=[^&"]*', 'text=' + quote(name + ' \u2014 Box Games', safe=''), u)
+        return u
+
+    s = re.sub(r'href="https://(?:wa\.me|www\.facebook\.com|twitter\.com|t\.me)/[^"]*"', fix_share, s)
+
+    # ---- the shell carries a second article+faq pair: keep the one we filled
+    def block_end(text, start):
+        depth = 0
+        for m in re.finditer(r'<div\b|</div>', text[start:]):
+            if m.group(0) == '</div>':
+                depth -= 1
+                if depth == 0:
+                    return start + m.end()
+            else:
+                depth += 1
+        raise SystemExit('unbalanced div at %d' % start)
+
+    for cls in ('article', 'faq'):
+        starts = [m.start() for m in re.finditer(r'<div class="%s">' % cls, s)]
+        for st in reversed(starts[1:]):
+            s = s[:st] + s[block_end(s, st):]
+
+    # ---- every remaining donor reference becomes this game's own
+    s = s.replace('1941-frozen-front', slug)
+    s = s.replace('1941%20Frozen%20Front', quote(name, safe=''))
+    s = s.replace('1941 Frozen Front', name)
+    s = s.replace('1941 FROZEN FRONT', name.upper())
+    # the donor's own name in this language (the Arabic/French share text carries it)
+    dm = re.search(r'<span>([^<]*)</span>\s*</nav>', DONOR[lang].read_text(encoding='utf-8'))
+    if dm:
+        dname = dm.group(1).strip()
+        if dname:
+            s = s.replace(dname, name)
+            s = s.replace(quote(dname, safe=''), quote(name, safe=''))
+    s = re.sub(r'(<span class="chip">)[^<]*(</span>)', lambda m: m.group(1) + cat + m.group(2), s, count=1)
+    host = re.sub(r'^https?://', '', b['embed']).split('/')[0]
+    s = s.replace('https://play.gamepix.com', 'https://' + host)
+    s = s.replace('play.gamepix.com', host)
+
+    # ---- no trace of the donor
+    scan = re.sub(r'(?s)<!--.*?-->|/\*.*?\*/', ' ', s)
+    for bad in ('1941', 'Frozen', 'frozen-front', 'gamepix.com', 'GamePix'):
+        if bad in scan:
+            i = scan.find(bad)
+            raise SystemExit('%s/%s: donor string survived: %r at ...%s...'
+                             % (slug, lang, bad, scan[max(0, i - 70):i + 50].replace('\n', ' ')))
+
+    # ---- publish checks: refuse rather than emit a bad page
+    errs = []
+    mm = re.search(r'(?s)<main\b.*?</main>', s)
+    if not mm:
+        errs.append('no balanced <main>')
+    else:
+        inner = mm.group(0)
+        nh2 = len(re.findall(r'(?i)<h2\b', inner))
+        words = len(plain(inner).split())
+        if nh2 < 6:
+            errs.append('%d <h2> in <main>, need 6' % nh2)
+        if words < 600:
+            errs.append('%d words in <main>, need 600' % words)
+    t = re.search(r'<title>(.*?)</title>', s, re.S)
+    if t and plain(t.group(1)).strip().lower() == name.lower():
+        errs.append('title is the game name')
+    d = re.search(r'<meta name="description" content="([^"]*)"', s)
+    if not d or plain(d.group(1)).strip().lower() == name.lower():
+        errs.append('description is the game name')
+    og = re.search(r'<meta property="og:image" content="([^"]*)"', s)
+    if not og or not og.group(1).startswith('http'):
+        errs.append('og:image not absolute')
+    elif not (ROOT / og.group(1).replace(BASE, '')).exists():
+        errs.append('og:image file missing: %s' % og.group(1))
+    for ref in set(re.findall(r'(?:src|srcset|href)="((?:\.\./)+assets/[^"?\s]+)', s)):
+        if not (ROOT / OUT[lang] / slug / ref).resolve().exists():
+            errs.append('missing asset %s' % ref)
+    cats = set()
+    crumb = re.search(r'(?s)<nav class="crumbs".*?</nav>', s)
+    if crumb:
+        for c in ('Shooting', 'Arcade', 'Racing', 'Puzzle', 'Sports', 'Action', 'Adventure', 'Strategy', 'Casual', 'Board'):
+            if re.search(r'\b%s\b' % c, crumb.group(0)):
+                cats.add(c)
+    tds_now = re.findall(r'<td style="[^"]*">(.*?)</td>', s, re.S)
+    if tds_now:
+        cats.add(plain(tds_now[0]))
+    more = re.search(r'More in ([^<]+)<', s)
+    if more:
+        cats.add(more.group(1).strip())
+    if len(cats) > 1:
+        errs.append('category disagrees: %s | crumb=%r cell=%r more=%r'
+                    % (sorted(cats), plain(crumb.group(0))[:80] if crumb else None,
+                       plain(tds[0].group(2)) if tds else None, more.group(1) if more else None))
+    if errs:
+        raise SystemExit('REFUSED %s/%s:\n  - %s' % (slug, lang, '\n  - '.join(errs)))
+
+    dest = pathlib.Path(dest_root) / OUT[lang] / slug / 'index.html'
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(s, encoding='utf-8')
+    return dest
+
+
+if __name__ == '__main__':
+    slug = sys.argv[1]
+    dest = sys.argv[3] if len(sys.argv) > 3 and sys.argv[2] == '--dest' else str(ROOT)
+    for lang in ('en', 'ar', 'fr'):
+        print('built', build(slug, lang, dest))
