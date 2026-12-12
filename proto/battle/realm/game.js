@@ -1306,7 +1306,7 @@ function audio() {
         for (let i = 1; i <= 6; i++) load('step', `step_${i}.ogg`);
         for (let i = 1; i <= 2; i++) load('whoosh', `whoosh_${i}.ogg`);
         load('ratchet', 'ratchet_1.ogg');
-        load('takbir_film', 'takbir_film.ogg?v=b48'); load('takbir_short', 'takbir_short.ogg?v=b48');   // the owner's own recording of the army's takbir
+        load('takbir_film', 'takbir_film.ogg?v=b52'); load('takbir_short', 'takbir_short.ogg?v=b52'); load('fall_roar', 'fall_roar.ogg?v=b52');   // the owner's own recording of the army's takbir
         SND.start(actx);
     } catch (e) { actx = null; }
     return actx;
@@ -2029,7 +2029,15 @@ function castleFalls(side) {
     S.fallen = side;
     const k = S.sides[side].keep;
     banner(side === 0 ? L('fallH0') : L('fallH1'), side === 0 ? L('fallP0', sideName(S.sides[1])) : L('fallP1', sideName(S.sides[1])));
-    if (side === 1) cheer(0, 9);
+    let waitForCheerUntil = 0;
+    if (side === 1) {
+        if (voiceOver('fall_roar', 0.95)) {
+            waitForCheerUntil = performance.now() + 3600 + (sfxBuf.takbir_short?.[0]?.duration || 0) * 1000;
+            setTimeout(() => cheer(0, 9), 3600);
+        }   // the roar first, the takbir as it dies
+        else cheer(0, 9);
+        for (const p of S.people) if (p.side === 0 && !p.dead && (p.role === 'soldier' || p.role === 'lord')) { p.cheerT = 13; p.path = null; }
+    }
     cam.goal = [k.x, k.z, 70];
     const list = S.buildings.filter(b => b.side === side && b.alive).sort((a, b) => Math.hypot(a.x - k.x, a.z - k.z) - Math.hypot(b.x - k.x, b.z - k.z));
     // the defenders who are left throw down their arms and run
@@ -2044,8 +2052,8 @@ function castleFalls(side) {
         }
         if (i % 9 === 0) fx('crash', k.x, k.z, 0.4, () => SND.crash(k.x, k.z));
         if (i < list.length) setTimeout(step, 260);
-        else if (side === 1 && liberates()) setTimeout(liberate, 1200);
-        else if (side === 1) setTimeout(victoryFilm, 1200);
+        else if (side === 1 && liberates()) setTimeout(liberate, Math.max(1200, waitForCheerUntil - performance.now()));
+        else if (side === 1) setTimeout(victoryFilm, Math.max(1200, waitForCheerUntil - performance.now()));
         else setTimeout(() => defeat(side, true), 1800);
     };
     setTimeout(step, 900);
@@ -3986,6 +3994,8 @@ function frame(now) {
     placeCamera();
     shakeTick(real);
     renderer.render(scene, camera);
+    // tell the brand screen the opening film is on screen (two frames drawn), so it can step aside
+    if (!window.__introDrawn) { const io = document.getElementById('intro'); if (!io || io.classList.contains('on') || S.sides[0]) { introFrames++; if (introFrames >= 2) window.__introDrawn = true; } }
     barT -= real;
     if (barT <= 0 && S.sides[0]) { barT = 0.5; fitBar(); refreshBar(); tickGoal(); if (!S.qb && PR.bank() > 0) { const gl = PR.takeBank(); S.glory += gl; toast(L('bankIn', gl)); } }
     if (!S.paused && !S.over && S.sides[0]) { autoT -= real; if (autoT <= 0) { autoT = 60; saveGame(); } }
@@ -4258,6 +4268,7 @@ function introWanted() {
     try { if (sessionStorage.getItem('resume') || sessionStorage.getItem('introSeen')) return false; } catch (e) { return false; }
     return true;
 }
+let introFrames = 0;
 function startIntro() {
     try { sessionStorage.setItem('introSeen', '1'); } catch (e) { /* storage off */ }
     audio();
