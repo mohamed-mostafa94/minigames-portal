@@ -1,12 +1,13 @@
 # snake-2026 (Snake 2026): full article for https://boxgames.online/game/snake-2026/
 
 ## English
-**Meta title:** Snake 2026: play the classic snake game online in the browser
-**Meta description:** Snake 2026 plays in the browser with two modes, Classic with walls and No walls, a score and a best score saved on your device. No download, free.
+**Meta title:** Snake 2026: play snake online with walls or without them
+**Meta description:** Snake 2026 is the snake game with two modes: Classic, where the walls end the run, and No walls, where the snake comes back on the other side. Free, no download.
 
-<h1>Snake 2026: play the classic snake game online in the browser</h1>
-<p>Snake 2026 is the snake game you already know, built to run in a browser tab. You steer a snake around a portrait board, eat apples to make it longer, and try not to run out of room. It is free, nothing downloads, and the first run starts from the opening screen with a single swipe.</p>
+<h1>Snake 2026: play snake online with walls or without them</h1>
+<p>Snake 2026 is the snake game with a choice the older one does not give you: before the run starts you pick Classic, where the walls end the run, or No walls, where the snake leaves one side of the board and comes back on the other. It runs in a browser tab, it is free, and nothing downloads.</p>
 <p>I played it on a phone-sized screen and on a wider one, in both modes, and lost more runs than I meant to on the same wall. What follows is what the game actually does: the two modes, what an apple is worth, how the pace changes, and how a run ends.</p>
+<p>Three snakes live on this site and they are not the same game. <a href="../../snake/">Snake</a> is the classic build, one board and one high score. <a href="../../snake-io-war/">Snake IO War</a> is the online one, and it asks you to turn the phone upright before it starts. This page is the two-mode version, with the walls-or-wrap choice and an interface that switches between Arabic and English inside the game.</p>
 
 <div class="shots-row">
 <figure><img src="../../assets/play/snake-2026-1.webp" width="820" height="1180" loading="lazy" alt="Snake 2026 opening screen on a phone with the heading Choose a mode and two buttons, Classic (walls) and No walls"><figcaption>The opening screen: pick Classic (walls) or No walls, then swipe or tap to start.</figcaption></figure>
@@ -65,12 +66,13 @@
 <p>Yes. A button at the top of the board switches the interface between Arabic and English while you play, and the choice stays for the next visit.</p>
 
 ## العربية
-**Meta title:** لعبة الثعبان 2026: العب لعبة الثعبان الكلاسيكية أونلاين في المتصفح
-**Meta description:** لعبة الثعبان 2026 تعمل في المتصفح بوضعين، كلاسيك بجدران وبلا جدران، مع نتيجة وأفضل نتيجة محفوظة على جهازك. بدون تحميل ومجانًا.
+**Meta title:** لعبة الثعبان 2026: العب الثعبان أونلاين بجدران أو بدونها
+**Meta description:** لعبة الثعبان 2026 فيها وضعان: كلاسيك حيث ينهي الجدار الجولة، وبلا جدران حيث يعود الثعبان من الجانب الآخر. مجانًا وبدون تحميل.
 
-<h1>لعبة الثعبان 2026: العب لعبة الثعبان الكلاسيكية أونلاين في المتصفح</h1>
-<p>لعبة الثعبان 2026 هي لعبة الثعبان التي تعرفها، لكنها مبنية لتعمل داخل علامة تبويب في المتصفح. تُحرّك الثعبان على لوحة طولية، وتأكل التفاح ليزيد طوله، وتحاول ألا يضيق بك المكان. اللعبة مجانية، ولا يوجد أي شيء تُحمّله على جهازك، وأول جولة تبدأ من شاشة البداية بسحبة واحدة على الشاشة.</p>
+<h1>لعبة الثعبان 2026: العب الثعبان أونلاين بجدران أو بدونها</h1>
+<p>لعبة الثعبان 2026 هي لعبة الثعبان التي تمنحك خيارًا لا تمنحه النسخة الأقدم: قبل أن تبدأ الجولة تختار كلاسيك، حيث ينهي الجدار الجولة، أو بلا جدران، حيث يخرج الثعبان من أحد جانبي اللوحة ويعود من الجانب الآخر. تعمل داخل علامة تبويب في المتصفح، وهي مجانية، ولا شيء يُحمَّل على جهازك.</p>
 <p>لعبتها على شاشة بحجم الهاتف وعلى شاشة أعرض، وفي الوضعين، وخسرت جولات أكثر مما نويت على الجدار نفسه. ما تجده فيما يلي هو ما تفعله اللعبة فعلًا: الوضعان، وقيمة كل تفاحة، وكيف تتغير السرعة، وكيف تنتهي الجولة.</p>
+<p>وعلى الموقع ثلاث لعبات ثعبان وليست اللعبة نفسها. <a href="../../snake/">الثعبان</a> هو البناء الكلاسيكي، لوحة واحدة وأفضل نتيجة واحدة. و<a href="../../snake-io-war/">Snake IO War</a> هي النسخة الأونلاين، وتطلب منك أن ترفع الهاتف مستقيمًا قبل أن تبدأ. وهذه الصفحة هي نسخة الوضعين، بخيار الجدران أو الالتفاف وواجهة تتبدل بين العربية والإنجليزية داخل اللعبة.</p>
 
 <div class="shots-row">
 <figure><img src="../../../assets/play/snake-2026-1.webp" width="820" height="1180" loading="lazy" alt="شاشة بداية لعبة الثعبان 2026 على الهاتف وفيها عنوان اختر وضعًا وزران: كلاسيك بجدران، وبلا جدران"><figcaption>شاشة البداية: اختر كلاسيك (جدران) أو بلا جدران، ثم اسحب أو اضغط لتبدأ.</figcaption></figure>
@@ -139,12 +141,13 @@
 <p>نعم. زر في أعلى اللوحة يبدّل الواجهة بين العربية والإنجليزية أثناء اللعب، ويبقى الاختيار محفوظًا في الزيارة التالية، ويشمل ذلك عناوين الشاشة وعباراتها.</p>
 
 ## Français
-**Meta title:** Snake 2026 : jouer au snake classique en ligne dans le navigateur
-**Meta description:** Snake 2026 se joue dans le navigateur avec deux modes, Classique avec murs et Sans murs, un score et un meilleur score gardés sur votre appareil. Sans téléchargement.
+**Meta title:** Snake 2026 : jouer au snake en ligne avec ou sans murs
+**Meta description:** Snake 2026 propose deux modes : Classique, où les murs terminent la partie, et Sans murs, où le serpent revient de l'autre côté. Gratuit, sans téléchargement.
 
-<h1>Snake 2026 : jouer au snake classique en ligne dans le navigateur</h1>
-<p>Snake 2026 est le jeu de snake que vous connaissez, construit pour tourner dans un onglet du navigateur. Vous guidez un serpent sur un plateau vertical, vous mangez des pommes pour l'allonger, et vous essayez de ne pas manquer de place. C'est gratuit, rien ne se télécharge, et la première partie démarre depuis l'écran d'ouverture avec un seul balayage du doigt.</p>
+<h1>Snake 2026 : jouer au snake en ligne avec ou sans murs</h1>
+<p>Snake 2026 est le jeu de snake avec un choix que l'ancienne version ne propose pas : avant de commencer, vous prenez Classique, où les murs terminent la partie, ou Sans murs, où le serpent sort d'un côté du plateau et revient de l'autre. Il tourne dans un onglet du navigateur, c'est gratuit, et rien ne se télécharge.</p>
 <p>J'y ai joué sur un écran de la taille d'un téléphone et sur un écran plus large, dans les deux modes, et j'ai perdu plus de parties que prévu contre le même mur. Ce qui suit décrit ce que le jeu fait vraiment : les deux modes, la valeur d'une pomme, la façon dont le rythme change et la façon dont une partie se termine.</p>
+<p>Trois serpents vivent sur ce site et ce ne sont pas les mêmes jeux. <a href="../../snake/">Snake</a> est la version classique, un plateau et un seul meilleur score. <a href="../../snake-io-war/">Snake IO War</a> est la version en ligne, et elle demande de redresser le téléphone avant de commencer. Cette page-ci est la version à deux modes, avec le choix des murs ou du passage d'un bord à l'autre et une interface qui bascule entre l'arabe et l'anglais dans le jeu.</p>
 
 <div class="shots-row">
 <figure><img src="../../../assets/play/snake-2026-1.webp" width="820" height="1180" loading="lazy" alt="Ecran d'ouverture de Snake 2026 sur téléphone avec le titre Choisir un mode et deux boutons, Classique avec murs et Sans murs"><figcaption>L'écran d'ouverture : choisissez Classique (murs) ou Sans murs, puis balayez ou touchez pour commencer.</figcaption></figure>
