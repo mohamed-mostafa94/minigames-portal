@@ -3,8 +3,8 @@
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
 import { mergeGeometries } from '../lib/BufferGeometryUtils.js';
-import * as W from './world.js?v=b41';
-import { createCrowd, createHerds } from './crowd.js?v=b41';
+import * as W from './world.js?v=b42';
+import { createCrowd, createHerds } from './crowd.js?v=b42';
 import { makeBuilding, materials, setStock } from './models.js?v=b12';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
@@ -13,7 +13,7 @@ import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './
 import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b36';
 import * as PR from './progress.js?v=b12';
-import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b41';
+import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b42';
 import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b36';
 function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
@@ -380,7 +380,7 @@ function addBuilding(side, kind, i0, j0, instant = false) {
     const b = { id: S.nextId++, side, kind, def, i0, j0, x, z, y, mesh, hp: hp0, maxHp: hp0, rise: instant ? 1 : 0, worker: null, alive: true,
         note: '', t: 0, grow: 0, busy: 0, cells };
     for (const [i, j] of cells) W.occ[W.idx(i, j)] = b.id;
-    S.buildings.push(b); byId.set(b.id, b); torchDirty = true;
+    S.buildings.push(b); byId.set(b.id, b); torchDirty = true; pathVer++;
     // a wall piece laid beside a gate: the gate turns to meet it
     if (kind === 'wall') for (const o of S.buildings) if (o.kind === 'gate' && o.side === side && Math.abs(o.i0 - i0) <= 3 && Math.abs(o.j0 - j0) <= 3) o.mesh.rotation.y = gateTurn(o.i0, o.j0, o.def.w, o.def.d);
     dressBuilding(b);
@@ -414,7 +414,7 @@ function doorOf(b) {
 }
 function removeBuilding(b, ruined = false) {
     if (!b.alive) return;
-    b.alive = false;
+    b.alive = false; pathVer++;
     if (b.boat) { scene.remove(b.boat.mesh); b.boat = null; }
     for (let i = sheep.length - 1; i >= 0; i--) if (sheep[i].fold === b) sheep.splice(i, 1);
     for (const [i, j] of b.cells) W.occ[W.idx(i, j)] = -1;
@@ -649,11 +649,59 @@ function passFor(p) {
         return (f & W.F_TREE) ? 0.4 : (f & W.F_FORD ? 1.5 : 0);
     };
 }
-function walkTo(p, x, z) {
-    const r = W.findPath(p.x, p.z, x, z, passFor(p));
-    p.path = r.pts; p.pi = 0; p.pathCells = r.cells;
+// Paths are shared out: each step of the game may look at so many cells, and a man whose turn has not come
+// waits a moment for his path (a whole army ordered to attack used to search all at once and freeze the
+// game for a second). Men setting out from the same spot to the same place share one search for a while.
+const PATH_BUDGET = 7000;
+let pathBudget = PATH_BUDGET, pathVer = 0;
+const pathQ = new Set(), pathCache = new Map();
+function pathKey(p, x, z) {
+    const [si, sj] = W.cellOf(p.x, p.z), [ti, tj] = W.cellOf(x, z);
+    const sh = Math.abs(ti - si) + Math.abs(tj - sj) > 40 ? 3 : 1;   // far off: men from the same quarter share a route
+    return p.side + '|' + (p.order === 'attack' ? 'a' : p.role === 'soldier' || p.role === 'lord' ? 's' : 'w') + '|' + (si >> sh) + ',' + (sj >> sh) + '|' + ti + ',' + tj;
+}
+function setPath(p, r, x, z) {
+    p.path = r.pts.slice(); p.pi = 0; p.pathCells = r.cells;
     if (!p.path.length) p.path = [[x, z]];
+}
+function walkTo(p, x, z, force = false) {
+    const key = pathKey(p, x, z), hit = pathCache.get(key);
+    if (hit && hit.ver === pathVer && S.t - hit.t < 4) { setPath(p, hit.r, x, z); p.pathWait = null; pathQ.delete(p); return hit.r.reached; }
+    if (!force && pathBudget <= 0 && p.role === 'soldier') {
+        // no effort left this step: he stands and his path comes in a later step
+        p.path = [[p.x, p.z]]; p.pi = 0; p.pathCells = null; p.pathWait = [x, z]; pathQ.add(p);
+        return true;
+    }
+    // soldiers search greedier (a near-best road found with far less effort): an army of them otherwise
+    // searched the whole map each time it was ordered against a walled castle
+    const sol = p.role === 'soldier' || p.role === 'lord';
+    const r = W.findPath(p.x, p.z, x, z, passFor(p), sol ? 14000 : 42000, sol ? 2.2 : 1.05);
+    pathBudget -= W.pathNodes;
+    pathCache.set(key, { r, t: S.t, ver: pathVer });
+    if (pathCache.size > 600) { const old = pathCache.keys().next().value; pathCache.delete(old); }
+    setPath(p, r, x, z); p.pathWait = null; pathQ.delete(p);
     return r.reached;
+}
+// can he walk straight from where he stands to (x, z)? water, buildings and walls in the way say no
+function lineClear(p, x, z) {
+    const pass = passFor(p), d = Math.hypot(x - p.x, z - p.z), n = Math.ceil(d / (W.CELL * 0.7));
+    for (let s = 1; s < n; s++) {
+        const [i, j] = W.cellOf(p.x + (x - p.x) * s / n, p.z + (z - p.z) * s / n);
+        if (!W.inGrid(i, j)) return false;
+        const c = pass(W.idx(i, j));
+        if (c < 0 || c >= 2) return false;
+    }
+    return true;
+}
+function pathTick() {
+    pathBudget = PATH_BUDGET;
+    for (const p of pathQ) {
+        if (pathBudget <= 0) break;
+        pathQ.delete(p);
+        if (p.dead || !p.pathWait) continue;
+        const [x, z] = p.pathWait;
+        walkTo(p, x, z, true);
+    }
 }
 // a queue of small steps is how every working man is run: walk here, work so long, call this
 const A = {
@@ -1485,8 +1533,9 @@ function soldierTick(p, dt, foes) {
         } else { p.chaseT = 0; p.chaseD = undefined; }
         if (d > reach) {
             if (d < 7 || !p.path || p.repath <= 0) {
-                if (d < 7) { p.path = [[t.x, t.z]]; p.pi = 0; p.pathCells = null; }
-                else { walkTo(p, t.x, t.z); p.repath = 1.2; }
+                // open ground between them: straight at him, no search needed
+                if (d < 7 || (d < 34 && lineClear(p, t.x, t.z))) { p.path = [[t.x, t.z]]; p.pi = 0; p.pathCells = null; p.repath = 0.4; }
+                else { walkTo(p, t.x, t.z); p.repath = 1.4 + Math.random() * 0.6; }
             }
             moveAlong(p, dt);
             p.fig.pose = 'stand';
@@ -3582,6 +3631,16 @@ function comeBack() {
 addEventListener('visibilitychange', () => { if (document.hidden) goAway(); else comeBack(); });
 addEventListener('blur', () => { if (document.hidden) goAway(); });
 window.__appPause = goAway; window.__appResume = comeBack;
+// the phone's back button: close what is open, pause a running game, or step back to the main menu;
+// false means there is nothing left to close and the app goes to the background
+window.__appBack = () => {
+    const open = (id) => { const el = document.getElementById(id); return el && el.classList.contains('on') ? el : null; };
+    if (S.sides[0] && !S.over) { pause(!S.paused); return true; }
+    if (open('qb')) { $('qb').classList.remove('on'); showMenu('main'); return true; }
+    if ($('newgame') && $('newgame').style.display !== 'none' && open('start')) { showMenu('main'); return true; }
+    if (open('intro')) { const s = $('intro-skip'); if (s) s.click(); return true; }
+    return false;
+};
 addEventListener('pagehide', () => saveGame());
 // the pause card
 // the dark «preparing the land» card: shown over a heavy step so the screen never goes blank or white
@@ -3722,6 +3781,7 @@ function frame(now) {
 }
 function simulate(dt) {
     S.t += dt;
+    pathTick();
     abilityAI(dt);
     if (!S.qb) battleTick(dt);
     if (S.giftT > 0) S.giftT -= dt;
@@ -3792,8 +3852,19 @@ function fleeCheck(p, foes, dt) {
 // men do not stand inside each other
 function separate() {
     const list = S.people.filter(p => !p.dead && !p.onWall && !p.climb && (p.role === 'soldier' || p.role === 'lord'));
-    for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
-        const a = list[i], b = list[j];
+    // men are sorted into metre squares and only neighbours are compared (all pairs grew with the square of the army)
+    const grid = new Map(), key = (x, z) => ((x + 512) | 0) * 4096 + ((z + 512) | 0);
+    for (const p of list) { const k = key(p.x, p.z); const c = grid.get(k); if (c) c.push(p); else grid.set(k, [p]); }
+    const pairs = [];
+    for (const a of list) {
+        const ax0 = (a.x + 512) | 0, az0 = (a.z + 512) | 0;
+        for (let u = -1; u <= 1; u++) for (let v = -1; v <= 1; v++) {
+            const c = grid.get((ax0 + u) * 4096 + az0 + v); if (!c) continue;
+            for (const b of c) if (b.id > a.id) pairs.push(a, b);
+        }
+    }
+    for (let q = 0; q < pairs.length; q += 2) {
+        const a = pairs[q], b = pairs[q + 1];
         const dx = b.x - a.x, dz = b.z - a.z, d = Math.hypot(dx, dz);
         if (d > 0.001 && d < 0.75) {
             // two men on the move slip past each other sideways instead of shoving to a stop

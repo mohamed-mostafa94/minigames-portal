@@ -270,7 +270,8 @@ function pop() {
     return top;
 }
 // passable(k) returns the extra cost of the cell, or -1 when it is closed
-export function findPath(sx, sz, tx, tz, passable, maxNodes = 42000) {
+export let pathNodes = 0;   // cells the last search looked at, so the game can share out its effort
+export function findPath(sx, sz, tx, tz, passable, maxNodes = 42000, hWeight = 1.05) {
     const [si, sj] = cellOf(sx, sz), [ti, tj] = cellOf(tx, tz);
     const start = idx(si, sj), goal = idx(ti, tj);
     run++;
@@ -278,7 +279,9 @@ export function findPath(sx, sz, tx, tz, passable, maxNodes = 42000) {
     G[start] = 0; Fh[start] = Math.hypot(ti - si, tj - sj); came[start] = -1; stamp[start] = run;
     push(start);
     let best = start, bestH = Fh[start], seen = 0;
+    pathNodes = 0;
     while (heap.length) {
+        pathNodes++;
         const k = pop();
         if (k === goal) { best = k; break; }
         if (++seen > maxNodes) break;
@@ -298,7 +301,7 @@ export function findPath(sx, sz, tx, tz, passable, maxNodes = 42000) {
             if (stamp[nk] !== run || g < G[nk]) {
                 stamp[nk] = run; G[nk] = g; came[nk] = k;
                 const hh = Math.hypot(ti - ni, tj - nj);
-                Fh[nk] = g + hh * 1.05;
+                Fh[nk] = g + hh * hWeight;
                 if (hh < bestH) { bestH = hh; best = nk; }
                 push(nk);
             }
@@ -633,6 +636,12 @@ export function mergeGeos(list) {
 
 export function buildForest(list) {
     const P = mergedTreeParts();
+    // a few leaf points come out of the shaping as NaN: zero them, or every patch's bounding sphere is NaN and
+    // the camera can no longer leave any patch out
+    for (const geo of Object.values(P)) if (geo && geo.attributes) {
+        for (const at of Object.values(geo.attributes)) { const a = at.array; for (let i = 0; i < a.length; i++) if (!Number.isFinite(a[i])) a[i] = 0; }
+        geo.computeBoundingSphere();
+    }
     const bark = new THREE.MeshStandardMaterial({ color: '#5a4430', roughness: 1 });
     const palmBark = new THREE.MeshStandardMaterial({ color: '#7a6346', roughness: 1 });
     const pineM = new THREE.MeshStandardMaterial({ color: '#3d5232', roughness: 0.95, flatShading: true, vertexColors: true });
