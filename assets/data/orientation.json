@@ -2,7 +2,7 @@
  "updated": "2026-12-13",
  "source": "measured: device-confirmed (alex) + rendered canvas (big-donuts-mania); the rest still being measured",
  "games": {
-  "alex-meets-ally-autumn": "landscape",
   "big-donuts-mania": "portrait"
- }
+ },
+ "note": "alex-meets-ally-autumn removed 2026-12-13: GamePix's own embed tells the player to turn the phone upright (portrait), which contradicts the device report that called it landscape; unconfirmed, so no prompt."
 }
