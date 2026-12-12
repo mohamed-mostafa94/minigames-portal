@@ -3,8 +3,8 @@
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
 import { mergeGeometries } from '../lib/BufferGeometryUtils.js';
-import * as W from './world.js?v=b42';
-import { createCrowd, createHerds } from './crowd.js?v=b42';
+import * as W from './world.js?v=b43';
+import { createCrowd, createHerds } from './crowd.js?v=b43';
 import { makeBuilding, materials, setStock } from './models.js?v=b12';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
@@ -13,8 +13,8 @@ import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './
 import * as SND from './sound.js?v=b36';
 import { createHeroes } from './hero.js?v=b36';
 import * as PR from './progress.js?v=b12';
-import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b42';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b36';
+import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust, createBeasts } from './life.js?v=b43';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b43';
 function sideName(sd) { return sd && sd.leader ? L('ld_' + sd.leader) : L('l_' + (sd ? sd.style : 'cr')); }
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
@@ -2026,8 +2026,41 @@ function defeat(side) {
     el.querySelector('h2').textContent = won ? L('won') : L('lost');
     el.querySelector('p').textContent = S.fallen !== undefined ? (won ? L('fallWon', sideName(S.sides[1])) : L('fallLost', sideName(S.sides[1]))) : won ? L('wonText2', sideName(S.sides[1])) : L('lostText2', sideName(S.sides[1]));
     if (won) PR.event('castleWin');
+    // won: carry the war on against a new lord with the same castle and army, or start again; lost: play again
+    $('war-on').style.display = won && !S.qb ? '' : 'none';
+    $('end-new').style.display = won && !S.qb ? '' : 'none';
+    $('again').style.display = won && !S.qb ? 'none' : '';
     el.classList.add('on');
 }
+// a new enemy where the fallen castle stood: his own castle, army and stores are kept, the new lord starts a
+// castle of his own on the ruins, a little stronger with every war won
+function continueWar() {
+    const old = S.sides[1];
+    S.warN = (S.warN || 1) + 1;
+    for (const p of S.people) if (p.side === 1) { p.dead = true; p.remove = true; }
+    for (const b of S.buildings.slice()) if (b.side === 1) { if (b.alive) removeBuilding(b); else if (b.mesh) scene.remove(b.mesh); }
+    S.buildings = S.buildings.filter(b => b.side !== 1);
+    const me = S.sides[0].leader || (S.sides[0].style === 'cr' ? 'richard' : 'saladin');
+    const pool = LEADERS.filter(l => l.id !== me && l.id !== old.leader);
+    const opp = pool.filter(l => l.style !== LDR[me].style), list = opp.length ? opp : pool;
+    const foe = list[Math.floor(Math.random() * list.length)].id;
+    setupSide(1, LDR[foe].style, true);
+    S.sides[1].leader = foe; S.sides[1].col = LDR[foe].col;
+    const extra = 1 + 0.3 * (S.warN - 1);   // each new lord brings more stores
+    for (const k of Object.keys(S.sides[1].res)) S.sides[1].res[k] = Math.round(S.sides[1].res[k] * extra);
+    // his men come home from the ruins
+    const r = S.sides[0].rally;
+    for (const p of S.people) if (p.side === 0 && !p.dead && p.role === 'soldier') { p.order = 'move'; p.goalB = null; p.targetB = null; p.target = null; walkTo(p, r[0] + (Math.random() - 0.5) * 10, r[1] + (Math.random() - 0.5) * 10); p.post = null; }
+    S.fallen = undefined; S.over = false; S.battle = null; S.sides[0].lost = false;
+    $('end').classList.remove('on');
+    pathVer++;
+    fillTabs(); fillMenu(); refreshBar();
+    const k = S.sides[0].keep; if (k) cam.goal = [k.x, k.z, 60];
+    banner(L('warNew', S.warN), L('warNewP', sideName(S.sides[1])));
+    saveGame();
+}
+$('war-on').onclick = () => continueWar();
+$('end-new').onclick = () => { $('end').classList.remove('on'); showMenu('new'); };
 
 // ---------------------------------------------------------------- the camera
 function seatOf(side) { const k = S.sides[side] && S.sides[side].keep; return k ? { x: k.x, z: k.z } : W.SEATS[side]; }
@@ -2894,7 +2927,7 @@ document.querySelectorAll('#start [data-side]').forEach(b => b.onclick = () => {
 $('go').onclick = () => {
     audio();
     if (QB) { openArmyPick(); return; }
-    if (castleMap !== W.MAP) {
+    if (S.over || castleMap !== W.MAP) {
         try { sessionStorage.setItem('castlego', JSON.stringify({ me: castleMe, foe: castleFoe })); sessionStorage.setItem('introSeen', '1'); sessionStorage.setItem('mapgo', castleMap); } catch (e) { /* storage off */ }
         const u = new URL(location.href); u.hash = ''; u.searchParams.delete('mode');
         u.searchParams.set('map', castleMap);
@@ -3264,6 +3297,14 @@ function battleTick(dt) {
     const def = 1 - B.att;
     const att = B.men.filter(p => !p.dead);
     const dk = S.sides[def].keep, dl = S.sides[def].lord, al = S.sides[B.att].lord;
+    // his own assault: beating the castle (its keep broken, its lord down, or his men holding the keep with no
+    // defender left near it) takes it, and the war is won
+    if (B.att === 0 && att.length && !S.qb) {
+        const near = (p) => dk && Math.hypot(p.x - dk.x, p.z - dk.z) < 26;
+        const holding = att.filter(near).length, defenders = S.people.filter(p => p.side === def && !p.dead && !p.down && p.role === 'soldier' && near(p)).length;
+        B.holdT = holding >= 4 && defenders === 0 ? (B.holdT || 0) + 0.5 : 0;
+        if ((dk && dk.hp <= 1) || (dl && dl.down) || B.holdT >= 8) { S.battle = null; castleFalls(def); return; }
+    }
     if (!att.length) endBattle(def);
     else if ((dk && dk.hp <= 1) || (dl && dl.down)) endBattle(B.att);
     else if (al && al.down) endBattle(def);
@@ -3561,7 +3602,7 @@ const SAVE_KEY = 'saladin-save-1';
 function saveGame(quiet = true) {
     if (!S.sides[0] || S.over || S.qb) return false;
     const data = {
-        v: 1, n: W.N, map: W.MAP, t: S.t, diff: S.diff, goalI, lang: LANG, glory: S.glory, record: S.record, lv: S.lv, battleN: S.battleN, giftT: S.giftT,
+        v: 1, n: W.N, map: W.MAP, warN: S.warN || 1, t: S.t, diff: S.diff, goalI, lang: LANG, glory: S.glory, record: S.record, lv: S.lv, battleN: S.battleN, giftT: S.giftT,
         sides: S.sides.map(sd => ({ leader: sd.leader, col: sd.col, style: sd.style, ai: sd.ai, res: sd.res, popularity: sd.popularity, tax: sd.tax, foodT: sd.foodT, armyT: sd.armyT, waveT: sd.waveT,
             plan: sd.plan, buildT: sd.buildT, waves: sd.waves || 0, towerN: sd.towerN || 0, rally: sd.rally, ring: sd.ring || null, lost: sd.lost })),
         buildings: S.buildings.filter(b => b.alive).map(b => [b.side, b.kind, b.i0, b.j0, Math.round(b.hp), +b.rise.toFixed(3), +(b.grow || 0).toFixed(3)]),
@@ -3576,6 +3617,7 @@ function savedGame() { try { const s = localStorage.getItem(SAVE_KEY); return s 
 function loadGame(data) {
     S.t = data.t;
     S.diff = data.diff || 'normal';
+    S.warN = data.warN || 1;
     if (data.lv) { S.glory = data.glory; S.record = data.record; S.lv = data.lv; S.battleN = data.battleN; S.giftT = data.giftT || 0; }
     data.sides.forEach((o, side) => {
         const sd = newSide(side, o.style, o.ai);
@@ -4121,4 +4163,4 @@ if (window.__boxgamesSplash === 'pending') {
 document.dispatchEvent(new Event('saladin-game-ready'));
 
 // a test hook: lets a script look at the state and step the clock
-window.__game = { renderer, scene, troopPortrait, TROOPS, upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };
+window.__game = { continueWar, renderer, scene, troopPortrait, TROOPS, upgrade, castleFalls, S, cam, begin, simulate, order, train, addSoldier, addMachine, useAbility, startPlace, commitPlace, placeProblem, addBuilding, findSpot, W, frameOnce: () => { animate(0.016); placeCamera(); renderer.render(scene, camera); } };
