@@ -2,18 +2,18 @@
 // walk every load from the work to the store, walls of fired brick, and a computer lord across
 // the river who builds the same way and comes for you.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import * as W from './world.js?v=b31';
-import { createCrowd, createHerds } from './crowd.js?v=b31';
-import { makeBuilding, materials, setStock } from './models.js?v=b31';
+import * as W from './world.js?v=b12';
+import { createCrowd, createHerds } from './crowd.js?v=b12';
+import { makeBuilding, materials, setStock } from './models.js?v=b12';
 const SIEGE = ['mangonel', 'springald', 'ballista'];
 const BREACH = ['ram', 'ladder', 'siegetower'];
 const NEWT = ['cav', 'slinger', 'naft', 'assassin'];
-import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b31';
-import * as SND from './sound.js?v=b31';
-import { createHeroes } from './hero.js?v=b31';
-import * as PR from './progress.js?v=b31';
-import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust } from './life.js?v=b31';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b31';
+import { DEF, RES, FOODS, WEAPONS, STORE_OF, CATS, TROOPS, SIDES, TAX } from './defs.js?v=b12';
+import * as SND from './sound.js?v=b12';
+import { createHeroes } from './hero.js?v=b12';
+import * as PR from './progress.js?v=b12';
+import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust } from './life.js?v=b12';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b12';
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
@@ -1840,6 +1840,7 @@ cv.addEventListener('contextmenu', e => e.preventDefault());
 cv.addEventListener('pointerdown', (e) => {
     audio();
     try { cv.setPointerCapture(e.pointerId); } catch (er) { /* a synthetic or lost pointer */ }
+    $('selbox').style.display = 'none';
     cam.goal = null;
     if (cine) { cine = false; $('cinebar').classList.remove('on'); }
     touches.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t0: performance.now(), btn: e.button, touch: e.pointerType !== 'mouse' });
@@ -1935,7 +1936,12 @@ function endPointer(e) {
     if (touches.size === 0) gesture = null;
 }
 cv.addEventListener('pointerup', endPointer);
-cv.addEventListener('pointercancel', (e) => { touches.delete(e.pointerId); gesture = null; });
+cv.addEventListener('pointercancel', (e) => { touches.delete(e.pointerId); if (gesture && gesture.box) finishBox(gesture.box); else $('selbox').style.display = 'none'; gesture = null; });
+// a finger lifted off the canvas (over a button, outside the window, or a cancelled touch) still ends the box
+for (const ev of ['pointerup', 'pointercancel', 'touchend', 'touchcancel']) addEventListener(ev, () => {
+    if (gesture && gesture.box) { const b = gesture.box; gesture = null; touches.clear(); finishBox(b); }
+    else if ($('selbox').style.display === 'block' && !(gesture && gesture.box)) $('selbox').style.display = 'none';
+}, true);
 cv.addEventListener('wheel', (e) => { cam.dist *= Math.exp(e.deltaY * 0.0012); e.preventDefault(); }, { passive: false });
 addEventListener('keydown', (e) => {
     const k = e.key.toLowerCase(), s = 4;
@@ -2574,7 +2580,19 @@ function applyQuality() {
     scene.traverse(o => { if (o.material) { const m = Array.isArray(o.material) ? o.material : [o.material]; m.forEach(x => { x.needsUpdate = true; }); } });
     renderer.setSize(innerWidth, innerHeight);
 }
+function applyLogo() {
+    const src = (typeof LANG !== 'undefined' ? LANG : document.documentElement.lang) === 'ar' ? 'img/logo-ar.jpg' : 'img/logo-en.jpg';
+    for (const id of ['menu-logo', 'intro-logo']) { const el = document.getElementById(id); if (el && !el.src.endsWith(src)) el.src = src; }
+}
+// the resource bar starts where the buttons end, however many buttons there are
+function fitBar() {
+    const t = $('tools'); if (!t) return;
+    const r = t.getBoundingClientRect();
+    $('bar').style.left = Math.round(r.right + 8) + 'px';
+}
+addEventListener('resize', () => setTimeout(fitBar, 60));
 function applyUi() {
+    setTimeout(() => { fitBar(); applyLogo(); }, 0);
     const ui = pref('ui', 'auto');
     document.body.classList.toggle('compact', ui === 'small' || ui === 'tiny' || (ui === 'auto' && Math.min(innerWidth, innerHeight) < 560));
     document.body.classList.toggle('tiny', ui === 'tiny');
@@ -3402,7 +3420,7 @@ function frame(now) {
     shakeTick(real);
     renderer.render(scene, camera);
     barT -= real;
-    if (barT <= 0 && S.sides[0]) { barT = 0.5; refreshBar(); tickGoal(); if (!S.qb && PR.bank() > 0) { const gl = PR.takeBank(); S.glory += gl; toast(L('bankIn', gl)); } }
+    if (barT <= 0 && S.sides[0]) { barT = 0.5; fitBar(); refreshBar(); tickGoal(); if (!S.qb && PR.bank() > 0) { const gl = PR.takeBank(); S.glory += gl; toast(L('bankIn', gl)); } }
     if (!S.paused && !S.over && S.sides[0]) { autoT -= real; if (autoT <= 0) { autoT = 60; saveGame(); } }
     toastT -= real; if (toastT <= 0) $('toast').className = '';
     requestAnimationFrame(frame);
@@ -3717,7 +3735,18 @@ function introTick(dt) {
 }
 $('intro-skip').onclick = (e) => { e.stopPropagation(); endIntro(); };
 $('intro-tap').onclick = () => startIntro();
-if (introWanted()) { $('intro').classList.add('on'); cam.tx = INTRO[0].tx; cam.tz = INTRO[0].tz; cam.dist = INTRO[0].dist; cam.pitch = INTRO[0].pitch; cam.yaw = INTRO[0].yaw; }
+if (introWanted()) {
+    cam.tx = INTRO[0].tx; cam.tz = INTRO[0].tz; cam.dist = INTRO[0].dist; cam.pitch = INTRO[0].pitch; cam.yaw = INTRO[0].yaw;
+    if (window.__boxgamesSplash) {
+        // brand first, film second: no title card in between; a tap during the brand still wakes the sound
+        addEventListener('pointerdown', () => audio(), { once: true, capture: true });
+        const begin0 = () => { $('intro').classList.add('on'); startIntro(); };
+        if (window.__boxgamesSplash === 'done') begin0();
+        else document.addEventListener('boxgames-splash-done', begin0, { once: true });
+    } else {
+        $('intro').classList.add('on');
+    }
+}
 else { $('intro').remove(); $('start').classList.add('on'); }
 if (QB) document.body.classList.add('qbmode');
 if (q.has('auto') && !QB) begin(q.get('auto') === 'cr' ? 'cr' : 'ay');

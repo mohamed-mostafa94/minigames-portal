@@ -1329,6 +1329,8 @@ proto/battle/sound.js
 proto/battle/three.module.js
 proto/battle/units.js
 proto/battle/castle.html
+proto/battle/img/logo-ar.jpg
+proto/battle/img/logo-en.jpg
 proto/battle/index.html
 proto/battle/realm/crowd.js
 proto/battle/realm/defs.js
