@@ -41,8 +41,32 @@ def square_fit(im):
     return canvas
 
 
+def valid_icon(path, n):
+    # A zero-byte WebP can survive an interrupted write and still be served as HTTP 200.
+    if not path.is_file() or path.stat().st_size == 0:
+        return False
+    try:
+        with Image.open(path) as im:
+            if im.format != 'WEBP' or im.size != (n, n): return False
+            im.load()
+        return True
+    except OSError:
+        return False
+
+
+def write_icon(im, path, n):
+    tmp = path.with_suffix('.tmp.webp')
+    try:
+        im.save(tmp, 'WEBP', quality=88, method=6)
+        if not valid_icon(tmp, n): raise OSError('invalid WebP output')
+        tmp.replace(path)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
 def one(slug):
-    if (OUT/('%s-240.webp'%slug)).exists() and (OUT/('%s-120.webp'%slug)).exists():
+    missing = [n for n in (240, 120) if not valid_icon(OUT/('%s-%d.webp'%(slug,n)), n)]
+    if not missing:
         return (slug,None)
     kind,url=source(slug)
     try:
@@ -59,17 +83,18 @@ def one(slug):
         w,h=im.size
         if min(w,h)<100: return (slug,'too small %dx%d'%(w,h))
         im=square_fit(im)
-        for n in (240,120):
-            MT.framed(im,n).save(OUT/('%s-%d.webp'%(slug,n)),'WEBP',quality=88,method=6)
+        for n in missing:
+            write_icon(MT.framed(im,n), OUT/('%s-%d.webp'%(slug,n)), n)
         return (slug,None)
     except Exception as e:
         return (slug,type(e).__name__+': '+str(e)[:50])
-slugs=[g['slug'] for g in cat]
-fails=[]
-with ThreadPoolExecutor(max_workers=24) as ex:
-    for slug,err in ex.map(one,slugs):
-        if err: fails.append((slug,err))
-print('slugs',len(slugs),'| ok',len(slugs)-len(fails),'| failed',len(fails))
-for s,e in fails[:15]: print('  FAIL',s,'|',e)
-json.dump(fails,open('/tmp/icon_fails.json','w'))
-print('files on disk',len(list(OUT.glob('*.webp'))))
+if __name__ == '__main__':
+    slugs=[g['slug'] for g in cat]
+    fails=[]
+    with ThreadPoolExecutor(max_workers=24) as ex:
+        for slug,err in ex.map(one,slugs):
+            if err: fails.append((slug,err))
+    print('slugs',len(slugs),'| ok',len(slugs)-len(fails),'| failed',len(fails))
+    for s,e in fails[:15]: print('  FAIL',s,'|',e)
+    json.dump(fails,open('/tmp/icon_fails.json','w'))
+    print('files on disk',len(list(OUT.glob('*.webp'))))
