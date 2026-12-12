@@ -43,3 +43,7 @@
   X-Robots-Tag: noindex
 /proto/battle/*
   X-Robots-Tag: noindex
+
+# Arrow Maze build: the filename carries the deploy hash, so a long cache is safe
+/from-box-games/arrowmiz/build/arrowmaze-*
+  Cache-Control: public, max-age=31536000, immutable
