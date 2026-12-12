@@ -171,9 +171,12 @@ def build(slug, lang, dest_root):
     from PIL import Image as _Im
     _shot = ROOT / b['og_image'].replace(BASE, '')
     _w, _h = _Im.open(_shot).size if _shot.exists() else (1600, 1200)
-    s = re.sub(r'<img class="poster-bg"(?![^>]*poster-bg-blur)[^>]*>',
-               lambda m: '<img class="poster-bg" src="%s" width="%d" height="%d" alt="" aria-hidden="true" decoding="async">'
-               % (b['og_image'].replace(BASE, depth), _w, _h), s, count=1)
+    def poster_image(m):
+        return ('<img class="%s" src="%s" width="%d" height="%d" alt="" aria-hidden="true" decoding="async">'
+                % (m.group(1), b['og_image'].replace(BASE, depth), _w, _h))
+
+    # CSS supplies the blur; reuse the verified art for both layers instead of emitting a missing donor path.
+    s = re.sub(r'<img class="(poster-bg(?: poster-bg-blur)?)"[^>]*>', poster_image, s)
     s = re.sub(r'(<img[^>]*class="poster-logo"[^>]*src=")[^"]*(")', lambda m: m.group(1) + b['icon']['240'].lstrip('/').replace('assets', depth + 'assets', 1) + m.group(2), s, count=1)
 
     # ---- the article and the FAQ
