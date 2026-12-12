@@ -10,7 +10,6 @@
     font-family: "Noto Kufi Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif; -webkit-user-select: none; user-select: none; }
   canvas { display: block; touch-action: none; }
   button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-
   #studio-splash { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; pointer-events: auto; background: radial-gradient(ellipse at 50% 42%, #2d251b, #151411 62%, #0c0e10); text-align: center; transition: opacity .24s ease; }
   #studio-splash[hidden] { display: none; }
   #studio-splash.leaving { opacity: 0; }
@@ -241,6 +240,9 @@
   body.compact #menu[data-tab=army] .item span, body.compact #menu[data-tab=siege] .item span { font-size: 10.5px; }
   body.compact #menu[data-tab=army] .item small, body.compact #menu[data-tab=siege] .item small { font-size: 8.5px; }
   #bar { overflow: hidden; }
+  #menu .item img.pt { grid-row: 1 / span 4; width: 52px; height: 52px; object-fit: contain; margin: -4px -2px; filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
+  body.compact #menu .item img.pt { width: 42px; height: 42px; } body.tiny #menu .item img.pt { width: 30px; height: 30px; }
+  #selbar button img.pt { width: 26px; height: 26px; object-fit: contain; vertical-align: middle; margin: -6px 0 -6px 2px; }
   #menu[data-tab=army] .item, #menu[data-tab=siege] .item { width: 128px; } body.compact #menu[data-tab=army] .item, body.compact #menu[data-tab=siege] .item { width: 100px; }
   body.tiny #menu[data-tab=army] .item, body.tiny #menu[data-tab=siege] .item { width: 88px; height: 44px; }
   .qbrow { display: flex; align-items: center; gap: 8px; padding: 4px 0; border-bottom: 1px solid rgba(141,118,80,.35); } .qbrow span { flex: 1; text-align: start; } .qbrow small { opacity: .7; }
@@ -298,7 +300,7 @@
   </div>
 </div>
 <script>
-// the boxgames.online brand holds about five seconds in place of the Saladin title card, once per
+// the boxgames.online brand holds about three seconds in place of the Saladin title card, once per
 // session; it cannot be tapped away, and when it leaves, the opening film starts by itself
 (() => {
   const splash = document.getElementById('studio-splash');
@@ -377,6 +379,6 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b32"></script>
+<script type="module" src="./realm/game.js?v=b33"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@ import * as SND from './sound.js?v=b12';
 import { createHeroes } from './hero.js?v=b12';
 import * as PR from './progress.js?v=b12';
 import { createFish, createFlocks, graze, boatModel, createWeather, cityModel, createDust } from './life.js?v=b12';
-import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b12';
+import { L, LANG, LANGS, setLang, paint, dir as textDir } from './i18n.js?v=b33';
 const bn = k => k === 'worship' ? L(S.sides[0] && S.sides[0].style === 'cr' ? 'b_church' : 'b_mosque') : L('b_' + k), rn = r => L('r_' + r), tn = t => L(SIEGE.includes(t) ? 'tr_' + t : 'tr_' + t), lordOf = st => L('l_' + st);
 const infoOf = k => { const v = L('i_' + k); return v === 'i_' + k ? '' : v; };
 
@@ -420,13 +420,54 @@ function addPerson(side, role, x, z, fig = 'peasant') {
 }
 function setFig(p, name) { crowd.swap(p.fig, name); }
 // the look of a soldier follows his line's level and the armour: level 3 veterans, level 5 elite
+// ---------------------------------------------------------------- troop portraits
+// each kind of soldier drawn once, from the game's own figure (or engine), into a small picture for the buttons
+const portraitCache = {};
+let portraitRig = null;
+function troopPortrait(troop) {
+    const tr = TROOPS[troop]; if (!tr || !S.sides[0]) return '';
+    const name = tr.model ? 'm:' + tr.model : figFor(0, troop);
+    const key = name + ':' + S.sides[0].style;
+    if (portraitCache[key]) return portraitCache[key];
+    try {
+        if (!portraitRig) {
+            const sc = new THREE.Scene();
+            sc.add(new THREE.HemisphereLight('#fff6e0', '#7a6a56', 2.6));
+            const dl = new THREE.DirectionalLight('#ffffff', 3.2); dl.position.set(2.5, 4, 3.5); sc.add(dl); const fl = new THREE.DirectionalLight('#ffe2b0', 1.2); fl.position.set(-3, 2, 2); sc.add(fl);
+            portraitRig = { sc, crowd: createCrowd(sc), cam: new THREE.PerspectiveCamera(28, 1, 0.1, 80), rt: new THREE.WebGLRenderTarget(128, 128, { samples: 4 }) };
+        }
+        const R = portraitRig;
+        let f = null, m = null, h = 1.8;
+        if (tr.model) { m = makeBuilding(tr.model, S.sides[0].style); m.rotation.y = -0.6; R.sc.add(m); const bb = new THREE.Box3().setFromObject(m); h = Math.max(1.5, bb.max.y); }
+        else {
+            f = R.crowd.add(name, 0, 0, 0); f.rot = -0.45; f.pose = 'guard'; f.walk = 0; f.size = 1; f.idle = 0;
+            if (tr.mounted) h = 2.7;
+            R.crowd.update(R.cam);
+        }
+        const dist = tr.model ? h * 2.4 + 2.5 : h * 1.75;
+        R.cam.position.set(0, h * 0.66, dist); R.cam.lookAt(0, h * 0.52, 0); R.cam.updateMatrixWorld();
+        if (f) R.crowd.update(R.cam);
+        const prevT = renderer.getRenderTarget(), prevC = renderer.getClearColor(new THREE.Color()), prevA = renderer.getClearAlpha(), sh = renderer.shadowMap.enabled;
+        renderer.shadowMap.enabled = false;
+        renderer.setRenderTarget(R.rt); renderer.setClearColor(0x000000, 0); renderer.clear(); renderer.render(R.sc, R.cam);
+        const buf = new Uint8Array(128 * 128 * 4); renderer.readRenderTargetPixels(R.rt, 0, 0, 128, 128, buf);
+        renderer.setRenderTarget(prevT); renderer.setClearColor(prevC, prevA); renderer.shadowMap.enabled = sh;
+        if (f) R.crowd.remove(f); if (m) R.sc.remove(m);
+        const c = document.createElement('canvas'); c.width = c.height = 128;
+        const x = c.getContext('2d'), img = x.createImageData(128, 128);
+        for (let y = 0; y < 128; y++) img.data.set(buf.subarray((127 - y) * 512, (128 - y) * 512), y * 512);
+        x.putImageData(img, 0, 0);
+        return (portraitCache[key] = c.toDataURL('image/png'));
+    } catch (e) { return (portraitCache[key] = ''); }
+}
+function troopPic(t) { const u = troopPortrait(t); return u ? `<img class="pt" src="${u}" alt="">` : `<i>${SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️')}</i>`; }
 function figFor(side, troop) {
     const base = TROOPS[troop].fig[S.sides[side].style];
     if (!/^(ay|cr)-/.test(base) || /lord/.test(base)) return base;
     const tier = Math.max(lvOf(side, troop), lvOf(side, 'armor'));
     return tier >= 5 ? base + '++' : tier >= 3 ? base + '+' : base;
 }
-function refit(side) { for (const p of S.people) if (p.side === side && !p.dead && p.role === 'soldier' && TROOPS[p.troop]) { const f = figFor(side, p.troop); if (p.fig.name !== f) setFig(p, f); } }
+function refit(side) { if (side === 0) for (const k in portraitCache) delete portraitCache[k]; for (const p of S.people) if (p.side === side && !p.dead && p.role === 'soldier' && TROOPS[p.troop]) { const f = figFor(side, p.troop); if (p.fig.name !== f) setFig(p, f); } }
 // a castle that is upgraded shows it: banners on the keep, a gilded finial, hangings; pennants on the walls and towers
 function dressBuilding(b) {
     if (!b.mesh || !b.alive) return;
@@ -2282,7 +2323,7 @@ function fillSelBar() {
     const icon = t => SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️');
     const num = t => SIEGE.includes(t) || BREACH.includes(t) ? by[t] : menN(by[t]);
     const html = `<button data-st="*" class="${selTypes.size ? '' : 'on'}">${L('selAll')} <b>${menN(all.length)}</b></button>` +
-        Object.keys(by).map(t => `<button data-st="${t}" class="${selTypes.has(t) ? 'on' : ''}">${icon(t)} ${tn(t)} <b>${num(t)}</b></button>`).join('') +
+        Object.keys(by).map(t => `<button data-st="${t}" class="${selTypes.has(t) ? 'on' : ''}">${troopPortrait(t) ? `<img class="pt" src="${troopPortrait(t)}" alt="">` : icon(t)} ${tn(t)} <b>${num(t)}</b></button>`).join('') +
         `<button data-st="x" class="x">✖</button><small>${boxSel ? L('selBoxHint') : L('selHint')}</small>`;
     if (el.dataset.sig === html) return;
     el.dataset.sig = html; el.innerHTML = html; el.classList.add('on');
@@ -2386,7 +2427,7 @@ function fillMenu() {
         const sep = '<span class="msep"></span>';
         const qbBtns = S.qb ? Object.keys(QB_COST).filter(t => isHeavy(t) === heavyTab).map(t => {
             const c = QB_COST[t] * qbMany, can = S.qb.sup[0] >= QB_COST[t], n = Math.floor(S.qb.sup[0] / QB_COST[t]);
-            return `<button class="item tr ${can ? '' : 'poor'}" data-raise="${t}"><i>${SICON[t] || (TROOPS[t].weapon ? RES[TROOPS[t].weapon].icon : '⚔️')}</i><span>${tn(t)}</span><small>📦 ${c}</small><em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
+            return `<button class="item tr ${can ? '' : 'poor'}" data-raise="${t}">${troopPic(t)}<span>${tn(t)}</span><small>📦 ${c}</small><em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
         }).join('') : '';
         // every troop says plainly what it needs and what is missing, and where that comes from
         const idleN = S.people.filter(p => p.side === 0 && p.role === 'peasant' && !p.dead && !p.reserved).length;
@@ -2404,7 +2445,7 @@ function fillMenu() {
             const ok = hasBar && idleN > 0 && canAfford(0, need);
             const ic = tr.cost ? SICON[t] : RES[tr.weapon].icon;
             const n = canN(need);
-            return `<button class="item tr ${ok ? '' : 'poor'}" data-train="${t}"><i>${ic}</i><span>${tn(t)}</span><small>${costText(need)}</small>${why(need)}<em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
+            return `<button class="item tr ${ok ? '' : 'poor'}" data-train="${t}">${troopPic(t)}<span>${tn(t)}</span><small>${costText(need)}</small>${why(need)}<em class="can ${n ? '' : 'zero'}">${n}</em></button>`;
         }).join('');
         const html = cmds + sep + qbBtns + troops;
         // the same buttons are left alone, so a finger on one is not lost when the bar refreshes

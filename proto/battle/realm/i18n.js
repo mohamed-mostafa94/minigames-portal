@@ -400,8 +400,8 @@ const T = {
     popShort: ['السكان', 'people', 'habitants', '人口', '人口', 'penduduk'],
     moodShort: ['الرضا', 'mood', 'humeur', '民心', '人気', 'suasana'],
     tNeedCost: ['محتاج: {0}', 'Needs: {0}', 'Il faut : {0}', '需要：{0}', '必要：{0}', 'Butuh: {0}'],
-    tr_cav: ['فارس', 'Cavalry', 'Cavalier', '骑兵', '騎兵', 'Kavaleri'], tr_slinger: ['مقلاعجي', 'Slinger', 'Frondeur', '投石兵', '投石兵', 'Pengumban'],
-    tr_naft: ['رامي النار', 'Fire thrower', 'Lanceur de feu', '火罐手', '火炎投げ', 'Pelempar api'], tr_assassin: ['الحشّاش', 'Assassin', 'Assassin', '刺客', '暗殺者', 'Pembunuh'],
+    tr_cav: ['الفرسان', 'Horsemen', 'Cavaliers', '骑兵', '騎兵', 'Pasukan berkuda'], tr_slinger: ['جنود المقلاع', 'Slingers', 'Frondeurs', '投石兵', '投石兵', 'Pengumban'],
+    tr_naft: ['جنود النار', 'Fire throwers', 'Lanceurs de feu', '火罐兵', '火炎兵', 'Pelempar api'], tr_assassin: ['جنود الخنجر', 'Dagger men', 'Hommes au poignard', '匕首兵', '短剣兵', 'Prajurit belati'],
     ti_cav: ['على حصان، أسرع واحد في الجيش، ورمحه طويل يكسر الصفوف', 'On horseback: the fastest in the army, his long lance breaks lines', 'À cheval : le plus rapide, sa lance brise les rangs', '骑马：全军最快，长枪冲破阵线', '騎乗：最速、長槍で隊列を崩す', 'Berkuda: tercepat, tombak panjangnya memecah barisan'],
     ti_slinger: ['رخيص، بيرمي حجارة من بعيد (طوبتين للواحد)', 'Cheap, hurls stones from afar (two bricks each)', 'Bon marché, lance des pierres (deux briques)', '便宜，远距离投石（每人两块砖）', '安価、遠くから石を投げる（レンガ2）', 'Murah, melempar batu dari jauh (dua bata)'],
     ti_naft: ['بيرمي قدور نار بتولّع في العدو وتحرق اللي حواليه', 'Throws pots of fire that set the enemy and those near alight', 'Lance des pots de feu qui embrasent l’ennemi', '投掷火罐，点燃敌人及周围的人', '火の壺を投げ、敵と周囲を燃やす', 'Melempar kendi api yang membakar musuh di sekitarnya'],
@@ -491,8 +491,8 @@ const T = {
     ti_archer: ['بيضرب من بعيد، حطّه ورا السور', 'Shoots from afar, keep him behind walls', 'Tire de loin, derrière les remparts', '远程射击，放在城墙后', '遠くから射る。城壁の後ろに', 'Menembak dari jauh, taruh di balik tembok'],
     ti_sword: ['أقوى مقاتل، غالي ومحتاج حديد', 'Strongest fighter, costly, needs iron', 'Le plus fort, coûteux, il faut du fer', '最强战士，昂贵，需要铁', '最強だが高価、鉄が必要', 'Petarung terkuat, mahal, butuh besi'],
     // ---- soldiers, sides, taxes
-    tr_spear: ['رمّاح', 'Spearman', 'Lancier', '长矛兵', '槍兵', 'Prajurit tombak'], tr_archer: ['رامي', 'Archer', 'Archer', '弓箭手', '弓兵', 'Pemanah'],
-    tr_sword: ['سيّاف', 'Swordsman', 'Épéiste', '剑士', '剣士', 'Pendekar pedang'], tr_lord: ['القائد', 'Lord', 'Seigneur', '领主', '領主', 'Panglima'],
+    tr_spear: ['جنود الرمح', 'Spear soldiers', 'Lanciers', '长矛兵', '槍兵', 'Prajurit tombak'], tr_archer: ['جنود الرماية', 'Archers', 'Archers', '弓箭手', '弓兵', 'Pemanah'],
+    tr_sword: ['جنود السيف', 'Sword soldiers', 'Épéistes', '剑士', '剣士', 'Prajurit pedang'], tr_lord: ['القائد', 'Lord', 'Seigneur', '领主', '領主', 'Panglima'],
     s_ay: ['الأيوبيون', 'Ayyubids', 'Ayyoubides', '阿尤布王朝', 'アイユーブ朝', 'Ayyubiyah'], s_cr: ['الصليبيون', 'Crusaders', 'Croisés', '十字军', '十字軍', 'Tentara Salib'],
     l_ay: ['صلاح الدين', 'Saladin', 'Saladin', '萨拉丁', 'サラディン', 'Salahuddin'], l_cr: ['ريتشارد قلب الأسد', 'Richard the Lionheart', 'Richard Cœur de Lion', '狮心王理查', '獅子心王リチャード', 'Richard si Hati Singa'],
     tax0: ['من غير ضرايب', 'No tax', 'Sans impôt', '免税', '無税', 'Tanpa pajak'], tax1: ['ضرايب عادية', 'Normal tax', 'Impôt normal', '普通税', '通常の税', 'Pajak normal'], tax2: ['ضرايب عالية', 'High tax', 'Impôt élevé', '重税', '重税', 'Pajak tinggi']
