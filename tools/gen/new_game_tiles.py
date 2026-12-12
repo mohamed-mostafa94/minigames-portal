@@ -22,11 +22,25 @@ VER = "v11"
 QUALITY = 82
 
 
+GM = re.compile(r"gamemonetize\.co/([a-z0-9]+)/")
+
+
 def gid(slug):
-    m = re.search(r"gamemonetize\.co/([a-z0-9]+)/", SPECS[slug]["embed"])
+    m = GM.search(SPECS[slug]["embed"])
     if not m:
         raise ValueError("no gamemonetize id")
     return m.group(1)
+
+
+def is_gamemonetize(slug):
+    """A slug whose embed is not GameMonetize has no id to fetch from here.
+
+    Its art comes from its own platform (GamePix: img.gamepix.com/games/<slug>/icon/<slug>.png).
+    Before this the step raised on the first such slug and took the whole rebuild down:
+    screw-sort-3d-screw-puzzle is a GamePix game with no tiles, and one slug stopped a build
+    of 1,900 files.
+    """
+    return bool(GM.search(SPECS[slug]["embed"]))
 
 
 def has_tiles(slug):
@@ -40,6 +54,14 @@ def main(slugs):
         if not slugs:
             print("tiles: every SPECS slug already has both files")
             return
+    # never raise on a slug this step cannot serve: name it and move on
+    foreign = [s for s in slugs if not is_gamemonetize(s)]
+    for s in foreign:
+        print("%-34s not GameMonetize - icon comes from its own platform, skipped" % s)
+    slugs = [s for s in slugs if s not in foreign]
+    if not slugs:
+        print("tiles: nothing left for this step")
+        return
     for slug in slugs:
         small = ICONS / ("%s-120.%s.webp" % (slug, VER))
         big = ICONS / ("%s-240.%s.png" % (slug, VER))
