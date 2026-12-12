@@ -46,6 +46,16 @@ def _display_name(slug, lang):
     return slug.replace('-', ' ').title()
 
 
+def category_label(lang, cat_slug):
+    """Read the site's own label for this category in this language, from a page that links to it."""
+    pat = re.compile(r'/category/%s/">([^<]*)</a>' % re.escape(cat_slug))
+    for p in sorted((ROOT / OUT[lang]).glob('*/index.html')):
+        m = pat.search(p.read_text(encoding='utf-8'))
+        if m:
+            return m.group(1)
+    return cat_slug.replace('-', ' ').title()
+
+
 def racing_label(lang):
     """Read the site's own label for the racing category in this language."""
     hits = re.findall(r'/category/racing/">([^<]*)</a>',
@@ -82,7 +92,8 @@ def build(slug, lang, dest_root):
     s = DONOR[lang].read_text(encoding='utf-8')
     meta = b['meta'][lang]
     name = b['name']
-    cat = RACING[lang]
+    cat_slug = (b.get('category') or 'Racing').strip().lower()
+    cat = category_label(lang, cat_slug)
     prefix = '' if lang == 'en' else lang + '/'
     canon = '%s%sgame/%s/' % (BASE, prefix, slug)
 
@@ -127,7 +138,10 @@ def build(slug, lang, dest_root):
                lambda m: m.group(1) + faq_html(b['faq'][lang]) + '</div>\n', s, count=1)
 
     # ---- the five fact cells: category, platform, orientation, price, publisher
-    cells = [cat, PLAT[lang], ORIENT[lang], PRICE[lang], b['publisher']]
+    plat = b.get('platform') or ''
+    plat_cell = {'en': plat, 'ar': {'Computer': 'حاسوب', 'Phone and computer': 'هاتف وحاسوب'}.get(plat, plat),
+                 'fr': {'Computer': 'Ordinateur', 'Phone and computer': 'Téléphone et ordinateur'}.get(plat, plat)}[lang] if plat else PLAT[lang]
+    cells = [cat, plat_cell, ORIENT[lang], PRICE[lang], b.get('developer') or b['publisher']]
     tds = list(re.finditer(r'(<td style="[^"]*">)(.*?)(</td>)', s))
     if len(tds) != 5:
         raise SystemExit('%s/%s: %d fact cells, expected 5' % (slug, lang, len(tds)))
@@ -153,7 +167,7 @@ def build(slug, lang, dest_root):
 
     # ---- related cards from this page's own category, or no related block at all
     cat_slugs = [g['slug'] for g in json.loads((ROOT / 'tools' / 'gen' / 'catalogue.json').read_text(encoding='utf-8'))['games']
-                 if g.get('cat') == 'racing' and g['slug'] != slug][:5]
+                 if g.get('cat') == cat_slug and g['slug'] != slug][:5]
     if cat_slugs:
         cards = ''.join('<a href="%sgame/%s/"><img loading="lazy" src="%sassets/icons/v2/%s-120.webp" alt="" '
                         'width="38" height="38" decoding="async"><span><b>%s</b><i>%s</i></span></a>'

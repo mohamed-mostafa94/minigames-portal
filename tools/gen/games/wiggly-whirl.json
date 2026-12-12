@@ -1,0 +1,263 @@
+{
+ "slug": "wiggly-whirl",
+ "name": "Wiggly Whirl",
+ "publisher": "BestCrazyGames",
+ "developer": "BestCrazyGames",
+ "category": "Puzzle",
+ "platform": "Computer",
+ "embed": "https://html5.gamemonetize.co/hspzzz6vd9u4bjigt0whgjtyn4uinm8s/",
+ "og_image": "https://boxgames.online/assets/shots/wiggly-whirl-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/wiggly-whirl-240.webp",
+  "120": "/assets/icons/v2/wiggly-whirl-120.webp"
+ },
+ "meta": {
+  "en": {
+   "title": "Wiggly Whirl (WIGGLIX): the block-sliding snake puzzle | Box Games",
+   "description": "Wiggly Whirl, whose in-game logo reads WIGGLIX, is a free block-sliding puzzle: drag tiles aside so every snake can leave the board. Desktop only."
+  },
+  "ar": {
+   "title": "Wiggly Whirl (WIGGLIX): لغز تحريك البلوكات والثعابين | Box Games",
+   "description": "Wiggly Whirl، ولوجوها الداخلي WIGGLIX، لغز مجاني: حرّك البلوكات جانبًا ليخرج كل ثعبان من اللوحة. على الحاسوب فقط."
+  },
+  "fr": {
+   "title": "Wiggly Whirl (WIGGLIX) : le puzzle des serpents à débloquer | Box Games",
+   "description": "Wiggly Whirl, dont le logo affiche WIGGLIX, est un puzzle gratuit : faites glisser les dalles pour libérer chaque serpent. Sur ordinateur."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Wiggly Whirl is",
+    "p": [
+     "Wiggly Whirl is a block-sliding puzzle game for the browser, made by BestCrazyGames. Open it and the title screen shows a pink snake over a board of coloured tiles, with a green Play button. One detail is worth knowing before you search for it again: the logo inside the game reads WIGGLIX — CLEAR THE BOARD, while the game is listed everywhere as Wiggly Whirl. Same game, two names.",
+     "It runs in the browser with nothing to install, in a fixed 800 by 600 frame. The publisher marks it as not mobile-ready, so play it on a computer."
+    ]
+   },
+   {
+    "h2": "How a board works",
+    "p": [
+     "The goal on every board is to get the snakes off it. Each snake is a coloured body lying on a grid, and each one is blocked by tiles that sit in its path. Slide a blocking tile out of the way and the snake slides out of the board along the route it was already facing.",
+     "The publisher describes the loop this way: free the colourful snakes by sliding the blocks that stand in their way, and snakes move out when their path is clear. That is the whole rule set. Everything the game adds later is a complication of that one idea."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "There is no keyboard scheme to learn. The publisher's own how-to-play says: click or tap Play, then drag blocks with the mouse or your finger to move them out of the way, and clear a path for every snake to finish the board.",
+     "Because it is a drag puzzle, the whole game is one gesture repeated: pick a tile, slide it one cell, watch whether a snake now has a clear line out. Undo is the thing you will look for first, and the settings gear at the top right of the title screen is where the game keeps its options."
+    ]
+   },
+   {
+    "h2": "What gets in the way later",
+    "p": [
+     "The first boards are only about tiles in the way. The publisher lists what comes after: ice, locks, and crowded routes. Ice is the one to watch for in this genre, because a tile that slides further than you meant is the difference between a solved board and a stuck one.",
+     "Crowded routes are the other half. When two snakes share a corridor, freeing one can block the other, and the order you clear them in matters more than the speed you clear them at."
+    ]
+   },
+   {
+    "h2": "What you see when you open it",
+    "p": [
+     "The title screen is bright and simple: a blue sky, floating tiles, green leaves at the corners, the pink snake sitting above the logo, and one large Play button under it. A gear icon sits in the top right corner. There is no menu of levels on the title screen and no account prompt.",
+     "We opened the game in a desktop browser and it loaded and drew that screen. The play button sits inside the game canvas rather than on the page, which is why an automated click on it did nothing here; that is a limit of our tooling, not a fault in the game, and it is why this page does not describe the first board in detail."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits a player who likes order-of-operations puzzles: the kind where the board is already solved in principle and the work is finding the sequence. Boards are short, so it fits a coffee break, and there is nothing to lose by trying a move and dragging it back.",
+     "It does not suit anyone who wants to play on a phone, because the publisher lists it as not mobile-ready. And it is not a game with a story or a progression to chase beyond the boards themselves."
+    ]
+   },
+   {
+    "h2": "Details worth knowing",
+    "p": [
+     "Wiggly Whirl is developed by BestCrazyGames, published through GameMonetize, and plays free in the browser with no download and no account. It is filed under Arcade and Puzzle on the publisher's side, and it sits in our Puzzle category. The frame is 800 by 600 and the game is in English.",
+     "If you searched for the name you saw on the screen, WIGGLIX is the same game as Wiggly Whirl. That is the name on the logo inside it."
+    ]
+   },
+   {
+    "h2": "What we could not verify ourselves",
+    "p": [
+     "We did not reach the first playable board. We loaded the game, watched it draw its title screen, and could not drive the canvas with the tools we use. So the description of how a board plays above is the publisher's, quoted and attributed, not our own account of playing it.",
+     "We would rather tell you that than describe a game we did not play. What we can vouch for is what is on the screen before you press Play, and that the game loads."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي Wiggly Whirl",
+    "p": [
+     "Wiggly Whirl لعبة ألغاز تحريك بلوكات تعمل في المتصفح، من تطوير BestCrazyGames. عند فتحها تظهر شاشة بداية فيها ثعبان وردي فوق لوحة مربّعات ملوّنة، وزرار تشغيل أخضر. وفيه تفصيل يستحق المعرفة قبل أن تبحث عنها مرة أخرى: اللوجو داخل اللعبة مكتوب عليه WIGGLIX — CLEAR THE BOARD، بينما اللعبة مسجّلة في كل مكان باسم Wiggly Whirl. نفس اللعبة، واسمان.",
+     "تعمل داخل المتصفح بلا تثبيت، في إطار ثابت ٨٠٠×٦٠٠. والناشر يذكر أنها غير مهيّأة للهاتف، فالأفضل لعبها على حاسوب."
+    ]
+   },
+   {
+    "h2": "كيف تعمل اللوحة",
+    "p": [
+     "الهدف في كل لوحة أن تخرج الثعابين منها. كل ثعبان جسم ملوّن راقد على شبكة، ويقف في طريقه بلوكات. حرّك البلوك السادّ جانبًا فيخرج الثعبان من اللوحة في الاتجاه الذي كان يواجهه أصلًا.",
+     "الناشر يصف الحلقة بهذه الصيغة: حرّر الثعابين الملوّنة بتحريك البلوكات التي تقف في طريقها، والثعبان يخرج عندما يفضو طريقه. هذا كل قانون اللعبة، وكل ما تضيفه المستويات بعد ذلك تعقيد على الفكرة الواحدة.",
+     "ولأن الثعابين لا تتحرك إلا عندما يفضو طريقها بالكامل، فاللعبة ليست عن السرعة بل عن قراءة اللوحة: كل مربّع تحرّكه يفتح مسارًا ويغلق آخر، والمهارة في أن تعرف أي مسار يستحق أن يُفتح أولًا."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "لا توجد أزرار كيبورد تتعلّمها. دليل اللعب عند الناشر يقول: اضغط أو المس Play، ثم اسحب البلوكات بالماوس أو بإصبعك لتبعّدها عن الطريق، وافتح مسارًا لكل ثعبان لإنهاء اللوحة.",
+     "ولأنها لعبة سحب، فكل اللعب إيماءة واحدة تتكرر: اختر مربّعًا، حرّكه خانة واحدة، وراقب إن كان ثعبان قد أصبح طريقه خاليًا. والتراجع هو أول ما ستبحث عنه، وزرار الإعدادات أعلى يمين شاشة البداية هو مكان خيارات اللعبة."
+    ]
+   },
+   {
+    "h2": "ما يعقّد اللوحات بعد ذلك",
+    "p": [
+     "اللوحات الأولى عن البلوكات السادّة فقط. والناشر يذكر ما يأتي بعدها: التلج والأقفال والمسارات المزدحمة. والتلج هو ما يجب الحذر منه في هذا النوع، لأن مربّعًا ينزلق أكثر مما تقصد هو الفرق بين لوحة تُحل ولوحة تتوقف.",
+     "والمسارات المزدحمة هي النصف الآخر. عندما يشترك ثعبانان في ممر واحد، تحرير أحدهما قد يحبس الآخر، وترتيب التحرير يصبح أهم من سرعته."
+    ]
+   },
+   {
+    "h2": "ما تراه عند الفتح",
+    "p": [
+     "شاشة البداية بسيطة ومشرقة: سماء زرقاء، مربّعات عائمة، أوراق خضراء في الأركان، الثعبان الوردي فوق اللوجو، وزرار تشغيل كبير تحته، وأيقونة إعدادات في أعلى اليمين. لا قائمة مستويات على شاشة البداية ولا طلب حساب.",
+     "فتحنا اللعبة في متصفح حاسوب فحمّلت ورسمت تلك الشاشة. وزرار التشغيل موجود داخل كانفس اللعبة لا في الصفحة، ولهذا لم تفعل ضغطة آلية شيئًا عندنا: هذا حدّ في أداتنا لا عيب في اللعبة، وهو سبب ألا تصف هذه الصفحة أول لوحة بالتفصيل.",
+     "ولوحة كهذه تُقرأ من الآخر: انظر إلى الثعبان الأقرب للخروج أولًا، ثم اسأل أي بلوك واحد يمنعه، ثم إن كان تحريكه سيسدّ ثعبانًا آخر. الترتيب العكسي هذا أسرع من التجربة العشوائية."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألغاز ترتيب الخطوات: النوع الذي تكون فيه اللوحة محلولة نظريًا من البداية، والمطلوب إيجاد التسلسل. اللوحات قصيرة فتناسب استراحة، ولا شيء تخسره من تجربة حركة وإرجاعها.",
+     "ولا تناسب من يريد اللعب على هاتف، لأن الناشر يذكر أنها غير مهيّأة للهاتف. وليست لعبة قصة أو تقدّم يُطارَد خارج اللوحات نفسها."
+    ]
+   },
+   {
+    "h2": "تفاصيل تستحق المعرفة",
+    "p": [
+     "Wiggly Whirl من تطوير BestCrazyGames ونشر GameMonetize، وتُلاعب مجانًا في المتصفح بلا تحميل ولا حساب. مصنّفة عند الناشر تحت Arcade وPuzzle، وهي عندنا في قسم Puzzle. الإطار ٨٠٠×٦٠٠ واللغة إنجليزية.",
+     "وإذا كنت بحثت بالاسم الذي رأيته على الشاشة، فإن WIGGLIX هي نفس اللعبة Wiggly Whirl. هذا هو الاسم المكتوب على اللوجو داخلها."
+    ]
+   },
+   {
+    "h2": "ما لم نستطع التحقق منه بأنفسنا",
+    "p": [
+     "لم نصل إلى أول لوحة لعب. حمّلنا اللعبة وشاهدناها ترسم شاشة بدايتها، ولم نتمكن من تشغيل الكانفس بالأدوات التي نعمل بها. فوصف سير اللوحة أعلاه هو وصف الناشر، منقولًا ومنسوبًا إليه، وليس حسابنا للعب.",
+     "نفضّل أن نقول لك ذلك على أن نصف لعبة لم نلعبها. الذي نضمنه هو ما على الشاشة قبل أن تضغط Play، وأن اللعبة تُحمّل."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu’est Wiggly Whirl",
+    "p": [
+     "Wiggly Whirl est un jeu de puzzle à faire glisser des blocs, jouable dans le navigateur, développé par BestCrazyGames. À l’ouverture, l’écran titre montre un serpent rose au-dessus d’un plateau de dalles colorées et un bouton vert. Un détail vaut la peine avant de le rechercher : le logo à l’intérieur du jeu affiche WIGGLIX — CLEAR THE BOARD, alors que le jeu est listé partout sous le nom Wiggly Whirl. Même jeu, deux noms.",
+     "Il tourne dans le navigateur sans installation, dans un cadre fixe de 800 par 600. L’éditeur indique qu’il n’est pas adapté au mobile : jouez-y sur ordinateur."
+    ]
+   },
+   {
+    "h2": "Comment fonctionne un plateau",
+    "p": [
+     "Le but de chaque plateau est de faire sortir les serpents. Chaque serpent est un corps coloré posé sur une grille, et des dalles bloquent son chemin. Faites glisser la dalle qui gêne et le serpent quitte le plateau dans la direction où il pointait.",
+     "L’éditeur décrit la boucle ainsi : libérez les serpents colorés en faisant glisser les blocs qui se dressent sur leur chemin, et les serpents sortent quand la voie est libre. C’est toute la règle du jeu ; le reste n’est qu’une complication de cette idée."
+    ]
+   },
+   {
+    "h2": "Commandes",
+    "p": [
+     "Il n’y a pas de clavier à apprendre. Le mode d’emploi de l’éditeur indique : cliquez ou touchez Play, puis faites glisser les blocs à la souris ou au doigt pour les écarter, et dégagez un chemin pour chaque serpent afin de terminer le plateau.",
+     "Comme c’est un jeu de glissement, tout se résume à un geste répété : prendre une dalle, la décaler d’une case, regarder si un serpent a désormais une ligne libre. L’annulation est la première chose que l’on cherche, et la roue dentée en haut à droite de l’écran titre mène aux options."
+    ]
+   },
+   {
+    "h2": "Ce qui complique les plateaux",
+    "p": [
+     "Les premiers plateaux ne parlent que de dalles à écarter. L’éditeur annonce la suite : la glace, les cadenas et les trajets encombrés. La glace est le piège classique du genre, car une dalle qui glisse plus loin que prévu fait la différence entre un plateau résolu et un plateau bloqué.",
+     "Les trajets encombrés sont l’autre moitié : quand deux serpents partagent un couloir, libérer l’un peut enfermer l’autre, et l’ordre de libération compte plus que la vitesse."
+    ]
+   },
+   {
+    "h2": "Ce que l’on voit à l’ouverture",
+    "p": [
+     "L’écran titre est simple et lumineux : ciel bleu, dalles flottantes, feuilles vertes aux coins, le serpent rose au-dessus du logo et un grand bouton sous celui-ci, avec une roue dentée en haut à droite. Pas de menu de niveaux, pas de demande de compte.",
+     "Nous avons ouvert le jeu dans un navigateur de bureau : il s’est chargé et a affiché cet écran. Le bouton se trouve dans le canvas du jeu et non dans la page, ce qui explique qu’un clic automatisé n’ait rien fait ici : c’est une limite de nos outils, pas un défaut du jeu, et c’est pourquoi cette page ne décrit pas le premier plateau en détail."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À ceux qui aiment les puzzles d’ordre des opérations : ceux où le plateau est déjà résolu en principe et où le travail consiste à trouver la séquence. Les plateaux sont courts, parfaits pour une pause, et rien ne se perd à essayer un mouvement puis à le défaire.",
+     "Pas à ceux qui veulent jouer sur téléphone, l’éditeur le donnant comme non adapté au mobile. Ce n’est pas non plus un jeu à histoire ou à progression au-delà des plateaux."
+    ]
+   },
+   {
+    "h2": "Détails utiles",
+    "p": [
+     "Wiggly Whirl est développé par BestCrazyGames, publié via GameMonetize, et se joue gratuitement dans le navigateur, sans téléchargement ni compte. Classé Arcade et Puzzle chez l’éditeur, il est chez nous dans la catégorie Puzzle. Cadre 800 par 600, jeu en anglais.",
+     "Si vous avez cherché le nom affiché à l’écran, WIGGLIX est bien le même jeu que Wiggly Whirl : c’est le nom du logo à l’intérieur."
+    ]
+   },
+   {
+    "h2": "Ce que nous n’avons pas pu vérifier",
+    "p": [
+     "Nous n’avons pas atteint le premier plateau jouable. Nous avons chargé le jeu, vu l’écran titre s’afficher, et nous n’avons pas pu piloter le canvas avec nos outils. La description du déroulement ci-dessus est donc celle de l’éditeur, citée et attribuée, pas notre propre partie.",
+     "Nous préférons le dire plutôt que de décrire un jeu auquel nous n’avons pas joué. Ce que nous garantissons, c’est ce qui s’affiche avant d’appuyer sur Play, et que le jeu se charge."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Wiggly Whirl the same game as WIGGLIX?",
+    "Yes. The logo inside the game reads WIGGLIX — CLEAR THE BOARD; the game is listed and sold to sites as Wiggly Whirl."
+   ],
+   [
+    "Can I play it on a phone?",
+    "The publisher marks it as not mobile-ready, so play it on a computer."
+   ],
+   [
+    "What do I actually do?",
+    "Drag blocking tiles out of a snake's path; the snake then leaves the board. Clear a path for every snake to finish."
+   ],
+   [
+    "Is it free?",
+    "Yes, free in the browser with no download and no account."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Wiggly Whirl هي نفسها WIGGLIX؟",
+    "نعم. اللوجو داخل اللعبة مكتوب عليه WIGGLIX — CLEAR THE BOARD، واللعبة مسجّلة وموزّعة باسم Wiggly Whirl."
+   ],
+   [
+    "هل ألعبها على الهاتف؟",
+    "الناشر يذكر أنها غير مهيّأة للهاتف، فالأفضل على حاسوب."
+   ],
+   [
+    "ما الذي أفعله بالضبط؟",
+    "اسحب البلوكات السادّة من طريق الثعبان فيخرج من اللوحة، وافتح مسارًا لكل ثعبان لإنهاء اللوحة."
+   ],
+   [
+    "هل هي مجانية؟",
+    "نعم، مجانًا في المتصفح بلا تحميل ولا حساب."
+   ]
+  ],
+  "fr": [
+   [
+    "Wiggly Whirl est-il le même jeu que WIGGLIX ?",
+    "Oui. Le logo à l’intérieur affiche WIGGLIX — CLEAR THE BOARD ; le jeu est listé et distribué sous le nom Wiggly Whirl."
+   ],
+   [
+    "Puis-je y jouer sur téléphone ?",
+    "L’éditeur le donne comme non adapté au mobile : jouez-y sur ordinateur."
+   ],
+   [
+    "Que fait-on exactement ?",
+    "On fait glisser les dalles qui bloquent un serpent ; il quitte alors le plateau. Dégagez un chemin pour chacun."
+   ],
+   [
+    "Est-ce gratuit ?",
+    "Oui, gratuit dans le navigateur, sans téléchargement ni compte."
+   ]
+  ]
+ },
+ "notes": "Controls and mechanics are the publisher's own words (How to Play + description on gamemonetize.com). Gameplay was NOT directly verified: the game loads and draws its title screen, but the canvas Play button did not respond to automated clicks. Mobile Ready: No per the publisher. In-game logo reads WIGGLIX."
+}
