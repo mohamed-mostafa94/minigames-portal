@@ -2,7 +2,7 @@
 // goats, camels in the dry country, fishing boats, clouds overhead and the winter rain.
 // Everything here is instanced or a single mesh, so it costs a few draw calls.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b34';
+import { mergeGeos } from './world.js?v=b36';
 
 function colored(geo, hex) {
     const g = geo.index ? geo.toNonIndexed() : geo;

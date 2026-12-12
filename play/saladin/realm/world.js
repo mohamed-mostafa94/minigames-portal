@@ -9,7 +9,7 @@ export const N = (HALF * 2) / CELL;  // 160 cells a side
 export const WATER_Y = -0.62;
 
 // the two seats. +z is south, toward the camera's default view
-export const SEATS = [
+const GREEN_SEATS = [
     { x: -72, z: 72 },   // the player, south-west of the river
     { x: 72, z: -72 }    // the computer, north-east: some 200 m between the two castles
 ];
@@ -25,22 +25,34 @@ const MAPS = {
     hattin: { river: false, ponds: [{ x: 118, z: -112, r: 30 }, { x: -46, z: 34, r: 3.4 }, { x: 46, z: -34, r: 3.4 }, { x: -40, z: -50, r: 3 }],
         iron: [], hills: [{ x: -9, z: -5, r: 11, h: 8 }, { x: 11, z: 7, r: 9, h: 7 }, { x: -110, z: 100, r: 22, h: 6 }, { x: 100, z: 90, r: 18, h: 5 }], rough: 1.6, trees: 0.12,
         pal: { a: [178, 152, 98], b: [196, 172, 116], dry: [214, 192, 142] }, tuft: 0.11, wells: true, dust: true,
-        spots: [[-80, 0], [80, 0], [0, -80], [0, 80]], mid: [0, 0], clear: [-120, -120, 120, 120] },
+        spots: [[-80, 0], [80, 0], [0, -80], [0, 80]], mid: [0, 0], clear: [-120, -120, 120, 120],
+        castle: { seats: [[-120, 70], [120, -70]], woods: [[-150, 40], [-95, 105], [150, -40], [95, -105]], iron: [{ x: -80, z: 125, r: 12 }, { x: 80, z: -125, r: 12 }], ponds: [{ x: -155, z: 105, r: 8 }, { x: 155, z: -105, r: 8 }] } },
     // olive hills and valleys; the walled city stands on its hill in the north
     jerusalem: { river: false, ponds: [{ x: 34, z: -96, r: 5 }], iron: [],
         hills: [{ x: 0, z: -124, r: 30, h: 7, flat: true }, { x: -70, z: -60, r: 26, h: 6 }, { x: 70, z: 70, r: 26, h: 5 }, { x: 90, z: -70, r: 20, h: 6 }, { x: -90, z: 80, r: 22, h: 6 }], rough: 2.2, trees: 0.7,
         pal: { a: [140, 138, 84], b: [166, 156, 100], dry: [194, 178, 128] }, tuft: 0.14, city: 'jerusalem', cityAt: { x: 0, z: -126, w: 46, d: 36 },
-        spots: [[-80, 10], [80, -10], [0, -78], [0, 90]], mid: [0, 0], clear: [-120, -100, 120, 120] },
+        spots: [[-80, 10], [80, -10], [0, -78], [0, 90]], mid: [0, 0], clear: [-120, -100, 120, 120],
+        castle: { seats: [[-140, 125], [140, -110]], woods: [[-170, 95], [-110, 155], [170, -80], [110, -150]], iron: [{ x: -70, z: 155, r: 12 }, { x: 70, z: -160, r: 12 }], ponds: [{ x: -172, z: 150, r: 8 }, { x: 172, z: -140, r: 8 }] } },
     // the sea to the west, the walled port on the shore, ships riding at anchor
     acre: { river: false, sea: -94, ponds: [{ x: 90, z: 100, r: 10 }], iron: [], hills: [{ x: 110, z: -60, r: 22, h: 5 }, { x: -62, z: -62, r: 20, h: 1.0, flat: true }], rough: 0.9, trees: 0.45,
         pal: { a: [146, 146, 88], b: [170, 160, 104], dry: [200, 184, 134] }, tuft: 0.15, city: 'acre', cityAt: { x: -62, z: -62, w: 26, d: 34 },
-        spots: [[-46, 24], [90, 0], [20, -86], [20, 90]], mid: [20, 0], clear: [-80, -120, 130, 120] }
+        spots: [[-46, 24], [90, 0], [20, -86], [20, 90]], mid: [20, 0], clear: [-80, -120, 130, 120],
+        castle: { seats: [[-50, 125], [145, -110]], woods: [[-15, 155], [-60, 85], [165, -70], [110, -145]], iron: [{ x: 25, z: 170, r: 12 }, { x: 170, z: -165, r: 12 }], ponds: [{ x: 15, z: 105, r: 8 }, { x: 115, z: -170, r: 8 }] } }
 };
 const _mq = new URLSearchParams(location.search).get('map');
 export const MAP = MAPS[_mq] ? _mq : 'green';
 export const CFG = MAPS[MAP];
-export const PONDS = CFG.ponds;
-export const IRON_HILLS = CFG.iron;
+// a castle game on a named field adds its own ponds and iron hills to the field's
+export const PONDS = CFG.castle ? [...CFG.ponds, ...CFG.castle.ponds] : CFG.ponds;
+export const IRON_HILLS = CFG.castle ? [...CFG.iron, ...CFG.castle.iron] : CFG.iron;
+export const SEATS = CFG.castle ? CFG.castle.seats.map(([x, z]) => ({ x, z })) : GREEN_SEATS;
+// how far from the edge of any still water or the sea: clay is dug along banks, where there is no river too
+function bankDist(x, z) {
+    let d = 999;
+    for (const p of PONDS) d = Math.min(d, Math.hypot(x - p.x, z - p.z) - p.r);
+    if (CFG.sea !== undefined) d = Math.min(d, Math.abs(x - seaX(z)) - 4);
+    return d;
+}
 // the shoreline of the sea at Acre, a little ragged
 export function seaX(z) { return CFG.sea === undefined ? -1e9 : CFG.sea + 7 * Math.sin(z * 0.028) + 3 * Math.sin(z * 0.09 + 2); }
 export const FORDS = [{ x: -26 }, { x: 34 }, { x: -112 }, { x: 108 }, { x: -172 }, { x: 168 }];
@@ -91,7 +103,7 @@ function rawHeight(x, z) {
         }
     }
     // the bases sit on level ground: the castle seats, or the camps of a battle on a named field
-    for (const s of (MAP === 'green' ? SEATS : CFG.spots.map(([x, z]) => ({ x, z })))) {
+    for (const s of (MAP === 'green' ? SEATS : [...SEATS, ...CFG.spots.map(([x, z]) => ({ x, z }))])) {
         const d = Math.hypot(x - s.x, z - s.z);
         const k = Math.max(0, Math.min(1, (d - 24) / 14));
         h = 0.35 * (1 - k) + h * k;
@@ -174,7 +186,7 @@ function classify() {
         const [x, z] = cellCenter(i, j);
         let f = 0;
         const h = groundHeight(x, z);
-        const dRiver = riverDist(x, z);
+        const dRiver = CFG.river ? riverDist(x, z) : bankDist(x, z) + RIVER_HALF;
         if (h < WATER_Y - 0.05) {
             f |= fordNear(x) < 4.2 && dRiver < RIVER_HALF + 2 ? F_FORD : F_WATER;
         }
@@ -321,7 +333,7 @@ function groundTexture() {
                 if (e > HALF - 20) c = lerp3(c, dry, Math.min(1, (e - HALF + 20) / 10));
                 for (const hl of CFG.hills) { const d = Math.hypot(x - hl.x, z - hl.z) / hl.r; if (d < 1.1 && !hl.flat) c = lerp3(c, rock, Math.max(0, 1 - d) * 0.7 * (0.6 + n2 * 0.5)); }
                 // castle grounds are trodden earth
-                for (const s of (MAP === 'green' ? SEATS : [])) {
+                for (const s of SEATS) {
                     const d = Math.hypot(x - s.x, z - s.z);
                     if (d < 30) c = lerp3(c, earth, Math.max(0, Math.min(1, (30 - d) / 10)) * (0.55 + n2 * 0.4));
                 }
@@ -463,7 +475,7 @@ export function plantTrees() {
         if (rng() < p) want.push([x + (rng() - 0.5) * 1.4, z + (rng() - 0.5) * 1.4, kind, k]);
     }
     // two woods kept close to each seat, so the first woodcutter has work within reach
-    const woods = MAP === 'green' ? [[-98, 52], [-48, 56], [98, -52], [48, -56]] : [];
+    const woods = MAP === 'green' ? [[-98, 52], [-48, 56], [98, -52], [48, -56]] : CFG.castle.woods;
     for (const [wx, wz] of woods) for (let n = 0; n < 34; n++) {
         const a = rng() * Math.PI * 2, r = Math.sqrt(rng()) * 11;
         const x = wx + Math.cos(a) * r, z = wz + Math.sin(a) * r;

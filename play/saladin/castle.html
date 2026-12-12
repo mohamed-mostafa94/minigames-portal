@@ -387,10 +387,7 @@
   </div>
   <div id="newgame" style="display:none">
   <p data-i18n="intro">ابنِ قلعتك، وأطعم شعبك، واصنع سلاحك، ودافع عن أرضك قدام جيش الناحية التانية من النهر.</p>
-  <div class="sides">
-    <button class="ay on" data-side="ay"><b data-i18n="s_ay">الأيوبيون</b><small data-i18n="sideAyText">مع صلاح الدين<br>حجر رملي وقباب وسيوف مقوّسة</small></button>
-    <button class="cr" data-side="cr"><b data-i18n="s_cr">الصليبيون</b><small data-i18n="sideCrText">مع ريتشارد قلب الأسد<br>حجر جيري وقرميد ودروع</small></button>
-  </div>
+  <div id="newpick"></div>
   <h4 class="dfh" data-i18n="dfTitle">مستوى الصعوبة</h4><div id="diff-new"></div>
   <p class="note warn" id="new-warn" style="display:none" data-i18n="newWarn">⚠️ اللعبة المحفوظة هتتبدّل باللعبة الجديدة</p>
   <button class="go" id="go" data-i18n="start">ابدأ</button>
@@ -405,6 +402,6 @@ try { var ui = localStorage.getItem('ui'); if (ui === 'small' || (!ui && Math.mi
 try { var lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (lg && lg !== 'ar') { document.documentElement.dir = 'ltr'; document.documentElement.lang = lg; } } catch (e) {}
 addEventListener('error', function (e) { var l = document.getElementById('loading'); if (l) l.textContent = '⚠ ' + e.message; });
 </script>
-<script type="module" src="./realm/game.js?v=b34"></script>
+<script type="module" src="./realm/game.js?v=b36"></script>
 </body>
 </html>
