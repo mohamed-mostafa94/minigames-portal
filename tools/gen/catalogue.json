@@ -8,8 +8,8 @@
   "arcade": 180,
   "action": 25,
   "racing": 16,
-  "strategy": 10,
-  "all": 472
+  "strategy": 11,
+  "all": 473
  },
  "games": [
   {
@@ -8774,6 +8774,24 @@
     "en": "Jungle Run",
     "ar": "Jungle Run",
     "fr": "Jungle Run"
+   }
+  },
+  {
+   "slug": "stronghold-saladin-online",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Stronghold Saladin Online: two armies, six minutes, and a supply pool that decides the fight",
+    "ar": "صلاح الدين اون لاين: جيشين وست دقايق ورصيد إمداد بيحدد المعركة",
+    "fr": "Stronghold Saladin Online : deux armées, six minutes, et une réserve d'approvisionnement qui décide du combat"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Stronghold Saladin Online",
+    "ar": "صلاح الدين اون لاين",
+    "fr": "Stronghold Saladin Online"
    }
   }
  ]

@@ -1,0 +1,48 @@
+==TITLE
+Stronghold Saladin Online - Play Stronghold Saladin Online Free
+==DESC
+A low-poly siege game with two modes: build and upgrade a stronghold, or take a six-minute battle where a supply pool decides how big your army gets. Saladin against Richard on an open field.
+==LEDE
+Two armies, six minutes, and a supply pool that will not let you have everything.
+==ALT
+Stronghold Saladin Online
+==ARTICLE
+<h2 class="sec">What Stronghold Saladin Online is</h2>
+<p>A siege game in flat-shaded 3D blocks, played from above. There are two ways in, and they are different games sharing one army.</p>
+<p>Castle mode is the builder: you raise a stronghold, upgrade it, and put men on the walls. Battle mode skips the building and drops you onto an open field with a clock running, an enemy army already on the ground, and a supply pool to spend on troops. In our session the clock started at six minutes and the two armies started at 1,800 soldiers against 3,100.</p>
+<p>The two sides are named: Saladin's men fight under green rings at their feet, Richard's under red. Nobody explains this on screen. It becomes obvious the first time you look down at the field and see which colour moves when you give an order.</p>
+<h2 class="sec">The battle screen, piece by piece</h2>
+<p>Across the top sits the whole state of the fight in one strip: a gold counter, a soldier count with a house icon for your army, a second soldier count in red for the enemy, and the timer counting down. Next to them, small buttons for speed, help, settings, sound, pause and a flag.</p>
+<p>Top left is the minimap, with two tabs underneath it: My castle and Enemy. The map shows the field in miniature, green on one side and red on the other, and it is the fastest way to find where the fight has drifted to when the camera is down at ground level.</p>
+<p>Down the right edge are the camera controls: zoom in, zoom out, rotate, and a red round button. The camera is free: you can pull it back until both lines fit, or push it in until a single spearman fills a third of the screen.</p>
+<p>Along the bottom is the army bar, split into two tabs, Army and Siege. Army holds the units. Siege holds what you bring to break a wall.</p>
+<h2 class="sec">The units, and what they cost</h2>
+<p>Seven unit types are on the bar, and every one of them carries a supply cost in its corner. What we read off the buttons in our session:</p>
+<p>Spearman 4 · Archer 6 · Swordsman 9 · Slinger 4 · Cavalry 14 · Fire thrower 8. The seventh card, the assassin, is the most expensive of the foot troops.</p>
+<p>That cost is the whole design. Supply refills over the battle, so a cavalry push costs you three spearmen you did not raise. Raising the cheapest unit as fast as possible gives you a crowd; raising cavalry gives you a small army that hits harder and dies faster. Both are decisions you make in the first thirty seconds, and both are visible on the field a minute later.</p>
+<p>The card also shows a count badge that falls as you spend, which turns the bar into a budget you can read at a glance instead of a menu you have to open.</p>
+<h2 class="sec">The five orders</h2>
+<p>The left of the bar is not units, it is commands, and they are the part that actually plays the game.</p>
+<p>Saladin's call sits first and reads Ready! until you use it. Select army highlights your whole force. Charge! sends the whole army at the enemy. Hold the camp pulls the men back to wait in front of the barracks. Raise more adds another unit of whatever is selected.</p>
+<p>Charge and Hold are the two that matter. Charge turns a line into a wave, and the wave arrives at different times because units move at different speeds, so cavalry reaches the enemy alone if you are careless. Hold puts the line back in front of the barracks, which is how you stop a charge you did not want to finish.</p>
+<p>Beyond the buttons, you can point at the field and order a move or an attack with a chosen group, which is how you keep the archers out of the melee.</p>
+<h2 class="sec">What the melee looks like</h2>
+<p>We ran a quick battle and pushed both lines together to see what the contact actually looks like, because that is the thing a screenshot cannot fake.</p>
+<p>Measured on the field at the closest moment: the nearest enemy soldier stood 0.7 units from one of ours, with 16 of Saladin's men and 29 of Richard's inside a circle eleven units wide around that point. The soldier counts at the top fell from 1,800 and 3,100 to 1,750 and 2,900 inside half a minute.</p>
+<p>Spears go up and stay up. Horsemen carry red and white banners that move with them. Archers stand behind the line, draw, and loose; the arrows are thin and travel fast, so you see the draw far more often than the flight. Dead horses and dead men stay where they fall, which is what gives the field its shape after the first minute.</p>
+<p>The rings under each soldier are the only interface element drawn in the world, and they do all the work: green and red tells you whose man it is at any zoom.</p>
+<h2 class="sec">Castle mode</h2>
+<p>The other half of the game is the stronghold itself: raising buildings, upgrading them, and setting the camp up so that the battle you fight afterwards starts from something you built. It runs on the same field, the same units and the same supply, without the six-minute clock pressing on you.</p>
+<p>If you only want the fight, start a quick battle. If you want the thing the game is named after, start in the castle and build it first.</p>
+<h2 class="sec">One honest note about the camera</h2>
+<p>At a wide desktop window a few camera angles put the view inside the ground: the right of the screen fills with a flat brown wedge, and one angle we tried went black altogether. Rotating or zooming out brings the field back. It is a rendering quirk at wide aspect ratios, not a broken game, and it is worth knowing before you decide the game has crashed.</p>
+<h2 class="sec">Controls, and how it runs</h2>
+<p>Mouse or finger: click or tap the field to move and attack, click or tap the bar to raise and to order. The game is landscape, and it fills a desktop window properly rather than sitting in a phone-shaped box.</p>
+<p>It runs in the browser with no download and no account. The version on this page is served from this site rather than from the publisher, so it is the same game with one less thing to load.</p>
+==FAQ
+<details><summary>What are the two modes in Stronghold Saladin Online?</summary><p>Castle mode, where you build and upgrade a stronghold, and battle mode, a quick fight on an open field with a six-minute clock and a supply pool to spend on troops.</p></details>
+<details><summary>How many units can you raise?</summary><p>Seven types: spearman, archer, swordsman, slinger, cavalry, fire thrower and assassin. Each carries a supply cost, from 4 for a spearman to 14 for cavalry, and supply refills during the battle.</p></details>
+<details><summary>What do the buttons along the bottom do?</summary><p>Saladin's call, Select army, Charge!, Hold the camp and Raise more. Charge sends the whole army at the enemy; Hold pulls the men back in front of the barracks.</p></details>
+<details><summary>How long is a battle?</summary><p>Six minutes. In our session the timer started at 6:00 and the two armies started at 1,800 against 3,100 soldiers.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, in landscape. The game fills a desktop window properly too, which is what we tested it on.</p></details>
+<details><summary>Is it free?</summary><p>Yes. It runs in the browser with no download and no account.</p></details>

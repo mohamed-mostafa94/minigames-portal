@@ -55,13 +55,24 @@ def icon_ver(slug):
     return "v%d" % best
 
 
+def icon_base(slug, lang):
+    """The artwork the tile should carry: an Arabic wordmark for the Arabic pages when the
+    game has one, the Latin artwork otherwise. A game whose logo is a wordmark reads as the
+    wrong language on the other pages' tiles, and the two exports sit side by side on disk."""
+    if lang == "ar" and list((ROOT / "assets" / "icons").glob("%s-ar-240.v*.*" % slug)):
+        return slug + "-ar"
+    return slug
+
+
 def card(slug, lang, prefix, ver):
+    b = icon_base(slug, lang)
+    ver = icon_ver(b)
     return ('<a class="b2-c" href="%sgame/%s/"><span class="b2-art">'
             '<img loading="lazy" fetchpriority="low" src="/assets/icons/%s-240.%s.png" '
             'srcset="/assets/icons/%s-120.%s.webp 120w, /assets/icons/%s-240.%s.png 240w" '
             'sizes="(min-width:760px) 9vw, 30vw" alt="%s" width="240" height="240" '
             'decoding="async"></span><span class="b2-nm">%s</span></a>'
-            % (prefix, slug, slug, ver, slug, ver, slug, ver, name(slug, lang), name(slug, lang)))
+            % (prefix, slug, b, ver, b, ver, b, ver, name(slug, lang), name(slug, lang)))
 
 
 def grid_span(s, anchor):

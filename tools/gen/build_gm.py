@@ -2331,6 +2331,27 @@ SPECS = {
             "fr": "Jungle Run : trois voies, un chemin de pierre au-dessus d'un canyon, et un compteur qui ne s'arrête pas"},
     ),
 
+    "stronghold-saladin-online": dict(
+        title="Stronghold Saladin Online",
+        alt="stronghold saladin online",
+        category=("Strategy", "استراتيجية", "Stratégie"),
+        crumb_href="../../category/strategy/",
+        embed="https://boxgames.online/play/saladin/castle.html",
+        w=1280, h=720,
+        poster=(1280, 720),
+        fig=("Stronghold Saladin Online: two low-poly armies locked together on a grassy plain, soldiers with green rings and soldiers with red rings standing inside each other's reach, spearmen holding pikes straight up, horsemen carrying red and white banners, a dead horse on the ground, archers in the foreground with their bows drawn, and the battle HUD across the top showing gold, both armies' soldier counts and a five-minute timer",
+             "Stronghold Saladin Online: جيشين ثلاثي الأبعاد متلاحمين على أرض عشبية، جنود بحلقات خضرا وجنود بحلقات حمرا واقفين في مدى بعض، رمّاحين شايلين رماح لفوق، فرسان شايلين بيارق حمرا وبيضا، حصان ميت على الأرض، رماة في المقدمة ساحبين أقواسهم، وشريط الحالة فوق بيوضّح الدهب وعدد جنود الجيشين وعداد خمس دقايق",
+             "Stronghold Saladin Online : deux armées en blocs facettés au corps à corps sur une plaine herbeuse, des soldats aux anneaux verts et des soldats aux anneaux rouges à portée les uns des autres, des piquiers tenant leurs piques dressées, des cavaliers portant des bannières rouges et blanches, un cheval mort au sol, des archers au premier plan l'arc tendu, et l'interface de bataille en haut avec l'or, l'effectif des deux armées et un chronomètre de cinq minutes"),
+        genre_en="Strategy",
+        players=("1 player", "لاعب واحد", "1 joueur"),
+        platform=("Browser – desktop and phone", "المتصفّح – حاسب وهاتف", "Navigateur – ordinateur et téléphone"),
+        price=("Completely free", "مجاني بالكامل", "Entièrement gratuit"),
+        control=("Point and click or tap on the field to move and attack, and the buttons along the bottom give the orders: Charge!, Hold the camp, Raise more, Select army and Saladin's call", "اضغط أو المس أرض المعركة للتحرك والهجوم، والأزرار اللي تحت بتدي الأوامر: Charge! وHold the camp وRaise more وSelect army وSaladin's call", "Cliquez ou touchez le champ pour déplacer et attaquer, et les boutons du bas donnent les ordres : Charge!, Hold the camp, Raise more, Select army et Saladin's call"),
+        control2=("Each unit costs supply from a pool that refills, so the army you can raise in six minutes is a budget decision, not a wish list", "كل وحدة بتاخد من رصيد الإمداد اللي بيترجع، فالجيش اللي تعرفه في ست دقايق قرار ميزانية مش قائمة أمنيات", "Chaque unité coûte de l'approvisionnement puisé dans une réserve qui se recharge : l'armée levée en six minutes est un budget, pas une liste de souhaits"),
+        h1={"en": "Stronghold Saladin Online: two armies, six minutes, and a supply pool that decides the fight",
+            "ar": "صلاح الدين اون لاين: جيشين وست دقايق ورصيد إمداد بيحدد المعركة",
+            "fr": "Stronghold Saladin Online : deux armées, six minutes, et une réserve d'approvisionnement qui décide du combat"},
+    ),
 }
 
 def lang_of(lang):
@@ -2546,6 +2567,8 @@ PLAYREQ_CSS = ('.poster .play-req{position:relative;z-index:1;font-size:12.5px;f
                'color:#ffd9a0;background:rgba(255,202,40,.16);border:1px solid rgba(255,202,40,.5);'
                'border-radius:999px;padding:5px 12px;margin:0 10px;text-align:center;max-width:92%}')
 
+POSTER_CQ = ('<style data-cq="posterfit">@container (max-width:460px){.poster{gap:9px}.poster .play-circle{width:clamp(30px,17%,54px)}.poster .play-sub{font-size:11.5px}}</style>')
+
 CUE = {
     "en": "Turn your phone sideways to play this one",
     "ar": "أدر هاتفك إلى الوضع الأفقي لتلعب هذه اللعبة",
@@ -2682,6 +2705,8 @@ def build(slug, lang, dry=False):
              "stage requirement line")
         if PLAYREQ_CSS not in s:
             s = s.replace('</style>', PLAYREQ_CSS + '</style>', 1)
+        if 'data-cq="posterfit"' not in s:
+            s = s.replace('</head>', POSTER_CQ + '</head>', 1)
     # a computer-only game is not launchable on a phone at all: no circle, no frame
     if allowance_platform(slug) == {"desktop"}:
         once(r'(<span class="play-sub">[^<]*</span>)',

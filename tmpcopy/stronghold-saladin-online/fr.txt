@@ -1,0 +1,48 @@
+==TITLE
+Stronghold Saladin Online - Jouez à Stronghold Saladin Online gratuitement
+==DESC
+Un jeu de siège en 3D facettée avec deux modes : bâtir et améliorer une forteresse, ou livrer une bataille de six minutes où une réserve d'approvisionnement décide de la taille de votre armée. Saladin contre Richard, en rase campagne.
+==LEDE
+Deux armées, six minutes, et une réserve qui ne vous laissera pas tout prendre.
+==ALT
+Stronghold Saladin Online
+==ARTICLE
+<h2 class="sec">Ce qu'est Stronghold Saladin Online</h2>
+<p>Un jeu de siège en blocs 3D à facettes, vu de dessus. Deux entrées, et ce sont deux jeux qui partagent une seule armée.</p>
+<p>Le mode château est celui du bâtisseur : vous élevez une forteresse, vous l'améliorez, vous placez des hommes sur les murs. Le mode bataille saute la construction et vous pose sur un champ ouvert avec un chronomètre qui tourne, une armée ennemie déjà en place et une réserve d'approvisionnement à dépenser en troupes. Dans notre session le chronomètre partait de six minutes et les deux armées de 1 800 soldats contre 3 100.</p>
+<p>Les deux camps sont nommés : les hommes de Saladin portent des anneaux verts aux pieds, ceux de Richard des anneaux rouges. Rien ne l'explique à l'écran. Cela devient évident la première fois qu'on regarde le champ et qu'on voit quelle couleur bouge quand on donne un ordre.</p>
+<h2 class="sec">L'écran de bataille, élément par élément</h2>
+<p>En haut, une seule bande porte tout l'état du combat : un compteur d'or, l'effectif de votre armée avec une icône de maison, l'effectif ennemi en rouge, et le chronomètre qui descend. À côté, de petits boutons pour la vitesse, l'aide, les réglages, le son, la pause et un drapeau.</p>
+<p>En haut à gauche, la mini-carte, avec deux onglets en dessous : My castle et Enemy. Elle montre le champ en réduction, vert d'un côté et rouge de l'autre, et c'est le moyen le plus rapide de retrouver où le combat a dérivé quand la caméra est au ras du sol.</p>
+<p>Le long du bord droit, les commandes de caméra : zoom avant, zoom arrière, rotation, et un bouton rouge rond. La caméra est libre : on la recule jusqu'à faire tenir les deux lignes, ou on la pousse jusqu'à ce qu'un seul piquier occupe un tiers de l'écran.</p>
+<p>En bas, la barre d'armée, en deux onglets, Army et Siege. Le premier contient les unités, le second ce qui sert à briser un mur.</p>
+<h2 class="sec">Les unités et leur coût</h2>
+<p>Sept types d'unités sont sur la barre, et chacune porte le coût de son approvisionnement dans un coin. Ce que nous avons lu sur les boutons pendant notre session :</p>
+<p>Piquier 4 · Archer 6 · Épéiste 9 · Frondeur 4 · Cavalerie 14 · Lanceur de feu 8. La septième carte, l'assassin, est la plus chère des troupes à pied.</p>
+<p>Ce coût est tout le design. La réserve se recharge pendant la bataille, donc une poussée de cavalerie vous coûte trois piquiers que vous ne lèverez pas. Lever l'unité la moins chère aussi vite que possible donne une foule ; lever de la cavalerie donne une petite armée qui frappe plus fort et meurt plus vite. Les deux sont des décisions prises dans les trente premières secondes, et les deux se voient sur le champ une minute plus tard.</p>
+<p>La carte affiche aussi un compteur qui baisse à mesure que vous dépensez : la barre devient un budget lisible d'un coup d'œil plutôt qu'un menu à ouvrir.</p>
+<h2 class="sec">Les cinq ordres</h2>
+<p>À gauche de la barre, ce ne sont pas des unités mais des ordres, et c'est la partie qui joue réellement la partie.</p>
+<p>Saladin's call arrive en premier et affiche Ready! tant que vous ne l'avez pas utilisé. Select army met toute votre force en surbrillance. Charge! envoie toute l'armée sur l'ennemi. Hold the camp ramène les hommes attendre devant la caserne. Raise more ajoute une unité de ce qui est sélectionné.</p>
+<p>Charge et Hold sont les deux qui comptent. Charge transforme une ligne en vague, et la vague arrive à des moments différents parce que les unités n'avancent pas à la même vitesse : la cavalerie atteint l'ennemi seule si vous ne faites pas attention. Hold remet la ligne devant la caserne, et c'est ainsi qu'on arrête une charge qu'on ne voulait pas voir finir.</p>
+<p>Au-delà des boutons, on peut pointer le champ et ordonner un déplacement ou une attaque à un groupe choisi, ce qui permet de garder les archers hors du corps à corps.</p>
+<h2 class="sec">À quoi ressemble le corps à corps</h2>
+<p>Nous avons lancé une bataille rapide et poussé les deux lignes l'une contre l'autre pour voir le contact tel qu'il est, parce que c'est ce qu'une image ne peut pas truquer.</p>
+<p>Mesuré sur le terrain au moment le plus proche : le soldat ennemi le plus proche se tenait à 0,7 unité d'un des nôtres, avec 16 hommes de Saladin et 29 de Richard dans un cercle de onze unités autour de ce point. Les effectifs en haut sont passés de 1 800 et 3 100 à 1 750 et 2 900 en une demi-minute.</p>
+<p>Les piques se lèvent et restent levées. Les cavaliers portent des bannières rouges et blanches qui bougent avec eux. Les archers se tiennent derrière la ligne, bandent et tirent ; la flèche est fine et rapide, on voit donc bien plus souvent la corde tendue que le trait en vol. Les chevaux et les hommes morts restent là où ils tombent, et c'est ce qui donne sa forme au champ après la première minute.</p>
+<p>L'anneau sous chaque soldat est le seul élément d'interface dessiné dans le monde, et il fait tout le travail : vert et rouge disent à qui est l'homme, quel que soit le zoom.</p>
+<h2 class="sec">Le mode château</h2>
+<p>L'autre moitié du jeu, c'est la forteresse elle-même : élever des bâtiments, les améliorer, organiser le camp pour que la bataille suivante parte de quelque chose que vous avez construit. Le tout tourne sur le même champ, avec les mêmes unités et la même réserve, sans la pression du chronomètre de six minutes.</p>
+<p>Si vous ne voulez que le combat, lancez une bataille rapide. Si vous voulez ce qui donne son nom au jeu, commencez au château et construisez-le d'abord.</p>
+<h2 class="sec">Une note honnête sur la caméra</h2>
+<p>Sur une fenêtre de bureau large, quelques angles placent la caméra dans le sol : la droite de l'écran se remplit d'un coin brun plat, et un angle que nous avons essayé est devenu entièrement noir. Tourner ou dézoomer ramène le champ. C'est un défaut de rendu sur les rapports larges, pas un jeu cassé, et il vaut mieux le savoir avant de croire que le jeu a planté.</p>
+<h2 class="sec">Commandes et fonctionnement</h2>
+<p>Souris ou doigt : cliquez ou touchez le champ pour déplacer et attaquer, cliquez ou touchez la barre pour lever des unités et donner les ordres. Le jeu est en paysage et remplit correctement une fenêtre de bureau au lieu de rester dans une boîte au format téléphone.</p>
+<p>Il tourne dans le navigateur, sans téléchargement et sans compte. La version de cette page est servie par ce site et non par l'éditeur : c'est le même jeu, avec une chose de moins à charger.</p>
+==FAQ
+<details><summary>Quels sont les deux modes de Stronghold Saladin Online ?</summary><p>Le mode château, où l'on bâtit et améliore une forteresse, et le mode bataille, un combat rapide en champ ouvert avec un chronomètre de six minutes et une réserve à dépenser en troupes.</p></details>
+<details><summary>Combien de types d'unités peut-on lever ?</summary><p>Sept : piquier, archer, épéiste, frondeur, cavalerie, lanceur de feu et assassin. Chacune a un coût d'approvisionnement, de 4 pour un piquier à 14 pour la cavalerie, et la réserve se recharge pendant la bataille.</p></details>
+<details><summary>À quoi servent les boutons du bas ?</summary><p>Saladin's call, Select army, Charge!, Hold the camp et Raise more. Charge envoie toute l'armée sur l'ennemi ; Hold ramène les hommes devant la caserne.</p></details>
+<details><summary>Combien de temps dure une bataille ?</summary><p>Six minutes. Dans notre session le chronomètre partait de 6:00 et les armées de 1 800 contre 3 100 soldats.</p></details>
+<details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui, en paysage. Le jeu remplit aussi correctement une fenêtre de bureau, ce sur quoi nous l'avons testé.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui. Il tourne dans le navigateur, sans téléchargement ni compte.</p></details>
