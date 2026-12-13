@@ -628,6 +628,22 @@ if(!(fw>0))return;
 fr.style.setProperty('width',Math.round(fw)+'px','important');
 fr.style.setProperty('height',Math.round(fh)+'px','important');
 for(var j=0;j<FRM.length;j++){fr.style.setProperty(FRM[j][0],FRM[j][1],'important');}
+/* the player's own frame carries inline sizes with priority too, and it is the box the game is
+   painted into: it gets the same fit, so a landscape game on a portrait phone is not stretched */
+var ifr=document.getElementById('gameFrame');
+var play=document.body.classList.contains('expanded')||document.body.classList.contains('playing');
+if(ifr){
+ if(play){
+  var iw=Math.min(window.innerWidth,window.innerHeight*r),ih=iw/r;
+  ifr.style.setProperty('width',Math.round(iw)+'px','important');
+  ifr.style.setProperty('height',Math.round(ih)+'px','important');
+  ifr.style.setProperty('position','relative','important');
+  ifr.style.setProperty('inset','auto','important');
+  ifr.style.setProperty('margin','auto','important');
+ } else {
+  ['width','height','position','inset','margin'].forEach(function(k){ ifr.style.removeProperty(k); });
+ }
+}
 }
 /* other scripts write the frame box on their own timers, so the fit is re-asserted for a moment
    after each state change and kept while the player owns the screen */
