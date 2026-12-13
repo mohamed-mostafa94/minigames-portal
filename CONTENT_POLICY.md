@@ -42,6 +42,30 @@ Four Colors stays). Chess, checkers, connect-style and solitaire games pass.
 - Games that load an external redirect or an install prompt inside the shell.
 - Mirroring the CrazyGames catalogue (his instruction).
 
+## Not verified in the test environment (no article, stays noindex)
+Rule, set by Mohamed 2026-12-13: a Unity or canvas game that renders but does not
+respond to input in our headless test browser is **not verified in the test
+environment**. That is not the same as broken, and it must never be written up as
+"the game does not work". Our test browser runs without GPU/WebGL acceleration, so a
+click that does nothing there says nothing about a real visitor's device. Such a game
+gets no article and stays noindex until someone can verify it on a device with
+acceleration. Only a game that never draws anything at all counts as not loading.
+
+Held on 2026-12-13, each retested with 3+ minute waits, fresh loads, trusted clicks and
+a source-link comparison:
+
+- `bolts-and-nuts` (Unity WebGL). Loads and renders its level-select screen: locked
+  levels, a coin counter, a LEVEL 1 button. Four clicks at the correct page
+  coordinates did nothing. Not verified here, not broken.
+- `fail-run-online`. Reaches its own title card; the progress bar stayed empty after 75
+  seconds and a trusted click on PLAY NOW. Not verified here.
+- `fish-evolution1`. The loader cycles through models, player, images and misc and never
+  reaches gameplay in over four minutes across two sessions. Not verified here.
+
+`play.gamepix.com/<slug>/` without `/embed` returns 404 on that host, so the embed URL
+is the only build and there is no separate source page to compare against. Re-test any
+of these when a browser with GPU acceleration is available.
+
 ## Live on the site, all checked against the six rules
 Slope, 8 Ball Pool, Four Colors, Spider Solitaire, Mini Golf, Connect 4, Master Chess.
 Artwork checked: none of the seven shows revealing imagery or suggestive content.
