@@ -18,6 +18,7 @@ override flag on purpose: a forced publish is a human decision made outside
 this script.
 """
 import argparse
+from html.parser import HTMLParser
 import json
 import pathlib
 import re
@@ -28,11 +29,6 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("ar", "en", "fr")
 MIN_WORDS = 700
 MIN_FIGURES = 3
-WORD_RE = {
-    "ar": re.compile(r"[\u0600-\u06FF]+"),
-    "en": re.compile(r"[A-Za-z\u00C0-\u024F']+"),
-    "fr": re.compile(r"[A-Za-z\u00C0-\u024F']+"),
-}
 
 
 def page_path(lang, slug):
@@ -41,9 +37,52 @@ def page_path(lang, slug):
     return ROOT / lang / "game" / slug / "index.html"
 
 
-def article_html(html):
-    m = re.search(r'<div class="article"[^>]*>(.*?)(?:</article>|<footer|</main>)', html, re.S)
-    return m.group(1) if m else ""
+class ArticleParser(HTMLParser):
+    """Measure only div.article inside main, with no caption or hidden code text."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.in_main = False
+        self.depth = 0
+        self.found = False
+        self.hidden = []
+        self.words = []
+        self.figures = []
+        self.figure = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "main":
+            self.in_main = True
+        if tag == "div":
+            if self.depth:
+                self.depth += 1
+            elif self.in_main and not self.found and "article" in (attrs.get("class") or "").split():
+                self.depth = 1
+                self.found = True
+        if not self.depth:
+            return
+        if tag in ("figcaption", "script", "style", "template"):
+            self.hidden.append(tag)
+        if tag == "figure":
+            self.figure = []
+        if tag == "img" and self.figure is not None and attrs.get("src"):
+            self.figure.append(attrs["src"])
+
+    def handle_endtag(self, tag):
+        if tag == "div" and self.depth:
+            self.depth -= 1
+        if tag == "main":
+            self.in_main = False
+            self.depth = 0
+        if self.hidden and tag == self.hidden[-1]:
+            self.hidden.pop()
+        if tag == "figure" and self.figure is not None:
+            self.figures.append(self.figure)
+            self.figure = None
+
+    def handle_data(self, data):
+        if self.depth and not self.hidden:
+            self.words.extend(word for word in data.split() if any(c.isalpha() for c in word))
 
 
 def check_lang(lang, slug):
@@ -52,20 +91,20 @@ def check_lang(lang, slug):
     if not path.exists():
         return False, [f"missing page {path.relative_to(ROOT)}"], {}
     html = path.read_text(encoding="utf-8")
-    body = article_html(html)
+    article = ArticleParser()
+    article.feed(html)
+    article.close()
     problems = []
-    if not body.strip():
+    if not article.words:
         problems.append("no div.article content")
     if not re.search(r"<h1[ >]", html):
         problems.append("no h1")
-    stripped = re.sub(r"<figcaption.*?</figcaption>", "", body, flags=re.S)
-    words = len(WORD_RE[lang].findall(re.sub(r"<[^>]+>", " ", stripped)))
+    words = len(article.words)
     if words < MIN_WORDS:
         problems.append(f"{words} words in div.article (need {MIN_WORDS})")
-    figures = re.findall(r"<figure.*?</figure>", body, re.S)
     good = 0
-    for fig in figures:
-        for src in re.findall(r'<img[^>]+src="([^"]+)"', fig):
+    for figure in article.figures:
+        for src in figure:
             rel = src.split("?")[0]
             if rel.startswith("/"):
                 target = ROOT / rel.lstrip("/")
