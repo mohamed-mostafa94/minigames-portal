@@ -13,6 +13,7 @@ import json, re, sys, pathlib
 from urllib.parse import quote
 
 from category_display import category_label
+from embed_url import tagged
 from retire_games import records as retirement_records
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -173,7 +174,7 @@ def build(row, lang):
     s = re.sub(r'(?<=[?&]text=)[^"&]*(?=["&])', _q(title, safe=""), s)
     # embed
     embed = row["u"]
-    new_src = "../../play-ext/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1" % (quote(embed, safe=""), quote(title, safe=""), w, h, lang)
+    new_src = "../../play-ext/?u=%s&t=%s&w=%d&h=%d&l=%s&nr=1" % (quote(tagged(embed), safe=""), quote(title, safe=""), w, h, lang)
     s = re.sub(r'data-src="[^"]*play-ext[^"]*"', 'data-src="%s"' % new_src, s, count=1)
     # title, meta, canonical
     label = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]

@@ -11,6 +11,7 @@ refuses to write a page that fails the publish checks.
 import json, re, sys, pathlib, html
 from urllib.parse import quote, urlencode, urlsplit, parse_qs, urljoin
 from category_display import category_label
+from embed_url import tagged
 from retire_games import records as retirement_records
 from og_cards import fix as share_tags, card_for
 from make_cards import build as build_card
@@ -212,7 +213,7 @@ def build(slug, lang, dest_root):
     s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % html.escape(name), s, count=1, flags=re.S)
     s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % html.escape(b['lede'][lang]), s, count=1, flags=re.S)
     depth = '../../' if lang == 'en' else '../../../'
-    embed = depth + 'play-ext/?' + urlencode({'u': b['embed'], 't': name, 'w': player_w, 'h': player_h, 'l': lang, 'nr': 1})
+    embed = depth + 'play-ext/?' + urlencode({'u': tagged(b['embed']), 't': name, 'w': player_w, 'h': player_h, 'l': lang, 'nr': 1})
     s = re.sub(r'(<iframe id="gameFrame" data-src=")[^"]*(")', lambda m: m.group(1) + embed + m.group(2), s, count=1)
     s = re.sub(r'(<iframe[^>]*title=")[^"]*(")', lambda m: m.group(1) + html.escape(name) + m.group(2), s, count=1)
     from PIL import Image as _Im
