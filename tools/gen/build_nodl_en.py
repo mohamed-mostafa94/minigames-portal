@@ -23,8 +23,7 @@ TITLE = "Games Without Download: Play Instantly in the Browser"
 DESC = ("Games without download open right in your browser: puzzles, sorting, aim and "
         "two-player games. No install, no account, pick one and play.")
 H1 = "Games Without Download — Play Right in Your Browser"
-SUB = ("This page collects games that open in the browser straight away, with no file landing "
-       "on your device. Twelve picks from the site, all free and no account.")
+SUB = ("Twelve games that open in the browser with nothing to install and no account.")
 
 GAMES = ["monster-go", "water-sort-puzzle", "sudoku", "punch-master", "number-sum",
          "nuts-bolts-wood-screw-puzzle", "nest-quest", "pudding-monsters",
@@ -89,9 +88,10 @@ def main():
     body = ('<div class="b2-lead"><p><b>%d</b> picked games, nothing to install</p>'
             '<a href="/games/">All games</a></div>'
             '<p class="b2-sub">%s</p>' % (len(games), SUB))
-    body += PROSE
     body += '<h2 class="sec">Games without download — start with one</h2>'
     body += '<div class="b2-g" id="b2g">%s</div>' % cards
+    # the reading copy sits under the games: two or three lines above the grid, the body below it
+    body += '<section class="b2-art"><div class="article">%s</div></section>' % PROSE
 
     start = s.index('<div class="b2-lead">')
     end = s.index('<div class="homefoot">')
