@@ -119,6 +119,105 @@ def catalogue_slugs():
     return sorted({g["slug"] if isinstance(g, dict) else g for g in games})
 
 
+
+# ---------------------------------------------------------------- duplicates
+# A published game must not be published twice. The catalogue is the record of
+# what exists; a slug or a name that is already there is an exact duplicate and
+# is refused, a merely similar name is reported for a human to judge.
+import difflib
+import unicodedata
+
+SIMILAR_AT = 0.86
+NOISE = {"online", "free", "3d", "2d", "html5", "game", "games", "play",
+         "unblocked", "fullscreen", "html"}
+
+
+def norm_name(value):
+    """Lowercase, strip accents and punctuation, drop digits and noise words."""
+    if not value:
+        return ""
+    s = unicodedata.normalize("NFKD", str(value))
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    s = re.sub(r"[^a-z0-9\u0600-\u06FF]+", " ", s)
+    tokens = [t for t in s.split() if t and not t.isdigit() and t not in NOISE]
+    return " ".join(tokens)
+
+
+def catalogue_at(rev=None):
+    if rev:
+        try:
+            raw = subprocess.run(["git", "-C", str(ROOT), "show", "%s:tools/gen/catalogue.json" % rev],
+                                 capture_output=True, text=True, check=True).stdout
+        except subprocess.CalledProcessError:
+            raw = (ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8")
+    else:
+        raw = (ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8")
+    data = json.loads(raw)
+    games = data["games"] if isinstance(data, dict) else data
+    return [g if isinstance(g, dict) else {"slug": g} for g in games]
+
+
+def record_names(rec):
+    out = []
+    for key in ("name", "title"):
+        v = rec.get(key)
+        if isinstance(v, dict):
+            out.extend(x for x in v.values() if x)
+        elif v:
+            out.append(v)
+    return out
+
+
+def block_names(slug):
+    path = ROOT / "tools/gen/games" / (slug + ".json")
+    if path.exists():
+        b = json.loads(path.read_text(encoding="utf-8"))
+        names = [b.get("name") or slug.replace("-", " ").title()]
+        names += [m.get("title") for m in (b.get("meta") or {}).values() if isinstance(m, dict)]
+        return [n for n in names if n]
+    return [slug.replace("-", " ").title()]
+
+
+def dup_check(slug, base_rev=None):
+    """Return (decision, report_lines). decision is PASS, WARN or REJECT."""
+    existing = catalogue_at(base_rev)
+    others = [r for r in existing if r.get("slug") != slug]
+    new_names = [n for n in block_names(slug) if n]
+    new_norm = {norm_name(n) for n in new_names if norm_name(n)}
+    lines = []
+
+    slug_hit = [r for r in existing if r.get("slug") == slug]
+    if slug_hit:
+        lines.append("  exact: slug %s is already in catalogue.json" % slug)
+        return "REJECT", lines
+
+    for rec in others:
+        for name in record_names(rec):
+            if norm_name(name) and norm_name(name) in new_norm:
+                lines.append("  exact: name %r already belongs to %s" % (name, rec.get("slug")))
+                return "REJECT", lines
+
+    scored = []
+    for rec in others:
+        best = 0.0
+        for name in record_names(rec):
+            a = norm_name(name)
+            if not a:
+                continue
+            for b in new_norm:
+                r = difflib.SequenceMatcher(None, a, b).ratio()
+                if r > best:
+                    best = r
+        if best:
+            scored.append((best, rec.get("slug"), (record_names(rec) or [""])[0]))
+    scored.sort(reverse=True)
+    for score, other, name in scored[:3]:
+        lines.append("  close: %-32s %.2f  %s" % (other, score, name))
+    if scored and scored[0][0] >= SIMILAR_AT:
+        return "WARN", lines
+    return "PASS", lines
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slugs", nargs="*")
@@ -126,6 +225,8 @@ def main():
     ap.add_argument("--range", nargs=2, metavar=("BASE", "HEAD"),
                     help="check games whose pages changed between these revisions")
     ap.add_argument("--all", action="store_true")
+    ap.add_argument("--dups-only", action="store_true",
+                    help="only run the duplicate check (intake pre-check)")
     args = ap.parse_args()
     if args.range:
         slugs = changed_slugs(args.range[0], args.range[1])
@@ -138,7 +239,33 @@ def main():
     if not slugs:
         print("preflight: nothing to check")
         return 0
-    failures = []
+
+    # step 1: is this game already on the site?
+    base_rev = "origin/main" if (args.changed or args.range) else None
+    dup_fail = []
+    published = {r.get("slug") for r in catalogue_at(base_rev)} if base_rev else set()
+    dup_warn = []
+    for slug in slugs:
+        if base_rev and slug in published:
+            # an existing page being updated is not a duplicate intake
+            print("DUP %s -> SKIP (already published, this is an update)" % slug)
+            continue
+        decision, lines = dup_check(slug, base_rev)
+        print("DUP %s -> %s" % (slug, decision))
+        for line in lines:
+            print(line)
+        if decision == "REJECT":
+            dup_fail.append(slug)
+        elif decision == "WARN":
+            dup_warn.append(slug)
+    if args.dups_only:
+        if dup_fail:
+            print("\npreflight: duplicate game(s), do not publish: %s" % ", ".join(dup_fail))
+            return 1
+        print("\npreflight: no duplicates among %d game(s)" % len(slugs))
+        return 0
+
+    failures = list(dup_fail)
     for slug in slugs:
         rows = []
         ok_all = True
@@ -159,6 +286,8 @@ def main():
     if failures:
         print(f"\npreflight: {len(failures)} game(s) rejected, nothing should be pushed: {', '.join(failures)}")
         return 1
+    if dup_warn:
+        print("preflight: similar names to review (not blocking): %s" % ", ".join(dup_warn))
     print(f"\npreflight: {len(slugs)} game(s) complete in ar/en/fr")
     return 0
 
