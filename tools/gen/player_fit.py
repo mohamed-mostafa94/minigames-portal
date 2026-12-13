@@ -113,8 +113,9 @@ LOCAL_SIZES = json.loads((GEN / "game_sizes.json").read_text(encoding="utf-8"))
 
 def embed_size(html, slug=None):
     """The game's own size: a measured override first, then the size the embed URL declares."""
-    if slug and isinstance(LOCAL_SIZES.get(slug), list):
-        w, h = LOCAL_SIZES[slug]
+    entry = LOCAL_SIZES.get(slug) if slug else None
+    if isinstance(entry, dict) and isinstance(entry.get("size"), list):
+        w, h = entry["size"]
         return (int(w), int(h))
     m = re.search(r'play-ext/\?u=[^"]*?[?&]w=(\d+)[^"]*?[?&]h=(\d+)', html)
     if m:
