@@ -96,14 +96,6 @@
   "outcome": "already"
  },
  {
-  "id": "0721c9cedb6002ea",
-  "slug": "arrow-escape-maze-puzzle",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_2.json",
-  "outcome": "ambiguous"
- },
- {
   "id": "07a6ac01c10e1beb",
   "slug": "mini-springs",
   "lang": "fr",
@@ -288,6 +280,14 @@
   "outcome": "already"
  },
  {
+  "id": "131140d4f5d397e9",
+  "slug": "paco-paco",
+  "lang": "ar",
+  "block": "body",
+  "file": "inventory_2.json",
+  "outcome": "already"
+ },
+ {
   "id": "135774570cffdeae",
   "slug": "archer-2023",
   "lang": "fr",
@@ -381,7 +381,7 @@
   "lang": "ar",
   "block": "body",
   "file": "edge_margin_2.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "1a393bee7d66f9a7",
@@ -502,14 +502,6 @@
   "block": "faq",
   "file": "39_faq_batch2.json",
   "outcome": "already"
- },
- {
-  "id": "22b83641170b5217",
-  "slug": "paco-paco",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_2.json",
-  "outcome": "ambiguous"
  },
  {
   "id": "23185e265e9f79f6",
@@ -1064,6 +1056,14 @@
   "outcome": "already"
  },
  {
+  "id": "47ee453f23b4f9f4",
+  "slug": "underwater",
+  "lang": "ar",
+  "block": "body",
+  "file": "inventory_1.json",
+  "outcome": "already"
+ },
+ {
   "id": "480948213bed2687",
   "slug": "boost-balloon",
   "lang": "en",
@@ -1125,6 +1125,14 @@
   "lang": "ar",
   "block": "faq",
   "file": "39_faq_batch2.json",
+  "outcome": "already"
+ },
+ {
+  "id": "4975774af21fff21",
+  "slug": "nuts-bolts-wood-screw-puzzle",
+  "lang": "ar",
+  "block": "body",
+  "file": "inventory_2.json",
   "outcome": "already"
  },
  {
@@ -1238,14 +1246,6 @@
   "block": "body",
   "file": "25_backfill_14.json",
   "outcome": "already"
- },
- {
-  "id": "4edf691ddd4f95e6",
-  "slug": "princess-rescue-fruit-connect",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_2.json",
-  "outcome": "ambiguous"
  },
  {
   "id": "4f36b16c32244e52",
@@ -1680,14 +1680,6 @@
   "outcome": "already"
  },
  {
-  "id": "6ce6acd092cdf239",
-  "slug": "nuts-bolts-wood-screw-puzzle",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_2.json",
-  "outcome": "ambiguous"
- },
- {
   "id": "6d0b998291abe123",
   "slug": "mad-racing-hill-climb",
   "lang": "ar",
@@ -1845,6 +1837,14 @@
   "lang": "en",
   "block": "faq",
   "file": "39_faq_batch2.json",
+  "outcome": "already"
+ },
+ {
+  "id": "75910bd5d4034357",
+  "slug": "gemcrafter",
+  "lang": "ar",
+  "block": "body",
+  "file": "inventory_2.json",
   "outcome": "already"
  },
  {
@@ -2245,7 +2245,7 @@
   "lang": "ar",
   "block": "body",
   "file": "52_batch2_margin.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "91320473abf2ed2a",
@@ -2496,6 +2496,14 @@
   "outcome": "already"
  },
  {
+  "id": "a4dc6c4e5b32bcfe",
+  "slug": "arrow-escape-maze-puzzle",
+  "lang": "ar",
+  "block": "body",
+  "file": "inventory_2.json",
+  "outcome": "already"
+ },
+ {
   "id": "a5530f14d4f28257",
   "slug": "archer-2023",
   "lang": "en",
@@ -2672,14 +2680,6 @@
   "outcome": "spans"
  },
  {
-  "id": "b066d917aa4938bc",
-  "slug": "spooky-merge",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_2.json",
-  "outcome": "ambiguous"
- },
- {
   "id": "b0fec2104d71ce31",
   "slug": "punch-master",
   "lang": "en",
@@ -2832,14 +2832,6 @@
   "outcome": "already"
  },
  {
-  "id": "b80f38976fe56171",
-  "slug": "subway-sprint-3d",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_1.json",
-  "outcome": "ambiguous"
- },
- {
   "id": "b83bcf7fb6b67456",
   "slug": "archer-2023",
   "lang": "en",
@@ -2894,14 +2886,6 @@
   "block": "body",
   "file": "10_backfill_10.json",
   "outcome": "already"
- },
- {
-  "id": "bc3d475bcd076222",
-  "slug": "football-panda",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_1.json",
-  "outcome": "ambiguous"
  },
  {
   "id": "bd17dddc6f1df23b",
@@ -3256,6 +3240,14 @@
   "outcome": "already"
  },
  {
+  "id": "cf1cf502e66075bb",
+  "slug": "subway-sprint-3d",
+  "lang": "ar",
+  "block": "body",
+  "file": "inventory_1.json",
+  "outcome": "already"
+ },
+ {
   "id": "cfcab35ec3ff7622",
   "slug": "break-ice",
   "lang": "en",
@@ -3456,14 +3448,6 @@
   "outcome": "already"
  },
  {
-  "id": "dbccae7cd7e51fb9",
-  "slug": "gemcrafter",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_2.json",
-  "outcome": "ambiguous"
- },
- {
   "id": "dc2456cae373d386",
   "slug": "chasinghunters",
   "lang": "en",
@@ -3533,6 +3517,14 @@
   "lang": "ar",
   "block": "body",
   "file": "56_thin_seven.json",
+  "outcome": "already"
+ },
+ {
+  "id": "e02149b50e55dfa7",
+  "slug": "spooky-merge",
+  "lang": "ar",
+  "block": "body",
+  "file": "inventory_2.json",
   "outcome": "already"
  },
  {
@@ -3792,6 +3784,14 @@
   "outcome": "spans"
  },
  {
+  "id": "edee1bd387f21fb1",
+  "slug": "princess-rescue-fruit-connect",
+  "lang": "ar",
+  "block": "body",
+  "file": "inventory_2.json",
+  "outcome": "already"
+ },
+ {
   "id": "ee3cada00670f1d0",
   "slug": "archer-2023",
   "lang": "fr",
@@ -3861,6 +3861,14 @@
   "lang": "ar",
   "block": "body",
   "file": "openings.json",
+  "outcome": "already"
+ },
+ {
+  "id": "f4f58eb1e7ec771f",
+  "slug": "football-panda",
+  "lang": "ar",
+  "block": "body",
+  "file": "inventory_1.json",
   "outcome": "already"
  },
  {
@@ -3942,14 +3950,6 @@
   "block": "body",
   "file": "56_thin_seven.json",
   "outcome": "already"
- },
- {
-  "id": "fce08ff40294659d",
-  "slug": "underwater",
-  "lang": "ar",
-  "block": "body",
-  "file": "inventory_1.json",
-  "outcome": "ambiguous"
  },
  {
   "id": "fcf5249549f94588",

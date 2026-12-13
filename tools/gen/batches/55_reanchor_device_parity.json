@@ -21,7 +21,9 @@
   "block": "body",
   "old_text": "<p>ويناسب أيضاً هاتفاً في يد واحدة: لمسة لكل قرار، بلا تمرير وبلا قراءة، ورقم المرحلة في الزاوية يقول أين وصلت.</p>",
   "new_text": "<p>هاتف في يد واحدة يناسبه أيضاً: لمسة لكل قرار، بلا تمرير وبلا قراءة، ورقم المرحلة في الزاوية يقول أين وصلت. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بالإطارين الأفقي والطولي، وبُنيت بمحرّك Construct 3.</p>",
-  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 815 -> 831"
+  "note": "parity row for the English device row on this page: continuation of the closing paragraph, opening reworded so the new text does not contain the old; p-only 815 -> 831",
+  "old": "لعبة Arrow Escape - Maze Puzzle</h2>\n<p>",
+  "new": "لعبة Arrow Escape - Maze Puzzle</h2>\n<p>"
  },
  {
   "slug": "arrow-escape-maze-puzzle",
