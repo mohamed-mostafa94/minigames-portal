@@ -5,11 +5,11 @@
   "shooting": 20,
   "two-player": 11,
   "sports": 26,
-  "arcade": 185,
+  "arcade": 186,
   "action": 25,
   "racing": 20,
   "strategy": 12,
-  "all": 490
+  "all": 491
  },
  "games": [
   {
@@ -9068,6 +9068,24 @@
     "en": "Drift Avenue",
     "ar": "Drift Avenue",
     "fr": "Drift Avenue"
+   }
+  },
+  {
+   "slug": "lunar-scrub",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Lunar Scrub: clean the Moon with a toothbrush | Box Games",
+    "ar": "Lunar Scrub: نظّف القمر بفرشاة أسنان في المتصفح | Box Games",
+    "fr": "Lunar Scrub : nettoyez la Lune avec une brosse a dents | Box Games"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Lunar Scrub",
+    "ar": "Lunar Scrub",
+    "fr": "Lunar Scrub"
    }
   }
  ]
