@@ -16,6 +16,7 @@ each page's own robots meta, so flipping the flag first is what puts the URL in.
   python3 tools/gen/fix_noindex.py            # flip what has earned it
   python3 tools/gen/fix_noindex.py --check    # exit 1 if a page has earned it and is still hidden
 """
+import json
 import pathlib
 import re
 import sys
@@ -29,6 +30,19 @@ PAGE = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/gam
 ROBOTS = re.compile(r'<meta name="robots" content="([^"]*)"')
 INDEX = "index,follow,max-image-preview:large,max-snippet:-1"
 NOINDEX = "noindex,follow,max-image-preview:large,max-snippet:-1"
+HOLD = pathlib.Path(__file__).with_name("noindex_hold.json")
+
+
+def held_slugs():
+    """Slugs a person has decided must stay hidden even if they pass the gate.
+
+    The gate answers "is there enough written here?". It cannot answer "should this page be
+    shown at all?" - a game that does not start, or a page waiting on a decision, is that
+    second question, and the answer lives in noindex_hold.json with its reason.
+    """
+    if not HOLD.exists():
+        return {}
+    return {k: v for k, v in json.loads(HOLD.read_text(encoding="utf-8")).get("held", {}).items()}
 
 
 def set_robots(path, value):
@@ -56,7 +70,8 @@ def earned(slug):
 def main():
     check = "--check" in sys.argv
     data = preflight.catalogue_slugs()
-    flips, stuck = [], []
+    hold = held_slugs()
+    flips, stuck, kept = [], [], []
     for slug in sorted(data):
         paths = [ROOT / (PAGE[l] % slug) for l in LANGS]
         if not all(p.exists() for p in paths):
@@ -65,6 +80,12 @@ def main():
         for p in paths:
             m = ROBOTS.search(p.read_text(encoding="utf-8"))
             hidden.append(bool(m and "noindex" in m.group(1)))
+        if slug in hold:
+            # a held page is hidden whether or not it has earned the gate; the hold wins
+            for p in paths:
+                set_robots(p, NOINDEX)
+            kept.append(slug)
+            continue
         if not any(hidden):
             continue
         if earned(slug):
@@ -83,7 +104,10 @@ def main():
         return 1 if flips else 0
     for s in flips:
         print("indexed: %s (three languages, gate passed)" % s)
-    print("fix_noindex: %d page(s) now indexable, %d still noindex" % (len(flips), len(stuck)))
+    for s in kept:
+        print("held noindex: %s (%s)" % (s, hold[s]))
+    print("fix_noindex: %d page(s) now indexable, %d held by decision, %d still noindex"
+          % (len(flips), len(kept), len(stuck)))
     return 0
 
 

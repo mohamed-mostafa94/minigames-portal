@@ -21,15 +21,15 @@
  },
  "controls": {
   "en": [
-   "Click or tap a bolt to unscrew it, as the publisher describes",
+   "Drag the screw out of the plank: the game's own instruction reads TOUCH TO REMOVE SCREWS",
    "The publisher's hint: begin with the bolts that hold more than one plank"
   ],
   "ar": [
-   "انقر أو اضغط على المسمار البرغي لفكّه، كما يصف الناشر",
+   "اسحب المسمار خارجًا من اللوح: تعليمة اللعبة نفسها تقول TOUCH TO REMOVE SCREWS",
    "نصيحة الناشر: ابدأ بالمسامير التي تثبّت أكثر من لوح واحد"
   ],
   "fr": [
-   "Cliquez ou touchez un boulon pour le dévisser, comme le décrit l'éditeur",
+   "Faites glisser la vis hors de la planche : la consigne du jeu elle-même dit TOUCH TO REMOVE SCREWS",
    "Le conseil de l'éditeur : commencez par les boulons qui retiennent plusieurs planches"
   ]
  },
@@ -76,7 +76,7 @@
     "p": [
      "After that press, the game opens on an orange wood-grain background with a single wooden plank lying at a slant, held by one screw near its middle. Across the plank, in white capital letters, the game writes TOUCH TO REMOVE SCREWS. A drawn hand points at the screw, and a small white dot sits below the plank.",
      "That is the whole of the tutorial screen: one plank, one screw, one instruction, one pointing hand. There is no menu, no level number and no timer on it.",
-     "In our session a tap on the screw produced no visible change: the plank stayed where it was and the screw stayed in it, and the next capture looked the same as the one before it. We report that as what we saw, not as a fault in the game: the tap may have missed, or the game may want a different gesture, and we did not settle which."
+     "Dragging the screw away from the plank does what the instruction says: the screw comes out, the plank hangs free, and the game writes TOUCH TO PLACE SCREWS in place of the old line. A second drag turned the plank around the screw still holding it. A plain tap on the screw, without the drag, changed nothing we could see, so the controls on this page say drag rather than tap."
     ]
    },
    {
@@ -104,7 +104,7 @@
     "h2": "What we checked, and what we did not",
     "p": [
      "We opened the page, saw the poster, pressed through the GamePix screen, and looked at the game's first screen, which is the one described above. The captures on this page are of those three moments.",
-     "We did not see a plank fall, we did not clear a level, and we did not see a score, a timer or a level count. Our tap on the screw changed nothing we could see. So nothing on this page claims that the game was played here: the play described above is the publisher's description of their own game, and the screen described above is the screen we saw.",
+     "We saw the screw come out of the plank and the plank turn when we dragged it. We did not clear a level, and we did not see a score, a timer or a level count. The rules of the game described above are the publisher's description of their own game; the gesture described above is the one that worked in our session.",
      "If the game does not answer your tap, press inside the frame once first, then tap the screw itself rather than the plank beside it. If it still does not answer, reload the page and let the GamePix screen finish before you press."
     ]
    }
@@ -137,7 +137,7 @@
     "p": [
      "بعد تلك الضغطة تفتح اللعبة على خلفية برتقالية بنقشة خشب، وعليها لوح خشبي واحد مائل، يثبّته مسمار واحد قرب منتصفه. ويكتب اللعبة على اللوح بحروف بيضاء كبيرة: TOUCH TO REMOVE SCREWS، أي المس المسمار لتُزيله. وتُشير يد مرسومة إلى المسمار، وتقع نقطة بيضاء صغيرة أسفل اللوح.",
      "هذه هي شاشة التعليم كلّها: لوح واحد، ومسمار واحد، وتعليمة واحدة، ويد تُشير. لا قائمة ولا رقم مرحلة ولا مؤقّت عليها.",
-     "وفي جلستنا لم تُحدث الضغطة على المسمار أي تغيير مرئي: بقي اللوح في موضعه وبقي المسمار فيه، وجاءت الصورة التالية مطابقة لما قبلها. ونحن ننقل ذلك كما رأيناه، لا كخطأ في اللعبة: فقد تكون الضغطة أخطأت الهدف، أو تكون اللعبة تطلب إيماءة أخرى، ولم نتحقّق من أيّهما."
+     "وسحب المسمار بعيدًا عن اللوح يفعل ما تقوله التعليمة: يخرج المسمار، ويبقى اللوح معلّقًا في الفراغ، وتكتب اللعبة مكان السطر القديم TOUCH TO PLACE SCREWS. وسحبة ثانية أدارت اللوح حول المسمار الذي ما زال يثبّته. أما الضغط المجرّد على المسمار، بلا سحب، فلم يُغيّر شيئًا نراه، ولذلك تقول خانة التحكم في هذه الصفحة «اسحب» لا «اضغط»."
     ]
    },
    {
@@ -165,7 +165,7 @@
     "h2": "ما تحقّقنا منه وما لم نتحقّق منه",
     "p": [
      "فتحنا الصفحة، ورأينا الملصق، وضغطنا عبر شاشة GamePix، ونظرنا في أول شاشة داخل اللعبة، وهي الموصوفة أعلاه. والصور في هذه الصفحة لتلك اللحظات الثلاث.",
-     "لم نرَ لوحًا يسقط، ولم نُكمل مرحلة، ولم نرَ نتيجة ولا مؤقّتًا ولا عدد مراحل. وضغطتنا على المسمار لم تغيّر شيئًا نراه. فليس في هذه الصفحة ادعاء بأن اللعبة لُعبت هنا: اللعب الموصوف أعلاه وصف الناشر للعبته، والشاشة الموصوفة أعلاه هي الشاشة التي رأيناها.",
+     "رأينا المسمار يخرج من اللوح، ورأينا اللوح يدور حين سحبناه. ولم نُكمل مرحلة، ولم نرَ نتيجة ولا مؤقّتًا ولا عدد مراحل. وقواعد اللعب الموصوفة أعلاه هي وصف الناشر للعبته، والإيماءة الموصوفة أعلاه هي التي نجحت في جلستنا.",
      "وإذا لم تستجب اللعبة لضغطتك، فاضغط داخل الإطار مرة أولًا، ثم اضغط على المسمار نفسه لا على اللوح الذي بجانبه. وإن لم تستجب أيضًا، فأعد تحميل الصفحة ودع شاشة GamePix تُكمل قبل أن تضغط."
     ]
    }
@@ -198,7 +198,7 @@
     "p": [
      "Après cette pression, le jeu s'ouvre sur un fond orange à veinures de bois, avec une seule planche posée de biais, retenue par une vis près de son milieu. En lettres blanches, par-dessus la planche, le jeu écrit TOUCH TO REMOVE SCREWS. Une main dessinée pointe la vis, et un petit point blanc se tient sous la planche.",
      "C'est tout l'écran de tutoriel : une planche, une vis, une consigne, une main qui pointe. Ni menu, ni numéro de niveau, ni chronomètre.",
-     "Dans notre session, une pression sur la vis n'a produit aucun changement visible : la planche est restée en place et la vis est restée dedans, et la capture suivante était identique à la précédente. Nous le rapportons comme ce que nous avons vu, non comme un défaut du jeu : la pression a peut-être manqué sa cible, ou le jeu attend un autre geste, et nous n'avons pas tranché."
+     "Faire glisser la vis hors de la planche fait ce que dit la consigne : la vis sort, la planche reste suspendue dans le vide, et le jeu écrit TOUCH TO PLACE SCREWS à la place de l'ancienne ligne. Un second glissement a fait tourner la planche autour de la vis qui la retenait encore. Une simple pression sur la vis, sans glissement, n'a rien changé de visible : c'est pourquoi les commandes de cette page disent glisser et non toucher."
     ]
    },
    {
@@ -226,7 +226,7 @@
     "h2": "Ce que nous avons vérifié, et ce que nous n'avons pas vérifié",
     "p": [
      "Nous avons ouvert la page, vu l'affiche, traversé l'écran de GamePix et regardé le premier écran du jeu, celui décrit plus haut. Les captures de cette page montrent ces trois moments.",
-     "Nous n'avons pas vu de planche tomber, nous n'avons pas terminé de niveau, et nous n'avons vu ni score, ni chronomètre, ni compteur de niveaux. Notre pression sur la vis n'a rien changé de visible. Cette page n'affirme donc pas que le jeu a été joué ici : la partie décrite plus haut est la description de l'éditeur, et l'écran décrit plus haut est celui que nous avons vu.",
+     "Nous avons vu la vis sortir de la planche et la planche tourner quand nous l'avons fait glisser. Nous n'avons pas terminé de niveau, et nous n'avons vu ni score, ni chronomètre, ni compteur de niveaux. Les règles décrites plus haut sont la description de l'éditeur ; le geste décrit plus haut est celui qui a fonctionné dans notre session.",
      "Si le jeu ne répond pas à votre pression, appuyez une fois dans le cadre, puis touchez la vis elle-même et non la planche à côté. S'il ne répond toujours pas, rechargez la page et laissez l'écran de GamePix se terminer avant d'appuyer."
     ]
    }
@@ -300,5 +300,5 @@
    ]
   ]
  },
- "notes": "Built 13 Dec 2026 from the publisher's page on GamePix (description, how-to-play, tags Puzzle/Casual/Addictive/Brain, engine Unity WebGL, platform desktop+mobile, orientation portrait, release and last update 2 Aug 2024, rating 6 from 15 votes) plus captures of our own page (poster, GamePix splash, the tutorial screen inside the frame with one plank, one screw, TOUCH TO REMOVE SCREWS and a pointing hand). No play claimed: a tap on the screw produced no visible change in our session, and that is stated on the page in all three languages."
+ "notes": "Built 13 Dec 2026 from the publisher's page on GamePix (description, how-to-play, tags Puzzle/Casual/Addictive/Brain, engine Unity WebGL, platform desktop+mobile, orientation portrait, release and last update 2 Aug 2024, rating 6 from 15 votes) plus captures of our own page (poster, GamePix splash, the tutorial screen inside the frame with one plank, one screw, TOUCH TO REMOVE SCREWS and a pointing hand). Correction 13 Dec 2026: a plain tap did nothing, but a drag pulls the screw out of the plank and the game's instruction changes to TOUCH TO PLACE SCREWS, and a second drag turns the plank. The controls and the 'what we checked' section were rewritten in all three languages to say so."
 }
