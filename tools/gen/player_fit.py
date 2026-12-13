@@ -24,8 +24,15 @@ BLOCK = '''<style data-fx="playerfit">
 /* the frame is the game's own ratio, and it fills the phone */
 .stage-frame{aspect-ratio:var(--gar,16/9)!important}
 .stage-frame>iframe{display:block;width:100%!important;height:100%!important;border:0}
-.stage:fullscreen,.stage:-webkit-full-screen{position:fixed;inset:0;z-index:9999;width:100%!important;max-width:none!important;height:100%!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#000}
-.stage:fullscreen .stage-frame,.stage:-webkit-full-screen .stage-frame{aspect-ratio:auto!important;flex:1 1 auto!important;width:100%!important;height:auto!important;max-height:none!important;margin:0!important}
+/* expanded player: one full-viewport box with the frame inside it, never cropped.
+   The card keeps its own shape; only the expanded state takes the whole screen. */
+body.expanded .stage{position:fixed!important;inset:0!important;width:100vw!important;max-width:100vw!important;height:100vh!important;height:100dvh!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important;justify-self:auto!important;display:flex!important;flex-direction:column!important;overflow:hidden!important;z-index:70}
+body.expanded .stage-frame{flex:1 1 auto!important;width:100%!important;max-width:100%!important;min-width:0!important;min-height:0!important;margin:0!important;aspect-ratio:auto!important;overflow:hidden!important}
+body.expanded .stage-frame>iframe{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important}
+/* real fullscreen, when the browser grants it */
+.stage:fullscreen,.stage:-webkit-full-screen{width:100%!important;max-width:100%!important;height:100%!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important}
+.stage:fullscreen .stage-frame,.stage:-webkit-full-screen .stage-frame{width:100%!important;max-width:100%!important;min-height:0!important;margin:0!important;aspect-ratio:auto!important}
+.stage:fullscreen .stage-frame>iframe,.stage:-webkit-full-screen .stage-frame>iframe{width:100%!important;height:100%!important}
 @media(max-width:759px){
 .stage{width:100%!important;max-width:100%!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important}
 .stage-frame{width:100%!important;max-height:100dvh!important}
@@ -38,7 +45,7 @@ body.pf-up .stage .up-cue{display:flex!important}
 var st=document.getElementById('stage'),fr=document.getElementById('gameFrame');
 if(!st||!fr)return;
 var src=fr.getAttribute('data-src')||fr.getAttribute('src')||'';
-var m=/[?&]w=(\\d+)[^&"]*&h=(\\d+)/.exec(src);
+var m=/[?&]w=(\d+)[^&"]*&h=(\d+)/.exec(src);
 var w=m?+m[1]:16,h=m?+m[2]:9;
 if(!w||!h){w=16;h=9}
 var r=w/h;
@@ -54,18 +61,6 @@ document.body.classList.toggle('pf-up',h>w&&wide);
 orient();
 window.addEventListener('resize',orient);
 window.addEventListener('orientationchange',orient);
-var btn=document.getElementById('expandBtn');
-function isFull(){return document.fullscreenElement||document.webkitFullscreenElement}
-if(btn){btn.hidden=false;btn.addEventListener('click',function(e){
-e.preventDefault();
-if(isFull()){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
-if(st.requestFullscreen){st.requestFullscreen().catch(function(){document.body.classList.toggle('playing')})}
-else if(st.webkitRequestFullscreen){st.webkitRequestFullscreen()}
-else{document.body.classList.toggle('playing')}
-});}
-document.addEventListener('fullscreenchange',function(){
-if(btn)btn.setAttribute('aria-pressed',isFull()?'true':'false');
-});
 })();
 </script>
 '''
@@ -84,7 +79,10 @@ def fitted(html):
     """The page with the playerfit block in place and the frame's geometry corrected."""
     size = embed_size(html)
     if MARK in html:
-        out = html
+        css = re.search(r'<style data-fx="playerfit">.*?</style>', BLOCK, re.S).group(0)
+        js = re.search(r'<script data-fx="playerfit">.*?</script>', BLOCK, re.S).group(0)
+        out = re.sub(r'<style data-fx="playerfit">.*?</style>', lambda m: css, html, count=1, flags=re.S)
+        out = re.sub(r'<script data-fx="playerfit">.*?</script>', lambda m: js, out, count=1, flags=re.S)
     else:
         out = html.replace("</body>", BLOCK + "</body>", 1)
     if size:
