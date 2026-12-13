@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""One source of truth for every game count on the site.
+
+The listing grids were generated from tools/gen/catalogue.json while the chips
+and the lead line kept an older tally, so /games/ said 477, the home page said
+475 and the real number was 489. This script rewrites every visible count from
+the catalogue alone:
+
+  * chips (<a class="b2-ch" href="/category/<cat>/"><span>..</span><b>N</b></a>)
+  * the "All games" chip (<b>N</b>)
+  * the lead line ("<b>N</b> games, nothing to install" and its ar/fr forms)
+
+Run:  python3 tools/gen/sync_counts.py [--check]
+      --check prints what would change and exits 1 when anything is stale.
+"""
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+LANGS = ("", "ar/", "fr/")
+
+
+def counts():
+    data = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
+    games = data["games"] if isinstance(data, dict) else data
+    per = {}
+    for g in games:
+        for cat in (g.get("listed_in") or [g.get("cat")]):
+            if cat:
+                per[cat] = per.get(cat, 0) + 1
+    per["all"] = len(games)
+    return per
+
+
+def targets():
+    files = []
+    for pre in LANGS:
+        for rel in ("index.html", "games/index.html"):
+            p = ROOT / pre / rel
+            if p.exists():
+                files.append((p, None))
+        catdir = ROOT / pre / "category"
+        if catdir.exists():
+            for d in sorted(catdir.iterdir()):
+                p = d / "index.html"
+                if p.exists():
+                    files.append((p, d.name))
+    return files
+
+
+CHIP = re.compile(r'(<a class="b2-ch[^"]*" href="(?:/(?:ar|fr))?/(?:games|category/([a-z-]+))/">'
+                  r'<span>[^<]*</span><b>)(\d+)(</b></a>)')
+LEAD = re.compile(r'(<div class="b2-lead"><p><b>)(\d+)(</b>)')
+
+
+def sync(check_only=False):
+    per = counts()
+    total = per["all"]
+    changes = []
+    for path, cat in targets():
+        html = path.read_text(encoding="utf-8")
+        new = html
+
+        def chip_sub(m):
+            href_cat = m.group(2)
+            want = total if href_cat is None else per.get(href_cat, 0)
+            if int(m.group(3)) != want:
+                changes.append("%s chip %s: %s -> %d" % (path.relative_to(ROOT), href_cat or "all", m.group(3), want))
+            return m.group(1) + str(want) + m.group(4)
+
+        new = CHIP.sub(chip_sub, new)
+
+        want_lead = total if cat is None else per.get(cat, 0)
+        def lead_sub(m):
+            if int(m.group(2)) != want_lead:
+                changes.append("%s lead: %s -> %d" % (path.relative_to(ROOT), m.group(2), want_lead))
+            return m.group(1) + str(want_lead) + m.group(3)
+
+        new = LEAD.sub(lead_sub, new)
+        if new != html and not check_only:
+            path.write_text(new, encoding="utf-8")
+    return per, changes
+
+
+def main(argv):
+    check_only = "--check" in argv
+    per, changes = sync(check_only)
+    for c in changes[:40]:
+        print(c)
+    print("counts from catalogue.json:", per)
+    if check_only and changes:
+        print("\nsync_counts: %d stale count(s)" % len(changes))
+        return 1
+    print("sync_counts: %d count(s) %s" % (len(changes), "stale" if check_only else "updated"))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
