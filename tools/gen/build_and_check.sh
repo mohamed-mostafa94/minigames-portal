@@ -21,5 +21,6 @@ python3 tools/gen/fix_noindex.py
 python3 tools/gen/make_sitemaps.py
 python3 tools/gen/sync_counts.py
 python3 tools/gen/sync_home_meta.py
+python3 tools/gen/sync_listing_meta.py
 python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py

@@ -41,10 +41,10 @@ PC = {
     },
     "fr": {
         "h1": "Jeux sur ordinateur à jouer dans le navigateur, au clavier",
-        "title": "Jeux d'ordinateur en ligne, gratuits dans le navigateur | Box Games",
-        "desc": "Des jeux d'ordinateur en ligne qui s'ouvrent dans un onglet : des jeux de tir pilotés aux "
-                "flèches, un jeu de survie visé à la souris, et un simulateur de guerre où l'on place ses "
-                "unités avant de lancer la partie. Sans téléchargement ni compte, clavier et souris.",
+        "title": "Jeux en ligne PC gratuits, sans téléchargement | Box Games",
+        "desc": "Des jeux en ligne pour PC qui s'ouvrent dans un onglet : jeux de tir pilotés aux flèches, "
+                "jeu de survie visé à la souris, et simulateur de guerre où l'on place ses unités avant de "
+                "lancer la partie. Sans téléchargement ni compte, clavier et souris.",
         "intro": "Voici les jeux du site qui demandent un clavier ou une souris plutôt qu'un écran tactile. "
                  "Chacun s'ouvre dans la page où tu es, en grand, sans téléchargement ni compte. Un "
                  "téléphone ne peut pas les faire tourner : le jeu tourne dans le cadre de l'éditeur, on ne "

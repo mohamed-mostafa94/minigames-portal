@@ -3,6 +3,9 @@
   "ar": "Andy's Factory: اقفز فوق الشفرات والأشواك وحطّم أفضل نتيجة",
   "en": "Andy's Factory: jump the blades and spikes, beat your score"
  },
+ "blocks": {
+  "fr": "Jeux de blocs gratuits : Block Puzzle 10x10 sans téléchargement"
+ },
  "bubble-runner": {
   "ar": "Bubble Runner: قُد كائن الفقاعات في مسار ثلاثي الأبعاد",
   "en": "Bubble Runner: steer a bubble being down a 3D course"
@@ -154,6 +157,9 @@
  "valiant-knight-save-the-princess": {
   "ar": "Valiant Knight Save the Princess: فارس وقلعة ومهمة إنقاذ",
   "en": "Valiant Knight Save the Princess: knight, castle, rescue"
+ },
+ "water-sort-puzzle": {
+  "ar": "وتر سورت Water Sort Puzzle — لعبة ترتيب ألوان الماء مجانًا في متصفحك"
  },
  "within-the-borders": {
   "ar": "Within the Borders: انقر واجمع الكرات وابقَ على المسار",

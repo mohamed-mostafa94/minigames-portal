@@ -2,9 +2,13 @@
 """The writer's corrected meta titles, applied after every other step that writes a title.
 
 Two batches arrived: Arabic titles for the pages that had none of their own, and English titles
-trimmed to 60 characters. They live in meta_title_corrections.json as {slug: {en, ar}} so a rebuild
-cannot lose them, and this runs after fix_ar_titles.py and fix_title_en_name.py, the two steps that
-would otherwise write a different title over the writer's.
+trimmed to 60 characters. They live in meta_title_corrections.json as {slug: {en, ar, fr}} so a
+rebuild cannot lose them, and this runs after fix_ar_titles.py and fix_title_en_name.py, the two
+steps that would otherwise write a different title over the writer's.
+
+French was added on 13 December 2026: the French pages had no table at all, so a title corrected
+in the built HTML was the only copy and the next reshape took it back. The table now carries the
+French title too, and the loop writes it.
 
 Idempotent: a page already carrying the corrected title is not rewritten.
 """
@@ -15,14 +19,15 @@ import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 TABLE = ROOT / "tools" / "gen" / "meta_title_corrections.json"
-PATH = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html"}
+PATH = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html",
+        "fr": "fr/game/%s/index.html"}
 
 
 def main():
     table = json.loads(TABLE.read_text(encoding="utf-8"))
     changed = 0
     for slug, pair in table.items():
-        for lang in ("en", "ar"):
+        for lang in ("en", "ar", "fr"):
             title = pair.get(lang)
             if not title:
                 continue
