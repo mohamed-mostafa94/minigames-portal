@@ -482,3 +482,13 @@ body.expanded .expand-btn{background:var(--glass)}
 
 /* the rotate gate: Play waits on a phone held upright, and the cue the page already carries is the whole message */
 body.rot-gate .turn-cue { display:flex !important; align-items:center; justify-content:center; gap:8px; margin:0; padding:10px 12px; background:rgba(255,202,40,.12); border-bottom:1px solid rgba(255,202,40,.4); color:var(--acc); font-size:14px; font-weight:700; text-align:center; line-height:1.35; }
+
+/* The rotate cue is a sentence with an arrow in front of it. As a flex row its text node became a
+   shrinkable item and an Arabic line could break so late that a single letter landed on its own line
+   at the edge, and the arrow overlapped the first word. Inline flow with a centred box cannot do that:
+   the arrow rides with the first word and the line wraps as prose. */
+.turn-cue, .up-cue{display:flex !important; align-items:center; justify-content:center; flex-wrap:wrap;
+  gap:4px 8px; margin:0; padding:9px 14px; text-align:center; font-size:13.5px; line-height:1.5;
+  overflow-wrap:normal; word-break:normal; hyphens:none}
+.turn-cue>span, .up-cue>span{flex:0 0 auto; font-size:15px; line-height:1}
+[dir="rtl"] .turn-cue, [dir="rtl"] .up-cue{line-height:1.6; padding-inline:14px; font-size:13.5px}

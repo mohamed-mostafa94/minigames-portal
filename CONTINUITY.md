@@ -466,3 +466,41 @@ them were the publisher's own artwork and the listing cards were meant to point 
 them; the cards had been falling back to older generated tiles, which is why the art
 looked wrong. The check that works is comparing what the live site actually serves
 against what the tree would serve, not grepping for a filename.
+
+## The game frame takes the game's own shape (player fit)
+
+Every game page shipped the same inline geometry (`--gar:800/1150`, `--garp:0.69565`), so a
+1280x720 game sat in a portrait frame and was cropped, and the expand button produced a box that
+was neither the game's shape nor the screen's. `tools/gen/player_fit.py` injects one block
+(`data-fx="playerfit"`) into the three language pages of a game: it reads the game's declared size
+from its own embed URL, sets `--gar`/`--garr`/`--garp` from it, gives the card and the expanded
+player the same ratio, and fits the player box to both edges of the screen. Run it on a named game,
+with `--all`, or `--check` to fail on a stale page.
+
+Two things worth keeping in mind:
+
+- The player box is written by more than one script. `assets/site.816f07d822.js` writes the frame
+  and the iframe with inline `!important`, which beats any stylesheet rule, `!important` included.
+  Only a later inline `!important` wins, so the fit is re-asserted on a short timer after each state
+  change; the CSS alone is not enough on the phone.
+- On a phone the card deliberately shows the poster at 4/5 (`style data-fx="postermobile"`); the
+  game's ratio applies once the poster is gone. Do not "fix" the card to the game's ratio while the
+  poster is up.
+
+Rollback for the wave-1 games (the 21 slugs are listed in `/tmp/wave1.json` plus goods-sort-puzzle;
+`d18be6c5e` is the commit before the wave). Never `git reset --hard` to it: other sessions pushed
+after it.
+
+    for s in arrowmiz 1941-frozen-front 2-player-red-blue-pirates 8bit-classic-pingpong \
+             arrow-escape-maze-puzzle basket-champs alnaji 10x10-block-puzzle-classic \
+             2048-x2-merge-blocks archer-2023 ball-sort-puzzle-game big-donuts-mania bouncing-egg \
+             bouncy-dunk boxing-hero-punch-champions breakit bricks-breaker-deluxe buba-jumpe \
+             bubble-shooter-pop cerkio goods-sort-puzzle; do
+      git checkout d18be6c5e -- game/$s ar/game/$s fr/game/$s
+    done
+
+`preflight.py` gained `TEMPLATE-ONLY PASS` for this work: for a published game it strips the
+player-fit block and the frame geometry from both revisions and requires every other byte to be
+identical. A changed word, figure, link or title fails it and sends the game back to the full
+per-language checks, so the gate still guards content; it just no longer re-reads 700 words per
+language to approve a stylesheet change.
