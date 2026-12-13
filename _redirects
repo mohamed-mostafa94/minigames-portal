@@ -51,8 +51,17 @@
 /fr/game/slope/ /fr/game/slope-racing-3d/ 301
 /fr/game/moto-x3m /fr/game/moto-x3m-spooky-land/ 301
 /fr/game/moto-x3m/ /fr/game/moto-x3m-spooky-land/ 301
+/ar/game/slope /ar/game/slope-racing-3d/ 301
+/ar/game/slope/ /ar/game/slope-racing-3d/ 301
+/ar/game/moto-x3m /ar/game/moto-x3m-spooky-land/ 301
+/ar/game/moto-x3m/ /ar/game/moto-x3m-spooky-land/ 301
 /ar/game/mini-golf* /ar/category/arcade/ 301
 /ar/game/connect-4* /ar/category/puzzle/ 301
+# A retired address answers in every language or in none: an Arabic-only 301 next to an
+# English and French 404 sends the same visitor to two different dead ends.
+/game/mini-golf* /category/arcade/ 301
+/fr/game/mini-golf* /fr/category/arcade/ 301
+/fr/game/connect-4* /fr/category/puzzle/ 301
 # Cartoon Bricks and Brick Breaker Classic Arcade Fun are one game listed twice: same Unity
 # loader, same opening screen ("Welcome to Cartoon Bricks!"), same mechanics, listings a day
 # apart. Brick Breaker Classic Arcade Fun is the page that stays, so the duplicate's address
