@@ -575,15 +575,6 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 /* the frame is the game's own ratio, and it fills the phone */
 .stage-frame{aspect-ratio:var(--gar,16/9)!important}
 .stage-frame>iframe{display:block;width:100%!important;height:100%!important;border:0}
-/* expanded player: one full-viewport box with the frame inside it, never cropped.
-   The card keeps its own shape; only the expanded state takes the whole screen. */
-body.expanded .stage{position:fixed!important;inset:0!important;width:100vw!important;max-width:100vw!important;height:100vh!important;height:100dvh!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important;justify-self:auto!important;display:flex!important;flex-direction:column!important;overflow:hidden!important;z-index:70}
-body.expanded .stage-frame{flex:1 1 auto!important;width:100%!important;max-width:100%!important;min-width:0!important;min-height:0!important;margin:0!important;aspect-ratio:auto!important;overflow:hidden!important}
-body.expanded .stage-frame>iframe{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important}
-/* real fullscreen, when the browser grants it */
-.stage:fullscreen,.stage:-webkit-full-screen{width:100%!important;max-width:100%!important;height:100%!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important}
-.stage:fullscreen .stage-frame,.stage:-webkit-full-screen .stage-frame{width:100%!important;max-width:100%!important;min-height:0!important;margin:0!important;aspect-ratio:auto!important}
-.stage:fullscreen .stage-frame>iframe,.stage:-webkit-full-screen .stage-frame>iframe{width:100%!important;height:100%!important}
 @media(max-width:759px){
 .stage{width:100%!important;max-width:100%!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important}
 .stage-frame{width:100%!important;max-height:100dvh!important}
@@ -604,14 +595,29 @@ st.style.setProperty('--gar',w+'/'+h);
 st.style.setProperty('--garr',r.toFixed(5));
 st.style.setProperty('--garp',r.toFixed(5));
 st.classList.toggle('pf-land',w>h);st.classList.toggle('pf-port',h>=w);
+/* the turn cue is a phone cue: a desktop window keeps the frame's own shape and stays quiet */
+function phone(){return window.matchMedia('(pointer:coarse)').matches||window.innerWidth<=759}
 function orient(){
-var wide=window.innerWidth>window.innerHeight;
-document.body.classList.toggle('pf-turn',w>h&&!wide);
-document.body.classList.toggle('pf-up',h>w&&wide);
+var wide=window.innerWidth>window.innerHeight,p=phone();
+document.body.classList.toggle('pf-turn',p&&w>h&&!wide);
+document.body.classList.toggle('pf-up',p&&h>w&&wide);
 }
 orient();
 window.addEventListener('resize',orient);
 window.addEventListener('orientationchange',orient);
+/* the expanded player owns the whole screen. The site's own rules for that state lose to a
+   later max-width in some layouts, so the box is written here with priority and removed on exit. */
+var EXP=[['position','fixed'],['inset','0'],['width','100vw'],['max-width','none'],['height','100vh'],['height','100dvh'],['margin','0'],['border','0'],['border-radius','0'],['box-shadow','none'],['transform','none'],['justify-self','auto'],['display','flex'],['flex-direction','column'],['overflow','hidden'],['z-index','70']];
+var FRM=[['flex','1 1 auto'],['width','100%'],['max-width','100%'],['min-width','0'],['min-height','0'],['margin','0'],['aspect-ratio','auto'],['overflow','hidden']];
+var isExp=false;
+function put(el,list,on){ if(!el)return; for(var i=0;i<list.length;i++){ if(on){el.style.setProperty(list[i][0],list[i][1],'important');} else {el.style.removeProperty(list[i][0]);} } }
+function expandedBox(on){
+if(on===isExp)return; isExp=on;
+put(st,EXP,on); put(st.querySelector('.stage-frame'),FRM,on);
+}
+function watch(){ expandedBox(document.body.classList.contains('expanded')); }
+new MutationObserver(watch).observe(document.body,{attributes:true,attributeFilter:['class']});
+watch();
 })();
 </script>
 </body>
