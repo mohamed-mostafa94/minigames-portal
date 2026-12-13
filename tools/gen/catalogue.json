@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 25,
-  "puzzle": 195,
+  "puzzle": 196,
   "shooting": 21,
   "two-player": 12,
   "sports": 26,
   "arcade": 185,
   "racing": 20,
   "strategy": 12,
-  "all": 493
+  "all": 494
  },
  "games": [
   {
@@ -6845,6 +6845,24 @@
     "puzzle"
    ],
    "pack": "15"
+  },
+  {
+   "slug": "screw-sort-3d-screw-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Screw Sort 3D Screw Puzzle: unscrew the case, sort every screw | Box Games",
+    "ar": "Screw Sort 3D Screw Puzzle: أخرج مسامير العلبة ورتّبها | بوكس جيمز",
+    "fr": "Screw Sort 3D Screw Puzzle : dévissez le boîtier, triez chaque vis | Box Games"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Screw Sort 3D Screw Puzzle",
+    "ar": "Screw Sort 3D Screw Puzzle",
+    "fr": "Screw Sort 3D Screw Puzzle"
+   }
   },
   {
    "slug": "sea-rush",

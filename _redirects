@@ -22,9 +22,6 @@
 /category/brain* /category/puzzle/ 301
 /ar/category/brain* /ar/category/puzzle/ 301
 /fr/category/brain* /fr/category/puzzle/ 301
-/game/screw-sort-3d-screw-puzzle* /category/puzzle/ 301
-/ar/game/screw-sort-3d-screw-puzzle* /ar/category/puzzle/ 301
-/fr/game/screw-sort-3d-screw-puzzle* /fr/category/puzzle/ 301
 # The dead card URLs answer 410 from functions/_middleware.js, not a redirect: sending a
 # visitor who asked for Spider Solitaire to Solitaire Master read a different game. The
 # category spellings still go to Puzzle.
