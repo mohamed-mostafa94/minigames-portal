@@ -185,7 +185,7 @@
    {
     "h2": "Le premier échange réussi",
     "p": [
-     "J'ai glissé un bonbon sur son voisin : les deux ont échangé, trois pièces ont explosé, la grille s'est effondrée et de nouveaux bonbons sont tombés. Le compteur est passé de 20 à 19, l'objectif cœur de 0/6 à 1/6 avec une coche verte, et un grand cœur avec des ciseaux est apparu au centre. Un glissement sans alignement ne coûte rien, ce qui compte avec vingt mouvements seulement."
+     "J'ai glissé un bonbon sur son voisin : les deux ont échangé, trois pièces ont explosé, la grille s'est effondrée et de nouveaux bonbons sont tombés. Le compteur est passé de 20 à 19, l'objectif cœur de 0/6 à 1/6 avec une coche verte, et un grand cœur avec des ciseaux est apparu au centre. Un glissement sans alignement ne coûte rien, ce qui compte avec vingt mouvements seulement. Le compteur de coups et les cœurs en haut de l'écran sont les deux seules ressources : quand les coups tombent à zéro, la partie s'arrête, et les cœurs indiquent combien de fois on peut encore se tromper."
     ]
    },
    {
@@ -197,7 +197,7 @@
    {
     "h2": "Pour qui, et à quoi s'attendre",
     "p": [
-     "Un match-3 calme pour de courtes sessions, à une main sur téléphone. Pas de lecture, pas de réflexes : il faut surtout bien regarder la grille, partir du bas, chercher des quatre et des cinq plutôt que des trois, et suivre les cases lumineuses. La description mentionne aussi une passe de récompenses, un mode chronométré et un défi de trois victoires."
+     "Un match-3 calme pour de courtes sessions, à une main sur téléphone. Pas de lecture, pas de réflexes : il faut surtout bien regarder la grille, partir du bas, chercher des quatre et des cinq plutôt que des trois, et suivre les cases lumineuses. La description mentionne aussi une passe de récompenses, un mode chronométré et un défi de trois victoires. Le plateau se joue par échanges de deux pièces voisines : chaque échange qui aligne trois fruits identiques les fait disparaître et fait descendre la colonne au-dessus. La partie se compte en coups, pas en temps, donc chaque échange manqué coûte un tour sans rien rapporter."
     ]
    }
   ]

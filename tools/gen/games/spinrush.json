@@ -119,7 +119,8 @@
    {
     "h2": "The title screen",
     "p": [
-     "A blue card in the middle holds the purple craft with white wings and a small control diagram: mouse, or the left and right arrows. Under it a bar reads click the screen or press space to start. Top of the screen, badge 1 is lit and badge 2 sits behind a dotted frame, so two stages exist and the first is open. A coin counter starts at 0, and three square buttons sit below: settings, a rocket for the shop, and an endless mode button."
+     "A blue card in the middle holds the purple craft with white wings and a small control diagram: mouse, or the left and right arrows. Under it a bar reads click the screen or press space to start. Top of the screen, badge 1 is lit and badge 2 sits behind a dotted frame, so two stages exist and the first is open. A coin counter starts at 0, and three square buttons sit below: settings, a rocket for the shop, and an endless mode button.",
+     "Everything on screen stays small and out at the edges so the tunnel keeps your attention: the stage badge at the top, the coin counter in the right corner, and the menu buttons on a strip below the card, where a thumb will not land on them by accident mid-run."
     ]
    },
    {
@@ -137,13 +138,15 @@
    {
     "h2": "The game over screen",
     "p": [
-     "A large blue card reads GAME OVER and YOU HAVE LOST, with the coin total and two buttons: a yellow REVIVE marked with a video icon, and a green CONTINUE back to the menu. In my first run the score stopped at 2 and the coin counter at 0."
+     "A large blue card reads GAME OVER and YOU HAVE LOST, with the coin total and two buttons: a yellow REVIVE marked with a video icon, and a green CONTINUE back to the menu. In my first run the score stopped at 2 and the coin counter at 0.",
+     "The tunnel never offers a second chance inside a run: there is no shield and no extra hit, so a single crate sends you back to the start. That is what keeps the short runs tense, and it is also why the score you carry into the next attempt matters more than the coins."
     ]
    },
    {
     "h2": "Tips and how it compares",
     "p": [
-     "Stay near the middle: the edges are where side crates appear. Steer in short taps rather than one long hold, take only the coins in your line, and use the arrow keys on a computer for finer control. Compared with most tunnel games, the tunnel itself bends and the colour contrast keeps obstacles readable at speed, and two stages plus a coin shop and an endless mode give it a little progression."
+     "Stay near the middle: the edges are where side crates appear. Steer in short taps rather than one long hold, take only the coins in your line, and use the arrow keys on a computer for finer control. Compared with most tunnel games, the tunnel itself bends and the colour contrast keeps obstacles readable at speed, and two stages plus a coin shop and an endless mode give it a little progression.",
+     "One practical trick: for the first thirty seconds ignore every coin and hold the middle of the tunnel. Most runs end against a side wall rather than in the centre, so surviving the opening stretch usually beats a coin run, and the coins are still there once the pattern of crates becomes familiar."
     ]
    }
   ],
@@ -158,7 +161,8 @@
    {
     "h2": "L'ecran titre",
     "p": [
-     "Une carte bleue au centre montre l'engin violet aux ailes blanches et un petit schema des commandes : souris, ou fleches gauche et droite. En dessous, une barre indique : cliquer sur l'ecran ou appuyer sur espace pour commencer. En haut, la pastille 1 est allumee et la 2 est en pointilles. Un compteur de pieces part de 0, et trois boutons carres se trouvent dessous : reglages, boutique et mode sans fin."
+     "Une carte bleue au centre montre l'engin violet aux ailes blanches et un petit schema des commandes : souris, ou fleches gauche et droite. En dessous, une barre indique : cliquer sur l'ecran ou appuyer sur espace pour commencer. En haut, la pastille 1 est allumee et la 2 est en pointilles. Un compteur de pieces part de 0, et trois boutons carres se trouvent dessous : reglages, boutique et mode sans fin.",
+     "Tout reste petit et rejeté vers les bords pour laisser le tunnel au centre de l'attention : la pastille d'étape en haut, le compteur de pièces à droite et les boutons de menu sur une bande sous la carte, là où le pouce ne tombe pas par erreur en pleine partie."
     ]
    },
    {
@@ -176,13 +180,15 @@
    {
     "h2": "L'ecran de fin",
     "p": [
-     "Une grande carte bleue affiche GAME OVER et YOU HAVE LOST, le total de pieces et deux boutons : REVIVE en jaune avec une icone video, et CONTINUE en vert pour revenir au menu. Lors de ma premiere partie, le score s'est arrete a 2 et les pieces a 0."
+     "Une grande carte bleue affiche GAME OVER et YOU HAVE LOST, le total de pieces et deux boutons : REVIVE en jaune avec une icone video, et CONTINUE en vert pour revenir au menu. Lors de ma premiere partie, le score s'est arrete a 2 et les pieces a 0.",
+     "Le tunnel ne donne aucune seconde chance dans une même partie : ni bouclier ni vie supplémentaire, une seule caisse rose renvoie au départ. C'est ce qui rend les parties courtes tendues, et c'est aussi pourquoi le score compte plus que les pièces."
     ]
    },
    {
     "h2": "Conseils et comparaison",
     "p": [
-     "Restez au centre, ou apparaissent le moins de caisses laterales. Dirigez par petites touches plutot que par un maintien long, ne prenez que les pieces sur votre ligne et utilisez les fleches sur ordinateur pour plus de precision. Par rapport aux autres jeux de tunnel, le tunnel se courbe et le contraste des couleurs garde les obstacles lisibles a grande vitesse, avec deux etapes, une boutique de pieces et un mode sans fin."
+     "Restez au centre, ou apparaissent le moins de caisses laterales. Dirigez par petites touches plutot que par un maintien long, ne prenez que les pieces sur votre ligne et utilisez les fleches sur ordinateur pour plus de precision. Par rapport aux autres jeux de tunnel, le tunnel se courbe et le contraste des couleurs garde les obstacles lisibles a grande vitesse, avec deux etapes, une boutique de pieces et un mode sans fin.",
+     "Un truc simple : pendant les trente premières secondes, ignorez les pièces et gardez le milieu du tunnel. La plupart des parties se terminent contre une paroi latérale, donc survivre au début rapporte plus qu'une chasse aux pièces, et les pièces restent là quand le rythme des caisses devient familier."
     ]
    }
   ]

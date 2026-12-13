@@ -131,7 +131,7 @@
    {
     "h2": "The HUD and the numbers",
     "p": [
-     "Bottom right holds a small speed readout at 0 km/h and three big buttons: D for DRIVE, R for REVERSE, P for PARK, with a horizontal bar above them and a Sound on toggle. Bottom left carries the full control line: hold to drive, release to brake, shift to P in the bay. Menu and Pause sit top right, so nothing has to be guessed."
+     "Bottom right holds a small speed readout at 0 km/h and three big buttons: D for DRIVE, R for REVERSE, P for PARK, with a horizontal bar above them and a Sound on toggle. Bottom left carries the full control line: hold to drive, release to brake, shift to P in the bay. Menu and Pause sit top right, so nothing has to be guessed. Two details are easy to miss on the first run: the bar above the D, R and P buttons shows how hard you are pressing, so a light hold gives finer control inside a narrow bay, and the contact counter keeps counting even a light brush against a container, so a clean run means stopping short rather than squeezing through."
     ]
    },
    {
@@ -158,7 +158,7 @@
    {
     "h2": "L'écran titre",
     "p": [
-     "Corsa Park en grandes lettres blanches en haut à gauche, 3D PARKING GAME en dessous. Au centre le port, une voiture verte, une place verte lumineuse et un panneau P vert. Une carte sombre en bas à gauche reprend le titre, la consigne et les boutons : Start driving, Levels, Garage, Bonus challenge, avec un solde de 0 $."
+     "Corsa Park en grandes lettres blanches en haut à gauche, 3D PARKING GAME en dessous. Au centre le port, une voiture verte, une place verte lumineuse et un panneau P vert. Une carte sombre en bas à gauche reprend le titre, la consigne et les boutons : Start driving, Levels, Garage, Bonus challenge, avec un solde de 0 $. Deux détails comptent : le compteur de contacts en haut ne pardonne pas un simple frôlement de conteneur, et la barre au-dessus des boutons D, R et P indique la force exercée, ce qui permet de doser l'avance au centimètre près dans une place étroite."
     ]
    },
    {
@@ -170,7 +170,7 @@
    {
     "h2": "L'interface et les chiffres",
     "p": [
-     "En bas à droite, un compteur à 0 km/h et trois grands boutons : D pour DRIVE, R pour REVERSE, P pour PARK, avec une barre au-dessus et un bouton Sound on. En bas à gauche, la ligne de commandes complète : maintenir pour avancer, relâcher pour freiner, passer en P dans la place. Menu et Pause en haut à droite."
+     "En bas à droite, un compteur à 0 km/h et trois grands boutons : D pour DRIVE, R pour REVERSE, P pour PARK, avec une barre au-dessus et un bouton Sound on. En bas à gauche, la ligne de commandes complète : maintenir pour avancer, relâcher pour freiner, passer en P dans la place. Menu et Pause en haut à droite. Le port lui-même change de décor à chaque étape : ici un terminal à conteneurs avec grue et bateau, ailleurs des ruelles ou des parkings souterrains, mais la consigne reste la même, rejoindre la place verte et s'y arrêter net."
     ]
    },
    {
@@ -182,7 +182,7 @@
    {
     "h2": "Ce qui le distingue",
     "p": [
-     "La plupart des jeux de stationnement en navigateur utilisent une vue fixe du dessus. Ici la caméra est proche et légèrement inclinée dans un port 3D détaillé, ce qui rend l'appréciation des distances plus difficile et plus intéressante. Cinquante niveaux, quinze voitures et un défi bonus attendent derrière la première place. Pour les joueurs patients, en sessions courtes."
+     "La plupart des jeux de stationnement en navigateur utilisent une vue fixe du dessus. Ici la caméra est proche et légèrement inclinée dans un port 3D détaillé, ce qui rend l'appréciation des distances plus difficile et plus intéressante. Cinquante niveaux, quinze voitures et un défi bonus attendent derrière la première place. Pour les joueurs patients, en sessions courtes. Le niveau 1 sert de leçon : la place est large, les flèches vertes tracent un chemin dégagé et le chrono laisse de la marge. Les niveaux suivants resserrent l'espace, rapprochent les conteneurs et réduisent le temps accordé, ce qui oblige à entrer dans la place du premier coup plutôt qu'à corriger en marche arrière."
     ]
    }
   ]
