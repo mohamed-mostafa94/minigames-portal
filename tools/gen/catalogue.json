@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "puzzle": 193,
-  "shooting": 20,
+  "shooting": 21,
   "two-player": 11,
   "sports": 26,
   "arcade": 186,
   "action": 25,
   "racing": 20,
   "strategy": 12,
-  "all": 491
+  "all": 492
  },
  "games": [
   {
@@ -9086,6 +9086,24 @@
     "en": "Lunar Scrub",
     "ar": "Lunar Scrub",
     "fr": "Lunar Scrub"
+   }
+  },
+  {
+   "slug": "bullet-toon",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Bullet Toon: endless wave arena shooting in the browser | Box Games",
+    "ar": "Bullet Toon: ساحة موجات لا تنتهي في المتصفح | Box Games",
+    "fr": "Bullet Toon : une arene aux vagues infinies dans le navigateur | Box Games"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Bullet Toon",
+    "ar": "Bullet Toon",
+    "fr": "Bullet Toon"
    }
   }
  ]
