@@ -47,6 +47,11 @@ def targets():
                 p = d / "index.html"
                 if p.exists():
                     files.append((p, d.name))
+        # the hand-built section pages carry the same chips too
+        for extra in ("ar/games-without-download/index.html", "fr/jeux-en-ligne-pc/index.html"):
+            q = ROOT / extra
+            if q.exists():
+                files.append((q, None))
         # tag pages carry the same chips, so they carry the same numbers
         tagdir = ROOT / pre / "tag"
         if tagdir.exists():

@@ -16,4 +16,5 @@ python3 tools/gen/build_computer.py
 python3 tools/gen/fix_playmode.py
 python3 tools/gen/fix_home_grid.py
 python3 tools/gen/sync_counts.py
+python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py

@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 25,
-  "puzzle": 194,
+  "puzzle": 195,
   "shooting": 21,
   "two-player": 12,
   "sports": 26,
   "arcade": 184,
   "racing": 20,
   "strategy": 12,
-  "all": 491
+  "all": 492
  },
  "games": [
   {
@@ -9084,6 +9084,24 @@
     "ar": "Lawn Mower Puzzle",
     "fr": "Lawn Mower Puzzle"
    }
+  },
+  {
+   "slug": "wiggly-whirl",
+   "cat": "puzzle",
+   "label": null,
+   "name": {
+    "en": "Wiggly Whirl",
+    "ar": "Wiggly Whirl",
+    "fr": "Wiggly Whirl"
+   },
+   "title": {
+    "en": "Wiggly Whirl (WIGGLIX): the block-sliding snake puzzle | Box Games",
+    "ar": "Wiggly Whirl (WIGGLIX): لغز تحريك البلوكات والثعابين | Box Games",
+    "fr": "Wiggly Whirl (WIGGLIX) : le puzzle des serpents à débloquer | Box Games"
+   },
+   "listed_in": [
+    "puzzle"
+   ]
   }
  ]
 }
