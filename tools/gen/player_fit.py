@@ -32,6 +32,11 @@ BLOCK = '''<style data-fx="playerfit">
 body.expanded .stage{position:fixed!important;inset:0!important;width:auto!important;max-width:none!important;height:100dvh!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;display:flex!important;flex-direction:column!important;overflow:hidden!important;z-index:70}
 body.expanded .stage-frame,body.playing .stage-frame,.stage:fullscreen .stage-frame,.stage:-webkit-full-screen .stage-frame{width:min(100%,calc(100dvh * var(--garr,1.3333)))!important;height:auto!important;aspect-ratio:var(--gar,16/9)!important;max-height:100dvh!important;margin:auto!important;flex:0 0 auto!important;min-height:0!important}
 .stage:fullscreen,.stage:-webkit-full-screen{width:auto!important;max-width:none!important;height:100dvh!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+/* the player paints the game inside this box, so the box the player gets must be the game's own
+   shape. The frame's own size is written by other scripts on their own timers; this rule does not
+   depend on that timing: the iframe takes the full height of the frame and derives its width. */
+body.expanded .stage-frame,body.playing .stage-frame,.stage:fullscreen .stage-frame{display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important}
+body.expanded .stage-frame>iframe,body.playing .stage-frame>iframe,.stage:fullscreen .stage-frame>iframe{position:relative!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none!important;height:100%!important;width:auto!important;aspect-ratio:var(--gar,16/9)!important;max-width:100%!important;max-height:100%!important;margin:auto!important;flex:0 0 auto!important}
 body.pf-turn .stage .turn-cue{display:flex!important}
 body.pf-up .stage .up-cue{display:flex!important}
 </style>
