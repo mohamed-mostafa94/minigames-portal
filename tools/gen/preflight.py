@@ -219,6 +219,45 @@ def metadata_change(slug, base, head, category):
     return (total, hashes) if total else None
 
 
+def _strip_playerfit(html):
+    """The page with the player-fit block and the frame geometry normalised away."""
+    out = re.sub(r'<style data-fx="playerfit">.*?</style>', '', html, flags=re.S)
+    out = re.sub(r'<script data-fx="playerfit">.*?</script>', '', out, flags=re.S)
+    out = re.sub(r'--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+', '--gar:GEOM', out)
+    out = re.sub(r'\n[ \t]*\n[ \t]*\n+', '\n\n', out)
+    return out.rstrip() + '\n'
+
+
+def template_change(slug, base, head):
+    """True when every changed page differs only by the player-fit block.
+
+    A player/geometry change touches all three language pages of a game and says nothing about
+    the article, the figures or the metadata, so re-reading 700 words per language would prove
+    nothing about it. This proof is narrow on purpose: strip the player-fit block and the frame
+    geometry from both revisions, and the rest of the file must be byte-identical. Any other
+    change - a word, a figure, a link, a title - fails here and the game goes back to the full
+    per-language checks.
+    """
+    touched = 0
+    for lang in LANGS:
+        rel = page_path(lang, slug).relative_to(ROOT).as_posix()
+        sides = []
+        for revision in (base, head):
+            result = subprocess.run(["git", "-C", str(ROOT), "show", f"{revision}:{rel}"],
+                                    capture_output=True, text=True)
+            if result.returncode:
+                return None
+            sides.append(result.stdout)
+        if sides[0] == sides[1]:
+            continue
+        if 'data-fx="playerfit"' not in sides[1]:
+            return None
+        if _strip_playerfit(sides[0]) != _strip_playerfit(sides[1]):
+            return None
+        touched += 1
+    return touched or None
+
+
 def catalogue_slugs():
     data = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
     games = data["games"] if isinstance(data, dict) else data
@@ -433,7 +472,7 @@ def main():
     failures = list(dict.fromkeys(dup_fail))
     if stale:
         failures.append("counts")
-    metadata_passes = link_passes = 0
+    metadata_passes = link_passes = template_passes = 0
     for slug in slugs:
         source_compare = (args.changed or args.range) and slug in published
         kept = retired_links_change(slug, base_rev, args.range[1] if args.range else 'HEAD', newly_retired) if source_compare else None
@@ -446,6 +485,11 @@ def main():
             n, hashes = meta
             print(f"META-ONLY PASS: content hash unchanged, {n} metadata fields updated ({slug}, {' '.join(hashes)})")
             metadata_passes += 1
+            continue
+        tmpl = template_change(slug, base_rev, args.range[1] if args.range else "HEAD") if (args.changed or args.range) and slug in published else None
+        if tmpl:
+            print(f"TEMPLATE-ONLY PASS: player-fit block only, {tmpl} page(s) changed, every other byte identical ({slug})")
+            template_passes += 1
             continue
         rows = []
         ok_all = True
@@ -468,7 +512,7 @@ def main():
         return 1
     if dup_warn:
         print("preflight: similar names to review (not blocking): %s" % ", ".join(dup_warn))
-    print(f"\npreflight: {len(slugs) - metadata_passes - link_passes} game(s) complete in ar/en/fr; {metadata_passes} existing metadata-only updates and {link_passes} retired link removals verified")
+    print(f"\npreflight: {len(slugs) - metadata_passes - link_passes - template_passes} game(s) complete in ar/en/fr; {metadata_passes} existing metadata-only updates, {template_passes} player-fit template updates and {link_passes} retired link removals verified")
     return 0
 
 
