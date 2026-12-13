@@ -199,6 +199,23 @@ game a place in the front block.
    page it was just built from.
 7. Run the reshape, the cards, the sitemaps, then deploy.
 
+## Two clicks before a GamePix game runs (13 December 2026)
+
+A GamePix frame puts two screens in front of the game: the GamePix welcome with
+**OK, PLAY NOW!**, then the game's own title screen with its **Play**. A tester who clicks
+once and screenshots gets a still frame and reads it as a dead button. Click again before
+you call a game broken.
+
+Measured on `/ar/game/crazy-chicken-jump/` on 13 December 2026: after our own play button,
+`.poster` is `display:none`, `.poster-veil` is 0x0, and `document.elementFromPoint` at the
+centre of the frame returns the iframe itself - there is no overlay, no `pointer-events`
+rule and no z-index in our page or in the `play-ext` wrapper that stands between a click and
+the game. Real coordinate clicks reached the game on desktop and on a 390x844 mobile
+viewport, through both screens, into gameplay.
+
+The one real trap is the tool, not the page: a click by element ref inside a cross-origin
+iframe may not land, while a click by coordinates always does. Test with coordinates.
+
 ## Deploying, and rolling back
 
 The host is Cloudflare Pages, connected to the GitHub repository. A normal deploy is a push
