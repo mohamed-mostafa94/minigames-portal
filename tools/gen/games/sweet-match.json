@@ -160,6 +160,14 @@
     "p": [
      "A calm match-3 for short sessions, one-handed on a phone. It needs no reading and no fast reactions, just a good look at the board: start at the bottom, look for fours and fives rather than threes, and follow the glowing tiles. The description also mentions a reward pass, a timed mode and a three-win streak challenge, so the simple opening is not the whole game."
     ]
+   },
+   {
+    "h2": "Work through the first move on the six-by-six board",
+    "p": [
+     "The first level gave me twenty moves and asked for six hearts and six coins. I closed the tutorial and tried dragging two adjacent pieces. A successful exchange reduced the counter to nineteen and moved the heart goal from zero to one. If the tiles do not exchange places or the goal stays unchanged, look at the counter before trying again. I could tell the first attempt had done nothing because the board and the remaining moves were identical. When the move registered, the matched line disappeared and new pieces filled the space.",
+     "Before choosing a pair, trace the line that would form after the swap. Start with the position you want a heart to occupy and see whether two hearts already line up with that position. Look on both sides of the intended destination, and above and below it. An adjacent pair of matching hearts is useful only when another heart can reach the right square on the same line. A swap elsewhere may clear pieces, but it might not help either goal on the level card.",
+     "After each exchange, read the goals again. The hearts and coins have separate counters, so a board that looks busy is not necessarily a board that is closer to clearing the level. If the pieces shift and uncover a better match, take a moment to look again rather than trying the move you had planned on the previous board. The visible move limit makes that pause worthwhile."
+    ]
    }
   ],
   "fr": [
@@ -198,6 +206,14 @@
     "h2": "Pour qui, et à quoi s'attendre",
     "p": [
      "Un match-3 calme pour de courtes sessions, à une main sur téléphone. Pas de lecture, pas de réflexes : il faut surtout bien regarder la grille, partir du bas, chercher des quatre et des cinq plutôt que des trois, et suivre les cases lumineuses. La description mentionne aussi une passe de récompenses, un mode chronométré et un défi de trois victoires. Le plateau se joue par échanges de deux pièces voisines : chaque échange qui aligne trois fruits identiques les fait disparaître et fait descendre la colonne au-dessus. La partie se compte en coups, pas en temps, donc chaque échange manqué coûte un tour sans rien rapporter."
+    ]
+   },
+   {
+    "h2": "Préparer un échange sur la première grille",
+    "p": [
+     "La première grille compte six cases de côté. Elle donne vingt coups pour réunir six cœurs et six pièces. Après avoir fermé le tutoriel, j'ai fait glisser un symbole vers la case voisine. Lorsque l'échange a réussi, le compteur est passé à dix-neuf et l'objectif des cœurs a progressé de zéro à un. Si le plateau paraît identique après votre geste, vérifiez d'abord le nombre de coups restants. Au premier essai, rien n'avait bougé. Au geste réussi, la ligne a disparu et de nouveaux symboles ont pris la place des anciens.",
+     "Avant l'échange, imaginez le résultat au lieu de regarder uniquement les deux symboles que vous allez déplacer. Cherchez d'abord une case qui compléterait une ligne de cœurs, puis regardez si l'un des cœurs voisins peut y entrer. Vérifiez les cases à gauche et à droite, puis au-dessus et au-dessous. Deux cœurs alignés ne suffisent pas si aucun autre ne peut venir compléter la ligne. Un échange peut dégager des cases sans faire avancer l'objectif dont vous avez besoin.",
+     "Relisez les deux compteurs après chaque coup. Ils séparent les cœurs et les pièces, alors qu'une animation peut faire disparaître plusieurs formes à la fois. Si les nouveaux symboles modifient les possibilités, laissez tomber l'échange que vous aviez prévu et cherchez le meilleur sur la nouvelle grille."
     ]
    }
   ]

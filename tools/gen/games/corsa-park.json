@@ -145,6 +145,14 @@
     "p": [
      "Most browser parking games use a fixed overhead view. Here the camera sits close and slightly tilted in a detailed 3D dockyard with light on the tarmac and shadows under the containers, which makes judging distance harder and more interesting. Fifty levels, fifteen cars and a separate bonus challenge sit behind the first bay. It suits players who like careful driving rather than speed, in short sessions, on a phone or a computer."
     ]
+   },
+   {
+    "h2": "Get to know the first dock before using up the clock",
+    "p": [
+     "The first event opens at Port Dock Entrance. My screen read level one of fifty and a timer just under two minutes and twenty seconds, with zero contacts and zero kilometres per hour. Start by finding the space in front of the car and checking the direction shown by the transmission panel. D, R and P are different states; before correcting your position, check that the car is set to move the way you intend. This is an exercise in placing the car, so there is no advantage to making a correction at the speed you might use on an open road.",
+     "On a tight approach, treat lining up and moving into the bay as separate steps. Move a little, stop, and look at the space on either side of the car before deciding whether to move forward or reverse again. A timer can make you want to hold the accelerator through the whole turn. But moving in short steps gives you a chance to correct a poor angle before a corner of the car meets an obstacle. Look at the contact number after a correction to see whether the game recorded a touch.",
+     "The menu counts fifty levels and fifteen cars, but its first challenge already shows how the game differs from a race. There is no opponent to overtake on the screen. The immediate questions are how much time is left, how many contacts the game counted, and where the car will go when you next move it."
+    ]
    }
   ],
   "fr": [
@@ -183,6 +191,14 @@
     "h2": "Ce qui le distingue",
     "p": [
      "La plupart des jeux de stationnement en navigateur utilisent une vue fixe du dessus. Ici la caméra est proche et légèrement inclinée dans un port 3D détaillé, ce qui rend l'appréciation des distances plus difficile et plus intéressante. Cinquante niveaux, quinze voitures et un défi bonus attendent derrière la première place. Pour les joueurs patients, en sessions courtes. Le niveau 1 sert de leçon : la place est large, les flèches vertes tracent un chemin dégagé et le chrono laisse de la marge. Les niveaux suivants resserrent l'espace, rapprochent les conteneurs et réduisent le temps accordé, ce qui oblige à entrer dans la place du premier coup plutôt qu'à corriger en marche arrière."
+    ]
+   },
+   {
+    "h2": "Prendre ses repères à l'entrée du port",
+    "p": [
+     "La première épreuve s'appelle Port Dock Entrance. Le jeu affichait le niveau un sur cinquante, un peu moins de deux minutes et vingt secondes, aucun contact et une vitesse nulle. Commencez par repérer l'espace devant la voiture, puis regardez le rapport sélectionné. D, R et P correspondent à trois états différents. Avant de corriger votre position, vérifiez que le rapport correspond au mouvement que vous comptez faire. Le but est de placer la voiture avec soin, pas de prendre un virage à la vitesse d'une course sur route.",
+     "Dans un passage étroit, séparez l'alignement de l'entrée dans la place. Avancez un peu, arrêtez-vous et examinez l'espace de chaque côté de la voiture avant de repartir en marche avant ou arrière. Le chrono incite à garder l'accélérateur enfoncé, mais un mouvement court permet de corriger un mauvais angle avant qu'un coin de la voiture touche un obstacle. Regardez aussi le compteur de contacts après chaque manœuvre pour vérifier ce que le jeu a enregistré.",
+     "Le menu annonce cinquante niveaux et quinze voitures, mais la première épreuve donne déjà la différence avec un jeu de course : aucun adversaire à dépasser. Les informations immédiates sont le temps restant, les contacts comptabilisés et la direction dans laquelle partira la voiture au prochain mouvement."
     ]
    }
   ]
