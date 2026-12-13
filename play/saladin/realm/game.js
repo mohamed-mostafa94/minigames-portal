@@ -426,6 +426,7 @@ function removeBuilding(b, ruined = false) {
         dust(b.x, b.y + 1, b.z, 14, 2.5);
     } else { scene.remove(b.mesh); }
     S.buildings = S.buildings.filter(o => o !== b);
+    if (b.side === 0) setTimeout(() => { if (!placing) fillMenu(); }, 0);
     if (b.kind === 'keep') {
         // the keep can fall and the war goes on: it is lost with the lord
         void 0;
@@ -2658,6 +2659,7 @@ function commitPlace() {
     cancelPlace();
     if (def.line) startPlace(kind);   // keep drawing walls until he says stop
     refreshBar();
+    fillMenu();
 }
 function aimAt(p) {
     const def = DEF[placing.kind];
@@ -3398,6 +3400,7 @@ function qbTick(dt) {
         $('qbend-h').textContent = won ? L('qbWonH') : L('qbLostH');
         $('qbend-p').textContent = (won ? L('qbWon3', menN(men[0])) : L('qbLost3', ldrName(S.sides[best].leader), menN(men[best]))) + ' ' + L('qbRaised', menN(Q.raised[0]), menN(Q.raised.slice(1).reduce((a, b) => a + b, 0)));
         setTimeout(() => $('qbend').classList.add('on'), 1500);
+        if (won) { if (voiceOver('fall_roar', 0.95)) setTimeout(() => cheer(0, 8), 3600); else cheer(0, 8); for (const p of S.people) if (p.side === 0 && !p.dead && p.role === 'soldier') p.cheerT = 12; floatBig(L('filmWin')); }
     }
 }
 // an army advances: the men who fight close go all the way, the archers and engines stop at their range
@@ -4259,7 +4262,7 @@ const INTRO = [
     { t: 5, tx: IS.x - 16, tz: IS.z - 2, dist: 55, pitch: 0.22, yaw: -0.3 },
     { t: 10, tx: IS.x - 6, tz: IS.z - 2, dist: 20, pitch: 0.12, yaw: 0.9 },
     { t: 14, tx: IS.x, tz: IS.z, dist: 70, pitch: 0.45, yaw: 1.2 },
-    { t: 19, tx: IS.x, tz: IS.z, dist: 95, pitch: 0.6, yaw: 1.5 }
+    { t: 17, tx: IS.x, tz: IS.z, dist: 90, pitch: 0.58, yaw: 1.45 }
 ];
 const INTRO_LINES = [[1.2, 'in1'], [5.2, 'in2'], [9.6, 'in3']];
 let intro = null;
@@ -4324,7 +4327,7 @@ function introTick(dt) {
         I.title = true; $('intro-line').classList.remove('on'); $('intro-title').classList.add('on');
         fx('crash', cam.tx, cam.tz, 0.35, () => SND.crash(cam.tx, cam.tz));
     }
-    if (I.t >= 20.5) endIntro();
+    if (I.t >= 17) endIntro();   // the name holds three seconds, then straight on (it used to hang on for six)
 }
 $('intro-skip').onclick = (e) => { e.stopPropagation(); endIntro(); };
 $('intro-tap').onclick = () => startIntro();
