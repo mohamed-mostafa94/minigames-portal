@@ -53,6 +53,16 @@ def targets():
 CHIP = re.compile(r'(<a class="b2-ch[^"]*" href="(?:/(?:ar|fr))?/(?:games|category/([a-z-]+))/">'
                   r'<span>[^<]*</span><b>)(\d+)(</b></a>)')
 LEAD = re.compile(r'(<div class="b2-lead"><p><b>)(\d+)(</b>)')
+HREF_GAME = re.compile(r'href="(?:/(?:ar|fr))?/game/([a-z0-9-]+)/"')
+
+
+def grid_count(html):
+    """The number a lead line must show is the list under it, not a catalogue tally:
+    a page that promises 491 games over a grid of 468 is the defect this guards."""
+    grids = re.findall(r'<div class="b2-g[^"]*">(.*?)</div>', html, re.S)
+    if not grids:
+        return None
+    return len(set(HREF_GAME.findall("".join(grids))))
 
 
 def sync(check_only=False):
@@ -72,7 +82,8 @@ def sync(check_only=False):
 
         new = CHIP.sub(chip_sub, new)
 
-        want_lead = total if cat is None else per.get(cat, 0)
+        gc = grid_count(html)
+        want_lead = gc if gc else (total if cat is None else per.get(cat, 0))
         def lead_sub(m):
             if int(m.group(2)) != want_lead:
                 changes.append("%s lead: %s -> %d" % (path.relative_to(ROOT), m.group(2), want_lead))
