@@ -1,13 +1,13 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 192,
+  "puzzle": 193,
   "shooting": 20,
   "two-player": 11,
   "sports": 26,
-  "arcade": 184,
+  "arcade": 185,
   "action": 25,
-  "racing": 17,
+  "racing": 18,
   "strategy": 12,
   "all": 488
  },
@@ -5286,7 +5286,7 @@
    "pack": "14"
   },
   {
-   "slug": "crazy-chicken-jump",
+   "slug": "grass-cutting-puzzle",
    "cat": "puzzle",
    "label": null,
    "name": {
@@ -8817,9 +8817,9 @@
    "cat": "puzzle",
    "label": null,
    "title": {
-    "en": "Draw the Bridge",
-    "ar": "Draw the Bridge",
-    "fr": "Draw the Bridge"
+    "en": "Draw the Bridge: draw one line, drive the car over it | Box Games",
+    "ar": "Draw the Bridge: ارسم الجسر واعبر بالسيارة | Box Games",
+    "fr": "Draw the Bridge : dessinez le pont, traversez en voiture | Box Games"
    },
    "listed_in": [
     "puzzle"
@@ -8835,9 +8835,9 @@
    "cat": "puzzle",
    "label": null,
    "title": {
-    "en": "Arrow Jam 3D",
-    "ar": "Arrow Jam 3D",
-    "fr": "Arrow Jam 3D"
+    "en": "Arrow Jam 3D: clear the board by tapping arrows in the right order | Box Games",
+    "ar": "Arrow Jam 3D: رتّب الأسهم بالترتيب الصحيح لتفرّغ اللوحة | Box Games",
+    "fr": "Arrow Jam 3D : videz le plateau en touchant les flèches dans le bon ordre | Box Games"
    },
    "listed_in": [
     "puzzle"
@@ -8853,9 +8853,9 @@
    "cat": "puzzle",
    "label": null,
    "title": {
-    "en": "Smash Mania",
-    "ar": "Smash Mania",
-    "fr": "Smash Mania"
+    "en": "Smash Mania: knock the can pyramid down with eight balls | Box Games",
+    "ar": "Smash Mania: أَسقِط هرم العلب بثماني كرات فقط | Box Games",
+    "fr": "Smash Mania : faites tomber la pyramide de bidons avec huit balles | Box Games"
    },
    "listed_in": [
     "puzzle"
@@ -8871,9 +8871,9 @@
    "cat": "arcade",
    "label": null,
    "title": {
-    "en": "Droppy World",
-    "ar": "Droppy World",
-    "fr": "Droppy World"
+    "en": "Droppy World: run, jump and cross the floating platforms | Box Games",
+    "ar": "Droppy World: اجْرِ واقفز على المنصات المعلّقة واجمع العملات | Box Games",
+    "fr": "Droppy World : courez, sautez et traversez les plateformes flottantes | Box Games"
    },
    "listed_in": [
     "arcade"
@@ -8889,9 +8889,9 @@
    "cat": "strategy",
    "label": null,
    "title": {
-    "en": "Mirage Stop",
-    "ar": "Mirage Stop",
-    "fr": "Mirage Stop"
+    "en": "Mirage Stop: run a desert gas station and tap the rush hour | Box Games",
+    "ar": "Mirage Stop: أدِر محطة بنزين في الصحراء واملأ ساعة الذروة | Box Games",
+    "fr": "Mirage Stop : gérez une station-service dans le désert | Box Games"
    },
    "listed_in": [
     "strategy"
@@ -8907,9 +8907,9 @@
    "cat": "puzzle",
    "label": null,
    "title": {
-    "en": "Oops, Milo!",
-    "ar": "Oops, Milo!",
-    "fr": "Oops, Milo!"
+    "en": "Oops, Milo!: walk, kick and time the swinging ball | Box Games",
+    "ar": "Oops, Milo!: امشِ وارفس ووقّت أرجحة الكرة الحمراء | Box Games",
+    "fr": "Oops, Milo! : marchez, frappez et dosez la balle suspendue | Box Games"
    },
    "listed_in": [
     "puzzle"
@@ -8925,9 +8925,9 @@
    "cat": "sports",
    "label": null,
    "title": {
-    "en": "Robot Sumo",
-    "ar": "Robot Sumo",
-    "fr": "Robot Sumo"
+    "en": "Robot Sumo: push the other robot out of the ring | Box Games",
+    "ar": "Robot Sumo: ادفع الروبوت الآخر خارج الحلبة | Box Games",
+    "fr": "Robot Sumo : poussez l'autre robot hors du ring | Box Games"
    },
    "listed_in": [
     "sports"
@@ -8943,9 +8943,9 @@
    "cat": "arcade",
    "label": null,
    "title": {
-    "en": "Class Run",
-    "ar": "Class Run",
-    "fr": "Class Run"
+    "en": "Class Run: an endless run away from school | Box Games",
+    "ar": "Class Run: جري لا نهائي هربًا من المدرسة | Box Games",
+    "fr": "Class Run : une course sans fin loin de l'école | Box Games"
    },
    "listed_in": [
     "arcade"
@@ -8961,9 +8961,9 @@
    "cat": "arcade",
    "label": null,
    "title": {
-    "en": "Trap Castle",
-    "ar": "Trap Castle",
-    "fr": "Trap Castle"
+    "en": "Trap Castle: a platformer where the floor lies | Box Games",
+    "ar": "Trap Castle: منصّات حيث الأرض تكذب | Box Games",
+    "fr": "Trap Castle : un jeu de plateforme où le sol ment | Box Games"
    },
    "listed_in": [
     "arcade"
@@ -8979,9 +8979,9 @@
    "cat": "puzzle",
    "label": null,
    "title": {
-    "en": "Sweet Match",
-    "ar": "Sweet Match",
-    "fr": "Sweet Match"
+    "en": "Sweet Match: match-3 candy puzzle with 20 moves | Box Games",
+    "ar": "Sweet Match: لعبة مطابقة حلوى بعشرين حركة | Box Games",
+    "fr": "Sweet Match : un puzzle match-3 de bonbons en 20 coups | Box Games"
    },
    "listed_in": [
     "puzzle"
@@ -8994,19 +8994,45 @@
   },
   {
    "slug": "corsa-park",
-   "name": "Corsa Park",
+   "name": {
+    "en": "Corsa Park",
+    "ar": "Corsa Park",
+    "fr": "Corsa Park"
+   },
    "cat": "racing",
    "category": "racing",
    "publisher": "GameMonetize",
-   "platform": "Phone and computer"
+   "platform": "Phone and computer",
+   "label": null,
+   "title": {
+    "en": "Corsa Park: a 3D parking game in a dockyard | Box Games",
+    "ar": "Corsa Park: لعبة ركن سيارات ثلاثية الأبعاد في ميناء | Box Games",
+    "fr": "Corsa Park : un jeu de stationnement 3D dans un port | Box Games"
+   },
+   "listed_in": [
+    "racing"
+   ]
   },
   {
    "slug": "spinrush",
-   "name": "SpinRush",
+   "name": {
+    "en": "SpinRush",
+    "ar": "SpinRush",
+    "fr": "SpinRush"
+   },
    "cat": "arcade",
    "category": "arcade",
    "publisher": "GameMonetize",
-   "platform": "Phone and computer"
+   "platform": "Phone and computer",
+   "label": null,
+   "title": {
+    "en": "SpinRush: a fast tunnel flyer in the browser | Box Games",
+    "ar": "SpinRush: لعبة طيران سريع داخل نفق في المتصفح | Box Games",
+    "fr": "SpinRush : un jeu de tunnel rapide dans le navigateur | Box Games"
+   },
+   "listed_in": [
+    "arcade"
+   ]
   }
  ]
 }
