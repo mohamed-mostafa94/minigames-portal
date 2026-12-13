@@ -65,6 +65,26 @@ def drop_block(html, cls):
     return html, 0
 
 
+def repair_shell(s, slug, lang):
+    """The strips above can swallow the shell's main close and footer opening.
+
+    drop_block() and the rail strips work on the shell text, and on the current shell the
+    removal reaches past </main> and the <footer class="foot"> opening while leaving the
+    footer's later children in place. A page without them renders the footer inside main and
+    loses the footer element entirely, so both are restored here, from markers that survive.
+    """
+    if "</main>" not in s:
+        for cand in ('<div class="foot-theme"', '<div class="b2-fx"', '<div class="foot-cols"'):
+            i = s.find(cand)
+            if i > 0:
+                return s[:i] + '</main>\n<footer class="foot">\n' + s[i:]
+        raise SystemExit("%s/%s: no footer anchor, cannot restore </main>" % (slug, lang))
+    if "<footer" not in s:
+        i = s.find("</main>") + len("</main>")
+        return s[:i] + '\n<footer class="foot">\n' + s[i:]
+    return s
+
+
 def build(row, lang):
     if row["slug"] in retirement_records():
         raise SystemExit(f"RETIRED: will not build {row['slug']}")
@@ -216,6 +236,8 @@ def build(row, lang):
         s = s.replace("../../", "../../../")
     dest = ROOT / OUT[lang] / slug / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
+    s = repair_shell(s, slug, lang)
+
     dest.write_text(s, encoding="utf-8")
     return dest
 

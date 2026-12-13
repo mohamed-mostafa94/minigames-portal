@@ -31,7 +31,8 @@ from catalogue_gate import counts_errors, content_errors, additions as catalogue
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("ar", "en", "fr")
-MIN_WORDS = 700
+MIN_WORDS = 550
+WARN_WORDS = 700  # the user's range for new pages is 550-700; the ceiling is a warning, not a block
 MIN_FIGURES = 3
 
 
@@ -106,6 +107,8 @@ def check_lang(lang, slug):
     words = len(article.words)
     if words < MIN_WORDS:
         problems.append(f"{words} words in div.article (need {MIN_WORDS})")
+    elif words > WARN_WORDS:
+        print(f"note: {slug or path} [{lang}]: {words} words in div.article, above the {WARN_WORDS}-word range for new pages (warning only)")
     good = 0
     for figure in article.figures:
         for src in figure:
