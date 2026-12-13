@@ -626,11 +626,15 @@ fr.style.setProperty('width',Math.round(fw)+'px','important');
 fr.style.setProperty('height',Math.round(fh)+'px','important');
 for(var j=0;j<FRM.length;j++){fr.style.setProperty(FRM[j][0],FRM[j][1],'important');}
 }
+/* other scripts write the frame box on their own timers, so the fit is re-asserted for a moment
+   after each state change and kept while the player owns the screen */
+var fitT=0;
+function fitSoon(){ [0,90,240,520,1000,1600].forEach(function(t){ setTimeout(fitFrame,t); }); clearInterval(fitT); fitT=setInterval(fitFrame,500); }
 function expandedBox(on){
 if(on===isExp)return; isExp=on;
 put(st,EXP,on);
 put(document.documentElement,[['overflow','hidden']],on); put(document.body,[['overflow','hidden']],on);
-fitFrame();
+if(on){ fitSoon(); } else { clearInterval(fitT); fitT=0; fitFrame(); }
 }
 window.addEventListener('resize',function(){ if(isExp) fitFrame(); });
 function watch(){ expandedBox(document.body.classList.contains('expanded')||document.body.classList.contains('playing')); }
