@@ -94,3 +94,17 @@
 /ar/game/worms-zone* /ar/category/shooting/ 301
 /fr/game/worms-zone* /fr/category/shooting/ 301
 /tools/* /404.html 404
+
+# slug rename 2026-12-13: URL must name the game it shows
+/game/crazy-chicken-jump* /game/grass-cutting-puzzle/ 301
+/ar/game/crazy-chicken-jump* /ar/game/grass-cutting-puzzle/ 301
+/fr/game/crazy-chicken-jump* /fr/game/grass-cutting-puzzle/ 301
+/game/chocolate-block* /game/candy-blocks-game/ 301
+/ar/game/chocolate-block* /ar/game/candy-blocks-game/ 301
+/fr/game/chocolate-block* /fr/game/candy-blocks-game/ 301
+/game/clockhead* /game/clock-head/ 301
+/ar/game/clockhead* /ar/game/clock-head/ 301
+/fr/game/clockhead* /fr/game/clock-head/ 301
+/game/jumperbot* /game/jumper-bot/ 301
+/ar/game/jumperbot* /ar/game/jumper-bot/ 301
+/fr/game/jumperbot* /fr/game/jumper-bot/ 301
