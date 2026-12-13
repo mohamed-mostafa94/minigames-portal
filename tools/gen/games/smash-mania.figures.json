@@ -1,0 +1,53 @@
+{
+ "ar": {
+  "0": {
+   "tag": "level",
+   "alt": "المرحلة الأولى في Smash Mania: مدفع أزرق في أسفل الشاشة، وهرم من خمسة صفوف من العلب الزرقاء على منصة خشبية، وفي الأعلى لوحة Level 1 وثلاث نجوم وعدّاد ثماني كرات",
+   "cap": "المرحلة الأولى: المدفع في الأسفل، وهرم من خمسة صفوف من العلب، وعدّاد الكرات يبدأ من ثمانية"
+  },
+  "2": {
+   "tag": "aim",
+   "alt": "بعد الضغط على العلبة العليا في Smash Mania: المدفع دار إلى اليمين ونزل عدّاد الكرات إلى سبعة، والهرم ما زال واقفًا",
+   "cap": "بعد أول ضغطة: المدفع دار نحو نقطة الضغط، والعدّاد نزل من ثمانية إلى سبعة"
+  },
+  "6": {
+   "tag": "over",
+   "alt": "شاشة نهاية Smash Mania: لافتة GAME OVER وشخصية كرة حزينة، ولوحة Try Again فيها 15 blocks left وقلوب 4/5 ومؤقت 24:47 وأزرار Retry وHome وContinue +3 balls",
+   "cap": "شاشة النهاية: بعد نفاد الكرات الثماني تظهر Try Again مع 15 علبة ما زالت واقفة"
+  }
+ },
+ "en": {
+  "0": {
+   "tag": "level",
+   "alt": "Level 1 of Smash Mania: the blue cannon at the bottom, a five-row stack of blue cans on a wooden platform, and the Level 1 plaque with three stars and the eight-ball counter",
+   "cap": "Level 1: the cannon below, five rows of cans on the platform, and the ball counter at eight"
+  },
+  "2": {
+   "tag": "aim",
+   "alt": "After a press on the top can in Smash Mania: the cannon has swung right and the ball counter dropped from eight to seven while the stack still stands",
+   "cap": "After the first press: the cannon turns to the touch point and the counter drops to seven"
+  },
+  "5": {
+   "tag": "over",
+   "alt": "The Smash Mania end screen: a GAME OVER banner over a sad cannonball character and a Try Again panel with 15 blocks left, hearts at 4/5, a 24:47 timer and Retry, Home and Continue +3 balls buttons",
+   "cap": "The end screen: eight balls spent, fifteen cans still standing"
+  }
+ },
+ "fr": {
+  "0": {
+   "tag": "level",
+   "alt": "Premier niveau de Smash Mania : le canon bleu en bas, une pile de cinq rangées de bidons bleus sur une plateforme en bois, la plaque Level 1, trois étoiles et le compteur de huit balles",
+   "cap": "Premier niveau : le canon en bas, cinq rangées de bidons, le compteur à huit"
+  },
+  "2": {
+   "tag": "aim",
+   "alt": "Après un appui sur le bidon du haut dans Smash Mania : le canon a pivoté vers la droite et le compteur est passé de huit à sept, la pile est toujours debout",
+   "cap": "Après le premier appui : le canon pivote vers le point touché et le compteur tombe à sept"
+  },
+  "5": {
+   "tag": "over",
+   "alt": "L'écran de fin de Smash Mania : bannière GAME OVER au-dessus d'un boulet triste et panneau Try Again avec 15 blocks left, cœurs à 4/5, chronomètre 24:47 et boutons Retry, Home et Continue +3 balls",
+   "cap": "L'écran de fin : huit balles épuisées, quinze bidons toujours debout"
+  }
+ }
+}
