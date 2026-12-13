@@ -4,7 +4,7 @@
   "action": 25,
   "puzzle": 194,
   "shooting": 21,
-  "two-player": 11,
+  "two-player": 12,
   "sports": 26,
   "arcade": 184,
   "racing": 20,
@@ -7789,8 +7789,10 @@
     "fr": "4 Games For 2 Player"
    },
    "listed_in": [
-    "arcade"
+    "arcade",
+    "two-player"
    ],
+   "tp": true,
    "pack": "17"
   },
   {

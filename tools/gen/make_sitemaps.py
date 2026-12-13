@@ -175,7 +175,7 @@ def main():
             buckets["categories"].append((loc, prev.get(loc), alts, None))
 
     pages = list(STATIC_PAGES)
-    pages += ["computer-games", "from-box-games/arrowmiz"]
+    pages += ["computer-games", "from-box-games/arrowmiz", "ar/games-without-download"]
     pages += ["tag/%s" % p.parent.name for p in sorted((ROOT / "tag").glob("*/index.html"))]
     for path in pages:
         langs, refused, absent = indexable_langs(path)
