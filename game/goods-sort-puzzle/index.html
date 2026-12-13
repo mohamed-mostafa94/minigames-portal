@@ -622,10 +622,12 @@ var isExp=false;
    keeps the game's own ratio is written here too: the biggest fit inside the screen, centred */
 var FRM=[['margin','auto'],['aspect-ratio','auto'],['max-height','none'],['max-width','none'],['flex','0 0 auto']];
 function fitFrame(){
-var on=document.body.classList.contains('expanded')||document.body.classList.contains('playing');
-if(!on){ if(isExp){put(fr,[['width',''],['height','']].map(function(x){return [x[0],x[1]]}),false); for(var i=0;i<FRM.length;i++){fr.style.removeProperty(FRM[i][0]);} } return; }
-var W=window.innerWidth,H=window.innerHeight;
-var fw=Math.min(W,H*r),fh=fw/r;
+/* the frame carries another script's inline width/height with priority, in the card as well as in
+   the player, so the game's own ratio is written here every time and wins by being written last */
+var W=window.innerWidth,H=window.innerHeight,fw,fh;
+if(document.body.classList.contains('expanded')||document.body.classList.contains('playing')){ fw=Math.min(W,H*r); }
+else { var top=st.getBoundingClientRect().top||0; fw=Math.min(st.clientWidth||W,(H-top-10)*r); }
+if(!(fw>0))return;
 fr.style.setProperty('width',Math.round(fw)+'px','important');
 fr.style.setProperty('height',Math.round(fh)+'px','important');
 for(var j=0;j<FRM.length;j++){fr.style.setProperty(FRM[j][0],FRM[j][1],'important');}
@@ -638,9 +640,11 @@ function expandedBox(on){
 if(on===isExp)return; isExp=on;
 put(st,EXP,on);
 put(document.documentElement,[['overflow','hidden']],on); put(document.body,[['overflow','hidden']],on);
-if(on){ fitSoon(); } else { clearInterval(fitT); fitT=0; fitFrame(); }
+if(on){ fitSoon(); } else { clearInterval(fitT); fitT=0; setTimeout(fitFrame,0); }
 }
-window.addEventListener('resize',function(){ if(isExp) fitFrame(); });
+window.addEventListener('resize',fitFrame);
+window.addEventListener('load',function(){ [0,120,400].forEach(function(t){ setTimeout(fitFrame,t); }); });
+[0,120,400,900].forEach(function(t){ setTimeout(fitFrame,t); });
 function watch(){ expandedBox(document.body.classList.contains('expanded')||document.body.classList.contains('playing')); }
 new MutationObserver(watch).observe(document.body,{attributes:true,attributeFilter:['class']});
 watch();
