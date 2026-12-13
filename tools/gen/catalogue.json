@@ -5,11 +5,11 @@
   "shooting": 20,
   "two-player": 11,
   "sports": 26,
-  "arcade": 181,
+  "arcade": 182,
   "action": 25,
   "racing": 16,
   "strategy": 12,
-  "all": 483
+  "all": 484
  },
  "games": [
   {
@@ -8936,6 +8936,24 @@
     "en": "Robot Sumo",
     "ar": "Robot Sumo",
     "fr": "Robot Sumo"
+   }
+  },
+  {
+   "slug": "class-run",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Class Run",
+    "ar": "Class Run",
+    "fr": "Class Run"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Class Run",
+    "ar": "Class Run",
+    "fr": "Class Run"
    }
   }
  ]
