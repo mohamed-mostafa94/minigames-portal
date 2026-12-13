@@ -153,6 +153,7 @@ def held_slugs():
     return json.loads(hold.read_text(encoding="utf-8")).get("held", {})
 
 
+RATE_RE = re.compile(r"/assets/site\.rate\.[0-9a-f]+\.js")
 STAMP_RE = re.compile(r'<meta name="(?:build|deploy-commit)" content="[^"]*">')
 
 
@@ -190,6 +191,12 @@ def changed_slugs(base="origin/main", head="HEAD", retired=()):
         if not current or not (line.startswith("+") or line.startswith("-")):
             continue
         if STAMP_RE.search(line[1:].strip()):
+            continue
+        # A shared asset reference is not page content. Bumping the ratings script renames its
+        # file on every page at once; that is one asset change, not 1,374 rewritten games, and
+        # treating it as content would make the gate reject the whole catalogue on a housekeeping
+        # commit. A page that also changed in its body still reaches the gate on those lines.
+        if RATE_RE.search(line[1:].strip()):
             continue
         m = re.match(r"(?:ar|fr)/game/([^/]+)/", current) or re.match(r"game/([^/]+)/", current)
         if m:
