@@ -1,0 +1,8 @@
+{
+  "_note": "Games served from our own play/ page have no size in any embed URL. These five were measured from the game's own canvas (#canvas width/height = 1080x1920) at two different viewports, so the shape is the game's, not the screen's. Do not add GameMonetize games here: if their embed URL has no size, the ratio is unknown and the page must keep its old behaviour.",
+  "2048": [1080, 1920],
+  "blocks": [1080, 1920],
+  "snake": [1080, 1920],
+  "box-games-sudoku": [1080, 1920],
+  "box-games-jawahir": [1080, 1920]
+}

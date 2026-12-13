@@ -108,14 +108,22 @@ def pages(slug):
     return [ROOT / f"{pref}game/{slug}/index.html" for pref in LANGS]
 
 
-def embed_size(html):
+LOCAL_SIZES = json.loads((GEN / "game_sizes.json").read_text(encoding="utf-8"))
+
+
+def embed_size(html, slug=None):
     m = re.search(r'play-ext/\?u=[^"]*?[?&]w=(\d+)[^"]*?[?&]h=(\d+)', html)
-    return (int(m[1]), int(m[2])) if m else None
+    if m:
+        return (int(m[1]), int(m[2]))
+    if slug and isinstance(LOCAL_SIZES.get(slug), list):
+        w, h = LOCAL_SIZES[slug]
+        return (int(w), int(h))
+    return None
 
 
-def fitted(html):
+def fitted(html, slug=None):
     """The page with the playerfit block in place and the frame's geometry corrected."""
-    size = embed_size(html)
+    size = embed_size(html, slug)
     if MARK in html:
         css = re.search(r'<style data-fx="playerfit">.*?</style>', BLOCK, re.S).group(0)
         js = re.search(r'<script data-fx="playerfit">.*?</script>', BLOCK, re.S).group(0)
@@ -148,7 +156,7 @@ def apply(slugs, check=False):
                 stale.append(f"{path.relative_to(ROOT)}: missing page")
                 continue
             html = path.read_text(encoding="utf-8")
-            new = fitted(html)
+            new = fitted(html, slug)
             if new == html:
                 continue
             stale.append(str(path.relative_to(ROOT)))
