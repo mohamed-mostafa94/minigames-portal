@@ -1,0 +1,53 @@
+{
+ "ar": {
+  "1": {
+   "tag": "step1",
+   "alt": "شاشة Mirage Stop عند البداية: محطة بنزين من زاوية مائلة ثلاثية الأبعاد، وشرح Step 1/10 يطلب الضغط على السيارات، ولوحة إدارة على اليمين فيها Fuel pumps وCar wash",
+   "cap": "أول شاشة: المحطة، والشرح يطلب الضغط على السيارات، ولوحة الإدارة على اليمين"
+  },
+  "4": {
+   "tag": "tap",
+   "alt": "بعد الضغط على السيارات في Mirage Stop: رصيد 40 دولارًا، وشريط Tap cars عند 2/12، وزر Collect بمبلغ 6 دولارات عند المضخة",
+   "cap": "بعد الضغط على سيارة: الرصيد 40 دولارًا والشريط 2/12 وزر Collect ظهر"
+  },
+  "6": {
+   "tag": "collect",
+   "alt": "في Mirage Stop بعد القبض: رصيد 63 دولارًا، وإشعار +6 و2 customers عند المضخة، والشريط 4/12",
+   "cap": "بعد القبض: الرصيد 63 دولارًا وإشعار +6 · 2 customers فوق المضخة"
+  }
+ },
+ "en": {
+  "1": {
+   "tag": "step1",
+   "alt": "The Mirage Stop opening screen: the gas station at a slanted 3D angle, tutorial step 1/10 asking the player to tap the cars, and the management panel on the right with Fuel pumps and Car wash",
+   "cap": "The opening screen: the station, the tap-the-cars tutorial and the management panel"
+  },
+  "4": {
+   "tag": "tap",
+   "alt": "After tapping cars in Mirage Stop: the balance at 40 dollars, the Tap cars meter at 2/12 and a Collect button worth 6 dollars over the pump",
+   "cap": "After one car: the balance at 40, the meter at 2/12 and the Collect button up"
+  },
+  "5": {
+   "tag": "collect",
+   "alt": "In Mirage Stop after collecting: the balance at 63 dollars, a '+6 · 2 customers' popup over the pump and the meter at 4/12",
+   "cap": "After collecting: 63 dollars and the +6 · 2 customers popup"
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "step1",
+   "alt": "L'écran d'ouverture de Mirage Stop : la station en 3D inclinée, le tutoriel étape 1/10 qui demande de toucher les voitures, et le panneau de gestion à droite avec Fuel pumps et Car wash",
+   "cap": "L'écran d'ouverture : la station, le tutoriel et le panneau de gestion"
+  },
+  "4": {
+   "tag": "tap",
+   "alt": "Après avoir touché des voitures dans Mirage Stop : solde à 40 dollars, jauge Tap cars à 2/12 et bouton Collect de 6 dollars au-dessus de la pompe",
+   "cap": "Après une voiture : solde à 40, jauge à 2/12, bouton Collect affiché"
+  },
+  "5": {
+   "tag": "collect",
+   "alt": "Dans Mirage Stop après encaissement : solde à 63 dollars, message « +6 · 2 customers » au-dessus de la pompe et jauge à 4/12",
+   "cap": "Après encaissement : 63 dollars et le message +6 · 2 customers"
+  }
+ }
+}

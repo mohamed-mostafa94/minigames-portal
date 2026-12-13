@@ -8,8 +8,8 @@
   "arcade": 181,
   "action": 25,
   "racing": 16,
-  "strategy": 11,
-  "all": 480
+  "strategy": 12,
+  "all": 481
  },
  "games": [
   {
@@ -8882,6 +8882,24 @@
     "en": "Droppy World",
     "ar": "Droppy World",
     "fr": "Droppy World"
+   }
+  },
+  {
+   "slug": "mirage-stop",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Mirage Stop",
+    "ar": "Mirage Stop",
+    "fr": "Mirage Stop"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Mirage Stop",
+    "ar": "Mirage Stop",
+    "fr": "Mirage Stop"
    }
   }
  ]
