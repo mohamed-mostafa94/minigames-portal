@@ -1,0 +1,20 @@
+{
+ "ar": {
+  "1": {"tag": "title", "alt": "شاشة عنوان Drift Avenue: شبكة بطاقات الكارير، وبطاقة FIRST SLIDE وفيها ثلاثة نجوم فارغة وسطر NEXT 6,000 ومؤقت 1:00، وأزرار CAMERA وRESET وPAUSE أعلى اليسار، وخريطة صغيرة أعلى اليمين", "cap": "شاشة البداية: بطاقة FIRST SLIDE تطلب 6,000 نقطة في دقيقة"},
+  "3": {"tag": "race", "alt": "داخل شوط Drift Avenue: السيارة الخضراء على أسفلت الساحة، والسرعة 51 ميلًا في الساعة أسفل اليمين، والمؤقت 0:55، واسم الحدث FIRST SLIDE والنتيجة 0 أعلى الشاشة", "cap": "الشوط الأول: 51 ميلًا في الساعة والمؤقت 0:55"},
+  "4": {"tag": "race2", "alt": "لقطة تالية من Drift Avenue والسرعة 63 ميلًا في الساعة والترس الرابع، والمؤقت 0:54، وآثار إطارات سوداء على الأسفلت وقناة ماء ومبانٍ بيضاء في الخلفية", "cap": "السرعة 63 ميلًا في الساعة والترس الرابع على أسفلت الساحة"},
+  "5": {"tag": "zone", "alt": "لقطة من Drift Avenue بعد فرامل اليد: السيارة استدارت وانحرفت الكاميرا، والسرعة هبطت إلى 20 ميلًا في الساعة، وسطر أحمر بجانب المؤقت يقول BACK TO THE ZONE", "cap": "تحذير BACK TO THE ZONE بعد أن خرجت السيارة من منطقة الانجراف"}
+ },
+ "en": {
+  "1": {"tag": "title", "alt": "The Drift Avenue title screen: the career card grid, the FIRST SLIDE card with three empty stars, a NEXT 6,000 line and a 1:00 clock, plus CAMERA, RESET and PAUSE buttons top left and a small map top right", "cap": "The start screen: the FIRST SLIDE card asking for 6,000 points in a minute"},
+  "3": {"tag": "race", "alt": "Inside a Drift Avenue run: the green car on the park asphalt, 51 mph bottom right, the clock at 0:55, and the event name FIRST SLIDE with a score of 0 at the top", "cap": "The first run: 51 mph with 0:55 on the clock"},
+  "4": {"tag": "race2", "alt": "A later Drift Avenue frame at 63 mph in fourth gear with the clock at 0:54, black tyre marks on the asphalt and the water channel and white buildings behind", "cap": "63 mph in fourth gear on the park asphalt"},
+  "5": {"tag": "zone", "alt": "A Drift Avenue frame after the handbrake: the car has swung round, the camera has rotated, the speedometer has dropped to 20 mph and a red BACK TO THE ZONE line sits beside the clock", "cap": "The BACK TO THE ZONE warning after the car left the drift area"}
+ },
+ "fr": {
+  "1": {"tag": "title", "alt": "L'ecran titre de Drift Avenue : la grille de cartes de carriere, la carte FIRST SLIDE avec trois etoiles vides, une ligne NEXT 6,000 et une horloge a 1:00, plus les boutons CAMERA, RESET et PAUSE en haut a gauche et une petite carte en haut a droite", "cap": "L'ecran de depart : la carte FIRST SLIDE demande 6 000 points en une minute"},
+  "3": {"tag": "race", "alt": "Dans un run de Drift Avenue : la voiture verte sur l'asphalte du parc, 51 mph en bas a droite, le chrono a 0:55 et le nom FIRST SLIDE avec un score de 0 en haut", "cap": "Le premier run : 51 mph et 0:55 au chrono"},
+  "4": {"tag": "race2", "alt": "Une image plus tardive de Drift Avenue a 63 mph en quatrieme, le chrono a 0:54, des traces de pneus noires sur l'asphalte et le canal d'eau avec les immeubles blancs derriere", "cap": "63 mph en quatrieme sur l'asphalte du parc"},
+  "5": {"tag": "zone", "alt": "Une image de Drift Avenue apres le frein a main : la voiture a pivote, la camera a tourne, le compteur est tombe a 20 mph et une ligne rouge BACK TO THE ZONE s'affiche a cote du chrono", "cap": "L'avertissement BACK TO THE ZONE apres la sortie de la zone"}
+ }
+}

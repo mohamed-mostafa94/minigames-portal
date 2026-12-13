@@ -7,9 +7,9 @@
   "sports": 26,
   "arcade": 185,
   "action": 25,
-  "racing": 19,
+  "racing": 20,
   "strategy": 12,
-  "all": 489
+  "all": 490
  },
  "games": [
   {
@@ -9050,6 +9050,24 @@
     "en": "Highway Rush",
     "ar": "Highway Rush",
     "fr": "Highway Rush"
+   }
+  },
+  {
+   "slug": "drift-avenue",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Drift Avenue: a 3D drift game in the browser | Box Games",
+    "ar": "Drift Avenue: لعبة انجراف ثلاثية الأبعاد في المتصفح | Box Games",
+    "fr": "Drift Avenue : un jeu de drift 3D dans le navigateur | Box Games"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Drift Avenue",
+    "ar": "Drift Avenue",
+    "fr": "Drift Avenue"
    }
   }
  ]

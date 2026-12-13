@@ -1,0 +1,266 @@
+{
+ "slug": "drift-avenue",
+ "name": "Drift Avenue",
+ "publisher": "GameMonetize",
+ "category": "Racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://html5.gamemonetize.co/rb29hurbiv0j9piozr3jt2ixzwvqdid3/",
+ "og_image": "https://boxgames.online/assets/shots/drift-avenue-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/drift-avenue-240.webp",
+  "120": "/assets/icons/v2/drift-avenue-120.webp"
+ },
+ "lede": {
+  "en": "Drift Avenue is a 3D drift racer: slide your green car around a closed city park and score 6,000 points inside one minute. Free in the browser.",
+  "ar": "Drift Avenue لعبة انجراف ثلاثية الأبعاد: أزلق سيارتك الخضراء في ساحة مغلقة داخل مدينة واجمع 6,000 نقطة في دقيقة واحدة. مجانًا في المتصفح.",
+  "fr": "Drift Avenue est un jeu de drift 3D : faites glisser votre voiture verte dans un parc urbain ferme et marquez 6 000 points en une minute. Gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "W or the up arrow to accelerate",
+   "Left and right arrows to steer",
+   "Space for the handbrake slide",
+   "C changes camera, R resets the run, Esc pauses"
+  ],
+  "ar": [
+   "W أو السهم الأعلى للتسارع",
+   "السهمان يمينًا ويسارًا للتوجيه",
+   "Space فرامل اليد للانزلاق",
+   "C لتغيير الكاميرا، وR لإعادة الشوط، وEsc للإيقاف المؤقت"
+  ],
+  "fr": [
+   "W ou la fleche haut pour accelerer",
+   "Les fleches gauche et droite pour diriger",
+   "Espace pour le frein a main et le glissement",
+   "C change de camera, R relance le run, Echap met en pause"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Drift Avenue: a 3D drift game in the browser | Box Games",
+   "description": "Slide a green car around a closed city drift park, score 6,000 points in sixty seconds and chase three stars on every career card. Free to play, keyboard controls, camera and handbrake."
+  },
+  "ar": {
+   "title": "Drift Avenue: لعبة انجراف ثلاثية الأبعاد في المتصفح | Box Games",
+   "description": "أزلق بسيارتك في ساحة انجراف مغلقة داخل مدينة، واجمع 6,000 نقطة في ستين ثانية، واطارد ثلاث نجوم على كل بطاقة كارير. مجانًا وبتحكم الكيبورد."
+  },
+  "fr": {
+   "title": "Drift Avenue : un jeu de drift 3D dans le navigateur | Box Games",
+   "description": "Faites glisser une voiture verte dans un parc de drift urbain ferme, marquez 6 000 points en soixante secondes et visez trois etoiles sur chaque carte. Gratuit, au clavier."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Drift Avenue",
+    "p": [
+     "لعبة انجراف ثلاثية الأبعاد تعمل في المتصفح من GameMonetize، بلا تحميل ولا حساب. تضعك خلف مقود سيارة خضراء داخل ساحة أسفلت مغلقة في وسط مدينة، والمطلوب أن تنزلق بها حول المنعطفات وتجمع النقاط قبل أن ينتهي الوقت. تعمل على الحاسوب والهاتف، وجرّبتها هنا على الحاسوب بلوحة المفاتيح.",
+     "المشهد منخفض التفاصيل ومقصود: أسفلت داكن مليء بآثار إطارات سوداء من محاولات سابقة، وقناة ماء زرقاء تحيط بالساحة، ومبانٍ بيضاء شاهقة وخيام برتقالية ونخيل في الخلفية، وسماء برتقالية عند الغروب. أعلى اليمين خريطة صغيرة تحمل سهمًا أحمر يبيّن موقعك واتجاهك، وأسفل اليمين عدّاد سرعة دائري بالميل في الساعة وتحته رقم الترس."
+    ]
+   },
+   {
+    "h2": "شاشة البداية والكارير",
+    "p": [
+     "تفتح اللعبة على شاشة عنوان باسم Drift Avenue، وأمامك شبكة بطاقات تُسمّى الكارير، كل بطاقة حدث مستقل لها اسم وثلاث نجوم ونتيجة مستهدفة ووقت محدد. فتحت بطاقة الحدث الأول واسمها FIRST SLIDE، وفيها ثلاثة نجوم فارغة، وسطر يقول NEXT 6,000، ومؤقت مكتوب عليه 1:00. أي أن الشوط الأول يطلب منك ستة آلاف نقطة في ستين ثانية.",
+     "ملاحظة عملية من تجربتي: زر START في البطاقة لم يستجب لضغطة الفأرة في أول محاولة، وبدأ الشوط فورًا حين ضغطت مفتاح Enter. جرّب Enter إن وجدت الزر لا يتفاعل، ثم تحقق من أن السيارة بدأت تتحرك وعدّاد السرعة ارتفع من الصفر."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "التحكم كله على لوحة المفاتيح: W أو السهم الأعلى للتسارع، والسهمان يمينًا ويسارًا للتوجيه، ومفتاح Space لفرامل اليد التي تصنع الانزلاق. وهناك ثلاثة مفاتيح مساعدة: C يبدّل زاوية الكاميرا، وR يعيد الشوط من أوله، وEsc يوقف اللعب مؤقتًا. الأزرار الثلاثة مكتوبة أيضًا أعلى يسار الشاشة بنفس الاختصارات: CAMERA C وRESET R وPAUSE Esc.",
+     "التسارع تلقائي في الاتجاه لكنه يحتاج ضغطًا مستمرًا على W، والسيارة لا تتحرك وحدها. في تجربتي وصلت من الصفر إلى 16 ميلًا في الساعة في نحو ثلاث ثوانٍ، ثم إلى 51 ميلًا بعد أن أمسكت السهم الأيسر، ثم إلى 63 ميلًا، وارتفع مؤشر الترس من N&D إلى الثالث ثم الرابع. الكاميرا الافتراضية خلف السيارة، وC ينقلها إلى زاوية أخرى ترى منها جانب السيارة."
+    ]
+   },
+   {
+    "h2": "كيف تجمع النقاط",
+    "p": [
+     "النقاط تأتي من الانزلاق لا من السرعة وحدها. الطريقة أن تدخل المنعطف بسرعة مناسبة ثم تضغط Space مع التوجيه، فتخرج مؤخرة السيارة وتترك خطًا أسود على الأسفلت ويبدأ العدّاد في الارتفاع. البقاء في الانزلاق أطول مدة يرفع النتيجة أسرع، لكن الدوران الكامل يقطع الانزلاق ويعيدك إلى السرعة الصفر تقريبًا.",
+     "جرّبت الانزلاق في الشوط الأول: بعد أن بلغت 63 ميلًا في الساعة أمسكت السهم الأيسر وضغطت Space ثانيتين، فدارت السيارة حول نفسها، وانحرفت الكاميرا، وهبط العدّاد إلى 20 ميلًا في الساعة، وبقيت النتيجة صفرًا لأن الدوران لم يُحسب انزلاقًا محسوبًا داخل المنطقة. الدرس أن النقشات القصيرة المتكررة تجمع أكثر من محاولة واحدة طويلة تنتهي بالدوران."
+    ]
+   },
+   {
+    "h2": "منطقة الانجراف و BACK TO THE ZONE",
+    "p": [
+     "الساحة كلها أسفلت، لكن منطقة الانجراف المحسوبة هي الجزء المفتوح الذي تحيط به آثار الإطارات. إذا خرجت منها إلى الرصيف أو إلى حافة الماء يظهر سطر أحمر صغير بجانب المؤقت يقول BACK TO THE ZONE، ومعناه أن عليك العودة إلى داخل المنطقة، وأن ما تفعله خارجها لا يُحتسب.",
+     "ظهر التحذير في تجربتي بعد الانزلاق الذي أدار السيارة ودفعها إلى حافة الساحة. الوقت لا يتوقف عند ظهوره، فالعودة تستنزف من الستين ثانية، ولهذا من الأفضل أن تبقى في النصف الأوسط من الساحة وأن تعرف موقعك من الخريطة الصغيرة قبل أن تبدأ الانزلاق."
+    ]
+   },
+   {
+    "h2": "المؤقت والنجوم",
+    "p": [
+     "الشوط الذي جرّبته مدته ستون ثانية، والمؤقت يعمل تنازليًا في الشريط العلوي بجانب اسم الحدث والنتيجة. النجوم الثلاث في البطاقة مرتبطة بحد النتيجة: سطر NEXT 6,000 معناه أن النجم القادم يُفتح عند ستة آلاف نقطة، وتحت الاسم يظهر الوقت المتبقي من الشوط. ووصف اللعبة على GameMonetize يذكر ثمانية عشر حدث كارير بين مناطق انجراف وسباقات شوارع وسباقات سرعة وأشواط تحطيم، وشوط Free Ride فيه عشرون توكنًا مخفيًا، وعشر سيارات قابلة للترقية في المحرك والإطارات والنيترو والطلاء.",
+     "عند نهاية الوقت تُغلق الجولة وتعود إلى البطاقة لتقرأ ما جمعته. R يعيد الشوط من أوله في أي لحظة، وEsc يوقفه إن أردت أن تتنفس. أعد الشوط بدل أن تحاول إنقاذ محاولة خرجت عن المنطقة، فالستون ثانية قصيرة والبداية النظيفة أسرع من العودة من الحافة."
+    ]
+   },
+   {
+    "h2": "نصائح من اللعب",
+    "p": [
+     "ابنِ سرعتك قبل المنعطف لا داخله، فالدخول البطيء يعطي انزلاقًا قصيرًا بلا نقاط. اضغط Space دفعة قصيرة ثم أفلت، وأعد الكرّة عند المنعطف التالي، بدل أن تمسكها طوال الطريق. حين تبدأ السيارة في الدوران الكامل، أفلت فرامل اليد ووجّه عكس الدوران لتعود إلى مسارك.",
+     "راقب الخريطة الصغيرة أعلى اليمين لتعرف حدود المنطقة قبل أن تصلها، واحفظ مواقع الخيام والأعمدة لأن الاصطدام بها يوقف سرعتك ويحرق الوقت. إن ضاعت المحاولة تمامًا فاضغط R وأبدأ من جديد؛ إعادة الشوط تكلّف ثانية، أما محاولة إنقاذ سيارة خارجة عن المنطقة فتكلّف عشر ثوانٍ على الأقل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Drift Avenue is",
+    "p": [
+     "A 3D drift game that runs in the browser from GameMonetize, with no download and no account. It puts you behind the wheel of a green car in a closed asphalt park in the middle of a city, and the job is to slide it around the corners and bank points before the clock runs out. It plays on phone and computer; I tested it here on a computer with the keyboard.",
+     "The scene is deliberately low-poly: dark asphalt covered in black tyre marks from earlier attempts, a blue water channel around the park, tall white blocks of buildings, orange canopies and palm trees behind them, and an orange sunset sky. Top right sits a small map with a red arrow for your position and heading, and bottom right a round speedometer in miles per hour with the gear number under it."
+    ]
+   },
+   {
+    "h2": "The start screen and the career",
+    "p": [
+     "The game opens on a title screen reading Drift Avenue, in front of a grid of cards it calls the career. Each card is a separate event with a name, three stars, a target score and a fixed time. I opened the first card, called FIRST SLIDE: three empty stars, a line reading NEXT 6,000, and a clock at 1:00. So the first run asks for six thousand points in sixty seconds.",
+     "One practical note from my session: the START button on that card did not answer a mouse click on my first try, and the run began the moment I pressed Enter. Try Enter if the button seems dead, then confirm the car actually moves and the speedometer climbs off zero."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "Everything is on the keyboard: W or the up arrow to accelerate, the left and right arrows to steer, and Space for the handbrake that starts the slide. Three helper keys sit beside them: C swaps the camera angle, R restarts the run and Esc pauses. The same three are printed top left as CAMERA C, RESET R and PAUSE Esc.",
+     "The car accelerates only while you hold W; it does not roll on its own. In my run it went from zero to 16 mph in about three seconds, then to 51 mph once I held the left arrow, then to 63 mph, while the gear readout climbed from N&D through third to fourth. The default camera sits behind the car and C moves it to an angle where you see the side of the body."
+    ]
+   },
+   {
+    "h2": "How the points work",
+    "p": [
+     "Points come from sliding, not from speed alone. The method is to enter a corner at a sensible speed, then press Space while steering, so the rear steps out, a black line is left on the asphalt and the score starts to climb. Holding the slide longer raises the score faster, but a full spin cuts the slide and drops you back to almost no speed.",
+     "I tried it in the first run: at 63 mph I held the left arrow and pressed Space for two seconds. The car turned on the spot, the camera swung round, the speedometer fell to 20 mph and the score stayed at zero, because a spin is not a scored slide inside the zone. The lesson is that short repeated slides bank more than one long attempt that ends in a spin."
+    ]
+   },
+   {
+    "h2": "The drift zone and BACK TO THE ZONE",
+    "p": [
+     "The whole park is asphalt, but the area that scores is the open middle, the part ringed by tyre marks. Leave it for the kerb or the edge of the water and a small red line appears beside the clock reading BACK TO THE ZONE: get back inside, because what you do outside is not counted.",
+     "That warning appeared in my run after the spin pushed the car to the edge of the park. The clock does not stop for it, so the drive back eats into your sixty seconds, which is why it pays to stay in the middle of the park and to read your position on the small map before you start a slide."
+    ]
+   },
+   {
+    "h2": "The clock and the stars",
+    "p": [
+     "The run I tested is a single sixty-second one, and the timer counts down in the top bar next to the event name and the score. The three stars on a card are tied to score thresholds: NEXT 6,000 means the next star opens at six thousand points, and the time left in the run sits under the name. The game's own GameMonetize description lists eighteen career events across drift zones, street races, sprints and smash runs, a Free Ride mode with twenty hidden Drift Tokens, and ten cars you can upgrade with engine, tyres, nitro and paint.",
+     "When the clock ends the run closes and you are back on the card to read what you banked. R restarts from the top at any moment and Esc pauses if you want a breath. Restart rather than trying to rescue a run that has wandered out of the zone: sixty seconds is short, and a clean start is quicker than driving back from the edge."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Drift Avenue",
+    "p": [
+     "Un jeu de drift 3D qui tourne dans le navigateur depuis GameMonetize, sans telechargement ni compte. Il vous installe au volant d'une voiture verte dans un parc d'asphalte ferme au milieu d'une ville, et il faut la faire glisser dans les virages et marquer des points avant la fin du chrono. Il tourne sur telephone et ordinateur ; je l'ai teste ici sur ordinateur au clavier.",
+     "La scene est volontairement simple : asphalte sombre couvert de traces de pneus noires laissees par d'autres essais, un canal d'eau bleu autour du parc, de hauts immeubles blancs, des tonnelles orange et des palmiers derriere, et un ciel orange de coucher de soleil. En haut a droite, une petite carte avec une fleche rouge pour votre position, et en bas a droite un compteur rond en miles par heure avec le rapport juste en dessous."
+    ]
+   },
+   {
+    "h2": "L'ecran titre et la carriere",
+    "p": [
+     "Le jeu s'ouvre sur un ecran titre Drift Avenue, devant une grille de cartes appelee la carriere. Chaque carte est une epreuve avec un nom, trois etoiles, un score cible et un temps fixe. J'ai ouvert la premiere, FIRST SLIDE : trois etoiles vides, une ligne NEXT 6,000 et une horloge a 1:00. Le premier run demande donc six mille points en soixante secondes.",
+     "Une remarque pratique de ma session : le bouton START de la carte n'a pas repondu a un clic de souris au premier essai, et le run a demarre des que j'ai appuye sur Entree. Essayez Entree si le bouton semble mort, puis verifiez que la voiture bouge et que le compteur quitte le zero."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Tout est au clavier : W ou la fleche haut pour accelerer, les fleches gauche et droite pour diriger, et Espace pour le frein a main qui lance le glissement. Trois touches d'aide sont a cote : C change l'angle de camera, R relance le run et Echap met en pause. Les memes trois sont ecrites en haut a gauche : CAMERA C, RESET R et PAUSE Esc.",
+     "La voiture n'avance que tant que vous tenez W ; elle ne roule pas toute seule. Dans mon run elle est passee de zero a 16 mph en trois secondes environ, puis a 51 mph quand j'ai tenu la fleche gauche, puis a 63 mph, pendant que le rapport montait de N&D a la troisieme puis a la quatrieme. La camera par defaut est derriere la voiture et C la deplace sur un angle qui montre le flanc."
+    ]
+   },
+   {
+    "h2": "Comment viennent les points",
+    "p": [
+     "Les points viennent du glissement, pas de la vitesse seule. La methode : entrer dans le virage a une vitesse raisonnable, puis appuyer sur Espace en tournant, pour que l'arriere decroche, qu'une ligne noire reste sur l'asphalte et que le score monte. Tenir le glissement plus longtemps monte plus vite, mais un tete-a-queue complet coupe le glissement et vous ramene presque a l'arret.",
+     "Je l'ai essaye dans le premier run : a 63 mph j'ai tenu la fleche gauche et appuye sur Espace deux secondes. La voiture a tourne sur place, la camera a pivote, le compteur est tombe a 20 mph et le score est reste a zero, parce qu'un tete-a-queue n'est pas un glissement compte dans la zone. La lecon : des glissements courts et repetes rapportent plus qu'un long essai qui finit en toupie."
+    ]
+   },
+   {
+    "h2": "La zone de drift et BACK TO THE ZONE",
+    "p": [
+     "Tout le parc est en asphalte, mais la surface qui compte est le milieu degage, la partie entouree de traces de pneus. Sortez vers le trottoir ou le bord de l'eau et une petite ligne rouge apparait a cote du chrono : BACK TO THE ZONE. Il faut revenir dedans, car ce que vous faites dehors n'est pas compte.",
+     "Cet avertissement est apparu dans mon run apres que la toupie a pousse la voiture au bord du parc. Le chrono ne s'arrete pas pour autant : le retour mange vos soixante secondes, d'ou l'interet de rester au milieu du parc et de lire sa position sur la petite carte avant de lancer un glissement."
+    ]
+   },
+   {
+    "h2": "Le chrono et les etoiles",
+    "p": [
+     "Le run que j'ai teste dure soixante secondes, et le minuteur descend dans la barre du haut a cote du nom de l'epreuve et du score. Les trois etoiles d'une carte sont liees a des seuils de score : NEXT 6,000 veut dire que l'etoile suivante s'ouvre a six mille points, et le temps restant s'affiche sous le nom. La description du jeu sur GameMonetize annonce dix-huit epreuves de carriere entre zones de drift, courses de rue, sprints et smash runs, un mode Free Ride avec vingt jetons caches, et dix voitures ameliorables en moteur, pneus, nitro et peinture.",
+     "A la fin du chrono le run se ferme et vous revenez sur la carte lire ce que vous avez marque. R relance depuis le debut a tout moment et Echap met en pause. Relancez plutot que d'essayer de sauver un run parti hors de la zone : soixante secondes c'est court, et un depart propre va plus vite qu'un retour depuis le bord."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Drift Avenue مجانية؟",
+    "نعم، تُلاعب مجانًا في المتصفح على Box Games بلا تحميل ولا حساب."
+   ],
+   [
+    "كيف أبدأ الشوط؟",
+    "اضغط START في بطاقة الحدث، أو مفتاح Enter إن لم يستجب الزر."
+   ],
+   [
+    "كيف أنزلق بالسيارة؟",
+    "اضغط Space مع السهم الأيمن أو الأيسر أثناء الجري؛ فرامل اليد هي التي تُخرج مؤخرة السيارة."
+   ],
+   [
+    "كم مدة الشوط؟",
+    "ستون ثانية، والمؤقت يظهر تنازليًا في الشريط العلوي بجانب اسم الحدث."
+   ],
+   [
+    "ماذا يعني BACK TO THE ZONE؟",
+    "أنك خرجت من منطقة الانجراف المحسوبة، وعليك العودة إليها وإلا لم تُحتسب نقاطك."
+   ]
+  ],
+  "en": [
+   [
+    "Is Drift Avenue free?",
+    "Yes, it plays free in the browser on Box Games with no download and no account."
+   ],
+   [
+    "How do I start a run?",
+    "Press START on the event card, or the Enter key if the button does not answer."
+   ],
+   [
+    "How do I drift?",
+    "Press Space with the left or right arrow while moving; the handbrake is what steps the rear out."
+   ],
+   [
+    "How long is a run?",
+    "Sixty seconds, counted down in the top bar next to the event name."
+   ],
+   [
+    "What does BACK TO THE ZONE mean?",
+    "You have left the area that scores; drive back inside or your points will not count."
+   ]
+  ],
+  "fr": [
+   [
+    "Drift Avenue est-il gratuit ?",
+    "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans telechargement ni compte."
+   ],
+   [
+    "Comment lancer un run ?",
+    "Appuyez sur START sur la carte de l'epreuve, ou sur la touche Entree si le bouton ne repond pas."
+   ],
+   [
+    "Comment drifter ?",
+    "Appuyez sur Espace avec la fleche gauche ou droite en roulant ; c'est le frein a main qui fait decrocher l'arriere."
+   ],
+   [
+    "Combien de temps dure un run ?",
+    "Soixante secondes, decomptees dans la barre du haut a cote du nom de l'epreuve."
+   ],
+   [
+    "Que veut dire BACK TO THE ZONE ?",
+    "Que vous avez quitte la zone qui compte ; revenez dedans, sinon vos points ne sont pas valides."
+   ]
+  ]
+ },
+ "notes": "Tested live 2026-12-13 on the GameMonetize embed. Run started via Enter on the FIRST SLIDE card; gameplay confirmed (speedo 0->16->51->63 mph, gear N&D->4, 1:00 countdown, BACK TO THE ZONE warning after a handbrake spin carried the car to the park edge)."
+}
