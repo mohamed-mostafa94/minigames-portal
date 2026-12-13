@@ -46,6 +46,9 @@ PROSE = """
 <h2 class="sec">A game without download versus one you install</h2>
 <p class="b2-catprose">A game you install takes up space, waits on updates, asks for permissions, and sometimes will not run on another device because your account is tied to one machine or one system. A game in the browser has none of that: no space, no update you run yourself, and it runs on any device with a current browser — a work laptop, a borrowed phone, a machine in a shared room.</p>
 
+<h2 class="sec">The twelve games on this page</h2>
+<p class="b2-catprose">Twelve games, all without a download. Five are quiet puzzles: Sudoku, Water Sort Puzzle, Good Flower Master, Nest Quest and Nuts &amp; Bolts. Two are numbers and merging: Number Sums and Drop The Number. Three are movement: Monster Go, Pudding Monsters and Rolling Donut. Two are shooting and fighting: Punch Master! and 8Bit Classic PingPong, the last of which is played with a friend on the same machine. All twelve are from GamePix, free and without an account, and most are portrait, which suits a phone in one hand.</p>
+
 <h2 class="sec">Questions people ask</h2>
 <div class="faq"><details><summary>Do I need internet to play?</summary><p>Yes. The game opens from the site, so it needs a connection while you play.</p></details>
 <details><summary>Does the game take up space on my device?</summary><p>No. No file is downloaded, there is nothing to install, and nothing stays behind after you close the page.</p></details>

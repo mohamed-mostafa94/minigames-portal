@@ -12,7 +12,6 @@ set -e
 cd "$(dirname "$0")/../.."
 
 python3 tools/gen/build_subtags.py
-python3 tools/gen/apply_list_page_bodies.py
 python3 tools/gen/build_computer.py
 python3 tools/gen/dedupe_article.py
 python3 tools/gen/fix_playmode.py
@@ -27,5 +26,6 @@ python3 tools/gen/make_sitemaps.py
 python3 tools/gen/sync_counts.py
 python3 tools/gen/sync_home_meta.py
 python3 tools/gen/sync_listing_meta.py
+python3 tools/gen/apply_list_page_bodies.py
 python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py
