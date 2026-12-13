@@ -157,7 +157,11 @@ def changed_slugs(base="origin/main", head="HEAD", retired=()):
         if m:
             slugs.add(m.group(1))
     # Only a verified, retired page deletion may omit the content gate.
-    return sorted(s for s in slugs if s not in retired)
+    # A game rule applies only to a real game page: a slug that is not in the catalogue
+    # (a directory that merely looks like a game path) is not a game and must not stop
+    # the push. The gate exists to protect pages, not to block housekeeping commits.
+    known = set(catalogue_slugs())
+    return sorted(s for s in slugs if s not in retired and s in known)
 
 
 def published_categories(rev):
