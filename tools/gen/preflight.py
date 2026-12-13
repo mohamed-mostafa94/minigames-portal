@@ -25,6 +25,7 @@ import re
 import subprocess
 import sys
 from metadata_only import proof as metadata_proof
+from category_display import category_label
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("ar", "en", "fr")
@@ -153,7 +154,19 @@ def changed_slugs(base="origin/main", head="HEAD"):
     return sorted(slugs)
 
 
-def metadata_change(slug, base, head):
+def published_categories(rev):
+    cats = {r['slug']: r.get('cat') for r in catalogue_at(rev)}
+    result = subprocess.run(["git", "-C", str(ROOT), "show", f"{rev}:_redirects"],
+                            capture_output=True, text=True)
+    if result.returncode == 0:
+        for line in result.stdout.splitlines():
+            m = re.fullmatch(r'/game/([a-z0-9-]+)\* /game/([a-z0-9-]+)/ 301', line)
+            if m and m[1] in cats:
+                cats.setdefault(m[2],cats[m[1]])
+    return cats
+
+
+def metadata_change(slug, base, head, category):
     total = 0
     hashes = []
     for lang in LANGS:
@@ -167,7 +180,7 @@ def metadata_change(slug, base, head):
             sides.append(result.stdout)
         if sides[0] == sides[1]:
             continue
-        outcome = metadata_proof(*sides, slug=slug)
+        outcome = metadata_proof(*sides, slug=slug, category=category_label(lang, category))
         if not outcome:
             return None
         n, digest = outcome
@@ -308,7 +321,7 @@ def main():
     # step 1: is this game already on the site?
     base_rev = args.range[0] if args.range else ("origin/main" if args.changed or args.new else None)
     dup_fail = []
-    published = {r.get("slug") for r in catalogue_at(base_rev)} if base_rev else set()
+    published = published_categories(base_rev) if base_rev else {}
     dup_warn = []
     for slug in slugs:
         if base_rev and slug in published:
@@ -347,7 +360,7 @@ def main():
         failures.append("counts")
     metadata_passes = 0
     for slug in slugs:
-        meta = metadata_change(slug, base_rev, args.range[1] if args.range else "HEAD") if (args.changed or args.range) and slug in published else None
+        meta = metadata_change(slug, base_rev, args.range[1] if args.range else "HEAD", published[slug]) if (args.changed or args.range) and published.get(slug) else None
         if meta:
             n, hashes = meta
             print(f"META-ONLY PASS: content hash unchanged, {n} metadata fields updated ({slug}, {' '.join(hashes)})")

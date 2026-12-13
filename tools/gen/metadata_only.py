@@ -17,10 +17,13 @@ def nodes(data):
 
 
 ARROW_CHIP = re.compile(r'(<span class="chip">|<div class="b2-k">)([^<>]+)(</(?:span|div)>)')
-ARROW_FACT = re.compile(r'(<th scope="row"[^>]*>(?:Category|Genre|Catégorie|الفئة|التصنيف)</th><td[^>]*>)([^<>]+)(</td>)')
+CATEGORY_FACT = re.compile(r'(<th scope="row"[^>]*>(?:Category|Genre|Catégorie|الفئة|التصنيف)</th><td[^>]*>)([^<>]+)(</td>)')
 
 
-def proof(old, new, slug=None):
+ARROW_FACT = CATEGORY_FACT
+
+
+def proof(old, new, slug=None, category=None):
     """Return (field count, article hash), or None to require normal preflight."""
     a, b = ARTICLE.search(old), ARTICLE.search(new)
     if bool(a) != bool(b) or (a and a[0] != b[0]):
@@ -67,9 +70,15 @@ def proof(old, new, slug=None):
                             add((ld_index,j,'crumb',i),crumb.pop('name'))
             return m[1] + json.dumps(data, sort_keys=True, ensure_ascii=False) + m[3]
 
-        if slug == 'arrowmiz':
-            for pat in (ARROW_CHIP, ARROW_FACT):
-                page = pat.sub(lambda m: (add(('arrowmiz-category-label', m[1]),m[2]), m[1]+m[3])[1], page)
+        if category:
+            for pat in ((ARROW_CHIP, CATEGORY_FACT) if slug == 'arrowmiz' else (CATEGORY_FACT,)):
+                index = 0
+                def category_field(m):
+                    nonlocal index
+                    index += 1
+                    add(('visible-category-label', pat.pattern, index), unescape(m[2]))
+                    return m[1]+m[3]
+                page = pat.sub(category_field, page)
         return LD.sub(ld, NAV.sub(nav, SHARE_META.sub(meta, page)))
 
     previous, current = {}, {}
@@ -77,6 +86,9 @@ def proof(old, new, slug=None):
         if mask(old, previous) != mask(new, current):
             return None
     except (ValueError, TypeError, AttributeError):
+        return None
+    if any(isinstance(k,tuple) and k[0] == 'visible-category-label'
+           and previous.get(k) != current.get(k) and current.get(k) != category for k in fields):
         return None
     count = sum(previous.get(k) != current.get(k) for k in fields)
     return count, hashlib.sha256((a[0] if a else "").encode()).hexdigest()

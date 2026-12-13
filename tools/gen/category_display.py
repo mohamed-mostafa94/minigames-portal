@@ -18,3 +18,15 @@ def category_label(lang, slug):
     if not chip:
         raise ValueError(f'missing active category label: {href}')
     return unescape(chip[1]).strip()
+
+
+def catalogue_categories(root=ROOT):
+    """Map existing page slugs, including canonical destinations of catalogue redirects."""
+    import json
+    catalogue = json.loads((root / 'tools/gen/catalogue.json').read_text(encoding='utf-8'))
+    cats = {g['slug']:g['cat'] for g in catalogue['games']}
+    for line in (root / '_redirects').read_text().splitlines():
+        m = re.fullmatch(r'/game/([a-z0-9-]+)\* /game/([a-z0-9-]+)/ 301',line)
+        if m and m[1] in cats:
+            cats.setdefault(m[2],cats[m[1]])
+    return cats
