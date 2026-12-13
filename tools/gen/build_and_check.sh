@@ -15,6 +15,7 @@ python3 tools/gen/build_subtags.py
 python3 tools/gen/build_computer.py
 python3 tools/gen/fix_playmode.py
 python3 tools/gen/add_play_hint.py
+python3 tools/gen/add_pre_roll_notice.py
 python3 tools/gen/fix_home_grid.py
 python3 tools/gen/fix_noindex.py
 python3 tools/gen/make_sitemaps.py

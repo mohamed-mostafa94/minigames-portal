@@ -1,0 +1,24 @@
+{
+  "_note": "Does this game play a pre-roll ad before it starts? Measured by loading the page, pressing Play, and looking for an imasdk.googleapis.com frame, which only a video ad inserts. ad=true means the notice goes under the Play button; ad=false means it does not; a slug absent from this file is unknown and gets no notice. Never guessed.",
+  "checked": "2026-12-13",
+  "ad": [
+    "brutal-zombies",
+    "cerkio",
+    "bushman-bamboo",
+    "boxing-hero-punch-champions",
+    "connect-4-multiplayer",
+    "wiggly-whirl",
+    "snake-io-war"
+  ],
+  "no_ad": [
+    "jewel-legend",
+    "nuts-and-bolts-screw-puzzle",
+    "fire-and-water-stickman",
+    "run-gun-robots",
+    "world-cup-flag-match",
+    "color-pumpkin-match",
+    "ran-and-jump-jambo-runner",
+    "tiny-ball-2",
+    "highway-rush-overtake-racing"
+  ]
+}
