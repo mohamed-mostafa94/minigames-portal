@@ -133,8 +133,23 @@ def check_lang(lang, slug):
 STAMP_RE = re.compile(r'<meta name="(?:build|deploy-commit)" content="[^"]*">')
 
 
+def refresh_base(base):
+    """origin/main is only a local copy of the remote branch, and this repository pushes to a
+    URL instead of through the remote, so it can sit many commits behind. Diffing against a
+    stale copy reports every game touched since the last fetch as changed: a commit that only
+    edited listing pages was rejected as 421 broken games. Fetch first, then diff."""
+    if base != "origin/main":
+        return
+    try:
+        subprocess.run(["git", "-C", str(ROOT), "fetch", "--quiet", "origin", "main"],
+                       capture_output=True, text=True, timeout=60)
+    except Exception:
+        pass
+
+
 def changed_slugs(base="origin/main", head="HEAD", retired=()):
     """Games whose page HTML changed in real content, ignoring the build stamp."""
+    refresh_base(base)
     try:
         out = subprocess.run(
             ["git", "-C", str(ROOT), "diff", "-U0", base, head],
