@@ -613,12 +613,26 @@ window.addEventListener('orientationchange',orient);
 var EXP=[['position','fixed'],['inset','0'],['width','auto'],['max-width','none'],['height','100vh'],['height','100dvh'],['margin','0'],['padding','0'],['border','0'],['border-radius','0'],['box-shadow','none'],['transform','none'],['justify-self','auto'],['display','flex'],['flex-direction','column'],['overflow','hidden'],['z-index','70']];
 function put(el,list,on){ if(!el)return; for(var i=0;i<list.length;i++){ if(on){el.style.setProperty(list[i][0],list[i][1],'important');} else {el.style.removeProperty(list[i][0]);} } }
 var isExp=false;
+/* the frame carries an inline width/height with priority in the player states, so the box that
+   keeps the game's own ratio is written here too: the biggest fit inside the screen, centred */
+var FRM=[['margin','auto'],['aspect-ratio','auto'],['max-height','none'],['max-width','none'],['flex','0 0 auto']];
+function fitFrame(){
+var on=document.body.classList.contains('expanded')||document.body.classList.contains('playing');
+if(!on){ if(isExp){put(fr,[['width',''],['height','']].map(function(x){return [x[0],x[1]]}),false); for(var i=0;i<FRM.length;i++){fr.style.removeProperty(FRM[i][0]);} } return; }
+var W=window.innerWidth,H=window.innerHeight;
+var fw=Math.min(W,H*r),fh=fw/r;
+fr.style.setProperty('width',Math.round(fw)+'px','important');
+fr.style.setProperty('height',Math.round(fh)+'px','important');
+for(var j=0;j<FRM.length;j++){fr.style.setProperty(FRM[j][0],FRM[j][1],'important');}
+}
 function expandedBox(on){
 if(on===isExp)return; isExp=on;
 put(st,EXP,on);
 put(document.documentElement,[['overflow','hidden']],on); put(document.body,[['overflow','hidden']],on);
+fitFrame();
 }
-function watch(){ expandedBox(document.body.classList.contains('expanded')); }
+window.addEventListener('resize',function(){ if(isExp) fitFrame(); });
+function watch(){ expandedBox(document.body.classList.contains('expanded')||document.body.classList.contains('playing')); }
 new MutationObserver(watch).observe(document.body,{attributes:true,attributeFilter:['class']});
 watch();
 })();
