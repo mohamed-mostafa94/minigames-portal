@@ -145,7 +145,7 @@ def _stamp_size(html, w, h):
     def one(m):
         tag = re.sub(r'\s+data-g[wht]="[^"]*"', '', m.group(1))
         return f'{tag} data-gw="{w}" data-gh="{h}">'
-    return re.sub(r'(<iframe id="gameFrame"[^>]*?)>', one, html, count=1)
+    return re.sub(r'(<iframe(?=[^>]*\bid="gameFrame")[^>]*?)>', one, html, count=1)
 
 
 def apply(slugs, check=False):
