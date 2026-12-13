@@ -1,0 +1,309 @@
+{
+ "slug": "draw-the-bridge",
+ "name": "Draw the Bridge",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://html5.gamemonetize.co/6y3h74r6x7qfxs18sof8ja02pokbxar2/",
+ "og_image": "https://boxgames.online/assets/shots/draw-the-bridge-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/draw-the-bridge-240.webp",
+  "120": "/assets/icons/v2/draw-the-bridge-120.webp"
+ },
+ "lede": {
+  "en": "Draw the Bridge is a physics puzzle with one control: drag a line across the gap and the line becomes a bridge the car drives over. Free in the browser, no download.",
+  "ar": "Draw the Bridge لعبة ألغاز فيزياء بتحكم واحد: اسحب خطًا فوق الفجوة فيصبح الخط جسرًا تسير عليه السيارة. مجانًا في المتصفح بلا تحميل.",
+  "fr": "Draw the Bridge est un puzzle de physique à une seule commande : tracez un trait au-dessus du vide et ce trait devient un pont que la voiture traverse. Gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Mouse or finger",
+   "Drag across the gap to draw the line; the car drives over it by itself"
+  ],
+  "ar": [
+   "ماوس أو إصبع",
+   "اسحب فوق الفجوة لترسم الخط، والسيارة تسير عليه وحدها"
+  ],
+  "fr": [
+   "Souris ou doigt",
+   "Tracez le trait au-dessus du vide ; la voiture le traverse toute seule"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Draw the Bridge: draw one line, drive the car over it | Box Games",
+   "description": "A physics puzzle with one control: drag a line across the gap, and the car drives over the line you drew. Plays free in the browser on phone or computer."
+  },
+  "ar": {
+   "title": "Draw the Bridge: ارسم الجسر واعبر بالسيارة | Box Games",
+   "description": "لغز فيزياء بتحكم واحد: اسحب خطًا فوق الفجوة فيصبح جسرًا تسير عليه السيارة. تُلاعب مجانًا في المتصفح على الهاتف والحاسوب."
+  },
+  "fr": {
+   "title": "Draw the Bridge : dessinez le pont, traversez en voiture | Box Games",
+   "description": "Un puzzle de physique à une seule commande : tracez un trait au-dessus du vide et la voiture le traverse. Gratuit dans le navigateur."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Draw the Bridge actually is",
+    "p": [
+     "Draw the Bridge is a physics puzzle built on a single idea: you never steer the car. You draw a line on the screen, the line becomes a solid surface, and the car drives across it to the red flag at the end of the level.",
+     "It runs in the browser with no download and no account, fills the window, and works with a finger or a mouse, so the same game plays on a phone and on a computer."
+    ]
+   },
+   {
+    "h2": "The title screen and the first level",
+    "p": [
+     "The title screen carries the game's logo, a large green play button and a Levels button underneath it. A gear for settings sits in the top left corner and a garage icon in the top right.",
+     "Press play and level one appears: a red car parked on the edge of a brick wall, a gap in front of it, and a second ledge across the gap with a red flag and a striped barrier. A small chip at the top names the level, and the coin counter sits in the top right."
+    ]
+   },
+   {
+    "h2": "Drawing is the whole control",
+    "p": [
+     "You press on the level and drag to the other side, and a black line follows your finger across the gap. The line is not decoration: it is a solid surface, and the car climbs onto it and drives.",
+     "The moment you lift your finger the car starts moving towards the flag on its own, so there is no time to change your mind. On level one a straight line from the left ledge to the right one carried the car across, and the level complete screen appeared."
+    ]
+   },
+   {
+    "h2": "The physics are literal, not forgiving",
+    "p": [
+     "In a second attempt the line went slightly higher than the road, and the car climbed onto it and drove along it upside down to the far edge. The game does not correct a sloppy line; it treats the line as a real surface in whatever direction you drew it.",
+     "That makes the angle of the line the actual decision. A flat line at road level gives a calm crossing, a sloped line gives a ramp or a jump, and a line that ends in the air drops the car. A fall or a bad landing means starting the level again."
+    ]
+   },
+   {
+    "h2": "Each level adds an obstacle",
+    "p": [
+     "Clearing level one moved the game straight to level two, and the difference was plain: the same gap, but a short brick pillar standing in the middle of it, right where a straight line wants to go.",
+     "The puzzle grows by changing the shape of the gap rather than by adding controls, which is why the game stays readable: one line, one car, one flag."
+    ]
+   },
+   {
+    "h2": "Coins, rewards and the buttons around the level",
+    "p": [
+     "Finishing level one paid eleven coins and showed a Claim button next to a 55 coin pack, then moved on to level two and updated the counter at the top of the screen.",
+     "During a level you get a retry button and the settings gear at the top, a magnifier and a green Skip button at the bottom. The gear opens a small panel with two sound switches and a Menu button that returns to the title screen."
+    ]
+   },
+   {
+    "h2": "Tips from an actual run",
+    "p": [
+     "Draw from edge to edge. A line that starts or ends a little short of the ledge leaves a small hole that a wheel drops into.",
+     "Keep the line flat at road level when the two ledges are level with each other, and only raise an end when you want a jump. If a drawing fails, use the retry button rather than reloading the page, because a reload puts an advert in front of the game again."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits players who like short drawing and physics puzzles and who play in spare minutes: once you know the answer, a level takes well under a minute.",
+     "It does not suit anyone looking for driving or racing. The car drives itself, and the only decision in the game is the shape of the line."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي Draw the Bridge فعلًا",
+    "p": [
+     "Draw the Bridge لعبة ألغاز فيزياء مبنية على فكرة واحدة: أنت لا تقود السيارة أبدًا. أنت ترسم خطًا على الشاشة، والخط يصبح سطحًا صلبًا، والسيارة تسير عليه حتى العلم الأحمر في آخر المرحلة.",
+     "تعمل اللعبة داخل المتصفح بلا تحميل ولا حساب، وتملأ الشاشة، وتقبل الإصبع ومؤشر الفأرة، فتُلعب نفس اللعبة على الهاتف وعلى الحاسوب."
+    ]
+   },
+   {
+    "h2": "شاشة البداية وأول مستوى",
+    "p": [
+     "شاشة البداية تحمل شعار اللعبة، وزر تشغيل أخضر كبير، وتحته زر Levels لاختيار المستويات. في أعلى اليسار زر إعدادات على شكل ترس، وفي أعلى اليمين أيقونة المرآب.",
+     "بعد الضغط على التشغيل تظهر المرحلة الأولى: سيارة حمراء واقفة على حافة جدار من الطوب، وأمامها فجوة، ثم حافة ثانية على الجهة الأخرى عليها علم أحمر وحاجز مخطط. في أعلى الشاشة شريط صغير يحمل رقم المستوى، وفي أعلى اليمين عدّاد العملات."
+    ]
+   },
+   {
+    "h2": "الرسم هو التحكم كله",
+    "p": [
+     "تضغط على أرض المرحلة وتسحب إلى الجهة الأخرى، فيتبع إصبعك خط أسود يعبر الفجوة. الخط ليس زينة: هو سطح صلب، والسيارة تصعد عليه وتسير.",
+     "بمجرد أن ترفع إصبعك تبدأ السيارة التحرك نحو العلم وحدها، فلا وقت لتغيير رأيك بعد الرسم. في المرحلة الأولى رسمت خطًا مستقيمًا من الحافة اليسرى إلى الحافة اليمنى، فعبرت السيارة وظهرت شاشة إكمال المرحلة.",
+     "ولا تحتاج إلى تدريب طويل: خط واحد في كل محاولة، وإن أخفق الخط تختفي المحاولة وتبدأ من جديد. لهذا تتعلم اللعبة بالتكرار السريع لا بالشرح، وكل محاولة تكلفك ثواني قليلة."
+    ]
+   },
+   {
+    "h2": "الفيزياء صريحة لا متسامحة",
+    "p": [
+     "في محاولة ثانية رسمت الخط أعلى من مستوى الطريق بقليل، فصعدت السيارة على الخط وسارت عليه مقلوبة رأسًا على عقب حتى الحافة. اللعبة لا تصلح لك خطأ الرسم، بل تتعامل مع الخط كسطح حقيقي في الاتجاه الذي رسمته به.",
+     "لهذا فإن زاوية الخط هي القرار الحقيقي في اللعبة. الخط الأفقي على مستوى الطريق يعطي عبورًا هادئًا، والخط المائل يعطي منحدرًا أو قفزة، والخط الذي ينتهي في الهواء يُسقط السيارة. والسقوط أو الهبوط الخاطئ يعني إعادة المرحلة.",
+     "وقد لاحظت أيضًا أن السيارة تتباطأ على الصعود وتتسارع في النزول، وهذا يجعل مكان بداية الخط ونهايته مهمًا بقدر شكل الخط نفسه: خط ينتهي على ارتفاع أعلى من الحافة يجعل السيارة تهبط هبوطًا قويًا على الطرف الآخر."
+    ]
+   },
+   {
+    "h2": "كل مستوى يضيف عائقًا",
+    "p": [
+     "إكمال المرحلة الأولى نقلني مباشرة إلى المرحلة الثانية، وكان الفرق واضحًا: نفس الفجوة، لكن في منتصفها عمود قصير من الطوب يقف في المكان الذي يمر به الخط المستقيم.",
+     "اللغز يكبر بتغيير شكل الفجوة لا بإضافة أزرار، ولهذا تبقى اللعبة مفهومة: خط واحد، وسيارة واحدة، وعلم واحد."
+    ]
+   },
+   {
+    "h2": "العملات والمكافآت وأزرار المرحلة",
+    "p": [
+     "إكمال المرحلة الأولى أعطى إحدى عشرة عملة، وظهر زر Claim بجانب حزمة من 55 عملة، ثم انتقلت اللعبة إلى المرحلة الثانية وتحدّث عدّاد العملات في أعلى الشاشة.",
+     "في أثناء المرحلة تجد زر إعادة المحاولة وزر الإعدادات في الأعلى، وزر مكبّر الصورة وزر Skip الأخضر في الأسفل. وزر الإعدادات يفتح لوحة صغيرة فيها مفتاحان للصوت وزر Menu يعيدك إلى شاشة البداية.",
+     "ولا شيء في المرحلة يطلب منك أن تدفع: زر حزمة الخمس والخمسين عملة اختياري تمامًا، ويمكن إكمال المرحلة والوصول إلى العلم بدونه."
+    ]
+   },
+   {
+    "h2": "نصائح من جولة حقيقية",
+    "p": [
+     "ارسم من الحافة إلى الحافة. الخط الذي يبدأ أو ينتهي قبل الحافة بقليل يترك ثقبًا صغيرًا تسقط فيه العجلة.",
+     "أبقِ الخط أفقيًا على مستوى الطريق عندما تكون الحافتان في مستوى واحد، ولا ترفع طرف الخط إلا إذا أردت قفزة. وإذا فسد الرسم فاستخدم زر إعادة المحاولة بدل إعادة تحميل الصفحة، لأن إعادة التحميل تعيد الإعلان قبل اللعبة.",
+     "وإن رسمت الخط في الهواء فوق السيارة فتوقّع أن تسير مقلوبة. هذا ليس عيبًا في اللعبة، بل نتيجة مباشرة للرسم، وقد حدث معي فعلًا في المرحلة الأولى.",
+     "ارسم ببطء نسبيًا. السحب السريع جدًا قد يقطع الخط في منتصفه أو يجعله قصيرًا، والسحب الهادئ يعطيك خطًا متصلًا من الحافة إلى الحافة، وهو ما نجح معي في المرحلة الأولى."
+    ]
+   },
+   {
+    "h2": "لمن تناسب هذه اللعبة",
+    "p": [
+     "تناسب من يحب ألغاز الرسم والفيزياء القصيرة ومن يلعب في دقائق فراغ: المرحلة لا تأخذ دقيقة كاملة بعد أن تعرف الحل.",
+     "ولا تناسب من يبحث عن قيادة أو سباق، لأن السيارة تسير وحدها، والقرار الوحيد في اللعبة هو شكل الخط."
+    ]
+   },
+   {
+    "h2": "تفاصيل قبل أن تبدأ",
+    "p": [
+     "اللعبة مجانية في المتصفح، بلا تحميل ولا حساب، تعمل على الحاسوب والهاتف، وواجهتها بالإنجليزية لكنها لا تحتاج لغة: أزرارها قليلة وواضحة.",
+     "واجهة اللعبة تملأ الشاشة، وعلى الهاتف يفضّل تشغيلها بالوضع الأفقي لتبقى الحواف والعلم داخل الشاشة."
+    ]
+   },
+   {
+    "h2": "الفرق بينها وبين ألعاب بناء الجسور المعروفة",
+    "p": [
+     "ألعاب بناء الجسور التي تعرفها تطلب منك ميزانية: عدد محدود من العوارض والأعمدة، وعليك أن توزعها بحساب حتى يتحمل الجسر وزن الشاحنة. هنا لا ميزانية ولا قطع: عندك خط واحد ترسمه بيدك كما تشاء، والتحدي في دقة يدك وفي فهمك لشكل الفجوة.",
+     "هذا يجعل اللعبة أقرب إلى الرسم الحر منها إلى الهندسة: لا تحسب الأحمال، بل تجرّب خطًا وترى نتيجة التجربة أمامك في ثانية، وتعدّل في المحاولة التالية. والفارق الثاني أن السيارة هنا صغيرة وخفيفة، فالخطأ الذي يكلفك في لعبة بناء جسور كاملة يكلفك هنا محاولة واحدة قصيرة."
+    ]
+   },
+   {
+    "h2": "أزرار صغيرة تصنع فرقًا",
+    "p": [
+     "زر المكبّر في أسفل الشاشة يفتح عرضًا مكبّرًا للصورة، وهو مفيد على الهاتف حيث تكون الفجوة والعلم صغيرين بالنسبة لعرض الشاشة، لأنك ترى الحافة بدقة أكبر قبل أن ترسم.",
+     "وزر التخطي Skip الأخضر في الأسفل ينقلك إلى المستوى التالي دون حله. هو موجود لمن علق في مستوى، لكنه ليس الطريق الذي أنصح به: اللعبة كلها رسم وخط، وتخطي مستوى يعني تفويت الجزء الذي تتعلم فيه كيف تتعامل مع العوائق الجديدة."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est vraiment Draw the Bridge",
+    "p": [
+     "Draw the Bridge est un puzzle de physique bâti sur une seule idée : vous ne conduisez jamais la voiture. Vous tracez un trait sur l'écran, ce trait devient une surface solide, et la voiture le traverse jusqu'au drapeau rouge.",
+     "Le jeu tourne dans le navigateur sans téléchargement ni compte, occupe toute la fenêtre et accepte le doigt comme la souris : la même partie se joue sur téléphone et sur ordinateur."
+    ]
+   },
+   {
+    "h2": "L'écran titre et le premier niveau",
+    "p": [
+     "L'écran titre affiche le logo du jeu, un grand bouton vert de lecture et, dessous, un bouton Levels. Un engrenage de réglages occupe le coin haut gauche et une icône de garage le coin haut droit.",
+     "Appuyez sur lecture et le niveau un apparaît : une voiture rouge sur le bord d'un mur de briques, un vide devant elle, puis une seconde corniche avec un drapeau rouge et une barrière rayée. Un petit bandeau en haut donne le numéro du niveau et le compteur de pièces reste en haut à droite."
+    ]
+   },
+   {
+    "h2": "Le tracé est toute la commande",
+    "p": [
+     "Vous appuyez sur le niveau et vous faites glisser vers l'autre bord : un trait noir suit votre doigt au-dessus du vide. Ce trait n'est pas décoratif, c'est une surface solide, et la voiture monte dessus et roule.",
+     "Dès que vous relâchez, la voiture part seule vers le drapeau : il n'y a plus de temps pour changer d'avis. Au niveau un, un trait droit d'une corniche à l'autre a fait passer la voiture et l'écran de fin de niveau est apparu."
+    ]
+   },
+   {
+    "h2": "Une physique littérale, pas indulgente",
+    "p": [
+     "Dans un second essai, le trait est parti un peu plus haut que la route : la voiture est montée dessus et a roulé la tête en bas jusqu'au bord. Le jeu ne corrige pas un tracé approximatif, il le traite comme une vraie surface, dans le sens où vous l'avez dessiné.",
+     "L'angle du trait est donc la vraie décision. Un trait à plat au niveau de la route donne un passage calme, un trait incliné donne une rampe ou un saut, et un trait qui finit en l'air fait tomber la voiture. Une chute oblige à recommencer le niveau."
+    ]
+   },
+   {
+    "h2": "Chaque niveau ajoute un obstacle",
+    "p": [
+     "Le niveau un terminé, le jeu passe au niveau deux, et la différence est nette : le même vide, mais un petit pilier de briques au milieu, exactement là où un trait droit voudrait passer.",
+     "Le puzzle grandit en changeant la forme du vide plutôt qu'en ajoutant des commandes, et c'est pourquoi le jeu reste lisible : un trait, une voiture, un drapeau."
+    ]
+   },
+   {
+    "h2": "Pièces, récompenses et boutons du niveau",
+    "p": [
+     "Finir le premier niveau rapporte onze pièces et affiche un bouton Claim à côté d'un paquet de 55 pièces, puis le jeu enchaîne sur le niveau deux et met le compteur à jour.",
+     "Pendant un niveau, vous avez un bouton de reprise et l'engrenage en haut, une loupe et un bouton vert Skip en bas. L'engrenage ouvre un petit panneau avec deux interrupteurs de son et un bouton Menu qui ramène à l'écran titre."
+    ]
+   },
+   {
+    "h2": "Conseils d'une vraie partie",
+    "p": [
+     "Tracez d'un bord à l'autre : un trait qui s'arrête un peu avant la corniche laisse un trou où une roue tombe.",
+     "Gardez le trait à plat au niveau de la route quand les deux corniches sont à la même hauteur, et ne relevez une extrémité que pour sauter. Si un tracé rate, utilisez le bouton de reprise plutôt que de recharger la page, car un rechargement remet une publicité devant le jeu."
+    ]
+   },
+   {
+    "h2": "À qui le jeu convient",
+    "p": [
+     "Aux joueurs qui aiment les puzzles de tracé et de physique et qui jouent par petites pauses : une fois la solution connue, un niveau prend moins d'une minute.",
+     "Pas à ceux qui cherchent à conduire ou à courir : la voiture roule seule et la seule décision du jeu est la forme du trait."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Draw the Bridge free to play?",
+    "Yes. It plays free in the browser on Box Games, with no download, no install and no account."
+   ],
+   [
+    "How do I control the car?",
+    "You do not. You drag one line across the gap, and the car drives over the line you drew by itself."
+   ],
+   [
+    "What happens if my line is wrong?",
+    "The car falls or lands badly and the level restarts. A line drawn above the road makes the car drive along it upside down."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It accepts a finger and a mouse and fills the screen; landscape suits it better on a phone."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Draw the Bridge مجانية؟",
+    "نعم، تُلاعب مجانًا في المتصفح على Box Games، بلا تحميل ولا تثبيت ولا حساب."
+   ],
+   [
+    "كيف أتحكم في السيارة؟",
+    "أنت لا تتحكم فيها. تسحب خطًا واحدًا فوق الفجوة، والسيارة تسير على الخط الذي رسمته وحدها."
+   ],
+   [
+    "ماذا يحدث لو كان الخط خطأ؟",
+    "تسقط السيارة أو تهبط هبوطًا خاطئًا فتعيد المرحلة. والخط المرسوم أعلى من الطريق يجعل السيارة تسير عليه مقلوبة."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، تقبل الإصبع والفأرة وتملأ الشاشة، والوضع الأفقي أنسب لها على الهاتف."
+   ]
+  ],
+  "fr": [
+   [
+    "Draw the Bridge est-il gratuit ?",
+    "Oui. Le jeu se joue gratuitement dans le navigateur sur Box Games, sans téléchargement, sans installation et sans compte."
+   ],
+   [
+    "Comment conduit-on la voiture ?",
+    "On ne la conduit pas. On trace un trait au-dessus du vide et la voiture le traverse toute seule."
+   ],
+   [
+    "Que se passe-t-il si le trait est mauvais ?",
+    "La voiture tombe ou atterrit mal et le niveau recommence. Un trait tracé plus haut que la route fait rouler la voiture la tête en bas."
+   ],
+   [
+    "Le jeu fonctionne-t-il sur téléphone ?",
+    "Oui. Il accepte le doigt comme la souris et occupe tout l'écran ; le mode paysage lui convient mieux."
+   ]
+  ]
+ },
+ "notes": "Facts from real play on the GameMonetize embed on 13 Dec 2026 (level 1 cleared with a drawn line, 11 coin reward, level 2 seen with a centre pillar, settings panel with two sound switches and a Menu button) plus the provider's own description and control list. The number of levels, the garage contents and the effect of Skip were not tested and are not claimed."
+}

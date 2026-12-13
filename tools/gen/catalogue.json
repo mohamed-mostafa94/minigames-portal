@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 187,
+  "puzzle": 188,
   "shooting": 20,
   "two-player": 11,
   "sports": 25,
@@ -9,7 +9,7 @@
   "action": 25,
   "racing": 16,
   "strategy": 11,
-  "all": 473
+  "all": 477
  },
  "games": [
   {
@@ -8810,6 +8810,24 @@
     "en": "Mudslide Mayhem",
     "ar": "Mudslide Mayhem",
     "fr": "Mudslide Mayhem"
+   }
+  },
+  {
+   "slug": "draw-the-bridge",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Draw the Bridge",
+    "ar": "Draw the Bridge",
+    "fr": "Draw the Bridge"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Draw the Bridge",
+    "ar": "Draw the Bridge",
+    "fr": "Draw the Bridge"
    }
   }
  ]
