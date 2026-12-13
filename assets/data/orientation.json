@@ -12,7 +12,7 @@
 "archer-2023": "portrait",
 "arkanoid-vs-jack": "portrait",
 "arrow-legacy": "portrait",
-"arrowmiz": "portrait",
+"arrowmiz": "landscape",
 "ball-sort-puzzle-game": "portrait",
 "balls-collect-bounce-and-build": "portrait",
 "battle-space": "portrait",
@@ -251,7 +251,7 @@
 "world-cup-flag-match": "portrait",
 "yarn-untangled": "portrait",
 "zigzag-car": "portrait",
-"kobadoo-flags": "portrait"
+"kobadoo-flags": "landscape"
 },
 "note": "2026-12-13: the provider Screen row and the embed w/h are not reliable. Verified by eye on the running game: kobadoo-flags and balloon-slicer both render portrait while labelled landscape. Entries are added only after a visual check of the running game; portrait entries never trigger the prompt."
 }

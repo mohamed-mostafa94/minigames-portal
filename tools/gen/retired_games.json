@@ -1,7 +1,32 @@
 {
- "card-pyramid-solitaire-classic": {"date": null, "recorded": "2026-12-12", "reason": "Previously removed after gameplay could not be verified."},
- "domino-legend": {"date": null, "recorded": "2026-12-12", "reason": "Previously removed; duplicate of Domino Battle."},
- "four-colors": {"date": null, "recorded": "2026-12-12", "reason": "Previously removed after gameplay could not be verified."},
- "spider-solitaire": {"date": null, "recorded": "2026-12-12", "reason": "Previously removed after gameplay could not be verified."},
- "santa-runner-online": {"date": "2026-12-13", "reason": "Retired by owner; out of scope under the site's holiday-content policy.", "redirect": "/category/arcade/"}
+ "card-pyramid-solitaire-classic": {
+  "date": null,
+  "recorded": "2026-12-12",
+  "reason": "Previously removed after gameplay could not be verified."
+ },
+ "domino-legend": {
+  "date": null,
+  "recorded": "2026-12-12",
+  "reason": "Previously removed; duplicate of Domino Battle."
+ },
+ "four-colors": {
+  "date": null,
+  "recorded": "2026-12-12",
+  "reason": "Previously removed after gameplay could not be verified."
+ },
+ "spider-solitaire": {
+  "date": null,
+  "recorded": "2026-12-12",
+  "reason": "Previously removed after gameplay could not be verified."
+ },
+ "santa-runner-online": {
+  "date": "2026-12-13",
+  "reason": "Retired by owner; out of scope under the site's holiday-content policy.",
+  "redirect": "/category/arcade/"
+ },
+ "snaklaus": {
+  "date": "2026-12-13",
+  "reason": "Owner decision: removed from the site together with the other holiday-themed games.",
+  "redirect": "/category/arcade/"
+ }
 }

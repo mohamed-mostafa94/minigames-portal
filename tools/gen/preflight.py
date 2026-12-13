@@ -27,6 +27,7 @@ import sys
 from metadata_only import proof as metadata_proof
 from category_display import category_label
 from retire_games import check as check_retired, records as retirement_records, unlink_game
+from catalogue_gate import counts_errors, content_errors, additions as catalogue_additions
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("ar", "en", "fr")
@@ -355,6 +356,29 @@ def main():
     if removal_errors:
         print('RETIRED GAMES GATE: REJECTED')
         for error in removal_errors: print('  '+error)
+        return 1
+
+    # Sitemaps must never advertise a page that asks not to be indexed.
+    import prune_sitemap
+    listed = prune_sitemap.offenders()
+    if listed:
+        print('SITEMAP NOINDEX GATE: REJECTED')
+        for name, url in listed[:10]: print(f'  {name}: {url}')
+        print('  fix: python3 tools/gen/prune_sitemap.py')
+        return 1
+
+    # catalogue.json counts must equal the list, and a new entry needs three languages.
+    entry_errors = counts_errors()
+    try:
+        new_entries = catalogue_additions(base, args.range[1] if args.range else 'HEAD')
+    except (ValueError, OSError) as exc:
+        new_entries = []
+        entry_errors.append(f'catalogue addition check unavailable: {exc}')
+    if new_entries:
+        entry_errors += content_errors(new_entries)
+    if entry_errors:
+        print('CATALOGUE GATE: REJECTED')
+        for error in entry_errors[:20]: print('  ' + error)
         return 1
 
     if args.range:

@@ -1,3 +1,6 @@
 /game/santa-runner-online* /category/arcade/ 301
 /ar/game/santa-runner-online* /ar/category/arcade/ 301
 /fr/game/santa-runner-online* /fr/category/arcade/ 301
+/game/snaklaus* /category/arcade/ 301
+/ar/game/snaklaus* /ar/category/arcade/ 301
+/fr/game/snaklaus* /fr/category/arcade/ 301

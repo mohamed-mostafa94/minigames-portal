@@ -2176,19 +2176,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "snaklaus": {
-  "slug": "snaklaus",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/snaklaus/embed?sid=99N79",
-  "title": "Snaklaus",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/snaklaus/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:28.748Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "the-visitor": {
   "slug": "the-visitor",
   "cat": "puzzle",

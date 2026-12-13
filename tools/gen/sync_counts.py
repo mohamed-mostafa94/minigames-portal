@@ -81,6 +81,15 @@ def sync(check_only=False):
         new = LEAD.sub(lead_sub, new)
         if new != html and not check_only:
             path.write_text(new, encoding="utf-8")
+    # The counts block in catalogue.json is the tally every other check reads: keep it
+    # equal to the list itself, so a stale copy can never disagree with the pages.
+    data = json.loads((ROOT / "tools/gen/catalogue.json").read_text(encoding="utf-8"))
+    if data.get("counts") != per:
+        changes.append("catalogue.json counts: %s -> %s" % (data.get("counts"), per))
+        if not check_only:
+            data["counts"] = per
+            (ROOT / "tools/gen/catalogue.json").write_text(
+                json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return per, changes
 
 

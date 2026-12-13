@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 193,
+  "action": 25,
+  "puzzle": 192,
   "shooting": 21,
   "two-player": 11,
   "sports": 26,
-  "arcade": 186,
-  "action": 25,
+  "arcade": 182,
   "racing": 20,
   "strategy": 12,
-  "all": 492
+  "all": 487
  },
  "games": [
   {
@@ -4260,25 +4260,6 @@
    "pack": "b1b2"
   },
   {
-   "slug": "clockhead",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Clock Head",
-    "ar": "Clock Head",
-    "fr": "Clock Head"
-   },
-   "title": {
-    "en": "Clock Head",
-    "ar": "Clock Head",
-    "fr": "Clock Head"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "b1b2"
-  },
-  {
    "slug": "throw-fast",
    "cat": "arcade",
    "label": null,
@@ -5571,25 +5552,6 @@
    "pack": "14"
   },
   {
-   "slug": "jumperbot",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Jumper Bot",
-    "ar": "Jumper Bot",
-    "fr": "Jumper Bot"
-   },
-   "title": {
-    "en": "Jumper Bot",
-    "ar": "Jumper Bot",
-    "fr": "Jumper Bot"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
-  },
-  {
    "slug": "within-the-borders",
    "cat": "arcade",
    "label": null,
@@ -5795,25 +5757,6 @@
    },
    "listed_in": [
     "arcade"
-   ],
-   "pack": "15"
-  },
-  {
-   "slug": "chocolate-block",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Candy Blocks Game",
-    "ar": "Candy Blocks Game",
-    "fr": "Candy Blocks Game"
-   },
-   "title": {
-    "en": "Candy Blocks Game",
-    "ar": "Candy Blocks Game",
-    "fr": "Candy Blocks Game"
-   },
-   "listed_in": [
-    "puzzle"
    ],
    "pack": "15"
   },
@@ -7030,25 +6973,6 @@
    },
    "listed_in": [
     "puzzle"
-   ],
-   "pack": "16"
-  },
-  {
-   "slug": "snaklaus",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Snaklaus",
-    "ar": "Snaklaus",
-    "fr": "Snaklaus"
-   },
-   "title": {
-    "en": "Snaklaus",
-    "ar": "Snaklaus",
-    "fr": "Snaklaus"
-   },
-   "listed_in": [
-    "arcade"
    ],
    "pack": "16"
   },
