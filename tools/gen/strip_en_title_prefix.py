@@ -20,6 +20,16 @@ French or Arabic hook. A page that does not match is listed, not guessed at.
 
   python3 tools/gen/strip_en_title_prefix.py            # write
   python3 tools/gen/strip_en_title_prefix.py --check     # list what would change
+
+CAUTION - why the prefix test is the long English title only, and never the short name.
+The first version of this pass also stripped a prefix that matched the game's short name
+whenever the remaining text looked like a real title. Run on the tree as it stood on
+13 December 2026 that stripped 194 ar/fr titles instead of 24, because for many games the
+catalogue's title.en is nothing more than the name ("2048 Cube"), so the two cases cannot be
+told apart by the prefix alone. It would have taken the English game name off 170 pages that
+the site's own rule requires it on. If you loosen this test, measure the candidate count
+first: it belongs near 24, the number of pages carrying a full English sentence. A run that
+wants to strip hundreds is wrong, not thorough.
 """
 import html
 import json
