@@ -1,3 +1,14 @@
+# /popular/ and /new-games/ answered 404 to an outside audit on 13 December. The site has no
+# popularity ranking and no dated feed, so both spellings land on the full games list in the
+# visitor's own language rather than on an error page. Placed at the top of the file on purpose:
+# this host stops applying the file after about a hundred rules, and these must not fall off.
+/popular* /games/ 301
+/ar/popular* /ar/games/ 301
+/fr/popular* /fr/games/ 301
+/new-games* /games/ 301
+/ar/new-games* /ar/games/ 301
+/fr/new-games* /fr/games/ 301
+
 /tag/runner-games* /tag/runners-and-jumpers/ 301
 /ar/tag/runner-games* /ar/tag/runners-and-jumpers/ 301
 /fr/tag/runner-games* /fr/tag/runners-and-jumpers/ 301
@@ -26,13 +37,15 @@
 # visitor who asked for Spider Solitaire to Solitaire Master read a different game. The
 # category spellings still go to Puzzle.
 # The cards section is gone and solitaire-master is the one card game kept. A dead card
-# URL lands on a card game in the visitor's own language, never on the full list, and
-# every spelling of the card category lands on Puzzle in the same language. One trailing
-# splat per source covers the bare and the trailing-slash form, because this host stops
-# applying the file after about a hundred rules and the long form of this block did not fit.
-/category/card* /category/puzzle/ 301
-/ar/category/card* /ar/category/puzzle/ 301
-/fr/category/card* /fr/category/puzzle/ 301
+# URL lands on a card game in the visitor's own language, never on the full list. The card
+# category spellings used to land on Puzzle, which sent a visitor who asked for card games to
+# a different genre; since 13 December they land on the card game itself. When six or more
+# card games are on the site the category comes back as a real page and these three rules go.
+# One trailing splat per source covers the bare and the trailing-slash form, because this host
+# stops applying the file after about a hundred rules and the long form of this block did not fit.
+/category/card* /game/solitaire-master/ 301
+/ar/category/card* /ar/game/solitaire-master/ 301
+/fr/category/card* /fr/game/solitaire-master/ 301
 
 # the two-player section is unpublished until it holds eight games
 /fr/games-like* /games-like/ 301
