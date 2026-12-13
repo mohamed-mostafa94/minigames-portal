@@ -2607,6 +2607,38 @@ TAGS = {"boxing-stars": "box-games", "punch-boxing-for-dummy": "box-games",
 TAGLBL = {"en": "More box games", "ar": "\u0627\u0644\u0645\u0632\u064a\u062f \u0645\u0646 \u0623\u0644\u0639\u0627\u0628 \u0628\u0648\u0643\u0633 \u062c\u064a\u0645", "fr": "Plus de jeux de boxe"}
 
 
+CATS = None
+CAT_SLUG = {"Action": "action", "Arcade": "arcade", "Puzzle": "puzzle", "Sports": "sports",
+            "Racing": "racing", "Shooting": "shooting", "Strategy": "strategy",
+            "Two Player": "two-player"}
+
+
+def _cat(slug, dest):
+    """The category slug this game's pages are filed under.
+
+    A spec names its category as display text ("Action & Arcade"), which is not the slug the
+    shell and the category pages use, and reading spec["cat"] stopped the rebuild on the
+    first game it reached. The page being rebuilt carries the slug in its own breadcrumb, and
+    the catalogue carries it for every game that has a page; a game with neither falls back to
+    its spec's own label, and says so rather than filing it somewhere silent.
+    """
+    global CATS
+    if dest.exists():
+        m = re.search(r"/category/([a-z-]+)/", dest.read_text(encoding="utf-8"))
+        if m:
+            return m.group(1)
+    if CATS is None:
+        data = json.loads((ROOT / "tools" / "gen" / "catalogue.json").read_text(encoding="utf-8"))
+        CATS = {g["slug"]: g["cat"] for g in data.get("games", []) if g.get("cat")}
+    if CATS.get(slug):
+        return CATS[slug]
+    label = (SPECS[slug].get("category") or ("",))[0]
+    if label in CAT_SLUG:
+        return CAT_SLUG[label]
+    print(f"  {slug}: no category on a page or in the catalogue, filing it under arcade")
+    return "arcade"
+
+
 def build(slug, lang, dry=False):
     """Build one page on the new shell.
 
@@ -2616,9 +2648,9 @@ def build(slug, lang, dry=False):
     the same shell without prose. One path for the shape, whatever the provider.
     """
     spec = SPECS[slug]
-    row = {"slug": slug, "cat": spec["cat"], "u": spec["embed"], "title": spec["title"],
-           "w": spec["w"], "h": spec["h"], "host": spec.get("host", "")}
     dest = ROOT / OUT[lang] / slug / "index.html"
+    row = {"slug": slug, "cat": _cat(slug, dest), "u": spec["embed"], "title": spec["title"],
+           "w": spec["w"], "h": spec["h"], "host": spec.get("host", "")}
     import shell_page
     if dest.exists():
         out = shell_page.build(slug, lang, ROOT, row=row, source=dest)
