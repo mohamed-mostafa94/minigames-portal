@@ -7,9 +7,9 @@
   "sports": 26,
   "arcade": 185,
   "action": 25,
-  "racing": 18,
+  "racing": 19,
   "strategy": 12,
-  "all": 488
+  "all": 489
  },
  "games": [
   {
@@ -9033,6 +9033,24 @@
    "listed_in": [
     "arcade"
    ]
+  },
+  {
+   "slug": "highway-rush-overtake-racing",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Highway Rush: a 3D highway racer in the browser | Box Games",
+    "ar": "Highway Rush: سباق ثلاثي الأبعاد على طريق سريع في المتصفح | Box Games",
+    "fr": "Highway Rush : une course 3D sur autoroute dans le navigateur | Box Games"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Highway Rush",
+    "ar": "Highway Rush",
+    "fr": "Highway Rush"
+   }
   }
  ]
 }

@@ -1,0 +1,53 @@
+{
+ "ar": {
+  "1": {
+   "tag": "title",
+   "alt": "شاشة بداية Highway Rush: شارة LEVEL 1 أعلى اليسار، وشعار HIGHWAY RUSH بخط برتقالي وتحته OVERTAKE RACING، وزر PLAY برتقالي عريض، وبطاقة خضراء CONTINUE فيها المستوى 1 ومسافة 1,585 مترًا، وأسفلها أزرار Levels وModes وGarage وMissions وAchievements وSettings، وعدّاد عملات 500 أعلى اليمين، والسيارة الحمراء على الطريق بين مباني بنفسجية",
+   "cap": "شاشة البداية: زر PLAY وبطاقة CONTINUE وأزرار المستويات والجراج"
+  },
+  "2": {
+   "tag": "race",
+   "alt": "داخل المستوى الأول من Highway Rush: طريق بأربعة مسارات داخل مدينة، والسيارة الحمراء في المنتصف، ولوحة أعلى الشاشة تقول Drive 1,585 m والعدّاد 160 من 1,585، والنتيجة 252 والمسافة 160 مترًا أعلى اليسار، والسرعة 76 ميلًا في الساعة أسفل اليمين، وثلاثة قلوب وزر إيقاف أعلى اليمين",
+   "cap": "المستوى الأول: مسافة الهدف 1,585 مترًا والسرعة 76 ميلًا في الساعة"
+  },
+  "3": {
+   "tag": "race2",
+   "alt": "لقطة تالية من Highway Rush والمسافة 223 مترًا من 1,585 والنتيجة 350، وسهما التوجيه يمينًا ويسارًا يظهران في وسط الشاشة فوق السيارة الحمراء",
+   "cap": "التقدّم في المسافة وسهما التوجيه على الشاشة"
+  }
+ },
+ "en": {
+  "1": {
+   "tag": "title",
+   "alt": "The Highway Rush title screen: LEVEL 1 badge top left, the HIGHWAY RUSH logo with OVERTAKE RACING under it, a wide orange PLAY button, a green CONTINUE card reading level 1 and 1,585 m, and the Levels, Modes, Garage, Missions, Achievements and Settings buttons with 500 coins top right",
+   "cap": "The title screen: PLAY, the CONTINUE card and the menu buttons"
+  },
+  "2": {
+   "tag": "race",
+   "alt": "Inside Highway Rush level 1: a four-lane city road with the red car in the middle, a top panel reading Drive 1,585 m with the counter at 160 of 1,585, the score 252 and 160 m top left, 76 mph bottom right and three hearts with a pause button top right",
+   "cap": "Level 1: a 1,585 m goal at 76 mph"
+  },
+  "3": {
+   "tag": "race2",
+   "alt": "A later frame in Highway Rush with the counter at 223 of 1,585, the score at 350 and the left and right steering arrows shown over the red car",
+   "cap": "Progress along the run with the steering arrows on screen"
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "title",
+   "alt": "L'ecran titre de Highway Rush : pastille LEVEL 1 en haut a gauche, le logo HIGHWAY RUSH avec OVERTAKE RACING, un large bouton orange PLAY, une carte verte CONTINUE indiquant niveau 1 et 1 585 m, et les boutons Levels, Modes, Garage, Missions, Achievements et Settings avec 500 pieces",
+   "cap": "L'ecran titre : PLAY, la carte CONTINUE et les menus"
+  },
+  "2": {
+   "tag": "race",
+   "alt": "Dans le niveau 1 de Highway Rush : une route urbaine a quatre voies avec la voiture rouge au centre, un panneau Drive 1 585 m avec le compteur a 160 sur 1 585, le score 252 et 160 m en haut a gauche, 76 mph en bas a droite et trois coeurs",
+   "cap": "Le niveau 1 : objectif 1 585 m a 76 mph"
+  },
+  "3": {
+   "tag": "race2",
+   "alt": "Une image plus tardive de Highway Rush avec le compteur a 223 sur 1 585, le score a 350 et les fleches de direction affichees au-dessus de la voiture rouge",
+   "cap": "La progression et les fleches de direction"
+  }
+ }
+}

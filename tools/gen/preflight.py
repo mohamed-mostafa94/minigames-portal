@@ -225,6 +225,8 @@ def main():
     ap.add_argument("--range", nargs=2, metavar=("BASE", "HEAD"),
                     help="check games whose pages changed between these revisions")
     ap.add_argument("--all", action="store_true")
+    ap.add_argument("--new", action="store_true",
+                    help="treat the named slugs as new intake: compare duplicates against origin/main")
     ap.add_argument("--dups-only", action="store_true",
                     help="only run the duplicate check (intake pre-check)")
     args = ap.parse_args()
@@ -241,7 +243,7 @@ def main():
         return 0
 
     # step 1: is this game already on the site?
-    base_rev = "origin/main" if (args.changed or args.range) else None
+    base_rev = "origin/main" if (args.changed or args.range or args.new) else None
     dup_fail = []
     published = {r.get("slug") for r in catalogue_at(base_rev)} if base_rev else set()
     dup_warn = []
@@ -265,7 +267,7 @@ def main():
         print("\npreflight: no duplicates among %d game(s)" % len(slugs))
         return 0
 
-    failures = list(dup_fail)
+    failures = list(dict.fromkeys(dup_fail))
     for slug in slugs:
         rows = []
         ok_all = True
@@ -276,7 +278,7 @@ def main():
         if ok_all:
             print(f"PASS {slug}: " + "  ".join(
                 f"{lang} {facts['words']}w/{facts['figures']}f" for lang, _, _, facts in rows))
-        else:
+        elif slug not in failures:
             failures.append(slug)
             print(f"REJECTED {slug}")
             for lang, ok, problems, facts in rows:
