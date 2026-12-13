@@ -1,0 +1,18 @@
+{
+ "ar": {
+  "1": {"tag": "menu", "alt": "شاشة قائمة Trap Castle: شعار TRAP CASTLE بحروف حجرية وخوذة فارس ذات ريشة حمراء وقمر مكتمل وقلعة على تلّ، وفي الأسفل بطاقة فيها زر PLAY ومكتوب بجانبه Enter وسطر Every floor is a liar، وفي أعلى اليمين ترس إعدادات", "cap": "القائمة: زر PLAY وسطر Every floor is a liar أي أن كل أرض كاذبة"},
+  "2": {"tag": "floors", "alt": "شاشة اختيار الطوابق في Trap Castle: مقطع للقلعة من الداخل بثلاثة طوابق مكتوبة LIBRARY وARMORY وDUNGEON، وفي الزنزانة تسع دوائر مرقّمة الأولى مفتوحة والباقي مقفل بأقفال ذهبية، وأعلى اليمين عدّاد جمجمة صفر وعدّاد تاج 0/36، وأسفل الشاشة 1-1 Welcome, Brave Knight", "cap": "اختيار الطوابق: تسع مراحل في الزنزانة، الأولى مفتوحة فقط"},
+  "3": {"tag": "level1", "alt": "المرحلة 1-1 في Trap Castle: غرفة زنزانة من طوب رمادي بمشاعل ونوافذ بقضبان وقفص معلّق، والفارس عند الباب الحديدي على اليسار، ولافتة خشبية مكتوب عليها SAFE تشير إلى اليمين، وبرميل وجرذان، وأسفل الشاشة سطر ARROWS / A D to move وSPACE to jump وR to restart وP to pause", "cap": "المرحلة 1-1: لافتة SAFE تشير يمينًا، وأسفل الشاشة التحكم كاملًا"},
+  "5": {"tag": "death", "alt": "بعد أول موتة في Trap Castle: الفارس رجع إلى باب البداية على اليسار، وعدّاد الجمجمة في أعلى الشاشة صار × 1 بعد أن سقط في فجوة", "cap": "بعد السقوط: الفارس رجع للبداية وعدّاد الجمجمة صار × 1"}
+ },
+ "en": {
+  "1": {"tag": "menu", "alt": "The Trap Castle menu: the TRAP CASTLE stone logo with a plumed knight helmet, a full moon and a castle on a hill, and a brown card below with a PLAY button, the Enter hint and the line 'Every floor is a liar', plus a settings gear top right", "cap": "The menu: PLAY and the line 'Every floor is a liar'"},
+  "2": {"tag": "floors", "alt": "The Trap Castle floor select: a cutaway of the castle with the floors LIBRARY, ARMORY and DUNGEON, nine numbered dungeon levels with only the first open and the rest padlocked, a skull counter at 0 and a crown counter at 0/36 top right, and '1-1 Welcome, Brave Knight' along the bottom", "cap": "Choosing a floor: nine dungeon levels, only the first open"},
+  "3": {"tag": "level1", "alt": "Level 1-1 in Trap Castle: a dark brick dungeon with torches, barred windows and a hanging cage, the knight at the iron door on the left, a wooden SAFE sign pointing right, a barrel and rats, and the 'ARROWS / A D to move  SPACE to jump  R to restart  P to pause' line at the bottom", "cap": "Level 1-1: the SAFE sign pointing right and the full control line"}
+ },
+ "fr": {
+  "1": {"tag": "menu", "alt": "Le menu de Trap Castle : logo TRAP CASTLE en pierre avec un heaume à panache, pleine lune et château sur une colline, et une carte brune en dessous avec un bouton PLAY, l'indication Enter et la phrase 'Every floor is a liar', plus un engrenage de réglages en haut à droite", "cap": "Le menu : PLAY et la phrase « Every floor is a liar »"},
+  "2": {"tag": "floors", "alt": "L'écran de sélection des étages de Trap Castle : coupe du château avec les étages LIBRARY, ARMORY et DUNGEON, neuf niveaux de donjon numérotés dont seul le premier est ouvert et les autres cadenassés, un compteur de crânes à 0 et une couronne à 0/36 en haut à droite, et « 1-1 Welcome, Brave Knight » en bas", "cap": "Choisir un étage : neuf niveaux de donjon, seul le premier est ouvert"},
+  "3": {"tag": "level1", "alt": "Le niveau 1-1 de Trap Castle : un donjon de brique sombre avec torches, fenêtres à barreaux et cage suspendue, le chevalier à la porte de fer à gauche, un panneau de bois SAFE pointant à droite, un tonneau et des rats, et la ligne « ARROWS / A D to move  SPACE to jump  R to restart  P to pause » en bas", "cap": "Le niveau 1-1 : le panneau SAFE vers la droite et la ligne de commandes complète"}
+ }
+}

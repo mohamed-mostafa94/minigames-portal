@@ -1,0 +1,238 @@
+{
+ "slug": "trap-castle",
+ "name": "Trap Castle",
+ "publisher": "GameMonetize",
+ "category": "Arcade",
+ "platform": "Computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://html5.gamemonetize.co/0r3i3sog6g33qldogt176rcsqcbhlxmt/",
+ "og_image": "https://boxgames.online/assets/shots/trap-castle-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/trap-castle-240.webp",
+  "120": "/assets/icons/v2/trap-castle-120.webp"
+ },
+ "lede": {
+  "en": "Trap Castle is a platformer where the floor lies to you: a knight climbs a dungeon of fake bricks, spikes and traps, with a skull counter for every death. Free in the browser.",
+  "ar": "Trap Castle لعبة منصّات تقول لك إن الأرض تكذب: فارس يصعد زنزانة مليئة بالطوب الوهمي والأشواك والفخاخ، وعدّاد جماجم يحصي كل موتة. مجانًا في المتصفح.",
+  "fr": "Trap Castle est un jeu de plateforme où le sol ment : un chevalier traverse un donjon de briques factices, de pieux et de pièges, avec un compteur de crânes pour chaque mort. Gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Keyboard",
+   "Arrow keys or A and D to move, Space to jump, R to restart the level, P to pause"
+  ],
+  "ar": [
+   "لوحة المفاتيح",
+   "الأسهم أو A وD للحركة، والمسافة للقفز، وR لإعادة المرحلة، وP للتوقف"
+  ],
+  "fr": [
+   "Clavier",
+   "Les flèches ou A et D pour se déplacer, espace pour sauter, R pour recommencer le niveau, P pour la pause"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Trap Castle: a platformer where the floor lies | Box Games",
+   "description": "A knight in a dungeon of fake floors, spikes and traps, with a skull counter for every death. Move, jump and learn which bricks are real. Free in the browser."
+  },
+  "ar": {
+   "title": "Trap Castle: منصّات حيث الأرض تكذب | Box Games",
+   "description": "فارس في زنزانة من الأرض الوهمية والأشواك والفخاخ، وعدّاد جماجم يحصي كل موتة. تحرّك واقفز واعرف أي طوب حقيقي. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Trap Castle : un jeu de plateforme où le sol ment | Box Games",
+   "description": "Un chevalier dans un donjon de sols factices, de pieux et de pièges, avec un compteur de crânes pour chaque mort. Gratuit dans le navigateur."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Trap Castle",
+    "p": [
+     "لعبة منصّات داخل قلعة. أنت فارس صغير بقبعة حمراء ودرع فضي، والقلعة مبنية من طوب لا يصدق: بعضه أرض حقيقية وبعضه ينهار تحت قدميك، وبعضه أشواك مخفيّة. الجملة المكتوبة على شاشة البداية تلخّص اللعبة كلها: «Every floor is a liar» أي أن كل أرض كاذبة. تعمل في المتصفح على GameMonetize بلا تحميل، ومقاسها 960×540."
+    ]
+   },
+   {
+    "h2": "شاشة البداية",
+    "p": [
+     "أول ما تفتح اللعبة ترى شعار TRAP CASTLE بحروف حجرية كبيرة، وخوذة فارس ذات ريشة حمراء بجانبه، وقمر مكتمل في سماء ليلية بنفسجية، وقلعة على تلّ أخضر بأبواب ونوافذ مضيئة، وفارس صغير واقف على العشب في أسفل اليسار. وفي الوسط سطر واحد: «CLICK OR PRESS ANY KEY». بعد الضغط تظهر بطاقة بنّية في وسط الشاشة فيها زر PLAY ومكتوب بجانبه Enter، وتحتها سطر «Every floor is a liar»، وفي أعلى اليمين ترس الإعدادات ومعه رقم صفر."
+    ]
+   },
+   {
+    "h2": "اختيار الطوابق",
+    "p": [
+     "بعد PLAY تظهر صورة مقطعية للقلعة من الداخل بثلاثة طوابق مكتوبة بالاسم على اليسار: LIBRARY أي المكتبة، وARMORY أي غرفة الأسلحة، وDUNGEON أي الزنزانة. في طابق الزنزانة تسع دوائر مرقّمة من 1 إلى 9، الأولى مفتوحة والثماني الباقية مقفلة بقفل ذهبي. وفي أعلى اليمين عدّادان: جمجمة بصفر، وتاج مكتوب بجانبه 0/36. وفي أسفل الشاشة شريط أسود باسم المرحلة «1-1 Welcome, Brave Knight» وزر Enter، وفي أعلى اليسار سهم رجوع مع Esc. صفّ الكتب والدروع والسيوف في الطوابق العليا هو مجرد رسم، فلا تبحث فيه عن مراحل مخفيّة."
+    ]
+   },
+   {
+    "h2": "داخل المرحلة الأولى",
+    "p": [
+     "المرحلة الأولى غرفة زنزانة من طوب رمادي داكن، فيها مشاعل على الحوائط ونوافذ بقضبان حديدية وقفص معلّق، وبابان: باب حديدي على اليسار عند نقطة البداية وباب خشبي على اليمين، ولافتة خشبية مكتوب عليها SAFE أي «آمن» تشير إلى اليمين، وبرميل، وجرذان صغيرة تجري. وفي أسفل الشاشة سطر التحكم: «ARROWS / A D to move  SPACE to jump  R to restart  P to pause». وفي أعلى اليسار رقم المرحلة 1-1، وفي الوسط عدّاد الجمجمة، وفي أعلى اليمين زرّا R وP."
+    ]
+   },
+   {
+    "h2": "كيف تُلعب فعلًا",
+    "p": [
+     "الحركة أفقيّة على منصّات من الطوب، والقفز بالمسافة. الأرض ليست مستوية: بين الحين والآخر ينزل مستوى الطوب درجة، وأمامك فجوة وأشواك. في أول محاولة لي ضغطت السهم الأيمن فتحرّك الفارس خطوات إلى الأمام، ثم قفز على حاجز طوب صغير، ثم سقط في فجوة فمات. اللعبة لم تُظهر شاشة نهاية: العدّاد في الأعلى تحوّل من جمجمة × 0 إلى جمجمة × 1، ورجع الفارس إلى باب البداية في الحال. أي أن الموت هنا جزء من اللعب وليس نهايته، والعدّاد يخبرك كم مرة خدعتك الأرض."
+    ]
+   },
+   {
+    "h2": "لماذا اللافتة كذّابة",
+    "p": [
+     "اسم المرحلة «Welcome, Brave Knight» يبدو ترحيبًا، لكن اللافتة التي تقول SAFE ليست نصيحة بل فخّ. هذا هو أسلوب اللعبة: الطوب الذي يبدو صلبًا ينهار، والطريق الذي يبدو آمنًا ينتهي بأشواك، والعدّاد نفسه يحوّل موتك إلى رقم يزيد. ومن هنا يأتي الفرق بينها وبين ألعاب المنصّات العادية: في الألعاب الأخرى تتعلم المسار بالتكرار حتى تحفظه، وهنا تتعلم أن تشكّ في كل ما تراه، وأن تجرّب الخطوة قبل أن تثق بها."
+    ]
+   },
+   {
+    "h2": "نصائح من اللعب",
+    "p": [
+     "أولًا: تحرّك بخطوات قصيرة في أول كل غرفة، لأن الأرض التي تبدو ثابتة قد تنهار. ثانيًا: لا تثق باللافتات والأسهم، فهي جزء من الفخّ. ثالثًا: الموت لا يكلّفك شيئًا سوى رقم في العدّاد، فلا تخف من التجربة، وهذا أفضل ما في اللعبة: يمكنك أن تجرّب قفزة لتعرف أين الأرض الحقيقية. رابعًا: زر R يعيد المرحلة من أولها في أي لحظة، فاستخدمه إذا علقت. خامسًا: انظر إلى ما بعد الفجوة قبل أن تقفز، لأن القفزة التي تنتهي على طوب وهمي أسوأ من عدم القفز."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألعاب المنصّات القصيرة التي تعتمد على الملاحظة والتجربة، ومن يضحك على نفسه حين تخدعه اللعبة. لا تناسب من يريد قصة أو ألغاز كلمات أو لعبًا جماعيًا، ولا من يلعب على الهاتف لأن التحكم هنا لوحة مفاتيح بأربعة مفاتيح. وتحتاج شاشة أفقية لأن الغرفة أعرض من ارتفاعها. ولا يوجد فيها عنف دموي: الفارس يسقط ويعود، والعدّاد يزيد، ولا شيء أكثر من ذلك. ومن يحب أن يقيس تقدمه برقم واضح سيجد في عدّاد الجماجم مقياسًا صادقًا: كلما قلّ العدد في المرحلة الواحدة عرفت أنك حفظت أرضها الكاذبة."
+    ]
+   },
+   {
+    "h2": "تفاصيل قبل أن تبدأ",
+    "p": [
+     "الناشر GameMonetize، ومقاس الإطار 960×540، واللعبة تعمل في المتصفح بلا تحميل. في الزنزانة تسع مراحل مرقّمة، الأولى مفتوحة وثمانية مقفلة، ومجموع التيجان في القلعة 36 تاجًا، وعدّاد الجماجم يبدأ من صفر. التحكم أربعة مفاتيح فقط، والإعلان يظهر قبل التحميل، وبعده تصل إلى شاشة البداية ثم إلى اختيار الطوابق في ضغطتين. وفي المرحلة الأولى وحدها يمكنك أن تموت أكثر من مرة وتعود في كل مرة إلى الباب نفسه، فلا خسارة ولا انتظار."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Trap Castle is",
+    "p": [
+     "A platformer inside a castle. You are a small knight in a red plume and silver armour, and the castle is built from bricks that cannot be trusted: some are real floor, some collapse under your feet, and some hide spikes. The line on the title screen sums the whole game up: «Every floor is a liar». It runs in the browser on GameMonetize at 960×540 with no download.",
+     "Death is not the end of the run here. It is a counter."
+    ]
+   },
+   {
+    "h2": "The title screen and the menu",
+    "p": [
+     "The game opens on the TRAP CASTLE logo in big stone letters, a plumed knight's helmet beside it, a full moon in a purple night sky, a castle on a green hill with lit doors and windows, and a tiny knight standing on the grass at the bottom left. One line sits in the middle: «CLICK OR PRESS ANY KEY». Clicking brings a brown card with a PLAY button and the word Enter beside it, the line «Every floor is a liar» underneath, and a settings gear with a zero at the top right."
+    ]
+   },
+   {
+    "h2": "Choosing a floor",
+    "p": [
+     "PLAY opens a cutaway of the castle with three floors labelled down the left side: LIBRARY, ARMORY and DUNGEON. The dungeon floor holds nine numbered circles, the first open and the other eight shut with gold padlocks. Two counters sit at the top right, a skull at zero and a crown reading 0/36. Along the bottom runs a black bar with the level name «1-1 Welcome, Brave Knight» and an Enter key, and a back arrow with Esc sits top left. The books, swords and armour on the upper floors are scenery, so there is nothing to hunt for up there."
+    ]
+   },
+   {
+    "h2": "Inside the first level",
+    "p": [
+     "Level 1-1 is a dungeon room of dark grey brick with torches on the walls, barred windows, a hanging cage, and two doors, an iron one on the left where you start and a wooden one on the right. A wooden sign reading SAFE points right, a barrel sits near it and small rats run about. The control line along the bottom reads «ARROWS / A D to move  SPACE to jump  R to restart  P to pause», with 1-1 at the top left, the skull counter in the centre and R and P buttons at the top right."
+    ]
+   },
+   {
+    "h2": "How it actually played",
+    "p": [
+     "Movement is sideways across brick platforms and Space jumps. The ground is not even: every so often the brick line drops a step, and a gap with spikes opens ahead. In my first attempt the right arrow walked the knight forward, a jump carried him onto a low brick block, and then he dropped into a gap and died. The game showed no game-over screen: the counter in the centre went from a skull × 0 to a skull × 1 and the knight was back at the starting door at once. Death is part of play rather than the end of it, and the counter tells you how often the floor has fooled you."
+    ]
+   },
+   {
+    "h2": "Why the sign lies, and what sets the game apart",
+    "p": [
+     "The level is called «Welcome, Brave Knight», which sounds like a greeting, but the sign reading SAFE is not advice, it is bait. That is the game's method: brick that looks solid collapses, the path that looks clear ends in spikes, and the counter turns each death into a number that climbs. That is where it parts from ordinary platformers. Most of them are learned by repetition until the route is memorised, while this one teaches you to distrust what you see and test a step before trusting it. Practical habits: move in short steps in each new room, ignore signs and arrows, accept that dying costs only a number, use R to restart a level the moment you are stuck, and look past a gap before jumping because landing on fake brick is worse than staying put."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Trap Castle",
+    "p": [
+     "Un jeu de plateforme dans un château. Vous êtes un petit chevalier au panache rouge et à l'armure d'argent, et le château est bâti de briques dont on ne peut rien croire : certaines sont un vrai sol, d'autres s'effondrent sous vos pieds, d'autres cachent des pieux. La phrase de l'écran titre résume tout : « Every floor is a liar ». Le jeu tourne dans le navigateur sur GameMonetize en 960×540, sans téléchargement.",
+     "Ici la mort n'est pas la fin de la partie, c'est un compteur."
+    ]
+   },
+   {
+    "h2": "L'écran titre et le menu",
+    "p": [
+     "Le jeu s'ouvre sur le logo TRAP CASTLE en grosses lettres de pierre, un heaume à panache rouge à côté, une pleine lune dans un ciel violet, un château sur une colline verte avec portes et fenêtres éclairées, et un petit chevalier debout sur l'herbe en bas à gauche. Une ligne au centre : « CLICK OR PRESS ANY KEY ». Un clic fait apparaître une carte brune avec un bouton PLAY et le mot Enter à côté, la phrase « Every floor is a liar » en dessous, et un engrenage de réglages avec un zéro en haut à droite."
+    ]
+   },
+   {
+    "h2": "Choisir un étage",
+    "p": [
+     "PLAY ouvre une coupe du château avec trois étages nommés sur la gauche : LIBRARY, ARMORY et DUNGEON. L'étage du donjon porte neuf cercles numérotés, le premier ouvert et les huit autres fermés par un cadenas doré. Deux compteurs sont en haut à droite, un crâne à zéro et une couronne affichant 0/36. En bas court une barre noire avec le nom du niveau « 1-1 Welcome, Brave Knight » et une touche Enter, et une flèche de retour avec Esc est en haut à gauche. Les livres, épées et armures des étages supérieurs ne sont que du décor."
+    ]
+   },
+   {
+    "h2": "Dans le premier niveau",
+    "p": [
+     "Le niveau 1-1 est une salle de donjon en brique gris foncé, avec des torches aux murs, des fenêtres à barreaux, une cage suspendue et deux portes, une de fer à gauche où l'on commence et une de bois à droite. Un panneau de bois portant SAFE pointe vers la droite, un tonneau se tient à côté et de petits rats courent. La ligne de commandes en bas indique « ARROWS / A D to move  SPACE to jump  R to restart  P to pause », avec 1-1 en haut à gauche, le compteur de crânes au centre et les boutons R et P en haut à droite."
+    ]
+   },
+   {
+    "h2": "Comment cela s'est joué",
+    "p": [
+     "Le déplacement est horizontal sur des plateformes de brique et l'espace fait sauter. Le sol n'est pas régulier : la ligne de brique descend d'une marche de temps en temps, et un trou hérissé de pieux s'ouvre devant. À mon premier essai, la flèche droite a fait avancer le chevalier, un saut l'a posé sur un petit bloc, puis il est tombé dans un trou et il est mort. Le jeu n'a affiché aucun écran de fin : le compteur du centre est passé d'un crâne × 0 à un crâne × 1 et le chevalier est revenu aussitôt à la porte de départ. La mort fait partie du jeu plutôt que de le terminer, et le compteur dit combien de fois le sol vous a trompé.",
+     "Le niveau s'appelle « Welcome, Brave Knight », ce qui ressemble à un accueil, mais le panneau SAFE n'est pas un conseil, c'est un appât. C'est la méthode du jeu : la brique qui semble solide s'effondre, le chemin qui semble dégagé finit sur des pieux, et le compteur transforme chaque mort en chiffre qui monte. C'est là qu'il se sépare des jeux de plateforme ordinaires, qui s'apprennent par répétition jusqu'à mémoriser le parcours : celui-ci apprend à douter de ce qu'on voit et à tester un pas avant de s'y fier. Quelques habitudes : avancer par petits pas dans chaque nouvelle salle, ignorer panneaux et flèches, accepter que mourir ne coûte qu'un chiffre, utiliser R dès qu'on est bloqué, et regarder au-delà d'un trou avant de sauter, car atterrir sur de la brique factice est pire que rester sur place."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Trap Castle free?",
+    "Yes, it plays free in the browser on Box Games with no download and no account."
+   ],
+   [
+    "What are the controls?",
+    "The arrow keys or A and D to move, Space to jump, R to restart the level and P to pause."
+   ],
+   [
+    "What happens when I die?",
+    "The knight returns to the start of the level at once and the skull counter at the top of the screen goes up by one."
+   ],
+   [
+    "How many levels are there?",
+    "The dungeon shows nine numbered levels with only the first open, and the castle crown counter reads 0/36."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Trap Castle مجانية؟",
+    "نعم، تُلاعب مجانًا في المتصفح على Box Games بلا تحميل ولا حساب."
+   ],
+   [
+    "ما التحكم؟",
+    "الأسهم أو A وD للحركة، والمسافة للقفز، وR لإعادة المرحلة، وP للتوقف."
+   ],
+   [
+    "ما الذي يحدث حين أموت؟",
+    "يرجع الفارس إلى بداية المرحلة في الحال، ويزيد عدّاد الجماجم في أعلى الشاشة واحدًا."
+   ],
+   [
+    "كم عدد المراحل؟",
+    "الزنزانة تعرض تسع مراحل مرقّمة، المفتوحة منها الأولى فقط، وعدّاد التيجان في القلعة يقرأ 0/36."
+   ]
+  ],
+  "fr": [
+   [
+    "Trap Castle est-il gratuit ?",
+    "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "Les flèches ou A et D pour se déplacer, espace pour sauter, R pour recommencer le niveau et P pour la pause."
+   ],
+   [
+    "Que se passe-t-il quand on meurt ?",
+    "Le chevalier revient aussitôt au départ du niveau et le compteur de crânes en haut de l'écran augmente de un."
+   ],
+   [
+    "Combien y a-t-il de niveaux ?",
+    "Le donjon montre neuf niveaux numérotés dont seul le premier est ouvert, et le compteur de couronnes du château affiche 0/36."
+   ]
+  ]
+ },
+ "notes": "Facts from real play on the GameMonetize embed (13 Dec 2026): title screen with the TRAP CASTLE stone logo, a plumed knight helmet, a full moon, a castle on a hill and 'CLICK OR PRESS ANY KEY'; the menu card shows PLAY with an Enter hint, the tagline 'Every floor is a liar.' and a settings gear at 0. PLAY opened a castle cutaway with the floors LIBRARY, ARMORY and DUNGEON, nine numbered dungeon levels (1 open, 2-9 padlocked), a skull counter at 0 and a crown counter at 0/36, a back arrow with Esc, and a bottom bar reading '1-1 Welcome, Brave Knight' with Enter. A preroll ad (Boletos) ran before the level select and was waited out. Level 1-1 is a dark brick dungeon with torches, barred windows, a hanging cage, an iron door on the left and a wooden door on the right, a wooden SAFE sign pointing right, a barrel and rats, HUD '1-1' plus a skull counter and R / P buttons, and the control line 'ARROWS / A D to move  SPACE to jump  R to restart  P to pause'. Holding the right arrow (dispatched as keydown/keyup) walked the knight forward and a jump put him on a low brick block; he then fell into a gap, the skull counter went 0 -> 1 and he respawned at the starting door with no game-over screen. Live title read from the embed itself: 'Trap Castle'."
+}

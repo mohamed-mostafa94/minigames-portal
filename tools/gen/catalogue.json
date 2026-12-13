@@ -5,11 +5,11 @@
   "shooting": 20,
   "two-player": 11,
   "sports": 26,
-  "arcade": 182,
+  "arcade": 183,
   "action": 25,
   "racing": 16,
   "strategy": 12,
-  "all": 484
+  "all": 485
  },
  "games": [
   {
@@ -8954,6 +8954,24 @@
     "en": "Class Run",
     "ar": "Class Run",
     "fr": "Class Run"
+   }
+  },
+  {
+   "slug": "trap-castle",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Trap Castle",
+    "ar": "Trap Castle",
+    "fr": "Trap Castle"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Trap Castle",
+    "ar": "Trap Castle",
+    "fr": "Trap Castle"
    }
   }
  ]
