@@ -141,6 +141,12 @@
     "p": [
      "The level is called «Welcome, Brave Knight», which sounds like a greeting, but the sign reading SAFE is not advice, it is bait. That is the game's method: brick that looks solid collapses, the path that looks clear ends in spikes, and the counter turns each death into a number that climbs. That is where it parts from ordinary platformers. Most of them are learned by repetition until the route is memorised, while this one teaches you to distrust what you see and test a step before trusting it. Practical habits: move in short steps in each new room, ignore signs and arrows, accept that dying costs only a number, use R to restart a level the moment you are stuck, and look past a gap before jumping because landing on fake brick is worse than staying put."
     ]
+   },
+   {
+    "h2": "Treat a respawn as a map clue",
+    "p": [
+     "The opening room gives you a low brick block you can reach with a jump and, beyond it, a gap that sent me straight back to the iron door. The skull counter moved from zero to one, without a separate game-over screen. On the next attempt, use the block to stop and look ahead instead of holding right from the moment you leave the door. The first jump and the gap are separate decisions. The wooden sign makes them look like a single safe route, which is the idea the room is trying to teach you to question."
+    ]
    }
   ],
   "fr": [
@@ -174,6 +180,12 @@
     "p": [
      "Le déplacement est horizontal sur des plateformes de brique et l'espace fait sauter. Le sol n'est pas régulier : la ligne de brique descend d'une marche de temps en temps, et un trou hérissé de pieux s'ouvre devant. À mon premier essai, la flèche droite a fait avancer le chevalier, un saut l'a posé sur un petit bloc, puis il est tombé dans un trou et il est mort. Le jeu n'a affiché aucun écran de fin : le compteur du centre est passé d'un crâne × 0 à un crâne × 1 et le chevalier est revenu aussitôt à la porte de départ. La mort fait partie du jeu plutôt que de le terminer, et le compteur dit combien de fois le sol vous a trompé.",
      "Le niveau s'appelle « Welcome, Brave Knight », ce qui ressemble à un accueil, mais le panneau SAFE n'est pas un conseil, c'est un appât. C'est la méthode du jeu : la brique qui semble solide s'effondre, le chemin qui semble dégagé finit sur des pieux, et le compteur transforme chaque mort en chiffre qui monte. C'est là qu'il se sépare des jeux de plateforme ordinaires, qui s'apprennent par répétition jusqu'à mémoriser le parcours : celui-ci apprend à douter de ce qu'on voit et à tester un pas avant de s'y fier. Quelques habitudes : avancer par petits pas dans chaque nouvelle salle, ignorer panneaux et flèches, accepter que mourir ne coûte qu'un chiffre, utiliser R dès qu'on est bloqué, et regarder au-delà d'un trou avant de sauter, car atterrir sur de la brique factice est pire que rester sur place."
+    ]
+   },
+   {
+    "h2": "Retenir un repère après une chute",
+    "p": [
+     "Dans la première salle, un bloc bas en briques est accessible en sautant. Plus loin, une ouverture m'a renvoyé directement à la porte en fer. Le compteur de crânes est passé de zéro à un sans afficher un écran de fin. À l'essai suivant, le bloc est un endroit où marquer un arrêt et regarder la suite au lieu de maintenir la touche droite depuis le départ. Le saut sur le bloc et le passage du vide sont deux décisions différentes. La pancarte en bois donne l'impression que tout le chemin est sûr : c'est cette impression que la salle cherche à déjouer."
     ]
    }
   ]

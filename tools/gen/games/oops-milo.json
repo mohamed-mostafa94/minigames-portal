@@ -147,6 +147,12 @@
     "p": [
      "The pause button at the top right does more than pause: it opens a «Choose a level» window with a dropdown reading «Opening levels · 1–10» and ten numbered tiles from 01 to 10. Tile 01 has a yellow frame because it is the one open, and tiles 02 to 10 each carry a small padlock. A Close button sits under the grid. So the first set is ten levels, progress unlocks them one at a time, and any level you have opened can be replayed instead of starting the set again. Two practical tips from the first session: kick once in a safe spot to learn the sneaker's reach before you need it, and watch the ball through one full swing, because kicking it mid-swing and kicking it at the end of its arc give different results."
     ]
+   },
+   {
+    "h2": "Read the swing before taking the next step",
+    "p": [
+     "In the opening scene, the ball hangs on a cord in front of Milo, not on a fixed point on the floor. Look at it for a moment before moving. Its position in a single frame tells you where it is, but watching it swing tells you when it is coming back. You can then separate two choices: how far Milo should walk and when to use the sneaker. If you lose track of which experiment you made, the restart icon in the bottom bar is the quickest way to set up the same opening scene again."
+    ]
    }
   ],
   "fr": [
@@ -185,6 +191,13 @@
     "h2": "Le sélecteur de niveaux",
     "p": [
      "Le bouton pause en haut à droite ne se contente pas d'arrêter la partie : il ouvre une fenêtre « Choose a level » avec une liste « Opening levels · 1–10 » et dix cases numérotées de 01 à 10. La case 01 a un cadre jaune parce qu'elle est ouverte, et les cases 02 à 10 portent un petit cadenas. Un bouton Close se trouve sous la grille. La première série compte donc dix niveaux, la progression les ouvre un par un, et tout niveau ouvert peut être rejoué au lieu de reprendre la série au début. Deux conseils tirés de la première session : frappez une fois dans un endroit sûr pour connaître la portée de la basket, et regardez la balle faire un tour complet, car frapper au milieu du balancement et frapper en bout de course ne donnent pas le même résultat."
+    ]
+   },
+   {
+    "h2": "Observer la balle avant de déplacer Milo",
+    "p": [
+     "Dans le premier niveau, la balle rouge est suspendue au bout d'une corde. Elle ne reste donc pas au point où vous l'avez aperçue. Laissez-la se balancer un instant avant de faire avancer Milo : vous verrez dans quel sens elle revient, ce qu'une image isolée ne permet pas de savoir. Vous pouvez alors décider séparément du déplacement du garçon et du moment où utiliser la basket.",
+     "Si vous voulez comparer deux essais, utilisez l'icône de redémarrage dans la barre du bas. Vous retrouvez ainsi la disposition du début au lieu d'essayer un nouveau geste alors que Milo et la balle ont déjà changé de place."
     ]
    }
   ]

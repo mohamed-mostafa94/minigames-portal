@@ -104,6 +104,12 @@
      "It suits players who like short drawing and physics puzzles and who play in spare minutes: once you know the answer, a level takes well under a minute.",
      "It does not suit anyone looking for driving or racing. The car drives itself, and the only decision in the game is the shape of the line."
     ]
+   },
+   {
+    "h2": "An easy way to test a new drawing",
+    "p": [
+     "Change the shape before making the bridge longer. On the first gap, a single continuous line from one rim to the other was enough to reach the far side and collect eleven coins. The second gap introduces a pillar in the middle. Use its top as a reference point while drawing: look at how the wheel would reach it, then how it would get back to the far ledge. A bridge that looks smooth in the middle can still fail at either landing if the stroke stops short."
+    ]
    }
   ],
   "ar": [
@@ -245,6 +251,13 @@
     "p": [
      "Aux joueurs qui aiment les puzzles de tracé et de physique et qui jouent par petites pauses : une fois la solution connue, un niveau prend moins d'une minute.",
      "Pas à ceux qui cherchent à conduire ou à courir : la voiture roule seule et la seule décision du jeu est la forme du trait."
+    ]
+   },
+   {
+    "h2": "Utiliser le pilier comme repère",
+    "p": [
+     "Au premier niveau, le passage réussi consistait en un trait continu entre les deux bords. La récompense de onze pièces est apparue avant le passage au niveau suivant. Dans le deuxième niveau, le pilier au milieu donne un repère supplémentaire : imaginez d'abord le trajet de la roue depuis le bord de départ, puis depuis le sommet du pilier jusqu'à l'autre rive. Le plus important n'est pas de dessiner un bel arc, mais de conserver une jonction franchissable de chaque côté.",
+     "Si le véhicule se bloque à l'entrée, corrigez le premier bout du trait au lieu de modifier tout le pont. S'il passe le milieu et tombe près de l'arrivée, regardez plutôt où votre trait s'arrête. Cette façon de relire la chute aide à choisir quoi changer au prochain essai."
     ]
    }
   ]

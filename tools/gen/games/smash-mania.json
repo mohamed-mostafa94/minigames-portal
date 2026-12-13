@@ -4,59 +4,260 @@
  "publisher": "GameMonetize",
  "category": "Puzzle",
  "platform": "Phone and computer",
- "player_size": [800, 600],
+ "player_size": [
+  800,
+  600
+ ],
  "embed": "https://html5.gamemonetize.co/kfyv5r9ikcpzhft0kipr9r2resu5c0c4/",
  "og_image": "https://boxgames.online/assets/shots/smash-mania-1-v1.webp",
- "icon": {"240": "/assets/icons/v2/smash-mania-240.webp", "120": "/assets/icons/v2/smash-mania-120.webp"},
+ "icon": {
+  "240": "/assets/icons/v2/smash-mania-240.webp",
+  "120": "/assets/icons/v2/smash-mania-120.webp"
+ },
  "lede": {
   "en": "Smash Mania is a short physics puzzle: a small cannon at the bottom, a stack of fifteen cans on a platform, and eight balls to bring it down. Free in the browser, no download.",
   "ar": "Smash Mania لغز فيزياء قصير: مدفع صغير في أسفل الشاشة، وهرم من خمسة عشر علبة على منصة، وثماني كرات لإسقاطه. تُلاعب مجانًا في المتصفح بلا تحميل.",
   "fr": "Smash Mania est un court puzzle de physique : un petit canon en bas, une pile de quinze bidons sur une plateforme et huit balles pour la faire tomber. Gratuit dans le navigateur, sans téléchargement."
  },
  "controls": {
-  "en": ["Mouse or finger", "Touch a can and release: the cannon turns to that point and fires one ball"],
-  "ar": ["ماوس أو إصبع", "اضغط على العلبة وأفلت: يدور المدفع نحو النقطة وتنطلق كرة واحدة"],
-  "fr": ["Souris ou doigt", "Touchez un bidon et relâchez : le canon pivote vers ce point et tire une balle"]
+  "en": [
+   "Mouse or finger",
+   "Touch a can and release: the cannon turns to that point and fires one ball"
+  ],
+  "ar": [
+   "ماوس أو إصبع",
+   "اضغط على العلبة وأفلت: يدور المدفع نحو النقطة وتنطلق كرة واحدة"
+  ],
+  "fr": [
+   "Souris ou doigt",
+   "Touchez un bidon et relâchez : le canon pivote vers ce point et tire une balle"
+  ]
  },
  "meta": {
-  "en": {"title": "Smash Mania: knock the can pyramid down with eight balls | Box Games", "description": "A physics puzzle with one cannon, fifteen cans and a limited number of balls. Aim at the base, keep your stars, and clear the stack. Free in the browser."},
-  "ar": {"title": "Smash Mania: أَسقِط هرم العلب بثماني كرات فقط | Box Games", "description": "لغز فيزياء: مدفع واحد وخمسة عشر علبة وعدد محدود من الكرات. صوّب على القاعدة واحفظ نجومك. تُلاعب مجانًا في المتصفح على الهاتف والحاسوب."},
-  "fr": {"title": "Smash Mania : faites tomber la pyramide de bidons avec huit balles | Box Games", "description": "Un puzzle de physique : un canon, quinze bidons et un nombre limité de balles. Visez la base et gardez vos étoiles. Gratuit dans le navigateur."}
+  "en": {
+   "title": "Smash Mania: knock the can pyramid down with eight balls | Box Games",
+   "description": "A physics puzzle with one cannon, fifteen cans and a limited number of balls. Aim at the base, keep your stars, and clear the stack. Free in the browser."
+  },
+  "ar": {
+   "title": "Smash Mania: أَسقِط هرم العلب بثماني كرات فقط | Box Games",
+   "description": "لغز فيزياء: مدفع واحد وخمسة عشر علبة وعدد محدود من الكرات. صوّب على القاعدة واحفظ نجومك. تُلاعب مجانًا في المتصفح على الهاتف والحاسوب."
+  },
+  "fr": {
+   "title": "Smash Mania : faites tomber la pyramide de bidons avec huit balles | Box Games",
+   "description": "Un puzzle de physique : un canon, quinze bidons et un nombre limité de balles. Visez la base et gardez vos étoiles. Gratuit dans le navigateur."
+  }
  },
  "article": {
   "ar": [
-   {"h2": "ما هي Smash Mania", "p": ["لعبة ألغاز فيزيائية قصيرة: مدفع صغير في أسفل الشاشة، وهرم من العلب الزرقاء يقف على منصة خشبية في منتصف الملعب. المطلوب إسقاط العلب بكرات محدودة العدد، والعدّاد في أعلى اليمين يخبرك بكم بقي منها. لا مؤقت يطاردك في المرحلة الأولى ولا خريطة معقدة: شاشة واحدة، وهدف واحد، ومحاولة تُقاس بالكرات لا بالثواني. اللعبة من نشر GameMonetize وتعمل في المتصفح مباشرة، بلا تحميل ولا حساب."]},
-   {"h2": "أول ما تُفتح اللعبة: شاشة المرحلة الأولى", "p": ["تظهر الشاشة ليلًا: قلعة مضاءة في الخلف، وقمر كبير على اليمين، وأشجار وأزهار وحجارة على العشب. في أسفل المنتصف مدفع أزرق بخطوط ذهبية، وفوقه هرم من خمسة صفوف من العلب على منصة خشبية مرتفعة على عمود. في أعلى اليسار زر التوقف وكلمة Easy، وفي الوسط لوحة مكتوب عليها Level 1 وتحتها ثلاث نجوم، وفي اليمين عدّاد الكرات وشريط صغير مكتوب عليه 15 left. أسفل اليسار ثلاث أزرار دائرية: قنبلة وصاروخ ودرع، وكلها بصفر. أسفل اليمين زر TAP تحيط به علامة تصويب. وأول سطر إرشاد يظهر على الشاشة: «Touch a can and release to fire»."]},
-   {"h2": "التحكم كله في حركة واحدة", "p": ["لا أسهم ولا مفاتيح. تضغط بإصبعك أو بالماوس على العلبة التي تريدها وتُفلت، فيدور المدفع نحو نقطة الضغط وتنطلق كرة. جرّبت الضغط على العلبة العليا فدار المدفع إلى اليمين، ونزل عدّاد الكرات من ثمانية إلى سبعة، ثم كرّرت الضغط ثلاث مرات فنزل العدّاد إلى أربعة. أي أن كل ضغطة تُحسب كرة كاملة، سواء أصابت أم أخطأت. هذا هو الفارق بين لعبة تصويب عادية ولغز: الطلقة مورد، لا مجرد فعل."]},
-   {"h2": "الرقمان في أعلى اليمين", "p": ["هناك عدّادان لا عدّاد واحد. الأول دائرة سوداء بجانبها رقم يبدأ من ثمانية، وهو عدد الكرات الباقية، وقد نزل عندي 8 ثم 7 ثم 4 ثم 3 ثم 2 حتى صفر. الثاني شريط صغير مكتوب عليه «15 left»، بقي ثابتًا خلال الجلسة القصيرة، وأرجّح أنه عدد العلب الباقية في المرحلة، لأن شاشة النهاية قالت «15 blocks left» بعد أن استهلكت الكرات كلها دون أن تسقط علبة واحدة. لم أتحقق من ذلك بيقين، وأذكره كما ظهر على الشاشة."]},
-   {"h2": "النجوم الثلاث ليست زينة", "p": ["تحت لوحة Level 1 ثلاث نجوم صفراء. بعد أول طلقة أخطأت الهرم تحوّلت نجمة إلى اللون الرمادي، ثم بقيت اثنتان. هذا يعني أن النجوم تُحسب على الدقة: كل كرة تذهب هدرًا تكلّفك نجمة، ومن يريد ثلاث نجوم عليه أن يُسقط العلب بأقل عدد ممكن من الكرات. صار للهدف وجهان: إسقاط الهرم أولًا، ثم إسقاطه باقتصاد."]},
-   {"h2": "القنبلة والصاروخ والدرع", "p": ["في أسفل الشاشة ثلاث قدرات: قنبلة سوداء، وصاروخ أحمر، ودرع أزرق، وكل واحدة تحمل علامة X0، أي أن الرصيد صفر. لم أستطع استخدام أي منها في المرحلة الأولى، وهذا منطقي في مستوى مُعلَّم بـ Easy: اللعبة تعرّفك على المدفع وحده أولًا، ثم تفتح القدرات في مراحل تالية أو عند جمعها. لم أصل إلى مرحلة تتيح استخدامها، فلا أدّعي كيف تعمل بالتفصيل."]},
-   {"h2": "شاشة النهاية: Try Again", "p": ["عندما وصل عدّاد الكرات إلى الصفر ظهرت لافتة حمراء مكتوب عليها GAME OVER، وتحتها شخصية كرة مدفع زرقاء حزينة على عجلات ذهبية. في اللوحة الزرقاء: «Try Again?» و«15 blocks left»، وصف قلوب 4/5، ومؤقت بدأ من 24:59 وينزل، وسطر «Next try: +1 extra ball». أسفلها ثلاثة أزرار: Retry أخضر، وHome أزرق، وشريط برتقالي مكتوب عليه «Continue +3 balls». أي أن اللعبة تعطيك مخرجين: إعادة المرحلة من البداية، أو متابعة بثلاث كرات إضافية."]},
-   {"h2": "ما تعلّمته من الجلسة الأولى", "p": ["أولًا، صوّب على قاعدة الهرم لا على قمته: الصف السفلي هو الذي يحمل ما فوقه، وإسقاط علبة من الأسفل قد يُسقط صفًا كاملًا. ثانيًا، الضغط على أعلى نقطة جعل الكرة تمر من فوق الهرم عندي، فخسرت كرة ونجمة في الوقت نفسه. ثالثًا، اقرأ العدّاد قبل كل طلقة: ثماني كرات لخمسة عشر علبة تعني أنك تحتاج إلى إسقاط أكثر من علبة بكل كرة، وهذا لا يحدث إلا بإسقاط جماعي لا بضربات فردية. رابعًا، لا تحاول تجربة القدرات في المرحلة الأولى، فرصيدها صفر."]},
-   {"h2": "لمن تناسب هذه اللعبة", "p": ["تناسب من يحب ألغاز الفيزياء القصيرة، ومن يلعب دقيقتين على الهاتف في وقت الانتظار: المرحلة واحدة، والهدف واضح، والمحاولة سريعة. لا تناسب من يبحث عن قصة أو تقدم طويل أو مواجهات. تعمل باللمس على الهاتف وبالماوس على الحاسوب، والوضع الأفقي هو الأنسب لأن الهرم والمدفع على طرفي الشاشة، وأي ضغط يقع خارج العلب يُحسب كرة ضائعة."]},
-   {"h2": "تفاصيل قبل أن تبدأ", "p": ["الناشر GameMonetize، واللعبة تعمل داخل المتصفح بمقاس 800×600 وتتوسّع لتملأ الشاشة. لا تحتاج تحميلًا ولا حسابًا. بين المحاولات تظهر إعلانات، وهي التي تجعل الانتظار أطول من اللعب نفسه أحيانًا؛ في الجلسة التي سجّلتها استغرق تخطّي الإعلان قبل المرحلة نحو دقيقة. والأهم أن المرحلة الأولى تعمل بمستوى Easy، فابدأ منه قبل أن ترفع الصعوبة، وتذكّر أن كل ضغطة على الشاشة تُحسب طلقة حتى لو لم تلمس علبة."]}
+   {
+    "h2": "ما هي Smash Mania",
+    "p": [
+     "لعبة ألغاز فيزيائية قصيرة: مدفع صغير في أسفل الشاشة، وهرم من العلب الزرقاء يقف على منصة خشبية في منتصف الملعب. المطلوب إسقاط العلب بكرات محدودة العدد، والعدّاد في أعلى اليمين يخبرك بكم بقي منها. لا مؤقت يطاردك في المرحلة الأولى ولا خريطة معقدة: شاشة واحدة، وهدف واحد، ومحاولة تُقاس بالكرات لا بالثواني. اللعبة من نشر GameMonetize وتعمل في المتصفح مباشرة، بلا تحميل ولا حساب."
+    ]
+   },
+   {
+    "h2": "أول ما تُفتح اللعبة: شاشة المرحلة الأولى",
+    "p": [
+     "تظهر الشاشة ليلًا: قلعة مضاءة في الخلف، وقمر كبير على اليمين، وأشجار وأزهار وحجارة على العشب. في أسفل المنتصف مدفع أزرق بخطوط ذهبية، وفوقه هرم من خمسة صفوف من العلب على منصة خشبية مرتفعة على عمود. في أعلى اليسار زر التوقف وكلمة Easy، وفي الوسط لوحة مكتوب عليها Level 1 وتحتها ثلاث نجوم، وفي اليمين عدّاد الكرات وشريط صغير مكتوب عليه 15 left. أسفل اليسار ثلاث أزرار دائرية: قنبلة وصاروخ ودرع، وكلها بصفر. أسفل اليمين زر TAP تحيط به علامة تصويب. وأول سطر إرشاد يظهر على الشاشة: «Touch a can and release to fire»."
+    ]
+   },
+   {
+    "h2": "التحكم كله في حركة واحدة",
+    "p": [
+     "لا أسهم ولا مفاتيح. تضغط بإصبعك أو بالماوس على العلبة التي تريدها وتُفلت، فيدور المدفع نحو نقطة الضغط وتنطلق كرة. جرّبت الضغط على العلبة العليا فدار المدفع إلى اليمين، ونزل عدّاد الكرات من ثمانية إلى سبعة، ثم كرّرت الضغط ثلاث مرات فنزل العدّاد إلى أربعة. أي أن كل ضغطة تُحسب كرة كاملة، سواء أصابت أم أخطأت. هذا هو الفارق بين لعبة تصويب عادية ولغز: الطلقة مورد، لا مجرد فعل."
+    ]
+   },
+   {
+    "h2": "الرقمان في أعلى اليمين",
+    "p": [
+     "هناك عدّادان لا عدّاد واحد. الأول دائرة سوداء بجانبها رقم يبدأ من ثمانية، وهو عدد الكرات الباقية، وقد نزل عندي 8 ثم 7 ثم 4 ثم 3 ثم 2 حتى صفر. الثاني شريط صغير مكتوب عليه «15 left»، بقي ثابتًا خلال الجلسة القصيرة، وأرجّح أنه عدد العلب الباقية في المرحلة، لأن شاشة النهاية قالت «15 blocks left» بعد أن استهلكت الكرات كلها دون أن تسقط علبة واحدة. لم أتحقق من ذلك بيقين، وأذكره كما ظهر على الشاشة."
+    ]
+   },
+   {
+    "h2": "النجوم الثلاث ليست زينة",
+    "p": [
+     "تحت لوحة Level 1 ثلاث نجوم صفراء. بعد أول طلقة أخطأت الهرم تحوّلت نجمة إلى اللون الرمادي، ثم بقيت اثنتان. هذا يعني أن النجوم تُحسب على الدقة: كل كرة تذهب هدرًا تكلّفك نجمة، ومن يريد ثلاث نجوم عليه أن يُسقط العلب بأقل عدد ممكن من الكرات. صار للهدف وجهان: إسقاط الهرم أولًا، ثم إسقاطه باقتصاد."
+    ]
+   },
+   {
+    "h2": "القنبلة والصاروخ والدرع",
+    "p": [
+     "في أسفل الشاشة ثلاث قدرات: قنبلة سوداء، وصاروخ أحمر، ودرع أزرق، وكل واحدة تحمل علامة X0، أي أن الرصيد صفر. لم أستطع استخدام أي منها في المرحلة الأولى، وهذا منطقي في مستوى مُعلَّم بـ Easy: اللعبة تعرّفك على المدفع وحده أولًا، ثم تفتح القدرات في مراحل تالية أو عند جمعها. لم أصل إلى مرحلة تتيح استخدامها، فلا أدّعي كيف تعمل بالتفصيل."
+    ]
+   },
+   {
+    "h2": "شاشة النهاية: Try Again",
+    "p": [
+     "عندما وصل عدّاد الكرات إلى الصفر ظهرت لافتة حمراء مكتوب عليها GAME OVER، وتحتها شخصية كرة مدفع زرقاء حزينة على عجلات ذهبية. في اللوحة الزرقاء: «Try Again?» و«15 blocks left»، وصف قلوب 4/5، ومؤقت بدأ من 24:59 وينزل، وسطر «Next try: +1 extra ball». أسفلها ثلاثة أزرار: Retry أخضر، وHome أزرق، وشريط برتقالي مكتوب عليه «Continue +3 balls». أي أن اللعبة تعطيك مخرجين: إعادة المرحلة من البداية، أو متابعة بثلاث كرات إضافية."
+    ]
+   },
+   {
+    "h2": "ما تعلّمته من الجلسة الأولى",
+    "p": [
+     "أولًا، صوّب على قاعدة الهرم لا على قمته: الصف السفلي هو الذي يحمل ما فوقه، وإسقاط علبة من الأسفل قد يُسقط صفًا كاملًا. ثانيًا، الضغط على أعلى نقطة جعل الكرة تمر من فوق الهرم عندي، فخسرت كرة ونجمة في الوقت نفسه. ثالثًا، اقرأ العدّاد قبل كل طلقة: ثماني كرات لخمسة عشر علبة تعني أنك تحتاج إلى إسقاط أكثر من علبة بكل كرة، وهذا لا يحدث إلا بإسقاط جماعي لا بضربات فردية. رابعًا، لا تحاول تجربة القدرات في المرحلة الأولى، فرصيدها صفر."
+    ]
+   },
+   {
+    "h2": "لمن تناسب هذه اللعبة",
+    "p": [
+     "تناسب من يحب ألغاز الفيزياء القصيرة، ومن يلعب دقيقتين على الهاتف في وقت الانتظار: المرحلة واحدة، والهدف واضح، والمحاولة سريعة. لا تناسب من يبحث عن قصة أو تقدم طويل أو مواجهات. تعمل باللمس على الهاتف وبالماوس على الحاسوب، والوضع الأفقي هو الأنسب لأن الهرم والمدفع على طرفي الشاشة، وأي ضغط يقع خارج العلب يُحسب كرة ضائعة."
+    ]
+   },
+   {
+    "h2": "تفاصيل قبل أن تبدأ",
+    "p": [
+     "الناشر GameMonetize، واللعبة تعمل داخل المتصفح بمقاس 800×600 وتتوسّع لتملأ الشاشة. لا تحتاج تحميلًا ولا حسابًا. بين المحاولات تظهر إعلانات، وهي التي تجعل الانتظار أطول من اللعب نفسه أحيانًا؛ في الجلسة التي سجّلتها استغرق تخطّي الإعلان قبل المرحلة نحو دقيقة. والأهم أن المرحلة الأولى تعمل بمستوى Easy، فابدأ منه قبل أن ترفع الصعوبة، وتذكّر أن كل ضغطة على الشاشة تُحسب طلقة حتى لو لم تلمس علبة."
+    ]
+   }
   ],
   "en": [
-   {"h2": "What Smash Mania is", "p": ["A short physics puzzle: a small cannon at the bottom of the screen, a pyramid of fifteen blue cans on a wooden platform in the middle, and a limited number of balls to bring the stack down. There is no clock chasing you in level one and no map to read. One screen, one target, and an attempt measured in balls rather than seconds. It is published by GameMonetize and runs in the browser with no download and no account.", "The whole game is built around a single tension: you have fewer balls than cans, so a straight shot at one can is almost always the wrong move."]},
-   {"h2": "The first screen, in detail", "p": ["The scene is a night garden: a lit castle behind, a large moon on the right, trees and flowers over the grass. The cannon sits bottom centre, blue with gold bands. Above it the stack rises in five rows on a platform held by a post. Top left is a pause button and the word Easy. Top centre is a plaque reading Level 1 with three stars under it. Top right holds the ball counter and a small bar reading 15 left. Bottom left has three round power-up buttons, a bomb, a rocket and a shield, all marked X0. Bottom right is a TAP button inside a crosshair. The first hint on screen reads «Touch a can and release to fire»."]},
-   {"h2": "One control: touch a can and release", "p": ["There are no arrows and no keys. You press on the can you want and let go; the cannon swings toward that point and fires one ball. Pressing near the top of the stack turned the cannon to the right and took the counter from eight to seven, and three more presses took it to four. Every press costs a full ball whether it hits or misses, which is what turns a shooting gallery into a puzzle: the shot is a resource."]},
-   {"h2": "The two counters at the top right", "p": ["There are two readouts, not one. A black ball with a number beside it starts at eight and counts your remaining shots; mine went 8, 7, 4, 3, 2, then zero. Under it a small bar reads «15 left» and stayed unchanged through the short session. My reading is that it counts the cans still standing, because the end panel said «15 blocks left» after every ball was gone and not one can had fallen. I did not confirm that, and I am reporting it as it appeared."]},
-   {"h2": "The three stars and the empty power-ups", "p": ["Three yellow stars sit under the level plaque. After my first ball missed the stack, one star turned grey and two stayed lit. Stars are a precision score: every wasted ball costs one, so three stars means clearing the stack with the fewest shots. The three power-ups bottom left, bomb, rocket and shield, each carry X0 in level one. None could be used, which fits a level labelled Easy: the game teaches the cannon first and opens the extras later or through pickups."]},
-   {"h2": "Game over, and what it tells you", "p": ["When the counter reached zero a red GAME OVER banner appeared over a sad blue cannonball character on gold wheels. The blue panel reads «Try Again?» and «15 blocks left», with a heart row at 4/5, a timer that started at 24:59 and counts down, and the line «Next try: +1 extra ball». Under it sit a green Retry button, a blue Home button and an orange «Continue +3 balls» bar, so you can restart the level or carry on with three extra shots.", "Two practical lessons from that session. Aim at the base row, not the top: the bottom row carries everything above it, and one can knocked out from underneath can take a whole row with it. And read the counter before every shot, because eight balls against fifteen cans means you need more than one can per ball, which only happens with a collapse rather than single hits."]}
+   {
+    "h2": "What Smash Mania is",
+    "p": [
+     "A short physics puzzle: a small cannon at the bottom of the screen, a pyramid of fifteen blue cans on a wooden platform in the middle, and a limited number of balls to bring the stack down. There is no clock chasing you in level one and no map to read. One screen, one target, and an attempt measured in balls rather than seconds. It is published by GameMonetize and runs in the browser with no download and no account.",
+     "The whole game is built around a single tension: you have fewer balls than cans, so a straight shot at one can is almost always the wrong move."
+    ]
+   },
+   {
+    "h2": "The first screen, in detail",
+    "p": [
+     "The scene is a night garden: a lit castle behind, a large moon on the right, trees and flowers over the grass. The cannon sits bottom centre, blue with gold bands. Above it the stack rises in five rows on a platform held by a post. Top left is a pause button and the word Easy. Top centre is a plaque reading Level 1 with three stars under it. Top right holds the ball counter and a small bar reading 15 left. Bottom left has three round power-up buttons, a bomb, a rocket and a shield, all marked X0. Bottom right is a TAP button inside a crosshair. The first hint on screen reads «Touch a can and release to fire»."
+    ]
+   },
+   {
+    "h2": "One control: touch a can and release",
+    "p": [
+     "There are no arrows and no keys. You press on the can you want and let go; the cannon swings toward that point and fires one ball. Pressing near the top of the stack turned the cannon to the right and took the counter from eight to seven, and three more presses took it to four. Every press costs a full ball whether it hits or misses, which is what turns a shooting gallery into a puzzle: the shot is a resource."
+    ]
+   },
+   {
+    "h2": "The two counters at the top right",
+    "p": [
+     "There are two readouts, not one. A black ball with a number beside it starts at eight and counts your remaining shots; mine went 8, 7, 4, 3, 2, then zero. Under it a small bar reads «15 left» and stayed unchanged through the short session. My reading is that it counts the cans still standing, because the end panel said «15 blocks left» after every ball was gone and not one can had fallen. I did not confirm that, and I am reporting it as it appeared."
+    ]
+   },
+   {
+    "h2": "The three stars and the empty power-ups",
+    "p": [
+     "Three yellow stars sit under the level plaque. After my first ball missed the stack, one star turned grey and two stayed lit. Stars are a precision score: every wasted ball costs one, so three stars means clearing the stack with the fewest shots. The three power-ups bottom left, bomb, rocket and shield, each carry X0 in level one. None could be used, which fits a level labelled Easy: the game teaches the cannon first and opens the extras later or through pickups."
+    ]
+   },
+   {
+    "h2": "Game over, and what it tells you",
+    "p": [
+     "When the counter reached zero a red GAME OVER banner appeared over a sad blue cannonball character on gold wheels. The blue panel reads «Try Again?» and «15 blocks left», with a heart row at 4/5, a timer that started at 24:59 and counts down, and the line «Next try: +1 extra ball». Under it sit a green Retry button, a blue Home button and an orange «Continue +3 balls» bar, so you can restart the level or carry on with three extra shots.",
+     "Two practical lessons from that session. Aim at the base row, not the top: the bottom row carries everything above it, and one can knocked out from underneath can take a whole row with it. And read the counter before every shot, because eight balls against fifteen cans means you need more than one can per ball, which only happens with a collapse rather than single hits."
+    ]
+   },
+   {
+    "h2": "Use the first shot to check your aim",
+    "p": [
+     "In my attempt, the shot counter dropped from eight to seven and one of the three stars dimmed, yet the stack did not lose a can. That is a useful distinction: seeing the cannon turn means the touch was registered, while a shot that counts against your supply can still sail past the stack. Try a clearly visible can first and watch where the ball goes before you spend another shot. At the end my panel still showed fifteen blocks left, so the number on that panel was a better test of progress than whether I had seen a ball leave the cannon."
+    ]
+   }
   ],
   "fr": [
-   {"h2": "Ce qu'est Smash Mania", "p": ["Un court puzzle de physique : un petit canon en bas de l'écran, une pyramide de quinze bidons bleus sur une plateforme en bois au milieu, et un nombre limité de balles pour la faire tomber. Aucun chronomètre ne vous poursuit au premier niveau et il n'y a pas de carte à lire. Un écran, une cible, et une tentative qui se compte en balles plutôt qu'en secondes. Le jeu est publié par GameMonetize et tourne dans le navigateur, sans téléchargement ni compte.", "Tout repose sur une seule tension : vous avez moins de balles que de bidons, donc viser un seul bidon est presque toujours le mauvais choix."]},
-   {"h2": "Le premier écran en détail", "p": ["La scène est un jardin de nuit : un château éclairé derrière, une grande lune à droite, des arbres et des fleurs sur l'herbe. Le canon est en bas au centre, bleu à bandes dorées. Au-dessus, la pile monte en cinq rangées sur une plateforme portée par un poteau. En haut à gauche, un bouton pause et le mot Easy. En haut au centre, une plaque Level 1 avec trois étoiles dessous. En haut à droite, le compteur de balles et une petite barre marquée 15 left. En bas à gauche, trois boutons ronds, bombe, fusée et bouclier, tous à X0. En bas à droite, un bouton TAP dans un réticule. La première consigne affichée est « Touch a can and release to fire »."]},
-   {"h2": "Un seul contrôle : toucher et relâcher", "p": ["Pas de flèches, pas de touches. Vous appuyez sur le bidon visé et vous relâchez ; le canon pivote vers ce point et tire une balle. Un appui près du haut de la pile a fait tourner le canon vers la droite et fait passer le compteur de huit à sept, puis trois appuis l'ont amené à quatre. Chaque appui coûte une balle entière, qu'il touche ou non : c'est ce qui transforme un jeu de tir en puzzle, le tir est une ressource."]},
-   {"h2": "Les deux compteurs en haut à droite", "p": ["Il y a deux affichages, pas un. Une balle noire avec un chiffre commence à huit et compte les tirs restants ; chez moi 8, puis 7, 4, 3, 2 et zéro. Dessous, une petite barre indique « 15 left » et n'a pas bougé pendant la courte session. Je pense qu'elle compte les bidons encore debout, car le panneau de fin affichait « 15 blocks left » alors que toutes les balles étaient parties sans qu'un seul bidon tombe. Je ne l'ai pas vérifié, et je le rapporte tel qu'il apparaît."]},
-   {"h2": "Les trois étoiles et les bonus vides", "p": ["Trois étoiles jaunes sont sous la plaque du niveau. Après ma première balle manquée, une étoile est devenue grise et deux sont restées allumées. Les étoiles mesurent la précision : chaque balle perdue en coûte une, et trois étoiles supposent de vider la pile avec le minimum de tirs. Les trois bonus en bas à gauche, bombe, fusée et bouclier, affichent tous X0 au premier niveau. Aucun n'était utilisable, ce qui convient à un niveau marqué Easy : le jeu apprend d'abord le canon et ouvre les bonus plus tard."]},
-   {"h2": "La fin de partie et ce qu'elle apprend", "p": ["Quand le compteur est arrivé à zéro, une bannière rouge GAME OVER est apparue au-dessus d'un boulet bleu triste sur roues dorées. Le panneau bleu affiche « Try Again? » et « 15 blocks left », une rangée de cœurs à 4/5, un chronomètre parti de 24:59 qui décompte, et la ligne « Next try: +1 extra ball ». Dessous, un bouton vert Retry, un bouton bleu Home et une barre orange « Continue +3 balls » : vous pouvez reprendre le niveau ou continuer avec trois tirs de plus.", "Deux leçons pratiques de cette session. Visez la rangée du bas et non le sommet : c'est elle qui porte tout le reste, et un bidon retiré dessous peut emporter une rangée entière. Et lisez le compteur avant chaque tir, car huit balles pour quinze bidons demandent plus d'un bidon par balle, ce qui n'arrive qu'avec un effondrement, pas avec des tirs isolés."]}
+   {
+    "h2": "Ce qu'est Smash Mania",
+    "p": [
+     "Un court puzzle de physique : un petit canon en bas de l'écran, une pyramide de quinze bidons bleus sur une plateforme en bois au milieu, et un nombre limité de balles pour la faire tomber. Aucun chronomètre ne vous poursuit au premier niveau et il n'y a pas de carte à lire. Un écran, une cible, et une tentative qui se compte en balles plutôt qu'en secondes. Le jeu est publié par GameMonetize et tourne dans le navigateur, sans téléchargement ni compte.",
+     "Tout repose sur une seule tension : vous avez moins de balles que de bidons, donc viser un seul bidon est presque toujours le mauvais choix."
+    ]
+   },
+   {
+    "h2": "Le premier écran en détail",
+    "p": [
+     "La scène est un jardin de nuit : un château éclairé derrière, une grande lune à droite, des arbres et des fleurs sur l'herbe. Le canon est en bas au centre, bleu à bandes dorées. Au-dessus, la pile monte en cinq rangées sur une plateforme portée par un poteau. En haut à gauche, un bouton pause et le mot Easy. En haut au centre, une plaque Level 1 avec trois étoiles dessous. En haut à droite, le compteur de balles et une petite barre marquée 15 left. En bas à gauche, trois boutons ronds, bombe, fusée et bouclier, tous à X0. En bas à droite, un bouton TAP dans un réticule. La première consigne affichée est « Touch a can and release to fire »."
+    ]
+   },
+   {
+    "h2": "Un seul contrôle : toucher et relâcher",
+    "p": [
+     "Pas de flèches, pas de touches. Vous appuyez sur le bidon visé et vous relâchez ; le canon pivote vers ce point et tire une balle. Un appui près du haut de la pile a fait tourner le canon vers la droite et fait passer le compteur de huit à sept, puis trois appuis l'ont amené à quatre. Chaque appui coûte une balle entière, qu'il touche ou non : c'est ce qui transforme un jeu de tir en puzzle, le tir est une ressource."
+    ]
+   },
+   {
+    "h2": "Les deux compteurs en haut à droite",
+    "p": [
+     "Il y a deux affichages, pas un. Une balle noire avec un chiffre commence à huit et compte les tirs restants ; chez moi 8, puis 7, 4, 3, 2 et zéro. Dessous, une petite barre indique « 15 left » et n'a pas bougé pendant la courte session. Je pense qu'elle compte les bidons encore debout, car le panneau de fin affichait « 15 blocks left » alors que toutes les balles étaient parties sans qu'un seul bidon tombe. Je ne l'ai pas vérifié, et je le rapporte tel qu'il apparaît."
+    ]
+   },
+   {
+    "h2": "Les trois étoiles et les bonus vides",
+    "p": [
+     "Trois étoiles jaunes sont sous la plaque du niveau. Après ma première balle manquée, une étoile est devenue grise et deux sont restées allumées. Les étoiles mesurent la précision : chaque balle perdue en coûte une, et trois étoiles supposent de vider la pile avec le minimum de tirs. Les trois bonus en bas à gauche, bombe, fusée et bouclier, affichent tous X0 au premier niveau. Aucun n'était utilisable, ce qui convient à un niveau marqué Easy : le jeu apprend d'abord le canon et ouvre les bonus plus tard."
+    ]
+   },
+   {
+    "h2": "La fin de partie et ce qu'elle apprend",
+    "p": [
+     "Quand le compteur est arrivé à zéro, une bannière rouge GAME OVER est apparue au-dessus d'un boulet bleu triste sur roues dorées. Le panneau bleu affiche « Try Again? » et « 15 blocks left », une rangée de cœurs à 4/5, un chronomètre parti de 24:59 qui décompte, et la ligne « Next try: +1 extra ball ». Dessous, un bouton vert Retry, un bouton bleu Home et une barre orange « Continue +3 balls » : vous pouvez reprendre le niveau ou continuer avec trois tirs de plus.",
+     "Deux leçons pratiques de cette session. Visez la rangée du bas et non le sommet : c'est elle qui porte tout le reste, et un bidon retiré dessous peut emporter une rangée entière. Et lisez le compteur avant chaque tir, car huit balles pour quinze bidons demandent plus d'un bidon par balle, ce qui n'arrive qu'avec un effondrement, pas avec des tirs isolés."
+    ]
+   },
+   {
+    "h2": "Ce que le premier lancer permet de vérifier",
+    "p": [
+     "Lors de mon essai, le compteur est passé de huit à sept et l'une des trois étoiles s'est éteinte, mais aucune boîte n'est tombée. Le canon avait bien pivoté : le jeu avait donc pris le geste en compte, sans que le projectile touche la pile. Visez d'abord une boîte dont vous voyez bien les contours et regardez où passe la balle avant de relâcher un deuxième tir. À la fin de mon essai, l'écran indiquait encore quinze blocs. Ce chiffre vous dit ce qu'il reste réellement à faire, contrairement au nombre de tirs lancés. Ne confondez pas non plus les cœurs et les balles : les premiers apparaissent séparément sur l'écran de fin."
+    ]
+   }
   ]
  },
  "faq": {
-  "en": [["Is Smash Mania free?", "Yes, it plays free in the browser on Box Games with no download and no account."], ["How do I fire?", "Press on the can you want and release. The cannon turns toward that point and fires one ball."], ["How many balls do I get?", "The counter at the top right starts at eight in level one. Every press costs one, hit or miss."], ["What happens when the balls run out?", "A GAME OVER panel offers Retry for a fresh attempt, Home, or Continue +3 balls."]],
-  "ar": [["هل Smash Mania مجانية؟", "نعم، تُلاعب مجانًا في المتصفح على Box Games بلا تحميل ولا حساب."], ["كيف أطلق الكرة؟", "اضغط على العلبة التي تريدها وأفلت، فيدور المدفع نحو هذه النقطة وتنطلق كرة واحدة."], ["كم كرة عندي؟", "العدّاد في أعلى اليمين يبدأ من ثماني كرات في المرحلة الأولى، وكل ضغطة تكلّفك كرة سواء أصابت أم أخطأت."], ["ماذا يحدث عندما تنتهي الكرات؟", "تظهر لوحة GAME OVER فيها زر Retry لمحاولة جديدة، وزر Home، وشريط Continue +3 balls."]],
-  "fr": [["Smash Mania est-il gratuit ?", "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."], ["Comment tirer ?", "Appuyez sur le bidon visé et relâchez : le canon pivote vers ce point et tire une balle."], ["Combien de balles ?", "Le compteur en haut à droite part de huit au premier niveau. Chaque appui coûte une balle, touchée ou non."], ["Et quand il n'y a plus de balles ?", "Un panneau GAME OVER propose Retry, Home, ou Continue +3 balls."]]
+  "en": [
+   [
+    "Is Smash Mania free?",
+    "Yes, it plays free in the browser on Box Games with no download and no account."
+   ],
+   [
+    "How do I fire?",
+    "Press on the can you want and release. The cannon turns toward that point and fires one ball."
+   ],
+   [
+    "How many balls do I get?",
+    "The counter at the top right starts at eight in level one. Every press costs one, hit or miss."
+   ],
+   [
+    "What happens when the balls run out?",
+    "A GAME OVER panel offers Retry for a fresh attempt, Home, or Continue +3 balls."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Smash Mania مجانية؟",
+    "نعم، تُلاعب مجانًا في المتصفح على Box Games بلا تحميل ولا حساب."
+   ],
+   [
+    "كيف أطلق الكرة؟",
+    "اضغط على العلبة التي تريدها وأفلت، فيدور المدفع نحو هذه النقطة وتنطلق كرة واحدة."
+   ],
+   [
+    "كم كرة عندي؟",
+    "العدّاد في أعلى اليمين يبدأ من ثماني كرات في المرحلة الأولى، وكل ضغطة تكلّفك كرة سواء أصابت أم أخطأت."
+   ],
+   [
+    "ماذا يحدث عندما تنتهي الكرات؟",
+    "تظهر لوحة GAME OVER فيها زر Retry لمحاولة جديدة، وزر Home، وشريط Continue +3 balls."
+   ]
+  ],
+  "fr": [
+   [
+    "Smash Mania est-il gratuit ?",
+    "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Comment tirer ?",
+    "Appuyez sur le bidon visé et relâchez : le canon pivote vers ce point et tire une balle."
+   ],
+   [
+    "Combien de balles ?",
+    "Le compteur en haut à droite part de huit au premier niveau. Chaque appui coûte une balle, touchée ou non."
+   ],
+   [
+    "Et quand il n'y a plus de balles ?",
+    "Un panneau GAME OVER propose Retry, Home, ou Continue +3 balls."
+   ]
+  ]
  },
  "notes": "Facts from real play on the GameMonetize embed (13 Dec 2026): level 1 loads with the cannon bottom centre and a 5-row can stack on a platform; the hint reads 'Touch a can and release to fire'; each press turned the cannon and took the ball counter 8 -> 7 -> 4 -> 3 -> 2 -> 0; one star dimmed after a miss; the bomb/rocket/shield power-ups showed X0; at zero the GAME OVER panel appeared with '15 blocks left', hearts 4/5, a timer from 24:59 and 'Next try: +1 extra ball' plus Retry / Home / Continue +3 balls. In this session none of the eight balls knocked a can down. Live page title read from the embed itself: 'Smash Mania'."
 }

@@ -265,6 +265,12 @@
      "À ceux qui aiment les petits puzzles de logique et veulent un niveau en moins d'une minute : les règles tiennent en une phrase et la reprise est immédiate.",
      "Pas à ceux qui cherchent de l'action ou une histoire : il y a une décision par toucher et le jeu est calme par construction."
     ]
+   },
+   {
+    "h2": "Lire le trajet de la flèche rouge",
+    "p": [
+     "Dans la deuxième grille, repérez d'abord la pointe avant de regarder la couleur. La flèche rouge dessine un coude : son corps traverse une partie de la rangée supérieure avant de tourner. Les flèches cyan et orange pointent vers le haut. Pour choisir laquelle essayer, suivez du regard son couloir jusqu'au bord de la grille et cherchez la pièce qui l'occupe. Comparez ensuite le compteur avant et après le geste. Dans la première grille, il est passé de deux à zéro quand les deux pièces sont sorties : vous savez donc qu'une flèche a réellement quitté le plateau, même si l'animation est rapide."
+    ]
    }
   ]
  },
