@@ -59,7 +59,9 @@ def set_robots(path, value):
 def earned(slug):
     """True when the page passes the content gate in every language it is published in."""
     for lang in LANGS:
-        ok, problems, facts = preflight.check_lang(lang, slug)
+        # asked as a published page, so a hidden page cannot earn the flag by being hidden:
+        # the figure rule it is exempt from while hidden is the one this decides on
+        ok, problems, facts = preflight.check_lang(lang, slug, as_published=True)
         # the robots flag is what this script owns; every other problem is a content problem
         others = [p for p in problems if "robots" not in p]
         if others:

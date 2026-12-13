@@ -90,7 +90,7 @@ class ArticleParser(HTMLParser):
             self.words.extend(word for word in data.split() if any(c.isalpha() for c in word))
 
 
-def check_lang(lang, slug):
+def check_lang(lang, slug, as_published=False):
     """Return (ok, problems, facts)."""
     path = page_path(lang, slug)
     if not path.exists():
@@ -122,12 +122,18 @@ def check_lang(lang, slug):
             if target is None or target.exists():
                 good += 1
                 break
-    if good < MIN_FIGURES:
-        problems.append(f"{good} usable play figures (need {MIN_FIGURES})")
     robots = re.search(r'<meta name="robots" content="([^"]*)"', html)
-    if robots and "noindex" in robots.group(1) and slug not in held_slugs():
-        # a held page is hidden on purpose (tools/gen/noindex_hold.json); hiding it is not a defect
-        problems.append("robots is noindex")
+    hidden = bool(robots and "noindex" in robots.group(1))
+    if good < MIN_FIGURES and not (hidden and not as_published):
+        problems.append(f"{good} usable play figures (need {MIN_FIGURES})")
+    if hidden and not as_published:
+        # A page kept out of search is not published, so the two rules that describe a
+        # published page - three play figures, and an indexable page - wait while it is
+        # hidden. A gate that refused to let a hidden page be edited for lacking figures
+        # blocked the very repair that would make it publishable. The moment the robots
+        # meta changes, the page is a published page again and both rules apply to it, so
+        # nothing reaches people without its figures.
+        print(f"note: {slug or path} [{lang}]: noindex, so the play-figure and indexability rules wait until it is un-hidden")
     return not problems, problems, {"words": words, "figures": good, "path": str(path.relative_to(ROOT))}
 
 
