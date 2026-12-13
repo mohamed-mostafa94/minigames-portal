@@ -1,0 +1,262 @@
+{
+ "slug": "lawn-mower-puzzle",
+ "name": "Lawn Mower Puzzle",
+ "publisher": "GamePix",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://boxgames.online/play-ext/?u=https%3A%2F%2Fplay.gamepix.com%2Flawn-mower-puzzle%2Fembed%3Fsid%3D99N79&t=Lawn%20Mower%20Puzzle&w=800&h=600&l=en&nr=1",
+ "og_image": "https://boxgames.online/assets/shots/lawn-mower-puzzle-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/lawn-mower-puzzle-240.webp",
+  "120": "/assets/icons/v2/lawn-mower-puzzle-120.webp"
+ },
+ "lede": {
+  "en": "A red mower on a fenced field: tap a tile, the mower drives to it and cuts the row behind it. Clear the grass and the level ends with stars.",
+  "ar": "ماكينة قصّ حمراء على حقل مسوّر: اضغط بلاطة فتسير إليها وتقصّ الصفّ خلفها. أنهِ العشب فتنتهي المرحلة بالنجوم.",
+  "fr": "Une tondeuse rouge sur un champ clôturé : touchez une dalle, elle s'y rend et tond la ligne derrière elle. Finissez l'herbe et le niveau se termine avec des étoiles."
+ },
+ "controls": {
+  "en": [
+   "Mouse or finger",
+   "Tap a grass tile and the mower drives to it, cutting the row on the way"
+  ],
+  "ar": [
+   "الفأرة أو الإصبع",
+   "اضغط بلاطة عشب فتسير المكينة إليها وتقصّ الصفّ في الطريق"
+  ],
+  "fr": [
+   "Souris ou doigt",
+   "Touchez une dalle d'herbe : la tondeuse s'y rend en tondant la ligne"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Lawn Mower Puzzle: tap tiles to mow the field | Box Games",
+   "description": "A mowing puzzle on a fenced field: tap a grass tile, the mower drives to it and cuts the row. Twenty levels, three stars each."
+  },
+  "ar": {
+   "title": "Lawn Mower Puzzle: اضغط البلاطات لتقصّ الحقل | Box Games",
+   "description": "لغز قصّ عشب على حقل مسوّر: اضغط بلاطة فيسير الماكينة إليها ويقصّ الصفّ. عشرون مرحلة وثلاث نجوم."
+  },
+  "fr": {
+   "title": "Lawn Mower Puzzle : touchez les dalles pour tondre le champ | Box Games",
+   "description": "Un puzzle de tonte sur un champ clôturé : touchez une dalle, la tondeuse s'y rend et tond la ligne. Vingt niveaux, trois étoiles."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Lawn Mower Puzzle is",
+    "p": [
+     "Lawn Mower Puzzle is a puzzle about cutting grass. A red mower sits on a fenced field of grass tiles, and every tile has to be reached with the mower before the level is done. Clear the field and the level closes with a star panel.",
+     "It runs in the browser with no download and no account. The board is a flat cartoon farm: a windmill on the left, a red barn, two white silos on the right, and sheep wandering across the grass in front of the fence."
+    ]
+   },
+   {
+    "h2": "The first board is one row",
+    "p": [
+     "Level 1 is a single row of eight tiles behind a wooden fence. The mower starts at the left end on the tile marked START, a hand cursor points at the tile on the far right, and the badge in the top-left corner reads 1.",
+     "The right side of the screen holds a tall green progress bar with three gold star slots. On the left sit three round buttons: an orange undo arrow, a green grid that opens the level list, and a pink pause."
+    ]
+   },
+   {
+    "h2": "Tapping a tile is the whole control",
+    "p": [
+     "You tap a tile and the mower drives to it, cutting the grass on the way. Cut tiles turn flat green; the ones still waiting keep their tufts of grass and the small white flowers. A thin line follows the mower along the row, so the path it took stays visible.",
+     "That is the whole interaction. There is nothing to drag and no button to confirm: one tap moves the mower and cuts the row between where it stood and where you tapped."
+    ]
+   },
+   {
+    "h2": "The panel at the end of a level",
+    "p": [
+     "When the last tile is cut, a white panel covers the board: a red mower icon on a green square, the words NEXT LEVEL, three gold stars and an orange play button. Level 1 finished with all three stars filled on my run, and the play button was the way on to the next board.",
+     "Behind the panel the field is quiet again and the green bar on the right is full from the bottom to the top."
+    ]
+   },
+   {
+    "h2": "Level 2 opens the board up",
+    "p": [
+     "The second board is a rectangle of six columns and four rows, and the middle two rows are stacked with round hay bales instead of grass. The mower starts at the left edge of the third row, so the route is no longer one straight line across.",
+     "The level list is a grid of twenty tiles, five across and four down. Level 1 carried its three stars, level 2 stood open with its number showing, and every tile after it wore a padlock. A back arrow sits in the bottom-left corner and a red RESET PROGRESS button in the bottom-right."
+    ]
+   },
+   {
+    "h2": "Progress stays in the browser",
+    "p": [
+     "Coming back to the game later in the same browser, level 1 still showed three stars and level 2 was still unlocked, so progress is kept between visits rather than reset on every load. The level list is where that record lives, and it is the first thing the green grid button opens.",
+     "A sound button sits in the top-right corner of every screen, and the title screen carries a small round info button in the bottom-right."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Lawn Mower Puzzle suits someone who likes a small, quiet puzzle with a visible goal. There is no timer on the boards I played, no enemy and no score to chase: the field is the puzzle, and the stars are the only record of how the visit went."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي Lawn Mower Puzzle",
+    "p": [
+     "Lawn Mower Puzzle لعبة ألغاز عن قصّ العشب. ماكينة قصّ حمراء تقف على حقل مسوّر من بلاطات العشب، ولا تنتهي المرحلة إلا بعد الوصول إلى كل بلاطة بالماكينة. وحين يُقصّ الحقل كله تُغلق المرحلة بلوحة النجوم.",
+     "تعمل في المتصفح بدون تحميل وبدون حساب. اللوحة مزرعة كرتونية مسطّحة: طاحونة هواء على اليسار، ومخزن أحمر، وصومعتان بيضاوان على اليمين، وأغنام تتجوّل على العشب أمام السور."
+    ]
+   },
+   {
+    "h2": "أول لوحة صفّ واحد",
+    "p": [
+     "المرحلة الأولى صفّ واحد من ثماني بلاطات خلف سور خشبي. تبدأ الماكينة عند الطرف الأيسر على البلاطة المكتوب عليها START، ويشير مؤشر يد إلى البلاطة في أقصى اليمين، والرقم 1 في الشريط الأعلى يسارًا.",
+     "على يمين الشاشة شريط تقدّم أخضر طويل فيه ثلاثة مواضع لنجوم ذهبية. وعلى اليسار ثلاثة أزرار دائرية: سهم تراجع برتقالي، وشبكة خضراء تفتح قائمة المراحل، وزر إيقاف وردي."
+    ]
+   },
+   {
+    "h2": "الضغط على البلاطة هو التحكم كله",
+    "p": [
+     "تضغط على بلاطة فتسير الماكينة إليها وتقصّ العشب في الطريق. البلاطة المقصوصة تصير خضراء مسطّحة، والتي لم تُقصّ بعد تبقى فيها خصلات العشب والزهور البيضاء الصغيرة. ويُرسم خط رفيع خلف الماكينة على طول الصف، فيبقى المسار الذي سلكته ظاهرًا.",
+     "هذا هو التفاعل كله. لا شيء يُسحب ولا زرّ تأكيد: ضغطة واحدة تحرّك الماكينة وتقصّ ما بين موضعها والبلاطة التي ضغطتها.",
+     "الماكينة مرسومة من الجانب: جسم أحمر ومقعد برتقالي ومقبض أسود مطويّ إلى الخلف، وتستدير لتنظر إلى جهة سيرها، وهذا هو الدليل الوحيد على أن الضغطة قُبلت."
+    ]
+   },
+   {
+    "h2": "لوحة نهاية المرحلة",
+    "p": [
+     "حين تُقصّ آخر بلاطة تغطّي اللوحة لوحة بيضاء: أيقونة ماكينة حمراء على مربّع أخضر، وعبارة NEXT LEVEL، وثلاثة نجوم ذهبية، وزر تشغيل برتقالي. في تجربتي انتهت المرحلة الأولى وقد امتلأت النجوم الثلاثة، وكان زر التشغيل هو الطريق إلى اللوحة التالية.",
+     "وخلف اللوحة يعود الحقل هادئًا ويمتلئ الشريط الأخضر على اليمين من الأسفل إلى الأعلى."
+    ]
+   },
+   {
+    "h2": "المرحلة الثانية توسّع اللوحة",
+    "p": [
+     "اللوحة الثانية مستطيل من ستة أعمدة وأربعة صفوف، والصفّان الأوسطان مملوءان ببالات قشّ مستديرة بدل العشب. تبدأ الماكينة عند الحدّ الأيسر من الصفّ الثالث، فلم يبقَ الطريق خطًّا مستقيمًا واحدًا.",
+     "قائمة المراحل شبكة من عشرين بلاطة، خمسة في العرض وأربعة في الطول. المرحلة الأولى تحمل نجومها الثلاثة، والثانية مفتوحة ويظهر رقمها، وكل بلاطة بعدها عليها قفل. وفي الأسفل يسارًا سهم رجوع، وفي الأسفل يمينًا زر أحمر مكتوب عليه RESET PROGRESS."
+    ]
+   },
+   {
+    "h2": "التقدّم يبقى في المتصفح",
+    "p": [
+     "حين عدت إلى اللعبة لاحقًا في المتصفح نفسه كانت المرحلة الأولى ما زالت تحمل ثلاث نجوم والثانية ما زالت مفتوحة، فالتقدّم محفوظ بين الزيارات ولا يُصفَّر مع كل تحميل. وقائمة المراحل هي مكان هذا السجلّ، وهي أول ما يفتحه زر الشبكة الخضراء.",
+     "زر الصوت في أعلى اليمين في كل الشاشات، وشاشة العنوان فيها زر معلومات صغير دائري في أسفل اليمين. وشاشة العنوان نفسها زر تشغيل كبير تحت اسم اللعبة، والماكينة واقفة في مقدّمة الصورة والأغنام حولها."
+    ]
+   },
+   {
+    "h2": "لمن تناسبها",
+    "p": [
+     "Lawn Mower Puzzle تناسب من يحب لغزًا صغيرًا هادئًا وله هدف ظاهر. لا مؤقّت في اللوحات التي لعبتها، ولا عدوّ ولا نقاط تُلاحَق: الحقل هو اللغز، والنجوم هي السجلّ الوحيد لسير الزيارة.",
+     "وهي لا تطلب من اللاعب كثيرًا. ضغطة واحدة تفعل كل شيء، فالهاتف وسيلة لعب جيدة كالحاسوب، والمرحلة تنتهي بمجرّد الانتهاء من العشب.",
+     "ويظهر رقم المرحلة في الشريط الأسود أعلى اليسار في كل لوحة، فتعرف أين أنت من العشرين دون فتح القائمة. وحين تنتهي المرحلة يعيدك زر التشغيل في اللوحة البيضاء إلى اللوحة التالية مباشرة.",
+     "وحول اللوحة مؤثّرات صغيرة لا تغيّر شيئًا في الحل: الأغنام تمشي على العشب أمام السور، والسحاب يتحرّك في سماء فاتحة، والطاحونة واقفة في أقصى اليسار. أما ما يهمّ فعليًا فهو عدد البلاطات المتبقّية، ويُقرأ من البلاطات نفسها: كل بلاطة ما زالت فيها خصلات عشب فهي باقية."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Lawn Mower Puzzle",
+    "p": [
+     "Lawn Mower Puzzle est un jeu de réflexion sur la tonte. Une tondeuse rouge se tient sur un champ clôturé de dalles d'herbe, et chaque dalle doit être atteinte par la tondeuse avant la fin du niveau. Une fois le champ tondu, le niveau se ferme sur un panneau d'étoiles.",
+     "Il tourne dans le navigateur, sans téléchargement ni compte. Le plateau est une ferme cartoon à plat : un moulin à vent à gauche, une grange rouge, deux silos blancs à droite, et des moutons qui se promènent sur l'herbe devant la clôture."
+    ]
+   },
+   {
+    "h2": "Le premier plateau tient sur une ligne",
+    "p": [
+     "Le niveau 1 est une seule ligne de huit dalles derrière une clôture en bois. La tondeuse part à l'extrémité gauche, sur la dalle marquée START, un curseur en forme de main pointe la dalle de l'extrême droite, et la pastille en haut à gauche affiche 1.",
+     "À droite de l'écran se dresse une longue barre de progression verte avec trois emplacements d'étoiles dorées. À gauche se trouvent trois boutons ronds : une flèche d'annulation orange, une grille verte qui ouvre la liste des niveaux et une pause rose."
+    ]
+   },
+   {
+    "h2": "Toucher une dalle, c'est toute la commande",
+    "p": [
+     "On touche une dalle et la tondeuse s'y rend en tondant l'herbe sur le chemin. Les dalles tondues deviennent vert uni ; celles qui attendent gardent leurs touffes d'herbe et leurs petites fleurs blanches. Un trait fin suit la tondeuse le long de la ligne, si bien que le trajet reste visible.",
+     "C'est tout l'échange. Rien à faire glisser et aucun bouton de confirmation : un toucher déplace la tondeuse et tond la ligne entre sa position et la dalle touchée."
+    ]
+   },
+   {
+    "h2": "Le panneau de fin de niveau",
+    "p": [
+     "Quand la dernière dalle est tondue, un panneau blanc recouvre le plateau : une icône de tondeuse rouge sur un carré vert, les mots NEXT LEVEL, trois étoiles dorées et un bouton de lecture orange. Dans ma partie, le niveau 1 s'est terminé avec les trois étoiles remplies, et le bouton de lecture menait au plateau suivant."
+    ]
+   },
+   {
+    "h2": "Le niveau 2 ouvre le plateau",
+    "p": [
+     "Le deuxième plateau est un rectangle de six colonnes et quatre lignes, et les deux lignes du milieu sont chargées de bottes de foin rondes à la place de l'herbe. La tondeuse part au bord gauche de la troisième ligne, donc le trajet n'est plus une seule ligne droite.",
+     "La liste des niveaux est une grille de vingt dalles, cinq en largeur et quatre en hauteur. Le niveau 1 portait ses trois étoiles, le niveau 2 restait ouvert avec son numéro visible, et chaque dalle suivante portait un cadenas. Une flèche de retour se tient en bas à gauche et un bouton rouge RESET PROGRESS en bas à droite."
+    ]
+   },
+   {
+    "h2": "La progression reste dans le navigateur",
+    "p": [
+     "En revenant plus tard dans le même navigateur, le niveau 1 affichait toujours trois étoiles et le niveau 2 restait déverrouillé : la progression est conservée d'une visite à l'autre plutôt que remise à zéro à chaque chargement. La liste des niveaux est l'endroit où vit ce relevé, et c'est la première chose que le bouton de grille verte ouvre.",
+     "Un bouton de son se tient en haut à droite de chaque écran, et l'écran-titre porte un petit bouton d'information rond en bas à droite."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Lawn Mower Puzzle convient à qui aime un petit jeu de réflexion tranquille avec un but visible. Il n'y a pas de chronomètre sur les plateaux que j'ai joués, pas d'ennemi et pas de score à poursuivre : le champ est le puzzle, et les étoiles sont le seul relevé de la visite."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Lawn Mower Puzzle free?",
+    "Yes. It plays free in the browser on Box Games, with no download and no account."
+   ],
+   [
+    "How do I move the mower?",
+    "Tap a grass tile. The mower drives to it and cuts the row between its old place and the tile you tapped."
+   ],
+   [
+    "How many levels are there?",
+    "The level list holds twenty tiles, five across and four down."
+   ],
+   [
+    "Does it save my progress?",
+    "Yes. Level 1 still showed its three stars when I came back in the same browser."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Lawn Mower Puzzle مجانية؟",
+    "نعم. تُلعب مجانًا في المتصفح على Box Games، بدون تحميل وبدون حساب."
+   ],
+   [
+    "كيف أحرّك الماكينة؟",
+    "اضغط على بلاطة عشب. تسير الماكينة إليها وتقصّ الصفّ بين موضعها السابق والبلاطة التي ضغطتها."
+   ],
+   [
+    "كم عدد المراحل؟",
+    "قائمة المراحل فيها عشرون بلاطة، خمسة في العرض وأربعة في الطول. تُفتح الأولى أولًا والباقي يُفتح مع التقدّم."
+   ],
+   [
+    "هل يُحفظ تقدّمي؟",
+    "نعم. عند العودة في المتصفح نفسه كانت المرحلة الأولى ما زالت تحمل ثلاث نجوم والثانية ما زالت مفتوحة."
+   ]
+  ],
+  "fr": [
+   [
+    "Lawn Mower Puzzle est-il gratuit ?",
+    "Oui. Il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Comment déplacer la tondeuse ?",
+    "Touchez une dalle d'herbe. La tondeuse s'y rend et tond la ligne entre son ancienne place et la dalle touchée."
+   ],
+   [
+    "Combien y a-t-il de niveaux ?",
+    "La liste compte vingt dalles, cinq en largeur et quatre en hauteur."
+   ],
+   [
+    "La progression est-elle sauvegardée ?",
+    "Oui. Le niveau 1 affichait encore ses trois étoiles en revenant dans le même navigateur."
+   ]
+  ]
+ },
+ "notes": "Facts from real play on the GamePix embed on 13 Dec 2026: title screen (logo, one play button, info button bottom-right, sound top-right); level list = 20 tiles 5x4, level 1 with 3 stars, level 2 open, the rest padlocked, back arrow bottom-left, RESET PROGRESS bottom-right; level 1 = one row of 8 fenced tiles, mower on the START tile at the left end, hand cursor on the far-right tile, level badge 1, undo/grid/pause on the left, progress bar with three star slots on the right; tapping a tile drives the mower to it and cuts the row behind it (cut tiles flat green, untouched tiles keep tufts and flowers); completing level 1 shows the NEXT LEVEL panel with three gold stars; level 2 = 6 columns x 4 rows with round hay bales in the middle two rows, mower at the left of row 3; progress persists in the same browser (level 1 still starred on return). Undo, pause and RESET PROGRESS were not exercised, so nothing is claimed about their behaviour."
+}

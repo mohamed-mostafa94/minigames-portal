@@ -3093,5 +3093,18 @@
   "provider_url_checked": "https://html5.gamemonetize.co/hmvvcwx1bhsfwbngx7efwbo4i17vr3r7/",
   "checked_at": "2026-12-12T14:51:00.000Z",
   "verdict": "pass"
+ },
+ "lawn-mower-puzzle": {
+  "slug": "lawn-mower-puzzle",
+  "cat": "puzzle",
+  "host": "play.gamepix.com",
+  "u": "https://play.gamepix.com/lawn-mower-puzzle/embed?sid=99N79",
+  "title": "Lawn Mower Puzzle",
+  "w": 800,
+  "h": 600,
+  "provider_url_checked": "https://play.gamepix.com/lawn-mower-puzzle/embed?sid=99N79",
+  "checked_at": "2026-12-13T13:50:31.000Z",
+  "verdict": "PASS",
+  "verdict_reason": "embed played in the cloud browser on 2026-12-13: level 1 completed with three stars, level 2 board reached; 800x600 fits the frame"
  }
 }

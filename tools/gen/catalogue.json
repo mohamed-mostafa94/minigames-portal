@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 25,
-  "puzzle": 193,
+  "puzzle": 194,
   "shooting": 21,
   "two-player": 11,
   "sports": 26,
   "arcade": 184,
   "racing": 20,
   "strategy": 12,
-  "all": 490
+  "all": 491
  },
  "games": [
   {
@@ -9063,6 +9063,24 @@
     "en": "Jumper Bot",
     "ar": "Jumper Bot",
     "fr": "Jumper Bot"
+   }
+  },
+  {
+   "slug": "lawn-mower-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Lawn Mower Puzzle: tap tiles to mow the field | Box Games",
+    "ar": "Lawn Mower Puzzle: اضغط البلاطات لتقصّ الحقل | Box Games",
+    "fr": "Lawn Mower Puzzle : touchez les dalles pour tondre le champ | Box Games"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Lawn Mower Puzzle",
+    "ar": "Lawn Mower Puzzle",
+    "fr": "Lawn Mower Puzzle"
    }
   }
  ]
