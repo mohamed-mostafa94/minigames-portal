@@ -1,5 +1,5 @@
 {
-  "_note": "Games served from our own play/ page have no size in any embed URL. 2048 and snake were measured from the game's own canvas (1080x1920) at two viewports, so the shape is the game's, not the screen's; blocks was measured at the phone viewport only and shares the same engine. The owned builds (box-games-sudoku, box-games-jawahir) size their canvas to the viewport, so they are adaptive and stay on the old behaviour. Do not add GameMonetize games here: if their embed URL has no size, the ratio is unknown and the page must keep its old behaviour.",
+  "_note": "Measured ratios only, never a recorded guess. The play/ games have no size in any embed URL; 2048 and snake were measured from their own canvas (1080x1920) at two viewports, blocks at the phone viewport (same engine). jelly-mash, morphit and snow-mo-cannon-shooting-game were measured from their own canvas at two different viewports (1080x1920 and 390x802) and their recorded feed size was wrong. The owned builds (box-games-sudoku, box-games-jawahir) size their canvas to the viewport, so they stay on the old behaviour. An entry here overrides the embed URL. Never add a game whose ratio was not measured.",
   "2048": [
     1080,
     1920
@@ -11,5 +11,17 @@
   "snake": [
     1080,
     1920
+  ],
+  "jelly-mash": [
+    1080,
+    1920
+  ],
+  "morphit": [
+    1080,
+    1920
+  ],
+  "snow-mo-cannon-shooting-game": [
+    390,
+    802
   ]
 }
