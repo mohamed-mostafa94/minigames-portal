@@ -399,29 +399,33 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>The page shows the artwork and a Play now button. That opens a GamePix screen with a large "OK, PLAY NOW!" button, which drops you straight into the game. The first level is called First Bite. A bar across the top holds a menu button with the level name, a countdown timer starting at 1:10, a progress bar reading 0% and a coin counter at 0, plus close and fullscreen buttons.</p>
 
 <h2 class="sec">How to play</h2>
-<p>As a round starts, a hint bubble appears at the bottom of the screen: "Move with keys or drag. Swallow smaller things to grow!" with W, A, S and D key caps beside a mouse icon. So the game says the control is the keyboard or dragging, and the hole grows by swallowing things smaller than itself.</p>
-<p>What I confirmed is that the arrow keys move the hole. I pressed right and the scene slid left as the hole travelled along the road, the camera following it, and the same with the left arrow. Dragging works too: I dragged from the hole towards the right and it moved with the camera. Dragging is far faster than the keys, which suit small corrections.</p>
-<figure style="max-width:380px"><img src="/assets/play/pothole-party-play-v1.webp" width="380" height="291" style="max-width:100%;height:auto" loading="lazy" alt="Pothole Party gameplay: the black hole in the middle of a suburban street with the timer at 0:21"><figcaption>In play: the hole in the middle of the street, the timer down to 0:21, progress still 0%.</figcaption></figure>
+<p>As a round starts, a hint bubble appears at the bottom of the screen: "Move with keys or drag. Swallow smaller things to grow!" with W, A, S and D key caps beside a mouse icon.</p>
+<p>What I confirmed is that the arrow keys move the hole. I pressed right and the scene slid left as the hole travelled along the road, the camera following it, and the same with the left arrow. Dragging works too: I dragged from the hole towards the right and it moved with the camera.</p>
+<figure style="max-width:380px"><img src="/assets/play/pothole-party-play-v2.webp" width="380" height="267" style="max-width:100%;height:auto" loading="lazy" alt="Pothole Party gameplay: the hole in the street with the timer at 0:35, progress at 4% and 3 coins"><figcaption>In play: the timer at 0:35, progress at 4% and 3 coins.</figcaption></figure>
 
 <h2 class="sec">The goal and the counters</h2>
-<p>The goal is spelled out on the end screen: "You ate 0% of 45%". Each level has a percentage to reach, 45% on the first one, tracked by the bar at the top. The other counter counts coins and starts at 0. The end screen adds "Tip: Extra Time in the Shop helps", so there is a shop where you can buy extra time.</p>
-<figure style="max-width:380px"><img src="/assets/play/pothole-party-over-v1.webp" width="380" height="291" style="max-width:100%;height:auto" loading="lazy" alt="The Pothole Party Time's Up screen reading You ate 0% of 45% with Retry, Levels and Shop buttons"><figcaption>The end screen: You ate 0% of 45%, with Retry, Levels and Shop below it.</figcaption></figure>
+<p>The goal is spelled out on the end screen, and in my round it read "You ate 4% of 45%": each level has a percentage to reach, 45% on the first one, the bar at the top tracks the share you have eaten, and the panel tells you what you got of the 45%. The other counter counts coins: it starts at 0 and rises as you swallow. The end screen adds "Tip: Extra Time in the Shop helps", so there is a shop for extra time.</p>
+<figure style="max-width:380px"><img src="/assets/play/pothole-party-over-v2.webp" width="380" height="267" style="max-width:100%;height:auto" loading="lazy" alt="The Pothole Party Time's Up screen reading You ate 4% of 45% with Retry, Levels and Shop buttons"><figcaption>The end screen: You ate 4% of 45%, with Retry, Levels and Shop below it.</figcaption></figure>
 
 <h2 class="sec">Ending a round and starting again</h2>
 <p>A round ends when the timer runs out, and a panel appears in the middle with a red "Time's Up!" heading, your percentage against the target, a line of advice, a large green Retry button, two smaller buttons, Levels and Shop, and "Press [R] to retry".</p>
-<p>The Retry button ignored a plain click more than once, and a one-pixel drag over it as well. What did restart the round was clicking an empty spot in the middle of the field first, then the button, then pressing Enter. If the button ignores you, try that sequence in order.</p>
+<p>The Retry button ignored a plain click more than once. What did restart the round was clicking an empty spot in the middle of the field first, then the button, then pressing Enter. If the button ignores you, try that sequence in order.</p>
 
 <h2 class="sec">The levels</h2>
 <p>The Levels button opens a screen with 24 levels across six areas of four levels each: Maple Street, Sunny Park, Happy Farm, Beach Day, Downtown and Snow Valley. A star counter in the top right reads 0/72, so 72 stars, three per level. First time I opened it, only level one was open; the rest were locked.</p>
 <figure style="max-width:380px"><img src="/assets/play/pothole-party-levels-v1.webp" width="380" height="291" style="max-width:100%;height:auto" loading="lazy" alt="The Pothole Party Levels screen: six areas of four levels each with a 0/72 star counter"><figcaption>The levels screen: six areas, four levels each, and the 0/72 star counter.</figcaption></figure>
 
-<h2 class="sec">What I could not confirm</h2>
-<p>Across every round I played, the progress bar stayed at 0% and the coin counter stayed at 0. I drove the hole over cones, bushes, people and parked cars, nothing visibly dropped into it, and the number did not move. I confirmed the movement, the timer and the end screen, not that swallowing raises the percentage. I also could not establish what the smallest thing you can eat at the start is, or what makes the hole grow. I did not open the Shop, so I cannot say what it sells.</p>
+<h2 class="sec">What the round actually did</h2>
+<p>My first rounds read 0% and 0 coins because my clicks never reached the game. Once input landed the numbers moved: I swallowed a bush, the bar went from 0% to 1% and reached 4% by the end of the round, and the coins went from 0 to 3. So the bar is the share of the level you have eaten. I still could not pin down which objects are too big to eat at the start, or the exact rule for the hole growing.</p>
+
+<h2 class="sec">The Shop</h2>
+<p>The Shop button on the end panel opens a store: two upgrades, Bigger Start at 120 coins ("Start each level with a wider hole") and Extra Time at 100 ("+4 seconds on every level"), then eight hole skins from Bubblegum at 150 up to Golden at 2000, with Classic in use. My game bar showed 3 coins while the Shop badge showed 0, so it may count only coins you keep, and I made no purchase.</p>
+<figure style="max-width:380px"><img src="/assets/play/pothole-party-shop-v1.webp" width="380" height="267" style="max-width:100%;height:auto" loading="lazy" alt="The Pothole Party Shop with two upgrades and eight hole skins and their prices"><figcaption>The Shop: two upgrades and eight hole skins with their prices.</figcaption></figure>
 
 <h2 class="sec">Common questions</h2>
 <div class="faq">
 <details><summary>Does the game need a download or an account?</summary><p>No. It opens from its page on Box Games and runs in the browser, with no sign-up and no install.</p></details>
-<details><summary>Does it work on a phone?</summary><p>The page lists the screen as landscape and the game runs in a landscape frame. I played it on a desktop with the keyboard and by dragging, and dragging works with a mouse.</p></details>
+<details><summary>Does it work on a phone?</summary><p>The page lists the screen as landscape and the game runs in a landscape frame. I played it on a desktop, with the keyboard and with a mouse drag.</p></details>
 </div>
 </div>
 <!-- writer:end -->
