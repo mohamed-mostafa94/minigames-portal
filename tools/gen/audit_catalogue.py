@@ -15,6 +15,12 @@ import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 CATS = ("action", "arcade", "puzzle", "sports", "racing", "shooting", "strategy", "two-player")
+# Games that are built on purpose but deliberately NOT offered: noindex and kept out of
+# /games/. They are named here one by one so nobody can drop a page from the catalogue by
+# accident and still see a green build. Adding a page to this set is a decision.
+KNOWN_EXCLUDED = {
+    "wiggly-whirl": "noindex,follow and not linked from /games/ - kept out of the catalogue on purpose (13 Dec 2026)",
+}
 GAME_LINK = re.compile(r'href="(?:https://boxgames\.online)?/game/([^"/]+)/"')
 
 
@@ -35,7 +41,8 @@ def main():
     # it, but do not call it drift.
     excluded = sorted(
         slug for slug in pages - all_listed
-        if "noindex" in (ROOT / "game" / slug / "index.html").read_text(encoding="utf-8")[:4000]
+        if slug in KNOWN_EXCLUDED
+        and "noindex" in (ROOT / "game" / slug / "index.html").read_text(encoding="utf-8")[:4000]
     )
     missing = sorted(pages - set(by) - set(excluded))
     orphan = sorted(set(by) - pages)
@@ -45,7 +52,7 @@ def main():
     print()
     print("game pages excluded on purpose (noindex, unlisted):", len(excluded))
     for s2 in excluded:
-        print("   ", s2)
+        print("    %s  (%s)" % (s2, KNOWN_EXCLUDED[s2]))
     print("game pages with NO catalogue entry:", len(missing))
     for s in missing:
         print("   ", s)
