@@ -3685,5 +3685,1519 @@
     "p": "Jawahir 2026 and Sudoku 2026, both from Box Games and free, sit here because the route through them is logic: every piece has a place. Both open in the same page, so moving between them costs nothing."
    }
   ]
+ },
+ "fr/tag/golf-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Trois façons d'arriver au trou"
+   },
+   {
+    "p": "Trois jeux de golf sur cette étagère, tous jouables dans le navigateur sans téléchargement ni compte. Ce ne sont pas trois copies du même jeu : l'un demande de frapper la balle le plus loin possible, l'autre réduit le golf à un coup et à un trou, le troisième vous emmène sur des parcours miniatures d'arcade. La différence entre eux est celle entre la puissance, la précision et le calcul."
+   },
+   {
+    "h": "Golf Orbit : la force du swing est toute la compétence"
+   },
+   {
+    "p": "Golf Orbit est un jeu de sport en 2D où l'on frappe une balle de golf aussi loin et aussi fort que possible à la souris. C'est un jeu Unity WebGL qui tourne dans le navigateur, listé pour ordinateur et mobile, avec des versions iOS et Android à côté. Le coup tient à une jauge de puissance : un clic du bouton gauche l'arrête à la force et à l'angle voulus, et la balle part. Il n'y a ni stick, ni geste de va-et-vient, ni jauge de vent. Les arbres, les bunkers et l'eau sont le problème de la balle, pas le vôtre, et le cadre de l'éditeur parle d'un golfeur qui a beaucoup pratiqué avant de comprendre que la force du swing est la partie difficile à contrôler."
+   },
+   {
+    "h": "Just Golf : le coup décide du trou"
+   },
+   {
+    "p": "Just Golf garde du golf ce qui décide du trou : le coup. Pas de club à choisir, pas de vent, pas de partie devant vous, pas de commentaire. Il reste une balle, un bout de gazon, un trou surmonté d'un drapeau rouge, et le terrain entre les deux, qui est rarement plat. Vous appuyez sur la balle, vous tirez dans la direction voulue, et une ligne pointillée montre la trajectoire tant que le doigt est encore posé. Vous relâchez, la balle suit cette ligne, rebondit là où le sol le décide, puis s'arrête. Le jeu compte 210 niveaux, et le premier est un rebord plat avec un putt court et trois étoiles suspendues au-dessus de la pente : rien n'y peut mal tourner, et c'est voulu, parce que le jeu veut vous faire apprendre le glissement avant de vous demander de réfléchir aux angles."
+   },
+   {
+    "h": "Minigolf Master : tirer en arrière, lâcher, un seul putt"
+   },
+   {
+    "p": "Minigolf Master est un jeu de putting arcade publié sur GamePix. Sa fiche lui donne 8 sur 294 votes, laisse le moteur en Not Specified, le classe pour navigateur sur ordinateur et mobile, le marque en portrait, et le date du 25 février 2021. La partie s'ouvre sur la carte de consentement de l'éditeur, puis sur un écran de chargement, puis sur le décor : un ciel bleu clair, des nuages doux, de la verdure dans les coins du bas, le logo MINIGOLF MASTER en haut, un bouton orange carré au milieu de l'écran, et un green avec un drapeau et une balle le long du bord inférieur."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Si vous voulez une jauge à maîtriser et des distances à battre, prenez Golf Orbit. Si vous voulez apprendre un green et un geste, Just Golf et ses 210 niveaux."
+   }
+  ]
+ },
+ "fr/tag/pong-tennis/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Trois jeux de raquettes, trois époques"
+   },
+   {
+    "p": "Cette étagère tient trois jeux de raquettes et de balle : un ping-pong rétro en 8 bits, un Pong avec des bonus, et un tennis vu de dessus pour deux joueurs. Tous les trois se jouent à deux sur le même écran, dans le navigateur, sans téléchargement ni compte. Ce qui les sépare, c'est ce qu'on ajoute à la règle d'origine : rien, des pouvoirs, ou un terrain."
+   },
+   {
+    "h": "8Bit Classic PingPong : la nostalgie sans détour"
+   },
+   {
+    "p": "8Bit Classic PingPong est le vieux jeu de raquettes et de balle dans un look rétro 8 bits. La description de l'éditeur invite à défier un ami dans un ping-pong classique et demande si vous êtes prêt pour la nostalgie d'un jeu 8 bits. Il est classé deux joueurs, arcade, rétro et balle. Le cadre est un écran noir coupé par une ligne pointillée pâle au milieu, une raquette bleue au bord gauche, une raquette rouge au bord droit, et un petit chiffre de score en haut de chaque côté. C'est la version la plus nue des trois, et c'est exactement ce qu'elle promet."
+   },
+   {
+    "h": "Pong with Powers : la même règle, plus des bonus"
+   },
+   {
+    "p": "Pong with Powers est le jeu de raquettes d'origine avec un changement : il y a des bonus. La description de l'éditeur dit que le but est de marquer le plus de points possible, et qu'on marque quand la balle sort de l'écran par le côté droit. L'avertissement porte sur l'adversaire. Le cadre est un écran noir dessiné en traits fins : une raquette bleu pâle à gauche, une raquette orange à droite, un petit carré orange pour la balle, et un carré gris contouré avec un point d'interrogation qui flotte près du côté droit. En haut de l'écran s'affiche la ligne Speed: 1.25x, et la vitesse change donc en cours de partie."
+   },
+   {
+    "h": "Tennis 1vs1 : un terrain, dix points"
+   },
+   {
+    "p": "Tennis 1vs1 est un jeu de tennis au style rétro pour deux personnes. La description de l'éditeur tient en une ligne : jouer un match de tennis en 1 contre 1 avec un ami, montrer son talent et marquer 10 points. Il est classé sport, deux joueurs, balle, arcade et pixel. Le terrain est vu de dessus et dessiné en aplats de pixels, d'un vert vif avec des bandes pâles verticales, un filet tracé comme une fine ligne sombre au milieu et un poteau à chaque bout. Une raquette bleue occupe le haut du terrain, une raquette orange le bas, et une balle blanche passe entre les deux. Le premier à dix points gagne, ce qui rend les manches courtes."
+   },
+   {
+    "h": "Lequel choisir"
+   },
+   {
+    "p": "8Bit Classic PingPong pour la règle nue et le score qui monte, Pong with Powers si vous voulez que la vitesse et les bonus cassent le rythme, Tennis 1vs1 si vous préférez un terrain et des angles à un simple mur. Les trois se jouent à deux devant le même écran, aucun ne demande de compte, et une manche dure le temps de quelques échanges : c'est le genre de jeu qu'on ouvre pour une pause et qu'on ferme sans rien perdre."
+   }
+  ]
+ },
+ "fr/tag/stickman-fight/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Trois jeux de bonshommes, trois genres"
+   },
+   {
+    "p": "Trois jeux de combat avec les mêmes silhouettes, et pourtant trois genres différents : un tir en arène 3D, un jeu d'action où l'on se renforce entre deux combats, et un jeu de missions à débloquer. Tous se jouent dans le navigateur, sans téléchargement ni compte, et chacun s'ouvre dans la page où vous êtes."
+   },
+   {
+    "h": "Counter Stickman : une arène, un seul combattant"
+   },
+   {
+    "p": "Counter Stickman, titré sur sa page Battle Simulator - Counter Stickman, est un jeu de tir en arène 3D dont les soldats sont des bonshommes bâtons. L'éditeur décrit un commandement de bonshommes au combat, avec des armes et des stratégies différentes pour battre des adversaires dans des arènes changeantes. Le mode d'emploi est plus précis que la description : un joystick à gauche pour se déplacer, un côté droit pour viser et tirer. C'est le schéma d'un seul combattant, pas d'une escouade, et il vaut mieux le savoir avant de chercher des ordres à donner à un groupe. Le titre promet une bataille, l'écran donne un flingue."
+   },
+   {
+    "h": "Stickman Archero Fight : se renforcer entre deux combats"
+   },
+   {
+    "p": "On se déplace avec les touches, on interagit avec E et on frappe avec le bouton gauche de la souris : c'est la liste de l'éditeur, et c'est aussi ce que le jeu affiche à l'écran, l'encadré de l'image donnant les touches de déplacement avant même le premier pas. Le jeu est construit sur l'idée de devenir plus fort entre deux batailles : l'éditeur place l'artisanat et la montée de niveau à côté des combats, ce qui met la préparation dans le jeu lui-même plutôt que dans un menu qu'on ouvre une fois. Il y a de la magie dans la liste et des exécutions, donc la montée en puissance se voit autant qu'elle se calcule."
+   },
+   {
+    "h": "Stickman Street Fighting 3D : la grille des missions"
+   },
+   {
+    "p": "Ici, on choisit une mission dans une grille et on se lance. Chaque case est un niveau, et la plupart sont fermées au départ : l'image montre Mission 1 ouverte et les autres réclamer un numéro de mission avant de s'ouvrir, dont Mission 5, Mission 13, Mission 27 et Mission 59. La progression est donc une porte à clé, et c'est le jeu qui décide de l'ordre dans lequel vous les ouvrez. Vous ne choisissez pas la difficulté, vous choisissez le moment."
+   },
+   {
+    "h": "Ce que les trois demandent vraiment"
+   },
+   {
+    "p": "Les trois se jouent au clavier et à la souris, et les trois tiennent sur un écran de téléphone, mais pas de la même façon : Counter Stickman est dessiné autour de deux pouces, un qui bouge et un qui tire, alors qu'Archero Fight et Street Fighting supposent des touches et un clic. Si vous jouez sur ordinateur, les trois sont à égalité ; sur téléphone, commencez par Counter Stickman. Et dans les trois cas, la première partie sert à comprendre où est le danger, pas à gagner."
+   }
+  ]
+ },
+ "fr/tag/air-arcade-shooters/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Cinq façons de tirer"
+   },
+   {
+    "p": "Un tir à l'arc en portrait, un combat aérien qui finit par un atterrissage, un duel de bonshommes ivres, une chasse dans le ciel d'une autre planète et une survie 2D contre des insectes. Le point commun est la visée."
+   },
+   {
+    "h": "Archer 2023 : une cible, un tir, aucune marche"
+   },
+   {
+    "p": "Archer 2023 est un jeu de tir à l'arc en portrait, dans un monde clair et lisse fait de cibles et de flèches. L'éditeur le résume : toucher les cibles est toute la tâche, et chaque tir réussi fait monter la difficulté. Pas de déplacement, pas de réticule à promener sur une carte. Un clic maintenu tend la corde, relâcher envoie la flèche : c'est tout le contrôle à la souris, et sur un écran tactile un appui maintenu. Le conseil de l'éditeur est d'aligner le tir d'abord et de rester calme."
+   },
+   {
+    "h": "Combat Landing : frapper, puis se poser"
+   },
+   {
+    "p": "Combat Landing est un jeu de combat aérien avec un problème d'atterrissage à la fin. Chaque mission vous envoie frapper des avions de chasse ennemis, des drones et des cibles au sol pendant que des missiles reviennent vers vous, puis il faut rentrer et se poser, et l'éditeur met l'atterrissage dans la mission au même titre que le combat. Il tourne sur ordinateur, mobile et tablette, bâti en HTML5 et JavaScript, et la page autorise le paysage comme le portrait, ce qui est rare pour un jeu de vol."
+   },
+   {
+    "h": "Drunken Duel : le timing à la place de la visée"
+   },
+   {
+    "p": "Drunken Duel est un jeu de tir avec deux bonshommes allumettes, deux pistolets et aucun contrôle de la visée. L'ivresse est tout le jeu : les deux duellistes oscillent et vacillent. On appuie sur un bouton pour tirer, et c'est tout. La compétence tient au timing, parce que le bras traverse la cible au lieu de s'y arrêter, et l'astuce de l'éditeur est de surveiller le mouvement du bras."
+   },
+   {
+    "h": "Fractal Combat X : verrouiller avant de tirer"
+   },
+   {
+    "p": "Fractal Combat X est un jeu de combat aérien 3D au-dessus d'une autre planète, où l'on pilote pour une force futuriste. L'éditeur est prudent sur la vitesse : le jeu ralentit un peu le rythme pour que le joueur suive. Une cible hors du champ reçoit des flèches vertes au bord du réticule qui indiquent où tourner, une cible en vue reçoit un marqueur vert ; on la garde dans le viseur jusqu'à confirmation de l'accrochage, puis on tire."
+   },
+   {
+    "h": "In Space : survivre à l'essaim"
+   },
+   {
+    "p": "In Space est un jeu de survie et de tir en 2D vu de dessus : un soldat arrive dans l'espace et trouve l'endroit envahi d'insectes extraterrestres. L'éditeur parle de survivors-like, et c'est exact : vous êtes seul face à un essaim qui ne s'arrête pas, vous devenez plus fort à force de tuer. Vous apparaissez au milieu d'une zone de métal et les insectes arrivent de tous les côtés. Vous tirez tant que vous avez des munitions ; quand il n'y en a plus, il faut quelques instants pour recharger, et ce sont les pires instants de la partie."
+   }
+  ]
+ },
+ "fr/tag/basketball-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Cinq jeux de basket, du tournoi au seul geste"
+   },
+   {
+    "p": "Cinq jeux de basket sur cette étagère, et aucun ne demande de terrain à parcourir. Ce qui change d'un jeu à l'autre, c'est la quantité de décisions avant le tir : un tournoi par nations, un un contre un d'arcade, un ballon qu'on lance, une rue au bord de la mer et un glissement du doigt."
+   },
+   {
+    "h": "Basket Champs : un tournoi, un tir à la fois"
+   },
+   {
+    "p": "Basket Champs est un tournoi de basket qui se joue un tir à la fois. Vous choisissez une sélection nationale dans une grille de drapeaux, vous entrez dans une phase de groupes, et chaque match se résume ensuite à un ballon, un panier et un glissement du doigt. Le jeu se joue au tour par tour, pas contre une horloge : l'écran indique à qui c'est le tour, vous prenez vos cinq tirs, puis l'autre camp prend les siens. Rien ne se passe tant que vous ne décidez pas que quelque chose se passe."
+   },
+   {
+    "h": "Basketball Stars : un contre un à l'ancienne"
+   },
+   {
+    "p": "Basketball Stars est un jeu de basket en un contre un avec un rythme d'arcade. On se déplace avec les flèches, on tire, on défend l'autre panier, et la touche Z déclenche un coup spécial. Deux paniers sur un seul terrain, une horloge au-dessus du score. Pas de systèmes à apprendre, pas d'effectif à gérer, pas de saison à broyer : deux joueurs, un ballon, et un tableau qui tranche la discussion."
+   },
+   {
+    "h": "Bouncy Dunk : un appui, une barre verte"
+   },
+   {
+    "p": "Bouncy Dunk est un jeu de basket à une seule entrée. On touche ou on clique, le ballon monte, et la seule question est de savoir s'il tombera dans le panier avant la fin du temps. Pas de terrain à parcourir, pas de défenseur à battre. Un panier, un ballon, un score, et une barre verte en haut de l'écran qui indique le temps restant. Tout le jeu tient dans un regard : terrain bleu foncé, panneau et filet à droite, ballon en l'air, score au milieu."
+   },
+   {
+    "h": "Street Ball Jam : la rue fait le décor"
+   },
+   {
+    "p": "Street Ball Jam est du basket arcade réduit à un seul geste. Un joueur en maillot rouge se tient dans une rue au bord de la mer, un ballon dans les mains, un panier attend sur un poteau à droite, et votre travail est de faire passer le ballon dedans. Le décor fait une grande partie du travail : derrière le joueur, une promenade avec une rambarde, des palmiers et une bande de mer bleue ; devant lui, deux décapotables garées le long du trottoir. Un panneau de score pend au-dessus de la rue."
+   },
+   {
+    "h": "Swipy Basketball : le geste, jamais l'horloge"
+   },
+   {
+    "p": "Swipy Basketball est un jeu de basket au tir unique, joué au doigt. On glisse vers le haut en direction du panier, le ballon va là où on a glissé, puis on passe au ballon suivant. Pas de terrain, pas de défenseur, pas d'horloge. Les premiers tirs prennent une seconde, le centième aussi : le jeu ne s'allonge jamais, il devient plus dur."
+   }
+  ]
+ },
+ "fr/tag/battle-simulator/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Quatre jeux de guerre, quatre échelles"
+   },
+   {
+    "p": "Cette étagère range quatre jeux de guerre qui ne se jouent pas à la même échelle : une route vers un château, une grille d'unités à poser, un champ de bataille vu de haut avec un budget, et une île partagée où l'on survit contre d'autres joueurs."
+   },
+   {
+    "h": "Castel War 3D : une route, deux extrémités"
+   },
+   {
+    "p": "Castel War 3D est un jeu de guerre 3D construit autour d'une seule route. Votre combattant part d'un bout d'un pont, le château est à l'autre bout, et l'ennemi descend au milieu vers vous. L'éditeur parle de gérer des ressources et de déployer des troupes pour tenir une forteresse. L'écran d'ouverture du jeu dit l'essentiel : maintenir et glisser pour se déplacer. Un simple clic ne fait rien, ce qui vaut la peine d'être su avant de croire le jeu cassé : on appuie, on garde le bouton enfoncé, on glisse dans la direction voulue et on relâche."
+   },
+   {
+    "h": "Stickman Simulator Final Battle : poser, puis regarder"
+   },
+   {
+    "p": "Ici, la décision est unique : qui entre sur le terrain, et où. Vous avez une grille de cases, une rangée d'emplacements d'unités au-dessus et un compteur de pièces dans le coin. Cliquez ou touchez une case pour poser une unité, chacune coûte des pièces, donc la grille ne se remplit que jusqu'où va votre argent. Quand vous êtes prêt, Play fait basculer la caméra sur un terrain 3D où les bonshommes noirs rencontrent les rouges, avec des barres de vie au-dessus de chaque combattant. Vous ne dirigez plus rien à ce moment-là, et c'est tout le genre."
+   },
+   {
+    "h": "WW1 Battle Simulator : un budget et un champ"
+   },
+   {
+    "p": "WW1 Battle Simulator est un jeu de stratégie 3D en vue isométrique situé dans la seconde moitié de la Première Guerre mondiale, et il se joue à la souris. Là où la plupart des jeux de la période vous mettent dans la peau d'un soldat, celui-ci vous place au-dessus du champ de bataille avec un budget. Un clic gauche sur l'icône d'une unité, le curseur sur une partie vide du terrain, un second clic pour la poser. Votre argent s'affiche en bas au centre, et le coût de chaque unité est écrit sous son icône : la limite n'est donc pas le nombre de soldats mais la somme disponible."
+   },
+   {
+    "h": "Yenemy : l'île que vous partagez"
+   },
+   {
+    "p": "Yenemy est un jeu de survie qui tourne dans le navigateur, sur une île que vous partagez avec tous ceux qui jouent en même temps. Trois choses avancent ensemble : vous vous nourrissez, vous bâtissez une ferme qui devient une économie, et vous affrontez d'autres clans pour leurs châteaux. La ferme n'est pas décorative : vous cultivez, vous vendez la récolte dans d'autres ports, ou vous la transformez en marchandises qui se vendent plus cher. Le commerce améliore votre réputation, la réputation rapporte des pièces, et les pièces achètent des améliorations."
+   }
+  ]
+ },
+ "fr/tag/sniper-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Trois jeux de tir, trois distances"
+   },
+   {
+    "p": "Trois jeux de tir à la première personne sur cette étagère, et trois façons d'aborder le même geste : nettoyer une usine pièce par pièce, vider une rue de ses bandits, ou tenir une position de sniper sans être repéré."
+   },
+   {
+    "h": "FPS Sniper Shooting : entrer et nettoyer"
+   },
+   {
+    "p": "FPS Sniper Shooting: Production Facility est un jeu de tir 3D qui tourne dans le navigateur. Vous commencez dans une cour ouverte devant une usine clôturée de cuves, de hangars et de conteneurs, et il faut entrer et nettoyer les hostiles. Un détail à savoir avant de croire le jeu cassé : sur les menus, un clic parfaitement immobile ne fait rien. Il faut appuyer sur une ligne et déplacer la souris de quelques pixels avant de relâcher. Le chemin est START, puis NEW GAME, puis une arme, puis START GAME, avec un écran de bonus au milieu."
+   },
+   {
+    "h": "Wild West Gun Game : une rue, des bandits"
+   },
+   {
+    "p": "Ici l'instruction est écrite au milieu de l'écran : abattez tous les bandits de la ville. Ils arrivent vers vous par la rue, vous visez et vous tirez jusqu'à ce qu'elle soit vide, puis un bouton Continue sombre apparaît en bas et la manche suivante commence. L'image montre une vue à la première personne dans une rue poussiéreuse, au milieu d'une ville en bois : un arbre nu au centre avec des caisses empilées à son pied, un clocher derrière lui. C'est le plus simple des trois, et c'est aussi le plus rapide à comprendre."
+   },
+   {
+    "h": "WW2 Call of Sniper : choisir sa distance"
+   },
+   {
+    "p": "WW2 Call of Sniper est un jeu de tir à la première personne où l'on incarne un sniper de la Seconde Guerre mondiale. Les missions sont solitaires : on arrive dans une zone, on trouve une position, et on la nettoie avant d'être repéré. On ne part pas en mission avec l'arme que le jeu vous tend : d'abord on choisit son équipement, entre une configuration sniper et une configuration d'assaut, ce qui revient à décider à quelle distance on veut combattre. L'argent gagné en mission débloque la suite."
+   },
+   {
+    "h": "Lequel ouvrir"
+   },
+   {
+    "p": "Wild West Gun Game pour une manche de deux minutes, FPS Sniper Shooting si vous voulez avancer dans des couloirs d'usine, WW2 Call of Sniper si vous préférez choisir votre poste avant de tirer. Les trois s'ouvrent dans la page où vous êtes, sans téléchargement ni compte."
+   },
+   {
+    "h": "Ce qui change d'un jeu à l'autre"
+   },
+   {
+    "p": "Les trois se jouent à la souris, mais pas au même rythme. Wild West Gun Game est une manche courte qui se referme sur un bouton Continue, puis recommence plus dur. FPS Sniper Shooting vous fait choisir une arme au menu avant d'entrer, donc la partie commence avant le premier tir. WW2 Call of Sniper ajoute l'argent : ce que vous gagnez en mission paie l'équipement de la suivante, et la configuration choisie décide de la distance à laquelle vous combattez. Si vous avez cinq minutes, prenez le premier ; si vous voulez une session qui dure, prenez le troisième."
+   }
+  ]
+ },
+ "fr/tag/ball-physics/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Cinq jeux où la balle obéit à la physique"
+   },
+   {
+    "p": "Une boule de glace sur des pentes, un cube violet qui devient bloc de glace, une balle à mener vers un portail, une bille à faire rouler par un chemin de blocs, et un cactus qui esquive des ballons. Cinq jeux de balle, cinq façons de laisser la physique décider."
+   },
+   {
+    "h": "Ice Ball Run : la glisse et le timing"
+   },
+   {
+    "p": "Ice Ball Run est un jeu d'arcade de course dont le héros est une boule de glace. L'éditeur plante le décor : une sphère glissante qui file sur des parcours tortueux, des gestes bien minutés pour éviter les obstacles, et des séries à enchaîner. Le jeu est fait avec Construct 3, tourne dans un navigateur sur ordinateur et mobile, et se joue en paysage. L'éditeur indique une sortie en juin 2023 et une mise à jour le jour même."
+   },
+   {
+    "h": "Icy Purple Head 2 : on ne le pousse pas, on le change"
+   },
+   {
+    "p": "Icy Purple Head 2 est un casse-tête de physique avec un personnage carré et un seul bouton. Le personnage est un cube violet à un œil, et le niveau est un ensemble de pentes gelées dans un cadre de glace, avec un colis posé en bas sur la neige. Vous ne le dirigez pas, vous ne le poussez pas, vous ne le lancez pas : vous changez ce qu'il est. Un appui transforme le cube violet en bloc de glace, un autre appui le remet en violet, et tout le reste du niveau découle de là."
+   },
+   {
+    "h": "Portal : le portail, pas le trou noir"
+   },
+   {
+    "p": "Portal est un jeu d'arcade hyper-casual bâti sur une seule règle : amenez la balle dans le portail et ne touchez pas le trou noir. Le jeu est fait avec Construct 2, tourne dans un navigateur sur ordinateur et sur mobile, et se joue en portrait. L'éditeur indique une sortie en décembre 2022 et une mise à jour en octobre 2024, et les joueurs lui donnent 8,4 sur 94 votes."
+   },
+   {
+    "h": "Roll this Ball : un chemin de blocs"
+   },
+   {
+    "p": "Roll this Ball est un puzzle de glissement avec une bille dedans. L'éditeur le décrit comme un jeu de réflexion où l'on fait glisser des blocs pour créer un chemin, le but étant de mener la bille du départ à l'arrivée. Il a été réalisé sous Phaser, dessiné pour un téléphone tenu droit, et se joue dans le navigateur sur ordinateur et mobile. GamePix le note 7,8 sur 587 votes."
+   },
+   {
+    "h": "Saguaro : esquiver, ramasser"
+   },
+   {
+    "p": "Saguaro est un jeu d'esquive dans un décor de désert, avec un cactus pour héros. Le cactus porte un sombrero et des maracas, et ce qui tombe du ciel, ce sont des ballons : votre rôle est de le tenir hors de leur chemin. Pas de bouton d'attaque, pas d'écran d'inventaire, pas de progression à apprendre. On se déplace, on évite, on ramasse, et la tension vient de ce que les deux choses que vous voulez, rester en sécurité et atteindre les maracas, ne sont pas au même endroit."
+   }
+  ]
+ },
+ "fr/tag/box-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Quatre jeux de boxe, quatre façons de frapper"
+   },
+   {
+    "p": "Les quatre jeux de cette étagère ne demandent pas la même chose : l'un veut cinq touches et une histoire, l'autre trois tapes et une jauge, le troisième vous retire carrément les coups, et le dernier vous met à la première personne avec une souris."
+   },
+   {
+    "h": "Boxing Hero: Punch Champions : cinq touches et un boxeur"
+   },
+   {
+    "p": "Boxing Hero: Punch Champions est un jeu de boxe en 2D avec une histoire. Vous êtes Mike, un nouveau boxeur sur le circuit mondial, pas satisfait de combattre dans sa ville, qui veut voyager et trouver les meilleurs adversaires. Les commandes sont courtes et précises : S et D déplacent à gauche et à droite, E garde, J frappe au corps, K frappe à la tête, I lance un uppercut. À l'écran, des boutons existent pour chaque action, et l'éditeur indique qu'on peut cliquer dessus."
+   },
+   {
+    "h": "Boxing Stars : trois tapes et une jauge de fatigue"
+   },
+   {
+    "p": "Boxing Stars est un jeu de boxe dans le navigateur où l'on grimpe une échelle d'adversaires, un combat plus dur que le précédent. On ne gère ni une carrière ni un camp d'entraînement : on est sur le ring. Les commandes sont des tapes, pour frapper, bloquer et esquiver. C'est toute l'entrée, donc la profondeur vient d'ailleurs, et elle vient de la jauge de fatigue : l'éditeur conseille de la surveiller et d'équilibrer attaque et défense plutôt que de tout miser sur les coups."
+   },
+   {
+    "h": "Punch Boxing for Dummy : vous ne frappez pas"
+   },
+   {
+    "p": "Punch Boxing for Dummy est un jeu de boxe 3D construit sur une blague : les combattants ne sont pas des athlètes précis. L'éditeur le dit franchement, certains boxeurs sont mal coordonnés et ne tiennent pas une garde correcte. C'est la seule chose à comprendre avant de commencer : vous ne lancez pas les coups, votre boxeur frappe tout seul quand il arrive à portée et inflige des dégâts au contact. Ce que vous contrôlez, c'est l'endroit où il se tient, et c'est donc un jeu de placement déguisé en jeu de boxe."
+   },
+   {
+    "h": "Punch Master! : la direction de la main"
+   },
+   {
+    "p": "Punch Master! est un jeu de combat 3D à la première personne : un boxeur grimpe un classement à coups de poing. Vous choisissez une nation à représenter, vous entrez dans une arène de rue et vous affrontez un adversaire tiré au hasard. Maintenez le bouton gauche de la souris et glissez à gauche ou à droite pour un crochet, vers le haut pour un uppercut, vers le bas pour esquiver. La direction de la main est la direction du coup, et cela se lit en une manche."
+   },
+   {
+    "p": "Un point commun aux quatre : la garde compte autant que le coup. Dans Punch Champions c'est la touche E, dans Boxing Stars une tape, dans Punch Master!"
+   }
+  ]
+ },
+ "fr/tag/tower-defense/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Quatre jeux de défense, quatre façons de tenir"
+   },
+   {
+    "p": "Tenir un château, tenir une base contre des véhicules, tenir une tour de quatre étages, tenir une forteresse contre des morts-vivants. Quatre jeux de défense, et la même question à chaque fois : où mettre ce que vous avez, et avec quel argent."
+   },
+   {
+    "h": "Defend the Castle : l'or, le bois et la vie du château"
+   },
+   {
+    "p": "Defend the Castle est un jeu de stratégie militaire : tenir un seul château face à un siège qui ne s'arrête pas. Le résumé de l'éditeur est toute la boucle : on construit des murs, on déploie des canons et des archers, et tout se paie en or et en bois. Les mines produisent l'or, les bûcherons produisent le bois, et les deux occupent une case du plateau : chaque bâtiment d'économie est une case qui ne défend rien. La troisième ressource est la vie du château, et c'est elle qu'on perd."
+   },
+   {
+    "h": "Space Tower Defense : une route, des tours"
+   },
+   {
+    "p": "Space Tower Defense est un tower defense en 3D. Des véhicules ennemis descendent un itinéraire fixe vers votre base et votre travail est de rendre cet itinéraire aussi coûteux que possible. L'éditeur situe l'action dans un futur lointain, sur une Terre qui n'est plus tout à fait la nôtre. Choisissez une tour dans la bande du bas et posez-la sur une case libre de la carte, celles qui ont un contour vert. On commence avec peu d'énergie, et chaque tour tire toute seule une fois posée."
+   },
+   {
+    "h": "Tower Crush : deux tours, quatre étages"
+   },
+   {
+    "p": "Tower Crush est un duel entre deux tours. La vôtre a quatre étages avec un propriétaire barbu tout en haut, et la sienne aussi. Chaque étage porte une arme, et le combat se termine quand tous les étages d'un côté ont disparu. Un détail revient ici comme ailleurs sur le site : sur les menus, un clic parfaitement immobile ne fait rien, il faut appuyer et déplacer la souris de quelques pixels avant de relâcher, et c'est le même appui qui choisit vos étages."
+   },
+   {
+    "h": "Zombie Fortress : décider, pas tirer"
+   },
+   {
+    "p": "Zombie Fortress, titré sur sa page Empire Tower Defense - Zombie Fortress, est un jeu de stratégie où l'on tient une forteresse contre des vagues de morts-vivants. Vous n'êtes pas le soldat sur le rempart, mais celui qui décide où se placent les archers. Tout le jeu tient dans une courte liste, et l'éditeur nomme chaque point : choisir où vont les archers, répartir les ressources pour renforcer ses défenses, et améliorer ses troupes pendant que les vagues arrivent."
+   },
+   {
+    "p": "Une chose vaut la peine d'être dite avant de commencer : dans les quatre jeux, la première vague sert à mesurer, pas à gagner. Vous y apprenez combien de cases d'économie vous pouvez vous permettre avant que la défense ne cède, et c'est ce chiffre, plus que la vitesse de vos doigts, qui décide des vagues suivantes."
+   }
+  ]
+ },
+ "fr/tag/duel-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Quatre jeux à deux sur un clavier"
+   },
+   {
+    "p": "Deux pirates dans une salle, deux bonshommes qui doivent atteindre un portail, deux chevaliers qui se repoussent, deux chars dans une arène. Quatre jeux de duel pour deux joueurs, et dans les quatre cas, la même règle : personne ne gagne en restant immobile."
+   },
+   {
+    "h": "2 Player Red Blue Pirates : une salle, deux portes"
+   },
+   {
+    "p": "2 Player Red Blue Pirates est une aventure en pixels pour deux. L'éditeur décrit des pirates jumeaux qui doivent survivre : les pirates rouge et bleu ont besoin d'être protégés des ennemis et de rester forts. Le niveau est une seule longue salle aux murs de brique, vue de profil : un minuscule pirate se tient sur le sol à l'extrême gauche et un autre à l'extrême droite, et à chaque bout un bloc surélevé abrite une porte sombre. Les deux joueurs sont donc séparés par toute la largeur de l'écran."
+   },
+   {
+    "h": "Fire and Water Stickman : atteindre le portail"
+   },
+   {
+    "p": "Fire and Water Stickman est un jeu de plateforme à deux. La description de l'éditeur place le duo au début d'une aventure : les bonshommes bâtons doivent être rapides et atteindre le portail au plus vite, dans un monde de blocs plein de dangers. Le niveau est construit en blocs, avec des dessus d'herbe verte sur de la terre brune, de la pierre grise dessous, des bouleaux et un bassin d'eau. Deux petits bonshommes se tiennent au bord gauche, un bleu et un orange-rouge."
+   },
+   {
+    "h": "Knockback Knights : attaquer, c'est avancer"
+   },
+   {
+    "p": "Knockback Knights est un jeu de combat à deux mouvements : vous sautez, vous frappez, et les deux vous déplacent. La description de l'éditeur est directe : deux chevaliers, un clavier, aucune finesse. Une attaque vous pousse en arrière, et cette seule règle fait le jeu : le recul de votre propre épée représente la moitié de votre mobilité, donc on attaque pour traverser l'arène et on esquive en frappant dans le vide. Il y a aussi une échelle solo contre des chevaliers gérés par le jeu."
+   },
+   {
+    "h": "Tank Duel : premier à cinq"
+   },
+   {
+    "p": "Tank Duel est une petite arène : un char bleu contre un char orange, et le premier à cinq gagne. La description de l'éditeur parle d'une bataille de chars à deux sur un clavier ou contre l'ordinateur, avec des balles qui ricochent et des bonus à ramasser. L'arène est un champ vert pâle marqué d'une grille discrète, deux paires de blocs de mur gris de part et d'autre du milieu, et un groupe de cinq caisses en bois en forme de plus entre elles."
+   },
+   {
+    "p": "Si vous jouez à deux sur un seul clavier, sachez que trois des quatre jeux partagent les mêmes touches et que le quatrième, Red Blue Pirates, sépare les deux joueurs aux deux extrémités de la salle : c'est celui qui pardonne le plus les erreurs de manipulation, et le meilleur point de départ si l'un des deux joueurs découvre le genre."
+   }
+  ]
+ },
+ "fr/tag/bike-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Sept jeux de deux-roues, trois familles"
+   },
+   {
+    "p": "Cette étagère mélange trois choses différentes : du trial vu de côté, de la course de moto ou de VTT, et deux jeux qui ne sont pas des courses du tout. Le point commun est la moto, pas la façon de la conduire, et c'est la première chose à regarder avant de cliquer."
+   },
+   {
+    "h": "Le trial : Moto Maniac 2 et Moto X3M: Spooky Land"
+   },
+   {
+    "p": "Moto Maniac 2 est un jeu de trial vu de côté. On roule de gauche à droite sur des rampes, des poutrelles et des plateformes suspendues au-dessus du vide, et l'objectif est d'atteindre la fin sans mettre le pilote au sol. Un chrono de niveau tourne, et le décor est sombre et industriel : charpentes d'acier, une rampe bordée de lumières et beaucoup d'air en dessous. La moto et le pilote y sont petits, ce qui rend la taille de chaque saut évidente avant qu'on s'y engage. Moto X3M: Spooky Land est le même genre déguisé en film d'horreur : un parcours nocturne fait de collines, de rampes et de flaques de vase verte, avec les flèches du clavier pour avancer et pour garder l'équilibre, des squelettes sur les pentes et une lune basse au-dessus des collines."
+   },
+   {
+    "h": "La course : Cycle Extreme, Super Bike Racing, Neo Traffic Rider Championship"
+   },
+   {
+    "p": "Cycle Extreme est un jeu de VTT dans le navigateur, publié sur GamePix : 8,2 sur 10 pour 1,69 mille votes, aucun moteur nommé, listé pour ordinateur et mobile, en paysage. Super Bike Racing vient du même éditeur, avec 8,2 sur 10 pour 35 votes, Construct 3 comme moteur, et un format portrait, ce qui est rare pour une course. Neo Traffic Rider Championship change de ton : l'écran-titre est une photographie d'un pilote sur une route côtière, et une fois lancé, l'interface affiche la position dans le peloton sous forme de fraction, un compte à rebours qui part de 91 secondes et une barre de progression de la route de zéro à cent pour cent."
+   },
+   {
+    "h": "Deux jeux qui ne sont pas des courses"
+   },
+   {
+    "p": "Nitrovenant 2 annonce la couleur : Smash the zombie horde on three lanes. La voiture avance seule sur une route à trois voies et vous choisissez la voie ; l'interface place une barre de vie à 100 sur 100 en haut à gauche, une seconde barre en dessous avec un pourcentage, et un compteur de munitions. Turbo Dismounting consiste à organiser un accident : un stickman à diriger sur des parcours dangereux pour accumuler les collisions, avec des niveaux à débloquer en chemin et l'objectif d'une chute aussi spectaculaire que possible."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Moto Maniac 2 pour le trial pur, Moto X3M si vous voulez le même genre la nuit, Cycle Extreme ou Super Bike Racing pour une course simple, Nitrovenant 2 si vous voulez détruire quelque chose, Turbo Dismounting si l'idée de rater un saut vous fait rire. Tous se jouent au clavier comme au doigt. Un détail commun aux sept : aucun ne demande de compte ni de téléchargement, et tous se relancent en un clic depuis la page où vous êtes."
+   }
+  ]
+ },
+ "fr/tag/car-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Sept jeux de voitures, cinq façons de conduire"
+   },
+   {
+    "p": "Un dragster, une montée hors piste, deux drifts, une voiture qui écrase des zombies et une moto qui n'a rien à faire ici : cette étagère est moins une catégorie qu'un tiroir, et chaque jeu demande une tout autre main."
+   },
+   {
+    "h": "Le départ arrêté : Drag Racing Club"
+   },
+   {
+    "p": "Drag Racing Club est un jeu de dragster vu depuis le siège du pilote. Vous êtes au volant, le tableau de bord et le compte-tours occupent le bas de l'écran, une pédale se trouve à droite, et la ligne des toits de la ville défile derrière le pare-brise. Pas de circuit à apprendre, pas de virage à négocier : un dragster, c'est deux voitures, une piste courte et un départ, et le jeu met tout son poids sur les deux premières secondes."
+   },
+   {
+    "h": "La montée : Mad Racing: Hill Climb"
+   },
+   {
+    "p": "Mad Racing: Hill Climb est une course de montée hors piste à deux commandes. La description de l'éditeur est étonnamment étroite : gérer l'équilibre entre l'accélérateur et le frein. Un accélérateur, un frein, et c'est tout ; l'éditeur qualifie lui-même les commandes de plutôt simples, et tout le jeu consiste en ce qu'on en fait sur une pente. C'est le genre où l'on comprend en dix secondes et où l'on recommence pendant vingt minutes."
+   },
+   {
+    "h": "Le drift : Russian Car Drift 3D et Train Drift"
+   },
+   {
+    "p": "Russian Car Drift 3D est un jeu de conduite isométrique publié sur GamePix : 8,2 sur 3,08 mille votes, Unity comme moteur, listé pour ordinateur et mobile, en portrait. Train Drift vient du même éditeur, avec 8,2 pour 270 votes, Unity et WebGL comme moteur, et un format horizontal. Les deux partent de la même idée, une glisse à contrôler, mais l'un vous donne une voiture vue de haut et l'autre un train sur des rails, ce qui change tout le rapport à la trajectoire."
+   },
+   {
+    "h": "La voiture comme arme : Supercars Zombie Driving"
+   },
+   {
+    "p": "Supercars Zombie Driving est un jeu de conduite 3D où l'arme, c'est la voiture. Vous avez trouvé l'une des rares machines de la ville qui roule encore, et elle se trouve être rapide. On peut descendre et courir à pied, le jeu le permet, mais l'éditeur est clair : on est bien plus en sécurité et bien plus rapide en voiture, et c'est aussi votre seul moyen d'attaque, puisque foncer sur un zombie le tue."
+   },
+   {
+    "h": "Lequel ouvrir"
+   },
+   {
+    "h": "Deux qui débordent du tiroir"
+   },
+   {
+    "p": "Deux autres jeux de cette étagère ne se rangent dans aucune des familles ci-dessus. Neo Traffic Rider Championship est une course de moto sur une route côtière, avec une position dans le peloton affichée en fraction, un compte à rebours qui part de 91 secondes et une barre de progression de zéro à cent pour cent. Nitrovenant 2 est un jeu de destruction : la voiture avance seule sur trois voies, vous choisissez la voie, et l'objectif annoncé par l'éditeur est de fracasser la horde de zombies."
+   }
+  ]
+ },
+ "fr/tag/war-zombies/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Cinq jeux de guerre, et deux où vous ne tirez pas"
+   },
+   {
+    "p": "Cette étagère aligne cinq jeux de guerre et de zombies, mais deux d'entre eux vous retirent le tir : dans l'un, votre escouade tire toute seule, dans l'autre vous n'êtes que le porteur de munitions."
+   },
+   {
+    "h": "Alnaji : l'escouade tire pour vous"
+   },
+   {
+    "p": "Dans Zombie War 2026, il y a un moment où tout le jeu devient clair : votre escouade est alignée sur un long pont, les zombies arrivent de l'autre bout, et les tirs partent déjà sans vous. Vous n'appuyez pas sur la détente, vous décidez de la ligne et du moment. C'est le jeu le plus passif des cinq, et c'est aussi celui qui se regarde le plus volontiers."
+   },
+   {
+    "h": "Run Gun Robots : traverser et tirer"
+   },
+   {
+    "p": "Run Gun Robots est un jeu d'action à défilement latéral situé sur un champ de bataille robotique. Le résumé de l'éditeur est court : traverser les niveaux, tirer sur les ennemis mécaniques, éviter les pièges. C'est le plus classique de la liste, celui qui demande des doigts plutôt que des décisions, et le seul où l'on avance vraiment dans un décor."
+   },
+   {
+    "h": "Snow Mo-Cannon Shooting Game : un canon, des munitions colorées"
+   },
+   {
+    "p": "Ici, la défense se fait par vagues dans une forêt enneigée. Des rangées de bonhommes de neige surgissent entre les sapins, votre canon est dans le coin en bas à droite, et les boules colorées du bas de l'écran sont vos munitions. Vous ne déplacez pas le canon : vous choisissez ce que vous tirez et quand, et la réserve colorée est la vraie contrainte."
+   },
+   {
+    "h": "Toss Ammo : ravitailler, pas viser"
+   },
+   {
+    "p": "Toss Ammo est un jeu de ravitaillement, pas un jeu de tir. Trois soldats tiennent une ligne et tirent tout seuls ; votre seul travail est de garder leurs chargeurs pleins. Le résumé de l'éditeur le dit tel quel, et il faut le croire : si vous cherchez un réticule, vous ne le trouverez pas. C'est le plus original des cinq."
+   },
+   {
+    "h": "World of WarTanks : le blindage avant le canon"
+   },
+   {
+    "p": "World of WarTanks est un jeu de chars dans le navigateur, avec un accent sur la stratégie. On conduit un char, on prend des missions, et on dépense ce que ces missions rapportent en meilleur blindage. La progression passe donc par la survie plutôt que par la puissance de feu, et cela change la façon de jouer les premières missions."
+   },
+   {
+    "h": "Lequel ouvrir"
+   },
+   {
+    "p": "Ce qui sépare vraiment les cinq, c'est la main. Run Gun Robots et Snow Mo-Cannon demandent de viser, Toss Ammo demande de compter, Alnaji demande de choisir un moment, World of WarTanks demande de choisir un achat. Si vous avez deux minutes, les deux premiers ; si vous voulez une session qui dure, le dernier."
+   },
+   {
+    "p": "Run Gun Robots pour de l'action immédiate, Toss Ammo pour quelque chose de différent, Snow Mo-Cannon pour une défense par vagues, Alnaji pour regarder une escouade travailler, World of WarTanks pour progresser sur la durée. Aucun ne demande de compte. Un mot pour finir : aucun de ces cinq jeux ne demande de compte."
+   }
+  ]
+ },
+ "fr/tag/football-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Sept jeux de football, aucun ne dure quatre-vingt-dix minutes"
+   },
+   {
+    "p": "Sept jeux de football sur cette étagère, et pas un seul ne vous demande de courir pendant un match entier : des coups de pied arrêtés, des têtes énormes, un effectif réduit, un panda, et des séances de tirs au but."
+   },
+   {
+    "h": "Foot Chinko : il ne reste que les coups de pied arrêtés"
+   },
+   {
+    "p": "Foot Chinko est un jeu de football qui a jeté la course, les passes et les quatre-vingt-dix minutes. Il ne reste que ce qui décide les matchs : le coup de pied arrêté. Vous tirez un coup franc, un corner, et le ballon fait le reste. C'est le plus tactique de la liste, parce que la seule chose que vous contrôlez est le geste."
+   },
+   {
+    "h": "Football Heads : deux têtes et un ballon"
+   },
+   {
+    "p": "Football Heads est du football d'arcade joué par deux têtes énormes sur de petites jambes. On se déplace à gauche et à droite, on saute, on tire, et le ballon rebondit sur un terrain large de quelques pas. Pas de passe, pas de hors-jeu, pas de milieu de terrain : le jeu tient dans un duel à la hauteur du saut."
+   },
+   {
+    "h": "Football Masters : un joueur par joueur"
+   },
+   {
+    "p": "Football Masters est un jeu de football à effectif réduit conçu pour un clavier. Chaque joueur contrôle un joueur de champ, se déplace avec un jeu de touches, tire avec une touche et déclenche une frappe plus puissante avec une autre. C'est le seul des sept où l'on dirige un joueur parmi d'autres, et le seul qui demande de regarder le terrain entier."
+   },
+   {
+    "h": "Football Panda : un panda sur une pelouse de nuit"
+   },
+   {
+    "p": "Football Panda est un jeu de football court, avec un panda à la place de l'attaquant. Vous guidez l'animal sur un terrain nocturne, vous essayez de mettre le ballon là où il doit aller, et vous le faites avant la fin du temps. C'est le plus léger des sept, et celui qui se termine le plus vite."
+   },
+   {
+    "h": "Head Ball et Head the Ball : deux jeux de la même famille"
+   },
+   {
+    "p": "Head Ball Hyper Casual Game est un petit jeu de sport arcade publié sur GamePix : 8,2 sur 121 votes, Construct 3 comme moteur, listé pour ordinateur et mobile. Head the Ball vient du même éditeur et de la même famille, avec 8,6 sur 10 pour 246 votes, également sous Construct 3. Les deux tiennent en un écran et en quelques secondes de partie."
+   },
+   {
+    "h": "Penalty Shooters : les dernières minutes"
+   },
+   {
+    "p": "Penalty Shooters est un jeu de football sur les dernières minutes d'un match de coupe, quand la rencontre cesse d'être un match pour devenir une séance de tirs au but. Vous choisissez une ligue, vous y prenez une équipe, et il ne reste que le face-à-face. C'est le plus proche du football réel des sept, et aussi le plus tendu."
+   },
+   {
+    "h": "Lequel ouvrir"
+   },
+   {
+    "p": "Foot Chinko pour la précision, Football Heads pour rire à deux, Football Masters si vous voulez diriger un joueur, Penalty Shooters pour la tension. Aucun ne demande de compte."
+   }
+  ]
+ },
+ "fr/tag/block-puzzles/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Huit jeux de blocs, deux logiques"
+   },
+   {
+    "p": "Les huit jeux de cette étagère se divisent en deux familles : ceux où les pièces attendent en bas de l'écran que vous les glissiez, et ceux où elles tombent et où il faut les poser en mouvement. Dans les deux cas, ce qui change d'un jeu à l'autre est le temps que vous avez pour décider."
+   },
+   {
+    "h": "Les pièces qu'on glisse : 10x10, Block Puzzle, Jewel Blocks"
+   },
+   {
+    "p": "10x10 Block Puzzle Classic est un puzzle de blocs sur une grille de dix sur dix : le plateau occupe l'écran, la pièce que vous avez en main attend dans une réserve en dessous, et vous la faites glisser sur la grille avant de relâcher. Block Puzzle suit la même règle avec trois pièces proposées à la fois en bas de l'écran, et une seule tâche : glisser une pièce pour remplir des lignes et des colonnes. Jewel Blocks pose la même mécanique sur une grille de pierre, mais les pièces sont de petits ensembles de joyaux reliés entre eux, et un tour consiste à en poser un."
+   },
+   {
+    "h": "Ceux qui empilent autrement : 2048 X2 et Tentrix"
+   },
+   {
+    "p": "2048 X2 Merge Blocks reprend l'idée de la fusion de nombres et la couche sur le côté : au lieu de faire glisser tout un plateau d'un balayage, vous laissez tomber une tuile numérotée à la fois dans un puits haut. Tentrix est le puzzle de blocs qui tombent dans un puits large de dix cases : les pièces descendent du haut, vous les déplacez et les faites tourner pendant la chute, et une ligne complète d'un mur à l'autre s'efface."
+   },
+   {
+    "h": "Ceux qui demandent autre chose : Break Ice, DD Blocky, Pack the Van"
+   },
+   {
+    "p": "Break Ice est un casse-blocs dans la neige : chaque niveau est un mur de glace colorée et vous disposez d'un nombre fixe de coups pour abattre tout le mur, en touchant deux blocs ou plus de la même couleur. DD Blocky est un puzzle d'assemblage pour un seul joueur : une petite grille au centre, un plateau de pièces colorées en dessous, et l'on fait glisser jusqu'à ce que tout rentre. Pack the Van est un puzzle de rangement qui prend son travail au sérieux : une camionnette ouverte à gauche, un tas de meubles dehors, et le niveau se termine quand chaque pièce est à l'intérieur."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Block Puzzle pour la version calme, 10x10 pour la même chose en plus serré, Jewel Blocks si vous aimez les pièces qui ne sont pas des rectangles, Break Ice pour un nombre de coups limité, DD Blocky pour assembler, Tentrix si vous voulez du temps réel, Pack the Van pour un vrai casse-tête de rangement. Tous se jouent au doigt comme à la souris."
+   }
+  ]
+ },
+ "fr/tag/escape-and-hidden/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Neuf jeux d'évasion, et peu de portes"
+   },
+   {
+    "p": "Cette étagère porte le nom d'évasion, mais ce qu'on y trouve est plus varié : des salles à fouiller, des différences à repérer, des gemmes à aligner, un sudoku, des blocs à retirer et un tombeau à traverser."
+   },
+   {
+    "h": "Les salles et les portes : 100 Doors Escape Puzzle et Exit Puzzle"
+   },
+   {
+    "p": "100 Doors Escape Puzzle demande deux attentes avant d'atteindre l'écran titre : un écran noir porte un anneau vert qui se remplit pendant le chargement, puis un bouton OK, PLAY NOW apparaît et le jeu se charge derrière. Exit Puzzle a l'allure opposée : l'écran de titre est un seul anneau lumineux portant le mot EXIT, avec un bouton PLAY en dessous, et tout le jeu baigne dans le néon."
+   },
+   {
+    "h": "Le tombeau : Tiny Tomb"
+   },
+   {
+    "p": "Tiny Tomb est un jeu d'exploration dans un tombeau cubique découpé en salles. L'éditeur décrit un réveil en explorateur dans un tombeau divisé en nombreuses salles cubiques, des déplacements avec le peu d'équipement du départ, des trésors trouvés au fil de l'exploration, et la recherche d'une sortie par laquelle emmener ceux qui sont enfermés comme vous. C'est le seul des neuf qui se traverse comme un lieu plutôt que comme une grille."
+   },
+   {
+    "h": "Observer : Crime Detective et Erase the Extra Part"
+   },
+   {
+    "p": "Dans Crime Detective - Spot Differences, la même chambre apparaît deux fois à l'écran et quelques détails ne concordent pas : sur l'une un nœud est accroché au rideau, sur l'autre une lampe murale que sa jumelle n'a pas. Erase the Extra Part construit le même exercice sur un seul geste : chaque niveau montre une scène dessinée avec une ligne de texte au-dessus, et cette ligne dit ce qui cloche dans l'image."
+   },
+   {
+    "h": "Les grilles : Jawahir, Sudoku et Cubica"
+   },
+   {
+    "p": "Jawahir 2026 est un jeu de gemmes match-three sur un plateau de huit sur huit : vous échangez deux gemmes voisines, alignez trois gemmes de la même couleur ou plus, et le plateau se vide puis retombe en place. Sudoku 2026 est le casse-tête de chiffres que vous connaissez, avec 1 200 grilles intégrées et quatre niveaux au choix. Cubica est un puzzle de blocs où deux cubes portant la même face et qui se touchent peuvent être retirés ensemble, et le plateau se reforme autour du vide qu'ils laissent."
+   },
+   {
+    "h": "Et un jeu de plateforme : Duck Escape"
+   },
+   {
+    "p": "Duck Escape réclame une touche avant tout le reste : l'écran d'accueil affiche PRESS ANY KEY TO START, et sur ma machine seule une touche permettait de passer, les clics sur l'écran ne faisaient rien. Une fois lancé, c'est un petit jeu de plateforme, et c'est le seul des neuf qui demande des réflexes plutôt que de l'observation."
+   },
+   {
+    "h": "Lequel ouvrir"
+   },
+   {
+    "p": "Tiny Tomb pour explorer, Spot Differences pour observer, Sudoku ou Jawahir pour une grille tranquille, Cubica pour un puzzle de blocs, Duck Escape si vous voulez sauter. Aucun ne demande de compte, et les neuf s'ouvrent dans la page où vous êtes. Un mot pour finir : dans cette étagère, la patience compte plus que les réflexes, sauf pour Duck Escape."
+   }
+  ]
+ },
+ "fr/tag/number-puzzles/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Huit jeux de chiffres, deux gestes"
+   },
+   {
+    "p": "Les jeux de cette étagère mettent le calcul sur le plateau : faire tomber des nombres identiques jusqu'à la fusion, additionner jusqu'à dix pile, ou remplir une grille. Deux gestes seulement les séparent, le lâcher et le glissement, mais ils donnent des jeux très différents."
+   },
+   {
+    "h": "Les chutes : Drop The Number, Watermelon Merging, Drop Planets"
+   },
+   {
+    "p": "Drop The Number: Merge Puzzle Game est un puzzle de chute et de fusion joué dans une seule colonne étroite : un bloc numéroté attend au-dessus du plateau, vous choisissez où il tombe, et il s'empile. Watermelon Merging est construit autour d'un seul toucher, et la description de l'éditeur est courte et franche : touchez l'écran du doigt pour fusionner les fruits. Drop Planets est un puzzle physique avec une seule pièce mobile, le moment où vous lâchez : une planète pend en haut de l'écran, un bol l'attend en dessous, et votre seule décision est l'endroit du lâcher."
+   },
+   {
+    "h": "Les glissements : 2048, 2048 X2, Get 10"
+   },
+   {
+    "p": "2048 est un puzzle de tuiles glissantes sur une grille de quatre sur quatre : on commence avec deux tuiles et on finit, si on joue bien, avec une seule tuile portant le nombre 2048. 2048 X2 Merge Blocks reprend la même idée et la couche sur le côté : au lieu de faire glisser tout un plateau d'un balayage, vous laissez tomber une tuile numérotée à la fois dans un puits haut. Get 10 est posé sur une grille de cinq cases sur cinq, et le principe est de relier des nombres voisins pour faire monter leur valeur, tuile après tuile."
+   },
+   {
+    "h": "Les grilles de logique : Number Sums et Ultimate Sudoku"
+   },
+   {
+    "p": "Number Sums est un puzzle de logique avec des nombres : il faut atteindre la somme cible de chaque ligne et de chaque colonne en sélectionnant les bonnes cases dans une grille. Ultimate Sudoku est le jeu de chiffres que vous connaissez, avec la règle habituelle : remplir chaque ligne, chaque colonne et chaque carré avec les chiffres de 1 à 9, sans jamais répéter. Les deux se jouent sans chrono, et c'est ce qui les rend reposants plutôt que stressants."
+   },
+   {
+    "h": "Ce qu'ils demandent vraiment"
+   },
+   {
+    "p": "Les jeux de chute demandent de voir deux coups à l'avance, les jeux de glissement demandent de choisir un coin et de s'y tenir, et les grilles de logique demandent de la patience. Si vous avez cinq minutes et un téléphone, prenez une chute ; si vous avez une demi-heure, prenez une grille. Aucun des huit ne demande de compte, et tous s'ouvrent dans la page où vous êtes."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Watermelon Merging pour le geste le plus simple, 2048 si vous n'y avez jamais joué, Drop The Number pour une colonne et des chiffres, Number Sums si vous voulez réfléchir sans chrono. Un dernier point : aucun de ces huit jeux n'a de chrono qui vous presse, ce qui les rend utilisables dans un trajet ou entre deux choses."
+   }
+  ]
+ },
+ "fr/tag/war-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Neuf jeux de guerre, trois façons de la faire"
+   },
+   {
+    "p": "Neuf jeux de guerre sur cette étagère, et trois façons de les aborder : deux joueurs sur le même appareil, des équipes en ligne, et des missions solitaires. Le reste est une question d'arme et de décor."
+   },
+   {
+    "h": "1941 Frozen Front : campagne ou deux sur le même appareil"
+   },
+   {
+    "p": "L'écran-titre de 1941 Frozen Front propose deux boutons : Campaigns et Pass & Play. Campaigns est la voie solo, et Pass and Play réunit deux joueurs sur un seul appareil, chacun à son tour sur le même plateau. C'est le seul des neuf où l'on joue à deux sans réseau, et cela suffit à le rendre différent des autres."
+   },
+   {
+    "h": "Les tirs en équipe : Battle Shot Elite, Strykon, Counter vs Terrorist Strike"
+   },
+   {
+    "p": "Battle Shot Elite est un jeu de tir 3D à la première personne construit autour de parties en équipe : le match à mort par équipe, où deux équipes s'éliminent pour marquer, et la capture du drapeau. Strykon est un jeu de tir 3D au clavier et à la souris, dans une arène compétitive où chaque soldat a des armes et une armure. Counter vs Terrorist Strike tourne dans le navigateur, avec un écran de départ organisé autour d'un soldat antiterroriste armé d'un fusil."
+   },
+   {
+    "h": "Les solitaires : Frontline Assault, Commando Force 2, Stickman Prison Counter Assault"
+   },
+   {
+    "p": "Frontline Assault vous dépose derrière la ligne de front, en terrain ennemi, sans renfort à attendre. Commando Force 2 commence par un détail qui vaut la peine d'être su : un clic parfaitement immobile ne fait rien sur ses menus, il faut appuyer et déplacer la souris de quelques pixels avant de relâcher. Stickman Prison Counter Assault est un jeu de tir 3D sur une évasion : un camp veut sortir des cellules, l'autre est la loi qui tente de l'en empêcher."
+   },
+   {
+    "h": "Un char et une île : War of Tanks 3D et War the Knights"
+   },
+   {
+    "p": "War of Tanks 3D est une bataille de chars à la première personne : vous êtes dans la caisse d'un char sur un vaste champ vert bordé d'arbres, sous un ciel bas, et un char ennemi avance entre les troncs. War the Knights montre une seule île vue d'en haut et légèrement de côté, avec des pentes vertes qui descendent vers une plage de sable et une eau bleu pâle en bas de l'image."
+   },
+   {
+    "h": "Lequel ouvrir"
+   },
+   {
+    "p": "1941 Frozen Front si vous avez quelqu'un à côté de vous, Strykon ou Battle Shot Elite pour une arène, Frontline Assault pour une mission solo, War of Tanks 3D si vous voulez un char, et Commando Force 2 si vous voulez avancer à pied. Aucun ne demande de compte, et les neuf se lancent en un clic. Un dernier détail utile : les jeux de cette étagère se jouent presque tous au clavier et à la souris, et ceux qui acceptent le doigt le signalent sur leur page. Ceux qui se jouent à deux sur le même appareil restent une exception ici, et c'est 1941 Frozen Front qui la porte."
+   }
+  ]
+ },
+ "fr/tag/stack-and-drop/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Quatorze jeux, et quatre façons de tomber"
+   },
+   {
+    "p": "Cette étagère porte le nom d'empilement, mais elle contient surtout des jeux où quelque chose tombe : des blocs, un fantôme, une citrouille, un traîneau. Voici les quatre familles, et ce que chacune demande."
+   },
+   {
+    "h": "Empiler : Color Tower, Fit Cats, Tower Mania"
+   },
+   {
+    "p": "Color Tower est un jeu d'empilement : bâtir une tour de blocs colorés et la garder debout, avec une description d'éditeur aussi directe que le jeu. Fit Cats transforme l'exercice : l'étagère est une armoire, les briques sont des chats tout ronds qui arrivent l'un après l'autre, et une pince tient un chat au-dessus de la pile avant de le lâcher. Tower Mania est le même genre en portrait, joué avec un doigt, où l'on empile des blocs par des appuis réfléchis."
+   },
+   {
+    "h": "Voler : Ghost Float, Fall Pumpkin, Xmas Furious"
+   },
+   {
+    "p": "Ghost Float est un jeu de vol en portrait à un seul bouton : un petit fantôme blanc aux joues roses flotte dans un ciel jaune vif, et maintenir le bouton le fait monter. Fall Pumpkin tient aussi en une seule commande, avec un personnage à tête de citrouille, chapeau de sorcière et robe violette. Xmas Furious est un vol à défilement horizontal : maintenez appuyé et les rennes se soulèvent, cinq rennes en ligne devant le traîneau rouge."
+   },
+   {
+    "h": "Des blocs : Ocean Crash, Tiny Boxes, Snake 2026"
+   },
+   {
+    "p": "Ocean Crash est un jeu de blocs qui tombent avec des animaux pour pièces, et le but annoncé par l'éditeur est d'empêcher la grille de se remplir le plus longtemps possible. Tiny Boxes est un petit puzzle de blocs à la limite de coups serrée, avec des cubes verts souriants posés sur un rebord herbeux au-dessus de la mer et le numéro du niveau affiché. Snake 2026 propose un choix avant de commencer : Classique, où les murs terminent la partie, ou Sans murs."
+   },
+   {
+    "h": "Le reste : du facteur, un spinner, un chien, un cadeau, une glace"
+   },
+   {
+    "p": "Christmas Candy Cane est un jeu d'arcade dans un bureau de poste à la menthe poivrée, avec un facteur sucre d'orge sur l'écran de titre. Fidget Spinner Mania ne parle que d'une chose : faire tourner un hand spinner aussi vite que possible, en glissant à gauche et à droite. Safety Sheriff Labrador est un jeu cartoon de sécurité pour enfants, où l'on guide un labrador policier dans des situations à risque. Santa's Secret Gift est un jeu de plateforme en pixel art construit autour d'un cadeau qui se téléporte, avec le père Noël déplacé aux flèches. Roll Rush: Ice Cream Tycoon affiche son nom en grand, le sous-titre THE ICE CREAM ROLL TYCOON, un bouton PLAY vert et un badge verrouillé sur le coin."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Tower Mania pour empiler au doigt, Ghost Float pour une minute de vol, Ocean Crash pour des blocs, Snake 2026 si vous voulez l'ancien jeu avec une option en plus. Un mot pour finir : ces quatorze jeux se lancent en un clic et se quittent sans rien perdre, ce qui en fait de bons jeux de pause."
+   }
+  ]
+ },
+ "fr/tag/merge-and-fruit/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Quatorze jeux, quatre gestes"
+   },
+   {
+    "p": "Fusionner, découper, verser, lancer : les quatorze jeux de cette étagère tiennent dans ces quatre verbes, et chacun se juge à la précision qu'il demande plutôt qu'à son décor."
+   },
+   {
+    "h": "Fusionner : Fruit Merge Reloaded, Super Watermelon, Merge Ant"
+   },
+   {
+    "p": "Fruit Merge Reloaded reprend l'idée du dépôt et de la fusion avec une chaîne de fruits par-dessus : les fruits tombent dans un bocal en verre, et deux fruits identiques qui se touchent se fondent en un plus gros. Super Watermelon est un jeu de fusion de fruits où l'on lance des fruits dans une aire de jeu, et où la pastèque apparaît à partir des autres. Merge Ant: Insect Fusion est une fusion qui se termine par une bataille, avec une armée de fourmis petite mais puissante à mener."
+   },
+   {
+    "h": "Découper : Crazy Knife, Fruit Chef, Fruitmaster, Throw Fast"
+   },
+   {
+    "p": "Crazy Knife est un jeu de découpe sur tapis roulant : on tranche des légumes sur un tapis rapide, et le geste est un simple appui. Fruit Chef ajoute une cuisine autour : vous maniez une lame virtuelle et tranchez des fruits en affinant le geste. Fruitmaster montre des oranges qui flottent au-dessus d'un plan de travail bleu-vert, un couteau posé sur le rebord, un score et une barre de niveau. Throw Fast est un jeu de lancer à un seul geste, construit autour d'une cible qui tourne, où l'on jette des épées."
+   },
+   {
+    "h": "Verser et trier : Pour Coffee, Potion Frenzy, Break the Candy"
+   },
+   {
+    "p": "Pour Coffee est un jeu de timing à une seule commande, consacré au remplissage des tasses : vous maniez le bec d'une machine à café et un client glisse sa tasse dessous. Potion Frenzy est un puzzle autour des potions et de leurs couleurs, joué dans un cadre vertical, où l'on associe des éléments. Break the Candy est un jeu d'arcade où l'on casse des bonbons pour marquer des points, avec une difficulté qui monte à chaque niveau et une visée précise à tenir."
+   },
+   {
+    "h": "Le reste : Slime Color, Candy Buff, Snake 2026, Roll Rush"
+   },
+   {
+    "p": "Slime Color mêle arcade et coloriage : on traverse des niveaux rapides en ramassant des taches de peinture. Candy Buff est un jeu de course arcade dans un décor de confiserie, avec un enfant aux cheveux roux sur l'écran de titre. Snake 2026 est le serpent classique, avec le choix entre murs mortels et plateau ouvert. Roll Rush: Ice Cream Tycoon est un jeu de glace roulée, avec un badge verrouillé sur sa carte de départ."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Fruit Merge Reloaded pour la fusion la plus lisible, Crazy Knife pour découper sans réfléchir, Pour Coffee pour le timing pur, Throw Fast si vous voulez viser. Un point commun aux quatorze : aucun ne demande de compte, tous se jouent au doigt comme à la souris, et la partie se relance en un geste quand elle est perdue. C'est ce qui les rend faciles à essayer dans l'ordre avant de choisir celui qu'on garde. Chacun se relance en un clic depuis la page où vous êtes."
+   }
+  ]
+ },
+ "fr/category/strategy/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Douze jeux de stratégie, et une seule question"
+   },
+   {
+    "p": "Tenir un château, tenir une base, tenir une forteresse, gérer une station-service ou combiner des éléments : les douze jeux de cette catégorie posent tous la même question, où mettre ce que vous avez, et avec quel argent."
+   },
+   {
+    "h": "Les sièges et les tours : Defend the Castle, Space Tower Defense, Zombie Fortress"
+   },
+   {
+    "p": "Defend the Castle tient un seul château face à un siège qui ne s'arrête pas : on construit des murs, on déploie des canons et des archers, et tout se paie en or et en bois, les mines et les bûcherons occupant chacun une case qui ne défend rien. Space Tower Defense est un tower defense en 3D où des véhicules ennemis descendent un itinéraire fixe vers votre base, et où chaque tour posée tire toute seule. Zombie Fortress, titré sur sa page Empire Tower Defense - Zombie Fortress, vous met dans le rôle de celui qui décide où se placent les archers pendant que les vagues arrivent."
+   },
+   {
+    "h": "Les champs de bataille : WW1 Battle Simulator, Stickman Simulator, Castel War 3D, Tower Crush"
+   },
+   {
+    "p": "WW1 Battle Simulator est un jeu de stratégie 3D en vue isométrique situé dans la seconde moitié de la Première Guerre mondiale, où l'on place des unités avec un budget affiché en bas de l'écran. Stickman Simulator Final Battle tient sur une seule décision : qui entre sur le terrain, et où, avec une grille de cases et un compteur de pièces. Castel War 3D construit tout autour d'une route entre un pont et un château, et se conduit en maintenant le bouton et en glissant. Tower Crush est un duel entre deux tours de quatre étages, chacune portant une arme."
+   },
+   {
+    "h": "Les nouveaux : Colony Flow, Everything Forge, Mirage Stop, Stronghold Saladin"
+   },
+   {
+    "p": "Colony Flow est un jeu d'image construit sur une file de blocs numérotés : un dessin en pixels occupe le haut de l'écran, en partie colorié, en partie vide, et les blocs arrivent dans un ordre qu'il faut suivre. Everything Forge est un puzzle de fabrication bâti sur une idée très ancienne : donner au joueur une poignée d'éléments de départ et le laisser combiner. Mirage Stop est un petit jeu de gestion dans une station-service au bord d'une route du désert, vue en 3D inclinée, avec une longue auvent sur poteaux. Stronghold Saladin Online est un jeu de siège en blocs 3D à facettes vu de dessus, avec deux entrées et deux jeux qui partagent une seule armée."
+   },
+   {
+    "h": "Lequel ouvrir"
+   },
+   {
+    "p": "Defend the Castle pour gérer deux monnaies, Everything Forge si vous aimez combiner, Mirage Stop pour quelque chose de calme, WW1 Battle Simulator pour placer des unités. Tous s'ouvrent dans la page où vous êtes, sans compte. Deux détails pratiques avant de choisir : la plupart de ces jeux se jouent au doigt comme à la souris, et ceux qui demandent un clavier le disent clairement sur leur page. Si vous êtes sur téléphone, commencez par Defend the Castle et Everything Forge, qui tiennent tous les deux dans un écran vertical."
+   }
+  ]
+ },
+ "fr/tag/cards-and-numbers/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Dix-huit jeux de cartes, de chiffres et de grilles"
+   },
+   {
+    "p": "Cette étagère est la plus fournie du site, et elle mélange quatre choses : des jeux de cartes classiques, des grilles de chiffres, des jeux de mémoire et des quiz. Le point commun est qu'on y réfléchit assis."
+   },
+   {
+    "h": "Les cartes : Solitaire Master, Mahjong Master 2, Checkers Legend"
+   },
+   {
+    "p": "Solitaire Master réunit trois des plus célèbres jeux de patience derrière un seul menu : Klondike, FreeCell et Spiderette, qui partagent un jeu de cartes. Mahjong Master 2 est un solitaire par associations, joué sur un plateau déjà disposé : on le vide en associant des tuiles identiques et en les retirant. Checkers Legend est le jeu de dames que vous connaissez, sur huit cases sur huit, contre l'ordinateur ou contre quelqu'un assis à côté de vous."
+   },
+   {
+    "h": "Les chiffres : Sudoku, Number Sums, Get 10, Waffle Words"
+   },
+   {
+    "p": "Ultimate Sudoku et Sudoku 2026 sont la même règle, remplir chaque ligne, chaque colonne et chaque carré avec les chiffres de 1 à 9, la seconde version annonçant 1 200 grilles et quatre niveaux. Number Sums demande d'atteindre la somme cible de chaque ligne et de chaque colonne en sélectionnant les bonnes cases. Get 10 est posé sur une grille de cinq cases sur cinq, où l'on relie des nombres voisins pour faire monter leur valeur. Waffle Words place une grille de tuiles de bois de sept sur sept, chaque tuile portant une lettre."
+   },
+   {
+    "h": "Les grilles à déduire : Minesweeper, Queens, PetDoku, Seat the Guests"
+   },
+   {
+    "p": "Minesweeper est le démineur dans sa version nue : une grille de tuiles grises, pas de décor, pas de personnage. Explainable Minesweeper est le même jeu avec une chose corrigée, l'idée de l'éditeur étant qu'une déduction d'un pas suffit à résoudre. Queens ouvre sur un patchwork de huit couleurs étalé sur un plateau de huit sur huit. PetDoku s'ouvre sur une partie de cache-cache, avec des animaux à retrouver, et Seat the Guests est un puzzle de logique de mariage où chaque invité a un numéro de 1 à 6 et une couleur, une table ne pouvant pas avoir deux fois le même."
+   },
+   {
+    "h": "La mémoire et les quiz : Flip Match, Kobadoo Flags, Kobadoo Shapes"
+   },
+   {
+    "p": "Flip Match est un jeu de mémoire avec un village médiéval derrière : des cartes face cachée sur un petit plateau, deux retournées à la fois. Kobadoo Flags est un quiz de drapeaux construit sur une grille, avec une ligne de consignes en haut de l'écran. Kobadoo Shapes est un jeu de mémoire fondé sur des formes colorées, avec un plateau de trente formes et la même ligne de consignes."
+   },
+   {
+    "h": "Par où commencer"
+   },
+   {
+    "p": "Solitaire Master pour un classique, Number Sums si vous voulez réfléchir sans chrono, Flip Match pour la mémoire, Queens pour une grille qui demande de la déduction. Tous se jouent au doigt comme à la souris. Un point pratique : ces jeux se jouent très bien au doigt, et plusieurs proposent une grille assez grande pour un téléphone tenu droit. Chacun se relance en un clic depuis la page où vous êtes."
+   }
+  ]
+ },
+ "fr/category/two-player/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Douze jeux pour deux, du duel au plateau"
+   },
+   {
+    "p": "Cette catégorie ne contient pas douze jeux du même genre : il y a des duels d'action, des plateformes à deux, et des plateaux où l'on attend son tour. Ce qui les réunit est une seule chose, on joue à côté de quelqu'un."
+   },
+   {
+    "h": "Les duels d'action : Knockback Knights, Tank Duel, Fire and Water Stickman, Red Blue Pirates"
+   },
+   {
+    "p": "Knockback Knights est un jeu de combat à deux mouvements : vous sautez, vous frappez, et les deux vous déplacent, avec la règle que l'attaque vous pousse en arrière, donc on attaque pour traverser l'arène. Tank Duel est une petite arène où un char bleu affronte un char orange, le premier à cinq gagnant, avec des balles qui ricochent et des bonus à ramasser. Fire and Water Stickman est un jeu de plateforme à deux où les bonshommes doivent être rapides et atteindre le portail. 2 Player Red Blue Pirates place deux pirates aux deux extrémités d'une longue salle de brique, chacun devant sa porte sombre."
+   },
+   {
+    "h": "Les raquettes : 8Bit Classic PingPong, Pong with Powers, Tennis 1vs1"
+   },
+   {
+    "p": "8Bit Classic PingPong est le vieux jeu de raquettes dans un look rétro 8 bits, à défier un ami. Pong with Powers garde la même règle et ajoute des bonus, avec un avertissement de l'éditeur sur l'adversaire et une vitesse affichée à l'écran. Tennis 1vs1 est un tennis rétro vu de dessus pour deux personnes, où il faut marquer dix points, avec un terrain vert à bandes pâles et un filet au milieu."
+   },
+   {
+    "h": "Les plateaux : Othello, Dots and Boxes Deluxe, Checkers Legend, Tic Tac Toe Mania"
+   },
+   {
+    "p": "Othello, aussi appelé Reversi, est un jeu de plateau et de stratégie sur une grille de 8x8, où noirs et blancs posent des pions à tour de rôle. Dots and Boxes Deluxe est le jeu classique à deux joueurs sur une grille de points : on trace des traits et on complète des carrés. Checkers Legend est le jeu de dames sur huit cases sur huit. Tic Tac Toe Mania reprend le morpion de la marge du cahier, avec neuf cases et deux symboles."
+   },
+   {
+    "h": "Et un menu de quatre jeux : 4 Games For 2 Player"
+   },
+   {
+    "p": "4 Games For 2 Player n'est pas un jeu unique mais quatre petits jeux réunis derrière un menu, que l'on ouvre dans le navigateur. C'est le bon point de départ si vous ne savez pas encore lequel des genres ci-dessus vous convient : vous les essayez tous les quatre dans la même session."
+   },
+   {
+    "h": "Lequel choisir"
+   },
+   {
+    "p": "Knockback Knights pour rire fort, Tank Duel pour un score, Othello pour un plateau, Tennis 1vs1 pour un match court. Tous se jouent à deux devant le même écran. Un dernier point pratique : sur un même clavier, il vaut mieux se mettre d'accord sur les touches avant la première manche, parce que trois de ces jeux partagent les mêmes et qu'une confusion coûte une partie. Et si l'un des deux joueurs découvre le genre, les plateaux pardonnent plus que les duels."
+   }
+  ]
+ },
+ "fr/tag/retro-and-space/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Vingt et un jeux, et beaucoup d'écrans noirs"
+   },
+   {
+    "p": "Cette étagère est la plus rétro du site : des tirs spatiaux, un serpent, des labyrinthes et une poignée de jeux d'adresse à un seul geste. Le point commun est le pixel, pas le genre."
+   },
+   {
+    "h": "Les tirs dans l'espace : Captain Space, Strike Galaxy Attack, Galactic Pixel Storm, Space Survival"
+   },
+   {
+    "p": "Captain Space est un shoot spatial vertical, et il demande un clavier : il ne se jouera donc pas sur téléphone. Strike Galaxy Attack est aussi un tir vertical, avec un vaisseau qui reste en bas d'un écran haut et étroit et arrose devant lui. Galactic Pixel Storm est en pixel art, avec le vaisseau vers le bas de l'écran sous un champ d'étoiles. Space Survival, titré Asteroids Survival, se joue depuis le cockpit d'un vaisseau, ce qui change tout le rapport au vide autour de vous."
+   },
+   {
+    "h": "Deux jeux à part : Space Cord et Space Miner"
+   },
+   {
+    "p": "Space Cord est un jeu spatial à un doigt avec une seule idée qui monte : chaque porte franchie accélère votre vaisseau. Space Miner reprend la vieille idée du grappin et de la grue et la place dans l'espace, avec un mineur dans une capsule. Les deux tiennent sur un geste et se comprennent en une manche."
+   },
+   {
+    "h": "Les classiques : Snake, Bomb'Em, Paco Paco, Ufo Run"
+   },
+   {
+    "p": "Snake est la plus vieille idée du jeu vidéo qui fonctionne encore : vous êtes une ligne qui avance, vous mangez quelque chose, et vous vous allongez. Snake 2026 propose le même jeu avec un choix avant de commencer, Classique avec des murs mortels ou Sans murs. Bomb'Em est un jeu 2D vu de dessus qui se joue aux flèches. Paco Paco est une course-poursuite dans un labyrinthe vue de dessus, avec une sphère rouge affamée à diriger. Ufo Run suit un petit alien vert dans sa soucoupe qui traverse un château."
+   },
+   {
+    "h": "Les jeux d'adresse : Rule Out, Within the Borders, Pulse Arcade, Right Time, Galaxy Challenge"
+   },
+   {
+    "p": "Rule Out est un jeu d'arcade à un seul geste, autour d'un petit personnage rond posé sur un grand anneau orange. Within the Borders tient sur un chemin sombre et étroit et un flot d'orbes. Pulse Arcade est un jeu de réflexes construit autour d'une balle sur une piste étroite. Right Time demande de frapper des cibles à l'instant où elles s'alignent, et Galaxy Challenge se déplace par des tapes précises."
+   },
+   {
+    "h": "Le reste"
+   },
+   {
+    "p": "Evil Invader est un tir vu du dessus dans une clairière de jungle, Just Bubbles est un jeu de bulles à faire éclater, Lasers and Slimes s'ouvre sur une barre bleue avec une flèche de lecture, et Invaders Destruction est un tir en portrait construit en 600 par 800 qui demande lui aussi un clavier."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Strike Galaxy Attack pour un tir vertical classique, Snake 2026 pour la vieille idée, Rule Out pour un geste, Space Cord si vous voulez de la vitesse. Un mot sur les touches : deux des jeux de cette étagère demandent un clavier, Captain Space et Invaders Destruction, et ne se joueront donc pas sur téléphone."
+   }
+  ]
+ },
+ "fr/tag/bricks-and-balls/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Vingt jeux de briques et de balles, quatre familles"
+   },
+   {
+    "p": "Des casse-briques, une balle qu'on fait sauter, des billes qui roulent et deux jeux de raquettes : cette étagère est un inventaire de ce qu'on peut faire avec une balle et un obstacle."
+   },
+   {
+    "h": "Les casse-briques : Block Breaker, Breakit, Brick Breaker Classic, Bricks Breaker Deluxe, Galaxy Bricks"
+   },
+   {
+    "p": "Block Breaker est un casse-briques dans la tradition arcade, en portrait et jouable au doigt comme à la souris. Breakit démolit des blocs sur un tableau noir. Brick Breaker Classic Arcade Fun est du genre bâti sur une bille, une raquette et un mur de briques, sans détour. Bricks Breaker Deluxe le dit lui-même : il faut regarder du côté d'Atari. Galaxy Bricks est le même genre à l'allure néon, avec une raquette à contrôler et des briques à détruire."
+   },
+   {
+    "h": "Une balle, un geste : Alien Bouncing, Bouncing Blobs, Bouncing Egg, Candy Bounce, Helix Blitz"
+   },
+   {
+    "p": "Alien Bouncing est un jeu d'arcade fondé sur un seul appui. Bouncing Blobs a un marché simple : un tap et votre blob saute, les orbes donnent du score. Bouncing Egg est un jeu de timing à une tape en pixel art plat, avec un œuf posé sur le bord d'un immense cercle noir au visage boudeur. Candy Bounce suit un bonbon qui tombe du haut de l'écran, en portrait, avec une seule commande. Helix Blitz, titré Spiral Blitz, est une balle qui descend sur une tour en spirale faite de segments."
+   },
+   {
+    "h": "Faire rouler : Rolling Ball Runner, Rolling Donut, Rolling Going Balls, Mini Springs"
+   },
+   {
+    "p": "Rolling Ball Runner est une piste sans fin avec une balle et une seule direction. Rolling Donut met un beignet rebondissant au poste de héros. Rolling Going Balls est un jeu de bille en 3D, où l'on prend en main une bille rapide. Mini Springs est un jeu de plateforme en pixels, avec un petit slime violet sur un rebord vert flottant et un ciel bleu pâle derrière."
+   },
+   {
+    "h": "Les intrus : Medieval Pong, Super Retro Ping-Pong, Boost Balloon, Trick Shot"
+   },
+   {
+    "p": "Medieval Pong, c'est du pong dans un château, avec une saveur ajoutée à la formule d'origine. Super Retro Ping-Pong est un petit jeu d'arcade sur un écran horizontal. Boost Balloon est une ascension à un seul bouton : une montgolfière rouge et orange monte dans un ciel bleu pâle. Trick Shot - World Challenge est un jeu de visée construit autour d'un geste, appuyer et tirer en arrière."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Block Breaker pour un casse-briques propre, Bouncing Blobs pour une tape, Rolling Going Balls pour la 3D, Boost Balloon pour monter sans réfléchir. Aucun de ces vingt jeux ne demande de compte, tous se relancent depuis la page où vous êtes, et la plupart tiennent sur un écran de téléphone tenu droit. Si vous hésitez, commencez par un casse-briques : c'est la forme la plus ancienne de la famille et celle qui explique le mieux les autres. Et si vous jouez sur téléphone, sachez que les casse-briques en portrait de cette page ont été dessinés pour ça, tandis que les jeux de bille en 3D demandent plutôt une souris pour viser proprement."
+   }
+  ]
+ },
+ "fr/tag/match-3/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Dix-neuf jeux d'alignement, et trois façons de bouger les pièces"
+   },
+   {
+    "p": "L'alignement de trois est la règle la plus répandue du site, mais les dix-neuf jeux de cette étagère ne demandent pas le même geste : échanger deux voisines, poser une pièce ailleurs, ou simplement attendre que la grille se remplisse."
+   },
+   {
+    "h": "L'échange de deux pièces : Jewel Legend, Super Candy Jewels, Underwater, Princess Rescue"
+   },
+   {
+    "p": "Jewel Legend est un match trois classique, et la description de l'éditeur le dit en une phrase : on échange des bijoux voisins. Super Candy Jewels suit la même règle, trois pièces identiques sur une ligne et un échange par tour. Underwater Adventures: Match 3 pose le même jeu sur une grille marine, et Princess Rescue Fruit Connect sur une grille de fruits. Dans les quatre cas, un tour est un échange, et c'est le seul geste du jeu."
+   },
+   {
+    "h": "Les décors qui changent tout : Daruma Matching, Jewel Aquarium, The Lost City"
+   },
+   {
+    "p": "Daruma Matching est un match trois sur le thème des poupées japonaises, avec la règle classique et un décor qui porte tout le jeu. Jewel Aquarium pose l'alignement sur un récif, avec des créatures marines sur un plateau en nid d'abeilles. The Lost City Match 3 est un jeu de plateau à échanger et à aligner, posé dans une jungle, avec des gemmes sur une dalle."
+   },
+   {
+    "h": "Poser au lieu d'échanger : Gemcrafter, Prism Match 3D, Merge 3D Balloons"
+   },
+   {
+    "p": "Gemcrafter est un jeu d'alignement posé sur un plateau de gemmes taillées : vous prenez une gemme et vous la posez ailleurs, ce qui n'est pas la même chose que d'échanger deux voisines. Prism Match 3D ouvre sur un monde en 3D de prismes multicolores, et les pièces sont des cubes. Merge 3D - Match 3 Balloons construit son trois en ligne autour d'une maison qui flotte dans le ciel."
+   },
+   {
+    "h": "Des grilles qui ne sont pas des grilles : Match 4, Super Chains, Connect 3, Cubica"
+   },
+   {
+    "p": "Match 4 est un puzzle de fusion en nid d'abeilles, avec des tuiles hexagonales portant chacune un nombre. Super Chains est un puzzle de chiffres joué sur un plateau de blocs carrés, chaque bloc portant un chiffre et une éclaboussure. Connect 3 est un jeu d'alignement de tuiles qui met les compétences du joueur à l'épreuve. Cubica est un puzzle de blocs où deux cubes portant la même face et qui se touchent peuvent être retirés ensemble."
+   },
+   {
+    "h": "Avec quelque chose autour : House Design, Geom-etrys, Good Flower Master"
+   },
+   {
+    "p": "House Design Match 3 est un trois en ligne doublé d'un jeu de décoration, avec le plateau au centre de l'écran. Geom-etrys est un puzzle de type match-three dessiné comme un carnet, avec une page lignée sur la moitié haute de l'écran. Good Flower Master est un petit puzzle d'arrangement : trois pots posés sur une étagère, chacun avec quelques fleurs, à remettre en ordre."
+   }
+  ]
+ },
+ "fr/category/racing/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Vingt jeux de course, et cinq façons de conduire"
+   },
+   {
+    "p": "Se garer, accélérer, glisser, tenir sur deux roues, ou provoquer un accident : cette catégorie est la plus large du site, et elle contient des jeux qui n'ont en commun que le fait qu'on y conduit quelque chose."
+   },
+   {
+    "h": "Se garer : Bus Parking Out, Corsa Park, My Parking Lot"
+   },
+   {
+    "p": "Bus Parking Out est un puzzle de parking vu de dessus, avec une file de voyageurs qui attend à l'arrêt de bus. Corsa Park est un jeu de stationnement en 3D : on démarre au volant d'une petite voiture dans un port et il faut rejoindre un rectangle. My Parking Lot est aussi un puzzle de stationnement, où l'on sort des voitures d'un parking encombré. Trois jeux, trois points de vue sur la même difficulté, la place."
+   },
+   {
+    "h": "La vitesse : Drag Racing Club, Highway Rush, Ramp Racing, Slope Racing 3D, Mudslide Mayhem"
+   },
+   {
+    "p": "Drag Racing Club se joue depuis le siège du pilote, avec le compte-tours en bas de l'écran et une seule pédale. Highway Rush Overtake Racing est une course 3D sur autoroute urbaine où la voiture rouge avance toute seule et où il faut se faufiler dans le trafic. Ramp Racing est un jeu de course pour navigateur noté 8,4 sur 10 pour 353 votes. Slope Racing 3D est un runner sans fin dont le coureur est une bille, poussée par la gravité. Mudslide Mayhem est une descente à physique, avec un buggy démonté."
+   },
+   {
+    "h": "La glisse : Drift Avenue, Russian Car Drift 3D, Train Drift, Nitrovenant 2"
+   },
+   {
+    "p": "Drift Avenue est un jeu de drift 3D qui tourne dans le navigateur, sans téléchargement ni compte. Russian Car Drift 3D est un jeu de conduite isométrique publié sur GamePix, noté 8,2 sur 3,08 mille votes, sous Unity. Train Drift vient du même éditeur et fait glisser un train plutôt qu'une voiture. Nitrovenant 2 est à part : la voiture avance seule sur trois voies, vous choisissez la voie, et l'objectif est de fracasser la horde de zombies."
+   },
+   {
+    "h": "Deux roues : Cycle Extreme, Moto Maniac 2, Moto X3M, Super Bike Racing, Neo Traffic Rider"
+   },
+   {
+    "p": "Cycle Extreme est un jeu de VTT publié sur GamePix, noté 8,2 sur 10 pour 1,69 mille votes. Moto Maniac 2 est un trial vu de côté, sur des rampes et des poutrelles suspendues au-dessus du vide. Moto X3M: Spooky Land est le même genre la nuit, avec des collines et des flaques de vase verte. Super Bike Racing est une course de moto sous Construct 3, en portrait. Neo Traffic Rider Championship affiche la position dans le peloton en fraction et un compte à rebours qui part de 91 secondes."
+   },
+   {
+    "h": "Le reste : Mad Racing, Supercars Zombie Driving, Turbo Dismounting"
+   },
+   {
+    "p": "Mad Racing: Hill Climb est une montée hors piste à deux commandes, l'accélérateur et le frein, et l'éditeur qualifie lui-même les commandes de plutôt simples. Supercars Zombie Driving est un jeu de conduite 3D où la voiture est l'arme, puisque foncer sur un zombie le tue. Turbo Dismounting consiste à organiser un accident avec un stickman, pour une chute aussi spectaculaire que possible."
+   }
+  ]
+ },
+ "fr/tag/sort-and-pour/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Dix-huit jeux de tri, et beaucoup de tubes"
+   },
+   {
+    "p": "Cette étagère range des jeux où l'on trie : des liquides dans des verres, des billes dans des éprouvettes, des écrous sur des vis. Le geste est toujours le même, prendre et verser ou dévisser, et la difficulté vient du nombre de couleurs."
+   },
+   {
+    "h": "Les liquides : Water Sort Puzzle, Water Sort Color Sort, Lipuzz, Happy Color Sorting, Mermaid Water Sort"
+   },
+   {
+    "p": "Water Sort Puzzle est un jeu de tri avec des tubes en verre, chaque tube contenant des bandes d'eau colorée. Water Sort Color Sort Puzzle part de la même règle et la complique, puisque la plupart des jeux de tri donnent des verres posés à l'endroit. Lipuzz Water Sort Puzzle est fait d'éprouvettes et de liquide coloré, avec une description d'éditeur précise sur la règle. Happy Color Sorting est direct : triez des liquides. Mermaid Water Sort se distingue par son ouverture, là où les autres commencent sur un fond vide et une rangée de tubes neutres."
+   },
+   {
+    "h": "Les billes et les écrous : Ball Sort, Sorting Balls, Nut Sort"
+   },
+   {
+    "p": "Ball Sort Puzzle Game se joue avec des éprouvettes, chacune tenant une pile de billes colorées. Sorting Balls - Puzzle a un élément central qui n'est pas une couleur mais le tube vide : deux tubes pleins de couleurs mélangées et un troisième qui permet de manœuvrer. Nut Sort Color Puzzle Game a une idée très concrète : des écrous colorés enfilés sur des vis, à remettre dans l'ordre."
+   },
+   {
+    "h": "Dévisser et démonter : Screw Puzzle Master, Nuts & Bolts, Rings Rotate, Spin Unlock"
+   },
+   {
+    "p": "Screw Puzzle Master, titré Nuts & Bolts Wood Screw Puzzle sur sa page, est un puzzle de démontage : chaque niveau montre une structure tenue par des écrous et des vis. Screw Puzzle: Nuts & Bolts est publié sur GamePix, noté 6,4 sur 14 votes, sous Unity. Rings Rotate est noté 6,2 sur 19 votes, également sous Unity pour WebGL. Spin Unlock est un puzzle de logique fait de bagues en acier et de cadenas, où chaque plateau est un ensemble de bagues à faire tourner."
+   },
+   {
+    "h": "Le reste : Colored Water, Vinyl Sort, Yarn Untangled"
+   },
+   {
+    "p": "Colored Water & Pin est un jeu de réflexion sur la conduite de l'eau, où l'on guide des jets. Vinyl Sort est un puzzle de rangement dont la description est courte et précise : rangez les vinyles. Yarn Untangled est un petit jeu de nœuds, où l'on aide un chaton en démêlant des fils. Et deux intrus figurent sur cette étagère, Jawahir et Sudoku, qui se trient par alignement et par chiffres plutôt que par couleur."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Water Sort Puzzle pour la règle la plus pure, Sorting Balls si vous voulez un tube vide pour manœuvrer, Nut Sort pour autre chose que des liquides, Spin Unlock pour les bagues. Un point pratique : ces jeux se jouent tous au doigt, et le nombre de couleurs monte doucement, ce qui les rend faciles à reprendre après une pause. Chacun se relance en un clic depuis la page où vous êtes."
+   }
+  ]
+ },
+ "fr/tag/knight-and-adventure/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Vingt-cinq jeux d'aventure, du chevalier au donjon"
+   },
+   {
+    "p": "Chevaliers, donjons, temples, avions en papier et taureaux : cette étagère est la plus hétéroclite du site, et elle se lit mieux par ce qu'on y fait que par son nom."
+   },
+   {
+    "h": "Les chevaliers : Valiant Knight, Save the Princess, Skeleton Knight, Time Dungeon, Chief Joust"
+   },
+   {
+    "p": "Valiant Knight est un jeu de plateforme à collecter sorti en 2016, qui s'ouvre toujours dans un onglet de navigateur. Valiant Knight Save the Princess est un jeu de descente à un seul bouton, avec une courte histoire en bande dessinée. Skeleton Knight est un jeu de plateforme vu de côté, avec un tout petit héros et une mission simple, traverser. Time Dungeon est un jeu de donjon en pixel art de 2021, avec un chevalier, une épée et une suite de salles. Chief Joust est un petit jeu de combat installé dans un camp du désert."
+   },
+   {
+    "h": "Les plateformes : King of Majesty, Mummy Land, Super Oscar, Epic Gaul, Geometry Maze Maps"
+   },
+   {
+    "p": "King of Majesty est un jeu de plateforme dans un décor de temple, avec un écran de titre fait de briques. Mummy Land est un jeu de plateforme autour d'une momie dans une pyramide. Super Oscar est un jeu de plateforme 2D qui demande un clavier, avec les flèches pour se déplacer. Epic Gaul est un jeu d'évasion en dessin animé posé sur un aqueduc romain. Geometry Maze Maps est un jeu d'arcade autour d'un petit carré bleu qui traverse des labyrinthes bordés."
+   },
+   {
+    "h": "Les tirs : Arrow Legacy, ChasingHunters, Guilty Sniper, Warriors VS Evil Spirits, Parmesan Partisan"
+   },
+   {
+    "p": "Arrow Legacy est un jeu de tir à l'arc en portrait avec une seule commande, une cible de la taille d'une assiette. ChasingHunters est un jeu de tir western en formes low-poly, avec un chasseur au grand chapeau et un fusil. Guilty Sniper est un jeu de cibles en pixels, en noir et blanc sur fond blanc, avec une foule de petits personnages. Warriors VS Evil Spirits est un shooter zombie 2D au clavier, avec un soldat seul. Parmesan Partisan est un jeu d'arène cartoon, avec une silhouette en cape rouge."
+   },
+   {
+    "h": "Les vols et les gestes : Cartoon Flight, Flight in Rain, Floppy Paper, Bushman Bamboo, Dodge the Bull, Don't Press It"
+   },
+   {
+    "p": "Cartoon Flight est un jeu de vol posé sur une carte, où l'on traverse des ciels. Flight in Rain est un jeu d'arcade où l'on vole sous la pluie, avec un ciel bleu pâle sur l'écran de titre. Floppy Paper reprend l'idée du jeu à oiseau avec un avion en papier : un tap pour monter. Bushman Bamboo est un jeu d'arcade où l'on franchit des écarts avec une tige. Dodge the Bull est une arène vue d'en haut, avec un minuscule clown au milieu du sable et un taureau. Don't Press It est un jeu de clic et d'exploration dans une base secrète."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "Valiant Knight pour la plateforme pure, Arrow Legacy pour le tir à l'arc, Dodge the Bull pour une arène, Don't Press It si vous voulez cliquer partout."
+   }
+  ]
+ },
+ "fr/category/shooting/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Vingt et un jeux de tir, quatre distances"
+   },
+   {
+    "p": "Cette catégorie va du sniper posté à l'arc en portrait, en passant par les arènes en équipe et les tirs d'arcade. Ce qui les sépare n'est pas l'arme mais la distance à laquelle vous décidez de combattre."
+   },
+   {
+    "h": "Les tirs à la première personne : FPS Sniper Shooting, Counter vs Terrorist Strike, Frontline Assault"
+   },
+   {
+    "p": "FPS Sniper Shooting: Production Facility vous lâche dans une cour ouverte devant une usine clôturée de cuves et de hangars, et il faut entrer et nettoyer, avec un détail de menu à connaître : un clic immobile ne fait rien, il faut appuyer et bouger la souris de quelques pixels. Counter vs Terrorist Strike tourne dans le navigateur, avec un écran de départ organisé autour d'un soldat antiterroriste armé d'un fusil. Frontline Assault vous dépose derrière la ligne de front, en terrain ennemi, sans renfort à attendre."
+   },
+   {
+    "h": "Les arènes et les équipes : Battle Shot Elite, Strykon, WW2 Call of Sniper, Commando Force 2"
+   },
+   {
+    "p": "Battle Shot Elite est bâti autour de parties en équipe, avec le match à mort par équipe et la capture du drapeau. Strykon est un jeu de tir 3D au clavier et à la souris, dans une arène compétitive. WW2 Call of Sniper vous fait choisir votre équipement avant la mission, entre configuration sniper et configuration d'assaut. Commando Force 2 demande lui aussi un clic qui bouge sur ses menus."
+   },
+   {
+    "h": "Les tirs d'arcade : Archer 2023, Bubble Shooter Pop, Green Slaughter, Brutal Zombies, In Space"
+   },
+   {
+    "p": "Archer 2023 est un tir à l'arc en portrait où un clic maintenu tend la corde et où chaque tir réussi fait monter la difficulté. Green Slaughter est un tir à défilement latéral contre une horde de zombies. Brutal Zombies vous fait tenir une position, avec des zombies qui arrivent en nombre plutôt qu'un par un. In Space est une survie 2D vue de dessus, avec un essaim d'insectes et un chargeur qui se vide."
+   },
+   {
+    "h": "Vus d'en haut et de côté : Bullet Toon, War of Tanks 3D, War the Knights, 1941 Frozen Front"
+   },
+   {
+    "p": "Bullet Toon est un jeu de tir en arène vu de dessus, qui tourne dans le navigateur sans téléchargement. War of Tanks 3D vous met dans la caisse d'un char, sur un champ vert bordé d'arbres, avec un char ennemi qui avance entre les troncs. War the Knights montre une île vue d'en haut et légèrement de côté, avec des pentes vertes et une plage de sable. 1941 Frozen Front propose deux boutons au départ, Campaigns pour le solo et Pass & Play pour deux joueurs sur le même appareil."
+   },
+   {
+    "h": "Le reste : Combat Landing, Drunken Duel, Fractal Combat X, Wild West, Stickman Prison"
+   },
+   {
+    "p": "Combat Landing ajoute un atterrissage à la fin de chaque mission aérienne. Drunken Duel retire la visée et ne garde que le timing. Fractal Combat X signale les cibles hors champ par des flèches vertes au bord du réticule, et il faut verrouiller avant de tirer. Wild West Gun Game écrit son instruction au milieu de l'écran, abattez tous les bandits de la ville. Stickman Prison Counter Assault est un tir 3D sur une évasion."
+   }
+  ]
+ },
+ "fr/category/action/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Vingt-cinq jeux d'action, cinq familles"
+   },
+   {
+    "p": "Cette catégorie mélange des courses, des sauts, des puzzles et des tirs. Ce qui les réunit est le rythme : dans tous, quelque chose avance vers vous et il faut décider vite."
+   },
+   {
+    "h": "Courir et sauter : Buba Jump, Run & Jump Jumbo Runner, Planet Escape, Subway Sprint 3D, Ice Ball Run"
+   },
+   {
+    "p": "Buba Jump est un jeu d'arcade qui se joue un saut à la fois, où le timing et l'habileté font tout. Run & Jump Jumbo Runner tient sur un seul bouton : Jumbo avance tout seul et vous touchez pour le faire sauter. Planet Escape est un jeu de collecte contre une horloge, avec des paysages verticaux qui changent. Subway Sprint 3D est un coureur sans fin à trois voies, avec des trains à éviter et des panneaux à passer en glissant. Ice Ball Run fait filer une boule de glace sur des parcours tortueux, avec des gestes minutés."
+   },
+   {
+    "h": "Skate et parkour : Faily Skater, Flip Trickster"
+   },
+   {
+    "p": "Faily Skater est un jeu de skate en 3D, et l'éditeur commence par une remarque sur la réputation des jeux de skate. Flip Trickster Parkour Simulator tient en trois mots d'éditeur : sautez, tournez, et réussissez l'atterrissage, avec des sauts et des rotations construits sur la physique. Les deux se jouent donc sur la réception autant que sur le geste."
+   },
+   {
+    "h": "Puzzles et logique : Icy Purple Head, Portal, Roll this Ball, Puzzlebot, Monster Go, Penguin Splash, Nest Quest"
+   },
+   {
+    "p": "Icy Purple Head 2 se joue avec un bouton : un appui transforme le cube violet en bloc de glace, un autre le remet en violet. Portal demande de mener une balle vers un portail sans toucher le trou noir. Roll this Ball fait glisser des blocs pour créer un chemin à une bille. Puzzlebot est pensé pour un téléphone tenu à la verticale et propose sept images. Monster Go est un puzzle de connexion de couleurs où l'on relie de petits monstres. Penguin Splash est un jeu de matching avec des pingouins à la place des bonbons."
+   },
+   {
+    "h": "Tirer et survivre : Alnaji, Run Gun Robots, Snow Mo-Cannon, Toss Ammo, World of WarTanks, Grim Spell, Counter Stickman"
+   },
+   {
+    "p": "Alnaji aligne votre escouade sur un pont, avec des zombies qui arrivent de l'autre bout et des tirs qui partent sans vous. Run Gun Robots est un jeu d'action à défilement latéral sur un champ de bataille robotique. Snow Mo-Cannon Shooting Game défend une forêt enneigée avec un canon dans le coin et des munitions colorées. Toss Ammo inverse le rôle : trois soldats tirent seuls et votre travail est de garder leurs chargeurs pleins. World of WarTanks mise sur le blindage plutôt que sur la puissance de feu. Grim Spell est une survie avec un sorcier dans une terre maudite."
+   },
+   {
+    "h": "Le reste : Saguaro, Squad Tower, Stickman Archero Fight, Stickman Street Fighting"
+   },
+   {
+    "p": "Saguaro est un jeu d'esquive dans un désert, avec un cactus à sombrero qui évite des ballons. Squad Tower mêle stratégie et action : vous montez une tour étage par étage, et chaque étage est un petit combat. Stickman Archero Fight place l'artisanat et la montée de niveau à côté des batailles."
+   }
+  ]
+ },
+ "fr/jeux-en-ligne-pc/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Onze jeux choisis pour un clavier"
+   },
+   {
+    "p": "Cette page rassemble les jeux du site qui demandent un ordinateur : un clavier, une souris, et parfois les deux. Ce n'est pas une catégorie de genre mais une liste de ce qui se joue mal au doigt, et c'est ce qui explique le mélange de tirs, de classiques et de grilles qui suit."
+   },
+   {
+    "h": "Les tirs : FPS Sniper Shooting, Battle Shot Elite, Strykon, Commando Force 2"
+   },
+   {
+    "p": "FPS Sniper Shooting: Production Facility est un tir 3D dans une usine clôturée de cuves et de hangars, avec des menus qui demandent un clic qui bouge. Battle Shot Elite se joue en équipe, avec match à mort par équipe et capture du drapeau. Strykon est un tir 3D en arène compétitive, où chaque soldat a des armes et une armure. Commando Force 2 commence par un détail à connaître : un clic parfaitement immobile ne fait rien, il faut appuyer et déplacer la souris avant de relâcher."
+   },
+   {
+    "h": "Les classiques à deux : 8Bit Classic PingPong et Pong with Powers"
+   },
+   {
+    "p": "8Bit Classic PingPong est le vieux jeu de raquettes dans un look rétro 8 bits, à défiler un ami au clavier. Pong with Powers garde la même règle et ajoute des bonus, avec une vitesse affichée à l'écran qui change en cours de partie. Les deux se jouent à deux sur le même clavier, ce qui explique leur présence ici plutôt que sur une page de téléphone."
+   },
+   {
+    "h": "L'arcade et le combat : Strike Galaxy Attack, Punch Master!"
+   },
+   {
+    "p": "Strike Galaxy Attack est un tir spatial vertical, avec un vaisseau qui reste en bas d'un écran haut et étroit et arrose devant lui. Punch Master! est un jeu de combat 3D à la première personne où l'on choisit une nation, où l'on entre dans une arène de rue, et où maintenir le bouton gauche et glisser donne un crochet, un uppercut ou une esquive selon la direction."
+   },
+   {
+    "h": "Les jeux de réflexion : Jawahir, Sudoku, Number Sums"
+   },
+   {
+    "p": "Jawahir 2026 est un jeu de gemmes match-three sur un plateau de huit sur huit, où l'on échange deux gemmes voisines pour aligner trois couleurs. Sudoku 2026 propose 1 200 grilles et quatre niveaux au choix. Number Sums demande d'atteindre la somme cible de chaque ligne et de chaque colonne en sélectionnant les bonnes cases. Ces trois-là se jouent très bien à la souris, et c'est ce qui les fait figurer sur cette page."
+   },
+   {
+    "h": "Par lequel commencer"
+   },
+   {
+    "p": "FPS Sniper Shooting pour un tir 3D, 8Bit Classic PingPong si vous avez quelqu'un à côté de vous, Punch Master! pour la souris, Number Sums pour réfléchir. Tous ces jeux s'ouvrent dans la page où vous êtes, sans téléchargement ni compte, et aucun ne demande d'installer quoi que ce soit. Un mot sur le clavier : les jeux de cette page ont été choisis parce qu'ils perdent trop au doigt, pas parce qu'ils seraient difficiles."
+   }
+  ]
+ },
+ "fr/category/sports/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Vingt-six jeux de sport, du stade au billard"
+   },
+   {
+    "p": "Football, basket, golf, boxe, tennis, bowling, billard et sumo : cette catégorie est la plus nombreuse du site, et elle contient aussi bien des jeux de geste que des jeux à une tape."
+   },
+   {
+    "h": "Le football : Foot Chinko, Football Heads, Football Masters, Football Panda"
+   },
+   {
+    "p": "Foot Chinko a jeté la course, les passes et les quatre-vingt-dix minutes, et ne garde que les coups de pied arrêtés. Football Heads se joue avec deux têtes énormes sur de petites jambes. Football Masters est un football à effectif réduit pour clavier, où chaque joueur contrôle un joueur de champ."
+   },
+   {
+    "h": "Le football encore : Head Ball, Head the Ball, Penalty Shooters, Curve Free Kick"
+   },
+   {
+    "p": "Head Ball Hyper Casual Game est un petit jeu de sport arcade publié sur GamePix, noté 8,2 sur 121 votes sous Construct 3. Head the Ball vient du même éditeur, avec 8,6 sur 10 pour 246 votes. Penalty Shooters se joue sur les dernières minutes d'un match de coupe."
+   },
+   {
+    "h": "Le basket : Basket Champs, Basketball Stars, Bouncy Dunk, Street Ball Jam, Swipy Basketball"
+   },
+   {
+    "p": "Basket Champs est un tournoi qui se joue un tir à la fois, avec une sélection nationale et une phase de groupes. Basketball Stars est un un contre un d'arcade, avec les flèches pour se déplacer et la touche Z pour un coup spécial. Bouncy Dunk tient sur un appui, avec une barre verte qui indique le temps restant. Street Ball Jam réduit le basket à un geste, dans une rue au bord de la mer."
+   },
+   {
+    "h": "Le golf et les raquettes : Golf Orbit, Just Golf, Minigolf Master, Table Tennis Rivals, Tennis Open 2020"
+   },
+   {
+    "p": "Golf Orbit frappe la balle aussi loin que possible à la souris, avec une jauge de puissance et un jeu sous Unity WebGL. Just Golf garde du golf le seul coup qui décide du trou, avec 210 niveaux. Minigolf Master est un putting arcade publié sur GamePix, daté de février 2021. Table Tennis Rivals se joue depuis derrière sa propre raquette. Tennis Open 2020 est un tennis vu du dessus sur terre battue, où l'on choisit un pays avant de prendre sa place."
+   },
+   {
+    "h": "La boxe : Boxing Hero, Boxing Stars, Punch Boxing for Dummy, Punch Master!"
+   },
+   {
+    "p": "Boxing Hero: Punch Champions est un jeu de boxe 2D avec une histoire, et cinq touches : S et D pour se déplacer, E pour la garde, J et K pour frapper au corps et à la tête, I pour l'uppercut. Boxing Stars se joue à trois tapes, pour frapper, bloquer et esquiver, avec une jauge de fatigue à surveiller. Punch Boxing for Dummy vous retire les coups : votre boxeur frappe seul quand il est à portée. Punch Master! est à la première personne, avec un glissement de souris pour chaque coup."
+   },
+   {
+    "h": "Le reste : Beach Bowling 3D, Speed Pool King, Robot Sumo, Fish Rain"
+   },
+   {
+    "p": "Beach Bowling 3D est du bowling à dix quilles sur une piste qui longe des palmiers. Fish Rain n'a pas encore d'article sur sa page, donc nous n'en dirons pas plus que son nom."
+   }
+  ]
+ },
+ "fr/computer-games/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Vingt-cinq jeux à jouer sur ordinateur"
+   },
+   {
+    "p": "Cette page rassemble les jeux du site qui demandent un clavier ou une souris, et parfois les deux. Ce n'est pas un genre : on y trouve des tirs, des plateformes, des puzzles et des classiques."
+   },
+   {
+    "h": "Les tirs à la première personne : FPS Sniper Shooting, Battle Shot Elite, Strykon, Frontline Assault, WW2 Call of Sniper"
+   },
+   {
+    "p": "FPS Sniper Shooting: Production Facility vous fait entrer dans une usine clôturée de cuves et de hangars pour la nettoyer, avec des menus qui demandent un clic qui bouge. Battle Shot Elite se joue en équipe, avec match à mort par équipe et capture du drapeau. Strykon est un tir 3D en arène compétitive, où chaque soldat a des armes et une armure. Frontline Assault vous dépose derrière la ligne de front sans renfort. WW2 Call of Sniper vous laisse choisir entre configuration sniper et configuration d'assaut avant la mission."
+   },
+   {
+    "h": "Les tirs d'arcade : Strike Galaxy Attack, Commando Force 2, Green Slaughter, Brutal Zombies, Evil Invader"
+   },
+   {
+    "p": "Strike Galaxy Attack est un tir vertical avec un vaisseau en bas d'un écran haut et étroit. Commando Force 2 rappelle sur ses menus qu'un clic immobile ne fait rien. Green Slaughter est un tir à défilement latéral contre des zombies. Brutal Zombies vous fait tenir une position face à des vagues qui arrivent en nombre. Evil Invader est un tir vu du dessus dans une clairière de jungle."
+   },
+   {
+    "h": "Les classiques et les plateformes : 8Bit Classic PingPong, Pong with Powers, Bomber Friends, Mini Springs, ParkourCraft"
+   },
+   {
+    "p": "8Bit Classic PingPong et Pong with Powers sont les deux jeux de raquettes du site, le second ajoutant des bonus et une vitesse affichée à l'écran. Bomber Friends, titré Bomb'Em sur sa page, est un jeu 2D vu de dessus qui se joue aux flèches. Mini Springs est un jeu de plateforme en pixels, avec un petit slime violet sur un rebord vert flottant. ParkourCraft est un jeu de plateforme 3D fait de cubes, où il faut aller du départ d'un parcours à son arrivée."
+   },
+   {
+    "h": "Les puzzles et les gestions : Tiny Tomb, Snake 2026, Roll Rush, Zombie Fortress"
+   },
+   {
+    "p": "Tiny Tomb est un jeu d'exploration dans un tombeau cubique découpé en salles, avec des trésors et une sortie à trouver. Snake 2026 est le serpent classique, avec le choix entre murs mortels et plateau ouvert. Roll Rush: Ice Cream Tycoon affiche son nom en grand sur sa carte de départ, avec un badge verrouillé. Zombie Fortress vous met à la place de celui qui décide où se placent les archers."
+   },
+   {
+    "h": "Les combats et les véhicules : Punch Master!, Stickman Archero Fight, Stickman Street Fighting 3D, War of Tanks 3D, Supercars Zombie Driving"
+   },
+   {
+    "p": "Punch Master! est un combat à la première personne, avec un glissement de souris par coup."
+   }
+  ]
+ },
+ "fr/tag/runners-and-jumpers/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Trente-quatre jeux de course et de saut"
+   },
+   {
+    "p": "C'est l'étagère la plus longue du site, et elle contient presque uniquement des jeux à une commande : on avance tout seul, on saute au bon moment, et la partie recommence."
+   },
+   {
+    "h": "Les coureurs sans fin : Subway Sprint 3D, Morphit, Tall and Rush, Scampurr"
+   },
+   {
+    "p": "Subway Sprint 3D est un coureur à trois voies, avec des trains à éviter, des panneaux à passer en glissant et des pièces à ramasser. Morphit a une idée à part : on n'esquive pas les obstacles, on change de forme. Tall and Rush est un runner construit autour de la croissance. Scampurr est un runner de toits, avec un chat pour héros."
+   },
+   {
+    "h": "Une commande, un saut : Buba Jump, Run & Jump Jumbo Runner, Jump Jump Arcade, Jump the Block"
+   },
+   {
+    "p": "Buba Jump se joue un saut à la fois, et le timing y fait tout. Run & Jump Jumbo Runner tient sur un seul bouton : Jumbo avance tout seul et vous touchez pour le faire sauter. Jump Jump Arcade est un jeu en portrait où une caisse rouge grimpe un puits étroit à petits appuis. Jump the Block est en noir et blanc et ne demande qu'une commande."
+   },
+   {
+    "h": "Les plateformes : Epic Duck, Injection Invasion, ParkourCraft, Bubble Runner"
+   },
+   {
+    "p": "Epic Duck est un jeu de plateforme en pixel art avec un canard pour héros. Injection Invasion est un jeu de plateforme à défilement latéral, avec un petit héros aux cheveux blancs. ParkourCraft est un jeu de plateforme 3D fait de cubes."
+   },
+   {
+    "h": "Les oiseaux et les créatures : Flappy Blob, Triangle Trip, Gelatino, Hungry Sheep, Go Chicken Go"
+   },
+   {
+    "p": "Flappy Blob est un jeu d'arcade sans fin, avec une petite créature dans un ciel rempli d'obstacles. Triangle Trip a la forme la plus simple qu'un jeu puisse prendre : un triangle, un ciel, un obstacle. Gelatino se joue à un doigt et consiste à garder une glace à l'eau en vie sur une route brûlante. Hungry Sheep suit un mouton qui ne s'arrête jamais de manger, et Go Chicken Go fait traverser un troupeau plutôt qu'un héros."
+   },
+   {
+    "h": "Les gestes particuliers : Stickman Hook, Somersault Ninja, Mannequin Head, Dash Heroes"
+   },
+   {
+    "p": "Stickman Hook est un jeu de balancier bâti sur un seul geste. Somersault Ninja est en portrait et se joue en cliquant n'importe où. Dash Heroes: Labyrinth repose sur une règle qu'on comprend en une seconde, et c'est ce qui le rend dur."
+   },
+   {
+    "h": "Le reste : Crazy Gravity, Duckling Rush, Santa Run, Size Up, Vegan Quest, Wizard Santa Jump"
+   },
+   {
+    "p": "Crazy Gravity est un jeu d'évasion où la gravité ne tient pas en place. Duckling Rush.io est un jeu d'arène dans un étang, avec une file derrière soi. Santa Run a un toit de Noël pour décor, Wizard Santa Jump fait traverser des niveaux à un père Noël magicien, Vegan Quest est un jeu en pixel art avec une blague au centre, et Size Up est une course 3D avec un combat qui attend au bout. Deux pages de cette étagère n'ont pas encore d'article, Blockminer Run et Tribe Escape, donc nous n'en dirons rien de plus que leur nom."
+   }
+  ]
+ },
+ "fr/tag/mazes-paths/": {
+  "lang": "fr",
+  "blocks": [
+   {
+    "h": "Vingt-neuf jeux de chemins, quatre façons d'en trouver un"
+   },
+   {
+    "p": "Cette étagère parle de chemins : on les trace au crayon, on fait tourner des tuyaux, on pousse des flèches, ou on cherche la sortie d'un labyrinthe. Le geste change, l'idée reste."
+   },
+   {
+    "h": "Les flèches : Arrow Escape, Arrowmiz, Dash Heroes"
+   },
+   {
+    "p": "Arrow Escape Maze Puzzle est un puzzle de logique directionnelle, un toucher à la fois, où le plateau porte des flèches qui pointent dans une direction. Arrowmiz reprend la même idée : une grille de flèches, chacune avec une direction fixe, et l'on appuie dessus. Dash Heroes: Labyrinth appartient à la même famille de règles qu'on saisit d'un coup d'œil."
+   },
+   {
+    "h": "Dessiner : Draw Save Puzzle, Draw the Path, Draw to Home, Protect My Dog, Stickman Rescue"
+   },
+   {
+    "p": "Draw Save Puzzle est un puzzle de physique avec un crayon : un bonhomme bâton tombe et votre trait doit le sauver. Draw the Path Puzzle donne une bille, un gobelet et un nœud à relier. Draw to Home ne punit pas un trait maladroit, ce qui change tout le rapport au dessin. Protect My Dog est un puzzle de dessin et de protection, avec un visage de chien posé dans une petite boîte. Stickman Rescue - Draw 2 Save vous donne un bonhomme bâton, un piège et un crayon, sans autre bouton."
+   },
+   {
+    "h": "Faire tourner et relier : Rotative Pipes, Network Puzzle, Power Grid, Turn On the Green Lights, Unlock the Pattern"
+   },
+   {
+    "p": "Rotative Pipes Puzzle est une grille de morceaux de tuyau jaunes sur un plateau sombre, et chaque pièce tourne. Network - Puzzle place un bloc vert au milieu d'une grille déjà couverte de lignes colorées. Power Grid se joue au clavier, et sa fiche comme son écran-titre le disent. Turn On the Green Lights est noté 6,2 sur 14 votes sur GamePix, et Unlock the Pattern 6,2 sur 16 votes, tous deux sous Unity."
+   },
+   {
+    "h": "La lumière : Laser Maze, Mirrors Puzzle, Labyrinth, Ultimate Maze, Queen of the Maze"
+   },
+   {
+    "p": "Laser Maze est un puzzle de lumière : on fait tourner des miroirs pour conduire un rayon. Mirrors Puzzle part d'un laser vert qui traverse le plateau dès qu'on appuie sur lecture. 100 Seconds Labyrinth est un labyrinthe de bois vu de dessus, avec une bille bleue d'un côté. Ultimate Maze part d'un coin et cherche un orbe rouge, et Queen of the Maze est une poursuite en labyrinthe au format portrait, dans la lignée de Pac-Man."
+   },
+   {
+    "h": "Les autres : Cut the Rope, Pull the Thread, Ropeway Master, Rope Bowing, Thief Puzzle"
+   },
+   {
+    "p": "La série Cut the Rope est présente en trois jeux sur cette étagère, Cut the Rope, ses Expériences et sa version Magique. Pull the Thread Puzzle est un casse-tête de fil sur un plateau sombre, avec un fil rayé qui pend d'une barre. Ropeway Master est un puzzle de corde en portrait qui ne demande que des glissements. Rope Bowing Puzzle tourne autour d'une balle suspendue à une corde et d'une rampe. Thief Puzzle est une énigme en personnages bâtons, dessinée en aplats de couleur."
+   }
+  ]
  }
 }
