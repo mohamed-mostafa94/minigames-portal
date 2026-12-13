@@ -11,6 +11,7 @@ refuses to write a page that fails the publish checks.
 import json, re, sys, pathlib, html
 from urllib.parse import quote, urlencode, urlsplit, parse_qs, urljoin
 from category_display import category_label
+from retire_games import records as retirement_records
 from og_cards import fix as share_tags, card_for
 from make_cards import build as build_card
 from PIL import Image
@@ -168,6 +169,8 @@ def faq_schema(pairs):
 
 
 def build(slug, lang, dest_root):
+    if slug in retirement_records():
+        raise SystemExit(f"RETIRED: will not build {slug}")
     b = json.loads((ROOT / 'tools' / 'gen' / 'games' / (slug + '.json')).read_text(encoding='utf-8'))
     s = DONOR[lang].read_text(encoding='utf-8')
     meta = b['meta'][lang]

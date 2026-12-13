@@ -26,6 +26,7 @@ import subprocess
 import sys
 from metadata_only import proof as metadata_proof
 from category_display import category_label
+from retire_games import check as check_retired, records as retirement_records, unlink_game
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("ar", "en", "fr")
@@ -128,7 +129,7 @@ def check_lang(lang, slug):
 STAMP_RE = re.compile(r'<meta name="(?:build|deploy-commit)" content="[^"]*">')
 
 
-def changed_slugs(base="origin/main", head="HEAD"):
+def changed_slugs(base="origin/main", head="HEAD", retired=()):
     """Games whose page HTML changed in real content, ignoring the build stamp."""
     try:
         out = subprocess.run(
@@ -151,7 +152,8 @@ def changed_slugs(base="origin/main", head="HEAD"):
         m = re.match(r"(?:ar|fr)/game/([^/]+)/", current) or re.match(r"game/([^/]+)/", current)
         if m:
             slugs.add(m.group(1))
-    return sorted(slugs)
+    # Only a verified, retired page deletion may omit the content gate.
+    return sorted(s for s in slugs if s not in retired)
 
 
 def published_categories(rev):
@@ -164,6 +166,33 @@ def published_categories(rev):
             if m and m[1] in cats:
                 cats.setdefault(m[2],cats[m[1]])
     return cats
+
+
+def retired_links_change(slug, base, head, removed):
+    if not removed:
+        return None
+    kept = 0
+    changed = False
+    for lang in LANGS:
+        rel = page_path(lang, slug).relative_to(ROOT).as_posix()
+        sides = []
+        for revision in (base, head):
+            p = subprocess.run(["git", "show", f"{revision}:{rel}"], cwd=ROOT,
+                               capture_output=True)
+            if p.returncode:
+                return None
+            sides.append(p.stdout.decode('utf-8'))
+        before, after = sides
+        if before == after:
+            continue
+        expected = before
+        for retired_slug in sorted(removed):
+            expected = unlink_game(expected, retired_slug)
+        if expected != after:
+            return None
+        changed = True
+        kept += len(after.encode('utf-8'))
+    return kept if changed else None
 
 
 def metadata_change(slug, base, head, category):
@@ -306,10 +335,32 @@ def main():
     ap.add_argument("--dups-only", action="store_true",
                     help="only run the duplicate check (intake pre-check)")
     args = ap.parse_args()
+    try:
+        removal_errors = check_retired()
+        base = args.range[0] if args.range else 'origin/main'
+        prior = subprocess.run(['git','show',f'{base}:tools/gen/retired_games.json'], cwd=ROOT,
+                               text=True,capture_output=True)
+        retired = retirement_records()
+        previously_retired = json.loads(prior.stdout) if prior.returncode == 0 else {}
+        newly_retired = set(retired) - previously_retired.keys()
+        if prior.returncode == 0:
+            for slug, entry in json.loads(prior.stdout).items():
+                if retired.get(slug) != entry:
+                    removal_errors.append(f'protected retirement record changed: {slug}')
+        for slug in args.slugs:
+            if slug in retired:
+                removal_errors.append(f'retired game cannot be published: {slug}')
+    except (ValueError, OSError) as exc:
+        removal_errors = [f'retirement check unavailable: {exc}']
+    if removal_errors:
+        print('RETIRED GAMES GATE: REJECTED')
+        for error in removal_errors: print('  '+error)
+        return 1
+
     if args.range:
-        slugs = changed_slugs(args.range[0], args.range[1])
+        slugs = changed_slugs(args.range[0], args.range[1], retired=retired)
     elif args.changed:
-        slugs = changed_slugs()
+        slugs = changed_slugs(retired=retired)
     elif args.all:
         slugs = catalogue_slugs()
     else:
@@ -358,8 +409,14 @@ def main():
     failures = list(dict.fromkeys(dup_fail))
     if stale:
         failures.append("counts")
-    metadata_passes = 0
+    metadata_passes = link_passes = 0
     for slug in slugs:
+        source_compare = (args.changed or args.range) and slug in published
+        kept = retired_links_change(slug, base_rev, args.range[1] if args.range else 'HEAD', newly_retired) if source_compare else None
+        if kept is not None:
+            print(f'LINK-REMOVAL PASS: only retired-game card removed, {kept} bytes unchanged ({slug})')
+            link_passes += 1
+            continue
         meta = metadata_change(slug, base_rev, args.range[1] if args.range else "HEAD", published[slug]) if (args.changed or args.range) and published.get(slug) else None
         if meta:
             n, hashes = meta
@@ -387,7 +444,7 @@ def main():
         return 1
     if dup_warn:
         print("preflight: similar names to review (not blocking): %s" % ", ".join(dup_warn))
-    print(f"\npreflight: {len(slugs) - metadata_passes} game(s) complete in ar/en/fr; {metadata_passes} existing metadata-only updates verified")
+    print(f"\npreflight: {len(slugs) - metadata_passes - link_passes} game(s) complete in ar/en/fr; {metadata_passes} existing metadata-only updates and {link_passes} retired link removals verified")
     return 0
 
 

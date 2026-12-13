@@ -13,6 +13,7 @@ import argparse
 import pathlib
 import shutil
 import sys
+from retire_games import check as check_retired
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 MANIFEST = ROOT / "tools/gen/dist-manifest.txt"
@@ -33,6 +34,9 @@ def main():
     ap.add_argument("--out", default="dist")
     ap.add_argument("--stamp", help="write this build sha into every page's build tag")
     args = ap.parse_args()
+    errors = check_retired()
+    if errors:
+        raise SystemExit("Retired games gate: " + "; ".join(errors))
     names = wanted()
     missing = [n for n in names if not (ROOT / n).is_file()]
     if missing:

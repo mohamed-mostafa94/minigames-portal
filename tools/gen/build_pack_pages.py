@@ -13,6 +13,7 @@ import json, re, sys, pathlib
 from urllib.parse import quote
 
 from category_display import category_label
+from retire_games import records as retirement_records
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SHELL = {"en": ROOT / "game" / "1941-frozen-front" / "index.html",
@@ -37,7 +38,7 @@ def rows():
     because nobody ever saw them run, and a rebuild must not bring them back.
     """
     allrows = json.loads((ROOT / "tools" / "gen" / "pack_rows.json").read_text(encoding="utf-8"))
-    gone = set(json.loads((ROOT / "tools" / "gen" / "removed_slugs.json").read_text(encoding="utf-8")))
+    gone = retirement_records()
     return {k: v for k, v in allrows.items() if k not in gone}
 
 
@@ -65,6 +66,8 @@ def drop_block(html, cls):
 
 
 def build(row, lang):
+    if row["slug"] in retirement_records():
+        raise SystemExit(f"RETIRED: will not build {row['slug']}")
     slug = row["slug"]
     title = (row.get("title_i18n") or {}).get(lang) or row["title"]
     w, h = int(row["w"]), int(row["h"])
