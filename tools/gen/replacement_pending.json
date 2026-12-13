@@ -1,0 +1,14 @@
+{
+ "grass-cutting-puzzle": {
+  "recorded": "2026-12-13",
+  "state": "قيد الاستبدال",
+  "reason": "In-game input was ignored after the Level 1 board (arrow keys, clicks on the mower and tiles, drags, two browser configs). Page is noindex in en/ar/fr and absent from every sitemap. Approved substitute: lawn-mower-puzzle (GamePix lawn-mower-puzzle), played to the NEXT LEVEL panel with 3 stars.",
+  "substitute": "lawn-mower-puzzle"
+ },
+ "grow-a-garden-obby": {
+  "recorded": "2026-12-13",
+  "state": "قيد الاستبدال",
+  "reason": "Never left the GamePix splash, so gameplay could not be verified. Page is noindex in en/ar/fr and absent from every sitemap. Three obby candidates were opened and none could be driven with the available input surface (WASD-only).",
+  "substitute": null
+ }
+}
