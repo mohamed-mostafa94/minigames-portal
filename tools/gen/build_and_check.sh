@@ -19,6 +19,7 @@ python3 tools/gen/add_pre_roll_notice.py
 python3 tools/gen/fix_home_grid.py
 python3 tools/gen/fix_noindex.py
 python3 tools/gen/fix_nodl_hreflang.py
+python3 tools/gen/move_list_prose.py
 python3 tools/gen/make_sitemaps.py
 python3 tools/gen/sync_counts.py
 python3 tools/gen/sync_home_meta.py
