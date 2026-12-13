@@ -4,12 +4,12 @@
   "puzzle": 191,
   "shooting": 20,
   "two-player": 11,
-  "sports": 25,
+  "sports": 26,
   "arcade": 181,
   "action": 25,
   "racing": 16,
   "strategy": 12,
-  "all": 482
+  "all": 483
  },
  "games": [
   {
@@ -8918,6 +8918,24 @@
     "en": "Oops, Milo!",
     "ar": "Oops, Milo!",
     "fr": "Oops, Milo!"
+   }
+  },
+  {
+   "slug": "robot-sumo",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Robot Sumo",
+    "ar": "Robot Sumo",
+    "fr": "Robot Sumo"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Robot Sumo",
+    "ar": "Robot Sumo",
+    "fr": "Robot Sumo"
    }
   }
  ]

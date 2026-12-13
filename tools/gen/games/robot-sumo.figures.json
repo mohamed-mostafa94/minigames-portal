@@ -1,0 +1,19 @@
+{
+ "ar": {
+  "1": {"tag": "menu", "alt": "القائمة الرئيسية في Robot Sumo: شعار اللعبة في الأعلى، وعدّاد عملات صفر في أعلى اليمين، وتسع بطاقات كبيرة CAMPAIGN وTOURNAMENT وBRAWL 4 وSURVIVAL وCHALLENGES وWORKSHOP و2 PLAYERS وHOW TO PLAY وOPTIONS، وحلبة سومو خشبية تحيط بها جمهور من روبوتات صغيرة", "cap": "القائمة الرئيسية: تسع بطاقات، والحملة تعلن 24 قتالًا و6 حلبات و6 زعماء"},
+  "2": {"tag": "pick", "alt": "شاشة اختيار الروبوت في Robot Sumo: صف من سبعة روبوتات ملونة أولها BOLTO بإطار ذهبي، وبطاقة إحصاءات بثلاثة أشرطة POWER وSPEED وWEIGHT، وزرّا BACK وOK!", "cap": "اختيار الروبوت: سبعة مقاتلين وبطاقة قوة وسرعة ووزن"},
+  "3": {"tag": "map", "alt": "خريطة الحملة في Robot Sumo: ★ 0/72 في الأعلى، وستة أعمدة حلبات DOHYO وTOKYO ROOFTOP وFROZEN LAKE وVOLCANO وMAGNET JUNKYARD وSPACE STATION، تحت كل واحدة صفوف STAGE 1 و2 و3 ثم BRAWL ثم BOSS، وفي الأسفل بطاقة STAGE 1 - DOHYO vs BOLTO بثلاثة أهداف ومكافأة 60 عملة وأزرار MENU وJONOKUCHI وWORKSHOP", "cap": "خريطة الحملة: ست حلبات، ونجوم 0/72، وأهداف المرحلة الأولى"},
+  "5": {"tag": "fight", "alt": "بداية الجولة الأولى في Robot Sumo: BOLTO على اليسار وCPU RUSTY على اليمين وشريطا صحّة وشريطا SUPER ودائرتا الجولات، وفي الوسط STAGE 1 - ROUND 1 والعدّاد 60 وزر توقف، وروبوت الحكم في منتصف الحلبة، وأسفل الشاشة سطر التحكم WASD / ARROWS move وJ / SPACE push وK dash وL guard", "cap": "الجولة الأولى: عدّاد 60 ثانية، وحكم في المنتصف، وسطر التحكم كاملًا"},
+  "7": {"tag": "clash", "alt": "لحظة التلاحم في Robot Sumo: BOLTO الأزرق يلتصق بـCPU RUSTY البرتقالي في منتصف الحلبة، والكاميرا اقتربت والعدّاد عند 58، ودائرتان ملوّنتان تحت قدميهما", "cap": "بعد ثماني ضغطات على السهم الأيمن: تلاصق في المنتصف والعدّاد 58"}
+ },
+ "en": {
+  "1": {"tag": "menu", "alt": "The Robot Sumo main menu: the game logo at the top, a coin counter at zero top right, and nine large cards for CAMPAIGN, TOURNAMENT, BRAWL 4, SURVIVAL, CHALLENGES, WORKSHOP, 2 PLAYERS, HOW TO PLAY and OPTIONS above a wooden sumo ring ringed by a crowd of little robots", "cap": "The main menu: nine cards, with CAMPAIGN announcing 24 fights, 6 arenas and 6 bosses"},
+  "2": {"tag": "pick", "alt": "The Robot Sumo robot picker: a row of seven coloured robots with BOLTO framed in gold, a POWER / SPEED / WEIGHT stat card underneath, and BACK and OK! buttons", "cap": "Choosing a robot: seven fighters and a power, speed and weight card"},
+  "5": {"tag": "fight", "alt": "Round 1 in Robot Sumo: BOLTO on the left and CPU RUSTY on the right with health and SUPER bars and round pips, STAGE 1 - ROUND 1 over a 60 second counter and a pause button in the centre, a referee robot mid-ring, and the WASD / ARROWS move, J / SPACE push, K dash, L guard line along the bottom", "cap": "Round 1: a 60 second clock, a referee mid-ring and the full control line"}
+ },
+ "fr": {
+  "1": {"tag": "menu", "alt": "Le menu principal de Robot Sumo : logo du jeu en haut, compteur de pièces à zéro en haut à droite et neuf grandes cartes CAMPAIGN, TOURNAMENT, BRAWL 4, SURVIVAL, CHALLENGES, WORKSHOP, 2 PLAYERS, HOW TO PLAY et OPTIONS au-dessus d'un ring de sumo en bois entouré d'une foule de petits robots", "cap": "Le menu principal : neuf cartes, dont CAMPAIGN avec 24 combats, 6 arènes et 6 boss"},
+  "2": {"tag": "pick", "alt": "L'écran de choix du robot dans Robot Sumo : une rangée de sept robots colorés, BOLTO encadré d'or, une carte POWER / SPEED / WEIGHT en dessous et les boutons BACK et OK!", "cap": "Choisir un robot : sept combattants et une carte force, vitesse et poids"},
+  "5": {"tag": "fight", "alt": "La manche 1 dans Robot Sumo : BOLTO à gauche et CPU RUSTY à droite avec barres de vie, jauges SUPER et pastilles de manche, STAGE 1 - ROUND 1 au-dessus d'un compteur de 60 secondes et d'un bouton pause au centre, un robot arbitre au milieu du ring et la ligne WASD / ARROWS move, J / SPACE push, K dash, L guard en bas", "cap": "La manche 1 : chrono de 60 secondes, arbitre au centre et la ligne de commandes complète"}
+ }
+}
