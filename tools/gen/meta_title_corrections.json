@@ -1,8 +1,329 @@
 {
+ "2-player-red-blue-pirates": {
+  "ar": "القرصان الأحمر والأزرق: اجمعا القنابل واصلا للباب"
+ },
+ "andys-factory": {
+  "ar": "Andy's Factory: اقفز فوق الشفرات والأشواك وحطّم أفضل نتيجة",
+  "en": "Andy's Factory: jump the blades and spikes, beat your score"
+ },
+ "arrow-jam-3d": {
+  "fr": "Arrow Jam 3D : videz le plateau dans le bon ordre"
+ },
+ "ball-sort-puzzle-game": {
+  "ar": "فرز الكرات (Ball Sort): رتّب الألوان في الأنابيب"
+ },
+ "balls-collect-bounce-and-build": {
+  "ar": "بولز (Balls): قذف الكرات عبر مضاعفات x2 وx3",
+  "fr": "Balls: Collect, Bounce and Build : multipliez les balles"
+ },
+ "basket-champs": {
+  "ar": "باسكت شامبس (Basket Champs): اختر منتخبك وسدّد خمساً"
+ },
+ "beach-bowling-3d": {
+  "ar": "بولينج الشاطئ (Beach Bowling 3D): عشرة قوارير"
+ },
+ "block-puzzle-2026": {
+  "fr": "Block Puzzle 2026 : trois pièces, une grille, pas de chrono"
+ },
  "blocks": {
   "fr": "Jeux de blocs gratuits : Block Puzzle 10x10 sans téléchargement"
  },
+ "boca-moca-freelancer": {
+  "ar": "بوكا موكا فريلانسر: فتاة تعمل من البيت في غرفة"
+ },
+ "box-games-sudoku": {
+  "fr": "Sudoku 2026 : 1 200 grilles, quatre niveaux, gratuit"
+ },
+ "brick-breack-2025": {
+  "ar": "بريك بريك 2025 (Brick-Break): كرة وطوب وثمانية ثيمات"
+ },
+ "bubble-runner": {
+  "ar": "Bubble Runner: قُد كائن الفقاعات في مسار ثلاثي الأبعاد",
+  "en": "Bubble Runner: steer a bubble being down a 3D course"
+ },
+ "bubble-shooter-pop": {
+  "ar": "بابل شوتر (Bubble Shooter Pop): صوّب وطابق ثلاثة"
+ },
+ "candy-blocks-game": {
+  "ar": "كاندي بلوكس (Candy Blocks): اسحب الحلوى واجمع الصفوف"
+ },
+ "candy-buff": {
+  "ar": "Candy Buff: اقفز مسار الحلوى والتقط النجوم وحافظ على توقيتك",
+  "en": "Candy Buff: jump the candy run, catch the stars, keep timing"
+ },
+ "cartoon-flight": {
+  "ar": "Cartoon Flight: طر فوق الخريطة، اجمع العملات، وواصل",
+  "en": "Cartoon Flight: fly the map, gather coins, keep going"
+ },
+ "checkers-legend": {
+  "ar": "تشيكرز ليجند (Checkers Legend): الداما ضد الحاسوب"
+ },
+ "chief-joust": {
+  "ar": "Chief Joust: ابنِ مركبتك القتالية واكسب المبارزة على الحلبة",
+  "en": "Chief Joust: build your battle machine and win the duel"
+ },
+ "christmas-candy-cane": {
+  "ar": "Christmas Candy Cane: خمس طرود وشقّ بريد وظلّ يتبعك دائماً",
+  "en": "Christmas Candy Cane: five parcels, a mail chute, a shadow"
+ },
+ "christmas-fishing": {
+  "ar": "Christmas Fishing: اصطد السمك مع بابا نويل وطوّر دَلوك",
+  "en": "Christmas Fishing: fish with Santa and upgrade your bucket"
+ },
+ "color-bouncer-puzzle": {
+  "ar": "كولور باونسر: كرة ومنصّات نيون وخط تصويب"
+ },
+ "color-tower": {
+  "ar": "Color Tower: كوّم مكعبات ملوّنة وابنِ برجاً يبقى واقفاً",
+  "en": "Color Tower: stack blocks into a tower that keeps standing"
+ },
+ "counter-vs-terrorist-strike": {
+  "ar": "Counter vs Terrorist Strike: لعبة تصويب في المتصفح",
+  "en": "Counter vs Terrorist Strike: a first-person browser shooter",
+  "fr": "Counter vs Terrorist Strike : tir à la première personne"
+ },
+ "crazy-gravity": {
+  "ar": "Crazy Gravity: هروب بين جاذبية تتبدّل وعقبات في كل مستوى",
+  "en": "Crazy Gravity: a robot escape through gravity that shifts"
+ },
+ "crime-detective-spot-differencs": {
+  "fr": "Crime Detective : repérez les différences dans chaque pièce"
+ },
+ "crowd-enhance": {
+  "ar": "Crowd Enhance: كبّر فرقتك من الرجال العصويين وخذ الشارع",
+  "en": "Crowd Enhance: grow your stickman squad and take the street"
+ },
+ "cycle-extreme": {
+  "ar": "سايكل إكستريم (Cycle Extreme): دراجة على هضبة حمراء",
+  "fr": "Cycle Extreme : un VTT sur une mesa rouge, contre la montre"
+ },
+ "don-t-press-it": {
+  "ar": "Don't Press It: قاوم الزر داخل قاعدة سرية ولا تضغطه",
+  "en": "Don't Press It: resist the button in a secret base"
+ },
+ "dots-and-boxes-deluxe": {
+  "fr": "Dots and Boxes Deluxe : le jeu de points et de carrés"
+ },
+ "droppy-world": {
+  "fr": "Droppy World : courez, sautez, traversez les plateformes"
+ },
+ "epic-gaul": {
+  "ar": "Epic Gaul: اخرج من القفص وامشِ على قناة مائية رومانية",
+  "en": "Epic Gaul: break out of the cage and walk the aqueduct"
+ },
+ "exit-puzzle": {
+  "ar": "Exit Puzzle: أدِر المتاهة المضيئة وأخرِج الكرة منها",
+  "en": "Exit Puzzle: rotate the neon maze and free the ball"
+ },
+ "explainable-minesweeper": {
+  "fr": "Explainable Minesweeper : le démineur qui explique ses coups"
+ },
+ "flappy-blob": {
+  "ar": "Flappy Blob: اضغط ليبقى الكائن طائراً وتفادَ الحواجز دوماً",
+  "en": "Flappy Blob: tap to keep the blob flying and dodge barriers"
+ },
+ "flight-in-rain": {
+  "ar": "Flight in Rain: اضغط مطوّلاً لتصعد في سماء ممطرة",
+  "en": "Flight in Rain: hold to climb through rainy skies"
+ },
+ "fps-sniper-shooting": {
+  "ar": "قنص (FPS Sniper): نظّف المصنع دون أن تُنذر الأعداء"
+ },
+ "fruit-chef": {
+  "ar": "Fruit Chef: اسحب لأعلى وقطّع الفاكهة وطوّر سكينك في المطبخ",
+  "en": "Fruit Chef: swipe up, slice the fruit, upgrade your knife"
+ },
+ "galaxy-challenge": {
+  "ar": "Galaxy Challenge: انقر لتقفز بين صخور المجرة وتتجنب السقوط",
+  "en": "Galaxy Challenge: tap to jump through a galaxy of rocks"
+ },
+ "gerrymandering-master": {
+  "fr": "Gerrymandering Master : dessinez huit circonscriptions"
+ },
+ "head-ball-hyper-casual-game": {
+  "ar": "هيد بول (Head Ball): نقرة تجعل أقرب لاعب يقفز",
+  "fr": "Head Ball : un clic pour faire sauter le joueur le plus proche"
+ },
+ "head-the-ball": {
+  "fr": "Head the Ball : une pression, une tête, un point"
+ },
+ "jumperbot": {
+  "ar": "Jumper Bot: المس لتبقي الروبوت بعيداً عن الأسماك",
+  "en": "Jumper Bot: tap to keep the robot off the fish"
+ },
+ "king-of-majesty": {
+  "ar": "King of Majesty: لعبة منصّات بفارس داخل معبد مصري قديم",
+  "en": "King of Majesty: a knight platformer in an Egyptian temple"
+ },
+ "mad-racing-hill-climb": {
+  "ar": "ماد ريسينج (Mad Racing): تسلّق التلال بزرّين",
+  "fr": "Mad Racing : la montée en deux boutons, quinze collines"
+ },
+ "mannequin-head-jumping-challenge": {
+  "ar": "Mannequin Head Jumping Challenge: المس لتقفز بين الفجوات",
+  "en": "Mannequin Head Jumping Challenge: tap to jump the gaps"
+ },
+ "medieval-pong": {
+  "ar": "Medieval Pong: تبادل كرة أمام جدار حجري وفارسان يراقبان",
+  "en": "Medieval Pong: pong on a castle wall, with knights watching"
+ },
+ "merge-ant-insect-fusion": {
+  "ar": "Merge Ant: Insect Fusion: جيش من النمل يدمج ويقاتل",
+  "en": "Merge Ant: Insect Fusion, a bug army that fights itself"
+ },
+ "mob-control": {
+  "ar": "Mob Control: كبّر حشدك عبر البوابات واحتل القاعدة في النهاية",
+  "en": "Mob Control: grow your crowd at the gates, take the base"
+ },
+ "neo-traffic-rider-championship": {
+  "ar": "نيو ترافيك رايدر: اشقّ الزحمة على ستة طرق ساحلية"
+ },
+ "neon-blitz": {
+  "ar": "Neon Blitz: لعبة لمس بأشكال النيون من Kyriakos Farris",
+  "en": "Neon Blitz: a neon tap game by Kyriakos Farris"
+ },
+ "othello-reversi": {
+  "fr": "Othello-Reversi : retournez les pions sur un plateau 8x8"
+ },
+ "parking-solution": {
+  "fr": "Parking Solution : sortez les voitures du parking bloqué"
+ },
+ "parmesan-partisan": {
+  "ar": "بارميزان بارتيزان: قطعة جبن ببندقية في كهف الجرذان"
+ },
+ "physical-balls-2048": {
+  "ar": "فيزيكال بولز 2048: كرات مرقّمة تندمج في شبكة حبل",
+  "fr": "Physical Balls 2048 : des balles numérotées qui fusionnent"
+ },
+ "pigeons-pigeons": {
+  "ar": "Pigeons Pigeons: بندقية وسطح عالٍ و30 مرحلة من الحمام",
+  "en": "Pigeons Pigeons: a shotgun, a rooftop and 30 levels of birds"
+ },
+ "potion-frenzy-color-sorting-game": {
+  "ar": "بوشن فرينزي (Potion Frenzy): طابق ألوان الجرعات",
+  "fr": "Potion Frenzy : associez les potions par couleur, 60 niveaux"
+ },
+ "princess-rescue-fruit-connect": {
+  "ar": "إنقاذ الأميرة (Princess Rescue): صفّ ثلاث فواكه"
+ },
+ "protect-my-dog": {
+  "ar": "بروتكت ماي دوج (Save the Dog): ارسم خطاً يحمي الجرو"
+ },
+ "pulse-arcade": {
+  "ar": "Pulse Arcade: امسك الزر وتحرّك بين الخطين دون أن تلمسهما",
+  "en": "Pulse Arcade: hold, move up and down, stay between the lines"
+ },
+ "ran-and-jump-jambo-runner": {
+  "ar": "جامبو رانر (Jambo Runner): اقفز فوق كل عائق"
+ },
+ "rolling-ball-runner": {
+  "ar": "Rolling Ball Runner: امسك، وجّه، وأبقِ الكرة تتدحرج",
+  "en": "Rolling Ball Runner: hold, steer, keep the ball moving"
+ },
+ "rolling-going-balls": {
+  "ar": "Rolling Going Balls: دحرج كرة 3D على مسارات ملتوية سريعة",
+  "en": "Rolling Going Balls: roll a 3D ball down twisting tracks"
+ },
+ "sand-truck": {
+  "fr": "Sand Truck : tirez les goupilles, remplissez les camions"
+ },
+ "santa-gift-breaker": {
+  "ar": "Santa Gift Breaker: كسّر الهدايا المتساقطة قبل أن تتكوّم",
+  "en": "Santa Gift Breaker: clear falling presents before they stack",
+  "fr": "Santa Gift Breaker : cassez les cadeaux avant qu'ils s'empilent"
+ },
+ "santa-run": {
+  "ar": "Santa Run: اقفز على الأسطح وأوصِل الهدايا قبل نفاد الوقت",
+  "en": "Santa Run: jump the rooftops and keep the presents moving"
+ },
+ "screw-puzzle": {
+  "ar": "سكرو بازل (Screw Puzzle): لفّ المسمار حتى ينفصل",
+  "fr": "Screw Puzzle : dévissez la vis du panneau avant le chrono"
+ },
+ "screw-sort-3d-screw-puzzle": {
+  "fr": "Screw Sort 3D : dévissez et triez chaque vis par couleur"
+ },
+ "sea-rush": {
+  "ar": "Sea Rush: طابق مخلوقات البحر بثلاثة وحرّر اللوح كله",
+  "en": "Sea Rush: match sea creatures in threes and free the board"
+ },
+ "smash-mania": {
+  "fr": "Smash Mania : faites tomber quinze bidons avec huit balles"
+ },
+ "solitaire-master": {
+  "ar": "سوليتير ماستر: كلوندايك وفري سيل وسبايدريت"
+ },
+ "space-survival": {
+  "ar": "Asteroids Survival: اثبت في قمرة القيادة واشتبك مع الكويكبات",
+  "en": "Asteroids Survival: hold the cockpit, shoot through the belt"
+ },
+ "space-tower-defense": {
+  "ar": "سبيس تاور ديفينس: ابنِ أبراجاً أمام عشر موجات"
+ },
+ "stick-man-hook": {
+  "ar": "Stickman Hook: علّق بالحبل، اتركه، وطر عبر المضمار",
+  "en": "Stickman Hook: swing, release and fly through the course",
+  "fr": "Stickman Swing Hook : accrochez, lâchez, filez"
+ },
+ "sticky-balls-match-3-bubble-shooter": {
+  "ar": "Sticky Balls: لعبة مطابقة ثلاثية وفقاعات ضد الوقت",
+  "en": "Sticky Balls: a match-3 bubble shooter against the clock"
+ },
+ "stronghold-saladin-online": {
+  "fr": "Stronghold Saladin Online : siège 3D, Saladin contre Richard"
+ },
+ "super-bike-racing": {
+  "fr": "Super Bike Racing : une course de moto vue de dessus"
+ },
+ "super-retro-ping-pong": {
+  "fr": "Super Retro Ping-Pong : trois points et le match est gagné"
+ },
+ "timber-guy": {
+  "ar": "Timber Guy: اقطع بسرعة وتفادَ الأغصان المتساقطة قبل الوقت",
+  "en": "Timber Guy: chop fast, dodge branches, beat the timer"
+ },
+ "tower-mania": {
+  "ar": "Tower Mania: كوّم المكعبات بالضغط وابنِ برجك أعلى فأعلى",
+  "en": "Tower Mania: stack blocks with taps, build your tower higher"
+ },
+ "turbo-dismounting": {
+  "ar": "توربو ديسماونتينج (Turbo Dismounting): تحطيم رجل العصا"
+ },
+ "undead-crate-boy": {
+  "ar": "Undead Crate Boy: صندوق بعيونين في مواجهة الزومبي",
+  "en": "Undead Crate Boy: a crate with eyes against the zombies"
+ },
+ "valiant-knight-save-the-princess": {
+  "ar": "Valiant Knight Save the Princess: فارس وقلعة ومهمة إنقاذ",
+  "en": "Valiant Knight Save the Princess: knight, castle, rescue"
+ },
+ "war-of-tanks-3d": {
+  "ar": "حرب الدبابات (War of Tanks 3D): مبارزة في ساحة مفتوحة"
+ },
+ "war-the-knights": {
+  "fr": "War the Knights : bataille d'équipe sur l'île ou la côte"
+ },
  "water-sort-puzzle": {
   "ar": "وتر سورت Water Sort Puzzle — لعبة ترتيب ألوان الماء مجانًا في متصفحك"
+ },
+ "watermelon-merge-saga": {
+  "fr": "Watermelon Merge Saga : fusionnez les fruits sur l'île"
+ },
+ "within-the-borders": {
+  "ar": "Within the Borders: انقر واجمع الكرات وابقَ على المسار",
+  "en": "Within the Borders: tap, collect orbs, stay on the path"
+ },
+ "worms-zone": {
+  "fr": "Worms Zone : mangez, grandissez, évitez les autres vers"
+ },
+ "ww1-battle-simulator": {
+  "ar": "محاكي الحرب العالمية الأولى: اشترِ جنودك ثم شاهد"
+ },
+ "ww2-call-of-sniper": {
+  "ar": "قنص الحرب العالمية (WW2 Call of Sniper): مهمة بعد مهمة"
+ },
+ "zombie-fortress-defense-empire": {
+  "ar": "زومبي فورتريس: رماة على جدار أمام موجات الزومبي",
+  "fr": "Zombie Fortress : des archers face aux vagues de zombies"
  }
 }

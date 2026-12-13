@@ -6,6 +6,15 @@ that matters most, because it is what a search result shows. This adds the name 
 of an ar or fr title that does not carry it, in the form "<English name> — <existing title>",
 and leaves every title that already carries it alone. Idempotent: the name is tested for
 first, so a second build writes nothing.
+
+The name comes from catalogue.json's `name` field, not from `title`. `title` is the long form
+and for many games it is a whole sentence - "Stronghold Saladin Online: two armies, six
+minutes, and a supply pool that decides the fight". Splitting that on a dash found nothing to
+split, so the sentence itself was prepended, and eight pages in each of Arabic and French went
+out with a full English sentence in front of the real title. `name` is the short name the site
+already uses in its grids and h1s, and it is what belongs in front of a title.
+
+The dash split is kept as a fallback for a game whose catalogue record has no `name`.
 """
 import json
 import pathlib
@@ -21,13 +30,21 @@ def norm(t):
     return re.sub(r"[^0-9a-z\u0600-\u06ff]+", "", t.lower())
 
 
+def short_name(g):
+    """The name to put in front of a title: the catalogue's own short name, when it has one."""
+    name = ((g.get("name") or {}).get("en") or "").strip()
+    if name:
+        return re.sub(r"\s+online$", "", name).strip()
+    name = re.split(r"\s+(?:online\s+)?[–-]\s+", g["title"]["en"])[0].strip()
+    return re.sub(r"\s+online$", "", name).strip()
+
+
 def main() -> int:
     games = json.loads(CAT.read_text(encoding="utf-8"))["games"]
     changed = 0
     for g in games:
         slug = g["slug"]
-        name = re.split(r"\s+(?:online\s+)?[–-]\s+", g["title"]["en"])[0].strip()
-        name = re.sub(r"\s+online$", "", name).strip()
+        name = short_name(g)
         for lang in ("ar", "fr"):
             p = ROOT / (PATH[lang] % slug)
             if not p.exists():

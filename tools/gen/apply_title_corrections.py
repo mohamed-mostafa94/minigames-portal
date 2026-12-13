@@ -33,7 +33,10 @@ def main():
                 continue
             p = ROOT / (PATH[lang] % slug)
             if not p.exists():
-                raise SystemExit("REFUSED: %s has no %s page" % (slug, lang))
+                # A slug that redirects (jumperbot -> jumper-bot) has no page of its own; the
+                # table entry is stale. Name it and carry on so the other entries still land.
+                print("SKIP %s has no %s page" % (slug, lang))
+                continue
             s = p.read_text(encoding="utf-8")
             s2, n = re.subn(r"<title>.*?</title>",
                             "<title>%s</title>" % html.escape(title, quote=False),
