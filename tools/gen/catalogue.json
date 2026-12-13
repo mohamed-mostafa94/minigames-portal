@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 25,
-  "puzzle": 192,
+  "puzzle": 193,
   "shooting": 21,
   "two-player": 11,
   "sports": 26,
-  "arcade": 182,
+  "arcade": 184,
   "racing": 20,
   "strategy": 12,
-  "all": 487
+  "all": 490
  },
  "games": [
   {
@@ -9009,6 +9009,60 @@
     "en": "Bullet Toon",
     "ar": "Bullet Toon",
     "fr": "Bullet Toon"
+   }
+  },
+  {
+   "slug": "candy-blocks-game",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Candy Blocks Game: drag sweets onto a chocolate bar and clear lines",
+    "ar": "Candy Blocks Game — كاندي بلوكس جيم: اسحب الحلوى على لوح الشوكولاتة واجمع الصفوف",
+    "fr": "Candy Blocks Game : glissez les bonbons sur une tablette de chocolat"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Candy Blocks Game",
+    "ar": "Candy Blocks Game",
+    "fr": "Candy Blocks Game"
+   }
+  },
+  {
+   "slug": "clock-head",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Clock Head: tap as the hand meets the orb",
+    "ar": "Clock Head: اضغط حين يبلغ العقرب الكرة",
+    "fr": "Clock Head : tapez quand l'aiguille atteint l'orbe"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Clock Head",
+    "ar": "Clock Head",
+    "fr": "Clock Head"
+   }
+  },
+  {
+   "slug": "jumper-bot",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Jumper Bot: tap to keep the robot off the fish",
+    "ar": "Jumper Bot: المس لتبقي الروبوت بعيداً عن الأسماك",
+    "fr": "Jumper Bot : touchez pour garder le robot loin des poissons"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Jumper Bot",
+    "ar": "Jumper Bot",
+    "fr": "Jumper Bot"
    }
   }
  ]
