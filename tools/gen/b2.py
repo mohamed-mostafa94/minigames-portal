@@ -1662,6 +1662,9 @@ def build_game(lang, g):
     out.append('<div class="%s"%s>%s</div>' % (cls, style, stage))
     _art = page_article(s)
     _info = GAME_INFO.get(g["slug"])
+    # rows are per language: an English label sitting inside /ar/ or /fr/ is a defect, not a table
+    if isinstance(_info, dict):
+        _info = _info.get(lang) or _info.get("en")
     if _info:
         _td = 'padding:8px 12px;text-align:start;vertical-align:top;border-top:1px solid var(--line);color:var(--txt)'
         _th = 'padding:8px 12px;text-align:start;vertical-align:top;border-top:1px solid var(--line);font-weight:600;color:var(--dim);white-space:nowrap;width:38%'

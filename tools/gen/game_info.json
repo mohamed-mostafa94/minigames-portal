@@ -1,1 +1,82 @@
-{"ramp-racing": [["Category", "Racing"], ["Players", "1 player"], ["Platform", "Browser \u2013 mobile and desktop"], ["Price", "Completely free"], ["Controls", "Arrow keys, or a swipe on a phone"], ["Publisher", "GamePix"]]}
+{
+ "ramp-racing": {
+  "en": [
+   [
+    "Category",
+    "Racing"
+   ],
+   [
+    "Players",
+    "1 player"
+   ],
+   [
+    "Platform",
+    "Browser – mobile and desktop"
+   ],
+   [
+    "Price",
+    "Completely free"
+   ],
+   [
+    "Controls",
+    "Arrow keys, or a swipe on a phone"
+   ],
+   [
+    "Publisher",
+    "GamePix"
+   ]
+  ],
+  "ar": [
+   [
+    "الفئة",
+    "سباقات"
+   ],
+   [
+    "اللاعبون",
+    "لاعب واحد"
+   ],
+   [
+    "الجهاز",
+    "المتصفّح – هاتف وحاسب"
+   ],
+   [
+    "السعر",
+    "مجاني"
+   ],
+   [
+    "التحكّم",
+    "أسهم لوحة المفاتيح، أو سحب على الهاتف"
+   ],
+   [
+    "الناشر",
+    "GamePix"
+   ]
+  ],
+  "fr": [
+   [
+    "Genre",
+    "Course"
+   ],
+   [
+    "Joueurs",
+    "1 joueur"
+   ],
+   [
+    "Plateforme",
+    "Navigateur – mobile et ordinateur"
+   ],
+   [
+    "Prix",
+    "Gratuit"
+   ],
+   [
+    "Commandes",
+    "Touches fléchées, ou un glissement sur téléphone"
+   ],
+   [
+    "Éditeur",
+    "GamePix"
+   ]
+  ]
+ }
+}
