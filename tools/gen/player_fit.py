@@ -56,13 +56,14 @@ window.addEventListener('resize',orient);
 window.addEventListener('orientationchange',orient);
 /* the expanded player owns the whole screen. The site's own rules for that state lose to a
    later max-width in some layouts, so the box is written here with priority and removed on exit. */
-var EXP=[['position','fixed'],['inset','0'],['width','100vw'],['max-width','none'],['height','100vh'],['height','100dvh'],['margin','0'],['border','0'],['border-radius','0'],['box-shadow','none'],['transform','none'],['justify-self','auto'],['display','flex'],['flex-direction','column'],['overflow','hidden'],['z-index','70']];
+var EXP=[['position','fixed'],['inset','0'],['width','auto'],['max-width','none'],['height','100vh'],['height','100dvh'],['margin','0'],['border','0'],['border-radius','0'],['box-shadow','none'],['transform','none'],['justify-self','auto'],['display','flex'],['flex-direction','column'],['overflow','hidden'],['z-index','70']];
 var FRM=[['flex','1 1 auto'],['width','100%'],['max-width','100%'],['min-width','0'],['min-height','0'],['margin','0'],['aspect-ratio','auto'],['overflow','hidden']];
 var isExp=false;
 function put(el,list,on){ if(!el)return; for(var i=0;i<list.length;i++){ if(on){el.style.setProperty(list[i][0],list[i][1],'important');} else {el.style.removeProperty(list[i][0]);} } }
 function expandedBox(on){
 if(on===isExp)return; isExp=on;
 put(st,EXP,on); put(st.querySelector('.stage-frame'),FRM,on);
+put(document.documentElement,[['overflow','hidden']],on); put(document.body,[['overflow','hidden']],on);
 }
 function watch(){ expandedBox(document.body.classList.contains('expanded')); }
 new MutationObserver(watch).observe(document.body,{attributes:true,attributeFilter:['class']});
