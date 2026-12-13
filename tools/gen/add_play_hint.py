@@ -36,9 +36,17 @@ def main():
     for lang, base in LANGS.items():
         for page in sorted((ROOT / base).glob("*/index.html")):
             html = page.read_text(encoding="utf-8")
-            if "gamepix" not in html.lower():
+            # the embed lives in data-src, URL-encoded; a page can mention GamePix in a
+            # comment without playing a GamePix game, so read the source of the game itself
+            is_gamepix = bool(re.search(r'data-src="[^"]*play\.gamepix\.com', html))
+            has_hint = 'class="play-hint"' in html
+            if not is_gamepix:
+                if has_hint:
+                    html = re.sub(r'\n[ \t]*<span class="play-hint">[^<]*</span>', '', html)
+                    page.write_text(html, encoding="utf-8")
+                    changed += 1
                 continue
-            if MARK in html:
+            if has_hint:
                 skipped += 1
                 continue
             m = SUB.search(html)

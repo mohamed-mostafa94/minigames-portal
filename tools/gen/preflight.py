@@ -246,6 +246,9 @@ def _strip_playerfit(html):
     out = re.sub(r'<style data-fx="playerfit">.*?</style>', '', html, flags=re.S)
     out = re.sub(r'<script data-fx="playerfit">.*?</script>', '', out, flags=re.S)
     out = re.sub(r'--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+', '--gar:GEOM', out)
+    # the one-line play hint under the Play button is a fixed template sentence in the page's
+    # language; it says nothing about the article, so it does not reset the content proof
+    out = re.sub(r'\n[ \t]*<span class="play-hint">[^<]*</span>', '', out)
     out = re.sub(r'\s+data-g[wht]="[^"]*"', '', out)
     out = re.sub(r'\n[ \t]*\n[ \t]*\n+', '\n\n', out)
     return out.rstrip() + '\n'
@@ -273,8 +276,9 @@ def template_change(slug, base, head):
             sides.append(result.stdout)
         if sides[0] == sides[1]:
             continue
-        if 'data-fx="playerfit"' not in sides[0] and 'data-fx="playerfit"' not in sides[1]:
-            return None
+        # No precondition on what the page contains: if the two revisions are byte-identical
+        # once the known template blocks are stripped, those blocks were the whole difference.
+        # Requiring a player-fit block here refused a page whose only change was the play hint.
         if _strip_playerfit(sides[0]) != _strip_playerfit(sides[1]):
             return None
         touched += 1
