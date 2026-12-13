@@ -125,9 +125,18 @@ def check_lang(lang, slug):
     if good < MIN_FIGURES:
         problems.append(f"{good} usable play figures (need {MIN_FIGURES})")
     robots = re.search(r'<meta name="robots" content="([^"]*)"', html)
-    if robots and "noindex" in robots.group(1):
+    if robots and "noindex" in robots.group(1) and slug not in held_slugs():
+        # a held page is hidden on purpose (tools/gen/noindex_hold.json); hiding it is not a defect
         problems.append("robots is noindex")
     return not problems, problems, {"words": words, "figures": good, "path": str(path.relative_to(ROOT))}
+
+
+def held_slugs():
+    """Slugs kept noindex by decision (tools/gen/noindex_hold.json), so the gate does not fault them for it."""
+    hold = pathlib.Path(__file__).with_name("noindex_hold.json")
+    if not hold.exists():
+        return {}
+    return json.loads(hold.read_text(encoding="utf-8")).get("held", {})
 
 
 STAMP_RE = re.compile(r'<meta name="(?:build|deploy-commit)" content="[^"]*">')
