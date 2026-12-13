@@ -251,7 +251,8 @@
 "within-the-borders": "portrait",
 "world-cup-flag-match": "portrait",
 "yarn-untangled": "portrait",
-"zigzag-car": "portrait"
+"zigzag-car": "portrait",
+"kobadoo-flags": "portrait"
 },
-"note": "2026-12-13: the provider Screen row is not reliable. Spot check of 5 landscape-labelled games found kobadoo-flags is a portrait game (its own board fills a portrait frame). The 219 landscape entries are withheld until each is verified in a browser; portrait entries never trigger the prompt so they stay."
+"note": "2026-12-13: the provider Screen row and the embed w/h are not reliable. Verified by eye on the running game: kobadoo-flags and balloon-slicer both render portrait while labelled landscape. Entries are added only after a visual check of the running game; portrait entries never trigger the prompt."
 }
