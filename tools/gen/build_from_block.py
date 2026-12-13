@@ -357,6 +357,10 @@ def build(slug, lang, dest_root):
 
     # ---- no trace of the donor
     scan = re.sub(r'(?s)<!--.*?-->|/\*.*?\*/', ' ', s)
+    # this page's own embed host and publisher are not donor traces: when the game
+    # is a GamePix game the host swap above is a no-op and the scan would trip on
+    # the template's preconnect and on the publisher row it just wrote.
+    scan = scan.replace(host, ' ').replace(b.get('publisher', '') or '', ' ')
     for bad in ('1941', 'Frozen', 'frozen-front', 'gamepix.com', 'GamePix'):
         if bad in scan:
             i = scan.find(bad)

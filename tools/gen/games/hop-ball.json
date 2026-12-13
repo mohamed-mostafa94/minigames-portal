@@ -1,0 +1,297 @@
+{
+ "slug": "hop-ball",
+ "name": "Hop Ball",
+ "publisher": "GamePix",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "player_size": [
+  600,
+  800
+ ],
+ "embed": "https://play.gamepix.com/hop-ball/embed?sid=99N79",
+ "og_image": "https://boxgames.online/assets/shots/hop-ball-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/hop-ball-240.webp",
+  "120": "/assets/icons/v2/hop-ball-120.webp"
+ },
+ "lede": {
+  "en": "Hop Ball is an arcade game in which you tap to draw temporary paths for a bouncing ball and steer it past electricity and spinning blades. Free in the browser, upright on a phone.",
+  "ar": "هوب بول لعبة أركيد بتضغط فيها على الشاشة عشان ترسم مسارات مؤقتة لكورة بتقفّز، وتعدّيها من الكهرباء والشفرات الدوّارة. مجانية في المتصفح وتلعبها واقفة على الموبايل.",
+  "fr": "Hop Ball est un jeu d'arcade où l'on dessine en touchant des chemins temporaires pour une balle qui rebondit, entre électricité et lames tournantes. Gratuit dans le navigateur, en portrait sur téléphone."
+ },
+ "controls": {
+  "en": [
+   "Touch or mouse: tap the screen to form paths",
+   "The publisher's hint: tap where the ball is going, not where it is"
+  ],
+  "ar": [
+   "باللمس أو بالماوس: اضغط على الشاشة عشان ترسم المسار",
+   "نصيحة الناشر: اضغط في المكان اللي الكورة رايحة له، مش اللي هي فيه"
+  ],
+  "fr": [
+   "Tactile ou souris : touchez l'écran pour former des chemins",
+   "Conseil de l'éditeur : touchez là où la balle va, pas là où elle est"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Hop Ball: an arcade game of drawn paths | Box Games",
+   "description": "Tap to form temporary paths for a bouncing ball, past electricity and spinning blades. Free in the browser, portrait on a phone. Publisher: GamePix."
+  },
+  "ar": {
+   "title": "هوب بول: لعبة أركيد بترسم فيها المسار | بوكس جيمز",
+   "description": "اضغط على الشاشة ترسم مسار مؤقت لكورة بتقفّز، وتعدّيها من الكهرباء والشفرات. مجانية في المتصفح، بالطول على الموبايل، من GamePix."
+  },
+  "fr": {
+   "title": "Hop Ball : un jeu d'arcade où l'on dessine le chemin | Box Games",
+   "description": "Touchez l'écran pour former des chemins temporaires pour une balle qui rebondit, entre électricité et lames tournantes. Gratuit, en portrait."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Hop Ball is",
+    "p": [
+     "Hop Ball is an arcade game from GamePix in which a bouncing ball is steered through a stage by drawing temporary paths under it. The publisher's description sets the goal plainly: shape the path, dodge electricity and spinning blades, and survive levels that keep asking for faster reactions. It runs in the browser on phone and computer, needs no download, and sits in a portrait frame.",
+     "GamePix tags it Arcade and Ball. The same page gives 14 February 2023 as both the release date and the last update, and names Construct 3 as the engine the game is built on. The rating shown there is 6, from 33 votes."
+    ]
+   },
+   {
+    "h2": "The poster on this page",
+    "p": [
+     "Before the game starts, the page shows the poster GamePix supplies. It is a physics-course look: thick blue rails joined by round hinges, gears scattered over a sand-coloured board, confetti drifting across the top, and the HOP BALL logo across the middle, half hidden behind the green Play button.",
+     "Under the button a line reads \"Press Play again inside the game once it loads\". GamePix serves its games behind a second, one-button screen, so the first press opens the game frame and the second press starts the game. That is what the line is there to tell you."
+    ]
+   },
+   {
+    "h2": "The GamePix screen",
+    "p": [
+     "Pressing Play replaces the poster with a portrait frame. Inside it, the GamePix logo sits above the game's round icon, the name Hop Ball sits below that, and a wide green button reads OK, PLAY NOW!.",
+     "That screen belongs to GamePix rather than to us. It appears on the games they serve, and pressing it is the step that hands the frame over to the game itself."
+    ]
+   },
+   {
+    "h2": "The title screen inside the frame",
+    "p": [
+     "Once the button is pressed, the frame shows a cream-coloured title screen: HOP BALL in yellow letters with a black outline, and a mint-green bar near the bottom with a pointing hand beside it. The bar follows the pointer. Press somewhere else and the end of the bar moves to that spot, which is the first sign of the drawing the publisher describes.",
+     "In the state the game opened in for us, that title screen was everything on the frame: no ball, no score and no level number were on screen. We describe it as we saw it instead of filling in the rest."
+    ]
+   },
+   {
+    "h2": "How the publisher says it plays",
+    "p": [
+     "GamePix's how-to-play text is short. Tap the screen to form paths, time the taps so the ball clears what is in the way, and keep the run going as the levels get harder. The publisher's own hint is to anticipate the ball's trajectory, so that a tap lands where the ball will be rather than where it is.",
+     "The description names electricity and spinning blades as the hazards the paths have to clear, and says the levels ask for quicker reactions as they climb. That is the whole of the official explanation. Anything past it would be our guess rather than the game's own rules."
+    ]
+   },
+   {
+    "h2": "The facts the game lists",
+    "p": [
+     "From the game's page on GamePix: tags Arcade and Ball; engine Construct 3; browser play on desktop and mobile; portrait orientation; released 14 February 2023; last updated 14 February 2023; rating 6 from 33 votes.",
+     "On our side the page files it under Arcade, sets the frame to 600 by 800 so it stands upright, and asks for nothing installed. The game streams into the page and takes taps on a phone or clicks with a mouse."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "A game of short taps and quick reading suits a phone held upright and a few spare minutes. Because the publisher calls the paths temporary, this is less about building something that lasts and more about keeping up with a ball that does not wait.",
+     "If you like a game that asks you to think one move ahead, the hint about trajectory is the part to take seriously: the tap that saves the ball is placed before the ball arrives. That much comes from the publisher, not from us."
+    ]
+   },
+   {
+    "h2": "What we checked, and what we did not",
+    "p": [
+     "The poster, the GamePix screen and the title screen inside the frame are captures of this page. The description, the how-to-play text, the tags, the engine, the orientation, the two dates and the rating all come from the game's own page on GamePix.",
+     "What we did not see: a ball in play, or a score. The frame opened to its title screen, the bar followed the pointer, and that was where it stayed in our session. So this page does not describe the levels, the hazards in action or the scoring, because we would be inventing them. Everything about how it plays is marked as the publisher's description."
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي هوب بول",
+    "p": [
+     "هوب بول لعبة أركيد من GamePix، بتتحكم فيها بكورة بتقفّز على مسار بترسمه بنفسك. وصف الناشر على صفحة اللعبة بيقول الهدف ببساطة: شكّل المسار، وابعد عن الكهرباء والشفرات الدوّارة، واكمل لحد ما المراحل تطلب رد فعل أسرع. اللعبة بتشتغل في المتصفح على الموبايل والكمبيوتر، من غير تحميل، وشكلها بالطول.",
+     "الناشر حاطط لها تصنيفين: أركيد، وكورة. والصفحة نفسها بتقول إن تاريخ النشر هو 14 فبراير 2023، وآخر تحديث في نفس اليوم، وإن المحرك Construct 3. والتقييم المعروض 6 من 33 صوت."
+    ]
+   },
+   {
+    "h2": "الصورة اللي بتظهر قبل اللعب",
+    "p": [
+     "قبل ما تبدأ اللعبة، الصفحة بتعرض الصورة اللي الناشر بيوفرها. شكلها كأنها مسار فيزياء: قضبان زرقا سميكة موصولة بمفصلات مدوّرة، وتروس متفرقة على لوح لونه رملي، وقصاصات ملوّنة بتطير فوق، وشعار HOP BALL في النص نصّه مستخبي ورا زرار التشغيل الأخضر.",
+     "تحت الزرار مكتوب: «اضغط Play تاني جوه اللعبة لما تفتح». GamePix بتقدّم ألعابها ورا شاشة تانية بزرار واحد، فالضغطة الأولى بتفتح إطار اللعبة والتانية بتبدأ اللعب. ده اللي السطر بيقوله."
+    ]
+   },
+   {
+    "h2": "شاشة GamePix",
+    "p": [
+     "لما تضغط Play، الصورة بتتبدّل بإطار بالطول. جواه شعار GamePix فوق أيقونة اللعبة المدوّرة، واسم Hop Ball تحته، وزرار أخضر عريض مكتوب عليه OK, PLAY NOW!.",
+     "الشاشة دي بتاعة GamePix مش بتاعتنا. بتظهر في الألعاب اللي بيقدّموها، والضغط عليها هو الخطوة اللي بتسلّم الإطار للعبة نفسها."
+    ]
+   },
+   {
+    "h2": "شاشة العنوان جوه الإطار",
+    "p": [
+     "بعد الضغط، الإطار بيعرض شاشة عنوان لونها كريمي: كلمة HOP BALL بحروف صفرا بحدود سودا، وقضيب لونه أخضر فاتح تحت، وجنبه إيد بتشاور. القضيب بيتحرك مع المؤشر: لو ضغطت في مكان تاني، طرف القضيب بيروح للمكان ده، وده أول أثر للرسم اللي الناشر بيتكلم عنه.",
+     "في الحالة اللي اللعبة فتحت بيها عندنا، شاشة العنوان دي كانت كل حاجة في الإطار: مفيش كورة، ولا نتيجة، ولا رقم مرحلة. إحنا بنوصف اللي شفناه بدل ما نكمّل الباقي من عندنا."
+    ]
+   },
+   {
+    "h2": "طريقة اللعب حسب الناشر",
+    "p": [
+     "نص طريقة اللعب عند GamePix قصير: اضغط على الشاشة عشان تكوّن مسارات، وظبّط توقيت الضغط عشان الكورة تعدّي اللي في طريقها، وكمّل لحد ما المراحل تصعب. ونصيحة الناشر نفسه إنك تتوقّع مسار الكورة، بحيث الضغطة تيجي في المكان اللي الكورة رايحة له مش اللي هي فيه.",
+     "الوصف بيسمّي الكهرباء والشفرات الدوّارة كالعقبتين اللي المسار لازم يعدّيهم، وبيقول إن المراحل بتطلب رد فعل أسرع كل ما تطلع. ده كل الشرح الرسمي، وأي حاجة بعده تبقى تخمين مننا مش قاعدة من اللعبة."
+    ]
+   },
+   {
+    "h2": "بيانات اللعبة",
+    "p": [
+     "من صفحة اللعبة عند GamePix: التصنيف أركيد وكورة؛ المحرك Construct 3؛ تشتغل في المتصفح على الكمبيوتر والموبايل؛ الاتجاه بالطول؛ النشر 14 فبراير 2023؛ آخر تحديث 14 فبراير 2023؛ التقييم 6 من 33 صوت.",
+     "من ناحيتنا الصفحة بتحطها تحت تصنيف أركيد، والإطار مقاسه 600 في 800 عشان يبقى واقف، ومش بتطلب أي تحميل. اللعبة بتتشغّل جوه الصفحة وبتاخد اللمس على الموبايل والضغط بالماوس.",
+     "والفرق بين الاتنين إن المتصفح بيشغّل اللعبة على طول من غير أي ملف تنزّله، والصفحة بتفضل عربية في كل حاجة حواليها: العنوان والتصنيف وطريقة اللعب."
+    ]
+   },
+   {
+    "h2": "لمين تناسب",
+    "p": [
+     "لعبة ضغطات قصيرة وقراءة سريعة تناسب موبايل ماسكه بالطول وكام دقيقة فاضية. ولأن الناشر بيوصف المسارات بأنها مؤقتة، فالحكاية مش بناء حاجة تفضل، قد ما هي لحاق بكورة مش بتستنى.",
+     "لو بتحب لعبة تخلّيك تفكر خطوة لقدام، خد نصيحة المسار بجدية: الضغطة اللي بتنجّي الكورة بتتحط قبل ما الكورة توصل. والكلام ده من الناشر مش مننا.",
+     "ولو دورت على لعبة تخلصها في دقيقتين وتقدر ترجع لها بعد شوية، النوع ده بيخدم الفكرة: الضغطات قليلة، والقرار بيتاخد بسرعة، والمرحلة اللي بتخسرها بتبدأها من أولها في لحظة."
+    ]
+   },
+   {
+    "h2": "اللي اتأكدنا منه واللي لأ",
+    "p": [
+     "الصورة اللي قبل اللعب، وشاشة GamePix، وشاشة العنوان جوه الإطار: كلها صور من الصفحة دي. أما الوصف وطريقة اللعب والتصنيفات والمحرك والاتجاه والتاريخين والتقييم، فكلها من صفحة اللعبة عند GamePix.",
+     "اللي مشفناهوش: كورة بتلعب، ولا نتيجة. الإطار فتح على شاشة العنوان، والقضيب اتحرك مع المؤشر، وفضل كده في جلستنا. عشان كده الصفحة دي مش بتوصف المراحل ولا العقبات وهي شغالة ولا حساب النقط، لأننا ساعتها هنكون بنألّف. كل حاجة عن طريقة اللعب متسجّلة على إنها وصف الناشر."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Hop Ball",
+    "p": [
+     "Hop Ball est un jeu d'arcade de GamePix : on dirige une balle qui rebondit en dessinant sous elle des chemins temporaires. La description de l'éditeur va droit au but : former le chemin, éviter l'électricité et les lames tournantes, et tenir des niveaux qui demandent des réactions de plus en plus rapides. Le jeu tourne dans le navigateur sur téléphone et ordinateur, sans téléchargement, dans un cadre en portrait.",
+     "GamePix le classe sous deux étiquettes, Arcade et Ball. La même page donne le 14 février 2023 comme date de sortie et comme dernière mise à jour, et indique le moteur Construct 3. La note affichée est de 6, sur 33 votes."
+    ]
+   },
+   {
+    "h2": "L'affiche sur cette page",
+    "p": [
+     "Avant le départ, la page montre l'affiche fournie par GamePix : un décor de parcours physique, avec d'épais rails bleus reliés par des charnières rondes, des engrenages dispersés sur un plateau couleur sable, des confettis qui flottent en haut, et le logo HOP BALL au milieu, à moitié caché par le bouton vert.",
+     "Sous le bouton, une ligne indique qu'il faut appuyer de nouveau sur Play dans le jeu une fois qu'il est chargé. GamePix sert ses jeux derrière un second écran à un seul bouton : le premier appui ouvre le cadre du jeu, le second lance le jeu. C'est ce que la ligne explique."
+    ]
+   },
+   {
+    "h2": "L'écran GamePix",
+    "p": [
+     "Un appui sur Play remplace l'affiche par un cadre en portrait. À l'intérieur, le logo GamePix surmonte l'icône ronde du jeu, le nom Hop Ball vient en dessous, et un large bouton vert affiche OK, PLAY NOW!.",
+     "Cet écran appartient à GamePix et non à nous. Il apparaît sur les jeux qu'ils diffusent, et c'est l'appui sur ce bouton qui confie le cadre au jeu lui-même."
+    ]
+   },
+   {
+    "h2": "L'écran titre dans le cadre",
+    "p": [
+     "Une fois le bouton pressé, le cadre affiche un écran titre crème : HOP BALL en lettres jaunes bordées de noir, et une barre vert menthe près du bas, avec une main qui pointe à côté. La barre suit le pointeur : un appui ailleurs déplace son extrémité à cet endroit, premier signe du dessin décrit par l'éditeur.",
+     "Dans l'état où le jeu s'est ouvert chez nous, cet écran titre était tout ce que le cadre montrait : aucune balle, aucun score, aucun numéro de niveau. Nous décrivons ce que nous avons vu plutôt que de compléter le reste."
+    ]
+   },
+   {
+    "h2": "La règle du jeu selon l'éditeur",
+    "p": [
+     "Le texte d'explication de GamePix est court : toucher l'écran pour former des chemins, doser le moment des appuis pour que la balle franchisse les obstacles, et tenir pendant que les niveaux se corsent. Le conseil de l'éditeur est d'anticiper la trajectoire de la balle, pour que l'appui tombe là où elle va et non là où elle est.",
+     "La description nomme l'électricité et les lames tournantes comme les deux dangers que le chemin doit franchir, et précise que les niveaux demandent des réactions plus vives à mesure qu'on monte. C'est tout ce que dit la version officielle ; au-delà, ce serait notre supposition et non une règle du jeu."
+    ]
+   },
+   {
+    "h2": "Les données du jeu",
+    "p": [
+     "Sur la page du jeu chez GamePix : étiquettes Arcade et Ball ; moteur Construct 3 ; jeu dans le navigateur sur ordinateur et mobile ; orientation portrait ; sortie le 14 février 2023 ; dernière mise à jour le 14 février 2023 ; note de 6 sur 33 votes.",
+     "De notre côté, la page le range en Arcade, règle le cadre sur 600 par 800 pour qu'il tienne debout, et ne demande aucune installation. Le jeu se charge dans la page et prend le toucher sur téléphone comme le clic à la souris."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Un jeu d'appuis brefs et de lecture rapide convient à un téléphone tenu droit et à quelques minutes libres. Comme l'éditeur qualifie les chemins de temporaires, il s'agit moins de construire quelque chose de durable que de suivre une balle qui n'attend pas.",
+     "Si vous aimez un jeu qui fait penser un coup à l'avance, le conseil sur la trajectoire est la partie à prendre au sérieux : l'appui qui sauve la balle se place avant qu'elle n'arrive. Cela vient de l'éditeur, pas de nous."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons vérifié, et ce que non",
+    "p": [
+     "L'affiche, l'écran GamePix et l'écran titre dans le cadre sont des captures de cette page. La description, l'explication de jeu, les étiquettes, le moteur, l'orientation, les deux dates et la note viennent de la page du jeu chez GamePix.",
+     "Ce que nous n'avons pas vu : une balle en jeu, ou un score. Le cadre s'est ouvert sur son écran titre, la barre a suivi le pointeur, et cela n'a pas bougé pendant notre session. Cette page ne décrit donc ni les niveaux, ni les dangers en action, ni le calcul des points, parce que nous les inventerions. Tout ce qui touche à la façon de jouer est signalé comme la description de l'éditeur."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Hop Ball free?",
+    "Yes. It plays free in the browser on Box Games, with no download and no account."
+   ],
+   [
+    "Who publishes Hop Ball?",
+    "GamePix. The game is built on Construct 3, according to its page there."
+   ],
+   [
+    "How do you play it?",
+    "By tapping the screen to form paths for the bouncing ball, as the publisher describes, and timing the taps to get past the obstacles."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It is portrait, and GamePix lists it for browser play on desktop and mobile."
+   ],
+   [
+    "When was it released?",
+    "14 February 2023, and the same date is given as its last update."
+   ]
+  ],
+  "ar": [
+   [
+    "هل هوب بول مجانية؟",
+    "أيوه. بتلعبها مجانًا في المتصفح على بوكس جيمز، من غير تحميل ومن غير حساب."
+   ],
+   [
+    "مين اللي بينشر هوب بول؟",
+    "GamePix، واللعبة مبنية على محرك Construct 3 حسب صفحتها هناك."
+   ],
+   [
+    "إزاي بتتلعب؟",
+    "بالضغط على الشاشة عشان تكوّن مسارات للكورة اللي بتقفّز، زي ما الناشر بيوصف، مع ضبط توقيت الضغط عشان الكورة تعدّي العقبات."
+   ],
+   [
+    "بتشتغل على الموبايل؟",
+    "أيوه. شكلها بالطول، والناشر كاتب إنها للعب في المتصفح على الكمبيوتر والموبايل."
+   ],
+   [
+    "إمتى نزلت؟",
+    "14 فبراير 2023، ونفس التاريخ مكتوب كآخر تحديث."
+   ]
+  ],
+  "fr": [
+   [
+    "Hop Ball est-il gratuit ?",
+    "Oui. Il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Qui édite Hop Ball ?",
+    "GamePix. Le jeu est construit sur Construct 3, d'après sa page chez eux."
+   ],
+   [
+    "Comment y joue-t-on ?",
+    "En touchant l'écran pour former des chemins pour la balle qui rebondit, comme le décrit l'éditeur, en dosant le moment des appuis pour franchir les obstacles."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Oui. Il est en portrait, et GamePix l'annonce pour le navigateur sur ordinateur et mobile."
+   ],
+   [
+    "Quand est-il sorti ?",
+    "Le 14 février 2023, et la même date est donnée pour la dernière mise à jour."
+   ]
+  ]
+ },
+ "notes": "Built 13 Dec 2026 from the publisher's page on GamePix (description, how-to-play, tags Arcade/Ball, engine Construct 3, orientation portrait, release and last update 14 Feb 2023, rating 6 from 33 votes) plus captures of our own page (poster, GamePix splash, the title screen inside the frame with a pointer-following mint bar). Not played: no ball, score or level was on screen in the state the frame opened in, so the page makes no gameplay claims and marks every play rule as the publisher's description."
+}
