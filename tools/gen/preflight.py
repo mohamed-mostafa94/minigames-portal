@@ -267,7 +267,21 @@ def main():
         print("\npreflight: no duplicates among %d game(s)" % len(slugs))
         return 0
 
+    # step 2: one tally for every count on the site
+    try:
+        sys.path.insert(0, str(ROOT / "tools" / "gen"))
+        import sync_counts
+        _per, stale = sync_counts.sync(check_only=True)
+    except Exception as exc:  # a broken helper must not silently pass
+        _per, stale = {}, ["count check unavailable: %s" % exc]
+    if stale:
+        print("COUNTS stale (%d): run python3 tools/gen/sync_counts.py" % len(stale))
+        for line in stale[:10]:
+            print("  " + line)
+
     failures = list(dict.fromkeys(dup_fail))
+    if stale:
+        failures.append("counts")
     for slug in slugs:
         rows = []
         ok_all = True
