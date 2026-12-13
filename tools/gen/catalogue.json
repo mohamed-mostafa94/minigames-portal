@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 190,
+  "puzzle": 191,
   "shooting": 20,
   "two-player": 11,
   "sports": 25,
@@ -9,7 +9,7 @@
   "action": 25,
   "racing": 16,
   "strategy": 12,
-  "all": 481
+  "all": 482
  },
  "games": [
   {
@@ -8900,6 +8900,24 @@
     "en": "Mirage Stop",
     "ar": "Mirage Stop",
     "fr": "Mirage Stop"
+   }
+  },
+  {
+   "slug": "oops-milo",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Oops, Milo!",
+    "ar": "Oops, Milo!",
+    "fr": "Oops, Milo!"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Oops, Milo!",
+    "ar": "Oops, Milo!",
+    "fr": "Oops, Milo!"
    }
   }
  ]

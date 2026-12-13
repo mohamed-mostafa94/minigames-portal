@@ -1,0 +1,249 @@
+{
+ "slug": "oops-milo",
+ "name": "Oops, Milo!",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://html5.gamemonetize.co/6pnzl914pfqtfjyh02ibuseqgiguydm3/",
+ "og_image": "https://boxgames.online/assets/shots/oops-milo-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/oops-milo-240.webp",
+  "120": "/assets/icons/v2/oops-milo-120.webp"
+ },
+ "lede": {
+  "en": "Oops, Milo! is a small puzzle platformer about a boy, a giant sneaker on a pole and a red ball on a cord. Walk, kick and time the swing to cross the gap. Free in the browser.",
+  "ar": "Oops, Milo! لعبة منصات وألغاز صغيرة: ولد، وحذاء عملاق على عمود، وكرة حمراء معلّقة بحبل. امشِ وارفس ووقّت الأرجحة لتعبُر الفراغ. مجانًا في المتصفح.",
+  "fr": "Oops, Milo! est un petit jeu de plateforme et d'énigmes : un garçon, une basket géante sur un mât et une balle rouge au bout d'une corde. Marchez, frappez et dosez le balancement pour passer le vide. Gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Keyboard, touch or the on-screen buttons",
+   "Arrows or Space to walk, the sneaker button or E to kick"
+  ],
+  "ar": [
+   "لوحة المفاتيح أو اللمس أو أزرار الشاشة",
+   "الأسهم أو المسافة للمشي، وزر الحذاء أو حرف E للرفس"
+  ],
+  "fr": [
+   "Clavier, tactile ou boutons à l'écran",
+   "Flèches ou espace pour marcher, le bouton basket ou E pour frapper"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Oops, Milo!: walk, kick and time the swinging ball | Box Games",
+   "description": "A small puzzle platformer with a boy, a giant sneaker on a pole and a red ball on a cord. Learn the controls, then time the swing. Free in the browser."
+  },
+  "ar": {
+   "title": "Oops, Milo!: امشِ وارفس ووقّت أرجحة الكرة الحمراء | Box Games",
+   "description": "لعبة منصات وألغاز صغيرة: ولد وحذاء عملاق على عمود وكرة معلّقة بحبل. تعلّم التحكم ثم وقّت الأرجحة. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Oops, Milo! : marchez, frappez et dosez la balle suspendue | Box Games",
+   "description": "Un petit jeu de plateforme et d'énigmes avec un garçon, une basket géante sur un mât et une balle rouge au bout d'une corde. Gratuit dans le navigateur."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Oops, Milo!",
+    "p": [
+     "لعبة منصات وألغاز صغيرة برسوم مسطّحة بسيطة. البطل ولد اسمه Milo، يلبس نظارة وقميصًا أبيض وشورتًا أسود ويمشي حافيًا على ممرّات إسمنتية. فوق رأسه حذاء رياضي برتقالي عملاق مثبّت على عمود، وأمامه كرة حمراء معلّقة بحبل تتأرجح. المطلوب أن تعبر الممرّات، وأن تستخدم الحذاء والكرة للتغلّب على ما يعترضك. تعمل في المتصفح على GameMonetize بلا تحميل ولا حساب."
+    ]
+   },
+   {
+    "h2": "شاشة البداية: كل شيء قبل أول خطوة",
+    "p": [
+     "خلفية الشاشة داكنة والإطار في الوسط. في أعلى اليسار شريحة مكتوب عليها «OOPS, MILO!»، وفي أعلى اليمين شريحة «LEVEL 01» وزر توقف. في الوسط بطاقة فيها اسم اللعبة بحروف كبيرة وزر Play أصفر، وتحته رابط «More Games» بأيقونة تشغيل صغيرة، وسطر حقوق يقول إن اللعبة من mentolatus.com.es وbestcrazygames.com. وأسفل الإطار شريط فيه زرّا سهم يمين ويسار، وسطر «Kick with the sneaker · button or E»، وأيقونة إعادة من اليمين. أي أن اللعبة تعلن تحكّمها كاملًا قبل أن تبدأ."
+    ]
+   },
+   {
+    "h2": "المرحلة الأولى: ولد وحذاء وكرة",
+    "p": [
+     "بعد Play يبدأ المستوى الأول: سماء بلون أخضر مزرق باهت، وسحاب مسطّح، وشمس بوجه مبتسم فوق سحابة، وعمود مخطط بالأبيض والأسود على اليمين. Milo يقف على ممرّ إسمنتي رمادي في اليسار، والممرّ ينتهي بدرجات صغيرة ثم فراغ، ثم ممرّ آخر على اليمين. فوقه مباشرة الحذاء البرتقالي العملاق على عموده، وأمامه الكرة الحمراء تتأرجح على حبلها. كل عنصر في الشاشة له وظيفة، ولا شيء للزينة."
+    ]
+   },
+   {
+    "h2": "التحكم: مشي ورفسة",
+    "p": [
+     "على الشاشة سطران يقولان كل شيء. الأول يظهر عند بدء المستوى: «Tap to walk» ومعه شريحتا الأسهم وSpace، أي أن المشي بالأسهم أو بمفتاح المسافة أو بالضغط على الشاشة. والثاني ثابت في الشريط السفلي: «Kick with the sneaker · button or E»، أي أن الرفس بزر الحذاء أو بحرف E. ثلاثة أوامر فقط: امشِ يمينًا، امشِ يسارًا، وارفس. ومع ذلك تكفي لصنع لغز، لأن الرفس هو ما يحرّك الأشياء من حولك."
+    ]
+   },
+   {
+    "h2": "لماذا الحذاء والكرة مهمّان",
+    "p": [
+     "الحذاء ليس زينة فوق رأس Milo: هو الأداة التي ترفس بها. والكرة الحمراء معلّقة بحبل، أي أنها بندول يتأرجح ذهابًا وإيابًا، وتوقيت الرفس هو الذي يحدّد إلى أين تذهب. هذا هو نمط الألغاز الفيزيائية: لا تقفز فوق العائق، بل تحرّكه. والفراغ بين الممرّين يعني أن المشي وحده لا يكفي، ولا بد من استخدام ما في المستوى للعبور."
+    ]
+   },
+   {
+    "h2": "شاشة اختيار المراحل",
+    "p": [
+     "زر التوقف في أعلى اليمين لا يوقف اللعبة فقط، بل يفتح نافذة «Choose a level». في النافذة قائمة منسدلة مكتوب عليها «Opening levels · 1–10»، وتحتها عشرة مربعات مرقّمة من 01 إلى 10، والمربع 01 محدّد بإطار أصفر لأنه المفتوح، وعلى المربعات من 02 إلى 10 قفل صغير. أسفل النافذة زر Close. هذا يعني أن اللعبة عشرة مستويات في مجموعتها الأولى، وأن التقدّم يفتحها واحدًا بعد الآخر، وأنك تستطيع العودة إلى أي مستوى فتحته."
+    ]
+   },
+   {
+    "h2": "نصائح من أول جلسة",
+    "p": [
+     "أولًا، جرّب الرفس قبل أن تحتاجه: قف في مكان آمن وارفس مرة لترى مدى الحذاء واتجاهه، فتعرف المسافة التي يصل إليها. ثانيًا، راقب الكرة المعلّقة دورة كاملة قبل أن ترفسها، فالرفس في منتصف الأرجحة يختلف عن الرفس عند الطرف. ثالثًا، لا تمشِ إلى حافة الممرّ بسرعة: اللعبة تُظهر لك الدرجات الصغيرة قبل الفراغ، وهي إشارة إلى أن القفز أو العبور يبدأ من هناك. رابعًا، استخدم زر التوقف لفتح قائمة المراحل إن أردت إعادة مستوى فتحته بدل البدء من الأول."
+    ]
+   },
+   {
+    "h2": "لمن تناسب هذه اللعبة",
+    "p": [
+     "تناسب من يحب ألعاب المنصات الهادئة والألغاز القصيرة التي تُحلّ بالتجربة، ومن يريد لعبة يفهمها في نصف دقيقة. لا تناسب من يبحث عن سرعة أو مواجهات أو قصة. تعمل باللمس على الهاتف وبالأسهم على الحاسوب، ولها أزرارها الخاصة على الشاشة إن لم تكن لوحة المفاتيح في متناولك، والوضع الأفقي هو الأنسب لأن الممرّات تمتد عرضًا."
+    ]
+   },
+   {
+    "h2": "تفاصيل قبل أن تبدأ",
+    "p": [
+     "الناشر GameMonetize، ومقاس الإطار 960×540، واللعبة تعمل في المتصفح بلا تحميل. المستوى الأول مفتوح وحده في البداية، والباقي مقفل حتى تُنهي ما قبله. الشاشة ساكنة في البداية ولا مؤقّت يطاردك، فخذ وقتك في فهم الحذاء والكرة قبل أن تحاول العبور. والإعلان يظهر قبل الدخول، وبعده تبدأ اللعبة من بطاقة Play مباشرة."
+    ]
+   },
+   {
+    "h2": "خطوات أول مستوى بالترتيب",
+    "p": [
+     "ابدأ من مكان وقوف Milo في اليسار. اضغط السهم الأيمن مرة واحدة واختبر المشي حتى تصل إلى بداية الدرجات الصغيرة التي تنزل إلى الفراغ، ثم توقّف. الآن انظر إلى الكرة الحمراء: هي معلّقة بحبل، فتأرجحها دورة كاملة قبل أن تلمسها. ارجع خطوة إلى الخلف، واضغط زر الحذاء أو حرف E، وشاهد إلى أين يذهب الرفس وكم يبعد. بعد ذلك جرّب الرفس في اللحظة التي تكون فيها الكرة في أبعد نقطة عنها، ثم في اللحظة التي تعود فيها نحوك، ولاحظ الفرق في اتجاهها. إن سقط Milo أو علق، استخدم أيقونة الإعادة في الشريط السفلي بدل إعادة تحميل الصفحة. هذه الخطوات لا تحلّ المستوى بدلًا عنك، لكنها تعطيك خريطة التحكم كاملة في أقل من دقيقة."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Oops, Milo! is",
+    "p": [
+     "A small puzzle platformer in flat, simple art. The hero is a boy called Milo, with glasses, a white t-shirt, black shorts and bare feet, walking along concrete ledges. Above his head hangs a giant orange sneaker fixed to a pole, and in front of him a red ball swings on a cord. The job is to get across the ledges and use the sneaker and the ball to deal with what blocks you. It runs in the browser on GameMonetize with no download and no account.",
+     "Everything on the screen is functional. There is no scenery that does nothing."
+    ]
+   },
+   {
+    "h2": "The start screen before the first step",
+    "p": [
+     "The page is dark and the game frame sits in the middle. Top left is a chip reading «OOPS, MILO!»; top right holds a «LEVEL 01» chip and a pause button. In the centre a card carries the game name in large letters and a yellow Play button, with a «More Games» link under it and a credit line naming mentolatus.com.es and bestcrazygames.com. Under the frame runs a bar with left and right arrow buttons, the line «Kick with the sneaker · button or E», and a restart icon on the right. The game declares its whole control scheme before it starts."
+    ]
+   },
+   {
+    "h2": "Level one: a boy, a sneaker and a ball",
+    "p": [
+     "After Play the first level appears: a pale blue-green sky, flat clouds, a smiling sun over a cloud, and a pole striped black and white on the right. Milo stands on a grey concrete ledge at the left; the ledge steps down to a gap, and another ledge starts on the right. Directly above him is the giant orange sneaker on its pole, and in front of him the red ball swings on its cord. A «Tap to walk» hint appears with arrow and Space chips, telling you the walk keys before you need them."
+    ]
+   },
+   {
+    "h2": "Two controls: walk and kick",
+    "p": [
+     "Two lines on screen carry the whole scheme. The first appears when the level starts: «Tap to walk», with the arrow keys and Space, so walking is the arrows, the space bar or a tap on the playfield. The second is fixed in the bottom bar: «Kick with the sneaker · button or E», so the kick is the sneaker button or the letter E. Three commands in total: walk right, walk left, kick. That is enough for a puzzle, because the kick is what moves the world around you."
+    ]
+   },
+   {
+    "h2": "Why the sneaker and the ball matter",
+    "p": [
+     "The sneaker is not decoration over Milo's head, it is the tool you kick with. The red ball hangs from a cord, so it is a pendulum: it swings back and forth, and the timing of the kick decides where it goes. That is the physics-puzzle pattern: you do not jump over the obstacle, you move it. The gap between the ledges says the same thing, because walking alone cannot cross it and the level's own equipment has to do the work. The art is deliberately plain so the moving parts stand out."
+    ]
+   },
+   {
+    "h2": "The level picker, and what it tells you",
+    "p": [
+     "The pause button at the top right does more than pause: it opens a «Choose a level» window with a dropdown reading «Opening levels · 1–10» and ten numbered tiles from 01 to 10. Tile 01 has a yellow frame because it is the one open, and tiles 02 to 10 each carry a small padlock. A Close button sits under the grid. So the first set is ten levels, progress unlocks them one at a time, and any level you have opened can be replayed instead of starting the set again. Two practical tips from the first session: kick once in a safe spot to learn the sneaker's reach before you need it, and watch the ball through one full swing, because kicking it mid-swing and kicking it at the end of its arc give different results."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Oops, Milo!",
+    "p": [
+     "Un petit jeu de plateforme et d'énigmes au dessin plat et simple. Le héros est un garçon nommé Milo, lunettes, t-shirt blanc, short noir et pieds nus, qui marche sur des corniches en béton. Au-dessus de sa tête pend une basket orange géante fixée à un mât, et devant lui une balle rouge se balance au bout d'une corde. Il faut franchir les corniches et se servir de la basket et de la balle pour écarter ce qui bloque. Le jeu tourne dans le navigateur sur GameMonetize, sans téléchargement ni compte.",
+     "Tout ce qui est à l'écran sert à quelque chose : aucun décor inutile."
+    ]
+   },
+   {
+    "h2": "L'écran de départ",
+    "p": [
+     "La page est sombre et le cadre du jeu occupe le centre. En haut à gauche, une pastille « OOPS, MILO! » ; en haut à droite, une pastille « LEVEL 01 » et un bouton pause. Au centre, une carte porte le nom du jeu en grandes lettres et un bouton Play jaune, avec un lien « More Games » en dessous et une ligne de crédits citant mentolatus.com.es et bestcrazygames.com. Sous le cadre court une barre avec des boutons flèche gauche et droite, la ligne « Kick with the sneaker · button or E » et une icône de redémarrage à droite. Le jeu annonce toutes ses commandes avant de commencer."
+    ]
+   },
+   {
+    "h2": "Le premier niveau : un garçon, une basket, une balle",
+    "p": [
+     "Après Play apparaît le premier niveau : ciel vert-bleu pâle, nuages plats, soleil souriant au-dessus d'un nuage, et un mât rayé noir et blanc à droite. Milo se tient sur une corniche de béton grise à gauche ; la corniche descend par petites marches vers un vide, et une autre corniche commence à droite. Juste au-dessus de lui, la basket orange géante sur son mât ; devant lui, la balle rouge se balance au bout de sa corde. Une consigne « Tap to walk » s'affiche avec les touches fléchées et espace."
+    ]
+   },
+   {
+    "h2": "Deux commandes : marcher et frapper",
+    "p": [
+     "Deux lignes à l'écran portent tout le schéma. La première apparaît au début du niveau : « Tap to walk », avec les flèches et espace : on marche aux flèches, à la barre d'espace ou en touchant l'aire de jeu. La seconde est fixe dans la barre du bas : « Kick with the sneaker · button or E », donc le coup de pied se donne avec le bouton basket ou la lettre E. Trois commandes en tout : avancer, reculer, frapper. Cela suffit à une énigme, car le coup de pied déplace ce qui vous entoure."
+    ]
+   },
+   {
+    "h2": "Pourquoi la basket et la balle comptent",
+    "p": [
+     "La basket n'est pas un ornement au-dessus de Milo : c'est l'outil avec lequel on frappe. La balle rouge pend au bout d'une corde, c'est donc un pendule : elle va et vient, et le moment du coup décide de sa trajectoire. C'est le principe du puzzle de physique : on ne saute pas par-dessus l'obstacle, on le déplace. Le vide entre les corniches dit la même chose, puisque marcher ne suffit pas et que l'équipement du niveau doit faire le travail. Le dessin volontairement simple met les pièces mobiles en avant."
+    ]
+   },
+   {
+    "h2": "Le sélecteur de niveaux",
+    "p": [
+     "Le bouton pause en haut à droite ne se contente pas d'arrêter la partie : il ouvre une fenêtre « Choose a level » avec une liste « Opening levels · 1–10 » et dix cases numérotées de 01 à 10. La case 01 a un cadre jaune parce qu'elle est ouverte, et les cases 02 à 10 portent un petit cadenas. Un bouton Close se trouve sous la grille. La première série compte donc dix niveaux, la progression les ouvre un par un, et tout niveau ouvert peut être rejoué au lieu de reprendre la série au début. Deux conseils tirés de la première session : frappez une fois dans un endroit sûr pour connaître la portée de la basket, et regardez la balle faire un tour complet, car frapper au milieu du balancement et frapper en bout de course ne donnent pas le même résultat."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Oops, Milo! free?",
+    "Yes, it plays free in the browser on Box Games with no download and no account."
+   ],
+   [
+    "How do I walk and kick?",
+    "Walk with the arrow keys, Space or a tap on the playfield; kick with the sneaker button or the letter E."
+   ],
+   [
+    "How many levels are there?",
+    "The level picker shows «Opening levels · 1–10» with ten tiles, only 01 open at the start."
+   ],
+   [
+    "Can I replay a level?",
+    "Yes. The pause button opens the level picker and any unlocked level can be chosen again."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Oops, Milo! مجانية؟",
+    "نعم، تُلاعب مجانًا في المتصفح على Box Games بلا تحميل ولا حساب."
+   ],
+   [
+    "كيف أمشي وأرفس؟",
+    "المشي بالأسهم أو المسافة أو بالضغط على الشاشة، والرفس بزر الحذاء أو بحرف E."
+   ],
+   [
+    "كم عدد المراحل؟",
+    "قائمة المراحل تقول «Opening levels · 1–10» وفيها عشرة مربعات، والمفتوح في البداية هو 01 فقط."
+   ],
+   [
+    "هل أستطيع إعادة مرحلة؟",
+    "نعم، زر التوقف يفتح قائمة المراحل ويمكنك اختيار أي مستوى فتحته."
+   ]
+  ],
+  "fr": [
+   [
+    "Oops, Milo! est-il gratuit ?",
+    "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Comment marcher et frapper ?",
+    "Marchez avec les flèches, espace ou en touchant l'aire de jeu ; frappez avec le bouton basket ou la lettre E."
+   ],
+   [
+    "Combien de niveaux ?",
+    "Le sélecteur affiche « Opening levels · 1–10 » avec dix cases, seule la 01 étant ouverte au départ."
+   ],
+   [
+    "Peut-on rejouer un niveau ?",
+    "Oui : le bouton pause ouvre le sélecteur et tout niveau débloqué peut être choisi de nouveau."
+   ]
+  ]
+ },
+ "notes": "Facts from real play on the GameMonetize embed (13 Dec 2026): the title card shows 'OOPS, MILO!' top left, a LEVEL 01 chip and pause button top right, a centre card with the title, a yellow Play button, a More Games link and credits for mentolatus.com.es and bestcrazygames.com; the bottom bar carries left/right arrow buttons, the line 'Kick with the sneaker · button or E' and a restart icon. Play started level 1: flat vector art, a boy with glasses on a grey concrete ledge, a giant orange sneaker on a pole above him, a red ball on a cord swinging in front of him, a striped pole on the right, and a 'Tap to walk' hint with arrow and Space chips. The pause button opens a 'Choose a level' window: dropdown 'Opening levels · 1–10', ten tiles 01-10 with 01 selected and 02-10 padlocked, and a Close button. Live title read from the embed itself: 'Oops, Milo!'."
+}
