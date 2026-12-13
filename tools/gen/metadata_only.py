@@ -9,7 +9,8 @@ LD = re.compile(r'(<script\b[^>]*\btype="application/ld\+json"[^>]*>)(.*?)(</scr
 NAV = re.compile(r'(<nav\b[^>]*\bclass="crumbs"[^>]*>)(.*?)(</nav>)', re.S)
 ANCHOR = re.compile(r'(<a href="([^"]+)">)([^<>]*)(</a>)')
 ARTICLE = re.compile(r'<div class="article">.*?(?=<div class="faq">)', re.S)
-SHARE_META = re.compile(r'^<meta (?:property="og:(?:url|image(?::(?:width|height|alt))?|description)"|name="(?:twitter:image(?::alt)?|description)") content="[^"<>]*">\n?', re.M)
+SHARE_META = re.compile(r'^<meta (?:property="og:(?:url|title|image(?::(?:width|height|alt))?|description)"|name="(?:twitter:title|twitter:description|twitter:image(?::alt)?|description)") content="[^"<>]*">\n?', re.M)
+TITLE = re.compile(r'<title>.*?</title>', re.S)
 
 
 def nodes(data):
@@ -79,7 +80,10 @@ def proof(old, new, slug=None, category=None):
                     add(('visible-category-label', pat.pattern, index), unescape(m[2]))
                     return m[1]+m[3]
                 page = pat.sub(category_field, page)
-        return LD.sub(ld, NAV.sub(nav, SHARE_META.sub(meta, page)))
+        def title(m):
+            add('page-title', m[0])
+            return ''
+        return LD.sub(ld, NAV.sub(nav, SHARE_META.sub(meta, TITLE.sub(title, page))))
 
     previous, current = {}, {}
     try:
