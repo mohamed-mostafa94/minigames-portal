@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Publish a game page as soon as it has earned it, and keep a thin one hidden.
+
+Thirty-eight game pages were live, listed, counted, and carrying noindex because nothing had
+been written on them: a visitor could play the game, a crawler was told to ignore the page. The
+rule is now the same for every page and nobody has to remember it:
+
+    three languages, each with at least MIN_WORDS words in the article and at least
+    MIN_FIGURES real play figures  ->  index,follow, and the sitemap lists it
+    anything less                  ->  noindex,follow, and the page stays out of the sitemap
+
+The numbers come from preflight.check_lang, which is the same measurement the push gate uses,
+so a page cannot pass this and fail there. Run it before make_sitemaps.py: the sitemap reads
+each page's own robots meta, so flipping the flag first is what puts the URL in.
+
+  python3 tools/gen/fix_noindex.py            # flip what has earned it
+  python3 tools/gen/fix_noindex.py --check    # exit 1 if a page has earned it and is still hidden
+"""
+import pathlib
+import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import preflight  # noqa: E402
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+LANGS = ("en", "ar", "fr")
+PAGE = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}
+ROBOTS = re.compile(r'<meta name="robots" content="([^"]*)"')
+INDEX = "index,follow,max-image-preview:large,max-snippet:-1"
+NOINDEX = "noindex,follow,max-image-preview:large,max-snippet:-1"
+
+
+def set_robots(path, value):
+    html = path.read_text(encoding="utf-8")
+    m = ROBOTS.search(html)
+    if not m:
+        return False
+    if m.group(1) == value:
+        return False
+    path.write_text(html[:m.start(1)] + value + html[m.end(1):], encoding="utf-8")
+    return True
+
+
+def earned(slug):
+    """True when the page passes the content gate in every language it is published in."""
+    for lang in LANGS:
+        ok, problems, facts = preflight.check_lang(lang, slug)
+        # the robots flag is what this script owns; every other problem is a content problem
+        others = [p for p in problems if "robots" not in p]
+        if others:
+            return False
+    return True
+
+
+def main():
+    check = "--check" in sys.argv
+    data = preflight.catalogue_slugs()
+    flips, stuck = [], []
+    for slug in sorted(data):
+        paths = [ROOT / (PAGE[l] % slug) for l in LANGS]
+        if not all(p.exists() for p in paths):
+            continue
+        hidden = []
+        for p in paths:
+            m = ROBOTS.search(p.read_text(encoding="utf-8"))
+            hidden.append(bool(m and "noindex" in m.group(1)))
+        if not any(hidden):
+            continue
+        if earned(slug):
+            if check:
+                flips.append(slug)
+            else:
+                for p in paths:
+                    set_robots(p, INDEX)
+                flips.append(slug)
+        else:
+            stuck.append(slug)
+    if check:
+        for s in flips:
+            print("EARNED BUT HIDDEN: %s" % s)
+        print("fix_noindex --check: %d page(s) earned indexing, %d still short" % (len(flips), len(stuck)))
+        return 1 if flips else 0
+    for s in flips:
+        print("indexed: %s (three languages, gate passed)" % s)
+    print("fix_noindex: %d page(s) now indexable, %d still noindex" % (len(flips), len(stuck)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
