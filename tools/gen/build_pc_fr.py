@@ -84,9 +84,10 @@ def main():
     body = ('<div class="b2-lead"><p><b>%d</b> jeux choisis, rien à installer</p>'
             '<a href="/fr/games/">Tous les jeux</a></div>'
             '<p class="b2-sub">%s</p>' % (len(games), SUB))
-    body += PROSE
     body += '<h2 class="sec">Jeux en ligne PC — commencez par un</h2>'
     body += '<div class="b2-g" id="b2g">%s</div>' % cards
+    # two lines above the grid, the reading copy under the games (owner's rule, 14 Dec)
+    body += '<section class="b2-art"><div class="article">%s</div></section>' % PROSE
 
     start = s.index('<div class="b2-lead">')
     end = s.index('<div class="homefoot">')

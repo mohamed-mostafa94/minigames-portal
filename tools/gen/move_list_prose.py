@@ -18,6 +18,9 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DIRS = ("category", "ar/category", "fr/category", "tag", "ar/tag", "fr/tag")
+# list pages that are not on the category/tag template but follow the same rule
+EXTRA = ("computer-games/index.html", "ar/computer-games/index.html", "fr/computer-games/index.html",
+         "from-box-games/index.html", "ar/from-box-games/index.html", "fr/from-box-games/index.html")
 PROSE = re.compile(r'<p class="b2-catprose">.*?</p>', re.S)
 GRID = re.compile(r'<div class="b2-g"[^>]*>')
 END = '<div class="homefoot">'
@@ -27,6 +30,7 @@ def pages():
     out = []
     for d in DIRS:
         out += sorted((ROOT / d).glob("*/index.html"))
+    out += [ROOT / x for x in EXTRA if (ROOT / x).exists()]
     return out
 
 
