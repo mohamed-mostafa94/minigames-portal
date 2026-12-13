@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Insert real play captures into a game page's article, after chosen sections.
+
+build_from_block.py emits text only, so a page built from a data block ships without
+screenshots. This reads tools/gen/games/<slug>.figures.json and inserts one <figure>
+per entry at the end of the section with that index (0 = first <h2> of the article).
+
+    {"ar": {"1": {"tag": "level1", "alt": "...", "cap": "..."}}, "en": {...}, "fr": {...}}
+
+Images are /assets/play/<slug>-<tag>-v1.webp, width 800 height 600. Idempotent: a figure
+whose src is already in the page is skipped, so a rerun never doubles a capture.
+"""
+import json, pathlib, re, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+OUT = {'en': 'game', 'ar': 'ar/game', 'fr': 'fr/game'}
+
+
+def figure(slug, tag, alt, cap, w=800, h=600):
+    return ('<figure style="max-width:%dpx"><img src="/assets/play/%s-%s-v1.webp" width="%d" height="%d" '
+            'style="max-width:100%%;height:auto" loading="lazy" alt="%s"><figcaption>%s</figcaption></figure>'
+            % (w, slug, tag, w, h, alt, cap))
+
+
+def main():
+    slug = sys.argv[1]
+    spec = json.loads((ROOT / 'tools' / 'gen' / 'games' / (slug + '.figures.json')).read_text(encoding='utf-8'))
+    for lang, entries in spec.items():
+        p = ROOT / OUT[lang] / slug / 'index.html'
+        s = p.read_text(encoding='utf-8')
+        m = re.search(r'(?s)<div class="article">(.*?)</div>\s*(?=<div class="faq")', s)
+        if not m:
+            sys.exit('%s/%s: no article block' % (slug, lang))
+        parts = re.split(r'(?=<h2>)', m.group(1))
+        out = parts[0]
+        added = 0
+        for i, chunk in enumerate(parts[1:]):
+            out += chunk.rstrip()
+            e = entries.get(str(i))
+            if e:
+                f = figure(slug, e['tag'], e['alt'], e['cap'])
+                src = '/assets/play/%s-%s-v1.webp' % (slug, e['tag'])
+                if src in s:
+                    pass
+                else:
+                    out += f
+                    added += 1
+            out += '\n'
+        p.write_text(s[:m.start(1)] + out + s[m.end(1):], encoding='utf-8')
+        print('%s/%s: +%d figures, %d now' % (slug, lang, added, p.read_text(encoding='utf-8').count('<figure')))
+
+
+if __name__ == '__main__':
+    main()

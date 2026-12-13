@@ -1,0 +1,20 @@
+{
+ "ar": {
+  "1": {"tag": "level1", "alt": "المرحلة الأولى في Arrow Jam 3D: لوحة اثنين في اثنين، سهم سماوي يشير يمينًا في الصف الأعلى وسهم أخضر يشير يسارًا في الصف الأسفل، وفي اليسار عدّاد 2/2 وزر Reset", "cap": "المرحلة الأولى: شبكة 2x2 وسهمان، والعدّاد 2/2."},
+  "2": {"tag": "one-left", "alt": "بعد الضغط على السهم الأخضر في Arrow Jam 3D: السهم خرج من الجهة اليسرى وبقي السهم السماوي وحده والعدّاد صار 1/2", "cap": "سهم واحد خرج، والعدّاد نزل إلى 1/2."},
+  "4": {"tag": "cleared", "alt": "شاشة إكمال المرحلة في Arrow Jam 3D: ثلاث نجوم ذهبية وعبارة LEVEL CLEARED ومكافأة 25 عملة وزرّا CLAIM X3 و NEXT LEVEL", "cap": "إكمال المرحلة: ثلاث نجوم و25 عملة."},
+  "5": {"tag": "level2", "alt": "المرحلة الثانية في Arrow Jam 3D: شبكة ثلاثة في أربعة، سهم أحمر منحنٍ يشغل الصف الأعلى والعمود الأيمن، وسهم سماوي وسهم برتقالي يشيران إلى الأعلى، والعدّاد 3/3", "cap": "المرحلة الثانية: شبكة 3x4 وسهم أحمر منحنٍ."}
+ },
+ "en": {
+  "1": {"tag": "level1", "alt": "Level 1 of Arrow Jam 3D: a two by two board with a cyan arrow pointing right on the top row and a green arrow pointing left on the bottom row, a 2/2 counter and a Reset button on the left", "cap": "Level 1: a 2x2 grid, two arrows and a 2/2 counter."},
+  "2": {"tag": "one-left", "alt": "After tapping the green arrow in Arrow Jam 3D: the arrow has left the board to the left, the cyan arrow is alone and the counter reads 1/2", "cap": "One arrow out, and the counter falls to 1/2."},
+  "4": {"tag": "cleared", "alt": "Level cleared panel in Arrow Jam 3D: three gold stars, LEVEL CLEARED, a 25 coin reward and the Claim X3 and Next Level buttons", "cap": "Level cleared: three stars and 25 coins."},
+  "5": {"tag": "level2", "alt": "Level 2 of Arrow Jam 3D: a three by four grid with a bent red arrow across the top row and down the right column, a cyan and an orange arrow pointing up, and a 3/3 counter", "cap": "Level 2: a 3x4 grid and a bent red arrow."}
+ },
+ "fr": {
+  "1": {"tag": "level1", "alt": "Niveau 1 d'Arrow Jam 3D : un plateau deux sur deux avec une flèche cyan vers la droite en haut et une flèche verte vers la gauche en bas, un compteur 2/2 et un bouton Reset à gauche", "cap": "Niveau 1 : grille 2x2, deux flèches, compteur 2/2."},
+  "2": {"tag": "one-left", "alt": "Après le toucher de la flèche verte dans Arrow Jam 3D : la flèche est sortie à gauche, la cyan reste seule et le compteur affiche 1/2", "cap": "Une flèche sortie, compteur à 1/2."},
+  "4": {"tag": "cleared", "alt": "Panneau de niveau réussi dans Arrow Jam 3D : trois étoiles dorées, LEVEL CLEARED, une récompense de 25 pièces et les boutons Claim X3 et Next Level", "cap": "Niveau réussi : trois étoiles et 25 pièces."},
+  "5": {"tag": "level2", "alt": "Niveau 2 d'Arrow Jam 3D : grille trois sur quatre avec une flèche rouge coudée sur la ligne du haut et la colonne de droite, une flèche cyan et une orange vers le haut, compteur 3/3", "cap": "Niveau 2 : grille 3x4 et flèche rouge coudée."}
+ }
+}

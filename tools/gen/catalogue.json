@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 188,
+  "puzzle": 189,
   "shooting": 20,
   "two-player": 11,
   "sports": 25,
@@ -9,7 +9,7 @@
   "action": 25,
   "racing": 16,
   "strategy": 11,
-  "all": 477
+  "all": 478
  },
  "games": [
   {
@@ -8828,6 +8828,24 @@
     "en": "Draw the Bridge",
     "ar": "Draw the Bridge",
     "fr": "Draw the Bridge"
+   }
+  },
+  {
+   "slug": "arrow-jam-3d",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Arrow Jam 3D",
+    "ar": "Arrow Jam 3D",
+    "fr": "Arrow Jam 3D"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Arrow Jam 3D",
+    "ar": "Arrow Jam 3D",
+    "fr": "Arrow Jam 3D"
    }
   }
  ]
