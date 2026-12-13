@@ -373,7 +373,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
     
     <p class="up-cue" role="note"><span aria-hidden="true">⇕</span> أدر هاتفك إلى الوضع الرأسي لتلعب هذه اللعبة</p>
     <div class="stage-frame">
-      <iframe id="gameFrame" data-src="../../../play-ext/?u=https%3A%2F%2Fplay.gamepix.com%2F10x10-block-puzzle-classic%2Fembed%3Fsid%3D99N79&t=10x10%21%20Block%20Puzzle%20Classic&w=320&h=480&l=ar&nr=1" title="10x10! Block Puzzle Classic" allowfullscreen></iframe>
+      <iframe id="gameFrame" data-src="../../../play-ext/?u=https%3A%2F%2Fplay.gamepix.com%2F10x10-block-puzzle-classic%2Fembed%3Fsid%3D99N79&t=10x10%21%20Block%20Puzzle%20Classic&w=320&h=480&l=ar&nr=1" title="10x10! Block Puzzle Classic" allowfullscreen data-gw="320" data-gh="480"></iframe>
       <button class="poster" id="poster" aria-label="10x10! Block Puzzle Classic">
         <img class="poster-bg poster-bg-blur" src="/assets/posters/10x10-block-puzzle-classic-l.webp" width="1200" height="1600" alt="" aria-hidden="true" decoding="async"><img class="poster-bg" src="/assets/posters/10x10-block-puzzle-classic-l.webp" width="1200" height="1600" alt="" fetchpriority="high" decoding="async">
         <span class="poster-veil" aria-hidden="true"></span><img loading="eager" fetchpriority="high" class="poster-logo" src="/assets/icons/v2/10x10-block-puzzle-classic-240.webp" alt="" width="240" height="240" decoding="async">
@@ -591,9 +591,15 @@ body.pf-up .stage .up-cue{display:flex!important}
 var stage=document.getElementById('stage'),frameEl=document.querySelector('.stage-frame'),ifr=document.getElementById('gameFrame');
 if(!stage||!frameEl||!ifr)return;
 var src=ifr.getAttribute('data-src')||ifr.getAttribute('src')||'';
+/* The ratio is written on the page at build time (data-gw/data-gh). It is never read back from
+   the DOM and never guessed: a page without a size gets no fit at all and keeps its old
+   behaviour, because a wrong ratio is worse than no ratio (a 16/9 guess turned a portrait game
+   landscape on phones). */
+var gw=parseFloat(ifr.getAttribute('data-gw')||stage.getAttribute('data-gw'))||0;
+var gh=parseFloat(ifr.getAttribute('data-gh')||stage.getAttribute('data-gh'))||0;
 var m=/[?&]w=(\d+)[^&"]*&h=(\d+)/.exec(src);
-var w=m?+m[1]:16,h=m?+m[2]:9;
-if(!w||!h){w=16;h=9}
+var w=gw||(m?+m[1]:0),h=gh||(m?+m[2]:0);
+if(!(w>0)||!(h>0)){return}
 var r=w/h;
 stage.style.setProperty('--gar',w+'/'+h);
 stage.style.setProperty('--garr',r.toFixed(5));

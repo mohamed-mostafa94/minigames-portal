@@ -44,9 +44,15 @@ body.pf-up .stage .up-cue{display:flex!important}
 var stage=document.getElementById('stage'),frameEl=document.querySelector('.stage-frame'),ifr=document.getElementById('gameFrame');
 if(!stage||!frameEl||!ifr)return;
 var src=ifr.getAttribute('data-src')||ifr.getAttribute('src')||'';
+/* The ratio is written on the page at build time (data-gw/data-gh). It is never read back from
+   the DOM and never guessed: a page without a size gets no fit at all and keeps its old
+   behaviour, because a wrong ratio is worse than no ratio (a 16/9 guess turned a portrait game
+   landscape on phones). */
+var gw=parseFloat(ifr.getAttribute('data-gw')||stage.getAttribute('data-gw'))||0;
+var gh=parseFloat(ifr.getAttribute('data-gh')||stage.getAttribute('data-gh'))||0;
 var m=/[?&]w=(\d+)[^&"]*&h=(\d+)/.exec(src);
-var w=m?+m[1]:16,h=m?+m[2]:9;
-if(!w||!h){w=16;h=9}
+var w=gw||(m?+m[1]:0),h=gh||(m?+m[2]:0);
+if(!(w>0)||!(h>0)){return}
 var r=w/h;
 stage.style.setProperty('--gar',w+'/'+h);
 stage.style.setProperty('--garr',r.toFixed(5));
@@ -122,7 +128,16 @@ def fitted(html):
         ratio = w / h
         geom = (f"--gar:{w}/{h};--garr:{ratio:.5f};--garp:{ratio:.5f}")
         out = re.sub(r"--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+", geom, out, count=1)
+        out = _stamp_size(out, w, h)
     return out
+
+
+def _stamp_size(html, w, h):
+    """Write the game's own size onto the player iframe, where the runtime script reads it."""
+    def one(m):
+        tag = re.sub(r'\s+data-g[wht]="[^"]*"', '', m.group(1))
+        return f'{tag} data-gw="{w}" data-gh="{h}">'
+    return re.sub(r'(<iframe id="gameFrame"[^>]*?)>', one, html, count=1)
 
 
 def apply(slugs, check=False):

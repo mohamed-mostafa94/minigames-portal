@@ -504,3 +504,24 @@ player-fit block and the frame geometry from both revisions and requires every o
 identical. A changed word, figure, link or title fails it and sends the game back to the full
 per-language checks, so the gate still guards content; it just no longer re-reads 700 words per
 language to approve a stylesheet change.
+
+## The game's size is stamped on the page, never guessed
+
+The player fit reads the game's own width and height from `data-gw`/`data-gh` on the player
+iframe, written at build time by `tools/gen/player_fit.py` from the embed URL's `w=`/`h=`.
+The runtime script never reads the ratio back out of the DOM and never falls back to a
+default: **no size means no fit**, and the page keeps its old behaviour. This is the rule that
+came out of the wave-2 rollback (`c7c6e75e1`): ten games have no size in their embed URL, and
+the old fallback of `16/9` turned `2048`, a portrait game, into a landscape frame on phones.
+
+Nineteen games stay out of the batches until they are checked one by one: the ten with no size
+(`2048`, `blocks`, `snake`, `snake-2026`, `curve-free-kick`, `nitrovenant-2`,
+`roll-rush-ice-cream-tycoon`, `neo-traffic-rider-championship`, `box-games-sudoku`,
+`box-games-jawahir`) and the nine whose recorded ratio is under 0.5 and looks like a phone
+screen rather than a game (`390/844`, `780/1664`, `390/820`).
+
+`tools/gen/preflight.py` gained two symmetric rules, both approved: the template-only fast path
+now accepts the player-fit block being **removed** as well as added (the rollback needed it),
+and `_strip_playerfit` also normalises the `data-gw`/`data-gh` stamps away. Both sides are
+stripped before the byte comparison, so any change to article text, figures, titles or links
+still fails the gate exactly as before.
