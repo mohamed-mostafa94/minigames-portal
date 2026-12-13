@@ -9,7 +9,9 @@ Slots are filled from the old page; everything else comes from the shell. After 
 result is asserted: no trace of the donor, and every referenced asset must exist on disk.
 """
 
-import json, re, sys, pathlib, glob
+import json, re, sys, pathlib, glob, html
+from category_display import category_label
+from og_cards import fix as share_tags
 from urllib.parse import quote, unquote
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -38,8 +40,10 @@ def build(slug, lang, dest_root, row=None, source=None):
     # ---------- from the old page ----------
     crumbs_old = grab(r'<nav class="crumbs".*?</nav>', old, 'crumbs').group(0)
     name = grab(r'<span>([^<]*)</span>', crumbs_old, 'name').group(1).strip()
-    cat = grab(r'/category/([a-z-]+)/', crumbs_old, 'cat').group(1)
-    catlab = grab(r'/category/[a-z-]+/">([^<]*)</a>', crumbs_old, 'cat label').group(1)
+    cat = (row or {}).get('cat') or grab(r'/category/([a-z-]+)/', crumbs_old, 'cat').group(1)
+    category_name = category_label(lang, cat)
+    catlab = html.escape(category_name)
+    brand = 'بوكس جيمز' if lang == 'ar' else 'Box Games'
     h1 = grab(r'<h1[^>]*>(.*?)</h1>', old, 'h1').group(1)
     lede = grab(r'<p class="(?:lede|b2-glede)">(.*?)</p>', old, 'lede').group(1)
     article = grab(r'<div class="article">(.*?)</div>\s*(?=<div class="faq")', old, 'article').group(1)
@@ -145,12 +149,12 @@ def build(slug, lang, dest_root, row=None, source=None):
     s = re.sub(r'<span class="chip">[^<]*</span>', lambda m: '<span class="chip">%s</span>' % catlab, s, count=1)
     s = re.sub(r'<div class="b2-gcard([^>]*?)data-name="[^"]*"',
                lambda m: '<div class="b2-gcard%sdata-name="%s"' % (m.group(1), name.replace('"', '&quot;')), s, count=1)
-    sep = grab(r'</a>\s*([‹›])\s*<a', s, 'crumb separator').group(1)
+    sep = '‹' if lang == 'ar' else '›'
     s = re.sub(r'<nav class="crumbs".*?</nav>',
                lambda m: '<nav class="crumbs" aria-label="breadcrumb"><a href="%s">%s</a> %s '
                          '<a href="%s">%s</a> %s <span>%s</span></nav>'
                          % (grab(r'<a href="([^"]*)">', m.group(0), 'crumb home').group(1),
-                            grab(r'<a href="[^"]*">([^<]*)</a>', m.group(0), 'crumb home label').group(1),
+                            brand,
                             sep,
                             'https://boxgames.online%s/category/%s/' % ('' if lang == 'en' else '/' + lang, cat),
                             catlab, sep, name),
@@ -191,6 +195,7 @@ def build(slug, lang, dest_root, row=None, source=None):
         for n in d.get('@graph', []):
             if n.get('@type') == 'VideoGame':
                 n['name'] = name
+                n['genre'] = category_name
                 n['url'] = can
                 n['image'] = [abs_poster]
                 n.pop('alternateName', None)
@@ -198,10 +203,16 @@ def build(slug, lang, dest_root, row=None, source=None):
                     n['applicationCategory'] = catlab
             if n.get('@type') == 'BreadcrumbList':
                 for it in n.get('itemListElement', []):
-                    if it.get('position') == 2 and isinstance(it.get('item'), dict):
-                        it['item']['name'] = catlab
-                        it['item']['@id'] = 'https://boxgames.online%s/category/%s/' % (
-                            '' if lang == 'en' else '/' + lang, cat)
+                    if it.get('position') in (1,2):
+                        prefix = '' if lang == 'en' else '/' + lang
+                        label = category_name if it['position'] == 2 else brand
+                        link = f'https://boxgames.online{prefix}' + (f'/category/{cat}/' if it['position'] == 2 else '/')
+                        it['name'] = label
+                        if isinstance(it.get('item'), dict):
+                            it['item']['name'] = label
+                            it['item']['@id'] = link
+                        else:
+                            it['item'] = link
                     if it.get('position') == 3:
                         it['name'] = name
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>'
@@ -210,6 +221,8 @@ def build(slug, lang, dest_root, row=None, source=None):
     # ---------- last: donor identity ----------
     s = s.replace('1941-frozen-front', slug).replace('1941 Frozen Front', name)
     s = s.replace('1941%20Frozen%20Front', quote(name, safe=''))
+
+    s = share_tags(s, f"{OUT[lang]}/{slug}/index.html")
 
     # ---------- assertions ----------
     if s.count('<main') != 1 or s.count('</main>') != 1:

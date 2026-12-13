@@ -12,6 +12,8 @@ Usage:
 import json, re, sys, pathlib
 from urllib.parse import quote
 
+from category_display import category_label
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SHELL = {"en": ROOT / "game" / "1941-frozen-front" / "index.html",
          "ar": ROOT / "ar" / "game" / "1941-frozen-front" / "index.html",
@@ -174,7 +176,7 @@ def build(row, lang):
     s = s.replace("1941-frozen-front", slug)
     # The donor's category is its own. The breadcrumb and the facts row must name this
     # row's category instead, in this page's language, or the crumb contradicts the chip.
-    lab = {"en": CAT_LABEL, "ar": CAT_LABEL_AR, "fr": CAT_LABEL_FR}[lang][row["cat"]]
+    lab = category_label(lang, row["cat"])
     s = re.sub(r'<div><b>([^<]*)</b><span>Shooting</span></div>',
                lambda m: '<div><b>%s</b><span>%s</span></div>' % (m.group(1), lab), s)
 
@@ -201,7 +203,7 @@ def build(row, lang):
                 n["name"] = title
                 # the graph still described the donor: its war, its genre, its pitch
                 n["description"] = DESC[lang] % title
-                n["genre"] = label
+                n["genre"] = lab
                 n["url"] = "https://boxgames.online" + ("/" if lang == "en" else "/" + lang) + "/game/" + slug + "/"
         d["@graph"] = g
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"

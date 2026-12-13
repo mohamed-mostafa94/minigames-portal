@@ -10,6 +10,10 @@ refuses to write a page that fails the publish checks.
 """
 import json, re, sys, pathlib, html
 from urllib.parse import quote, urlencode, urlsplit, parse_qs, urljoin
+from category_display import category_label
+from og_cards import fix as share_tags, card_for
+from make_cards import build as build_card
+from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DONOR = {'en': ROOT / 'game' / '1941-frozen-front' / 'index.html',
@@ -36,16 +40,6 @@ def _display_name(slug, lang):
         if g['slug'] == slug:
             return g['name'][lang]
     return slug.replace('-', ' ').title()
-
-
-def category_label(lang, cat_slug):
-    """Read the site's own label for this category in this language, from a page that links to it."""
-    pat = re.compile(r'/category/%s/">([^<]*)</a>' % re.escape(cat_slug))
-    for p in sorted((ROOT / OUT[lang]).glob('*/index.html')):
-        m = pat.search(p.read_text(encoding='utf-8'))
-        if m:
-            return m.group(1)
-    return cat_slug.replace('-', ' ').title()
 
 
 def racing_label(lang):
@@ -181,6 +175,9 @@ def build(slug, lang, dest_root):
     controls = tuple(html.escape(x) for x in b['controls'][lang])
     cat_slug = (b.get('category') or 'Racing').strip().lower()
     cat = category_label(lang, cat_slug)
+    cat_html = html.escape(cat)
+    brand = 'بوكس جيمز' if lang == 'ar' else 'Box Games'
+    sep = ' ‹ ' if lang == 'ar' else ' › '
     prefix = '' if lang == 'en' else lang + '/'
     canon = '%s%sgame/%s/' % (BASE, prefix, slug)
     cat_url = '%s%scategory/%s/' % (BASE, prefix, cat_slug)
@@ -198,18 +195,15 @@ def build(slug, lang, dest_root):
     for prop in ('og:description', 'twitter:description'):
         s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % prop,
                    lambda m: m.group(1) + html.escape(meta['description']) + m.group(2), s, count=1)
-    for prop in ('og:image', 'twitter:image'):
-        s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % prop,
-                   lambda m: m.group(1) + b['og_image'] + m.group(2), s, count=1)
     s = re.sub(r'<meta name="robots"[^>]*>',
                '<meta name="robots" content="%s,follow,max-image-preview:large,max-snippet:-1">'
                % ('index' if b.get('indexable', True) else 'noindex'), s, count=1)
 
-    # ---- breadcrumb: one category, the same one as everywhere else
+    # ---- breadcrumb: shared name, direction and category with JSON-LD
+    trail = sep.join((f'<a href="{BASE}{prefix}">{brand}</a>',
+                      f'<a href="{cat_url}">{cat_html}</a>', f'<span>{html.escape(name)}</span>'))
     s = re.sub(r'(?s)<nav class="crumbs".*?</nav>',
-               '<nav class="crumbs" aria-label="breadcrumb"><a href="%s">Box Games</a> › '
-               '<a href="%s">%s</a> › <span>%s</span></nav>'
-               % (BASE + prefix, cat_url, cat, html.escape(name)), s, count=1)
+               lambda _: f'<nav class="crumbs" aria-label="breadcrumb">{trail}</nav>', s, count=1)
 
     # ---- stage: h1, lede, embed, poster, logo
     s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % html.escape(name), s, count=1, flags=re.S)
@@ -295,6 +289,9 @@ def build(slug, lang, dest_root):
             it['genre'] = cat
         if it.get('@type') == 'BreadcrumbList':
             for el in it.get('itemListElement', []):
+                if el.get('position') == 1:
+                    el['name'] = brand
+                    el['item'] = BASE + prefix
                 if el.get('position') == 2:
                     el['name'] = cat
                     el['item'] = cat_url
@@ -362,6 +359,17 @@ def build(slug, lang, dest_root):
             i = scan.find(bad)
             raise SystemExit('%s/%s: donor string survived: %r at ...%s...'
                              % (slug, lang, bad, scan[max(0, i - 70):i + 50].replace('\n', ' ')))
+
+    # Share art is a 1200x630 card, separate from the gameplay poster.
+    rel_page = f'{OUT[lang]}/{slug}/index.html'
+    card_path = ROOT / card_for(rel_page)
+    if card_path.name == 'default.jpg' or not card_path.is_file():
+        build_card(slug, ROOT / 'assets/og')
+        card_path = ROOT / card_for(rel_page)
+    with Image.open(card_path) as card:
+        if card.size != (1200, 630):
+            raise SystemExit(f'REFUSED {slug}/{lang}: share card dimensions {card.size}')
+    s = share_tags(s, rel_page)
 
     # ---- publish checks: refuse rather than emit a bad page
     errs = identity_errors(s, b, lang) + category_errors(s, b, lang)

@@ -24,6 +24,7 @@ import pathlib
 import re
 import subprocess
 import sys
+from metadata_only import proof as metadata_proof
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("ar", "en", "fr")
@@ -150,6 +151,29 @@ def changed_slugs(base="origin/main", head="HEAD"):
         if m:
             slugs.add(m.group(1))
     return sorted(slugs)
+
+
+def metadata_change(slug, base, head):
+    total = 0
+    hashes = []
+    for lang in LANGS:
+        rel = page_path(lang, slug).relative_to(ROOT).as_posix()
+        sides = []
+        for revision in (base, head):
+            result = subprocess.run(["git", "-C", str(ROOT), "show", f"{revision}:{rel}"],
+                                    capture_output=True, text=True)
+            if result.returncode:
+                return None
+            sides.append(result.stdout)
+        if sides[0] == sides[1]:
+            continue
+        outcome = metadata_proof(*sides, slug=slug)
+        if not outcome:
+            return None
+        n, digest = outcome
+        total += n
+        hashes.append(f"{lang}:{digest[:12]}")
+    return (total, hashes) if total else None
 
 
 def catalogue_slugs():
@@ -282,7 +306,7 @@ def main():
         return 0
 
     # step 1: is this game already on the site?
-    base_rev = "origin/main" if (args.changed or args.range or args.new) else None
+    base_rev = args.range[0] if args.range else ("origin/main" if args.changed or args.new else None)
     dup_fail = []
     published = {r.get("slug") for r in catalogue_at(base_rev)} if base_rev else set()
     dup_warn = []
@@ -321,7 +345,14 @@ def main():
     failures = list(dict.fromkeys(dup_fail))
     if stale:
         failures.append("counts")
+    metadata_passes = 0
     for slug in slugs:
+        meta = metadata_change(slug, base_rev, args.range[1] if args.range else "HEAD") if (args.changed or args.range) and slug in published else None
+        if meta:
+            n, hashes = meta
+            print(f"META-ONLY PASS: content hash unchanged, {n} metadata fields updated ({slug}, {' '.join(hashes)})")
+            metadata_passes += 1
+            continue
         rows = []
         ok_all = True
         for lang in LANGS:
@@ -343,7 +374,7 @@ def main():
         return 1
     if dup_warn:
         print("preflight: similar names to review (not blocking): %s" % ", ".join(dup_warn))
-    print(f"\npreflight: {len(slugs)} game(s) complete in ar/en/fr")
+    print(f"\npreflight: {len(slugs) - metadata_passes} game(s) complete in ar/en/fr; {metadata_passes} existing metadata-only updates verified")
     return 0
 
 

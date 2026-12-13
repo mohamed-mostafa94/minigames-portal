@@ -18,6 +18,8 @@ import argparse
 import pathlib
 import re
 import subprocess
+from functools import lru_cache
+from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 BASE = "https://boxgames.online"
@@ -90,6 +92,15 @@ REQ = [
 ]
 
 
+@lru_cache(maxsize=None)
+def image_size(path):
+    try:
+        with Image.open(path) as img:
+            return img.size
+    except OSError:
+        return None
+
+
 def audit(files):
     bad = []
     for f in files:
@@ -111,6 +122,8 @@ def audit(files):
                 rel = got.split("boxgames.online/", 1)[-1]
                 if not (ROOT / rel).exists():
                     bad.append((f, "card exists on disk", rel))
+                elif image_size(ROOT / rel) != (W,H):
+                    bad.append((f, "card pixel dimensions", image_size(ROOT / rel)))
     return bad
 
 
