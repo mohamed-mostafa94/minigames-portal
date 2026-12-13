@@ -1,0 +1,259 @@
+{
+ "slug": "corsa-park",
+ "name": "Corsa Park",
+ "publisher": "GameMonetize",
+ "category": "Racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "embed": "https://html5.gamemonetize.co/zxteb5d9718u1lb0v4tdql4y63no83ze/",
+ "og_image": "https://boxgames.online/assets/shots/corsa-park-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/corsa-park-240.webp",
+  "120": "/assets/icons/v2/corsa-park-120.webp"
+ },
+ "lede": {
+  "en": "Corsa Park is a 3D parking game in a dockyard: drive to the green bay, stop inside it and shift into P before the timer runs out. Free in the browser.",
+  "ar": "Corsa Park لعبة ركن سيارات ثلاثية الأبعاد في ميناء: صل إلى المربع الأخضر، توقّف داخله، وانقل إلى P قبل انتهاء الوقت. مجانًا في المتصفح.",
+  "fr": "Corsa Park est un jeu de stationnement 3D dans un port : rejoignez la place verte, arrêtez-vous dedans et passez en P avant la fin du chrono. Gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Mouse or touch",
+   "Hold DRIVE to move, release to brake, REVERSE to back out, PARK to settle inside the bay"
+  ],
+  "ar": [
+   "الماوس أو اللمس",
+   "اضغط باستمرار على DRIVE للحركة، واتركه للكبح، وREVERSE للرجوع، وPARK لتثبيت السيارة داخل المربع"
+  ],
+  "fr": [
+   "Souris ou tactile",
+   "Maintenez DRIVE pour avancer, relâchez pour freiner, REVERSE pour reculer, PARK pour valider la place"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Corsa Park: a 3D parking game in a dockyard | Box Games",
+   "description": "Drive to the green bay, stop inside it and shift into P before the timer runs out. Fifty levels, fifteen cars and a bonus challenge. Free in the browser."
+  },
+  "ar": {
+   "title": "Corsa Park: لعبة ركن سيارات ثلاثية الأبعاد في ميناء | Box Games",
+   "description": "صل إلى المربع الأخضر، توقّف داخله، وانقل إلى P قبل انتهاء الوقت. خمسون مستوى وخمس عشرة سيارة وتحدٍّ إضافي. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Corsa Park : un jeu de stationnement 3D dans un port | Box Games",
+   "description": "Rejoignez la place verte, arrêtez-vous dedans et passez en P avant la fin du chrono. Cinquante niveaux, quinze voitures et un défi bonus."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Corsa Park",
+    "p": [
+     "لعبة ركن سيارات ثلاثية الأبعاد. تبدأ خلف مقود سيارة صغيرة في ميناء، والمطلوب أن تصل إلى مربع أخضر مرسوم على الأرض، تتوقف داخله، ثم تنقل ناقل الحركة إلى وضع P. اللعبة من GameMonetize وتعمل في المتصفح مجانًا بلا تحميل، وواجهتها كلها بالإنجليزية البسيطة: أربع كلمات على الشاشة وعدد قليل من الأزرار.",
+     "الوصف داخل القائمة يلخّص المهمة في سطر واحد: أوقف السيارة داخل مربع الركن الأخضر ثم انتقل إلى P. وبجانبه ثلاثة أرقام صغيرة: خمسون مستوى، وخمس عشرة سيارة، والمستوى الأول. الشاشة نفسها ليست رسومًا مسطّحة بل مشهد ثلاثي الأبعاد حقيقي لميناء فيه حاويات ومرسى وقارب ورافعة."
+    ]
+   },
+   {
+    "h2": "شاشة البداية",
+    "p": [
+     "أول ما يظهر: عنوان Corsa Park في أعلى اليسار بخط أبيض كبير، وتحته سطر 3D PARKING GAME. في وسط الشاشة مشهد الرصيف نفسه، وسيارة خضراء واقفة، ومربع أخضر مضيء هو موضع الركن، ولافتة P خضراء على عمود. وفي أسفل اليسار بطاقة سوداء فيها العنوان مرة أخرى، وسطر الشرح، ثم الأزرار: Start driving وLevels وGarage وBonus challenge، وفي أسفلها الرصيد 0 دولار.",
+     "في أعلى اليمين زرّان صغيران: Menu وStart. لا شرح طويل ولا تعليمات منفصلة؛ من يريد أن يبدأ يضغط Start driving ويدخل المستوى في الحال."
+    ]
+   },
+   {
+    "h2": "داخل المستوى الأول",
+    "p": [
+     "بعد الضغط على Start driving تغيّرت الشاشة إلى المستوى الأول: رصيف ميناء فيه صفوف من الحاويات البنية والخضراء، ورافعة صفراء، وبحر على اليمين فيه قارب، ولافتة P خضراء على عمود، ومربع ركن أخضر مرسوم على الأرض، وأسهم خضراء صغيرة على الأرض ترشدك إلى الطريق.",
+     "في أعلى الشاشة شريط معلومات: 1/50 أي المستوى الأول من خمسين، ثم Port · Dock Entrance أي الميناء ومدخل الرصيف، ثم عدّاد زمني بدأ من 139 ثانية، ثم 0 contacts أي صفر اصطدام. وتحته سطر إرشاد: اتبع الأسهم المضيئة، و42 مترًا هي المسافة إلى موضع الركن، ثم كلمة PARK."
+    ]
+   },
+   {
+    "h2": "الواجهة والأرقام",
+    "p": [
+     "أسفل اليمين عدّاد سرعة صغير يعرض 0 km/h، وبجانبه ثلاثة أزرار كبيرة: D مكتوب تحتها DRIVE، وR مكتوب تحتها REVERSE، وP مكتوب تحتها PARK. فوقها شريط أفقي يبدو أنه مؤشر ضغط الدواسة أو قوة الدفع، وعلى يمينه زر Sound on للصوت.",
+     "أسفل اليسار سطر التحكم كاملًا: اضغط باستمرار لتسير، واترك لتكبح، وانقل إلى P داخل المربع. وفي أعلى اليمين Menu وPause. كل شيء واضح من الشاشة نفسها، ولا يحتاج اللاعب إلى تخمين."
+    ]
+   },
+   {
+    "h2": "كيف تُلعب فعلًا",
+    "p": [
+     "الطريقة المعتادة في هذا النوع من الألعاب: تمسك زر التسارع فتتحرك السيارة، وتتركه فتكبح تدريجيًا، وتستخدم R للرجوع إلى الخلف عند الحاجة، ثم P لتثبيت السيارة داخل المربع. اللعبة تعرض مسافة الرحلة إلى المربع في أعلى الشاشة، فتعرف كم بقي قبل أن تصل.",
+     "المستوى الأول مصمّم ليكون تعليميًا: مساحة واسعة، وحاويات على الجانبين، ومربع ركن كبير واضح، وعدّاد زمني سخيّ نسبيًا. العدّاد ينقص مع الوقت، وعدّاد الاصطدامات يحصي أي لمسة للحواجز، فالتقييم في النهاية يقوم على الوقت وعلى نظافة القيادة. ولاحظ أن السيارة تبقى واقفة عند الصفر كيلومترًا في الساعة حتى تمسك زر التسارع، فالشاشة لا تتحرك من نفسها. أرقام الشاشة كلها حقيقية ومتصلة باللعب: الوقت ينقص، والمسافة تنقص كلما اقتربت، والاصطدام يزيد العداد."
+    ]
+   },
+   {
+    "h2": "ما الذي يميّزها",
+    "p": [
+     "ألعاب ركن السيارات في المتصفح كثيرة، وأكثرها يعرض سيارة من الأعلى أو زاوية ثابتة بعيدة. هنا الكاميرا قريبة من السيارة ومائلة قليلًا، والمشهد ثلاثي الأبعاد بتفاصيل حقيقية: انعكاس الضوء على الأرضية، وظلال الحاويات، ومياه الميناء. هذا يجعل تقدير المسافة أصعب قليلًا وأمتع.",
+     "كذلك اللعبة تجمع مستويات متعددة في مسار واحد: خمسون مستوى، وخمس عشرة سيارة تُفتح تدريجيًا، ومعها تحدّي إضافي منفصل. الرصيد المالي يظهر في القائمة، وهو ما يوحي بأن السيارات تُشترى أو تُطوّر من أرباح المراحل."
+    ]
+   },
+   {
+    "h2": "نصائح من أول مستوى",
+    "p": [
+     "أول نصيحة: لا تسرع. المستوى الأول يعطي وقتًا كافيًا، والخطأ الوحيد الذي يكلّفك هو الاصطدام بحاوية أو عمود.",
+     "ثانيًا: راقب سطر الإرشاد أعلى الشاشة؛ رقم الأمتار ينقص كلما اقتربت، وهو أدق من تقدير المسافة بالنظر.",
+     "ثالثًا: عند الوصول، أوقف السيارة تمامًا قبل الضغط على P. الانتقال إلى P والسيارة تتحرك لا يُحسب ركنًا صحيحًا.",
+     "رابعًا: إن دخلت المربع بزاوية خاطئة، استخدم R للخروج ببطء ثم أعد المحاولة بدلًا من الالتفاف داخل المربع نفسه. وهناك تفصيل صغير يفرق: الأسهم المضيئة على الأرض ترسم المسار الآمن بين الحاويات، وليس هناك خريطة مصغّرة. من يتبع الأسهم يصل إلى المربع دون أن يلمس حاوية، ومن يختصر الطريق بنفسه يكتشف أن المساحة أضيق مما تبدو في الصورة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب، وتفاصيل قبل أن تبدأ",
+    "p": [
+     "تناسب من يحب ألعاب القيادة الهادئة التي تعتمد على الدقة لا على السرعة، ومن يريد جلسة قصيرة بلا قصة ولا حساب. التحكم بسيط بثلاثة أزرار، والهدف في كل مستوى واحد وواضح.",
+     "مجانية بالكامل في المتصفح، تعمل على الحاسوب والهاتف، ومقاسها 1280×720. الواجهة إنجليزية بسيطة، ولا تحتاج قراءة طويلة. القائمة فيها Levels لاختيار المستويات المفتوحة، وGarage للسيارات، وBonus challenge للتحدي الإضافي. خامسًا: انظر إلى مؤشر الشريط فوق أزرار التحكم؛ هو يبين مقدار الضغط، فتتعلم أن الضغط الخفيف يعطي تحكمًا أدق داخل المربع الضيق من الضغط الكامل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Corsa Park is",
+    "p": [
+     "A 3D parking game. You start behind the wheel of a small car in a dockyard, and the job is to reach a green rectangle painted on the ground, stop inside it, and shift into P. It runs free in the browser on GameMonetize, and the interface is a handful of English words and a few buttons.",
+     "The menu card says it in one line: pull into the green parking bay, stop, and shift to P. Next to it three small chips: 50 levels, 15 cars, Level 1. The screen itself is a real 3D scene of a port with shipping containers, a quay, a boat and a crane."
+    ]
+   },
+   {
+    "h2": "The title screen",
+    "p": [
+     "Corsa Park in large white letters top left, 3D PARKING GAME underneath. In the middle the dockyard itself, a green car parked, a glowing green bay and a green P sign on a post. A dark card bottom left repeats the title, the instruction line, and the buttons: Start driving, Levels, Garage, Bonus challenge, with a $0 balance below. Menu and Start sit top right."
+    ]
+   },
+   {
+    "h2": "Inside level 1",
+    "p": [
+     "Start driving switches to level 1: rows of brown and green containers, a yellow crane, the sea on the right with a boat, a green P sign, a green bay on the ground and small green arrows leading the way. The top bar reads 1/50, Port - Dock Entrance, a timer starting at 139 sec, and 0 contacts. Below it a guidance line: follow the neon arrows, 42 m, PARK."
+    ]
+   },
+   {
+    "h2": "The HUD and the numbers",
+    "p": [
+     "Bottom right holds a small speed readout at 0 km/h and three big buttons: D for DRIVE, R for REVERSE, P for PARK, with a horizontal bar above them and a Sound on toggle. Bottom left carries the full control line: hold to drive, release to brake, shift to P in the bay. Menu and Pause sit top right, so nothing has to be guessed."
+    ]
+   },
+   {
+    "h2": "How it plays",
+    "p": [
+     "Hold the drive button to move, release it to brake, use R to back out, and press P to settle inside the bay. The distance to the bay is shown in the top bar, so you know how much is left. Level 1 is generous: open tarmac, wide bay, and a timer that starts near 139 seconds. The contact counter tracks every touch on a container or a post, so a level is scored on time and on clean driving."
+    ]
+   },
+   {
+    "h2": "What sets it apart, and who it suits",
+    "p": [
+     "Most browser parking games use a fixed overhead view. Here the camera sits close and slightly tilted in a detailed 3D dockyard with light on the tarmac and shadows under the containers, which makes judging distance harder and more interesting. Fifty levels, fifteen cars and a separate bonus challenge sit behind the first bay. It suits players who like careful driving rather than speed, in short sessions, on a phone or a computer."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Corsa Park",
+    "p": [
+     "Un jeu de stationnement en 3D. On démarre au volant d'une petite voiture dans un port, et il faut rejoindre un rectangle vert tracé au sol, s'y arrêter et passer en P. Gratuit dans le navigateur sur GameMonetize, avec une interface en anglais tres simple.",
+     "La carte du menu le résume : entrer dans la place verte, s'arrêter, passer en P. À côté, trois pastilles : 50 niveaux, 15 voitures, niveau 1. L'écran est une vraie scène 3D de port avec conteneurs, quai, bateau et grue."
+    ]
+   },
+   {
+    "h2": "L'écran titre",
+    "p": [
+     "Corsa Park en grandes lettres blanches en haut à gauche, 3D PARKING GAME en dessous. Au centre le port, une voiture verte, une place verte lumineuse et un panneau P vert. Une carte sombre en bas à gauche reprend le titre, la consigne et les boutons : Start driving, Levels, Garage, Bonus challenge, avec un solde de 0 $."
+    ]
+   },
+   {
+    "h2": "Dans le niveau 1",
+    "p": [
+     "Start driving lance le niveau 1 : des rangées de conteneurs bruns et verts, une grue jaune, la mer à droite avec un bateau, un panneau P, une place verte et de petites flèches vertes au sol. La barre du haut affiche 1/50, Port - Dock Entrance, un chrono qui part à 139 s et 0 contacts, puis une ligne d'aide : suivre les flèches, 42 m, PARK."
+    ]
+   },
+   {
+    "h2": "L'interface et les chiffres",
+    "p": [
+     "En bas à droite, un compteur à 0 km/h et trois grands boutons : D pour DRIVE, R pour REVERSE, P pour PARK, avec une barre au-dessus et un bouton Sound on. En bas à gauche, la ligne de commandes complète : maintenir pour avancer, relâcher pour freiner, passer en P dans la place. Menu et Pause en haut à droite."
+    ]
+   },
+   {
+    "h2": "Comment cela se joue",
+    "p": [
+     "On maintient l'accélérateur pour avancer, on relâche pour freiner, on recule avec R et on appuie sur P pour valider la place. La distance restante s'affiche en haut. Le niveau 1 est généreux : espace large, place nette, chrono à 139 secondes. Le compteur de contacts suit chaque touche de conteneur, donc le score tient au temps et à la propreté de la conduite."
+    ]
+   },
+   {
+    "h2": "Ce qui le distingue",
+    "p": [
+     "La plupart des jeux de stationnement en navigateur utilisent une vue fixe du dessus. Ici la caméra est proche et légèrement inclinée dans un port 3D détaillé, ce qui rend l'appréciation des distances plus difficile et plus intéressante. Cinquante niveaux, quinze voitures et un défi bonus attendent derrière la première place. Pour les joueurs patients, en sessions courtes."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Corsa Park مجانية؟",
+    "نعم، تُلاعب مجانًا في المتصفح على Box Games بلا تحميل ولا حساب."
+   ],
+   [
+    "ما التحكم؟",
+    "اضغط باستمرار على DRIVE للحركة، واتركه للكبح، وREVERSE للرجوع، وPARK لتثبيت السيارة داخل المربع."
+   ],
+   [
+    "ما المطلوب في كل مستوى؟",
+    "الوصول إلى مربع الركن الأخضر والتوقف داخله ثم الانتقال إلى وضع P قبل انتهاء الوقت."
+   ],
+   [
+    "كم مستوى في اللعبة؟",
+    "خمسون مستوى وخمس عشرة سيارة، والمستوى الأول مفتوح من البداية."
+   ],
+   [
+    "هل فيها اصطدامات؟",
+    "نعم، عدّاد contacts في أعلى الشاشة يحصي كل لمسة للحواجز أو الحاويات."
+   ]
+  ],
+  "en": [
+   [
+    "Is Corsa Park free?",
+    "Yes, it plays free in the browser on Box Games with no download and no account."
+   ],
+   [
+    "What are the controls?",
+    "Hold DRIVE to move, release to brake, REVERSE to back out and PARK to settle inside the bay."
+   ],
+   [
+    "What is the goal of a level?",
+    "Reach the green parking bay, stop inside it and shift into P before the timer runs out."
+   ],
+   [
+    "How many levels are there?",
+    "Fifty levels and fifteen cars, with level 1 open from the start."
+   ],
+   [
+    "Do crashes count?",
+    "Yes, the contacts counter at the top tracks every touch on a container or a post."
+   ]
+  ],
+  "fr": [
+   [
+    "Corsa Park est-il gratuit ?",
+    "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "Maintenez DRIVE pour avancer, relâchez pour freiner, REVERSE pour reculer et PARK pour valider la place."
+   ],
+   [
+    "Quel est le but d'un niveau ?",
+    "Rejoindre la place verte, s'y arrêter et passer en P avant la fin du chrono."
+   ],
+   [
+    "Combien de niveaux ?",
+    "Cinquante niveaux et quinze voitures, le niveau 1 étant ouvert dès le départ."
+   ],
+   [
+    "Les chocs comptent-ils ?",
+    "Oui, le compteur contacts en haut suit chaque contact avec un conteneur ou un poteau."
+   ]
+  ]
+ },
+ "notes": "Verified live 13 Dec 2026: title/menu (3D PARKING GAME, Start driving/Levels/Garage/Bonus challenge, 50 levels/15 cars/Level 1, $0) then level 1 running (1/50 Port Dock Entrance, 139 sec counting down, 0 contacts, 0 km/h, D DRIVE / R REVERSE / P PARK). Live title 'Corsa Park | 458 Italia'."
+}

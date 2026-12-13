@@ -7,9 +7,9 @@
   "sports": 26,
   "arcade": 183,
   "action": 25,
-  "racing": 16,
+  "racing": 17,
   "strategy": 12,
-  "all": 486
+  "all": 487
  },
  "games": [
   {
@@ -8991,6 +8991,14 @@
     "ar": "Sweet Match",
     "fr": "Sweet Match"
    }
+  },
+  {
+   "slug": "corsa-park",
+   "name": "Corsa Park",
+   "cat": "racing",
+   "category": "racing",
+   "publisher": "GameMonetize",
+   "platform": "Phone and computer"
   }
  ]
 }

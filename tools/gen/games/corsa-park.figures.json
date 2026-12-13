@@ -1,0 +1,53 @@
+{
+ "ar": {
+  "1": {
+   "tag": "menu",
+   "alt": "شاشة بداية Corsa Park: عنوان Corsa Park أعلى اليسار وسطر 3D PARKING GAME، وفي الوسط رصيف ميناء وسيارة خضراء ومربع ركن أخضر ولافتة P، وأسفل اليسار بطاقة فيها سطر الشرح وأزرار Start driving وLevels وGarage وBonus challenge والرصيد 0 دولار",
+   "cap": "شاشة البداية: بطاقة الشرح وأزرار البدء والمستويات والجراج"
+  },
+  "2": {
+   "tag": "level",
+   "alt": "المستوى الأول في Corsa Park: رصيف ميناء فيه حاويات بنية وخضراء ورافعة صفراء والبحر على اليمين بقارب، والسيارة الخضراء في المنتصف، وأعلى الشاشة 1/50 وPort Dock Entrance وعدّاد 139 ثانية و0 contacts وسطر إرشاد 42 مترًا، وأسفل اليمين عدّاد 0 km/h وأزرار D DRIVE وR REVERSE وP PARK",
+   "cap": "المستوى الأول: 1/50 في ميناء، 139 ثانية، و42 مترًا حتى موضع الركن"
+  },
+  "3": {
+   "tag": "hud",
+   "alt": "لقطة أخرى من المستوى الأول في Corsa Park بعد ثوان: العدّاد الزمني ينقص، والسيارة واقفة وعدّاد السرعة 0 km/h، والأسهم الخضراء على الأرض ترشد إلى مربع الركن الأخضر",
+   "cap": "العدّاد الزمني ينقص والسيارة عند 0 كم/س والأسهم ترشد إلى المربع"
+  }
+ },
+ "en": {
+  "1": {
+   "tag": "menu",
+   "alt": "The Corsa Park title screen: the title top left with 3D PARKING GAME, a dockyard with a green car, a green bay and a P sign, and a card bottom left with the instruction line and the Start driving, Levels, Garage and Bonus challenge buttons",
+   "cap": "The title screen: instruction card and the start buttons"
+  },
+  "2": {
+   "tag": "level",
+   "alt": "Level 1 in Corsa Park: a dockyard of brown and green containers with a yellow crane and the sea on the right, the green car in the middle, the top bar reading 1/50, Port Dock Entrance, 139 sec and 0 contacts, a 42 m guidance line, and the 0 km/h readout with D DRIVE, R REVERSE and P PARK buttons",
+   "cap": "Level 1: 1/50 at the port, 139 seconds, 42 m to the bay"
+  },
+  "3": {
+   "tag": "hud",
+   "alt": "Another frame from Corsa Park level 1 a few seconds later: the timer counting down, the car still at 0 km/h and the green arrows on the ground pointing to the bay",
+   "cap": "The timer counting down, the car at 0 km/h, arrows to the bay"
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "menu",
+   "alt": "L'écran titre de Corsa Park : le titre en haut à gauche avec 3D PARKING GAME, un port avec une voiture verte, une place verte et un panneau P, et une carte en bas à gauche avec la consigne et les boutons Start driving, Levels, Garage et Bonus challenge",
+   "cap": "L'écran titre : la consigne et les boutons de départ"
+  },
+  "2": {
+   "tag": "level",
+   "alt": "Le niveau 1 de Corsa Park : un port de conteneurs bruns et verts avec une grue jaune et la mer à droite, la voiture verte au centre, la barre du haut 1/50, Port Dock Entrance, 139 s et 0 contacts, une ligne à 42 m, et le compteur 0 km/h avec les boutons D DRIVE, R REVERSE et P PARK",
+   "cap": "Le niveau 1 : 1/50 au port, 139 secondes, 42 m de la place"
+  },
+  "3": {
+   "tag": "hud",
+   "alt": "Une autre image du niveau 1 de Corsa Park quelques secondes plus tard : le chrono qui descend, la voiture toujours à 0 km/h et les flèches vertes au sol vers la place",
+   "cap": "Le chrono descend, la voiture à 0 km/h, les flèches vers la place"
+  }
+ }
+}
