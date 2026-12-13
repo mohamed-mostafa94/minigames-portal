@@ -14,9 +14,11 @@ cd "$(dirname "$0")/../.."
 python3 tools/gen/build_subtags.py
 python3 tools/gen/build_computer.py
 python3 tools/gen/fix_playmode.py
+python3 tools/gen/add_play_hint.py
 python3 tools/gen/fix_home_grid.py
 python3 tools/gen/fix_noindex.py
 python3 tools/gen/make_sitemaps.py
 python3 tools/gen/sync_counts.py
+python3 tools/gen/sync_home_meta.py
 python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py
