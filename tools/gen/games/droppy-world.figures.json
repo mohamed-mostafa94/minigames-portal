@@ -1,0 +1,17 @@
+{
+ "ar": {
+  "1": {"tag": "title", "alt": "شاشة بداية Droppy World: بطاقة بيضاء على خلفية فضاء فيها الشعار وسطر Run, jump, dodge, survive! وشريحتا Best وBank والزر الأصفر Play وصف صعوبة Easy وMedium وHard وLegend المقفل وأزرار Worlds وShop وSettings", "cap": "شاشة البداية: Play وصف الصعوبة الأربعة وأزرار Worlds وShop وSettings"},
+  "2": {"tag": "level", "alt": "المرحلة الأولى في Droppy World: الدبّ الأزرق على منصة عشبية، وأمامه منصة أخرى وفراغ وعملة ذهبية، وفي الأعلى عدّاد النجمة و0 m وعدّاد العملات", "cap": "المرحلة الأولى: الدبّ على أول منصة، والفراغ والعملة أمامه، والعدّاد 0 m"},
+  "3": {"tag": "run", "alt": "بعد ضغط السهم الأيمن في Droppy World: الدبّ تقدّم وتحرّكت الكاميرا وارتفع عدّاد المسافة إلى 3 m، والإرشاد في الأسفل تغيّر إلى Jump with Z, Space أو السهم الأعلى", "cap": "بعد الحركة: المسافة 3 m والإرشاد تغيّر إلى أمر القفز"}
+ },
+ "en": {
+  "1": {"tag": "title", "alt": "The Droppy World start card over a space scene: logo, the line Run, jump, dodge, survive!, Best and Bank chips at zero, the yellow Play button, the Easy / Medium / Hard / Legend difficulty row with Legend locked, and Worlds, Shop and Settings", "cap": "The start screen: Play, four difficulty buttons and Worlds, Shop and Settings"},
+  "2": {"tag": "level", "alt": "Level 1 of Droppy World: the blue bear on a grass platform with another platform, a gap and a gold coin ahead, and the star counter, 0 m chip and coin counter across the top", "cap": "Level 1: the bear on the first platform, the gap and the coin ahead, the counter at 0 m"},
+  "3": {"tag": "run", "alt": "After pressing the right arrow in Droppy World: the bear has moved, the camera followed, the distance chip reads 3 m and the hint line changed to the jump command", "cap": "After moving: the distance chip at 3 m and the hint switched to the jump command"}
+ },
+ "fr": {
+  "1": {"tag": "title", "alt": "La carte de départ de Droppy World sur une scène spatiale : logo, la phrase Run, jump, dodge, survive!, pastilles Best et Bank à zéro, bouton jaune Play, rangée de difficulté Easy / Medium / Hard / Legend avec Legend verrouillé, et Worlds, Shop et Settings", "cap": "L'écran de départ : Play, quatre boutons de difficulté et Worlds, Shop et Settings"},
+  "2": {"tag": "level", "alt": "Premier niveau de Droppy World : l'ours bleu sur une plateforme d'herbe, une autre plateforme, un vide et une pièce d'or devant lui, avec le compteur d'étoiles, la pastille 0 m et le compteur de pièces en haut", "cap": "Premier niveau : l'ours sur la première plateforme, le vide et la pièce devant, le compteur à 0 m"},
+  "3": {"tag": "run", "alt": "Après un appui sur la flèche droite dans Droppy World : l'ours a avancé, la caméra a suivi, la pastille de distance indique 3 m et la consigne est passée à l'ordre de saut", "cap": "Après le déplacement : la distance à 3 m et la consigne de saut"}
+ }
+}

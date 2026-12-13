@@ -5,11 +5,11 @@
   "shooting": 20,
   "two-player": 11,
   "sports": 25,
-  "arcade": 180,
+  "arcade": 181,
   "action": 25,
   "racing": 16,
   "strategy": 11,
-  "all": 479
+  "all": 480
  },
  "games": [
   {
@@ -8864,6 +8864,24 @@
     "en": "Smash Mania",
     "ar": "Smash Mania",
     "fr": "Smash Mania"
+   }
+  },
+  {
+   "slug": "droppy-world",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Droppy World",
+    "ar": "Droppy World",
+    "fr": "Droppy World"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Droppy World",
+    "ar": "Droppy World",
+    "fr": "Droppy World"
    }
   }
  ]
