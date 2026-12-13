@@ -1480,6 +1480,14 @@
   "outcome": "already"
  },
  {
+  "id": "5d98a5711d2ada0b",
+  "slug": "subway-sprint-3d",
+  "lang": "ar",
+  "block": "body",
+  "file": "58_subway_ar_boost.json",
+  "outcome": "already"
+ },
+ {
   "id": "5e74aa031a95d54d",
   "slug": "checkers-legend",
   "lang": "ar",
@@ -2325,6 +2333,14 @@
   "lang": "en",
   "block": "p",
   "file": "24_tower_crush_en_fr.json",
+  "outcome": "already"
+ },
+ {
+  "id": "97bdc24ce59dee28",
+  "slug": "subway-sprint-3d",
+  "lang": "ar",
+  "block": "body",
+  "file": "58_subway_ar_boost.json",
   "outcome": "already"
  },
  {
@@ -3877,7 +3893,7 @@
   "lang": "ar",
   "block": "body",
   "file": "25_backfill_14.json",
-  "outcome": "already"
+  "outcome": "spans"
  },
  {
   "id": "f713967cfd22364f",
