@@ -246,6 +246,9 @@ def _strip_playerfit(html):
     out = re.sub(r'<style data-fx="playerfit">.*?</style>', '', html, flags=re.S)
     out = re.sub(r'<script data-fx="playerfit">.*?</script>', '', out, flags=re.S)
     out = re.sub(r'--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+', '--gar:GEOM', out)
+    # the embed address is where the game is served from, not what the page says about it:
+    # swapping a publisher's copy leaves the article, the figures and the metadata untouched
+    out = re.sub(r'data-src="[^"]*play-ext[^"]*"', 'data-src="EMBED"', out)
     # the one-line play hint under the Play button is a fixed template sentence in the page's
     # language; it says nothing about the article, so it does not reset the content proof
     out = re.sub(r'\n[ \t]*<span class="play-hint play-ad">[^<]*</span>', '', out)

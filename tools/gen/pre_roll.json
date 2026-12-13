@@ -13,7 +13,8 @@
     "penguin-splash",
     "evil-invader",
     "mini-springs",
-    "lipuzz-water-sort-puzzle"
+    "lipuzz-water-sort-puzzle",
+    "snake-io-war"
   ],
   "no_ad": [
     "jewel-legend",
@@ -25,7 +26,6 @@
     "ran-and-jump-jambo-runner",
     "tiny-ball-2",
     "highway-rush-overtake-racing",
-    "cat-clicker",
-    "snake-io-war"
+    "cat-clicker"
   ]
 }
