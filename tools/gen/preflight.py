@@ -87,11 +87,11 @@ def check_lang(lang, slug):
 STAMP_RE = re.compile(r'<meta name="(?:build|deploy-commit)" content="[^"]*">')
 
 
-def changed_slugs():
+def changed_slugs(base="origin/main", head="HEAD"):
     """Games whose page HTML changed in real content, ignoring the build stamp."""
     try:
         out = subprocess.run(
-            ["git", "-C", str(ROOT), "diff", "-U0", "origin/main", "HEAD"],
+            ["git", "-C", str(ROOT), "diff", "-U0", base, head],
             capture_output=True, text=True, check=True).stdout
     except subprocess.CalledProcessError:
         return []
@@ -123,9 +123,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slugs", nargs="*")
     ap.add_argument("--changed", action="store_true")
+    ap.add_argument("--range", nargs=2, metavar=("BASE", "HEAD"),
+                    help="check games whose pages changed between these revisions")
     ap.add_argument("--all", action="store_true")
     args = ap.parse_args()
-    if args.changed:
+    if args.range:
+        slugs = changed_slugs(args.range[0], args.range[1])
+    elif args.changed:
         slugs = changed_slugs()
     elif args.all:
         slugs = catalogue_slugs()
