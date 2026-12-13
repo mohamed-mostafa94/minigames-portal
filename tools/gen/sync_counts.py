@@ -47,6 +47,13 @@ def targets():
                 p = d / "index.html"
                 if p.exists():
                     files.append((p, d.name))
+        # tag pages carry the same chips, so they carry the same numbers
+        tagdir = ROOT / pre / "tag"
+        if tagdir.exists():
+            for d in sorted(tagdir.iterdir()):
+                p = d / "index.html"
+                if p.exists():
+                    files.append((p, None))
     return files
 
 
@@ -57,12 +64,28 @@ HREF_GAME = re.compile(r'href="(?:/(?:ar|fr))?/game/([a-z0-9-]+)/"')
 
 
 def grid_count(html):
-    """The number a lead line must show is the list under it, not a catalogue tally:
-    a page that promises 491 games over a grid of 468 is the defect this guards."""
-    grids = re.findall(r'<div class="b2-g[^"]*">(.*?)</div>', html, re.S)
-    if not grids:
-        return None
-    return len(set(HREF_GAME.findall("".join(grids))))
+    """The number a page shows is the games it lists, not a catalogue tally.
+
+    A listing puts its cards in div.b2-g and, on the home page, in the box-games row
+    (section.feat). Counting only the grid made the front page say 468 over 491 tiles, so both
+    containers count and nothing else does."""
+    parts = []
+    for m in re.finditer(r'<div class="b2-g"[^>]*>', html):
+        i = m.end() - 1
+        depth = 0
+        j = i
+        while j < len(html):
+            if html.startswith("<div", j):
+                depth += 1
+            elif html.startswith("</div>", j):
+                depth -= 1
+                if depth == 0:
+                    break
+            j += 1
+        parts.append(html[i:j + 6])
+    for m in re.finditer(r'<section class="feat">(.*?)</section>', html, re.S):
+        parts.append(m.group(1))
+    return len(set(HREF_GAME.findall("".join(parts)))) or None
 
 
 def sync(check_only=False):
