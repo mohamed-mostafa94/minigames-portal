@@ -1,0 +1,53 @@
+{
+ "ar": {
+  "1": {
+   "tag": "title",
+   "alt": "شاشة بداية Sweet Match: شعار SWEET.MATCH في وسط منظر حلوى وردي، وتحته شريط GLITTER PUZZLE ADVENTURE، وفي أعلى اليسار بطاقة SHIFTPLAY STUDIO، وأسفل الشاشة زر أخضر PLAY وسطر إرشاد يقول اسحب ثلاث حلوى متشابهة لتفجيرها وإتمام الهدف",
+   "cap": "شاشة البداية: زر PLAY واحد وسطر إرشاد يقول اسحب ثلاث حلوى متشابهة"
+  },
+  "2": {
+   "tag": "board",
+   "alt": "المستوى الأول في Sweet Match: لوحة ستة في ستة من حلوى خضراء وذهبية ومصاصات وقلوب حمراء، وعلى اليسار بطاقة فيها LVL 1 و20 MOVES وهدف قلب 0/6 وهدف عملة 0/6 وشريط وردي 5/5، وفي وسط اللوحة إرشاد يقول اسحب الحلوى المتوهجة لتصنع ثلاثًا",
+   "cap": "المستوى الأول: لوحة 6×6، عشرون حركة، وهدفان ستة قلوب وست عملات"
+  },
+  "3": {
+   "tag": "swap",
+   "alt": "بعد أول تبديل ناجح في Sweet Match: عدّاد الحركات صار 19، وهدف القلب صار 1/6 بجانبه علامة صحّ خضراء، وظهر في وسط الشاشة قلب كبير مع مقص، واللوحة أعيد ترتيبها بعد انفجار الصف وسقوط قطع جديدة",
+   "cap": "أول تبديل ناجح: الحركات من 20 إلى 19، وهدف القلب 1/6"
+  }
+ },
+ "en": {
+  "1": {
+   "tag": "title",
+   "alt": "The Sweet Match title screen: the SWEET.MATCH logo over a pink candy landscape, a GLITTER PUZZLE ADVENTURE ribbon below, a SHIFTPLAY STUDIO card top left, and a green PLAY button with a hint line at the bottom",
+   "cap": "The title screen: one PLAY button and a hint about swiping three candies"
+  },
+  "2": {
+   "tag": "board",
+   "alt": "Level 1 in Sweet Match: a six by six board of green, gold, lollipop and red heart candies, with a card on the left showing LVL 1, 20 MOVES, a heart goal at 0/6, a coin goal at 0/6 and a pink 5/5 bar, plus a hint in the middle of the board",
+   "cap": "Level 1: a 6x6 board, twenty moves, two goals"
+  },
+  "3": {
+   "tag": "swap",
+   "alt": "After the first successful swap in Sweet Match: the move counter reads 19, the heart goal reads 1/6 with a green tick, a large heart with scissors sits in the middle of the screen, and the board has re-filled after the line popped",
+   "cap": "The first successful swap: moves 20 to 19, heart goal 1/6"
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "title",
+   "alt": "L'écran titre de Sweet Match : le logo SWEET.MATCH sur un paysage rose de bonbons, un ruban GLITTER PUZZLE ADVENTURE en dessous, une carte SHIFTPLAY STUDIO en haut à gauche et un bouton vert PLAY avec une consigne en bas",
+   "cap": "L'écran titre : un seul bouton PLAY et une consigne"
+  },
+  "2": {
+   "tag": "board",
+   "alt": "Le niveau 1 de Sweet Match : une grille de six sur six de bonbons verts, dorés, de sucettes et de cœurs rouges, avec une carte à gauche affichant LVL 1, 20 MOVES, un objectif cœur à 0/6, un objectif pièce à 0/6 et une barre rose 5/5",
+   "cap": "Le niveau 1 : grille 6x6, vingt coups, deux objectifs"
+  },
+  "3": {
+   "tag": "swap",
+   "alt": "Après le premier échange réussi de Sweet Match : le compteur affiche 19, l'objectif cœur 1/6 avec une coche verte, un grand cœur avec des ciseaux au centre et la grille remplie à nouveau",
+   "cap": "Le premier échange : de 20 à 19 coups, objectif cœur 1/6"
+  }
+ }
+}

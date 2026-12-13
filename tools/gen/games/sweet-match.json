@@ -1,0 +1,274 @@
+{
+ "slug": "sweet-match",
+ "name": "Sweet Match",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/",
+ "og_image": "https://boxgames.online/assets/shots/sweet-match-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/sweet-match-240.webp",
+  "120": "/assets/icons/v2/sweet-match-120.webp"
+ },
+ "lede": {
+  "en": "Sweet Match is a match-3 candy puzzle that opens straight into Level 1: swap neighbouring sweets, pop lines of three, and clear six hearts and six coins in twenty moves. Free in the browser.",
+  "ar": "Sweet Match لعبة مطابقة ثلاثية من الحلوى تفتح مباشرة على المستوى الأول: بدّل بين حلويين متجاورين، فجّر صفوف الثلاث، وأتمّ ستة قلوب وست عملات في عشرين حركة. مجانًا في المتصفح.",
+  "fr": "Sweet Match est un puzzle match-3 de bonbons qui s'ouvre directement au niveau 1 : échangez des sucreries voisines, faites exploser des lignes de trois et récoltez six cœurs et six pièces en vingt coups. Gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Mouse or touch",
+   "Click or swipe adjacent candies to line up three or more; 1-6 use power boosters, H for a hint, M to mute"
+  ],
+  "ar": [
+   "الماوس أو اللمس",
+   "اضغط على حلوى وأسحبها نحو حلوى مجاورة لتصنع صفًا من ثلاث أو أكثر؛ والأرقام 1-6 للمعزّزات، وH للتلميح، وM لكتم الصوت"
+  ],
+  "fr": [
+   "Souris ou tactile",
+   "Cliquez ou glissez des bonbons voisins pour aligner trois pièces ou plus ; 1-6 pour les bonus, H pour un indice, M pour couper le son"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Sweet Match: match-3 candy puzzle with 20 moves | Box Games",
+   "description": "A match-3 candy puzzle that opens straight into Level 1. Swap neighbouring sweets, pop lines of three, and clear six hearts and six coins in twenty moves. Free in the browser."
+  },
+  "ar": {
+   "title": "Sweet Match: لعبة مطابقة حلوى بعشرين حركة | Box Games",
+   "description": "لعبة مطابقة ثلاثية من الحلوى تفتح مباشرة على المستوى الأول. بدّل بين حلويين متجاورين، فجّر صفوف الثلاث، وأتمّ ستة قلوب وست عملات في عشرين حركة. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Sweet Match : un puzzle match-3 de bonbons en 20 coups | Box Games",
+   "description": "Un puzzle match-3 de bonbons qui s'ouvre directement au niveau 1. Échangez des sucreries voisines, faites exploser des lignes de trois et récoltez six cœurs et six pièces en vingt coups."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Sweet Match",
+    "p": [
+     "لعبة مطابقة ثلاثية بمظهر حلوى لامعة. تفتح اللعبة مباشرة على المستوى الأول بلا قوائم انتظار: تضغط على حلوى وتزيحها نحو جارتها، فإن صُنع صف من ثلاث قطع متشابهة انفجر وانهارت اللوحة من أعلى وسقطت قطع جديدة. الأسلوب مألوف لمن لعب ألعاب المطابقة، لكن الإحساس هنا مختلف: الحلوى تبدو كأنها مصنوعة من السكر المصقول، والخلفية تتغيّر ألوانها ببطء بين الوردي والأزرق.",
+     "اللعبة من GameMonetize وتعمل في المتصفح مجانًا بلا تحميل ولا حساب، ومقاسها 1280×720. الوصف الرسمي يتحدث عن أحد عشر عالمًا من الحلوى ومئات المراحل وتسعة أشكال مختلفة للوحة، منها شكل القلب وشكل الساعة الرملية وشكل الماسة، إضافة إلى لوحة كبيرة 8×8. في هذا المقال أكتب عمّا رأيته فعلًا في المستوى الأول بعد أن لعبته، ثم أضيف ما يقوله صانعو اللعبة عن بقية المحتوى."
+    ]
+   },
+   {
+    "h2": "شاشة البداية",
+    "p": [
+     "شاشة البداية صورة واحدة كبيرة: أرضية من الحلوى والسكر، وشعار SWEET.MATCH في المنتصف، وتحته شريط وردي مكتوب عليه GLITTER PUZZLE ADVENTURE، وفي أعلى اليسار بطاقة صغيرة باسم الاستوديو SHIFTPLAY STUDIO. لا قوائم ولا خيارات ولا حسابات، فقط زر أخضر واحد مكتوب عليه PLAY في أسفل الشاشة، وسطر إرشاد صغير فوقه يقول إن المطلوب سحب ثلاث حلوى متشابهة لتفجيرها وإتمام الهدف.",
+     "هذا الاختصار مقصود: اللعبة تريد أن تدخلك اللعب في ثانيتين، وهو ما حدث فعلًا. بعد الضغط على PLAY ظهر إعلان قصير قبل بدء اللعب، وهذا متوقع في الألعاب المجانية، وبعد انتهائه ظهرت اللوحة جاهزة للعب بلا شرح طويل."
+    ]
+   },
+   {
+    "h2": "لوحة المستوى الأول",
+    "p": [
+     "اللوحة شبكة مربعة من ستة صفوف وستة أعمدة، أي ست وثلاثون خانة، وكلها مملوءة في البداية. على يسار اللوحة بطاقة بيضاء فيها رقم المستوى LVL 1، وعدّاد الحركات 20 MOVES، وتحته هدفان: قلب مكتوب بجانبه 0/6، وعملة ذهبية مكتوب بجانبها 0/6، وأسفل البطاقة شريط وردي مكتوب عليه 5/5. أي أن المرحلة تطلب منك جمع ستة قلوب وست عملات في عشرين حركة فقط.",
+     "الحلوى في اللوحة أربعة أنواع في هذه المرحلة: جوهرة خضراء مربعة، وقطرة ذهبية، ومصاصة ملونة، وقلب أحمر. اللوحة تبدو متماثلة في أول نظرة، لكن فيها مواضع مضيئة خفيفة تنبض، وهي التي يشير إليها الإرشاد الذي ظهر في بداية اللعب: اسحب الحلوى المتوهجة لتصنع صفًا من ثلاث. الإرشاد نفسه يختفي بضغطة واحدة على أي مكان في اللوحة، وبعده تبدأ أنت."
+    ]
+   },
+   {
+    "h2": "أول حركة ناجحة",
+    "p": [
+     "سحبت الحلوى من خانة إلى جارتها مباشرة، فانزلقت القطعتان وتبادلتا المكانين، وتشكّل صف من ثلاث قطع متشابهة فانفجر، وانهارت الحلوى فوقه وسقطت قطع جديدة من أعلى. تغيّر كل شيء في لحظة: عدّاد الحركات نزل من 20 إلى 19، والهدف الأول تحوّل من 0/6 إلى 1/6 وظهرت علامة صحّ خضراء بجانبه، وظهرت في وسط الشاشة صورة قلب كبير مع مقص.",
+     "الحركة الواحدة إذن لا تُحسب إلا إذا أنتجت مطابقة فعلية؛ السحب الذي لا يصنع صفًا لا يستهلك حركة، وهذه نقطة مهمة أعود إليها في النصائح. بعد الانفجار الأول اختلطت اللوحة وتغيّرت مواضع القطع تمامًا، وهذا هو جوهر اللعبة: كل حركة تعيد ترتيب ما حولها."
+    ]
+   },
+   {
+    "h2": "كيف تُلعب فعلًا",
+    "p": [
+     "التحكم بسيط جدًا: اضغط على حلوى وأسحبها نحو حلوى مجاورة، أو اسحب بإصبعك على الهاتف. إن نتج عن التبديل صف من ثلاث قطع أو أكثر انفجر، وإن لم ينتج رجعت القطعتان إلى مكانهما. اللعبة تدعم أيضًا لوحة المفاتيح: الأرقام من 1 إلى 6 لتشغيل المعزّزات، والحرف H لطلب تلميح، والحرف M لكتم الصوت. المعزّزات لم تكن متاحة في المستوى الأول، والوصف الرسمي يذكر أنها تُفتح مع التقدّم وتُكسب من مكافآت المراحل.",
+     "على الحاسوب يعمل السحب بالماوس عاديًا، ولم أحتج إلى ملء الشاشة ولا إلى أي إعداد. اللعبة تفتح داخل صفحة المزوّد وتأخذ مساحة مربعة في وسط إطار أفقي واسع، والخلفية حولها تدرّج وردي وأزرق هادئ لا يشتّت الانتباه عن اللوحة."
+    ]
+   },
+   {
+    "h2": "الأهداف والحركات المحدودة",
+    "p": [
+     "لا مؤقّت زمني في المستوى الأول؛ القيد هو عدد الحركات. عشرون حركة لجمع ستة قلوب وست عملات، وهذا يعني أن عليك أن تصنع أكثر من مطابقة في كثير من الحركات، لأن الحركة الواحدة تعطي قطعة أو قطعتين من الهدف فقط. هذا هو الفرق الحقيقي بين هذه اللعبة وألعاب المطابقة التي تعتمد على الوقت: هنا يمكنك أن تفكّر بهدوء، لكن كل نقرة محسوبة.",
+     "والحلوى التي تسقط من أعلى تغيّر اللوحة كلها، فما خططت له قبل حركة قد لا يبقى بعدها. الشريط الوردي المكتوب عليه 5/5 في بطاقة الأهداف لم يتحرك مع الحركات في هذه المرحلة، ويبدو أنه عدّاد مرتبط بالمعزّزات أو بالمحاولات، ويحتاج تقدّمًا في المراحل ليتبيّن دوره."
+    ]
+   },
+   {
+    "h2": "المطابقات الكبيرة والقطع الخاصة",
+    "p": [
+     "الوصف الرسمي يشرح ما يحدث في المطابقات الكبيرة: مطابقة أربع قطع تصنع قطعة خاصة، منها ما يطير إلى جهة معيّنة، ومطابقة خمس تصنع قنبلة سكرية تفجّر مساحة ثلاثة في ثلاثة، وهناك أيضًا عصا شعاع لوني تمسح كل قطع لون واحد. المراحل اللاحقة فيها عوائق تُفتح تدريجيًا: وافل محشو، وجليد، وأقفال كراميل، وفدج ينتشر، ودونات ذهبية، وبيّنيات تحتاج ثلاث ضربات.",
+     "ما رأيته في المستوى الأول هو الأساس فقط، لكن حتى المستوى الأول كان فيه ما يشير إلى هذه الأنواع: المواضع المضيئة التي تدل على الحركة الممكنة، والعلامة التي ظهرت بعد أول مطابقة، والانهيار الذي جعل اللوحة مختلفة تمامًا في ثانية واحدة."
+    ]
+   },
+   {
+    "h2": "نصائح من اللعب",
+    "p": [
+     "أول نصيحة: انظر إلى المواضع المضيئة قبل أن تسحب. الإرشاد لا يظهر عبثًا، واللعبة تشير إلى الحركة التي تصنع مطابقة، ومن يتبع الإشارة يوفّر حركة على الأقل في كل مرة.",
+     "ثانيًا: ابحث عن الحركة التي تنتج مطابقة من أربع أو أكثر، لا من ثلاث فقط. القطعة الخاصة الناتجة تعمل لاحقًا مجانًا وتوفّر عليك حركات كثيرة.",
+     "ثالثًا: ابدأ من أسفل اللوحة. المطابقة في الصفوف السفلية تُسقط قطعًا أكثر وتخلق انهيارًا أطول، وهو ما يزيد فرصة مطابقات متسلسلة بلا حركة إضافية.",
+     "رابعًا: لا تحسب الحركة ضائعة إن لم تنتج صفًا؛ العدّاد لا ينقص إلا بالمطابقة، فجرّب ما دمت لم تُنقصه.",
+     "خامسًا: إن عَلِقت فاضغط الحرف H لتلميح، وواصل من الموضع الذي يشير إليه."
+    ]
+   },
+   {
+    "h2": "الفرق بينها وبين ألعاب المطابقة المشابهة",
+    "p": [
+     "أشهر ألعاب المطابقة تعتمد على خريطة طويلة وقصة وحساب ومزامنة بين الأجهزة. هنا لا شيء من ذلك: تفتح اللعب في ثانية، وتلعب مرحلة واحدة، وتخرج متى شئت. المظهر أيضًا مختلف: لا شخصيات كرتونية ولا حوار ولا خريطة، فقط حلوى وخلفية لونية وشعار.",
+     "الوصف الرسمي يذكر أيضًا أن اللعبة فيها تذكرة جوائز ومكافآت تفتح مع التقدّم، ونمط سريع بمؤقّت، وتحدّي ثلاث انتصارات متتالية. أي أن البساطة في البداية ليست كل اللعبة، لكن ما يظهر أمام اللاعب أولًا هو مرحلة واحدة واضحة بهدفين وعدّاد حركات."
+    ]
+   },
+   {
+    "h2": "لمن تناسب، وتفاصيل قبل أن تبدأ",
+    "p": [
+     "تناسب من يحب ألعاب المطابقة الهادئة، واللعب على الهاتف بيد واحدة، والجلسات القصيرة بين مشغوليتين. لا تحتاج قراءة ولا سرعة استجابة، لكنها تحتاج نظرة جيدة إلى اللوحة وصبرًا على التخطيط.",
+     "مجانية بالكامل بلا تحميل، تعمل على الحاسوب والهاتف، ومقاسها 1280×720، والتحكم بالماوس أو باللمس، والحروف والأرقام للاختصارات. الحلوى كلها نباتية المظهر بلا أي رمز قمار، والخلفية الوردية الهادئة تجعلها مناسبة للعب في أي وقت."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Sweet Match is",
+    "p": [
+     "A match-3 puzzle with a glossy candy look. It drops you straight into Level 1: press a candy, slide it toward a neighbour, and if that makes a line of three the pieces pop, the board collapses and new candy falls in. The rules are the familiar ones, but the feel is different: the sweets look like polished sugar and the background shifts slowly between pink and blue.",
+     "It runs free in the browser on GameMonetize with no download and no account, at 1280x720. The official description talks about eleven candy worlds, hundreds of levels and nine board shapes, including a heart, an hourglass and a diamond, plus a large 8x8 board. What follows is what I saw in Level 1 after playing it."
+    ]
+   },
+   {
+    "h2": "The title screen",
+    "p": [
+     "One big picture: a landscape of candy and sugar, the SWEET.MATCH logo in the middle, a pink ribbon underneath reading GLITTER PUZZLE ADVENTURE, and a small SHIFTPLAY STUDIO card top left. No menus, no options, no accounts, just one green PLAY button at the bottom and a small hint above it telling you to swipe three matching candies to clear the goal. A short ad plays before the board, then the level is ready."
+    ]
+   },
+   {
+    "h2": "The first level board",
+    "p": [
+     "A six by six grid, thirty-six tiles, all full. The white card on the left shows LVL 1, 20 MOVES, and two goals: a heart at 0/6 and a coin at 0/6, with a pink 5/5 bar below. Four candy types are on the board here: a green square gem, a golden drop, a swirled lollipop and a red heart. A few tiles glow faintly, and that is what the opening hint points at."
+    ]
+   },
+   {
+    "h2": "The first successful swap",
+    "p": [
+     "I dragged a candy onto its neighbour: the two swapped, three matching pieces popped, the board collapsed and new candy fell from the top. The move counter went from 20 to 19, the heart goal went from 0/6 to 1/6 with a green tick beside it, and a large heart with scissors appeared in the middle of the screen. A drag that makes no match costs nothing, which matters when you only have twenty moves."
+    ]
+   },
+   {
+    "h2": "How it plays, and the limits",
+    "p": [
+     "Click or swipe adjacent candies with the mouse or a finger. On a keyboard, 1-6 fire power boosters, H gives a hint and M mutes the sound; the boosters were not available in Level 1. There is no timer here, only the move count: twenty moves for six hearts and six coins, so most moves have to produce more than one match. The official description adds match-four and match-five specials, waffles, ice, caramel locks and spreading fudge in later levels."
+    ]
+   },
+   {
+    "h2": "Who it suits, and what to expect",
+    "p": [
+     "A calm match-3 for short sessions, one-handed on a phone. It needs no reading and no fast reactions, just a good look at the board: start at the bottom, look for fours and fives rather than threes, and follow the glowing tiles. The description also mentions a reward pass, a timed mode and a three-win streak challenge, so the simple opening is not the whole game."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Sweet Match",
+    "p": [
+     "Un puzzle match-3 au look de bonbon brillant. On arrive directement au niveau 1 : on presse un bonbon, on le glisse vers un voisin, et si cela forme une ligne de trois les pièces explosent, la grille s'effondre et de nouveaux bonbons tombent. Les règles sont classiques, l'ambiance est différente : les sucreries semblent en sucre poli et le fond passe lentement du rose au bleu.",
+     "Gratuit dans le navigateur sur GameMonetize, sans téléchargement ni compte, en 1280x720. La description officielle parle de onze mondes, de centaines de niveaux et de neuf formes de grille, dont un cœur, un sablier et un losange, plus une grande grille 8x8. Voici ce que j'ai vu au niveau 1."
+    ]
+   },
+   {
+    "h2": "L'écran titre",
+    "p": [
+     "Une grande image : un paysage de bonbons, le logo SWEET.MATCH au centre, un ruban rose GLITTER PUZZLE ADVENTURE en dessous et une petite carte SHIFTPLAY STUDIO en haut à gauche. Aucun menu, aucune option, juste un bouton vert PLAY en bas et une courte consigne au-dessus. Une publicité passe avant la grille, puis le niveau est prêt."
+    ]
+   },
+   {
+    "h2": "La grille du premier niveau",
+    "p": [
+     "Une grille de six sur six, trente-six cases, toutes remplies. La carte blanche à gauche affiche LVL 1, 20 MOVES, et deux objectifs : un cœur à 0/6 et une pièce à 0/6, avec une barre rose 5/5 en dessous. Quatre types de bonbons : une gemme verte carrée, une goutte dorée, une sucette et un cœur rouge. Quelques cases brillent légèrement, et c'est ce que montre la consigne du début."
+    ]
+   },
+   {
+    "h2": "Le premier échange réussi",
+    "p": [
+     "J'ai glissé un bonbon sur son voisin : les deux ont échangé, trois pièces ont explosé, la grille s'est effondrée et de nouveaux bonbons sont tombés. Le compteur est passé de 20 à 19, l'objectif cœur de 0/6 à 1/6 avec une coche verte, et un grand cœur avec des ciseaux est apparu au centre. Un glissement sans alignement ne coûte rien, ce qui compte avec vingt mouvements seulement."
+    ]
+   },
+   {
+    "h2": "Comment cela se joue",
+    "p": [
+     "Cliquez ou glissez des bonbons voisins à la souris ou au doigt. Au clavier, 1 à 6 lancent les bonus, H donne un indice et M coupe le son ; les bonus n'étaient pas disponibles au niveau 1. Pas de chronomètre ici, seulement le nombre de coups : vingt mouvements pour six cœurs et six pièces. La description ajoute des bonus pour les alignements de quatre et cinq, et des obstacles dans les niveaux suivants."
+    ]
+   },
+   {
+    "h2": "Pour qui, et à quoi s'attendre",
+    "p": [
+     "Un match-3 calme pour de courtes sessions, à une main sur téléphone. Pas de lecture, pas de réflexes : il faut surtout bien regarder la grille, partir du bas, chercher des quatre et des cinq plutôt que des trois, et suivre les cases lumineuses. La description mentionne aussi une passe de récompenses, un mode chronométré et un défi de trois victoires."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Sweet Match مجانية؟",
+    "نعم، تُلاعب مجانًا في المتصفح على Box Games بلا تحميل ولا حساب."
+   ],
+   [
+    "ما التحكم؟",
+    "اضغط على حلوى وأسحبها نحو حلوى مجاورة بالماوس أو بالإصبع؛ والأرقام 1-6 للمعزّزات، وH للتلميح، وM لكتم الصوت."
+   ],
+   [
+    "كم حركة في المستوى الأول؟",
+    "عشرون حركة، والمطلوب جمع ستة قلوب وست عملات قبل نفادها."
+   ],
+   [
+    "هل السحب الذي لا يصنع صفًا يُحسب حركة؟",
+    "لا، عدّاد الحركات لا ينقص إلا إذا نتج عن التبديل صف من ثلاث قطع أو أكثر."
+   ],
+   [
+    "هل فيها مؤقّت زمني؟",
+    "لا في المستوى الأول؛ القيد هو عدد الحركات. الوصف الرسمي يذكر نمطًا سريعًا بمؤقّت يُفتح لاحقًا."
+   ]
+  ],
+  "en": [
+   [
+    "Is Sweet Match free?",
+    "Yes, it plays free in the browser on Box Games with no download and no account."
+   ],
+   [
+    "What are the controls?",
+    "Click or swipe adjacent candies with the mouse or a finger; 1-6 use power boosters, H gives a hint, M mutes the sound."
+   ],
+   [
+    "How many moves does Level 1 give?",
+    "Twenty moves, and the goals are six hearts and six coins."
+   ],
+   [
+    "Does a swap that makes no match cost a move?",
+    "No. The move counter only drops when the swap produces a line of three or more."
+   ],
+   [
+    "Is there a timer?",
+    "Not in Level 1; the limit is the move count. The official description mentions a timed mode that opens later."
+   ]
+  ],
+  "fr": [
+   [
+    "Sweet Match est-il gratuit ?",
+    "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "Cliquez ou glissez des bonbons voisins à la souris ou au doigt ; 1-6 pour les bonus, H pour un indice, M pour couper le son."
+   ],
+   [
+    "Combien de coups au niveau 1 ?",
+    "Vingt coups, avec six cœurs et six pièces à récolter."
+   ],
+   [
+    "Un échange sans alignement coûte-t-il un coup ?",
+    "Non. Le compteur ne baisse que si l'échange forme une ligne de trois ou plus."
+   ],
+   [
+    "Y a-t-il un chronomètre ?",
+    "Pas au niveau 1 ; la limite est le nombre de coups. La description officielle mentionne un mode chronométré plus tard."
+   ]
+  ]
+ },
+ "notes": "Verified live 13 Dec 2026: title screen (SHIFTPLAY STUDIO, SWEET.MATCH logo, PLAY) then Level 1 6x6 board with 20 moves, heart 0/6, coin 0/6, 5/5 bar; a css-pixel drag swap popped a line, moves 20->19, heart goal 1/6 with tick. Live title 'SWEET.MATCH — Match-3 Puzzle'."
+}

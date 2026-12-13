@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 191,
+  "puzzle": 192,
   "shooting": 20,
   "two-player": 11,
   "sports": 26,
@@ -9,7 +9,7 @@
   "action": 25,
   "racing": 16,
   "strategy": 12,
-  "all": 485
+  "all": 486
  },
  "games": [
   {
@@ -8972,6 +8972,24 @@
     "en": "Trap Castle",
     "ar": "Trap Castle",
     "fr": "Trap Castle"
+   }
+  },
+  {
+   "slug": "sweet-match",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Sweet Match",
+    "ar": "Sweet Match",
+    "fr": "Sweet Match"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Sweet Match",
+    "ar": "Sweet Match",
+    "fr": "Sweet Match"
    }
   }
  ]
