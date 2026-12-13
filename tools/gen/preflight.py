@@ -248,6 +248,7 @@ def _strip_playerfit(html):
     out = re.sub(r'--gar:\d+/\d+;--garr:[\d.]+;--garp:[\d.]+', '--gar:GEOM', out)
     # the one-line play hint under the Play button is a fixed template sentence in the page's
     # language; it says nothing about the article, so it does not reset the content proof
+    out = re.sub(r'\n[ \t]*<span class="play-hint play-ad">[^<]*</span>', '', out)
     out = re.sub(r'\n[ \t]*<span class="play-hint">[^<]*</span>', '', out)
     out = re.sub(r'\s+data-g[wht]="[^"]*"', '', out)
     out = re.sub(r'\n[ \t]*\n[ \t]*\n+', '\n\n', out)
