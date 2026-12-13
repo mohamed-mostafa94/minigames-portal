@@ -25,6 +25,15 @@ EXCLUDED ON PURPOSE
                           pages), which is the opposite of the owner's instruction that the
                           Arabic interface says its brand in Arabic. Excluded for that reason.
 
+    fix_genre_and_tiles.py
+                          Nothing runs it, and its third step must not be run: it sets the
+                          /games/ chip from the number of game directories (491), which counts
+                          pages /games/ does not link to (wiggly-whirl), while
+                          fix_game_counts.py counts the listing's own cards (490). Two numbers
+                          for one thing is the bug that step would reintroduce. Its genre step
+                          is superseded by fix_genre_categories.py. Remove it in the next
+                          cleanup; do not run it before that.
+
 Acceptance: running it twice leaves the tree byte-identical.
 """
 import subprocess
@@ -92,6 +101,10 @@ STEPS = [
     # The owned-game page is its own template: no duplicate fact table, working icons.
     "fix_own_template.py",
     "fix_ld_json.py",
+    # A game the catalogue puts in two categories says so in its structured data: genre is the
+    # list of the site's own category labels, read from the catalogue, so a game added to a
+    # second shelf comes out right without an edit.
+    "fix_genre_categories.py",
     # No page claims a Google Play build unless it links to one.
     "drop_play_claim.py",
     # A game page nobody links to is a dead page: the tile files the cards point at, then the
