@@ -5,11 +5,11 @@
   "shooting": 20,
   "two-player": 11,
   "sports": 26,
-  "arcade": 183,
+  "arcade": 184,
   "action": 25,
   "racing": 17,
   "strategy": 12,
-  "all": 487
+  "all": 488
  },
  "games": [
   {
@@ -8997,6 +8997,14 @@
    "name": "Corsa Park",
    "cat": "racing",
    "category": "racing",
+   "publisher": "GameMonetize",
+   "platform": "Phone and computer"
+  },
+  {
+   "slug": "spinrush",
+   "name": "SpinRush",
+   "cat": "arcade",
+   "category": "arcade",
    "publisher": "GameMonetize",
    "platform": "Phone and computer"
   }
