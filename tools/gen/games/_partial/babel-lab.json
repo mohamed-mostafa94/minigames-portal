@@ -76,9 +76,9 @@
     ]
    },
    {
-    "h2": "The measured load: about 75 seconds",
+    "h2": "The load on one visit: about 75 seconds",
     "p": [
-     "The load was measured on our side: about 75 seconds from opening the frame to the game appearing. That is a long wait, and a visitor should know it before deciding the page is broken.",
+     "The load was timed on one visit on our side: about 75 seconds from opening the frame to the game appearing. That is a long wait, and a visitor should know it before deciding the page is broken.",
      "Our test browser also reached only the first level and saw no control instructions on screen, which is why the controls in this article come from the publisher's written instruction rather than from the game's own display."
     ]
    },
@@ -141,9 +141,9 @@
     ]
    },
    {
-    "h2": "Le chargement mesuré : environ 75 secondes",
+    "h2": "Le chargement lors d'une visite : environ 75 secondes",
     "p": [
-     "Le chargement a été mesuré de notre côté : environ 75 secondes entre l'ouverture du cadre et l'apparition du jeu. C'est une longue attente, et le visiteur doit le savoir avant de conclure que la page est cassée.",
+     "Le chargement a été chronométré lors d'une visite, de notre côté : environ 75 secondes entre l'ouverture du cadre et l'apparition du jeu. C'est une longue attente, et le visiteur doit le savoir avant de conclure que la page est cassée.",
      "Notre navigateur de test n'a d'ailleurs atteint que le premier niveau et n'a vu aucune instruction à l'écran : c'est pourquoi les commandes de cet article viennent de l'instruction écrite de l'éditeur et non de l'affichage du jeu."
     ]
    },

@@ -99,9 +99,9 @@
     ]
    },
    {
-    "h2": "What we measured",
+    "h2": "One visit, timed",
     "p": [
-     "We opened the game and measured it. Before the title screen a video ad covers the whole frame and closes by itself after about 30 seconds, and the title screen appeared about 38 seconds after the page opened. So most of the wait is the entry ad, and a frame that is covered at the start is normal rather than a broken page.",
+     "We opened the game once and timed what happened. Before the title screen a video ad covers the whole frame and closes by itself after about 30 seconds, and the title screen appeared about 38 seconds after the page opened. So most of the wait is the entry ad, and a frame that is covered at the start is normal rather than a broken page.",
      "From the title screen to the SHOP screen took about 7 seconds, and from SHOP to the first level about 7 more. The game frame in the browser we used was 1280 by 720, and all of the play happens inside that frame.",
      "Nothing here should be read as a promise that the game is free of advertising. The only claim this page makes is that the game itself is free to play in the browser, which is what the publisher offers."
     ]
@@ -173,9 +173,9 @@
     ]
    },
    {
-    "h2": "Ce que nous avons mesuré",
+    "h2": "Une visite, chronométrée",
     "p": [
-     "Nous avons ouvert le jeu et l'avons mesuré. Avant l'écran titre, une publicité vidéo couvre tout le cadre et se ferme d'elle-même au bout d'environ 30 secondes, et l'écran titre est apparu environ 38 secondes après l'ouverture de la page. L'essentiel de l'attente est donc la publicité d'entrée, et un cadre couvert au départ est normal, pas une page cassée.",
+     "Nous avons ouvert le jeu une fois et chronométré ce qui se passait. Avant l'écran titre, une publicité vidéo couvre tout le cadre et se ferme d'elle-même au bout d'environ 30 secondes, et l'écran titre est apparu environ 38 secondes après l'ouverture de la page. L'essentiel de l'attente est donc la publicité d'entrée, et un cadre couvert au départ est normal, pas une page cassée.",
      "De l'écran titre à l'écran SHOP, il a fallu environ 7 secondes, et de SHOP au premier niveau environ 7 de plus. Le cadre du jeu dans le navigateur que nous avons utilisé faisait 1280 sur 720, et tout le jeu se passe à l'intérieur de ce cadre.",
      "Rien ici ne doit se lire comme la promesse que le jeu est sans publicité. La seule affirmation de cette page est que le jeu se joue gratuitement dans le navigateur, ce que l'éditeur propose."
     ]
@@ -363,5 +363,5 @@
    ]
   ]
  },
- "notes": "Shared fields plus en/fr from the other writer, and ar written by the night-shift writer. Publisher facts: gamemonetize.com/mini-huggy-2-player-game, by FBK, 2 Player and Arcade, 800x600, published 7 Nov 2022, instructions WASD + arrow keys with mobile touch and a double jump, description naming the forest, zombies, traps, gold for costumes, and the key and door both players must reach. Measured 2026-12-14 on the GameMonetize embed: a video ad covers the frame before the title screen and closes itself in about 30s, the title screen appeared about 38s after the page opened, Play opens a SHOP screen with the gold counter at 0 and two characters with arrows and Okay buttons, Level 1 shows coins in threes, spikes, a key, a door on the right, a green creature, a green cross pickup, a SHOP button and a pause button, and the counter under LEVEL 1 is the coin count. A played round moved both characters right and the counter went 0 to 9. A second full-frame ad appeared mid-level and stayed over 45s with no visible close; clicking it restarted Level 1 with the counter back at 0. The ad video did not autoplay in the browser used, so the page does not claim it never closes by itself. The Arabic states these measurements; it never claims the game is ad-free. | EN/FR rewritten 2026-12-14 to match the Arabic page section for section, including the measured entry ad, the 38 second title screen, the 7 second steps, the SHOP counter and the played round."
+ "notes": "Shared fields plus en/fr from the other writer, and ar written by the night-shift writer. Publisher facts: gamemonetize.com/mini-huggy-2-player-game, by FBK, 2 Player and Arcade, 800x600, published 7 Nov 2022, instructions WASD + arrow keys with mobile touch and a double jump, description naming the forest, zombies, traps, gold for costumes, and the key and door both players must reach. Measured 2026-12-14 on the GameMonetize embed: a video ad covers the frame before the title screen and closes itself in about 30s, the title screen appeared about 38s after the page opened, Play opens a SHOP screen with the gold counter at 0 and two characters with arrows and Okay buttons, Level 1 shows coins in threes, spikes, a key, a door on the right, a green creature, a green cross pickup, a SHOP button and a pause button, and the counter under LEVEL 1 is the coin count. A played round moved both characters right and the counter went 0 to 9. A second full-frame ad appeared mid-level and stayed over 45s with no visible close; clicking it restarted Level 1 with the counter back at 0. The ad video did not autoplay in the browser used, so the page does not claim it never closes by itself. The Arabic states these measurements; it never claims the game is ad-free. | EN/FR rewritten 2026-12-14 to match the Arabic page section for section, including the measured entry ad, the 38 second title screen, the 7 second steps, the SHOP counter and the played round. | EN/FR wording: the timed numbers come from one visit by our team, so the section is titled as one visit and not as a measurement."
 }
