@@ -6,10 +6,10 @@
   "shooting": 21,
   "two-player": 12,
   "sports": 26,
-  "arcade": 186,
+  "arcade": 187,
   "racing": 20,
   "strategy": 12,
-  "all": 498
+  "all": 499
  },
  "games": [
   {
@@ -9209,6 +9209,24 @@
     "en": "Crazy Office Fight: Punch the Boss",
     "ar": "Crazy Office Fight: Punch the Boss",
     "fr": "Crazy Office Fight: Punch the Boss"
+   }
+  },
+  {
+   "slug": "spin-rush",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Spin Rush: a 3D tunnel runner with two modes | Box Games",
+    "ar": "Spin Rush: جري ثلاثي الأبعاد في نفق بوضعين | بوكس جيمز",
+    "fr": "Spin Rush : une course 3D dans un tunnel, deux modes | Box Games"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Spin Rush",
+    "ar": "Spin Rush",
+    "fr": "Spin Rush"
    }
   }
  ]
