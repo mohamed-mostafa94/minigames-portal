@@ -2974,7 +2974,8 @@
    "input": null,
    "published_at": "2026-12-13T08:09:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "noindex_hold": true
   },
   {
    "slug": "gravity-merge",
@@ -3026,7 +3027,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "noindex_hold": true
   },
   {
    "slug": "guilty-sniper",
@@ -6445,7 +6447,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "noindex_hold": true
   },
   {
    "slug": "trick-shot-world-challenge",
