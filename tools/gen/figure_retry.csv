@@ -2,3 +2,4 @@ slug,reason,date
 bomber-friends,"multiplayer: Play Now stuck on Trying to join game, gameplay unreachable; start-screen figure in place",2026-12-14
 bushman-bamboo,GamePix pre-roll ad stalls with a frozen "Ad will be closed in 31 secs" countdown and SKIP does nothing (two fresh loads),2026-12-14
 captain-space,keyboard-only: title screen asks for SPACE and nothing else; click and a synthetic Space keydown inside the game frame do not start it,2026-12-14
+cerkio,"GameMonetize pre-roll ad never clears: black frame with a 31-second countdown that resets and an inert SKIP, across four fresh loads; the game frame never gets its canvas",2026-12-14
