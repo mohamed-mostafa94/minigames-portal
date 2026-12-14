@@ -67,5 +67,73 @@
    "ar": "Jawahir 2026 لعبة مطابقة جواهر مجانية بتتلعب في المتصفح، من غير تنزيل ومن غير حساب. لعب حقيقي على لوح 8×8: بدّل جواهر متجاورة، وصفّي تلاتة أو أكتر، فيتمسح اللوح وينزل بدالهم.",
    "fr": "Jawahir 2026 est un jeu de match 3 gratuit dans le navigateur, sans téléchargement ni compte. Du jeu réel sur un plateau 8x8 : échangez deux gemmes voisines, alignez-en trois ou plus, et le plateau s'efface et retombe."
   }
+ },
+ "box-games-sudoku": {
+  "title": {
+   "en": "Sudoku 2026 - Full 9x9 Puzzle Solve, No Commentary",
+   "ar": "Sudoku 2026 - Full 9x9 Puzzle Solve, No Commentary",
+   "fr": "Sudoku 2026 - Full 9x9 Puzzle Solve, No Commentary"
+  },
+  "embed_url": "https://www.youtube-nocookie.com/embed/bvq0gGwXl5E",
+  "content_url": "https://www.youtube.com/watch?v=bvq0gGwXl5E",
+  "thumbnail": "https://i.ytimg.com/vi/bvq0gGwXl5E/maxresdefault.jpg",
+  "upload_date": "2026-12-14",
+  "duration": "PT5M34S",
+  "description": {
+   "en": "Sudoku 2026 from Box Games: a full 9x9 grid solved from the first number to the last, no commentary.",
+   "ar": "سودوكو 2026 من بوكس جيمز: شبكة 9×9 كاملة بتتحل من أول رقم لآخر رقم، من غير تعليق.",
+   "fr": "Sudoku 2026 de Box Games : une grille 9x9 complète résolue du premier chiffre au dernier, sans commentaire."
+  }
+ },
+ "alnaji": {
+  "title": {
+   "en": "Zombie War 2026 - Full Gameplay, Level 1 Waves (No Commentary)",
+   "ar": "Zombie War 2026 - Full Gameplay, Level 1 Waves (No Commentary)",
+   "fr": "Zombie War 2026 - Full Gameplay, Level 1 Waves (No Commentary)"
+  },
+  "embed_url": "https://www.youtube-nocookie.com/embed/oU0TVB-kv4w",
+  "content_url": "https://www.youtube.com/watch?v=oU0TVB-kv4w",
+  "thumbnail": "https://i.ytimg.com/vi/oU0TVB-kv4w/maxresdefault.jpg",
+  "upload_date": "2026-12-14",
+  "duration": "PT5M31S",
+  "description": {
+   "en": "Zombie War 2026 from Box Games: the level 1 waves played through, no commentary.",
+   "ar": "حرب الزومبي 2026 من بوكس جيمز: موجات المستوى الأول كاملة، من غير تعليق.",
+   "fr": "Zombie War 2026 de Box Games : les vagues du niveau 1 jouées en entier, sans commentaire."
+  }
+ },
+ "arrowmiz": {
+  "title": {
+   "en": "Arrow Maze 2026 – Real Gameplay, No Commentary | Box Games",
+   "ar": "Arrow Maze 2026 – Real Gameplay, No Commentary | Box Games",
+   "fr": "Arrow Maze 2026 – Real Gameplay, No Commentary | Box Games"
+  },
+  "embed_url": "https://www.youtube-nocookie.com/embed/q_2qUs3m3DY",
+  "content_url": "https://www.youtube.com/watch?v=q_2qUs3m3DY",
+  "thumbnail": "https://i.ytimg.com/vi/q_2qUs3m3DY/maxresdefault.jpg",
+  "upload_date": "2026-12-14",
+  "duration": "PT4M36S",
+  "description": {
+   "en": "Arrow Maze 2026 from Box Games: real gameplay, no commentary.",
+   "ar": "متاهة الأسهم 2026 من بوكس جيمز: لعب حقيقي، من غير تعليق.",
+   "fr": "Arrow Maze 2026 de Box Games : du jeu réel, sans commentaire."
+  }
+ },
+ "snake": {
+  "title": {
+   "en": "Snake – Real Gameplay, No Commentary | Box Games",
+   "ar": "Snake – Real Gameplay, No Commentary | Box Games",
+   "fr": "Snake – Real Gameplay, No Commentary | Box Games"
+  },
+  "embed_url": "https://www.youtube-nocookie.com/embed/KiRmO7CHq7M",
+  "content_url": "https://www.youtube.com/watch?v=KiRmO7CHq7M",
+  "thumbnail": "https://i.ytimg.com/vi/KiRmO7CHq7M/maxresdefault.jpg",
+  "upload_date": "2026-12-14",
+  "duration": "PT7M3S",
+  "description": {
+   "en": "Snake from Box Games: real gameplay, no commentary.",
+   "ar": "سنيك من بوكس جيمز: لعب حقيقي، من غير تعليق.",
+   "fr": "Snake de Box Games : du jeu réel, sans commentaire."
+  }
  }
 }
