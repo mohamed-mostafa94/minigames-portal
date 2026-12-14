@@ -95,6 +95,9 @@ STYLE = (
     'border:1px solid var(--line);border-radius:14px;overflow:hidden}'
     '.gvid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}'
     '.gvid-t{margin:8px 2px 0;font-size:15px;line-height:1.45;color:var(--txt);font-weight:700}'
+    # On a phone the frame takes the whole column: the page's own 16px side padding is given
+    # back, so the video is as wide as the screen and not one pixel wider (owner, 14 December).
+    '@media (max-width:820px){.gvid{width:calc(100% + 24px);max-width:none;margin-inline:-12px}}'
     '</style>'
 )
 ALLOW = ("accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; "
