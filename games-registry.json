@@ -45,7 +45,7 @@
    "input": null,
    "published_at": null,
    "reason": "unverified: will not be published",
-   "note": null,
+   "note": "Arabic copy now measures 656 words, above the 550-word bar, so the word-count defect is gone. The remaining defect is the controls: the tester could not confirm them, so they stay recorded as unconfirmed and the game is not published on the assumption that they work.",
    "provider_id": "93608",
    "embed": "https://html5.gamemonetize.co/0dejdluy1ldec186meq2f2g8gy6zwtjw/"
   },
