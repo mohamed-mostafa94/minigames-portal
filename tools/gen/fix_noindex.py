@@ -42,7 +42,15 @@ def held_slugs():
     """
     if not HOLD.exists():
         return {}
-    return {k: v for k, v in json.loads(HOLD.read_text(encoding="utf-8")).get("held", {}).items()}
+    data = json.loads(HOLD.read_text(encoding="utf-8"))
+    # Two kinds of hold, both hidden: a decision (the game does not start, too many ads,
+    # desktop only) and a content hold (short or missing a language). The second kind is
+    # released by debt_check.py the moment the page passes the gate, so it must count here
+    # until then, otherwise a held page could earn the index by being hidden.
+    out = dict(data.get("held", {}))
+    for slug, reason in (data.get("content_holds") or {}).items():
+        out.setdefault(slug, reason)
+    return out
 
 
 def set_robots(path, value):

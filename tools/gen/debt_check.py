@@ -24,6 +24,7 @@ import preflight  # noqa: E402
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("en", "ar", "fr")
 FILES = ("word_debt.json", "missing_lang_debt.json")
+HOLD = pathlib.Path(__file__).resolve().parent / "noindex_hold.json"
 
 
 def state(slug):
@@ -61,6 +62,24 @@ def main():
             for s in hits:
                 pages.pop(s, None)
             p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    # A content hold says "hidden because the page is short or missing a language".
+    # Once that stops being true the hold has no reason left, and a hold nobody revisits
+    # is how five finished pages sat hidden after their text was written. Holds that record
+    # a decision (the game does not start, ads, desktop only) live under "held" and are
+    # never touched here.
+    if HOLD.exists():
+        data = json.loads(HOLD.read_text(encoding="utf-8"))
+        content = data.get("content_holds") or {}
+        released = [s for s in sorted(content) if earned(s)]
+        if released:
+            stale.extend(("content_holds", s) for s in released)
+            if not check:
+                for s in released:
+                    content.pop(s, None)
+                data["content_holds"] = content
+                HOLD.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
+                                encoding="utf-8")
 
     if stale:
         verb = "stale" if check else "removed"
