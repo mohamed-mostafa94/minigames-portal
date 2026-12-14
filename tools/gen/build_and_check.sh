@@ -45,3 +45,6 @@ python3 tools/gen/audit_schema.py --fix
 python3 tools/gen/audit_schema.py
 python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py
+# The player frame must match the size the game's own link declares. This runs last because it
+# reads the built pages: a game that loads inside bars looks fine in every other check.
+python3 tools/gen/frame_guard.py --strict

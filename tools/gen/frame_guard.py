@@ -65,6 +65,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--slugs', nargs='*')
     ap.add_argument('--json', action='store_true')
+    ap.add_argument('--strict', action='store_true',
+                    help='exit 2 when a page could not be measured (default: report the count, exit 0)')
     args = ap.parse_args()
     rows, unreadable = [], 0
     for lang, base in OUT.items():
@@ -91,7 +93,7 @@ def main():
               % (len(rows), len(bad), unreadable))
     if bad:
         return 1
-    if unreadable:
+    if unreadable and args.strict:
         return 2
     return 0
 
