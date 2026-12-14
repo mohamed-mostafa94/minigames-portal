@@ -1,0 +1,108 @@
+{
+ "slug": "sweet-match-puzzle",
+ "name": "Sweet Match Puzzle",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/sweet-match-puzzle-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/sweet-match-puzzle-240.webp",
+  "120": "/assets/icons/v2/sweet-match-puzzle-120.webp"
+ },
+ "lede": {
+  "ar": "Sweet Match Puzzle لعبة مطابقة حلوى من نوع Match-3: لوح 6×6، وعشرون حركة لكل مستوى، وهدفان تجمعهما قبل أن تنفد الحركات. تعمل في المتصفح بمقاس 1280 في 720، لكن قبل أن تلعب إعلانًا عند الدخول وإعلانًا آخر عند ضغط PLAY وإعلانًا ثالثًا عند بداية كل مستوى."
+ },
+ "controls": {
+  "ar": [
+   "اسحب أو اضغط قطعتين متجاورتين لمطابقة ثلاث",
+   "على الحاسب: اضغط أو اسحب بالفأرة. وعلى الجوال: اسحب بالإصبع. والأزرار: من 1 إلى 6 لتعزيزات القوة، وH للتلميح، وM لكتم الصوت."
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Sweet Match Puzzle: مطابقة حلوى في 6×6 | بوكس جيمز",
+   "description": "لعبة Match-3 بعشرين حركة لكل مستوى وهدفين تجمعهما، مع صندوق حظ ومؤشر حظ في نهاية المستوى. 1280×720 في المتصفح، مع إعلان عند الدخول وإعلان عند بداية كل مستوى."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Sweet Match Puzzle",
+    "p": [
+     "لعبة مطابقة حلوى تنشرها GameMonetize وتصنّفها Puzzle وHypercasual. يقول وصف الناشر إنها سلسلة مطابقة عبر 11 عالم حلوى ومئات المستويات المصنوعة يدويًا، بتسعة أشكال لوح منها Candy Heart وTwin Towers وSugar Diamond وHourglass وساحات Grand 8x8، وإن مطابقة أربع أو خمس قطع تصنع تعزيزات: Winged Jelly Flyers وTwin Rockets وSugar Bombs بمقاس 3×3 وColor Ray Wands.",
+     "والمستوى الأول يبدأ فورًا بلا شرح طويل: لوح 6×6 وعشرون حركة وهدفان. وتعمل داخل إطار هذه الصفحة بمقاس 1280 في 720، بلا تنزيل وبلا حساب."
+    ]
+   },
+   {
+    "h2": "الإعلانات والتحميل، بالقياس",
+    "p": [
+     "هذه اللعبة أكثر إعلانات في البداية من معظم ما جرّبناه. أول ما يفتح الإطار يظهر إعلان فيديو، ثم شاشة تحميل داخلية تقرأ «Opening Sweet Wonderland… 65%»، ثم شاشة عنوان فيها زر PLAY. اضغط PLAY فيظهر إعلان فيديو ثانٍ قبل أن تصل إلى اللوح.",
+     "ثم في كل مستوى جديد إعلان آخر: بعد المستوى الأول ضغطنا Next Level فظهر إعلان بعدّاد يقرأ «Ad will be closed in 25 secs» مع زر SKIP، ثم ظهر لوح المستوى الثاني.",
+     "وزمن التحميل مقيس: نحو 35 إلى 45 ثانية من فتح الإطار إلى أول حركة، والإعلانان داخل هذه المدة. فمن يريد تجربة سريعة يعرف أنه يدفع إعلانين قبل أن يلمس الحلوى، وإعلانًا عند كل مستوى."
+    ]
+   },
+   {
+    "h2": "أول جولة، كما حدثت",
+    "p": [
+     "المستوى الأول: في الأعلى شريط «LV.1» و«20 MOVES»، وتحته هدفان مكتوب تحت كل منهما «0/6»: قلب أحمر وقطرة عسل. وعلى اليسار «5/5» قلوب حياة في شريط أحمر. وعلى اللوح 6×6 من الحلوى، ودائرة ذهبية تحيط بقطعتين متجاورتين، وفقاعة تلميح تقول «Swipe glowing candies to match 3!» مع زر OK.",
+     "سحبت القطعتين المعلَّمتين سحبًا أفقيًا. النتيجة جاءت أسرع مما توقعت: ظهرت شاشة «SWEET VICTORY! LEVEL 1 COMPLETE!» بثلاث نجوم، وفيها «20 Moves Left +6,800» و«FINAL TOTAL SCORE 13,335» و«Reward: +3 Coins»، وشارة إنجاز صغيرة أعلى الشاشة تقول «+2 Cascade Master».",
+     "أي أن المستوى الأول يقع بحركة واحدة إذا اتبعت التلميح: التلميح لا يعلّمك كيف تلعب فقط، بل يعطيك الحركة الفائزة. هذا ليس عيبًا في لعبة تعليمية، لكن من يبحث عن تحدٍّ من أول دقيقة لن يجده في المستوى الأول."
+    ]
+   },
+   {
+    "h2": "صندوق الحظ ومؤشر الحظ",
+    "p": [
+     "على يمين شاشة الفوز لوحة تستحق الانتباه: عنوانها «ROYAL BONUS CHEST + LUCK METER»، وتحتها «+1 Free 3×3 Bomb Included!» مع عدّاد «+15»، وشريط مضاعفات فيه 2× و3× و5× و3× و2×، وزر مكتوب عليه «Stop at 3× ➔ +15 + 3×3 Bomb!».",
+     "هذا ليس مجرد «مكافأة»: كلمة LUCK صريحة، والآلية تعتمد على التوقف عند مضاعف معيّن، وهذا شكل صندوق حظ. فالزائر يستحق أن يعرف قبل أن يبدأ أن اللعبة فيها هذا العنصر، لا أن يكتشفه بعد أول فوز.",
+     "وفي أسفل الشاشة زرّان: «Next Level (+3 Coins)» و«Return to Map (+3 Coins)». والعملات التي رأيناها كلها مكافآت على إتمام المستويات."
+    ]
+   },
+   {
+    "h2": "المستوى الثاني وأهدافه",
+    "p": [
+     "بعد الإعلان ظهر المستوى الثاني: «LV.2» و«20 MOVES» وهدفان مكتوب تحت كل منهما «0/8» بدل «0/6»، وأيقونة تعزيز على شكل قنبلة 💣 في الشريط العلوي.",
+     "وسحبت فيه زوجين أفقيين. الحلوى تبدّلت مكانها لكن العدّاد بقي «20 MOVES» والأهداف بقيت «0/8». فالذي فهمناه أن السحب الذي لا يصنع مطابقة لا يخصم حركة، وهذا يغيّر طريقة اللعب: يمكنك أن تجرّب بهدوء، والحركة تُحسب عند المطابقة لا عند اللمس.",
+     "وحاولت سحبًا رأسيًا فلم يتسجل عندنا في هذا الاختبار، بينما السحب الأفقي عمل. لا نستنتج من ذلك أن اللعبة لا تقبل السحب الرأسي؛ قد يكون خطأ في إحداثياتنا نحن، فنقولها كملاحظة اختبار لا كخاصية."
+    ]
+   },
+   {
+    "h2": "التحكم واللوح",
+    "p": [
+     "التحكم كما يسرده الناشر سطر واحد: بالفأرة أو اللمس اضغط أو اسحب قطعتين متجاورتين لمطابقة ثلاث أو أكثر. وفي الحاسب أزرار من 1 إلى 6 لتعزيزات القوة، وH للتلميح، وM لكتم الصوت.",
+     "واللوح 6×6 في المستويين اللذين رأيناهما، وليس بأشكال التسعة التي يذكرها الوصف؛ تلك الأشكال تخص مستويات لاحقة لم نصل إليها."
+    ]
+   },
+   {
+    "h2": "ما لم نصل إليه",
+    "p": [
+     "لم نرَ العوالم الأحد عشر ولا التعزيزات الأربعة ولا العوائق التي يسميها الوصف (Stuffed Waffles وGlacier Ice وCaramel Locks وSpreading Fudge وGolden Collector Donuts وFiesta Pinatas)، ولا وضع Swirl Sprint الموقوت ولا Candy Quest Pass.",
+     "ووصف الناشر على صفحة المصدر مقطوع عند «…with full English an» مع رابط «Read more..»، فلم نقرأ بقيته. وكل ما هو منقول عن الوصف مكتوب هنا على أنه وصف، وكل ما هو من تجربة مكتوب على أنه تجربة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد لعبة مطابقة بسيطة بجلسة قصيرة: عشرون حركة، هدفان، ولوح واضح. وتناسب من يلعب على الجوال لأن السحب بالإصبع هو التحكم الأساسي.",
+     "ولا تناسب من يكره الإعلانات المتكررة، لأن الإيقاع هنا إعلان عند الدخول وإعلان عند التشغيل وإعلان عند كل مستوى. ولا تناسب من يريد لعبًا بلا عناصر حظ، لأن صندوق الحظ ومؤشره جزء من شاشة الفوز."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   ["هل Sweet Match Puzzle مجانية؟", "نعم. تعمل في المتصفح داخل إطار هذه الصفحة بمقاس 1280 في 720، بلا تنزيل وبلا حساب."],
+   ["كم إعلانًا قبل أن ألعب؟", "إعلانان: واحد عند فتح الإطار وواحد عند ضغط PLAY. وبعد ذلك إعلان عند بداية كل مستوى، وقد رأيناه بعدّاد «Ad will be closed in 25 secs» مع زر SKIP."],
+   ["كم يستغرق التحميل؟", "نحو 35 إلى 45 ثانية من فتح الإطار إلى أول حركة على اتصالنا، والإعلانان داخل هذه المدة."],
+   ["هل فيها صندوق حظ؟", "نعم. شاشة الفوز فيها «ROYAL BONUS CHEST + LUCK METER» وشريط مضاعفات وزر «Stop at 3×». وهي ميكانيكا حظ صريحة ومكتوبة على الشاشة."],
+   ["هل تُشترى العملات بفلوس حقيقية؟", "لم نتأكد. رأينا عملات تُمنح كمكافأة على إتمام المستوى (+3)، ولم نرَ متجرًا ولا سعرًا بعملة حقيقية في الشاشات التي وصلنا إليها."],
+   ["هل السحب الذي لا يطابق يخصم حركة؟", "في تجربتنا على المستوى الثاني لم يخصم: بقي العدّاد على 20 بعد سحبين بلا مطابقة."],
+   ["هل جرّبتم اللعبة؟", "نعم، لعبنا المستوى الأول حتى الفوز والمستوى الثاني حتى أول سحبات. ولم نصل إلى ما بعد المستوى الثاني."]
+  ]
+ },
+ "notes": "Arabic-only block under the split agreed with main. Publisher facts from gamemonetize.com/sweet-match-puzzle-game (embed 43kay3nhng996175n1e734dc2wulnapf, size 1280x720, category Hypercasual and Puzzle, tags Arcade/Candy/Casual/Color/Match 3/Match-3/Match3/Mobile/Puzzle, published Thu Dec 03 2026, instructions mouse or touch click/swipe adjacent candies plus keys 1-6 power boosters, H hint, M mute, description naming 11 candy worlds, 9 board shapes, four match-4/5 power-ups, six obstacles, Candy Quest Pass, Swirl Sprint and 3-Win Streak, and the description truncated on the page at 'with full English an'). Our own frames on 2026-12-14 between 10:07 and 10:20: entry ad, internal loading screen reading Opening Sweet Wonderland 65%, title screen, a second video ad after PLAY, level 1 board with LV.1, 20 MOVES, two 0/6 goals, 5/5 lives and the tutorial tooltip, a victory screen showing 20 Moves Left +6,800, FINAL TOTAL SCORE 13,335, Reward +3 Coins, the +2 Cascade Master badge, ROYAL BONUS CHEST + LUCK METER with the 2x/3x/5x multiplier track and the Stop at 3x button, Next Level and Return to Map buttons, a level-start ad reading Ad will be closed in 25 secs with SKIP, and the level 2 board with two 0/8 goals and a bomb booster. A non-matching horizontal swipe did not spend a move in our test and a vertical drag did not register; both are reported as test observations, not as game properties. Real-money purchase was not established: no shop or real-currency price appeared in the screens we reached."
+}
