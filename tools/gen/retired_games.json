@@ -28,5 +28,9 @@
   "date": "2026-12-13",
   "reason": "Owner decision: removed from the site together with the other holiday-themed games.",
   "redirect": "/category/arcade/"
+ },
+ "veg2f874uzu82mvtikks8arw746amvwa": {
+  "date": "2026-12-14",
+  "reason": "Renamed to sunleaf before the page was ever reachable: the slug was the GameMonetize hash, not the game name. Same game, same block, new address; the hash URL was never live."
  }
 }

@@ -1,5 +1,5 @@
 {
- "slug": "veg2f874uzu82mvtikks8arw746amvwa",
+ "slug": "sunleaf",
  "name": "Sunleaf: The Stolen Sun",
  "publisher": "Mapi",
  "category": "Arcade",
@@ -8,11 +8,11 @@
   1280,
   720
  ],
- "embed": "https://html5.gamemonetize.co/veg2f874uzu82mvtikks8arw746amvwa/?gamedomain=https://boxgames.online/",
- "og_image": "https://boxgames.online/assets/shots/veg2f874uzu82mvtikks8arw746amvwa-1-v1.webp",
+ "embed": "https://html5.gamemonetize.co/sunleaf/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/sunleaf-1-v1.webp",
  "icon": {
-  "240": "/assets/icons/v2/veg2f874uzu82mvtikks8arw746amvwa-240.webp",
-  "120": "/assets/icons/v2/veg2f874uzu82mvtikks8arw746amvwa-120.webp"
+  "240": "/assets/icons/v2/sunleaf-240.webp",
+  "120": "/assets/icons/v2/sunleaf-120.webp"
  },
  "lede": {
   "en": "Sunleaf: The Stolen Sun is a pixel platformer: you walk a small hero across a sunlit island, jumping crates and dodging shield-carrying goblins, on a world map that leads stage by stage. It runs in the browser, landscape, and it plays with the keyboard on a computer or with on-screen buttons on a phone.",
