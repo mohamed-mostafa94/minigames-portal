@@ -56,6 +56,7 @@ def main():
             "assigned_to": old.get("assigned_to"),
             "tested_at": old.get("tested_at"),
             "tested_by": old.get("tested_by"),
+            "input": old.get("input"),
             "published_at": old.get("published_at"),
             "reason": old.get("reason") if old.get("status") == "rejected" else None,
         }
@@ -69,6 +70,7 @@ def main():
             "assigned_to": None,
             "tested_at": old.get("tested_at"),
             "tested_by": old.get("tested_by"),
+            "input": old.get("input"),
             "published_at": old.get("published_at"),
             "reason": rec.get("reason"),
         }
@@ -96,6 +98,7 @@ def main():
             "assigned_at": since if status == "assigned" else None,
             "tested_at": old.get("tested_at"),
             "tested_by": old.get("tested_by"),
+            "input": old.get("input"),
             "published_at": old.get("published_at"),
             "reason": old.get("reason"),
             "provider_id": c.get("id"),
@@ -116,7 +119,7 @@ def main():
                       "assigned returns to available after ASSIGN_HOURS. passed means a tester played it: "
                       "the visitor can actually control the game within 120 seconds; a menu, a title screen "
                       "or an open popup is not play, and a game whose controls need a keyboard and ignore "
-                      "mouse or tap is failed. Categories are the eight the site uses."),
+                      "mouse or tap is failed. One timeout is not evidence: it has to repeat on a clean lease, or the cause has to be visible in the game. Categories are the eight the site uses."),
             "categories": list(CATS),
             "counts": counts,
             "games": sorted(games.values(), key=lambda g: (g["status"], g["slug"])),
