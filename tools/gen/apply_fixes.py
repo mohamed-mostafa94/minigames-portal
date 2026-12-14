@@ -21,6 +21,8 @@ CAP = (
     ".stage{width:min(100%,calc(min(84vh,1000px) * var(--garr,1.3333)))!important;justify-self:center!important}\n"
     ".stage-frame{width:100%!important;height:auto!important;aspect-ratio:var(--gar,16/9)!important;max-height:84dvh!important}\n"
     ".poster-veil{background:linear-gradient(rgba(13,7,36,.42),rgba(13,7,36,.68))!important}\n"
+    "/* lift our label block clear of the game's own built-in text (TAP TO PLAY) */\n"
+    ".poster .play-circle{margin-top:-46px!important}\n"
     "</style>\n"
 )
 
