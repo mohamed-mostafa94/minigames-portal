@@ -11,10 +11,10 @@
   "two-player"
  ],
  "counts": {
-  "published": 500,
+  "published": 501,
   "rejected": 14,
   "passed": 7,
-  "available": 4
+  "available": 3
  },
  "games": [
   {
@@ -43,24 +43,9 @@
    "tested_by": "boxgames tester B",
    "input": null,
    "published_at": null,
-   "reason": "unverified: needs a re-test under the 120 second play criterion",
+   "reason": "unverified: will not be published",
    "provider_id": "93608",
    "embed": "https://html5.gamemonetize.co/0dejdluy1ldec186meq2f2g8gy6zwtjw/"
-  },
-  {
-   "slug": "sweet-match-puzzle",
-   "title": "Sweet Match Puzzle",
-   "category": "puzzle",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T09:44:12+02:00",
-   "tested_by": "boxgames tester B",
-   "input": null,
-   "published_at": null,
-   "reason": "unverified: needs a re-test under the 120 second play criterion",
-   "provider_id": "93603",
-   "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/"
   },
   {
    "slug": "war-tank-strategy-game",
@@ -73,7 +58,7 @@
    "tested_by": null,
    "input": null,
    "published_at": null,
-   "reason": "unverified: needs a re-test under the 120 second play criterion",
+   "reason": "unverified: will not be published",
    "provider_id": "pi8d420dgd3gin6po7ftf2a31o08eai3",
    "embed": "https://html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3/"
   },
@@ -108,21 +93,6 @@
    "embed": "https://html5.gamemonetize.co/f5y1pd9aijdw8f3a7ao0gwn6id5doavj/"
   },
   {
-   "slug": "draw-the-bridge-2",
-   "title": "Draw The Bridge 2",
-   "category": "puzzle",
-   "status": "passed",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T10:07:18+02:00",
-   "tested_by": "boxgames game tester",
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "provider_id": "85004",
-   "embed": "https://html5.gamemonetize.co/6y3h74r6x7qfxs18sof8ja02pokbxar2/"
-  },
-  {
    "slug": "mini-huggy-2-player",
    "title": "Mini Huggy - 2 Player",
    "category": "two-player",
@@ -151,6 +121,21 @@
    "reason": null,
    "provider_id": "94116",
    "embed": "https://html5.gamemonetize.co/tjvujf35zdpw9js15rwa2tln2gv0dp6y/"
+  },
+  {
+   "slug": "sweet-match-puzzle",
+   "title": "Sweet Match Puzzle",
+   "category": "puzzle",
+   "status": "passed",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": "2026-12-14T10:20:37+02:00",
+   "tested_by": "boxgames tester B",
+   "input": "touch",
+   "published_at": null,
+   "reason": null,
+   "provider_id": "93603",
+   "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/"
   },
   {
    "slug": "void-shroud",
@@ -1716,6 +1701,18 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-13T07:38:04+02:00",
+   "reason": null
+  },
+  {
+   "slug": "draw-the-bridge-2",
+   "title": "Draw The Bridge 2",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T10:07:18+02:00",
+   "tested_by": "boxgames game tester",
+   "input": null,
+   "published_at": null,
    "reason": null
   },
   {
