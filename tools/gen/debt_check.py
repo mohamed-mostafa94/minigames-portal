@@ -81,6 +81,21 @@ def main():
                 HOLD.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
                                 encoding="utf-8")
 
+    # A decision hold is not supposed to expire, but some of them were written with a
+    # condition in the reason ("held until en, fr and the figures exist"). That condition
+    # can come true, and a hold that reads as a decision then sits there for ever because
+    # nothing measures it. This does not release them - a decision stays a decision - it
+    # prints them so the condition is read by someone.
+    if HOLD.exists():
+        data = json.loads(HOLD.read_text(encoding="utf-8"))
+        markers = ("until", "pending", "waiting", "once ", "as soon as", "لحد", "حتى", "بانتظار")
+        for slug, reason in sorted((data.get("held") or {}).items()):
+            low = reason.lower()
+            if any(m in low for m in markers):
+                print("debt CONDITIONAL: %s is held as a decision but its reason names a "
+                      "condition - read it, and if the condition is met it belongs in "
+                      "content_holds: %s" % (slug, reason[:160]))
+
     if stale:
         verb = "stale" if check else "removed"
         for name, s in stale:
