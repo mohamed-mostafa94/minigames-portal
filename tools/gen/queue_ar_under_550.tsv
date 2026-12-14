@@ -6,8 +6,6 @@
 # hold = do not touch. thin-family-hold: empty-article pages waiting on
 # Mohamed's keep-or-drop decision; expanding those with filler is the failure mode.
 slug	ar_words	en_words	gap	hold
-candy-buff	500	726	50	
-mob-control	502	747	48	
 undead-crate-boy	502	719	48	
 santa-run	506	704	44	
 coin-merge-machine	509	779	41	
