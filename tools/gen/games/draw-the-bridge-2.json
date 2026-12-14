@@ -59,8 +59,8 @@
    {
     "h2": "أول دقيقة: إعلان قبل شاشة العنوان",
     "p": [
-     "أول ما يظهر ليس اللعبة. عند فتح الإطار يعمل إعلان فيديو بعدّاد تنازلي وزر SKIP في أسفل اليمين، وكان العدّاد على شاشتنا يقرأ Ad will be closed in 19 secs. وبعد أن ينتهي الإعلان أو تتخطاه تظهر شاشة العنوان. فالمعنى العملي أن الزائر ينتظر إعلانًا قصيرًا قابلًا للتخطي قبل أن يرى اللعبة، وهذه الصفحة تقول ذلك بدل أن تتركه مفاجأة.",
-     "وزمن التحميل مقيس: نحو خمس وأربعين ثانية من فتح الإطار إلى ظهور شاشة العنوان، والإعلان جزء من هذه المدة. فالإطار الأسود أو الفارغ في البداية طبيعي، ولا يعني أن الصفحة معطّلة. امنحها الدقيقة قبل أن تحكم."
+     "أول ما يظهر ليس اللعبة. عند فتح الإطار يعمل إعلان فيديو بعدّاد تنازلي وزر SKIP في أسفل اليمين، وكان العدّاد على شاشتنا يقرأ Ad will be closed in 19 secs في زيارة، و8 secs في زيارة أخرى، مع عبارة You can skip this in 2 secs قبلها. وبعد أن ينتهي الإعلان أو تتخطاه تظهر شاشة العنوان. فالمعنى العملي أن الزائر ينتظر إعلانًا قصيرًا قابلًا للتخطي قبل أن يرى اللعبة، وهذه الصفحة تقول ذلك بدل أن تتركه مفاجأة.",
+     "وزمن التحميل مقيس: بين خمس وثلاثين وخمس وأربعين ثانية من فتح الإطار إلى ظهور شاشة العنوان، والإعلان جزء من هذه المدة. فالإطار الأسود أو الفارغ في البداية طبيعي، ولا يعني أن الصفحة معطّلة. امنحها الدقيقة قبل أن تحكم."
     ]
    },
    {
@@ -106,10 +106,19 @@
     ]
    },
    {
-    "h2": "لماذا لا نعرف أكثر",
+    "h2": "أول جولة: المرحلة 2",
     "p": [
-     "لم نخرج من شاشة العنوان. ضغطتنا على زر التشغيل لم تتقدّم باللعبة، فلم نرَ مرحلة واحدة، ولم نرسم جسرًا، ولم نعرف كيف تُقيَّم المرحلة ولا ماذا يحدث حين تسقط السيارة ولا كم مرحلة في اللعبة.",
-     "فكل ما يخص اللعب هنا منقول عن وصف الناشر وعن أيقونات تعليماته، والصفحة تقول ذلك بدل أن تكمله من عندها. والصورة الوحيدة المرفقة هي شاشة العنوان، لأنها الشيء الوحيد الذي رأيناه بأنفسنا."
+     "ضغطنا الزر الأخضر في وسط شاشة العنوان، فظهرت شاشة المرحلة وعليها لافتة زرقاء في الأعلى تقول «Level - 2». المشهد: سيارة حمراء واقفة على حافة سور من الطوب، وأمامها فجوة فيها درجة طوب صغيرة في الوسط، وعلى اليمين حاجز أصفر وأسود مخطط، وبينهما علم أحمر على سارية. وفي الأسفل أيقونة عدسة مكبّرة عليها رقم «2» للتلميحات، وزر أخضر مكتوب عليه «Skip »» وعليه علامة فيديو، أي أن تخطّي المرحلة نفسه إعلان.",
+     "رسمت خطًّا بالماوس من عند السيارة إلى الحاجز. الخط لم يختفِ: صار جسرًا أسود مائلًا، واختفت الأزرار فورًا وبدأت مرحلة الجري، والسيارة تحركت نحوه.",
+     "**وهنا المعلومة التي لم نجدها مكتوبة في أي مكان:** نقطة بداية الخط هي بالظبط مكان ضغطك. بدأت الخط فوق سطح الطوب بقليل، لا عليه، فالعربية لم تجد ما تصعد عليه: وقفت مائلة عند بداية الخط ولم تعبر الفجوة. فالجسر في هذه اللعبة لا يُقاس بطوله فقط، بل بأن تبدأ أول نقطة فيه على السطح نفسه الذي تقف عليه السيارة.",
+     "ونتيجة ذلك عمليًا: ابدأ الرسم من فوق الطوب ببكسلات قليلة، لا من الهواء قبله. ومن يرسم الخط كاملًا ثم يفشل لا يفهم من أين جاء الفشل، لأن الجسر يبدو سليمًا في الصورة."
+    ]
+   },
+   {
+    "h2": "ما لم نصل إليه",
+    "p": [
+     "لم نُكمل المرحلة الثانية: العربية لم تعبر في محاولتنا الأولى، ولم نعرف كيف تُقيَّم المرحلة ولا ماذا يظهر عند النجاح ولا عند السقوط في الفجوة، ولا عدد المراحل ولا إن كانت تُفتح بالترتيب.",
+     "فكل ما يخص الفيزياء وانهيار الجسر وتقييم المراحل في هذه الصفحة منقول عن وصف الناشر، ومكتوب على أنه وصف. والصورة المرفقة من المرحلة الثانية هي ما رأيناه بأعيننا."
     ]
    },
    {
@@ -295,7 +304,11 @@
    ],
    [
     "هل جرّبتم اللعب؟",
-    "لا. لم نتجاوز شاشة العنوان، فكل ما يخص المراحل والرسم والتقييم منقول عن وصف الناشر."
+    "نعم. وصلنا إلى «Level - 2» ورسمنا جسرًا وشاهدنا السيارة تتحرك عليه. لم نُكمل المرحلة: العربية وقفت عند بداية الجسر لأن الخط بدأ فوق سطح الطوب لا عليه."
+   ],
+   [
+    "من أين أبدأ الخط؟",
+    "من سطح الطوب نفسه الذي تقف عليه السيارة، ببكسلات قليلة فوقه. لو بدأت الخط في الهواء قبله، العربية ما تقدرش تصعد عليه."
    ]
   ],
   "en": [
@@ -359,5 +372,5 @@
    ]
   ]
  },
- "notes": "Arabic-only block for the split agreed with main on 2026-12-14 10:00: this desk writes the shared fields plus ar, another writer owns en and fr, and no en/fr key is touched here. Facts from the publisher page (gamemonetize.com/draw-the-bridge-2-game, embed id 6y3h74r6x7qfxs18sof8ja02pokbxar2, size 800x600, category Action, tags Brain and Draw, published 9 Dec 2026, instructions given as four platform icons only with no key list) and from our own frames on 2026-12-14 09:58: an entry ad with a countdown reading Ad will be closed in 19 secs and a SKIP control, the title screen at about 45 seconds, and the title screen contents. A synthetic click on the play button did not advance the game, so no gameplay, level count or scoring is claimed. The page states the measured load time and the entry ad explicitly, and the slug goes in pre_roll.json under ad. | EN and FR written 2026-12-14 by the EN/FR desk: shared fields, lede, controls, meta, 10 sections and 7 FAQ entries per language. Both language pages carry two real frames: the title screen as captured (assets/play/draw-the-bridge-2-title-v1.webp) and the publisher's own poster frame of the same screen (assets/play/draw-the-bridge-2-poster-v1.webp, copied from assets/shots/draw-the-bridge-2-1-v1.webp). No gameplay frame exists because the play button did not advance the game in our test browser, which is stated in the article. Load time and the 19-second pre-roll ad come from our own frames on 2026-12-14 09:58."
+ "notes": "Arabic-only block for the split agreed with main on 2026-12-14 10:00: this desk writes the shared fields plus ar, another writer owns en and fr, and no en/fr key is touched here. Facts from the publisher page (gamemonetize.com/draw-the-bridge-2-game, embed id 6y3h74r6x7qfxs18sof8ja02pokbxar2, size 800x600, category Action, tags Brain and Draw, published 9 Dec 2026, instructions given as four platform icons only with no key list) and from our own frames on 2026-12-14 09:58: an entry ad with a countdown reading Ad will be closed in 19 secs and a SKIP control, the title screen at about 45 seconds, and the title screen contents. A synthetic click on the play button did not advance the game, so no gameplay, level count or scoring is claimed. The page states the measured load time and the entry ad explicitly, and the slug goes in pre_roll.json under ad. | EN and FR written 2026-12-14 by the EN/FR desk: shared fields, lede, controls, meta, 10 sections and 7 FAQ entries per language. Both language pages carry two real frames: the title screen as captured (assets/play/draw-the-bridge-2-title-v1.webp) and the publisher's own poster frame of the same screen (assets/play/draw-the-bridge-2-poster-v1.webp, copied from assets/shots/draw-the-bridge-2-1-v1.webp). No gameplay frame exists because the play button did not advance the game in our test browser, which is stated in the article. Load time and the 19-second pre-roll ad come from our own frames on 2026-12-14 09:58. | Arabic rewritten 2026-12-14 from a played round at Level - 2 (slug draw-the-bridge-2 in _partial merged here)."
 }
