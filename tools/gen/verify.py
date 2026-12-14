@@ -158,6 +158,21 @@ def check_art_prose():
     return bad
 
 
+def check_repeated_sentence():
+    """A sentence the page already said, said again - the harm the paragraph check misses."""
+    sys.path.insert(0, str(ROOT / "tools" / "gen"))
+    import dedupe_sentences
+    bad = 0
+    for p, rel in html_pages():
+        if rel.startswith("404") or "/404" in rel:
+            continue
+        _new, removed = dedupe_sentences.fix_page(p.read_text(encoding="utf-8"))
+        if removed:
+            bad += 1
+            note(8, "%s repeats %d sentence(s)" % (rel, removed))
+    return bad
+
+
 def counts():
     ctl_bad, ctl_total = check_controls()
     rob_bad, rob_blocks = check_robots()
@@ -169,6 +184,7 @@ def counts():
         "robots_out_of_line": rob_bad,
         "robots_blocks": rob_blocks,
         "art_prose": check_art_prose(),
+        "repeated_sentence": check_repeated_sentence(),
     }
 
 
@@ -195,9 +211,10 @@ def main():
         ("3 no image points at a missing file", "dead_images", c["dead_images"]),
         ("4 robots meta matches the block", "robots_out_of_line", c["robots_out_of_line"]),
         ("6 no prose inside a b2-art section", "art_prose", c["art_prose"]),
+        ("8 no sentence said twice on a page", "repeated_sentence", c["repeated_sentence"]),
     ]
 
-    STRICT_ALWAYS = {"duplicate_paragraphs", "art_prose"}
+    STRICT_ALWAYS = {"duplicate_paragraphs", "art_prose", "repeated_sentence"}
     results = []
     for name, key, cur in rows:
         if base is None or key in STRICT_ALWAYS:

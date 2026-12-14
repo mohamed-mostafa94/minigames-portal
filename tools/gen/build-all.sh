@@ -81,6 +81,8 @@ passes() {
     # dedupe is the last prose pass on purpose: whatever the passes above repeat, this takes
     # out before the gate sees it (Main, 14 Dec 2026 10:47)
     run_pass dedupe      yes python3 tools/gen/dedupe_catprose.py --apply
+    # a sentence repeated inside two paragraphs is the same harm one level down
+    run_pass sentences   yes python3 tools/gen/dedupe_sentences.py
   fi
   run_pass readmore    yes python3 tools/gen/apply_readmore.py
 
