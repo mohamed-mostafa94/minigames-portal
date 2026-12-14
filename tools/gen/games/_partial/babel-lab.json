@@ -1,0 +1,228 @@
+{
+ "slug": "babel-lab",
+ "name": "Babel Lab",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://html5.gamemonetize.co/f5y1pd9aijdw8f3a7ao0gwn6id5doavj/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/babel-lab-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/babel-lab-240.webp",
+  "120": "/assets/icons/v2/babel-lab-120.webp"
+ },
+ "lede": {
+  "en": "Babel Lab is a colour-sorting puzzle: drag the coloured balls between the tubes and empty each tube of a single colour to finish the level. Dozens of levels with rising difficulty, free in the browser at 800 by 600. The publisher's description and instructions are written in Spanish, and the game took about 75 seconds to load in our test.",
+  "fr": "Babel Lab est un puzzle de tri de couleurs : faites glisser les boules colorées d'un tube à l'autre et videz chaque tube d'une seule couleur pour terminer le niveau. Des dizaines de niveaux de difficulté croissante, gratuit dans le navigateur en 800 sur 600. La description et les instructions de l'éditeur sont en espagnol, et le jeu a mis environ 75 secondes à se charger dans notre test."
+ },
+ "controls": {
+  "en": [
+   "Drag and drop with the mouse, or tap and slide on a touchscreen",
+   "The publisher's instruction, written in Spanish, is to drag and drop with the mouse, or to touch and slide on a touchscreen, in order to move the balls between the tubes and sort them by colour until each tube is emptied of a single colour. No key and no button is named."
+  ],
+  "fr": [
+   "Glisser-déposer à la souris, ou toucher et faire glisser sur un écran tactile",
+   "L'instruction de l'éditeur, écrite en espagnol, est de glisser-déposer à la souris, ou de toucher et faire glisser sur un écran tactile, pour déplacer les boules entre les tubes et les trier par couleur jusqu'à ce que chaque tube soit vidé d'une seule couleur. Aucune touche et aucun bouton n'est nommé."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Babel Lab: sort the coloured balls, empty every tube | Box Games",
+   "description": "A colour-sorting puzzle with dozens of levels and rising difficulty: drag the balls between tubes until each one holds a single colour. 800 by 600 in the browser; the publisher's instructions are in Spanish."
+  },
+  "fr": {
+   "title": "Babel Lab : triez les boules, videz chaque tube | Box Games",
+   "description": "Un puzzle de tri de couleurs avec des dizaines de niveaux de difficulté croissante : déplacez les boules entre les tubes jusqu'à ce que chacun n'ait qu'une couleur. 800 sur 600 dans le navigateur ; les instructions de l'éditeur sont en espagnol."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Babel Lab is",
+    "p": [
+     "A colour-sorting puzzle, published on GameMonetize by Payasito Producciones together with Digital Sound. The goal the publisher states is to sort coloured balls inside tubes: drag them, think, and arrange them correctly until each tube is emptied of a single colour and the level is complete.",
+     "It runs inside the frame on this page at 800 by 600, with no download and no account. The publisher's own summary is a puzzle that is easy to learn and hard to master, meant for short sessions and for players of any age."
+    ]
+   },
+   {
+    "h2": "The source is written in Spanish",
+    "p": [
+     "Worth saying first, because it changes what a visitor should expect: the publisher's description and its instruction line are both in Spanish, and the game's own first level showed no control text on screen when we looked.",
+     "So a reader who does not read Spanish is relying on this page for the rules. What follows is a translation of what the source says, not an addition to it, and where the source is silent this page says so instead of filling the gap."
+    ]
+   },
+   {
+    "h2": "How a level works: tubes and colours",
+    "p": [
+     "The whole rule set in the source is one sentence: move the balls between the tubes and sort them by colour until each tube is emptied of a single colour. That is the shape of the puzzle: tubes hold a mixed stack, and a tube is finished when every ball in it is the same colour.",
+     "The description adds that the game is easy to learn and hard to master, which fits a sorting puzzle: the rule is one line, and the difficulty comes from the order of the moves rather than from the rule itself."
+    ]
+   },
+   {
+    "h2": "Controls the publisher lists",
+    "p": [
+     "The instruction names no key and no button. It says to drag and drop with the mouse, or to touch and slide on a touchscreen, to move the balls between the tubes.",
+     "That is the whole control scheme: one gesture, aimed at a tube. Nothing on the source page suggests a timer, a move limit, or a button for undoing a move, and this page does not claim any of them."
+    ]
+   },
+   {
+    "h2": "Dozens of levels, rising difficulty",
+    "p": [
+     "The publisher says the game includes dozens of levels with progressive difficulty, and describes the controls as simple, built for both a mouse and a touchscreen, and fully compatible with mobile devices.",
+     "Dozens is deliberately vague, and this page keeps it that way rather than inventing a number. What it does say is that the difficulty is stated to rise, so the early levels are meant to teach the rule and the later ones to test the order of your moves."
+    ]
+   },
+   {
+    "h2": "The measured load: about 75 seconds",
+    "p": [
+     "The load was measured on our side: about 75 seconds from opening the frame to the game appearing. That is a long wait, and a visitor should know it before deciding the page is broken.",
+     "Our test browser also reached only the first level and saw no control instructions on screen, which is why the controls in this article come from the publisher's written instruction rather than from the game's own display."
+    ]
+   },
+   {
+    "h2": "What the publisher does not say",
+    "p": [
+     "Several things a player would want are missing from the source: the exact number of levels, whether a move can be undone, whether there is a hint system, and what happens when a tube is full and the next ball does not fit.",
+     "This page leaves them open on purpose. A reader who wants those answers will find them by playing, not by reading."
+    ]
+   },
+   {
+    "h2": "What we have not measured",
+    "p": [
+     "We have not counted the ads at this game's entry, so this page gives no number. GameMonetize embeds usually open with an ad, and a visitor should expect one, but we are not stating a count we did not see.",
+     "Nothing here should be read as a claim that the game is free of advertising. The only claim is that the game itself is free to play in the browser, which is what the publisher offers."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who likes a calm logic puzzle with one gesture and no reflexes: the publisher calls it a relaxing logic challenge for disconnecting at any moment, and the rules as described fit that.",
+     "It does not suit someone who wants speed or action, and it does not suit a player who needs the instructions in English on screen, since the source is in Spanish and the game showed no control text."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Babel Lab",
+    "p": [
+     "Un puzzle de tri de couleurs, publié sur GameMonetize par Payasito Producciones avec Digital Sound. Le but énoncé par l'éditeur est de trier des boules colorées dans des tubes : les faire glisser, réfléchir, et les ranger correctement jusqu'à ce que chaque tube soit vidé d'une seule couleur et le niveau terminé.",
+     "Il tourne dans le cadre de cette page en 800 sur 600, sans téléchargement ni compte. Le résumé de l'éditeur annonce un puzzle facile à apprendre et difficile à maîtriser, pensé pour de courtes séances et pour des joueurs de tout âge."
+    ]
+   },
+   {
+    "h2": "La source est écrite en espagnol",
+    "p": [
+     "À dire d'abord, car cela change ce qu'un visiteur doit attendre : la description de l'éditeur et sa ligne d'instruction sont toutes deux en espagnol, et le premier niveau du jeu n'affichait aucun texte de commande à l'écran quand nous l'avons regardé.",
+     "Un lecteur qui ne lit pas l'espagnol dépend donc de cette page pour les règles. Ce qui suit est une traduction de ce que dit la source, non un ajout, et là où la source se tait, cette page le dit au lieu de combler le vide."
+    ]
+   },
+   {
+    "h2": "Comment se joue un niveau : tubes et couleurs",
+    "p": [
+     "Toute la règle de la source tient en une phrase : déplacer les boules entre les tubes et les trier par couleur jusqu'à ce que chaque tube soit vidé d'une seule couleur. C'est la forme du puzzle : les tubes contiennent une pile mélangée, et un tube est fini quand toutes ses boules sont de la même couleur.",
+     "La description ajoute que le jeu est facile à apprendre et difficile à maîtriser, ce qui convient à un puzzle de tri : la règle tient en une ligne et la difficulté vient de l'ordre des coups plutôt que de la règle."
+    ]
+   },
+   {
+    "h2": "Les commandes que l'éditeur liste",
+    "p": [
+     "L'instruction ne nomme aucune touche et aucun bouton. Elle dit de glisser-déposer à la souris, ou de toucher et faire glisser sur un écran tactile, pour déplacer les boules entre les tubes.",
+     "C'est tout le schéma de commande : un geste, dirigé vers un tube. Rien sur la page source ne suggère de minuteur, de limite de coups ni de bouton pour annuler un coup, et cette page n'en affirme aucun."
+    ]
+   },
+   {
+    "h2": "Des dizaines de niveaux, difficulté croissante",
+    "p": [
+     "L'éditeur indique que le jeu comprend des dizaines de niveaux de difficulté progressive, et décrit des commandes simples, pensées à la fois pour la souris et pour l'écran tactile, et une compatibilité complète avec les appareils mobiles.",
+     "Dizaines reste volontairement vague, et cette page le garde ainsi plutôt que d'inventer un nombre. Elle dit en revanche que la difficulté est annoncée croissante : les premiers niveaux servent à enseigner la règle, les suivants à éprouver l'ordre des coups."
+    ]
+   },
+   {
+    "h2": "Le chargement mesuré : environ 75 secondes",
+    "p": [
+     "Le chargement a été mesuré de notre côté : environ 75 secondes entre l'ouverture du cadre et l'apparition du jeu. C'est une longue attente, et le visiteur doit le savoir avant de conclure que la page est cassée.",
+     "Notre navigateur de test n'a d'ailleurs atteint que le premier niveau et n'a vu aucune instruction à l'écran : c'est pourquoi les commandes de cet article viennent de l'instruction écrite de l'éditeur et non de l'affichage du jeu."
+    ]
+   },
+   {
+    "h2": "Ce que l'éditeur ne dit pas",
+    "p": [
+     "Plusieurs choses qu'un joueur voudrait savoir manquent dans la source : le nombre exact de niveaux, la possibilité d'annuler un coup, l'existence d'un système d'indices, et ce qui arrive quand un tube est plein et que la boule suivante n'y entre pas.",
+     "Cette page les laisse ouvertes exprès. Un lecteur qui veut ces réponses les trouvera en jouant, pas en lisant."
+    ]
+   },
+   {
+    "h2": "Ce que nous n'avons pas mesuré",
+    "p": [
+     "Nous n'avons pas compté les publicités à l'entrée de ce jeu, donc cette page ne donne aucun chiffre. Les intégrations GameMonetize s'ouvrent d'habitude sur une publicité, et le visiteur doit s'y attendre, mais nous n'annonçons pas un nombre que nous n'avons pas vu.",
+     "Rien ici ne doit se lire comme l'affirmation que le jeu est sans publicité. La seule affirmation est que le jeu se joue gratuitement dans le navigateur, ce que l'éditeur propose."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime un puzzle de logique calme, avec un seul geste et sans réflexes : l'éditeur parle d'un défi de logique relaxant pour déconnecter à tout moment, et les règles décrites correspondent à cela.",
+     "Pas à qui cherche de la vitesse ou de l'action, ni à un joueur qui a besoin des instructions en français à l'écran, puisque la source est en espagnol et que le jeu n'affichait aucun texte de commande."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Babel Lab free?",
+    "Yes. It plays in the browser in the frame on this page at 800 by 600, with no download and no account."
+   ],
+   [
+    "What is the goal?",
+    "To sort the coloured balls between the tubes until each tube is emptied of a single colour, which completes the level."
+   ],
+   [
+    "In what language are the instructions?",
+    "In Spanish. The publisher's description and its instruction line are both written in Spanish, and the game showed no control text on its first level."
+   ],
+   [
+    "What are the controls?",
+    "Drag and drop with the mouse, or touch and slide on a touchscreen, to move the balls between the tubes. The publisher names no key and no button."
+   ],
+   [
+    "How long does it take to load?",
+    "About 75 seconds from opening the frame to the game appearing, measured on our side."
+   ],
+   [
+    "Are there ads?",
+    "We have not counted the ads at this game's entry, so this page gives no number, and nothing here should be read as a claim that the game is ad-free."
+   ]
+  ],
+  "fr": [
+   [
+    "Babel Lab est-il gratuit ?",
+    "Oui. Il se joue dans le navigateur, dans le cadre de cette page, en 800 sur 600, sans téléchargement ni compte."
+   ],
+   [
+    "Quel est le but ?",
+    "Trier les boules colorées entre les tubes jusqu'à ce que chaque tube soit vidé d'une seule couleur, ce qui termine le niveau."
+   ],
+   [
+    "Dans quelle langue sont les instructions ?",
+    "En espagnol. La description de l'éditeur et sa ligne d'instruction sont écrites en espagnol, et le jeu n'affichait aucun texte de commande à son premier niveau."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "Glisser-déposer à la souris, ou toucher et faire glisser sur un écran tactile, pour déplacer les boules entre les tubes. L'éditeur ne nomme ni touche ni bouton."
+   ],
+   [
+    "Combien de temps prend le chargement ?",
+    "Environ 75 secondes entre l'ouverture du cadre et l'apparition du jeu, mesurées de notre côté."
+   ],
+   [
+    "Y a-t-il des publicités ?",
+    "Nous n'avons pas compté les publicités à l'entrée de ce jeu, donc cette page ne donne aucun chiffre, et rien ici ne doit se lire comme une absence de publicité."
+   ]
+  ]
+ },
+ "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page (gamemonetize.com/babel-lab-game, by Payasito Producciones with Digital Sound, 800x600, published 9 Dec 2026, description and instructions both in Spanish: sort coloured balls into tubes, drag and drop with the mouse or touch and slide, dozens of levels with rising difficulty, mouse and touch, mobile compatible). The 75 second load is the tester's measurement recorded in registry.json. The game showed no control text on its first level. No ad count measured; neither page claims the game is ad-free. No frames captured yet: the block needs assets/shots/babel-lab-1-v1.webp, the two icons and the play captures before a page can be built."
+}
