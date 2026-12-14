@@ -233,8 +233,20 @@ def build(slug, lang, dest_root):
     art = article_html(b['article'][lang])
     s = re.sub(r'(?s)(<div class="article">).*?(</div>\s*(?=<div class="faq"))',
                lambda m: m.group(1) + art + '</div>\n', s, count=1)
-    s = re.sub(r'(?s)(<div class="faq">).*?(</div>\s*(?=<div class="b2-nxhead"|<nav class="bnav"|<footer|<div class="dw-scrim"))',
+    # The visible FAQ is the one a visitor reads, and the donor's own questions were
+    # surviving here whenever the trailing anchor did not match (it can be a comment
+    # or </main> instead of the next block). Every anchor a built page can show is
+    # listed, and a page that still carries the donor's questions is refused below.
+    s = re.sub(r'(?s)(<div class="faq">).*?(</div>\s*(?=<div class="b2-nxhead"|<nav class="bnav"|<footer|</main>|<!-- writer:start -->|<div class="dw-scrim"))',
                lambda m: m.group(1) + faq_html(b['faq'][lang]) + '</div>\n', s, count=1)
+
+    # The visible FAQ must be this block's, not the donor's.
+    _fi = s.find('<div class="faq">')
+    _fj = s.find('</div>', s.find('</details>', _fi)) if _fi >= 0 else -1
+    _visible = s[_fi:_fj] if _fi >= 0 and _fj > _fi else ''
+    for _donor in ('Which side should I start with', 'What is 1941 Frozen Front'):
+        if _donor in _visible:
+            raise SystemExit('%s/%s: donor FAQ survived in the visible FAQ' % (slug, lang))
 
     # ---- the five fact cells: category, platform, orientation, price, publisher
     plat = b.get('platform') or ''

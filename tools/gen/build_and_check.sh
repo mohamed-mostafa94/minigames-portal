@@ -31,5 +31,9 @@ python3 tools/gen/apply_list_page_bodies.py
 # whose tag is not the 12-character stamp this writes, and a tag that does not name the content
 # commit hides a wrong deploy. Stamp after every builder, before the checks.
 python3 tools/gen/stamp_build.py
+# Every section a block writes must be the section the page shows, and the donor's own
+# FAQ must never survive on another game's page. Repair first, then gate on the diff.
+python3 tools/gen/fix_page_sections.py
+python3 tools/gen/audit_sections.py
 python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py
