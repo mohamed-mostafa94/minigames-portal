@@ -1,18 +1,27 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Give every game page a place for its own video, right under the game, in all three languages.
+"""Give a game page a place for its own video - and only where a video exists.
 
-The place exists only where a video exists. A game with no entry in videos.json comes out of
-this script byte-for-byte unchanged: no empty frame, no reserved space, no extra margin. That
-is the whole point - the page a game has today is the page it keeps until it has a video.
+WHERE THE PLACE GOES is one line: PLACEMENT, below. Nothing else in the tree carries the
+position, so moving the block is that line and a re-run.
 
-Where a video does exist the script writes, immediately under the game block and above the
-game's name and information table:
+    "off"             no block anywhere. Any block already on a page, and its VideoObject, are
+                      removed. The entry in videos.json stays - the video is not deleted, only
+                      the place for it.
+    "under-game"      directly under the game, above the game's name and information table.
+    "before-next-up"  after the article, immediately before the "Next up" row at the foot.
+
+A game with no entry in videos.json comes out of this script byte-for-byte unchanged: no
+empty frame, no reserved space, no extra margin. That is the whole point - the page a game has
+today is the page it keeps until it has a video, and a page that loses its video gets its old
+bytes back exactly.
+
+Where a video does exist and a placement is set, the script writes:
 
     <style id="gvid-css">…</style>
     <section class="gvid" aria-labelledby="gvid-t">
       <div class="gvid-frame"><iframe …></iframe></div>
-      <h2 class="gvid-t" id="gvid-t">the video's title</h2>
+      <h2 class="gvid-t" id="gvid-t" dir="auto">the video's title</h2>
     </section>
 
 and adds one VideoObject node to the page's JSON-LD graph (name, description, thumbnailUrl,
@@ -20,10 +29,11 @@ uploadDate, duration, embedUrl, contentUrl). No video, no VideoObject.
 
     python3 tools/gen/add_video_slot.py --dry
     python3 tools/gen/add_video_slot.py                 # every page with an entry
-    python3 tools/gen/add_video_slot.py --slug golf-orbit --lang ar
+    python3 tools/gen/add_video_slot.py --slug 2048 --lang ar
 
-Idempotent: an existing block and an existing VideoObject are replaced, not duplicated, so a
-second run leaves the tree byte-identical. A bad entry is reported and that page is skipped.
+Idempotent: an existing block and an existing VideoObject are replaced or removed, never
+duplicated, so a second run leaves the tree byte-identical. A bad entry is reported and that
+page is skipped.
 """
 import argparse
 import html
@@ -36,6 +46,16 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 HERE = pathlib.Path(__file__).resolve().parent
 LANGS = ("en", "ar", "fr")
 DIRS = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
+
+# ---------------------------------------------------------------------------------------
+# The one place the position lives. "off" | "under-game" | "before-next-up"
+# ---------------------------------------------------------------------------------------
+PLACEMENT = "off"
+
+ANCHORS = {
+    "under-game": '<div class="b2-gh">',
+    "before-next-up": '<div class="b2-nxhead">',
+}
 
 STYLE = (
     '<style id="gvid-css">'
@@ -93,28 +113,48 @@ def video_node(v, lang, page_desc):
     return node
 
 
-def strip_existing(s):
+def strip_block(s):
     s = re.sub(r'<style id="gvid-css">.*?</style>', "", s, count=1, flags=re.S)
     s = re.sub(r'<section class="gvid".*?</section>', "", s, count=1, flags=re.S)
     return s
 
 
+def strip_node(s):
+    m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', s, re.S)
+    if not m:
+        return s
+    js = json.loads(m.group(2))
+    graph = js.get("@graph")
+    if not isinstance(graph, list):
+        return s
+    kept = [n for n in graph if n.get("@type") != "VideoObject"]
+    if len(kept) == len(graph):
+        return s
+    js["@graph"] = kept
+    return s[:m.start(2)] + json.dumps(js, ensure_ascii=False) + s[m.end(2):]
+
+
 def apply_video(s, v, lang):
-    """Return (new_text, status). status: added | unchanged | skip:<why>."""
-    if "<div class=\"b2-gh\">" not in s:
-        return s, "skip:no-title-anchor"
+    """Return (new_text, status). status: added | removed | unchanged | skip:<why>."""
+    anchor = ANCHORS.get(PLACEMENT)
+    stripped = strip_node(strip_block(s))
+
+    if anchor is None:                     # PLACEMENT is "off" (or unknown: no place at all)
+        if stripped == s:
+            return s, "unchanged"
+        return stripped, "removed"
+
+    if anchor not in s:
+        return s, "skip:no-anchor-%s" % PLACEMENT
     if lang not in (v.get("title") or {}):
         return s, "skip:no-%s-title" % lang
     for k in ("embed_url", "thumbnail", "upload_date", "duration"):
         if not v.get(k):
             return s, "skip:no-%s" % k
 
-    body = strip_existing(s)
-    if body != s:
-        s = body
-
+    s = stripped
     block = slot_html(v, lang)
-    i = s.find('<div class="b2-gh">')
+    i = s.find(anchor)
     s = s[:i] + block + s[i:]
 
     m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', s, re.S)
@@ -138,12 +178,16 @@ def main():
     ap.add_argument("--lang", choices=LANGS)
     args = ap.parse_args()
 
+    if PLACEMENT != "off" and PLACEMENT not in ANCHORS:
+        print("PLACEMENT %r is not one of: off, %s" % (PLACEMENT, ", ".join(sorted(ANCHORS))))
+        return 2
+
     videos = load_videos()
     if not videos:
         print("videos.json has no entries - nothing to do, no page touched")
         return 0
 
-    counts = {"added": 0, "unchanged": 0, "skip": 0}
+    counts = {"added": 0, "removed": 0, "unchanged": 0, "skip": 0}
     problems = []
     for lang in LANGS:
         if args.lang and lang != args.lang:
@@ -163,16 +207,17 @@ def main():
                 continue
             s = f.read_text(encoding="utf-8")
             new, status = apply_video(s, v, lang)
-            if status == "added" and new == s:
+            if status in ("added", "removed") and new == s:
                 status = "unchanged"
             key = "skip" if status.startswith("skip") else status
             counts[key] += 1
             if status.startswith("skip"):
                 problems.append("%s [%s] %s" % (slug, lang, status))
-            if status == "added" and not args.dry and new != s:
+            if status in ("added", "removed") and not args.dry and new != s:
                 f.write_text(new, encoding="utf-8")
 
-    print("added %d | unchanged %d | skip %d" % (counts["added"], counts["unchanged"], counts["skip"]))
+    print("placement %s | added %d | removed %d | unchanged %d | skip %d"
+          % (PLACEMENT, counts["added"], counts["removed"], counts["unchanged"], counts["skip"]))
     for p in problems:
         print("SKIP", p)
     return 1 if problems else 0
