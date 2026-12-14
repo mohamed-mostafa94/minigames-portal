@@ -1,0 +1,289 @@
+{
+ "slug": "sky-color-online-game",
+ "name": "Sky Color",
+ "publisher": "GameMonetize",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "player_size": [
+  720,
+  1280
+ ],
+ "embed": "https://html5.gamemonetize.co/zw1kdjcmssk31e2bw4qnmkgx2xjzfdfv/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/sky-color-online-game-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/sky-color-online-game-240.webp",
+  "120": "/assets/icons/v2/sky-color-online-game-120.webp"
+ },
+ "lede": {
+  "en": "Sky Color is a one-thumb reflex game: turn a ring of coloured arcs until the planet inside matches its colour and slips out. Tap controls, portrait, free in the browser.",
+  "ar": "Sky Color لعبة سرعة بإصبع واحد: أدر حلقة من أقواس ملوّنة حتى يطابق القوس لون الكوكب الذي في وسطها فيخرج. تحكم باللمس، وتصميم رأسي، ومجانًا في المتصفح.",
+  "fr": "Sky Color est un jeu de réflexes à un doigt : faites tourner un anneau d'arcs colorés jusqu'à ce que la planète à l'intérieur trouve sa couleur et s'échappe. Commandes au toucher, format portrait, gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Mouse or touch",
+   "Tap To Start, then tap one of the two round arrow buttons at the bottom to turn the ring left or right until the planet's colour lines up with its arc."
+  ],
+  "ar": [
+   "الفأرة أو اللمس",
+   "اضغط Tap To Start، ثم اضغط أحد الزرّين الدائريين في الأسفل لتدوير الحلقة يمينًا أو يسارًا حتى يصطف لون الكوكب مع قوسه."
+  ],
+  "fr": [
+   "Souris ou tactile",
+   "Touchez Tap To Start, puis l'un des deux boutons ronds en bas pour faire tourner l'anneau à gauche ou à droite jusqu'à ce que la couleur de la planète rejoigne son arc."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Sky Color: turn the ring, free the planet | Box Games",
+   "description": "Rotate a ring of coloured arcs until the planet inside lines up with its own colour and escapes. One-thumb taps, a score that climbs, and a single pre-roll ad. Free in the browser."
+  },
+  "ar": {
+   "title": "Sky Color: أدر الحلقة وأخرج الكوكب | Box Games",
+   "description": "دوّر حلقة من أقواس ملوّنة حتى يصطف الكوكب الذي في وسطها مع لونه فيخرج. ضغطات بإصبع واحد، وعدّاد نتيجة يصعد، وإعلان تمهيدي واحد. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Sky Color : tournez l'anneau, libérez la planète | Box Games",
+   "description": "Faites tourner un anneau d'arcs colorés jusqu'à ce que la planète à l'intérieur rejoigne sa couleur et s'échappe. Des touches à un doigt, un score qui monte et une seule publicité d'attente. Gratuit dans le navigateur."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Sky Color",
+    "p": [
+     "لعبة سرعة صغيرة بإصبع واحد. في وسط الشاشة كوكب صغير بلون واحد، وحوله حلقة مكوّنة من أقواس ملوّنة، كل قوس بلون مختلف. المطلوب أن تدير الحلقة حتى يقف تحت الكوكب القوس الذي يحمل لونه نفسه، فينزلق الكوكب خارج الحلقة ويُحسب لك، ثم يظهر كوكب جديد بلون آخر وتُعيد المحاولة. كل ما تحتاجه ضغطتان: واحدة لبدء اللعب، وواحدة من الزرّين اللذين يدوّران الحلقة. اللعبة رأسية التصميم بمقاس 720×1280، وتعمل في المتصفح بلا تحميل ولا حساب، على الحاسوب وعلى الهاتف."
+    ]
+   },
+   {
+    "h2": "ناشرها وتفاصيلها",
+    "p": [
+     "الناشر هو HELLOSOFT LTD، وصفحة اللعبة على GameMonetize مكتوب عليها Mobile Ready: Yes أي أنها معتمدة للعمل على الهاتف. وصف الناشر يقول إنها لعبة مطابقة لون السماء، وإنها تُلعب على الحاسوب أو الهاتف، وإنها سهلة التعلّم ومناسبة للأطفال والكبار. والتعليمات المعلنة قصيرة جدًا: Tap To Play، أي اضغط للعب. والمقاس المعلن 720×1280، أي شاشة هاتف رأسية، وهذا يفسّر شكلها على الحاسوب: تظهر شريطًا رأسيًا في وسط الصفحة وحوله أسود."
+    ]
+   },
+   {
+    "h2": "أول دقيقة في اللعبة",
+    "p": [
+     "عند فتح اللعبة يظهر إعلان تمهيدي واحد لخدمة أفلام، وفي أسفل الشاشة عدّاد مكتوب عليه Ad will be closed in 14 secs أي أن الإعلان سيُغلق بعد 14 ثانية، وفي الركن زر SKIP لمن لا يريد الانتظار. أغلق الإعلان نفسه من دون أن نضغط شيئًا، ثم ظهرت قائمة اللعبة. القائمة على خلفية فضاء داكنة فيها نجوم وكواكب صغيرة ونقاط صفراء متوهّجة، وفي وسطها عنوان SKY COLOR بحروف زرقاء منفوخة، وتحته حلقة من أقواس ملوّنة، وفي قلب الحلقة كوكب صغير وزر PLAY وردي عريض. في الأعلى عدّاد BEST 0 أي أفضل نتيجة، وعلى اليسار زر X وردي للإغلاق، وعلى اليمين زر موسيقى وردي."
+    ]
+   },
+   {
+    "h2": "شاشة اللعب والتحكم",
+    "p": [
+     "بعد الضغط على PLAY تتحوّل الشاشة إلى اللعب: الحلقة الملوّنة تصبح أكبر وتأخذ وسط الشاشة، وفي داخلها كوكب صغير، وتحتها عبارة Tap To Start أي اضغط للبدء. في أسفل الشاشة زرّان دائريان أخضران كبيران، على كل واحد سهم أبيض منحنٍ: الأيسر يدوّر الحلقة في اتجاه، والأيمن في الاتجاه الآخر. في الأعلى يبقى زر الرجوع إلى القائمة على اليسار، وزر الموسيقى على اليمين، والنتيجة في الوسط. كل التحكم بالضغط وحده، ولا حاجة إلى سحب ولا إلى لوحة مفاتيح، ولهذا فهي مناسبة للهاتف: إبهام واحد يكفي."
+    ]
+   },
+   {
+    "h2": "كيف تُحسب النقطة",
+    "p": [
+     "جرّبناها فعليًا: ضغطنا Tap To Start، ثم ضغطنا زر التدوير الأيسر ثلاث مرات. الحلقة دارت، ووقف القوس الأخضر تحت الكوكب الأخضر، فخرج الكوكب من الحلقة، وارتفع العدّاد من 0 إلى 1، وظهر في المركز كوكب جديد بلون أزرق مخضرّ. أي أن النقطة تُحسب عندما يطابق لون الكوكب القوسَ الذي أمامه، لا بمجرد التدوير. واللعبة لا تطلب منك أن تصيب هدفًا متحرّكًا: الكوكب ثابت في المركز، والذي يتحرّك هو الحلقة، فالمهارة في تقدير الزاوية وسرعة الضغط، لا في التصويب."
+    ]
+   },
+   {
+    "h2": "الإعلانات",
+    "p": [
+     "رأينا إعلانًا تمهيديًا واحدًا عند الفتح فقط، وكان إعلانًا عاديًا بزر SKIP وعدّاد 14 ثانية، وأغلق نفسه من دون ضغط. بعد ذلك لم يظهر أي إعلان بين القائمة وشاشة اللعب، ولا عند حساب النقطة الأولى. أي أن اللعبة نظيفة نسبيًا في هذه النقطة: إعلان واحد في البداية ثم اللعب. لم نلعب مدة طويلة ولا نعرف إن كانت تظهر إعلانات بين الجولات أو بعد خسارة، فهذا خارج ما جرّبناه."
+    ]
+   },
+   {
+    "h2": "على الحاسوب وعلى الهاتف",
+    "p": [
+     "اللعبة رأسية بمقاس 720×1280، فإذا فتحتها على شاشة حاسوب عريضة ظهرت شريطًا رأسيًا في وسط الصفحة، وعلى جانبيه مساحة سوداء واسعة. هذا طبيعي للتصميم الرأسي وليس خللًا، وعلى الهاتف تملأ الشاشة تقريبًا. الزرّان في الأسفل كبيران بما يكفي للإبهام، والنصوص قصيرة، واللعبة لا تحتاج قراءة ولا تفكيرًا طويلًا، وهذا كله يجعلها أنسب على الهاتف منها على الحاسوب. على الحاسوب يمكنك تكبير الصفحة إن أردت شريطًا أعرض."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد لعبة قصيرة بين مهمّتين: لا مستوى ولا مراحل ولا نهاية واضحة، فقط نتيجة تصعد كلما طابقت لونًا. من يحب ألعاب ردّ الفعل السريعة سيجدها مألوفة وسهلة الدخول، ومن يفضّل الألغاز التي تحتاج تفكيرًا لن يجد هنا ما يبحث عنه. مناسبة للأطفال لأن القاعدة واحدة ولأن الخطأ الوحيد هو أن تخطئ اللون، ومناسبة للكبار في أوقات الانتظار القصيرة. وهي مجانية، ولا تحتاج تحميلًا ولا حسابًا."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبناه",
+    "p": [
+     "جرّبنا اللعبة في المتصفح على نسخة الناشر نفسها: فتحناها، أغلق الإعلان التمهيدي نفسه بعد عدّاد 14 ثانية، وظهرت القائمة بعدّاد BEST 0 وزر PLAY. ضغطنا PLAY فظهرت الحلقة والكوكب وعبارة Tap To Start والزرّان الأخضران، ثم ضغطنا Tap To Start، ثم ضغطنا زر التدوير الأيسر ثلاث مرات، فدارت الحلقة وخرج الكوكب الأخضر وارتفعت النتيجة إلى 1 وظهر كوكب جديد. لم نلعب إلى نتيجة عالية، ولم نرَ إن كانت السرعة تزيد أو الألوان تتغيّر مع الوقت، ولم نجرّب زر الموسيقى ولا زر الرجوع، ولم نجرّب اللمس على هاتف. كل ما ورد عن الناشر والمقاس مأخوذ من صفحته، وكل ما ورد عن الشاشات والضغطات والنتيجة مأخوذ مما رأيناه بأنفسنا."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Sky Color is",
+    "p": [
+     "A small one-thumb reflex game. A little planet of a single colour sits in the middle of the screen inside a ring made of coloured arcs, each arc a different colour. The job is to turn the ring until the arc under the planet carries the planet's own colour, at which point the planet slips out through the ring, scores, and a new planet of another colour appears in the middle. It takes two kinds of press: one to start playing, and one on either of the two round buttons that turn the ring. The design is portrait at 720x1280, it runs in the browser with no download and no account, and it plays on a computer and on a phone."
+    ]
+   },
+   {
+    "h2": "Who makes it",
+    "p": [
+     "The publisher is HELLOSOFT LTD, and the game's page on GameMonetize marks it Mobile Ready: Yes, so it is approved for phones. The publisher's description calls it an online game about matching the colour of the sky, says it plays on a computer or a smartphone, and that it is easy to learn for children and adults alike. The published instructions are as short as it gets: Tap To Play. The stated size is 720x1280, a portrait phone screen, which explains how it looks on a desktop: a tall strip in the middle of the page with black either side."
+    ]
+   },
+   {
+    "h2": "The first minute",
+    "p": [
+     "Opening the game brings up a single pre-roll ad for a streaming service, with a countdown along the bottom reading Ad will be closed in 14 secs and a SKIP button in the corner. It closed itself without us pressing anything, and the game's menu appeared. The menu sits on a dark space background of stars, small planets and glowing yellow dots. The title SKY COLOR stands in fat blue bubble letters, a ring of coloured arcs hangs under it with a small planet and a wide pink PLAY button inside, and the top bar carries BEST 0 on the left of the centre, a pink X to close on the left and a pink music button on the right."
+    ]
+   },
+   {
+    "h2": "The play screen and the controls",
+    "p": [
+     "Pressing PLAY swaps the menu for the play screen: the coloured ring grows to fill the middle, a small planet sits inside it, and the words Tap To Start appear underneath. Two big round green buttons sit at the bottom of the screen, each with a white curved arrow: the left one turns the ring one way, the right one turns it the other. The back button stays top left, the music button top right, and the score sits in the middle of the top bar. Everything is done by tapping: no dragging, no keyboard, which is why it suits a phone, where one thumb covers it."
+    ]
+   },
+   {
+    "h2": "How a point is scored",
+    "p": [
+     "We played it for real: tapped Tap To Start, then pressed the left turn button three times. The ring rotated, the green arc came round to sit under the green planet, the planet slipped out through the ring, the counter went from 0 to 1, and a new teal planet appeared in the centre. So the point is scored when the planet's colour matches the arc in front of it, not merely for turning the ring. And the game does not ask you to hit a moving target: the planet holds still in the middle and the ring is what moves, so the skill is in judging the angle and the timing of the taps rather than in aiming."
+    ]
+   },
+   {
+    "h2": "Ads",
+    "p": [
+     "We saw one pre-roll ad, at the opening only. It was an ordinary ad with a SKIP button and a 14-second countdown, and it closed itself without a click from us. After that no ad appeared between the menu and the play screen, and none when the first point was scored. That makes it relatively clean on this front: one ad at the start, then play. We did not play for long and cannot say whether ads appear between rounds or after a loss; that is outside what we tested."
+    ]
+   },
+   {
+    "h2": "On a computer and on a phone",
+    "p": [
+     "The game is portrait at 720x1280, so on a wide desktop screen it appears as a tall strip in the middle of the page with a broad black area either side. That is the portrait design, not a fault, and on a phone it fills most of the screen. The two buttons at the bottom are large enough for a thumb, the text is short, and nothing needs reading or long thought, which all makes it better suited to a phone than a desktop. On a computer you can zoom the page if you want the strip wider."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who wants a short game between two tasks: no levels, no stages, no clear ending, just a score that climbs each time you match a colour. Anyone who likes fast reaction games will find it familiar and easy to pick up; anyone who prefers puzzles that need thinking will not find that here. It works for children because there is one rule and the only mistake is picking the wrong colour, and it works for adults in short waits. It is free, with no download and no account."
+    ]
+   },
+   {
+    "h2": "What we tested and what we did not",
+    "p": [
+     "We played it in the browser on the publisher's own build: opened it, let the pre-roll close itself on its 14-second countdown, and reached the menu with BEST 0 and a PLAY button. Pressing PLAY brought up the ring, the planet, Tap To Start and the two green buttons; we tapped Tap To Start, pressed the left turn button three times, the ring rotated, the green planet slipped out, the score rose to 1 and a new planet appeared. We did not play to a high score, did not see whether the speed rises or the colours change over time, did not try the music button or the back button, and did not test touch on a phone. Everything about the publisher and the size comes from its page; everything about the screens, the taps and the score comes from what we saw ourselves."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Sky Color",
+    "p": [
+     "Un petit jeu de réflexes à un doigt. Une planète d'une seule couleur se tient au milieu de l'écran, à l'intérieur d'un anneau fait d'arcs colorés, chacun d'une couleur différente. Il faut faire tourner l'anneau jusqu'à ce que l'arc placé sous la planète porte sa couleur : la planète s'échappe alors par l'anneau, marque un point, et une nouvelle planète d'une autre couleur apparaît au centre. Deux gestes suffisent : un pour lancer la partie, un sur l'un des deux boutons ronds qui font tourner l'anneau. Le format est portrait en 720x1280, le jeu tourne dans le navigateur sans téléchargement ni compte, et il se joue sur ordinateur comme sur téléphone."
+    ]
+   },
+   {
+    "h2": "Qui le publie",
+    "p": [
+     "L'éditeur est HELLOSOFT LTD, et la page du jeu sur GameMonetize indique Mobile Ready : Yes, donc il est validé pour téléphone. La description de l'éditeur le présente comme un jeu en ligne où l'on assortit la couleur du ciel, jouable sur ordinateur ou sur smartphone, facile à apprendre pour les enfants comme pour les adultes. Les instructions publiées tiennent en trois mots : Tap To Play. La taille annoncée est 720x1280, un écran de téléphone en portrait, ce qui explique son allure sur ordinateur : une bande verticale au milieu de la page, du noir de chaque côté."
+    ]
+   },
+   {
+    "h2": "La première minute",
+    "p": [
+     "À l'ouverture s'affiche une publicité d'attente pour un service de streaming, avec en bas un compte à rebours Ad will be closed in 14 secs et un bouton SKIP dans le coin. Elle s'est fermée d'elle-même sans que nous touchions à rien, puis le menu du jeu est apparu. Le menu repose sur un fond spatial sombre, étoiles, petites planètes et points jaunes lumineux. Le titre SKY COLOR s'affiche en grosses lettres bleues bombées, un anneau d'arcs colorés pend dessous avec une petite planète et un large bouton PLAY rose à l'intérieur, et la barre du haut porte BEST 0 au centre, une croix rose à gauche et un bouton musique rose à droite."
+    ]
+   },
+   {
+    "h2": "L'écran de jeu et les commandes",
+    "p": [
+     "Appuyer sur PLAY remplace le menu par l'écran de jeu : l'anneau coloré grandit pour occuper le milieu, une petite planète se tient à l'intérieur, et les mots Tap To Start s'affichent en dessous. Deux grands boutons ronds verts occupent le bas de l'écran, chacun avec une flèche blanche courbe : celui de gauche fait tourner l'anneau dans un sens, celui de droite dans l'autre. Le bouton retour reste en haut à gauche, la musique en haut à droite, et le score au milieu de la barre du haut. Tout se fait en touchant : pas de glissement, pas de clavier, et c'est pourquoi il convient au téléphone, où un pouce suffit."
+    ]
+   },
+   {
+    "h2": "Comment un point se marque",
+    "p": [
+     "Nous y avons joué pour de vrai : Tap To Start, puis trois appuis sur le bouton de rotation de gauche. L'anneau a tourné, l'arc vert est venu sous la planète verte, la planète s'est échappée par l'anneau, le compteur est passé de 0 à 1, et une nouvelle planète bleu-vert est apparue au centre. Le point se marque donc quand la couleur de la planète correspond à l'arc placé devant elle, et non simplement parce qu'on a tourné l'anneau. Le jeu ne demande pas de viser une cible mobile : la planète reste immobile au centre et c'est l'anneau qui bouge, l'habileté tient donc à l'appréciation de l'angle et au rythme des appuis."
+    ]
+   },
+   {
+    "h2": "La publicité",
+    "p": [
+     "Nous n'avons vu qu'une publicité d'attente, à l'ouverture. C'était une publicité ordinaire avec un bouton SKIP et un compte à rebours de 14 secondes, et elle s'est fermée d'elle-même sans clic de notre part. Ensuite, aucune publicité entre le menu et l'écran de jeu, ni au premier point marqué. Le jeu est donc plutôt propre de ce côté : une publicité au départ, puis on joue. Nous n'avons pas joué longtemps et ne pouvons pas dire si des publicités apparaissent entre les manches ou après une perte : cela sort de ce que nous avons testé."
+    ]
+   },
+   {
+    "h2": "Sur ordinateur et sur téléphone",
+    "p": [
+     "Le jeu est en portrait 720x1280 : sur un large écran d'ordinateur il apparaît en bande verticale au milieu de la page, avec une grande zone noire de chaque côté. C'est le format portrait, pas un défaut, et sur téléphone il remplit presque tout l'écran. Les deux boutons du bas sont assez grands pour un pouce, les textes sont courts, et rien ne demande de lecture ni de longue réflexion, ce qui le destine plutôt au téléphone qu'à l'ordinateur. Sur ordinateur, le zoom du navigateur élargit la bande si besoin."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui veut une partie courte entre deux tâches : pas de niveaux, pas d'étapes, pas de fin nette, juste un score qui monte chaque fois qu'on assortit une couleur. Qui aime les jeux de réflexe rapide le trouvera familier et facile à prendre en main ; qui préfère les puzzles qui font réfléchir ne trouvera pas cela ici. Il convient aux enfants parce qu'il n'y a qu'une règle et que la seule erreur est de se tromper de couleur, et aux adultes pendant une courte attente. C'est gratuit, sans téléchargement ni compte."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons testé et ce que nous n'avons pas testé",
+    "p": [
+     "Nous y avons joué dans le navigateur sur la version de l'éditeur : ouverture, publicité d'attente fermée d'elle-même à la fin de son compte à rebours de 14 secondes, puis le menu avec BEST 0 et un bouton PLAY. PLAY a fait apparaître l'anneau, la planète, Tap To Start et les deux boutons verts ; nous avons touché Tap To Start, appuyé trois fois sur le bouton de gauche, l'anneau a tourné, la planète verte s'est échappée, le score est monté à 1 et une nouvelle planète est apparue. Nous n'avons pas joué jusqu'à un score élevé, ni vu si la vitesse augmente ou si les couleurs changent avec le temps, ni essayé le bouton musique ou le bouton retour, ni testé le tactile sur téléphone. Tout ce qui concerne l'éditeur et la taille vient de sa page ; tout ce qui concerne les écrans, les appuis et le score vient de ce que nous avons vu."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Sky Color free?",
+    "Yes. It plays free in the browser on Box Games, with no download and no account."
+   ],
+   [
+    "What are the controls?",
+    "Tap To Start, then tap either of the two round arrow buttons at the bottom to turn the ring. No dragging or keyboard is needed."
+   ],
+   [
+    "How do you score?",
+    "Turn the ring until the arc in front of the planet carries the planet's colour. The planet then slips out and the counter goes up; in our test it went from 0 to 1."
+   ],
+   [
+    "Does an ad play before the game?",
+    "One pre-roll ad plays at the opening, with a SKIP button and a 14-second countdown, and it closes itself. We saw nothing else before the first point."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher marks it mobile ready and the design is portrait at 720x1280, so it is built for a phone; on a desktop it shows as a tall strip in the middle."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Sky Color مجانية؟",
+    "نعم، تُلعب مجانًا في المتصفح على Box Games بلا تحميل وبلا حساب."
+   ],
+   [
+    "ما التحكم فيها؟",
+    "اضغط Tap To Start ثم اضغط أحد الزرّين الدائريين في الأسفل لتدوير الحلقة، ولا حاجة إلى سحب ولا لوحة مفاتيح."
+   ],
+   [
+    "كيف تُحسب النقطة؟",
+    "أدر الحلقة حتى يقف أمام الكوكب القوس الذي يحمل لونه، فيخرج الكوكب ويرتفع العدّاد، وقد ارتفع في تجربتنا من 0 إلى 1."
+   ],
+   [
+    "هل يظهر إعلان قبل اللعب؟",
+    "يظهر إعلان تمهيدي واحد عند الفتح بزر SKIP وعدّاد 14 ثانية ويغلق نفسه، ولم نرَ غيره قبل النقطة الأولى."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "ناشرها يكتب أنها تعمل على الهاتف، وتصميمها رأسي بمقاس 720×1280، وعلى الحاسوب تظهر شريطًا رأسيًا في وسط الشاشة."
+   ]
+  ],
+  "fr": [
+   [
+    "Sky Color est-il gratuit ?",
+    "Oui. Il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "Touchez Tap To Start, puis l'un des deux boutons ronds en bas pour faire tourner l'anneau. Ni glissement ni clavier."
+   ],
+   [
+    "Comment marque-t-on un point ?",
+    "Faites tourner l'anneau jusqu'à ce que l'arc devant la planète porte sa couleur : elle s'échappe et le compteur monte. Dans notre essai, de 0 à 1."
+   ],
+   [
+    "Y a-t-il une publicité avant le jeu ?",
+    "Une publicité d'attente s'affiche à l'ouverture, avec un bouton SKIP et un compte à rebours de 14 secondes, et elle se ferme d'elle-même. Rien d'autre avant le premier point."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur l'indique prêt pour le mobile et le format est portrait en 720x1280 ; sur ordinateur il apparaît en bande verticale au milieu."
+   ]
+  ]
+ },
+ "notes": "Facts from real play on the GameMonetize embed (14 Dec 2026, id zw1kdjcmssk31e2bw4qnmkgx2xjzfdfv): one pre-roll ad (streaming service, SKIP button, 'Ad will be closed in 14 secs') that closed itself; menu on a dark space background with BEST 0, a pink X, a pink music button, the title SKY COLOR, a ring of coloured arcs with a small planet inside and a pink PLAY button. Play screen: ring of colour arcs, a planet in the middle, 'Tap To Start', two big round green buttons with white curved arrows (turn ring left/right), back and music buttons top, score top centre. Tapped Tap To Start then the left turn button three times: ring rotated, green planet matched its arc and left the ring, score 0 to 1, a new teal planet appeared. Publisher HELLOSOFT LTD, size 720x1280, Mobile Ready: Yes, instructions 'Tap To Play'. Did not play to a high score, did not test touch."
+}
