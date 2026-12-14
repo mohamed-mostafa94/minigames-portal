@@ -136,3 +136,11 @@ the debt count on every build, and it fails when a game has art and no poster an
 and a file whose size changed without that line changing fails the build too: debt moves on purpose,
 one line and one count at a time. A poster is made by a person with
 `tools/gen/fix_poster_crop.py --build <slug>`, never during a build.
+
+**Updated 14 Dec 2026 (evening): the gate counts games with a page, not games with art.** The line
+used to read `542 games with art, 539 posters, 3 missing`, and **30 of those 539 posters belonged to
+games with no page in any language** (`10-blocks`, `box-tower`, `chocolate-block`, `clockhead`,
+`crazy-chicken-jump`, `jumperbot` and 24 more). A visitor could reach 509 of the posters the gate
+called coverage. It now prints `512 games with art and a page, 509 posters, 3 missing` and lists the
+no-page games separately, uncounted: a poster for an unpublished game is a file waiting for a page,
+not coverage. Nothing was deleted - the files stay for the day the pages are written.
