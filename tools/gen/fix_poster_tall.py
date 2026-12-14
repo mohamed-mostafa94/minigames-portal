@@ -5,7 +5,8 @@ The frame renders at the game's box while the poster shows, which on a 390 phone
 strip for a landscape game: a band, not a picture. This pass gives the poster state a 4:5 box on
 phones so the art fills most of the first screen, and leaves everything else alone:
 
-- object-fit:cover still fills the box, so the art is cropped rather than letterboxed. That is wanted.
+- object-fit:cover still fills the box, so the art is cropped rather than letterboxed. That is wanted,
+  but the crop comes off the BOTTOM: `50% 50%` cut the title and the HUD row off on a 390px phone.
 - the playing state is untouched: b2.py already renders the game itself at --gpos, its true shape,
   so the game is never distorted.
 - desktop is untouched: the frame keeps the game's own box there, where there is room for it.
@@ -19,9 +20,9 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 CSS = ('<style data-fx="postertall">'
- '/* phone, before play: the poster is cropped from its middle, not pinned to one edge */'
+ '/* phone, before play: the poster is cropped from its BOTTOM, never its top: the top is where' ' the game title and HUD row are (measured 14 Dec 2026 at 390px) */'
  '@media (max-width:759px){'
- 'body:not(.playing) .stage-port .poster-bg{object-position:50% 50%!important}'
+ 'body:not(.playing) .stage-port .poster-bg{object-position:50% 0!important}'
  '}'
  '</style>')
 

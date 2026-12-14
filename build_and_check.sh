@@ -55,6 +55,10 @@ run "debt"        python3 tools/gen/debt_check.py
 run "preflight"   python3 tools/gen/preflight.py --changed
 # 14 Dec 2026 (Main 12:37): a page that has earned index must not stay hidden.
 run "noindex" python3 tools/gen/noindex_gate.py
+# 14 Dec 2026 (Main 19:10): the poster fix was confirmed on desktop and still cropped on a 390px
+# phone, because a phone rule outranked it. Any visual fix is checked at 390 and at 1280. This pass
+# states the poster's position at every breakpoint, last in the head, so no earlier rule can win.
+run "poster position" python3 tools/gen/fix_poster_position.py
 
 if [ -f tools/gen/verify.py ]; then
     run "verify" python3 tools/gen/verify.py
