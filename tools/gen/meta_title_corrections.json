@@ -321,5 +321,17 @@
  "zombie-fortress-defense-empire": {
   "ar": "زومبي فورتريس: رماة على جدار أمام موجات الزومبي",
   "fr": "Zombie Fortress : des archers face aux vagues de zombies"
+ },
+ "grim-spell": {
+  "ar": "Grim Spell: لن تضغط زرًّا للهجوم، بل للنجاة"
+ },
+ "jungle-run": {
+  "ar": "Jungle Run: ثلاث حارات ومسار حجر فوق وادي وعدّاد مسافة لا يتوقف"
+ },
+ "tiny-ball-2": {
+  "ar": "Tiny Ball 2: سحبة واحدة ونجمة واحدة وثمانون مستوى مبنيًّا على الفكرة نفسها"
+ },
+ "void-shroud": {
+  "ar": "Void Shroud: أربع غارات وثلاث موجات وزعيم لكل واحدة | Box Games"
  }
 }
