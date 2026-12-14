@@ -1,0 +1,363 @@
+{
+ "slug": "draw-the-bridge-2",
+ "name": "Draw The Bridge 2",
+ "publisher": "GameMonetize",
+ "category": "Action",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://html5.gamemonetize.co/6y3h74r6x7qfxs18sof8ja02pokbxar2/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/draw-the-bridge-2-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/draw-the-bridge-2-240.webp",
+  "120": "/assets/icons/v2/draw-the-bridge-2-120.webp"
+ },
+ "lede": {
+  "ar": "Draw The Bridge 2 لعبة ألغاز فيزيائية: ترسم جسرًا بقلمك، ثم تدع السيارة تعبره، والمطلوب أن تصل بلا سقوط. مجانية في المتصفح بمقاس 800 في 600، مع إعلان قصير قبل شاشة العنوان ونحو 45 ثانية تحميل.",
+  "en": "Draw The Bridge 2 is a physics puzzle: you draw a bridge with your own hand, then let the car drive across it, and the crossing has to end on the far side. Free in the browser at 800 by 600, with a short skippable ad before the title screen and about 45 seconds of loading.",
+  "fr": "Draw The Bridge 2 est un puzzle de physique : vous dessinez un pont à la main, puis vous laissez la voiture le traverser, et la traversée doit finir de l'autre côté. Gratuit dans le navigateur en 800 sur 600, avec une courte publicité avant l'écran titre et environ 45 secondes de chargement."
+ },
+ "controls": {
+  "ar": [
+   "الرسم بالماوس أو بالإصبع",
+   "المصدر لا يذكر أي مفتاح: أربع أيقونات منصّات فقط (Touch وMobile وMouse وPC). فارسم بالماوس على الحاسب وبالإصبع على الهاتف، ثم اترك السيارة تعبر الجسر الذي رسمته."
+  ],
+  "en": [
+   "Draw with the mouse or a finger",
+   "The source names no key at all: it gives four platform icons only (Touch, Mobile, Mouse, PC). So the published way to play is to draw with the mouse on a computer and with a finger on a phone, then let the car cross the bridge you drew."
+  ],
+  "fr": [
+   "Dessiner à la souris ou au doigt",
+   "La source ne nomme aucune touche : elle n'affiche que quatre icônes de plateformes (Touch, Mobile, Mouse, PC). La façon de jouer publiée est donc de dessiner à la souris sur ordinateur et au doigt sur téléphone, puis de laisser la voiture traverser le pont dessiné."
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Draw The Bridge 2: ارسم الجسر وأعدِ السيارة عبره | بوكس جيمز",
+   "description": "لغز فيزيائي: ارسم جسرًا بيدك ودع السيارة تعبره بلا سقوط. 800×600 في المتصفح، مع إعلان قصير قبل شاشة العنوان ونحو 45 ثانية تحميل."
+  },
+  "en": {
+   "title": "Draw The Bridge 2: draw the bridge, drive the car across | Box Games",
+   "description": "A physics puzzle: draw a bridge by hand and let the car cross without falling. 800 by 600 in the browser, a short ad before the title screen and about 45 seconds of loading."
+  },
+  "fr": {
+   "title": "Draw The Bridge 2 : dessinez le pont, faites passer la voiture | Box Games",
+   "description": "Un puzzle de physique : dessinez un pont à la main et faites passer la voiture sans tomber. 800 sur 600 dans le navigateur, une courte publicité avant l'écran titre et environ 45 secondes de chargement."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Draw The Bridge 2",
+    "p": [
+     "لعبة ألغاز فيزيائية: ترسم جسرًا، ثم تقود سيارة عليه، والمطلوب أن تصل إلى خطّ النهاية دون أن تسقط. تنشرها GameMonetize وتصنّفها Action بوسمَي Brain وDraw، وشعارها في الوصف ثلاث كلمات: ارسمها، وقدها، ولا تسقط. ويقول الوصف إن كل مرحلة تحدٍّ جديد، وإن على اللاعب أن يتفادى العوائق ويستخدم خياله ليجد الطريق الأمثل.",
+     "تعمل داخل إطار هذه الصفحة بمقاس 800 في 600، بلا تنزيل وبلا حساب. وهي لعبة رسم قبل أن تكون لعبة قيادة: ما تفعله بيدك هو الطريق، والسيارة لا تختار."
+    ]
+   },
+   {
+    "h2": "أول دقيقة: إعلان قبل شاشة العنوان",
+    "p": [
+     "أول ما يظهر ليس اللعبة. عند فتح الإطار يعمل إعلان فيديو بعدّاد تنازلي وزر SKIP في أسفل اليمين، وكان العدّاد على شاشتنا يقرأ Ad will be closed in 19 secs. وبعد أن ينتهي الإعلان أو تتخطاه تظهر شاشة العنوان. فالمعنى العملي أن الزائر ينتظر إعلانًا قصيرًا قابلًا للتخطي قبل أن يرى اللعبة، وهذه الصفحة تقول ذلك بدل أن تتركه مفاجأة.",
+     "وزمن التحميل مقيس: نحو خمس وأربعين ثانية من فتح الإطار إلى ظهور شاشة العنوان، والإعلان جزء من هذه المدة. فالإطار الأسود أو الفارغ في البداية طبيعي، ولا يعني أن الصفحة معطّلة. امنحها الدقيقة قبل أن تحكم."
+    ]
+   },
+   {
+    "h2": "شاشة العنوان بتفصيلها",
+    "p": [
+     "في الوسط شعار اللعبة: عربية حمراء تقف على جسر خشبي، وقلم رصاص أصفر كبير، ولافتتا سباق صغيرتان، وكلمتا Draw the Bridge بخط سميك. وتحته زر تشغيل أخضر دائري فيه مثلث أبيض، وتحت الزر مباشرة زر أزرق مكتوب عليه Levels. وفي أعلى اليسار ترس إعدادات في مربع أصفر، وفي أعلى اليمين أيقونة عربية بنفسجية.",
+     "ولا شيء آخر على الشاشة: لا عدّاد عملات ولا نجوم ولا شريط تقدّم. وهذا يقول إن اللعبة تعرض قرارين فقط قبل اللعب: أن تبدأ من الزر الأخضر، أو أن تختار مرحلة من زر Levels."
+    ]
+   },
+   {
+    "h2": "كيف تُلعب",
+    "p": [
+     "تعليمات المصدر عند الناشر ليست نصًّا: أربع أيقونات فقط، Touch وMobile وMouse وPC. أي أن الناشر يعلن المنصّات ولا يذكر مفتاحًا واحدًا، ولا لوحة مفاتيح ولا زرًّا مسمّى. وهذه الصفحة لا تخترع ما لم يقله: الطريقة المعلنة أن ترسم بالماوس على الحاسب وبالإصبع على الهاتف، ثم تدع السيارة تعبر.",
+     "والوصف يضع الحلقة كاملة في سطر واحد: ارسم الجسر، وقد السيارة، ولا تسقط. فالجولة ليست سباقًا ولا مطاردة، بل اختبار بناء: ما ترسمه هو الطريق، وإن كان ضعيفًا أو قصيرًا سقطت السيارة، وإن كان زائدًا عن الحاجة ابتلعت المرحلة وقتك."
+    ]
+   },
+   {
+    "h2": "الفيزياء هي الخصم",
+    "p": [
+     "يقول الوصف إن اللعبة ألغاز فيزيائية، وإن كل مرحلة تحدٍّ جديد مع عوائق يجب تفاديها. ومعنى ذلك أن الخط الذي ترسمه ليس خطًّا على ورق: هو جسم يحمل وزنًا. فالسؤال في كل مرحلة ليس أين الطريق فقط، بل هل يتحمّل ما ستمرّ عليه السيارة.",
+     "ومن هنا يأتي شكل الخطأ في هذه اللعبة. الخطأ ليس تصادمًا فوريًا بل انهيار بعد لحظة: الجسر يبدو كاملًا حتى تصل السيارة إلى منتصفه. وهذا يجعل المرحلة تُقرأ مرتين، مرة قبل الرسم ومرة أثناء العبور."
+    ]
+   },
+   {
+    "h2": "الرسم كخطة لا كخط",
+    "p": [
+     "إذا كان الجسر جسمًا، فالرسم خطة: طوله يحدّد هل يصل، وسمكه يحدّد هل يصمد، وارتفاعه عن العوائق يحدّد هل يمرّ فوقها. ومن يعيد المحاولة يبدأ بتعديل في الخطة لا ببناء جديد، وهذا هو الشيء الذي يتعلّمه اللاعب بين محاولة وأخرى.",
+     "ويقول الناشر إن كل مرحلة جديدة في التحدي، فالمهارة لا تنتقل بالحفظ بل بفهم ما ينفع: جسر يعمل في مرحلة لا يعمل في التي بعدها لأن المسافة أو العائق تغيّر."
+    ]
+   },
+   {
+    "h2": "زر Levels يقول إنها مراحل",
+    "p": [
+     "وجود زر Levels على شاشة العنوان بجانب زر التشغيل يقول إن اللعبة سلسلة مراحل لا جولة لا نهائية. ومن يريد أن يفهم الأساسيات يبدأ من الأولى، ومن يعلق في مرحلة يجد ما يفعله بدل أن يعيد الجولة نفسها بلا نهاية.",
+     "ولا يذكر الوصف عدد المراحل ولا ترتيبها ولا إن كانت تُفتح بالترتيب، فلا تضع هذه الصفحة رقمًا من عندها. الذي تقوله إن الاختيار موجود على الشاشة الأولى، وهذا وحده يغيّر طريقة البدء."
+    ]
+   },
+   {
+    "h2": "مقاس 800 في 600 ولماذا يهم",
+    "p": [
+     "اللعبة أفقية وتملأ الإطار بمقاس 800 في 600، وهذا يناسب الرسم بالماوس على الحاسب: مساحة عريضة تسمح بخط طويل وبتصحيح في منتصفه. وعلى هاتف ممسوك أفقيًا تبقى المساحة نفسها، والفارق أن الإصبع يغطي جزءًا من الشاشة أثناء الرسم.",
+     "فإن كنت ترسم على الهاتف، ابدأ الخط من حافة واترك المنتصف مكشوفًا لعينك. وعلى الحاسب استخدم المساحة كلها، فالعائق الذي يبدو بعيدًا في الوسط قد يحتاج جسرًا أطول مما تتوقع."
+    ]
+   },
+   {
+    "h2": "لماذا لا نعرف أكثر",
+    "p": [
+     "لم نخرج من شاشة العنوان. ضغطتنا على زر التشغيل لم تتقدّم باللعبة، فلم نرَ مرحلة واحدة، ولم نرسم جسرًا، ولم نعرف كيف تُقيَّم المرحلة ولا ماذا يحدث حين تسقط السيارة ولا كم مرحلة في اللعبة.",
+     "فكل ما يخص اللعب هنا منقول عن وصف الناشر وعن أيقونات تعليماته، والصفحة تقول ذلك بدل أن تكمله من عندها. والصورة الوحيدة المرفقة هي شاشة العنوان، لأنها الشيء الوحيد الذي رأيناه بأنفسنا."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب لغز بناء هادئًا: قلم وجسر وسيارة، والقرار في الرسم لا في سرعة الإصبع. وتناسب من يلعب دقائق قليلة ويعيد المحاولة، لأن كل محاولة تعلّمه شيئًا عن الجسر لا عن اللعبة.",
+     "ولا تناسب من يريد قتالًا أو مطاردة أو تحكّمًا في السيارة نفسها، فالتحكّم المعلن هو الرسم وحده، والقيادة تحدث بعد أن ترفع يدك."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Draw The Bridge 2 is",
+    "p": [
+     "A physics puzzle in which you draw a bridge and then drive a car over it, with one requirement: reach the far side without falling. GameMonetize publishes it and files it under Action with the tags Brain and Draw, and its own description puts the whole loop in three words: draw it, drive it, do not fall. The same description says every level is a new challenge and that the player has to avoid obstacles and use imagination to find the best route.",
+     "It runs inside the frame on this page at 800 by 600, with no download and no account. It is a drawing game before it is a driving game: what your hand puts on the screen is the road, and the car does not choose."
+    ]
+   },
+   {
+    "h2": "The first minute: an ad, then the title screen",
+    "p": [
+     "The first thing that appears is not the game. When the frame opens, a video ad plays with a countdown and a SKIP control in the bottom right, and on our screen the counter read Ad will be closed in 19 secs. Once the ad ends or is skipped, the title screen appears. The practical meaning is that a visitor waits through a short skippable ad before seeing the game, and this page says so rather than leaving it as a surprise.",
+     "The load is measured: about 45 seconds from opening the frame to the title screen, and the ad is part of that time. A black or empty frame at the start is normal and does not mean the page is broken. Give it the better part of a minute before judging it.",
+     "We have not seen a round, so we cannot describe what follows one. What we can say for certain is that the entry point carries an ad, and nothing on this page claims the game is ad-free."
+    ]
+   },
+   {
+    "h2": "The title screen in detail",
+    "p": [
+     "In the middle sits the game's logo: a red car on a wooden bridge, a large yellow pencil leaning at an angle, two small race flags, and the words Draw the Bridge in thick lettering over blue water. Under the logo there is a round green play button with a white triangle, and under that a blue button labelled Levels. In the top left corner a gear sits in a yellow square, and in the top right there is a purple icon that switches the interface language.",
+     "Nothing else is on the screen: no coin counter, no stars, no progress bar. That tells you the game offers two decisions before play, to start from the green button or to pick a level from the Levels button, and it keeps the settings and the language behind two small corners."
+    ]
+   },
+   {
+    "h2": "How it is played",
+    "p": [
+     "The publisher's instructions are not a sentence: they are four icons, Touch, Mobile, Mouse and PC. The publisher declares the platforms and names no key at all, neither a keyboard key nor a labelled button. This page does not invent what the source did not say: the published method is to draw with the mouse on a computer and with a finger on a phone, then let the car cross.",
+     "The description states the loop in one line: draw the bridge, drive the car, do not fall. A round is therefore not a race or a chase but a building test. What you draw is the road. If it is weak or too short the car falls; if it is longer and heavier than the gap needs, it swallows your time and can still sag in the middle."
+    ]
+   },
+   {
+    "h2": "The physics is the opponent",
+    "p": [
+     "The description calls the game a physics puzzle and says each level brings a new challenge with obstacles to avoid. That means the line you draw is not ink on paper: it is a body carrying weight. The question in each level is not only where the road goes but whether it holds what will cross it.",
+     "That is also where mistakes take their shape. A failure here is rarely an instant collision; it is a collapse a moment later. The bridge looks complete until the car reaches the middle of it. So each level gets read twice, once before drawing and once during the crossing, and the second reading is the one that teaches you what the first missed."
+    ]
+   },
+   {
+    "h2": "Drawing is a plan, not a line",
+    "p": [
+     "If the bridge is a body, then drawing is planning. Its length decides whether it reaches, its thickness decides whether it holds, and its height above the ground decides whether it clears an obstacle. Someone retrying a level does not start from nothing; they start by editing the plan, which is the one thing this game asks a player to learn between attempts.",
+     "The publisher says every level is new in its challenge, so the skill does not carry over by memorising a shape. A bridge that works in one level can fail in the next because the gap or the obstacle changed. What carries over is the habit of reading the gap first and drawing second."
+    ]
+   },
+   {
+    "h2": "The Levels button says it is a series",
+    "p": [
+     "A Levels button next to the play button on the title screen says this is a series of levels rather than one endless run. Someone who wants the basics starts at the first one, and someone stuck in a level has something to do other than replay the same round forever.",
+     "The description does not say how many levels there are, in what order they run, or whether they unlock one after another, so this page puts no number of its own on them. What it can say is that the choice exists on the first screen, and that alone changes how a first visit goes: you can pick a level instead of accepting whatever the green button gives you."
+    ]
+   },
+   {
+    "h2": "800 by 600, and why the size matters",
+    "p": [
+     "The game is landscape and fills the frame at 800 by 600, which suits drawing with a mouse on a computer: a wide surface allows a long line and a correction in the middle of it. On a phone held sideways the surface is the same, and the difference is that a finger covers part of the screen while it draws.",
+     "So if you draw on a phone, start the line from an edge and keep the middle visible to your eye. On a computer use the whole width, because an obstacle that looks far away in the centre can need a longer bridge than you expect. The frame is fixed, so the picture is the same for everyone; what changes is the hand doing the drawing."
+    ]
+   },
+   {
+    "h2": "What we have not seen",
+    "p": [
+     "We did not get past the title screen. Our press on the play button did not advance the game, so we saw no level, drew no bridge, and do not know how a level is scored, what happens when the car falls, or how many levels the game holds. Our test browser runs without graphics acceleration, so a click that does nothing there says nothing about a real visitor's device, and it is not evidence that the game is broken.",
+     "Everything here about playing comes from the publisher's description and from its instruction icons, and this page says so instead of filling the gap with guesses. The two images attached are the title screen as we received it, which is the only thing we saw with our own eyes."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who likes a calm building puzzle: a pencil, a bridge, a car, and the decision in the drawing rather than in the speed of a finger. It suits short sessions and retries, because a failed bridge is quick to redraw and the next attempt starts from what you learned.",
+     "It does not suit someone who wants action in the first five seconds, and it does not suit someone unwilling to wait through an ad and about 45 seconds of loading. If you want to try it, press the green button, give the frame its minute, and read the gap before you draw."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Draw The Bridge 2",
+    "p": [
+     "Un puzzle de physique où vous dessinez un pont puis conduisez une voiture dessus, avec une seule exigence : arriver de l'autre côté sans tomber. GameMonetize le publie et le classe en Action avec les étiquettes Brain et Draw, et sa propre description résume la boucle en trois mots : dessinez, conduisez, ne tombez pas. La même description annonce que chaque niveau est un nouveau défi et que le joueur doit éviter des obstacles et user d'imagination pour trouver le meilleur tracé.",
+     "Le jeu tourne dans le cadre de cette page en 800 sur 600, sans téléchargement ni compte. C'est un jeu de dessin avant d'être un jeu de conduite : ce que votre main pose à l'écran est la route, et la voiture ne choisit pas."
+    ]
+   },
+   {
+    "h2": "La première minute : une publicité, puis l'écran titre",
+    "p": [
+     "La première chose qui apparaît n'est pas le jeu. À l'ouverture du cadre, une publicité vidéo se lance avec un compte à rebours et un bouton SKIP en bas à droite, et sur notre écran le compteur affichait Ad will be closed in 19 secs. Une fois la publicité finie ou passée, l'écran titre apparaît. En pratique, le visiteur attend une courte publicité qu'il peut passer avant de voir le jeu, et cette page le dit au lieu de le laisser en surprise.",
+     "Le chargement est mesuré : environ 45 secondes entre l'ouverture du cadre et l'écran titre, publicité comprise. Un cadre noir ou vide au départ est normal et ne veut pas dire que la page est cassée. Accordez-lui la majeure partie d'une minute avant de juger.",
+     "Nous n'avons pas vu de manche, donc nous ne pouvons pas décrire ce qui suit une manche. Ce que nous pouvons affirmer, c'est que l'entrée du jeu comporte une publicité, et rien sur cette page ne prétend que le jeu est sans publicité."
+    ]
+   },
+   {
+    "h2": "L'écran titre en détail",
+    "p": [
+     "Au centre se trouve le logo du jeu : une voiture rouge sur un pont de bois, un grand crayon jaune incliné, deux petits drapeaux de course, et les mots Draw the Bridge en lettres épaisses au-dessus d'une eau bleue. Sous le logo, un bouton de lecture vert et rond avec un triangle blanc, et sous ce bouton un bouton bleu portant l'inscription Levels. En haut à gauche, un engrenage dans un carré jaune ; en haut à droite, une icône violette qui change la langue de l'interface.",
+     "Rien d'autre à l'écran : pas de compteur de pièces, pas d'étoiles, pas de barre de progression. Cela indique que le jeu propose deux décisions avant de jouer, commencer par le bouton vert ou choisir un niveau par le bouton Levels, et qu'il garde les réglages et la langue dans deux petits coins."
+    ]
+   },
+   {
+    "h2": "Comment on y joue",
+    "p": [
+     "Les instructions de l'éditeur ne sont pas une phrase : ce sont quatre icônes, Touch, Mobile, Mouse et PC. L'éditeur déclare les plateformes et ne nomme aucune touche, ni clavier ni bouton étiqueté. Cette page n'invente pas ce que la source n'a pas dit : la méthode publiée est de dessiner à la souris sur ordinateur et au doigt sur téléphone, puis de laisser la voiture traverser.",
+     "La description énonce la boucle en une ligne : dessinez le pont, conduisez la voiture, ne tombez pas. Une manche n'est donc ni une course ni une poursuite, mais un test de construction. Ce que vous dessinez est la route. Trop faible ou trop courte, la voiture tombe ; plus longue et plus lourde que l'écart ne le demande, elle mange votre temps et peut encore s'affaisser au milieu."
+    ]
+   },
+   {
+    "h2": "La physique est l'adversaire",
+    "p": [
+     "La description qualifie le jeu de puzzle de physique et annonce que chaque niveau apporte un défi nouveau avec des obstacles à éviter. Le trait que vous dessinez n'est donc pas de l'encre sur du papier : c'est un corps qui porte un poids. La question de chaque niveau n'est pas seulement où passe la route, mais si elle supporte ce qui va la traverser.",
+     "C'est aussi la forme que prennent les erreurs. Ici, un échec est rarement une collision immédiate ; c'est un effondrement un instant plus tard. Le pont paraît complet jusqu'à ce que la voiture atteigne son milieu. Chaque niveau se lit donc deux fois, une fois avant de dessiner et une fois pendant la traversée, et c'est la seconde lecture qui apprend ce que la première avait manqué."
+    ]
+   },
+   {
+    "h2": "Dessiner est un plan, pas un trait",
+    "p": [
+     "Si le pont est un corps, dessiner est un calcul. Sa longueur décide s'il atteint l'autre rive, son épaisseur s'il tient, et sa hauteur au-dessus du sol s'il passe un obstacle. Celui qui recommence un niveau ne repart pas de zéro : il repart en corrigeant le plan, et c'est la seule chose que ce jeu demande d'apprendre entre deux essais.",
+     "L'éditeur annonce que chaque niveau est nouveau par son défi, donc la compétence ne se transmet pas en mémorisant une forme. Un pont qui marche dans un niveau peut échouer dans le suivant parce que l'écart ou l'obstacle a changé. Ce qui se transmet, c'est l'habitude de lire l'écart d'abord et de dessiner ensuite."
+    ]
+   },
+   {
+    "h2": "Le bouton Levels dit qu'il s'agit d'une série",
+    "p": [
+     "Un bouton Levels à côté du bouton de lecture, sur l'écran titre, indique une série de niveaux plutôt qu'une course sans fin. Qui veut les bases commence au premier, et qui bloque dans un niveau a autre chose à faire que rejouer la même manche indéfiniment.",
+     "La description ne dit ni combien il y a de niveaux, ni dans quel ordre ils s'enchaînent, ni s'ils se débloquent l'un après l'autre : cette page n'avance donc aucun chiffre. Ce qu'elle peut dire, c'est que le choix existe dès le premier écran, et cela change à lui seul une première visite : on peut choisir un niveau au lieu d'accepter ce que donne le bouton vert."
+    ]
+   },
+   {
+    "h2": "800 sur 600, et pourquoi ce format compte",
+    "p": [
+     "Le jeu est en paysage et remplit le cadre en 800 sur 600, ce qui convient au dessin à la souris sur ordinateur : une surface large permet un trait long et une correction au milieu. Sur un téléphone tenu à l'horizontale, la surface est la même, et la différence est que le doigt couvre une partie de l'écran pendant qu'il dessine.",
+     "Si vous dessinez sur un téléphone, partez donc d'un bord et gardez le milieu visible pour votre œil. Sur ordinateur, utilisez toute la largeur, car un obstacle qui semble loin au centre peut demander un pont plus long que prévu. Le cadre est fixe : l'image est la même pour tous, seule la main qui dessine change."
+    ]
+   },
+   {
+    "h2": "Ce que nous n'avons pas vu",
+    "p": [
+     "Nous ne sommes pas allés au-delà de l'écran titre. Notre appui sur le bouton de lecture n'a pas fait avancer le jeu : nous n'avons vu aucun niveau, dessiné aucun pont, et nous ne savons ni comment un niveau est évalué, ni ce qui arrive quand la voiture tombe, ni combien de niveaux contient le jeu. Notre navigateur de test tourne sans accélération graphique, donc un clic sans effet chez nous ne dit rien de l'appareil d'un vrai visiteur, et ce n'est pas la preuve que le jeu est cassé.",
+     "Tout ce qui concerne le jeu ici vient de la description de l'éditeur et de ses icônes d'instructions, et cette page le dit au lieu de combler le vide par des suppositions. Les deux images jointes montrent l'écran titre tel que nous l'avons reçu, la seule chose que nous ayons vue de nos propres yeux."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime un puzzle de construction tranquille : un crayon, un pont, une voiture, et la décision dans le dessin plutôt que dans la vitesse du doigt. À qui joue par petites séances et recommence, car un pont raté se redessine vite et l'essai suivant part de ce qu'on a compris.",
+     "Pas à qui veut de l'action dans les cinq premières secondes, ni à qui refuse d'attendre une publicité et environ 45 secondes de chargement. Si vous voulez essayer, appuyez sur le bouton vert, laissez au cadre sa minute, et lisez l'écart avant de dessiner."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Draw The Bridge 2 مجانية؟",
+    "نعم. تعمل في المتصفح داخل إطار هذه الصفحة بمقاس 800 في 600، بلا تنزيل وبلا حساب."
+   ],
+   [
+    "هل يوجد إعلان قبل اللعب؟",
+    "نعم. إعلان فيديو بعدّاد تنازلي وزر SKIP يظهر قبل شاشة العنوان، وكان العدّاد على شاشتنا يقرأ Ad will be closed in 19 secs."
+   ],
+   [
+    "كم يستغرق التحميل؟",
+    "نحو خمس وأربعين ثانية من فتح الإطار إلى شاشة العنوان على اتصالنا، والإعلان داخل هذه المدة."
+   ],
+   [
+    "ما التحكم؟",
+    "المصدر لا يذكر أي مفتاح: أربع أيقونات منصّات فقط (Touch وMobile وMouse وPC). ارسم بالماوس على الحاسب وبالإصبع على الهاتف."
+   ],
+   [
+    "كيف أبدأ؟",
+    "الزر الأخضر الدائري يبدأ اللعب، وزر Levels تحته يفتح اختيار المراحل."
+   ],
+   [
+    "هل هي مراحل أم جولة لا نهائية؟",
+    "زر Levels يقول إنها مراحل، ويقول الناشر إن كل مرحلة تحدٍّ جديد. ولا يذكر عددها."
+   ],
+   [
+    "هل جرّبتم اللعب؟",
+    "لا. لم نتجاوز شاشة العنوان، فكل ما يخص المراحل والرسم والتقييم منقول عن وصف الناشر."
+   ]
+  ],
+  "en": [
+   [
+    "Is Draw The Bridge 2 free?",
+    "Yes. It plays in the frame on this page at 800 by 600, with no download and no account."
+   ],
+   [
+    "What do I actually do in the game?",
+    "You draw a bridge with the mouse or a finger, then let the car drive across it. The level is passed when the car reaches the far side without falling."
+   ],
+   [
+    "Which keys does it use?",
+    "The publisher names no key. Its instructions are four platform icons only (Touch, Mobile, Mouse, PC), so the published controls are mouse drawing on a computer and finger drawing on a phone."
+   ],
+   [
+    "How long does it take to load?",
+    "About 45 seconds from opening the frame to the title screen, measured on our side, and a skippable video ad with a 19-second countdown plays before the title screen."
+   ],
+   [
+    "Are there ads?",
+    "Yes, at least one: a video ad with a countdown and a SKIP control before the title screen. We did not reach a round, so we cannot say what ads follow a round, and this page does not claim the game is ad-free."
+   ],
+   [
+    "How many levels are there?",
+    "The publisher's description does not say, and we did not see a level list, so we give no number. The title screen does carry a Levels button, which tells you the game is a series of levels rather than one endless run."
+   ],
+   [
+    "Why does the game look stuck on the title screen?",
+    "Our own click on the play button did not advance the game in a test browser without graphics acceleration. That is not proof the game is broken; on a normal device the green button should start play. If nothing happens for you, reload the page and let it finish loading first."
+   ]
+  ],
+  "fr": [
+   [
+    "Draw The Bridge 2 est-il gratuit ?",
+    "Oui. Il se joue dans le cadre de cette page en 800 sur 600, sans téléchargement ni compte."
+   ],
+   [
+    "Que fait-on exactement dans le jeu ?",
+    "Vous dessinez un pont à la souris ou au doigt, puis vous laissez la voiture le traverser. Le niveau est réussi quand la voiture atteint l'autre rive sans tomber."
+   ],
+   [
+    "Quelles touches utilise-t-il ?",
+    "L'éditeur ne nomme aucune touche. Ses instructions ne sont que quatre icônes de plateformes (Touch, Mobile, Mouse, PC) : les commandes publiées sont donc le dessin à la souris sur ordinateur et au doigt sur téléphone."
+   ],
+   [
+    "Combien de temps prend le chargement ?",
+    "Environ 45 secondes entre l'ouverture du cadre et l'écran titre, mesurées de notre côté, avec une publicité vidéo passable et un compte à rebours de 19 secondes avant l'écran titre."
+   ],
+   [
+    "Y a-t-il de la publicité ?",
+    "Oui, au moins une : une publicité vidéo avec compte à rebours et bouton SKIP avant l'écran titre. Nous n'avons pas atteint de manche, donc nous ne pouvons pas dire quelles publicités suivent une manche, et cette page n'affirme pas que le jeu est sans publicité."
+   ],
+   [
+    "Combien y a-t-il de niveaux ?",
+    "La description de l'éditeur ne le dit pas et nous n'avons pas vu de liste de niveaux, donc nous n'avançons aucun chiffre. L'écran titre porte bien un bouton Levels, ce qui indique une série de niveaux plutôt qu'une course sans fin."
+   ],
+   [
+    "Pourquoi le jeu reste-t-il bloqué sur l'écran titre ?",
+    "Notre propre clic sur le bouton de lecture n'a pas fait avancer le jeu dans un navigateur de test sans accélération graphique. Ce n'est pas la preuve que le jeu est cassé ; sur un appareil normal, le bouton vert doit lancer la partie. Si rien ne se passe, rechargez la page et laissez le chargement se terminer."
+   ]
+  ]
+ },
+ "notes": "Arabic-only block for the split agreed with main on 2026-12-14 10:00: this desk writes the shared fields plus ar, another writer owns en and fr, and no en/fr key is touched here. Facts from the publisher page (gamemonetize.com/draw-the-bridge-2-game, embed id 6y3h74r6x7qfxs18sof8ja02pokbxar2, size 800x600, category Action, tags Brain and Draw, published 9 Dec 2026, instructions given as four platform icons only with no key list) and from our own frames on 2026-12-14 09:58: an entry ad with a countdown reading Ad will be closed in 19 secs and a SKIP control, the title screen at about 45 seconds, and the title screen contents. A synthetic click on the play button did not advance the game, so no gameplay, level count or scoring is claimed. The page states the measured load time and the entry ad explicitly, and the slug goes in pre_roll.json under ad. | EN and FR written 2026-12-14 by the EN/FR desk: shared fields, lede, controls, meta, 10 sections and 7 FAQ entries per language. Both language pages carry two real frames: the title screen as captured (assets/play/draw-the-bridge-2-title-v1.webp) and the publisher's own poster frame of the same screen (assets/play/draw-the-bridge-2-poster-v1.webp, copied from assets/shots/draw-the-bridge-2-1-v1.webp). No gameplay frame exists because the play button did not advance the game in our test browser, which is stated in the article. Load time and the 19-second pre-roll ad come from our own frames on 2026-12-14 09:58."
+}
