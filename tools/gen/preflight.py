@@ -451,6 +451,11 @@ def block_names(slug):
 def dup_check(slug, base_rev=None):
     """Return (decision, report_lines). decision is PASS, WARN or REJECT."""
     existing = catalogue_at(base_rev)
+    # A retired game keeps its record in the base revision, but it is no longer a page
+    # anyone can reach, so its name must not block the same game coming back under a
+    # readable slug (Sunleaf, renamed from its provider hash before it was ever live).
+    retired_slugs = set(retirement_records())
+    existing = [r for r in existing if r.get("slug") not in retired_slugs]
     others = [r for r in existing if r.get("slug") != slug]
     new_names = [n for n in block_names(slug) if n]
     new_norm = {norm_name(n) for n in new_names if norm_name(n)}
