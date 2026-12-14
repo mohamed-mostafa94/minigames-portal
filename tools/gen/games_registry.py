@@ -54,6 +54,8 @@ def main():
             "status": old.get("status") if old.get("status") == "rejected" else "published",
             "assigned_to": old.get("assigned_to"),
             "tested_at": old.get("tested_at"),
+            "tested_by": old.get("tested_by"),
+            "published_at": old.get("published_at"),
             "reason": old.get("reason") if old.get("status") == "rejected" else None,
         }
     for slug, rec in retired.items():
@@ -65,6 +67,8 @@ def main():
             "status": "rejected",
             "assigned_to": None,
             "tested_at": old.get("tested_at"),
+            "tested_by": old.get("tested_by"),
+            "published_at": old.get("published_at"),
             "reason": rec.get("reason"),
         }
     for c in cands:
@@ -90,6 +94,8 @@ def main():
             "assigned_to": assigned,
             "assigned_at": since if status == "assigned" else None,
             "tested_at": old.get("tested_at"),
+            "tested_by": old.get("tested_by"),
+            "published_at": old.get("published_at"),
             "reason": old.get("reason"),
             "provider_id": c.get("id"),
             "embed": c.get("url"),
