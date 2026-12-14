@@ -55,8 +55,14 @@ def main():
             out += '\n'
         p.write_text(s[:m.start(1)] + out + s[m.end(1):], encoding='utf-8')
         print('%s/%s: +%d figures, %d now' % (slug, lang, added, p.read_text(encoding='utf-8').count('<figure')))
+    return missing
 
 
 if __name__ == '__main__':
-    main()
-    # main() prints each missing capture; the exit stays 0 because the page is still valid
+    missing = main()
+    # A dropped figure is a content hole, not a style choice: the page looks finished with one
+    # picture fewer, and the only trace used to be a line of output nobody read. Fail instead, so
+    # the build stops where the missing capture is, and name the tag in the message.
+    if missing:
+        sys.exit('%d figure(s) dropped: the tag has no capture on disk - see MISSING lines above'
+                 % len(missing))

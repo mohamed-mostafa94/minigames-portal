@@ -1,26 +1,36 @@
 {
  "en": {
   "1": {
-   "tag": "poster",
-   "alt": "The title screen of Draw The Bridge 2: a red cartoon car on a wooden bridge, a large yellow pencil leaning beside it, two small race flags, and the words Draw the Bridge in thick letters over blue water, on a light blue background, with a round green play button and a blue Levels button below",
-   "cap": "The title screen at the publisher's own size: the logo, the green play button and the Levels button, and nothing else."
-  },
-  "3": {
    "tag": "title",
    "alt": "The same Draw The Bridge 2 title screen as it arrives in our frame, with a gear in a yellow square in the top left corner and a purple icon in the top right corner",
    "cap": "The same screen in our frame: settings sit behind the gear in the top left, and the interface language behind the purple icon in the top right."
+  },
+  "2": {
+   "tag": "level2",
+   "alt": "Draw The Bridge 2 level 2: a red car stopped on the edge of a brick wall with a gap before the black-and-yellow barrier, a red flag between them, and the green Skip button with a hint counter showing 2 at the bottom.",
+   "cap": "The puzzle: car, gap, barrier."
+  },
+  "3": {
+   "tag": "bridge",
+   "alt": "Draw The Bridge 2 level 2 after the line is drawn: a plank runs from the brick wall to the barrier post, the red car sits on it mid-crossing, and the red flag stands behind.",
+   "cap": "After the line is drawn: the plank holds the car mid-crossing."
   }
  },
  "fr": {
   "1": {
-   "tag": "poster",
-   "alt": "L'écran titre de Draw The Bridge 2 : une voiture rouge de dessin animé sur un pont de bois, un grand crayon jaune incliné à côté, deux petits drapeaux de course et les mots Draw the Bridge en lettres épaisses au-dessus d'une eau bleue, sur un fond bleu clair, avec un bouton de lecture vert et rond et un bouton bleu Levels en dessous",
-   "cap": "L'écran titre à la taille de l'éditeur : le logo, le bouton de lecture vert et le bouton Levels, et rien d'autre."
-  },
-  "3": {
    "tag": "title",
    "alt": "Le même écran titre de Draw The Bridge 2 tel qu'il arrive dans notre cadre, avec un engrenage dans un carré jaune en haut à gauche et une icône violette en haut à droite",
    "cap": "Le même écran dans notre cadre : les réglages derrière l'engrenage en haut à gauche, la langue de l'interface derrière l'icône violette en haut à droite."
+  },
+  "2": {
+   "tag": "level2",
+   "alt": "Draw The Bridge 2 niveau 2 : une voiture rouge arrêtée au bord d'un mur de briques, une brèche avant la barrière jaune et noire, un drapeau rouge entre les deux, et le bouton vert Skip avec un compteur d'indices à 2 en bas.",
+   "cap": "L'énigme : voiture, brèche, barrière."
+  },
+  "3": {
+   "tag": "bridge",
+   "alt": "Draw The Bridge 2 niveau 2 après le tracé : une planche relie le mur de briques au poteau de la barrière, la voiture rouge est dessus en pleine traversée, et le drapeau rouge se dresse derrière.",
+   "cap": "Après le tracé : la planche porte la voiture en pleine traversée."
   }
  },
  "ar": {
@@ -30,14 +40,14 @@
    "cap": "شاشة العنوان كما وصلنا إليها بعد الإعلان والتحميل: قرارَان فقط، زر تشغيل وزر Levels."
   },
   "2": {
-   "tag": "gameplay",
-   "alt": "المرحلة 2 في Draw the Bridge 2: لافتة Level - 2 أعلى الشاشة، سيارة حمراء على حافة سور من الطوب، وفجوة فيها درجة طوب صغيرة، وعلم أحمر، وحاجز أصفر وأسود مخطط على اليمين، وأزرار تلميحات وزر Skip",
-   "cap": "المرحلة 2 قبل الرسم: سيارة على الطوب وفجوة وحاجز، وزر Skip هو نفسه إعلان."
+   "tag": "level2",
+   "alt": "المرحلة 2 في Draw The Bridge 2: سيارة حمراء واقفة على حافة حائط طوبي وأمامها فجوة قبل حاجز أصفر وأسود، وعلم أحمر بينهما، وزر Skip أخضر وعدّاد تلميحات 2 أسفل الشاشة.",
+   "cap": "اللغز: عربية وفجوة وحاجز."
   },
   "3": {
-   "tag": "gameplay",
-   "alt": "بعد الرسم: خط أسود مائل من عند السيارة إلى الحاجز، والسيارة مائلة عند بداية الخط ولم تعبر الفجوة",
-   "cap": "الخط صار جسرًا، لكن العربية لم تصعد عليه لأن الرسم بدأ فوق الطوب لا عليه."
+   "tag": "bridge",
+   "alt": "المرحلة 2 بعد رسم الخط: لوح يمتد من حائط الطوب إلى عمود الحاجز، والسيارة الحمراء عليه في منتصف العبور، والعلم الأحمر واقف ورا.",
+   "cap": "بعد رسم الخط: اللوح شايل العربية في نص العبور."
   }
  }
 }
