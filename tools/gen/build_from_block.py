@@ -460,3 +460,9 @@ if __name__ == '__main__':
     dest = sys.argv[3] if len(sys.argv) > 3 and sys.argv[2] == '--dest' else str(ROOT)
     for lang in ('en', 'ar', 'fr'):
         print('built', build(slug, lang, dest))
+    # The block carries the player at its default 480x320, so a page built here ships in the wrong
+    # frame unless the fit runs now. Leaving it to a script someone remembers to run afterwards is
+    # how 21 pages shipped in a box their own link contradicted, and why a rebuilt game came back
+    # mismatched after being fixed.
+    import player_fit
+    player_fit.apply([slug])

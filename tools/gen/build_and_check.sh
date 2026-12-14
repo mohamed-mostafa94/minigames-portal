@@ -45,6 +45,10 @@ python3 tools/gen/audit_schema.py --fix
 python3 tools/gen/audit_schema.py
 python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py
+# Fit the player to the game's own declared size, then judge it: the guard must run after the fit,
+# or it measures the state the build left behind instead of the state we ship.
+python3 tools/gen/player_fit.py --all
+
 # The player frame must match the size the game's own link declares. This runs last because it
 # reads the built pages: a game that loads inside bars looks fine in every other check.
 python3 tools/gen/frame_guard.py --strict
