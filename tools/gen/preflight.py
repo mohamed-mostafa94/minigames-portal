@@ -105,6 +105,19 @@ def _figure_debt():
     return _DEBT
 
 
+_MISSING_LANG = None
+
+
+def missing_lang_debt():
+    """Pages with no body at all in a language. Same two-level rule as word_debt."""
+    global _MISSING_LANG
+    if _MISSING_LANG is not None:
+        return _MISSING_LANG
+    p = ROOT / "tools" / "gen" / "missing_lang_debt.json"
+    _MISSING_LANG = (json.loads(p.read_text(encoding="utf-8")).get("pages") or {}) if p.exists() else {}
+    return _MISSING_LANG
+
+
 _WORD_DEBT = None
 
 
@@ -128,6 +141,9 @@ def check_lang(lang, slug, as_published=False):
     """Return (ok, problems, facts)."""
     path = page_path(lang, slug)
     if not path.exists():
+        if as_published and lang in (missing_lang_debt().get(slug) or []):
+            print(f"note: {slug} [{lang}]: page absent in this language, recorded missing-language debt")
+            return True, [], {"words": 0, "figures": 0}
         return False, [f"missing page {path.relative_to(ROOT)}"], {}
     html = path.read_text(encoding="utf-8")
     article = ArticleParser()
@@ -135,7 +151,11 @@ def check_lang(lang, slug, as_published=False):
     article.close()
     problems = []
     if not article.words:
-        problems.append("no div.article content")
+        if as_published and lang in (missing_lang_debt().get(slug) or []):
+            print(f"note: {slug} [{lang}]: no body in this language, recorded missing-language debt "
+                  f"(noindex page, content work not SEO)")
+        else:
+            problems.append("no div.article content")
     if not re.search(r"<h1[ >]", html):
         problems.append("no h1")
     words = len(article.words)

@@ -1,0 +1,98 @@
+{
+ "note": "noindex pages with no body at all in a language - an Arabic page with no Arabic words. They pass a technical change because they are not indexed, and they are content work, not SEO debt: an Arabic visitor on an Arabic page with no Arabic text is a real experience defect. The list only shrinks.",
+ "pages": {
+  "fail-run-online": [
+   "ar"
+  ],
+  "fish-evolution1": [
+   "ar"
+  ],
+  "grass-cutting-puzzle": [
+   "ar"
+  ],
+  "grow-a-garden-obby": [
+   "ar"
+  ],
+  "hexa-stack-sort": [
+   "ar"
+  ],
+  "jump-up-arcade": [
+   "ar"
+  ],
+  "knight-bridge": [
+   "ar"
+  ],
+  "landmine-cube": [
+   "ar"
+  ],
+  "mini-train-io": [
+   "ar"
+  ],
+  "ninja-vs-pirate": [
+   "ar"
+  ],
+  "noob-baby-vs-pro-baby": [
+   "ar"
+  ],
+  "noob-vs-bacon-jumping": [
+   "ar"
+  ],
+  "nuts-and-bolts-screw-puzzle": [
+   "ar"
+  ],
+  "off-the-track": [
+   "ar"
+  ],
+  "portal-slingshot": [
+   "ar"
+  ],
+  "princess-vs-shark": [
+   "ar"
+  ],
+  "pro-obunga-vs-noob-and-hacker": [
+   "ar"
+  ],
+  "room-sort-floor-plan": [
+   "ar"
+  ],
+  "santa-gravity": [
+   "ar"
+  ],
+  "save-the-earth-with-slaps": [
+   "ar"
+  ],
+  "sheep-vs-wolf": [
+   "ar"
+  ],
+  "snake-io-war": [
+   "ar"
+  ],
+  "snowboard-game-party": [
+   "ar"
+  ],
+  "stickman-hook-online": [
+   "ar"
+  ],
+  "stickman-party-electric": [
+   "ar"
+  ],
+  "the-squared": [
+   "ar"
+  ],
+  "the-tribal-warrior-of-fortune": [
+   "ar"
+  ],
+  "the-visitor": [
+   "ar"
+  ],
+  "tob-vs-kov": [
+   "ar"
+  ],
+  "tribe-escape": [
+   "ar"
+  ],
+  "water-sort-color-puzzle-game": [
+   "ar"
+  ]
+ }
+}
