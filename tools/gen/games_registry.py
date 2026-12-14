@@ -5,7 +5,8 @@ The registry is the only reference a writer consults before writing, and it answ
 "no" for any game already in it. Status values:
 
   available   a candidate that has not been tested
-  assigned    handed to a writer or tester; returns to available after an hour
+  assigned    handed to a writer or tester; returns to available after ASSIGN_HOURS
+  passed      the tester measured it and it passed, waiting for a writer
   written     a page exists, not published yet
   published   live
   rejected    tested and refused, with the reason
@@ -26,7 +27,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 REG = ROOT / "games-registry.json"
 CANDS = ROOT / "tools" / "gen" / "candidate_games.json"
 CATS = ("puzzle", "arcade", "action", "sports", "shooting", "racing", "strategy", "two-player")
-ASSIGN_HOURS = 1
+ASSIGN_HOURS = 6
 
 
 def load(path, default):
@@ -105,7 +106,7 @@ def main():
     by_cat = {}
     for g in games.values():
         counts[g["status"]] = counts.get(g["status"], 0) + 1
-        if g["status"] in ("available", "assigned", "written"):
+        if g["status"] in ("available", "assigned", "passed", "written"):
             by_cat.setdefault(g["category"] or "?", {})
             by_cat[g["category"] or "?"][g["status"]] = by_cat[g["category"] or "?"].get(g["status"], 0) + 1
 

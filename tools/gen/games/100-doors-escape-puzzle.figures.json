@@ -1,0 +1,23 @@
+{
+ "en": {
+  "1": {
+   "tag": "level1",
+   "alt": "Level 1 of 100 Doors Escape Puzzle: a garden scene with red and white striped barriers, a wooden tool rack holding a hammer, two screwdrivers, a trowel and a wrench, a yellow and black striped hive hanging from a rope, a white hand cursor on the rack, a gear button at the top left, a pink restart button at the top right and a SKIP LEVEL button at the bottom",
+   "cap": "Level 1 as it opens: the tool rack, the hanging hive and the SKIP LEVEL button."
+  }
+ },
+ "ar": {
+  "1": {
+   "tag": "level1",
+   "alt": "المرحلة الأولى في 100 Doors Escape Puzzle: مشهد حديقة فيه حواجز مخططة أحمر وأبيض، وحاملة أدوات خشبية عليها شاكوش ومفكان ومسطرين ومفتاح ربط، وخلية مخططة أصفر وأسود معلقة بحبل، ومؤشر يد أبيض على الحاملة، وزر ترس أعلى اليسار، وزر إعادة تشغيل وردي أعلى اليمين، وزر SKIP LEVEL في الأسفل",
+   "cap": "المرحلة الأولى كما تُفتح: حاملة الأدوات والخلية المعلقة وزر تخطي المرحلة."
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "level1",
+   "alt": "Niveau 1 de 100 Doors Escape Puzzle : une scène de jardin avec des barrières rayées rouge et blanc, un porte-outils en bois portant un marteau, deux tournevis, une truelle et une clé, une ruche rayée jaune et noir suspendue à une corde, un curseur en forme de main blanche sur le porte-outils, un bouton engrenage en haut à gauche, un bouton de redémarrage rose en haut à droite et un bouton SKIP LEVEL en bas",
+   "cap": "Niveau 1 à l'ouverture : le porte-outils, la ruche suspendue et le bouton SKIP LEVEL."
+  }
+ }
+}

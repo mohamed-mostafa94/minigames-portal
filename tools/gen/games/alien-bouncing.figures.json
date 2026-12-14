@@ -1,0 +1,23 @@
+{
+ "en": {
+  "1": {
+   "tag": "play",
+   "alt": "Alien Bouncing in play: a black playfield with a white ball above an orange alien at the bottom, a music note button at the top right, and two counters reading 0 under the field",
+   "cap": "In play: the ball above the alien, both counters at 0."
+  }
+ },
+ "ar": {
+  "1": {
+   "tag": "play",
+   "alt": "Alien Bouncing أثناء اللعب: ملعب أسود فيه كرة بيضاء فوق كائن برتقالي في الأسفل، وزر نوتة موسيقية أعلى اليمين، وعدّادان عند 0 تحت الملعب",
+   "cap": "أثناء اللعب: الكرة فوق الكائن والعدّادان عند 0."
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "play",
+   "alt": "Alien Bouncing en jeu : un terrain noir avec une balle blanche au-dessus d'un alien orange en bas, un bouton note de musique en haut à droite et deux compteurs à 0 sous le terrain",
+   "cap": "En jeu : la balle au-dessus de l'alien, les deux compteurs à 0."
+  }
+ }
+}
