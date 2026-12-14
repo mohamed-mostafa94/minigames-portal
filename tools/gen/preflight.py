@@ -161,7 +161,9 @@ def check_lang(lang, slug, as_published=False):
     words = len(article.words)
     if words < MIN_WORDS:
         debt = word_debt().get(slug) or {}
-        if as_published and lang in debt:
+        if as_published and lang in (missing_lang_debt().get(slug) or []):
+            print(f"note: {slug} [{lang}]: no body at all in this language, recorded missing-language debt")
+        elif as_published and lang in debt:
             print(f"note: {slug} [{lang}]: {words} words in div.article, recorded word debt "
                   f"(was {debt[lang]} when it was listed)")
         else:
