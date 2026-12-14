@@ -8,8 +8,8 @@
   "sports": 26,
   "arcade": 188,
   "racing": 20,
-  "strategy": 12,
-  "all": 505
+  "strategy": 13,
+  "all": 506
  },
  "games": [
   {
@@ -9335,6 +9335,24 @@
     "en": "Babel Lab",
     "ar": "Babel Lab",
     "fr": "Babel Lab"
+   }
+  },
+  {
+   "slug": "world-war-2-strategy-games",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "World War 2: Strategy Games: Normandy or the Atlantic Wall | Box Games",
+    "ar": "World War 2: Strategy Games: نورماندي أو الحائط الأطلسي | Box Games",
+    "fr": "World War 2: Strategy Games : Normandie ou mur de l'Atlantique | Box Games"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "World War 2: Strategy Games",
+    "ar": "World War 2: Strategy Games",
+    "fr": "World War 2: Strategy Games"
    }
   }
  ]
