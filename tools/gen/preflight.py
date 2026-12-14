@@ -513,6 +513,13 @@ def main():
         retired = retirement_records()
         previously_retired = json.loads(prior.stdout) if prior.returncode == 0 else {}
         newly_retired = set(retired) - previously_retired.keys()
+        # Retiring is the one way a page leaves the site without being deleted, so a new
+        # record has to carry the proof that the old URL is really gone. Records already
+        # in the base revision are protected from edits below and are not re-judged here.
+        for slug in sorted(newly_retired):
+            if not (retired[slug].get('evidence') or '').strip():
+                removal_errors.append(
+                    f'new retirement record {slug} needs evidence that the old URL is 404 and out of the sitemap')
         if prior.returncode == 0:
             for slug, entry in json.loads(prior.stdout).items():
                 if retired.get(slug) != entry:
