@@ -403,7 +403,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">ثلاث لغات وكتالوج واحد</h2>
 <p class="b2-catprose">كل صفحة موجودة بالإنجليزية والعربية والفرنسية، والصفحات العربية مكتوبة بالعربية لا مترجمة سطرًا بسطر. والرقم في الشريط العلوي يعدّ الصفحات المنشورة، فيتحرك عند إضافة لعبة أو عند إخراج صفحة من الفهرس بقرار، ولا يعدّ اللعبة نفسها مرتين عبر اللغات.</p>
 <h2 class="sec">ما لا ننشره</h2>
-<p class="b2-catprose">لا تُنشر لعبة هنا قبل أن نفتحها بأنفسنا ونراها تبدأ: اللعبة التي لا تُحمّل، أو التي تدفن مساحة اللعب تحت الإعلانات، تبقى خارج الرف. وإذا لم تكن للصفحة صورة من داخل اللعبة بعد، تقول الصفحة ذلك بدل أن تعرض صورة لشيء آخر.</p><button class="rm-btn" type="button" hidden>اقرأ المزيد</button></div></section><h2 class="sec">العب في المتصفح، من غير ما تحمّل حاجة</h2>
+<p class="b2-catprose">لا تُنشر لعبة هنا قبل أن نفتحها بأنفسنا ونراها تبدأ: اللعبة التي لا تُحمّل، أو التي تدفن مساحة اللعب تحت الإعلانات، تبقى خارج الرف. وإذا لم تكن للصفحة صورة من داخل اللعبة بعد، تقول الصفحة ذلك بدل أن تعرض صورة لشيء آخر.</p><button class="rm-btn" type="button">اقرأ المزيد</button></div></section><h2 class="sec">العب في المتصفح، من غير ما تحمّل حاجة</h2>
 
 <h2 class="sec">ما الذي ستجده هنا؟</h2>
 
@@ -526,7 +526,7 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
 .rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
+<script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length){b.hidden=true;return;}b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div>
