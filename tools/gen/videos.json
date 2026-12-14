@@ -24,15 +24,15 @@
    "fr": "2048 - Play Online"
   },
   "description": {
-   "en": "A full game of 2048: merging tiles, the board filling up, and the move that ends it.",
-   "ar": "جولة كاملة في 2048: دمج البلاطات، امتلاء اللوح، والحركة اللي بتنهي الجولة.",
-   "fr": "Une partie complete de 2048 : les tuiles qui fusionnent, le plateau qui se remplit, et le coup qui termine la partie."
+   "en": "Playing 2048 in the browser. Full game, no commentary.",
+   "ar": "لعب 2048 في المتصفح. جولة كاملة بدون تعليق.",
+   "fr": "Une partie de 2048 dans le navigateur. Partie complète, sans commentaire."
   },
-  "embed_url": "https://www.youtube.com/embed/LFoe8yP-qEQ",
+  "embed_url": "https://www.youtube-nocookie.com/embed/LFoe8yP-qEQ",
   "content_url": "https://www.youtube.com/watch?v=LFoe8yP-qEQ",
   "thumbnail": "https://i.ytimg.com/vi/LFoe8yP-qEQ/maxresdefault.jpg",
   "upload_date": "2026-12-13",
-  "duration": "PT7M19S"
+  "duration": "PT7M20S"
  },
  "block-puzzle-2026": {
   "title": {
@@ -40,11 +40,16 @@
    "ar": "Block Puzzle – Real Gameplay, No Commentary | Box Games",
    "fr": "Block Puzzle – Real Gameplay, No Commentary | Box Games"
   },
-  "embed_url": "https://www.youtube.com/embed/8m4tu4gY6Ww",
+  "embed_url": "https://www.youtube-nocookie.com/embed/8m4tu4gY6Ww",
   "content_url": "https://www.youtube.com/watch?v=8m4tu4gY6Ww",
   "thumbnail": "https://i.ytimg.com/vi/8m4tu4gY6Ww/maxresdefault.jpg",
   "upload_date": "2026-12-13",
-  "duration": "PT7M3S"
+  "duration": "PT7M3S",
+  "description": {
+   "en": "Block Puzzle from Box Games: drag the pieces onto the 10x10 grid, fill a row or a column, and it clears. Straight gameplay, no commentary.",
+   "ar": "بازل المكعبات من بوكس جيمز: اسحب القطع على شبكة 10×10، واكمل صف أو عمود فيتمسح. لعب مباشر بدون تعليق.",
+   "fr": "Block Puzzle de Box Games : faites glisser les pièces sur la grille 10x10, complétez une ligne ou une colonne et elle s'efface. Du jeu direct, sans commentaire."
+  }
  },
  "box-games-jawahir": {
   "title": {
@@ -52,10 +57,15 @@
    "ar": "Jawahir 2026 - Match 3 Gem Gameplay (Full Game, No Commentary)",
    "fr": "Jawahir 2026 - Match 3 Gem Gameplay (Full Game, No Commentary)"
   },
-  "embed_url": "https://www.youtube.com/embed/6bGz6xdykXk",
+  "embed_url": "https://www.youtube-nocookie.com/embed/6bGz6xdykXk",
   "content_url": "https://www.youtube.com/watch?v=6bGz6xdykXk",
   "thumbnail": "https://i.ytimg.com/vi/6bGz6xdykXk/maxresdefault.jpg",
   "upload_date": "2026-12-14",
-  "duration": "PT5M5S"
+  "duration": "PT5M5S",
+  "description": {
+   "en": "Jawahir 2026 is a free match-3 gem game you play in the browser, with no download and no account. Real gameplay on an 8x8 board: swap two neighbouring gems, line up three or more, and the board clears and falls back in.",
+   "ar": "Jawahir 2026 لعبة مطابقة جواهر مجانية بتتلعب في المتصفح، من غير تنزيل ومن غير حساب. لعب حقيقي على لوح 8×8: بدّل جواهر متجاورة، وصفّي تلاتة أو أكتر، فيتمسح اللوح وينزل بدالهم.",
+   "fr": "Jawahir 2026 est un jeu de match 3 gratuit dans le navigateur, sans téléchargement ni compte. Du jeu réel sur un plateau 8x8 : échangez deux gemmes voisines, alignez-en trois ou plus, et le plateau s'efface et retombe."
+  }
  }
 }
