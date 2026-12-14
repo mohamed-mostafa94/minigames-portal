@@ -40,6 +40,9 @@ fi
 
 run "frame guard" python3 tools/gen/frame_guard.py
 run "preflight"   python3 tools/gen/preflight.py --changed
+# 14 Dec 2026 (Main 12:37): a page that has earned index must not stay hidden.
+run "noindex" python3 tools/gen/noindex_gate.py
+
 if [ -f tools/gen/verify.py ]; then
     run "verify" python3 tools/gen/verify.py
 fi

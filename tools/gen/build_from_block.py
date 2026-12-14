@@ -236,9 +236,20 @@ def build(slug, lang, dest_root):
     for prop in ('og:description', 'twitter:description'):
         s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % prop,
                    lambda m: m.group(1) + html.escape(meta['description']) + m.group(2), s, count=1)
+    # 14 Dec 2026 (Main 12:37): the key must be explicit. `None` is a data error that stops the
+    # build; a missing key is computed from the content gate, never assumed to be "index" - the
+    # old default True is how a page nobody had measured became indexable.
+    if 'indexable' in b and b['indexable'] is None:
+        raise SystemExit('STOP: block %s has indexable=null - write true or false'
+                         % (b.get('slug') or '?'))
+    if 'indexable' in b:
+        _idx = bool(b['indexable'])
+    else:
+        from block_from_page import _earned_index
+        _idx = _earned_index(b.get('slug') or '')
     s = re.sub(r'<meta name="robots"[^>]*>',
                '<meta name="robots" content="%s,follow,max-image-preview:large,max-snippet:-1">'
-               % ('index' if b.get('indexable', True) else 'noindex'), s, count=1)
+               % ('index' if _idx else 'noindex'), s, count=1)
 
     # ---- breadcrumb: shared name, direction and category with JSON-LD
     trail = sep.join((f'<a href="{BASE}{prefix}">{brand}</a>',

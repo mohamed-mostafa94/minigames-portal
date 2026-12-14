@@ -96,10 +96,41 @@ def one(slug, lang):
         w=int(params.get("w", ["800"])[0]), h=int(params.get("h", ["600"])[0]),
         og=html.unescape(og.group(1)) if og else "",
         genre=genre.group(1) if genre else "",
-        indexable=bool(robots and "noindex" not in robots.group(1)),
+        # 14 Dec 2026 (Main 12:37): the block used to record the page's CURRENT robots tag.
+        # That is a loop: a page that went noindex for one transient reason (thin content at the
+        # time) was captured as indexable=false, every rebuild then wrote noindex from the block,
+        # and the page could never earn its way back even after fix_noindex's content gate said it
+        # had. The answer comes from the content gate, not from the tag it is about to overwrite.
+        indexable=_earned_index(slug),
         sections=sections(article_fragment(h)),
         faq=faq_pairs(h),
     )
+
+
+def _earned_index(slug):
+    """True when the page passes the same content gate fix_noindex.py uses (all languages).
+
+    One source of truth for "has this page earned index?": preflight.check_lang, the measurement
+    the publish gate uses. Anything else - the live robots tag, a hand-set flag - can disagree
+    with it and then two writers fight over the same tag.
+    """
+    try:
+        import preflight, json, pathlib
+        # A person can hold a page back for a reason the content gate cannot see (the game does
+        # not start, a decision is pending). That list is part of the answer, not an override.
+        hold = pathlib.Path(__file__).with_name("noindex_hold.json")
+        if hold.exists():
+            held = json.loads(hold.read_text(encoding="utf-8")).get("held", {})
+            if slug in held:
+                return False
+        for lang in ("en", "ar", "fr"):
+            ok, errs, _facts = preflight.check_lang(lang, slug)
+            if not ok:
+                return False
+        return True
+    except Exception:
+        # A gate we cannot run must not silently grant index.
+        return False
 
 
 CATS = ("puzzle", "arcade", "action", "racing", "shooting", "sports", "strategy", "two-player")
