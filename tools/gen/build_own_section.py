@@ -69,7 +69,7 @@ ITEMS = [
                "ar": "لعبة حصار low-poly بوضعين: تبني قلعتك وتطوّرها، أو معركة ست دقايق بيتحدد فيها حجم جيشك بمخزون الإمداد. صلاح الدين ضد ريتشارد في أرض مفتوحة.",
                "fr": "Un jeu de siège low-poly à deux modes : bâtir et améliorer une forteresse, ou livrer une bataille de six minutes où les réserves décident de la taille de votre armée."}),
     dict(slug="jawahir", kind="web", page=False, icon="/assets/own/jawahir-icon-256.webp",
-         cover="/assets/own/jawahir-cover-3x4-v2-512.webp", shots=["/assets/shots/box-games-jawahir-1-en-v1.webp"],
+         cover="/assets/own/jawahir-cover-3x4-v2-512.webp", shots=["/assets/shots/box-games-jawahir-1-en-v2.webp"],
          name={"en": "Jawahir 2026", "ar": "جواهر 2026", "fr": "Jawahir 2026"},
          link="/from-box-games/jawahir/build-v1/?lang=en",
          desc={"en": "A jewel-swap puzzle: tap a gem, then a neighbouring one, to trade places. Line up three or more of the same and they clear. Swiping works too, and a swap that lines nothing up moves back.", "ar": "لغز جواهر: اضغط على جوهرة وبعدين على اللي جنبها تبدّل مكانهم. صفّ تلاتة أو أكتر من نفس النوع فينزلوا. السحب بالصبع شغال كمان، والتبديل اللي مش بيعمل صف بيرجع مكانه.", "fr": "Un puzzle de bijoux : touchez une gemme puis sa voisine pour les échanger. Alignez trois gemmes identiques ou plus et elles disparaissent. Le glissement marche aussi, et un échange sans alignement revient en place."}),

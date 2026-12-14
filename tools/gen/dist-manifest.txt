@@ -1304,6 +1304,7 @@ assets/icons/box-games-jawahir-240.v2.webp
 assets/og/box-games-jawahir.jpg
 assets/shots/box-games-jawahir-1-ar-v1.webp
 assets/shots/box-games-jawahir-1-en-v1.webp
+assets/shots/box-games-jawahir-1-en-v2.webp
 assets/shots/box-games-jawahir-1-v1.webp
 fr/game/box-games-jawahir/index.html
 from-box-games/jawahir/build-v1/Cairo-OFL.txt
