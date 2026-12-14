@@ -398,7 +398,18 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>2048 لعبة ألغاز تعتمد على تحريك البلاطات على شبكة من أربعة صفوف وأربعة أعمدة. تبدأ الجولة بقطعتين، وتنتهي، إذا أحسنت اللعب، بقطعة واحدة تحمل الرقم 2048. لا يوجد مؤقت ولا خصم يواجهك: الضغط كله يأتي من اللوحة وهي تمتلئ بينما تحاول أن تحافظ على ترتيبها. بناها Gabriele Cirulli في عام 2014 كمشروع في عطلة نهاية الأسبوع، وأصدرها مجاناً، ثم قُلّدت آلاف المرات بعد ذلك. النسخة التي تلعبها هنا إعادة بناء خاصة بنا للعبة داخل المتصفح، وليست الإصدار الأصلي الذي أصدره Cirulli.</p>
 <p>تُفهم اللعبة في نحو ثلاثين ثانية، ويحتاج إتقانها إلى وقت أطول بكثير، وهذه المسافة بين الفهم والإتقان هي كل متعتها. القواعد تُقال في جملة واحدة، والقرارات صعبة حقاً، والجولة قد تنتهي بسبب خطأ ارتكبته أربعين حركة قبل ذلك.</p>
 <figure><img  src="../../../assets/shots/n2048-1.webp" width="800" height="1000" loading="lazy" alt="2048 في منتصف الجولة: بلاطات تحمل الأرقام 2 و8 و16 على الشبكة والنتيجة 68" style="max-width:min(800px,100%)"><figcaption>منتصف الجولة: الأرقام تندمج والنتيجة ترتفع.</figcaption></figure>
-<h2 class="sec">كيف تُلعب</h2><style id="gvid-css">.gvid{width:min(calc(100% - 48px),760px);margin:12px auto 0}.gvid-frame{position:relative;aspect-ratio:16/9;width:100%;background:#0B1220;border:1px solid var(--line);border-radius:14px;overflow:hidden}.gvid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}.gvid-t{margin:8px 2px 0;font-size:15px;line-height:1.45;color:var(--txt);font-weight:700}@media (max-width:820px){.gvid{width:calc(100% + 24px);max-width:none;margin-inline:-12px}}</style><section class="gvid" id="gvid" aria-labelledby="gvid-t"><div class="gvid-frame"><iframe src="https://www.youtube.com/embed/LFoe8yP-qEQ" title="2048 - Play Online" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><h2 class="gvid-t" id="gvid-t" dir="auto">2048 - Play Online</h2></section>
+<h2>طريقة اللعب</h2><style id="gvid-css">.gvid{width:min(calc(100% - 48px),760px);margin:12px auto 0}.gvid-frame{position:relative;aspect-ratio:16/9;width:100%;background:#0B1220;border:1px solid var(--line);border-radius:14px;overflow:hidden}.gvid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}.gvid-t{margin:8px 2px 0;font-size:15px;line-height:1.45;color:var(--txt);font-weight:700}@media (max-width:820px){.gvid{width:calc(100% + 24px);max-width:none;margin-inline:-12px}}</style><section class="gvid" id="gvid" aria-labelledby="gvid-t"><div class="gvid-frame"><iframe src="https://www.youtube.com/embed/LFoe8yP-qEQ" title="2048 - Play Online" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<h3>على الحاسوب</h3>
+<ul>
+  <li>استخدم أسهم لوحة المفاتيح لتحريك جميع البلاطات في اتجاه واحد.</li>
+  <li>البلاطات المتشابهة تندمج عند التقائها.</li>
+</ul>
+<h3>على الهاتف</h3>
+<ul>
+  <li>اسحب بإصبعك على الشاشة في الاتجاه الذي تريد تحريك البلاطات فيه.</li>
+  <li>اختر حجم الشبكة 4x4 أو 5x5 من الأزرار أعلى اللوحة.</li>
+</ul>
+<h2 class="gvid-t" id="gvid-t" dir="auto">2048 - Play Online</h2></section>
 <p>كل سحبة تدفع البلاطات كلها إلى أقصى ما تستطيع في ذلك الاتجاه. وعندما تلتقي قطعتان تحملان الرقم نفسه تندمجان في قطعة واحدة بقيمة مضاعفة، وتُضاف القيمة الجديدة إلى نتيجتك. بعد كل حركة تظهر قطعة جديدة، وهي في الغالب 2 أو 4، في مربع فارغ عشوائي. اللوحة لا تُملأ من الأطراف، لذلك لا تُقبل السحبة التي لا تحرك شيئاً، وتنتهي الجولة عندما تمتلئ اللوحة دون أن يبقى جاران متساويان.</p>
 <p>هناك تفصيلان يحددان أسلوبك كله. الأول أن الاندماج يحدث بين قطعتين فقط، لا بين ثلاث، فصف فيه 2 و2 و2 و2 إذا سحبته إلى اليسار يصبح 4 و4 لا 8. والثاني أن القطعة الجديدة عشوائية، أي أن اللعبة ليست في يدك بالكامل. اللعب الجيد يعني أن تجعل تلك القطعة العشوائية أقل ضرراً ممكناً.</p>
 <figure><img  src="../../../assets/shots/n2048-2.webp" width="800" height="1000" loading="lazy" alt="2048 في مرحلة متقدمة: بلاطة 32 الصفراء ظاهرة على الشبكة والنتيجة 192" style="max-width:min(800px,100%)"><figcaption>بلاطة 32 ظاهرة: كل اندماج كبير يقرّبك من 2048.</figcaption></figure>
@@ -415,17 +426,6 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <h2 class="sec">ما تضيفه نسختنا</h2>
 <p>نسخة مبنية لهذا الموقع تعمل داخل المتصفح، وأهم ما فيها أنها تترك لك اختيار حجم الشبكة من الأزرار فوق اللوحة: كلاسيكية 4×4، أو أوسع 5×5. وعلى صفحة الناشر تُذكر اللعبة للمتصفّح على الحاسوب والهاتف، بإطار طولي، وحقل المحرّك يقرأ Not Specified فلا يسمّي السجل محرّكاً.</p>
 </div>
-<h2 class="sec">طريقة اللعب</h2>
-<h3>على الحاسوب</h3>
-<ul>
-  <li>استخدم أسهم لوحة المفاتيح لتحريك جميع البلاطات في اتجاه واحد.</li>
-  <li>البلاطات المتشابهة تندمج عند التقائها.</li>
-</ul>
-<h3>على الهاتف</h3>
-<ul>
-  <li>اسحب بإصبعك على الشاشة في الاتجاه الذي تريد تحريك البلاطات فيه.</li>
-  <li>اختر حجم الشبكة 4x4 أو 5x5 من الأزرار أعلى اللوحة.</li>
-</ul>
 <h2 class="sec">أسئلة شائعة</h2>
 <div class="faq">
   <details>
