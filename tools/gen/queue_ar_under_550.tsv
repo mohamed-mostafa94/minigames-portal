@@ -1,9 +1,9 @@
 # Arabic article under 550 words, measured from the ar pages (div.article, figcaptions excluded).
+# The gate counts slightly higher (it includes the controls and FAQ blocks), so a row
+# here can still pass; treat this file as the work queue, not as the verdict.
 # hold = do not touch. thin-family-hold: one of the empty-article pages waiting on
 # Mohamed's keep-or-drop decision; expanding those with filler is the failure mode.
 slug	ar_words	en_words	gap	hold
-rolling-ball-runner	440	620	110	
-mannequin-head-jumping-challenge	448	649	102	
 sorting-balls-puzzle	455	743	95	
 flight-in-rain	458	668	92	
 flappy-blob	469	677	81	
@@ -25,6 +25,7 @@ floppy-paper	513	786	37
 time-dungeon	518	759	32	
 tower-mania	521	748	29	
 valiant-knight-save-the-princess	524	714	26	
+mannequin-head-jumping-challenge	543	649	7	
 box-games-jawahir	95	130	455	thin-family-hold
 box-games-sudoku	102	116	448	thin-family-hold
 2048	138	158	412	thin-family-hold
