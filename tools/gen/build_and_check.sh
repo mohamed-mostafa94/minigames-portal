@@ -47,6 +47,7 @@ python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py
 # registry.json's counts are derived from the games list: a hand-written number drifts the moment a
 # game publishes, and "how many games do we have" is asked every day.
+python3 tools/gen/single_faq.py
 python3 tools/gen/dedupe_faq.py
 
 python3 tools/gen/sync_registry_counts.py
