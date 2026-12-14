@@ -19,12 +19,27 @@ PAGES = sorted(list((ROOT / "game").glob("*/index.html")) +
 MIN_CHARS = 40          # shorter than this is a label, and labels legitimately repeat
 
 
+def article_body(html):
+    """The whole article, not the first chunk of it.
+
+    The old pattern was `<div class="article">(.*?)</div>`, which stops at the first nested
+    </div>: a page with a table or a faq div early in the article was only half checked, and a
+    duplicate further down could not be seen. Slice to the end of <main> instead, so nesting
+    does not decide how much of the page is read.
+    """
+    i = html.find('<div class="article">')
+    if i < 0:
+        return ""
+    j = html.find("</main>", i)
+    return html[i:j] if j > 0 else html[i:]
+
+
 def paragraphs(html):
-    m = re.search(r'<div class="article">(.*?)</div>', html, re.S)
-    if not m:
+    body = article_body(html)
+    if not body:
         return []
     out = []
-    for raw in re.findall(r"<(?:p|h2|h3|li)[^>]*>(.*?)</(?:p|h2|h3|li)>", m.group(1), re.S):
+    for raw in re.findall(r"<(?:p|h2|h3|li)[^>]*>(.*?)</(?:p|h2|h3|li)>", body, re.S):
         text = " ".join(re.sub(r"<[^>]+>", " ", raw).split())
         if len(text) >= MIN_CHARS:
             out.append(text)
