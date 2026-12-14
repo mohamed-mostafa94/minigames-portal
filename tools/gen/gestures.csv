@@ -34,3 +34,4 @@ dash-heroes-labyrinth,GamePix,"title PLAY -> level select -> level 1 (the tile m
 dodge-the-bull,GamePix,"poster at CSS 633,424 (1280x720 viewport) -> intro card PLAY at 633,559 -> level 1","Arrow keys move the clown one step. Crop x202-1064 y160-640 (862x480).",2026-12-15
 duck-escape,GamePix,"title screen -> any key -> level 1","Press ANY KEY TO START: use key-press enter. Game fullscreen button enlarges the canvas to 720px wide; crop x282-998 y0-720.",2026-12-15
 don-t-drop-the-cup,GamePix,"poster -> OK PLAY NOW -> title PLAY (CSS 487,632 at 1000x1800 viewport) -> level 1","Cup of water on a platform, tap blocks under it. Crop x115-867 y185-1101 (752x916).",2026-12-15
+don-t-press-it,GamePix,"poster OK PLAY NOW -> title Play (CSS 493,461; zero-distance drag, click-at ignored) -> cutscene text; drag advances the story","Story screens only, no playable frame reached. Crop x16-971 y160-817 (955x657). Caption must say it is a scene, not gameplay.",2026-12-15
