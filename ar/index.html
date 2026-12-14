@@ -264,7 +264,7 @@ body.land-full .hdr,body.land-full .foot,body.land-full .bnav,body.land-full .cr
 <h2 class="sec">كيف تختار في دقيقة</h2>
 <p>اسأل نفسك سؤالين فقط: كم وقت عندك، وهل تلعب وحدك. إن كان عندك خمس دقائق فخذ لعبة من الأركيد أو الألغاز، فهي مبنية على جولة تُغلق من نفسها. وإن كان عندك ربع ساعة فأكشن أو سباقات تناسبك أكثر، لأنها تسمح بمحاولة ثانية وثالثة. وإن كنت مع شخص آخر فقسم لشخصين هو المكان الصحيح، وفيه ألعاب تحتاج جهازًا واحدًا لا جهازين. ومن يلعب على الهاتف يقرأ سطر التحكم في صفحة اللعبة قبل أن يفتحها: هو مكتوب صريحًا، وبطاقات الألعاب التي لا تعمل باللمس تحمل علامة «كمبيوتر فقط».</p>
 <h2 class="sec">ماذا تجد في صفحة كل لعبة</h2>
-<p>لكل لعبة في الموقع صفحة واحدة في كل لغة، وفيها أربعة أشياء: وصف يقول ما تفعله اللعبة فعلًا، وسطر تحكم يذكر الفأرة أو لوحة المفاتيح أو اللمس، وجدول ببيانات الناشر من المحرّك والاتجاه وتاريخ النشر، وقسم يقول ما لا تقوله صفحة الناشر بدلًا من أن يخمّنه. وهذه الصفحات هي الفرق بين موقع يجمع روابط وموقع يشرح ما يفتحه القارئ.</p>
+<p class="b2-more">لكل لعبة في الموقع صفحة واحدة في كل لغة، وفيها أربعة أشياء: وصف يقول ما تفعله اللعبة فعلًا، وسطر تحكم يذكر الفأرة أو لوحة المفاتيح أو اللمس، وجدول ببيانات الناشر من المحرّك والاتجاه وتاريخ النشر، وقسم يقول ما لا تقوله صفحة الناشر بدلًا من أن يخمّنه. وهذه الصفحات هي الفرق بين موقع يجمع روابط وموقع يشرح ما يفتحه القارئ.</p>
 <footer class="foot">
   <div class="foot-cols">
     <div>
@@ -481,6 +481,13 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 
 
 
+<style data-fx="readmore">
+/* Main, 14 Dec 2026: two lines on screen, the whole paragraph still in the HTML */
+.b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
+.b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
+.rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+</style>
+<script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var lead=document.querySelector(".b2-lead")||ps[0];lead.parentNode.insertBefore(b,lead.nextSibling);})();</script>
 </body>
 </html>
 </div>
