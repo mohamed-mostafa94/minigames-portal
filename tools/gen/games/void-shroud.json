@@ -15,8 +15,8 @@
   "120": "/assets/icons/v2/void-shroud-120.webp"
  },
  "lede": {
-  "en": "Void Shroud is a retro sci-fi 2D shooter: fly your ship to four hostile destinations, fight three waves of aliens, beat a boss on each raid, carry the Matter and salvage back to your extraction ship, then spend it in your cabin on upgrades, five weapons and ammunition. Free in the browser at 1280 by 720, with keyboard and mouse or touch controls.",
-  "fr": "Void Shroud est un shooter 2D rétro de science-fiction : menez votre vaisseau vers quatre destinations hostiles, affrontez trois vagues d'extraterrestres, battez un boss à chaque raid, rapportez la Matière et la ferraille jusqu'à votre vaisseau d'extraction, puis dépensez-les dans votre cabine en améliorations, cinq armes et munitions. Gratuit dans le navigateur en 1280 sur 720, au clavier-souris ou au tactile.",
+  "en": "Void Shroud is a retro sci-fi 2D shooter: fly your ship to four hostile destinations, fight the waves of alien enemies, beat a boss on each raid, carry the Matter and salvage back to your extraction ship, then spend it in your cabin on upgrades, five weapons and ammunition. Free in the browser at 1280 by 720. The title screen arrives in about five seconds; the video ad comes after START, not before it.",
+  "fr": "Void Shroud est un shooter 2D rétro de science-fiction : menez votre vaisseau vers quatre destinations hostiles, affrontez les vagues d'ennemis extraterrestres, battez un boss à chaque raid, rapportez la Matière et la ferraille jusqu'à votre vaisseau d'extraction, puis dépensez-les dans votre cabine en améliorations, cinq armes et munitions. Gratuit dans le navigateur en 1280 sur 720. L'écran titre arrive en environ cinq secondes ; la publicité vidéo vient après START, pas avant.",
   "ar": "Void Shroud لعبة تصويب ثنائية الأبعاد بأسلوب الخيال العلمي القديم: طيّر مركبتك لأربع وجهات معادية، قاوم موجات من الكائنات الفضائية، وواجه زعيمًا في كل غارة، واجمع المادة والغُنْم وارجع بيهم لسفينة الاستخلاص، وبعدها اصرفهم في الكابينة على ترقيات وخمسة أسلحة وذخيرة. مجانية في المتصفح بإطار 1280 في 720، بكيبورد وماوس أو باللمس."
  },
  "controls": {
@@ -60,7 +60,8 @@
     "h2": "Four destinations, three waves, one boss each",
     "p": [
      "The structure is stated plainly, which is unusual and useful: four destinations, three waves of enemies at each one, and a boss at the end of every raid. The description adds that each destination has distinct enemies and combat layouts, so the four are not reskins of the same fight.",
-     "That gives the game a shape a player can plan around: three fights to survive before the boss, then the boss itself. What the source does not say is how long a raid lasts, whether waves come one after another without a break, or whether you can retreat between them."
+     "That gives the game a shape a player can plan around: three fights to survive before the boss, then the boss itself. What the source does not say is how long a raid lasts, whether waves come one after another without a break, or whether you can retreat between them.",
+     "One thing we checked in play rather than took on trust: the publisher describes three waves per destination, and the level we played showed WAVE 1/2 on screen. The publisher describes three waves per destination. The build we played showed WAVE 1/2."
     ]
    },
    {
@@ -74,7 +75,8 @@
     "h2": "The cabin: upgrades, five weapons and ammunition",
     "p": [
      "Between raids you return to a cabin, and the description gives it three jobs: install upgrades, unlock and equip five weapons, and buy ammunition before the next deployment. Five weapons is a specific number, and the word equip suggests you carry a selection rather than everything at once.",
-     "Ammunition being a purchase is the part that changes how the game feels: it means shooting has a running cost, and a raid that goes badly can leave you short before the next one. The description does not say what ammunition costs or whether you can run out entirely, so this page does not put numbers on it."
+     "Ammunition being a purchase is the part that changes how the game feels: it means shooting has a running cost, and a raid that goes badly can leave you short before the next one. The description does not say what ammunition costs or whether you can run out entirely, so this page does not put numbers on it.",
+     "We did not reach the cabin in the visit: the round ran from the level into the first boss with no shop on the way."
     ]
    },
    {
@@ -99,10 +101,20 @@
     ]
    },
    {
-    "h2": "What we have not measured",
+    "h2": "One visit, timed",
     "p": [
-     "We have not measured this game's load time or counted the ads at its entry, so this page states neither. GameMonetize embeds usually open with an ad and a short wait, and a visitor should expect to wait, but we are not putting a number on it that we did not see.",
-     "Nothing on this page should be read as a claim that the game is free of advertising. The only claim made here is that the game itself is free to play in the browser, which is what the publisher offers."
+     "The title screen appeared within about five seconds of opening the page, and no ad ran before it. That is worth saying plainly, because it is the opposite of how most of the embeds here behave: this one opens fast.",
+     "The video ad came after we pressed START, not before the title. It covered the whole frame, carried a Skip Ad control, and closed by itself in about 14 seconds, and the first level started straight after it, so the route from the title screen to the level is about 14 seconds, all of it that ad.",
+     "There was no shop in the visit, and no ad in the middle of play: from the start of the level to the first boss nothing interrupted the run. Nothing here should be read as a promise that the game is free of advertising; the only claim is that the game itself is free in the browser."
+    ]
+   },
+   {
+    "h2": "A round we played",
+    "p": [
+     "The first level is called VESPER / FIRST CONTACT and opens with a tutorial card: WASD or the arrows to move, Space to fly, the mouse to aim and a click to fire, and a Skip Tutorial button if you want to pass it. The top bar shows SUIT 100 HP, SHIELD 20 HP, JETPACK 100%, the weapon with its ammunition, the enemy count and MATTER, and on the right WAVE 1/2 // 1 HOSTILES.",
+     "We killed the first creature with the pistol (AMMO INF, meaning its ammunition does not run out) and the enemy count went from 1 to 0. Then we opened the weapon menu from the arrow beside the weapon name: a WEAPONS page marked PAUSED, with PISTOL on unlimited rounds and SHOTGUN at 120, and the game's own line, select SHOTGUN above or press 2. Opening that menu stops the game.",
+     "We equipped the shotgun (SHELLS 120), every click fired one shell and the counter dropped with each shot. At the end a rift appeared reading STAY IN RIFT FOR 3 SECONDS TO ENTER // MOVE AWAY TO CANCEL; standing inside it for three seconds took us into an area called FIRST RIFT with a boss named RIFTSTALKER // VOLCANIC PREDATOR, later RIFTSTALKER // ARENA SPRINT — FLY OVER EACH PASS, with a boss health bar.",
+     "What the round teaches and nothing on the page states: standing in the rift costs shield (20 down to 12), and the shield comes back on its own (12 back to 16). So the shield is what burns in the transition, not the suit."
     ]
    },
    {
@@ -125,7 +137,8 @@
     "h2": "Quatre destinations, trois vagues, un boss chacune",
     "p": [
      "La structure est énoncée clairement, ce qui est rare et utile : quatre destinations, trois vagues d'ennemis à chacune, et un boss à la fin de chaque raid. La description ajoute que chaque destination a ses ennemis et ses dispositions de combat propres : les quatre ne sont donc pas la même bataille repeinte.",
-     "Le jeu prend ainsi une forme que le joueur peut anticiper : trois combats à survivre avant le boss, puis le boss. Ce que la source ne dit pas, c'est combien de temps dure un raid, si les vagues s'enchaînent sans pause, ni si l'on peut reculer entre elles."
+     "Le jeu prend ainsi une forme que le joueur peut anticiper : trois combats à survivre avant le boss, puis le boss. Ce que la source ne dit pas, c'est combien de temps dure un raid, si les vagues s'enchaînent sans pause, ni si l'on peut reculer entre elles.",
+     "Un point que nous avons vérifié en jouant plutôt que pris sur parole : l'éditeur décrit trois vagues par destination, et le niveau que nous avons joué affichait WAVE 1/2 à l'écran. The publisher describes three waves per destination. The build we played showed WAVE 1/2."
     ]
    },
    {
@@ -139,7 +152,8 @@
     "h2": "La cabine : améliorations, cinq armes et munitions",
     "p": [
      "Entre deux raids, vous revenez dans une cabine, et la description lui donne trois rôles : installer des améliorations, débloquer et équiper cinq armes, et acheter des munitions avant le déploiement suivant. Cinq armes est un chiffre précis, et le mot équiper suggère qu'on en emporte une sélection plutôt que toutes à la fois.",
-     "Le fait que les munitions s'achètent change la sensation du jeu : tirer a un coût courant, et un raid raté peut laisser court avant le suivant. La description ne dit ni combien coûtent les munitions ni si l'on peut tomber totalement à sec : cette page n'avance donc aucun chiffre."
+     "Le fait que les munitions s'achètent change la sensation du jeu : tirer a un coût courant, et un raid raté peut laisser court avant le suivant. La description ne dit ni combien coûtent les munitions ni si l'on peut tomber totalement à sec : cette page n'avance donc aucun chiffre.",
+     "Nous n'avons pas atteint la cabine pendant la visite : la manche est allée du niveau au premier boss sans boutique en chemin."
     ]
    },
    {
@@ -164,10 +178,20 @@
     ]
    },
    {
-    "h2": "Ce que nous n'avons pas mesuré",
+    "h2": "Une visite, chronométrée",
     "p": [
-     "Nous n'avons pas mesuré le temps de chargement de ce jeu ni compté les publicités à son entrée, donc cette page ne donne ni l'un ni l'autre. Les intégrations GameMonetize s'ouvrent d'habitude sur une publicité et une courte attente, et le visiteur doit s'attendre à attendre, mais nous n'avançons pas un chiffre que nous n'avons pas vu.",
-     "Rien sur cette page ne doit se lire comme l'affirmation que le jeu est sans publicité. La seule affirmation est que le jeu se joue gratuitement dans le navigateur, ce que l'éditeur propose."
+     "L'écran titre est apparu en cinq secondes environ après l'ouverture de la page, et aucune publicité n'est passée avant lui. Cela mérite d'être dit clairement, car c'est l'inverse du comportement des intégrations que nous testons d'habitude : celle-ci s'ouvre vite.",
+     "La publicité vidéo est venue après l'appui sur START, pas avant l'écran titre. Elle couvrait tout le cadre, portait un bouton Skip Ad et s'est fermée d'elle-même en environ 14 secondes, et le premier niveau a commencé juste après : le trajet de l'écran titre au niveau fait donc environ 14 secondes, entièrement cette publicité.",
+     "Il n'y avait pas de boutique dans la visite, et pas de publicité en plein jeu : du début du niveau au premier boss, rien n'a interrompu la manche. Rien ici ne doit se lire comme la promesse que le jeu est sans publicité ; la seule affirmation est que le jeu lui-même est gratuit dans le navigateur."
+    ]
+   },
+   {
+    "h2": "Une manche que nous avons jouée",
+    "p": [
+     "Le premier niveau s'appelle VESPER / FIRST CONTACT et s'ouvre sur une carte de tutoriel : WASD ou les flèches pour se déplacer, Espace pour voler, la souris pour viser et un clic pour tirer, avec un bouton Skip Tutorial pour la passer. La barre du haut affiche SUIT 100 PV, SHIELD 20 PV, JETPACK 100%, l'arme et ses munitions, le nombre d'ennemis et MATTER, et à droite WAVE 1/2 // 1 HOSTILES.",
+     "Nous avons tué la première créature au pistolet (AMMO INF, autrement dit des munitions qui ne s'épuisent pas) et le compteur d'ennemis est passé de 1 à 0. Puis nous avons ouvert le menu des armes par la flèche à côté du nom de l'arme : une page WEAPONS marquée PAUSED, avec le PISTOL en munitions illimitées et le SHOTGUN à 120, et la phrase du jeu, select SHOTGUN above or press 2. Ouvrir ce menu arrête le jeu.",
+     "Nous avons équipé le fusil à pompe (SHELLS 120), chaque clic tirait une cartouche et le compteur baissait à chaque tir. À la fin, une faille est apparue avec le texte STAY IN RIFT FOR 3 SECONDS TO ENTER // MOVE AWAY TO CANCEL ; rester trois secondes dedans nous a emmenés dans une zone appelée FIRST RIFT avec un boss nommé RIFTSTALKER // VOLCANIC PREDATOR, puis RIFTSTALKER // ARENA SPRINT — FLY OVER EACH PASS, avec une barre de vie de boss.",
+     "Ce que la manche apprend et que rien n'énonce : rester dans la faille coûte du bouclier (de 20 à 12), et le bouclier remonte tout seul (de 12 à 16). C'est donc le bouclier qui brûle dans la transition, pas la combinaison."
     ]
    },
    {
@@ -262,7 +286,7 @@
    ],
    [
     "How is it structured?",
-    "The publisher describes four hostile destinations, three waves of alien enemies at each one, and a unique boss at the end of every raid, with distinct enemies and layouts per destination."
+    "The publisher describes four hostile destinations, three waves of enemies at each, and a unique boss at the end of every raid. In play the first level showed WAVE 1/2, so two waves, and this page records the difference."
    ],
    [
     "What are Matter and salvage for?",
@@ -270,15 +294,15 @@
    ],
    [
     "What are the controls?",
-    "Keyboard and mouse: A and D or the arrows to move, W, Up or Space for the jetpack, the mouse to aim, left click or J or X to fire, 1 to 5 for weapons. Touchscreen: drag the left side to move, drag up to fly, drag and hold on the right to aim."
+    "Keyboard and mouse: A and D or the arrows to move, W, Up or Space for the jetpack, the mouse to aim, left click or J or X to fire, 1 to 5 for weapons. Touchscreen: drag left to move, up to fly, and hold on the right to aim."
    ],
    [
     "How many weapons are there?",
-    "Five, according to the publisher, unlocked and equipped in the cabin between raids."
+    "Five according to the publisher, unlocked and equipped in the cabin between raids. What we saw at the start of the first level: a pistol on unlimited ammunition and a shotgun at 120, and opening the weapon menu pauses the game."
    ],
    [
-    "How long does it take to load, and are there ads?",
-    "We have not measured this game's load time or its ads, so this page gives no number. Expect an entry wait as with GameMonetize games generally, and do not read anything here as a claim that the game has no ads."
+    "Are there ads, and how long does it take to load?",
+    "The title screen appeared within about five seconds of opening the page with no ad before it. After START a video ad covered the whole frame, carried a Skip Ad button and closed by itself in about 14 seconds, and then the first level began. This page does not say the game is ad-free."
    ]
   ],
   "fr": [
@@ -288,7 +312,7 @@
    ],
    [
     "Comment le jeu est-il structuré ?",
-    "L'éditeur décrit quatre destinations hostiles, trois vagues d'ennemis extraterrestres à chacune, et un boss unique à la fin de chaque raid, avec des ennemis et des dispositions propres à chaque destination."
+    "L'éditeur décrit quatre destinations hostiles, trois vagues d'ennemis à chacune, et un boss unique à la fin de chaque raid. En jeu, le premier niveau affichait WAVE 1/2, donc deux vagues, et cette page enregistre la différence."
    ],
    [
     "À quoi servent la Matière et la ferraille ?",
@@ -300,11 +324,11 @@
    ],
    [
     "Combien y a-t-il d'armes ?",
-    "Cinq selon l'éditeur, débloquées et équipées dans la cabine entre deux raids."
+    "Cinq selon l'éditeur, débloquées et équipées dans la cabine entre deux raids. Ce que nous avons vu au début du premier niveau : un pistolet en munitions illimitées et un fusil à pompe à 120, et ouvrir le menu des armes met le jeu en pause."
    ],
    [
-    "Combien de temps prend le chargement, et y a-t-il des publicités ?",
-    "Nous n'avons pas mesuré le chargement ni les publicités de ce jeu, donc cette page ne donne aucun chiffre. Attendez-vous à une attente à l'entrée comme pour les jeux GameMonetize en général, et ne lisez rien ici comme une absence de publicité."
+    "Y a-t-il des publicités, et combien de temps prend le chargement ?",
+    "L'écran titre est apparu en cinq secondes environ après l'ouverture de la page, sans publicité avant. Après START, une publicité vidéo a couvert tout le cadre, avec un bouton Skip Ad, et s'est fermée d'elle-même en environ 14 secondes, puis le premier niveau a commencé. Cette page ne dit pas que le jeu est sans publicité."
    ]
   ],
   "ar": [
@@ -334,5 +358,5 @@
    ]
   ]
  },
- "notes": "Shared fields plus en/fr from the other writer, and ar written by the night-shift writer. Publisher facts: gamemonetize.com/void-shroud-game, by PB Games, 1280x720, published 3 Dec 2026, description naming four destinations, three waves, a boss per raid, Matter and salvage, the extraction ship, and the cabin with upgrades, five weapons and ammunition; instructions listing A/D or arrows, W/Up/Space jetpack, mouse aim, left click or J or X to fire, 1-5 weapons, and the touch layout. Measured 2026-12-14 on the embed: title screen within 5s of opening the page with no ad before it; after START a full-frame video ad with a Skip Ad button cleared itself in about 14s; level 1 is VESPER / FIRST CONTACT with a controls card and Skip Tutorial, SUIT 100 HP, SHIELD 20 HP, JETPACK 100%, PISTOL AMMO INF, WAVE 1/2; the weapon panel opens PAUSED with PISTOL unlimited and SHOTGUN 120, press 2 to equip; one click fires one shell; standing in a rift for 3s enters it and costs shield (20 to 12) which regenerates (12 to 16); FIRST RIFT has the boss RIFTSTALKER / VOLCANIC PREDATOR with ARENA SPRINT - FLY OVER EACH PASS. The publisher says three waves per destination and the game shows WAVE 1/2, which the Arabic states in one sentence and one FAQ line. The Arabic states the measurements; it never claims the game is ad-free."
+ "notes": "Shared fields plus en/fr from the other writer, and ar written by the night-shift writer. Publisher facts: gamemonetize.com/void-shroud-game, by PB Games, 1280x720, published 3 Dec 2026, description naming four destinations, three waves, a boss per raid, Matter and salvage, the extraction ship, and the cabin with upgrades, five weapons and ammunition; instructions listing A/D or arrows, W/Up/Space jetpack, mouse aim, left click or J or X to fire, 1-5 weapons, and the touch layout. Measured 2026-12-14 on the embed: title screen within 5s of opening the page with no ad before it; after START a full-frame video ad with a Skip Ad button cleared itself in about 14s; level 1 is VESPER / FIRST CONTACT with a controls card and Skip Tutorial, SUIT 100 HP, SHIELD 20 HP, JETPACK 100%, PISTOL AMMO INF, WAVE 1/2; the weapon panel opens PAUSED with PISTOL unlimited and SHOTGUN 120, press 2 to equip; one click fires one shell; standing in a rift for 3s enters it and costs shield (20 to 12) which regenerates (12 to 16); FIRST RIFT has the boss RIFTSTALKER / VOLCANIC PREDATOR with ARENA SPRINT - FLY OVER EACH PASS. The publisher says three waves per destination and the game shows WAVE 1/2, which the Arabic states in one sentence and one FAQ line. The Arabic states the measurements; it never claims the game is ad-free. | EN/FR rewritten 2026-12-14 to match the Arabic section for section, from the Arabic desk's timed visit: title screen in about 5 seconds with no ad before it, the video ad after START with a Skip Ad control closing by itself in about 14 seconds, no shop in the visit, no ad mid-play, the tutorial card and top bar, the pistol on unlimited ammo, the weapon menu pausing the game, the shotgun at 120 shells, the rift costing shield 20 to 12 with the shield regenerating to 16, FIRST RIFT and RIFTSTALKER, and the publisher's three waves against the WAVE 1/2 the build shows."
 }

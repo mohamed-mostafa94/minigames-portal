@@ -20,5 +20,49 @@
    "alt": "المرحلة الأولى في Void Shroud اسمها VESPER / FIRST CONTACT: كارت تعليمات فيه مفاتيح W A S D والأسهم وSPACE وشرح MOVE وHOLD UP TO FLY وMOVE TO AIM CLICK TO FIRE، وعلى الشمال زر Skip Tutorial، والشريط فوق فيه SUIT 100 HP وSHIELD 20 HP وJETPACK 100% وPISTOL AMMO INF وHOSTILES 1 وMATTER 0، وعلى اليمين WAVE 1/2 // 1 HOSTILES، ومشهد صناعي أحمر وكائن صغير على اليمين",
    "cap": "أول المرحلة: كارت التعليمات بيقول WASD أو الأسهم وSpace وزر Skip Tutorial، والموجة مكتوب عليها 1/2."
   }
+ },
+ "en": {
+  "0": {
+   "tag": "title",
+   "alt": "The Void Shroud title screen: dark space with stars and a planet on the right, the VOID // SHROUD logo in gold and blue letters, a green START button on the right, an astronaut standing on a rock on the left, a city and a blue lamp in the background, and 2026 PEDAN BROS GAMES along the bottom",
+   "cap": "The title screen appeared within about five seconds of opening the page, and no ad ran before it."
+  },
+  "1": {
+   "tag": "boss",
+   "alt": "The FIRST RIFT area in Void Shroud: the top bar reads VESPER / FIRST RIFT, SUIT 100 HP, SHIELD 16 HP and SHOTGUN SHELLS 115, the right side reads RIFTSTALKER // VOLCANIC PREDATOR, and in the middle a huge spider-like boss with a glowing orange sac stands beside the pilot",
+   "cap": "The first boss: RIFTSTALKER, with the shield back up on its own from 12 to 16."
+  },
+  "3": {
+   "tag": "weapons",
+   "alt": "The WEAPONS menu in Void Shroud open with the game paused: WEAPONS and PAUSED at the top, PISTOL on unlimited ammo and SHOTGUN with AMMO 120, and the text TRAINING SHOTGUN 120 ROUNDS and select SHOTGUN above or press 2",
+   "cap": "The weapon menu: the pistol on unlimited ammo and the shotgun at 120, and opening the menu pauses the game."
+  },
+  "4": {
+   "tag": "firstcontact",
+   "alt": "The first level of Void Shroud, VESPER / FIRST CONTACT: a tutorial card showing the W A S D keys, the arrows and SPACE with MOVE, HOLD UP TO FLY and MOVE TO AIM CLICK TO FIRE, a Skip Tutorial button on the left, the top bar with SUIT 100 HP, SHIELD 20 HP, JETPACK 100%, PISTOL AMMO INF, HOSTILES 1 and MATTER 0, WAVE 1/2 // 1 HOSTILES on the right, and a red industrial scene with a small creature on the right",
+   "cap": "The start of the level: the tutorial card with the controls and Skip Tutorial, and WAVE 1/2 on the right."
+  }
+ },
+ "fr": {
+  "0": {
+   "tag": "title",
+   "alt": "L'écran titre de Void Shroud : espace sombre avec des étoiles et une planète à droite, le logo VOID // SHROUD en lettres dorées et bleues, un bouton START vert à droite, un astronaute debout sur un rocher à gauche, une ville et une lampe bleue en arrière-plan, et 2026 PEDAN BROS GAMES en bas",
+   "cap": "L'écran titre est apparu en cinq secondes environ après l'ouverture de la page, sans publicité avant."
+  },
+  "1": {
+   "tag": "boss",
+   "alt": "La zone FIRST RIFT de Void Shroud : la barre du haut affiche VESPER / FIRST RIFT, SUIT 100 PV, SHIELD 16 PV et SHOTGUN SHELLS 115, la droite affiche RIFTSTALKER // VOLCANIC PREDATOR, et au centre un énorme boss en forme d'araignée avec une poche orange lumineuse se tient à côté du pilote",
+   "cap": "Le premier boss : RIFTSTALKER, avec le bouclier remonté tout seul de 12 à 16."
+  },
+  "3": {
+   "tag": "weapons",
+   "alt": "Le menu WEAPONS de Void Shroud ouvert, jeu en pause : WEAPONS et PAUSED en haut, PISTOL en munitions illimitées et SHOTGUN avec AMMO 120, et le texte TRAINING SHOTGUN 120 ROUNDS et select SHOTGUN above or press 2",
+   "cap": "Le menu des armes : le pistolet en munitions illimitées et le fusil à pompe à 120, et ouvrir le menu met le jeu en pause."
+  },
+  "4": {
+   "tag": "firstcontact",
+   "alt": "Le premier niveau de Void Shroud, VESPER / FIRST CONTACT : une carte de tutoriel montrant les touches W A S D, les flèches et SPACE avec MOVE, HOLD UP TO FLY et MOVE TO AIM CLICK TO FIRE, un bouton Skip Tutorial à gauche, la barre du haut avec SUIT 100 PV, SHIELD 20 PV, JETPACK 100%, PISTOL AMMO INF, HOSTILES 1 et MATTER 0, WAVE 1/2 // 1 HOSTILES à droite, et une scène industrielle rouge avec une petite créature à droite",
+   "cap": "Le début du niveau : la carte de tutoriel avec les commandes et Skip Tutorial, et WAVE 1/2 à droite."
+  }
  }
 }
