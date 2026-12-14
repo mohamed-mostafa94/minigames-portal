@@ -130,9 +130,6 @@
   "guilty-sniper": {
    "ar": 417
   },
-  "hexa-stack-sort": {
-   "ar": 0
-  },
   "injection-invasion": {
    "ar": 455
   },
@@ -232,9 +229,6 @@
   "rolling-ball-runner": {
    "ar": 456
   },
-  "room-sort-floor-plan": {
-   "ar": 0
-  },
   "sand-truck": {
    "ar": 476
   },
@@ -262,14 +256,8 @@
   "slime-color": {
    "ar": 536
   },
-  "snake-io-war": {
-   "ar": 0
-  },
   "snow-mo-cannon-shooting-game": {
    "ar": 462
-  },
-  "snowboard-game-party": {
-   "ar": 0
   },
   "sorting-balls-puzzle": {
    "ar": 454
@@ -360,9 +348,6 @@
   },
   "war-of-tanks-3d": {
    "ar": 422
-  },
-  "water-sort-color-puzzle-game": {
-   "ar": 0
   }
  }
 }
