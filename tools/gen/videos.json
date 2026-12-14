@@ -1,0 +1,37 @@
+{
+ "_note": "Per-game video specs for tools/gen/add_video_slot.py. A game with no entry gets no video block at all - the page stays exactly as it is. Keys are the game slug as it appears in /game/<slug>/. Every entry needs: title (per language, all three required or that page is skipped), embed_url, thumbnail (absolute https URL), upload_date (YYYY-MM-DD), duration (ISO 8601, e.g. PT4M13S). Optional: content_url (the watch page), description (per language; falls back to the page's own meta description).",
+ "_example": {
+  "title": {
+   "en": "",
+   "ar": "",
+   "fr": ""
+  },
+  "description": {
+   "en": "",
+   "ar": "",
+   "fr": ""
+  },
+  "embed_url": "https://www.youtube-nocookie.com/embed/XXXXXXXXXXX",
+  "content_url": "https://www.youtube.com/watch?v=XXXXXXXXXXX",
+  "thumbnail": "https://boxgames.online/assets/video/<slug>.jpg",
+  "upload_date": "2026-12-20",
+  "duration": "PT4M13S"
+ },
+ "2048": {
+  "title": {
+   "en": "2048 - Play Online",
+   "ar": "2048 - Play Online",
+   "fr": "2048 - Play Online"
+  },
+  "description": {
+   "en": "A full game of 2048: merging tiles, the board filling up, and the move that ends it.",
+   "ar": "جولة كاملة في 2048: دمج البلاطات، امتلاء اللوح، والحركة اللي بتنهي الجولة.",
+   "fr": "Une partie complete de 2048 : les tuiles qui fusionnent, le plateau qui se remplit, et le coup qui termine la partie."
+  },
+  "embed_url": "https://www.youtube.com/embed/LFoe8yP-qEQ",
+  "content_url": "https://www.youtube.com/watch?v=LFoe8yP-qEQ",
+  "thumbnail": "https://i.ytimg.com/vi/LFoe8yP-qEQ/maxresdefault.jpg",
+  "upload_date": "2026-12-13",
+  "duration": "PT7M19S"
+ }
+}

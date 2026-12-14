@@ -143,6 +143,11 @@ STEPS = [
     # page whose poster file is 800x500 and the frame crops it. This reads the real poster
     # and corrects a --posr that is already there; it never adds one.
     "fix_poster_ratio.py",
+    # Main, 14 Dec 2026: the game's name above its information table on every game page, and a
+    # place for the game's own video under the game - a place that exists only where a video
+    # exists, so a page without one is not touched at all. Both are idempotent.
+    "fix_title_before_table.py",
+    "add_video_slot.py",
 ]
 
 

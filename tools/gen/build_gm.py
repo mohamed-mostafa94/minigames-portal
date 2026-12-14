@@ -2886,7 +2886,12 @@ def _legacy_build(slug, lang, dry=False):
     if 'class="info-card"' in s:
         info_table = ""
     if '<div class="b2-gh">' in s:
-        s = s.replace('<div class="b2-gh">', info_table + '<div class="b2-gh">', 1)
+        # Main, 14 Dec 2026: the game's own name comes before its information table in the DOM,
+        # so a phone meets the name first instead of Genre / Plays on / Screen / Price. Same
+        # bytes, order swapped; fix_title_before_table.py applies the same order to pages
+        # already built.
+        _gh = re.search(r'<div class="b2-gh">.*?</div></div>', s, flags=re.S)
+        s = s[:_gh.end()] + info_table + s[_gh.end():]
     elif '<div class="article">' in s:
         s = s.replace('<div class="article">', info_table + '<div class="article">', 1)
     # structured data
