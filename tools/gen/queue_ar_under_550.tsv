@@ -1,12 +1,9 @@
 # Arabic article under 550 words, measured from the ar pages (div.article, figcaptions excluded).
-# The gate counts slightly higher (it includes the controls and FAQ blocks), so a row
-# here can still pass; treat this file as the work queue, not as the verdict.
-# hold = do not touch. thin-family-hold: one of the empty-article pages waiting on
+# The gate counts slightly higher, so a row here can still pass; this is the work queue.
+# hold = do not touch. thin-family-hold: empty-article pages waiting on
 # Mohamed's keep-or-drop decision; expanding those with filler is the failure mode.
 slug	ar_words	en_words	gap	hold
-sorting-balls-puzzle	455	743	95	
-flight-in-rain	458	668	92	
-flappy-blob	469	677	81	
+block-puzzle-2026	113	164	437	
 sticky-balls-match-3-bubble-shooter	471	688	79	
 bouncing-blob	472	733	78	
 triangle-trip-flappybird	472	700	78	
