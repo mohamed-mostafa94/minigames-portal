@@ -617,7 +617,7 @@
  },
  {
   "id": "90132",
-  "title": "Color Block Jam 3D",
+  "title": "ColorBlockJam",
   "cat": "Puzzle",
   "site": "puzzle",
   "w": "800",
@@ -625,7 +625,8 @@
   "url": "https://html5.gamemonetize.co/v2e8sff6u1n25egw59s8b2a1ziexd4f4/",
   "thumb": "https://img.gamemonetize.com/v2e8sff6u1n25egw59s8b2a1ziexd4f4/512x384.jpg",
   "desc": "Color Block Jam 3D is a fun and colorful puzzle game where you need to move and match vibrant blocks to solve challenging levels. Explore exciting puzzles, plan your moves carefully, and find the right way to clear the board. With bright 3D visuals, colorful blocks, and engaging gameplay, every level offers a new brain-teasing challenge. Test your logic, improve your problem-solving skills, and enjoy a relaxing yet addictive puzzle adventure. Can you solve every puzzle and master Color Block Jam 3D?",
-  "slug": "color-block-jam-3d"
+  "slug": "color-block-jam-3d",
+  "_title_note": "Feed calls it \"Color Block Jam 3D\"; the tester read \"ColorBlockJam\" on the publisher page."
  },
  {
   "id": "94390",

@@ -1,5 +1,5 @@
 {
- "_note": "Who is working on which game right now. A writer, a tester or a publisher adds their id here before starting and removes it when done; a game with a live claim is not started by anyone else. Shape: {slug: {by, role, since}}. Empty means nobody has claimed it.",
+ "_note": "Publisher's own record of who was assigned what. It is NOT a coordination mechanism between agents: each agent has its own filesystem copy, so a claim written here is invisible to anyone else. The split lives in the assignment itself.",
  "claims": {
   "extreme-buggy-rush": {
    "by": "agent-01M9SDV1EGAASWET4TWCAZRZ93",
