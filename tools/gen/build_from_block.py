@@ -171,6 +171,24 @@ def faq_schema(pairs):
              'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in pairs]
 
 
+
+def short_controls(block, lang):
+    """A cell the fact strip can hold: about ten words, never a paragraph."""
+    explicit = (block.get("controls_short") or {}).get(lang)
+    if explicit:
+        return explicit
+    rows = block["controls"][lang]
+    text = rows[0] if isinstance(rows, list) and rows else (rows if isinstance(rows, str) else "")
+    for sep in (":", ";", "·", ".", ","):
+        if sep in text:
+            head = text.split(sep)[0].strip()
+            if len(head.split()) >= 4:
+                text = head
+                break
+    words = text.split()
+    return " ".join(words[:10]) + ("…" if len(words) > 10 else "")
+
+
 def build(slug, lang, dest_root):
     if slug in retirement_records():
         raise SystemExit(f"RETIRED: will not build {slug}")
@@ -261,13 +279,17 @@ def build(slug, lang, dest_root):
 
 
     # ---- the fact strip (category, players, platform, controls)
+    # The strip cell holds a label, not a paragraph: on a phone a long value turns the
+    # column into one word per line. The full lines live in the controls panel below.
+    _short = short_controls(b, lang)
+    _wide = ' style="grid-column:1/-1"' if len(_short.split()) > 10 else ''
     strip = ('<div class="b2-fx" style="grid-template-columns:repeat(4,minmax(0,1fr))">'
              '<div><b>%s</b><span>%s</span></div>'
              '<div><b>%s</b><span>1</span></div>'
              '<div><b>%s</b><span>%s</span></div>'
-             '<div><b>%s</b><span>%s</span></div></div>'
+             '<div%s><b>%s</b><span>%s</span></div></div>'
              % (LBL[lang]['category'], cat, LBL[lang]['players'], LBL[lang]['platform'], plat_cell,
-                LBL[lang]['controls'], controls[0]))
+                _wide, LBL[lang]['controls'], _short))
     s = re.sub(r'(?s)<div class="b2-fx"[^>]*>.*?</div></div>', lambda m: strip, s, count=1)
 
     # ---- the controls panel

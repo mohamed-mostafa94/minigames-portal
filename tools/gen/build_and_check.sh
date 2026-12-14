@@ -36,6 +36,9 @@ python3 tools/gen/stamp_build.py
 python3 tools/gen/fix_page_sections.py
 python3 tools/gen/audit_sections.py
 # Structured data describes the page: any field the visitor cannot see is removed.
+# The CONTROLS cell in the fact strip holds a label, not a paragraph: on a phone a
+# long value turns the column into one word per line.
+python3 tools/gen/fix_controls_cell.py
 python3 tools/gen/audit_schema.py --fix
 python3 tools/gen/audit_schema.py
 python3 tools/gen/check_orphans.py
