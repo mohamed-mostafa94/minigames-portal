@@ -27,5 +27,9 @@ python3 tools/gen/sync_counts.py
 python3 tools/gen/sync_home_meta.py
 python3 tools/gen/sync_listing_meta.py
 python3 tools/gen/apply_list_page_bodies.py
+# The build tag is the content stamp, so it is written last: check_page_layers.py fails a page
+# whose tag is not the 12-character stamp this writes, and a tag that does not name the content
+# commit hides a wrong deploy. Stamp after every builder, before the checks.
+python3 tools/gen/stamp_build.py
 python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py
