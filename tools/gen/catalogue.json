@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 29,
-  "puzzle": 199,
+  "puzzle": 200,
   "shooting": 21,
   "two-player": 14,
   "sports": 27,
   "arcade": 188,
   "racing": 20,
   "strategy": 13,
-  "all": 508
+  "all": 509
  },
  "games": [
   {
@@ -9389,6 +9389,24 @@
     "en": "Paddel Masterclass",
     "ar": "Paddel Masterclass",
     "fr": "Paddel Masterclass"
+   }
+  },
+  {
+   "slug": "shape-lab-3d",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Shape Lab 3D: turn the shape, match the pattern",
+    "ar": "Shape Lab 3D: دوّر الشكل وطابق النمط",
+    "fr": "Shape Lab 3D : tournez la forme, suivez le motif"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Shape Lab 3D",
+    "ar": "Shape Lab 3D",
+    "fr": "Shape Lab 3D"
    }
   }
  ]

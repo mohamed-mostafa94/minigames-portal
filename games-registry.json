@@ -11,10 +11,10 @@
   "two-player"
  ],
  "counts": {
-  "published": 508,
+  "published": 509,
   "rejected": 16,
   "available": 14,
-  "passed": 5,
+  "passed": 4,
   "controls-unverified-by-tooling": 2
  },
  "games": [
@@ -337,22 +337,6 @@
    "note": "Verification report 2026-12-14. Playable: drag to aim and release launched Santa, and the screen showed LEVEL CLEAR / Shots 2. Controls: drag and drop, no keyboard. Ads: one at the start and one after choosing a level. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
    "provider_id": "95245",
    "embed": "https://html5.gamemonetize.co/tfoxmgtn00y6s80m04en70ibufue7h82/"
-  },
-  {
-   "slug": "shape-lab-3d",
-   "title": "Shape Lab 3D",
-   "category": "puzzle",
-   "status": "passed",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T15:26:00+02:00",
-   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": "Verification report 2026-12-14. Playable: dragging the cube into the hole moved the counter from 0/4 to 1/4 and the timer ran. Controls: drag and drop, no keyboard. Ads: one after Play Level 1, about 25 s. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "provider_id": "96816",
-   "embed": "https://html5.gamemonetize.co/2u6apw6kjvby7ulba6nh4b1d9c2j4i5m/"
   },
   {
    "slug": "100-doors-escape-puzzle",
@@ -5319,6 +5303,19 @@
    "published_at": "2026-12-09T01:05:34+02:00",
    "reason": null,
    "note": null
+  },
+  {
+   "slug": "shape-lab-3d",
+   "title": "Shape Lab 3D",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T15:26:00+02:00",
+   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
+   "input": null,
+   "published_at": "2026-12-14T15:37:00+02:00",
+   "reason": null,
+   "note": "Verification report 2026-12-14. Playable: dragging the cube into the hole moved the counter from 0/4 to 1/4 and the timer ran. Controls: drag and drop, no keyboard. Ads: one after Play Level 1, about 25 s. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered. Published 2026-12-14 with two real play figures; the page stays noindex until a third play figure exists."
   },
   {
    "slug": "sheep-vs-wolf",

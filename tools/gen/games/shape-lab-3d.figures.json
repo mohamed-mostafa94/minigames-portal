@@ -1,0 +1,38 @@
+{
+ "ar": {
+  "0": {
+   "tag": "board",
+   "alt": "لوحة Level 1 في Shape Lab 3D عند البداية: صندوق خشبي عليه أربع حفر، حفرة مربّعة بإطار أحمر وحفرة مثلثية بإطار بنفسجي ودائرتان إطارهما أصفر، وأمام الصندوق أربع قطع: مكعب أحمر وكرة زرقاء وأسطوانة صفراء وهرم بنفسجي. في الشريط العلوي Level 1 والعدّاد 0/4 والمؤقّت 00:00، وتحته شريط يقول Drag each shape to its matching hole. أسفل الشاشة أربع بطاقات بأسماء الأشكال Cube وSphere وCylinder وTriangular prism، وعلى اليمين زرّ HINT، وخلفية المشهد مرج أخضر ونهر وجسر خشبي",
+   "cap": "أول شاشة لعب: العدّاد 0/4 والمؤقّت على الصفر، والقطع الأربع كلها بره الصندوق."
+  },
+  "1": {
+   "tag": "cube-placed",
+   "alt": "نفس لوحة Shape Lab 3D بعد سحب المكعب: الحفرة المربّعة بقت عليها علامة صح والمكعب جواها، والعدّاد بقى 1/4 والمؤقّت 00:10، وفوق الصندوق سطر يشرح المكعب: Cube · 6 flat faces · 12 edges · 8 vertices · Six equal square faces. بطاقة Cube في الشريط السفلي عليها علامة صح، والكرة والأسطوانة والهرم لسه بره الصندوق",
+   "cap": "بعد سحب واحد: العدّاد بقى 1/4 والمؤقّت شغّال، والمكعب اتعلّم في الشريط السفلي."
+  }
+ },
+ "en": {
+  "0": {
+   "tag": "board",
+   "alt": "The Level 1 board in Shape Lab 3D at the start: a wooden box with four holes, a square with a red rim, a triangle with a purple rim and two circles with yellow rims, and four pieces in front of it, a red cube, a blue sphere, a yellow cylinder and a purple pyramid. The top bar reads Level 1, 0/4 and 00:00, a strip under it says Drag each shape to its matching hole, the bottom of the screen holds four cards named Cube, Sphere, Cylinder and Triangular prism, a HINT button sits on the right, and the scene behind is green meadow, a river and a wooden bridge",
+   "cap": "The first play screen: the counter at 0/4, the timer at zero, and all four pieces still outside the box."
+  },
+  "1": {
+   "tag": "cube-placed",
+   "alt": "The same Shape Lab 3D board after one drag: the square hole now carries a tick and holds the cube, the counter reads 1/4 and the timer 00:10, and a line above the box explains the cube, Cube, 6 flat faces, 12 edges, 8 vertices, Six equal square faces. The Cube card in the bottom strip carries a tick, and the sphere, cylinder and pyramid are still outside the box",
+   "cap": "After one drag: the counter is at 1/4 with the timer running, and the cube is ticked off in the bottom strip."
+  }
+ },
+ "fr": {
+  "0": {
+   "tag": "board",
+   "alt": "Le plateau du niveau 1 de Shape Lab 3D au départ : une boîte en bois percée de quatre trous, un carré au bord rouge, un triangle au bord violet et deux cercles au bord jaune, et devant elle quatre pièces, un cube rouge, une sphère bleue, un cylindre jaune et une pyramide violette. La barre du haut affiche Level 1, 0/4 et 00:00, une bande en dessous indique Drag each shape to its matching hole, le bas de l'écran porte quatre cartes nommées Cube, Sphere, Cylinder et Triangular prism, un bouton HINT est à droite, et le décor derrière est une prairie verte, une rivière et un pont en bois",
+   "cap": "Le premier écran de jeu : le compteur à 0/4, le chrono à zéro, et les quatre pièces encore hors de la boîte."
+  },
+  "1": {
+   "tag": "cube-placed",
+   "alt": "Le même plateau de Shape Lab 3D après un glissement : le trou carré porte une coche et contient le cube, le compteur affiche 1/4 et le chrono 00:10, et une ligne au-dessus de la boîte décrit le cube, Cube, 6 flat faces, 12 edges, 8 vertices, Six equal square faces. La carte Cube de la bande du bas porte une coche, et la sphère, le cylindre et la pyramide sont encore hors de la boîte",
+   "cap": "Après un glissement : le compteur passe à 1/4 avec le chrono lancé, et le cube est coché dans la bande du bas."
+  }
+ }
+}
