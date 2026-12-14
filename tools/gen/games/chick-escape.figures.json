@@ -1,0 +1,23 @@
+{
+ "en": {
+  "2": {
+   "tag": "play",
+   "alt": "A frame of Chick Escape at 800 by 600: a yellow chick with a red scarf on a beige tiled floor, a dark panel above it reading Breakfast Corner · First Light with Run to hop over low dishes. Follow the teal pointer. and WASD / arrows · Space jumps · Click a tile, Lv 1 and 0 pts at the top left with 0:04 / 0:49 under them, two icon counters reading 0/3 and 0/2 at the top middle, a pause button at the top right, a round joystick at the bottom left, six ability tiles numbered 2, 1, 1, 1, 1 and 1 across the bottom, a Jump button at the bottom right, and green stools, potted plants and plates of bread around the floor",
+   "cap": "The first level inside the game frame: the level name and its three instruction lines, the counters above and the joystick and Jump button below."
+  }
+ },
+ "ar": {
+  "2": {
+   "tag": "play",
+   "alt": "إطار من Chick Escape بمقاس 800 في 600: كتكوت أصفر بلفحة حمراء على أرض مربّعات بلون البيج، وفوقه لوحة داكنة مكتوب عليها Breakfast Corner · First Light وسطر Run to hop over low dishes. Follow the teal pointer. وسطر WASD / arrows · Space jumps · Click a tile، وأعلى اليسار Lv 1 و0 pts وتحتهما 0:04 / 0:49، وفي وسط الأعلى عدّادان بأيقونتين يقرأان 0/3 و0/2، وأعلى اليمين زر إيقاف مؤقت، وأسفل اليسار عصا تحكّم دائرية، وأسفل الوسط ست خانات قدرات بأرقام 2 و1 و1 و1 و1 و1، وأسفل اليمين زر Jump، وحول الكتكوت كراسي خضراء ونباتات في أصص وأطباق خبز",
+   "cap": "المرحلة الأولى داخل إطار اللعب: اسم المرحلة وأسطر تعليماتها الثلاثة، والعدّادات في الأعلى والعصا وزر القفز في الأسفل."
+  }
+ },
+ "fr": {
+  "2": {
+   "tag": "play",
+   "alt": "Une image de Chick Escape en 800 par 600 : un poussin jaune à écharpe rouge sur un sol carrelé beige, un panneau sombre au-dessus lisant Breakfast Corner · First Light avec Run to hop over low dishes. Follow the teal pointer. et WASD / arrows · Space jumps · Click a tile, Lv 1 et 0 pts en haut à gauche avec 0:04 / 0:49 en dessous, deux compteurs à icônes lisant 0/3 et 0/2 au centre en haut, un bouton pause en haut à droite, un joystick rond en bas à gauche, six cases de capacités numérotées 2, 1, 1, 1, 1 et 1 en bas, un bouton Jump en bas à droite, et des tabourets verts, des plantes en pot et des assiettes de pain autour du sol",
+   "cap": "Le premier niveau dans le cadre de jeu : le nom du niveau et ses trois lignes d'instructions, les compteurs au-dessus et le joystick avec le bouton Jump en dessous."
+  }
+ }
+}

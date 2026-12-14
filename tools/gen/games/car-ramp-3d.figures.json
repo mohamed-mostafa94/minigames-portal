@@ -1,0 +1,23 @@
+{
+ "en": {
+  "2": {
+   "tag": "play",
+   "alt": "A frame of Car Ramp 3D at 800 by 600: a highway running to a dark arched tunnel on the horizon under a dusk sky, city towers on both sides, yellow and black chevron signs along the barriers, street lamps, a line of gold coins down the middle of the road, three orange traffic cones on the right lane, the roof of a yellow car at the bottom, a 00:00.00 timer at the top with a bar under it, a SKYLINE RUSH / 1.81 KM panel, and a damage percentage at the left edge",
+   "cap": "The start of the track inside the game frame: the timer at 00:00.00, the name SKYLINE RUSH with 1.81 KM, and the car standing before the tunnel."
+  }
+ },
+ "ar": {
+  "2": {
+   "tag": "play",
+   "alt": "إطار من Car Ramp 3D بمقاس 800 في 600: طريق سريع يمتد إلى نفق مقوّس داكن في الأفق تحت سماء الغروب، وعلى جانبيه أبراج مدينة ولافتات مخططة أصفر وأسود وأعمدة إضاءة، وفي وسط الطريق صفّ من العملات الذهبية، وعلى الحارة اليمنى ثلاثة أقماع برتقالية، وسقف سيارة صفراء في الأسفل، وفي الأعلى مؤقّت 00:00.00 وتحته شريط، ولوحة SKYLINE RUSH / 1.81 KM، ونسبة الضرر عند الحدّ الأيسر",
+   "cap": "بداية المسار داخل إطار اللعب: المؤقّت على 00:00.00، والاسم SKYLINE RUSH وطوله 1.81 كم، والسيارة واقفة قبل النفق."
+  }
+ },
+ "fr": {
+  "2": {
+   "tag": "play",
+   "alt": "Une image de Car Ramp 3D en 800 par 600 : une autoroute qui file vers un tunnel arqué sombre à l'horizon sous un ciel de crépuscule, des tours des deux côtés, des panneaux à chevrons jaunes et noirs le long des glissières, des lampadaires, une ligne de pièces dorées au milieu de la route, trois cônes orange sur la voie de droite, le toit d'une voiture jaune en bas, un chronomètre 00:00.00 en haut avec une barre en dessous, un panneau SKYLINE RUSH / 1.81 KM et un pourcentage de dégâts au bord gauche",
+   "cap": "Le départ du tracé dans le cadre de jeu : le chronomètre à 00:00.00, le nom SKYLINE RUSH avec 1.81 KM, et la voiture arrêtée avant le tunnel."
+  }
+ }
+}
