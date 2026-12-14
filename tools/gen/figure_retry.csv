@@ -5,3 +5,4 @@ captain-space,keyboard-only: title screen asks for SPACE and nothing else; click
 cerkio,"GameMonetize pre-roll ad never clears: black frame with a 31-second countdown that resets and an inert SKIP, across four fresh loads; the game frame never gets its canvas",2026-12-14
 coin-merge-machine,"canvas takes no input: the WELCOME panel OK button ignores clicks, double clicks and a short drag in both windowed and fullscreen mode, so gameplay is unreachable",2026-12-14
 crazy-knife,"canvas takes no sustained press: the HOLD TO PLAY overlay never cleared after zero-distance drags of 1.2s, 3.5s and 4s plus a quick tap at CSS 789,543, while the attract animation behind kept running",2026-12-15
+dot-link-puzzle-game-connect-the-dots,title screen PLAY! did not respond to click-at / zero-distance drag / dispatched pointer events after ~90s load at 1000x1800,2026-12-15
