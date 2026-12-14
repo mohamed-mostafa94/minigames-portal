@@ -25,3 +25,4 @@ clock-head,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY NOW 
 circle-fish,gamemonetize,poster+ad,"Play now poster by coordinates -> GameMonetize black pre-roll: SKIP restarts the countdown, so wait the full 31 seconds out and the game loads -> title play button by coordinates -> live gameplay",2026-12-14
 color-bouncer-puzzle,GamePix,click-then-tap,"PLAY -> level-select grid -> level 1; plain tap on the field launched the ball; ball visible mid-flight on the 2nd tap. Drag not needed to launch.",2026-12-14
 color-tower,GamePix,"title PLAY -> How To Play -> second PLAY; the block swings left-right at the top and a tap drops it where it is, so tap when it is over the tower. Drag not needed. Best run: score 2.",2026-12-15
+colors-maze,GamePix,"title PLAY -> LEVEL SELECT -> level 1; car moves one corridor per tap on the four arrow pads that travel with it. No drag needed.",2026-12-15
