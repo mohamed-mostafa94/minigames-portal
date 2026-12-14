@@ -562,3 +562,14 @@ The route that works is a bundle handed to the desk, which holds a real push tok
 
 The commit POST in the web UI also answers with a browser error page while the commit lands, so the
 page is not evidence either way: `git fetch` and read `origin/main` is.
+
+## Page word counts are not block word counts
+
+A block's `p` words are not what preflight counts. The rendered page adds the figure captions,
+so the page reads about **+38 words in English and +25 in French** above the block. A page that
+must land inside 550-700 needs its block at roughly **660**, not 700. Checking the block and
+assuming the page matches cost two rebuild cycles on merge-shapes (14 Dec 2026).
+
+Arabic runs about a quarter fewer words for the same content, so its floor matters more than its
+ceiling: keep Arabic at **560 or more** in the block before any trim, and measure the page, not
+the block, before calling a page done.
