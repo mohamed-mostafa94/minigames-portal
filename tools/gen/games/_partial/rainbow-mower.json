@@ -15,18 +15,36 @@
   "120": "/assets/icons/v2/rainbow-mower-120.webp"
  },
  "lede": {
-  "ar": "Rainbow Mower لعبة جزّ عشب ثلاثية الأبعاد: تدفع منشارًا دوّارًا في مروج ملوّنة، وتكدّس الحشيش في حقيبتك وتبيعه في كشك مخطّط. صدرت في 14 ديسمبر 2026 بمقاس 1280 في 720."
+  "ar": "Rainbow Mower لعبة جزّ عشب ثلاثية الأبعاد: تدفع منشارًا دوّارًا في مروج ملوّنة، وتكدّس الحشيش في حقيبتك وتبيعه في كشك مخطّط. صدرت في 14 ديسمبر 2026 بمقاس 1280 في 720.",
+  "en": "Rainbow Mower is a 3D lawn-mowing game: push a spinning saw through bright lawns, pile the clippings into your backpack and sell them at a striped stall. Published 14 December 2026 in a 1280 by 720 frame.",
+  "fr": "Rainbow Mower est un jeu de tonte en 3D : poussez une lame circulaire sur des pelouses colorées, entassez les coupes dans le sac et vendez-les à un stand rayé. Publié le 14 décembre 2026 en 1280 sur 720."
  },
  "controls": {
   "ar": [
    "ما تحقق في جلسة قصيرة: بعد Play، نقرة على الملعب وسهم اليمين، فارتفع شريط التقدم من 0% إلى 1%",
    "وحسب صفحة الناشر: WASD أو الأسهم للحركة، و1 إلى 4 لشراء الترقيات، وM للكتم، وP أو Esc للإيقاف، وEnter أو Space للبدء، وعلى اللمس سحب جويستيك على الشاشة والنقر على كروت الترقية. وهذه منقولة عن الناشر لا متحققة عندنا."
+  ],
+  "en": [
+   "What the short session verified: after Play, a click in the arena and the right arrow key raised the progress bar from 0% to 1%",
+   "Per the publisher's page: WASD or the arrow keys to move, 1 to 4 to buy upgrades, M to mute, P or Esc to pause, Enter or Space to start, and on touch a joystick dragged on screen with taps on the upgrade cards. Those are taken from the publisher, not verified here."
+  ],
+  "fr": [
+   "Ce que la session courte a vérifié : après Play, un clic dans l'arène et la flèche droite ont fait monter la barre de progression de 0 % à 1 %",
+   "Selon la page de l'éditeur : WASD ou les flèches pour se déplacer, 1 à 4 pour acheter les améliorations, M pour couper le son, P ou Échap pour la pause, Entrée ou Espace pour commencer, et au toucher un joystick glissé à l'écran avec des appuis sur les cartes d'amélioration. Ces commandes viennent de l'éditeur et ne sont pas vérifiées ici."
   ]
  },
  "meta": {
   "ar": {
    "title": "Rainbow Mower: جزّ العشب القزحي واجمع العملات",
    "description": "لعبة جزّ عشب ثلاثية الأبعاد: ادفع منشارًا دوّارًا في مروج ملوّنة، واجمع الحشيش وبعه في الكشك. تُلعب في المتصفح بمقاس 1280 في 720."
+  },
+  "en": {
+   "title": "Rainbow Mower: mow the rainbow grass and bank the coins",
+   "description": "A 3D lawn-mowing game: push a spinning saw through bright lawns, collect the clippings and sell them at the stall. Played in the browser at 1280 by 720."
+  },
+  "fr": {
+   "title": "Rainbow Mower : tondez l'herbe arc-en-ciel et encaissez",
+   "description": "Un jeu de tonte en 3D : poussez une lame circulaire sur des pelouses colorées, ramassez les coupes et vendez-les au stand. Dans le navigateur en 1280 sur 720."
   }
  },
  "article": {
@@ -106,6 +124,160 @@
      "وهذه أسئلة يقودها اللعب لا الوصف."
     ]
    }
+  ],
+  "en": [
+   {
+    "h2": "What Rainbow Mower is",
+    "p": [
+     "A 3D lawn-mowing game that mixes arcade play with upgrades. You push a spinning saw blade across wide, brightly coloured lawns, cut waves of rainbow grass, pile the clippings into a backpack, and carry them back to a striped stall to turn them into coins.",
+     "Vladyslav Khrystych made it. It was published on 14 December 2026, it runs in a 1280 by 720 frame, and the publisher marks it as ready for a phone."
+    ]
+   },
+   {
+    "h2": "The verification session: what we did",
+    "p": [
+     "A short session: we pressed Play, then clicked in the arena and pressed the right arrow, and the progress bar rose from 0% to 1%. So movement starts on the first press, and a bar measures what you have cut.",
+     "We went no further: we bought no upgrade, reached no stall, collected no coin and tried no upgrade card."
+    ]
+   },
+   {
+    "h2": "The ad before play",
+    "p": [
+     "One ad appeared after pressing Play. It ran, and the game worked afterwards. We describe one session, not a promise that the game is free of ads every time."
+    ]
+   },
+   {
+    "h2": "What the publisher says about the content",
+    "p": [
+     "The description counts twelve hand-made lawns, then an endless Encore mode, spread over seven biomes, seven grass types, five boosters, four upgrades and six saw tiers.",
+     "Those are the publisher's numbers, and we saw none of them in the session: not the seven biomes, not the boosters, not the saw tiers."
+    ]
+   },
+   {
+    "h2": "What we have not verified",
+    "p": [
+     "We do not know what an upgrade costs, how many coins a pile of clippings gives, or whether boosters are bought with coins or unlocked by progress.",
+     "We do not know what Encore mode looks like, whether a run has a clock, or whether upgrades carry between sessions.",
+     "We also do not know how the touch joystick the publisher names behaves, because the session ran on a computer with a mouse and the arrow keys."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who likes quick collect-and-upgrade games that start with one simple act and end in an economy loop: cut, sell, upgrade. It does not suit a player looking for a story or for two players."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Rainbow Mower starts with a clear act: move the saw over the grass and the progress bar rises, then sell the clippings and upgrade the saw. What we verified is the first step of that loop; the rest is the publisher's description with its own numbers."
+    ]
+   },
+   {
+    "h2": "The economy loop: cut, sell, upgrade",
+    "p": [
+     "The description draws a three-step loop: cut the grass so it piles into the backpack, return to a striped stall to turn it into coins, and spend the coins on upgrades. Each upgrade changes what you can cut in one pass, so you go back to the lawn with a stronger saw.",
+     "Naming four upgrades and six saw tiers means the ladder is short and deliberate: four steps in power, six in looks."
+    ]
+   },
+   {
+    "h2": "The start: Play, then the arena",
+    "p": [
+     "After Play, one ad, then the arena. The first click in the arena with the right arrow moved the saw and raised progress from 0% to 1%, so the game begins with no explanation and, in what we saw, no lawn picker.",
+     "We do not know whether that bar belongs to one lawn or to the whole task, or whether it resets to zero on every lawn."
+    ]
+   },
+   {
+    "h2": "Seven biomes and five boosters",
+    "p": [
+     "The publisher names seven biomes, seven grass types and five boosters, twelve hand-made lawns and then an endless Encore mode. A booster usually bends a rule for a while, but the description does not say what the five do or how you get them.",
+     "These are numbers from the publisher's page, and we add no explanation of our own."
+    ]
+   },
+   {
+    "h2": "What a longer session would need",
+    "p": [
+     "The next session needs a walk to the stall, a pile of clippings sold, the first upgrade bought, the difference in cutting seen before and after, and a second lawn opened to learn whether the upgrade comes with you.",
+     "Those are questions play answers, not description."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Rainbow Mower",
+    "p": [
+     "Un jeu de tonte en 3D qui mêle arcade et améliorations. Vous poussez une lame circulaire sur de larges pelouses très colorées, vous coupez des vagues d'herbe arc-en-ciel, vous entassez les coupes dans un sac à dos, et vous revenez à un stand rayé pour les changer en pièces.",
+     "Le jeu vient de Vladyslav Khrystych, publié le 14 décembre 2026 dans un cadre de 1280 sur 720, et l'éditeur le marque prêt pour le téléphone."
+    ]
+   },
+   {
+    "h2": "La session de vérification : ce que nous avons fait",
+    "p": [
+     "Une session courte : nous avons appuyé sur Play, puis cliqué dans l'arène et appuyé sur la flèche droite, et la barre de progression est passée de 0 % à 1 %. Le déplacement démarre donc à la première pression, et une barre mesure ce qui est coupé.",
+     "Nous n'avons pas été plus loin : aucune amélioration achetée, aucun stand atteint, aucune pièce ramassée, aucune carte d'amélioration essayée."
+    ]
+   },
+   {
+    "h2": "La publicité avant de jouer",
+    "p": [
+     "Une publicité est apparue après Play. Elle s'est déroulée, puis le jeu a fonctionné. Nous décrivons une session, pas une promesse sur les publicités."
+    ]
+   },
+   {
+    "h2": "Ce que l'éditeur dit du contenu",
+    "p": [
+     "La description compte douze pelouses faites à la main, puis un mode Encore sans fin, réparties sur sept biomes, sept types d'herbe, cinq bonus, quatre améliorations et six niveaux de lame.",
+     "Ce sont les chiffres de l'éditeur, et nous n'en avons vu aucun en session : ni les sept biomes, ni les bonus, ni les niveaux de lame."
+    ]
+   },
+   {
+    "h2": "Ce que nous n'avons pas vérifié",
+    "p": [
+     "Nous ne savons pas ce que coûte une amélioration, combien de pièces donne une pile de coupes, ni si les bonus s'achètent avec des pièces ou se débloquent par la progression.",
+     "Nous ne savons pas à quoi ressemble le mode Encore, si une partie a un chronomètre, ni si les améliorations sont conservées entre deux sessions.",
+     "Nous ne savons pas non plus comment se comporte le joystick tactile annoncé, car la session s'est faite sur ordinateur, à la souris et aux flèches."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime les jeux de collecte et d'amélioration rapides qui commencent par un geste simple et finissent en boucle économique : couper, vendre, améliorer. Cela ne convient pas à qui cherche une histoire ou deux joueurs."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "Rainbow Mower commence par un geste clair : déplacer la lame sur l'herbe fait monter la barre, puis on vend les coupes et on améliore la lame. Ce que nous avons vérifié, c'est la première étape de cette boucle ; le reste vient de la description de l'éditeur, avec ses chiffres."
+    ]
+   },
+   {
+    "h2": "La boucle économique : couper, vendre, améliorer",
+    "p": [
+     "La description dessine une boucle en trois temps : couper l'herbe pour remplir le sac, revenir à un stand rayé pour la changer en pièces, et dépenser les pièces en améliorations. Chaque amélioration change ce que l'on coupe en une passe, et l'on revient avec une lame plus forte.",
+     "Quatre améliorations et six niveaux de lame veulent dire un escalier court et voulu : quatre marches de puissance, six d'apparence."
+    ]
+   },
+   {
+    "h2": "Le début : Play, puis l'arène",
+    "p": [
+     "Après Play, une publicité, puis l'arène. Le premier clic dans l'arène avec la flèche droite a déplacé la lame et fait monter la progression de 0 % à 1 % : le jeu commence donc sans explication et, dans ce que nous avons vu, sans choix de pelouse.",
+     "Nous ne savons pas si cette barre appartient à une pelouse ou à la tâche entière."
+    ]
+   },
+   {
+    "h2": "Sept biomes et cinq bonus",
+    "p": [
+     "L'éditeur nomme sept biomes, sept types d'herbe et cinq bonus, douze pelouses faites à la main puis un mode Encore sans fin. Un bonus change d'ordinaire une règle un moment, mais la description ne dit ni ce que font les cinq ni comment les obtenir.",
+     "Ce sont des chiffres de l'éditeur, sans explication ajoutée."
+    ]
+   },
+   {
+    "h2": "Ce qu'il faudrait à une session plus longue",
+    "p": [
+     "La prochaine session demande un aller au stand, une pile de coupes vendue, la première amélioration achetée, la différence de coupe vue avant et après, puis une deuxième pelouse ouverte pour savoir si l'amélioration suit.",
+     "Ce sont des questions auxquelles le jeu répond, pas la description."
+    ]
+   }
   ]
  },
  "faq": {
@@ -133,6 +305,58 @@
    [
     "من طوّرها ومتى نُشرت؟",
     "Vladyslav Khrystych، ونُشرت في 14 ديسمبر 2026."
+   ]
+  ],
+  "en": [
+   [
+    "Is Rainbow Mower free?",
+    "It opens in the browser, and the publisher's page names no price."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher marks it ready for a phone and gives touch controls."
+   ],
+   [
+    "What was verified about the controls?",
+    "After Play, a click in the arena and the right arrow raised the progress from 0% to 1%."
+   ],
+   [
+    "Is there an ad?",
+    "Yes. One ad after pressing Play, and the game ran afterwards."
+   ],
+   [
+    "How many lawns are there?",
+    "The publisher names 12 hand-made lawns and an endless Encore mode over 7 biomes."
+   ],
+   [
+    "Who made it and when was it published?",
+    "Vladyslav Khrystych, published 14 December 2026."
+   ]
+  ],
+  "fr": [
+   [
+    "Rainbow Mower est-il gratuit ?",
+    "Il s'ouvre dans le navigateur, et la page de l'éditeur n'annonce aucun prix."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur le marque prêt pour le téléphone et donne des commandes tactiles."
+   ],
+   [
+    "Qu'a vérifié la session sur les commandes ?",
+    "Après Play, un clic dans l'arène et la flèche droite ont fait monter la progression de 0 % à 1 %."
+   ],
+   [
+    "Y a-t-il de la publicité ?",
+    "Oui. Une publicité après Play, puis le jeu a fonctionné."
+   ],
+   [
+    "Combien de pelouses y a-t-il ?",
+    "L'éditeur en nomme 12 faites à la main et un mode Encore sans fin sur 7 biomes."
+   ],
+   [
+    "Qui l'a fait et quand est-il sorti ?",
+    "Vladyslav Khrystych, publié le 14 décembre 2026."
    ]
   ]
  }

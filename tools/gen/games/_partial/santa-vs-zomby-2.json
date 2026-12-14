@@ -15,18 +15,36 @@
   "120": "/assets/icons/v2/santa-vs-zomby-2-120.webp"
  },
  "lede": {
-  "ar": "SANTA VS ZOMBY 2 لعبة ألغاز فيزياء: الزومبي أخذوا الهدايا، وأنت تسحب سانتا للتصويب ثم تفلته لينطلق فيهم. صدرت في 14 ديسمبر 2026 بمقاس 1280 في 720، والناشر يعلّمها جاهزة للهاتف."
+  "ar": "SANTA VS ZOMBY 2 لعبة ألغاز فيزياء: الزومبي أخذوا الهدايا، وأنت تسحب سانتا للتصويب ثم تفلته لينطلق فيهم. صدرت في 14 ديسمبر 2026 بمقاس 1280 في 720، والناشر يعلّمها جاهزة للهاتف.",
+  "en": "SANTA VS ZOMBY 2 is a Christmas physics puzzle: the zombies took the presents, and you drag Santa to aim then release him into them. Published 14 December 2026 in a 1280 by 720 frame, and the publisher marks it ready for a phone.",
+  "fr": "SANTA VS ZOMBY 2 est un jeu d'énigmes physiques de Noël : les zombies ont pris les cadeaux, vous glissez le père Noël pour viser puis vous le relâchez. Publié le 14 décembre 2026 en 1280 sur 720, et l'éditeur le marque prêt pour le téléphone."
  },
  "controls": {
   "ar": [
    "ما تحقق في جلسة قصيرة: سحبنا سانتا للتصويب ثم أفلتناه، فانطلق فعلًا",
    "وحسب صفحة الناشر: أسهم الاتجاهات أو WASD للتصويب، وSpace للإطلاق، وR للإعادة، وP للإيقاف. وهذه منقولة عن الناشر لا متحققة عندنا."
+  ],
+  "en": [
+   "What the short session verified: we dragged Santa back to aim, then released him, and he launched",
+   "Per the publisher's page: the arrow keys or WASD to aim, Space to launch, R to restart, and P to pause. Those are taken from the publisher, not verified here."
+  ],
+  "fr": [
+   "Ce que la session courte a vérifié : nous avons tiré le père Noël en arrière pour viser, puis relâché, et il est parti",
+   "Selon la page de l'éditeur : les flèches ou WASD pour viser, Space pour lancer, R pour recommencer et P pour la pause. Ces commandes viennent de l'éditeur et ne sont pas vérifiées ici."
   ]
  },
  "meta": {
   "ar": {
    "title": "SANTA VS ZOMBY 2: اسحب سانتا وأفلته",
    "description": "ألغاز فيزياء عيد ميلاد: الزومبي أخذوا الهدايا، اسحب سانتا للتصويب وأفلته لينطلق فيهم. 40 لغزًا وإطلاق بلا حد، في المتصفح بمقاس 1280 في 720."
+  },
+  "en": {
+   "title": "SANTA VS ZOMBY 2: drag Santa, aim, release",
+   "description": "A Christmas physics puzzle: the zombies took the presents, so drag Santa to aim and release him into them. 40 puzzles and unlimited shots, in the browser at 1280 by 720."
+  },
+  "fr": {
+   "title": "SANTA VS ZOMBY 2 : glissez le père Noël et relâchez",
+   "description": "Une énigme physique de Noël : les zombies ont pris les cadeaux, glissez le père Noël pour viser et relâchez-le. 40 énigmes et des tirs illimités, en 1280 sur 720."
   }
  },
  "article": {
@@ -103,6 +121,154 @@
      "SANTA VS ZOMBY 2 فكرة واحدة واضحة: اسحب سانتا، صوّب، أفلته، وشاهد الفيزياء تعمل. وقد تحقق في الجلسة أن السحب والإفلات يطلقانه فعلًا، والباقي، من الزومبي العنيد إلى الصندوق الذي يُكسر، يصفه الناشر بأرقامه."
     ]
    }
+  ],
+  "en": [
+   {
+    "h2": "What SANTA VS ZOMBY 2 is",
+    "p": [
+     "A physics puzzle game set at Christmas. The idea as the publisher describes it: zombies took every present, and Santa wants them back. You drag Santa to aim, release, and watch him bounce through the zombies.",
+     "Mapi Games made it. It was published on 14 December 2026, it runs in a 1280 by 720 frame, and the publisher marks it as ready for a phone.",
+     "The name is written in capitals on the publisher's page, SANTA VS ZOMBY 2, with a Y in ZOMBY rather than an A. That is the spelling this page uses in its title."
+    ]
+   },
+   {
+    "h2": "The verification session: what we did",
+    "p": [
+     "A short session: we dragged Santa back to aim, then released him, and he launched in the direction of the drag.",
+     "That is all we saw: we hit no target, broke no crate, touched no spike and opened no second puzzle."
+    ]
+   },
+   {
+    "h2": "The ad: at the start and after choosing a level",
+    "p": [
+     "An ad appeared at the start, and another appeared after choosing the first level. So the game advertises twice on the way to the first puzzle: once on opening, once on starting the level.",
+     "We describe one session, not a promise about the number of ads."
+    ]
+   },
+   {
+    "h2": "The controls: what we verified and what comes from the publisher",
+    "p": [
+     "What we verified is one line: dragging aims and releasing launches, and both worked in the session.",
+     "Per the publisher's page: the arrow keys or WASD to aim, Space to launch, R to restart the level, and P to pause. We do not present those as verified, because we did not try them."
+    ]
+   },
+   {
+    "h2": "Three zombies, crates and spikes",
+    "p": [
+     "The description says there are three kinds of zombie: a weak one, another that walks, and one that is very stubborn. Crates break after several hits, and spikes kill. A stage asks you to reach every zombie, and shots are unlimited, so you try again at a different angle.",
+     "The stated total is 40 physics puzzles. Those are the publisher's numbers, and we saw none of them in the session."
+    ]
+   },
+   {
+    "h2": "What we have not verified",
+    "p": [
+     "We do not know whether one shot is enough for a weak zombie, how many hits a crate takes, or whether the presents are collected or simply cleared with the zombies.",
+     "We do not know what the level screen looks like, whether a solve earns stars, or whether unlimited shots mean a puzzle can never be lost.",
+     "We do not know whether there is music or sound, or whether finished levels are saved."
+    ]
+   },
+   {
+    "h2": "Angles: why you try again",
+    "p": [
+     "A game like this is not measured in presses but in angles: the length of the drag and its direction set the force and the line, and the result depends on what Santa hits first. Unlimited shots turn each attempt into a small experiment rather than a loss.",
+     "That is why the first puzzle cannot be judged from one launch: the session launched once, which shows the launch works, not that it is enough to solve anything."
+    ]
+   },
+   {
+    "h2": "Presents and the goal",
+    "p": [
+     "The description says the zombies took the presents and Santa wants them, but it does not say how they are recovered: by passing over them, by clearing the zombie guarding them, or by finishing the puzzle.",
+     "It gives no number of presents and no shape for them, and no counter on screen. Those are questions for play, not reading."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who likes angle-and-physics puzzles solved by trial and repetition, and anyone after a short session with no losing: unlimited shots mean every attempt is allowed.",
+     "It does not suit a player who wants direct combat or movement controls, since this is a drag-and-release game, not a runner.",
+     "Anyone playing with children will find the description reassuring: no blood, no weapons, cartoon art."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "SANTA VS ZOMBY 2 has one clear idea: drag Santa, aim, release, and watch the physics do the work. The session verified that drag and release do launch him; the rest, from the stubborn zombie to the crate that breaks, is the publisher's description with its own numbers."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est SANTA VS ZOMBY 2",
+    "p": [
+     "Un jeu d'énigmes physiques sur le thème de Noël. L'idée selon l'éditeur : les zombies ont pris tous les cadeaux, et le père Noël veut les récupérer. Vous faites glisser le père Noël pour viser, vous relâchez, et vous le regardez rebondir dans les zombies.",
+     "Le jeu vient de Mapi Games, publié le 14 décembre 2026 en 1280 sur 720, et marqué prêt pour le téléphone.",
+     "Le nom s'écrit en capitales sur la page de l'éditeur, SANTA VS ZOMBY 2, avec un Y dans ZOMBY et non un A. C'est cette orthographe que reprend le titre de cette page."
+    ]
+   },
+   {
+    "h2": "La session de vérification : ce que nous avons fait",
+    "p": [
+     "Une session courte : nous avons tiré le père Noël en arrière pour viser, puis relâché, et il est parti dans la direction du glissement.",
+     "C'est tout ce que nous avons vu : aucune cible touchée, aucune caisse cassée, aucune pointe touchée, aucune deuxième énigme ouverte."
+    ]
+   },
+   {
+    "h2": "La publicité : au début et après le choix du niveau",
+    "p": [
+     "Une publicité est apparue au début, et une autre après le choix du premier niveau : deux annonces avant la première énigme.",
+     "Une session, pas une promesse sur le nombre de publicités."
+    ]
+   },
+   {
+    "h2": "Les commandes : ce que nous avons vérifié et ce qui vient de l'éditeur",
+    "p": [
+     "Ce que nous avons vérifié : le glissement vise et le relâchement lance, et les deux ont marché.",
+     "Selon la page de l'éditeur : les flèches ou WASD pour viser, Space pour lancer, R pour recommencer le niveau, et P pour mettre en pause. Nous ne les présentons pas comme vérifiées, car nous ne les avons pas essayées."
+    ]
+   },
+   {
+    "h2": "Trois zombies, des caisses et des pointes",
+    "p": [
+     "La description dit qu'il y a trois sortes de zombies : un faible, un autre qui marche, et un très obstiné. Les caisses se cassent après plusieurs coups, et les pointes tuent. Un niveau demande d'atteindre tous les zombies, et les tirs sont illimités : on réessaie sous un autre angle.",
+     "Le total annoncé est de 40 énigmes physiques. Ce sont les chiffres de l'éditeur, et nous n'en avons vu aucun en session."
+    ]
+   },
+   {
+    "h2": "Ce que nous n'avons pas vérifié",
+    "p": [
+     "Nous ne savons pas si un seul tir suffit pour un zombie faible, combien de coups prend une caisse, ni si les cadeaux se ramassent ou disparaissent avec les zombies.",
+     "Nous ne savons pas à quoi ressemble l'écran des niveaux, ni si une réussite donne des étoiles.",
+     "Nous ne savons pas s'il y a de la musique ou des sons, ni si les niveaux terminés sont sauvegardés."
+    ]
+   },
+   {
+    "h2": "Les angles : pourquoi on recommence",
+    "p": [
+     "Un jeu de ce genre se mesure en angles : la longueur du glissement et sa direction fixent la force et la ligne, et le résultat dépend de ce que le père Noël touche d'abord. Des tirs illimités font de chaque essai une expérience.",
+     "C'est pourquoi la première énigme ne se juge pas sur un seul lancer : la session a lancé une fois, ce qui montre que le lancer marche."
+    ]
+   },
+   {
+    "h2": "Les cadeaux et l'objectif",
+    "p": [
+     "La description dit que les zombies ont pris les cadeaux et que le père Noël les veut, mais pas comment ils se récupèrent : en passant dessus, en éliminant le zombie qui les garde, ou en finissant l'énigme.",
+     "Elle ne donne ni leur nombre ni leur forme. Ce sont des questions de jeu."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime les énigmes d'angles résolues par essais, et à qui cherche une session courte sans perte : chaque essai est permis.",
+     "Cela ne convient pas à qui veut du combat direct ou des commandes de déplacement : c'est un jeu de glisser-relâcher, pas de course.",
+     "Un adulte qui joue avec des enfants trouvera la description rassurante : écarter des zombies avec des objets qui rebondissent, sans sang ni armes."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "SANTA VS ZOMBY 2 a une idée claire : glissez le père Noël, visez, relâchez, et regardez la physique faire le travail. La session a vérifié que le glissement et le relâchement le lancent bien ; le reste, du zombie obstiné à la caisse qui se casse, vient de la description de l'éditeur avec ses chiffres."
+    ]
+   }
   ]
  },
  "faq": {
@@ -130,6 +296,58 @@
    [
     "من طوّرها ومتى نُشرت؟",
     "Mapi Games، ونُشرت في 14 ديسمبر 2026."
+   ]
+  ],
+  "en": [
+   [
+    "Is SANTA VS ZOMBY 2 free?",
+    "It opens in the browser, and the publisher's page names no price."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher marks it ready for a phone, and the published control is drag and release, which suits a finger."
+   ],
+   [
+    "What was verified about the controls?",
+    "Dragging Santa to aim then releasing him: he launched."
+   ],
+   [
+    "Is there an ad?",
+    "Yes. An ad at the start and another after choosing the first level."
+   ],
+   [
+    "How many puzzles are there?",
+    "The publisher names 40 physics puzzles with unlimited shots."
+   ],
+   [
+    "Who made it and when was it published?",
+    "Mapi Games, published 14 December 2026."
+   ]
+  ],
+  "fr": [
+   [
+    "SANTA VS ZOMBY 2 est-il gratuit ?",
+    "Il s'ouvre dans le navigateur, et la page de l'éditeur n'annonce aucun prix."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur le marque prêt pour le téléphone, et la commande publiée est glisser-relâcher, ce qui convient au doigt."
+   ],
+   [
+    "Qu'a vérifié la session sur les commandes ?",
+    "Glisser le père Noël pour viser puis le relâcher : il est parti."
+   ],
+   [
+    "Y a-t-il de la publicité ?",
+    "Oui. Une publicité au début et une autre après le choix du premier niveau."
+   ],
+   [
+    "Combien d'énigmes y a-t-il ?",
+    "L'éditeur en nomme 40, avec des tirs illimités."
+   ],
+   [
+    "Qui l'a fait et quand est-il sorti ?",
+    "Mapi Games, publié le 14 décembre 2026."
    ]
   ]
  }

@@ -15,18 +15,36 @@
   "120": "/assets/icons/v2/reef-reveal-120.webp"
  },
  "lede": {
-  "ar": "Reef Reveal لعبة تنظيف أحواض مريحة: كل حوض يصل مغطى بالطحالب والأوساخ، وتفرك الزجاج ببطء حتى ينكشف ما تحته من سمك ملوّن. صدرت في 14 ديسمبر 2026 بمقاس 1920 في 1080."
+  "ar": "Reef Reveal لعبة تنظيف أحواض مريحة: كل حوض يصل مغطى بالطحالب والأوساخ، وتفرك الزجاج ببطء حتى ينكشف ما تحته من سمك ملوّن. صدرت في 14 ديسمبر 2026 بمقاس 1920 في 1080.",
+  "en": "Reef Reveal is a calm aquarium-cleaning game: every tank arrives covered in algae and dirt, and you scrub the glass slowly until the coloured fish behind it come into view. Published 14 December 2026 in a 1920 by 1080 frame.",
+  "fr": "Reef Reveal est un jeu de nettoyage d'aquarium apaisant : chaque bac arrive couvert d'algues et de saleté, et vous frottez la vitre lentement jusqu'à ce que les poissons colorés apparaissent. Publié le 14 décembre 2026 dans un cadre de 1920 sur 1080."
  },
  "controls": {
   "ar": [
    "ما تحقق في جلسة قصيرة: نقرة وسحب على الملعب، فارتفع شريط التقدم من 0% إلى 2% وظهرت الفرشاة",
    "وحسب صفحة الناشر: زر الفأرة الأيسر مع السحب للفرك، و1 و2 و3 لتبديل الأدوات، وF لإبراز الأوساخ المتبقية، وQ وE لتدوير الحوض، وWASD أو الأسهم أو عجلة الفأرة لتحريك النظر في الأحواض الكبيرة، وعلى اللمس الضغط والسحب. وهذه منقولة عن الناشر لا متحققة عندنا."
+  ],
+  "en": [
+   "What the short session verified: a click and drag in the arena raised the progress bar from 0% to 2% and brought up the brush",
+   "Per the publisher's page: hold the left mouse button and drag to scrub, 1, 2 and 3 to switch tools, F to highlight the dirt left, Q and E to rotate the tank, WASD or the arrow keys or the mouse wheel to move the view on large tanks, and hold and drag on touch. Those are taken from the publisher, not verified here."
+  ],
+  "fr": [
+   "Ce que la session courte a vérifié : un clic et un glissement dans l'arène ont fait monter la barre de progression de 0 % à 2 % et fait apparaître la brosse",
+   "Selon la page de l'éditeur : maintenir le bouton gauche et glisser pour frotter, 1, 2 et 3 pour changer d'outil, F pour mettre en évidence la saleté restante, Q et E pour faire tourner le bac, WASD, les flèches ou la molette pour déplacer la vue dans les grands bacs, et maintenir puis glisser au toucher. Ces commandes viennent de l'éditeur et ne sont pas vérifiées ici."
   ]
  },
  "meta": {
   "ar": {
    "title": "Reef Reveal: افرك الزجاج واكشف الحوض",
    "description": "لعبة تنظيف أحواض مريحة: افرك زجاج الحوض ببطء حتى ينكشف السمك الملوّن. ثلاث أدوات وتدوير للحوض، بمقاس 1920 في 1080 في المتصفح."
+  },
+  "en": {
+   "title": "Reef Reveal: scrub the glass and uncover the tank",
+   "description": "A calm aquarium-cleaning game: scrub the glass slowly until the coloured fish appear. Three tools and a tank you can turn, in the browser at 1920 by 1080."
+  },
+  "fr": {
+   "title": "Reef Reveal : frottez la vitre et révélez le bac",
+   "description": "Un jeu de nettoyage d'aquarium apaisant : frottez la vitre lentement jusqu'à ce que les poissons colorés apparaissent. Trois outils et un bac à faire tourner, en 1920 sur 1080."
   }
  },
  "article": {
@@ -105,6 +123,158 @@
      "ولا نقول إن ذلك سيُظهر كذا أو كذا، لأننا لم نره."
     ]
    }
+  ],
+  "en": [
+   {
+    "h2": "What Reef Reveal is",
+    "p": [
+     "A calm aquarium-cleaning game played in the browser. The idea as the publisher describes it: every tank arrives covered in algae, dirt and bits of rubbish, and your job is to make it shine again. You scrub the glass slowly, the dirt fades, and the coloured fish swimming behind it come into view.",
+     "RedToks made it. It was published on 14 December 2026, it runs in a 1920 by 1080 frame, and the publisher marks it as ready for a phone."
+    ]
+   },
+   {
+    "h2": "The verification session: what we did",
+    "p": [
+     "A short session: we clicked and dragged in the arena, and the progress bar rose from 0% to 2% while a brush appeared in hand. So the scrubbing starts on the first movement, and there is a bar measuring what you have cleaned.",
+     "We went no further: we did not switch tools, did not use F, did not rotate the tank and did not open a second one."
+    ]
+   },
+   {
+    "h2": "The ad",
+    "p": [
+     "No ad appeared in the first 25 seconds of the session. That is a note about one session, not a promise that the game is free of ads every time."
+    ]
+   },
+   {
+    "h2": "The controls: what we verified and what comes from the publisher",
+    "p": [
+     "One line is ours: clicking and dragging in the arena scrubs the glass and raises the progress.",
+     "Per the publisher's page: hold the left mouse button and drag to scrub, press 1, 2 and 3 to switch tools, F to highlight the dirt left behind, Q and E to rotate the tank, WASD or the arrow keys or the mouse wheel to move the view on large tanks, and hold and drag on touch. We do not present those as verified, because we did not try them."
+    ]
+   },
+   {
+    "h2": "What we have not verified",
+    "p": [
+     "We do not know how many tanks there are, whether there is a timer, a score or stars, whether the tanks you clean are saved, or what each of the three tools does.",
+     "We also do not know whether slow scrubbing is a real rule as the publisher says (\"fast swipes barely clean\"), since a short session cannot judge two speeds."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who wants a quiet game with no clock and no opponent, and anyone who likes actions that end in a visible result. It does not suit a player looking for speed."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Reef Reveal is a game of patience: scrub slowly, switch tools, turn the tank. What we verified is that scrubbing starts on the first drag and raises the progress; the rest comes from the publisher, and its detail needs a longer session."
+    ]
+   },
+   {
+    "h2": "Three tools, and why they matter",
+    "p": [
+     "Three tools on the keys 1, 2 and 3 mean the cleaning is not one repeated scrub: each tool does a different job, and a player who switches between them reaches what one tool cannot. The publisher does not explain what each tool does, nor the order to use them.",
+     "Naming F to highlight the dirt left means the game knows an eye can miss a small patch, so it hands you a way to find it."
+    ]
+   },
+   {
+    "h2": "What the progress bar says",
+    "p": [
+     "The bar that rose from 0% to 2% on the first drag means the tank has a stated goal: 100%. A number like that makes cleaning a game of completion rather than endless scrubbing.",
+     "We do not know whether every tank starts at zero, how long 100% takes, or what happens after it: a new tank, a star, or a return to a list. The session stopped at 2%."
+    ]
+   },
+   {
+    "h2": "The tank is a body you turn around",
+    "p": [
+     "Q and E to rotate the tank serve large tanks that do not fit one screen, and so does moving the view with WASD or the wheel. The tank is a body you move around, not a flat picture.",
+     "A 1920 by 1080 frame suits a tank seen from the side."
+    ]
+   },
+   {
+    "h2": "What a longer session would need",
+    "p": [
+     "The next session needs the three tools switched one by one, a slow scrub against a fast one, a large tank rotated, and one tank finished to see 100%.",
+     "We do not say what that would show."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Reef Reveal",
+    "p": [
+     "Un jeu de nettoyage d'aquarium apaisant. L'idée selon l'éditeur : chaque bac arrive couvert d'algues et de déchets, et votre tâche est de le faire briller. Vous frottez la vitre lentement, la saleté s'efface, et les poissons colorés apparaissent.",
+     "Le jeu vient de RedToks, publié le 14 décembre 2026 dans un cadre de 1920 sur 1080, et l'éditeur le marque prêt pour le téléphone."
+    ]
+   },
+   {
+    "h2": "La session de vérification : ce que nous avons fait",
+    "p": [
+     "Une session courte : un clic et un glissement dans l'arène ont fait passer la barre de 0 % à 2 % et fait apparaître la brosse. Le frottement démarre au premier mouvement, et une barre mesure le nettoyage.",
+     "Nous n'avons pas été plus loin : pas de changement d'outil, pas de F, pas de rotation du bac, pas de deuxième bac ouvert."
+    ]
+   },
+   {
+    "h2": "La publicité",
+    "p": [
+     "Aucune publicité n'est apparue dans les 25 premières secondes de la session. C'est une remarque sur une session, pas une promesse que le jeu est sans publicité à chaque fois."
+    ]
+   },
+   {
+    "h2": "Les commandes : ce que nous avons vérifié et ce qui vient de l'éditeur",
+    "p": [
+     "Une ligne est de nous : cliquer et glisser dans l'arène frotte la vitre et fait monter la progression.",
+     "Selon la page de l'éditeur : bouton gauche maintenu et glissé pour frotter, 1, 2 et 3 pour les outils, F pour la saleté restante, Q et E pour tourner le bac, WASD, flèches ou molette pour la vue, et maintenir puis glisser au toucher. Nous ne les présentons pas comme vérifiées."
+    ]
+   },
+   {
+    "h2": "Ce que nous n'avons pas vérifié",
+    "p": [
+     "Nous ne savons pas combien il y a de bacs, s'il existe un temps, un score ou des étoiles, ni ce que fait chacun des trois outils.",
+     "Nous ne savons pas non plus si le frottement lent est une vraie règle comme l'éditeur l'affirme (« les gestes rapides nettoient à peine »), car une session courte ne permet pas de juger la différence entre deux vitesses."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui veut un jeu calme, sans chronomètre ni adversaire, et à qui aime les actions à résultat visible. Cela ne convient pas à qui cherche de la vitesse."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "Reef Reveal est un jeu de patience : frottez lentement, changez d'outil, faites tourner le bac. Ce que nous avons vérifié, c'est que le frottement démarre au premier glissement et fait monter la progression ; le reste vient de l'éditeur, et son détail demande une session plus longue."
+    ]
+   },
+   {
+    "h2": "Trois outils, et pourquoi ils comptent",
+    "p": [
+     "Trois outils sur 1, 2 et 3 veulent dire que le nettoyage n'est pas un frottement répété : chaque outil fait un autre travail. L'éditeur n'explique ni leur effet ni l'ordre à suivre.",
+     "Nommer F pour la saleté restante veut dire que le jeu sait qu'une tache peut échapper à l'œil, et donne de quoi la trouver."
+    ]
+   },
+   {
+    "h2": "Ce que dit la barre de progression",
+    "p": [
+     "La barre passée de 0 % à 2 % au premier glissement veut dire que le bac a un but annoncé : 100 %. Un tel chiffre fait du nettoyage un jeu d'achèvement plutôt qu'un frottement sans fin.",
+     "Nous ne savons pas si chaque bac part de zéro, ni ce qui vient à 100 % : un nouveau bac, une étoile, ou une liste. La session s'est arrêtée à 2 %."
+    ]
+   },
+   {
+    "h2": "Le bac est un volume autour duquel on tourne",
+    "p": [
+     "Q et E pour tourner le bac servent aux grands bacs qui n'entrent pas en une vue, comme WASD ou la molette. Le bac est un volume autour duquel on se déplace, pas une image plate.",
+     "Un cadre de 1920 sur 1080 convient à un bac vu de côté."
+    ]
+   },
+   {
+    "h2": "Ce qu'il faudrait à une session plus longue",
+    "p": [
+     "La prochaine session demande les trois outils un par un, un frottement lent contre un rapide, un grand bac tourné, et un bac fini pour voir les 100 %.",
+     "Nous ne disons pas ce que cela montrerait : nous ne l'avons pas vu."
+    ]
+   }
   ]
  },
  "faq": {
@@ -132,6 +302,58 @@
    [
     "من طوّرها ومتى نُشرت؟",
     "RedToks، ونُشرت في 14 ديسمبر 2026."
+   ]
+  ],
+  "en": [
+   [
+    "Is Reef Reveal free?",
+    "It opens in the browser, and the publisher's page names no price."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher marks it ready for a phone, with hold-and-drag controls."
+   ],
+   [
+    "What was verified about the controls?",
+    "A click and drag in the arena raised the progress from 0% to 2% and brought up the brush."
+   ],
+   [
+    "Is there an ad?",
+    "No ad appeared in the first 25 seconds of the session."
+   ],
+   [
+    "How many tools are there?",
+    "The publisher names three, on the keys 1, 2 and 3. We did not switch between them."
+   ],
+   [
+    "Who made it and when was it published?",
+    "RedToks, published 14 December 2026."
+   ]
+  ],
+  "fr": [
+   [
+    "Reef Reveal est-il gratuit ?",
+    "Il s'ouvre dans le navigateur, et la page de l'éditeur n'annonce aucun prix."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur le marque comme prêt pour le téléphone, avec des commandes à maintenir et glisser."
+   ],
+   [
+    "Qu'a vérifié la session sur les commandes ?",
+    "Un clic et un glissement dans l'arène ont fait monter la progression de 0 % à 2 % et fait apparaître la brosse."
+   ],
+   [
+    "Y a-t-il de la publicité ?",
+    "Aucune publicité n'est apparue dans les 25 premières secondes de la session."
+   ],
+   [
+    "Combien d'outils y a-t-il ?",
+    "L'éditeur en nomme trois, sur les touches 1, 2 et 3. Nous n'avons pas changé d'outil."
+   ],
+   [
+    "Qui l'a fait et quand est-il sorti ?",
+    "RedToks, publié le 14 décembre 2026."
    ]
   ]
  }
