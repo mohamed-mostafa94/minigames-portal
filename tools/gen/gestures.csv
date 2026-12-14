@@ -13,3 +13,4 @@ brick-breaker-classic-arcade-fun,gamepix,ref-click+drag,"Play now poster -> Game
 brutal-zombies,gamepix,ref-click,"Play now poster -> GamePix OK PLAY NOW by ref -> SKIP ad by ref (click-at missed) -> game title PLAY NOW -> GameMonetize ad ~20s -> LEVEL 1 CONTINUE -> FPS gameplay; drag rotates camera; death -> level screen again",2026-12-14
 bubble-runner,gamepix,coord-click,"Play now poster -> click by coordinates (poster button has no ref) -> GamePix OK PLAY NOW by ref -> click canvas + drag to steer -> live run; round ends on its own -> YOU WIN screen, reload needed to play on",2026-12-14
 candy-blocks-game,gamepix,poster+splash,"Play now poster by coordinates -> GamePix OK PLAY NOW by ref -> board ready; drag candy from tray onto grid places it",2026-12-14
+candy-buff,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY NOW by ref -> title screen PLAY -> first level live (SPACE or click to jump)",2026-12-14
