@@ -197,6 +197,16 @@ def cross_lang(slug):
                 cap = parts[3].strip() if len(parts) > 3 else "phone"
         # a landscape game carries the turn-the-phone cue while it plays; a portrait one must not
         orient = allowance_orientation(slug)
+        # A markdown heading marker that reached the page. The converter turns #, ## and ### into
+        # real headings and strips anything it cannot convert, so a marker here means a file shape
+        # it did not cover - and the visitor reads "### أسئلة" as body text (ar/game/alnaji,
+        # 14 December 2026). Checked inside the article only: the head and the CSS are not prose.
+        art_at = s.find('<div class="article"')
+        art_end = s.find('</main>', art_at) if art_at >= 0 else -1
+        art = s[art_at:art_end] if art_at >= 0 and art_end > art_at else ""
+        for mm in re.finditer(r"^#{1,6}\s*\S.*$", art, re.M):
+            bad.append("%s: a markdown marker reached the page: %r"
+                       % (rel, mm.group(0)[:60]))
         has_cue = '<p class="turn-cue"' in s
         if orient == "landscape" and not has_cue:
             bad.append("%s: allowance says landscape but the stage carries no turn-the-phone cue" % rel)

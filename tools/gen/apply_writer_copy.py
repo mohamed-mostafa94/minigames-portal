@@ -98,20 +98,35 @@ def parse_html(text):
                     seen_block = True
             kept.append(line)
         body = "\n".join(kept)
-        m = re.search(r"^###\s*FAQ\s*$", body, flags=re.M | re.I)
+        # The marker is written in the block's own language: "### FAQ" in EN, "### أسئلة" in AR.
+        # Matching the English word alone left the Arabic marker in the article as a line the
+        # visitor could read (ar/game/alnaji, 14 December 2026).
+        m = re.search(r"^###\s*(?:FAQ|Questions?|Frequently asked questions|"
+                      r"أسئلة[^\n]*|الأسئلة[^\n]*)\s*$", body, flags=re.M | re.I)
         if not m:
             # the other way the writer marks the same thing: an ordinary h2 called Questions
             m = re.search(r"<h2>\s*(?:Questions|FAQ|Frequently asked questions|Questions fr[^<]*|"
                           r"الأسئلة[^<]*|أسئلة[^<]*)\s*</h2>", body, flags=re.I)
         art, faq = (body[:m.start()], body[m.end():]) if m else (body, "")
+        # The marker is a heading, so it becomes one: "### أسئلة" was reaching the visitor as
+        # text, and dropping it silently would leave the FAQ block with no title at all.
+        faq_head = '<h2 class="sec">%s</h2>' % esc(m.group(0).lstrip("#").strip()) if m else ""
         art = re.sub(r"^\s*-{3,}\s*$", "", art, flags=re.M)
         art = re.sub(r"<h1>(.*?)</h1>", r'<h2 class="sec">\1</h2>', art, flags=re.S)
         art = art.replace("<h2>", '<h2 class="sec">')
         art = re.sub(r"\n{3,}", "\n\n", art).strip()
+        # A heading marker that is not the FAQ marker is still a heading: ### is a subheading,
+        # # and ## are sections. Anything left over loses its marker rather than reaching the
+        # visitor as text.
+        art = re.sub(r"^#{3,6}\s*(.+?)\s*$", r"<h3>\1</h3>", art, flags=re.M)
+        art = re.sub(r"^#{1,2}\s*(.+?)\s*$", r'<h2 class="sec">\1</h2>', art, flags=re.M)
+        art = re.sub(r"^#{1,6}\s*$", "", art, flags=re.M)
         html = [art]
         if faq.strip():
             rows = re.findall(r"<h3>(.*?)</h3>\s*((?:<p>.*?</p>\s*)+)", faq, re.S)
             if rows:
+                if faq_head:
+                    html.append(faq_head)
                 html.append('<div class="faq">')
                 for q, a in rows:
                     html.append("<details><summary>%s</summary>%s</details>" % (q.strip(), a.strip()))
@@ -154,7 +169,7 @@ def parse(text):
                 blocks.append((mode, "\n".join(buf).strip()))
 
         for line in body.splitlines():
-            m = re.match(r"^###\s+(.+?)\s*$", line)
+            m = re.match(r"^#{1,6}\s+(.+?)\s*$", line)
             if m:
                 flush()
                 buf = [m.group(1)]
@@ -181,7 +196,8 @@ def is_faq(head):
 def render(lang, data):
     """The article markup for one language, in the page's own structure."""
     if data.get("html"):
-        return '%s\n<div class="article">\n%s\n</div>\n%s' % (START, data["html"], END)
+        html_body = re.sub(r"^#{1,6}\s*", "", data["html"], flags=re.M)
+        return '%s\n<div class="article">\n%s\n</div>\n%s' % (START, html_body, END)
     html, in_faq, faq_open = [], False, False
     for kind, text in data["blocks"]:
         if kind == "h":
@@ -207,6 +223,7 @@ def render(lang, data):
     if faq_open:
         html.append("</div>")
     body = "\n".join(html)
+    body = re.sub(r"^#{1,6}\s*", "", body, flags=re.M)     # a marker is never page text
     return '%s\n<div class="article">\n%s\n</div>\n%s' % (START, body, END)
 
 
