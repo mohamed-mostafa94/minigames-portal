@@ -14,7 +14,7 @@ import pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SKIP = ("play/", "play-ext/", "arena/", "dist/", "proto/", "tmpcopy/", "test/", "tools/",
         "shared/", "functions/", "assets/", "downloads/")
-LINK = '<link rel="stylesheet" href="/assets/site.css">\n'
+LINK = '<link rel="stylesheet" href="/assets/overrides.css">\n'
 
 
 def main(argv):
@@ -24,7 +24,7 @@ def main(argv):
         if rel.startswith(SKIP):
             continue
         s = p.read_text(encoding="utf-8")
-        if "/assets/site.css" in s or "</head>" not in s:
+        if "/assets/overrides.css" in s or "</head>" not in s:
             continue
         p.write_text(s.replace("</head>", LINK + "</head>", 1), encoding="utf-8")
         n += 1

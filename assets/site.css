@@ -492,16 +492,3 @@ body.rot-gate .turn-cue { display:flex !important; align-items:center; justify-c
   overflow-wrap:normal; word-break:normal; hyphens:none}
 .turn-cue>span, .up-cue>span{flex:0 0 auto; font-size:15px; line-height:1}
 [dir="rtl"] .turn-cue, [dir="rtl"] .up-cue{line-height:1.6; padding-inline:14px; font-size:13.5px}
-
-/* 14 Dec 2026: the category strip fades wider so the last chip is not cut mid-word at 360px.
-   The inline block sets 34px on a narrow screen; this is 56px, one class deeper so it wins
-   without !important. Everything above this line is the file as it was: it is a build input
-   for tools/gen/themeify.py, so it is appended to, not rewritten. */
-.b2-chipwrap .b2-chips[data-more="1"]{
-  mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
-  -webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
-}
-[dir="rtl"] .b2-chipwrap .b2-chips[data-more="1"]{
-  mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
-  -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
-}

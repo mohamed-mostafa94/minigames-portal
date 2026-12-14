@@ -1,0 +1,16 @@
+/* One shared stylesheet for the whole site, linked from every page, so a CSS change is one file
+   instead of 1700. It carries overrides only: each page keeps its own inline <style> untouched,
+   and the link sits first in <head>, so at equal specificity the page's own rules still win.
+
+   14 Dec 2026: the category strip fades wider so the last chip is not cut mid-word at 360px.
+   The inline block sets 34px on a narrow screen; this is 56px. One extra class in the selector
+   gives it the specificity to win, so no !important is needed. */
+
+.b2-chipwrap .b2-chips[data-more="1"]{
+  mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
+  -webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
+}
+[dir="rtl"] .b2-chipwrap .b2-chips[data-more="1"]{
+  mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
+  -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 56px),rgba(0,0,0,0) 100%);
+}
