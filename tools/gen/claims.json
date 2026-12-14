@@ -1,4 +1,120 @@
 {
  "_note": "Who is working on which game right now. A writer, a tester or a publisher adds their id here before starting and removes it when done; a game with a live claim is not started by anyone else. Shape: {slug: {by, role, since}}. Empty means nobody has claimed it.",
- "claims": {}
+ "claims": {
+  "extreme-buggy-rush": {
+   "by": "agent-01M9SDV1EGAASWET4TWCAZRZ93",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "paddel-masterclass": {
+   "by": "agent-01M9SDV1EGAASWET4TWCAZRZ93",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "war-tank-strategy-game": {
+   "by": "agent-01M9SDV1EGAASWET4TWCAZRZ93",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "brainrot-baseball-home-run-flight": {
+   "by": "agent-01M9SDV1EGAASWET4TWCAZRZ93",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "bus-expedition-offroad-simulator": {
+   "by": "agent-01M9SDV1EGAASWET4TWCAZRZ93",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "car-parking-parkverse": {
+   "by": "agent-01M9SDV1EGAASWET4TWCAZRZ93",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "car-ramp-3d": {
+   "by": "agent-01M9SDV1EGAASWET4TWCAZRZ93",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "chick-escape": {
+   "by": "agent-01M9SDV1EGAASWET4TWCAZRZ93",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "color-block-jam-3d": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "gorilla-camp-chaos": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "idle-dig-gold": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "light-heist-laser-lab": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "liquid-sort-loop-puzzle": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "paintball-squad": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "rainbow-mower": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "reef-reveal": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "santa-vs-zomby-2": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "shape-lab-3d": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "speedline-racer": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "traffic-tuners": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "twin-towers-stick-siege": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "viper-olith": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  },
+  "zombie-drop-2": {
+   "by": "agent-01M9SPPF1XCT69EGRCA5JBM01K",
+   "role": "tester",
+   "since": "2026-12-14T14:44:58+02:00"
+  }
+ }
 }
