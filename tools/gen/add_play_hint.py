@@ -18,7 +18,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 HINT = {
     "en": "Press Play again inside the game once it loads",
-    "ar": "دوس Play جوه اللعبة كمان لما تظهر",
+    "ar": "اضغط Play مرة أخرى داخل اللعبة بعد أن تُحمَّل",
     "fr": "Appuyez encore sur Play dans le jeu une fois chargé",
 }
 LANGS = {"en": "game", "ar": "ar/game", "fr": "fr/game"}

@@ -1,21 +1,27 @@
 #!/usr/bin/env python3
-"""The share bar's Arabic labels, in فصحى, on every page that carries them.
+"""The Arabic UI labels that sat in dialect, in فصحى, on every page carrying them.
 
-The labels live in the page markup itself: there is no shared component or
-template in tools/gen that emits them, so this script is the single edit that
-applies them everywhere, and it is idempotent.
+Two kinds, and they behave differently:
 
-    انسخ اللينك -> انسخ الرابط
-    اتنسخ       -> تم النسخ
+  the share bar   انسخ اللينك -> انسخ الرابط, اتنسخ -> تم النسخ
+                  No template in tools/gen emits these words: they are in each
+                  page's markup, so this script is the one edit, and it must be
+                  re-run after any rebuild that regenerates the share bar.
+  the play hint   دوس Play جوه اللعبة كمان لما تظهر ->
+                  اضغط Play مرة أخرى داخل اللعبة بعد أن تُحمَّل
+                  tools/gen/add_play_hint.py emits this one, and its HINT["ar"]
+                  is fixed at the source; this pair only repairs pages written
+                  before that fix, because the script skips a page that already
+                  has its span.
 
-The builder's page template still writes the old words, so a rebuild that
-regenerates the share bar will bring them back: run this after such a rebuild.
+Idempotent: a page already carrying the فصحى words is left alone.
 """
 import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-PAIRS = [('انسخ اللينك', 'انسخ الرابط'), ('اتنسخ', 'تم النسخ')]
+PAIRS = [('انسخ اللينك', 'انسخ الرابط'), ('اتنسخ', 'تم النسخ'),
+         ('دوس Play جوه اللعبة كمان لما تظهر', 'اضغط Play مرة أخرى داخل اللعبة بعد أن تُحمَّل')]
 
 
 def main():
