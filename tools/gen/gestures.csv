@@ -5,3 +5,4 @@ balls-collect-bounce-and-build,gamepix,drag,"plain click does nothing; a short p
 andys-factory,gamepix,click,frame already existed for en/fr; ar page reused the same asset,2026-12-14
 basketball-stars,gamepix,click,"title screen 1 PLAYER then TRAINING; a click on the court does nothing, keyboard only",2026-12-14
 block-breaker,gamepix,click,"poster -> GamePix splash by ref -> play button -> level 1 tile; expand button did nothing, crop the inline stage instead",2026-12-14
+block-puzzle-2026,gamepix,click,"PLAY GAME -> in-game; then tap piece, tap square; hide .bar-btn before shot",2026-12-14
