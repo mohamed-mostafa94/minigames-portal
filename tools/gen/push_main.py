@@ -23,6 +23,8 @@ import json
 import os
 import subprocess
 import sys
+import shutil
+import tempfile
 import urllib.error
 import urllib.request
 
@@ -105,40 +107,29 @@ def main():
         return 0
 
     user, token = creds()
-    auth = base64.b64encode((user + ":" + token).encode()).decode()
 
-    # Desks push all day, so main can move between the read and the patch. force=false refuses
-    # instead of overwriting (that is the point), and the retry rebuilds on the new base.
-    for attempt in range(1, 4):
-        try:
-            return _push_once(args, files, auth, attempt)
-        except SystemExit as exc:
-            if attempt == 3 or "not a fast forward" not in str(exc):
-                raise
-            print("main moved while pushing, rebuilding on the new base (attempt %d)" % (attempt + 1))
-            if subprocess.run(["git", "-C", ROOT, "fetch", "--quiet", "origin", "main"],
-                              capture_output=True, text=True).returncode != 0:
-                sys.exit("STOP: fetch failed on retry")
-    return 1
-
-
-def _push_once(args, files, auth, attempt):
-    # 4. build the tree on the base we just read, never on the local checkout
-    base = api("GET", "/git/ref/heads/main", None, auth)["object"]["sha"]
-    tree_sha = api("GET", "/git/commits/" + base, None, auth)["tree"]["sha"]
-    entries = []
-    for path in files:
-        with open(os.path.join(ROOT, path), "rb") as fh:
-            blob = api("POST", "/git/blobs",
-                       {"content": base64.b64encode(fh.read()).decode(), "encoding": "base64"}, auth)
-        entries.append({"path": path, "mode": "100755" if path.endswith(".sh") else "100644",
-                        "type": "blob", "sha": blob["sha"]})
-    tree = api("POST", "/git/trees", {"base_tree": tree_sha, "tree": entries}, auth)
-    with open(args.message_file, encoding="utf-8") as fh:
-        message = fh.read().strip()
-    commit = api("POST", "/git/commits", {"message": message, "tree": tree["sha"], "parents": [base]}, auth)
-    api("PATCH", "/git/refs/heads/main", {"sha": commit["sha"], "force": False}, auth)
-    print("pushed %s %s" % (commit["sha"][:8], commit["html_url"]))
+    # git push, not the contents API: one operation instead of two API calls per file (50 files
+    # timed out at 118 seconds), and the commit keeps its author and message. The safety checks
+    # above still run first, and a plain push refuses a non-fast-forward rather than overwriting.
+    helper = os.path.join(tempfile.mkdtemp(prefix="kh-push-"), "askpass.sh")
+    with open(helper, "w", encoding="utf-8") as fh:
+        fh.write('#!/bin/sh\ncase "$1" in *[Uu]sername*) printf %s "$KH_GH_USER";; *) printf %s "$KH_GH_TOKEN";; esac\n')
+    os.chmod(helper, 0o700)
+    env = dict(os.environ, GIT_ASKPASS=helper, GIT_TERMINAL_PROMPT="0",
+               KH_GH_USER=user, KH_GH_TOKEN=token)
+    if args.dry_run:
+        print("dry run: nothing pushed")
+        return 0
+    done = subprocess.run(["git", "-C", ROOT, "push", "origin", "HEAD:main"],
+                          capture_output=True, text=True, env=env, timeout=300)
+    shutil.rmtree(os.path.dirname(helper), ignore_errors=True)
+    if done.returncode != 0:
+        err = (done.stderr or done.stdout).strip()
+        if "non-fast-forward" in err or "fetch first" in err or "rejected" in err:
+            sys.exit("STOP: main moved while pushing. Run git pull --rebase and push again.\n" + err[:300])
+        sys.exit("STOP: git push failed: " + err[:400])
+    print((done.stderr or done.stdout).strip())
+    print("pushed HEAD -> main")
     return 0
 
 
