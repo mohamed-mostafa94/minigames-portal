@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 27,
-  "puzzle": 197,
+  "puzzle": 198,
   "shooting": 21,
   "two-player": 12,
   "sports": 26,
   "arcade": 187,
   "racing": 20,
   "strategy": 12,
-  "all": 499
+  "all": 500
  },
  "games": [
   {
@@ -9227,6 +9227,24 @@
     "en": "Spin Rush",
     "ar": "Spin Rush",
     "fr": "Spin Rush"
+   }
+  },
+  {
+   "slug": "hexa-blast-block-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Hexa Blast: Block Puzzle, a hexagon fitting puzzle | Box Games",
+    "ar": "Hexa Blast: Block Puzzle، لعبة تركيب سداسيّات | بوكس جيمز",
+    "fr": "Hexa Blast: Block Puzzle, un puzzle d'hexagones | Box Games"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Hexa Blast: Block Puzzle",
+    "ar": "Hexa Blast: Block Puzzle",
+    "fr": "Hexa Blast: Block Puzzle"
    }
   }
  ]
