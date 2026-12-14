@@ -14,6 +14,12 @@ The cause was in the generator (`apply_list_page_bodies.py`), and it is fixed th
 the belt: it reads the built pages and fails when a list page repeats a paragraph or leaves a
 heading with nothing under it.
 
+The three home pages are in the list and the check reads them, but they carry no
+b2-catprose block at all: their intro is <h1 class="b2-ph1"> and the category chips, so
+the check passes there with nothing to measure. That is recorded, not fixed - a rule
+written for markup a page does not have grows until it breaks something (Main, 14 Dec
+2026 19:40).
+
   check_list_prose.py            exit 1 on a repeated paragraph or an empty heading
   check_list_prose.py --list     print the offending pages and exit 0
 """
