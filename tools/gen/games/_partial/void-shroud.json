@@ -1,0 +1,228 @@
+{
+ "slug": "void-shroud",
+ "name": "Void Shroud",
+ "publisher": "GameMonetize",
+ "category": "Action",
+ "platform": "Phone and computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "embed": "https://html5.gamemonetize.co/h14t9njltta333tuf6o823g3x39wzuzx/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/void-shroud-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/void-shroud-240.webp",
+  "120": "/assets/icons/v2/void-shroud-120.webp"
+ },
+ "lede": {
+  "en": "Void Shroud is a retro sci-fi 2D shooter: fly your ship to four hostile destinations, fight three waves of aliens, beat a boss on each raid, carry the Matter and salvage back to your extraction ship, then spend it in your cabin on upgrades, five weapons and ammunition. Free in the browser at 1280 by 720, with keyboard and mouse or touch controls.",
+  "fr": "Void Shroud est un shooter 2D rétro de science-fiction : menez votre vaisseau vers quatre destinations hostiles, affrontez trois vagues d'extraterrestres, battez un boss à chaque raid, rapportez la Matière et la ferraille jusqu'à votre vaisseau d'extraction, puis dépensez-les dans votre cabine en améliorations, cinq armes et munitions. Gratuit dans le navigateur en 1280 sur 720, au clavier-souris ou au tactile."
+ },
+ "controls": {
+  "en": [
+   "A/D to move, Space to fly, mouse to aim, click to fire",
+   "Keyboard and mouse: A and D or the left and right arrows to move, W, Up or Space for the jetpack, the mouse to aim, left click or J or X to fire, and 1 to 5 to switch weapons. Touchscreen: drag the left side of the screen to move, drag upward to fly, and drag and hold on the right side to aim."
+  ],
+  "fr": [
+   "A/D pour se déplacer, Espace pour voler, souris pour viser, clic pour tirer",
+   "Clavier et souris : A et D ou les flèches gauche et droite pour se déplacer, W, Haut ou Espace pour le jetpack, la souris pour viser, le clic gauche ou J ou X pour tirer, et 1 à 5 pour changer d'arme. Tactile : glisser sur la partie gauche de l'écran pour se déplacer, glisser vers le haut pour voler, et glisser en maintenant sur la partie droite pour viser."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Void Shroud: four raids, three waves, one boss each | Box Games",
+   "description": "A retro sci-fi 2D shooter: four destinations, three waves of aliens and a boss per raid, with Matter and salvage to carry home for upgrades, five weapons and ammunition. 1280 by 720 in the browser."
+  },
+  "fr": {
+   "title": "Void Shroud : quatre raids, trois vagues, un boss à chaque fois | Box Games",
+   "description": "Un shooter 2D rétro de science-fiction : quatre destinations, trois vagues d'extraterrestres et un boss par raid, avec de la Matière et de la ferraille à rapporter pour des améliorations, cinq armes et des munitions. 1280 sur 720 dans le navigateur."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Void Shroud is",
+    "p": [
+     "A retro science-fiction shooter in two dimensions, published by PB Games and listed by GameMonetize with a 1280 by 720 frame. The description sets out the whole loop in a few sentences: pilot your ship to four hostile destinations, fight through three waves of alien enemies, face a unique boss on each raid, collect Matter and salvage, and reach your extraction ship to secure the haul.",
+     "It runs inside the frame on this page with no download and no account, on keyboard and mouse or on a touchscreen. The 1280 by 720 frame is wide and short, which suits a side-scrolling shooter: the height is limited, so the space that matters is horizontal."
+    ]
+   },
+   {
+    "h2": "Four destinations, three waves, one boss each",
+    "p": [
+     "The structure is stated plainly, which is unusual and useful: four destinations, three waves of enemies at each one, and a boss at the end of every raid. The description adds that each destination has distinct enemies and combat layouts, so the four are not reskins of the same fight.",
+     "That gives the game a shape a player can plan around: three fights to survive before the boss, then the boss itself. What the source does not say is how long a raid lasts, whether waves come one after another without a break, or whether you can retreat between them."
+    ]
+   },
+   {
+    "h2": "Matter and salvage, and the extraction ship",
+    "p": [
+     "The description names two kinds of pickings, Matter and salvage, and one condition for keeping them: you have to reach your extraction ship to secure your haul. The word extraction is doing real work there, because it implies the run is not over when the boss falls.",
+     "So the loop has a return leg. Fighting well is only half of it; the loot is secured when you get back, and this page does not invent a penalty for failing to reach the ship because the source does not describe one."
+    ]
+   },
+   {
+    "h2": "The cabin: upgrades, five weapons and ammunition",
+    "p": [
+     "Between raids you return to a cabin, and the description gives it three jobs: install upgrades, unlock and equip five weapons, and buy ammunition before the next deployment. Five weapons is a specific number, and the word equip suggests you carry a selection rather than everything at once.",
+     "Ammunition being a purchase is the part that changes how the game feels: it means shooting has a running cost, and a raid that goes badly can leave you short before the next one. The description does not say what ammunition costs or whether you can run out entirely, so this page does not put numbers on it."
+    ]
+   },
+   {
+    "h2": "Controls on a keyboard",
+    "p": [
+     "The publisher's keyboard layout is complete: A and D or the left and right arrows to move, W, Up or Space for the jetpack, the mouse to aim, left click or J or X to fire, and the number keys 1 to 5 to switch weapons.",
+     "Two things are worth pointing out. Aiming is separate from moving, so the mouse does the aiming while the left hand does the flying, which is the standard shape for a twin-stick style shooter. And the jetpack has three keys bound to it, which suggests the vertical move is used often rather than rarely."
+    ]
+   },
+   {
+    "h2": "Controls on a touchscreen",
+    "p": [
+     "On a phone the layout splits the screen: drag the left side to move, drag upward to fly, and drag and hold on the right side to aim. That is a two-thumb arrangement, with movement and aiming kept apart, mirroring the keyboard and mouse split.",
+     "It also means both thumbs are occupied the whole time, and nothing is left for a menu. Whether that matters in play is not something the source describes, and this page does not guess at it."
+    ]
+   },
+   {
+    "h2": "What the publisher does not say",
+    "p": [
+     "Several practical questions are left open: how long a raid runs, what happens to your Matter and salvage if you fail before the extraction ship, whether the four destinations unlock in order, and whether the upgrades you install can be undone.",
+     "This page leaves them open too. A reader planning a first session should assume they will learn the answers in the game rather than here."
+    ]
+   },
+   {
+    "h2": "What we have not measured",
+    "p": [
+     "We have not measured this game's load time or counted the ads at its entry, so this page states neither. GameMonetize embeds usually open with an ad and a short wait, and a visitor should expect to wait, but we are not putting a number on it that we did not see.",
+     "Nothing on this page should be read as a claim that the game is free of advertising. The only claim made here is that the game itself is free to play in the browser, which is what the publisher offers."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who likes a short, repeatable raid with a clear structure: three waves, a boss, a haul to carry home, then a shop. It also suits a player who likes aiming with a mouse, since the controls are built around that.",
+     "It does not suit someone who wants a long campaign in one sitting, or a player who wants to know the upgrade economy before starting, since the source describes the cabin without pricing anything in it."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Void Shroud",
+    "p": [
+     "Un shooter de science-fiction rétro en deux dimensions, publié par PB Games et listé par GameMonetize avec un cadre de 1280 sur 720. La description expose toute la boucle en quelques phrases : menez votre vaisseau vers quatre destinations hostiles, traversez trois vagues d'ennemis extraterrestres, affrontez un boss unique à chaque raid, récoltez de la Matière et de la ferraille, et rejoignez votre vaisseau d'extraction pour sécuriser le butin.",
+     "Il tourne dans le cadre de cette page sans téléchargement ni compte, au clavier-souris ou au tactile. Le cadre 1280 sur 720 est large et bas, ce qui convient à un shooter à défilement horizontal : la hauteur est limitée, donc l'espace qui compte est horizontal."
+    ]
+   },
+   {
+    "h2": "Quatre destinations, trois vagues, un boss chacune",
+    "p": [
+     "La structure est énoncée clairement, ce qui est rare et utile : quatre destinations, trois vagues d'ennemis à chacune, et un boss à la fin de chaque raid. La description ajoute que chaque destination a ses ennemis et ses dispositions de combat propres : les quatre ne sont donc pas la même bataille repeinte.",
+     "Le jeu prend ainsi une forme que le joueur peut anticiper : trois combats à survivre avant le boss, puis le boss. Ce que la source ne dit pas, c'est combien de temps dure un raid, si les vagues s'enchaînent sans pause, ni si l'on peut reculer entre elles."
+    ]
+   },
+   {
+    "h2": "Matière, ferraille et vaisseau d'extraction",
+    "p": [
+     "La description nomme deux récoltes, la Matière et la ferraille, et une condition pour les garder : il faut rejoindre son vaisseau d'extraction pour sécuriser le butin. Le mot extraction fait ici tout le travail, car il implique que le raid ne se termine pas quand le boss tombe.",
+     "La boucle comporte donc un retour. Bien combattre n'est que la moitié : le butin est sécurisé quand on rentre, et cette page n'invente pas de sanction en cas d'échec du retour, parce que la source n'en décrit aucune."
+    ]
+   },
+   {
+    "h2": "La cabine : améliorations, cinq armes et munitions",
+    "p": [
+     "Entre deux raids, vous revenez dans une cabine, et la description lui donne trois rôles : installer des améliorations, débloquer et équiper cinq armes, et acheter des munitions avant le déploiement suivant. Cinq armes est un chiffre précis, et le mot équiper suggère qu'on en emporte une sélection plutôt que toutes à la fois.",
+     "Le fait que les munitions s'achètent change la sensation du jeu : tirer a un coût courant, et un raid raté peut laisser court avant le suivant. La description ne dit ni combien coûtent les munitions ni si l'on peut tomber totalement à sec : cette page n'avance donc aucun chiffre."
+    ]
+   },
+   {
+    "h2": "Les commandes au clavier",
+    "p": [
+     "La disposition clavier de l'éditeur est complète : A et D ou les flèches gauche et droite pour se déplacer, W, Haut ou Espace pour le jetpack, la souris pour viser, le clic gauche ou J ou X pour tirer, et les touches 1 à 5 pour changer d'arme.",
+     "Deux points méritent d'être relevés. Viser est séparé de se déplacer : la souris vise pendant que la main gauche pilote, ce qui est la forme classique d'un shooter à deux sticks. Et le jetpack a trois touches assignées, ce qui suggère que le déplacement vertical sert souvent et non rarement."
+    ]
+   },
+   {
+    "h2": "Les commandes au tactile",
+    "p": [
+     "Sur téléphone, la disposition coupe l'écran : glisser sur la partie gauche pour se déplacer, glisser vers le haut pour voler, et glisser en maintenant sur la partie droite pour viser. C'est un agencement à deux pouces, qui sépare déplacement et visée, comme le clavier-souris.",
+     "Cela veut aussi dire que les deux pouces sont occupés en permanence et qu'il n'en reste aucun pour un menu. Savoir si cela gêne en jeu n'est pas décrit par la source, et cette page ne le devine pas."
+    ]
+   },
+   {
+    "h2": "Ce que l'éditeur ne dit pas",
+    "p": [
+     "Plusieurs questions pratiques restent ouvertes : combien de temps dure un raid, ce qu'il advient de la Matière et de la ferraille en cas d'échec avant le vaisseau d'extraction, si les quatre destinations se débloquent dans l'ordre, et si les améliorations installées peuvent être annulées.",
+     "Cette page les laisse ouvertes aussi. Un lecteur qui prépare une première séance doit s'attendre à trouver ces réponses dans le jeu plutôt qu'ici."
+    ]
+   },
+   {
+    "h2": "Ce que nous n'avons pas mesuré",
+    "p": [
+     "Nous n'avons pas mesuré le temps de chargement de ce jeu ni compté les publicités à son entrée, donc cette page ne donne ni l'un ni l'autre. Les intégrations GameMonetize s'ouvrent d'habitude sur une publicité et une courte attente, et le visiteur doit s'attendre à attendre, mais nous n'avançons pas un chiffre que nous n'avons pas vu.",
+     "Rien sur cette page ne doit se lire comme l'affirmation que le jeu est sans publicité. La seule affirmation est que le jeu se joue gratuitement dans le navigateur, ce que l'éditeur propose."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime un raid court et répétable à la structure claire : trois vagues, un boss, un butin à ramener, puis une boutique. À qui aime viser à la souris, puisque les commandes sont construites autour de cela.",
+     "Pas à qui cherche une longue campagne d'une seule traite, ni à qui veut connaître l'économie des améliorations avant de commencer, puisque la source décrit la cabine sans rien y chiffrer."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Void Shroud free?",
+    "Yes. It plays in the browser in the frame on this page at 1280 by 720, with no download and no account."
+   ],
+   [
+    "How is it structured?",
+    "The publisher describes four hostile destinations, three waves of alien enemies at each one, and a unique boss at the end of every raid, with distinct enemies and layouts per destination."
+   ],
+   [
+    "What are Matter and salvage for?",
+    "They are the haul you collect on a raid. The description says you have to reach your extraction ship to secure it, and you then spend it in your cabin on upgrades, weapons and ammunition."
+   ],
+   [
+    "What are the controls?",
+    "Keyboard and mouse: A and D or the arrows to move, W, Up or Space for the jetpack, the mouse to aim, left click or J or X to fire, 1 to 5 for weapons. Touchscreen: drag the left side to move, drag up to fly, drag and hold on the right to aim."
+   ],
+   [
+    "How many weapons are there?",
+    "Five, according to the publisher, unlocked and equipped in the cabin between raids."
+   ],
+   [
+    "How long does it take to load, and are there ads?",
+    "We have not measured this game's load time or its ads, so this page gives no number. Expect an entry wait as with GameMonetize games generally, and do not read anything here as a claim that the game has no ads."
+   ]
+  ],
+  "fr": [
+   [
+    "Void Shroud est-il gratuit ?",
+    "Oui. Il se joue dans le navigateur, dans le cadre de cette page, en 1280 sur 720, sans téléchargement ni compte."
+   ],
+   [
+    "Comment le jeu est-il structuré ?",
+    "L'éditeur décrit quatre destinations hostiles, trois vagues d'ennemis extraterrestres à chacune, et un boss unique à la fin de chaque raid, avec des ennemis et des dispositions propres à chaque destination."
+   ],
+   [
+    "À quoi servent la Matière et la ferraille ?",
+    "C'est le butin récolté pendant un raid. La description indique qu'il faut rejoindre son vaisseau d'extraction pour le sécuriser, puis le dépenser dans la cabine en améliorations, armes et munitions."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "Clavier et souris : A et D ou les flèches pour se déplacer, W, Haut ou Espace pour le jetpack, la souris pour viser, le clic gauche ou J ou X pour tirer, 1 à 5 pour les armes. Tactile : glisser à gauche pour se déplacer, vers le haut pour voler, et maintenir à droite pour viser."
+   ],
+   [
+    "Combien y a-t-il d'armes ?",
+    "Cinq selon l'éditeur, débloquées et équipées dans la cabine entre deux raids."
+   ],
+   [
+    "Combien de temps prend le chargement, et y a-t-il des publicités ?",
+    "Nous n'avons pas mesuré le chargement ni les publicités de ce jeu, donc cette page ne donne aucun chiffre. Attendez-vous à une attente à l'entrée comme pour les jeux GameMonetize en général, et ne lisez rien ici comme une absence de publicité."
+   ]
+  ]
+ },
+ "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page (gamemonetize.com/void-shroud-game, by PB Games, 1280x720, published 3 Dec 2026, description naming four destinations, three waves, a boss per raid, Matter and salvage, the extraction ship, the cabin with upgrades, five weapons and ammunition, and instructions listing A/D or arrows, W/Up/Space for the jetpack, mouse aim, left click or J or X to fire, 1-5 weapons, and the touch layout). No load time and no ad count measured; neither page claims the game is ad-free. No frames captured yet: the block needs assets/shots/void-shroud-1-v1.webp, the two icons and the play captures before a page can be built."
+}
