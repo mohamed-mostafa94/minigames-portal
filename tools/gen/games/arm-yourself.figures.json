@@ -1,0 +1,23 @@
+{
+ "en": {
+  "1": {
+   "tag": "arena",
+   "alt": "The opening arena of Arm Yourself: a blue ragdoll fighter and a brown one facing each other, TAP TO PLAY across the floor, Level 1 under a track of round nodes ending in a skull, a weapon slot locked at lv.10 and a hat slot down the left edge, and a gem counter at 0 in the top right",
+   "cap": "The arena on opening: Level 1, a node track ending in a skull, and the weapon slot locked until level 10."
+  }
+ },
+ "ar": {
+  "1": {
+   "tag": "arena",
+   "alt": "حلبة Arm Yourself عند الفتح: مقاتل قماش أزرق وآخر بنّي وجهًا لوجه، وكلمتا TAP TO PLAY على الأرض، وLevel 1 تحت مسار عُقد دائرية تنتهي بجمجمة، وخانة سلاح مقفلة عند lv.10 وخانة قبعة على الحافة اليسرى، وعدّاد جواهر يقرأ 0 في أعلى اليمين",
+   "cap": "الحلبة عند الفتح: المستوى 1، ومسار عُقد ينتهي بجمجمة، وخانة السلاح مقفلة حتى المستوى العاشر."
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "arena",
+   "alt": "L'arène d'ouverture d'Arm Yourself : un combattant ragdoll bleu et un brun face à face, TAP TO PLAY sur le sol, Level 1 sous une piste de pastilles finissant par une tête de mort, une case d'arme verrouillée à lv.10 et une case chapeau sur le bord gauche, et un compteur de gemmes à 0 en haut à droite",
+   "cap": "L'arène à l'ouverture : niveau 1, une piste de pastilles finissant par une tête de mort, et la case d'arme fermée jusqu'au niveau 10."
+  }
+ }
+}
