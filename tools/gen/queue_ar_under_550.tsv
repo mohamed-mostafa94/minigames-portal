@@ -3,7 +3,7 @@
 # hold = do not touch. thin-family-hold: empty-article pages waiting on
 # Mohamed's keep-or-drop decision; expanding those with filler is the failure mode.
 slug	ar_words	en_words	gap	hold
-block-puzzle-2026	113	164	437	
+block-puzzle-2026	113	164	437	thin-family-hold
 sticky-balls-match-3-bubble-shooter	471	688	79	
 bouncing-blob	472	733	78	
 triangle-trip-flappybird	472	700	78	
