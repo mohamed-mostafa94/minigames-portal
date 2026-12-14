@@ -22,5 +22,12 @@
    "alt": "Le même écran titre de Draw The Bridge 2 tel qu'il arrive dans notre cadre, avec un engrenage dans un carré jaune en haut à gauche et une icône violette en haut à droite",
    "cap": "Le même écran dans notre cadre : les réglages derrière l'engrenage en haut à gauche, la langue de l'interface derrière l'icône violette en haut à droite."
   }
+ },
+ "ar": {
+  "1": {
+   "tag": "title",
+   "alt": "شاشة عنوان Draw The Bridge 2: خلفية زرقاء فاتحة، وفي الوسط شعار اللعبة بعربية حمراء على جسر خشبي وقلم رصاص أصفر ولافتتَي سباق، وتحته زر تشغيل أخضر دائري فيه مثلث أبيض، وزر أزرق مكتوب عليه Levels، وترس إعدادات في مربع أصفر أعلى اليسار، وأيقونة عربية بنفسجية أعلى اليمين",
+   "cap": "شاشة العنوان كما وصلنا إليها بعد الإعلان والتحميل: قرارَان فقط، زر تشغيل وزر Levels."
+  }
  }
 }
