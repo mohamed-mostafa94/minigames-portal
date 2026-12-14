@@ -67,8 +67,25 @@ def article_html(secs):
     return '\n'.join(out)
 
 
+def dedupe_faq(pairs):
+    """One question, one answer. A block can carry the same question twice - a base question the
+    template also adds, or two writer passes - and two identical questions under each other read as
+    a mistake to the visitor and as duplicate content to a search engine. Compared on the question,
+    not on the answer: the same question asked twice with different answers is still one question,
+    and the first one wins."""
+    seen, out = set(), []
+    for q, a in pairs:
+        key = ' '.join(plain(q).lower().split()).rstrip('?!. ')
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        out.append((q, a))
+    return out
+
+
 def faq_html(pairs):
-    return '\n'.join('<details><summary>%s</summary><p>%s</p></details>' % (q, a) for q, a in pairs)
+    return '\n'.join('<details><summary>%s</summary><p>%s</p></details>' % (q, a)
+                      for q, a in dedupe_faq(pairs))
 
 
 def plain(s):

@@ -107,6 +107,22 @@ def main():
     user, token = creds()
     auth = base64.b64encode((user + ":" + token).encode()).decode()
 
+    # Desks push all day, so main can move between the read and the patch. force=false refuses
+    # instead of overwriting (that is the point), and the retry rebuilds on the new base.
+    for attempt in range(1, 4):
+        try:
+            return _push_once(args, files, auth, attempt)
+        except SystemExit as exc:
+            if attempt == 3 or "not a fast forward" not in str(exc):
+                raise
+            print("main moved while pushing, rebuilding on the new base (attempt %d)" % (attempt + 1))
+            if subprocess.run(["git", "-C", ROOT, "fetch", "--quiet", "origin", "main"],
+                              capture_output=True, text=True).returncode != 0:
+                sys.exit("STOP: fetch failed on retry")
+    return 1
+
+
+def _push_once(args, files, auth, attempt):
     # 4. build the tree on the base we just read, never on the local checkout
     base = api("GET", "/git/ref/heads/main", None, auth)["object"]["sha"]
     tree_sha = api("GET", "/git/commits/" + base, None, auth)["tree"]["sha"]
