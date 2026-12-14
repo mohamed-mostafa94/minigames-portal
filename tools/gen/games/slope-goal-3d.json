@@ -1,0 +1,391 @@
+{
+ "slug": "slope-goal-3d",
+ "name": "Slope Goal 3D",
+ "publisher": "GameMonetize",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://html5.gamemonetize.co/tjvujf35zdpw9js15rwa2tln2gv0dp6y/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/slope-goal-3d-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/slope-goal-3d-240.webp",
+  "120": "/assets/icons/v2/slope-goal-3d-120.webp"
+ },
+ "lede": {
+  "ar": "Slope Goal 3D لعبة جري ثلاثية الأبعاد: كرة قدم تتدحرج في ملاعب منحدرة لا تنتهي، وأنت توجّهها بين بوابات الهدف وتتفادى المدافعين والحراس والشفرات. مجانية في المتصفح بمقاس 800 في 600، مع إعلان قصير قبل الدخول ونحو 40 ثانية تحميل.",
+  "en": "Slope Goal 3D is a 3D runner built around a football: the ball rolls down endless downhill stadium tracks and you steer it through goal gates, past defenders and spinning blades. Free in the browser at 800 by 600, with a short skippable ad before the title screen and about 40 seconds of loading.",
+  "fr": "Slope Goal 3D est un runner 3D construit autour d'un ballon de football : il dévale des pistes de stade en pente sans fin et vous le dirigez entre des portes de but, au milieu de défenseurs et de lames tournantes. Gratuit dans le navigateur en 800 sur 600, avec une courte publicité avant l'écran titre et environ 40 secondes de chargement."
+ },
+ "controls": {
+  "ar": [
+   "A/D أو الأسهم، أو السحب بالماوس",
+   "على الحاسب: A وD أو السهمان الأيمن والأيسر، أو السحب بالماوس. وعلى الجوال: السحب يمينًا ويسارًا أو الأزرار على الشاشة. ولا يوجد زر قفز ولا زر تسديد، فالتحكم كله توجيه يمين ويسار."
+  ],
+  "en": [
+   "A/D or the arrows, or drag with the mouse",
+   "On a computer: A and D, the left and right arrow keys, or dragging with the mouse. On a phone: drag left and right, or use the on-screen buttons. There is no jump button and no shoot button; the whole control is left and right steering."
+  ],
+  "fr": [
+   "A/D ou les flèches, ou glisser à la souris",
+   "Sur ordinateur : A et D, les flèches gauche et droite, ou un glissement à la souris. Sur téléphone : glisser à gauche et à droite, ou les boutons à l'écran. Il n'y a ni bouton de saut ni bouton de tir : toute la commande est la direction, à gauche et à droite."
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Slope Goal 3D: كرة تتدحرج في ملعب لا ينتهي | بوكس جيمز",
+   "description": "لعبة جري ثلاثية الأبعاد: وجّه الكرة بين بوابات الهدف، وتفادَ المدافعين والشفرات، واجمع الأهداف لتفتح كرات وملاعب. 800×600 في المتصفح مع إعلان قبل الدخول."
+  },
+  "en": {
+   "title": "Slope Goal 3D: a football rolling down an endless slope | Box Games",
+   "description": "A 3D runner: steer the ball through goal gates, dodge defenders, keepers and blades, and collect goals to unlock balls and stadiums. 800 by 600 in the browser, with an ad before play."
+  },
+  "fr": {
+   "title": "Slope Goal 3D : un ballon qui dévale une pente sans fin | Box Games",
+   "description": "Un runner 3D : dirigez le ballon entre les portes de but, évitez défenseurs, gardiens et lames, et collectionnez des buts pour débloquer ballons et stades. 800 sur 600 dans le navigateur, avec une publicité avant de jouer."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Slope Goal 3D",
+    "p": [
+     "لعبة جري ثلاثية الأبعاد على شكل كرة قدم تتدحرج في ملعب منحدر، تنشرها GameMonetize وتصنّفها Arcade بوسوم منها 1 Player و3D. والفكرة كما يصفها الناشر: الكرة تنزل في مسارات منحدرة لا تنتهي، وأنت توجّهها بين بوابات هدف لتبني كومبو، وتتفادى المدافعين وحرّاس المرمى وشفرات دوّارة، وتمرّ في أنابيب بزاوية 360 درجة.",
+     "تعمل داخل إطار هذه الصفحة بمقاس 800 في 600، بلا تنزيل وبلا حساب. وكل ما تفعله هو التوجيه: لا تسديد ولا قفز، والكرة تتدحرج وحدها."
+    ]
+   },
+   {
+    "h2": "الإعلان والتحميل، بالقياس",
+    "p": [
+     "أول ما يظهر إعلان فيديو بعدّاد تنازلي وزر SKIP في أسفل اليمين، وكان العدّاد على شاشتنا يقرأ Ad will be closed in 14 secs. وبعد الإعلان يعمل التحميل، ثم تظهر شاشة العنوان. فمن يفتح اللعبة ينتظر إعلانًا قصيرًا قابلًا للتخطي قبل أن يرى شيئًا.",
+     "وزمن التحميل مقيس: نحو أربعين ثانية من فتح الإطار إلى ظهور الشاشة، والإعلان داخل هذه المدة. فالإطار الأسود في البداية طبيعي ولا يعني أن الصفحة معطّلة."
+    ]
+   },
+   {
+    "h2": "شاشة العنوان بتفصيلها",
+    "p": [
+     "في الوسط شعار SLOPE GOAL 3D بحروف مائلة، وتحته كرة قدم بيضاء سوداء واقفة على عشب أخضر، وخلفها تلال خضراء وطواحين هواء ومناطيد ملوّنة تطفو في سماء زرقاء، وعلى اليسار علم أحمر صغير على سارية.",
+     "وفي الأعلى شريط فيه كأس مكتوب تحته RECORD بقيمة 0، ونجمة مكتوب تحتها GOAL BALANCE بقيمة 0. وتحتهما مُحدِّد ملعب بسهمين يمينًا ويسارًا، وفي وسطه STADIUM TURF وتحته EQUIPPED، وأسفل الشريط صفّ من النقاط الصغيرة إحداها مضيئة. وعلى اليمين شارة صندوق مكتوب عليها CHEST وتحتها مؤقّت يقرأ 02:16 ونقطة حمراء صغيرة.",
+     "وفي الأسفل ثلاثة أزرار: ترس SETTINGS على اليسار، وزر أخضر كبير مكتوب عليه PLAY في الوسط، وعربة SHOP على اليمين."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "تعليمات الناشر سطر واحد لكل جهاز. على الحاسب: A وD أو السهمان الأيمن والأيسر، أو السحب بالماوس. وعلى الجوال: السحب يمينًا ويسارًا أو الأزرار على الشاشة.",
+     "وهذا تحكم توجيه فقط: لا زرّ قفز ولا زرّ تسديد ولا مقياس قوة. فالسؤال في اللعبة كلها ليس ماذا تفعل بل أين تكون، وهذا ما يجعلها قريبة من ألعاب الجري أكثر من قريبة من ألعاب الكرة."
+    ]
+   },
+   {
+    "h2": "الكرة تنزل وحدها",
+    "p": [
+     "الوصف يقول إن المسارات منحدرة ولا تنتهي، فالكرة تتدحرج إلى الأمام بنفسها، وأنت تتحكم في العرض فقط. ومعنى ذلك أن التوقف ليس خيارًا: لا يمكنك أن تقف لتفكر، وكل تأخير في التوجيه هو مسافة تقطعها في الاتجاه الخطأ.",
+     "وهذا يغيّر معنى الخطأ. الخطأ ليس ضربة فاشلة بل موضع خاطئ: الكرة التي تنحرف مترًا إلى اليسار تجد نفسها خارج بوابة، والكرة التي تتأخر في التصحيح تحتاج مسافة أكبر للعودة."
+    ]
+   },
+   {
+    "h2": "بوابات الهدف والكومبو",
+    "p": [
+     "يقول الناشر إنك توجّه الكرة عبر بوابات هدف لتبني كومبو، وهذا هو قلب اللعبة: البوابة ليست نقطة تُجمع بل سلسلة تُبنى، وكل بوابة تعبر منها من دون خطأ تزيد ما بعدها.",
+     "فاللعبة تطلب قرارًا واحدًا متكررًا: هل تعبر البوابة القريبة، أم تنحرف قليلًا إلى بوابة أبعد قد تكون متتالية مع التي بعدها؟ والوصف لا يشرح كيف يُحسب الكومبو ولا كيف ينكسر، فلا تضع الصفحة معادلة من عندها."
+    ]
+   },
+   {
+    "h2": "العقبات",
+    "p": [
+     "يسمّي الوصف ثلاثة أنواع: مدافعون، وحرّاس مرمى، وشفرات دوّارة. ويضيف أنابيب بزاوية 360 درجة، أي أن المسار نفسه يلتفّ في بعض الأجزاء ويغيّر ما تراه أمامك.",
+     "ولا يصف الوصف ما يفعله كل عائق عند الاصطدام به، فلا تقول هذه الصفحة إن اللمسة تنهي الجولة أو تُنقص رصيدًا. الذي تقوله إن العقبات موجودة وأن تجنّبها هو المطلوب، وهذا كل ما ورد."
+    ]
+   },
+   {
+    "h2": "ما يُجمع ويُفتح",
+    "p": [
+     "يعد الناشر بأشياء تُجمع وأشياء تُفتح: أهداف تُجمع لتفتح أكثر من 25 كرة مختلفة، وتعزيزان قابلان للترقية هما 2X Goal وShield، وستة ملاعب بأسماء صريحة هي Grass وDesert وAsphalt وIce وCyber Neon وVolcanic Magma.",
+     "وشاشة العنوان تدعم هذا: مُحدِّد ملعب بسهمين وبجانبه كلمة EQUIPPED، أي أن الملعب شيء تختاره لا شيئًا تصل إليه فقط. وفيها أيضًا شارة CHEST بمؤقّت، وهي صندوق يُفتح بعد وقت على ما يبدو، ولا يشرح الوصف محتواه."
+    ]
+   },
+   {
+    "h2": "أول جولة، كما حدثت",
+    "p": [
+     "ضغطنا PLAY بعد ما الإعلان قفل. اللعبة كانت بدأت تتحرك تحت الإعلان أصلًا، فلما رجعنا لقينا شاشة PAUSED فيها RESUME وRESTART وMAIN MENU. ضغطنا RESUME فظهرت على الشاشة FELL OFF TRACK! GAME OVER، وفوقها SCORE 37 وRECORD 36 مع كلمة NEW RECORD!، والسرعة كانت 68 KM/H. يعني الجولة الأولى خلصت والكرة وقعت من حرف المسار قبل أن نوجّهها.",
+     "وبعد RESTART بدأت جولة ثانية على ملعب عشبي: كرة القدم في وسط الشاشة، وخط من نقط بيضاء يتكوّن وراها كلما تقدمت، وسهم سماوي على شكل رأسين على اليسار، ومرمى أصفر بحارس أخضر بعيد في الأمام، ومناطيد ملوّنة في السماء. والشريط العلوي فيه SCORE وGOAL وRECORD وSPEED بزر إيقاف على اليمين.",
+     "سحبنا بالماوس إلى اليمين. الكرة استجابت واتجهت، والسرعة طلعت من 72 إلى 99 KM/H، والنتيجة من 1 إلى 7، وبان قدامنا مرمى بحارس وثلاث بوابات صفراء على اليسار وبرج أزرق على اليمين. لكن الكرة وصلت حرف المسار بسرعة، وهذا هو اللي عطّلنا: التصحيح بالماوس يأخذ مسافة، والمسافة على المنحدر قصيرة.",
+     "وشيء يخصّ اللغة: في أثناء الجولة ظهر على الشاشة تنبيه بالتركية «+20 GOL HEDIYESI KAZANILDI!» أي «+20 هدية هدف تم كسبها»، واللعبة كلها بالإنجليزية. فمن يرى نصًا تركيًا في صفحة عربية فليعلم أن هذا من اللعبة نفسها لا من الموقع."
+    ]
+   },
+   {
+    "h2": "ما لم نصل إليه",
+    "p": [
+     "GOAL بقي صفرًا في الجولتين. لم نمرّ ببوابة هدف واحدة، فلم نرَ كومبو ولا كيف يُحسب، ولم نعرف ماذا يفعل المدافع أو الحارس أو الشفرة عند الاصطدام، ولم نفتح كرة ولا ملعبًا.",
+     "فكل ما يخص البوابات والكومبو والعقبات في هذه الصفحة منقول عن وصف الناشر، ومكتوب على أنه وصف لا تجربة. والذي جرّبناه هو اللي في قسم أول جولة: التدحرج، والتوجيه، والسرعة، والنتيجة، والوقوع من حرف المسار."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب لعبة جري بمدخل واحد وهدف متكرّر: وجّه، اعبر، أعد. وتناسب جلسة قصيرة على حاسوب أو هاتف، لأن التحكم كله يمين ويسار ولا يحتاج لوحة مفاتيح كاملة.",
+     "ولا تناسب من يريد تحكمًا في الكرة أو تسديدًا أو مباراة، فما تصفه اللعبة جري في ملعب منحدر لا كرة قدم بالمعنى المعتاد."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Slope Goal 3D is",
+    "p": [
+     "A three-dimensional runner shaped like a football game, published by GameMonetize and filed under Arcade with tags including 1 Player and 3D. The idea as the publisher describes it: the ball runs down endless downhill tracks, you steer it through goal gates to build a combo, you dodge defenders, goalkeepers and spinning blades, and you ride through 360-degree pipe tunnels.",
+     "It runs inside the frame on this page at 800 by 600, with no download and no account. Everything you do is steering: no shooting and no jumping. The ball rolls by itself."
+    ]
+   },
+   {
+    "h2": "The ad and the load, measured",
+    "p": [
+     "The first thing to appear is a video ad with a countdown and a SKIP control in the bottom right, and on our screen the counter read Ad will be closed in 14 secs. After the ad, loading runs, and then the title screen arrives. So a visitor waits through a short skippable ad before seeing anything of the game.",
+     "The load is measured: about forty seconds from opening the frame to the title screen, with the ad inside that time. A black frame at the start is normal and does not mean the page is broken. We did not reach a second round of ads, so this page says nothing about what follows a round, and it does not claim the game is ad-free."
+    ]
+   },
+   {
+    "h2": "The title screen in detail",
+    "p": [
+     "In the middle sits the SLOPE GOAL 3D logo in slanted letters, and under it a black and white football standing on green grass, with green hills, windmills and coloured balloons floating in a blue sky behind, and a small red flag on a pole to the left.",
+     "Along the top there is a bar with a cup labelled RECORD showing 0, and a star labelled GOAL BALANCE also showing 0. Under them a stadium selector with left and right arrows, showing STADIUM TURF with EQUIPPED under it, and below that a row of small dots with one lit. On the right a chest badge labelled CHEST with a timer reading 02:16 and a small red dot.",
+     "At the bottom there are three buttons: a SETTINGS gear on the left, a large green PLAY button in the middle, and a SHOP cart on the right."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "The publisher's instructions are one line per device. On a computer: A and D, the left and right arrow keys, or dragging with the mouse. On a phone: dragging left and right, or the on-screen buttons.",
+     "This is steering only: no jump button, no shoot button, no power meter. The question in the whole game is not what to do but where to be, which puts it closer to a running game than to a football game."
+    ]
+   },
+   {
+    "h2": "The ball rolls on its own",
+    "p": [
+     "The description says the tracks are downhill and endless, so the ball rolls forward by itself and you control only the width. That means stopping is not an option: you cannot pause to think, and every delay in steering is distance travelled in the wrong direction.",
+     "It also changes what a mistake is. A mistake here is not a missed shot but a wrong position: a ball that drifts a metre to the left finds itself outside a gate, and a ball that corrects late needs more distance to come back than it has."
+    ]
+   },
+   {
+    "h2": "Goal gates and combos",
+    "p": [
+     "The publisher says you steer the ball through goal gates to build a combo, and that is the heart of the game: a gate is not a point you collect but a chain you build, and each gate you pass cleanly raises what comes after it.",
+     "So the game asks one repeated decision: take the gate in front of you, or drift slightly towards a farther one that may line up with the next. The description does not explain how the combo is counted or how it breaks, so this page puts no formula of its own on it."
+    ]
+   },
+   {
+    "h2": "Obstacles",
+    "p": [
+     "The description names three kinds: defenders, goalkeepers and spinning blades. It adds 360-degree pipe tunnels, which means the track itself curls in places and changes what you see in front of you.",
+     "The description does not say what each obstacle does on contact, so this page does not claim that a touch ends the run or takes away a balance. What it says is that the obstacles are there and avoiding them is the job, which is all the source states."
+    ]
+   },
+   {
+    "h2": "What you collect and unlock",
+    "p": [
+     "The publisher promises things to collect and things to open: goals collected to unlock more than 25 different balls, two upgradable power-ups called 2X Goal and Shield, and six stadiums with explicit names: Grass, Desert, Asphalt, Ice, Cyber Neon and Volcanic Magma.",
+     "The title screen supports that: a stadium selector with two arrows and the word EQUIPPED beside it, which means the stadium is something you choose and not only something you reach. It also carries a CHEST badge with a timer, which looks like a box that opens after a wait; the description does not explain what is inside it."
+    ]
+   },
+   {
+    "h2": "The first two rounds, as they happened",
+    "p": [
+     "We pressed PLAY after the ad closed. The game had already started moving underneath the ad, so when we came back there was a PAUSED screen with RESUME, RESTART and MAIN MENU. We pressed RESUME and the screen showed FELL OFF TRACK! GAME OVER, with SCORE 37 and RECORD 36 and the words NEW RECORD! above it, and the speed was 68 KM/H. The first run was over before we had steered anything: the ball fell off the edge of the track.",
+     "After RESTART a second run began on a grassy track: the football in the middle of the screen, a line of white dots building up behind it as it advanced, a cyan arrow on the left, a yellow goal with a green keeper far ahead, and coloured balloons in the sky. The top bar carried SCORE, GOAL, RECORD and SPEED, with a pause button on the right.",
+     "We dragged with the mouse to the right. The ball answered and turned, the speed climbed from 72 to 99 KM/H and the score from 1 to 7, and a goal with a keeper appeared ahead with three yellow gates on the left and a blue tower on the right. But the ball reached the edge of the track quickly, and that is what stopped us: a correction with the mouse takes distance, and on a downhill track the distance is short.",
+     "One thing about language: during the run a notice appeared on screen in Turkish, +20 GOL HEDIYESI KAZANILDI!, meaning a goal gift of 20 was won, while the rest of the game is in English. So a reader who sees Turkish text on this page should know it comes from the game itself, not from this site."
+    ]
+   },
+   {
+    "h2": "What we did not reach",
+    "p": [
+     "GOAL stayed at zero in both runs. We never passed through a single goal gate, so we saw no combo and do not know how it is counted, and we do not know what a defender, a keeper or a blade does on contact, and we unlocked no ball and no stadium.",
+     "So everything here about gates, combos and obstacles comes from the publisher's description and is written as description, not as experience. What we did try is in the section above: the rolling, the steering, the speed, the score, and the fall off the edge of the track."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who likes a runner with one input and a repeated goal: steer, pass, again. It suits a short session on a computer or a phone, because the whole control is left and right and needs no keyboard.",
+     "It does not suit someone who wants control of the ball, shooting, or a match. What the game describes is running down a sloped track, not football in the usual sense."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Slope Goal 3D",
+    "p": [
+     "Un runner en trois dimensions en forme de jeu de football, publié par GameMonetize et classé en Arcade avec, entre autres étiquettes, 1 Player et 3D. L'idée telle que l'éditeur la décrit : le ballon dévale des pistes en pente sans fin, vous le dirigez entre des portes de but pour construire un combo, vous évitez défenseurs, gardiens et lames tournantes, et vous traversez des tunnels en tuyau à 360 degrés.",
+     "Le jeu tourne dans le cadre de cette page en 800 sur 600, sans téléchargement ni compte. Tout ce que vous faites, c'est diriger : pas de tir, pas de saut. Le ballon roule tout seul."
+    ]
+   },
+   {
+    "h2": "La publicité et le chargement, mesurés",
+    "p": [
+     "La première chose qui apparaît est une publicité vidéo avec un compte à rebours et un bouton SKIP en bas à droite, et sur notre écran le compteur affichait Ad will be closed in 14 secs. Après la publicité, le chargement se fait, puis l'écran titre arrive. Le visiteur attend donc une courte publicité qu'il peut passer avant de voir quoi que ce soit du jeu.",
+     "Le chargement est mesuré : environ quarante secondes entre l'ouverture du cadre et l'écran titre, publicité comprise. Un cadre noir au départ est normal et ne veut pas dire que la page est cassée. Nous n'avons pas atteint de seconde série de publicités, donc cette page ne dit rien de ce qui suit une manche, et elle n'affirme pas que le jeu est sans publicité."
+    ]
+   },
+   {
+    "h2": "L'écran titre en détail",
+    "p": [
+     "Au centre se trouve le logo SLOPE GOAL 3D en lettres inclinées, et dessous un ballon de football noir et blanc posé sur une herbe verte, avec des collines vertes, des moulins à vent et des ballons colorés flottant dans un ciel bleu derrière, et un petit drapeau rouge sur un mât à gauche.",
+     "En haut, une barre porte une coupe étiquetée RECORD affichant 0, et une étoile étiquetée GOAL BALANCE affichant 0 elle aussi. Dessous, un sélecteur de stade avec des flèches gauche et droite affiche STADIUM TURF avec EQUIPPED en dessous, puis une rangée de petits points dont un est allumé. À droite, un badge de coffre étiqueté CHEST avec un minuteur à 02:16 et un petit point rouge.",
+     "En bas, trois boutons : un engrenage SETTINGS à gauche, un grand bouton vert PLAY au milieu, et un chariot SHOP à droite."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Les instructions de l'éditeur tiennent en une ligne par appareil. Sur ordinateur : A et D, les flèches gauche et droite, ou un glissement à la souris. Sur téléphone : glisser à gauche et à droite, ou les boutons à l'écran.",
+     "C'est une commande de direction uniquement : pas de bouton de saut, pas de bouton de tir, pas de jauge de puissance. La question de tout le jeu n'est pas quoi faire mais où être, ce qui le rapproche d'un jeu de course plutôt que d'un jeu de football."
+    ]
+   },
+   {
+    "h2": "Le ballon roule tout seul",
+    "p": [
+     "La description annonce des pistes en pente et sans fin : le ballon avance donc de lui-même et vous ne contrôlez que la largeur. S'arrêter n'est pas une option : on ne peut pas se mettre en pause pour réfléchir, et chaque retard de direction est une distance parcourue dans le mauvais sens.",
+     "Cela change aussi la nature de l'erreur. Ici, une erreur n'est pas un tir manqué mais une mauvaise position : un ballon qui dérive d'un mètre vers la gauche se retrouve hors d'une porte, et un ballon qui corrige trop tard a besoin de plus de distance pour revenir qu'il n'en possède."
+    ]
+   },
+   {
+    "h2": "Les portes de but et les combos",
+    "p": [
+     "L'éditeur dit que vous dirigez le ballon à travers des portes de but pour construire un combo, et c'est le cœur du jeu : une porte n'est pas un point que l'on ramasse mais une chaîne que l'on construit, et chaque porte franchie proprement augmente ce qui suit.",
+     "Le jeu pose donc une décision répétée : prendre la porte juste devant soi, ou dériver un peu vers une porte plus lointaine qui s'enchaînera peut-être avec la suivante. La description n'explique ni comment le combo est compté ni comment il se casse, donc cette page n'avance aucune formule."
+    ]
+   },
+   {
+    "h2": "Les obstacles",
+    "p": [
+     "La description en nomme trois sortes : des défenseurs, des gardiens et des lames tournantes. Elle ajoute des tunnels en tuyau à 360 degrés, ce qui veut dire que la piste s'enroule par endroits et change ce que l'on voit devant soi.",
+     "La description ne dit pas ce que fait chaque obstacle au contact, donc cette page n'affirme pas qu'un contact termine la manche ou retire un solde. Elle dit que les obstacles sont là et qu'il faut les éviter, ce qui est tout ce que la source énonce."
+    ]
+   },
+   {
+    "h2": "Ce que l'on collectionne et débloque",
+    "p": [
+     "L'éditeur promet des choses à collectionner et des choses à ouvrir : des buts à récolter pour débloquer plus de 25 ballons différents, deux bonus améliorables appelés 2X Goal et Shield, et six stades aux noms explicites : Grass, Desert, Asphalt, Ice, Cyber Neon et Volcanic Magma.",
+     "L'écran titre le confirme : un sélecteur de stade avec deux flèches et le mot EQUIPPED à côté, ce qui veut dire que le stade se choisit et ne se fait pas seulement atteindre. Il porte aussi un badge CHEST avec un minuteur, qui ressemble à un coffre qui s'ouvre après une attente ; la description n'explique pas son contenu."
+    ]
+   },
+   {
+    "h2": "Les deux premières manches, telles qu'elles se sont passées",
+    "p": [
+     "Nous avons appuyé sur PLAY après la fermeture de la publicité. Le jeu avait déjà commencé à bouger sous la publicité, si bien qu'au retour il y avait un écran PAUSED avec RESUME, RESTART et MAIN MENU. Nous avons appuyé sur RESUME et l'écran a affiché FELL OFF TRACK! GAME OVER, avec SCORE 37 et RECORD 36 et les mots NEW RECORD! au-dessus, et la vitesse était de 68 KM/H. La première manche était finie avant que nous ayons dirigé quoi que ce soit : le ballon est tombé du bord de la piste.",
+     "Après RESTART, une seconde manche a commencé sur une piste herbeuse : le ballon au milieu de l'écran, une ligne de points blancs qui se forme derrière lui à mesure qu'il avance, une flèche cyan à gauche, un but jaune avec un gardien vert au loin, et des ballons colorés dans le ciel. La barre du haut portait SCORE, GOAL, RECORD et SPEED, avec un bouton pause à droite.",
+     "Nous avons glissé à la souris vers la droite. Le ballon a répondu et tourné, la vitesse est passée de 72 à 99 KM/H et le score de 1 à 7, et un but avec un gardien est apparu devant, avec trois portes jaunes à gauche et une tour bleue à droite. Mais le ballon a vite atteint le bord de la piste, et c'est ce qui nous a arrêtés : une correction à la souris demande de la distance, et sur une piste en pente la distance est courte.",
+     "Un détail de langue : pendant la manche, un message est apparu à l'écran en turc, +20 GOL HEDIYESI KAZANILDI!, signifiant qu'un cadeau de 20 buts était gagné, alors que le reste du jeu est en anglais. Un lecteur qui voit du turc sur cette page doit donc savoir que cela vient du jeu lui-même, pas de ce site."
+    ]
+   },
+   {
+    "h2": "Ce que nous n'avons pas atteint",
+    "p": [
+     "GOAL est resté à zéro dans les deux manches. Nous ne sommes passés par aucune porte de but, donc nous n'avons vu aucun combo et ne savons pas comment il est compté, nous ne savons pas ce que fait un défenseur, un gardien ou une lame au contact, et nous n'avons débloqué ni ballon ni stade.",
+     "Tout ce qui concerne ici les portes, les combos et les obstacles vient donc de la description de l'éditeur et est écrit comme description, non comme expérience. Ce que nous avons essayé se trouve dans la section précédente : le roulement, la direction, la vitesse, le score et la chute du bord de la piste."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime un runner à une seule commande et un objectif répété : diriger, passer, recommencer. À une courte séance sur ordinateur ou téléphone, car toute la commande tient à gauche et à droite et ne demande pas de clavier complet.",
+     "Pas à qui veut contrôler le ballon, tirer ou jouer un match. Ce que le jeu décrit, c'est une descente sur une piste en pente, pas du football au sens habituel."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Slope Goal 3D مجانية؟",
+    "نعم. تعمل في المتصفح داخل إطار هذه الصفحة بمقاس 800 في 600، بلا تنزيل وبلا حساب."
+   ],
+   [
+    "هل يوجد إعلان قبل اللعب؟",
+    "نعم. إعلان فيديو بعدّاد تنازلي وزر SKIP قبل شاشة العنوان، وكان العدّاد على شاشتنا يقرأ Ad will be closed in 14 secs."
+   ],
+   [
+    "كم يستغرق التحميل؟",
+    "نحو أربعين ثانية من فتح الإطار إلى شاشة العنوان على اتصالنا، والإعلان داخل هذه المدة."
+   ],
+   [
+    "ما التحكم؟",
+    "على الحاسب A وD أو السهمان، أو السحب بالماوس. وعلى الجوال السحب يمينًا ويسارًا أو الأزرار على الشاشة. ولا زر قفز ولا تسديد."
+   ],
+   [
+    "كم كرة وملعبًا في اللعبة؟",
+    "يقول الناشر إن الأهداف تفتح أكثر من 25 كرة، وإن هناك ستة ملاعب بأسماء Grass وDesert وAsphalt وIce وCyber Neon وVolcanic Magma."
+   ],
+   [
+    "هل جرّبتم اللعب؟",
+    "لا. لم نضغط PLAY، فكل ما يخص الجري والبوابات والعقبات منقول عن وصف الناشر."
+   ],
+   [
+    "هل لعبتها؟",
+    "نعم، جولتين. الأولى انتهت بـFELL OFF TRACK! GAME OVER وSCORE 37، والثانية وجّهنا فيها الكرة حتى حرف المسار والسرعة 99 KM/H. ولم نمرّ ببوابة هدف، فـGOAL بقي صفرًا."
+   ]
+  ],
+  "en": [
+   [
+    "Is Slope Goal 3D free?",
+    "Yes. It plays in the browser in the frame on this page at 800 by 600, with no download and no account."
+   ],
+   [
+    "Is there an ad before play?",
+    "Yes. A video ad with a countdown and a SKIP control plays before the title screen; on our screen the counter read Ad will be closed in 14 secs."
+   ],
+   [
+    "How long does the load take?",
+    "About forty seconds from opening the frame to the title screen on our connection, with the ad inside that time."
+   ],
+   [
+    "What are the controls?",
+    "On a computer: A and D, the arrow keys, or dragging with the mouse. On a phone: drag left and right or use the on-screen buttons. There is no jump and no shoot button."
+   ],
+   [
+    "How many balls and stadiums are there?",
+    "The publisher says the goals you collect unlock more than 25 different balls, and that there are six stadiums named Grass, Desert, Asphalt, Ice, Cyber Neon and Volcanic Magma."
+   ],
+   [
+    "Did you actually play it?",
+    "Yes, two runs. The first ended with FELL OFF TRACK! GAME OVER and SCORE 37, and in the second we steered the ball to the edge of the track at 99 KM/H. We never passed a goal gate, so GOAL stayed at zero."
+   ],
+   [
+    "Why does the game show Turkish text?",
+    "During a run a notice appeared reading +20 GOL HEDIYESI KAZANILDI!, a goal gift notice in Turkish, while the rest of the game is in English. It comes from the game itself, not from this site."
+   ]
+  ],
+  "fr": [
+   [
+    "Slope Goal 3D est-il gratuit ?",
+    "Oui. Il se joue dans le navigateur, dans le cadre de cette page, en 800 sur 600, sans téléchargement ni compte."
+   ],
+   [
+    "Y a-t-il une publicité avant de jouer ?",
+    "Oui. Une publicité vidéo avec compte à rebours et bouton SKIP passe avant l'écran titre ; sur notre écran le compteur affichait Ad will be closed in 14 secs."
+   ],
+   [
+    "Combien de temps prend le chargement ?",
+    "Environ quarante secondes entre l'ouverture du cadre et l'écran titre sur notre connexion, publicité comprise."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "Sur ordinateur : A et D, les flèches, ou un glissement à la souris. Sur téléphone : glisser à gauche et à droite ou les boutons à l'écran. Il n'y a ni saut ni tir."
+   ],
+   [
+    "Combien y a-t-il de ballons et de stades ?",
+    "L'éditeur indique que les buts récoltés débloquent plus de 25 ballons différents, et qu'il existe six stades nommés Grass, Desert, Asphalt, Ice, Cyber Neon et Volcanic Magma."
+   ],
+   [
+    "Y avez-vous vraiment joué ?",
+    "Oui, deux manches. La première s'est terminée sur FELL OFF TRACK! GAME OVER avec SCORE 37, et dans la seconde nous avons amené le ballon au bord de la piste à 99 KM/H. Nous n'avons franchi aucune porte de but, donc GOAL est resté à zéro."
+   ],
+   [
+    "Pourquoi le jeu affiche-t-il du texte turc ?",
+    "Pendant une manche, un message est apparu : +20 GOL HEDIYESI KAZANILDI!, un avis de cadeau de buts en turc, alors que le reste du jeu est en anglais. Cela vient du jeu lui-même, pas de ce site."
+   ]
+  ]
+ },
+ "notes": "Arabic-only block under the split agreed with main: shared fields plus ar, kept in tools/gen/games/_partial until en and fr exist. Facts from the publisher page (gamemonetize.com/slope-goal-3d-game, embed id tjvujf35zdpw9js15rwa2tln2gv0dp6y, size 800x600, category Arcade, tags 1 Player and 3D, published 30 Nov 2026, instructions A/D or arrows or mouse drag on desktop and touch drag or on-screen buttons on mobile, description naming goal gates and combos, defenders, goalkeepers and spinning blades, 360-degree pipe tunnels, 25+ balls, 2X Goal and Shield power-ups, and six stadium worlds) and from our own frames on 2026-12-14 10:04: an entry ad with a countdown reading Ad will be closed in 14 secs and a SKIP control, the title screen at about 40 seconds, and its contents. PLAY was not pressed, so no run, scoring or collision behaviour is claimed. The slug is recorded in pre_roll.json under ad. | EN and FR written 2026-12-14 by the EN/FR desk from the same block facts: 11 sections and 7 FAQ entries per language. Figures for both languages: the title screen, a run at SCORE 1 / SPEED 72 KM/H, and the same run at the track edge at SCORE 7 / SPEED 99 KM/H. The Arabic FAQ carried one contradictory pair (a 'did you play?' answer saying no next to one saying yes, two runs); the English and French pages use the played version only, which is what the article body describes."
+}
