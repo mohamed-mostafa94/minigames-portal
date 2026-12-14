@@ -1,0 +1,214 @@
+{
+ "slug": "color-block-jam-3d",
+ "name": "ColorBlockJam",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://html5.gamemonetize.co/v2e8sff6u1n25egw59s8b2a1ziexd4f4/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/color-block-jam-3d-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/color-block-jam-3d-240.webp",
+  "120": "/assets/icons/v2/color-block-jam-3d-120.webp"
+ },
+ "lede": {
+  "en": "ColorBlockJam is a block puzzle: move the coloured blocks so they match and leave the board, level by level. Free in the browser at 800 by 600, with one pre-roll ad that took about 15 seconds and Level 1 arriving at about 40 seconds.",
+  "fr": "ColorBlockJam est un puzzle de blocs : déplacez les blocs colorés pour qu'ils s'accordent et quittent la grille, niveau par niveau. Gratuit dans le navigateur en 800 sur 600, avec une publicité d'entrée d'environ 15 secondes et le niveau 1 qui arrive vers 40 secondes."
+ },
+ "controls": {
+  "en": [
+   "Mouse click or tap, as the publisher lists it",
+   "The publisher's instruction is one line: mouse click or tap to play. No key, no swipe direction and no button is named, and the page does not add a scheme of its own."
+  ],
+  "fr": [
+   "Clic de souris ou appui, comme l'éditeur l'écrit",
+   "L'instruction de l'éditeur tient en une ligne : clic de souris ou appui pour jouer. Aucune touche, aucune direction de glissement et aucun bouton n'est nommé, et cette page n'ajoute pas de schéma de son cru."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "ColorBlockJam: move the blocks, clear the board | Box Games",
+   "description": "A block puzzle with bright 3D pieces: move the coloured blocks so they match and leave the board. 800 by 600 in the browser, one pre-roll ad, Level 1 at about 40 seconds."
+  },
+  "fr": {
+   "title": "ColorBlockJam : déplacez les blocs, videz la grille | Box Games",
+   "description": "Un puzzle de blocs aux pièces 3D colorées : déplacez-les pour qu'elles s'accordent et quittent la grille. 800 sur 600 dans le navigateur, une publicité d'entrée, niveau 1 vers 40 secondes."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What ColorBlockJam is",
+    "p": [
+     "A block puzzle with bright three-dimensional pieces, published by SKY HIGH STUDIO. The publisher describes the loop in one line: move and match the vibrant blocks to solve each level, plan your moves, and find the right way to clear the board.",
+     "A note on the name, because two spellings are in circulation: the distributor lists the game as Color Block Jam 3D, and the game's own title is ColorBlockJam. This page uses the game's name."
+    ]
+   },
+   {
+    "h2": "The entry: about 40 seconds, 15 of them an ad",
+    "p": [
+     "Level 1 arrived about 40 seconds after opening the frame, and one pre-roll ad took about 15 seconds of that. It was the only ad we saw at the entry.",
+     "So the wait is real but short by the standards of this catalogue: most of the first minute is the game, not the ad. Nothing here should be read as a claim that the game has no advertising; we saw one ad at the entry and this page says only that."
+    ]
+   },
+   {
+    "h2": "What we tried",
+    "p": [
+     "We opened it, let the ad finish, and reached Level 1. Then we dragged the red horizontal block, and it moved and left the board, which is the first time in this batch that a drag did exactly what the piece suggested it would.",
+     "That is the whole of our session: one level, one drag, one block removed. We did not finish the level and we did not see a second one, so this page does not describe how the difficulty rises."
+    ]
+   },
+   {
+    "h2": "The controls the publisher lists",
+    "p": [
+     "The publisher's instruction is a single line: mouse click or tap to play. There is no key list and no button named anywhere on the source page.",
+     "Our drag worked with the mouse, which fits that line, and nothing more can be said from the source about the touch controls beyond the word tap."
+    ]
+   },
+   {
+    "h2": "The size and the devices",
+    "p": [
+     "The game fills the frame at 800 by 600, and the publisher marks it mobile ready. In a landscape frame that size a puzzle board takes the middle of the screen with its pieces around it, which suits a mouse or a finger better than a keyboard.",
+     "The publisher names no device-specific control at all: the single instruction, click or tap, is the same sentence for both."
+    ]
+   },
+   {
+    "h2": "What the publisher says the game is",
+    "p": [
+     "The description promises a colourful puzzle with bright 3D visuals, levels that each offer a new challenge, and a tone it calls relaxing yet addictive. It also frames the game as a test of logic and problem solving rather than of speed.",
+     "That is a claim about the whole game, made on the publisher's page. We can confirm the bright 3D look and the puzzle shape from one level, and nothing beyond that."
+    ]
+   },
+   {
+    "h2": "What the publisher does not say",
+    "p": [
+     "Missing from the source: how many levels there are, whether a move can be undone, whether there is a hint, what happens when the board is full and no block can leave it, and whether progress is saved between visits.",
+     "This page leaves those open. A reader who wants them will find them by playing."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who wants a quiet block puzzle with a short entry: one ad, about 40 seconds, then a board. It suits a mouse or a finger rather than a keyboard, since the publisher names no key at all.",
+     "It does not suit a player looking for action, and it does not suit anyone who wants to know the level count before starting, because neither the source nor this page can say."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est ColorBlockJam",
+    "p": [
+     "Un puzzle de blocs aux pièces tridimensionnelles colorées, publié par SKY HIGH STUDIO. L'éditeur décrit la boucle en une ligne : déplacer et accorder les blocs pour résoudre chaque niveau, préparer ses coups et trouver le bon moyen de vider la grille.",
+     "Un mot sur le nom, car deux graphies circulent : le distributeur liste le jeu sous Color Block Jam 3D, et le titre du jeu lui-même est ColorBlockJam. Cette page utilise le nom du jeu."
+    ]
+   },
+   {
+    "h2": "L'entrée : environ 40 secondes, dont 15 de publicité",
+    "p": [
+     "Le niveau 1 est arrivé environ 40 secondes après l'ouverture du cadre, et une publicité d'entrée en a pris environ 15. C'est la seule publicité vue à l'entrée.",
+     "L'attente est donc réelle mais courte pour ce catalogue : l'essentiel de la première minute est le jeu, pas la publicité. Rien ici ne doit se lire comme l'affirmation que le jeu est sans publicité ; nous avons vu une publicité à l'entrée et cette page ne dit que cela."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons essayé",
+    "p": [
+     "Nous l'avons ouvert, laissé la publicité se terminer, et atteint le niveau 1. Puis nous avons fait glisser le bloc horizontal rouge, et il a bougé puis quitté la grille : c'est la première fois dans cette série qu'un glissement fait exactement ce que la pièce laissait attendre.",
+     "C'est toute notre session : un niveau, un glissement, un bloc retiré. Nous n'avons pas terminé le niveau et nous n'en avons pas vu de second, donc cette page ne décrit pas la montée en difficulté."
+    ]
+   },
+   {
+    "h2": "Les commandes que l'éditeur liste",
+    "p": [
+     "L'instruction de l'éditeur est une seule ligne : clic de souris ou appui pour jouer. Aucune liste de touches et aucun bouton n'est nommé sur la page source.",
+     "Notre glissement a fonctionné à la souris, ce qui correspond à cette ligne, et la source ne permet rien de plus sur le tactile que le mot appui."
+    ]
+   },
+   {
+    "h2": "Le format et les appareils",
+    "p": [
+     "Le jeu remplit le cadre en 800 sur 600, et l'éditeur le marque compatible mobile. Dans un cadre paysage de cette taille, une grille de puzzle occupe le milieu de l'écran avec ses pièces autour, ce qui convient mieux à une souris ou à un doigt qu'à un clavier.",
+     "L'éditeur ne nomme aucune commande propre à un appareil : l'unique instruction, clic ou appui, est la même phrase pour les deux."
+    ]
+   },
+   {
+    "h2": "Ce que l'éditeur dit du jeu",
+    "p": [
+     "La description promet un puzzle coloré aux visuels 3D lumineux, des niveaux qui offrent chacun un défi nouveau, et un ton qu'elle qualifie de relaxant et pourtant addictif. Elle présente aussi le jeu comme un test de logique et de résolution de problèmes plutôt que de vitesse.",
+     "C'est une promesse sur le jeu entier, faite sur la page de l'éditeur. Nous pouvons confirmer le look 3D coloré et la forme du puzzle sur un niveau, et rien de plus."
+    ]
+   },
+   {
+    "h2": "Ce que l'éditeur ne dit pas",
+    "p": [
+     "Absents de la source : combien il y a de niveaux, si un coup peut être annulé, s'il existe un indice, ce qui arrive quand la grille est pleine et qu'aucun bloc ne peut sortir, et si la progression est sauvegardée entre deux visites.",
+     "Cette page les laisse ouvertes. Qui les veut les trouvera en jouant."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui cherche un puzzle de blocs tranquille avec une entrée courte : une publicité, environ 40 secondes, puis une grille. À une souris ou à un doigt plutôt qu'à un clavier, puisque l'éditeur ne nomme aucune touche.",
+     "Pas à un joueur qui cherche de l'action, ni à qui veut connaître le nombre de niveaux avant de commencer, car ni la source ni cette page ne peuvent le dire."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is ColorBlockJam free?",
+    "Yes. It plays in the browser in the frame on this page at 800 by 600, with no download and no account."
+   ],
+   [
+    "What is the goal?",
+    "To move and match the coloured blocks so they clear the board, level by level, as the publisher describes it."
+   ],
+   [
+    "What are the controls?",
+    "The publisher lists one line: mouse click or tap to play. No key is named, and our mouse drag worked."
+   ],
+   [
+    "How long does it take to get into the game?",
+    "About 40 seconds to Level 1, including one pre-roll ad of about 15 seconds."
+   ],
+   [
+    "Are there ads?",
+    "We saw one pre-roll ad at the entry. This page makes no claim that the game is ad-free."
+   ],
+   [
+    "Did you finish a level?",
+    "No. We dragged one block off the board on Level 1 and stopped there, so the difficulty after the first level is not described here."
+   ]
+  ],
+  "fr": [
+   [
+    "ColorBlockJam est-il gratuit ?",
+    "Oui. Il se joue dans le navigateur, dans le cadre de cette page, en 800 sur 600, sans téléchargement ni compte."
+   ],
+   [
+    "Quel est le but ?",
+    "Déplacer et accorder les blocs colorés pour vider la grille, niveau par niveau, comme le décrit l'éditeur."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "L'éditeur donne une ligne : clic de souris ou appui pour jouer. Aucune touche n'est nommée, et notre glissement à la souris a fonctionné."
+   ],
+   [
+    "Combien de temps pour entrer dans le jeu ?",
+    "Environ 40 secondes jusqu'au niveau 1, dont une publicité d'entrée d'environ 15 secondes."
+   ],
+   [
+    "Y a-t-il des publicités ?",
+    "Nous avons vu une publicité d'entrée. Cette page n'affirme pas que le jeu est sans publicité."
+   ],
+   [
+    "Avez-vous terminé un niveau ?",
+    "Non. Nous avons retiré un bloc de la grille au niveau 1 et nous sommes arrêtés là, donc la difficulté après le premier niveau n'est pas décrite ici."
+   ]
+  ]
+ },
+ "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page (gamemonetize.com/color-block-jam-3d-game, by SKY HIGH STUDIO, 800x600, published 14 Dec 2026, instructions 'Mouse click or tap to play', description naming move-and-match blocks, bright 3D visuals, relaxing yet addictive) and from the tester's report in registry.json on 2026-12-14: Level 1 reached in about 40 seconds including a ~15 second pre-roll, one pre-roll ad only, and a drag that moved the red horizontal block off the board. The name is ColorBlockJam per the registry note; the distributor lists it as Color Block Jam 3D. No frames captured yet: the block needs assets/shots/color-block-jam-3d-1-v1.webp, the two icons and the play captures before a page can be built."
+}
