@@ -11,9 +11,9 @@
   "two-player"
  ],
  "counts": {
-  "published": 501,
+  "published": 502,
   "rejected": 14,
-  "passed": 7,
+  "passed": 6,
   "available": 3
  },
  "games": [
@@ -112,22 +112,6 @@
    "note": null,
    "provider_id": "e9ag86qb2ppua208lbnq9e4kd60x4pti",
    "embed": "https://html5.gamemonetize.co/e9ag86qb2ppua208lbnq9e4kd60x4pti/"
-  },
-  {
-   "slug": "slope-goal-3d",
-   "title": "Slope Goal 3D",
-   "category": "sports",
-   "status": "passed",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T09:44:12+02:00",
-   "tested_by": "boxgames tester B",
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "94116",
-   "embed": "https://html5.gamemonetize.co/tjvujf35zdpw9js15rwa2tln2gv0dp6y/"
   },
   {
    "slug": "sweet-match-puzzle",
@@ -5153,6 +5137,19 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
+   "reason": null,
+   "note": null
+  },
+  {
+   "slug": "slope-goal-3d",
+   "title": "Slope Goal 3D",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T09:44:12+02:00",
+   "tested_by": "boxgames tester B",
+   "input": null,
+   "published_at": "2026-12-14T10:47:50+02:00",
    "reason": null,
    "note": null
   },
