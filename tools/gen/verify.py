@@ -139,6 +139,43 @@ def check_robots():
     return bad, len(blocks)
 
 
+def check_art_prose():
+    """A prose paragraph inside <section class="b2-art"> is a copy of the page's own intro.
+
+    Main, 14 Dec 2026 10:42: the generator printed the intro once per section while looping
+    the cards, so /tag/box-games/ carried the same paragraph ten times and /category/puzzle/
+    nine. The prose belongs once, inside the b2-body section under its <h2>. This check does
+    not need to understand the copy: the shape alone is the defect.
+    """
+    bad = 0
+    for p, rel in html_pages():
+        s = p.read_text(encoding="utf-8")
+        for m in re.finditer(r'<section class="b2-art">(.*?)</section>', s, re.S):
+            if 'b2-catprose' in m.group(1):
+                bad += 1
+                note(6, "%s: <p class=\"b2-catprose\"> inside <section class=\"b2-art\">" % rel)
+                break
+    return bad
+
+
+def check_prose_count():
+    """A listing page carries the category prose at most twice: the lead and the section intro.
+
+    Main, 14 Dec 2026 10:43. The count is the whole defect: one build step appended a copy per
+    run, so /tag/box-games/ reached ten. Counting is enough - the check needs no understanding
+    of the words.
+    """
+    bad = 0
+    for p, rel in html_pages():
+        if not is_listing(rel):
+            continue
+        n = p.read_text(encoding="utf-8").count('<p class="b2-catprose">')
+        if n > 2:
+            bad += 1
+            note(7, "%s carries %d b2-catprose paragraphs (limit 2)" % (rel, n))
+    return bad
+
+
 def counts():
     ctl_bad, ctl_total = check_controls()
     rob_bad, rob_blocks = check_robots()
@@ -149,6 +186,8 @@ def counts():
         "dead_images": check_images(),
         "robots_out_of_line": rob_bad,
         "robots_blocks": rob_blocks,
+        "art_prose": check_art_prose(),
+        "prose_over_two": check_prose_count(),
     }
 
 
@@ -174,6 +213,8 @@ def main():
         ("2 Controls block on every game page", "controls_missing", c["controls_missing"]),
         ("3 no image points at a missing file", "dead_images", c["dead_images"]),
         ("4 robots meta matches the block", "robots_out_of_line", c["robots_out_of_line"]),
+        ("6 no prose inside a b2-art section", "art_prose", c["art_prose"]),
+        ("7 at most 2 catprose paragraphs per listing page", "prose_over_two", c["prose_over_two"]),
     ]
 
     results = []
