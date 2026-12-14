@@ -23,7 +23,7 @@ LANGS = ["", "ar/", "fr/"]
 
 NOTE = {
     "en": ("This game needs a keyboard. Open it on a computer.", "Open it anyway"),
-    "ar": ("هذه اللعبة تحتاج لوحة مفاتيح. افتحها على الكمبيوتر.", "افتحها برضه"),
+    "ar": ("هذه اللعبة تحتاج لوحة مفاتيح. افتحها على الكمبيوتر.", "افتحها على أي حال"),
     "fr": ("Ce jeu nécessite un clavier. Ouvrez-le sur un ordinateur.", "L'ouvrir quand même"),
 }
 
