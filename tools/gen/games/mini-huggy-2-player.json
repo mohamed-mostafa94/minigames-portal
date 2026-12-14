@@ -15,8 +15,8 @@
   "120": "/assets/icons/v2/mini-huggy-2-player-120.webp"
  },
  "lede": {
-  "en": "Mini Huggy - 2 Player is a two-player run through a scary forest: Huggy Wuggy and his girlfriend cross a jungle full of zombies and traps, collect gold for costumes, and both have to reach the door with the key. Free in the browser at 800 by 600, played on one keyboard with WASD and the arrow keys.",
-  "fr": "Mini Huggy - 2 Player est une course à deux dans une forêt inquiétante : Huggy Wuggy et sa compagne traversent une jungle pleine de zombies et de pièges, ramassent de l'or pour des costumes, et doivent tous les deux atteindre la porte avec la clé. Gratuit dans le navigateur en 800 sur 600, à deux sur un seul clavier avec WASD et les flèches.",
+  "en": "Mini Huggy - 2 Player is a two-player run through a scary forest: Huggy Wuggy and his girlfriend cross a jungle full of zombies and traps, collect gold for costumes, and both have to reach the door with the key. Free in the browser at 800 by 600, played on one keyboard with WASD and the arrow keys. A video ad closes by itself after about 30 seconds and the title screen arrives at about 38.",
+  "fr": "Mini Huggy - 2 Player est une course à deux dans une forêt inquiétante : Huggy Wuggy et sa compagne traversent une jungle pleine de zombies et de pièges, ramassent de l'or pour des costumes, et doivent tous les deux atteindre la porte avec la clé. Gratuit dans le navigateur en 800 sur 600, à deux sur un seul clavier avec WASD et les flèches. Une publicité vidéo se ferme d'elle-même au bout d'environ 30 secondes et l'écran titre arrive vers 38.",
   "ar": "Mini Huggy - 2 Player جري للاعبين في غابة مرعبة: هَغي وُغي وصاحبته بيمشوا مع بعض في غابة فيها زومبي وفخاخ، بيجمعوا الذهب للأزياء، ولازم الاتنين يوصلوا للباب بالمفتاح. مجانية في المتصفح بإطار 800 في 600، على كيبورد واحد بـWASD والأسهم."
  },
  "controls": {
@@ -52,22 +52,22 @@
    {
     "h2": "What Mini Huggy - 2 Player is",
     "p": [
-     "A two-player run through a scary forest, published by FBK and filed by GameMonetize under 2 Player and Arcade. The description puts it as an adventure: everyone's favourite Huggy Wuggy and his girlfriend set out together and pass through a frightening jungle.",
-     "It runs inside the frame on this page at 800 by 600, with no download and no account. The size matters here: two players share one screen, and a 800 by 600 landscape frame splits into two halves that are each narrow, so both players see less of the jungle ahead than a single player would."
+     "A two-player run on a single screen, published by FBK on GameMonetize under two categories, 2 Player and Arcade, in an 800 by 600 frame and published on 7 November 2022. The idea as the publisher writes it: Huggy Wuggy and his girlfriend go through a scary forest with zombies and traps, collect the gold that buys costumes, and both have to reach the door with the key.",
+     "It runs inside the frame on this page with no download and no account. The size matters here: two players share one screen, and an 800 by 600 landscape frame splits into two halves that are each narrow, so both see less of the jungle ahead than a single player would."
     ]
    },
    {
     "h2": "Two players, one keyboard",
     "p": [
      "The publisher's instructions are three short lines: played with WASD and the arrow keys, mobile touch control is available, and a double jump is available. Two control sets on one keyboard is the whole idea of the game: one player on WASD, the other on the arrows, both on the same device.",
-     "That is also the constraint. This is not a game you can play alone without holding both halves of the keyboard, and it is not a game you play with a friend in another place. It is couch play in the literal sense: two people, one screen, one set of hands each."
+     "That is also the constraint. This is not a game you play alone without holding both halves of the keyboard, and it is not a game you play with a friend somewhere else. It is two people, one screen, one set of hands each."
     ]
    },
    {
     "h2": "The forest: zombies, traps and gold",
     "p": [
-     "The description warns about two things in the jungle, zombies and traps, and promises a third: it is a jungle full of gold. The gold is there to be collected, and the description ties it to costumes, so a run is not only about getting out alive but about what you pick up on the way.",
-     "It does not say how many levels there are, how long the forest runs, or what a trap does when it catches one of you. Those are the questions a player will ask in the first minute, and this page does not answer them because the source does not."
+     "The description warns about two things in the jungle, zombies and traps, and promises a third: the jungle is full of gold. The gold is there to be collected, and the description ties it to costumes, so a run is not only about getting out alive but about what you pick up on the way.",
+     "It does not say how many levels there are, how long the forest runs, or what a trap does when it catches one of you. Those are the questions a player asks in the first minute, and this page does not answer them because the source does not."
     ]
    },
    {
@@ -85,10 +85,10 @@
     ]
    },
    {
-    "h2": "Gold and costumes",
+    "h2": "Gold, the shop and costumes",
     "p": [
-     "The description says the gold you collect in the jungle can get you a costume. It does not say where costumes are bought, how much gold they cost, whether they change anything beyond appearance, or whether each player buys their own.",
-     "So the honest reading is that costumes are a collection goal attached to the gold, and nothing more can be said from the source. A player who wants to know whether a costume makes the run easier will have to find out in the game."
+     "The description says the gold you collect in the jungle can get you a costume. It does not say where costumes are bought, how much they cost, whether they change anything beyond appearance, or whether each player buys their own.",
+     "What we saw in the browser answers part of that: pressing the orange play button on the title screen opens a screen headed SHOP, with a gold counter at zero in the top left, two characters, one purple and one blue, a pair of left and right arrows under each with an Okay button, and a play button below them. So the shop sits between the title screen and the level, the counter starts at zero, and we saw no price on any costume."
     ]
    },
    {
@@ -99,10 +99,19 @@
     ]
    },
    {
-    "h2": "What we have not measured",
+    "h2": "What we measured",
     "p": [
-     "We have not measured this game's load time or counted the ads at its entry, so this page states neither. GameMonetize embeds usually open with an ad and a short load, and a visitor should expect to wait, but we are not putting a number on it that we did not see ourselves.",
+     "We opened the game and measured it. Before the title screen a video ad covers the whole frame and closes by itself after about 30 seconds, and the title screen appeared about 38 seconds after the page opened. So most of the wait is the entry ad, and a frame that is covered at the start is normal rather than a broken page.",
+     "From the title screen to the SHOP screen took about 7 seconds, and from SHOP to the first level about 7 more. The game frame in the browser we used was 1280 by 720, and all of the play happens inside that frame.",
      "Nothing here should be read as a promise that the game is free of advertising. The only claim this page makes is that the game itself is free to play in the browser, which is what the publisher offers."
+    ]
+   },
+   {
+    "h2": "A round we played",
+    "p": [
+     "We played a round from the start. We pressed the arrows and WASD together, both characters walked right along the ground, and the counter under LEVEL 1 climbed from 0 to 9 as they passed over the gold pieces. When we pressed the arrows alone both characters moved too, so we did not get to test two separate pairs of hands and cannot say whether each player moves independently.",
+     "Halfway through the level a second ad covered the whole screen and stayed for more than 45 seconds with no visible close control, and when we clicked it the game returned to the start of level 1 with the counter back at zero. The video itself did not play in the browser we used, so we cannot say whether that ad closes by itself on an ordinary visitor's device.",
+     "One thing the round teaches that is written nowhere: the counter under LEVEL 1 is the number of gold pieces collected, not points and not lives, and it starts from zero each time you return to the level."
     ]
    },
    {
@@ -117,21 +126,21 @@
    {
     "h2": "Ce qu'est Mini Huggy - 2 Player",
     "p": [
-     "Une course à deux dans une forêt inquiétante, publiée par FBK et classée par GameMonetize en 2 Player et Arcade. La description la présente comme une aventure : le Huggy Wuggy préféré de tous et sa compagne partent ensemble et traversent une jungle effrayante.",
-     "Le jeu tourne dans le cadre de cette page en 800 sur 600, sans téléchargement ni compte. Le format compte ici : deux joueurs partagent un écran, et un cadre paysage de 800 sur 600 se coupe en deux moitiés étroites, si bien que chacun voit moins de jungle devant lui qu'un joueur seul."
+     "Une course à deux sur un seul écran, publiée par FBK sur GameMonetize sous deux catégories, 2 Player et Arcade, dans un cadre de 800 sur 600, parue le 7 novembre 2022. L'idée telle que l'éditeur l'écrit : Huggy Wuggy et sa compagne traversent une forêt effrayante avec des zombies et des pièges, ramassent l'or qui achète des costumes, et doivent tous les deux atteindre la porte avec la clé.",
+     "Il tourne dans le cadre de cette page sans téléchargement ni compte. Le format compte ici : deux joueurs partagent un écran, et un cadre paysage de 800 sur 600 se coupe en deux moitiés étroites, si bien que chacun voit moins de jungle devant lui qu'un joueur seul."
     ]
    },
    {
     "h2": "Deux joueurs, un clavier",
     "p": [
      "Les instructions de l'éditeur tiennent en trois lignes : on joue avec WASD et les flèches, le contrôle tactile est disponible sur mobile, et le double saut est disponible. Deux jeux de commandes sur un clavier, c'est toute l'idée du jeu : un joueur sur WASD, l'autre sur les flèches, tous les deux sur le même appareil.",
-     "C'est aussi la contrainte. Ce n'est pas un jeu auquel on joue seul sans tenir les deux moitiés du clavier, et ce n'est pas un jeu avec un ami à distance. C'est du jeu à deux dans le sens littéral : deux personnes, un écran, un jeu de mains chacune."
+     "C'est aussi la contrainte. Ce n'est pas un jeu auquel on joue seul sans tenir les deux moitiés du clavier, et ce n'est pas un jeu avec un ami à distance. C'est deux personnes, un écran, un jeu de mains chacune."
     ]
    },
    {
     "h2": "La forêt : zombies, pièges et or",
     "p": [
-     "La description met en garde contre deux choses dans la jungle, les zombies et les pièges, et en promet une troisième : c'est une jungle pleine d'or. L'or est là pour être ramassé, et la description le relie aux costumes : une partie ne consiste donc pas seulement à sortir vivant, mais aussi à ce que l'on ramasse en chemin.",
+     "La description met en garde contre deux choses dans la jungle, les zombies et les pièges, et en promet une troisième : la jungle est pleine d'or. L'or est là pour être ramassé, et la description le relie aux costumes : une partie ne consiste donc pas seulement à sortir vivant, mais aussi à ce que l'on ramasse en chemin.",
      "Elle ne dit ni combien il y a de niveaux, ni combien de temps dure la forêt, ni ce que fait un piège quand il attrape l'un de vous. Ce sont les questions qu'un joueur pose dans la première minute, et cette page n'y répond pas parce que la source ne le fait pas."
     ]
    },
@@ -145,15 +154,15 @@
    {
     "h2": "Les commandes que l'éditeur liste",
     "p": [
-     "Le déplacement est la seule chose que les instructions décrivent : WASD et les flèches, le tactile sur téléphone, et un double saut. Il n'est question ni de bouton d'action, ni d'attaque, ni de moyen de combattre les zombies : cette page n'en affirme donc aucun.",
+     "Le déplacement est la seule chose que les instructions décrivent : WASD et les flèches, le tactile sur téléphone, et un double saut. Il n'est question ni de bouton d'action, ni d'attaque, ni de moyen de combattre les zombies : cette page n'en affirme aucun.",
      "Le double saut mérite d'être relevé, car c'est le seul geste que la source nomme explicitement. Un second saut en l'air veut habituellement dire que les gouffres et les rebords font partie du parcours, et c'est le recours du joueur quand un piège ou un zombie barre la route."
     ]
    },
    {
-    "h2": "L'or et les costumes",
+    "h2": "L'or, la boutique et les costumes",
     "p": [
-     "La description dit que l'or ramassé dans la jungle permet d'obtenir un costume. Elle ne dit ni où les costumes s'achètent, ni combien d'or ils coûtent, ni s'ils changent autre chose que l'apparence, ni si chaque joueur achète le sien.",
-     "La lecture honnête est donc que les costumes sont un objectif de collection lié à l'or, et rien de plus ne peut être dit à partir de la source. Qui veut savoir si un costume facilite la partie devra le découvrir dans le jeu."
+     "La description dit que l'or ramassé dans la jungle permet d'obtenir un costume. Elle ne dit ni où les costumes s'achètent, ni combien ils coûtent, ni s'ils changent autre chose que l'apparence, ni si chaque joueur achète le sien.",
+     "Ce que nous avons vu dans le navigateur répond en partie : appuyer sur le bouton de lecture orange de l'écran titre ouvre un écran intitulé SHOP, avec un compteur d'or à zéro en haut à gauche, deux personnages, un violet et un bleu, une paire de flèches gauche et droite sous chacun avec un bouton Okay, et un bouton de lecture en dessous. La boutique se trouve donc entre l'écran titre et le niveau, le compteur part de zéro, et nous n'avons vu aucun prix sur un costume."
     ]
    },
    {
@@ -164,10 +173,19 @@
     ]
    },
    {
-    "h2": "Ce que nous n'avons pas mesuré",
+    "h2": "Ce que nous avons mesuré",
     "p": [
-     "Nous n'avons pas mesuré le temps de chargement de ce jeu ni compté les publicités à son entrée, donc cette page ne donne ni l'un ni l'autre. Les intégrations GameMonetize s'ouvrent d'habitude sur une publicité et un court chargement, et le visiteur doit s'attendre à attendre, mais nous n'avançons pas un chiffre que nous n'avons pas vu.",
+     "Nous avons ouvert le jeu et l'avons mesuré. Avant l'écran titre, une publicité vidéo couvre tout le cadre et se ferme d'elle-même au bout d'environ 30 secondes, et l'écran titre est apparu environ 38 secondes après l'ouverture de la page. L'essentiel de l'attente est donc la publicité d'entrée, et un cadre couvert au départ est normal, pas une page cassée.",
+     "De l'écran titre à l'écran SHOP, il a fallu environ 7 secondes, et de SHOP au premier niveau environ 7 de plus. Le cadre du jeu dans le navigateur que nous avons utilisé faisait 1280 sur 720, et tout le jeu se passe à l'intérieur de ce cadre.",
      "Rien ici ne doit se lire comme la promesse que le jeu est sans publicité. La seule affirmation de cette page est que le jeu se joue gratuitement dans le navigateur, ce que l'éditeur propose."
+    ]
+   },
+   {
+    "h2": "Une partie que nous avons jouée",
+    "p": [
+     "Nous avons joué une partie depuis le début. Nous avons appuyé sur les flèches et sur WASD en même temps : les deux personnages ont avancé vers la droite sur le sol, et le compteur sous LEVEL 1 est passé de 0 à 9 en traversant les pièces d'or. En appuyant sur les flèches seules, les deux personnages ont bougé aussi : nous n'avons donc pas pu tester deux paires de mains séparées et ne pouvons pas dire si chaque joueur se déplace indépendamment.",
+     "À la moitié du niveau, une seconde publicité a couvert tout l'écran et est restée plus de 45 secondes sans commande de fermeture visible ; en cliquant dessus, le jeu est revenu au début du niveau 1 avec le compteur à zéro. La vidéo elle-même n'a pas été lue dans le navigateur que nous avons utilisé, donc nous ne pouvons pas dire si cette publicité se ferme d'elle-même sur l'appareil d'un visiteur ordinaire.",
+     "Une chose que la partie enseigne et qui n'est écrite nulle part : le compteur sous LEVEL 1 est le nombre de pièces d'or ramassées, ni des points ni des vies, et il repart de zéro chaque fois que l'on revient au niveau."
     ]
    },
    {
@@ -257,11 +275,11 @@
   "en": [
    [
     "Is Mini Huggy - 2 Player free?",
-    "Yes. It plays in the browser in the frame on this page at 800 by 600, with no download and no account."
+    "Yes. It plays in the browser in the frame above at 800 by 600, with no download and no account."
    ],
    [
     "How many players is it for?",
-    "Two. The publisher lists WASD and the arrow keys as the controls, so both players share one keyboard, one on each set of keys."
+    "Two. The publisher lists WASD and the arrow keys as the controls, so both players share one keyboard, one on each set."
    ],
    [
     "Can one player finish alone?",
@@ -269,25 +287,29 @@
    ],
    [
     "What are the controls?",
-    "WASD and the arrow keys on a keyboard, touch control on a phone, and a double jump. The publisher names no action or attack button."
+    "WASD and the arrow keys on a computer, touch control on a phone, and a double jump. The publisher names no attack button."
    ],
    [
     "What is the gold for?",
-    "The description says the gold you collect in the jungle can get you a costume. It does not say where costumes are bought or what they change."
+    "The description says the gold you collect in the jungle buys a costume, without saying where or what it changes. What we saw is a SHOP screen between the title screen and the level, with its gold counter starting at zero."
    ],
    [
-    "How long does it take to load, and are there ads?",
-    "We have not measured this game's load time or its ads, so this page gives no number. Expect an entry wait, as with GameMonetize games generally, and do not read anything here as a claim that the game has no ads."
+    "Are there ads?",
+    "Before the title screen a video ad closes by itself after about 30 seconds, and the title screen arrived about 38 seconds after the page opened. In our round a second ad appeared mid-level and stayed more than 45 seconds with no visible close, and clicking it restarted level 1 with the counter back at zero. This page does not say the game is ad-free."
+   ],
+   [
+    "How long does it take to load?",
+    "The title screen appeared about 38 seconds after the page opened, most of it the entry ad. From the title screen to the first level is about 14 seconds, half of it the SHOP screen."
    ]
   ],
   "fr": [
    [
     "Mini Huggy - 2 Player est-il gratuit ?",
-    "Oui. Il se joue dans le navigateur, dans le cadre de cette page, en 800 sur 600, sans téléchargement ni compte."
+    "Oui. Il se joue dans le navigateur, dans le cadre ci-dessus, en 800 sur 600, sans téléchargement ni compte."
    ],
    [
     "Pour combien de joueurs ?",
-    "Deux. L'éditeur indique WASD et les flèches comme commandes : les deux joueurs partagent donc un clavier, un sur chaque jeu de touches."
+    "Deux. L'éditeur indique WASD et les flèches comme commandes : les deux joueurs partagent donc un clavier, un sur chaque jeu."
    ],
    [
     "Un joueur peut-il finir seul ?",
@@ -295,15 +317,19 @@
    ],
    [
     "Quelles sont les commandes ?",
-    "WASD et les flèches sur clavier, le tactile sur téléphone, et un double saut. L'éditeur ne nomme aucun bouton d'action ni d'attaque."
+    "WASD et les flèches sur ordinateur, le tactile sur téléphone, et un double saut. L'éditeur ne nomme aucun bouton d'attaque."
    ],
    [
     "À quoi sert l'or ?",
-    "La description dit que l'or ramassé dans la jungle permet d'obtenir un costume. Elle ne précise ni où les acheter ni ce qu'ils changent."
+    "La description dit que l'or ramassé dans la jungle achète un costume, sans préciser où ni ce qu'il change. Ce que nous avons vu, c'est un écran SHOP entre l'écran titre et le niveau, dont le compteur d'or part de zéro."
    ],
    [
-    "Combien de temps prend le chargement, et y a-t-il des publicités ?",
-    "Nous n'avons pas mesuré le chargement ni les publicités de ce jeu, donc cette page ne donne aucun chiffre. Attendez-vous à une attente à l'entrée, comme pour les jeux GameMonetize en général, et ne lisez rien ici comme une absence de publicité."
+    "Y a-t-il des publicités ?",
+    "Avant l'écran titre, une publicité vidéo se ferme d'elle-même au bout d'environ 30 secondes, et l'écran titre est arrivé environ 38 secondes après l'ouverture de la page. Dans notre partie, une seconde publicité est apparue en plein niveau et est restée plus de 45 secondes sans fermeture visible ; en cliquant dessus, le niveau 1 a redémarré avec le compteur à zéro. Cette page ne dit pas que le jeu est sans publicité."
+   ],
+   [
+    "Combien de temps prend le chargement ?",
+    "L'écran titre est apparu environ 38 secondes après l'ouverture de la page, dont l'essentiel est la publicité d'entrée. De l'écran titre au premier niveau, il faut environ 14 secondes, dont la moitié sur l'écran SHOP."
    ]
   ],
   "ar": [
@@ -337,5 +363,5 @@
    ]
   ]
  },
- "notes": "Shared fields plus en/fr from the other writer, and ar written by the night-shift writer. Publisher facts: gamemonetize.com/mini-huggy-2-player-game, by FBK, 2 Player and Arcade, 800x600, published 7 Nov 2022, instructions WASD + arrow keys with mobile touch and a double jump, description naming the forest, zombies, traps, gold for costumes, and the key and door both players must reach. Measured 2026-12-14 on the GameMonetize embed: a video ad covers the frame before the title screen and closes itself in about 30s, the title screen appeared about 38s after the page opened, Play opens a SHOP screen with the gold counter at 0 and two characters with arrows and Okay buttons, Level 1 shows coins in threes, spikes, a key, a door on the right, a green creature, a green cross pickup, a SHOP button and a pause button, and the counter under LEVEL 1 is the coin count. A played round moved both characters right and the counter went 0 to 9. A second full-frame ad appeared mid-level and stayed over 45s with no visible close; clicking it restarted Level 1 with the counter back at 0. The ad video did not autoplay in the browser used, so the page does not claim it never closes by itself. The Arabic states these measurements; it never claims the game is ad-free."
+ "notes": "Shared fields plus en/fr from the other writer, and ar written by the night-shift writer. Publisher facts: gamemonetize.com/mini-huggy-2-player-game, by FBK, 2 Player and Arcade, 800x600, published 7 Nov 2022, instructions WASD + arrow keys with mobile touch and a double jump, description naming the forest, zombies, traps, gold for costumes, and the key and door both players must reach. Measured 2026-12-14 on the GameMonetize embed: a video ad covers the frame before the title screen and closes itself in about 30s, the title screen appeared about 38s after the page opened, Play opens a SHOP screen with the gold counter at 0 and two characters with arrows and Okay buttons, Level 1 shows coins in threes, spikes, a key, a door on the right, a green creature, a green cross pickup, a SHOP button and a pause button, and the counter under LEVEL 1 is the coin count. A played round moved both characters right and the counter went 0 to 9. A second full-frame ad appeared mid-level and stayed over 45s with no visible close; clicking it restarted Level 1 with the counter back at 0. The ad video did not autoplay in the browser used, so the page does not claim it never closes by itself. The Arabic states these measurements; it never claims the game is ad-free. | EN/FR rewritten 2026-12-14 to match the Arabic page section for section, including the measured entry ad, the 38 second title screen, the 7 second steps, the SHOP counter and the played round."
 }
