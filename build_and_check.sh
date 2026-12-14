@@ -43,6 +43,11 @@ fi
 # this step is the belt, and it reports zero when the source is right.
 run "share labels" python3 tools/gen/fix_share_labels.py
 run "frame guard" python3 tools/gen/frame_guard.py
+# 14 Dec 2026: a game page whose two tile files are missing looks fine on its own
+# page and blank on every list. The step generates what it can from the game's own
+# capture and fails when there is no capture to build from, so a game cannot publish
+# with a blank square in the lists.
+run "game icons"  python3 tools/gen/make_game_icons.py --check
 run "preflight"   python3 tools/gen/preflight.py --changed
 # 14 Dec 2026 (Main 12:37): a page that has earned index must not stay hidden.
 run "noindex" python3 tools/gen/noindex_gate.py
