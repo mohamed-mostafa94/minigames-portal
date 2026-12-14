@@ -29,6 +29,24 @@ def shorten(text):
     return " ".join(words[:MAX]) + ("…" if len(words) > MAX else "")
 
 
+def thin(slug):
+    """True when any language of this game is under the publish bar.
+
+    The gate measures the game, not the page: touching one language puts all three in
+    front of it, so a game with one thin language is left alone until it is written.
+    """
+    for root in ("game", "ar/game", "fr/game"):
+        p = ROOT / root / slug / "index.html"
+        if not p.exists():
+            return True
+        page = p.read_text(encoding="utf-8")
+        a = page.find('<div class="article">')
+        b = page.find('<div class="faq"', a)
+        if a < 0 or len(re.sub(r"<[^>]+>", " ", page[a:b if b > 0 else len(page)]).split()) < 550:
+            return True
+    return False
+
+
 def main():
     dry = "--dry" in sys.argv
     changed = 0
@@ -36,11 +54,7 @@ def main():
     for root in ("game", "ar/game", "fr/game"):
         for p in sorted((ROOT / root).glob("*/index.html")):
             page = p.read_text(encoding="utf-8")
-            # a page whose article is still under the publish bar waits for its words;
-            # touching it would put it in front of the gate without them
-            _a = page.find('<div class="article">')
-            _b = page.find('<div class="faq"', _a)
-            if _a < 0 or len(re.sub(r"<[^>]+>", " ", page[_a:_b if _b > 0 else len(page)]).split()) < 550:
+            if thin(p.parent.name):
                 skipped.append(str(p))
                 continue
             m = STRIP.search(page)
