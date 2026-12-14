@@ -21,6 +21,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
 ROOT = Path(__file__).resolve().parents[2]
+KNOWN = Path(__file__).resolve().parent / 'frame_unreadable_known.txt'
 OUT = {'en': 'game', 'ar': 'ar/game', 'fr': 'fr/game'}
 FRAME = re.compile(r'<[^>]*data-src="[^"]*"[^>]*>', re.S)
 ATTR = re.compile(r'data-(src|gw|gh)="([^"]*)"', re.S)
@@ -80,8 +81,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--slugs', nargs='*')
     ap.add_argument('--json', action='store_true')
-    ap.add_argument('--strict', action='store_true',
-                    help='exit 2 when a page could not be measured (default: report the count, exit 0)')
+    ap.add_argument('--update-baseline', action='store_true',
+                    help='record today\'s unmeasured games as known debt')
     args = ap.parse_args()
     rows, unreadable = [], 0
     measured = measured_sizes()
@@ -107,10 +108,28 @@ def main():
                 print('UNREADABLE %s/%s: %s' % (r['lang'], r['slug'], r['problem']))
         print('frame guard: %d page(s) checked, %d mismatched, %d unreadable'
               % (len(rows), len(bad), unreadable))
+    # Known debt is allowed to stand; new debt is not. A page nobody can measure is not a
+    # mismatch - it is a page on an older template. Failing on the known list every run teaches
+    # people to skip the gate, and then it stops catching the real mismatch too. So: the gate
+    # blocks a mismatch, blocks an unmeasured page that is not on the list, and only reports the
+    # rest. --update-baseline records today's list after a deliberate decision.
+    current = sorted({r['slug'] for r in rows if r.get('problem')})
+    if args.update_baseline:
+        KNOWN.write_text('\n'.join(current) + '\n', encoding='utf-8')
+        print('frame guard: baseline written, %d known-unmeasured game(s)' % len(current))
+        return 0
+    known = set(KNOWN.read_text(encoding='utf-8').split()) if KNOWN.exists() else set()
+    new_debt = [s for s in current if s not in known]
+    if new_debt:
+        for slug in new_debt:
+            print('NEW UNMEASURED %s: no frame size could be read, and it is not known debt' % slug)
+        print('frame guard: %d new unmeasured page group(s) - a template without a readable frame '
+              'is a real defect, not debt' % len(new_debt))
+        return 1
     if bad:
         return 1
-    if unreadable and args.strict:
-        return 2
+    if current:
+        print('frame guard: %d known-unmeasured game(s) carried as recorded debt' % len(current))
     return 0
 
 

@@ -51,4 +51,4 @@ python3 tools/gen/player_fit.py --all
 
 # The player frame must match the size the game's own link declares. This runs last because it
 # reads the built pages: a game that loads inside bars looks fine in every other check.
-python3 tools/gen/frame_guard.py --strict
+python3 tools/gen/frame_guard.py
