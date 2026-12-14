@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 27,
+  "action": 28,
   "puzzle": 198,
   "shooting": 21,
   "two-player": 12,
@@ -9,7 +9,7 @@
   "arcade": 187,
   "racing": 20,
   "strategy": 12,
-  "all": 500
+  "all": 501
  },
  "games": [
   {
@@ -9245,6 +9245,24 @@
     "en": "Hexa Blast: Block Puzzle",
     "ar": "Hexa Blast: Block Puzzle",
     "fr": "Hexa Blast: Block Puzzle"
+   }
+  },
+  {
+   "slug": "draw-the-bridge-2",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Draw The Bridge 2: draw the bridge, drive the car across | Box Games",
+    "ar": "Draw The Bridge 2: ارسم الجسر وأعدِ السيارة عبره | بوكس جيمز",
+    "fr": "Draw The Bridge 2 : dessinez le pont, faites passer la voiture | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Draw The Bridge 2",
+    "ar": "Draw The Bridge 2",
+    "fr": "Draw The Bridge 2"
    }
   }
  ]
