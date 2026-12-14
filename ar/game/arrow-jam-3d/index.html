@@ -5,8 +5,8 @@
 
 <link rel="preconnect" href="https://html5.gamemonetize.co" crossorigin><link rel="dns-prefetch" href="https://html5.gamemonetize.co"><link rel="preconnect" href="https://cdn.iubenda.com">
 <meta charset="utf-8">
-<meta name="build" content="34b4a09c579c">
-<meta name="deploy-commit" content="6b0bc483ac82">
+<meta name="build" content="f8bb9a008dbb">
+<meta name="deploy-commit" content="dd221c3396d1">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Arrow Jam 3D: رتّب الأسهم بالترتيب الصحيح لتفرّغ اللوحة | Box Games</title>
 <meta name="description" content="لغز شبكة: كل سهم يخرج من اللوحة في اتجاهه فقط، واللغز في ترتيب الضغط. تُلاعب مجانًا في المتصفح على الهاتف والحاسوب.">
@@ -642,8 +642,14 @@ watch();
 })();
 </script>
 <style data-fx="playerfit-cap">
-/* Main, 14 Dec 2026: cap the frame height so a portrait game cannot grow taller than the screen */
-.stage-frame{width:min(100%,calc(78dvh * var(--garr,1.3333)))!important;height:auto!important;aspect-ratio:var(--gar,16/9)!important;max-height:78dvh!important;margin-left:auto!important;margin-right:auto!important}
+/* Main, 14 Dec 2026: the frame follows the game's ratio, never a fixed pixel width */
+.stage{width:min(100%,calc(min(84vh,1000px) * var(--garr,1.3333)))!important;justify-self:center!important}
+.stage-frame{width:100%!important;height:auto!important;aspect-ratio:var(--gar,16/9)!important;max-height:84dvh!important}
 </style>
+<style data-fx="adnote">
+/* Main, 14 Dec 2026: the ad disclosure is a caption under the player, never text over the artwork */
+.ad-note{display:block!important;position:static!important;inset:auto!important;margin:8px auto 0!important;font:500 13px/1.45 system-ui,-apple-system,Segoe UI,sans-serif!important;color:#6b7280!important;text-align:center!important;max-width:560px!important;padding:0 12px!important}
+</style>
+<script data-fx="adnote">(function(){var p=document.getElementById("poster");if(!p)return;var n=p.querySelector(".play-ad");if(!n)return;n.className="ad-note";var f=p.parentNode;f.parentNode.insertBefore(n,f.nextSibling);})();</script>
 </body>
 </html>
