@@ -20,13 +20,26 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 BODIES = ROOT / "tools" / "gen" / "list_page_bodies.json"
 GRID = re.compile(r'<div class="b2-g"[^>]*>')
-SECTION = re.compile(r'<section class="b2-art"><div class="article">.*?</div></section>', re.S)
+SECTION = re.compile(r'<section class="(?:b2-art|b2-body)"><div class="article">.*?</div></section>', re.S)
 LEAD = re.compile(r'<p class="b2-catprose">.*?</p>', re.S)
 FOOT = '<div class="homefoot">'
 
 
+# The body sits under the grid in its own class. It must not borrow the card class "b2-art":
+# that class carries the fallback-tile background, and the tile drew a purple cube behind the
+# prose - the element the owner photographed over the text on 14 Dec.
+BODY_CSS = ('<style data-listbody>'
+            '.b2-body{max-width:760px;margin:16px auto 0;padding:0 12px;font-size:13.5px;'
+            'line-height:1.65;color:var(--mut);background:none}'
+            '.b2-body .article{max-width:78ch;margin:0 auto}'
+            '.b2-body h2{font-size:15px;line-height:1.3;margin:18px 0 6px;color:var(--txt)}'
+            '.b2-body p{margin:0 0 10px}'
+            '@media(min-width:760px){.b2-body{padding:0 24px}}'
+            '</style>')
+
+
 def build_section(lead, blocks):
-    out = ['<section class="b2-art"><div class="article">']
+    out = ['<section class="b2-body"><div class="article">']
     if lead:
         out.append(lead)
         out.append("\n")
@@ -77,7 +90,11 @@ def main():
             if lm:
                 lead = lm.group(0)
                 before = before[:lm.start()] + before[lm.end():]
-        new = before + grid + build_section(lead, entry["blocks"]) + after + tail
+        if entry.get("lede"):
+            lead = '<p class="b2-catprose">%s</p>' % entry["lede"]
+        new = before + (lead + "\n" if lead else "") + grid + build_section("", entry["blocks"]) + after + tail
+        if BODY_CSS not in new:
+            new = new.replace("</head>", BODY_CSS + "\n</head>", 1)
         if not dry and new != s:
             p.write_text(new, encoding="utf-8")
         done += 1

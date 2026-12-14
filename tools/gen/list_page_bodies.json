@@ -5199,5 +5199,257 @@
     "p": "La série Cut the Rope est présente en trois jeux sur cette étagère, Cut the Rope, ses Expériences et sa version Magique. Pull the Thread Puzzle est un casse-tête de fil sur un plateau sombre, avec un fil rayé qui pend d'une barre. Ropeway Master est un puzzle de corde en portrait qui ne demande que des glissements. Rope Bowing Puzzle tourne autour d'une balle suspendue à une corde et d'une rampe. Thief Puzzle est une énigme en personnages bâtons, dessinée en aplats de couleur."
    }
   ]
+ },
+ "category/arcade/": {
+  "lang": "en",
+  "lede": "186 arcade games, and this shelf is about the hand: short runs, brick breakers, one-button dodges and a few clickers that keep counting while you watch. Nothing installs, and each game page says what it needs before you press play.",
+  "blocks": [
+   {
+    "h": "What arcade means on this shelf"
+   },
+   {
+    "p": "Arcade here is not a genre, it is a length. These are games you can start in one tap, lose in twenty seconds and start again without reading anything. That is why the shelf holds brick breakers next to dodging games next to a coffee-pouring game: what they share is a short loop and a score, not a theme."
+   },
+   {
+    "h": "Brick breakers and balls"
+   },
+   {
+    "p": "Breakit, Bricks Breaker Deluxe and Galaxy Bricks are the same idea at three speeds: a paddle, a ball and a wall of blocks, and the skill is in the angle rather than the reflex. Just Bubbles takes the same bounce into a grid of colours. In all of them a level ends when the wall is gone, so the page tells you the controls and you can judge whether the paddle follows the mouse or the keyboard before you start."
+   },
+   {
+    "h": "Running, dodging and one-button jumps"
+   },
+   {
+    "p": "Class Run, Droppy World, ParkourCraft and Triangle Way are runners: the character moves forward and the decision is when to jump or turn. Dodge the Bull and Duckling Rush.io ask the opposite, that you stand still and read the timing. Epic Duck and Tall and Rush are one-button games where a single press is the whole vocabulary, which makes them the easiest place to start on a phone."
+   },
+   {
+    "h": "Shooting in the arcade line"
+   },
+   {
+    "p": "Strike Galaxy Attack, Evil Invader and Galactic Pixel Storm are space shooters with waves and upgrades. Guilty Sniper and Parmesan Partisan are aiming games with a target and a limited shot. They sit on the arcade shelf rather than the shooting shelf because the session is short and the score is the point."
+   },
+   {
+    "h": "Clickers, miners and small machines"
+   },
+   {
+    "p": "Cat Clicker and Idle Gold Miner keep counting while you are away, so they are the only games here that reward closing the tab. Gold Mine, Fidget Spinner Mania, SpinRush, Mini Springs and Rolling Donut are the opposite: a tap, a spin or a bounce, and the fun is in how long you can keep the thing going."
+   },
+   {
+    "h": "What the page tells you before you start"
+   },
+   {
+    "p": "Every game page on this shelf lists the controls in one line and marks the games that need a keyboard with a PC only label, so a phone visitor knows before tapping. None of them needs a download or an account. If a game opens with an advertisement, it closes on its own, and the page says so where we have tested it."
+   }
+  ]
+ },
+ "ar/category/arcade/": {
+  "lang": "ar",
+  "lede": "186 لعبة أركيد، والرف كله عن اليد: جولات قصيرة، وكسّارات طوب، وتفادٍ بمفتاح واحد، وبعض ألعاب النقر التي تظل تعدّ بينما تنظر. لا شيء يُثبَّت، وكل صفحة لعبة تقول ما تحتاجه قبل أن تضغط تشغيل.",
+  "blocks": [
+   {
+    "h": "ماذا يعني الأركيد على هذا الرف"
+   },
+   {
+    "p": "الأركيد هنا ليس نوعًا، بل طول الجلسة. ألعاب تبدأ بلمسة واحدة، وتخسرها في عشرين ثانية، وتبدأ من جديد دون أن تقرأ شيئًا. لهذا يجاور كسّار الطوب لعبة تفادٍ وتجاورهما لعبة صبّ قهوة: المشترك بينها حلقة قصيرة ونتيجة، لا موضوع واحد."
+   },
+   {
+    "h": "كسّارات الطوب والكرات"
+   },
+   {
+    "p": "Breakit وBricks Breaker Deluxe وGalaxy Bricks الفكرة نفسها بثلاث سرعات: مضرب وكرة وجدار من المكعبات، والمهارة في الزاوية أكثر منها في سرعة اليد. وJust Bubbles تنقل الارتداد نفسه إلى شبكة ألوان. في كلها ينتهي المستوى باختفاء الجدار، ولذلك تقول الصفحة التحكم لتقرر قبل البدء هل يتبع المضرب الفأرة أم لوحة المفاتيح."
+   },
+   {
+    "h": "الجري والتفادي والقفز بمفتاح واحد"
+   },
+   {
+    "p": "Class Run وDroppy World وParkourCraft وTriangle Way ألعاب جري: الشخصية تتقدّم وحدها، والقرار هو متى تقفز أو تستدير. أما Dodge the Bull وDuckling Rush.io فتطلب العكس: أن تثبت وتقرأ التوقيت. وEpic Duck وTall and Rush لعبتان بمفتاح واحد، والضغطة كل المفردات، ولذلك هما أسهل بداية على الهاتف."
+   },
+   {
+    "h": "الرماية في خط الأركيد"
+   },
+   {
+    "p": "Strike Galaxy Attack وEvil Invader وGalactic Pixel Storm رماية فضاء بموجات وترقيات. وGuilty Sniper وParmesan Partisan لعبتا تصويب بهدف وطلقة محدودة. ووجودهما على رف الأركيد لا على رف الرماية سببه أن الجلسة قصيرة والنتيجة هي الهدف."
+   },
+   {
+    "h": "النقر والتعدين والآلات الصغيرة"
+   },
+   {
+    "p": "Cat Clicker وIdle Gold Miner تظل تعدّ وأنت بعيد، وهما اللعبتان الوحيدتان هنا التي تكافئان إغلاق التبويب. أما Gold Mine وFidget Spinner Mania وSpinRush وMini Springs وRolling Donut فالعكس: نقرة أو دورة أو ارتداد، والمتعة في مدة استمرار الشيء في الحركة."
+   },
+   {
+    "h": "ما تقوله الصفحة قبل أن تبدأ"
+   },
+   {
+    "p": "كل صفحة لعبة على هذا الرف تسرد التحكم في سطر واحد، وتضع علامة «كمبيوتر فقط» على ما يحتاج لوحة مفاتيح، فيعرف زائر الهاتف ذلك قبل اللمس. ولا واحدة منها تحتاج تنزيلًا أو حسابًا. وإذا بدأت اللعبة بإعلان فإنه يُغلق وحده، والصفحة تقول ذلك حيث جرّبناه."
+   }
+  ]
+ },
+ "fr/category/arcade/": {
+  "lang": "fr",
+  "lede": "186 jeux d'arcade, et cette étagère parle de la main : des parties courtes, des casse-briques, des esquives à un bouton et quelques clickers qui continuent de compter pendant que vous regardez. Rien à installer, et chaque page de jeu dit ce qu'il faut avant de lancer.",
+  "blocks": [
+   {
+    "h": "Ce que l'arcade veut dire sur cette étagère"
+   },
+   {
+    "p": "Ici l'arcade n'est pas un genre, c'est une durée. Des jeux qu'on lance d'un geste, qu'on perd en vingt secondes et qu'on reprend sans rien lire. C'est pour cela que le casse-briques voisine avec l'esquive et avec un jeu de café à verser : ce qu'ils partagent est une boucle courte et un score, pas un thème."
+   },
+   {
+    "h": "Casse-briques et balles"
+   },
+   {
+    "p": "Breakit, Bricks Breaker Deluxe et Galaxy Bricks sont la même idée à trois vitesses : une raquette, une balle et un mur de briques, et l'adresse tient à l'angle plus qu'au réflexe. Just Bubbles emmène ce rebond dans une grille de couleurs. Dans tous, le niveau se termine quand le mur disparaît, et la page donne les commandes pour savoir si la raquette suit la souris ou le clavier."
+   },
+   {
+    "h": "Courir, esquiver, sauter à un bouton"
+   },
+   {
+    "p": "Class Run, Droppy World, ParkourCraft et Triangle Way sont des jeux de course : le personnage avance seul et la décision est le moment du saut ou du virage. Dodge the Bull et Duckling Rush.io demandent l'inverse, rester en place et lire le rythme. Epic Duck et Tall and Rush tiennent à un seul bouton, ce qui en fait le point de départ le plus simple sur téléphone."
+   },
+   {
+    "h": "Le tir dans la ligne arcade"
+   },
+   {
+    "p": "Strike Galaxy Attack, Evil Invader et Galactic Pixel Storm sont des shoot'em up spatiaux à vagues et améliorations. Guilty Sniper et Parmesan Partisan sont des jeux de visée avec une cible et un tir compté. Ils sont sur l'étagère arcade et non sur celle du tir parce que la partie est courte et que le score est le but."
+   },
+   {
+    "h": "Clickers, mineurs et petites machines"
+   },
+   {
+    "p": "Cat Clicker et Idle Gold Miner continuent de compter quand vous partez : les seuls jeux d'ici qui récompensent la fermeture de l'onglet. Gold Mine, Fidget Spinner Mania, SpinRush, Mini Springs et Rolling Donut font l'inverse : un tap, une rotation ou un rebond, et le plaisir est de tenir le plus longtemps possible."
+   },
+   {
+    "h": "Ce que la page dit avant de commencer"
+   },
+   {
+    "p": "Chaque page de jeu de cette étagère donne les commandes en une ligne et marque « PC uniquement » celles qui demandent un clavier, pour que le visiteur sur téléphone le sache avant de toucher. Aucune n'exige de téléchargement ni de compte. Si un jeu s'ouvre sur une publicité, elle se ferme seule, et la page le dit là où nous l'avons testé."
+   }
+  ]
+ },
+ "category/puzzle/": {
+  "lang": "en",
+  "lede": "197 puzzle games, from 2048 and sudoku to water sorting, bridge building and a few board classics. The shelf rewards looking before tapping: most of these punish a fast hand and reward a second of thought.",
+  "blocks": [
+   {
+    "h": "What puzzle means on this shelf"
+   },
+   {
+    "p": "Puzzles here are turn-based or close to it. Nothing moves until you do, which is why the shelf works as well on a phone in a queue as at a desk. The games divide by what you are looking at: a number, a set of colours, a shape under gravity, or a room to get out of."
+   },
+   {
+    "h": "Numbers and grids"
+   },
+   {
+    "p": "2048, 2048 X2 Merge Blocks and 2048 Cube Merge Block are the same rule at three sizes: slide, merge equal tiles, do not fill the board. Sudoku 2026 and Sudoku Online are the classic grid with notes and checking. Magic 15 Puzzle, 10x10! Block Puzzle Classic and Block Puzzle are placement games where the board is the clock."
+   },
+   {
+    "h": "Sorting and pouring"
+   },
+   {
+    "p": "Water Sort, Ball Sort Puzzle Game, Goods Sort Puzzle and Hoop Sort Fever are the same mechanic with different objects: move one colour or one item at a time until every stack is single. Nuts And Bolts Screw Puzzle, Bolts and nuts and Hexa Stack Sort add screws and stacks, and the pages say plainly whether you tap or drag, because the two feel very different on a phone."
+   },
+   {
+    "h": "Physics and building"
+   },
+   {
+    "p": "Merge Shapes, Christmas Block Collapse and Wiggly Whirl are about weight and order: what falls, what fits, what collapses. Draw the Bridge and Portal Slingshot give you a pencil instead of a block, and the level is solved when the path holds. Landmine Cube asks you to remember which squares are safe."
+   },
+   {
+    "h": "Mazes, escapes and hidden things"
+   },
+   {
+    "p": "Arrow Maze 2026, Arrow Jam 3D and Arrow Escape are route puzzles: an arrow leaves only when the space ahead is free. Escape Tunnel Room and Room Sort - Floor Plan are about fitting a space rather than a shape. Fast Finders IO and One Odd Out are looking games, and they are the shortest sessions on the shelf."
+   },
+   {
+    "h": "Board classics"
+   },
+   {
+    "p": "Checkers Legend and the tic-tac-toe games are here because they are the oldest puzzles we publish: no timer, no reflexes, only the move. They are also the games where the page can tell you the rules in two lines, so read that line before you sit down against the computer."
+   }
+  ]
+ },
+ "ar/category/puzzle/": {
+  "lang": "ar",
+  "lede": "197 لعبة ألغاز، من 2048 والسودوكو إلى فرز الألوان وبناء الجسور وبعض ألعاب اللوح الكلاسيكية. الرف يكافئ النظر قبل اللمس: معظم ما فيه يعاقب اليد السريعة ويكافئ ثانية تفكير.",
+  "blocks": [
+   {
+    "h": "ماذا تعني الألغاز على هذا الرف"
+   },
+   {
+    "p": "الألغاز هنا تعتمد على الدور أو تقترب من ذلك. لا شيء يتحرك قبل أن تتحرك، ولهذا يناسب الرف الهاتف في صفّ انتظار كما يناسب المكتب. وتنقسم الألعاب بحسب ما تنظر إليه: رقم، أو مجموعة ألوان، أو شكل تحت الجاذبية، أو غرفة تريد الخروج منها."
+   },
+   {
+    "h": "الأرقام والشبكات"
+   },
+   {
+    "p": "2048 و2048 X2 Merge Blocks و2048 Cube Merge Block القاعدة نفسها بثلاثة أحجام: حرّك، وادمج المتساوي، ولا تملأ اللوح. وSudoku 2026 وSudoku Online الشبكة الكلاسيكية مع الملاحظات والتحقق. أما Magic 15 Puzzle و10x10! Block Puzzle Classic وBlock Puzzle فألعاب وضع القطع حيث اللوح هو الساعة."
+   },
+   {
+    "h": "الفرز والصبّ"
+   },
+   {
+    "p": "Water Sort وBall Sort Puzzle Game وGoods Sort Puzzle وHoop Sort Fever ميكانيكا واحدة بأشياء مختلفة: انقل لونًا أو عنصرًا واحدًا في المرة حتى يصبح كل كومة لونًا واحدًا. وتضيف Nuts And Bolts Screw Puzzle وBolts and nuts وHexa Stack Sort المسامير والأكوام، والصفحات تقول بصراحة هل تنقر أم تسحب، لأن الإحساس يختلف تمامًا على الهاتف."
+   },
+   {
+    "h": "الفيزياء والبناء"
+   },
+   {
+    "p": "Merge Shapes وChristmas Block Collapse وWiggly Whirl عن الثقل والترتيب: ما يسقط، وما يتّسع، وما ينهار. وDraw the Bridge وPortal Slingshot تعطيك قلمًا بدل القطعة، ويُحل المستوى حين يصمد المسار. أما Landmine Cube فيطلب أن تتذكّر أي المربعات آمن."
+   },
+   {
+    "h": "المتاهات والهروب والأشياء المخفية"
+   },
+   {
+    "p": "Arrow Maze 2026 وArrow Jam 3D وArrow Escape ألغاز مسار: السهم لا يخرج إلا إذا كان الفراغ أمامه خاليًا. وEscape Tunnel Room وRoom Sort - Floor Plan عن ملاءمة مساحة لا شكل. وFast Finders IO وOne Odd Out ألعاب نظر، وهي أقصر الجلسات على الرف."
+   },
+   {
+    "h": "ألعاب اللوح الكلاسيكية"
+   },
+   {
+    "p": "Checkers Legend وألعاب إكس أو موجودة لأنها أقدم ما ننشره من ألغاز: لا مؤقّت ولا ردّ فعل، بل النقلة وحدها. وهي أيضًا الألعاب التي تستطيع الصفحة أن تشرح قواعدها في سطرين، فاقرأ السطر قبل أن تجلس أمام الحاسوب."
+   }
+  ]
+ },
+ "fr/category/puzzle/": {
+  "lang": "fr",
+  "lede": "197 jeux de réflexion, du 2048 et du sudoku au tri de couleurs, à la construction de ponts et à quelques classiques de plateau. L'étagère récompense le regard avant le geste : la plupart punissent la main rapide et paient une seconde de réflexion.",
+  "blocks": [
+   {
+    "h": "Ce que veut dire réflexion ici"
+   },
+   {
+    "p": "Les jeux de cette étagère se jouent au tour ou presque. Rien ne bouge avant vous, et c'est pourquoi elle convient aussi bien sur un téléphone dans une file d'attente qu'au bureau. Ils se rangent selon ce qu'on regarde : un nombre, un jeu de couleurs, une forme sous la gravité, ou une pièce dont sortir."
+   },
+   {
+    "h": "Nombres et grilles"
+   },
+   {
+    "p": "2048, 2048 X2 Merge Blocks et 2048 Cube Merge Block sont la même règle en trois tailles : glisser, fusionner les cases égales, ne pas remplir la grille. Sudoku 2026 et Sudoku Online sont la grille classique avec notes et vérification. Magic 15 Puzzle, 10x10! Block Puzzle Classic et Block Puzzle sont des jeux de placement où la grille sert d'horloge."
+   },
+   {
+    "h": "Trier et verser"
+   },
+   {
+    "p": "Water Sort, Ball Sort Puzzle Game, Goods Sort Puzzle et Hoop Sort Fever sont un seul mécanisme avec des objets différents : déplacer une couleur ou un objet à la fois jusqu'à ce que chaque pile soit unique. Nuts And Bolts Screw Puzzle, Bolts and nuts et Hexa Stack Sort y ajoutent vis et piles, et les pages disent clairement si l'on tape ou si l'on glisse, parce que le geste n'a pas le même rendu sur téléphone."
+   },
+   {
+    "h": "Physique et construction"
+   },
+   {
+    "p": "Merge Shapes, Christmas Block Collapse et Wiggly Whirl parlent de poids et d'ordre : ce qui tombe, ce qui tient, ce qui s'effondre. Draw the Bridge et Portal Slingshot donnent un crayon au lieu d'une pièce, et le niveau est résolu quand le chemin tient. Landmine Cube demande de retenir quelles cases sont sûres."
+   },
+   {
+    "h": "Labyrinthes, évasions et objets cachés"
+   },
+   {
+    "p": "Arrow Maze 2026, Arrow Jam 3D et Arrow Escape sont des puzzles d'itinéraire : une flèche ne sort que si la case devant elle est libre. Escape Tunnel Room et Room Sort - Floor Plan tiennent à une surface plutôt qu'à une forme. Fast Finders IO et One Odd Out sont des jeux d'observation, et les parties les plus courtes de l'étagère."
+   },
+   {
+    "h": "Classiques de plateau"
+   },
+   {
+    "p": "Checkers Legend et les morpions sont là parce que ce sont les plus vieux jeux de réflexion que nous publions : pas de chrono, pas de réflexe, seulement le coup. Ce sont aussi ceux dont la page peut donner les règles en deux lignes, alors lisez cette ligne avant de vous asseoir devant l'ordinateur."
+   }
+  ]
  }
 }

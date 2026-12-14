@@ -1,268 +1,247 @@
 {
-  "slug": "robot-sumo",
-  "name": "Robot Sumo",
-  "publisher": "GameMonetize",
-  "category": "Sports",
-  "platform": "Computer",
-  "player_size": [
-    1280,
-    720
+ "slug": "robot-sumo",
+ "name": "Robot Sumo",
+ "publisher": "GameMonetize",
+ "category": "Sports",
+ "platform": "Computer",
+ "player_size": [
+  1280,
+  720
+ ],
+ "embed": "https://html5.gamemonetize.co/3kaekuvjomfuz2nuklakl88e3ki56upj/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/robot-sumo-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/robot-sumo-240.webp",
+  "120": "/assets/icons/v2/robot-sumo-120.webp"
+ },
+ "lede": {
+  "en": "Robot Sumo is a push-the-other-robot-out fighting game: pick a robot, charge a push, break a guard and win the round before the sixty seconds run out. Free in the browser.",
+  "ar": "Robot Sumo لعبة دفع وصراع: اختر روبوتًا، واشحن دفعتك، واكسر حارس الخصم، واربح الجولة قبل انتهاء الستين ثانية. مجانًا في المتصفح.",
+  "fr": "Robot Sumo est un jeu de poussée : choisissez un robot, chargez votre poussée, cassez la garde et gagnez la manche avant la fin des soixante secondes. Gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Keyboard or touch",
+   "WASD or the arrow keys to move, J or Space to push (hold to charge), K to dash, L to guard. On a phone in landscape the same moves sit on screen: a stick at the bottom left and GUARD, DASH and PUSH buttons at the bottom right."
   ],
-  "embed": "https://html5.gamemonetize.co/3kaekuvjomfuz2nuklakl88e3ki56upj/?gamedomain=https://boxgames.online/",
-  "og_image": "https://boxgames.online/assets/shots/robot-sumo-1-v1.webp",
-  "icon": {
-    "240": "/assets/icons/v2/robot-sumo-240.webp",
-    "120": "/assets/icons/v2/robot-sumo-120.webp"
+  "ar": [
+   "لوحة المفاتيح أو اللمس",
+   "WASD أو الأسهم للحركة، وJ أو المسافة للدفع (اضغط مطوّلًا للشحن)، وK للاندفاع، وL للحراسة. وعلى الهاتف في الوضع الأفقي تظهر نفس الأوامر على الشاشة: عصا تحكم أسفل اليسار، وأزرار GUARD وDASH وPUSH أسفل اليمين."
+  ],
+  "fr": [
+   "Clavier ou tactile",
+   "WASD ou les flèches pour se déplacer, J ou espace pour pousser (maintenir pour charger), K pour l'élan, L pour la garde. Sur téléphone en paysage, les mêmes commandes sont à l'écran : un stick en bas à gauche et les boutons GUARD, DASH et PUSH en bas à droite."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Robot Sumo: push the other robot out of the ring | Box Games",
+   "description": "A sumo fighting game with robots: seven fighters, six arenas, a chargeable push and a guard to break. Move, charge, dash and win the round. Free in the browser."
   },
-  "lede": {
-    "en": "Robot Sumo is a push-the-other-robot-out fighting game: pick a robot, charge a push, break a guard and win the round before the sixty seconds run out. Free in the browser.",
-    "ar": "Robot Sumo لعبة دفع وصراع: اختر روبوتًا، واشحن دفعتك، واكسر حارس الخصم، واربح الجولة قبل انتهاء الستين ثانية. مجانًا في المتصفح.",
-    "fr": "Robot Sumo est un jeu de poussée : choisissez un robot, chargez votre poussée, cassez la garde et gagnez la manche avant la fin des soixante secondes. Gratuit dans le navigateur."
+  "ar": {
+   "title": "Robot Sumo: ادفع الروبوت الآخر خارج الحلبة | Box Games",
+   "description": "لعبة صراع روبوتات: سبعة مقاتلين وست حلبات ودفعة قابلة للشحن وحارس يجب كسره. تحرّك واشحن واندفع واربح الجولة. مجانًا في المتصفح."
   },
-  "controls": {
-    "en": [
-      "Keyboard or touch",
-      "WASD or the arrow keys to move, J or Space to push (hold to charge), K to dash, L to guard. On a phone in landscape the same moves sit on screen: a stick at the bottom left and GUARD, DASH and PUSH buttons at the bottom right."
-    ],
-    "ar": [
-      "لوحة المفاتيح أو اللمس",
-      "WASD أو الأسهم للحركة، وJ أو المسافة للدفع (اضغط مطوّلًا للشحن)، وK للاندفاع، وL للحراسة. وعلى الهاتف في الوضع الأفقي تظهر نفس الأوامر على الشاشة: عصا تحكم أسفل اليسار، وأزرار GUARD وDASH وPUSH أسفل اليمين."
-    ],
-    "fr": [
-      "Clavier ou tactile",
-      "WASD ou les flèches pour se déplacer, J ou espace pour pousser (maintenir pour charger), K pour l'élan, L pour la garde. Sur téléphone en paysage, les mêmes commandes sont à l'écran : un stick en bas à gauche et les boutons GUARD, DASH et PUSH en bas à droite."
+  "fr": {
+   "title": "Robot Sumo : poussez l'autre robot hors du ring | Box Games",
+   "description": "Un jeu de sumo avec des robots : sept combattants, six arènes, une poussée chargeable et une garde à briser. Gratuit dans le navigateur."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Robot Sumo",
+    "p": [
+     "لعبة صراع روبوتات على حلبة سومو. أنت روبوت صغير، وأمامك روبوت آخر، والمطلوب أن تدفعه خارج الدائرة قبل أن ينتهي الوقت أو تنفد طاقتك. ليست لعبة ضرب بالمعنى المعتاد: لا يوجد سلاح ولا رصاص، بل وزن ودفع وتوقيت. الروبوتات مرسومة بأسلوب مكعّبات لطيف، والحلبة خشبية دائرية وحولها جمهور من روبوتات صغيرة ترفع أذرعها. تعمل في المتصفح على GameMonetize بلا تحميل."
     ]
-  },
-  "meta": {
-    "en": {
-      "title": "Robot Sumo: push the other robot out of the ring | Box Games",
-      "description": "A sumo fighting game with robots: seven fighters, six arenas, a chargeable push and a guard to break. Move, charge, dash and win the round. Free in the browser."
-    },
-    "ar": {
-      "title": "Robot Sumo: ادفع الروبوت الآخر خارج الحلبة | Box Games",
-      "description": "لعبة صراع روبوتات: سبعة مقاتلين وست حلبات ودفعة قابلة للشحن وحارس يجب كسره. تحرّك واشحن واندفع واربح الجولة. مجانًا في المتصفح."
-    },
-    "fr": {
-      "title": "Robot Sumo : poussez l'autre robot hors du ring | Box Games",
-      "description": "Un jeu de sumo avec des robots : sept combattants, six arènes, une poussée chargeable et une garde à briser. Gratuit dans le navigateur."
-    }
-  },
-  "article": {
-    "ar": [
-      {
-        "h2": "ما هي Robot Sumo",
-        "p": [
-          "لعبة صراع روبوتات على حلبة سومو. أنت روبوت صغير، وأمامك روبوت آخر، والمطلوب أن تدفعه خارج الدائرة قبل أن ينتهي الوقت أو تنفد طاقتك. ليست لعبة ضرب بالمعنى المعتاد: لا يوجد سلاح ولا رصاص، بل وزن ودفع وتوقيت. الروبوتات مرسومة بأسلوب مكعّبات لطيف، والحلبة خشبية دائرية وحولها جمهور من روبوتات صغيرة ترفع أذرعها. تعمل في المتصفح على GameMonetize بلا تحميل."
-        ]
-      },
-      {
-        "h2": "القائمة الرئيسية: تسعة أنماط",
-        "p": [
-          "أول ما تفتح اللعبة ترى شعار ROBOT SUMO في الأعلى، وعدّاد عملات في أعلى اليمين يبدأ من صفر، وتسع بطاقات كبيرة: CAMPAIGN وفيها 24 قتالًا و6 حلبات و6 زعماء، وTOURNAMENT وفيها ثلاث كؤوس وكأس لا نهائي، وBRAWL 4 أي أربعة روبوتات وفائز واحد، وSURVIVAL أي كم روبوتًا تستطيع دفعهم خارج الحلبة، وCHALLENGES وفيها تسع مهام خاصة، وWORKSHOP لترقية الروبوت، و2 PLAYERS للعب مع صديق، وHOW TO PLAY للتحكم والقواعد، وOPTIONS للصوت والرسوم والصعوبة. أي أن اللعبة تعلن حجمها قبل أن تبدأ."
-        ]
-      },
-      {
-        "h2": "اختيار الروبوت",
-        "p": [
-          "بعد اختيار CAMPAIGN تظهر شاشة «CHOOSE YOUR ROBOT»: صفّ من سبعة روبوتات بألوان مختلفة، أولها BOLTO محدّد بإطار ذهبي. تحت الصف بطاقة إحصاءات باسم الروبوت وفيها ثلاثة أشرطة: POWER وSPEED وWEIGHT، وكلها تظهر مقدار ما يمتلكه الروبوت من قوة وسرعة ووزن. تحتها زرّا BACK وOK!. الوزن هنا ليس رقمًا للزينة: في السومو من يكون أثقل يدفع أكثر، ومن يكون أخف يتحرك أسرع، فالاختيار يحدّد أسلوب لعبك من أول ثانية."
-        ]
-      },
-      {
-        "h2": "خريطة الحملة والحلبات الست",
-        "p": [
-          "شاشة الحملة تعرض «★ 0/72» أي أن مجموع النجوم اثنتان وسبعون، وستة أعمدة لكل حلبة: DOHYO وهي الحلبة الكلاسيكية، وTOKYO ROOFTOP بسطحها وعواصفها، وFROZEN LAKE بجليدها الزلق، وVOLCANO حيث تتصدّع الحلبة وتتحوّل إلى حمم، وMAGNET JUNKYARD حيث يتساقط الخردة ويجذب مغناطيس كبير، وSPACE STATION بجاذبية ضعيفة تجعل الطيران خارج الحلبة سهلًا. تحت كل حلبة صفوف STAGE 1 و2 و3 ثم BRAWL ثم BOSS، والمفتوح في البداية هو STAGE 1 وحده."
-        ]
-      },
-      {
-        "h2": "أهداف الجولة الواحدة",
-        "p": [
-          "قبل القتال يعرض الصندوق السفلي اسم المرحلة وخصمها: «STAGE 1 - DOHYO vs BOLTO»، وتحتها ثلاثة أهداف: الفوز بالقتال، والفوز من دون أن تخسر جولة، والفوز في أقل من أربعين ثانية من القتال، ومكافأة 60 عملة. هذا يعني أن اللعبة تقيس أكثر من الفوز: تقيس السرعة والنظافة. وإلى يمين الصندوق زر WORKSHOP لترقية الروبوت، وزر JONOKUCHI ومكتوب تحته أن الترقية في الرتبة تأتي بالتغلّب على الزعماء الستة."
-        ]
-      },
-      {
-        "h2": "داخل الحلبة: ما على الشاشة",
-        "p": [
-          "في القتال يظهر أعلى اليسار اسمك BOLTO وشريط صحّة ملوّن من الأحمر إلى الأخضر، وتحته شريط SUPER، ودائرتان صغيرتان تدلّان على الجولات. وفي أعلى اليمين الخصم CPU RUSTY بالشريطين نفسيهما. في الوسط «STAGE 1 - ROUND 1» والعدّاد 60 يبدأ وينزل، وزر توقف تحته. وعلى أرض الحلبة روبوت الحكم يقف في المنتصف، وكل روبوت له دائرة ملوّنة تحت قدميه: زرقاء لك وحمراء للخصم. وأسفل الشاشة سطر التحكم كاملًا."
-        ]
-      },
-      {
-        "h2": "التحكم: أربعة أوامر وتوقيت",
-        "p": [
-          "السطر أسفل الشاشة يقول: «WASD / ARROWS move  J / SPACE push (hold = charge)  K dash  L guard»، وتحته «Hold PUSH and release: MEGA PUSH breaks the guard». أي أن الحركة بالأسهم، والدفع بمفتاح J أو المسافة، والضغط المطوّل يشحن الدفعة، وK اندفاع سريع، وL حارس يصدّ. والقاعدة الأهم: الدفعة المشحونة الكاملة تسمى MEGA PUSH وتكسر حارس الخصم، أي أن اللعبة تكافئ من يصبر على الشحن في اللحظة الصحيحة لا من يضغط بسرعة."
-        ]
-      },
-      {
-        "h2": "ما فعلته في أول جولة",
-        "p": [
-          "بعد الضغط على STAGE 1 بدأ القتال بالعدّاد 60 وظهر الخصم CPU RUSTY. ضغطت السهم الأيمن ثماني مرات فتحرّك BOLTO إلى الأمام حتى لمس الخصم، واقتربت الكاميرا وتلاصق الروبوتان في المنتصف والعدّاد عند 58. هذا يعطي فكرة واضحة عن اللعبة: المسافة قصيرة، والالتحام يحدث في ثوانٍ، وما يبقى بعد ذلك هو الشحن والدفع والحراسة. لم أكمل الجولة إلى نهايتها في هذه الجلسة، فلا أدّعي نتيجة القتال."
-        ]
-      },
-      {
-        "h2": "لمن تناسب هذه اللعبة",
-        "p": [
-          "تناسب من يحب ألعاب الصراع القصيرة التي تُحسم بالتوقيت، ومن يريد لعبة يفهمها من أول شاشة. لا تناسب من يبحث عن قصة أو ألغاز أو لعب فردي هادئ، لأن كل شيء فيها مواجهة. بتشتغل بالكيبورد أو باللمس، فالأوامر أربعة مفاتيح، وعلى الهاتف في الوضع الأفقي تظهر عصا تحكم أسفل اليسار وأزرار GUARD وDASH وPUSH أسفل اليمين، والوضع الأفقي ضروري لأن الحلبة والحلبات الجانبية تمتد عرضًا."
-        ]
-      },
-      {
-        "h2": "تفاصيل قبل أن تبدأ",
-        "p": [
-          "الناشر GameMonetize، ومقاس الإطار 1280×720، واللعبة تعمل في المتصفح بلا تحميل. عدّاد العملات يبدأ من صفر، والنجوم في الحملة من 0/72، وأول مكافأة 60 عملة على المرحلة الأولى. الجولة الواحدة مدتها ستون ثانية، ولكل مقاتل جولتان في العدّاد الصغير أعلى الشاشة، وأمامك ثلاثة أهداف في كل مرحلة لا هدف واحد. الإعلان يظهر قبل التحميل، وبعده تصل إلى القائمة الرئيسية مباشرة."
-        ]
-      },
-      {
-        "h2": "اقرأ شروط الحلبة قبل اختيار المحاولة",
-        "p": [
-          "تعرض خريطة الحملة النجوم في أعلى الشاشة، لكن تفاصيل المرحلة تظهر في البطاقة التي تحدد خصمك ومكافأتك. في الحلبة الأولى ظهرت مكافأة قدرها ستون عملة مع ثلاثة أهداف. اقرأها قبل البدء، لأن الفوز في الجولة ليس هو نفسه تحقيق كل الشروط المكتوبة في البطاقة. عند الدخول تحوّل المشهد إلى مواجهة BOLTO وRUSTY، وبدأ المؤقت من ستين ثانية. ضغطت سهم اليمين عدة مرات حتى اقترب الروبوتان وتغيّر موضع الكاميرا. لم أُكمل الجولة، لكن هذا يكفي لتمييز شاشة اختيار المرحلة عن الحلبة التي تتحرك فيها الشخصية فعلًا."
-        ]
-      }
-    ],
-    "en": [
-      {
-        "h2": "What Robot Sumo is",
-        "p": [
-          "A robot fighting game set on a sumo ring. You are one small robot, another stands opposite you, and the job is to push it out of the circle before the clock runs out or your health does. There is no weapon and no shooting, only weight, push and timing. The robots are built from friendly blocks, the ring is a wooden circle, and a crowd of little robots waves its arms around it. It runs in the browser on GameMonetize with no download.",
-          "The whole game is a shoving match with a guard, a dash and a chargeable push, so the player who reads the timing wins rather than the one who presses fastest."
-        ]
-      },
-      {
-        "h2": "The main menu, nine modes",
-        "p": [
-          "The first screen carries the ROBOT SUMO logo, a coin counter at zero and nine large cards: CAMPAIGN with 24 fights, 6 arenas and 6 bosses; TOURNAMENT with 3 cups plus an ENDLESS CUP; BRAWL 4, four robots and one winner; SURVIVAL, how many can you push out; CHALLENGES with 9 special challenges; WORKSHOP to upgrade your robot; 2 PLAYERS for a friend; HOW TO PLAY for controls and rules; and OPTIONS for sound, graphics and difficulty. The menu states the size of the game before you start."
-        ]
-      },
-      {
-        "h2": "Choosing a robot",
-        "p": [
-          "CAMPAIGN opens a «CHOOSE YOUR ROBOT» screen: a row of seven robots in different colours, the first one BOLTO framed in gold. Under the row sits a stats card with three bars, POWER, SPEED and WEIGHT. Those bars are not decoration: in sumo the heavier fighter pushes harder and the lighter one moves faster, so the pick sets your style from the first second. A BACK button and an OK! button close the screen, and OK! starts the campaign map."
-        ]
-      },
-      {
-        "h2": "The campaign map and its six arenas",
-        "p": [
-          "The campaign screen reads «★ 0/72», so the full set is seventy-two stars, across six arena columns: DOHYO, the classic ring; TOKYO ROOFTOP with thunderstorms and wind gusts; FROZEN LAKE with slippery ice; VOLCANO, where the ring crumbles into lava; MAGNET JUNKYARD with falling scrap and a giant magnet; and SPACE STATION, where low gravity makes it easy to fly out. Under each arena run the rows STAGE 1, 2 and 3, then BRAWL, then BOSS. Only STAGE 1 is open at the start."
-        ]
-      },
-      {
-        "h2": "The objectives of a single stage",
-        "p": [
-          "Before the fight, a panel names the stage and its opponent: «STAGE 1 - DOHYO vs BOLTO», with three objectives underneath, win the fight, win without losing a round, and win in under 40 seconds of fighting, plus a 60 coin reward. So the game measures more than a win, it measures speed and cleanliness. To the right sit WORKSHOP for upgrades and JONOKUCHI, whose caption says the rank comes from beating all six bosses. The arena column above is the map, and the panel is the contract for the fight you are about to take."
-        ]
-      },
-      {
-        "h2": "Inside the ring, and how the fight went",
-        "p": [
-          "During the fight your name BOLTO sits top left with a health bar running red to green, a SUPER meter under it and two small pips for rounds; CPU RUSTY mirrors it on the right. The centre reads «STAGE 1 - ROUND 1» over a 60 second counter with a pause button. A referee robot stands in the middle of the ring and each fighter has a coloured circle at its feet, blue for you and red for the opponent. The control line runs along the bottom: «WASD / ARROWS move  J / SPACE push (hold = charge)  K dash  L guard», and under it «Hold PUSH and release: MEGA PUSH breaks the guard». Eight presses of the right arrow walked BOLTO into contact with the CPU, the camera closed in and the two robots grappled at the centre with the clock at 58. The distance is short and contact comes within seconds; what follows is charging, pushing and guarding. I did not finish the round in this session, so I make no claim about the result."
-        ]
-      },
-      {
-        "h2": "Practise reaching the other robot first",
-        "p": [
-          "The first campaign fight opens with sixty seconds and both robots visible, your BOLTO on one side and CPU RUSTY on the other. Eight presses of the right arrow brought them into contact in my session, and the camera tightened with the clock at 58. This is a useful way to get used to the controls: move into range first, then try the push while watching the distance between the two robots. The on-screen guide distinguishes a normal push from holding and releasing for a charged push. It specifically says the charged version can break a guard, so watch what the opponent is doing before you choose between them."
-        ]
-      }
-    ],
-    "fr": [
-      {
-        "h2": "Ce qu'est Robot Sumo",
-        "p": [
-          "Un jeu de combat de robots sur un ring de sumo. Vous êtes un petit robot, un autre vous fait face, et il faut le pousser hors du cercle avant la fin du chrono ou de votre jauge de vie. Pas d'arme ni de tir, seulement du poids, de la poussée et du timing. Les robots sont faits de blocs sympathiques, le ring est un cercle de bois et une foule de petits robots agite les bras autour. Le jeu tourne dans le navigateur sur GameMonetize, sans téléchargement.",
-          "Tout est une poussée avec garde, élan et charge : celui qui lit le timing gagne, pas celui qui appuie le plus vite."
-        ]
-      },
-      {
-        "h2": "Le menu principal, neuf modes",
-        "p": [
-          "Le premier écran porte le logo ROBOT SUMO, un compteur de pièces à zéro et neuf grandes cartes : CAMPAIGN avec 24 combats, 6 arènes et 6 boss ; TOURNAMENT avec 3 coupes plus une ENDLESS CUP ; BRAWL 4, quatre robots et un vainqueur ; SURVIVAL, combien pouvez-vous en pousser dehors ; CHALLENGES avec 9 défis spéciaux ; WORKSHOP pour améliorer le robot ; 2 PLAYERS pour jouer à deux ; HOW TO PLAY pour les commandes et les règles ; et OPTIONS pour le son, les graphismes et la difficulté. Le menu annonce la taille du jeu avant de commencer."
-        ]
-      },
-      {
-        "h2": "Choisir son robot",
-        "p": [
-          "CAMPAIGN ouvre un écran « CHOOSE YOUR ROBOT » : une rangée de sept robots de couleurs différentes, le premier, BOLTO, encadré d'or. Sous la rangée, une carte de statistiques avec trois barres, POWER, SPEED et WEIGHT. Ces barres ne sont pas décoratives : au sumo le plus lourd pousse plus fort et le plus léger se déplace plus vite, donc le choix fixe votre style dès la première seconde. Un bouton BACK et un bouton OK! ferment l'écran, et OK! lance la carte de campagne."
-        ]
-      },
-      {
-        "h2": "La carte de campagne et ses six arènes",
-        "p": [
-          "L'écran de campagne affiche « ★ 0/72 » : l'ensemble compte soixante-douze étoiles, réparties en six colonnes d'arènes : DOHYO, le ring classique ; TOKYO ROOFTOP avec ses orages et ses rafales ; FROZEN LAKE et sa glace glissante ; VOLCANO où le ring se fissure en lave ; MAGNET JUNKYARD avec la ferraille qui tombe et un aimant géant ; et SPACE STATION, où la faible gravité facilite l'expulsion. Sous chaque arène courent les lignes STAGE 1, 2 et 3, puis BRAWL, puis BOSS. Seul STAGE 1 est ouvert au départ."
-        ]
-      },
-      {
-        "h2": "Les objectifs d'une manche",
-        "p": [
-          "Avant le combat, un panneau nomme l'étape et son adversaire : « STAGE 1 - DOHYO vs BOLTO », avec trois objectifs en dessous, gagner le combat, gagner sans perdre de manche et gagner en moins de quarante secondes de combat, plus une récompense de 60 pièces. Le jeu mesure donc plus qu'une victoire : la vitesse et la propreté. À droite se trouvent WORKSHOP pour les améliorations et JONOKUCHI, dont la légende dit que le rang s'obtient en battant les six boss."
-        ]
-      },
-      {
-        "h2": "Dans le ring, et comment s'est passée la manche",
-        "p": [
-          "Pendant le combat, votre nom BOLTO est en haut à gauche avec une barre de vie du rouge au vert, une jauge SUPER en dessous et deux pastilles de manche ; CPU RUSTY reprend les mêmes éléments à droite. Au centre, « STAGE 1 - ROUND 1 » au-dessus d'un compteur de 60 secondes et d'un bouton pause. Un robot arbitre se tient au milieu du ring et chaque combattant a un cercle coloré aux pieds, bleu pour vous, rouge pour l'adversaire. La ligne de commandes court en bas : « WASD / ARROWS move  J / SPACE push (hold = charge)  K dash  L guard », et dessous « Hold PUSH and release: MEGA PUSH breaks the guard ». Huit appuis sur la flèche droite ont amené BOLTO au contact du CPU, la caméra s'est rapprochée et les deux robots se sont accrochés au centre avec le chrono à 58. La distance est courte et le contact arrive en quelques secondes ; ensuite viennent la charge, la poussée et la garde. Je n'ai pas terminé la manche dans cette session, donc je ne prétends rien sur le résultat."
-        ]
-      },
-      {
-        "h2": "Entrer dans la portée de la poussée",
-        "p": [
-          "Le premier combat de la campagne affiche soixante secondes et présente les deux robots : BOLTO pour le joueur, RUSTY pour l'ordinateur. Dans mon essai, huit pressions sur la flèche droite ont suffi pour les rapprocher, et la caméra s'est resserrée alors qu'il restait 58 secondes. Pour prendre vos marques, commencez par observer la distance qui les sépare, puis essayez la poussée une fois au contact.",
-          "Le bandeau des commandes distingue une pression simple d'une pression maintenue puis relâchée. Il précise que la poussée chargée peut briser la garde. Au lieu d'utiliser systématiquement le même geste, regardez la position du robot adverse et l'espace qui reste derrière le vôtre avant de choisir."
-        ]
-      }
+   },
+   {
+    "h2": "القائمة الرئيسية: تسعة أنماط",
+    "p": [
+     "أول ما تفتح اللعبة ترى شعار ROBOT SUMO في الأعلى، وعدّاد عملات في أعلى اليمين يبدأ من صفر، وتسع بطاقات كبيرة: CAMPAIGN وفيها 24 قتالًا و6 حلبات و6 زعماء، وTOURNAMENT وفيها ثلاث كؤوس وكأس لا نهائي، وBRAWL 4 أي أربعة روبوتات وفائز واحد، وSURVIVAL أي كم روبوتًا تستطيع دفعهم خارج الحلبة، وCHALLENGES وفيها تسع مهام خاصة، وWORKSHOP لترقية الروبوت، و2 PLAYERS للعب مع صديق، وHOW TO PLAY للتحكم والقواعد، وOPTIONS للصوت والرسوم والصعوبة. أي أن اللعبة تعلن حجمها قبل أن تبدأ."
     ]
-  },
-  "faq": {
-    "en": [
-      [
-        "Is Robot Sumo free?",
-        "Yes, it plays free in the browser on Box Games with no download and no account."
-      ],
-      [
-        "What are the controls?",
-        "WASD or the arrows to move, J or Space to push (hold to charge), K to dash and L to guard."
-      ],
-      [
-        "What is a MEGA PUSH?",
-        "A push you charge by holding the push key and release, which breaks the opponent's guard, as the on-screen line says."
-      ],
-      [
-        "How long is a round?",
-        "The round counter starts at 60 seconds, and one of the objectives is to win in under 40 seconds of fighting."
-      ]
-    ],
-    "ar": [
-      [
-        "هل Robot Sumo مجانية؟",
-        "نعم، تُلاعب مجانًا في المتصفح على Box Games بلا تحميل ولا حساب."
-      ],
-      [
-        "ما التحكم؟",
-        "WASD أو الأسهم للحركة، وJ أو المسافة للدفع (مع الضغط المطوّل للشحن)، وK للاندفاع، وL للحراسة."
-      ],
-      [
-        "ما هي MEGA PUSH؟",
-        "دفعة تشحنها بالضغط المطوّل ثم تُطلقها، وهي تكسر حارس الخصم كما يقول السطر على الشاشة."
-      ],
-      [
-        "كم مدة الجولة؟",
-        "عدّاد الجولة يبدأ من 60 ثانية، وأحد الأهداف أن تفوز في أقل من 40 ثانية من القتال."
-      ]
-    ],
-    "fr": [
-      [
-        "Robot Sumo est-il gratuit ?",
-        "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
-      ],
-      [
-        "Quelles sont les commandes ?",
-        "WASD ou les flèches pour se déplacer, J ou espace pour pousser (maintenir pour charger), K pour l'élan et L pour la garde."
-      ],
-      [
-        "Qu'est-ce qu'un MEGA PUSH ?",
-        "Une poussée chargée en maintenant la touche puis relâchée, qui brise la garde de l'adversaire, comme l'indique la ligne à l'écran."
-      ],
-      [
-        "Combien de temps dure une manche ?",
-        "Le compteur part de 60 secondes, et l'un des objectifs est de gagner en moins de 40 secondes de combat."
-      ]
+   },
+   {
+    "h2": "اختيار الروبوت",
+    "p": [
+     "بعد اختيار CAMPAIGN تظهر شاشة «CHOOSE YOUR ROBOT»: صفّ من سبعة روبوتات بألوان مختلفة، أولها BOLTO محدّد بإطار ذهبي. تحت الصف بطاقة إحصاءات باسم الروبوت وفيها ثلاثة أشرطة: POWER وSPEED وWEIGHT، وكلها تظهر مقدار ما يمتلكه الروبوت من قوة وسرعة ووزن. تحتها زرّا BACK وOK!. الوزن هنا ليس رقمًا للزينة: في السومو من يكون أثقل يدفع أكثر، ومن يكون أخف يتحرك أسرع، فالاختيار يحدّد أسلوب لعبك من أول ثانية."
     ]
-  },
-  "notes": "Facts from real play on the GameMonetize embed (13 Dec 2026): the main menu shows the ROBOT SUMO logo, a coin counter at 0 and nine mode cards (CAMPAIGN '24 fights, 6 arenas, 6 bosses', TOURNAMENT '3 cups + the ENDLESS CUP', BRAWL 4, SURVIVAL, CHALLENGES '9 special challenges', WORKSHOP, 2 PLAYERS, HOW TO PLAY, OPTIONS) over a sumo ring with a robot crowd. CAMPAIGN opened 'CHOOSE YOUR ROBOT' with seven robots (BOLTO selected) and a POWER / SPEED / WEIGHT stat card plus BACK and OK!. OK! opened the campaign map: '★ 0/72', six arena columns (DOHYO, TOKYO ROOFTOP, FROZEN LAKE, VOLCANO, MAGNET JUNKYARD, SPACE STATION) with STAGE 1-3 / BRAWL / BOSS rows, and a panel reading 'STAGE 1 - DOHYO vs BOLTO' with three objectives and 60 coins, plus MENU, JONOKUCHI and WORKSHOP buttons. STAGE 1 started the fight: 'STAGE 1 - ROUND 1', 60 second counter, BOLTO vs CPU RUSTY health and SUPER bars, round pips, a referee robot, and the control line 'WASD / ARROWS move  J / SPACE push (hold = charge)  K dash  L guard' with 'Hold PUSH and release: MEGA PUSH breaks the guard'. Eight right-arrow presses walked BOLTO into contact with the CPU and the camera zoomed in at 58 seconds. The round was not finished. Live title read from the embed itself: 'Robot Sumo'."
+   },
+   {
+    "h2": "خريطة الحملة والحلبات الست",
+    "p": [
+     "شاشة الحملة تعرض «★ 0/72» أي أن مجموع النجوم اثنتان وسبعون، وستة أعمدة لكل حلبة: DOHYO وهي الحلبة الكلاسيكية، وTOKYO ROOFTOP بسطحها وعواصفها، وFROZEN LAKE بجليدها الزلق، وVOLCANO حيث تتصدّع الحلبة وتتحوّل إلى حمم، وMAGNET JUNKYARD حيث يتساقط الخردة ويجذب مغناطيس كبير، وSPACE STATION بجاذبية ضعيفة تجعل الطيران خارج الحلبة سهلًا. تحت كل حلبة صفوف STAGE 1 و2 و3 ثم BRAWL ثم BOSS، والمفتوح في البداية هو STAGE 1 وحده."
+    ]
+   },
+   {
+    "h2": "أهداف الجولة الواحدة",
+    "p": [
+     "قبل القتال يعرض الصندوق السفلي اسم المرحلة وخصمها: «STAGE 1 - DOHYO vs BOLTO»، وتحتها ثلاثة أهداف: الفوز بالقتال، والفوز من دون أن تخسر جولة، والفوز في أقل من أربعين ثانية من القتال، ومكافأة 60 عملة. هذا يعني أن اللعبة تقيس أكثر من الفوز: تقيس السرعة والنظافة. وإلى يمين الصندوق زر WORKSHOP لترقية الروبوت، وزر JONOKUCHI ومكتوب تحته أن الترقية في الرتبة تأتي بالتغلّب على الزعماء الستة."
+    ]
+   },
+   {
+    "h2": "داخل الحلبة: الشاشة والتحكم وأول تلامس",
+    "p": [
+     "أثناء القتال يظهر اسمك BOLTO أعلى اليسار مع شريط حياة وعدّاد SUPER، والخصم CPU RUSTY على اليمين، وفي الوسط «STAGE 1 - ROUND 1» فوق عدّاد 60 ثانية وزر إيقاف، والحكم يقف في وسط الحلبة ولكل روبوت دائرة ملوّنة عند قدميه.",
+     "وسطر التحكم أسفل الشاشة: «WASD / ARROWS move  J / SPACE push (hold = charge)  K dash  L guard»، وتحته أن الدفعة المشحونة MEGA PUSH تكسر حارس الخصم.",
+     "ثماني ضغطات على سهم اليمين أوصلت BOLTO إلى التلامس، فاقتربت الكاميرا وتشابك الروبوتان في الوسط والمؤقّت عند 58. المسافة قصيرة والالتحام يحدث في ثوانٍ، فادخل المدى أولًا وراقب المساحة خلفك ثم اختر بين دفعة عادية ومشحونة. لم أكمل الجولة في هذه الجلسة، فلا أدّعي نتيجة القتال."
+    ]
+   },
+   {
+    "h2": "لمن تناسب هذه اللعبة",
+    "p": [
+     "تناسب من يحب ألعاب الصراع القصيرة التي تُحسم بالتوقيت، ومن يريد لعبة يفهمها من أول شاشة. لا تناسب من يبحث عن قصة أو ألغاز أو لعب فردي هادئ، لأن كل شيء فيها مواجهة. بتشتغل بالكيبورد أو باللمس، فالأوامر أربعة مفاتيح، وعلى الهاتف في الوضع الأفقي تظهر عصا تحكم أسفل اليسار وأزرار GUARD وDASH وPUSH أسفل اليمين، والوضع الأفقي ضروري لأن الحلبة والحلبات الجانبية تمتد عرضًا."
+    ]
+   },
+   {
+    "h2": "تفاصيل قبل أن تبدأ",
+    "p": [
+     "الناشر GameMonetize، ومقاس الإطار 1280×720، واللعبة تعمل في المتصفح بلا تحميل. عدّاد العملات يبدأ من صفر، والنجوم في الحملة من 0/72، وأول مكافأة 60 عملة على المرحلة الأولى. الجولة الواحدة مدتها ستون ثانية، ولكل مقاتل جولتان في العدّاد الصغير أعلى الشاشة، وأمامك ثلاثة أهداف في كل مرحلة لا هدف واحد. الإعلان يظهر قبل التحميل، وبعده تصل إلى القائمة الرئيسية مباشرة."
+    ]
+   },
+   {
+    "h2": "اقرأ شروط الحلبة قبل اختيار المحاولة",
+    "p": [
+     "تعرض خريطة الحملة النجوم في أعلى الشاشة، لكن تفاصيل المرحلة تظهر في البطاقة التي تحدد خصمك ومكافأتك. في الحلبة الأولى ظهرت مكافأة قدرها ستون عملة مع ثلاثة أهداف. اقرأها قبل البدء، لأن الفوز في الجولة ليس هو نفسه تحقيق كل الشروط المكتوبة في البطاقة. عند الدخول تحوّل المشهد إلى مواجهة BOLTO وRUSTY، وبدأ المؤقت من ستين ثانية. ضغطت سهم اليمين عدة مرات حتى اقترب الروبوتان وتغيّر موضع الكاميرا. لم أُكمل الجولة، لكن هذا يكفي لتمييز شاشة اختيار المرحلة عن الحلبة التي تتحرك فيها الشخصية فعلًا."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Robot Sumo is",
+    "p": [
+     "A robot fighting game set on a sumo ring. You are one small robot, another stands opposite you, and the job is to push it out of the circle before the clock runs out or your health does. There is no weapon and no shooting, only weight, push and timing. The robots are built from friendly blocks, the ring is a wooden circle, and a crowd of little robots waves its arms around it. It runs in the browser on GameMonetize with no download.",
+     "The whole game is a shoving match with a guard, a dash and a chargeable push, so the player who reads the timing wins rather than the one who presses fastest."
+    ]
+   },
+   {
+    "h2": "The main menu, nine modes",
+    "p": [
+     "The first screen carries the ROBOT SUMO logo, a coin counter at zero and nine large cards: CAMPAIGN with 24 fights, 6 arenas and 6 bosses; TOURNAMENT with 3 cups plus an ENDLESS CUP; BRAWL 4, four robots and one winner; SURVIVAL, how many can you push out; CHALLENGES with 9 special challenges; WORKSHOP to upgrade your robot; 2 PLAYERS for a friend; HOW TO PLAY for controls and rules; and OPTIONS for sound, graphics and difficulty. The menu states the size of the game before you start."
+    ]
+   },
+   {
+    "h2": "Choosing a robot",
+    "p": [
+     "CAMPAIGN opens a «CHOOSE YOUR ROBOT» screen: a row of seven robots in different colours, the first one BOLTO framed in gold. Under the row sits a stats card with three bars, POWER, SPEED and WEIGHT. Those bars are not decoration: in sumo the heavier fighter pushes harder and the lighter one moves faster, so the pick sets your style from the first second. A BACK button and an OK! button close the screen, and OK! starts the campaign map."
+    ]
+   },
+   {
+    "h2": "The campaign map and its six arenas",
+    "p": [
+     "The campaign screen reads «★ 0/72», so the full set is seventy-two stars, across six arena columns: DOHYO, the classic ring; TOKYO ROOFTOP with thunderstorms and wind gusts; FROZEN LAKE with slippery ice; VOLCANO, where the ring crumbles into lava; MAGNET JUNKYARD with falling scrap and a giant magnet; and SPACE STATION, where low gravity makes it easy to fly out. Under each arena run the rows STAGE 1, 2 and 3, then BRAWL, then BOSS. Only STAGE 1 is open at the start."
+    ]
+   },
+   {
+    "h2": "The objectives of a single stage",
+    "p": [
+     "Before the fight, a panel names the stage and its opponent: «STAGE 1 - DOHYO vs BOLTO», with three objectives underneath, win the fight, win without losing a round, and win in under 40 seconds of fighting, plus a 60 coin reward. So the game measures more than a win, it measures speed and cleanliness. To the right sit WORKSHOP for upgrades and JONOKUCHI, whose caption says the rank comes from beating all six bosses. The arena column above is the map, and the panel is the contract for the fight you are about to take."
+    ]
+   },
+   {
+    "h2": "Inside the ring: the screen, the controls and the first contact",
+    "p": [
+     "During the fight your name BOLTO sits top left with a health bar running red to green, a SUPER meter under it and two small pips for rounds; CPU RUSTY mirrors it on the right. The centre reads «STAGE 1 - ROUND 1» over a 60 second counter with a pause button, a referee robot stands in the middle of the ring, and each fighter has a coloured circle at its feet, blue for you and red for the opponent. The control line runs along the bottom: «WASD / ARROWS move  J / SPACE push (hold = charge)  K dash  L guard», and under it «Hold PUSH and release: MEGA PUSH breaks the guard».",
+     "Eight presses of the right arrow walked BOLTO into contact with the CPU, the camera closed in and the two robots grappled at the centre with the clock at 58. The distance is short and contact comes within seconds, so the useful habit is to move into range first, watch the space behind your own robot, and only then choose between a plain push and a charged one that can break a guard. I did not finish the round in this session, so I make no claim about the result."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Robot Sumo",
+    "p": [
+     "Un jeu de combat de robots sur un ring de sumo. Vous êtes un petit robot, un autre vous fait face, et il faut le pousser hors du cercle avant la fin du chrono ou de votre jauge de vie. Pas d'arme ni de tir, seulement du poids, de la poussée et du timing. Les robots sont faits de blocs sympathiques, le ring est un cercle de bois et une foule de petits robots agite les bras autour. Le jeu tourne dans le navigateur sur GameMonetize, sans téléchargement.",
+     "Tout est une poussée avec garde, élan et charge : celui qui lit le timing gagne, pas celui qui appuie le plus vite."
+    ]
+   },
+   {
+    "h2": "Le menu principal, neuf modes",
+    "p": [
+     "Le premier écran porte le logo ROBOT SUMO, un compteur de pièces à zéro et neuf grandes cartes : CAMPAIGN avec 24 combats, 6 arènes et 6 boss ; TOURNAMENT avec 3 coupes plus une ENDLESS CUP ; BRAWL 4, quatre robots et un vainqueur ; SURVIVAL, combien pouvez-vous en pousser dehors ; CHALLENGES avec 9 défis spéciaux ; WORKSHOP pour améliorer le robot ; 2 PLAYERS pour jouer à deux ; HOW TO PLAY pour les commandes et les règles ; et OPTIONS pour le son, les graphismes et la difficulté. Le menu annonce la taille du jeu avant de commencer."
+    ]
+   },
+   {
+    "h2": "Choisir son robot",
+    "p": [
+     "CAMPAIGN ouvre un écran « CHOOSE YOUR ROBOT » : une rangée de sept robots de couleurs différentes, le premier, BOLTO, encadré d'or. Sous la rangée, une carte de statistiques avec trois barres, POWER, SPEED et WEIGHT. Ces barres ne sont pas décoratives : au sumo le plus lourd pousse plus fort et le plus léger se déplace plus vite, donc le choix fixe votre style dès la première seconde. Un bouton BACK et un bouton OK! ferment l'écran, et OK! lance la carte de campagne."
+    ]
+   },
+   {
+    "h2": "La carte de campagne et ses six arènes",
+    "p": [
+     "L'écran de campagne affiche « ★ 0/72 » : l'ensemble compte soixante-douze étoiles, réparties en six colonnes d'arènes : DOHYO, le ring classique ; TOKYO ROOFTOP avec ses orages et ses rafales ; FROZEN LAKE et sa glace glissante ; VOLCANO où le ring se fissure en lave ; MAGNET JUNKYARD avec la ferraille qui tombe et un aimant géant ; et SPACE STATION, où la faible gravité facilite l'expulsion. Sous chaque arène courent les lignes STAGE 1, 2 et 3, puis BRAWL, puis BOSS. Seul STAGE 1 est ouvert au départ."
+    ]
+   },
+   {
+    "h2": "Les objectifs d'une manche",
+    "p": [
+     "Avant le combat, un panneau nomme l'étape et son adversaire : « STAGE 1 - DOHYO vs BOLTO », avec trois objectifs en dessous, gagner le combat, gagner sans perdre de manche et gagner en moins de quarante secondes de combat, plus une récompense de 60 pièces. Le jeu mesure donc plus qu'une victoire : la vitesse et la propreté. À droite se trouvent WORKSHOP pour les améliorations et JONOKUCHI, dont la légende dit que le rang s'obtient en battant les six boss."
+    ]
+   },
+   {
+    "h2": "Dans le ring : l'écran, les commandes et le premier contact",
+    "p": [
+     "Pendant le combat, votre nom BOLTO est en haut à gauche avec une barre de vie du rouge au vert, une jauge SUPER en dessous et deux pastilles de manche ; CPU RUSTY reprend les mêmes éléments à droite. Au centre, « STAGE 1 - ROUND 1 » au-dessus d'un compteur de 60 secondes et d'un bouton pause, un robot arbitre au milieu du ring, et un cercle coloré aux pieds de chaque combattant, bleu pour vous, rouge pour l'adversaire. La ligne de commandes court en bas : « WASD / ARROWS move  J / SPACE push (hold = charge)  K dash  L guard », et dessous « Hold PUSH and release: MEGA PUSH breaks the guard ».",
+     "Huit appuis sur la flèche droite ont amené BOLTO au contact du CPU, la caméra s'est resserrée et les deux robots se sont accrochés au centre avec le chrono à 58. La distance est courte et le contact arrive en quelques secondes : le bon réflexe est d'entrer dans la portée, de regarder l'espace derrière votre propre robot, puis de choisir entre une poussée simple et une poussée chargée qui casse la garde. Je n'ai pas terminé la manche dans cette session, donc je ne prétends rien sur le résultat."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Robot Sumo free?",
+    "Yes, it plays free in the browser on Box Games with no download and no account."
+   ],
+   [
+    "What are the controls?",
+    "WASD or the arrows to move, J or Space to push (hold to charge), K to dash and L to guard."
+   ],
+   [
+    "What is a MEGA PUSH?",
+    "A push you charge by holding the push key and release, which breaks the opponent's guard, as the on-screen line says."
+   ],
+   [
+    "How long is a round?",
+    "The round counter starts at 60 seconds, and one of the objectives is to win in under 40 seconds of fighting."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Robot Sumo مجانية؟",
+    "نعم، تُلاعب مجانًا في المتصفح على Box Games بلا تحميل ولا حساب."
+   ],
+   [
+    "ما التحكم؟",
+    "WASD أو الأسهم للحركة، وJ أو المسافة للدفع (مع الضغط المطوّل للشحن)، وK للاندفاع، وL للحراسة."
+   ],
+   [
+    "ما هي MEGA PUSH؟",
+    "دفعة تشحنها بالضغط المطوّل ثم تُطلقها، وهي تكسر حارس الخصم كما يقول السطر على الشاشة."
+   ],
+   [
+    "كم مدة الجولة؟",
+    "عدّاد الجولة يبدأ من 60 ثانية، وأحد الأهداف أن تفوز في أقل من 40 ثانية من القتال."
+   ]
+  ],
+  "fr": [
+   [
+    "Robot Sumo est-il gratuit ?",
+    "Oui, il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "WASD ou les flèches pour se déplacer, J ou espace pour pousser (maintenir pour charger), K pour l'élan et L pour la garde."
+   ],
+   [
+    "Qu'est-ce qu'un MEGA PUSH ?",
+    "Une poussée chargée en maintenant la touche puis relâchée, qui brise la garde de l'adversaire, comme l'indique la ligne à l'écran."
+   ],
+   [
+    "Combien de temps dure une manche ?",
+    "Le compteur part de 60 secondes, et l'un des objectifs est de gagner en moins de 40 secondes de combat."
+   ]
+  ]
+ },
+ "notes": "Facts from real play on the GameMonetize embed (13 Dec 2026): the main menu shows the ROBOT SUMO logo, a coin counter at 0 and nine mode cards (CAMPAIGN '24 fights, 6 arenas, 6 bosses', TOURNAMENT '3 cups + the ENDLESS CUP', BRAWL 4, SURVIVAL, CHALLENGES '9 special challenges', WORKSHOP, 2 PLAYERS, HOW TO PLAY, OPTIONS) over a sumo ring with a robot crowd. CAMPAIGN opened 'CHOOSE YOUR ROBOT' with seven robots (BOLTO selected) and a POWER / SPEED / WEIGHT stat card plus BACK and OK!. OK! opened the campaign map: '★ 0/72', six arena columns (DOHYO, TOKYO ROOFTOP, FROZEN LAKE, VOLCANO, MAGNET JUNKYARD, SPACE STATION) with STAGE 1-3 / BRAWL / BOSS rows, and a panel reading 'STAGE 1 - DOHYO vs BOLTO' with three objectives and 60 coins, plus MENU, JONOKUCHI and WORKSHOP buttons. STAGE 1 started the fight: 'STAGE 1 - ROUND 1', 60 second counter, BOLTO vs CPU RUSTY health and SUPER bars, round pips, a referee robot, and the control line 'WASD / ARROWS move  J / SPACE push (hold = charge)  K dash  L guard' with 'Hold PUSH and release: MEGA PUSH breaks the guard'. Eight right-arrow presses walked BOLTO into contact with the CPU and the camera zoomed in at 58 seconds. The round was not finished. Live title read from the embed itself: 'Robot Sumo'."
 }
