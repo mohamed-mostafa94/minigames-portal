@@ -1,31 +1,34 @@
-slug	ar_words	en_words	gap
-box-games-jawahir	95	130	455
-box-games-sudoku	102	116	448
-2048	138	158	412
-snake-2026	145	186	405
-neon-blitz	428	603	122
-santa-gift-breaker	435	606	115
-jumper-bot	439	643	111
-rolling-ball-runner	440	620	110
-mannequin-head-jumping-challenge	448	649	102
-sorting-balls-puzzle	455	743	95
-flight-in-rain	458	668	92
-flappy-blob	469	677	81
-sticky-balls-match-3-bubble-shooter	471	688	79
-bouncing-blob	472	733	78
-triangle-trip-flappybird	472	700	78
-cartoon-flight	477	696	73
-christmas-fishing	477	673	73
-stick-man-hook	483	683	67
-counter-vs-terrorist-strike	484	663	66
-chief-joust	497	734	53
-fruit-chef	499	724	51
-candy-buff	500	726	50
-mob-control	502	747	48
-undead-crate-boy	502	719	48
-santa-run	506	704	44
-coin-merge-machine	509	779	41
-floppy-paper	513	786	37
-time-dungeon	518	759	32
-tower-mania	521	748	29
-valiant-knight-save-the-princess	524	714	26
+# Arabic article under 550 words, measured from the ar pages. hold = do not touch:
+# thin-family-hold: one of the empty-article family waiting on Mohamed's keep-or-drop decision;
+# expanding these with filler is the failure mode, so they wait for a real article or removal.
+slug	ar_words	en_words	gap	hold
+neon-blitz	428	603	122	
+santa-gift-breaker	435	606	115	
+jumper-bot	439	643	111	
+rolling-ball-runner	440	620	110	
+mannequin-head-jumping-challenge	448	649	102	
+sorting-balls-puzzle	455	743	95	
+flight-in-rain	458	668	92	
+flappy-blob	469	677	81	
+sticky-balls-match-3-bubble-shooter	471	688	79	
+bouncing-blob	472	733	78	
+triangle-trip-flappybird	472	700	78	
+cartoon-flight	477	696	73	
+christmas-fishing	477	673	73	
+stick-man-hook	483	683	67	
+counter-vs-terrorist-strike	484	663	66	
+chief-joust	497	734	53	
+fruit-chef	499	724	51	
+candy-buff	500	726	50	
+mob-control	502	747	48	
+undead-crate-boy	502	719	48	
+santa-run	506	704	44	
+coin-merge-machine	509	779	41	
+floppy-paper	513	786	37	
+time-dungeon	518	759	32	
+tower-mania	521	748	29	
+valiant-knight-save-the-princess	524	714	26	
+box-games-jawahir	95	130	455	thin-family-hold
+box-games-sudoku	102	116	448	thin-family-hold
+2048	138	158	412	thin-family-hold
+snake-2026	145	186	405	thin-family-hold
