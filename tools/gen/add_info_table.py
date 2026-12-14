@@ -76,7 +76,7 @@ except Exception:
 PLAYS = {"en": "Plays on", "ar": "\u064a\u0639\u0645\u0644 \u0639\u0644\u0649",
          "fr": "Fonctionne sur"}
 PHONE_PC = {"en": "Phone and computer", "ar": "\u0627\u0644\u0647\u0627\u062a\u0641 \u0648\u0627\u0644\u0643\u0645\u0628\u064a\u0648\u062a\u0631",
-            "fr": "Telephone et ordinateur"}
+            "fr": "Téléphone et ordinateur"}
 PC_ONLY = {"en": "Computer, keyboard", "ar": "\u0627\u0644\u0643\u0645\u0628\u064a\u0648\u062a\u0631\u060c \u0644\u0648\u062d\u0629 \u0627\u0644\u0645\u0641\u0627\u062a\u064a\u062d",
            "fr": "Ordinateur, clavier"}
 
