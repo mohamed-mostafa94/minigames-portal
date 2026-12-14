@@ -60,7 +60,7 @@
    {
     "h2": "The verification session: what we did",
     "p": [
-     "A short session, and the level we landed on named itself Breakfast Corner, First Light. The timer ran from 0:00 to 0:05 while a counter read 0:04 out of 0:49, the chick moved when we pressed a direction, and the heads-up display showed 3/0 and 2/0.",
+     "A short session, and the level we landed on named itself Breakfast Corner, First Light. The timer ran from 0:00 to 0:05 while a counter read 0:04 out of 0:49, the chick moved when we pressed a direction, and the heads-up display showed 0/3 and 0/2. The level banner listed the controls itself: WASD / arrows, Space jumps, Click a tile. A pause button sat in the top right corner, and six ability slots ran along the bottom of the screen, the first numbered 2 and the other five 1.",
      "That is the whole of what we saw. We did not reach the cat, did not open a secret door, did not collect enough food to change a counter, and did not try a single power-up. Everything below about levels and upgrades comes from the publisher, not from our play."
     ]
    },
@@ -79,7 +79,7 @@
      "We do not know what coins buy, what each upgrade changes, or how long it takes to afford the first one. We did not see a shop.",
      "The six power-ups are names on a page to us: we cannot say what the freeze freezes, how long invisibility lasts, or whether a power-up is consumed on use.",
      "We do not know how the 50 levels are laid out, whether progress saving brings you back mid-level or at the start of the last one, or how the difficulty climbs.",
-     "Nor do we know whether the counters that read 3/0 and 2/0 count food and coins, or something else entirely: the display did not name them in the session."
+     "Nor do we know whether the counters that read 0/3 and 0/2 count food and coins, or something else entirely: the display did not name them in the session."
     ]
    },
    {
@@ -104,7 +104,7 @@
    {
     "h2": "La session de vérification : ce que nous avons fait",
     "p": [
-     "Une session courte, et le niveau sur lequel nous sommes tombés s'appelait Breakfast Corner, First Light. Le chronomètre est passé de 0:00 à 0:05 pendant qu'un compteur affichait 0:04 sur 0:49, le poussin a bougé quand nous avons appuyé sur une direction, et l'affichage montrait 3/0 et 2/0.",
+     "Une session courte, et le niveau sur lequel nous sommes tombés s'appelait Breakfast Corner, First Light. Le chronomètre est passé de 0:00 à 0:05 pendant qu'un compteur affichait 0:04 sur 0:49, le poussin a bougé quand nous avons appuyé sur une direction, et l'affichage montrait 0/3 et 0/2. La bannière du niveau listait elle-même les commandes : WASD / arrows, Space jumps, Click a tile. Un bouton pause se tenait dans le coin en haut à droite, et six cases de capacités couraient en bas de l'écran, la première numérotée 2 et les cinq autres 1.",
      "C'est tout ce que nous avons vu. Nous n'avons pas atteint le chat, pas ouvert de porte secrète, pas ramassé assez de nourriture pour faire changer un compteur, et pas essayé un seul bonus. Tout ce qui suit sur les niveaux et les améliorations vient de l'éditeur, pas de notre partie."
     ]
    },
