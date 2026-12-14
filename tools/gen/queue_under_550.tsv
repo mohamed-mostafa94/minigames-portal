@@ -1,91 +1,59 @@
-slug	en	ar	fr	status
-fail-run-online	0	0	0	held
-fish-evolution1	0	0	0	held
-grass-cutting-puzzle	0	0	0	held
-grow-a-garden-obby	0	0	0	held
-hexa-stack-sort	0	0	0	held
-jump-up-arcade	0	0	0	held
-knight-bridge	0	0	0	held
-landmine-cube	0	0	0	held
-mini-train-io	0	0	0	held
-ninja-vs-pirate	0	0	0	held
-noob-baby-vs-pro-baby	0	0	0	held
-noob-vs-bacon-jumping	0	0	0	held
-nuts-and-bolts-screw-puzzle	0	0	0	held
-off-the-track	0	0	0	held
-portal-slingshot	0	0	0	held
-princess-vs-shark	0	0	0	held
-pro-obunga-vs-noob-and-hacker	0	0	0	held
-room-sort-floor-plan	0	0	0	held
-santa-gravity	0	0	0	held
-save-the-earth-with-slaps	0	0	0	held
-sheep-vs-wolf	0	0	0	held
-snake-io-war	0	0	0	held
-snowboard-game-party	0	0	0	held
-stickman-hook-online	0	0	0	held
-stickman-party-electric	0	0	0	held
-the-squared	0	0	0	held
-the-tribal-warrior-of-fortune	0	0	0	held
-the-visitor	0	0	0	held
-tob-vs-kov	0	0	0	held
-tribe-escape	0	0	0	held
-water-sort-color-puzzle-game	0	0	0	held
-100-doors-escape-puzzle	771	521	747	indexed
-2-player-red-blue-pirates	708	502	725	indexed
-8bit-classic-pingpong	688	485	680	indexed
-andys-factory	748	535	800	indexed
-arrowmiz	738	478	721	indexed
-bouncing-blob	731	470	729	indexed
-candy-buff	750	522	773	indexed
-cartoon-flight	712	487	716	indexed
-castel-war-3d	674	476	688	indexed
-cerkio	687	485	682	indexed
-chief-joust	753	512	733	indexed
-christmas-fishing	689	485	707	indexed
-coin-merge-machine	767	506	737	indexed
-commando-force-2	745	518	732	indexed
-counter-vs-terrorist-strike	682	498	691	indexed
-crowd-enhance	684	463	670	indexed
-dodge-the-bull	762	475	742	indexed
-dots-and-boxes-deluxe	692	479	687	indexed
-exit-puzzle	672	466	666	indexed
-fire-and-water-stickman	681	473	692	indexed
-flappy-blob	701	487	705	indexed
-flight-in-rain	694	477	690	indexed
-floppy-paper	785	512	762	indexed
-fps-sniper-shooting	686	486	658	indexed
-fruit-chef	739	513	748	indexed
-gelatino	761	535	782	indexed
-green-slaughter	677	473	697	indexed
-king-of-majesty	683	478	688	indexed
-knockback-knights	731	504	749	indexed
-mahjong-master-2	630	497	652	indexed
-mini-springs	605	464	589	indexed
-mob-control	769	518	776	indexed
-morphit	656	463	647	indexed
-othello-reversi	758	531	759	indexed
-pigeons-pigeons	768	537	760	indexed
-pong-with-powers	677	459	672	indexed
-pulse-arcade	684	473	682	indexed
-sand-truck	574	476	579	indexed
-santa-run	719	519	771	indexed
-sea-rush	759	543	800	indexed
-skeleton-knight-game	696	460	693	indexed
-slime-color	801	536	806	indexed
-snow-mo-cannon-shooting-game	661	462	682	indexed
-space-cord	784	513	792	indexed
-space-miner	794	505	779	indexed
-stick-man-hook	710	502	699	indexed
-stickman-assault-prison-strike	767	533	777	indexed
-stickman-simulator-final-battle	685	485	671	indexed
-sticky-balls-match-3-bubble-shooter	705	482	700	indexed
-tank-duel	704	491	711	indexed
-tennis-1vs1	661	459	648	indexed
-timber-guy	753	537	779	indexed
-time-dungeon	748	507	759	indexed
-tiny-boxes	635	461	645	indexed
-tower-crush	699	498	707	indexed
-tower-mania	748	529	747	indexed
-triangle-trip-flappybird	700	472	689	indexed
-undead-crate-boy	748	520	751	indexed
-valiant-knight-save-the-princess	736	542	767	indexed
+slug	en	ar	fr	status	short
+sand-truck	574	476	579	indexed	ar
+mini-springs	605	464	589	indexed	ar
+tiny-boxes	635	461	645	indexed	ar
+morphit	656	463	647	indexed	ar
+tennis-1vs1	661	459	648	indexed	ar
+mahjong-master-2	630	497	652	indexed	ar
+exit-puzzle	672	466	666	indexed	ar
+snow-mo-cannon-shooting-game	661	462	682	indexed	ar
+pong-with-powers	677	459	672	indexed	ar
+crowd-enhance	684	463	670	indexed	ar
+fps-sniper-shooting	686	486	658	indexed	ar
+castel-war-3d	674	476	688	indexed	ar
+pulse-arcade	684	473	682	indexed	ar
+stickman-simulator-final-battle	685	485	671	indexed	ar
+fire-and-water-stickman	681	473	692	indexed	ar
+green-slaughter	677	473	697	indexed	ar
+king-of-majesty	683	478	688	indexed	ar
+skeleton-knight-game	696	460	693	indexed	ar
+8bit-classic-pingpong	688	485	680	indexed	ar
+cerkio	687	485	682	indexed	ar
+dots-and-boxes-deluxe	692	479	687	indexed	ar
+flight-in-rain	694	477	690	indexed	ar
+triangle-trip-flappybird	700	472	689	indexed	ar
+counter-vs-terrorist-strike	682	498	691	indexed	ar
+christmas-fishing	689	485	707	indexed	ar
+sticky-balls-match-3-bubble-shooter	705	482	700	indexed	ar
+flappy-blob	701	487	705	indexed	ar
+tower-crush	699	498	707	indexed	ar
+tank-duel	704	491	711	indexed	ar
+stick-man-hook	710	502	699	indexed	ar
+cartoon-flight	712	487	716	indexed	ar
+bouncing-blob	731	470	729	indexed	ar
+2-player-red-blue-pirates	708	502	725	indexed	ar
+arrowmiz	738	478	721	indexed	ar
+dodge-the-bull	762	475	742	indexed	ar
+knockback-knights	731	504	749	indexed	ar
+commando-force-2	745	518	732	indexed	ar
+chief-joust	753	512	733	indexed	ar
+fruit-chef	739	513	748	indexed	ar
+santa-run	719	519	771	indexed	ar
+coin-merge-machine	767	506	737	indexed	ar
+time-dungeon	748	507	759	indexed	ar
+undead-crate-boy	748	520	751	indexed	ar
+tower-mania	748	529	747	indexed	ar
+candy-buff	750	522	773	indexed	ar
+valiant-knight-save-the-princess	736	542	767	indexed	ar
+othello-reversi	758	531	759	indexed	ar
+floppy-paper	785	512	762	indexed	ar
+mob-control	769	518	776	indexed	ar
+pigeons-pigeons	768	537	760	indexed	ar
+timber-guy	753	537	779	indexed	ar
+stickman-assault-prison-strike	767	533	777	indexed	ar
+gelatino	761	535	782	indexed	ar
+space-miner	794	505	779	indexed	ar
+andys-factory	748	535	800	indexed	ar
+space-cord	784	513	792	indexed	ar
+sea-rush	759	543	800	indexed	ar
+slime-color	801	536	806	indexed	ar
