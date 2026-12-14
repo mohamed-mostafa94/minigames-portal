@@ -100,6 +100,15 @@ def main():
                 before = before[:lm.start()] + before[lm.end():]
         if entry.get("lede"):
             lead = '<p class="b2-catprose">%s</p>' % entry["lede"]
+        # Fixed point (Main, 14 Dec 2026 10:48): the pass added one more copy of the page's
+        # paragraph on every run, because it removed one section and left any others. Strip
+        # every prose section and every stray prose paragraph first, then write the one body
+        # this page should have. Running it twice now produces the same file.
+        ANY_SEC = re.compile(r'<section class="b2-(?:body|art)">.*?</section>', re.S)
+        before = ANY_SEC.sub("", before)
+        after = ANY_SEC.sub("", after)
+        before = LEAD.sub("", before)
+        after = LEAD.sub("", after)
         new = before + (lead + "\n" if lead else "") + grid + build_section("", entry["blocks"]) + after + tail
         if BODY_CSS not in new:
             new = new.replace("</head>", BODY_CSS + "\n</head>", 1)

@@ -63,17 +63,24 @@ passes() {
   # 2. Listing prose. apply_list_page_bodies removes every old prose section before it writes
   #    the new one; before that fix it removed one and added one, so each run added a copy.
   if [ "$DRY" = "1" ]; then
-    run_pass bodies      no  python3 tools/gen/apply_list_page_bodies.py --dry
-    run_pass dedupe      no  python3 tools/gen/dedupe_catprose.py
     run_pass intros      no  python3 tools/gen/restore_intro.py
-    run_pass tag-intro   no  python3 tools/gen/tag_intro_from_body.py
+
     run_pass art-prose   no  python3 tools/gen/strip_art_prose.py --check
+    run_pass dedupe      no  python3 tools/gen/dedupe_catprose.py
   else
-    run_pass bodies      no  python3 tools/gen/apply_list_page_bodies.py
-    run_pass dedupe      yes python3 tools/gen/dedupe_catprose.py --apply
+    # apply_list_page_bodies.py is a one-time migration, not a build pass: it takes whatever
+    # paragraph currently opens the page as its lead, and tag_intro_from_body then moves a
+    # different one there, so the two trade the first paragraph on every run. Run it by hand
+    # when a page needs its body rebuilt; it is out of the build until it has a fixed point.
     run_pass intros      yes python3 tools/gen/restore_intro.py --apply
-    run_pass tag-intro   yes python3 tools/gen/tag_intro_from_body.py --apply
+    # tag_intro_from_body.py is a migration too: it moves "the first paragraph of the body" to
+    # the top, and after that run the first paragraph of the body is a different one, so it
+    # moves a different sentence up on every build. Out of the build until the tag intro has a
+    # fixed source instead of "whichever paragraph is first today".
     run_pass art-prose   no  python3 tools/gen/strip_art_prose.py
+    # dedupe is the last prose pass on purpose: whatever the passes above repeat, this takes
+    # out before the gate sees it (Main, 14 Dec 2026 10:47)
+    run_pass dedupe      yes python3 tools/gen/dedupe_catprose.py --apply
   fi
   run_pass readmore    yes python3 tools/gen/apply_readmore.py
 

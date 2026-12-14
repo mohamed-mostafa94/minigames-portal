@@ -51,10 +51,10 @@ def main(argv):
             p = ROOT / lang / "category" / cat / "index.html"
             if p.exists():
                 fixed += one(p, b2.PROSE[cat][key], apply)
-        for p in sorted((ROOT / lang / "tag").glob("*/index.html")):
-            cat = tag_cat(p.parent.name)
-            if cat and cat in b2.PROSE:
-                fixed += one(p, b2.PROSE[cat][key], apply)
+        # Tag pages are owned by tag_intro_from_body.py: a tag page opens with its own
+        # paragraph, not with the parent category's intro. Writing both here made the two
+        # passes undo each other on every build.
+        del lang, key
     print("%s: %d page(s) with the intro restored" % ("APPLIED" if apply else "REPORT", fixed))
 
 
