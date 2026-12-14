@@ -11,6 +11,9 @@ The registry is the only reference a writer consults before writing, and it answ
   published   live
   rejected    tested and refused, with the reason
 
+`note` carries a publisher observation about a published game that the tester still has to
+confirm; it never changes the status by itself.
+
 It is regenerated from the sources of truth (the catalogue for published pages, the
 retired list for refusals, the candidate file for new games) and keeps every status a
 person set by hand.
@@ -59,6 +62,7 @@ def main():
             "input": old.get("input"),
             "published_at": old.get("published_at"),
             "reason": old.get("reason") if old.get("status") == "rejected" else None,
+            "note": old.get("note"),
         }
     for slug, rec in retired.items():
         old = prior.get(slug, {})
@@ -73,6 +77,7 @@ def main():
             "input": old.get("input"),
             "published_at": old.get("published_at"),
             "reason": rec.get("reason"),
+            "note": old.get("note"),
         }
     for c in cands:
         slug = c.get("slug") or c.get("id")
@@ -101,6 +106,7 @@ def main():
             "input": old.get("input"),
             "published_at": old.get("published_at"),
             "reason": old.get("reason"),
+            "note": old.get("note"),
             "provider_id": c.get("id"),
             "embed": c.get("url"),
         }
