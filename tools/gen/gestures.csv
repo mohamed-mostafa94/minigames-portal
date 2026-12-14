@@ -18,3 +18,4 @@ cartoon-flight,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY 
 chief-joust,gamepix,poster+splash,"Play now poster by coordinates -> Start Game by coordinates -> tap cart to reveal Fight -> FAIL ad overlay after fight; used the build/upgrade screen",2026-12-14
 choosethecolor,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY NOW by ref -> title PLAY ignores click-at and synthetic pointer events; a short real drag started the round",2026-12-14
 christmas-candy-cane,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY NOW by ref -> title PLAY by coordinates -> post office gameplay with falling parcel",2026-12-14
+cat-clicker,gamepix,poster,"Play now poster by coordinates -> loaded straight into gameplay; slow-game banner dismissed via Ignore; clicking the cat triggered a 30s ad, waited it out",2026-12-14
