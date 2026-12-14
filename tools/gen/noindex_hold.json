@@ -3,6 +3,7 @@
  "held": {
   "rocket-balance": "the game does not start at the publisher: the level never begins inside our frame or on GamePix's own page in a separate tab (13 Dec 2026). Hidden, not deleted - removal is the owner's decision.",
   "christmas-block-collapse": "three self-closing pre-rolls before the first move, and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap. Same treatment as sky-color-online-game.",
-  "sky-color-online-game": "three or more ads before the first move and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap."
+  "sky-color-online-game": "three or more ads before the first move and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
+  "sunleaf": "three ads back to back inside our own embed before any play, and each ad adds a history step so Back returns to the same page (reported by the owner, 14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap."
  }
 }
