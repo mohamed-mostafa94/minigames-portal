@@ -16,3 +16,4 @@ candy-blocks-game,gamepix,poster+splash,"Play now poster by coordinates -> GameP
 candy-buff,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY NOW by ref -> title screen PLAY -> first level live (SPACE or click to jump)",2026-12-14
 cartoon-flight,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY NOW by ref -> title screen PLAY by coordinates -> map gameplay with plane, distance and coins",2026-12-14
 chief-joust,gamepix,poster+splash,"Play now poster by coordinates -> Start Game by coordinates -> tap cart to reveal Fight -> FAIL ad overlay after fight; used the build/upgrade screen",2026-12-14
+choosethecolor,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY NOW by ref -> title PLAY ignores click-at and synthetic pointer events; a short real drag started the round",2026-12-14
