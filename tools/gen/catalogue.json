@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 28,
-  "puzzle": 198,
+  "action": 29,
+  "puzzle": 199,
   "shooting": 21,
   "two-player": 13,
   "sports": 26,
   "arcade": 188,
   "racing": 20,
   "strategy": 12,
-  "all": 503
+  "all": 505
  },
  "games": [
   {
@@ -9299,6 +9299,42 @@
     "en": "Mini Huggy - 2 Player",
     "ar": "Mini Huggy - 2 Player",
     "fr": "Mini Huggy - 2 Player"
+   }
+  },
+  {
+   "slug": "void-shroud",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Void Shroud: four raids, three waves, one boss each | Box Games",
+    "ar": "Void Shroud: أربع غارات وتلات موجات وزعيم لكل واحدة | Box Games",
+    "fr": "Void Shroud : quatre raids, trois vagues, un boss à chaque fois | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Void Shroud",
+    "ar": "Void Shroud",
+    "fr": "Void Shroud"
+   }
+  },
+  {
+   "slug": "babel-lab",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Babel Lab: sort the coloured balls, empty every tube | Box Games",
+    "ar": "Babel Lab: رتّب الكرات الملوّنة وأفرغ كل أنبوب | Box Games",
+    "fr": "Babel Lab : triez les boules, videz chaque tube | Box Games"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Babel Lab",
+    "ar": "Babel Lab",
+    "fr": "Babel Lab"
    }
   }
  ]
