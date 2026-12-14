@@ -1,0 +1,24 @@
+{
+ "ar": {
+  "0": {
+   "tag": "title",
+   "alt": "شاشة عنوان Void Shroud: فضاء داكن بنجوم وكوكب على اليمين، وشعار VOID // SHROUD بحروف دهبية وزرقا، وزر START بيج على اليمين، ورائد فضاء واقف على صخرة على الشمال، ومدينة ومصباح أزرق في الخلفية، وتحت © 2026 PEDAN BROS GAMES",
+   "cap": "شاشة العنوان ظهرت خلال 5 ثواني من فتح الصفحة، وما كانش فيه إعلان قبلها."
+  },
+  "1": {
+   "tag": "boss",
+   "alt": "منطقة FIRST RIFT في Void Shroud: الشريط اللي فوق فيه VESPER / FIRST RIFT وSUIT 100 HP وSHIELD 16 HP وSHOTGUN SHELLS 115، وعلى اليمين مكتوب RIFTSTALKER // VOLCANIC PREDATOR، وفي النص زعيم على شكل عنكبوت ضخم بجراب برتقالي مضيء، والرائد واقف جنبه",
+   "cap": "الزعيم الأول: RIFTSTALKER، والدرع رجع لوحده من 12 لـ16."
+  },
+  "3": {
+   "tag": "weapons",
+   "alt": "قائمة WEAPONS في Void Shroud مفتوحة واللعبة متوقفة: مكتوب WEAPONS وPAUSED، وتحتها PISTOL بذخيرة غير محدودة وSHOTGUN بـAMMO 120، ونص بيقول TRAINING SHOTGUN 120 ROUNDS وselect SHOTGUN above or press 2",
+   "cap": "قائمة الأسلحة: المسدس بذخيرة غير محدودة والشوتجن 120 طلقة، وفتح القائمة بيوقّف اللعب."
+  },
+  "4": {
+   "tag": "firstcontact",
+   "alt": "المرحلة الأولى في Void Shroud اسمها VESPER / FIRST CONTACT: كارت تعليمات فيه مفاتيح W A S D والأسهم وSPACE وشرح MOVE وHOLD UP TO FLY وMOVE TO AIM CLICK TO FIRE، وعلى الشمال زر Skip Tutorial، والشريط فوق فيه SUIT 100 HP وSHIELD 20 HP وJETPACK 100% وPISTOL AMMO INF وHOSTILES 1 وMATTER 0، وعلى اليمين WAVE 1/2 // 1 HOSTILES، ومشهد صناعي أحمر وكائن صغير على اليمين",
+   "cap": "أول المرحلة: كارت التعليمات بيقول WASD أو الأسهم وSpace وزر Skip Tutorial، والموجة مكتوب عليها 1/2."
+  }
+ }
+}

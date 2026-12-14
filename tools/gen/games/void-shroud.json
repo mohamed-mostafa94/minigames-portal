@@ -16,7 +16,8 @@
  },
  "lede": {
   "en": "Void Shroud is a retro sci-fi 2D shooter: fly your ship to four hostile destinations, fight three waves of aliens, beat a boss on each raid, carry the Matter and salvage back to your extraction ship, then spend it in your cabin on upgrades, five weapons and ammunition. Free in the browser at 1280 by 720, with keyboard and mouse or touch controls.",
-  "fr": "Void Shroud est un shooter 2D rétro de science-fiction : menez votre vaisseau vers quatre destinations hostiles, affrontez trois vagues d'extraterrestres, battez un boss à chaque raid, rapportez la Matière et la ferraille jusqu'à votre vaisseau d'extraction, puis dépensez-les dans votre cabine en améliorations, cinq armes et munitions. Gratuit dans le navigateur en 1280 sur 720, au clavier-souris ou au tactile."
+  "fr": "Void Shroud est un shooter 2D rétro de science-fiction : menez votre vaisseau vers quatre destinations hostiles, affrontez trois vagues d'extraterrestres, battez un boss à chaque raid, rapportez la Matière et la ferraille jusqu'à votre vaisseau d'extraction, puis dépensez-les dans votre cabine en améliorations, cinq armes et munitions. Gratuit dans le navigateur en 1280 sur 720, au clavier-souris ou au tactile.",
+  "ar": "Void Shroud لعبة تصويب ثنائية الأبعاد بأسلوب الخيال العلمي القديم: طيّر مركبتك لأربع وجهات معادية، قاوم موجات من الكائنات الفضائية، وواجه زعيمًا في كل غارة، واجمع المادة والغُنْم وارجع بيهم لسفينة الاستخلاص، وبعدها اصرفهم في الكابينة على ترقيات وخمسة أسلحة وذخيرة. مجانية في المتصفح بإطار 1280 في 720، بكيبورد وماوس أو باللمس."
  },
  "controls": {
   "en": [
@@ -26,6 +27,10 @@
   "fr": [
    "A/D pour se déplacer, Espace pour voler, souris pour viser, clic pour tirer",
    "Clavier et souris : A et D ou les flèches gauche et droite pour se déplacer, W, Haut ou Espace pour le jetpack, la souris pour viser, le clic gauche ou J ou X pour tirer, et 1 à 5 pour changer d'arme. Tactile : glisser sur la partie gauche de l'écran pour se déplacer, glisser vers le haut pour voler, et glisser en maintenant sur la partie droite pour viser."
+  ],
+  "ar": [
+   "A وD للحركة، وSpace للطيران، والماوس للتصويب، والضغط للرمي",
+   "الكيبورد والماوس: A وD أو السهمين يمين وشمال للحركة، وW أو السهم لفوق أو Space للجيت باك، والماوس للتصويب، والضغط بالشمال أو J أو X للرمي، والأرقام من 1 لـ5 لتغيير السلاح. على شاشة اللمس: اسحب الناحية الشمال للحركة، واسحب لفوق للطيران، واسحب واستمر على الناحية اليمين للتصويب."
   ]
  },
  "meta": {
@@ -36,6 +41,10 @@
   "fr": {
    "title": "Void Shroud : quatre raids, trois vagues, un boss à chaque fois | Box Games",
    "description": "Un shooter 2D rétro de science-fiction : quatre destinations, trois vagues d'extraterrestres et un boss par raid, avec de la Matière et de la ferraille à rapporter pour des améliorations, cinq armes et des munitions. 1280 sur 720 dans le navigateur."
+  },
+  "ar": {
+   "title": "Void Shroud: أربع غارات وتلات موجات وزعيم لكل واحدة | Box Games",
+   "description": "لعبة تصويب ثنائية الأبعاد بأسلوب الخيال العلمي القديم: أربع وجهات، وموجات كائنات فضائية، وزعيم في كل غارة، ومادة وغُنْم ترجّعهم للكابينة وتصرفهم على ترقيات وخمسة أسلحة وذخيرة. 1280 في 720 في المتصفح."
   }
  },
  "article": {
@@ -168,6 +177,81 @@
      "Pas à qui cherche une longue campagne d'une seule traite, ni à qui veut connaître l'économie des améliorations avant de commencer, puisque la source décrit la cabine sans rien y chiffrer."
     ]
    }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي Void Shroud",
+    "p": [
+     "لعبة تصويب ثنائية الأبعاد بأسلوب الخيال العلمي القديم، نشرها PB Games وبتستضيفها GameMonetize بإطار 1280 في 720، وتاريخ نشرها 3 ديسمبر 2026. الوصف بيحط الحلقة كلها في كام سطر: طيّر مركبتك لأربع وجهات معادية، وقاوم تلات موجات من الأعداء الفضائيين، وواجه زعيمًا مميز في كل غارة، واجمع المادة والغُنْم، وارجع لسفينة الاستخلاص تأمّن الغنيمة.",
+     "بتشتغل جوه الإطار اللي فوق من غير تحميل ومن غير حساب، بالكيبورد والماوس أو بشاشة لمس. وإطار 1280 في 720 عريض وقصير، وده مناسب للعبة تصويب بتمشي جنب: الارتفاع محدود، فالمساحة اللي بتفرق أفقية."
+    ]
+   },
+   {
+    "h2": "أربع وجهات وتلات موجات وزعيم لكل واحدة",
+    "p": [
+     "التركيب مكتوب بالنص، وده مش شائع ومفيد: أربع وجهات، وتلات موجات أعداء في كل واحدة، وزعيم في آخر كل غارة. والوصف بيضيف إن كل وجهة ليها أعداؤها وتوزيع قتالها الخاص، يعني الأربعة مش نفس القتال بلون مختلف.",
+     "وده بيدي اللعبة شكل تقدر تخطط له: تلات معارك تعدّي منها قبل الزعيم، وبعدها الزعيم نفسه. اللي المصدر ما بيقولوش هو الغارة بتاخد وقت قد إيه، وهل الموجات بتيجي ورا بعض من غير وقفة، وهل ينفع تنسحب بينهم. وفي حاجة اتأكدنا منها في اللعب: أول مرحلة في اللعبة نفسها مكتوب فيها WAVE 1/2، يعني موجتين مش تلاتة، وده بيخالف وصف الناشر عن تلات موجات. الصفحة بتسجّل الفرق ده وما بتوفّقش بينه."
+    ]
+   },
+   {
+    "h2": "المادة والغُنْم وسفينة الاستخلاص",
+    "p": [
+     "الوصف بيسمّي نوعين من اللي بتلمّه، المادة والغُنْم، وشرط واحد للحفاظ عليهم: لازم توصل لسفينة الاستخلاص تأمّن الغنيمة. وكلمة استخلاص شغالة هنا بمعناها، لأنها بتقول إن الجولة ما بتخلصش لما الزعيم يقع.",
+     "فالحلقة ليها رحلة رجوع. القتال الحلو نص الحكاية؛ والغنيمة بتتأمّن لما ترجع. والصفحة دي ما بتخترعش عقوبة للفشل في الوصول للسفينة لأن المصدر ما بيوصفهاش."
+    ]
+   },
+   {
+    "h2": "الكابينة: ترقيات وخمسة أسلحة وذخيرة",
+    "p": [
+     "بين الغارات بترجع لكابينة، والوصف بيديها تلات شغلات: تركيب ترقيات، وفتح وتجهيز خمسة أسلحة، وشراء ذخيرة قبل الطلعة اللي بعدها. وخمسة أسلحة رقم محدد، وكلمة «جهّز» بتقول إنك بتشيل اختيار منهم مش الخمسة مرة واحدة.",
+     "وإن الذخيرة بتتشرى هي الجزء اللي بيغيّر إحساس اللعبة: معناه إن الرمي ليه تكلفة مستمرة، وغارة وحشة تسيبك قصير قبل اللي بعدها. الوصف ما بيقولش الذخيرة بكام ولا إذا كان ممكن تخلص خالص، فالصفحة دي ما بتحطش أرقام من عندها."
+    ]
+   },
+   {
+    "h2": "التحكم على الكيبورد",
+    "p": [
+     "توزيع الكيبورد عند الناشر كامل: A وD أو السهمين يمين وشمال للحركة، وW أو السهم لفوق أو Space للجيت باك، والماوس للتصويب، والضغط بالشمال أو J أو X للرمي، والأرقام من 1 لـ5 لتغيير السلاح.",
+     "وفيه حاجتين يستاهلوا وقفة. التصويب منفصل عن الحركة، فالماوس بيصوّب والإيد الشمال بتطيّر، وده الشكل المعتاد لألعاب التصويب بماوس. والجيت باك عليه تلات مفاتيح، وده معناه إن الحركة الرأسية بتتستخدم كتير مش نادرًا."
+    ]
+   },
+   {
+    "h2": "التحكم على شاشة اللمس",
+    "p": [
+     "على الموبايل التوزيع بيقسم الشاشة: اسحب الناحية الشمال للحركة، واسحب لفوق للطيران، واسحب واستمر على الناحية اليمين للتصويب. ده ترتيب بإبهامين، والحركة والتصويب مفصولين، وبيوازي تقسيم الكيبورد والماوس.",
+     "ومعناه كمان إن الإبهامين مشغولين طول الوقت، وما بيفضلش حاجة للقوائم. وهل ده بيفرق في اللعب مش حاجة المصدر بيوصفها، والصفحة ما بتخمّنش فيها."
+    ]
+   },
+   {
+    "h2": "اللي الناشر ما بيقولوش",
+    "p": [
+     "كام سؤال عملي بيفضل مفتوح: الغارة بتاخد وقت قد إيه، وإيه اللي بيحصل للمادة والغُنْم لو فشلت قبل سفينة الاستخلاص، وهل الأربع وجهات بتتفتح بالترتيب، وهل الترقيات اللي ركّبتها ينفع تترجع عنها.",
+     "والصفحة بتسيبها مفتوحة زي ما هي. القاري اللي بيخطط لأول جلسة يعرف إنه هيتعلم الإجابات في اللعبة مش هنا."
+    ]
+   },
+   {
+    "h2": "اللي قسناه",
+    "p": [
+     "فتحنا اللعبة وقسنا. شاشة العنوان ظهرت خلال 5 ثواني من فتح الصفحة، وما كانش فيه إعلان قبلها.",
+     "وبعد ضغط START ظهر إعلان فيديو غطّى الإطار كله، وفيه زر Skip Ad، واتقفل لوحده في حوالي 14 ثانية. المرحلة الأولى ظهرت بعد الإعلان على طول.",
+     "مفيش حاجة هنا تتقري كوعد إن اللعبة من غير إعلانات. اللي بتقوله الصفحة إن اللعبة نفسها مجانية في المتصفح، وده اللي بيعرضه الناشر."
+    ]
+   },
+   {
+    "h2": "جولة لعبناها",
+    "p": [
+     "المرحلة الأولى اسمها VESPER / FIRST CONTACT، وبتفتح بكارت تعليمات فيه WASD أو الأسهم للحركة، وSpace للطيران، والماوس للتصويب والضغط للرمي، وفيه زر Skip Tutorial لو عايز تعدّيه. والشريط اللي فوق بيعرض SUIT 100 HP وSHIELD 20 HP وJETPACK 100% والسلاح والذخيرة وعدد الأعداء والـMATTER، وعلى اليمين WAVE 1/2 // 1 HOSTILES.",
+     "قتلنا الكائن الأول بالمسدس (AMMO INF، يعني ذخيرته ما بتخلصش) فعدد الأعداء نزل من 1 لـ0. وبعدين فتحنا قائمة الأسلحة من السهم اللي جنب اسم السلاح، فظهرت صفحة WEAPONS مكتوب فيها PAUSED، وفيها PISTOL بذخيرة غير محدودة وSHOTGUN بـ120 طلقة، واللعبة بتقول: «select SHOTGUN above or press 2». يعني فتح القائمة بيوقّف اللعب.",
+     "وجهّزنا الشوتجن (SHELLS 120) وكل ضغطة رمت طلقة واحدة، والعدّاد نزل مع كل رمية. وفي الآخر ظهرت «بوابة» (rift) مكتوب عليها STAY IN RIFT FOR 3 SECONDS TO ENTER // MOVE AWAY TO CANCEL، ولما قفنا جواها 3 ثواني دخلنا منطقة اسمها FIRST RIFT، وفيها زعيم اسمه RIFTSTALKER // VOLCANIC PREDATOR، وبعدها بقى RIFTSTALKER // ARENA SPRINT — FLY OVER EACH PASS مع شريط صحة للزعيم.",
+     "والحاجة اللي بتتعلمها من الجولة ومش مكتوبة في أي مكان: الوقوف في البوابة بياخد من الدرع (نزل من 20 لـ12)، والدرع بيرجع لوحده بعد شوية (رجع من 12 لـ16)، فالدرع هو اللي بيتحرق في العبور مش الصحة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب اللي بيحب غارة قصيرة متكررة بتركيب واضح: موجات، وزعيم، وغنيمة ترجّعها، وبعدها محل. وتناسب كمان اللي بيحب التصويب بالماوس، لأن التحكم كله مبني على كده.",
+     "وما تناسبش اللي عايز حملة طويلة في قعدة واحدة، ولا اللي عايز يعرف اقتصاد الترقيات قبل ما يبدأ، لأن المصدر بيوصف الكابينة من غير ما يسعّر أي حاجة فيها."
+    ]
+   }
   ]
  },
  "faq": {
@@ -222,7 +306,33 @@
     "Combien de temps prend le chargement, et y a-t-il des publicités ?",
     "Nous n'avons pas mesuré le chargement ni les publicités de ce jeu, donc cette page ne donne aucun chiffre. Attendez-vous à une attente à l'entrée comme pour les jeux GameMonetize en général, et ne lisez rien ici comme une absence de publicité."
    ]
+  ],
+  "ar": [
+   [
+    "هل Void Shroud مجانية؟",
+    "أيوه. بتلعب في المتصفح جوه الإطار اللي فوق بإطار 1280 في 720، من غير تحميل ومن غير حساب."
+   ],
+   [
+    "تركيبها إيه؟",
+    "الناشر بيوصف أربع وجهات معادية، وتلات موجات أعداء في كل واحدة، وزعيم مميز في آخر كل غارة. وفي اللعب الفعلي أول مرحلة مكتوب فيها WAVE 1/2، يعني موجتين، والصفحة بتسجّل الفرق ده."
+   ],
+   [
+    "المادة والغُنْم بيعملوا إيه؟",
+    "هما الغنيمة اللي بتجمعها في الغارة. الوصف بيقول لازم توصل لسفينة الاستخلاص تأمّنها، وبعدها بتصرفها في الكابينة على ترقيات وأسلحة وذخيرة."
+   ],
+   [
+    "إيه أزرار التحكم؟",
+    "كيبورد وماوس: A وD أو الأسهم للحركة، وW أو السهم لفوق أو Space للجيت باك، والماوس للتصويب، والضغط بالشمال أو J أو X للرمي، والأرقام 1 لـ5 للأسلحة. على اللمس: اسحب شمال للحركة، ولفوق للطيران، واستمر على اليمين للتصويب."
+   ],
+   [
+    "كام سلاح؟",
+    "خمسة حسب الناشر، بتتفتح وبتتجهّز في الكابينة بين الغارات. اللي شفناه في أول المرحلة: المسدس بذخيرة غير محدودة والشوتجن بـ120 طلقة، وقائمة الأسلحة بتوقّف اللعب لما تفتحها."
+   ],
+   [
+    "فيه إعلانات؟ وبتاخد وقت قد إيه؟",
+    "شاشة العنوان ظهرت خلال 5 ثواني من فتح الصفحة وما كانش فيه إعلان قبلها. بعد ضغط START ظهر إعلان فيديو غطّى الإطار كله، وفيه زر Skip Ad، واتقفل لوحده في حوالي 14 ثانية، وبعدها بدأت المرحلة الأولى. الصفحة ما بتقولش إن اللعبة من غير إعلانات."
+   ]
   ]
  },
- "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page (gamemonetize.com/void-shroud-game, by PB Games, 1280x720, published 3 Dec 2026, description naming four destinations, three waves, a boss per raid, Matter and salvage, the extraction ship, the cabin with upgrades, five weapons and ammunition, and instructions listing A/D or arrows, W/Up/Space for the jetpack, mouse aim, left click or J or X to fire, 1-5 weapons, and the touch layout). No load time and no ad count measured; neither page claims the game is ad-free. No frames captured yet: the block needs assets/shots/void-shroud-1-v1.webp, the two icons and the play captures before a page can be built."
+ "notes": "Shared fields plus en/fr from the other writer, and ar written by the night-shift writer. Publisher facts: gamemonetize.com/void-shroud-game, by PB Games, 1280x720, published 3 Dec 2026, description naming four destinations, three waves, a boss per raid, Matter and salvage, the extraction ship, and the cabin with upgrades, five weapons and ammunition; instructions listing A/D or arrows, W/Up/Space jetpack, mouse aim, left click or J or X to fire, 1-5 weapons, and the touch layout. Measured 2026-12-14 on the embed: title screen within 5s of opening the page with no ad before it; after START a full-frame video ad with a Skip Ad button cleared itself in about 14s; level 1 is VESPER / FIRST CONTACT with a controls card and Skip Tutorial, SUIT 100 HP, SHIELD 20 HP, JETPACK 100%, PISTOL AMMO INF, WAVE 1/2; the weapon panel opens PAUSED with PISTOL unlimited and SHOTGUN 120, press 2 to equip; one click fires one shell; standing in a rift for 3s enters it and costs shield (20 to 12) which regenerates (12 to 16); FIRST RIFT has the boss RIFTSTALKER / VOLCANIC PREDATOR with ARENA SPRINT - FLY OVER EACH PASS. The publisher says three waves per destination and the game shows WAVE 1/2, which the Arabic states in one sentence and one FAQ line. The Arabic states the measurements; it never claims the game is ad-free."
 }
