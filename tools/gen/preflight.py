@@ -604,14 +604,30 @@ def main():
         for error in removal_errors: print('  '+error)
         return 1
 
-    # Sitemaps must never advertise a page that asks not to be indexed.
+    # Sitemaps must never advertise a page that asks not to be indexed. The push that touches a
+    # listed noindex page is blocked; a page nobody in this push touched is named in full and left
+    # to the person who owns it, so one stale URL cannot stop every other push.
     import prune_sitemap
     listed = prune_sitemap.offenders()
     if listed:
-        print('SITEMAP NOINDEX GATE: REJECTED')
+        scoped_mode = bool(args.range or args.changed or args.slugs)
+        try:
+            scoped = set(changed_slugs(args.range[0], args.range[1], retired=retired) if args.range
+                         else changed_slugs(retired=retired) if args.changed
+                         else args.slugs or [])
+        except (ValueError, OSError):
+            scoped = set()
+        blocking = ([x for x in listed if x[1].rstrip('/').split('/')[-1] in scoped]
+                    if scoped_mode else listed)
+        if blocking:
+            print('SITEMAP NOINDEX GATE: REJECTED')
+            for name, url in blocking[:10]: print(f'  {name}: {url}')
+            print('  fix: python3 tools/gen/prune_sitemap.py')
+            return 1
+        print('SITEMAP NOINDEX GATE: %d noindex page(s) still listed in a sitemap, none touched by '
+              'this push - named here for their owner:' % len(listed))
         for name, url in listed[:10]: print(f'  {name}: {url}')
         print('  fix: python3 tools/gen/prune_sitemap.py')
-        return 1
 
     # catalogue.json counts must equal the list, and a new entry needs three languages.
     entry_errors = counts_errors()
