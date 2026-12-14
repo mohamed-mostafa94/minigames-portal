@@ -40,13 +40,21 @@ BODY_CSS = ('<style data-listbody>'
 
 def build_section(lead, blocks):
     out = ['<section class="b2-body"><div class="article">']
+    seen = set()
     if lead:
         out.append(lead)
         out.append("\n")
+        seen.add(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", lead)).strip())
     for i, b in enumerate(blocks):
         if b.get("h"):
             out.append("<h2 class=\"sec\">%s</h2>\n" % b["h"])
         if b.get("p"):
+            # a block may repeat the page's own paragraph; print each distinct text once
+            # (Main, 14 Dec 2026: 1,394 duplicate paragraphs shipped this way)
+            key = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", b["p"])).strip()
+            if key in seen:
+                continue
+            seen.add(key)
             out.append('<p class="b2-catprose">%s</p>' % b["p"])
             out.append("\n" if i + 1 < len(blocks) else "")
     out.append("</div></section>")
