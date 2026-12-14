@@ -35,5 +35,8 @@ python3 tools/gen/stamp_build.py
 # FAQ must never survive on another game's page. Repair first, then gate on the diff.
 python3 tools/gen/fix_page_sections.py
 python3 tools/gen/audit_sections.py
+# Structured data describes the page: any field the visitor cannot see is removed.
+python3 tools/gen/audit_schema.py --fix
+python3 tools/gen/audit_schema.py
 python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py
