@@ -13,39 +13,10 @@
  "counts": {
   "published": 498,
   "rejected": 12,
-  "passed": 6,
-  "assigned": 2,
+  "passed": 8,
   "available": 7
  },
  "games": [
-  {
-   "slug": "animals-party-ball-2-player",
-   "title": "Animals Party Ball - 2 Player",
-   "category": "two-player",
-   "status": "assigned",
-   "assigned_to": "boxgames game tester",
-   "assigned_at": 1797233766.079757,
-   "tested_at": null,
-   "tested_by": null,
-   "published_at": null,
-   "reason": null,
-   "provider_id": "mv8xpvsmwg32tujvzbibrh15j6k7d3o4",
-   "embed": "https://html5.gamemonetize.co/mv8xpvsmwg32tujvzbibrh15j6k7d3o4/"
-  },
-  {
-   "slug": "babel-lab",
-   "title": "Babel Lab",
-   "category": "puzzle",
-   "status": "assigned",
-   "assigned_to": "boxgames game tester",
-   "assigned_at": 1797233766.079757,
-   "tested_at": null,
-   "tested_by": null,
-   "published_at": null,
-   "reason": null,
-   "provider_id": "86703",
-   "embed": "https://html5.gamemonetize.co/f5y1pd9aijdw8f3a7ao0gwn6id5doavj/"
-  },
   {
    "slug": "extreme-buggy-rush",
    "title": "Extreme Buggy Rush",
@@ -143,6 +114,34 @@
    "reason": null,
    "provider_id": "nvegf67hboe2xsjfmz85m4i3y4c9xnpm",
    "embed": "https://html5.gamemonetize.co/nvegf67hboe2xsjfmz85m4i3y4c9xnpm/"
+  },
+  {
+   "slug": "animals-party-ball-2-player",
+   "title": "Animals Party Ball - 2 Player",
+   "category": "two-player",
+   "status": "passed",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": "2026-12-14T09:50:07+02:00",
+   "tested_by": "boxgames game tester",
+   "published_at": null,
+   "reason": null,
+   "provider_id": "mv8xpvsmwg32tujvzbibrh15j6k7d3o4",
+   "embed": "https://html5.gamemonetize.co/mv8xpvsmwg32tujvzbibrh15j6k7d3o4/"
+  },
+  {
+   "slug": "babel-lab",
+   "title": "Babel Lab",
+   "category": "puzzle",
+   "status": "passed",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": "2026-12-14T09:50:07+02:00",
+   "tested_by": "boxgames game tester",
+   "published_at": null,
+   "reason": "passed with a 75 second load; instructions in Spanish - translate for readers",
+   "provider_id": "86703",
+   "embed": "https://html5.gamemonetize.co/f5y1pd9aijdw8f3a7ao0gwn6id5doavj/"
   },
   {
    "slug": "draw-the-bridge-2",
