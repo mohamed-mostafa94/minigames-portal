@@ -61,6 +61,12 @@ run "noindex" python3 tools/gen/noindex_gate.py
 # tools/gen/poster_missing_debt.txt - debt, not an exception - and the gate prints that count on
 # every build and refuses a debt file whose size changed without its own count line changing.
 run "posters"     python3 tools/gen/check_posters.py
+
+# 14 Dec 2026 (Main 19:28): a list page printed its intro twice - once above the grid and again as
+# the first block of the body - and a heading whose paragraph had been dropped stayed behind on its
+# own. The cause was in apply_list_page_bodies.py and is fixed there; this reads the built pages so
+# a repeat cannot ship again.
+run "list prose"  python3 tools/gen/check_list_prose.py
 # 14 Dec 2026 (Main 19:10): the poster fix was confirmed on desktop and still cropped on a 390px
 # phone, because a phone rule outranked it. Any visual fix is checked at 390 and at 1280. This pass
 # states the poster's position at every breakpoint, last in the head, so no earlier rule can win.

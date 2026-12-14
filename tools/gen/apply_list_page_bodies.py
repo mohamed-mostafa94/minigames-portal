@@ -38,25 +38,48 @@ BODY_CSS = ('<style data-listbody>'
             '</style>')
 
 
-def build_section(lead, blocks):
+def build_section(lead, blocks, seed=""):
+    """One article block per page. A heading is printed only when a paragraph follows it.
+
+    Two defects lived here (measured 14 Dec 2026 on category/action and tag/box-games):
+
+      * the page's intro heading and paragraph were printed once above the grid and once again as
+        the body's first block, so every sentence of the intro appeared twice on the page;
+      * a heading whose paragraph was skipped as a duplicate was printed on its own, which is the
+        empty heading the owner photographed.
+
+    So the text already on the page above the grid is passed in as `seed`, and a heading waits in
+    `pending` until a paragraph that is actually printed needs it.
+    """
     out = ['<section class="b2-body"><div class="article">']
     seen = set()
+    norm = lambda t: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).strip()
+
+    def add(t):
+        seen.add(norm(t))
+
+    if seed:
+        add(seed)
     if lead:
         out.append(lead)
         out.append("\n")
-        seen.add(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", lead)).strip())
-    for i, b in enumerate(blocks):
+        add(lead)
+    pending = None
+    for b in blocks:
         if b.get("h"):
-            out.append("<h2 class=\"sec\">%s</h2>\n" % b["h"])
-        if b.get("p"):
-            # a block may repeat the page's own paragraph; print each distinct text once
-            # (Main, 14 Dec 2026: 1,394 duplicate paragraphs shipped this way)
-            key = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", b["p"])).strip()
-            if key in seen:
-                continue
-            seen.add(key)
-            out.append('<p class="b2-catprose">%s</p>' % b["p"])
-            out.append("\n" if i + 1 < len(blocks) else "")
+            pending = b["h"]
+            continue
+        if not b.get("p"):
+            continue
+        key = norm(b["p"])
+        if key in seen:
+            continue                      # the same text is already on the page: do not say it twice
+        if pending:
+            out.append('<h2 class="sec">%s</h2>\n' % pending)
+            pending = None
+        add(b["p"])
+        out.append('<p class="b2-catprose">%s</p>' % b["p"])
+        out.append("\n")
     out.append("</div></section>")
     return "".join(out)
 
@@ -109,7 +132,9 @@ def main():
         after = ANY_SEC.sub("", after)
         before = LEAD.sub("", before)
         after = LEAD.sub("", after)
-        new = before + (lead + "\n" if lead else "") + grid + build_section("", entry["blocks"]) + after + tail
+        # the intro already sitting above the grid is the copy that stays (Main 19:28: printed
+        # once, at the head), so it is passed in and the body never repeats it
+        new = before + (lead + "\n" if lead else "") + grid + build_section("", entry["blocks"], lead) + after + tail
         if BODY_CSS not in new:
             new = new.replace("</head>", BODY_CSS + "\n</head>", 1)
         if not dry and new != s:
