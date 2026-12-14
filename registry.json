@@ -11,10 +11,9 @@
   "two-player"
  ],
  "counts": {
-  "published": 502,
-  "rejected": 15,
-  "passed": 5,
-  "available": 3
+  "available": 3,
+  "published": 507,
+  "rejected": 15
  },
  "games": [
   {

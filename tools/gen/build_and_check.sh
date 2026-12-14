@@ -45,6 +45,10 @@ python3 tools/gen/audit_schema.py --fix
 python3 tools/gen/audit_schema.py
 python3 tools/gen/check_orphans.py
 python3 tools/gen/check_counts.py
+# registry.json's counts are derived from the games list: a hand-written number drifts the moment a
+# game publishes, and "how many games do we have" is asked every day.
+python3 tools/gen/sync_registry_counts.py
+
 # Fit the player to the game's own declared size, then judge it: the guard must run after the fit,
 # or it measures the state the build left behind instead of the state we ship.
 python3 tools/gen/player_fit.py --all
