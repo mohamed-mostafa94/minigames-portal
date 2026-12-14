@@ -5,11 +5,11 @@
   "puzzle": 199,
   "shooting": 21,
   "two-player": 14,
-  "sports": 26,
+  "sports": 27,
   "arcade": 188,
   "racing": 20,
   "strategy": 13,
-  "all": 507
+  "all": 508
  },
  "games": [
   {
@@ -9371,6 +9371,24 @@
     "en": "Animals Party Ball - 2 Player",
     "ar": "Animals Party Ball - 2 Player",
     "fr": "Animals Party Ball - 2 Player"
+   }
+  },
+  {
+   "slug": "paddel-masterclass",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Paddel Masterclass: a racket court that opens in an academy | Box Games",
+    "ar": "Paddel Masterclass: ملعب مضرب يبدأ من أكاديمية | بوكس جيمز",
+    "fr": "Paddel Masterclass : un court de raquette qui s'ouvre dans une académie | Box Games"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Paddel Masterclass",
+    "ar": "Paddel Masterclass",
+    "fr": "Paddel Masterclass"
    }
   }
  ]
