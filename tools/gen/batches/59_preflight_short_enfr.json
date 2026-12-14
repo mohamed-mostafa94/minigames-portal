@@ -1,0 +1,58 @@
+[
+ {
+  "slug": "sand-truck",
+  "lang": "en",
+  "kind": "replace",
+  "block": "body",
+  "old": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 19 October 2021 and last updated on 4 July 2025, which is 3 years and 8 months between the two. It is built in HTML5 and JavaScript.</p>",
+  "new": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in portrait, released on 19 October 2021 and last updated on 4 July 2025, which is 3 years and 8 months between the two. It is built in HTML5 and JavaScript. Those two dates belong together: the game shipped in October 2021 and was still being touched in July 2025, which is a long life for a browser puzzle.</p>"
+ },
+ {
+  "slug": "space-tower-defense",
+  "lang": "en",
+  "kind": "replace",
+  "block": "body",
+  "old": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 13 June 2022 and last updated on 27 June 2022, which is less than a month between the two. It is built in HTML5 and JavaScript.</p>",
+  "new": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 13 June 2022 and last updated on 27 June 2022, which is less than a month between the two. It is built in HTML5 and JavaScript. Less than a month between release and last update is a short window, and it reads like a game that was finished rather than extended.</p>"
+ },
+ {
+  "slug": "squad-tower",
+  "lang": "en",
+  "kind": "replace",
+  "block": "body",
+  "old": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 29 March 2022 and last updated on 13 May 2025, which is 3 years and 1 month between the two. It is built in Construct 3.</p>",
+  "new": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 29 March 2022 and last updated on 13 May 2025, which is 3 years and 1 month between the two. It is built in Construct 3. A three-year gap between release and update, on a game built in Construct 3, means it was built once and then left running.</p>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "en",
+  "kind": "replace",
+  "block": "body",
+  "old": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 16 June 2023 and last updated on 1 April 2025, which is 1 year and 9 months between the two. It is built in Unity WebGL.</p>",
+  "new": "<p>On the publisher's page the game is listed for the browser on desktop and mobile, in landscape, released on 16 June 2023 and last updated on 1 April 2025, which is 1 year and 9 months between the two. It is built in Unity WebGL. Unity WebGL, and a gap of under two years between the two dates, is the ordinary shape of a browser game.</p>"
+ },
+ {
+  "slug": "space-tower-defense",
+  "lang": "fr",
+  "kind": "replace",
+  "block": "body",
+  "old": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 13 juin 2022 et mis à jour le 27 juin 2022, soit moins d'un mois entre les deux. Il est construit en HTML5 and JavaScript.</p>",
+  "new": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 13 juin 2022 et mis à jour le 27 juin 2022, soit moins d'un mois entre les deux. Il est construit en HTML5 and JavaScript. Moins d'un mois entre la sortie et la dernière mise à jour : c'est le calendrier d'un jeu terminé d'un coup, pas d'un jeu qu'on a rallongé.</p>"
+ },
+ {
+  "slug": "squad-tower",
+  "lang": "fr",
+  "kind": "replace",
+  "block": "body",
+  "old": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 29 mars 2022 et mis à jour le 13 mai 2025, soit 3 ans et 1 mois entre les deux. Il est construit en Construct 3.</p>",
+  "new": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 29 mars 2022 et mis à jour le 13 mai 2025, soit 3 ans et 1 mois entre les deux. Il est construit en Construct 3. Trois ans et un mois entre les deux dates, pour un jeu construit sous Construct 3.</p>"
+ },
+ {
+  "slug": "war-of-tanks-3d",
+  "lang": "fr",
+  "kind": "replace",
+  "block": "body",
+  "old": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 16 juin 2023 et mis à jour le 1er avril 2025, soit 1 an et 9 mois entre les deux. Il est construit en Unity WebGL.</p>",
+  "new": "<p>Sur la page de l'éditeur, le jeu est annoncé pour le navigateur sur ordinateur et mobile, en paysage, sorti le 16 juin 2023 et mis à jour le 1er avril 2025, soit 1 an et 9 mois entre les deux. Il est construit en Unity WebGL. Un an et neuf mois séparent les deux dates, sous Unity WebGL.</p>"
+ }
+]
