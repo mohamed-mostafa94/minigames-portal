@@ -48,6 +48,10 @@ run "frame guard" python3 tools/gen/frame_guard.py
 # capture and fails when there is no capture to build from, so a game cannot publish
 # with a blank square in the lists.
 run "game icons"  python3 tools/gen/make_game_icons.py --check
+# 14 Dec 2026: a debt entry is written once and then read as if it were still true.
+# 44 of 116 entries described pages that had long since earned the gate. This measures
+# every entry and removes the ones that are no longer true, and says so in the log.
+run "debt"        python3 tools/gen/debt_check.py
 run "preflight"   python3 tools/gen/preflight.py --changed
 # 14 Dec 2026 (Main 12:37): a page that has earned index must not stay hidden.
 run "noindex" python3 tools/gen/noindex_gate.py
