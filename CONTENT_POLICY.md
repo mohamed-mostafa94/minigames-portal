@@ -69,3 +69,21 @@ of these when a browser with GPU acceleration is available.
 ## Live on the site, all checked against the six rules
 Slope, 8 Ball Pool, Four Colors, Spider Solitaire, Mini Golf, Connect 4, Master Chess.
 Artwork checked: none of the seven shows revealing imagery or suggestive content.
+
+## Gate rules must be born with a debt list
+
+A rule that blocks a site-wide fix because of a problem that existed before the fix is a rule
+that stops the repair and punishes nothing. Every publishing condition added to
+`tools/gen/preflight.py` ships with a debt list on the same day, not after a push has already
+been blocked by it:
+
+- `figure_debt.json` - pages short of their figures.
+- `word_debt.json` - already-published pages with a body under 550 words. A page touched for a
+  technical change (footer, header, CSS) passes and stays recorded; a new page or a conversion
+  must reach the bar with no exception.
+- `missing_lang_debt.json` - noindex pages with no written body in a language. They pass a
+  technical change because nothing about them is indexed, and they stay content work: an Arabic
+  visitor on an Arabic page with no Arabic text is an experience defect, not an SEO one.
+
+Each list only shrinks. A page that no longer needs its entry comes out, and the next batch
+reports the number it was and the number it is.
