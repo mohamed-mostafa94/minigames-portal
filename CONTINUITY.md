@@ -547,3 +547,18 @@ The tag is rewritten on every build, so a diff that touches a thousand files and
 but `name="build" content="..."` is the stamp, not the content. Read such a diff by what changed
 inside the files before calling it a mass edit: `git diff --stat` counts files, and the stamp
 alone accounts for all of them.
+
+## Pushing from a sandbox with no git token (14 December 2026)
+
+There is no push credential in the agent sandbox: `git push` stops at "could not read Username".
+Do not reach for the GitHub web UI to work around it. Its upload widget prefixes the staged file
+name with a number, so an upload commit landed as `tools/gen/3-build_and_check.sh` and had to be
+deleted in a follow-up commit; the mistake was only visible from `git fetch`, not from the page.
+
+The route that works is a bundle handed to the desk, which holds a real push token:
+
+    git bundle create /tmp/x.bundle origin/main..HEAD
+    git bundle verify /tmp/x.bundle
+
+The commit POST in the web UI also answers with a browser error page while the commit lands, so the
+page is not evidence either way: `git fetch` and read `origin/main` is.
