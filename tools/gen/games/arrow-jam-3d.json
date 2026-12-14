@@ -8,7 +8,7 @@
   960,
   540
  ],
- "embed": "https://html5.gamemonetize.co/njagdl43bt1w94fglx7kwt1n0c8copvd/",
+ "embed": "https://html5.gamemonetize.co/njagdl43bt1w94fglx7kwt1n0c8copvd/?gamedomain=https://boxgames.online/",
  "og_image": "https://boxgames.online/assets/shots/arrow-jam-3d-1-v1.webp",
  "icon": {
   "240": "/assets/icons/v2/arrow-jam-3d-240.webp",
@@ -22,15 +22,15 @@
  "controls": {
   "en": [
    "Mouse or finger",
-   "Tap an arrow and it slides out of the board the way it points"
+   "Drag the arrow the way it points and it slides out of the board"
   ],
   "ar": [
    "ماوس أو إصبع",
-   "اضغط على السهم فيخرج من اللوحة في الاتجاه الذي يشير إليه"
+   "اسحب السهم في الاتجاه الذي يشير إليه فيخرج من اللوحة"
   ],
   "fr": [
    "Souris ou doigt",
-   "Touchez une flèche : elle sort du plateau dans la direction qu'elle indique"
+   "Glissez la flèche dans la direction qu'elle indique : elle sort du plateau"
   ]
  },
  "meta": {
@@ -64,10 +64,10 @@
     ]
    },
    {
-    "h2": "Tapping an arrow is the whole control",
+    "h2": "Dragging an arrow is the whole control",
     "p": [
-     "You tap an arrow and it slides out of the board in the direction it points. The green arrow left the board to the left, the cyan arrow left it to the right, and the counter fell from 2/2 to 1/2 and then to 0/2.",
-     "That is the whole interaction. There is nothing to drag, no piece to place, and no button to confirm: one tap moves one arrow, or nothing happens if the arrow cannot move."
+     "You drag an arrow in the direction it points and it slides out of the board. The green arrow left the board to the left, the cyan arrow left it to the right, and the counter fell from 2/2 to 1/2 and then to 0/2.",
+     "That is the whole interaction, and it is a drag rather than a click: I clicked the arrow three times on the first board and the counter did not move. Press the arrow, slide it the way it points, let go, and it leaves the board. There is no piece to place and no button to confirm."
     ]
    },
    {
@@ -129,10 +129,10 @@
     ]
    },
    {
-    "h2": "الضغط على السهم هو التحكم كله",
+    "h2": "سحب السهم هو التحكم كله",
     "p": [
-     "تضغط على السهم فينزلق خارج اللوحة في الاتجاه الذي يشير إليه. السهم الأخضر خرج من الجهة اليسرى، والسهم السماوي خرج من الجهة اليمنى، والعدّاد نزل من 2/2 إلى 1/2 ثم إلى 0/2.",
-     "هذا كل التفاعل في اللعبة: لا شيء تسحبه، ولا قطعة تضعها، ولا زر تأكيد. ضغطة واحدة تحرّك سهمًا واحدًا، أو لا يحدث شيء إن كان السهم لا يستطيع الحركة."
+     "تسحب السهم في الاتجاه الذي يشير إليه فينزلق خارج اللوحة. السهم الأخضر خرج من الجهة اليسرى، والسهم السماوي خرج من الجهة اليمنى، والعدّاد نزل من 2/2 إلى 1/2 ثم إلى 0/2.",
+     "هذا كل التفاعل، وهو سحب لا ضغط: ضغطت على السهم ثلاث مرات في أول لوحة فلم يتحرك العدّاد. اضغط على السهم واسحبه في اتجاهه ثم ارفع إصبعك فيخرج من اللوحة. لا قطعة تضعها ولا زر تأكيد."
     ]
    },
    {
@@ -198,7 +198,7 @@
     "h2": "أسلوب اللعب الصحيح خطوة بخطوة",
     "p": [
      "أول ما تظهر المرحلة، لا تضغط شيئًا. اقرأ اتجاه كل سهم وحدد السهم الذي مخرجه مفتوح تمامًا، وابدأ به، ثم انظر ما الذي انفتح بعده. هذه الطريقة تحوّل اللوحة المزدحمة إلى سلسلة واضحة، وتجعل الخطأ نادرًا حتى في المراحل الكبيرة.",
-     "وإذا وصلت إلى حالة مسدودة، اضغط Reset وأعد الترتيب من جديد؛ إعادة المرحلة لا تكلفك شيئًا في اللعبة، لكنها تعلّمك أي سهم كان يجب أن يبقى للآخر. المرحلة القصيرة تجعل التجربة أرخص من التفكير الطويل، وهذا في صالحك."
+     "وإذا وصلت إلى حالة مسدودة، استخدم زر Reset وأعد الترتيب من جديد؛ إعادة المرحلة لا تكلفك شيئًا في اللعبة، لكنها تعلّمك أي سهم كان يجب أن يبقى للآخر. المرحلة القصيرة تجعل التجربة أرخص من التفكير الطويل، وهذا في صالحك."
     ]
    }
   ],
@@ -218,10 +218,10 @@
     ]
    },
    {
-    "h2": "Toucher une flèche est toute la commande",
+    "h2": "Glisser une flèche est toute la commande",
     "p": [
-     "Vous touchez une flèche et elle glisse hors du plateau dans la direction qu'elle indique. La flèche verte est sortie à gauche, la cyan à droite, et le compteur est passé de 2/2 à 1/2 puis à 0/2.",
-     "C'est toute l'interaction : rien à faire glisser, aucune pièce à poser, aucun bouton à confirmer. Un toucher déplace une flèche, ou rien ne bouge si elle est bloquée."
+     "Vous glissez une flèche dans la direction qu'elle indique et elle sort du plateau. La flèche verte est sortie à gauche, la cyan à droite, et le compteur est passé de 2/2 à 1/2 puis à 0/2.",
+     "C'est toute l'interaction, et c'est un glissement et non un clic : trois clics sur la flèche au premier plateau n'ont pas bougé le compteur. Appuyez sur la flèche, faites-la glisser dans son sens, relâchez : elle quitte le plateau. Aucune pièce à poser, aucun bouton à confirmer."
     ]
    },
    {
