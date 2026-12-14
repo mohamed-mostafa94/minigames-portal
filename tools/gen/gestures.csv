@@ -10,3 +10,4 @@ bomber-friends,gamepix,click,"FALLBACK: start screen only - Play Now stuck on Tr
 bouncing-blob,gamepix,ref-click,"GamePix OK PLAY NOW by ref -> loading -> title screen -> play button bottom-left of title -> tap field to hop",2026-12-14
 break-the-candy,gamepix,ref-click,"poster -> GamePix OK PLAY NOW by ref -> ad panel SKIP click -> own title screen -> NEW GAME click -> gameplay",2026-12-14
 brick-breaker-classic-arcade-fun,gamepix,ref-click+drag,"Play now poster -> GamePix OK PLAY NOW by ref -> name screen OK (canvas: plain click did nothing, drag on the OK spot worked) -> menu CLASSIC by drag -> gameplay; fired once, captured turn 2; hid page Close/Expand buttons",2026-12-14
+brutal-zombies,gamepix,ref-click,"Play now poster -> GamePix OK PLAY NOW by ref -> SKIP ad by ref (click-at missed) -> game title PLAY NOW -> GameMonetize ad ~20s -> LEVEL 1 CONTINUE -> FPS gameplay; drag rotates camera; death -> level screen again",2026-12-14
