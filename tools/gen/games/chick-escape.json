@@ -1,0 +1,193 @@
+{
+ "slug": "chick-escape",
+ "name": "Chick Escape",
+ "publisher": "GameMonetize",
+ "category": "arcade",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://html5.gamemonetize.co/mij5mql7zxo6fewnnvjb2to2ho7dpg5c/",
+ "og_image": "https://boxgames.online/assets/shots/chick-escape-1-v1.webp",
+ "icon": {
+  "240": "https://boxgames.online/assets/icons/v2/chick-escape-240.webp",
+  "120": "https://boxgames.online/assets/icons/v2/chick-escape-120.webp"
+ },
+ "lede": {
+  "en": "TODO: lede for Chick Escape (en)",
+  "fr": "TODO: lede for Chick Escape (fr)",
+  "ar": "TODO: lede for Chick Escape (ar)"
+ },
+ "controls": {
+  "en": [
+   "TODO: control line 1",
+   "TODO: control line 2"
+  ],
+  "fr": [
+   "TODO: control line 1",
+   "TODO: control line 2"
+  ],
+  "ar": [
+   "TODO: control line 1",
+   "TODO: control line 2"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "TODO: title for Chick Escape (en)",
+   "description": "TODO: description for Chick Escape (en)"
+  },
+  "fr": {
+   "title": "TODO: title for Chick Escape (fr)",
+   "description": "TODO: description for Chick Escape (fr)"
+  },
+  "ar": {
+   "title": "TODO: title for Chick Escape (ar)",
+   "description": "TODO: description for Chick Escape (ar)"
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Chick Escape is",
+    "p": [
+     "TODO: 550+ words per language. Section: What {n} is"
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "TODO: 550+ words per language. Section: Controls"
+    ]
+   },
+   {
+    "h2": "What we actually played",
+    "p": [
+     "TODO: 550+ words per language. Section: What we actually played"
+    ]
+   },
+   {
+    "h2": "Tips",
+    "p": [
+     "TODO: 550+ words per language. Section: Tips"
+    ]
+   },
+   {
+    "h2": "Bottom line",
+    "p": [
+     "TODO: 550+ words per language. Section: Bottom line"
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Chick Escape",
+    "p": [
+     "TODO: 550+ words per language. Section: Ce qu'est {n}"
+    ]
+   },
+   {
+    "h2": "Commandes",
+    "p": [
+     "TODO: 550+ words per language. Section: Commandes"
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué",
+    "p": [
+     "TODO: 550+ words per language. Section: Ce que nous avons joué"
+    ]
+   },
+   {
+    "h2": "Conseils",
+    "p": [
+     "TODO: 550+ words per language. Section: Conseils"
+    ]
+   },
+   {
+    "h2": "En résumé",
+    "p": [
+     "TODO: 550+ words per language. Section: En résumé"
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي Chick Escape",
+    "p": [
+     "TODO: 550+ words per language. Section: ما هي {n}"
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "TODO: 550+ words per language. Section: التحكم"
+    ]
+   },
+   {
+    "h2": "ما جرّبناه فعلاً",
+    "p": [
+     "TODO: 550+ words per language. Section: ما جرّبناه فعلاً"
+    ]
+   },
+   {
+    "h2": "نصائح للعب",
+    "p": [
+     "TODO: 550+ words per language. Section: نصائح للعب"
+    ]
+   },
+   {
+    "h2": "الخلاصة",
+    "p": [
+     "TODO: 550+ words per language. Section: الخلاصة"
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "TODO: question 1 (en)",
+    "TODO: answer 1"
+   ],
+   [
+    "TODO: question 2 (en)",
+    "TODO: answer 2"
+   ],
+   [
+    "TODO: question 3 (en)",
+    "TODO: answer 3"
+   ]
+  ],
+  "fr": [
+   [
+    "TODO: question 1 (fr)",
+    "TODO: answer 1"
+   ],
+   [
+    "TODO: question 2 (fr)",
+    "TODO: answer 2"
+   ],
+   [
+    "TODO: question 3 (fr)",
+    "TODO: answer 3"
+   ]
+  ],
+  "ar": [
+   [
+    "TODO: question 1 (ar)",
+    "TODO: answer 1"
+   ],
+   [
+    "TODO: question 2 (ar)",
+    "TODO: answer 2"
+   ],
+   [
+    "TODO: question 3 (ar)",
+    "TODO: answer 3"
+   ]
+  ]
+ },
+ "notes": "Scaffold by the builder, 14 Dec 2026. Article, lede, meta and FAQ text are TODO for the content desks; structure and embed are final."
+}
