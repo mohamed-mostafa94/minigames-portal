@@ -1284,6 +1284,7 @@ assets/icons/box-games-sudoku-240.v2.webp
 assets/og/box-games-sudoku.jpg
 assets/shots/box-games-sudoku-1-ar-v1.webp
 assets/shots/box-games-sudoku-1-en-v1.webp
+assets/shots/box-games-sudoku-1-en-v2.webp
 assets/shots/box-games-sudoku-1-v1.webp
 fr/game/box-games-sudoku/index.html
 from-box-games/owned-sudoku/build-v1/Godot-LICENSE.txt
