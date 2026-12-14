@@ -19,3 +19,5 @@ chief-joust,gamepix,poster+splash,"Play now poster by coordinates -> Start Game 
 choosethecolor,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY NOW by ref -> title PLAY ignores click-at and synthetic pointer events; a short real drag started the round",2026-12-14
 christmas-candy-cane,gamepix,poster+splash,"Play now poster by coordinates -> OK PLAY NOW by ref -> title PLAY by coordinates -> post office gameplay with falling parcel",2026-12-14
 cat-clicker,gamepix,poster,"Play now poster by coordinates -> loaded straight into gameplay; slow-game banner dismissed via Ignore; clicking the cat triggered a 30s ad, waited it out",2026-12-14
+cerkio,gamemonetize,poster+ad,"Play now poster by coordinates -> GameMonetize pre-roll black ad with a 31s countdown that resets; SKIP inert; game frame never received its canvas across four fresh loads",2026-12-14
+christmas-fishing,gamepix,poster+splash+language,"Play now poster by coordinates -> OK PLAY NOW by ref -> language flag picker, clicked the UK flag by coordinates -> TAP TO PLAY by coordinates -> underwater fishing gameplay",2026-12-14
