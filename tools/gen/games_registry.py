@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""One registry for every game: what exists, who has it, and what happened to it.
+
+The registry is the only reference a writer consults before writing, and it answers
+"no" for any game already in it. Status values:
+
+  available   a candidate that has not been tested
+  assigned    handed to a writer or tester; returns to available after an hour
+  written     a page exists, not published yet
+  published   live
+  rejected    tested and refused, with the reason
+
+It is regenerated from the sources of truth (the catalogue for published pages, the
+retired list for refusals, the candidate file for new games) and keeps every status a
+person set by hand.
+
+  python3 tools/gen/games_registry.py            # rebuild and report
+  python3 tools/gen/games_registry.py --report   # report only
+"""
+import json
+import pathlib
+import sys
+import time
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+REG = ROOT / "games-registry.json"
+CANDS = ROOT / "tools" / "gen" / "candidate_games.json"
+CATS = ("puzzle", "arcade", "action", "sports", "shooting", "racing", "strategy", "two-player")
+ASSIGN_HOURS = 1
+
+
+def load(path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def main():
+    report_only = "--report" in sys.argv
+    prior = {g["slug"]: g for g in (load(REG, {"games": []}).get("games") or [])}
+    catalogue = load(ROOT / "tools" / "gen" / "catalogue.json", {"games": []})["games"]
+    retired = load(ROOT / "tools" / "gen" / "retired_games.json", {})
+    cands = load(CANDS, [])
+
+    games = {}
+    for g in catalogue:
+        slug = g["slug"]
+        old = prior.get(slug, {})
+        games[slug] = {
+            "slug": slug,
+            "title": (g.get("name") or {}).get("en") if isinstance(g.get("name"), dict) else g.get("name"),
+            "category": g.get("cat"),
+            "status": old.get("status") if old.get("status") == "rejected" else "published",
+            "assigned_to": old.get("assigned_to"),
+            "tested_at": old.get("tested_at"),
+            "reason": old.get("reason") if old.get("status") == "rejected" else None,
+        }
+    for slug, rec in retired.items():
+        old = prior.get(slug, {})
+        games[slug] = {
+            "slug": slug,
+            "title": old.get("title"),
+            "category": old.get("category"),
+            "status": "rejected",
+            "assigned_to": None,
+            "tested_at": old.get("tested_at"),
+            "reason": rec.get("reason"),
+        }
+    for c in cands:
+        slug = c.get("slug") or c.get("id")
+        if slug in games:
+            continue          # already a page: the catalogue wins, never re-list it
+        old = prior.get(slug, {})
+        status = old.get("status") or "available"
+        assigned = old.get("assigned_to")
+        since = old.get("assigned_at")
+        if status == "assigned" and since:
+            try:
+                age = (time.time() - float(since)) / 3600.0
+                if age > ASSIGN_HOURS:
+                    status, assigned = "available", None
+            except Exception:
+                pass
+        games[slug] = {
+            "slug": slug,
+            "title": c.get("title"),
+            "category": (c.get("site") or c.get("cat") or "").strip().lower(),
+            "status": status,
+            "assigned_to": assigned,
+            "assigned_at": since if status == "assigned" else None,
+            "tested_at": old.get("tested_at"),
+            "reason": old.get("reason"),
+            "provider_id": c.get("id"),
+            "embed": c.get("url"),
+        }
+
+    counts = {}
+    by_cat = {}
+    for g in games.values():
+        counts[g["status"]] = counts.get(g["status"], 0) + 1
+        if g["status"] in ("available", "assigned", "written"):
+            by_cat.setdefault(g["category"] or "?", {})
+            by_cat[g["category"] or "?"][g["status"]] = by_cat[g["category"] or "?"].get(g["status"], 0) + 1
+
+    if not report_only:
+        REG.write_text(json.dumps({
+            "_note": ("The only reference before writing: any game already here is not written again. "
+                      "assigned returns to available after an hour. Categories are the eight the site uses."),
+            "categories": list(CATS),
+            "counts": counts,
+            "games": sorted(games.values(), key=lambda g: (g["status"], g["slug"])),
+        }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    print("registry: %d games | %s" % (len(games), counts))
+    print("categories in use: %s" % ", ".join(CATS))
+    print("open for writing by category:")
+    for cat in CATS:
+        row = by_cat.get(cat, {})
+        if row:
+            print("   %-12s %s" % (cat, row))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
