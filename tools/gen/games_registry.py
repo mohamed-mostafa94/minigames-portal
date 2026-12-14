@@ -111,6 +111,8 @@ def main():
             "counts": counts,
             "games": sorted(games.values(), key=lambda g: (g["status"], g["slug"])),
         }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        # the tester, the reviewer and any writer read it from the site, not from the repo
+        (ROOT / "registry.json").write_text(REG.read_text(encoding="utf-8"), encoding="utf-8")
 
     print("registry: %d games | %s" % (len(games), counts))
     print("categories in use: %s" % ", ".join(CATS))
