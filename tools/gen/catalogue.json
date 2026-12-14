@@ -4,12 +4,12 @@
   "action": 28,
   "puzzle": 198,
   "shooting": 21,
-  "two-player": 12,
+  "two-player": 13,
   "sports": 26,
   "arcade": 188,
   "racing": 20,
   "strategy": 12,
-  "all": 502
+  "all": 503
  },
  "games": [
   {
@@ -9281,6 +9281,24 @@
     "en": "Slope Goal 3D",
     "ar": "Slope Goal 3D",
     "fr": "Slope Goal 3D"
+   }
+  },
+  {
+   "slug": "mini-huggy-2-player",
+   "cat": "two-player",
+   "label": null,
+   "title": {
+    "en": "Mini Huggy - 2 Player: two players, one forest, one key | Box Games",
+    "ar": "Mini Huggy - 2 Player: لاعبين وغابة واحدة ومفتاح واحد | Box Games",
+    "fr": "Mini Huggy - 2 Player : deux joueurs, une forêt, une clé | Box Games"
+   },
+   "listed_in": [
+    "two-player"
+   ],
+   "name": {
+    "en": "Mini Huggy - 2 Player",
+    "ar": "Mini Huggy - 2 Player",
+    "fr": "Mini Huggy - 2 Player"
    }
   }
  ]

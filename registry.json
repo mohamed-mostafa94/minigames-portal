@@ -101,13 +101,13 @@
    "slug": "mini-huggy-2-player",
    "title": "Mini Huggy - 2 Player",
    "category": "two-player",
-   "status": "passed",
+   "status": "published",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": "2026-12-14T10:08:50+02:00",
    "tested_by": null,
    "input": null,
-   "published_at": null,
+   "published_at": "2026-12-14T11:07:36+02:00",
    "reason": null,
    "note": null,
    "provider_id": "e9ag86qb2ppua208lbnq9e4kd60x4pti",
@@ -6500,7 +6500,7 @@
    "input": null,
    "published_at": "2026-12-12T17:55:31+02:00",
    "reason": null,
-   "note": "PLAY button does not respond to clicks: tried screenshot-pixel coordinates, CSS-pixel coordinates and Enter, and the page exposes no accessibility refs, so the game could not be started at all and only the title screen was captured. Needs a tester re-check: if the play button does not respond for a visitor either, the game is failed."
+   "note": "PLAY does not respond to clicks: tried screenshot-pixel coordinates, CSS-pixel coordinates and Enter, and the page exposes no accessibility refs, so the game cannot be started and the title screen is the only capture available. Decision 2026-12-14: the page stays up but is noindex in all three languages and out of the sitemap until the publisher fixes the button. Removing the page is the user's call."
   },
   {
    "slug": "wild-west-gun-game",
