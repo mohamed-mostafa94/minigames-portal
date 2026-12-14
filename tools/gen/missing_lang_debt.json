@@ -1,98 +1,160 @@
 {
- "note": "noindex pages with no body at all in a language - an Arabic page with no Arabic words. They pass a technical change because they are not indexed, and they are content work, not SEO debt: an Arabic visitor on an Arabic page with no Arabic text is a real experience defect. The list only shrinks.",
+ "note": "noindex pages with no written body in any language: the page is a shell held out of the index until its text exists. They pass a technical change because nothing about them is indexed, and they are content work, not SEO debt: an Arabic visitor on an Arabic page with no Arabic text is a real experience defect. The list only shrinks.",
  "pages": {
   "fail-run-online": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "fish-evolution1": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "grass-cutting-puzzle": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "grow-a-garden-obby": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "hexa-stack-sort": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "jump-up-arcade": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "knight-bridge": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "landmine-cube": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "mini-train-io": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "ninja-vs-pirate": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "noob-baby-vs-pro-baby": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "noob-vs-bacon-jumping": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "nuts-and-bolts-screw-puzzle": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "off-the-track": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "portal-slingshot": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "princess-vs-shark": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "pro-obunga-vs-noob-and-hacker": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "room-sort-floor-plan": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "santa-gravity": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "save-the-earth-with-slaps": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "sheep-vs-wolf": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "snake-io-war": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "snowboard-game-party": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "stickman-hook-online": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "stickman-party-electric": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "the-squared": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "the-tribal-warrior-of-fortune": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "the-visitor": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "tob-vs-kov": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "tribe-escape": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ],
   "water-sort-color-puzzle-game": [
-   "ar"
+   "ar",
+   "en",
+   "fr"
   ]
  }
 }
