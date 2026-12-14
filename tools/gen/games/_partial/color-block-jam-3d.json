@@ -16,7 +16,8 @@
  },
  "lede": {
   "en": "ColorBlockJam is a block puzzle in a narrow portrait frame: move the coloured blocks out of the exits of the same colour, level after level, with different items appearing in each one. Free in the browser at 350 by 600 on a computer, with one pre-roll ad of about 15 seconds and Level 1 at about 40 seconds.",
-  "fr": "ColorBlockJam est un puzzle de blocs dans un cadre portrait étroit : faites sortir les blocs colorés par les sorties de la même couleur, niveau après niveau, avec des objets différents qui apparaissent à chacun. Gratuit dans le navigateur en 350 sur 600 sur ordinateur, avec une publicité d'entrée d'environ 15 secondes et le niveau 1 vers 40 secondes."
+  "fr": "ColorBlockJam est un puzzle de blocs dans un cadre portrait étroit : faites sortir les blocs colorés par les sorties de la même couleur, niveau après niveau, avec des objets différents qui apparaissent à chacun. Gratuit dans le navigateur en 350 sur 600 sur ordinateur, avec une publicité d'entrée d'environ 15 secondes et le niveau 1 vers 40 secondes.",
+  "ar": "ColorBlockJam لعبة ألغاز بلوكات: حرّك البلوكات الملوّنة حتى تخرج من الأبواب التي تحمل لونها، مستوى بعد مستوى. تُفتح في المتصفح مع إعلان قبل البداية، والناشر لا يعلّمها جاهزة للهاتف."
  },
  "controls": {
   "en": [
@@ -28,6 +29,10 @@
    "Clic de souris ou appui, comme l'éditeur l'écrit",
    "L'instruction de l'éditeur tient en une ligne : clic de souris ou appui pour jouer. Aucune touche, aucune direction de glissement et aucun bouton n'est nommé, et cette page n'ajoute pas de schéma de son cru.",
    "L'éditeur marque aussi ce jeu comme non compatible mobile, et les commandes décrites sont une souris ou un clic. Un visiteur sur téléphone ne doit pas s'attendre à ce qu'il y fonctionne."
+  ],
+  "ar": [
+   "سحب البلوك بالفأرة أو باللمس، كما يكتبه الناشر: «Mouse click or tap to play»",
+   "سطر التحكم عند الناشر جملة واحدة: نقرة فأرة أو لمسة للعب، ولا يسمّي مفتاحًا ولا زرًا ولا اتجاه سحب، وهذه الصفحة لا تضيف مخططًا من عندها. والذي رأيناه أن السحب يحرّك البلوك فعلًا في اللوحة، لا النقر وحده."
   ]
  },
  "meta": {
@@ -38,6 +43,10 @@
   "fr": {
    "title": "ColorBlockJam : sortez les blocs par les sorties assorties | Box Games",
    "description": "Un puzzle de blocs en cadre portrait 350 sur 600 : faites sortir les blocs colorés par les sorties de la même couleur. Sur ordinateur dans le navigateur, une publicité d'entrée, niveau 1 vers 40 secondes."
+  },
+  "ar": {
+   "title": "ColorBlockJam: ألغاز بلوكات ملوّنة في المتصفح",
+   "description": "لعبة ألغاز بلوكات: حرّك كل بلوك ملوّن حتى يخرج من الباب الذي بلونه، مستوى بعد مستوى. تُلعب في المتصفح مع إعلان قبل البداية، والناشر لا يعلنها جاهزة للهاتف."
   }
  },
  "article": {
@@ -142,6 +151,62 @@
      "Pas à un visiteur sur téléphone, vu l'indicateur mobile de l'éditeur, ni à qui veut connaître le nombre de niveaux avant de commencer, car la source ne dit que « plusieurs »."
     ]
    }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي ColorBlockJam",
+    "p": [
+     "لعبة ألغاز بلوكات تُلعب في المتصفح، وفكرتها في سطر واحد يكتبه الناشر: حرّك البلوكات الملوّنة حتى تخرج من الأبواب التي تحمل اللون نفسه. ويضيف الوصف أن للعبة عدة مستويات، وأن عناصر متنوعة تظهر في كل مستوى بشكل عشوائي لتزيد متعة اللعب، أي أن المستويات تتشابه في القاعدة وتختلف في التفاصيل.",
+     "وصفحة الموزّع تكتب أن مطوّرها ZhangChuan، وأنها نُشرت في 6 أغسطس 2025. ولا تنشر الصفحة تقييمًا ولا عددًا للاعبين، فهذه الصفحة لا تضع رقمًا من عندها."
+    ]
+   },
+   {
+    "h2": "الاسم: ColorBlockJam لا Color Block Jam 3D",
+    "p": [
+     "الاسم على صفحة الناشر هو ColorBlockJam كلمة واحدة بلا مسافات، وهو الاسم المعتمد في عنوان هذه الصفحة ونصها. أما المسار الذي تصل به إلى الموقع فيكتب color-block-jam-3d، وهو اسم ملف لا اسم لعبة، ولهذا قد تجد الاسمين في مكانين مختلفين: اسم رسمي عند الناشر، واسم مسار داخلي عندنا."
+    ]
+   },
+   {
+    "h2": "قبل أن تبدأ: إعلان، ثم المستوى الأول",
+    "p": [
+     "عند الفتح يظهر إعلان قبل البداية مدته نحو 15 ثانية، وبعده تبدأ اللعبة. والزمن من لحظة الفتح حتى الوصول إلى المستوى الأول كان نحو 40 ثانية، أي أن الإعلان يستهلك جزءًا كبيرًا من أول دقيقة قبل أن ترى اللوحة.",
+     "والإعلان يظهر قبل اللعبة لا داخلها: بعد انتهائه تبدأ الجولة، ولم يقطع اللعب شيء في التجربة القصيرة التي أجريناها."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "جرّبنا ثلاثة أشياء، ونسجّلها كما هي: اللعبة تُفتح وتعمل في المتصفح، والوصول إلى المستوى الأول استغرق نحو 40 ثانية منها إعلان قبل البداية بنحو 15 ثانية، وسحب بلوك حرّكه في اللوحة فعلًا.",
+     "ولم نجرّب ما بعد ذلك: لا نعرف كم مستوى في اللعبة، ولا ما هي العناصر التي تظهر عشوائيًا ولا ما تفعله، ولا هل هناك عدّاد حركات أو نجوم أو تقييم في نهاية المستوى، ولا هل يظهر الإعلان في كل فتح أم في الأول فقط."
+    ]
+   },
+   {
+    "h2": "ما يقوله الوصف وما لا يقوله",
+    "p": [
+     "وصف الناشر قصير ويقول ثلاثة أشياء: حرّك البلوكات الملوّنة، وأخرجها من الأبواب التي تحمل لونها، ولكل مستوى عناصر تظهر عشوائيًا. وهو لا يذكر عدد البلوكات في اللوحة، ولا كيف تُرتَّب الحركات، ولا هل الحركة محدودة بعدد.",
+     "وهذا القصر لا يعني عيبًا في اللعبة، لكنه يعني أن من يفتحها يعرف الهدف ولا يعرف القواعد كاملة قبل أن يجرّب: هل يتحرك البلوك في خط واحد أم في أي اتجاه؟ وهل يخرج من الباب الذي يمر به أم يجب أن يتوقف عنده؟ أسئلة تظهر من اللعب لا من الوصف، وهذه الصفحة لا تجيب عنها."
+    ]
+   },
+   {
+    "h2": "الهاتف والحاسوب",
+    "p": [
+     "صفحة الناشر تعلّم اللعبة بأنها غير جاهزة للهاتف (Mobile Ready: No)، وشاشتها عمودية. ولهذا لا نكتب هنا أن اللعبة تعمل على الهاتف: الذي نعرفه أن الناشر نفسه لا يعلنها للهاتف، ومن يفتحها على شاشة صغيرة يفتحها على مسؤوليته.",
+     "أما على الحاسوب فتعمل في المتصفح بلا تثبيت وبلا حساب، وهذا ما رأيناه."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألغاز البلوكات التي تُحل بالترتيب لا بالسرعة، ومن يفضّل جلسة قصيرة على مستوى واحد. الفكرة واضحة من أول ثانية: لكل لون باب، ولكل باب لون واحد.",
+     "ولا تناسب من يريد اللعب على الهاتف، ولا من لا يحب انتظار إعلان قبل أن يبدأ، ولا من يبحث عن لعبة حركة أو لاعبين اثنين."
+    ]
+   },
+   {
+    "h2": "الخلاصة",
+    "p": [
+     "ColorBlockJam فكرة ألغاز نظيفة ومكتوبة في سطر: بلوكات ملوّنة وأبواب بألوانها، ومستويات تختلف بما يظهر فيها من عناصر. وما ينقص الصفحة اليوم هو التفاصيل التي لا يعطيها الناشر ولا تعطيها تجربة قصيرة: عدد المستويات، ومعنى العناصر العشوائية، وما يحدث في نهاية المستوى."
+    ]
+   }
   ]
  },
  "faq": {
@@ -203,6 +268,32 @@
    [
     "Avez-vous terminé un niveau ?",
     "Non. Nous avons fait sortir un bloc par sa sortie au niveau 1 et nous nous sommes arrêtés là."
+   ]
+  ],
+  "ar": [
+   [
+    "هل ColorBlockJam مجانية؟",
+    "تُلعب في المتصفح بلا تثبيت وبلا حساب، وهذا ما رأيناه."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "الناشر يعلّمها بأنها غير جاهزة للهاتف (Mobile Ready: No)، فلا نعد بتشغيلها على شاشة صغيرة."
+   ],
+   [
+    "كيف ألعب؟",
+    "بسحب البلوك كما رأينا، وبالنقر أو اللمس كما يكتب الناشر في سطر التحكم."
+   ],
+   [
+    "هل فيها إعلان؟",
+    "نعم، إعلان قبل البداية بنحو 15 ثانية في التجربة التي أجريناها."
+   ],
+   [
+    "كم مستوى فيها؟",
+    "لا نعرف، والناشر يذكر أن للعبة عدة مستويات دون عدد."
+   ],
+   [
+    "من طوّرها ومتى نُشرت؟",
+    "صفحة الموزّع تكتب ZhangChuan، وتاريخ النشر 6 أغسطس 2025."
    ]
   ]
  },
