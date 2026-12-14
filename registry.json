@@ -13,8 +13,8 @@
  "counts": {
   "published": 500,
   "rejected": 13,
-  "passed": 8,
-  "available": 4
+  "passed": 7,
+  "available": 5
  },
  "games": [
   {
@@ -32,32 +32,32 @@
    "embed": "https://html5.gamemonetize.co/kkme33zpb3ryl3zlszpu0c0d55je6brh/"
   },
   {
-   "slug": "mini-huggy-2-player",
-   "title": "Mini Huggy - 2 Player",
-   "category": "two-player",
+   "slug": "paddel-masterclass",
+   "title": "Paddel Masterclass",
+   "category": "sports",
    "status": "available",
    "assigned_to": null,
    "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
+   "tested_at": "2026-12-14T09:44:12+02:00",
+   "tested_by": "boxgames tester B",
    "published_at": null,
-   "reason": null,
-   "provider_id": "e9ag86qb2ppua208lbnq9e4kd60x4pti",
-   "embed": "https://html5.gamemonetize.co/e9ag86qb2ppua208lbnq9e4kd60x4pti/"
+   "reason": "unverified: needs a re-test under the 120 second play criterion",
+   "provider_id": "93608",
+   "embed": "https://html5.gamemonetize.co/0dejdluy1ldec186meq2f2g8gy6zwtjw/"
   },
   {
-   "slug": "void-shroud",
-   "title": "Void Shroud",
-   "category": "action",
+   "slug": "sweet-match-puzzle",
+   "title": "Sweet Match Puzzle",
+   "category": "puzzle",
    "status": "available",
    "assigned_to": null,
    "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
+   "tested_at": "2026-12-14T09:44:12+02:00",
+   "tested_by": "boxgames tester B",
    "published_at": null,
-   "reason": null,
-   "provider_id": "94720",
-   "embed": "https://html5.gamemonetize.co/h14t9njltta333tuf6o823g3x39wzuzx/"
+   "reason": "unverified: needs a re-test under the 120 second play criterion",
+   "provider_id": "93603",
+   "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/"
   },
   {
    "slug": "war-tank-strategy-game",
@@ -69,9 +69,23 @@
    "tested_at": null,
    "tested_by": null,
    "published_at": null,
-   "reason": null,
+   "reason": "unverified: needs a re-test under the 120 second play criterion",
    "provider_id": "pi8d420dgd3gin6po7ftf2a31o08eai3",
    "embed": "https://html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3/"
+  },
+  {
+   "slug": "world-war-2-strategy-games",
+   "title": "World War 2: Strategy Games",
+   "category": "strategy",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": "2026-12-14T10:07:18+02:00",
+   "tested_by": "boxgames game tester",
+   "published_at": null,
+   "reason": "unverified: needs a re-test under the 120 second play criterion",
+   "provider_id": "nvegf67hboe2xsjfmz85m4i3y4c9xnpm",
+   "embed": "https://html5.gamemonetize.co/nvegf67hboe2xsjfmz85m4i3y4c9xnpm/"
   },
   {
    "slug": "animals-party-ball-2-player",
@@ -116,18 +130,18 @@
    "embed": "https://html5.gamemonetize.co/6y3h74r6x7qfxs18sof8ja02pokbxar2/"
   },
   {
-   "slug": "paddel-masterclass",
-   "title": "Paddel Masterclass",
-   "category": "sports",
+   "slug": "mini-huggy-2-player",
+   "title": "Mini Huggy - 2 Player",
+   "category": "two-player",
    "status": "passed",
    "assigned_to": null,
    "assigned_at": null,
-   "tested_at": "2026-12-14T09:44:12+02:00",
-   "tested_by": "boxgames tester B",
+   "tested_at": "2026-12-14T10:08:50+02:00",
+   "tested_by": null,
    "published_at": null,
    "reason": null,
-   "provider_id": "93608",
-   "embed": "https://html5.gamemonetize.co/0dejdluy1ldec186meq2f2g8gy6zwtjw/"
+   "provider_id": "e9ag86qb2ppua208lbnq9e4kd60x4pti",
+   "embed": "https://html5.gamemonetize.co/e9ag86qb2ppua208lbnq9e4kd60x4pti/"
   },
   {
    "slug": "slope-goal-3d",
@@ -144,20 +158,6 @@
    "embed": "https://html5.gamemonetize.co/tjvujf35zdpw9js15rwa2tln2gv0dp6y/"
   },
   {
-   "slug": "sweet-match-puzzle",
-   "title": "Sweet Match Puzzle",
-   "category": "puzzle",
-   "status": "passed",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T09:44:12+02:00",
-   "tested_by": "boxgames tester B",
-   "published_at": null,
-   "reason": null,
-   "provider_id": "93603",
-   "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/"
-  },
-  {
    "slug": "trap-castle-troll-platformer",
    "title": "Trap Castle: Troll Platformer",
    "category": "arcade",
@@ -172,18 +172,18 @@
    "embed": "https://html5.gamemonetize.co/0r3i3sog6g33qldogt176rcsqcbhlxmt/"
   },
   {
-   "slug": "world-war-2-strategy-games",
-   "title": "World War 2: Strategy Games",
-   "category": "strategy",
+   "slug": "void-shroud",
+   "title": "Void Shroud",
+   "category": "action",
    "status": "passed",
    "assigned_to": null,
    "assigned_at": null,
-   "tested_at": "2026-12-14T10:07:18+02:00",
-   "tested_by": "boxgames game tester",
+   "tested_at": "2026-12-14T10:08:46+02:00",
+   "tested_by": null,
    "published_at": null,
    "reason": null,
-   "provider_id": "nvegf67hboe2xsjfmz85m4i3y4c9xnpm",
-   "embed": "https://html5.gamemonetize.co/nvegf67hboe2xsjfmz85m4i3y4c9xnpm/"
+   "provider_id": "94720",
+   "embed": "https://html5.gamemonetize.co/h14t9njltta333tuf6o823g3x39wzuzx/"
   },
   {
    "slug": "100-doors-escape-puzzle",
