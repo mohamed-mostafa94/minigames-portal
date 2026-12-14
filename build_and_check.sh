@@ -1,0 +1,56 @@
+#!/bin/sh
+# Build the site, then run every gate that can reject it. This file lives in the repo because a
+# gate that only exists on one machine is a habit, not a gate: nobody else can run it, and its
+# result cannot be checked by anyone.
+#
+# Exit codes: 0 everything passed - 1 a gate rejected the build - 2 a gate could not verify
+# (the base was stale, a page could not be read). 2 is not a rejection: fix the cause and rerun.
+#
+#   ./build_and_check.sh            build, then check
+#   ./build_and_check.sh --no-build check only
+set -u
+CHECK_ONLY=0
+[ "${1:-}" = "--no-build" ] && CHECK_ONLY=1
+
+status=0
+unverified=0
+
+run() {
+    name="$1"; shift
+    echo "--- $name"
+    "$@"
+    code=$?
+    if [ "$code" -eq 2 ]; then
+        echo "--- $name: UNVERIFIED (exit 2)"
+        unverified=1
+    elif [ "$code" -ne 0 ]; then
+        echo "--- $name: REJECTED (exit $code)"
+        status=1
+    fi
+    return 0
+}
+
+if [ "$CHECK_ONLY" -eq 0 ]; then
+    if [ -f build-all.sh ]; then
+        run "build" sh build-all.sh || exit 1
+    else
+        echo "--- build: no build-all.sh in the repo, skipping"
+    fi
+fi
+
+run "frame guard" python3 tools/gen/frame_guard.py
+run "preflight"   python3 tools/gen/preflight.py --changed
+if [ -f tools/gen/verify.py ]; then
+    run "verify" python3 tools/gen/verify.py
+fi
+
+if [ "$status" -ne 0 ]; then
+    echo "build_and_check: REJECTED"
+    exit 1
+fi
+if [ "$unverified" -ne 0 ]; then
+    echo "build_and_check: UNVERIFIED - at least one gate could not see the state it judges"
+    exit 2
+fi
+echo "build_and_check: all gates passed"
+exit 0
