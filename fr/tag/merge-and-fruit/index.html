@@ -338,7 +338,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">Le reste : Slime Color, Candy Buff, Snake 2026, Roll Rush</h2>
 <p class="b2-catprose">Slime Color mêle arcade et coloriage : on traverse des niveaux rapides en ramassant des taches de peinture. Candy Buff est un jeu de course arcade dans un décor de confiserie, avec un enfant aux cheveux roux sur l'écran de titre. Snake 2026 est le serpent classique, avec le choix entre murs mortels et plateau ouvert. Roll Rush: Ice Cream Tycoon est un jeu de glace roulée, avec un badge verrouillé sur sa carte de départ.</p>
 <h2 class="sec">Par lequel commencer</h2>
-<p class="b2-catprose">Fruit Merge Reloaded pour la fusion la plus lisible, Crazy Knife pour découper sans réfléchir, Pour Coffee pour le timing pur, Throw Fast si vous voulez viser. Un point commun aux quatorze : aucun ne demande de compte, tous se jouent au doigt comme à la souris, et la partie se relance en un geste quand elle est perdue. C'est ce qui les rend faciles à essayer dans l'ordre avant de choisir celui qu'on garde. Chacun se relance en un clic depuis la page où vous êtes.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">Fruit Merge Reloaded pour la fusion la plus lisible, Crazy Knife pour découper sans réfléchir, Pour Coffee pour le timing pur, Throw Fast si vous voulez viser. Un point commun aux quatorze : aucun ne demande de compte, tous se jouent au doigt comme à la souris, et la partie se relance en un geste quand elle est perdue. C'est ce qui les rend faciles à essayer dans l'ordre avant de choisir celui qu'on garde. Chacun se relance en un clic depuis la page où vous êtes.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -443,8 +443,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

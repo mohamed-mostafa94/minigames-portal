@@ -347,7 +347,7 @@ body.expanded .stage-bar .chip,body.expanded .stage-bar .stage-title{display:non
 <p class="b2-catprose">كلها تصنّفها صفحاتها لعبة للاعبين، وناشرها GamePix، وسعرها مجاني، وشاشتها أفقية. القرصان الأحمر والأزرق وKnockback Knights ومبارزة الدبابات تعمل على الكمبيوتر بلوحة المفاتيح، والنار والماء تذكر الهاتف والكمبيوتر معًا. هذا التفصيل يحسم الاختيار إن كنت تلعب على الهاتف: النار والماء هي الوحيدة من الأربع التي تذكره صراحة، والثلاث الأخرى تفترض لوحة مفاتيح.</p>
 <h2 class="sec">كيف تختار بينها</h2>
 <p class="b2-catprose">إن أردت أن تلعبا معًا لا ضد بعضكما، فـالقرصان الأحمر والأزرق. وإن أردت سرعة وتوقيتًا، فـالنار والماء. وإن أردت قتالًا بلا شرح، فـKnockback Knights. وإن أردت مبارزة بأرقام ونهاية واضحة عند 5، فـمبارزة الدبابات. والثلاث التي تعمل بلوحة المفاتيح تذكّر صراحة أنها للاعبين على جهاز واحد، فمن يبحث عن لعب عبر الإنترنت لن يجده هنا. وإن لعبت على لوحة مفاتيح واحدة، فاتفقا على المفاتيح قبل الجولة الأولى: النصف الأيسر والنصف الأيمن، لأن أكثر خلاف في هذا النوع يبدأ من يد تمدّ إلى مفاتيح الطرف الآخر في منتصف المباراة.</p>
-<p class="b2-catprose">والفرق بين ألعاب هذا الرف في ما يُنهي المبارزة. في Tank Duel تُنهيها النقاط: من يصل إلى خمسة أولًا يفوز، والرصاص يرتد والقوى تُلتقط. وفي Knockback Knights تُنهيها ضربة: حركتان فقط، قفزة وضربة، ولوحة واحدة بلا رهافة. وفي 2 Player Red Blue Pirates تُنهيها القنابل: ست قنابل وباب. وفي Fire and Water Stickman تُنهيها السرعة: البوابة لمن يصل أسرع.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">والفرق بين ألعاب هذا الرف في ما يُنهي المبارزة. في Tank Duel تُنهيها النقاط: من يصل إلى خمسة أولًا يفوز، والرصاص يرتد والقوى تُلتقط. وفي Knockback Knights تُنهيها ضربة: حركتان فقط، قفزة وضربة، ولوحة واحدة بلا رهافة. وفي 2 Player Red Blue Pirates تُنهيها القنابل: ست قنابل وباب. وفي Fire and Water Stickman تُنهيها السرعة: البوابة لمن يصل أسرع.</p><button class="rm-btn" type="button" hidden>اقرأ المزيد</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">بوكس جيمز</p>
@@ -410,8 +410,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

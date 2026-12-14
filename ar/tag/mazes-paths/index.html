@@ -349,7 +349,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <p class="b2-catprose">ويمكن ترتيب المجموعات بسؤال: ما الذي يتحرك في الحل. في Arrow Escape أنت الذي يتحرك ويبحث عن مخرج، والسهم لا ينزلق إلا إذا كان الفراغ أمامه خاليًا. وفي Draw Save Puzzle وDraw The Path ترسم الخط بنفسك قبل أن يبدأ شيء. وفي Rotative Pipes Puzzle تدوّر الأنابيب فتحرّك الطريق لا نفسك. وفي Laser Maze وMirrors تعدّل ما يعكسه الضوء، فالذي يتحرك هناك شعاع لا لاعب. ومن يحب أن يرى الحل كاملًا قبل أن يحرّك شيئًا يبدأ بألعاب الرسم.</div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
-      <p class="foot-brand">Box Games</p>
+      <p class="foot-brand">Box Games</p><button class="rm-btn" type="button" hidden>اقرأ المزيد</button>
       <p class="foot-note">ألعاب متصفح مجانية، خفيفة وسريعة، بدون تثبيت.</p>
     </div>
     <div>
@@ -451,8 +451,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

@@ -344,7 +344,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <p class="b2-catprose">إن أردت إطلاق نار رأسيًا بلوحة مفاتيح، فـCaptain Space أو Strike Galaxy Attack. وإن أردت بكسلًا فضائيًا، فـGalactic Pixel Storm. وإن أردت متاهة وثعبانًا، فـPaco Paco وSnake. وإن أردت ضغطة واحدة، فـPulse Arcade أو Right Time. وإن أردت إدارة كشك آيس كريم، فـRoll Rush.</p>
 <h2 class="sec">معلومات سريعة</h2>
 <p class="b2-catprose">عشرون لعبة من GamePix، وSnake وSnake 2026 ناشرهما Box Games، وRoll Rush من GameMonetize، وسعرها كلها مجاني. والشاشة أفقية في بعضها ورأسية في الباقي، وبعضها يحتاج لوحة مفاتيح ويذكر الكمبيوتر صراحة.</p>
-<p class="b2-catprose">والفرق العملي بين ألعاب هذا الرف في ما تحتاجه يدك. Captain Space تبدأ بمفتاح المسافة وتحتاج لوحة مفاتيح، وكذلك Bomb'Em بمفاتيح الأسهم، وهما لا تُلعبان على الهاتف. وفي المقابل Space Cord وRule Out وRight Time تُلعب بإصبع واحد: قُد الحلقة بين البوابات، أو اضغط في اللحظة التي تصطف فيها الأهداف. ومن يفتح الرف من الهاتف يبدأ بالضغطة الواحدة، ومن يجلس أمام الحاسوب يجد في الألعاب ذات المفاتيح ما لا يُقلَّد بالإصبع. ومن يفتح هذا الرف من الحاسوب يجد فيه ما لا يجده على الهاتف، والعكس صحيح.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">والفرق العملي بين ألعاب هذا الرف في ما تحتاجه يدك. Captain Space تبدأ بمفتاح المسافة وتحتاج لوحة مفاتيح، وكذلك Bomb'Em بمفاتيح الأسهم، وهما لا تُلعبان على الهاتف. وفي المقابل Space Cord وRule Out وRight Time تُلعب بإصبع واحد: قُد الحلقة بين البوابات، أو اضغط في اللحظة التي تصطف فيها الأهداف. ومن يفتح الرف من الهاتف يبدأ بالضغطة الواحدة، ومن يجلس أمام الحاسوب يجد في الألعاب ذات المفاتيح ما لا يُقلَّد بالإصبع. ومن يفتح هذا الرف من الحاسوب يجد فيه ما لا يجده على الهاتف، والعكس صحيح.</p><button class="rm-btn" type="button" hidden>اقرأ المزيد</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -449,8 +449,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="اقرأ المزيد",LESS="اقرأ أقل";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

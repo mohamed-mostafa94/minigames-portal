@@ -338,7 +338,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">Les puzzles et les gestions : Tiny Tomb, Snake 2026, Roll Rush, Zombie Fortress</h2>
 <p class="b2-catprose">Tiny Tomb est un jeu d'exploration dans un tombeau cubique découpé en salles, avec des trésors et une sortie à trouver. Snake 2026 est le serpent classique, avec le choix entre murs mortels et plateau ouvert. Roll Rush: Ice Cream Tycoon affiche son nom en grand sur sa carte de départ, avec un badge verrouillé. Zombie Fortress vous met à la place de celui qui décide où se placent les archers.</p>
 <h2 class="sec">Les combats et les véhicules : Punch Master!, Stickman Archero Fight, Stickman Street Fighting 3D, War of Tanks 3D, Supercars Zombie Driving</h2>
-<p class="b2-catprose">Punch Master! est un combat à la première personne, avec un glissement de souris par coup.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">Punch Master! est un combat à la première personne, avec un glissement de souris par coup.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -443,8 +443,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

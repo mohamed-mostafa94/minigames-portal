@@ -341,7 +341,7 @@ body.expanded .stage-bar .chip,body.expanded .stage-bar .stage-title{display:non
 <h2 class="sec">Tennis 1vs1 : un terrain, dix points</h2>
 <p class="b2-catprose">Tennis 1vs1 est un jeu de tennis au style rétro pour deux personnes. La description de l'éditeur tient en une ligne : jouer un match de tennis en 1 contre 1 avec un ami, montrer son talent et marquer 10 points. Il est classé sport, deux joueurs, balle, arcade et pixel. Le terrain est vu de dessus et dessiné en aplats de pixels, d'un vert vif avec des bandes pâles verticales, un filet tracé comme une fine ligne sombre au milieu et un poteau à chaque bout. Une raquette bleue occupe le haut du terrain, une raquette orange le bas, et une balle blanche passe entre les deux. Le premier à dix points gagne, ce qui rend les manches courtes.</p>
 <h2 class="sec">Lequel choisir</h2>
-<p class="b2-catprose">8Bit Classic PingPong pour la règle nue et le score qui monte, Pong with Powers si vous voulez que la vitesse et les bonus cassent le rythme, Tennis 1vs1 si vous préférez un terrain et des angles à un simple mur. Les trois se jouent à deux devant le même écran, aucun ne demande de compte, et une manche dure le temps de quelques échanges : c'est le genre de jeu qu'on ouvre pour une pause et qu'on ferme sans rien perdre.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">8Bit Classic PingPong pour la règle nue et le score qui monte, Pong with Powers si vous voulez que la vitesse et les bonus cassent le rythme, Tennis 1vs1 si vous préférez un terrain et des angles à un simple mur. Les trois se jouent à deux devant le même écran, aucun ne demande de compte, et une manche dure le temps de quelques échanges : c'est le genre de jeu qu'on ouvre pour une pause et qu'on ferme sans rien perdre.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -404,8 +404,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

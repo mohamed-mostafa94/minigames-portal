@@ -339,7 +339,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">Deux jeux qui ne sont pas des courses</h2>
 <p class="b2-catprose">Nitrovenant 2 annonce la couleur : Smash the zombie horde on three lanes. La voiture avance seule sur une route à trois voies et vous choisissez la voie ; l'interface place une barre de vie à 100 sur 100 en haut à gauche, une seconde barre en dessous avec un pourcentage, et un compteur de munitions. Turbo Dismounting consiste à organiser un accident : un stickman à diriger sur des parcours dangereux pour accumuler les collisions, avec des niveaux à débloquer en chemin et l'objectif d'une chute aussi spectaculaire que possible.</p>
 <h2 class="sec">Par lequel commencer</h2>
-<p class="b2-catprose">Moto Maniac 2 pour le trial pur, Moto X3M si vous voulez le même genre la nuit, Cycle Extreme ou Super Bike Racing pour une course simple, Nitrovenant 2 si vous voulez détruire quelque chose, Turbo Dismounting si l'idée de rater un saut vous fait rire. Tous se jouent au clavier comme au doigt. Un détail commun aux sept : aucun ne demande de compte ni de téléchargement, et tous se relancent en un clic depuis la page où vous êtes.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">Moto Maniac 2 pour le trial pur, Moto X3M si vous voulez le même genre la nuit, Cycle Extreme ou Super Bike Racing pour une course simple, Nitrovenant 2 si vous voulez détruire quelque chose, Turbo Dismounting si l'idée de rater un saut vous fait rire. Tous se jouent au clavier comme au doigt. Un détail commun aux sept : aucun ne demande de compte ni de téléchargement, et tous se relancent en un clic depuis la page où vous êtes.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -443,8 +443,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

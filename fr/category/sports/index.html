@@ -412,7 +412,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">La boxe : Boxing Hero, Boxing Stars, Punch Boxing for Dummy, Punch Master!</h2>
 <p class="b2-catprose">Boxing Hero: Punch Champions est un jeu de boxe 2D avec une histoire, et cinq touches : S et D pour se déplacer, E pour la garde, J et K pour frapper au corps et à la tête, I pour l'uppercut. Boxing Stars se joue à trois tapes, pour frapper, bloquer et esquiver, avec une jauge de fatigue à surveiller. Punch Boxing for Dummy vous retire les coups : votre boxeur frappe seul quand il est à portée. Punch Master! est à la première personne, avec un glissement de souris pour chaque coup.</p>
 <h2 class="sec">Le reste : Beach Bowling 3D, Speed Pool King, Robot Sumo, Fish Rain</h2>
-<p class="b2-catprose">Beach Bowling 3D est du bowling à dix quilles sur une piste qui longe des palmiers. Fish Rain n'a pas encore d'article sur sa page, donc nous n'en dirons pas plus que son nom.</p></div></section><div class="homefoot"></main><footer class="foot">
+<p class="b2-catprose">Beach Bowling 3D est du bowling à dix quilles sur une piste qui longe des palmiers. Fish Rain n'a pas encore d'article sur sa page, donc nous n'en dirons pas plus que son nom.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"></main><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -516,8 +516,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div>

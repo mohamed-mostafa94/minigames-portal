@@ -402,7 +402,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">Trois langues, un catalogue</h2>
 <p class="b2-catprose">Chaque page existe en anglais, en arabe et en français, et les pages arabes sont écrites en arabe plutôt que traduites ligne à ligne. Le nombre dans l'en-tête compte les pages publiées : il bouge quand un jeu entre ou quand une page sort volontairement de l'index, et il ne compte pas deux fois le même jeu d'une langue à l'autre.</p>
 <h2 class="sec">Ce que nous écartons</h2>
-<p class="b2-catprose">Un jeu n'est publié ici qu'après l'avoir ouvert nous-mêmes et vu démarrer : un jeu qui ne charge jamais, ou qui enterre la zone de jeu sous les publicités, reste hors de l'étagère. Quand une page n'a pas encore de capture prise dans le jeu, elle le dit au lieu de montrer l'image d'autre chose.</p></div></section><div class="homefoot"></main><footer class="foot">
+<p class="b2-catprose">Un jeu n'est publié ici qu'après l'avoir ouvert nous-mêmes et vu démarrer : un jeu qui ne charge jamais, ou qui enterre la zone de jeu sous les publicités, reste hors de l'étagère. Quand une page n'a pas encore de capture prise dans le jeu, elle le dit au lieu de montrer l'image d'autre chose.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"></main><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -507,8 +507,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div>

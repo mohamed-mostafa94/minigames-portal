@@ -339,7 +339,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">Minigolf Master : tirer en arrière, lâcher, un seul putt</h2>
 <p class="b2-catprose">Minigolf Master est un jeu de putting arcade publié sur GamePix. Sa fiche lui donne 8 sur 294 votes, laisse le moteur en Not Specified, le classe pour navigateur sur ordinateur et mobile, le marque en portrait, et le date du 25 février 2021. La partie s'ouvre sur la carte de consentement de l'éditeur, puis sur un écran de chargement, puis sur le décor : un ciel bleu clair, des nuages doux, de la verdure dans les coins du bas, le logo MINIGOLF MASTER en haut, un bouton orange carré au milieu de l'écran, et un green avec un drapeau et une balle le long du bord inférieur.</p>
 <h2 class="sec">Par lequel commencer</h2>
-<p class="b2-catprose">Si vous voulez une jauge à maîtriser et des distances à battre, prenez Golf Orbit. Si vous voulez apprendre un green et un geste, Just Golf et ses 210 niveaux.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">Si vous voulez une jauge à maîtriser et des distances à battre, prenez Golf Orbit. Si vous voulez apprendre un green et un geste, Just Golf et ses 210 niveaux.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -443,8 +443,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

@@ -412,7 +412,7 @@ body.expanded .stage-bar .chip,body.expanded .stage-bar .stage-title{display:non
 <h2 class="sec">Et un menu de quatre jeux : 4 Games For 2 Player</h2>
 <p class="b2-catprose">4 Games For 2 Player n'est pas un jeu unique mais quatre petits jeux réunis derrière un menu, que l'on ouvre dans le navigateur. C'est le bon point de départ si vous ne savez pas encore lequel des genres ci-dessus vous convient : vous les essayez tous les quatre dans la même session.</p>
 <h2 class="sec">Lequel choisir</h2>
-<p class="b2-catprose">Knockback Knights pour rire fort, Tank Duel pour un score, Othello pour un plateau, Tennis 1vs1 pour un match court. Tous se jouent à deux devant le même écran. Un dernier point pratique : sur un même clavier, il vaut mieux se mettre d'accord sur les touches avant la première manche, parce que trois de ces jeux partagent les mêmes et qu'une confusion coûte une partie. Et si l'un des deux joueurs découvre le genre, les plateaux pardonnent plus que les duels.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">Knockback Knights pour rire fort, Tank Duel pour un score, Othello pour un plateau, Tennis 1vs1 pour un match court. Tous se jouent à deux devant le même écran. Un dernier point pratique : sur un même clavier, il vaut mieux se mettre d'accord sur les touches avant la première manche, parce que trois de ces jeux partagent les mêmes et qu'une confusion coûte une partie. Et si l'un des deux joueurs découvre le genre, les plateaux pardonnent plus que les duels.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -475,8 +475,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div>

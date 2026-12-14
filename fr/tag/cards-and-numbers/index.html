@@ -338,7 +338,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">La mémoire et les quiz : Flip Match, Kobadoo Flags, Kobadoo Shapes</h2>
 <p class="b2-catprose">Flip Match est un jeu de mémoire avec un village médiéval derrière : des cartes face cachée sur un petit plateau, deux retournées à la fois. Kobadoo Flags est un quiz de drapeaux construit sur une grille, avec une ligne de consignes en haut de l'écran. Kobadoo Shapes est un jeu de mémoire fondé sur des formes colorées, avec un plateau de trente formes et la même ligne de consignes.</p>
 <h2 class="sec">Par où commencer</h2>
-<p class="b2-catprose">Solitaire Master pour un classique, Number Sums si vous voulez réfléchir sans chrono, Flip Match pour la mémoire, Queens pour une grille qui demande de la déduction. Tous se jouent au doigt comme à la souris. Un point pratique : ces jeux se jouent très bien au doigt, et plusieurs proposent une grille assez grande pour un téléphone tenu droit. Chacun se relance en un clic depuis la page où vous êtes.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">Solitaire Master pour un classique, Number Sums si vous voulez réfléchir sans chrono, Flip Match pour la mémoire, Queens pour une grille qui demande de la déduction. Tous se jouent au doigt comme à la souris. Un point pratique : ces jeux se jouent très bien au doigt, et plusieurs proposent une grille assez grande pour un téléphone tenu droit. Chacun se relance en un clic depuis la page où vous êtes.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -443,8 +443,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

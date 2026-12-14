@@ -416,7 +416,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">Tentrix</h2>
 <p class="b2-catprose">A falling-block puzzle in a well ten columns wide. Pieces come down and you move and rotate them as they fall, and a row completed from wall to wall is cleared and gives you back the height. Single player, best score saved, portrait, and the closest thing here to the classic falling game.</p>
 <h2 class="sec">How to choose between them</h2>
-<p class="b2-catprose">For the quiet version with no clock, Block Puzzle. For a ten by ten grid and one piece, 10x10!. For fixed hits and ice, Break Ice. For fitting without falling, DD Blocky and Jewel Blocks. For arranging space, Pack the Van. For a well that falls, Tentrix.</p></div></section><div class="homefoot"></main><footer class="foot">
+<p class="b2-catprose">For the quiet version with no clock, Block Puzzle. For a ten by ten grid and one piece, 10x10!. For fixed hits and ice, Break Ice. For fitting without falling, DD Blocky and Jewel Blocks. For arranging space, Pack the Van. For a well that falls, Tentrix.</p><button class="rm-btn" type="button" hidden>Read more</button></div></section><div class="homefoot"></main><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -520,8 +520,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Read more",LESS="Read less";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Read more",LESS="Read less";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

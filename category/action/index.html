@@ -412,7 +412,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">Skill and skating: four games</h2>
 <p class="b2-catprose">Faily Skater is a skating game whose publisher starts from a blunt point: skating games are taken more seriously than they should be. Flip Trickster - Parkour Simulator is jump, flip and land well, with physics-based rotation. Saguaro is desert dodging with a cactus in a sombrero and maracas while balloons fall. Monster Go is a puzzle about connecting creatures of the same colour on a square grid.</p>
 <h2 class="sec">Wizard, tower and pictures: four games</h2>
-<p class="b2-catprose">Grim Spell is survival with a wizard in a cursed land and an endless horde, from GameMonetize. Squad Tower mixes strategy and movement: you climb a tower floor by floor and each floor is a small fight with the squad. Puzzlebot is a picture puzzle with seven pictures, each playable at one of three levels. Penguin Splash is a matching puzzle with penguins instead of sweets.</p></div></section><div class="homefoot"></main><footer class="foot">
+<p class="b2-catprose">Grim Spell is survival with a wizard in a cursed land and an endless horde, from GameMonetize. Squad Tower mixes strategy and movement: you climb a tower floor by floor and each floor is a small fight with the squad. Puzzlebot is a picture puzzle with seven pictures, each playable at one of three levels. Penguin Splash is a matching puzzle with penguins instead of sweets.</p><button class="rm-btn" type="button" hidden>Read more</button></div></section><div class="homefoot"></main><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -516,8 +516,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Read more",LESS="Read less";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Read more",LESS="Read less";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div>

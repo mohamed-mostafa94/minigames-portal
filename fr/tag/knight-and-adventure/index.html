@@ -338,7 +338,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">Les vols et les gestes : Cartoon Flight, Flight in Rain, Floppy Paper, Bushman Bamboo, Dodge the Bull, Don't Press It</h2>
 <p class="b2-catprose">Cartoon Flight est un jeu de vol posé sur une carte, où l'on traverse des ciels. Flight in Rain est un jeu d'arcade où l'on vole sous la pluie, avec un ciel bleu pâle sur l'écran de titre. Floppy Paper reprend l'idée du jeu à oiseau avec un avion en papier : un tap pour monter. Bushman Bamboo est un jeu d'arcade où l'on franchit des écarts avec une tige. Dodge the Bull est une arène vue d'en haut, avec un minuscule clown au milieu du sable et un taureau. Don't Press It est un jeu de clic et d'exploration dans une base secrète.</p>
 <h2 class="sec">Par lequel commencer</h2>
-<p class="b2-catprose">Valiant Knight pour la plateforme pure, Arrow Legacy pour le tir à l'arc, Dodge the Bull pour une arène, Don't Press It si vous voulez cliquer partout.</p></div></section><div class="homefoot"><footer class="foot">
+<p class="b2-catprose">Valiant Knight pour la plateforme pure, Arrow Legacy pour le tir à l'arc, Dodge the Bull pour une arène, Don't Press It si vous voulez cliquer partout.</p><button class="rm-btn" type="button" hidden>Lire la suite</button></div></section><div class="homefoot"><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -443,8 +443,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Lire la suite",LESS="Réduire";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div></div>

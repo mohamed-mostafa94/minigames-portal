@@ -402,7 +402,7 @@ body.playing .stage-frame{flex:0 0 auto;width:min(100vw,calc((100dvh - 56px) * v
 <h2 class="sec">Three languages, one catalogue</h2>
 <p class="b2-catprose">Every page exists in English, Arabic and French, and the Arabic pages are written in Arabic rather than translated line by line. The number in the header counts published pages, so it moves when a game is added or when a page is taken out of the index on purpose, and it does not count the same game twice across languages.</p>
 <h2 class="sec">What we leave out</h2>
-<p class="b2-catprose">A game is not published here until we have opened it ourselves and watched it start: a game that never loads, or one that buries the play area under advertisements, stays off the shelf. When a page has no screenshot from inside the game yet, the page says so instead of showing a picture of something else.</p></div></section><div class="homefoot"></main><footer class="foot">
+<p class="b2-catprose">A game is not published here until we have opened it ourselves and watched it start: a game that never loads, or one that buries the play area under advertisements, stays off the shelf. When a page has no screenshot from inside the game yet, the page says so instead of showing a picture of something else.</p><button class="rm-btn" type="button" hidden>Read more</button></div></section><div class="homefoot"></main><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
@@ -507,8 +507,9 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-catprose,.b2-more{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-catprose.rm-open,.b2-more.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 .rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}
+.rm-btn[hidden]{display:none}
 </style>
-<script data-fx="readmore">(function(){var MORE="Read more",LESS="Read less";var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});var last=ps[ps.length-1];last.parentNode.insertBefore(b,last.nextSibling);})();</script>
+<script data-fx="readmore">(function(){var MORE="Read more",LESS="Read less";var b=document.querySelector(".rm-btn");if(!b)return;var ps=[].slice.call(document.querySelectorAll(".b2-catprose,.b2-more")).filter(function(p){return p.scrollHeight-p.clientHeight>5;});if(!ps.length)return;b.hidden=false;b.textContent=MORE;b.setAttribute("aria-expanded","false");b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");ps.forEach(function(p){p.classList.toggle("rm-open",open);});b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});})();</script>
 </body>
 </html>
 </div>
