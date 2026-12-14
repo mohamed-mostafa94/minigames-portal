@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 25,
+  "action": 26,
   "puzzle": 197,
   "shooting": 21,
   "two-player": 12,
@@ -9,7 +9,7 @@
   "arcade": 186,
   "racing": 20,
   "strategy": 12,
-  "all": 496
+  "all": 497
  },
  "games": [
   {
@@ -9173,6 +9173,24 @@
     "en": "Sunleaf: The Stolen Sun",
     "ar": "Sunleaf: The Stolen Sun",
     "fr": "Sunleaf: The Stolen Sun"
+   }
+  },
+  {
+   "slug": "arm-yourself",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Arm Yourself: swap your arms and win the ragdoll fight | Box Games",
+    "ar": "Arm Yourself: بدّل أذرعك واكسب مبارزة القماش | بوكس جيمز",
+    "fr": "Arm Yourself : échangez vos bras et gagnez le combat ragdoll | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Arm Yourself",
+    "ar": "Arm Yourself",
+    "fr": "Arm Yourself"
    }
   }
  ]
