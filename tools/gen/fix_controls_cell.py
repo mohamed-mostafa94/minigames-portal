@@ -32,9 +32,17 @@ def shorten(text):
 def main():
     dry = "--dry" in sys.argv
     changed = 0
+    skipped = []
     for root in ("game", "ar/game", "fr/game"):
         for p in sorted((ROOT / root).glob("*/index.html")):
             page = p.read_text(encoding="utf-8")
+            # a page whose article is still under the publish bar waits for its words;
+            # touching it would put it in front of the gate without them
+            _a = page.find('<div class="article">')
+            _b = page.find('<div class="faq"', _a)
+            if _a < 0 or len(re.sub(r"<[^>]+>", " ", page[_a:_b if _b > 0 else len(page)]).split()) < 550:
+                skipped.append(str(p))
+                continue
             m = STRIP.search(page)
             if not m:
                 continue
@@ -54,7 +62,7 @@ def main():
             if not dry:
                 p.write_text(page2, encoding="utf-8")
             changed += 1
-    print("controls cells shortened: %d" % changed)
+    print("controls cells shortened: %d | pages under the word bar, left alone: %d" % (changed, len(skipped)))
     return 0
 
 
