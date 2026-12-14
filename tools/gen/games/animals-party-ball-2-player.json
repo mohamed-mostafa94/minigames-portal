@@ -16,7 +16,8 @@
  },
  "lede": {
   "en": "Animals Party Ball - 2 Player sends two ball-shaped animals through a dangerous jungle together: collect coins for costumes, find the key, and both reach the door to get out of the forest. Free in the browser at 800 by 600, played on one keyboard with WASD and the arrow keys.",
-  "fr": "Animals Party Ball - 2 Player envoie deux animaux en forme de boule à travers une jungle dangereuse, ensemble : ramassez des pièces pour des costumes, trouvez la clé, et arrivez tous les deux à la porte pour sortir de la forêt. Gratuit dans le navigateur en 800 sur 600, à deux sur un clavier avec WASD et les flèches."
+  "fr": "Animals Party Ball - 2 Player envoie deux animaux en forme de boule à travers une jungle dangereuse, ensemble : ramassez des pièces pour des costumes, trouvez la clé, et arrivez tous les deux à la porte pour sortir de la forêt. Gratuit dans le navigateur en 800 sur 600, à deux sur un clavier avec WASD et les flèches.",
+  "ar": "Animals Party Ball - 2 Player لعبة منصّات للاعبين اثنين: حيوانان كرويّان، بطريق وخروف، يعبران غابة ويجمعان عملات لشراء أزياء، ويحتاجان مفتاحاً ليصلا معاً إلى الباب. تُلعب في المتصفّح بإطار 800 في 600، بلا تحميل ولا حساب. الناشر يذكر التحكّم: WASD للاعب الأول وأسهم لوحة المفاتيح للاعب الثاني، مع قفزة مزدوجة ولمس على الهاتف. من فتح الصفحة إلى شاشة العنوان نحو 29 ثانية، بعد إعلان فيديو يغطي الإطار ويغلق نفسه."
  },
  "controls": {
   "en": [
@@ -26,6 +27,11 @@
   "fr": [
    "WASD et les flèches, un jeu pour chacun",
    "L'éditeur liste trois éléments : se déplacer avec WASD et les flèches, un double saut disponible, et le contrôle tactile sur mobile. Rien d'autre n'est nommé : les deux joueurs partagent donc un clavier, l'un sur WASD et l'autre sur les flèches."
+  ],
+  "ar": [
+   "الناشر يذكر التحكّم صريحاً: الحركة بـ WASD للاعب الأول وأسهم لوحة المفاتيح للاعب الثاني، والقفزة المزدوجة متاحة، وعلى الهاتف تحكّم باللمس.",
+   "شاشة اختيار الشخصيات تعرض الخريطة نفسها تحت كل حيوان: WASD تحت البطريق، والأسهم تحت الخروف، ولكل لاعب سهمان وزر علامة صح لاختيار حيوانه.",
+   "في الزيارة التي لعبناها، إمساك سهم لوحة المفاتيح حرّك الخروف (اللاعب الثاني) وجمع العملات، ومفتاح d حرّك البطريق. الضغط اللحظي وحده لم يكن كافياً: الحركة تحتاج إبقاء المفتاح مضغوطاً. وعلى شاشة اللعب دوائر لمس لكل لاعب، وزرّا HOME ووقفة أعلى اليمين."
   ]
  },
  "meta": {
@@ -36,6 +42,10 @@
   "fr": {
    "title": "Animals Party Ball - 2 Player : deux animaux, une clé, une porte | Box Games",
    "description": "Une course à deux avec des animaux en forme de boule : ramassez des pièces pour des costumes, trouvez la clé et atteignez la porte ensemble. 800 sur 600 dans le navigateur, WASD et flèches sur un clavier."
+  },
+  "ar": {
+   "title": "Animals Party Ball - 2 Player: حيوانان كرويّان وباب واحد | Box Games",
+   "description": "لعبة منصّات للاعبين اثنين: بطريق وخروف كرويّان يجمعان العملات ويعبران الغابة بمفتاح واحد إلى الباب. 800 في 600 في المتصفّح، وWASD للاعب الأول والأسهم للثاني."
   }
  },
  "article": {
@@ -154,6 +164,74 @@
      "Pas à un joueur seul qui cherche une aventure complète, ni à qui a besoin de connaître la structure des niveaux avant de commencer, puisque l'éditeur décrit l'idée plutôt que les étapes."
     ]
    }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي Animals Party Ball - 2 Player",
+    "p": [
+     "لعبة منصّات للاعبين اثنين نشرها FBK على GameMonetize، وصنّفها الناشر «2 Player / Adventure». الفكرة كما يصفها: حيوانات بشكل كرات تعبر غابة خطرة، وتجمع عملات تشتري بها أزياء حيوانات، ولا تصل إلى الباب بلا مفتاح.",
+     "تشتغل داخل الإطار في هذه الصفحة بمقاس 800 في 600، بلا تحميل ولا حساب، والناشر يعلّمها كمتوافقة مع الهواتف."
+    ]
+   },
+   {
+    "h2": "حيوانات كروية وباب في النهاية",
+    "p": [
+     "الشخصيتان كرتان: بطريق أبيض وأسود، وخروف رمادي. في المرحلة الأولى يبدآن معاً على يسار الشاشة على عشب أخضر، وأمامهما ثلاث عملات ذهبية وصندوق خشبي فوقه نجمة، وجسر خشبي يعبر مياهاً خضراء، وشجرة كبيرة، وأشواك زرقاء على اليمين.",
+     "الهدف المعلن أن يصلا معاً إلى الباب، لا أن يسبق أحدهما الآخر. هذا ما يقوله الوصف، وهو ما يجعل اللعبة لعبة تعاون لا سباق.",
+     "الطريق إلى اليمين يمرّ بالجسر الخشبي فوق المياه الخضراء، وعلى الطرف الآخر أشواك زرقاء وشجرة كبيرة. الصندوق الخشبي في منتصف الأرض وفوقه نجمة، ولم نعرف في زيارتنا هل تُجمع النجمة أم تُفتح بها علبة، فلا نقول."
+    ]
+   },
+   {
+    "h2": "المفتاح، وليه الباب محتاج الاتنين",
+    "p": [
+     "الوصف يشترط المفتاح: لا تصل إلى الباب بلا مفتاح. ويقول أيضاً إن على اللاعبين الوصول معاً، فالمفتاح ليس زينة ولا نقطة إضافية.",
+     "المصدر لا يقول أين يوجد المفتاح ولا كيف يُحمل ولا هل يحمله لاعب واحد أم الاثنان. وهذه الصفحة لا تخترع جواباً لسؤال لم نقِسه."
+    ]
+   },
+   {
+    "h2": "العملات وأزياء الحيوانات",
+    "p": [
+     "العملات التي تجمعها تُشترى بها أزياء للحيوانات. في شاشة اختيار الشخصيات عربة تسوّق أعلى الشاشة وعدّاد ذهب على صفر، أي أن الشراء مكانه هناك لا داخل المرحلة.",
+     "في زيارتنا جمعنا ثلاث عملات، فارتفع العدّاد من 0 إلى 15، أي أن العملة الواحدة بخمسة. ولم نفتح المتجر ولا اشترينا زياً، فلا نقول أسعاراً ولا نعدد أزياء."
+    ]
+   },
+   {
+    "h2": "التحكّم الذي يذكره الناشر",
+    "p": [
+     "الناشر يذكر الحركة بـ WASD للاعب الأول وأسهم لوحة المفاتيح للاعب الثاني، ويذكر أن القفزة المزدوجة متاحة، وأن الهاتف يُلعب باللمس.",
+     "وهذا مطابق لما ظهر على الشاشة: تحت البطريق خريطة WASD، وتحت الخروف خريطة الأسهم، ولكل لاعب سهمان وزر علامة صح لاختيار حيوانه قبل البدء.",
+     "كل خريطة مفاتيح تحرّك صاحبها وحده: في زيارتنا لم يتحرك الخروف بمفتاح d ولا البطريق بأسهم لوحة المفاتيح، وهذا هو ما يجعل لاعبين على لوحة واحدة ممكناً بلا تصادم في التحكّم."
+    ]
+   },
+   {
+    "h2": "ما حدث في زيارتنا الموقوتة",
+    "p": [
+     "من فتح الصفحة إلى شاشة العنوان نحو 29 ثانية، بعد إعلان فيديو غطّى الإطار بالكامل وأغلق نفسه بلا زر إغلاق نراه. زر التشغيل البرتقالي نقلنا إلى شاشة اختيار الشخصيات في نحو ثلاث ثوانٍ، ثم زر التشغيل أعلى اليمين إلى المرحلة الأولى فوراً.",
+     "في المرحلة أمسكنا سهم لوحة المفاتيح فمشى الخروف وجمع العملات الثلاث، وارتفع العدّاد إلى 15. ومفتاح d حرّك البطريق. ولم يظهر إعلان في وسط اللعب خلال جلستنا، وفيه زر وقفة أعلى اليمين."
+    ]
+   },
+   {
+    "h2": "ما لا يقوله الناشر",
+    "p": [
+     "أشياء يحتاجها اللاعب وغائبة عن المصدر: عدد المراحل، وأين المفتاح، وهل يمكن للاعب واحد أن يكمل وحده، وما يفعله الوقوع في الماء أو على الأشواك، وكيف تُشترى الأزياء بالضبط.",
+     "تتركها هذه الصفحة مفتوحة. من يريدها سيجدها باللعب، وأي جواب واثق من مصدر آخر هو تخمين صاحبه."
+    ]
+   },
+   {
+    "h2": "ما لم نقِسه",
+    "p": [
+     "لم نُكمل المرحلة، فلم نرَ الباب ولا المفتاح ولا ما يحدث عند الوصول، ولم نرَ المرحلة الثانية.",
+     "ولم نتأكد من القفزة المزدوجة بضغطة صحيحة، ولم نفتح المتجر، ولم نرَ إعلاناً في وسط اللعب. فلا نعطي رقماً لعدد الإعلانات في الجلسات الطويلة، ولا شيء هنا يعني أن اللعبة بلا إعلانات."
+    ]
+   },
+   {
+    "h2": "لمن تصلح",
+    "p": [
+     "للاعبَين على لوحة مفاتيح واحدة: لاعب بالـ WASD ولاعب بالأسهم، وهذه بالضبط الحالة التي صُمّمت لها.",
+     "ولا تناسب من يلعب وحده بيد واحدة على الهاتف إن كان يريد إكمال المرحلة، لأن الوصف يشترط وصول الاثنين معاً، ولا تناسب من يريد تعليمات على الشاشة بالعربية أو الإنجليزية.",
+     "ومن يشارك لوحة المفاتيح مع طفل أو صديق يحتاج أن يتعلّم خريطتين في وقت واحد، لأن الشاشة لا تكتب أي تعليمات بالعربية ولا بالإنجليزية: كل ما فيها أيقونات وعدّاد وأزرار."
+    ]
+   }
   ]
  },
  "faq": {
@@ -208,7 +286,37 @@
     "Y a-t-il des publicités ?",
     "Nous n'avons pas compté les publicités à l'entrée de ce jeu, donc cette page ne donne aucun chiffre, et rien ici ne doit se lire comme une absence de publicité."
    ]
+  ],
+  "ar": [
+   [
+    "هل Animals Party Ball - 2 Player مجانية؟",
+    "نعم. تُلعب في المتصفّح داخل الإطار بمقاس 800 في 600، بلا تحميل ولا حساب."
+   ],
+   [
+    "لكم لاعباً؟",
+    "للاعبَين: لاعب بـ WASD ولاعب بأسهم لوحة المفاتيح، كما يذكر الناشر ويعرض على شاشة اختيار الشخصيات."
+   ],
+   [
+    "هل يستطيع لاعب واحد إكمالها؟",
+    "الوصف يشترط وصول اللاعبين معاً إلى الباب، ولم نجرّب إكمالها بلاعب واحد، فلا نقول إنها ممكنة ولا مستحيلة."
+   ],
+   [
+    "هل نحتاج المفتاح؟",
+    "نعم بحسب الناشر: لا تصل إلى الباب بلا مفتاح. ولم نرَ في زيارتنا أين يوجد."
+   ],
+   [
+    "ما التحكّم؟",
+    "WASD للاعب الأول، وأسهم لوحة المفاتيح للاعب الثاني، وقفزة مزدوجة، ولمس على الهاتف. في زيارتنا احتاجت الحركة إبقاء المفتاح مضغوطاً."
+   ],
+   [
+    "هل هناك إعلانات؟",
+    "إعلان فيديو واحد عند الدخول يغطي الإطار ويغلق نفسه. لم نرَ إعلاناً في وسط اللعب خلال جلستنا."
+   ],
+   [
+    "كم يستغرق التحميل؟",
+    "نحو 29 ثانية من فتح الصفحة إلى شاشة العنوان، منها الإعلان. ومن شاشة العنوان إلى المرحلة الأولى نحو ثلاث ثوانٍ."
+   ]
   ]
  },
- "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page (gamemonetize.com/animals-party-ball-2-player-game, by FBK, 800x600, published 27 Mar 2023, instructions: move with WASD plus arrow keys, double jump available, mobile touch control; description: ball-shaped animals, a dangerous jungle, coins for animal costumes, the key, and the door both players must reach). Written separately from mini-huggy-2-player, same publisher, no shared sentences. No load time and no ad count measured; neither page claims the game is ad-free. No frames captured yet: the block needs assets/shots/animals-party-ball-2-player-1-v1.webp, the two icons and the play captures before a page can be built."
+ "notes": "Arabic written from a played round on lease L-k3p3fukxewzuq2e67g5w2au44k3zz5ax, tab 1, 14 Dec 2026. Measured: full-frame video ad at 18s after open, closed by itself, no close button seen; title screen at 29s; the orange play button led to the character screen in about 3s; its play button started level 1 at once. Level 1: penguin (player 1, WASD map drawn under it) and grey sheep (player 2, arrow map) on grass, three gold coins, a wooden crate with a star above it, a wooden bridge over green water, a tree, blue spikes, touch circles for both players, HOME and pause buttons top right, a coin counter at 0 top left. Holding ArrowRight moved the sheep and collected the three coins: the counter went 0 to 15, so one coin is 5. Holding d moved the penguin out of frame to the left. A single tap did not move them; movement needs the key held. No mid-play ad appeared. NOT VERIFIED and deliberately left open: the key, the door, finishing the level, level 2, the double jump, the costume shop. This corrects the earlier 'gameplay unreachable' note: synthetic keydown with the key held does reach gameplay. Publisher facts unchanged (FBK, 800x600, published 27 Mar 2023, 2 Player/Adventure, instructions WASD + arrow keys, double jump, mobile touch control)."
 }
