@@ -9,8 +9,9 @@
 #   1. preflight --changed  - the publish checks for the pages that changed
 #   2. block_keys_guard     - a block may add a language, never lose one
 #
-# Credentials are read from the deploy vault at run time; nothing secret is stored
-# here. Set BOXGAMES_VAULT to point at a different vault directory.
+# Credentials come from the deploy vault, and the vault directory is read from the
+# environment only: this file is in a public repo, so no path to the keys lives in
+# it. Run it with BOXGAMES_VAULT set, and the push refuses without it.
 set -uo pipefail
 
 cd "$(dirname "$0")/../.." || { echo "PUSH BLOCKED: cannot find the repo root"; exit 1; }
@@ -25,17 +26,19 @@ if ! python3 tools/gen/block_keys_guard.py; then
   exit 1
 fi
 
-VAULT="${BOXGAMES_VAULT:-/home/sandbox/.vault/boxgames-deploy-d0cf7b}"
-if [ -r "$VAULT/username" ] && [ -r "$VAULT/password" ]; then
-  U=$(cat "$VAULT/username")
-  P=$(cat "$VAULT/password")
-  git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -5
-  rc=${PIPESTATUS[0]}
-else
-  echo "push: no vault at $VAULT, falling back to the configured remote"
-  git push origin HEAD:main 2>&1 | tail -5
-  rc=${PIPESTATUS[0]}
+VAULT="${BOXGAMES_VAULT:-}"
+if [ -z "$VAULT" ]; then
+  echo "PUSH BLOCKED: BOXGAMES_VAULT not set (export it to the deploy vault directory)."
+  exit 1
 fi
+if [ ! -r "$VAULT/username" ] || [ ! -r "$VAULT/password" ]; then
+  echo "PUSH BLOCKED: no readable username/password under BOXGAMES_VAULT."
+  exit 1
+fi
+U=$(cat "$VAULT/username")
+P=$(cat "$VAULT/password")
+git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -5
+rc=${PIPESTATUS[0]}
 
 if [ "$rc" -ne 0 ]; then
   echo "PUSH FAILED: git exited $rc"
