@@ -13,9 +13,21 @@
  "counts": {
   "published": 496,
   "rejected": 7,
-  "available": 18
+  "available": 22
  },
  "games": [
+  {
+   "slug": "animals-party-ball-2-player",
+   "title": "Animals Party Ball - 2 Player",
+   "category": "two-player",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "reason": null,
+   "provider_id": "mv8xpvsmwg32tujvzbibrh15j6k7d3o4",
+   "embed": "https://html5.gamemonetize.co/mv8xpvsmwg32tujvzbibrh15j6k7d3o4/"
+  },
   {
    "slug": "arm-yourself",
    "title": "Arm Yourself",
@@ -137,6 +149,18 @@
    "embed": "https://html5.gamemonetize.co/1iut61wa2wz4skloujgqnh2co6tfprco/"
   },
   {
+   "slug": "mini-huggy-2-player",
+   "title": "Mini Huggy - 2 Player",
+   "category": "two-player",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "reason": null,
+   "provider_id": "e9ag86qb2ppua208lbnq9e4kd60x4pti",
+   "embed": "https://html5.gamemonetize.co/e9ag86qb2ppua208lbnq9e4kd60x4pti/"
+  },
+  {
    "slug": "paddel-masterclass",
    "title": "Paddel Masterclass",
    "category": "sports",
@@ -231,6 +255,30 @@
    "reason": null,
    "provider_id": "94720",
    "embed": "https://html5.gamemonetize.co/h14t9njltta333tuf6o823g3x39wzuzx/"
+  },
+  {
+   "slug": "war-tank-strategy-game",
+   "title": "War Tank Strategy Game",
+   "category": "strategy",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "reason": null,
+   "provider_id": "pi8d420dgd3gin6po7ftf2a31o08eai3",
+   "embed": "https://html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3/"
+  },
+  {
+   "slug": "world-war-2-strategy-games",
+   "title": "World War 2: Strategy Games",
+   "category": "strategy",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "reason": null,
+   "provider_id": "nvegf67hboe2xsjfmz85m4i3y4c9xnpm",
+   "embed": "https://html5.gamemonetize.co/nvegf67hboe2xsjfmz85m4i3y4c9xnpm/"
   },
   {
    "slug": "100-doors-escape-puzzle",
