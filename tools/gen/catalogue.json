@@ -6,10 +6,10 @@
   "shooting": 21,
   "two-player": 12,
   "sports": 26,
-  "arcade": 187,
+  "arcade": 188,
   "racing": 20,
   "strategy": 12,
-  "all": 501
+  "all": 502
  },
  "games": [
   {
@@ -7850,7 +7850,7 @@
    "label": null,
    "title": {
     "en": "Sweet Match: match-3 candy puzzle with 20 moves | Box Games",
-    "ar": "Sweet Match: لعبة مطابقة حلوى بعشرين حركة | Box Games",
+    "ar": "Sweet Match Puzzle: مطابقة حلوى في 6×6 | بوكس جيمز",
     "fr": "Sweet Match : un puzzle match-3 de bonbons en 20 coups | Box Games"
    },
    "listed_in": [
@@ -9263,6 +9263,24 @@
     "en": "Draw The Bridge 2",
     "ar": "Draw The Bridge 2",
     "fr": "Draw The Bridge 2"
+   }
+  },
+  {
+   "slug": "slope-goal-3d",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Slope Goal 3D: a football rolling down an endless slope | Box Games",
+    "ar": "Slope Goal 3D: كرة تتدحرج في ملعب لا ينتهي | بوكس جيمز",
+    "fr": "Slope Goal 3D : un ballon qui dévale une pente sans fin | Box Games"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Slope Goal 3D",
+    "ar": "Slope Goal 3D",
+    "fr": "Slope Goal 3D"
    }
   }
  ]
