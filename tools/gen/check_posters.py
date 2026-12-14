@@ -1,12 +1,18 @@
 #!/usr/bin/env python3
-"""Every game that has art must have a poster, and the poster must not appear by itself.
+"""Every game that has a page and art must have a poster, and the poster must not appear by itself.
 
 The poster is assets/posters/<slug>-l.webp and it is made by tools/gen/fix_poster_crop.py, on
 purpose, by a person. It is never generated during a build: a page's picture changing because
 someone ran the build is the kind of change nobody asked for.
 
 So this gate does not build anything. It fails when a game has art (assets/shots/<slug>-1-v*.webp)
-and no poster, and it names the games. Known misses live in poster_missing_debt.txt - debt, not an exception - so the build is not
+and no poster, and it names the games.
+
+The denominator is games with a page, not games with art. Art with no page is art nobody can see:
+on 14 Dec 2026 this gate printed "539 posters" while 26 of those posters belonged to games with no
+page in any language, so the number said the site was covered when a visitor could reach 513 of
+them. Games with art and no page are reported on the same line and never counted, because a poster
+for an unpublished game is not coverage - it is a file waiting for a page. Known misses live in poster_missing_debt.txt - debt, not an exception - so the build is not
 blocked by what already exists. The file carries its own count, and the gate prints it on every
 build: a debt file whose size changed without the count line changing is an error, so debt can only
 move on purpose. An entry whose poster has since been made is reported, so the file shrinks instead
@@ -31,6 +37,10 @@ def games_with_art():
     return out
 
 
+def has_page(slug):
+    return any((ROOT / lang / "game" / slug / "index.html").exists() for lang in ("", "ar", "fr"))
+
+
 def posters():
     # A poster's filename changes with its content: assets/*.webp is served immutable for a year,
     # so the same name would keep showing the old picture (Main, 14 Dec 2026 19:34). <slug>-l.webp,
@@ -53,17 +63,24 @@ def debt():
 def main():
     art, have, kn = games_with_art(), posters(), debt()[0]
     recorded = debt()[1]
-    missing = sorted(set(art) - have)
+    art_page = {s: f for s, f in art.items() if has_page(s)}
+    art_nopage = {s: f for s, f in art.items() if s not in art_page}
+    missing = sorted(set(art_page) - have)
     if "--list" in sys.argv:
         for s in missing:
             print(s)
         return 0
     new = [s for s in missing if s not in kn]
     stale = sorted(s for s in kn if s in have)
-    print("posters: %d games with art, %d posters, %d missing | debt %d entries (file records %s) | new %d"
-          % (len(art), len(have & set(art)), len(missing), len(kn), recorded, len(new)))
+    print("posters: %d games with art and a page, %d posters, %d missing | debt %d entries "
+          "(file records %s) | new %d | %d games with art and no page (%d of them have a poster, "
+          "not counted)"
+          % (len(art_page), len(have & set(art_page)), len(missing), len(kn), recorded, len(new),
+             len(art_nopage), len(set(art_nopage) & have)))
     for s in new:
         print("  NO POSTER: %s (art: %s)" % (s, art[s]))
+    for s in sorted(set(art_nopage) & have):
+        print("  NO PAGE, so this poster reaches nobody: %s" % s)
     for s in stale:
         print("  KNOWN ENTRY NOW HAS A POSTER, remove it from poster_missing_debt.txt: %s" % s)
     if recorded is None:
