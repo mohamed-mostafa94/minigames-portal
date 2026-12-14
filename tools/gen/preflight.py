@@ -275,18 +275,44 @@ RATE_RE = re.compile(r"/assets/site\.rate\.[0-9a-f]+\.js")
 STAMP_RE = re.compile(r'<meta name="(?:build|deploy-commit)" content="[^"]*">')
 
 
-def refresh_base(base):
+class BaseUnverified(RuntimeError):
+    """origin/main could not be refreshed, so 'changed since main' is unknown."""
+
+
+def refresh_base(base="origin/main"):
     """origin/main is only a local copy of the remote branch, and this repository pushes to a
     URL instead of through the remote, so it can sit many commits behind. Diffing against a
     stale copy reports every game touched since the last fetch as changed: a commit that only
-    edited listing pages was rejected as 421 broken games. Fetch first, then diff."""
+    edited listing pages was rejected as 421 broken games.
+
+    So: fetch first, then diff. And if the fetch fails, say so and stop - a stale base is not
+    evidence of a broken game, and a gate that rejects on an unknown base throws away good
+    work. The old version swallowed the fetch error and diffed anyway, which is exactly how a
+    healthy game (spin-rush) was pulled out of a batch for a reason that did not exist."""
     if base != "origin/main":
-        return
+        return True
     try:
-        subprocess.run(["git", "-C", str(ROOT), "fetch", "--quiet", "origin", "main"],
-                       capture_output=True, text=True, timeout=60)
+        done = subprocess.run(["git", "-C", str(ROOT), "fetch", "--quiet", "origin", "main"],
+                              capture_output=True, text=True, timeout=60)
+    except Exception as exc:
+        raise BaseUnverified("git fetch did not complete: %s" % exc)
+    if done.returncode != 0:
+        detail = (done.stderr or done.stdout or "").strip().splitlines()
+        raise BaseUnverified("git fetch exited %d%s" % (
+            done.returncode, (": " + detail[-1][:160]) if detail else ""))
+    # A checkout that is behind origin/main rejects work that is already fixed upstream: on
+    # 14 Dec a tree 26 commits behind reported wiggly-whirl in sitemap-games.xml when both
+    # origin/main and the live sitemap were clean. Same false rejection, different stale copy.
+    try:
+        behind = subprocess.run(["git", "-C", str(ROOT), "rev-list", "--count", "HEAD..origin/main"],
+                                capture_output=True, text=True, timeout=60)
+        count = int((behind.stdout or "0").strip() or 0) if behind.returncode == 0 else 0
     except Exception:
-        pass
+        count = 0
+    if count:
+        raise BaseUnverified(
+            "this checkout is %d commit(s) behind origin/main: run git pull --rebase first" % count)
+    return True
 
 
 def changed_slugs(base="origin/main", head="HEAD", retired=()):
@@ -575,6 +601,17 @@ def main():
     ap.add_argument("--dups-only", action="store_true",
                     help="only run the duplicate check (intake pre-check)")
     args = ap.parse_args()
+    # Exit codes: 0 = passed, 1 = rejected (a real defect), 2 = UNVERIFIED (the base could not
+    # be made current, so nothing is judged). Callers must not treat 2 as a rejection.
+    # The base revision must be current before anything is judged against it. A failed fetch
+    # stops the run as UNVERIFIED (exit 2); it never turns into a rejection.
+    try:
+        refresh_base(args.range[0] if args.range else 'origin/main')
+    except BaseUnverified as exc:
+        print('PREFLIGHT: UNVERIFIED - %s' % exc)
+        print('  origin/main could not be refreshed, so "changed since main" is unknown.')
+        print('  Nothing is rejected on a guess: fix the fetch and run the gate again.')
+        return 2
     try:
         removal_errors = check_retired()
         base = args.range[0] if args.range else 'origin/main'
