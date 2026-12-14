@@ -15,8 +15,8 @@
   "120": "/assets/icons/v2/babel-lab-120.webp"
  },
  "lede": {
-  "en": "Babel Lab is a colour-sorting puzzle: drag the coloured balls between the tubes and empty each tube of a single colour to finish the level. Dozens of levels with rising difficulty, free in the browser at 800 by 600. The publisher's description and instructions are written in Spanish, and the game took about 75 seconds to load in our test.",
-  "fr": "Babel Lab est un puzzle de tri de couleurs : faites glisser les boules colorées d'un tube à l'autre et videz chaque tube d'une seule couleur pour terminer le niveau. Des dizaines de niveaux de difficulté croissante, gratuit dans le navigateur en 800 sur 600. La description et les instructions de l'éditeur sont en espagnol, et le jeu a mis environ 75 secondes à se charger dans notre test."
+  "en": "Babel Lab is a colour-sorting puzzle: drag the coloured balls between the tubes and empty each tube of a single colour to finish the level, against a 40-second clock. Dozens of levels with rising difficulty, free in the browser at 800 by 600. The publisher's description and instructions are in Spanish, and the title screen took about 96 seconds to arrive.",
+  "fr": "Babel Lab est un puzzle de tri de couleurs : faites glisser les boules colorées d'un tube à l'autre et videz chaque tube d'une seule couleur pour terminer le niveau, contre un minuteur de 40 secondes. Des dizaines de niveaux de difficulté croissante, gratuit dans le navigateur en 800 sur 600. La description et les instructions de l'éditeur sont en espagnol, et l'écran titre a mis environ 96 secondes à arriver."
  },
  "controls": {
   "en": [
@@ -76,10 +76,20 @@
     ]
    },
    {
-    "h2": "The load on one visit: about 75 seconds",
+    "h2": "One visit, timed",
     "p": [
-     "The load was timed on one visit on our side: about 75 seconds from opening the frame to the game appearing. That is a long wait, and a visitor should know it before deciding the page is broken.",
-     "Our test browser also reached only the first level and saw no control instructions on screen, which is why the controls in this article come from the publisher's written instruction rather than from the game's own display."
+     "The title screen appeared after about 96 seconds from opening the frame, and the wait has a shape: six seconds of black screen with a yellow bar, the Payasito Producciones logo at about 13 seconds, then the ad, and then the yellow title screen.",
+     "The video ad covers the whole frame and closes by itself after about 60 seconds. There is no visible close control on it, so on that visit the ad was the wait.",
+     "From the orange START button in the top right corner to the first level took about two seconds. There is no shop screen and no selection between them: the title takes you straight into the level.",
+     "Ninety-six seconds is the slowest entry we have timed on this site, by a wide margin, and this page says so rather than softening it."
+    ]
+   },
+   {
+    "h2": "The level, as it played",
+    "p": [
+     "The counter at the top right is a 40-second timer for the level, and it counts down one second at a time. At zero the game shows GAME OVER and returns you to level 1 with a fresh 40 on the clock.",
+     "There is no move counter, no score and no lives: the only number that moves is that timer. Two rounds were played and no ad appeared during either of them, from the first move to the end of the clock.",
+     "The person who played did not finish a level in that visit. That is worth stating plainly: the rules are clear, the level was not cleared."
     ]
    },
    {
@@ -87,13 +97,6 @@
     "p": [
      "Several things a player would want are missing from the source: the exact number of levels, whether a move can be undone, whether there is a hint system, and what happens when a tube is full and the next ball does not fit.",
      "This page leaves them open on purpose. A reader who wants those answers will find them by playing, not by reading."
-    ]
-   },
-   {
-    "h2": "What we have not measured",
-    "p": [
-     "We have not counted the ads at this game's entry, so this page gives no number. GameMonetize embeds usually open with an ad, and a visitor should expect one, but we are not stating a count we did not see.",
-     "Nothing here should be read as a claim that the game is free of advertising. The only claim is that the game itself is free to play in the browser, which is what the publisher offers."
     ]
    },
    {
@@ -141,10 +144,20 @@
     ]
    },
    {
-    "h2": "Le chargement lors d'une visite : environ 75 secondes",
+    "h2": "Une visite, chronométrée",
     "p": [
-     "Le chargement a été chronométré lors d'une visite, de notre côté : environ 75 secondes entre l'ouverture du cadre et l'apparition du jeu. C'est une longue attente, et le visiteur doit le savoir avant de conclure que la page est cassée.",
-     "Notre navigateur de test n'a d'ailleurs atteint que le premier niveau et n'a vu aucune instruction à l'écran : c'est pourquoi les commandes de cet article viennent de l'instruction écrite de l'éditeur et non de l'affichage du jeu."
+     "L'écran titre est apparu après environ 96 secondes depuis l'ouverture du cadre, et l'attente a une forme : six secondes d'écran noir avec une barre jaune, le logo Payasito Producciones vers 13 secondes, puis la publicité, puis l'écran titre jaune.",
+     "La publicité vidéo couvre tout le cadre et se ferme d'elle-même au bout d'environ 60 secondes. Aucune commande de fermeture n'y est visible : lors de cette visite, c'est la publicité qui a fait l'attente.",
+     "Du bouton START orange en haut à droite au premier niveau, il a fallu environ deux secondes. Il n'y a ni écran de boutique ni sélection entre les deux : le titre mène directement au niveau.",
+     "Quatre-vingt-seize secondes, c'est l'entrée la plus lente que nous ayons chronométrée sur ce site, de loin, et cette page le dit au lieu de l'adoucir."
+    ]
+   },
+   {
+    "h2": "Le niveau, tel qu'il s'est joué",
+    "p": [
+     "Le compteur en haut à droite est un minuteur de 40 secondes pour le niveau, et il descend d'une seconde à la fois. À zéro, le jeu affiche GAME OVER et renvoie au niveau 1 avec un nouveau 40 au compteur.",
+     "Il n'y a ni compteur de coups, ni score, ni vies : le seul nombre qui bouge est ce minuteur. Deux manches ont été jouées et aucune publicité n'est apparue pendant l'une ou l'autre, du premier coup à la fin du temps.",
+     "La personne qui a joué n'a pas terminé un niveau lors de cette visite. Cela mérite d'être dit clairement : les règles sont claires, le niveau n'a pas été passé."
     ]
    },
    {
@@ -152,13 +165,6 @@
     "p": [
      "Plusieurs choses qu'un joueur voudrait savoir manquent dans la source : le nombre exact de niveaux, la possibilité d'annuler un coup, l'existence d'un système d'indices, et ce qui arrive quand un tube est plein et que la boule suivante n'y entre pas.",
      "Cette page les laisse ouvertes exprès. Un lecteur qui veut ces réponses les trouvera en jouant, pas en lisant."
-    ]
-   },
-   {
-    "h2": "Ce que nous n'avons pas mesuré",
-    "p": [
-     "Nous n'avons pas compté les publicités à l'entrée de ce jeu, donc cette page ne donne aucun chiffre. Les intégrations GameMonetize s'ouvrent d'habitude sur une publicité, et le visiteur doit s'y attendre, mais nous n'annonçons pas un nombre que nous n'avons pas vu.",
-     "Rien ici ne doit se lire comme l'affirmation que le jeu est sans publicité. La seule affirmation est que le jeu se joue gratuitement dans le navigateur, ce que l'éditeur propose."
     ]
    },
    {
@@ -189,12 +195,16 @@
     "Drag and drop with the mouse, or touch and slide on a touchscreen, to move the balls between the tubes. The publisher names no key and no button."
    ],
    [
+    "Is there a timer?",
+    "Yes: the counter at the top right is a 40-second timer for the level, counting down one second at a time. At zero it shows GAME OVER and returns you to level 1 with a fresh 40. There is no move counter, no score and no lives."
+   ],
+   [
     "How long does it take to load?",
-    "About 75 seconds from opening the frame to the game appearing, measured on our side."
+    "About 96 seconds from opening the frame to the title screen on our visit: six seconds of black screen with a yellow bar, the Payasito Producciones logo at about 13 seconds, then the ad, then the yellow title. From START to the first level is about two seconds."
    ],
    [
     "Are there ads?",
-    "We have not counted the ads at this game's entry, so this page gives no number, and nothing here should be read as a claim that the game is ad-free."
+    "Yes, one video ad that covers the whole frame and closes by itself after about 60 seconds, with no visible close control. No ad appeared during either of the two rounds we played. This page does not say the game is ad-free."
    ]
   ],
   "fr": [
@@ -215,14 +225,18 @@
     "Glisser-déposer à la souris, ou toucher et faire glisser sur un écran tactile, pour déplacer les boules entre les tubes. L'éditeur ne nomme ni touche ni bouton."
    ],
    [
+    "Y a-t-il un minuteur ?",
+    "Oui : le compteur en haut à droite est un minuteur de 40 secondes pour le niveau, qui descend d'une seconde à la fois. À zéro, GAME OVER s'affiche et le niveau 1 revient avec un nouveau 40. Il n'y a ni compteur de coups, ni score, ni vies."
+   ],
+   [
     "Combien de temps prend le chargement ?",
-    "Environ 75 secondes entre l'ouverture du cadre et l'apparition du jeu, mesurées de notre côté."
+    "Environ 96 secondes entre l'ouverture du cadre et l'écran titre lors de notre visite : six secondes d'écran noir avec une barre jaune, le logo Payasito Producciones vers 13 secondes, puis la publicité, puis l'écran titre jaune. De START au premier niveau, environ deux secondes."
    ],
    [
     "Y a-t-il des publicités ?",
-    "Nous n'avons pas compté les publicités à l'entrée de ce jeu, donc cette page ne donne aucun chiffre, et rien ici ne doit se lire comme une absence de publicité."
+    "Oui, une publicité vidéo qui couvre tout le cadre et se ferme d'elle-même au bout d'environ 60 secondes, sans commande de fermeture visible. Aucune publicité n'est apparue pendant les deux manches jouées. Cette page ne dit pas que le jeu est sans publicité."
    ]
   ]
  },
- "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page (gamemonetize.com/babel-lab-game, by Payasito Producciones with Digital Sound, 800x600, published 9 Dec 2026, description and instructions both in Spanish: sort coloured balls into tubes, drag and drop with the mouse or touch and slide, dozens of levels with rising difficulty, mouse and touch, mobile compatible). The 75 second load is the tester's measurement recorded in registry.json. The game showed no control text on its first level. No ad count measured; neither page claims the game is ad-free. No frames captured yet: the block needs assets/shots/babel-lab-1-v1.webp, the two icons and the play captures before a page can be built."
+ "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page (gamemonetize.com/babel-lab-game, by Payasito Producciones with Digital Sound, 800x600, published 9 Dec 2026, description and instructions both in Spanish: sort coloured balls into tubes, drag and drop with the mouse or touch and slide, dozens of levels with rising difficulty, mouse and touch, mobile compatible). The 75 second load is the tester's measurement recorded in registry.json. The game showed no control text on its first level. No ad count measured; neither page claims the game is ad-free. No frames captured yet: the block needs assets/shots/babel-lab-1-v1.webp, the two icons and the play captures before a page can be built. | EN/FR updated 2026-12-14 with the timed visit and the played rounds: about 96 seconds to the title screen (6 seconds of black screen with a yellow bar, the Payasito Producciones logo at about 13 seconds, then the ad, then the yellow title), the ad closing by itself after about 60 seconds with no visible close control, about two seconds from START to the first level, no shop or selection, a 40-second level timer that shows GAME OVER at zero and restarts at 40, no move counter, score or lives, and no ad during either round. The level was not finished in the visit, and the page says so. An earlier tester run recorded about 75 seconds; the page uses the newer breakdown."
 }

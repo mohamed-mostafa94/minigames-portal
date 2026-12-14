@@ -5,7 +5,7 @@
    "alt": "شاشة عنوان Babel Lab: كلمة BABEL LAB بحروف منفوخة ملوّنة على خلفية صفراء، وحواليها خمسة أنابيب زجاجية فارغة مائلة، وكرات ملوّنة متناثرة على الأصفر، وزر START برتقالي في أعلى اليمين",
    "cap": "شاشة العنوان: الاسم والأنابيب وزر تشغيل واحد."
   },
-  "2": {
+  "6": {
    "tag": "gameplay",
    "alt": "المرحلة الأولى في Babel Lab: كلمة LEVEL 1 بحروف ذهبية أعلى اليسار، ومؤقّت أحمر يقرأ 19s أعلى اليمين، وأنبوب فارغ واحد في وسط الشاشة وعلى حافته كرة بنفسجية، ومجموعتا كرات ملوّنة أسفل اليسار وأسفل اليمين على خلفية صفراء",
    "cap": "المرحلة الأولى عند فتحها: أنبوب واحد، ومؤقّت عند 19 ثانية، والكرات منتظرة في الأركان."
@@ -15,24 +15,24 @@
   "0": {
    "tag": "title",
    "alt": "The Babel Lab title screen: the words BABEL LAB in multicoloured bubble letters on a yellow background, five empty glass tubes leaning around them, coloured balls scattered across the yellow, and an orange START button in the top right corner",
-   "cap": "The title screen: the name, the tubes and one START button."
+   "cap": "The title screen arrived about 96 seconds after opening the frame, most of it the ad."
   },
-  "2": {
+  "6": {
    "tag": "gameplay",
-   "alt": "Level 1 of Babel Lab: LEVEL 1 in gold letters in the top left, a red 19s timer in the top right, one empty tube standing in the middle of the screen with a purple ball on its rim, and two clusters of coloured balls at the bottom left and bottom right on a yellow background",
-   "cap": "Level 1 as it opens: one tube, a timer at 19s, and the balls waiting in the corners."
+   "alt": "Level 1 of Babel Lab with 19 seconds left on the clock: LEVEL 1 in gold letters in the top left, a red 19s timer in the top right, one empty tube standing in the middle of the screen with a purple ball on its rim, and two clusters of coloured balls at the bottom left and bottom right on a yellow background",
+   "cap": "The level at 19 seconds left on the 40-second clock: one tube, and the balls waiting in the corners."
   }
  },
  "fr": {
   "0": {
    "tag": "title",
    "alt": "L'écran titre de Babel Lab : les mots BABEL LAB en lettres bulles multicolores sur un fond jaune, cinq tubes de verre vides penchés autour, des boules colorées éparpillées sur le jaune, et un bouton START orange dans le coin supérieur droit",
-   "cap": "L'écran titre : le nom, les tubes et un seul bouton START."
+   "cap": "L'écran titre est arrivé environ 96 secondes après l'ouverture du cadre, l'essentiel étant la publicité."
   },
-  "2": {
+  "6": {
    "tag": "gameplay",
-   "alt": "Le niveau 1 de Babel Lab : LEVEL 1 en lettres dorées en haut à gauche, un minuteur rouge affichant 19s en haut à droite, un tube vide au milieu de l'écran avec une boule violette sur son bord, et deux amas de boules colorées en bas à gauche et en bas à droite sur un fond jaune",
-   "cap": "Le niveau 1 à l'ouverture : un tube, un minuteur à 19s et les boules qui attendent dans les coins."
+   "alt": "Le niveau 1 de Babel Lab avec 19 secondes restantes : LEVEL 1 en lettres dorées en haut à gauche, un minuteur rouge affichant 19s en haut à droite, un tube vide au milieu de l'écran avec une boule violette sur son bord, et deux amas de boules colorées en bas à gauche et en bas à droite sur un fond jaune",
+   "cap": "Le niveau à 19 secondes sur le minuteur de 40 : un tube, et les boules qui attendent dans les coins."
   }
  }
 }
