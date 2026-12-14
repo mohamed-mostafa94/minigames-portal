@@ -6,10 +6,10 @@
   "shooting": 21,
   "two-player": 12,
   "sports": 26,
-  "arcade": 185,
+  "arcade": 186,
   "racing": 20,
   "strategy": 12,
-  "all": 495
+  "all": 496
  },
  "games": [
   {
@@ -9155,6 +9155,24 @@
     "en": "Christmas Block Collapse",
     "ar": "Christmas Block Collapse",
     "fr": "Christmas Block Collapse"
+   }
+  },
+  {
+   "slug": "veg2f874uzu82mvtikks8arw746amvwa",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Sunleaf: The Stolen Sun, a pixel platformer for phone and computer | Box Games",
+    "ar": "Sunleaf: The Stolen Sun، لعبة منصّات بكسليّة على الهاتف والحاسوب | Box Games",
+    "fr": "Sunleaf: The Stolen Sun, un jeu de plateforme en pixel art sur téléphone et ordinateur | Box Games"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Sunleaf: The Stolen Sun",
+    "ar": "Sunleaf: The Stolen Sun",
+    "fr": "Sunleaf: The Stolen Sun"
    }
   }
  ]

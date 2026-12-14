@@ -1,0 +1,53 @@
+{
+ "en": {
+  "3": {
+   "tag": "map",
+   "alt": "The Sunwood world map in Sunleaf: The Stolen Sun on a phone-sized screen held sideways, golden sun stage nodes with padlocks across a green hill, a BACK button bottom left, a small cart bottom right, and the game's own line along the bottom reading TAP A SUN TO TRAVEL, TAP AGAIN TO ENTER",
+   "cap": "The Sunwood map on a phone: the game writes its own touch line, tap a sun to travel and tap again to enter."
+  },
+  "5": {
+   "tag": "level1",
+   "alt": "Level 1-1 of Sunleaf: The Stolen Sun on a phone-sized screen held sideways: the HUD with three hearts, x3 tries, an energy bar, a coin counter at zero, a score of 0000000, a timer at 3:51 and the label 1-1, the hero standing by a chest and three wooden crates, a shield-carrying goblin walking towards him, and the game's on-screen touch buttons, left, right and down on the left and a tool and a jump button on the right",
+   "cap": "Level 1-1 on a phone: the game draws its own arrows, a tool button and a jump button, and the timer is already running."
+  },
+  "6": {
+   "tag": "shop",
+   "alt": "The Leaf Market shop in Sunleaf: The Stolen Sun: a badger shopkeeper in an apron beside a speech bubble, and a shelf of eight items priced in sun coins, SUN FAN 120, POWER UP 150, SUN ORBS 50, FULL HEALTH marked FULL, EXTRA HEART 150, SUN FAIRY 90, REVIVE POTION 120 and 1 UP 200, with the coin counter at zero and an EXIT button",
+   "cap": "The Leaf Market: eight items in sun coins, from 50 for sun orbs to 200 for an extra try."
+  }
+ },
+ "ar": {
+  "3": {
+   "tag": "map",
+   "alt": "خريطة عالم صنوود في Sunleaf: The Stolen Sun على شاشة بمقاس هاتف بالعرض: عُقد المراحل شموس ذهبية عليها أقفال على تلّ أخضر، وزرّ BACK أسفل اليسار، وعربة صغيرة أسفل اليمين، وسطر اللعبة في الأسفل مكتوب عليه TAP A SUN TO TRAVEL, TAP AGAIN TO ENTER",
+   "cap": "خريطة صنوود على الهاتف: اللعبة تكتب سطر اللمس بنفسها، المس شمسًا للتنقّل والمسها مرة أخرى للدخول."
+  },
+  "5": {
+   "tag": "level1",
+   "alt": "المستوى 1-1 في Sunleaf: The Stolen Sun على شاشة بمقاس هاتف بالعرض: شريط الحالة بثلاثة قلوب وx3 للمحاولات وشريط طاقة وعدّاد عملات عند صفر ونتيجة 0000000 ومؤقّت عند 3:51 واسم المرحلة 1-1، والبطل واقف عند صندوق وثلاثة صناديق خشبية، وعفريت يحمل درعًا يتقدّم نحوه، وأزرار اللمس التي ترسمها اللعبة: شمال ويمين وأسفل في اليسار، وزرار أداة وزرار قفز في اليمين",
+   "cap": "المستوى 1-1 على الهاتف: اللعبة ترسم أسهمها وزرار الأداة وزرار القفز، والمؤقّت يعمل بالفعل."
+  },
+  "6": {
+   "tag": "shop",
+   "alt": "محل LEAF MARKET في Sunleaf: The Stolen Sun: غرير يرتدي مريلة إلى جانب فقاعة كلام، ورفّ عليه ثمانية أصناف بأثمان بعملات الشمس: SUN FAN 120 وPOWER UP 150 وSUN ORBS 50 وFULL HEALTH مكتوب عليه FULL وEXTRA HEART 150 وSUN FAIRY 90 وREVIVE POTION 120 و1 UP 200، مع عدّاد عملات عند صفر وزرّ EXIT",
+   "cap": "محل LEAF MARKET: ثمانية أصناف بعملات الشمس، من 50 لكورات الشمس إلى 200 لمحاولة إضافية."
+  }
+ },
+ "fr": {
+  "3": {
+   "tag": "map",
+   "alt": "La carte du monde Sunwood dans Sunleaf: The Stolen Sun sur un écran au format téléphone tenu en paysage : des nœuds de niveaux en soleils dorés portant des cadenas sur une colline verte, un bouton BACK en bas à gauche, une petite charrette en bas à droite, et la ligne du jeu en bas affichant TAP A SUN TO TRAVEL, TAP AGAIN TO ENTER",
+   "cap": "La carte de Sunwood sur téléphone : le jeu écrit lui-même sa consigne tactile, touchez un soleil pour voyager et touchez-le encore pour entrer."
+  },
+  "5": {
+   "tag": "level1",
+   "alt": "Le niveau 1-1 de Sunleaf: The Stolen Sun sur un écran au format téléphone tenu en paysage : la bande d'état avec trois cœurs, x3 essais, une barre d'énergie, un compteur de pièces à zéro, un score de 0000000, un chronomètre à 3:51 et le libellé 1-1, le héros près d'un coffre et de trois caisses en bois, un gobelin au bouclier qui avance vers lui, et les boutons tactiles dessinés par le jeu, gauche, droite et bas à gauche et un bouton d'outil et de saut à droite",
+   "cap": "Le niveau 1-1 sur téléphone : le jeu dessine ses flèches, son bouton d'outil et son bouton de saut, et le chronomètre tourne déjà."
+  },
+  "6": {
+   "tag": "shop",
+   "alt": "La boutique Leaf Market dans Sunleaf: The Stolen Sun : un blaireau en tablier près d'une bulle de dialogue, et une étagère de huit articles payés en pièces solaires, SUN FAN 120, POWER UP 150, SUN ORBS 50, FULL HEALTH marqué FULL, EXTRA HEART 150, SUN FAIRY 90, REVIVE POTION 120 et 1 UP 200, avec le compteur de pièces à zéro et un bouton EXIT",
+   "cap": "Le Leaf Market : huit articles en pièces solaires, de 50 pour les orbes solaires à 200 pour un essai supplémentaire."
+  }
+ }
+}
