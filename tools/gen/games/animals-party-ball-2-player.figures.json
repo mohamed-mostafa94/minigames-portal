@@ -26,6 +26,11 @@
    "tag": "gameplay",
    "alt": "The character screen of Animals Party Ball - 2 Player: a gold coin counter at 0 in the top left, a shopping trolley icon above, a gold key and three gold stars in the middle, the penguin ball and the grey sheep ball below with a left and right arrow and a checkmark button under each, and a pale play button on the right",
    "cap": "The screen after the title: a coin counter at zero, two characters with arrows and a checkmark each, and a key with stars in the middle."
+  },
+  "4": {
+   "tag": "level1",
+   "alt": "The first level in Animals Party Ball - 2 Player: the gold counter reads 15 in the top left, the penguin stands on the grass at the far left, the sheep sits beside a wooden crate with a yellow star above it, a wooden bridge slopes down to green water on the right, and below the grass the left player's touch arrows sit on the brown ground next to a white restart arrow",
+   "cap": "The counter reads 15 rather than 0, and the sheep has reached the crate with the star above it."
   }
  },
  "fr": {
@@ -38,6 +43,11 @@
    "tag": "gameplay",
    "alt": "L'écran des personnages d'Animals Party Ball - 2 Player : un compteur de pièces à 0 en haut à gauche, une icône de chariot au-dessus, une clé dorée et trois étoiles dorées au milieu, la boule pingouin et la boule mouton grise en dessous avec une flèche gauche et droite et un bouton de validation sous chacune, et un bouton de lecture pâle à droite",
    "cap": "L'écran après le titre : un compteur de pièces à zéro, deux personnages avec flèches et validation, et une clé avec des étoiles au milieu."
+  },
+  "4": {
+   "tag": "level1",
+   "alt": "Le premier niveau de Animals Party Ball - 2 Player : le compteur d'or affiche 15 en haut à gauche, le pingouin se tient sur l'herbe à l'extrême gauche, le mouton est près d'une caisse en bois avec une étoile jaune au-dessus, un pont en bois descend vers l'eau verte à droite, et sous l'herbe les flèches tactiles du joueur de gauche sont posées sur le sol marron à côté d'une flèche blanche de recommencer",
+   "cap": "Le compteur affiche 15 au lieu de 0, et le mouton est arrivé à la caisse avec l'étoile au-dessus."
   }
  }
 }
