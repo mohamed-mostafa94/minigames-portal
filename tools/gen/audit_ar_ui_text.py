@@ -64,7 +64,9 @@ def main():
             counts[t] += 1
     scripts = [x for x in (ROOT / 'tools' / 'gen').glob('*.py') if x.name != pathlib.Path(__file__).name]
     # a label can also live in a data file the builder reads
-    scripts += [x for x in (ROOT / 'tools' / 'gen').rglob('*.json')]
+    # only the label tables at tools/gen root: a game's own block JSON mentions
+    # «فاتح» in its prose and would answer for every string in the site
+    scripts += [x for x in (ROOT / 'tools' / 'gen').glob('*.json') if not x.name.endswith('.figures.json')]
     bodies = {s.name: s.read_text(encoding='utf-8', errors='ignore') for s in scripts}
     rows = []
     for t, n in counts.most_common():
@@ -81,13 +83,22 @@ def main():
             elif core and core in body:
                 src.append(name)
         rows.append((t, n, src))
-    print('%d distinct Arabic UI strings over %d pages\n' % (len(rows), len(pages)))
+    print('%d distinct Arabic UI strings over %d pages' % (len(rows), len(pages)))
+    print('')
+    print('Two things to read this table with. «المنبع» means a script or data file')
+    print('carries the text, not that it is the one that wrote it into the page.')
+    print('A string with no generator is not a defect: it is correct copy that cannot')
+    print('be changed in one place, so a future edit to it needs a repair script like')
+    print('fix_share_labels.py rather than 500 hand edits.')
+    print('')
     out = pathlib.Path(a.out) if a.out else None
     lines = ['| النص | صفحات | المصدر | يتصلّح منين |', '|---|---|---|---|']
     print('| النص | صفحات | المصدر | يتصلّح منين |')
     print('|---|---|---|---|')
     for t, n, src in rows:
         where = ', '.join(src) if src else 'مفيش مولّد — مدفون في كل صفحة'
+        if len(src) > 3:
+            where = ', '.join(src[:3]) + ' +%d' % (len(src) - 3)
         line = '| %s | %d | %s | %s |' % (t.replace('|', '/'), n, where, 'المنبع' if src else 'صفحة صفحة')
         print(line)
         lines.append(line)
