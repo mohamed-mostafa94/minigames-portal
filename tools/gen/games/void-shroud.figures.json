@@ -16,9 +16,9 @@
    "cap": "قائمة الأسلحة: المسدس بذخيرة غير محدودة والشوتجن 120 طلقة، وفتح القائمة بيوقّف اللعب."
   },
   "4": {
-   "tag": "firstcontact",
-   "alt": "المرحلة الأولى في Void Shroud اسمها VESPER / FIRST CONTACT: كارت تعليمات فيه مفاتيح W A S D والأسهم وSPACE وشرح MOVE وHOLD UP TO FLY وMOVE TO AIM CLICK TO FIRE، وعلى الشمال زر Skip Tutorial، والشريط فوق فيه SUIT 100 HP وSHIELD 20 HP وJETPACK 100% وPISTOL AMMO INF وHOSTILES 1 وMATTER 0، وعلى اليمين WAVE 1/2 // 1 HOSTILES، ومشهد صناعي أحمر وكائن صغير على اليمين",
-   "cap": "أول المرحلة: كارت التعليمات بيقول WASD أو الأسهم وSpace وزر Skip Tutorial، والموجة مكتوب عليها 1/2."
+   "tag": "gameplay",
+   "alt": "أول المرحلة في Void Shroud اسمها VESPER / FIRST CONTACT: كارت تعليمات مكتوب عليه FIRST CONTACT // TRY YOUR CONTROLS وفيه مفاتيح W A S D والأسهم وSPACE بشرح MOVE وHOLD UP TO FLY وMOVE TO AIM · CLICK TO FIRE، وزر Skip Tutorial أعلى الشمال، والشريط العلوي فيه SUIT 100 HP وSHIELD 17 HP وJETPACK 100% وPISTOL AMMO INF وHOSTILES 1 وMATTER 0، وعلى اليمين WAVE 1/2 // 1 HOSTILES، وكهف أحمر بعوارض معدنية وتوهّج حمم، والرائد واقف على منصة أسفل الشمال وكائن أسفل اليمين",
+   "cap": "أول المرحلة: كارت التعليمات والعدّادات، وعلى اليمين WAVE 1/2."
   }
  },
  "en": {
@@ -38,9 +38,9 @@
    "cap": "The weapon menu: the pistol on unlimited ammo and the shotgun at 120, and opening the menu pauses the game."
   },
   "4": {
-   "tag": "firstcontact",
-   "alt": "The first level of Void Shroud, VESPER / FIRST CONTACT: a tutorial card showing the W A S D keys, the arrows and SPACE with MOVE, HOLD UP TO FLY and MOVE TO AIM CLICK TO FIRE, a Skip Tutorial button on the left, the top bar with SUIT 100 HP, SHIELD 20 HP, JETPACK 100%, PISTOL AMMO INF, HOSTILES 1 and MATTER 0, WAVE 1/2 // 1 HOSTILES on the right, and a red industrial scene with a small creature on the right",
-   "cap": "The start of the level: the tutorial card with the controls and Skip Tutorial, and WAVE 1/2 on the right."
+   "tag": "gameplay",
+   "alt": "The opening of VESPER / FIRST CONTACT in Void Shroud: a tutorial card reading FIRST CONTACT // TRY YOUR CONTROLS with the W A S D keys, the arrows and SPACE labelled MOVE, HOLD UP TO FLY and MOVE TO AIM CLICK TO FIRE, a Skip Tutorial button top left, the top bar with SUIT 100 HP, SHIELD 17 HP, JETPACK 100%, PISTOL AMMO INF, HOSTILES 1 and MATTER 0, WAVE 1/2 // 1 HOSTILES on the right, a red cavern of girders and lava glow, the pilot on a platform bottom left and a creature bottom right",
+   "cap": "The level opening: the tutorial card and the counters, with WAVE 1/2 on the right."
   }
  },
  "fr": {
@@ -60,9 +60,9 @@
    "cap": "Le menu des armes : le pistolet en munitions illimitées et le fusil à pompe à 120, et ouvrir le menu met le jeu en pause."
   },
   "4": {
-   "tag": "firstcontact",
-   "alt": "Le premier niveau de Void Shroud, VESPER / FIRST CONTACT : une carte de tutoriel montrant les touches W A S D, les flèches et SPACE avec MOVE, HOLD UP TO FLY et MOVE TO AIM CLICK TO FIRE, un bouton Skip Tutorial à gauche, la barre du haut avec SUIT 100 PV, SHIELD 20 PV, JETPACK 100%, PISTOL AMMO INF, HOSTILES 1 et MATTER 0, WAVE 1/2 // 1 HOSTILES à droite, et une scène industrielle rouge avec une petite créature à droite",
-   "cap": "Le début du niveau : la carte de tutoriel avec les commandes et Skip Tutorial, et WAVE 1/2 à droite."
+   "tag": "gameplay",
+   "alt": "L'ouverture de VESPER / FIRST CONTACT dans Void Shroud : une carte de tutoriel FIRST CONTACT // TRY YOUR CONTROLS avec les touches W A S D, les flèches et SPACE légendées MOVE, HOLD UP TO FLY et MOVE TO AIM CLICK TO FIRE, un bouton Skip Tutorial en haut à gauche, la barre du haut avec SUIT 100 PV, SHIELD 17 PV, JETPACK 100%, PISTOL AMMO INF, HOSTILES 1 et MATTER 0, WAVE 1/2 // 1 HOSTILES à droite, une caverne rouge de poutrelles et de lueur de lave, le pilote sur une plateforme en bas à gauche et une créature en bas à droite",
+   "cap": "L'ouverture du niveau : la carte de tutoriel et les compteurs, avec WAVE 1/2 à droite."
   }
  }
 }

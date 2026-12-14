@@ -1,0 +1,38 @@
+{
+ "ar": {
+  "0": {
+   "tag": "level1",
+   "alt": "المرحلة الأولى في World War 2: Strategy Games في شريط طولي ضيّق: لافتة Level 1 أعلى الشمال، وتلات عدّادات على صفر أعلى اليمين، وأرض رمادية مزرقة بمنظور أيزومتري فيها صخور خضرا فاتحة، وجندي صغير بمعطف أحمر واقف في الوسط، وعلامة سهم وردية، وبلاطة رمادية مكتوب عليها 10، وركن مبنى داكن بلافتة برتقالية على الشمال، وزر أحمر مكتوب عليه More Game أسفل الشاشة",
+   "cap": "المرحلة الأولى على أرض رمادية مزرقة: الجندي والصخور وبلاطة الـ10 والعدّادات التلاتة على صفر."
+  },
+  "2": {
+   "tag": "snow",
+   "alt": "نفس مرحلة World War 2: Strategy Games على أرض ثلج: لافتة Level 1 والعدّادات التلاتة على صفر، ونفس الجندي بالمعطف الأحمر، والصخور الخضرا الفاتحة، والسهم الوردي، وبلاطة الـ10، وركن المبنى الداكن على الشمال، وزر More Game، والأرض ثلج كريمي ببقع طرق رمادية بدل الأرض المزرقة",
+   "cap": "المرحلة التانية، نفس التوزيع على الثلج: العدّادات لسه على صفر ونفس العلامات."
+  }
+ },
+ "en": {
+  "0": {
+   "tag": "level1",
+   "alt": "Level 1 of World War 2: Strategy Games in a narrow portrait strip: the Level 1 label in the top left, three counters at 0 in the top right, an isometric blue-grey ground with pale green rocks, a small red-coated soldier standing in the middle, a pink chevron marker, a grey tile marked 10, a dark building corner with an orange banner on the left, and a red More Game button at the bottom",
+   "cap": "Level 1 on a blue-grey ground: the soldier, the rocks, the 10 tile and the three counters at zero."
+  },
+  "2": {
+   "tag": "snow",
+   "alt": "The same World War 2: Strategy Games level on a snow field: the Level 1 label and the three counters at 0, the same red-coated soldier, the pale green rocks, the pink chevron, the 10 tile, the dark building corner on the left and the More Game button, with cream snow and grey road patches instead of the blue-grey ground",
+   "cap": "The second level, the same layout on snow: the counters still at zero and the same markers."
+  }
+ },
+ "fr": {
+  "0": {
+   "tag": "level1",
+   "alt": "Le niveau 1 de World War 2: Strategy Games dans une bande portrait étroite : l'étiquette Level 1 en haut à gauche, trois compteurs à 0 en haut à droite, un sol gris-bleu isométrique avec des rochers vert pâle, un petit soldat en manteau rouge debout au milieu, un repère en chevron rose, une dalle grise marquée 10, un coin de bâtiment sombre avec une bannière orange à gauche, et un bouton rouge More Game en bas",
+   "cap": "Le niveau 1 sur un sol gris-bleu : le soldat, les rochers, la dalle 10 et les trois compteurs à zéro."
+  },
+  "2": {
+   "tag": "snow",
+   "alt": "Le même niveau de World War 2: Strategy Games sur un champ de neige : l'étiquette Level 1 et les trois compteurs à 0, le même soldat en manteau rouge, les rochers vert pâle, le chevron rose, la dalle 10, le coin de bâtiment sombre à gauche et le bouton More Game, avec une neige crème et des plaques de route grises au lieu du sol gris-bleu",
+   "cap": "Le second niveau, la même disposition sur la neige : les compteurs toujours à zéro et les mêmes repères."
+  }
+ }
+}
