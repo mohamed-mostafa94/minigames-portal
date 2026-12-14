@@ -26,11 +26,17 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 CONFIRMED = ['اللي', 'كانش', 'مكنش', 'ماكانش', 'مش', 'مفيش', 'ده', 'دي', 'كده',
              'عشان', 'إيه', 'لسه', 'بص', 'عايز', 'عاوز', 'إزاي', 'ازاي', 'بتاع',
-             'بتاعة', 'دقايق', 'بيحدد', 'أوي', 'شوية', 'دلوقتي', 'برضه', 'أهو',
-             'مالوش', 'هتعمل', 'هتضغط']
+             'بتاعة', 'دقايق', 'ثواني', 'بيحدد', 'بتحدد', 'بيتحدد', 'بيقول', 'بتقول',
+             'بيعمل', 'بتعمل', 'بيلعب', 'بتلعب', 'بياخد', 'بتاخد', 'بيروح', 'بتروح',
+             'هقول', 'هتعمل', 'هتضغط', 'هتلاقي', 'هتاخد', 'أوي', 'شوية', 'دلوقتي',
+             'برضه', 'أهو', 'مالوش', 'يلا', 'أيوه', 'بقه', 'بقى', 'إمتى', 'امتى']
 # «يعني» and «حاجة» were in this list and are فصحى in almost every hit («يعني أن»،
 # «ولا حاجة لأي منهما»), so they moved out: a list that cries wolf is not a list.
 REVIEW = ['خلاص', 'بكرة', 'زي', 'طيب', 'كمان', 'بس', 'قوي']
+
+# Place names, product names and ordinary فصحى words that a prefix turns into a
+# false hit: «مكسيكو دي إف» is a city, «دي دي» is the game DD Blocky, «ليلا» is ليلًا.
+IGNORE = ['دي إف', 'دي دي', 'ليلا', 'بزي ', 'بكرة مرتدة', 'بكرة واحدة']
 
 SPLIT = re.compile(r'(?<=[.!؟:؛])\s+|\n+')
 DIACRITICS = re.compile(r'[\u064B-\u0652\u0670\u0640]')
@@ -39,6 +45,8 @@ DIACRITICS = re.compile(r'[\u064B-\u0652\u0670\u0640]')
 def hits(text, words):
     """Yield (word, sentence) for each whole-word hit, diacritics ignored."""
     flat = DIACRITICS.sub('', text)
+    for phrase in IGNORE:
+        flat = flat.replace(phrase, ' ')
     for sentence in SPLIT.split(flat):
         s = sentence.strip()
         if not s:
@@ -69,6 +77,32 @@ def page_text(path):
     return ' '.join(re.sub(r'<[^>]+>', ' ', body).split()) + '\n' + labels
 
 
+HEAD_PAT = [
+    r'<title>([^<]*)</title>',
+    r'<meta[^>]+name="description"[^>]+content="([^"]*)"',
+    r'<meta[^>]+property="og:(?:title|description)"[^>]+content="([^"]*)"',
+    r'<meta[^>]+name="twitter:(?:title|description)"[^>]+content="([^"]*)"',
+    r'"headline"\s*:\s*"([^"]*)"',
+    r'"description"\s*:\s*"([^"]*)"',
+    r'"name"\s*:\s*"([^"]*)"',
+    r'alt="([^"]*)"',
+]
+
+
+def head_text(path):
+    """Titles, meta descriptions, structured data and alt text.
+
+    A published page's title is read by people and by Google, and it is where the
+    Saladin page carried its Egyptian copy while <main> was clean. Checking only the
+    article is what let that one sit there.
+    """
+    s = path.read_text(encoding='utf-8')
+    out = []
+    for pat in HEAD_PAT:
+        out += re.findall(pat, s, flags=re.S)
+    return '\n'.join(out)
+
+
 def chrome_hits(path):
     s = path.read_text(encoding='utf-8')
     return [w for w in ('انسخ اللينك', 'اتنسخ') if w in s]
@@ -80,7 +114,7 @@ def main():
     ap.add_argument('--confirmed-only', action='store_true')
     a = ap.parse_args()
     paths = ([ROOT / 'ar' / 'game' / s / 'index.html' for s in a.slug] if a.slug
-             else sorted((ROOT / 'ar' / 'game').glob('*/index.html')))
+             else sorted((ROOT / 'ar').rglob('*.html')))
     total_c = total_r = pages_c = chrome_pages = 0
     for p in paths:
         if not p.exists():
@@ -88,7 +122,7 @@ def main():
             continue
         if chrome_hits(p):
             chrome_pages += 1
-        text = page_text(p)
+        text = page_text(p) + '\n' + head_text(p)
         conf = list(hits(text, CONFIRMED))
         rev = [] if a.confirmed_only else list(hits(text, REVIEW))
         if not conf and not rev:
@@ -97,7 +131,7 @@ def main():
             pages_c += 1
         total_c += len(conf)
         total_r += len(rev)
-        print('\n== %s  (%d confirmed, %d needs a read)' % (p.parent.name, len(conf), len(rev)))
+        print('\n== %s  (%d confirmed, %d needs a read)' % (str(p.relative_to(ROOT)), len(conf), len(rev)))
         for w, s in conf:
             print('   CONFIRMED  %-8s | %s' % (w, s[:220]))
         for w, s in rev:
