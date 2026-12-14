@@ -44,7 +44,7 @@
   },
   "fr": {
    "title": "Hexa Blast: Block Puzzle, un puzzle d'hexagones | Box Games",
-   "description": "Faites glisser les pièces hexagonales colorées sur la grille et remplissez-la sans trou. Un compteur de niveaux, une horloge qui tourne et un bouton d'indice, gratuit en 800 sur 600."
+   "description": "Faites glisser les pièces hexagonales colorées sur la grille et remplissez-la sans trou. Un compteur de niveaux, une horloge et un bouton d'indice."
   }
  },
  "article": {
@@ -225,31 +225,94 @@
  },
  "faq": {
   "en": [
-   ["Is Hexa Blast free?", "Yes. It plays in the browser in the frame on this page, at 800 by 600, with no download and no account."],
-   ["How do I place a piece?", "Click or touch a piece in the tray, drag it over the board and release. The publisher's printed goal is to fit all the hexagon pieces into the board."],
-   ["Why is the game a narrow column?", "The publisher ships it at 800 by 600, but the game is drawn as a portrait column, so a wide window shows dark space on either side. On a phone held upright it fills the screen."],
-   ["Is there a time limit?", "The clock we watched counted up, from 00:38 to 01:06, so it measures your time rather than counting down against you."],
-   ["What is the lightbulb with the 5?", "A hint counter with five uses in this frame. The publisher's description does not explain hints, so what one does is not claimed here."],
-   ["Why does the frame stay empty at first?", "The game took about a minute to load on our connection. Give it the minute before deciding it did not work."],
-   ["Did an advertisement play?", "We saw none while the game loaded and level 1 came up. We did not press anything beyond that, so this page makes no claim about ads later in a session."]
+   [
+    "Is Hexa Blast free?",
+    "Yes. It plays in the browser in the frame on this page, at 800 by 600, with no download and no account."
+   ],
+   [
+    "How do I place a piece?",
+    "Click or touch a piece in the tray, drag it over the board and release. The publisher's printed goal is to fit all the hexagon pieces into the board."
+   ],
+   [
+    "Why is the game a narrow column?",
+    "The publisher ships it at 800 by 600, but the game is drawn as a portrait column, so a wide window shows dark space on either side. On a phone held upright it fills the screen."
+   ],
+   [
+    "Is there a time limit?",
+    "The clock we watched counted up, from 00:38 to 01:06, so it measures your time rather than counting down against you."
+   ],
+   [
+    "What is the lightbulb with the 5?",
+    "A hint counter with five uses in this frame. The publisher's description does not explain hints, so what one does is not claimed here."
+   ],
+   [
+    "Why does the frame stay empty at first?",
+    "The game took about a minute to load on our connection. Give it the minute before deciding it did not work."
+   ],
+   [
+    "Did an advertisement play?",
+    "We saw none while the game loaded and level 1 came up. We did not press anything beyond that, so this page makes no claim about ads later in a session."
+   ]
   ],
   "ar": [
-   ["هل Hexa Blast مجانية؟", "نعم. تعمل في المتصفح داخل إطار هذه الصفحة بمقاس 800 في 600، بلا تنزيل وبلا حساب."],
-   ["كيف أضع قطعة؟", "كليك أو لمس على قطعة في الصينية، ثم سحبها فوق اللوحة وإفلاتها. والهدف المطبوع عند الناشر هو إدخال كل القطع السداسية في اللوحة."],
-   ["لماذا اللعبة عمود ضيّق؟", "الناشر يصدرها بمقاس 800 في 600، لكن اللعبة مرسومة كعمود طولي، فالنافذة العريضة تعرض مساحة داكنة على الجانبين. وعلى هاتف ممسوك عموديًا تملأ الشاشة."],
-   ["هل هناك حدّ زمني؟", "الساعة التي شاهدناها كانت تعدّ إلى أعلى، من 00:38 إلى 01:06، فهي تقيس وقتك لا تعدّ عليك."],
-   ["ما المصباح الذي عليه 5؟", "عدّاد تلميحات بخمس استخدامات في هذه الشاشة. ووصف الناشر لا يشرح التلميحات، فما يفعله التلميح غير مذكور هنا."],
-   ["لماذا يبقى الإطار فارغًا في البداية؟", "اللعبة استغرقت نحو دقيقة لتُحمَّل على اتصالنا. امنحها الدقيقة قبل أن تحكم أنها لم تعمل."],
-   ["هل عمل إعلان؟", "لم نرَ إعلانًا أثناء التحميل وظهور المرحلة الأولى. ولم نضغط شيئًا بعد ذلك، فالصفحة لا تدّعي شيئًا عن الإعلانات في وقت لاحق من الجلسة."]
+   [
+    "هل Hexa Blast مجانية؟",
+    "نعم. تعمل في المتصفح داخل إطار هذه الصفحة بمقاس 800 في 600، بلا تنزيل وبلا حساب."
+   ],
+   [
+    "كيف أضع قطعة؟",
+    "كليك أو لمس على قطعة في الصينية، ثم سحبها فوق اللوحة وإفلاتها. والهدف المطبوع عند الناشر هو إدخال كل القطع السداسية في اللوحة."
+   ],
+   [
+    "لماذا اللعبة عمود ضيّق؟",
+    "الناشر يصدرها بمقاس 800 في 600، لكن اللعبة مرسومة كعمود طولي، فالنافذة العريضة تعرض مساحة داكنة على الجانبين. وعلى هاتف ممسوك عموديًا تملأ الشاشة."
+   ],
+   [
+    "هل هناك حدّ زمني؟",
+    "الساعة التي شاهدناها كانت تعدّ إلى أعلى، من 00:38 إلى 01:06، فهي تقيس وقتك لا تعدّ عليك."
+   ],
+   [
+    "ما المصباح الذي عليه 5؟",
+    "عدّاد تلميحات بخمس استخدامات في هذه الشاشة. ووصف الناشر لا يشرح التلميحات، فما يفعله التلميح غير مذكور هنا."
+   ],
+   [
+    "لماذا يبقى الإطار فارغًا في البداية؟",
+    "اللعبة استغرقت نحو دقيقة لتُحمَّل على اتصالنا. امنحها الدقيقة قبل أن تحكم أنها لم تعمل."
+   ],
+   [
+    "هل عمل إعلان؟",
+    "لم نرَ إعلانًا أثناء التحميل وظهور المرحلة الأولى. ولم نضغط شيئًا بعد ذلك، فالصفحة لا تدّعي شيئًا عن الإعلانات في وقت لاحق من الجلسة."
+   ]
   ],
   "fr": [
-   ["Hexa Blast est-il gratuit ?", "Oui. Il tourne dans le navigateur, dans le cadre de cette page, en 800 sur 600, sans téléchargement ni compte."],
-   ["Comment poser une pièce ?", "Cliquez ou touchez une pièce du plateau, faites-la glisser au-dessus de la grille et relâchez. L'objectif imprimé par l'éditeur est de faire entrer toutes les pièces hexagonales dans la grille."],
-   ["Pourquoi le jeu est-il une colonne étroite ?", "L'éditeur le livre en 800 sur 600, mais le jeu est dessiné en colonne portrait, donc une fenêtre large montre du vide sombre sur les côtés. Sur un téléphone tenu droit, il remplit l'écran."],
-   ["Y a-t-il une limite de temps ?", "L'horloge que nous avons vue comptait vers le haut, de 00:38 à 01:06 : elle mesure votre durée au lieu de compter contre vous."],
-   ["Qu'est-ce que l'ampoule avec le 5 ?", "Un compteur d'indices à cinq usages sur cet écran. La description de l'éditeur n'explique pas les indices, donc ce qu'ils font n'est pas affirmé ici."],
-   ["Pourquoi le cadre reste-t-il vide au début ?", "Le jeu a mis environ une minute à charger sur notre connexion. Accordez-lui la minute avant de conclure qu'il ne fonctionne pas."],
-   ["Une publicité passe-t-elle ?", "Nous n'en avons vu aucune pendant le chargement et l'arrivée du niveau 1. Nous n'avons rien pressé au-delà, donc cette page n'affirme rien sur les publicités plus tard dans une session."]
+   [
+    "Hexa Blast est-il gratuit ?",
+    "Oui. Il tourne dans le navigateur, dans le cadre de cette page, en 800 sur 600, sans téléchargement ni compte."
+   ],
+   [
+    "Comment poser une pièce ?",
+    "Cliquez ou touchez une pièce du plateau, faites-la glisser au-dessus de la grille et relâchez. L'objectif imprimé par l'éditeur est de faire entrer toutes les pièces hexagonales dans la grille."
+   ],
+   [
+    "Pourquoi le jeu est-il une colonne étroite ?",
+    "L'éditeur le livre en 800 sur 600, mais le jeu est dessiné en colonne portrait, donc une fenêtre large montre du vide sombre sur les côtés. Sur un téléphone tenu droit, il remplit l'écran."
+   ],
+   [
+    "Y a-t-il une limite de temps ?",
+    "L'horloge que nous avons vue comptait vers le haut, de 00:38 à 01:06 : elle mesure votre durée au lieu de compter contre vous."
+   ],
+   [
+    "Qu'est-ce que l'ampoule avec le 5 ?",
+    "Un compteur d'indices à cinq usages sur cet écran. La description de l'éditeur n'explique pas les indices, donc ce qu'ils font n'est pas affirmé ici."
+   ],
+   [
+    "Pourquoi le cadre reste-t-il vide au début ?",
+    "Le jeu a mis environ une minute à charger sur notre connexion. Accordez-lui la minute avant de conclure qu'il ne fonctionne pas."
+   ],
+   [
+    "Une publicité passe-t-elle ?",
+    "Nous n'en avons vu aucune pendant le chargement et l'arrivée du niveau 1. Nous n'avons rien pressé au-delà, donc cette page n'affirme rien sur les publicités plus tard dans une session."
+   ]
   ]
  },
  "notes": "Facts from the publisher page (gamemonetize.com/hexa-blast-block-puzzle-game, embed id e0it3lkul0nu23v7uzr4dwjhbxpb3ugk, size 800x600, category Hypercasual, tags Brain and Casual, published 30 Nov 2026, instructions desktop click-drag-drop and mobile touch-drag, goal to fit all hexagon pieces into the board) and from our own frames on 2026-12-14 09:55-09:56: the portrait column inside the landscape frame, the top bar with pause, level 1 and a clock counting up from 00:38 to 01:06, the on-board instruction Drag the piece onto the board, two pieces in the tray, and a lightbulb hint button badged 5. Load took about a minute, which main measured at 65 seconds and the page states. No ad was seen at entry. Placing a piece, finishing a level, spending a hint, scoring and a full board were not tested and are not claimed."
