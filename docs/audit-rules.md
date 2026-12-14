@@ -41,12 +41,26 @@ cover scales to 508x823 → 93 px of overflow → 55% of it (~51 px) cut from th
 Before changing a rule, read the computed value; after changing it, read it again. If the two
 are the same, the rule you edited is not the rule that applies.
 
-## 2. A cropped poster or frame is measured from the element, not from the code
+## 2. A poster is right when the whole source art sits inside it
 
-To judge a crop, read three things from the live element: `object-fit`, `object-position`, and the
-image's natural size against the element's box. A crop is not a defect when the overflow is
-horizontal (the sides of a wide screenshot); it is a defect when it eats the top or bottom of a
-portrait image, because that is where the title and the HUD live.
+The test is the picture, not a number: the game's own art must be complete inside the poster, title
+included, with the frame full. Look at the built file and say so. A cut measurement can help you
+find the candidates, but it never stands in for looking, and it does not describe every defect.
+
+Measured 14 Dec 2026, and the lesson cost two wrong reports:
+
+* `fish-rain`: the poster was a width-fit crop of the source, 68 px cut from the top and 64 from the
+  bottom, which sliced the top off the "FISH" lettering. The cut number found it (68 -> 0).
+* The other fifteen: the posters were free zooms on part of the source, not edge crops at all. The
+  cut measurement reported "side crop" and described nothing, while the defect was plain to see.
+  Counting sharp-gradient columns in the top 70 rows read 634 -> 364, an improvement for the wrong
+  reason: the cut itself creates the hard edges.
+
+So the proof quoted is "the whole source art is inside the poster", checked by eye on the built
+file. Rebuild with `tools/gen/fix_poster_crop.py`: the art scaled to fit inside 1600x1200, and the
+rest of the frame filled with the same art scaled to cover, blurred and darkened. Never an empty
+border, never a crop that eats the title, and the background fill must be dark enough that it does
+not read as an empty frame (a pale source leaves a pale band, so darken it).
 
 ## 3. A tool that reads one language and files the rest under "missing" invents work
 
@@ -108,3 +122,17 @@ A page ships only when `div.article` carries at least 550 words in Arabic, Engli
 the page carries at least one real image (poster, shot or figure). A page with no image is
 `noindex`, whatever its word count. Count the article, not `<main>` (rule 7), and count each
 language separately: one language short means the page does not pass.
+
+## 10. The poster debt is 161 games, and the gate fails on the 162nd
+
+Measured 14 Dec 2026 from main: **542 games have art** (`assets/shots/<slug>-1-v1.webp`) and **381
+have a poster** (`assets/posters/<slug>-l.webp`). The other **161** show the game's raw capture where
+a poster should be. That is not a new defect; it is the "the shape is not nice" that shows up on a
+lot of pages, and it is open debt.
+
+`tools/gen/check_posters.py` runs in `build_and_check.sh` and does not build anything. It prints
+the debt count on every build, and it fails when a game has art and no poster and is not already in
+`tools/gen/poster_missing_debt.txt`, naming the game. The debt file carries its own `# count:` line,
+and a file whose size changed without that line changing fails the build too: debt moves on purpose,
+one line and one count at a time. A poster is made by a person with
+`tools/gen/fix_poster_crop.py --build <slug>`, never during a build.
