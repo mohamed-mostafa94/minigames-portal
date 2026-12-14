@@ -21,22 +21,16 @@
  },
  "controls": {
   "en": [
-   "Computer: the arrow keys to travel the world map and Enter to open a stage. On the map the game prints its own line: LEFT / RIGHT: TRAVEL, ENTER: OPEN, CLICK THE CART: SHOP.",
-   "Phone: tap a sun on the map to travel, tap it again to enter, and tap the cart to open the shop. The game prints that line itself on a phone: TAP A SUN TO TRAVEL, TAP AGAIN TO ENTER.",
-   "Inside a level on a phone the game draws its own buttons: left, right and down on the left side, a tool button and a jump button on the right.",
-   "Open the game in landscape. Held upright, a phone shows the game's own card asking you to rotate the device."
+   "Computer: the arrow keys to travel the world map and Enter to open a stage, as the game's own map line says: LEFT / RIGHT: TRAVEL, ENTER: OPEN, CLICK THE CART: SHOP. Phone: tap a sun to travel and tap it again to enter, as the game's own line says there: TAP A SUN TO TRAVEL, TAP AGAIN TO ENTER.",
+   "Open the game in landscape. Held upright, a phone shows the game's own card asking you to rotate the device instead of the game. Inside a level on a phone the game draws its own buttons: left, right and down on one side, a tool button and a jump button on the other."
   ],
   "ar": [
-   "على الحاسوب: أسهم الكيبورد للتنقّل في خريطة العالم، وEnter لفتح مرحلة. واللعبة تكتب السطر بنفسها على الخريطة: LEFT / RIGHT: TRAVEL، ENTER: OPEN، CLICK THE CART: SHOP.",
-   "على الهاتف: المس شمسًا في الخريطة للتنقّل، والمسها مرة ثانية للدخول، والمس العربة لفتح المحل. واللعبة تكتب ذلك بنفسها على الهاتف: TAP A SUN TO TRAVEL، TAP AGAIN TO ENTER.",
-   "داخل المرحلة على الهاتف ترسم اللعبة أزرارها: شمال ويمين وأسفل في الجهة اليسرى، وزرار أداة وزرار قفز في الجهة اليمنى.",
-   "افتح اللعبة بالعرض. لو فتحتها والهاتف بالطول تظهر بطاقة اللعبة نفسها تطلب تدوير الجهاز."
+   "على الحاسوب: أسهم الكيبورد للتنقّل في خريطة العالم وEnter لفتح مرحلة، وهذا ما يقوله سطر اللعبة نفسه: LEFT / RIGHT: TRAVEL، ENTER: OPEN، CLICK THE CART: SHOP. وعلى الهاتف: المس شمسًا للتنقّل والمسها مرة ثانية للدخول، وهذا ما يقوله سطرها هناك: TAP A SUN TO TRAVEL، TAP AGAIN TO ENTER.",
+   "افتح اللعبة بالعرض. لو فتحتها والهاتف بالطول تظهر بطاقة اللعبة نفسها تطلب تدوير الجهاز بدل اللعبة. وداخل المرحلة على الهاتف ترسم اللعبة أزرارها: شمال ويمين وأسفل في جهة، وزرار أداة وزرار قفز في الجهة الأخرى."
   ],
   "fr": [
-   "Ordinateur : les flèches du clavier pour parcourir la carte du monde et Entrée pour ouvrir un niveau. Sur la carte, le jeu écrit lui-même : LEFT / RIGHT: TRAVEL, ENTER: OPEN, CLICK THE CART: SHOP.",
-   "Téléphone : touchez un soleil sur la carte pour voyager, touchez-le encore pour entrer, et touchez la charrette pour ouvrir la boutique. Le jeu écrit cette ligne lui-même sur téléphone : TAP A SUN TO TRAVEL, TAP AGAIN TO ENTER.",
-   "Dans un niveau sur téléphone, le jeu dessine ses boutons : gauche, droite et bas à gauche de l'écran, un bouton d'outil et un bouton de saut à droite.",
-   "Ouvrez le jeu en paysage. Téléphone tenu droit, le jeu affiche sa propre carte demandant de tourner l'appareil."
+   "Ordinateur : les flèches pour parcourir la carte et Entrée pour ouvrir un niveau, comme l'écrit la carte elle-même : LEFT / RIGHT: TRAVEL, ENTER: OPEN, CLICK THE CART: SHOP. Téléphone : touchez un soleil pour voyager et touchez-le encore pour entrer, comme l'écrit le jeu sur téléphone : TAP A SUN TO TRAVEL, TAP AGAIN TO ENTER.",
+   "Ouvrez le jeu en paysage. Téléphone tenu droit, le jeu affiche sa propre carte demandant de tourner l'appareil à la place du jeu. Dans un niveau sur téléphone, le jeu dessine ses boutons : gauche, droite et bas d'un côté, un bouton d'outil et un bouton de saut de l'autre."
   ]
  },
  "meta": {
