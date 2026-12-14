@@ -936,7 +936,7 @@
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
-   "published_at": null,
+   "published_at": "2026-12-13T08:09:58+02:00",
    "reason": null
   },
   {
@@ -1145,7 +1145,7 @@
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
-   "published_at": null,
+   "published_at": "2026-12-13T08:09:58+02:00",
    "reason": null
   },
   {
@@ -1167,7 +1167,7 @@
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
-   "published_at": null,
+   "published_at": "2026-12-07T03:37:40+02:00",
    "reason": null
   },
   {
@@ -2410,7 +2410,7 @@
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
-   "published_at": null,
+   "published_at": "2026-12-13T08:09:58+02:00",
    "reason": null
   },
   {
@@ -2795,7 +2795,7 @@
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
-   "published_at": null,
+   "published_at": "2026-12-13T08:09:58+02:00",
    "reason": null
   },
   {
@@ -3961,7 +3961,7 @@
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
-   "published_at": null,
+   "published_at": "2026-12-06T04:51:41+02:00",
    "reason": null
   },
   {
@@ -4588,7 +4588,7 @@
    "assigned_to": null,
    "tested_at": "2026-12-14T09:44:12+02:00",
    "tested_by": "boxgames tester B",
-   "published_at": null,
+   "published_at": "2026-12-14T09:54:40+02:00",
    "reason": null
   },
   {
@@ -4830,7 +4830,7 @@
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
-   "published_at": null,
+   "published_at": "2026-12-14T05:39:04+02:00",
    "reason": null
   },
   {
