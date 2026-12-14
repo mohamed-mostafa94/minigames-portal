@@ -118,7 +118,9 @@ def identity_errors(page, block, lang):
         errs.append('gameFrame title disagrees with the block')
     if page_data.cards != [block['slug']]:
         errs.append('stage card data-name disagrees with the block')
-    expected = [[LBL[lang]['controls'], '🖱', block['controls'][lang][0], '👆', block['controls'][lang][1]]]
+    _ic = ('🖱', '👆')
+    expected = [[LBL[lang]['controls']] + [x for i, c in enumerate(block['controls'][lang])
+                                           for x in (_ic[i] if i < 2 else '•', c)]]
     if page_data.panels != expected:
         errs.append('controls panel text disagrees with the block')
     return errs
@@ -257,10 +259,14 @@ def build(slug, lang, dest_root):
     s = re.sub(r'(?s)<div class="b2-fx"[^>]*>.*?</div></div>', lambda m: strip, s, count=1)
 
     # ---- the controls panel
-    ctl = ('<div class="b2-ctl"><h2>%s</h2>'
-           '<div class="ctrl"><span>&#128433;</span><span>%s</span></div>'
-           '<div class="ctrl"><span>&#128070;</span><span>%s</span></div></div>'
-           % (LBL[lang]['controls'], controls[0], controls[1]))
+    # Every line the block writes is rendered. The old shape took controls[0] and
+    # controls[1] and silently dropped the rest, which cost a live page its
+    # "open the game in landscape" line with nothing in the HTML to notice.
+    _icon = ('&#128433;', '&#128070;')
+    ctl = ('<div class="b2-ctl"><h2>%s</h2>%s</div>'
+           % (LBL[lang]['controls'],
+              ''.join('<div class="ctrl"><span>%s</span><span>%s</span></div>'
+                      % (_icon[i] if i < 2 else '&#8226;', c) for i, c in enumerate(controls))))
     s = re.sub(r'(?s)<div class="b2-ctl">.*?</div></div>', lambda m: ctl, s, count=1)
 
     # ---- related cards from this page's own category, or no related block at all

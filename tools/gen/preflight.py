@@ -124,6 +124,17 @@ def check_lang(lang, slug, as_published=False):
             if target is None or target.exists():
                 good += 1
                 break
+    # The builder renders one row per control line. A page that shows fewer rows than
+    # the block writes has lost words on the way out, which no other check can see.
+    if slug:
+        _block = ROOT / "tools" / "gen" / "games" / (slug + ".json")
+        if _block.exists():
+            _want = (json.loads(_block.read_text(encoding="utf-8")).get("controls") or {}).get(lang)
+            _shown = len(re.findall(r'<div class="ctrl">', html))
+            # only a list of lines is the shape the builder renders; older blocks hold a
+            # single string and are not measured here
+            if isinstance(_want, list) and len(_want) != _shown:
+                problems.append(f"{_shown} control line(s) on the page but the block writes {len(_want)}")
     robots = re.search(r'<meta name="robots" content="([^"]*)"', html)
     hidden = bool(robots and "noindex" in robots.group(1))
     if good < MIN_FIGURES:
