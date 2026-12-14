@@ -113,7 +113,10 @@ def main():
     if not report_only:
         REG.write_text(json.dumps({
             "_note": ("The only reference before writing: any game already here is not written again. "
-                      "assigned returns to available after an hour. Categories are the eight the site uses."),
+                      "assigned returns to available after ASSIGN_HOURS. passed means a tester played it: "
+                      "the visitor can actually control the game within 120 seconds; a menu, a title screen "
+                      "or an open popup is not play, and a game whose controls need a keyboard and ignore "
+                      "mouse or tap is failed. Categories are the eight the site uses."),
             "categories": list(CATS),
             "counts": counts,
             "games": sorted(games.values(), key=lambda g: (g["status"], g["slug"])),

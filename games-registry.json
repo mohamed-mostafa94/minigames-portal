@@ -1,5 +1,5 @@
 {
- "_note": "The only reference before writing: any game already here is not written again. assigned returns to available after an hour. Categories are the eight the site uses.",
+ "_note": "The only reference before writing: any game already here is not written again. assigned returns to available after ASSIGN_HOURS. passed means a tester played it: the visitor can actually control the game within 120 seconds; a menu, a title screen or an open popup is not play, and a game whose controls need a keyboard and ignore mouse or tap is failed. Categories are the eight the site uses.",
  "categories": [
   "puzzle",
   "arcade",
@@ -11,10 +11,10 @@
   "two-player"
  ],
  "counts": {
-  "published": 499,
-  "rejected": 12,
-  "passed": 7,
-  "available": 7
+  "published": 500,
+  "rejected": 13,
+  "passed": 8,
+  "available": 4
  },
  "games": [
   {
@@ -46,34 +46,6 @@
    "embed": "https://html5.gamemonetize.co/e9ag86qb2ppua208lbnq9e4kd60x4pti/"
   },
   {
-   "slug": "rally-riot-08",
-   "title": "Rally Riot 08",
-   "category": "racing",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T09:44:12+02:00",
-   "tested_by": "boxgames tester B",
-   "published_at": null,
-   "reason": "unverified: ERR_TUNNEL_CONNECTION_FAILED, a network error on our side not the game's",
-   "provider_id": "94524",
-   "embed": "https://html5.gamemonetize.co/6ilv1ocfng8rhcv46dmlnvqxob2pwwss/"
-  },
-  {
-   "slug": "unmatched-basketball",
-   "title": "Unmatched Basketball",
-   "category": "sports",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "published_at": null,
-   "reason": null,
-   "provider_id": "93744",
-   "embed": "https://html5.gamemonetize.co/xhl2lk2hxs2soe7b7hy8dwq6q33oacyk/"
-  },
-  {
    "slug": "void-shroud",
    "title": "Void Shroud",
    "category": "action",
@@ -100,20 +72,6 @@
    "reason": null,
    "provider_id": "pi8d420dgd3gin6po7ftf2a31o08eai3",
    "embed": "https://html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3/"
-  },
-  {
-   "slug": "world-war-2-strategy-games",
-   "title": "World War 2: Strategy Games",
-   "category": "strategy",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "published_at": null,
-   "reason": null,
-   "provider_id": "nvegf67hboe2xsjfmz85m4i3y4c9xnpm",
-   "embed": "https://html5.gamemonetize.co/nvegf67hboe2xsjfmz85m4i3y4c9xnpm/"
   },
   {
    "slug": "animals-party-ball-2-player",
@@ -150,26 +108,12 @@
    "status": "passed",
    "assigned_to": null,
    "assigned_at": null,
-   "tested_at": "2026-12-14T09:44:12+02:00",
+   "tested_at": "2026-12-14T10:07:18+02:00",
    "tested_by": "boxgames game tester",
    "published_at": null,
    "reason": null,
    "provider_id": "85004",
    "embed": "https://html5.gamemonetize.co/6y3h74r6x7qfxs18sof8ja02pokbxar2/"
-  },
-  {
-   "slug": "hexa-blast-block-puzzle",
-   "title": "Hexa Blast: Block Puzzle",
-   "category": "puzzle",
-   "status": "passed",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T09:44:12+02:00",
-   "tested_by": "boxgames game tester",
-   "published_at": null,
-   "reason": null,
-   "provider_id": "93402",
-   "embed": "https://html5.gamemonetize.co/e0it3lkul0nu23v7uzr4dwjhbxpb3ugk/"
   },
   {
    "slug": "paddel-masterclass",
@@ -212,6 +156,34 @@
    "reason": null,
    "provider_id": "93603",
    "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/"
+  },
+  {
+   "slug": "trap-castle-troll-platformer",
+   "title": "Trap Castle: Troll Platformer",
+   "category": "arcade",
+   "status": "passed",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": "2026-12-14T10:07:18+02:00",
+   "tested_by": "boxgames tester B",
+   "published_at": null,
+   "reason": null,
+   "provider_id": "92366",
+   "embed": "https://html5.gamemonetize.co/0r3i3sog6g33qldogt176rcsqcbhlxmt/"
+  },
+  {
+   "slug": "world-war-2-strategy-games",
+   "title": "World War 2: Strategy Games",
+   "category": "strategy",
+   "status": "passed",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": "2026-12-14T10:07:18+02:00",
+   "tested_by": "boxgames game tester",
+   "published_at": null,
+   "reason": null,
+   "provider_id": "nvegf67hboe2xsjfmz85m4i3y4c9xnpm",
+   "embed": "https://html5.gamemonetize.co/nvegf67hboe2xsjfmz85m4i3y4c9xnpm/"
   },
   {
    "slug": "100-doors-escape-puzzle",
@@ -2532,6 +2504,17 @@
    "tested_at": null,
    "tested_by": null,
    "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": null
+  },
+  {
+   "slug": "hexa-blast-block-puzzle",
+   "title": "Hexa Blast: Block Puzzle",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T09:44:12+02:00",
+   "tested_by": "boxgames game tester",
+   "published_at": null,
    "reason": null
   },
   {
@@ -5748,10 +5731,10 @@
    "status": "rejected",
    "assigned_to": null,
    "assigned_at": null,
-   "tested_at": "2026-12-14T09:44:12+02:00",
+   "tested_at": "2026-12-14T10:07:18+02:00",
    "tested_by": "boxgames tester B",
    "published_at": null,
-   "reason": "browser froze during the test",
+   "reason": "failed: page becomes unresponsive after Start; screenshot timed out twice",
    "provider_id": "94015",
    "embed": "https://html5.gamemonetize.co/zxteb5d9718u1lb0v4tdql4y63no83ze/"
   },
@@ -5792,6 +5775,20 @@
    "embed": "https://html5.gamemonetize.co/1iut61wa2wz4skloujgqnh2co6tfprco/"
   },
   {
+   "slug": "rally-riot-08",
+   "title": "Rally Riot 08",
+   "category": "racing",
+   "status": "rejected",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": "2026-12-14T10:07:18+02:00",
+   "tested_by": "boxgames tester B",
+   "published_at": null,
+   "reason": "failed: stuck on the difficulty menu; requires keyboard Enter and does not respond to mouse click or tap (one run took 392s to reach gameplay)",
+   "provider_id": "94524",
+   "embed": "https://html5.gamemonetize.co/6ilv1ocfng8rhcv46dmlnvqxob2pwwss/"
+  },
+  {
    "slug": "santa-runner-online",
    "title": null,
    "category": null,
@@ -5825,18 +5822,18 @@
    "reason": "Previously removed after gameplay could not be verified."
   },
   {
-   "slug": "trap-castle-troll-platformer",
-   "title": "Trap Castle: Troll Platformer",
-   "category": "arcade",
+   "slug": "unmatched-basketball",
+   "title": "Unmatched Basketball",
+   "category": "sports",
    "status": "rejected",
    "assigned_to": null,
    "assigned_at": null,
-   "tested_at": "2026-12-14T09:44:12+02:00",
-   "tested_by": "boxgames tester B",
+   "tested_at": "2026-12-14T10:07:18+02:00",
+   "tested_by": "boxgames page reviewer",
    "published_at": null,
-   "reason": "stuck on the loading bar after 60 seconds",
-   "provider_id": "92366",
-   "embed": "https://html5.gamemonetize.co/0r3i3sog6g33qldogt176rcsqcbhlxmt/"
+   "reason": "failed: menu loaded in ~30s but an Earned 500 coins popup could not be dismissed; gameplay never started",
+   "provider_id": "93744",
+   "embed": "https://html5.gamemonetize.co/xhl2lk2hxs2soe7b7hy8dwq6q33oacyk/"
   },
   {
    "slug": "veg2f874uzu82mvtikks8arw746amvwa",
