@@ -30,6 +30,10 @@ def listing_pages():
             p = ROOT / (lang + kind) / "index.html"
             if p.exists():
                 out.append(str(p.parent.relative_to(ROOT)))
+        # The three home pages carry an intro as well, and they are the most visited pages on the
+        # site, so a sentence said twice there costs more than anywhere else (Main, 14 Dec 2026
+        # 19:36). The English home is the repository root, so it is named ".".
+        out.append(str((ROOT / lang).relative_to(ROOT)) if lang else ".")
     return out
 
 
