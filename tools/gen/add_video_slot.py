@@ -8,8 +8,11 @@ position, so moving the block is that line and a re-run.
     "off"             no block anywhere. Any block already on a page, and its VideoObject, are
                       removed. The entry in videos.json stays - the video is not deleted, only
                       the place for it.
+    "in-article"      inside the article body, immediately after its second <h2>; a page with
+                      fewer than two headings puts it at the end of the article, and a page with
+                      no article at all gets no block.
     "under-game"      directly under the game, above the game's name and information table.
-    "before-next-up"  after the article, immediately before the "Next up" row at the foot.
+    "before-next-up"  immediately before the "more games" row.
 
 A game with no entry in videos.json comes out of this script byte-for-byte unchanged: no
 empty frame, no reserved space, no extra margin. That is the whole point - the page a game has
@@ -50,12 +53,40 @@ DIRS = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
 # ---------------------------------------------------------------------------------------
 # The one place the position lives. "off" | "under-game" | "before-next-up"
 # ---------------------------------------------------------------------------------------
-PLACEMENT = "off"
+PLACEMENT = "in-article"
 
 ANCHORS = {
     "under-game": '<div class="b2-gh">',
     "before-next-up": '<div class="b2-nxhead">',
 }
+ARTICLE = '<div class="article"'
+
+
+def close_of(s, start):
+    """Index just past the </div> that closes the div opened at `start`."""
+    depth = 0
+    for m in re.finditer(r'<div\b|</div>', s[start:]):
+        if m.group(0) == '</div>':
+            depth -= 1
+            if depth == 0:
+                return start + m.end()
+        else:
+            depth += 1
+    return -1
+
+
+def article_anchor(s):
+    """Where the block goes inside the article. Returns (index, None) or (-1, reason)."""
+    i = s.find(ARTICLE)
+    if i < 0:
+        return -1, "skip:no-article"
+    e = close_of(s, i)
+    if e < 0:
+        return -1, "skip:unclosed-article"
+    heads = [m.end() for m in re.finditer(r'</h2>', s[i:e])]
+    if len(heads) >= 2:
+        return i + heads[1], None          # just after the second heading
+    return e - len('</div>'), None         # fewer than two headings: end of the article
 
 STYLE = (
     '<style id="gvid-css">'
@@ -89,7 +120,7 @@ def slot_html(v, lang):
     t = html.escape(title, quote=True)
     return (
         STYLE
-        + '<section class="gvid" aria-labelledby="gvid-t">'
+        + '<section class="gvid" id="gvid" aria-labelledby="gvid-t">'
         + '<div class="gvid-frame"><iframe src="%s" title="%s" loading="lazy" '
           'allow="%s" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
           % (src, t, ALLOW)
@@ -136,16 +167,21 @@ def strip_node(s):
 
 def apply_video(s, v, lang):
     """Return (new_text, status). status: added | removed | unchanged | skip:<why>."""
-    anchor = ANCHORS.get(PLACEMENT)
     stripped = strip_node(strip_block(s))
 
-    if anchor is None:                     # PLACEMENT is "off" (or unknown: no place at all)
-        if stripped == s:
+    if PLACEMENT == "off" or PLACEMENT not in list(ANCHORS) + ["in-article"]:
+        if stripped == s:                  # no place at all
             return s, "unchanged"
         return stripped, "removed"
 
-    if anchor not in s:
-        return s, "skip:no-anchor-%s" % PLACEMENT
+    if PLACEMENT == "in-article":
+        pos, why = article_anchor(stripped)
+        if pos < 0:
+            return s, why
+    else:
+        pos = stripped.find(ANCHORS[PLACEMENT])
+        if pos < 0:
+            return s, "skip:no-anchor-%s" % PLACEMENT
     if lang not in (v.get("title") or {}):
         return s, "skip:no-%s-title" % lang
     for k in ("embed_url", "thumbnail", "upload_date", "duration"):
@@ -154,8 +190,7 @@ def apply_video(s, v, lang):
 
     s = stripped
     block = slot_html(v, lang)
-    i = s.find(anchor)
-    s = s[:i] + block + s[i:]
+    s = s[:pos] + block + s[pos:]
 
     m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', s, re.S)
     if not m:
@@ -178,7 +213,7 @@ def main():
     ap.add_argument("--lang", choices=LANGS)
     args = ap.parse_args()
 
-    if PLACEMENT != "off" and PLACEMENT not in ANCHORS:
+    if PLACEMENT != "off" and PLACEMENT not in list(ANCHORS) + ["in-article"]:
         print("PLACEMENT %r is not one of: off, %s" % (PLACEMENT, ", ".join(sorted(ANCHORS))))
         return 2
 

@@ -93,7 +93,7 @@ STYLE_DESK = (
     # related games: a grid of rows, not one long stack
     'body:has(.b2-gcard) .b2-nx{display:grid!important;'
     'grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:1px!important}'
-    'body:has(.b2-gcard) .b2-nx > a:nth-child(n+9){display:none!important}'
+    'body:has(.b2-gcard) .b2-nx > a:nth-child(n+13){display:none!important}'
     '}'
     '</style>'
 )
