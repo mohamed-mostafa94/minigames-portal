@@ -105,6 +105,25 @@ def _figure_debt():
     return _DEBT
 
 
+_WORD_DEBT = None
+
+
+def word_debt():
+    """Pages already published with a body under MIN_WORDS, recorded with the count.
+
+    Owner's rule (14 Dec): a new page or a page being converted must reach 550 words with no
+    exception, but an old published page touched for a technical change (footer, header, CSS)
+    passes and is recorded here instead. The list only shrinks: a page that is no longer short
+    must come out of it, and the audit refuses a listed page that has reached the bar.
+    """
+    global _WORD_DEBT
+    if _WORD_DEBT is not None:
+        return _WORD_DEBT
+    p = ROOT / "tools" / "gen" / "word_debt.json"
+    _WORD_DEBT = (json.loads(p.read_text(encoding="utf-8")).get("pages") or {}) if p.exists() else {}
+    return _WORD_DEBT
+
+
 def check_lang(lang, slug, as_published=False):
     """Return (ok, problems, facts)."""
     path = page_path(lang, slug)
@@ -121,7 +140,12 @@ def check_lang(lang, slug, as_published=False):
         problems.append("no h1")
     words = len(article.words)
     if words < MIN_WORDS:
-        problems.append(f"{words} words in div.article (need {MIN_WORDS})")
+        debt = word_debt().get(slug) or {}
+        if as_published and lang in debt:
+            print(f"note: {slug} [{lang}]: {words} words in div.article, recorded word debt "
+                  f"(was {debt[lang]} when it was listed)")
+        else:
+            problems.append(f"{words} words in div.article (need {MIN_WORDS})")
     elif words > WARN_WORDS:
         print(f"note: {slug or path} [{lang}]: {words} words in div.article, above the {WARN_WORDS}-word range for new pages (warning only)")
     good = 0
@@ -655,7 +679,7 @@ def main():
         rows = []
         ok_all = True
         for lang in LANGS:
-            ok, problems, facts = check_lang(lang, slug)
+            ok, problems, facts = check_lang(lang, slug, as_published=slug in published)
             rows.append((lang, ok, problems, facts))
             ok_all = ok_all and ok
         if ok_all:
