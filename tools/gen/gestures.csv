@@ -4,3 +4,4 @@ arrow-legacy,gamepix,click,"click-at on the GamePix splash is ignored; click by 
 balls-collect-bounce-and-build,gamepix,drag,"plain click does nothing; a short press-and-move drag on the bottom ball starts the level, a second drag launches the cluster",2026-12-14
 andys-factory,gamepix,click,frame already existed for en/fr; ar page reused the same asset,2026-12-14
 basketball-stars,gamepix,click,"title screen 1 PLAYER then TRAINING; a click on the court does nothing, keyboard only",2026-12-14
+block-breaker,gamepix,click,"poster -> GamePix splash by ref -> play button -> level 1 tile; expand button did nothing, crop the inline stage instead",2026-12-14
