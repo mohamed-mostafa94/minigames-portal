@@ -1,14 +1,12 @@
 # Arabic article under 550 words, measured from the ar pages (div.article, figcaptions excluded).
 # The gate counts slightly higher, so a row here can still pass; this is the work queue.
 # Writer files come in two shapes: "## EN / ## AR / ## FR" markdown, and
-# "## English / ## العربية / ## Français" with h1/h2/p HTML. Edit the Arabic block in the
-# shape the file already uses, then run apply_writer_copy.py --only <slug> and git checkout -- game fr.
+# "## English / ## العربية / ## Français" with h1/h2/p HTML. A new section must go before the
+# FAQ heading (### أسئلة / Questions); anything after it is dropped by the applier.
+# Then run apply_writer_copy.py --only <slug> and git checkout -- game fr, and check the word count.
 # hold = do not touch. thin-family-hold: empty-article pages waiting on
 # Mohamed's keep-or-drop decision; expanding those with filler is the failure mode.
 slug	ar_words	en_words	gap	hold
-undead-crate-boy	502	719	48	
-santa-run	506	704	44	
-coin-merge-machine	509	779	41	
 floppy-paper	513	786	37	
 time-dungeon	518	759	32	
 tower-mania	521	748	29	
