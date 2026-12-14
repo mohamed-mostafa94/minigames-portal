@@ -225,35 +225,108 @@
  },
  "faq": {
   "en": [
-   ["Is Spin Rush free?", "Yes. It plays in the browser in the frame on this page, at 800 by 600, with no download and no account."],
-   ["What are the controls?", "Click and drag horizontally, or steer with A and D, or with the left and right arrow keys. On a phone, swipe left or right. Nothing in the publisher's list is a brake, a boost or a fire button."],
-   ["How do I start a run?", "The title screen says it: click the screen or press space. That is the start action, separate from steering."],
-   ["What are the two modes?", "Level, where you progress through stages, and Endless, where you chase a high score. The publisher splits the game that way."],
-   ["What does a run pay?", "Coins, shown in the counter at the top right. The publisher says they are spent on unlocks."],
-   ["What happens when I crash?", "A blue card reads GAME OVER and YOU HAVE LOST, with the coins collected, a yellow REVIVE button carrying a video icon and a green CONTINUE."],
-   ["Did an advertisement play?", "Not before the first run. Pressing CONTINUE played one inside the frame with a countdown, reading You can skip this in 2 secs on our screen, and the description also offers optional ads for extra rewards."],
-   ["Does it work on a phone?", "The publisher lists mobile swipe left or right. The frame here is 800 by 600, so it is a landscape game."]
+   [
+    "Is Spin Rush free?",
+    "Yes. It plays in the browser in the frame on this page, at 800 by 600, with no download and no account."
+   ],
+   [
+    "What are the controls?",
+    "Click and drag horizontally, or steer with A and D, or with the left and right arrow keys. On a phone, swipe left or right. Nothing in the publisher's list is a brake, a boost or a fire button."
+   ],
+   [
+    "How do I start a run?",
+    "The title screen says it: click the screen or press space. That is the start action, separate from steering."
+   ],
+   [
+    "What are the two modes?",
+    "Level, where you progress through stages, and Endless, where you chase a high score. The publisher splits the game that way."
+   ],
+   [
+    "What does a run pay?",
+    "Coins, shown in the counter at the top right. The publisher says they are spent on unlocks."
+   ],
+   [
+    "What happens when I crash?",
+    "A blue card reads GAME OVER and YOU HAVE LOST, with the coins collected, a yellow REVIVE button carrying a video icon and a green CONTINUE."
+   ],
+   [
+    "Did an advertisement play?",
+    "Not before the first run. Pressing CONTINUE played one inside the frame with a countdown, reading You can skip this in 2 secs on our screen, and the description also offers optional ads for extra rewards."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher lists mobile swipe left or right. The frame here is 800 by 600, so it is a landscape game."
+   ]
   ],
   "ar": [
-   ["هل Spin Rush مجانية؟", "نعم. تعمل في المتصفح داخل إطار هذه الصفحة بمقاس 800 في 600، بلا تنزيل وبلا حساب."],
-   ["ما التحكم؟", "كليك وسحب أفقي، أو التوجيه بحرفَي A وD، أو بالسهمين الأيمن والأيسر. وعلى الهاتف سحب يمينًا أو يسارًا. ولا شيء في قائمة الناشر فرامل ولا تسريع ولا زرّ إطلاق."],
-   ["كيف أبدأ الجولة؟", "شاشة العنوان تقولها: كليك على الشاشة أو مفتاح المسافة. وهذا فعل البدء، منفصل عن التوجيه."],
-   ["ما الوضعان؟", "Level حيث تتقدّم عبر مراحل، وEndless حيث تطارد أفضل نتيجة. والناشر يقسم اللعبة بهذا الشكل."],
-   ["ماذا تدفع الجولة؟", "عملات، يظهر عددها في العدّاد أعلى اليمين. ويقول الناشر إنها تُصرف على فتح العناصر."],
-   ["ماذا يحدث حين أصطدم؟", "بطاقة زرقاء تقرأ GAME OVER وYOU HAVE LOST، مع العملات المجموعة، وزر REVIVE أصفر بأيقونة فيديو، وزر CONTINUE أخضر."],
-   ["هل عمل إعلان؟", "لا قبل الجولة الأولى. والضغط على CONTINUE شغّل إعلانًا داخل الإطار بعدّاد، وكان يقرأ You can skip this in 2 secs على شاشتنا، والوصف يعرض أيضًا إعلانات اختيارية مقابل مكافآت."],
-   ["هل تعمل على الهاتف؟", "يذكر الناشر السحب يمينًا أو يسارًا على الجوال. والإطار هنا 800 في 600، فهي لعبة أفقية."]
+   [
+    "هل Spin Rush مجانية؟",
+    "نعم. تعمل في المتصفح داخل إطار هذه الصفحة بمقاس 800 في 600، بلا تنزيل وبلا حساب."
+   ],
+   [
+    "ما التحكم؟",
+    "كليك وسحب أفقي، أو التوجيه بحرفَي A وD، أو بالسهمين الأيمن والأيسر. وعلى الهاتف سحب يمينًا أو يسارًا. ولا شيء في قائمة الناشر فرامل ولا تسريع ولا زرّ إطلاق."
+   ],
+   [
+    "كيف أبدأ الجولة؟",
+    "شاشة العنوان تقولها: كليك على الشاشة أو مفتاح المسافة. وهذا فعل البدء، منفصل عن التوجيه."
+   ],
+   [
+    "ما الوضعان؟",
+    "Level حيث تتقدّم عبر مراحل، وEndless حيث تطارد أفضل نتيجة. والناشر يقسم اللعبة بهذا الشكل."
+   ],
+   [
+    "ماذا تدفع الجولة؟",
+    "عملات، يظهر عددها في العدّاد أعلى اليمين. ويقول الناشر إنها تُصرف على فتح العناصر."
+   ],
+   [
+    "ماذا يحدث حين أصطدم؟",
+    "بطاقة زرقاء تقرأ GAME OVER وYOU HAVE LOST، مع العملات المجموعة، وزر REVIVE أصفر بأيقونة فيديو، وزر CONTINUE أخضر."
+   ],
+   [
+    "هل عمل إعلان؟",
+    "لا قبل الجولة الأولى. والضغط على CONTINUE شغّل إعلانًا داخل الإطار بعدّاد، وكان يقرأ You can skip this in 2 secs على شاشتنا، والوصف يعرض أيضًا إعلانات اختيارية مقابل مكافآت."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "يذكر الناشر السحب يمينًا أو يسارًا على الجوال. والإطار هنا 800 في 600، فهي لعبة أفقية."
+   ]
   ],
   "fr": [
-   ["Spin Rush est-il gratuit ?", "Oui. Il tourne dans le navigateur, dans le cadre de cette page, en 800 sur 600, sans téléchargement ni compte."],
-   ["Quelles sont les commandes ?", "Clic et glissement horizontal, ou pilotage avec A et D, ou avec les flèches gauche et droite. Sur téléphone, glissez à gauche ou à droite. Rien dans la liste de l'éditeur n'est un frein, une accélération ou un tir."],
-   ["Comment lancer une partie ?", "L'écran titre le dit : cliquez sur l'écran ou appuyez sur espace. C'est l'action de départ, distincte du pilotage."],
-   ["Quels sont les deux modes ?", "Level, où l'on progresse par étapes, et Endless, où l'on poursuit un meilleur score. L'éditeur coupe le jeu ainsi."],
-   ["Que rapporte une course ?", "Des pièces, affichées dans le compteur en haut à droite. L'éditeur dit qu'elles se dépensent en déblocages."],
-   ["Que se passe-t-il quand je percute ?", "Une carte bleue affiche GAME OVER et YOU HAVE LOST, avec les pièces ramassées, un bouton jaune REVIVE à icône vidéo et un bouton vert CONTINUE."],
-   ["Une publicité passe-t-elle ?", "Pas avant la première course. Appuyer sur CONTINUE en a lancé une dans le cadre avec un compte à rebours, affichant You can skip this in 2 secs sur notre écran, et la description propose aussi des publicités facultatives contre récompenses."],
-   ["Fonctionne-t-il sur téléphone ?", "L'éditeur liste le glissement gauche ou droite sur mobile. Le cadre ici est en 800 sur 600, donc c'est un jeu en paysage."]
+   [
+    "Spin Rush est-il gratuit ?",
+    "Oui. Il tourne dans le navigateur, dans le cadre de cette page, en 800 sur 600, sans téléchargement ni compte."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "Clic et glissement horizontal, ou pilotage avec A et D, ou avec les flèches gauche et droite. Sur téléphone, glissez à gauche ou à droite. Rien dans la liste de l'éditeur n'est un frein, une accélération ou un tir."
+   ],
+   [
+    "Comment lancer une partie ?",
+    "L'écran titre le dit : cliquez sur l'écran ou appuyez sur espace. C'est l'action de départ, distincte du pilotage."
+   ],
+   [
+    "Quels sont les deux modes ?",
+    "Level, où l'on progresse par étapes, et Endless, où l'on poursuit un meilleur score. L'éditeur coupe le jeu ainsi."
+   ],
+   [
+    "Que rapporte une course ?",
+    "Des pièces, affichées dans le compteur en haut à droite. L'éditeur dit qu'elles se dépensent en déblocages."
+   ],
+   [
+    "Que se passe-t-il quand je percute ?",
+    "Une carte bleue affiche GAME OVER et YOU HAVE LOST, avec les pièces ramassées, un bouton jaune REVIVE à icône vidéo et un bouton vert CONTINUE."
+   ],
+   [
+    "Une publicité passe-t-elle ?",
+    "Pas avant la première course. Appuyer sur CONTINUE en a lancé une dans le cadre avec un compte à rebours, affichant You can skip this in 2 secs sur notre écran, et la description propose aussi des publicités facultatives contre récompenses."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur liste le glissement gauche ou droite sur mobile. Le cadre ici est en 800 sur 600, donc c'est un jeu en paysage."
+   ]
   ]
  },
- "notes": "Facts from the publisher page (gamemonetize.com/spin-rush-game, embed id echw41jhjwjxew7qzh9hhhs7lr8mrmmg, size 800x600, categories Arcade and Hypercasual, tags 1 Player/3D/airplane, published 7 Dec 2026, source instructions PC click-drag or A/D or arrows, mobile swipe) and from our own frames on 2026-12-14 09:50-09:51: the title screen, one run ending in under nine seconds with GAME OVER / YOU HAVE LOST and 0 coins, and an ad with a countdown after pressing CONTINUE. The first run carried no ad, which is why the play button has no pre-roll notice; the after-run ad and the optional rewarded ads are disclosed in the article and the FAQ. Level mode, stages, unlocks, near-miss scoring, the settings/aircraft/endless buttons and REVIVE are all the publisher's words or unseen, never claimed as our play. Load took about a minute on our connection."
+ "notes": "Facts from the publisher page (gamemonetize.com/spin-rush-game, embed id echw41jhjwjxew7qzh9hhhs7lr8mrmmg, size 800x600, categories Arcade and Hypercasual, tags 1 Player/3D/airplane, published 7 Dec 2026, source instructions PC click-drag or A/D or arrows, mobile swipe) and from our own frames on 2026-12-14 09:50-09:51: the title screen, one run ending in under nine seconds with GAME OVER / YOU HAVE LOST and 0 coins, and an ad with a countdown after pressing CONTINUE. The first run carried no ad, which is why the play button has no pre-roll notice; the after-run ad and the optional rewarded ads are disclosed in the article and the FAQ. Level mode, stages, unlocks, near-miss scoring, the settings/aircraft/endless buttons and REVIVE are all the publisher's words or unseen, never claimed as our play. Load took about a minute on our connection.",
+ "indexable": false
 }

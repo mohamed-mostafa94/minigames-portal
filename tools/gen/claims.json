@@ -1,0 +1,4 @@
+{
+ "_note": "Who is working on which game right now. A writer, a tester or a publisher adds their id here before starting and removes it when done; a game with a live claim is not started by anyone else. Shape: {slug: {by, role, since}}. Empty means nobody has claimed it.",
+ "claims": {}
+}
