@@ -38,6 +38,10 @@ if [ "$CHECK_ONLY" -eq 0 ]; then
     fi
 fi
 
+# 14 Dec 2026: the builder copies the share bar from a donor page, so a wording fix
+# applied to the output alone comes back with the next build. The source is fixed too;
+# this step is the belt, and it reports zero when the source is right.
+run "share labels" python3 tools/gen/fix_share_labels.py
 run "frame guard" python3 tools/gen/frame_guard.py
 run "preflight"   python3 tools/gen/preflight.py --changed
 # 14 Dec 2026 (Main 12:37): a page that has earned index must not stay hidden.

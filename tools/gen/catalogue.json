@@ -5,11 +5,11 @@
   "puzzle": 202,
   "shooting": 22,
   "two-player": 14,
-  "sports": 27,
-  "arcade": 189,
-  "racing": 20,
+  "sports": 28,
+  "arcade": 190,
+  "racing": 21,
   "strategy": 13,
-  "all": 513
+  "all": 516
  },
  "games": [
   {
@@ -9479,6 +9479,60 @@
     "en": "Paintball Squad",
     "ar": "Paintball Squad",
     "fr": "Paintball Squad"
+   }
+  },
+  {
+   "slug": "chick-escape",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Chick Escape: sneak the kitchen, dodge the cat, find the door",
+    "ar": "Chick Escape: كتكوت يتحرك في مستوى مرسوم بعصا وزر قفز | Box Games",
+    "fr": "Chick Escape : traversez la cuisine et échappez au chat"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Chick Escape",
+    "ar": "Chick Escape",
+    "fr": "Chick Escape"
+   }
+  },
+  {
+   "slug": "car-ramp-3d",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Ramp 3D: night streets, a handbrake and a nitro button",
+    "ar": "Car Ramp 3D: سيارة على مسار SKYLINE RUSH بطول 1.81 كم | Box Games",
+    "fr": "Car Ramp 3D : rues de nuit, frein à main et nitro"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Ramp 3D",
+    "ar": "Car Ramp 3D",
+    "fr": "Car Ramp 3D"
+   }
+  },
+  {
+   "slug": "brainrot-baseball-home-run-flight",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Brainrot Baseball: Home Run Flight, one swing at a time",
+    "ar": "Brainrot Baseball: Home Run Flight — اضرب الكرة واقطع 850 قدمًا | Box Games",
+    "fr": "Brainrot Baseball: Home Run Flight, une frappe à la fois"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Brainrot Baseball: Home Run Flight",
+    "ar": "Brainrot Baseball: Home Run Flight",
+    "fr": "Brainrot Baseball: Home Run Flight"
    }
   }
  ]

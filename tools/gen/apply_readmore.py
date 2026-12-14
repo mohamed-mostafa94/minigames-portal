@@ -5,7 +5,7 @@ Main, 14 Dec 2026: the paragraph takes five lines on a phone before the cards. C
 lines and let the reader open the rest. The full text stays in the HTML and is only hidden with
 CSS, so Google still reads every word.
 """
-import sys
+import re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -22,14 +22,20 @@ BLOCK = (
     ".rm-btn{display:inline-block;margin:2px 12px 12px;padding:0;background:none;border:0;cursor:pointer;"
     "font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--acc,#ff7a45)}\n"
     "</style>\n"
+    # Main, 14 Dec 2026: one control per page, not one per paragraph. The old script built a
+    # button for every clamped paragraph, so a tag page showed up to 14 of them. The owner's
+    # words: one read-more for all the paragraphs together.
     '<script data-fx="readmore">(function(){var MORE="__MORE__",LESS="__LESS__";'
-    'document.querySelectorAll(".b2-catprose").forEach(function(p){'
-    'if(p.scrollHeight-p.clientHeight<6)return;'
+    'var ps=[].slice.call(document.querySelectorAll(".b2-catprose")).filter(function(p){'
+    'return p.scrollHeight-p.clientHeight>5;});'
+    'if(!ps.length)return;'
     'var b=document.createElement("button");b.type="button";b.className="rm-btn";b.textContent=MORE;'
     'b.setAttribute("aria-expanded","false");'
-    'b.addEventListener("click",function(){var open=p.classList.toggle("rm-open");'
+    'b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");'
+    'ps.forEach(function(p){p.classList.toggle("rm-open",open);});'
     'b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});'
-    'p.parentNode.insertBefore(b,p.nextSibling);});})();</script>\n'
+    'var lead=document.querySelector(".b2-lead")||ps[0];'
+    'lead.parentNode.insertBefore(b,lead.nextSibling);})();</script>\n'
 )
 
 
@@ -41,11 +47,16 @@ def main(argv):
         for pat in ("category/*/index.html", "tag/*/index.html", "games/index.html", "computer-games/index.html"):
             for p in sorted((ROOT / lang).glob(pat)):
                 s = p.read_text(encoding="utf-8")
-                if 'data-fx="readmore"' in s or 'b2-catprose' not in s:
+                if 'b2-catprose' not in s:
                     continue
-                s = s.replace("</body>", block + "</body>", 1)
-                p.write_text(s, encoding="utf-8")
-                n += 1
+                if 'data-fx="readmore"' in s:
+                    # migration: the old block built one button per paragraph, replace it
+                    after = re.sub(r'<style data-fx="readmore">.*?</script>\n?', block, s, count=1, flags=re.S)
+                else:
+                    after = s.replace("</body>", block + "</body>", 1)
+                if after != s:
+                    p.write_text(after, encoding="utf-8")
+                    n += 1
     print("readmore: %d page(s)" % n)
 
 

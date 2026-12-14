@@ -129,7 +129,7 @@ def identity_errors(page, block, lang):
     frame = urlsplit(page_data.frames[0]) if len(page_data.frames) == 1 else urlsplit('')
     params = parse_qs(frame.query)
     errs = []
-    if frame.path.split('/')[-2:] != ['play-ext', ''] or params.get('u') != [block['embed']]:
+    if frame.path.split('/')[-2:] != ['play-ext', ''] or params.get('u') != [tagged(block['embed'])]:
         errs.append('gameFrame embed disagrees with the block')
     if params.get('t') != [block['name']]:
         errs.append('gameFrame title disagrees with the block')

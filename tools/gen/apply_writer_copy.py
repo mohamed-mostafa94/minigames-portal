@@ -235,6 +235,50 @@ def render(lang, data):
     return '%s\n<div class="article">\n%s\n</div>\n%s' % (START, body, END)
 
 
+ARTICLE = '<div class="article"'
+
+
+def article_span(s, start=0):
+    """(open, close) of the first <div class="article"> at or after start, or None."""
+    i = s.find(ARTICLE, start)
+    if i < 0:
+        return None
+    depth = 0
+    for m in re.finditer(r"<div\b|</div>", s[i:]):
+        if m.group(0) == "</div>":
+            depth -= 1
+            if depth == 0:
+                return i, i + m.end()
+        else:
+            depth += 1
+    return None
+
+
+def drop_extra_articles(s):
+    """Keep one article container: the one inside the writer markers when they exist."""
+    keep = None
+    if START in s and END in s:
+        a = s.find(START)
+        keep = s.find(ARTICLE, a, s.find(END, a))
+    if keep is None:
+        keep = s.find(ARTICLE)
+    out, pos = [], 0
+    while True:
+        i = s.find(ARTICLE, pos)
+        if i < 0:
+            break
+        span = article_span(s, i)
+        if span is None:
+            break
+        a, b = span
+        if i != keep:          # i and keep are both original-string indices
+            out.append(s[pos:a]); pos = b      # drop this one
+        else:
+            out.append(s[pos:b]); pos = b      # keep this one, gap included
+    out.append(s[pos:])
+    return "".join(out)
+
+
 def apply(lang, slug, data, check=False):
     p = ROOT / (PATH[lang] % slug)
     if not p.exists():
@@ -252,10 +296,21 @@ def apply(lang, slug, data, check=False):
     if START in s:
         s = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda m: block, s, count=1, flags=re.S)
     else:
-        i = s.find("</main>")
-        if i < 0:
-            return "no main anchor"
-        s = s[:i] + "\n" + block + "\n" + s[i:]
+        # 14 Dec 2026: this used to insert the block before </main>, which left the page's
+        # own <div class="article"> in place and added a second one. The publish gate reads
+        # the first article, so it counted the old copy and the page carried two containers.
+        # The writer's copy replaces the page's article; it is never added beside it.
+        span = article_span(s)
+        if span is None:
+            i = s.find("</main>")
+            if i < 0:
+                return "no main anchor"
+            s = s[:i] + "\n" + block + "\n" + s[i:]
+        else:
+            a, b = span
+            s = s[:a] + block + s[b:]
+    # A page built before that fix can carry a second article div. One container, always.
+    s = drop_extra_articles(s)
     if not check:
         p.write_text(s, encoding="utf-8")
     return "ok"

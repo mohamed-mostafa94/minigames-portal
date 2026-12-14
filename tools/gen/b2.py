@@ -372,6 +372,8 @@ GTAG_DEFERRED = ('<script>(function(){function l(){var s=document.createElement(
                  'if(document.readyState==="complete"){setTimeout(l,0);}'
                  'else{window.addEventListener("load",l,{once:true});}})();</script>')
 EXTRA_CSS = ("\n.b2-c{content-visibility:visible}\n"
+             "\n/* 14 Dec 2026: the six cards inside .ends sat in a flex row and took half the width;\n   they are in a grid now, like every other card row, and .b2-c itself is untouched. */\n"
+             ".ends>.b2-g{flex:1 1 100%}.ends .b2-c{max-width:none}\n"
              ".b2-intro{margin:0 12px 14px;max-width:76ch;color:#c3bee0;font-size:14.5px;line-height:1.6}\n"
              # the intro lives inside the tile grid so the first tiles are above the fold at 390
              ".b2-g>.b2-intro,.b2-g>.b2-sub{grid-column:1/-1;order:-3;margin:2px 0 8px;max-width:76ch;padding:0 2px}\n"
