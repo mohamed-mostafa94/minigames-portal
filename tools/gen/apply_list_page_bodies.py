@@ -132,6 +132,14 @@ def main():
         after = ANY_SEC.sub("", after)
         before = LEAD.sub("", before)
         after = LEAD.sub("", after)
+        # A heading with no paragraph under it is a promise of text that is not there. The eight
+        # left on /ar/games sat between the grid and the footer, outside any section, so the
+        # section strip above walked past them and every run put them back (Main, 14 Dec 2026
+        # 19:34: a gate that fails on every build stops every deploy). Strip the run here; the
+        # body's own headings are written by build_section and are not touched.
+        stray = re.compile(r'<h2 class="sec">[^<]*</h2>\s*(?=<h2 class="sec">|<div class="homefoot")')
+        while stray.search(after):
+            after = stray.sub("", after)
         # the intro already sitting above the grid is the copy that stays (Main 19:28: printed
         # once, at the head), so it is passed in and the body never repeats it
         new = before + (lead + "\n" if lead else "") + grid + build_section("", entry["blocks"], lead) + after + tail

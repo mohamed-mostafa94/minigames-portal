@@ -32,7 +32,10 @@ def games_with_art():
 
 
 def posters():
-    return {f.name[: -len("-l.webp")] for f in POSTERS.glob("*-l.webp")}
+    # A poster's filename changes with its content: assets/*.webp is served immutable for a year,
+    # so the same name would keep showing the old picture (Main, 14 Dec 2026 19:34). <slug>-l.webp,
+    # -l2.webp and -l3.webp are the same poster at different revisions.
+    return {m.group(1) for m in (re.match(r"(.+)-l\d*\.webp$", f.name) for f in POSTERS.glob("*-l*.webp")) if m}
 
 
 def debt():

@@ -26,9 +26,10 @@ def listing_pages():
     for lang in ("", "ar/", "fr/"):
         for kind in ("category", "tag"):
             out += [str(p.parent.relative_to(ROOT)) for p in sorted((ROOT / (lang + kind)).glob("*/index.html"))]
-        p = ROOT / (lang + "games") / "index.html"
-        if p.exists():
-            out.append(str(p.parent.relative_to(ROOT)))
+        for kind in ("games", "computer-games"):
+            p = ROOT / (lang + kind) / "index.html"
+            if p.exists():
+                out.append(str(p.parent.relative_to(ROOT)))
     return out
 
 
@@ -59,24 +60,11 @@ def check(path):
 EMPTY = re.compile(r'<h2 class="sec">(.*?)</h2>\s*(?=<h2 class="sec">|</div></section>)', re.S)
 
 
-def fix(path):
-    """Remove a heading that has no paragraph under it: a heading that promises text which is not
-    there is worse than no heading, and the owner reads it as a broken page (Main, 14 Dec 2026)."""
-    s = path.read_text(encoding="utf-8")
-    new = EMPTY.sub("", s)
-    if new != s:
-        path.write_text(new, encoding="utf-8")
-        return len(EMPTY.findall(s))
-    return 0
-
-
 def main():
     listing = "--list" in sys.argv
     if "--fix" in sys.argv:
-        fixed = 0
-        for rel in listing_pages():
-            fixed += fix(ROOT / rel / "index.html")
-        print("list prose: %d empty heading(s) removed" % fixed)
+        raise SystemExit("check_list_prose: --fix was removed; a tool that can delete an article "
+                         "by accident does not belong in a build")
     bad = 0
     pages = listing_pages()
     for rel in pages:
