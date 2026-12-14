@@ -11,6 +11,28 @@ BANNED_PHRASES = ["the writer", "the intake", "the evidence", "this page",
                   "cette page", "هذه الصفحة", "a été retenu"]
 LANGS = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
 
+def resolve_asset(page_dir, src):
+    """The file a page's src points at, with the browser's own rule for excess "..".
+
+    A browser clamps a relative path at the site root: /ar/game/x/../../../../assets/a.webp is
+    /assets/a.webp, not an error. Resolving it as a filesystem path walks above the repository
+    and reports a file that the visitor's browser loads without complaint (148 pages, 14 Dec).
+    """
+    src = src.split("?")[0]
+    if src.startswith("/"):
+        return (ROOT / src.lstrip("/")).resolve()
+    stack = []
+    for part in list(page_dir.relative_to(ROOT).parts) + src.split("/"):
+        if part in ("", "."):
+            continue
+        if part == "..":
+            if stack:
+                stack.pop()
+            continue
+        stack.append(part)
+    return ROOT.joinpath(*stack).resolve()
+
+
 def img_px(path):
     """A poster's real pixel size: the file, not the spec and not the img attributes."""
     try:
@@ -46,11 +68,11 @@ def check(slug):
         if not pm:
             bad.append("%s: no poster-bg img" % rel)
         else:
-            src = pm.group(1)
-            # A root-absolute src ("/assets/…") is resolved from the site root, not from the
-            # filesystem root: resolving it as a path put every one of the 1,140 pages that
-            # writes its poster that way into "poster file missing" (14 December 2026).
-            pf = ((ROOT / src.lstrip("/")) if src.startswith("/") else (p.parent / src)).resolve()
+            # A root-absolute src is resolved from the site root, and a relative one the way a
+            # browser resolves it - excess ".." clamps at the root instead of walking above the
+            # repository. Resolving either as a plain filesystem path put 1,140 pages into
+            # "poster file missing" while the file was there (14 December 2026).
+            pf = resolve_asset(p.parent, pm.group(1))
             if not pf.exists():
                 bad.append("%s: poster file %s missing" % (rel, pf))
             else:
