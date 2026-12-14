@@ -5451,5 +5451,95 @@
     "p": "Checkers Legend et les morpions sont là parce que ce sont les plus vieux jeux de réflexion que nous publions : pas de chrono, pas de réflexe, seulement le coup. Ce sont aussi ceux dont la page peut donner les règles en deux lignes, alors lisez cette ligne avant de vous asseoir devant l'ordinateur."
    }
   ]
+ },
+ "games/": {
+  "lang": "en",
+  "lede": "496 games in one list, all playable in the browser with nothing to install and no account. The shelves under the header split them by what you want from a session, and every game page says what the game needs before you press play.",
+  "blocks": [
+   {
+    "h": "How to pick from 496 games"
+   },
+   {
+    "p": "A catalogue this size is only useful if it answers a question quickly. Start with the shelf rather than the game: action if you want to move and react, arcade if you want a short run and a score, puzzle if you want to think before you tap, racing and sports if you want a rule you already know, shooting and strategy if you want a longer session, two-player if someone is sitting next to you."
+   },
+   {
+    "h": "What every game page tells you"
+   },
+   {
+    "p": "The card is a picture and a name; the page behind it is the decision. Each one opens with the controls in a single line, says whether the game is played with a mouse, a keyboard or a finger, and marks the ones that need a keyboard with PC only. It also says how a session ends, whether there are levels, and what we actually tested ourselves. That is the difference between a list and a catalogue you can use."
+   },
+   {
+    "h": "Three languages, one catalogue"
+   },
+   {
+    "p": "Every page exists in English, Arabic and French, and the Arabic pages are written in Arabic rather than translated line by line. The number in the header counts published pages, so it moves when a game is added or when a page is taken out of the index on purpose, and it does not count the same game twice across languages."
+   },
+   {
+    "h": "What we leave out"
+   },
+   {
+    "p": "A game is not published here until we have opened it ourselves and watched it start: a game that never loads, or one that buries the play area under advertisements, stays off the shelf. When a page has no screenshot from inside the game yet, the page says so instead of showing a picture of something else."
+   }
+  ]
+ },
+ "ar/games/": {
+  "lang": "ar",
+  "lede": "496 لعبة في قائمة واحدة، كلها تُلعب في المتصفح بلا تنزيل وبلا حساب. الأرفف تحت الشريط العلوي تقسمها بحسب ما تريده من الجلسة، وكل صفحة لعبة تقول ما تحتاجه اللعبة قبل أن تضغط تشغيل.",
+  "blocks": [
+   {
+    "h": "كيف تختار من 496 لعبة"
+   },
+   {
+    "p": "كتالوج بهذا الحجم لا يفيد إلا إذا أجاب عن سؤال بسرعة. ابدأ بالرف لا باللعبة: الأكشن إذا أردت الحركة وردّ الفعل، والأركيد إذا أردت جولة قصيرة ونتيجة، والألغاز إذا أردت التفكير قبل اللمس، والسباقات والرياضة إذا أردت قاعدة تعرفها مسبقًا، والتصويب والاستراتيجية إذا أردت جلسة أطول، وللاعبين إذا كان أحدهم جالسًا بجوارك."
+   },
+   {
+    "h": "ما تقوله كل صفحة لعبة"
+   },
+   {
+    "p": "الكارت صورة واسم، أما الصفحة خلفه فهي القرار. كل صفحة تبدأ بسطر التحكم، وتقول هل تُلعب بالفأرة أو لوحة المفاتيح أو الإصبع، وتضع علامة «كمبيوتر فقط» على ما يحتاج لوحة مفاتيح. وتقول أيضًا كيف تنتهي الجلسة، وهل فيها مستويات، وما جرّبناه بأنفسنا فعلًا. هذا هو الفرق بين قائمة وكتالوج يصلح للاستخدام."
+   },
+   {
+    "h": "ثلاث لغات وكتالوج واحد"
+   },
+   {
+    "p": "كل صفحة موجودة بالإنجليزية والعربية والفرنسية، والصفحات العربية مكتوبة بالعربية لا مترجمة سطرًا بسطر. والرقم في الشريط العلوي يعدّ الصفحات المنشورة، فيتحرك عند إضافة لعبة أو عند إخراج صفحة من الفهرس بقرار، ولا يعدّ اللعبة نفسها مرتين عبر اللغات."
+   },
+   {
+    "h": "ما لا ننشره"
+   },
+   {
+    "p": "لا تُنشر لعبة هنا قبل أن نفتحها بأنفسنا ونراها تبدأ: اللعبة التي لا تُحمّل، أو التي تدفن مساحة اللعب تحت الإعلانات، تبقى خارج الرف. وإذا لم تكن للصفحة صورة من داخل اللعبة بعد، تقول الصفحة ذلك بدل أن تعرض صورة لشيء آخر."
+   }
+  ]
+ },
+ "fr/games/": {
+  "lang": "fr",
+  "lede": "496 jeux dans une seule liste, tous jouables dans le navigateur sans installation ni compte. Les rayons sous l'en-tête les classent selon ce que vous cherchez dans une partie, et chaque page de jeu dit ce qu'il faut avant de lancer.",
+  "blocks": [
+   {
+    "h": "Choisir parmi 496 jeux"
+   },
+   {
+    "p": "Un catalogue de cette taille n'est utile que s'il répond vite. Commencez par le rayon plutôt que par le jeu : action pour bouger et réagir, arcade pour une partie courte et un score, réflexion pour penser avant de toucher, course et sport pour une règle déjà connue, tir et stratégie pour une séance plus longue, deux joueurs quand quelqu'un est assis à côté de vous."
+   },
+   {
+    "h": "Ce que chaque page de jeu annonce"
+   },
+   {
+    "p": "La carte est une image et un nom ; la page derrière est la décision. Chacune ouvre sur les commandes en une ligne, précise si le jeu se joue à la souris, au clavier ou au doigt, et marque « PC uniquement » celles qui demandent un clavier. Elle dit aussi comment finit une partie, s'il y a des niveaux, et ce que nous avons réellement testé. C'est la différence entre une liste et un catalogue utilisable."
+   },
+   {
+    "h": "Trois langues, un catalogue"
+   },
+   {
+    "p": "Chaque page existe en anglais, en arabe et en français, et les pages arabes sont écrites en arabe plutôt que traduites ligne à ligne. Le nombre dans l'en-tête compte les pages publiées : il bouge quand un jeu entre ou quand une page sort volontairement de l'index, et il ne compte pas deux fois le même jeu d'une langue à l'autre."
+   },
+   {
+    "h": "Ce que nous écartons"
+   },
+   {
+    "p": "Un jeu n'est publié ici qu'après l'avoir ouvert nous-mêmes et vu démarrer : un jeu qui ne charge jamais, ou qui enterre la zone de jeu sous les publicités, reste hors de l'étagère. Quand une page n'a pas encore de capture prise dans le jeu, elle le dit au lieu de montrer l'image d'autre chose."
+   }
+  ]
  }
 }

@@ -22,11 +22,13 @@ python3 tools/gen/fix_noindex.py
 python3 tools/gen/fix_nodl_hreflang.py
 python3 tools/gen/move_list_prose.py
 python3 tools/gen/fix_fr_categorie_row.py
+python3 tools/gen/fix_footer_cards.py
 python3 tools/gen/make_sitemaps.py
 python3 tools/gen/sync_counts.py
 python3 tools/gen/sync_home_meta.py
 python3 tools/gen/sync_listing_meta.py
 python3 tools/gen/apply_list_page_bodies.py
+python3 tools/gen/apply_home_intro.py
 # The build tag is the content stamp, so it is written last: check_page_layers.py fails a page
 # whose tag is not the 12-character stamp this writes, and a tag that does not name the content
 # commit hides a wrong deploy. Stamp after every builder, before the checks.
