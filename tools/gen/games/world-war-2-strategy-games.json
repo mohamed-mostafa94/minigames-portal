@@ -2,7 +2,7 @@
  "slug": "world-war-2-strategy-games",
  "name": "World War 2: Strategy Games",
  "publisher": "GameMonetize",
- "category": "Strategy",
+ "category": "strategy",
  "platform": "Phone and computer",
  "player_size": [
   800,
@@ -16,7 +16,8 @@
  },
  "lede": {
   "en": "World War 2: Strategy Games puts you in command of a nation in the Second World War: lead your allies onto the beach at Normandy or hold the Atlantic Wall for the Axis, and match your army groups as you choose. Free in the browser at 800 by 600. The publisher lists no instructions for it.",
-  "fr": "World War 2: Strategy Games vous met à la tête d'une nation de la Seconde Guerre mondiale : menez vos alliés sur la plage de Normandie ou tenez le mur de l'Atlantique pour l'Axe, et composez vos groupes d'armées comme vous l'entendez. Gratuit dans le navigateur en 800 sur 600. L'éditeur ne publie aucune instruction pour ce jeu."
+  "fr": "World War 2: Strategy Games vous met à la tête d'une nation de la Seconde Guerre mondiale : menez vos alliés sur la plage de Normandie ou tenez le mur de l'Atlantique pour l'Axe, et composez vos groupes d'armées comme vous l'entendez. Gratuit dans le navigateur en 800 sur 600. L'éditeur ne publie aucune instruction pour ce jeu.",
+  "ar": "World War 2: Strategy Games تحطّك قائداً لدولة في الحرب العالمية الثانية: تنزل بالحلفاء على شاطئ نورماندي أو تدافع عن الحائط الأطلسي مع المحور، وتختار مجموعات جيوشك كما تريد. تُلعب في المتصفّح بإطار 800 في 600 بلا تحميل ولا حساب. الناشر لا ينشر أي تعليمة للتحكّم، واللعبة تفتح مباشرة على المرحلة الأولى بلا شاشة عنوان. من فتح الصفحة إلى اللعب نحو 80 ثانية، أغلبها إعلان فيديو يغطي الإطار ويغلق نفسه."
  },
  "controls": {
   "en": [
@@ -26,6 +27,11 @@
   "fr": [
    "Non publiées par la source",
    "La page de l'éditeur pour ce jeu ne comporte aucun champ d'instructions : aucune touche, aucun geste et aucune commande n'y est nommé. Cette page n'invente pas de schéma de commande ; si vous ouvrez le jeu, c'est dans le jeu que vous apprendrez comment il se joue."
+  ],
+  "ar": [
+   "الناشر لا ينشر أي تعليمة لهذه اللعبة: صفحته لا تحمل حقل تعليمات أصلاً، ولا مفتاح ولا إيماءة ولا زر مسمّى فيها.",
+   "ما وجدناه باللعب: السحب على الشاشة هو الذي يحرّك الجندي، والكاميرا تتبعه. جرّبنا أيضاً النقر وحده وأسهم لوحة المفاتيح وحرف W، ولم يتحرّك الجندي بها؛ الحركة جاءت من السحب بالفأرة (أو بالسحب على الشاشة اللمسية).",
+   "هذا قياس من جولة لعب واحدة عندنا، لا تعليمة من الناشر. الصفحة لا تدّعي غيره."
   ]
  },
  "meta": {
@@ -36,6 +42,10 @@
   "fr": {
    "title": "World War 2: Strategy Games : Normandie ou mur de l'Atlantique | Box Games",
    "description": "Commandez une nation de la Seconde Guerre mondiale, menez les Alliés sur les plages ou tenez le mur de l'Atlantique pour l'Axe, et composez vos groupes d'armées. 800 sur 600 dans le navigateur ; l'éditeur ne publie aucune instruction."
+  },
+  "ar": {
+   "title": "World War 2: Strategy Games: نورماندي أو الحائط الأطلسي | Box Games",
+   "description": "قُد دولة في الحرب العالمية الثانية: انزل بالحلفاء على الشاطئ أو دافع عن الحائط الأطلسي مع المحور، واختر مجموعات جيوشك. 800 في 600 في المتصفّح، والسحب هو الذي يحرّك الجندي."
   }
  },
  "article": {
@@ -140,6 +150,71 @@
      "Pas à un joueur qui veut les règles et les commandes écrites avant de commencer, puisque l'éditeur n'en a publié aucune, ni à qui cherche une courte séance d'arcade."
     ]
    }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي World War 2: Strategy Games",
+    "p": [
+     "لعبة استراتيجية في الحرب العالمية الثانية، نشرها gamesmunch.com على GameMonetize وصنّفها استراتيجية. الوصف يبدأ بسطر جوّ الحرب قادمة، ثم يقول ما تفعله: قُد جيشاً واحداً كما تشاء، واختر الدولة التي تريد أن تنضم بها إلى الحرب.",
+     "تشتغل داخل الإطار في هذه الصفحة بمقاس 800 في 600، بلا تحميل ولا حساب، والناشر يعلّمها كمتوافقة مع الهواتف."
+    ]
+   },
+   {
+    "h2": "الناشر لا ينشر أي تعليمات",
+    "p": [
+     "صفحة المصدر فيها وصف ولا شيء غيره: حقل التعليمات فيها فارغ. لا مفتاح ولا إيماءة ولا زر ولا قائمة مسمّى في أي مكان منها.",
+     "لذلك تقول هذه الصفحة ذلك بدل أن تملأ الفراغ. من يفتح اللعبة سيتعلّم التحكّم من اللعبة نفسها، وأي قائمة تحكّم واثقة يجدها القارئ في مكان آخر هي تخمين صاحبها لا كلام الناشر."
+    ]
+   },
+   {
+    "h2": "نورماندي والحائط الأطلسي",
+    "p": [
+     "يعطي الوصف مثالين ملموسين على معنى القيادة هنا: أن تقود حلفاءك للنزول على شاطئ نورماندي، أو أن تقود قوات المحور للدفاع عن الحائط الأطلسي. وجهان لحملة واحدة، مطروحان كخيارين.",
+     "هذا كل ما يقوله المصدر عن الحملة: اسمان وشاطئ وجدار. ولا يذكر عدداً للمراحل ولا خريطة ولا ترتيباً زمنياً، وهذه الصفحة لا تخترع أياً منها."
+    ]
+   },
+   {
+    "h2": "الجيوش ومجموعات الجيوش واختيار الدولة",
+    "p": [
+     "يقول الوصف إنك تقود أي جيش، وإنك تطابق مجموعات جيوشك كما تريد، وإنك تختار الدولة التي تنضم بها إلى الحرب.",
+     "«مطابقة مجموعات الجيوش» عبارة المصدر، ولم يشرحها. أي أن اللعبة تتيح تجميع وحداتك في مجموعات، ولا يقول المصدر أكثر من ذلك عن الوحدات ولا عن أنواعها."
+    ]
+   },
+   {
+    "h2": "التحكّم الحقيقي: السحب يحرّك الجندي",
+    "p": [
+     "في جولتنا ظهر جندي صغير بمعطف أحمر واقفاً على أرض مزرقة بمنظور مائل، وحوله صخور خضراء فاتحة وعلامة سهم وردية وبلاطة رمادية مكتوب عليها 10، وأعلى الشاشة لافتة Level 1 وثلاثة عدّادات كلها على صفر.",
+     "النقر وحده لم يحرّكه، وأسهم لوحة المفاتيح ولا حرف W لم تحرّكه. الذي حرّكه سحب حقيقي بالفأرة عبر الشاشة: الجندي مشى والكاميرا تبعت، ووصل إلى حافة ماء أزرق. هذه إيماءة واحدة تعمل، ومن يلعب على الهاتف سيسحب بإصبعه."
+    ]
+   },
+   {
+    "h2": "الشكل داخل الإطار: شريط طولي في إطار عريض",
+    "p": [
+     "اللعبة طولية، فتُعرض في الإطار العريض 800 في 600 كشريط ضيق في الوسط، وعلى الجانبين أشرطة خضراء فارغة. هذا شكل العرض لا عيباً في الصفحة، ومن يفتحها على الهاتف سيرى الشريط أقرب إلى كامل الشاشة.",
+     "داخل الشريط: لافتة Level 1 أعلى اليسار، وثلاثة عدّادات أعلى اليمين (درع، وجمجمة، وعملة) كلها على صفر، وزر More Game أحمر أسفل الشاشة. ولم يتغيّر أي عدّاد خلال جولتنا."
+    ]
+   },
+   {
+    "h2": "التحميل والإعلان: نحو 80 ثانية وإعلان يغطي الإطار",
+    "p": [
+     "من فتح الإطار إلى ظهور المرحلة الأولى نحو 80 ثانية: عند 27 ثانية كان إعلان فيديو يغطي الإطار بالكامل، وكذلك عند 55 ثانية، وعند 88 ثانية كانت اللعبة تعمل على المرحلة الأولى. الإعلان أغلق نفسه بلا أن نلمسه، ولم نرَ زر إغلاق عليه.",
+     "ولا شاشة عنوان بينهما: اللعبة تفتح مباشرة على Level 1. أي أن كل هذا الانتظار قبل أول خطوة في اللعبة."
+    ]
+   },
+   {
+    "h2": "ما لم نقِسه",
+    "p": [
+     "لم نُكمل مرحلة، فلم نرَ ما يفعله إكمال المرحلة الأولى ولا كيف تُفتح الثانية، ولم نرَ البلاطة المكتوب عليها 10 ولا كيف تُجمع.",
+     "ولم نرَ إعلاناً في وسط اللعب خلال جولتنا، ولا نعطي رقماً لعدد الإعلانات في الجلسات الطويلة. الإعلان الوحيد الذي رأيناه هو إعلان الدخول، ولا شيء هنا يعني أن اللعبة بلا إعلانات."
+    ]
+   },
+   {
+    "h2": "لمن تصلح",
+    "p": [
+     "لمن يريد استراتيجية حرب عالمية ثانية بإيماءة واحدة وبلا تعقيد: الوصف يبيع حملة نورماندي والحائط الأطلسي واختيار الدولة، واللعبة تعطيك جندياً واحداً على خريطة تُسحب.",
+     "ولا تناسب من يريد تعليمات مكتوبة أو واجهة إنجليزية واضحة، فالمصدر لا ينشر أي تعليمة، والقارئ يعتمد على هذه الصفحة وعلى اللعبة نفسها."
+    ]
+   }
   ]
  },
  "faq": {
@@ -194,7 +269,37 @@
     "Y a-t-il des publicités ?",
     "Nous n'avons pas compté les publicités à l'entrée de ce jeu, donc cette page ne donne aucun chiffre, et rien ici ne doit se lire comme une absence de publicité."
    ]
+  ],
+  "ar": [
+   [
+    "هل World War 2: Strategy Games مجانية؟",
+    "نعم. تُلعب في المتصفّح داخل الإطار بمقاس 800 في 600، بلا تحميل ولا حساب."
+   ],
+   [
+    "ما التحكّم؟",
+    "الناشر لا ينشر أي تعليمة. باللعب: السحب على الشاشة يحرّك الجندي والكاميرا تتبعه. النقر وحده وأسهم لوحة المفاتيح لم تحرّكه عندنا."
+   ],
+   [
+    "أي جهة ألعب؟",
+    "يقول الناشر إنك تختار الدولة: الحلفاء على شاطئ نورماندي أو المحور على الحائط الأطلسي."
+   ],
+   [
+    "هل أختار مجموعات جيوشي؟",
+    "يقول الوصف إنك تطابق مجموعات جيوشك كما تريد، ولم يشرح كيف. هذه الصفحة لا تخترع شرحاً."
+   ],
+   [
+    "هل هي بالأدوار أم في الوقت الحقيقي؟",
+    "لم نقِسها. لم نُكمل مرحلة ولم نرَ كيف تتحرّك قوات العدو، فلا نقول أياً منهما."
+   ],
+   [
+    "هل هناك إعلانات؟",
+    "إعلان فيديو واحد عند الدخول يغطي الإطار ويغلق نفسه، ثم تظهر اللعبة. لم نرَ إعلاناً في وسط اللعب خلال جولتنا."
+   ],
+   [
+    "كم يستغرق التحميل؟",
+    "نحو 80 ثانية من فتح الإطار إلى المرحلة الأولى، منها الإعلان. ولا شاشة عنوان: اللعبة تفتح مباشرة على Level 1."
+   ]
   ]
  },
- "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page (gamemonetize.com/world-war-2-strategy-games-game, by gamesmunch.com, 800x600, published 22 Aug 2023, category strategy, mobile ready). The publisher's instructions field is EMPTY: no key, gesture or button is published for this game, and both languages say so rather than inventing a scheme. No load time and no ad count measured; neither page claims the game is ad-free. No frames captured yet: the block needs assets/shots/world-war-2-strategy-games-1-v1.webp, the two icons and the play captures before a page can be built."
+ "notes": "Arabic written from a played round on lease L-k3p3fukxewzuq2e67g5w2au44k3zz5ax, tab 1, 14 Dec 2026. Measured: full-frame video ad at 27s and still at 55s after open, closed by itself, no close button seen; the game running on Level 1 at 88s; no title screen at all. In level 1 the game is portrait inside the 800x600 frame with green bars at both sides: Level 1 label top left, three counters (shield, skull, coin) all at 0 top right, a red-coated soldier, pale green rocks, a pink chevron, a grey tile marked 10, a dark building corner with an orange banner, and a red More Game button at the bottom. A real CDP drag moved the soldier and the camera followed; a click alone, arrow keys and W did not move him. The soldier walked to the water's edge; no counter changed; no mid-play ad appeared. No level completed, so nothing is claimed about level 2, the 10 tile or turn-based vs real time. Publisher facts unchanged (gamesmunch.com, 800x600, published 22 Aug 2023, strategy, mobile ready, instructions field empty). Assets: play captures level1 and snow (earlier), move (this session), poster and icons."
 }

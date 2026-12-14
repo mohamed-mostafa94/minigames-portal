@@ -152,7 +152,7 @@
    {
     "h2": "الإعلان قبل بدء اللعبة",
     "p": [
-     "حمّلنا اللعبة اليوم وقِسنا الوقت. تظهر بطاقة التحميل أولًا، ثم يعمل إعلان فيديو داخل الإطار مع عدّاد تنازلي وزر SKIP في أسفل اليمين؛ إعلاننا كان يقرأ Ad will be closed in 11 secs. وظهر المكتب بعد إغلاق الإعلان، بلا إعلان ثانٍ في تلك التحميلة.",
+     "حمّلنا اللعبة اليوم في زيارة واحدة موقوتة. تظهر بطاقة التحميل أولًا، ثم يعمل إعلان فيديو داخل الإطار مع عدّاد تنازلي وزر SKIP في أسفل اليمين؛ إعلاننا كان يقرأ Ad will be closed in 11 secs. وظهر المكتب بعد إغلاق الإعلان، بلا إعلان ثانٍ في تلك التحميلة.",
      "فالوصف الأمين: إعلان قصير قبل الدور الأول، يمكن إغلاقه، ثم اللعبة. وإن كان العدّاد يعمل فزر التخطي هو المخرج، واللعبة لا تبدأ قبل انتهاء الإعلان."
     ]
    },
@@ -225,34 +225,106 @@
  },
  "faq": {
   "en": [
-   ["Is Crazy Office Fight free?", "Yes. It plays in the browser in the frame on this page, at 800 by 450, with no download."],
-   ["What are the controls?", "WASD to move, the mouse to look, left click to punch. Hold the left button to charge a heavy punch and release it, and punch a stunned coworker to pick them up and throw them. On a phone the publisher's line stops after a left-hand joystick."],
-   ["How do I get through the first door?", "Punch it. The publisher's own play puts the door at four punches with the left mouse button, and that opens the way to the rest of the floor."],
-   ["What is the mission on the first screen?", "The normal mission is Land 10 punches, shown at 0/10 in the Missions panel with +25 beside it, and a Daily Tasks tab sits next to it."],
-   ["How many floors are there?", "The cleared card labels the run CHAPTER 1 OFFICE and prints a track of ten numbered floors; the first of them is the storeroom."],
-   ["How does rage mode unlock?", "The cleared card's NEXT UNLOCK panel is RAGE MODE with CLEAR FLOOR 2 TO UNLOCK, and after floor one the bar under it reads 50% COMPLETE."],
-   ["What is DOUBLE TO 200?", "A second cash button on the cleared card, marked with a video icon, offering twice the +100 the floor paid. We did not press it."],
-   ["Did an advertisement play?", "Yes. A video ad plays inside the frame before the office appears, with a countdown and a SKIP control; ours read Ad will be closed in 11 secs."]
+   [
+    "Is Crazy Office Fight free?",
+    "Yes. It plays in the browser in the frame on this page, at 800 by 450, with no download."
+   ],
+   [
+    "What are the controls?",
+    "WASD to move, the mouse to look, left click to punch. Hold the left button to charge a heavy punch and release it, and punch a stunned coworker to pick them up and throw them. On a phone the publisher's line stops after a left-hand joystick."
+   ],
+   [
+    "How do I get through the first door?",
+    "Punch it. The publisher's own play puts the door at four punches with the left mouse button, and that opens the way to the rest of the floor."
+   ],
+   [
+    "What is the mission on the first screen?",
+    "The normal mission is Land 10 punches, shown at 0/10 in the Missions panel with +25 beside it, and a Daily Tasks tab sits next to it."
+   ],
+   [
+    "How many floors are there?",
+    "The cleared card labels the run CHAPTER 1 OFFICE and prints a track of ten numbered floors; the first of them is the storeroom."
+   ],
+   [
+    "How does rage mode unlock?",
+    "The cleared card's NEXT UNLOCK panel is RAGE MODE with CLEAR FLOOR 2 TO UNLOCK, and after floor one the bar under it reads 50% COMPLETE."
+   ],
+   [
+    "What is DOUBLE TO 200?",
+    "A second cash button on the cleared card, marked with a video icon, offering twice the +100 the floor paid. We did not press it."
+   ],
+   [
+    "Did an advertisement play?",
+    "Yes. A video ad plays inside the frame before the office appears, with a countdown and a SKIP control; ours read Ad will be closed in 11 secs."
+   ]
   ],
   "ar": [
-   ["هل Crazy Office Fight مجانية؟", "نعم. تعمل في المتصفح داخل إطار هذه الصفحة بمقاس 800 في 450، بلا تنزيل."],
-   ["ما التحكم؟", "WASD للحركة، والماوس للنظر، والكليك الشمال للكم. استمرار الضغط يشحن لكمة قوية ثم تُطلقها بالإفلات، ولكم زميل مُدوّخ لالتقاطه ورميه. وعلى الجوال ينقطع سطر الناشر بعد عصا يسرى."],
-   ["كيف أعبر الباب الأول؟", "باللكم. ملاحظات الناشر من لعبه تضع الباب عند أربع لكمات بزر الماوس الشمال، وهذا يفتح الطريق لبقية الدور."],
-   ["ما مهمة الشاشة الأولى؟", "المهمة العادية هي Land 10 punches، تظهر عند 0/10 في لوحة Missions وبجانبها +25، وإلى جانبها تبويب Daily Tasks."],
-   ["كم عدد الأدوار؟", "بطاقة الإنهاء تسمّي الجولة CHAPTER 1 OFFICE وتعرض مسارًا من عشرة أدوار مرقّمة، وأولها غرفة التخزين."],
-   ["كيف يُفتح وضع الغضب؟", "لوحة NEXT UNLOCK في بطاقة الإنهاء هي RAGE MODE مع CLEAR FLOOR 2 TO UNLOCK، وبعد الدور الأول يقرأ الشريط تحتها 50% COMPLETE."],
-   ["ما DOUBLE TO 200؟", "زر نقود ثانٍ في بطاقة الإنهاء، عليه أيقونة فيديو، يعرض ضعف الـ+100 التي دفعها الدور. ولم نضغطه."],
-   ["هل عمل إعلان؟", "نعم. يعمل إعلان فيديو داخل الإطار قبل ظهور المكتب، مع عدّاد تنازلي وزر SKIP؛ وإعلاننا كان يقرأ Ad will be closed in 11 secs."]
+   [
+    "هل Crazy Office Fight مجانية؟",
+    "نعم. تعمل في المتصفح داخل إطار هذه الصفحة بمقاس 800 في 450، بلا تنزيل."
+   ],
+   [
+    "ما التحكم؟",
+    "WASD للحركة، والماوس للنظر، والكليك الشمال للكم. استمرار الضغط يشحن لكمة قوية ثم تُطلقها بالإفلات، ولكم زميل مُدوّخ لالتقاطه ورميه. وعلى الجوال ينقطع سطر الناشر بعد عصا يسرى."
+   ],
+   [
+    "كيف أعبر الباب الأول؟",
+    "باللكم. ملاحظات الناشر من لعبه تضع الباب عند أربع لكمات بزر الماوس الشمال، وهذا يفتح الطريق لبقية الدور."
+   ],
+   [
+    "ما مهمة الشاشة الأولى؟",
+    "المهمة العادية هي Land 10 punches، تظهر عند 0/10 في لوحة Missions وبجانبها +25، وإلى جانبها تبويب Daily Tasks."
+   ],
+   [
+    "كم عدد الأدوار؟",
+    "بطاقة الإنهاء تسمّي الجولة CHAPTER 1 OFFICE وتعرض مسارًا من عشرة أدوار مرقّمة، وأولها غرفة التخزين."
+   ],
+   [
+    "كيف يُفتح وضع الغضب؟",
+    "لوحة NEXT UNLOCK في بطاقة الإنهاء هي RAGE MODE مع CLEAR FLOOR 2 TO UNLOCK، وبعد الدور الأول يقرأ الشريط تحتها 50% COMPLETE."
+   ],
+   [
+    "ما DOUBLE TO 200؟",
+    "زر نقود ثانٍ في بطاقة الإنهاء، عليه أيقونة فيديو، يعرض ضعف الـ+100 التي دفعها الدور. ولم نضغطه."
+   ],
+   [
+    "هل عمل إعلان؟",
+    "نعم. يعمل إعلان فيديو داخل الإطار قبل ظهور المكتب، مع عدّاد تنازلي وزر SKIP؛ وإعلاننا كان يقرأ Ad will be closed in 11 secs."
+   ]
   ],
   "fr": [
-   ["Crazy Office Fight est-il gratuit ?", "Oui. Il tourne dans le navigateur, dans le cadre de cette page, en 800 sur 450, sans téléchargement."],
-   ["Quelles sont les commandes ?", "WASD pour se déplacer, la souris pour regarder, le clic gauche pour frapper. Maintenez le bouton gauche pour charger un coup puissant et relâchez, et frappez un collègue étourdi pour le ramasser et le lancer. Sur téléphone, la ligne de l'éditeur s'arrête après un joystick à gauche."],
-   ["Comment passer la première porte ?", "En frappant. Les notes de jeu de l'éditeur donnent quatre coups de bouton gauche, et cela ouvre le reste de l'étage."],
-   ["Quelle est la mission du premier écran ?", "La mission normale est Land 10 punches, affichée à 0/10 dans le panneau Missions avec +25 à côté, et un onglet Daily Tasks juste après."],
-   ["Combien y a-t-il d'étages ?", "La carte de fin nomme la partie CHAPTER 1 OFFICE et affiche une piste de dix étages numérotés ; le premier est le débarras."],
-   ["Comment se débloque le mode rage ?", "Le panneau NEXT UNLOCK de la carte de fin est RAGE MODE avec CLEAR FLOOR 2 TO UNLOCK, et après l'étage un la barre affiche 50% COMPLETE."],
-   ["Qu'est-ce que DOUBLE TO 200 ?", "Un second bouton d'argent sur la carte de fin, marqué d'une icône vidéo, qui offre le double des +100 de l'étage. Nous ne l'avons pas pressé."],
-   ["Une publicité passe-t-elle ?", "Oui. Une publicité vidéo se joue dans le cadre avant l'apparition du bureau, avec un compte à rebours et une commande SKIP ; la nôtre affichait Ad will be closed in 11 secs."]
+   [
+    "Crazy Office Fight est-il gratuit ?",
+    "Oui. Il tourne dans le navigateur, dans le cadre de cette page, en 800 sur 450, sans téléchargement."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "WASD pour se déplacer, la souris pour regarder, le clic gauche pour frapper. Maintenez le bouton gauche pour charger un coup puissant et relâchez, et frappez un collègue étourdi pour le ramasser et le lancer. Sur téléphone, la ligne de l'éditeur s'arrête après un joystick à gauche."
+   ],
+   [
+    "Comment passer la première porte ?",
+    "En frappant. Les notes de jeu de l'éditeur donnent quatre coups de bouton gauche, et cela ouvre le reste de l'étage."
+   ],
+   [
+    "Quelle est la mission du premier écran ?",
+    "La mission normale est Land 10 punches, affichée à 0/10 dans le panneau Missions avec +25 à côté, et un onglet Daily Tasks juste après."
+   ],
+   [
+    "Combien y a-t-il d'étages ?",
+    "La carte de fin nomme la partie CHAPTER 1 OFFICE et affiche une piste de dix étages numérotés ; le premier est le débarras."
+   ],
+   [
+    "Comment se débloque le mode rage ?",
+    "Le panneau NEXT UNLOCK de la carte de fin est RAGE MODE avec CLEAR FLOOR 2 TO UNLOCK, et après l'étage un la barre affiche 50% COMPLETE."
+   ],
+   [
+    "Qu'est-ce que DOUBLE TO 200 ?",
+    "Un second bouton d'argent sur la carte de fin, marqué d'une icône vidéo, qui offre le double des +100 de l'étage. Nous ne l'avons pas pressé."
+   ],
+   [
+    "Une publicité passe-t-elle ?",
+    "Oui. Une publicité vidéo se joue dans le cadre avant l'apparition du bureau, avec un compte à rebours et une commande SKIP ; la nôtre affichait Ad will be closed in 11 secs."
+   ]
   ]
  },
  "notes": "Facts from the publisher page (gamemonetize.com, embed id xa8xgyvym70vtoha5zjjyzvy31tkzkdf, size 800x450, category Action, tags Boxing/Fighting) and from the publisher's own play relayed by main on 2026-12-14 09:25: mission Land 10 punches at +25, the door breaks in four punches, FLOOR 1 CLEARED, CASH EARNED +100 with DOUBLE TO 200, RAGE MODE after the second floor, NEXT FLOOR, ten floors in CHAPTER 1 OFFICE, left click punches and breaks the door. Everything in the article about the first screen, the cleared card and the pre-roll was seen in our own frames on 2026-12-14 between 09:24 and 09:29. Floors 2-10, the glove shop, Daily Tasks, Journey and My Office are the publisher's words, not our play. The publisher's mobile instruction line is truncated after 'Left j', so no mobile control beyond a left-hand joystick is claimed. Pre-roll measured: a video ad with a countdown and SKIP inside the embed before the office appears."
