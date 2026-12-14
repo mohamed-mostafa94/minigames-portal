@@ -16,7 +16,8 @@
  },
  "lede": {
   "en": "Gorilla Camp Chaos is a single-player arena survival game: you play a gorilla with a bat, dodge waves of enemies, level up abilities and face bosses such as Sir Wobblehelm. Free in the browser at 1920 by 1080. One pre-roll ad of about 20 seconds, and the play area with a death screen at about 45 seconds.",
-  "fr": "Gorilla Camp Chaos est un jeu de survie en arène pour un joueur : vous êtes un gorille armé d'une batte, vous esquivez des vagues d'ennemis, vous améliorez vos capacités et vous affrontez des boss comme Sir Wobblehelm. Gratuit dans le navigateur en 1920 sur 1080. Une publicité d'entrée d'environ 20 secondes, et l'arène avec un écran de mort vers 45 secondes."
+  "fr": "Gorilla Camp Chaos est un jeu de survie en arène pour un joueur : vous êtes un gorille armé d'une batte, vous esquivez des vagues d'ennemis, vous améliorez vos capacités et vous affrontez des boss comme Sir Wobblehelm. Gratuit dans le navigateur en 1920 sur 1080. Une publicité d'entrée d'environ 20 secondes, et l'arène avec un écran de mort vers 45 secondes.",
+  "ar": "Gorilla Camp Chaos لعبة بقاء في ساحة واحدة: غوريلا تحمل مضربًا تصمد أمام موجات من الأعداء، وترتقي لتفتح قدرات، وتواجه زعماء. تُفتح في المتصفح، والناشر يعلّمها جاهزة للهاتف."
  },
  "controls": {
   "en": [
@@ -26,6 +27,10 @@
   "fr": [
    "WASD ou flèches, un joystick, Q et E, Échap, selon la liste de l'éditeur",
    "L'éditeur indique : se déplacer avec WASD ou les flèches, ou cliquer-glisser le joystick à l'écran ; Q pour Gorilla Tantrum, E pour Banana Bonanza, et Échap ou Espace pour mettre en pause ou reprendre ; au tactile, glisser le joystick pour se déplacer et toucher les boutons de pouvoir et de pause. Nous n'avons pas essayé ces commandes : cette page les rapporte comme la liste de l'éditeur, pas comme un test."
+  ],
+  "ar": [
+   "WASD أو الأسهم، وجويستيك على الشاشة، وQ وE، وEsc، كما يكتبها الناشر",
+   "قائمة الناشر: تحرّك بـWASD أو مفاتيح الأسهم، أو انقر واسحب الجويستيك على الشاشة؛ وQ لـGorilla Tantrum، وE لـBanana Bonanza، وEsc أو Space للإيقاف والاستئناف؛ وعلى اللمس اسحب الجويستيك للتحرك وانقر زرّي القدرة والإيقاف. لم نجرّب هذه المفاتيح، فهذه الصفحة تنقلها كقائمة الناشر لا كنتيجة تجربة."
   ]
  },
  "meta": {
@@ -36,6 +41,10 @@
   "fr": {
    "title": "Gorilla Camp Chaos : un gorille, une batte et des vagues d'ennemis | Box Games",
    "description": "Survie en arène pour un joueur : un gorille armé d'une batte, des vagues à esquiver, des capacités à améliorer et des boss comme Sir Wobblehelm. 1920 sur 1080 dans le navigateur, une publicité d'entrée."
+  },
+  "ar": {
+   "title": "Gorilla Camp Chaos: غوريلا بمضرب وموجات أعداء",
+   "description": "بقاء في ساحة واحدة: غوريلا بمضرب، وموجات أعداء، وقدرات تُفتح بالترقي، وزعماء. في المتصفح مع إعلان قبل البداية، ووصلنا شاشة الموت في نحو 45 ثانية."
   }
  },
  "article": {
@@ -140,6 +149,63 @@
      "Pas à qui cherche une première séance tranquille, ni à un joueur qui a besoin de commandes vérifiées avant de commencer, puisque la liste ici est celle de l'éditeur et non testée par nous."
     ]
    }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي Gorilla Camp Chaos",
+    "p": [
+     "لعبة بقاء في ساحة واحدة للاعب واحد، من تطوير Tiny Cog Studio، نُشرت في 14 ديسمبر 2026. تلعب فيها غوريلا تحمل مضربًا وتصمد أمام موجات من الأعداء.",
+     "ويصف الناشر اللعبة بأنك تتجنّب الموجات، وترتقي في المستوى لتفتح قدرات وتحسّنها، وتواجه في نهاية المراحل زعماء مثل Sir Wobblehelm، وحين يزدحم المعسكر تطلق Gorilla Tantrum أو Banana Bonanza لتقلب الموقف."
+    ]
+   },
+   {
+    "h2": "التحكم كما يصفه الناشر",
+    "p": [
+     "قائمة التحكم في صفحة الناشر مفصّلة: على الحاسوب تتحرك بـWASD أو بالأسهم، ويمكنك النقر على الجويستيك الظاهر وسحبه، وتضغط Q لـGorilla Tantrum وE لـBanana Bonanza، وEsc أو Space للإيقاف والاستئناف. وعلى اللمس تسحب الجويستيك وتنقر زرّي القدرة والإيقاف.",
+     "وهذا وصف الناشر وحده: الذي جرّبناه هو فتح اللعبة والوصول إلى اللعب، لا التحكم بكل مفاتيحه. فلا نكتب أننا جرّبنا Q أو E أو الجويستيك، ولا أن أي زر منها عمل."
+    ]
+   },
+   {
+    "h2": "قبل أن تبدأ: إعلان واحد",
+    "p": [
+     "عند الفتح يظهر إعلان قبل البداية مدته نحو 20 ثانية، ثم تبدأ اللعبة. وفي تجربتنا كان الإعلان واحدًا قبل الدخول، ولم يقطع اللعب بعده.",
+     "وفي تجربتنا دخلنا اللعب مباشرة بعد الإعلان، ولم نرَ قائمة لاختيار مرحلة قبله."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه: أقل من دقيقة، ثم موت",
+    "p": [
+     "اللعبة تُفتح وتدخل إلى اللعب، ووصلنا إلى شاشة موت وإحياء في نحو 45 ثانية من بداية اللعب، أي أن الجولة الأولى لم تكمل الدقيقة قبل أن تنتهي.",
+     "ولهذا لا نكتب أن اللعبة سهلة ولا أن بدايتها تمهيدية: الذي قِسناه أن اللاعب مات في أول 45 ثانية. ومن يحسب وقته قبل الفتح: نحو 20 ثانية إعلان ثم نحو 45 ثانية لعب تعني أن أول دقيقة كاملة تمضي قبل أن تعرف إن كانت اللعبة لك."
+    ]
+   },
+   {
+    "h2": "القدرات والزعماء في وصف الناشر",
+    "p": [
+     "الوصف يسمّي قدرتين: Gorilla Tantrum وBanana Bonanza، ويقول إن الترقي يفتح القدرات ويحسّنها، ويسمّي زعيمًا واحدًا باسم Sir Wobblehelm. وهو لا يشرح ما تفعله القدرتان، ولا كم قدرة في اللعبة، ولا كم مرحلة تفصل اللاعب عن أول زعيم.",
+     "فمن يفتح اللعبة يعرف أنها بقاء بموجات وترقٍّ وزعماء، ولا يعرف أكثر من ذلك قبل أن يلعب. وهذا ما جرّبناه وما لم نجرّبه في هذه الصفحة: الفتح والدخول إلى اللعب، لا القدرات ولا الزعماء."
+    ]
+   },
+   {
+    "h2": "ما لم نتحقق منه",
+    "p": [
+     "لم نتحقق من التحكم كما وصفه الناشر، ولم نصل إلى نظام الترقية ولا إلى القدرات ولا إلى أي زعيم، ولا نعرف عدد الموجات ولا عدد المراحل ولا ما إذا كان الإحياء يكلّف شيئًا داخل اللعبة.",
+     "ولا نعرف هل تحفظ اللعبة تقدّمك بين الجلسات، ولا هل لها نتيجة تُسجَّل، ولا هل هناك إعدادات للصوت قبل اللعب، ولا هل يمكن تغيير حساسية الجويستيك."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألعاب البقاء السريعة التي تبدأ صعبة من أول دقيقة، ومن يفضّل ساحة واحدة وموجات متتابعة على خرائط وقصة. والناشر يعلّمها جاهزة للهاتف، فهي خيار لمن يلعب باللمس أيضًا.",
+     "ولا تناسب من يريد بداية هادئة يتعلّم فيها اللعبة، ولا من يريد جلسة طويلة بلا ضغط."
+    ]
+   },
+   {
+    "h2": "الخلاصة",
+    "p": [
+     "Gorilla Camp Chaos لعبة بقاء سريعة: غوريلا بمضرب، وموجات، وقدرات تُفتح بالترقي، وزعماء في نهاية المراحل. والانطباع الذي يخرج به من يلعبها أول مرة أن الضغط يبدأ مبكرًا: 45 ثانية حتى شاشة الموت في تجربتنا."
+    ]
+   }
   ]
  },
  "faq": {
@@ -193,6 +259,32 @@
    [
     "Y a-t-il des publicités ?",
     "Une publicité d'entrée d'environ 20 secondes a été vue au lancement. Cette page n'affirme pas que le jeu est sans publicité."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Gorilla Camp Chaos مجانية؟",
+    "تُلعب في المتصفح بلا تثبيت."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "الناشر يعلّمها جاهزة للهاتف، ويعطي تحكمًا باللمس عبر جويستيك على الشاشة."
+   ],
+   [
+    "ما التحكم على الحاسوب؟",
+    "WASD أو الأسهم، وجويستيك بالسحب، وQ وE للقدرات، وEsc أو Space للإيقاف، كما يكتب الناشر، ولم نجرّبها."
+   ],
+   [
+    "هل فيها إعلان؟",
+    "نعم، إعلان قبل البداية بنحو 20 ثانية في تجربتنا."
+   ],
+   [
+    "هل اللعبة سهلة؟",
+    "لا نكتب ذلك: في تجربتنا وصلنا إلى شاشة موت وإحياء في نحو 45 ثانية."
+   ],
+   [
+    "من طوّرها ومتى نُشرت؟",
+    "Tiny Cog Studio، ونُشرت في 14 ديسمبر 2026."
    ]
   ]
  },
