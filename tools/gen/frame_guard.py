@@ -26,6 +26,21 @@ FRAME = re.compile(r'<[^>]*data-src="[^"]*"[^>]*>', re.S)
 ATTR = re.compile(r'data-(src|gw|gh)="([^"]*)"', re.S)
 
 
+def measured_sizes():
+    """game_sizes.json holds sizes measured from the game's own canvas, and it wins over the link.
+
+    A feed's w=/h= is a claim; a canvas measured at two viewports is evidence. jelly-mash and
+    morphit were measured at 1080x1920 while their feed said 390x844, and snow-mo measured 390x802
+    against a feed of 390x820 - trusting the feed here would put a measured game back in a wrong
+    frame, which is exactly the mistake this guard exists to catch."""
+    path = Path(__file__).resolve().parent / 'game_sizes.json'
+    try:
+        return {k: tuple(v['size']) for k, v in json.loads(path.read_text(encoding='utf-8')).items()
+                if isinstance(v, dict) and v.get('size')}
+    except (OSError, ValueError):
+        return {}
+
+
 def declared_size(src):
     """w=/h= from the player URL. They live in the outer query, and may be encoded once."""
     q = parse_qs(urlparse(src).query)
@@ -41,7 +56,7 @@ def declared_size(src):
         return None
 
 
-def check_page(path):
+def check_page(path, measured=None):
     html = path.read_text(encoding='utf-8', errors='ignore')
     tag = FRAME.search(html)
     if not tag:
@@ -49,7 +64,7 @@ def check_page(path):
     attrs = dict(ATTR.findall(tag.group(0)))
     if 'src' not in attrs or 'gw' not in attrs or 'gh' not in attrs:
         return {'problem': 'player frame is missing data-src/data-gw/data-gh'}
-    size = declared_size(attrs['src'])
+    size = (measured or {}).get(path.parent.name) or declared_size(attrs['src'])
     if not size:
         return {'problem': 'the player URL declares no w=/h=', 'gw': attrs['gw'], 'gh': attrs['gh']}
     w, h = size
@@ -69,12 +84,13 @@ def main():
                     help='exit 2 when a page could not be measured (default: report the count, exit 0)')
     args = ap.parse_args()
     rows, unreadable = [], 0
+    measured = measured_sizes()
     for lang, base in OUT.items():
         for page in sorted((ROOT / base).glob('*/index.html')):
             slug = page.parent.name
             if args.slugs and slug not in args.slugs:
                 continue
-            res = check_page(page)
+            res = check_page(page, measured)
             if res.get('problem'):
                 unreadable += 1
             rows.append({'lang': lang, 'slug': slug, **res})
