@@ -92,6 +92,19 @@ class ArticleParser(HTMLParser):
             self.words.extend(word for word in data.split() if any(c.isalpha() for c in word))
 
 
+def _figure_debt():
+    """Slugs that may ship without three figures: old pages frozen on 2026-12-14.
+    The list only shrinks, and figure_debt.py --check refuses an unlisted page."""
+    global _DEBT
+    try:
+        return _DEBT
+    except NameError:
+        pass
+    p = ROOT / "tools" / "gen" / "figure_debt.json"
+    _DEBT = set((json.loads(p.read_text(encoding="utf-8")).get("pages") or {})) if p.exists() else set()
+    return _DEBT
+
+
 def check_lang(lang, slug, as_published=False):
     """Return (ok, problems, facts)."""
     path = page_path(lang, slug)
@@ -137,7 +150,7 @@ def check_lang(lang, slug, as_published=False):
                 problems.append(f"{_shown} control line(s) on the page but the block writes {len(_want)}")
     robots = re.search(r'<meta name="robots" content="([^"]*)"', html)
     hidden = bool(robots and "noindex" in robots.group(1))
-    if good < MIN_FIGURES:
+    if good < MIN_FIGURES and slug not in _figure_debt():
         if as_published:
             # asked about a page on its way to publication: three figures is the bar, and
             # fix_noindex asks this way so nothing goes out short
