@@ -41,7 +41,7 @@ Order: English, Arabic, French. HTML blocks, ready to paste into the article con
 <p>It does not suit someone looking for base building or long planning. What is here is steering, moving and automatic fire.</p>
 <h2>The close</h2>
 <p>Zombie War 2026 is legible in the first ten seconds. You move, the soldiers fire, the army grows, the waves arrive. It runs in the browser on phone and desktop with no download, and it carries an Arabic interface as well as an English one.</p>
-<p>If you want to try it now, this page is where it lives: press play and you start at level one.</p>
+<p>If you want to try it now, it is right here: press play and you start at level one.</p>
 
 ### FAQ
 
@@ -157,7 +157,7 @@ Order: English, Arabic, French. HTML blocks, ready to paste into the article con
 <p>Pas à qui cherche de la construction de base ou de la planification longue. Ici, il y a la conduite, le déplacement et le tir automatique.</p>
 <h2>Pour finir</h2>
 <p>Zombie War 2026 se lit dans les dix premières secondes. Vous bougez, les soldats tirent, l&#x27;armée grossit, les vagues arrivent. Le jeu tourne dans le navigateur sur téléphone et ordinateur sans téléchargement, et il propose une interface arabe en plus de l&#x27;anglaise.</p>
-<p>Si vous voulez l&#x27;essayer maintenant, cette page est son adresse : appuyez sur lecture et vous commencez au niveau un.</p>
+<p>Si vous voulez l&#x27;essayer maintenant, elle est juste ici : appuyez sur lecture et vous commencez au niveau un.</p>
 
 ### FAQ
 

@@ -46,7 +46,11 @@ def check(slug):
         if not pm:
             bad.append("%s: no poster-bg img" % rel)
         else:
-            pf = (p.parent / pm.group(1)).resolve()
+            src = pm.group(1)
+            # A root-absolute src ("/assets/…") is resolved from the site root, not from the
+            # filesystem root: resolving it as a path put every one of the 1,140 pages that
+            # writes its poster that way into "poster file missing" (14 December 2026).
+            pf = ((ROOT / src.lstrip("/")) if src.startswith("/") else (p.parent / src)).resolve()
             if not pf.exists():
                 bad.append("%s: poster file %s missing" % (rel, pf))
             else:
