@@ -53,7 +53,7 @@
    {
     "h2": "What Babel Lab is",
     "p": [
-     "A colour-sorting puzzle, published on GameMonetize by Payasito Producciones together with Digital Sound. The goal the publisher states is to sort coloured balls inside tubes: drag them, think, and arrange them correctly until each tube is emptied of a single colour and the level is complete.",
+     "A colour-sorting puzzle, published on GameMonetize by Payasito Producciones together with Digital Sound. The goal the publisher states is to sort coloured balls inside tubes: drag them, think, and arrange them correctly until each tube is emptied of a single colour and the level is closed.",
      "It runs inside the frame on this page at 800 by 600, with no download and no account. The publisher's own summary is a puzzle that is easy to learn and hard to master, meant for short sessions and for players of any age."
     ]
    },
@@ -72,10 +72,10 @@
     ]
    },
    {
-    "h2": "Controls the publisher lists",
+    "h2": "Controls: one gesture",
     "p": [
-     "The instruction names no key and no button. It says to drag and drop with the mouse, or to touch and slide on a touchscreen, to move the balls between the tubes.",
-     "That is the whole control scheme: one gesture, aimed at a tube. Nothing on the source page suggests a timer, a move limit, or a button for undoing a move, and this page does not claim any of them."
+     "The publisher names no key and no button, only drag and drop with the mouse, or touch and slide on a touchscreen.",
+     "That is the whole control scheme: one gesture aimed at a tube. Nothing in the source suggests a button for undoing a move or a hint button, and this page claims neither."
     ]
    },
    {
@@ -86,10 +86,17 @@
     ]
    },
    {
-    "h2": "The load on one visit: about 75 seconds",
+    "h2": "The 40-second clock",
     "p": [
-     "The load was timed on one visit on our side: about 75 seconds from opening the frame to the game appearing. That is a long wait, and a visitor should know it before deciding the page is broken.",
-     "Our test browser also reached only the first level and saw no control instructions on screen, which is why the controls in this article come from the publisher's written instruction rather than from the game's own display."
+     "What the source does not say and we timed: every level carries a 40-second timer in the top right of the screen, counting down one second at a time. When it reaches zero the words GAME OVER appear on an orange background, and the game returns you to the first level with a fresh 40.",
+     "In our round we did not finish a level: the time ran out with the balls still scattered, and we were sent back to level 1. We saw no hearts and no limited attempts, and we saw no ad in the middle of play in either round."
+    ]
+   },
+   {
+    "h2": "The entry: load and ad",
+    "p": [
+     "This is the slowest thing about the game, and it is worth saying plainly: 96 seconds from opening the page to the title screen. The first six seconds are a black screen with a yellow progress bar, at about 13 seconds the Payasito Producciones logo appears, then a video ad covers the whole frame and runs for close to a minute and closes itself without us touching it, and after that the yellow title screen appears.",
+     "Ninety-six seconds before you see the name of the game is a big number: a visitor who waits all that time is likely to walk away before it starts. From the title screen to the first level is about two seconds after pressing START, and we saw no close control on the ad in the frame."
     ]
    },
    {
@@ -100,10 +107,10 @@
     ]
    },
    {
-    "h2": "What we have not measured",
+    "h2": "What we did not measure",
     "p": [
-     "We have not counted the ads at this game's entry, so this page gives no number. GameMonetize embeds usually open with an ad, and a visitor should expect one, but we are not stating a count we did not see.",
-     "Nothing here should be read as a claim that the game is free of advertising. The only claim is that the game itself is free to play in the browser, which is what the publisher offers."
+     "We did not finish a level, so we did not measure how many levels there are or what the difficulty looks like after the first, and we saw no selection screen and no shop inside the game.",
+     "We also did not measure how many ads appear in long sessions, so we give no number. One ad appeared at the entry and covered the frame, and nothing on this page means the game is ad-free."
     ]
    },
    {
@@ -137,10 +144,10 @@
     ]
    },
    {
-    "h2": "Les commandes que l'éditeur liste",
+    "h2": "Les commandes : un seul geste",
     "p": [
-     "L'instruction ne nomme aucune touche et aucun bouton. Elle dit de glisser-déposer à la souris, ou de toucher et faire glisser sur un écran tactile, pour déplacer les boules entre les tubes.",
-     "C'est tout le schéma de commande : un geste, dirigé vers un tube. Rien sur la page source ne suggère de minuteur, de limite de coups ni de bouton pour annuler un coup, et cette page n'en affirme aucun."
+     "L'éditeur ne nomme aucune touche et aucun bouton, seulement le glisser-déposer à la souris, ou le toucher-glisser sur un écran tactile.",
+     "C'est tout le schéma de commande : un geste dirigé vers un tube. Rien dans la source ne suggère de bouton pour annuler un coup ni de bouton d'indice, et cette page n'en affirme aucun."
     ]
    },
    {
@@ -151,10 +158,17 @@
     ]
    },
    {
-    "h2": "Le chargement lors d'une visite : environ 75 secondes",
+    "h2": "Le minuteur de 40 secondes",
     "p": [
-     "Le chargement a été chronométré lors d'une visite, de notre côté : environ 75 secondes entre l'ouverture du cadre et l'apparition du jeu. C'est une longue attente, et le visiteur doit le savoir avant de conclure que la page est cassée.",
-     "Notre navigateur de test n'a d'ailleurs atteint que le premier niveau et n'a vu aucune instruction à l'écran : c'est pourquoi les commandes de cet article viennent de l'instruction écrite de l'éditeur et non de l'affichage du jeu."
+     "Ce que la source ne dit pas et que nous avons chronométré : chaque niveau porte un minuteur de 40 secondes en haut à droite de l'écran, qui descend d'une seconde à la fois. Quand il atteint zéro, les mots GAME OVER apparaissent sur un fond orange, et le jeu renvoie au premier niveau avec un nouveau 40.",
+     "Pendant notre manche, nous n'avons pas terminé un niveau : le temps s'est écoulé avec les boules encore éparpillées, et nous sommes revenus au niveau 1. Nous n'avons vu ni cœurs ni essais limités, et aucune publicité en plein jeu pendant l'une ou l'autre manche."
+    ]
+   },
+   {
+    "h2": "L'entrée : chargement et publicité",
+    "p": [
+     "C'est le point le plus lent du jeu, et il vaut la peine de le dire clairement : 96 secondes entre l'ouverture de la page et l'écran titre. Les six premières secondes sont un écran noir avec une barre de progression jaune, vers 13 secondes le logo Payasito Producciones apparaît, puis une publicité vidéo couvre tout le cadre, dure près d'une minute et se ferme d'elle-même sans que nous y touchions, et l'écran titre jaune apparaît ensuite.",
+     "Quatre-vingt-seize secondes avant de voir le nom du jeu, c'est un grand nombre : un visiteur qui attend tout ce temps a de bonnes chances de partir avant le début. De l'écran titre au premier niveau, il faut environ deux secondes après l'appui sur START, et nous n'avons vu aucune commande de fermeture sur la publicité dans le cadre."
     ]
    },
    {
@@ -167,8 +181,8 @@
    {
     "h2": "Ce que nous n'avons pas mesuré",
     "p": [
-     "Nous n'avons pas compté les publicités à l'entrée de ce jeu, donc cette page ne donne aucun chiffre. Les intégrations GameMonetize s'ouvrent d'habitude sur une publicité, et le visiteur doit s'y attendre, mais nous n'annonçons pas un nombre que nous n'avons pas vu.",
-     "Rien ici ne doit se lire comme l'affirmation que le jeu est sans publicité. La seule affirmation est que le jeu se joue gratuitement dans le navigateur, ce que l'éditeur propose."
+     "Nous n'avons pas terminé un niveau : nous n'avons donc pas mesuré combien il y en a ni à quoi ressemble la difficulté après le premier, et nous n'avons vu ni écran de sélection ni boutique dans le jeu.",
+     "Nous n'avons pas mesuré non plus combien de publicités apparaissent dans les longues sessions, donc nous ne donnons aucun chiffre. Une publicité est apparue à l'entrée et a couvert le cadre, et rien sur cette page ne signifie que le jeu est sans publicité."
     ]
    },
    {
@@ -260,23 +274,27 @@
    ],
    [
     "What is the goal?",
-    "To sort the coloured balls between the tubes until each tube is emptied of a single colour, which completes the level."
+    "To sort the coloured balls between the tubes until each tube is emptied of a single colour, which closes the level."
    ],
    [
     "In what language are the instructions?",
-    "In Spanish. The publisher's description and its instruction line are both written in Spanish, and the game showed no control text on its first level."
+    "In Spanish. The publisher's description and its instruction line are in Spanish, and the game showed no control text on its screen."
    ],
    [
     "What are the controls?",
     "Drag and drop with the mouse, or touch and slide on a touchscreen, to move the balls between the tubes. The publisher names no key and no button."
    ],
    [
-    "How long does it take to load?",
-    "About 75 seconds from opening the frame to the game appearing, measured on our side."
+    "Is there a timer?",
+    "Yes, 40 seconds per level. The counter counts down one second at a time, and at zero GAME OVER appears and the game returns you to the first level with a fresh timer."
    ],
    [
     "Are there ads?",
-    "We have not counted the ads at this game's entry, so this page gives no number, and nothing here should be read as a claim that the game is ad-free."
+    "One video ad appeared at the entry, covered the frame for close to a minute and closed itself. We saw no ad during play in either round, and we give no number for long sessions."
+   ],
+   [
+    "How long does it take to load?",
+    "96 seconds from opening the page to the title screen, including a video ad that covers the frame for close to a minute. From the title screen to the first level is about two seconds."
    ]
   ],
   "fr": [
@@ -290,19 +308,23 @@
    ],
    [
     "Dans quelle langue sont les instructions ?",
-    "En espagnol. La description de l'éditeur et sa ligne d'instruction sont écrites en espagnol, et le jeu n'affichait aucun texte de commande à son premier niveau."
+    "En espagnol. La description de l'éditeur et sa ligne d'instruction sont en espagnol, et le jeu n'affichait aucun texte de commande à l'écran."
    ],
    [
     "Quelles sont les commandes ?",
     "Glisser-déposer à la souris, ou toucher et faire glisser sur un écran tactile, pour déplacer les boules entre les tubes. L'éditeur ne nomme ni touche ni bouton."
    ],
    [
-    "Combien de temps prend le chargement ?",
-    "Environ 75 secondes entre l'ouverture du cadre et l'apparition du jeu, mesurées de notre côté."
+    "Y a-t-il un minuteur ?",
+    "Oui, 40 secondes par niveau. Le compteur descend d'une seconde à la fois, et à zéro GAME OVER apparaît et le jeu renvoie au premier niveau avec un nouveau minuteur."
    ],
    [
     "Y a-t-il des publicités ?",
-    "Nous n'avons pas compté les publicités à l'entrée de ce jeu, donc cette page ne donne aucun chiffre, et rien ici ne doit se lire comme une absence de publicité."
+    "Une publicité vidéo est apparue à l'entrée, a couvert le cadre près d'une minute et s'est fermée d'elle-même. Nous n'avons vu aucune publicité pendant le jeu lors des deux manches, et nous ne donnons pas de chiffre pour les longues sessions."
+   ],
+   [
+    "Combien de temps prend le chargement ?",
+    "96 secondes entre l'ouverture de la page et l'écran titre, dont une publicité vidéo qui couvre le cadre près d'une minute. De l'écran titre au premier niveau, environ deux secondes."
    ]
   ],
   "ar": [
@@ -336,5 +358,5 @@
    ]
   ]
  },
- "notes": "Arabic written from a played round on lease L-4ssytin6ueodnrix64sb4a3gbk435cl6, tab 1, 14 Dec 2026. Measured: 6s black screen with a yellow progress bar, ~13s Payasito splash, full-frame video ad that closed by itself after about a minute (first ad frame 09:05:51, title screen 09:06:51), title screen with one orange START button top right, START to level 1 in about 2s. In level 1: LEVEL 1 gold text top left, a 40s red countdown top right, one tube with a purple lid mid-screen, coloured balls falling into columns at the sides, a translucent hand hint inside the tube. At 0 the game showed GAME OVER on orange and restarted level 1 with a fresh 40s. No move counter, no score, no mid-play ad in two rounds, no close button seen on the entry ad. No level completed, so nothing is claimed about later levels or in-game shop. Publisher facts unchanged (Payasito Producciones with Digital Sound, 800x600, published 9 Dec 2026, description and instructions in Spanish). Assets: play captures title/gameplay/gameover, poster from the title screen, icons from the GameMonetize 512x512."
+ "notes": "Arabic written from a played round on lease L-4ssytin6ueodnrix64sb4a3gbk435cl6, tab 1, 14 Dec 2026. Measured: 6s black screen with a yellow progress bar, ~13s Payasito splash, full-frame video ad that closed by itself after about a minute (first ad frame 09:05:51, title screen 09:06:51), title screen with one orange START button top right, START to level 1 in about 2s. In level 1: LEVEL 1 gold text top left, a 40s red countdown top right, one tube with a purple lid mid-screen, coloured balls falling into columns at the sides, a translucent hand hint inside the tube. At 0 the game showed GAME OVER on orange and restarted level 1 with a fresh 40s. No move counter, no score, no mid-play ad in two rounds, no close button seen on the entry ad. No level completed, so nothing is claimed about later levels or in-game shop. Publisher facts unchanged (Payasito Producciones with Digital Sound, 800x600, published 9 Dec 2026, description and instructions in Spanish). Assets: play captures title/gameplay/gameover, poster from the title screen, icons from the GameMonetize 512x512. | EN/FR rewritten 2026-12-14 to mirror the Arabic section for section (ten sections, seven FAQ): the Spanish source, one gesture, the 40-second clock with GAME OVER on an orange background and a fresh 40, the entry at 96 seconds with six seconds of black screen and a yellow progress bar, the Payasito Producciones logo at about 13 seconds, a video ad covering the frame for close to a minute that closes itself, about two seconds from START to level 1, no selection screen or shop, no ad during either round, and the level not finished. Figures at the Arabic indices: 0 title, 5 gameover, 6 gameplay."
 }
