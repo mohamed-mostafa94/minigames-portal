@@ -1,10 +1,7 @@
-# Arabic article under 550 words, measured from the ar pages. hold = do not touch:
-# thin-family-hold: one of the empty-article family waiting on Mohamed's keep-or-drop decision;
-# expanding these with filler is the failure mode, so they wait for a real article or removal.
+# Arabic article under 550 words, measured from the ar pages (div.article, figcaptions excluded).
+# hold = do not touch. thin-family-hold: one of the empty-article pages waiting on
+# Mohamed's keep-or-drop decision; expanding those with filler is the failure mode.
 slug	ar_words	en_words	gap	hold
-neon-blitz	428	603	122	
-santa-gift-breaker	435	606	115	
-jumper-bot	439	643	111	
 rolling-ball-runner	440	620	110	
 mannequin-head-jumping-challenge	448	649	102	
 sorting-balls-puzzle	455	743	95	
