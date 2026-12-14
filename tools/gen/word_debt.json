@@ -1,38 +1,11 @@
 {
  "note": "Already-published pages whose Arabic body is under 550 words. They pass a technical change and stay content debt until the Arabic batch reaches them. The list only shrinks.",
  "pages": {
-  "100-doors-escape-puzzle": {
-   "ar": 521
-  },
-  "2-player-red-blue-pirates": {
-   "ar": 502
-  },
-  "8bit-classic-pingpong": {
-   "ar": 485
-  },
   "andys-factory": {
    "ar": 535
   },
-  "archer-2023": {
-   "ar": 446
-  },
-  "arrowmiz": {
-   "ar": 478
-  },
-  "big-donuts-mania": {
-   "ar": 425
-  },
-  "boost-balloon": {
-   "ar": 435
-  },
   "bouncing-blob": {
    "ar": 470
-  },
-  "bouncing-egg": {
-   "ar": 451
-  },
-  "break-ice": {
-   "ar": 546
   },
   "candy-buff": {
    "ar": 522
@@ -40,14 +13,8 @@
   "cartoon-flight": {
    "ar": 487
   },
-  "castel-war-3d": {
-   "ar": 476
-  },
   "cerkio": {
    "ar": 485
-  },
-  "chasinghunters": {
-   "ar": 449
   },
   "chief-joust": {
    "ar": 512
@@ -58,38 +25,20 @@
   "coin-merge-machine": {
    "ar": 506
   },
-  "commando-force-2": {
-   "ar": 518
-  },
   "counter-vs-terrorist-strike": {
    "ar": 498
   },
   "crowd-enhance": {
    "ar": 463
   },
-  "defend-the-castle": {
-   "ar": 421
-  },
   "dodge-the-bull": {
    "ar": 475
-  },
-  "dots-and-boxes-deluxe": {
-   "ar": 479
-  },
-  "drunken-duel": {
-   "ar": 438
-  },
-  "evil-invader": {
-   "ar": 429
   },
   "exit-puzzle": {
    "ar": 466
   },
   "fail-run-online": {
    "ar": 0
-  },
-  "fire-and-water-stickman": {
-   "ar": 473
   },
   "fish-evolution1": {
    "ar": 0
@@ -103,17 +52,8 @@
   "floppy-paper": {
    "ar": 512
   },
-  "fps-sniper-shooting": {
-   "ar": 486
-  },
   "fruit-chef": {
    "ar": 513
-  },
-  "galactic-pixel-storm": {
-   "ar": 438
-  },
-  "gelatino": {
-   "ar": 535
   },
   "geom-etrys": {
    "ar": 430
@@ -121,17 +61,11 @@
   "grass-cutting-puzzle": {
    "ar": 0
   },
-  "green-slaughter": {
-   "ar": 473
-  },
   "grow-a-garden-obby": {
    "ar": 0
   },
   "guilty-sniper": {
    "ar": 417
-  },
-  "injection-invasion": {
-   "ar": 455
   },
   "jelly-mash": {
    "ar": 458
@@ -148,32 +82,17 @@
   "knight-bridge": {
    "ar": 0
   },
-  "knockback-knights": {
-   "ar": 504
-  },
   "landmine-cube": {
    "ar": 0
   },
-  "mad-racing-hill-climb": {
-   "ar": 433
-  },
-  "mahjong-master-2": {
-   "ar": 497
-  },
   "mannequin-head-jumping-challenge": {
    "ar": 457
-  },
-  "mini-springs": {
-   "ar": 464
   },
   "mini-train-io": {
    "ar": 0
   },
   "mob-control": {
    "ar": 518
-  },
-  "morphit": {
-   "ar": 463
   },
   "neon-blitz": {
    "ar": 441
@@ -193,17 +112,11 @@
   "off-the-track": {
    "ar": 0
   },
-  "othello-reversi": {
-   "ar": 531
-  },
   "parmesan-partisan": {
    "ar": 449
   },
   "pigeons-pigeons": {
    "ar": 537
-  },
-  "pong-with-powers": {
-   "ar": 459
   },
   "portal-slingshot": {
    "ar": 0
@@ -214,17 +127,11 @@
   "pro-obunga-vs-noob-and-hacker": {
    "ar": 0
   },
-  "protect-my-dog": {
-   "ar": 407
-  },
   "pull-the-thread-puzzle": {
    "ar": 436
   },
   "pulse-arcade": {
    "ar": 473
-  },
-  "punch-master": {
-   "ar": 546
   },
   "rolling-ball-runner": {
    "ar": 456
@@ -256,9 +163,6 @@
   "slime-color": {
    "ar": 536
   },
-  "snow-mo-cannon-shooting-game": {
-   "ar": 462
-  },
   "sorting-balls-puzzle": {
    "ar": 454
   },
@@ -268,17 +172,8 @@
   "space-miner": {
    "ar": 505
   },
-  "space-tower-defense": {
-   "ar": 426
-  },
-  "squad-tower": {
-   "ar": 423
-  },
   "stick-man-hook": {
    "ar": 502
-  },
-  "stickman-assault-prison-strike": {
-   "ar": 533
   },
   "stickman-hook-online": {
    "ar": 0
@@ -286,20 +181,8 @@
   "stickman-party-electric": {
    "ar": 0
   },
-  "stickman-simulator-final-battle": {
-   "ar": 485
-  },
   "sticky-balls-match-3-bubble-shooter": {
    "ar": 482
-  },
-  "strike-galaxy-attack": {
-   "ar": 457
-  },
-  "tank-duel": {
-   "ar": 491
-  },
-  "tennis-1vs1": {
-   "ar": 459
   },
   "the-squared": {
    "ar": 0
@@ -310,26 +193,14 @@
   "the-visitor": {
    "ar": 0
   },
-  "thief-puzzle": {
-   "ar": 405
-  },
   "timber-guy": {
    "ar": 537
   },
   "time-dungeon": {
    "ar": 507
   },
-  "tiny-boxes": {
-   "ar": 461
-  },
   "tob-vs-kov": {
    "ar": 0
-  },
-  "toss-ammo": {
-   "ar": 443
-  },
-  "tower-crush": {
-   "ar": 498
   },
   "tower-mania": {
    "ar": 529
@@ -345,9 +216,6 @@
   },
   "valiant-knight-save-the-princess": {
    "ar": 542
-  },
-  "war-of-tanks-3d": {
-   "ar": 422
   }
  }
 }
