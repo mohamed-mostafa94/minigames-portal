@@ -12,8 +12,8 @@
  ],
  "counts": {
   "published": 502,
-  "rejected": 14,
-  "passed": 6,
+  "rejected": 15,
+  "passed": 5,
   "available": 3
  },
  "games": [
@@ -112,22 +112,6 @@
    "note": null,
    "provider_id": "e9ag86qb2ppua208lbnq9e4kd60x4pti",
    "embed": "https://html5.gamemonetize.co/e9ag86qb2ppua208lbnq9e4kd60x4pti/"
-  },
-  {
-   "slug": "sweet-match-puzzle",
-   "title": "Sweet Match Puzzle",
-   "category": "puzzle",
-   "status": "passed",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T10:20:37+02:00",
-   "tested_by": "boxgames tester B",
-   "input": "touch",
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "93603",
-   "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/"
   },
   {
    "slug": "void-shroud",
@@ -6844,6 +6828,22 @@
    "published_at": null,
    "reason": "Previously removed after gameplay could not be verified.",
    "note": null
+  },
+  {
+   "slug": "sweet-match-puzzle",
+   "title": "Sweet Match Puzzle",
+   "category": "puzzle",
+   "status": "rejected",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": "2026-12-14T10:20:37+02:00",
+   "tested_by": "boxgames tester B",
+   "input": "touch",
+   "published_at": null,
+   "reason": "same GameMonetize game (43kay3nhng996175n1e734dc2wulnapf) as the published /game/sweet-match/ page; a second page would duplicate it",
+   "note": null,
+   "provider_id": "93603",
+   "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/"
   },
   {
    "slug": "trap-castle-troll-platformer",
