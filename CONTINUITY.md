@@ -525,3 +525,25 @@ now accepts the player-fit block being **removed** as well as added (the rollbac
 and `_strip_playerfit` also normalises the `data-gw`/`data-gh` stamps away. Both sides are
 stripped before the byte comparison, so any change to article text, figures, titles or links
 still fails the gate exactly as before.
+
+## Two flags that are not faults (14 December 2026)
+
+`tools/gen/preflight.py --all` reports "495 game(s) rejected, nothing should be pushed". That is
+not a fault: `--all` sets no base revision, so every game already on the site is compared as a
+new intake and rejected as a duplicate of itself (`DUP 2048 -> REJECT`, "already in
+catalogue.json"). The invocations that mean something are `--changed`, `--range BASE HEAD`, or
+named slugs.
+
+`tools/gen/check_page_layers.py --all` fails all 1,485 game pages on one reason only: the build
+tag on them was the 9-character `22a84204e`, not the 12-character content stamp
+`stamp_build.py` writes. No page was missing anything (`missing: []` on all 1,485). The tag is
+now renewed on every build: `build_and_check.sh` runs `stamp_build.py` after the last builder and
+before the checks. Do not relax the gate to accept the old 9-character form; a tag that does not
+name the content commit is a tag that hides a wrong deploy. Measured on `8ef31ba8`: 0 of 1,485
+pages passed before stamping, 1,485 of 1,485 after, with 419 warnings, all of one kind
+(`no name-dict-leak`).
+
+The tag is rewritten on every build, so a diff that touches a thousand files and changes nothing
+but `name="build" content="..."` is the stamp, not the content. Read such a diff by what changed
+inside the files before calling it a mass edit: `git diff --stat` counts files, and the stamp
+alone accounts for all of them.
