@@ -35,8 +35,8 @@ BLOCK = (
     'b.addEventListener("click",function(){var open=!ps[0].classList.contains("rm-open");'
     'ps.forEach(function(p){p.classList.toggle("rm-open",open);});'
     'b.textContent=open?LESS:MORE;b.setAttribute("aria-expanded",open?"true":"false");});'
-    'var lead=document.querySelector(".b2-lead")||ps[0];'
-    'lead.parentNode.insertBefore(b,lead.nextSibling);})();</script>\n'
+    'var last=ps[ps.length-1];'
+    'last.parentNode.insertBefore(b,last.nextSibling);})();</script>\n'
 )
 
 
@@ -61,7 +61,7 @@ def main(argv):
                 h = h.replace("</body>", block + "</body>", 1)
                 hp.write_text(h, encoding="utf-8")
                 n += 1
-        for pat in ("category/*/index.html", "tag/*/index.html", "games/index.html", "computer-games/index.html"):
+        for pat in ("category/*/index.html", "tag/*/index.html", "games/index.html", "computer-games/index.html", "games-without-download/index.html", "jeux-en-ligne-pc/index.html"):
             for p in sorted((ROOT / lang).glob(pat)):
                 s = p.read_text(encoding="utf-8")
                 if 'b2-catprose' not in s:
