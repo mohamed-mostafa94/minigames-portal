@@ -42,7 +42,14 @@ def block(lang, text):
 def main(argv):
     slugs = [a for a in argv if not a.startswith("--")]
     if "--all" in argv:
-        slugs = sorted(p.parent.name for p in (ROOT / "game").glob("*/index.html"))
+        # Only pages whose player is a GameMonetize embed: the Instructions field belongs to
+        # GameMonetize's own catalogue, and asking it about another publisher's slug would put
+        # a stranger's text on our page.
+        slugs = []
+        for p in sorted((ROOT / "game").glob("*/index.html")):
+            body = p.read_text(encoding="utf-8")
+            if "html5.gamemonetize.co" in body and 'class="b2-ctl"' not in body:
+                slugs.append(p.parent.name)
     done = miss = 0
     for slug in slugs:
         try:
