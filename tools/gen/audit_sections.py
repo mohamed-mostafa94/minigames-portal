@@ -65,7 +65,9 @@ def audit(slug, lang, pref, block):
     figs = len(re.findall(r"<figure", page))
     spec = ROOT / "tools" / "gen" / "games" / (slug + ".figures.json")
     if spec.exists():
-        want_figs = len(json.loads(spec.read_text(encoding="utf-8")).get(lang) or {})
+        entries = json.loads(spec.read_text(encoding="utf-8")).get(lang) or {}
+        want_figs = sum(1 for e in entries.values()
+                        if (ROOT / "assets" / "play" / ("%s-%s-v1.webp" % (slug, e.get("tag")))).exists())
         if figs < want_figs:
             out.append("figures: %d shown, %d in the block" % (figs, want_figs))
     return out

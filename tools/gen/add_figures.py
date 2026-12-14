@@ -25,6 +25,7 @@ def figure(slug, tag, alt, cap, w=800, h=600):
 def main():
     slug = sys.argv[1]
     spec = json.loads((ROOT / 'tools' / 'gen' / 'games' / (slug + '.figures.json')).read_text(encoding='utf-8'))
+    missing = []
     for lang, entries in spec.items():
         p = ROOT / OUT[lang] / slug / 'index.html'
         s = p.read_text(encoding='utf-8')
@@ -38,12 +39,18 @@ def main():
             out += chunk.rstrip()
             e = entries.get(str(i))
             if e:
-                f = figure(slug, e['tag'], e['alt'], e['cap'])
                 src = '/assets/play/%s-%s-v1.webp' % (slug, e['tag'])
-                if src in s:
+                # A figure whose capture was never produced is dropped, never replaced by
+                # another screenshot and never repeated: a page with two real figures is
+                # cleaner than one with three where one is a duplicate.
+                if not (ROOT / 'assets' / 'play' / ('%s-%s-v1.webp' % (slug, e['tag']))).exists():
+                    print('MISSING %s/%s section %s tag %s: %s does not exist - figure dropped'
+                          % (slug, lang, i, e['tag'], src))
+                    missing.append((lang, i, src))
+                elif src in s:
                     pass
                 else:
-                    out += f
+                    out += figure(slug, e['tag'], e['alt'], e['cap'])
                     added += 1
             out += '\n'
         p.write_text(s[:m.start(1)] + out + s[m.end(1):], encoding='utf-8')
@@ -52,3 +59,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+    # main() prints each missing capture; the exit stays 0 because the page is still valid
