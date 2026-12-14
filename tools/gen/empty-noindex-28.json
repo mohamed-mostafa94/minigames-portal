@@ -1,0 +1,850 @@
+{
+ "name": "empty-noindex-28",
+ "note": "Pages with no written body in any language: the description is only the game name and b2-body is empty. Held out of the index and the sitemap, so nothing here reaches search. This is a deferred decision, not a fixed problem: either measure them and write a body, or remove the pages from the site. Recorded 14 Dec 2026 at Main's instruction.",
+ "counts": {
+  "pages": 84,
+  "slugs": 28
+ },
+ "pages": [
+  {
+   "slug": "fail-run-online",
+   "game": "fail-run-online",
+   "language": "ar",
+   "page": "/ar/game/fail-run-online/",
+   "body_words": 0,
+   "description_chars": 15,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "fish-evolution1",
+   "game": "fish-evolution1",
+   "language": "ar",
+   "page": "/ar/game/fish-evolution1/",
+   "body_words": 0,
+   "description_chars": 14,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "hexa-stack-sort",
+   "game": "hexa-stack-sort",
+   "language": "ar",
+   "page": "/ar/game/hexa-stack-sort/",
+   "body_words": 0,
+   "description_chars": 15,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "jump-up-arcade",
+   "game": "jump-up-arcade",
+   "language": "ar",
+   "page": "/ar/game/jump-up-arcade/",
+   "body_words": 0,
+   "description_chars": 14,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "knight-bridge",
+   "game": "knight-bridge",
+   "language": "ar",
+   "page": "/ar/game/knight-bridge/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "landmine-cube",
+   "game": "landmine-cube",
+   "language": "ar",
+   "page": "/ar/game/landmine-cube/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "mini-train-io",
+   "game": "mini-train-io",
+   "language": "ar",
+   "page": "/ar/game/mini-train-io/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "ninja-vs-pirate",
+   "game": "ninja-vs-pirate",
+   "language": "ar",
+   "page": "/ar/game/ninja-vs-pirate/",
+   "body_words": 0,
+   "description_chars": 15,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "noob-baby-vs-pro-baby",
+   "game": "noob-baby-vs-pro-baby",
+   "language": "ar",
+   "page": "/ar/game/noob-baby-vs-pro-baby/",
+   "body_words": 0,
+   "description_chars": 21,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "noob-vs-bacon-jumping",
+   "game": "noob-vs-bacon-jumping",
+   "language": "ar",
+   "page": "/ar/game/noob-vs-bacon-jumping/",
+   "body_words": 0,
+   "description_chars": 21,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "nuts-and-bolts-screw-puzzle",
+   "game": "nuts-and-bolts-screw-puzzle",
+   "language": "ar",
+   "page": "/ar/game/nuts-and-bolts-screw-puzzle/",
+   "body_words": 0,
+   "description_chars": 27,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "off-the-track",
+   "game": "off-the-track",
+   "language": "ar",
+   "page": "/ar/game/off-the-track/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "portal-slingshot",
+   "game": "portal-slingshot",
+   "language": "ar",
+   "page": "/ar/game/portal-slingshot/",
+   "body_words": 0,
+   "description_chars": 16,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "princess-vs-shark",
+   "game": "princess-vs-shark",
+   "language": "ar",
+   "page": "/ar/game/princess-vs-shark/",
+   "body_words": 0,
+   "description_chars": 17,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "pro-obunga-vs-noob-and-hacker",
+   "game": "pro-obunga-vs-noob-and-hacker",
+   "language": "ar",
+   "page": "/ar/game/pro-obunga-vs-noob-and-hacker/",
+   "body_words": 0,
+   "description_chars": 29,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "room-sort-floor-plan",
+   "game": "room-sort-floor-plan",
+   "language": "ar",
+   "page": "/ar/game/room-sort-floor-plan/",
+   "body_words": 0,
+   "description_chars": 22,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "santa-gravity",
+   "game": "santa-gravity",
+   "language": "ar",
+   "page": "/ar/game/santa-gravity/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "save-the-earth-with-slaps",
+   "game": "save-the-earth-with-slaps",
+   "language": "ar",
+   "page": "/ar/game/save-the-earth-with-slaps/",
+   "body_words": 0,
+   "description_chars": 25,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "sheep-vs-wolf",
+   "game": "sheep-vs-wolf",
+   "language": "ar",
+   "page": "/ar/game/sheep-vs-wolf/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "snake-io-war",
+   "game": "snake-io-war",
+   "language": "ar",
+   "page": "/ar/game/snake-io-war/",
+   "body_words": 0,
+   "description_chars": 12,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "snowboard-game-party",
+   "game": "snowboard-game-party",
+   "language": "ar",
+   "page": "/ar/game/snowboard-game-party/",
+   "body_words": 0,
+   "description_chars": 20,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "stickman-hook-online",
+   "game": "stickman-hook-online",
+   "language": "ar",
+   "page": "/ar/game/stickman-hook-online/",
+   "body_words": 0,
+   "description_chars": 4,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "stickman-party-electric",
+   "game": "stickman-party-electric",
+   "language": "ar",
+   "page": "/ar/game/stickman-party-electric/",
+   "body_words": 0,
+   "description_chars": 23,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "the-squared",
+   "game": "the-squared",
+   "language": "ar",
+   "page": "/ar/game/the-squared/",
+   "body_words": 0,
+   "description_chars": 11,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "the-tribal-warrior-of-fortune",
+   "game": "the-tribal-warrior-of-fortune",
+   "language": "ar",
+   "page": "/ar/game/the-tribal-warrior-of-fortune/",
+   "body_words": 0,
+   "description_chars": 29,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "the-visitor",
+   "game": "the-visitor",
+   "language": "ar",
+   "page": "/ar/game/the-visitor/",
+   "body_words": 0,
+   "description_chars": 11,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "tob-vs-kov",
+   "game": "tob-vs-kov",
+   "language": "ar",
+   "page": "/ar/game/tob-vs-kov/",
+   "body_words": 0,
+   "description_chars": 10,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "water-sort-color-puzzle-game",
+   "game": "water-sort-color-puzzle-game",
+   "language": "ar",
+   "page": "/ar/game/water-sort-color-puzzle-game/",
+   "body_words": 0,
+   "description_chars": 30,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "fail-run-online",
+   "game": "fail-run-online",
+   "language": "fr",
+   "page": "/fr/game/fail-run-online/",
+   "body_words": 0,
+   "description_chars": 15,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "fish-evolution1",
+   "game": "fish-evolution1",
+   "language": "fr",
+   "page": "/fr/game/fish-evolution1/",
+   "body_words": 0,
+   "description_chars": 14,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "hexa-stack-sort",
+   "game": "hexa-stack-sort",
+   "language": "fr",
+   "page": "/fr/game/hexa-stack-sort/",
+   "body_words": 0,
+   "description_chars": 15,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "jump-up-arcade",
+   "game": "jump-up-arcade",
+   "language": "fr",
+   "page": "/fr/game/jump-up-arcade/",
+   "body_words": 0,
+   "description_chars": 14,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "knight-bridge",
+   "game": "knight-bridge",
+   "language": "fr",
+   "page": "/fr/game/knight-bridge/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "landmine-cube",
+   "game": "landmine-cube",
+   "language": "fr",
+   "page": "/fr/game/landmine-cube/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "mini-train-io",
+   "game": "mini-train-io",
+   "language": "fr",
+   "page": "/fr/game/mini-train-io/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "ninja-vs-pirate",
+   "game": "ninja-vs-pirate",
+   "language": "fr",
+   "page": "/fr/game/ninja-vs-pirate/",
+   "body_words": 0,
+   "description_chars": 15,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "noob-baby-vs-pro-baby",
+   "game": "noob-baby-vs-pro-baby",
+   "language": "fr",
+   "page": "/fr/game/noob-baby-vs-pro-baby/",
+   "body_words": 0,
+   "description_chars": 21,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "noob-vs-bacon-jumping",
+   "game": "noob-vs-bacon-jumping",
+   "language": "fr",
+   "page": "/fr/game/noob-vs-bacon-jumping/",
+   "body_words": 0,
+   "description_chars": 21,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "nuts-and-bolts-screw-puzzle",
+   "game": "nuts-and-bolts-screw-puzzle",
+   "language": "fr",
+   "page": "/fr/game/nuts-and-bolts-screw-puzzle/",
+   "body_words": 0,
+   "description_chars": 27,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "off-the-track",
+   "game": "off-the-track",
+   "language": "fr",
+   "page": "/fr/game/off-the-track/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "portal-slingshot",
+   "game": "portal-slingshot",
+   "language": "fr",
+   "page": "/fr/game/portal-slingshot/",
+   "body_words": 0,
+   "description_chars": 16,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "princess-vs-shark",
+   "game": "princess-vs-shark",
+   "language": "fr",
+   "page": "/fr/game/princess-vs-shark/",
+   "body_words": 0,
+   "description_chars": 17,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "pro-obunga-vs-noob-and-hacker",
+   "game": "pro-obunga-vs-noob-and-hacker",
+   "language": "fr",
+   "page": "/fr/game/pro-obunga-vs-noob-and-hacker/",
+   "body_words": 0,
+   "description_chars": 29,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "room-sort-floor-plan",
+   "game": "room-sort-floor-plan",
+   "language": "fr",
+   "page": "/fr/game/room-sort-floor-plan/",
+   "body_words": 0,
+   "description_chars": 22,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "santa-gravity",
+   "game": "santa-gravity",
+   "language": "fr",
+   "page": "/fr/game/santa-gravity/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "save-the-earth-with-slaps",
+   "game": "save-the-earth-with-slaps",
+   "language": "fr",
+   "page": "/fr/game/save-the-earth-with-slaps/",
+   "body_words": 0,
+   "description_chars": 25,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "sheep-vs-wolf",
+   "game": "sheep-vs-wolf",
+   "language": "fr",
+   "page": "/fr/game/sheep-vs-wolf/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "snake-io-war",
+   "game": "snake-io-war",
+   "language": "fr",
+   "page": "/fr/game/snake-io-war/",
+   "body_words": 0,
+   "description_chars": 12,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "snowboard-game-party",
+   "game": "snowboard-game-party",
+   "language": "fr",
+   "page": "/fr/game/snowboard-game-party/",
+   "body_words": 0,
+   "description_chars": 20,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "stickman-hook-online",
+   "game": "stickman-hook-online",
+   "language": "fr",
+   "page": "/fr/game/stickman-hook-online/",
+   "body_words": 0,
+   "description_chars": 4,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "stickman-party-electric",
+   "game": "stickman-party-electric",
+   "language": "fr",
+   "page": "/fr/game/stickman-party-electric/",
+   "body_words": 0,
+   "description_chars": 23,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "the-squared",
+   "game": "the-squared",
+   "language": "fr",
+   "page": "/fr/game/the-squared/",
+   "body_words": 0,
+   "description_chars": 11,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "the-tribal-warrior-of-fortune",
+   "game": "the-tribal-warrior-of-fortune",
+   "language": "fr",
+   "page": "/fr/game/the-tribal-warrior-of-fortune/",
+   "body_words": 0,
+   "description_chars": 29,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "the-visitor",
+   "game": "the-visitor",
+   "language": "fr",
+   "page": "/fr/game/the-visitor/",
+   "body_words": 0,
+   "description_chars": 11,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "tob-vs-kov",
+   "game": "tob-vs-kov",
+   "language": "fr",
+   "page": "/fr/game/tob-vs-kov/",
+   "body_words": 0,
+   "description_chars": 10,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "water-sort-color-puzzle-game",
+   "game": "water-sort-color-puzzle-game",
+   "language": "fr",
+   "page": "/fr/game/water-sort-color-puzzle-game/",
+   "body_words": 0,
+   "description_chars": 30,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "fail-run-online",
+   "game": "fail-run-online",
+   "language": "en",
+   "page": "/game/fail-run-online/",
+   "body_words": 0,
+   "description_chars": 15,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "fish-evolution1",
+   "game": "fish-evolution1",
+   "language": "en",
+   "page": "/game/fish-evolution1/",
+   "body_words": 0,
+   "description_chars": 14,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "hexa-stack-sort",
+   "game": "hexa-stack-sort",
+   "language": "en",
+   "page": "/game/hexa-stack-sort/",
+   "body_words": 0,
+   "description_chars": 15,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "jump-up-arcade",
+   "game": "jump-up-arcade",
+   "language": "en",
+   "page": "/game/jump-up-arcade/",
+   "body_words": 0,
+   "description_chars": 14,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "knight-bridge",
+   "game": "knight-bridge",
+   "language": "en",
+   "page": "/game/knight-bridge/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "landmine-cube",
+   "game": "landmine-cube",
+   "language": "en",
+   "page": "/game/landmine-cube/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "mini-train-io",
+   "game": "mini-train-io",
+   "language": "en",
+   "page": "/game/mini-train-io/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "ninja-vs-pirate",
+   "game": "ninja-vs-pirate",
+   "language": "en",
+   "page": "/game/ninja-vs-pirate/",
+   "body_words": 0,
+   "description_chars": 15,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "noob-baby-vs-pro-baby",
+   "game": "noob-baby-vs-pro-baby",
+   "language": "en",
+   "page": "/game/noob-baby-vs-pro-baby/",
+   "body_words": 0,
+   "description_chars": 21,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "noob-vs-bacon-jumping",
+   "game": "noob-vs-bacon-jumping",
+   "language": "en",
+   "page": "/game/noob-vs-bacon-jumping/",
+   "body_words": 0,
+   "description_chars": 21,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "nuts-and-bolts-screw-puzzle",
+   "game": "nuts-and-bolts-screw-puzzle",
+   "language": "en",
+   "page": "/game/nuts-and-bolts-screw-puzzle/",
+   "body_words": 0,
+   "description_chars": 27,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "off-the-track",
+   "game": "off-the-track",
+   "language": "en",
+   "page": "/game/off-the-track/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "portal-slingshot",
+   "game": "portal-slingshot",
+   "language": "en",
+   "page": "/game/portal-slingshot/",
+   "body_words": 0,
+   "description_chars": 16,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "princess-vs-shark",
+   "game": "princess-vs-shark",
+   "language": "en",
+   "page": "/game/princess-vs-shark/",
+   "body_words": 0,
+   "description_chars": 17,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "pro-obunga-vs-noob-and-hacker",
+   "game": "pro-obunga-vs-noob-and-hacker",
+   "language": "en",
+   "page": "/game/pro-obunga-vs-noob-and-hacker/",
+   "body_words": 0,
+   "description_chars": 29,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "room-sort-floor-plan",
+   "game": "room-sort-floor-plan",
+   "language": "en",
+   "page": "/game/room-sort-floor-plan/",
+   "body_words": 0,
+   "description_chars": 22,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "santa-gravity",
+   "game": "santa-gravity",
+   "language": "en",
+   "page": "/game/santa-gravity/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "save-the-earth-with-slaps",
+   "game": "save-the-earth-with-slaps",
+   "language": "en",
+   "page": "/game/save-the-earth-with-slaps/",
+   "body_words": 0,
+   "description_chars": 25,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "sheep-vs-wolf",
+   "game": "sheep-vs-wolf",
+   "language": "en",
+   "page": "/game/sheep-vs-wolf/",
+   "body_words": 0,
+   "description_chars": 13,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "snake-io-war",
+   "game": "snake-io-war",
+   "language": "en",
+   "page": "/game/snake-io-war/",
+   "body_words": 0,
+   "description_chars": 12,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "snowboard-game-party",
+   "game": "snowboard-game-party",
+   "language": "en",
+   "page": "/game/snowboard-game-party/",
+   "body_words": 0,
+   "description_chars": 20,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "stickman-hook-online",
+   "game": "stickman-hook-online",
+   "language": "en",
+   "page": "/game/stickman-hook-online/",
+   "body_words": 0,
+   "description_chars": 4,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "stickman-party-electric",
+   "game": "stickman-party-electric",
+   "language": "en",
+   "page": "/game/stickman-party-electric/",
+   "body_words": 0,
+   "description_chars": 23,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "the-squared",
+   "game": "the-squared",
+   "language": "en",
+   "page": "/game/the-squared/",
+   "body_words": 0,
+   "description_chars": 11,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "the-tribal-warrior-of-fortune",
+   "game": "the-tribal-warrior-of-fortune",
+   "language": "en",
+   "page": "/game/the-tribal-warrior-of-fortune/",
+   "body_words": 0,
+   "description_chars": 29,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "the-visitor",
+   "game": "the-visitor",
+   "language": "en",
+   "page": "/game/the-visitor/",
+   "body_words": 0,
+   "description_chars": 11,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "tob-vs-kov",
+   "game": "tob-vs-kov",
+   "language": "en",
+   "page": "/game/tob-vs-kov/",
+   "body_words": 0,
+   "description_chars": 10,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  },
+  {
+   "slug": "water-sort-color-puzzle-game",
+   "game": "water-sort-color-puzzle-game",
+   "language": "en",
+   "page": "/game/water-sort-color-puzzle-game/",
+   "body_words": 0,
+   "description_chars": 30,
+   "noindex_hold": true,
+   "recorded": "2026-12-14"
+  }
+ ]
+}
