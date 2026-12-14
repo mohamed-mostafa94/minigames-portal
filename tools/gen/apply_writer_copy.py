@@ -110,7 +110,15 @@ def parse_html(text):
         art, faq = (body[:m.start()], body[m.end():]) if m else (body, "")
         # The marker is a heading, so it becomes one: "### أسئلة" was reaching the visitor as
         # text, and dropping it silently would leave the FAQ block with no title at all.
-        faq_head = '<h2 class="sec">%s</h2>' % esc(m.group(0).lstrip("#").strip()) if m else ""
+        if m:
+            marker = m.group(0).strip()
+            # The marker can arrive two ways: "### أسئلة" (markdown) or "<h2>أسئلة</h2>" (HTML).
+            # Taking the HTML form whole and escaping it put the tag itself in front of the
+            # reader as text, so the heading is stripped to its words first.
+            inner = re.sub(r"^<h2[^>]*>|</h2>$", "", marker, flags=re.I).strip() if marker.lower().startswith("<h2") else marker.lstrip("#").strip()
+            faq_head = '<h2 class="sec">%s</h2>' % esc(inner)
+        else:
+            faq_head = ""
         art = re.sub(r"^\s*-{3,}\s*$", "", art, flags=re.M)
         art = re.sub(r"<h1>(.*?)</h1>", r'<h2 class="sec">\1</h2>', art, flags=re.S)
         art = art.replace("<h2>", '<h2 class="sec">')
