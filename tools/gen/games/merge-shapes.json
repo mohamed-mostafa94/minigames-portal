@@ -1,0 +1,307 @@
+{
+ "slug": "merge-shapes",
+ "name": "Merge Shapes",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  1128,
+  615
+ ],
+ "embed": "https://html5.gamemonetize.co/0rut1vdlbv6lkwndv3qn73u6lo5ijuxh/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/merge-shapes-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/merge-shapes-240.webp",
+  "120": "/assets/icons/v2/merge-shapes-120.webp"
+ },
+ "lede": {
+  "en": "Merge Shapes is a tile-merging puzzle: join matching blocks to push each shape from outline to cutout to full colour, then collect it. Landscape, free in the browser, no download.",
+  "ar": "Merge Shapes لعبة دمج بلاطات: اوصل البلاطات المتشابهة لينتقل الشكل من إطار إلى ظلّ إلى شكل ملوّن، ثم يُجمع. أفقية التصميم، ومجانًا في المتصفح بلا تحميل.",
+  "fr": "Merge Shapes est un puzzle de fusion de tuiles : reliez les blocs identiques pour faire passer chaque forme du contour au calque puis à la couleur, avant de la collectionner. Format paysage, gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Mouse or touch",
+   "Drag a block to select it, then tap the matching block next to it to merge the two. In our test a plain click did nothing and a real drag was needed first."
+  ],
+  "ar": [
+   "الفأرة أو اللمس",
+   "اسحب البلاطة لتختارها، ثم اضغط البلاطة المتشابهة المجاورة لتدمج الاثنتين. في تجربتنا لم تفعل الضغطة وحدها شيئًا، ولم تعمل إلا بعد سحب حقيقي."
+  ],
+  "fr": [
+   "Souris ou tactile",
+   "Faites glisser un bloc pour le sélectionner, puis touchez le bloc identique voisin pour fusionner les deux. Dans notre essai, un simple clic ne faisait rien : il fallait un vrai glissement."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Merge Shapes: merge matching blocks into colour | Box Games",
+   "description": "Join matching tiles so each shape evolves from outline to cutout to colour, then collect it before the moves run out. Free in the browser, landscape, no download."
+  },
+  "ar": {
+   "title": "Merge Shapes: ادمج البلاطات المتشابهة حتى تكتمل الألوان | Box Games",
+   "description": "اوصل البلاطات المتشابهة لينتقل الشكل من إطار إلى ظلّ إلى شكل ملوّن ثم يُجمع، قبل أن تنفد الحركات. مجانًا في المتصفح، تصميم أفقي، وبلا تحميل."
+  },
+  "fr": {
+   "title": "Merge Shapes : fusionner les blocs identiques jusqu'à la couleur | Box Games",
+   "description": "Reliez les tuiles identiques pour que chaque forme passe du contour au calque puis à la couleur, et collectionnez-la avant la fin des coups. Gratuit dans le navigateur, en paysage."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Merge Shapes",
+    "p": [
+     "لعبة ألغاز على لوح. على الشاشة صفوف من بلاطات مربّعة، على كل بلاطة رسم شكل واحد، والمطلوب أن تصل البلاطات المتشابهة ببعضها. كل مرة تصل فيها بلاطتين متشابهتين يتقدّم الشكل مرحلة: من إطار خارجي فقط، إلى ظلّ أسود مصمت، إلى شكل ملوّن كامل، وبعد المرحلة الثالثة يُجمع الشكل ويُحسب في هدف المرحلة. اللعبة أفقية التصميم، ومقاسها الرسمي عند ناشرها 1128×615، وتعمل في المتصفح بلا تحميل ولا حساب. من يحبّ ألعاب الدمج مثل 2048 سيتعرّف على الفكرة، لكن القاعدة هنا ليست جمع رقمين في رقم أكبر، بل جمع شكلين متشابهين ليتقدّم الشكل نفسه خطوة في سلّم تطوّره."
+    ]
+   },
+   {
+    "h2": "ناشرها وتفاصيلها",
+    "p": [
+     "الناشر هو Rocketship Studios LLP، ونُشرت اللعبة على GameMonetize في 9 أبريل 2024. وصفحة الناشر مكتوب عليها Mobile Ready: Yes أي أن اللعبة تعمل على الهاتف. وصف الناشر نفسه: اوصل البلاطات المتشابهة لتطوّرها؛ كل شكل يتطوّر من إطار إلى ظلّ إلى شكل ملوّن، وعندما يصل إلى الشكل الملوّن يُجمع؛ راقب الهدف واجمع كل ما يطلبه المستوى حتى تُتمّه. والمقاس المعلن 1128×615، أي تصميم أفقي عريض، وهذا مناسب للحاسوب أكثر من الهاتف، وإن كان الناشر يذكر أنها تعمل على الهاتف أيضًا."
+    ]
+   },
+   {
+    "h2": "أول دقيقة في اللعبة",
+    "p": [
+     "أول ما تُفتح اللعبة يظهر إعلان تمهيدي واحد يغلق نفسه من دون ضغط منّا، ثم تظهر اللوحة. في أعلى اليسار عدّاد Moves يبدأ من 16، وفي أعلى اليمين زرّان دائريان: ترس بنفسجي للإعدادات، وسهم أزرق لإعادة المرحلة. على اليسار شريط رأسي وردي فيه رسم بطة صفراء وتحتها الرقم 1، وهذا هو هدف المرحلة: بطة واحدة يجب جمعها. في وسط الشاشة ثلاث بلاطات مربّعة خضراء، على كل واحدة رسم بطة سوداء بإطار فقط، ويد مرسومة تشير إلى البلاطة الأولى، وفي أسفل الشاشة شريط أسود مكتوب عليه tap on matching blocks to merge them أي اضغط البلاطات المتشابهة لتدمجها. عنوان الشاشة في الأعلى هو Tutorial، أي أن هذه أول مرحلة تعليمية."
+    ]
+   },
+   {
+    "h2": "كيف تُلعب الحركة",
+    "p": [
+     "اللعبة لا تستجيب لضغطة واحدة في البداية: جرّبنا الضغط على البلاطة فلم يحدث شيء، ولم يتغيّر عدّاد الحركات. الذي نجح هو سحب حقيقي بمؤشّر الفأرة: نضغط على البلاطة الوسطى ونسحبها مسافة قصيرة، فتظهر حولها إطار أخضر فاتح سميك يعني أنها صارت مختارة. بعدها نضغط البلاطة المجاورة المتشابهة، فتُدمج الاثنتان: يظهر غبار أبيض في موضعهما، وتتحوّل البلاطة الباقية إلى ظلّ أسود مصمت للبطة، وينزل عدّاد الحركات من 16 إلى 15. أي أن كل دمج يكلّف خطوة واحدة من الرصيد، والدمج نفسه يتقدّم بالشكل مرحلة واحدة في سلّم التطوّر."
+    ]
+   },
+   {
+    "h2": "قراءة الشاشة",
+    "p": [
+     "أربعة عناصر تكفي لفهم اللوحة. عدّاد Moves في أعلى اليسار هو رصيد الحركات: كل دمج ينقصه واحدًا، وحين يصل إلى صفر ينتهي المستوى، فالمهم أن تصل إلى الهدف قبل أن ينفد الرصيد. الشريط الوردي على اليسار هو قائمة الهدف: يرسم الشكل المطلوب ويكتب تحته الرقم الذي يجب جمعه، وهو هنا بطة واحدة. الترس البنفسجي يفتح الإعدادات، والسهم الأزرق يعيد المرحلة من أولها. والشريط الأسود في أسفل الشاشة يشرح الخطوة الحالية بالكلمات، وهو الذي يخبرك في البداية بما يجب فعله."
+    ]
+   },
+   {
+    "h2": "مراحل تطوّر الشكل",
+    "p": [
+     "الفكرة الأساسية في اللعبة أن الشكل لا يُجمع من أول دمج. حسب وصف الناشر، لكل شكل ثلاث مراحل: إطار فقط، ثم ظلّ أو قالب مصمت، ثم شكل ملوّن كامل، وعند الوصول إلى المرحلة الثالثة يُجمع الشكل ويُحسب في الهدف. وهذا ما رأيناه فعليًا في الخطوة الأولى: البلاطات في المرحلة التعليمية كانت رسومًا بإطار أسود فقط، وبعد الدمج صارت البلاطة الباقية ظلًّا أسود مصمتًا، أي أنها انتقلت من المرحلة الأولى إلى الثانية. المرحلة الثالثة، أي الشكل الملوّن ثم الجمعه، لم نصل إليها في تجربتنا، لأن المرحلة التعليمية تطلب دمجًا واحدًا فقط للانتقال."
+    ]
+   },
+   {
+    "h2": "الإعلانات",
+    "p": [
+     "رأينا إعلانًا تمهيديًا واحدًا عند فتح اللعبة، وأغلق نفسه بعد ثوانٍ من دون ضغط منّا، ثم ظهرت اللوحة مباشرة. لم يظهر أي إعلان آخر بين الدخول إلى اللوحة وأول حركة، ولا في أثناء المرحلة التعليمية. هذا مهم عندنا لأن كثيرًا من ألعاب الشبكة نفسها تضع إعلانًا قبل القائمة وإعلانًا آخر قبل اللعب، وهذه اللعبة اكتفت بإعلان واحد في البداية. لم نلعب مراحل متقدّمة، فلا نعرف إن كانت تظهر إعلانات بين المراحل أو عند نهاية المستوى."
+    ]
+   },
+   {
+    "h2": "على الحاسوب وعلى الهاتف",
+    "p": [
+     "اللعبة مصمّمة أفقيًا بمقاس 1128×615، فتملأ نافذة المتصفح على الحاسوب بشكل طبيعي وتُظهر البلاطات بحجم مريح. على الهاتف تحتاج أن تُمسك الجهاز بالعرض، وإن فتحتها بالطول فستظهر صغيرة في وسط الشاشة. الناشر يكتب أن اللعبة تعمل على الهاتف، لكننا لم نجرّبها بلمس حقيقي على شاشة هاتف، وكل ما جرّبناه كان بالفأرة على الحاسوب. من يلعب على الهاتف ويجد البلاطات صغيرة يمكنه تكبير الصفحة قليلًا."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألعاب الألغاز الهادئة التي تُفهم في نصف دقيقة: قاعدة واحدة، ولوح صغير، وهدف واضح في جانب الشاشة، ورصيد حركات يجعل كل خطوة محسوبة. لا مؤقّت ولا سرعة ولا خصم، والفشل الوحيد هو نفاد الحركات قبل تحقيق الهدف. المستويات تتدرّج بإضافة أشكال وأهداف أكثر، ومن يحب ألعاب الدمج القائمة على التخطيط سيجد فيها ما يبحث عنه. وهي مجانية بالكامل، ولا تحتاج تحميلًا ولا حسابًا."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبناه",
+    "p": [
+     "جرّبنا اللعبة في المتصفح على نسخة الناشر نفسها: فتحناها، مرّ إعلان تمهيدي واحد أغلق نفسه، وظهرت اللوحة التعليمية بعدّاد 16 حركة وثلاث بلاطات بطة وهدف بطة واحدة. ضغطنا البلاطة فلم يحدث شيء، ثم سحبناها بمؤشّر الفأرة فظهر إطار أخضر حولها، ثم ضغطنا البلاطة المجاورة فتمّ الدمج وظهر الغبار ونزل العدّاد إلى 15 وتحوّلت البلاطة إلى ظلّ مصمت. لم نُكمل المرحلة التعليمية إلى نهايتها، ولم نصل إلى مرحلة الشكل الملوّن ولا إلى الجمع، ولم نرَ مستوى عاديًا بأشكال متعدّدة، ولم نجرّب الإعدادات ولا إعادة المرحلة، ولم نجرّب اللمس على هاتف. كل ما ورد عن مراحل التطوّر وهدف المستوى مأخوذ من صفحة الناشر، وكل ما ورد عن الشاشات والحركات مأخوذ مما رأيناه بأنفسنا."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Merge Shapes is",
+    "p": [
+     "A puzzle played on a board of square tiles, each carrying one drawn shape, where the job is to join matching tiles together. Every time two matching tiles meet, the shape moves up one stage: from a bare outline, to a solid black cutout, to a full-colour shape, and after the third stage the shape is collected and counted towards the level's goal. The design is landscape, 1128x615 at the publisher, and it runs in the browser with no download and no account. Anyone who knows 2048 will recognise the shape of the idea, except that here you are not adding two numbers into a bigger one: you are joining two copies of a shape so that the shape itself climbs its own ladder."
+    ]
+   },
+   {
+    "h2": "Who makes it",
+    "p": [
+     "The publisher is Rocketship Studios LLP, and the game went up on GameMonetize on 9 April 2024. The publisher's page marks it Mobile Ready: Yes, so it is offered as a phone game as well as a desktop one. The publisher's own description says to connect similar tiles to evolve them, that each shape evolves from outline to cutout to a colourful shape, that a shape is collected once it reaches the colourful stage, and that you should watch the goal and collect everything the level asks for in order to finish it. The stated size is 1128x615, a wide landscape frame, which suits a computer screen more naturally than a phone held upright."
+    ]
+   },
+   {
+    "h2": "The first minute",
+    "p": [
+     "Opening the game shows one pre-roll ad that closes itself without a click from us, and then the board appears. Top left sits a Moves counter starting at 16. Top right holds two round buttons: a purple gear for settings and a blue arrow that restarts the level. Down the left side runs a pink vertical panel holding a drawing of a yellow rubber duck with the number 1 beneath it, which is the goal for this level: collect one duck. In the middle of the screen stand three green square tiles, each printed with a black outline drawing of a rubber duck, a drawn hand pointing at the first one, and along the bottom a black bar reading tap on matching blocks to merge them. The heading at the top says Tutorial, so this is a teaching level."
+    ]
+   },
+   {
+    "h2": "How a move works",
+    "p": [
+     "The game does not answer a single click at the start. We clicked a tile and nothing happened: no selection, no change in the counter. What worked was a real pointer drag. Pressing on the middle tile and moving a short distance put a thick bright-green outline around it, meaning it was selected. Tapping the matching tile beside it then merged the two: a puff of white dust appeared where they met, the surviving tile turned into a solid black cutout of the duck, and the Moves counter dropped from 16 to 15. So each merge costs one move from the budget, and each merge carries the shape one stage further along its evolution."
+    ]
+   },
+   {
+    "h2": "Reading the board",
+    "p": [
+     "Four things on the screen tell you everything. The Moves counter top left is the budget: every merge takes one off it, and when it hits zero the level is over, so the whole game is about reaching the goal before the budget runs dry. The pink panel down the left is the goal list: it draws the shape you need and prints the number you must collect, which here is one duck. The purple gear opens settings and the blue arrow restarts the level from the beginning. The black bar along the bottom explains the current step in words, and at the start it is what tells you what to do."
+    ]
+   },
+   {
+    "h2": "The three stages of a shape",
+    "p": [
+     "The point of the game is that a shape is not collected on the first merge. According to the publisher, every shape has three stages: outline only, then a solid cutout, then a fully coloured shape, and once it reaches the third stage it is collected and counted towards the goal. That is what we saw in the first step: the tiles in the tutorial were black outline drawings, and after the merge the surviving tile was a solid black cutout, so it had moved from the first stage to the second. We did not reach the coloured stage or the collection itself in our test, because the tutorial asks for a single merge."
+    ]
+   },
+   {
+    "h2": "Ads",
+    "p": [
+     "We saw one pre-roll ad when the game opened, and it closed itself after a few seconds without any click from us; the board came up straight after. No other ad appeared between arriving at the board and the first move, and none during the tutorial. That matters to us because plenty of games on the same network put one ad in front of the menu and another in front of play, while this one stopped at a single opening ad. We did not play later levels, so we cannot say whether ads appear between levels or at the end of one."
+    ]
+   },
+   {
+    "h2": "On a computer and on a phone",
+    "p": [
+     "The game is built landscape at 1128x615, so on a computer it fills the browser window and the tiles read at a comfortable size. On a phone it wants the handset turned sideways; held upright it will sit small in the middle of the screen. The publisher marks it mobile ready, but we did not test real touch input on a phone screen: everything we played was with a mouse on a desktop. Anyone playing on a phone who finds the tiles small can zoom the page in a little."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes calm puzzles that make sense in half a minute: one rule, a small board, a clear goal in the corner, and a move budget that makes every step count. There is no timer, no speed and no opponent, and the only way to fail is to run out of moves before the goal is met. Levels add shapes and goals as they go, and anyone who enjoys planning merges will find what they are after. It is free, with no download and no account."
+    ]
+   },
+   {
+    "h2": "What we tested and what we did not",
+    "p": [
+     "We played it in the browser on the publisher's own build: opened it, let one pre-roll close itself, and reached the tutorial board with a counter at 16 moves, three duck tiles and a goal of one duck. Clicking a tile did nothing; dragging it with the mouse pointer put a green outline around it; tapping the neighbouring tile merged them, threw up dust, took the counter to 15 and turned the tile into a solid cutout. We did not finish the tutorial, did not reach the coloured stage or a collection, did not see a regular level with several shapes, did not open the settings or restart, and did not try touch on a phone. Everything about the evolution stages and the level goal comes from the publisher's page; everything about the screens and the moves comes from what we saw ourselves."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Merge Shapes",
+    "p": [
+     "Un puzzle sur un plateau de tuiles carrées, chacune portant un dessin, où il faut relier les tuiles identiques. Chaque fois que deux tuiles identiques se rejoignent, la forme monte d'un cran : du simple contour, au calque noir plein, puis à la forme entièrement colorée, et après ce troisième stade la forme est collectionnée et comptée pour l'objectif du niveau. Le format est paysage, 1128x615 chez l'éditeur, et le jeu tourne dans le navigateur sans téléchargement ni compte. Qui connaît 2048 reconnaîtra l'idée, sauf qu'ici on n'additionne pas deux nombres en un plus grand : on réunit deux exemplaires d'une forme pour que la forme elle-même grimpe son échelle."
+    ]
+   },
+   {
+    "h2": "Qui le publie",
+    "p": [
+     "L'éditeur est Rocketship Studios LLP, et le jeu est paru sur GameMonetize le 9 avril 2024. La page de l'éditeur l'indique Mobile Ready : Yes, donc il est proposé pour téléphone autant que pour ordinateur. La description de l'éditeur dit de relier les tuiles semblables pour les faire évoluer, que chaque forme passe du contour au calque puis à une forme colorée, qu'une forme est collectionnée dès qu'elle atteint le stade coloré, et qu'il faut surveiller l'objectif et réunir tout ce que le niveau demande pour le terminer. La taille annoncée est 1128x615, un cadre large, plus naturel sur un écran d'ordinateur que sur un téléphone tenu droit."
+    ]
+   },
+   {
+    "h2": "La première minute",
+    "p": [
+     "À l'ouverture, une publicité d'attente s'affiche et se ferme d'elle-même, sans clic de notre part, puis le plateau apparaît. En haut à gauche, un compteur Moves qui démarre à 16. En haut à droite, deux boutons ronds : un engrenage violet pour les réglages et une flèche bleue qui relance le niveau. Sur le côté gauche court un panneau vertical rose avec un canard en caoutchouc jaune et le chiffre 1 en dessous : c'est l'objectif du niveau, réunir un canard. Au milieu se tiennent trois tuiles carrées vertes, chacune imprimée d'un canard au contour noir, une main dessinée pointant la première, et en bas une barre noire qui affiche tap on matching blocks to merge them. Le titre en haut indique Tutorial : c'est un niveau d'apprentissage."
+    ]
+   },
+   {
+    "h2": "Comment se joue un coup",
+    "p": [
+     "Le jeu ne répond pas à un simple clic au départ. Nous avons cliqué une tuile sans que rien ne se passe : pas de sélection, pas de compteur qui bouge. Ce qui a marché, c'est un vrai glissement du pointeur. Appuyer sur la tuile du milieu et la déplacer un peu a dessiné autour d'elle un contour vert vif et épais, signe qu'elle était sélectionnée. Toucher ensuite la tuile identique voisine a fusionné les deux : un nuage de poussière blanche est apparu, la tuile restante est devenue un calque noir plein du canard, et le compteur est descendu de 16 à 15. Chaque fusion coûte donc un coup sur le budget, et chaque fusion fait monter la forme d'un stade."
+    ]
+   },
+   {
+    "h2": "Lire l'écran",
+    "p": [
+     "Quatre éléments suffisent à comprendre le plateau. Le compteur Moves en haut à gauche est le budget : chaque fusion en retire un, et à zéro le niveau s'arrête, donc tout le jeu consiste à atteindre l'objectif avant la fin du budget. Le panneau rose à gauche est la liste d'objectifs : il dessine la forme demandée et imprime le nombre à réunir, ici un canard. L'engrenage violet ouvre les réglages et la flèche bleue relance le niveau depuis le début. La barre noire en bas explique l'étape en cours avec des mots, et c'est elle qui vous dit quoi faire au départ."
+    ]
+   },
+   {
+    "h2": "Les trois stades d'une forme",
+    "p": [
+     "Tout l'intérêt du jeu est qu'une forme ne se collectionne pas à la première fusion. Selon l'éditeur, chaque forme passe par trois stades : contour seul, puis calque plein, puis forme entièrement colorée, et une fois le troisième atteint elle est collectionnée et comptée pour l'objectif. C'est bien ce que nous avons vu à la première étape : les tuiles du tutoriel étaient des dessins au contour noir, et après la fusion la tuile restante était un calque noir plein, donc passée du premier stade au deuxième. Nous n'avons atteint ni le stade coloré ni la collecte pendant notre essai, car le tutoriel ne demande qu'une seule fusion."
+    ]
+   },
+   {
+    "h2": "La publicité",
+    "p": [
+     "Nous avons vu une publicité d'attente à l'ouverture, fermée d'elle-même au bout de quelques secondes sans clic de notre part ; le plateau est arrivé juste après. Aucune autre publicité n'est apparue entre l'arrivée sur le plateau et le premier coup, ni pendant le tutoriel. Cela compte pour nous, car beaucoup de jeux du même réseau placent une publicité devant le menu puis une autre devant le jeu, alors que celui-ci s'arrête à une seule publicité d'ouverture. Nous n'avons pas joué de niveaux suivants : nous ne pouvons pas dire si des publicités apparaissent entre les niveaux ou à la fin d'un niveau."
+    ]
+   },
+   {
+    "h2": "Sur ordinateur et sur téléphone",
+    "p": [
+     "Le jeu est conçu en paysage, 1128x615 : sur ordinateur il remplit la fenêtre du navigateur et les tuiles restent confortables. Sur téléphone, il demande l'appareil tourné sur le côté ; tenu droit, il occupe une petite zone au milieu de l'écran. L'éditeur l'indique prêt pour le mobile, mais nous n'avons pas testé le tactile sur un écran de téléphone : tout ce que nous avons joué l'a été à la souris sur un ordinateur. Sur téléphone, si les tuiles paraissent petites, le zoom du navigateur aide un peu."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime les puzzles calmes qui se comprennent en trente secondes : une règle, un petit plateau, un objectif clair dans un coin et un budget de coups qui donne du poids à chaque geste. Pas de chronomètre, pas de vitesse, pas d'adversaire, et la seule façon de perdre est de manquer de coups avant l'objectif. Les niveaux ajoutent des formes et des objectifs, et qui aime planifier ses fusions y trouvera son compte. C'est gratuit, sans téléchargement ni compte."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons testé et ce que nous n'avons pas testé",
+    "p": [
+     "Nous y avons joué dans le navigateur sur la version de l'éditeur : ouverture, une publicité d'attente qui se ferme seule, puis le plateau du tutoriel avec un compteur à 16 coups, trois tuiles canard et un objectif d'un canard. Un clic sur une tuile ne faisait rien ; un glissement du pointeur a dessiné un contour vert autour d'elle ; toucher la tuile voisine les a fusionnées, avec de la poussière, le compteur passé à 15 et la tuile devenue calque plein. Nous n'avons pas terminé le tutoriel, ni atteint le stade coloré ou une collecte, ni vu un niveau ordinaire avec plusieurs formes, ni ouvert les réglages ou relancé le niveau, ni essayé le tactile sur téléphone. Tout ce qui concerne les stades d'évolution et l'objectif vient de la page de l'éditeur ; tout ce qui concerne les écrans et les coups vient de ce que nous avons vu."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Merge Shapes free?",
+    "Yes. It plays free in the browser on Box Games, with no download and no account."
+   ],
+   [
+    "What are the controls?",
+    "Drag a block to select it, then tap the matching block beside it. In our test a plain click did nothing and a real drag was needed first."
+   ],
+   [
+    "How does a shape get collected?",
+    "According to the publisher each shape goes from outline to cutout to full colour, and is collected once it reaches the coloured stage."
+   ],
+   [
+    "Does an ad play before the game?",
+    "One pre-roll ad plays and closes itself before the board appears. In our test nothing else appeared before the first move."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher marks it mobile ready, but the design is landscape at 1128x615, so a phone needs turning sideways. We tested with a mouse on a desktop."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Merge Shapes مجانية؟",
+    "نعم، تُلعب مجانًا في المتصفح على Box Games بلا تحميل وبلا حساب."
+   ],
+   [
+    "ما التحكم فيها؟",
+    "اسحب البلاطة لتختارها ثم اضغط البلاطة المتشابهة المجاورة. في تجربتنا لم تفعل الضغطة وحدها شيئًا، ولم تعمل إلا بعد سحب حقيقي."
+   ],
+   [
+    "كيف يُجمع الشكل؟",
+    "حسب الناشر يمرّ كل شكل بثلاث مراحل: إطار، ثم ظلّ مصمت، ثم شكل ملوّن، ويُجمع عند وصوله إلى المرحلة الملوّنة."
+   ],
+   [
+    "هل يظهر إعلان قبل اللعب؟",
+    "يظهر إعلان تمهيدي واحد ويغلق نفسه قبل ظهور اللوحة، ولم يظهر شيء آخر قبل أول حركة في تجربتنا."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "ناشرها يكتب أنها تعمل على الهاتف، لكن تصميمها أفقي بمقاس 1128×615 فيحتاج الهاتف أن يُمسك بالعرض. جرّبناها بالفأرة على الحاسوب."
+   ]
+  ],
+  "fr": [
+   [
+    "Merge Shapes est-il gratuit ?",
+    "Oui. Il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Quelles sont les commandes ?",
+    "Faites glisser un bloc pour le sélectionner, puis touchez le bloc identique à côté. Dans notre essai, un simple clic ne faisait rien : il fallait un vrai glissement."
+   ],
+   [
+    "Comment une forme est-elle collectionnée ?",
+    "Selon l'éditeur, chaque forme passe du contour au calque puis à la couleur, et elle est collectionnée dès qu'elle atteint le stade coloré."
+   ],
+   [
+    "Y a-t-il une publicité avant le jeu ?",
+    "Une publicité d'attente s'affiche et se ferme d'elle-même avant le plateau. Dans notre essai, rien d'autre n'est apparu avant le premier coup."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur l'indique prêt pour le mobile, mais le format est paysage en 1128x615 : il faut tourner le téléphone. Nous avons testé à la souris sur ordinateur."
+   ]
+  ]
+ },
+ "notes": "Facts from real play on the GameMonetize embed (14 Dec 2026, id 0rut1vdlbv6lkwndv3qn73u6lo5ijuxh): one self-closing pre-roll, then the Tutorial board with Moves 16, a pink left panel showing a yellow duck and the number 1 (level goal), three green tiles each with a black outline duck, a drawn hand on the first tile, and a bottom bar reading 'tap on matching blocks to merge them'; purple settings gear and blue restart arrow top right. A plain click did nothing; a real pointer drag selected the middle tile (thick green outline) and tapping the neighbour merged them (white dust, survivor became a solid black cutout duck, Moves 16 to 15). Publisher Rocketship Studios LLP, published 9 Apr 2024, size 1128x615, Mobile Ready: Yes. Did not finish the tutorial, did not reach the coloured/collected stage, did not test touch."
+}
