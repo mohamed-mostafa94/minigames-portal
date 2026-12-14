@@ -57,7 +57,15 @@ def set_robots(path, value):
 
 
 def earned(slug):
-    """True when the page passes the content gate in every language it is published in."""
+    """True when the page passes the content gate in every language it is published in.
+
+    A page recorded in word_debt or missing_lang_debt passes the *push* gate so that a technical
+    change can ship, but it has not earned indexing: the debt is a licence to touch the page, not
+    a licence to show it. Without this the 31 empty shells went from noindex to index the day the
+    debt lists were added.
+    """
+    if (preflight.word_debt().get(slug) or preflight.missing_lang_debt().get(slug)):
+        return False
     for lang in LANGS:
         # asked as a published page, so a hidden page cannot earn the flag by being hidden:
         # the figure rule it is exempt from while hidden is the one this decides on
