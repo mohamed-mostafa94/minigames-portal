@@ -33,5 +33,29 @@
   "thumbnail": "https://i.ytimg.com/vi/LFoe8yP-qEQ/maxresdefault.jpg",
   "upload_date": "2026-12-13",
   "duration": "PT7M19S"
+ },
+ "block-puzzle-2026": {
+  "title": {
+   "en": "Block Puzzle – Real Gameplay, No Commentary | Box Games",
+   "ar": "Block Puzzle – Real Gameplay, No Commentary | Box Games",
+   "fr": "Block Puzzle – Real Gameplay, No Commentary | Box Games"
+  },
+  "embed_url": "https://www.youtube.com/embed/8m4tu4gY6Ww",
+  "content_url": "https://www.youtube.com/watch?v=8m4tu4gY6Ww",
+  "thumbnail": "https://i.ytimg.com/vi/8m4tu4gY6Ww/maxresdefault.jpg",
+  "upload_date": "2026-12-13",
+  "duration": "PT7M3S"
+ },
+ "box-games-jawahir": {
+  "title": {
+   "en": "Jawahir 2026 - Match 3 Gem Gameplay (Full Game, No Commentary)",
+   "ar": "Jawahir 2026 - Match 3 Gem Gameplay (Full Game, No Commentary)",
+   "fr": "Jawahir 2026 - Match 3 Gem Gameplay (Full Game, No Commentary)"
+  },
+  "embed_url": "https://www.youtube.com/embed/6bGz6xdykXk",
+  "content_url": "https://www.youtube.com/watch?v=6bGz6xdykXk",
+  "thumbnail": "https://i.ytimg.com/vi/6bGz6xdykXk/maxresdefault.jpg",
+  "upload_date": "2026-12-14",
+  "duration": "PT5M5S"
  }
 }
