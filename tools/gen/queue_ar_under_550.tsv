@@ -15,3 +15,10 @@ box-games-sudoku	102	116	448	thin-family-hold
 block-puzzle-2026	113	164	437	thin-family-hold
 2048	138	158	412	thin-family-hold
 snake-2026	145	186	405	thin-family-hold
+
+# Structural check (the slime-color class), run 14 Dec: compare paragraph counts per section
+# between game/<slug>/index.html and ar/game/<slug>/index.html, article to </main>, h2 split.
+# 11 pages had English with more structure. Fixed the Arabic on 9 of them (kobadoo-shapes,
+# super-chains, dd-blocky, tic-tac-toe-mania, poly-art, good-flower-master, cubica,
+# nuts-bolts-wood-screw-puzzle, ball-sort-puzzle-game). balloon-slicer and magic-15-puzzle
+# differ in section shape but carry the same content; leave them.
