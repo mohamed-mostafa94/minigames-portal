@@ -2,7 +2,7 @@
  "slug": "mini-huggy-2-player",
  "name": "Mini Huggy - 2 Player",
  "publisher": "GameMonetize",
- "category": "Two Player",
+ "category": "two-player",
  "platform": "Phone and computer",
  "player_size": [
   800,
@@ -16,7 +16,8 @@
  },
  "lede": {
   "en": "Mini Huggy - 2 Player is a two-player run through a scary forest: Huggy Wuggy and his girlfriend cross a jungle full of zombies and traps, collect gold for costumes, and both have to reach the door with the key. Free in the browser at 800 by 600, played on one keyboard with WASD and the arrow keys.",
-  "fr": "Mini Huggy - 2 Player est une course à deux dans une forêt inquiétante : Huggy Wuggy et sa compagne traversent une jungle pleine de zombies et de pièges, ramassent de l'or pour des costumes, et doivent tous les deux atteindre la porte avec la clé. Gratuit dans le navigateur en 800 sur 600, à deux sur un seul clavier avec WASD et les flèches."
+  "fr": "Mini Huggy - 2 Player est une course à deux dans une forêt inquiétante : Huggy Wuggy et sa compagne traversent une jungle pleine de zombies et de pièges, ramassent de l'or pour des costumes, et doivent tous les deux atteindre la porte avec la clé. Gratuit dans le navigateur en 800 sur 600, à deux sur un seul clavier avec WASD et les flèches.",
+  "ar": "Mini Huggy - 2 Player جري للاعبين في غابة مرعبة: هَغي وُغي وصاحبته بيمشوا مع بعض في غابة فيها زومبي وفخاخ، بيجمعوا الذهب للأزياء، ولازم الاتنين يوصلوا للباب بالمفتاح. مجانية في المتصفح بإطار 800 في 600، على كيبورد واحد بـWASD والأسهم."
  },
  "controls": {
   "en": [
@@ -26,6 +27,10 @@
   "fr": [
    "WASD et les flèches, un jeu pour chacun",
    "L'éditeur donne trois lignes : on joue avec WASD et les flèches, le contrôle tactile est disponible sur mobile, et le double saut est disponible. Rien d'autre n'est nommé : les deux joueurs partagent donc un seul clavier, l'un sur WASD et l'autre sur les flèches."
+  ],
+  "ar": [
+   "WASD وأسهم الكيبورد، مجموعة لكل لاعب",
+   "الناشر بيكتب تلات سطور: اللعب بـWASD وأسهم الكيبورد، والتحكم باللمس متاح على الموبايل، والقفز المزدوج متاح. مفيش غيرهم، فاللاعبين بيتشاركوا كيبورد واحد، واحد على WASD وواحد على الأسهم."
   ]
  },
  "meta": {
@@ -36,6 +41,10 @@
   "fr": {
    "title": "Mini Huggy - 2 Player : deux joueurs, une forêt, une clé | Box Games",
    "description": "Une course à deux dans une jungle de zombies et de pièges : ramassez l'or pour des costumes, trouvez la clé et arrivez tous les deux à la porte. 800 sur 600 dans le navigateur, WASD et flèches sur un clavier."
+  },
+  "ar": {
+   "title": "Mini Huggy - 2 Player: لاعبين وغابة واحدة ومفتاح واحد | Box Games",
+   "description": "جري للاعبين في غابة فيها زومبي وفخاخ: اجمع الذهب للأزياء، لاقي المفتاح، ووصّل الاتنين للباب. 800 في 600 في المتصفح، WASD والأسهم على كيبورد واحد."
   }
  },
  "article": {
@@ -168,6 +177,80 @@
      "Pas à un joueur seul qui cherche une aventure complète, ni à qui veut connaître la forme du jeu avant de commencer, puisque la page de l'éditeur décrit l'idée plutôt que les niveaux."
     ]
    }
+  ],
+  "ar": [
+   {
+    "h2": "ما هي Mini Huggy - 2 Player",
+    "p": [
+     "لعبة جري للاعبين على شاشة واحدة، نشرها FBK على GameMonetize تحت تصنيفين، 2 Player وArcade، وإطارها 800 في 600، وتاريخ نشرها 7 نوفمبر 2022. الفكرة زي ما بيكتبها الناشر: هَغي وُغي وصاحبته بيمشوا مع بعض في غابة مرعبة فيها زومبي وفخاخ، وبيجمعوا الذهب اللي بيجيبوا بيه أزياء، ولازم الاتنين يوصلوا للباب بالمفتاح.",
+     "اللعبة بتشتغل جوه الإطار اللي فوق من غير تحميل ومن غير حساب. وحجم 800 في 600 بيفرق هنا: ده إطار واحد بلاعبين، ونصيبه من الشاشة ضيق، فاللي قدام كل لاعب من الغابة أقل من اللي بيشوفه لاعب لوحده في إطار واسع."
+    ]
+   },
+   {
+    "h2": "لاعبان على كيبورد واحد",
+    "p": [
+     "تعليمات الناشر تلات سطور قصيرة: اللعب بـWASD وأسهم الكيبورد، والتحكم باللمس متاح على الموبايل، والقفز المزدوج متاح. مجموعتين تحكم على كيبورد واحد هي الفكرة كلها: واحد على WASD وواحد على الأسهم، والاتنين على نفس الجهاز.",
+     "وده كمان القيد. مش لعبة تلعبها لوحدك وإنت ماسك نصين الكيبورد، ومش لعبة تلعبها مع صاحبك في مكان تاني. دي لعبة جلوس في نفس الأوضة بالمعنى الحرفي: شخصين، شاشة واحدة، ولكل واحد إيده."
+    ]
+   },
+   {
+    "h2": "الغابة: زومبي وفخاخ وذهب",
+    "p": [
+     "وصف الناشر بيحذر من حاجتين، الزومبي والفخاخ، وبيوعد بتالتة: الغابة مليانة ذهب. الذهب بيتجمع، والوصف بيربطه بالأزياء، فالجولة مش بس إنك تخرج منها حي، لكن كمان إيه اللي لمّيته في السكة.",
+     "واللي شفناه في المرحلة الأولى بيأكد الشكل ده: أرضية سودة وشجر عريان وخطوط فروع، وقطع ذهب متجمعة تلاتات على مستويات مختلفة، وأشواك بيضا على الأرض، ومفتاح مرمي على الأرض، وباب على أقصى اليمين، وكائن أخضر واقف جنب الأشواك، وعلامة زائد خضرا، وزر SHOP في أعلى الشمال عليه رسم تيشيرت، وزر توقيف في أعلى اليمين، وعدّاد صغير تحت كلمة LEVEL 1."
+    ]
+   },
+   {
+    "h2": "المفتاح والباب: ليه ما ينفعش تخلص لوحدك",
+    "p": [
+     "أوضح سطر في الوصف عن النهاية: لازم الاتنين يلاقوا المفتاح، وياخدوا المفتاح، ويفتحوا الباب. الناشر بيقول بالنص إن لازم الاتنين يعدّوا، وده اللي بيخليها لعبة تعاون مش سباق بين لاعبين.",
+     "السطر الواحد ده بيغيّر طريقة اللعب. حد ما يقدر يجري قدامك ويخلص لوحده: الباب عايز مفتاح، والوصف بيحط الشخصيتين في نفس الهدف. اللي ماسك المفتاح لسه مستني التاني، والأبطأ هو اللي بيحدد سرعة الجولة."
+    ]
+   },
+   {
+    "h2": "الأزرار اللي بيكتبها الناشر",
+    "p": [
+     "الحركة هي الحاجة الوحيدة اللي التعليمات بتوصفها: WASD والأسهم، ولمس على الموبايل، وقفز مزدوج. مفيش أي ذكر لزر هجوم ولا لطريقة تقاتل بيها الزومبي، فالصفحة دي مش بتدّعي إن فيه.",
+     "والقفز المزدوج يستاهل وقفة لوحده، لأنه الحركة الوحيدة اللي الناشر بيسميها بالنص. قفزة تانية في الهوا معناها عادة إن فيه فجوات وحواف في الطريق، وهي الأداة اللي اللاعب بياخدها لما فخ أو زومبي يسدّ الطريق."
+    ]
+   },
+   {
+    "h2": "الذهب والأزياء",
+    "p": [
+     "الناشر بيقول إن الذهب اللي بتجمعه في الغابة بيجيب بيه زيّ. وما بيقولش الأزياء بتتشرى فين، ولا بكام، ولا إذا كانت بتغيّر حاجة غير الشكل، ولا إذا كل لاعب بيشتري لوحده.",
+     "واللي شفناه في المتصفح يوضّح مكان الشراء: بعد ما بتضغط زر التشغيل البرتقالي في شاشة العنوان، بتفتح شاشة عنوانها SHOP، فيها عدّاد ذهب على صفر في أعلى الشمال، وشخصيتين واحدة بنفسجي وواحدة أزرق، تحت كل واحدة سهمين يمين وشمال وزرار مكتوب عليه Okay، وزر تشغيل تحتهم. يعني المتجر بين شاشة العنوان والمرحلة، والعدّاد بيبدأ من صفر، فما شفناش سعر أي زيّ."
+    ]
+   },
+   {
+    "h2": "اللي الناشر ما بيقولوش",
+    "p": [
+     "كام مرحلة في اللعبة، وهل التقدم بيتسجل، وإيه اللي بيحصل لما واحد يتأخر أو يقع، وهل الشخصيتين مختلفين في أي حاجة. الحاجات دي مش موجودة في صفحة الناشر.",
+     "والصفحة دي بتسيبها مفتوحة عن قصد. لو ملاّها من التخمين هتتقري كأننا عارفين حاجة مش عارفينها، والقاري اللي يلاقي اللعبة غير كده يبقى من حقه ما يثقش في باقي الصفحة."
+    ]
+   },
+   {
+    "h2": "اللي قسناه",
+    "p": [
+     "فتحنا اللعبة وقسنا. قبل شاشة العنوان بيظهر إعلان فيديو بيغطي الإطار كله، وبيقفل لوحده بعد حوالي 30 ثانية، وشاشة العنوان ظهرت بعد حوالي 38 ثانية من فتح الصفحة.",
+     "من شاشة العنوان لشاشة SHOP أخدت حوالي 7 ثواني، ومن SHOP للمرحلة الأولى حوالي 7 كمان. إطار اللعبة في المتصفح اللي استعملناه كان 1280 في 720، واللعب كله جوه الإطار ده.",
+     "مفيش حاجة هنا تتقري كوعد إن اللعبة من غير إعلانات. اللي بتقوله الصفحة إن اللعبة نفسها مجانية في المتصفح، وده اللي بيعرضه الناشر."
+    ]
+   },
+   {
+    "h2": "جولة لعبناها",
+    "p": [
+     "لعبنا جولة من أولها. ضغطنا الأسهم وWASD مع بعض، فمشي الاتنين يمين على الأرض، والعدّاد اللي تحت LEVEL 1 طلع من 0 لـ9 وهو بيعدّي على قطع الذهب. ولما ضغطنا الأسهم لوحدها اتحرك الاتنين برضه، فما جربناش إيدين منفصلتين ونحكم هل كل لاعب بيتحرك لوحده.",
+     "وفي نص المرحلة ظهر إعلان تاني غطّى الشاشة كلها، وقعد أكتر من 45 ثانية من غير زرار إغلاق ظاهر، ولما ضغطنا عليه رجعت اللعبة بس من أول المرحلة الأولى والعدّاد رجع صفر. الفيديو نفسه ما اشتغلش لوحده في المتصفح اللي استعملناه، فما نقدرش نقول إذا كان الإعلان ده بيقفل لوحده عند لاعب عادي على جهازه.",
+     "والحاجة اللي بتتعلمها من الجولة ومش مكتوبة في أي مكان: العدّاد تحت LEVEL 1 هو عدد قطع الذهب اللي جمعتها، مش نقاط ولا عمر، وبيبدأ من صفر كل مرة ترجع للمرحلة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب اتنين في نفس الأوضة على كيبورد واحد، وتناسب جلسة قصيرة: الفكرة بسيطة، والتحكم مجموعتين مفاتيح، والهدف باب واحد.",
+     "وما تناسبش لاعب لوحده بيدور على مغامرة كاملة، وما تناسبش حد عايز يعرف شكل اللعبة قبل ما يبدأ، لأن صفحة الناشر بتوصف الفكرة مش المراحل."
+    ]
+   }
   ]
  },
  "faq": {
@@ -222,7 +305,37 @@
     "Combien de temps prend le chargement, et y a-t-il des publicités ?",
     "Nous n'avons pas mesuré le chargement ni les publicités de ce jeu, donc cette page ne donne aucun chiffre. Attendez-vous à une attente à l'entrée, comme pour les jeux GameMonetize en général, et ne lisez rien ici comme une absence de publicité."
    ]
+  ],
+  "ar": [
+   [
+    "هل Mini Huggy - 2 Player مجانية؟",
+    "أيوه. بتلعب في المتصفح جوه الإطار اللي فوق بإطار 800 في 600، من غير تحميل ومن غير حساب."
+   ],
+   [
+    "لكام لاعب؟",
+    "لاتنين. الناشر بيكتب WASD وأسهم الكيبورد كأزرار تحكم، فاللاعبين بيتشاركوا كيبورد واحد، واحد على كل مجموعة."
+   ],
+   [
+    "ممكن لاعب واحد يخلص لوحده؟",
+    "لأ. الوصف بيقول لازم الاتنين يلاقوا المفتاح وياخدوه ويفتحوا الباب، فالجولة بتخلص لما الشخصيتين يعدّوا."
+   ],
+   [
+    "إيه أزرار التحكم؟",
+    "WASD وأسهم الكيبورد على الكمبيوتر، ولمس على الموبايل، وقفز مزدوج. الناشر ما بيسّميش زرار هجوم."
+   ],
+   [
+    "الذهب بيجيب إيه؟",
+    "الوصف بيقول إن الذهب اللي بتجمعه في الغابة بيجيب بيه زيّ. وما بيقولش الأزياء بتتشرى فين ولا بتغيّر إيه. اللي شفناه إن فيه شاشة SHOP بين العنوان والمرحلة، وعدّاد الذهب فيها بيبدأ من صفر."
+   ],
+   [
+    "فيه إعلانات؟",
+    "قبل شاشة العنوان بيظهر إعلان فيديو بيقفل لوحده بعد حوالي 30 ثانية، وشاشة العنوان ظهرت بعد حوالي 38 ثانية من فتح الصفحة. وفي جولتنا ظهر إعلان تاني في نص المرحلة الأولى وقعد أكتر من 45 ثانية من غير زرار إغلاق ظاهر، ولما ضغطنا عليه رجعت المرحلة من أولها والعدّاد رجع صفر. الصفحة ما بتقولش إن اللعبة من غير إعلانات."
+   ],
+   [
+    "بتاخد وقت قد إيه في التحميل؟",
+    "شاشة العنوان ظهرت بعد حوالي 38 ثانية من فتح الصفحة، أغلبها إعلان الدخول. ومن شاشة العنوان للمرحلة الأولى حوالي 14 ثانية، نصها شاشة SHOP."
+   ]
   ]
  },
- "notes": "Shared fields and en/fr only; the Arabic is not written here. Facts from the publisher page (gamemonetize.com/mini-huggy-2-player-game, by FBK, categories 2 Player and Arcade, size 800x600, published 7 Nov 2022, instructions WASD + arrow keys with mobile touch control and a double jump, description naming the forest, zombies, traps, gold for a costume, and the key and door both players must reach). No load time and no ad count were measured for this game, and neither page claims the game is ad-free. No frames captured yet: the block needs assets/shots/mini-huggy-2-player-1-v1.webp, the two icons and the play captures before a page can be built."
+ "notes": "Shared fields plus en/fr from the other writer, and ar written by the night-shift writer. Publisher facts: gamemonetize.com/mini-huggy-2-player-game, by FBK, 2 Player and Arcade, 800x600, published 7 Nov 2022, instructions WASD + arrow keys with mobile touch and a double jump, description naming the forest, zombies, traps, gold for costumes, and the key and door both players must reach. Measured 2026-12-14 on the GameMonetize embed: a video ad covers the frame before the title screen and closes itself in about 30s, the title screen appeared about 38s after the page opened, Play opens a SHOP screen with the gold counter at 0 and two characters with arrows and Okay buttons, Level 1 shows coins in threes, spikes, a key, a door on the right, a green creature, a green cross pickup, a SHOP button and a pause button, and the counter under LEVEL 1 is the coin count. A played round moved both characters right and the counter went 0 to 9. A second full-frame ad appeared mid-level and stayed over 45s with no visible close; clicking it restarted Level 1 with the counter back at 0. The ad video did not autoplay in the browser used, so the page does not claim it never closes by itself. The Arabic states these measurements; it never claims the game is ad-free."
 }
