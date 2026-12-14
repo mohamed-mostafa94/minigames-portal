@@ -32,3 +32,4 @@ crazy-knife,GamePix,"attract screen only: HOLD TO PLAY never cleared","Zero-dist
 crowd-enhance,GamePix,"opens straight into level 1 with an upgrade-card choice","Stage is letterboxed: the canvas is only ~488 CSS px wide at 1600, under the 600px floor. Capture with the game own fullscreen button, then crop x261-1334 y0-1800.",2026-12-15
 dash-heroes-labyrinth,GamePix,"title PLAY -> level select -> level 1 (the tile marked 1)","Stage letterboxed (~548 CSS px), so use the game fullscreen button; crop x242-1352 y0-1800. Hero moves by flick/drag.",2026-12-15
 dodge-the-bull,GamePix,"poster at CSS 633,424 (1280x720 viewport) -> intro card PLAY at 633,559 -> level 1","Arrow keys move the clown one step. Crop x202-1064 y160-640 (862x480).",2026-12-15
+duck-escape,GamePix,"title screen -> any key -> level 1","Press ANY KEY TO START: use key-press enter. Game fullscreen button enlarges the canvas to 720px wide; crop x282-998 y0-720.",2026-12-15
