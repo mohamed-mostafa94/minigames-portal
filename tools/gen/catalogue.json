@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 25,
-  "puzzle": 196,
+  "puzzle": 197,
   "shooting": 21,
   "two-player": 12,
   "sports": 26,
   "arcade": 185,
   "racing": 20,
   "strategy": 12,
-  "all": 494
+  "all": 495
  },
  "games": [
   {
@@ -9137,6 +9137,24 @@
     "en": "Zombie Fortress Defense Empire",
     "ar": "Zombie Fortress Defense Empire",
     "fr": "Zombie Fortress Defense Empire"
+   }
+  },
+  {
+   "slug": "christmas-block-collapse",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Christmas Block Collapse: collect the groups, clear the board | Box Games",
+    "ar": "Christmas Block Collapse: اجمع المجموعات وأفرغ اللوحة | Box Games",
+    "fr": "Christmas Block Collapse : ramasser les groupes, vider le plateau | Box Games"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Christmas Block Collapse",
+    "ar": "Christmas Block Collapse",
+    "fr": "Christmas Block Collapse"
    }
   }
  ]

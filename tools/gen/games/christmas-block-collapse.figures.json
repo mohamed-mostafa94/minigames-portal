@@ -1,0 +1,53 @@
+{
+ "en": {
+  "2": {
+   "tag": "select",
+   "alt": "The game-selection panel of Christmas Block Collapse over the Christmas menu, offering CONTINUE SAVED GAMES and START A NEW GAME after the second ad",
+   "cap": "After the second ad: continue a saved game or start a new one."
+  },
+  "3": {
+   "tag": "board",
+   "alt": "The board of Christmas Block Collapse at level 1: a nine by six grid of candles, candy canes, holly and presents, with wooden panels on the left reading LEVEL 1, SCORE 0, TARGET 1200, BLOCKS 0 and PROJECTION N/A",
+   "cap": "Level 1: target 1200, score 0, nine columns by six rows."
+  },
+  "4": {
+   "tag": "score",
+   "alt": "The same board after one click on a group of three holly blocks: SCORE now reads 180 and BLOCKS 4, and the cleared space at the top right has let the blocks fall",
+   "cap": "One click on three holly blocks: 180 points, blocks fell."
+  }
+ },
+ "ar": {
+  "2": {
+   "tag": "select",
+   "alt": "لوحة اختيار اللعبة في Christmas Block Collapse فوق قائمة الكريسماس، وفيها CONTINUE SAVED GAMES وSTART A NEW GAME بعد الإعلان الثاني",
+   "cap": "بعد الإعلان الثاني: أكمل لعبة محفوظة أو ابدأ لعبة جديدة."
+  },
+  "3": {
+   "tag": "board",
+   "alt": "لوحة Christmas Block Collapse في المرحلة الأولى: شبكة تسعة في ستة من الشموع وعصي الحلوى والهولي والهدايا، وعلى اليسار صناديق خشبية تقرأ LEVEL 1 وSCORE 0 وTARGET 1200 وBLOCKS 0 وPROJECTION N/A",
+   "cap": "المرحلة الأولى: الهدف 1200، والنقاط صفر، وتسعة أعمدة في ستة صفوف."
+  },
+  "4": {
+   "tag": "score",
+   "alt": "اللوحة نفسها بعد نقرة واحدة على مجموعة من ثلاث بلوكات هولي: SCORE صار 180 وBLOCKS صار 4، والمساحة الفارغة أعلى اليمين نزلت بالبلوكات",
+   "cap": "نقرة واحدة على ثلاث بلوكات هولي: 180 نقطة وسقوط البلوكات."
+  }
+ },
+ "fr": {
+  "2": {
+   "tag": "select",
+   "alt": "Le panneau de sélection de Christmas Block Collapse par-dessus le menu de Noël, avec CONTINUE SAVED GAMES et START A NEW GAME après la deuxième publicité",
+   "cap": "Après la deuxième publicité : reprendre une partie ou en commencer une."
+  },
+  "3": {
+   "tag": "board",
+   "alt": "Le plateau de Christmas Block Collapse au niveau 1 : une grille de neuf sur six de bougies, cannes en sucre, houx et cadeaux, avec à gauche les panneaux LEVEL 1, SCORE 0, TARGET 1200, BLOCKS 0 et PROJECTION N/A",
+   "cap": "Niveau 1 : objectif 1200, score 0, neuf colonnes sur six rangées."
+  },
+  "4": {
+   "tag": "score",
+   "alt": "Le même plateau après un clic sur un groupe de trois blocs de houx : SCORE affiche 180 et BLOCKS 4, et le vide en haut à droite a laissé descendre les blocs",
+   "cap": "Un clic sur trois blocs de houx : 180 points, les blocs descendent."
+  }
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "slug": "christmas-block-collapse",
+ "name": "Christmas Block Collapse",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  450
+ ],
+ "embed": "https://html5.gamemonetize.co/iv0cl7ne6sd244flk83qa4dlb389n0l6/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/christmas-block-collapse-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/christmas-block-collapse-240.webp",
+  "120": "/assets/icons/v2/christmas-block-collapse-120.webp"
+ },
+ "lede": {
+  "en": "Christmas Block Collapse is a collect-the-group puzzle on a board of candles, candy canes and holly: click two or more matching blocks that touch, clear the board, pass the target. Free in the browser.",
+  "ar": "Christmas Block Collapse لعبة تجميع بلوكات على لوحة مليئة بالشموع وعصي الحلوى والهولي: انقر بلوكين متشابهين متلاصقين أو أكثر، أفرغ اللوحة، وتجاوز الهدف. مجانًا في المتصفح.",
+  "fr": "Christmas Block Collapse est un puzzle de collecte sur un plateau de bougies, cannes en sucre et houx : cliquez deux blocs identiques voisins ou plus, videz le plateau, dépassez l'objectif. Gratuit dans le navigateur."
+ },
+ "controls": {
+  "en": [
+   "Mouse or touch",
+   "Click a group of two or more matching blocks that touch sideways or up and down. One click collects the group; there is no drag."
+  ],
+  "ar": [
+   "الفأرة أو اللمس",
+   "انقر مجموعة من بلوكين متشابهين متلاصقين أو أكثر أفقيًا أو رأسيًا. نقرة واحدة تجمع المجموعة، ولا يوجد سحب."
+  ],
+  "fr": [
+   "Souris ou tactile",
+   "Cliquez un groupe de deux blocs identiques voisins ou plus, horizontalement ou verticalement. Un clic ramasse le groupe ; pas de glissement."
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Christmas Block Collapse: collect the groups, clear the board | Box Games",
+   "description": "Click matching Christmas blocks that touch, score each group, and reach the level target. Three ads before the board. Free in the browser, no download."
+  },
+  "ar": {
+   "title": "Christmas Block Collapse: اجمع المجموعات وأفرغ اللوحة | Box Games",
+   "description": "انقر بلوكات الكريسماس المتشابهة المتلاصقة، واحسب نقاط كل مجموعة، وتجاوز هدف المرحلة. ثلاثة إعلانات قبل اللوحة. مجانًا في المتصفح."
+  },
+  "fr": {
+   "title": "Christmas Block Collapse : ramasser les groupes, vider le plateau | Box Games",
+   "description": "Cliquez des blocs de Noël identiques voisins, marquez chaque groupe et atteignez l'objectif du niveau. Trois publicités avant le plateau. Gratuit dans le navigateur."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Christmas Block Collapse",
+    "p": [
+     "لعبة تجميع بلوكات على لوحة مليئة بزينة الكريسماس. اللوحة شبكة من البلوكات المربّعة، وعلى كل بلوك رسم صغير: شمعة حمراء، أو عصا حلوى مخطّطة، أو أغصان هولي بتوت أحمر، أو هدية ملفوفة بشريط، وأحيانًا نجمة داخل ميدالية. المطلوب أن تنقر مجموعة من البلوكات المتشابهة المتلاصقة أفقيًا أو رأسيًا فتُجمع وتُحسب نقاطًا، حتى تفرغ اللوحة أو تصل إلى هدف المرحلة. تعمل اللعبة في المتصفح بلا تحميل ولا حساب، ومقاسها الرسمي عند ناشرها 800×450، أي تصميم أفقي."
+    ]
+   },
+   {
+    "h2": "ناشرها وقاعدتها",
+    "p": [
+     "الناشر LofGames.com، ونشرها على GameMonetize في 8 ديسمبر 2020، وصفحة الناشر مكتوب عليها أن اللعبة تعمل على الهاتف. وقاعدة اللعب كما يشرحها الناشر: انقر أو المس لتجمع العناصر المتشابهة المتصلة أفقيًا أو رأسيًا، واجمع كل عناصر اللوحة. المجموعة من عنصرين أو أكثر تمنحك نقاطًا، والمجموعة التي تزيد على سبعة عناصر في نقرة واحدة تمنحك قوة عشوائية: قنبلة أو سهم أو مغناطيس. ومن يجمع عنصرًا واحدًا فقط في نقرة تُخصم منه 200 نقطة. وصندوق Projection في الشاشة يبيّن كم تساوي كل مجموعة قبل جمعها."
+    ]
+   },
+   {
+    "h2": "الطريق إلى اللوحة: ثلاثة إعلانات",
+    "p": [
+     "هذه اللعبة تحتاج صبرًا قبل أن تبدأ. أول ما تفتحها تظهر شاشة سبلاش مكتوب عليها TAP TO START، وبعد الضغط يبدأ إعلان تمهيدي، ويقفل وحده بعد نحو 22 ثانية. بعدها تظهر قائمة اللعبة: ستة أزرار دائرية للصوت والموسيقى والتحكم وملء الشاشة والمساعدة واللعب. اضغط زر اللعب فيظهر إعلان ثانٍ، وبعد إغلاقه تظهر لوحة اختيار اللعبة وفيها CONTINUE SAVED GAMES وSTART A NEW GAME. اضغط START A NEW GAME فيظهر إعلان ثالث، ويقفل وحده بعد 14 ثانية، ثم تظهر اللوحة. أي ثلاثة إعلانات قبل أول حركة، ولهذا صنّفناها skip-risk عندنا: ليست مرفوضة، لكنها ثقيلة على من يريد لعبًا سريعًا."
+    ]
+   },
+   {
+    "h2": "قراءة الشاشة",
+    "p": [
+     "على يسار الشاشة خمسة صناديق خشبية مرتّبة رأسيًا: LEVEL ويظهر فيه رقم المرحلة، وSCORE للنقاط، وTARGET للهدف المطلوب، وBLOCKS لعدد البلوكات المجموعة، وPROJECTION لقيمة المجموعة التي تحت المؤشر. في المرحلة الأولى يبدأ SCORE من صفر وTARGET عند 1200، وBLOCKS من صفر، وPROJECTION يظهر N/A لأن لا مجموعة مختارة بعد. وفي أسفل اليسار ثلاثة أزرار صغيرة: مكبّر صوت للصوت، ونوتة للموسيقى، وقائمة من ثلاثة أسطر. أما بقية الشاشة فهي اللوحة نفسها، تسع أعمدة وستة صفوف من البلوكات."
+    ]
+   },
+   {
+    "h2": "أول مجموعة وأول نقاط",
+    "p": [
+     "اخترنا في المرحلة الأولى ثلاث بلوكات هولي متجاورة أفقيًا في الصف الثاني، ونقرنا واحدة منها. اختفت المجموعة، وسقطت البلوكات التي فوقها، وتغيّر الرقم في الشاشة: SCORE من 0 إلى 180، وBLOCKS من 0 إلى 4. لا حاجة إلى سحب ولا إلى تحديد ثم تأكيد: نقرة واحدة على المجموعة تكفي. اللوحة تتّسع من أعلى كلما نزلت البلوكات، فالمساحات الفارغة تتحرك مع كل جمع، وهذا ما يجعل اللعب سريعًا في المراحل الأولى."
+    ]
+   },
+   {
+    "h2": "الهدف والمخزون",
+    "p": [
+     "هدف المرحلة الأولى 1200 نقطة، والمجموعة الصغيرة من ثلاثة عناصر أعطتنا 180، أي أن الوصول إلى الهدف يحتاج بضع مجموعات لا مجموعة واحدة. ويظهر في أعلى الشاشة وفي أثنائها مؤشرات الحالة، وأي قوة تحصل عليها من مجموعة كبيرة تظهر كبلوك خاص على اللوحة يُستخدم بنقرة. الناشر يذكر أن الوصول إلى الهدف وإفراغ اللوحة معًا ينقلانك إلى المرحلة التالية، وأن إعادة المحاولة متاحة إن لم تصل."
+    ]
+   },
+   {
+    "h2": "على الهاتف وعلى الحاسوب",
+    "p": [
+     "اللعبة أفقية بمقاس 800×450، وتتمدد لتملأ عرض الشاشة، فتظهر كبيرة وواضحة على الحاسوب. الناشر يكتب أن اللعبة تعمل على الهاتف، والبلوكات كبيرة بما يكفي للضغط بالإصبع، لكن التصميم أفقي فسيطلب من لاعب الهاتف أن يقلب الجهاز أو يلعب على شاشة عريضة. لا يوجد تكبير ولا تصغير داخل اللعبة، والتحكم كله بالضغط."
+    ]
+   },
+   {
+    "h2": "هل ننصح بها",
+    "p": [
+     "لمن يحب ألعاب التجميع الهادئة مثل Collapse وSameGame، اللعبة واضحة وسهلة الفهم: قاعدة واحدة، ونقاط ظاهرة، وهدف رقمي في كل مرحلة. عيبها الحقيقي عندنا هو الطريق إلى اللوحة: ثلاثة إعلانات متتالية قبل أول نقرة، وهذا يزعج من يريد جولة قصيرة. من يتحمّل ذلك يجد لعبة مستقرة تعمل بلا تعليق، ولا تحتاج تسجيلًا ولا تحميلًا."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "جرّبناها في المتصفح على نسخة الناشر نفسها: فتحناها، وضغطنا TAP TO START، ومررنا بالإعلانات الثلاثة واحدًا بعد الآخر، وقرأنا القائمة ولوحة اختيار اللعبة، ووصلنا إلى اللوحة في المرحلة الأولى. نقرنا مجموعة من ثلاث بلوكات هولي فارتفع SCORE إلى 180 وBLOCKS إلى 4 وسقطت البلوكات. لم نُكمل المرحلة، ولم نصل إلى الهدف 1200، ولم نجرّب القوى الثلاث (قنبلة، سهم، مغناطيس)، ولم نرَ خصم 200 نقطة على عنصر واحد. كل ما يتعلق بتلك القواعد مأخوذ من صفحة الناشر، وما يتعلق بالشاشات والأرقام مأخوذ مما رأيناه بأعيننا."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Christmas Block Collapse is",
+    "p": [
+     "A block-collecting game on a board full of Christmas decorations. The board is a grid of square blocks, each carrying a small picture: a red candle, a striped candy cane, a sprig of holly with red berries, a wrapped present, or now and then a star inside a medal. You click a group of matching blocks that touch sideways or up and down, the group is collected and scored, and you keep going until the board empties or the level's target is met. It runs in the browser with no download and no account, and its size at the publisher is 800x450, a landscape design."
+    ]
+   },
+   {
+    "h2": "Who makes it, and the rule",
+    "p": [
+     "The publisher is LofGames.com, and it went up on GameMonetize on 8 December 2020; the publisher's page marks it as mobile ready. The rule, in the publisher's words: touch or click to collect similar items that are horizontally or vertically connected, and collect every item on the board. A group of two or more scores points, and a group of more than seven in one turn earns a random power-up: bomb, arrow or magnet. Collecting a single item in a turn costs you 200 points. The Projection box on screen shows what the current group is worth before you take it."
+    ]
+   },
+   {
+    "h2": "The road to the board: three ads",
+    "p": [
+     "This game asks for patience before it starts. Opening it shows a splash reading TAP TO START; pressing it starts a pre-roll that closes on its own after about 22 seconds. Then the game menu appears with six round buttons for sound, music, controls, fullscreen, help and play. Pressing play brings a second ad, and when that closes a game-selection panel offers CONTINUE SAVED GAMES and START A NEW GAME. Pressing START A NEW GAME brings a third ad, which closes on its own after 14 seconds, and only then does the board appear. Three ads before the first move, which is why we classed it skip-risk: not rejected, but heavy for anyone who wants a quick round."
+    ]
+   },
+   {
+    "h2": "Reading the screen",
+    "p": [
+     "Down the left side sit five wooden panels: LEVEL, SCORE, TARGET, BLOCKS and PROJECTION. In level one, SCORE starts at zero, TARGET reads 1200, BLOCKS reads zero and PROJECTION shows N/A because no group is selected yet. In the bottom left corner are three small buttons: a speaker for sound, a note for music, and a three-line list. The rest of the screen is the board itself, nine columns by six rows of blocks."
+    ]
+   },
+   {
+    "h2": "The first group and the first points",
+    "p": [
+     "In level one we picked three holly blocks side by side in the second row and clicked one of them. The group vanished, the blocks above it fell, and the numbers moved: SCORE from 0 to 180 and BLOCKS from 0 to 4. No dragging and no select-then-confirm: one click on the group does it. The board opens up from the top as blocks fall, so the empty space shifts with every collection, which is what makes the early levels quick."
+    ]
+   },
+   {
+    "h2": "Target and the board",
+    "p": [
+     "The first level's target is 1200 points, and a small group of three gave us 180, so reaching it takes several groups rather than one. Any power-up earned from a big group appears as a special block on the board and is used with a click. The publisher says reaching the target and clearing the board together move you to the next level, and that you can always retry a level you did not finish."
+    ]
+   },
+   {
+    "h2": "On a phone and on a computer",
+    "p": [
+     "The game is landscape at 800x450 and stretches to the width of the screen, so it looks large and clear on a computer. The publisher marks it mobile ready, and the blocks are big enough for a finger, but the design is landscape, so a phone player will want the device turned sideways or a wide screen. There is no zoom inside the game and the controls are all clicks."
+    ]
+   },
+   {
+    "h2": "Whether we recommend it",
+    "p": [
+     "For anyone who likes calm collection games such as Collapse and SameGame, this one is clear and easy to read: one rule, visible points and a numbered target each level. Its real flaw for us is the way in: three ads in a row before the first click, which is tiresome when you wanted a short round. If you can live with that, it is a steady game that does not stall and needs no sign-up or download."
+    ]
+   },
+   {
+    "h2": "What we tested and what we did not",
+    "p": [
+     "We played it in the browser on the publisher's own build: opened it, pressed TAP TO START, went through the three ads one after another, read the menu and the game-selection panel, and reached the board in level one. We clicked a group of three holly blocks, SCORE rose to 180, BLOCKS to 4, and the blocks fell. We did not finish the level, did not reach the 1200 target, did not try the three power-ups (bomb, arrow, magnet) and did not see the 200-point penalty for a single item. Everything about those rules comes from the publisher's page; everything about the screens and numbers comes from what we saw ourselves."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Christmas Block Collapse",
+    "p": [
+     "Un jeu de collecte de blocs sur un plateau chargé de décorations de Noël. Le plateau est une grille de blocs carrés, chacun portant une petite image : une bougie rouge, une canne en sucre rayée, une branche de houx à baies rouges, un cadeau emballé, ou parfois une étoile dans une médaille. On clique un groupe de blocs identiques qui se touchent horizontalement ou verticalement, le groupe est ramassé et marque des points, et l'on continue jusqu'à vider le plateau ou atteindre l'objectif du niveau. Le jeu tourne dans le navigateur sans téléchargement ni compte, et sa taille chez l'éditeur est 800x450, un format paysage."
+    ]
+   },
+   {
+    "h2": "Qui le publie, et la règle",
+    "p": [
+     "L'éditeur est LofGames.com, et le jeu est paru sur GameMonetize le 8 décembre 2020 ; sa page l'indique prêt pour le mobile. La règle, selon l'éditeur : toucher ou cliquer pour ramasser des éléments identiques reliés horizontalement ou verticalement, et ramasser tous les éléments du plateau. Un groupe de deux ou plus rapporte des points, et un groupe de plus de sept en un seul tour donne un bonus aléatoire : bombe, flèche ou aimant. Ramasser un seul élément dans un tour coûte 200 points. La case Projection montre la valeur du groupe avant de le prendre."
+    ]
+   },
+   {
+    "h2": "Le chemin jusqu'au plateau : trois publicités",
+    "p": [
+     "Ce jeu demande de la patience avant de commencer. À l'ouverture, un écran affiche TAP TO START ; une pression lance une publicité qui se ferme seule au bout d'une vingtaine de secondes. Puis le menu du jeu apparaît avec six boutons ronds pour le son, la musique, les commandes, le plein écran, l'aide et le jeu. Le bouton de jeu amène une deuxième publicité, et à sa fermeture un panneau de sélection propose CONTINUE SAVED GAMES et START A NEW GAME. START A NEW GAME amène une troisième publicité, qui se ferme seule après 14 secondes, et le plateau apparaît enfin. Trois publicités avant le premier coup : c'est pourquoi nous l'avons classé skip-risk, pas refusé, mais lourd pour qui veut une partie rapide."
+    ]
+   },
+   {
+    "h2": "Lire l'écran",
+    "p": [
+     "À gauche se dressent cinq panneaux de bois : LEVEL, SCORE, TARGET, BLOCKS et PROJECTION. Au premier niveau, SCORE part de zéro, TARGET affiche 1200, BLOCKS zéro et PROJECTION N/A tant qu'aucun groupe n'est choisi. En bas à gauche, trois petits boutons : un haut-parleur pour le son, une note pour la musique et une liste de trois lignes. Le reste de l'écran est le plateau : neuf colonnes sur six rangées de blocs."
+    ]
+   },
+   {
+    "h2": "Le premier groupe et les premiers points",
+    "p": [
+     "Au premier niveau, nous avons choisi trois blocs de houx côte à côte sur la deuxième rangée et cliqué l'un d'eux. Le groupe a disparu, les blocs au-dessus sont tombés et les chiffres ont bougé : SCORE de 0 à 180 et BLOCKS de 0 à 4. Aucun glissement, aucune sélection à confirmer : un clic sur le groupe suffit. Le plateau se libère par le haut à mesure que les blocs descendent, et le vide se déplace à chaque collecte, ce qui rend les premiers niveaux rapides."
+    ]
+   },
+   {
+    "h2": "Objectif et plateau",
+    "p": [
+     "L'objectif du premier niveau est de 1200 points, et un petit groupe de trois nous en a donné 180 : il faut donc plusieurs groupes, pas un seul. Un bonus gagné sur un gros groupe apparaît comme un bloc spécial sur le plateau et s'utilise d'un clic. L'éditeur indique qu'atteindre l'objectif et vider le plateau ensemble font passer au niveau suivant, et qu'on peut toujours recommencer un niveau non terminé."
+    ]
+   },
+   {
+    "h2": "Sur téléphone et sur ordinateur",
+    "p": [
+     "Le jeu est en paysage, 800x450, et s'étire sur la largeur de l'écran : il est donc grand et net sur ordinateur. L'éditeur l'indique prêt pour le mobile et les blocs sont assez gros pour un doigt, mais le format est paysage : sur téléphone, mieux vaut tourner l'appareil ou jouer sur un écran large. Il n'y a pas de zoom dans le jeu et tout se commande au clic."
+    ]
+   },
+   {
+    "h2": "Faut-il le conseiller",
+    "p": [
+     "Pour qui aime les jeux de collecte tranquilles comme Collapse et SameGame, celui-ci est clair et lisible : une règle, des points visibles et un objectif chiffré à chaque niveau. Son vrai défaut pour nous, c'est l'entrée : trois publicités d'affilée avant le premier clic, ce qui pèse quand on voulait une partie courte. Si on l'accepte, le jeu est stable, sans blocage, sans inscription ni téléchargement."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons testé et ce que nous n'avons pas testé",
+    "p": [
+     "Nous y avons joué dans le navigateur sur la version de l'éditeur : ouverture, pression sur TAP TO START, les trois publicités l'une après l'autre, lecture du menu et du panneau de sélection, puis le plateau du premier niveau. Nous avons cliqué un groupe de trois blocs de houx : SCORE est monté à 180, BLOCKS à 4, et les blocs sont tombés. Nous n'avons pas terminé le niveau, ni atteint les 1200 points, ni essayé les trois bonus (bombe, flèche, aimant), ni vu la pénalité de 200 points pour un élément seul. Tout ce qui concerne ces règles vient de la page de l'éditeur ; tout ce qui concerne les écrans et les chiffres vient de ce que nous avons vu."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Christmas Block Collapse free?",
+    "Yes. It plays free in the browser on Box Games with no download and no account."
+   ],
+   [
+    "How do I score?",
+    "Click a group of two or more matching blocks that touch sideways or up and down. A single block in a turn costs 200 points, per the publisher."
+   ],
+   [
+    "Do ads play before the game?",
+    "Yes: three self-closing pre-rolls before the board, one after TAP TO START, one after the play button and one after START A NEW GAME. That is why we mark it skip-risk."
+   ],
+   [
+    "What is the Projection box?",
+    "It shows what the group under your cursor is worth before you collect it; it reads N/A when nothing is selected."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher marks it mobile ready, but the design is landscape at 800x450, so a phone is best turned sideways."
+   ]
+  ],
+  "ar": [
+   [
+    "هل Christmas Block Collapse مجانية؟",
+    "نعم، تُلعب مجانًا في المتصفح على Box Games بلا تحميل وبلا حساب."
+   ],
+   [
+    "كيف أحسب النقاط؟",
+    "انقر مجموعة من بلوكين متشابهين متلاصقين أو أكثر أفقيًا أو رأسيًا. وجمع عنصر واحد في نقرة يخصم 200 نقطة حسب الناشر."
+   ],
+   [
+    "هل تظهر إعلانات قبل اللعب؟",
+    "نعم، ثلاثة إعلانات تقفل وحدها قبل اللوحة: بعد TAP TO START، وبعد زر اللعب، وبعد START A NEW GAME. ولهذا نعلّمها skip-risk."
+   ],
+   [
+    "ما صندوق Projection؟",
+    "يبيّن قيمة المجموعة التي تحت المؤشر قبل جمعها، ويكتب N/A حين لا يكون هناك اختيار."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "ناشرها يكتب أنها تعمل على الهاتف، لكن تصميمها أفقي بمقاس 800×450، فالأفضل قلب الجهاز."
+   ]
+  ],
+  "fr": [
+   [
+    "Christmas Block Collapse est-il gratuit ?",
+    "Oui. Il se joue gratuitement dans le navigateur sur Box Games, sans téléchargement ni compte."
+   ],
+   [
+    "Comment marquer des points ?",
+    "Cliquez un groupe de deux blocs identiques voisins ou plus, horizontalement ou verticalement. Un seul élément dans un tour coûte 200 points, selon l'éditeur."
+   ],
+   [
+    "Y a-t-il des publicités avant le jeu ?",
+    "Oui, trois publicités qui se ferment seules avant le plateau : après TAP TO START, après le bouton de jeu et après START A NEW GAME. D'où notre classement skip-risk."
+   ],
+   [
+    "À quoi sert la case Projection ?",
+    "Elle montre la valeur du groupe survolé avant de le ramasser, et affiche N/A quand rien n'est sélectionné."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur l'indique prêt pour le mobile, mais le format est paysage en 800x450 : mieux vaut tourner l'appareil."
+   ]
+  ]
+ },
+ "notes": "Facts from real play on the GameMonetize embed (14 Dec 2026, id iv0cl7ne6sd244flk83qa4dlb389n0l6): splash TAP TO START, three self-closing pre-rolls (after start, after play, after START A NEW GAME), menu of six round buttons, SELECT GAME panel; board 9x6 with LEVEL 1 / SCORE 0 / TARGET 1200 / BLOCKS 0 / PROJECTION N/A and sound, music, list buttons; one click on three adjacent holly blocks took SCORE 0 to 180 and BLOCKS 0 to 4 and the blocks fell. Publisher LofGames.com, published 8 Dec 2020, size 800x450, mobile ready yes. Classed skip-risk: three ads before the first move."
+}
