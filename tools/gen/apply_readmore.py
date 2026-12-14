@@ -64,16 +64,14 @@ def main(argv):
             orig = s
             s = OLD.sub("", s, count=1)
             s = BTN.sub("", s)
-            last = None
-            for m in PROSE.finditer(s):
-                last = m
-            if last is None:
+            first = PROSE.search(s)
+            if first is None:
                 if s != orig:
                     p.write_text(s, encoding="utf-8")
                     n += 1
                 continue
             btn = '<button class="rm-btn" type="button" hidden>%s</button>' % more
-            s = s[:last.end()] + btn + s[last.end():]
+            s = s[:first.end()] + btn + s[first.end():]
             s = s.replace("</body>", block + "</body>", 1)
             if s != orig:
                 p.write_text(s, encoding="utf-8")
