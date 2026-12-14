@@ -18,6 +18,8 @@ override flag on purpose: a forced publish is a human decision made outside
 this script.
 """
 import argparse
+import collections
+import html
 from html.parser import HTMLParser
 import json
 import pathlib
@@ -153,6 +155,52 @@ def held_slugs():
     return json.loads(hold.read_text(encoding="utf-8")).get("held", {})
 
 
+# Markup that is not the article's prose: a stylesheet, a script, the video block and the
+# "more games" block. Moving one of these, adding a video where a game has one, or rewriting a
+# page's schema changes the page file without changing a word of the article. A commit that
+# does only that must not re-open 855 old pages for a content gate they already failed.
+MARKUP_RES = (
+    re.compile(r"<style[^>]*>.*?</style>", re.S),
+    re.compile(r"<script[^>]*>.*?</script>", re.S),
+    re.compile(r'<section class="gvid".*?</section>', re.S),
+    re.compile(r'<div class="b2-nxhead">.*?</div>', re.S),
+    re.compile(r'<div class="b2-nx">.*?</div>', re.S),
+)
+
+
+def prose_of(html_text):
+    """The article's sentences as a bag: order-blind, word-faithful.
+
+    Order-blind on purpose. Moving a block - the game's name above its table, the video into
+    the article - reorders sentences without changing one of them, and a gate that treats that
+    as new content re-opens every page on the site for a check it already failed. A sentence
+    that is added, removed or reworded still shows up here, because the bag counts it.
+    """
+    for rx in MARKUP_RES:
+        html_text = rx.sub(" ", html_text)
+    txt = re.sub(r"<[^>]+>", " ", html_text)
+    txt = re.sub(r"\s+", " ", html.unescape(txt)).strip()
+    parts = re.split(r"(?<=[.!?\u061f\u06d4])\s+", txt)
+    return collections.Counter(p.strip() for p in parts if len(p.strip()) > 2)
+
+
+def markup_only(base, head, files):
+    """True when every changed file's prose is identical in both revisions.
+
+    A file that did not exist at the base revision is a new page, and a new page is content.
+    """
+    for rel in files:
+        try:
+            old = subprocess.run(["git", "-C", str(ROOT), "show", "%s:%s" % (base, rel)],
+                                 capture_output=True, text=True, check=True).stdout
+        except subprocess.CalledProcessError:
+            return False
+        new = (ROOT / rel).read_text(encoding="utf-8")
+        if prose_of(old) != prose_of(new):
+            return False
+    return True
+
+
 RATE_RE = re.compile(r"/assets/site\.rate\.[0-9a-f]+\.js")
 STAMP_RE = re.compile(r'<meta name="(?:build|deploy-commit)" content="[^"]*">')
 
@@ -181,6 +229,7 @@ def changed_slugs(base="origin/main", head="HEAD", retired=()):
     except subprocess.CalledProcessError:
         return []
     slugs = set()
+    files_of = {}
     current = None
     for line in out.splitlines():
         if line.startswith("+++ b/"):
@@ -201,12 +250,27 @@ def changed_slugs(base="origin/main", head="HEAD", retired=()):
         m = re.match(r"(?:ar|fr)/game/([^/]+)/", current) or re.match(r"game/([^/]+)/", current)
         if m:
             slugs.add(m.group(1))
+            files_of.setdefault(m.group(1), set()).add(current)
     # Only a verified, retired page deletion may omit the content gate.
     # A game rule applies only to a real game page: a slug that is not in the catalogue
     # (a directory that merely looks like a game path) is not a game and must not stop
     # the push. The gate exists to protect pages, not to block housekeeping commits.
     known = set(catalogue_slugs())
-    return sorted(s for s in slugs if s not in retired and s in known)
+    candidates = sorted(s for s in slugs if s not in retired and s in known)
+    # A page whose prose did not move was touched by markup or schema, not by content. It is
+    # named and counted, never dropped silently, and the content gate does not re-open it.
+    kept, markup = [], []
+    for slug in candidates:
+        if markup_only(base, head, sorted(files_of.get(slug, ()))):
+            markup.append(slug)
+        else:
+            kept.append(slug)
+    if markup:
+        shown = ", ".join(markup[:12])
+        more = "" if len(markup) <= 12 else " and %d more" % (len(markup) - 12)
+        print("preflight: %d page(s) changed in markup or schema only - prose unchanged, not "
+              "checked as new content: %s%s" % (len(markup), shown, more))
+    return kept
 
 
 def published_categories(rev):
