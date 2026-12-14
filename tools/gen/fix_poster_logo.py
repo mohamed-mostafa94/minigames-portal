@@ -37,7 +37,10 @@ CSS = (MARK +
        '.poster-bg{position:absolute;inset:auto;top:-15%;left:-15%;width:130%;height:130%;'
        'max-width:none;max-height:none;object-fit:cover!important;object-position:50% 50%!important;'
        'padding:0!important;box-sizing:border-box;display:block}'
-       '.stage-port .poster-bg{object-position:50% 55%!important}'
+       # 55% pulled the image up and cut the game's own HUD row off the top of a portrait
+       # poster (snake-2026, 14 Dec). The poster is 130% of the box, so anchoring the image
+       # to the top of that box keeps the HUD and the title whole; the bleed below is hidden.
+       '.stage-port .poster-bg{object-position:50% 0!important}'
        '.poster-veil{position:absolute;inset:0;background:'
        'radial-gradient(62% 58% at 50% 50%,rgba(11,6,30,.60) 0%,rgba(11,6,30,.34) 52%,rgba(11,6,30,.06) 78%),'
        'linear-gradient(rgba(13,7,36,.10),rgba(13,7,36,.55))!important}'
