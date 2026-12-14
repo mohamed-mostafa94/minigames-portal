@@ -108,13 +108,20 @@ def check(slug):
         else:
             js = json.loads(m.group(1))
             kinds = {n.get("@type"): n for n in js["@graph"]}
-            if title and kinds["BreadcrumbList"]["itemListElement"][-1]["name"] != title:
+            crumbs = (kinds.get("BreadcrumbList") or {}).get("itemListElement") or []
+            if title and crumbs and crumbs[-1].get("name") != title:
                 bad.append("%s: ld+json crumb name wrong" % rel)
-            if not kinds["VideoGame"].get("image"):
+            if "VideoGame" in kinds and not kinds["VideoGame"].get("image"):
                 bad.append("%s: ld+json image missing" % rel)
-            nfaq = len(kinds["FAQPage"]["mainEntity"] or [])
-            if nfaq < 6:
-                bad.append("%s: ld+json faq has %d questions, minimum is 6" % (rel, nfaq))
+            # A missing node is a finding, not a crash: this tool has to finish its other checks
+            # on a page whose graph is short (alnaji, 14 December 2026).
+            if "FAQPage" not in kinds:
+                if '<div class="faq">' in s or "<details><summary>" in s:
+                    bad.append("%s: the page shows a FAQ and its ld+json has no FAQPage" % rel)
+            else:
+                nfaq = len(kinds["FAQPage"].get("mainEntity") or [])
+                if nfaq < 6:
+                    bad.append("%s: ld+json faq has %d questions, minimum is 6" % (rel, nfaq))
         if lang == "ar" and 'dir="rtl"' not in s:
             bad.append("%s: not rtl" % rel)
         if '<html lang="%s"' % lang not in s:
