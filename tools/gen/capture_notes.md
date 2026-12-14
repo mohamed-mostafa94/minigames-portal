@@ -59,3 +59,6 @@ alt/caption, which has to be inserted into each language page separately.
   `md5sum` with the local file. The CDN can lag a minute after the push.
 - The page itself must contain the asset name.
 - `python3 tools/gen/check_ar_dialect.py --slug <slug>` must report 0 confirmed.
+
+## Multiplayer titles (Bomb'em / bomber-friends)
+GamePix multiplayer games can hang on "Trying to join game…" forever when their game server is not reachable from the browser session. Waited 45s, then 75s after a reload, twice. No gameplay frame is possible in that state. Use the start screen (BOMB'EM title, name field, Play Now / Leaderboard) as the fallback figure, say in the caption that the session stopped at the join message, and log it in gestures.csv.
