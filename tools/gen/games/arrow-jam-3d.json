@@ -94,7 +94,7 @@
    {
     "h2": "What the publisher says about the game",
     "p": [
-     "The game's own description says arrows only move the way they are pointing, that you should plan the right order to clear the jam before the timer fails you, and that boosters are there if you get stuck. Its control list mentions clicking an arrow to slide it out, Space to retry or move on after a failed level, and Escape to pause.",
+     "The game's own description says arrows only move the way they are pointing, that you should plan the right order to clear the jam before the timer fails you, and that boosters are there if you get stuck. Its control list mentions clicking an arrow to slide it out, Space to retry or move on after a failed level, and Escape to pause. In play the arrow did not answer a click at all, only a drag, so treat that item on the list as the publisher's wording rather than as an instruction that works.",
      "On the levels I played I did not meet a running timer or a booster, so treat those as features of later levels rather than of the first two."
     ]
    },
@@ -161,7 +161,7 @@
    {
     "h2": "ما يقوله وصف اللعبة الرسمي",
     "p": [
-     "وصف اللعبة نفسه يقول إن الأسهم لا تتحرك إلا في اتجاهها، وإن عليك أن تخطط للترتيب الصحيح قبل أن يسبقك المؤقت، وإن هناك معزّزات إن علقت. وقائمة التحكم عندها تذكر الضغط على السهم لإخراجه، ومفتاح المسافة لإعادة المحاولة أو الانتقال بعد فشل المرحلة، ومفتاح Escape للإيقاف المؤقت.",
+     "وصف اللعبة نفسه يقول إن الأسهم لا تتحرك إلا في اتجاهها، وإن عليك أن تخطط للترتيب الصحيح قبل أن يسبقك المؤقت، وإن هناك معزّزات إن علقت. وقائمة التحكم عندها تذكر الضغط على السهم لإخراجه، ومفتاح المسافة لإعادة المحاولة أو الانتقال بعد فشل المرحلة، ومفتاح Escape للإيقاف المؤقت. وفي اللعب الفعلي لم يستجب السهم للضغط إطلاقًا، بل للسحب فقط، فخُذ هذا البند من القائمة كصياغة الناشر لا كتعليمات تعمل.",
      "أنا في المرحلتين اللتين لعبتهما لم أقابل مؤقتًا يعمل ولا معزّزًا، فاعتبرها خصائص المراحل المتقدمة لا المرحلتين الأولى والثانية."
     ]
    },
@@ -248,7 +248,7 @@
    {
     "h2": "Ce que dit la description du jeu",
     "p": [
-     "La description du jeu précise que les flèches ne bougent que dans leur direction, qu'il faut prévoir le bon ordre avant que le chronomètre ne vous rattrape, et que des bonus existent en cas de blocage. Sa liste de commandes cite le clic sur une flèche pour la faire sortir, la barre d'espace pour réessayer ou passer après un échec, et Échap pour la pause.",
+     "La description du jeu précise que les flèches ne bougent que dans leur direction, qu'il faut prévoir le bon ordre avant que le chronomètre ne vous rattrape, et que des bonus existent en cas de blocage. Sa liste de commandes cite le clic sur une flèche pour la faire sortir, la barre d'espace pour réessayer ou passer après un échec, et Échap pour la pause. En jeu, la flèche n'a pas répondu au clic du tout, seulement au glissement : prenez ce point de la liste comme la formulation de l'éditeur, pas comme une commande qui fonctionne.",
      "Sur les deux niveaux joués, je n'ai rencontré ni chronomètre actif ni bonus : ce sont donc des éléments des niveaux avancés, pas des premiers."
     ]
    },
