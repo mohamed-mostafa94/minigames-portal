@@ -7,8 +7,8 @@
   "sky-color-online-game": "three or more ads before the first move and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
   "sunleaf": "three ads back to back inside our own embed before any play, and each ad adds a history step so Back returns to the same page (reported by the owner, 14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
   "fail-run-online": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
-  "noob-baby-vs-pro-baby": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
-  "noob-vs-bacon-jumping": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
+  "noob-baby-vs-pro-baby": "Arabic body written on 14 Dec 2026 (652, 564 and 560 words). The gate needs all three languages at 550+ words and the play figures, so the page stays held until en and fr land and the figures exist. The reason this file records is the human one; the gate is fix_noindex.py.",
+  "noob-vs-bacon-jumping": "Arabic body written on 14 Dec 2026 (652, 564 and 560 words). The gate needs all three languages at 550+ words and the play figures, so the page stays held until en and fr land and the figures exist. The reason this file records is the human one; the gate is fix_noindex.py.",
   "princess-vs-shark": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
   "pro-obunga-vs-noob-and-hacker": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
   "save-the-earth-with-slaps": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
@@ -17,7 +17,7 @@
   "the-squared": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
   "the-tribal-warrior-of-fortune": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
   "the-visitor": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
-  "tob-vs-kov": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
+  "tob-vs-kov": "Arabic body written on 14 Dec 2026 (652, 564 and 560 words). The gate needs all three languages at 550+ words and the play figures, so the page stays held until en and fr land and the figures exist. The reason this file records is the human one; the gate is fix_noindex.py.",
   "paintball-squad": "desktop-only-mobile-unverified: plays on desktop, but at 375x812 it asks for landscape and in 812x375 it sat on the welcome screen for 140 s without entering a match; controls are mouse+keyboard with no verified touch (Main, 14 Dec 2026). Hidden and out of the sitemap."
  }
 }
