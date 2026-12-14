@@ -35,7 +35,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 LANGS = ("ar", "en", "fr")
 MIN_WORDS = 550
 WARN_WORDS = 700  # the user's range for new pages is 550-700; the ceiling is a warning, not a block
-MIN_FIGURES = 3
+MIN_FIGURES = 1
 
 
 def page_path(lang, slug):

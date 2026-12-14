@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "action": 29,
-  "puzzle": 200,
-  "shooting": 21,
+  "puzzle": 202,
+  "shooting": 22,
   "two-player": 14,
   "sports": 27,
-  "arcade": 188,
+  "arcade": 189,
   "racing": 20,
   "strategy": 13,
-  "all": 509
+  "all": 513
  },
  "games": [
   {
@@ -9407,6 +9407,78 @@
     "en": "Shape Lab 3D",
     "ar": "Shape Lab 3D",
     "fr": "Shape Lab 3D"
+   }
+  },
+  {
+   "slug": "santa-vs-zomby-2",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "SANTA VS ZOMBY 2: drag Santa, aim, release",
+    "ar": "SANTA VS ZOMBY 2: اسحب سانتا وأفلته",
+    "fr": "SANTA VS ZOMBY 2 : glissez le père Noël et relâchez"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "SANTA VS ZOMBY 2",
+    "ar": "SANTA VS ZOMBY 2",
+    "fr": "SANTA VS ZOMBY 2"
+   }
+  },
+  {
+   "slug": "rainbow-mower",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Rainbow Mower: mow the rainbow grass and bank the coins",
+    "ar": "Rainbow Mower: جزّ العشب القزحي واجمع العملات",
+    "fr": "Rainbow Mower : tondez l'herbe arc-en-ciel et encaissez"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Rainbow Mower",
+    "ar": "Rainbow Mower",
+    "fr": "Rainbow Mower"
+   }
+  },
+  {
+   "slug": "reef-reveal",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Reef Reveal: scrub the glass and uncover the tank",
+    "ar": "Reef Reveal: افرك الزجاج واكشف الحوض",
+    "fr": "Reef Reveal : frottez la vitre et révélez le bac"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Reef Reveal",
+    "ar": "Reef Reveal",
+    "fr": "Reef Reveal"
+   }
+  },
+  {
+   "slug": "paintball-squad",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Paintball Squad: paint instead of damage in voxel arenas",
+    "ar": "Paintball Squad: تصويب بالطلاء في ساحات مكعّبة",
+    "fr": "Paintball Squad : de la peinture au lieu des dégâts"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Paintball Squad",
+    "ar": "Paintball Squad",
+    "fr": "Paintball Squad"
    }
   }
  ]

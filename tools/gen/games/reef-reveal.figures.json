@@ -1,0 +1,23 @@
+{
+ "ar": {
+  "1": {
+   "tag": "glass",
+   "alt": "شاشة اللعب في Reef Reveal: حوض سمك بإطار أزرق على طاولة مستديرة تركواز فوق أرضية خشبية، والزجاج الأمامي مغطّى بطبقة طحالب خضراء تخفي اللي جوه، وفرشاة زرقاء مسنودة على الزجاج. فوق على الشمال لوحة Clean the glass بشريط مكتوب عليه 10%، وفوق على اليمين ترس وزرّ Menu وعدّاد عملات على صفر، وأسفل الشمال زرار Find dirt بحرف F، وأسفل اليمين زرار Brush بالرقم 1، وخلف الحوض سور خشبي وشجيرات وأصص.",
+   "cap": "أول التنظيف: الزجاج لسه متغطّي والعدّاد 10%، والفرشاة في إيد اللاعب."
+  }
+ },
+ "en": {
+  "1": {
+   "tag": "glass",
+   "alt": "The play screen in Reef Reveal: a blue-rimmed aquarium on a turquoise round table over a wooden deck, its front glass covered in green algae that hides what is inside, with a blue brush resting across the glass. A Clean the glass panel at the top left reads 10%, a gear, a Menu button and a coin counter at 0 sit at the top right, a Find dirt button marked F is at the bottom left, a Brush button marked 1 at the bottom right, and a wooden fence, bushes and planters stand behind the tank.",
+   "cap": "The first pass of cleaning: the glass still covered, the bar at 10%, and the brush in hand."
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "glass",
+   "alt": "L'écran de jeu de Reef Reveal : un aquarium au bord bleu posé sur une table ronde turquoise, sur une terrasse en bois, sa vitre avant couverte d'algues vertes qui cachent l'intérieur, avec une brosse bleue appuyée contre la vitre. Un panneau Clean the glass en haut à gauche affiche 10%, une roue crantée, un bouton Menu et un compteur de pièces à 0 occupent le haut à droite, un bouton Find dirt marqué F est en bas à gauche, un bouton Brush marqué 1 en bas à droite, et une palissade en bois, des buissons et des pots se dressent derrière le bac.",
+   "cap": "Le premier passage de nettoyage : la vitre encore couverte, la barre à 10%, et la brosse en main."
+  }
+ }
+}

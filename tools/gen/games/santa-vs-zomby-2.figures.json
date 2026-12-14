@@ -1,0 +1,23 @@
+{
+ "ar": {
+  "1": {
+   "tag": "level-clear",
+   "alt": "شاشة نهاية المستوى في Santa vs Zomby 2: لافتة LEVEL 1 فوق في النص، ولوحة كبيرة في الوسط بإطار أحمر وأصفر وحواف بيضاء مكتوب عليها LEVEL CLEAR، وجوّاها وش بابا نويل المبتسم ونجمتان صغيرتان وسطر SHOTS 2، وتحتها زراران واحد عليه بيت وواحد عليه سهمان. الخلفية ليل أزرق بثلج وأشجار كريسماس مضاءة بكرات حمراء، وفي أسفل الشاشة زومبي صغير وصندوق خشبي مكسور وقمع طريق",
+   "cap": "آخر المستوى الأول: LEVEL CLEAR وطلقتين استُخدمتا، والزرار اللي على اليمين بيكمّل."
+  }
+ },
+ "en": {
+  "1": {
+   "tag": "level-clear",
+   "alt": "The end-of-level screen in Santa vs Zomby 2: a LEVEL 1 sign at the top centre, and a large red-and-yellow panel with snow on its corners reading LEVEL CLEAR, holding Santa's smiling face, two small stars, the line SHOTS 2, and two buttons, one with a house and one with two arrows. The night background is snowy with lit Christmas trees and red baubles, and the bottom of the screen has a small zombie, a broken wooden crate and a traffic cone.",
+   "cap": "The end of level 1: LEVEL CLEAR, two shots used, and the arrow button that carries on."
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "level-clear",
+   "alt": "L'écran de fin de niveau de Santa vs Zomby 2 : un panneau LEVEL 1 en haut au centre, et un grand cadre rouge et jaune aux coins enneigés portant LEVEL CLEAR, avec le visage souriant du père Noël, deux petites étoiles, la ligne SHOTS 2 et deux boutons, l'un avec une maison, l'autre avec deux flèches. Le fond est une nuit enneigée avec des sapins éclairés et des boules rouges, et le bas de l'écran montre un petit zombie, une caisse en bois cassée et un cône de signalisation.",
+   "cap": "La fin du niveau 1 : LEVEL CLEAR, deux tirs utilisés, et le bouton fléché pour continuer."
+  }
+ }
+}

@@ -11,11 +11,10 @@
   "two-player"
  ],
  "counts": {
-  "published": 509,
-  "rejected": 16,
   "available": 14,
-  "passed": 4,
-  "controls-unverified-by-tooling": 2
+  "controls-unverified-by-tooling": 2,
+  "published": 513,
+  "rejected": 16
  },
  "games": [
   {
@@ -278,7 +277,7 @@
    "slug": "paintball-squad",
    "title": "Paintball Squad",
    "category": "shooting",
-   "status": "passed",
+   "status": "published",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": "2026-12-14T15:26:00+02:00",
@@ -294,7 +293,7 @@
    "slug": "rainbow-mower",
    "title": "Rainbow Mower",
    "category": "arcade",
-   "status": "passed",
+   "status": "published",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": "2026-12-14T15:26:00+02:00",
@@ -310,7 +309,7 @@
    "slug": "reef-reveal",
    "title": "Reef Reveal",
    "category": "action",
-   "status": "passed",
+   "status": "published",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": "2026-12-14T15:26:00+02:00",
@@ -326,7 +325,7 @@
    "slug": "santa-vs-zomby-2",
    "title": "SANTA VS ZOMBY 2",
    "category": "puzzle",
-   "status": "passed",
+   "status": "published",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": "2026-12-14T15:26:00+02:00",
