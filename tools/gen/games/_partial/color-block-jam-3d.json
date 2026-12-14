@@ -3,9 +3,9 @@
  "name": "ColorBlockJam",
  "publisher": "GameMonetize",
  "category": "Puzzle",
- "platform": "Phone and computer",
+ "platform": "Computer",
  "player_size": [
-  800,
+  350,
   600
  ],
  "embed": "https://html5.gamemonetize.co/v2e8sff6u1n25egw59s8b2a1ziexd4f4/?gamedomain=https://boxgames.online/",
@@ -15,36 +15,29 @@
   "120": "/assets/icons/v2/color-block-jam-3d-120.webp"
  },
  "lede": {
-  "en": "ColorBlockJam is a block puzzle: move the coloured blocks so they match and leave the board, level by level. Free in the browser at 800 by 600, with one pre-roll ad that took about 15 seconds and Level 1 arriving at about 40 seconds.",
-  "fr": "ColorBlockJam est un puzzle de blocs : déplacez les blocs colorés pour qu'ils s'accordent et quittent la grille, niveau par niveau. Gratuit dans le navigateur en 800 sur 600, avec une publicité d'entrée d'environ 15 secondes et le niveau 1 qui arrive vers 40 secondes.",
-  "ar": "ColorBlockJam لعبة ألغاز بلوكات: حرّك البلوكات الملوّنة حتى تخرج من الأبواب التي تحمل لونها، مستوى بعد مستوى. تُفتح في المتصفح مع إعلان قبل البداية، والناشر لا يعلّمها جاهزة للهاتف."
+  "en": "ColorBlockJam is a block puzzle in a narrow portrait frame: move the coloured blocks out of the exits of the same colour, level after level, with different items appearing in each one. Free in the browser at 350 by 600 on a computer, with one pre-roll ad of about 15 seconds and Level 1 at about 40 seconds.",
+  "fr": "ColorBlockJam est un puzzle de blocs dans un cadre portrait étroit : faites sortir les blocs colorés par les sorties de la même couleur, niveau après niveau, avec des objets différents qui apparaissent à chacun. Gratuit dans le navigateur en 350 sur 600 sur ordinateur, avec une publicité d'entrée d'environ 15 secondes et le niveau 1 vers 40 secondes."
  },
  "controls": {
   "en": [
    "Mouse click or tap, as the publisher lists it",
-   "The publisher's instruction is one line: mouse click or tap to play. No key, no swipe direction and no button is named, and the page does not add a scheme of its own."
+   "The publisher's instruction is one line: mouse click or tap to play. No key, no swipe direction and no button is named, and this page adds no scheme of its own.",
+   "The publisher also marks this game not mobile-ready, and the controls described are a mouse or a click. A visitor on a phone should not expect it to work there."
   ],
   "fr": [
    "Clic de souris ou appui, comme l'éditeur l'écrit",
-   "L'instruction de l'éditeur tient en une ligne : clic de souris ou appui pour jouer. Aucune touche, aucune direction de glissement et aucun bouton n'est nommé, et cette page n'ajoute pas de schéma de son cru."
-  ],
-  "ar": [
-   "سحب البلوك بالفأرة أو باللمس، كما يكتبه الناشر: «Mouse click or tap to play»",
-   "سطر التحكم عند الناشر جملة واحدة: نقرة فأرة أو لمسة للعب، ولا يسمّي مفتاحًا ولا زرًا ولا اتجاه سحب، وهذه الصفحة لا تضيف مخططًا من عندها. والذي رأيناه أن السحب يحرّك البلوك فعلًا في اللوحة، لا النقر وحده."
+   "L'instruction de l'éditeur tient en une ligne : clic de souris ou appui pour jouer. Aucune touche, aucune direction de glissement et aucun bouton n'est nommé, et cette page n'ajoute pas de schéma de son cru.",
+   "L'éditeur marque aussi ce jeu comme non compatible mobile, et les commandes décrites sont une souris ou un clic. Un visiteur sur téléphone ne doit pas s'attendre à ce qu'il y fonctionne."
   ]
  },
  "meta": {
   "en": {
-   "title": "ColorBlockJam: move the blocks, clear the board | Box Games",
-   "description": "A block puzzle with bright 3D pieces: move the coloured blocks so they match and leave the board. 800 by 600 in the browser, one pre-roll ad, Level 1 at about 40 seconds."
+   "title": "ColorBlockJam: move the blocks out of the matching exits | Box Games",
+   "description": "A block puzzle in a 350 by 600 portrait frame: send the coloured blocks out of the exits of the same colour. On a computer in the browser, one pre-roll ad, Level 1 at about 40 seconds."
   },
   "fr": {
-   "title": "ColorBlockJam : déplacez les blocs, videz la grille | Box Games",
-   "description": "Un puzzle de blocs aux pièces 3D colorées : déplacez-les pour qu'elles s'accordent et quittent la grille. 800 sur 600 dans le navigateur, une publicité d'entrée, niveau 1 vers 40 secondes."
-  },
-  "ar": {
-   "title": "ColorBlockJam: ألغاز بلوكات ملوّنة في المتصفح",
-   "description": "لعبة ألغاز بلوكات: حرّك كل بلوك ملوّن حتى يخرج من الباب الذي بلونه، مستوى بعد مستوى. تُلعب في المتصفح مع إعلان قبل البداية، والناشر لا يعلنها جاهزة للهاتف."
+   "title": "ColorBlockJam : sortez les blocs par les sorties assorties | Box Games",
+   "description": "Un puzzle de blocs en cadre portrait 350 sur 600 : faites sortir les blocs colorés par les sorties de la même couleur. Sur ordinateur dans le navigateur, une publicité d'entrée, niveau 1 vers 40 secondes."
   }
  },
  "article": {
@@ -52,57 +45,50 @@
    {
     "h2": "What ColorBlockJam is",
     "p": [
-     "A block puzzle with bright three-dimensional pieces, published by SKY HIGH STUDIO. The publisher describes the loop in one line: move and match the vibrant blocks to solve each level, plan your moves, and find the right way to clear the board.",
-     "A note on the name, because two spellings are in circulation: the distributor lists the game as Color Block Jam 3D, and the game's own title is ColorBlockJam. This page uses the game's name."
+     "A block puzzle with one rule at its centre: move the coloured blocks out of the exits of the same colour. The publisher says the game has multiple levels, and that various items appear at random in each level to add to the play.",
+     "The name is worth a line: the catalogue feed lists this entry as Color Block Jam 3D, while the publisher's own page for the game titles it ColorBlockJam, which is the name used here."
     ]
    },
    {
     "h2": "The entry: about 40 seconds, 15 of them an ad",
     "p": [
      "Level 1 arrived about 40 seconds after opening the frame, and one pre-roll ad took about 15 seconds of that. It was the only ad we saw at the entry.",
-     "So the wait is real but short by the standards of this catalogue: most of the first minute is the game, not the ad. Nothing here should be read as a claim that the game has no advertising; we saw one ad at the entry and this page says only that."
+     "So the wait is real but short: most of the first minute is the game, not the ad. Nothing here should be read as a claim that the game has no advertising; one ad was seen at the entry and this page says only that."
     ]
    },
    {
     "h2": "What we tried",
     "p": [
-     "We opened it, let the ad finish, and reached Level 1. Then we dragged the red horizontal block, and it moved and left the board, which is the first time in this batch that a drag did exactly what the piece suggested it would.",
-     "That is the whole of our session: one level, one drag, one block removed. We did not finish the level and we did not see a second one, so this page does not describe how the difficulty rises."
+     "We opened it, let the ad finish, and reached Level 1. Then we dragged the red horizontal block, and it moved and left the board through its exit, which is exactly what the rule describes.",
+     "That is the whole of our session: one level, one drag, one block gone. We did not finish the level and we did not see a second one, so this page does not describe how the difficulty rises or what the random items do."
     ]
    },
    {
     "h2": "The controls the publisher lists",
     "p": [
-     "The publisher's instruction is a single line: mouse click or tap to play. There is no key list and no button named anywhere on the source page.",
-     "Our drag worked with the mouse, which fits that line, and nothing more can be said from the source about the touch controls beyond the word tap."
+     "The publisher's instruction is a single line: mouse click or tap to play. There is no key list and no button named on the source page.",
+     "Our drag worked with the mouse, which fits that line. The word tap is the publisher's, not ours, and it sits next to a mobile flag that says no; see the size section below."
     ]
    },
    {
-    "h2": "The size and the devices",
+    "h2": "The size: 350 by 600, and not mobile-ready",
     "p": [
-     "The game fills the frame at 800 by 600, and the publisher marks it mobile ready. In a landscape frame that size a puzzle board takes the middle of the screen with its pieces around it, which suits a mouse or a finger better than a keyboard.",
-     "The publisher names no device-specific control at all: the single instruction, click or tap, is the same sentence for both."
-    ]
-   },
-   {
-    "h2": "What the publisher says the game is",
-    "p": [
-     "The description promises a colourful puzzle with bright 3D visuals, levels that each offer a new challenge, and a tone it calls relaxing yet addictive. It also frames the game as a test of logic and problem solving rather than of speed.",
-     "That is a claim about the whole game, made on the publisher's page. We can confirm the bright 3D look and the puzzle shape from one level, and nothing beyond that."
+     "The frame is 350 by 600, which is portrait and narrow: on a computer the board stands in a tall column rather than filling the window. That suits a puzzle where the pieces travel downwards, and it is worth knowing before you open it on a wide screen. At 350 pixels wide the board arrives as a tall strip, with the rest of a laptop screen left empty beside it.",
+     "The publisher also marks the game not mobile-ready. So despite the word tap in the instruction line, this page does not promise it on a phone, and a visitor on one should expect a tall frame that may not respond."
     ]
    },
    {
     "h2": "What the publisher does not say",
     "p": [
-     "Missing from the source: how many levels there are, whether a move can be undone, whether there is a hint, what happens when the board is full and no block can leave it, and whether progress is saved between visits.",
+     "Missing from the source: how many levels multiple means, whether a move can be undone, whether there is a hint, and what happens when the board is full and no block can reach its exit.",
      "This page leaves those open. A reader who wants them will find them by playing."
     ]
    },
    {
     "h2": "Who it suits",
     "p": [
-     "It suits someone who wants a quiet block puzzle with a short entry: one ad, about 40 seconds, then a board. It suits a mouse or a finger rather than a keyboard, since the publisher names no key at all.",
-     "It does not suit a player looking for action, and it does not suit anyone who wants to know the level count before starting, because neither the source nor this page can say."
+     "It suits someone who wants a short entry into a quiet block puzzle on a computer: one ad, about 40 seconds, then a board. It suits a mouse rather than a keyboard, since the publisher names no key at all.",
+     "It does not suit a phone visitor, given the publisher's own mobile flag, and it does not suit anyone who wants the level count before starting, because the source only says multiple."
     ]
    }
   ],
@@ -110,113 +96,50 @@
    {
     "h2": "Ce qu'est ColorBlockJam",
     "p": [
-     "Un puzzle de blocs aux pièces tridimensionnelles colorées, publié par SKY HIGH STUDIO. L'éditeur décrit la boucle en une ligne : déplacer et accorder les blocs pour résoudre chaque niveau, préparer ses coups et trouver le bon moyen de vider la grille.",
-     "Un mot sur le nom, car deux graphies circulent : le distributeur liste le jeu sous Color Block Jam 3D, et le titre du jeu lui-même est ColorBlockJam. Cette page utilise le nom du jeu."
+     "Un puzzle de blocs avec une règle au centre : faire sortir les blocs colorés par les sorties de la même couleur. L'éditeur indique que le jeu compte plusieurs niveaux, et que divers objets apparaissent au hasard dans chacun pour enrichir le jeu.",
+     "Un mot sur le nom : le flux du catalogue liste cette entrée sous Color Block Jam 3D, alors que la page de l'éditeur pour ce jeu le nomme ColorBlockJam, qui est le nom utilisé ici."
     ]
    },
    {
     "h2": "L'entrée : environ 40 secondes, dont 15 de publicité",
     "p": [
      "Le niveau 1 est arrivé environ 40 secondes après l'ouverture du cadre, et une publicité d'entrée en a pris environ 15. C'est la seule publicité vue à l'entrée.",
-     "L'attente est donc réelle mais courte pour ce catalogue : l'essentiel de la première minute est le jeu, pas la publicité. Rien ici ne doit se lire comme l'affirmation que le jeu est sans publicité ; nous avons vu une publicité à l'entrée et cette page ne dit que cela."
+     "L'attente est donc réelle mais courte : l'essentiel de la première minute est le jeu, pas la publicité. Rien ici ne doit se lire comme l'affirmation que le jeu est sans publicité ; une publicité a été vue à l'entrée et cette page ne dit que cela."
     ]
    },
    {
     "h2": "Ce que nous avons essayé",
     "p": [
-     "Nous l'avons ouvert, laissé la publicité se terminer, et atteint le niveau 1. Puis nous avons fait glisser le bloc horizontal rouge, et il a bougé puis quitté la grille : c'est la première fois dans cette série qu'un glissement fait exactement ce que la pièce laissait attendre.",
-     "C'est toute notre session : un niveau, un glissement, un bloc retiré. Nous n'avons pas terminé le niveau et nous n'en avons pas vu de second, donc cette page ne décrit pas la montée en difficulté."
+     "Nous l'avons ouvert, laissé la publicité se terminer, et atteint le niveau 1. Puis nous avons fait glisser le bloc horizontal rouge, et il a bougé puis quitté la grille par sa sortie, exactement comme la règle le décrit.",
+     "C'est toute notre session : un niveau, un glissement, un bloc sorti. Nous n'avons pas terminé le niveau et nous n'en avons pas vu de second, donc cette page ne décrit ni la montée en difficulté ni ce que font les objets aléatoires."
     ]
    },
    {
     "h2": "Les commandes que l'éditeur liste",
     "p": [
      "L'instruction de l'éditeur est une seule ligne : clic de souris ou appui pour jouer. Aucune liste de touches et aucun bouton n'est nommé sur la page source.",
-     "Notre glissement a fonctionné à la souris, ce qui correspond à cette ligne, et la source ne permet rien de plus sur le tactile que le mot appui."
+     "Notre glissement a fonctionné à la souris, ce qui correspond à cette ligne. Le mot appui est celui de l'éditeur, pas le nôtre, et il voisine avec un indicateur mobile qui dit non ; voir la section sur le format."
     ]
    },
    {
-    "h2": "Le format et les appareils",
+    "h2": "Le format : 350 sur 600, et pas compatible mobile",
     "p": [
-     "Le jeu remplit le cadre en 800 sur 600, et l'éditeur le marque compatible mobile. Dans un cadre paysage de cette taille, une grille de puzzle occupe le milieu de l'écran avec ses pièces autour, ce qui convient mieux à une souris ou à un doigt qu'à un clavier.",
-     "L'éditeur ne nomme aucune commande propre à un appareil : l'unique instruction, clic ou appui, est la même phrase pour les deux."
-    ]
-   },
-   {
-    "h2": "Ce que l'éditeur dit du jeu",
-    "p": [
-     "La description promet un puzzle coloré aux visuels 3D lumineux, des niveaux qui offrent chacun un défi nouveau, et un ton qu'elle qualifie de relaxant et pourtant addictif. Elle présente aussi le jeu comme un test de logique et de résolution de problèmes plutôt que de vitesse.",
-     "C'est une promesse sur le jeu entier, faite sur la page de l'éditeur. Nous pouvons confirmer le look 3D coloré et la forme du puzzle sur un niveau, et rien de plus."
+     "Le cadre fait 350 sur 600, donc portrait et étroit : sur ordinateur, la grille se tient dans une colonne haute plutôt que de remplir la fenêtre. Cela convient à un puzzle dont les pièces voyagent vers le bas, et il vaut mieux le savoir avant de l'ouvrir sur un grand écran.",
+     "L'éditeur marque aussi le jeu comme non compatible mobile. Malgré le mot appui dans la ligne d'instruction, cette page ne le promet donc pas sur téléphone, et un visiteur sur mobile doit s'attendre à un cadre haut qui peut ne pas répondre."
     ]
    },
    {
     "h2": "Ce que l'éditeur ne dit pas",
     "p": [
-     "Absents de la source : combien il y a de niveaux, si un coup peut être annulé, s'il existe un indice, ce qui arrive quand la grille est pleine et qu'aucun bloc ne peut sortir, et si la progression est sauvegardée entre deux visites.",
+     "Absents de la source : combien de niveaux représente « plusieurs », si un coup peut être annulé, s'il existe un indice, et ce qui arrive quand la grille est pleine et qu'aucun bloc ne peut atteindre sa sortie.",
      "Cette page les laisse ouvertes. Qui les veut les trouvera en jouant."
     ]
    },
    {
     "h2": "À qui cela convient",
     "p": [
-     "À qui cherche un puzzle de blocs tranquille avec une entrée courte : une publicité, environ 40 secondes, puis une grille. À une souris ou à un doigt plutôt qu'à un clavier, puisque l'éditeur ne nomme aucune touche.",
-     "Pas à un joueur qui cherche de l'action, ni à qui veut connaître le nombre de niveaux avant de commencer, car ni la source ni cette page ne peuvent le dire."
-    ]
-   }
-  ],
-  "ar": [
-   {
-    "h2": "ما هي ColorBlockJam",
-    "p": [
-     "لعبة ألغاز بلوكات تُلعب في المتصفح، وفكرتها في سطر واحد يكتبه الناشر: حرّك البلوكات الملوّنة حتى تخرج من الأبواب التي تحمل اللون نفسه. ويضيف الوصف أن للعبة عدة مستويات، وأن عناصر متنوعة تظهر في كل مستوى بشكل عشوائي لتزيد متعة اللعب، أي أن المستويات تتشابه في القاعدة وتختلف في التفاصيل.",
-     "وصفحة الموزّع تكتب أن مطوّرها ZhangChuan، وأنها نُشرت في 6 أغسطس 2025. ولا تنشر الصفحة تقييمًا ولا عددًا للاعبين، فهذه الصفحة لا تضع رقمًا من عندها."
-    ]
-   },
-   {
-    "h2": "الاسم: ColorBlockJam لا Color Block Jam 3D",
-    "p": [
-     "الاسم على صفحة الناشر هو ColorBlockJam كلمة واحدة بلا مسافات، وهو الاسم المعتمد في عنوان هذه الصفحة ونصها. أما المسار الذي تصل به إلى الموقع فيكتب color-block-jam-3d، وهو اسم ملف لا اسم لعبة، ولهذا قد تجد الاسمين في مكانين مختلفين: اسم رسمي عند الناشر، واسم مسار داخلي عندنا."
-    ]
-   },
-   {
-    "h2": "قبل أن تبدأ: إعلان، ثم المستوى الأول",
-    "p": [
-     "عند الفتح يظهر إعلان قبل البداية مدته نحو 15 ثانية، وبعده تبدأ اللعبة. والزمن من لحظة الفتح حتى الوصول إلى المستوى الأول كان نحو 40 ثانية، أي أن الإعلان يستهلك جزءًا كبيرًا من أول دقيقة قبل أن ترى اللوحة.",
-     "والإعلان يظهر قبل اللعبة لا داخلها: بعد انتهائه تبدأ الجولة، ولم يقطع اللعب شيء في التجربة القصيرة التي أجريناها."
-    ]
-   },
-   {
-    "h2": "ما جرّبناه وما لم نجرّبه",
-    "p": [
-     "جرّبنا ثلاثة أشياء، ونسجّلها كما هي: اللعبة تُفتح وتعمل في المتصفح، والوصول إلى المستوى الأول استغرق نحو 40 ثانية منها إعلان قبل البداية بنحو 15 ثانية، وسحب بلوك حرّكه في اللوحة فعلًا.",
-     "ولم نجرّب ما بعد ذلك: لا نعرف كم مستوى في اللعبة، ولا ما هي العناصر التي تظهر عشوائيًا ولا ما تفعله، ولا هل هناك عدّاد حركات أو نجوم أو تقييم في نهاية المستوى، ولا هل يظهر الإعلان في كل فتح أم في الأول فقط."
-    ]
-   },
-   {
-    "h2": "ما يقوله الوصف وما لا يقوله",
-    "p": [
-     "وصف الناشر قصير ويقول ثلاثة أشياء: حرّك البلوكات الملوّنة، وأخرجها من الأبواب التي تحمل لونها، ولكل مستوى عناصر تظهر عشوائيًا. وهو لا يذكر عدد البلوكات في اللوحة، ولا كيف تُرتَّب الحركات، ولا هل الحركة محدودة بعدد.",
-     "وهذا القصر لا يعني عيبًا في اللعبة، لكنه يعني أن من يفتحها يعرف الهدف ولا يعرف القواعد كاملة قبل أن يجرّب: هل يتحرك البلوك في خط واحد أم في أي اتجاه؟ وهل يخرج من الباب الذي يمر به أم يجب أن يتوقف عنده؟ أسئلة تظهر من اللعب لا من الوصف، وهذه الصفحة لا تجيب عنها."
-    ]
-   },
-   {
-    "h2": "الهاتف والحاسوب",
-    "p": [
-     "صفحة الناشر تعلّم اللعبة بأنها غير جاهزة للهاتف (Mobile Ready: No)، وشاشتها عمودية. ولهذا لا نكتب هنا أن اللعبة تعمل على الهاتف: الذي نعرفه أن الناشر نفسه لا يعلنها للهاتف، ومن يفتحها على شاشة صغيرة يفتحها على مسؤوليته.",
-     "أما على الحاسوب فتعمل في المتصفح بلا تثبيت وبلا حساب، وهذا ما رأيناه."
-    ]
-   },
-   {
-    "h2": "لمن تناسب",
-    "p": [
-     "تناسب من يحب ألغاز البلوكات التي تُحل بالترتيب لا بالسرعة، ومن يفضّل جلسة قصيرة على مستوى واحد. الفكرة واضحة من أول ثانية: لكل لون باب، ولكل باب لون واحد.",
-     "ولا تناسب من يريد اللعب على الهاتف، ولا من لا يحب انتظار إعلان قبل أن يبدأ، ولا من يبحث عن لعبة حركة أو لاعبين اثنين."
-    ]
-   },
-   {
-    "h2": "الخلاصة",
-    "p": [
-     "ColorBlockJam فكرة ألغاز نظيفة ومكتوبة في سطر: بلوكات ملوّنة وأبواب بألوانها، ومستويات تختلف بما يظهر فيها من عناصر. وما ينقص الصفحة اليوم هو التفاصيل التي لا يعطيها الناشر ولا تعطيها تجربة قصيرة: عدد المستويات، ومعنى العناصر العشوائية، وما يحدث في نهاية المستوى."
+     "À qui cherche une entrée courte dans un puzzle de blocs tranquille sur ordinateur : une publicité, environ 40 secondes, puis une grille. À une souris plutôt qu'à un clavier, puisque l'éditeur ne nomme aucune touche.",
+     "Pas à un visiteur sur téléphone, vu l'indicateur mobile de l'éditeur, ni à qui veut connaître le nombre de niveaux avant de commencer, car la source ne dit que « plusieurs »."
     ]
    }
   ]
@@ -225,15 +148,19 @@
   "en": [
    [
     "Is ColorBlockJam free?",
-    "Yes. It plays in the browser in the frame on this page at 800 by 600, with no download and no account."
+    "Yes. It plays in the browser in the frame on this page at 350 by 600, with no download and no account."
    ],
    [
     "What is the goal?",
-    "To move and match the coloured blocks so they clear the board, level by level, as the publisher describes it."
+    "To move the coloured blocks out of the exits of the same colour, level by level, as the publisher describes it."
    ],
    [
     "What are the controls?",
     "The publisher lists one line: mouse click or tap to play. No key is named, and our mouse drag worked."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher marks the game not mobile-ready, so this page does not promise it there, even though the instruction line says tap."
    ],
    [
     "How long does it take to get into the game?",
@@ -241,25 +168,29 @@
    ],
    [
     "Are there ads?",
-    "We saw one pre-roll ad at the entry. This page makes no claim that the game is ad-free."
+    "One pre-roll ad was seen at the entry. This page makes no claim that the game is ad-free."
    ],
    [
     "Did you finish a level?",
-    "No. We dragged one block off the board on Level 1 and stopped there, so the difficulty after the first level is not described here."
+    "No. We dragged one block out through its exit on Level 1 and stopped there."
    ]
   ],
   "fr": [
    [
     "ColorBlockJam est-il gratuit ?",
-    "Oui. Il se joue dans le navigateur, dans le cadre de cette page, en 800 sur 600, sans téléchargement ni compte."
+    "Oui. Il se joue dans le navigateur, dans le cadre de cette page, en 350 sur 600, sans téléchargement ni compte."
    ],
    [
     "Quel est le but ?",
-    "Déplacer et accorder les blocs colorés pour vider la grille, niveau par niveau, comme le décrit l'éditeur."
+    "Faire sortir les blocs colorés par les sorties de la même couleur, niveau par niveau, comme le décrit l'éditeur."
    ],
    [
     "Quelles sont les commandes ?",
     "L'éditeur donne une ligne : clic de souris ou appui pour jouer. Aucune touche n'est nommée, et notre glissement à la souris a fonctionné."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur marque le jeu comme non compatible mobile, donc cette page ne le promet pas sur téléphone, même si la ligne d'instruction parle d'appui."
    ],
    [
     "Combien de temps pour entrer dans le jeu ?",
@@ -267,39 +198,13 @@
    ],
    [
     "Y a-t-il des publicités ?",
-    "Nous avons vu une publicité d'entrée. Cette page n'affirme pas que le jeu est sans publicité."
+    "Une publicité d'entrée a été vue au lancement. Cette page n'affirme pas que le jeu est sans publicité."
    ],
    [
     "Avez-vous terminé un niveau ?",
-    "Non. Nous avons retiré un bloc de la grille au niveau 1 et nous sommes arrêtés là, donc la difficulté après le premier niveau n'est pas décrite ici."
-   ]
-  ],
-  "ar": [
-   [
-    "هل ColorBlockJam مجانية؟",
-    "تُلعب في المتصفح بلا تثبيت وبلا حساب، وهذا ما رأيناه."
-   ],
-   [
-    "هل تعمل على الهاتف؟",
-    "الناشر يعلّمها بأنها غير جاهزة للهاتف (Mobile Ready: No)، فلا نعد بتشغيلها على شاشة صغيرة."
-   ],
-   [
-    "كيف ألعب؟",
-    "بسحب البلوك كما رأينا، وبالنقر أو اللمس كما يكتب الناشر في سطر التحكم."
-   ],
-   [
-    "هل فيها إعلان؟",
-    "نعم، إعلان قبل البداية بنحو 15 ثانية في التجربة التي أجريناها."
-   ],
-   [
-    "كم مستوى فيها؟",
-    "لا نعرف، والناشر يذكر أن للعبة عدة مستويات دون عدد."
-   ],
-   [
-    "من طوّرها ومتى نُشرت؟",
-    "صفحة الموزّع تكتب ZhangChuan، وتاريخ النشر 6 أغسطس 2025."
+    "Non. Nous avons fait sortir un bloc par sa sortie au niveau 1 et nous nous sommes arrêtés là."
    ]
   ]
  },
- "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page (gamemonetize.com/color-block-jam-3d-game, by SKY HIGH STUDIO, 800x600, published 14 Dec 2026, instructions 'Mouse click or tap to play', description naming move-and-match blocks, bright 3D visuals, relaxing yet addictive) and from the tester's report in registry.json on 2026-12-14: Level 1 reached in about 40 seconds including a ~15 second pre-roll, one pre-roll ad only, and a drag that moved the red horizontal block off the board. The name is ColorBlockJam per the registry note; the distributor lists it as Color Block Jam 3D. No frames captured yet: the block needs assets/shots/color-block-jam-3d-1-v1.webp, the two icons and the play captures before a page can be built."
+ "notes": "Shared fields and en/fr only; no Arabic written here. Facts from the publisher page for THIS game, gamemonetize.com/colorblockjam-game: by ZhangChuan, Mobile Ready: No, size 350x600, published 6 Aug 2025, instructions 'Mouse click or tap to play', description 'Move the colored blocks out of the exits of the same color. The game has multiple levels, and various items will randomly appear in each level'. A different entry, color-block-jam-3d-game, is another game titled Color Block Jam 3D by a different studio at 800x600 and mobile-ready yes; its facts are not used here. Measured 2026-12-14 per registry.json: Level 1 in about 40 seconds including a ~15 second pre-roll, one pre-roll only, and a drag that moved the red horizontal block out of the board. Platform is Computer only because the publisher marks it not mobile-ready. No frames captured yet: the block needs assets/shots/color-block-jam-3d-1-v1.webp, the two icons and the play captures before a page can be built."
 }
