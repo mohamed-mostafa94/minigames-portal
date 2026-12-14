@@ -1,4 +1,4 @@
 slug,reason,date
 bomber-friends,"multiplayer: Play Now stuck on Trying to join game, gameplay unreachable; start-screen figure in place",2026-12-14
 bushman-bamboo,GamePix pre-roll ad stalls with a frozen "Ad will be closed in 31 secs" countdown and SKIP does nothing (two fresh loads),2026-12-14
-candy-bounce,female character (the game's own mascot) stands in the middle of every gameplay screen, so no frame without her; needs a decision on the no-female-character rule,2026-12-14
+captain-space,keyboard-only: title screen asks for SPACE and nothing else; click and a synthetic Space keydown inside the game frame do not start it,2026-12-14
