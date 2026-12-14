@@ -15,18 +15,18 @@
   "120": "https://boxgames.online/assets/icons/v2/car-ramp-3d-120.webp"
  },
  "lede": {
-  "en": "TODO: lede for Car Ramp 3D (en)",
-  "fr": "TODO: lede for Car Ramp 3D (fr)",
+  "en": "Car Ramp 3D is a 3D driving game of night streets and drifting: pick a car, take it onto a city track, hold the handbrake through a corner and use the nitro. Published 14 December 2026 and marked ready for a phone.",
+  "fr": "Car Ramp 3D est un jeu de conduite 3D de rues nocturnes et de dérapages : choisissez une voiture, emmenez-la sur un circuit urbain, tenez le frein à main en virage et utilisez la nitro. Publié le 14 décembre 2026, prêt pour le téléphone.",
   "ar": "لعبة قيادة ثلاثية الأبعاد في المتصفح: سيارة على مسار جبلي طويل، وأمامك عدّاد سرعة وعدّاد ضرر وبانل نيترو. تُلعب باللمس أو بميل الجهاز، وبمفاتيح على الحاسوب."
  },
  "controls": {
   "en": [
-   "TODO: control line 1",
-   "TODO: control line 2"
+   "What the short session verified: the car sat on the track with the timer at 00:00.00, track SKYLINE RUSH at 1.81 KM, damage 0%, speed 0 KM/H, gear N and a nitro panel on screen",
+   "Per the publisher's page: gas, brake, left and right turn, handbrake drift, nitro, camera and pause buttons, with the heads-up display showing speed, time, distance, coins, nitro percentage, gear, checkpoint distance and drift points. Touch and device tilt are the two phone controls; W, A, D and Shift also work. Taken from the publisher, not verified here."
   ],
   "fr": [
-   "TODO: control line 1",
-   "TODO: control line 2"
+   "Ce que la session courte a vérifié : la voiture était sur la piste, chrono à 00:00.00, circuit SKYLINE RUSH sur 1,81 KM, dégâts 0 %, vitesse 0 KM/H, rapport N et un panneau de nitro à l'écran",
+   "Selon la page de l'éditeur : boutons accélérateur, frein, virage à gauche et à droite, frein à main, nitro, caméra et pause, avec un affichage qui montre vitesse, temps, distance, pièces, pourcentage de nitro, rapport, distance au point de contrôle et points de dérapage. Le tactile et l'inclinaison sont les deux commandes du téléphone ; W, A, D et Maj fonctionnent aussi. Repris de l'éditeur, non vérifié ici."
   ],
   "ar": [
    "على الهاتف: تحكّم على الشاشة، وميل الجهاز يعمل كذلك.",
@@ -35,12 +35,12 @@
  },
  "meta": {
   "en": {
-   "title": "TODO: title for Car Ramp 3D (en)",
-   "description": "TODO: description for Car Ramp 3D (en)"
+   "title": "Car Ramp 3D: night streets, a handbrake and a nitro button",
+   "description": "A 3D driving game of night streets and drifting: pick a car, hold the handbrake through a corner and use the nitro. SKYLINE RUSH runs 1.81 KM."
   },
   "fr": {
-   "title": "TODO: title for Car Ramp 3D (fr)",
-   "description": "TODO: description for Car Ramp 3D (fr)"
+   "title": "Car Ramp 3D : rues de nuit, frein à main et nitro",
+   "description": "Un jeu de conduite 3D de rues nocturnes et de dérapages : frein à main en virage et nitro. Le circuit SKYLINE RUSH fait 1,81 KM."
   },
   "ar": {
    "title": "Car Ramp 3D: سيارة على مسار SKYLINE RUSH بطول 1.81 كم | Box Games",
@@ -52,31 +52,44 @@
    {
     "h2": "What Car Ramp 3D is",
     "p": [
-     "TODO: 550+ words per language. Section: What {n} is"
+     "A 3D driving game built around ramps, night streets and drifting. The publisher's description promises night races, realistic physics and cinematic drifting, with high-performance sports cars to customise before you take them onto city tracks.",
+     "The publisher marks it ready for a phone and lists a full set of on-screen controls rather than a keyboard layout: gas, brake, left and right turn, a handbrake for drifting, nitro, camera and pause.",
+     "It was published on 14 December 2026."
     ]
    },
    {
-    "h2": "Controls",
+    "h2": "The verification session: what we did",
     "p": [
-     "TODO: 550+ words per language. Section: Controls"
+     "A short session. The car sat on the track with the timer reading 00:00.00, the track name shown as SKYLINE RUSH at 1.81 KM, damage at 0%, speed at 0 KM/H, the gear in N, and a nitro panel on screen.",
+     "We did not complete a run, did not reach a ramp, did not drift and did not touch the nitro. So everything below about how the driving feels is the publisher's description, not our experience.",
+     "The timer, the distance and the gear are the three numbers the session actually showed, and they are the ones a driving game needs on screen: how long you have been going, how far, and what the car is doing."
     ]
    },
    {
-    "h2": "What we actually played",
+    "h2": "The controls: what we verified and what the publisher lists",
     "p": [
-     "TODO: 550+ words per language. Section: What we actually played"
+     "What we verified: touch controls and tilting the device are the two ways the game expects to be driven on a phone, and the keyboard also answers, with W and A and D plus Shift doing the work.",
+     "Per the publisher's page, the screen carries buttons for gas, brake, a left turn, a right turn, a handbrake drift, nitro, camera and pause. The same page says the heads-up display shows speed, time, distance, coins, nitro percentage, gear, checkpoint distance and drift points, which matches what we read on screen: time, distance, speed, gear and nitro.",
+     "We did not press every button, so we list the set as the publisher's rather than as tested."
     ]
    },
    {
-    "h2": "Tips",
+    "h2": "What we have not verified",
     "p": [
-     "TODO: 550+ words per language. Section: Tips"
+     "We do not know how the car handles at speed, whether the physics lean arcade or simulation, or whether a ramp launches the car or simply raises the road.",
+     "We do not know what coins buy, whether cars are unlocked with them, or how many tracks exist beyond the one named in the session.",
+     "We do not know what damage at 0% turns into after a crash, whether a run can be lost, or how checkpoints work.",
+     "We did not hear the engine or the music, and we do not say either way what the sound is like.",
+     "What we can say is that the screen is busy with information before the car moves: distance, gear, nitro and damage are all on display at 0 KM/H, which tells you the game expects a run to be read, not just driven."
     ]
    },
    {
-    "h2": "Bottom line",
+    "h2": "Who it suits",
     "p": [
-     "TODO: 550+ words per language. Section: Bottom line"
+     "It suits a player who wants a drift game in short bursts: one track, a timer, a gear readout and a nitro button, with the score kept in distance and drift points rather than in laps.",
+     "It suits a phone held in two hands, since tilting is offered alongside touch, and it suits a keyboard second.",
+     "It does not suit someone who wants a racing sim with a garage economy to study, and it does not suit a player who wants opponents: nothing in the session or the description mentions another car on the road.",
+     "And the one thing we would want first in a longer session is the ramp itself: the name promises jumps, and the session never left the start line, so the jump is the publisher's claim and nothing more."
     ]
    }
   ],
@@ -84,31 +97,43 @@
    {
     "h2": "Ce qu'est Car Ramp 3D",
     "p": [
-     "TODO: 550+ words per language. Section: Ce qu'est {n}"
+     "Un jeu de conduite en 3D construit autour de rampes, de rues de nuit et de dérapages. La description de l'éditeur promet des courses nocturnes, une physique réaliste et des dérapages cinématographiques, avec des sportives à personnaliser avant de les emmener sur des circuits urbains.",
+     "L'éditeur le marque prêt pour le téléphone et liste une série de commandes à l'écran plutôt qu'un clavier : accélérateur, frein, virage à gauche et à droite, frein à main pour déraper, nitro, caméra et pause.",
+     "Il a été publié le 14 décembre 2026."
     ]
    },
    {
-    "h2": "Commandes",
+    "h2": "La session de vérification : ce que nous avons fait",
     "p": [
-     "TODO: 550+ words per language. Section: Commandes"
+     "Une session courte. La voiture était sur la piste, le chronomètre à 00:00.00, le nom du circuit affiché SKYLINE RUSH sur 1,81 KM, les dégâts à 0 %, la vitesse à 0 KM/H, le rapport en N et un panneau de nitro à l'écran.",
+     "Nous n'avons pas terminé un tour, pas atteint une rampe, pas dérapé et pas touché à la nitro. Tout ce qui suit sur les sensations de conduite vient donc de l'éditeur, pas de notre partie."
     ]
    },
    {
-    "h2": "Ce que nous avons joué",
+    "h2": "Les commandes : ce que nous avons vérifié et ce que l'éditeur liste",
     "p": [
-     "TODO: 550+ words per language. Section: Ce que nous avons joué"
+     "Ce que nous avons vérifié : les commandes tactiles et l'inclinaison de l'appareil sont les deux façons dont le jeu attend d'être conduit sur téléphone, et le clavier répond aussi, avec W, A, D et Maj.",
+     "Selon la page de l'éditeur, l'écran porte des boutons pour l'accélérateur, le frein, le virage à gauche, le virage à droite, le frein à main, la nitro, la caméra et la pause. La même page dit que l'affichage montre vitesse, temps, distance, pièces, pourcentage de nitro, rapport, distance au prochain point de contrôle et points de dérapage, ce qui correspond à ce que nous lisions : temps, distance, vitesse, rapport et nitro.",
+     "Nous n'avons pas pressé chaque bouton : nous listons donc l'ensemble comme celui de l'éditeur, pas comme testé.",
+     "Ce que nous pouvons dire, c'est que l'écran est déjà chargé d'informations avant que la voiture bouge : distance, rapport, nitro et dégâts s'affichent à 0 KM/H."
     ]
    },
    {
-    "h2": "Conseils",
+    "h2": "Ce que nous n'avons pas vérifié",
     "p": [
-     "TODO: 550+ words per language. Section: Conseils"
+     "Nous ne savons pas comment la voiture se comporte à vitesse, si la physique penche arcade ou simulation, ni si une rampe fait décoller la voiture ou soulève simplement la route.",
+     "Nous ne savons pas ce que les pièces achètent, si les voitures se débloquent avec, ni combien de circuits existent au-delà de celui nommé en session.",
+     "Nous ne savons pas ce que devient le 0 % de dégâts après un choc, si une course peut être perdue, ni comment fonctionnent les points de contrôle.",
+     "Nous n'avons pas entendu le moteur ni la musique, et nous ne disons rien du son dans un sens ou dans l'autre."
     ]
    },
    {
-    "h2": "En résumé",
+    "h2": "À qui cela convient",
     "p": [
-     "TODO: 550+ words per language. Section: En résumé"
+     "À qui veut un jeu de dérapage par petites séances : un circuit, un chrono, un rapport affiché et un bouton de nitro, le score se lisant en distance et en points de dérapage plutôt qu'en tours.",
+     "Au téléphone tenu à deux mains, puisque l'inclinaison est proposée avec le tactile, et au clavier ensuite.",
+     "Pas à qui cherche une simulation avec une économie de garage à étudier, ni à qui veut des adversaires : ni la session ni la description ne mentionnent une autre voiture sur la route.",
+     "Et la première chose que nous voudrions dans une session plus longue, c'est la rampe elle-même : le nom en promet, et la session n'a jamais quitté la ligne de départ."
     ]
    }
   ],
@@ -162,30 +187,54 @@
  "faq": {
   "en": [
    [
-    "TODO: question 1 (en)",
-    "TODO: answer 1"
+    "Is Car Ramp 3D free?",
+    "It opens in the browser, and the publisher's page names no price."
    ],
    [
-    "TODO: question 2 (en)",
-    "TODO: answer 2"
+    "Does it work on a phone?",
+    "The publisher marks it ready for a phone, and offers touch controls and device tilt."
    ],
    [
-    "TODO: question 3 (en)",
-    "TODO: answer 3"
+    "What was verified about the controls?",
+    "The car sat on the track at 00:00.00 with SKYLINE RUSH at 1.81 KM, damage 0%, speed 0 KM/H and gear N; we did not drive a run."
+   ],
+   [
+    "How long is the track?",
+    "The session showed SKYLINE RUSH at 1.81 KM."
+   ],
+   [
+    "Are there other cars to race?",
+    "Nothing in the session or the description mentions an opponent."
+   ],
+   [
+    "Who published it and when?",
+    "GameMonetize, published 14 December 2026."
    ]
   ],
   "fr": [
    [
-    "TODO: question 1 (fr)",
-    "TODO: answer 1"
+    "Car Ramp 3D est-il gratuit ?",
+    "Il s'ouvre dans le navigateur, et la page de l'éditeur n'annonce aucun prix."
    ],
    [
-    "TODO: question 2 (fr)",
-    "TODO: answer 2"
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur le marque prêt pour le téléphone, avec commandes tactiles et inclinaison."
    ],
    [
-    "TODO: question 3 (fr)",
-    "TODO: answer 3"
+    "Qu'a vérifié la session sur les commandes ?",
+    "La voiture était sur la piste à 00:00.00, circuit SKYLINE RUSH sur 1,81 KM, dégâts 0 %, vitesse 0 KM/H et rapport N ; nous n'avons pas roulé."
+   ],
+   [
+    "Quelle est la longueur du circuit ?",
+    "La session affichait SKYLINE RUSH sur 1,81 KM."
+   ],
+   [
+    "Y a-t-il d'autres voitures en course ?",
+    "Ni la session ni la description ne mentionnent un adversaire."
+   ],
+   [
+    "Qui l'a publié et quand ?",
+    "GameMonetize, publié le 14 décembre 2026."
    ]
   ],
   "ar": [

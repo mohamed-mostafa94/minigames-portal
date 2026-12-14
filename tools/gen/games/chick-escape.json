@@ -15,18 +15,18 @@
   "120": "https://boxgames.online/assets/icons/v2/chick-escape-120.webp"
  },
  "lede": {
-  "en": "TODO: lede for Chick Escape (en)",
-  "fr": "TODO: lede for Chick Escape (fr)",
+  "en": "Chick Escape is a 3D kitchen escape game: a small chick collects food, dodges a guard cat and slips out through secret doors across 50 levels. Published 14 December 2026 and marked ready for a phone.",
+  "fr": "Chick Escape est un jeu d'évasion 3D dans une cuisine : un poussin ramasse de la nourriture, évite un chat gardien et sort par des portes secrètes sur 50 niveaux. Publié le 14 décembre 2026, prêt pour le téléphone.",
   "ar": "لعبة أركيد أفقية تُلعب في المتصفح: كتكوت صغير يتحرّك في مستوى مرسوم، وعليك أن تسوقه بالعصا على الشاشة أو بالمفاتيح. تُفتح بضغطة واحدة، وتعمل على الهاتف والحاسوب."
  },
  "controls": {
   "en": [
-   "TODO: control line 1",
-   "TODO: control line 2"
+   "What the short session verified: the on-screen joystick and the Jump button respond, and so do WASD or the arrow keys with Space",
+   "Per the publisher's page: arrows or WASD to move, Space to jump, Shift to sneak, keys 1 to 6 for the six power-ups, a click on a tile to move with the mouse, and a virtual joystick with touch buttons on a phone. Those are the publisher's words, not verified here."
   ],
   "fr": [
-   "TODO: control line 1",
-   "TODO: control line 2"
+   "Ce que la session courte a vérifié : le joystick à l'écran et le bouton Jump répondent, et WASD ou les flèches avec Espace aussi",
+   "Selon la page de l'éditeur : flèches ou WASD pour se déplacer, Espace pour sauter, Maj pour se faufiler, les touches 1 à 6 pour les six bonus, un clic sur une case à la souris, et un joystick virtuel avec boutons tactiles sur téléphone. Ce sont les mots de l'éditeur, pas des vérifications."
   ],
   "ar": [
    "على الهاتف: عصا تحكّم على الشاشة تنقل الكتكوت، وزر Jump يقفز به.",
@@ -35,12 +35,12 @@
  },
  "meta": {
   "en": {
-   "title": "TODO: title for Chick Escape (en)",
-   "description": "TODO: description for Chick Escape (en)"
+   "title": "Chick Escape: sneak the kitchen, dodge the cat, find the door",
+   "description": "A 3D kitchen escape: a small chick collects food, dodges a guard cat and slips out through secret doors across 50 levels."
   },
   "fr": {
-   "title": "TODO: title for Chick Escape (fr)",
-   "description": "TODO: description for Chick Escape (fr)"
+   "title": "Chick Escape : traversez la cuisine et échappez au chat",
+   "description": "Une évasion 3D dans une cuisine : un poussin ramasse de la nourriture, évite un chat gardien et sort par des portes secrètes."
   },
   "ar": {
    "title": "Chick Escape: كتكوت يتحرك في مستوى مرسوم بعصا وزر قفز | Box Games",
@@ -52,31 +52,43 @@
    {
     "h2": "What Chick Escape is",
     "p": [
-     "TODO: 550+ words per language. Section: What {n} is"
+     "A 3D kitchen escape game with a chick for a hero. The publisher's description sets the scene: a giant kitchen, an adorable little chick, food to collect and a clever guard cat to avoid, with the way out through secret doors across 50 levels that get harder as they go.",
+     "Coins earned in play unlock upgrades, and six power-ups do the heavy lifting: a speed boost, a long jump, invisibility, freeze, a magnet and a shield. The publisher also lists automatic progress saving and colourful 3D graphics.",
+     "It is published by GameMonetize on 14 December 2026 and marked as ready for a phone."
     ]
    },
    {
-    "h2": "Controls",
+    "h2": "The verification session: what we did",
     "p": [
-     "TODO: 550+ words per language. Section: Controls"
+     "A short session, and the level we landed on named itself Breakfast Corner, First Light. The timer ran from 0:00 to 0:05 while a counter read 0:04 out of 0:49, the chick moved when we pressed a direction, and the heads-up display showed 3/0 and 2/0.",
+     "That is the whole of what we saw. We did not reach the cat, did not open a secret door, did not collect enough food to change a counter, and did not try a single power-up. Everything below about levels and upgrades comes from the publisher, not from our play."
     ]
    },
    {
-    "h2": "What we actually played",
+    "h2": "The controls: what we verified and what the publisher lists",
     "p": [
-     "TODO: 550+ words per language. Section: What we actually played"
+     "What we verified: an on-screen joystick and a Jump button respond, and so do WASD or the arrow keys with Space. That much worked in the session.",
+     "Per the publisher's page: the arrow keys or WASD move, Space jumps, Shift sneaks, and the number keys 1 to 6 fire the power-ups. A click on a tile also moves the chick with the mouse, and on a phone the virtual joystick and touch buttons do the work.",
+     "We did not test sneak, the tile click or any of the six power-up keys, so we list them as the publisher's wording rather than as verified."
     ]
    },
    {
-    "h2": "Tips",
+    "h2": "What we have not verified",
     "p": [
-     "TODO: 550+ words per language. Section: Tips"
+     "We do not know how the cat behaves, whether it patrols a fixed route or chases, or what happens when it catches the chick.",
+     "We do not know what coins buy, what each upgrade changes, or how long it takes to afford the first one. We did not see a shop.",
+     "The six power-ups are names on a page to us: we cannot say what the freeze freezes, how long invisibility lasts, or whether a power-up is consumed on use.",
+     "We do not know how the 50 levels are laid out, whether progress saving brings you back mid-level or at the start of the last one, or how the difficulty climbs.",
+     "Nor do we know whether the counters that read 3/0 and 2/0 count food and coins, or something else entirely: the display did not name them in the session."
     ]
    },
    {
-    "h2": "Bottom line",
+    "h2": "Who it suits",
     "p": [
-     "TODO: 550+ words per language. Section: Bottom line"
+     "It suits a player who wants a gentle stealth game rather than a chase: sneak, collect, find the door, with a cat that punishes a careless line rather than a slow one.",
+     "It suits a phone first, since the joystick and the jump button are the controls the game shows you, and a keyboard second.",
+     "It does not suit someone who wants speed or combat, and it does not suit a player who wants the level count to mean fifty distinct ideas rather than fifty variations on one.",
+     "What it does suit is a short sitting: the level we saw was a single screen of kitchen, and nothing in the session asked for a long commitment."
     ]
    }
   ],
@@ -84,31 +96,41 @@
    {
     "h2": "Ce qu'est Chick Escape",
     "p": [
-     "TODO: 550+ words per language. Section: Ce qu'est {n}"
+     "Un jeu d'évasion en 3D dans une cuisine, avec un poussin pour héros. La description de l'éditeur plante le décor : une cuisine géante, un poussin attendrissant, de la nourriture à ramasser et un chat gardien malin à éviter, la sortie passant par des portes secrètes sur 50 niveaux de difficulté croissante.",
+     "Les pièces gagnées débloquent des améliorations, et six bonus font le gros du travail : accélération, saut long, invisibilité, gel, aimant et bouclier. L'éditeur annonce aussi la sauvegarde automatique de la progression et des graphismes 3D colorés.",
+     "Le jeu est publié par GameMonetize le 14 décembre 2026 et marqué comme prêt pour le téléphone."
     ]
    },
    {
-    "h2": "Commandes",
+    "h2": "La session de vérification : ce que nous avons fait",
     "p": [
-     "TODO: 550+ words per language. Section: Commandes"
+     "Une session courte, et le niveau sur lequel nous sommes tombés s'appelait Breakfast Corner, First Light. Le chronomètre est passé de 0:00 à 0:05 pendant qu'un compteur affichait 0:04 sur 0:49, le poussin a bougé quand nous avons appuyé sur une direction, et l'affichage montrait 3/0 et 2/0.",
+     "C'est tout ce que nous avons vu. Nous n'avons pas atteint le chat, pas ouvert de porte secrète, pas ramassé assez de nourriture pour faire changer un compteur, et pas essayé un seul bonus. Tout ce qui suit sur les niveaux et les améliorations vient de l'éditeur, pas de notre partie."
     ]
    },
    {
-    "h2": "Ce que nous avons joué",
+    "h2": "Les commandes : ce que nous avons vérifié et ce que l'éditeur liste",
     "p": [
-     "TODO: 550+ words per language. Section: Ce que nous avons joué"
+     "Ce que nous avons vérifié : un joystick à l'écran et un bouton Jump répondent, et WASD ou les flèches avec Espace aussi. C'est ce qui a marché en session.",
+     "Selon la page de l'éditeur : les flèches ou WASD déplacent, Espace saute, Maj pour se faufiler, et les touches 1 à 6 déclenchent les bonus. Un clic sur une case déplace aussi le poussin à la souris, et sur téléphone le joystick virtuel et les boutons tactiles font le travail.",
+     "Nous n'avons pas testé le faufilement, le clic sur une case ni aucune des six touches de bonus : nous les rapportons comme les mots de l'éditeur, pas comme vérifiés."
     ]
    },
    {
-    "h2": "Conseils",
+    "h2": "Ce que nous n'avons pas vérifié",
     "p": [
-     "TODO: 550+ words per language. Section: Conseils"
+     "Nous ne savons pas comment se comporte le chat, s'il patrouille une route fixe ou s'il poursuit, ni ce qui arrive quand il attrape le poussin.",
+     "Nous ne savons pas ce que les pièces achètent, ce que change chaque amélioration, ni combien de temps il faut pour se payer la première. Nous n'avons pas vu de boutique.",
+     "Les six bonus ne sont que des noms pour nous : nous ne pouvons pas dire ce que le gel gèle, combien de temps dure l'invisibilité, ni si un bonus se consomme à l'usage.",
+     "Nous ne savons pas comment les 50 niveaux sont construits, si la sauvegarde ramène au milieu d'un niveau ou au début du dernier, ni comment la difficulté monte."
     ]
    },
    {
-    "h2": "En résumé",
+    "h2": "À qui cela convient",
     "p": [
-     "TODO: 550+ words per language. Section: En résumé"
+     "À qui veut un jeu d'infiltration doux plutôt qu'une course : se faufiler, ramasser, trouver la porte, avec un chat qui punit une ligne imprudente plutôt qu'une ligne lente.",
+     "Au téléphone d'abord, puisque le joystick et le bouton de saut sont les commandes que le jeu montre, et au clavier ensuite.",
+     "Pas à qui cherche de la vitesse ou du combat, ni à qui veut que cinquante niveaux veuillent dire cinquante idées plutôt que cinquante variantes de la même."
     ]
    }
   ],
@@ -162,30 +184,54 @@
  "faq": {
   "en": [
    [
-    "TODO: question 1 (en)",
-    "TODO: answer 1"
+    "Is Chick Escape free?",
+    "It opens in the browser, and the publisher's page names no price."
    ],
    [
-    "TODO: question 2 (en)",
-    "TODO: answer 2"
+    "Does it work on a phone?",
+    "The publisher marks it ready for a phone, and the game shows a joystick and a Jump button."
    ],
    [
-    "TODO: question 3 (en)",
-    "TODO: answer 3"
+    "What was verified about the controls?",
+    "The on-screen joystick and the Jump button responded, and so did WASD or the arrow keys with Space."
+   ],
+   [
+    "How many levels are there?",
+    "The publisher lists 50 levels of increasing difficulty. We saw one, called Breakfast Corner, First Light."
+   ],
+   [
+    "What are the six power-ups?",
+    "A speed boost, a long jump, invisibility, freeze, a magnet and a shield, per the publisher. We tried none of them."
+   ],
+   [
+    "Who made it and when was it published?",
+    "Published by GameMonetize on 14 December 2026."
    ]
   ],
   "fr": [
    [
-    "TODO: question 1 (fr)",
-    "TODO: answer 1"
+    "Chick Escape est-il gratuit ?",
+    "Il s'ouvre dans le navigateur, et la page de l'éditeur n'annonce aucun prix."
    ],
    [
-    "TODO: question 2 (fr)",
-    "TODO: answer 2"
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur le marque prêt pour le téléphone, et le jeu affiche un joystick et un bouton Jump."
    ],
    [
-    "TODO: question 3 (fr)",
-    "TODO: answer 3"
+    "Qu'a vérifié la session sur les commandes ?",
+    "Le joystick à l'écran et le bouton Jump ont répondu, comme WASD ou les flèches avec Espace."
+   ],
+   [
+    "Combien de niveaux y a-t-il ?",
+    "L'éditeur en liste 50, de difficulté croissante. Nous en avons vu un, Breakfast Corner, First Light."
+   ],
+   [
+    "Quels sont les six bonus ?",
+    "Accélération, saut long, invisibilité, gel, aimant et bouclier selon l'éditeur. Nous n'en avons essayé aucun."
+   ],
+   [
+    "Qui l'a publié et quand ?",
+    "Publié par GameMonetize le 14 décembre 2026."
    ]
   ],
   "ar": [
