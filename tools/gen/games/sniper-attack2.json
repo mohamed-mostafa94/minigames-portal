@@ -1,0 +1,469 @@
+{
+ "slug": "sniper-attack2",
+ "name": "Sniper Attack2",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "shooting",
+ "platform": "Phone and computer",
+ "player_size": [
+  540,
+  960
+ ],
+ "embed": "https://playgama.com/export/game/sniper-attack2?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/sniper-attack2-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/sniper-attack2-240.webp",
+  "120": "/assets/icons/v2/sniper-attack2-120.webp"
+ },
+ "lede": {
+  "ar": "قنّاص في مهام خطيرة: تضغط زر الماوس لتثبيت التصويب، تسحب لتوجيه الكاميرا نحو الهدف، ثم ترفع إصبعك لتطلق الطلقة في شوارع المدينة والميناء والصحراء.",
+  "en": "Sniper Attack2 is a tactical sniper shooter: hold the aim, drag to settle on the enemy, release to fire, and finish the mission in city streets, ports or a desert battlefield.",
+  "fr": "Sniper Attack2 est un jeu de tir de sniper tactique : maintenez la visée, glissez pour vous poser sur l'ennemi, relâchez pour tirer et finissez la mission dans des rues, des ports ou un désert."
+ },
+ "controls": {
+  "ar": [
+   "اضغط الزر الأيسر من الماوس واستمر لتثبيت التصويب",
+   "اسحب الماوس لتوجيه الكاميرا نحو الهدف",
+   "ارفع الضغط لتطلق الطلقة"
+  ],
+  "en": [
+   "Press and hold the left mouse button to aim",
+   "Drag the mouse to move the camera and settle on the enemy",
+   "Release the button to fire"
+  ],
+  "fr": [
+   "Maintenez le bouton gauche de la souris pour viser",
+   "Glissez la souris pour tourner la caméra et vous poser sur l'ennemi",
+   "Relâchez le bouton pour tirer"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Sniper Attack2: تصويب دقيق في مهام",
+   "description": "لعبة قنّاص سريعة: ثبّت التصويب بالضغط المستمر، حرّك الكاميرا بالسحب، وأطلق عند الرفع، في شوارع المدينة والميناء وساحات الصحراء."
+  },
+  "en": {
+   "title": "Sniper Attack2: the plan comes before the shot",
+   "description": "Tactical sniper shooter: aim, drag and release across city streets, ports and desert battlefields, in three environments."
+  },
+  "fr": {
+   "title": "Sniper Attack2 : le plan avant le tir",
+   "description": "Jeu de tir de sniper tactique : visez, glissez et relâchez dans des rues, des ports et des champs de bataille du désert."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Sniper Attack2",
+    "p": [
+     "لعبة تصويب قنّاص تصف نفسها بالسرعة، ومهمتك إسقاط الأعداء وإتمام مهام في بيئات مختلفة.",
+     "وتذكر شوارع المدينة والميناء وساحات الصحراء كمواقع للمهام.",
+     "وتصنّفها بيانات المتجر ضمن الأكشن والمهارة وألعاب السلاح والمنظور الأول."
+    ]
+   },
+   {
+    "h2": "دور القنّاص",
+    "p": [
+     "تلعب دور قنّاص مدرب يُوكل إليه عمل عالي الخطورة.",
+     "والوصف يجمع بين التصويب الدقيق واتخاذ القرار التكتيكي، أي أن الإصابة وحدها ليست كل شيء.",
+     "فاختيار اللحظة والهدف يأتي قبل الطلقة."
+    ]
+   },
+   {
+    "h2": "التحكم بثلاث حركات",
+    "p": [
+     "التحكم مبني على الماوس: ضغط مستمر لتثبيت التصويب، وسحب لتوجيه الكاميرا، ورفع الضغط لإطلاق النار.",
+     "وهذا يعني أن التصويب عملية مستمرة لا نقرة واحدة.",
+     "وكل حركة من الثلاث لها وظيفة منفصلة، فلا تختلط عليك."
+    ]
+   },
+   {
+    "h2": "تثبيت التصويب",
+    "p": [
+     "الضغط المستمر يمنحك وقتًا لضبط الهدف قبل الطلقة.",
+     "والاستعجال في الرفع يُطلق النار قبل أن يثبت المنظار على الهدف.",
+     "ولهذا يُنصح بالسحب البطيء ثم الرفع الحاسم."
+    ]
+   },
+   {
+    "h2": "توجيه الكاميرا",
+    "p": [
+     "السحب يحرّك الكاميرا وليس الشخص، فأنت تدير النظر حول موقعك.",
+     "وحركة الكاميرا هي ما يضع الهدف في وسط الشاشة.",
+     "وكل زيادة في السرعة تعني فقدان دقة، فالسحب المنتظم أنفع من السحب السريع."
+    ]
+   },
+   {
+    "h2": "البيئات الثلاث",
+    "p": [
+     "المدينة والميناء والصحراء تعني مسافات وزوايا مختلفة.",
+     "فالمدينة تُخفي الأهداف بين المباني، والميناء يفتح المدى على مساحة واسعة.",
+     "والصحراء أقل ما فيها غطاء، فيصبح التعرّض للرؤية أسرع."
+    ]
+   },
+   {
+    "h2": "الإيقاع",
+    "p": [
+     "اللعبة توصف بالسرعة، والطلقة تُطلق بعد ثوانٍ من التصويب لا بعد دقائق.",
+     "والمهمة تنتهي بإسقاط الأهداف المطلوبة، لا بالوقت.",
+     "وإعادة المحاولة أسرع من الإبطاء في كل طلقة."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "اللغة الوحيدة المعلنة هي الإنجليزية.",
+     "والتعليمات على الشاشة قصيرة، ومعظم الفهم من المشهد نفسه."
+    ]
+   },
+   {
+    "h2": "الهاتف واتجاه الشاشة",
+    "p": [
+     "تشغيل اللعبة ممكن على أندرويد وآي أو إس وعلى الحاسوب، والاتجاه المعلن عمودي.",
+     "وعلى الهاتف يقوم السحب بالإصبع مقام الماوس في التصويب والإطلاق."
+    ]
+   },
+   {
+    "h2": "المشتريات",
+    "p": [
+     "لا مشتريات داخلية في اللعبة.",
+     "فالمهام متاحة كاملة من أول تشغيل."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب التصويب الهادئ داخل لعبة سريعة.",
+     "وتناسب من يريد مهام قصيرة بلا قصة طويلة.",
+     "ولا تناسب من يريد مواجهات مباشرة أو لعبًا جماعيًا."
+    ]
+   },
+   {
+    "h2": "نصائح للمهمة الأولى",
+    "p": [
+     "اضغط واستمر، وحرّك الكاميرا ببطء حتى يصل الهدف إلى الوسط.",
+     "لا ترفع الضغط قبل أن يتوقف المنظار على الهدف.",
+     "وإذا تحرّك الهدف، أعد السحب بدل مطاردته بالكاميرا."
+    ]
+   },
+   {
+    "h2": "الفرق بين الإصابة والقتل",
+    "p": [
+     "الوصف يطلب إسقاط الأعداء لا مجرد إصابتهم.",
+     "ولهذا يُختار الجزء العلوي من الهدف عند التصويب.",
+     "والطلقة التي تصيب طرفًا تترك الهدف يتحرك ويصعّب الطلقة التالية."
+    ]
+   },
+   {
+    "h2": "التكتيك قبل الطلقة",
+    "p": [
+     "القرار التكتيكي في هذا النوع هو متى تُطلق ومتى تنتظر.",
+     "فالهدف الذي يمرّ خلف غطاء لا يُضرب، والهدف الذي يتوقف لحظة هو الفرصة.",
+     "ومن يطلق على كل حركة يستهلك وقته بلا نتيجة."
+    ]
+   },
+   {
+    "h2": "جلسة قصيرة أم طويلة",
+    "p": [
+     "المهمة الواحدة جلسة من دقائق قليلة.",
+     "ومن يريد جلسة أطول يتابع مهامًا في بيئات مختلفة.",
+     "والتنقل بين البيئات هو ما يمنع تكرار المشهد نفسه."
+    ]
+   },
+   {
+    "h2": "الغطاء والانتظار",
+    "p": [
+     "القنّاص لا يقاتل وجهًا لوجه، بل ينتظر اللحظة المناسبة.",
+     "وفي المدينة يكون الغطاء مبنى أو حائطًا، وفي الميناء حاوية أو رصيف.",
+     "والانتظار هنا مهارة لا تردد."
+    ]
+   },
+   {
+    "h2": "دقة المسافة",
+    "p": [
+     "المسافة الطويلة تُغيّر موضع الهدف على الشاشة حتى لو لم يتحرك كثيرًا.",
+     "ولذلك يُعاد ضبط التصويب بعد كل طلقة بدل الاعتماد على الضبط السابق.",
+     "وكل بيئة تفرض مسافة مختلفة."
+    ]
+   },
+   {
+    "h2": "متى تعيد المهمة",
+    "p": [
+     "إذا انتهت المهمة قبل إسقاط الأهداف المطلوبة، فالإعادة أسرع من المحاولة على الباقي.",
+     "والخطأ المتكرر في الهدف نفسه يعني مشكلة في التوقيت لا في اليد.",
+     "والمهمة القصيرة تجعل الإعادة غير مكلفة."
+    ]
+   },
+   {
+    "h2": "المدى القريب داخل مهمة بعيدة",
+    "p": [
+     "ليست كل المواجهة على مسافة، فالمدينة قد تضع هدفًا على بضعة أمتار.",
+     "وفي هذه الحالة يكون التصويب السريع أنفع من الانتظار.",
+     "والتنقل بين الحالتين هو ما يجعل المهمة متغيرة."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّنه",
+    "p": [
+     "لم نجرّب اللعبة، وكل ما هنا مأخوذ من وصف الناشر وبيانات المتجر.",
+     "ولم نرَ عدد المهام ولا أنواع الأسلحة، ولا نعرف هل هناك ترقيات أم لا."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Sniper Attack2 is",
+    "p": [
+     "A sniper shooter built on precision: aim carefully, take the enemy out, and finish the mission in the environment you were given.",
+     "The developer is minigame studio, the rating sits at 4.6 from 1920 reviews, and the age rating in the record is 0+.",
+     "And the publisher calls it modern and tactical, which places it with the quiet shooters rather than the crowded ones."
+    ]
+   },
+   {
+    "h2": "The places",
+    "p": [
+     "City streets, ports and desert battlefields are the three environments the publisher names.",
+     "Each one changes the range: a street is short and covered, a port is open and flat, and a desert is long and bare.",
+     "So the same rifle asks for a different distance in each of them.",
+     "And a mission that feels hard is often a mission played at the wrong range."
+    ]
+   },
+   {
+    "h2": "The shot",
+    "p": [
+     "The control is one movement of the mouse: press and hold the left button to aim, drag to turn the camera and settle on the enemy, then release to fire.",
+     "That makes the shot a single gesture with three parts, and it is the whole of the game.",
+     "So the moment of release is the decision, and everything before it is preparation."
+    ]
+   },
+   {
+    "h2": "Missions and decisions",
+    "p": [
+     "The publisher puts precision shooting beside tactical decision making, so a mission is not only a target list.",
+     "A target that is visible from one place is hidden from another, which makes the position part of the plan.",
+     "And the pace is called fast, so the plan has to be made quickly."
+    ]
+   },
+   {
+    "h2": "The three environments in practice",
+    "p": [
+     "A port gives containers and open ground, which means long lines and little cover.",
+     "A desert battlefield gives distance and no walls, which means the wind of the shot matters more than the hiding.",
+     "And a city street gives corners, which means the first few metres decide the rest.",
+     "A port also hides the enemy behind steel, so the second target is usually the one that steps out."
+    ]
+   },
+   {
+    "h2": "Screen, platforms and languages",
+    "p": [
+     "Sniper Attack2 is built for landscape, the only position a long shot tolerates.",
+     "Android, iOS and a desktop version are all in the record, so the same mission plays on a phone and on a computer.",
+     "English is the only language announced, so the menus keep their English words.",
+     "Nothing is sold inside Sniper Attack2, so the missions are the whole of it."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes a shooter that rewards a held breath.",
+     "It suits a short session, since a mission is a handful of targets.",
+     "And it does not suit anyone wanting a crowd, a team or a run and gun."
+    ]
+   },
+   {
+    "h2": "Advice for the first mission",
+    "p": [
+     "Hold the aim before you drag, since the camera follows the button.",
+     "Take the target that stands furthest from cover first, because the near one will still be there.",
+     "And if a shot misses, move before you shoot again, since the second attempt from the same place is the one that fails."
+    ]
+   },
+   {
+    "h2": "What tactical means here",
+    "p": [
+     "Tactical in this game is a small word: which place, which target, and in what order.",
+     "The rifle does not change and the enemies do not learn, so the only variable is the plan.",
+     "And a mission done in three shots is a plan that was made before the first one.",
+     "Three shots are enough when the order is right, and ten are not enough when it is wrong."
+    ]
+   },
+   {
+    "h2": "Closing",
+    "p": [
+     "Three environments, one gesture and a scope, in English, without purchases, in landscape across three platforms.",
+     "Sniper Attack2 keeps the sniper part simple and puts the work in the decision before the shot."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Sniper Attack2",
+    "p": [
+     "Un jeu de tir de sniper bâti sur la précision : viser soigneusement, éliminer l'ennemi et finir la mission dans le décor donné.",
+     "Le développeur est minigame studio, la note est de 4.6 sur 1920 avis, et la classification d'âge du relevé est 0+.",
+     "Et l'éditeur le dit moderne et tactique, ce qui le range parmi les jeux de tir calmes plutôt que parmi les jeux de foule."
+    ]
+   },
+   {
+    "h2": "Les lieux",
+    "p": [
+     "Des rues de ville, des ports et des champs de bataille du désert sont les trois décors que l'éditeur nomme.",
+     "Chacun change la distance : une rue est courte et couverte, un port est ouvert et plat, et un désert est long et nu.",
+     "Le même fusil demande donc une distance différente dans chacun.",
+     "Et une mission qui semble dure est souvent une mission jouée à la mauvaise distance."
+    ]
+   },
+   {
+    "h2": "Le tir",
+    "p": [
+     "La commande est un seul mouvement de souris : maintenir le bouton gauche pour viser, glisser pour tourner la caméra et se poser sur l'ennemi, puis relâcher pour tirer.",
+     "Le tir est donc un geste unique en trois temps, et c'est tout le jeu.",
+     "Le moment du relâchement est donc la décision, et tout ce qui précède est préparation."
+    ]
+   },
+   {
+    "h2": "Missions et décisions",
+    "p": [
+     "L'éditeur place le tir de précision à côté de la décision tactique, donc une mission n'est pas qu'une liste de cibles.",
+     "Une cible visible d'un endroit est cachée depuis un autre, ce qui fait de la position une part du plan.",
+     "Et le rythme est dit rapide, donc le plan se fait vite."
+    ]
+   },
+   {
+    "h2": "Les trois décors en pratique",
+    "p": [
+     "Un port donne des conteneurs et du sol ouvert, donc de longues lignes et peu d'abri.",
+     "Un champ de bataille du désert donne de la distance et aucun mur, donc le vent du tir compte plus que l'abri.",
+     "Et une rue de ville donne des angles, donc les premiers mètres décident du reste.",
+     "Un port cache aussi l'ennemi derrière l'acier, donc la deuxième cible est souvent celle qui sort."
+    ]
+   },
+   {
+    "h2": "Écran, plateformes et langues",
+    "p": [
+     "Sniper Attack2 se joue en paysage, la seule position qu'un tir long tolère.",
+     "Android, iOS et une version pour ordinateur figurent au relevé, donc la même mission se joue sur téléphone et sur ordinateur.",
+     "L'anglais est la seule langue annoncée, donc les menus gardent leurs mots anglais.",
+     "Rien ne se vend dans Sniper Attack2, donc les missions sont tout son contenu."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime un jeu de tir qui récompense un souffle retenu.",
+     "Il convient à une séance courte, car une mission est une poignée de cibles.",
+     "Et il ne convient pas à qui veut une foule, une équipe ou une course en tirant."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première mission",
+    "p": [
+     "Maintenez la visée avant de glisser, car la caméra suit le bouton.",
+     "Prenez d'abord la cible la plus éloignée de son abri, car la proche sera encore là.",
+     "Et si un tir manque, déplacez-vous avant de tirer de nouveau, car le deuxième essai du même endroit est celui qui échoue."
+    ]
+   },
+   {
+    "h2": "Ce que tactique veut dire ici",
+    "p": [
+     "Tactique dans ce jeu est un petit mot : quel endroit, quelle cible, et dans quel ordre.",
+     "Le fusil ne change pas et les ennemis n'apprennent pas, donc la seule variable est le plan.",
+     "Et une mission faite en trois tirs est un plan fait avant le premier.",
+     "Trois tirs suffisent quand l'ordre est juste, et dix ne suffisent pas quand il est faux."
+    ]
+   },
+   {
+    "h2": "Pour finir",
+    "p": [
+     "Trois décors, un geste et une lunette, en anglais, sans achats, en paysage et sur trois plateformes.",
+     "Sniper Attack2 garde la partie sniper simple et met le travail dans la décision d'avant le tir."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أطلق النار؟",
+    "اضغط زر الماوس واستمر للتصويب، اسحب لتوجيه الكاميرا، ثم ارفع الضغط لتطلق."
+   ],
+   [
+    "في أي بيئات تجري المهام؟",
+    "شوارع المدينة والميناء وساحات الصحراء بحسب وصف الناشر."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "لا، اللعبة بلا مشتريات."
+   ],
+   [
+    "هل الواجهة بالعربية؟",
+    "لا، اللغة الوحيدة المعلنة هي الإنجليزية."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، على أندرويد وآي أو إس وعلى الحاسوب، والاتجاه عمودي."
+   ],
+   [
+    "هل اللعب جماعي؟",
+    "لا، اللعبة تصف مهامًا فردية للقنّاص."
+   ]
+  ],
+  "en": [
+   [
+    "How do I shoot?",
+    "Hold the left button to aim, drag to the enemy and release to fire."
+   ],
+   [
+    "What environments are there?",
+    "City streets, ports and desert battlefields."
+   ],
+   [
+    "How do I move the camera?",
+    "By dragging the mouse while the button is held."
+   ],
+   [
+    "Does it have purchases?",
+    "Sniper Attack2 carries no in-game purchases."
+   ],
+   [
+    "Does it work on a phone?",
+    "Sniper Attack2 runs on Android, iOS and a desktop version, in landscape."
+   ],
+   [
+    "Is there Arabic?",
+    "Sniper Attack2 is announced in English only."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment tirer ?",
+    "Maintenez le bouton gauche pour viser, glissez jusqu'à l'ennemi et relâchez pour tirer."
+   ],
+   [
+    "Quels décors ?",
+    "Des rues de ville, des ports et des champs de bataille du désert."
+   ],
+   [
+    "Comment tourner la caméra ?",
+    "En glissant la souris pendant que le bouton est tenu."
+   ],
+   [
+    "Comporte-t-il des achats ?",
+    "Sniper Attack2 ne comporte aucun achat intégré."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Sniper Attack2 tourne sur Android, iOS et une version pour ordinateur, en paysage."
+   ],
+   [
+    "Y a-t-il de l'arabe ?",
+    "Sniper Attack2 n'est annoncé qu'en anglais."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
