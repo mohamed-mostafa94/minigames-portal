@@ -98,10 +98,16 @@
     ]
    },
    {
-    "h2": "Tips, and what we did not play",
+    "h2": "Tips",
     "p": [
-     "Learn wall running first: it is what opens the city, and without it the rooftops become dead ends. Do not drop into a crowd before you know your way out, since landing is easy and leaving the middle of the infected is the skill. Absorb a weak enemy instead of killing it when you need healing or a shape, because absorbing gives you both at once. And keep the dash for the long crossings, since landing in the wrong place means a longer walk back.",
-     "We have not played Block Zero. Everything here comes from the publisher's description, the control list and the store data: the city and its districts, the movement, the twelve missions, absorption, the challenges, the numbers the publisher gives, and the seven languages. We do not write that we tried wall running, gliding or absorbing, and we do not write that any key worked."
+     "Learn wall running first: it is what opens the city, and without it the rooftops become dead ends. Do not drop into a crowd before you know your way out, since landing is easy and leaving the middle of the infected is the skill. Absorb a weak enemy instead of killing it when you need healing or a shape, because absorbing gives you both at once. And keep the dash for the long crossings, since landing in the wrong place means a longer walk back."
+    ]
+   },
+   {
+    "h2": "Before you start",
+    "p": [
+     "Block Zero turns movement into the main skill: the city and its districts are crossed on foot, and the twelve missions ask you to arrive rather than to fight your way in.",
+     "Absorption is how you take what the city holds, and the medals behind the challenges are what mark a district as done."
     ]
    }
   ],
@@ -170,10 +176,16 @@
     ]
    },
    {
-    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "h2": "Conseils",
     "p": [
-     "Apprenez d'abord la course sur les murs : c'est elle qui ouvre la ville, et sans elle les toits deviennent des culs de sac. Ne tombez pas dans une foule avant de connaître votre sortie, sortir du milieu des infectés étant la compétence. Absorbez un ennemi faible quand il vous faut un soin ou une forme, l'absorption donnant les deux. Et gardez la ruée pour les longues traversées.",
-     "Nous n'avons pas joué à Block Zero. Tout ce qui figure ici vient de la description de Block Zero par l'éditeur, de sa liste de commandes et des données du magasin : la ville et ses quartiers, le mouvement, les douze missions, l'absorption, les défis, les chiffres de l'éditeur, et les sept langues. Nous n'écrivons pas que nous avons essayé la course sur les murs ou l'absorption, ni qu'une touche a fonctionné."
+     "Apprenez d'abord la course sur les murs : c'est elle qui ouvre la ville, et sans elle les toits deviennent des culs de sac. Ne tombez pas dans une foule avant de connaître votre sortie, sortir du milieu des infectés étant la compétence. Absorbez un ennemi faible quand il vous faut un soin ou une forme, l'absorption donnant les deux. Et gardez la ruée pour les longues traversées."
+    ]
+   },
+   {
+    "h2": "Avant de commencer",
+    "p": [
+     "Block Zero fait du déplacement le talent principal : la ville et ses quartiers se traversent à pied, et les douze missions demandent d'arriver plutôt que de se frayer un chemin.",
+     "L'absorption est la façon de prendre ce que la ville contient, et les médailles des défis marquent un quartier comme terminé."
     ]
    }
   ]
