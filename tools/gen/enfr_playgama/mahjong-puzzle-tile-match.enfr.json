@@ -262,7 +262,7 @@
    ],
    [
     "Do they have to touch?",
-    "No. Two tiles in the same row or column link even with empty space between them."
+    "No, two tiles in the same row or column link even with empty space between them."
    ],
    [
     "What wins a round?",
@@ -274,11 +274,11 @@
    ],
    [
     "Does it cost anything?",
-    "No. Nothing in this one is sold, so a round costs only your time."
+    "No, nothing in this one is sold, so a round costs only your time."
    ],
    [
     "Is there an Arabic interface?",
-    "No. Only English and Russian are listed, so it opens in English here."
+    "No, only English and Russian are listed, so it opens in English here."
    ]
   ],
   "fr": [
@@ -288,7 +288,7 @@
    ],
    [
     "Doivent-elles se toucher ?",
-    "Non. Deux tuiles d'une même rangée ou colonne se lient même avec du vide entre elles."
+    "Non, deux tuiles d'une même rangée ou colonne se lient même avec du vide entre elles."
    ],
    [
     "Qu'est-ce qui gagne une manche ?",
@@ -300,11 +300,11 @@
    ],
    [
     "Le jeu est-il payant ?",
-    "Non. Rien ne s'y vend, une manche ne coûte que du temps."
+    "Non, rien ne s'y vend, une manche ne coûte que du temps."
    ],
    [
     "Y a-t-il une interface arabe ?",
-    "Non. Seuls l'anglais et le russe sont listés, il s'ouvre donc en anglais ici."
+    "Non, seuls l'anglais et le russe sont listés, il s'ouvre donc en anglais ici."
    ]
   ]
  },

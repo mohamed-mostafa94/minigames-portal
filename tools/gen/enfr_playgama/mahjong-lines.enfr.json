@@ -242,7 +242,7 @@
    ],
    [
     "Is the board stacked?",
-    "No. Every tile sits on one level and the aim is to empty the board."
+    "No, every tile sits on one level and the aim is to empty the board."
    ],
    [
     "What if no move is left?",
@@ -254,7 +254,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No. Mahjong Lines ships in English and Russian only."
+    "No, mahjong Lines ships in English and Russian only."
    ]
   ],
   "fr": [
@@ -268,7 +268,7 @@
    ],
    [
     "Le plateau est-il empilé ?",
-    "Non. Toutes les tuiles sont sur un plan et le but est de vider le plateau."
+    "Non, toutes les tuiles sont sur un plan et le but est de vider le plateau."
    ],
    [
     "Et s'il n'y a plus de coup ?",
@@ -280,7 +280,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non. Mahjong Lines n'existe qu'en anglais et en russe."
+    "Non, mahjong Lines n'existe qu'en anglais et en russe."
    ]
   ]
  },
