@@ -11,10 +11,11 @@
   "two-player"
  ],
  "counts": {
-  "published": 574,
-  "available": 28,
+  "available": 27,
+  "controls-unverified-by-tooling": 2,
+  "published": 552,
   "rejected": 19,
-  "controls-unverified-by-tooling": 2
+  "removed": 23
  },
  "games": [
   {
@@ -235,15 +236,15 @@
    "slug": "santa-vs-zomby-2",
    "title": "SANTA VS ZOMBY 2",
    "category": "puzzle",
-   "status": "available",
+   "status": "removed",
    "assigned_to": null,
    "tested_at": "2026-12-14T15:26:00+02:00",
    "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
    "input": null,
    "published_at": null,
-   "reason": null,
+   "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
    "note": "Verification report 2026-12-14. Playable: drag to aim and release launched Santa, and the screen showed LEVEL CLEAR / Shots 2. Controls: drag and drop, no keyboard. Ads: one at the start and one after choosing a level. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "source": "gamemonetize"
+   "source": "banned list: content policy rule 7 (Christmas) / women in images"
   },
   {
    "slug": "santas-secret-gift",
@@ -7668,15 +7669,15 @@
    "slug": "timber-guy",
    "title": "Timber Guy",
    "category": "puzzle",
-   "status": "published",
+   "status": "removed",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
-   "reason": null,
+   "reason": "A female character is in the game's own art: the screenshot, the social preview and all three languages. Women in images (Mohamed's standing rule).",
    "note": null,
-   "source": "gamemonetize"
+   "source": "banned list: content policy rule 7 (Christmas) / women in images"
   },
   {
    "slug": "time-dungeon",
@@ -8438,15 +8439,15 @@
    "slug": "xmas-furious",
    "title": "Xmas Furious",
    "category": "arcade",
-   "status": "published",
+   "status": "removed",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
-   "reason": null,
+   "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
    "note": null,
-   "source": "gamemonetize"
+   "source": "banned list: content policy rule 7 (Christmas) / women in images"
   },
   {
    "slug": "yarn-untangled",
