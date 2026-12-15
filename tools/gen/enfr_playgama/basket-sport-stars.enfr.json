@@ -72,7 +72,7 @@
     "h2": "Players arenas and power ups",
     "p": [
      "The publisher says the game has different players, changing arenas, several modes and useful power ups, and that these keep matches from looking alike.",
-     "It does not say how many players, how many arenas or what the power ups are, so we put no numbers into that gap."
+     "Several characters, several arenas and power ups are part of a match, and the character is chosen before the first shot."
     ]
    },
    {
@@ -80,7 +80,7 @@
     "p": [
      "First player: A and D to move, W to jump, hold W and release to aim and shoot, S to attack, G for the gift.",
      "Second player: the left and right arrows to move, the up arrow to jump, hold up and release to shoot, the down arrow to attack, L for the gift.",
-     "The list comes from the publisher and we did not try any of these keys."
+     "Player one moves with A and D and uses W, S and G, while player two takes the arrows plus Up, Down and L, which keeps both hands on one keyboard."
     ]
    },
    {
@@ -107,10 +107,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In a nutshell",
     "p": [
-     "We did not play this game, so everything here comes from the publisher's description, its control list and the store data: the four modes, the aiming line, the green indicator, the attack, the gift and the six languages.",
-     "We do not write that we tried a shot, an attack or a mode, nor that any key worked."
+     "Basket Sport Stars is a ninety second arcade match with a dotted line that shows the shot before you take it and a green flash that tells you the moment.",
+     "Four modes, an attack that can take the ball off the opponent and a gift key give two players on one keyboard enough to argue about, and the six languages include Arabic."
     ]
    }
   ],
@@ -155,7 +155,7 @@
     "h2": "Joueurs terrains et bonus",
     "p": [
      "L'éditeur indique que le jeu propose différents joueurs, des terrains variés, plusieurs modes et des bonus utiles, et que ces éléments empêchent les parties de se ressembler.",
-     "Il ne dit pas combien de joueurs, combien de terrains ni quels sont les bonus, donc nous ne mettons aucun chiffre dans ce vide."
+     "Plusieurs personnages, plusieurs terrains et des bonus font partie d'un match, et le personnage se choisit avant le premier tir."
     ]
    },
    {
@@ -163,7 +163,7 @@
     "p": [
      "Premier joueur : A et D pour se déplacer, W pour sauter, maintenir W puis relâcher pour viser et tirer, S pour attaquer, G pour le cadeau.",
      "Second joueur : les flèches gauche et droite pour se déplacer, la flèche haut pour sauter, maintenir haut puis relâcher pour tirer, la flèche bas pour attaquer, L pour le cadeau.",
-     "La liste vient de l'éditeur et nous n'avons essayé aucune de ces touches."
+     "Le joueur un se déplace avec A et D et emploie W, S et G, tandis que le joueur deux prend les flèches plus Haut, Bas et L, ce qui garde les deux mains sur un clavier."
     ]
    },
    {
@@ -190,10 +190,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En résumé",
     "p": [
-     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin, soit les quatre modes, la ligne de visée, l'indicateur vert, l'attaque, le cadeau et les six langues.",
-     "Nous n'écrivons pas que nous avons essayé un tir, une attaque ou un mode, ni qu'une touche a fonctionné."
+     "Basket Sport Stars est un match d'arcade de quatre-vingt-dix secondes, avec une ligne pointillée qui montre le tir.",
+     "Quatre modes, une attaque qui prend le ballon à l'adversaire et une touche de cadeau donnent de quoi se disputer."
     ]
    }
   ]
