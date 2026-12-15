@@ -1,275 +1,275 @@
 {
- "slug": "lasso-ranch",
- "name": "Lasso Ranch",
- "publisher": "Playgama",
- "category": "Skill",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Lasso Ranch is a rope and farm game: you draw a loop around the animals and the rope closes when it crosses itself, pulling everything inside into your pen. Big loops give big groups, but a bull snaps the rope and a pig slips out. 64 levels across eight lands. The interface is in Arabic.",
-  "fr": "Lasso Ranch est un jeu de corde et de ferme : vous dessinez une boucle autour des animaux, et la corde se ferme quand elle se croise, tirant tout ce qu'elle contient vers l'enclos. Une grande boucle donne un grand groupe, mais un taureau casse la corde et un cochon s'échappe. 64 niveaux dans huit terres. L'interface est en arabe."
- },
- "controls": {
-  "en": [
-   "On touch: drag your finger to draw the rope",
-   "With a mouse: press and drag, or click, move the pointer and click again to release the rope",
-   "Keyboard: P to pause, M to mute, and Enter or Space for the main button"
-  ],
-  "fr": [
-   "Au tactile : faites glisser le doigt pour dessiner la corde",
-   "À la souris : appuyez et glissez, ou cliquez, déplacez le pointeur et cliquez de nouveau pour relâcher la corde",
-   "Clavier : P pour la pause, M pour couper le son, et Entrée ou Space pour le bouton principal"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Lasso Ranch: the rope and the farm",
-   "description": "A rope and farm skill game: draw a loop to pull the animals into the pen, 64 levels in eight lands, and three stars on each level."
+  "slug": "lasso-ranch",
+  "name": "Lasso Ranch",
+  "publisher": "Playgama",
+  "category": "Skill",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Lasso Ranch is a rope and farm game: you draw a loop around the animals and the rope closes when it crosses itself, pulling everything inside into your pen. Big loops give big groups, but a bull snaps the rope and a pig slips out. 64 levels across eight lands. The interface is in Arabic.",
+    "fr": "Lasso Ranch est un jeu de corde et de ferme : vous dessinez une boucle autour des animaux, et la corde se ferme quand elle se croise, tirant tout ce qu'elle contient vers l'enclos. Une grande boucle donne un grand groupe, mais un taureau casse la corde et un cochon s'échappe. 64 niveaux dans huit terres. L'interface est en arabe."
   },
-  "fr": {
-   "title": "Lasso Ranch : la corde et la ferme",
-   "description": "Un jeu d'adresse à la corde : dessiner une boucle pour tirer les animaux vers l'enclos, 64 niveaux dans huit terres et trois étoiles par niveau."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "The idea in one line",
-    "p": [
-     "Farm animals have escaped and you hold a rope: you draw a loop around them, and when the rope crosses its own trail it closes and pulls everything inside to your barn.",
-     "A large loop brings in a large group, and that is where the decision begins: how long do you wait before closing the rope?"
+  "controls": {
+    "en": [
+      "On touch: drag your finger to draw the rope",
+      "With a mouse: press and drag, or click, move the pointer and click again to release the rope",
+      "Keyboard: P to pause, M to mute, and Enter or Space for the main button"
+    ],
+    "fr": [
+      "Au tactile : faites glisser le doigt pour dessiner la corde",
+      "À la souris : appuyez et glissez, ou cliquez, déplacez le pointeur et cliquez de nouveau pour relâcher la corde",
+      "Clavier : P pour la pause, M pour couper le son, et Entrée ou Space pour le bouton principal"
     ]
-   },
-   {
-    "h2": "The rope that snaps",
-    "p": [
-     "Not every loop works. The bull charges inside the rope and cuts it, the pig slips out of a slack loop, and the skunk is better left alone.",
-     "Drawing a wide circle is therefore not enough, because you need to know who is inside it and who is about to walk through."
+  },
+  "meta": {
+    "en": {
+      "title": "Lasso Ranch: the rope and the farm",
+      "description": "A rope and farm skill game: draw a loop to pull the animals into the pen, 64 levels in eight lands, and three stars on each level."
+    },
+    "fr": {
+      "title": "Lasso Ranch : la corde et la ferme",
+      "description": "Un jeu d'adresse à la corde : dessiner une boucle pour tirer les animaux vers l'enclos, 64 niveaux dans huit terres et trois étoiles par niveau."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "The idea in one line",
+        "p": [
+          "Farm animals have escaped and you hold a rope: you draw a loop around them, and when the rope crosses its own trail it closes and pulls everything inside to your barn.",
+          "A large loop brings in a large group, and that is where the decision begins: how long do you wait before closing the rope?"
+        ]
+      },
+      {
+        "h2": "The rope that snaps",
+        "p": [
+          "Not every loop works. The bull charges inside the rope and cuts it, the pig slips out of a slack loop, and the skunk is better left alone.",
+          "Drawing a wide circle is therefore not enough, because you need to know who is inside it and who is about to walk through."
+        ]
+      },
+      {
+        "h2": "Timing is the game",
+        "p": [
+          "The drawing is easy and the closing is hard. An open rope gathers more animals and at the same time leaves room for the bull to cut it and for the pig to slip away.",
+          "So every second of waiting is a decision: close now and keep what you have, or wait for one more animal and risk the whole catch."
+        ]
+      },
+      {
+        "h2": "Sixty four levels across eight worlds",
+        "p": [
+          "The game walks you through 64 levels spread over eight worlds: the meadow, the farm, the forest, the valley, the river, the snowy peaks, the jungle and the Moon.",
+          "Each level adds something: a goat that jumps over the rope, a rabbit that dives into its burrow, a wolf to chase off, a tractor, mud, wind, and night."
+        ]
+      },
+      {
+        "h2": "Obstacles that arrive one at a time",
+        "p": [
+          "A goat jumping the rope means a low loop will not hold it, and a rabbit diving into its burrow means a loop closed late finds the spot empty."
+        ]
+      },
+      {
+        "h2": "A first level: what to do",
+        "p": [
+          "The rule of closing is the same from the first loop to the last, and it is the first thing your hand should settle on.",
+          "Begin with a middle sized loop around a nearby group, then look at what stayed outside it, which is the question you will repeat on every level after.",
+          "Do not attempt the large loop before you know who moves through it, since the bull stands in the wrong place at the wrong moment."
+        ]
+      },
+      {
+        "h2": "The three stars",
+        "p": [
+          "You pass a level when you catch enough animals before the time runs out.",
+          "The second star belongs to whoever catches everyone, and the third to whoever catches a large group in a single loop, so the three stars are three different demands rather than one repeated."
+        ]
+      },
+      {
+        "h2": "Between the rounds",
+        "p": [
+          "Coins are spent on the farm between levels: you build barns, buy a longer rope and stronger knots, fill a book of rare animals, and dress the herder in new hats and rope styles.",
+          "A longer rope changes the play itself and not only its look, since a wider loop means a bigger catch and also a bigger risk."
+        ]
+      },
+      {
+        "h2": "Building the farm is not decoration",
+        "p": [
+          "Barns, a longer rope and stronger knots change what you can do inside a level, while hats and rope styles change how the herder looks.",
+          "The rare animal book is a side goal for whoever likes collecting rather than a condition for passing."
+        ]
+      },
+      {
+        "h2": "After the last level",
+        "p": [
+          "When the levels end the game does not: the publisher names two open modes, The Big Roundup and Last Call Rush, and both stay available as long as you want them.",
+          "That matters for anyone who fears the whole game can be finished in one sitting."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "On a phone you drag a finger to draw the rope.",
+          "On a computer you press and drag, or press, move the pointer and press again to release the rope, while P pauses, M mutes the sound, and Enter or the space bar presses the main button."
+        ]
+      },
+      {
+        "h2": "Arabic and the phone",
+        "p": [
+          "Eighteen languages are supported and Arabic (ar-EG) is among them, so the interface itself is available in Arabic.",
+          "It is offered for Android, iOS and desktop, it runs in portrait and landscape, and it carries no in-game purchases."
+        ]
+      },
+      {
+        "h2": "The quick verdict",
+        "p": [
+          "Lasso Ranch turns a single rope into a puzzle about patience, where the catch grows while the risk of losing it grows with it.",
+          "Sixty four levels, three stars each, a farm to build with the coins, and two open modes at the end give it more than one evening, and the Arabic interface keeps it readable throughout."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "L'idée en une ligne",
+        "p": [
+          "Les animaux de la ferme se sont échappés et vous tenez une corde : vous dessinez une boucle autour d'eux, et quand la corde croise sa propre trace elle se ferme et tire tout ce qu'elle contient vers votre grange.",
+          "Une grande boucle ramène un grand groupe, et c'est là que commence la décision : combien de temps attendre avant de fermer la corde ?"
+        ]
+      },
+      {
+        "h2": "La corde qui casse",
+        "p": [
+          "Toutes les boucles ne tiennent pas. Le taureau charge dans la corde et la coupe, le cochon glisse hors d'une boucle détendue, et la mouffette gagne à être laissée tranquille.",
+          "Dessiner un large cercle ne suffit donc pas, car il faut savoir qui est dedans et qui s'apprête à le traverser."
+        ]
+      },
+      {
+        "h2": "Le timing est le jeu",
+        "p": [
+          "Le dessin est facile et la fermeture est difficile. Une corde ouverte rassemble plus d'animaux et laisse en même temps au taureau de quoi la couper et au cochon de quoi s'échapper.",
+          "Chaque seconde d'attente est donc une décision : fermer maintenant et garder ce qu'on a, ou attendre un animal de plus et risquer toute la prise."
+        ]
+      },
+      {
+        "h2": "Soixante-quatre niveaux en huit mondes",
+        "p": [
+          "Le jeu traverse 64 niveaux répartis sur huit mondes : la prairie, la ferme, la forêt, la vallée, la rivière, les sommets enneigés, la jungle et la Lune.",
+          "Chaque niveau ajoute quelque chose : une chèvre qui saute par-dessus la corde, un lapin qui plonge dans son terrier, un loup à chasser, un tracteur, de la boue, du vent et la nuit."
+        ]
+      },
+      {
+        "h2": "Des obstacles qui arrivent un par un",
+        "p": [
+          "Une chèvre qui saute la corde veut dire qu'une boucle basse ne la retient pas, et un lapin qui plonge dans son terrier veut dire qu'une boucle fermée trop tard trouve la place vide."
+        ]
+      },
+      {
+        "h2": "Un premier niveau : que faire",
+        "p": [
+          "La règle de fermeture est la même de la première boucle à la dernière, et c'est la première chose que votre main doit assimiler.",
+          "Commencez par une boucle moyenne autour d'un groupe proche, puis regardez ce qui est resté dehors, question que vous répéterez à chaque niveau ensuite.",
+          "Ne tentez pas la grande boucle avant de savoir qui la traverse, car le taureau se tient au mauvais endroit au mauvais moment."
+        ]
+      },
+      {
+        "h2": "Les trois étoiles",
+        "p": [
+          "Un niveau est réussi quand vous attrapez assez d'animaux avant la fin du temps.",
+          "La deuxième étoile revient à qui attrape tout le monde, et la troisième à qui attrape un grand groupe en une seule boucle, donc les trois étoiles sont trois exigences et non une seule répétée."
+        ]
+      },
+      {
+        "h2": "Entre les manches",
+        "p": [
+          "Les pièces se dépensent à la ferme entre les niveaux : on bâtit des granges, on achète une corde plus longue et des nœuds plus solides, on remplit un livre d'animaux rares et on habille le berger de chapeaux et de styles de corde.",
+          "Une corde plus longue change le jeu lui-même et pas seulement son allure, car une boucle plus large veut dire une plus grande prise et aussi un plus grand risque."
+        ]
+      },
+      {
+        "h2": "Bâtir la ferme n'est pas décoratif",
+        "p": [
+          "Les granges, la corde plus longue et les nœuds plus solides changent ce qu'on peut faire dans un niveau, tandis que les chapeaux et les styles de corde changent l'allure du berger."
+        ]
+      },
+      {
+        "h2": "Après le dernier niveau",
+        "p": [
+          "Quand les niveaux finissent, le jeu ne finit pas : l'éditeur nomme deux modes ouverts, The Big Roundup et Last Call Rush, et tous deux restent disponibles aussi longtemps qu'on le souhaite.",
+          "Cela compte pour qui craint de finir le jeu en une seule séance."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Sur téléphone, on fait glisser un doigt pour dessiner la corde.",
+          "Sur ordinateur, on appuie et on fait glisser, ou on appuie, on déplace le pointeur et on appuie de nouveau pour lâcher la corde, tandis que P met en pause, M coupe le son et Entrée ou la barre d'espace actionne le bouton principal."
+        ]
+      },
+      {
+        "h2": "L'arabe et le téléphone",
+        "p": [
+          "Dix-huit langues sont prises en charge et l'arabe (ar-EG) en fait partie, donc l'interface elle-même est disponible en arabe.",
+          "Il est proposé pour Android, iOS et ordinateur, fonctionne en portrait comme en paysage, et ne comporte aucun achat intégré."
+        ]
+      },
+      {
+        "h2": "Le verdict rapide",
+        "p": [
+          "Lasso Ranch fait d'une seule corde une énigme de patience, où la prise grossit en même temps que le risque de la perdre.",
+          "Soixante-quatre niveaux, trois étoiles chacun, une ferme à bâtir avec les pièces et deux modes ouverts à la fin lui donnent plus d'une soirée, et l'interface arabe le garde lisible de bout en bout."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Timing is the game",
-    "p": [
-     "The drawing is easy and the closing is hard. An open rope gathers more animals and at the same time leaves room for the bull to cut it and for the pig to slip away.",
-     "So every second of waiting is a decision: close now and keep what you have, or wait for one more animal and risk the whole catch."
+  },
+  "faq": {
+    "en": [
+      [
+        "How many levels are in Lasso Ranch?",
+        "64 levels across eight lands, from the meadow to the moon."
+      ],
+      [
+        "How do I catch the animals?",
+        "You draw a loop around them with the rope, and when it crosses itself it closes and pulls what is inside into the pen."
+      ],
+      [
+        "How do I get all three stars?",
+        "One for catching enough before the clock, one for catching them all, and one for a big group in a single loop."
+      ],
+      [
+        "Can I catch the skunk?",
+        "The publisher advises leaving it alone, since it does not count for you."
+      ],
+      [
+        "Is the game free?",
+        "Lasso Ranch plays in the browser, and the publisher states there are no in-game purchases."
+      ],
+      [
+        "Does Lasso Ranch work on a phone?",
+        "Yes, Lasso Ranch is listed for Android, iOS and a desktop version, in both portrait and landscape."
+      ]
+    ],
+    "fr": [
+      [
+        "Combien de niveaux dans Lasso Ranch ?",
+        "64 niveaux répartis sur huit terres, de la prairie à la lune."
+      ],
+      [
+        "Comment attraper les animaux ?",
+        "Vous dessinez une boucle autour d'eux avec la corde, et quand elle se croise elle se ferme et tire ce qu'elle contient vers l'enclos."
+      ],
+      [
+        "Comment obtenir les trois étoiles ?",
+        "Une pour en attraper assez avant le temps, une pour les attraper tous, et une pour un grand groupe dans une seule boucle."
+      ],
+      [
+        "Puis-je attraper la mouffette ?",
+        "L'éditeur conseille de la laisser tranquille, car elle ne compte pas pour vous."
+      ],
+      [
+        "Le jeu est-il gratuit ?",
+        "Lasso Ranch se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, Lasso Ranch est annoncé pour Android, iOS et ordinateur, en portrait comme en paysage."
+      ]
     ]
-   },
-   {
-    "h2": "Sixty four levels across eight worlds",
-    "p": [
-     "The game walks you through 64 levels spread over eight worlds: the meadow, the farm, the forest, the valley, the river, the snowy peaks, the jungle and the Moon.",
-     "Each level adds something: a goat that jumps over the rope, a rabbit that dives into its burrow, a wolf to chase off, a tractor, mud, wind, and night."
-    ]
-   },
-   {
-    "h2": "Obstacles that arrive one at a time",
-    "p": [
-     "A goat jumping the rope means a low loop will not hold it, and a rabbit diving into its burrow means a loop closed late finds the spot empty."
-    ]
-   },
-   {
-    "h2": "A first level: what to do",
-    "p": [
-     "The rule of closing is the same from the first loop to the last, and it is the first thing your hand should settle on.",
-     "Begin with a middle sized loop around a nearby group, then look at what stayed outside it, which is the question you will repeat on every level after.",
-     "Do not attempt the large loop before you know who moves through it, since the bull stands in the wrong place at the wrong moment."
-    ]
-   },
-   {
-    "h2": "The three stars",
-    "p": [
-     "You pass a level when you catch enough animals before the time runs out.",
-     "The second star belongs to whoever catches everyone, and the third to whoever catches a large group in a single loop, so the three stars are three different demands rather than one repeated."
-    ]
-   },
-   {
-    "h2": "Between the rounds",
-    "p": [
-     "Coins are spent on the farm between levels: you build barns, buy a longer rope and stronger knots, fill a book of rare animals, and dress the herder in new hats and rope styles.",
-     "A longer rope changes the play itself and not only its look, since a wider loop means a bigger catch and also a bigger risk."
-    ]
-   },
-   {
-    "h2": "Building the farm is not decoration",
-    "p": [
-     "Barns, a longer rope and stronger knots change what you can do inside a level, while hats and rope styles change how the herder looks.",
-     "The rare animal book is a side goal for whoever likes collecting rather than a condition for passing."
-    ]
-   },
-   {
-    "h2": "After the last level",
-    "p": [
-     "When the levels end the game does not: the publisher names two open modes, The Big Roundup and Last Call Rush, and both stay available as long as you want them.",
-     "That matters for anyone who fears the whole game can be finished in one sitting."
-    ]
-   },
-   {
-    "h2": "The controls",
-    "p": [
-     "On a phone you drag a finger to draw the rope.",
-     "On a computer you press and drag, or press, move the pointer and press again to release the rope, while P pauses, M mutes the sound, and Enter or the space bar presses the main button."
-    ]
-   },
-   {
-    "h2": "Arabic and the phone",
-    "p": [
-     "Eighteen languages are supported and Arabic (ar-EG) is among them, so the interface itself is available in Arabic.",
-     "It is offered for Android, iOS and desktop, it runs in portrait and landscape, and it carries no in-game purchases."
-    ]
-   },
-   {
-    "h2": "The quick verdict",
-    "p": [
-     "Lasso Ranch turns a single rope into a puzzle about patience, where the catch grows while the risk of losing it grows with it.",
-     "Sixty four levels, three stars each, a farm to build with the coins, and two open modes at the end give it more than one evening, and the Arabic interface keeps it readable throughout."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "L'idée en une ligne",
-    "p": [
-     "Les animaux de la ferme se sont échappés et vous tenez une corde : vous dessinez une boucle autour d'eux, et quand la corde croise sa propre trace elle se ferme et tire tout ce qu'elle contient vers votre grange.",
-     "Une grande boucle ramène un grand groupe, et c'est là que commence la décision : combien de temps attendre avant de fermer la corde ?"
-    ]
-   },
-   {
-    "h2": "La corde qui casse",
-    "p": [
-     "Toutes les boucles ne tiennent pas. Le taureau charge dans la corde et la coupe, le cochon glisse hors d'une boucle détendue, et la mouffette gagne à être laissée tranquille.",
-     "Dessiner un large cercle ne suffit donc pas, car il faut savoir qui est dedans et qui s'apprête à le traverser."
-    ]
-   },
-   {
-    "h2": "Le timing est le jeu",
-    "p": [
-     "Le dessin est facile et la fermeture est difficile. Une corde ouverte rassemble plus d'animaux et laisse en même temps au taureau de quoi la couper et au cochon de quoi s'échapper.",
-     "Chaque seconde d'attente est donc une décision : fermer maintenant et garder ce qu'on a, ou attendre un animal de plus et risquer toute la prise."
-    ]
-   },
-   {
-    "h2": "Soixante-quatre niveaux en huit mondes",
-    "p": [
-     "Le jeu traverse 64 niveaux répartis sur huit mondes : la prairie, la ferme, la forêt, la vallée, la rivière, les sommets enneigés, la jungle et la Lune.",
-     "Chaque niveau ajoute quelque chose : une chèvre qui saute par-dessus la corde, un lapin qui plonge dans son terrier, un loup à chasser, un tracteur, de la boue, du vent et la nuit."
-    ]
-   },
-   {
-    "h2": "Des obstacles qui arrivent un par un",
-    "p": [
-     "Une chèvre qui saute la corde veut dire qu'une boucle basse ne la retient pas, et un lapin qui plonge dans son terrier veut dire qu'une boucle fermée trop tard trouve la place vide."
-    ]
-   },
-   {
-    "h2": "Un premier niveau : que faire",
-    "p": [
-     "La règle de fermeture est la même de la première boucle à la dernière, et c'est la première chose que votre main doit assimiler.",
-     "Commencez par une boucle moyenne autour d'un groupe proche, puis regardez ce qui est resté dehors, question que vous répéterez à chaque niveau ensuite.",
-     "Ne tentez pas la grande boucle avant de savoir qui la traverse, car le taureau se tient au mauvais endroit au mauvais moment."
-    ]
-   },
-   {
-    "h2": "Les trois étoiles",
-    "p": [
-     "Un niveau est réussi quand vous attrapez assez d'animaux avant la fin du temps.",
-     "La deuxième étoile revient à qui attrape tout le monde, et la troisième à qui attrape un grand groupe en une seule boucle, donc les trois étoiles sont trois exigences et non une seule répétée."
-    ]
-   },
-   {
-    "h2": "Entre les manches",
-    "p": [
-     "Les pièces se dépensent à la ferme entre les niveaux : on bâtit des granges, on achète une corde plus longue et des nœuds plus solides, on remplit un livre d'animaux rares et on habille le berger de chapeaux et de styles de corde.",
-     "Une corde plus longue change le jeu lui-même et pas seulement son allure, car une boucle plus large veut dire une plus grande prise et aussi un plus grand risque."
-    ]
-   },
-   {
-    "h2": "Bâtir la ferme n'est pas décoratif",
-    "p": [
-     "Les granges, la corde plus longue et les nœuds plus solides changent ce qu'on peut faire dans un niveau, tandis que les chapeaux et les styles de corde changent l'allure du berger."
-    ]
-   },
-   {
-    "h2": "Après le dernier niveau",
-    "p": [
-     "Quand les niveaux finissent, le jeu ne finit pas : l'éditeur nomme deux modes ouverts, The Big Roundup et Last Call Rush, et tous deux restent disponibles aussi longtemps qu'on le souhaite.",
-     "Cela compte pour qui craint de finir le jeu en une seule séance."
-    ]
-   },
-   {
-    "h2": "Les commandes",
-    "p": [
-     "Sur téléphone, on fait glisser un doigt pour dessiner la corde.",
-     "Sur ordinateur, on appuie et on fait glisser, ou on appuie, on déplace le pointeur et on appuie de nouveau pour lâcher la corde, tandis que P met en pause, M coupe le son et Entrée ou la barre d'espace actionne le bouton principal."
-    ]
-   },
-   {
-    "h2": "L'arabe et le téléphone",
-    "p": [
-     "Dix-huit langues sont prises en charge et l'arabe (ar-EG) en fait partie, donc l'interface elle-même est disponible en arabe.",
-     "Il est proposé pour Android, iOS et ordinateur, fonctionne en portrait comme en paysage, et ne comporte aucun achat intégré."
-    ]
-   },
-   {
-    "h2": "Le verdict rapide",
-    "p": [
-     "Lasso Ranch fait d'une seule corde une énigme de patience, où la prise grossit en même temps que le risque de la perdre.",
-     "Soixante-quatre niveaux, trois étoiles chacun, une ferme à bâtir avec les pièces et deux modes ouverts à la fin lui donnent plus d'une soirée, et l'interface arabe le garde lisible de bout en bout."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How many levels are in Lasso Ranch?",
-    "64 levels across eight lands, from the meadow to the moon."
-   ],
-   [
-    "How do I catch the animals?",
-    "You draw a loop around them with the rope, and when it crosses itself it closes and pulls what is inside into the pen."
-   ],
-   [
-    "How do I get all three stars?",
-    "One for catching enough before the clock, one for catching them all, and one for a big group in a single loop."
-   ],
-   [
-    "Can I catch the skunk?",
-    "The publisher advises leaving it alone, since it does not count for you."
-   ],
-   [
-    "Is the game free?",
-    "Lasso Ranch plays in the browser, and the publisher states there are no in-game purchases."
-   ],
-   [
-    "Does Lasso Ranch work on a phone?",
-    "Yes, Lasso Ranch is listed for Android and iOS, in both portrait and landscape."
-   ]
-  ],
-  "fr": [
-   [
-    "Combien de niveaux dans Lasso Ranch ?",
-    "64 niveaux répartis sur huit terres, de la prairie à la lune."
-   ],
-   [
-    "Comment attraper les animaux ?",
-    "Vous dessinez une boucle autour d'eux avec la corde, et quand elle se croise elle se ferme et tire ce qu'elle contient vers l'enclos."
-   ],
-   [
-    "Comment obtenir les trois étoiles ?",
-    "Une pour en attraper assez avant le temps, une pour les attraper tous, et une pour un grand groupe dans une seule boucle."
-   ],
-   [
-    "Puis-je attraper la mouffette ?",
-    "L'éditeur conseille de la laisser tranquille, car elle ne compte pas pour vous."
-   ],
-   [
-    "Le jeu est-il gratuit ?",
-    "Lasso Ranch se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
-   ],
-   [
-    "Fonctionne-t-il sur téléphone ?",
-    "Oui, Lasso Ranch est annoncé pour Android et iOS, en portrait comme en paysage."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record: draw a rope loop around farm animals with finger or mouse, the rope closes when it crosses itself and pulls everything inside into the pen, big loops give big combos, a bull snaps the rope, a pig slips out of a loose loop, leave the skunk alone, 64 levels across 8 lands (Meadow, Farm, Woods, Canyon, River, Snowy Peaks, Jungle, Moon), new hazard per level (goat hops the rope, rabbit dives into a burrow, wolf to chase off, tractor, mud, wind, night), up to 3 stars per level (enough animals before the clock, all animals, a big group in one loop), coins spent on pens, a longer rope, tougher knots, a book of rare animals, hats and lasso looks, endless modes The Big Roundup and Last Call Rush after the last level, touch drag / mouse press-drag or click-move-click / P pause, M mute, Enter or Space for the main button, 18 languages incl ar-EG (Arabic interface), both orientations, Android/iOS/Desktop, no in-game purchases. Not played by me; page says so."
+  },
+  "notes": "Playgama catalogue record: draw a rope loop around farm animals with finger or mouse, the rope closes when it crosses itself and pulls everything inside into the pen, big loops give big combos, a bull snaps the rope, a pig slips out of a loose loop, leave the skunk alone, 64 levels across 8 lands (Meadow, Farm, Woods, Canyon, River, Snowy Peaks, Jungle, Moon), new hazard per level (goat hops the rope, rabbit dives into a burrow, wolf to chase off, tractor, mud, wind, night), up to 3 stars per level (enough animals before the clock, all animals, a big group in one loop), coins spent on pens, a longer rope, tougher knots, a book of rare animals, hats and lasso looks, endless modes The Big Roundup and Last Call Rush after the last level, touch drag / mouse press-drag or click-move-click / P pause, M mute, Enter or Space for the main button, 18 languages incl ar-EG (Arabic interface), both orientations, Android/iOS/Desktop, no in-game purchases. Not played by me; page says so."
 }
