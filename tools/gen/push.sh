@@ -47,6 +47,11 @@ if ! python3 tools/gen/preflight.py --changed; then
   exit 1
 fi
 
+if ! python3 tools/gen/redirects_vs_pages.py; then
+  echo "PUSH BLOCKED: a redirect hides a page that exists (see the rules above)."
+  exit 1
+fi
+
 if ! python3 tools/gen/dup_gate.py --changed; then
   echo "PUSH BLOCKED: a page in this push repeats another page (see the pairs and sentences above)."
   exit 1
