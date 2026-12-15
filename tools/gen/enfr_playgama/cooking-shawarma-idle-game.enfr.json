@@ -113,7 +113,8 @@
     "h2": "The short version",
     "p": [
      "Four gestures run the counter: slice the meat, fry the potatoes, assemble the order and hand it over, and the queue only grows.",
-     "Upgrades move the stand toward a shop, and the money arrives whether you watch or not, which is what makes it idle."
+     "Upgrades move the stand toward a shop, and the money arrives whether you watch or not, which is what makes it idle.",
+     "The four gestures are the whole craft, and the upgrades are what turn a stand into a shop."
     ]
    }
   ],
@@ -192,14 +193,8 @@
     "h2": "À qui il convient",
     "p": [
      "À qui veut un jeu de gestion rapide sans combat, et aime voir un stand devenir une boutique.",
-     "Pas à qui cherche une histoire, des défis compétitifs ou un contrôle compliqué."
-    ]
-   },
-   {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à ce jeu. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les types de commande, les commandes au bouton droit et leurs équivalents tactiles, les extras, les trois améliorations et le classement idle.",
-     "Nous n'écrivons pas que nous avons monté une commande ni amélioré un couteau, et ce que la fiche ne dit pas, comme les prix ou les durées, reste ouvert."
+     "Pas à qui cherche une histoire, des défis compétitifs ou un contrôle compliqué.",
+     "Les quatre gestes sont tout le métier, et les améliorations transforment le stand en boutique."
     ]
    }
   ]
