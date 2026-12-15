@@ -124,14 +124,14 @@
     "h2": "La ville et ses quartiers",
     "p": [
      "La ville compte 64 blocs, avec trois quartiers : les zones résidentielles calmes, la quarantaine pleine d'infectés, et la base de la compagnie au nord.",
-     "L'éditeur indique qu'il n'y a ni écrans de chargement ni barrières cachées entre les toits, donc passer d'un quartier à l'autre fait partie du mouvement et non d'une coupure entre niveaux. Un toit est ici le début du chemin et non sa fin."
+     "L'éditeur indique qu'il n'y a ni écrans de chargement ni barrières cachées entre les toits, donc passer d'un quartier à l'autre fait partie du mouvement. Un toit est ici le début du chemin et non sa fin."
     ]
    },
    {
     "h2": "Les missions",
     "p": [
      "Les bornes de la résistance donnent des missions courtes : réduire le nombre d'infectés, suivre un témoin, ou brûler un nid qui se défend sur trois vagues.",
-     "Après l'entraînement, il y a 12 missions avec des boss de nid, une course poursuite de coursier, un convoi, et une confrontation finale nommée Source."
+     "Après l'entraînement, il y a 12 missions avec des boss de nid, une course poursuite, un convoi, et une confrontation finale nommée Source."
     ]
    },
    {
@@ -145,7 +145,7 @@
     "h2": "Le combat",
     "p": [
      "On frappe avec les griffes en séries, avec visée automatique, envoi de l'adversaire et multiplicateur de points, et chaque touche a un bref arrêt, une secousse de caméra et son propre son.",
-     "Avec les griffes il y a des masses, un harpon et la possibilité de lancer des voitures. L'alarme du jeu appelle des escouades, des drones et un hélicoptère."
+     "Avec les griffes il y a des masses, un harpon et la possibilité de lancer des voitures. L'alarme appelle des escouades, des drones et un hélicoptère."
     ]
    },
    {
@@ -159,14 +159,14 @@
     "h2": "Les améliorations et les commandes",
     "p": [
      "L'éditeur annonce 12 mutations, 18 formes, 20 capsules de données cachées, 10 succès et une récompense quotidienne.",
-     "WASD ou les flèches déplacent, Maj court, courir contre un mur le grimpe, une pression sur Espace est un saut court tandis qu'un maintien donne un saut haut et un vol plané, Ctrl ou le bouton de ruée fonce, et le clic gauche est la griffe avec trois pressions pour une série."
+     "WASD ou les flèches déplacent, Maj court, courir contre un mur le grimpe, une pression sur Espace est un saut court tandis qu'un maintien donne un saut haut, Ctrl ou le bouton de ruée fonce, et le clic gauche est la griffe avec trois pressions pour une série."
     ]
    },
    {
     "h2": "Les langues et le téléphone",
     "p": [
      "L'interface est en sept langues : anglais, russe, turc, espagnol, portugais, indonésien et français. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu ne l'est pas.",
-     "Le jeu est annoncé pour Android, iOS et ordinateur, se joue en paysage ou en portrait, à la souris et au clavier ou au tactile, et l'éditeur indique que la secousse de caméra et le mouvement peuvent être réduits dans les réglages. Il ne comporte pas d'achats intégrés."
+     "Le jeu est annoncé pour Android, iOS et ordinateur, en paysage ou en portrait, au tactile ou à la souris et au clavier, et la secousse de caméra peut être réduite dans les réglages. Il ne comporte pas d'achats intégrés."
     ]
    },
    {
