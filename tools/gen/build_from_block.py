@@ -325,26 +325,39 @@ def build(slug, lang, dest_root):
                lambda m: m.group(1) + ' allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen>'
                if 'allow=' not in m.group(1) else m.group(1) + '>', s, count=1)
     from PIL import Image as _Im
-    _shot = ROOT / b['og_image'].replace(BASE, '')
-    _w, _h = _Im.open(_shot).size if _shot.exists() else (1600, 1200)
+    # A page may carry no picture at all: Mohamed's rule keeps art with a female character off the
+    # site, and the page then ships without og:image, without a JSON-LD image and without the shot
+    # (Main, 15 Dec 2026, candy-bounce first). Every use of og_image below is guarded on that.
+    _og = b.get('og_image') or ''
+    _shot = ROOT / _og.replace(BASE, '') if _og else None
+    _w, _h = _Im.open(_shot).size if (_shot is not None and _shot.exists()) else (1600, 1200)
     def poster_image(m):
         return ('<img class="%s" src="%s" width="%d" height="%d" alt="" aria-hidden="true" decoding="async">'
-                % (m.group(1), b['og_image'].replace(BASE, depth), _w, _h))
+                % (m.group(1), _og.replace(BASE, depth), _w, _h))
 
     # CSS supplies the blur; reuse the verified art for both layers instead of emitting a missing donor path.
-    s = re.sub(r'<img class="(poster-bg(?: poster-bg-blur)?)"[^>]*>', poster_image, s)
+    # With no picture the poster layers are dropped rather than left pointing at a file that is gone.
+    if _og:
+        s = re.sub(r'<img class="(poster-bg(?: poster-bg-blur)?)"[^>]*>', poster_image, s)
+    else:
+        s = re.sub(r'\n?[ \t]*<img class="poster-bg(?: poster-bg-blur)?"[^>]*>', '', s)
     s = re.sub(r'(<img[^>]*class="poster-logo"[^>]*src=")[^"]*(")', lambda m: m.group(1) + b['icon']['240'].lstrip('/').replace('assets', depth + 'assets', 1) + m.group(2), s, count=1)
 
     # ---- the article carries the game's own picture as a figure: an alt a screen reader can read
     # and a caption a person can read. The poster behind the play button stays as it is.
     _alt_tail = (b.get('lede') or {}).get(lang) or ''
     _alt_tail = re.split(r'(?<=[.!؟])\s', _alt_tail.strip())[0][:120].strip()
-    _shot_rel = b['og_image'].replace(BASE, depth)
+    _shot_rel = _og.replace(BASE, depth) if _og else ''
     _cap = {'en': '%s, a screenshot from the game', 'ar': '%s، لقطة من اللعبة',
             'fr': '%s, une capture du jeu'}[lang] % name
-    FIGURE[lang] = ('<figure class="kh-shot"><img src="%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async">'
-                    '<figcaption>%s</figcaption></figure>'
-                    % (_shot_rel, _w, _h, html.escape((name + ': ' + _alt_tail).strip(' :')), html.escape(_cap)))
+    # FIGURE is module state that survives page to page, so a page with no picture must clear it
+    # explicitly or it inherits the previous page's figure.
+    if _og:
+        FIGURE[lang] = ('<figure class="kh-shot"><img src="%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async">'
+                        '<figcaption>%s</figcaption></figure>'
+                        % (_shot_rel, _w, _h, html.escape((name + ': ' + _alt_tail).strip(' :')), html.escape(_cap)))
+    else:
+        FIGURE[lang] = ''
 
     # ---- the search description: the owner's ceiling is 160 characters, and a page that carries
     # a longer one is not built. The words are the desks' own; this only refuses to ship them long.
@@ -449,7 +462,10 @@ def build(slug, lang, dest_root):
             it['name'] = name
             it['description'] = meta['description']
             it['url'] = canon
-            it['image'] = [b['og_image']]
+            if b.get('og_image'):
+                it['image'] = [b['og_image']]
+            else:
+                it.pop('image', None)
             it['alternateName'] = [name.lower()]
             it['genre'] = cat
         if it.get('@type') == 'BreadcrumbList':
@@ -544,16 +560,22 @@ def build(slug, lang, dest_root):
             raise SystemExit('%s/%s: donor string survived: %r at ...%s...'
                              % (slug, lang, bad, scan[max(0, i - 70):i + 50].replace('\n', ' ')))
 
-    # Share art is a 1200x630 card, separate from the gameplay poster.
+    # Share art is a 1200x630 card, separate from the gameplay poster. A page with no picture in
+    # its block gets no share card either: the card is cut from the same art, so shipping one would
+    # put the excluded picture back into the page's share preview.
     rel_page = f'{OUT[lang]}/{slug}/index.html'
-    card_path = ROOT / card_for(rel_page)
-    if card_path.name == 'default.jpg' or not card_path.is_file():
-        build_card(slug, ROOT / 'assets/og')
+    if _og:
         card_path = ROOT / card_for(rel_page)
-    with Image.open(card_path) as card:
-        if card.size != (1200, 630):
-            raise SystemExit(f'REFUSED {slug}/{lang}: share card dimensions {card.size}')
-    s = share_tags(s, rel_page)
+        if card_path.name == 'default.jpg' or not card_path.is_file():
+            build_card(slug, ROOT / 'assets/og')
+            card_path = ROOT / card_for(rel_page)
+        with Image.open(card_path) as card:
+            if card.size != (1200, 630):
+                raise SystemExit(f'REFUSED {slug}/{lang}: share card dimensions {card.size}')
+        s = share_tags(s, rel_page)
+    else:
+        s = re.sub(r'\n?[ \t]*<meta property="(?:og|twitter):image(?::width|:height|:alt)?"[^>]*>', '', s)
+        s = re.sub(r'\n?[ \t]*<meta name="twitter:image(?::[a-z]+)?"[^>]*>', '', s)
 
     # ---- publish checks: refuse rather than emit a bad page
     errs = identity_errors(s, b, lang) + category_errors(s, b, lang)
@@ -575,7 +597,11 @@ def build(slug, lang, dest_root):
     if not d or plain(d.group(1)).strip().lower() == name.lower():
         errs.append('description is the game name')
     og = re.search(r'<meta property="og:image" content="([^"]*)"', s)
-    if not og or not og.group(1).startswith('http'):
+    if not og:
+        # A page with no picture in its block carries no og:image at all; that is valid, not a fault.
+        if b.get('og_image'):
+            errs.append('og:image not absolute')
+    elif not og.group(1).startswith('http'):
         errs.append('og:image not absolute')
     elif not (ROOT / og.group(1).replace(BASE, '')).exists():
         errs.append('og:image file missing: %s' % og.group(1))
