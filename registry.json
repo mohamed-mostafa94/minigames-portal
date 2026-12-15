@@ -850,15 +850,15 @@
    "slug": "avatar-maker",
    "title": "Avatar Maker",
    "category": "puzzle",
-   "status": "published",
+   "status": "removed",
    "assigned_to": null,
    "tested_at": null,
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
+   "reason": "three of nine avatars are women — women in images (Mohamed's standing rule), 15 Dec",
    "note": null,
-   "source": "gamemonetize"
+   "source": "rule: banned list / memory"
   },
   {
    "slug": "babel-lab",
