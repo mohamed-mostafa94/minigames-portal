@@ -52,3 +52,9 @@ body.expanded .stage-frame .stage-ctl{
 .pg-ad{display:block;margin:18px auto;max-width:760px;width:100%;min-height:250px}
 .pg-ad>div{min-height:250px;width:100%}
 @media(min-width:760px){.pg-ad{min-height:90px}.pg-ad>div{min-height:90px}}
+
+/* pg-ads 2026-12-15 22:09 (Main: square unit in the middle of the article text): centred,
+   one unit per page, height reserved before the ad arrives - 280 desktop / 250 mobile. */
+.pg-ad-sq{max-width:300px;min-height:250px;margin:22px auto}
+.pg-ad-sq>div{min-height:250px;width:100%}
+@media(min-width:760px){.pg-ad-sq{max-width:336px;min-height:280px}.pg-ad-sq>div{min-height:280px}}

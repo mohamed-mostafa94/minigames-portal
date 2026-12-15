@@ -2,6 +2,8 @@
    Main, 15 Dec 2026: no refresh from our side (Playgama runs its own 45s cycle),
    nothing covers content, and a missing ad leaves the reserved box in place.
 
+   v1.3: a square in-article unit (banner_3) shares this file; size comes from the box class.
+
    v1.1: the SDK is loaded async and it RESETS window.pgAdsCallbacks when it boots, so a push
    made before it loads is thrown away (measured: callbacks length 0, no ad requested). We poll
    for window.pgAds and call init() ourselves instead of relying on the array. */
@@ -19,9 +21,13 @@
       try {
         // v1.2: the size has to match the box, or the SDK serves a 728x90 creative into a 390px
         // container and the ad is cropped (measured on 390: iframe 728x90 inside a 390 box).
+        // v1.3 (Main, 15 Dec 2026 22:09): a square unit inside the article body. Same box, a
+        // different shape, so the size is chosen from the box rather than from the width alone.
         var mobile = window.innerWidth < 760;
-        window.pgAds.requestPageAd({ el: el.id, type: box.getAttribute('data-ad'),
-                                     sizes: mobile ? [[300, 250]] : [[728, 90]] });
+        var sq = box.className.indexOf('pg-ad-sq') > -1;
+        var sizes = sq ? (mobile ? [[300, 250]] : [[336, 280]])
+                       : (mobile ? [[300, 250]] : [[728, 90]]);
+        window.pgAds.requestPageAd({ el: el.id, type: box.getAttribute('data-ad'), sizes: sizes });
       } catch (e) { box.setAttribute('data-failed', '1'); }
     }
   }
