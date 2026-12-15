@@ -227,5 +227,26 @@
   "authorized": "main, 2026-12-15 09:10 - Mohamed's standing rule: no women in any image or video on the site, and a game with a girl in it comes off whole",
   "evidence": "evidence: pixels read 15 Dec 2026 - the three female avatars are visible in both the shot and the og image; the page was live (published 2026-12-11T05:22Z) before retirement.",
   "source": "banned list: women in images (standing rule)"
+ },
+ "xmas-furious": {
+  "date": "2026-12-15",
+  "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
+  "authorized": "main, 2026-12-15 10:21",
+  "evidence": "evidence: the original voice message was found by the production agent; rule 7 of CONTENT_POLICY.md is confirmed by it.",
+  "source": "banned list: content policy rule 7 (Christmas) / women in images"
+ },
+ "santa-vs-zomby-2": {
+  "date": "2026-12-15",
+  "reason": "Christmas game: Mohamed rejected Christmas games in his own voice message of 13 Dec 2026 01:38 (content policy rule 7).",
+  "authorized": "main, 2026-12-15 10:21",
+  "evidence": "evidence: the original voice message was found by the production agent; rule 7 of CONTENT_POLICY.md is confirmed by it.",
+  "source": "banned list: content policy rule 7 (Christmas) / women in images"
+ },
+ "timber-guy": {
+  "date": "2026-12-15",
+  "reason": "A female character is in the game's own art: the screenshot, the social preview and all three languages. Women in images (Mohamed's standing rule).",
+  "authorized": "main, 2026-12-15 10:21",
+  "evidence": "evidence: the production agent's art review 15 Dec 2026; the figure is in the shot and the social preview.",
+  "source": "banned list: content policy rule 7 (Christmas) / women in images"
  }
 }

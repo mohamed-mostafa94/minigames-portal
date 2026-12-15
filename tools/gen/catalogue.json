@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 210,
+  "puzzle": 208,
   "shooting": 33,
   "two-player": 14,
-  "arcade": 205,
+  "arcade": 204,
   "action": 54,
   "sports": 33,
   "racing": 26,
   "strategy": 16,
-  "all": 588
+  "all": 585
  },
  "games": [
   {
@@ -7937,25 +7937,6 @@
    "pack": "16"
   },
   {
-   "slug": "timber-guy",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Timber Guy",
-    "ar": "Timber Guy",
-    "fr": "Timber Guy"
-   },
-   "title": {
-    "en": "Timber Guy",
-    "ar": "Timber Guy",
-    "fr": "Timber Guy"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "14"
-  },
-  {
    "slug": "time-dungeon",
    "cat": "arcade",
    "label": null,
@@ -8770,25 +8751,6 @@
    }
   },
   {
-   "slug": "xmas-furious",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Xmas Furious",
-    "ar": "Xmas Furious",
-    "fr": "Xmas Furious"
-   },
-   "title": {
-    "en": "Xmas Furious",
-    "ar": "Xmas Furious",
-    "fr": "Xmas Furious"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "15"
-  },
-  {
    "slug": "yarn-untangled",
    "cat": "puzzle",
    "label": null,
@@ -9110,24 +9072,6 @@
     "en": "Shape Lab 3D",
     "ar": "Shape Lab 3D",
     "fr": "Shape Lab 3D"
-   }
-  },
-  {
-   "slug": "santa-vs-zomby-2",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "SANTA VS ZOMBY 2: drag Santa, aim, release",
-    "ar": "SANTA VS ZOMBY 2: اسحب سانتا وأفلته",
-    "fr": "SANTA VS ZOMBY 2 : glissez le père Noël et relâchez"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "SANTA VS ZOMBY 2",
-    "ar": "SANTA VS ZOMBY 2",
-    "fr": "SANTA VS ZOMBY 2"
    }
   },
   {

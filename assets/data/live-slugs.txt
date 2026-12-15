@@ -412,7 +412,6 @@ thief-puzzle
 throw-fast
 tic-tac-toe-mania
 tiled-farm-swipe-and-solve
-timber-guy
 time-dungeon
 tiny-ball-2
 tiny-boxes
@@ -454,7 +453,6 @@ world-cup-flag-match
 world-of-wartanks
 ww1-battle-simulator
 ww2-call-of-sniper
-xmas-furious
 yarn-untangled
 yenemy-io
 zigzag-car

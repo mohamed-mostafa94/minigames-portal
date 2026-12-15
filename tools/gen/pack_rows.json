@@ -662,19 +662,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "timber-guy": {
-  "slug": "timber-guy",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/timber-guy/embed?sid=99N79",
-  "title": "Timber Guy",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/timber-guy/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:25.101Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "santa-run": {
   "slug": "santa-run",
   "cat": "arcade",
@@ -1557,20 +1544,6 @@
   "h": 600,
   "provider_url_checked": "https://play.gamepix.com/jump-the-block/embed?sid=99N79",
   "checked_at": "2026-12-09T22:03:19.445Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
-  "multiplayer": false
- },
- "xmas-furious": {
-  "slug": "xmas-furious",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/xmas-furious/embed?sid=99N79",
-  "title": "Xmas Furious",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/xmas-furious/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:19.453Z",
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
   "multiplayer": false
