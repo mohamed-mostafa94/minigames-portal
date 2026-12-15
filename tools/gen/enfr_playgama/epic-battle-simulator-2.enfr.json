@@ -6,7 +6,7 @@
  "platform": "Phone and computer",
  "lede": {
   "en": "Epic Battle Simulator 2 is a battle simulator: you choose your troops, place them on the field, then set the fight going and watch physics and ragdoll effects do the rest. Three upgrade levels, story battles, and battles of your own making.",
-  "fr": "Epic Battle Simulator 2 est un simulateur de batailles : on choisit ses troupes, on les place sur le champ, puis on lance le combat et on regarde la physique et le ragdoll faire le reste. Trois niveaux d'amélioration, des campagnes et des batailles de votre fabrication."
+  "fr": "Epic Battle Simulator 2 est un simulateur de batailles : on choisit ses troupes, on les place sur le champ, puis on lance le combat et on regarde la physique et le ragdoll faire le reste. Trois niveaux d'amélioration, des batailles d'histoire et des batailles de votre fabrication."
  },
  "controls": {
   "en": [
@@ -27,7 +27,7 @@
   },
   "fr": {
    "title": "Epic Battle Simulator 2 : placez et regardez",
-   "description": "Simulateur de batailles : choisissez vos troupes, placez-les sur le champ et regardez la physique combattre. Trois niveaux, batailles d'histoire et batailles libres."
+   "description": "Simulateur de batailles : choisissez vos troupes, placez-les et regardez la physique combattre. Trois niveaux, batailles d'histoire et batailles libres."
   }
  },
  "article": {
@@ -218,7 +218,7 @@
    ],
    [
     "Is there a custom mode?",
-    "Yes, beside the campaigns, and there you build the battle yourself."
+    "Yes, beside the story battles, and there you build the battle yourself."
    ],
    [
     "Does it work on a phone?",
