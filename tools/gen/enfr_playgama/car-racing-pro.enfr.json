@@ -150,6 +150,13 @@
      "It suits anyone who likes fast racing played in a short run and repeated to beat a number.",
      "It does not suit a player after racing against other drivers, or a circuit with racing lines and technique."
     ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Traffic is the opponent and the odometer is the scoreboard: close passes pay more and put the car nearer the wreck.",
+     "Three upgrades, two cameras and a run that ends when the car does, not when a clock does."
+    ]
    }
   ],
   "fr": [
@@ -269,6 +276,13 @@
     "p": [
      "A qui aime la course rapide jouee en parties courtes et repetee pour battre un chiffre.",
      "Pas a qui cherche a courir contre d'autres pilotes, ou un circuit avec trajectoires et technique."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "La circulation est l'adversaire et le compteur fait le score : les passages pres rapportent plus et rapprochent la voiture de la casse.",
+     "Trois ameliorations, deux cameras et une partie qui s'arrete avec la voiture, non avec un chrono."
     ]
    }
   ]
