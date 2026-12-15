@@ -32,6 +32,11 @@ body.pf-up:not(.playing):not(.expanded) .stage .up-cue{display:flex !important}
    shape fills the screen and there is no band. --garr is the game's ratio, written on the stage
    by the page script. The frame clips its own contents and is a containment box, so while the
    player is open it stops clipping and the controls are taken out of its box entirely. */
+/* Measured 15 Dec 07:48: the page's own <style> is injected after this sheet and its
+   `body.playing .stage-frame{overflow:hidden !important}` won even though this rule is more
+   specific - disabling that sheet turned the computed overflow back to visible. The selector
+   now carries the .stage ancestor as well, so it outranks it whatever the order. */
+html body.playing .stage .stage-frame,html body.expanded .stage .stage-frame,
 html body.playing .stage-frame,html body.expanded .stage-frame{overflow:visible !important;container-type:normal !important}
 body.playing .stage-frame .stage-ctl,
 body.expanded .stage-frame .stage-ctl{
