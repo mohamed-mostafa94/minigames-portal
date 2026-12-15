@@ -62,7 +62,10 @@ def targets():
     return files
 
 
-CHIP = re.compile(r'(<a class="b2-ch[^"]*" href="(?:/(?:ar|fr))?/(?:games|category/([a-z-]+))/">'
+# `computer-games` is a section, not a category, so it has no entry in counts() and its chip was
+# never synced: the chip said 27 over a grid of 25 (measured 15 Dec 2026). Its own page's grid is
+# the number, read per language.
+CHIP = re.compile(r'(<a class="b2-ch[^"]*" href="(?:/(?:ar|fr))?/(?:games|category/([a-z-]+)|computer-games)/">'
                   r'<span>[^<]*</span><b>)(\d+)(</b></a>)')
 LEAD = re.compile(r'(<div class="b2-lead"><p><b>)(\d+)(</b>)')
 HREF_GAME = re.compile(r'href="(?:/(?:ar|fr))?/game/([a-z0-9-]+)/"')
@@ -103,7 +106,13 @@ def sync(check_only=False):
 
         def chip_sub(m):
             href_cat = m.group(2)
-            want = total if href_cat is None else per.get(href_cat, 0)
+            if "/computer-games/" in m.group(0):
+                import re as _re
+                pre = (_re.search(r'href="(/(?:ar|fr)/)?computer-games/"', m.group(0)) or [None, ""])[1] or ""
+                sec = ROOT / pre.strip("/") / "computer-games" / "index.html"
+                want = grid_count(sec.read_text(encoding="utf-8")) if sec.exists() else total
+            else:
+                want = total if href_cat is None else per.get(href_cat, 0)
             if int(m.group(3)) != want:
                 changes.append("%s chip %s: %s -> %d" % (path.relative_to(ROOT), href_cat or "all", m.group(3), want))
             return m.group(1) + str(want) + m.group(4)
