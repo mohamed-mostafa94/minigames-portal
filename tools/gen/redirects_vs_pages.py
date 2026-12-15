@@ -14,9 +14,20 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 RULE = re.compile(r'^(\S+)\s+(\S+)\s+(\d+)')
 
+# A rule may point away from a page that stays in the tree only when that is the recorded decision.
+# 15 Dec 2026: grass-cutting-puzzle showed a game the provider no longer serves under that slug; the
+# three page files stay (nothing deleted, they answer noindex,follow) and the URL goes to
+# lawn-mower-puzzle in the same language. Main approved the 301 for these three paths only.
+KEEPS_PAGE = {
+    "/game/grass-cutting-puzzle*": "moved to lawn-mower-puzzle; page kept and noindex (Main, 15 Dec 2026)",
+    "/ar/game/grass-cutting-puzzle*": "moved to lawn-mower-puzzle; page kept and noindex (Main, 15 Dec 2026)",
+    "/fr/game/grass-cutting-puzzle*": "moved to lawn-mower-puzzle; page kept and noindex (Main, 15 Dec 2026)",
+}
+
 
 def main():
     bad = []
+    deliberate = []
     for line in (ROOT / "_redirects").read_text(encoding="utf-8").splitlines():
         m = RULE.match(line.strip())
         if not m:
@@ -29,7 +40,12 @@ def main():
         if not slug:
             continue
         if (ROOT / "game" / slug / "index.html").exists():
-            bad.append((line.strip(), slug))
+            if src in KEEPS_PAGE:
+                deliberate.append((src, KEEPS_PAGE[src]))
+            else:
+                bad.append((line.strip(), slug))
+    for src, reason in deliberate:
+        print("DELIBERATE %-52s page stays: %s" % (src, reason))
     for line, slug in bad:
         print("REDIRECT %-60s page exists: game/%s/" % (line, slug))
     print("redirects vs pages: %d rule(s) hide a page that exists" % len(bad))
