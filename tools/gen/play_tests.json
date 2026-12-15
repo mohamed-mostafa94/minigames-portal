@@ -74,7 +74,7 @@
    "date": "2026-12-15",
    "result": "loader-stuck",
    "where": "site player",
-   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's own loader on a 10.2 MB download: 34% (3.5/10.2M) after six minutes on the first attempt, and on a fresh load 11% (1.2/10.2M) after two minutes. The loader moves, so this is a slow download rather than a dead one, but a visitor does not reach play inside the minute; left unresolved for a slower re-check, not held."
+   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's own loader on a 10.2 MB download. First attempt: 34% (3.5/10.2M) after six minutes. A fresh reload after that: 4% immediately, 11% (1.2/10.2M) after about two minutes. The loader moves, so the file is downloading, but a visitor does not reach play inside two minutes; held noindex temporarily on Main's rule (15 Dec 2026). Inputs tried: none possible, no game screen was ever drawn."
   },
   "power-grid": {
    "date": "2026-12-15",
