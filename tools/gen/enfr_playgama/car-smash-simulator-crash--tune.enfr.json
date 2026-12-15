@@ -2,248 +2,243 @@
  "slug": "car-smash-simulator-crash--tune",
  "name": "Car Smash Simulator: Crash & Tune",
  "publisher": "Playgama",
- "category": "Driving",
+ "category": "Simulation",
  "platform": "Phone and computer",
  "lede": {
-  "en": "Car Smash Simulator: Crash & Tune is an open-world sandbox for wrecking and rebuilding cars: crumple a pickup on a giant hammer, then paint it, change its wheels and set its camber.",
-  "fr": "Car Smash Simulator: Crash & Tune est un bac à sable en monde ouvert pour casser et refaire des voitures : froissez un pick-up sur un marteau géant, puis peignez-le, changez ses jantes et réglez son carrossage."
+  "en": "Car Smash Simulator is a destruction sandbox in an open world: crash cars with visible damage, drive into giant hammers, crushers and mega ramps, then tune every car you find.",
+  "fr": "Car Smash Simulator est un bac à sable de destruction en monde ouvert : cassez des voitures avec des dégâts visibles, roulez vers des marteaux géants, des broyeurs et d'énormes tremplins, puis modifiez chaque voiture trouvée."
  },
  "controls": {
   "en": [
-   "WASD to drive, Space for the handbrake and Shift for nitro",
-   "C changes the camera, R flips the car and K repairs it",
-   "N brings the next car, B turns on slow motion, and Tab pauses",
-   "On a phone, the same actions sit on on-screen buttons",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "On a computer, WASD drives, Space is the handbrake, Shift is nitro and C changes the camera",
+   "R flips the car, K repairs it, N takes the next car, B is slow motion and Tab pauses",
+   "On a phone the same actions sit on buttons on the screen"
   ],
   "fr": [
-   "WASD pour conduire, Espace pour le frein à main et Maj pour le nitro",
-   "C change la caméra, R retourne la voiture et K la répare",
-   "N fait venir la voiture suivante, B active le ralenti, et Tab met en pause",
-   "Sur téléphone, les mêmes actions sont sur des boutons à l'écran",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Sur ordinateur, WASD conduit, espace est le frein à main, Maj est le nitro et C change la caméra",
+   "R retourne la voiture, K la répare, N prend la suivante, B est le ralenti et Tab met en pause",
+   "Sur téléphone les mêmes actions sont des boutons à l'écran"
   ]
  },
  "meta": {
   "en": {
-   "title": "Car Smash Simulator: wreck it, then tune it",
-   "description": "An open-world car sandbox: crumple cars on hammers and crushers, then repaint them, resize the wheels and set the camber, with no purchases inside."
+   "title": "Car Smash Simulator: crash, then tune",
+   "description": "Open world destruction sandbox: crash cars with visible damage, try the hammers and crushers, then tune the body colour and the wheels."
   },
   "fr": {
-   "title": "Car Smash Simulator : casser puis régler",
-   "description": "Bac à sable automobile en monde ouvert : froissez les voitures sur marteaux et presses, puis repeignez, changez les jantes et réglez le carrossage."
+   "title": "Car Smash Simulator : casser puis modifier",
+   "description": "Bac à sable de destruction en monde ouvert : cassez des voitures aux dégâts visibles, essayez marteaux et broyeurs, puis modifiez couleur et roues."
   }
  },
  "article": {
   "en": [
    {
-    "h2": "What the game is",
+    "h2": "What Car Smash Simulator is",
     "p": [
-     "An open-world sandbox built for two things: breaking cars and rebuilding them.",
-     "The record files it under racing, simulation, driving, car, 3D and physics, and the rating is 4.8 from 11103 votes.",
-     "The developer named in the record is Ufa102."
+     "A car destruction game in an open world, and the aim is to wreck rather than to arrive first.",
+     "Ufa102 developed it, the rating sits at 4.8 from 11103 reviews, and the play is in landscape.",
+     "The store files it under racing, simulation, cars and physics, but what you do in it is closer to a sandbox than to a race.",
+     "And its name promises both halves: crash for the wrecking, tune for the changing."
     ]
    },
    {
-    "h2": "The damage",
+    "h2": "Damage is the subject",
     "p": [
-     "The damage is described as realistic in the arcade sense: doors fly off, hoods crumple and wheels pop off.",
-     "That means a crash is worth watching, not only a failure to avoid.",
-     "It also means a car can be driven away in pieces, which is the joke the game is built on."
+     "The description counts what happens in a collision: doors fly off, the bonnet bends, and a wheel leaves its place.",
+     "So damage here is visible in detail rather than a number falling on a bar.",
+     "And the game is watched rather than scored, which is what makes every crash different.",
+     "Anyone wanting a figure finds the scene gives more than a figure would."
     ]
    },
    {
     "h2": "The destruction zones",
     "p": [
-     "The map holds zones packed with tools for wrecking: giant hammers, hydraulic crushers and mega ramps.",
-     "Each one is a different way to spend a car, and the ramps are the only one that rewards speed rather than weight.",
-     "A player can therefore choose the kind of crash they want before they start."
+     "The world holds places built for wrecking: giant hammers, hydraulic crushers and huge ramps.",
+     "So the tool stands in the place, and the task is to bring a car to it.",
+     "And the place itself is the instrument rather than anything the car carries."
+    ]
+   },
+   {
+    "h2": "The cars in the world",
+    "p": [
+     "New cars appear in the world, and every one of them can be taken and made yours.",
+     "So a run may begin in one car and end in another, depending on what you find on the way.",
+     "And a player who finds a car they like takes it and carries on in it."
     ]
    },
    {
     "h2": "The tuning",
     "p": [
-     "Tuning is the second half of the game: change the whole body colour or a single part, adjust wheel size, height and camber.",
-     "Camber is the interesting one, since it changes how the car sits and how it looks at the same time.",
-     "So a wrecked car is not the end of it: it can be put back together in a different shape."
+     "Tuning starts with colour, for the whole body or for parts of it.",
+     "Then the size of the wheels, their height and their angle, which are details that change the look before the behaviour.",
+     "And the tuning is taste before it is a number."
     ]
    },
    {
-    "h2": "The cars",
+    "h2": "The tools on a computer",
     "p": [
-     "New cars roam the world and can be discovered rather than bought.",
-     "Finding one is part of the play, which turns the open world into a garage you drive through.",
-     "Every car found can be made yours through the tuning menu."
-    ]
-   },
-   {
-    "h2": "The controls",
-    "p": [
-     "WASD drives, Space is the handbrake and Shift gives nitro.",
-     "C changes the camera, R flips the car back onto its wheels and K repairs it, which are the two keys that keep a session going after a bad landing.",
-     "N brings the next car, B slows time down, and Tab pauses."
+     "Eight keys carry the driving: WASD, Space for the handbrake, Shift for nitro, C for the camera, Tab to pause, R to flip the car, K to repair it and N for the next car.",
+     "Beside them sits B for slow motion, which matters more in a destruction game than it sounds.",
+     "Repair and flip are the two that keep a run from ending on its roof.",
+     "And anyone who knows a driving game finds the keys familiar, with only two new ones."
     ]
    },
    {
     "h2": "Slow motion",
     "p": [
-     "A slow-motion key is unusual in a driving game, and it says what the game is for: watching a crash rather than surviving one.",
-     "Press B before an impact and the crumple happens at a speed you can see.",
-     "That is the same instinct as the camera key, which exists to give the wreckage a better angle."
+     "The B key slows time, and that changes the game from driving into watching.",
+     "A player who wants to see how a door comes away uses it, and a player who wants to hit fast leaves it alone.",
+     "And the key alone gives the game two faces, one of driving and one of watching."
     ]
    },
    {
-    "h2": "Screen and languages",
+    "h2": "The phone controls",
     "p": [
-     "The orientation is landscape, with iOS, Android and desktop versions listed.",
-     "One language is declared, English.",
-     "The record lists no in-game purchases, so the cars and the parts come from playing."
+     "On a phone the actions move to buttons on the screen, and the verbs stay the same.",
+     "So the buttons replace the keys, and the world is the same world on a smaller view.",
+     "And the same car can be taken on a phone as on a computer."
     ]
    },
    {
-    "h2": "What the sandbox asks",
+    "h2": "Screen, language and purchases",
     "p": [
-     "There is no lap time and no rival, so the game sets its own goals: a jump that lands, a car that survives, a paint job that works.",
-     "The physics is the opponent, and the ramps are how you argue with it.",
-     "A player who wants a score will find one in the distance a car travels before it stops being a car."
+     "The orientation is landscape, which suits an open world seen in front of you.",
+     "The record lists both phones and a computer, and the game runs in the browser.",
+     "English is the only language announced, so the menus and the car names are English, and Arabic is not in the list.",
+     "And there are no in-game purchases, so every car is taken from the world rather than bought from a shop."
     ]
    },
    {
-    "h2": "Tips for the first session",
+    "h2": "The rating",
     "p": [
-     "Find the repair key before you need it, since K is what turns a wreck back into a car.",
-     "Try one zone at a time, and start with the hammer rather than the crusher.",
-     "Tune one part at a time, so you can see what each change does to the way the car sits."
+     "Eleven thousand one hundred and three reviews at 4.8 is an unusual figure for a store.",
+     "It means the game has lived with a very large audience and kept a high satisfaction.",
+     "And it makes this one of the most tried games of its kind."
+    ]
+   },
+   {
+    "h2": "Advice for the start",
+    "p": [
+     "Take the big ramp before the hammer, since a crash in the air gives a clearer scene.",
+     "Keep the flip key in mind, because a car on its roof is not the end of a run if you know how to turn it back."
     ]
    },
    {
     "h2": "Who it suits",
     "p": [
-     "Anyone who likes a physics sandbox more than a race.",
-     "It suits a player who enjoys wrecking something and then rebuilding it differently.",
-     "It does not suit a player who wants a championship, a story or a strict simulation."
+     "It suits anyone who likes visible physics more than racing."
     ]
    },
    {
-    "h2": "Where this page comes from",
+    "h2": "The smash in short",
     "p": [
-     "The facts here follow the game's Playgama record, which carries the description, the control list, the language list, the rating and the purchase field.",
-     "The look of the page comes from the images published on the game's page.",
-     "No car was wrecked before this page was written."
-    ]
-   },
-   {
-    "h2": "The world as a playground",
-    "p": [
-     "An open world with no objectives is a map of invitations: a ramp is there because somebody wanted to see what happens after it.",
-     "The record's own words are a playground of metal and madness, and that is the whole design.",
-     "Stunts, wrecking and roaming are listed as three ways to spend a session, and none of them is the correct one."
+     "An open world, hammers, crushers, ramps and cars you take and tune, on eight keys, without purchases, in English only.",
+     "Car Smash Simulator keeps the promise of its name twice: the crash is the event and the tune is the signature."
     ]
    }
   ],
   "fr": [
    {
-    "h2": "Ce qu'est le jeu",
+    "h2": "Ce qu'est Car Smash Simulator",
     "p": [
-     "Un bac à sable en monde ouvert bâti pour deux choses : casser des voitures et les refaire.",
-     "Le dossier le classe en course, simulation, conduite, voiture, 3D et physique, et la note est de 4,8 sur 11103 votes.",
-     "Le développeur nommé au dossier est Ufa102."
+     "Un jeu de destruction de voitures en monde ouvert, et le but est de casser plutôt que d'arriver le premier.",
+     "Ufa102 l'a développé, la note est de 4.8 sur 11103 avis, et le jeu se tient en paysage.",
+     "Le magasin le range en course, simulation, voitures et physique, mais ce qu'on y fait tient plus du bac à sable que de la course.",
+     "Et son nom promet les deux moitiés : crash pour la casse, tune pour la modification."
     ]
    },
    {
-    "h2": "Les dégâts",
+    "h2": "Le dégât est le sujet",
     "p": [
-     "Les dégâts sont décrits comme réalistes au sens arcade : les portières s'envolent, les capots se froissent et les roues se détachent.",
-     "Un accident vaut donc le coup d'œil, et pas seulement d'être évité.",
-     "Cela veut aussi dire qu'une voiture peut repartir en morceaux, et c'est la plaisanterie sur laquelle le jeu est bâti."
+     "La description compte ce qui arrive dans une collision : des portes s'envolent, le capot plie, et une roue quitte sa place.",
+     "Le dégât est donc visible dans le détail plutôt qu'un chiffre qui baisse sur une barre.",
+     "Et le jeu se regarde plus qu'il ne se note, et c'est ce qui rend chaque accident différent.",
+     "Qui veut un chiffre trouve dans la scène plus qu'un chiffre ne donnerait."
     ]
    },
    {
     "h2": "Les zones de destruction",
     "p": [
-     "La carte contient des zones remplies d'outils pour tout casser : marteaux géants, presses hydrauliques et rampes géantes.",
-     "Chacune est une façon différente d'user une voiture, et les rampes sont la seule qui récompense la vitesse plutôt que le poids.",
-     "Un joueur peut donc choisir le genre d'accident qu'il veut avant de commencer."
+     "Le monde contient des endroits faits pour casser : des marteaux géants, des broyeurs hydrauliques et d'énormes tremplins.",
+     "L'outil se tient donc dans le lieu, et la tâche est d'y amener une voiture.",
+     "Et c'est le lieu qui est l'instrument, et non ce que la voiture transporte."
     ]
    },
    {
-    "h2": "Le réglage",
+    "h2": "Les voitures dans le monde",
     "p": [
-     "Le réglage est la seconde moitié du jeu : changer la couleur de toute la carrosserie ou d'une seule pièce, ajuster la taille des jantes, la hauteur et le carrossage.",
-     "Le carrossage est le plus intéressant, puisqu'il change à la fois l'assiette et l'allure.",
-     "Une voiture froissée n'est donc pas une fin : elle se remonte autrement."
+     "De nouvelles voitures apparaissent dans le monde, et chacune peut être prise et devenir la vôtre.",
+     "Une partie peut donc commencer dans une voiture et finir dans une autre, selon ce que vous trouvez en route.",
+     "Et qui trouve une voiture à son goût la prend et continue avec elle."
     ]
    },
    {
-    "h2": "Les voitures",
+    "h2": "La modification",
     "p": [
-     "De nouvelles voitures circulent dans le monde et se découvrent plutôt qu'elles ne s'achètent.",
-     "Les trouver fait partie du jeu, ce qui transforme le monde ouvert en garage que l'on traverse.",
-     "Chaque voiture trouvée peut devenir la vôtre par le menu de réglage."
+     "La modification commence par la couleur, pour la carrosserie entière ou pour des parties.",
+     "Puis la taille des roues, leur hauteur et leur angle, des détails qui changent l'allure avant le comportement.",
+     "Et la modification est une affaire de goût avant d'être un chiffre."
     ]
    },
    {
-    "h2": "Les commandes",
+    "h2": "Les outils sur ordinateur",
     "p": [
-     "WASD conduit, Espace est le frein à main et Maj donne le nitro.",
-     "C change la caméra, R remet la voiture sur ses roues et K la répare, les deux touches qui font durer une séance après un mauvais atterrissage.",
-     "N fait venir la voiture suivante, B ralentit le temps, et Tab met en pause."
+     "Huit touches portent la conduite : WASD, espace pour le frein à main, Maj pour le nitro, C pour la caméra, Tab pour la pause, R pour retourner la voiture, K pour la réparer et N pour la voiture suivante.",
+     "À côté se tient B pour le ralenti, qui compte plus qu'on ne le croit dans un jeu de destruction.",
+     "La réparation et le retournement sont les deux qui empêchent une partie de finir sur le toit.",
+     "Et qui connaît un jeu de conduite retrouve les touches habituelles, avec deux nouvelles seulement."
     ]
    },
    {
     "h2": "Le ralenti",
     "p": [
-     "Une touche de ralenti est rare dans un jeu de conduite, et elle dit à quoi sert celui-ci : regarder un accident plutôt que le survivre.",
-     "Appuyez sur B avant un impact et le froissement se déroule à une vitesse que l'œil suit.",
-     "C'est le même réflexe que la touche caméra, qui existe pour donner une meilleure angle à l'épave."
+     "La touche B ralentit le temps, et cela change le jeu de la conduite vers le regard.",
+     "Qui veut voir comment une porte se détache l'utilise, et qui veut frapper vite la laisse tranquille.",
+     "Et la touche donne à elle seule deux visages au jeu, celui de la conduite et celui du regard."
     ]
    },
    {
-    "h2": "Écran et langues",
+    "h2": "Les commandes sur téléphone",
     "p": [
-     "Le jeu tourne en paysage sur mobile et sur ordinateur.",
-     "Une langue est déclarée, l'anglais.",
-     "Le dossier ne liste aucun achat intégré, les voitures et les pièces viennent donc du jeu."
+     "Sur téléphone les actions passent en boutons à l'écran, et les verbes restent les mêmes.",
+     "Les boutons remplacent donc les touches, et le monde est le même dans une vue plus petite.",
+     "Et la même voiture se prend sur téléphone comme sur ordinateur."
     ]
    },
    {
-    "h2": "Ce que demande le bac à sable",
+    "h2": "Écran, langue et achats",
     "p": [
-     "Il n'y a ni temps au tour ni rival, le jeu fixe donc ses propres buts : un saut qui se pose, une voiture qui survit, une peinture qui fonctionne.",
-     "La physique est l'adversaire, et les rampes sont la façon de discuter avec elle.",
-     "Qui cherche un score en trouvera un dans la distance parcourue avant que la voiture cesse d'en être une."
+     "L'orientation est en paysage, ce qui convient à un monde ouvert vu devant soi.",
+     "Le relevé annonce les deux téléphones et un ordinateur, et le jeu tourne dans le navigateur.",
+     "L'anglais est la seule langue annoncée, donc les menus et les noms des voitures sont en anglais, et l'arabe n'est pas dans la liste.",
+     "Et il n'y a aucun achat intégré, donc chaque voiture se prend dans le monde plutôt que dans une boutique."
     ]
    },
    {
-    "h2": "Conseils pour la première séance",
+    "h2": "La note",
     "p": [
-     "Trouvez la touche de réparation avant d'en avoir besoin, K étant ce qui transforme une épave en voiture.",
-     "Essayez une zone à la fois, et commencez par le marteau plutôt que par la presse.",
-     "Réglez une pièce à la fois, pour voir ce que chaque changement fait à l'assiette."
+     "Onze mille cent trois avis à 4.8 est un chiffre inhabituel pour un magasin.",
+     "Cela veut dire que le jeu a vécu devant un très large public et gardé une satisfaction haute.",
+     "Et il en fait un des jeux les plus essayés de son genre."
     ]
    },
    {
-    "h2": "À qui cela convient",
+    "h2": "Conseils pour le départ",
     "p": [
-     "À qui aime un bac à sable de physique plus qu'une course.",
-     "Cela convient à qui aime casser quelque chose puis le refaire autrement.",
-     "Pas à qui cherche un championnat, une histoire ou une simulation stricte."
+     "Prenez le grand tremplin avant le marteau, car un choc en l'air donne une scène plus nette."
     ]
    },
    {
-    "h2": "D'où vient cette page",
+    "h2": "À qui il convient",
     "p": [
-     "Les faits ici suivent le dossier Playgama du jeu, qui porte la description, la liste des commandes, la liste des langues, la note et le champ des achats.",
-     "L'allure de la page vient des images publiées sur la page du jeu.",
-     "Aucune voiture n'a été cassée avant d'écrire cette page."
+     "Il convient à qui aime la physique visible plus que la course."
     ]
    },
    {
-    "h2": "Le monde comme terrain de jeu",
+    "h2": "Le smash en bref",
     "p": [
-     "Un monde ouvert sans objectifs est une carte d'invitations : une rampe existe parce que quelqu'un a voulu voir ce qui arrive après.",
-     "Les mots du dossier parlent d'un terrain de jeu de métal et de folie, et c'est tout le dessin.",
-     "Cascades, casse et balade sont listés comme trois façons de passer une séance, et aucune n'est la bonne."
+     "Un monde ouvert, des marteaux, des broyeurs, des tremplins et des voitures qu'on prend et qu'on modifie, sur huit touches, sans achats, en anglais seulement.",
+     "Car Smash Simulator tient deux fois la promesse de son nom : le crash est l'événement et le tune est la signature."
     ]
    }
   ]
@@ -251,56 +246,56 @@
  "faq": {
   "en": [
    [
-    "What do I do in it?",
-    "Wreck cars in an open world, then tune them: colour, wheels, height and camber."
+    "What is the aim?",
+    "Destruction and tuning in an open world, with no imposed goal."
    ],
    [
-    "What can I crash into?",
-    "Zones with giant hammers, hydraulic crushers and mega ramps."
+    "What wrecks the cars?",
+    "Giant hammers, hydraulic crushers and huge ramps, according to the record."
    ],
    [
-    "Do the cars get damaged?",
-    "Yes, doors, hoods and wheels come off in a crash, and K repairs the car."
+    "How do I tune a car?",
+    "Body or part colours, and the size, height and angle of the wheels."
    ],
    [
-    "Can I drive in slow motion?",
-    "Yes, B turns on slow motion."
+    "What is slow motion for?",
+    "The B key slows time so a crash can be watched closely."
    ],
    [
     "Does it have purchases?",
-    "No, the record lists none inside it."
+    "No, the purchase field in the record is negative."
    ],
    [
-    "What is the rating?",
-    "4.8 from 11103 votes in the Playgama record."
+    "Is there Arabic?",
+    "No, the game is announced in English only."
    ]
   ],
   "fr": [
    [
-    "Que fait-on ?",
-    "On casse des voitures en monde ouvert, puis on les règle : couleur, jantes, hauteur et carrossage."
+    "Quel est le but ?",
+    "La destruction et la modification en monde ouvert, sans but imposé."
    ],
    [
-    "Sur quoi peut-on s'écraser ?",
-    "Des zones avec marteaux géants, presses hydrauliques et rampes géantes."
+    "Qu'est ce qui casse les voitures ?",
+    "Des marteaux géants, des broyeurs hydrauliques et d'énormes tremplins, selon le relevé."
    ],
    [
-    "Les voitures s'abîment-elles ?",
-    "Oui, portières, capots et roues partent dans un accident, et K répare la voiture."
+    "Comment modifier une voiture ?",
+    "La couleur de la carrosserie ou de parties, et la taille, la hauteur et l'angle des roues."
    ],
    [
-    "Peut-on conduire au ralenti ?",
-    "Oui, B active le ralenti."
+    "À quoi sert le ralenti ?",
+    "La touche B ralentit le temps pour regarder un choc de près."
    ],
    [
-    "Y a-t-il des achats ?",
-    "Non, le dossier n'en liste aucun."
+    "Comporte-t-il des achats ?",
+    "Non, le champ des achats du relevé est négatif."
    ],
    [
-    "Quelle note ?",
-    "4,8 sur 11103 votes au dossier Playgama."
+    "Y a-t-il de l'arabe ?",
+    "Non, le jeu est annoncé en anglais seulement."
    ]
   ]
  },
- "notes": "EN and FR block for car-smash-simulator-crash--tune, from the Playgama record at https://playgama.com/api/v1/games/car-smash-simulator-crash--tune (id 110845): landscape, platforms ios/android/desktop, en-US only, hasInAppPurchases false, rating 4.8 from 11103, developer Ufa102, categories racing/simulation/boys/3d/car/driving/physics, tags destruction/crash/open-world. Facts from description (open-world sandbox, realistic damage with doors/hoods/wheels, destruction zones with giant hammers, hydraulic crushers and mega ramps, discover cars roaming the world, tuning of body colour or single parts, wheel size/height/camber) and how_to_play_text (WASD drive, Space handbrake, Shift nitro, Tab pause, C camera, R flip, K repair, N next car, B slow motion, mobile on-screen buttons). Art checked: a battered orange pickup with its hood up on grass, no people."
+ "notes": "Written from tools/gen/ar_playgama/car-smash-simulator-crash--tune.ar.json. Developer Ufa102, rating 4.8 from 11103, landscape, English only, no in-game purchases, Android/iOS/desktop, open-world destruction sandbox with visible damage (doors, bonnet, wheels), giant hammers, hydraulic crushers, mega ramps, cars roaming the world, tuning of body and part colours and wheel size height and angle, WASD Space Shift C R K N B Tab, on-screen buttons on mobile. The record gives no car count and no zone count."
 }
