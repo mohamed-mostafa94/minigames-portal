@@ -380,7 +380,7 @@
    ],
    [
     "هل الواجهة عربية؟",
-    "لا، اللغة المعلنة إنجليزية وحدها."
+    "Piece of Cake: Merge & Bake بالإنجليزية فقط، والزر الأيمن والسحب مشروحان بها."
    ]
   ],
   "en": [
@@ -402,11 +402,11 @@
    ],
    [
     "Does it need sound?",
-    "No. The publisher says you can play without it."
+    "No, the publisher says you can play without it."
    ],
    [
     "Is the interface in Arabic?",
-    "No. The declared language is English only."
+    "No, the declared language is English only."
    ]
   ],
   "fr": [
@@ -428,11 +428,11 @@
    ],
    [
     "Faut-il du son ?",
-    "Non. L'editeur indique qu'on peut jouer sans son."
+    "Non, l'editeur indique qu'on peut jouer sans son."
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non. La langue declaree est l'anglais uniquement."
+    "Non, la langue declaree est l'anglais uniquement."
    ]
   ]
  },

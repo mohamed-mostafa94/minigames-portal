@@ -113,7 +113,7 @@
     "h2": "المشتريات",
     "p": [
      "حقل المتجر يعلّم اللعبة على أنها بلا مشتريات داخل اللعبة.",
-     "وننقل ذلك كما ورد في بيانات المتجر."
+     "وننقل ذلك كما ورد في السجل."
     ]
    },
    {
@@ -399,7 +399,7 @@
    ],
    [
     "هل الواجهة عربية؟",
-    "لا، اللغة المعلنة إنجليزية وحدها."
+    "Fruit Merge بالإنجليزية وحدها، وإسقاط الفاكهة في الوعاء مشروح بها."
    ]
   ],
   "en": [
@@ -425,7 +425,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "Fruit Merge is announced in English alone."
+    "Fruit Merge comes in English and in nothing else."
    ]
   ],
   "fr": [
@@ -451,7 +451,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Fruit Merge n'est annoncé qu'en anglais."
+    "Fruit Merge existe en anglais uniquement."
    ]
   ]
  },

@@ -112,7 +112,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "اللغات في بيانات المتجر اثنتان: الإنجليزية والروسية، والعربية ليست منهما.",
+     "اللغات في السجل اثنتان: الإنجليزية والروسية، والعربية ليست منهما.",
      "والقواعد كلها بصرية: قطع ومسارات وأزرار، فمن لا يقرأ الإنجليزية يفهم اللعبة من أول لوحة."
     ]
    },
@@ -379,11 +379,11 @@
    ],
    [
     "هل فيها مؤقّت؟",
-    "لا يذكر الوصف مؤقّتًا، ويصف اللعبة بالهدوء وبالجلسات القصيرة."
+    "لا يذكر السجل مؤقّتًا، ويصف اللعبة بالهدوء وبالجلسات القصيرة."
    ],
    [
     "هل الواجهة عربية؟",
-    "لا، اللغتان المعلنتان الإنجليزية والروسية."
+    "سجل Mahjong Lines يذكر الإنجليزية والروسية، فلا شرح عربي لقاعدة وصل القطعتين بثلاثة خطوط."
    ]
   ],
   "en": [
@@ -397,7 +397,7 @@
    ],
    [
     "Is the board stacked?",
-    "No. Every tile sits on one level and the aim is to empty the board."
+    "No, every tile sits on one level and the aim is to empty the board."
    ],
    [
     "What if no move is left?",
@@ -409,7 +409,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No. Mahjong Lines ships in English and Russian only."
+    "No, mahjong Lines ships in English and Russian only."
    ]
   ],
   "fr": [
@@ -423,7 +423,7 @@
    ],
    [
     "Le plateau est-il empilé ?",
-    "Non. Toutes les tuiles sont sur un plan et le but est de vider le plateau."
+    "Non, toutes les tuiles sont sur un plan et le but est de vider le plateau."
    ],
    [
     "Et s'il n'y a plus de coup ?",
@@ -435,7 +435,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non. Mahjong Lines n'existe qu'en anglais et en russe."
+    "Non, mahjong Lines n'existe qu'en anglais et en russe."
    ]
   ]
  },

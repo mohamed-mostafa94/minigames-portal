@@ -120,7 +120,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "النصوص إنجليزية فقط، فالعربية غير معلنة في بيانات المتجر.",
+     "النصوص إنجليزية فقط، فالعربية غير معلنة في السجل.",
      "والنصوص هنا أسماء وحدات وترقيات، فمن لا يقرأ الإنجليزية يتعلّمها بالشكل بعد معركتين."
     ]
    },
@@ -378,7 +378,7 @@
    ],
    [
     "هل الواجهة عربية؟",
-    "لا، اللغة المعلنة إنجليزية وحدها."
+    "Epic Battle Simulator 2 تعلن الإنجليزية فقط، وتعليم تحريك الكاميرا بالأسهم بالإنجليزية."
    ]
   ],
   "en": [
@@ -404,7 +404,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "Epic Battle Simulator 2 is announced in English alone."
+    "English is the one language Epic Battle Simulator 2 declares."
    ]
   ],
   "fr": [
@@ -430,7 +430,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Epic Battle Simulator 2 n'est annoncé qu'en anglais."
+    "L'anglais est la seule langue que Epic Battle Simulator 2 déclare."
    ]
   ]
  },
