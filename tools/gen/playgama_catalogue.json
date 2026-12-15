@@ -4745,5 +4745,46 @@
   ],
   "inGamePurchases": "No",
   "embed": "<iframe src='https://playgama.com/export/game/traffic-rush-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "110845",
+  "slug": "car-smash-simulator-crash--tune",
+  "title": "Car Smash Simulator: Crash & Tune",
+  "description": "Welcome to the ultimate car crash simulator!\n\nSmash, crash, and customize your vehicles in a giant open-world sandbox. Experience realistic damage - watch doors fly off, hoods crumple, and wheels pop off in brutal crashes.\n\nDrive through zones packed with destruction tools:\n- Giant hammers\n- Hydraulic crushers\n- Mega ramps and more\n\nDiscover new cars roaming the world and make each one yours with tuning:\n- Change full body color or individual parts\n- Adjust wheel size, height, and camber\n- Style your ride your way\n\nWhether you're here to break stuff, perform insane stunts, or just roam free - it's your playground of metal and madness.",
+  "howToPlayText": "Keyboard Controls:\nWASD - drive\nSpace - handbrake\nShift - nitro\nTab - pause\nC - camera\nR - flip car\nK - repair\nN - next car\nB - slow motion\n\nOn mobile devices — use on-screen buttons.",
+  "gameURL": "https://playgama.com/export/game/car-smash-simulator-crash--tune?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "racing",
+   "simulation",
+   "boys",
+   "3d",
+   "car",
+   "driving",
+   "physics"
+  ],
+  "tags": [
+   "destruction-games",
+   "crash-games",
+   "car-crash-games",
+   "open-world-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/car-smash-simulator-crash--tune/big-preview/79a9ff5139df4ebeaa6f1dbf25c91171?width=1200",
+   "https://static.playgama.com/p-img/pg/backfill/game-110845/icon/62ed775047c748c41102f35f4abf686d0e97cc4ff3e56ec7985aa381603c3686?width=218"
+  ],
+  "supportedLanguages": [
+   "en-US"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/car-smash-simulator-crash--tune?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' frameborder='0' width='800' height='450'></iframe>"
  }
 ]
