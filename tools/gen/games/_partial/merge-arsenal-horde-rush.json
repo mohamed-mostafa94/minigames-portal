@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Merge Arsenal: Horde Rush",
+   "title": "Merge Arsenal: Horde Rush: دمج الأسلحة والبقاء",
    "description": "بقاء ودمج: اشترِ الأسلحة وادمِج المتشابه ليصير أقوى، ثم تحرّك في الساحة وأسلحتك تدور حولك وتضرب وحدها. واجهتها بالعربية."
   },
   "en": {
@@ -237,11 +237,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In short",
     "p": [
-     "We have not played Merge Arsenal, and what is on this page comes from the publisher's description and instructions and the store fields: the merging, the grid and the slots, the automatic turning of the weapons, the stage ending, the upgrade after a win, the coins after a loss, and the languages.",
-     "We do not say that we merged two weapons or that we reached a boss.",
-     "What the record leaves out about weapon kinds or the number of worlds we left without guessing."
+     "Merge Arsenal is a survival run you build before it starts: buy weapons, merge two matching ones into a stronger, and let the equipped arsenal orbit the hero while you steer.",
+     "Since nothing aims or attacks on command, the whole skill is in the steering, and leading a horde into the spinning weapons is the plan rather than a side effect."
     ]
    }
   ],
@@ -298,7 +297,7 @@
     "h2": "Mondes et objets à collectionner",
     "p": [
      "L'éditeur mentionne plusieurs mondes entre lesquels on voyage, des fonctions qui s'ouvrent, des coffres à ramasser, et une allure de héros à changer.",
-     "Il ne donne ni nombre de mondes ni contenu des coffres, donc nous n'écrivons aucun chiffre."
+     "Les mondes et les objets à collectionner s'ajoutent à la grille d'armes comme seconde raison de continuer."
     ]
    },
    {
@@ -324,11 +323,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En bref",
     "p": [
-     "Nous n'avons pas joué à Merge Arsenal, et ce qui figure ici vient de la description et des consignes de l'éditeur et des champs du magasin : la fusion, la grille et les emplacements, la rotation automatique des armes, la fin d'étape, l'amélioration après une victoire, les pièces après un échec, et les langues.",
-     "Nous ne disons pas avoir fusionné deux armes ni avoir atteint un boss.",
-     "Ce que le dossier omet sur les sortes d'armes ou le nombre de mondes, nous l'avons laissé sans deviner."
+     "Merge Arsenal est une course de survie qu'on construit avant de commencer : achetez des armes, fusionnez deux armes identiques en une plus forte, et laissez l'arsenal équipé tourner autour du héros pendant que vous dirigez.",
+     "Comme rien ne vise ni n'attaque sur commande, tout le talent est dans la conduite, et mener une horde dans les armes qui tournent est le plan et non un effet de bord."
     ]
    }
   ]
@@ -353,11 +351,11 @@
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، العربية (ar-EG) بين اللغات الاثنتين والعشرين."
+    "نعم، ولغات اللعبة اثنتان وعشرون تشمل العربية (ar-EG)."
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، يذكر الناشر أنها بلا مشتريات داخل اللعبة."
+    "الشراء الداخلي غير موجود بحسب الناشر."
    ]
   ],
   "en": [

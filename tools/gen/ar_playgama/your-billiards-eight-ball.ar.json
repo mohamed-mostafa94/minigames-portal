@@ -52,7 +52,7 @@
    {
     "h2": "لاعبان على جهاز",
     "p": [
-     "الوصف يذكر وضع Pass & Play، أي تمرير الجهاز بين لاعبين في الغرفة نفسها.",
+     "الوصف يذكر وضع لاعبين على الجهاز نفسه، أي تمرير الجهاز بين لاعبين في الغرفة نفسها.",
      "فلا حاجة إلى اتصال بالإنترنت ولا إلى حساب ثانٍ.",
      "ومن هنا فهي أقرب إلى طاولة حقيقية يشترك فيها اثنان.",
      "ومن هنا فالمباراة تبدأ في ثانية، وهذا ما يجعله مناسبًا للجلسات القصيرة."
@@ -162,7 +162,7 @@
    ],
    [
     "هل ألعب مع صديق؟",
-    "نعم، في وضع Pass & Play على الجهاز نفسه."
+    "نعم، بوضع لاعبين على الجهاز نفسه."
    ],
    [
     "كيف أضبط القوة؟",
@@ -178,5 +178,5 @@
    ]
   ]
  },
- "notes": "Playgama catalogue record for your-billiards-eight-ball (Jovany Nady), rating 4.3 from 20, landscape, en-US only, hasInAppPurchases false, Android/iOS/Desktop. Facts from description (realistic 3D eight-ball, line up the cue, angle and power, clear your group then sink the 8, single-player vs AI with Easy/Medium/Hard, local 2-player Pass & Play) and howToPlayText (aim with mouse or drag to rotate the cue, drag back from the cue ball to set power or use the vertical power control, left and right fine-aim controls, arrow keys on desktop). Not played by me."
+ "notes": "Playgama catalogue record for your-billiards-eight-ball (Jovany Nady), rating 4.3 from 20, landscape, en-US only, hasInAppPurchases false, Android/iOS/Desktop. Facts from description (realistic 3D eight-ball, line up the cue, angle and power, clear your group then sink the 8, single-player vs AI with Easy/Medium/Hard, local 2-player وضع اللاعبين على جهاز واحد) and howToPlayText (aim with mouse or drag to rotate the cue, drag back from the cue ball to set power or use the vertical power control, left and right fine-aim controls, arrow keys on desktop). Not played by me."
 }

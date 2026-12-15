@@ -24,7 +24,7 @@
  },
  "meta": {
   "en": {
-   "title": "Your Billiards Eight Ball",
+   "title": "Your Billiards Eight Ball: 8-ball in 3D",
    "description": "3D eight-ball pool: aim the cue, set the power, empty your group before the black, against a machine at three levels or a friend on one device."
   },
   "fr": {
@@ -61,7 +61,7 @@
    {
     "h2": "Two on one device",
     "p": [
-     "Pass & Play hands the device between two players in the same room.",
+     "Two-player mode hands the device between two players in the same room.",
      "No connection and no second account are needed, so a frame starts in a second.",
      "That is what makes it fit a short sitting, and it is the nearest a browser table gets to a real one."
     ]
@@ -157,7 +157,7 @@
    {
     "h2": "Deux sur un appareil",
     "p": [
-     "Le mode Pass & Play fait passer l'appareil entre deux joueurs de la même pièce.",
+     "Le mode à deux joueurs fait passer l'appareil entre deux joueurs de la même pièce.",
      "Aucune connexion ni second compte n'est nécessaire, une manche démarre donc en une seconde.",
      "C'est ce qui le rend apte à une courte séance, et c'est ce qui rapproche le plus une table de navigateur d'une vraie."
     ]
@@ -238,7 +238,7 @@
    ],
    [
     "Can I play with a friend?",
-    "Yes, in Pass & Play on the same device."
+    "Yes, in two-player mode on the same device."
    ],
    [
     "How do I set power?",
@@ -264,7 +264,7 @@
    ],
    [
     "Peut-on jouer avec un ami ?",
-    "Oui, en Pass & Play sur le même appareil."
+    "Oui, à deux joueurs sur le même appareil."
    ],
    [
     "Comment régler la puissance ?",

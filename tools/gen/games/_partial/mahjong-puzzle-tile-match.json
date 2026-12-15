@@ -45,7 +45,7 @@
    "description": "لغز وصل قطع متشابهة في صف واحد أو عمود واحد حتى تفرغ اللوحة كاملة، مع وصل يجوز عبر الفراغ، وشاشة عمودية وبلا شراء داخلي."
   },
   "en": {
-   "title": "Mahjong Puzzle: Tile Match",
+   "title": "Mahjong Puzzle: Tile Match: connect the tiles",
    "description": "A tile-linking puzzle: tap two identical tiles in one row or column, across the empty space if needed, and clear the whole board."
   },
   "fr": {
