@@ -32,6 +32,11 @@ LBL = {'en': {'category': 'Category', 'players': 'Players', 'platform': 'Platfor
        'fr': {'category': 'Catégorie', 'players': 'Joueurs', 'platform': 'Plateforme', 'controls': 'Commandes'}}
 CATALOGUE = None
 MORE_LABEL = {"en": "More in", "ar": "المزيد في", "fr": "Dans la catégorie"}
+# The embed section heading names this page's own game. The donor shell carries its own
+# old heading, and in Arabic that heading still opened with the retired war title, so a
+# build from it inherited "ضمّن لعبة حرب 1941 — <name>" and the donor-trace scan refused it.
+EMBED_SEC = {"en": "Embed %s on your site", "ar": "ضمّن %s في موقعك",
+             "fr": "Intégrez %s sur votre site"}
 
 
 def _display_name(slug, lang):
@@ -312,6 +317,32 @@ def build(slug, lang, dest_root):
 
     # ---- stage: h1, lede, embed, poster, logo
     s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % html.escape(name), s, count=1, flags=re.S)
+    # ---- the embed section names this page's game, not the donor's own heading.
+    # The donor shell carries an old long heading (in Arabic it still opened with the retired war
+    # title, "لعبة حرب 1941 — ..."), and that same string is repeated in the code box's aria-label
+    # and twice inside the copy-paste snippet. The donor's own name is therefore replaced across
+    # the whole section and the heading is rebuilt from this page's name.
+    _em = s.find('id="embed-block"')
+    if _em != -1:
+        _em_end = s.find('</section>', _em)
+        _em_end = _em_end if _em_end != -1 else len(s)
+        _em_sec = s[_em:_em_end]
+        _em_pre, _em_suf = EMBED_SEC[lang].split('%s')
+        _em_donor = re.search(r'id="embed-block".*?<h2 class="sec">(.*?)</h2>',
+                              DONOR[lang].read_text(encoding='utf-8'), re.S)
+        if _em_donor:
+            _em_dname = html.unescape(re.sub(r'<[^>]+>', '', _em_donor.group(1))).strip()
+            if _em_dname.startswith(_em_pre) and _em_dname.endswith(_em_suf):
+                _em_dname = _em_dname[len(_em_pre):len(_em_dname) - len(_em_suf)].strip()
+            if _em_dname and _em_dname != name:
+                _em_sec = _em_sec.replace(html.escape(_em_dname), html.escape(name))
+                _em_sec = _em_sec.replace(_em_dname, name)
+        _em_head = html.escape(EMBED_SEC[lang] % name, quote=True)
+        _em_sec = re.sub(r'(<h2 class="sec">)[^<]*(</h2>)',
+                         lambda m: m.group(1) + _em_head + m.group(2), _em_sec, count=1)
+        _em_sec = re.sub(r'(<textarea id="embed-code"[^>]*aria-label=")[^"]*(")',
+                         lambda m: m.group(1) + _em_head + m.group(2), _em_sec, count=1)
+        s = s[:_em] + _em_sec + s[_em_end:]
     s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % html.escape(b['lede'][lang]), s, count=1, flags=re.S)
     # The player comes first and the heading sits under it (Mohamed, 15 Dec 2026: "the content
     # is under the player, not above it"). The opening block that was tried here is gone.
