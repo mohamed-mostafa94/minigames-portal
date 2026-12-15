@@ -102,13 +102,9 @@ def clean_title(t, lang):
 
 
 def held(slug):
-    """A slug a person held back stays out of the index, whatever its text says."""
-    import json as _j
-    p = pathlib.Path(__file__).with_name("noindex_hold.json")
-    try:
-        return slug in (_j.loads(p.read_text(encoding="utf-8")).get("held") or {})
-    except Exception:
-        return False
+    """A slug a person held back, or a subject the owner excludes, stays out of the index."""
+    import exclusions
+    return exclusions.blocked(slug)[0]
 
 
 FIGURE = {}

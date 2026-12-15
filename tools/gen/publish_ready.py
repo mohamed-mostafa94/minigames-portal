@@ -40,18 +40,22 @@ def get(url, timeout=25):
 
 
 def held_slugs():
-    """Slugs a person held back. Nothing in this file may publish one, whatever the desks write."""
-    p = GEN / "noindex_hold.json"
-    try:
-        return set(json.loads(p.read_text(encoding="utf-8")).get("held", {}))
-    except Exception:
-        return set()
+    """Nothing in this file may publish a slug exclusions.py refuses, whatever the desks write."""
+    return set()
 
 
 def ready_slugs():
     ar = {p.name[: -len(".ar.json")] for p in AR.glob("*.ar.json")}
     en = {p.name[: -len(".enfr.json")] for p in ENFR.glob("*.enfr.json")}
-    return sorted((ar & en) - held_slugs())
+    import exclusions
+    ready = sorted(ar & en)
+    keep, refused = [], []
+    for s in ready:
+        bad, why = exclusions.blocked(s)
+        (refused if bad else keep).append(s)
+        if bad:
+            print("REFUSED %-40s %s" % (s, why))
+    return keep
 
 
 def built(slug):

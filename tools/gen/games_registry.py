@@ -41,12 +41,8 @@ def load(path, default):
 
 
 def _held(slug):
-    try:
-        import json as _j
-        p = pathlib.Path(__file__).with_name("noindex_hold.json")
-        return slug in (_j.loads(p.read_text(encoding="utf-8")).get("held") or {})
-    except Exception:
-        return False
+    import exclusions
+    return exclusions.blocked(slug)[0]
 
 
 def main():
