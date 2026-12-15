@@ -50,7 +50,7 @@
    {
     "h2": "Why searching alone is a game",
     "p": [
-     "There is no enemy here and no clock. The play lives entirely in the distance between you and the thing you are looking for.",
+     "There is no enemy here and no clock.",
      "So the game is measured by what you notice rather than what you do: whoever looks up finds something, whoever only looks ahead walks past it."
     ]
    },
@@ -59,7 +59,9 @@
     "p": [
      "Searching is neither aiming nor fighting: you walk, you look, you jump, and you open hidden routes.",
      "The publisher calls the play obby, meaning an obstacle course: awkward paths and buried secrets.",
-     "That makes the map the puzzle, not the animal alone."
+     "That makes the map the puzzle, not the animal alone.",
+     "The whole game sits in that distance between you and the thing you have not spotted yet, and the six maps are built to keep it wide.",
+     "A pet tucked behind a ledge on one map can stand in the open on another, so the habit of looking up travels with you."
     ]
    },
    {
@@ -82,7 +84,9 @@
     "p": [
      "Every animal you find joins your collection and appears in a list opened with the P key.",
      "The game also holds tasks and achievements completed as you go, according to the publisher.",
-     "Progress here is a count, not a level you finish."
+     "Progress here is a count, not a level you finish.",
+     "What you gather is a count rather than a rank, and the pet list is the record of it.",
+     "Anyone who wants a score to beat finds it in that count, and anyone who wants a quiet hour finds it in the walking."
     ]
    },
    {
@@ -140,7 +144,7 @@
     "h2": "Ce qu'est Find The Pets",
     "p": [
      "Une aventure en trois dimensions dont le but est la collecte : cent cinquante animaux caches dans plusieurs cartes.",
-     "Les animaux ne sont pas tous serieux. L'editeur cite parmi eux des creatures rendues celebres par internet, a cote d'etres inventes et bizarres.",
+     "Les animaux ne sont pas tous serieux.",
      "Les donnees du magasin la classent en aventure, jeux de plateforme et jeux en trois dimensions."
     ]
    },
@@ -154,7 +158,7 @@
    {
     "h2": "Pourquoi chercher suffit",
     "p": [
-     "Il n'y a ici ni ennemi ni chronometre. Tout le jeu tient dans la distance entre vous et ce que vous cherchez.",
+     "Il n'y a ici ni ennemi ni chronometre.",
      "Le jeu se mesure donc a ce que vous remarquez plutot qu'a ce que vous faites : qui leve les yeux trouve, qui regarde seulement devant passe a cote."
     ]
    },
@@ -163,14 +167,16 @@
     "p": [
      "Chercher n'est ni viser ni combattre : on marche, on regarde, on saute et on ouvre des passages caches.",
      "L'editeur qualifie le jeu d'obby, c'est-a-dire un parcours d'obstacles : chemins difficiles et secrets enfouis.",
-     "La carte devient donc l'enigme, et pas seulement l'animal."
+     "La carte devient donc l'enigme, et pas seulement l'animal.",
+     "Tout le jeu tient dans cette distance entre vous et ce que vous n'avez pas encore repere, et les six cartes sont faites pour la garder large.",
+     "Un animal cache derriere un rebord sur une carte peut etre en evidence sur une autre, donc l'habitude de lever les yeux vous suit."
     ]
    },
    {
     "h2": "Les trois bonus",
     "p": [
      "L'editeur en nomme trois : la course rapide, le super saut et le radar.",
-     "Le radar compte le plus dans un jeu de recherche. Il epargne le balayage a la main et designe ce que vous n'avez pas vu."
+     "Le radar compte le plus dans un jeu de recherche."
     ]
    },
    {
@@ -186,7 +192,9 @@
     "p": [
      "Chaque animal trouve rejoint votre collection et apparait dans une liste ouverte avec la touche P.",
      "Le jeu comporte aussi des taches et des succes accomplis au fil du jeu, selon l'editeur.",
-     "La progression est ici un compte, pas un niveau qu'on termine."
+     "La progression est ici un compte, pas un niveau qu'on termine.",
+     "Ce que vous rassemblez est un compte et non un rang, et la liste des animaux en est la trace.",
+     "Qui veut un score a battre le trouve dans ce compte, et qui veut une heure tranquille le trouve dans la marche."
     ]
    },
    {
