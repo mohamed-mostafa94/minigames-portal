@@ -640,6 +640,42 @@
       "result": "plays",
       "where": "site player",
       "evidence": "Site Play now, GamePix gate showing the game's own Sheep vs Wolf art, then its own menu: hexagonal tiles spelling WOLF, with a gear tile, a play tile and a 'vs' tile. Clicking toggled the letters to SHEEP and back, so the frame takes input and the front end is live. The match itself was not reached from this menu during the test."
+    },
+    "spacer-miner-endless-battle": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate, then the game's own SPACE MINER title with a PLAY icon. The icon ignored plain clicks; choosing WEB/PC on its 'Select Your Device Controls' panel and press-dragging the PLAY icon started the run: MOVEMENT (W/S/A/D) and WEAPON (J/K/L) controls overlaid, a ship, asteroids and a score HUD."
+    },
+    "super-retro-ping-pong": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate, then the game's own table: 'PRESS SPACE BAR OR TOUCH THE SCREEN', LEVEL: 1, SCORE: 0 and a 0:0 line, with two paddles and the ball drawn between them."
+    },
+    "tiled-farm-swipe-and-solve": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate, the game's own PLAY button, then its LEVELS screen with level 1 unlocked and the later levels shown locked."
+    },
+    "tob-vs-kov-2": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, a GameMonetize pre-roll with a Skip control, then the game's own menu with PLAY and CREDITS; PLAY led to its 'Select A Level' screen with level 1 unlocked."
+    },
+    "tribe-escape": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate, the game's own TRIBE ESCAPE title with START, then in-level play: the character on platforms, a score of 0 and on-screen left, right and jump buttons."
+    },
+    "vik-the-climber": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, then the game's own title screen with the VIK The Climber logo, a red PLAY and a green FULL SCREEN button. Its PLAY did not respond to plain clicks, press-drag clicks or clicks around the button on the first load or on a reload. Pressing Enter started the game: the viking climbing between two rock walls, a dragon flying, coins, a score HUD (20 / 997 222 / HighScore 20) and a pause button. A key press, not the mouse, is what the title screen answers."
     }
   },
   "batch_notes": [
@@ -692,6 +728,11 @@
       "date": "2026-12-15",
       "batch": "GameMonetize 4/11 pass 4",
       "note": "Three more (rootbeer-floater, save-the-galaxy-online-game, sheep-vs-wolf), all plays, no holds. The browser daemon timed out on three acquires before a lease came back; a lease only exists when the acquire returns, so nothing was left holding a session. A new tab has to be created with create-tab - navigate to tab-id 2 or 3 without one lands on tab 1 and all three screenshots show the same game."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "GameMonetize 4/11 pass 5",
+      "note": "Six more from the 49-page sweep, three tabs at a time on config-a, all plays, no holds. Two things worth keeping: an in-game button can ignore click-at and still answer a press-move-release at the same point (spacer-miner-endless-battle), and a title screen can ignore the mouse completely while a key press starts it (vik-the-climber, Enter). Neither was a broken game."
     }
   ]
 }
