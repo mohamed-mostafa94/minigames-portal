@@ -29,14 +29,20 @@ def main():
     with contextlib.redirect_stdout(io.StringIO()):
         earned = {s: _earned_index(s) for s in slugs}
     bad = []
+    # Every language of the page carries its own robots tag, and a page built while its copy was
+    # short keeps that tag on the next rebuild. Scanning only /game/<slug>/ left the Arabic and
+    # French pages noindex after they passed the gate, which then put a noindex URL in the sitemap.
     for s in slugs:
-        path = ROOT / "game" / s / "index.html"
-        html = path.read_text(encoding="utf-8", errors="ignore")
-        m = ROBOTS.search(html)
-        if earned[s] and m and "noindex" in m.group(1) and s not in held:
-            bad.append(s)
-            if a.fix:
-                path.write_text(html[:m.start(1)] + INDEX + html[m.end(1):], encoding="utf-8")
+        for lang_dir in ("game", "ar/game", "fr/game"):
+            path = ROOT / lang_dir / s / "index.html"
+            if not path.exists():
+                continue
+            html = path.read_text(encoding="utf-8", errors="ignore")
+            m = ROBOTS.search(html)
+            if earned[s] and m and "noindex" in m.group(1) and s not in held:
+                bad.append("%s/%s" % (lang_dir, s))
+                if a.fix:
+                    path.write_text(html[:m.start(1)] + INDEX + html[m.end(1):], encoding="utf-8")
     print("noindex gate: %d game page(s) checked, %d earned index but hidden" % (len(slugs), len(bad)))
     for s in bad[:20]:
         print("   %s" % s)

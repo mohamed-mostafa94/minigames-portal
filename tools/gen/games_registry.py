@@ -55,7 +55,10 @@ def main():
             "slug": slug,
             "title": (g.get("name") or {}).get("en") if isinstance(g.get("name"), dict) else g.get("name"),
             "category": g.get("cat"),
-            "status": old.get("status") if old.get("status") == "rejected" else "published",
+            # "rejected" and a status a person set by hand (manual: true) both survive a rebuild;
+            # everything else a catalogue game has is published by definition, its page exists.
+            "status": (old.get("status") if old.get("status") == "rejected"
+                       or (old.get("manual") and old.get("status")) else "published"),
             "assigned_to": old.get("assigned_to"),
             "tested_at": old.get("tested_at"),
             "tested_by": old.get("tested_by"),

@@ -4784,15 +4784,16 @@
    "slug": "paintball-squad",
    "title": "Paintball Squad",
    "category": "shooting",
-   "status": "published",
+   "status": "available",
    "assigned_to": null,
    "tested_at": "2026-12-14T15:26:00+02:00",
    "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
    "input": "mouse|keyboard",
    "published_at": null,
-   "reason": null,
+   "reason": "not mobile-ready (Main, 15 Dec 2026): a game that does not run on a phone is not published. The page stays where it is and stays noindex.",
    "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "source": "gamemonetize"
+   "source": "gamemonetize",
+   "manual": true
   },
   {
    "slug": "parking-solution",
