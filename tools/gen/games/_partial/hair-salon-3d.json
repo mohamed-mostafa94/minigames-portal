@@ -1,0 +1,466 @@
+{
+ "slug": "hair-salon-3d",
+ "name": "Hair Salon 3D",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/hair-salon-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/hair-salon-3d-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/hair-salon-3d-240.webp",
+  "120": "/assets/icons/v2/hair-salon-3d-120.webp"
+ },
+ "lede": {
+  "ar": "Hair Salon 3D محاكي صالون حلاقة ثلاثي الأبعاد: تقصّ وتصفّف وتصبغ شعر الزبون كما يطلب، وتُقيَّم النتيجة بالنجوم والإكرامية، وتفتح أدوات وأصباغ وقصّات أعقد. وواجهته بالعربية.",
+  "en": "Hair Salon 3D is a hair salon simulator in three dimensions: a client sits down with a request written on a card, and you carry it out with tools that look like the real ones. What counts is not your taste but how close you come to the shape asked for. The interface is in Arabic.",
+  "fr": "Hair Salon 3D est un simulateur de salon de coiffure en trois dimensions : une cliente s'assoit avec une demande écrite sur une carte, et vous l'exécutez avec des outils qui ressemblent aux vrais. Ce qui compte n'est pas votre goût mais la proximité avec la forme demandée. L'interface est en arabe."
+ },
+ "controls": {
+  "ar": [
+   "اقرأ بطاقة الزبون على اليمين لترى القصّة المطلوبة بمعاينة ثلاثية الأبعاد",
+   "اختر الأداة: مقص للقصّ الدقيق، وماكينة للتسوية، وموس للتفاصيل",
+   "اسحب على الرأس للقصّ، وقرّب الكاميرا بإصبعين وأدرها، ثم اختر الفرشاة واللون للصبغ، واضغط Done للتقييم"
+  ],
+  "en": [
+   "Look at the card on the right, which holds a three dimensional preview of the requested shape",
+   "Pick the tool: scissors for precise cutting, clippers for even trimming, and the razor for detail",
+   "Swipe across the head to cut, pinch and turn the camera with two fingers, then tap done"
+  ],
+  "fr": [
+   "Regardez la carte à droite, qui contient un aperçu en trois dimensions de la forme demandée",
+   "Choisissez l'outil : ciseaux pour la coupe précise, tondeuse pour égaliser, et rasoir pour les détails",
+   "Glissez sur la tête pour couper, pincez et tournez la caméra à deux doigts, puis touchez terminé"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Hair Salon 3D: قصّ وصبغ في صالون",
+   "description": "محاكي صالون ثلاثي الأبعاد: اقصص وصفّف واصبغ كما يطلب الزبون، واجمع النجوم والإكرامية لتفتح أدوات وأصباغًا وقصّات أعقد. الواجهة عربية."
+  },
+  "en": {
+   "title": "Hair Salon 3D: cutting to the card",
+   "description": "A 3D salon: read the client's card, pick scissors, clippers or razor, cut and colour toward the shape asked for, and earn stars and tips. Arabic interface."
+  },
+  "fr": {
+   "title": "Hair Salon 3D : couper selon la carte",
+   "description": "Un salon 3D : lire la carte de la cliente, choisir ciseaux, tondeuse ou rasoir, puis couper et colorer vers la forme demandée. Interface en arabe."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Hair Salon 3D",
+    "p": [
+     "Hair Salon 3D محاكي صالون: زبون يجلس، وطلب مكتوب، وأدوات في يدك.",
+     "Flagwin Studio طوّرتها، والتقييم 4.1 من 136 تقييمًا، واللعب بالعرض.",
+     "وصُنّفت ضمن ألعاب ثلاثية الأبعاد وتصفيف الشعر، وهذا وصف مباشر لما تفعله: لا سباق ولا قتال، بل قصّة تُنفّذ بدقة."
+    ]
+   },
+   {
+    "h2": "الطلبات",
+    "p": [
+     "الزبائن يطلبون قصّات مختلفة: بوب، وموهوك، وأندركات، وطبقات طويلة.",
+     "والمطلوب أن تعيد بناء القصّة كما يطلبها الزبون بأقرب شكل ممكن.",
+     "ومن هنا فالدقة هي المهارة، لا السرعة، والوقت لا يُحسب عليك في السجل."
+    ]
+   },
+   {
+    "h2": "المعاينة قبل القصّ",
+    "p": [
+     "البطاقة على يمين الشاشة تعرض القصّة المطلوبة، والضغط عليها يفتح معاينة ثلاثية الأبعاد.",
+     "فترى الشكل النهائي قبل أن تقصّ شعرة واحدة.",
+     "ومن هنا فالخطأ الأول ليس في اليد بل في ترك البطاقة بلا قراءة."
+    ]
+   },
+   {
+    "h2": "الأدوات",
+    "p": [
+     "خمس أدوات في السجل: مقص للقصّ الدقيق، وماكينة للتسوية، وموس للتفاصيل، وفرشاة للصبغ، وأداة خامسة تُفتح.",
+     "وكل أداة تعطي نتيجة مختلفة على الشعر نفسه.",
+     "ومن هنا فمن يستخدم المقص في مكان الماكينة يجد فرقًا في الشكل لا في الوقت.",
+     "والماكينة أسرع في التسوية، والموس لا يُستخدم إلا للتفاصيل الصغيرة."
+    ]
+   },
+   {
+    "h2": "الحركة",
+    "p": [
+     "القصّ يتم بالسحب على الرأس، والكاميرا تُقرَّب بإصبعين وتُدار.",
+     "فالتحكم حركي بالكامل، والزاوية التي تنظر منها تحدّد ما تراه من الشعر.",
+     "ومن هنا فمن لا يقرّب الكاميرا يقصّ بلا رؤية كافية، والفرق يظهر عند التقييم."
+    ]
+   },
+   {
+    "h2": "الصبغ",
+    "p": [
+     "إذا طلب الزبون لونًا، تختار الفرشاة ثم اللون.",
+     "والصبغ يأتي بعد القصّ عادةً، فاللون على قصّة خاطئة لا يُصلحها.",
+     "ولا يذكر السجل عدد الألوان المتاحة، ولا هل تُفتح بالعملة."
+    ]
+   },
+   {
+    "h2": "التقييم",
+    "p": [
+     "عند الانتهاء تضغط Done فتحصل على تقييم بالنجوم.",
+     "وكلما كان الشكل أقرب إلى الطلب زادت النجوم والإكرامية.",
+     "ومن هنا فالعملة التي تجمعها هي نتيجة دقة يدك لا وقتك، والزبون الغاضب لا يعطي إكرامية."
+    ]
+   },
+   {
+    "h2": "المتجر",
+    "p": [
+     "العملة تُصرف على أدوات جديدة وأصباغ وقصّات أعقد.",
+     "وفي اللعبة زبائن VIP يُفتحون مع التقدّم، وطلباتهم أعقد من طلبات الزبون العادي.",
+     "ولا يذكر السجل أسعار الأدوات ولا شروط فتح VIP."
+    ]
+   },
+   {
+    "h2": "الحجم",
+    "p": [
+     "السجل يذكر ثلاثًا وعشرين قصّة وخمس أدوات ونظام تقييم وتحديات يومية.",
+     "فالمحتوى معدود، واللعبة تعرف ما فيها.",
+     "ومن هنا فمن ينهي القصصات يجد التحديات اليومية سببًا للعودة، لا قصصًا جديدة."
+    ]
+   },
+   {
+    "h2": "جلسة واحدة",
+    "p": [
+     "اللعبة تُلعب زبونًا بعد زبون، وكل زبون يبدأ من جديد: بطاقة، وأداة، وقصّ، وتقييم.",
+     "فالجلسة القصيرة تنتهي عند زبون، والطويلة عند عشرة.",
+     "ومن هنا فلا شيء يضيع إن أغلقت الصفحة بين زبونين.",
+     "ومن يحب أن يرى تقدّمه مكتوبًا يجد النجوم في نهاية كل زبون، لا في نهاية اليوم."
+    ]
+   },
+   {
+    "h2": "التحكم على الهاتف والحاسوب",
+    "p": [
+     "الأفعال نفسها على الجهازين: سحب للقصّ، وإصبعان للتقريب والتدوير.",
+     "والفرق أن الهاتف يستخدم اللمس، والحاسوب يستخدم المؤشر.",
+     "ومن هنا فاللعبة صُنعت للشاشة الصغيرة أولًا، والحاسوب نسخة منها."
+    ]
+   },
+   {
+    "h2": "الشاشة والمنصات",
+    "p": [
+     "الاتجاه أفقي، وهو ما يناسب رأسًا في الوسط وأدوات حوله.",
+     "والسجل يذكر الهاتفين والحاسوب، واللعب مباشرة من المتصفح.",
+     "ومن هنا فلا حاجة إلى تنزيل ولا إلى حساب على المتجر."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "العربية من لغات اللعبة في السجل، ومعها الإنجليزية والفرنسية والألمانية واليابانية وغيرها.",
+     "فالقوائم وأسماء القصّات تُقرأ بالعربية.",
+     "والسجل يذكر ست عشرة لغة، وهي تغطية واسعة لمن يلعب مع أطفال لا يقرأون الإنجليزية."
+    ]
+   },
+   {
+    "h2": "الشراء",
+    "p": [
+     "لا شيء يُدفع بالمال الحقيقي، فحقل المشتريات في السجل سلبي.",
+     "فالأدوات تُشترى بعملة اللعبة التي جمعتها من النجوم والإكرامية.",
+     "ولا يذكر السجل إعلانات، فالتقدّم بطيء لكنه لا يُقاطع."
+    ]
+   },
+   {
+    "h2": "نصائح للبداية",
+    "p": [
+     "اقرأ البطاقة أولًا وشاهد المعاينة، فالقصّة المطلوبة تُفهم بالنظر لا بالتخمين.",
+     "واقصّ أقل من المطلوب ثم أكمل: الشعر لا يعود إذا زاد القصّ.",
+     "وقرّب الكاميرا قبل كل خطوة دقيقة، فالفرق بين قصّة صحيحة وخاطئة يكون في سنتيمترات."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "لمن يحب ألعاب المحاكاة الهادئة التي تُقاس بالدقة.",
+     "ولمن يريد لعبة تُفتح لجلسة قصيرة وتُغلق بلا التزام.",
+     "ومن يبحث عن إثارة سريعة لن يجدها في صالون."
+    ]
+   },
+   {
+    "h2": "خلاصة قصيرة",
+    "p": [
+     "ثلاث وعشرون قصّة وخمس أدوات وتقييم بالنجوم، بتحكم لمسي وواجهة عربية وبلا شراء."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Hair Salon 3D is",
+    "p": [
+     "Hair Salon 3D is a hair salon simulator in three dimensions: the client sits down, the request is written on a card, and you carry it out with tools that look like the real ones.",
+     "What judges your work is not your taste but how close you come to the requested shape.",
+     "The publisher files it under simulation, 3D games and hairdressing games."
+    ]
+   },
+   {
+    "h2": "The request comes first",
+    "p": [
+     "Before you pick up any tool you look at the card on the right, which holds a three dimensional preview of the shape asked for.",
+     "The game is therefore not free drawing, because it has a target you can see, and every cut brings you closer to it or further from it.",
+     "Whoever starts cutting before reading the card ends with a nice shape that has nothing to do with the request."
+    ]
+   },
+   {
+    "h2": "What to do before the first cut",
+    "p": [
+     "Before cutting, turn the camera around the head through a full circle, because hair you cannot see now is what you discover wrong when you finish.",
+     "Then fix the length you will stop at, since a cut removes and never adds, and there is no undo.",
+     "Finally choose one tool and start with it, because whoever swaps tools at every step loses the measure he began with."
+    ]
+   },
+   {
+    "h2": "The three tools",
+    "p": [
+     "Scissors are for precise cutting, clippers for even trimming, and the razor for detail.",
+     "There is also a colour brush, because some requests end not at a length but at a colour.",
+     "Picking the wrong tool is not a disaster, but it means work you cannot take back, since hair you cut does not return."
+    ]
+   },
+   {
+    "h2": "Cutting by swiping",
+    "p": [
+     "You cut by swiping across the head, and you zoom and turn with two fingers to reach what you cannot see.",
+     "A long swipe cuts more, so the distance you travel is how much the scissors remove.",
+     "That is why you start carefully, because whoever begins with a long swipe leaves a mark that nothing after it repairs."
+    ]
+   },
+   {
+    "h2": "The colour",
+    "p": [
+     "If the request includes a colour you take the brush, pick the shade, and pass it over the hair.",
+     "Colouring does not need the precision of cutting, but it needs full coverage rather than part of the area."
+    ]
+   },
+   {
+    "h2": "The rating and the stars",
+    "p": [
+     "When you finish you tap done and the result appears: stars measured by how close your work came to the request, and a tip added to your balance.",
+     "The balance is a reward for accuracy rather than for time, and whoever hurries leaves with fewer stars.",
+     "The balance is spent on new tools and dyes, and on opening more complex cuts."
+    ]
+   },
+   {
+    "h2": "Clients and cuts",
+    "p": [
+     "The publisher lists 23 different cuts, five tools, and VIP clients whose requests are more complex.",
+     "There are also daily challenges that renew the goal every day."
+    ]
+   },
+   {
+    "h2": "The Arabic interface",
+    "p": [
+     "Arabic (ar-EG) is among the sixteen languages, with English, French, German, Spanish, Portuguese, Russian and Turkish among others.",
+     "The menus and the cards inside the salon are read in Arabic.",
+     "It is shown in landscape rather than portrait, and the publisher states there are no in-game purchases."
+    ]
+   },
+   {
+    "h2": "Your first client",
+    "p": [
+     "Stop at the requested shape before you cut: the overall length first, then the ends, then the details.",
+     "Use the clippers for the big shortening and the scissors for what needs a steady hand, and do not start with the razor.",
+     "If the request includes a colour, finish the cut first, because colouring over an unfinished cut makes the correction harder."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a calm game with no losing, and anyone who likes seeing his result measured in stars.",
+     "It does not suit someone who wants speed or fighting, nor anyone who wants free drawing with no request given in advance."
+    ]
+   },
+   {
+    "h2": "Two lines",
+    "p": [
+     "Hair Salon 3D starts from the client's request rather than from the scissors, so the first job is reading what was asked for.",
+     "Three tools, a colour and a rating that pays in stars are the loop, and the Arabic interface carries the shop."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Hair Salon 3D",
+    "p": [
+     "Hair Salon 3D est un simulateur de salon de coiffure en trois dimensions : la cliente s'assoit, la demande est écrite sur une carte, et vous l'exécutez avec des outils qui ressemblent aux vrais.",
+     "Ce qui juge votre travail n'est pas votre goût mais la proximité avec la forme demandée.",
+     "L'éditeur le classe en simulation, jeux 3D et jeux de coiffure."
+    ]
+   },
+   {
+    "h2": "La demande d'abord",
+    "p": [
+     "Avant de prendre un outil, vous regardez la carte à droite, qui contient un aperçu en trois dimensions de la forme demandée.",
+     "Le jeu n'est donc pas du dessin libre, car il a une cible visible, et chaque coupe vous en rapproche ou vous en éloigne.",
+     "Qui commence à couper avant de lire la carte finit avec une jolie forme qui n'a rien à voir avec la demande."
+    ]
+   },
+   {
+    "h2": "Que faire avant la première coupe",
+    "p": [
+     "Avant de couper, faites tourner la caméra autour de la tête d'un tour complet, car les cheveux que vous ne voyez pas sont ce que vous découvrirez faux à la fin.",
+     "Fixez ensuite la longueur à laquelle vous vous arrêterez, car une coupe retire et n'ajoute jamais, et il n'y a pas d'annulation.",
+     "Choisissez enfin un seul outil et commencez avec lui, car qui change d'outil à chaque étape perd la mesure du départ."
+    ]
+   },
+   {
+    "h2": "Les trois outils",
+    "p": [
+     "Les ciseaux servent à la coupe précise, la tondeuse à égaliser, et le rasoir aux détails.",
+     "Il y a aussi un pinceau de couleur, car certaines demandes ne finissent pas sur une longueur mais sur une couleur."
+    ]
+   },
+   {
+    "h2": "Couper en glissant",
+    "p": [
+     "On coupe en glissant sur la tête, et on zoome et on tourne à deux doigts pour atteindre ce qu'on ne voit pas.",
+     "Un glissement long coupe davantage, donc la distance parcourue est ce que les ciseaux retirent.",
+     "C'est pourquoi on commence prudemment, car qui débute par un long glissement laisse une marque que rien après ne répare."
+    ]
+   },
+   {
+    "h2": "La couleur",
+    "p": [
+     "Si la demande comprend une couleur, on prend le pinceau, on choisit la teinte, et on la passe sur les cheveux.",
+     "La coloration n'exige pas la précision de la coupe, mais elle demande une couverture complète et non une partie de la zone."
+    ]
+   },
+   {
+    "h2": "La note et les étoiles",
+    "p": [
+     "Quand vous finissez, vous touchez terminé et le résultat apparaît : des étoiles mesurées à la proximité de votre travail avec la demande, et un pourboire ajouté à votre solde.",
+     "Le solde récompense la précision plutôt que le temps, et qui se presse sort avec moins d'étoiles.",
+     "Le solde se dépense en outils et teintures nouvelles, et pour ouvrir des coupes plus complexes."
+    ]
+   },
+   {
+    "h2": "Clientes et coupes",
+    "p": [
+     "L'éditeur cite 23 coupes différentes, cinq outils, et des clientes VIP dont les demandes sont plus complexes.",
+     "Il y a aussi des défis quotidiens qui renouvellent l'objectif chaque jour."
+    ]
+   },
+   {
+    "h2": "L'interface en arabe",
+    "p": [
+     "L'arabe (ar-EG) fait partie des seize langues, avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc entre autres.",
+     "Les menus et les cartes dans le salon se lisent en arabe.",
+     "Il s'affiche en paysage plutôt qu'en portrait, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    ]
+   },
+   {
+    "h2": "Votre première cliente",
+    "p": [
+     "Arrêtez vous à la forme demandée avant de couper : la longueur générale d'abord, puis les pointes, puis les détails.",
+     "Servez vous de la tondeuse pour raccourcir beaucoup et des ciseaux pour ce qui demande une main sûre, et ne commencez pas par le rasoir.",
+     "Si la demande comprend une couleur, terminez la coupe d'abord, car colorer sur une coupe inachevée rend la correction plus difficile."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui veut un jeu calme sans défaite, et à qui aime voir son résultat mesuré en étoiles.",
+     "Il ne convient pas à qui veut de la vitesse ou du combat, ni à qui veut dessiner librement sans demande préalable."
+    ]
+   },
+   {
+    "h2": "En deux lignes",
+    "p": [
+     "Hair Salon 3D part de la demande du client plutôt que des ciseaux, donc le premier travail est de lire ce qui a été demandé.",
+     "Trois outils, une couleur et une note qui paie en étoiles font la boucle, et l'interface arabe porte le salon."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "ما نوع اللعبة؟",
+    "محاكي صالون حلاقة ثلاثي الأبعاد: قصّ وتصفيف وصبغ."
+   ],
+   [
+    "كم قصّة في اللعبة؟",
+    "ثلاث وعشرون قصّة بحسب السجل."
+   ],
+   [
+    "ما الأدوات؟",
+    "مقص وماكينة وموس وفرشاة صبغ، وخمس أدوات في المجموع."
+   ],
+   [
+    "كيف أُقيَّم؟",
+    "بالنجوم عند الضغط على Done، وكلما اقترب الشكل من الطلب زادت النجوم والإكرامية."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "نعم، العربية من لغات اللعبة المعلنة."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "لا، الأدوات والأصباغ تُدفع بعملة الصالون التي جمعتها من النجوم، لا من محفظتك."
+   ]
+  ],
+  "en": [
+   [
+    "How do I know what is wanted?",
+    "From the card on the right, which holds a three dimensional preview of the shape."
+   ],
+   [
+    "What are the tools?",
+    "Scissors for precise cutting, clippers for even trimming, a razor for detail, and a colour brush."
+   ],
+   [
+    "How do I cut?",
+    "By swiping across the head, and a longer swipe cuts more."
+   ],
+   [
+    "How many cuts are in the game?",
+    "23 cuts, with five tools."
+   ],
+   [
+    "Does it support Arabic?",
+    "Yes, Hair Salon 3D counts Arabic (ar-EG) among its sixteen languages, menus included."
+   ],
+   [
+    "Are there in-game purchases?",
+    "Hair Salon 3D sells nothing inside the game."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment savoir ce qui est demandé ?",
+    "Par la carte à droite, qui contient un aperçu en trois dimensions de la forme."
+   ],
+   [
+    "Quels sont les outils ?",
+    "Ciseaux pour la coupe précise, tondeuse pour égaliser, rasoir pour les détails, et un pinceau de couleur."
+   ],
+   [
+    "Comment couper ?",
+    "En glissant sur la tête, et un glissement plus long coupe davantage."
+   ],
+   [
+    "Combien de coupes dans le jeu ?",
+    "23 coupes, avec cinq outils."
+   ],
+   [
+    "Prend-il en charge l'arabe ?",
+    "Oui, Hair Salon 3D compte l'arabe (ar-EG) parmi ses seize langues, menus compris."
+   ],
+   [
+    "Hair Salon 3D comporte t il des achats intégrés ?",
+    "Non : Hair Salon 3D ne comporte pas d'achats intégrés."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
