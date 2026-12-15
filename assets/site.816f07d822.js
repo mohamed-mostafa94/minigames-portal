@@ -250,6 +250,11 @@
     if(typeof window.__playScrollY==='number'){ (function(y){ [0,60,200,420].forEach(function(t){ setTimeout(function(){ window.scrollTo(0,y); }, t); }); })(window.__playScrollY); window.__playScrollY=undefined; }
   }
   function layoutFrame(){
+    // Expanded is the whole viewport: the phone bleed below sets inline !important width/margins that
+    // would otherwise outrank the stylesheet and leave the stage card-width with bars either side.
+    if(document.body.classList.contains('expanded')){
+      ['margin-left','margin-right','width','max-width'].forEach(function(pp){ stage.style.removeProperty(pp); });
+    }
     sizeStage();
     var fr=stage.querySelector('.stage-frame'); if(!fr) return;
     var bar=stage.querySelector('.stage-bar'), foot=stage.querySelector('.stage-foot');
