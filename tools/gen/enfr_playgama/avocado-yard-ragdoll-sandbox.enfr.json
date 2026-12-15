@@ -262,7 +262,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No. Four languages are declared and Arabic is not among them."
+    "No. Arabic is missing from the four languages the record lists."
    ]
   ],
   "fr": [
@@ -288,7 +288,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non. Quatre langues sont déclarées et l'arabe n'en fait pas partie."
+    "Non. L'arabe ne figure pas parmi les quatre langues annoncées."
    ]
   ]
  },
