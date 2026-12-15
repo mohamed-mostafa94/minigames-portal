@@ -1,0 +1,234 @@
+{
+  "slug": "chicago-mayhem",
+  "name": "Chicago Mayhem",
+  "publisher": "GameMonetize",
+  "category": "Shooting",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Chicago Mayhem drops you into a city where every gunman is fighting for himself, and the only thing that improves your pistol is somebody else's rifle.",
+    "fr": "Chicago Mayhem vous lâche dans une ville où chaque homme armé se bat pour lui-même, et la seule chose qui améliore votre pistolet, c'est le fusil d'un autre."
+  },
+  "controls": {
+    "en": [
+      "WASD moves, the mouse looks, the left button shoots and the right button aims",
+      "Shift sprints, Space jumps, C crouches and R reloads",
+      "E picks up a gun or gets into a car, and holding G opens the weapon wheel",
+      "The number keys 1 to 7 switch weapons, X holsters, holding F throws a grenade, Tab shows the scoreboard and Escape pauses"
+    ],
+    "fr": [
+      "WASD déplace, la souris regarde, le bouton gauche tire et le bouton droit vise",
+      "Maj sprinte, Espace saute, C s'accroupit et R recharge",
+      "E ramasse une arme ou monte dans une voiture, et maintenir G ouvre la roue des armes",
+      "Les touches 1 à 7 changent d'arme, X rengaine, maintenir F lance une grenade, Tab affiche le tableau des scores et Échap met en pause"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Chicago Mayhem, a city full of guns and a bounty that keeps climbing",
+      "description": "Chicago Mayhem is a third-person city shooter: take guns from the gunmen you drop, outrun a rising wanted level and see how high your bounty can go."
+    },
+    "fr": {
+      "title": "Chicago Mayhem, une ville pleine d'armes et une prime qui grimpe",
+      "description": "Chicago Mayhem est un jeu de tir 3D en ville : récupérer les armes des adversaires, semer une police qui monte en grade et faire grimper sa prime."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Chicago Mayhem is",
+        "p": [
+          "Chicago Mayhem is a third-person shooter set in a city where nobody is on your side. Bots fight bots, the police shoot anyone holding a gun, and you are the one standing in the middle of it.",
+          "That premise changes the usual shooter maths. You are not clearing a level of enemies, you are stepping into a fight that was already going on and trying to come out of it better armed than you went in."
+        ]
+      },
+      {
+        "h2": "Guns come from other people",
+        "p": [
+          "You start with a pistol, and the arsenal grows by taking it off the people you drop: SMGs, shotguns, rifles, machine guns and snipers.",
+          "Because the guns are carried by enemies rather than picked from a wall, every fight is also a shopping trip. Choosing which gunman to go for first is choosing what you will be holding two minutes later."
+        ]
+      },
+      {
+        "h2": "The wanted level",
+        "p": [
+          "Every kill raises your wanted level, and the city answers in steps: patrol cars first, then roadblocks, then a police helicopter overhead.",
+          "That is the clock in this game. The longer you survive, the more the police spend on you, and a player who has just taken a good rifle is also a player the helicopter is looking for."
+        ]
+      },
+      {
+        "h2": "Rival gangs and the arms truck",
+        "p": [
+          "Rival gangs drive into the fight and jump out shooting, which turns a corner you cleared into a corner that is no longer clear.",
+          "The arms truck is the prize worth hunting, because it carries guns rather than money, and a gun you did not have to take off a body is a gun you did not have to risk a fight for."
+        ]
+      },
+      {
+        "h2": "Cars as tools",
+        "p": [
+          "Cars are not only transport. You can steal one, drive it into a crowd of gunmen and blow it up, and the explosion does the work a rifle would have taken longer to do.",
+          "Getting into a car also changes the controls, so the choice is a real one: speed and cover on four wheels, or the aim you only get on foot."
+        ]
+      },
+      {
+        "h2": "Day into night, and the rain",
+        "p": [
+          "A session runs from daylight into night, and rain falls on the fight while it does.",
+          "None of that changes the rules, but it changes how a street reads. A dark wet road hides a gunman at the far end of it, and a player who learned the map in daylight will notice the difference."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD moves, the mouse looks, the left button shoots and the right button aims. Shift sprints, Space jumps, C crouches and R reloads.",
+          "E picks up a gun or takes a car, holding G opens the weapon wheel, and 1 to 7 switch weapons directly. X holsters, holding F throws a grenade, Tab shows the scoreboard and Escape pauses."
+        ]
+      },
+      {
+        "h2": "Where the pressure comes from",
+        "p": [
+          "The pressure is not one hard enemy. It is the wanted level rising at the same time as the neighbourhood gets more crowded, so the fight you could handle becomes the fight you cannot.",
+          "That is why the score question in Chicago Mayhem is a bounty rather than a kill count: it measures how long you kept the city busy, not how many people you happened to outgun."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a shooter with a city that keeps sending more, and who enjoys the improvisation of picking a gun up off the ground rather than choosing it from a menu.",
+          "A player who wants a story campaign will find none here, and a player who wants a quiet tactical shooter will find the bots have their own war to fight whether you join it or not."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A city shooter where the guns are loot, the police are the difficulty setting and the bounty is the score you are trying to push."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Chicago Mayhem",
+        "p": [
+          "Chicago Mayhem est un jeu de tir à la troisième personne dans une ville où personne n'est de votre côté. Les bots se battent entre eux, la police tire sur quiconque tient une arme, et vous êtes celui qui se tient au milieu.",
+          "Ce point de départ change le calcul habituel du genre. Vous ne nettoyez pas un niveau d'ennemis : vous entrez dans une fusillade déjà en cours en essayant d'en ressortir mieux armé qu'en arrivant."
+        ]
+      },
+      {
+        "h2": "Les armes viennent des autres",
+        "p": [
+          "Vous commencez avec un pistolet, et l'arsenal grandit en le prenant sur ceux que vous abattez : PM, fusils à pompe, fusils, mitrailleuses et fusils de précision.",
+          "Comme les armes sont portées par les adversaires au lieu d'être décrochées d'un mur, chaque combat est aussi une course aux achats. Choisir quel homme armé viser d'abord, c'est choisir ce que vous tiendrez deux minutes plus tard."
+        ]
+      },
+      {
+        "h2": "Le niveau de recherche",
+        "p": [
+          "Chaque élimination fait monter votre niveau de recherche, et la ville répond par étapes : voitures de patrouille, puis barrages, puis un hélicoptère de police au-dessus de vous.",
+          "C'est l'horloge de ce jeu. Plus vous survivez, plus la police dépense pour vous, et un joueur qui vient de récupérer un bon fusil est aussi un joueur que l'hélicoptère cherche."
+        ]
+      },
+      {
+        "h2": "Les gangs rivaux et le camion d'armes",
+        "p": [
+          "Des gangs rivaux arrivent en voiture et sautent en tirant, ce qui transforme un coin nettoyé en coin qui ne l'est plus.",
+          "Le camion d'armes est la prise qui vaut la chasse, parce qu'il transporte des armes et non de l'argent : une arme qu'on n'a pas eu à prendre sur un corps est une arme pour laquelle on n'a pas eu à risquer un combat."
+        ]
+      },
+      {
+        "h2": "La voiture comme outil",
+        "p": [
+          "Une voiture n'est pas qu'un moyen de transport. Vous pouvez en voler une, la lancer dans un groupe d'hommes armés et la faire exploser, et l'explosion fait le travail qu'un fusil aurait mis plus longtemps à faire.",
+          "Monter en voiture change aussi les commandes : le choix est donc réel, entre la vitesse et l'abri sur quatre roues, ou la visée qu'on n'a qu'à pied."
+        ]
+      },
+      {
+        "h2": "Du jour à la nuit, et la pluie",
+        "p": [
+          "Une partie va du jour à la nuit, et la pluie tombe sur la fusillade pendant ce temps.",
+          "Rien de tout cela ne change les règles, mais cela change la lecture d'une rue. Une chaussée sombre et mouillée cache un homme armé au bout, et un joueur qui a appris la carte de jour verra la différence."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD déplace, la souris regarde, le bouton gauche tire et le bouton droit vise. Maj sprinte, Espace saute, C s'accroupit et R recharge.",
+          "E ramasse une arme ou prend une voiture, maintenir G ouvre la roue des armes et les touches 1 à 7 changent d'arme directement. X rengaine, maintenir F lance une grenade, Tab affiche les scores et Échap met en pause."
+        ]
+      },
+      {
+        "h2": "D'où vient la pression",
+        "p": [
+          "La pression n'est pas un ennemi coriace. C'est le niveau de recherche qui monte en même temps que le quartier se remplit, si bien que le combat que vous pouviez gérer devient celui que vous ne pouvez plus.",
+          "C'est pourquoi la question de score est ici une prime et non un compte d'éliminations : elle mesure combien de temps vous avez occupé la ville, pas combien de gens vous avez eu le dessus."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui aime un jeu de tir où la ville en envoie toujours plus, et qui aime l'improvisation de ramasser une arme au sol plutôt que de la choisir dans un menu.",
+          "Un joueur qui cherche une campagne scénarisée n'en trouvera pas ici, et un joueur qui veut un jeu de tir tactique et calme verra que les bots ont leur propre guerre à mener, que vous y entriez ou non."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un jeu de tir urbain où les armes sont le butin, la police le niveau de difficulté et la prime le score à pousser."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What kind of game is Chicago Mayhem?",
+        "A third-person shooter in a city where bots, police and rival gangs all fight each other and you fight in the middle of it."
+      ],
+      [
+        "What gun do I start with?",
+        "A pistol. The rest, from SMGs and shotguns to rifles, machine guns and snipers, come off the gunmen you take down."
+      ],
+      [
+        "What happens as I get kills?",
+        "Your wanted level rises and the city sends patrol cars, then roadblocks, then a police helicopter."
+      ],
+      [
+        "What is the arms truck for?",
+        "It carries guns rather than money, so hunting it is a way to get a weapon without fighting for it."
+      ],
+      [
+        "Can I use the cars?",
+        "Yes, you can steal them, drive them into gunmen and blow them up, and the driving controls take over once you are in."
+      ],
+      [
+        "Does the time of day change?",
+        "Day turns to night and rain falls during a session, which changes how much of a street you can read."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel genre de jeu est Chicago Mayhem ?",
+        "Un jeu de tir à la troisième personne dans une ville où bots, police et gangs rivaux se battent entre eux, et où vous combattez au milieu."
+      ],
+      [
+        "Avec quelle arme commence-t-on ?",
+        "Un pistolet. Le reste, des PM et fusils à pompe aux fusils, mitrailleuses et fusils de précision, se prend sur les adversaires abattus."
+      ],
+      [
+        "Que se passe-t-il quand j'enchaîne les éliminations ?",
+        "Le niveau de recherche monte et la ville envoie des patrouilles, puis des barrages, puis un hélicoptère."
+      ],
+      [
+        "À quoi sert le camion d'armes ?",
+        "Il transporte des armes et non de l'argent : le chasser, c'est obtenir une arme sans avoir à se battre pour elle."
+      ],
+      [
+        "Peut-on utiliser les voitures ?",
+        "Oui, on peut en voler, les lancer dans les hommes armés et les faire exploser, et les commandes de conduite prennent le relais une fois dedans."
+      ],
+      [
+        "Le moment de la journée change-t-il ?",
+        "Le jour laisse place à la nuit et la pluie tombe pendant une partie, ce qui change ce qu'on lit d'une rue."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: shooting, tags 3D/car/city/gun/police, canvas 1280x720. The pistol start, the guns taken from fallen enemies, the wanted level with patrol cars, roadblocks and a helicopter, rival gangs, the arms truck, car explosions and the day-to-night rain come from the description and instructions. No language list and no purchase field in the record."
+}
