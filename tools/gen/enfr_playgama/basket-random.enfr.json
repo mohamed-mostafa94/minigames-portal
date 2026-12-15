@@ -1,247 +1,247 @@
 {
- "slug": "basket-random",
- "name": "Basket Random",
- "publisher": "Playgama",
- "category": "Sports",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Basket Random is arcade basketball that never tries to be a simulation: short rounds, one key each, and comedy physics that change the court after almost every score. Play the computer or a friend on the same device. The interface is English only.",
-  "fr": "Basket Random est un basket arcade qui ne cherche jamais à être une simulation : manches courtes, une touche chacun, et une physique comique qui change le terrain après presque chaque panier. Contre l'ordinateur ou un ami sur le même appareil. L'interface est en anglais uniquement."
- },
- "controls": {
-  "en": [
-   "The first player uses the W key",
-   "The second player uses the up arrow",
-   "One key does everything, the jump, the block and the shot, and the difference is the timing"
-  ],
-  "fr": [
-   "Le premier joueur utilise la touche W",
-   "Le second joueur utilise la flèche haut",
-   "Une seule touche fait tout, le saut, le contre et le tir, et la différence est le timing"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Basket Random: one key and chaos",
-   "description": "Arcade basketball with one key: jump, block and shoot, and the random physics change every attempt. English interface only."
+  "slug": "basket-random",
+  "name": "Basket Random",
+  "publisher": "Playgama",
+  "category": "Sports",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Basket Random is arcade basketball that never tries to be a simulation: short rounds, one key each, and comedy physics that change the court after almost every score. Play the computer or a friend on the same device. The interface is English only.",
+    "fr": "Basket Random est un basket arcade qui ne cherche jamais à être une simulation : manches courtes, une touche chacun, et une physique comique qui change le terrain après presque chaque panier. Contre l'ordinateur ou un ami sur le même appareil. L'interface est en anglais uniquement."
   },
-  "fr": {
-   "title": "Basket Random : une touche et le désordre",
-   "description": "Basket arcade à une touche : sauter, contrer et tirer, avec une physique aléatoire qui change chaque essai. Interface en anglais."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Basket Random is",
-    "p": [
-     "Basket Random is arcade basketball that makes no attempt at simulation: the rounds are short, the control is a single key, and the movement is comic with physics you cannot predict.",
-     "You control your team with one key, jumping toward the ball, blocking your opponent and trying to score before he reaches the winning point.",
-     "The publisher files Basket Random under action, arcade, sport, two players and physics."
+  "controls": {
+    "en": [
+      "The first player uses the W key",
+      "The second player uses the up arrow",
+      "One key does everything, the jump, the block and the shot, and the difference is the timing"
+    ],
+    "fr": [
+      "Le premier joueur utilise la touche W",
+      "Le second joueur utilise la flèche haut",
+      "Une seule touche fait tout, le saut, le contre et le tir, et la différence est le timing"
     ]
-   },
-   {
-    "h2": "One key that does everything",
-    "p": [
-     "There is no jump button, no shoot button and no block button: one key, and the difference is the moment you press it.",
-     "That makes the start easy and the win uncertain, because you know what to do from the first second and only learn when to do it by trying.",
-     "In the two player mode the first player is on W and the second on the up arrow, and both face the same physics."
+  },
+  "meta": {
+    "en": {
+      "title": "Basket Random: one key and chaos",
+      "description": "Arcade basketball with one key: jump, block and shoot, and the random physics change every attempt. English interface only."
+    },
+    "fr": {
+      "title": "Basket Random : une touche et le désordre",
+      "description": "Basket arcade à une touche : sauter, contrer et tirer, avec une physique aléatoire qui change chaque essai. Interface en anglais."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Basket Random is",
+        "p": [
+          "Basket Random is arcade basketball that makes no attempt at simulation: the rounds are short, the control is a single key, and the movement is comic with physics you cannot predict.",
+          "You control your team with one key, jumping toward the ball, blocking your opponent and trying to score before he reaches the winning point.",
+          "The publisher files Basket Random under action, arcade, sport, two players and physics."
+        ]
+      },
+      {
+        "h2": "One key that does everything",
+        "p": [
+          "There is no jump button, no shoot button and no block button: one key, and the difference is the moment you press it.",
+          "That makes the start easy and the win uncertain, because you know what to do from the first second and only learn when to do it by trying.",
+          "In the two player mode the first player is on W and the second on the up arrow, and both face the same physics."
+        ]
+      },
+      {
+        "h2": "What happens in a round",
+        "p": [
+          "The round starts with the ball in the air, and each player waits for the moment to jump and hit it with a hand or block the other.",
+          "The shot here is not a skill of the hand: the jump itself is the shot, and the angle comes from where the body is at the moment of the jump.",
+          "Then the point is counted and the scene changes, so you begin again carrying what you learned about the physics of the last round, a lesson that does not help in the next one."
+        ]
+      },
+      {
+        "h2": "The physics is the real opponent",
+        "p": [
+          "After almost every point something changes: an ordinary court, then a different one, players with strange bodies, and a ball that behaves in ways you do not expect.",
+          "Sometimes the arms are long, sometimes the movement is heavier, and sometimes the ball bounces so oddly that the simplest shot becomes a puzzle.",
+          "Memory is therefore useless: whoever relies on repeating the same move is surprised, and whoever reads the round as it happens gets ahead."
+        ]
+      },
+      {
+        "h2": "The short rounds",
+        "p": [
+          "The publisher describes Basket Random as quick rounds, with the win going to whoever reaches the deciding point first.",
+          "The shortness is what makes a loss acceptable: you retry in seconds and test another timing.",
+          "It is also what makes the game fit playing with someone beside you, since there is no time to explain rules and no time to wait."
+        ]
+      },
+      {
+        "h2": "Two players on one device",
+        "p": [
+          "The multiplayer here is local: two people share the same device, each with a key of their own.",
+          "The pleasure in that case is not mastery but shared chaos, since each presses at a different time and the result is sometimes decided by a hit nobody intended.",
+          "Two players share one device, so a round needs two people at the same keyboard or the same touch screen."
+        ]
+      },
+      {
+        "h2": "The language, and the phone",
+        "p": [
+          "The only language in the game is English, so the interface stays in English.",
+          "The platforms are three: Android, iOS and desktop, both orientations are accepted, and there are no in-game purchases.",
+          "On a phone no keyboard is needed, because the same key becomes a tap in its place and the game stays one game."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits anyone who wants a quick laugh with someone beside them, and anyone who dislikes serious sports games.",
+          "It does not suit someone who wants precise control or an Arabic interface, nor anyone who wants a season or a team to upgrade."
+        ]
+      },
+      {
+        "h2": "One tip before your first round",
+        "p": [
+          "Do not jump the moment you see the ball: wait until it drops to a height you can reach, because an early jump ends your turn in the air without touching it.",
+          "In the two player mode watch your opponent's key and not only the ball, since whoever jumps first often opens the way for you to score."
+        ]
+      },
+      {
+        "h2": "Two lines",
+        "p": [
+          "Basket Random hands both players a single key and a ball that answers to its own physics, so a round is decided by when you press rather than by what you know.",
+          "The setup shifts after almost every score, which keeps the same key from ever playing the same way twice."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Basket Random",
+        "p": [
+          "Basket Random est un basket arcade qui ne cherche pas du tout à simuler : les manches sont courtes, la commande tient en une touche, et le mouvement est comique avec une physique imprévisible.",
+          "Vous contrôlez votre équipe d'une touche, en sautant vers le ballon, en contrant l'adversaire et en essayant de marquer avant qu'il atteigne le point décisif.",
+          "L'éditeur classe Basket Random en action, arcade, sport, deux joueurs et physique."
+        ]
+      },
+      {
+        "h2": "Une touche qui fait tout",
+        "p": [
+          "Il n'y a pas de bouton de saut, pas de bouton de tir et pas de bouton de contre : une touche, et la différence est l'instant où vous appuyez.",
+          "Le début est donc facile et la victoire incertaine, car on sait quoi faire dès la première seconde et on n'apprend quand le faire qu'en essayant.",
+          "En mode deux joueurs, le premier est sur W et le second sur la flèche haut, et les deux affrontent la même physique."
+        ]
+      },
+      {
+        "h2": "Ce qui se passe dans une manche",
+        "p": [
+          "La manche commence avec le ballon en l'air, et chaque joueur attend l'instant de sauter pour le frapper de la main ou pour contrer l'autre.",
+          "Le tir ici n'est pas une adresse de la main : le saut lui même est le tir, et l'angle vient de la position du corps au moment du saut.",
+          "Puis le point est compté et la scène change, donc vous repartez avec ce que vous avez appris de la physique de la manche précédente, une leçon qui ne sert pas dans la suivante."
+        ]
+      },
+      {
+        "h2": "La physique est le vrai adversaire",
+        "p": [
+          "Après presque chaque point quelque chose change : un terrain ordinaire, puis un autre, des joueurs aux corps étranges, et un ballon qui se comporte de façon inattendue.",
+          "Parfois les bras sont longs, parfois le mouvement est plus lourd, et parfois le ballon rebondit si bizarrement que le tir le plus simple devient une énigme."
+        ]
+      },
+      {
+        "h2": "Les manches courtes",
+        "p": [
+          "L'éditeur décrit Basket Random comme des manches rapides, la victoire revenant à qui atteint le point décisif le premier.",
+          "La brièveté rend la défaite acceptable : on recommence en quelques secondes et on essaie un autre timing.",
+          "C'est aussi ce qui rend le jeu adapté à une partie avec quelqu'un à côté, car il n'y a pas le temps d'expliquer des règles ni d'attendre."
+        ]
+      },
+      {
+        "h2": "Deux joueurs sur un appareil",
+        "p": [
+          "Le multijoueur ici est local : deux personnes partagent le même appareil, chacune avec sa touche.",
+          "Le plaisir dans ce cas n'est pas la maîtrise mais le désordre partagé, car chacun appuie à un moment différent et le résultat se décide parfois sur un coup que personne n'a voulu.",
+          "Deux joueurs partagent un appareil, donc une manche demande deux personnes au même clavier."
+        ]
+      },
+      {
+        "h2": "La langue, et le téléphone",
+        "p": [
+          "La seule langue du jeu est l'anglais, donc l'interface reste en anglais.",
+          "Les plateformes sont trois : Android, iOS et ordinateur, les deux orientations sont acceptées, et il n'y a pas d'achats intégrés.",
+          "Sur téléphone, aucun clavier n'est nécessaire, car la même touche devient un appui à sa place et le jeu reste un seul jeu."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "Il convient à qui veut rire vite avec quelqu'un à côté, et à qui n'aime pas les jeux de sport sérieux.",
+          "Il ne convient pas à qui veut un contrôle précis ou une interface en arabe, ni à qui veut une saison ou une équipe à améliorer."
+        ]
+      },
+      {
+        "h2": "Un conseil avant la première manche",
+        "p": [
+          "Ne sautez pas dès que vous voyez le ballon : attendez qu'il descende à une hauteur que vous pouvez atteindre, car un saut trop tôt termine votre tour en l'air sans le toucher.",
+          "En mode deux joueurs, surveillez la touche de l'adversaire et pas seulement le ballon, car celui qui saute le premier ouvre souvent la voie à votre panier."
+        ]
+      },
+      {
+        "h2": "En deux lignes",
+        "p": [
+          "Basket Random donne une seule touche aux deux joueurs et un ballon qui répond à sa propre physique, donc une manche se décide au moment où l'on appuie et non à ce que l'on sait.",
+          "La mise en place change après presque chaque panier, ce qui empêche la même touche de jouer deux fois de la même façon."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "What happens in a round",
-    "p": [
-     "The round starts with the ball in the air, and each player waits for the moment to jump and hit it with a hand or block the other.",
-     "The shot here is not a skill of the hand: the jump itself is the shot, and the angle comes from where the body is at the moment of the jump.",
-     "Then the point is counted and the scene changes, so you begin again carrying what you learned about the physics of the last round, a lesson that does not help in the next one."
+  },
+  "faq": {
+    "en": [
+      [
+        "How do I control the game?",
+        "One key: W for the first player and the up arrow for the second, and it jumps, blocks and shoots."
+      ],
+      [
+        "Is there play over a network?",
+        "No, the multiplayer is local: two players on the same device."
+      ],
+      [
+        "Are there in-game purchases?",
+        "No: Basket Random carries no in-game purchases."
+      ],
+      [
+        "Can two people play at once?",
+        "Yes, two players share one device, one on W and the other on the up arrow."
+      ],
+      [
+        "Does it support Arabic?",
+        "No, its only language is English."
+      ],
+      [
+        "Does it work on a phone?",
+        "Yes, it is listed for Android and iOS, in both orientations."
+      ]
+    ],
+    "fr": [
+      [
+        "Comment contrôler le jeu ?",
+        "Une touche : W pour le premier joueur et la flèche haut pour le second, et elle saute, contre et tire."
+      ],
+      [
+        "Y a-t-il du jeu en réseau ?",
+        "Non, le multijoueur est local : deux joueurs sur le même appareil."
+      ],
+      [
+        "Basket Random comporte t il des achats intégrés ?",
+        "Non : Basket Random ne comporte pas d'achats intégrés."
+      ],
+      [
+        "Deux personnes peuvent-elles jouer ensemble ?",
+        "Oui, deux joueurs partagent un appareil, l'un sur W et l'autre sur la fleche haut."
+      ],
+      [
+        "Prend-il en charge l'arabe ?",
+        "Non, sa seule langue est l'anglais."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, il est annoncé pour Android et iOS, dans les deux orientations."
+      ]
     ]
-   },
-   {
-    "h2": "The physics is the real opponent",
-    "p": [
-     "After almost every point something changes: an ordinary court, then a different one, players with strange bodies, and a ball that behaves in ways you do not expect.",
-     "Sometimes the arms are long, sometimes the movement is heavier, and sometimes the ball bounces so oddly that the simplest shot becomes a puzzle.",
-     "Memory is therefore useless: whoever relies on repeating the same move is surprised, and whoever reads the round as it happens gets ahead."
-    ]
-   },
-   {
-    "h2": "The short rounds",
-    "p": [
-     "The publisher describes Basket Random as quick rounds, with the win going to whoever reaches the deciding point first.",
-     "The shortness is what makes a loss acceptable: you retry in seconds and test another timing.",
-     "It is also what makes the game fit playing with someone beside you, since there is no time to explain rules and no time to wait."
-    ]
-   },
-   {
-    "h2": "Two players on one device",
-    "p": [
-     "The multiplayer here is local: two people share the same device, each with a key of their own.",
-     "The pleasure in that case is not mastery but shared chaos, since each presses at a different time and the result is sometimes decided by a hit nobody intended.",
-     "Two players share one device, so a round needs two people at the same keyboard or the same touch screen."
-    ]
-   },
-   {
-    "h2": "The language, and the phone",
-    "p": [
-     "The only language in the game is English, and this page is Arabic as you see.",
-     "The platforms are three: Android, iOS and desktop, both orientations are accepted, and there are no in-game purchases.",
-     "On a phone no keyboard is needed, because the same key becomes a tap in its place and the game stays one game."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "It suits anyone who wants a quick laugh with someone beside them, and anyone who dislikes serious sports games.",
-     "It does not suit someone who wants precise control or an Arabic interface, nor anyone who wants a season or a team to upgrade."
-    ]
-   },
-   {
-    "h2": "One tip before your first round",
-    "p": [
-     "Do not jump the moment you see the ball: wait until it drops to a height you can reach, because an early jump ends your turn in the air without touching it.",
-     "In the two player mode watch your opponent's key and not only the ball, since whoever jumps first often opens the way for you to score."
-    ]
-   },
-   {
-    "h2": "Two lines",
-    "p": [
-     "Basket Random hands both players a single key and a ball that answers to its own physics, so a round is decided by when you press rather than by what you know.",
-     "The setup shifts after almost every score, which keeps the same key from ever playing the same way twice."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Basket Random",
-    "p": [
-     "Basket Random est un basket arcade qui ne cherche pas du tout à simuler : les manches sont courtes, la commande tient en une touche, et le mouvement est comique avec une physique imprévisible.",
-     "Vous contrôlez votre équipe d'une touche, en sautant vers le ballon, en contrant l'adversaire et en essayant de marquer avant qu'il atteigne le point décisif.",
-     "L'éditeur classe Basket Random en action, arcade, sport, deux joueurs et physique."
-    ]
-   },
-   {
-    "h2": "Une touche qui fait tout",
-    "p": [
-     "Il n'y a pas de bouton de saut, pas de bouton de tir et pas de bouton de contre : une touche, et la différence est l'instant où vous appuyez.",
-     "Le début est donc facile et la victoire incertaine, car on sait quoi faire dès la première seconde et on n'apprend quand le faire qu'en essayant.",
-     "En mode deux joueurs, le premier est sur W et le second sur la flèche haut, et les deux affrontent la même physique."
-    ]
-   },
-   {
-    "h2": "Ce qui se passe dans une manche",
-    "p": [
-     "La manche commence avec le ballon en l'air, et chaque joueur attend l'instant de sauter pour le frapper de la main ou pour contrer l'autre.",
-     "Le tir ici n'est pas une adresse de la main : le saut lui même est le tir, et l'angle vient de la position du corps au moment du saut.",
-     "Puis le point est compté et la scène change, donc vous repartez avec ce que vous avez appris de la physique de la manche précédente, une leçon qui ne sert pas dans la suivante."
-    ]
-   },
-   {
-    "h2": "La physique est le vrai adversaire",
-    "p": [
-     "Après presque chaque point quelque chose change : un terrain ordinaire, puis un autre, des joueurs aux corps étranges, et un ballon qui se comporte de façon inattendue.",
-     "Parfois les bras sont longs, parfois le mouvement est plus lourd, et parfois le ballon rebondit si bizarrement que le tir le plus simple devient une énigme."
-    ]
-   },
-   {
-    "h2": "Les manches courtes",
-    "p": [
-     "L'éditeur décrit Basket Random comme des manches rapides, la victoire revenant à qui atteint le point décisif le premier.",
-     "La brièveté rend la défaite acceptable : on recommence en quelques secondes et on essaie un autre timing.",
-     "C'est aussi ce qui rend le jeu adapté à une partie avec quelqu'un à côté, car il n'y a pas le temps d'expliquer des règles ni d'attendre."
-    ]
-   },
-   {
-    "h2": "Deux joueurs sur un appareil",
-    "p": [
-     "Le multijoueur ici est local : deux personnes partagent le même appareil, chacune avec sa touche.",
-     "Le plaisir dans ce cas n'est pas la maîtrise mais le désordre partagé, car chacun appuie à un moment différent et le résultat se décide parfois sur un coup que personne n'a voulu.",
-     "Deux joueurs partagent un appareil, donc une manche demande deux personnes au même clavier."
-    ]
-   },
-   {
-    "h2": "La langue, et le téléphone",
-    "p": [
-     "La seule langue du jeu est l'anglais, et cette page est en arabe comme vous le voyez.",
-     "Les plateformes sont trois : Android, iOS et ordinateur, les deux orientations sont acceptées, et il n'y a pas d'achats intégrés.",
-     "Sur téléphone, aucun clavier n'est nécessaire, car la même touche devient un appui à sa place et le jeu reste un seul jeu."
-    ]
-   },
-   {
-    "h2": "À qui il convient",
-    "p": [
-     "Il convient à qui veut rire vite avec quelqu'un à côté, et à qui n'aime pas les jeux de sport sérieux.",
-     "Il ne convient pas à qui veut un contrôle précis ou une interface en arabe, ni à qui veut une saison ou une équipe à améliorer."
-    ]
-   },
-   {
-    "h2": "Un conseil avant la première manche",
-    "p": [
-     "Ne sautez pas dès que vous voyez le ballon : attendez qu'il descende à une hauteur que vous pouvez atteindre, car un saut trop tôt termine votre tour en l'air sans le toucher.",
-     "En mode deux joueurs, surveillez la touche de l'adversaire et pas seulement le ballon, car celui qui saute le premier ouvre souvent la voie à votre panier."
-    ]
-   },
-   {
-    "h2": "En deux lignes",
-    "p": [
-     "Basket Random donne une seule touche aux deux joueurs et un ballon qui répond à sa propre physique, donc une manche se décide au moment où l'on appuie et non à ce que l'on sait.",
-     "La mise en place change après presque chaque panier, ce qui empêche la même touche de jouer deux fois de la même façon."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How do I control the game?",
-    "One key: W for the first player and the up arrow for the second, and it jumps, blocks and shoots."
-   ],
-   [
-    "Is there play over a network?",
-    "No, the multiplayer is local: two players on the same device."
-   ],
-   [
-    "Are there in-game purchases?",
-    "No: Basket Random carries no in-game purchases."
-   ],
-   [
-    "Can two people play at once?",
-    "Yes, two players share one device, one on W and the other on the up arrow."
-   ],
-   [
-    "Does it support Arabic?",
-    "No, its only language is English."
-   ],
-   [
-    "Does it work on a phone?",
-    "Yes, it is listed for Android and iOS, in both orientations."
-   ]
-  ],
-  "fr": [
-   [
-    "Comment contrôler le jeu ?",
-    "Une touche : W pour le premier joueur et la flèche haut pour le second, et elle saute, contre et tire."
-   ],
-   [
-    "Y a-t-il du jeu en réseau ?",
-    "Non, le multijoueur est local : deux joueurs sur le même appareil."
-   ],
-   [
-    "Basket Random comporte t il des achats intégrés ?",
-    "Non : Basket Random ne comporte pas d'achats intégrés."
-   ],
-   [
-    "Deux personnes peuvent-elles jouer ensemble ?",
-    "Oui, deux joueurs partagent un appareil, l'un sur W et l'autre sur la fleche haut."
-   ],
-   [
-    "Prend-il en charge l'arabe ?",
-    "Non, sa seule langue est l'anglais."
-   ],
-   [
-    "Fonctionne-t-il sur téléphone ?",
-    "Oui, il est annoncé pour Android et iOS, dans les deux orientations."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record: chaotic arcade basketball, one key per player (W / UP ARROW) to jump, block and shoot, timing and random physics decide, the setup changes after almost every score (different court, odd body proportions, heavier movement, unpredictable ball), single-player vs CPU or local two-player on one device, single language en-US (no Arabic UI), no in-game purchases, Android/iOS/Desktop, both orientations, no online play mentioned. Winning score is not in the record, so the page leaves it open. Not played by me; page says so."
+  },
+  "notes": "Playgama catalogue record: chaotic arcade basketball, one key per player (W / UP ARROW) to jump, block and shoot, timing and random physics decide, the setup changes after almost every score (different court, odd body proportions, heavier movement, unpredictable ball), single-player vs CPU or local two-player on one device, single language en-US (no Arabic UI), no in-game purchases, Android/iOS/Desktop, both orientations, no online play mentioned. Winning score is not in the record, so the page leaves it open. Not played by me; page says so."
 }

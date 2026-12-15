@@ -1,293 +1,293 @@
 {
- "slug": "geometry-vibes-3d",
- "name": "Geometry Vibes 3D",
- "publisher": "Playgama",
- "category": "Arcade",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Geometry Vibes 3D moves the arrow game into three dimensions with redesigned levels: three stars per level and ninety in all, three difficulties, a market for skins and trails, and a leaderboard for Endless mode. The interface is in Arabic, and the multiplayer here is local only.",
-  "fr": "Geometry Vibes 3D transporte le jeu de flèche en trois dimensions avec des niveaux redessinés : trois étoiles par niveau et quatre-vingt-dix au total, trois difficultés, un marché pour les apparences et les traînées, et un classement pour le mode Endless. L'interface est en arabe, et le multijoueur ici est local uniquement."
- },
- "controls": {
-  "en": [
-   "First player: W, the left click or Space",
-   "Second player in the two player mode: the up arrow",
-   "On a phone: tap anywhere on the screen to jump, and touch controls are fully supported"
-  ],
-  "fr": [
-   "Premier joueur : W, le clic gauche ou Space",
-   "Second joueur en mode deux joueurs : la flèche haut",
-   "Sur téléphone : toucher n'importe où sur l'écran pour sauter, et le tactile est pleinement pris en charge"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Geometry Vibes 3D: the arrow game in three dimensions",
-   "description": "A 3D arcade timing game: 3 stars per level and 90 in all, Rookie Pro and Expert difficulties, a star market, and two players on one device."
+  "slug": "geometry-vibes-3d",
+  "name": "Geometry Vibes 3D",
+  "publisher": "Playgama",
+  "category": "Arcade",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Geometry Vibes 3D moves the arrow game into three dimensions with redesigned levels: three stars per level and ninety in all, three difficulties, a market for skins and trails, and a leaderboard for Endless mode. The interface is in Arabic, and the multiplayer here is local only.",
+    "fr": "Geometry Vibes 3D transporte le jeu de flèche en trois dimensions avec des niveaux redessinés : trois étoiles par niveau et quatre-vingt-dix au total, trois difficultés, un marché pour les apparences et les traînées, et un classement pour le mode Endless. L'interface est en arabe, et le multijoueur ici est local uniquement."
   },
-  "fr": {
-   "title": "Geometry Vibes 3D : le jeu de flèche en trois dimensions",
-   "description": "Un jeu d'arcade 3D de timing : 3 étoiles par niveau et 90 au total, difficultés Rookie Pro et Expert, marché aux étoiles, deux joueurs en local."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Geometry Vibes 3D is",
-    "p": [
-     "Geometry Vibes 3D is a three dimensional release of the arrow game: the levels are redesigned completely and the look changes, but the base is the same, which is reaction and rhythm.",
-     "The publisher files it under arcade, two players and 3D, and its main tag is customisation."
+  "controls": {
+    "en": [
+      "First player: W, the left click or Space",
+      "Second player in the two player mode: the up arrow",
+      "On a phone: tap anywhere on the screen to jump, and touch controls are fully supported"
+    ],
+    "fr": [
+      "Premier joueur : W, le clic gauche ou Space",
+      "Second joueur en mode deux joueurs : la flèche haut",
+      "Sur téléphone : toucher n'importe où sur l'écran pour sauter, et le tactile est pleinement pris en charge"
     ]
-   },
-   {
-    "h2": "What the third dimension changes",
-    "p": [
-     "The original was flat, and this release builds the levels in three dimensions. The publisher describes the result as lifting the skill of reaction and rhythm into new dimensions.",
-     "What the third dimension changes first is where the stars sit: three of them hide inside each classic level rather than on one flat line."
+  },
+  "meta": {
+    "en": {
+      "title": "Geometry Vibes 3D: the arrow game in three dimensions",
+      "description": "A 3D arcade timing game: 3 stars per level and 90 in all, Rookie Pro and Expert difficulties, a star market, and two players on one device."
+    },
+    "fr": {
+      "title": "Geometry Vibes 3D : le jeu de flèche en trois dimensions",
+      "description": "Un jeu d'arcade 3D de timing : 3 étoiles par niveau et 90 au total, difficultés Rookie Pro et Expert, marché aux étoiles, deux joueurs en local."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Geometry Vibes 3D is",
+        "p": [
+          "Geometry Vibes 3D is a three dimensional release of the arrow game: the levels are redesigned completely and the look changes, but the base is the same, which is reaction and rhythm.",
+          "The publisher files it under arcade, two players and 3D, and its main tag is customisation."
+        ]
+      },
+      {
+        "h2": "What the third dimension changes",
+        "p": [
+          "The original was flat, and this release builds the levels in three dimensions. The publisher describes the result as lifting the skill of reaction and rhythm into new dimensions.",
+          "What the third dimension changes first is where the stars sit: three of them hide inside each classic level rather than on one flat line."
+        ]
+      },
+      {
+        "h2": "The stars",
+        "p": [
+          "The classic mode gives three stars per level, and they add up to ninety across all levels and difficulties, which is thirty stars for each difficulty.",
+          "The stars are not just a badge: the publisher makes them the currency that opens items in the market.",
+          "Anyone who wants every star has to play a level three times on three difficulties, and that is the real loop of the game."
+        ]
+      },
+      {
+        "h2": "Stars as currency",
+        "p": [
+          "Stars are collected in play and spent in the market, which makes mastery itself the thing that opens the look.",
+          "There is no real money purchase in the game according to the purchases field, so every item in the market sits behind a number of stars rather than a payment."
+        ]
+      },
+      {
+        "h2": "Three difficulties",
+        "p": [
+          "The classic mode has three settings: Rookie, Pro and Expert, aimed at the beginner and the practised player alike.",
+          "Three difficulties with thirty stars each means finishing a level once is not enough to collect them all."
+        ]
+      },
+      {
+        "h2": "Endless mode and the leaderboard",
+        "p": [
+          "In Endless mode you compete on the global board, so the comparison here is by numbers rather than face to face.",
+          "That is why the game does not need online play to be competitive: the board is enough, and direct competition stays local."
+        ]
+      },
+      {
+        "h2": "The market and customisation",
+        "p": [
+          "In the market, stars buy a special arrow skin, or three dimensional skins and trails.",
+          "Stars are what the market takes, and the special arrow skin sits at the top of what it sells, beside skins and trails built for the third dimension."
+        ]
+      },
+      {
+        "h2": "Two players and a leaderboard",
+        "p": [
+          "Multiplayer in this release is local only: two players on one device with two separate keys.",
+          "The publisher says plainly that there is no online play, and that the global competition lives on the Endless mode leaderboard."
+        ]
+      },
+      {
+        "h2": "Controls",
+        "p": [
+          "First player: W, the left click or Space. Second player: the up arrow.",
+          "On a phone you tap anywhere on the screen to jump. Not one key in Geometry Vibes 3D was tried."
+        ]
+      },
+      {
+        "h2": "The Arabic interface",
+        "p": [
+          "The game supports eight languages, including Arabic (ar-EG), English, German, Spanish, Polish, Portuguese, Russian and Turkish.",
+          "Worth stating plainly: Geometry Vibes 3D's own interface is available in Arabic, not only the page you are reading, so the menus and instructions appear in the reader's language."
+        ]
+      },
+      {
+        "h2": "Phone and purchases",
+        "p": [
+          "The publisher marks the game ready for Android, iOS and desktop, and says it is optimised for mobile with smooth touch controls.",
+          "The screen is landscape only, and there are no in-game purchases, so everything in the market opens with stars."
+        ]
+      },
+      {
+        "h2": "Tips for a beginner",
+        "p": [
+          "Start on Rookie and collect its thirty stars before moving to Pro, because the stars are the market currency.",
+          "Do not try for all three stars in one attempt: some of them need a different route from the route that merely survives.",
+          "In Endless mode do not fight the board on your first try, because the speed rises on its own and you need the rhythm first."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits anyone who likes fast timing games, and anyone who wants to collect stars at their own pace across three difficulties.",
+          "It does not suit someone who wants to play with others online, because the publisher says plainly that multiplayer here is local only."
+        ]
+      },
+      {
+        "h2": "Before you start",
+        "p": [
+          "Geometry Vibes 3D keeps the one button rule and puts ninety stars in front of it: three in each classic level, thirty for each of the three difficulties.",
+          "Rookie, Pro and Expert change how much the same corridor asks of you, and the two player mode stays on one keyboard rather than on a network."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Geometry Vibes 3D",
+        "p": [
+          "Geometry Vibes 3D est une version en trois dimensions du jeu de flèche : les niveaux sont entièrement redessinés et l'allure change, mais la base reste la même, la réaction et le rythme.",
+          "L'éditeur le classe en arcade, deux joueurs et 3D, et son étiquette principale est la personnalisation."
+        ]
+      },
+      {
+        "h2": "Ce que change la troisième dimension",
+        "p": [
+          "L'original était plat, et cette version construit les niveaux en trois dimensions. L'éditeur décrit le résultat comme une élévation de la réaction et du rythme vers de nouvelles dimensions."
+        ]
+      },
+      {
+        "h2": "Les étoiles",
+        "p": [
+          "Le mode classique donne trois étoiles par niveau, et elles font quatre-vingt-dix au total sur tous les niveaux et difficultés, soit trente étoiles par difficulté.",
+          "Les étoiles ne sont pas qu'un insigne : l'éditeur en fait la monnaie qui ouvre les éléments du marché.",
+          "Qui veut toutes les étoiles doit rejouer un niveau trois fois sur trois difficultés, et c'est là la vraie boucle du jeu."
+        ]
+      },
+      {
+        "h2": "Les étoiles comme monnaie",
+        "p": [
+          "Les étoiles se ramassent en jouant et se dépensent au marché, ce qui fait de la maîtrise elle même ce qui ouvre l'apparence.",
+          "Il n'y a pas d'achat en argent réel dans le jeu selon le champ des achats, donc chaque élément du marché tient derrière un nombre d'étoiles et non derrière un paiement."
+        ]
+      },
+      {
+        "h2": "Trois difficultés",
+        "p": [
+          "Le mode classique a trois réglages : Rookie, Pro et Expert, destinés au débutant comme au joueur aguerri.",
+          "Trois difficultés avec trente étoiles chacune veut dire que finir un niveau une fois ne suffit pas à tout récolter."
+        ]
+      },
+      {
+        "h2": "Le mode Endless et le classement",
+        "p": [
+          "En mode Endless, vous rivalisez sur le tableau mondial, donc la comparaison se fait par les chiffres et non face à face.",
+          "C'est pourquoi le jeu n'a pas besoin de jeu en ligne pour être compétitif : le tableau suffit, et la confrontation directe reste locale."
+        ]
+      },
+      {
+        "h2": "Le marché et la personnalisation",
+        "p": [
+          "Au marché, les étoiles achètent une apparence de flèche spéciale, ou des apparences et des traînées en trois dimensions.",
+          "Ce sont les étoiles que le marché prend, et le skin de flèche spécial trône au sommet de ce qu'il vend, à côté de skins et de traînées faits pour la troisième dimension."
+        ]
+      },
+      {
+        "h2": "Deux joueurs et un classement",
+        "p": [
+          "Le multijoueur de cette version est local uniquement : deux joueurs sur un appareil avec deux touches séparées.",
+          "L'éditeur dit clairement qu'il n'y a pas de jeu en ligne, et que la compétition mondiale se trouve dans le classement du mode Endless."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Premier joueur : W, le clic gauche ou Space. Second joueur : la flèche haut.",
+          "Sur téléphone, on touche n'importe où sur l'écran pour sauter, ce qui laisse la place au pouce sans chercher un bouton."
+        ]
+      },
+      {
+        "h2": "L'interface en arabe",
+        "p": [
+          "Le jeu prend en charge huit langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le polonais, le portugais, le russe et le turc.",
+          "À dire clairement : l'interface de Geometry Vibes 3D elle même est disponible en arabe, donc les menus et les consignes s'affichent dans la langue du lecteur."
+        ]
+      },
+      {
+        "h2": "Téléphone et achats",
+        "p": [
+          "L'éditeur annonce le jeu prêt pour Android, iOS et ordinateur, et le dit optimisé pour le mobile avec des commandes tactiles fluides.",
+          "L'écran est en paysage uniquement, et il n'y a pas d'achats intégrés, donc tout ce qui est au marché s'ouvre avec des étoiles."
+        ]
+      },
+      {
+        "h2": "Conseils pour débuter",
+        "p": [
+          "Commencez en Rookie et récoltez ses trente étoiles avant de passer en Pro, car les étoiles sont la monnaie du marché.",
+          "N'essayez pas les trois étoiles en une seule tentative : certaines demandent un trajet différent de celui qui survit simplement.",
+          "En mode Endless, ne combattez pas le tableau dès le premier essai, car la vitesse monte seule et il faut d'abord le rythme."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "Il convient à qui aime les jeux de timing rapides, et à qui veut récolter des étoiles à son rythme sur trois difficultés.",
+          "Il ne convient pas à qui veut jouer en ligne avec d'autres, car l'éditeur dit clairement que le multijoueur ici est local uniquement."
+        ]
+      },
+      {
+        "h2": "Avant de commencer",
+        "p": [
+          "Geometry Vibes 3D garde la règle d'une seule touche et met quatre-vingt-dix étoiles devant elle : trois dans chaque niveau classique, trente par difficulté.",
+          "Rookie, Pro et Expert changent ce que le même couloir exige, et le mode deux joueurs reste sur un clavier."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "The stars",
-    "p": [
-     "The classic mode gives three stars per level, and they add up to ninety across all levels and difficulties, which is thirty stars for each difficulty.",
-     "The stars are not just a badge: the publisher makes them the currency that opens items in the market.",
-     "Anyone who wants every star has to play a level three times on three difficulties, and that is the real loop of the game."
+  },
+  "faq": {
+    "en": [
+      [
+        "Is Geometry Vibes 3D free?",
+        "Geometry Vibes 3D plays in the browser, and the publisher states there are no in-game purchases."
+      ],
+      [
+        "Does it support Arabic?",
+        "Yes, Arabic (ar-EG) is one of eight languages, and the interface itself is available in it."
+      ],
+      [
+        "How many stars are there?",
+        "90: three per level, and thirty for each difficulty."
+      ],
+      [
+        "What are the difficulties?",
+        "Rookie, Pro and Expert in the classic mode."
+      ],
+      [
+        "Is there online play?",
+        "No, multiplayer is local for two players, and the global competition is the Endless mode leaderboard."
+      ],
+      [
+        "Does Geometry Vibes 3D work on a phone?",
+        "Yes, it is listed for Android and iOS, a tap anywhere jumps, and the screen is landscape."
+      ]
+    ],
+    "fr": [
+      [
+        "Geometry Vibes 3D est-il gratuit ?",
+        "Geometry Vibes 3D se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+      ],
+      [
+        "Prend-il en charge l'arabe ?",
+        "Oui, l'arabe (ar-EG) fait partie des huit langues, et l'interface elle même est disponible dans cette langue."
+      ],
+      [
+        "Combien y a-t-il d'étoiles ?",
+        "90 : trois par niveau, et trente pour chaque difficulté."
+      ],
+      [
+        "Quelles sont les difficultés ?",
+        "Rookie, Pro et Expert dans le mode classique."
+      ],
+      [
+        "Y a-t-il du jeu en ligne ?",
+        "Non, le multijoueur est local à deux, et la compétition mondiale est le classement du mode Endless."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, il est annoncé pour Android et iOS, un toucher n'importe où fait sauter, et l'écran est en paysage."
+      ]
     ]
-   },
-   {
-    "h2": "Stars as currency",
-    "p": [
-     "Stars are collected in play and spent in the market, which makes mastery itself the thing that opens the look.",
-     "There is no real money purchase in the game according to the purchases field, so every item in the market sits behind a number of stars rather than a payment."
-    ]
-   },
-   {
-    "h2": "Three difficulties",
-    "p": [
-     "The classic mode has three settings: Rookie, Pro and Expert, aimed at the beginner and the practised player alike.",
-     "Three difficulties with thirty stars each means finishing a level once is not enough to collect them all."
-    ]
-   },
-   {
-    "h2": "Endless mode and the leaderboard",
-    "p": [
-     "In Endless mode you compete on the global board, so the comparison here is by numbers rather than face to face.",
-     "That is why the game does not need online play to be competitive: the board is enough, and direct competition stays local."
-    ]
-   },
-   {
-    "h2": "The market and customisation",
-    "p": [
-     "In the market, stars buy a special arrow skin, or three dimensional skins and trails.",
-     "Stars are what the market takes, and the special arrow skin sits at the top of what it sells, beside skins and trails built for the third dimension."
-    ]
-   },
-   {
-    "h2": "Two players and a leaderboard",
-    "p": [
-     "Multiplayer in this release is local only: two players on one device with two separate keys.",
-     "The publisher says plainly that there is no online play, and that the global competition lives on the Endless mode leaderboard."
-    ]
-   },
-   {
-    "h2": "Controls",
-    "p": [
-     "First player: W, the left click or Space. Second player: the up arrow.",
-     "On a phone you tap anywhere on the screen to jump. Not one key in Geometry Vibes 3D was tried."
-    ]
-   },
-   {
-    "h2": "The Arabic interface",
-    "p": [
-     "The game supports eight languages, including Arabic (ar-EG), English, German, Spanish, Polish, Portuguese, Russian and Turkish.",
-     "Worth stating plainly: Geometry Vibes 3D's own interface is available in Arabic, not only the page you are reading, so the menus and instructions appear in the reader's language."
-    ]
-   },
-   {
-    "h2": "Phone and purchases",
-    "p": [
-     "The publisher marks the game ready for Android, iOS and desktop, and says it is optimised for mobile with smooth touch controls.",
-     "The screen is landscape only, and there are no in-game purchases, so everything in the market opens with stars."
-    ]
-   },
-   {
-    "h2": "Tips for a beginner",
-    "p": [
-     "Start on Rookie and collect its thirty stars before moving to Pro, because the stars are the market currency.",
-     "Do not try for all three stars in one attempt: some of them need a different route from the route that merely survives.",
-     "In Endless mode do not fight the board on your first try, because the speed rises on its own and you need the rhythm first."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "It suits anyone who likes fast timing games, and anyone who wants to collect stars at their own pace across three difficulties.",
-     "It does not suit someone who wants to play with others online, because the publisher says plainly that multiplayer here is local only."
-    ]
-   },
-   {
-    "h2": "Before you start",
-    "p": [
-     "Geometry Vibes 3D keeps the one button rule and puts ninety stars in front of it: three in each classic level, thirty for each of the three difficulties.",
-     "Rookie, Pro and Expert change how much the same corridor asks of you, and the two player mode stays on one keyboard rather than on a network."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Geometry Vibes 3D",
-    "p": [
-     "Geometry Vibes 3D est une version en trois dimensions du jeu de flèche : les niveaux sont entièrement redessinés et l'allure change, mais la base reste la même, la réaction et le rythme.",
-     "L'éditeur le classe en arcade, deux joueurs et 3D, et son étiquette principale est la personnalisation."
-    ]
-   },
-   {
-    "h2": "Ce que change la troisième dimension",
-    "p": [
-     "L'original était plat, et cette version construit les niveaux en trois dimensions. L'éditeur décrit le résultat comme une élévation de la réaction et du rythme vers de nouvelles dimensions."
-    ]
-   },
-   {
-    "h2": "Les étoiles",
-    "p": [
-     "Le mode classique donne trois étoiles par niveau, et elles font quatre-vingt-dix au total sur tous les niveaux et difficultés, soit trente étoiles par difficulté.",
-     "Les étoiles ne sont pas qu'un insigne : l'éditeur en fait la monnaie qui ouvre les éléments du marché.",
-     "Qui veut toutes les étoiles doit rejouer un niveau trois fois sur trois difficultés, et c'est là la vraie boucle du jeu."
-    ]
-   },
-   {
-    "h2": "Les étoiles comme monnaie",
-    "p": [
-     "Les étoiles se ramassent en jouant et se dépensent au marché, ce qui fait de la maîtrise elle même ce qui ouvre l'apparence.",
-     "Il n'y a pas d'achat en argent réel dans le jeu selon le champ des achats, donc chaque élément du marché tient derrière un nombre d'étoiles et non derrière un paiement."
-    ]
-   },
-   {
-    "h2": "Trois difficultés",
-    "p": [
-     "Le mode classique a trois réglages : Rookie, Pro et Expert, destinés au débutant comme au joueur aguerri.",
-     "Trois difficultés avec trente étoiles chacune veut dire que finir un niveau une fois ne suffit pas à tout récolter."
-    ]
-   },
-   {
-    "h2": "Le mode Endless et le classement",
-    "p": [
-     "En mode Endless, vous rivalisez sur le tableau mondial, donc la comparaison se fait par les chiffres et non face à face.",
-     "C'est pourquoi le jeu n'a pas besoin de jeu en ligne pour être compétitif : le tableau suffit, et la confrontation directe reste locale."
-    ]
-   },
-   {
-    "h2": "Le marché et la personnalisation",
-    "p": [
-     "Au marché, les étoiles achètent une apparence de flèche spéciale, ou des apparences et des traînées en trois dimensions.",
-     "Ce sont les étoiles que le marché prend, et le skin de flèche spécial trône au sommet de ce qu'il vend, à côté de skins et de traînées faits pour la troisième dimension."
-    ]
-   },
-   {
-    "h2": "Deux joueurs et un classement",
-    "p": [
-     "Le multijoueur de cette version est local uniquement : deux joueurs sur un appareil avec deux touches séparées.",
-     "L'éditeur dit clairement qu'il n'y a pas de jeu en ligne, et que la compétition mondiale se trouve dans le classement du mode Endless."
-    ]
-   },
-   {
-    "h2": "Les commandes",
-    "p": [
-     "Premier joueur : W, le clic gauche ou Space. Second joueur : la flèche haut.",
-     "Sur téléphone, on touche n'importe où sur l'écran pour sauter, ce qui laisse la place au pouce sans chercher un bouton."
-    ]
-   },
-   {
-    "h2": "L'interface en arabe",
-    "p": [
-     "Le jeu prend en charge huit langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le polonais, le portugais, le russe et le turc.",
-     "À dire clairement : l'interface de Geometry Vibes 3D elle même est disponible en arabe, et pas seulement la page que vous lisez, donc les menus et les consignes s'affichent dans la langue du lecteur."
-    ]
-   },
-   {
-    "h2": "Téléphone et achats",
-    "p": [
-     "L'éditeur annonce le jeu prêt pour Android, iOS et ordinateur, et le dit optimisé pour le mobile avec des commandes tactiles fluides.",
-     "L'écran est en paysage uniquement, et il n'y a pas d'achats intégrés, donc tout ce qui est au marché s'ouvre avec des étoiles."
-    ]
-   },
-   {
-    "h2": "Conseils pour débuter",
-    "p": [
-     "Commencez en Rookie et récoltez ses trente étoiles avant de passer en Pro, car les étoiles sont la monnaie du marché.",
-     "N'essayez pas les trois étoiles en une seule tentative : certaines demandent un trajet différent de celui qui survit simplement.",
-     "En mode Endless, ne combattez pas le tableau dès le premier essai, car la vitesse monte seule et il faut d'abord le rythme."
-    ]
-   },
-   {
-    "h2": "À qui il convient",
-    "p": [
-     "Il convient à qui aime les jeux de timing rapides, et à qui veut récolter des étoiles à son rythme sur trois difficultés.",
-     "Il ne convient pas à qui veut jouer en ligne avec d'autres, car l'éditeur dit clairement que le multijoueur ici est local uniquement."
-    ]
-   },
-   {
-    "h2": "Avant de commencer",
-    "p": [
-     "Geometry Vibes 3D garde la règle d'une seule touche et met quatre-vingt-dix étoiles devant elle : trois dans chaque niveau classique, trente par difficulté.",
-     "Rookie, Pro et Expert changent ce que le même couloir exige, et le mode deux joueurs reste sur un clavier."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "Is Geometry Vibes 3D free?",
-    "Geometry Vibes 3D plays in the browser, and the publisher states there are no in-game purchases."
-   ],
-   [
-    "Does it support Arabic?",
-    "Yes, Arabic (ar-EG) is one of eight languages, and the interface itself is available in it."
-   ],
-   [
-    "How many stars are there?",
-    "90: three per level, and thirty for each difficulty."
-   ],
-   [
-    "What are the difficulties?",
-    "Rookie, Pro and Expert in the classic mode."
-   ],
-   [
-    "Is there online play?",
-    "No, multiplayer is local for two players, and the global competition is the Endless mode leaderboard."
-   ],
-   [
-    "Does Geometry Vibes 3D work on a phone?",
-    "Yes, it is listed for Android and iOS, a tap anywhere jumps, and the screen is landscape."
-   ]
-  ],
-  "fr": [
-   [
-    "Geometry Vibes 3D est-il gratuit ?",
-    "Geometry Vibes 3D se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
-   ],
-   [
-    "Prend-il en charge l'arabe ?",
-    "Oui, l'arabe (ar-EG) fait partie des huit langues, et l'interface elle même est disponible dans cette langue."
-   ],
-   [
-    "Combien y a-t-il d'étoiles ?",
-    "90 : trois par niveau, et trente pour chaque difficulté."
-   ],
-   [
-    "Quelles sont les difficultés ?",
-    "Rookie, Pro et Expert dans le mode classique."
-   ],
-   [
-    "Y a-t-il du jeu en ligne ?",
-    "Non, le multijoueur est local à deux, et la compétition mondiale est le classement du mode Endless."
-   ],
-   [
-    "Fonctionne-t-il sur téléphone ?",
-    "Oui, il est annoncé pour Android et iOS, un toucher n'importe où fait sauter, et l'écran est en paysage."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record (games.json): 3D Geometry Vibes, 3 collectible stars per Classic level, 90 total (30 per difficulty), Market spends stars on a special arrow skin plus 3D skins and trails, Endless Mode leaderboard, difficulty modes Rookie/Pro/Expert, local 2-Player Mode only (no online multiplayer), mobile optimised touch (tap anywhere to jump), controls P1 W/left click/Space and P2 Up arrow, 8 languages incl ar-EG (interface in Arabic), landscape only, Android/iOS/Desktop, no in-game purchases. Not played by me; page says so."
+  },
+  "notes": "Playgama catalogue record (games.json): 3D Geometry Vibes, 3 collectible stars per Classic level, 90 total (30 per difficulty), Market spends stars on a special arrow skin plus 3D skins and trails, Endless Mode leaderboard, difficulty modes Rookie/Pro/Expert, local 2-Player Mode only (no online multiplayer), mobile optimised touch (tap anywhere to jump), controls P1 W/left click/Space and P2 Up arrow, 8 languages incl ar-EG (interface in Arabic), landscape only, Android/iOS/Desktop, no in-game purchases. Not played by me; page says so."
 }

@@ -1,328 +1,306 @@
 {
- "slug": "hedgies",
- "name": "Hedgies",
- "publisher": "Playgama",
- "category": "Simulation",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Hedgies is a cosy farm simulation: one hedgehog takes an abandoned plot in the valley and turns it into a working homestead, growing crops, crafting goods and learning cooking and fishing.",
-  "fr": "Hedgies est une simulation de ferme douillette : un hérisson reprend une parcelle abandonnée dans la vallée et en fait une ferme qui tourne, avec cultures, artisanat, cuisine et pêche."
- },
- "controls": {
-  "en": [
-   "One player, played with the mouse or a finger on the screen",
-   "Grow crops, craft goods and take up skills such as cooking and fishing",
-   "The record describes no further key list; the game is free with optional purchases",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
-  ],
-  "fr": [
-   "Un seul joueur, à la souris ou au doigt sur l'écran",
-   "Cultivez, fabriquez des produits et apprenez des compétences comme la cuisine et la pêche",
-   "Le dossier ne donne pas d'autre liste de touches ; le jeu est gratuit avec des achats facultatifs",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Hedgies: one hedgehog, one valley",
-   "description": "A cosy farm simulation: a hedgehog turns an abandoned plot into a homestead, with crops, crafting, cooking and fishing, free with optional purchases."
+  "slug": "hedgies",
+  "name": "Hedgies",
+  "publisher": "Playgama",
+  "category": "Simulation",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Hedgies is a cosy farm simulation: one hedgehog takes an abandoned plot in the valley and turns it into a working homestead, growing crops, crafting goods and learning cooking and fishing.",
+    "fr": "Hedgies est une simulation de ferme douillette : un hérisson reprend une parcelle abandonnée dans la vallée et en fait une ferme qui tourne, avec cultures, artisanat, cuisine et pêche."
   },
-  "fr": {
-   "title": "Hedgies : un hérisson, une vallée",
-   "description": "Simulation de ferme douillette : un hérisson transforme une parcelle abandonnée en ferme, avec cultures, artisanat, cuisine et pêche."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What the game is",
-    "p": [
-     "A farm simulation built on one hedgehog and one abandoned plot of land.",
-     "The hedgehog turns the place into a working farm, and the valley around it into a community.",
-     "The record files it under simulation, farm, management, animals and cosy games, and the rating is 4.7 from 8994 votes."
+  "controls": {
+    "en": [
+      "One player, played with the mouse or a finger on the screen",
+      "Grow crops, craft goods and take up skills such as cooking and fishing"
+    ],
+    "fr": [
+      "Un seul joueur, à la souris ou au doigt sur l'écran",
+      "Cultivez, fabriquez des produits et apprenez des compétences comme la cuisine et la pêche"
     ]
-   },
-   {
-    "h2": "The work",
-    "p": [
-     "Three kinds of work are named: growing crops, crafting goods and taking up skills.",
-     "Cooking and fishing are the two skills the record calls out.",
-     "So the farm is not only fields: it is also a kitchen and a riverbank."
+  },
+  "meta": {
+    "en": {
+      "title": "Hedgies: one hedgehog, one valley",
+      "description": "A cosy farm simulation: a hedgehog turns an abandoned plot into a homestead, with crops, crafting, cooking and fishing, free with optional purchases."
+    },
+    "fr": {
+      "title": "Hedgies : un hérisson, une vallée",
+      "description": "Simulation de ferme douillette : un hérisson transforme une parcelle abandonnée en ferme, avec cultures, artisanat, cuisine et pêche."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What the game is",
+        "p": [
+          "A farm simulation built on one hedgehog and one abandoned plot of land.",
+          "The hedgehog turns the place into a working farm, and the valley around it into a community.",
+          "It is filed under simulation, farm, management, animals and cosy games, and the rating is 4.7 from 8994 votes."
+        ]
+      },
+      {
+        "h2": "The work",
+        "p": [
+          "Three kinds of work are named: growing crops, crafting goods and taking up skills.",
+          "Cooking and fishing are the two skills named.",
+          "So the farm is not only fields: it is also a kitchen and a riverbank."
+        ]
+      },
+      {
+        "h2": "The hedgehog",
+        "p": [
+          "The description gives the animal a character: hedgies are described as good cooks, fishermen and craftsmen, and famously hospitable.",
+          "That is the tone of the game rather than a mechanic, and it explains why the valley is the point.",
+          "You are not running a business so much as furnishing a place for others."
+        ]
+      },
+      {
+        "h2": "The valley",
+        "p": [
+          "The stated aim is to contribute to the beautification of the valley.",
+          "That makes the game a before-and-after: a desolate household on a plot of land becomes a bustling farm.",
+          "Progress is therefore visible in the place itself, not only in a number."
+        ]
+      },
+      {
+        "h2": "What it costs",
+        "p": [
+          "In-game purchases are listed, so this is free to play with optional purchases.",
+          "The game can be started without paying anything."
+        ]
+      },
+      {
+        "h2": "One player",
+        "p": [
+          "It is tagged as a single-player game with building and resource management.",
+          "That means the loop is yours alone: no lobby, no waiting for anyone, and no match to keep up with.",
+          "It suits a session that can be left and picked up again."
+        ]
+      },
+      {
+        "h2": "The look",
+        "p": [
+          "The art is bright and cartoon-like, with animal characters rather than people.",
+          "A sunny farm with a rabbit, a hedgehog and a beaver in the key art sets the tone before the game opens.",
+          "That look is why the cosy label fits."
+        ]
+      },
+      {
+        "h2": "Screen and languages",
+        "p": [
+          "The game is played in landscape on iOS, Android and desktop.",
+          "One language is declared, English.",
+          "Arabic is not among the languages, so the menus open in English."
+        ]
+      },
+      {
+        "h2": "How a farm game holds attention",
+        "p": [
+          "A farm simulation works on a short loop and a long one: water and harvest today, build the homestead over weeks.",
+          "Crafting sits between the two, since it turns what you grow into something worth more."
+        ]
+      },
+      {
+        "h2": "Tips for the first days",
+        "p": [
+          "Start with the crops, since they are the base of everything else and the cheapest thing to repeat.",
+          "Take up cooking as soon as it opens, because it turns a harvest into a product.",
+          "Leave fishing for a pause in the farming rather than for a first day."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "Anyone who likes a slow farm game with an animal in charge.",
+          "It suits a player who wants something to return to for ten minutes at a time.",
+          "It does not suit a player who wants action, competition or a story with dialogue."
+        ]
+      },
+      {
+        "h2": "The farm",
+        "p": [
+          "Crops come first in a farm game, and they are the cheapest thing to repeat: seed, water, wait, harvest.",
+          "Crafting is the second step, and it is where a harvest turns into something worth more than the field it came from."
+        ]
+      },
+      {
+        "h2": "A session on the farm",
+        "p": [
+          "A session here is short: collect what grew, start the next round of crops, put one thing through the kitchen.",
+          "The long work is the homestead itself, and it moves only when the short loop runs often.",
+          "That is the shape of the genre, and it is why the game is described as cosy rather than busy."
+        ]
+      },
+      {
+        "h2": "The animal in charge",
+        "p": [
+          "A hedgehog is an odd choice for a farm manager, and that is the charm: the smallest animal in the valley is the one doing all of it."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est le jeu",
+        "p": [
+          "Une simulation de ferme bâtie sur un hérisson et une parcelle abandonnée.",
+          "Le hérisson transforme l'endroit en ferme qui tourne, et la vallée autour en communauté.",
+          "Il est classé en simulation, ferme, gestion, animaux et jeux douillets, et la note est de 4,7 sur 8994 votes."
+        ]
+      },
+      {
+        "h2": "Le travail",
+        "p": [
+          "Trois sortes de travail sont nommées : cultiver, fabriquer des produits et apprendre des compétences.",
+          "La cuisine et la pêche sont les deux compétences mises en avant.",
+          "La ferme n'est donc pas faite que de champs : c'est aussi une cuisine et une rive."
+        ]
+      },
+      {
+        "h2": "Le hérisson",
+        "p": [
+          "La description donne un caractère à l'animal : les hérissons sont décrits comme bons cuisiniers, pêcheurs et artisans, et fameusement hospitaliers.",
+          "C'est le ton du jeu plus qu'une mécanique, et cela explique pourquoi la vallée est le vrai sujet.",
+          "On ne tient pas un commerce autant qu'on meuble un endroit pour les autres."
+        ]
+      },
+      {
+        "h2": "La vallée",
+        "p": [
+          "Le but annoncé est de contribuer à l'embellissement de la vallée.",
+          "Le jeu est donc un avant-après : un foyer désolé sur une parcelle devient une ferme animée.",
+          "Le progrès se voit dans le lieu lui-même, et pas seulement dans un chiffre."
+        ]
+      },
+      {
+        "h2": "Ce qu'il coûte",
+        "p": [
+          "Des achats intégrés sont listés : le jeu est donc gratuit avec des achats facultatifs.",
+          "Le jeu se commence sans rien payer."
+        ]
+      },
+      {
+        "h2": "Un seul joueur",
+        "p": [
+          "Il est étiqueté comme jeu solo avec construction et gestion de ressources.",
+          "La boucle est donc la vôtre seule : pas de salle d'attente, personne à attendre, aucune partie à suivre.",
+          "Cela convient à une séance que l'on quitte et reprend."
+        ]
+      },
+      {
+        "h2": "L'allure",
+        "p": [
+          "Le dessin est clair et cartoon, avec des animaux plutôt que des personnes.",
+          "Une ferme ensoleillée avec un lapin, un hérisson et un castor sur l'image de couverture donne le ton avant l'ouverture.",
+          "C'est ce qui justifie l'étiquette douillette."
+        ]
+      },
+      {
+        "h2": "Écran et langues",
+        "p": [
+          "Le jeu se joue en paysage sur iOS, Android et ordinateur.",
+          "Une langue est déclarée, l'anglais.",
+          "L'arabe n'en fait pas partie, les menus s'ouvrent donc en anglais."
+        ]
+      },
+      {
+        "h2": "Comment un jeu de ferme retient",
+        "p": [
+          "Une simulation de ferme travaille sur deux boucles : arroser et récolter aujourd'hui, bâtir la ferme sur des semaines.",
+          "L'artisanat se place entre les deux, puisqu'il transforme ce qu'on cultive en quelque chose qui vaut plus."
+        ]
+      },
+      {
+        "h2": "Conseils pour les premiers jours",
+        "p": [
+          "Commencez par les cultures, elles sont la base du reste et la chose la moins chère à répéter.",
+          "Prenez la cuisine dès qu'elle s'ouvre, car elle transforme une récolte en produit.",
+          "Gardez la pêche pour une pause dans la ferme plutôt que pour un premier jour."
+        ]
+      },
+      {
+        "h2": "À qui cela convient",
+        "p": [
+          "À qui aime une ferme lente avec un animal aux commandes.",
+          "Cela convient à qui veut quelque chose à retrouver dix minutes à la fois.",
+          "Pas à qui cherche de l'action, de la compétition ou une histoire avec des dialogues."
+        ]
+      },
+      {
+        "h2": "La ferme",
+        "p": [
+          "Les cultures viennent d'abord dans un jeu de ferme, et c'est la chose la moins chère à répéter : semer, arroser, attendre, récolter.",
+          "L'artisanat est la deuxième étape, et c'est là qu'une récolte devient quelque chose qui vaut plus que le champ d'où elle vient."
+        ]
+      },
+      {
+        "h2": "Une séance à la ferme",
+        "p": [
+          "Une séance ici est courte : ramasser ce qui a poussé, lancer la tournée suivante, passer une chose par la cuisine.",
+          "Le travail long, c'est la ferme elle-même, et elle n'avance que si la boucle courte tourne souvent.",
+          "C'est la forme du genre, et c'est pourquoi le jeu est décrit comme douillet plutôt que chargé."
+        ]
+      },
+      {
+        "h2": "L'animal aux commandes",
+        "p": [
+          "Un hérisson est un choix étrange pour diriger une ferme, et c'est le charme : le plus petit animal de la vallée est celui qui fait tout."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "The hedgehog",
-    "p": [
-     "The description gives the animal a character: hedgies are described as good cooks, fishermen and craftsmen, and famously hospitable.",
-     "That is the tone of the game rather than a mechanic, and it explains why the valley is the point.",
-     "You are not running a business so much as furnishing a place for others."
+  },
+  "faq": {
+    "en": [
+      [
+        "What do I do in it?",
+        "Grow crops, craft goods, and learn skills such as cooking and fishing, to bring a valley back to life."
+      ],
+      [
+        "Is it free?",
+        "It is free to play with optional purchases."
+      ],
+      [
+        "Can I play with someone else?",
+        "No, it is tagged as a single-player game."
+      ],
+      [
+        "What is the rating?",
+        "4.7 from 8994 votes in the Playgama record."
+      ],
+      [
+        "Who made it?",
+        "RedSpell is the developer."
+      ],
+      [
+        "Is there an Arabic interface?",
+        "No, English is the one language it declares."
+      ]
+    ],
+    "fr": [
+      [
+        "Que fait-on ?",
+        "Cultiver, fabriquer des produits et apprendre des compétences comme la cuisine et la pêche, pour faire revivre une vallée."
+      ],
+      [
+        "Est-il gratuit ?",
+        "Il est gratuit avec des achats facultatifs."
+      ],
+      [
+        "Peut-on jouer à deux ?",
+        "Non, il est étiqueté comme jeu solo."
+      ],
+      [
+        "Quelle note ?",
+        "4,7 sur 8994 votes au dossier Playgama."
+      ],
+      [
+        "Qui l'a fait ?",
+        "RedSpell est le développeur."
+      ],
+      [
+        "Y a-t-il une interface arabe ?",
+        "Non, l'anglais est la seule langue déclarée."
+      ]
     ]
-   },
-   {
-    "h2": "The valley",
-    "p": [
-     "The stated aim is to contribute to the beautification of the valley.",
-     "That makes the game a before-and-after: a desolate household on a plot of land becomes a bustling farm.",
-     "Progress is therefore visible in the place itself, not only in a number."
-    ]
-   },
-   {
-    "h2": "What it costs",
-    "p": [
-     "The record lists in-game purchases, so this is free to play with optional purchases.",
-     "We report that as written and add nothing about what a purchase contains.",
-     "The game can be started without paying anything."
-    ]
-   },
-   {
-    "h2": "One player",
-    "p": [
-     "The record tags it as a single-player game with building and resource management.",
-     "That means the loop is yours alone: no lobby, no waiting for anyone, and no match to keep up with.",
-     "It suits a session that can be left and picked up again."
-    ]
-   },
-   {
-    "h2": "The look",
-    "p": [
-     "The art is bright and cartoon-like, with animal characters rather than people.",
-     "A sunny farm with a rabbit, a hedgehog and a beaver in the key art sets the tone before the game opens.",
-     "That look is what the cosy label is doing in the record."
-    ]
-   },
-   {
-    "h2": "Screen and languages",
-    "p": [
-     "The game is played in landscape on iOS, Android and desktop.",
-     "One language is declared, English.",
-     "Arabic is not among the languages, so the menus open in English."
-    ]
-   },
-   {
-    "h2": "How a farm game holds attention",
-    "p": [
-     "A farm simulation works on a short loop and a long one: water and harvest today, build the homestead over weeks.",
-     "Crafting sits between the two, since it turns what you grow into something worth more."
-    ]
-   },
-   {
-    "h2": "Tips for the first days",
-    "p": [
-     "Start with the crops, since they are the base of everything else and the cheapest thing to repeat.",
-     "Take up cooking as soon as it opens, because it turns a harvest into a product.",
-     "Leave fishing for a pause in the farming rather than for a first day."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "Anyone who likes a slow farm game with an animal in charge.",
-     "It suits a player who wants something to return to for ten minutes at a time.",
-     "It does not suit a player who wants action, competition or a story with dialogue."
-    ]
-   },
-   {
-    "h2": "Where this page comes from",
-    "p": [
-     "The facts here follow the game's Playgama record, which carries the description, the skill list, the categories, the language list, the rating and the purchase field.",
-     "Its look comes from the images published on the game's page.",
-     "No farm was run before this page was written."
-    ]
-   },
-   {
-    "h2": "The farm",
-    "p": [
-     "Crops come first in a farm game, and they are the cheapest thing to repeat: seed, water, wait, harvest.",
-     "Crafting is the second step, and it is where a harvest turns into something worth more than the field it came from."
-    ]
-   },
-   {
-    "h2": "A session on the farm",
-    "p": [
-     "A session here is short: collect what grew, start the next round of crops, put one thing through the kitchen.",
-     "The long work is the homestead itself, and it moves only when the short loop runs often.",
-     "That is the shape of the genre, and it is why the game is described as cosy rather than busy."
-    ]
-   },
-   {
-    "h2": "The animal in charge",
-    "p": [
-     "A hedgehog is an odd choice for a farm manager, and that is the charm: the smallest animal in the valley is the one doing all of it."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est le jeu",
-    "p": [
-     "Une simulation de ferme bâtie sur un hérisson et une parcelle abandonnée.",
-     "Le hérisson transforme l'endroit en ferme qui tourne, et la vallée autour en communauté.",
-     "Le dossier le classe en simulation, ferme, gestion, animaux et jeux douillets, et la note est de 4,7 sur 8994 votes."
-    ]
-   },
-   {
-    "h2": "Le travail",
-    "p": [
-     "Trois sortes de travail sont nommées : cultiver, fabriquer des produits et apprendre des compétences.",
-     "La cuisine et la pêche sont les deux compétences que le dossier met en avant.",
-     "La ferme n'est donc pas faite que de champs : c'est aussi une cuisine et une rive."
-    ]
-   },
-   {
-    "h2": "Le hérisson",
-    "p": [
-     "La description donne un caractère à l'animal : les hérissons sont décrits comme bons cuisiniers, pêcheurs et artisans, et fameusement hospitaliers.",
-     "C'est le ton du jeu plus qu'une mécanique, et cela explique pourquoi la vallée est le vrai sujet.",
-     "On ne tient pas un commerce autant qu'on meuble un endroit pour les autres."
-    ]
-   },
-   {
-    "h2": "La vallée",
-    "p": [
-     "Le but annoncé est de contribuer à l'embellissement de la vallée.",
-     "Le jeu est donc un avant-après : un foyer désolé sur une parcelle devient une ferme animée.",
-     "Le progrès se voit dans le lieu lui-même, et pas seulement dans un chiffre."
-    ]
-   },
-   {
-    "h2": "Ce qu'il coûte",
-    "p": [
-     "Le dossier liste des achats intégrés : le jeu est donc gratuit avec des achats facultatifs.",
-     "Nous le rapportons tel quel sans rien ajouter sur le contenu d'un achat.",
-     "Le jeu se commence sans rien payer."
-    ]
-   },
-   {
-    "h2": "Un seul joueur",
-    "p": [
-     "Le dossier l'étiquette comme jeu solo avec construction et gestion de ressources.",
-     "La boucle est donc la vôtre seule : pas de salle d'attente, personne à attendre, aucune partie à suivre.",
-     "Cela convient à une séance que l'on quitte et reprend."
-    ]
-   },
-   {
-    "h2": "L'allure",
-    "p": [
-     "Le dessin est clair et cartoon, avec des animaux plutôt que des personnes.",
-     "Une ferme ensoleillée avec un lapin, un hérisson et un castor sur l'image de couverture donne le ton avant l'ouverture.",
-     "C'est ce que l'étiquette douillette fait dans le dossier."
-    ]
-   },
-   {
-    "h2": "Écran et langues",
-    "p": [
-     "Le jeu se joue en paysage sur iOS, Android et ordinateur.",
-     "Une langue est déclarée, l'anglais.",
-     "L'arabe n'en fait pas partie, les menus s'ouvrent donc en anglais."
-    ]
-   },
-   {
-    "h2": "Comment un jeu de ferme retient",
-    "p": [
-     "Une simulation de ferme travaille sur deux boucles : arroser et récolter aujourd'hui, bâtir la ferme sur des semaines.",
-     "L'artisanat se place entre les deux, puisqu'il transforme ce qu'on cultive en quelque chose qui vaut plus."
-    ]
-   },
-   {
-    "h2": "Conseils pour les premiers jours",
-    "p": [
-     "Commencez par les cultures, elles sont la base du reste et la chose la moins chère à répéter.",
-     "Prenez la cuisine dès qu'elle s'ouvre, car elle transforme une récolte en produit.",
-     "Gardez la pêche pour une pause dans la ferme plutôt que pour un premier jour."
-    ]
-   },
-   {
-    "h2": "À qui cela convient",
-    "p": [
-     "À qui aime une ferme lente avec un animal aux commandes.",
-     "Cela convient à qui veut quelque chose à retrouver dix minutes à la fois.",
-     "Pas à qui cherche de l'action, de la compétition ou une histoire avec des dialogues."
-    ]
-   },
-   {
-    "h2": "D'où vient cette page",
-    "p": [
-     "Les faits ici suivent le dossier Playgama du jeu, qui porte la description, la liste des compétences, les catégories, la liste des langues, la note et le champ des achats.",
-     "Son allure vient des images publiées sur la page du jeu.",
-     "Aucune ferme n'a été tenue avant d'écrire cette page."
-    ]
-   },
-   {
-    "h2": "La ferme",
-    "p": [
-     "Les cultures viennent d'abord dans un jeu de ferme, et c'est la chose la moins chère à répéter : semer, arroser, attendre, récolter.",
-     "L'artisanat est la deuxième étape, et c'est là qu'une récolte devient quelque chose qui vaut plus que le champ d'où elle vient."
-    ]
-   },
-   {
-    "h2": "Une séance à la ferme",
-    "p": [
-     "Une séance ici est courte : ramasser ce qui a poussé, lancer la tournée suivante, passer une chose par la cuisine.",
-     "Le travail long, c'est la ferme elle-même, et elle n'avance que si la boucle courte tourne souvent.",
-     "C'est la forme du genre, et c'est pourquoi le jeu est décrit comme douillet plutôt que chargé."
-    ]
-   },
-   {
-    "h2": "L'animal aux commandes",
-    "p": [
-     "Un hérisson est un choix étrange pour diriger une ferme, et c'est le charme : le plus petit animal de la vallée est celui qui fait tout."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "What do I do in it?",
-    "Grow crops, craft goods, and learn skills such as cooking and fishing, to bring a valley back to life."
-   ],
-   [
-    "Is it free?",
-    "It is free to play with optional purchases, which the record lists."
-   ],
-   [
-    "Can I play with someone else?",
-    "No, the record tags it as a single-player game."
-   ],
-   [
-    "What is the rating?",
-    "4.7 from 8994 votes in the Playgama record."
-   ],
-   [
-    "Who made it?",
-    "RedSpell is the developer named in the record."
-   ],
-   [
-    "Is there an Arabic interface?",
-    "No, English is the one language it declares."
-   ]
-  ],
-  "fr": [
-   [
-    "Que fait-on ?",
-    "Cultiver, fabriquer des produits et apprendre des compétences comme la cuisine et la pêche, pour faire revivre une vallée."
-   ],
-   [
-    "Est-il gratuit ?",
-    "Il est gratuit avec des achats facultatifs, que le dossier liste."
-   ],
-   [
-    "Peut-on jouer à deux ?",
-    "Non, le dossier l'étiquette comme jeu solo."
-   ],
-   [
-    "Quelle note ?",
-    "4,7 sur 8994 votes au dossier Playgama."
-   ],
-   [
-    "Qui l'a fait ?",
-    "RedSpell est le développeur nommé au dossier."
-   ],
-   [
-    "Y a-t-il une interface arabe ?",
-    "Non, l'anglais est la seule langue déclarée."
-   ]
-  ]
- },
- "notes": "EN and FR block for hedgies, from the Playgama record at https://playgama.com/api/v1/games/hedgies (id 106349): landscape, platforms ios/android/desktop, en-US only, hasInAppPurchases true, rating 4.7 from 8994, developer RedSpell, categories simulation/farm/management/cozy/animals, tags 1-player/building/resource-management. Facts from description (hedgehog turns an abandoned plot into a flourishing farm, hedgies as cooks, fishermen and craftsmen, beautification of the Valley) and how_to_play_text (grow crops, craft goods, master cooking and fishing, turn the valley into a lively community). Purchases stated as free with optional purchases. Art checked: cartoon hedgehog, rabbit and beaver on a sunny farm; one background cartoon animal in a green dress, no human figure."
+  },
+  "notes": "EN and FR block for hedgies, from the Playgama record at https://playgama.com/api/v1/games/hedgies (id 106349): landscape, platforms ios/android/desktop, en-US only, hasInAppPurchases true, rating 4.7 from 8994, developer RedSpell, categories simulation/farm/management/cozy/animals, tags 1-player/building/resource-management. Facts from description (hedgehog turns an abandoned plot into a flourishing farm, hedgies as cooks, fishermen and craftsmen, beautification of the Valley) and how_to_play_text (grow crops, craft goods, master cooking and fishing, turn the valley into a lively community). Purchases stated as free with optional purchases. Art checked: cartoon hedgehog, rabbit and beaver on a sunny farm; one background cartoon animal in a green dress, no human figure."
 }
