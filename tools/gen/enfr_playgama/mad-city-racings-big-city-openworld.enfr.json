@@ -1,0 +1,312 @@
+{
+ "slug": "mad-city-racings-big-city-openworld",
+ "name": "Mad City Racings",
+ "publisher": "Playgama",
+ "category": "Racing",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Mad City Racings is racing inside an open city: street races, drag runs and drift challenges, an engine-off mode where momentum is all you have, two large cities, and cars you rebuild from the engine up.",
+  "fr": "Mad City Racings est de la course dans une ville ouverte : courses de rue, departs arretes et defis de drift, un mode moteur coupe ou seul l'elan compte, deux grandes villes, et des voitures que l'on reconstruit piece par piece."
+ },
+ "controls": {
+  "en": [
+   "W accelerates, S brakes or reverses, and A and D steer",
+   "F fires the nitro, Space is the handbrake, C changes the camera, Esc opens the menu",
+   "The same scheme on a phone, with buttons drawn on the screen"
+  ],
+  "fr": [
+   "W accelere, S freine ou recule, et A et D dirigent",
+   "F declenche le nitro, Espace sert de frein a main, C change la camera, Echap ouvre le menu",
+   "Le meme schema sur telephone, avec des boutons dessines a l'ecran"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Mad City Racings: open city racing",
+   "description": "Open-city racing: street and drag races, drift trials and an engine-off mode that runs on momentum alone, across two cities and fully tuned cars."
+  },
+  "fr": {
+   "title": "Mad City Racings : course en ville ouverte",
+   "description": "Course en ville ouverte : rue, departs arretes, defis de drift et un mode moteur coupe qui tient a l'elan, dans deux villes et des voitures reglables."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Mad City Racings is",
+    "p": [
+     "A racing game set in an open city, mixing street racing, drag runs, drift trials and stunt work.",
+     "The publisher presents it as a phone racer first, though it also runs on a computer.",
+     "The store data files it under action, racing, arcade, skill and three-dimensional titles."
+    ]
+   },
+   {
+    "h2": "The modes",
+    "p": [
+     "The publisher counts a long list of modes: street race, drag, drift trials, checkpoints, stunt zones, smashing objects, engine-off, and free roam.",
+     "Each one measures something different, whether speed, accuracy or nerve.",
+     "The record does not spell out the rules of each mode, so we write no rules of our own."
+    ]
+   },
+   {
+    "h2": "Why an open city changes the race",
+    "p": [
+     "On a closed circuit you memorise the corners.",
+     "There is no single line everyone knows: there are shortcuts, slopes and jumps that were never drawn on a race map.",
+     "Knowledge becomes an advantage, and whoever explores between races gets ahead of whoever only drives."
+    ]
+   },
+   {
+    "h2": "The engine-off mode",
+    "p": [
+     "This mode works nothing like the rest.",
+     "The way down holds narrow platforms, jumps and drops, and a mistake sends you back to the start.",
+     "So the game asks for a different skill from speed: reading the slope before you reach it."
+    ]
+   },
+   {
+    "h2": "The open city",
+    "p": [
+     "Two large cities, holding secret areas, routes, jumps and challenges.",
+     "The map is not a backdrop for racing but a place to explore between runs.",
+     "The record gives neither the size of the cities nor how many routes there are, so we add no numbers."
+    ]
+   },
+   {
+    "h2": "Drifting as a discipline",
+    "p": [
+     "Here drifting is a mode of its own rather than a way of getting round a bend.",
+     "That means the car gets built for it, with suspension, gearbox and handling rather than a stronger engine alone.",
+     "Anyone who tunes for top speed arrives at the drift trials in a car that does not suit them."
+    ]
+   },
+   {
+    "h2": "Racing other people",
+    "p": [
+     "The game carries live racing with friends and other drivers: free-roam races, head-to-head duels, drift battles and drag.",
+     "Part of the game is therefore competitive by nature and not just a matter of improving your own times.",
+     "The record names no room size, so we state none."
+    ]
+   },
+   {
+    "h2": "Cars and tuning",
+    "p": [
+     "The publisher mentions dozens of cars: tuned Japanese models, supercars, American muscle, drift cars and one that flies.",
+     "Tuning reaches the engine, turbo, suspension, gearbox and handling, alongside neon and vinyls.",
+     "A car is built here rather than merely bought, and the build changes how it drives."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "One language is supported, English, and Arabic is not on the list.",
+     "On a phone the controls are buttons on the screen; on a computer they are the keys W, S, A, D, F and Space.",
+     "The screen stays landscape with no portrait mode, and the publisher's field records no purchases."
+    ]
+   },
+   {
+    "h2": "Your first race",
+    "p": [
+     "Hold the nitro at the start.",
+     "The handbrake on Space is a tool for turning sharply, not for stopping.",
+     "If you drop into engine-off, begin slower: too much momentum on a narrow platform means a fall rather than a stunt."
+    ]
+   },
+   {
+    "h2": "Choosing a car",
+    "p": [
+     "Do not start with the most expensive one. Start with the one whose weight you understand.",
+     "A light car slides sooner, a heavy one holds on longer, and the difference shows most in engine-off mode.",
+     "Tuning can change the character but not the foundation: a car you dislike in the first kilometre stays disliked after the build."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who wants free racing in a city rather than a closed circuit, and who enjoys building a car more than steering it.",
+     "It does not suit a player who needs an Arabic interface, or one after a realistic driving simulation with traffic law."
+    ]
+   },
+   {
+    "h2": "What separates it from ordinary racing",
+    "p": [
+     "The difference is not the number of cars or the top speed.",
+     "Whoever knows where a slope sits nearby cuts half the route, and whoever knows where a gap opens loses the car.",
+     "Skill here is measured by local knowledge as much as by control."
+    ]
+   },
+   {
+    "h2": "What we tried and what we did not",
+    "p": [
+     "We have not played Mad City Racings. Everything on the page comes from the publisher's description, its instructions and the store fields: the modes, engine-off, the two cities, the multiplayer, and the cars with their tuning.",
+     "We do not claim to have driven a car or finished a single race.",
+     "Where the record gives no count of routes or players, we left the space empty rather than guessed."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Mad City Racings",
+    "p": [
+     "Un jeu de course installe dans une ville ouverte, melant course de rue, departs arretes, defis de drift et figures.",
+     "L'editeur le presente d'abord comme un jeu de course pour telephone, meme s'il tourne aussi sur ordinateur.",
+     "Les donnees du magasin le classent en action, course, arcade, adresse et jeux en trois dimensions."
+    ]
+   },
+   {
+    "h2": "Les modes",
+    "p": [
+     "L'editeur en enumere une longue liste : course de rue, drag, defis de drift, points de controle, zones de figures, destruction d'objets, moteur coupe et promenade libre.",
+     "Chacun mesure autre chose, qu'il s'agisse de vitesse, de precision ou de cran."
+    ]
+   },
+   {
+    "h2": "Pourquoi une ville ouverte change la course",
+    "p": [
+     "Sur un circuit ferme, on apprend les virages par coeur.",
+     "Il n'y a pas une seule trajectoire connue de tous : il existe des raccourcis, des pentes et des sauts qui ne figurent sur aucune carte de course."
+    ]
+   },
+   {
+    "h2": "Le mode moteur coupe",
+    "p": [
+     "Ce mode ne ressemble a aucun autre.",
+     "Le parcours comporte des plateformes etroites, des sauts et des gouffres, et une erreur ramene au depart.",
+     "Le jeu demande donc une autre competence que la vitesse : lire la pente avant de l'atteindre."
+    ]
+   },
+   {
+    "h2": "La ville ouverte",
+    "p": [
+     "Deux grandes villes, avec des zones secretes, des trajets, des sauts et des defis.",
+     "La carte n'est pas un decor de course mais un lieu a parcourir entre deux tentatives.",
+     "Le dossier ne donne ni la surface des villes ni le nombre de trajets, donc nous n'ajoutons aucun chiffre."
+    ]
+   },
+   {
+    "h2": "Le drift comme discipline",
+    "p": [
+     "Ici, le drift est un mode a part entiere et non une facon de negocier un virage.",
+     "La voiture se construit donc pour cela : suspension, boite et tenue de route avant un moteur plus puissant.",
+     "Qui regle sa voiture pour la vitesse de pointe arrive aux epreuves de drift avec un vehicule inadapte."
+    ]
+   },
+   {
+    "h2": "Courir contre d'autres",
+    "p": [
+     "Le jeu propose des courses en direct avec des amis et d'autres pilotes : courses en promenade libre, duels, batailles de drift et drag.",
+     "Une partie du jeu est donc competitive par nature, et pas seulement une affaire de chronos personnels.",
+     "Le dossier ne cite aucune taille de salle, nous n'en annoncons pas."
+    ]
+   },
+   {
+    "h2": "Voitures et reglages",
+    "p": [
+     "L'editeur evoque des dizaines de voitures : modeles japonais prepares, supercars, muscle cars americaines, voitures de drift et une qui vole.",
+     "Les reglages touchent le moteur, le turbo, la suspension, la boite et la tenue de route, avec en plus les neons et les adhesifs."
+    ]
+   },
+   {
+    "h2": "Langue et telephone",
+    "p": [
+     "Une seule langue est prise en charge, l'anglais, et l'arabe n'y figure pas.",
+     "Sur telephone, les commandes sont des boutons a l'ecran ; sur ordinateur, ce sont les touches W, S, A, D, F et Espace.",
+     "L'ecran reste en paysage sans mode portrait, et le champ de l'editeur ne signale aucun achat."
+    ]
+   },
+   {
+    "h2": "Votre premiere course",
+    "p": [
+     "Gardez le nitro au depart.",
+     "Le frein a main sur Espace sert a tourner court, pas a s'arreter.",
+     "Si vous passez en moteur coupe, commencez plus lentement : trop d'elan sur une plateforme etroite donne une chute, pas une figure."
+    ]
+   },
+   {
+    "h2": "Choisir sa voiture",
+    "p": [
+     "Ne prenez pas la plus chere pour commencer.",
+     "Une voiture legere glisse plus tot, une lourde tient plus longtemps, et l'ecart se voit surtout en moteur coupe.",
+     "La preparation change le caractere mais pas les fondations : une voiture detestee au premier kilometre le reste apres les reglages."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui veut courir librement dans une ville plutot que sur un circuit ferme, et qui aime preparer une voiture plus que la piloter.",
+     "Pas a qui exige une interface arabe, ni a qui cherche une simulation de conduite realiste avec code de la route."
+    ]
+   },
+   {
+    "h2": "Ce qui le distingue d'une course ordinaire",
+    "p": [
+     "La difference ne tient ni au nombre de voitures ni a la vitesse maximale, mais au fait que la ville elle-meme serve.",
+     "Qui sait ou se trouve une pente proche coupe la moitie du trajet, et qui sait ou s'ouvre un gouffre perd sa voiture."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons essaye et ce que non",
+    "p": [
+     "Nous n'avons pas joue a Mad City Racings. Tout ce qui figure ici vient de la description de l'editeur, de ses consignes et des champs du magasin : les modes, le moteur coupe, les deux villes, le multijoueur et les voitures avec leurs reglages.",
+     "Nous ne pretendons pas avoir conduit une voiture ni termine une seule course.",
+     "La ou le dossier ne donne aucun nombre de trajets ou de joueurs, nous avons laisse la place vide plutot que de deviner."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What are the controls?",
+    "W, S, A and D to drive, F for nitro, Space for the handbrake, C for the camera."
+   ],
+   [
+    "What is engine-off mode?",
+    "A mode where the engine is cut and you descend on momentum with the brakes and steering."
+   ],
+   [
+    "How many cities are there?",
+    "Two large ones, holding areas, routes and jumps."
+   ],
+   [
+    "Is there live multiplayer?",
+    "Yes: races, duels and drift battles with other drivers."
+   ],
+   [
+    "Is Arabic supported?",
+    "No. English is its only language."
+   ],
+   [
+    "Does it sell anything?",
+    "No. The publisher's field records no in-game purchases."
+   ]
+  ],
+  "fr": [
+   [
+    "Quelles sont les commandes ?",
+    "W, S, A et D pour conduire, F pour le nitro, Espace pour le frein a main, C pour la camera."
+   ],
+   [
+    "Qu'est-ce que le mode moteur coupe ?",
+    "Un mode ou le moteur est coupe et ou l'on descend a l'elan, avec les freins et la direction."
+   ],
+   [
+    "Combien de villes compte le jeu ?",
+    "Deux grandes, avec des zones, des trajets et des sauts."
+   ],
+   [
+    "Y a-t-il du multijoueur en direct ?",
+    "Oui : des courses, des duels et des batailles de drift avec d'autres pilotes."
+   ],
+   [
+    "L'arabe est-il disponible ?",
+    "Non. L'anglais est sa seule langue."
+   ],
+   [
+    "Le jeu comporte-t-il des achats ?",
+    "Non. Le champ de l'editeur ne signale aucun achat integre."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for mad-city-racings-big-city-openworld. Facts mirror the Arabic block at tools/gen/ar_playgama/mad-city-racings-big-city-openworld.ar.json exactly, which comes from the Playgama catalogue record: open-world racing with street racing, drag racing, drift challenges, checkpoints, stunt zones, object destruction, engine-off mode and free-roam, real-time multiplayer with friends and other racers (free-roam races, PvP, drift battles, drag), two large open cities with secret areas, tracks, jumps and challenges, engine-off mode relying on momentum and precise steering over narrow platforms and chasms, dozens of cars including JDM, supercars, muscle cars, drift cars and a flying car, tuning of engine, turbo, suspension, gearbox and handling plus neon and vinyls, controls W/S/A/D, F nitro, SPACE handbrake, C camera, ESC menu, single language en (no Arabic UI), no in-game purchases, landscape only, Android/iOS/Desktop. Not played by us; the article says so."
+}
