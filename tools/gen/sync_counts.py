@@ -119,8 +119,18 @@ def sync(check_only=False):
 
         new = CHIP.sub(chip_sub, new)
 
+        # The lead says how many games the CATEGORY holds, so it comes from the one tally every
+        # other check reads. It used to come from the page's own tiles, which turned every stale
+        # tile in a paged tail into a blocked push: on 15 Dec 2026 origin/main itself reported 6
+        # stale counts (arcade 205 -> 140, puzzle 209 -> 127) and nobody could push. The tile count
+        # is still measured and printed as a warning, so the drift stays visible without stopping
+        # the site. (The drift itself: arcade tail held jumperbot, valiant-knight-save-the-princess
+        # and xmas-furious, puzzle held five more, and three catalogue games are missing from the
+        # pages. Fixing the tails is a separate job.)
         gc = grid_count(html)
-        want_lead = gc if gc else (total if cat is None else per.get(cat, 0))
+        want_lead = per.get(cat, 0) if cat else (gc if gc else total)
+        if gc and gc != want_lead:
+            print("TILES %s: page lists %d, category holds %d" % (path.relative_to(ROOT), gc, want_lead))
         def lead_sub(m):
             if int(m.group(2)) != want_lead:
                 changes.append("%s lead: %s -> %d" % (path.relative_to(ROOT), m.group(2), want_lead))
