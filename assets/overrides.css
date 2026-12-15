@@ -107,3 +107,11 @@ body.expanded .stage-frame .stage-ctl{
 .pg-ad-1{max-width:300px;min-height:250px}
 .pg-ad-1>div{min-height:250px}
 @media(min-width:760px){.pg-ad-1{max-width:300px;min-height:250px}.pg-ad-1>div{min-height:250px}}
+
+/* The games rail beside a game page is 132px on a desktop, not 80 (Main, 15 Dec 2026 22:54, from
+   Mohamed: the 80px tiles read as "small"). The phone hides the rails already, so it is desktop
+   only. Portrait pages keep their own grid rule below. */
+@media(min-width:821px){
+  .b2-play{grid-template-columns:132px auto 132px;gap:18px}
+  .b2-play .b2-rail .b2-ic{width:132px;height:132px;border-radius:18px}
+}
