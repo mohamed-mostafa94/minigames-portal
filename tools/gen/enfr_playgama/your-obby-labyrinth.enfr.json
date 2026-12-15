@@ -1,0 +1,262 @@
+{
+ "slug": "your-obby-labyrinth",
+ "name": "Your Obby Labyrinth",
+ "publisher": "Playgama",
+ "category": "Adventure",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Your Obby Labyrinth is a 3D maze game: open the doors, pull the levers and press the buttons to get out, with friends in the multiplayer session, and skins and pets walking the route beside you.",
+  "fr": "Your Obby Labyrinth est un jeu de labyrinthe 3D : ouvrir les portes, tirer les leviers et presser les boutons pour sortir, avec des amis en multijoueur, et des apparences et animaux qui font la route avec vous."
+ },
+ "controls": {
+  "en": [
+   "WASD to move, Spacebar to jump, E to interact and TAB to pause",
+   "Shift for the cursor, and the mouse wheel to zoom in and out",
+   "On a phone you use the game's on-screen interface"
+  ],
+  "fr": [
+   "WASD pour se déplacer, Espace pour sauter, E pour interagir et TAB pour la pause",
+   "Maj pour le curseur et la molette pour zoomer",
+   "Sur téléphone, on utilise l'interface du jeu à l'écran"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Your Obby Labyrinth: doors, levers and friends in a 3D maze",
+   "description": "A 3D maze adventure: open doors, pull levers and press buttons to get out, with funny monsters, skins, pets and portals that lead to other mazes."
+  },
+  "fr": {
+   "title": "Your Obby Labyrinth : portes, leviers et amis dans un labyrinthe 3D",
+   "description": "Aventure en labyrinthe 3D : ouvrir portes, leviers et boutons pour sortir, avec monstres comiques, animaux et portails vers d'autres labyrinthes."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Your Obby Labyrinth is",
+    "p": [
+     "A 3D maze game with one goal: reach the end.",
+     "The way there is not a single corridor, since it holds doors, levers, buttons and keys, along with funny signs and hidden passages. The store data files it under adventure, platform, maze and multiplayer."
+    ]
+   },
+   {
+    "h2": "What opens the way",
+    "p": [
+     "The publisher names four things that open the route: doors, levers, buttons and keys.",
+     "Each of them asks for an interaction with E, so the game teaches you to look around rather than straight ahead. Speed does not help here, because whoever runs down the corridor walks past what would open it."
+    ]
+   },
+   {
+    "h2": "What obby means",
+    "p": [
+     "In names of this genre the word obby means an obstacle course: passages that need a jump and timing, not only walking.",
+     "A jump is not decoration, since the gap between two platforms is the question and the speed you start with decides whether you arrive. That is why a mistake is visible in these games: you fall and learn that the distance is longer than your jump."
+    ]
+   },
+   {
+    "h2": "The maze is not empty",
+    "p": [
+     "The maze holds AI monsters and odd characters that keep the route from being boring.",
+     "The publisher describes them as funny rather than frightening, there to add surprise and not to end the run. The record does not detail how they behave, so no rules are invented here."
+    ]
+   },
+   {
+    "h2": "Interaction matters more than movement",
+    "p": [
+     "In a maze of doors and levers, the player who moves slowly and opens everything gets ahead of the fast one who walks past.",
+     "So the maze tests attention rather than speed, since what is on the wall may be the exit. That is what the funny signs and hidden passages are for: the game rewards whoever looks around."
+    ]
+   },
+   {
+    "h2": "Skins and pets",
+    "p": [
+     "Before entering you pick your character's shape, and pets accompany you through the maze.",
+     "These are additions that change no rule but change the feel, since a player with an animal beside them finds the maze less empty. The publisher gives no number of skins or pets."
+    ]
+   },
+   {
+    "h2": "Why it is played with friends",
+    "p": [
+     "One maze allows more than one method: one tries the door, another looks for the lever and a third takes the side passage.",
+     "Playing alone you do all three in turn, which takes longer and finds less. The record does not mention in-game text chat, so this page does not promise it."
+    ]
+   },
+   {
+    "h2": "The portals",
+    "p": [
+     "Magical portals in the maze take you to other mazes, as the publisher describes them.",
+     "Moving between mazes is part of the play rather than its end, since whoever finds a portal opens new content. The record gives no number of mazes, so none is invented here."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "Ten languages are listed, Arabic (ar-EG) among them, together with English, French, German, Spanish, Portuguese, Russian and Turkish.",
+     "Everything on the screen, the menus and the instructions, is written in Arabic. Android, iOS and desktop are all supported, either orientation works, and the publisher lists no in-game purchases."
+    ]
+   },
+   {
+    "h2": "A first maze",
+    "p": [
+     "Do not run: walk and look at the walls, because the key may be on a wall rather than in a corridor.",
+     "Press E on anything that looks interactive, since a lever that opens nothing now may open something two steps later. And if you are lost, go back to the last button you pressed, because mazes are built on a sequence and going back makes it visible."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants quiet exploring with friends and likes finding a passage nobody else saw.",
+     "It does not suit someone who wants fighting, a race or a long story, since the goal is only to reach the end."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Your Obby Labyrinth. Everything here comes from the publisher's description, its instructions and the store fields: the doors, levers, buttons and keys, the monsters, the skins and pets, the multiplayer and the portals.",
+     "We do not write that we left a maze or opened a portal, and what the record leaves out, such as the number of mazes or players, stays open."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Your Obby Labyrinth",
+    "p": [
+     "Un jeu de labyrinthe en 3D avec un seul but : atteindre la fin.",
+     "Le chemin n'est pas un couloir unique, car il contient des portes, des leviers, des boutons et des clés, avec des panneaux amusants et des passages cachés. La fiche du magasin le classe en aventure, plateforme, labyrinthe et multijoueur."
+    ]
+   },
+   {
+    "h2": "Ce qui ouvre le chemin",
+    "p": [
+     "L'éditeur nomme quatre choses qui ouvrent la route : les portes, les leviers, les boutons et les clés.",
+     "Chacune demande une interaction avec E, donc le jeu apprend à regarder autour de soi et pas seulement devant. La vitesse ne sert à rien ici, car qui court dans le couloir passe à côté de ce qui l'ouvrirait."
+    ]
+   },
+   {
+    "h2": "Ce que veut dire obby",
+    "p": [
+     "Dans les noms de ce genre, le mot obby désigne un parcours d'obstacles : des passages qui demandent un saut et du timing, pas seulement de la marche.",
+     "Le saut n'est pas décoratif, car l'écart entre deux plateformes est la question et la vitesse du départ décide de l'arrivée. C'est pourquoi l'erreur est visible dans ces jeux : on tombe et on apprend que la distance dépasse son saut."
+    ]
+   },
+   {
+    "h2": "Le labyrinthe n'est pas vide",
+    "p": [
+     "Le labyrinthe contient des monstres d'IA et des personnages étranges qui empêchent la route d'être ennuyeuse.",
+     "L'éditeur les décrit comme drôles plutôt qu'effrayants, faits pour surprendre et non pour terminer la manche. La fiche ne détaille pas leur comportement, et aucune règle n'est inventée ici."
+    ]
+   },
+   {
+    "h2": "L'interaction compte plus que le déplacement",
+    "p": [
+     "Dans un labyrinthe de portes et de leviers, le joueur qui avance lentement et ouvre tout dépasse le rapide qui passe à côté.",
+     "Le labyrinthe teste donc l'attention plutôt que la vitesse, car ce qui est au mur peut être la sortie. C'est le rôle des panneaux amusants et des passages cachés : le jeu récompense qui regarde autour de lui."
+    ]
+   },
+   {
+    "h2": "Apparences et animaux",
+    "p": [
+     "Avant d'entrer, on choisit la forme de son personnage, et des animaux vous accompagnent dans le labyrinthe.",
+     "Ce sont des ajouts qui ne changent aucune règle mais changent la sensation, car un joueur avec un animal à ses côtés trouve le labyrinthe moins vide. L'éditeur ne donne ni nombre d'apparences ni nombre d'animaux."
+    ]
+   },
+   {
+    "h2": "Pourquoi y jouer entre amis",
+    "p": [
+     "Un même labyrinthe accepte plusieurs méthodes : l'un essaie la porte, l'autre cherche le levier et un troisième prend le passage latéral.",
+     "Seul, on fait les trois à tour de rôle, ce qui prend plus de temps et découvre moins. La fiche ne mentionne pas de discussion écrite dans le jeu, et cette page ne la promet pas."
+    ]
+   },
+   {
+    "h2": "Les portails",
+    "p": [
+     "Des portails magiques du labyrinthe mènent à d'autres labyrinthes, comme le décrit l'éditeur.",
+     "Passer d'un labyrinthe à l'autre fait partie du jeu plutôt que de sa fin, car qui trouve un portail ouvre du contenu nouveau. La fiche ne donne aucun nombre de labyrinthes."
+    ]
+   },
+   {
+    "h2": "Langue et téléphone",
+    "p": [
+     "Dix langues sont annoncées, dont l'arabe (ar-EG), avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+     "Tout ce qui s'affiche à l'écran, menus comme consignes, est écrit en arabe. Android, iOS et ordinateur sont pris en charge, les deux orientations fonctionnent, et l'éditeur ne liste aucun achat intégré."
+    ]
+   },
+   {
+    "h2": "Un premier labyrinthe",
+    "p": [
+     "Ne courez pas : marchez en regardant les murs, car la clé peut être sur un mur et non dans un couloir.",
+     "Appuyez sur E devant tout ce qui semble interactif, car un levier qui n'ouvre rien maintenant peut ouvrir quelque chose deux pas plus loin. Et si vous êtes perdu, revenez au dernier bouton pressé, car les labyrinthes suivent une séquence et le retour la rend visible."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut explorer tranquillement avec des amis et aime trouver un passage que personne n'a vu.",
+     "Pas à qui cherche du combat, une course ou une longue histoire, car le but est seulement d'atteindre la fin."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Your Obby Labyrinth. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les portes, leviers, boutons et clés, les monstres, les apparences et animaux, le multijoueur et les portails.",
+     "Nous n'écrivons pas que nous sommes sortis d'un labyrinthe ni ouvert un portail, et ce que la fiche ne dit pas, comme le nombre de labyrinthes ou de joueurs, reste ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "WASD to move, Spacebar to jump and E to interact, or the on-screen interface on a phone."
+   ],
+   [
+    "What opens the route?",
+    "Doors, levers, buttons and keys, all of them by interacting."
+   ],
+   [
+    "Is there a multiplayer mode?",
+    "Yes, the maze can be explored with your friends."
+   ],
+   [
+    "What are the portals for?",
+    "They take you to other mazes, as the publisher describes them."
+   ],
+   [
+    "Does it support Arabic?",
+    "Yes, Arabic (ar-EG) is one of the ten languages, and the menus on screen are Arabic."
+   ],
+   [
+    "Are there in-game purchases?",
+    "No, the record for this game carries none."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment jouer ?",
+    "WASD pour se déplacer, Espace pour sauter et E pour interagir, ou l'interface à l'écran sur téléphone."
+   ],
+   [
+    "Qu'est-ce qui ouvre la route ?",
+    "Les portes, les leviers, les boutons et les clés, tous par interaction."
+   ],
+   [
+    "Y a-t-il un mode multijoueur ?",
+    "Oui, le labyrinthe s'explore avec vos amis."
+   ],
+   [
+    "À quoi servent les portails ?",
+    "Ils mènent à d'autres labyrinthes, comme le décrit l'éditeur."
+   ],
+   [
+    "Le jeu prend-il en charge l'arabe ?",
+    "Oui, l'arabe (ar-EG) est l'une des dix langues, et les menus à l'écran sont en arabe."
+   ],
+   [
+    "La boutique du jeu vend-elle des choses ?",
+    "Non, la fiche de ce jeu n'en mentionne aucune."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for your-obby-labyrinth. Facts mirror the Arabic block at tools/gen/ar_playgama/your-obby-labyrinth.ar.json exactly, which comes from the Playgama catalogue record: multiplayer maze adventure, the goal is to reach the end, doors, levers, buttons and keys to escape, silly AI monsters and funny NPCs, character skins and pets, magical portals to new mazes, controls WASD, Space jump, TAB pause, E interact, Shift cursor, wheel zoom, on a phone the on-screen interface, 10 languages incl ar-EG with an Arabic interface, no in-game purchases, Android/iOS/Desktop, both orientations. Number of mazes and player count are not in the record. Not played by us; the article says so."
+}
