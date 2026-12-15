@@ -1,0 +1,29 @@
+{
+ "en": {
+  "1": {
+   "tag": "play",
+   "w": 800,
+   "h": 600,
+   "alt": "Gameplay in Cold Iron: Last Extraction: a first-person view over the player's shoulder, a soldier in a helmet and body armour holding a rifle at the left of the frame, an open plaza with trees, orange and red barrels and a yellow car, an enemy soldier standing in the middle distance, a police car at the far left, the extraction timer at 2:52 in the top left corner, health and armour bars at the bottom left, and the rifle's ammunition at the bottom right",
+   "cap": "A run in progress: the extraction timer at 2:52, an enemy across the plaza, and the armour bar at the bottom left."
+  }
+ },
+ "ar": {
+  "1": {
+   "tag": "play",
+   "w": 800,
+   "h": 600,
+   "alt": "لقطة لعب من Cold Iron: Last Extraction: منظور الشخص الأول من فوق كتف اللاعب، جندي بخوذة وسترة واقية شايل بندقية على شمال الكادر، وساحة مفتوحة فيها شجر وبراميل برتقالي وأحمر وعربية صفراء، وجندي عدو واقف في المسافة الوسطى، وعربية شرطة أقصى الشمال، ومؤقت الاستخراج على 2:52 أعلى الشمال، وشريطا الصحة والدرع أسفل الشمال، وذخيرة البندقية أسفل اليمين",
+   "cap": "جولة شغالة: مؤقت الاستخراج على 2:52، وعدو في نص الساحة، وشريط الدرع أسفل الشمال."
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "play",
+   "w": 800,
+   "h": 600,
+   "alt": "Capture de jeu de Cold Iron: Last Extraction : vue à la première personne par-dessus l'épaule du joueur, un soldat casqué et gilet pare-balles tenant un fusil à gauche du cadre, une place ouverte avec des arbres, des barils orange et rouges et une voiture jaune, un soldat ennemi debout au milieu de la place, une voiture de police tout à gauche, le minuteur d'extraction à 2:52 en haut à gauche, les barres de vie et d'armure en bas à gauche, et les munitions du fusil en bas à droite",
+   "cap": "Une partie en cours : le minuteur d'extraction à 2:52, un ennemi de l'autre côté de la place, et la barre d'armure en bas à gauche."
+  }
+ }
+}

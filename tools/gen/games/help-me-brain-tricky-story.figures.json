@@ -1,0 +1,29 @@
+{
+ "en": {
+  "1": {
+   "tag": "play",
+   "w": 602,
+   "h": 1200,
+   "alt": "A level in Help Me: Brain Tricky Story: a hand-drawn wine glass filled with grey water, three red apples and two ice cubes floating inside, two red straws leaning in from the top, a dotted green guide line above the rim, and the pause button, the LEVEL 2 label and a face button along the top",
+   "cap": "Level 2 as it opens: the apples and the ice in the glass, the straws, and the dotted guide line above the rim."
+  }
+ },
+ "ar": {
+  "1": {
+   "tag": "play",
+   "w": 602,
+   "h": 1200,
+   "alt": "مرحلة في Help Me: Brain Tricky Story: كوب نبيذ مرسوم باليد مالي مية رمادية، وجواه تلات تفاحات حمراء ومكعبين تلج، وشلمبتين حمراء داخلة من فوق، وخط إرشاد أخضر منقّط فوق الحرف، وزرار الإيقاف و«LEVEL 2» وزرار وش على الشريط العلوي",
+   "cap": "المرحلة التانية كما تُفتح: التفاح والتلج جوه الكوب، والشلمبتين، وخط الإرشاد المنقّط فوق الحرف."
+  }
+ },
+ "fr": {
+  "1": {
+   "tag": "play",
+   "w": 602,
+   "h": 1200,
+   "alt": "Un niveau de Help Me: Brain Tricky Story : un verre à vin dessiné à la main rempli d'une eau grise, trois pommes rouges et deux glaçons flottant à l'intérieur, deux pailles rouges qui entrent par le haut, une ligne de guidage verte en pointillés au-dessus du bord, et le bouton pause, le libellé LEVEL 2 et un bouton visage en haut",
+   "cap": "Le niveau 2 à l'ouverture : les pommes et les glaçons dans le verre, les pailles et la ligne de guidage en pointillés au-dessus du bord."
+  }
+ }
+}
