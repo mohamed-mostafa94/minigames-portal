@@ -112,7 +112,7 @@
    {
     "h2": "Language and screen",
     "p": [
-     "The site presents the game in English.",
+     "Retakes.io is written in English throughout.",
      "It runs in a browser tab, which suits a desktop with a keyboard and a mouse, and touch controls are there for phones and tablets.",
      "No download is needed on either."
     ]
@@ -217,7 +217,7 @@
    {
     "h2": "Langue et écran",
     "p": [
-     "Le site présente le jeu en anglais.",
+     "Le site de Retakes.io est rédigé en anglais.",
      "Il tourne dans un onglet, ce qui convient à un ordinateur avec clavier et souris, et des commandes tactiles existent pour téléphones et tablettes.",
      "Aucun téléchargement n'est nécessaire ni dans un cas ni dans l'autre."
     ]
@@ -271,7 +271,7 @@
    ],
    [
     "Is there an Arabic interface?",
-    "The site presents the game in English."
+    "The game's own site is in English, with no other language offered."
    ]
   ],
   "fr": [
@@ -297,7 +297,7 @@
    ],
    [
     "Y a-t-il une interface arabe ?",
-    "Le site présente le jeu en anglais."
+    "Le site du jeu est en anglais, sans autre langue proposée."
    ]
   ]
  },

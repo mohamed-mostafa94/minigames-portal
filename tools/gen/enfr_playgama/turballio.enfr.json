@@ -98,7 +98,7 @@
    {
     "h2": "Language and screen",
     "p": [
-     "The site presents the game in English.",
+     "Turball.io is presented in English on its site.",
      "It runs in a browser tab, which suits a wide screen with a keyboard, and the touch layout covers phones and tablets.",
      "Nothing needs installing on either."
     ]
@@ -190,7 +190,7 @@
    {
     "h2": "Langue et écran",
     "p": [
-     "Le site présente le jeu en anglais.",
+     "Turball.io est présenté en anglais sur son site.",
      "Il tourne dans un onglet, ce qui convient à un écran large avec clavier, et la disposition tactile couvre téléphones et tablettes.",
      "Rien à installer dans un cas comme dans l'autre."
     ]
@@ -244,7 +244,7 @@
    ],
    [
     "Is there an Arabic interface?",
-    "The site presents the game in English."
+    "Its own site is English, and no other language is listed."
    ]
   ],
   "fr": [
@@ -270,7 +270,7 @@
    ],
    [
     "Y a-t-il une interface arabe ?",
-    "Le site présente le jeu en anglais."
+    "Son site est en anglais, et aucune autre langue n'est indiquée."
    ]
   ]
  },
