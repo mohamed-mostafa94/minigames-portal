@@ -50,19 +50,19 @@
       "date": "2026-12-15",
       "result": "plays",
       "where": "site player",
-      "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame drew its character-select screen: two character portraits side by side, a player 1 panel and a player 2 panel, and the game's More Games logo. The game had started and was drawing its own interface, not a loader."
+      "evidence": "Site Play now, then the game's own character-select screen (player 1 noob, player 2 bacon) with the game's art and buttons; clicking it moved to the next screen."
     },
     "pro-obunga-vs-noob-and-hacker": {
       "date": "2026-12-15",
       "result": "plays",
       "where": "site player",
-      "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame showed a gameplay scene: two characters standing on wooden carts with wheels, a white arrow between them and a scrolling background. The game had started and was drawing a play scene, not a loader."
+      "evidence": "Site Play now, then the game's own versus screen: two characters on carts (Obunga and the noob) facing each other on a grey stage, with the game's own black-and-white art; clicking it advanced the scene."
     },
     "room-sort-floor-plan": {
       "date": "2026-12-15",
       "result": "plays",
       "where": "site player",
-      "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. A 12.8MB loader moved 81% -> 87% and finished after about two and a half minutes. The game then drew Stage 1: a coin counter, a floor-plan grid, a Start button and three room tiles labelled Canteen, Bedroom and Toilet. Playable screen reached."
+      "evidence": "Site Play now, a GameMonetize pre-roll with the game's own key art and 'Press Play again inside the game once it loads', then a GamePix gate, then live gameplay: Stage 1, a yellow grid floor plan, Canteen / Bedroom / Toilet tiles and a Start button."
     },
     "snake-io-war": {
       "date": "2026-12-15",
@@ -541,6 +541,42 @@
       "result": "plays",
       "where": "site player",
       "evidence": "Site Play now, a skippable ad ('Ad will be closed in 21 secs', SKIP), then live gameplay: Tutorial screen with a Moves 16 counter, matching duck blocks and the prompt 'tap on matching blocks to merge them'."
+    },
+    "ninja-vs-pirate": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate ('gamepix / OK, PLAY NOW!'), then the game's own title screen: NINJA VS PIRATE with LEVEL:01, SCORE:00000 and 'CLICK HERE TO PLAY!'. Game reacted to clicks."
+    },
+    "off-the-track": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate ('gamepix / OK, PLAY NOW!'), then the game's own title screen 'OFF THE TRACK!' with TAP TO PLAY."
+    },
+    "portal-slingshot": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate, then the game's own title 'Portal Slingshot' with Play, gear and info buttons; clicking Play left the title screen."
+    },
+    "pothole-party": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate with the game's own Pothole Party logo, then live gameplay: 'Level 1 / First Blue', a 1:10 timer, a 0% grow bar, a controllable hole in the road and the control hint 'Move with keys or drag. Swallow smaller things to grow!'."
+    },
+    "rogue-survivors": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate, then an OnDuck Games loading splash to 100%, then the game's own start screen: a dungeon grid, a 'Start' prompt, a character sprite, a STRENGTH 50 panel, a REWARD button and a five-slot item bar."
+    },
+    "nuts-and-bolts-screw-puzzle": {
+      "date": "2026-12-15",
+      "result": "loader-stuck",
+      "where": "site player",
+      "evidence": "Two loads. First: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicking the frame changed nothing. Reloaded: after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle itself never started, so no visitor can reach play."
     }
   },
   "batch_notes": [
@@ -573,6 +609,11 @@
       "date": "2026-12-15",
       "batch": "GameMonetize 4/11 addendum",
       "note": "Three more verified after the batch-4 report (magic-circle-online, merge-shapes, mini-train-io), all plays. grass-cutting-puzzle answers HTTP 301 with Location: /game/lawn-mower-puzzle/ - a permanent redirect, so the old slug keeps forwarding and the new URL is the one to index."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "GameMonetize 4/11 pass 3",
+      "note": "Nine more from the 49-page sweep, three tabs at a time on config-a. GamePix pages open with a 'gamepix / OK, PLAY NOW!' gate and GameMonetize pages with a pre-roll; both clear with one click. Eight reached playable content. nuts-and-bolts-screw-puzzle is the one hold: its own title screen loads but pressing Play restarts its loader and it sat at 1% for over four minutes across two loads, so the puzzle never starts. A loader that is still counting is not the same as a stuck one - it reached 2% once - so the page is hidden temporarily with a review date, not treated as retired."
     }
   ]
 }
