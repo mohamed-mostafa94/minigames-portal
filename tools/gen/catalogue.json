@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 52,
   "puzzle": 214,
   "shooting": 30,
   "two-player": 14,
-  "sports": 33,
   "arcade": 205,
+  "action": 50,
+  "sports": 32,
   "racing": 24,
   "strategy": 15,
-  "all": 584
+  "all": 581
  },
  "games": [
   {
@@ -10505,24 +10505,6 @@
     "en": "Would You Like to See My Ants? Simulation Game",
     "ar": "Would You Like to See My Ants? Simulation Game",
     "fr": "Would You Like to See My Ants? Simulation Game"
-   }
-  },
-  {
-   "slug": "your-obby-labyrinth",
-   "cat": "action",
-   "label": null,
-   "title": {
-    "en": "Your Obby Labyrinth: doors, levers and friends in a 3D maze",
-    "ar": "Your Obby Labyrinth: متاهات وأصدقاء",
-    "fr": "Your Obby Labyrinth : portes, leviers et amis dans un labyrinthe 3D"
-   },
-   "listed_in": [
-    "action"
-   ],
-   "name": {
-    "en": "Your Obby Labyrinth: Multiplayer Maze Adventure",
-    "ar": "Your Obby Labyrinth: Multiplayer Maze Adventure",
-    "fr": "Your Obby Labyrinth: Multiplayer Maze Adventure"
    }
   },
   {
