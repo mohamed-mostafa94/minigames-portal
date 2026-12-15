@@ -129,6 +129,73 @@
    "result": "no-input",
    "where": "site player",
    "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's title with a green arrow play button, a gift button, sound, settings, a CLOSED button and its own version number. The background animates (birds cross the sky) but the arrow did not respond to two clicks on it, a click elsewhere on the frame, Enter or Space, over about two minutes. Held noindex temporarily."
+  },
+  "arrow-jam-3d": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> the game's own board: 'Level 1 / 2x2 Grid', arrow counter 2/2, Reset button, coin 0, a cyan right-arrow and a green left-arrow on the grid, gears in the corners. The board is the first playable state; a click on an arrow was not separately confirmed."
+  },
+  "bullet-toon": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "First load showed our own 'The game could not start' card (no error raised); RELOAD then a fresh page load brought the game up behind the Play now gate with its own HUD: WAVE 1 / SCORE 20, dash and right-click prompts, 37/100 progress bar, 10/12 counter."
+  },
+  "class-run": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "First load stayed on 'Loading street...' and then showed a broken-frame icon; a fresh page load brought the game up (snowy street, runner, HUD coins 0, x1) behind the Play now gate."
+  },
+  "corsa-park": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Own menu '3D PARKING GAME / Corsa Park / 50 levels, 15 cars' with Start driving, Levels, Garage, Bonus challenge, $0; after a fresh load the level itself rendered behind the Play now gate (1/50 counter, Menu and Pause buttons, car and lot)."
+  },
+  "draw-the-bridge": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Opened the play-ext wrapper directly: the game ran with its own HUD (SPEED: 57, 'E Take' prompt, shop and rebirth panels) behind a GameMonetize pre-roll that carried a Skip Ad control."
+  },
+  "drift-avenue": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> own menu: CAREER (Enter), FREE RIDE (F), GARAGE (G), SETTINGS, HOW TO PLAY, over a live 3D lot. Clicking CAREER started the career and its ad break appeared ('Ad will be closed in 16 secs', SKIP), so the input registered."
+  },
+  "droppy-world": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> own menu (Best 0 / Bank 0, Play, Easy/Medium/Hard/Legend, Worlds/Shop/Settings); clicking Play started the run: HUD 'F 0 m', Best 0, and the hint 'Move with D or ->'."
+  },
+  "highway-rush-overtake-racing": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> own level menu: LEVEL 1, PLAY, CONTINUE (Level 1 - Drive 1,585 m), Levels, Modes, Garage, Missions, Achievements, Settings. The start control is drawn on the canvas, so there is no DOM element to click; the menu itself is the game running."
+  },
+  "lunar-scrub": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> the game started and its ad break appeared ('You can skip this in 2 secs'); behind it the moon surface, tool panel, missions list and the 0.0% clean meter."
+  },
+  "mirage-stop": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> the game's own intro: 'MIRAGE STOP - From one pump to beaches, mountains... the world!' with 'Tap to continue', over the station map."
   }
- }
+ },
+ "batch_notes": [
+  {
+   "date": "2026-12-15",
+   "batch": "GameMonetize 1 of 11",
+   "note": "All 10 reached playable content, no holds. Method note: with 10 embeds loading at once, six showed only a broken-frame icon and one showed our 'could not start' card; each recovered on its own reload. Test at most three GameMonetize embeds in parallel, and reload a broken frame once before judging it."
+  }
+ ]
 }
