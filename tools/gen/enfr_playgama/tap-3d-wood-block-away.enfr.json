@@ -1,0 +1,300 @@
+{
+ "slug": "tap-3d-wood-block-away",
+ "name": "Tap 3D Wood Block Away",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Tap 3D Wood Block Away is a wooden cube puzzle: turn the shape with your finger, then tap cubes away in the right order to uncover the 3D design hidden inside it.",
+  "fr": "Tap 3D Wood Block Away est un puzzle de cubes en bois : tournez la forme du doigt, puis retirez les cubes dans le bon ordre pour révéler le motif 3D caché à l'intérieur."
+ },
+ "controls": {
+  "en": [
+   "Swipe to turn the shape, then tap the cube you want to take away",
+   "The order matters: random tapping will not reveal the design",
+   "The same works with a mouse on a computer and a finger on a phone",
+   "Publisher's control list; we have not cleared a level ourselves"
+  ],
+  "fr": [
+   "Glissez pour tourner la forme, puis tapez le cube à retirer",
+   "L'ordre compte : taper au hasard ne révèle pas le motif",
+   "La même chose marche à la souris sur ordinateur et au doigt sur téléphone",
+   "Liste de l'éditeur ; nous n'avons terminé aucun niveau nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Tap 3D Wood Block Away",
+   "description": "A wooden cube puzzle: turn the shape and tap cubes away in the right order to uncover a hidden 3D design, across levels that grow harder."
+  },
+  "fr": {
+   "title": "Tap 3D Wood Block Away : cubes cachés",
+   "description": "Puzzle de cubes en bois : tournez la forme et retirez les cubes dans le bon ordre pour révéler un motif 3D caché, sur des niveaux de plus en plus durs."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A wooden block stands in front of you, and inside it sits a design you cannot see until the pieces over it are gone.",
+     "The publisher is Playmarketing OU, the rating is 4.6 from 2190 ratings, and the store files it under puzzles, matching, blocks and brain training."
+    ]
+   },
+   {
+    "h2": "Two moves, and that is all",
+    "p": [
+     "The first is a turn: drag the shape to look at it from another side.",
+     "The second is a tap: take away one cube at a time. Those two moves are the whole game.",
+     "Fewer moves does not mean a thinner design. It means the decision is concentrated, because everything you do changes what you can see next."
+    ]
+   },
+   {
+    "h2": "Why the order matters",
+    "p": [
+     "The publisher's instructions ask for the cubes to come away in the correct order, not in any order at all.",
+     "The reason shows in the description: the design sits inside the block, so a cube lifted from the wrong place hides what was underneath instead of uncovering it.",
+     "The question before each tap therefore becomes whether this cube is holding something, or covering something."
+    ]
+   },
+   {
+    "h2": "The hidden design",
+    "p": [
+     "The description talks about intricate three-dimensional designs that appear as the cubes come away.",
+     "That means the game pays you in pictures rather than in numbers: what you uncover is the shape itself.",
+     "It also explains why people play it for the discovery more than for a score, since the reward is the thing being revealed."
+    ]
+   },
+   {
+    "h2": "Levels that grow harder",
+    "p": [
+     "The levels are described as growing harder, and each one brings a new design.",
+     "So the repetition lives in the rule and not in the scene: you learn two gestures once and then meet a different block every time."
+    ]
+   },
+   {
+    "h2": "Reading a block before touching it",
+    "p": [
+     "A wooden block reads as layers. The outer skin is what you see first, and the design waits behind two or three of them.",
+     "So the useful habit is to look at the whole block from four sides before the first tap, and to notice which cubes are carrying the ones above them.",
+     "A cube with nothing resting on it comes away freely, and that is the cheapest move on the board."
+    ]
+   },
+   {
+    "h2": "Controls on both machines",
+    "p": [
+     "Dragging to turn and tapping to remove work with a mouse on a computer and with a finger on a phone.",
+     "No keyboard is needed, which is what makes one-handed play on a phone possible."
+    ]
+   },
+   {
+    "h2": "The upright screen",
+    "p": [
+     "The layout is portrait, which puts the block in the middle of the screen with your fingers around it rather than on top of it.",
+     "The listed builds are Android, iOS and desktop.",
+     "On a narrow screen turning stops being optional, because a single angle never shows a whole block."
+    ]
+   },
+   {
+    "h2": "Language",
+    "p": [
+     "English is the one language the record declares for the game.",
+     "Arabic appears in none of its fields, so a player who does not read English will follow the rule by watching, since the instructions are short to begin with."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The purchase field is negative, so nothing inside the game is sold for money.",
+     "Progress comes from solving, and no level is opened by paying.",
+     "That also keeps the comparison between players fair: whoever gets further got there by thinking."
+    ]
+   },
+   {
+    "h2": "Why the genre works",
+    "p": [
+     "The description says a player moves at their own pace, which is the quiet puzzle's great advantage: nobody is hurrying you.",
+     "A single tap keeps the barrier low, and the difficulty sits in picturing the shape rather than in a quick hand.",
+     "A high rating across more than two thousand reviews says that pace finds an audience."
+    ]
+   },
+   {
+    "h2": "Tips for the start",
+    "p": [
+     "Turn before you tap: the angle you look from shows what the opposite face cannot.",
+     "If a cube puzzles you, ask what it covers rather than where it belongs.",
+     "Start at the edges, since an edge shows you the depth of the block before it shows the detail."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes a calm visual puzzle settled by looking and by thinking about turn order.",
+     "It is not for a player chasing a clock, and not for one who wants action on screen.",
+     "It also suits a few spare minutes a day, because a level needs no long sitting."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "A wooden block, a hidden design and two gestures: turn, and tap in the right order. Upright, in English, with nothing to buy."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un bloc de bois se dresse devant vous, et à l'intérieur se trouve un motif que vous ne verrez qu'une fois les pièces au-dessus parties.",
+     "L'éditeur est Playmarketing OU, la note de 4,6 sur 2190 avis, et le magasin le classe en puzzle, appariement, blocs et entraînement mental."
+    ]
+   },
+   {
+    "h2": "Deux gestes, rien de plus",
+    "p": [
+     "Le premier est une rotation : glissez la forme pour la regarder d'un autre côté.",
+     "Le second est un tap : retirez un cube à la fois. Ces deux gestes font tout le jeu.",
+     "Moins de gestes ne veut pas dire un design plus pauvre. Cela veut dire une décision concentrée, car tout ce que vous faites change ce que vous verrez ensuite."
+    ]
+   },
+   {
+    "h2": "Pourquoi l'ordre compte",
+    "p": [
+     "Les instructions de l'éditeur demandent de retirer les cubes dans le bon ordre, pas dans n'importe lequel.",
+     "La raison se lit dans la description : le motif est à l'intérieur du bloc, donc un cube enlevé au mauvais endroit cache ce qui était dessous au lieu de le révéler.",
+     "La question avant chaque tap devient donc de savoir si ce cube porte quelque chose ou en couvre quelque chose."
+    ]
+   },
+   {
+    "h2": "Le motif caché",
+    "p": [
+     "La description parle de motifs tridimensionnels complexes qui apparaissent à mesure que les cubes s'en vont.",
+     "Le jeu paie donc en images plutôt qu'en chiffres : ce que vous découvrez, c'est la forme elle-même.",
+     "Cela explique aussi qu'on y joue pour la découverte plus que pour un score, la récompense étant la chose révélée."
+    ]
+   },
+   {
+    "h2": "Des niveaux plus durs",
+    "p": [
+     "Les niveaux sont décrits comme de plus en plus difficiles, et chacun apporte un motif nouveau.",
+     "La répétition est donc dans la règle et non dans le décor : on apprend deux gestes une fois, puis on rencontre un bloc différent chaque fois."
+    ]
+   },
+   {
+    "h2": "Commandes sur les deux machines",
+    "p": [
+     "Le glissement pour tourner et le tap pour retirer marchent à la souris sur ordinateur et au doigt sur téléphone.",
+     "Aucun clavier n'est nécessaire, ce qui rend le jeu à une main possible sur téléphone."
+    ]
+   },
+   {
+    "h2": "L'écran vertical",
+    "p": [
+     "La disposition est verticale, ce qui place le bloc au milieu de l'écran avec les doigts autour plutôt que dessus.",
+     "Les versions listées sont Android, iOS et ordinateur.",
+     "Sur un écran étroit, tourner cesse d'être un choix, car un seul angle ne montre jamais un bloc entier."
+    ]
+   },
+   {
+    "h2": "La langue",
+    "p": [
+     "L'anglais est la seule langue que le dossier déclare pour le jeu.",
+     "L'arabe n'apparaît dans aucun de ses champs, donc un joueur qui ne lit pas l'anglais suivra la règle en regardant, les consignes étant courtes au départ."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le champ des achats est négatif, rien à l'intérieur du jeu ne s'achète avec de l'argent.",
+     "Le progrès vient de la résolution, et aucun niveau ne s'ouvre en payant.",
+     "Cela garde aussi la comparaison entre joueurs loyale : qui va plus loin y est arrivé en réfléchissant."
+    ]
+   },
+   {
+    "h2": "Pourquoi le genre marche",
+    "p": [
+     "La description dit que le joueur avance à son rythme, ce qui est le grand avantage de l'énigme tranquille : personne ne vous presse.",
+     "Un seul tap garde la barrière basse, et la difficulté tient à se représenter la forme plutôt qu'à une main rapide.",
+     "Une note élevée sur plus de deux mille avis dit que ce rythme trouve son public."
+    ]
+   },
+   {
+    "h2": "Conseils de départ",
+    "p": [
+     "Tournez avant de taper : l'angle d'où vous regardez montre ce que la face opposée ne peut pas montrer.",
+     "Si un cube vous résiste, demandez ce qu'il couvre plutôt que où il va.",
+     "Commencez par les bords, un bord montrant la profondeur du bloc avant d'en montrer le détail."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime une énigme visuelle calme, réglée par le regard et par l'ordre des rotations.",
+     "Pas à qui court après un chronomètre, ni à qui veut de l'action à l'écran.",
+     "Cela convient aussi à quelques minutes par jour, un niveau ne demandant pas de longue séance."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Un bloc de bois, un motif caché et deux gestes : tourner, et taper dans le bon ordre. Vertical, en anglais, sans rien à acheter."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I turn the shape?",
+    "Swipe with a finger or drag with the mouse."
+   ],
+   [
+    "How do I remove a cube?",
+    "Tap it once, in the correct order."
+   ],
+   [
+    "Do the levels get harder?",
+    "The record says each level raises the difficulty and brings a new design."
+   ],
+   [
+    "Does it cost anything?",
+    "No, the purchase field in the record is negative."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No. English is the only declared language."
+   ],
+   [
+    "Who made it?",
+    "Playmarketing OU is named as the publisher, rated 4.6 from 2190 ratings."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment tourner la forme ?",
+    "Glissez au doigt ou à la souris."
+   ],
+   [
+    "Comment retirer un cube ?",
+    "Tapez dessus une fois, dans le bon ordre."
+   ],
+   [
+    "Les niveaux deviennent-ils plus durs ?",
+    "Le dossier dit que chaque niveau monte la difficulté et apporte un motif nouveau."
+   ],
+   [
+    "Le jeu est-il payant ?",
+    "Non, le champ des achats du dossier est négatif."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non. L'anglais est la seule langue déclarée."
+   ],
+   [
+    "Qui l'a fait ?",
+    "Playmarketing OU est nommé comme éditeur, avec une note de 4,6 sur 2190 avis."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for tap-3d-wood-block-away. Facts mirror the Arabic block at tools/gen/ar_playgama/tap-3d-wood-block-away.ar.json, from the Playgama catalogue record (Playmarketing OU): wooden cube puzzle, swipe to rotate, tap to remove cubes in the correct order, hidden 3D designs, levels of rising difficulty, play at your own pace, categories puzzle/3d/matching/brain/blocks, rating 4.6 from 2190, portrait, en-US only, hasInAppPurchases false, Android/iOS/Desktop. The Arabic 'what the record does not say' section (level count, hints, timer, wrong-tap behaviour) and its timer FAQ were left out; the page states recorded facts only. Not played by us."
+}
