@@ -1,0 +1,164 @@
+{
+  "slug": "glow-rush-racing",
+  "name": "Glow Rush Racing",
+  "publisher": "GameMonetize",
+  "category": "Racing",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Glow Rush Racing is a kart race across Wild Isle. A good line through the corner can charge the boost you need on the way out.",
+    "fr": "Glow Rush Racing est une course de karts sur Wild Isle. Soignez votre trajectoire dans un virage pour préparer le turbo dont vous aurez besoin en sortie."
+  },
+  "controls": {
+    "en": [
+      "Press W or Up to accelerate, A/D or Left/Right to steer, and S or Down to brake.",
+      "Hold Space to drift and charge a boost. Shift gives extra turbo.",
+      "Press E, X or Ctrl to use an item, and P or Esc to pause."
+    ],
+    "fr": [
+      "Appuyez sur W ou Haut pour accélérer, A/D ou Gauche/Droite pour tourner, et S ou Bas pour freiner.",
+      "Maintenez Espace pour déraper et charger un turbo. Maj active le turbo supplémentaire.",
+      "E, X ou Ctrl active un objet, et P ou Échap met en pause."
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Glow Rush Racing, drift for a boost on Wild Isle",
+      "description": "Race five rivals across four pastel tracks in Glow Rush Racing. Choose one of six animal drivers, collect items and charge boosts by drifting."
+    },
+    "fr": {
+      "title": "Glow Rush Racing, préparez vos turbos dans les virages de Wild Isle",
+      "description": "Affrontez cinq rivaux sur quatre pistes dans Glow Rush Racing. Choisissez parmi six pilotes animaux, ramassez des objets et chargez le turbo en dérapant."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "Race for the Wild Isle cup",
+        "p": [
+          "Glow Rush Racing puts six animal racers in a pastel kart grand prix. Pick a driver and race five computer-controlled rivals. The job is to reach the front and finish first for the cup, but there is more than one way to gain ground. You can charge a turbo while sliding through a turn, pick up items, or use extra turbo from its own keyboard control.",
+          "Start by noticing what happens after you come out of a turn. If your kart heads back toward the edge instead of down the next stretch of track, the speed you gained will be harder to use. Aim to finish the slide pointed along the lane you want to take."
+        ]
+      },
+      {
+        "h2": "Read the four tracks as different routes",
+        "p": [
+          "The Wild Isle Grand Prix takes place on Coral Cove, Thunder Temple, Lava Peak and Sky Castle. The names make the tracks easy to distinguish, but you still have to learn where each course asks you to set up for the next turn. Follow the route on your first pass and look a little beyond the corner you are entering.",
+          "On a track you know, compare where you start the slide with where you straighten out. Pick one turn that costs you ground and change your approach there. It is easier to spot a difference when the rest of the lap stays familiar. Try the same idea on another track once you find a line you can repeat."
+        ]
+      },
+      {
+        "h2": "Turn a drift into speed on the exit",
+        "p": [
+          "Hold Space to drift around corners and charge a turbo boost. The slide and the boost are related: the corner gives you a chance to build speed for what comes after it. If the kart is still turning sharply when you want to accelerate away, try getting it facing down the track earlier rather than simply holding the drift for longer.",
+          "Glow Rush Racing also lets you chain boosts. Look for two corners where you can start the second turn in control after the first. Chaining makes more sense when the boost carries you into a good position for the next slide. Shift is the separate key for extra turbo, so it is worth learning where you can use it without throwing off the line you were about to take."
+        ]
+      },
+      {
+        "h2": "Keep pickup decisions separate from steering",
+        "p": [
+          "There are coins and items to collect during a race. Think about a pickup in relation to your next turn: reaching for something beside your line takes a steering move, and you still have to leave room to turn after it. A pickup is easier to work into the lap when you see it while there is still time to get lined up.",
+          "On desktop, use E, X or Ctrl to activate an item. Those keys are separate from the space bar for drift and the Shift key for extra turbo. Practice using an item on a section where you already know which way you want the kart to go. Then you can see what using it changes without confusing it with a late steering correction."
+        ]
+      },
+      {
+        "h2": "Compare drivers and results",
+        "p": [
+          "The six animal racers have different stats. To compare two of them, repeat a circuit you already recognize. See what each one feels like through the same corner, and whether you can still place the kart where you want it for the following stretch. It is hard to compare two drivers when you are also learning a different track.",
+          "Glow Rush Racing saves results on your device. If a race did not go your way, take one useful detail from it into the next attempt. Start with the turn where you lost sight of a rival, rather than trying to change every boost, item and corner at once."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Disputez la coupe de Wild Isle",
+        "p": [
+          "Glow Rush Racing réunit six pilotes animaux pour un grand prix de karts aux couleurs pastel. Choisissez un personnage et affrontez cinq rivaux contrôlés par le jeu. Le but est de terminer premier pour remporter la coupe du grand prix de Wild Isle. Pour remonter, vous pouvez charger un turbo en glissant dans un virage, ramasser des objets ou utiliser la commande de turbo supplémentaire.",
+          "Observez d'abord ce qui se passe à la sortie des courbes. Si votre kart repart vers le bord au lieu de suivre la piste, vous aurez du mal à profiter de l'accélération. Cherchez à terminer la glissade dans l'axe de la portion suivante."
+        ]
+      },
+      {
+        "h2": "Repérez les passages de chaque circuit",
+        "p": [
+          "Le grand prix de Wild Isle se dispute sur Coral Cove, Thunder Temple, Lava Peak et Sky Castle. Les noms aident à distinguer les pistes, mais à vous de repérer sur chaque tracé le bon endroit pour préparer le prochain virage. Au premier passage, suivez le parcours et regardez un peu au-delà de la courbe dans laquelle vous entrez.",
+          "Sur un circuit connu, comparez le début de votre dérapage avec le point où vous remettez le kart dans l'axe. Modifiez votre approche dans une seule courbe qui vous fait perdre du terrain. La différence se voit mieux si le reste du tour vous est familier. Essayez ensuite la même idée ailleurs, une fois que vous savez reprendre cette trajectoire."
+        ]
+      },
+      {
+        "h2": "Préparez le turbo pendant le dérapage",
+        "p": [
+          "Maintenez Espace pour déraper dans les virages et charger un turbo. La courbe sert à préparer l'accélération qui suit. Si votre kart tourne encore franchement au moment de repartir, essayez de le remettre plus tôt dans l'axe de la piste au lieu de tenir la glissade plus longtemps.",
+          "Glow Rush Racing permet aussi d'enchaîner les turbos. Repérez deux courbes où vous pouvez reprendre le contrôle à la sortie de la première avant d'aborder la seconde. L'enchaînement aide surtout si le premier turbo vous place bien pour le dérapage suivant. La touche Maj fournit un turbo supplémentaire. Repérez une portion où l'utiliser sans modifier la trajectoire que vous vouliez prendre."
+        ]
+      },
+      {
+        "h2": "Ne perdez pas votre trajectoire pour un objet",
+        "p": [
+          "Vous pouvez ramasser des pièces et des objets en course. Avant de viser un objet en dehors de votre trajectoire, regardez le virage suivant. Il faut déplacer le kart pour le prendre, puis garder assez de place pour tourner. Vous pouvez mieux intégrer un ramassage à votre tour en le voyant assez tôt pour vous placer.",
+          "Sur ordinateur, E, X ou Ctrl active un objet. Ces touches se distinguent d'Espace pour le dérapage et de Maj pour le turbo supplémentaire. Essayez d'utiliser un objet sur un passage dont vous connaissez déjà la direction. Vous pourrez observer ce qui change sans confondre l'effet de l'objet avec un coup de volant tardif."
+        ]
+      },
+      {
+        "h2": "Comparez les pilotes sur la même piste",
+        "p": [
+          "Les six pilotes animaux ont des caractéristiques différentes. Pour en comparer deux, reprenez un circuit familier. Observez comment chacun passe dans la même courbe et si vous arrivez à placer le kart là où vous le voulez pour la suite. Il est plus difficile de comparer les pilotes lorsque vous découvrez aussi un tracé.",
+          "Glow Rush Racing enregistre les résultats sur l'appareil utilisé. Si la course ne se passe pas comme prévu, choisissez un passage à travailler à la suivante. Reprenez par exemple la courbe où un rival vous a distancé, au lieu de changer tous les turbos, tous les objets et tous les virages à la fois."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "How many rivals take part in a Glow Rush race?",
+        "You drive against five AI racers in the Wild Isle Grand Prix."
+      ],
+      [
+        "What are the four tracks called?",
+        "The circuit list is Coral Cove, Thunder Temple, Lava Peak and Sky Castle."
+      ],
+      [
+        "How do I charge turbo?",
+        "Hold Space to slide around a corner and build a boost from the drift."
+      ],
+      [
+        "What key triggers extra turbo?",
+        "On desktop, Shift activates the extra turbo, separately from the Space drift control."
+      ],
+      [
+        "Can I pick a different driver?",
+        "There are six animal drivers to choose from, each with its own stats."
+      ],
+      [
+        "Where are race results kept?",
+        "Glow Rush Racing saves your results on the device you play on."
+      ]
+    ],
+    "fr": [
+      [
+        "Combien de rivaux participent à une course ?",
+        "Vous affrontez cinq pilotes contrôlés par le jeu dans le grand prix de Wild Isle."
+      ],
+      [
+        "Comment s'appellent les quatre circuits ?",
+        "Les pistes sont Coral Cove, Thunder Temple, Lava Peak et Sky Castle."
+      ],
+      [
+        "Comment charge-t-on un turbo ?",
+        "Maintenez Espace pendant le dérapage en virage pour préparer une accélération."
+      ],
+      [
+        "Quelle touche donne du turbo supplémentaire ?",
+        "Sur ordinateur, Maj active ce turbo indépendamment de la touche Espace utilisée pour déraper."
+      ],
+      [
+        "Peut-on changer de pilote ?",
+        "Vous pouvez choisir parmi six pilotes animaux aux caractéristiques différentes."
+      ],
+      [
+        "Où sont gardés les résultats ?",
+        "Le jeu conserve les résultats sur l'appareil avec lequel vous jouez."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed ID 93979. Official embed: https://html5.gamemonetize.co/peia5fcrf71ka2j28sn0ssdze9pv39id/ Source: description and instructions for this title."
+}

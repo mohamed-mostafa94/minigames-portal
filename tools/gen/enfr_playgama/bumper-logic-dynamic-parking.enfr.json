@@ -1,0 +1,164 @@
+{
+  "slug": "bumper-logic-dynamic-parking",
+  "name": "Bumper Logic: Dynamic Parking",
+  "publisher": "GameMonetize",
+  "category": "Puzzle",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "In Bumper Logic: Dynamic Parking, the arrows tell you where the cars will go. Which one should leave first is up to you.",
+    "fr": "Dans Bumper Logic: Dynamic Parking, les flèches indiquent où vont les voitures. À vous de décider laquelle doit sortir en premier."
+  },
+  "controls": {
+    "en": [
+      "Tap or click a car to send it straight along its roof arrow.",
+      "Use Undo to bring the last car back or Hint to highlight a move.",
+      "Use Restart or Pause beside the board."
+    ],
+    "fr": [
+      "Touchez une voiture ou cliquez dessus pour la faire avancer dans le sens de sa flèche.",
+      "Annulez le dernier déplacement ou utilisez un indice pour repérer un coup.",
+      "Les boutons de redémarrage et de pause se trouvent à côté du plateau."
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Bumper Logic: Dynamic Parking, clear the lot in the right order",
+      "description": "Read roof arrows in Bumper Logic: Dynamic Parking, choose which car to move first, and plan around turning cars, new arrivals and police objectives."
+    },
+    "fr": {
+      "title": "Bumper Logic: Dynamic Parking, libérez les voitures dans le bon ordre",
+      "description": "Suivez les flèches dans Bumper Logic: Dynamic Parking. Libérez les voitures, anticipez les arrivées et respectez le nombre de coups des niveaux de police."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "Start with the roof arrows",
+        "p": [
+          "A crowded lot makes Bumper Logic: Dynamic Parking look like a driving game, but the only thing you choose is the car. There is no steering around a corner or squeezing into a gap beside another bumper. A tap sends the selected car forward along the arrow on its roof, and any vehicle in that lane is in the way.",
+          "Before tapping, follow the arrow with your eyes all the way to the edge of the lot. If the lane is open, the car leaves. If another car blocks its path, it bumps into it and rolls back. The second result is useful feedback, but it does not make the space you were hoping to open."
+        ]
+      },
+      {
+        "h2": "Find the car that frees the others",
+        "p": [
+          "When a car cannot leave, trace the arrow on the vehicle blocking it. That second car may be able to move already, or it might need a third car to go first. Working backward through the row helps you look at the dependencies instead of guessing which roof arrow to try next.",
+          "If two vehicles have clear lanes, compare which spaces they would free. Sending one out may leave the other just as easy to move, or it may open a path for a car you had written off. Check the newly opened lane before moving on. That way you can see why your choice helped rather than simply knowing that the lot is one car lighter."
+        ]
+      },
+      {
+        "h2": "Look again after each exit",
+        "p": [
+          "In Bumper Logic, a turning car changes direction after each successful exit according to the badge it carries. A path that was blocked at the beginning can become useful after a turn. The reverse can also happen: a clear lane is no longer useful to a car that has just pivoted away from it.",
+          "Cars can also arrive from the road. When deciding which vehicle to remove, pay attention to their entry spot as well as the exit you are trying to open. Clearing a space and keeping it available for an arrival is a different job from clearing the last car on a simple board. Read the current layout, not the one you saw before the previous move."
+        ]
+      },
+      {
+        "h2": "Count the moves on police levels",
+        "p": [
+          "A police level asks for the police car to leave in the exact number of moves. That changes your first question: instead of asking how to clear the whole lot, trace the police car's arrow and list the vehicles that obstruct its path. Then check whether the cars on that list can move in the order you have in mind.",
+          "A route that eventually gets the police car out is not necessarily the route the level asks for. Treat the move count as part of the objective while you plan, rather than checking it only after the escape lane is open."
+        ]
+      },
+      {
+        "h2": "Use the board tools without starting over",
+        "p": [
+          "Undo brings back the last car, which is useful when you want to compare two first moves from the same layout. The hint highlights a good move. If you use one, look at the space it frees to see whether you can work out the next move before asking for another. Restart is available beside Pause when you want a fresh attempt.",
+          "The publisher lists 500 levels and describes a range from a tiny lot to a packed eight-by-ten garage. Planters, barriers and clamped cars appear alongside the moving vehicles. The bigger boards give you more paths to check, but the basic question stays the same: what has to move before this arrow points to a free exit?"
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Commencez par les flèches sur les toits",
+        "p": [
+          "Avec son parking bondé, Bumper Logic: Dynamic Parking ressemble à un jeu de conduite. Pourtant, vous choisissez simplement quelle voiture faire avancer. Impossible de braquer au dernier moment ou de se faufiler entre deux pare-chocs. Une pression envoie le véhicule tout droit dans le sens de la flèche sur son toit. Toute autre voiture sur cette ligne lui barre le passage.",
+          "Suivez la flèche des yeux jusqu'au bord du parking avant de jouer. Si la voie est libre, le véhicule sort. Si une autre voiture lui barre la route, il la heurte, puis revient à sa place. Le choc vous montre quel obstacle reste à déplacer, mais il ne libère pas la case que vous visiez."
+        ]
+      },
+      {
+        "h2": "Repérez la voiture qui en débloque d'autres",
+        "p": [
+          "Quand une voiture est coincée, regardez la flèche du véhicule qui la bloque. Ce deuxième véhicule peut parfois partir tout de suite. Sinon, cherchez celui qui gêne sa sortie à son tour. En remontant cette chaîne, vous repérez les déplacements nécessaires au lieu de choisir une voiture au hasard.",
+          "Si deux véhicules ont la voie libre, comparez les espaces qu'ils laisseraient derrière eux. Le départ de l'un peut ouvrir un passage pour une voiture qui semblait coincée, sans vous empêcher de déplacer l'autre ensuite. Examinez la ligne qui vient de se dégager pour voir ce que votre coup a changé et quelle sortie devient possible."
+        ]
+      },
+      {
+        "h2": "Relisez le plateau après chaque sortie",
+        "p": [
+          "Dans Bumper Logic, certaines voitures tournent chaque fois qu'un véhicule quitte le parking. Leur badge indique le sens de la rotation. Une voiture qui pointait vers un obstacle peut ainsi se retrouver devant un passage libre. À l'inverse, une voie bien dégagée ne lui sert plus si elle n'est plus tournée vers elle.",
+          "De nouveaux véhicules peuvent aussi arriver par la route. Quand vous choisissez quelle voiture déplacer, repérez la case d'entrée en plus de la sortie à libérer. Dans un parking où des voitures arrivent encore, il faut parfois se demander si la place dégagée restera disponible. Fiez-vous à la disposition actuelle du plateau plutôt qu'à celle du coup précédent."
+        ]
+      },
+      {
+        "h2": "Comptez vos coups dans les niveaux de police",
+        "p": [
+          "Dans un niveau de police, vous devez faire sortir la voiture de police en un nombre précis de coups. Au lieu de chercher à vider l'ensemble du parking, suivez la flèche de ce véhicule et notez ce qui lui barre le passage. Vérifiez ensuite que ces voitures peuvent bel et bien partir dans l'ordre envisagé.",
+          "Une solution qui finit par ouvrir la voie à la voiture de police ne respecte pas forcément la limite demandée. Intégrez donc le compte des coups à votre plan dès le départ. Une fois la sortie dégagée, il serait trop tard pour éviter les déplacements superflus sans revenir en arrière."
+        ]
+      },
+      {
+        "h2": "Comparez deux coups sans tout refaire",
+        "p": [
+          "Le bouton d'annulation ramène la dernière voiture déplacée. Servez-vous-en pour comparer deux premiers coups à partir de la même disposition. L'indice met en évidence un coup intéressant. Si vous l'utilisez, regardez quelle case il libère et cherchez votre prochain déplacement avant de demander un autre indice. Pour reprendre du début, utilisez le bouton de redémarrage placé à côté de la pause.",
+          "L'éditeur annonce 500 niveaux, d'un petit parking à un garage bondé de huit cases sur dix. Des jardinières, des barrières et des voitures immobilisées s'ajoutent aux autres véhicules. Même sur un plateau plus grand, la question de départ reste la même : quelle voiture faut-il déplacer pour que cette flèche mène à une sortie libre ?"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "Can I steer a car after tapping it?",
+        "No. The roof arrow sets its direction, and the car only drives straight along that line."
+      ],
+      [
+        "What happens if a lane is blocked?",
+        "The selected car bumps the vehicle in its way and rolls back instead of leaving the lot."
+      ],
+      [
+        "When does a turning car change direction?",
+        "It turns after each exit, following the direction shown on its badge."
+      ],
+      [
+        "Where do cars that join the puzzle come from?",
+        "They arrive from the road, so leave their entry spot available as you clear the lot."
+      ],
+      [
+        "What is different on a police level?",
+        "You have to get the police car out in the exact move count requested by that level."
+      ],
+      [
+        "What do Undo and Hint do?",
+        "Undo brings the last car back. Hint points out a move worth trying."
+      ]
+    ],
+    "fr": [
+      [
+        "Peut-on diriger une voiture après avoir cliqué dessus ?",
+        "Non. Le véhicule suit tout droit la direction indiquée par la flèche sur son toit."
+      ],
+      [
+        "Que se passe-t-il si une voiture bloque la sortie ?",
+        "Le véhicule choisi heurte la voiture qui le gêne, puis reprend sa place dans le parking."
+      ],
+      [
+        "Quand les voitures qui pivotent changent-elles de direction ?",
+        "Elles tournent après chaque sortie, dans le sens indiqué par leur badge."
+      ],
+      [
+        "D'où viennent les nouvelles voitures ?",
+        "Elles arrivent par la route. Gardez leur case d'entrée libre quand vous dégagez le parking."
+      ],
+      [
+        "Quel est le but d'un niveau de police ?",
+        "Faire sortir la voiture de police avec exactement le nombre de coups demandé."
+      ],
+      [
+        "Quelle différence entre annulation et indice ?",
+        "L'annulation ramène la dernière voiture. L'indice met en évidence un déplacement possible."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed ID 94350. Official embed: https://html5.gamemonetize.co/8ckfx18bbmasvpi8zo1hga7flxrv67lx/ Source: description and instructions for this title."
+}
