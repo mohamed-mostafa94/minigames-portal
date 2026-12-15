@@ -118,6 +118,9 @@
  "explainable-minesweeper": {
   "fr": "Explainable Minesweeper : le démineur qui explique ses coups"
  },
+ "fish-evolution1": {
+  "ar": "Fish Evolution: دمج الأسماك وتطويرها في لعبة ألغاز بحرية مجانية"
+ },
  "flappy-blob": {
   "ar": "Flappy Blob: اضغط ليبقى الكائن طائراً وتفادَ الحواجز دوماً",
   "en": "Flappy Blob: tap to keep the blob flying and dodge barriers"
@@ -140,6 +143,15 @@
  "gerrymandering-master": {
   "fr": "Gerrymandering Master : dessinez huit circonscriptions"
  },
+ "grass-cutting-puzzle": {
+  "ar": "Grass Cutting Puzzle: قصّ الحشائش وتخطيط المسار في لعبة ألغاز"
+ },
+ "grim-spell": {
+  "ar": "Grim Spell: لن تضغط زرًّا للهجوم، بل للنجاة"
+ },
+ "grow-a-garden-obby": {
+  "ar": "Grow a Garden Obby: بناء حديقة بمهام واختبارات في لعبة خفيفة"
+ },
  "head-ball-hyper-casual-game": {
   "ar": "هيد بول (Head Ball): نقرة تجعل أقرب لاعب يقفز",
   "fr": "Head Ball : un clic pour faire sauter le joueur le plus proche"
@@ -147,9 +159,24 @@
  "head-the-ball": {
   "fr": "Head the Ball : une pression, une tête, un point"
  },
+ "hexa-stack-sort": {
+  "ar": "Hexa Stack Sort: مطابقة المكعبات السداسية وتكويمها في لعبة ألغاز"
+ },
+ "jump-up-arcade": {
+  "ar": "Jump Up Arcade: نقرة وقفزة وتجنّب الخطوط في لعبة ردّ فعل"
+ },
+ "jungle-run": {
+  "ar": "Jungle Run: ثلاث حارات ومسار حجر فوق وادي وعدّاد مسافة لا يتوقف"
+ },
  "king-of-majesty": {
   "ar": "King of Majesty: لعبة منصّات بفارس داخل معبد مصري قديم",
   "en": "King of Majesty: a knight platformer in an Egyptian temple"
+ },
+ "knight-bridge": {
+  "ar": "Knight Bridge: احسب طول الجسر بدقة في لعبة أركيد مجانية"
+ },
+ "landmine-cube": {
+  "ar": "Landmine Cube: دحرجة المكعب وتجنّب الأفخاخ في لعبة ألغاز"
  },
  "mad-racing-hill-climb": {
   "ar": "ماد ريسينج (Mad Racing): تسلّق التلال بزرّين",
@@ -178,6 +205,21 @@
   "ar": "Neon Blitz: لعبة لمس بأشكال النيون من Kyriakos Farris",
   "en": "Neon Blitz: a neon tap game by Kyriakos Farris"
  },
+ "ninja-vs-pirate": {
+  "ar": "Ninja Vs Pirate: قذف النينجا إلى الهدف في لعبة تصويب أركيد"
+ },
+ "noob-baby-vs-pro-baby": {
+  "ar": "Noob Baby vs Pro Baby: مغامرة في الغابة لشخصين على جهاز واحد"
+ },
+ "noob-vs-bacon-jumping": {
+  "ar": "Noob vs Bacon Jumping: قفز بين الأشواك لشخصين في لعبة أركيد"
+ },
+ "nuts-and-bolts-screw-puzzle": {
+  "ar": "Nuts And Bolts Screw Puzzle: فكّ الصواميل والمسامير في لعبة ألغاز"
+ },
+ "off-the-track": {
+  "ar": "Off the Track: إفلات الحلقات في اللحظة الصحيحة في لعبة دقة"
+ },
  "othello-reversi": {
   "fr": "Othello-Reversi : retournez les pions sur un plateau 8x8"
  },
@@ -195,12 +237,18 @@
   "ar": "Pigeons Pigeons: بندقية وسطح عالٍ و30 مرحلة من الحمام",
   "en": "Pigeons Pigeons: a shotgun, a rooftop and 30 levels of birds"
  },
+ "portal-slingshot": {
+  "ar": "Portal Slingshot: مقلاع البوابات يصنع طريقك عبر العوائق"
+ },
  "potion-frenzy-color-sorting-game": {
   "ar": "بوشن فرينزي (Potion Frenzy): طابق ألوان الجرعات",
   "fr": "Potion Frenzy : associez les potions par couleur, 60 niveaux"
  },
  "princess-rescue-fruit-connect": {
   "ar": "إنقاذ الأميرة (Princess Rescue): صفّ ثلاث فواكه"
+ },
+ "pro-obunga-vs-noob-and-hacker": {
+  "ar": "Pro Obunga vs Noob and Hacker: مطاردة لشخصين على جهاز واحد"
  },
  "protect-my-dog": {
   "ar": "بروتكت ماي دوج (Save the Dog): ارسم خطاً يحمي الجرو"
@@ -220,6 +268,12 @@
   "ar": "Rolling Going Balls: دحرج كرة 3D على مسارات ملتوية سريعة",
   "en": "Rolling Going Balls: roll a 3D ball down twisting tracks"
  },
+ "room-sort-floor-plan": {
+  "ar": "Room Sort Floor Plan: ترتيب الغرفة وتصميم مخططها في لعبة ألغاز"
+ },
+ "rootbeer-floater": {
+  "ar": "Rootbeer Floater: كوب روت بير يطفو صاعدًا في نفق منقّط | Box Games"
+ },
  "sand-truck": {
   "fr": "Sand Truck : tirez les goupilles, remplissez les camions"
  },
@@ -227,6 +281,9 @@
   "ar": "Santa Gift Breaker: كسّر الهدايا المتساقطة قبل أن تتكوّم",
   "en": "Santa Gift Breaker: clear falling presents before they stack",
   "fr": "Santa Gift Breaker : cassez les cadeaux avant qu'ils s'empilent"
+ },
+ "santa-gravity": {
+  "ar": "Santa Gravity: بابا نويل في الفضاء يجذب الهدايا بالكواكب"
  },
  "santa-run": {
   "ar": "Santa Run: اقفز على الأسطح وأوصِل الهدايا قبل نفاد الوقت",
@@ -243,8 +300,17 @@
   "ar": "Sea Rush: طابق مخلوقات البحر بثلاثة وحرّر اللوح كله",
   "en": "Sea Rush: match sea creatures in threes and free the board"
  },
+ "sheep-vs-wolf": {
+  "ar": "Sheep vs Wolf: احمِ الخراف من الذئاب في لعبة ألغاز سداسية"
+ },
  "smash-mania": {
   "fr": "Smash Mania : faites tomber quinze bidons avec huit balles"
+ },
+ "snake-io-war": {
+  "ar": "Snake IO War: ثعبان يتضخم ويتهاوى في لعبة أركيد بالمتصفح"
+ },
+ "snowboard-game-party": {
+  "ar": "Snowboard Game Party: سباق تزلج شتوي مع لاعبين آخرين"
  },
  "solitaire-master": {
   "ar": "سوليتير ماستر: كلوندايك وفري سيل وسبايدريت"
@@ -261,6 +327,12 @@
   "en": "Stickman Hook: swing, release and fly through the course",
   "fr": "Stickman Swing Hook : accrochez, lâchez, filez"
  },
+ "stickman-hook-online": {
+  "ar": "Hook: تأرجح رجل العصا بالحبل إلى المخرج في لعبة مجانية"
+ },
+ "stickman-party-electric": {
+  "ar": "Stickman Party Electric: فريقان يقتلان الوحوش في لعبة أكشن جماعية"
+ },
  "sticky-balls-match-3-bubble-shooter": {
   "ar": "Sticky Balls: لعبة مطابقة ثلاثية وفقاعات ضد الوقت",
   "en": "Sticky Balls: a match-3 bubble shooter against the clock"
@@ -274,13 +346,25 @@
  "super-retro-ping-pong": {
   "fr": "Super Retro Ping-Pong : trois points et le match est gagné"
  },
+ "the-squared": {
+  "ar": "The Squared: مكعب يتفادى العوائق في لعبة جانبية بالمتصفح"
+ },
  "timber-guy": {
   "ar": "Timber Guy: اقطع بسرعة وتفادَ الأغصان المتساقطة قبل الوقت",
   "en": "Timber Guy: chop fast, dodge branches, beat the timer"
  },
+ "tiny-ball-2": {
+  "ar": "Tiny Ball 2: سحبة واحدة ونجمة واحدة وثمانون مستوى مبنيًّا على الفكرة نفسها"
+ },
+ "tob-vs-kov": {
+  "ar": "Tob vs Kov: روبوت في لعبة منصات خيال علمي مجانية بالمتصفح"
+ },
  "tower-mania": {
   "ar": "Tower Mania: كوّم المكعبات بالضغط وابنِ برجك أعلى فأعلى",
   "en": "Tower Mania: stack blocks with taps, build your tower higher"
+ },
+ "tribe-escape": {
+  "ar": "Tribe Escape: الهروب بالقبيلة في مغامرة بكسل سريعة"
  },
  "turbo-dismounting": {
   "ar": "توربو ديسماونتينج (Turbo Dismounting): تحطيم رجل العصا"
@@ -293,11 +377,17 @@
   "ar": "Valiant Knight Save the Princess: فارس وقلعة ومهمة إنقاذ",
   "en": "Valiant Knight Save the Princess: knight, castle, rescue"
  },
+ "void-shroud": {
+  "ar": "Void Shroud: أربع غارات وثلاث موجات وزعيم لكل واحدة | Box Games"
+ },
  "war-of-tanks-3d": {
   "ar": "حرب الدبابات (War of Tanks 3D): مبارزة في ساحة مفتوحة"
  },
  "war-the-knights": {
   "fr": "War the Knights : bataille d'équipe sur l'île ou la côte"
+ },
+ "water-sort-color-puzzle-game": {
+  "ar": "Water Sort Color Puzzle: فرز ألوان الماء في الأنابيب"
  },
  "water-sort-puzzle": {
   "ar": "وتر سورت Water Sort Puzzle — لعبة ترتيب ألوان الماء مجانًا في متصفحك"
@@ -321,20 +411,5 @@
  "zombie-fortress-defense-empire": {
   "ar": "زومبي فورتريس: رماة على جدار أمام موجات الزومبي",
   "fr": "Zombie Fortress : des archers face aux vagues de zombies"
- },
- "grim-spell": {
-  "ar": "Grim Spell: لن تضغط زرًّا للهجوم، بل للنجاة"
- },
- "jungle-run": {
-  "ar": "Jungle Run: ثلاث حارات ومسار حجر فوق وادي وعدّاد مسافة لا يتوقف"
- },
- "tiny-ball-2": {
-  "ar": "Tiny Ball 2: سحبة واحدة ونجمة واحدة وثمانون مستوى مبنيًّا على الفكرة نفسها"
- },
- "void-shroud": {
-  "ar": "Void Shroud: أربع غارات وثلاث موجات وزعيم لكل واحدة | Box Games"
- },
- "rootbeer-floater": {
-  "ar": "Rootbeer Floater: كوب روت بير يطفو صاعدًا في نفق منقّط | Box Games"
  }
 }
