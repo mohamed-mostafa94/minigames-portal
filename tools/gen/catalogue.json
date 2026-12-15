@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 217,
-  "shooting": 30,
-  "two-player": 14,
+  "action": 51,
   "arcade": 203,
-  "action": 52,
-  "sports": 32,
+  "puzzle": 217,
   "racing": 24,
+  "shooting": 30,
+  "sports": 32,
   "strategy": 15,
-  "all": 584
+  "two-player": 14,
+  "all": 583
  },
  "games": [
   {
@@ -10484,24 +10484,6 @@
     "en": "Bridge Builder: Physics Puzzle Game",
     "ar": "Bridge Builder: Physics Puzzle Game",
     "fr": "Bridge Builder: Physics Puzzle Game"
-   }
-  },
-  {
-   "slug": "burger-restaurant-simulator-3d",
-   "cat": "action",
-   "label": null,
-   "title": {
-    "en": "Burger Restaurant Simulator 3D: from one kitchen to a chain",
-    "ar": "Burger Restaurant Simulator 3D: مطعمك الأول",
-    "fr": "Burger Restaurant Simulator 3D : d'une cuisine à une chaîne"
-   },
-   "listed_in": [
-    "action"
-   ],
-   "name": {
-    "en": "Burger Restaurant Simulator 3D",
-    "ar": "Burger Restaurant Simulator 3D",
-    "fr": "Burger Restaurant Simulator 3D"
    }
   },
   {
