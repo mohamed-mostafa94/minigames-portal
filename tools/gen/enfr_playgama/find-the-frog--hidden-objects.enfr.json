@@ -1,0 +1,284 @@
+{
+ "slug": "find-the-frog--hidden-objects",
+ "name": "Find the Frog",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Find the Frog is a hidden object game: scenes drawn in black and white hide coloured frogs, and a frog shows its colour only when you find it. Three levels per world, and a magnifying glass for the moment searching stops.",
+  "fr": "Find the Frog est un jeu d'objets cachés : des scènes dessinées en noir et blanc cachent des grenouilles colorées, et une grenouille ne montre sa couleur que lorsqu'on la trouve. Trois niveaux par monde, et une loupe pour le moment où la recherche s'arrête."
+ },
+ "controls": {
+  "en": [
+   "Click or tap a frog to reveal its colour, and find every frog in the level",
+   "A magnifying glass is there for the moment a frog will not show itself",
+   "Each world holds three levels, and the frogs of one world belong to it"
+  ],
+  "fr": [
+   "Cliquez ou touchez une grenouille pour révéler sa couleur, et trouvez toutes celles du niveau",
+   "Une loupe attend le moment où une grenouille refuse de se montrer",
+   "Chaque monde compte trois niveaux, et les grenouilles d'un monde lui appartiennent"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Find the Frog: grey scenes, coloured frogs",
+   "description": "Hidden object game: black-and-white scenes hide coloured frogs, a tap brings the colour out, and a magnifying glass helps when the search stops."
+  },
+  "fr": {
+   "title": "Find the Frog : scènes grises, grenouilles colorées",
+   "description": "Jeu d'objets cachés : des scènes en noir et blanc cachent des grenouilles colorées, un toucher révèle la couleur, et une loupe aide au besoin."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Find the Frog is",
+    "p": [
+     "A hidden object game: the scene is drawn in black and white and holds coloured frogs that show nothing until you find them.",
+     "The store files it under puzzle, animal games and search games, and the developer is stHashirama."
+    ]
+   },
+   {
+    "h2": "The rule",
+    "p": [
+     "The publisher's list is short: search the drawn scenes for hidden frogs and click or tap one so that its colour appears.",
+     "Every frog you find is coloured where it sits, so the scene turns in front of you from a grey drawing into a picture with colour in it."
+    ]
+   },
+   {
+    "h2": "The worlds",
+    "p": [
+     "The game holds worlds with different themes: restful farms, gloomy swamps, crowded cities, enchanted forests, sunny beaches and pirate islands.",
+     "Each world carries three levels and each level has its own frogs, so moving from one world to the next changes the scene rather than the rule."
+    ]
+   },
+   {
+    "h2": "The album",
+    "p": [
+     "The description mentions an album where the frogs you find are collected, and finishing a world adds that place's own frogs to the set.",
+     "That is what gives the game a reason after a level is done, since the collection grows and a frog you never found stays missing from the album."
+    ]
+   },
+   {
+    "h2": "Why black and white",
+    "p": [
+     "The description calls the visuals striking: black-and-white backgrounds and coloured frogs.",
+     "The choice is practical before it is beautiful, because colour is what pulls the eye, so the moment a frog appears it separates from the whole scene."
+    ]
+   },
+   {
+    "h2": "The magnifying glass",
+    "p": [
+     "When a frog will not show itself, a magnifying glass uncovers where it sits.",
+     "It is a rescue tool rather than a solution, since it reveals one place and leaves the rest of the level to you."
+    ]
+   },
+   {
+    "h2": "Difficulty",
+    "p": [
+     "The publisher mentions a range of difficulty from beginner to expert.",
+     "In search games that means a busier scene, because the more detail a drawing holds the less stands out, and the frog becomes part of the background."
+    ]
+   },
+   {
+    "h2": "The quiet",
+    "p": [
+     "The description offers the game for unwinding and clearing the head, and calls it suitable for an evening.",
+     "No timer is mentioned and there is no opponent, so the game waits as long as you keep looking."
+    ]
+   },
+   {
+    "h2": "Why the scene deceives",
+    "p": [
+     "A black-and-white drawing gives the eye nothing to catch, so it reads every detail slowly.",
+     "And a coloured frog appears only when you actually look at it, which is why the game is measured in attention rather than in speed."
+    ]
+   },
+   {
+    "h2": "Three levels to a world",
+    "p": [
+     "Three levels per world keep a session short and closed: you open a world and finish it in one sitting.",
+     "Finishing a world adds its frogs to the album, so the reward is a collection rather than a score."
+    ]
+   },
+   {
+    "h2": "Where the frog hides",
+    "p": [
+     "Frogs in this kind of game sit in the small detail: a window corner, between leaves, or on the edge of a shadow.",
+     "Whoever searches the wide spaces walks past them, and whoever sweeps the edges first finds most of them."
+    ]
+   },
+   {
+    "h2": "Phone, language and purchases",
+    "p": [
+     "Find the Frog is listed for Android, iOS and desktop, and the screen is portrait, which gives the scene height to be read on a small phone.",
+     "Two languages are announced, English and Russian, and Arabic is not one of them.",
+     "The store field mentions no in-game purchases, and the rating sits at 4.7 from 821 reviews."
+    ]
+   },
+   {
+    "h2": "In short",
+    "p": [
+     "Find the Frog rests on one contrast, a grey scene and a coloured frog, and on the album that keeps you moving to the next world.",
+     "Three levels per world, six worlds, a magnifying glass for the stuck moment and no timer make it an evening game rather than a challenge.",
+     "Colouring is the reward and it is felt rather than counted, since no number rises but a patch of colour appears where there was none.",
+     "By the end of a level the scene has changed completely, and that is an effect the eye sees instead of a figure it reads.",
+     "Sweep the scene in horizontal lines from top to bottom, keep the glass for the last level of a world, and look at the edges before the middle."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Find the Frog",
+    "p": [
+     "Un jeu d'objets cachés : la scène est dessinée en noir et blanc et contient des grenouilles colorées qui ne montrent rien avant d'être trouvées.",
+     "Le magasin le classe en puzzle, jeux d'animaux et jeux de recherche, et le développeur est stHashirama."
+    ]
+   },
+   {
+    "h2": "La règle",
+    "p": [
+     "La liste de l'éditeur est courte : chercher les grenouilles cachées dans les scènes dessinées et cliquer ou toucher l'une d'elles pour que sa couleur apparaisse.",
+     "Chaque grenouille trouvée se colore là où elle se trouve, donc la scène se transforme devant vous d'un dessin gris en une image où la couleur entre."
+    ]
+   },
+   {
+    "h2": "Les mondes",
+    "p": [
+     "Le jeu contient des mondes à thèmes différents : des fermes reposantes, des marais sombres, des villes bondées, des forêts enchantées, des plages ensoleillées et des îles de pirates.",
+     "Chaque monde compte trois niveaux et chaque niveau a ses propres grenouilles, donc passer d'un monde à l'autre change la scène et non la règle."
+    ]
+   },
+   {
+    "h2": "L'album",
+    "p": [
+     "La description mentionne un album où se collectionnent les grenouilles trouvées, et finir un monde ajoute à la série les grenouilles de ce lieu.",
+     "C'est ce qui donne au jeu une raison après un niveau, car la collection grandit et une grenouille jamais trouvée reste absente de l'album."
+    ]
+   },
+   {
+    "h2": "Pourquoi le noir et blanc",
+    "p": [
+     "La description qualifie les visuels de frappants : des fonds en noir et blanc et des grenouilles colorées.",
+     "Le choix est pratique avant d'être beau, car la couleur tire l'oeil, et dès qu'une grenouille apparaît elle se détache de toute la scène."
+    ]
+   },
+   {
+    "h2": "La loupe",
+    "p": [
+     "Quand une grenouille refuse de se montrer, une loupe découvre l'endroit où elle se tient.",
+     "C'est un outil de secours et non une solution, car elle révèle un seul endroit et laisse le reste du niveau à votre charge."
+    ]
+   },
+   {
+    "h2": "La difficulté",
+    "p": [
+     "L'éditeur mentionne une difficulté qui va du débutant à l'expert.",
+     "Dans un jeu de recherche, cela veut dire une scène plus chargée, car plus un dessin porte de détails moins une chose ressort, et la grenouille devient une part du fond."
+    ]
+   },
+   {
+    "h2": "Le calme",
+    "p": [
+     "La description propose le jeu pour se détendre et se vider la tête, et le dit adapté à une soirée.",
+     "Aucun chrono n'est mentionné et il n'y a pas d'adversaire, donc le jeu attend aussi longtemps que vous cherchez."
+    ]
+   },
+   {
+    "h2": "Pourquoi la scène trompe",
+    "p": [
+     "Un dessin en noir et blanc ne donne rien à accrocher à l'oeil, qui lit alors chaque détail lentement.",
+     "Et une grenouille colorée n'apparaît que quand on la regarde vraiment, et c'est pourquoi le jeu se mesure à l'attention et non à la vitesse."
+    ]
+   },
+   {
+    "h2": "Trois niveaux par monde",
+    "p": [
+     "Trois niveaux par monde gardent une séance courte et fermée : on ouvre un monde et on le termine d'une traite.",
+     "Finir un monde ajoute ses grenouilles à l'album, donc la récompense est une collection et non un score."
+    ]
+   },
+   {
+    "h2": "Où se cache la grenouille",
+    "p": [
+     "Dans ce genre de jeu, les grenouilles se tiennent dans le petit détail : un coin de fenêtre, entre des feuilles ou sur le bord d'une ombre.",
+     "Qui cherche dans les grands espaces passe à côté, et qui balaie les bords d'abord en trouve la plupart."
+    ]
+   },
+   {
+    "h2": "Téléphone, langue et achats",
+    "p": [
+     "Find the Frog est annoncé pour Android, iOS et ordinateur, et l'écran est en portrait, ce qui donne à la scène de la hauteur à lire sur un petit téléphone.",
+     "Deux langues sont annoncées, l'anglais et le russe, et l'arabe n'en fait pas partie.",
+     "Le champ du magasin ne mentionne aucun achat intégré, et la note est de 4.7 sur 821 avis."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "Find the Frog repose sur un contraste, une scène grise et une grenouille colorée, et sur l'album qui pousse vers le monde suivant.",
+     "Trois niveaux par monde, six mondes, une loupe pour le moment bloqué et aucun chrono en font un jeu de soirée plutôt qu'un défi.",
+     "Le coloriage est la récompense et il se ressent plutôt qu'il ne se compte, car aucun chiffre ne monte mais une tache de couleur apparaît là où il n'y en avait pas.",
+     "À la fin d'un niveau la scène a changé entièrement, et c'est un effet que l'oeil voit au lieu d'un chiffre qu'il lit.",
+     "Balayez la scène par lignes horizontales de haut en bas, gardez la loupe pour le dernier niveau d'un monde, et regardez les bords avant le milieu."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I find the frogs?",
+    "Click or tap them in the scene and they take their colour and join your collection."
+   ],
+   [
+    "How many levels are in a world?",
+    "Three levels per world, and each level has its own frogs."
+   ],
+   [
+    "What if I cannot find a frog?",
+    "The magnifying glass reveals where it sits."
+   ],
+   [
+    "Is there a timer?",
+    "The publisher mentions none, and describes the game as relaxing."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes, on Android and iOS, and the screen is portrait."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No, the two languages announced are English and Russian."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment trouver les grenouilles ?",
+    "Cliquez ou touchez-les dans la scène, elles prennent leur couleur et rejoignent votre collection."
+   ],
+   [
+    "Combien de niveaux par monde ?",
+    "Trois niveaux par monde, et chaque niveau a ses propres grenouilles."
+   ],
+   [
+    "Et si je ne trouve pas une grenouille ?",
+    "La loupe révèle l'endroit où elle se tient."
+   ],
+   [
+    "Y a-t-il un chrono ?",
+    "L'éditeur n'en mentionne aucun et décrit le jeu comme reposant."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Oui, sur Android et iOS, et l'écran est en portrait."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non, les deux langues annoncées sont l'anglais et le russe."
+   ]
+  ]
+ },
+ "notes": "Playgama catalogue record for find-the-frog--hidden-objects (stHashirama): hidden-object game, black-and-white scenes hide coloured frogs, tap a frog to reveal its colour, six thematic worlds with three levels each, a collection album, a magnifying glass power-up, difficulty from beginner to expert, no timer, portrait, en-US/ru-RU, no in-game purchases, rating 4.7 from 821."
+}
