@@ -135,5 +135,25 @@
    "ar": "سنيك من بوكس جيمز: لعب حقيقي، من غير تعليق.",
    "fr": "Snake de Box Games : du jeu réel, sans commentaire."
   }
+ },
+ "ball-sort-puzzle-game": {
+  "title": {
+   "en": "Ball Sort Puzzle: Real Gameplay, No Commentary",
+   "ar": "Ball Sort Puzzle Game: لعب حقيقي بدون تعليق",
+   "fr": "Ball Sort Puzzle Game : vrai jeu, sans commentaire"
+  },
+  "description": {
+   "en": "Ball Sort Puzzle Game from Box Games: glass tubes, coloured balls, and one rule - a ball only lands on its own colour or in an empty tube. Straight gameplay, no commentary."
+  },
+  "after_heading": {
+   "en": "How a move works",
+   "ar": "كيف تتم الحركة",
+   "fr": "Comment se fait un coup"
+  },
+  "embed_url": "https://www.youtube-nocookie.com/embed/Q6rAdiO916c",
+  "content_url": "https://www.youtube.com/watch?v=Q6rAdiO916c",
+  "thumbnail": "https://i.ytimg.com/vi/Q6rAdiO916c/maxresdefault.jpg",
+  "upload_date": "2026-12-14",
+  "duration": "PT5M32S"
  }
 }

@@ -10,7 +10,9 @@ position, so moving the block is that line and a re-run.
                       the place for it.
     "in-article"      inside the article body, immediately after its second <h2>; a page with
                       fewer than two headings puts it at the end of the article, and a page with
-                      no article at all gets no block.
+                      no article at all gets no block. An entry that carries "after_heading"
+                      (per language) is placed after that heading instead, when the page has it -
+                      for a page whose headings do not line up with the usual second one.
     "under-game"      directly under the game, above the game's name and information table.
     "before-next-up"  immediately before the "more games" row.
 
@@ -75,14 +77,23 @@ def close_of(s, start):
     return -1
 
 
-def article_anchor(s):
-    """Where the block goes inside the article. Returns (index, None) or (-1, reason)."""
+def article_anchor(s, v=None, lang=None):
+    """Where the block goes inside the article. Returns (index, None) or (-1, reason).
+
+    An entry may name its own heading per language in "after_heading"; when the page carries that
+    heading the block goes right after it, and when it does not the usual second-heading rule runs.
+    """
     i = s.find(ARTICLE)
     if i < 0:
         return -1, "skip:no-article"
     e = close_of(s, i)
     if e < 0:
         return -1, "skip:unclosed-article"
+    want = ((v or {}).get("after_heading") or {}).get(lang)
+    if want:
+        for m in re.finditer(r'<h2[^>]*>(.*?)</h2>', s[i:e], re.S):
+            if re.sub(r'<[^>]+>', '', m.group(1)).strip() == want:
+                return i + m.end(), None
     heads = [m.end() for m in re.finditer(r'</h2>', s[i:e])]
     if len(heads) >= 2:
         return i + heads[1], None          # just after the second heading
@@ -178,7 +189,7 @@ def apply_video(s, v, lang):
         return stripped, "removed"
 
     if PLACEMENT == "in-article":
-        pos, why = article_anchor(stripped)
+        pos, why = article_anchor(stripped, v, lang)
         if pos < 0:
             return s, why
     else:
