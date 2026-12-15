@@ -1,0 +1,248 @@
+{
+  "slug": "liquid-sort-loop-puzzle",
+  "name": "Liquid Sort Loop Puzzle",
+  "publisher": "GameMonetize",
+  "category": "Puzzle",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Liquid Sort Loop Puzzle is a colour-sorting game where the bottles sit on a moving belt, so a pour has to wait for the right bottle to come round.",
+    "fr": "Liquid Sort Loop Puzzle est un jeu de tri de couleurs où les bouteilles voyagent sur un tapis, donc un versement doit attendre que la bonne bouteille passe."
+  },
+  "controls": {
+    "en": [
+      "Click or tap a bottle to pour its top colour onto the belt",
+      "Use the booster buttons at the bottom of the screen for Undo, Shuffle, an extra space or an extra bottle",
+      "On a phone, tap a bottle to pour and tap a booster to use it",
+      "Nothing is dragged: every action in the game is a single tap"
+    ],
+    "fr": [
+      "Cliquez ou touchez une bouteille pour verser sa couleur du dessus sur le tapis",
+      "Utilisez les boutons de bonus en bas de l'écran pour annuler, mélanger, gagner un espace ou une bouteille",
+      "Sur téléphone, touchez une bouteille pour verser et un bonus pour l'utiliser",
+      "Rien ne se fait glisser : chaque action du jeu est un simple appui"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Liquid Sort Loop Puzzle, sorting on a moving belt",
+      "description": "Liquid Sort Loop Puzzle pours colours onto a conveyor loop that carries each drop to its bottle: hundreds of levels, four boosters and a belt that jams."
+    },
+    "fr": {
+      "title": "Liquid Sort Loop Puzzle, trier sur un tapis qui tourne",
+      "description": "Liquid Sort Loop Puzzle verse des couleurs sur une boucle qui porte chaque goutte vers sa bouteille : des centaines de niveaux et quatre bonus."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Liquid Sort Loop Puzzle is",
+        "p": [
+          "Liquid Sort Loop Puzzle is a colour-sorting game with one change that alters everything: the bottles are not standing still on a shelf, they ride a conveyor loop.",
+          "The canvas is 720 by 1280, so it is drawn upright for a phone, and every action is a tap, which is why it works with one hand."
+        ]
+      },
+      {
+        "h2": "How a pour works",
+        "p": [
+          "Tap a bottle and its top layer of liquid goes onto the belt. The drops then travel around the loop and flow into a bottle that has the same colour on top.",
+          "That delay is the whole puzzle. You are not moving liquid from one glass to another; you are choosing what to release and letting the belt decide when it arrives."
+        ]
+      },
+      {
+        "h2": "The jam",
+        "p": [
+          "The belt has limited space. Pour more than it can carry and it jams, and a jam loses the level rather than costing a move.",
+          "So the skill is restraint: the level is not finished by pouring faster but by pouring in the order the loop can absorb."
+        ]
+      },
+      {
+        "h2": "Clearing a level",
+        "p": [
+          "A level is cleared when every bottle holds a single colour. That sounds simple until two bottles of the same colour sit half a loop apart and the belt is already carrying something else.",
+          "Hundreds of levels follow, with the difficulty rising and new belt shapes arriving, so the layout that taught you the rule is not the layout that tests it."
+        ]
+      },
+      {
+        "h2": "The belt shapes",
+        "p": [
+          "The shape of the loop changes what a pour means. A long loop gives you time to plan two moves ahead, and a short one turns every pour into a decision about the next second.",
+          "That is how hundreds of levels stay different without a new rule: the same sorting problem is asked at different speeds."
+        ]
+      },
+      {
+        "h2": "The four boosters",
+        "p": [
+          "Undo takes back the last pour, Shuffle rearranges what is on the board, and the other two buy back a little space or an extra bottle when the loop is full.",
+          "They are there for the moment a plan turns out wrong, not for skipping a level, and each one is spent once."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "Everything is a click or a tap. A bottle pours when tapped, and the booster buttons sit along the bottom of the screen.",
+          "On a phone the same taps work, and there is nothing to drag, so the game plays the same with a mouse and with a thumb."
+        ]
+      },
+      {
+        "h2": "Reading the loop",
+        "p": [
+          "The belt is a clock. Once you see how far a drop travels before it reaches the bottle it belongs in, the order of the next three pours becomes visible.",
+          "That is the moment the game turns from a sorting exercise into a timing one, and it is where the belt shapes start to matter."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a puzzle that can be lost by impatience. The board is calm, the rule is one sentence, and the failure is always your own order of taps.",
+          "A player who wants a puzzle with no failure state will find the jam here, and the jam is the point."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A sorting puzzle where the belt, not the bottle, decides when your move lands, and where the jam is always one pour away."
+        ]
+      },
+      {
+        "h2": "The shape of a session",
+        "p": [
+          "A session is a few levels and then a stop. Nothing carries over between them and no clock runs, so the game fits into a wait rather than asking for an evening.",
+          "The difficulty climbs, and the level you fail is usually the one where you poured before you had read the loop."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Liquid Sort Loop Puzzle",
+        "p": [
+          "Liquid Sort Loop Puzzle est un jeu de tri de couleurs avec un changement qui modifie tout : les bouteilles ne sont pas posées sur une étagère, elles voyagent sur une boucle de tapis.",
+          "La zone de jeu fait 720 sur 1280 : le jeu est dessiné à la verticale pour un téléphone, et chaque action est un appui, ce qui permet d'y jouer d'une seule main."
+        ]
+      },
+      {
+        "h2": "Comment se fait un versement",
+        "p": [
+          "On touche une bouteille et sa couche du dessus part sur le tapis. Les gouttes font ensuite le tour de la boucle et se déversent dans une bouteille qui porte la même couleur au-dessus.",
+          "Ce délai est tout le puzzle. On ne déplace pas un liquide d'un verre à l'autre : on choisit ce qu'on libère et on laisse le tapis décider du moment de l'arrivée."
+        ]
+      },
+      {
+        "h2": "Le blocage",
+        "p": [
+          "Le tapis a un espace limité. Verser plus qu'il n'en porte le bloque, et un blocage fait perdre le niveau plutôt qu'un coup.",
+          "L'habileté est donc la retenue : le niveau ne se termine pas en versant plus vite mais en versant dans l'ordre que la boucle peut absorber."
+        ]
+      },
+      {
+        "h2": "Terminer un niveau",
+        "p": [
+          "Un niveau est terminé quand chaque bouteille ne contient qu'une couleur. Cela paraît simple jusqu'à ce que deux bouteilles de la même couleur soient séparées par une demi-boucle et que le tapis porte déjà autre chose.",
+          "Des centaines de niveaux suivent, la difficulté montant et de nouvelles formes de tapis arrivant, donc la disposition qui a enseigné la règle n'est pas celle qui la met à l'épreuve."
+        ]
+      },
+      {
+        "h2": "Les formes du tapis",
+        "p": [
+          "La forme de la boucle change ce que veut dire un versement. Une boucle longue laisse le temps de préparer deux coups d'avance, une boucle courte transforme chaque versement en décision sur la seconde suivante.",
+          "C'est ainsi que des centaines de niveaux restent différents sans nouvelle règle : le même problème de tri est posé à des vitesses différentes."
+        ]
+      },
+      {
+        "h2": "Les quatre bonus",
+        "p": [
+          "Annuler reprend le dernier versement, Mélanger réorganise le plateau, et les deux autres rachètent un peu d'espace ou une bouteille de plus quand la boucle est pleine.",
+          "Ils servent au moment où un plan se révèle faux, pas à sauter un niveau, et chacun se dépense une fois."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Tout est un clic ou un appui. Une bouteille verse quand on la touche, et les boutons de bonus longent le bas de l'écran.",
+          "Sur téléphone, les mêmes appuis fonctionnent et il n'y a rien à faire glisser : le jeu se joue pareil à la souris et au pouce."
+        ]
+      },
+      {
+        "h2": "Lire la boucle",
+        "p": [
+          "Le tapis est une horloge. Dès qu'on voit la distance que parcourt une goutte avant d'atteindre la bouteille qui lui correspond, l'ordre des trois versements suivants devient visible.",
+          "C'est le moment où le jeu passe du tri au rythme, et c'est là que les formes de tapis commencent à compter."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui aime un puzzle qu'on peut perdre par impatience. Le plateau est calme, la règle tient en une phrase, et l'échec vient toujours de l'ordre de ses propres appuis.",
+          "Qui cherche un puzzle sans état d'échec rencontrera le blocage ici, et le blocage est justement le sujet."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un puzzle de tri où c'est le tapis, et non la bouteille, qui décide du moment de votre coup, et où le blocage est toujours à un versement de distance."
+        ]
+      },
+      {
+        "h2": "La forme d'une session",
+        "p": [
+          "Une session, c'est quelques niveaux puis un arrêt. Rien ne se reporte d'un niveau à l'autre et aucun chrono ne tourne, donc le jeu tient dans une attente plutôt que dans une soirée.",
+          "La difficulté monte, et le niveau qu'on rate est presque toujours celui où l'on a versé avant d'avoir lu la boucle."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What makes Liquid Sort Loop Puzzle different?",
+        "The bottles travel on a conveyor loop, so a pour lands when the right bottle comes round rather than immediately."
+      ],
+      [
+        "How do I lose a level?",
+        "The belt holds a limited amount; if it jams, the level is lost."
+      ],
+      [
+        "How many levels are there?",
+        "Hundreds, with the difficulty rising and new belt shapes appearing."
+      ],
+      [
+        "Which boosters are there?",
+        "Four, covering Undo, Shuffle, an extra space and an extra bottle."
+      ],
+      [
+        "How do I clear a level?",
+        "Fill every bottle with a single colour and the level is done."
+      ],
+      [
+        "Is there anything to drag?",
+        "No, every action in the game is a single tap or click."
+      ]
+    ],
+    "fr": [
+      [
+        "Qu'est-ce qui distingue Liquid Sort Loop Puzzle ?",
+        "Les bouteilles voyagent sur une boucle de tapis, donc un versement arrive quand la bonne bouteille passe, et non tout de suite."
+      ],
+      [
+        "Comment perd-on un niveau ?",
+        "Le tapis ne porte qu'une quantité limitée ; s'il se bloque, le niveau est perdu."
+      ],
+      [
+        "Combien de niveaux ?",
+        "Des centaines, avec une difficulté croissante et de nouvelles formes de tapis."
+      ],
+      [
+        "Quels bonus existent ?",
+        "Quatre, couvrant annuler, mélanger, un espace en plus et une bouteille en plus."
+      ],
+      [
+        "Comment termine-t-on un niveau ?",
+        "On remplit chaque bouteille d'une seule couleur et le niveau est fini."
+      ],
+      [
+        "Y a-t-il quelque chose à faire glisser ?",
+        "Non, chaque action du jeu est un simple appui ou clic."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: puzzle, tags 2D/casual/color/puzzle/sorting/water, canvas 720x1280 (portrait). The description lists four boosters (Undo, Shuffle, Extra space, Extra bottle) and a jam that loses the level. No language list and no purchase field in the record."
+}

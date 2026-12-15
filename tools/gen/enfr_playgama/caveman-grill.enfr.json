@@ -1,0 +1,248 @@
+{
+  "slug": "caveman-grill",
+  "name": "Caveman Grill",
+  "publisher": "GameMonetize",
+  "category": "Hypercasual",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Caveman Grill is a Stone Age diner: you hunt with a club, grill what you catch and keep a queue of hungry tribesfolk moving.",
+    "fr": "Caveman Grill est un restaurant de l'âge de pierre : on chasse à la massue, on grille la prise et on fait avancer une file d'affamés."
+  },
+  "controls": {
+    "en": [
+      "On a computer, the mouse or WASD and the arrow keys move you",
+      "On a phone, hold and drag a finger anywhere on the screen to move",
+      "Walk up to an animal to hunt it, then carry the meat to the fire",
+      "Put the cooked meat on the stall, collect coins at the register, and step on a price pad to build or upgrade"
+    ],
+    "fr": [
+      "Sur ordinateur, la souris ou WASD et les flèches déplacent",
+      "Sur téléphone, maintenez et faites glisser un doigt n'importe où sur l'écran pour se déplacer",
+      "Approchez-vous d'un animal pour le chasser, puis portez la viande au feu",
+      "Posez la viande cuite sur l'étal, encaissez les pièces à la caisse et marchez sur une dalle de prix pour bâtir ou améliorer"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Caveman Grill, the first diner in history",
+      "description": "Caveman Grill is a 3D Stone Age restaurant sim: hunt boars, mammoths and ostriches with a club, grill the meat, serve the tribe and grow the camp."
+    },
+    "fr": {
+      "title": "Caveman Grill, le premier restaurant de l'histoire",
+      "description": "Caveman Grill est un jeu de restaurant 3D à l'âge de pierre : chasser à la massue, griller la viande, servir la tribu et agrandir le camp."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Caveman Grill is",
+        "p": [
+          "Caveman Grill is a cheerful 3D diner sim set in the Stone Age, and the joke is the premise: you run the first restaurant in history, and the kitchen is a fire.",
+          "The canvas is 1280 by 720, so it is drawn wide, and the same camp runs with a mouse on a computer or a dragged finger on a phone."
+        ]
+      },
+      {
+        "h2": "The hunt",
+        "p": [
+          "Hunting starts with the club. Boars roam the forest, mammoths graze on the meadow and ostriches hide in the palm grove, and each behaves differently: boars scatter, mammoths are slow but tough, and ostriches bolt and may kick back.",
+          "The sack, your speed and the club are the three things you upgrade, and each one shortens the walk between a catch and the fire."
+        ]
+      },
+      {
+        "h2": "The fire and the stall",
+        "p": [
+          "The catch goes to the fire, the meat gets grilled, and the grilled meat goes on the stall where the queue is already waiting.",
+          "Coins come in at the register, and the register is where the loop closes: the money you collect is what pays for the next fire, the stone oven and the big spit."
+        ]
+      },
+      {
+        "h2": "Growing the camp",
+        "p": [
+          "New fires, a stone oven and a big spit are the first expansions. A cashier, porters and hunters come next, and each one takes a job off your hands.",
+          "New hunting grounds unlock as the camp grows, which is what keeps the hunting from becoming a walk to the same three animals."
+        ]
+      },
+      {
+        "h2": "The economy of a camp",
+        "p": [
+          "Every coin has one destination at first: another fire, then the stone oven, then the spit. The order you buy them in is the only real decision in the early days.",
+          "Later the money goes to people, and a cashier who takes the register off your hands is worth more than a second grill you still have to walk to."
+        ]
+      },
+      {
+        "h2": "The rush",
+        "p": [
+          "Lunch and dinner bring the rush, and the day is built around surviving them. At night you stock the shelves, and leftovers go to the dawn caravan.",
+          "Every day ends with stars, so a day that went badly still tells you how badly, and a day that went well is worth repeating."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "On a computer the mouse or WASD and the arrow keys move you; on a phone you hold and drag anywhere on the screen.",
+          "Walk up to an animal to hunt it, carry the meat to the fire, put the cooked meat on the stall, collect coins at the register and step on a price pad to build or upgrade."
+        ]
+      },
+      {
+        "h2": "Where the pressure comes from",
+        "p": [
+          "The pressure is a queue rather than a timer. Tribesfolk arrive hungry and stay hungry, and a grill that is empty for a minute is a queue that gets longer.",
+          "That is why the cashier and the porters matter more than they look: each one buys back the seconds you were spending walking."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes an idle-flavoured sim with a body in it: the numbers grow, but you are also the one carrying the meat.",
+          "A player who wants a quiet management screen will find the walking busy, and a player who wants action will find the club is a tool rather than a weapon."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A Stone Age diner where the hunt, the fire and the queue are the same loop, and the camp grows one hire at a time."
+        ]
+      },
+      {
+        "h2": "A day in the camp",
+        "p": [
+          "A day starts quiet, fills at lunch, empties, fills again at dinner, and then leaves you the night to restock. The rhythm is the same every day, and the camp is what changes around it.",
+          "The stars at the end are the day's own report, and a camp that grew during the day usually shows it in the next one."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Caveman Grill",
+        "p": [
+          "Caveman Grill est un jeu de restaurant 3D joyeux situé à l'âge de pierre, et la blague est la prémisse : on tient le premier restaurant de l'histoire, et la cuisine est un feu.",
+          "La zone de jeu fait 1280 sur 720 : le jeu est dessiné large, et le même camp tourne à la souris sur ordinateur ou au doigt sur téléphone."
+        ]
+      },
+      {
+        "h2": "La chasse",
+        "p": [
+          "La chasse commence avec la massue. Les sangliers parcourent la forêt, les mammouths paissent dans la prairie et les autruches se cachent dans la palmeraie, et chacun se comporte autrement : les sangliers se dispersent, les mammouths sont lents mais résistants, et les autruches filent et peuvent riposter d'un coup de patte.",
+          "Le sac, la vitesse et la massue sont les trois choses à améliorer, et chacune raccourcit le trajet entre une prise et le feu."
+        ]
+      },
+      {
+        "h2": "Le feu et l'étal",
+        "p": [
+          "La prise va au feu, la viande grille, et la viande grillée rejoint l'étal où la file attend déjà.",
+          "Les pièces arrivent à la caisse, et c'est là que la boucle se ferme : l'argent récolté paie le feu suivant, le four en pierre et la grande broche."
+        ]
+      },
+      {
+        "h2": "Agrandir le camp",
+        "p": [
+          "De nouveaux feux, un four en pierre et une grande broche sont les premières extensions. Un caissier, des porteurs et des chasseurs viennent ensuite, et chacun retire une tâche de vos mains.",
+          "De nouveaux terrains de chasse s'ouvrent à mesure que le camp grandit, ce qui évite que la chasse devienne une promenade vers les trois mêmes animaux."
+        ]
+      },
+      {
+        "h2": "L'économie d'un camp",
+        "p": [
+          "Chaque pièce n'a d'abord qu'une destination : un autre feu, puis le four en pierre, puis la broche. L'ordre dans lequel on les achète est la seule vraie décision des premiers jours.",
+          "Ensuite l'argent va aux gens, et un caissier qui prend la caisse à votre place vaut plus qu'un second gril vers lequel il faut encore marcher."
+        ]
+      },
+      {
+        "h2": "Le coup de feu",
+        "p": [
+          "Le déjeuner et le dîner amènent l'afflux, et la journée est construite pour y survivre. La nuit, on remplit les étagères, et les restes partent à la caravane de l'aube.",
+          "Chaque journée se termine en étoiles, donc une mauvaise journée dit à quel point elle l'était, et une bonne journée donne envie de la refaire."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Sur ordinateur, la souris ou WASD et les flèches déplacent ; sur téléphone, on maintient et on fait glisser un doigt n'importe où sur l'écran.",
+          "On approche d'un animal pour le chasser, on porte la viande au feu, on pose la viande cuite sur l'étal, on encaisse à la caisse et on marche sur une dalle de prix pour bâtir ou améliorer."
+        ]
+      },
+      {
+        "h2": "D'où vient la pression",
+        "p": [
+          "La pression est une file plutôt qu'un chrono. Les membres de la tribu arrivent affamés et le restent, et un gril vide une minute est une file qui s'allonge.",
+          "C'est pourquoi le caissier et les porteurs comptent plus qu'ils n'en ont l'air : chacun rachète les secondes passées à marcher."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui aime un jeu de gestion teinté d'idle mais avec un corps dedans : les chiffres montent, mais c'est vous qui portez la viande.",
+          "Qui veut un écran de gestion tranquille trouvera la marche agitée, et qui veut de l'action trouvera que la massue est un outil plutôt qu'une arme."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un restaurant de l'âge de pierre où la chasse, le feu et la file forment une seule boucle, et où le camp grandit une embauche à la fois."
+        ]
+      },
+      {
+        "h2": "Une journée au camp",
+        "p": [
+          "Une journée commence calme, se remplit au déjeuner, se vide, se remplit au dîner, puis laisse la nuit pour réapprovisionner. Le rythme est le même chaque jour, et c'est le camp qui change autour.",
+          "Les étoiles du soir sont le rapport de la journée, et un camp qui a grandi dans la journée le montre en général le lendemain."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What do I do in Caveman Grill?",
+        "Hunt with the club, grill the meat at the fire, put it on the stall for the queue and collect the coins at the register."
+      ],
+      [
+        "Which animals can I hunt?",
+        "Boars in the forest, mammoths on the meadow and ostriches in the palm grove, each with its own behaviour."
+      ],
+      [
+        "What can I upgrade?",
+        "The sack, your speed and the club, plus new fires, a stone oven, a big spit and hired staff."
+      ],
+      [
+        "What happens at night?",
+        "You stock the shelves and sell the leftovers to the dawn caravan."
+      ],
+      [
+        "What do the stars mean?",
+        "Each day ends with stars, so they are the day's own score."
+      ],
+      [
+        "How do I move on a phone?",
+        "Hold and drag a finger anywhere on the screen."
+      ]
+    ],
+    "fr": [
+      [
+        "Que fait-on dans Caveman Grill ?",
+        "On chasse à la massue, on grille la viande au feu, on la pose sur l'étal pour la file et on encaisse les pièces à la caisse."
+      ],
+      [
+        "Quels animaux peut-on chasser ?",
+        "Des sangliers en forêt, des mammouths dans la prairie et des autruches dans la palmeraie, chacun avec son comportement."
+      ],
+      [
+        "Que peut-on améliorer ?",
+        "Le sac, la vitesse et la massue, plus de nouveaux feux, un four en pierre, une grande broche et du personnel."
+      ],
+      [
+        "Que se passe-t-il la nuit ?",
+        "On remplit les étagères et on vend les restes à la caravane de l'aube."
+      ],
+      [
+        "À quoi servent les étoiles ?",
+        "Chaque journée se termine en étoiles, c'est donc le score de la journée."
+      ],
+      [
+        "Comment se déplace-t-on sur téléphone ?",
+        "En maintenant et en faisant glisser un doigt n'importe où sur l'écran."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: hypercasual, tags 3D/cooking/food/idle/management/restaurant/simulation, canvas 1280x720 (landscape). No language list and no purchase field in the record."
+}

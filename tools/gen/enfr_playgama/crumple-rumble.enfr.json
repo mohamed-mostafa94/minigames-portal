@@ -1,0 +1,248 @@
+{
+  "slug": "crumple-rumble",
+  "name": "Crumple Rumble",
+  "publisher": "GameMonetize",
+  "category": "Stickman",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Crumple Rumble is a stickman brawl drawn on notebook paper, where the last hit decides how your rival leaves the page.",
+    "fr": "Crumple Rumble est une bagarre de bonhommes dessinés sur du papier à carreaux, où le dernier coup décide comment le rival quitte la page."
+  },
+  "controls": {
+    "en": [
+      "A and D move, W jumps, J punches, K kicks and L blocks",
+      "Shift dashes and I fires the special once the power bar is full",
+      "P pauses, and two players share one keyboard: A D W S with F, G, H and left Shift for the first, the arrows with K, L and right Shift for the second",
+      "On a touch screen a stick moves, a flick up jumps, and buttons cover attack, block and super"
+    ],
+    "fr": [
+      "A et D déplacent, W saute, J frappe au poing, K au pied et L bloque",
+      "Maj fait une ruée et I déclenche le coup spécial une fois la jauge pleine",
+      "P met en pause, et deux joueurs partagent un clavier : A D W S avec F, G, H et Maj gauche pour le premier, les flèches avec K, L et Maj droite pour le second",
+      "Sur écran tactile, un stick déplace, un geste vers le haut saute, et des boutons couvrent attaque, blocage et super"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Crumple Rumble, a doodle brawl with paper endings",
+      "description": "Crumple Rumble is a stickman fighting game on notebook paper: five doodle fighters, combos, a power bar, eleven silly endings and a two-player mode."
+    },
+    "fr": {
+      "title": "Crumple Rumble, une bagarre dessinée aux fins de papier",
+      "description": "Crumple Rumble est un jeu de combat de bonhommes sur papier : cinq combattants dessinés, des combos, onze fins loufoques et un mode à deux au clavier."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Crumple Rumble is",
+        "p": [
+          "Crumple Rumble is a stickman fighting game scribbled on notebook paper, and it takes the doodle seriously: the fighters are drawings, the arenas are pages, and the loser can end up folded into a paper plane.",
+          "The canvas is 1280 by 720, so it is drawn wide for a shared screen, which suits a game with a two-player mode on one keyboard."
+        ]
+      },
+      {
+        "h2": "The five fighters",
+        "p": [
+          "Five doodle fighters are on the roster, each drawn in the same ink and told apart by the shape of the scribble.",
+          "Ten ink colours unlock as you play, so a fighter can be redrawn in your own colour without changing what they do."
+        ]
+      },
+      {
+        "h2": "Punches, kicks and the power bar",
+        "p": [
+          "Punches and kicks chain into combos, and blocking is its own button rather than a direction held down.",
+          "The power bar fills as the fight goes and spends itself on a special move. A dash sits beside it, which is how a fight closes distance without walking into a punch."
+        ]
+      },
+      {
+        "h2": "The endings",
+        "p": [
+          "When a rival is dizzy the announcer shouts for you to wrap it up, and the last hit decides how they go.",
+          "Flattened, folded into a paper plane, inflated like a balloon, erased, and eight more silly endings are on the list. The ending is the joke the whole fight is building to."
+        ]
+      },
+      {
+        "h2": "The weapons on the page",
+        "p": [
+          "Pencils, staffs and pipes lie around the arena, and picking one up changes the reach of the next few seconds.",
+          "They are props in the drawing rather than a separate system, which is why a fight can turn on a pencil as easily as on a combo."
+        ]
+      },
+      {
+        "h2": "The modes",
+        "p": [
+          "The Arcade ladder is four rivals and a final boss. A Daily Challenge arrives with its own twist, Survival is endless, and the two-player mode puts a friend on the same keyboard or the same touch screen.",
+          "Four paper arenas each change the rules, and a floating switch flips any of them to a dark mode with low gravity, which is a different fight in the same place."
+        ]
+      },
+      {
+        "h2": "Reasons to come back",
+        "p": [
+          "Daily missions, a rank ladder and the ten ink colours give a session something to aim at beyond the next fight.",
+          "None of it is a grind: the missions are short, and the ladder measures what the endings do not."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "A and D move, W jumps, J punches, K kicks and L blocks, with Shift to dash and I for the special. P pauses.",
+          "Two players share the keyboard, the first on A D W S with F, G, H and left Shift and the second on the arrows with K, L and right Shift. On a touch screen a stick moves, a flick jumps and buttons cover the rest."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who wants a fighting game that is funny on purpose and short enough for a phone. The endings are the reward and the combos are the work.",
+          "A player who wants a serious fighter will find the depth thin and the joke everywhere, which is the trade the game makes."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A paper brawl where the fight is the setup and the crumpled ending is the punchline."
+        ]
+      },
+      {
+        "h2": "Why the paper matters",
+        "p": [
+          "The drawing is not only a style. A fighter folded into a plane leaves the page differently from one erased, and the arena is a sheet that the fight scribbles on.",
+          "That is also why the low gravity switch works: the same page, drawn at a different weight, plays like a different room."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Crumple Rumble",
+        "p": [
+          "Crumple Rumble est un jeu de combat de bonhommes griffonnés sur du papier à carreaux, et il prend le dessin au sérieux : les combattants sont des dessins, les arènes des pages, et le perdant peut finir plié en avion de papier.",
+          "La zone de jeu fait 1280 sur 720 : le jeu est dessiné large pour un écran partagé, ce qui convient à un mode à deux sur un seul clavier."
+        ]
+      },
+      {
+        "h2": "Les cinq combattants",
+        "p": [
+          "Cinq combattants dessinés composent le roster, tracés à la même encre et distingués par la forme du gribouillis.",
+          "Dix couleurs d'encre se débloquent en jouant, donc un combattant peut être redessiné dans votre couleur sans changer ce qu'il fait."
+        ]
+      },
+      {
+        "h2": "Coups, jambes et jauge",
+        "p": [
+          "Les coups de poing et de pied s'enchaînent en combos, et le blocage a son propre bouton plutôt qu'une direction maintenue.",
+          "La jauge se remplit au fil du combat et se dépense en coup spécial. Une ruée se place à côté, et c'est ainsi qu'un combat se rapproche sans marcher dans un coup."
+        ]
+      },
+      {
+        "h2": "Les fins",
+        "p": [
+          "Quand un rival est sonné, l'annonceur réclame la conclusion, et le dernier coup décide de la sortie.",
+          "Aplati, plié en avion de papier, gonflé comme un ballon, effacé, et huit autres fins loufoques figurent sur la liste. La fin est la chute que tout le combat prépare."
+        ]
+      },
+      {
+        "h2": "Les armes sur la page",
+        "p": [
+          "Des crayons, des bâtons et des tuyaux traînent dans l'arène, et en ramasser un change la portée des secondes suivantes.",
+          "Ce sont des objets du dessin plutôt qu'un système séparé, et c'est pourquoi un combat peut basculer sur un crayon aussi bien que sur un combo."
+        ]
+      },
+      {
+        "h2": "Les modes",
+        "p": [
+          "L'échelle Arcade, ce sont quatre rivaux et un boss final. Un défi quotidien arrive avec sa propre variante, la Survie est sans fin, et le mode à deux installe un ami sur le même clavier ou le même écran tactile.",
+          "Quatre arènes de papier changent chacune les règles, et un interrupteur flottant bascule n'importe laquelle en mode sombre à faible gravité, ce qui donne un autre combat au même endroit."
+        ]
+      },
+      {
+        "h2": "Des raisons de revenir",
+        "p": [
+          "Les missions quotidiennes, une échelle de rang et les dix couleurs d'encre donnent à une session un objectif au-delà du combat suivant.",
+          "Rien n'y est une corvée : les missions sont courtes, et l'échelle mesure ce que les fins ne mesurent pas."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "A et D déplacent, W saute, J frappe au poing, K au pied et L bloque, avec Maj pour la ruée et I pour le spécial. P met en pause.",
+          "Deux joueurs partagent le clavier, le premier sur A D W S avec F, G, H et Maj gauche, le second sur les flèches avec K, L et Maj droite. Sur écran tactile, un stick déplace, un geste vers le haut saute et des boutons couvrent le reste."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui veut un jeu de combat drôle exprès et assez court pour un téléphone. Les fins sont la récompense et les combos le travail.",
+          "Qui cherche un jeu de combat sérieux trouvera la profondeur mince et la blague partout, et c'est l'échange que le jeu propose."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Une bagarre de papier où le combat est la mise en place et la fin chiffonnée la chute."
+        ]
+      },
+      {
+        "h2": "Pourquoi le papier compte",
+        "p": [
+          "Le dessin n'est pas qu'un style. Un combattant plié en avion quitte la page autrement qu'un combattant effacé, et l'arène est une feuille que le combat griffonne.",
+          "C'est aussi pourquoi l'interrupteur de faible gravité fonctionne : la même page, dessinée d'un autre poids, se joue comme une autre salle."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What is Crumple Rumble?",
+        "A stickman fighting game drawn on notebook paper, with combos, weapons and eleven different ways for the loser to end up."
+      ],
+      [
+        "How many fighters are there?",
+        "Five doodle fighters, with ten ink colours to unlock for them."
+      ],
+      [
+        "Can two people play?",
+        "Yes, two players share one keyboard or one touch screen."
+      ],
+      [
+        "What are the modes?",
+        "An Arcade ladder of four rivals and a boss, a Daily Challenge, endless Survival and the two-player mode."
+      ],
+      [
+        "How does the special move work?",
+        "Charge the power bar during the fight, then press I to fire it."
+      ],
+      [
+        "What does the dark mode change?",
+        "It flips an arena to low gravity, which changes how the same space plays."
+      ]
+    ],
+    "fr": [
+      [
+        "Qu'est-ce que Crumple Rumble ?",
+        "Un jeu de combat de bonhommes dessiné sur papier, avec des combos, des armes et onze façons de finir pour le perdant."
+      ],
+      [
+        "Combien de combattants ?",
+        "Cinq combattants dessinés, avec dix couleurs d'encre à débloquer."
+      ],
+      [
+        "Peut-on jouer à deux ?",
+        "Oui, deux joueurs partagent un clavier ou un écran tactile."
+      ],
+      [
+        "Quels sont les modes ?",
+        "Une échelle Arcade de quatre rivaux et un boss, un défi quotidien, une Survie sans fin et le mode à deux."
+      ],
+      [
+        "Comment marche le coup spécial ?",
+        "On charge la jauge pendant le combat, puis on appuie sur I pour le déclencher."
+      ],
+      [
+        "Que change le mode sombre ?",
+        "Il bascule une arène en faible gravité, ce qui change la façon dont le même espace se joue."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: stickman, tags 2 player/action/arcade/brawl/fighting/street fighting, canvas 1280x720 (landscape), two-player keys and touch controls from the instructions. No language list and no purchase field in the record."
+}
