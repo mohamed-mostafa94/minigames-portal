@@ -195,7 +195,14 @@ def main():
     no_poster = []
     absent_games = []      # a listed game with no page at all in some language
 
-    for slug in catalogue():
+    # A game whose page exists and asks to be indexed belongs in the sitemap whether or not the
+    # catalogue lists it (measured 15 Dec 2026: 179 indexable pages were live and missing).
+    # moto-x3m is left out on purpose: its URL is 301 on Cloudflare today (R14), so listing it
+    # would point a search engine at a redirect. Take it off this list when the rule is gone.
+    SKIP = {"moto-x3m"}
+    slugs = set(catalogue())
+    slugs |= {p.parent.name for p in (ROOT / "game").glob("*/index.html")}
+    for slug in sorted(slugs - SKIP):
         path = "game/%s" % slug
         langs, refused, absent = indexable_langs(path)
         if refused:
