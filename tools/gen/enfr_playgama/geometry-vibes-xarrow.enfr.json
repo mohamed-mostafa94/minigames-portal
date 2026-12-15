@@ -1,270 +1,270 @@
 {
- "slug": "geometry-vibes-xarrow",
- "name": "Geometry Vibes X-Arrow",
- "publisher": "Playgama",
- "category": "Arcade",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Geometry Vibes X-Arrow is an arcade game of pure reaction: you steer an arrow through geometric corridors, every press lifts it and every release drops it, and the goal is to reach the gate without touching anything. Five modes and local play for up to four players on one device. Geometry Vibes X-Arrow supports Arabic and runs on phone and computer with no in-game purchases.",
-  "fr": "Geometry Vibes X-Arrow est un jeu arcade de pure réaction : vous pilotez une flèche dans des couloirs géométriques, chaque appui la fait monter et chaque relâchement la fait descendre, et le but est d'atteindre la porte sans rien toucher. Cinq modes et du jeu local jusqu'à quatre joueurs sur un appareil. Geometry Vibes X-Arrow prend en charge l'arabe et tourne sur téléphone et ordinateur sans achats intégrés."
- },
- "controls": {
-  "en": [
-   "The left mouse button or Space to rise, and release to fall",
-   "In multiplayer the other players use H, L and the up arrow",
-   "Touch is supported on phone and tablet"
-  ],
-  "fr": [
-   "Le bouton gauche de la souris ou Space pour monter, et relâcher pour descendre",
-   "En multijoueur, les autres joueurs utilisent H, L et la flèche haut",
-   "Le tactile est pris en charge sur téléphone et tablette"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Geometry Vibes X-Arrow: an arrow in geometric corridors",
-   "description": "An arcade reaction game: every press lifts the arrow and every release drops it, and you reach the gate without touching. Five modes, up to four players."
+  "slug": "geometry-vibes-xarrow",
+  "name": "Geometry Vibes X-Arrow",
+  "publisher": "Playgama",
+  "category": "Arcade",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Geometry Vibes X-Arrow is an arcade game of pure reaction: you steer an arrow through geometric corridors, every press lifts it and every release drops it, and the goal is to reach the gate without touching anything. Five modes and local play for up to four players on one device. Geometry Vibes X-Arrow supports Arabic and runs on phone and computer with no in-game purchases.",
+    "fr": "Geometry Vibes X-Arrow est un jeu arcade de pure réaction : vous pilotez une flèche dans des couloirs géométriques, chaque appui la fait monter et chaque relâchement la fait descendre, et le but est d'atteindre la porte sans rien toucher. Cinq modes et du jeu local jusqu'à quatre joueurs sur un appareil. Geometry Vibes X-Arrow prend en charge l'arabe et tourne sur téléphone et ordinateur sans achats intégrés."
   },
-  "fr": {
-   "title": "Geometry Vibes X-Arrow : une flèche dans des couloirs géométriques",
-   "description": "Un jeu arcade de réaction : chaque appui monte la flèche, chaque relâchement la descend, et il faut atteindre la porte sans toucher. Cinq modes."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Geometry Vibes X-Arrow is",
-    "p": [
-     "An arcade game built on a single idea: you guide an arrow through geometric corridors and reach the gate at the end of each path without touching anything.",
-     "Every press changes your height, every obstacle tests your timing, and every mode tests a different part of your command of it.",
-     "The publisher's data files it under arcade and multiplayer, with tags pointing at reaction, speed and endless play."
+  "controls": {
+    "en": [
+      "The left mouse button or Space to rise, and release to fall",
+      "In multiplayer the other players use H, L and the up arrow",
+      "Touch is supported on phone and tablet"
+    ],
+    "fr": [
+      "Le bouton gauche de la souris ou Space pour monter, et relâcher pour descendre",
+      "En multijoueur, les autres joueurs utilisent H, L et la flèche haut",
+      "Le tactile est pris en charge sur téléphone et tablette"
     ]
-   },
-   {
-    "h2": "The five modes",
-    "p": [
-     "Classic Mode holds levels built by hand, with fixed structures and a difficulty that rises, while Spam Mode is a survival test in which the walls close in gradually and players compare the longest time they lasted.",
-     "Endless Mode is about distance: the arrow speeds up and the level runs without an end, and the aim is to get further than before you crash. Challenge Mode gives five stages for advanced players that want strong timing, short moves and steady precision.",
-     "The fifth is local multiplayer, and it is the one that changes the whole rhythm."
+  },
+  "meta": {
+    "en": {
+      "title": "Geometry Vibes X-Arrow: an arrow in geometric corridors",
+      "description": "An arcade reaction game: every press lifts the arrow and every release drops it, and you reach the gate without touching. Five modes, up to four players."
+    },
+    "fr": {
+      "title": "Geometry Vibes X-Arrow : une flèche dans des couloirs géométriques",
+      "description": "Un jeu arcade de réaction : chaque appui monte la flèche, chaque relâchement la descend, et il faut atteindre la porte sans toucher. Cinq modes."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Geometry Vibes X-Arrow is",
+        "p": [
+          "An arcade game built on a single idea: you guide an arrow through geometric corridors and reach the gate at the end of each path without touching anything.",
+          "Every press changes your height, every obstacle tests your timing, and every mode tests a different part of your command of it.",
+          "The publisher's data files it under arcade and multiplayer, with tags pointing at reaction, speed and endless play."
+        ]
+      },
+      {
+        "h2": "The five modes",
+        "p": [
+          "Classic Mode holds levels built by hand, with fixed structures and a difficulty that rises, while Spam Mode is a survival test in which the walls close in gradually and players compare the longest time they lasted.",
+          "Endless Mode is about distance: the arrow speeds up and the level runs without an end, and the aim is to get further than before you crash. Challenge Mode gives five stages for advanced players that want strong timing, short moves and steady precision.",
+          "The fifth is local multiplayer, and it is the one that changes the whole rhythm."
+        ]
+      },
+      {
+        "h2": "Where it sits in the series",
+        "p": [
+          "The game presents itself as the newest release in the Geometry Vibes series and calls itself the most competitive and the most customisable so far.",
+          "That claim of deep customisation and endless replay comes from the publisher, and it covers the whole series rather than one mode."
+        ]
+      },
+      {
+        "h2": "Four players on one machine",
+        "p": [
+          "Two, three or four players can share one device, and each of them holds separate keys.",
+          "The contest is a race, so the first to arrive wins, which fills the screen quickly and turns precision into direct pressure."
+        ]
+      },
+      {
+        "h2": "Speed as the danger",
+        "p": [
+          "In Endless Mode the arrow accelerates, which means the distance you cover each second grows and your decision window shrinks the further you go.",
+          "That is why the publisher measures this mode in distance rather than points: the number that matters is how far you travelled before the crash."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "The left mouse button or the space bar lifts the arrow, and letting go brings it down.",
+          "The other players in a local session take H, L and the up arrow, and touch is supported on a phone or a tablet."
+        ]
+      },
+      {
+        "h2": "Why one button is enough",
+        "p": [
+          "The game needs no more than a single key, and that is the challenge rather than a simplification: the whole decision is when to press and when to release.",
+          "With the arrow accelerating in Endless Mode, every fraction of a second becomes a decision, and one mistake is not repaired."
+        ]
+      },
+      {
+        "h2": "Customisation and repetition",
+        "p": [
+          "The publisher states that the game carries deep customisation and replay that does not end, and that the series reached its most competitive and most customisable point in this release.",
+          "That is the publisher's own framing of what the customisation offers."
+        ]
+      },
+      {
+        "h2": "Languages and the phone",
+        "p": [
+          "Seven languages are named: Arabic (ar-EG), English, German, Spanish, Portuguese, Russian and Turkish.",
+          "Three platforms are supported and the screen is landscape, and the publisher states that the game carries no in-game purchases.",
+          "The practical meaning is that an Arabic speaker reads the menus and the instructions in Arabic, not only a description page."
+        ]
+      },
+      {
+        "h2": "Advice for a first session",
+        "p": [
+          "Do not hold the key down, since continuous pressing pins the arrow to the ceiling and the middle of the corridor is where it needs to sit.",
+          "Take Classic before Challenge, because the levels built by hand teach the distances that the advanced stages assume.",
+          "In Spam Mode watch both sides rather than only the nearest wall, since the closing comes from two directions.",
+          "And in a local session leave yourself room, because four arrows in one corridor make a collision a question of when."
+        ]
+      },
+      {
+        "h2": "Who plays it and when",
+        "p": [
+          "A short session between two pieces of work suits it best: one run takes less than a minute, and comparing two attempts shows the improvement.",
+          "Anyone wanting to play with friends on one device will find enough noise in the local mode for a single minute."
+        ]
+      },
+      {
+        "h2": "In short",
+        "p": [
+          "Geometry Vibes X-Arrow is one button and five ways to use it: handcrafted levels, closing walls, an endless sprint, five advanced stages, and four players racing on one keyboard.",
+          "It reads in Arabic, it carries no in-game purchases, and a single run costs less than a minute of your time."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Geometry Vibes X-Arrow",
+        "p": [
+          "Un jeu d'arcade bâti sur une idée unique : vous guidez une flèche dans des couloirs géométriques et atteignez la porte au bout de chaque trajet sans rien toucher.",
+          "Chaque appui change votre hauteur, chaque obstacle éprouve votre timing, et chaque mode éprouve une part différente de votre maîtrise.",
+          "Les données de l'éditeur le classent en arcade et multijoueur, avec des étiquettes de réflexe, de vitesse et de jeu sans fin."
+        ]
+      },
+      {
+        "h2": "Les cinq modes",
+        "p": [
+          "Le mode Classic contient des niveaux construits à la main, aux structures fixes et à la difficulté croissante, tandis que le mode Spam est une épreuve de survie où les murs se referment peu à peu et où les joueurs comparent la plus longue durée tenue.",
+          "Le mode Endless porte sur la distance : la flèche accélère et le niveau s'étend sans fin, et le but est d'aller plus loin qu'avant l'accident. Le mode Challenge donne cinq étapes pour joueurs avancés qui demandent un timing solide, des gestes courts et une précision constante.",
+          "Le cinquième est le multijoueur local, et c'est lui qui change tout le rythme."
+        ]
+      },
+      {
+        "h2": "Sa place dans la série",
+        "p": [
+          "Le jeu se présente comme la dernière sortie de la série Geometry Vibes et comme la plus compétitive et la plus personnalisable à ce jour."
+        ]
+      },
+      {
+        "h2": "Quatre joueurs sur une machine",
+        "p": [
+          "Deux, trois ou quatre joueurs peuvent partager un appareil, et chacun dispose de touches séparées.",
+          "La compétition est une course, donc le premier arrivé gagne, ce qui remplit l'écran vite et transforme la précision en pression directe."
+        ]
+      },
+      {
+        "h2": "La vitesse comme danger",
+        "p": [
+          "En mode Endless la flèche accélère, ce qui veut dire que la distance parcourue chaque seconde augmente et que votre marge de décision se réduit à mesure.",
+          "C'est pourquoi l'éditeur mesure ce mode en distance et non en points : le chiffre qui compte est celui du trajet avant l'accident."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Le bouton gauche de la souris ou la barre d'espace fait monter la flèche, et relâcher la fait descendre.",
+          "Les autres joueurs d'une séance locale prennent H, L et la flèche du haut, et le tactile est pris en charge sur téléphone ou tablette."
+        ]
+      },
+      {
+        "h2": "Pourquoi une touche suffit",
+        "p": [
+          "Le jeu n'a besoin que d'une touche, et c'est là le défi plutôt qu'une simplification : toute la décision est de savoir quand appuyer et quand relâcher.",
+          "Avec la flèche qui accélère en mode Endless, chaque fraction de seconde devient une décision, et une erreur ne se répare pas."
+        ]
+      },
+      {
+        "h2": "La personnalisation et la répétition",
+        "p": [
+          "L'éditeur indique que le jeu offre une personnalisation profonde et une rejouabilité sans fin, et que la série atteint dans cette sortie son point le plus compétitif et le plus personnalisable.",
+          "C'est la façon dont l'éditeur présente lui-même ce que la personnalisation apporte."
+        ]
+      },
+      {
+        "h2": "Les langues et le téléphone",
+        "p": [
+          "Sept langues sont nommées : l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+          "Trois plateformes sont prises en charge et l'écran est en paysage, et l'éditeur indique que le jeu ne comporte aucun achat intégré.",
+          "Le sens pratique est qu'un arabophone lit les menus et les consignes en arabe."
+        ]
+      },
+      {
+        "h2": "Conseils pour une première séance",
+        "p": [
+          "Ne gardez pas la touche enfoncée, car un appui continu colle la flèche au plafond et c'est au milieu du couloir qu'elle doit se tenir.",
+          "Prenez Classic avant Challenge, car les niveaux faits à la main enseignent les distances que les étapes avancées supposent.",
+          "En mode Spam, surveillez les deux côtés et pas seulement le mur le plus proche, car la fermeture vient de deux directions.",
+          "Et en séance locale, laissez-vous de la place, car quatre flèches dans un couloir font de la collision une question de moment."
+        ]
+      },
+      {
+        "h2": "Qui y joue et quand",
+        "p": [
+          "Une courte séance entre deux tâches lui convient le mieux : une course prend moins d'une minute et comparer deux essais montre le progrès."
+        ]
+      },
+      {
+        "h2": "En bref",
+        "p": [
+          "Geometry Vibes X-Arrow, c'est une touche et cinq façons de l'employer : des niveaux faits à la main, des murs qui se referment, un sprint sans fin, cinq étapes avancées et quatre joueurs qui courent sur un clavier.",
+          "Il se lit en arabe, il ne comporte aucun achat intégré, et une course coûte moins d'une minute de votre temps."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Where it sits in the series",
-    "p": [
-     "The game presents itself as the newest release in the Geometry Vibes series and calls itself the most competitive and the most customisable so far.",
-     "That claim of deep customisation and endless replay comes from the publisher, and it covers the whole series rather than one mode."
+  },
+  "faq": {
+    "en": [
+      [
+        "Is Geometry Vibes X-Arrow free?",
+        "Geometry Vibes X-Arrow plays in the browser, and the publisher states there are no in-game purchases."
+      ],
+      [
+        "Does it support Arabic?",
+        "Yes, Arabic (ar-EG) is one of seven languages the publisher lists."
+      ],
+      [
+        "What is the goal of the game?",
+        "To reach the gate at the end of the path without touching any obstacle."
+      ],
+      [
+        "How many modes are there?",
+        "Five: Classic, Spam, Endless, Challenge and local multiplayer."
+      ],
+      [
+        "How many players on one device?",
+        "Up to four, and each player has separate keys."
+      ],
+      [
+        "Does Geometry Vibes X-Arrow work on a phone?",
+        "Yes, it is listed for Android and iOS, touch is supported, and the screen is landscape only."
+      ]
+    ],
+    "fr": [
+      [
+        "Geometry Vibes X-Arrow est-il gratuit ?",
+        "Geometry Vibes X-Arrow se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+      ],
+      [
+        "Prend-il en charge l'arabe ?",
+        "Oui, l'arabe (ar-EG) fait partie des sept langues annoncées par l'éditeur."
+      ],
+      [
+        "Quel est le but du jeu ?",
+        "Atteindre la porte au bout du parcours sans toucher aucun obstacle."
+      ],
+      [
+        "Combien de modes propose-t-il ?",
+        "Cinq : Classic, Spam, Endless, Challenge et le multijoueur local."
+      ],
+      [
+        "Combien de joueurs sur un même appareil ?",
+        "Jusqu'à quatre, et chaque joueur a ses propres touches."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, il est annoncé pour Android et iOS, le tactile est pris en charge et l'écran est en paysage uniquement."
+      ]
     ]
-   },
-   {
-    "h2": "Four players on one machine",
-    "p": [
-     "Two, three or four players can share one device, and each of them holds separate keys.",
-     "The contest is a race, so the first to arrive wins, which fills the screen quickly and turns precision into direct pressure."
-    ]
-   },
-   {
-    "h2": "Speed as the danger",
-    "p": [
-     "In Endless Mode the arrow accelerates, which means the distance you cover each second grows and your decision window shrinks the further you go.",
-     "That is why the publisher measures this mode in distance rather than points: the number that matters is how far you travelled before the crash."
-    ]
-   },
-   {
-    "h2": "The controls",
-    "p": [
-     "The left mouse button or the space bar lifts the arrow, and letting go brings it down.",
-     "The other players in a local session take H, L and the up arrow, and touch is supported on a phone or a tablet."
-    ]
-   },
-   {
-    "h2": "Why one button is enough",
-    "p": [
-     "The game needs no more than a single key, and that is the challenge rather than a simplification: the whole decision is when to press and when to release.",
-     "With the arrow accelerating in Endless Mode, every fraction of a second becomes a decision, and one mistake is not repaired."
-    ]
-   },
-   {
-    "h2": "Customisation and repetition",
-    "p": [
-     "The publisher states that the game carries deep customisation and replay that does not end, and that the series reached its most competitive and most customisable point in this release.",
-     "That is the publisher's own framing of what the customisation offers."
-    ]
-   },
-   {
-    "h2": "Languages and the phone",
-    "p": [
-     "Seven languages are named: Arabic (ar-EG), English, German, Spanish, Portuguese, Russian and Turkish.",
-     "Three platforms are supported and the screen is landscape, and the publisher states that the game carries no in-game purchases.",
-     "The practical meaning is that an Arabic speaker reads the menus and the instructions in Arabic, not only a description page."
-    ]
-   },
-   {
-    "h2": "Advice for a first session",
-    "p": [
-     "Do not hold the key down, since continuous pressing pins the arrow to the ceiling and the middle of the corridor is where it needs to sit.",
-     "Take Classic before Challenge, because the levels built by hand teach the distances that the advanced stages assume.",
-     "In Spam Mode watch both sides rather than only the nearest wall, since the closing comes from two directions.",
-     "And in a local session leave yourself room, because four arrows in one corridor make a collision a question of when."
-    ]
-   },
-   {
-    "h2": "Who plays it and when",
-    "p": [
-     "A short session between two pieces of work suits it best: one run takes less than a minute, and comparing two attempts shows the improvement.",
-     "Anyone wanting to play with friends on one device will find enough noise in the local mode for a single minute."
-    ]
-   },
-   {
-    "h2": "In short",
-    "p": [
-     "Geometry Vibes X-Arrow is one button and five ways to use it: handcrafted levels, closing walls, an endless sprint, five advanced stages, and four players racing on one keyboard.",
-     "It reads in Arabic, it carries no in-game purchases, and a single run costs less than a minute of your time."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Geometry Vibes X-Arrow",
-    "p": [
-     "Un jeu d'arcade bâti sur une idée unique : vous guidez une flèche dans des couloirs géométriques et atteignez la porte au bout de chaque trajet sans rien toucher.",
-     "Chaque appui change votre hauteur, chaque obstacle éprouve votre timing, et chaque mode éprouve une part différente de votre maîtrise.",
-     "Les données de l'éditeur le classent en arcade et multijoueur, avec des étiquettes de réflexe, de vitesse et de jeu sans fin."
-    ]
-   },
-   {
-    "h2": "Les cinq modes",
-    "p": [
-     "Le mode Classic contient des niveaux construits à la main, aux structures fixes et à la difficulté croissante, tandis que le mode Spam est une épreuve de survie où les murs se referment peu à peu et où les joueurs comparent la plus longue durée tenue.",
-     "Le mode Endless porte sur la distance : la flèche accélère et le niveau s'étend sans fin, et le but est d'aller plus loin qu'avant l'accident. Le mode Challenge donne cinq étapes pour joueurs avancés qui demandent un timing solide, des gestes courts et une précision constante.",
-     "Le cinquième est le multijoueur local, et c'est lui qui change tout le rythme."
-    ]
-   },
-   {
-    "h2": "Sa place dans la série",
-    "p": [
-     "Le jeu se présente comme la dernière sortie de la série Geometry Vibes et comme la plus compétitive et la plus personnalisable à ce jour."
-    ]
-   },
-   {
-    "h2": "Quatre joueurs sur une machine",
-    "p": [
-     "Deux, trois ou quatre joueurs peuvent partager un appareil, et chacun dispose de touches séparées.",
-     "La compétition est une course, donc le premier arrivé gagne, ce qui remplit l'écran vite et transforme la précision en pression directe."
-    ]
-   },
-   {
-    "h2": "La vitesse comme danger",
-    "p": [
-     "En mode Endless la flèche accélère, ce qui veut dire que la distance parcourue chaque seconde augmente et que votre marge de décision se réduit à mesure.",
-     "C'est pourquoi l'éditeur mesure ce mode en distance et non en points : le chiffre qui compte est celui du trajet avant l'accident."
-    ]
-   },
-   {
-    "h2": "Les commandes",
-    "p": [
-     "Le bouton gauche de la souris ou la barre d'espace fait monter la flèche, et relâcher la fait descendre.",
-     "Les autres joueurs d'une séance locale prennent H, L et la flèche du haut, et le tactile est pris en charge sur téléphone ou tablette."
-    ]
-   },
-   {
-    "h2": "Pourquoi une touche suffit",
-    "p": [
-     "Le jeu n'a besoin que d'une touche, et c'est là le défi plutôt qu'une simplification : toute la décision est de savoir quand appuyer et quand relâcher.",
-     "Avec la flèche qui accélère en mode Endless, chaque fraction de seconde devient une décision, et une erreur ne se répare pas."
-    ]
-   },
-   {
-    "h2": "La personnalisation et la répétition",
-    "p": [
-     "L'éditeur indique que le jeu offre une personnalisation profonde et une rejouabilité sans fin, et que la série atteint dans cette sortie son point le plus compétitif et le plus personnalisable.",
-     "C'est la façon dont l'éditeur présente lui-même ce que la personnalisation apporte."
-    ]
-   },
-   {
-    "h2": "Les langues et le téléphone",
-    "p": [
-     "Sept langues sont nommées : l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le portugais, le russe et le turc.",
-     "Trois plateformes sont prises en charge et l'écran est en paysage, et l'éditeur indique que le jeu ne comporte aucun achat intégré.",
-     "Le sens pratique est qu'un arabophone lit les menus et les consignes en arabe, et pas seulement une page de présentation."
-    ]
-   },
-   {
-    "h2": "Conseils pour une première séance",
-    "p": [
-     "Ne gardez pas la touche enfoncée, car un appui continu colle la flèche au plafond et c'est au milieu du couloir qu'elle doit se tenir.",
-     "Prenez Classic avant Challenge, car les niveaux faits à la main enseignent les distances que les étapes avancées supposent.",
-     "En mode Spam, surveillez les deux côtés et pas seulement le mur le plus proche, car la fermeture vient de deux directions.",
-     "Et en séance locale, laissez-vous de la place, car quatre flèches dans un couloir font de la collision une question de moment."
-    ]
-   },
-   {
-    "h2": "Qui y joue et quand",
-    "p": [
-     "Une courte séance entre deux tâches lui convient le mieux : une course prend moins d'une minute et comparer deux essais montre le progrès."
-    ]
-   },
-   {
-    "h2": "En bref",
-    "p": [
-     "Geometry Vibes X-Arrow, c'est une touche et cinq façons de l'employer : des niveaux faits à la main, des murs qui se referment, un sprint sans fin, cinq étapes avancées et quatre joueurs qui courent sur un clavier.",
-     "Il se lit en arabe, il ne comporte aucun achat intégré, et une course coûte moins d'une minute de votre temps."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "Is Geometry Vibes X-Arrow free?",
-    "Geometry Vibes X-Arrow plays in the browser, and the publisher states there are no in-game purchases."
-   ],
-   [
-    "Does it support Arabic?",
-    "Yes, Arabic (ar-EG) is one of seven languages the publisher lists."
-   ],
-   [
-    "What is the goal of the game?",
-    "To reach the gate at the end of the path without touching any obstacle."
-   ],
-   [
-    "How many modes are there?",
-    "Five: Classic, Spam, Endless, Challenge and local multiplayer."
-   ],
-   [
-    "How many players on one device?",
-    "Up to four, and each player has separate keys."
-   ],
-   [
-    "Does Geometry Vibes X-Arrow work on a phone?",
-    "Yes, it is listed for Android and iOS, touch is supported, and the screen is landscape only."
-   ]
-  ],
-  "fr": [
-   [
-    "Geometry Vibes X-Arrow est-il gratuit ?",
-    "Geometry Vibes X-Arrow se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
-   ],
-   [
-    "Prend-il en charge l'arabe ?",
-    "Oui, l'arabe (ar-EG) fait partie des sept langues annoncées par l'éditeur."
-   ],
-   [
-    "Quel est le but du jeu ?",
-    "Atteindre la porte au bout du parcours sans toucher aucun obstacle."
-   ],
-   [
-    "Combien de modes propose-t-il ?",
-    "Cinq : Classic, Spam, Endless, Challenge et le multijoueur local."
-   ],
-   [
-    "Combien de joueurs sur un même appareil ?",
-    "Jusqu'à quatre, et chaque joueur a ses propres touches."
-   ],
-   [
-    "Fonctionne-t-il sur téléphone ?",
-    "Oui, il est annoncé pour Android et iOS, le tactile est pris en charge et l'écran est en paysage uniquement."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record (games.json): arcade reaction game, guide an arrow through geometric paths to a portal without touching anything, every tap changes altitude, five modes (Classic handcrafted levels, Spam survival with closing walls, Endless accelerating distance, Challenge five advanced stages, local multiplayer), local multiplayer for 2-4 players with separate keys (H, L, Up arrow), customization and endless replayability claimed, controls left click or Space to rise and release to fall, touch supported, 7 languages incl ar-EG, landscape only, Android/iOS/Desktop, no in-game purchases. Not played by me; page says so."
+  },
+  "notes": "Playgama catalogue record (games.json): arcade reaction game, guide an arrow through geometric paths to a portal without touching anything, every tap changes altitude, five modes (Classic handcrafted levels, Spam survival with closing walls, Endless accelerating distance, Challenge five advanced stages, local multiplayer), local multiplayer for 2-4 players with separate keys (H, L, Up arrow), customization and endless replayability claimed, controls left click or Space to rise and release to fall, touch supported, 7 languages incl ar-EG, landscape only, Android/iOS/Desktop, no in-game purchases. Not played by me; page says so."
 }

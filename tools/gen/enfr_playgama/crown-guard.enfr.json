@@ -1,220 +1,220 @@
 {
- "slug": "crown-guard",
- "name": "Crown Guard",
- "publisher": "Playgama",
- "category": "Strategy",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Crown Guard is an action tower defense game: you are a king, the castle behind you is yours, and the enemy arrives in hordes. You collect gold, build and upgrade towers, recruit knights and call down a royal strike, across 100 maps in 10 biomes.",
-  "fr": "Crown Guard est un jeu d'action et de tower defense : vous êtes un roi, le château derrière vous est le vôtre et l'ennemi arrive en hordes. Vous ramassez de l'or, construisez et améliorez des tours, recrutez des chevaliers et déclenchez une frappe royale, sur 100 cartes réparties en 10 biomes."
- },
- "controls": {
-  "en": [
-   "Move with WASD, the arrow keys, or by holding and dragging with the mouse or a finger",
-   "Stop moving and the king shoots on his own. Stand still on a marked plot to construct or upgrade a defense, and press Space or tap the strike button for the royal strike.",
-   "The publisher lists Android, iOS and desktop, and the game is portrait: vertical on, horizontal off."
-  ],
-  "fr": [
-   "Se déplacer avec WASD, les flèches, ou en maintenant le clic et en glissant à la souris ou au doigt",
-   "Arrêtez de bouger et le roi tire tout seul. Restez immobile sur une parcelle marquée pour construire ou améliorer une défense, et appuyez sur la barre d'espace ou sur le bouton de frappe pour la frappe royale.",
-   "L'éditeur annonce Android, iOS et ordinateur, et le jeu est en portrait : vertical activé, horizontal désactivé."
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Crown Guard: a king, a castle and 100 tower defense maps",
-   "description": "An action tower defense game: collect gold, build towers, recruit knights and hold five waves to open the next map. 100 maps in 10 biomes and 22 languages."
+  "slug": "crown-guard",
+  "name": "Crown Guard",
+  "publisher": "Playgama",
+  "category": "Strategy",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Crown Guard is an action tower defense game: you are a king, the castle behind you is yours, and the enemy arrives in hordes. You collect gold, build and upgrade towers, recruit knights and call down a royal strike, across 100 maps in 10 biomes.",
+    "fr": "Crown Guard est un jeu d'action et de tower defense : vous êtes un roi, le château derrière vous est le vôtre et l'ennemi arrive en hordes. Vous ramassez de l'or, construisez et améliorez des tours, recrutez des chevaliers et déclenchez une frappe royale, sur 100 cartes réparties en 10 biomes."
   },
-  "fr": {
-   "title": "Crown Guard : un roi, un château et 100 cartes de tower defense",
-   "description": "Un jeu d'action et de tower defense : ramasser l'or, bâtir des tours, recruter des chevaliers et tenir cinq vagues. 100 cartes, 10 biomes."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Crown Guard is",
-    "p": [
-     "An action tower defense game from the Playgama catalogue. You are a king, the castle behind you is yours, and the enemy comes in hordes. The publisher's summary names four things you do: collect gold, build and upgrade towers, recruit knights, and unleash a royal strike.",
-     "The publisher files it under action, arcade, adventure, strategy, skill, 3d, shooting and tower defense at once. That reads right for a game where the king stands on the field himself instead of watching a lane from above."
+  "controls": {
+    "en": [
+      "Move with WASD, the arrow keys, or by holding and dragging with the mouse or a finger",
+      "Stop moving and the king shoots on his own. Stand still on a marked plot to construct or upgrade a defense, and press Space or tap the strike button for the royal strike.",
+      "The publisher lists Android, iOS and desktop, and the game is portrait: vertical on, horizontal off."
+    ],
+    "fr": [
+      "Se déplacer avec WASD, les flèches, ou en maintenant le clic et en glissant à la souris ou au doigt",
+      "Arrêtez de bouger et le roi tire tout seul. Restez immobile sur une parcelle marquée pour construire ou améliorer une défense, et appuyez sur la barre d'espace ou sur le bouton de frappe pour la frappe royale.",
+      "L'éditeur annonce Android, iOS et ordinateur, et le jeu est en portrait : vertical activé, horizontal désactivé."
     ]
-   },
-   {
-    "h2": "Gold, plots and one decision",
-    "p": [
-     "Enemies drop gold when they fall, and gold pays for everything else. The loop is short: pick up the dropped gold, then stand still on a marked building plot to construct or upgrade a defense.",
-     "The king shoots on his own, but only while he is not moving. The same stillness builds. So the game keeps asking one question, and it is about position: where do I stop? In the open you fire and get surrounded. On a plot you build and stop firing. Moving collects gold and answers nothing."
+  },
+  "meta": {
+    "en": {
+      "title": "Crown Guard: a king, a castle and 100 tower defense maps",
+      "description": "An action tower defense game: collect gold, build towers, recruit knights and hold five waves to open the next map. 100 maps in 10 biomes and 22 languages."
+    },
+    "fr": {
+      "title": "Crown Guard : un roi, un château et 100 cartes de tower defense",
+      "description": "Un jeu d'action et de tower defense : ramasser l'or, bâtir des tours, recruter des chevaliers et tenir cinq vagues. 100 cartes, 10 biomes."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Crown Guard is",
+        "p": [
+          "An action tower defense game from the Playgama catalogue. You are a king, the castle behind you is yours, and the enemy comes in hordes. The publisher's summary names four things you do: collect gold, build and upgrade towers, recruit knights, and unleash a royal strike.",
+          "The publisher files it under action, arcade, adventure, strategy, skill, 3d, shooting and tower defense at once. That reads right for a game where the king stands on the field himself instead of watching a lane from above."
+        ]
+      },
+      {
+        "h2": "Gold, plots and one decision",
+        "p": [
+          "Enemies drop gold when they fall, and gold pays for everything else. The loop is short: pick up the dropped gold, then stand still on a marked building plot to construct or upgrade a defense.",
+          "The king shoots on his own, but only while he is not moving. The same stillness builds. So the game keeps asking one question, and it is about position: where do I stop? In the open you fire and get surrounded. On a plot you build and stop firing. Moving collects gold and answers nothing."
+        ]
+      },
+      {
+        "h2": "The royal strike",
+        "p": [
+          "Space, or the strike button on a touch screen, calls a strike on nearby enemies. It is the move for a crowd that has come too close.",
+          "It is worth holding back until the field is packed, since the strike is what clears the ground the king is standing on."
+        ]
+      },
+      {
+        "h2": "Five waves and a reward",
+        "p": [
+          "A map is held for five waves, and protecting the castle through all five opens the next map. After each wave the game offers a reward and you choose one.",
+          "That choice is what makes two runs of the same map different, and it arrives in the calmest moment of the map. The calm between waves is the moment to think about what the next one will ask."
+        ]
+      },
+      {
+        "h2": "Crowns outlive the map",
+        "p": [
+          "Permanent progress runs on crowns, spent in the pause menu. The publisher describes what they buy as strengthening the king with permanent upgrades, and lists new defenses as something that unlocks as you go.",
+          "The split explains the shape of the campaign. Gold belongs to the map you are on and ends with it. Crowns belong to you and carry forward, which is what turns 100 maps into one long climb instead of 100 separate tries."
+        ]
+      },
+      {
+        "h2": "A hundred maps, a portrait screen and 22 languages",
+        "p": [
+          "The size the publisher gives is 100 maps across 10 biomes, which averages ten maps per biome. Biomes change the ground and the sky over the towers, so the number reads as content rather than as variety.",
+          "The game is portrait, with vertical on and horizontal off, and it is listed for Android, iOS and desktop. On a keyboard you move with WASD or the arrows. Crown Guard also lists in-game purchases, and it lists 22 languages, including English, Arabic and French."
+        ]
+      },
+      {
+        "h2": "What opens as you go",
+        "p": [
+          "The defences open gradually: you start with a limited set of towers, the range of what you can build widens, and the king's own abilities gain permanent upgrades alongside them.",
+          "That is why a map is not a fresh start. The crowns you spend in the pause menu carry into the next map, so a hard wave is answered twice, once on the field and once in the upgrade list.",
+          "A vertical screen on a phone is unusual for this genre, and it suits the touch control, which is built on a continuous drag rather than a series of taps, because the finger stays on the screen while you move."
+        ]
+      },
+      {
+        "h2": "Five hundred waves in all",
+        "p": [
+          "Five waves on each of a hundred maps comes to five hundred waves along the whole road, which explains how the game is built: one wave is short, one map is a single sitting, and the permanent upgrade is what carries you into the next map instead of repeating the last.",
+          "A sitting therefore ends at a natural point, after a reward and before the next map, and the crowns you spent are still there when you come back."
+        ]
+      },
+      {
+        "h2": "In short",
+        "p": [
+          "Crown Guard puts the king on the field himself, so every second of standing still is spent on either firing or building and never on both.",
+          "A hundred maps of five waves, a reward between them, and crowns that outlive the map turn it into one long climb, and the portrait screen suits a thumb held on the glass."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Crown Guard",
+        "p": [
+          "Un jeu d'action et de tower defense du catalogue Playgama. Vous êtes un roi, le château derrière vous est le vôtre et l'ennemi arrive en hordes. Le résumé de l'éditeur nomme quatre gestes : ramasser l'or, construire et améliorer des tours, recruter des chevaliers, déclencher une frappe royale.",
+          "L'éditeur le classe à la fois en action, arcade, aventure, stratégie, habileté, 3d, tir et tower defense. Cela décrit bien un jeu où le roi est lui-même sur le terrain au lieu de surveiller un couloir d'en haut."
+        ]
+      },
+      {
+        "h2": "L'or, les parcelles et une seule décision",
+        "p": [
+          "Les ennemis laissent tomber de l'or en tombant, et cet or paie tout le reste. La boucle est courte : ramasser l'or, puis rester immobile sur une parcelle de construction marquée pour bâtir ou améliorer une défense.",
+          "Le roi tire tout seul, mais seulement quand il ne bouge pas. La même immobilité sert à construire. Le jeu pose donc sans arrêt une seule question, et elle porte sur la position : où est-ce que je m'arrête ? En terrain ouvert, vous tirez et vous êtes encerclé. Sur une parcelle, vous bâtissez et vous ne tirez plus. Bouger rapporte de l'or et ne répond à rien."
+        ]
+      },
+      {
+        "h2": "La frappe royale",
+        "p": [
+          "La barre d'espace, ou le bouton de frappe sur écran tactile, déclenche une frappe sur les ennemis proches. C'est le geste pour une foule qui s'est approchée de trop près.",
+          "Il vaut la peine de la garder pour le moment où le terrain est bondé, car la frappe est ce qui dégage le sol sous les pieds du roi."
+        ]
+      },
+      {
+        "h2": "Cinq vagues et une récompense",
+        "p": [
+          "Une carte se tient sur cinq vagues, et protéger le château pendant les cinq ouvre la carte suivante. Après chaque vague, le jeu propose une récompense et vous en choisissez une.",
+          "Ce choix est ce qui distingue deux parties sur la même carte, et il arrive au moment le plus calme. Le calme entre deux vagues est le moment de penser à ce que la suivante va demander."
+        ]
+      },
+      {
+        "h2": "Les couronnes survivent à la carte",
+        "p": [
+          "La progression permanente passe par les couronnes, dépensées dans le menu de pause. L'éditeur décrit l'achat comme un renforcement du roi par des améliorations permanentes, et cite de nouvelles défenses qui se débloquent en avançant.",
+          "Ce partage explique la forme de la campagne. L'or appartient à la carte en cours et disparaît avec elle. Les couronnes vous appartiennent et se transportent, et c'est ce qui fait de 100 cartes une longue montée au lieu de 100 essais séparés."
+        ]
+      },
+      {
+        "h2": "Cent cartes, un écran en portrait et 22 langues",
+        "p": [
+          "La taille annoncée est de 100 cartes en 10 biomes, soit dix cartes par biome en moyenne. Les biomes changent le sol et le ciel au-dessus des tours, donc le chiffre se lit comme du contenu et non comme de la variété.",
+          "Le jeu est en portrait, vertical activé et horizontal désactivé, et il est annoncé pour Android, iOS et ordinateur. Au clavier, on se déplace avec WASD ou les flèches. Crown Guard mentionne aussi des achats intégrés, et annonce 22 langues, dont le français, l'anglais et l'arabe."
+        ]
+      },
+      {
+        "h2": "Ce qui s'ouvre en avançant",
+        "p": [
+          "Les défenses s'ouvrent peu à peu : on commence avec un ensemble limité de tours, l'éventail de ce qu'on peut bâtir s'élargit, et les capacités du roi gagnent des améliorations permanentes en même temps.",
+          "C'est pourquoi une carte n'est pas un départ à zéro. Les couronnes dépensées dans le menu de pause passent à la carte suivante, donc une vague dure se répond deux fois, sur le terrain et dans la liste des améliorations."
+        ]
+      },
+      {
+        "h2": "Cinq cents vagues en tout",
+        "p": [
+          "Cinq vagues sur cent cartes font cinq cents vagues sur toute la route, ce qui explique la construction du jeu : une vague est courte, une carte tient en une séance, et l'amélioration permanente est ce qui vous porte vers la carte suivante au lieu de répéter la précédente."
+        ]
+      },
+      {
+        "h2": "En bref",
+        "p": [
+          "Crown Guard met le roi lui-même sur le terrain, donc chaque seconde d'immobilité se dépense soit à tirer soit à bâtir, jamais aux deux.",
+          "Cent cartes de cinq vagues, une récompense entre elles et des couronnes qui survivent à la carte en font une longue montée, et l'écran en portrait va avec un pouce posé sur la vitre."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "The royal strike",
-    "p": [
-     "Space, or the strike button on a touch screen, calls a strike on nearby enemies. It is the move for a crowd that has come too close.",
-     "It is worth holding back until the field is packed, since the strike is what clears the ground the king is standing on."
+  },
+  "faq": {
+    "en": [
+      [
+        "What kind of game is Crown Guard?",
+        "An action tower defense game. You control a king defending his castle from enemy hordes, with towers, knights and a royal strike."
+      ],
+      [
+        "How many maps are there?",
+        "100 maps across 10 biomes, as the publisher's record lists."
+      ],
+      [
+        "How long is a map?",
+        "Five waves. Hold the castle through all five and the next map unlocks."
+      ],
+      [
+        "What does the royal strike do?",
+        "It hits nearby enemies. Space on a keyboard, or the strike button on a touch screen."
+      ],
+      [
+        "Which languages does it support?",
+        "Crown Guard lists 22 languages, English, Arabic and French among them."
+      ],
+      [
+        "Does Crown Guard work on a phone?",
+        "The publisher lists Android, iOS and desktop, and the game is portrait."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel genre de jeu est Crown Guard ?",
+        "Un jeu d'action et de tower defense. Vous dirigez un roi qui défend son château contre des hordes, avec des tours, des chevaliers et une frappe royale."
+      ],
+      [
+        "Combien de cartes compte Crown Guard ?",
+        "100 cartes réparties en 10 biomes, selon l'éditeur."
+      ],
+      [
+        "Combien de temps dure une carte ?",
+        "Cinq vagues. Tenez le château pendant les cinq et la carte suivante se débloque."
+      ],
+      [
+        "Que fait la frappe royale ?",
+        "Elle touche les ennemis proches. La barre d'espace au clavier, ou le bouton de frappe sur écran tactile."
+      ],
+      [
+        "Quelles langues Crown Guard prend il en charge ?",
+        "Crown Guard annonce 22 langues, dont le français, l'anglais et l'arabe."
+      ],
+      [
+        "Crown Guard fonctionne t il sur téléphone ?",
+        "L'éditeur annonce Android, iOS et ordinateur, et le jeu est en portrait."
+      ]
     ]
-   },
-   {
-    "h2": "Five waves and a reward",
-    "p": [
-     "A map is held for five waves, and protecting the castle through all five opens the next map. After each wave the game offers a reward and you choose one.",
-     "That choice is what makes two runs of the same map different, and it arrives in the calmest moment of the map. The calm between waves is the moment to think about what the next one will ask."
-    ]
-   },
-   {
-    "h2": "Crowns outlive the map",
-    "p": [
-     "Permanent progress runs on crowns, spent in the pause menu. The publisher describes what they buy as strengthening the king with permanent upgrades, and lists new defenses as something that unlocks as you go.",
-     "The split explains the shape of the campaign. Gold belongs to the map you are on and ends with it. Crowns belong to you and carry forward, which is what turns 100 maps into one long climb instead of 100 separate tries."
-    ]
-   },
-   {
-    "h2": "A hundred maps, a portrait screen and 22 languages",
-    "p": [
-     "The size the publisher gives is 100 maps across 10 biomes, which averages ten maps per biome. Biomes change the ground and the sky over the towers, so the number reads as content rather than as variety.",
-     "The game is portrait, with vertical on and horizontal off, and it is listed for Android, iOS and desktop. On a keyboard you move with WASD or the arrows. Crown Guard also lists in-game purchases, and it lists 22 languages, including English, Arabic and French."
-    ]
-   },
-   {
-    "h2": "What opens as you go",
-    "p": [
-     "The defences open gradually: you start with a limited set of towers, the range of what you can build widens, and the king's own abilities gain permanent upgrades alongside them.",
-     "That is why a map is not a fresh start. The crowns you spend in the pause menu carry into the next map, so a hard wave is answered twice, once on the field and once in the upgrade list.",
-     "A vertical screen on a phone is unusual for this genre, and it suits the touch control, which is built on a continuous drag rather than a series of taps, because the finger stays on the screen while you move."
-    ]
-   },
-   {
-    "h2": "Five hundred waves in all",
-    "p": [
-     "Five waves on each of a hundred maps comes to five hundred waves along the whole road, which explains how the game is built: one wave is short, one map is a single sitting, and the permanent upgrade is what carries you into the next map instead of repeating the last.",
-     "A sitting therefore ends at a natural point, after a reward and before the next map, and the crowns you spent are still there when you come back."
-    ]
-   },
-   {
-    "h2": "In short",
-    "p": [
-     "Crown Guard puts the king on the field himself, so every second of standing still is spent on either firing or building and never on both.",
-     "A hundred maps of five waves, a reward between them, and crowns that outlive the map turn it into one long climb, and the portrait screen suits a thumb held on the glass."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Crown Guard",
-    "p": [
-     "Un jeu d'action et de tower defense du catalogue Playgama. Vous êtes un roi, le château derrière vous est le vôtre et l'ennemi arrive en hordes. Le résumé de l'éditeur nomme quatre gestes : ramasser l'or, construire et améliorer des tours, recruter des chevaliers, déclencher une frappe royale.",
-     "L'éditeur le classe à la fois en action, arcade, aventure, stratégie, habileté, 3d, tir et tower defense. Cela décrit bien un jeu où le roi est lui-même sur le terrain au lieu de surveiller un couloir d'en haut."
-    ]
-   },
-   {
-    "h2": "L'or, les parcelles et une seule décision",
-    "p": [
-     "Les ennemis laissent tomber de l'or en tombant, et cet or paie tout le reste. La boucle est courte : ramasser l'or, puis rester immobile sur une parcelle de construction marquée pour bâtir ou améliorer une défense.",
-     "Le roi tire tout seul, mais seulement quand il ne bouge pas. La même immobilité sert à construire. Le jeu pose donc sans arrêt une seule question, et elle porte sur la position : où est-ce que je m'arrête ? En terrain ouvert, vous tirez et vous êtes encerclé. Sur une parcelle, vous bâtissez et vous ne tirez plus. Bouger rapporte de l'or et ne répond à rien."
-    ]
-   },
-   {
-    "h2": "La frappe royale",
-    "p": [
-     "La barre d'espace, ou le bouton de frappe sur écran tactile, déclenche une frappe sur les ennemis proches. C'est le geste pour une foule qui s'est approchée de trop près.",
-     "Il vaut la peine de la garder pour le moment où le terrain est bondé, car la frappe est ce qui dégage le sol sous les pieds du roi."
-    ]
-   },
-   {
-    "h2": "Cinq vagues et une récompense",
-    "p": [
-     "Une carte se tient sur cinq vagues, et protéger le château pendant les cinq ouvre la carte suivante. Après chaque vague, le jeu propose une récompense et vous en choisissez une.",
-     "Ce choix est ce qui distingue deux parties sur la même carte, et il arrive au moment le plus calme. Le calme entre deux vagues est le moment de penser à ce que la suivante va demander."
-    ]
-   },
-   {
-    "h2": "Les couronnes survivent à la carte",
-    "p": [
-     "La progression permanente passe par les couronnes, dépensées dans le menu de pause. L'éditeur décrit l'achat comme un renforcement du roi par des améliorations permanentes, et cite de nouvelles défenses qui se débloquent en avançant.",
-     "Ce partage explique la forme de la campagne. L'or appartient à la carte en cours et disparaît avec elle. Les couronnes vous appartiennent et se transportent, et c'est ce qui fait de 100 cartes une longue montée au lieu de 100 essais séparés."
-    ]
-   },
-   {
-    "h2": "Cent cartes, un écran en portrait et 22 langues",
-    "p": [
-     "La taille annoncée est de 100 cartes en 10 biomes, soit dix cartes par biome en moyenne. Les biomes changent le sol et le ciel au-dessus des tours, donc le chiffre se lit comme du contenu et non comme de la variété.",
-     "Le jeu est en portrait, vertical activé et horizontal désactivé, et il est annoncé pour Android, iOS et ordinateur. Au clavier, on se déplace avec WASD ou les flèches. Crown Guard mentionne aussi des achats intégrés, et annonce 22 langues, dont le français, l'anglais et l'arabe."
-    ]
-   },
-   {
-    "h2": "Ce qui s'ouvre en avançant",
-    "p": [
-     "Les défenses s'ouvrent peu à peu : on commence avec un ensemble limité de tours, l'éventail de ce qu'on peut bâtir s'élargit, et les capacités du roi gagnent des améliorations permanentes en même temps.",
-     "C'est pourquoi une carte n'est pas un départ à zéro. Les couronnes dépensées dans le menu de pause passent à la carte suivante, donc une vague dure se répond deux fois, sur le terrain et dans la liste des améliorations."
-    ]
-   },
-   {
-    "h2": "Cinq cents vagues en tout",
-    "p": [
-     "Cinq vagues sur cent cartes font cinq cents vagues sur toute la route, ce qui explique la construction du jeu : une vague est courte, une carte tient en une séance, et l'amélioration permanente est ce qui vous porte vers la carte suivante au lieu de répéter la précédente."
-    ]
-   },
-   {
-    "h2": "En bref",
-    "p": [
-     "Crown Guard met le roi lui-même sur le terrain, donc chaque seconde d'immobilité se dépense soit à tirer soit à bâtir, jamais aux deux.",
-     "Cent cartes de cinq vagues, une récompense entre elles et des couronnes qui survivent à la carte en font une longue montée, et l'écran en portrait va avec un pouce posé sur la vitre."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "What kind of game is Crown Guard?",
-    "An action tower defense game. You control a king defending his castle from enemy hordes, with towers, knights and a royal strike."
-   ],
-   [
-    "How many maps are there?",
-    "100 maps across 10 biomes, as the publisher's record lists."
-   ],
-   [
-    "How long is a map?",
-    "Five waves. Hold the castle through all five and the next map unlocks."
-   ],
-   [
-    "What does the royal strike do?",
-    "It hits nearby enemies. Space on a keyboard, or the strike button on a touch screen."
-   ],
-   [
-    "Which languages does it support?",
-    "Crown Guard lists 22 languages, English, Arabic and French among them."
-   ],
-   [
-    "Does Crown Guard work on a phone?",
-    "The publisher lists Android, iOS and desktop, and the game is portrait."
-   ]
-  ],
-  "fr": [
-   [
-    "Quel genre de jeu est Crown Guard ?",
-    "Un jeu d'action et de tower defense. Vous dirigez un roi qui défend son château contre des hordes, avec des tours, des chevaliers et une frappe royale."
-   ],
-   [
-    "Combien de cartes compte Crown Guard ?",
-    "100 cartes réparties en 10 biomes, selon la fiche de l'éditeur."
-   ],
-   [
-    "Combien de temps dure une carte ?",
-    "Cinq vagues. Tenez le château pendant les cinq et la carte suivante se débloque."
-   ],
-   [
-    "Que fait la frappe royale ?",
-    "Elle touche les ennemis proches. La barre d'espace au clavier, ou le bouton de frappe sur écran tactile."
-   ],
-   [
-    "Quelles langues Crown Guard prend il en charge ?",
-    "Crown Guard annonce 22 langues, dont le français, l'anglais et l'arabe."
-   ],
-   [
-    "Crown Guard fonctionne t il sur téléphone ?",
-    "L'éditeur annonce Android, iOS et ordinateur, et le jeu est en portrait."
-   ]
-  ]
- },
- "notes": "EN and FR block for crown-guard, first game of the Playgama pilot. Every fact comes from the publisher's own record for this slug in playgama-pilot-12 (description, howToPlayText, genres, tags, supportedLanguages, screenOrientation, mobileReady, inGamePurchases, embed). The record was not measured: no frame was captured and no round was played, so the article says so and makes no claim about load time or about anything shown before the first screen. No claim that the game is free of advertising. og_image and icon carry the publisher's own image URLs because no capture exists yet; the build step should replace them with a captured frame and local icons before publishing. Category chosen from the site's own list: the publisher's genres include strategy and tower-defense. player_size 800 by 450 is the size on the publisher's own embed tag."
+  },
+  "notes": "EN and FR block for crown-guard, first game of the Playgama pilot. Every fact comes from the publisher's own record for this slug in playgama-pilot-12 (description, howToPlayText, genres, tags, supportedLanguages, screenOrientation, mobileReady, inGamePurchases, embed). The record was not measured: no frame was captured and no round was played, so the article says so and makes no claim about load time or about anything shown before the first screen. No claim that the game is free of advertising. og_image and icon carry the publisher's own image URLs because no capture exists yet; the build step should replace them with a captured frame and local icons before publishing. Category chosen from the site's own list: the publisher's genres include strategy and tower-defense. player_size 800 by 450 is the size on the publisher's own embed tag."
 }

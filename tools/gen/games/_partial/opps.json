@@ -24,17 +24,17 @@
   "ar": [
    "على الحاسوب: WASD للحركة، والماوس للنظر، والزر الأيسر للإطلاق، والأيمن للتصويب، وR لإعادة التلقيم، وSpace للقفز، وShift أو C للانزلاق، و1 و2 و3 و4 للبندقية والمسدس والسلاح القريب والقنابل",
    "على الهاتف: عصا يسرى للحركة، وسحب على يمين الشاشة للنظر، وأزرار للإطلاق وإعادة التلقيم والقفز والانزلاق وتبديل السلاح",
-   "قائمة الناشر، ولم نختبر مفتاحًا واحدًا."
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
   ],
   "en": [
    "Computer: WASD to move, the mouse to look, the left button to fire, the right button to aim, R to reload, Space to jump, Shift or C to slide, and 1 2 3 and 4 for the rifle, the pistol, the close range weapon and the grenades",
    "Phone: a left stick to move, a drag on the right of the screen to look, and buttons for firing, reloading, jumping, sliding and switching weapon",
-   "The key list for Opps comes from the publisher, and we have not tried any of these keys"
+   "This is the publisher's list, and we have not tried any of these keys"
   ],
   "fr": [
    "Ordinateur : WASD pour se déplacer, la souris pour regarder, le clic gauche pour tirer, le clic droit pour viser, R pour recharger, Espace pour sauter, Maj ou C pour glisser, et 1 2 3 et 4 pour le fusil, le pistolet, l'arme de près et les grenades",
    "Téléphone : un stick à gauche pour se déplacer, un glissement à droite de l'écran pour regarder, et des boutons pour tirer, recharger, sauter, glisser et changer d'arme",
-   "La liste des touches de Opps vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
   ]
  },
  "meta": {
@@ -43,11 +43,11 @@
    "description": "تصويب 5 ضد 5: أول فريق يبلغ هدف القتل يفوز، وعودة فورية بعد السقوط، وأربع خانات أسلحة وصناديق مكافأة، ومتجر أسلحة بإحصاءات الضرر ومعدل الإطلاق."
   },
   "en": {
-   "title": "Opps: a 5v5 shooter with instant respawn",
+   "title": "Opps: a 5v5 shooter with instant respawn | Box Games",
    "description": "A first person shooter: 5v5 matches, the first team to the kill goal wins, four weapon slots, instant respawn, and a shop for damage and fire rate."
   },
   "fr": {
-   "title": "Opps : un jeu de tir 5 contre 5 avec réapparition immédiate",
+   "title": "Opps : un jeu de tir 5 contre 5 avec réapparition immédiate | Box Games",
    "description": "Un jeu de tir à la première personne : parties 5 contre 5, première équipe à l'objectif de mises à mort, quatre armes, réapparition immédiate."
   }
  },
@@ -63,7 +63,7 @@
    {
     "h2": "هدف القتل",
     "p": [
-     "المباراة تُحسم برقم: أول فريق يبلغ هدف القتل يفوز. ولا يذكر الناشر مقدار هذا الهدف، فلا نكتب رقمًا من عندنا.",
+     "المباراة تُحسم برقم: أول فريق يبلغ هدف القتل يفوز. ولا يذكر الناشر مقدار هذا الهدف، ولا تفصيل له في وصف الناشر.",
      "ومع العودة الفورية بعد كل سقوط، يصير الهدف حسابيًا أكثر مما يبدو: كل سقوط يُقرّب الخصم من هدفه، فالموت ليس صفرًا بل خصم من رصيدك."
     ]
    },
@@ -86,7 +86,7 @@
     "p": [
      "على الحاسوب: WASD للحركة، والماوس للنظر، والزر الأيسر للإطلاق، والأيمن للتصويب، وR لإعادة التلقيم، وSpace للقفز، وShift أو C للانزلاق، و1 و2 و3 و4 لتبديل السلاح.",
      "وعلى الهاتف: عصا يسرى للحركة، وسحب على يمين الشاشة للنظر، وأزرار للإطلاق وإعادة التلقيم والقفز والانزلاق وتبديل السلاح. ويقول الناشر إن التحكم مريح على الحاسوب والهاتف معًا.",
-     "لم نضغط هذه المفاتيح، فما كتبناه نقلٌ لا تجربة.",
+     "ولم نجرّب أي مفتاح من هذه القائمة.",
      "والخانة الرابعة للقنابل تعني أن للاشتباك بُعدًا ثانيًا: ما لا تصيبه الرصاصة قد تصيبه القنبلة."
     ]
    },
@@ -99,14 +99,6 @@
     ]
    },
    {
-    "h2": "كيف تختار سلاحك",
-    "p": [
-     "متجر الأسلحة في اللعبة يعرض إحصاءات للمقارنة، ويذكر الناشر ثلاثة منها: الضرر، ومعدل النيران، وزمن إعادة التلقيم.",
-     "وهذا يعني أن الاختيار ليس بالشكل: سلاح يضرّ أكثر قد يُطلق أبطأ، وسلاح يُطلق أسرع قد يحتاج تلقيمًا أكثر.",
-     "والاختيار يتوقّف على مسافتك المعتادة: من يقاتل قريبًا يقدّم معدل النيران، ومن يقاتل من بعيد يقدّم الضرر لكل طلقة."
-    ]
-   },
-   {
     "h2": "الصعوبة والتقدم",
     "p": [
      "يذكر الناشر أن الخصوم يصيرون أقوى مع تقدمك، وأن عليك أن تبني ترسانتك وترتقي في المستوى لتثبت أن فريقك الأفضل في الساحة.",
@@ -116,7 +108,7 @@
    {
     "h2": "اللغات والهاتف",
     "p": [
-     "تدعم اللعبة لغتين فقط: الإنجليزية والروسية. والعربية ليست بين لغات اللعبة، فالشاشات داخلها إنجليزية.",
+     "تدعم اللعبة لغتين فقط: الإنجليزية والروسية. ولا توجد العربية في القائمة، فنقول ذلك صريحًا: هذه الصفحة بالعربية، أما واجهة اللعبة فليست كذلك.",
      "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي، ويذكر أنها بلا مشتريات داخل اللعبة، فما يُفتح فيها يُكسب باللعب."
     ]
    },
@@ -178,7 +170,7 @@
     "h2": "The controls",
     "p": [
      "On a computer: WASD moves, the mouse looks, the left button fires, the right button aims, R reloads, Space jumps, Shift or C slides, and 1 to 4 switch weapons.",
-     "On a phone: a left stick moves, a drag on the right of the screen looks, and buttons handle firing, reloading, jumping, sliding and switching weapon. The publisher says the controls are comfortable on both. No key on Opps's list was tried."
+     "On a phone: a left stick moves, a drag on the right of the screen looks, and buttons handle firing, reloading, jumping, sliding and switching weapon. The publisher says the controls are comfortable on both. We have not tried any key on that list."
     ]
    },
    {
@@ -191,8 +183,8 @@
    {
     "h2": "Two languages, and the phone",
     "p": [
-     "The game supports two languages only: English and Russian. Arabic is absent from that list of languages, so this page is Arabic while the interface of Opps is not.",
-     "Opps ships for Android, iOS and desktop, handles both screen orientations, and carries no in-game purchases according to the publisher."
+     "The game supports two languages only: English and Russian. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is not.",
+     "The publisher marks it ready for Android, iOS and desktop, accepts both screen orientations, and lists no in-game purchases."
     ]
    },
    {
@@ -206,7 +198,7 @@
     "h2": "Who it suits, and what we did not play",
     "p": [
      "It suits a player who wants fast short shooting on a phone, and who prefers coming back into the fight in a second to waiting for the round to end. It does not suit a player who needs an Arabic interface, or one who wants a quiet session built on long planning, since the pace here is fast and the match is settled by kills.",
-     "We have not played Opps. Everything here comes from Opps's publisher description, its control list and the store data. We do not write that we tried firing, sliding or opening a case, and we do not write that any button on that list worked."
+     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data. We do not write that we tried firing, sliding or opening a case, and we do not write that any button on that list worked."
     ]
    }
   ],
@@ -243,7 +235,7 @@
     "h2": "Les commandes",
     "p": [
      "Sur ordinateur : WASD déplace, la souris regarde, le clic gauche tire, le clic droit vise, R recharge, Espace saute, Maj ou C glisse, et 1 à 4 changent d'arme.",
-     "Sur téléphone : un stick à gauche déplace, un glissement à droite regarde, et des boutons gèrent tir, rechargement, saut, glissement et changement d'arme. L'éditeur dit les commandes confortables sur les deux. Aucune touche de la liste de Opps n'a été essayée."
+     "Sur téléphone : un stick à gauche déplace, un glissement à droite regarde, et des boutons gèrent tir, rechargement, saut, glissement et changement d'arme. L'éditeur dit les commandes confortables sur les deux. Nous n'avons essayé aucune touche de cette liste."
     ]
    },
    {
@@ -256,8 +248,8 @@
    {
     "h2": "Deux langues, et le téléphone",
     "p": [
-     "Le jeu prend en charge deux langues seulement : l'anglais et le russe. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de Opps ne l'est pas.",
-     "L'éditeur marque Opps prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et ne liste aucun achat intégré."
+     "Le jeu prend en charge deux langues seulement : l'anglais et le russe. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu ne l'est pas.",
+     "L'éditeur le marque prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et ne liste aucun achat intégré."
     ]
    },
    {
@@ -271,7 +263,7 @@
     "h2": "À qui cela convient, et ce que nous n'avons pas joué",
     "p": [
      "Cela convient à qui veut du tir rapide et court sur téléphone, et qui préfère revenir au combat en une seconde plutôt que d'attendre la fin de la manche. Cela ne convient pas à qui a besoin d'une interface en arabe, ni à qui veut une séance calme fondée sur la planification, le rythme étant ici rapide et la partie réglée par les mises à mort.",
-     "Nous n'avons pas joué à Opps. Tout ce qui figure ici vient de la description de Opps par l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de tirer, de glisser ou d'ouvrir un coffre, ni qu'un bouton a fonctionné."
+     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de tirer, de glisser ou d'ouvrir un coffre, ni qu'un bouton a fonctionné."
     ]
    }
   ]
@@ -310,10 +302,10 @@
    ],
    [
     "Does it support Arabic?",
-    "No. Opps lists two languages, English and Russian."
+    "No. Its two languages are English and Russian."
    ],
    [
-    "How many players does Opps put in a match?",
+    "How many players in a match?",
     "Five against five, and the first team to reach the kill goal wins."
    ],
    [
@@ -325,7 +317,7 @@
     "Four slots: an assault rifle, a pistol, a close range weapon and grenades, switched at any moment."
    ],
    [
-    "Does Opps work on a phone?",
+    "Does it work on a phone?",
     "Yes. The publisher marks it ready for Android and iOS, with a stick and buttons on screen, and the screen accepts both orientations."
    ]
   ],
@@ -335,8 +327,8 @@
     "Il se joue dans le navigateur, et l'éditeur ne liste aucun achat intégré : ce qui se débloque se gagne en jouant."
    ],
    [
-    "L'arabe figure t il parmi les langues de Opps ?",
-    "Non. Opps annonce deux langues, l'anglais et le russe."
+    "L'arabe est-il pris en charge ?",
+    "Non. Ses deux langues sont l'anglais et le russe."
    ],
    [
     "Combien de joueurs par partie ?",
@@ -351,7 +343,7 @@
     "Quatre emplacements : un fusil d'assaut, un pistolet, une arme de près et des grenades, échangeables à tout moment."
    ],
    [
-    "Opps fonctionne t il sur téléphone ?",
+    "Est-ce que cela marche sur téléphone ?",
     "Oui. L'éditeur le marque prêt pour Android et iOS, avec un stick et des boutons à l'écran, et l'écran accepte les deux orientations."
    ]
   ]

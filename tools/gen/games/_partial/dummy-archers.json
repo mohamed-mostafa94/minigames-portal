@@ -16,7 +16,7 @@
   "120": "/assets/icons/v2/dummy-archers-120.webp"
  },
  "lede": {
-  "ar": "Dummy Archers لعبة رماية بالقوس في مختبر اختبارات تصادم كرتوني: أنت دمية صفراء تطلق السهم، وكل سهم يغرز في دمية روبوت زرقاء ويتقاذفها بفيزياء حقيقية. تُسقطها عن الصناديق والأعمدة والمراجيح، وتفصل رأسها بسهم واحد. اللغة العربية متاحة، واللعب من المتصفح على الهاتف والحاسوب.",
+  "ar": "Dummy Archers لعبة رماية بالقوس في مختبر اختبارات تصادم كرتوني: أنت دمية صفراء تطلق السهم، وكل سهم يغرز في دمية روبوت زرقاء ويتقاذفها بفيزياء حقيقية. تُسقطها عن الصناديق والأعمدة والمراجيح، وتفصل رأسها بسهم واحد. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
   "en": "Dummy Archers is a ragdoll archery game in a cartoon crash-test lab. You are a yellow test dummy with a bow, the targets are wobbly blue robot dummies, and every arrow pushes them around with real physics.",
   "fr": "Dummy Archers est un jeu de tir à l'arc en ragdoll dans un laboratoire de crash-test de dessin animé. Vous êtes un mannequin d'essai jaune avec un arc, les cibles sont des robots bleus tout tremblants, et chaque flèche les bouscule avec une vraie physique."
  },
@@ -25,7 +25,7 @@
    "بالماوس أو اللمس: اضغط واسحب واترك لتطلق السهم، والضغط الأطول يعني تسديدة أقوى",
    "السحب بـA أو السهم الأيسر، والإطلاق عند الترك أو بـD أو السهم الأيمن، والتصويب بـW وS أو السهمين الأعلى والأسفل، والقفز بـSpace أو زر القفز، والإيقاف بـP، والإعادة بـR",
    "للاعبين اثنين على جهاز واحد: اللاعب الأول بـW A S D وSpace، واللاعب الثاني بالأسهم وEnter، وعلى اللمس لكل لاعب نصف الشاشة",
-   "هذه قائمة اللعبة عند الناشر، وما لمست يدنا مفتاحًا."
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
   ],
   "en": [
    "Mouse or finger: press, pull back and let go to shoot, and hold longer for a stronger shot",
@@ -44,11 +44,11 @@
    "description": "رماية بالقوس بفيزياء الراجدول: 59 سهمًا خاصًا و20 قوسًا ودروع بعشر درجات، وزعيم كل 5 اختبارات، ولاعبان على جهاز واحد، ومبارزة لاعبين على جهاز واحد."
   },
   "en": {
-   "title": "Dummy Archers: a bow, a crash-test lab and 59 special arrows",
+   "title": "Dummy Archers: a bow, a crash-test lab and 59 special arrows | Box Games",
    "description": "A ragdoll archery game in a cartoon crash-test lab: pull, release and push the robot dummies off their crates with real physics. Bosses every five tests."
   },
   "fr": {
-   "title": "Dummy Archers : un arc, un labo de crash-test et 59 flèches spéciales",
+   "title": "Dummy Archers : un arc, un labo de crash-test et 59 flèches spéciales | Box Games",
    "description": "Un jeu de tir à l'arc ragdoll dans un labo de crash-test : bander, relâcher, pousser les mannequins hors de leurs caisses. Un boss tous les cinq tests."
   }
  },
@@ -77,14 +77,6 @@
     ]
    },
    {
-    "h2": "أثاث المختبر هو الميدان",
-    "p": [
-     "الخصوم في هذه اللعبة دمى روبوت زرقاء تقف على صناديق وأعمدة وألواح تأرجح وأراجيح، والفيزياء هي التي تحرّكها.",
-     "فالسهم لا يقتل وحده: يدفع الدمية، وقد تُسقطها من فوق الصندوق، أو تُقلبها على اللوح، أو تُطيّحها من الأرجوحة.",
-     "ومعنى ذلك أن تصويبك ليس على الجسم فقط، بل على ما يقف عليه: إسقاط دمية من مكان مرتفع أسرع من إفراغ سهام فيها."
-    ]
-   },
-   {
     "h2": "الاختبارات والزعماء",
     "p": [
      "كل اختبار يغيّر الشرط: ضباب، وريح، وغرف مظلمة، وجذب ضعيف، وأحزمة نقل، وبالونات، وروبوتات ترد عليك بأسهم خاصة.",
@@ -110,7 +102,7 @@
    {
     "h2": "اللغات والهاتف",
     "p": [
-     "وفي اللعبة اثنتا عشرة لغة، والعربية (ar-EG) واحدة منها، مع الإنجليزية والفرنسية والألمانية والإسبانية والإيطالية والبرتغالية والروسية والتركية والصينية واليابانية والكورية.",
+     "تدعم اللعبة 12 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والإسبانية والإيطالية والبرتغالية والروسية والتركية والصينية واليابانية والكورية.",
      "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي، ويذكر أنها بلا مشتريات داخل اللعبة.",
      "والتصنيف في المتجر يضعها ضمن ألعاب الرمي وألعاب التوقيت وألعاب التحطيم، وهذا يصفها بدقة."
     ]
@@ -134,10 +126,10 @@
     ]
    },
    {
-    "h2": "خلاصة المختبر",
+    "h2": "ما يجب أن تعرفه قبل البدء",
     "p": [
-     "دمية صفراء وسهم ودمية روبوت زرقاء، والفيزياء هي التي تتقاذف الأخيرة.",
-     "والرأس هدف مفرد، والدروع تحمي ما حوله، وأثاث المختبر هو الميدان."
+     "بحسب وصف الناشر وقائمة التحكم وبيانات المتجر: الأسهم التسعة والخمسون، والدروع بعشر درجات، والخمس ترقيات، والعشرون قوسًا، والزعيم كل خمس اختبارات، واللغات الاثنتا عشرة.",
+     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر."
     ]
    }
   ],
@@ -188,16 +180,14 @@
     "h2": "Health, stamina and 12 languages",
     "p": [
      "First-aid kits and batteries float in the air, and shooting them restores health and stamina. Space also gets you up after a fall, which suggests falling is expected rather than fatal.",
-     "Dummy Archers is landscape, with horizontal on and vertical off, and it is listed for Android, iOS and desktop. Dummy Archers carries no in-game purchases and 12 languages, including English, Arabic and French."
+     "The game is landscape, with horizontal on and vertical off, and it is listed for Android, iOS and desktop. It carries no in-game purchases and 12 languages, including English, Arabic and French."
     ]
    },
    {
-    "h2": "In short",
+    "h2": "What this page does not claim",
     "p": [
-     "Press, pull and let go is the whole shot in Dummy Archers, and what you knock over is the score.",
-     "The tests keep changing, the bolts buy what you need for the next one, and two players can share one device.",
-     "Health, stamina and twelve languages sit around that, and the armour tiers are what a long session works toward.",
-     "What you can knock over is what the game puts in front of you, and the changing tests are what stop one aim from carrying a whole session."
+     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No test has been played for this page, so nothing here describes a run we had.",
+     "The record does not say how many tests there are, what the armour tiers cost or how long a test lasts, and this page puts no numbers in those gaps. It says nothing about loading time or about what appears before the first screen either, and this page makes no claim about either."
     ]
    }
   ],
@@ -248,16 +238,14 @@
     "h2": "Santé, endurance et 12 langues",
     "p": [
      "Des trousses de secours et des piles flottent dans l'air, et les toucher au tir rend de la santé et de l'endurance. Espace sert aussi à se relever après une chute, ce qui indique que la chute est prévue et non fatale.",
-     "Dummy Archers est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour Android, iOS et ordinateur. Dummy Archers ne porte aucun achat intégré et annonce 12 langues, dont le français, l'anglais et l'arabe."
+     "Le jeu est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour Android, iOS et ordinateur. Il ne porte aucun achat intégré et annonce 12 langues, dont le français, l'anglais et l'arabe."
     ]
    },
    {
-    "h2": "En bref",
+    "h2": "Ce que cette page n'affirme pas",
     "p": [
-     "Appuyer, tirer et lâcher, c'est tout le tir dans Dummy Archers, et ce que vous renversez fait le score.",
-     "Les tests changent sans arrêt, les carreaux achètent ce qu'il faut pour le suivant, et deux joueurs peuvent partager un appareil.",
-     "La vie, l'endurance et douze langues entourent cela, et les niveaux d'armure sont ce vers quoi tend une longue séance.",
-     "Ce que vous pouvez renverser est ce que le jeu place devant vous, et les tests qui changent empêchent une seule visée de porter toute une séance."
+     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucun test n'a été joué pour cette page, donc rien ici ne décrit une partie que nous aurions faite.",
+     "La fiche ne dit pas combien il y a de tests, ce que coûtent les niveaux d'armure ni combien de temps dure un test, et cette page n'avance aucun chiffre. Elle ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien de tout cela."
     ]
    }
   ]
@@ -266,11 +254,11 @@
   "ar": [
    [
     "هل Dummy Archers مجانية؟",
-    "تلعبها في المتصفح مباشرة، وبلا أي مشتريات."
+    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
    ],
    [
     "هل تدعم العربية؟",
-    "العربية داخلة في 12 لغة أعلنها الناشر."
+    "نعم، العربية (ar-EG) ضمن 12 لغة يعلنها الناشر."
    ],
    [
     "كيف أطلق السهم؟",
@@ -296,7 +284,7 @@
    ],
    [
     "How do I shoot?",
-    "Press, pull back and let go."
+    "Press, pull back and let go. Holding longer makes the shot stronger."
    ],
    [
     "Can one arrow finish a robot?",
@@ -312,7 +300,7 @@
    ],
    [
     "Which languages does it support?",
-    "Dummy Archers lists 12 languages, English, Arabic and French among them."
+    "12, including English, Arabic and French."
    ]
   ],
   "fr": [
@@ -322,7 +310,7 @@
    ],
    [
     "Comment tire-t-on ?",
-    "On appuie, on tire en arrière et on relâche."
+    "On appuie, on tire en arrière et on relâche. Maintenir plus longtemps rend la flèche plus puissante."
    ],
    [
     "Une flèche peut-elle suffire ?",
@@ -337,8 +325,8 @@
     "Oui. On peut se défier sur un appareil ou faire équipe contre les robots, le second joueur aux flèches."
    ],
    [
-    "Quelles langues Dummy Archers prend il en charge ?",
-    "Dummy Archers annonce 12 langues, dont le français, l'anglais et l'arabe."
+    "Quelles langues sont prises en charge ?",
+    "12, dont le français, l'anglais et l'arabe."
    ]
   ]
  },

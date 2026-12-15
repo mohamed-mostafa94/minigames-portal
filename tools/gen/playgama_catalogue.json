@@ -612,64 +612,6 @@
   "embed": "<iframe src='https://playgama.com/export/game/space-worm?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
  },
  {
-  "id": "126170",
-  "slug": "steal-a-bird",
-  "title": "Steal a Bird",
-  "description": "Customize skins and bases while stealing birds from other players in the 3D world. Join friends in this free multiplayer game with friends and become the king!",
-  "howToPlayText": "Movement\nW A S D : Move around\n↑ ← ↓ → : Move around (arrow keys)\nSpace : Jump\nU : Swing\nP : Toggle first/third person camera\nM : Teleport to your base\n\nShop & Birds\nH : Buy nearest bird\nX : Sell nearby bird\n\nMenus & Panels\nT : Open chat\nE : Open emotes panel\nG : Open leaderboard\nI : Open skin shop\nO : Open settings\nR : Open rebirth panel\nJ : Open daily spin / rewards\nV : Invite friends\nK : Open Discord\nL : Leave lobby\nEsc : Unlock mouse\nClick empty space : Close open menus\nClose button : Close open menus",
-  "gameURL": "https://playgama.com/export/game/steal-a-bird?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-  "genres": [
-   "action",
-   "adventure",
-   "3d",
-   "multiplayer",
-   "obby",
-   "pvp"
-  ],
-  "tags": [
-   "customization-games",
-   "competitive-games",
-   "arena-games",
-   "collecting-games",
-   "bird-games"
-  ],
-  "images": [
-   "https://static.playgama.com/p-img/pg/preview/878d5b0dbc614fc7a1136b2dce24beaa?width=448",
-   "https://static.playgama.com/p-img/pg/icon/a1fde8501c93484192426bcee1cd3966?width=448"
-  ],
-  "supportedLanguages": [
-   "en-US",
-   "ar-EG",
-   "zh-CN",
-   "de-DE",
-   "nl-NL",
-   "fr-FR",
-   "hi-IN",
-   "id-ID",
-   "it-IT",
-   "ja-JP",
-   "ko-KR",
-   "pl-PL",
-   "pt-PT",
-   "ru-RU",
-   "th-TH",
-   "tr-TR",
-   "uk-UA",
-   "vi-VN"
-  ],
-  "screenOrientation": {
-   "horizontal": true,
-   "vertical": false
-  },
-  "mobileReady": [
-   "For Android",
-   "For IOS",
-   "For Desktop"
-  ],
-  "inGamePurchases": "No",
-  "embed": "<iframe src='https://playgama.com/export/game/steal-a-bird?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
- },
- {
   "id": "127103",
   "slug": "hatch-or-steal-online",
   "title": "Hatch or Steal: Online",

@@ -428,7 +428,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <h2>الوقت</h2>
 <p>الوصف يذكر الساعة إلى جانب الشريط: أفرغ اللوحة واسبق الوقت.</p>
 <p>فالضغط مزدوج: وقت يمضي، وشريط يمتلئ.</p>
-<p>ولا يذكر السجل مدة الجولة، فلا نضع رقمًا.</p>
+<p>ولا يذكر الوصف مدة الجولة، فلا نضع رقمًا.</p>
 <p>ومن يجمع بين الاثنين يجد أن الشريط أسرع من الساعة.</p>
 <h2>الفيزياء</h2>
 <p>الوصف يذكر فيزياء مُرضية للقطع، أي أنها تتحرك وتتدحرج لا تختفي فجأة.</p>
@@ -452,12 +452,12 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>والمنصات المعلنة: الهاتفان والحاسوب.</p>
 <p>فالقاعدة واحدة على أي شاشة.</p>
 <h2>اللغة</h2>
-<p>الإنجليزية هي اللغة المعلنة الوحيدة في السجل.</p>
+<p>الإنجليزية هي اللغة المعلنة الوحيدة في بيانات المتجر.</p>
 <p>والقاعدة بصرية، فمن لا يقرأ الإنجليزية يفهمها من أول ثلاث قطع.</p>
 <p>والعربية ليست في القائمة.</p>
 <p>ومن هنا فاللعبة تُفهم بالنظر لا بالقراءة.</p>
 <h2>الشراء</h2>
-<p>وفي السجل أن اللعبة بلا شراء داخلي.</p>
+<p>وفي بيانات المتجر أن اللعبة بلا شراء داخلي.</p>
 <p>فالشريط لا يُفرّغ بمال، والوقت لا يُشترى.</p>
 <p>ومن هنا فكل جولة على حساب الترتيب وحده.</p>
 <h2>نصائح للبداية</h2>
@@ -477,7 +477,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <details><summary>متى أخسر؟</summary><p>حين يمتلئ شريط الجمع قبل إكمال مطابقة.</p></details>
 <details><summary>من أين أبدأ؟</summary><p>من الطبقات العليا، لأن ما تحتها مخفي.</p></details>
 <details><summary>هل فيها وقت محدد؟</summary><p>الوصف يذكر سبق الوقت، ولا يذكر مدته.</p></details>
-<details><summary>هل فيها مشتريات؟</summary><p>لا، والسجل يقول إنها بلا شراء.</p></details>
+<details><summary>هل فيها مشتريات؟</summary><p>لا، ووصف الناشر يقول إنها بلا شراء.</p></details>
 <details><summary>هل فيها عربية؟</summary><p>لا، ولا نسخة عربية للواجهة.</p></details></div>
 <!-- writer:start -->
 
@@ -595,7 +595,7 @@ paint();
 if(window.matchMedia){var mq=matchMedia('(prefers-color-scheme: dark)');
 var on=function(){if(mode()==='system')document.documentElement.setAttribute('data-theme',resolve('system'))};
 if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)mq.addListener(on)}})();</script>
-<script data-fx="mute">(function(){var b=document.getElementById("muteBtn"),f=document.getElementById("gameFrame");if(!b||!f)return;var on=true;function paint(){b.setAttribute("aria-pressed",on?"false":"true");b.setAttribute("aria-label",on?"Sound":"Muted");b.setAttribute("title",on?"Sound":"Muted");var s=b.querySelector("span");if(s)s.textContent=on?"\uD83D\uDD0A":"\uD83D\uDD07";}b.addEventListener("click",function(){on=!on;paint();try{f.contentWindow.postMessage({bg:"mute",on:on},"*");}catch(e){}});paint();})();</script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Match Clear: 3D Matching Puzzle Game", "alternateName": ["match clear: 3d matching puzzle game"], "url": "https://boxgames.online/ar/game/match-clear/", "description": "لغز مطابقة: ابحث عن ثلاث قطع متطابقة في كومة مزدحمة وأزلها قبل أن يمتلئ شريط الجمع، بترتيب حركات يحدد النتيجة داخل اللعبة.", "inLanguage": "ar", "genre": "ألغاز وذكاء", "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Web Browser", "playMode": "SinglePlayer", "isFamilyFriendly": true, "image": ["https://boxgames.online/assets/shots/match-clear-1-v1.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "بوكس جيمز", "url": "https://boxgames.online/ar/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "بوكس جيمز", "item": "https://boxgames.online/ar/"}, {"@type": "ListItem", "position": 2, "name": "ألغاز وذكاء", "item": "https://boxgames.online/ar/category/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Match Clear: 3D Matching Puzzle Game"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كيف أزيل القطع؟", "acceptedAnswer": {"@type": "Answer", "text": "باختيار ثلاث قطع متطابقة من النوع نفسه."}}, {"@type": "Question", "name": "متى أخسر؟", "acceptedAnswer": {"@type": "Answer", "text": "حين يمتلئ شريط الجمع قبل إكمال مطابقة."}}, {"@type": "Question", "name": "من أين أبدأ؟", "acceptedAnswer": {"@type": "Answer", "text": "من الطبقات العليا، لأن ما تحتها مخفي."}}, {"@type": "Question", "name": "هل فيها وقت محدد؟", "acceptedAnswer": {"@type": "Answer", "text": "الوصف يذكر سبق الوقت، ولا يذكر مدته."}}, {"@type": "Question", "name": "هل فيها مشتريات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، والسجل يقول إنها بلا شراء."}}, {"@type": "Question", "name": "هل فيها عربية؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، ولا نسخة عربية للواجهة."}}]}]}</script>
+<script data-fx="mute">(function(){var b=document.getElementById("muteBtn"),f=document.getElementById("gameFrame");if(!b||!f)return;var on=true;function paint(){b.setAttribute("aria-pressed",on?"false":"true");b.setAttribute("aria-label",on?"Sound":"Muted");b.setAttribute("title",on?"Sound":"Muted");var s=b.querySelector("span");if(s)s.textContent=on?"\uD83D\uDD0A":"\uD83D\uDD07";}b.addEventListener("click",function(){on=!on;paint();try{f.contentWindow.postMessage({bg:"mute",on:on},"*");}catch(e){}});paint();})();</script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Match Clear: 3D Matching Puzzle Game", "alternateName": ["match clear: 3d matching puzzle game"], "url": "https://boxgames.online/ar/game/match-clear/", "description": "لغز مطابقة: ابحث عن ثلاث قطع متطابقة في كومة مزدحمة وأزلها قبل أن يمتلئ شريط الجمع، بترتيب حركات يحدد النتيجة داخل اللعبة.", "inLanguage": "ar", "genre": "ألغاز وذكاء", "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Web Browser", "playMode": "SinglePlayer", "isFamilyFriendly": true, "image": ["https://boxgames.online/assets/shots/match-clear-1-v1.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "بوكس جيمز", "url": "https://boxgames.online/ar/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "بوكس جيمز", "item": "https://boxgames.online/ar/"}, {"@type": "ListItem", "position": 2, "name": "ألغاز وذكاء", "item": "https://boxgames.online/ar/category/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Match Clear: 3D Matching Puzzle Game"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كيف أزيل القطع؟", "acceptedAnswer": {"@type": "Answer", "text": "باختيار ثلاث قطع متطابقة من النوع نفسه."}}, {"@type": "Question", "name": "متى أخسر؟", "acceptedAnswer": {"@type": "Answer", "text": "حين يمتلئ شريط الجمع قبل إكمال مطابقة."}}, {"@type": "Question", "name": "من أين أبدأ؟", "acceptedAnswer": {"@type": "Answer", "text": "من الطبقات العليا، لأن ما تحتها مخفي."}}, {"@type": "Question", "name": "هل فيها وقت محدد؟", "acceptedAnswer": {"@type": "Answer", "text": "الوصف يذكر سبق الوقت، ولا يذكر مدته."}}, {"@type": "Question", "name": "هل فيها مشتريات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، ووصف الناشر يقول إنها بلا شراء."}}, {"@type": "Question", "name": "هل فيها عربية؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، ولا نسخة عربية للواجهة."}}]}]}</script>
 
 
 

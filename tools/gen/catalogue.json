@@ -7,9 +7,9 @@
   "arcade": 202,
   "action": 50,
   "sports": 33,
-  "racing": 24,
+  "racing": 25,
   "strategy": 15,
-  "all": 581
+  "all": 582
  },
  "games": [
   {
@@ -10696,6 +10696,24 @@
     "en": "Turball.io",
     "ar": "Turball.io",
     "fr": "Turball.io"
+   }
+  },
+  {
+   "slug": "car-smash-simulator-crash--tune",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Smash Simulator: crash, then tune",
+    "ar": "Car Smash Simulator: اصدِم وأعدّل بحرية",
+    "fr": "Car Smash Simulator : casser puis modifier"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Smash Simulator: Crash & Tune",
+    "ar": "Car Smash Simulator: Crash & Tune",
+    "fr": "Car Smash Simulator: Crash & Tune"
    }
   }
  ]

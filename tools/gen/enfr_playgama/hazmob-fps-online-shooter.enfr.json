@@ -1,247 +1,247 @@
 {
- "slug": "hazmob-fps-online-shooter",
- "name": "Hazmob FPS: Online Shooter",
- "publisher": "Playgama",
- "category": "Shooting",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Hazmob FPS is a multiplayer first person shooter built around fast close quarters battles on four maps, with nine ways to play and two currencies that buy weapons and gear.",
-  "fr": "Hazmob FPS est un jeu de tir à la première personne multijoueur construit autour de combats rapprochés et rapides sur quatre cartes, avec neuf façons de jouer et deux monnaies pour acheter armes et équipement."
- },
- "controls": {
-  "en": [
-   "Computer: WASD to move, Space to jump, Shift to run, C to crouch, the left mouse button to shoot, the right mouse button or V to aim",
-   "Computer: G picks up a gun, 1 2 and 3 switch weapons, 4 5 and 6 use skills, E and Q use alternative skills, P opens the leaderboard, the pause menu and the settings",
-   "The game's page lists keyboard controls only, even though it is listed for PC, Android and iOS"
-  ],
-  "fr": [
-   "Ordinateur : WASD pour se déplacer, Espace pour sauter, Maj pour courir, C pour s'accroupir, le clic gauche pour tirer, le clic droit ou V pour viser",
-   "Ordinateur : G ramasse une arme, 1 2 et 3 changent d'arme, 4 5 et 6 lancent les compétences, E et Q les compétences alternatives, P ouvre le classement, la pause et les réglages",
-   "La page du jeu ne liste que les commandes au clavier, alors qu'il est annoncé pour PC, Android et iOS"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Hazmob FPS: nine modes, four maps and 55 weapons",
-   "description": "A multiplayer first person shooter: close quarters battles on four maps, nine modes from Free for All to Search and Destroy, 55 weapon types."
+  "slug": "hazmob-fps-online-shooter",
+  "name": "Hazmob FPS: Online Shooter",
+  "publisher": "Playgama",
+  "category": "Shooting",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Hazmob FPS is a multiplayer first person shooter built around fast close quarters battles on four maps, with nine ways to play and two currencies that buy weapons and gear.",
+    "fr": "Hazmob FPS est un jeu de tir à la première personne multijoueur construit autour de combats rapprochés et rapides sur quatre cartes, avec neuf façons de jouer et deux monnaies pour acheter armes et équipement."
   },
-  "fr": {
-   "title": "Hazmob FPS : neuf modes, quatre cartes et 55 armes",
-   "description": "Un jeu de tir multijoueur à la première personne : combats rapprochés sur quatre cartes, neuf modes et 55 types d'armes à débloquer."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Hazmob FPS is",
-    "p": [
-     "Hazmob FPS: Online Shooter is a first person shooter built on fast close quarters fights against real players across four maps.",
-     "The publisher says every second of the fight counts and puts reaction and skill at the centre of a match.",
-     "Two details are unusual for a browser shooter: practice drops you straight into combat rather than a menu, and sound is treated as a mechanic because audio cues tell you where the fight is."
+  "controls": {
+    "en": [
+      "Computer: WASD to move, Space to jump, Shift to run, C to crouch, the left mouse button to shoot, the right mouse button or V to aim",
+      "Computer: G picks up a gun, 1 2 and 3 switch weapons, 4 5 and 6 use skills, E and Q use alternative skills, P opens the leaderboard, the pause menu and the settings",
+      "The game's page lists keyboard controls only, even though it is listed for PC, Android and iOS"
+    ],
+    "fr": [
+      "Ordinateur : WASD pour se déplacer, Espace pour sauter, Maj pour courir, C pour s'accroupir, le clic gauche pour tirer, le clic droit ou V pour viser",
+      "Ordinateur : G ramasse une arme, 1 2 et 3 changent d'arme, 4 5 et 6 lancent les compétences, E et Q les compétences alternatives, P ouvre le classement, la pause et les réglages",
+      "La page du jeu ne liste que les commandes au clavier, alors qu'il est annoncé pour PC, Android et iOS"
     ]
-   },
-   {
-    "h2": "Nine ways to play",
-    "p": [
-     "The page names nine modes: Free for All, Team Deathmatch where two sides race to the most kills in a set time, Domination where you take control points and hold them, and Capture the Flag where you carry the enemy flag home.",
-     "Gun Race swaps your weapon with each kill from the weakest to the strongest and the first through the whole arsenal wins, Elimination allows no return after death, and Search and Destroy has one side plant a charge while the other defuses it.",
-     "Quick Battle is a random match, and Custom Match lets you choose the map, the mode, the player count and the privacy."
+  },
+  "meta": {
+    "en": {
+      "title": "Hazmob FPS: nine modes, four maps and 55 weapons",
+      "description": "A multiplayer first person shooter: close quarters battles on four maps, nine modes from Free for All to Search and Destroy, 55 weapon types."
+    },
+    "fr": {
+      "title": "Hazmob FPS : neuf modes, quatre cartes et 55 armes",
+      "description": "Un jeu de tir multijoueur à la première personne : combats rapprochés sur quatre cartes, neuf modes et 55 types d'armes à débloquer."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Hazmob FPS is",
+        "p": [
+          "Hazmob FPS: Online Shooter is a first person shooter built on fast close quarters fights against real players across four maps.",
+          "The publisher says every second of the fight counts and puts reaction and skill at the centre of a match.",
+          "Two details are unusual for a browser shooter: practice drops you straight into combat rather than a menu, and sound is treated as a mechanic because audio cues tell you where the fight is."
+        ]
+      },
+      {
+        "h2": "Nine ways to play",
+        "p": [
+          "The page names nine modes: Free for All, Team Deathmatch where two sides race to the most kills in a set time, Domination where you take control points and hold them, and Capture the Flag where you carry the enemy flag home.",
+          "Gun Race swaps your weapon with each kill from the weakest to the strongest and the first through the whole arsenal wins, Elimination allows no return after death, and Search and Destroy has one side plant a charge while the other defuses it.",
+          "Quick Battle is a random match, and Custom Match lets you choose the map, the mode, the player count and the privacy."
+        ]
+      },
+      {
+        "h2": "Four maps, named",
+        "p": [
+          "The missions run across four places, each with its own difficulty and climate: Egypt with sun, sand and pyramids, London with foggy streets, Marmaris with narrow coastal streets and dead ends, and a zoo inside a modern city.",
+          "The publisher says each map allows tactical and strategic decisions of its own, without describing them, so none are invented here."
+        ]
+      },
+      {
+        "h2": "Fifty five weapons",
+        "p": [
+          "The publisher's number is 55 weapon types, unlocked as your level rises, with deeper gear customisation behind them.",
+          "It also says a wide spread of weapons and skins is available from the start, and it does not divide the 55 by class or give skin prices, so the number stands on its own."
+        ]
+      },
+      {
+        "h2": "Skills beside the weapon",
+        "p": [
+          "Beside the gun there are skills: 4, 5 and 6 for skills and E and Q for alternative ones, according to the publisher's list.",
+          "A match is therefore not only bullets, since you have something to throw besides the weapon and something to do in the moment a magazine runs dry or an opponent closes in.",
+          "The skills are not named and their effects are not explained, so what is here is the count and the keys."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD moves, space jumps, shift sprints, C crouches, the left button fires, the right button or V aims, and G picks up a weapon.",
+          "The numbers 1, 2 and 3 switch weapons, 4, 5 and 6 fire skills, E and Q fire alternative skills, and P opens the leaderboard, the pause menu and the settings.",
+          "That is the whole list on the game's page, and it is a keyboard list, though Hazmob FPS is listed for computer, Android and iOS; the page describes no touch control, so none is described here."
+        ]
+      },
+      {
+        "h2": "Two currencies",
+        "p": [
+          "Progress rests on experience and two currencies: Cash, the ordinary one, spent on weapons, gear and upgrades, and Gold, the higher one, spent on weapons and gear."
+        ]
+      },
+      {
+        "h2": "Leaderboards, rewards and clans",
+        "p": [
+          "There are four kinds of leaderboard: daily, weekly, monthly and all time.",
+          "Rewards outside a match come from a daily login that grows with the streak, playtime rewards, a lucky wheel and missions, and the achievements include kill counts and knife kills."
+        ]
+      },
+      {
+        "h2": "One language",
+        "p": [
+          "The publisher lists a single supported language, English.",
+          "The game is landscape only and is listed for computer, Android and iOS, so the game interface stays in English even for an Arabic reader."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "Hazmob FPS suits players who want fast close range shooting with teams, chat and boards around it.",
+          "It does not suit anyone who needs an Arabic interface, since the publisher lists English only."
+        ]
+      },
+      {
+        "h2": "Summary",
+        "p": [
+          "Hazmob FPS: Online Shooter runs nine modes across four maps, from Free for All to Search and Destroy, with 55 weapon types unlocked as you level.",
+          "Cash and Gold buy the gear, skills sit on 4 5 6 and E Q beside the gun, and four leaderboards run from daily to all time.",
+          "The interface is English only and the published control list is keyboard only, though the game is listed for phones as well."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Hazmob FPS",
+        "p": [
+          "Hazmob FPS: Online Shooter est un jeu de tir à la première personne bâti sur des combats rapides à courte distance contre de vrais joueurs sur quatre cartes.",
+          "L'éditeur dit que chaque seconde du combat compte et place la réaction et l'habileté au centre de la partie.",
+          "Deux détails sont inhabituels pour un jeu de tir dans un navigateur : l'entraînement vous jette au combat plutôt que dans un menu, et le son est traité comme une mécanique, car les indices sonores disent où se passe le combat."
+        ]
+      },
+      {
+        "h2": "Neuf façons de jouer",
+        "p": [
+          "Neuf modes sont nommés : Free for All, Team Deathmatch où deux camps courent au plus grand nombre d'éliminations dans un temps donné, Domination où l'on prend des points de contrôle et on les tient, et Capture the Flag où l'on rapporte le drapeau adverse chez soi.",
+          "Gun Race change d'arme à chaque élimination, de la plus faible à la plus forte, et le premier à traverser tout l'arsenal gagne ; Elimination ne permet aucun retour après la mort, et Search and Destroy voit un camp poser une charge et l'autre la désamorcer."
+        ]
+      },
+      {
+        "h2": "Quatre cartes, nommées",
+        "p": [
+          "Les missions se déroulent dans quatre lieux, chacun avec sa difficulté et son climat : l'Égypte avec soleil, sable et pyramides, Londres aux rues brumeuses, Marmaris aux rues côtières étroites et aux impasses, et un zoo au cœur d'une ville moderne."
+        ]
+      },
+      {
+        "h2": "Cinquante cinq armes",
+        "p": [
+          "Le chiffre de l'éditeur est 55 types d'armes, débloquées à mesure que le niveau monte, avec une personnalisation d'équipement plus profonde derrière.",
+          "Il dit aussi qu'un large choix d'armes et d'apparences est disponible dès le départ, et il ne divise pas les 55 par catégorie ni ne donne de prix d'apparence, donc le nombre reste seul."
+        ]
+      },
+      {
+        "h2": "Des compétences à côté de l'arme",
+        "p": [
+          "À côté de l'arme il y a des compétences : 4, 5 et 6 pour les compétences et E et Q pour les alternatives, selon la liste de l'éditeur.",
+          "Une partie n'est donc pas que des balles, car on a de quoi lancer en plus de l'arme et de quoi faire au moment où le chargeur se vide ou qu'un adversaire approche.",
+          "Les compétences ne sont pas nommées et leurs effets ne sont pas expliqués, donc il n'y a ici que le nombre et les touches."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD déplace, espace saute, maj sprinte, C s'accroupit, le bouton gauche tire, le bouton droit ou V vise, et G ramasse une arme.",
+          "Les chiffres 1, 2 et 3 changent d'arme, 4, 5 et 6 lancent les compétences, E et Q les alternatives, et P ouvre le classement, le menu de pause et les réglages.",
+          "C'est toute la liste de la page du jeu, et c'est une liste de clavier, alors que Hazmob FPS est annoncé pour ordinateur, Android et iOS ; la page ne décrit aucune commande tactile, donc aucune n'est décrite ici."
+        ]
+      },
+      {
+        "h2": "Deux monnaies",
+        "p": [
+          "La progression repose sur l'expérience et deux monnaies : Cash, l'ordinaire, dépensée en armes, équipement et améliorations, et Gold, la plus haute, dépensée en armes et équipement."
+        ]
+      },
+      {
+        "h2": "Classements, récompenses et clans",
+        "p": [
+          "Il y a quatre sortes de classements : quotidien, hebdomadaire, mensuel et de tous les temps.",
+          "Les récompenses hors partie viennent d'une connexion quotidienne qui grandit avec la série, de récompenses de temps de jeu, d'une roue de chance et de missions, et les succès incluent les compteurs d'éliminations et les éliminations au couteau."
+        ]
+      },
+      {
+        "h2": "Une seule langue",
+        "p": [
+          "L'éditeur annonce une seule langue prise en charge, l'anglais.",
+          "Le jeu est en paysage seulement et annoncé pour ordinateur, Android et iOS, donc l'interface du jeu reste en anglais meme pour un lecteur arabophone."
+        ]
+      },
+      {
+        "h2": "Résumé",
+        "p": [
+          "Hazmob FPS: Online Shooter propose neuf modes sur quatre cartes, de Free for All à Search and Destroy, avec 55 types d'armes débloqués au fil des niveaux.",
+          "Cash et Gold achètent l'équipement, les compétences sont sur 4 5 6 et E Q à côté de l'arme, et quatre classements vont du quotidien à tous les temps.",
+          "L'interface est en anglais seulement et la liste de commandes publiée est au clavier, alors que le jeu est aussi annoncé pour téléphones."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Four maps, named",
-    "p": [
-     "The missions run across four places, each with its own difficulty and climate: Egypt with sun, sand and pyramids, London with foggy streets, Marmaris with narrow coastal streets and dead ends, and a zoo inside a modern city.",
-     "The publisher says each map allows tactical and strategic decisions of its own, without describing them, so none are invented here."
+  },
+  "faq": {
+    "en": [
+      [
+        "Is Hazmob FPS played against real players?",
+        "Yes. The publisher describes a multiplayer first person shooter with non stop firefights against real players."
+      ],
+      [
+        "How many maps are there?",
+        "Four: Egypt, London, Marmaris and Zoo."
+      ],
+      [
+        "How many game modes?",
+        "Nine, from Free for All and Team Deathmatch to Elimination, Search and Destroy and Custom Match."
+      ],
+      [
+        "How many weapons?",
+        "55 types, opening up as your level and experience grow, according to the publisher."
+      ],
+      [
+        "What are Cash and Gold?",
+        "Two currencies. Cash buys weapons, gear and upgrades, and Gold is the higher tier currency for weapons and gear."
+      ],
+      [
+        "Which languages does it support?",
+        "One: English."
+      ]
+    ],
+    "fr": [
+      [
+        "Joue-t-on contre de vrais joueurs ?",
+        "Oui. L'éditeur décrit un jeu de tir à la première personne multijoueur avec des fusillades continues contre de vrais joueurs."
+      ],
+      [
+        "Combien de cartes compte Hazmob FPS ?",
+        "Quatre : Égypte, Londres, Marmaris et Zoo."
+      ],
+      [
+        "Combien de modes de jeu ?",
+        "Neuf, du Free for All et du Team Deathmatch à Elimination, Search and Destroy et Custom Match."
+      ],
+      [
+        "Combien d'armes ?",
+        "55 types, qui s'ouvrent à mesure que le niveau et l'expérience montent, selon l'éditeur."
+      ],
+      [
+        "Que sont le Cash et le Gold ?",
+        "Deux monnaies. Le Cash achète armes, équipement et améliorations, et le Gold est la monnaie de rang supérieur pour les armes et l'équipement."
+      ],
+      [
+        "Quelles langues Hazmob FPS prend il en charge ?",
+        "Une seule : l'anglais."
+      ]
     ]
-   },
-   {
-    "h2": "Fifty five weapons",
-    "p": [
-     "The publisher's number is 55 weapon types, unlocked as your level rises, with deeper gear customisation behind them.",
-     "It also says a wide spread of weapons and skins is available from the start, and it does not divide the 55 by class or give skin prices, so the number stands on its own."
-    ]
-   },
-   {
-    "h2": "Skills beside the weapon",
-    "p": [
-     "Beside the gun there are skills: 4, 5 and 6 for skills and E and Q for alternative ones, according to the publisher's list.",
-     "A match is therefore not only bullets, since you have something to throw besides the weapon and something to do in the moment a magazine runs dry or an opponent closes in.",
-     "The skills are not named and their effects are not explained, so what is here is the count and the keys."
-    ]
-   },
-   {
-    "h2": "The controls",
-    "p": [
-     "WASD moves, space jumps, shift sprints, C crouches, the left button fires, the right button or V aims, and G picks up a weapon.",
-     "The numbers 1, 2 and 3 switch weapons, 4, 5 and 6 fire skills, E and Q fire alternative skills, and P opens the leaderboard, the pause menu and the settings.",
-     "That is the whole list on the game's page, and it is a keyboard list, though Hazmob FPS is listed for computer, Android and iOS; the page describes no touch control, so none is described here."
-    ]
-   },
-   {
-    "h2": "Two currencies",
-    "p": [
-     "Progress rests on experience and two currencies: Cash, the ordinary one, spent on weapons, gear and upgrades, and Gold, the higher one, spent on weapons and gear."
-    ]
-   },
-   {
-    "h2": "Leaderboards, rewards and clans",
-    "p": [
-     "There are four kinds of leaderboard: daily, weekly, monthly and all time.",
-     "Rewards outside a match come from a daily login that grows with the streak, playtime rewards, a lucky wheel and missions, and the achievements include kill counts and knife kills."
-    ]
-   },
-   {
-    "h2": "One language",
-    "p": [
-     "The publisher lists a single supported language, English.",
-     "The game is landscape only and is listed for computer, Android and iOS, so the Arabic reader finds this page in Arabic while the game interface stays in English."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "Hazmob FPS suits players who want fast close range shooting with teams, chat and boards around it.",
-     "It does not suit anyone who needs an Arabic interface, since the publisher lists English only."
-    ]
-   },
-   {
-    "h2": "Summary",
-    "p": [
-     "Hazmob FPS: Online Shooter runs nine modes across four maps, from Free for All to Search and Destroy, with 55 weapon types unlocked as you level.",
-     "Cash and Gold buy the gear, skills sit on 4 5 6 and E Q beside the gun, and four leaderboards run from daily to all time.",
-     "The interface is English only and the published control list is keyboard only, though the game is listed for phones as well."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Hazmob FPS",
-    "p": [
-     "Hazmob FPS: Online Shooter est un jeu de tir à la première personne bâti sur des combats rapides à courte distance contre de vrais joueurs sur quatre cartes.",
-     "L'éditeur dit que chaque seconde du combat compte et place la réaction et l'habileté au centre de la partie.",
-     "Deux détails sont inhabituels pour un jeu de tir dans un navigateur : l'entraînement vous jette au combat plutôt que dans un menu, et le son est traité comme une mécanique, car les indices sonores disent où se passe le combat."
-    ]
-   },
-   {
-    "h2": "Neuf façons de jouer",
-    "p": [
-     "La page nomme neuf modes : Free for All, Team Deathmatch où deux camps courent au plus grand nombre d'éliminations dans un temps donné, Domination où l'on prend des points de contrôle et on les tient, et Capture the Flag où l'on rapporte le drapeau adverse chez soi.",
-     "Gun Race change d'arme à chaque élimination, de la plus faible à la plus forte, et le premier à traverser tout l'arsenal gagne ; Elimination ne permet aucun retour après la mort, et Search and Destroy voit un camp poser une charge et l'autre la désamorcer."
-    ]
-   },
-   {
-    "h2": "Quatre cartes, nommées",
-    "p": [
-     "Les missions se déroulent dans quatre lieux, chacun avec sa difficulté et son climat : l'Égypte avec soleil, sable et pyramides, Londres aux rues brumeuses, Marmaris aux rues côtières étroites et aux impasses, et un zoo au cœur d'une ville moderne."
-    ]
-   },
-   {
-    "h2": "Cinquante cinq armes",
-    "p": [
-     "Le chiffre de l'éditeur est 55 types d'armes, débloquées à mesure que le niveau monte, avec une personnalisation d'équipement plus profonde derrière.",
-     "Il dit aussi qu'un large choix d'armes et d'apparences est disponible dès le départ, et il ne divise pas les 55 par catégorie ni ne donne de prix d'apparence, donc le nombre reste seul."
-    ]
-   },
-   {
-    "h2": "Des compétences à côté de l'arme",
-    "p": [
-     "À côté de l'arme il y a des compétences : 4, 5 et 6 pour les compétences et E et Q pour les alternatives, selon la liste de l'éditeur.",
-     "Une partie n'est donc pas que des balles, car on a de quoi lancer en plus de l'arme et de quoi faire au moment où le chargeur se vide ou qu'un adversaire approche.",
-     "Les compétences ne sont pas nommées et leurs effets ne sont pas expliqués, donc il n'y a ici que le nombre et les touches."
-    ]
-   },
-   {
-    "h2": "Les commandes",
-    "p": [
-     "WASD déplace, espace saute, maj sprinte, C s'accroupit, le bouton gauche tire, le bouton droit ou V vise, et G ramasse une arme.",
-     "Les chiffres 1, 2 et 3 changent d'arme, 4, 5 et 6 lancent les compétences, E et Q les alternatives, et P ouvre le classement, le menu de pause et les réglages.",
-     "C'est toute la liste de la page du jeu, et c'est une liste de clavier, alors que Hazmob FPS est annoncé pour ordinateur, Android et iOS ; la page ne décrit aucune commande tactile, donc aucune n'est décrite ici."
-    ]
-   },
-   {
-    "h2": "Deux monnaies",
-    "p": [
-     "La progression repose sur l'expérience et deux monnaies : Cash, l'ordinaire, dépensée en armes, équipement et améliorations, et Gold, la plus haute, dépensée en armes et équipement."
-    ]
-   },
-   {
-    "h2": "Classements, récompenses et clans",
-    "p": [
-     "Il y a quatre sortes de classements : quotidien, hebdomadaire, mensuel et de tous les temps.",
-     "Les récompenses hors partie viennent d'une connexion quotidienne qui grandit avec la série, de récompenses de temps de jeu, d'une roue de chance et de missions, et les succès incluent les compteurs d'éliminations et les éliminations au couteau."
-    ]
-   },
-   {
-    "h2": "Une seule langue",
-    "p": [
-     "L'éditeur annonce une seule langue prise en charge, l'anglais.",
-     "Le jeu est en paysage seulement et annoncé pour ordinateur, Android et iOS, donc le lecteur arabophone trouve cette page en arabe alors que l'interface du jeu reste en anglais."
-    ]
-   },
-   {
-    "h2": "Résumé",
-    "p": [
-     "Hazmob FPS: Online Shooter propose neuf modes sur quatre cartes, de Free for All à Search and Destroy, avec 55 types d'armes débloqués au fil des niveaux.",
-     "Cash et Gold achètent l'équipement, les compétences sont sur 4 5 6 et E Q à côté de l'arme, et quatre classements vont du quotidien à tous les temps.",
-     "L'interface est en anglais seulement et la liste de commandes publiée est au clavier, alors que le jeu est aussi annoncé pour téléphones."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "Is Hazmob FPS played against real players?",
-    "Yes. The publisher describes a multiplayer first person shooter with non stop firefights against real players."
-   ],
-   [
-    "How many maps are there?",
-    "Four: Egypt, London, Marmaris and Zoo."
-   ],
-   [
-    "How many game modes?",
-    "Nine, from Free for All and Team Deathmatch to Elimination, Search and Destroy and Custom Match."
-   ],
-   [
-    "How many weapons?",
-    "55 types, opening up as your level and experience grow, according to the publisher."
-   ],
-   [
-    "What are Cash and Gold?",
-    "Two currencies. Cash buys weapons, gear and upgrades, and Gold is the higher tier currency for weapons and gear."
-   ],
-   [
-    "Which languages does it support?",
-    "One: English."
-   ]
-  ],
-  "fr": [
-   [
-    "Joue-t-on contre de vrais joueurs ?",
-    "Oui. L'éditeur décrit un jeu de tir à la première personne multijoueur avec des fusillades continues contre de vrais joueurs."
-   ],
-   [
-    "Combien de cartes compte Hazmob FPS ?",
-    "Quatre : Égypte, Londres, Marmaris et Zoo."
-   ],
-   [
-    "Combien de modes de jeu ?",
-    "Neuf, du Free for All et du Team Deathmatch à Elimination, Search and Destroy et Custom Match."
-   ],
-   [
-    "Combien d'armes ?",
-    "55 types, qui s'ouvrent à mesure que le niveau et l'expérience montent, selon l'éditeur."
-   ],
-   [
-    "Que sont le Cash et le Gold ?",
-    "Deux monnaies. Le Cash achète armes, équipement et améliorations, et le Gold est la monnaie de rang supérieur pour les armes et l'équipement."
-   ],
-   [
-    "Quelles langues Hazmob FPS prend il en charge ?",
-    "Une seule : l'anglais."
-   ]
-  ]
- },
- "notes": "EN and FR block for hazmob-fps-online-shooter, replacement for the two games dropped under content policy rule 6. Facts come from the publisher's own page at playgama.com/game/hazmob-fps-online-shooter (About, How to Play with the progression and the nine modes, the four maps, the full Controls list, Key Features, the FAQ lines on leaderboards rewards and achievements, Supported Languages: English, Game Orientation: Landscape, Platforms: PC Android iOS, developer Hazmob, released September 2025), because the attached pilot file holds only twelve records. Two fields are not on that page and are constructed, not published: embed uses the catalogue's uniform shape with our own clid, and player_size is the 800 by 450 frame the catalogue uses for all twelve. The page lists keyboard controls only although the game is listed for phones, and the article says so. inGamePurchases is not stated on the page, so the article claims nothing about purchases. No frame captured and no match played, so nothing is claimed about load time, about anything before the first screen, or about advertising. og_image and icon use a publisher icon URL and should be replaced by the build step."
+  },
+  "notes": "EN and FR block for hazmob-fps-online-shooter, replacement for the two games dropped under content policy rule 6. Facts come from the publisher's own page at playgama.com/game/hazmob-fps-online-shooter (About, How to Play with the progression and the nine modes, the four maps, the full Controls list, Key Features, the FAQ lines on leaderboards rewards and achievements, Supported Languages: English, Game Orientation: Landscape, Platforms: PC Android iOS, developer Hazmob, released September 2025), because the attached pilot file holds only twelve records. Two fields are not on that page and are constructed, not published: embed uses the catalogue's uniform shape with our own clid, and player_size is the 800 by 450 frame the catalogue uses for all twelve. The page lists keyboard controls only although the game is listed for phones, and the article says so. inGamePurchases is not stated on the page, so the article claims nothing about purchases. No frame captured and no match played, so nothing is claimed about load time, about anything before the first screen, or about advertising. og_image and icon use a publisher icon URL and should be replaced by the build step."
 }

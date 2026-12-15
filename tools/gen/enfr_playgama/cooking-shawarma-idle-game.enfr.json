@@ -1,257 +1,257 @@
 {
- "slug": "cooking-shawarma-idle-game",
- "name": "Cooking Shawarma Idle Game",
- "publisher": "Playgama",
- "category": "Simulation",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Cooking Shawarma Idle Game is a shawarma restaurant simulator: slice the meat, fry the potatoes and build the orders, upgrade the knife, the bread station and the cooking speed, and open extras such as ketchup and pickles.",
-  "fr": "Cooking Shawarma Idle Game est un simulateur de restaurant de shawarma : trancher la viande, frire les pommes de terre et préparer les commandes, améliorer le couteau, la station de pain et la vitesse de cuisson, et débloquer des extras comme le ketchup et les cornichons."
- },
- "controls": {
-  "en": [
-   "On a computer: hold the right mouse button to fry the potatoes, and hold and drag to slice the meat",
-   "To build a shawarma, click the ingredients several times, and to serve drag the order onto the customer",
-   "On a phone: press and hold, drag, or click several times instead of using the right button"
-  ],
-  "fr": [
-   "Sur ordinateur : maintenir le bouton droit pour frire les pommes de terre, et maintenir en glissant pour trancher la viande",
-   "Pour monter un shawarma, cliquer plusieurs fois sur les ingrédients, et pour servir glisser la commande sur le client",
-   "Sur téléphone : appuyer longuement, glisser ou cliquer plusieurs fois au lieu du bouton droit"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Cooking Shawarma Idle Game: a stand that becomes a restaurant",
-   "description": "A shawarma restaurant simulator: slice, fry and build the orders, upgrade the knife, the bread station and the cooking speed, and add extras."
+  "slug": "cooking-shawarma-idle-game",
+  "name": "Cooking Shawarma Idle Game",
+  "publisher": "Playgama",
+  "category": "Simulation",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Cooking Shawarma Idle Game is a shawarma restaurant simulator: slice the meat, fry the potatoes and build the orders, upgrade the knife, the bread station and the cooking speed, and open extras such as ketchup and pickles.",
+    "fr": "Cooking Shawarma Idle Game est un simulateur de restaurant de shawarma : trancher la viande, frire les pommes de terre et préparer les commandes, améliorer le couteau, la station de pain et la vitesse de cuisson, et débloquer des extras comme le ketchup et les cornichons."
   },
-  "fr": {
-   "title": "Cooking Shawarma Idle Game : du petit stand au restaurant",
-   "description": "Un simulateur de restaurant de shawarma : trancher, frire et monter les commandes, améliorer le couteau et la cuisson, et ajouter ketchup ou cornichons."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What this game is",
-    "p": [
-     "A shawarma restaurant simulator that begins with a small stand and ends with a restaurant serving one order after another.",
-     "The publisher describes it as a realistic simulation of running a shawarma business, from choosing cuts of meat to seasoning them to handing over the order. The store data files it under simulation, management, cooking and idle games."
+  "controls": {
+    "en": [
+      "On a computer: hold the right mouse button to fry the potatoes, and hold and drag to slice the meat",
+      "To build a shawarma, click the ingredients several times, and to serve drag the order onto the customer",
+      "On a phone: press and hold, drag, or click several times instead of using the right button"
+    ],
+    "fr": [
+      "Sur ordinateur : maintenir le bouton droit pour frire les pommes de terre, et maintenir en glissant pour trancher la viande",
+      "Pour monter un shawarma, cliquer plusieurs fois sur les ingrédients, et pour servir glisser la commande sur le client",
+      "Sur téléphone : appuyer longuement, glisser ou cliquer plusieurs fois au lieu du bouton droit"
     ]
-   },
-   {
-    "h2": "The order loop",
-    "p": [
-     "A customer orders and you make it: shawarma, fries, pasta or a cold drink.",
-     "The right order earns you the customer's satisfaction and a reward, and the wrong one loses them. The game is therefore measured by accuracy and speed at once, since a correct order that arrives late annoys and so does a fast wrong one."
+  },
+  "meta": {
+    "en": {
+      "title": "Cooking Shawarma Idle Game: a stand that becomes a restaurant",
+      "description": "A shawarma restaurant simulator: slice, fry and build the orders, upgrade the knife, the bread station and the cooking speed, and add extras."
+    },
+    "fr": {
+      "title": "Cooking Shawarma Idle Game : du petit stand au restaurant",
+      "description": "Un simulateur de restaurant de shawarma : trancher, frire et monter les commandes, améliorer le couteau et la cuisson, et ajouter ketchup ou cornichons."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What this game is",
+        "p": [
+          "A shawarma restaurant simulator that begins with a small stand and ends with a restaurant serving one order after another.",
+          "The publisher describes it as a realistic simulation of running a shawarma business, from choosing cuts of meat to seasoning them to handing over the order. The store data files it under simulation, management, cooking and idle games."
+        ]
+      },
+      {
+        "h2": "The order loop",
+        "p": [
+          "A customer orders and you make it: shawarma, fries, pasta or a cold drink.",
+          "The right order earns you the customer's satisfaction and a reward, and the wrong one loses them. The game is therefore measured by accuracy and speed at once, since a correct order that arrives late annoys and so does a fast wrong one."
+        ]
+      },
+      {
+        "h2": "From a stand to a shop",
+        "p": [
+          "The start is a small stand, and that is deliberate, because every upgrade at the beginning can be felt.",
+          "The game grows with your restaurant, since the number of orders rises and their variety rises with it, so arranging the work matters more than the speed of the hand. That is what management means here, and the idle classification adds a second layer: progress continues slowly while you are away."
+        ]
+      },
+      {
+        "h2": "The four gestures",
+        "p": [
+          "Every action sits on the right mouse button: hold to fry the potatoes, hold and drag to slice the meat.",
+          "Building a shawarma means clicking the ingredients several times, and serving means dragging the order to the customer. On a phone each action becomes the matching touch: a long press, a drag, or repeated taps."
+        ]
+      },
+      {
+        "h2": "The extras",
+        "p": [
+          "The publisher mentions extras placed in the order: ketchup, mayonnaise, fries, pickles and others.",
+          "An order is therefore not always the same, since the same shawarma differs by what goes into it."
+        ]
+      },
+      {
+        "h2": "The mistake that costs",
+        "p": [
+          "A wrong order is not repaired: it is handed over as it is or thrown away.",
+          "Reading is therefore faster than working, since whoever reads the whole order before starting serves more than whoever starts and then corrects."
+        ]
+      },
+      {
+        "h2": "The upgrades",
+        "p": [
+          "Development runs in three directions the publisher names: the knife, the bread station and the cooking speed.",
+          "Each one shortens a step in the order loop, and a shortened step repeats with every customer. The right upgrade is therefore not the most expensive but the one that removes the longest wait in your restaurant."
+        ]
+      },
+      {
+        "h2": "Language and phone",
+        "p": [
+          "Arabic (ar-EG) is among the eleven languages the publisher counts, with English, French, German, Spanish, Portuguese, Russian and Turkish.",
+          "The restaurant menus and the order screens are shown in Arabic, which helps in a game of fast clicking. The orientation is landscape only, the platforms are three, and per the publisher there is no purchase inside."
+        ]
+      },
+      {
+        "h2": "A first day",
+        "p": [
+          "Do not start frying before you know the order, since frying spends your time and the customer may want only a shawarma.",
+          "Upgrade the knife first if slicing is what stops you, and the cooking speed if the oven is where you wait. And keep the order of assembly, because the extras go in before the wrap and not after."
+        ]
+      },
+      {
+        "h2": "How to grow fast",
+        "p": [
+          "Start with what repeats: if fries appear in every order, upgrade the frying first, and if slicing is the bottleneck, upgrade the knife.",
+          "Do not buy an extra before you need it, since many extras slow the assembly down. And come back an hour later, because in an idle game something accrues while you are away, so begin where you stopped and not from zero."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits anyone who wants a fast management game without fighting, and likes watching a stand become a shop.",
+          "It does not suit someone who wants a story, competitive challenges or complicated control."
+        ]
+      },
+      {
+        "h2": "The short version",
+        "p": [
+          "Four gestures run the counter: slice the meat, fry the potatoes, assemble the order and hand it over, and the queue only grows.",
+          "Upgrades move the stand toward a shop, and the money arrives whether you watch or not, which is what makes it idle.",
+          "The four gestures are the whole craft, and the upgrades are what turn a stand into a shop."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est ce jeu",
+        "p": [
+          "Un simulateur de restaurant de shawarma qui commence par un petit stand et finit par un restaurant servant commande sur commande.",
+          "L'éditeur le décrit comme une simulation réaliste du métier de shawarma, du choix des morceaux de viande à leur assaisonnement jusqu'à la remise de la commande. Il est classé en simulation, gestion, cuisine et jeu idle."
+        ]
+      },
+      {
+        "h2": "La boucle de la commande",
+        "p": [
+          "Un client commande et vous préparez : shawarma, frites, pâtes ou boisson fraîche.",
+          "La bonne commande rapporte la satisfaction du client et une récompense, la mauvaise le fait partir. Le jeu se mesure donc à la fois en précision et en vitesse, car une commande juste mais tardive agace, et une commande rapide mais fausse aussi."
+        ]
+      },
+      {
+        "h2": "Du stand à la boutique",
+        "p": [
+          "Le départ est un petit stand, et c'est voulu, car chaque amélioration du début se sent.",
+          "Le jeu grandit avec le restaurant, le nombre de commandes montant et leur variété avec lui, si bien que l'organisation du travail compte plus que la vitesse de la main. C'est ce que veut dire gérer ici : qui range les étapes sert plus que qui se presse à chaque étape."
+        ]
+      },
+      {
+        "h2": "Les quatre gestes",
+        "p": [
+          "Toute action tient au bouton droit : maintenir pour frire les pommes de terre, maintenir en glissant pour trancher la viande.",
+          "Monter un shawarma demande de cliquer plusieurs fois sur les ingrédients, et servir demande de glisser la commande vers le client. Sur téléphone, chaque action devient le geste tactile correspondant : appui long, glissement ou appuis répétés."
+        ]
+      },
+      {
+        "h2": "Les extras",
+        "p": [
+          "L'éditeur mentionne des extras ajoutés à la commande : ketchup, mayonnaise, frites, cornichons et d'autres.",
+          "Une commande n'est donc pas toujours la même, car un même shawarma diffère par ce qu'on y ajoute."
+        ]
+      },
+      {
+        "h2": "L'erreur qui coûte",
+        "p": [
+          "Une commande fausse ne se répare pas : elle est remise telle quelle ou jetée.",
+          "Lire est donc plus rapide que travailler, car qui lit la commande entière avant de commencer sert plus que qui commence puis corrige. Ce qui baisse, c'est la satisfaction du client."
+        ]
+      },
+      {
+        "h2": "Les améliorations",
+        "p": [
+          "Le développement va dans trois directions nommées par l'éditeur : le couteau, la station de pain et la vitesse de cuisson.",
+          "Chacune raccourcit une étape de la boucle, et une étape raccourcie se répète à chaque client. La bonne amélioration n'est donc pas la plus chère mais celle qui retire l'attente la plus longue dans votre restaurant."
+        ]
+      },
+      {
+        "h2": "Langue et téléphone",
+        "p": [
+          "L'arabe (ar-EG) fait partie des onze langues comptées par l'éditeur, avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+          "Les menus du restaurant et les écrans de commande s'affichent en arabe, ce qui aide dans un jeu de clics rapides. L'orientation est horizontale seulement, les plateformes sont trois et, selon l'éditeur, aucun achat n'est proposé."
+        ]
+      },
+      {
+        "h2": "Une première journée",
+        "p": [
+          "Ne commencez pas à frire avant de connaître la commande, car frire dépense votre temps et le client peut ne vouloir qu'un shawarma.",
+          "Améliorez le couteau d'abord si c'est le tranchage qui vous bloque, et la vitesse de cuisson si c'est le four qui fait attendre. Et gardez l'ordre de montage, car les extras entrent avant le roulé et non après."
+        ]
+      },
+      {
+        "h2": "Comment grandir vite",
+        "p": [
+          "Commencez par ce qui se répète : si les frites sont dans chaque commande, améliorez la friture d'abord, et si le tranchage est le goulot, améliorez le couteau.",
+          "N'achetez pas un extra avant d'en avoir besoin, car beaucoup d'extras ralentissent le montage. Et revenez une heure plus tard, car dans un jeu idle quelque chose s'accumule en votre absence, donc reprenez où vous étiez."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui veut un jeu de gestion rapide sans combat, et aime voir un stand devenir une boutique.",
+          "Pas à qui cherche une histoire, des défis compétitifs ou un contrôle compliqué.",
+          "Les quatre gestes sont tout le métier, et les améliorations transforment le stand en boutique."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "From a stand to a shop",
-    "p": [
-     "The start is a small stand, and that is deliberate, because every upgrade at the beginning can be felt.",
-     "The game grows with your restaurant, since the number of orders rises and their variety rises with it, so arranging the work matters more than the speed of the hand. That is what management means here, and the idle classification adds a second layer: progress continues slowly while you are away."
+  },
+  "faq": {
+    "en": [
+      [
+        "How do I slice the meat?",
+        "Hold the right mouse button and drag, or press and drag on a phone."
+      ],
+      [
+        "How do I build a shawarma?",
+        "By clicking the ingredients several times with the right button."
+      ],
+      [
+        "How do I serve the order?",
+        "By dragging the order onto the customer while holding the button."
+      ],
+      [
+        "What can I upgrade?",
+        "The knife, the bread station and the cooking speed, as the publisher lists them."
+      ],
+      [
+        "Does it support Arabic?",
+        "Yes, Arabic (ar-EG) is among the eleven languages, and the order screens are Arabic."
+      ],
+      [
+        "Are there in-game purchases?",
+        "No, the publisher reports none for this game."
+      ]
+    ],
+    "fr": [
+      [
+        "Comment trancher la viande ?",
+        "Maintenir le bouton droit et glisser, ou appuyer en glissant sur téléphone."
+      ],
+      [
+        "Comment monter un shawarma ?",
+        "En cliquant plusieurs fois sur les ingrédients avec le bouton droit."
+      ],
+      [
+        "Comment servir la commande ?",
+        "En glissant la commande sur le client tout en maintenant le bouton."
+      ],
+      [
+        "Que peut-on améliorer ?",
+        "Le couteau, la station de pain et la vitesse de cuisson, selon la liste de l'éditeur."
+      ],
+      [
+        "L'arabe est-il pris en charge ?",
+        "Oui, l'arabe (ar-EG) figure parmi les onze langues, et les écrans de commande sont en arabe."
+      ],
+      [
+        "Le jeu contient-il des achats ?",
+        "Non, l'éditeur n'en signale aucun pour ce jeu."
+      ]
     ]
-   },
-   {
-    "h2": "The four gestures",
-    "p": [
-     "Every action sits on the right mouse button: hold to fry the potatoes, hold and drag to slice the meat.",
-     "Building a shawarma means clicking the ingredients several times, and serving means dragging the order to the customer. On a phone each action becomes the matching touch: a long press, a drag, or repeated taps."
-    ]
-   },
-   {
-    "h2": "The extras",
-    "p": [
-     "The publisher mentions extras placed in the order: ketchup, mayonnaise, fries, pickles and others.",
-     "An order is therefore not always the same, since the same shawarma differs by what goes into it."
-    ]
-   },
-   {
-    "h2": "The mistake that costs",
-    "p": [
-     "A wrong order is not repaired: it is handed over as it is or thrown away.",
-     "Reading is therefore faster than working, since whoever reads the whole order before starting serves more than whoever starts and then corrects."
-    ]
-   },
-   {
-    "h2": "The upgrades",
-    "p": [
-     "Development runs in three directions the publisher names: the knife, the bread station and the cooking speed.",
-     "Each one shortens a step in the order loop, and a shortened step repeats with every customer. The right upgrade is therefore not the most expensive but the one that removes the longest wait in your restaurant."
-    ]
-   },
-   {
-    "h2": "Language and phone",
-    "p": [
-     "Arabic (ar-EG) is among the eleven languages the publisher counts, with English, French, German, Spanish, Portuguese, Russian and Turkish.",
-     "The restaurant menus and the order screens are shown in Arabic, which helps in a game of fast clicking. The orientation is landscape only, the platforms are three, and per the publisher there is no purchase inside."
-    ]
-   },
-   {
-    "h2": "A first day",
-    "p": [
-     "Do not start frying before you know the order, since frying spends your time and the customer may want only a shawarma.",
-     "Upgrade the knife first if slicing is what stops you, and the cooking speed if the oven is where you wait. And keep the order of assembly, because the extras go in before the wrap and not after."
-    ]
-   },
-   {
-    "h2": "How to grow fast",
-    "p": [
-     "Start with what repeats: if fries appear in every order, upgrade the frying first, and if slicing is the bottleneck, upgrade the knife.",
-     "Do not buy an extra before you need it, since many extras slow the assembly down. And come back an hour later, because in an idle game something accrues while you are away, so begin where you stopped and not from zero."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "It suits anyone who wants a fast management game without fighting, and likes watching a stand become a shop.",
-     "It does not suit someone who wants a story, competitive challenges or complicated control."
-    ]
-   },
-   {
-    "h2": "The short version",
-    "p": [
-     "Four gestures run the counter: slice the meat, fry the potatoes, assemble the order and hand it over, and the queue only grows.",
-     "Upgrades move the stand toward a shop, and the money arrives whether you watch or not, which is what makes it idle.",
-     "The four gestures are the whole craft, and the upgrades are what turn a stand into a shop."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est ce jeu",
-    "p": [
-     "Un simulateur de restaurant de shawarma qui commence par un petit stand et finit par un restaurant servant commande sur commande.",
-     "L'éditeur le décrit comme une simulation réaliste du métier de shawarma, du choix des morceaux de viande à leur assaisonnement jusqu'à la remise de la commande. La fiche du magasin le classe en simulation, gestion, cuisine et jeu idle."
-    ]
-   },
-   {
-    "h2": "La boucle de la commande",
-    "p": [
-     "Un client commande et vous préparez : shawarma, frites, pâtes ou boisson fraîche.",
-     "La bonne commande rapporte la satisfaction du client et une récompense, la mauvaise le fait partir. Le jeu se mesure donc à la fois en précision et en vitesse, car une commande juste mais tardive agace, et une commande rapide mais fausse aussi."
-    ]
-   },
-   {
-    "h2": "Du stand à la boutique",
-    "p": [
-     "Le départ est un petit stand, et c'est voulu, car chaque amélioration du début se sent.",
-     "Le jeu grandit avec le restaurant, le nombre de commandes montant et leur variété avec lui, si bien que l'organisation du travail compte plus que la vitesse de la main. C'est ce que veut dire gérer ici : qui range les étapes sert plus que qui se presse à chaque étape."
-    ]
-   },
-   {
-    "h2": "Les quatre gestes",
-    "p": [
-     "Toute action tient au bouton droit : maintenir pour frire les pommes de terre, maintenir en glissant pour trancher la viande.",
-     "Monter un shawarma demande de cliquer plusieurs fois sur les ingrédients, et servir demande de glisser la commande vers le client. Sur téléphone, chaque action devient le geste tactile correspondant : appui long, glissement ou appuis répétés."
-    ]
-   },
-   {
-    "h2": "Les extras",
-    "p": [
-     "L'éditeur mentionne des extras ajoutés à la commande : ketchup, mayonnaise, frites, cornichons et d'autres.",
-     "Une commande n'est donc pas toujours la même, car un même shawarma diffère par ce qu'on y ajoute. La fiche ne liste ni tous les extras ni leur prix, et aucune carte complète n'est écrite ici."
-    ]
-   },
-   {
-    "h2": "L'erreur qui coûte",
-    "p": [
-     "Une commande fausse ne se répare pas : elle est remise telle quelle ou jetée.",
-     "Lire est donc plus rapide que travailler, car qui lit la commande entière avant de commencer sert plus que qui commence puis corrige. La fiche ne donne aucune sanction précise, seulement que la satisfaction du client est touchée."
-    ]
-   },
-   {
-    "h2": "Les améliorations",
-    "p": [
-     "Le développement va dans trois directions nommées par l'éditeur : le couteau, la station de pain et la vitesse de cuisson.",
-     "Chacune raccourcit une étape de la boucle, et une étape raccourcie se répète à chaque client. La bonne amélioration n'est donc pas la plus chère mais celle qui retire l'attente la plus longue dans votre restaurant."
-    ]
-   },
-   {
-    "h2": "Langue et téléphone",
-    "p": [
-     "L'arabe (ar-EG) fait partie des onze langues comptées par l'éditeur, avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc.",
-     "Les menus du restaurant et les écrans de commande s'affichent en arabe, ce qui aide dans un jeu de clics rapides. L'orientation est horizontale seulement, les plateformes sont trois et, selon l'éditeur, aucun achat n'est proposé."
-    ]
-   },
-   {
-    "h2": "Une première journée",
-    "p": [
-     "Ne commencez pas à frire avant de connaître la commande, car frire dépense votre temps et le client peut ne vouloir qu'un shawarma.",
-     "Améliorez le couteau d'abord si c'est le tranchage qui vous bloque, et la vitesse de cuisson si c'est le four qui fait attendre. Et gardez l'ordre de montage, car les extras entrent avant le roulé et non après."
-    ]
-   },
-   {
-    "h2": "Comment grandir vite",
-    "p": [
-     "Commencez par ce qui se répète : si les frites sont dans chaque commande, améliorez la friture d'abord, et si le tranchage est le goulot, améliorez le couteau.",
-     "N'achetez pas un extra avant d'en avoir besoin, car beaucoup d'extras ralentissent le montage. Et revenez une heure plus tard, car dans un jeu idle quelque chose s'accumule en votre absence, donc reprenez où vous étiez."
-    ]
-   },
-   {
-    "h2": "À qui il convient",
-    "p": [
-     "À qui veut un jeu de gestion rapide sans combat, et aime voir un stand devenir une boutique.",
-     "Pas à qui cherche une histoire, des défis compétitifs ou un contrôle compliqué.",
-     "Les quatre gestes sont tout le métier, et les améliorations transforment le stand en boutique."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How do I slice the meat?",
-    "Hold the right mouse button and drag, or press and drag on a phone."
-   ],
-   [
-    "How do I build a shawarma?",
-    "By clicking the ingredients several times with the right button."
-   ],
-   [
-    "How do I serve the order?",
-    "By dragging the order onto the customer while holding the button."
-   ],
-   [
-    "What can I upgrade?",
-    "The knife, the bread station and the cooking speed, as the publisher lists them."
-   ],
-   [
-    "Does it support Arabic?",
-    "Yes, Arabic (ar-EG) is among the eleven languages, and the order screens are Arabic."
-   ],
-   [
-    "Are there in-game purchases?",
-    "No, the publisher reports none for this game."
-   ]
-  ],
-  "fr": [
-   [
-    "Comment trancher la viande ?",
-    "Maintenir le bouton droit et glisser, ou appuyer en glissant sur téléphone."
-   ],
-   [
-    "Comment monter un shawarma ?",
-    "En cliquant plusieurs fois sur les ingrédients avec le bouton droit."
-   ],
-   [
-    "Comment servir la commande ?",
-    "En glissant la commande sur le client tout en maintenant le bouton."
-   ],
-   [
-    "Que peut-on améliorer ?",
-    "Le couteau, la station de pain et la vitesse de cuisson, selon la liste de l'éditeur."
-   ],
-   [
-    "L'arabe est-il pris en charge ?",
-    "Oui, l'arabe (ar-EG) figure parmi les onze langues, et les écrans de commande sont en arabe."
-   ],
-   [
-    "Le jeu contient-il des achats ?",
-    "Non, l'éditeur n'en signale aucun pour ce jeu."
-   ]
-  ]
- },
- "notes": "EN and FR block for cooking-shawarma-idle-game. Facts mirror the Arabic block at tools/gen/ar_playgama/cooking-shawarma-idle-game.ar.json exactly, which comes from the Playgama catalogue record: shawarma restaurant management simulation starting from a small stand, customers order shawarma, fries, pasta and cold drinks, a correct order earns satisfaction and a reward and a wrong one loses the customer, extras include ketchup, mayo, fries and pickles, upgrades to the slicing knife, the lavash station and the cooking speed, every desktop action on the right mouse button (hold to fry, hold and drag to slice, click repeatedly to add ingredients, hold and drag to serve) with touch equivalents on mobile, classified as an idle game, 11 languages incl ar-EG with an Arabic interface, no in-game purchases, landscape only, Android/iOS/Desktop. No prices and no upgrade times in the record. Not played by us; the article says so."
+  },
+  "notes": "EN and FR block for cooking-shawarma-idle-game. Facts mirror the Arabic block at tools/gen/ar_playgama/cooking-shawarma-idle-game.ar.json exactly, which comes from the Playgama catalogue record: shawarma restaurant management simulation starting from a small stand, customers order shawarma, fries, pasta and cold drinks, a correct order earns satisfaction and a reward and a wrong one loses the customer, extras include ketchup, mayo, fries and pickles, upgrades to the slicing knife, the lavash station and the cooking speed, every desktop action on the right mouse button (hold to fry, hold and drag to slice, click repeatedly to add ingredients, hold and drag to serve) with touch equivalents on mobile, classified as an idle game, 11 languages incl ar-EG with an Arabic interface, no in-game purchases, landscape only, Android/iOS/Desktop. No prices and no upgrade times in the record. Not played by us; the article says so."
 }

@@ -106,7 +106,7 @@
     "p": [
      "الناشر يذكر ثلاث إضافات تظهر مع المستويات: بطاقات حاجزة، وبطاقات مقفلة، ولوحات فئات أكثر تعقيدًا.",
      "فالمستوى الأول بسيط، والصعوبة تأتي من القيود لا من عدد البطاقات وحده.",
-     "ولا يفصّل السجل كيف تُفتح البطاقة المقفلة، فلا نكتب قاعدة من عندنا."
+     "ولا يفصّل وصف الناشر كيف تُفتح البطاقة المقفلة، ولا تفصيل له في وصف الناشر."
     ]
    },
    {
@@ -138,7 +138,7 @@
     "p": [
      "لا يوجد مؤقّت، ولا خصم، ولا خسارة بسبب خطأ في التصنيف: الخطأ يُصحَّح بسحب البطاقة.",
      "فالضغط كله من عدد الحركات، وهذا يجعلها لعبة تخطيط لا لعبة سرعة.",
-     "ولا يذكر السجل وجود تلميح، فلا نعده به."
+     "ولا يذكر الوصف وجود تلميح، فلا نعده به."
     ]
    },
    {
@@ -157,11 +157,11 @@
     ]
    },
    {
-    "h2": "خلاصة الكلمات",
+    "h2": "ما يجب أن تعرفه قبل البدء",
     "p": [
-     "بطاقات كلمات وإيموجي، والفئات تقوم مقام الأشكال: حيوانات وطعام وموسيقى وفضاء.",
-     "والمطلوب تجميع كل كلمة على أساسها قبل نفاد الحركات.",
-     "وعدد الحركات هو ما يحدّد الخسارة، لا الزمن."
+     "بحسب وصف الناشر وتعليماته وحقول المتجر: الفئات السبع، وطريقة السحب والتجميع، والحزمة، والمساحات الفارغة، وحدّ الحركات، والإضافات.",
+     "ولا نقول إننا حللنا مستوى ولا أننا فتحنا بطاقة مقفلة.",
+     "وما لم يذكره الوصف من عدد المستويات أو عدد الحركات في كل مستوى تركناه بلا رقم."
     ]
    }
   ],
@@ -247,8 +247,7 @@
     "h2": "The short version",
     "p": [
      "Each card carries a word and a picture instead of a suit, and the sorting is by category, which makes reading faster and planning harder.",
-     "The count of moves is what ends a board, so the last few cards are where a level is won or thrown away.",
-     "The number of moves is what bounds a round, so the card you open is a decision about the moves you have left."
+     "The count of moves is what ends a board, so the last few cards are where a level is won or thrown away."
     ]
    }
   ],
@@ -299,7 +298,7 @@
     "h2": "Ce que les niveaux suivants ajoutent",
     "p": [
      "L'éditeur cite trois ajouts qui apparaissent avec les niveaux : des cartes bloqueuses, des cartes verrouillées et des plateaux de catégories plus complexes.",
-     "Le premier niveau est simple, et la difficulté vient des restrictions plutôt que du nombre de cartes."
+     "Le premier niveau est simple, et la difficulté vient des restrictions plutôt que du nombre de cartes. La fiche ne dit pas comment s'ouvre une carte verrouillée, et aucune règle n'est inventée ici."
     ]
    },
    {
@@ -327,9 +326,14 @@
     "h2": "À qui il convient",
     "p": [
      "À qui veut un jeu calme qui occupe un peu la tête, et à qui apprend une langue et veut du vocabulaire classé par sujet.",
-     "Pas à qui cherche de la vitesse, du combat ou une histoire, car tout ici est affaire de cartes à ranger.",
-     "Les catégories remplacent les couleurs, et c'est le mot écrit sur la carte qui décide de la suite, pas le dessin.",
-     "Le nombre de coups est ce qui borne une manche, et le coup qui ferme le plateau est celui qu'il faut voir venir avant de le jouer."
+     "Pas à qui cherche de la vitesse, du combat ou une histoire, car tout ici est affaire de cartes à ranger."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Emoji Solitaire. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les sept catégories, le glissement et l'empilement, la pioche, les espaces vides, la limite de coups et les ajouts des niveaux suivants.",
+     "Nous n'écrivons pas que nous avons résolu un niveau ni ouvert une carte verrouillée, et ce que la fiche ne dit pas, comme le nombre de niveaux, reste ouvert."
     ]
    }
   ]

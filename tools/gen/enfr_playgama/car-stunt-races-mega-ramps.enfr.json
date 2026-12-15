@@ -1,266 +1,266 @@
 {
- "slug": "car-stunt-races-mega-ramps",
- "name": "Car Stunt Races: Mega Ramps",
- "publisher": "Playgama",
- "category": "Racing",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Car Stunt Races: Mega Ramps is a stunt driving game: a supercar you tune in the garage, giant ramps, loops and tracks hanging in the sky inside an open world, with physics the publisher calls realistic.",
-  "fr": "Car Stunt Races: Mega Ramps est un jeu de conduite acrobatique : une supercar que vous réglez au garage, des rampes géantes, des loopings et des pistes suspendues dans le ciel dans un monde ouvert, avec une physique que l'éditeur qualifie de réaliste."
- },
- "controls": {
-  "en": [
-   "Arrow keys or WASD: accelerate, brake and steer, with the aim of driving at top speed, clearing the challenges and unlocking new vehicles",
-   "Aiming on a ramp needs correcting before the jump rather than after it, because the jumps are judged on precision"
-  ],
-  "fr": [
-   "Flèches ou WASD : accélérer, freiner et diriger, le but étant de rouler à vitesse maximale, de réussir les défis et de débloquer de nouveaux véhicules",
-   "Le placement sur une rampe se corrige avant le saut et non après, car les sauts se jugent à la précision"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Car Stunt Races: ramps and supercars",
-   "description": "A stunt driving game: tune your car in the garage, then take on mega ramps, loops and sky tracks, with physics the publisher calls realistic."
+  "slug": "car-stunt-races-mega-ramps",
+  "name": "Car Stunt Races: Mega Ramps",
+  "publisher": "Playgama",
+  "category": "Racing",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Car Stunt Races: Mega Ramps is a stunt driving game: a supercar you tune in the garage, giant ramps, loops and tracks hanging in the sky inside an open world, with physics the publisher calls realistic.",
+    "fr": "Car Stunt Races: Mega Ramps est un jeu de conduite acrobatique : une supercar que vous réglez au garage, des rampes géantes, des loopings et des pistes suspendues dans le ciel dans un monde ouvert, avec une physique que l'éditeur qualifie de réaliste."
   },
-  "fr": {
-   "title": "Car Stunt Races : rampes et supercars",
-   "description": "Jeu de conduite acrobatique : réglez votre voiture au garage, puis affrontez rampes géantes, loopings et pistes du ciel, avec une physique dite réaliste."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What this game is",
-    "p": [
-     "A stunt driving game that the store data files under racing, arcade, simulation and three-dimensional titles, and tags with cars, driving and car tuning.",
-     "The idea is to drive a car around courses that make no sense: enormous ramps, complete loops and tracks suspended in the air, all inside an open world built for showing off rather than for organised sporting competition."
+  "controls": {
+    "en": [
+      "Arrow keys or WASD: accelerate, brake and steer, with the aim of driving at top speed, clearing the challenges and unlocking new vehicles",
+      "Aiming on a ramp needs correcting before the jump rather than after it, because the jumps are judged on precision"
+    ],
+    "fr": [
+      "Flèches ou WASD : accélérer, freiner et diriger, le but étant de rouler à vitesse maximale, de réussir les défis et de débloquer de nouveaux véhicules",
+      "Le placement sur une rampe se corrige avant le saut et non après, car les sauts se jugent à la précision"
     ]
-   },
-   {
-    "h2": "The garage comes before the road",
-    "p": [
-     "The publisher says you tune your car with paints, tyres and a rear spoiler in the garage, and that tuning is part of the game rather than a sideline.",
-     "So the first decision before you set off is visual and personal: which car, and in what shape. Driving and the challenge come after that."
+  },
+  "meta": {
+    "en": {
+      "title": "Car Stunt Races: ramps and supercars",
+      "description": "A stunt driving game: tune your car in the garage, then take on mega ramps, loops and sky tracks, with physics the publisher calls realistic."
+    },
+    "fr": {
+      "title": "Car Stunt Races : rampes et supercars",
+      "description": "Jeu de conduite acrobatique : réglez votre voiture au garage, puis affrontez rampes géantes, loopings et pistes du ciel, avec une physique dite réaliste."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What this game is",
+        "p": [
+          "A stunt driving game that the store data files under racing, arcade, simulation and three-dimensional titles, and tags with cars, driving and car tuning.",
+          "The idea is to drive a car around courses that make no sense: enormous ramps, complete loops and tracks suspended in the air, all inside an open world built for showing off rather than for organised sporting competition."
+        ]
+      },
+      {
+        "h2": "The garage comes before the road",
+        "p": [
+          "The publisher says you tune your car with paints, tyres and a rear spoiler in the garage, and that tuning is part of the game rather than a sideline.",
+          "So the first decision before you set off is visual and personal: which car, and in what shape. Driving and the challenge come after that."
+        ]
+      },
+      {
+        "h2": "The physics the publisher announces",
+        "p": [
+          "The description repeats that the physics are realistic and that this is a ramp simulation with real physics, which is the largest claim on the whole page.",
+          "Confirming it would mean driving the car: how it settles on a slope, how it behaves in the air, how it ends after a high jump."
+        ]
+      },
+      {
+        "h2": "Ramps, loops and sky tracks",
+        "p": [
+          "Giant ramps, complete loops, tracks in the sky, plus obstacles, bends and high-speed jumps in three-dimensional environments.",
+          "The jumps are not decoration here. The publisher asks for precise leaps over obstacles and describes levels designed to test skill, unlocked one after another."
+        ]
+      },
+      {
+        "h2": "An open world for showing off",
+        "p": [
+          "Beside the levels, the description mentions an open stunt world with ramps, subway tunnels and loops, where you can explore the city, avoid the obstacles and pull off moves.",
+          "There are therefore two games: a course you are asked to complete, and a city you drive around with nothing demanded of you."
+        ]
+      },
+      {
+        "h2": "Controls",
+        "p": [
+          "The publisher's list: arrow keys or WASD to drive, accelerating, braking and steering, while exploring the city, dodging obstacles and performing stunts.",
+          "The stated aim is to travel at maximum speed, finish the challenges and unlock new vehicles, which makes progress a matter of performance and not of time spent."
+        ]
+      },
+      {
+        "h2": "Why the jump is what defeats players",
+        "p": [
+          "In this kind of game the long road is rarely the problem. The short moment is: leaving a ramp at the wrong angle turns the air itself into the opponent.",
+          "The publisher describes levels designed to test skill and jumps that must be precise, so what you learn here is not top speed but the size of the small correction needed before each leap.",
+          "That is also what conditional progress means."
+        ]
+      },
+      {
+        "h2": "Unlocking vehicles",
+        "p": [
+          "The description promises new vehicles unlocked as you advance, along with colours, tyres and spoilers chosen in the garage.",
+          "Players of this genre know that unlocking here is mostly cosmetic rather than mechanical."
+        ]
+      },
+      {
+        "h2": "Phone and screen orientation",
+        "p": [
+          "The store data lists the game for Android, iOS and desktop, in landscape, meaning the phone is held sideways.",
+          "Landscape makes sense for the subject: the view ahead of the car is the game, and tall jumps need width rather than height."
+        ]
+      },
+      {
+        "h2": "Languages",
+        "p": [
+          "Three languages are declared: English, Spanish and Portuguese. Arabic is not among them.",
+          "Menus and instructions will therefore be in one of those three, though the driving itself does not lean on long text."
+        ]
+      },
+      {
+        "h2": "Tips before your first jump",
+        "p": [
+          "Enter a ramp in a straight line. Corrections in mid-air are limited, and the most common way to lose a run is an angled approach that carries you off the track.",
+          "Take the levels in order instead of leaping to the hardest one, since progress depends on finishing what came before.",
+          "Use the open world to practise accelerating and braking before you attempt a full loop."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits anyone who likes stunt driving and unrealistic ramps, and who wants a car game they can play in a short session on a phone.",
+          "It does not suit someone looking for competitive racing with positions, lap times and a closed circuit. There is more spectacle here than race.",
+          "The garage is where a run begins: a vehicle and a setting chosen before the road, and the ramps are what test both."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est ce jeu",
+        "p": [
+          "Un jeu de conduite acrobatique que les données du magasin classent parmi les jeux de course, d'arcade, de simulation et de titres en trois dimensions, avec les étiquettes voitures, conduite et personnalisation automobile.",
+          "Le principe : conduire une voiture sur des parcours qui n'ont aucun sens, avec des rampes énormes, des loopings complets et des pistes suspendues en l'air, le tout dans un monde ouvert fait pour la démonstration et non pour la compétition sportive organisée."
+        ]
+      },
+      {
+        "h2": "Le garage avant la route",
+        "p": [
+          "L'éditeur indique que vous réglez votre voiture avec des peintures, des pneus et un aileron arrière au garage, et que ce réglage fait partie du jeu au lieu d'être un à-côté.",
+          "La première décision avant de partir est donc visuelle et personnelle : quelle voiture, et sous quelle apparence. La conduite et le défi viennent ensuite."
+        ]
+      },
+      {
+        "h2": "La physique annoncée par l'éditeur",
+        "p": [
+          "La description répète que la physique est réaliste et qu'il s'agit d'une simulation de rampes à physique réelle, ce qui est l'affirmation la plus forte du descriptif."
+        ]
+      },
+      {
+        "h2": "Rampes, loopings et pistes du ciel",
+        "p": [
+          "Des rampes géantes, des loopings complets, des pistes dans le ciel, plus des obstacles, des virages et des sauts à grande vitesse dans des environnements en trois dimensions.",
+          "Les sauts ne sont pas décoratifs. L'éditeur demande des bonds précis par-dessus des obstacles et décrit des niveaux conçus pour tester l'habileté, débloqués l'un après l'autre."
+        ]
+      },
+      {
+        "h2": "Un monde ouvert pour se montrer",
+        "p": [
+          "À côté des niveaux, la description évoque un monde ouvert de cascades avec des rampes, des tunnels de métro et des loopings, où l'on explore la ville, évite les obstacles et enchaîne les figures.",
+          "Il y a donc deux jeux : un parcours qu'on vous demande de terminer, et une ville que vous parcourez sans qu'on exige rien."
+        ]
+      },
+      {
+        "h2": "Commandes",
+        "p": [
+          "La liste de l'éditeur : flèches ou WASD pour conduire, accélérer, freiner et diriger, tout en explorant la ville, en évitant les obstacles et en exécutant des figures.",
+          "Le but annoncé est de rouler à vitesse maximale, de finir les défis et de débloquer de nouveaux véhicules : la progression tient donc à la performance et non au temps passé."
+        ]
+      },
+      {
+        "h2": "Pourquoi le saut est ce qui fait échouer",
+        "p": [
+          "Dans ce genre de jeu, la longue route est rarement le problème.",
+          "L'éditeur décrit des niveaux conçus pour tester l'habileté et des sauts qui doivent être précis.",
+          "C'est aussi le sens d'une progression conditionnelle."
+        ]
+      },
+      {
+        "h2": "Débloquer des véhicules",
+        "p": [
+          "La description promet de nouveaux véhicules au fil de la progression, avec des couleurs, des pneus et des ailerons choisis au garage.",
+          "Les habitués du genre savent que ces déblocages sont surtout esthétiques."
+        ]
+      },
+      {
+        "h2": "Téléphone et orientation de l'écran",
+        "p": [
+          "Les données du magasin annoncent le jeu sur Android, iOS et ordinateur, en orientation paysage, donc le téléphone tenu à l'horizontale.",
+          "Le paysage se justifie : la vue devant la voiture est le jeu, et les sauts hauts demandent de la largeur plutôt que de la hauteur."
+        ]
+      },
+      {
+        "h2": "Langues",
+        "p": [
+          "Trois langues sont déclarées : anglais, espagnol et portugais. L'arabe n'en fait pas partie.",
+          "Les menus et les consignes seront donc dans l'une de ces trois langues, même si la conduite elle-même ne repose pas sur de longs textes."
+        ]
+      },
+      {
+        "h2": "Conseils avant le premier saut",
+        "p": [
+          "Abordez une rampe en ligne droite.",
+          "Prenez les niveaux dans l'ordre au lieu de sauter au plus difficile, puisque la progression dépend de ce qui précède.",
+          "Servez-vous du monde ouvert pour travailler l'accélération et le freinage avant de tenter un looping complet."
+        ]
+      },
+      {
+        "h2": "À qui cela convient",
+        "p": [
+          "À ceux qui aiment la conduite acrobatique et les rampes irréalistes, et qui cherchent un jeu de voiture jouable en une courte session sur téléphone.",
+          "Pas à ceux qui veulent de la course compétitive avec classements, temps au tour et circuit fermé. Il y a ici plus de spectacle que de course.",
+          "Le garage est là où commence une manche : un véhicule et un réglage choisis avant la route, et les rampes sont ce qui éprouve les deux.",
+          "Les boucles et les pistes dans le ciel sont ce qui rend le saut décisif, et un atterrissage de travers coûte la manche."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "The physics the publisher announces",
-    "p": [
-     "The description repeats that the physics are realistic and that this is a ramp simulation with real physics, which is the largest claim on the whole page.",
-     "Confirming it would mean driving the car: how it settles on a slope, how it behaves in the air, how it ends after a high jump."
+  },
+  "faq": {
+    "en": [
+      [
+        "Can I tune the car?",
+        "Yes, the publisher mentions a garage with paints, tyres and rear spoilers."
+      ],
+      [
+        "What are the courses like?",
+        "Giant ramps, loops, sky tracks and subway tunnels, inside three-dimensional environments."
+      ],
+      [
+        "Is the physics realistic?",
+        "That is how the publisher describes it."
+      ],
+      [
+        "How do I make progress?",
+        "By clearing the challenges and opening levels and vehicles, according to the description."
+      ],
+      [
+        "Can I play it on mobile?",
+        "Yes, on Android and iOS, in landscape orientation."
+      ],
+      [
+        "Is the interface in Arabic?",
+        "No. The declared languages are English, Spanish and Portuguese."
+      ]
+    ],
+    "fr": [
+      [
+        "Peut-on régler la voiture ?",
+        "Oui, l'éditeur parle d'un garage avec peintures, pneus et ailerons arrière."
+      ],
+      [
+        "À quoi ressemblent les parcours ?",
+        "Rampes géantes, loopings, pistes dans le ciel et tunnels de métro, dans des environnements en trois dimensions."
+      ],
+      [
+        "La physique est-elle réaliste ?",
+        "C'est ainsi que l'éditeur la décrit."
+      ],
+      [
+        "Comment progresser ?",
+        "En réussissant les défis et en ouvrant des niveaux et des véhicules, d'après la description."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, sur Android et iOS, en orientation paysage."
+      ],
+      [
+        "L'interface est-elle en arabe ?",
+        "Non. Les langues déclarées sont l'anglais, l'espagnol et le portugais."
+      ]
     ]
-   },
-   {
-    "h2": "Ramps, loops and sky tracks",
-    "p": [
-     "Giant ramps, complete loops, tracks in the sky, plus obstacles, bends and high-speed jumps in three-dimensional environments.",
-     "The jumps are not decoration here. The publisher asks for precise leaps over obstacles and describes levels designed to test skill, unlocked one after another."
-    ]
-   },
-   {
-    "h2": "An open world for showing off",
-    "p": [
-     "Beside the levels, the description mentions an open stunt world with ramps, subway tunnels and loops, where you can explore the city, avoid the obstacles and pull off moves.",
-     "There are therefore two games: a course you are asked to complete, and a city you drive around with nothing demanded of you."
-    ]
-   },
-   {
-    "h2": "Controls",
-    "p": [
-     "The publisher's list: arrow keys or WASD to drive, accelerating, braking and steering, while exploring the city, dodging obstacles and performing stunts.",
-     "The stated aim is to travel at maximum speed, finish the challenges and unlock new vehicles, which makes progress a matter of performance and not of time spent."
-    ]
-   },
-   {
-    "h2": "Why the jump is what defeats players",
-    "p": [
-     "In this kind of game the long road is rarely the problem. The short moment is: leaving a ramp at the wrong angle turns the air itself into the opponent.",
-     "The publisher describes levels designed to test skill and jumps that must be precise, so what you learn here is not top speed but the size of the small correction needed before each leap.",
-     "That is also what conditional progress means."
-    ]
-   },
-   {
-    "h2": "Unlocking vehicles",
-    "p": [
-     "The description promises new vehicles unlocked as you advance, along with colours, tyres and spoilers chosen in the garage.",
-     "Players of this genre know that unlocking here is mostly cosmetic rather than mechanical."
-    ]
-   },
-   {
-    "h2": "Phone and screen orientation",
-    "p": [
-     "The store data lists the game for Android, iOS and desktop, in landscape, meaning the phone is held sideways.",
-     "Landscape makes sense for the subject: the view ahead of the car is the game, and tall jumps need width rather than height."
-    ]
-   },
-   {
-    "h2": "Languages",
-    "p": [
-     "Three languages are declared: English, Spanish and Portuguese. Arabic is not among them.",
-     "Menus and instructions will therefore be in one of those three, though the driving itself does not lean on long text."
-    ]
-   },
-   {
-    "h2": "Tips before your first jump",
-    "p": [
-     "Enter a ramp in a straight line. Corrections in mid-air are limited, and the most common way to lose a run is an angled approach that carries you off the track.",
-     "Take the levels in order instead of leaping to the hardest one, since progress depends on finishing what came before.",
-     "Use the open world to practise accelerating and braking before you attempt a full loop."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "It suits anyone who likes stunt driving and unrealistic ramps, and who wants a car game they can play in a short session on a phone.",
-     "It does not suit someone looking for competitive racing with positions, lap times and a closed circuit. There is more spectacle here than race.",
-     "The garage is where a run begins: a vehicle and a setting chosen before the road, and the ramps are what test both."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est ce jeu",
-    "p": [
-     "Un jeu de conduite acrobatique que les données du magasin classent parmi les jeux de course, d'arcade, de simulation et de titres en trois dimensions, avec les étiquettes voitures, conduite et personnalisation automobile.",
-     "Le principe : conduire une voiture sur des parcours qui n'ont aucun sens, avec des rampes énormes, des loopings complets et des pistes suspendues en l'air, le tout dans un monde ouvert fait pour la démonstration et non pour la compétition sportive organisée."
-    ]
-   },
-   {
-    "h2": "Le garage avant la route",
-    "p": [
-     "L'éditeur indique que vous réglez votre voiture avec des peintures, des pneus et un aileron arrière au garage, et que ce réglage fait partie du jeu au lieu d'être un à-côté.",
-     "La première décision avant de partir est donc visuelle et personnelle : quelle voiture, et sous quelle apparence. La conduite et le défi viennent ensuite."
-    ]
-   },
-   {
-    "h2": "La physique annoncée par l'éditeur",
-    "p": [
-     "La description répète que la physique est réaliste et qu'il s'agit d'une simulation de rampes à physique réelle, ce qui est la plus grosse affirmation de toute la page."
-    ]
-   },
-   {
-    "h2": "Rampes, loopings et pistes du ciel",
-    "p": [
-     "Des rampes géantes, des loopings complets, des pistes dans le ciel, plus des obstacles, des virages et des sauts à grande vitesse dans des environnements en trois dimensions.",
-     "Les sauts ne sont pas décoratifs. L'éditeur demande des bonds précis par-dessus des obstacles et décrit des niveaux conçus pour tester l'habileté, débloqués l'un après l'autre."
-    ]
-   },
-   {
-    "h2": "Un monde ouvert pour se montrer",
-    "p": [
-     "À côté des niveaux, la description évoque un monde ouvert de cascades avec des rampes, des tunnels de métro et des loopings, où l'on explore la ville, évite les obstacles et enchaîne les figures.",
-     "Il y a donc deux jeux : un parcours qu'on vous demande de terminer, et une ville que vous parcourez sans qu'on exige rien."
-    ]
-   },
-   {
-    "h2": "Commandes",
-    "p": [
-     "La liste de l'éditeur : flèches ou WASD pour conduire, accélérer, freiner et diriger, tout en explorant la ville, en évitant les obstacles et en exécutant des figures.",
-     "Le but annoncé est de rouler à vitesse maximale, de finir les défis et de débloquer de nouveaux véhicules : la progression tient donc à la performance et non au temps passé."
-    ]
-   },
-   {
-    "h2": "Pourquoi le saut est ce qui fait échouer",
-    "p": [
-     "Dans ce genre de jeu, la longue route est rarement le problème.",
-     "L'éditeur décrit des niveaux conçus pour tester l'habileté et des sauts qui doivent être précis.",
-     "C'est aussi le sens d'une progression conditionnelle."
-    ]
-   },
-   {
-    "h2": "Débloquer des véhicules",
-    "p": [
-     "La description promet de nouveaux véhicules au fil de la progression, avec des couleurs, des pneus et des ailerons choisis au garage.",
-     "Les habitués du genre savent que ces déblocages sont surtout esthétiques."
-    ]
-   },
-   {
-    "h2": "Téléphone et orientation de l'écran",
-    "p": [
-     "Les données du magasin annoncent le jeu sur Android, iOS et ordinateur, en orientation paysage, donc le téléphone tenu à l'horizontale.",
-     "Le paysage se justifie : la vue devant la voiture est le jeu, et les sauts hauts demandent de la largeur plutôt que de la hauteur."
-    ]
-   },
-   {
-    "h2": "Langues",
-    "p": [
-     "Trois langues sont déclarées : anglais, espagnol et portugais. L'arabe n'en fait pas partie.",
-     "Les menus et les consignes seront donc dans l'une de ces trois langues, même si la conduite elle-même ne repose pas sur de longs textes."
-    ]
-   },
-   {
-    "h2": "Conseils avant le premier saut",
-    "p": [
-     "Abordez une rampe en ligne droite.",
-     "Prenez les niveaux dans l'ordre au lieu de sauter au plus difficile, puisque la progression dépend de ce qui précède.",
-     "Servez-vous du monde ouvert pour travailler l'accélération et le freinage avant de tenter un looping complet."
-    ]
-   },
-   {
-    "h2": "À qui cela convient",
-    "p": [
-     "À ceux qui aiment la conduite acrobatique et les rampes irréalistes, et qui cherchent un jeu de voiture jouable en une courte session sur téléphone.",
-     "Pas à ceux qui veulent de la course compétitive avec classements, temps au tour et circuit fermé. Il y a ici plus de spectacle que de course.",
-     "Le garage est là où commence une manche : un véhicule et un réglage choisis avant la route, et les rampes sont ce qui éprouve les deux.",
-     "Les boucles et les pistes dans le ciel sont ce qui rend le saut décisif, et un atterrissage de travers coûte la manche."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "Can I tune the car?",
-    "Yes, the publisher mentions a garage with paints, tyres and rear spoilers."
-   ],
-   [
-    "What are the courses like?",
-    "Giant ramps, loops, sky tracks and subway tunnels, inside three-dimensional environments."
-   ],
-   [
-    "Is the physics realistic?",
-    "That is how the publisher describes it."
-   ],
-   [
-    "How do I make progress?",
-    "By clearing the challenges and opening levels and vehicles, according to the description."
-   ],
-   [
-    "Can I play it on mobile?",
-    "Yes, on Android and iOS, in landscape orientation."
-   ],
-   [
-    "Is the interface in Arabic?",
-    "No. The declared languages are English, Spanish and Portuguese."
-   ]
-  ],
-  "fr": [
-   [
-    "Peut-on régler la voiture ?",
-    "Oui, l'éditeur parle d'un garage avec peintures, pneus et ailerons arrière."
-   ],
-   [
-    "À quoi ressemblent les parcours ?",
-    "Rampes géantes, loopings, pistes dans le ciel et tunnels de métro, dans des environnements en trois dimensions."
-   ],
-   [
-    "La physique est-elle réaliste ?",
-    "C'est ainsi que l'éditeur la décrit."
-   ],
-   [
-    "Comment progresser ?",
-    "En réussissant les défis et en ouvrant des niveaux et des véhicules, d'après la description."
-   ],
-   [
-    "Fonctionne-t-il sur téléphone ?",
-    "Oui, sur Android et iOS, en orientation paysage."
-   ],
-   [
-    "L'interface est-elle en arabe ?",
-    "Non. Les langues déclarées sont l'anglais, l'espagnol et le portugais."
-   ]
-  ]
- },
- "notes": "EN and FR block for car-stunt-races-mega-ramps. Facts mirror the Arabic block at tools/gen/ar_playgama/car-stunt-races-mega-ramps.ar.json exactly, which comes from the Playgama catalogue record (AxesInMotion): stunt driving, supercar garage with paints/tyres/spoilers, mega ramps, loops, sky tracks, open stunt world, 3D environments, precise jumps, level unlocks, arrows/WASD accelerate/brake/steer, landscape, en-US/es-ES/pt-PT, no in-game purchases, Android/iOS/Desktop. The realistic-physics claim is attributed to the publisher and not verified. Not played by us; the article says so."
+  },
+  "notes": "EN and FR block for car-stunt-races-mega-ramps. Facts mirror the Arabic block at tools/gen/ar_playgama/car-stunt-races-mega-ramps.ar.json exactly, which comes from the Playgama catalogue record (AxesInMotion): stunt driving, supercar garage with paints/tyres/spoilers, mega ramps, loops, sky tracks, open stunt world, 3D environments, precise jumps, level unlocks, arrows/WASD accelerate/brake/steer, landscape, en-US/es-ES/pt-PT, no in-game purchases, Android/iOS/Desktop. The realistic-physics claim is attributed to the publisher and not verified. Not played by us; the article says so."
 }

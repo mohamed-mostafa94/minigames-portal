@@ -1,238 +1,238 @@
 {
- "slug": "bug-war",
- "name": "Bug War",
- "publisher": "Playgama",
- "category": "Shooting",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Bug War is a first person shooter in which you are a small plastic soldier defending a garden against crawling insects. It has 18 story stages, 15 ranks to climb, weapons and paint jobs to unlock, a 4v4 battle and two players on one screen. English only, and no in-game purchases.",
-  "fr": "Bug War est un jeu de tir à la première personne où l'on est un petit soldat en plastique qui défend un jardin contre des insectes rampants. Il propose 18 étapes de campagne, 15 grades, des armes et des motifs à débloquer, une bataille 4 contre 4 et deux joueurs sur un écran. Anglais uniquement, sans achat intégré."
- },
- "controls": {
-  "en": [
-   "WASD to move, the mouse to aim, click to fire, R to reload, Space to jump, Shift to run",
-   "Esc or P to pause, M to mute, F for full screen",
-   "Two players on the same machine: the first on WASD with F, the second on the arrow keys with Enter"
-  ],
-  "fr": [
-   "WASD pour se déplacer, la souris pour viser, le clic pour tirer, R pour recharger, Espace pour sauter, Maj pour courir",
-   "Échap ou P pour la pause, M pour couper le son, F pour le plein écran",
-   "Deux joueurs sur la même machine : le premier sur WASD avec F, le second sur les flèches avec Entrée"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Bug War: a plastic soldier at war with insects",
-   "description": "A first person shooter as a plastic soldier: 18 stages in the garden, garage and kitchen, 15 ranks, a 4v4 battle and two players on one screen."
+  "slug": "bug-war",
+  "name": "Bug War",
+  "publisher": "Playgama",
+  "category": "Shooting",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Bug War is a first person shooter in which you are a small plastic soldier defending a garden against crawling insects. It has 18 story stages, 15 ranks to climb, weapons and paint jobs to unlock, a 4v4 battle and two players on one screen. English only, and no in-game purchases.",
+    "fr": "Bug War est un jeu de tir à la première personne où l'on est un petit soldat en plastique qui défend un jardin contre des insectes rampants. Il propose 18 étapes de campagne, 15 grades, des armes et des motifs à débloquer, une bataille 4 contre 4 et deux joueurs sur un écran. Anglais uniquement, sans achat intégré."
   },
-  "fr": {
-   "title": "Bug War : un soldat en plastique en guerre contre les insectes",
-   "description": "Un jeu de tir à la première personne en soldat de plastique : 18 étapes du jardin à la cuisine, 15 grades, bataille 4 contre 4 et deux joueurs."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Bug War is",
-    "p": [
-     "A first person shooter, and its odd premise is the reason it exists: you are a small plastic soldier, the garden is full of insects, and you have to hold the line.",
-     "The publisher's data files it under action, shooting, strategy and army games, and also under multiplayer, two player, defence and team games."
+  "controls": {
+    "en": [
+      "WASD to move, the mouse to aim, click to fire, R to reload, Space to jump, Shift to run",
+      "Esc or P to pause, M to mute, F for full screen",
+      "Two players on the same machine: the first on WASD with F, the second on the arrow keys with Enter"
+    ],
+    "fr": [
+      "WASD pour se déplacer, la souris pour viser, le clic pour tirer, R pour recharger, Espace pour sauter, Maj pour courir",
+      "Échap ou P pour la pause, M pour couper le son, F pour le plein écran",
+      "Deux joueurs sur la même machine : le premier sur WASD avec F, le second sur les flèches avec Entrée"
     ]
-   },
-   {
-    "h2": "Eighteen story stages",
-    "p": [
-     "The story runs through 18 stages set in and around the house: the back garden, the garage, the kitchen and others.",
-     "The place is not background here. The size of a plastic soldier turns every detail of a room into an obstacle or into cover: a chair is a wall and a plate is flat ground. The setting changes from stage to stage, so what you learn in the garden does not carry to the kitchen."
+  },
+  "meta": {
+    "en": {
+      "title": "Bug War: a plastic soldier at war with insects",
+      "description": "A first person shooter as a plastic soldier: 18 stages in the garden, garage and kitchen, 15 ranks, a 4v4 battle and two players on one screen."
+    },
+    "fr": {
+      "title": "Bug War : un soldat en plastique en guerre contre les insectes",
+      "description": "Un jeu de tir à la première personne en soldat de plastique : 18 étapes du jardin à la cuisine, 15 grades, bataille 4 contre 4 et deux joueurs."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Bug War is",
+        "p": [
+          "A first person shooter, and its odd premise is the reason it exists: you are a small plastic soldier, the garden is full of insects, and you have to hold the line.",
+          "The publisher's data files it under action, shooting, strategy and army games, and also under multiplayer, two player, defence and team games."
+        ]
+      },
+      {
+        "h2": "Eighteen story stages",
+        "p": [
+          "The story runs through 18 stages set in and around the house: the back garden, the garage, the kitchen and others.",
+          "The place is not background here. The size of a plastic soldier turns every detail of a room into an obstacle or into cover: a chair is a wall and a plate is flat ground. The setting changes from stage to stage, so what you learn in the garden does not carry to the kitchen."
+        ]
+      },
+      {
+        "h2": "Fifteen ranks and weapons to unlock",
+        "p": [
+          "As you advance you climb 15 ranks and unlock weapons and paint jobs for the soldier.",
+          "Ranks here are earned by playing, not bought: the publisher lists no in-game purchases."
+        ]
+      },
+      {
+        "h2": "The story and the battle are two different jobs",
+        "p": [
+          "The two modes differ in their goal. In the story you hold a line and move through 18 stages. In the battle you face four against four in an arena.",
+          "So the story is played for progress and the battle for survival. A player who wants to learn the game starts with the story, and one who wants to test himself goes to the battle."
+        ]
+      },
+      {
+        "h2": "The size of the soldier changes everything",
+        "p": [
+          "Being a small plastic soldier means the scale of the room is not the scale of a person: a book is a barrier, a chair is high ground and the floor is a wide open space.",
+          "That turns rooms into maps, and small details into tactical points. Anyone playing it as an ordinary shooter misses half of what is in the room."
+        ]
+      },
+      {
+        "h2": "Four against four, and two on one screen",
+        "p": [
+          "Next to the story there is a 4v4 battle between plastic soldiers, an online team shooting mode.",
+          "There is also a two player mode on one screen and one keyboard: the first on WASD with F, the second on the arrow keys with Enter. That means the screen is split between them rather than the two taking turns. The game accepts both orientations, and on a phone you choose what suits your hand."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD moves, the mouse aims, a click fires, R reloads, Space jumps and Shift runs.",
+          "Esc or P pauses, M mutes and F goes full screen. No key on Bug War's list was tried."
+        ]
+      },
+      {
+        "h2": "One language, and the phone",
+        "p": [
+          "Bug War supports one language, English. Arabic is absent from Bug War's list, so the interface stays in English.",
+          "The publisher marks it ready for Android, iOS and desktop, accepts both screen orientations, and states that there are no in-game purchases."
+        ]
+      },
+      {
+        "h2": "Tips for a new player",
+        "p": [
+          "Use the room. In the kitchen or the garage, cover matters more than the weapon, and the insects come from openings you will know after one attempt.",
+          "Save your shots at close range, because switching between aiming and firing in a tight space leaves room for one mistake. In the two player mode, agree who takes which side before the battle starts, since one keyboard needs more coordination than a network. And R is not a detail: reloading in the middle of a crowd costs a second that may be all you have."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "Bug War is for anyone who likes a soldier that grows with the rank, and a story that runs beside the fighting rather than inside it.",
+          "Four against four, and two players on one screen, are the modes to pick from.",
+          "Eighteen story stages carry the campaign, and the size of the soldier you are driving changes what a stage asks of you, since a bigger bug reaches further and shows more of itself.",
+          "The story and the battle are two separate jobs in Bug War, which is why a stage can be cleared with one tactic while the next one wants another."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Bug War",
+        "p": [
+          "Un jeu de tir à la première personne, et son postulat étrange est la raison de son existence : on est un petit soldat en plastique, le jardin est plein d'insectes, et il faut tenir la ligne.",
+          "Les données de l'éditeur le classent en action, tir, stratégie et jeux d'armée, ainsi qu'en multijoueur, deux joueurs, défense et jeux d'équipe."
+        ]
+      },
+      {
+        "h2": "Dix huit étapes d'histoire",
+        "p": [
+          "L'histoire traverse 18 étapes situées dans la maison et autour : le jardin arrière, le garage, la cuisine et d'autres.",
+          "Le lieu n'est pas un décor : la taille d'un soldat en plastique fait de chaque détail un obstacle ou un couvert, une chaise devenant un mur et une assiette un sol plat. Le décor change d'une étape à l'autre, donc ce qu'on apprend au jardin ne sert pas dans la cuisine."
+        ]
+      },
+      {
+        "h2": "Quinze grades et des armes à débloquer",
+        "p": [
+          "En avançant, on monte 15 grades et on débloque des armes et des motifs pour le soldat.",
+          "Les grades se gagnent en jouant, pas en payant : l'éditeur ne liste aucun achat intégré."
+        ]
+      },
+      {
+        "h2": "L'histoire et la bataille sont deux métiers",
+        "p": [
+          "Les deux modes diffèrent par leur but. Dans l'histoire, on tient une ligne et on avance sur 18 étapes. Dans la bataille, on affronte du quatre contre quatre dans une arène.",
+          "L'histoire se joue donc pour progresser et la bataille pour tenir. Qui veut apprendre le jeu commence par l'histoire, et qui veut se tester va à la bataille."
+        ]
+      },
+      {
+        "h2": "La taille du soldat change tout",
+        "p": [
+          "Être un petit soldat en plastique veut dire que l'échelle de la pièce n'est pas celle d'un humain : un livre est une barrière, une chaise est une hauteur et le sol un espace ouvert.",
+          "Cela transforme les pièces en cartes et les petits détails en points tactiques. Qui y joue comme à un jeu de tir ordinaire manque la moitié de ce que contient la pièce."
+        ]
+      },
+      {
+        "h2": "Quatre contre quatre, et deux sur un écran",
+        "p": [
+          "À côté de l'histoire, il y a une bataille 4 contre 4 entre soldats de plastique, un mode de tir en équipe en ligne.",
+          "Il y a aussi un mode à deux joueurs sur un écran et un clavier : le premier sur WASD avec F, le second sur les flèches avec Entrée, donc l'écran est partagé. Le jeu accepte les deux orientations, et sur téléphone on choisit ce qui convient à sa main."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD déplace, la souris vise, le clic tire, R recharge, Espace saute et Maj court.",
+          "Échap ou P met en pause, M coupe le son et F passe en plein écran. Aucune touche de la liste de Bug War n'a été essayée."
+        ]
+      },
+      {
+        "h2": "Une seule langue, et le téléphone",
+        "p": [
+          "Bug War ne prend en charge qu'une langue, l'anglais. L'arabe n'est pas dans la liste, donc l'interface du jeu s'affiche en anglais.",
+          "L'éditeur marque Bug War prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et indique qu'il n'y a pas d'achats intégrés."
+        ]
+      },
+      {
+        "h2": "Conseils pour un nouveau joueur",
+        "p": [
+          "Servez-vous de la pièce. Dans la cuisine ou le garage, le couvert compte plus que l'arme, et les insectes arrivent par des ouvertures qu'on connaît après un essai.",
+          "Économisez vos tirs à courte distance : alterner visée et tir dans un espace étroit ne laisse la place qu'à une erreur. En mode deux joueurs, répartissez les côtés avant la bataille. Et R n'est pas un détail : recharger au milieu d'une foule coûte une seconde qui peut être tout ce qu'il vous reste."
+        ]
+      },
+      {
+        "h2": "À qui cela convient",
+        "p": [
+          "Bug War est pour qui aime un soldat qui grandit avec le grade, et une histoire qui court à côté du combat plutôt qu'à l'intérieur.",
+          "Quatre contre quatre, et deux joueurs sur un écran, sont les modes entre lesquels choisir.",
+          "Dix-huit étapes d'histoire portent la campagne, et la taille du soldat que vous conduisez change ce qu'une étape demande, car une bestiole plus grosse porte plus loin et se montre davantage.",
+          "L'histoire et la bataille sont deux métiers séparés dans Bug War, et c'est pourquoi une étape se termine avec une tactique quand la suivante en demande une autre."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Fifteen ranks and weapons to unlock",
-    "p": [
-     "As you advance you climb 15 ranks and unlock weapons and paint jobs for the soldier.",
-     "Ranks here are earned by playing, not bought: the publisher lists no in-game purchases."
+  },
+  "faq": {
+    "en": [
+      [
+        "Is Bug War free?",
+        "It plays in the browser, and the publisher states that there are no in-game purchases."
+      ],
+      [
+        "Does it support Arabic?",
+        "No. It supports English only."
+      ],
+      [
+        "How many stages are in the story?",
+        "18, in the garden, the garage, the kitchen and other places."
+      ],
+      [
+        "Can I play with a friend on the same machine?",
+        "Yes. Two players on one screen: the first on WASD with F, the second on the arrow keys with Enter."
+      ],
+      [
+        "How many ranks are there?",
+        "15 to climb as you advance, unlocking weapons and paint jobs."
+      ],
+      [
+        "Does Bug War work on a phone?",
+        "The publisher marks Bug War ready for Android and iOS, and the screen accepts both orientations."
+      ]
+    ],
+    "fr": [
+      [
+        "Bug War est-il gratuit ?",
+        "Bug War se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+      ],
+      [
+        "L'arabe figure t il parmi les langues de Bug War ?",
+        "Non. Seul l'anglais existe dans Bug War."
+      ],
+      [
+        "Combien d'étapes compte l'histoire ?",
+        "18, dans le jardin, le garage, la cuisine et d'autres lieux."
+      ],
+      [
+        "Peut-on jouer avec un ami sur la même machine ?",
+        "Oui. Deux joueurs sur un écran : le premier sur WASD avec F, le second sur les flèches avec Entrée."
+      ],
+      [
+        "Combien y a-t-il de grades ?",
+        "15 à gravir en avançant, avec des armes et des motifs à débloquer."
+      ],
+      [
+        "Bug War fonctionne t il sur téléphone ?",
+        "L'éditeur marque Bug War prêt pour Android et iOS, et l'écran accepte les deux orientations."
+      ]
     ]
-   },
-   {
-    "h2": "The story and the battle are two different jobs",
-    "p": [
-     "The two modes differ in their goal. In the story you hold a line and move through 18 stages. In the battle you face four against four in an arena.",
-     "So the story is played for progress and the battle for survival. A player who wants to learn the game starts with the story, and one who wants to test himself goes to the battle."
-    ]
-   },
-   {
-    "h2": "The size of the soldier changes everything",
-    "p": [
-     "Being a small plastic soldier means the scale of the room is not the scale of a person: a book is a barrier, a chair is high ground and the floor is a wide open space.",
-     "That turns rooms into maps, and small details into tactical points. Anyone playing it as an ordinary shooter misses half of what is in the room."
-    ]
-   },
-   {
-    "h2": "Four against four, and two on one screen",
-    "p": [
-     "Next to the story there is a 4v4 battle between plastic soldiers, an online team shooting mode.",
-     "There is also a two player mode on one screen and one keyboard: the first on WASD with F, the second on the arrow keys with Enter. That means the screen is split between them rather than the two taking turns. The game accepts both orientations, and on a phone you choose what suits your hand."
-    ]
-   },
-   {
-    "h2": "The controls",
-    "p": [
-     "WASD moves, the mouse aims, a click fires, R reloads, Space jumps and Shift runs.",
-     "Esc or P pauses, M mutes and F goes full screen. No key on Bug War's list was tried."
-    ]
-   },
-   {
-    "h2": "One language, and the phone",
-    "p": [
-     "Bug War supports one language, English. Arabic is absent from Bug War's list, so this page is in Arabic while the interface is in English.",
-     "The publisher marks it ready for Android, iOS and desktop, accepts both screen orientations, and states that there are no in-game purchases."
-    ]
-   },
-   {
-    "h2": "Tips for a new player",
-    "p": [
-     "Use the room. In the kitchen or the garage, cover matters more than the weapon, and the insects come from openings you will know after one attempt.",
-     "Save your shots at close range, because switching between aiming and firing in a tight space leaves room for one mistake. In the two player mode, agree who takes which side before the battle starts, since one keyboard needs more coordination than a network. And R is not a detail: reloading in the middle of a crowd costs a second that may be all you have."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "Bug War is for anyone who likes a soldier that grows with the rank, and a story that runs beside the fighting rather than inside it.",
-     "Four against four, and two players on one screen, are the modes to pick from.",
-     "Eighteen story stages carry the campaign, and the size of the soldier you are driving changes what a stage asks of you, since a bigger bug reaches further and shows more of itself.",
-     "The story and the battle are two separate jobs in Bug War, which is why a stage can be cleared with one tactic while the next one wants another."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Bug War",
-    "p": [
-     "Un jeu de tir à la première personne, et son postulat étrange est la raison de son existence : on est un petit soldat en plastique, le jardin est plein d'insectes, et il faut tenir la ligne.",
-     "Les données de l'éditeur le classent en action, tir, stratégie et jeux d'armée, ainsi qu'en multijoueur, deux joueurs, défense et jeux d'équipe."
-    ]
-   },
-   {
-    "h2": "Dix huit étapes d'histoire",
-    "p": [
-     "L'histoire traverse 18 étapes situées dans la maison et autour : le jardin arrière, le garage, la cuisine et d'autres.",
-     "Le lieu n'est pas un décor : la taille d'un soldat en plastique fait de chaque détail un obstacle ou un couvert, une chaise devenant un mur et une assiette un sol plat. Le décor change d'une étape à l'autre, donc ce qu'on apprend au jardin ne sert pas dans la cuisine."
-    ]
-   },
-   {
-    "h2": "Quinze grades et des armes à débloquer",
-    "p": [
-     "En avançant, on monte 15 grades et on débloque des armes et des motifs pour le soldat.",
-     "Les grades se gagnent en jouant, pas en payant : l'éditeur ne liste aucun achat intégré."
-    ]
-   },
-   {
-    "h2": "L'histoire et la bataille sont deux métiers",
-    "p": [
-     "Les deux modes diffèrent par leur but. Dans l'histoire, on tient une ligne et on avance sur 18 étapes. Dans la bataille, on affronte du quatre contre quatre dans une arène.",
-     "L'histoire se joue donc pour progresser et la bataille pour tenir. Qui veut apprendre le jeu commence par l'histoire, et qui veut se tester va à la bataille."
-    ]
-   },
-   {
-    "h2": "La taille du soldat change tout",
-    "p": [
-     "Être un petit soldat en plastique veut dire que l'échelle de la pièce n'est pas celle d'un humain : un livre est une barrière, une chaise est une hauteur et le sol un espace ouvert.",
-     "Cela transforme les pièces en cartes et les petits détails en points tactiques. Qui y joue comme à un jeu de tir ordinaire manque la moitié de ce que contient la pièce."
-    ]
-   },
-   {
-    "h2": "Quatre contre quatre, et deux sur un écran",
-    "p": [
-     "À côté de l'histoire, il y a une bataille 4 contre 4 entre soldats de plastique, un mode de tir en équipe en ligne.",
-     "Il y a aussi un mode à deux joueurs sur un écran et un clavier : le premier sur WASD avec F, le second sur les flèches avec Entrée, donc l'écran est partagé. Le jeu accepte les deux orientations, et sur téléphone on choisit ce qui convient à sa main."
-    ]
-   },
-   {
-    "h2": "Les commandes",
-    "p": [
-     "WASD déplace, la souris vise, le clic tire, R recharge, Espace saute et Maj court.",
-     "Échap ou P met en pause, M coupe le son et F passe en plein écran. Aucune touche de la liste de Bug War n'a été essayée."
-    ]
-   },
-   {
-    "h2": "Une seule langue, et le téléphone",
-    "p": [
-     "Bug War ne prend en charge qu'une langue, l'anglais. L'arabe n'est pas dans la liste, donc cette page est en arabe, l'interface du jeu est en anglais.",
-     "L'éditeur marque Bug War prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et indique qu'il n'y a pas d'achats intégrés."
-    ]
-   },
-   {
-    "h2": "Conseils pour un nouveau joueur",
-    "p": [
-     "Servez-vous de la pièce. Dans la cuisine ou le garage, le couvert compte plus que l'arme, et les insectes arrivent par des ouvertures qu'on connaît après un essai.",
-     "Économisez vos tirs à courte distance : alterner visée et tir dans un espace étroit ne laisse la place qu'à une erreur. En mode deux joueurs, répartissez les côtés avant la bataille. Et R n'est pas un détail : recharger au milieu d'une foule coûte une seconde qui peut être tout ce qu'il vous reste."
-    ]
-   },
-   {
-    "h2": "À qui cela convient",
-    "p": [
-     "Bug War est pour qui aime un soldat qui grandit avec le grade, et une histoire qui court à côté du combat plutôt qu'à l'intérieur.",
-     "Quatre contre quatre, et deux joueurs sur un écran, sont les modes entre lesquels choisir.",
-     "Dix-huit étapes d'histoire portent la campagne, et la taille du soldat que vous conduisez change ce qu'une étape demande, car une bestiole plus grosse porte plus loin et se montre davantage.",
-     "L'histoire et la bataille sont deux métiers séparés dans Bug War, et c'est pourquoi une étape se termine avec une tactique quand la suivante en demande une autre."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "Is Bug War free?",
-    "It plays in the browser, and the publisher states that there are no in-game purchases."
-   ],
-   [
-    "Does it support Arabic?",
-    "No. It supports English only."
-   ],
-   [
-    "How many stages are in the story?",
-    "18, in the garden, the garage, the kitchen and other places."
-   ],
-   [
-    "Can I play with a friend on the same machine?",
-    "Yes. Two players on one screen: the first on WASD with F, the second on the arrow keys with Enter."
-   ],
-   [
-    "How many ranks are there?",
-    "15 to climb as you advance, unlocking weapons and paint jobs."
-   ],
-   [
-    "Does Bug War work on a phone?",
-    "The publisher marks Bug War ready for Android and iOS, and the screen accepts both orientations."
-   ]
-  ],
-  "fr": [
-   [
-    "Bug War est-il gratuit ?",
-    "Bug War se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
-   ],
-   [
-    "L'arabe figure t il parmi les langues de Bug War ?",
-    "Non. Seul l'anglais existe dans Bug War."
-   ],
-   [
-    "Combien d'étapes compte l'histoire ?",
-    "18, dans le jardin, le garage, la cuisine et d'autres lieux."
-   ],
-   [
-    "Peut-on jouer avec un ami sur la même machine ?",
-    "Oui. Deux joueurs sur un écran : le premier sur WASD avec F, le second sur les flèches avec Entrée."
-   ],
-   [
-    "Combien y a-t-il de grades ?",
-    "15 à gravir en avançant, avec des armes et des motifs à débloquer."
-   ],
-   [
-    "Bug War fonctionne t il sur téléphone ?",
-    "L'éditeur marque Bug War prêt pour Android et iOS, et l'écran accepte les deux orientations."
-   ]
-  ]
- },
- "notes": "EN and FR block for bug-war, third of the second Playgama batch. Facts mirror the Arabic block at tools/gen/ar_playgama/bug-war.ar.json exactly, which comes from the Playgama catalogue record: plastic toy soldier FPS against bugs, 18 story stages in the backyard garage kitchen and more, 15 ranks, unlockable weapons and paint jobs, 4v4 toy-soldier battle, two players on one screen with WASD plus F and the arrow keys plus Enter, controls WASD mouse click R Space Shift Esc or P M F, genres action/strategy/two-player/3d/multiplayer/shooting/pvp/army/fps, English only, both orientations, Android iOS Desktop, no in-game purchases. No weapon is named and no rank contents are given, and the article puts nothing in those gaps. Not played by us and the article says so. Same key set as the Arabic file with en and fr in place of ar."
+  },
+  "notes": "EN and FR block for bug-war, third of the second Playgama batch. Facts mirror the Arabic block at tools/gen/ar_playgama/bug-war.ar.json exactly, which comes from the Playgama catalogue record: plastic toy soldier FPS against bugs, 18 story stages in the backyard garage kitchen and more, 15 ranks, unlockable weapons and paint jobs, 4v4 toy-soldier battle, two players on one screen with WASD plus F and the arrow keys plus Enter, controls WASD mouse click R Space Shift Esc or P M F, genres action/strategy/two-player/3d/multiplayer/shooting/pvp/army/fps, English only, both orientations, Android iOS Desktop, no in-game purchases. No weapon is named and no rank contents are given, and the article puts nothing in those gaps. Not played by us and the article says so. Same key set as the Arabic file with en and fr in place of ar."
 }
