@@ -18,6 +18,7 @@ from block_from_page import _earned_index  # noqa: E402
 
 ROBOTS = re.compile(r'<meta name="robots" content="([^"]*)"')
 INDEX = "index,follow,max-image-preview:large,max-snippet:-1"
+NOINDEX = "noindex,follow,max-image-preview:large,max-snippet:-1"
 
 
 def main():
@@ -43,6 +44,26 @@ def main():
                 bad.append("%s/%s" % (lang_dir, s))
                 if a.fix:
                     path.write_text(html[:m.start(1)] + INDEX + html[m.end(1):], encoding="utf-8")
+    # The other direction: a slug exclusions.py refuses is never index, whatever its text says.
+    # The registry, the build and the pages all read the same list, so they cannot disagree.
+    import exclusions
+    forced = 0
+    for s in slugs:
+        if not exclusions.blocked(s)[0]:
+            continue
+        for lang_dir in ("game", "ar/game", "fr/game"):
+            path = ROOT / lang_dir / s / "index.html"
+            if not path.exists():
+                continue
+            html = path.read_text(encoding="utf-8", errors="ignore")
+            m = ROBOTS.search(html)
+            if m and "noindex" not in m.group(1):
+                forced += 1
+                if a.fix:
+                    path.write_text(html[:m.start(1)] + NOINDEX + html[m.end(1):], encoding="utf-8")
+    if forced:
+        print("noindex gate: %d page(s) of excluded games forced back to noindex%s"
+              % (forced, "" if a.fix else " (dry run)"))
     print("noindex gate: %d game page(s) checked, %d earned index but hidden" % (len(slugs), len(bad)))
     for s in bad[:20]:
         print("   %s" % s)
