@@ -47,9 +47,12 @@ def check():
     for row in catalogue['games']:
         if row['slug'] in data:errors.append(f"retired slug in catalogue: {row['slug']}")
     sitemap=(ROOT/'sitemap-games.xml').read_text()
-    mw=(ROOT/'functions/_middleware.js').read_text()
-    if json.loads(re.search(r'const GONE = new Set\((\[.*?\])\);',mw)[1])!=sorted(k for k,v in data.items() if not v.get('redirect')):
-        errors.append('retired 410 list out of sync')
+    # The 410 list used to live in functions/_middleware.js. The middleware is gone (15 Dec 2026:
+    # it ran on every request and every page view cost one Workers request against the daily cap),
+    # so the record that matters is the source list itself.
+    removed=(GEN/'removed_slugs.json')
+    if removed.exists() and sorted(json.loads(removed.read_text()))!=sorted(k for k,v in data.items() if not v.get('redirect')):
+        errors.append('removed_slugs.json out of sync')
     pack=json.loads((GEN/'pack_rows.json').read_text())
     public_sources=[ROOT/'assets/data/live-slugs.txt'] + list((ROOT/'assets/data').glob('search-*.json'))
     for p in public_sources:

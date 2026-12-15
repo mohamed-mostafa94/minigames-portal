@@ -14,6 +14,12 @@ SLUGS = ROOT / "tools" / "gen" / "removed_slugs.json"
 LINE = re.compile(r'^const GONE = new Set\(\[.*?\]\);$', re.S | re.M)
 
 
+# The middleware was removed on 15 Dec 2026 (every page view cost one Workers request).
+# The 410 list is no longer projected anywhere; removed_slugs.json is the record.
+if not MW.exists():
+    print("gen_gone: functions/_middleware.js is gone; nothing to project")
+    raise SystemExit(0)
+
 def main():
     slugs = json.loads(SLUGS.read_text())
     body = json.dumps(sorted(slugs), ensure_ascii=False)
