@@ -18,6 +18,13 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+# CALIBRATION STATUS (Main, 15 Dec 2026 16:43): NOT calibrated against a real cut title - TENTATIVE.
+# Measured over all 642 posters on 15 Dec 2026: exactly one image carries anything on row 0
+# (war-tank-strategy-game, 82 edges / 75 clusters / span 0.97 - a decorated background, passes), and
+# zero images would be rejected by the rule below. The only "title cut at the top edge" case that
+# flags is the synthetic one in --selftest (27 edges / 18 clusters / span 0.81). So the thresholds
+# below keep the gate from locking anyone out, but they have never been checked against a real
+# poster with a cut title. If one shows up, measure it before trusting these numbers.
 THRESHOLD = 5
 LANGS = ("", "ar/", "fr/")
 
