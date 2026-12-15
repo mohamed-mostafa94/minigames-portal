@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Shooting",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/bandana-blitz?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/bandana-blitz/big_preview/7f5274b37756457988023b33917243c0?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/bandana-blitz/icon/5170ef7381b2487ba23f26595cefbd79?width=448",
-  "120": "https://static.playgama.com/p-img/pg/bandana-blitz/icon/5170ef7381b2487ba23f26595cefbd79?width=448"
- },
  "lede": {
   "en": "Bandana Blitz is a fast paced retro run and gun game: you fight through a long run of enemy squads, vehicles, dangerous ground and large bosses, and each operation ends when you reach extraction.",
   "fr": "Bandana Blitz est un jeu d'action rétro rapide : on traverse un long parcours fait d'escouades ennemies, de véhicules, de terrains dangereux et de gros boss, et chaque opération se termine à l'extraction."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Bandana Blitz: a retro run and gun with objectives and checkpoints | Box Games",
+   "title": "Bandana Blitz: a retro run and gun with objectives and checkpoints",
    "description": "A fast retro run and gun: fight through operations, rescue captives, destroy supplies, beat big bosses and reach extraction, with checkpoints."
   },
   "fr": {
-   "title": "Bandana Blitz : un run and gun rétro avec objectifs et checkpoints | Box Games",
+   "title": "Bandana Blitz : un run and gun rétro avec objectifs et checkpoints",
    "description": "Un jeu d'action rétro rapide : opérations, captifs à libérer, réserves à détruire, gros boss à battre et extraction à rejoindre, avec des checkpoints."
   }
  },

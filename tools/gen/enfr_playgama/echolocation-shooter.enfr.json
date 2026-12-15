@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Shooting",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/echolocation-shooter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/echolocation-shooter/big-preview/0b35fcfbefc946c6bbd7e81bfdb4db33?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/backfill/game-112451/icon/42ea610fd5ae5f3ceb51cf06bf455e78aa0a900d118bb04fece460bf902a635c?width=448",
-  "120": "https://static.playgama.com/p-img/pg/backfill/game-112451/icon/42ea610fd5ae5f3ceb51cf06bf455e78aa0a900d118bb04fece460bf902a635c?width=448"
- },
  "lede": {
   "en": "Echolocation Shooter is a first person shooter played in the dark, where the only light you get is the soundwave your own gun makes. Every shot shows you the room for a moment, and every wave of neon enemies makes the room fuller.",
   "fr": "Echolocation Shooter est un jeu de tir à la première personne joué dans le noir, où la seule lumière vient de l'onde sonore que votre arme produit. Chaque tir montre la pièce un instant, et chaque vague d'ennemis néon la remplit un peu plus."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Echolocation Shooter: the shot is the only light | Box Games",
+   "title": "Echolocation Shooter: the shot is the only light",
    "description": "A first person shooter in the dark where every shot sends a soundwave that shows the room. Neon enemies, endless waves, rifles, laser cannons and grenades."
   },
   "fr": {
-   "title": "Echolocation Shooter : le tir est la seule lumière | Box Games",
+   "title": "Echolocation Shooter : le tir est la seule lumière",
    "description": "Un jeu de tir à la première personne dans le noir : chaque tir envoie une onde qui montre la pièce. Ennemis néon, vagues sans fin et grenades."
   }
  },
