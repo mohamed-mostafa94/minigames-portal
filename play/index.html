@@ -263,7 +263,71 @@ document.documentElement.style.setProperty('--c2', meta.c2);
 }());
 </script>
 <script>(function(){var b=document.getElementById('themeBtn');if(!b)return;var L=['system','light','dark'],N={system:'System',light:'Light',dark:'Dark'};function cur(){try{return localStorage.getItem('bg_theme')||'system'}catch(e){return 'system'}}function paint(){b.textContent='Theme: '+N[cur()]}b.addEventListener('click',function(){var c=cur(),n=L[(L.indexOf(c)+1)%3];try{if(n==='system')localStorage.removeItem('bg_theme');else localStorage.setItem('bg_theme',n)}catch(e){}if(n==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',n);paint();});paint();})();</script>
-<style data-fx="tileframe">/* the frame belongs to the card, not to the artwork */.b2-c .b2-art{position:relative;container-type:inline-size}.b2-c .b2-art::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 calc(4.6cqw) #FAF4E1;pointer-events:none;z-index:3}/* the art is cropped inside the card so a border a publisher painted into the image falls   outside the visible box: without this a GamePix cover shows its own white edge plus the   cream band and reads twice as thick as our full-bleed art */.b2-c .b2-art img{transform:scale(1.1);transform-origin:center}</style><style data-fx="density">@media(min-width:760px){.b2-g{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px;padding:0 12px 16px}.b2-g .b2-c .b2-nm{font-size:11.5px}}@media(min-width:1024px){.b2-g{grid-template-columns:repeat(8,minmax(0,1fr))}}@media(min-width:1280px){.b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 10px;padding:0 24px 24px}}</style><script data-fx="themesync">(function(){var K='bg_theme';
+<style data-fx="tileframe">/* the frame belongs to the card, not to the artwork */.b2-c .b2-art{position:relative;container-type:inline-size}.b2-c .b2-art::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 calc(4.6cqw) #FAF4E1;pointer-events:none;z-index:3}/* the art is cropped inside the card so a border a publisher painted into the image falls   outside the visible box: without this a GamePix cover shows its own white edge plus the   cream band and reads twice as thick as our full-bleed art */.b2-c .b2-art img{transform:scale(1.1);transform-origin:center}</style><style data-fx="density">@media(min-width:760px){.b2-g{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px;padding:0 12px 16px}.b2-g .b2-c .b2-nm{font-size:11.5px}}@media(min-width:1024px){.b2-g{grid-template-columns:repeat(8,minmax(0,1fr))}}@media(min-width:1280px){.b2-g{grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 10px;padding:0 24px 24px}}</style><script data-fx="adbreak">/* Interstitial at a natural break, for our own games.
+   OFF by default: PG_AD_BREAK.enabled stays false until Playgama opens interstitial access for
+   this site in writing. Nothing here shows an ad while the flag is closed.
+   The ad itself is requested through the page that embeds this shell (same origin, so window.parent
+   holds the one Playgama Ad SDK instance). A full-screen ad must come from the top document, and a
+   second SDK inside this iframe would double-request.
+   Rules this obeys: never cut a live round (it only runs when asked, at a break), never hang the
+   game (every state resolves, with a hard timeout), and no ad more often than the cooldown. */
+(function () {
+  var PG_AD_BREAK = {
+    enabled: false,          // flip to true only after Playgama enables access in writing
+    minGapMs: 180000,        // at least three minutes between two breaks in one session
+    requestTimeoutMs: 8000,  // if the ad is not ready in this long, carry on without it
+    lastShownAt: 0,
+    inFlight: false
+  };
+  window.PG_AD_BREAK = PG_AD_BREAK;
+
+  function adsApi() {
+    try { if (window.parent && window.parent !== window && window.parent.pgAds) return window.parent.pgAds; } catch (e) {}
+    return window.pgAds || null;
+  }
+
+  function done(why) {
+    PG_AD_BREAK.inFlight = false;
+    try { window.dispatchEvent(new CustomEvent('bgadbreak', { detail: { state: why } })); } catch (e) {}
+  }
+
+  // why: 'round-end' | 'replay' | 'return' - a label for the log, never a trigger by itself.
+  window.bgAdBreak = function (why) {
+    if (!PG_AD_BREAK.enabled || PG_AD_BREAK.inFlight) return Promise.resolve('skipped');
+    var now = Date.now();
+    if (now - PG_AD_BREAK.lastShownAt < PG_AD_BREAK.minGapMs) return Promise.resolve('cooldown');
+    var api = adsApi();
+    if (!api || typeof api.requestOutOfPageAd !== 'function') return Promise.resolve('no-sdk');
+    PG_AD_BREAK.inFlight = true;
+    return new Promise(function (resolve) {
+      var settled = false;
+      function finish(state) {
+        if (settled) return; settled = true;
+        if (state === 'closed' || state === 'shown') PG_AD_BREAK.lastShownAt = Date.now();
+        done(state); resolve(state);
+      }
+      var timer = setTimeout(function () { finish('timeout'); }, PG_AD_BREAK.requestTimeoutMs);
+      Promise.resolve()
+        .then(function () { return api.init ? api.init() : null; })
+        .then(function () { return api.requestOutOfPageAd('interstitial'); })
+        .then(function (banner) {
+          if (!banner) { clearTimeout(timer); return finish('empty'); }
+          banner.addEventListener('ready', function () {
+            try { banner.show(); } catch (e) { clearTimeout(timer); finish('error'); }
+          });
+          banner.addEventListener('closed', function () { clearTimeout(timer); finish('closed'); });
+          banner.addEventListener('empty', function () { clearTimeout(timer); finish('empty'); });
+        })
+        .catch(function () { clearTimeout(timer); finish('error'); });
+    });
+  };
+
+  // The embedding page may ask for a break at its own natural point (for example its Play again
+  // button) with postMessage({ bg: 'adbreak' }); nothing fires unless the flag above is open.
+  window.addEventListener('message', function (e) {
+    if (e && e.data && e.data.bg === 'adbreak') window.bgAdBreak('requested');
+  }, false);
+})();</script><script data-fx="themesync">(function(){var K='bg_theme';
 function groups(){return [].slice.call(document.querySelectorAll('#thmSeg,#themeSeg'))}
 function mode(){try{var v=localStorage.getItem(K);return (v==='light'||v==='dark')?v:'system'}catch(e){return 'system'}}
 function resolve(m){if(m==='light'||m==='dark')return m;return (window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}
