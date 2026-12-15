@@ -101,7 +101,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The record lists in-game purchases for this one.",
+     "This one carries in-game purchases as well.",
      "We report that they exist and add no description of what a purchase contains.",
      "A player who would rather not spend still has the same road in front of them."
     ]
@@ -204,7 +204,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le dossier mentionne des achats intégrés pour ce jeu.",
+     "Celui-ci comporte aussi des achats intégrés.",
      "Nous rapportons qu'ils existent et n'ajoutons aucune description de leur contenu.",
      "Qui préfère ne pas dépenser garde la même route devant lui."
     ]
@@ -259,7 +259,7 @@
     "They decorate a house inside the game."
    ],
    [
-    "Are there in-app purchases?",
+    "Yes, the game has them.",
     "Yes, this one carries purchases inside."
    ],
    [
@@ -285,7 +285,7 @@
     "À décorer une maison à l'intérieur du jeu."
    ],
    [
-    "Y a-t-il des achats intégrés ?",
+    "Oui, le jeu en a.",
     "Oui, ce jeu en comporte."
    ],
    [

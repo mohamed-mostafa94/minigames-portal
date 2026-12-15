@@ -106,7 +106,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The record lists in-game purchases for this one.",
+     "Purchases exist here, and the record keeps their detail to itself.",
      "We report that they exist and leave the detail where the record leaves it."
     ]
    },
@@ -215,7 +215,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le dossier mentionne des achats intégrés pour ce jeu.",
+     "Des achats existent ici, et le dossier en garde le détail.",
      "Nous rapportons qu'ils existent et laissons le détail là où le dossier le laisse."
     ]
    },
@@ -275,7 +275,7 @@
     "Yes, Arabic is one of the fourteen listed languages."
    ],
    [
-    "Are there in-app purchases?",
+    "Yes, purchases are part of it.",
     "Yes, this one carries purchases inside."
    ]
   ],
@@ -301,7 +301,7 @@
     "Oui, l'arabe est l'une des quatorze langues listées."
    ],
    [
-    "Y a-t-il des achats intégrés ?",
+    "Oui, il en fait partie.",
     "Oui, ce jeu en comporte."
    ]
   ]
