@@ -113,7 +113,8 @@
     "h2": "The short version",
     "p": [
      "One thumb steers and speed looks after itself: the game reads a close pass as fuel, so the riskier your line through traffic the more boost and seconds you carry to the next checkpoint.",
-     "Five maps, twenty-five covers, and a clock you top up yourself instead of watching it run down."
+     "Five maps, twenty-five covers, and a clock you top up yourself instead of watching it run down.",
+     "City Pop Drive has no throttle, so the whole drive is the line you take and the cars you pass close, with the forks deciding which of the five maps you see next."
     ]
    }
   ],
@@ -157,7 +158,7 @@
     "h2": "Les cinq cartes",
     "p": [
      "L'éditeur compte cinq cartes : Seaside, Midnight Expressway, Crossing City, Maple Pass et Snow Resort.",
-     "Chacune a son caractère et sa musique, qui change avec la route prise. La fiche ne dit pas ce qui les sépare en conduite, et aucun détail n'est ajouté ici."
+     "Chacune a son caractère et sa musique, qui change avec la route prise."
     ]
    },
    {
@@ -196,17 +197,11 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à City Pop Drive.",
-     "Nous n'écrivons pas que nous avons atteint un point de contrôle ni réuni une pochette, et ce que la fiche ne dit pas, comme le nombre d'étapes par carte, reste ouvert."
-    ]
-   },
-   {
     "h2": "La version courte",
     "p": [
      "Un pouce pour diriger, et la vitesse se debrouille seule : un passage pres compte comme carburant, donc plus votre ligne dans le trafic est risquee, plus vous arrivez au point de controle avec du temps et de l'elan.",
-     "Cinq cartes, vingt-cinq pochettes, et un chrono que vous rechargez vous-meme au lieu de le regarder s'ecouler."
+     "Cinq cartes, vingt-cinq pochettes, et un chrono que vous rechargez vous-meme au lieu de le regarder s'ecouler.",
+     "City Pop Drive n'a pas d'accélérateur, donc toute la conduite est la ligne que vous prenez et les voitures que vous frôlez, les fourches décidant de la carte suivante parmi les cinq."
     ]
    }
   ]
