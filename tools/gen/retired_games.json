@@ -158,6 +158,7 @@
  },
  "emoji-solitaire": {
   "date": "2026-12-15",
-  "reason": "A card game (solitaire). Mohamed's rule: card games are off the site entirely. Removed 15 Dec 2026; answers 410 in all three languages."
+  "reason": "A card game (solitaire). Mohamed's rule: card games are off the site entirely. Removed 15 Dec 2026; answers 410 in all three languages.",
+  "evidence": "page deleted in this commit at game/emoji-solitaire/, ar/game/emoji-solitaire/ and fr/game/emoji-solitaire/; slug is in the functions/_middleware.js GONE set (410); no entry in sitemap-games.xml; tools/gen/retire_games.py gate reports OK."
  }
 }
