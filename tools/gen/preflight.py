@@ -551,6 +551,15 @@ def block_names(slug):
     return [slug.replace("-", " ").title()]
 
 
+
+def _page_in_base(slug, base_rev):
+    """True when origin/main already carries this game's English page."""
+    import subprocess as _sp
+    r = _sp.run(["git", "cat-file", "-e", "%s:game/%s/index.html" % (base_rev, slug)],
+                cwd=str(ROOT), capture_output=True)
+    return r.returncode == 0
+
+
 def dup_check(slug, base_rev=None):
     """Return (decision, report_lines). decision is PASS, WARN or REJECT."""
     existing = catalogue_at(base_rev)
@@ -566,8 +575,13 @@ def dup_check(slug, base_rev=None):
 
     slug_hit = [r for r in existing if r.get("slug") == slug]
     if slug_hit:
-        lines.append("  exact: slug %s is already in catalogue.json" % slug)
-        return "REJECT", lines
+        # A slug the catalogue already carries is a rebuild when the site already has its page:
+        # the work is to replace that page's copy, which is what the desks asked for. Only a slug
+        # with no page in the base revision is a real intake collision.
+        if not _page_in_base(slug, base_rev):
+            lines.append("  exact: slug %s is already in catalogue.json" % slug)
+            return "REJECT", lines
+        lines.append("  rebuild: %s is already live, so its copy is replaced, not added" % slug)
 
     for rec in others:
         for name in record_names(rec):
