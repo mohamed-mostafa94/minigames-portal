@@ -24,6 +24,7 @@ import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 RATIO = re.compile(r'--gcardr:\s*([0-9.]+)')
+GAME_RATIO = re.compile(r'--garr:\s*([0-9.]+)')
 
 
 def poster(slug):
@@ -33,18 +34,39 @@ def poster(slug):
     return None
 
 
+def game_ratio(s):
+    """The game's own ratio, from the stage's inline style (--garr), not from a CSS override.
+
+    The page also carries a --garr!important inside a phone media query (the poster's 4:5), and
+    reading the first match gave that one: the frame came out 551 wide for a 0.5625 game and left
+    light strips down both sides inside the frame. The stage's inline value is the game.
+    """
+    i = s.find('<div class="stage')
+    if i < 0:
+        return None
+    j = s.find('>', i)
+    tag = s[i:j]
+    m = re.search(r'--garr:\s*([0-9.]+)', tag)
+    return m.group(1) if m else None
+
+
 def patch(s, slug):
+    r = game_ratio(s)
+    if not r:
+        return s, 'no-game-ratio'
+    if 'data-por=' in s and '--pr:' in s:
+        # already marked: refresh the ratio if it drifted, but only inside the play row's tag -
+        # a plain re.sub(count=1) hit an earlier --pr: in a style block instead
+        i = s.find('<div class="b2-play"')
+        j = s.index('>', i)
+        tag = s[i:j]
+        cur = re.search(r'--pr:([0-9.]+)', tag)
+        if cur and cur.group(1) == r:
+            return s, 'already'
+        tag2 = re.sub(r'--pr:[0-9.]+', '--pr:%s' % r, tag, count=1)
+        return s[:i] + tag2 + s[j:], 'refreshed'
     if 'data-por=' in s:
-        return s, 'already'
-    m = RATIO.search(s)
-    if not m:
-        return s, 'no-ratio'
-    try:
-        r = float(m.group(1))
-    except ValueError:
-        return s, 'no-ratio'
-    if r >= 1:
-        return s, 'landscape'
+        return s, 'no-pr'
     p = poster(slug)
     if not p:
         return s, 'no-poster'
@@ -53,7 +75,7 @@ def patch(s, slug):
         return s, 'no-play'
     j = s.index('>', i)
     tag = s[i:j]
-    new = tag + ' data-por="1" style="--pb:url(\'%s\')"' % p
+    new = tag + ' data-por="1" style="--pb:url(\'%s\');--pr:%s"' % (p, r)
     return s[:i] + new + s[j:], 'ok'
 
 
@@ -66,7 +88,7 @@ def main(argv):
             s = f.read_text(encoding='utf-8')
             out, why = patch(s, f.parent.name)
             tally[why] = tally.get(why, 0) + 1
-            if why == 'ok' and not dry:
+            if why in ('ok', 'refreshed') and not dry:
                 f.write_text(out, encoding='utf-8')
     print(tally, 'dry' if dry else 'written')
 

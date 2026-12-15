@@ -79,7 +79,7 @@ body.expanded .stage-frame .stage-ctl{
      screen height (88vh; 792px at 1440x900), the width comes out of the game's own ratio, and the
      one hard limit is that it never takes more than 60% of the page width. */
   .b2-play[data-por] .b2-gcard.b2-gcard-narrow,
-  .b2-play[data-por] .b2-gcard{background:transparent!important;width:calc(88vh * var(--gcardr,1))!important;
+  .b2-play[data-por] .b2-gcard{background:transparent!important;width:calc(88vh * var(--pr,var(--gcardr,1)))!important;
     max-width:60vw!important;height:88vh!important;min-height:0;margin-inline:auto;
     position:relative;isolation:isolate}
   .b2-play[data-por] .b2-gcard::before{content:"";position:absolute;inset:-22px;z-index:-1;
