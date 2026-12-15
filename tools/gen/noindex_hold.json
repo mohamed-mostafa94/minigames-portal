@@ -57,7 +57,10 @@
       "date": "2026-12-15",
       "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
     },
-    "nuts-and-bolts-screw-puzzle": "the game's own title screen loads but pressing Play restarts its loader and it stayed at 1% for more than four minutes across two loads; the puzzle never starts, so no visitor reaches play (15 Dec 2026, site player). Hidden temporarily, not deleted - the page stays, it just leaves the index and the sitemap until it is retested."
+    "nuts-and-bolts-screw-puzzle": {
+      "date": "2026-12-15",
+      "evidence": "Read at https://boxgames.online/game/nuts-and-bolts-screw-puzzle/ in the site player, config-a, 13:40-13:48 EET. Load 1: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicks changed nothing. Load 2 (reload): after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle never started. Hidden temporarily, not deleted: the page stays and the hold lifts on a retest that reaches the puzzle."
+    }
   },
   "content_holds": {
     "save-the-earth-with-slaps": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
