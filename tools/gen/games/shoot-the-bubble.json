@@ -1,0 +1,428 @@
+{
+ "slug": "shoot-the-bubble",
+ "name": "Shoot the Bubble: Matching Puzzle Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/shoot-the-bubble?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/shoot-the-bubble-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/shoot-the-bubble-240.webp",
+  "120": "/assets/icons/v2/shoot-the-bubble-120.webp"
+ },
+ "lede": {
+  "ar": "Shoot the Bubble لعبة فقاعات كلاسيكية: تصوّب وتُطلق وتطابق ثلاثة من اللون نفسه أو أكثر لتفقيسها وتفريغ اللوحة. وضع مغامرة بمئات المستويات، ووضع تحدٍّ لا ينتهي تزحف فيه كتلة الفقاعات نحوك. واجهتها بالعربية.",
+  "en": "Shoot the Bubble is a classic bubble shooter: match three or more of the same colour to pop them, and every shot counts. Adventure Mode runs through hundreds of levels, Challenge Mode never ends, and special bubbles change the plan. The interface is in Arabic.",
+  "fr": "Shoot the Bubble est un jeu de bulles classique : alignez trois bulles de la même couleur ou plus pour les faire éclater, et chaque tir compte. Le mode aventure traverse des centaines de niveaux, le mode défi ne finit jamais, et des bulles spéciales changent le plan. L'interface est en arabe."
+ },
+ "controls": {
+  "ar": [
+   "على الحاسوب: حرّك الفأرة لتعديل خط التصويب، واضغط الزر الأيسر لإطلاق الفقاعة",
+   "على الهاتف: ضع إصبعك واسحبه لتعديل الاتجاه، ثم ارفعه أو اضغط الشاشة للإطلاق",
+   "الضربات المرتدة: الفقاعة ترتد عن الجدارين الجانبيين، وخط التصويب يريك المسار"
+  ],
+  "en": [
+   "On a computer: move the mouse to change the aiming line, and press the left button to fire the bubble",
+   "On a phone: put your finger down and drag it to change the direction, then lift it or tap the screen to fire",
+   "Bank shots: the bubble bounces off the two side walls, and the aiming line shows you the path"
+  ],
+  "fr": [
+   "Sur ordinateur : bougez la souris pour changer la ligne de visée, et appuyez sur le bouton gauche pour tirer la bulle",
+   "Sur téléphone : posez le doigt et faites le glisser pour changer la direction, puis relevez le ou touchez l'écran pour tirer",
+   "Les tirs en rebond : la bulle rebondit sur les deux murs latéraux, et la ligne de visée montre le trajet"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Shoot the Bubble: لعبة الفقاعات",
+   "description": "صوّب وأطلق وطابق ثلاثة من اللون نفسه لتفقيس الفقاعات، مع مئات المستويات في وضع المغامرة ووضع تحدٍّ لا ينتهي. واجهتها بالعربية."
+  },
+  "en": {
+   "title": "Shoot the Bubble: matching on a flat board",
+   "description": "A bubble shooter: match three of the same colour to pop them, hundreds of levels in Adventure Mode, and an endless Challenge Mode."
+  },
+  "fr": {
+   "title": "Shoot the Bubble : aligner sur un plateau plat",
+   "description": "Un jeu de bulles : aligner trois bulles de même couleur pour les éclater, des centaines de niveaux et un mode défi sans fin."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "القاعدة القديمة التي ما زالت تعمل",
+    "p": [
+     "الفكرة بسيطة: تطابق ثلاثة فقاعات من اللون نفسه أو أكثر فتنفق، وتُفرّغ اللوحة فقاعة بعد فقاعة.",
+     "وكل طلقة تُحسب، والناشر يذكر أن أفضل المجموعات قد تمنحك أرقامًا قياسية في النقاط."
+    ]
+   },
+   {
+    "h2": "لماذا بقيت هذه اللعبة شائعة",
+    "p": [
+     "لعبة الفقاعات من أقدم أنواع الألعاب وأكثرها انتشارًا، والسبب أنها تُختصر في مهارتين: قراءة اللوحة، وحساب الزاوية.",
+     "والناشر يذكر أن اللعبة كسبت ملايين اللاعبين، وهو رقم من عنده نذكره كما هو ولا نتحقق منه.",
+     "وما يعنينا أنه لا يوجد فيها ما يُتعلَّم بالشرح الطويل: تفهمها من أول طلقة، وتُتقنها بعد عشرين."
+    ]
+   },
+   {
+    "h2": "وضع المغامرة",
+    "p": [
+     "في وضع المغامرة تمشي في مئات المستويات، والناشر لا يذكر عددًا دقيقًا فلا نكتب رقمًا.",
+     "والمطلوب في كل مستوى أن تخطّط للضربات المرتدة عن الجدران لتدمير فقاعات يصعب الوصول إليها مباشرة، وأن تفتح الفقاعات الخاصة، وأن تواجه صعوبة تزيد مستوى بعد مستوى."
+    ]
+   },
+   {
+    "h2": "أول ثلاث دقائق",
+    "p": [
+     "تبدأ بمجموعة فقاعات في أعلى الشاشة وقاذف في الأسفل، وفقاعة واحدة في يدك.",
+     "أول ما تفعله أن تنظر إلى اللون الذي تحمله ثم تبحث عن مجموعتين من اللون نفسه، وتختار التي تُسقط أكثر حين تنفق.",
+     "ولا تُطلق في أول لون تراه: الطلقة التي لا تُنفق فقاعة تُضيف فقاعة إلى اللوحة، وهذا هو الدين الذي تدفعه لاحقًا."
+    ]
+   },
+   {
+    "h2": "وضع التحدي",
+    "p": [
+     "في وضع التحدي تتحرك كتلة الفقاعات نحوك باستمرار، وعليك أن تصنع مجموعات لتدفعها إلى الخلف.",
+     "والخط الذي لا يجوز أن تتجاوزه هو حدّ الخطر، والسؤال الذي يطرحه الناشر: كم تصمد؟",
+     "والفرق بينه وبين المغامرة أن الخسارة هنا ليست في مستوى فاتك، بل في كتلة وصلت إلى حدّ الخطر ولم يبقَ مكان للتصويب."
+    ]
+   },
+   {
+    "h2": "الفقاعات الخاصة",
+    "p": [
+     "الفقاعة البرقية تُفجّر عددًا من الفقاعات التي تحمل اللون الذي تصيبه.",
+     "والفقاعة الناسفة تُدمّر كل ما حول نقطة سقوطها.",
+     "والفقاعة النارية والفقاعة الغامضة تُضيفان تخطيطًا ومفاجآت، بحسب وصف الناشر.",
+     "وهذه الفقاعات تُفتح مع التقدم في وضع المغامرة، بحسب ما يذكره الناشر، لا من البداية."
+    ]
+   },
+   {
+    "h2": "الضربة المرتدة",
+    "p": [
+     "أهم مهارة في هذا النوع ليست التصويب المباشر بل الزاوية: تُطلق الفقاعة فترتد عن الجدار الجانبي وتصل إلى مجموعة محجوبة.",
+     "وخط التصويب يبدأ من القاذف في الأسفل ويعرض المسار، وعليه تُبنى الضربة قبل أن تُطلق."
+    ]
+   },
+   {
+    "h2": "الفرق بين الوضعين",
+    "p": [
+     "المغامرة تُلعب على مهل نسبي: اللوحة ثابتة والمطلوب تفريغها أو إنجاز هدف المستوى.",
+     "والتحدي يقلب ذلك: الكتلة تتحرك، ولا وقت للتفكير الطويل، والخطأ الواحد يُقرّبك من حدّ الخطر.",
+     "ولهذا يصلح أن تتعلم في المغامرة ثم تنتقل إلى التحدي، لا العكس."
+    ]
+   },
+   {
+    "h2": "التحكم على الحاسوب والهاتف",
+    "p": [
+     "على الحاسوب تحرّك الفأرة لتعديل خط التصويب، وتضغط الزر الأيسر لتُطلق الفقاعة في الاتجاه المبيّن.",
+     "وعلى الهاتف تضع إصبعك على الشاشة وتسحبه لتعديل الاتجاه، ثم ترفع إصبعك أو تضغط الشاشة للإطلاق، وخط التصويب ظاهر دائمًا."
+    ]
+   },
+   {
+    "h2": "اللغة العربية والهاتف",
+    "p": [
+     "تدعم اللعبة ثلاث عشرة لغة، ومنها العربية (ar-EG)، فالواجهة نفسها متاحة بالعربية.",
+     "وهي معروضة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة طولي، وبلا مشتريات داخل اللعبة."
+    ]
+   },
+   {
+    "h2": "أخطاء تتكرر",
+    "p": [
+     "أكثر خطأ أن تُطلق في أضعف مجموعة قريبة منك بدل المجموعة التي تُسقط سلسلة كاملة.",
+     "والثاني أن تنسى الجدران: كثير من المجموعات لا تُصاب مباشرة، والضربة المرتدة هي الطريق الوحيد إليها.",
+     "والثالث أن تُفرّغ وسط اللوحة وتترك الأطراف، فالأطراف هي ما يبقى في النهاية ويُضيّق مساحة التصويب."
+    ]
+   },
+   {
+    "h2": "هل هي صعبة",
+    "p": [
+     "وضع المغامرة يمشي بك تدريجيًا، والصعوبة تأتي من تراكم الفقاعات لا من سرعة اليد.",
+     "ووضع التحدي أقسى، لأن الكتلة لا تنتظرك: كل ثانية تفكير تُقرّبها من حدّ الخطر.",
+     "ومن يريد لعبًا هادئًا يبدأ بالمغامرة، ومن يريد ضغطًا يذهب إلى التحدي."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألعاب المطابقة والتخطيط القصير، ومن يريد لعبة تُفهم من أول طلقة.",
+     "ولا تناسب من يبحث عن قصة أو حركة ثلاثية الأبعاد، فكل شيء هنا في مستوى واحد مسطّح."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب Shoot the Bubble، وكل ما في هذه الصفحة منقول من وصف الناشر وتعليماته: قاعدة المطابقة، ووضع المغامرة بمئاته، ووضع التحدي وحدّ الخطر، وأنواع الفقاعات الخاصة، وطريقة التصويب على الحاسوب والهاتف.",
+     "ولا ندّعي أننا جرّبنا مستوى ولا أننا صنعنا رقمًا قياسيًا، ولا أن أي شراء جرى."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "The old rule that still works",
+    "p": [
+     "The idea is simple: you match three or more bubbles of the same colour and they pop, and you empty the board bubble by bubble.",
+     "Every shot counts, and the publisher says the best groups can give you record scores."
+    ]
+   },
+   {
+    "h2": "Why this kind of game lasts",
+    "p": [
+     "The bubble shooter is one of the oldest kinds of game and one of the most widespread, because it comes down to two skills: reading the board and working out the angle.",
+     "The publisher says the game has won millions of players, which is a number of theirs that we report as it stands and do not check.",
+     "What matters to us is that there is nothing here to learn from a long explanation: you understand it on the first shot and master it after twenty."
+    ]
+   },
+   {
+    "h2": "Adventure mode",
+    "p": [
+     "In Adventure Mode you move through hundreds of levels, and the publisher gives no exact number, so we write no figure.",
+     "In each level you plan bank shots off the walls to destroy bubbles you cannot reach directly, open the special bubbles, and face a difficulty that rises level by level."
+    ]
+   },
+   {
+    "h2": "Challenge mode",
+    "p": [
+     "In Challenge Mode the block of bubbles moves toward you constantly, and you have to make groups to push it back.",
+     "The line you must not cross is the danger line, and the question the publisher asks is how long you last.",
+     "The difference from Adventure Mode is that the loss here is not a level you missed but a block that reached the danger line with no room left to aim."
+    ]
+   },
+   {
+    "h2": "The special bubbles",
+    "p": [
+     "The Lightning bubble pops a number of the bubbles carrying the colour it hits.",
+     "The Bomb bubble destroys everything around the point where it lands.",
+     "The Fire bubble and the Mystery bubble add planning and surprises, as the publisher describes them, and the special bubbles open as you progress in Adventure Mode rather than from the start."
+    ]
+   },
+   {
+    "h2": "The bank shot",
+    "p": [
+     "The most important skill in this kind of game is not direct aiming but the angle: you fire the bubble so it bounces off a side wall and reaches a hidden group.",
+     "The aiming line starts at the launcher at the bottom and shows the path, and the shot is built on it before you fire."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "On a computer you move the mouse to change the aiming line and press the left button to fire the bubble in the direction shown.",
+     "On a phone you put your finger on the screen and drag it to change the direction, then lift your finger or tap the screen to fire, and the aiming line is always visible."
+    ]
+   },
+   {
+    "h2": "The Arabic interface, and the phone",
+    "p": [
+     "The game supports thirteen languages, including Arabic (ar-EG), so the interface itself is available in Arabic.",
+     "It is listed for Android, iOS and desktop, the screen is portrait, and there are no in-game purchases."
+    ]
+   },
+   {
+    "h2": "Mistakes that repeat",
+    "p": [
+     "The most common is firing at the weakest group near you instead of the group that drops a whole chain.",
+     "The second is forgetting the walls: many groups cannot be hit directly, and the bank shot is the only way to them.",
+     "The third is emptying the middle of the board and leaving the edges, because the edges are what remains at the end and what narrows your aiming room."
+    ]
+   },
+   {
+    "h2": "Is it hard",
+    "p": [
+     "Adventure Mode walks you forward gradually, and the difficulty comes from bubbles piling up rather than from the speed of your hand.",
+     "Challenge Mode is harsher, because the block does not wait for you: every second of thinking brings it closer to the danger line."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes matching games and short planning, and anyone who wants a game understood from the first shot.",
+     "It does not suit someone looking for a story or three dimensional movement, because everything here sits on one flat level."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We did not play Shoot the Bubble, and everything here comes from the publisher's description and instructions: the matching rule, Adventure Mode with its hundreds, Challenge Mode and the danger line, the kinds of special bubble, and how aiming works on a computer and a phone.",
+     "We do not claim that we tried a level or set a record, nor that any purchase happened."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "La vieille règle qui marche encore",
+    "p": [
+     "L'idée est simple : on aligne trois bulles de la même couleur ou plus et elles éclatent, et on vide le plateau bulle après bulle.",
+     "Chaque tir compte, et l'éditeur dit que les meilleurs groupes peuvent donner des scores record."
+    ]
+   },
+   {
+    "h2": "Pourquoi ce genre dure",
+    "p": [
+     "Le jeu de bulles est l'un des plus anciens et des plus répandus, parce qu'il tient à deux compétences : lire le plateau et calculer l'angle.",
+     "L'éditeur dit que le jeu a conquis des millions de joueurs, un chiffre qui est le sien, que nous rapportons tel quel sans le vérifier.",
+     "Ce qui compte pour nous, c'est qu'il n'y a rien à apprendre par une longue explication : on comprend au premier tir et on maîtrise après vingt."
+    ]
+   },
+   {
+    "h2": "Le mode aventure",
+    "p": [
+     "En mode aventure, vous traversez des centaines de niveaux, et l'éditeur ne donne aucun nombre exact, donc nous n'écrivons aucun chiffre.",
+     "Dans chaque niveau, vous préparez des tirs en rebond sur les murs pour détruire des bulles inaccessibles directement, vous ouvrez les bulles spéciales, et vous affrontez une difficulté qui monte de niveau en niveau."
+    ]
+   },
+   {
+    "h2": "Le mode défi",
+    "p": [
+     "En mode défi, le bloc de bulles descend vers vous sans arrêt, et il faut faire des groupes pour le repousser.",
+     "La ligne qu'il ne faut pas franchir est la ligne de danger, et la question que pose l'éditeur est combien de temps vous tenez.",
+     "La différence avec le mode aventure est que la perte ici n'est pas un niveau manqué mais un bloc arrivé à la ligne de danger sans place pour viser."
+    ]
+   },
+   {
+    "h2": "Les bulles spéciales",
+    "p": [
+     "La bulle éclair fait éclater un certain nombre de bulles portant la couleur qu'elle touche.",
+     "La bulle bombe détruit tout autour du point où elle tombe.",
+     "La bulle de feu et la bulle mystère ajoutent du calcul et des surprises, comme le décrit l'éditeur, et les bulles spéciales s'ouvrent au fil de la progression en mode aventure et non dès le début."
+    ]
+   },
+   {
+    "h2": "Le tir en rebond",
+    "p": [
+     "La compétence la plus importante dans ce genre n'est pas la visée directe mais l'angle : on tire la bulle pour qu'elle rebondisse sur un mur latéral et atteigne un groupe caché.",
+     "La ligne de visée part du lanceur en bas et montre le trajet, et le tir se prépare dessus avant d'être lancé."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Sur ordinateur, vous bougez la souris pour changer la ligne de visée et vous appuyez sur le bouton gauche pour tirer la bulle dans la direction affichée.",
+     "Sur téléphone, vous posez le doigt sur l'écran et le faites glisser pour changer la direction, puis vous le relevez ou touchez l'écran pour tirer, et la ligne de visée reste toujours visible."
+    ]
+   },
+   {
+    "h2": "L'interface en arabe, et le téléphone",
+    "p": [
+     "Le jeu prend en charge treize langues, dont l'arabe (ar-EG), donc l'interface elle même est disponible en arabe.",
+     "Il est annoncé pour Android, iOS et ordinateur, l'écran est en portrait, et il n'y a pas d'achats intégrés."
+    ]
+   },
+   {
+    "h2": "Des erreurs qui reviennent",
+    "p": [
+     "La plus fréquente est de tirer sur le groupe le plus faible près de soi au lieu du groupe qui fait tomber toute une chaîne.",
+     "La deuxième est d'oublier les murs : beaucoup de groupes ne se touchent pas directement, et le tir en rebond est le seul chemin vers eux."
+    ]
+   },
+   {
+    "h2": "Est ce difficile",
+    "p": [
+     "Le mode aventure vous fait avancer peu à peu, et la difficulté vient de l'accumulation des bulles plutôt que de la vitesse de la main.",
+     "Le mode défi est plus dur, car le bloc ne vous attend pas : chaque seconde de réflexion le rapproche de la ligne de danger."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime les jeux d'alignement et le calcul court, et à qui veut un jeu compris dès le premier tir.",
+     "Il ne convient pas à qui cherche une histoire ou du mouvement en trois dimensions, car tout ici tient sur un seul plan."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Shoot the Bubble, et tout ce qui figure ici vient de la description et des consignes de l'éditeur : la règle d'alignement, le mode aventure et ses centaines, le mode défi et la ligne de danger, les sortes de bulles spéciales, et la visée sur ordinateur comme sur téléphone.",
+     "Nous n'affirmons pas avoir essayé un niveau ni établi un record, ni qu'un achat a eu lieu."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أفقّس الفقاعات؟",
+    "بمطابقة ثلاثة من اللون نفسه أو أكثر."
+   ],
+   [
+    "كم مستوى في وضع المغامرة؟",
+    "الناشر يقول مئات المستويات ولا يذكر عددًا دقيقًا."
+   ],
+   [
+    "ما وضع التحدي؟",
+    "وضع لا ينتهي تتحرك فيه كتلة الفقاعات نحوك، وتدفعها إلى الخلف بالمجموعات، ولا يجوز أن تتجاوز حدّ الخطر."
+   ],
+   [
+    "ما الفقاعة البرقية؟",
+    "تُفجّر عددًا من الفقاعات التي تحمل اللون الذي تصيبه."
+   ],
+   [
+    "هل اللعبة مجانية؟",
+    "تُلعب في المتصفح، ويذكر الناشر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، لأندرويد ولآي أو إس، واتجاه الشاشة طولي."
+   ]
+  ],
+  "en": [
+   [
+    "How do I pop the bubbles?",
+    "By matching three of the same colour or more."
+   ],
+   [
+    "How many levels in Adventure Mode?",
+    "The publisher says hundreds, and gives no exact number."
+   ],
+   [
+    "What is Challenge Mode?",
+    "An endless mode where the block of bubbles moves toward you, you push it back with groups, and it must not cross the danger line."
+   ],
+   [
+    "What is the Lightning bubble?",
+    "It pops a number of the bubbles carrying the colour it hits."
+   ],
+   [
+    "Is the game free?",
+    "Shoot the Bubble plays in the browser, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does Shoot the Bubble work on a phone?",
+    "Yes, it is listed for Android and iOS, and the screen is portrait."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment faire éclater les bulles ?",
+    "En alignant trois bulles de la même couleur ou plus."
+   ],
+   [
+    "Combien de niveaux en mode aventure ?",
+    "L'éditeur dit des centaines, et ne donne aucun nombre exact."
+   ],
+   [
+    "Qu'est-ce que le mode défi ?",
+    "Un mode sans fin où le bloc de bulles descend vers vous, que vous repoussez par des groupes, et qui ne doit pas franchir la ligne de danger."
+   ],
+   [
+    "Qu'est-ce que la bulle éclair ?",
+    "Elle fait éclater un certain nombre de bulles portant la couleur qu'elle touche."
+   ],
+   [
+    "Le jeu est-il gratuit ?",
+    "Shoot the Bubble se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Oui, il est annoncé pour Android et iOS, et l'écran est en portrait."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

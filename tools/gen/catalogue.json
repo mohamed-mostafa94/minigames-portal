@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 45,
-  "puzzle": 202,
+  "action": 46,
+  "puzzle": 204,
   "shooting": 30,
   "two-player": 14,
-  "sports": 31,
-  "arcade": 198,
-  "racing": 21,
-  "strategy": 13,
-  "all": 551
+  "sports": 32,
+  "arcade": 203,
+  "racing": 23,
+  "strategy": 14,
+  "all": 563
  },
  "games": [
   {
@@ -10163,6 +10163,222 @@
     "en": "Volleylat: 3D Volleyball Online",
     "ar": "Volleylat: 3D Volleyball Online",
     "fr": "Volleylat: 3D Volleyball Online"
+   }
+  },
+  {
+   "slug": "annoying-cousins-punch-game",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Annoying Cousins Punch Game: one tap comedy",
+    "ar": "Annoying Cousins Punch Game: أركيد اللكمات",
+    "fr": "Annoying Cousins Punch Game : une comédie à un appui"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Annoying Cousins Punch Game",
+    "ar": "Annoying Cousins Punch Game",
+    "fr": "Annoying Cousins Punch Game"
+   }
+  },
+  {
+   "slug": "basket-random",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Basket Random: one key and chaos",
+    "ar": "Basket Random: كرة سلة فوضوية",
+    "fr": "Basket Random : une touche et le désordre"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Basket Random: Ragdoll Basketball Game",
+    "ar": "Basket Random: Ragdoll Basketball Game",
+    "fr": "Basket Random: Ragdoll Basketball Game"
+   }
+  },
+  {
+   "slug": "car-stunt-racing-game-3d--car-games",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Car Stunt Racing Game 3D: driving on sky ramps",
+    "ar": "Car Stunt Racing Game 3D: قيادة على منحدرات",
+    "fr": "Car Stunt Racing Game 3D : conduire sur des rampes célestes"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Car Stunt Racing Game 3D : Car Games",
+    "ar": "Car Stunt Racing Game 3D : Car Games",
+    "fr": "Car Stunt Racing Game 3D : Car Games"
+   }
+  },
+  {
+   "slug": "dig-to-the-core",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Dig to the Core: digging down with explosives",
+    "ar": "Dig to the Core: احفر إلى قلب الأرض",
+    "fr": "Dig to the Core : creuser à l'explosif"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Dig To The Core",
+    "ar": "Dig To The Core",
+    "fr": "Dig To The Core"
+   }
+  },
+  {
+   "slug": "eat-blobs-simulator",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Eat Blobs Simulator: grow your blob in the arena",
+    "ar": "Eat Blobs Simulator: كبّر كائنك الهلامي في الساحة",
+    "fr": "Eat Blobs Simulator : faire grossir son blob dans l'arène"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Eat Blobs Simulator",
+    "ar": "Eat Blobs Simulator",
+    "fr": "Eat Blobs Simulator"
+   }
+  },
+  {
+   "slug": "game-of-warrior",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Game of Warrior: defence and siege",
+    "ar": "Game of Warrior: دفاع واستراتيجية",
+    "fr": "Game of Warrior : défense et siège"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Game of Warrior Strategy Tower Defense Game",
+    "ar": "Game of Warrior Strategy Tower Defense Game",
+    "fr": "Game of Warrior Strategy Tower Defense Game"
+   }
+  },
+  {
+   "slug": "geometry-vibes-xball",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Geometry Vibes X-Ball: an arrow with ten levels",
+    "ar": "Geometry Vibes X-Ball: سهم هندسي بعشرة مستويات",
+    "fr": "Geometry Vibes X-Ball : une flèche en dix niveaux"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Geometry Vibes X-Ball Skill Game",
+    "ar": "Geometry Vibes X-Ball Skill Game",
+    "fr": "Geometry Vibes X-Ball Skill Game"
+   }
+  },
+  {
+   "slug": "hills-of-steel",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Hills of Steel: tanks with weight",
+    "ar": "Hills of Steel: معارك الدبابات",
+    "fr": "Hills of Steel : des chars avec du poids"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Hills Of Steel Tank Battle Driving Game",
+    "ar": "Hills Of Steel Tank Battle Driving Game",
+    "fr": "Hills Of Steel Tank Battle Driving Game"
+   }
+  },
+  {
+   "slug": "lasso-ranch",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Lasso Ranch: the rope and the farm",
+    "ar": "Lasso Ranch: لعبة الحبل والمزرعة",
+    "fr": "Lasso Ranch : la corde et la ferme"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Lasso Ranch Puzzle Game",
+    "ar": "Lasso Ranch Puzzle Game",
+    "fr": "Lasso Ranch Puzzle Game"
+   }
+  },
+  {
+   "slug": "ragdoll-fighter",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Ragdoll Fighter: physics in the ring",
+    "ar": "Ragdoll Fighter: قتال الدمى",
+    "fr": "Ragdoll Fighter : la physique sur le ring"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Ragdoll Fighter: 2D Physics Combat Game",
+    "ar": "Ragdoll Fighter: 2D Physics Combat Game",
+    "fr": "Ragdoll Fighter: 2D Physics Combat Game"
+   }
+  },
+  {
+   "slug": "shoot-the-bubble",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Shoot the Bubble: matching on a flat board",
+    "ar": "Shoot the Bubble: لعبة الفقاعات",
+    "fr": "Shoot the Bubble : aligner sur un plateau plat"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Shoot the Bubble: Matching Puzzle Game",
+    "ar": "Shoot the Bubble: Matching Puzzle Game",
+    "fr": "Shoot the Bubble: Matching Puzzle Game"
+   }
+  },
+  {
+   "slug": "stickman-crowd-runner-3d",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Stickman Crowd Runner 3D: one runner, a mob",
+    "ar": "Stickman Crowd Runner 3D: حشد الرجال",
+    "fr": "Stickman Crowd Runner 3D : un coureur, une foule"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Stickman Crowd Runner 3D",
+    "ar": "Stickman Crowd Runner 3D",
+    "fr": "Stickman Crowd Runner 3D"
    }
   }
  ]

@@ -11,7 +11,7 @@
   "two-player"
  ],
  "counts": {
-  "published": 536,
+  "published": 548,
   "available": 28,
   "rejected": 16,
   "controls-unverified-by-tooling": 2
@@ -707,6 +707,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "annoying-cousins-punch-game",
+   "title": "Annoying Cousins Punch Game",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "archer-2023",
    "title": "Archer 2023",
    "category": "shooting",
@@ -898,6 +912,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-05T04:11:58+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "basket-random",
+   "title": "Basket Random: Ragdoll Basketball Game",
+   "category": "sports",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -1603,6 +1631,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "car-stunt-racing-game-3d--car-games",
+   "title": "Car Stunt Racing Game 3D : Car Games",
+   "category": "racing",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "cartoon-flight",
    "title": "Cartoon Flight",
    "category": "arcade",
@@ -2261,6 +2303,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "dig-to-the-core",
+   "title": "Dig To The Core",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "dinosaurs-vs-asteroids",
    "title": "Dinosaurs vs Asteroids",
    "category": "arcade",
@@ -2567,6 +2623,20 @@
    "reason": null,
    "note": null,
    "source": "playgama"
+  },
+  {
+   "slug": "eat-blobs-simulator",
+   "title": "Eat Blobs Simulator",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "eatable-fishes",
@@ -3297,6 +3367,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "game-of-warrior",
+   "title": "Game of Warrior Strategy Tower Defense Game",
+   "category": "strategy",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "gelatino",
    "title": "Gelatino",
    "category": "arcade",
@@ -3383,6 +3467,20 @@
   {
    "slug": "geometry-vibes-xarrow",
    "title": "Geometry Vibes X-Arrow Adventure Game",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "geometry-vibes-xball",
+   "title": "Geometry Vibes X-Ball Skill Game",
    "category": "arcade",
    "status": "published",
    "assigned_to": null,
@@ -3740,6 +3838,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-13T09:33:25+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "hills-of-steel",
+   "title": "Hills Of Steel Tank Battle Driving Game",
+   "category": "racing",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4272,6 +4384,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "lasso-ranch",
+   "title": "Lasso Ranch Puzzle Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -5607,6 +5733,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "ragdoll-fighter",
+   "title": "Ragdoll Fighter: 2D Physics Combat Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "rainbow-mower",
    "title": "Rainbow Mower",
    "category": "arcade",
@@ -6167,6 +6307,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "shoot-the-bubble",
+   "title": "Shoot the Bubble: Matching Puzzle Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "size-up",
    "title": "Size Up",
    "category": "arcade",
@@ -6596,6 +6750,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-09T00:53:57+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "stickman-crowd-runner-3d",
+   "title": "Stickman Crowd Runner 3D",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"

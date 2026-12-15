@@ -1407,5 +1407,363 @@
   "verified_at": "read at build time",
   "verified_from": "https://playgama.com/game/volleylat-3d-volleyball-online",
   "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "annoying-cousins-punch-game",
+  "title": "Annoying Cousins Punch Game",
+  "gameURL": "https://playgama.com/export/game/annoying-cousins-punch-game?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/annoying-cousins-punch-game/big_preview/a0a0152de12b44afaebb536a76a5a881?width=448",
+   "https://static.playgama.com/p-img/pg/annoying-cousins-punch-game/icon/9c12c8687a3847b8aced852cfbbd5478?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/annoying-cousins-punch-game",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "basket-random",
+  "title": "Basket Random: Ragdoll Basketball Game",
+  "gameURL": "https://playgama.com/export/game/basket-random?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/basket-random/big_preview/796d7aa5c7c84741ae37cd1ae3da9c77?width=448",
+   "https://static.playgama.com/p-img/pg/basket-random/icon/5e177b56e0034c8cb50398a710a86568?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/basket-random",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "car-stunt-racing-game-3d--car-games",
+  "title": "Car Stunt Racing Game 3D : Car Games",
+  "gameURL": "https://playgama.com/export/game/car-stunt-racing-game-3d--car-games?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/car-stunt-racing-game-3d--car-games/big-preview/4c6921fa272f4ae5886cec254ff0f53f?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/car-stunt-racing-game-3d--car-games",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "dig-to-the-core",
+  "title": "Dig To The Core",
+  "gameURL": "https://playgama.com/export/game/dig-to-the-core?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/0ab140f2eb274e249e9445435f784e76?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/dig-to-the-core",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "eat-blobs-simulator",
+  "title": "Eat Blobs Simulator",
+  "gameURL": "https://playgama.com/export/game/eat-blobs-simulator?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/eat-blobs-simulator/big_preview/67cf17bd4834498799d6eba8a5c660c3?width=448",
+   "https://static.playgama.com/p-img/pg/eat-blobs-simulator/icon/f9aaebef277b4aa7bf66874640bf2190?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/eat-blobs-simulator",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "game-of-warrior",
+  "title": "Game of Warrior Strategy Tower Defense Game",
+  "gameURL": "https://playgama.com/export/game/game-of-warrior?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/game-of-warrior/big-preview/38d3bc9b373844789ee402e6c782f971?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/game-of-warrior",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "geometry-vibes-xball",
+  "title": "Geometry Vibes X-Ball Skill Game",
+  "gameURL": "https://playgama.com/export/game/geometry-vibes-xball?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/geometry-vibes-xball/big-preview/5c37a3d751fd4557a7e1e289ffa4bb2d?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/geometry-vibes-xball",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "hills-of-steel",
+  "title": "Hills Of Steel Tank Battle Driving Game",
+  "gameURL": "https://playgama.com/export/game/hills-of-steel?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/hills-of-steel/big_preview/d8a5ecdee27f4b8ab61907f7e35fa727?width=448",
+   "https://static.playgama.com/p-img/pg/hills-of-steel/icon/5208438ad5a64522981d0b0785b6440c?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/hills-of-steel",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "lasso-ranch",
+  "title": "Lasso Ranch Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/lasso-ranch?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/51ea0c091d174bd6a64ca7c5030e5807?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/lasso-ranch",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "merge-arsenal-horde-rush",
+  "title": "Merge Arsenal: Horde Rush",
+  "gameURL": "https://playgama.com/export/game/merge-arsenal-horde-rush?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/merge-arsenal-horde-rush/big_preview/f5449d1643f94421aad8810c29ab19db?width=448",
+   "https://static.playgama.com/p-img/pg/merge-arsenal-horde-rush/icon/42279272228f4a5e82e6b49d162b1523?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/merge-arsenal-horde-rush",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "ragdoll-fighter",
+  "title": "Ragdoll Fighter: 2D Physics Combat Game",
+  "gameURL": "https://playgama.com/export/game/ragdoll-fighter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/ragdoll-fighter/big_preview/d7f3a75617a7453293e7bf062cc51b11?width=448",
+   "https://static.playgama.com/p-img/pg/ragdoll-fighter/icon/0e3a068e3ac34e12a61a927545aaa9d0?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/ragdoll-fighter",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "shoot-the-bubble",
+  "title": "Shoot the Bubble: Matching Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/shoot-the-bubble?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/shoot-the-bubble/big_preview/c170112c6eed48a8b6afa79529db0beb?width=448",
+   "https://static.playgama.com/p-img/pg/shoot-the-bubble/icon/3fa49ed251624fa1b561cb546611445a?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/shoot-the-bubble",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "stickman-crowd-runner-3d",
+  "title": "Stickman Crowd Runner 3D",
+  "gameURL": "https://playgama.com/export/game/stickman-crowd-runner-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/208be1f0dae8462ba90356dd7f9cfcc1?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/stickman-crowd-runner-3d",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
  }
 ]

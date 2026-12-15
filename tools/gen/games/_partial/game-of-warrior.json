@@ -1,0 +1,382 @@
+{
+ "slug": "game-of-warrior",
+ "name": "Game of Warrior Strategy Tower Defense Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "strategy",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/game-of-warrior?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/game-of-warrior-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/game-of-warrior-240.webp",
+  "120": "/assets/icons/v2/game-of-warrior-120.webp"
+ },
+ "lede": {
+  "ar": "Game of Warrior لعبة دفاع عن القلعة واستراتيجية: ترسل جنودك فيقاتلون وحدهم، وتطوّر الحصن والجنود، وتحاصر أراضي الخصوم لتصير مستعمراتك. أربعة أجناس، وأكثر من ألف وخمسمئة موجة.",
+  "en": "Game of Warrior mixes castle defence with strategy: hold your fortress, then siege enemy land until it becomes a colony of yours. You release the troops and they fight on their own, so your work is timing, abilities and upgrades. The interface is English among nine languages.",
+  "fr": "Game of Warrior mêle défense de château et stratégie : tenir sa forteresse, puis assiéger les terres ennemies jusqu'à en faire des colonies. On lâche les troupes et elles combattent seules, donc le travail porte sur le timing, les capacités et les améliorations. L'interface est en anglais parmi neuf langues."
+ },
+ "controls": {
+  "ar": [
+   "مهمتك أن تدافع عن الحصن أو أن تهاجم أراضي الخصم",
+   "ترسل الجنود للهجوم أو الدفاع فيقاتلون تلقائيًا",
+   "تستخدم القدرات وتطوّر المحاربين لهزيمة الخصم"
+  ],
+  "en": [
+   "Your job is to defend the fortress or to attack the enemy's territory",
+   "You release soldiers to attack or to defend, and they fight automatically",
+   "You use abilities and upgrade the warriors to beat the opponent"
+  ],
+  "fr": [
+   "Votre tâche est de défendre la forteresse ou d'attaquer le territoire ennemi",
+   "Vous lâchez des soldats en attaque ou en défense, et ils combattent automatiquement",
+   "Vous utilisez des capacités et améliorez les guerriers pour battre l'adversaire"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Game of Warrior: دفاع واستراتيجية",
+   "description": "دفاع عن القلعة واستراتيجية: أرسل جنودك فيقاتلون وحدهم، وطوّر الحصن والجنود، وحاصر أراضي الخصوم. أربعة أجناس وألف وخمسمئة موجة. واجهتها بالإنجليزية."
+  },
+  "en": {
+   "title": "Game of Warrior: defence and siege",
+   "description": "Castle defence and strategy: send your soldiers and they fight on their own, upgrade the fortress and the warriors, and besiege enemy lands."
+  },
+  "fr": {
+   "title": "Game of Warrior : défense et siège",
+   "description": "Défense de château et stratégie : envoyer ses soldats qui combattent seuls, améliorer la forteresse et les guerriers, et assiéger les terres ennemies."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Game of Warrior",
+    "p": [
+     "لعبة دفاع عن القلعة ممزوجة باستراتيجية: تدافع عن حصنك، وتهاجم أراضي غيرك لتحوّلها إلى مستعمرات تابعة لك.",
+     "والقصة في وصف الناشر أن تحالف الممالك الشريرة حصر ما بقي من البشر في زاوية من العالم، وأن الحرب تعود لاستعادة ما سُلب.",
+     "وتصنّفها بيانات المتجر ضمن الأكشن والاستراتيجية والدفاع عن القلعة."
+    ]
+   },
+   {
+    "h2": "كيف تُلعب",
+    "p": [
+     "المهمة في كل جولة واحدة من اثنتين: أن تصدّ هجومًا عن حصنك، أو أن تحاصر أرضًا للخصم حتى تسقط.",
+     "وأنت لا تقود جنديًا بيدك: تُطلق الجنود فيقاتلون تلقائيًا، ودورك في التوقيت والقدرات والترقية.",
+     "فالتشابه مع ألعاب الدفاع الأخرى في الشكل، والفرق في أن نصف اللعب هجومي: تستعيد أراضي وتضمّها إليك.",
+     "والفرق بين الهجوم والدفاع في التجهيز لا في الأزرار: في الدفاع تعرف من أين يأتي العدو فتوزّع عليه، وفي الهجوم تختار أنت نقطة الضغط الأولى."
+    ]
+   },
+   {
+    "h2": "الأجناس الأربعة",
+    "p": [
+     "الناشر يعدّ أربعة أجناس تقاتلها: العفاريت، والهياكل العظمية، والوورجين، والأورك.",
+     "ولكل جنس أسلوبه في الدفاع، فما ينفع أمام العفاريت قد لا ينفع أمام الهياكل، وهذه هي المهارة الحقيقية: أن تعدّ جنودك لما سيأتيك لا لما جرى بالأمس.",
+     "ولا يفصّل السجل قدرات كل جنس، فلا نضيف تفاصيل لم تُذكر."
+    ]
+   },
+   {
+    "h2": "الأرقام التي يعلنها الناشر",
+    "p": [
+     "يذكر الناشر أكثر من 1500 موجة دفاعية، وأكثر من 100 أرض تُحاصر، وأكثر من 30 جنديًا تُطوّره، وأكثر من 1000 ترقية للمباني.",
+     "وهي أرقام كبيرة مقصودة: اللعبة مبنية على ترقية طويلة لا على جولة واحدة.",
+     "ولا يذكر الناشر مدة الجولة ولا سرعة التقدم، فلا نضع توقيتًا من عندنا.",
+     "ومن يريد أن يقيس حجم اللعبة قبل أن يبدأ، فهذه الأرقام هي المقياس الوحيد الذي يعطيه الناشر: موجات وأراضٍ وجنود ومبانٍ، لا ساعات لعب."
+    ]
+   },
+   {
+    "h2": "الزعماء كل عشر موجات",
+    "p": [
+     "في كل عشر موجات يظهر جيش منظم من الزعماء، أقوى من الموجات العادية.",
+     "ومعنى ذلك أن الإيقاع ليس خطًّا صاعدًا ببطء: هناك محطات ثقيلة تعرف متى تأتي، فيمكنك أن تدّخر لها قدراتك.",
+     "وهذه معلومة عملية أكثر من أي رقم: من يعرف أن العاشرة أثقل، لا يستهلك كل شيء في التاسعة."
+    ]
+   },
+   {
+    "h2": "الترقية كخريطة لا كأرقام",
+    "p": [
+     "الناشر يصف نظام الترقية بأنه شجرة، أي أن الاختيار في فرع يغلق فرعًا آخر أو يؤجّله.",
+     "ولهذا لا توجد ترقية «أفضل» بالمعنى المطلق: الترقية تناسب أسلوبًا، ومن يقلّد غيره في الشجرة يجد نفسه بلا خطة.",
+     "ومع أكثر من ألف ترقية للمباني، تصير الشجرة نفسها هي اللعبة على المدى الطويل.",
+     "وأنت لا ترى الشجرة كاملة من أول يوم: كل موجة تفتح جزءًا منها، فالخطة تتغيّر مع ما يُفتح لك لا مع ما خططت له في البداية."
+    ]
+   },
+   {
+    "h2": "المشتريات واللغة",
+    "p": [
+     "بيانات الناشر تشير إلى مشتريات داخل اللعبة، فنقولها صريحة، ولا نعرف من السجل ما يُشترى ولا بكم.",
+     "واللغات تسع: الإنجليزية والألمانية والإسبانية والفرنسية والإيطالية والبولندية والبرتغالية والروسية والتركية، ولا عربية بينها.",
+     "واللعبة معروضة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي وحده."
+    ]
+   },
+   {
+    "h2": "أول جولة: ماذا تفعل",
+    "p": [
+     "ابدأ بالدفاع لا بالهجوم: الحصن الذي يسقط ينهي الجولة، والأرض التي تحاصرها تُفتح لاحقًا.",
+     "وأنفق أول ما تجمع على الجندي الذي تستخدمه فعلًا، لا على أوسع شجرة ترقية: الترقية التي لا تُستخدم في الميدان رقمٌ في قائمة.",
+     "واحفظ القدرات للموجة العاشرة إن كنت تعرف أنها موجة زعماء، فاستهلاكها قبلها يعني مواجهتها بلا شيء."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب التخطيط الطويل والترقيات المتشعبة، ومن يريد أن يدافع ثم يهاجم بدل أن يدافع فقط.",
+     "ولا تناسب من يريد تحكمًا مباشرًا بجندي واحد، ولا من يريد واجهة عربية، ولا من يريد لعبًا عموديًا على الهاتف."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب Game of Warrior، وكل ما في الصفحة منقول من وصف الناشر وحقول المتجر: الأجناس الأربعة، والأرقام الأربعة الكبيرة، وموجة الزعماء كل عشر، وشجرة الترقية، والمشتريات، واللغات التسع.",
+     "ولا ندّعي أننا حاصرنا أرضًا ولا صدّدنا موجة، ولا أن ترقية واحدة جرّبناها.",
+     "وكل ما لم يذكره السجل عن أسماء الجنود أو أسعار المشتريات تركنا مكانه فارغًا."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Game of Warrior is",
+    "p": [
+     "Game of Warrior is a castle defence game mixed with strategy: you hold your fortress, and you attack other people's land to turn it into colonies that answer to you.",
+     "The publisher's story has an alliance of evil kingdoms pinning what is left of humanity into a corner of the world, and the war returning to take back what was taken."
+    ]
+   },
+   {
+    "h2": "How a round goes",
+    "p": [
+     "The task in each round is one of two things: stop an attack on your fortress, or besiege a piece of enemy land until it falls.",
+     "You do not steer a soldier by hand: you release the troops and they fight automatically, and your part is the timing, the abilities and the upgrading.",
+     "The difference between the two tasks sits in the preparation, since on defence you know where the enemy comes from and on attack you choose the first point of pressure yourself."
+    ]
+   },
+   {
+    "h2": "The four races",
+    "p": [
+     "The publisher counts four races you fight: Goblins, Skeletons, Worgens and Orcs.",
+     "Each race has its own way of attacking, so what works against the Goblins may not work against the Skeletons, and that is the real skill: preparing the troops for what is coming rather than for what happened yesterday.",
+     "The record does not detail the abilities of each race, so we add no detail that was not given."
+    ]
+   },
+   {
+    "h2": "The numbers the publisher gives",
+    "p": [
+     "The publisher lists more than 1500 defensive waves, more than 100 territories to besiege, more than 30 soldiers to upgrade and more than 1000 building upgrades.",
+     "These are large numbers on purpose: Game of Warrior is built for a long upgrade rather than for a single round."
+    ]
+   },
+   {
+    "h2": "A boss army every ten waves",
+    "p": [
+     "Every ten waves a formed army of bosses appears, stronger than the ordinary waves.",
+     "So the rhythm is not a slow climb: there are heavy stations whose arrival you can predict, which means you can save your abilities for them.",
+     "That is more practical than any number: whoever knows the tenth is heavier does not spend everything on the ninth."
+    ]
+   },
+   {
+    "h2": "The upgrade tree",
+    "p": [
+     "The publisher describes the upgrade system as a tree, which means a choice in one branch closes or delays another.",
+     "There is therefore no single best upgrade: an upgrade suits a style, and whoever copies someone else's tree ends up without a plan.",
+     "With more than a thousand building upgrades, the tree itself becomes the game over the long run, and you do not see it whole on the first day, because each wave opens a part of it."
+    ]
+   },
+   {
+    "h2": "Purchases and languages",
+    "p": [
+     "The publisher's data indicates in-game purchases, so we say it plainly, and we do not know from the record what is bought or at what price.",
+     "The languages are nine: English, German, Spanish, French, Italian, Polish, Portuguese, Russian and Turkish, with no Arabic among them.",
+     "Game of Warrior is listed for Android, iOS and desktop, and the screen is landscape only."
+    ]
+   },
+   {
+    "h2": "Your first round",
+    "p": [
+     "Start with defence rather than attack, because a fortress that falls ends the round, and the land you besiege opens later.",
+     "Spend what you first collect on the soldier you actually use, not on the widest branch of the tree, since an upgrade never used in the field is a number in a list.",
+     "Save your abilities for the tenth wave if you know a boss army is due, because spending them before means meeting it with nothing."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes long planning and branching upgrades, and anyone who wants to defend and then attack rather than only defend.",
+     "It does not suit someone who wants direct control of one soldier, or an Arabic interface, or play in portrait on a phone."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Game of Warrior, and everything on this page comes from the publisher's description and the store fields: the four races, the four large numbers, the boss wave every ten, the upgrade tree, the purchases and the nine languages.",
+     "We do not claim that we besieged a territory or stopped a wave, nor that we tried a single upgrade.",
+     "Whatever the record leaves out, such as soldier names or the prices of purchases, we left empty."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Game of Warrior",
+    "p": [
+     "Game of Warrior est un jeu de défense de château mêlé de stratégie : on tient sa forteresse, et on attaque la terre des autres pour en faire des colonies qui vous répondent.",
+     "L'histoire de l'éditeur veut qu'une alliance de royaumes maléfiques accule ce qui reste de l'humanité dans un coin du monde, et que la guerre revienne pour reprendre ce qui a été pris."
+    ]
+   },
+   {
+    "h2": "Comment se passe une manche",
+    "p": [
+     "La tâche de chaque manche est l'une de deux choses : arrêter une attaque sur votre forteresse, ou assiéger une parcelle de terre ennemie jusqu'à ce qu'elle tombe.",
+     "Vous ne dirigez pas un soldat à la main : vous lâchez les troupes et elles combattent automatiquement, et votre part est le timing, les capacités et les améliorations.",
+     "La différence entre les deux tâches tient à la préparation, car en défense on sait d'où vient l'ennemi et en attaque on choisit soi même le premier point de pression."
+    ]
+   },
+   {
+    "h2": "Les quatre races",
+    "p": [
+     "L'éditeur compte quatre races que l'on affronte : Gobelins, Squelettes, Worgens et Orques.",
+     "Chaque race a sa façon d'attaquer, donc ce qui marche contre les Gobelins ne marche pas forcément contre les Squelettes, et c'est là l'adresse réelle : préparer ses troupes pour ce qui vient et non pour ce qui est arrivé hier.",
+     "Le dossier ne détaille pas les capacités de chaque race, donc nous n'ajoutons aucun détail non donné."
+    ]
+   },
+   {
+    "h2": "Les chiffres que donne l'éditeur",
+    "p": [
+     "L'éditeur cite plus de 1500 vagues défensives, plus de 100 territoires à assiéger, plus de 30 soldats à améliorer et plus de 1000 améliorations de bâtiments.",
+     "Ces chiffres sont grands exprès : Game of Warrior est bâti pour une longue amélioration et non pour une seule manche."
+    ]
+   },
+   {
+    "h2": "Une armée de boss toutes les dix vagues",
+    "p": [
+     "Toutes les dix vagues apparaît une armée formée de boss, plus forte que les vagues ordinaires.",
+     "Le rythme n'est donc pas une montée lente : il y a des stations lourdes dont on peut prévoir l'arrivée, ce qui permet de garder ses capacités pour elles."
+    ]
+   },
+   {
+    "h2": "L'arbre d'amélioration",
+    "p": [
+     "L'éditeur décrit le système d'amélioration comme un arbre, ce qui veut dire qu'un choix dans une branche en ferme ou en retarde une autre.",
+     "Il n'y a donc pas d'amélioration meilleure dans l'absolu : une amélioration convient à un style, et qui copie l'arbre d'un autre se retrouve sans plan.",
+     "Avec plus de mille améliorations de bâtiments, l'arbre devient le jeu sur la durée, et on ne le voit pas entier le premier jour, car chaque vague en ouvre une partie."
+    ]
+   },
+   {
+    "h2": "Achats et langues",
+    "p": [
+     "Les données de l'éditeur indiquent des achats intégrés, donc nous le disons clairement, et nous ne savons pas d'après le dossier ce qui s'achète ni à quel prix.",
+     "Les langues sont neuf : anglais, allemand, espagnol, français, italien, polonais, portugais, russe et turc, sans arabe.",
+     "Game of Warrior est annoncé pour Android, iOS et ordinateur, et l'écran est en paysage uniquement."
+    ]
+   },
+   {
+    "h2": "Votre première manche",
+    "p": [
+     "Commencez par la défense et non par l'attaque, car une forteresse qui tombe termine la manche, et la terre que vous assiégez s'ouvre plus tard.",
+     "Dépensez ce que vous récoltez d'abord sur le soldat que vous utilisez vraiment, et non sur la branche la plus large de l'arbre, car une amélioration jamais utilisée sur le terrain est un chiffre dans une liste.",
+     "Gardez vos capacités pour la dixième vague si vous savez qu'une armée de boss arrive, car les dépenser avant revient à l'affronter sans rien."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime la planification longue et les améliorations ramifiées, et à qui veut défendre puis attaquer au lieu de défendre seulement.",
+     "Il ne convient pas à qui veut diriger un soldat directement, ni une interface en arabe, ni jouer en portrait sur téléphone."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Game of Warrior, et tout ce qui figure ici vient de la description de l'éditeur et des champs du magasin : les quatre races, les quatre grands chiffres, la vague de boss toutes les dix, l'arbre d'amélioration, les achats et les neuf langues.",
+     "Nous n'affirmons pas avoir assiégé un territoire ni arrêté une vague, ni avoir essayé une seule amélioration.",
+     "Ce que le dossier omet, comme les noms des soldats ou le prix des achats, nous l'avons laissé vide."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف ألعب؟",
+    "ترسل الجنود للهجوم أو الدفاع فيقاتلون تلقائيًا، وتستخدم القدرات وتطوّر المحاربين."
+   ],
+   [
+    "كم جنديًا في اللعبة؟",
+    "أكثر من 30 جنديًا يمكن ترقيتهم، بحسب الناشر."
+   ],
+   [
+    "كم موجة؟",
+    "أكثر من 1500 موجة دفاعية."
+   ],
+   [
+    "ما الأجناس التي تقاتلها؟",
+    "العفاريت والهياكل العظمية والوورجين والأورك."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "نعم، بيانات الناشر تشير إلى مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "لا، اللغات التسع لا تشمل العربية."
+   ]
+  ],
+  "en": [
+   [
+    "How do I play?",
+    "You release soldiers to attack or defend and they fight automatically, and you use abilities and upgrade the warriors."
+   ],
+   [
+    "How many soldiers are there?",
+    "More than 30 soldiers to upgrade, according to the publisher."
+   ],
+   [
+    "How many waves?",
+    "More than 1500 defensive waves."
+   ],
+   [
+    "Which races do I fight?",
+    "Goblins, Skeletons, Worgens and Orcs."
+   ],
+   [
+    "Are there in-game purchases?",
+    "Yes, the publisher's data indicates in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "No, the nine languages do not include Arabic."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment jouer ?",
+    "Vous lâchez des soldats en attaque ou en défense et ils combattent automatiquement, et vous utilisez des capacités et améliorez les guerriers."
+   ],
+   [
+    "Combien de soldats compte le jeu ?",
+    "Plus de 30 soldats à améliorer, selon l'éditeur."
+   ],
+   [
+    "Combien de vagues ?",
+    "Plus de 1500 vagues défensives."
+   ],
+   [
+    "Quelles races affronte-t-on ?",
+    "Gobelins, Squelettes, Worgens et Orques."
+   ],
+   [
+    "Game of Warrior comporte t il des achats intégrés ?",
+    "Oui, les données de l'éditeur indiquent des achats intégrés."
+   ],
+   [
+    "Prend-il en charge l'arabe ?",
+    "Non, les neuf langues n'incluent pas l'arabe."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
