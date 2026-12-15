@@ -454,7 +454,8 @@
       "date": "2026-12-15",
       "result": "plays",
       "where": "site player",
-      "evidence": "Site Play now, then GamePix gate 'OK, PLAY NOW!' cleared to the game's own ESCAPE THE SEWER title screen with a play button and two characters. Publisher gate shown in-embed; game title differs from the slug's title."
+      "evidence": "Site Play now, then GamePix gate 'OK, PLAY NOW!' cleared to the game's own ESCAPE THE SEWER title screen with a play button and two characters. Publisher gate shown in-embed; game title differs from the slug's title.",
+      "source_name_note": "Source name differs: the GamePix entry id is escape-the-temple (matching the slug) but its own title is 'Escape The Sewer'. Same game, renamed at the source."
     },
     "fireball-vs-ice-cream": {
       "date": "2026-12-15",
@@ -521,6 +522,25 @@
       "result": "plays",
       "where": "site player",
       "evidence": "Site Play now, GamePix gate cleared to the game's own scene: score 0, 'Tap to start', knight character on a ledge."
+    },
+    "mini-train-io": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate cleared, bestgamespot splash with a PLAY button, then the game's own TRAINS.IO menu: 'Don't run into other players!', a name field, PLAY and CHANGE SKIN.",
+      "source_name_note": "Source name differs: the page is Mini Train io, the game's own title screen reads TRAINS.IO."
+    },
+    "magic-circle-online": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, then the game's own Magic Circle title screen: large orange play button, High Score 0, Your Score 0, sound button."
+    },
+    "merge-shapes": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, a skippable ad ('Ad will be closed in 21 secs', SKIP), then live gameplay: Tutorial screen with a Moves 16 counter, matching duck blocks and the prompt 'tap on matching blocks to merge them'."
     }
   },
   "batch_notes": [
@@ -548,6 +568,11 @@
       "date": "2026-12-15",
       "batch": "GameMonetize 4/11",
       "note": "Second half of the remaining slugs from the 49-page sweep, tested three tabs at a time on config-a. GamePix pages show a 'gamepix / OK, PLAY NOW!' gate before the game; GameMonetize pages show a pre-roll with Skip Ad. Both cleared with one click, no reload needed. Twelve verified in this pass, all reaching playable content, no holds. grass-cutting-puzzle now redirects to /game/lawn-mower-puzzle/ and is recorded under the URL the site serves."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "GameMonetize 4/11 addendum",
+      "note": "Three more verified after the batch-4 report (magic-circle-online, merge-shapes, mini-train-io), all plays. grass-cutting-puzzle answers HTTP 301 with Location: /game/lawn-mower-puzzle/ - a permanent redirect, so the old slug keeps forwarding and the new URL is the one to index."
     }
   ]
 }
