@@ -90,7 +90,7 @@
     "p": [
      "الهدف أن تخرج بأسرع وقت، لكن الطريق الأسرع غالبًا هو الأكثر ازدحامًا بالموظفين.",
      "فاللعبة تفرض قرارًا في كل ممر: هل أمرّ قرب المعلّم وأكسب ثانيتين، أم ألتفّ وأكسب سلامة؟",
-     "ولا يذكر السجل وجود مؤقّت يُنهي الجولة، فما نعرفه أن الوقت هو النتيجة لا الشرط."
+     "ولا يذكر الوصف وجود مؤقّت يُنهي الجولة، فما نعرفه أن الوقت هو النتيجة لا الشرط."
     ]
    },
    {
@@ -114,7 +114,7 @@
     "p": [
      "أثناء الجري تلتقط تذاكر ومالًا، تُصرف على تغيير مظهرك.",
      "فهذه ليست ترقيات تُقوّيك، بل مقتنيات تُغيّر الشكل، والغرض منها أن تعود لمحاولة أسرع.",
-     "ولا يذكر الناشر ما يُشترى بالضبط، فلا نكتب قائمة."
+     "ولا يذكر الناشر ما يُشترى بالضبط، ولا تفصيل له في وصف الناشر."
     ]
    },
    {
@@ -122,7 +122,7 @@
     "p": [
      "في وضع اللاعبين يتشاركان الجهاز نفسه، لكل واحد مفاتيحه كاملة بما فيها القفز المزدوج والجري.",
      "فالممر الواحد يصير سباقًا، والموظف نفسه يعترض الاثنين.",
-     "ولا ذكر لأي وضع شبكي في السجل، فالحصر على الجهاز الواحد."
+     "ولا ذكر لأي وضع شبكي في بيانات المتجر، فالحصر على الجهاز الواحد."
     ]
    },
    {
@@ -157,12 +157,11 @@
     ]
    },
    {
-    "h2": "خلاصة الهروب",
+    "h2": "ما يجب أن تعرفه قبل البدء",
     "p": [
-     "أفخاخ ومعلّمون ومدير، وقفز مزدوج، وسباق مع صديق على جهاز واحد.",
-     "والنتيجة هي الوقت، فمن يخرج أسرع يفوز، والسرعة قد تُسقطك في فخ.",
-     "والتذاكر والمال يُجمعان في الطريق، ثم يُصرفان على ما يفتح ما بعده.",
-     "والأفخاخ ثابتة، فمن يعرفها يمرّ أسرع، ومن يركض بلا حفظ يعيد المحاولة."
+     "بحسب وصف الناشر وتعليماته وحقول المتجر: الأفخاخ والموظفين، والقفز المزدوج، ووضع اللاعبين، والتذاكر والمال، واللغات.",
+     "ولا نقول إننا خرجنا من المدرسة ولا أننا سجّلنا وقتًا.",
+     "وما لم يذكره الوصف من عدد المراحل أو أسعار المظاهر تركنا مكانه بلا رقم."
     ]
    }
   ],
@@ -199,21 +198,21 @@
     "h2": "Speed against safety",
     "p": [
      "The aim is to get out as fast as possible, but the fastest road is usually the one busiest with staff.",
-     "So every corridor asks a question: do I pass near the teacher and gain two seconds, or go around and gain safety?"
+     "So every corridor asks a question: do I pass near the teacher and gain two seconds, or go around and gain safety? The record mentions no timer that ends the run, so time here is the result and not the condition."
     ]
    },
    {
     "h2": "Tickets and money",
     "p": [
      "As you run you pick up tickets and money, spent on changing how you look.",
-     "These are not upgrades that make you stronger but items that change your appearance, and their purpose is to bring you back for a faster attempt."
+     "These are not upgrades that make you stronger but items that change your appearance, and their purpose is to bring you back for a faster attempt. The publisher does not say what exactly is bought, so no list is written here."
     ]
    },
    {
     "h2": "Two players on one device",
     "p": [
      "In the two-player mode both share the same device, each with a full set of keys including the double jump and the run.",
-     "One corridor then becomes a race and the same member of staff blocks both of you."
+     "One corridor then becomes a race and the same member of staff blocks both of you. The record mentions no network mode, so the play stays on one machine."
     ]
    },
    {
@@ -245,10 +244,10 @@
     ]
    },
    {
-    "h2": "The quick verdict",
+    "h2": "What we played and what we did not",
     "p": [
-     "Escape School Duel is a corridor race against the staff who patrol it: passing close to a teacher buys seconds and passing wide buys safety.",
-     "The double jump, the traps and the tickets that only change how you look keep the attempts coming, and two players can race the same corridor on one device."
+     "We have not played Escape School Duel. Everything here comes from the publisher's description, its instructions and the store fields: the traps and the staff, the double jump, the two-player mode, the tickets and money, and the languages.",
+     "We do not write that we left the school or recorded a time, and what the record leaves out, such as the number of stages or the price of a look, stays open."
     ]
    }
   ],
@@ -285,21 +284,21 @@
     "h2": "La vitesse contre la sécurité",
     "p": [
      "Le but est de sortir le plus vite possible, mais la route la plus rapide est souvent la plus chargée en personnel.",
-     "Chaque couloir pose donc une question : passer près du professeur et gagner deux secondes, ou contourner et gagner en sécurité ?"
+     "Chaque couloir pose donc une question : passer près du professeur et gagner deux secondes, ou contourner et gagner en sécurité ? La fiche ne mentionne aucun chrono qui termine la manche, donc le temps est ici le résultat et non la condition."
     ]
    },
    {
     "h2": "Tickets et argent",
     "p": [
      "En courant, on ramasse des tickets et de l'argent, dépensés pour changer d'apparence.",
-     "Ce ne sont pas des améliorations qui rendent plus fort mais des objets qui changent le look, et leur but est de ramener le joueur pour un essai plus rapide."
+     "Ce ne sont pas des améliorations qui rendent plus fort mais des objets qui changent le look, et leur but est de ramener le joueur pour un essai plus rapide. L'éditeur ne dit pas ce qui s'achète exactement, et aucune liste n'est écrite ici."
     ]
    },
    {
     "h2": "Deux joueurs sur un appareil",
     "p": [
      "En mode deux joueurs, les deux partagent le même appareil, chacun avec un jeu de touches complet, double saut et course compris.",
-     "Un couloir devient alors une course et le même membre du personnel bloque les deux."
+     "Un couloir devient alors une course et le même membre du personnel bloque les deux. La fiche ne mentionne aucun mode réseau, le jeu reste donc sur une machine."
     ]
    },
    {
@@ -331,10 +330,10 @@
     ]
    },
    {
-    "h2": "Le verdict rapide",
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
     "p": [
-     "Escape School Duel est une course dans des couloirs contre le personnel qui les surveille : passer près d'un professeur gagne des secondes et passer large gagne la sûreté.",
-     "Le double saut, les pièges et les tickets qui ne changent que l'allure font revenir les essais, et deux joueurs peuvent courir le même couloir sur un appareil."
+     "Nous n'avons pas joué à Escape School Duel. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les pièges et le personnel, le double saut, le mode deux joueurs, les tickets et l'argent, et les langues.",
+     "Nous n'écrivons pas que nous sommes sortis de l'école ni enregistré un temps, et ce que la fiche ne dit pas, comme le nombre d'étapes ou le prix d'une apparence, reste ouvert."
     ]
    }
   ]
