@@ -423,13 +423,13 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>وإعادة الترتيب تفتح مسارات جديدة، فما كان بعيدًا يصبح قريبًا بعد نقل قطعة واحدة.</p>
 <h2>شرط الفوز</h2>
 <p>الفوز بسيط في وصفه: أن تفرغ اللوحة.</p>
-<p>ولا يذكر السجل ما يحدث إذا لم يبق أي وصل ممكن، ولا هل هناك خلط أو إعادة. فلا نكتب عنهما.</p>
+<p>ولا يذكر الوصف ما يحدث إذا لم يبق أي وصل ممكن، ولا هل هناك خلط أو إعادة. ولا تفصيل له في وصف الناشر.</p>
 <p>وكل ما بعد التفريغ غير مذكور: لا نتيجة ولا نجوم ولا مستوى تالٍ موصوف.</p>
 <p>ومن يقرأ اللوحة جيدًا يصل إلى آخر قطعة بلا أن يعلق، وهذا هو المهارة الوحيدة التي تطلبها اللعبة.</p>
 <p>وكل ما تفعله يُقاس بسؤال واحد: هل اقتربت من لوحة فارغة أم لا.</p>
 <h2>لماذا الاسم ماهجونغ</h2>
 <p>الاسم يستعير كلمة ماهجونغ، لكن القاعدة المعلنة ليست لعبة الماهجونغ الكلاسيكية بطبقاتها الثلاث.</p>
-<p>فالسجل يصف وصل قطع متشابهة في صف أو عمود، وهذا ما نكتبه، لا القاعدة التي يتوقعها من يعرف الماهجونغ.</p>
+<p>فوصف الناشر يصف وصل قطع متشابهة في صف أو عمود، وهذا ما نكتبه، لا القاعدة التي يتوقعها من يعرف الماهجونغ.</p>
 <p>ومن هنا فائدة قراءة التعليمات قبل الاسم، لأن التوقّع الخاطئ يجعل اللوحة تبدو غريبة بلا سبب.</p>
 <h2>التحكم</h2>
 <p>كل شيء بالنقر: قطعة ثم قطعة.</p>
@@ -441,12 +441,12 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>والنسخ المعلنة: أندرويد وآي أو إس والحاسوب.</p>
 <p>والصفوف القصيرة على الهاتف تجعل المسافات بين القطع أوضح للعين.</p>
 <h2>اللغتان</h2>
-<p>لغتان في السجل: الإنجليزية والروسية.</p>
+<p>لغتان في بيانات المتجر: الإنجليزية والروسية.</p>
 <p>فالعربية غير موجودة، والواجهة إنجليزية لمن يفتحها من هنا.</p>
 <p>والروسية مع الإنجليزية تعني جمهورين لا جمهورًا واحدًا، وهو ما يفسّر صغر عدد التقييمات.</p>
 <h2>الشراء</h2>
-<p>لا شراء داخلي بحسب حقل السجل.</p>
-<p>ولا يذكر السجل إعلانات، فلا نضيف ما لم يُذكر.</p>
+<p>لا شراء داخلي بحسب حقل وصف الناشر.</p>
+<p>ولا يذكر الوصف إعلانات، فلا نضيف ما لم يُذكر.</p>
 <p>ومن يلعبها لا يجد ما يشتريه، فالتقدّم كله من فهم اللوحة.</p>
 <h2>نصائح للبداية</h2>
 <p>ابحث عن القطعتين اللتين تفصل بينهما أطول مسافة قبل أن تبحث عن الجارتين، فالمساحة الطويلة تُنظّف أسرع.</p>
@@ -462,7 +462,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <div class="faq"><details><summary>كيف أزيل قطعتين؟</summary><p>انقر قطعتين متشابهتين متجاورتين أفقيًا أو رأسيًا.</p></details>
 <details><summary>هل يجب أن تكونا متلاصقتين؟</summary><p>لا، يجوز الوصل في الصف أو العمود نفسه ولو بينهما فراغ.</p></details>
 <details><summary>ما شرط الفوز؟</summary><p>تفريغ اللوحة من القطع.</p></details>
-<details><summary>هل هي ماهجونغ كلاسيكي؟</summary><p>السجل يصف وصل قطع متشابهة في صف أو عمود، لا لعبة الطبقات الكلاسيكية.</p></details>
+<details><summary>هل هي ماهجونغ كلاسيكي؟</summary><p>وصف الناشر يصف وصل قطع متشابهة في صف أو عمود، لا لعبة الطبقات الكلاسيكية.</p></details>
 <details><summary>هل فيها مشتريات؟</summary><p>لا، بلا شراء داخلي.</p></details>
 <details><summary>هل فيها عربية؟</summary><p>لا، اللغتان المعلنتان هما الإنجليزية والروسية.</p></details></div>
 <!-- writer:start -->
@@ -581,7 +581,7 @@ paint();
 if(window.matchMedia){var mq=matchMedia('(prefers-color-scheme: dark)');
 var on=function(){if(mode()==='system')document.documentElement.setAttribute('data-theme',resolve('system'))};
 if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)mq.addListener(on)}})();</script>
-<script data-fx="mute">(function(){var b=document.getElementById("muteBtn"),f=document.getElementById("gameFrame");if(!b||!f)return;var on=true;function paint(){b.setAttribute("aria-pressed",on?"false":"true");b.setAttribute("aria-label",on?"Sound":"Muted");b.setAttribute("title",on?"Sound":"Muted");var s=b.querySelector("span");if(s)s.textContent=on?"\uD83D\uDD0A":"\uD83D\uDD07";}b.addEventListener("click",function(){on=!on;paint();try{f.contentWindow.postMessage({bg:"mute",on:on},"*");}catch(e){}});paint();})();</script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Mahjong Puzzle: Tile Match", "alternateName": ["mahjong puzzle: tile match"], "url": "https://boxgames.online/ar/game/mahjong-puzzle-tile-match/", "description": "لغز وصل قطع متشابهة في صف واحد أو عمود واحد حتى تفرغ اللوحة كاملة، مع وصل يجوز عبر الفراغ، وشاشة عمودية وبلا شراء داخلي.", "inLanguage": "ar", "genre": "ألغاز وذكاء", "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Web Browser", "playMode": "SinglePlayer", "isFamilyFriendly": true, "image": ["https://boxgames.online/assets/shots/mahjong-puzzle-tile-match-1-v1.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "بوكس جيمز", "url": "https://boxgames.online/ar/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "بوكس جيمز", "item": "https://boxgames.online/ar/"}, {"@type": "ListItem", "position": 2, "name": "ألغاز وذكاء", "item": "https://boxgames.online/ar/category/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Mahjong Puzzle: Tile Match"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كيف أزيل قطعتين؟", "acceptedAnswer": {"@type": "Answer", "text": "انقر قطعتين متشابهتين متجاورتين أفقيًا أو رأسيًا."}}, {"@type": "Question", "name": "هل يجب أن تكونا متلاصقتين؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، يجوز الوصل في الصف أو العمود نفسه ولو بينهما فراغ."}}, {"@type": "Question", "name": "ما شرط الفوز؟", "acceptedAnswer": {"@type": "Answer", "text": "تفريغ اللوحة من القطع."}}, {"@type": "Question", "name": "هل هي ماهجونغ كلاسيكي؟", "acceptedAnswer": {"@type": "Answer", "text": "السجل يصف وصل قطع متشابهة في صف أو عمود، لا لعبة الطبقات الكلاسيكية."}}, {"@type": "Question", "name": "هل فيها مشتريات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، بلا شراء داخلي."}}, {"@type": "Question", "name": "هل فيها عربية؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، اللغتان المعلنتان هما الإنجليزية والروسية."}}]}]}</script>
+<script data-fx="mute">(function(){var b=document.getElementById("muteBtn"),f=document.getElementById("gameFrame");if(!b||!f)return;var on=true;function paint(){b.setAttribute("aria-pressed",on?"false":"true");b.setAttribute("aria-label",on?"Sound":"Muted");b.setAttribute("title",on?"Sound":"Muted");var s=b.querySelector("span");if(s)s.textContent=on?"\uD83D\uDD0A":"\uD83D\uDD07";}b.addEventListener("click",function(){on=!on;paint();try{f.contentWindow.postMessage({bg:"mute",on:on},"*");}catch(e){}});paint();})();</script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Mahjong Puzzle: Tile Match", "alternateName": ["mahjong puzzle: tile match"], "url": "https://boxgames.online/ar/game/mahjong-puzzle-tile-match/", "description": "لغز وصل قطع متشابهة في صف واحد أو عمود واحد حتى تفرغ اللوحة كاملة، مع وصل يجوز عبر الفراغ، وشاشة عمودية وبلا شراء داخلي.", "inLanguage": "ar", "genre": "ألغاز وذكاء", "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Web Browser", "playMode": "SinglePlayer", "isFamilyFriendly": true, "image": ["https://boxgames.online/assets/shots/mahjong-puzzle-tile-match-1-v1.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "بوكس جيمز", "url": "https://boxgames.online/ar/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "بوكس جيمز", "item": "https://boxgames.online/ar/"}, {"@type": "ListItem", "position": 2, "name": "ألغاز وذكاء", "item": "https://boxgames.online/ar/category/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Mahjong Puzzle: Tile Match"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كيف أزيل قطعتين؟", "acceptedAnswer": {"@type": "Answer", "text": "انقر قطعتين متشابهتين متجاورتين أفقيًا أو رأسيًا."}}, {"@type": "Question", "name": "هل يجب أن تكونا متلاصقتين؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، يجوز الوصل في الصف أو العمود نفسه ولو بينهما فراغ."}}, {"@type": "Question", "name": "ما شرط الفوز؟", "acceptedAnswer": {"@type": "Answer", "text": "تفريغ اللوحة من القطع."}}, {"@type": "Question", "name": "هل هي ماهجونغ كلاسيكي؟", "acceptedAnswer": {"@type": "Answer", "text": "وصف الناشر يصف وصل قطع متشابهة في صف أو عمود، لا لعبة الطبقات الكلاسيكية."}}, {"@type": "Question", "name": "هل فيها مشتريات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، بلا شراء داخلي."}}, {"@type": "Question", "name": "هل فيها عربية؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، اللغتان المعلنتان هما الإنجليزية والروسية."}}]}]}</script>
 
 
 
