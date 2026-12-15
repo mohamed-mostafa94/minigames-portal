@@ -2328,19 +2328,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "avatar-maker": {
-  "slug": "avatar-maker",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/avatar-maker/embed?sid=99N79",
-  "title": "Avatar Maker",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/avatar-maker/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:28.882Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "landmine-cube": {
   "slug": "landmine-cube",
   "cat": "puzzle",

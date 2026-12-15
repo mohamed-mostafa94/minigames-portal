@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 211,
+  "puzzle": 210,
   "shooting": 33,
   "two-player": 14,
   "arcade": 205,
@@ -9,7 +9,7 @@
   "sports": 33,
   "racing": 26,
   "strategy": 16,
-  "all": 589
+  "all": 588
  },
  "games": [
   {
@@ -382,25 +382,6 @@
     "ar": "أروميز 2026",
     "fr": "Labyrinthe des flèches 2026"
    }
-  },
-  {
-   "slug": "avatar-maker",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Avatar Maker",
-    "ar": "Avatar Maker",
-    "fr": "Avatar Maker"
-   },
-   "title": {
-    "en": "Avatar Maker",
-    "ar": "Avatar Maker",
-    "fr": "Avatar Maker"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "16"
   },
   {
    "slug": "ball-sort-puzzle-game",
