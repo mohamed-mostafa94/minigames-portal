@@ -16,28 +16,28 @@
   "120": "/assets/icons/v2/volleylat-3d-volleyball-online-120.webp"
  },
  "lede": {
-  "ar": "Volleylat: 3D Volleyball Online لعبة كرة طائرة ثلاثية الأبعاد تُلعب في المتصفح ضد لاعبين آخرين: مباراة سريعة ستة ضد ستة، والحاسوب يكمل أي مكان فارغ فتبدأ المباراة دائمًا. إرسال واستقبال وتمرير وضرب وحائط وارتماء، مع قواعد حقيقية ومواهب وقدرات. بالعربية واجهتها، وتعمل على الجهازين.",
-  "en": "Volleylat is 3D volleyball played in the browser: a quick six a side match against other people, with the computer filling any empty place so a match always starts. Serve, receive, set, spike, block and dive, with real rules, talents and abilities. Volleylat's own interface is in Arabic.",
-  "fr": "Volleylat est du volley 3D joué dans le navigateur : un match rapide six contre six contre d'autres joueurs, l'ordinateur comblant les places vides pour qu'une partie démarre toujours. Service, réception, passe, attaque, contre et plongeon, avec de vraies règles, des talents et des capacités. L'interface de Volleylat elle même est en arabe."
+  "ar": "Volleylat: 3D Volleyball Online لعبة كرة طائرة ثلاثية الأبعاد تُلعب في المتصفح ضد لاعبين آخرين: مباراة سريعة ستة ضد ستة، والحاسوب يكمل أي مكان فارغ فتبدأ المباراة دائمًا. إرسال واستقبال وتمرير وضرب وحائط وارتماء، مع قواعد حقيقية ومواهب وقدرات. واجهتها بالعربية، وتعمل على الهاتف والحاسوب.",
+  "en": "Volleylat is 3D volleyball played in the browser: a quick six a side match against other people, with the computer filling any empty place so a match always starts. Serve, receive, set, spike, block and dive, with real rules, talents and abilities. The interface itself is in Arabic.",
+  "fr": "Volleylat est du volley 3D joué dans le navigateur : un match rapide six contre six contre d'autres joueurs, l'ordinateur comblant les places vides pour qu'une partie démarre toujours. Service, réception, passe, attaque, contre et plongeon, avec de vraies règles, des talents et des capacités. L'interface elle même est en arabe."
  },
  "controls": {
   "ar": [
    "WASD للحركة، وSpace للقفز، والزر الأيسر للاستقبال على الأرض والضرب في الهواء، وE للتمرير، وQ للحائط في الهواء، وC للارتماء",
    "F للقدرة حين تمتلئ، وB لعجلة التعبيرات، والماوس للتصويب، وEsc للإيقاف، وR لإعادة الإرسال في التدريب",
    "الإرسال: نقرة لتحديد القوة ثم نقرة أخرى للرمي والضرب. وكل مفتاح قابل لإعادة التعيين، ويد التحكم مدعومة",
-   "المفاتيح كما هي عند الناشر، ولم نجرّب أيًّا منها."
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
   ],
   "en": [
    "WASD to move, Space to jump, the left button to receive on the ground and spike in the air, E to set, Q to block in the air, C to dive",
    "F for the ability when it fills, B for the expression wheel, the mouse to aim, Esc to pause, R to serve again in practice",
    "A serve takes two clicks: one to set the power and one to throw and strike. Every key can be remapped and a gamepad works",
-   "Volleylat's key list is the publisher's, and we did not try these keys"
+   "Publisher's list, and we did not try these keys"
   ],
   "fr": [
    "WASD pour se déplacer, Space pour sauter, le bouton gauche pour réceptionner au sol et attaquer en l'air, E pour la passe, Q pour le contre en l'air, C pour le plongeon",
    "F pour la capacité quand elle se remplit, B pour la roue d'expressions, la souris pour viser, Esc pour la pause, R pour resservir à l'entraînement",
    "Le service se fait en deux clics : le premier règle la puissance, le second lance et frappe. Chaque touche est réassignable et une manette fonctionne",
-   "Les touches de Volleylat viennent de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
   ]
  },
  "meta": {
@@ -122,8 +122,8 @@
    {
     "h2": "اللغة العربية",
     "p": [
-     "والقائمة تسع عشرة لغة، منها العربية (ar-EG) والإنجليزية والفرنسية والألمانية والهولندية والإسبانية والبرتغالية والإيطالية والروسية والبولندية والتركية والأوكرانية والصينية واليابانية والكورية والهندية والإندونيسية والتايلاندية والفيتنامية.",
-     "والميزة أن واجهة اللعبة نفسها عربية، فالقوائم والتعليمات تُقرأ بلغة القارئ لا بلغة أخرى."
+     "تدعم اللعبة 19 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والهولندية والإسبانية والبرتغالية والإيطالية والروسية والبولندية والتركية والأوكرانية والصينية واليابانية والكورية والهندية والإندونيسية والتايلاندية والفيتنامية.",
+     "وهذه ميزة عملية تستحق الذكر: واجهة اللعبة نفسها متاحة بالعربية، لا الصفحة التي تقرأها فقط، فالقوائم والتعليمات تظهر بلغة القارئ."
     ]
    },
    {
@@ -157,11 +157,10 @@
     ]
    },
    {
-    "h2": "خلاصة الملعب",
+    "h2": "ما يجب أن تعرفه قبل البدء",
     "p": [
-     "ستة ضد ستة، والحاسوب يكمل أي مكان فارغ فتبدأ المباراة دائمًا.",
-     "وإرسال واستقبال وتمرير وضرب وحائط وارتماء، مع قواعد حقيقية ومواهب وقدرات.",
-     "والواجهة عربية، وتعمل على الجهازين."
+     "بحسب وصف الناشر وقائمة التحكم وبيانات المتجر: القواعد الثلاث، والحركات الست، والمواهب والقدرات، والتخصيص والحساب، واللغات التسع عشرة.",
+     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر."
     ]
    }
   ],
@@ -213,14 +212,14 @@
     "h2": "Controls",
     "p": [
      "WASD to move, Space to jump, the left button to receive on the ground and spike in the air, E to set, Q to block, C to dive, F for the ability when it fills, and B for the expression wheel.",
-     "A serve takes two clicks: the first sets the power and the second throws and strikes. Every key can be remapped and a gamepad works. None of Volleylat's keys were tried."
+     "A serve takes two clicks: the first sets the power and the second throws and strikes. Every key can be remapped and a gamepad works. We did not try any of these keys."
     ]
    },
    {
     "h2": "The Arabic interface",
     "p": [
      "The game supports nineteen languages, including Arabic (ar-EG), English, French, German, Spanish, Portuguese, Russian, Turkish, Chinese, Japanese and Korean, among others.",
-     "This is worth stating plainly: the interface of Volleylat itself is available in Arabic, not only the page you are reading. The menus and instructions appear in the reader's language."
+     "This is worth stating plainly: the game's own interface is available in Arabic, not only the page you are reading. The menus and instructions appear in the reader's language."
     ]
    },
    {
@@ -301,7 +300,7 @@
     "h2": "Les commandes",
     "p": [
      "WASD pour se déplacer, Space pour sauter, le bouton gauche pour réceptionner au sol et attaquer en l'air, E pour la passe, Q pour le contre, C pour le plongeon, F pour la capacité et B pour la roue d'expressions.",
-     "Le service se fait en deux clics : le premier règle la puissance, le second lance et frappe. Chaque touche est réassignable et une manette fonctionne. Aucune des touches de Volleylat n'a été essayée."
+     "Le service se fait en deux clics : le premier règle la puissance, le second lance et frappe. Chaque touche est réassignable et une manette fonctionne. Nous n'avons essayé aucune de ces touches."
     ]
    },
    {
@@ -379,7 +378,7 @@
     "Yes, Arabic (ar-EG) is one of nineteen languages the publisher lists, and the interface itself is available in it."
    ],
    [
-    "How many players does Volleylat put in a match?",
+    "How many players in a match?",
     "Six a side, and the computer fills any empty place."
    ],
    [
@@ -391,7 +390,7 @@
     "By signing in with a Playgama account, according to the publisher."
    ],
    [
-    "Does Volleylat work on a phone?",
+    "Does it work on a phone?",
     "Yes, with a stick and buttons on the screen, and the screen is landscape only."
    ]
   ],
