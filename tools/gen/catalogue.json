@@ -8,8 +8,8 @@
   "action": 55,
   "sports": 33,
   "racing": 26,
-  "strategy": 16,
-  "all": 590
+  "strategy": 17,
+  "all": 591
  },
  "games": [
   {
@@ -10855,6 +10855,13 @@
     "ar": "رول راش",
     "fr": "Roll Rush: Ice Cream Tycoon"
    }
+  },
+  {
+   "slug": "war-tank-strategy-game",
+   "cat": "strategy",
+   "listed_in": [
+    "strategy"
+   ]
   }
  ]
 }
