@@ -1,0 +1,296 @@
+{
+ "slug": "traffic-rush-online",
+ "name": "Traffic Rush Online",
+ "publisher": "Playgama",
+ "category": "Driving",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Traffic Rush Online is 3D driving through a city's traffic: change lanes between moving cars, hold your speed, and go as far as you can without a crash, online or alone in Free Ride.",
+  "fr": "Traffic Rush Online est de la conduite 3D dans le trafic d'une ville : changez de voie entre les voitures, tenez votre vitesse, et allez le plus loin possible sans accident, en ligne ou seul en Free Ride."
+ },
+ "controls": {
+  "en": [
+   "WASD or the arrow keys to drive, on a computer",
+   "C changes the camera, and Spacebar is the handbrake",
+   "On a phone: on-screen buttons or an on-screen wheel, switchable in the settings",
+   "Publisher's list; this page is built from the record and the game's own screenshots"
+  ],
+  "fr": [
+   "WASD ou les flèches pour conduire, sur ordinateur",
+   "C change la caméra, et Espace est le frein à main",
+   "Sur téléphone : boutons à l'écran ou volant à l'écran, interchangeables dans les réglages",
+   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Traffic Rush Online: lanes and records",
+   "description": "3D city driving: change lanes between moving cars, ride three modes from online races to Free Ride, level up, expand the garage and tune the car."
+  },
+  "fr": {
+   "title": "Traffic Rush Online : voies et records",
+   "description": "Conduite 3D en ville : changez de voie entre les voitures, trois modes dont le Free Ride, montez de niveau, agrandissez le garage et personnalisez."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A 3D driving game set on the streets of a large city.",
+     "The work is lane by lane: change between moving cars, control your speed, and get through heavy traffic without a mistake.",
+     "The record files it under racing, simulation, driving, car, 3D and multiplayer, and the rating is 4.6 from 287 votes."
+    ]
+   },
+   {
+    "h2": "Three modes",
+    "p": [
+     "Traffic mode is the run itself: dodge the cars and earn more gold the further you get.",
+     "Free Ride lets you explore the city without a restriction, which is where the map is learned.",
+     "The third is online, driving with other players, and the record says friends can be invited."
+    ]
+   },
+   {
+    "h2": "How a run is scored",
+    "p": [
+     "The aim is to drive as far as possible along the highway and beat the record.",
+     "Money grows with distance, and crashing ends the run.",
+     "So the reward is proportional to risk: the longer you stay in, the more the run is worth."
+    ]
+   },
+   {
+    "h2": "The garage",
+    "p": [
+     "Money buys upgrades and new vehicles.",
+     "The car can be customised with new colours, wheels and exterior parts.",
+     "Levelling up sits beside that, and the record lists the garage as something that expands."
+    ]
+   },
+   {
+    "h2": "The driving",
+    "p": [
+     "Responsive physics, several camera views and detailed urban roads are all named in the record.",
+     "A camera change is a real decision here, since a wider view shows the next lane while a closer one shows the gap in front.",
+     "The handbrake is the other tool, and it is the one that turns a near miss into a stop rather than a crash."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "On a computer, WASD or the arrow keys drive, C changes the camera and Spacebar is the handbrake.",
+     "On a phone, on-screen buttons or an on-screen wheel are available, and the settings switch between them.",
+     "So the same run can be driven with keys, buttons or a wheel."
+    ]
+   },
+   {
+    "h2": "Screen and languages",
+    "p": [
+     "The orientation is landscape, with iOS, Android and desktop versions.",
+     "Two languages are declared, English and Russian.",
+     "The record lists no in-game purchases, so the money in the game is the money you earn by driving."
+    ]
+   },
+   {
+    "h2": "Playing with other people",
+    "p": [
+     "The online mode is the one part of the game that needs somebody else.",
+     "Friends can be invited, and the record also mentions meeting new players.",
+     "Everything else, from Free Ride to the Traffic run, works without a lobby."
+    ]
+   },
+   {
+    "h2": "What the risk costs",
+    "p": [
+     "A traffic game is decided by small margins: one lane change too early and the run ends, one too late and the car behind is already there.",
+     "That is why the record talks about calculated risks and the right moment to move.",
+     "Speed is not the skill; reading the gap is."
+    ]
+   },
+   {
+    "h2": "Tips for the first runs",
+    "p": [
+     "Take Free Ride first and learn where the lanes narrow, since the map does not change between modes.",
+     "Drive a little slower than feels right until the gaps are familiar.",
+     "Spend the first money on handling rather than on paint, and keep the handbrake for a gap that closes."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes a driving game that asks for nerve rather than a lap time.",
+     "It suits a player who enjoys a run that ends in one mistake, and who wants to try again immediately.",
+     "It does not suit a player who wants a circuit, a story or a serious simulation."
+    ]
+   },
+   {
+    "h2": "Where this page comes from",
+    "p": [
+     "The facts here follow the game's Playgama record, which carries the description, the mode list, the control list, the language list and the rating.",
+     "The screenshots on the game's page supplied the look of it.",
+     "No run was driven before this page was written."
+    ]
+   },
+   {
+    "h2": "Why the record says calculated",
+    "p": [
+     "A highway run is a series of small bets, and the record's advice is to take them deliberately rather than on reflex.",
+     "The moment to move is when the gap behind is bigger than the gap ahead, which is a rule you learn by crashing a few times.",
+     "That is what makes the game a run rather than a race: there is nobody to beat but the distance."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un jeu de conduite en 3D installé dans les rues d'une grande ville.",
+     "Le travail se fait voie par voie : changer entre les voitures en mouvement, tenir sa vitesse, et traverser un trafic dense sans faute.",
+     "Le dossier le classe en course, simulation, conduite, voiture, 3D et multijoueur, et la note est de 4,6 sur 287 votes."
+    ]
+   },
+   {
+    "h2": "Trois modes",
+    "p": [
+     "Le mode Traffic est la course elle-même : esquiver les voitures et gagner plus d'or à mesure qu'on avance.",
+     "Le Free Ride laisse explorer la ville sans contrainte, et c'est là que la carte s'apprend.",
+     "Le troisième est en ligne, avec d'autres joueurs, et le dossier indique que des amis peuvent être invités."
+    ]
+   },
+   {
+    "h2": "Comment se compte une course",
+    "p": [
+     "Le but est de rouler le plus loin possible sur l'autoroute et de battre le record.",
+     "L'argent grandit avec la distance, et un accident termine la course.",
+     "La récompense est donc proportionnelle au risque : plus on reste, plus la course vaut."
+    ]
+   },
+   {
+    "h2": "Le garage",
+    "p": [
+     "L'argent achète des améliorations et de nouveaux véhicules.",
+     "La voiture se personnalise avec de nouvelles couleurs, des jantes et des pièces extérieures.",
+     "Le passage de niveau vient à côté, et le dossier présente le garage comme quelque chose qui s'agrandit."
+    ]
+   },
+   {
+    "h2": "La conduite",
+    "p": [
+     "Une physique réactive, plusieurs vues de caméra et des routes urbaines détaillées sont nommées au dossier.",
+     "Changer de caméra est ici une vraie décision, une vue large montrant la voie suivante et une vue proche l'écart devant.",
+     "Le frein à main est l'autre outil, et c'est lui qui transforme un frôlement en arrêt plutôt qu'en accident."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Sur ordinateur, WASD ou les flèches conduisent, C change la caméra et Espace est le frein à main.",
+     "Sur téléphone, des boutons à l'écran ou un volant à l'écran sont disponibles, et les réglages passent de l'un à l'autre.",
+     "La même course se conduit donc aux touches, aux boutons ou au volant."
+    ]
+   },
+   {
+    "h2": "Écran et langues",
+    "p": [
+     "L'orientation est le paysage, avec des versions iOS, Android et ordinateur.",
+     "Deux langues sont déclarées, l'anglais et le russe.",
+     "Le dossier ne liste aucun achat intégré, l'argent du jeu est donc celui que la conduite rapporte."
+    ]
+   },
+   {
+    "h2": "Jouer avec d'autres",
+    "p": [
+     "Le mode en ligne est la seule partie du jeu qui demande quelqu'un d'autre.",
+     "Des amis peuvent être invités, et le dossier mentionne aussi la rencontre de nouveaux joueurs.",
+     "Tout le reste, du Free Ride à la course Traffic, fonctionne sans salle d'attente."
+    ]
+   },
+   {
+    "h2": "Ce que coûte le risque",
+    "p": [
+     "Un jeu de trafic se décide à de petites marges : un changement de voie trop tôt et la course s'arrête, trop tard et la voiture derrière est déjà là.",
+     "C'est pourquoi le dossier parle de risques calculés et du bon moment pour bouger.",
+     "La vitesse n'est pas la compétence, c'est la lecture de l'écart qui l'est."
+    ]
+   },
+   {
+    "h2": "Conseils pour les premières courses",
+    "p": [
+     "Prenez le Free Ride d'abord et apprenez où les voies se resserrent, la carte ne changeant pas d'un mode à l'autre.",
+     "Roulez un peu plus lentement que l'envie ne le dit jusqu'à ce que les écarts deviennent familiers.",
+     "Dépensez le premier argent dans la tenue de route plutôt que dans la peinture, et gardez le frein à main pour un écart qui se referme."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime un jeu de conduite qui demande du nerf plutôt qu'un temps au tour.",
+     "Cela convient à qui aime une course qui finit sur une erreur, et qui veut réessayer tout de suite.",
+     "Pas à qui cherche un circuit, une histoire ou une simulation sérieuse."
+    ]
+   },
+   {
+    "h2": "D'où vient cette page",
+    "p": [
+     "Les faits ici suivent le dossier Playgama du jeu, qui porte la description, la liste des modes, la liste des commandes, la liste des langues et la note.",
+     "Les captures de la page du jeu ont fourni son allure.",
+     "Aucune course n'a été conduite avant d'écrire cette page."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What are the modes?",
+    "Traffic, Free Ride, and an online mode with other players."
+   ],
+   [
+    "How do I earn money?",
+    "By driving further without crashing, and Traffic mode pays more gold."
+   ],
+   [
+    "What can I buy?",
+    "Upgrades, new vehicles, and colours, wheels and exterior parts for the car."
+   ],
+   [
+    "What is the rating?",
+    "4.6 from 287 votes in the Playgama record."
+   ],
+   [
+    "Who made it?",
+    "102SQUAD is the developer named in the record."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No, the two languages declared are English and Russian."
+   ]
+  ],
+  "fr": [
+   [
+    "Quels modes ?",
+    "Traffic, Free Ride, et un mode en ligne avec d'autres joueurs."
+   ],
+   [
+    "Comment gagner de l'argent ?",
+    "En roulant plus loin sans accident, et le mode Traffic rapporte plus d'or."
+   ],
+   [
+    "Que peut-on acheter ?",
+    "Des améliorations, de nouveaux véhicules, et couleurs, jantes et pièces extérieures."
+   ],
+   [
+    "Quelle note ?",
+    "4,6 sur 287 votes au dossier Playgama."
+   ],
+   [
+    "Qui l'a fait ?",
+    "102SQUAD est le développeur nommé au dossier."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non, les deux langues déclarées sont l'anglais et le russe."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for traffic-rush-online, from the Playgama record at https://playgama.com/api/v1/games/traffic-rush-online (id 125196): landscape, platforms ios/android/desktop, en-US and ru-RU, hasInAppPurchases false, rating 4.6 from 287, developer 102SQUAD, categories racing/simulation/3d/car/multiplayer/driving. Facts from description (3D city driving, lane changes between moving cars, three modes: online, Free Ride, Traffic with more gold, levelling, garage, colours/wheels/exterior parts, responsive physics, camera views, detailed roads) and how_to_play_text (drive as far as possible, beat the record, money for upgrades and vehicles, online mode with friends, PC WASD/arrows, C camera, Space handbrake, mobile on-screen buttons or wheel switchable in settings). Art checked: cars on a city highway, no people."
+}
