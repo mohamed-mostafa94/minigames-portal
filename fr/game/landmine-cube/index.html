@@ -421,7 +421,26 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <details><summary>Combien y a-t-il de niveaux ?</summary><p>Vingt et un, comme l'indique la page GamePix.</p></details>
 <details><summary>Fonctionne-t-il sur téléphone ?</summary><p>Oui. La page dit qu'il tourne dans le navigateur sur ordinateur et téléphone, et l'orientation est portrait.</p></details>
 </div>
-<div class="b2-fx" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div><b>Catégorie</b><span>Réflexion</span></div><div><b>Plateforme</b><span>Navigateur – mobile et ordinateur</span></div></div></main><footer class="foot">
+<div class="b2-fx" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div><b>Catégorie</b><span>Réflexion</span></div><div><b>Plateforme</b><span>Navigateur – mobile et ordinateur</span></div></div><!-- embed-block:start -->
+<style>
+#embed-block{margin:34px 0 0;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+#embed-block h2.sec{margin:0 0 8px}
+#embed-block p{color:var(--dim);font-size:14.5px;margin:0 0 12px}
+#embed-block textarea{width:100%;box-sizing:border-box;min-height:96px;padding:12px;border-radius:12px;
+  border:1px solid var(--line);background:var(--bg);color:var(--txt);font:12.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;
+  direction:ltr;text-align:left;resize:vertical}
+#embed-block .embed-copy{margin-top:10px}
+</style>
+<section id="embed-block">
+<h2 class="sec">Intégrez Landmine Cube sur votre site</h2>
+<p>Gratuit pour les sites personnels et non commerciaux. Copiez le code, collez-le dans votre page et gardez le lien de crédit sous le jeu. Le jeu reste servi par Box Games, rien à installer.</p>
+<textarea id="embed-code" readonly spellcheck="false" aria-label="Intégrez Landmine Cube sur votre site">&lt;iframe src=&quot;https://boxgames.online/fr/embed/landmine-cube/&quot; width=&quot;600&quot; height=&quot;800&quot; style=&quot;max-width:100%;border:0;border-radius:14px&quot; loading=&quot;lazy&quot; allow=&quot;fullscreen; autoplay; gamepad; clipboard-write&quot; allowfullscreen title=&quot;Landmine Cube - Box Games&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;a href=&quot;https://boxgames.online/fr/game/landmine-cube/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Landmine Cube&lt;/a&gt; sur Box Games&lt;/p&gt;</textarea>
+<button type="button" class="bar-btn embed-copy" data-copied="Copié" onclick="var t=document.getElementById('embed-code');t.select();t.setSelectionRange(0,t.value.length);try{navigator.clipboard.writeText(t.value)}catch(e){try{document.execCommand('copy')}catch(e2){}};var o=this.textContent;this.textContent=this.dataset.copied;var b=this;setTimeout(function(){b.textContent=o},1600);">Copier le code</button>
+<p class="embed-more" style="margin:10px 0 0;font-size:13.5px"><a href="/fr/embed/">Le code des autres jeux</a></p>
+</section>
+<!-- embed-block:end -->
+</main><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>

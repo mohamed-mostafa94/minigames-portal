@@ -36,7 +36,7 @@ SITEMAPS = ("sitemap-games.xml", "sitemap-categories.xml", "sitemap-pages.xml")
 
 # The site's own sections, one directory each, in every language. A new section is added here
 # in the same commit that adds the page.
-STATIC_PAGES = ("", "faq", "about", "privacy", "terms")
+STATIC_PAGES = ("", "faq", "about", "privacy", "terms", "embed")
 
 GAME_HREF = re.compile(r'href="(?:https://boxgames\.online)?/game/([a-z0-9-]+)/"')
 ROBOTS = re.compile(r'<meta name="robots" content="([^"]*)"')

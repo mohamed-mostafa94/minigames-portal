@@ -435,7 +435,26 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <details><summary>Is a best score saved?</summary><p>I saw no best-score panel and no earlier record in my session. The big number at the top of the playfield is the score of the current round only, and it returns to zero after every hit.</p></details>
 <details><summary>Does it work on a phone?</summary><p>Yes. The tall narrow playfield and the drag control suit a phone screen. If you play on a computer, enlarge the screen with the button at the top left of the frame.</p></details>
 </div>
-</div> <!-- writer:end --> </main><footer class="foot">
+</div> <!-- writer:end --> <!-- embed-block:start -->
+<style>
+#embed-block{margin:34px 0 0;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+#embed-block h2.sec{margin:0 0 8px}
+#embed-block p{color:var(--dim);font-size:14.5px;margin:0 0 12px}
+#embed-block textarea{width:100%;box-sizing:border-box;min-height:96px;padding:12px;border-radius:12px;
+  border:1px solid var(--line);background:var(--bg);color:var(--txt);font:12.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;
+  direction:ltr;text-align:left;resize:vertical}
+#embed-block .embed-copy{margin-top:10px}
+</style>
+<section id="embed-block">
+<h2 class="sec">Embed Battle Space on your site</h2>
+<p>Free for personal and non-commercial sites. Copy the code, paste it into your page and keep the credit link under the game. The game keeps running from Box Games, nothing to install.</p>
+<textarea id="embed-code" readonly spellcheck="false" aria-label="Embed Battle Space on your site">&lt;iframe src=&quot;https://boxgames.online/embed/battle-space/&quot; width=&quot;600&quot; height=&quot;800&quot; style=&quot;max-width:100%;border:0;border-radius:14px&quot; loading=&quot;lazy&quot; allow=&quot;fullscreen; autoplay; gamepad; clipboard-write&quot; allowfullscreen title=&quot;Battle Space - Box Games&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;a href=&quot;https://boxgames.online/game/battle-space/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Battle Space&lt;/a&gt; on Box Games&lt;/p&gt;</textarea>
+<button type="button" class="bar-btn embed-copy" data-copied="Copied" onclick="var t=document.getElementById('embed-code');t.select();t.setSelectionRange(0,t.value.length);try{navigator.clipboard.writeText(t.value)}catch(e){try{document.execCommand('copy')}catch(e2){}};var o=this.textContent;this.textContent=this.dataset.copied;var b=this;setTimeout(function(){b.textContent=o},1600);">Copy code</button>
+<p class="embed-more" style="margin:10px 0 0;font-size:13.5px"><a href="/embed/">Code for the other games</a></p>
+</section>
+<!-- embed-block:end -->
+</main><footer class="foot">
   <div class="foot-cols">
     <div>
       <p class="foot-brand">Box Games</p>
