@@ -11,6 +11,7 @@ Images are /assets/play/<slug>-<tag>-v1.webp, width 800 height 600. Idempotent: 
 whose src is already in the page is skipped, so a rerun never doubles a capture.
 """
 import json, pathlib, re, sys
+import article_block
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = {'en': 'game', 'ar': 'ar/game', 'fr': 'fr/game'}
@@ -29,10 +30,10 @@ def main():
     for lang, entries in spec.items():
         p = ROOT / OUT[lang] / slug / 'index.html'
         s = p.read_text(encoding='utf-8')
-        m = re.search(r'(?s)<div class="article">(.*?)</div>\s*(?=<div class="faq")', s)
-        if not m:
+        art = article_block.extract(s)
+        if not art:
             sys.exit('%s/%s: no article block' % (slug, lang))
-        parts = re.split(r'(?=<h2>)', m.group(1))
+        parts = re.split(r'(?=<h2>)', art)
         out = parts[0]
         added = 0
         for i, chunk in enumerate(parts[1:]):

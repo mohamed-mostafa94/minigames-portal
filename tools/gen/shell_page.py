@@ -10,6 +10,7 @@ result is asserted: no trace of the donor, and every referenced asset must exist
 """
 
 import json, re, sys, pathlib, glob, html
+import article_block
 from category_display import category_label
 from og_cards import fix as share_tags
 from urllib.parse import quote, unquote
@@ -46,7 +47,9 @@ def build(slug, lang, dest_root, row=None, source=None):
     brand = 'بوكس جيمز' if lang == 'ar' else 'Box Games'
     h1 = grab(r'<h1[^>]*>(.*?)</h1>', old, 'h1').group(1)
     lede = grab(r'<p class="(?:lede|b2-glede)">(.*?)</p>', old, 'lede').group(1)
-    article = grab(r'<div class="article">(.*?)</div>\s*(?=<div class="faq")', old, 'article').group(1)
+    article = article_block.extract(old)
+    if article is None:
+        raise SystemExit('no article block')
     faq = grab(r'<div class="faq">(.*?</details>)', old, 'faq').group(1)
     title = grab(r'<title>(.*?)</title>', old, 'title').group(1)
     desc = grab(r'<meta name="description" content="([^"]*)"', old, 'description').group(1)
@@ -231,8 +234,9 @@ def build(slug, lang, dest_root, row=None, source=None):
     if s.count('class="article"') != 1 or s.count('class="faq"') != 1:
         raise SystemExit('%s/%s: %d article / %d faq blocks, expected 1 each'
                          % (slug, lang, s.count('class="article"'), s.count('class="faq"')))
-    shell_art = grab(r'<div class="article">(.*?)</div>\s*(?=<div class="faq")',
-                     SHELL[lang].read_text(encoding='utf-8'), 'shell article').group(1)
+    shell_art = article_block.extract(SHELL[lang].read_text(encoding='utf-8'))
+    if shell_art is None:
+        raise SystemExit('shell article missing')
     shell_words = re.findall(r'\S+', re.sub(r'<[^>]+>', ' ', shell_art))
     shingles = {' '.join(shell_words[i:i + 8]) for i in range(0, max(0, len(shell_words) - 8), 4)}
     plain = ' '.join(re.findall(r'\S+', re.sub(r'<[^>]+>', ' ', s)))
