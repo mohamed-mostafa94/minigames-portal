@@ -11,8 +11,8 @@
   "two-player"
  ],
  "counts": {
-  "published": 571,
-  "available": 27,
+  "published": 572,
+  "available": 26,
   "rejected": 26,
   "removed": 23,
   "controls-unverified-by-tooling": 2
@@ -112,15 +112,14 @@
    "slug": "hatch-or-steal-online",
    "title": "Hatch or Steal: Online",
    "category": "action",
-   "status": "available",
+   "status": "published",
    "assigned_to": null,
    "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
+   "tested_at": "2026-12-15",
+   "tested_by": "play_tests.json: plays (provider embed, cloud browser)",
+   "input": "keyboard and mouse",
+   "published_at": "2026-12-15",
+   "note": "Play verified 2026-12-15 in the cloud browser on the provider embed: reached the farm arena online, HUD live, character and camera moved.",
    "provider_id": "127103",
    "embed": "https://playgama.com/export/game/hatch-or-steal-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
    "source": "playgama"

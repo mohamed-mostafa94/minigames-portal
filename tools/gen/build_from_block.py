@@ -39,6 +39,15 @@ EMBED_SEC = {"en": "Embed %s on your site", "ar": "ضمّن %s في موقعك",
              "fr": "Intégrez %s sur votre site"}
 
 
+def _players_label(b):
+    ps = b.get('player_size') or []
+    if isinstance(ps, (list, tuple)) and len(ps) == 2 and ps[0] != ps[1]:
+        return '%d\u2013%d' % (ps[0], ps[1])
+    if isinstance(ps, (list, tuple)) and ps:
+        return str(ps[0])
+    return '1'
+
+
 def _display_name(slug, lang):
     global CATALOGUE
     if CATALOGUE is None:
@@ -383,8 +392,11 @@ def build(slug, lang, dest_root):
     _alt_tail = (b.get('lede') or {}).get(lang) or ''
     _alt_tail = re.split(r'(?<=[.!؟])\s', _alt_tail.strip())[0][:120].strip()
     _shot_rel = _og.replace(BASE, depth) if _og else ''
-    _cap = {'en': '%s, a screenshot from the game', 'ar': '%s، لقطة من اللعبة',
-            'fr': '%s, une capture du jeu'}[lang] % name
+    if (b.get('figure') or {}).get('path'):
+        _shot_rel = depth + b['figure']['path'].lstrip('/')
+    _capmap = {'en': '%s, cover image from the publisher', 'ar': '%s، صورة الغلاف من الناشر',
+               'fr': '%s, image de couverture de l\'éditeur'}
+    _cap = ((b.get('figure_caption') or {}).get(lang) or _capmap[lang]) % name
     # FIGURE is module state that survives page to page, so a page with no picture must clear it
     # explicitly or it inherits the previous page's figure.
     if _og:
@@ -437,8 +449,10 @@ def build(slug, lang, dest_root):
 
     # ---- the five fact cells: category, platform, orientation, price, publisher
     plat = b.get('platform') or ''
-    plat_cell = {'en': plat, 'ar': {'Computer': 'حاسوب', 'Phone and computer': 'هاتف وحاسوب'}.get(plat, plat),
-                 'fr': {'Computer': 'Ordinateur', 'Phone and computer': 'Téléphone et ordinateur'}.get(plat, plat)}[lang] if plat else PLAT[lang]
+    _platmap = {'en': {'computer': 'Desktop', 'Computer': 'Desktop', 'Phone and computer': 'Desktop and mobile'},
+                'ar': {'computer': 'سطح المكتب', 'Computer': 'سطح المكتب', 'Phone and computer': 'سطح المكتب والهاتف'},
+                'fr': {'computer': 'Ordinateur de bureau', 'Computer': 'Ordinateur de bureau', 'Phone and computer': 'Ordinateur et téléphone'}}
+    plat_cell = _platmap[lang].get(plat, plat) if plat else PLAT[lang]
     cells = [cat, plat_cell, ORIENT[lang], PRICE[lang], b.get('developer') or b['publisher']]
     tds = list(re.finditer(r'(<td style="[^"]*">)(.*?)(</td>)', s))
     if len(tds) != 5:
@@ -454,10 +468,10 @@ def build(slug, lang, dest_root):
     _wide = ' style="grid-column:1/-1"' if len(_short.split()) > 10 else ''
     strip = ('<div class="b2-fx" style="grid-template-columns:repeat(4,minmax(0,1fr))">'
              '<div><b>%s</b><span>%s</span></div>'
-             '<div><b>%s</b><span>1</span></div>'
+             '<div><b>%s</b><span>%s</span></div>'
              '<div><b>%s</b><span>%s</span></div>'
              '<div%s><b>%s</b><span>%s</span></div></div>'
-             % (LBL[lang]['category'], cat, LBL[lang]['players'], LBL[lang]['platform'], plat_cell,
+             % (LBL[lang]['category'], cat, LBL[lang]['players'], _players_label(b), LBL[lang]['platform'], plat_cell,
                 _wide, LBL[lang]['controls'], _short))
     s = re.sub(r'(?s)<div class="b2-fx"[^>]*>.*?</div></div>', lambda m: strip, s, count=1)
 

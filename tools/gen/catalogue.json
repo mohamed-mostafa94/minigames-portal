@@ -5,11 +5,11 @@
   "shooting": 33,
   "two-player": 14,
   "arcade": 204,
-  "action": 54,
+  "action": 55,
   "sports": 33,
   "racing": 26,
   "strategy": 16,
-  "all": 585
+  "all": 586
  },
  "games": [
   {
@@ -10764,6 +10764,24 @@
     "en": "Tile Pop : Block Blast",
     "ar": "Tile Pop : Block Blast",
     "fr": "Tile Pop : Block Blast"
+   }
+  },
+  {
+   "slug": "hatch-or-steal-online",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Hatch or Steal: Online - Play Free in Your Browser",
+    "ar": "هاتش أور ستيل أونلاين - العب مجانًا في المتصفح",
+    "fr": "Hatch or Steal: Online - Jouez gratuitement dans le navigateur"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Hatch or Steal: Online",
+    "ar": "Hatch or Steal: Online",
+    "fr": "Hatch or Steal: Online"
    }
   }
  ]
