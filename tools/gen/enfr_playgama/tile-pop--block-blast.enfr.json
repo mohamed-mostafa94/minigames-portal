@@ -1,0 +1,343 @@
+{
+ "slug": "tile-pop--block-blast",
+ "name": "Tile Pop: Block Blast",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Tile Pop: Block Blast is a block puzzle: drag three pieces from the bottom of the screen onto the grid, complete rows and columns to clear them, and every placement either opens space or closes it.",
+  "fr": "Tile Pop: Block Blast est un puzzle de blocs : glissez trois pièces depuis le bas de l'écran sur la grille, complétez des lignes et des colonnes pour les vider, et chaque pose ouvre ou ferme de la place."
+ },
+ "controls": {
+  "en": [
+   "On a computer: press a piece, hold the left button, drag it onto the grid and drop it",
+   "On a phone: touch a piece, hold, drag it with a finger and drop it on free cells",
+   "Three pieces are offered at a time, and no new set appears until all three are placed",
+   "Publisher's list; this page is built from the record and the game's own screenshots"
+  ],
+  "fr": [
+   "Sur ordinateur : appuyez sur une pièce, maintenez le bouton gauche, glissez-la sur la grille et déposez",
+   "Sur téléphone : touchez une pièce, maintenez, glissez-la au doigt et déposez-la sur des cases libres",
+   "Trois pièces sont proposées à la fois, et aucune nouvelle série n'apparaît avant que les trois soient posées",
+   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Tile Pop: drag blocks, clear rows",
+   "description": "A block puzzle: drag three pieces onto the grid, clear rows and columns, with a classic mode and an adventure full of obstacles, and no clock."
+  },
+  "fr": {
+   "title": "Tile Pop : glisser les blocs",
+   "description": "Puzzle de blocs : glissez trois pièces sur la grille, videz lignes et colonnes, avec un mode classique et une aventure à obstacles, sans horloge."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A block puzzle on a grid, where the aim is to complete rows and columns and free the space back up.",
+     "Play is calm, but every placement counts: what you set down either narrows your room or opens it.",
+     "The store files it under puzzles and block games."
+    ]
+   },
+   {
+    "h2": "The base rule",
+    "p": [
+     "You are given three pieces at a time and set them down one after another on the grid.",
+     "A finished row or column is deleted and its space clears, so the board changes shape as you go.",
+     "The round ends when none of the three pieces fits anywhere, so look at all three together before placing the first, since it decides the fate of the other two."
+    ]
+   },
+   {
+    "h2": "Classic mode",
+    "p": [
+     "Endless play with a single aim: beat the best score you have recorded.",
+     "The publisher calls it easy to learn and hard to master, which is an accurate description of the genre.",
+     "This is where planning shows its worth, because every piece is placed with the next two in mind."
+    ]
+   },
+   {
+    "h2": "Adventure and obstacles",
+    "p": [
+     "Adventure puts random obstacles on the board, and each one has its own logic.",
+     "The publisher names frozen ice, branches, spider webs, stones, chains, mud, crystals and spoiled cells.",
+     "Each obstacle needs its own approach, so the same solution does not serve twice."
+    ]
+   },
+   {
+    "h2": "Changing events",
+    "p": [
+     "The publisher mentions changing challenge events that make each round different from the one before.",
+     "That gives the mode a longer life, because the board does not repeat itself the same way.",
+     "A returning player meets an obstacle they have not tried yet, and a single round can hold more than one surprise."
+    ]
+   },
+   {
+    "h2": "The look",
+    "p": [
+     "The blocks are drawn in clear colours, with smooth movement and sound effects.",
+     "The look is functional here: telling pieces apart by colour is what allows quick planning."
+    ]
+   },
+   {
+    "h2": "Playing without a connection",
+    "p": [
+     "The game runs without the internet, according to the publisher, which suits a player on public transport.",
+     "It depends on no server and on no other players, so the whole round sits on your device."
+    ]
+   },
+   {
+    "h2": "Language and screen",
+    "p": [
+     "One language is declared, English, and there is no Arabic interface.",
+     "There is little text, so the rules come across from the board itself.",
+     "Android, iOS and desktop are listed, and both orientations are accepted; upright suits a phone, because a thumb drag needs a short distance."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The store field lists no in-game purchases.",
+     "Pieces and boards are part of play, and nothing is sold to skip a round."
+    ]
+   },
+   {
+    "h2": "Dealing with an obstacle",
+    "p": [
+     "First decide whether the obstacle is fixed or disappears after a few moves.",
+     "Then plan around it rather than over it, since trying to cover it usually squeezes the space further.",
+     "A player who understands an obstacle's logic at the first look saves themselves a replay, and if it moves, wait for its cycle instead of spending a piece to test it."
+    ]
+   },
+   {
+    "h2": "The difference between the two modes",
+    "p": [
+     "Classic tests you against an empty board alone: you, the pieces and the space.",
+     "Adventure adds something else, an obstacle that blocks part of the grid.",
+     "The challenge therefore moves from planning to coping with a limit you did not choose."
+    ]
+   },
+   {
+    "h2": "Short sitting or long",
+    "p": [
+     "A round ends when the board fills, not after a set number of moves.",
+     "A short sitting can be one round and a long one ten in a row.",
+     "Nothing pushes you to continue except the wish to beat your own score."
+    ]
+   },
+   {
+    "h2": "Why the genre calms",
+    "p": [
+     "Playing without a clock means a long think is allowed, which lowers the tension.",
+     "Coloured blocks give an instant visual reward with every row deleted.",
+     "That is why the genre is described as relaxation rather than competition."
+    ]
+   },
+   {
+    "h2": "Tips for the first board",
+    "p": [
+     "Do not fill the middle first, since the middle is the room big pieces need.",
+     "Clear one whole row rather than half of two columns.",
+     "If a piece no longer fits, the mistake was made in the two placements before it, not in that moment."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes calm block puzzles solved by planning.",
+     "It suits a short round on a phone with no time pressure.",
+     "It does not suit a player who wants a story, direct competition or movement."
+    ]
+   },
+   {
+    "h2": "Where this page comes from",
+    "p": [
+     "What is written here comes from the publisher's description and the screenshots on the game's page.",
+     "The record lists the obstacle types and the two modes, and it describes the drag for each device."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un puzzle de blocs sur une grille, dont le but est de compléter des lignes et des colonnes pour libérer la place.",
+     "Le jeu est calme, mais chaque pose compte : ce que vous déposez rétrécit votre espace ou l'ouvre.",
+     "Le magasin le classe en puzzle et en jeu de blocs."
+    ]
+   },
+   {
+    "h2": "La règle de base",
+    "p": [
+     "On reçoit trois pièces à la fois et on les pose l'une après l'autre sur la grille.",
+     "Une ligne ou une colonne complétée est supprimée et sa place se libère, le plateau change donc de forme au fil du jeu.",
+     "La manche se termine quand aucune des trois pièces ne trouve de place : regardez les trois ensemble avant de poser la première, car elle décide du sort des deux autres."
+    ]
+   },
+   {
+    "h2": "Le mode classique",
+    "p": [
+     "Un jeu sans fin avec un seul but : battre votre meilleur score enregistré.",
+     "L'éditeur le dit facile à apprendre et difficile à maîtriser, ce qui décrit bien le genre.",
+     "C'est là que la planification montre sa valeur, chaque pièce étant posée en pensant aux deux suivantes."
+    ]
+   },
+   {
+    "h2": "L'aventure et les obstacles",
+    "p": [
+     "L'aventure place des obstacles aléatoires sur le plateau, et chacun a sa propre logique.",
+     "L'éditeur nomme la glace gelée, les branches, les toiles d'araignée, les pierres, les chaînes, la boue, les cristaux et les cellules abîmées.",
+     "Chaque obstacle demande une manière à lui, la même solution ne servant pas deux fois."
+    ]
+   },
+   {
+    "h2": "Des événements changeants",
+    "p": [
+     "L'éditeur mentionne des événements de défi changeants qui rendent chaque manche différente de la précédente.",
+     "Cela donne au mode une vie plus longue, le plateau ne se répétant pas de la même façon.",
+     "Qui revient rencontre un obstacle qu'il n'a pas encore essayé, et une même manche peut contenir plus d'une surprise."
+    ]
+   },
+   {
+    "h2": "L'allure",
+    "p": [
+     "Les blocs sont dessinés en couleurs nettes, avec des mouvements doux et des effets sonores.",
+     "L'allure est ici fonctionnelle : distinguer les pièces par leur couleur est ce qui permet de planifier vite."
+    ]
+   },
+   {
+    "h2": "Jouer sans connexion",
+    "p": [
+     "Le jeu tourne sans internet selon l'éditeur, ce qui convient à qui joue dans les transports.",
+     "Il ne dépend d'aucun serveur ni d'aucun autre joueur, toute la manche tient donc sur votre appareil."
+    ]
+   },
+   {
+    "h2": "Langue et écran",
+    "p": [
+     "Une seule langue est déclarée, l'anglais, et il n'y a pas d'interface arabe.",
+     "Il y a peu de texte, les règles se lisent donc sur le plateau lui-même.",
+     "Android, iOS et ordinateur sont listés, et les deux orientations sont acceptées ; le vertical convient au téléphone, un glissement au pouce demandant une courte distance."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le champ du magasin ne liste aucun achat intégré.",
+     "Les pièces et les plateaux font partie du jeu, et rien ne s'achète pour sauter une manche."
+    ]
+   },
+   {
+    "h2": "Face à un obstacle",
+    "p": [
+     "Décidez d'abord si l'obstacle est fixe ou s'il disparaît après quelques coups.",
+     "Ensuite, planifiez autour de lui plutôt que dessus, tenter de le couvrir serre en général l'espace davantage.",
+     "Qui comprend la logique d'un obstacle au premier regard s'épargne une reprise, et s'il se déplace, attendez son cycle au lieu de dépenser une pièce pour l'essayer."
+    ]
+   },
+   {
+    "h2": "La différence entre les deux modes",
+    "p": [
+     "Le classique vous teste face à un plateau vide : vous, les pièces et l'espace.",
+     "L'aventure ajoute autre chose, un obstacle qui bloque une partie de la grille.",
+     "Le défi passe donc de la planification à la gestion d'une limite que vous n'avez pas choisie."
+    ]
+   },
+   {
+    "h2": "Séance courte ou longue",
+    "p": [
+     "Une manche se termine quand le plateau se remplit, non après un nombre fixe de coups.",
+     "Une courte séance peut être une manche, une longue en aligne dix.",
+     "Rien ne vous pousse à continuer sinon l'envie de battre votre score."
+    ]
+   },
+   {
+    "h2": "Pourquoi le genre apaise",
+    "p": [
+     "Jouer sans horloge permet une longue réflexion, ce qui baisse la tension.",
+     "Les blocs colorés donnent une récompense visuelle immédiate à chaque ligne supprimée."
+    ]
+   },
+   {
+    "h2": "Conseils pour le premier plateau",
+    "p": [
+     "Ne remplissez pas le centre d'abord, le centre étant la place dont les grosses pièces ont besoin.",
+     "Videz une ligne entière plutôt que la moitié de deux colonnes.",
+     "Si une pièce ne rentre plus, l'erreur date des deux poses précédentes, pas de cet instant."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime les puzzles de blocs calmes, résolus par la planification.",
+     "Cela convient à une courte manche sur téléphone sans pression de temps.",
+     "Pas à qui cherche une histoire, une compétition directe ou du mouvement."
+    ]
+   },
+   {
+    "h2": "D'où vient cette page",
+    "p": [
+     "Ce qui est écrit ici vient de la description de l'éditeur et des captures de la page du jeu.",
+     "Le dossier liste les types d'obstacles et les deux modes, et il décrit le glissement pour chaque appareil."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "Drag one of the three pieces onto the grid and drop it, then complete rows and columns to free space."
+   ],
+   [
+    "What happens when the board fills?",
+    "If no place is left for any of the three pieces, the round ends."
+   ],
+   [
+    "Is there a clock?",
+    "No, the publisher describes play with no time limit."
+   ],
+   [
+    "What obstacles are there?",
+    "Ice, branches, spider webs, stones, chains, mud, crystals and spoiled cells, as the publisher lists them."
+   ],
+   [
+    "Does it cost anything?",
+    "No, the store field lists no purchases inside it."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, on both phone systems and on a computer, in either orientation."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment joue-t-on ?",
+    "Glissez une des trois pièces sur la grille et déposez-la, puis complétez lignes et colonnes pour libérer de la place."
+   ],
+   [
+    "Que se passe-t-il quand le plateau se remplit ?",
+    "S'il ne reste aucune place pour une des trois pièces, la manche se termine."
+   ],
+   [
+    "Y a-t-il une horloge ?",
+    "Non, l'éditeur décrit un jeu sans limite de temps."
+   ],
+   [
+    "Quels obstacles ?",
+    "Glace, branches, toiles d'araignée, pierres, chaînes, boue, cristaux et cellules abîmées, selon la liste de l'éditeur."
+   ],
+   [
+    "Le jeu coûte-t-il quelque chose ?",
+    "Non, le champ du magasin ne liste aucun achat."
+   ],
+   [
+    "Tourne-t-il sur téléphone ?",
+    "Oui, sur les deux systèmes de téléphone et sur ordinateur, dans les deux orientations."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for tile-pop--block-blast. Facts mirror the Arabic block at tools/gen/ar_playgama/tile-pop--block-blast.ar.json, from the Playgama catalogue record: block puzzle, three pieces offered at a time, drag onto the grid, complete rows and columns, round ends when no piece fits, classic mode (beat your high score) and adventure mode with random obstacles (frozen ice, branches, spider webs, stones, chains, mud, crystals, spoiled cells), changing challenge events, smooth animation and sound, works offline, English only, no in-game purchases, Android/iOS/Desktop, both orientations. The Arabic 'what we tried and did not' section was reworded as 'Where this page comes from'. Art checked: coloured blocks and a grid with a hand cursor, no people."
+}
