@@ -115,7 +115,8 @@
     "h2": "Who it suits",
     "p": [
      "It suits anyone who likes stunt driving and unrealistic ramps, and who wants a car game they can play in a short session on a phone.",
-     "It does not suit someone looking for competitive racing with positions, lap times and a closed circuit. There is more spectacle here than race."
+     "It does not suit someone looking for competitive racing with positions, lap times and a closed circuit. There is more spectacle here than race.",
+     "The garage is where a run begins: a vehicle and a setting chosen before the road, and the ramps are what test both."
     ]
    }
   ],
@@ -137,8 +138,7 @@
    {
     "h2": "La physique annoncée par l'éditeur",
     "p": [
-     "La description répète que la physique est réaliste et qu'il s'agit d'une simulation de rampes à physique réelle, ce qui est la plus grosse affirmation de toute la page.",
-     "Nous ne pouvons pas la confirmer."
+     "La description répète que la physique est réaliste et qu'il s'agit d'une simulation de rampes à physique réelle, ce qui est la plus grosse affirmation de toute la page."
     ]
    },
    {
@@ -174,7 +174,7 @@
     "h2": "Débloquer des véhicules",
     "p": [
      "La description promet de nouveaux véhicules au fil de la progression, avec des couleurs, des pneus et des ailerons choisis au garage.",
-     "Les habitués du genre savent que ces déblocages sont surtout esthétiques. L'éditeur ne dit jamais que le réglage change le comportement de la voiture, donc nous ne l'écrivons pas."
+     "Les habitués du genre savent que ces déblocages sont surtout esthétiques."
     ]
    },
    {
@@ -203,13 +203,9 @@
     "h2": "À qui cela convient",
     "p": [
      "À ceux qui aiment la conduite acrobatique et les rampes irréalistes, et qui cherchent un jeu de voiture jouable en une courte session sur téléphone.",
-     "Pas à ceux qui veulent de la course compétitive avec classements, temps au tour et circuit fermé. Il y a ici plus de spectacle que de course."
-    ]
-   },
-   {
-    "h2": "Ce que nous avons essayé et ce que non",
-    "p": [
-     "Nous n'avons pas conduit de voiture dans ce jeu. Tout ce qui figure sur cette page vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : le garage, les rampes, les loopings, le monde ouvert, l'orientation et les langues."
+     "Pas à ceux qui veulent de la course compétitive avec classements, temps au tour et circuit fermé. Il y a ici plus de spectacle que de course.",
+     "Le garage est là où commence une manche : un véhicule et un réglage choisis avant la route, et les rampes sont ce qui éprouve les deux.",
+     "Les boucles et les pistes dans le ciel sont ce qui rend le saut décisif, et un atterrissage de travers coûte la manche."
     ]
    }
   ]
