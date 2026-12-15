@@ -271,3 +271,17 @@ body.expanded #expandBtn{position:fixed!important;bottom:12px!important;top:auto
   .b2-play:not([data-por])>.b2-gcard{grid-row:1}
   .b2-play:not([data-por])>.pg-ad-1{grid-row:2;margin-top:16px!important}
 }
+
+/* Main, 16 Dec 2026 00:47 (from Mohamed): a 300x600 skyscraper sits beside the game in the vertical
+   space on portrait pages. The square stays exactly where it was - the tall unit stacks under it in
+   the same column, and the band grows only as much as the two units need. */
+@media(min-width:1280px){
+  .b2-play[data-por]{align-items:start}
+  .b2-play[data-por]>.pg-adcol{grid-column:3;grid-row:1;align-self:start;justify-self:center;
+    display:flex;flex-direction:column;gap:16px;align-items:center;width:300px}
+  .b2-play[data-por]>.pg-adcol>.pg-ad-1{width:300px;height:250px;margin:0}
+  .b2-play[data-por]>.pg-adcol>.pg-ad-tall{width:300px;height:600px;margin:0;display:block}
+  .b2-play[data-por]>.b2-rail{grid-row:1/span 2}
+  .b2-play[data-por]>.b2-gcard{grid-row:1}
+}
+@media(max-width:1279px){.b2-play>.pg-ad-tall{display:none!important}}

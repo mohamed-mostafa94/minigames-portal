@@ -20,6 +20,13 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 HEADINGS = ROOT / "tools" / "gen" / "category_headings.json"
 LANGS = (("en", ""), ("ar", "ar"), ("fr", "fr"))
+# The all-games index states its own count too ("How to pick from 496 games"). Same rule: the number
+# is counted from the page's grid, never typed. Added 16 Dec 2026 after it drifted to 496 against 604.
+GAMES_HEADING = {
+    "": (r'(<h2 class="sec">How to pick from )(\d+)( games)'),
+    "ar": (r'(<h2 class="sec">كيف تختار من )(\d+)( لعبة)'),
+    "fr": (r'(<h2 class="sec">Choisir parmi )(\d+)( jeux)'),
+}
 CARD = re.compile(r'<a class="b2-c" href="[^"]*?/game/([a-z0-9-]+)/"')
 
 UNITS_F = ["", "واحدة", "اثنتان", "ثلاث", "أربع", "خمس", "ست", "سبع", "ثماني", "تسع"]
@@ -106,7 +113,23 @@ def render(cat, lang, n, tpl):
     return out
 
 
+def rewrite_games_index():
+    """Count the cards on each /games/ index and write that number into its heading."""
+    for lang, sub in LANGS:
+        page = ROOT / sub / "games" / "index.html" if sub else ROOT / "games" / "index.html"
+        if not page.exists():
+            continue
+        s = page.read_text(encoding="utf-8")
+        n = len(CARD.findall(s))
+        rx = GAMES_HEADING[sub]
+        new, cnt = re.subn(rx, lambda m: m.group(1) + str(n) + m.group(3), s, count=1)
+        if cnt:
+            page.write_text(new, encoding="utf-8")
+            print("games/%s: %d cards" % (sub or "en", n))
+
+
 def main():
+    rewrite_games_index()
     check = "--check" in sys.argv
     only = [a for a in sys.argv[1:] if not a.startswith("-")]
     heads = json.loads(HEADINGS.read_text(encoding="utf-8"))["headings"]
