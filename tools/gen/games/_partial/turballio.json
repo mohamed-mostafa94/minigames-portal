@@ -10,6 +10,10 @@
   540
  ],
  "embed": "https://playgama.com/export/game/turballio",
+ "languages": [
+  "en",
+  "fr"
+ ],
  "lede": {
   "en": "Turball.io is browser car soccer: a rocket-powered car, a ball, and matches from a one-on-one duel to four against four, with Hoops, Snow Day and Rumble variants, a pass to climb and a car to paint.",
   "fr": "Turball.io est du football de voitures dans le navigateur : une voiture à réaction, un ballon, et des matchs du duel au quatre contre quatre, avec les variantes Hoops, Snow Day et Rumble."
@@ -309,9 +313,5 @@
     "Non, l'anglais seulement figure au dossier."
    ]
   ]
- },
- "languages": [
-  "en",
-  "fr"
- ]
+ }
 }
