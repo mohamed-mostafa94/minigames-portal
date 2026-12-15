@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 212,
-  "shooting": 34,
+  "puzzle": 211,
+  "shooting": 33,
   "two-player": 14,
-  "arcade": 203,
-  "action": 52,
+  "arcade": 205,
+  "action": 54,
   "sports": 33,
   "racing": 26,
   "strategy": 16,
-  "all": 587
+  "all": 589
  },
  "games": [
   {
@@ -3120,24 +3120,6 @@
    }
   },
   {
-   "slug": "fractal-combat-x",
-   "cat": "shooting",
-   "label": null,
-   "title": {
-    "en": "Fractal Combat X online, play Fractal Combat X free in your browser",
-    "ar": "Fractal Combat X عبر الإنترنت، العب Fractal Combat X مجاناً في متصفحك",
-    "fr": "Fractal Combat X en ligne, jouez à Fractal Combat X gratuit, dans votre navigateur"
-   },
-   "listed_in": [
-    "shooting"
-   ],
-   "name": {
-    "en": "Fractal Combat X",
-    "ar": "Fractal Combat X",
-    "fr": "Fractal Combat X"
-   }
-  },
-  {
    "slug": "frontline-assault",
    "cat": "shooting",
    "label": null,
@@ -5808,24 +5790,6 @@
    "pack": "15"
   },
   {
-   "slug": "princess-rescue-fruit-connect",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "Princess Rescue Fruit Connect online, play Princess Rescue Fruit Connect free, no download",
-    "ar": "Princess Rescue Fruit Connect عبر الإنترنت، العب Princess Rescue Fruit Connect مجاناً وبدون تحميل",
-    "fr": "Princess Rescue Fruit Connect en ligne, jouez à Princess Rescue Fruit Connect gratuit, sans téléchargement"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "Princess Rescue Fruit Connect",
-    "ar": "Princess Rescue Fruit Connect",
-    "fr": "Princess Rescue Fruit Connect"
-   }
-  },
-  {
    "slug": "prism-match-3d",
    "cat": "puzzle",
    "label": null,
@@ -8401,24 +8365,6 @@
    "pack": "14"
   },
   {
-   "slug": "underwater",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "Underwater Adventures: Match 3 online, play Underwater Adventures: Match 3 free, no download",
-    "ar": "Underwater Adventures: Match 3 عبر الإنترنت، العب Underwater Adventures: Match 3 مجاناً وبدون تحميل",
-    "fr": "Underwater Adventures: Match 3 en ligne, jouez à Underwater Adventures: Match 3 gratuit, sans téléchargement"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "Underwater Adventures: Match 3",
-    "ar": "Underwater Adventures: Match 3",
-    "fr": "Underwater Adventures: Match 3"
-   }
-  },
-  {
    "slug": "unlock-the-pattern",
    "cat": "puzzle",
    "label": null,
@@ -8455,25 +8401,6 @@
     "arcade"
    ],
    "pack": "15"
-  },
-  {
-   "slug": "valiant-knight-save-the-princess",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Valiant Knight Save the Princess",
-    "ar": "Valiant Knight Save the Princess",
-    "fr": "Valiant Knight Save the Princess"
-   },
-   "title": {
-    "en": "Valiant Knight Save the Princess",
-    "ar": "Valiant Knight Save the Princess",
-    "fr": "Valiant Knight Save the Princess"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
   },
   {
    "slug": "vegan-quest",
@@ -10804,6 +10731,114 @@
     "en": "Idle Cookie Tycoon",
     "ar": "Idle Cookie Tycoon",
     "fr": "Idle Cookie Tycoon"
+   }
+  },
+  {
+   "slug": "cooking-shawarma-idle-game",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Cooking Shawarma Idle Game: a stand that becomes a restaurant",
+    "ar": "Cooking Shawarma Idle Game: مطعم شاورما",
+    "fr": "Cooking Shawarma Idle Game : du petit stand au restaurant"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Cooking Shawarma Idle Game",
+    "ar": "Cooking Shawarma Idle Game",
+    "fr": "Cooking Shawarma Idle Game"
+   }
+  },
+  {
+   "slug": "lunar-sweepers-moon-dust-simulator",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Lunar Sweepers: sweeping the Moon for credits",
+    "ar": "Lunar Sweepers: اكنس غبار القمر",
+    "fr": "Lunar Sweepers : balayer la Lune pour des crédits"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Lunar Sweepers: Moon Dust Simulator",
+    "ar": "Lunar Sweepers: Moon Dust Simulator",
+    "fr": "Lunar Sweepers: Moon Dust Simulator"
+   }
+  },
+  {
+   "slug": "solar-smash",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Solar Smash: break a planet apart",
+    "ar": "Solar Smash: تدمير الكواكب وبناؤها",
+    "fr": "Solar Smash : briser une planète"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Solar Smash",
+    "ar": "Solar Smash",
+    "fr": "Solar Smash"
+   }
+  },
+  {
+   "slug": "sprunki-collect-all-characters",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Sprunki: unlock the characters",
+    "ar": "Sprunki: Collect All Characters: منصّات وجمع",
+    "fr": "Sprunki : débloquer les personnages"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Sprunki: Collect All Characters!",
+    "ar": "Sprunki: Collect All Characters!",
+    "fr": "Sprunki: Collect All Characters!"
+   }
+  },
+  {
+   "slug": "math-meteors",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Math Meteors: type the answer, blow it up",
+    "ar": "Math Meteors: حساب ذهني سريع",
+    "fr": "Math Meteors : taper la réponse"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Math Meteors",
+    "ar": "Math Meteors",
+    "fr": "Math Meteors"
+   }
+  },
+  {
+   "slug": "tile-pop--block-blast",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Tile Pop: drag blocks, clear rows",
+    "ar": "Tile Pop: Block Blast: أحجية المكعبات",
+    "fr": "Tile Pop : glisser les blocs"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Tile Pop : Block Blast",
+    "ar": "Tile Pop : Block Blast",
+    "fr": "Tile Pop : Block Blast"
    }
   }
  ]

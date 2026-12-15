@@ -779,19 +779,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "valiant-knight-save-the-princess": {
-  "slug": "valiant-knight-save-the-princess",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/valiant-knight-save-the-princess/embed?sid=99N79",
-  "title": "Valiant Knight Save the Princess",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/valiant-knight-save-the-princess/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:25.190Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "colors-maze": {
   "slug": "colors-maze",
   "cat": "puzzle",

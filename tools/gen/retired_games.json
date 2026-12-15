@@ -190,5 +190,29 @@
   "date": "2026-12-15",
   "reason": "Removed from Playgama itself: the games API answers 404 and the game page is gone. A page whose game cannot load is worse than no page.",
   "evidence": "playgama.com/api/v1/games/<slug> returns 404 (checked 15 Dec 2026); the slug is in the middleware GONE set and out of the sitemap after this commit."
+ },
+ "princess-rescue-fruit-connect": {
+  "date": "2026-12-15",
+  "reason": "A woman with a braid, a short turquoise dress, bare legs and high heels is in the game's own screenshot.",
+  "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
+  "evidence": "evidence: Main reviewed the live art 15 Dec 2026 - the game screenshot shows her; page was 200 before retirement."
+ },
+ "valiant-knight-save-the-princess": {
+  "date": "2026-12-15",
+  "reason": "A princess with a tiara, eyelashes and red lips is the game's cover art.",
+  "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
+  "evidence": "evidence: Main reviewed the cover art 15 Dec 2026 - tiara, eyelashes and red lips visible; page was 200 before retirement."
+ },
+ "underwater": {
+  "date": "2026-12-15",
+  "reason": "A girl with turquoise and purple hair, a short top showing her midriff and tight trousers is the game's own art (Underwater Adventures: Match 3).",
+  "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
+  "evidence": "evidence: Main reviewed the game art 15 Dec 2026 - the girl is in the game's own art; page was 200 before retirement."
+ },
+ "fractal-combat-x": {
+  "date": "2026-12-15",
+  "reason": "The 'Mai' portrait inside the game is a female face with make-up. A female face is a depiction of a woman.",
+  "authorized": "main, 2026-12-15 08:42 - the woman-in-art rule: a game whose art shows a female character comes off the site",
+  "evidence": "evidence: Main reviewed the in-game 'Mai' portrait 15 Dec 2026; page was 200 before retirement."
  }
 }
