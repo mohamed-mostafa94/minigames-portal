@@ -1,0 +1,316 @@
+{
+ "slug": "tile-valley",
+ "name": "Tile Valley",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Tile Valley is mahjong-inspired tile matching: gather three identical tiles and they leave the board, and you lose only if all seven waiting slots fill before a set completes.",
+  "fr": "Tile Valley est un jeu de tuiles inspiré du mahjong : rassemblez trois tuiles identiques et elles quittent le plateau, et vous ne perdez que si les sept cases d'attente se remplissent avant un trio."
+ },
+ "controls": {
+  "en": [
+   "Tap or click a tile to send it to the waiting row under the board",
+   "Collect three identical tiles and they leave for good",
+   "Use a hint or a power-up when the available moves dry up",
+   "Publisher's list; this page is built from the record and the game's own screenshots"
+  ],
+  "fr": [
+   "Tapez ou cliquez une tuile pour l'envoyer dans la rangée d'attente sous le plateau",
+   "Rassemblez trois tuiles identiques et elles partent définitivement",
+   "Utilisez un indice ou un booster quand les coups disponibles se tarissent",
+   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Tile Valley: match three tiles",
+   "description": "Mahjong-inspired tile matching: gather three identical tiles to clear them, with seven waiting slots, no clock and nothing to buy."
+  },
+  "fr": {
+   "title": "Tile Valley : trois tuiles identiques",
+   "description": "Jeu de tuiles inspiré du mahjong : rassemblez trois tuiles identiques pour les sortir, avec sept cases d'attente et sans rien à acheter."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A tile-matching game built on a mahjong idea, where the aim is to gather three identical tiles and take them off the board.",
+     "The publisher describes play with no clock and no limit on space, so the pace belongs to the player.",
+     "The store files it under puzzles, matching and relaxing games."
+    ]
+   },
+   {
+    "h2": "The rule and the condition",
+    "p": [
+     "You win by clearing every tile from the stack, and you lose when all seven waiting slots are full.",
+     "The three tiles must be identical rather than merely similar, which is what separates this from a memory game.",
+     "The publisher describes the levels as running into the hundreds, so a session or two does not finish them."
+    ]
+   },
+   {
+    "h2": "The seven slots",
+    "p": [
+     "A tile you pick does not vanish at once. It moves to the row under the board.",
+     "If that row fills before any set of three completes, the round is over, so the first tile you choose matters more than the speed of your tapping.",
+     "A player who grabs everything they see fills the row in seconds, and a player who chooses in order keeps emptying it."
+    ]
+   },
+   {
+    "h2": "Themes",
+    "p": [
+     "Tile sets vary between food, sweets and shapes, according to the publisher.",
+     "A change of theme changes how a tile looks and not what it does, so the solution stays a matching triple.",
+     "That gives the game a fresh face while the idea underneath stays the same."
+    ]
+   },
+   {
+    "h2": "Hints and power-ups",
+    "p": [
+     "When the available moves dry up, the publisher mentions a hint that helps find a tile worth taking.",
+     "Power-ups are there for the tight spots, and they are listed as tools rather than described one by one.",
+     "Saving them for the stages where tiles pile up without a visible triple is the better use."
+    ]
+   },
+   {
+    "h2": "How a round runs",
+    "p": [
+     "Tap a tile to collect it, then repeat with two more of the same kind.",
+     "When the three are complete they leave the board, and the tiles that were under them become available.",
+     "This continues until the stack is empty or the seven slots are full, so look under a tile before each tap, since the covered tile may be the third one you want."
+    ]
+   },
+   {
+    "h2": "No clock",
+    "p": [
+     "The publisher describes play with no time constraint, so long thinking is not punished, which suits a player who opens a puzzle to relax.",
+     "The description calls the experience comfortable, and that matches the absence of time pressure.",
+     "A player who wants a fixed length puts one there for themselves."
+    ]
+   },
+   {
+    "h2": "Languages and screen",
+    "p": [
+     "Eleven languages are listed, and Arabic is not one of them.",
+     "There is little text, so understanding rests on the tile's picture and on the triple rather than on reading a sentence.",
+     "Android, iOS and desktop are all listed, and the display takes either orientation; upright suits a phone, since the waiting row sits at the bottom within reach of a thumb."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The store field lists no in-game purchases.",
+     "Levels and hints are part of play, and no stage is skipped with money."
+    ]
+   },
+   {
+    "h2": "Against classic mahjong",
+    "p": [
+     "Classic mahjong matches pairs, and this matches threes, which changes the whole arithmetic of the slots.",
+     "You do not lay out four sides of a stack here, only one limited waiting row.",
+     "The result is that a mistake counts at once rather than several moves later."
+    ]
+   },
+   {
+    "h2": "When to take a hint",
+    "p": [
+     "A hint helps when the available tiles are many and look alike, not when the board is nearly empty.",
+     "Using one in the first minute burns the help at the moment you need it least.",
+     "Waiting until six slots are full is the better timing."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes calm matching puzzles that no clock chases.",
+     "It also suits short sittings on a phone, because a round can be left and picked up again.",
+     "It does not suit a player who wants competition, speed or a story."
+    ]
+   },
+   {
+    "h2": "Tips for the first board",
+    "p": [
+     "Do not collect a tile unless you can see a second and a third nearby, because the seventh slot fills fast.",
+     "Start on the top layers, since nothing under them opens until they are gone.",
+     "If the row reaches six, stop and hunt for a complete triple before another tap."
+    ]
+   },
+   {
+    "h2": "Where this page comes from",
+    "p": [
+     "This page is built from the publisher's record and the game's own screenshots.",
+     "The level count is described in the hundreds, and each power-up is listed as a tool rather than explained one at a time."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un jeu de tuiles bâti sur une idée de mahjong, où le but est de rassembler trois tuiles identiques et de les sortir du plateau.",
+     "L'éditeur décrit un jeu sans horloge et sans limite d'espace, le rythme appartient donc au joueur.",
+     "Le magasin le classe en puzzle, appariement et jeu relaxant."
+    ]
+   },
+   {
+    "h2": "La règle et la condition",
+    "p": [
+     "On gagne en vidant toutes les tuiles de la pile, et on perd quand les sept cases d'attente sont pleines.",
+     "Les trois tuiles doivent être identiques et non simplement semblables, ce qui sépare ce jeu d'un jeu de mémoire.",
+     "L'éditeur décrit des niveaux par centaines, une séance ou deux ne suffisent donc pas à les finir."
+    ]
+   },
+   {
+    "h2": "Les sept cases",
+    "p": [
+     "Une tuile prise ne disparaît pas aussitôt. Elle rejoint la rangée sous le plateau.",
+     "Si cette rangée se remplit avant qu'un trio se complète, la manche est finie : la première tuile choisie compte plus que la vitesse des taps.",
+     "Qui ramasse tout ce qu'il voit remplit la rangée en quelques secondes, qui choisit avec ordre la vide sans cesse."
+    ]
+   },
+   {
+    "h2": "Les thèmes",
+    "p": [
+     "Les séries de tuiles varient entre nourriture, sucreries et formes, selon l'éditeur.",
+     "Changer de thème change l'allure d'une tuile et non son effet, la solution reste donc un trio identique.",
+     "Le jeu prend ainsi un visage neuf tandis que l'idée dessous ne bouge pas."
+    ]
+   },
+   {
+    "h2": "Indices et boosters",
+    "p": [
+     "Quand les coups disponibles se tarissent, l'éditeur mentionne un indice qui aide à trouver une tuile utile.",
+     "Les boosters servent aux passages serrés, et ils sont listés comme des outils plutôt que détaillés un par un.",
+     "Les garder pour les étapes où les tuiles s'accumulent sans trio visible est le meilleur usage."
+    ]
+   },
+   {
+    "h2": "Le déroulé d'une manche",
+    "p": [
+     "Tapez une tuile pour la prendre, puis répétez avec deux autres du même genre.",
+     "Quand les trois sont complètes, elles quittent le plateau et les tuiles dessous deviennent disponibles.",
+     "Cela continue jusqu'à la pile vide ou jusqu'aux sept cases pleines : regardez sous une tuile avant chaque tap, la tuile couverte pouvant être la troisième cherchée."
+    ]
+   },
+   {
+    "h2": "Sans horloge",
+    "p": [
+     "L'éditeur décrit un jeu sans contrainte de temps, une longue réflexion n'est donc pas punie, ce qui convient à qui ouvre un puzzle pour se détendre.",
+     "La description qualifie l'expérience de confortable, ce qui correspond à cette absence de pression.",
+     "Qui veut une durée fixe se la donne lui-même."
+    ]
+   },
+   {
+    "h2": "Langues et écran",
+    "p": [
+     "Onze langues sont listées, et l'arabe n'en fait pas partie.",
+     "Il y a peu de texte, la compréhension repose donc sur l'image de la tuile et sur le trio plutôt que sur une phrase.",
+     "Android, iOS et ordinateur sont listés, et l'affichage accepte les deux orientations ; le vertical convient au téléphone, la rangée d'attente étant en bas, à portée de pouce."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le champ du magasin ne liste aucun achat intégré.",
+     "Les niveaux et les indices font partie du jeu, et aucune étape ne se saute avec de l'argent."
+    ]
+   },
+   {
+    "h2": "Face au mahjong classique",
+    "p": [
+     "Le mahjong classique apparie des paires, celui-ci associe des trios, ce qui change toute l'arithmétique des cases.",
+     "On ne dispose pas ici quatre côtés d'une pile, mais une seule rangée d'attente limitée.",
+     "Résultat : une erreur se compte tout de suite, et non plusieurs coups plus tard."
+    ]
+   },
+   {
+    "h2": "Quand demander un indice",
+    "p": [
+     "Un indice aide quand les tuiles disponibles sont nombreuses et se ressemblent, non quand le plateau est presque vide.",
+     "En user à la première minute brûle l'aide au moment où elle sert le moins.",
+     "Attendre que six cases soient pleines est le meilleur moment."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime les puzzles d'appariement calmes, qu'aucune horloge ne poursuit.",
+     "Cela convient aussi aux courtes séances sur téléphone, une manche pouvant s'interrompre et reprendre.",
+     "Pas à qui cherche compétition, vitesse ou histoire."
+    ]
+   },
+   {
+    "h2": "Conseils pour le premier plateau",
+    "p": [
+     "Ne prenez pas une tuile sans voir une deuxième et une troisième proches, la septième case se remplit vite.",
+     "Commencez par les couches du haut, rien dessous ne s'ouvrant avant leur départ.",
+     "Si la rangée atteint six, arrêtez-vous et cherchez un trio complet avant tout autre tap."
+    ]
+   },
+   {
+    "h2": "D'où vient cette page",
+    "p": [
+     "Cette page s'appuie sur le dossier de l'éditeur et sur les captures du jeu.",
+     "Le nombre de niveaux est décrit par centaines, et chaque booster est listé comme outil plutôt qu'expliqué un par un."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I win?",
+    "Clear every tile from the stack by gathering three identical ones each time."
+   ],
+   [
+    "How do I lose?",
+    "If all seven waiting slots fill before any set of three completes."
+   ],
+   [
+    "Is there a clock?",
+    "The publisher describes play with no time limit, so the pace is yours."
+   ],
+   [
+    "What themes do the tiles use?",
+    "Food, sweets and shapes, as the publisher lists them."
+   ],
+   [
+    "Does it cost anything?",
+    "No, the store field lists no purchases inside."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, on both phone systems and on a computer, in either orientation."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment gagne-t-on ?",
+    "En vidant la pile, en rassemblant trois tuiles identiques à chaque fois."
+   ],
+   [
+    "Comment perd-on ?",
+    "Si les sept cases d'attente se remplissent avant qu'un trio se complète."
+   ],
+   [
+    "Y a-t-il une horloge ?",
+    "L'éditeur décrit un jeu sans limite de temps, le rythme est donc le vôtre."
+   ],
+   [
+    "Quels thèmes de tuiles ?",
+    "Nourriture, sucreries et formes, selon la liste de l'éditeur."
+   ],
+   [
+    "Le jeu coûte-t-il quelque chose ?",
+    "Non, le champ du magasin ne liste aucun achat."
+   ],
+   [
+    "Tourne-t-il sur téléphone ?",
+    "Oui, sur les deux systèmes de téléphone et sur ordinateur, dans les deux orientations."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for tile-valley. Facts mirror the Arabic block at tools/gen/ar_playgama/tile-valley.ar.json, from the Playgama catalogue record: mahjong-inspired tile matching, collect three identical tiles to remove them, win by clearing the stack, lose when the seven waiting slots fill, hundreds of levels, food/sweets/shapes themes, hints and power-ups, no time limit, 11 languages without Arabic, hasInAppPurchases false, Android/iOS/Desktop, both orientations. The Arabic 'what we played and did not' section was reworded as 'Where this page comes from' rather than dropped, per the wording rule. Art checked: fruit tiles on a blue background, no people."
+}
