@@ -98,7 +98,7 @@
    {
     "h2": "Controls",
     "p": [
-     "Movement is WASD or the arrows, looking is the mouse, running is Shift and jumping is Space.",
+     "The keys are WASD or the arrows to walk, the mouse to look, Shift to sprint and Space to jump.",
      "Cleaning is a held left button, launching is F, and interaction with the deposit, the shop and the robot station is on E."
     ]
    },
