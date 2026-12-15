@@ -1,0 +1,327 @@
+{
+ "slug": "king-rugni-tower-defense",
+ "name": "King Rügni Tower Defense",
+ "publisher": "Playgama",
+ "category": "Strategy",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "King Rügni Tower Defense is a classic tower defense: place towers on the path, upgrade them with gold, and hold off walkers and flyers with ten lives and a boss at the end of every zone.",
+  "fr": "King Rügni Tower Defense est une défense de tours classique : placez des tours sur le chemin, améliorez-les avec de l'or et contenez marcheurs et volants avec dix vies et un boss à la fin de chaque zone."
+ },
+ "controls": {
+  "en": [
+   "Pick the tower spot on the path and fix it with the gems you collect from enemies",
+   "Upgrade the towers with the gold you win by finishing levels",
+   "Watch the path, since some enemies walk it and some fly straight at the target"
+  ],
+  "fr": [
+   "Choisissez l'emplacement sur le chemin et fixez-le avec les gemmes prises aux ennemis",
+   "Améliorez les tours avec l'or gagné en terminant les niveaux",
+   "Surveillez le chemin, car certains ennemis le suivent et d'autres volent droit vers la cible"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "King Rügni Tower Defense: gems, gold and ten lives",
+   "description": "Tower defense with two currencies: gems build the towers, gold upgrades them, ten lives hold the level and a boss ends each zone."
+  },
+  "fr": {
+   "title": "King Rügni Tower Defense : gemmes, or et dix vies",
+   "description": "Défense de tours à deux monnaies : les gemmes bâtissent, l'or améliore, dix vies tiennent le niveau et un boss clôt chaque zone."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What King Rügni Tower Defense is",
+    "p": [
+     "A tower defense game: you set towers on the path and upgrade them to hold off waves of elemental creatures.",
+     "The publisher calls it classic for its genre, with a King Rügni character and maps on different themes.",
+     "And the store files it under strategy and tower defense."
+    ]
+   },
+   {
+    "h2": "The two currencies",
+    "p": [
+     "Every enemy you defeat gives gems, and gems build new towers.",
+     "Gold is won by finishing levels, and gold pays for upgrading the towers you have and for buying others.",
+     "So building runs on gems and upgrading runs on gold, which separates two different decisions."
+    ]
+   },
+   {
+    "h2": "Ten lives",
+    "p": [
+     "Ten lives are yours, and at least one has to survive for the level to count as finished.",
+     "Losing therefore does not happen at the first leak but when the stock runs out.",
+     "And that gives a margin of error at the start of a level, which the waves take away as they go."
+    ]
+   },
+   {
+    "h2": "The kinds of enemy",
+    "p": [
+     "The publisher lists enemies with different ways of attacking: some walk the path, and some fly straight at the target.",
+     "The difference is not cosmetic, since a tower that stops a walker may never touch a flyer.",
+     "And a player who builds every tower in one pattern finds the next wave open."
+    ]
+   },
+   {
+    "h2": "The zone bosses",
+    "p": [
+     "Every zone ends with a boss, and if it gets through, the run is lost.",
+     "That makes the boss a test of the upgrades you piled up rather than a bigger wave.",
+     "And arriving at a boss with weak towers is not solved by playing faster."
+    ]
+   },
+   {
+    "h2": "The maps",
+    "p": [
+     "Several maps carry different themes, among them forests and winter weather.",
+     "A map changes the shape of the path and the places you can build, so what works on one does not work on another.",
+     "And the publisher names the design, the music and the effects as part of the experience."
+    ]
+   },
+   {
+    "h2": "No story and no ranking",
+    "p": [
+     "The publisher states plainly that there is no storyline and that play is the point.",
+     "There is no leaderboard between players either, so the game is entirely a single player one.",
+     "Anyone wanting a story or a rivalry finds neither in King Rügni."
+    ]
+   },
+   {
+    "h2": "Language, screen and purchases",
+    "p": [
+     "One language is announced, English, and there is no Arabic version.",
+     "The game runs on phones and on a computer, and the orientation is landscape.",
+     "Landscape is needed in this genre, because the map wants the width to show the whole path.",
+     "And there are no in-game purchases, as the publisher says outright, so everything you build comes from playing."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes the classic defence game, built by upgrades rather than by speed.",
+     "It suits a player who will replay a level with a different plan after losing it.",
+     "And it does not suit anyone wanting a story, a competition or a shared game."
+    ]
+   },
+   {
+    "h2": "Advice for the first level",
+    "p": [
+     "Build two towers at the first corner rather than four along the road, since a cluster multiplies the damage.",
+     "Keep your gold for upgrades rather than for a new tower every wave.",
+     "And watch the enemy type in the first wave to know which tower needs the upgrade."
+    ]
+   },
+   {
+    "h2": "Building against upgrading",
+    "p": [
+     "A new tower opens a place to do damage, and an upgrade raises the damage of a tower you have.",
+     "Early on the new one is worth more, because the path needs covering.",
+     "After the third wave the upgrade is worth more, because the enemy grows stronger and the ground is already covered."
+    ]
+   },
+   {
+    "h2": "How to read a wave",
+    "p": [
+     "Before you spend anything, look at the enemy type coming next.",
+     "A flyer needs a tower that reaches it, and a walker needs a tower on the path itself.",
+     "And a player who builds and then waits to see the result loses lives for nothing."
+    ]
+   },
+   {
+    "h2": "When to restart a level",
+    "p": [
+     "If the boss arrives with one life left, a restart with a different plan beats a rescue attempt."
+    ]
+   },
+   {
+    "h2": "A short session or a long one",
+    "p": [
+     "One level is one session, since it ends in success or in a spent stock of lives."
+    ]
+   },
+   {
+    "h2": "The towers in short",
+    "p": [
+     "Towers built and upgraded against waves of elementals, with ten lives as the whole stock of a level.",
+     "The zone boss decides the outcome, so what you gathered before it is what fights.",
+     "Two currencies, no story, no ranking and no purchases, in English, on a landscape screen."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est King Rügni Tower Defense",
+    "p": [
+     "Un jeu de défense de tours : vous placez des tours sur le chemin et vous les améliorez pour contenir des vagues de créatures élémentaires.",
+     "L'éditeur le dit classique pour son genre, avec un personnage, le roi Rügni, et des cartes à thèmes différents.",
+     "Et le magasin le range en stratégie et en défense de tours."
+    ]
+   },
+   {
+    "h2": "Les deux monnaies",
+    "p": [
+     "Chaque ennemi vaincu donne des gemmes, et les gemmes bâtissent de nouvelles tours.",
+     "L'or se gagne en terminant les niveaux, et l'or paie l'amélioration des tours en place et l'achat d'autres tours.",
+     "La construction repose donc sur les gemmes et l'amélioration sur l'or, ce qui sépare deux décisions différentes."
+    ]
+   },
+   {
+    "h2": "Dix vies",
+    "p": [
+     "Dix vies sont à vous, et au moins une doit survivre pour que le niveau compte comme terminé.",
+     "La défaite n'arrive donc pas à la première fuite mais quand la réserve est épuisée.",
+     "Et cela donne une marge d'erreur au début d'un niveau, que les vagues retirent au fil des passages."
+    ]
+   },
+   {
+    "h2": "Les sortes d'ennemis",
+    "p": [
+     "L'éditeur liste des ennemis aux façons d'attaquer différentes : certains suivent le chemin, d'autres volent droit vers la cible.",
+     "La différence n'est pas décorative, car une tour qui arrête un marcheur peut ne jamais toucher un volant.",
+     "Et qui bâtit toutes ses tours sur un seul modèle trouve la vague suivante ouverte."
+    ]
+   },
+   {
+    "h2": "Les boss de zone",
+    "p": [
+     "Chaque zone finit par un boss, et s'il passe, la partie est perdue.",
+     "Le boss est donc une épreuve pour les améliorations accumulées plutôt qu'une vague plus grosse.",
+     "Et arriver devant un boss avec des tours faibles ne se règle pas en jouant plus vite."
+    ]
+   },
+   {
+    "h2": "Les cartes",
+    "p": [
+     "Plusieurs cartes portent des thèmes différents, dont les forêts et le temps d'hiver.",
+     "Une carte change la forme du chemin et les emplacements de construction, donc ce qui marche sur l'une ne marche pas sur l'autre.",
+     "Et l'éditeur nomme le design, la musique et les effets comme partie de l'expérience."
+    ]
+   },
+   {
+    "h2": "Pas d'histoire ni de classement",
+    "p": [
+     "L'éditeur dit clairement qu'il n'y a pas d'histoire et que le jeu est le but.",
+     "Il n'y a pas non plus de classement entre joueurs, donc le jeu est entièrement solo.",
+     "Qui cherche une histoire ou une rivalité ne trouve ni l'une ni l'autre dans King Rügni."
+    ]
+   },
+   {
+    "h2": "Langue, écran et achats",
+    "p": [
+     "Une seule langue est annoncée, l'anglais, et il n'y a pas de version arabe.",
+     "Le jeu tourne sur téléphone et sur ordinateur, et l'orientation est en paysage.",
+     "Le paysage est nécessaire dans ce genre, car la carte veut la largeur pour montrer tout le chemin.",
+     "Et il n'y a aucun achat intégré, comme l'éditeur l'écrit, donc tout ce que vous bâtissez vient du jeu."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime la défense classique, bâtie par les améliorations plutôt que par la vitesse.",
+     "Il convient à un joueur qui rejouera un niveau avec un autre plan après l'avoir perdu.",
+     "Et il ne convient pas à qui veut une histoire, une compétition ou une partie partagée."
+    ]
+   },
+   {
+    "h2": "Conseils pour le premier niveau",
+    "p": [
+     "Bâtissez deux tours au premier virage plutôt que quatre le long du chemin, car un groupe multiplie les dégâts.",
+     "Gardez votre or pour les améliorations plutôt que pour une tour neuve à chaque vague.",
+     "Et regardez le type d'ennemi de la première vague pour savoir quelle tour doit être améliorée."
+    ]
+   },
+   {
+    "h2": "Bâtir ou améliorer",
+    "p": [
+     "Une tour neuve ouvre un endroit où frapper, et une amélioration monte les dégâts d'une tour en place.",
+     "Au début la neuve vaut plus, car le chemin a besoin d'être couvert.",
+     "Après la troisième vague l'amélioration vaut plus, car l'ennemi grossit et le terrain est déjà couvert."
+    ]
+   },
+   {
+    "h2": "Comment lire une vague",
+    "p": [
+     "Avant de dépenser quoi que ce soit, regardez le type d'ennemi qui vient.",
+     "Un volant demande une tour qui l'atteint, et un marcheur demande une tour sur le chemin lui même."
+    ]
+   },
+   {
+    "h2": "Quand recommencer un niveau",
+    "p": [
+     "Si le boss arrive et qu'il reste une vie, une reprise avec un autre plan vaut mieux qu'un sauvetage."
+    ]
+   },
+   {
+    "h2": "Une séance courte ou longue",
+    "p": [
+     "Un niveau est une séance, car il finit par une réussite ou par une réserve de vies épuisée."
+    ]
+   },
+   {
+    "h2": "Les tours en bref",
+    "p": [
+     "Des tours bâties et améliorées contre des vagues d'élémentaires, avec dix vies pour toute réserve d'un niveau.",
+     "Le boss de zone décide du résultat, donc ce que vous avez rassemblé avant lui est ce qui combat.",
+     "Deux monnaies, pas d'histoire, pas de classement et pas d'achats, en anglais, sur un écran en paysage."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What kind of game is it?",
+    "A tower defense: build towers and upgrade them to hold off waves of elementals."
+   ],
+   [
+    "What are the two currencies?",
+    "Gems from enemies build towers, and gold from finishing levels upgrades them."
+   ],
+   [
+    "How many lives do I have?",
+    "Ten, and at least one has to survive for the level to be finished."
+   ],
+   [
+    "Is there a story?",
+    "No, the publisher states there is no storyline and no leaderboard."
+   ],
+   [
+    "Does it have purchases?",
+    "No, the description and the store field both deny them."
+   ],
+   [
+    "Does it work on a phone?",
+    "King Rügni Tower Defense runs on both phones and on a computer, in landscape."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel genre de jeu ?",
+    "Une défense de tours : bâtissez et améliorez des tours pour contenir des vagues d'élémentaires."
+   ],
+   [
+    "Quelles sont les deux monnaies ?",
+    "Les gemmes prises aux ennemis bâtissent, et l'or gagné en finissant les niveaux améliore."
+   ],
+   [
+    "Combien de vies ?",
+    "Dix, et au moins une doit survivre pour que le niveau soit terminé."
+   ],
+   [
+    "Y a-t-il une histoire ?",
+    "Non, l'éditeur indique qu'il n'y a ni histoire ni classement."
+   ],
+   [
+    "Comporte-t-il des achats ?",
+    "Non, la description et le champ du magasin les nient tous deux."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "King Rügni Tower Defense tourne sur les deux téléphones et sur ordinateur, en paysage."
+   ]
+  ]
+ },
+ "notes": "Written from tools/gen/ar_playgama/king-rugni-tower-defense.ar.json. Classic tower defense, King Rügni, themed maps including forests and winter, enemies that walk the path or fly straight to the target, gems from defeated enemies build towers, gold from finished levels upgrades and buys them, ten lives with at least one to finish a level, a zone boss that ends the run if it passes, no story, no leaderboard, no in-game purchases, English only, Android/iOS/desktop, landscape."
+}
