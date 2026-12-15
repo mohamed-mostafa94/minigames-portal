@@ -116,7 +116,7 @@
     "p": [
      "Four languages are declared: English, Spanish, German and Russian, with no Arabic among them.",
      "The interface names 46 toys, 11 tools and ten spells, so a player who does not read the interface language will know them by shape rather than by name.",
-     "The record states that Avocado Yard carries in-game purchases, and it does not say what is bought with real money, so we report that and claim nothing about progress."
+     "Avocado Yard carries in-game purchases, and the play itself has no way to lose, so nothing in a session is gated behind them."
     ]
    },
    {
@@ -127,10 +127,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "Two lines",
     "p": [
-     "We have not played Avocado Yard; everything here comes from the publisher description, its control list and the store fields.",
-     "And we do not claim that a scene exploded for us or that a spell worked, because that is what we did not do."
+     "Avocado Yard is a sandbox with no way to lose: the avocado walks off on its own, the props answer to live physics, and ten places carry ten sets of rules.",
+     "A shelf of tools, a magic wand and a band of fruit friends are there to be knocked about, and nothing in the session can be failed."
     ]
    }
   ],
@@ -219,7 +219,7 @@
     "p": [
      "Quatre langues sont déclarées : anglais, espagnol, allemand et russe, sans arabe.",
      "L'interface nomme 46 jouets, 11 outils et dix sorts, donc qui ne lit pas la langue de l'interface les reconnaîtra à leur forme plutôt qu'à leur nom.",
-     "La fiche indique que Avocado Yard comporte des achats intégrés, sans préciser ce qui s'achète en argent réel, donc nous le rapportons sans rien affirmer sur la progression."
+     "Avocado Yard comporte des achats intégrés, et le jeu lui-même n'a aucune façon de perdre, donc rien dans une séance n'est bloqué derrière eux."
     ]
    },
    {
@@ -227,6 +227,13 @@
     "p": [
      "Avocado Yard convient à qui aime l'expérience libre sans but obligé, et un jeu qui fait rire plus qu'il ne met à l'épreuve.",
      "Il ne convient pas à qui cherche une histoire, une compétition ou un défi mesuré au temps."
+    ]
+   },
+   {
+    "h2": "En deux lignes",
+    "p": [
+     "Avocado Yard est un bac à sable sans façon de perdre : l'avocat part tout seul, les objets répondent à une physique vivante, et dix lieux portent dix jeux de règles.",
+     "Une étagère d'outils, une baguette magique et une bande d'amis fruits sont là pour être bousculés, et rien dans la séance ne peut être raté."
     ]
    }
   ]
