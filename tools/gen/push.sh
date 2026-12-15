@@ -62,6 +62,14 @@ if ! python3 tools/gen/dup_gate.py --changed; then
   exit 1
 fi
 
+# A removed game must not have a page in the tree, and the built pages must match the catalogue.
+# Main, 15 Dec 2026: for two minutes after the middleware came out, removed games answered 200
+# with index,follow. This stops that at the push, not at the browser.
+if ! python3 tools/gen/retired_guard.py; then
+  echo "PUSH BLOCKED: a removed game has a page, or the page count does not match the catalogue."
+  exit 1
+fi
+
 if ! python3 tools/gen/block_keys_guard.py; then
   echo "PUSH BLOCKED: a block lost a language (see the keys named above)."
   exit 1
