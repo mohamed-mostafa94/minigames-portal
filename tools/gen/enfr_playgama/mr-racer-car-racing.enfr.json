@@ -6,7 +6,7 @@
  "platform": "Phone and computer",
  "lede": {
   "en": "MR RACER is supercar racing on crowded streets: a hundred challenge levels, a chase with no ceiling, a career, five places, six modes and fifteen cars with paint, wheels and performance upgrades.",
-  "fr": "MR RACER est de la course de supercars dans des rues encombrees : cent niveaux de defi, une poursuite sans plafond, une carriere, cinq lieux, six modes et quinze voitures avec peinture, jantes et ameliorations."
+  "fr": "MR RACER est de la course de supercars dans des rues encombrées : cent niveaux de défi, une poursuite sans plafond, une carrière, cinq lieux, six modes et quinze voitures avec peinture, jantes et améliorations."
  },
  "controls": {
   "en": [
@@ -15,9 +15,9 @@
    "Publisher's control list; we have not driven it ourselves"
   ],
   "fr": [
-   "Une conduite que l'editeur dit simple : accelerer et diriger entre la circulation",
-   "Trois cameras : a l'interieur, derriere la voiture et vue d'en haut",
-   "Liste de l'editeur ; nous n'avons pas conduit nous-memes"
+   "Une conduite que l'éditeur dit simple : accélérer et diriger entre la circulation",
+   "Trois caméras : à l'intérieur, derrière la voiture et vue d'en haut",
+   "Liste de l'éditeur ; nous n'avons pas conduit nous-mêmes"
   ]
  },
  "meta": {
@@ -27,7 +27,7 @@
   },
   "fr": {
    "title": "MR RACER : course de supercars",
-   "description": "Course de supercars dans des rues encombrees : cent niveaux de defi, une poursuite sans fin, une carriere avec rivaux nommes et quinze voitures."
+   "description": "Course de supercars dans des rues encombrées : cent niveaux de défi, une poursuite sans fin, une carrière avec rivaux nommés et quinze voitures."
   }
  },
  "article": {
@@ -150,36 +150,36 @@
    {
     "h2": "Ce qu'est MR RACER",
     "p": [
-     "Un jeu de course de supercars installe dans des rues encombrees, qui reunit trois idees : un defi fixe, une poursuite ouverte et une carriere.",
-     "Les donnees du magasin le classent en course et voitures, avec une etiquette de jeu pour garcons, et nomment ChennaiGames comme developpeur."
+     "Un jeu de course de supercars installé dans des rues encombrées, qui réunit trois idées : un défi fixe, une poursuite ouverte et une carrière.",
+     "Les données du magasin le classent en course et voitures, avec une étiquette de jeu pour garçons, et nomment ChennaiGames comme développeur."
     ]
    },
    {
     "h2": "Six modes",
     "p": [
-     "L'editeur en compte six : defi, carriere, poursuite, sans fin, contre-la-montre et balade libre.",
-     "C'est la partie la plus large du jeu, car chaque mode repond a une question differente, du niveau qu'on arrive a passer au temps qu'on tient en poursuite."
+     "L'éditeur en compte six : défi, carrière, poursuite, sans fin, contre-la-montre et balade libre.",
+     "C'est la partie la plus large du jeu, car chaque mode répond à une question différente, du niveau qu'on arrive à passer au temps qu'on tient en poursuite."
     ]
    },
    {
-    "h2": "Cent niveaux de defi",
+    "h2": "Cent niveaux de défi",
     "p": [
-     "Le mode defi contient cent niveaux, et la description demande combien vous en terminerez.",
-     "Un niveau ferme impose un objectif precis plutot qu'une distance a parcourir, et c'est ce qui le separe des modes ouverts."
+     "Le mode défi contient cent niveaux, et la description demande combien vous en terminerez.",
+     "Un niveau fermé impose un objectif précis plutôt qu'une distance à parcourir, et c'est ce qui le sépare des modes ouverts."
     ]
    },
    {
     "h2": "La poursuite sans plafond",
     "p": [
-     "Le mode poursuite n'a pas de limite de niveaux, et le travail consiste a traquer ses rivaux pour montrer qui est le maitre.",
-     "Comme rien ne le plafonne, c'est le mode qui mesure l'habilete plutot que la memoire : rien ne s'apprend par coeur, et la course dure tant que vous tenez."
+     "Le mode poursuite n'a pas de limite de niveaux, et le travail consiste à traquer ses rivaux pour montrer qui est le maître.",
+     "Comme rien ne le plafonne, c'est le mode qui mesure l'habileté plutôt que la mémoire : rien ne s'apprend par cœur, et la course dure tant que vous tenez."
     ]
    },
    {
-    "h2": "La carriere",
+    "h2": "La carrière",
     "p": [
-     "Le mode carriere repose sur des rivaux a battre jusqu'a devenir une legende.",
-     "Ce qui le separe du defi est que l'adversaire porte un nom au lieu d'un numero : on avance parce qu'on a battu quelqu'un, non parce qu'on a franchi une etape."
+     "Le mode carrière repose sur des rivaux à battre jusqu'à devenir une légende.",
+     "Ce qui le sépare du défi est que l'adversaire porte un nom au lieu d'un numéro : on avance parce qu'on a battu quelqu'un, non parce qu'on a franchi une étape."
     ]
    },
    {
@@ -193,71 +193,71 @@
     "h2": "Quinze voitures",
     "p": [
      "Quinze supercars s'ouvrent au fil du jeu.",
-     "La description evoque des ameliorations de performance et de la peinture avec des jantes pour l'allure, ce qui coupe l'argent en deux : une moitie achete des chronos, l'autre achete des images."
+     "La description évoque des améliorations de performance et de la peinture avec des jantes pour l'allure, ce qui coupe l'argent en deux : une moitié achète des chronos, l'autre achète des images."
     ]
    },
    {
-    "h2": "Les trois cameras",
+    "h2": "Les trois caméras",
     "p": [
-     "On peut conduire de l'interieur, depuis l'arriere ou d'en haut.",
-     "Chacune change le type de decision. L'habitacle donne la distance avec precision, et la vue du dessus montre la route bien avant qu'on y arrive."
+     "On peut conduire de l'intérieur, depuis l'arrière ou d'en haut.",
+     "Chacune change le type de décision. L'habitacle donne la distance avec précision, et la vue du dessus montre la route bien avant qu'on y arrive."
     ]
    },
    {
     "h2": "Une conduite simple",
     "p": [
-     "L'editeur dit la voiture tres facile a controler et la course amusante.",
-     "La difficulte se place donc dans la route et la circulation plutot que dans l'apprentissage des touches : qui sait deja conduire commence tout de suite."
+     "L'éditeur dit la voiture très facile à contrôler et la course amusante.",
+     "La difficulté se place donc dans la route et la circulation plutôt que dans l'apprentissage des touches : qui sait déjà conduire commence tout de suite."
     ]
    },
    {
-    "h2": "Telephone et orientation",
+    "h2": "Téléphone et orientation",
     "p": [
-     "Le jeu tourne sur Android, iOS et ordinateur, tenu a l'horizontale.",
-     "Le paysage convient a un jeu de course a trois cameras, et la vue du dessus demande surtout de la largeur pour montrer ce qui arrive de chaque cote."
+     "Le jeu tourne sur Android, iOS et ordinateur, tenu à l'horizontale.",
+     "Le paysage convient à un jeu de course à trois caméras, et la vue du dessus demande surtout de la largeur pour montrer ce qui arrive de chaque côté."
     ]
    },
    {
     "h2": "Langue",
     "p": [
-     "L'interface est en anglais seulement, et l'arabe n'est pas declare.",
-     "Dans un jeu avec des modes, des noms de voitures et des ameliorations, le texte est ce qui indique ce qu'on vient d'ouvrir."
+     "L'interface est en anglais seulement, et l'arabe n'est pas déclaré.",
+     "Dans un jeu avec des modes, des noms de voitures et des améliorations, le texte est ce qui indique ce qu'on vient d'ouvrir."
     ]
    },
    {
     "h2": "Les achats",
     "p": [
-     "Le dossier mentionne des achats integres sans detailler ce qui s'achete avec de l'argent.",
-     "Nous rapportons ce qui a ete ecrit sans rien y ajouter."
+     "Le dossier mentionne des achats intégrés sans détailler ce qui s'achète avec de l'argent.",
+     "Nous rapportons ce qui a été écrit sans rien y ajouter."
     ]
    },
    {
-    "h2": "Conseils de depart",
+    "h2": "Conseils de départ",
     "p": [
-     "Commencez par le mode defi jusqu'a connaitre le comportement de la circulation, puis passez a la poursuite.",
-     "Essayez la camera du dessus dans les endroits charges, car elle montre la route avant le virage.",
-     "Mettez vos premieres pieces dans la performance plutot que dans la peinture : la peinture change l'allure, l'amelioration change la place a l'arrivee."
+     "Commencez par le mode défi jusqu'à connaître le comportement de la circulation, puis passez à la poursuite.",
+     "Essayez la caméra du dessus dans les endroits chargés, car elle montre la route avant le virage.",
+     "Mettez vos premières pièces dans la performance plutôt que dans la peinture : la peinture change l'allure, l'amélioration change la place à l'arrivée."
     ]
    },
    {
-    "h2": "Pourquoi la poursuite survit au defi",
+    "h2": "Pourquoi la poursuite survit au défi",
     "p": [
-     "Le defi donne cent objectifs fixes, et chacun se termine une seule fois.",
-     "La poursuite n'a pas de plafond, donc c'est le mode ou l'on revient une fois le reste fini : il n'offre pas un niveau nouveau mais un meilleur chiffre."
+     "Le défi donne cent objectifs fixes, et chacun se termine une seule fois.",
+     "La poursuite n'a pas de plafond, donc c'est le mode où l'on revient une fois le reste fini : il n'offre pas un niveau nouveau mais un meilleur chiffre."
     ]
    },
    {
     "h2": "La circulation comme adversaire",
     "p": [
-     "La description place la circulation au centre de la course : rues encombrees et voitures a eviter.",
-     "Dans une course de ce genre, la premiere faute n'est presque jamais au virage. C'est la voiture qu'on n'a pas vue, et c'est pourquoi regarder au-dela de son capot est la competence."
+     "La description place la circulation au centre de la course : rues encombrées et voitures à éviter.",
+     "Dans une course de ce genre, la première faute n'est presque jamais au virage. C'est la voiture qu'on n'a pas vue, et c'est pourquoi regarder au-delà de son capot est la compétence."
     ]
    },
    {
-    "h2": "A qui cela convient",
+    "h2": "À qui cela convient",
     "p": [
-     "A qui aime la course rapide dans la circulation, et qui veut une progression qui ouvre voitures et ameliorations.",
-     "Pas a qui cherche une simulation de conduite realiste ou un duel sur circuit ferme."
+     "À qui aime la course rapide dans la circulation, et qui veut une progression qui ouvre voitures et améliorations.",
+     "Pas à qui cherche une simulation de conduite réaliste ou un duel sur circuit fermé."
     ]
    }
   ]
@@ -292,27 +292,27 @@
   "fr": [
    [
     "Combien de modes ?",
-    "Six : defi, carriere, poursuite, sans fin, contre-la-montre et balade libre."
+    "Six : défi, carrière, poursuite, sans fin, contre-la-montre et balade libre."
    ],
    [
-    "Combien de niveaux de defi ?",
-    "Cent selon l'editeur, alors que la poursuite n'a pas de limite."
+    "Combien de niveaux de défi ?",
+    "Cent selon l'éditeur, alors que la poursuite n'a pas de limite."
    ],
    [
     "Combien de voitures ?",
-    "Quinze supercars, toutes ouvertes aux ameliorations et aux changements de peinture et de jantes."
+    "Quinze supercars, toutes ouvertes aux améliorations et aux changements de peinture et de jantes."
    ],
    [
     "Quels sont les cinq lieux ?",
     "Campagne, ville, montagne de jour, montagne de nuit et neige."
    ],
    [
-    "Peut-on changer de camera ?",
-    "Oui : a l'interieur, derriere la voiture ou vue d'en haut."
+    "Peut-on changer de caméra ?",
+    "Oui : à l'intérieur, derrière la voiture ou vue d'en haut."
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non : l'anglais est la seule langue que le dossier declare."
+    "Non : l'anglais est la seule langue que le dossier déclare."
    ]
   ]
  },
