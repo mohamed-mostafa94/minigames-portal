@@ -4212,5 +4212,199 @@
   "verified_at": "read at build time",
   "verified_from": "https://playgama.com/game/your-billiards-eight-ball",
   "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "id": "124605",
+  "slug": "commando-force-2",
+  "title": "Commando Force 2",
+  "description": "Commando Force 2 is a first person shooter with intense battles! \nJump into a fast-paced action! \n\n- Different Modes\n- Battle Pass\n- Weapon Selection: choose from a wide range of guns\n- Easy Controls\n\nUnlock new weapons, dominate the maps, and show everyone what you’ve got!",
+  "howToPlayText": "Keyboard: WASD\nG for grenade-gun\nC for squat\nR for reload\n1 - primary weapon\n2 - secondary weapon\nM1 for aim\nM2 for shooting\nSPACE for jump\nESC or TAB for menu\nSCROLL WHEEL for change weapon\nSHIFT + W - run\nSHIFT + W + C - slide",
+  "gameURL": "https://playgama.com/export/game/commando-force-2?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "boys",
+   "3d",
+   "shooting",
+   "gun",
+   "pvp",
+   "army",
+   "first-person-shooter",
+   "trending_now_android"
+  ],
+  "tags": [
+   "games-for-pc",
+   "mission-games",
+   "bullet-games",
+   "fast-paced-games",
+   "competitive-games",
+   "controller-games",
+   "arena-games",
+   "1-player-games",
+   "military-shooter",
+   "fast-paced-action"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/commando-force-2/big_preview/83606346549d4c5dbcde95004e61f5a5?width=1200",
+   "https://static.playgama.com/p-img/pg/commando-force-2/icon/59f9f9530e1d49f89fb9066ab227dd58?width=218"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "zh-CN",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "pt-PT",
+   "ru-RU",
+   "th-TH"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "Yes",
+  "embed": "<iframe src='https://playgama.com/export/game/commando-force-2?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "127119",
+  "slug": "retakesio",
+  "title": "Retakes.io",
+  "description": "Retakes.io is a fast-paced browser FPS built around sharp aim, quick decisions, and tactical combat. Battle across multiple maps in Deathmatch, climb the weapon ladder in Arms Race, fight round by round in Casual, or retake a planted bomb site in the dedicated Retakes mode. Master rifles, SMGs, shotguns, snipers, pistols, grenades, and more. Use cover, manage your ammo, choose your loadout, and work with your team to win the round. Play instantly in your browser on desktop or mobile.",
+  "howToPlayText": "WASD — Move Mouse — Look and aim Left Click — Fire or throw equipment Right Click — Aim, zoom, or alternate action Space — Jump C — Crouch Shift — Walk R — Reload 1–0 — Select weapon Q — Last weapon Mouse Wheel — Switch weapon E — Use, plant, or defuse G — Drop weapon F — Inspect weapon Tab — Scoreboard B — Buy menu Y — All chat U — Team chat F3 — Auto-buy F4 — Rebuy",
+  "gameURL": "https://playgama.com/export/game/retakesio?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "io",
+   "action",
+   "shooting",
+   "gun",
+   "pvp",
+   "first-person-shooter",
+   "trending_now_ios"
+  ],
+  "tags": [
+   "games-for-pc",
+   "games-for-teens",
+   "mission-games",
+   "competitive-games",
+   "arena-games",
+   "webgl-games",
+   "1-player-games",
+   "teams-games",
+   "military-shooter",
+   "multiplayer-horror"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/4aadc93ab51b460587f35ea20d86eda7?width=1200",
+   "https://static.playgama.com/p-img/pg/icon/b58158cadd434bb18089cc3ba7c7291e?width=218"
+  ],
+  "supportedLanguages": [
+   "en-US"
+  ],
+  "screenOrientation": {
+   "horizontal": false,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/retakesio?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "129027",
+  "slug": "kamikaze-flight",
+  "title": "Kamikaze Flight",
+  "description": "Kamikaze Flight is a 3D arcade aircraft game where one precise attack can trigger a spectacular chain reaction. Steer your aircraft through anti-aircraft fire, aim for a ship's vulnerable systems, and strike the target. Watch decks, guns and hull sections break apart after impact.\n\nFight through a 54-mission campaign with varied vessels and defenses. Damage persists between sorties, so each attack brings you closer to completing the mission. Unlock aircraft, choose your payload and gadgets, improve your loadout, and tackle daily operations, sandbox challenges and an aircraft-carrier trial.\n\nPlay in English, Russian or Turkish on desktop or mobile, with keyboard or touch controls, adjustable graphics, weather effects and cinematic destruction.",
+  "howToPlayText": "Desktop: use WASD or the arrow keys to steer. W / Up raises the nose; S / Down lowers it. Hold Space to boost. Follow the first-flight tutorial and the on-screen control hints.\n\nMobile: steer with the on-screen joystick and use the touch buttons for boost and your equipped gadget.\n\nChoose a mission and loadout in the hangar. Approach the target, evade its defenses, and aim at vulnerable systems such as anti-aircraft guns, the bridge, ammunition or engines. Destroy the required targets to finish the mission. If a mission needs several attacks, continue the assault: existing target damage is retained. Spend earned coins on upgrades and new equipment. Pause to adjust sound, graphics and sensitivity.",
+  "gameURL": "https://playgama.com/export/game/kamikaze-flight?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "simulation",
+   "3d",
+   "physics"
+  ],
+  "tags": [
+   "ship-games",
+   "mission-games",
+   "destruction-games",
+   "webgl-games",
+   "1-player-games",
+   "sandbox-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/2ce043c4dbf34a5db25c4897a34d2ae2?width=1200",
+   "https://static.playgama.com/p-img/pg/icon/0c97b0a325f7455c84ee1d60ee65534c?width=218"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ru-RU",
+   "tr-TR"
+  ],
+  "screenOrientation": {
+   "horizontal": false,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/kamikaze-flight?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "126444",
+  "slug": "turballio",
+  "title": "Turball.io",
+  "description": "Turball.io is a browser car soccer game where speed, timing, and ball control decide every match. Take the wheel of a rocket powered car, race for boost, and send the ball flying toward the opposing goal. Jump, flip, powerslide, and air roll to pull off saves and spectacular shots.\nChoose your pace with Casual and Competitive playlists, with team formats ranging from focused 1v1 duels to chaotic 4v4 matches. Face AI opponents, develop your positioning, and learn when to attack or stay back to defend. Regular matches take you across a varied selection of arenas with different scenery, lighting, and skies.\nWant a different challenge? Hit the basketball court in Hoops, trade the ball for a puck in Snow Day, or shake up the action with Rumble powerups. Head into Free Play and training to practice aerials, refine your dribbling, and repeat tricky shots until they feel natural.\nYour car is part of your identity. Customize its look with detailed decals, paint finishes, wheels, and boost effects in a wide range of colors. Add a goal explosion to give every finish your signature celebration.\nThere is always another reward to work toward. Complete daily missions, tackle twenty weekly challenges, build your collection, and advance through the Turball Pass. Whether you are learning your first jump or chasing a timed aerial, Turball.io gives you room to practice, experiment, and improve. Buckle up, grab some boost, and make your next goal count.",
+  "howToPlayText": "Default controls\nW / S — Accelerate / Reverse; tilt forward / backward in the air\nA / D — Steer left / right\nLeft Mouse Button — Boost\nRight Mouse Button — Jump; press again for a double jump or directional flip\nShift — Powerslide on the ground; hold with A/D to air roll\nQ / E — Air roll left / right\nSpace — Toggle ball camera\nTab — Hold to view the scoreboard\nEsc — Open the pause menu / release the cursor\nSpace / Right Mouse Button — Skip or vote to skip a goal replay\nTraining controls\nBackspace — Reset the car and ball\n1 — Take possession\n2 — Start a dribble\n3 — Pass the ball\n4 — Launch the ball upward",
+  "gameURL": "https://playgama.com/export/game/turballio?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "io",
+   "action",
+   "sports",
+   "3d",
+   "car",
+   "multiplayer",
+   "soccer",
+   "trending_now_ios",
+   "trending_now_android"
+  ],
+  "tags": [
+   "customization-games",
+   "competitive-games",
+   "arena-games",
+   "webgl-games",
+   "1-player-games",
+   "car-with-split-screen"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/2536901617964bfdb8abcc115d9bbe90?width=1200",
+   "https://static.playgama.com/p-img/pg/icon/84f591fdf980435daacbb2081629f9ff?width=218"
+  ],
+  "supportedLanguages": [
+   "en-US"
+  ],
+  "screenOrientation": {
+   "horizontal": false,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/turballio?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' frameborder='0' width='800' height='450'></iframe>"
  }
 ]
