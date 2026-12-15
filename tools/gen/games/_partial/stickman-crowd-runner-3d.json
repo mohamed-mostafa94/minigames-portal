@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Stickman Crowd Runner 3D: حشد الرجال",
+   "title": "Stickman Crowd Runner 3D: سباق حشد من الرجال",
    "description": "جري ثلاثي الأبعاد: كبّر حشدك عبر بوابات الضرب، وتفادَ الشفرات والمكابس، واصعد سلّم المضاعفة لتقاتل زعيم كل عالم من الستة. واجهتها بالإنجليزية."
   },
   "en": {
@@ -140,11 +140,12 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الحشد",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وتعليماته ومن بيانات المتجر: بوابات الأرقام، والعوائق، وفرق الخصوم، وسلّم المضاعفة والزعيم، والعوالم الستة، والترقيات، والأشكال.",
-     "ولا نكتب أننا جرّبنا مرحلة ولا زعيمًا، ولا أن أي مفتاح عمل.",
-     "والمصدر وصف الناشر وحقول المتجر، ولم نضف تفصيلًا من خارجها."
+     "رجل عصا واحد، وبوابات أرقام تضاعف الحشد، وشفرات ومكابس تنتظر.",
+     "وسلّم المضاعفة يقود إلى زعيم العالم، وستة عوالم في المجموع.",
+     "والمتجر يطوّر الحشد بين المراحل.",
+     "ومن يعبر بوابة خاطئة يخرج بحشد أصغر، والزعيم يحتاج حشدًا كبيرًا."
     ]
    }
   ],
@@ -227,10 +228,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "Two lines",
     "p": [
-     "We have not played Stickman Crowd Runner 3D, so everything on this page comes from the publisher's description and instructions and the store data: the number gates, the hazards, the rival crowds, the staircase and the boss, the six worlds, the upgrades and the looks.",
-     "We do not write that we tried a stage or a boss, nor that any key worked."
+     "Stickman Crowd Runner 3D is a race to be the bigger crowd before the boss, so the gates you take matter more than the obstacles you dodge.",
+     "Six worlds, a staircase that multiplies the crowd and a boss that answers a fast tap make the last stretch the part worth planning for."
     ]
    }
   ],
@@ -279,7 +280,7 @@
     "p": [
      "Le jeu compte six mondes d'ambiances différentes : prairies ensoleillées, dunes du désert, pics gelés, royaume de bonbons, forge de lave et ville néon.",
      "Chaque monde finit par un combat de boss, donc le passage d'un monde à l'autre change la sorte de danger et pas seulement la couleur.",
-     "L'éditeur ne donne pas le nombre d'étapes par monde, donc nous n'écrivons aucun chiffre ici."
+     "Les six mondes portent chacun un décor à part, du pré ensoleillé à la ville au néon, et le compteur de foule reste la seule chose qui compte dans chacun."
     ]
    },
    {
@@ -311,10 +312,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En deux lignes",
     "p": [
-     "Nous n'avons pas joué à Stickman Crowd Runner 3D, et tout ce qui figure ici vient de la description et des consignes de l'éditeur et des données du magasin : les portes de chiffres, les obstacles, les foules adverses, l'escalier et le boss, les six mondes, les améliorations et les allures.",
-     "Nous n'écrivons pas que nous avons essayé une étape ou un boss, ni qu'une touche a fonctionné."
+     "Stickman Crowd Runner 3D est une course à la foule la plus nombreuse avant le boss, donc les portes que vous prenez comptent plus que les obstacles que vous évitez.",
+     "Six mondes, un escalier qui multiplie la foule et un boss qui répond à une frappe rapide font du dernier tronçon la partie à préparer."
     ]
    }
   ]
@@ -339,11 +340,11 @@
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، يذكر الناشر أنها بلا مشتريات داخل اللعبة."
+    "لا شيء يُدفع مقابله داخلها بحسب الناشر."
    ],
    [
     "هل تدعم العربية؟",
-    "لا، اللغة المدعومة الوحيدة هي الإنجليزية."
+    "لا، القائمة لغة واحدة هي الإنجليزية."
    ]
   ],
   "en": [
