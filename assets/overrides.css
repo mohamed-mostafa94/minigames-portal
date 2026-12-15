@@ -58,9 +58,9 @@ body.expanded .stage-frame .stage-ctl{
 @media(max-width:759px){.pg-ad{max-width:300px;min-height:250px}.pg-ad>div{min-height:250px}}
 
 /* square unit in the middle of the article text: 336x280 desktop, 300x250 phone (Main, 22:09) */
-.pg-ad-sq{max-width:336px;min-height:280px;margin:22px auto}
-.pg-ad-sq>div{min-height:280px;width:100%}
-@media(max-width:759px){.pg-ad-sq{max-width:300px;min-height:250px}.pg-ad-sq>div{min-height:250px}}
+.pg-ad-sq{max-width:300px;min-height:250px;margin:22px auto}
+.pg-ad-sq>div{min-height:250px;width:100%}
+@media(min-width:760px){.pg-ad-sq{max-width:300px;min-height:250px}.pg-ad-sq>div{min-height:250px}}
 
 /* header unit under the nav bar: 728x90 desktop, a 320x50 strip on a phone (Main, 22:11) */
 .pg-ad-hd{max-width:728px;min-height:90px;margin:16px auto 18px}
@@ -79,13 +79,17 @@ body.expanded .stage-frame .stage-ctl{
      screen height (88vh; 792px at 1440x900), the width comes out of the game's own ratio, and the
      one hard limit is that it never takes more than 60% of the page width. */
   .b2-play[data-por] .b2-gcard.b2-gcard-narrow,
-  .b2-play[data-por] .b2-gcard{width:calc(88vh * var(--gcardr,1))!important;
+  .b2-play[data-por] .b2-gcard{background:transparent!important;width:calc(88vh * var(--gcardr,1))!important;
     max-width:60vw!important;height:88vh!important;min-height:0;margin-inline:auto;
     position:relative;isolation:isolate}
   .b2-play[data-por] .b2-gcard::before{content:"";position:absolute;inset:-22px;z-index:-1;
     background-image:var(--pb);background-size:cover;background-position:center;
     filter:blur(40px) saturate(1.05);transform:scale(1.05);opacity:.55;
     border-radius:20px;pointer-events:none}
+  .b2-play[data-por] .b2-gcard .stage,
+  .b2-play[data-por] .b2-gcard .stage-frame,
+  .b2-play[data-por] .b2-gcard .poster,
+  .b2-play[data-por] .b2-gcard .poster-bg{background:transparent!important}
   .b2-play[data-por] .b2-rail{display:grid;grid-template-columns:1fr;gap:14px;max-width:180px;
     max-height:none;overflow:visible;align-content:start;padding-top:4px}
   .b2-play[data-por] .b2-rail-l{justify-self:end}

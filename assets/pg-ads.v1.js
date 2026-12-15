@@ -30,7 +30,7 @@
         var cn = box.className;
         var sizes;
         if (cn.indexOf('pg-ad-hd') > -1) sizes = mobile ? [[320, 50]] : [[728, 90]];
-        else if (cn.indexOf('pg-ad-sq') > -1) sizes = mobile ? [[300, 250]] : [[336, 280]];
+        else if (cn.indexOf('pg-ad-sq') > -1) sizes = [[300, 250]];
         else sizes = mobile ? [[300, 250]] : [[728, 90]];
         window.pgAds.requestPageAd({ el: el.id, type: box.getAttribute('data-ad'), sizes: sizes });
       } catch (e) { box.setAttribute('data-failed', '1'); }
