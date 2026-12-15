@@ -45,7 +45,7 @@
    "description": "بلياردو ثمانية ثلاثي الأبعاد: صوّب واضبط القوة وأفرغ مجموعتك قبل الثمانية، ضد حاسوب بثلاث درجات أو صديق على الجهاز نفسه."
   },
   "en": {
-   "title": "Your Billiards Eight Ball: 8-ball in 3D",
+   "title": "Your Billiards Eight Ball: 3D pool against the machine | Box Games",
    "description": "3D eight-ball pool: aim the cue, set the power, empty your group before the black, against a machine at three levels or a friend on one device."
   },
   "fr": {
@@ -85,7 +85,7 @@
    {
     "h2": "لاعبان على جهاز",
     "p": [
-     "الوصف يذكر وضع لاعبين على الجهاز نفسه، أي تمرير الجهاز بين لاعبين في الغرفة نفسها.",
+     "الوصف يذكر وضع Pass & Play، أي تمرير الجهاز بين لاعبين في الغرفة نفسها.",
      "فلا حاجة إلى اتصال بالإنترنت ولا إلى حساب ثانٍ.",
      "ومن هنا فهي أقرب إلى طاولة حقيقية يشترك فيها اثنان.",
      "ومن هنا فالمباراة تبدأ في ثانية، وهذا ما يجعله مناسبًا للجلسات القصيرة."
@@ -123,7 +123,7 @@
     "h2": "الشاشة الأفقية",
     "p": [
      "أفقي، وهو ما تحتاجه طاولة مستطيلة تُرى من طرفها.",
-     "والسجل يذكر نسخة للهاتفين مع نسخة للحاسوب.",
+     "ووصف الناشر يذكر نسخة للهاتفين مع نسخة للحاسوب.",
      "ومن هنا فاللعبة تُفتح على الهاتف كما تُفتح على الحاسوب.",
      "ومن هنا فالطاولة تُرى كاملة بلا تحريك للشاشة."
     ]
@@ -131,7 +131,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "لا لغة معلنة في السجل غير الإنجليزية.",
+     "لا لغة معلنة في بيانات المتجر غير الإنجليزية.",
      "والقاعدة معروفة لمن لعب بلياردو مرة، فالنص أقل أهمية.",
      "والعربية ليست في القائمة.",
      "ومن هنا فالواجهة لا تعيق من لا يقرأ الإنجليزية."
@@ -140,9 +140,9 @@
    {
     "h2": "الشراء",
     "p": [
-     "السجل ينفي وجود شراء داخلي في هذه اللعبة.",
+     "بيانات المتجر تنفي وجود شراء داخلي في هذه اللعبة.",
      "فالطاولة كلها متاحة بلا دفع.",
-     "ولا يذكر السجل إعلانات.",
+     "ولا يذكر الوصف إعلانات.",
      "ومن ثمّ فالمباراة كلها على حساب التصويب."
     ]
    },
@@ -210,7 +210,7 @@
    {
     "h2": "Two on one device",
     "p": [
-     "Two-player mode hands the device between two players in the same room.",
+     "Pass & Play hands the device between two players in the same room.",
      "No connection and no second account are needed, so a frame starts in a second.",
      "That is what makes it fit a short sitting, and it is the nearest a browser table gets to a real one."
     ]
@@ -306,7 +306,7 @@
    {
     "h2": "Deux sur un appareil",
     "p": [
-     "Le mode à deux joueurs fait passer l'appareil entre deux joueurs de la même pièce.",
+     "Le mode Pass & Play fait passer l'appareil entre deux joueurs de la même pièce.",
      "Aucune connexion ni second compte n'est nécessaire, une manche démarre donc en une seconde.",
      "C'est ce qui le rend apte à une courte séance, et c'est ce qui rapproche le plus une table de navigateur d'une vraie."
     ]
@@ -387,7 +387,7 @@
    ],
    [
     "هل ألعب مع صديق؟",
-    "نعم، بوضع لاعبين على الجهاز نفسه."
+    "نعم، في وضع Pass & Play على الجهاز نفسه."
    ],
    [
     "كيف أضبط القوة؟",
@@ -413,7 +413,7 @@
    ],
    [
     "Can I play with a friend?",
-    "Yes, in two-player mode on the same device."
+    "Yes, in Pass & Play on the same device."
    ],
    [
     "How do I set power?",
@@ -439,7 +439,7 @@
    ],
    [
     "Peut-on jouer avec un ami ?",
-    "Oui, à deux joueurs sur le même appareil."
+    "Oui, en Pass & Play sur le même appareil."
    ],
    [
     "Comment régler la puissance ?",
