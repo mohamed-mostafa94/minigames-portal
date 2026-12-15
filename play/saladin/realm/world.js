@@ -19,7 +19,7 @@ const GREEN_SEATS = [
 const MAPS = {
     green: { river: true, ponds: [{ x: -104, z: 96, r: 10 }, { x: 104, z: -96, r: 10 }, { x: -118, z: -96, r: 15 }, { x: 118, z: 96, r: 15 }, { x: -40, z: 150, r: 9 }, { x: 40, z: -150, r: 9 }, { x: -170, z: -40, r: 13 }, { x: 170, z: 40, r: 13 }],
         iron: [{ x: -30, z: 104, r: 12 }, { x: 30, z: -104, r: 12 }, { x: -150, z: 50, r: 14 }, { x: 150, z: -50, r: 14 }], hills: [], rough: 1, trees: 1,
-        pal: { a: [118, 130, 70], b: [150, 146, 86], dry: [180, 160, 108] }, tuft: 0.16,
+        pal: { a: [92, 128, 58], b: [122, 146, 70], dry: [170, 156, 102] }, tuft: 0.16,
         spots: [[-85, -72], [45, -72], [-20, -108], [-20, -40]], mid: [-20, -72], clear: [-112, -124, 72, -30] },
     // dry limestone hills, two horns in the middle, only a few wells and the lake far off in the north-east
     hattin: { river: false, ponds: [{ x: 118, z: -112, r: 30 }, { x: -46, z: 34, r: 3.4 }, { x: 46, z: -34, r: 3.4 }, { x: -40, z: -50, r: 3 }],
@@ -38,13 +38,26 @@ const MAPS = {
         pal: { a: [146, 146, 88], b: [170, 160, 104], dry: [200, 184, 134] }, tuft: 0.15, city: 'acre', cityAt: { x: -62, z: -62, w: 26, d: 34 },
         spots: [[-46, 24], [90, 0], [20, -86], [20, 90]], mid: [20, 0], clear: [-80, -120, 130, 120],
         castle: { seats: [[-50, 125], [145, -110]], woods: [[-15, 155], [-60, 85], [165, -70], [110, -145]], iron: [{ x: 25, z: 170, r: 12 }, { x: 170, z: -165, r: 12 }], ponds: [{ x: 15, z: 105, r: 8 }, { x: 115, z: -170, r: 8 }] } }
+,
+    // Kerak: a red sandstone ridge between deep dry valleys, a few wells, almost no trees
+    kerak: { river: false, ponds: [{ x: -60, z: 40, r: 3.2 }, { x: 60, z: -40, r: 3.2 }, { x: 0, z: 0, r: 2.6 }], iron: [{ x: -20, z: 110, r: 12 }, { x: 20, z: -110, r: 12 }],
+        hills: [{ x: 0, z: 0, r: 14, h: 9 }, { x: -70, z: -60, r: 24, h: 8 }, { x: 70, z: 60, r: 24, h: 8 }, { x: -120, z: 20, r: 20, h: 6 }, { x: 120, z: -20, r: 20, h: 6 }], rough: 2.6, trees: 0.06,
+        pal: { a: [172, 124, 86], b: [192, 146, 102], dry: [210, 168, 122] }, tuft: 0.08, wells: true, dust: true,
+        spots: [[-80, 0], [80, 0], [0, -80], [0, 80]], mid: [0, 0], clear: [-120, -120, 120, 120],
+        castle: { seats: [[-125, 90], [125, -90]], woods: [[-160, 60], [-100, 140], [160, -60], [100, -140]], iron: [{ x: -70, z: 150, r: 12 }, { x: 70, z: -150, r: 12 }], ponds: [{ x: -160, z: 120, r: 7 }, { x: 160, z: -120, r: 7 }] } },
+    // Damietta: the green Nile delta by the sea, the river across it, palms and fields everywhere
+    damietta: { river: true, sea: -150, ponds: [{ x: 60, z: 110, r: 12 }, { x: -20, z: -120, r: 10 }, { x: 140, z: -40, r: 9 }], iron: [{ x: 60, z: -120, r: 12 }, { x: 110, z: 130, r: 12 }], hills: [], rough: 0.5, trees: 1.25,
+        pal: { a: [100, 132, 62], b: [126, 150, 74], dry: [172, 162, 106] }, tuft: 0.2,
+        spots: [[-60, -72], [70, -72], [10, -110], [10, -40]], mid: [10, -72], clear: [-100, -124, 120, -30],
+        castle: { seats: [[-70, 120], [140, -110]], woods: [[-40, 160], [-110, 90], [170, -70], [100, -150]], iron: [{ x: 10, z: 165, r: 12 }, { x: 175, z: -165, r: 12 }], ponds: [{ x: -20, z: 100, r: 8 }, { x: 110, z: -170, r: 8 }] } }
 };
+export const MAP_LIST = ['green', 'hattin', 'jerusalem', 'acre', 'kerak', 'damietta'];
 const _mq = new URLSearchParams(location.search).get('map');
 let _mover = null;
 try { const so = sessionStorage.getItem('mapgo'); if (so && MAPS[so]) { _mover = so; sessionStorage.removeItem('mapgo'); } } catch (e) { /* storage off */ }
 // with no land named, a castle game opens on the land of its saved game, so «continue» needs no second load
 let _msave = null;
-try { const qs = new URLSearchParams(location.search); if (!qs.has('mode') && !qs.has('auto') && location.hash !== '#battle') { const sv = JSON.parse(localStorage.getItem('saladin-save-1') || 'null'); if (sv && MAPS[sv.map]) _msave = sv.map; } } catch (e) { /* storage off or a broken save */ }
+try { const qs = new URLSearchParams(location.search); if (!qs.has('mode') && !qs.has('auto') && !qs.has('train') && location.hash !== '#battle') { const sv = JSON.parse(localStorage.getItem('saladin-save-1') || 'null'); if (sv && MAPS[sv.map]) _msave = sv.map; } } catch (e) { /* storage off or a broken save */ }
 export const MAP = MAPS[_mq] ? _mq : (_mover || _msave || 'green');
 export const CFG = MAPS[MAP];
 // a castle game on a named field adds its own ponds and iron hills to the field's
@@ -333,17 +346,39 @@ function lerp3(a, b, t) { return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1])
 // earth where the castles stand
 // painted in slices with pauses between them, so the loading bar keeps moving while the land is made
 let groundCanvas = null;
+// the painted ground of each map is kept on the phone after the first time (IndexedDB), so later games open
+// in a moment instead of painting three million pixels again
+const GROUND_KEY = 'ground-' + MAP + '-b81-1792';
+function groundDb() {
+    return new Promise((ok, no) => { try { const r = indexedDB.open('saladin-cache', 1); r.onupgradeneeded = () => r.result.createObjectStore('g'); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); } catch (e) { no(e); } });
+}
+async function groundCached() {
+    const db = await groundDb();
+    return new Promise(ok => { const q = db.transaction('g').objectStore('g').get(GROUND_KEY); q.onsuccess = () => ok(q.result || null); q.onerror = () => ok(null); });
+}
+function groundKeep(cv) {
+    try {
+        cv.toBlob(async blob => {
+            if (!blob) return;
+            try { const db = await groundDb(); const tx = db.transaction('g', 'readwrite'); const st = tx.objectStore('g'); st.put(blob, GROUND_KEY); } catch (e) { /* no room: paint next time */ }
+        }, 'image/webp', 0.93);
+    } catch (e) { /* no toBlob */ }
+}
 async function paintGround() {
     const S = 1792;
     const cv = document.createElement('canvas'); cv.width = cv.height = S;
     const ctx = cv.getContext('2d', { willReadFrequently: true });
+    try {
+        const blob = await Promise.race([groundCached(), new Promise(r => setTimeout(() => r(null), 1500))]);
+        if (blob) { const bmp = await createImageBitmap(blob); ctx.drawImage(bmp, 0, 0, S, S); groundCanvas = cv; await loadStep(0.7); return; }
+    } catch (e) { /* no cache here: paint it */ }
     {
         const img = ctx.createImageData(S, S);
         let tSlice = performance.now();
         const grassA = CFG.pal.a, grassB = CFG.pal.b, dry = CFG.pal.dry, sand = [204, 186, 140],
             mud = [112, 96, 70], clay = [158, 92, 60], rock = [124, 118, 108], earth = [150, 128, 92];
         for (let py = 0; py < S; py++) {
-            if (performance.now() - tSlice > 30) { await loadStep(0.2 + 0.5 * py / S); tSlice = performance.now(); }
+            if (performance.now() - tSlice > 90) { await loadStep(0.2 + 0.5 * py / S); tSlice = performance.now(); }
             for (let px = 0; px < S; px++) {
                 const x = -HALF + (px + 0.5) / S * HALF * 2, z = -HALF + (py + 0.5) / S * HALF * 2;
                 const h = groundHeight(x, z);
@@ -387,6 +422,7 @@ async function paintGround() {
         ctx.putImageData(img, 0, 0);
     }
     groundCanvas = cv;
+    groundKeep(cv);
 }
 function groundTexture() {
     const t = new THREE.CanvasTexture(groundCanvas);
@@ -500,6 +536,8 @@ export function buildWater() {
 // Aleppo pines and oaks on the hills, date palms at the water. One instanced mesh per part, so
 // a few hundred trees cost a handful of draw calls. A felled tree leaves a stump.
 export const trees = [];
+// the open ground round each castle, kept free of trees so there is room to build; the woods stand beyond it
+export const CLEAR_R = 52, TREE_LAYOUT = 2;
 export function plantTrees() {
     seed = 4242;
     const want = [];
@@ -508,7 +546,7 @@ export function plantTrees() {
         if (flags[k] & (F_WATER | F_FORD | F_IRON | F_EDGE)) continue;
         const [x, z] = cellCenter(i, j);
         let nearSeat = false;
-        for (const s of SEATS) if (Math.hypot(x - s.x, z - s.z) < 30) nearSeat = true;
+        for (const s of SEATS) if (Math.hypot(x - s.x, z - s.z) < CLEAR_R) nearSeat = true;
         if (nearSeat) continue;
         const forest = fbm(x * 0.035 + 20, z * 0.035 - 11, 3);
         const wetRiver = riverDist(x, z) < RIVER_HALF + 5;
@@ -522,13 +560,21 @@ export function plantTrees() {
     }
     // two woods kept close to each seat, so the first woodcutter has work within reach
     const woods = MAP === 'green' ? [[-98, 52], [-48, 56], [98, -52], [48, -56]] : CFG.castle.woods;
-    for (const [wx, wz] of woods) for (let n = 0; n < 34; n++) {
+    for (let [wx, wz] of woods) {
+        // each wood moved out to just beyond the open ground, on the same side of the castle as before
+        let near = SEATS[0], nd = 1e9; for (const s of SEATS) { const d = Math.hypot(wx - s.x, wz - s.z); if (d < nd) { nd = d; near = s; } }
+        if (nd < CLEAR_R + 12) { const k = (CLEAR_R + 12) / Math.max(1, nd); wx = near.x + (wx - near.x) * k; wz = near.z + (wz - near.z) * k; }
+        wx = Math.max(-HALF + 14, Math.min(HALF - 14, wx)); wz = Math.max(-HALF + 14, Math.min(HALF - 14, wz));
+        for (let n = 0; n < 34; n++) {
         const a = rng() * Math.PI * 2, r = Math.sqrt(rng()) * 11;
         const x = wx + Math.cos(a) * r, z = wz + Math.sin(a) * r;
         const [ci, cj] = cellOf(x, z);
         const k = idx(ci, cj);
         if (flags[k] & (F_WATER | F_FORD | F_CLAY)) continue;
+        let close = false; for (const s of SEATS) if (Math.hypot(x - s.x, z - s.z) < CLEAR_R) close = true;
+        if (close) continue;
         want.push([x, z, rng() < 0.7 ? 0 : 1, k]);
+    }
     }
     for (const [x, z, kind, k] of want) {
         if (treeAt[k] >= 0) continue;
@@ -676,7 +722,7 @@ export function buildForest(list) {
         const y = groundHeight(t.x, t.z) - 0.1;
         const fall = t.fallT < 0 ? 0 : Math.min(1, t.fallT / 1.4);
         const growing = t.grow !== undefined && t.grow < 1;
-        const gone = !t.alive && fall >= 1 && !growing;
+        const gone = (!t.alive && fall >= 1 && !growing) || t.seeThru;
         e.set(growing ? 0 : Math.pow(fall, 2) * 1.5, t.r, 0, 'YXZ'); q.setFromEuler(e);
         s.setScalar(gone ? 0.0001 : t.s * (growing ? Math.max(0.04, t.grow) : 1));
         p.set(t.x, y, t.z);
@@ -709,7 +755,32 @@ export function buildForest(list) {
     const touched = new Set(), growing = new Set();
     const foliage = [];
     for (const k of chunks) if (k) foliage.push(k.pines, k.oaks, k.palms);
+    // the trees in the way of the view step aside: those round the spot he looks at and those between it and
+    // the camera, so a fight in a wood can be watched; they come back when the camera moves on
+    const thinned = new Set();
     group.userData = {
+        see(tx, tz, cx, cz, on) {
+            // nothing to do while the view stands still
+            const key = on ? Math.round(tx / 1.5) + ',' + Math.round(tz / 1.5) + ',' + Math.round(cx / 2) + ',' + Math.round(cz / 2) : 'off';
+            if (key === this.lastKey) return; this.lastKey = key;
+            const keep = new Set();
+            if (on) {
+                const dx = cx - tx, dz = cz - tz, L2 = dx * dx + dz * dz || 1;
+                for (const t of list) {
+                    if (!t.alive) continue;
+                    const ox = t.x - tx, oz = t.z - tz;
+                    if (Math.abs(ox) > 60 || Math.abs(oz) > 60) continue;
+                    if (ox * ox + oz * oz < 100) { keep.add(t); continue; }
+                    const u = Math.max(0, Math.min(1, (ox * dx + oz * dz) / L2)), px = ox - dx * u, pz = oz - dz * u;
+                    if (u > 0 && u < 0.92 && px * px + pz * pz < 30) keep.add(t);
+                }
+            }
+            let changed = false;
+            for (const t of thinned) if (!keep.has(t)) { t.seeThru = false; place(t); thinned.delete(t); changed = true; }
+            for (const t of keep) if (!thinned.has(t)) { t.seeThru = true; place(t); thinned.add(t); changed = true; }
+            // only the matrices change; the bounds stay as they were (a hidden tree is still inside them)
+            if (changed) for (const k of chunks) if (k && k.dirty) { k.dirty = false; for (const m of k.all) m.instanceMatrix.needsUpdate = true; }
+        },
         fell(t) { t.fallT = 0; t.grow = undefined; touched.add(t); },
         // a felled tree comes back: a sapling that grows to full size over some minutes
         clear(t) { t.alive = false; t.fallT = 99; t.grow = undefined; place(t); flush(); },

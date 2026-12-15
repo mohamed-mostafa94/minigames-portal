@@ -41,9 +41,9 @@ export function createHeroes(scene, opts = {}) {
     const loader = new GLTFLoader();
     const qA = new THREE.Quaternion(), qB = new THREE.Quaternion(), qC = new THREE.Quaternion(), e = new THREE.Euler();
     Promise.all(Object.entries(FILES).map(([k, url]) => new Promise((res) => {
-        fetch(url, { method: 'HEAD' }).then(r => {
+        fetch(new URL(url, import.meta.url).href, { method: 'HEAD' }).then(r => {
             if (!r.ok) return res();
-            loader.load(url, g => { src[k] = g.scene; res(); }, undefined, () => res());
+            loader.load(new URL(url, import.meta.url).href, g => { src[k] = g.scene; res(); }, undefined, () => res());
         }).catch(() => res());
     }))).then(() => {
         for (const k of Object.keys(src)) {
@@ -96,7 +96,7 @@ export function createHeroes(scene, opts = {}) {
             const t = f.swingT === undefined ? 9 : f.swingT, k = Math.min(1, t / 0.7);
             const blow = t < 0.7 ? (f.thrust ? (k < 0.4 ? -k : k < 0.55 ? (k - 0.4) * 6 - 0.4 : 0.5 * (1 - k)) : (k < 0.45 ? -k * 0.8 : k < 0.6 ? (k - 0.45) * 6 - 0.36 : 0.54 * (1 - k))) : 0;
             const walkTw = Math.sin(f.phase || 0) * 0.07 * Math.min(1, f.walk || 0);
-            e.set(f.pose === 'strike' ? Math.max(0, blow) * 0.25 : 0.04 * Math.min(1, f.walk || 0), (f.pose === 'strike' ? blow * 0.55 : walkTw), 0); qA.setFromEuler(e); turn(rg.Spine1, qA);
+            e.set((f.pose === 'strike' ? Math.max(0, blow) * 0.25 : 0.04 * Math.min(1, f.walk || 0)) + (p.breath || 0), (f.pose === 'strike' ? blow * 0.55 : walkTw), 0); qA.setFromEuler(e); turn(rg.Spine1, qA);
         }
     }
     const X = new THREE.Vector3(1, 0, 0), Z = new THREE.Vector3(0, 0, 1);
@@ -142,5 +142,11 @@ export function createHeroes(scene, opts = {}) {
         for (const f of crowd.figures) f.lod = false;
         for (const k in pool) for (const h of pool[k]) { h.root.visible = false; h.f = null; }
     }
-    return { tick, set enabled(v) { enabled = v; }, get ready() { return ready; } };
+    // build their shaders once, out of sight, so the first close look does not stall the game
+    function warm(renderer, camera) {
+        const all = []; for (const k in pool) for (const h of pool[k]) { all.push(h); h.root.visible = true; h.root.position.set(0, -60, 0); }
+        try { renderer.compile(scene, camera); } catch (e) { /* compiled on first sight instead */ }
+        for (const h of all) h.root.visible = false;
+    }
+    return { tick, warm, set enabled(v) { enabled = v; }, get ready() { return ready; } };
 }

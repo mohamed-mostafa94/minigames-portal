@@ -3,7 +3,7 @@
 // of each kind of figure is one instanced mesh, so a hundred and fifty men cost a few dozen draw
 // calls instead of thousands. The legs and arms swing on their own joints every frame.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b44';
+import { mergeGeos } from './world.js?v=b90';
 
 // ---------------------------------------------------------------- geometry kit
 function colored(geo, hex) {
@@ -16,7 +16,9 @@ function colored(geo, hex) {
     g.deleteAttribute('uv');
     return g;
 }
+const PHONE = typeof matchMedia !== 'undefined' && matchMedia('(pointer: coarse)').matches;
 function cyl(r0, r1, h, y, hex, seg = 7, x = 0, z = 0, rx = 0, rz = 0) {
+    if (PHONE) seg = Math.max(5, Math.ceil(seg * 0.6));
     const g = new THREE.CylinderGeometry(r1, r0, h, seg, 1);
     g.translate(0, h / 2, 0);
     if (rx || rz) { g.rotateX(rx); g.rotateZ(rz); }
@@ -30,6 +32,7 @@ function box(w, h, d, x, y, z, hex, rx = 0, ry = 0, rz = 0) {
     return colored(g, hex);
 }
 function ball(r, x, y, z, hex, sx = 1, sy = 1, sz = 1, det = 1) {
+    det = Math.min(det, PHONE ? (r < 0.06 ? 0 : 1) : 2);   // the crowd's men are small on screen: the close-up models are drawn by hero.js
     const g = new THREE.IcosahedronGeometry(r, det);
     g.scale(sx, sy, sz); g.translate(x, y, z);
     return colored(g, hex);
@@ -41,6 +44,7 @@ const SKIN = ['#b98a62', '#a5764f', '#c99c74', '#8f6444'];
 // a body of turned profile: hips, waist, chest and shoulders in one smooth piece, a little flat
 // front to back like a man's, shaded darker towards the hem so the cloth has depth
 function lathe(profile, hex, seg = 16, flat = 0.74) {
+    if (PHONE) seg = Math.max(8, Math.ceil(seg * 0.55));
     const g = new THREE.LatheGeometry(profile.map(([r, y]) => new THREE.Vector2(r, y)), seg);
     g.scale(1, 1, flat);
     const c = colored(g, hex);
@@ -92,7 +96,7 @@ function head(o) {
     }
     if (o.wrap) {   // a turban: wound cloth in rings, and a tail at the back
         L.push(ball(0.135, 0, 1.69, -0.005, o.wrap, 1.05, 0.62, 1.05, 2));
-        for (let k = 0; k < 3; k++) { const t = new THREE.TorusGeometry(0.118 - k * 0.012, 0.028, 6, 16); t.rotateX(Math.PI / 2 + 0.12 * (k - 1)); t.translate(0, 1.655 + k * 0.04, -0.005); L.push(colored(t, o.wrap)); }
+        for (let k = 0; k < 3; k++) { const t = new THREE.TorusGeometry(0.118 - k * 0.012, 0.028, PHONE ? 4 : 6, PHONE ? 9 : 16); t.rotateX(Math.PI / 2 + 0.12 * (k - 1)); t.translate(0, 1.655 + k * 0.04, -0.005); L.push(colored(t, o.wrap)); }
         L.push(box(0.07, 0.2, 0.02, 0.03, 1.5, -0.12, o.wrap, 0.25));
     }
     if (o.helm === 'cone') { L.push(cyl(0.125, 0.02, 0.22, 1.66, '#7d7d7a', 14)); L.push(cyl(0.13, 0.13, 0.04, 1.64, '#5d5b55', 14)); L.push(cyl(0.012, 0.004, 0.08, 1.86, '#5d5b55', 6)); }
@@ -338,27 +342,36 @@ export function createCrowd(scene) {
         m2.setMatrixAt(f.slot, out);
     }
     let clockT = 0, lastT = performance.now();
+    const frus = new THREE.Frustum(), pv = new THREE.Matrix4(), sph = new THREE.Sphere(new THREE.Vector3(), 2.6);
     function update(cam) {
+        // men out of the picture are not posed at all this frame (a big army off screen cost the most here)
+        let cull = false;
+        if (cam && cam.projectionMatrix) { cam.updateMatrixWorld(); pv.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse); frus.setFromProjectionMatrix(pv); cull = true; }
         const now = performance.now(); clockT += Math.min(0.1, (now - lastT) / 1000); lastT = now;
+        const shadowOn = !(PHONE && figures.size > 140);
         for (const k of Object.values(kinds)) {
-            for (const p of k.parts) k[p].count = k.used;
+            for (const p of k.parts) { k[p].count = k.used; k[p].castShadow = shadowOn; }
         }
         for (const im of Object.values(loads)) im.count = 0;
         let nb = 0;
         const dtC = Math.min(0.1, clockT - (update.last || clockT)); update.last = clockT;
         for (const f of figures) {
             if (f.swingT !== undefined) f.swingT += dtC;
-            if (!f.visible) { hide(f); continue; }
+            if (f.hitT > 0) f.hitT -= dtC;
+            if (!f.visible) { hide(f); f.culled = false; continue; }
+            if (cull) { sph.center.set(f.x, f.y + 1, f.z); if (!frus.intersectsSphere(sph)) { if (!f.culled) { hide(f); f.culled = true; } continue; } f.culled = false; }
             // a fallen man lies on his side
             // lean into the walk, a little more under a load; breathe and sway a touch when still
             const still = 1 - Math.min(1, f.walk);
             const sw0 = f.pose === 'strike' ? swingCurve(f) : null;
-            const leanTo = f.fallen ? 0 : f.walk * 0.07 + (f.carry ? 0.06 : 0) + (f.pose === 'work' ? 0.1 : 0) + (sw0 ? sw0.lunge * 0.22 : 0);
+            const flinch = f.hitT > 0 ? Math.sin(Math.min(1, f.hitT / 0.35) * Math.PI) : 0;   // knocked back a step by a blow
+            const leanTo = f.fallen ? 0 : f.walk * 0.07 + (f.carry ? 0.06 : 0) + (f.pose === 'work' ? 0.1 : 0) + (sw0 ? sw0.lunge * 0.22 : 0) + (f.pose === 'guard' ? 0.07 : 0) - flinch * 0.2;
             f.lean += (leanTo - f.lean) * 0.15;
             const sway = still * Math.sin(clockT * 0.9 + f.idle) * 0.025;
             e.set((f.fallen ? -Math.PI / 2 * Math.min(1, f.fallen) : 0) + f.lean, f.rot + sway, Math.sin(f.phase) * 0.03 * f.walk, 'YXZ'); q.setFromEuler(e);
             // a cheer: little jumps of joy, each man to his own beat
-            const bob = f.pose === 'cheer' ? Math.max(0, Math.sin(clockT * 6.5 + f.idle * 7)) * 0.16 : f.walk ? (Math.abs(Math.cos(f.phase)) - 0.6) * 0.045 : Math.sin(clockT * 1.7 + f.idle) * 0.004;
+            const bob = f.pose === 'cheer' ? Math.max(0, Math.sin(clockT * 6.5 + f.idle * 7)) * 0.16 : f.walk ? (Math.abs(Math.cos(f.phase)) - 0.6) * 0.045
+                : f.pose === 'guard' ? -0.05 + Math.abs(Math.sin(clockT * 3.2 + f.idle * 5)) * 0.03 : Math.sin(clockT * 1.7 + f.idle) * 0.008;
             const k = f.k;
             if (k.mounted) {
                 // the horse at a walk or a gallop, the rider sitting up on it
@@ -380,28 +393,39 @@ export function createCrowd(scene) {
             k.body.setMatrixAt(f.slot, base);
             // the head looks about when he stands, down at his work, ahead when he walks
             const look = f.pose === 'work' || f.pose === 'fish' ? 0 : (1 - Math.min(1, f.walk)) * Math.sin(clockT * 0.35 + f.idle * 3) * 0.55;
-            const nod = f.pose === 'work' ? 0.35 : f.pose === 'aim' ? -0.05 : f.walk * 0.05;
+            const nod = (f.pose === 'work' ? 0.35 : f.pose === 'aim' ? -0.05 : f.pose === 'guard' ? 0.12 : f.walk * 0.05) - flinch * 0.3;
             e.set(nod, look, 0); q.setFromEuler(e);
             part.compose(v.set(0, NECK, 0), q, s.set(1, 1, 1));
             out.multiplyMatrices(base, part);
             k.head.setMatrixAt(f.slot, out);
             // the legs: the hip swings, the knee folds while the foot travels forward
-            const w = f.walk, sw = Math.sin(f.phase) * 0.5 * w, cp = Math.cos(f.phase);
-            const kneeL = w * (0.1 + 0.95 * Math.max(0, -cp)), kneeR = w * (0.1 + 0.95 * Math.max(0, cp));
+            const w = f.walk, cp = Math.cos(f.phase);
+            // standing still is not standing frozen: the weight shifts from foot to foot; a fighter stands
+            // with one foot forward and his knees bent, ready
+            const shift = still * Math.sin(clockT * 0.55 + f.idle * 2) * (f.pose === 'guard' ? 0 : 0.07);
+            const stance = f.pose === 'guard' ? still * 0.22 : 0;
+            const sw = Math.sin(f.phase) * 0.5 * w + shift + stance;
+            let kneeL = w * (0.1 + 0.95 * Math.max(0, -cp)) + still * Math.max(0, shift) * 1.5, kneeR = w * (0.1 + 0.95 * Math.max(0, cp)) + still * Math.max(0, -shift) * 1.5;
+            if (f.pose === 'guard') { kneeL += still * 0.35; kneeR += still * 0.3; }
             const legLean = -f.lean;   // the feet stay under him when he leans
             if (k.mounted) { limb(f, k.legL, k.shinL, -HIP_X - 0.04, HIP_Y, -1.25, 0.5, KNEE, 1.5); limb(f, k.legR, k.shinR, HIP_X + 0.04, HIP_Y, -1.25, -0.5, KNEE, 1.5); }
             else {
             limb(f, k.legL, k.shinL, -HIP_X, HIP_Y, sw + legLean, 0, KNEE, kneeL);
             limb(f, k.legR, k.shinR, HIP_X, HIP_Y, -sw + legLean, 0, KNEE, kneeR);
             }
-            let aL = -sw * 0.8, aR = sw * 0.8, zL = 0.1 + still * 0.02, zR = -0.1 - still * 0.02;
+            const armIdle = still * Math.sin(clockT * 0.8 + f.idle * 4) * 0.06;
+            let aL = -sw * 0.8 * w - armIdle, aR = sw * 0.8 * w + armIdle - still * 0.12, zL = 0.1 + still * 0.04, zR = -0.1 - still * 0.04;
             let eL = -0.25 - w * 0.25 - Math.max(0, -sw) * 0.5, eR = -0.25 - w * 0.25 - Math.max(0, sw) * 0.5;
             if (f.pose === 'work') {
                 // the tool comes over the shoulder and down: chop, dig, hoe, hammer
                 const c = (Math.sin(f.workT * 5.5) + 1) / 2;
                 aR = -0.4 - c * 2.3; aL = -0.5 - c * 1.2; zL = 0.25; eR = -0.15 - (1 - c) * 0.35; eL = -0.35;
             } else if (f.pose === 'fish') { aR = -1.1; aL = -0.9; zL = 0.35; eR = -0.2; eL = -0.5; }
-            else if (f.pose === 'aim') { aR = -1.45; aL = -1.55; zL = 0.2; zR = -0.3; eR = -0.9; eL = 0; }
+            else if (f.pose === 'aim') {
+                // the bow arm held out, the string hand drawn back to the cheek and let go, again and again
+                const d = (Math.sin(clockT * 2.4 + f.idle * 5) + 1) / 2, rel = d > 0.92 ? (d - 0.92) * 12 : 0;
+                aR = -1.45 + d * 0.12 - rel * 0.2; aL = -1.55; zL = 0.2; zR = -0.3 - d * 0.15; eR = -0.35 - d * 1.15 + rel * 0.8; eL = -0.05;
+            }
             else if (f.pose === 'strike') {
                 // the swing follows the real blow: wind up, strike, recover, then the guard until the next
                 const s = sw0;
@@ -411,10 +435,15 @@ export function createCrowd(scene) {
                 // both arms up, the weapon shaken at the sky
                 const pump = (Math.sin(clockT * 6.5 + f.idle * 7) + 1) / 2;
                 aR = -2.75 - pump * 0.35; aL = -2.45 - (1 - pump) * 0.35; zR = -0.25; zL = 0.25; eR = -0.15 - pump * 0.3; eL = -0.2;
-            } else if (f.pose === 'guard') { aR = -0.35 + Math.sin(clockT * 1.3 + f.idle) * 0.03; aL = -0.7; zL = 0.15; eR = -0.35; eL = -0.55; }
+            } else if (f.pose === 'guard') {
+                // weapon up and moving a little, shield arm across, watching for the next blow
+                const tw = Math.sin(clockT * 1.9 + f.idle * 3);
+                aR = -0.75 + tw * 0.12; aL = -0.95 - tw * 0.06; zL = 0.22; zR = -0.18; eR = -0.75 + tw * 0.15; eL = -0.9;
+            }
+            if (flinch) { aL -= flinch * 0.6; aR -= flinch * 0.4; eL -= flinch * 0.4; }
             if (f.carry) { aR = -2.75; zR = -0.25; eR = -0.35; }
             if (k.mounted) { aR = f.pose === 'cheer' ? -2.7 : f.pose === 'strike' ? -1.3 - Math.max(0, Math.sin(f.workT * 9)) * 0.4 : -0.9; eR = -0.6; zR = -0.05; aL = -0.7; eL = -0.8; }
-            const pz = f.pz || (f.pz = {}); pz.sw = sw + legLean; pz.kL = kneeL; pz.kR = kneeR; pz.aL = aL; pz.aR = aR; pz.eL = eL; pz.eR = eR; pz.look = look; pz.nod = nod; pz.bob = bob;
+            const pz = f.pz || (f.pz = {}); pz.sw = sw + legLean; pz.kL = kneeL; pz.kR = kneeR; pz.aL = aL; pz.aR = aR; pz.eL = eL; pz.eR = eR; pz.look = look; pz.nod = nod; pz.bob = bob; pz.breath = still * Math.sin(clockT * 1.7 + f.idle) * 0.035 + (f.pose === 'guard' ? 0.12 : 0) - flinch * 0.25;
             limb(f, k.armL, k.foreL, -SHO_X, SHO_Y, aL, zL, ELBOW, eL);
             limb(f, k.armR, k.foreR, SHO_X, SHO_Y, aR, zR, ELBOW, eR);
             if (f.carry && loads[f.carry]) {

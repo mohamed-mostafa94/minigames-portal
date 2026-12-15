@@ -667,8 +667,15 @@ B.gate = (s) => {
     g.add(merlons(4.0, 6.4, wall, s, 'x', 1.7, 0.5)); g.add(merlons(4.0, 6.4, wall, s, 'x', -1.7, 0.5));
     const arch = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 0.7, 4.02, 12, 1, false, 0, Math.PI), wall);
     arch.rotation.z = Math.PI / 2; arch.rotation.y = Math.PI / 2; arch.position.y = 4.35; g.add(arch);
-    const doors = block(1.38, 3.6, 0.12, M.wood, 0, 0.0, 1.6); g.add(doors);
-    g.userData.doors = doors;
+    // an iron portcullis: a grid of bars with spiked feet, raised into the arch to open and dropped to shut,
+    // with heavy timber doors behind it
+    const iron = new THREE.MeshStandardMaterial({ color: '#3e3f42', metalness: 0.75, roughness: 0.45 });
+    const port = new THREE.Group();
+    for (let i = 0; i < 6; i++) { const bar = new THREE.Mesh(new THREE.BoxGeometry(0.07, 3.7, 0.07), iron); bar.position.set(-0.6 + i * 0.24, 1.85, 0); bar.castShadow = true; port.add(bar); const sp = new THREE.Mesh(new THREE.ConeGeometry(0.06, 0.22, 5), iron); sp.rotation.x = Math.PI; sp.position.set(-0.6 + i * 0.24, -0.08, 0); port.add(sp); }
+    for (let k = 0; k < 6; k++) { const cross = new THREE.Mesh(new THREE.BoxGeometry(1.34, 0.06, 0.08), iron); cross.position.set(0, 0.35 + k * 0.62, 0); port.add(cross); }
+    port.position.set(0, 0, 1.72); g.add(port);
+    const doors = block(1.38, 3.6, 0.12, M.wood, 0, 0.0, 1.35); g.add(doors);
+    g.userData.doors = doors; g.userData.port = port;
     return g;
 };
 
@@ -692,6 +699,33 @@ B.mangonel = (s) => {
     g.userData.arm = arm; g.userData.ammo = stone;
     return g;
 };
+// the shipyard: a broad timber slipway on the shore with a hull on its stocks and a crane
+B.shipyard = (s) => {
+    const M = mats(), g = new THREE.Group();
+    g.add(block(5.8, 0.16, 5.8, M.wood, 0, 0.08, 0));
+    for (const x of [-2.6, 2.6]) for (const z of [-2.6, 0, 2.6]) g.add(block(0.22, 2.6, 0.22, M.dark, x, 1.3, z));
+    g.add(block(5.6, 0.18, 0.2, M.wood, 0, 2.6, -2.6)); g.add(block(5.6, 0.18, 0.2, M.wood, 0, 2.6, 2.6));
+    g.add(block(0.2, 0.18, 5.6, M.wood, -2.6, 2.6, 0)); g.add(block(0.2, 0.18, 5.6, M.wood, 2.6, 2.6, 0));
+    const hull = block(1.6, 0.9, 4.2, M.wood, 0, 0.75, 0.2); g.add(hull);
+    g.add(block(1.2, 0.5, 0.6, M.wood, 0, 1.0, 2.5)); g.add(block(0.12, 2.4, 0.12, M.dark, 0, 2.3, 0.4));
+    g.add(block(0.14, 3.4, 0.14, M.dark, 2.2, 1.7, -2.2)); g.add(block(2.6, 0.12, 0.12, M.dark, 1.0, 3.35, -2.2));
+    g.add(banner(s === 'ay' ? M.clothGreen : M.clothRed, -2.6, 2.7, -2.6, 1.6));
+    return g;
+};
+// the catapult tower: a broad square tower of stone with a mangonel on its roof, built as one; only the engine turns
+B.mangtower = (s) => {
+    const M = mats(), wall = s === 'ay' ? M.sand : M.lime;
+    const g = new THREE.Group();
+    g.add(block(5.6, 5.2, 5.6, wall));
+    g.add(merlons(5.6, 5.2, wall, s, 'x', 2.6)); g.add(merlons(5.6, 5.2, wall, s, 'x', -2.6));
+    g.add(merlons(5.6, 5.2, wall, s, 'z', 2.6)); g.add(merlons(5.6, 5.2, wall, s, 'z', -2.6));
+    for (const y of [1.6, 3.4]) for (const [x, z] of [[0, 2.82], [2.82, 0], [0, -2.82], [-2.82, 0]]) g.add(block(z ? 0.25 : 0.06, 0.9, z ? 0.06 : 0.25, M.dark, x, y, z));
+    const top = B.mangonel(s); top.position.y = 5.2; top.scale.setScalar(1.05);
+    g.add(top);
+    g.add(banner(s === 'ay' ? M.clothGreen : M.clothRed, 2.4, 5.2, 2.4, 2.2));
+    g.userData.arm = top.userData.arm; g.userData.ammo = top.userData.ammo; g.userData.turn = top;
+    return g;
+};
 // a ballista: a great crossbow on a turning stand
 B.ballista = (s) => {
     const M = mats();
@@ -711,14 +745,25 @@ B.ballista = (s) => {
     return g;
 };
 // a moat: a dug trench of muddy water with earth banks; it does not stop a man, it slows him
+// a timber bridge section: a plank deck on two beams, carried by posts driven into the bed, with a low rail
+B.bridge = (s) => {
+    const M = mats(), g = new THREE.Group();
+    const deck = block(2.05, 0.14, 2.05, M.wood, 0, 0.32, 0); deck.receiveShadow = true; g.add(deck);
+    for (let i = 0; i < 5; i++) g.add(block(0.04, 0.02, 2.05, M.dark, -0.82 + i * 0.41, 0.46, 0));
+    for (const x of [-0.75, 0.75]) g.add(block(0.18, 0.16, 2.05, M.dark, x, 0.18, 0));
+    for (const [x, z] of [[-0.85, -0.85], [0.85, -0.85], [-0.85, 0.85], [0.85, 0.85]]) { g.add(block(0.16, 2.4, 0.16, M.dark, x, -2.0, z)); g.add(block(0.1, 0.55, 0.1, M.wood, x, 0.46, z)); }
+    for (const x of [-0.95, 0.95]) g.add(block(0.08, 0.08, 2.05, M.wood, x, 0.95, 0));
+    return g;
+};
 B.moat = (s) => {
+    // one square of a straight ditch: earth banks along both sides, deep blue water filling it edge to edge,
+    // so the pieces join into one long rectangular moat
     const M = mats();
     const g = new THREE.Group();
     const pit = block(2.0, 0.06, 2.0, M.soil, 0, -0.04, 0); g.add(pit);
-    const w = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 1.7), new THREE.MeshStandardMaterial({ color: '#3d4a3a', roughness: 0.2, metalness: 0.1 }));
+    const w = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 2.0), new THREE.MeshStandardMaterial({ color: '#2f6f8f', roughness: 0.08, metalness: 0.25 }));
     w.rotation.x = -Math.PI / 2; w.position.y = 0.035; g.add(w);
-    for (const [x, z] of [[-0.95, 0], [0.95, 0]]) { const bank = block(0.12, 0.14, 2.0, M.soil, x, 0, z); g.add(bank); }
-    for (let i = 0; i < 4; i++) { const st = cylinder(0.04, 0.01, 0.45, M.wood, -0.6 + i * 0.4, 0.02, 0.3 * (i % 2 ? 1 : -1), 5); st.rotation.z = 0.5 * (i % 2 ? 1 : -1); g.add(st); }
+    for (const x of [-0.92, 0.92]) g.add(block(0.16, 0.16, 2.0, M.soil, x, 0, 0));
     return g;
 };
 

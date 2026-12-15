@@ -3,7 +3,8 @@
 const KEY = 'saladin-progress-1';
 const DAILY_POOL = [
     { id: 'qbWin', goal: 1 }, { id: 'raised', goal: 40 }, { id: 'burnt', goal: 3 }, { id: 'built', goal: 8 },
-    { id: 'castleWin', goal: 1 }, { id: 'ability', goal: 3 }, { id: 'qbWinMulti', goal: 1 }, { id: 'raised', goal: 80 }
+    { id: 'castleWin', goal: 1 }, { id: 'ability', goal: 3 }, { id: 'qbWinMulti', goal: 1 }, { id: 'raised', goal: 80 },
+    { id: 'raidWin', goal: 1 }, { id: 'raidWin', goal: 2 }, { id: 'built', goal: 15 }
 ];
 export const MEDALS = [
     { id: 'm_first', ic: '⚔️', test: s => s.qbWin >= 1 },
@@ -15,7 +16,9 @@ export const MEDALS = [
     { id: 'm_host', ic: '🛡️', test: s => s.raised >= 200 },
     { id: 'm_builder', ic: '🏗️', test: s => s.built >= 50 },
     { id: 'm_keep', ic: '🏰', test: s => s.castleWin >= 5 },
-    { id: 'm_conqueror', ic: '🌟', test: s => s.qbWin >= 10 }
+    { id: 'm_conqueror', ic: '🌟', test: s => s.qbWin >= 10 },
+    { id: 'm_raider', ic: '🗡️', test: s => (s.raidWin || 0) >= 5 },
+    { id: 'm_faithful', ic: '📅', test: s => (s.bestStreak || 0) >= 7 }
 ];
 function load() {
     let d = null;
@@ -52,12 +55,31 @@ export function event(id, n = 1, extra) {
     for (const m of MEDALS) if (!P.medals[m.id] && m.test(s)) { P.medals[m.id] = Date.now(); if (onMedal) onMedal(m); }
     save();
 }
-export function claim(i) {
+export function claim(i, mult = 1) {
     const m = daily()[i];
     if (!m || m.claimed || m.have < m.goal) return 0;
-    m.claimed = true; P.bank += 3; save();
-    return 3;
+    m.claimed = true; P.bank += 3 * mult; save();
+    return 3 * mult;
 }
+// something waiting to be taken (a finished mission, or today's check-in)
+export function ready() { return daily().some(m => !m.claimed && m.have >= m.goal); }
+// the daily check-in: a streak of days in a row, the gift grows to the seventh day, then starts again
+const STREAK = [1, 2, 3, 4, 5, 6, 10];
+export function checkIn() {
+    const d = today();
+    if (P.lastIn === d) return null;
+    const y = new Date(); y.setDate(y.getDate() - 1);
+    const yd = y.getFullYear() * 10000 + (y.getMonth() + 1) * 100 + y.getDate();
+    P.streak = P.lastIn === yd ? (P.streak || 0) + 1 : 1;
+    P.lastIn = d;
+    const day = ((P.streak - 1) % 7) + 1, gift = STREAK[day - 1];
+    P.bank += gift;
+    P.stats.bestStreak = Math.max(P.stats.bestStreak || 0, P.streak);
+    for (const m of MEDALS) if (!P.medals[m.id] && m.test(P.stats)) { P.medals[m.id] = Date.now(); if (onMedal) onMedal(m); }
+    save();
+    return { day, gift, streak: P.streak };
+}
+export function streak() { return { streak: P.streak || 0, day: (((P.streak || 1) - 1) % 7) + 1, gifts: STREAK }; }
 // glory waiting for the castle game; taken out once
 export function takeBank() { const g = P.bank; P.bank = 0; save(); return g; }
 export function bank() { return P.bank; }

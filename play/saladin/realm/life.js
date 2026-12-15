@@ -2,7 +2,7 @@
 // goats, camels in the dry country, fishing boats, clouds overhead and the winter rain.
 // Everything here is instanced or a single mesh, so it costs a few draw calls.
 import * as THREE from '../three.module.js?v=b11dec-a';
-import { mergeGeos } from './world.js?v=b44';
+import { mergeGeos } from './world.js?v=b90';
 
 function colored(geo, hex) {
     const g = geo.index ? geo.toNonIndexed() : geo;
@@ -259,6 +259,80 @@ export function boatModel() {
 }
 
 // ---------------------------------------------------------------- the sky: clouds, and rain in winter
+// a transport galley of the period: a long planked hull with a raised stern castle and a deck, a row of
+// oars a side, two masts with great square sails striped in the army's colours. The sails are furled up
+// to their yards in harbour and let fall full when she sails (userData.setSail(0..1)); the oars sweep.
+export function shipModel(stripe = '#2f5a3a') {
+    const g = new THREE.Group();
+    const hullM = new THREE.MeshStandardMaterial({ color: '#7a5230', roughness: 0.8, vertexColors: true, side: THREE.DoubleSide });
+    const deckM = new THREE.MeshStandardMaterial({ color: '#a07a4a', roughness: 0.85 });
+    const darkM = new THREE.MeshStandardMaterial({ color: '#3f2a18', roughness: 0.9 });
+    const sailM = new THREE.MeshStandardMaterial({ color: '#efe4c6', roughness: 0.95, side: THREE.DoubleSide });
+    const stripeM = new THREE.MeshStandardMaterial({ color: stripe, roughness: 0.95, side: THREE.DoubleSide });
+    const ropeM = new THREE.MeshStandardMaterial({ color: '#8a7a58', roughness: 1 });
+    const spar = (p0, p1, r, m) => { const d = p1.clone().sub(p0), len = d.length(); const c = new THREE.Mesh(new THREE.CylinderGeometry(r, r * 0.85, len, 7), m || darkM); c.position.copy(p0).addScaledVector(d, 0.5); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); c.castShadow = true; return c; };
+    // the hull: sections along its length, broad amidships, high and narrow at bow and stern
+    const SEC = 15, LEN = 9.6, PTS = 9, pos = [], col = [], idx = [];
+    for (let s = 0; s < SEC; s++) {
+        const t = s / (SEC - 1), z = (t - 0.5) * LEN;
+        const w = Math.pow(Math.sin(Math.pow(t, 0.9) * Math.PI), 0.55) * 1.45 + 0.05;
+        const sheer = 1.0 + Math.pow(Math.abs(t - 0.45) * 1.9, 2.2) * 0.9;
+        const keel = -0.55 + Math.pow(Math.abs(t - 0.5) * 1.8, 2) * 0.5;
+        for (let k = 0; k < PTS; k++) {
+            const a = Math.PI * k / (PTS - 1), x = -Math.cos(a) * w, y = keel + Math.sin(a) * (sheer - keel);
+            pos.push(x, y, z);
+            const band = y > sheer - 0.18 ? 0.62 : y < 0.02 ? 0.45 : (0.85 + (k % 2) * 0.12);   // dark wale, tarred bottom, planks
+            col.push(band, band, band);
+        }
+    }
+    for (let s = 0; s < SEC - 1; s++) for (let k = 0; k < PTS - 1; k++) { const a = s * PTS + k, b = a + PTS; idx.push(a, b, a + 1, a + 1, b, b + 1); }
+    const hg = new THREE.BufferGeometry(); hg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); hg.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); hg.setIndex(idx); hg.computeVertexNormals();
+    const hull = new THREE.Mesh(hg, hullM); hull.castShadow = true; hull.receiveShadow = true; g.add(hull);
+    const deck = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.08, LEN * 0.78), deckM); deck.position.y = 0.72; deck.receiveShadow = true; g.add(deck);
+    // the stern castle: a raised deck with a rail and a lantern
+    const castle = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.7, 1.9), deckM); castle.position.set(0, 1.15, -LEN * 0.38); castle.castShadow = true; g.add(castle);
+    for (const x of [-1.05, 1.05]) g.add(spar(new THREE.Vector3(x, 1.5, -LEN * 0.47), new THREE.Vector3(x, 1.5, -LEN * 0.29), 0.04));
+    const lamp = new THREE.Mesh(new THREE.SphereGeometry(0.12, 8, 6), new THREE.MeshStandardMaterial({ color: '#ffcf70', emissive: '#ff9a30', emissiveIntensity: 0.8 })); lamp.position.set(0, 2.0, -LEN * 0.5); g.add(lamp);
+    g.add(spar(new THREE.Vector3(0, 1.4, -LEN * 0.5), new THREE.Vector3(0, 2.0, -LEN * 0.5), 0.035));
+    // the bowsprit and a steering oar
+    g.add(spar(new THREE.Vector3(0, 1.7, LEN * 0.46), new THREE.Vector3(0, 2.6, LEN * 0.64), 0.07));
+    g.add(spar(new THREE.Vector3(1.2, 1.4, -LEN * 0.42), new THREE.Vector3(1.5, -0.4, -LEN * 0.55), 0.06));
+    // two masts, each with a yard and a great square sail made of strips that roll up to the yard
+    const sails = [];
+    for (const [mz, mh, sw] of [[LEN * 0.12, 9.6, 6.4], [-LEN * 0.18, 7.6, 5.0]]) {
+        g.add(spar(new THREE.Vector3(0, 0.7, mz), new THREE.Vector3(0, mh, mz), 0.11));
+        g.add(spar(new THREE.Vector3(-sw / 2 - 0.2, mh - 0.35, mz + 0.12), new THREE.Vector3(sw / 2 + 0.2, mh - 0.35, mz + 0.12), 0.07));
+        const top = mh - 0.45, H = mh - 1.7;
+        const sail = new THREE.Group(); sail.position.set(0, top, mz + 0.2);
+        // a bellied sail: a grid bent forward in the middle, with the army's stripes down it
+        const geo = new THREE.PlaneGeometry(sw, H, 8, 8); geo.translate(0, -H / 2, 0);
+        const pp = geo.attributes.position;
+        for (let i = 0; i < pp.count; i++) { const x = pp.getX(i), y = pp.getY(i); pp.setZ(i, Math.cos(x / sw * Math.PI) * Math.sin(-y / H * Math.PI) * 0.55); }
+        geo.computeVertexNormals();
+        const cloth = new THREE.Mesh(geo, sailM); cloth.castShadow = true; sail.add(cloth);
+        for (const sx of [-sw * 0.22, sw * 0.22]) { const sg = new THREE.PlaneGeometry(sw * 0.14, H, 1, 8); sg.translate(sx, -H / 2, 0); const sp = sg.attributes.position; for (let i = 0; i < sp.count; i++) { const x = sp.getX(i), y = sp.getY(i); sp.setZ(i, Math.cos(x / sw * Math.PI) * Math.sin(-y / H * Math.PI) * 0.55 + 0.015); } sg.computeVertexNormals(); sail.add(new THREE.Mesh(sg, stripeM)); }
+        g.add(sail); sails.push(sail);
+        // stays fore and aft
+        g.add(spar(new THREE.Vector3(0, mh, mz), new THREE.Vector3(0, 1.0, mz + 3.2), 0.02, ropeM));
+        g.add(spar(new THREE.Vector3(0, mh, mz), new THREE.Vector3(0, 1.0, mz - 3.2), 0.02, ropeM));
+        for (const x of [-1.3, 1.3]) g.add(spar(new THREE.Vector3(0, mh - 0.6, mz), new THREE.Vector3(x, 1.0, mz), 0.018, ropeM));
+    }
+    // a pennant at the main masthead
+    const pen = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 0.35), stripeM); pen.position.set(0.6, 7.4, LEN * 0.12); g.add(pen);
+    // the oars: eight a side, sweeping together
+    const oars = [];
+    for (const side of [-1, 1]) for (let i = 0; i < 8; i++) {
+        const piv = new THREE.Group(); piv.position.set(side * 1.35, 0.85, (i - 3.5) * 0.85);
+        const oar = spar(new THREE.Vector3(0, 0, 0), new THREE.Vector3(side * 2.4, -1.25, 0), 0.035, darkM);
+        const blade = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.45, 0.22), darkM); blade.position.set(side * 2.35, -1.22, 0); piv.add(oar, blade);
+        piv.userData.side = side; g.add(piv); oars.push(piv);
+    }
+    let full = 0;
+    g.userData.setSail = (k) => { full = k; for (const s of sails) { s.scale.y = 0.08 + k * 0.92; s.scale.z = 0.3 + k * 0.7; } };
+    g.userData.row = (t, on) => { for (const o of oars) { const a = on ? Math.sin(t * 2.6) * 0.35 : 0; o.rotation.y = a * o.userData.side; o.rotation.z = on ? Math.max(0, Math.cos(t * 2.6)) * 0.18 * o.userData.side : 0; } };
+    g.userData.setSail(0);
+    return g;
+}
 export function createWeather(scene) {
     const c = document.createElement('canvas'); c.width = c.height = 128;
     const x = c.getContext('2d');
