@@ -15,8 +15,8 @@
   "120": "https://static.playgama.com/p-img/pg/bandana-blitz/icon/5170ef7381b2487ba23f26595cefbd79?width=448"
  },
  "lede": {
-  "en": "Bandana Blitz is a fast paced retro run and gun game: you fight through a long campaign of enemy squads, vehicles, dangerous ground and large bosses, and each operation ends when you reach extraction.",
-  "fr": "Bandana Blitz est un jeu d'action rétro rapide : on traverse une longue campagne faite d'escouades ennemies, de véhicules, de terrains dangereux et de gros boss, et chaque opération se termine à l'extraction."
+  "en": "Bandana Blitz is a fast paced retro run and gun game: you fight through a long run of enemy squads, vehicles, dangerous ground and large bosses, and each operation ends when you reach extraction.",
+  "fr": "Bandana Blitz est un jeu d'action rétro rapide : on traverse un long parcours fait d'escouades ennemies, de véhicules, de terrains dangereux et de gros boss, et chaque opération se termine à l'extraction."
  },
  "controls": {
   "en": [
@@ -72,9 +72,9 @@
     ]
    },
    {
-    "h2": "The campaign and the bosses",
+    "h2": "The long run and the bosses",
     "p": [
-     "The campaign is long, with enemy squads, vehicles and hazardous environments, and its largest encounters end with huge bosses.",
+     "The main run is long, with enemy squads, vehicles and hazardous environments, and its largest encounters end with huge bosses.",
      "Because operations run long, checkpoints hold your progress during one, and because movement and aiming share the same keys, stepping back means aiming backwards, so plan the step before you press it."
     ]
    },
@@ -101,10 +101,10 @@
     ]
    },
    {
-    "h2": "After the campaign",
+    "h2": "After the main run",
     "p": [
-     "Beside the campaign there are daily challenges and boss hunts, with combat environments that change between operations.",
-     "Those modes serve whoever finished the campaign, or whoever wants a short session between two operations."
+     "Beside the main run there are daily challenges and boss hunts, with combat environments that change between operations.",
+     "Those modes serve whoever finished the main run, or whoever wants a short session between two operations."
     ]
    },
    {
@@ -161,9 +161,9 @@
     ]
    },
    {
-    "h2": "La campagne et les boss",
+    "h2": "Le long parcours et les boss",
     "p": [
-     "La campagne est longue, avec des escouades, des véhicules et des environnements dangereux, et ses plus grandes rencontres finissent sur des boss énormes.",
+     "Le long parcours est long, avec des escouades, des véhicules et des environnements dangereux, et ses plus grandes rencontres finissent sur des boss énormes.",
      "Comme les opérations s'allongent, des points de contrôle fixent la progression pendant l'une d'elles, et comme le déplacement et la visée partagent les mêmes touches, reculer veut dire viser en arrière."
     ]
    },
