@@ -4406,5 +4406,190 @@
   ],
   "inGamePurchases": "No",
   "embed": "<iframe src='https://playgama.com/export/game/turballio?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "121921",
+  "slug": "modern-sniper-gun-game-sniper-3d",
+  "title": "Modern Sniper Gun Game Sniper 3D",
+  "description": "Get ready for action in Sniper Shooting Game, the most exciting sniper game full of missions, challenges, and headshots! Become a real sniper shooter who takes position on top of buildings and targets enemies below. Feel the thrill of sniper shooting and prove you are the best fps shooter in the city. Each level in this gun shooting game is full of danger and fun. Aim carefully, use your sniper rifle, and complete your sniper missions with perfect shots. Enjoy smooth controls, easy gameplay, and realistic effects that make this 3D sniper game feel real.",
+  "howToPlayText": "W / Arrow Up → Move Front\nS / Arrow Down → Move Back \nA / Arrow Left → Move Left\nD / Arrow Right → Move Right\n\n- To click any button use mouse",
+  "gameURL": "https://playgama.com/export/game/modern-sniper-gun-game-sniper-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "3d",
+   "shooting",
+   "gun",
+   "first-person-shooter",
+   "sniper"
+  ],
+  "tags": [
+   "1-player-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/modern-sniper-gun-game-sniper-3d/big-preview/441bac850a7d45479c6fe1a71d23bc14?width=1200?width=448",
+   "https://static.playgama.com/p-img/pg/backfill/game-121921/icon/d8c576e260cbe7ca1cdd4394c8341594a9052ed0242a6c7f5c69da461555bda6?width=218?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For Desktop",
+   "For IOS"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/modern-sniper-gun-game-sniper-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "125736",
+  "slug": "army-run-3d",
+  "title": "Army Run 3D",
+  "description": "Charge into action in Army Run 3D! Blast enemies, smash barrels, and pick the best gates as you run down desert roads. Upgrade your damage, fire rate, and health to survive tougher battles and go far.",
+  "howToPlayText": "Tap Play to start. Drag left or right with a mouse or finger to steer; your soldier fires automatically. Aim at enemies, barrels, and useful gates. Spend your earnings on upgrades between each battle.",
+  "gameURL": "https://playgama.com/export/game/army-run-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "arcade",
+   "3d",
+   "running",
+   "shooting",
+   "gun",
+   "army",
+   "runner"
+  ],
+  "tags": [
+   "bullet-games",
+   "casual-games",
+   "obstacles-games",
+   "1-player-games",
+   "military-shooter",
+   "action-adventure"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/army-run-3d/big_preview/615c194a989b4bcaa3075afd138eb6f2?width=1200?width=448",
+   "https://static.playgama.com/p-img/pg/army-run-3d/icon/717fd5d68d4c4d728786e4bc69517b0f?width=218?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US"
+  ],
+  "screenOrientation": {
+   "horizontal": false,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For IOS",
+   "For Android",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/army-run-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "123872",
+  "slug": "fragen",
+  "title": "FRAGEN",
+  "description": "Hey there! This is one of our first FPS shooter games, so we’d love to hear your feedback and comments to help us make the game better.\n\nFragen features a well balanced arsenal of 20 guns. And you’ll find several maps that all fans of multiplayer shooters will recognize easily.\n\nModes and Future Plans:\n\nThe game currently offers 8 game modes for solo and team play, including:\n- Sniper duel\n- Gun race \n- Deathmatch \n- Secondary weapon \n\nWe plan to add a bomb defusal mode and hide and seek. Let us know which mode we should prioritize, or tell us about any unique game mechanics you’ve seen in other online games and would like to play in Fragen!\n\nFragen is cross-platform, and you can play it on both PC and your mobile device with users from any other platform.\n",
+  "howToPlayText": "Keyboard: WASD\nG for grenade-gun\nC for squat\nR for reload\n1 - primary weapon\n2 - secondary weapon\nM1 for aim\nM2 for shooting\nSPACE for jump\nESC or TAB for menu\n",
+  "gameURL": "https://playgama.com/export/game/fragen?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "trending_now",
+   "action",
+   "boys",
+   "3d",
+   "multiplayer",
+   "shooting",
+   "gun",
+   "army",
+   "first-person-shooter",
+   "sniper",
+   "mobile",
+   "curated-desktop",
+   "manual-boost-1-desktop"
+  ],
+  "tags": [
+   "hardcore-games",
+   "addictive-games",
+   "amazing-games",
+   "shoot-em-up-games",
+   "teams-games",
+   "high-quality-games",
+   "military-shooter"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/76e1f6a548204f12ae5720e19e5b8fd3?width=1200?width=448",
+   "https://static.playgama.com/p-img/pg/icon/27dc192b0ed548d389fcc9974cd9e5ff?width=218?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "zh-CN",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "pt-PT",
+   "ru-RU",
+   "th-TH"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For Desktop",
+   "For IOS"
+  ],
+  "inGamePurchases": "Yes",
+  "embed": "<iframe src='https://playgama.com/export/game/fragen?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "116923",
+  "slug": "sniper-attack2",
+  "title": "Sniper Attack2",
+  "description": "Sniper Attack2：A fast-paced sniper shooting game. Aim carefully, eliminate enemies, and complete missions in different environments.;Sniper Attack2 is a modern sniper action game focused on precision shooting and tactical decision-making. Step into the role of an elite sniper and take on high-risk missions across diverse environments such as city streets, ports, and desert battlefields.",
+  "howToPlayText": "Control Method: Mouse Press and hold the left mouse button to aim Drag the mouse to move the camera and aim at the enemy Release the mouse button to shoot",
+  "gameURL": "https://playgama.com/export/game/sniper-attack2?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "skill",
+   "boys",
+   "3d",
+   "shooting",
+   "gun",
+   "army",
+   "first-person-shooter",
+   "sniper",
+   "curated-desktop",
+   "curated-ios",
+   "curated-app"
+  ],
+  "tags": [
+   "mission-games",
+   "military-shooter"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/sniper-attack2/big-preview/4b6699b7ebfb43ec967ffdbf271a0f38?width=1200?width=448",
+   "https://static.playgama.com/p-img/pg/backfill/game-116923/icon/6c0e96ee9a1b34a11527fbb92890dc2d0b87367bbd83e04bb638975998f9753a?width=218?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US"
+  ],
+  "screenOrientation": {
+   "horizontal": false,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For IOS",
+   "For Android",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/sniper-attack2?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
  }
 ]
