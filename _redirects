@@ -56,12 +56,8 @@
 # slope-racing-3d and moto-x3m-spooky-land pages and loop them.
 /fr/game/slope /fr/game/slope-racing-3d/ 301
 /fr/game/slope/ /fr/game/slope-racing-3d/ 301
-/fr/game/moto-x3m /fr/game/moto-x3m-spooky-land/ 301
-/fr/game/moto-x3m/ /fr/game/moto-x3m-spooky-land/ 301
 /ar/game/slope /ar/game/slope-racing-3d/ 301
 /ar/game/slope/ /ar/game/slope-racing-3d/ 301
-/ar/game/moto-x3m /ar/game/moto-x3m-spooky-land/ 301
-/ar/game/moto-x3m/ /ar/game/moto-x3m-spooky-land/ 301
 /ar/game/mini-golf* /ar/category/arcade/ 301
 /ar/game/connect-4* /ar/category/puzzle/ 301
 # A retired address answers in every language or in none: an Arabic-only 301 next to an
