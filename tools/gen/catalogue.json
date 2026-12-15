@@ -4,12 +4,12 @@
   "puzzle": 212,
   "shooting": 34,
   "two-player": 14,
-  "arcade": 203,
-  "action": 52,
+  "arcade": 205,
+  "action": 54,
   "sports": 33,
   "racing": 26,
   "strategy": 16,
-  "all": 587
+  "all": 591
  },
  "games": [
   {
@@ -10804,6 +10804,78 @@
     "en": "Idle Cookie Tycoon",
     "ar": "Idle Cookie Tycoon",
     "fr": "Idle Cookie Tycoon"
+   }
+  },
+  {
+   "slug": "cooking-shawarma-idle-game",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Cooking Shawarma Idle Game: a stand that becomes a restaurant",
+    "ar": "Cooking Shawarma Idle Game: مطعم شاورما",
+    "fr": "Cooking Shawarma Idle Game : du petit stand au restaurant"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Cooking Shawarma Idle Game",
+    "ar": "Cooking Shawarma Idle Game",
+    "fr": "Cooking Shawarma Idle Game"
+   }
+  },
+  {
+   "slug": "lunar-sweepers-moon-dust-simulator",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Lunar Sweepers: sweeping the Moon for credits",
+    "ar": "Lunar Sweepers: اكنس غبار القمر",
+    "fr": "Lunar Sweepers : balayer la Lune pour des crédits"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Lunar Sweepers: Moon Dust Simulator",
+    "ar": "Lunar Sweepers: Moon Dust Simulator",
+    "fr": "Lunar Sweepers: Moon Dust Simulator"
+   }
+  },
+  {
+   "slug": "solar-smash",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Solar Smash: break a planet apart",
+    "ar": "Solar Smash: تدمير الكواكب وبناؤها",
+    "fr": "Solar Smash : briser une planète"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Solar Smash",
+    "ar": "Solar Smash",
+    "fr": "Solar Smash"
+   }
+  },
+  {
+   "slug": "sprunki-collect-all-characters",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Sprunki: unlock the characters",
+    "ar": "Sprunki: Collect All Characters: منصّات وجمع",
+    "fr": "Sprunki : débloquer les personnages"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Sprunki: Collect All Characters!",
+    "ar": "Sprunki: Collect All Characters!",
+    "fr": "Sprunki: Collect All Characters!"
    }
   }
  ]
