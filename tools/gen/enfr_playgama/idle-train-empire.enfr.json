@@ -1,297 +1,297 @@
 {
- "slug": "idle-train-empire",
- "name": "Idle Train Empire Tycoon",
- "publisher": "Playgama",
- "category": "Strategy",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Idle Train Empire Tycoon is a railway station to run: you buy trains and upgrade them, adjust their routes, open new platforms and destinations, spend technology points on the station and the trains, and the money comes from every ticket sold.",
-  "fr": "Idle Train Empire Tycoon est une gare à gérer : vous achetez des trains et les améliorez, ajustez leurs lignes, ouvrez de nouveaux quais et destinations, dépensez des points de technologie sur la gare et les trains, et l'argent vient de chaque billet vendu."
- },
- "controls": {
-  "en": [
-   "The left mouse button for the interface",
-   "The plus and minus keys change the camera size"
-  ],
-  "fr": [
-   "Le bouton gauche de la souris pour l'interface",
-   "Les touches plus et moins changent la taille de la caméra"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Idle Train Empire Tycoon: run the station",
-   "description": "Railway station management: buy and upgrade trains, adjust the routes, open platforms and destinations, and earn from every ticket sold."
+  "slug": "idle-train-empire",
+  "name": "Idle Train Empire Tycoon",
+  "publisher": "Playgama",
+  "category": "Strategy",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Idle Train Empire Tycoon is a railway station to run: you buy trains and upgrade them, adjust their routes, open new platforms and destinations, spend technology points on the station and the trains, and the money comes from every ticket sold.",
+    "fr": "Idle Train Empire Tycoon est une gare à gérer : vous achetez des trains et les améliorez, ajustez leurs lignes, ouvrez de nouveaux quais et destinations, dépensez des points de technologie sur la gare et les trains, et l'argent vient de chaque billet vendu."
   },
-  "fr": {
-   "title": "Idle Train Empire Tycoon : gérer la gare",
-   "description": "Gestion de gare : achetez et améliorez des trains, ajustez les lignes, ouvrez des quais et des destinations, et gagnez sur chaque billet vendu."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Idle Train Empire is",
-    "p": [
-     "Idle Train Empire Tycoon is a railway station management game in the idle style: you build the station, buy trains, open destinations, and put what you earn back into the station itself.",
-     "The store record files it under simulation, management and clicker games, tags it idle management, and credits Vladimir Kharitonov as the developer."
+  "controls": {
+    "en": [
+      "The left mouse button for the interface",
+      "The plus and minus keys change the camera size"
+    ],
+    "fr": [
+      "Le bouton gauche de la souris pour l'interface",
+      "Les touches plus et moins changent la taille de la caméra"
     ]
-   },
-   {
-    "h2": "The kind of game it is",
-    "p": [
-     "The publisher's list says it plainly: the main genre is idle management, and you will spend a long time running a business of your own, a railway station.",
-     "Idle here means the station keeps working while your attention is on another detail, not that you click without end, since the decision sits in what you develop rather than in how fast you tap."
+  },
+  "meta": {
+    "en": {
+      "title": "Idle Train Empire Tycoon: run the station",
+      "description": "Railway station management: buy and upgrade trains, adjust the routes, open platforms and destinations, and earn from every ticket sold."
+    },
+    "fr": {
+      "title": "Idle Train Empire Tycoon : gérer la gare",
+      "description": "Gestion de gare : achetez et améliorez des trains, ajustez les lignes, ouvrez des quais et des destinations, et gagnez sur chaque billet vendu."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Idle Train Empire is",
+        "p": [
+          "Idle Train Empire Tycoon is a railway station management game in the idle style: you build the station, buy trains, open destinations, and put what you earn back into the station itself.",
+          "It is filed under simulation, management and clicker games, tagged idle management, and the developer is Vladimir Kharitonov."
+        ]
+      },
+      {
+        "h2": "The kind of game it is",
+        "p": [
+          "The publisher's list says it plainly: the main genre is idle management, and you will spend a long time running a business of your own, a railway station.",
+          "Idle here means the station keeps working while your attention is on another detail, not that you click without end, since the decision sits in what you develop rather than in how fast you tap."
+        ]
+      },
+      {
+        "h2": "Trains and routes",
+        "p": [
+          "The basic act is buying a train and then upgrading it, and adjusting the routes it runs on.",
+          "The description asks you to set the routes with thought and raise the profit from every visitor, so a route is not decoration but what decides how many tickets are sold."
+        ]
+      },
+      {
+        "h2": "Platforms and destinations",
+        "p": [
+          "As the station advances, new platforms, new destinations and new trains open, and that is the shape of growth here.",
+          "Each new element that opens means new income, so unlocking is not a decorative reward but a widening of the business."
+        ]
+      },
+      {
+        "h2": "Visitors and tickets",
+        "p": [
+          "Income comes from serving visitors, and the publisher describes it as profit from every ticket sold.",
+          "So the number that matters is not how many trains you own but how many visitors pass through the station, which makes raising footfall a goal in itself."
+        ]
+      },
+      {
+        "h2": "Waiting halls and furniture",
+        "p": [
+          "The description mentions buying spaces and fitting them out, among them waiting halls, as part of developing the station."
+        ]
+      },
+      {
+        "h2": "Technology points",
+        "p": [
+          "The description mentions distributing technology points over improvements to the station and the trains.",
+          "That is the strategic layer of Idle Train Empire Tycoon: the points are limited, every distribution favours one side over another, and you cannot open everything at once."
+        ]
+      },
+      {
+        "h2": "Daily tasks",
+        "p": [
+          "The game carries daily and ordinary tasks completed for rewards, and the publisher calls the rewards valuable."
+        ]
+      },
+      {
+        "h2": "Controls",
+        "p": [
+          "The publisher's list is short: the left mouse button for the interface, and the plus and minus keys to change the camera size.",
+          "Changing the camera size helps in a station that grows, since you need to see the whole station once and to come close to a single platform another time."
+        ]
+      },
+      {
+        "h2": "Phone and orientation",
+        "p": [
+          "The store fields mark the game for Android and iOS and it runs on a computer, and the screen stays landscape.",
+          "A landscape screen suits a station stretched sideways, because platforms and trains read as a line rather than as a column."
+        ]
+      },
+      {
+        "h2": "Language",
+        "p": [
+          "Nine languages are declared, among them English, Russian, German, Spanish, Portuguese, Italian, French, Indonesian and Turkish, with no Arabic.",
+          "Text matters in a management game, with upgrade names, tasks and rewards, so a player who does not read the interface language has to learn it by position."
+        ]
+      },
+      {
+        "h2": "Advice for the start",
+        "p": [
+          "Do not buy a new train before raising the income of what you own, since an upgraded train works while a new one without a good route drains your money.",
+          "Read the daily tasks first and then spend, because many of them ask for something you were going to do anyway, so the reward comes free.",
+          "And spread technology points on what raises visitors before what improves the look of the station."
+        ]
+      },
+      {
+        "h2": "Investing again",
+        "p": [
+          "Income in Idle Train Empire Tycoon is not stored in a vault but returns to the station, in platforms, trains, spaces and fittings."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "Idle Train Empire Tycoon suits players who like management games that grow over days, and a game opened for minutes and closed without commitment.",
+          "It does not suit anyone after action or direct control of every train, because the decision here is in development and not in driving."
+        ]
+      },
+      {
+        "h2": "Two lines",
+        "p": [
+          "Idle Train Empire grows a station out of trains, routes and platforms, and the visitors who arrive are what the tickets and the waiting halls are built for.",
+          "Technology points and daily tasks are the two clocks that keep a station moving while you are away."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Idle Train Empire",
+        "p": [
+          "Idle Train Empire Tycoon est un jeu de gestion de gare en style idle : vous construisez la gare, achetez des trains, ouvrez des destinations, et remettez vos gains dans la gare elle même.",
+          "Il est rangé dans simulation, gestion et jeux de clics, étiqueté gestion inactive, et le développeur est Vladimir Kharitonov."
+        ]
+      },
+      {
+        "h2": "Le genre auquel il appartient",
+        "p": [
+          "La liste de l'éditeur le dit clairement : le genre principal est la gestion inactive, et vous passerez longtemps à diriger une affaire à vous, une gare.",
+          "Inactive signifie ici que la gare continue de travailler pendant que votre attention est ailleurs, et non que vous cliquez sans fin, car la décision est dans ce que vous développez."
+        ]
+      },
+      {
+        "h2": "Trains et lignes",
+        "p": [
+          "Le geste de base est d'acheter un train puis de l'améliorer, et d'ajuster les lignes qu'il parcourt."
+        ]
+      },
+      {
+        "h2": "Quais et destinations",
+        "p": [
+          "À mesure que la gare avance, de nouveaux quais, de nouvelles destinations et de nouveaux trains s'ouvrent, et c'est la forme de l'expansion ici.",
+          "Chaque élément ouvert signifie un revenu nouveau, donc l'ouverture n'est pas une récompense décorative mais un élargissement de l'affaire."
+        ]
+      },
+      {
+        "h2": "Visiteurs et billets",
+        "p": [
+          "Le revenu vient du service aux visiteurs, que l'éditeur décrit comme un gain sur chaque billet vendu.",
+          "Le chiffre qui compte n'est donc pas le nombre de trains mais le nombre de visiteurs qui passent par la gare, ce qui fait de la fréquentation un but en soi."
+        ]
+      },
+      {
+        "h2": "Salles d'attente et mobilier",
+        "p": [
+          "Le descriptif mentionne l'achat d'espaces et leur aménagement, dont des salles d'attente, dans le développement de la gare."
+        ]
+      },
+      {
+        "h2": "Points de technologie",
+        "p": [
+          "Le descriptif mentionne la répartition de points de technologie sur les améliorations de la gare et des trains.",
+          "C'est la couche stratégique du jeu : les points sont limités, chaque répartition privilégie un côté plutôt qu'un autre, et vous ne pouvez pas tout ouvrir en même temps."
+        ]
+      },
+      {
+        "h2": "Les tâches quotidiennes",
+        "p": [
+          "Le jeu comporte des tâches quotidiennes et ordinaires à accomplir contre des récompenses, que l'éditeur dit précieuses."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "La liste de l'éditeur est courte : le bouton gauche de la souris pour l'interface, et les touches plus et moins pour la taille de la caméra.",
+          "Changer la taille de la caméra aide dans une gare qui grandit, car il faut voir la gare entière une fois et s'approcher d'un seul quai une autre fois."
+        ]
+      },
+      {
+        "h2": "Téléphone et orientation",
+        "p": [
+          "Les champs du magasin marquent le jeu pour Android et iOS et il tourne sur ordinateur, et l'écran reste en paysage.",
+          "Un écran en paysage convient à une gare étendue sur le côté, car quais et trains se lisent comme une ligne et non comme une colonne."
+        ]
+      },
+      {
+        "h2": "La langue",
+        "p": [
+          "Neuf langues sont déclarées, dont l'anglais, le russe, l'allemand, l'espagnol, le portugais, l'italien, le français, l'indonésien et le turc, sans arabe.",
+          "Le texte compte dans un jeu de gestion, avec des noms d'améliorations, des tâches et des récompenses, donc qui ne lit pas la langue de l'interface doit l'apprendre par la position."
+        ]
+      },
+      {
+        "h2": "Conseils pour le début",
+        "p": [
+          "N'achetez pas un train neuf avant d'avoir monté le revenu de ce que vous possédez, car un train amélioré travaille alors qu'un train neuf sans bonne ligne vide votre argent.",
+          "Lisez d'abord les tâches quotidiennes puis dépensez, car beaucoup demandent ce que vous alliez faire de toute façon, et la récompense vient alors sans effort.",
+          "Et répartissez les points de technologie sur ce qui amène des visiteurs avant ce qui embellit la gare."
+        ]
+      },
+      {
+        "h2": "Investir de nouveau",
+        "p": [
+          "Le revenu ne dort pas dans un coffre, il retourne à la gare, en quais, en trains, en espaces et en aménagements."
+        ]
+      },
+      {
+        "h2": "À qui cela convient",
+        "p": [
+          "Idle Train Empire Tycoon convient à qui aime les jeux de gestion qui grandissent sur des jours, et un jeu ouvert quelques minutes puis refermé sans engagement.",
+          "Il ne convient pas à qui cherche de l'action ou le contrôle direct de chaque train, car la décision est ici dans le développement et non dans la conduite."
+        ]
+      },
+      {
+        "h2": "En deux lignes",
+        "p": [
+          "Idle Train Empire fait grandir une gare à partir de trains, de lignes et de quais, et les visiteurs qui arrivent sont ce pour quoi se bâtissent les billets et les salles d'attente.",
+          "Les points de technologie et les tâches quotidiennes sont les deux horloges qui font avancer une gare en votre absence."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Trains and routes",
-    "p": [
-     "The basic act is buying a train and then upgrading it, and adjusting the routes it runs on.",
-     "The description asks you to set the routes with thought and raise the profit from every visitor, so a route is not decoration but what decides how many tickets are sold."
+  },
+  "faq": {
+    "en": [
+      [
+        "Which genre does Idle Train Empire Tycoon belong to?",
+        "Railway station management in the idle style, according to the publisher."
+      ],
+      [
+        "How do I raise income?",
+        "By serving more visitors and improving the routes, since profit comes from every ticket sold."
+      ],
+      [
+        "What opens as I progress?",
+        "New platforms, destinations and trains, plus fittings for the station."
+      ],
+      [
+        "What are technology points?",
+        "Points you distribute over improvements to the station and the trains."
+      ],
+      [
+        "Are there tasks?",
+        "Yes, daily and ordinary tasks completed for rewards."
+      ],
+      [
+        "Is the interface in Arabic?",
+        "No. Nine languages are declared and Arabic is not among them."
+      ]
+    ],
+    "fr": [
+      [
+        "À quel genre appartient Idle Train Empire Tycoon ?",
+        "La gestion d'une gare en style idle, selon l'éditeur."
+      ],
+      [
+        "Comment augmenter le revenu ?",
+        "En servant plus de visiteurs et en améliorant les lignes, car le gain vient de chaque billet vendu."
+      ],
+      [
+        "Que s'ouvre-t-il en avançant ?",
+        "De nouveaux quais, destinations et trains, plus des aménagements de la gare."
+      ],
+      [
+        "Que sont les points de technologie ?",
+        "Des points répartis sur les améliorations de la gare et des trains."
+      ],
+      [
+        "Y a-t-il des tâches ?",
+        "Oui, des tâches quotidiennes et ordinaires à accomplir contre des récompenses."
+      ],
+      [
+        "L'interface est-elle en arabe ?",
+        "Non. Neuf langues sont déclarées et l'arabe n'en fait pas partie."
+      ]
     ]
-   },
-   {
-    "h2": "Platforms and destinations",
-    "p": [
-     "As the station advances, new platforms, new destinations and new trains open, and that is the shape of growth here.",
-     "Each new element that opens means new income, so unlocking is not a decorative reward but a widening of the business."
-    ]
-   },
-   {
-    "h2": "Visitors and tickets",
-    "p": [
-     "Income comes from serving visitors, and the publisher describes it as profit from every ticket sold.",
-     "So the number that matters is not how many trains you own but how many visitors pass through the station, which makes raising footfall a goal in itself."
-    ]
-   },
-   {
-    "h2": "Waiting halls and furniture",
-    "p": [
-     "The description mentions buying spaces and fitting them out, among them waiting halls, as part of developing the station."
-    ]
-   },
-   {
-    "h2": "Technology points",
-    "p": [
-     "The description mentions distributing technology points over improvements to the station and the trains.",
-     "That is the strategic layer of Idle Train Empire Tycoon: the points are limited, every distribution favours one side over another, and you cannot open everything at once."
-    ]
-   },
-   {
-    "h2": "Daily tasks",
-    "p": [
-     "The game carries daily and ordinary tasks completed for rewards, and the publisher calls the rewards valuable."
-    ]
-   },
-   {
-    "h2": "Controls",
-    "p": [
-     "The publisher's list is short: the left mouse button for the interface, and the plus and minus keys to change the camera size.",
-     "Changing the camera size helps in a station that grows, since you need to see the whole station once and to come close to a single platform another time."
-    ]
-   },
-   {
-    "h2": "Phone and orientation",
-    "p": [
-     "The store fields mark the game for Android and iOS and it runs on a computer, and the screen stays landscape.",
-     "A landscape screen suits a station stretched sideways, because platforms and trains read as a line rather than as a column."
-    ]
-   },
-   {
-    "h2": "Language",
-    "p": [
-     "Nine languages are declared, among them English, Russian, German, Spanish, Portuguese, Italian, French, Indonesian and Turkish, with no Arabic.",
-     "Text matters in a management game, with upgrade names, tasks and rewards, so a player who does not read the interface language has to learn it by position."
-    ]
-   },
-   {
-    "h2": "Advice for the start",
-    "p": [
-     "Do not buy a new train before raising the income of what you own, since an upgraded train works while a new one without a good route drains your money.",
-     "Read the daily tasks first and then spend, because many of them ask for something you were going to do anyway, so the reward comes free.",
-     "And spread technology points on what raises visitors before what improves the look of the station."
-    ]
-   },
-   {
-    "h2": "Investing again",
-    "p": [
-     "Income in Idle Train Empire Tycoon is not stored in a vault but returns to the station, in platforms, trains, spaces and fittings."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "Idle Train Empire Tycoon suits players who like management games that grow over days, and a game opened for minutes and closed without commitment.",
-     "It does not suit anyone after action or direct control of every train, because the decision here is in development and not in driving."
-    ]
-   },
-   {
-    "h2": "Two lines",
-    "p": [
-     "Idle Train Empire grows a station out of trains, routes and platforms, and the visitors who arrive are what the tickets and the waiting halls are built for.",
-     "Technology points and daily tasks are the two clocks that keep a station moving while you are away."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Idle Train Empire",
-    "p": [
-     "Idle Train Empire Tycoon est un jeu de gestion de gare en style idle : vous construisez la gare, achetez des trains, ouvrez des destinations, et remettez vos gains dans la gare elle même.",
-     "La fiche du magasin le range dans simulation, gestion et jeux de clics, le marque gestion inactive, et crédite Vladimir Kharitonov comme développeur."
-    ]
-   },
-   {
-    "h2": "Le genre auquel il appartient",
-    "p": [
-     "La liste de l'éditeur le dit clairement : le genre principal est la gestion inactive, et vous passerez longtemps à diriger une affaire à vous, une gare.",
-     "Inactive signifie ici que la gare continue de travailler pendant que votre attention est ailleurs, et non que vous cliquez sans fin, car la décision est dans ce que vous développez."
-    ]
-   },
-   {
-    "h2": "Trains et lignes",
-    "p": [
-     "Le geste de base est d'acheter un train puis de l'améliorer, et d'ajuster les lignes qu'il parcourt."
-    ]
-   },
-   {
-    "h2": "Quais et destinations",
-    "p": [
-     "À mesure que la gare avance, de nouveaux quais, de nouvelles destinations et de nouveaux trains s'ouvrent, et c'est la forme de l'expansion ici.",
-     "Chaque élément ouvert signifie un revenu nouveau, donc l'ouverture n'est pas une récompense décorative mais un élargissement de l'affaire."
-    ]
-   },
-   {
-    "h2": "Visiteurs et billets",
-    "p": [
-     "Le revenu vient du service aux visiteurs, que l'éditeur décrit comme un gain sur chaque billet vendu.",
-     "Le chiffre qui compte n'est donc pas le nombre de trains mais le nombre de visiteurs qui passent par la gare, ce qui fait de la fréquentation un but en soi."
-    ]
-   },
-   {
-    "h2": "Salles d'attente et mobilier",
-    "p": [
-     "Le descriptif mentionne l'achat d'espaces et leur aménagement, dont des salles d'attente, dans le développement de la gare."
-    ]
-   },
-   {
-    "h2": "Points de technologie",
-    "p": [
-     "Le descriptif mentionne la répartition de points de technologie sur les améliorations de la gare et des trains.",
-     "C'est la couche stratégique du jeu : les points sont limités, chaque répartition privilégie un côté plutôt qu'un autre, et vous ne pouvez pas tout ouvrir en même temps."
-    ]
-   },
-   {
-    "h2": "Les tâches quotidiennes",
-    "p": [
-     "Le jeu comporte des tâches quotidiennes et ordinaires à accomplir contre des récompenses, que l'éditeur dit précieuses."
-    ]
-   },
-   {
-    "h2": "Les commandes",
-    "p": [
-     "La liste de l'éditeur est courte : le bouton gauche de la souris pour l'interface, et les touches plus et moins pour la taille de la caméra.",
-     "Changer la taille de la caméra aide dans une gare qui grandit, car il faut voir la gare entière une fois et s'approcher d'un seul quai une autre fois."
-    ]
-   },
-   {
-    "h2": "Téléphone et orientation",
-    "p": [
-     "Les champs du magasin marquent le jeu pour Android et iOS et il tourne sur ordinateur, et l'écran reste en paysage.",
-     "Un écran en paysage convient à une gare étendue sur le côté, car quais et trains se lisent comme une ligne et non comme une colonne."
-    ]
-   },
-   {
-    "h2": "La langue",
-    "p": [
-     "Neuf langues sont déclarées, dont l'anglais, le russe, l'allemand, l'espagnol, le portugais, l'italien, le français, l'indonésien et le turc, sans arabe.",
-     "Le texte compte dans un jeu de gestion, avec des noms d'améliorations, des tâches et des récompenses, donc qui ne lit pas la langue de l'interface doit l'apprendre par la position."
-    ]
-   },
-   {
-    "h2": "Conseils pour le début",
-    "p": [
-     "N'achetez pas un train neuf avant d'avoir monté le revenu de ce que vous possédez, car un train amélioré travaille alors qu'un train neuf sans bonne ligne vide votre argent.",
-     "Lisez d'abord les tâches quotidiennes puis dépensez, car beaucoup demandent ce que vous alliez faire de toute façon, et la récompense vient alors sans effort.",
-     "Et répartissez les points de technologie sur ce qui amène des visiteurs avant ce qui embellit la gare."
-    ]
-   },
-   {
-    "h2": "Investir de nouveau",
-    "p": [
-     "Le revenu ne dort pas dans un coffre, il retourne à la gare, en quais, en trains, en espaces et en aménagements."
-    ]
-   },
-   {
-    "h2": "À qui cela convient",
-    "p": [
-     "Idle Train Empire Tycoon convient à qui aime les jeux de gestion qui grandissent sur des jours, et un jeu ouvert quelques minutes puis refermé sans engagement.",
-     "Il ne convient pas à qui cherche de l'action ou le contrôle direct de chaque train, car la décision est ici dans le développement et non dans la conduite."
-    ]
-   },
-   {
-    "h2": "En deux lignes",
-    "p": [
-     "Idle Train Empire fait grandir une gare à partir de trains, de lignes et de quais, et les visiteurs qui arrivent sont ce pour quoi se bâtissent les billets et les salles d'attente.",
-     "Les points de technologie et les tâches quotidiennes sont les deux horloges qui font avancer une gare en votre absence."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "Which genre does Idle Train Empire Tycoon belong to?",
-    "Railway station management in the idle style, according to the publisher."
-   ],
-   [
-    "How do I raise income?",
-    "By serving more visitors and improving the routes, since profit comes from every ticket sold."
-   ],
-   [
-    "What opens as I progress?",
-    "New platforms, destinations and trains, plus fittings for the station."
-   ],
-   [
-    "What are technology points?",
-    "Points you distribute over improvements to the station and the trains."
-   ],
-   [
-    "Are there tasks?",
-    "Yes, daily and ordinary tasks completed for rewards."
-   ],
-   [
-    "Is the interface in Arabic?",
-    "No. Nine languages are declared and Arabic is not among them."
-   ]
-  ],
-  "fr": [
-   [
-    "À quel genre appartient Idle Train Empire Tycoon ?",
-    "La gestion d'une gare en style idle, selon l'éditeur."
-   ],
-   [
-    "Comment augmenter le revenu ?",
-    "En servant plus de visiteurs et en améliorant les lignes, car le gain vient de chaque billet vendu."
-   ],
-   [
-    "Que s'ouvre-t-il en avançant ?",
-    "De nouveaux quais, destinations et trains, plus des aménagements de la gare."
-   ],
-   [
-    "Que sont les points de technologie ?",
-    "Des points répartis sur les améliorations de la gare et des trains."
-   ],
-   [
-    "Y a-t-il des tâches ?",
-    "Oui, des tâches quotidiennes et ordinaires à accomplir contre des récompenses."
-   ],
-   [
-    "L'interface est-elle en arabe ?",
-    "Non. Neuf langues sont déclarées et l'arabe n'en fait pas partie."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record for idle-train-empire (Vladimir Kharitonov): idle tycoon managing a railway station, buy and upgrade trains, customise routes, unlock platforms and destinations, serve visitors with profit from every ticket sold, buy and furnish spaces including waiting halls, daily and regular tasks with rewards, technology points for station and train improvements, left mouse button for the UI and plus minus keys to change camera size, landscape, nine languages without Arabic, no in-game purchases, Android/iOS/Desktop, rating 4.6 from 9003. The record does not say furnishing raises income; the page says so. Not played by us."
+  },
+  "notes": "Playgama catalogue record for idle-train-empire (Vladimir Kharitonov): idle tycoon managing a railway station, buy and upgrade trains, customise routes, unlock platforms and destinations, serve visitors with profit from every ticket sold, buy and furnish spaces including waiting halls, daily and regular tasks with rewards, technology points for station and train improvements, left mouse button for the UI and plus minus keys to change camera size, landscape, nine languages without Arabic, no in-game purchases, Android/iOS/Desktop, rating 4.6 from 9003. The record does not say furnishing raises income; the page says so. Not played by us."
 }

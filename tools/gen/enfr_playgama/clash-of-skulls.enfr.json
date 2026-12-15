@@ -130,7 +130,7 @@
         "h2": "Ce qu'est Clash of Skulls",
         "p": [
           "Un jeu de défense vu de côté qui fonctionne comme un tir à la corde : on déploie des unités dans un couloir, elles marchent vers la tour adverse et combattent ce qui les bloque.",
-          "Gagner ne tient pas aux éliminations mais à la tour, car sa barre de vie en haut de l'écran est la seule mesure. La fiche le classe en action, stratégie et défense de tour."
+          "Gagner ne tient pas aux éliminations mais à la tour, car sa barre de vie en haut de l'écran est la seule mesure. Il est classé en action, stratégie et défense de tour."
         ]
       },
       {
@@ -179,7 +179,7 @@
         "h2": "L'allure",
         "p": [
           "Le dessin est en 2D cartoon aux lignes plates, avec des collines vertes et un ciel bleu.",
-          "L'éditeur parle de couleurs vives, ce qui va contre ce que suggère un jeu de squelettes et d'explosifs. La fiche ne donne aucun nombre d'étapes ni de cartes."
+          "L'éditeur parle de couleurs vives, ce qui va contre ce que suggère un jeu de squelettes et d'explosifs."
         ]
       },
       {
@@ -264,7 +264,7 @@
       ],
       [
         "Le jeu vend-il des objets ?",
-        "Non, la fiche n'en signale aucun."
+        "Non, aucun n'est signalé."
       ]
     ]
   },

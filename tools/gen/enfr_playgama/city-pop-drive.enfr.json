@@ -1,264 +1,264 @@
 {
- "slug": "city-pop-drive",
- "name": "City Pop Drive",
- "publisher": "Playgama",
- "category": "Racing",
- "platform": "Phone and computer",
- "lede": {
-  "en": "City Pop Drive is a one-thumb arcade drive through a city in 1980s colours: pass close to the traffic to fill the boost meter, reach every checkpoint before the clock, and pick the coast road or the expressway at each fork.",
-  "fr": "City Pop Drive est une course arcade au doigt dans une ville aux couleurs des années 1980 : frôlez la circulation pour remplir la jauge de boost, atteignez chaque point de contrôle avant la fin du temps et choisissez la côte ou l'autoroute à chaque fourche."
- },
- "controls": {
-  "en": [
-   "Drag left and right to steer, or on a computer use the mouse, the arrow keys or A and D, with P to pause",
-   "The car accelerates by itself, and there is no throttle",
-   "Passing close to other cars adds time and fills the boost meter"
-  ],
-  "fr": [
-   "Glisser à gauche et à droite pour diriger, ou sur ordinateur la souris, les flèches ou A et D, avec P pour la pause",
-   "La voiture accélère toute seule et il n'y a pas d'accélérateur",
-   "Passer près des autres voitures ajoute du temps et remplit la jauge de boost"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "City Pop Drive: arcade driving with near misses and no throttle",
-   "description": "A one-thumb arcade drive in 1980s colours: near misses on traffic add time and charge the boost, checkpoints must be reached before the clock, five maps."
+  "slug": "city-pop-drive",
+  "name": "City Pop Drive",
+  "publisher": "Playgama",
+  "category": "Racing",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "City Pop Drive is a one-thumb arcade drive through a city in 1980s colours: pass close to the traffic to fill the boost meter, reach every checkpoint before the clock, and pick the coast road or the expressway at each fork.",
+    "fr": "City Pop Drive est une course arcade au doigt dans une ville aux couleurs des années 1980 : frôlez la circulation pour remplir la jauge de boost, atteignez chaque point de contrôle avant la fin du temps et choisissez la côte ou l'autoroute à chaque fourche."
   },
-  "fr": {
-   "title": "City Pop Drive : une course arcade sans accélérateur",
-   "description": "Course arcade aux couleurs des années 1980 : frôler la circulation donne temps et boost, rejoindre les points de contrôle avant l'heure, cinq cartes."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What City Pop Drive is",
-    "p": [
-     "A one-thumb arcade driving game in a city whose scenery comes from Japanese city pop of the 1980s.",
-     "The car drives itself, and your part is steering it left and right and choosing how close you pass to the traffic. The store data files it under action, racing, arcade, skill and 3D."
+  "controls": {
+    "en": [
+      "Drag left and right to steer, or on a computer use the mouse, the arrow keys or A and D, with P to pause",
+      "The car accelerates by itself, and there is no throttle",
+      "Passing close to other cars adds time and fills the boost meter"
+    ],
+    "fr": [
+      "Glisser à gauche et à droite pour diriger, ou sur ordinateur la souris, les flèches ou A et D, avec P pour la pause",
+      "La voiture accélère toute seule et il n'y a pas d'accélérateur",
+      "Passer près des autres voitures ajoute du temps et remplit la jauge de boost"
     ]
-   },
-   {
-    "h2": "The rule: passing close",
-    "p": [
-     "Passing close to another car is called a near miss in the game, and it adds time and fills the boost meter.",
-     "So danger is the fuel: whoever drives down the middle of the road safely collects nothing, and whoever passes close lengthens their time. When the meter fills, a boost begins, cars are pushed aside and the collection grows."
+  },
+  "meta": {
+    "en": {
+      "title": "City Pop Drive: arcade driving with near misses and no throttle",
+      "description": "A one-thumb arcade drive in 1980s colours: near misses on traffic add time and charge the boost, checkpoints must be reached before the clock, five maps."
+    },
+    "fr": {
+      "title": "City Pop Drive : une course arcade sans accélérateur",
+      "description": "Course arcade aux couleurs des années 1980 : frôler la circulation donne temps et boost, rejoindre les points de contrôle avant l'heure, cinq cartes."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What City Pop Drive is",
+        "p": [
+          "A one-thumb arcade driving game in a city whose scenery comes from Japanese city pop of the 1980s.",
+          "The car drives itself, and your part is steering it left and right and choosing how close you pass to the traffic. The store data files it under action, racing, arcade, skill and 3D."
+        ]
+      },
+      {
+        "h2": "The rule: passing close",
+        "p": [
+          "Passing close to another car is called a near miss in the game, and it adds time and fills the boost meter.",
+          "So danger is the fuel: whoever drives down the middle of the road safely collects nothing, and whoever passes close lengthens their time. When the meter fills, a boost begins, cars are pushed aside and the collection grows."
+        ]
+      },
+      {
+        "h2": "Why there is no throttle",
+        "p": [
+          "Leaving out manual acceleration is a design decision: with speed in your hands the question would be how fast, and the game wants to ask how close.",
+          "The car goes and you choose the distance only, which makes one-finger play possible without losing depth. Learning starts there, since whoever knows how much they can approach lasts longer, and whoever is afraid stays safe with nothing gained."
+        ]
+      },
+      {
+        "h2": "Checkpoints and the clock",
+        "p": [
+          "Each stage has checkpoints that must be reached before the timer runs out.",
+          "Time is the only opponent: no pursuit and no roadblocks, just a counter falling and traffic you have to pass closely. The game is therefore played on a rhythm of boost, calm and another boost."
+        ]
+      },
+      {
+        "h2": "The forks",
+        "p": [
+          "At every fork you choose between a quiet coastal road and a crowded expressway.",
+          "The choice is not decoration, since the expressway gives you more cars to pass closely and the coast gives calmer time but less to collect. That is the decision that repeats: how much risk for how many extra seconds."
+        ]
+      },
+      {
+        "h2": "The five maps",
+        "p": [
+          "The publisher counts five maps: Seaside, Midnight Expressway, Crossing City, Maple Pass and Snow Resort.",
+          "Each has its own character and its own music, which changes with the road you take."
+        ]
+      },
+      {
+        "h2": "The time you collect yourself",
+        "p": [
+          "Time here is not only a ceiling but a resource you earn, since every near miss adds seconds to the counter.",
+          "A good player plays to extend the run rather than to finish it quickly, and that is the difference between surviving and advancing. Passing with no risk costs nothing, but it ends you at the first distant checkpoint."
+        ]
+      },
+      {
+        "h2": "Covers and Miles",
+        "p": [
+          "Twenty-five covers are collected in the game, and reaching a map's goal opens its cover.",
+          "Miles are a currency spent on upgrades, cars and new maps. Progress is therefore collective: covers gathered, a currency spent, maps opened."
+        ]
+      },
+      {
+        "h2": "Language and phone",
+        "p": [
+          "The publisher counts twenty-two languages, and Arabic (ar-EG) is one of them, alongside English, French, German, Spanish and Turkish.",
+          "What you see on the driving screen, menus and instructions alike, is written in Arabic. It is listed for Android, iOS and desktop, plays in either orientation, and carries no in-game purchases according to the publisher."
+        ]
+      },
+      {
+        "h2": "A first map",
+        "p": [
+          "Do not pass close in the first minute: learn where the checkpoints are and where the clock runs out first.",
+          "Then start the near misses on the wide stretches rather than in the narrow ones. And save the boost for the last stretch before a checkpoint, since it is worth more there than at the start."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits anyone who wants a driving game played with one finger on a phone, and likes rhythm and collecting more than simulation.",
+          "It does not suit someone who wants full control of the car or traffic rules, since the car drives itself."
+        ]
+      },
+      {
+        "h2": "The short version",
+        "p": [
+          "One thumb steers and speed looks after itself: the game reads a close pass as fuel, so the riskier your line through traffic the more boost and seconds you carry to the next checkpoint.",
+          "Five maps, twenty-five covers, and a clock you top up yourself instead of watching it run down.",
+          "City Pop Drive has no throttle, so the whole drive is the line you take and the cars you pass close, with the forks deciding which of the five maps you see next."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est City Pop Drive",
+        "p": [
+          "Un jeu de conduite arcade au doigt dans une ville dont le décor vient de la city pop japonaise des années 1980.",
+          "La voiture roule seule, et votre rôle est de la diriger à gauche et à droite et de choisir à quelle distance vous passez de la circulation. Il est classé en action, course, arcade, habileté et 3D."
+        ]
+      },
+      {
+        "h2": "La règle : passer près",
+        "p": [
+          "Passer près d'une autre voiture s'appelle un frôlement dans le jeu, et cela ajoute du temps et remplit la jauge de boost.",
+          "Le danger est donc le carburant : qui roule au milieu de la route sans rien risquer ne récolte rien, et qui frôle rallonge son temps. Quand la jauge se remplit, un boost démarre, les voitures sont écartées et la récolte augmente."
+        ]
+      },
+      {
+        "h2": "Pourquoi il n'y a pas d'accélérateur",
+        "p": [
+          "L'absence d'accélération manuelle est un choix de dessin : avec la vitesse entre les mains, la question serait à quelle vitesse, et le jeu veut demander à quelle distance.",
+          "La voiture avance et vous ne choisissez que la distance, ce qui rend le jeu au doigt possible sans perdre de profondeur."
+        ]
+      },
+      {
+        "h2": "Points de contrôle et chrono",
+        "p": [
+          "Chaque étape a des points de contrôle à atteindre avant la fin du temps.",
+          "Le temps est le seul adversaire : ni poursuite ni barrage, juste un compteur qui baisse et une circulation à frôler. Le jeu se joue donc sur un rythme : boost, calme, puis un autre boost."
+        ]
+      },
+      {
+        "h2": "Les fourches",
+        "p": [
+          "À chaque fourche, on choisit entre une route côtière tranquille et une autoroute encombrée.",
+          "Le choix n'est pas décoratif, car l'autoroute offre plus de voitures à frôler et la côte donne un temps plus calme mais moins de récolte. C'est la décision qui revient : combien de risque pour combien de secondes."
+        ]
+      },
+      {
+        "h2": "Les cinq cartes",
+        "p": [
+          "L'éditeur compte cinq cartes : Seaside, Midnight Expressway, Crossing City, Maple Pass et Snow Resort.",
+          "Chacune a son caractère et sa musique, qui change avec la route prise."
+        ]
+      },
+      {
+        "h2": "Le temps que l'on récolte",
+        "p": [
+          "Le temps n'est pas qu'un plafond, c'est une ressource que l'on gagne, car chaque frôlement ajoute des secondes au compteur.",
+          "Un bon joueur joue à prolonger la manche plutôt qu'à la finir vite, et c'est la différence entre survivre et avancer. Passer sans risque ne coûte rien, mais s'arrête au premier point de contrôle lointain."
+        ]
+      },
+      {
+        "h2": "Pochettes et Miles",
+        "p": [
+          "Vingt-cinq pochettes se collectionnent dans le jeu, et atteindre l'objectif d'une carte ouvre la sienne.",
+          "Les Miles sont une monnaie dépensée en améliorations, voitures et nouvelles cartes. La progression est donc collective : des pochettes réunies, une monnaie dépensée, des cartes ouvertes."
+        ]
+      },
+      {
+        "h2": "Langue et téléphone",
+        "p": [
+          "L'éditeur compte vingt-deux langues, et l'arabe (ar-EG) en fait partie, avec l'anglais, le français, l'allemand, l'espagnol et le turc.",
+          "Ce que montre l'écran de conduite, menus comme consignes, est écrit en arabe. Le jeu est annoncé sur Android, iOS et ordinateur, se joue dans les deux orientations et, d'après l'éditeur, ne propose aucun achat intégré."
+        ]
+      },
+      {
+        "h2": "Une première carte",
+        "p": [
+          "Ne frôlez pas dans la première minute : apprenez d'abord où sont les points de contrôle et où le temps s'épuise.",
+          "Ensuite, commencez les frôlements sur les portions larges plutôt que dans les passages étroits. Et gardez le boost pour le dernier tronçon avant un point de contrôle, il y vaut plus qu'au départ."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui veut un jeu de conduite au doigt sur téléphone, et aime le rythme et la collection plus que la simulation.",
+          "Pas à qui cherche le contrôle complet de la voiture ou des règles de circulation, car la voiture roule seule."
+        ]
+      },
+      {
+        "h2": "La version courte",
+        "p": [
+          "Un pouce pour diriger, et la vitesse se debrouille seule : un passage pres compte comme carburant, donc plus votre ligne dans le trafic est risquee, plus vous arrivez au point de controle avec du temps et de l'elan.",
+          "Cinq cartes, vingt-cinq pochettes, et un chrono que vous rechargez vous-meme au lieu de le regarder s'ecouler.",
+          "City Pop Drive n'a pas d'accélérateur, donc toute la conduite est la ligne que vous prenez et les voitures que vous frôlez, les fourches décidant de la carte suivante parmi les cinq."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Why there is no throttle",
-    "p": [
-     "Leaving out manual acceleration is a design decision: with speed in your hands the question would be how fast, and the game wants to ask how close.",
-     "The car goes and you choose the distance only, which makes one-finger play possible without losing depth. Learning starts there, since whoever knows how much they can approach lasts longer, and whoever is afraid stays safe with nothing gained."
+  },
+  "faq": {
+    "en": [
+      [
+        "How do I control the car?",
+        "Drag left and right, or use the arrows or A and D on a computer, and the car accelerates by itself."
+      ],
+      [
+        "How do I fill the boost meter?",
+        "By passing close to other cars, and a near miss also adds time to the clock."
+      ],
+      [
+        "How many maps are there?",
+        "Five, each with music that changes with the road you take."
+      ],
+      [
+        "What do I pick at a fork?",
+        "A quieter coastal road or a more crowded expressway."
+      ],
+      [
+        "Is the game in Arabic?",
+        "Yes. The menus you see while driving are Arabic, and ar-EG is one of the twenty-two languages listed."
+      ],
+      [
+        "Are there in-game purchases?",
+        "No, no in-game purchase is mentioned."
+      ]
+    ],
+    "fr": [
+      [
+        "Comment diriger la voiture ?",
+        "Glisser à gauche et à droite, ou les flèches ou A et D sur ordinateur, et la voiture accélère seule."
+      ],
+      [
+        "Comment remplir la jauge de boost ?",
+        "En frôlant les autres voitures, et un frôlement ajoute aussi du temps au compteur."
+      ],
+      [
+        "Combien de cartes compte le jeu ?",
+        "Cinq, chacune avec une musique qui change selon la route prise."
+      ],
+      [
+        "Que choisir à une fourche ?",
+        "Une route côtière plus calme ou une autoroute plus encombrée."
+      ],
+      [
+        "Peut-on jouer avec des menus arabes ?",
+        "Oui : les menus de conduite sont en arabe, et ar-EG figure parmi les vingt-deux langues annoncées."
+      ],
+      [
+        "Faut-il payer quelque chose ?",
+        "Non, City Pop Drive n'annonce aucun achat intégré : la conduite se paie en temps, pas en argent."
+      ]
     ]
-   },
-   {
-    "h2": "Checkpoints and the clock",
-    "p": [
-     "Each stage has checkpoints that must be reached before the timer runs out.",
-     "Time is the only opponent: no pursuit and no roadblocks, just a counter falling and traffic you have to pass closely. The game is therefore played on a rhythm of boost, calm and another boost."
-    ]
-   },
-   {
-    "h2": "The forks",
-    "p": [
-     "At every fork you choose between a quiet coastal road and a crowded expressway.",
-     "The choice is not decoration, since the expressway gives you more cars to pass closely and the coast gives calmer time but less to collect. That is the decision that repeats: how much risk for how many extra seconds."
-    ]
-   },
-   {
-    "h2": "The five maps",
-    "p": [
-     "The publisher counts five maps: Seaside, Midnight Expressway, Crossing City, Maple Pass and Snow Resort.",
-     "Each has its own character and its own music, which changes with the road you take."
-    ]
-   },
-   {
-    "h2": "The time you collect yourself",
-    "p": [
-     "Time here is not only a ceiling but a resource you earn, since every near miss adds seconds to the counter.",
-     "A good player plays to extend the run rather than to finish it quickly, and that is the difference between surviving and advancing. Passing with no risk costs nothing, but it ends you at the first distant checkpoint."
-    ]
-   },
-   {
-    "h2": "Covers and Miles",
-    "p": [
-     "Twenty-five covers are collected in the game, and reaching a map's goal opens its cover.",
-     "Miles are a currency spent on upgrades, cars and new maps. Progress is therefore collective: covers gathered, a currency spent, maps opened."
-    ]
-   },
-   {
-    "h2": "Language and phone",
-    "p": [
-     "The publisher counts twenty-two languages, and Arabic (ar-EG) is one of them, alongside English, French, German, Spanish and Turkish.",
-     "What you see on the driving screen, menus and instructions alike, is written in Arabic. It is listed for Android, iOS and desktop, plays in either orientation, and carries no in-game purchases according to the publisher."
-    ]
-   },
-   {
-    "h2": "A first map",
-    "p": [
-     "Do not pass close in the first minute: learn where the checkpoints are and where the clock runs out first.",
-     "Then start the near misses on the wide stretches rather than in the narrow ones. And save the boost for the last stretch before a checkpoint, since it is worth more there than at the start."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "It suits anyone who wants a driving game played with one finger on a phone, and likes rhythm and collecting more than simulation.",
-     "It does not suit someone who wants full control of the car or traffic rules, since the car drives itself."
-    ]
-   },
-   {
-    "h2": "The short version",
-    "p": [
-     "One thumb steers and speed looks after itself: the game reads a close pass as fuel, so the riskier your line through traffic the more boost and seconds you carry to the next checkpoint.",
-     "Five maps, twenty-five covers, and a clock you top up yourself instead of watching it run down.",
-     "City Pop Drive has no throttle, so the whole drive is the line you take and the cars you pass close, with the forks deciding which of the five maps you see next."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est City Pop Drive",
-    "p": [
-     "Un jeu de conduite arcade au doigt dans une ville dont le décor vient de la city pop japonaise des années 1980.",
-     "La voiture roule seule, et votre rôle est de la diriger à gauche et à droite et de choisir à quelle distance vous passez de la circulation. La fiche du magasin le classe en action, course, arcade, habileté et 3D."
-    ]
-   },
-   {
-    "h2": "La règle : passer près",
-    "p": [
-     "Passer près d'une autre voiture s'appelle un frôlement dans le jeu, et cela ajoute du temps et remplit la jauge de boost.",
-     "Le danger est donc le carburant : qui roule au milieu de la route sans rien risquer ne récolte rien, et qui frôle rallonge son temps. Quand la jauge se remplit, un boost démarre, les voitures sont écartées et la récolte augmente."
-    ]
-   },
-   {
-    "h2": "Pourquoi il n'y a pas d'accélérateur",
-    "p": [
-     "L'absence d'accélération manuelle est un choix de dessin : avec la vitesse entre les mains, la question serait à quelle vitesse, et le jeu veut demander à quelle distance.",
-     "La voiture avance et vous ne choisissez que la distance, ce qui rend le jeu au doigt possible sans perdre de profondeur."
-    ]
-   },
-   {
-    "h2": "Points de contrôle et chrono",
-    "p": [
-     "Chaque étape a des points de contrôle à atteindre avant la fin du temps.",
-     "Le temps est le seul adversaire : ni poursuite ni barrage, juste un compteur qui baisse et une circulation à frôler. Le jeu se joue donc sur un rythme : boost, calme, puis un autre boost."
-    ]
-   },
-   {
-    "h2": "Les fourches",
-    "p": [
-     "À chaque fourche, on choisit entre une route côtière tranquille et une autoroute encombrée.",
-     "Le choix n'est pas décoratif, car l'autoroute offre plus de voitures à frôler et la côte donne un temps plus calme mais moins de récolte. C'est la décision qui revient : combien de risque pour combien de secondes."
-    ]
-   },
-   {
-    "h2": "Les cinq cartes",
-    "p": [
-     "L'éditeur compte cinq cartes : Seaside, Midnight Expressway, Crossing City, Maple Pass et Snow Resort.",
-     "Chacune a son caractère et sa musique, qui change avec la route prise."
-    ]
-   },
-   {
-    "h2": "Le temps que l'on récolte",
-    "p": [
-     "Le temps n'est pas qu'un plafond, c'est une ressource que l'on gagne, car chaque frôlement ajoute des secondes au compteur.",
-     "Un bon joueur joue à prolonger la manche plutôt qu'à la finir vite, et c'est la différence entre survivre et avancer. Passer sans risque ne coûte rien, mais s'arrête au premier point de contrôle lointain."
-    ]
-   },
-   {
-    "h2": "Pochettes et Miles",
-    "p": [
-     "Vingt-cinq pochettes se collectionnent dans le jeu, et atteindre l'objectif d'une carte ouvre la sienne.",
-     "Les Miles sont une monnaie dépensée en améliorations, voitures et nouvelles cartes. La progression est donc collective : des pochettes réunies, une monnaie dépensée, des cartes ouvertes."
-    ]
-   },
-   {
-    "h2": "Langue et téléphone",
-    "p": [
-     "L'éditeur compte vingt-deux langues, et l'arabe (ar-EG) en fait partie, avec l'anglais, le français, l'allemand, l'espagnol et le turc.",
-     "Ce que montre l'écran de conduite, menus comme consignes, est écrit en arabe. Le jeu est annoncé sur Android, iOS et ordinateur, se joue dans les deux orientations et, d'après l'éditeur, ne propose aucun achat intégré."
-    ]
-   },
-   {
-    "h2": "Une première carte",
-    "p": [
-     "Ne frôlez pas dans la première minute : apprenez d'abord où sont les points de contrôle et où le temps s'épuise.",
-     "Ensuite, commencez les frôlements sur les portions larges plutôt que dans les passages étroits. Et gardez le boost pour le dernier tronçon avant un point de contrôle, il y vaut plus qu'au départ."
-    ]
-   },
-   {
-    "h2": "À qui il convient",
-    "p": [
-     "À qui veut un jeu de conduite au doigt sur téléphone, et aime le rythme et la collection plus que la simulation.",
-     "Pas à qui cherche le contrôle complet de la voiture ou des règles de circulation, car la voiture roule seule."
-    ]
-   },
-   {
-    "h2": "La version courte",
-    "p": [
-     "Un pouce pour diriger, et la vitesse se debrouille seule : un passage pres compte comme carburant, donc plus votre ligne dans le trafic est risquee, plus vous arrivez au point de controle avec du temps et de l'elan.",
-     "Cinq cartes, vingt-cinq pochettes, et un chrono que vous rechargez vous-meme au lieu de le regarder s'ecouler.",
-     "City Pop Drive n'a pas d'accélérateur, donc toute la conduite est la ligne que vous prenez et les voitures que vous frôlez, les fourches décidant de la carte suivante parmi les cinq."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How do I control the car?",
-    "Drag left and right, or use the arrows or A and D on a computer, and the car accelerates by itself."
-   ],
-   [
-    "How do I fill the boost meter?",
-    "By passing close to other cars, and a near miss also adds time to the clock."
-   ],
-   [
-    "How many maps are there?",
-    "Five, each with music that changes with the road you take."
-   ],
-   [
-    "What do I pick at a fork?",
-    "A quieter coastal road or a more crowded expressway."
-   ],
-   [
-    "Is the game in Arabic?",
-    "Yes. The menus you see while driving are Arabic, and ar-EG is one of the twenty-two languages listed."
-   ],
-   [
-    "Are there in-game purchases?",
-    "No, nothing in the publisher's record mentions an in-game purchase."
-   ]
-  ],
-  "fr": [
-   [
-    "Comment diriger la voiture ?",
-    "Glisser à gauche et à droite, ou les flèches ou A et D sur ordinateur, et la voiture accélère seule."
-   ],
-   [
-    "Comment remplir la jauge de boost ?",
-    "En frôlant les autres voitures, et un frôlement ajoute aussi du temps au compteur."
-   ],
-   [
-    "Combien de cartes compte le jeu ?",
-    "Cinq, chacune avec une musique qui change selon la route prise."
-   ],
-   [
-    "Que choisir à une fourche ?",
-    "Une route côtière plus calme ou une autoroute plus encombrée."
-   ],
-   [
-    "Peut-on jouer avec des menus arabes ?",
-    "Oui : les menus de conduite sont en arabe, et ar-EG figure parmi les vingt-deux langues annoncées."
-   ],
-   [
-    "Faut-il payer quelque chose ?",
-    "Non, City Pop Drive n'annonce aucun achat intégré : la conduite se paie en temps, pas en argent."
-   ]
-  ]
- },
- "notes": "EN and FR block for city-pop-drive. Facts mirror the Arabic block at tools/gen/ar_playgama/city-pop-drive.ar.json exactly, which comes from the Playgama catalogue record: one-thumb arcade drive through pastel 80s city-pop scenery, the car accelerates by itself and you steer left/right (drag, arrows or A/D, P pauses), near misses on traffic add time and fill the boost meter, a full meter starts a Boost that knocks cars aside, reach each checkpoint before the timer ends, pick the scenic or express road at every fork, five maps (Seaside, Midnight Expressway, Crossing City, Maple Pass, Snow Resort) with adaptive music, 25 record-sleeve covers to collect, Miles spent on upgrades, cars and maps, 22 languages incl ar-EG with an Arabic interface, no in-game purchases, both orientations, Android/iOS/Desktop. No stage count per map and no upgrade prices in the record. Not played by us; the article says so."
+  },
+  "notes": "EN and FR block for city-pop-drive. Facts mirror the Arabic block at tools/gen/ar_playgama/city-pop-drive.ar.json exactly, which comes from the Playgama catalogue record: one-thumb arcade drive through pastel 80s city-pop scenery, the car accelerates by itself and you steer left/right (drag, arrows or A/D, P pauses), near misses on traffic add time and fill the boost meter, a full meter starts a Boost that knocks cars aside, reach each checkpoint before the timer ends, pick the scenic or express road at every fork, five maps (Seaside, Midnight Expressway, Crossing City, Maple Pass, Snow Resort) with adaptive music, 25 record-sleeve covers to collect, Miles spent on upgrades, cars and maps, 22 languages incl ar-EG with an Arabic interface, no in-game purchases, both orientations, Android/iOS/Desktop. No stage count per map and no upgrade prices in the record. Not played by us; the article says so."
 }
