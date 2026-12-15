@@ -5,7 +5,7 @@
  "category": "Strategy",
  "platform": "Phone and computer",
  "lede": {
-  "en": "Epic Battle Simulator 2 is a battle simulator: you choose your troops, place them on the field, then set the fight going and watch physics and ragdoll effects do the rest. Three upgrade levels, campaigns, and battles of your own making.",
+  "en": "Epic Battle Simulator 2 is a battle simulator: you choose your troops, place them on the field, then set the fight going and watch physics and ragdoll effects do the rest. Three upgrade levels, story battles, and battles of your own making.",
   "fr": "Epic Battle Simulator 2 est un simulateur de batailles : on choisit ses troupes, on les place sur le champ, puis on lance le combat et on regarde la physique et le ragdoll faire le reste. Trois niveaux d'amélioration, des campagnes et des batailles de votre fabrication."
  },
  "controls": {
@@ -23,11 +23,11 @@
  "meta": {
   "en": {
    "title": "Epic Battle Simulator 2: place them and watch",
-   "description": "Battle simulator: choose your troops, place them on the field and watch the physics fight. Three upgrade levels, campaigns and custom battles."
+   "description": "Battle simulator: choose your troops, place them on the field and watch the physics fight. Three upgrade levels, story battles and custom battles."
   },
   "fr": {
    "title": "Epic Battle Simulator 2 : placez et regardez",
-   "description": "Simulateur de batailles : choisissez vos troupes, placez-les sur le champ et regardez la physique combattre. Trois niveaux, campagnes et batailles libres."
+   "description": "Simulateur de batailles : choisissez vos troupes, placez-les sur le champ et regardez la physique combattre. Trois niveaux, batailles d'histoire et batailles libres."
   }
  },
  "article": {
@@ -50,7 +50,7 @@
    {
     "h2": "Story battles and free battles",
     "p": [
-     "Two roads are open: campaigns against set levels, and a custom mode where the battle is yours to build.",
+     "Two roads are open: story battles against set levels, and a custom mode where the battle is yours to build.",
      "Whoever wants a target takes the campaign, and whoever wants to try an odd combination takes the custom mode without conditions."
     ]
    },
@@ -133,9 +133,9 @@
     ]
    },
    {
-    "h2": "Campagnes et batailles libres",
+    "h2": "Batailles d'histoire et batailles libres",
     "p": [
-     "Deux routes sont ouvertes : des campagnes contre des niveaux fixés, et un mode libre où la bataille est la vôtre.",
+     "Deux routes sont ouvertes : des batailles d'histoire contre des niveaux fixés, et un mode libre où la bataille est la vôtre.",
      "Qui veut un objectif prend la campagne, et qui veut essayer une combinaison étrange prend le mode libre sans condition."
     ]
    },
@@ -244,7 +244,7 @@
    ],
    [
     "Y a-t-il un mode libre ?",
-    "Oui, à côté des campagnes, et c'est là que vous composez la bataille."
+    "Oui, à côté des batailles d'histoire, et c'est là que vous composez la bataille."
    ],
    [
     "Fonctionne-t-il sur téléphone ?",
@@ -256,5 +256,5 @@
    ]
   ]
  },
- "notes": "Playgama catalogue record for epic-battle-simulator-2 (Ermac Alex): battle simulator, choose troops and place them, campaigns plus custom mode, army upgrades to three levels, realistic physics and ragdoll, improved placement, smarter AI, camera on arrows/WASD or drag bottom-left, landscape, en-US only, no in-game purchases, rating 4.6 from 860."
+ "notes": "Playgama catalogue record for epic-battle-simulator-2 (Ermac Alex): battle simulator, choose troops and place them, story battles plus custom mode, army upgrades to three levels, realistic physics and ragdoll, improved placement, smarter AI, camera on arrows/WASD or drag bottom-left, landscape, en-US only, no in-game purchases, rating 4.6 from 860."
 }
