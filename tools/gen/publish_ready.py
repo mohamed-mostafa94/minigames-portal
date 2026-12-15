@@ -159,6 +159,44 @@ def main():
         print("REFUSED %-38s %s" % (slug, why))
     if dry:
         print("[dry run] nothing written")
+        return 0
+    # A page that is built but not pushed does not exist: on 15 Dec 2026 ball-sort-puzzle and
+    # screw-sort-3d were built here, left untracked in git, and answered 404 on the live site while
+    # the counter called them ready. So this run does not report success until the tree is clean,
+    # the commit is on origin/main, and every page it just built answers 200 to a visitor.
+    return assert_shipped(built_now)
+
+
+def assert_shipped(slugs):
+    """Fail loudly when a built page is not shipped and not live."""
+    problems = []
+    dirty = subprocess.run(["git", "status", "--porcelain", "--", "game", "ar/game", "fr/game"],
+                           cwd=str(ROOT), capture_output=True, text=True).stdout.strip()
+    if dirty:
+        problems.append("built pages are not committed:\n    "
+                        + "\n    ".join(dirty.splitlines()[:10]))
+    head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(ROOT),
+                          capture_output=True, text=True).stdout.strip()
+    remote = subprocess.run(["git", "rev-parse", "origin/main"], cwd=str(ROOT),
+                            capture_output=True, text=True).stdout.strip()
+    if head and remote and head != remote:
+        problems.append("HEAD %s is not origin/main %s - push before calling this done"
+                        % (head[:8], remote[:8]))
+    for slug in slugs:
+        url = "https://boxgames.online/ar/game/%s/" % slug
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
+                code = r.status
+        except Exception as e:
+            code = getattr(e, "code", "ERR")
+        if code != 200:
+            problems.append("%s answers %s on the live site (%s)" % (slug, code, url))
+    if problems:
+        print("NOT SHIPPED - this batch is not done:")
+        for p in problems:
+            print("  - " + p)
+        return 1
+    print("SHIPPED: %d page(s) committed, pushed, and live" % len(slugs))
     return 0
 
 
