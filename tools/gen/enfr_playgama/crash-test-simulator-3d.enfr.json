@@ -1,0 +1,299 @@
+{
+ "slug": "crash-test-simulator-3d",
+ "name": "Car Crash Test Simulator 3D",
+ "publisher": "Playgama",
+ "category": "Simulation",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Car Crash Test Simulator 3D is a collision simulator: you drive fast down slopes and off jump platforms, hit obstacles to see which parts come away, and use a truck to flatten other cars, over seven maps and four camera angles.",
+  "fr": "Car Crash Test Simulator 3D est un simulateur de collision : vous roulez vite sur des pentes et des tremplins, percutez des obstacles pour voir quelles pieces se detachent, et ecrasez d'autres voitures au camion, sur sept cartes et quatre angles de camera."
+ },
+ "controls": {
+  "en": [
+   "The record lists no key bindings; the publisher says the driving is realistic and that the crash happens through the impact itself",
+   "Four cameras, first to fourth person, switched between",
+   "A time dilation system that slows the moment of the wreck"
+  ],
+  "fr": [
+   "Le dossier ne liste aucune touche ; l'editeur dit que la conduite est realiste et que le choc se produit par l'impact lui-meme",
+   "Quatre cameras, de la premiere a la quatrieme personne, que l'on fait defiler",
+   "Un systeme de ralentissement du temps qui etire l'instant de la casse"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Car Crash Test Simulator 3D",
+   "description": "A collision simulator: speed down slopes and jump platforms, watch the parts fly off, and flatten cars with a truck across seven maps. English interface."
+  },
+  "fr": {
+   "title": "Car Crash Test Simulator 3D",
+   "description": "Simulateur de collision : roulez vite sur des pentes et des tremplins, voyez les pieces partir et ecrasez des voitures au camion sur sept cartes."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What this game is",
+    "p": [
+     "A driving and collision simulator where the point is not arriving but learning what the shell will take.",
+     "You drive fast on roads and slopes, hit obstacles, and pieces of the car come away according to the force of the blow and where it landed.",
+     "The store data files it under simulation, three-dimensional games, and car and driving titles."
+    ]
+   },
+   {
+    "h2": "Damage is the subject",
+    "p": [
+     "The publisher describes a detailed damage system and realistic deformation of the shell, with each car losing different parts depending on what it met.",
+     "Every car therefore has its own way of breaking rather than a single health number.",
+     "That is where the play comes from: run the same car at the same obstacle twice and the result will not match."
+    ]
+   },
+   {
+    "h2": "Why the slow motion matters",
+    "p": [
+     "A wreck happens in a fraction of a second, and the eye cannot follow its detail.",
+     "The time dilation is not decoration.",
+     "So the game gets played twice: once by driving it, once by watching it."
+    ]
+   },
+   {
+    "h2": "Speed above everything",
+    "p": [
+     "The first tip the publisher gives is that higher speed means greater destruction.",
+     "The game therefore pushes you toward long slopes and high jumps rather than tidy driving.",
+     "It says plainly that this is not a parking practice game: on the slopes the car reaches speeds at which you lose control."
+    ]
+   },
+   {
+    "h2": "Seven maps",
+    "p": [
+     "There are seven maps, holding different crash scenarios: ski jumps, pits wide enough for a truck, leaps over a chasm lined with spikes, narrow tunnels you have to enter, a fast mountain descent, and fuel barrels that explode.",
+     "The record gives no map names, so we invented none.",
+     "Each map produces a different kind of wreck, which makes this seven games rather than one."
+    ]
+   },
+   {
+    "h2": "What seven maps mean",
+    "p": [
+     "A map here is not a place but a scenario: a slope in one, a chasm in another, a tight tunnel you must enter precisely.",
+     "Each one asks a different question of the shell: what it takes from a fall, from an explosion, from a side impact.",
+     "That is why the game is measured by the number of ways a car can break, not by the number of cars."
+    ]
+   },
+   {
+    "h2": "The truck",
+    "p": [
+     "You can use the truck to crush other cars, and to crush the cars already sitting on the map.",
+     "So this is not only driving but using whatever the place provides: a hammer, a press, a truck.",
+     "The record does not break down every tool, so we add no list."
+    ]
+   },
+   {
+    "h2": "Cameras and slow motion",
+    "p": [
+     "Four cameras are available, from first person through to fourth.",
+     "With them comes a time dilation system that shows the moment of the wreck in detail.",
+     "Part of the pleasure therefore sits in watching rather than driving: you see a part fall from an angle you never had behind the wheel."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "Five languages are supported and Arabic is not among them, which this page states openly.",
+     "The record names no keys and no buttons, so we write no instructions we did not read.",
+     "The screen is held sideways only, and the publisher records nothing sold inside the game."
+    ]
+   },
+   {
+    "h2": "How to play it the first time",
+    "p": [
+     "Pick a map with a long slope. Speed is what makes a wreck visible.",
+     "Do not hit the first obstacle at full pace.",
+     "If you want to watch the instant, use the slow motion: the wreck lasts half a second and the eye falls behind it."
+    ]
+   },
+   {
+    "h2": "How it differs from a race",
+    "p": [
+     "In a race you want to arrive.",
+     "No finish line matters: the run ends when the car stops moving or stops holding together.",
+     "Someone playing it as a race gets angry at losing control; someone playing it as a simulator asks for more speed."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone after the physics of a crash rather than a race, and who likes running the same car into different obstacles.",
+     "It does not suit a player who wants racing or calm driving practice."
+    ]
+   },
+   {
+    "h2": "What we tried and what we did not",
+    "p": [
+     "We have not played Car Crash Test Simulator 3D. The page draws on the publisher's description and the store fields: the damage system, the effect of speed, the seven maps, the truck, the four cameras and the slow motion.",
+     "We do not claim to have wrecked a car or tried the truck.",
+     "Where the record gives no key bindings or map names, we left the space empty."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est ce jeu",
+    "p": [
+     "Un simulateur de conduite et de collision ou le but n'est pas d'arriver mais de savoir ce que la caisse encaisse.",
+     "On roule vite sur des routes et des pentes, on heurte des obstacles, et des pieces se detachent selon la force du coup et l'endroit touche.",
+     "Les donnees du magasin le classent en simulation, jeux en trois dimensions, et jeux de voiture et de conduite."
+    ]
+   },
+   {
+    "h2": "Le degat est le sujet",
+    "p": [
+     "L'editeur decrit un systeme de degats detaille et une deformation realiste de la caisse, chaque voiture perdant des pieces differentes selon ce qu'elle a rencontre.",
+     "Chaque vehicule a donc sa maniere de casser plutot qu'un seul chiffre de sante.",
+     "C'est de la que vient le jeu : lancez la meme voiture sur le meme obstacle deux fois, le resultat ne sera pas le meme."
+    ]
+   },
+   {
+    "h2": "Pourquoi le ralenti compte",
+    "p": [
+     "Une casse dure une fraction de seconde, et l'oeil n'en suit pas le detail.",
+     "Le ralentissement n'est pas decoratif.",
+     "Le jeu se joue donc deux fois : une fois en conduisant, une fois en regardant."
+    ]
+   },
+   {
+    "h2": "La vitesse avant tout",
+    "p": [
+     "Le premier conseil de l'editeur est que plus la vitesse est haute, plus la destruction est grande.",
+     "Le jeu pousse donc vers les longues pentes et les sauts eleves plutot que vers une conduite sage.",
+     "Il dit clairement que ce n'est pas un jeu d'entrainement au stationnement : dans les descentes, la voiture atteint des vitesses ou l'on perd le controle."
+    ]
+   },
+   {
+    "h2": "Sept cartes",
+    "p": [
+     "Le jeu compte sept cartes, avec des scenarios de collision differents : tremplins de ski, fosses assez larges pour un camion, sauts au-dessus d'un gouffre garni de pointes, tunnels etroits ou il faut entrer, descente rapide de montagne et barils de carburant qui explosent.",
+     "Le dossier ne donne aucun nom de carte, nous n'en avons donc pas invente."
+    ]
+   },
+   {
+    "h2": "Ce que signifient sept cartes",
+    "p": [
+     "Une carte ici n'est pas un lieu mais un scenario : une pente ici, un gouffre la, un tunnel etroit ou il faut s'engager avec precision.",
+     "Chacune pose une question differente a la caisse : ce qu'elle supporte d'une chute, d'une explosion, d'un choc lateral.",
+     "Le jeu se mesure donc au nombre de facons de casser une voiture, pas au nombre de voitures."
+    ]
+   },
+   {
+    "h2": "Le camion",
+    "p": [
+     "On peut se servir du camion pour ecraser d'autres voitures, et pour ecraser celles deja posees sur la carte.",
+     "Ce n'est donc pas seulement conduire, mais employer ce que le lieu offre : un marteau, une presse, un camion.",
+     "Le dossier ne detaille pas chaque outil, nous n'ajoutons donc aucune liste."
+    ]
+   },
+   {
+    "h2": "Cameras et ralenti",
+    "p": [
+     "Quatre cameras sont disponibles, de la premiere a la quatrieme personne.",
+     "Elles viennent avec un ralentissement du temps qui montre l'instant de la casse en detail.",
+     "Une part du plaisir tient donc au fait de regarder plutot que de conduire : on voit une piece tomber d'un angle qu'on n'avait pas au volant."
+    ]
+   },
+   {
+    "h2": "Langue et telephone",
+    "p": [
+     "Cinq langues sont prises en charge et l'arabe n'en fait pas partie, ce que cette page dit ouvertement.",
+     "Le dossier ne nomme ni touches ni boutons, nous n'ecrivons donc aucune consigne que nous n'avons pas lue.",
+     "L'ecran se tient a l'horizontale uniquement, et l'editeur ne signale rien de vendu dans le jeu."
+    ]
+   },
+   {
+    "h2": "Comment y jouer la premiere fois",
+    "p": [
+     "Prenez une carte avec une longue pente.",
+     "N'attaquez pas le premier obstacle a fond.",
+     "Si vous voulez voir l'instant, servez-vous du ralenti : la casse dure une demi-seconde et l'oeil reste derriere."
+    ]
+   },
+   {
+    "h2": "En quoi cela differe d'une course",
+    "p": [
+     "Dans une course, on veut arriver.",
+     "Aucune ligne d'arrivee ne compte : la tentative s'arrete quand la voiture cesse d'avancer ou cesse de tenir.",
+     "Qui y joue comme a une course s'agace de perdre le controle ; qui y joue comme a un simulateur demande plus de vitesse."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui cherche la physique d'un choc plutot qu'une course, et qui aime lancer la meme voiture sur des obstacles differents.",
+     "Pas a qui veut de la course ou une conduite tranquille."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons essaye et ce que non",
+    "p": [
+     "Nous n'avons pas joue a Car Crash Test Simulator 3D. La page s'appuie sur la description de l'editeur et les champs du magasin : le systeme de degats, l'effet de la vitesse, les sept cartes, le camion, les quatre cameras et le ralenti.",
+     "Nous ne pretendons pas avoir casse une voiture ni essaye le camion.",
+     "La ou le dossier ne donne ni touches ni noms de cartes, nous avons laisse la place vide."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What is the goal?",
+    "To experience the collision and see which parts break, not to reach a finish line."
+   ],
+   [
+    "How many maps?",
+    "Seven, each with a different crash scenario."
+   ],
+   [
+    "Does speed matter?",
+    "Yes. The publisher says higher speed means greater destruction."
+   ],
+   [
+    "Can I crush cars?",
+    "Yes, with the truck and with map elements such as the hammer and the press."
+   ],
+   [
+    "Does it list any controls?",
+    "The record names no keys, and this page does not invent them."
+   ],
+   [
+    "Is Arabic supported?",
+    "No. Arabic is not among its five languages."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel est le but ?",
+    "Vivre la collision et voir quelles pieces cassent, et non atteindre une arrivee."
+   ],
+   [
+    "Combien de cartes ?",
+    "Sept, chacune avec un scenario de collision different."
+   ],
+   [
+    "La vitesse compte-t-elle ?",
+    "Oui. L'editeur indique qu'une vitesse plus haute donne une destruction plus grande."
+   ],
+   [
+    "Peut-on ecraser des voitures ?",
+    "Oui, avec le camion et avec les elements de la carte comme le marteau et la presse."
+   ],
+   [
+    "Le jeu indique-t-il des commandes ?",
+    "Le dossier ne nomme aucune touche, et cette page n'en invente pas."
+   ],
+   [
+    "L'arabe est-il disponible ?",
+    "Non. L'arabe ne figure pas parmi ses cinq langues."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for crash-test-simulator-3d. Facts mirror the Arabic block at tools/gen/ar_playgama/crash-test-simulator-3d.ar.json exactly, which comes from the Playgama catalogue record: car steering and collision simulator, cars lose different parts depending on the obstacle and element hit, detailed damage system and realistic deformation physics, higher speed means more destruction, 7 maps with ski jumps, truck-sized pits, jumps over chasms with spikes, narrow tunnels, mountain descents, exploding fuel barrels, use the truck to crush other cars, hammer and crusher elements, four cameras (first to fourth person), time dilation system, realistic driving, 5 languages with no Arabic UI, no in-game purchases, landscape only, Android/iOS/Desktop. The record lists no key bindings, so the page invents none. Not played by us; the article says so."
+}
