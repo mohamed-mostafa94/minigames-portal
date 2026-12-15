@@ -1,0 +1,234 @@
+{
+  "slug": "block-tide",
+  "name": "Block Tide",
+  "publisher": "GameMonetize",
+  "category": "Shooting",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Block Tide is a fast blocky first-person shooter with twelve modes, eleven maps and rooms of up to eight players.",
+    "fr": "Block Tide est un jeu de tir à la première personne rapide et cubique, avec douze modes, onze cartes et des salles jusqu'à huit joueurs."
+  },
+  "controls": {
+    "en": [
+      "WASD moves, the mouse looks, the left click shoots and the right click aims, and R reloads",
+      "Space jumps, Q dashes, Shift slides, C crouches and V is the melee",
+      "1 and 2 switch guns, 4 throws a grenade and F is the gun ability",
+      "Tab shows the leaderboard, T opens the chat and Escape pauses; the game is best with a mouse and keyboard"
+    ],
+    "fr": [
+      "WASD déplace, la souris regarde, le clic gauche tire et le clic droit vise, et R recharge",
+      "Espace saute, Q fait une ruée, Maj glisse, C s'accroupit et V est le corps à corps",
+      "1 et 2 changent d'arme, 4 lance une grenade et F est la capacité de l'arme",
+      "Tab affiche le classement, T ouvre le chat et Échap met en pause ; le jeu se joue mieux à la souris et au clavier"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Block Tide, twelve modes in rooms of eight",
+      "description": "Block Tide is a fast blocky shooter: play bots or real players in rooms of up to eight, across twelve modes, eleven maps, jump pads and a season pass."
+    },
+    "fr": {
+      "title": "Block Tide, douze modes dans des salles de huit",
+      "description": "Block Tide est un jeu de tir cubique rapide : bots ou vrais joueurs en salles de huit, douze modes, onze cartes, tremplins et saison."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Block Tide is",
+        "p": [
+          "Block Tide is a blocky first-person shooter built for speed: the map is short, the respawn is quick, and the movement has more than one gear.",
+          "It plays against bots or against real players online in rooms of up to 8, and the canvas is 960 by 540, which keeps the frame rate where a shooter needs it."
+        ]
+      },
+      {
+        "h2": "Twelve modes",
+        "p": [
+          "There are 12 modes, and they are not all the same game. Free-For-All, Team Deathmatch, Capture the Flag and King of the Hill are the four that most players will know already.",
+          "Then come the rule changes: Gun Game, Snipers Only, One Shot, Rocket Arena, Roulette and Hyper, plus Co-op Survival against waves of bots and a Practice Range for learning a map without a scoreboard."
+        ]
+      },
+      {
+        "h2": "Eleven maps",
+        "p": [
+          "Eleven maps carry those modes: city streets, rooftops, a market square at sunset, a frozen outpost, an airfield and more.",
+          "Jump pads are on the maps, which matters more than it sounds, because a shooter that lets you cross a gap in the air is a shooter where a rooftop is a route rather than a wall."
+        ]
+      },
+      {
+        "h2": "Movement",
+        "p": [
+          "Dash, slide, crouch and grenades are the four things that decide a fight. A dash is a way out of a corridor and a slide is a way into one.",
+          "That is what separates Block Tide from a slower shooter: standing still is the only genuinely bad option, and the player who is moving has the angle."
+        ]
+      },
+      {
+        "h2": "Coins, XP and the season",
+        "p": [
+          "Every match pays coins and XP. Leveling up unlocks guns, skins, blades and attachments like scopes and suppressors, and daily challenges and a season pass give the earning a shape.",
+          "Attachments are the part worth reading: a scope and a suppressor change how a gun is used rather than only how it looks, so the unlock tree is a set of choices and not a list."
+        ]
+      },
+      {
+        "h2": "Playing with friends",
+        "p": [
+          "You can open a room and share the code, which is how a group gets into the same match without a lobby system.",
+          "That code is also the answer for a player who wants a private game: the room is yours, and who joins it is decided by who you send the code to."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD moves, the mouse looks, the left click shoots and the right click aims. Space jumps, Q dashes, Shift slides, C crouches and V is the melee.",
+          "1 and 2 switch guns, 4 throws a grenade, F is the gun ability, Tab shows the leaderboard, T opens the chat and Escape pauses. It is best played with a mouse and keyboard."
+        ]
+      },
+      {
+        "h2": "Where the pressure sits",
+        "p": [
+          "The pressure is the room size. Eight players on a map built for speed means the fight arrives from a direction you were not watching, and the dash is often the only thing between you and a respawn.",
+          "With bots the game is a warm-up; with people it is a race to learn the jump pads before someone else does."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a fast arena shooter with a lot of modes and does not want to install anything to play one.",
+          "A player who wants a slow tactical shooter will find the movement too generous, and a player who wants a story will find there is no campaign here."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A blocky arena shooter where the movement is the skill, the modes are the variety and a shared code is the whole lobby."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Block Tide",
+        "p": [
+          "Block Tide est un jeu de tir à la première personne cubique pensé pour la vitesse : la carte est courte, la réapparition est rapide et le déplacement a plus d'un rapport.",
+          "Il se joue contre des bots ou contre de vrais joueurs en ligne dans des salles jusqu'à 8, et la zone fait 960 sur 540, ce qui garde la fluidité là où un jeu de tir en a besoin."
+        ]
+      },
+      {
+        "h2": "Douze modes",
+        "p": [
+          "Il y a 12 modes, et ce ne sont pas tous le même jeu. Free-For-All, Team Deathmatch, Capture the Flag et King of the Hill sont les quatre que la plupart des joueurs connaissent déjà.",
+          "Ensuite viennent les variantes de règles : Gun Game, Snipers Only, One Shot, Rocket Arena, Roulette et Hyper, plus une Survie coopérative contre des vagues de bots et un Practice Range pour apprendre une carte sans classement."
+        ]
+      },
+      {
+        "h2": "Onze cartes",
+        "p": [
+          "Onze cartes portent ces modes : rues de ville, toits, place de marché au coucher du soleil, avant-poste gelé, terrain d'aviation et d'autres.",
+          "Les tremplins sont sur les cartes, ce qui compte plus qu'il n'y paraît, parce qu'un jeu de tir qui permet de franchir un vide en l'air est un jeu où un toit devient une route et non un mur."
+        ]
+      },
+      {
+        "h2": "Le déplacement",
+        "p": [
+          "Ruée, glissade, accroupissement et grenades sont les quatre choses qui décident un combat. Une ruée est une sortie de couloir et une glissade une entrée.",
+          "C'est ce qui sépare Block Tide d'un jeu de tir plus lent : rester immobile est la seule option vraiment mauvaise, et le joueur qui bouge a l'angle."
+        ]
+      },
+      {
+        "h2": "Pièces, XP et saison",
+        "p": [
+          "Chaque partie paie des pièces et de l'XP. Monter de niveau débloque armes, skins, lames et accessoires comme les lunettes et les silencieux, et les défis quotidiens et un season pass donnent une forme à ces gains.",
+          "Les accessoires sont la partie à lire de près : une lunette et un silencieux changent l'usage d'une arme et pas seulement son apparence, donc l'arbre de déblocage est un ensemble de choix et non une liste."
+        ]
+      },
+      {
+        "h2": "Jouer entre amis",
+        "p": [
+          "On peut ouvrir une salle et partager le code, ce qui est la façon de mettre un groupe dans la même partie sans système de lobby.",
+          "Ce code est aussi la réponse pour un joueur qui veut une partie privée : la salle est à vous, et qui la rejoint dépend de qui reçoit le code."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD déplace, la souris regarde, le clic gauche tire et le clic droit vise. Espace saute, Q fait une ruée, Maj glisse, C s'accroupit et V est le corps à corps.",
+          "1 et 2 changent d'arme, 4 lance une grenade, F est la capacité de l'arme, Tab affiche le classement, T ouvre le chat et Échap met en pause. Le jeu se joue mieux à la souris et au clavier."
+        ]
+      },
+      {
+        "h2": "Où se loge la pression",
+        "p": [
+          "La pression, c'est la taille de la salle. Huit joueurs sur une carte faite pour la vitesse, cela veut dire que le combat arrive d'une direction qu'on ne regardait pas, et la ruée est souvent la seule chose entre vous et une réapparition.",
+          "Avec des bots, le jeu est un échauffement ; avec des gens, c'est une course pour apprendre les tremplins avant les autres."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui aime un jeu de tir d'arène rapide avec beaucoup de modes et qui ne veut rien installer pour en lancer un.",
+          "Un joueur qui veut un jeu de tir tactique et lent trouvera le déplacement trop généreux, et un joueur qui veut une histoire verra qu'il n'y a pas de campagne ici."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un jeu de tir d'arène cubique où le déplacement fait la compétence, les modes font la variété et un code partagé fait tout le lobby."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "How many players fit in a Block Tide room?",
+        "Up to 8, against bots or real players online."
+      ],
+      [
+        "How many modes are there?",
+        "12, including Free-For-All, Team Deathmatch, Capture the Flag, King of the Hill, Gun Game, Snipers Only and Co-op Survival."
+      ],
+      [
+        "How many maps?",
+        "11, from city streets and rooftops to a market square at sunset, a frozen outpost and an airfield, with jump pads."
+      ],
+      [
+        "What movement do I have?",
+        "Dash on Q, slide on Shift, crouch on C, plus jump and grenades, so standing still is the only bad option."
+      ],
+      [
+        "How do I play with friends?",
+        "Open a room and share the code, and whoever has the code can join."
+      ],
+      [
+        "Is it best on a keyboard?",
+        "Yes, the record says it plays best with a mouse and keyboard."
+      ]
+    ],
+    "fr": [
+      [
+        "Combien de joueurs dans une salle Block Tide ?",
+        "Jusqu'à 8, contre des bots ou de vrais joueurs en ligne."
+      ],
+      [
+        "Combien de modes ?",
+        "12, dont Free-For-All, Team Deathmatch, Capture the Flag, King of the Hill, Gun Game, Snipers Only et la Survie coopérative."
+      ],
+      [
+        "Combien de cartes ?",
+        "11, des rues et toits de ville à une place de marché au coucher du soleil, un avant-poste gelé et un terrain d'aviation, avec tremplins."
+      ],
+      [
+        "Quels déplacements ?",
+        "Ruée sur Q, glissade sur Maj, accroupissement sur C, plus le saut et les grenades : rester immobile est la seule mauvaise option."
+      ],
+      [
+        "Comment jouer entre amis ?",
+        "Ouvrir une salle et partager le code : quiconque a le code peut rejoindre."
+      ],
+      [
+        "Faut-il un clavier ?",
+        "Oui, le jeu se joue mieux à la souris et au clavier."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: shooting, tags arena/blocky/fps/gun/multiplayer/online/pvp/sniper/voxel, canvas 960x540. The room size of 8, the 12 modes, the 11 maps with jump pads, the movement set, coins and XP, the season pass, the attachments and the shared room code come from the description and instructions. No language list and no purchase field in the record."
+}

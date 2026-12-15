@@ -1,0 +1,248 @@
+{
+  "slug": "drift-road",
+  "name": "Drift Road",
+  "publisher": "GameMonetize",
+  "category": "AI",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Drift Road is an endless downhill drift on a road that never stops turning, and the score comes from staying sideways without touching the edge.",
+    "fr": "Drift Road est une descente sans fin sur une route qui ne cesse de tourner, et le score vient du fait de rester en travers sans toucher le bord."
+  },
+  "controls": {
+    "en": [
+      "The left arrow or A drifts left and the right arrow or D drifts right",
+      "A click on the left or right half of the screen does the same with a mouse",
+      "Space or Enter starts a run and Escape pauses",
+      "On a phone, hold the left or right side of the screen to drift"
+    ],
+    "fr": [
+      "La flèche gauche ou A fait drifter à gauche et la flèche droite ou D à droite",
+      "Un clic sur la moitié gauche ou droite de l'écran fait la même chose à la souris",
+      "Espace ou Entrée lance une descente et Échap met en pause",
+      "Sur téléphone, maintenir le côté gauche ou droit de l'écran fait drifter"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Drift Road, an endless downhill with a multiplier to build",
+      "description": "Drift Road is an endless downhill drift game: chain drifts for a multiplier up to x10, graze the edge for bonus points and unlock five cars and six stages."
+    },
+    "fr": {
+      "title": "Drift Road, une descente sans fin et un multiplicateur à monter",
+      "description": "Drift Road est un jeu de drift en descente sans fin : enchaîner les drifts jusqu'à x10, frôler le bord pour des bonus et débloquer cinq voitures."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Drift Road is",
+        "p": [
+          "Drift Road is an endless downhill drifting game, and the road does not end. It winds, it narrows, and the only thing you control is how far sideways the car is.",
+          "Runs are short to learn and hard to extend, which is the shape of the genre: the first corner teaches you the button, and the twentieth is where the score actually lives."
+        ]
+      },
+      {
+        "h2": "The multiplier",
+        "p": [
+          "Chain long drifts and the multiplier climbs, up to x10, and the tyre trail behind the car turns into fire as it goes.",
+          "That is the game's core loop: a short drift is worth a little and a long one is worth a lot, but a long one is also the drift that ends with a wheel off the road."
+        ]
+      },
+      {
+        "h2": "The edge pays",
+        "p": [
+          "Drifting close to the edge pays bonus points, and the game marks them in colour: blue is x1.5, green is x2 and red is x3.",
+          "Touching the edge is the other half of that sentence. Graze it and you are rewarded; touch it and the car flips, which makes the fastest line the one that lives exactly on the boundary."
+        ]
+      },
+      {
+        "h2": "Coins and power-ups",
+        "p": [
+          "Coins are scattered along the road, and random power-ups turn up as well: a Magnet, Coins x2, Points x2 and a Shield.",
+          "The Shield is the one that changes a run, since it is the only thing on that list that buys you a second chance at a corner you were about to lose."
+        ]
+      },
+      {
+        "h2": "What is on the road",
+        "p": [
+          "The road is not empty. Rocks, parked police cars, accidents and traffic all have to be dodged while the car is already sideways.",
+          "Those obstacles are what stop the game from being a single long drift: a corner you could hold becomes a decision about whether the line through it is worth the car."
+        ]
+      },
+      {
+        "h2": "A run, start to finish",
+        "p": [
+          "A run begins on a straight, which is the only place the car is ever pointed the right way. After that it is corners, and the speed is not yours to change.",
+          "Ending well means knowing when to stop building. A multiplier banked is a score, and a multiplier lost on the last corner is a lesson."
+        ]
+      },
+      {
+        "h2": "Five cars and six stages",
+        "p": [
+          "Coins go into the shop for upgrades, and five cars are there to unlock.",
+          "Six stages carry the road: Beach, Sierra, Desert, Snow, Touge and Night, and each one changes what the view ahead looks like, which matters when the whole game is reading a corner early."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "The left arrow or A drifts left and the right arrow or D drifts right, and a click on either half of the screen does the same with a mouse.",
+          "Space or Enter starts a run and Escape pauses. On a phone, holding the left or right side of the screen is the whole control, and the game is available in English, Portuguese and Spanish."
+        ]
+      },
+      {
+        "h2": "Where the pressure sits",
+        "p": [
+          "The pressure is that the multiplier is only worth something if the run continues. A player who cashes a x10 drift by touching the edge has the same score as one who never built it.",
+          "So the game is really about the last second of every drift, and the small decision to straighten a fraction earlier than feels right."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a score to beat and a control scheme they can learn in one run, with a local ranking to climb afterwards.",
+          "A player who wants a racing game with opponents will find the road is the opponent, and a player who wants a story will find the car does not have one."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "An endless descent where the edge is the reward, the flip is the punishment and the multiplier is only real if you keep it."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Drift Road",
+        "p": [
+          "Drift Road est un jeu de drift en descente sans fin, et la route ne s'arrête pas. Elle serpente, elle se rétrécit, et la seule chose qu'on contrôle est l'angle de la voiture.",
+          "Les descentes sont courtes à apprendre et difficiles à prolonger, ce qui est la forme du genre : le premier virage enseigne le bouton, et le vingtième est celui où le score se joue vraiment."
+        ]
+      },
+      {
+        "h2": "Le multiplicateur",
+        "p": [
+          "Enchaîner de longs drifts fait monter le multiplicateur, jusqu'à x10, et la trace de pneus derrière la voiture se transforme en feu à mesure.",
+          "C'est la boucle du jeu : un drift court vaut peu et un long vaut beaucoup, mais un long est aussi celui qui finit avec une roue hors de la route."
+        ]
+      },
+      {
+        "h2": "Le bord paie",
+        "p": [
+          "Drifter près du bord rapporte des points bonus, et le jeu les marque par la couleur : bleu pour x1,5, vert pour x2 et rouge pour x3.",
+          "Toucher le bord est l'autre moitié de la phrase. Le frôler récompense ; le toucher retourne la voiture, ce qui fait de la trajectoire la plus rapide celle qui vit exactement sur la limite."
+        ]
+      },
+      {
+        "h2": "Pièces et bonus",
+        "p": [
+          "Des pièces sont semées sur la route, et des bonus aléatoires apparaissent aussi : un aimant, Coins x2, Points x2 et un bouclier.",
+          "Le bouclier est celui qui change une descente, puisqu'il est la seule chose de cette liste qui achète une seconde chance sur un virage qu'on allait perdre."
+        ]
+      },
+      {
+        "h2": "Ce qu'il y a sur la route",
+        "p": [
+          "La route n'est pas vide. Rochers, voitures de police garées, accidents et circulation doivent être évités alors que la voiture est déjà en travers.",
+          "Ces obstacles empêchent le jeu d'être un seul long drift : un virage qu'on pouvait tenir devient une décision sur la valeur de la trajectoire qui le traverse."
+        ]
+      },
+      {
+        "h2": "Une descente, du début à la fin",
+        "p": [
+          "Une descente commence sur une ligne droite, le seul endroit où la voiture pointe dans la bonne direction. Ensuite viennent les virages, et la vitesse n'est pas à vous.",
+          "Bien finir, c'est savoir quand arrêter de construire. Un multiplicateur encaissé est un score, et un multiplicateur perdu dans le dernier virage est une leçon."
+        ]
+      },
+      {
+        "h2": "Cinq voitures et six étapes",
+        "p": [
+          "Les pièces vont dans la boutique pour des améliorations, et cinq voitures sont à débloquer.",
+          "Six étapes portent la route : Beach, Sierra, Desert, Snow, Touge et Night, et chacune change ce que la vue devant ressemble, ce qui compte quand tout le jeu consiste à lire un virage tôt."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "La flèche gauche ou A fait drifter à gauche et la flèche droite ou D à droite, et un clic sur l'une des moitiés de l'écran fait la même chose à la souris.",
+          "Espace ou Entrée lance une descente et Échap met en pause. Sur téléphone, maintenir le côté gauche ou droit de l'écran est toute la commande, et le jeu est disponible en anglais, portugais et espagnol."
+        ]
+      },
+      {
+        "h2": "Où se loge la pression",
+        "p": [
+          "La pression vient de ce que le multiplicateur ne vaut que si la descente continue. Un joueur qui encaisse un drift x10 en touchant le bord a le même score que celui qui ne l'a jamais construit.",
+          "Le jeu porte donc sur la dernière seconde de chaque drift, et sur la petite décision de redresser une fraction plus tôt que le confort ne le suggère."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui aime un score à battre et des commandes qu'on apprend en une descente, avec un classement local à grimper ensuite.",
+          "Un joueur qui veut une course avec des adversaires verra que la route est l'adversaire, et un joueur qui veut une histoire verra que la voiture n'en a pas."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Une descente sans fin où le bord est la récompense, le tonneau la punition et le multiplicateur réel seulement si on le garde."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What is the goal in Drift Road?",
+        "Drift as far down the endless road as you can, chaining drifts for a multiplier and beating your best score."
+      ],
+      [
+        "How high does the multiplier go?",
+        "Up to x10, built by chaining long drifts."
+      ],
+      [
+        "What do the edge colours mean?",
+        "Blue pays x1.5, green x2 and red x3 for drifting close to the edge, and touching it flips the car."
+      ],
+      [
+        "What power-ups are there?",
+        "A Magnet, Coins x2, Points x2 and a Shield."
+      ],
+      [
+        "What can I unlock?",
+        "Five cars and six stages, Beach, Sierra, Desert, Snow, Touge and Night, with shop upgrades in between."
+      ],
+      [
+        "Does it work on a phone?",
+        "Yes, holding the left or right side of the screen is the whole control, in English, Portuguese or Spanish."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel est le but dans Drift Road ?",
+        "Descendre le plus loin possible sur la route sans fin, en enchaînant les drifts pour le multiplicateur et en battant son record."
+      ],
+      [
+        "Jusqu'où monte le multiplicateur ?",
+        "Jusqu'à x10, en enchaînant de longs drifts."
+      ],
+      [
+        "Que veulent dire les couleurs du bord ?",
+        "Bleu paie x1,5, vert x2 et rouge x3 en frôlant le bord, et le toucher retourne la voiture."
+      ],
+      [
+        "Quels bonus existent ?",
+        "Un aimant, Coins x2, Points x2 et un bouclier."
+      ],
+      [
+        "Que peut-on débloquer ?",
+        "Cinq voitures et six étapes, Beach, Sierra, Desert, Snow, Touge et Night, avec des améliorations en boutique."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, maintenir le côté gauche ou droit de l'écran est toute la commande, en anglais, portugais ou espagnol."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: category AI, tags car/drift/1 player, canvas 800x600. The x10 multiplier, the edge colours with x1.5, x2 and x3, the flip on touching the edge, the Magnet, Coins x2, Points x2 and Shield power-ups, the obstacles, the five cars, the six stages and the three languages come from the description and instructions. No purchase field in the record."
+}
