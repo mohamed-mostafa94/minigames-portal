@@ -83,8 +83,17 @@ fi
 # This refuses it here, so no script and no habit can force-update main.
 git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }
 if ! git merge-base --is-ancestor origin/main HEAD; then
-  echo "PUSH BLOCKED: this branch is not a descendant of origin/main - run git pull (no --rebase), never --force."
-  exit 1
+  # The desks push to the same main every few seconds, so origin/main can move while these gates
+  # run and leave this branch one commit behind. Catch up with a plain merge (never --rebase, never
+  # --force) and check again; if it is still not a fast-forward, someone rewrote history and the
+  # push stops.
+  echo "CATCHING UP: origin/main moved during the gates - git pull (no --rebase)"
+  git pull --no-rebase --no-edit -q origin main || { echo "PUSH BLOCKED: git pull failed"; exit 1; }
+  git fetch -q origin main
+  if ! git merge-base --is-ancestor origin/main HEAD; then
+    echo "PUSH BLOCKED: this branch is not a descendant of origin/main - run git pull (no --rebase), never --force."
+    exit 1
+  fi
 fi
 
 git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -5
