@@ -1,0 +1,328 @@
+{
+ "slug": "bandana-blitz",
+ "name": "Bandana Blitz",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "Action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/bandana-blitz?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/bandana-blitz-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/bandana-blitz-240.webp",
+  "120": "/assets/icons/v2/bandana-blitz-120.webp"
+ },
+ "lede": {
+  "ar": "Bandana Blitz لعبة أكشن ريترو للجري وإطلاق النار، على خط ألعاب الأركيد القديمة: حملة طويلة فيها فرق أعداء وعربات وبيئات خطرة وزعماء ضخام، وإنقاذ أسرى وتدمير إمدادات وأهداف خاصة وأسلحة تُفتح وجندي يُطوَّر. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
+  "en": "Bandana Blitz is a fast paced retro run and gun game: you fight through a long campaign of enemy squads, vehicles, dangerous ground and large bosses, and each operation ends when you reach extraction.",
+  "fr": "Bandana Blitz est un jeu d'action rétro rapide : on traverse une longue campagne faite d'escouades ennemies, de véhicules, de terrains dangereux et de gros boss, et chaque opération se termine à l'extraction."
+ },
+ "controls": {
+  "ar": [
+   "على الحاسوب: WASD أو الأسهم للحركة والتصويب، وX أو J لإطلاق النار، وZ أو K أو Space للقفز، وC أو L للقنبلة، وE للوحدة التكتيكية، وEsc أو P للإيقاف",
+   "على الهاتف: عصا أو أزرار اتجاه للحركة والتصويب، وأزرار على الشاشة للإطلاق والقفز والقنبلة والوحدة التكتيكية، وتعمل في الوضعين الأفقي والعمودي",
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "Computer: WASD or the arrow keys move and aim, X or J fires, Z K or Space jumps, C or L throws a grenade, E uses the tactical module, Esc or P pauses",
+   "Phone: an on screen joystick or directional buttons move and aim, and on screen buttons fire, jump, throw grenades and fire the tactical module",
+   "The touch controls work in portrait and in landscape"
+  ],
+  "fr": [
+   "Ordinateur : WASD ou les flèches déplacent et visent, X ou J tire, Z K ou Espace saute, C ou L lance une grenade, E active le module tactique, Échap ou P met en pause",
+   "Téléphone : un joystick ou des boutons directionnels à l'écran déplacent et visent, et des boutons à l'écran tirent, sautent, lancent les grenades et activent le module tactique",
+   "Les commandes tactiles fonctionnent en portrait comme en paysage"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Bandana Blitz: أكشن ريترو للجري وإطلاق النار",
+   "description": "لعبة أكشن ريترو بأسلوب الأركيد: حملة طويلة فيها فرق أعداء وعربات وزعماء ضخام، وإنقاذ أسرى وتدمير إمدادات وأسلحة تُفتح ووحدات تكتيكية. تدعم العربية وتُفتح في المتصفح."
+  },
+  "en": {
+   "title": "Bandana Blitz: a retro run and gun with objectives and checkpoints | Box Games",
+   "description": "A fast paced retro run and gun game: fight through operations, rescue captives, destroy supplies, beat large bosses and reach extraction, with checkpoints on the long missions."
+  },
+  "fr": {
+   "title": "Bandana Blitz : un run and gun rétro avec objectifs et checkpoints | Box Games",
+   "description": "Un jeu d'action rétro rapide : traverser des opérations, libérer des captifs, détruire des réserves, battre de gros boss et rejoindre l'extraction, avec des checkpoints sur les longues missions."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Bandana Blitz",
+    "p": [
+     "Bandana Blitz لعبة أكشن للجري وإطلاق النار بأسلوب الريترو، مستوحاة من ألعاب الأركيد القديمة. أنت جندي يعبر مواقع متتالية، يطلق النار ويركض ويقفز ويرمي القنابل، وينهي كل عملية حتى يصل إلى الاستخلاص.",
+     "وتصنّفها بيانات المتجر ضمن الأكشن والأركيد والمغامرة والتصويب وألعاب المنصات، وضمن ألعاب الريترو وألعاب الحرب وألعاب الرصاص."
+    ]
+   },
+   {
+    "h2": "العمليات وأهدافها",
+    "p": [
+     "كل عملية لها هدف، ولا تنتقل إلى الاستخلاص قبل أن تُنجزه. ويذكر الناشر أنواعًا من الأهداف: الدفاع عن موقع، وجمع معلومات، وتدمير إمدادات، وقتل زعيم.",
+     "وإلى جانب الهدف الأساسي في الميدان أسرى تُنقذهم، وإمدادات للعدو تُدمّرها، وأهداف خاصة إضافية. فالميدان لا يُعبر بالسرعة وحدها."
+    ]
+   },
+   {
+    "h2": "الميدان",
+    "p": [
+     "الميدان في هذه اللعبة ليس شارعًا واحدًا: فيه فرق أعداء تعمل معًا، وعربات تقف في طريقك أو تشارك في القتال، وبيئات خطرة تُضاف إلى نيران العدو.",
+     "فالخطر لا يأتي من الرصاص وحده، بل من المكان أيضًا. ومن يعرف ما في الميدان قبل أن يدخل يختار سلاحه ووحدته التكتيكية على أساس صحيح."
+    ]
+   },
+   {
+    "h2": "الحملة والزعماء",
+    "p": [
+     "الحملة طويلة، وفيها فرق أعداء وعربات وبيئات خطرة، وتنتهي مواجهاتها الكبرى بزعماء ضخام.",
+     "ولأن العمليات تطول، فيها نقاط حفظ (checkpoints) تُثبّت تقدمك في أثناء العملية.",
+     "ولأن الحركة والتصويب في المفتاح نفسه، فإن التراجع خطوة يعني تصويبًا إلى الخلف، فرتّب خطوتك قبل أن تضغط."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "على الحاسوب تتحرك وتصوّب بـWASD أو بالأسهم، وتطلق النار بـX أو J، وتقفز بـZ أو K أو Space، وترمي القنبلة بـC أو L، وتفعّل الوحدة التكتيكية بـE، وتوقف اللعبة بـEsc أو P.",
+     "ولاحظ أن الحركة والتصويب في المفاتيح نفسها، فالاتجاه الذي تمشي إليه هو الاتجاه الذي تصوّب إليه.",
+     "وعلى الهاتف عصا أو أزرار اتجاه للحركة والتصويب، وأزرار للإطلاق والقفز والقنبلة والوحدة التكتيكية، وتعمل في الوضعين الأفقي والعمودي."
+    ]
+   },
+   {
+    "h2": "ما تحتاجه قبل كل عملية",
+    "p": [
+     "قبل أن تبدأ العملية يكون عندك ما جمعته في السابقة: أسلحة مفتوحة، وجندي مطوَّر، ووحدات تكتيكية أتقنتها، وحِمل قتالي تختاره.",
+     "وهذا يعني أن الفشل في عملية لا يبدأ من اللحظة الأولى، بل من التجهيز الذي سبقها. فإن كانت العملية صعبة، راجع حِمْلك قبل أن تعيدها."
+    ]
+   },
+   {
+    "h2": "الترقية والتجهيز",
+    "p": [
+     "مع التقدم تفتح أسلحة جديدة وتطوّر جنديك، وتفتح وحدات تكتيكية وتتقنها.",
+     "وتبني حِملًا قتاليًا (loadout) يناسب أسلوبك، فالاختيار قبل العملية جزء من التخطيط لا زيادة عليه.",
+     "والبيئات تتغيّر من عملية إلى أخرى، فما تعلّمته في ميدان مفتوح لا ينفع في ميدان ضيّق."
+    ]
+   },
+   {
+    "h2": "ما بعد الحملة",
+    "p": [
+     "إلى جانب الحملة هناك تحديات يومية ومطاردات زعماء، وبيئات قتال تتغيّر من عملية إلى أخرى.",
+     "فهذه أطوار لمن أنهى الحملة أو لمن يريد جلسة قصيرة بين عمليتين."
+    ]
+   },
+   {
+    "h2": "اللغات والهاتف والمشتريات",
+    "p": [
+     "تدعم اللعبة 22 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والهولندية والإسبانية والبرتغالية والإيطالية والروسية والبولندية والتركية والأوكرانية والكازاخية والأوزبكية والصينية واليابانية والكورية والهندية والإندونيسية والتايلاندية والأذربيجانية والفيتنامية.",
+     "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي، ويذكر أن فيها مشتريات داخل اللعبة."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "اقرأ هدف العملية قبل أن تتحرك، فالدفاع عن موقع يختلف عن جمع المعلومات اختلافًا كاملًا في الإيقاع.",
+     "ولا تمرّ بجوار أسير أو مخزن إمدادات دون أن تتعامل معه، فالأهداف الجانبية هي ما يفتح لك أسلحة وترقيات.",
+     "واحفظ القنبلة للمجموعات لا للفرد، والوحدة التكتيكية للحظة التي يزدحم فيها الشاشة.",
+     "وانتبه إلى نقاط الحفظ: إن وصلت إليها فقد ثبّتت ما أنجزته، وإن سقطت قبلها رجعت إلى ما قبلها.",
+     "وإذا سقطت بعد نقطة حفظ، فراجع ما استهلكته قبلها: القنابل والوحدات لا تعود بلا مقابل."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: أنواع الأهداف، والأسرى والإمدادات، والزعماء، ونقاط الحفظ، والأسلحة والوحدات التكتيكية، واللغات الاثنتين والعشرين.",
+     "ولا نكتب أننا جرّبنا الإطلاق ولا القنبلة ولا الوحدة التكتيكية، ولا أن أي زر من القائمة عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Bandana Blitz is",
+    "p": [
+     "A fast paced retro run and gun game from the Playgama catalogue, described by its publisher as inspired by classic arcade shooters. You fight through a long campaign of enemy squads, vehicles, dangerous environments and massive bosses.",
+     "The publisher files it under action, arcade, adventure, shooting, platform, retro and war, and tags it as a 2D shooter and a military shooter. The run and gun label is the accurate one: you move, you jump, you shoot, and the level keeps pushing."
+    ]
+   },
+   {
+    "h2": "An operation ends at extraction",
+    "p": [
+     "Each operation has an objective, and the operation is over when you complete it and reach extraction. Move, jump, shoot, throw grenades, rescue captives and destroy enemy forces is the short version the publisher gives.",
+     "That order matters for how a level reads. You are not clearing a room for its own sake, you are working towards a way out, and the enemies are what stands between you and it."
+    ]
+   },
+   {
+    "h2": "Not every objective is a body count",
+    "p": [
+     "Some missions ask for something else. The publisher lists defending a position, collecting intelligence, destroying supplies and defeating a boss as mission requirements.",
+     "Rescuing captives and destroying enemy supplies are named in the description as well, so the campaign mixes a shooting problem with a small errand on the same map. The record does not say how many operations there are, and this page does not guess. Nothing in the record says how many captives a mission holds."
+    ]
+   },
+   {
+    "h2": "Checkpoints on the long ones",
+    "p": [
+     "The publisher states that checkpoints save your progress during longer operations. That is a small line with a big effect on how a campaign feels: a long operation is not one unbroken attempt.",
+     "Nothing in the record says how often a checkpoint appears or whether it restores your health, and this page does not claim either. It says what the publisher says, which is that they exist on the longer missions. It does not say either whether a checkpoint is a place on the map or a marker between waves."
+    ]
+   },
+   {
+    "h2": "Weapons, upgrades and tactical modules",
+    "p": [
+     "You unlock weapons, upgrade your soldier and master tactical modules, then build a combat loadout. The tactical module has its own key on a keyboard and its own button on a phone, which suggests it is a tool you use in the middle of a fight rather than a menu.",
+     "The publisher also mentions changing battlefields, daily challenges and boss hunts. Those three are named and not explained, so this page leaves them at that. They are named as things that exist, and the record stops there."
+    ]
+   },
+   {
+    "h2": "The keys, and the phone",
+    "p": [
+     "WASD or the arrow keys move and aim, X or J fires, Z K or Space jumps, C or L throws a grenade, E uses the tactical module, and Esc or P pauses.",
+     "On a phone the same set becomes a joystick or directional buttons to move and aim, with buttons for fire, jump, grenade and the tactical module. The publisher says the touch controls work in both portrait and landscape, which is unusual and worth knowing before you turn the phone."
+    ]
+   },
+   {
+    "h2": "22 languages, and what this page does not claim",
+    "p": [
+     "The game is listed for Android, iOS and desktop, in both orientations, with in-game purchases and 22 languages including English, Arabic and French. The publisher also states that the touch controls work in both of them.",
+     "Everything above comes from the publisher's record for this game, and no operation has been played for this page, so nothing here describes a mission we ran. The record says nothing about loading time or about what appears before the first screen, and it does not say what the in-game purchases are."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Bandana Blitz",
+    "p": [
+     "Un jeu d'action rétro rapide du catalogue Playgama, que son éditeur dit inspiré des shooters d'arcade classiques. On traverse une longue campagne d'escouades ennemies, de véhicules, d'environnements dangereux et de boss imposants.",
+     "L'éditeur le classe en action, arcade, aventure, tir, plateforme, rétro et guerre, et l'étiquette comme jeu de tir 2D et jeu de tir militaire. L'étiquette run and gun est la bonne : on court, on saute, on tire, et le niveau pousse."
+    ]
+   },
+   {
+    "h2": "Une opération se termine à l'extraction",
+    "p": [
+     "Chaque opération a un objectif, et elle se termine quand on l'accomplit et qu'on rejoint l'extraction. Se déplacer, sauter, tirer, lancer des grenades, libérer des captifs et détruire les forces ennemies, c'est la version courte de l'éditeur.",
+     "Cet ordre compte pour la lecture d'un niveau. On ne nettoie pas une salle pour elle-même, on travaille vers une sortie, et les ennemis sont ce qui s'interpose."
+    ]
+   },
+   {
+    "h2": "Tous les objectifs ne sont pas des corps",
+    "p": [
+     "Certaines missions demandent autre chose. L'éditeur cite la défense d'une position, la collecte de renseignements, la destruction de réserves et la défaite d'un boss comme conditions de mission.",
+     "Libérer des captifs et détruire les réserves ennemies figurent aussi dans la description, donc la campagne mélange un problème de tir et une petite course sur la même carte. La fiche ne dit pas combien il y a d'opérations, et cette page ne devine pas. Rien dans la fiche ne dit combien de captifs compte une mission."
+    ]
+   },
+   {
+    "h2": "Des checkpoints sur les longues",
+    "p": [
+     "L'éditeur indique que des checkpoints sauvegardent la progression pendant les opérations les plus longues. C'est une petite phrase avec un grand effet sur le ressenti : une longue opération n'est pas une tentative ininterrompue.",
+     "La fiche ne dit ni à quelle fréquence apparaît un checkpoint, ni s'il rend de la santé, et cette page ne l'affirme pas. Elle dit ce que dit l'éditeur : ils existent sur les missions les plus longues. Elle ne dit pas non plus si un checkpoint est un lieu sur la carte ou un jalon entre deux vagues."
+    ]
+   },
+   {
+    "h2": "Armes, améliorations et modules tactiques",
+    "p": [
+     "On débloque des armes, on améliore son soldat et on maîtrise des modules tactiques, puis on compose son équipement. Le module tactique a sa propre touche au clavier et son propre bouton sur téléphone, ce qui suggère un outil utilisé au milieu d'un combat plutôt qu'un menu.",
+     "L'éditeur mentionne aussi des champs de bataille changeants, des défis quotidiens et des chasses au boss. Ces trois éléments sont nommés sans être expliqués, et cette page en reste là. Ils sont nommés comme des choses qui existent, et la fiche s'arrête là."
+    ]
+   },
+   {
+    "h2": "Les touches, et le téléphone",
+    "p": [
+     "WASD ou les flèches déplacent et visent, X ou J tire, Z K ou Espace saute, C ou L lance une grenade, E active le module tactique, et Échap ou P met en pause.",
+     "Sur téléphone, le même ensemble devient un joystick ou des boutons directionnels pour se déplacer et viser, avec des boutons pour tirer, sauter, lancer une grenade et activer le module tactique. L'éditeur précise que le tactile fonctionne en portrait comme en paysage, ce qui est rare et bon à savoir avant de tourner le téléphone."
+    ]
+   },
+   {
+    "h2": "22 langues, et ce que cette page n'affirme pas",
+    "p": [
+     "Le jeu est annoncé pour Android, iOS et ordinateur, dans les deux orientations, avec des achats intégrés et 22 langues, dont le français, l'anglais et l'arabe. L'éditeur précise aussi que les commandes tactiles fonctionnent dans les deux.",
+     "Tout ce qui précède vient de la fiche de l'éditeur, et aucune opération n'a été jouée pour cette page, donc rien ici ne décrit une mission que nous aurions faite. La fiche ne dit rien sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et elle ne dit pas non plus ce que sont les achats intégrés."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Bandana Blitz مجانية؟",
+    "تُلعب في المتصفح، والناشر يذكر وجود مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "نعم، العربية (ar-EG) ضمن 22 لغة يعلنها الناشر."
+   ],
+   [
+    "ما أنواع أهداف العمليات؟",
+    "الدفاع عن موقع، وجمع معلومات، وتدمير إمدادات، وقتل زعيم، بحسب وصف الناشر."
+   ],
+   [
+    "هل يوجد حفظ للتقدم؟",
+    "نعم، نقاط حفظ داخل العمليات الطويلة."
+   ],
+   [
+    "هل فيها أطوار غير الحملة؟",
+    "نعم، تحديات يومية ومطاردات زعماء."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، والتحكم باللمس يعمل في الوضعين الأفقي والعمودي."
+   ]
+  ],
+  "en": [
+   [
+    "What kind of game is Bandana Blitz?",
+    "A fast paced retro run and gun game, described by the publisher as inspired by classic arcade shooters."
+   ],
+   [
+    "How does an operation end?",
+    "You complete its objective and reach extraction."
+   ],
+   [
+    "What objectives are there?",
+    "Defending positions, collecting intelligence, destroying supplies, defeating a boss, and rescuing captives."
+   ],
+   [
+    "Are there checkpoints?",
+    "Yes. The publisher says checkpoints save your progress during longer operations."
+   ],
+   [
+    "Do the touch controls work sideways?",
+    "Yes. The publisher says they work in both portrait and landscape."
+   ],
+   [
+    "Which languages does it support?",
+    "22, including English, Arabic and French."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel genre de jeu est Bandana Blitz ?",
+    "Un jeu d'action rétro rapide, que l'éditeur dit inspiré des shooters d'arcade classiques."
+   ],
+   [
+    "Comment se termine une opération ?",
+    "On accomplit son objectif et on rejoint l'extraction."
+   ],
+   [
+    "Quels objectifs existe-t-il ?",
+    "Défendre des positions, collecter des renseignements, détruire des réserves, battre un boss et libérer des captifs."
+   ],
+   [
+    "Y a-t-il des checkpoints ?",
+    "Oui. L'éditeur indique que des checkpoints sauvegardent la progression pendant les opérations les plus longues."
+   ],
+   [
+    "Le tactile fonctionne-t-il à l'horizontale ?",
+    "Oui. L'éditeur précise que les commandes tactiles fonctionnent en portrait comme en paysage."
+   ],
+   [
+    "Quelles langues sont prises en charge ?",
+    "22, dont le français, l'anglais et l'arabe."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

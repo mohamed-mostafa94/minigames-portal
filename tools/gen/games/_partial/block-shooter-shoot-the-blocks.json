@@ -1,0 +1,332 @@
+{
+ "slug": "block-shooter-shoot-the-blocks",
+ "name": "Shoot The Blocks",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "Action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/block-shooter-shoot-the-blocks?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/block-shooter-shoot-the-blocks-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/block-shooter-shoot-the-blocks-240.webp",
+  "120": "/assets/icons/v2/block-shooter-shoot-the-blocks-120.webp"
+ },
+ "lede": {
+  "ar": "Shoot The Blocks لعبة تحطيم ثلاثية الأبعاد: تحوّل جزر المكعبات إلى أنقاض، بيتًا بعد بيت وشجرة بعد شجرة وبرجًا بعد برج. تفجّر مكعبات الديناميت والبرق لتنتشر الخسارة في الجزيرة، وتصرف العملات على أسلحة وترقيات. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
+  "en": "Shoot The Blocks is a casual 3D destruction shooter: you turn block islands into rubble one block at a time, and your ammunition is limited, so a location is a budget you have to spend well.",
+  "fr": "Shoot The Blocks est un jeu de destruction 3D décontracté : on réduit des îles de blocs en gravats, bloc par bloc, et les munitions sont limitées, donc un niveau est un budget à dépenser intelligemment."
+ },
+ "controls": {
+  "ar": [
+   "بالماوس: استمرار الضغط على الزر الأيسر يطلق النار، وA وD لتدوير الكاميرا، وW وS لإمالتها، وعلامة + و− للتقريب والتبعيد، وF لإعادة ضبط الكاميرا، و1 إلى 9 أو Q وE أو عجلة الماوس لتغيير السلاح، وEsc للإيقاف",
+   "باللمس: استمرار الإصبع على المكعبات يطلق النار، وإصبعان لتدوير الكاميرا وتقريبها، أو أزرار الكاميرا في الركن الأيمن السفلي",
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "Computer: hold the left mouse button to shoot, A and D rotate the camera, W and S tilt it, plus and minus zoom, F resets the camera",
+   "Computer: 1 to 9, Q and E or the mouse wheel switch weapons, Esc pauses",
+   "Touch: hold a finger on the blocks to shoot, two fingers rotate and zoom, and there are camera buttons at the bottom right"
+  ],
+  "fr": [
+   "Ordinateur : maintenir le clic gauche pour tirer, A et D font tourner la caméra, W et S l'inclinent, plus et moins zooment, F remet la caméra à zéro",
+   "Ordinateur : 1 à 9, Q et E ou la molette changent d'arme, Échap met en pause",
+   "Tactile : maintenir un doigt sur les blocs pour tirer, deux doigts font tourner et zoomer, et des boutons de caméra sont en bas à droite"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Shoot The Blocks: حوّل جزيرة المكعبات إلى أنقاض",
+   "description": "لعبة تحطيم ثلاثية الأبعاد: فجّر البيوت والأشجار والأبراج مكعبًا بعد مكعب، وأشعل الديناميت والبرق لسلسلة انفجارات، واصرف العملات على أسلحة وترقيات. تدعم العربية وتُفتح في المتصفح."
+  },
+  "en": {
+   "title": "Shoot The Blocks: rubble, chain reactions and limited ammo | Box Games",
+   "description": "A casual 3D destruction shooter: blast houses, forests and towers block by block, set off dynamite and lightning blocks, and spend coins on guns that level up."
+  },
+  "fr": {
+   "title": "Shoot The Blocks : gravats, réactions en chaîne et munitions comptées | Box Games",
+   "description": "Un jeu de destruction 3D décontracté : détruire maisons, forêts et tours bloc par bloc, déclencher dynamite et blocs d'éclair, et dépenser ses pièces en armes qui montent en niveau."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Shoot The Blocks",
+    "p": [
+     "Shoot The Blocks لعبة تحطيم ثلاثية الأبعاد بمنطق بسيط: أمامك جزيرة مبنية من مكعبات، ومهمتك أن تُفرغها. لا يوجد عدو يطاردك ولا وقت يضغط عليك، بل مكعبات كثيرة وذخيرة محدودة.",
+     "وتصنّفها بيانات المتجر ضمن الأكشن والتصويب وألعاب الأسلحة وألعاب المكعبات، وضمن ألعاب التحطيم وألعاب الرصاص."
+    ]
+   },
+   {
+    "h2": "كيف تُلعب",
+    "p": [
+     "تستمر ضاغطًا على الزر الأيسر فيطلق السلاح، وتدير الكاميرا بـA وD وتميلها بـW وS، وتقرّب وتبعّد بعلامتي + و−. وتغيّر السلاح بـ1 إلى 9 أو Q وE أو بعجلة الماوس، وتوقف اللعبة بـEsc.",
+     "وهدف كل موقع أن تُدمّر كل مكعب فيه لتنتقل إلى التالي. والذخيرة محدودة، فكل طلقة قرار: تصيب مكعبًا في مكانه أم تصيب مكعبًا يُسقط ما حوله؟"
+    ]
+   },
+   {
+    "h2": "سلسلة الانفجارات",
+    "p": [
+     "في الجزيرة مكعبات ديناميت ومكعبات برق. وإذا أصبتها انتشر التحطيم في مساحة أوسع مما تصيبه الرصاصة وحدها.",
+     "وهذا هو الفرق بين اللعب السريع واللعب المحسوب: من يضرب الديناميت أولًا يُنهي الموقع بذخيرة أقل."
+    ]
+   },
+   {
+    "h2": "ثلاث قواعد تحكم اللعبة",
+    "p": [
+     "القاعدة الأولى أن الذخيرة محدودة، فكل طلقة حساب: لا تستطيع أن تطلق في كل اتجاه حتى ينتهي المكعب.",
+     "والقاعدة الثانية أن المكعب المدمَّر يبقى مدمَّرًا، فالخسارة في الذخيرة ليست خسارة في التقدم، لكنها خسارة في الوقت.",
+     "والقاعدة الثالثة أن الترقية تغيّر السلاح لا رقمه فقط، لأن السلاح الذي يبلغ المستوى العاشر يبدأ بإطلاق النار بنفسه."
+    ]
+   },
+   {
+    "h2": "الكاميرا",
+    "p": [
+     "الكاميرا هنا أداة لعب لا زينة: تديرها بـA وD وتميلها بـW وS وتقرّبها بعلامة + وتبعّدها بعلامة − وتعيد ضبطها بـF.",
+     "والسبب أن المكعبات تحجب بعضها، فالمكعب الذي لا تراه من زاوية قد يكون هو الذي يُسقط الصف كله. ومن يلعب بزاوية واحدة يحرق ذخيرة أكثر."
+    ]
+   },
+   {
+    "h2": "الذخيرة والأسلحة",
+    "p": [
+     "الذخيرة محدودة في كل محاولة، والمكعبات المدمَّرة تبقى مدمَّرة. فإن نفدت ذخيرتك لا تعود إلى موقع جديد فارغ، بل تعود إلى نفس الجزيرة وقد نقص منها ما هدمته.",
+     "وتصرف العملات على أسلحة جديدة وترقيات وقطع أثرية. وإذا وصل السلاح إلى المستوى العاشر صار يطلق النار بنفسه، أي أن الترقية تغيّر طريقة اللعب لا الأرقام وحدها."
+    ]
+   },
+   {
+    "h2": "أين تذهب العملات",
+    "p": [
+     "العملات تُصرف على ثلاثة أشياء: أسلحة جديدة، وترقيات لما تملك، وقطع أثرية.",
+     "والقطع الأثرية تعني أن الاختيار قبل المحاولة جزء من اللعب، لا مجرد شراء قوة إضافية."
+    ]
+   },
+   {
+    "h2": "المتجر وإعادة المحاولة",
+    "p": [
+     "بين المحاولات تزور المتجر: تشتري سلاحًا، أو ترقّي ما تملك، أو تضيف قطعة أثرية. ثم تعود إلى الجزيرة لتُكمل ما بدأته.",
+     "فهذه حلقة قصيرة ومتكررة: دمّر، انفد ذخيرتك، طوّر سلاحك، ارجع وأكمل. والخسارة فيها ليست خسارة تقدم."
+    ]
+   },
+   {
+    "h2": "التحكم بالتفصيل",
+    "p": [
+     "على الحاسوب: الزر الأيسر للإطلاق مع استمرار الضغط، وA وD لتدوير الكاميرا، وW وS لإمالتها، و+ و− للتقريب، وF لإعادة ضبطها، و1 إلى 9 وQ وE وعجلة الماوس لتغيير السلاح، وEsc للإيقاف.",
+     "وعلى الهاتف: تستمر بالإصبع على المكعبات لإطلاق النار، وتستخدم إصبعين لتدوير الكاميرا وتقريبها، أو أزرار الكاميرا في الركن الأيمن السفلي."
+    ]
+   },
+   {
+    "h2": "اللغات والهاتف",
+    "p": [
+     "تدعم اللعبة 12 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والإسبانية والإيطالية والبرتغالية والروسية والتركية والصينية واليابانية والكورية.",
+     "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي، ويذكر أنها بلا مشتريات داخل اللعبة."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "ابدأ بالديناميت والبرق، فسلسلة واحدة تُنهي ما تحتاج إليه عشر طلقات.",
+     "ولا تصرف ذخيرتك على المكعبات الطرفية قبل أن ترى ما تحتها، فما يسقط بالانفجار لا يحتاج رصاصة.",
+     "وإذا نفدت الذخيرة، ارجع إلى المتجر بدلًا من المحاولة بلا فائدة: الترقية أرخص من محاولة فاشلة.",
+     "وجرّب سلاحًا جديدًا في موقع صغير قبل أن تعتمد عليه في موقع كبير."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: مكعبات الديناميت والبرق، والأسلحة والترقيات والقطع الأثرية، ومستوى السلاح العاشر، والذخيرة المحدودة، واللغات الاثنتي عشرة.",
+     "ولا نكتب أننا جرّبنا التحطيم ولا السلسلة ولا الترقية، ولا أن أي زر من القائمة عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Shoot The Blocks is",
+    "p": [
+     "A casual 3D destruction shooter from the Playgama catalogue. The islands are built out of blocks, and the job is to take them apart: houses, forests and towers, one block at a time.",
+     "The publisher files it under action, shooting, gun and blocks, and tags it as destruction and smash. The idea is simple enough to say in one line, and the whole game is what happens when you add a limit to it."
+    ]
+   },
+   {
+    "h2": "Ammo is the whole budget",
+    "p": [
+     "Ammunition is limited. The goal is to destroy every block on a location and move on, and the publisher's own advice is to make each shot count.",
+     "The publisher also gives the reason the limit is bearable: destroyed blocks stay gone. Run dry and the island keeps the holes you made. You go to the shop, upgrade the weapon, come back, and finish the job from where you left it. That is the loop the publisher describes: out of ammo, a visit to the shop, an upgrade, and the return."
+    ]
+   },
+   {
+    "h2": "Chain reactions",
+    "p": [
+     "Two kinds of block are worth hunting. Dynamite blocks and lightning blocks spread destruction across the island when they are hit. Neither type appears in the key list, because you do not use them, you shoot them.",
+     "That is the trick that makes a limited magazine feel generous: a chain reaction spends the island's own material instead of your ammunition. Nothing in the record says how far a chain reaches, so this page does not put a distance on it."
+    ]
+   },
+   {
+    "h2": "Guns that level up",
+    "p": [
+     "Coins buy new guns, upgrades and artifacts. The publisher adds one rule that changes the pacing: reach level 10 with a gun and it starts firing on its own. The shop list is three items long in the publisher's words: new guns, upgrades and artifacts.",
+     "So a gun is not only a tool with a rate of fire, it is also something you invest in until it works without you. The record does not list the guns, the upgrade prices or what the artifacts do, and this page does not invent them."
+    ]
+   },
+   {
+    "h2": "The camera and the keys",
+    "p": [
+     "Shooting is the easy half: hold the left mouse button. The camera is the half that needs learning. A and D rotate it, W and S tilt it, plus and minus zoom, and F puts it back where it started.",
+     "Weapons switch on the number row from 1 to 9, on Q and E, or on the mouse wheel, and Esc pauses. That is the desktop list the publisher gives, complete."
+    ]
+   },
+   {
+    "h2": "On a phone, in 12 languages",
+    "p": [
+     "On a touch screen you hold a finger on the blocks to shoot, use two fingers to rotate and zoom, and use the camera buttons at the bottom right if two fingers is awkward. Both orientations are listed as well, which matters for a game that is mostly a camera.",
+     "The game lists both orientations, so it runs held upright or sideways, and it is listed for Android, iOS and desktop. It carries no in-game purchases and 12 languages, including English, Arabic and French."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No location has been cleared for this page, so nothing here describes an island we destroyed.",
+     "The record does not say how many locations there are, how much ammo a location gives you or what an upgrade costs, and this page puts no numbers in those gaps. It says nothing about loading time or about what appears before the first screen either."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Shoot The Blocks",
+    "p": [
+     "Un jeu de destruction 3D décontracté du catalogue Playgama. Les îles sont faites de blocs, et le travail consiste à les démonter : maisons, forêts et tours, bloc par bloc.",
+     "L'éditeur le classe en action, tir, arme et blocs, et l'étiquette comme jeu de destruction. L'idée tient en une phrase, et tout le jeu vient de la limite qu'on y ajoute."
+    ]
+   },
+   {
+    "h2": "Les munitions sont tout le budget",
+    "p": [
+     "Les munitions sont limitées. Le but est de détruire tous les blocs d'un niveau pour passer au suivant, et le conseil de l'éditeur est de faire compter chaque tir.",
+     "L'éditeur donne aussi la raison pour laquelle cette limite reste supportable : les blocs détruits le restent. À court de munitions, l'île garde les trous déjà faits. On passe à la boutique, on améliore l'arme, on revient, et on termine le travail là où on l'avait laissé. C'est la boucle décrite par l'éditeur : plus de munitions, un passage en boutique, une amélioration, et le retour."
+    ]
+   },
+   {
+    "h2": "Les réactions en chaîne",
+    "p": [
+     "Deux sortes de blocs méritent d'être cherchées. Les blocs de dynamite et les blocs d'éclair répandent la destruction sur toute l'île quand on les touche. Aucun des deux ne figure dans la liste des touches, puisqu'on ne les utilise pas, on les tire.",
+     "C'est l'astuce qui rend un chargeur limité généreux : une réaction en chaîne dépense la matière de l'île au lieu de vos munitions. La fiche ne dit pas jusqu'où va une chaîne, donc cette page n'avance aucune distance."
+    ]
+   },
+   {
+    "h2": "Des armes qui montent en niveau",
+    "p": [
+     "Les pièces achètent de nouvelles armes, des améliorations et des artefacts. L'éditeur ajoute une règle qui change le rythme : atteindre le niveau 10 avec une arme la fait tirer toute seule. La liste de la boutique tient en trois mots chez l'éditeur : nouvelles armes, améliorations et artefacts.",
+     "Une arme n'est donc pas seulement un outil avec une cadence, c'est aussi un investissement qu'on pousse jusqu'à ce qu'elle travaille sans vous. La fiche ne liste ni les armes, ni les prix des améliorations, ni l'effet des artefacts, et cette page ne les invente pas."
+    ]
+   },
+   {
+    "h2": "La caméra et les touches",
+    "p": [
+     "Tirer est la moitié facile : on maintient le clic gauche. La caméra est la moitié qui demande un apprentissage. A et D la font tourner, W et S l'inclinent, plus et moins zooment, et F la remet dans sa position d'origine.",
+     "Les armes changent avec les chiffres de 1 à 9, avec Q et E ou avec la molette, et Échap met en pause. C'est la liste complète de l'éditeur pour l'ordinateur."
+    ]
+   },
+   {
+    "h2": "Sur téléphone, en 12 langues",
+    "p": [
+     "Sur écran tactile, on maintient un doigt sur les blocs pour tirer, on utilise deux doigts pour tourner et zoomer, et les boutons de caméra en bas à droite servent si deux doigts gênent. Les deux orientations sont annoncées aussi, ce qui compte pour un jeu qui est surtout une caméra.",
+     "Le jeu annonce les deux orientations, donc il tourne debout comme couché, et il est annoncé pour Android, iOS et ordinateur. Il ne porte aucun achat intégré et annonce 12 langues, dont le français, l'anglais et l'arabe."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucun niveau n'a été terminé pour cette page, donc rien ici ne décrit une île que nous aurions détruite.",
+     "La fiche ne dit ni combien il y a de niveaux, ni combien de munitions un niveau donne, ni ce que coûte une amélioration, et cette page n'avance aucun chiffre. Elle ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Shoot The Blocks مجانية؟",
+    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "نعم، العربية (ar-EG) ضمن 12 لغة يعلنها الناشر."
+   ],
+   [
+    "ماذا يحدث إذا نفدت الذخيرة؟",
+    "المكعبات المدمَّرة تبقى مدمَّرة، فتذهب إلى المتجر وتطوّر سلاحك ثم تعود لتُكمل."
+   ],
+   [
+    "كيف أفتح سلاحًا يطلق النار وحده؟",
+    "بترقية السلاح حتى المستوى العاشر، بحسب وصف الناشر."
+   ],
+   [
+    "ما فائدة مكعبات الديناميت والبرق؟",
+    "إصابتها تنشر التحطيم في مساحة أوسع من الرصاصة وحدها."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، مع اللمس، واتجاه الشاشة يقبل الأفقي والعمودي."
+   ]
+  ],
+  "en": [
+   [
+    "What is Shoot The Blocks?",
+    "A casual 3D destruction shooter where you take apart block islands: houses, forests and towers, one block at a time."
+   ],
+   [
+    "Is ammo limited?",
+    "Yes. The publisher says ammunition is limited and each shot should count, but destroyed blocks stay gone, so you can come back and finish."
+   ],
+   [
+    "What are dynamite and lightning blocks?",
+    "Blocks that spread destruction across the island when they are hit."
+   ],
+   [
+    "What happens at level 10 with a gun?",
+    "It starts firing on its own, according to the publisher."
+   ],
+   [
+    "Can I play it on a phone?",
+    "Yes. Hold a finger on the blocks to shoot, and use two fingers or the camera buttons to rotate and zoom."
+   ],
+   [
+    "Which languages does it support?",
+    "12, including English, Arabic and French."
+   ]
+  ],
+  "fr": [
+   [
+    "Qu'est-ce que Shoot The Blocks ?",
+    "Un jeu de destruction 3D décontracté où l'on démonte des îles de blocs : maisons, forêts et tours, bloc par bloc."
+   ],
+   [
+    "Les munitions sont-elles limitées ?",
+    "Oui. L'éditeur dit que les munitions sont limitées et que chaque tir doit compter, mais les blocs détruits le restent, donc on peut revenir finir le travail."
+   ],
+   [
+    "Que sont les blocs de dynamite et d'éclair ?",
+    "Des blocs qui répandent la destruction sur toute l'île quand on les touche."
+   ],
+   [
+    "Que se passe-t-il au niveau 10 d'une arme ?",
+    "Elle se met à tirer toute seule, selon l'éditeur."
+   ],
+   [
+    "Peut-on y jouer sur téléphone ?",
+    "Oui. On maintient un doigt sur les blocs pour tirer, et on utilise deux doigts ou les boutons de caméra pour tourner et zoomer."
+   ],
+   [
+    "Quelles langues sont prises en charge ?",
+    "12, dont le français, l'anglais et l'arabe."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
