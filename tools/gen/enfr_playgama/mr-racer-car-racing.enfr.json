@@ -286,7 +286,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No. The declared language is English only."
+    "No: English is the only language the record declares."
    ]
   ],
   "fr": [
@@ -312,7 +312,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non. La langue declaree est l'anglais uniquement."
+    "Non : l'anglais est la seule langue que le dossier declare."
    ]
   ]
  },
