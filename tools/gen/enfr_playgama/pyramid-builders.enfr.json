@@ -22,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Pyramid Builders",
+   "title": "Pyramid Builders: build it by hand",
    "description": "A first-person clicker on a pyramid site: dig clay, mould bricks, carry and lay them, hire a crew, and sign a pact that keeps building through the night."
   },
   "fr": {
-   "title": "Pyramid Builders",
+   "title": "Pyramid Builders : bâtir de ses mains",
    "description": "Clicker a la premiere personne sur un chantier de pyramide : creusez, moulez, portez et posez les briques, embauchez, et signez un pacte nocturne."
   }
  },
@@ -78,7 +78,7 @@
     "h2": "The client and the next order",
     "p": [
      "A finished monument is collected by the client, and the next order is deliberately absurd: a giant cat, or a tower in a place called Paris.",
-     "The catalogue does not say what the orders are, so treat each one as a surprise rather than a campaign you can plan."
+     "The catalogue does not say what the orders are, so treat each one as a surprise rather than a long plan you can lay out in advance."
     ]
    },
    {

@@ -280,5 +280,5 @@
    ]
   ]
  },
- "notes": "EN and FR block for your-billiards-eight-ball. Facts mirror the Arabic block at tools/gen/ar_playgama/your-billiards-eight-ball.ar.json, from the Playgama catalogue record (Jovany Nady): realistic 3D eight-ball, clear your group then sink the 8 legally (early 8 loses), AI at Easy/Medium/Hard, local Pass & Play two-player, aim by mouse or drag with fine-aim tools and arrow keys, power by pull-back or vertical bar, landscape, en-US only, hasInAppPurchases false, rating 4.3 from 20, Android/iOS/Desktop. Art checked: pool table with balls, no people."
+ "notes": "EN and FR block for your-billiards-eight-ball. Facts mirror the Arabic block at tools/gen/ar_playgama/your-billiards-eight-ball.ar.json, from the Playgama catalogue record (Jovany Nady): realistic 3D eight-ball, clear your group then sink the 8 legally (early 8 loses), AI at Easy/Medium/Hard, local two-player mode where the device is passed between players, aim by mouse or drag with fine-aim tools and arrow keys, power by pull-back or vertical bar, landscape, en-US only, hasInAppPurchases false, rating 4.3 from 20, Android/iOS/Desktop. Art checked: pool table with balls, no people."
 }

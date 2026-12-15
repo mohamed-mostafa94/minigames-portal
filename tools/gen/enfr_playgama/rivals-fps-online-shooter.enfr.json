@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Shooting",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/rivals-fps-online-shooter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/rivals-fps-online-shooter/icon/0d5ef6af771b445685c78000fc32a36e?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/rivals-fps-online-shooter/icon/0d5ef6af771b445685c78000fc32a36e?width=448",
-  "120": "https://static.playgama.com/p-img/pg/rivals-fps-online-shooter/icon/0d5ef6af771b445685c78000fc32a36e?width=448"
- },
  "lede": {
   "en": "RIVALS FPS is a free multiplayer first person shooter built around arena battles: team firefights, several maps and several game modes, played in the browser on a phone or a computer with nothing to download.",
   "fr": "RIVALS FPS est un jeu de tir à la première personne multijoueur gratuit, construit autour de batailles d'arène : des fusillades en équipe, plusieurs cartes et plusieurs modes, dans le navigateur sur téléphone ou ordinateur, sans rien télécharger."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "RIVALS FPS: an online arena shooter in the browser | Box Games",
+   "title": "RIVALS FPS: an online arena shooter in the browser",
    "description": "A free multiplayer first person shooter: team firefights, several maps and game modes, leaderboards, and it runs in the browser on a phone or a computer."
   },
   "fr": {
-   "title": "RIVALS FPS : un jeu de tir d'arène en ligne dans le navigateur | Box Games",
+   "title": "RIVALS FPS : un jeu de tir d'arène en ligne dans le navigateur",
    "description": "Un jeu de tir multijoueur à la première personne : fusillades en équipe, plusieurs cartes et modes, classements, dans le navigateur."
   }
  },

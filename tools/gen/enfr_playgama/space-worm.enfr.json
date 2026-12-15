@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Arcade",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/space-worm?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/space-worm/big_preview/4cd6f7451e85486b8b6e6972b101fcbf?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/space-worm/icon/46477ec39caf42e987849abae0e0d71e?width=448",
-  "120": "https://static.playgama.com/p-img/pg/space-worm/icon/46477ec39caf42e987849abae0e0d71e?width=448"
- },
  "lede": {
   "en": "Space Worm is an arcade survivor: you guide a growing worm covered in turrets through swarms of enemies, and every level you gain adds another turret or module to the body that is doing the shooting.",
   "fr": "Space Worm est un jeu de survie d'arcade : on guide un ver qui grandit et se couvre de tourelles à travers des essaims d'ennemis, et chaque niveau gagné ajoute une tourelle ou un module au corps qui tire."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Space Worm: a worm made of turrets, four arenas and bosses | Box Games",
+   "title": "Space Worm: a worm made of turrets, four arenas and bosses",
    "description": "An arcade survivor: the worm moves itself, you turn it and aim, and each level adds turrets and modules. Four arenas with bosses and relics."
   },
   "fr": {
-   "title": "Space Worm : un ver fait de tourelles, quatre arènes et des boss | Box Games",
+   "title": "Space Worm : un ver fait de tourelles, quatre arènes et des boss",
    "description": "Un jeu de survie d'arcade : le ver avance seul, on le fait tourner et on vise, chaque niveau ajoute tourelles et modules. Quatre arènes, des boss."
   }
  },
@@ -177,7 +167,7 @@
     "h2": "Quatre arènes et leurs boss",
     "p": [
      "Il y a quatre arènes spatiales à explorer, et chacune contient des boss, ce qui est la forme de campagne décrite par la fiche.",
-     "Battre le boss final ne termine pas Space Worm, puisque l'éditeur précise qu'on continue ensuite en survie sans fin : la campagne est un chemin vers le mode sans fin, pas une ligne d'arrivée."
+     "Battre le boss final ne termine pas Space Worm, puisque l'éditeur précise qu'on continue ensuite en survie sans fin : la série de niveaux est un chemin vers le mode sans fin, pas une ligne d'arrivée."
     ]
    },
    {

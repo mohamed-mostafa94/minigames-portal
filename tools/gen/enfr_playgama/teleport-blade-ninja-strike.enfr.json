@@ -22,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Teleport Blade: Ninja Strike",
+   "title": "Teleport Blade: throw and appear",
    "description": "A one-touch action game: throw the blade, teleport where it lands, and clear twenty-five handcrafted stages with a boss every fifth level."
   },
   "fr": {
-   "title": "Teleport Blade : Ninja Strike",
+   "title": "Teleport Blade : lancer et apparaître",
    "description": "Jeu d'action a une touche : lancez la lame, teleportez-vous ou elle se plante, et nettoyez vingt-cinq niveaux avec un boss tous les cinq."
   }
  },
@@ -115,7 +115,7 @@
     "h2": "Who it suits",
     "p": [
      "It suits anyone who likes a game they can play with one thumb and finish a stage in a minute, and who enjoys the loop once the stages start over.",
-     "It does not suit a player after a story or a long campaign, since the content is twenty-five stages and then the same twenty-five again."
+     "It does not suit a player after a story or a long set of stages, since the content is twenty-five stages and then the same twenty-five again."
     ]
    },
    {
