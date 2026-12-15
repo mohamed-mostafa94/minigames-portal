@@ -27,26 +27,39 @@ ICONS = ROOT / "assets" / "icons" / "v2"
 PAGE = {"en": "game/%s/index.html", "ar": "ar/game/%s/index.html", "fr": "fr/game/%s/index.html"}
 LANG_PREFIX = {"en": "/", "ar": "/ar/", "fr": "/fr/"}
 RAIL_LABEL = {"en": "More games", "ar": "\u0623\u0644\u0639\u0627\u0628 \u0623\u062e\u0631\u0649", "fr": "Plus de jeux"}
-LEFT_N, RIGHT_N, STRIP_N = 9, 9, 8
+LEFT_N, RIGHT_N, STRIP_N = 9, 9, 12
 
 CSS = (
     ".b2-play{display:grid;grid-template-columns:80px auto 80px;gap:14px;justify-content:center;"
     "align-items:start;max-width:1360px;margin:10px auto 0;padding:0 12px}"
-    ".b2-play .b2-gcard{margin:0;width:min(100%,calc((100dvh - 190px) * var(--gcardr,1.4)))}"
+    ".b2-play .b2-gcard{margin:0;width:min(100%,calc((100dvh - 190px) * var(--gcardr,1.4)));"
+    "margin-inline:auto}"
     ".b2-rail{display:flex;flex-direction:column;gap:8px;max-height:min(calc(100dvh - 130px),800px);"
     "overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;-ms-overflow-style:none;padding:0}"
     ".b2-rail::-webkit-scrollbar{display:none}"
     ".b2-ic{display:block;width:80px;height:80px;flex:0 0 auto;border-radius:15px;overflow:hidden;"
     "background:var(--card);border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.18)}"
     ".b2-ic img{display:block;width:100%;height:100%;object-fit:cover;border:0}"
-    ".b2-strip{display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;"
-    "scroll-snap-type:x proximity;scrollbar-width:none;padding:12px;max-width:1360px;margin:0 auto}"
+    # the strip is centred and carries the frame's own width; fit_strip.js pins it to the
+    # frame in pixels, and until that runs it is a centred row of the same icons
+    ".b2-strip{display:flex;gap:10px;justify-content:space-between;width:fit-content;max-width:100%;"
+    "margin:12px auto 0;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;"
+    "scrollbar-width:none;padding:0}"
     ".b2-strip::-webkit-scrollbar{display:none}"
-    ".b2-strip .b2-ic{flex:0 0 80px;width:80px;height:80px;scroll-snap-align:start}"
+    ".b2-strip .b2-ic{flex:0 0 auto;scroll-snap-align:start}"
     "@media (max-width:1099px){.b2-play{grid-template-columns:minmax(0,1fr);padding:0 10px}"
     ".b2-rail{display:none}.b2-play .b2-gcard{width:100%}"
-    ".b2-strip{padding:10px;gap:9px}.b2-strip .b2-ic{flex:0 0 84px;width:84px;height:84px}}"
+    ".b2-strip{gap:9px}.b2-strip .b2-ic{width:84px;height:84px}}"
 )
+
+# One job: give the strip the player's own width, in pixels, so it starts and ends with the
+# frame instead of running the width of the page. Re-runs on resize; does nothing without a frame.
+FIT_JS = ("<script>(function(){function fit(){var f=document.querySelector('.b2-play .stage-frame'),"
+          "s=document.querySelector('.b2-strip');if(!f||!s)return;"
+          "var w=Math.round(f.getBoundingClientRect().width),"
+          "cap=document.documentElement.clientWidth-20;if(w<=0)return;if(w>cap)w=cap;"
+          "if(Math.abs(s.getBoundingClientRect().width-w)>1){s.style.width=w+'px';}}"
+          "fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);})();</script>")
 
 
 def _cat():
@@ -164,6 +177,8 @@ def wrap(s, lang, slug, games):
     out = s[:start] + play + s[end:]
     if "<style>" in out and "b2-play{" not in out:
         out = out.replace("</head>", "<style>%s</style></head>" % CSS, 1)
+    if "fit_strip" not in out and "</body>" in out:
+        out = out.replace("</body>", "<!--fit_strip-->" + FIT_JS + "\n</body>", 1)
     return out, "wrapped"
 
 
