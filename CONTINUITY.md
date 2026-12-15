@@ -583,3 +583,12 @@ it — a loader that never reaches the game, a 404, the wrong game served, or a 
 work that follows, and a game that fails its test comes back as a hold with the evidence written
 down. Twenty pages were released from noindex on that reading, each with its three language
 pages and its own sitemap lines; `commando-force-2` stays hidden because it is off limits.
+
+## Three holds released by decision, and none of them has a page yet
+
+Following Mohamed's rulings of 15 Dec 2026, `chicago-mayhem`, `cold-iron-last-extraction` and
+`help-me-brain-tricky-story` came out of `noindex_hold.json` (see `released_by_decision` there and
+the violence section in RULES.md). None of the three has an `index.html` in any language: they were
+held from generation, not hidden after being built. So nothing was flipped and nothing entered the
+sitemap on that commit — the pages still have to be generated, three languages each, before the
+ruling shows on the site. Do not read their absence from the sitemap as the hold still standing.

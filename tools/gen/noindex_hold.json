@@ -23,11 +23,8 @@
   "underwater": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
   "fractal-combat-x": "a female character is in the game's own art (15 Dec 2026, Main); retired under Mohamed's rule.",
   "hair-salon-3d": "girls-category hair-styling game; a female character in its own art cannot be ruled out (15 Dec 2026, Main).",
-  "cold-iron-last-extraction": "Held from generation, not retired (Main, 15 Dec 2026 10:35). Opens at the source (GameMonetize); needs its own content ruling before any page. Sources and assets are kept.",
-  "help-me-brain-tricky-story": "Held from generation, not retired (Main, 15 Dec 2026 10:35). Opens at the source (GameMonetize), first level only checked; content review is not done. Sources and assets are kept.",
   "classic-ludo-dice-game": "a dice game: its own copy is \"roll the dice, move a token\" and it names Pachisi and Snake & Ladder, and its thumb is a die (checked here 15 Dec 2026). Content policy rule 2 - no dice, the whole family out. Held by name so no language builds it; the EN/FR texts and the art are kept.",
   "greedy-chicken-simulator": "the mechanic is theft: its own copy makes stealing cars the chicken's only career and pays for it, with the police as the chase (checked here 15 Dec 2026). Content policy rule 6 - no theft presented as something to emulate. Held by name so no language builds it; the EN/FR texts and the art are kept.",
-  "chicago-mayhem": "suspended from generation, decision open (Main, 15 Dec 2026). A crime shooter: its own copy describes killing gunmen and taking their guns for a rising bounty, with a rising wanted level. Nothing is deleted and nothing is retired - no page, catalogue record or asset was removed, and the EN/FR texts are kept. No claim is recorded that the owner banned all violence: the seven rules have no violence clause, and the game stays suspended until the owner rules on it.",
   "hatch-or-steal-online": {
    "date": "2026-12-15",
    "evidence": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد."
@@ -60,5 +57,22 @@
  "content_holds": {
   "save-the-earth-with-slaps": "shell page with no written body in any language (14 Dec 2026): held out of the index and the sitemap until its text exists. Content work, not a design decision.",
   "the-tribal-warrior-of-fortune": "no English or French body yet (14 Dec 2026). Not a decision hold: the Arabic page was written from play in the same session (commit a10dea4 - PLAY opens the first challenge), so the game does start and this is content work."
- }
+ },
+ "released_by_decision": [
+  {
+   "slug": "chicago-mayhem",
+   "date": "2026-12-15",
+   "decision": "Violence and shooter games publish (Mohamed, through Main, 15 Dec 2026). A crime shooter; the seven content rules have no violence clause, and the owner ruled it publishes like any other game."
+  },
+  {
+   "slug": "cold-iron-last-extraction",
+   "date": "2026-12-15",
+   "decision": "Violence and shooter games publish (Mohamed, through Main, 15 Dec 2026). Source category 'shooting'; ruled the same as chicago-mayhem."
+  },
+  {
+   "slug": "help-me-brain-tricky-story",
+   "date": "2026-12-15",
+   "decision": "The pink-garment stick figure is not a female character (Mohamed, through Main, 15 Dec 2026), so the women-in-art rule does not apply. Not a hold."
+  }
+ ]
 }

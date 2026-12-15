@@ -32,3 +32,15 @@ GET /wp-json/wp/v2/posts?status=publish&after=<Cairo midnight, ISO>&per_page=100
 
 A violation caused by the publish hook delaying one post onto the next one is a hook defect, not a
 desk error: if it repeats more than once in a week, report it as a hook problem.
+
+## Violence and shooter games publish (Mohamed, through Main, 15 Dec 2026)
+
+The content rules have no violence clause, and that was a real question rather than an oversight to
+settle quietly. Mohamed's ruling: a game is not held for being a shooter or for showing violence.
+`chicago-mayhem` (a crime shooter whose own copy pays a rising bounty for killing gunmen) and
+`cold-iron-last-extraction` (source category "shooting", tags Gun/Sniper/War) both publish like any
+other game. Do not hold a game on a violence reading that no rule states; ask instead.
+
+The same day, the pink-garment stick figure in `help-me-brain-tricky-story` was ruled not to be a
+female character, so the women-in-art rule does not reach it. Both rulings are recorded in
+`tools/gen/noindex_hold.json` under `released_by_decision`.
