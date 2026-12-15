@@ -1,0 +1,290 @@
+{
+ "slug": "blobzio",
+ "name": "Blobz.io",
+ "publisher": "Playgama",
+ "category": "Action",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Blobz.io is a fast blob arena: eat the pellets and the smaller blobs to grow, split to hunt what is smaller, eject part of your mass as bait, and play on to Domination and then the final ring.",
+  "fr": "Blobz.io est une arène de blobs rapide : manger les granulés et les blobs plus petits pour grandir, se scinder pour chasser plus petit, éjecter une part de sa masse comme appât, jusqu'à la Domination puis l'anneau final."
+ },
+ "controls": {
+  "en": [
+   "Move with the mouse on a computer, or with a joystick on the screen of a phone",
+   "Space or the split button splits the blob and throws half the mass forward, and W or the eject button throws a part of the mass",
+   "Avoid the larger blobs and the green viruses once you are big"
+  ],
+  "fr": [
+   "Se déplacer à la souris sur ordinateur, ou avec un joystick à l'écran sur téléphone",
+   "Espace ou le bouton de scission coupe le blob et projette la moitié de la masse devant, et W ou le bouton d'éjection projette une part de la masse",
+   "Éviter les blobs plus gros et les virus verts une fois devenu gros"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Blobz.io: split, eject and grow to Domination",
+   "description": "A fast blob arena: eat to grow, split to hunt, eject mass as bait, dodge viruses, reach Domination at 4,000 and win the shrinking ring at 10,000."
+  },
+  "fr": {
+   "title": "Blobz.io : se scinder, éjecter et grandir jusqu'à la Domination",
+   "description": "Une arène de blobs rapide : manger pour grandir, se scinder pour chasser, éjecter de la masse en appât, éviter les virus et viser la Domination."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Blobz.io is",
+    "p": [
+     "An online arena game in the io style: you start as a small blob in a round ring full of food, viruses and other players.",
+     "The store data files it under action, survival and crowd games, with arena and collection tags, and the developer is harooty."
+    ]
+   },
+   {
+    "h2": "Growth is slow, splitting is fast",
+    "p": [
+     "You grow by eating pellets and blobs smaller than you, and that growth is gradual.",
+     "Then comes the split: your blob divides and throws half its mass forward to catch a smaller blob before it escapes. It is the fastest way to hunt and the fastest way to lose if the arithmetic is wrong."
+    ]
+   },
+   {
+    "h2": "Ejecting is a weapon and bait",
+    "p": [
+     "The publisher's list says W or the eject button throws a little of your mass.",
+     "The description names the use: bait or feeding. What you throw can be a trap for someone else or a gift to an ally, and in both cases you lose part of your size."
+    ]
+   },
+   {
+    "h2": "The green viruses",
+    "p": [
+     "The arena holds green viruses, and the description asks you to keep away from them the way you keep away from the bigger blobs.",
+     "So the danger comes in two kinds: a player hunting you, and a fixed element of the map that does not chase you but ends the run if you touch it while large."
+    ]
+   },
+   {
+    "h2": "Domination",
+    "p": [
+     "The publisher sets a clear numerical condition for domination: reach a mass of 4000 while being one point six times bigger than the strongest rival.",
+     "That is a double condition and not a single number, since you can reach four thousand and still not dominate because someone in the arena is bigger. The measure is relative and not absolute."
+    ]
+   },
+   {
+    "h2": "The final ring",
+    "p": [
+     "At a mass of 10000 the end begins: the ring of the arena shrinks, and you win by eating every remaining blob.",
+     "So a round ends neither on a clock nor at a score, but on an arena condition, which is that one is left."
+    ]
+   },
+   {
+    "h2": "The kill record",
+    "p": [
+     "The description mentions a kill streak, a live kill feed, detailed statistics and an achievements screen.",
+     "Those details serve a known kind of player, the one who wants to know exactly what ended a round before starting the next."
+    ]
+   },
+   {
+    "h2": "Skins to unlock",
+    "p": [
+     "The game has skins to unlock, so you enter the arena looking different from last time.",
+     "The description does not promise that they change anything in play, so this page does not claim a skin gives an advantage."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "On a computer the movement is on the mouse, the split on Space or the split button, and the eject on W or the eject button.",
+     "On a phone it is a joystick on the screen with a split button and an eject button. That is a short list to learn once, and after that it becomes a hand."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "The store data lists Android, iOS and desktop, in portrait.",
+     "In a round arena, a portrait screen means seeing further forward and back, which helps in a chase more than side vision does."
+    ]
+   },
+   {
+    "h2": "The language",
+    "p": [
+     "Arabic (ar-EG) is one of the twenty-two languages the publisher announces, with English, French, German, Japanese, Korean and others.",
+     "So the menus and the statistics can be read in Arabic inside the game itself."
+    ]
+   },
+   {
+    "h2": "Tips for the first round",
+    "p": [
+     "Stay at the edges at the start: the middle has more food and also more danger.",
+     "Do not split unless you can see a target smaller than half of you, since a split that catches nothing leaves you smaller than you were. And do not touch a green virus while large, because it is a fixed danger that does not come to you, so whoever meets it is the one who moved."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes fast arena games played in short rounds, and anyone who wants clear rules for a clear goal, which is to be the biggest.",
+     "It does not suit someone who wants a story, arranged levels, or calm play without other players."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Blobz.io. Everything here comes from the publisher's description, its control list and the store fields: the split and the eject, the viruses, the domination condition, the final ring, the orientation and the languages.",
+     "We do not write that we reached four thousand in mass or that a ring closed on us, because we did not open the game to play it."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Blobz.io",
+    "p": [
+     "Un jeu d'arène en ligne de style io : on commence en petit blob dans un anneau rond rempli de nourriture, de virus et d'autres joueurs.",
+     "La fiche du magasin le classe en action, survie et jeux de foule, avec des étiquettes arène et collection, et le développeur est harooty."
+    ]
+   },
+   {
+    "h2": "Grandir est lent, se scinder est rapide",
+    "p": [
+     "On grandit en mangeant des granulés et des blobs plus petits que soi, et cette croissance est progressive.",
+     "Vient ensuite la scission : le blob se divise et projette la moitié de sa masse devant pour attraper un blob plus petit avant qu'il ne fuie. C'est la chasse la plus rapide et la perte la plus rapide si le calcul est faux."
+    ]
+   },
+   {
+    "h2": "L'éjection est une arme et un appât",
+    "p": [
+     "La liste de l'éditeur indique que W ou le bouton d'éjection projette un peu de masse.",
+     "La description nomme l'usage : appât ou nourrissage. Ce que l'on projette peut être un piège pour un autre ou un cadeau à un allié, et dans les deux cas on perd une part de sa taille."
+    ]
+   },
+   {
+    "h2": "Les virus verts",
+    "p": [
+     "L'arène contient des virus verts, et la description demande de s'en écarter comme on s'écarte des blobs plus gros.",
+     "Le danger est donc de deux sortes : un joueur qui vous chasse, et un élément fixe de la carte qui ne vous poursuit pas mais termine la manche si on le touche en étant gros."
+    ]
+   },
+   {
+    "h2": "La Domination",
+    "p": [
+     "L'éditeur fixe une condition chiffrée claire pour dominer : atteindre une masse de 4000 en étant une fois et six dixièmes plus gros que le rival le plus fort.",
+     "C'est une double condition et non un seul chiffre, car on peut atteindre quatre mille et ne pas dominer parce que quelqu'un est plus gros. La mesure est relative et non absolue."
+    ]
+   },
+   {
+    "h2": "L'anneau final",
+    "p": [
+     "À une masse de 10000, la fin commence : l'anneau de l'arène se rétrécit, et l'on gagne en mangeant tous les blobs restants.",
+     "Une manche ne finit donc ni par une horloge ni par un score, mais par une condition d'arène : qu'il n'en reste qu'un."
+    ]
+   },
+   {
+    "h2": "Le relevé des éliminations",
+    "p": [
+     "La description mentionne une série d'éliminations, un fil en direct, des statistiques détaillées et un écran de succès.",
+     "Ces détails servent un joueur qui veut savoir ce qui a terminé une manche avant de commencer la suivante."
+    ]
+   },
+   {
+    "h2": "Des apparences à débloquer",
+    "p": [
+     "Le jeu propose des apparences à débloquer, si bien que l'on entre dans l'arène différent de la dernière fois.",
+     "La description ne promet pas qu'elles changent quoi que ce soit au jeu, donc cette page n'affirme pas qu'une apparence donne un avantage."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Sur ordinateur, le déplacement se fait à la souris, la scission sur Espace ou le bouton de scission, et l'éjection sur W ou le bouton d'éjection.",
+     "Sur téléphone, c'est un joystick à l'écran avec un bouton de scission et un bouton d'éjection. C'est une liste courte à retenir une fois, puis elle devient une main."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "La fiche liste Android, iOS et ordinateur, en orientation verticale.",
+     "Dans une arène ronde, un écran vertical fait voir plus loin devant et derrière, ce qui aide en fuite."
+    ]
+   },
+   {
+    "h2": "La langue",
+    "p": [
+     "L'arabe (ar-EG) est l'une des vingt-deux langues annoncées par l'éditeur, avec l'anglais, le français, l'allemand, le japonais, le coréen et d'autres.",
+     "Les menus et les statistiques peuvent donc se lire en arabe dans le jeu lui-même."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première manche",
+    "p": [
+     "Restez sur les bords au départ : le centre offre plus de nourriture et aussi plus de danger.",
+     "Ne vous scindez pas sans voir une cible plus petite que la moitié de vous, car une scission qui ne prend rien vous laisse plus petit qu'avant. Et ne touchez pas un virus vert en étant gros."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui aime les jeux d'arène rapides en manches courtes, et à qui veut des règles claires pour un but clair : être le plus gros.",
+     "Pas à qui cherche une histoire, des niveaux rangés, ou un jeu calme sans autres joueurs."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Blobz.io. Tout ici vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : la scission et l'éjection, les virus, la condition de domination, l'anneau final, l'orientation et les langues.",
+     "Nous n'écrivons pas que nous avons atteint quatre mille de masse ni qu'un anneau s'est refermé sur nous, car nous n'avons pas ouvert le jeu pour y jouer."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I grow?",
+    "By eating the pellets and the blobs smaller than you in the arena."
+   ],
+   [
+    "What does splitting do?",
+    "It throws half your mass forward to catch a smaller blob, a fast hunt and a risk if the arithmetic is wrong."
+   ],
+   [
+    "What does ejecting do?",
+    "It throws part of your mass, which the description uses as bait or as feeding."
+   ],
+   [
+    "How does Domination start?",
+    "At a mass of 4000 while being one point six times bigger than the strongest rival."
+   ],
+   [
+    "How do I win?",
+    "By reaching a mass of 10000, which shrinks the ring, and eating every remaining blob."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "Yes, Arabic (ar-EG) is among the twenty-two announced languages, and the in-game statistics can be read in it."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment grandir ?",
+    "En mangeant les granulés et les blobs plus petits que soi dans l'arène."
+   ],
+   [
+    "À quoi sert la scission ?",
+    "Elle projette la moitié de la masse devant pour attraper plus petit, chasse rapide et risque si le calcul est faux."
+   ],
+   [
+    "À quoi sert l'éjection ?",
+    "Elle projette une part de la masse, que la description utilise comme appât ou comme nourrissage."
+   ],
+   [
+    "Comment commence la Domination ?",
+    "À une masse de 4000 en étant une fois et six dixièmes plus gros que le rival le plus fort."
+   ],
+   [
+    "Comment gagner ?",
+    "En atteignant 10000 de masse, ce qui rétrécit l'anneau, et en mangeant tous les blobs restants."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des vingt-deux langues annoncées, et les statistiques du jeu s'y lisent."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for blobzio. Facts mirror the Arabic block at tools/gen/ar_playgama/blobzio.ar.json exactly, which comes from the Playgama catalogue record (harooty): io arena game, eat pellets and smaller blobs, split with Space to shoot half the mass forward, eject with W, avoid larger blobs and green viruses, Domination starts at 4000 mass while being 1.6x bigger than the strongest rival, the final ring shrinks at 10000 mass and you win by eating every remaining blob, kill streaks and a live kill feed, achievements, stats screen, unlockable skins with no stated effect on play, movement with the mouse or an on-screen joystick, portrait, 22 languages incl ar-EG with an Arabic interface, no in-game purchases, Android/iOS/Desktop. Not played by us; the article says so."
+}
