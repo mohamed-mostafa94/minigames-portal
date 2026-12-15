@@ -67,6 +67,18 @@ if ! python3 tools/gen/block_keys_guard.py; then
   exit 1
 fi
 
+# The EN/FR desk's own source checks, run for every desk (Main, 15 Dec 2026).
+if ! python3 tools/gen/enfr_gate.py --changed; then
+  echo "PUSH BLOCKED: an EN/FR source file failed its own checks (see ENFR-GATE above)."
+  exit 1
+fi
+
+# A file that already exists on origin/main belongs to the desk that wrote it.
+if ! python3 tools/gen/desk_collision_guard.py; then
+  echo "PUSH BLOCKED: this push overwrites another desk's file (see DESK-COLLISION above)."
+  exit 1
+fi
+
 # A push that is not a fast-forward is a rewrite of history someone else may be standing on.
 # This refuses it here, so no script and no habit can force-update main.
 git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }

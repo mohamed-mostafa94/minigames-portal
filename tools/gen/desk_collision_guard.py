@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""A desk may extend its own file. It may not overwrite another desk's file.
+
+Four collisions on 15 Dec 2026 (obby-defence, battlecross, geometry-vibes-monster, and the
+repeated rebase) had one shape: a file already existed on origin/main, a desk wrote the same
+game from scratch, and the earlier desk's copy was gone. Nobody notices until the copy is
+missing, because the file still exists.
+
+So: for every block under tools/gen/ar_playgama/ and tools/gen/enfr_playgama/ that this push
+changes, compare it with the version on origin/main. A small edit (a reworded field, a fixed
+sentence) deletes little. A rewrite deletes most of it. Over DELETE_LIMIT of the file's lines
+deleted means someone replaced work that was not theirs, and the push stops with the file named.
+
+  python3 tools/gen/desk_collision_guard.py
+  python3 tools/gen/desk_collision_guard.py --verbose
+"""
+import pathlib
+import subprocess
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+DIRS = ("tools/gen/ar_playgama", "tools/gen/enfr_playgama")
+DELETE_LIMIT = 0.30
+
+
+def git(*args):
+    return subprocess.run(["git"] + list(args), cwd=ROOT, capture_output=True, text=True).stdout
+
+
+def main():
+    verbose = "--verbose" in sys.argv
+    changed = git("diff", "--name-only", "origin/main", "--", *DIRS).split()
+    bad, checked = [], 0
+    for path in changed:
+        full = ROOT / path
+        if not full.exists():
+            continue                      # a deletion is not a rewrite; block_keys_guard owns loss
+        old = git("show", "origin/main:" + path)
+        if not old:
+            continue                      # a new file collides with nothing
+        old_lines = len(old.splitlines())
+        deleted = 0
+        for line in git("diff", "-U0", "origin/main", "--", path).splitlines():
+            if line.startswith("-") and not line.startswith("---"):
+                deleted += 1
+        ratio = deleted / max(old_lines, 1)
+        checked += 1
+        if ratio > DELETE_LIMIT:
+            bad.append((path, old_lines, deleted, ratio))
+        elif verbose:
+            print("ok   %s %d/%d lines deleted (%.0f%%)" % (path, deleted, old_lines, ratio * 100))
+    for path, n, d, r in bad:
+        print("DESK-COLLISION %s: this push deletes %d of %d lines (%.0f%%) of a file that already"
+              " exists on origin/main." % (path, d, n, r * 100))
+        print("  Another desk's copy of this game is what is being replaced. Read origin/main's"
+              " version first: git show origin/main:%s" % path)
+        print("  If the rewrite is deliberate, the desk that owns the file must say so to main.")
+    print("DESK-COLLISION-GUARD: %d changed files compared, %d collisions" % (checked, len(bad)))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
