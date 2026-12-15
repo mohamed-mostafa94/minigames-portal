@@ -110,10 +110,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "Two lines",
     "p": [
-     "We have not played Block Blast 2048. Everything here comes from the publisher's description, its control list and the store fields: the merge rule, the scoring, the space management, the difficulty, the languages and the orientation.",
-     "We do not claim that we reached a given number or that a board closed on us, because we did not open it on a device to play."
+     "Block Blast 2048 asks you to guard space before you chase points, because a board with room left is a board that can still merge.",
+     "No clock pushes you, and the difficulty rises from the board filling rather than from a timer."
     ]
    }
   ],
@@ -196,10 +196,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En deux lignes",
     "p": [
-     "Nous n'avons pas joué à Block Blast 2048. Tout ici vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : la règle de fusion, les points, la gestion de l'espace, la difficulté, les langues et l'orientation.",
-     "Nous n'affirmons pas avoir atteint un nombre donné ni qu'un plateau s'est fermé sur nous, car nous ne l'avons pas ouvert sur un appareil."
+     "Block Blast 2048 demande de garder de l'espace avant de courir après les points, car un plateau où il reste de la place est un plateau qui peut encore fusionner.",
+     "Aucun chronomètre ne vous pousse, et la difficulté vient du plateau qui se remplit et non d'une minuterie."
     ]
    }
   ]
