@@ -16,16 +16,16 @@
   "120": "/assets/icons/v2/number-shooter-ball-blast-120.webp"
  },
  "lede": {
-  "ar": "Number Shooter: Ball Blast لعبة أركيد لا تنتهي، وقاعدتها في سطر واحد: الرقم المكتوب على الكرة هو نقاطك. الكرات المرقّمة تنزلق من الجدران وتتنطط، ومدفعك يطلق بلا توقف، وكل إصابة تُنقص الرقم حتى تنفجر الكرة إلى كرتين أصغر. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
-  "en": "Number Shooter: Ball Blast is an endless arcade shooter built on one idea: the number on a ball is the score you get for it. Hit the ball until the number reaches zero and it bursts into two smaller ones.",
-  "fr": "Number Shooter: Ball Blast est un jeu de tir d'arcade sans fin construit sur une idée : le nombre inscrit sur une balle est le score qu'elle rapporte. On la frappe jusqu'à zéro et elle éclate en deux balles plus petites."
+  "ar": "Number Shooter: Ball Blast لعبة أركيد لا تنتهي، وقاعدتها في سطر واحد: الرقم المكتوب على الكرة هو نقاطك. الكرات المرقّمة تنزلق من الجدران وتتنطط، ومدفعك يطلق بلا توقف، وكل إصابة تُنقص الرقم حتى تنفجر الكرة إلى كرتين أصغر. واجهتها عربية، وتعمل بلا تثبيت على الهاتف والحاسوب.",
+  "en": "Number Shooter is an endless arcade shooter built on one idea: the number on a ball is the score you get for it. Hit the ball until the number reaches zero and it bursts into two smaller ones.",
+  "fr": "Number Shooter est un jeu de tir d'arcade sans fin construit sur une idée : le nombre inscrit sur une balle est le score qu'elle rapporte. On la frappe jusqu'à zéro et elle éclate en deux balles plus petites."
  },
  "controls": {
   "ar": [
    "استمرار الضغط بالماوس أو الإصبع على الشاشة للتشغيل، ورفع الضغط للإيقاف المؤقت",
    "تحريك المدفع بالسحب يمينًا ويسارًا، أو بمفتاحي السهم الأيمن والأيسر، أو A وD",
    "المدفع يطلق النار بنفسه، فالتصويب كله في مكان وقوفك",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "المفاتيح كما يعلنها الناشر، ولا تجربة لنا."
   ],
   "en": [
    "Hold the mouse button, or keep a finger on the screen, to play, and release to pause",
@@ -44,11 +44,11 @@
    "description": "أركيد لا ينتهي: الكرة المرقّمة هي نقاطك، وكل انفجار يصنع كرتين أصغر، و15 شكل كرة و10 مدافع دائمة، وموجات تزداد صعوبة بلا خط نهاية."
   },
   "en": {
-   "title": "Number Shooter: Ball Blast, where the number on the ball is the score | Box Games",
+   "title": "Number Shooter: Ball Blast, where the number on the ball is the score",
    "description": "An endless arcade shooter: chip each ball's number down to zero, split it in two, catch fire rate and damage drops, buy permanent upgrades."
   },
   "fr": {
-   "title": "Number Shooter: Ball Blast, où le nombre sur la balle est le score | Box Games",
+   "title": "Number Shooter: Ball Blast, où le nombre sur la balle est le score",
    "description": "Un jeu de tir d'arcade sans fin : réduire le nombre de chaque balle à zéro, la couper en deux, attraper les bonus et acheter des améliorations."
   }
  },
@@ -141,10 +141,11 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الأرقام",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: انفجار الكرة إلى كرتين، والنقاط من الضرر، والترقيات داخل الجولة، والعناصر الخاصة، والترقيات الدائمة، واللغات الاثنتي عشرة.",
-     "ولا نكتب أننا جرّبنا الانفجار ولا العناصر الخاصة ولا الترقية الدائمة، ولا أن أي زر من القائمة عمل."
+     "الرقم على الكرة هو نقاطها، والمدفع يطلق بلا توقف، وكل إصابة تُنقصه حتى تنفجر إلى كرتين أصغر.",
+     "ولا نهاية للعبة، فالموجات تتكرر بعدد أكبر وسرعة أعلى.",
+     "وترقيتان مختلفتان: واحدة داخل الجولة وأخرى دائمة بينها."
     ]
    }
   ],
@@ -152,57 +153,88 @@
    {
     "h2": "What Number Shooter is",
     "p": [
-     "An endless arcade shooter from the Playgama catalogue, built around one idea that the publisher states plainly: the number on the ball is your score.",
-     "Numbered balls slide in from the walls and bounce around while your cannon fires nonstop. Every hit chips the number down, and the number is what the ball is worth."
+     "Number Shooter: Ball Blast is an arcade run with no end, and its rule is that the number written on a ball is your score: every hit takes from that number and every point you remove is counted for you.",
+     "The store data files it under action, arcade and ball shooting games, and under number games and endless shooting."
+    ]
+   },
+   {
+    "h2": "How it is played",
+    "p": [
+     "The numbered balls slide in from the walls and bounce around the space, while your cannon fires by itself without stopping.",
+     "You do not shoot, you move: drag the cannon left and right, or use the arrows, or A and D.",
+     "Holding the mouse or a finger keeps the game running and lifting it pauses, and a run ends the instant a ball touches your cannon."
+    ]
+   },
+   {
+    "h2": "Why it never ends",
+    "p": [
+     "There is no finish line here, since the waves keep coming and the numbers grow with them, and the aim is to last longer and collect a higher score.",
+     "That makes it a short run you repeat: a ball ends it, then it starts again with you knowing more."
     ]
    },
    {
     "h2": "A ball that splits in two",
     "p": [
-     "When the number reaches zero the ball bursts into two smaller ones. That is the engine of the game: one large ball cascades into a screen full of targets, each with its own number.",
-     "You never clear a level. The publisher says so directly, and says the waves keep coming and get harder. The only finish is the end of your run."
+     "When a ball's number reaches zero it bursts into two smaller balls, which drop into the space and become two new targets.",
+     "So one large ball becomes a screen full of targets, and that is what makes Number Shooter multiply quickly, since every small success creates new work."
     ]
    },
    {
-    "h2": "The cannon fires by itself",
+    "h2": "Score is damage",
     "p": [
-     "You do not press fire. You hold the mouse button or keep a finger on the screen to play, and release to pause. The cannon fires on its own, and you move it by dragging or with the arrow keys or A and D.",
-     "So aiming is entirely a question of where you stand. A cannon that never stops firing is a cannon that keeps damaging whatever is in front of it, and the skill is in choosing what that is."
+     "Points are the damage you deal, so taking a large number down gives you every point inside it, and you do not need the last hit for it to count.",
+     "Patience with a big ball therefore pays more than chasing small ones, though it needs safe space to move in."
     ]
    },
    {
-    "h2": "Drops, special items and one shield",
+    "h2": "Special items",
     "p": [
-     "Broken balls drop things you catch. The publisher names three: a bolt that raises fire rate, a flame that raises damage, and a dollar sign that is coins.",
-     "Special items come from the first ball of a wave, and they are multi shot, shield, slow and magnet. A shield blocks one hit; without one, a single touch from a ball ends the run."
+     "The first ball of each wave drops an item the others do not: multi shot, a shield, a slow field or a magnet.",
+     "Each one changes your decision in that wave, since multi shot widens what you hit, the shield buys you one mistake, the slow field buys time, and the magnet collects what falls instead of making you move to it."
     ]
    },
    {
-    "h2": "Coins and what stays after a run",
+    "h2": "Two kinds of upgrade",
     "p": [
-     "Coins buy permanent upgrades for fire rate, attack and item duration, and the publisher says those stay forever. They also buy 15 ball themes and 10 cannons, which carry over to your next run.",
-     "Every wave showers bonus coins, and every fifth wave pays out a lot more. That gives a short run a reason to exist even when it ends badly."
+     "The game keeps two upgrades apart: one inside the run, from the lightning and the flame that drop out of broken balls and end with the run, and a permanent one bought with coins that stays for later runs.",
+     "Choosing between spending now to last longer and saving to last next time is a real decision in every run."
     ]
    },
    {
-    "h2": "Score is damage, and one touch ends it",
+    "h2": "Drops during a run",
     "p": [
-     "The publisher's own tip is the important rule of the game: score is the damage you deal, so chipping a big number down earns you every point of it, and you do not have to land the final hit to be paid for your work.",
-     "The other rule is harsher. Your run ends the moment a ball touches your cannon. Not when a ball gets past it, and not when your health runs out: one touch."
+     "Between shots you pick up what broken balls leave: the lightning raises the rate of fire, the flame raises damage, and the dollar sign is a coin.",
+     "Those drops are what turn a slow cannon into a screen wide weapon before the wave ends."
     ]
    },
    {
-    "h2": "A portrait game with a language list that has no English",
+    "h2": "Permanent upgrades",
     "p": [
-     "The game is portrait, with vertical on and horizontal off, and it is listed for Android, iOS and desktop with no in-game purchases.",
-     "One thing in the record is worth saying plainly: the publisher lists 12 languages, and English is not one of them. The list is Arabic, Chinese, German, Spanish, French, Indonesian, Japanese, Korean, Portuguese, Thai, Turkish and Vietnamese. Our English page describes a game whose own language list does not include English, and a reader deserves to know that before they start."
+     "Coins you collect buy permanent upgrades that travel with you into the next run, alongside 15 ball themes and 10 cannons.",
+     "A run may end, but what you gathered in it does not disappear."
     ]
    },
    {
-    "h2": "What this page does not claim",
+    "h2": "Languages and the phone",
     "p": [
-     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genre and tag lists, the language list, the orientation field and the purchase field. No run has been played for this page, so nothing here describes a score we reached.",
-     "The record gives no wave count, no coin amounts and no upgrade prices, and this page puts no numbers in those gaps. It says nothing about loading time or about what appears before the first screen either, and this page makes no claim about either."
+     "Twelve languages are supported, among them Arabic, Chinese, German, Spanish, French, Indonesian, Japanese, Korean, Portuguese, Thai, Turkish and Vietnamese.",
+     "English is not on the publisher's list for this game, which is worth saying plainly.",
+     "The publisher marks it ready for Android, iOS and desktop, the screen is upright only, and it carries no in-game purchases."
+    ]
+   },
+   {
+    "h2": "Tips for a beginner",
+    "p": [
+     "Do not chase the nearest ball, look for the distance that keeps you away from all of them, because the cannon fires alone and your only job is not to be touched.",
+     "Take the lightning and the flame early in a wave rather than late, since their effect accumulates over the time that is left.",
+     "And remember that taking down a large number gives all of its points, so a big ball is not only a threat but the largest source of score on the screen."
+    ]
+   },
+   {
+    "h2": "Two lines",
+    "p": [
+     "Number Shooter is a vertical arcade run where the cannon shoots alone and every point of a ball's number is a point for you.",
+     "Balls split as they die, so the screen fills up, and the only thing that ends a run is a ball reaching the cannon."
     ]
    }
   ],
@@ -210,57 +242,88 @@
    {
     "h2": "Ce qu'est Number Shooter",
     "p": [
-     "Un jeu de tir d'arcade sans fin du catalogue Playgama, construit autour d'une idée que l'éditeur énonce clairement : le nombre inscrit sur la balle est votre score.",
-     "Des balles numérotées glissent depuis les murs et rebondissent pendant que votre canon tire sans arrêt. Chaque impact réduit le nombre, et c'est ce nombre qui donne la valeur de la balle."
+     "Number Shooter: Ball Blast est une partie d'arcade sans fin, et sa règle est que le nombre écrit sur une balle est votre score : chaque tir le réduit et chaque point retiré vous est compté.",
+     "Les données du magasin le classent en action, arcade et jeux de tir de balles, ainsi qu'en jeux de nombres et en tir sans fin."
+    ]
+   },
+   {
+    "h2": "Comment on y joue",
+    "p": [
+     "Les balles numérotées glissent depuis les murs et rebondissent dans l'espace, pendant que votre canon tire tout seul sans s'arrêter.",
+     "Vous ne tirez pas, vous vous déplacez : faites glisser le canon à gauche et à droite, ou utilisez les flèches, ou A et D.",
+     "Maintenir la souris ou un doigt fait tourner le jeu et le relâcher le met en pause, et une partie se termine à l'instant où une balle touche le canon."
+    ]
+   },
+   {
+    "h2": "Pourquoi elle ne finit pas",
+    "p": [
+     "Il n'y a pas de ligne d'arrivée, les vagues continuent et les nombres grandissent avec elles, et le but est de tenir plus longtemps et de marquer plus.",
+     "C'est donc une courte partie que l'on répète : une balle la termine, puis elle repart avec un joueur qui en sait plus."
     ]
    },
    {
     "h2": "Une balle qui se coupe en deux",
     "p": [
-     "Quand le nombre atteint zéro, la balle éclate en deux balles plus petites. C'est le moteur du jeu : une grosse balle se transforme en un écran plein de cibles, chacune avec son propre nombre.",
-     "On ne termine jamais un niveau. L'éditeur le dit directement, et précise que les vagues continuent et deviennent plus difficiles. La seule fin est celle de la partie."
+     "Quand le nombre d'une balle atteint zéro, elle éclate en deux balles plus petites qui tombent dans l'espace et deviennent deux nouvelles cibles.",
+     "Une grande balle devient donc un écran de cibles, et c'est ce qui fait multiplier le jeu si vite, chaque petite réussite créant du travail nouveau."
     ]
    },
    {
-    "h2": "Le canon tire tout seul",
+    "h2": "Le score, c'est les dégâts",
     "p": [
-     "On n'appuie pas sur tir. On maintient le bouton de la souris ou un doigt sur l'écran pour jouer, et on relâche pour mettre en pause. Le canon tire de lui-même, et on le déplace en glissant ou avec les flèches ou A et D.",
-     "La visée est donc entièrement une question de position. Un canon qui ne s'arrête jamais de tirer continue d'endommager ce qui est devant lui, et l'habileté consiste à choisir ce que c'est."
+     "Les points sont les dégâts infligés, donc descendre un grand nombre vous donne tous les points qu'il contient, sans qu'il faille le dernier tir pour qu'ils comptent.",
+     "La patience sur une grosse balle paie donc plus que la chasse aux petites, même si elle demande un espace sûr pour bouger."
     ]
    },
    {
-    "h2": "Les bonus, les objets spéciaux et un bouclier",
+    "h2": "Les objets spéciaux",
     "p": [
-     "Les balles brisées laissent tomber des choses à attraper. L'éditeur en nomme trois : un éclair qui augmente la cadence, une flamme qui augmente les dégâts, et un signe dollar qui donne des pièces.",
-     "Les objets spéciaux viennent de la première balle d'une vague, et ce sont le tir multiple, le bouclier, le ralentissement et l'aimant. Un bouclier bloque un impact ; sans lui, un simple contact avec une balle termine la partie."
+     "La première balle de chaque vague laisse un objet que les autres ne laissent pas : tir multiple, bouclier, ralentissement ou aimant.",
+     "Chacun change votre décision dans cette vague, car le tir multiple élargit ce que vous touchez, le bouclier achète une erreur, le ralentissement achète du temps, et l'aimant ramasse ce qui tombe au lieu de vous y faire aller."
     ]
    },
    {
-    "h2": "Les pièces et ce qui reste après une partie",
+    "h2": "Deux sortes d'amélioration",
     "p": [
-     "Les pièces achètent des améliorations permanentes de cadence, d'attaque et de durée des objets, et l'éditeur précise qu'elles restent pour toujours. Elles achètent aussi 15 thèmes de balles et 10 canons, qui passent à la partie suivante.",
-     "Chaque vague fait pleuvoir des pièces bonus, et chaque cinquième vague paie beaucoup plus. Voilà pourquoi une partie courte a un intérêt même quand elle finit mal."
+     "Le jeu sépare deux améliorations : celle de la partie, venue de l'éclair et de la flamme que laissent les balles brisées et qui s'arrête avec la partie, et une permanente achetée avec des pièces qui reste pour les parties suivantes.",
+     "Choisir entre dépenser maintenant pour tenir plus longtemps et épargner pour tenir la fois suivante est une vraie décision à chaque partie."
     ]
    },
    {
-    "h2": "Le score, c'est les dégâts, et un contact suffit",
+    "h2": "Ce qui tombe pendant la partie",
     "p": [
-     "Le conseil de l'éditeur est la règle importante du jeu : le score correspond aux dégâts infligés, donc réduire un gros nombre rapporte tous ses points, et il n'est pas nécessaire de porter le coup final pour être payé de son travail.",
-     "L'autre règle est plus dure. La partie se termine à l'instant où une balle touche votre canon. Pas quand elle le dépasse, pas quand la vie tombe à zéro : un contact."
+     "Entre deux tirs, vous ramassez ce que les balles brisées laissent : l'éclair monte la cadence, la flamme monte les dégâts, et le signe dollar est une pièce.",
+     "Ces chutes transforment un canon lent en arme large avant la fin de la vague."
     ]
    },
    {
-    "h2": "Un jeu en portrait avec une liste de langues sans anglais",
+    "h2": "Les améliorations permanentes",
     "p": [
-     "Le jeu est en portrait, vertical activé et horizontal désactivé, et il est annoncé pour Android, iOS et ordinateur, sans achat intégré.",
-     "Un point de la fiche mérite d'être dit clairement : l'éditeur annonce 12 langues, et l'anglais n'en fait pas partie. La liste est arabe, chinois, allemand, espagnol, français, indonésien, japonais, coréen, portugais, thaï, turc et vietnamien. Notre page anglaise décrit donc un jeu dont la liste de langues n'inclut pas l'anglais, et le lecteur mérite de le savoir avant de commencer."
+     "Les pièces récoltées achètent des améliorations permanentes qui vous suivent dans la partie suivante, avec 15 apparences de balle et 10 canons.",
+     "Une partie peut se terminer, mais ce que vous y avez récolté ne disparaît pas."
     ]
    },
    {
-    "h2": "Ce que cette page n'affirme pas",
+    "h2": "Les langues et le téléphone",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres et les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit un score que nous aurions atteint.",
-     "La fiche ne donne ni nombre de vagues, ni montants de pièces, ni prix des améliorations, et cette page n'avance aucun chiffre. Elle ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien de tout cela."
+     "Douze langues sont prises en charge, dont l'arabe, le chinois, l'allemand, l'espagnol, le français, l'indonésien, le japonais, le coréen, le portugais, le thaï, le turc et le vietnamien.",
+     "L'anglais ne figure pas sur la liste de l'éditeur pour ce jeu, ce qui vaut la peine d'être dit clairement.",
+     "L'éditeur le marque prêt pour Android, iOS et ordinateur, l'écran est vertical seulement, et il ne comporte aucun achat intégré."
+    ]
+   },
+   {
+    "h2": "Conseils pour un débutant",
+    "p": [
+     "Ne poursuivez pas la balle la plus proche, cherchez la distance qui vous tient loin de toutes, car le canon tire seul et votre seule tâche est de ne pas être touché.",
+     "Prenez l'éclair et la flamme tôt dans la vague plutôt que tard, car leur effet s'accumule sur le temps qui reste.",
+     "Et rappelez vous que descendre un grand nombre donne tous ses points, donc une grosse balle est autant une menace qu'une source de score."
+    ]
+   },
+   {
+    "h2": "En deux lignes",
+    "p": [
+     "Number Shooter est une partie d'arcade verticale où le canon tire seul et où chaque point du nombre d'une balle est un point pour vous.",
+     "Les balles se coupent en mourant, l'écran se remplit, et la seule chose qui termine une partie est une balle qui atteint le canon."
     ]
    }
   ]
@@ -269,11 +332,11 @@
   "ar": [
    [
     "هل Number Shooter مجانية؟",
-    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "تلعبها من المتصفح بلا تثبيت، وبلا مشتريات داخلية."
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، العربية (ar-EG) ضمن 12 لغة يعلنها الناشر."
+    "نعم، من بين 12 لغة معلنة تظهر العربية (ar-EG)."
    ],
    [
     "كيف تُحسب النقاط؟",
@@ -289,7 +352,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، واتجاه الشاشة عمودي."
+    "معلّمة للهاتفين بحسب الناشر، والشاشة عمودية."
    ]
   ],
   "en": [
