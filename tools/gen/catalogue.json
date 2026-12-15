@@ -2,14 +2,14 @@
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
   "puzzle": 212,
-  "shooting": 30,
+  "shooting": 34,
   "two-player": 14,
-  "arcade": 201,
-  "action": 49,
-  "sports": 32,
+  "arcade": 202,
+  "action": 50,
+  "sports": 33,
   "racing": 24,
   "strategy": 15,
-  "all": 574
+  "all": 581
  },
  "games": [
   {
@@ -1702,9 +1702,9 @@
    "cat": "shooting",
    "label": null,
    "title": {
-    "en": "Commando Force 2 - free online 3D first-person shooter",
-    "ar": "Commando Force 2 - لعبة تصويب ثلاثية الأبعاد مجانية في المتصفح",
-    "fr": "Commando Force 2 - FPS 3D gratuit dans le navigateur"
+    "en": "Commando Force 2: browser FPS with Arabic",
+    "ar": "Commando Force 2: تصويب سريع من منظور أول",
+    "fr": "Commando Force 2 : FPS 3D navigateur"
    },
    "listed_in": [
     "shooting"
@@ -10570,6 +10570,132 @@
     "en": "Tile Valley: Mahjong-Inspired Matching Puzzle",
     "ar": "Tile Valley: Mahjong-Inspired Matching Puzzle",
     "fr": "Tile Valley: Mahjong-Inspired Matching Puzzle"
+   }
+  },
+  {
+   "slug": "modern-sniper-gun-game-sniper-3d",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Modern Sniper: the roof is the plan",
+    "ar": "Modern Sniper Gun Game Sniper 3D: تصويب القنّاص",
+    "fr": "Modern Sniper : le toit fait le plan"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Modern Sniper Gun Game Sniper 3D",
+    "ar": "Modern Sniper Gun Game Sniper 3D",
+    "fr": "Modern Sniper Gun Game Sniper 3D"
+   }
+  },
+  {
+   "slug": "army-run-3d",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Army Run 3D: one gesture, a hundred choices",
+    "ar": "Army Run 3D: جري وتصويب تلقائي",
+    "fr": "Army Run 3D : un geste, cent choix"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Army Run 3D",
+    "ar": "Army Run 3D",
+    "fr": "Army Run 3D"
+   }
+  },
+  {
+   "slug": "fragen",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "FRAGEN: twenty guns, eight modes",
+    "ar": "Fragen: تصويب فردي وجماعي بثمانية أنماط",
+    "fr": "FRAGEN : vingt armes, huit modes"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "FRAGEN",
+    "ar": "FRAGEN",
+    "fr": "FRAGEN"
+   }
+  },
+  {
+   "slug": "sniper-attack2",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Sniper Attack2: the plan comes before the shot",
+    "ar": "Sniper Attack2: تصويب دقيق في مهام",
+    "fr": "Sniper Attack2 : le plan avant le tir"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Sniper Attack2",
+    "ar": "Sniper Attack2",
+    "fr": "Sniper Attack2"
+   }
+  },
+  {
+   "slug": "kamikaze-flight",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Kamikaze Flight: one strike, chain reaction",
+    "ar": "Kamikaze Flight: اضرب أنظمة السفينة",
+    "fr": "Kamikaze Flight : frapper juste"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Kamikaze Flight",
+    "ar": "Kamikaze Flight",
+    "fr": "Kamikaze Flight"
+   }
+  },
+  {
+   "slug": "retakesio",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Retakes.io: browser FPS with four modes",
+    "ar": "Retakes.io: تصويب في المتصفح بأربعة أطوار",
+    "fr": "Retakes.io : FPS navigateur à quatre modes"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Retakes.io",
+    "ar": "Retakes.io",
+    "fr": "Retakes.io"
+   }
+  },
+  {
+   "slug": "turballio",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Turball.io: car soccer with a pass",
+    "ar": "Turball.io: كرة قدم بسيارات صاروخية",
+    "fr": "Turball.io : football de voitures"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Turball.io",
+    "ar": "Turball.io",
+    "fr": "Turball.io"
    }
   }
  ]
