@@ -189,6 +189,24 @@
    "result": "plays",
    "where": "site player",
    "evidence": "Play now -> the game's own intro: 'MIRAGE STOP - From one pump to beaches, mountains... the world!' with 'Tap to continue', over the station map."
+  },
+  "brainrot-baseball-home-run-flight": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "The game loaded behind the Play now gate with its own HUD ($100 bank, LIVE badge, a road and character), and the page adds 'Press Play again inside the game once it loads'. The embed renders its own screen; the inner start control was not clicked in this pass."
+  },
+  "car-ramp-3d": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "The game loaded behind the Play now gate with its own race screen: 00:00.00 timer, 'SKYLINE RUSH / 1.81 KM', the car and the road ahead. Renders its own playable screen; the inner start control was not clicked in this pass."
+  },
+  "chick-escape": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "The game loaded behind the Play now gate already inside its first level: 'Lv 1 / 0 pts', 0:04 / 0:49 timer, 'Breakfast Corner - First Light', the WASD / arrows hint, a Jump button and the mobile touch controls."
   }
  },
  "batch_notes": [
