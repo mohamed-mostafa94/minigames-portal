@@ -1,35 +1,37 @@
 {
  "slug": "commando-force-2",
  "name": "Commando Force 2",
- "publisher": "GamePix",
+ "publisher": "Playgama",
  "category": "Shooting",
  "platform": "Phone and computer",
  "lede": {
-  "en": "Commando Force 2 is a 3D first-person shooter in the browser: commandos against commandos, in Team Deathmatch or Free-For-All, with a timer, a shop and a rank to defend.",
-  "fr": "Commando Force 2 est un jeu de tir 3D à la première personne dans le navigateur : des commandos contre des commandos, en match par équipes ou en tous contre tous, avec chrono, boutique et rang à défendre."
+  "en": "Commando Force 2 is a fast 3D first-person shooter in the browser: several modes, a battle pass, a wide choice of guns and controls simple enough to start on, with the interface also available in Arabic.",
+  "fr": "Commando Force 2 est un jeu de tir 3D rapide dans le navigateur : plusieurs modes, un battle pass, un large choix d'armes et des commandes simples, avec une interface aussi disponible en arabe."
  },
  "controls": {
   "en": [
-   "Mouse to look and aim, left button to fire, right button for precise aim",
-   "W, A, S and D or the arrow keys to move, Space to jump, C to crouch",
-   "Mouse wheel or the number keys to change weapon, R to reload",
-   "Source: the game's own page; we have not played a match ourselves"
+   "WASD to move, Space to jump and C to crouch",
+   "Left mouse button to aim, right mouse button to shoot, scroll wheel to change weapon",
+   "1 and 2 for the primary and secondary weapon, R to reload, G for the grenade-gun",
+   "Shift with W to run, and Shift with W and C to slide; Escape or Tab opens the menu",
+   "Publisher's list; this page is built from the record and the game's own screenshots"
   ],
   "fr": [
-   "Souris pour regarder et viser, bouton gauche pour tirer, bouton droit pour la visée précise",
-   "W, A, S et D ou les flèches pour se déplacer, Espace pour sauter, C pour s'accroupir",
-   "Molette ou touches numériques pour changer d'arme, R pour recharger",
-   "Source : la page du jeu ; nous n'avons pas joué de partie nous-mêmes"
+   "WASD pour se déplacer, Espace pour sauter et C pour s'accroupir",
+   "Bouton gauche pour viser, bouton droit pour tirer, molette pour changer d'arme",
+   "1 et 2 pour l'arme principale et la secondaire, R pour recharger, G pour le lance-grenades",
+   "Maj avec W pour courir, et Maj avec W et C pour glisser ; Échap ou Tab ouvre le menu",
+   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
   ]
  },
  "meta": {
   "en": {
-   "title": "Commando Force 2: 3D shooter in the browser",
-   "description": "A 3D first-person shooter with commandos against commandos: Team Deathmatch or Free-For-All, a timer, a shop for weapons and armour, and daily rewards."
+   "title": "Commando Force 2: browser FPS with Arabic",
+   "description": "A fast 3D first-person shooter in the browser: several modes, a battle pass, a wide gun selection and simple controls, in twelve languages."
   },
   "fr": {
-   "title": "Commando Force 2 : tir 3D navigateur",
-   "description": "Jeu de tir 3D à la première personne, commandos contre commandos : match par équipes ou tous contre tous, chrono, boutique et récompenses."
+   "title": "Commando Force 2 : FPS 3D navigateur",
+   "description": "Jeu de tir 3D rapide dans le navigateur : plusieurs modes, un battle pass, un large choix d'armes et des commandes simples, en douze langues."
   }
  },
  "article": {
@@ -37,102 +39,97 @@
    {
     "h2": "What the game is",
     "p": [
-     "A 3D first-person shooter built around commandos fighting other commandos.",
-     "You are one of them, and the work is to prove you belong: the game sends you into dangerous situations against soldiers defending their own rank.",
-     "The developer named on the game's page is Lucky Try, and the engine is Unity running in the browser."
+     "A 3D first-person shooter built on fast battles and an easy way in.",
+     "The developer named in the record is LUCKY TRY, the category is first-person shooter, and the rating is 4.7 from 1229 votes.",
+     "The record files it under action, shooting, gun, army, PvP and 3D as well as first-person shooter."
     ]
    },
    {
-    "h2": "The two modes",
+    "h2": "What the description promises",
     "p": [
-     "Before a match you pick Team Deathmatch or Free-For-All.",
-     "The difference is only in the split: the first puts the soldiers into two opposing sides, the second leaves everyone against everyone.",
-     "Either way the task is the same, which is to eliminate enemy soldiers and collect points."
+     "Four things are listed: different modes, a battle pass, weapon selection from a wide range of guns, and easy controls.",
+     "The closing line is about unlocking new weapons and taking the maps, which puts the emphasis on collecting guns rather than on a story.",
+     "Nothing in the record describes a campaign, so the play is match to match."
     ]
    },
    {
-    "h2": "How a match ends",
+    "h2": "The controls",
     "p": [
-     "A timer runs at the top of the screen beside the scores.",
-     "When it expires the match is decided, and the player with the highest score wins.",
-     "An elimination does not end your game: you respawn after a few seconds and go back in."
+     "Movement runs on WASD, with Space to jump and C to crouch.",
+     "Aiming and shooting are split across the mouse buttons: the left aims, the right fires, and the scroll wheel changes weapon.",
+     "Numbers 1 and 2 take the primary and secondary weapon, R reloads and G brings out the grenade-gun, while Shift with W runs and Shift with W and C slides."
     ]
    },
    {
-    "h2": "What the screen shows",
+    "h2": "Arabic in the interface",
     "p": [
-     "Health and armour sit at the bottom of the screen, and ammunition sits in the bottom right corner.",
-     "The scores, the ranking and the timer run along the top.",
-     "That arrangement keeps the decisions visible: how much protection is left, how much ammunition is left, and how long the match has to run."
+     "Twelve languages are declared, and Arabic is one of them.",
+     "The rest of the list runs through English, Chinese, German, Spanish, French, Italian, Japanese, Korean, Portuguese, Russian and Thai.",
+     "For a reader who would rather play in Arabic, this is one of the few shooters on the site that offers it."
     ]
    },
    {
-    "h2": "The shop and the tasks",
+    "h2": "Money and the battle pass",
     "p": [
-     "The main menu holds daily rewards to collect and a shop selling equipment for your soldier, weapons and armour among it.",
-     "A list of tasks sits on the right side of the screen, and finishing them brings cash and rewards.",
-     "So the game has a layer between matches, where equipment is chosen rather than used."
+     "This one carries in-game purchases, and a battle pass is named in the description.",
+     "We report both as written and add no detail about what a purchase contains.",
+     "The battle pass is a separate track of rewards from the weapons you unlock by playing."
     ]
    },
    {
-    "h2": "Controls",
+    "h2": "Screen and platforms",
     "p": [
-     "The mouse looks and aims, the left button fires and the right button gives a precise aim.",
-     "Movement runs on W, A, S and D or the arrow keys, with Space to jump and C to crouch.",
-     "Weapons change on the mouse wheel or the number keys, and R reloads."
+     "The orientation is landscape, which a shooter with a crosshair needs.",
+     "The record lists iOS, Android and desktop, so the same game runs on a phone held sideways and on a computer.",
+     "A landscape screen also leaves room for the health, ammunition and score readouts that a match depends on."
     ]
    },
    {
-    "h2": "Playing against strangers",
+    "h2": "How it is filed",
     "p": [
-     "The game's page says there is no way to connect with friends or to set up a match together.",
-     "Everything is random, so the soldiers you meet are whoever the game put in the room.",
-     "That makes it a game to drop into rather than a game to arrange."
+     "The tags include competitive, fast-paced, arena, one-player and controller games.",
+     "That mix says the game is built for short matches rather than for long sessions.",
+     "The army and military-shooter tags say what the setting is before you open it."
     ]
    },
    {
-    "h2": "Phone, screen and languages",
+    "h2": "Weapons",
     "p": [
-     "The page lists a browser on desktop and mobile, and the orientation is landscape.",
-     "Six languages are named: English, Spanish, German, French, Korean and Russian.",
-     "Arabic is not among them, so the interface opens in one of the six."
+     "The record says a wide range of guns is available and that new ones are unlocked as you play.",
+     "Two slots are carried at a time, primary and secondary, and the scroll wheel moves between them and the rest.",
+     "A grenade-gun sits on its own key, which makes it a tool you reach for rather than one you cycle to."
     ]
    },
    {
-    "h2": "Money and ads",
+    "h2": "What the shooting asks",
     "p": [
-     "The game's page states that the base game is free to play, and that it carries ads and in-game purchases.",
-     "We pass that on as written: an advert may come before play, and the shop may take real money as well as the cash you earn."
+     "A game with easy controls and a battle pass is asking to be picked up in a minute.",
+     "The skill then sits in movement: running, sliding and crouching are all on the keyboard, and each one changes what an opponent sees of you.",
+     "Sliding is the fastest way out of a line of fire, and crouching is the way to make yourself smaller behind cover."
     ]
    },
    {
-    "h2": "How it was rated",
+    "h2": "Tips for the first match",
     "p": [
-     "The game's page shows a rating of 9 from 315 votes.",
-     "It was released on 28 April 2025, and the last update carries the same date, so the build has not changed since launch."
-    ]
-   },
-   {
-    "h2": "Tips from the page",
-    "p": [
-     "You cannot control when or where a soldier appears, so stay ready rather than relaxed.",
-     "Fire in bursts instead of spraying the area in a panic, since a precise aim makes opponents more careful.",
-     "Move from cover to cover, and watch the enemy health bars to work out where they are."
+     "Learn the slide before anything else, since Shift with W and C is the move that gets you out of trouble.",
+     "Keep the grenade-gun for a group rather than for a single target.",
+     "Pick one gun and stay with it until the reload rhythm is automatic, then spend what you unlock on a second."
     ]
    },
    {
     "h2": "Who it suits",
     "p": [
      "Anyone who wants a quick 3D shooter in a browser tab without installing anything.",
-     "It suits a player who likes scoring against strangers and does not need a squad to arrange a time with.",
-     "It does not suit a player who wants a campaign, a story or a match with friends."
+     "It suits a player who likes unlocking weapons and working through a battle pass.",
+     "It does not suit a player who wants a single-player campaign or a story."
     ]
    },
    {
     "h2": "Where this page comes from",
     "p": [
-     "Everything here is taken from the game's own page, which carries the description, the control list, the release date and the ratings count.",
-     "No match was played to write it, so what the page says about the fighting is the source's claim rather than our experience."
+     "Everything here comes from the game's Playgama record, which carries the description, the control list, the language list, the rating and the purchase field.",
+     "What it looks like comes from the screenshots the game publishes.",
+     "We played no match before writing it."
     ]
    }
   ],
@@ -140,102 +137,97 @@
    {
     "h2": "Ce qu'est le jeu",
     "p": [
-     "Un jeu de tir 3D à la première personne construit sur des commandos qui affrontent d'autres commandos.",
-     "Vous êtes l'un d'eux, et le travail consiste à prouver que vous méritez votre place : le jeu vous envoie dans des situations dangereuses contre des soldats qui défendent leur propre rang.",
-     "Le développeur nommé sur la page du jeu est Lucky Try, et le moteur est Unity dans le navigateur."
+     "Un jeu de tir 3D à la première personne bâti sur des batailles rapides et une entrée facile.",
+     "Le développeur nommé au dossier est LUCKY TRY, la catégorie est le tir à la première personne, et la note de 4,7 sur 1229 votes.",
+     "Le dossier le classe en action, tir, armes, armée, PvP et 3D en plus du tir à la première personne."
     ]
    },
    {
-    "h2": "Les deux modes",
+    "h2": "Ce que promet la description",
     "p": [
-     "Avant une partie, on choisit le match par équipes ou le tous contre tous.",
-     "La différence tient au partage : le premier répartit les soldats en deux camps opposés, le second laisse chacun contre chacun.",
-     "Dans les deux cas la tâche est la même : éliminer des soldats ennemis et marquer des points."
-    ]
-   },
-   {
-    "h2": "Comment finit une partie",
-    "p": [
-     "Un chrono tourne en haut de l'écran à côté des scores.",
-     "Quand il s'achève, la partie se décide, et le joueur au meilleur score gagne.",
-     "Une élimination ne termine pas votre jeu : vous réapparaissez après quelques secondes et vous repartez."
-    ]
-   },
-   {
-    "h2": "Ce que montre l'écran",
-    "p": [
-     "La santé et l'armure sont en bas de l'écran, et les munitions en bas à droite.",
-     "Les scores, le classement et le chrono défilent en haut.",
-     "Cette disposition garde les décisions visibles : combien de protection reste, combien de munitions restent, et combien de temps la partie a encore à courir."
-    ]
-   },
-   {
-    "h2": "La boutique et les tâches",
-    "p": [
-     "Le menu principal contient des récompenses quotidiennes à récupérer et une boutique qui vend de l'équipement pour votre soldat, armes et armure compris.",
-     "Une liste de tâches occupe la droite de l'écran, et les terminer rapporte de l'argent et des récompenses.",
-     "Le jeu a donc une couche entre les parties, où l'équipement se choisit plutôt qu'il ne s'utilise."
+     "Quatre choses sont listées : plusieurs modes, un battle pass, un choix d'armes parmi un large éventail, et des commandes simples.",
+     "La dernière ligne parle de débloquer de nouvelles armes et de dominer les cartes, ce qui met l'accent sur la collection d'armes plutôt que sur une histoire.",
+     "Rien au dossier ne décrit de campagne, le jeu se joue donc partie après partie."
     ]
    },
    {
     "h2": "Les commandes",
     "p": [
-     "La souris regarde et vise, le bouton gauche tire et le bouton droit offre une visée précise.",
-     "Le déplacement passe par W, A, S et D ou les flèches, avec Espace pour sauter et C pour s'accroupir.",
-     "Les armes changent à la molette ou aux touches numériques, et R recharge."
+     "Le déplacement passe par WASD, avec Espace pour sauter et C pour s'accroupir.",
+     "Viser et tirer se partagent les boutons de la souris : le gauche vise, le droit tire, et la molette change d'arme.",
+     "Les touches 1 et 2 prennent l'arme principale et la secondaire, R recharge et G sort le lance-grenades, tandis que Maj avec W fait courir et Maj avec W et C fait glisser."
     ]
    },
    {
-    "h2": "Jouer contre des inconnus",
+    "h2": "L'arabe dans l'interface",
     "p": [
-     "La page du jeu indique qu'il n'existe aucun moyen de se relier à des amis ni de monter une partie ensemble.",
-     "Tout est aléatoire, les soldats rencontrés sont donc ceux que le jeu a mis dans la salle.",
-     "C'est un jeu où l'on entre plutôt qu'un jeu que l'on organise."
+     "Douze langues sont déclarées, et l'arabe en fait partie.",
+     "Le reste de la liste couvre l'anglais, le chinois, l'allemand, l'espagnol, le français, l'italien, le japonais, le coréen, le portugais, le russe et le thaï.",
+     "Pour un lecteur qui préfère jouer en arabe, c'est l'un des rares jeux de tir du site à l'offrir."
     ]
    },
    {
-    "h2": "Téléphone, écran et langues",
+    "h2": "Argent et battle pass",
     "p": [
-     "La page liste un navigateur sur ordinateur et sur mobile, et l'orientation est l'horizontale.",
-     "Six langues sont nommées : anglais, espagnol, allemand, français, coréen et russe.",
-     "L'arabe n'en fait pas partie, l'interface s'ouvre donc dans une des six."
+     "Celui-ci comporte des achats intégrés, et la description nomme un battle pass.",
+     "Nous rapportons les deux tels quels et n'ajoutons aucun détail sur le contenu d'un achat.",
+     "Le battle pass est une piste de récompenses distincte des armes débloquées en jouant."
     ]
    },
    {
-    "h2": "Argent et publicité",
+    "h2": "Écran et plateformes",
     "p": [
-     "La page du jeu indique que le jeu de base est gratuit, et qu'il comporte des publicités et des achats intégrés.",
-     "Nous le transmettons tel quel : une publicité peut précéder le jeu, et la boutique peut prendre de l'argent réel en plus de celui que vous gagnez."
+     "L'orientation est l'horizontale, ce qu'exige un jeu de tir avec un réticule.",
+     "Le dossier liste iOS, Android et ordinateur, le même jeu tourne donc sur un téléphone tenu de côté et sur un ordinateur.",
+     "Un écran horizontal laisse aussi la place aux indicateurs de vie, de munitions et de score dont dépend une partie."
     ]
    },
    {
-    "h2": "Sa note",
+    "h2": "Comment il est classé",
     "p": [
-     "La page du jeu affiche une note de 9 sur 315 votes.",
-     "Il est sorti le 28 avril 2025, et la dernière mise à jour porte la même date, la version n'a donc pas changé depuis le lancement."
+     "Les étiquettes incluent compétitif, rapide, arène, un joueur et jeux à manette.",
+     "Ce mélange dit que le jeu est fait pour des parties courtes plutôt que pour de longues séances.",
+     "Les étiquettes armée et tir militaire disent le décor avant même de l'ouvrir."
     ]
    },
    {
-    "h2": "Conseils venus de la page",
+    "h2": "Les armes",
     "p": [
-     "Vous ne maîtrisez ni le moment ni le lieu où un soldat apparaît, restez donc prêt plutôt que détendu.",
-     "Tirez par courtes rafales au lieu d'arroser la zone de panique, une visée précise rendant les adversaires plus prudents.",
-     "Déplacez-vous d'un abri à l'autre, et surveillez les barres de vie ennemies pour deviner où ils sont."
+     "Le dossier indique un large éventail d'armes et des déblocages au fil du jeu.",
+     "Deux emplacements sont portés à la fois, principale et secondaire, et la molette passe de l'une à l'autre et au reste.",
+     "Le lance-grenades a sa propre touche, ce qui en fait un outil que l'on sort plutôt qu'une arme que l'on fait défiler."
+    ]
+   },
+   {
+    "h2": "Ce que demande le tir",
+    "p": [
+     "Un jeu aux commandes simples et au battle pass demande à être pris en main en une minute.",
+     "L'habileté se loge alors dans le déplacement : courir, glisser et s'accroupir sont tous au clavier, et chacun change ce qu'un adversaire voit de vous.",
+     "Le glissement est la sortie la plus rapide d'une ligne de tir, et l'accroupissement le moyen de se faire plus petit derrière un abri."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première partie",
+    "p": [
+     "Apprenez le glissement avant le reste, Maj avec W et C étant le geste qui vous sort du pétrin.",
+     "Gardez le lance-grenades pour un groupe plutôt que pour une cible seule.",
+     "Choisissez une arme et tenez-vous-y jusqu'à ce que le rythme de rechargement devienne automatique, puis dépensez ce que vous débloquez pour une seconde."
     ]
    },
    {
     "h2": "À qui cela convient",
     "p": [
      "À qui veut un jeu de tir 3D rapide dans un onglet, sans rien installer.",
-     "Cela convient à qui aime marquer contre des inconnus et n'a pas besoin d'une escouade à convoquer.",
-     "Pas à qui cherche une campagne, une histoire ou une partie entre amis."
+     "Cela convient à qui aime débloquer des armes et avancer dans un battle pass.",
+     "Pas à qui cherche une campagne solo ou une histoire."
     ]
    },
    {
     "h2": "D'où vient cette page",
     "p": [
-     "Tout ici vient de la page du jeu, qui porte la description, la liste des commandes, la date de sortie et le nombre de votes.",
-     "Aucune partie n'a été jouée pour l'écrire, ce que la page dit du combat est donc l'affirmation de la source et non notre expérience."
+     "Tout ici vient du dossier Playgama du jeu, qui porte la description, la liste des commandes, la liste des langues, la note et le champ des achats.",
+     "Son allure vient des captures que le jeu publie.",
+     "Aucune partie n'a été jouée pour écrire cette page."
     ]
    }
   ]
@@ -244,55 +236,55 @@
   "en": [
    [
     "What modes are there?",
-    "Team Deathmatch and Free-For-All."
+    "The record lists several modes without naming them all, alongside a battle pass and a weapon selection."
    ],
    [
-    "How does a match end?",
-    "When the timer expires, and the highest score wins."
+    "Is the game in Arabic?",
+    "Yes, Arabic is one of the twelve declared languages."
    ],
    [
-    "What happens when I am eliminated?",
-    "You respawn after a few seconds and return to the fight."
+    "Does it have purchases?",
+    "Yes, the record lists in-game purchases, and the description names a battle pass."
    ],
    [
-    "What does the shop sell?",
-    "Equipment for your soldier, such as weapons and armour, paid for with the cash you earn."
+    "What controls does it use?",
+    "WASD to move, mouse buttons to aim and fire, Space to jump, C to crouch, R to reload."
    ],
    [
-    "Can I play with friends?",
-    "The game's page says matches are random and there is no way to set one up with friends."
+    "What is the rating?",
+    "4.7 from 1229 votes in the Playgama record."
    ],
    [
-    "Is there an Arabic interface?",
-    "No, the six named languages are English, Spanish, German, French, Korean and Russian."
+    "Who made it?",
+    "LUCKY TRY is the developer named in the record."
    ]
   ],
   "fr": [
    [
     "Quels modes ?",
-    "Match par équipes et tous contre tous."
+    "Le dossier liste plusieurs modes sans les nommer tous, avec un battle pass et un choix d'armes."
    ],
    [
-    "Comment finit une partie ?",
-    "À la fin du chrono, le meilleur score gagne."
+    "Le jeu est-il en arabe ?",
+    "Oui, l'arabe est l'une des douze langues déclarées."
    ],
    [
-    "Que se passe-t-il si je suis éliminé ?",
-    "Vous réapparaissez après quelques secondes et revenez au combat."
+    "Y a-t-il des achats ?",
+    "Oui, le dossier liste des achats intégrés, et la description nomme un battle pass."
    ],
    [
-    "Que vend la boutique ?",
-    "De l'équipement pour votre soldat, armes et armure par exemple, payé avec l'argent gagné."
+    "Quelles commandes ?",
+    "WASD pour bouger, les boutons de la souris pour viser et tirer, Espace pour sauter, C pour s'accroupir, R pour recharger."
    ],
    [
-    "Peut-on jouer entre amis ?",
-    "La page du jeu indique des parties aléatoires et aucun moyen d'en organiser une entre amis."
+    "Quelle note ?",
+    "4,7 sur 1229 votes au dossier Playgama."
    ],
    [
-    "Y a-t-il une interface arabe ?",
-    "Non, les six langues nommées sont anglais, espagnol, allemand, français, coréen et russe."
+    "Qui l'a fait ?",
+    "LUCKY TRY est le développeur nommé au dossier."
    ]
   ]
  },
- "notes": "EN and FR block for commando-force-2. Facts from the game's own page (GamePix listing, developer Lucky Try): 3D first-person shooter, commandos vs commandos, Team Deathmatch and Free-For-All, timer decides the match, respawn after a few seconds, health/armour bottom, ammo bottom right, scores and ranking on top, daily rewards, shop for weapons and armour, task list for cash, control list, Unity WebGL, browser desktop and mobile, landscape, release 28 April 2025, rating 9 from 315 votes, languages en/es/de/fr/ko/ru, free base game with ads and in-game purchases, no way to play with friends. Art checked: two masked soldiers with rifles, no women."
+ "notes": "EN and FR block for commando-force-2, rewritten from the Playgama record at https://playgama.com/api/v1/games/commando-force-2 (id 124605): landscape, platforms ios/android/desktop, 12 languages including ar-EG, hasInAppPurchases true, rating 4.7 from 1229, developer LUCKY TRY, categories action/shooting/gun/army/pvp/3d/first-person-shooter, description (different modes, battle pass, weapon selection, easy controls) and how_to_play_text (WASD, G grenade-gun, C crouch, R reload, 1/2 weapons, M1 aim, M2 fire, Space jump, Esc/Tab menu, wheel weapon change, Shift+W run, Shift+W+C slide). The GamePix listing was only used for background and is not the basis. Art checked: two masked soldiers with rifles, no women."
 }
