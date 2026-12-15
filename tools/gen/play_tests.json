@@ -72,15 +72,15 @@
   },
   "snowboard-game-party": {
    "date": "2026-12-15",
-   "result": "unresolved",
-   "where": "site player, browser config-a",
-   "evidence": "Two runs, both through the site player. First run stopped at 14% of the 10.2 MB download after about 2 minutes. Second run, given the longer window, was still downloading and had reached 34% (3.5 of 10.2 MB) after 6 minutes, roughly 0.6 MB a minute. The bar moves the whole time and the artwork renders, so the loader is slow rather than stuck. Left in a tab to finish and will record the verdict on the next pass."
+   "result": "loader-stuck",
+   "where": "site player",
+   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's own loader on a 10.2 MB download: 34% (3.5/10.2M) after six minutes on the first attempt, and on a fresh load 11% (1.2/10.2M) after two minutes. The loader moves, so this is a slow download rather than a dead one, but a visitor does not reach play inside the minute; left unresolved for a slower re-check, not held."
   },
   "power-grid": {
    "date": "2026-12-15",
-   "result": "plays",
-   "where": "site player, browser config-a",
-   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. The game drew its own title screen (POWER GRID, 'Press space or click here to start', plus M for a save code and S for speedrun). A click on the title moved it on, so the screen was not frozen. Further clicks walked through the opening story one line at a time (December 15th 202x -> Somewhere, in an unnamed major city -> the SYNAPSE slides) and then into the puzzle itself: a red-walled grid with a blue orb and on-screen arrow controls. Reached play and responded to every click. The page's own note about a frozen 10 Dec date screen did not reproduce."
+   "result": "no-input",
+   "where": "site player and publisher embed",
+   "evidence": "Site player: Play now -> GamePix 'OK, PLAY NOW!' -> the game's own title (pixel POWER GRID logo, 'Press space or click here to start', plus greyed save-code and speedrun lines) -> 9 story slides that each advance on a click (Dec 15th 2029 / Somewhere, an unnamed major city / the power grid is controlled by a team of experienced technicians / SYNAPSE can do their job / the technicians do not give Synapse control / Synapse controls a simulation and makes predictions / a glitch lost the simulation / This is where YOU come in) -> level 1 after 11 clicks, about two minutes. The board is an 8x8 grid: red hatched walls, grey hatched floor, a solid blue node at centre, a blue exit strip on the right edge, a glowing green cell top-left, and four on-screen arrow buttons bottom-left. Nothing moved the node: the on-screen arrows lit on hover but did not move it, arrow keys reached the game (it printed '[You can press H for a hint]') but did not move it either, and clicking cells and dragging the node did nothing. Publisher embed in its own tab showed the same pre-roll and title and its title did not advance on repeated clicks for 60s. Not verified in the test environment is not the same as broken; held noindex temporarily with a 7-day review."
   },
   "the-squared": {
    "date": "2026-12-15",
@@ -99,6 +99,36 @@
    "result": "plays",
    "where": "site player",
    "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. The game drew Level 1 with two test tubes holding yellow liquid and a restart button, which is the game's first puzzle. Playable screen reached."
+  },
+  "brick-frenzy": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> title with TAP TO PLAY -> a numbered level select (1-9 with three paddles) -> clicking 1 drew the level: blue bricks, a paddle with green ends, the ball, and on-screen left and right buttons."
+  },
+  "bubble-up-endless": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> title with Play and Best: 0 -> the board: a ceiling of coloured bubbles, 'Tap and hold to aim. Then release to shoot.', a loaded ball in the launcher, five scoring buckets 50/100/150/100/50 and a 0/230 counter."
+  },
+  "cat-drop": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> a GameMonetize pre-roll with Skip Ad -> the game's title (CAT DROP Save The Cat, PLAY and INFO) -> PLAY opened LEVELS SELECT with 28 levels and level 1 unlocked."
+  },
+  "construction-simulator": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Play now -> title with a Start button -> the game: a tipper truck on a road with traffic cones, an on-screen A/D pair for steering and S/W pedals, and a pause button."
+  },
+  "dinosaurs-vs-asteroids": {
+   "date": "2026-12-15",
+   "result": "no-input",
+   "where": "site player",
+   "evidence": "Play now -> GamePix 'OK, PLAY NOW!' -> the game's title with a green arrow play button, a gift button, sound, settings, a CLOSED button and its own version number. The background animates (birds cross the sky) but the arrow did not respond to two clicks on it, a click elsewhere on the frame, Enter or Space, over about two minutes. Held noindex temporarily."
   }
  }
 }
