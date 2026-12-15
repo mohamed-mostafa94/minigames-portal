@@ -6,7 +6,8 @@
   "loader-stuck": "the loader ran and never reached a playable screen",
   "error": "an error or blocked screen was shown",
   "no-input": "a playable-looking screen rendered but no click, key or drag changed it",
-  "ad-gated": "the game's own frame loaded but stayed behind a pre-roll ad that never played, so no playable screen could be reached; not evidence that the game is broken"
+  "ad-gated": "the game's own frame loaded but stayed behind a pre-roll ad that never played, so no playable screen could be reached; not evidence that the game is broken",
+  "unresolved": "the test window ended while the game was still loading normally; no verdict yet, retest before any hold"
  },
  "tests": {
   "bolts-and-nuts": {
@@ -29,9 +30,9 @@
   },
   "noob-baby-vs-pro-baby": {
    "date": "2026-12-15",
-   "result": "ad-gated",
-   "where": "site player",
-   "evidence": "Clicked Play now; the site player loaded the publisher's own GameMonetize build (html5.gamemonetize.co/psbr7c96rvmka7nkz8uhzd0b6oltwoyr) in its frame. A visible 770x434 canvas with the right document title existed, but the screen stayed black for about two minutes. Inside that frame an IMA ad bridge held three video elements all at readyState 0 with an empty currentSrc, so a pre-roll ad never played and the game stayed behind it. Not called broken: the block is an ad that could not load in the test environment."
+   "result": "plays",
+   "where": "site player, second attempt on browser config-a",
+   "evidence": "First attempt on config-h: black screen for about two minutes, and inside the GameMonetize frame an IMA ad bridge held three videos at readyState 0 with empty currentSrc, so a pre-roll never played. Retested on config-a after Main's ruling (a real visitor must be able to play inside a minute): the game's own title screen drew - the NOOB BABY vs PRO BABY logo, both characters, a tree, and a play button - within about 90 seconds of Play now. The game loaded and its start screen was reached, so it stays index and is not held."
   },
   "noob-vs-bacon-jumping": {
    "date": "2026-12-15",
@@ -50,6 +51,30 @@
    "result": "plays",
    "where": "site player",
    "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. A 12.8MB loader moved 81% -> 87% and finished after about two and a half minutes. The game then drew Stage 1: a coin counter, a floor-plan grid, a Start button and three room tiles labelled Canteen, Bedroom and Toilet. Playable screen reached."
+  },
+  "snake-io-war": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game then drew its own menu: Player panel, a coin counter reading 50, and three mode cards labelled Classic endless mode, Limited time mode and 30 Snakes Fight. Playable screen reached."
+  },
+  "stickman-hook-online": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. The game drew a play scene: a purple room with a red hooked ball on a line, floating platforms, a checkerboard wall and a level progress bar marked 1 and 2. Playable screen reached."
+  },
+  "stickman-party-electric": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Clicked Play now; a pre-roll ad played inside the frame with a SKIP button, skipped it. The game then drew its own title screen: the STICKMAN PARTY ELECTRIC logo, four stickmen in different colours and an orange play button. Playable screen reached."
+  },
+  "snowboard-game-party": {
+   "date": "2026-12-15",
+   "result": "unresolved",
+   "where": "site player",
+   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW about 40 seconds later than the rest of the batch. The loader started and was moving normally - Loading 14% (1.5/10.2M) - when the test window ended. No stuck reading: it had simply not finished. Retest before any hold."
   }
  }
 }
