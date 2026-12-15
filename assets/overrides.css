@@ -154,3 +154,18 @@ body.expanded .stage-frame .stage-ctl{
 .b2-strip.b2-strip .b2-ic{width:132px!important;height:132px!important;border-radius:18px}
 .b2-strip.b2-strip .b2-ic img{width:100%!important;height:100%!important;object-fit:cover;border-radius:inherit}
 .b2-strip.b2-strip:not(:has(>a:nth-child(3))) .b2-ic{width:160px!important;height:160px!important}
+
+/* Main, 15 Dec 2026 23:39 (from Mohamed): on a portrait game page the space beside the frame is
+   dead. At 1280 and up the 300x250 square sits inside the play band, vertically centred beside the
+   frame, the rails keep their pairs, and the content starts under the band instead of leaving a
+   white hole. Below 1280 the ad keeps its own centred row. */
+@media(min-width:1280px){
+  .b2-play[data-por]{grid-template-columns:280px minmax(0,1fr) 300px 280px}
+  .b2-play[data-por]>.b2-rail-l{grid-column:1;grid-row:1}
+  .b2-play[data-por]>.b2-gcard{grid-column:2;grid-row:1}
+  .b2-play[data-por]>.pg-ad-1{grid-column:3;grid-row:1;align-self:center;justify-self:center;margin:0;display:block;width:300px;height:250px}
+  .b2-play[data-por]>.b2-rail-r{grid-column:4;grid-row:1}
+}
+@media(max-width:1279px){
+  .b2-play>.pg-ad-1{grid-column:1/-1;justify-self:center;margin:16px auto 0}
+}
