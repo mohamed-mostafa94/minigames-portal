@@ -169,3 +169,11 @@ body.expanded .stage-frame .stage-ctl{
 @media(max-width:1279px){
   .b2-play>.pg-ad-1{grid-column:1/-1;justify-self:center;margin:16px auto 0}
 }
+
+/* Main, 15 Dec 2026 23:43 (from Mohamed's 12s phone video): the game must never leave boxgames.
+   The provider's player is sandboxed without top-navigation, so its own fullscreen button can no
+   longer push the whole site to playgama.com. Expanded mode fills 100dvh and centres the frame, so
+   any letterbox is split top and bottom instead of stacking as one black slab under the game. */
+body.expanded{background:#0A0A0B}
+body.expanded .stage{height:100dvh!important;max-height:100dvh!important}
+body.expanded .stage-frame{margin:auto!important;max-height:calc(100dvh - 44px)!important}
