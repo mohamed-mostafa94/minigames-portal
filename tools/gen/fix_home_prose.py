@@ -36,6 +36,23 @@ BLOCK = (
     '-webkit-box-orient:vertical!important;overflow:hidden!important}\n'
     '.b2-more.rm-open:has(+.rm-btn){-webkit-line-clamp:unset!important;overflow:visible!important;display:block!important}\n'
     '</style>\n'
+    '<script data-fx="home-prose">\n'
+    '/* the read-more button had no handler on this page: clicking it did nothing (measured 15 Dec).\n'
+    '   One delegated listener opens and closes the paragraph it belongs to, and says so in the label. */\n'
+    '(function(){\n'
+    '  function label(b,open){var L=(document.documentElement.lang||"ar").slice(0,2);\n'
+    '    var m={ar:["اقرأ المزيد","اقرأ أقل"],en:["Read more","Read less"],fr:["Lire plus","Lire moins"]};\n'
+    '    var w=m[L]||m.ar;b.textContent=open?w[1]:w[0];}\n'
+    '  document.addEventListener("click",function(e){\n'
+    '    var b=e.target&&e.target.closest?e.target.closest(".rm-btn"):null;if(!b)return;\n'
+    '    var p=b.previousElementSibling;if(!p||!p.classList.contains("b2-more"))return;\n'
+    '    e.preventDefault();\n'
+    '    var open=p.classList.toggle("rm-open");\n'
+    '    b.setAttribute("aria-expanded",open?"true":"false");\n'
+    '    label(b,open);\n'
+    '  });\n'
+    '})();\n'
+    '</script>\n'
 )
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

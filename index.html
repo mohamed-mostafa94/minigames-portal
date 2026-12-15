@@ -482,6 +482,23 @@ if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)m
 .b2-more:has(+.rm-btn){display:-webkit-box!important;-webkit-line-clamp:3!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
 .b2-more.rm-open:has(+.rm-btn){-webkit-line-clamp:unset!important;overflow:visible!important;display:block!important}
 </style>
+<script data-fx="home-prose">
+/* the read-more button had no handler on this page: clicking it did nothing (measured 15 Dec).
+   One delegated listener opens and closes the paragraph it belongs to, and says so in the label. */
+(function(){
+  function label(b,open){var L=(document.documentElement.lang||"ar").slice(0,2);
+    var m={ar:["اقرأ المزيد","اقرأ أقل"],en:["Read more","Read less"],fr:["Lire plus","Lire moins"]};
+    var w=m[L]||m.ar;b.textContent=open?w[1]:w[0];}
+  document.addEventListener("click",function(e){
+    var b=e.target&&e.target.closest?e.target.closest(".rm-btn"):null;if(!b)return;
+    var p=b.previousElementSibling;if(!p||!p.classList.contains("b2-more"))return;
+    e.preventDefault();
+    var open=p.classList.toggle("rm-open");
+    b.setAttribute("aria-expanded",open?"true":"false");
+    label(b,open);
+  });
+})();
+</script>
 </body>
 </html>
 </div>
