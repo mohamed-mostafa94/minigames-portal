@@ -63,6 +63,7 @@ def main():
             "published_at": old.get("published_at"),
             "reason": old.get("reason") if old.get("status") == "rejected" else None,
             "note": old.get("note"),
+            "source": old.get("source") or "gamemonetize",
         }
     for slug, rec in retired.items():
         old = prior.get(slug, {})
@@ -109,6 +110,7 @@ def main():
             "note": old.get("note"),
             "provider_id": c.get("id"),
             "embed": c.get("url"),
+            "source": c.get("source") or "gamemonetize",
         }
 
     counts = {}

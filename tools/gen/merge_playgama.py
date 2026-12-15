@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""Put the three desks' copy together into one block, and keep the catalogue's own facts.
+
+Each desk writes its own file and nobody writes another desk's language:
+
+  tools/gen/ar_playgama/<slug>.ar.json          the Arabic desk
+  tools/gen/enfr_playgama/<slug>.en.json        the EN/FR desk
+  tools/gen/enfr_playgama/<slug>.fr.json        the EN/FR desk
+
+This merges whatever is there into tools/gen/games/_partial/<slug>.json, taking the facts that
+belong to the publisher from tools/gen/playgama_catalogue.json - embed (with our clid), category,
+screen orientation and the image paths - and the copy from the desks, untouched. It writes no
+copy of its own: a language that has not arrived is simply absent, and the block says so.
+
+  python3 tools/gen/merge_playgama.py crown-guard
+  python3 tools/gen/merge_playgama.py --all
+  python3 tools/gen/merge_playgama.py --status
+"""
+import json
+import pathlib
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from embed_url import playgama  # noqa: E402
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+GEN = ROOT / "tools" / "gen"
+AR = GEN / "ar_playgama"
+ENFR = GEN / "enfr_playgama"
+PARTIAL = GEN / "games" / "_partial"
+CATALOGUE = GEN / "playgama_catalogue.json"
+LANGS = ("en", "ar", "fr")
+SITE_CATS = ("puzzle", "arcade", "action", "sports", "shooting", "racing", "strategy", "two-player")
+COPY_FIELDS = ("lede", "controls", "meta", "article", "faq")
+
+
+def catalogue():
+    return {g["slug"]: g for g in json.loads(CATALOGUE.read_text(encoding="utf-8"))}
+
+
+def desk_files(slug):
+    """Whatever the desks have written so far, per language."""
+    out = {}
+    p = AR / ("%s.ar.json" % slug)
+    if p.exists():
+        out["ar"] = json.loads(p.read_text(encoding="utf-8"))
+    for lang in ("en", "fr"):
+        p = ENFR / ("%s.%s.json" % (slug, lang))
+        if p.exists():
+            out[lang] = json.loads(p.read_text(encoding="utf-8"))
+    return out
+
+
+def site_category(record, fallback=None):
+    for g in record.get("genres") or []:
+        if g.lower() in SITE_CATS:
+            return g.lower()
+    return (fallback or "").lower() or None
+
+
+def player_size(record):
+    o = record.get("screenOrientation") or {}
+    if o.get("horizontal") and not o.get("vertical"):
+        return [960, 540]
+    if o.get("vertical") and not o.get("horizontal"):
+        return [540, 960]
+    return [960, 540]
+
+
+def build_block(slug, record, files):
+    block = {
+        "slug": slug,
+        "name": record.get("title") or slug,
+        "publisher": "Playgama",
+        "source": "playgama",
+        "category": None,
+        "platform": "Phone and computer",
+        "player_size": player_size(record),
+        "embed": playgama(record.get("gameURL") or "https://playgama.com/export/game/%s" % slug),
+        "og_image": "https://boxgames.online/assets/shots/%s-1-v1.webp" % slug,
+        "icon": {"240": "/assets/icons/v2/%s-240.webp" % slug,
+                 "120": "/assets/icons/v2/%s-120.webp" % slug},
+    }
+    present = []
+    for lang, d in files.items():
+        for f in COPY_FIELDS:
+            if d.get(f):
+                block.setdefault(f, {})[lang] = d[f]
+        present.append(lang)
+        if d.get("category") and not block["category"]:
+            block["category"] = d["category"]
+    block["category"] = block["category"] or site_category(record, "action")
+    block["languages"] = sorted(present, key=LANGS.index)
+    missing = [l for l in LANGS if l not in present]
+    if missing:
+        block["pending_languages"] = missing
+    return block
+
+
+def merge(slug, record, write=True):
+    files = desk_files(slug)
+    if not files:
+        return None, ["no desk file for %s yet" % slug]
+    block = build_block(slug, record, files)
+    if write:
+        PARTIAL.mkdir(parents=True, exist_ok=True)
+        (PARTIAL / ("%s.json" % slug)).write_text(json.dumps(block, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return block, block.get("pending_languages", [])
+
+
+def main():
+    cat = catalogue()
+    if "--status" in sys.argv:
+        for slug in cat:
+            files = desk_files(slug)
+            print("%-34s %s" % (slug, " ".join(sorted(files)) or "-"))
+        return 0
+    slugs = list(cat) if "--all" in sys.argv else [a for a in sys.argv[1:] if not a.startswith("-")]
+    if not slugs:
+        print(__doc__)
+        return 2
+    for slug in slugs:
+        if slug not in cat:
+            print("%s: not in the Playgama catalogue" % slug)
+            continue
+        block, pending = merge(slug, cat[slug])
+        if block is None:
+            print("%s: nothing to merge" % slug)
+            continue
+        print("%s: merged %s%s" % (slug, "+".join(block["languages"]),
+                                   (", waiting on " + "+".join(pending)) if pending else " - complete"))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,728 @@
+[
+ {
+  "id": "126053",
+  "slug": "crown-guard",
+  "title": "Crown Guard",
+  "description": "Crown Guard is an action tower defense game where you control a king defending his castle from enemy hordes. Collect gold, build and upgrade towers, recruit knights, and unleash a powerful royal strike. Conquer 100 maps across 10 biomes, unlock new defenses, and strengthen your king with permanent upgrades.",
+  "howToPlayText": "Move with WASD, the arrow keys, or by holding and dragging your mouse or finger. Stop moving to shoot automatically. Collect dropped gold, then stand still on marked building plots to construct or upgrade defenses. Press Space or tap the strike button to hit nearby enemies. Protect your castle through five waves to unlock the next map. Choose a reward after each wave and spend crowns on permanent upgrades in the pause menu.",
+  "gameURL": "https://playgama.com/export/game/crown-guard?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "arcade",
+   "adventure",
+   "strategy",
+   "skill",
+   "3d",
+   "shooting",
+   "tower-defense"
+  ],
+  "tags": [
+   "mission-games",
+   "brain-training-games",
+   "addictive-games",
+   "medieval-games",
+   "heroes-games",
+   "defense-games",
+   "1-player-games",
+   "action-adventure"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/crown-guard/big_preview/0f4680ad254c43bc98fe2389d406b274?width=448",
+   "https://static.playgama.com/p-img/pg/crown-guard/icon/91b3d3c1f61642c7800d1f0481386dca?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "az-AZ",
+   "zh-CN",
+   "de-DE",
+   "nl-NL",
+   "es-ES",
+   "fr-FR",
+   "hi-IN",
+   "id-ID",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "kk-KZ",
+   "pl-PL",
+   "pt-PT",
+   "ru-RU",
+   "th-TH",
+   "tr-TR",
+   "uk-UA",
+   "uz-UZ",
+   "vi-VN"
+  ],
+  "screenOrientation": {
+   "horizontal": false,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "Yes",
+  "embed": "<iframe src='https://playgama.com/export/game/crown-guard?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "126970",
+  "slug": "1-zombie-survival",
+  "title": "+1 Zombie Survival",
+  "description": "+1 Zombie Survival is a blocky first-person zombie shooter where you gain +1 power every second. A training ground teaches everything by doing, then you survive 10 nights in each of 5 big towns, from Sunny Suburbs to Neon Lab. Every house, shop and mall has furnished rooms inside: hole up in a room, put a door in the doorway, set traps, and break walls with the pickaxe to cut loopholes. You start each night yourself. Jump into parked cars and ram the horde, but never a boss. Unlock 11 weapons up to a black hole gun, beat bosses and rebirth for permanent multipliers. 19 languages.",
+  "howToPlayText": "Survive every night: zombies come from all streets, and each night ends when the horde is gone. Your power grows by +1 every second and makes every shot stronger. PC: WASD to move, mouse to look, left click to shoot, right click to aim, Space to jump, Shift to sprint, R to reload, 1-0 or wheel or click the weapon bar to switch weapons, B or the hammer button for the blueprint, E to open or close a door or get in and out of a car (W/S gas and brake, A/D steer), F to repair, U to upgrade, G to start the night, Esc to pause. Mobile: left stick to move, drag on the right to look, fire button to shoot, tap a weapon in the bar, hammer for the blueprint, DRIVE / GET OUT next to a car, buttons under the sight to open, repair and upgrade.",
+  "gameURL": "https://playgama.com/export/game/1-zombie-survival?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "3d",
+   "shooting",
+   "zombie",
+   "survival",
+   "first-person-shooter"
+  ],
+  "tags": [
+   "brain-training-games",
+   "addictive-games",
+   "car-crash-games",
+   "apocalypse-games",
+   "defense-games",
+   "1-player-games",
+   "building-games",
+   "horde-survival-games",
+   "action-adventure"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/fa89db0644b149ae9b622916e38e8175?width=448",
+   "https://static.playgama.com/p-img/pg/icon/079462e85ac04ef48cdcfdacc12ac3c5?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ru-RU",
+   "uk-UA",
+   "tr-TR",
+   "pl-PL",
+   "de-DE",
+   "nl-NL",
+   "es-ES",
+   "pt-BR",
+   "fr-FR",
+   "it-IT",
+   "id-ID",
+   "vi-VN",
+   "ja-JP",
+   "ko-KR",
+   "zh-CN",
+   "ar-EG",
+   "hi-IN",
+   "th-TH"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/1-zombie-survival?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "127957",
+  "slug": "emberwing-skies-of-the-undead",
+  "title": "Emberwing: Skies of the Undead",
+  "description": "Ride an elemental dragon and take back five skies from the undead. Pick one of four dragons, burn down necro spires and huge zombie hordes, and face five bosses across a full 3D campaign. Master breath, Strike, Burst and a charged super, earn new moves, relics and cosmetics, then test yourself in Skyfall survival, Contracts, Boss Rush and the Daily Flight. Dragons, monsters and scenery are 3D models made with AI generation tools; the game itself was built and tuned by hand.",
+  "howToPlayText": "In each chapter, destroy the necro spires and slay the horde, then defeat the chapter's boss. Desktop: move the mouse to steer and aim, hold the left mouse button to breathe, right mouse button to Strike, R to Burst, F to unleash your charged super, W or Shift to boost, S to brake, Q and E to roll out of attacks, P to pause, M to mute. Phones and tablets: drag on the left side to steer; your breath fires by itself at locked targets, and on-screen buttons handle Strike, Burst, Super, Roll and Boost. Start with First Flight for a short guided tutorial.",
+  "gameURL": "https://playgama.com/export/game/emberwing-skies-of-the-undead?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "adventure",
+   "3d",
+   "shooting",
+   "survival",
+   "monster",
+   "dragon"
+  ],
+  "tags": [
+   "fantasy-games",
+   "destruction-games",
+   "addictive-games",
+   "webgl-games",
+   "apocalypse-games",
+   "1-player-games",
+   "horde-survival-games",
+   "fire-games",
+   "action-adventure"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/b0475c5582ca4509b6995fc7fb307e21?width=448",
+   "https://static.playgama.com/p-img/pg/icon/e187c5538c5b48819c4a11f743fbcdfb?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "az-AZ",
+   "zh-CN",
+   "de-DE",
+   "nl-NL",
+   "es-ES",
+   "fr-FR",
+   "hi-IN",
+   "id-ID",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "kk-KZ",
+   "pl-PL",
+   "pt-PT",
+   "ru-RU",
+   "th-TH",
+   "tr-TR",
+   "uk-UA",
+   "uz-UZ",
+   "vi-VN"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/emberwing-skies-of-the-undead?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "112451",
+  "slug": "echolocation-shooter",
+  "title": "Echolocation Shooter",
+  "description": "Shoot to see in the dark!\n\nEliminate all the neon enemies, in the horroristic level!\n\nThe only way to see in this FPS is to generate soundwave with your weapon.\n\nSurvive endless waves of the wide variety of neon monster enemies, where the only way to see is to shoot.\nUnleash soundwave rifles, laser cannons, and grenades to light up the battlefield, upgrade your gear, and fight deeper into the horroristic horde.\n\nEvery shot reveals the world—every wave pushes your limits.",
+  "howToPlayText": "Desktop:\nMovement: Arrows, A, W, S, D\nJump: Space\nDodge: Shift\n\nInteract with environment: Left-click\n\nGenerate Soundwave: Left-click\nActivate Weapon: Right-click\nShoot: Right-click\n\nChange Weapon: 1, 2, Mouse-scroll\nGrenade: 3\n\nMenu: P\n\nMobile:\nButtons",
+  "gameURL": "https://playgama.com/export/game/echolocation-shooter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "3d",
+   "shooting",
+   "pve",
+   "first-person-shooter",
+   "rpg",
+   "mobile"
+  ],
+  "tags": [
+   "stealth-games",
+   "challenge-games",
+   "1-player-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/echolocation-shooter/big-preview/0b35fcfbefc946c6bbd7e81bfdb4db33?width=448",
+   "https://static.playgama.com/p-img/pg/backfill/game-112451/icon/42ea610fd5ae5f3ceb51cf06bf455e78aa0a900d118bb04fece460bf902a635c?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "az-AZ",
+   "zh-CN",
+   "de-DE",
+   "nl-NL",
+   "es-ES",
+   "fr-FR",
+   "hi-IN",
+   "id-ID",
+   "it-IT",
+   "ja-JP",
+   "kr-ZZ",
+   "ru-KZ",
+   "pl-PL",
+   "pt-PT",
+   "ru-RU",
+   "th-TH",
+   "tr-TR",
+   "uk-UA",
+   "uz-UZ",
+   "vi-VN"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/echolocation-shooter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "126158",
+  "slug": "soccerlat-3d-football-online",
+  "title": "SoccerLat: 3D Football Online",
+  "description": "Soccer Online is a fast 3D football game you play in your browser against other people in real time.\n\nPick your position, take the pitch and play a proper match: fouls and free kicks, penalties, corners, throw-ins, and a referee running the diagonal. Still level at full time? It goes to a penalty shootout.\n\nPlay anything from 1v1 to 11v11. Short of players? Switch on the bot goalkeepers and fill the goals.\n\nThe ball is properly simulated. Bend your shots by moving as you strike, loft them by aiming with the camera, dribble past defenders and slide in to win it back, but time it, because a late tackle is a foul and the referee will give it.\n\nMake the player yours: skin tone, kit designs and colours, shorts, boots, hats, your name and number on the back, and your team's name and three-letter tag. Two pitches to play on: a full indoor stadium and a caged street court.\n\nSwitch to first person whenever you like. Play with mouse and keyboard, a gamepad, or touch controls on your phone.",
+  "howToPlayText": "Controls\nMove - WASD\nSprint - Shift\nJump - Space\nLook around - Mouse\nDribble - hold Left click\nShoot / Pass - hold Right click to charge, release to strike\nBicycle kick - Left click while in the air\nSlide tackle - C\nGoalkeeper, place the ball - F\nRaise your hand to ask for the ball - E\nEmote wheel - hold B\nFirst person view - 1\nPause - Esc\nBend the ball by moving sideways as you shoot, and aim higher with thecamera to loft it. Every key can be remapped in Settings.\nGamepad is supported.\nOn mobile you get an on-screen joystick and buttons, and you look by dragging.",
+  "gameURL": "https://playgama.com/export/game/soccerlat-3d-football-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "sports",
+   "simulation",
+   "skill",
+   "3d",
+   "multiplayer",
+   "pve",
+   "pvp",
+   "1v1",
+   "physics",
+   "soccer"
+  ],
+  "tags": [
+   "games-for-pc",
+   "3-player-games",
+   "fast-paced-games",
+   "customization-games",
+   "addictive-games",
+   "competitive-games",
+   "1-player-games",
+   "2-player-soccer",
+   "2-player-sports",
+   "action-adventure"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/21ac16b645e842beb8a5f92f612147d4?width=448",
+   "https://static.playgama.com/p-img/pg/icon/c687d38d83bd4a03ac0fe8c342bb0885?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "zh-CN",
+   "de-DE",
+   "nl-NL",
+   "es-ES",
+   "fr-FR",
+   "hi-IN",
+   "id-ID",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "pl-PL",
+   "pt-PT",
+   "ru-RU",
+   "th-TH",
+   "tr-TR",
+   "uk-UA",
+   "vi-VN"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "Yes",
+  "embed": "<iframe src='https://playgama.com/export/game/soccerlat-3d-football-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "150677",
+  "slug": "dummy-archers",
+  "title": "Dummy Archers",
+  "description": "Dummy Archers is a ragdoll archery game set in a cartoon crash-test lab. Press, pull and let go: your yellow test dummy shoots its bow, and every arrow sticks in the wobbly blue robot dummies and pushes them with real physics. Knock them off their crates, columns, seesaws and swings, shoot their armour plates off and land a headshot to knock the head clean off with one arrow.\n\nThe tests never end and keep changing: fog, wind, dark rooms, low gravity, conveyor belts, balloons and bots that shoot special arrows back. Every 5 tests a boss arrives with its own machine and weak spot, from a test car and a hydraulic press to a crane, a jetpack and a giant mirror.\n\nEarn bolts and spend them in the shop: 59 special arrows such as Anvil Drop, Shark, Tornado and Mini Black Hole, armour in 10 tiers, 5 upgrades and 20 bows. Duel a friend on one device or team up against the bots.",
+  "howToPlayText": "Goal: knock out every robot dummy in each test and get as far as you can.\n\nMouse / Touch: press, pull back and let go to shoot. Hold longer for a stronger shot.\nDraw: hold A or LEFT ARROW\nShoot: let go, or press D or RIGHT ARROW\nAim: W / S or UP / DOWN ARROW\nJump: SPACE or the JUMP button (get up after a fall)\nPause: P\nRestart: R\n\nHit the head of a bot without a helmet to knock it out with one arrow. Shoot the first-aid kits and batteries in the air to restore health and stamina.\n\n2 Players:\nPlayer 1: W A S D, SPACE to jump\nPlayer 2: ARROW KEYS, ENTER to jump\nOn touch, each player uses their own half of the screen.",
+  "gameURL": "https://playgama.com/export/game/dummy-archers?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "two-player",
+   "arcade",
+   "ragdoll",
+   "physics",
+   "shooting",
+   "action"
+  ],
+  "tags": [
+   "addictive-games",
+   "1-player-games",
+   "2-player-arcade",
+   "competitive-games",
+   "challenge-games",
+   "throwing-games",
+   "casual-games",
+   "destruction-games",
+   "arrows-games",
+   "arena-games",
+   "timing-games",
+   "smash-games",
+   "fast-paced-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/dummy-archers/big_preview/544748d4e1ad4a0fae650cdd1ec28ea6?width=448",
+   "https://static.playgama.com/p-img/pg/dummy-archers/icon/a695dfbd155c47a6a7795db6ac7203a4?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "zh-CN",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "pt-PT",
+   "ru-RU",
+   "tr-TR"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/dummy-archers?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "124114",
+  "slug": "block-shooter-shoot-the-blocks",
+  "title": "Shoot The Blocks",
+  "description": "🏝️ Turn block islands into rubble!\nShoot The Blocks is a casual 3D destruction shooter. Blast through houses, forests, and towers, one block at a time.\n\n💥 Start a chain reaction\nHit dynamite and lightning blocks to spread destruction across the island.\n\n🔫 Build your arsenal\nSpend coins on new guns, upgrades, and artifacts. Reach level 10 with a gun, and it starts firing on its own!\n\n🧱 Every shot leaves a mark\nOut of ammo? Destroyed blocks stay gone. Upgrade your weapons, return to the island, and finish the job.",
+  "howToPlayText": "🎯 Clear the island\nDestroy every block to complete a location and move on. Your ammo is limited, so make each shot count!\n\n🛒 Upgrade and try again\nOut of ammo? Destroyed blocks stay gone. Visit the shop, upgrade your weapons, and finish the job.\n\n🖱️ Mouse & keyboard\n\n- Hold left mouse button: shoot.\n- A / D: rotate the camera.\n- W / S: tilt the camera.\n- + / −: zoom.\n- F: reset the camera.\n- 1–9, Q / E, or mouse wheel: switch weapons.\n- Esc: pause.\n\n📱 Touch controls\nHold a finger on blocks to shoot. Use two fingers to rotate and zoom, or use the camera buttons at the bottom right.",
+  "gameURL": "https://playgama.com/export/game/block-shooter-shoot-the-blocks?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "shooting",
+   "gun",
+   "blocks"
+  ],
+  "tags": [
+   "bullet-games",
+   "destruction-games",
+   "addictive-games",
+   "smash-games",
+   "1-player-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/5bb03b2b0a1e492a9e10ed602464951c?width=448",
+   "https://static.playgama.com/p-img/pg/icon/6de5c3f1894245cc9534aa4dbfc3cea5?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "zh-CN",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "id-ID",
+   "ja-JP",
+   "ko-KR",
+   "pt-BR",
+   "ru-RU",
+   "tr-TR"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/block-shooter-shoot-the-blocks?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "125772",
+  "slug": "bandana-blitz",
+  "title": "Bandana Blitz",
+  "description": "A fast-paced retro run-and-gun action game inspired by classic arcade shooters. Fight through a long campaign packed with enemy squads, vehicles, dangerous environments and massive bosses. Rescue captives, destroy enemy supplies, complete special objectives, unlock weapons, upgrade your soldier and master tactical modules. Explore changing battlefields, take on daily challenges and boss hunts, and build your perfect combat loadout.",
+  "howToPlayText": "Fight through each operation and complete its objective to reach extraction. Move, jump, shoot, throw grenades, rescue captives and destroy enemy forces. Some missions require you to defend positions, collect intelligence, destroy supplies or defeat a boss. Checkpoints save your progress during longer operations.\nKeyboard: WASD or Arrow Keys — move and aim; X or J — fire; Z, K or Space — jump; C or L — grenade; E — tactical module; Esc or P — pause.\nMobile: use the on-screen joystick or directional buttons to move and aim. Use the on-screen buttons to fire, jump, throw grenades and activate your tactical module. Touch controls work in both portrait and landscape orientation.",
+  "gameURL": "https://playgama.com/export/game/bandana-blitz?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "arcade",
+   "adventure",
+   "shooting",
+   "platform",
+   "retro",
+   "war"
+  ],
+  "tags": [
+   "games-for-pc",
+   "2d-games",
+   "bullet-games",
+   "1-player-games",
+   "2d-shooter",
+   "military-shooter",
+   "action-adventure",
+   "fast-paced-action"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/bandana-blitz/big_preview/7f5274b37756457988023b33917243c0?width=448",
+   "https://static.playgama.com/p-img/pg/bandana-blitz/icon/5170ef7381b2487ba23f26595cefbd79?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "az-AZ",
+   "zh-CN",
+   "de-DE",
+   "nl-NL",
+   "es-ES",
+   "fr-FR",
+   "hi-IN",
+   "id-ID",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "kk-KZ",
+   "pl-PL",
+   "pt-PT",
+   "ru-RU",
+   "th-TH",
+   "tr-TR",
+   "uk-UA",
+   "uz-UZ",
+   "vi-VN"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "Yes",
+  "embed": "<iframe src='https://playgama.com/export/game/bandana-blitz?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "124354",
+  "slug": "number-shooter-ball-blast",
+  "title": "Number Shooter: Ball Blast",
+  "description": "Number Shooter is an endless arcade shooter built around one idea: the number on the ball IS your score.\n\nNumbered balls slide in from the walls and bounce around while your cannon fires nonstop. Every hit chips\ntheir number down, and when it reaches zero the ball bursts into two smaller ones — so a single big ball\ncascades into a screen full of targets. You never clear a level; the waves just keep coming and getting harder.\n\nBetween shots you grab drops that raise your fire rate and damage mid-run, and the coins you collect buy\npermanent upgrades, 15 ball themes and 10 cannons that carry over to your next run.",
+  "howToPlayText": "Goal: survive as long as you can and score as high as you can. There is no finish line — waves keep coming\nand the numbers keep growing. Your run ends the moment a ball touches your cannon.\n\nControls\n- Hold the mouse button (or keep your finger on the screen) to play. Release to pause.\n- Move the cannon: drag left and right, or use the Arrow keys (← →) or A / D.\n- The cannon fires by itself, so aiming is all about where you stand.\n\nTips\n- Score = the damage you deal. Chipping a big number down earns you every point of it, so you do not have to\n  land the final hit to be rewarded.\n- Catch the drops that fall from broken balls: ⚡ raises fire rate, 🔥 raises damage, and $ is coins.\n- Special items come from the first ball of a wave — multi shot, shield, slow and magnet.\n- Every wave showers bonus coins, and every 5th wave pays out a lot more.\n- A shield blocks one hit. Without it, one touch ends the run.\n- Spend coins in the Shop on permanent upgrades (fire rate, attack, item duration) — those stay forever.",
+  "gameURL": "https://playgama.com/export/game/number-shooter-ball-blast?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "arcade",
+   "bubble-shooter",
+   "shooting",
+   "number",
+   "ball"
+  ],
+  "tags": [
+   "endless-games",
+   "1-player-games",
+   "shoot-em-up-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/number-shooter-ball-blast/big_preview/29d815a00a484829aaf2ad10c3b61d65?width=448",
+   "https://static.playgama.com/p-img/pg/number-shooter-ball-blast/icon/a54e9147f9d148319f65fff11bb90215?width=448"
+  ],
+  "supportedLanguages": [
+   "ar-EG",
+   "zh-CN",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "id-ID",
+   "ja-JP",
+   "ko-KR",
+   "pt-PT",
+   "th-TH",
+   "tr-TR",
+   "vi-VN"
+  ],
+  "screenOrientation": {
+   "horizontal": false,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/number-shooter-ball-blast?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "127537",
+  "slug": "space-worm",
+  "title": "Space Worm",
+  "description": "Space Worm is an arcade survivor where you guide a growing, turret-covered worm through enemy swarms. Level up to add turrets and modules, collect relics, and explore four space arenas with bosses. Earn Soul Shards to improve your permanent Worm Cortex and survive longer in future runs. Defeat the final boss to continue in endless survival.",
+  "howToPlayText": "The worm moves automatically. Use A/D or the left/right arrow keys to turn, move the mouse to aim and steer, or drag the floating joystick on a touchscreen. Defeat enemies, collect experience and gold, and choose upgrades and relics. Enter pauses or resumes; Tab opens the map.",
+  "gameURL": "https://playgama.com/export/game/space-worm?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "arcade",
+   "skill",
+   "shooting",
+   "snake",
+   "survival",
+   "space"
+  ],
+  "tags": [
+   "2d-games",
+   "endless-games",
+   "arena-games",
+   "collecting-games",
+   "1-player-games",
+   "roguelike-games",
+   "horde-survival-games",
+   "space-shooter",
+   "fast-paced-action"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/space-worm/big_preview/4cd6f7451e85486b8b6e6972b101fcbf?width=448",
+   "https://static.playgama.com/p-img/pg/space-worm/icon/46477ec39caf42e987849abae0e0d71e?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "pt-BR",
+   "es-ES",
+   "fr-FR",
+   "de-DE",
+   "it-IT",
+   "tr-TR",
+   "ru-RU",
+   "ar-EG",
+   "hi-IN",
+   "id-ID",
+   "ja-JP",
+   "zh-CN",
+   "ko-KR"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": true
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/space-worm?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "126170",
+  "slug": "steal-a-bird",
+  "title": "Steal a Bird",
+  "description": "Customize skins and bases while stealing birds from other players in the 3D world. Join friends in this free multiplayer game with friends and become the king!",
+  "howToPlayText": "Movement\nW A S D : Move around\n↑ ← ↓ → : Move around (arrow keys)\nSpace : Jump\nU : Swing\nP : Toggle first/third person camera\nM : Teleport to your base\n\nShop & Birds\nH : Buy nearest bird\nX : Sell nearby bird\n\nMenus & Panels\nT : Open chat\nE : Open emotes panel\nG : Open leaderboard\nI : Open skin shop\nO : Open settings\nR : Open rebirth panel\nJ : Open daily spin / rewards\nV : Invite friends\nK : Open Discord\nL : Leave lobby\nEsc : Unlock mouse\nClick empty space : Close open menus\nClose button : Close open menus",
+  "gameURL": "https://playgama.com/export/game/steal-a-bird?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "adventure",
+   "3d",
+   "multiplayer",
+   "obby",
+   "pvp"
+  ],
+  "tags": [
+   "customization-games",
+   "competitive-games",
+   "arena-games",
+   "collecting-games",
+   "bird-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/878d5b0dbc614fc7a1136b2dce24beaa?width=448",
+   "https://static.playgama.com/p-img/pg/icon/a1fde8501c93484192426bcee1cd3966?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "zh-CN",
+   "de-DE",
+   "nl-NL",
+   "fr-FR",
+   "hi-IN",
+   "id-ID",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "pl-PL",
+   "pt-PT",
+   "ru-RU",
+   "th-TH",
+   "tr-TR",
+   "uk-UA",
+   "vi-VN"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/steal-a-bird?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "127103",
+  "slug": "hatch-or-steal-online",
+  "title": "Hatch or Steal: Online",
+  "description": "Buy eggs, hatch or steal cute pets and build the richest farm in Hatch or Steal: Online! Play with up to 6 players or invite friends to a private room with a link.\nDiscover 40+ pets from 8 egg rarities and earn money even while you're away. Steal pets from players and NPCs, lock your farm and chase thieves with your club!\nFeeling brave? Enter the portal to the dragon’s lair, overcome obstacles and steal a rare egg!\nUpgrade your farm, train your speed and rebirth for permanent bonuses. Customize your look with outfits, wings and trails, enjoy daily rewards and return anytime with automatic progress saving.",
+  "howToPlayText": "Keyboard and mouse:\n- TAB - lock or on coursor\n- WASD / Arrow keys - move\n- Space - jump\n- E - action: buy an egg, pick up, place, steal\n- G - drop what you carry\n- 1 - take out the club, Left mouse button - hit\n- Hold Right mouse button - rotate the camera, Mouse wheel - zoom\n- M - outfits, B - emotes\n- Enter - chat, Esc - close a window\n- H - show or hide the controls\n\nMobile:\n- Joystick on the left - move\n- Swipe on the right side - rotate the camera, pinch - zoom\n- On-screen buttons - jump, action and drop\n- Tap the club slot at the bottom to use the club",
+  "gameURL": "https://playgama.com/export/game/hatch-or-steal-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action",
+   "arcade",
+   "skill",
+   "funny",
+   "multiplayer",
+   "mouse",
+   "obby"
+  ],
+  "tags": [
+   "customization-games",
+   "casual-games",
+   "addictive-games",
+   "pet-games",
+   "obstacles-games",
+   "competitive-games",
+   "collecting-games",
+   "1-player-games",
+   "incremental-games",
+   "action-adventure"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/hatch-or-steal-online/big_preview/c878632e8cfb44b79a78a6d6dc8c9f3f?width=448",
+   "https://static.playgama.com/p-img/pg/hatch-or-steal-online/icon/cab80f0729384d63a07a82f8ee707ceb?width=448"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "ru-RU",
+   "tr-TR"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/hatch-or-steal-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ }
+]

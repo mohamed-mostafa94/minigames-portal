@@ -11,17 +11,17 @@
   "two-player"
  ],
  "counts": {
-  "available": 14,
-  "controls-unverified-by-tooling": 2,
-  "published": 513,
-  "rejected": 16
+  "published": 516,
+  "rejected": 16,
+  "available": 23,
+  "controls-unverified-by-tooling": 2
  },
  "games": [
   {
-   "slug": "brainrot-baseball-home-run-flight",
-   "title": "Brainrot Baseball: Home Run Flight",
-   "category": "sports",
-   "status": "touch-verified",
+   "slug": "1-zombie-survival",
+   "title": "+1 Zombie Survival",
+   "category": "action",
+   "status": "available",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": null,
@@ -30,14 +30,49 @@
    "published_at": null,
    "reason": null,
    "note": null,
-   "provider_id": "95102",
-   "embed": "https://html5.gamemonetize.co/bbtn8l7gnfcx9fhixn0viovvxnvbc1at/"
+   "provider_id": "126970",
+   "embed": "https://playgama.com/export/game/1-zombie-survival?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
+  },
+  {
+   "slug": "bandana-blitz",
+   "title": "Bandana Blitz",
+   "category": "action",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "125772",
+   "embed": "https://playgama.com/export/game/bandana-blitz?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
+  },
+  {
+   "slug": "block-shooter-shoot-the-blocks",
+   "title": "Shoot The Blocks",
+   "category": "action",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "124114",
+   "embed": "https://playgama.com/export/game/block-shooter-shoot-the-blocks?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
   },
   {
    "slug": "bus-expedition-offroad-simulator",
    "title": "Bus Expedition Offroad  Simulator",
    "category": "action",
-   "status": "desktop-verified-touch-unverified",
+   "status": "available",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": null,
@@ -47,13 +82,14 @@
    "reason": null,
    "note": null,
    "provider_id": "94359",
-   "embed": "https://html5.gamemonetize.co/svqc6ts9vzvdfz0p9fllya67bwfm175e/"
+   "embed": "https://html5.gamemonetize.co/svqc6ts9vzvdfz0p9fllya67bwfm175e/",
+   "source": "gamemonetize"
   },
   {
    "slug": "car-parking-parkverse",
    "title": "Car Parking: ParkVerse",
    "category": "racing",
-   "status": "unverified",
+   "status": "available",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": null,
@@ -63,29 +99,14 @@
    "reason": null,
    "note": null,
    "provider_id": "96789",
-   "embed": "https://html5.gamemonetize.co/qgl6l10121ydiwvsjdrxa6tmy93yn2xn/"
+   "embed": "https://html5.gamemonetize.co/qgl6l10121ydiwvsjdrxa6tmy93yn2xn/",
+   "source": "gamemonetize"
   },
   {
-   "slug": "car-ramp-3d",
-   "title": "Car Ramp 3D",
-   "category": "racing",
-   "status": "touch-verified",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "96831",
-   "embed": "https://html5.gamemonetize.co/8uoyqyd0emp4bw6a0koue542dwtokbaa/"
-  },
-  {
-   "slug": "chick-escape",
-   "title": "Chick Escape",
+   "slug": "crown-guard",
+   "title": "Crown Guard",
    "category": "action",
-   "status": "touch-verified",
+   "status": "available",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": null,
@@ -94,14 +115,83 @@
    "published_at": null,
    "reason": null,
    "note": null,
-   "provider_id": "96829",
-   "embed": "https://html5.gamemonetize.co/mij5mql7zxo6fewnnvjb2to2ho7dpg5c/"
+   "provider_id": "126053",
+   "embed": "https://playgama.com/export/game/crown-guard?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
+  },
+  {
+   "slug": "dummy-archers",
+   "title": "Dummy Archers",
+   "category": "two-player",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "150677",
+   "embed": "https://playgama.com/export/game/dummy-archers?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
+  },
+  {
+   "slug": "echolocation-shooter",
+   "title": "Echolocation Shooter",
+   "category": "action",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "112451",
+   "embed": "https://playgama.com/export/game/echolocation-shooter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
+  },
+  {
+   "slug": "emberwing-skies-of-the-undead",
+   "title": "Emberwing: Skies of the Undead",
+   "category": "action",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "127957",
+   "embed": "https://playgama.com/export/game/emberwing-skies-of-the-undead?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
+  },
+  {
+   "slug": "hatch-or-steal-online",
+   "title": "Hatch or Steal: Online",
+   "category": "action",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "127103",
+   "embed": "https://playgama.com/export/game/hatch-or-steal-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
   },
   {
    "slug": "idle-dig-gold",
    "title": "Idle Dig Gold",
    "category": "arcade",
-   "status": "unverified",
+   "status": "available",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": "2026-12-14T14:49:00+02:00",
@@ -111,13 +201,14 @@
    "reason": "unverified: the drag the game itself asks for moved nothing in the embed; about 60 s to the play screen, ~20 s of it a pre-roll ad",
    "note": "The tutorial asks the player to drag the worker onto the rocks. The tester did exactly that and the scene did not change, so the controls are not just unverified - there is a signal they do not respond inside the embed. One clean retest decides: if the drag still does nothing, this is rejected for unresponsive controls, not published. There is no publisher page for this game, so the name has to come from the in-game logo before any H1 is written.",
    "provider_id": "94609",
-   "embed": "https://html5.gamemonetize.co/xs89j6q8vc1m2eqm7tkb63qn4ptg3cjr/"
+   "embed": "https://html5.gamemonetize.co/xs89j6q8vc1m2eqm7tkb63qn4ptg3cjr/",
+   "source": "gamemonetize"
   },
   {
    "slug": "light-heist-laser-lab",
    "title": "Light Heist: Laser Lab",
    "category": "puzzle",
-   "status": "unverified",
+   "status": "available",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": null,
@@ -127,13 +218,14 @@
    "reason": null,
    "note": null,
    "provider_id": "94131",
-   "embed": "https://html5.gamemonetize.co/xmsanq03dlcckj3sqa9i6t1a08udrfqk/"
+   "embed": "https://html5.gamemonetize.co/xmsanq03dlcckj3sqa9i6t1a08udrfqk/",
+   "source": "gamemonetize"
   },
   {
    "slug": "liquid-sort-loop-puzzle",
    "title": "Liquid Sort Loop Puzzle",
    "category": "puzzle",
-   "status": "unverified",
+   "status": "available",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": null,
@@ -143,13 +235,65 @@
    "reason": null,
    "note": null,
    "provider_id": "94314",
-   "embed": "https://html5.gamemonetize.co/lp90c9pvy5hevxosrahge3ex6cxdd4j6/"
+   "embed": "https://html5.gamemonetize.co/lp90c9pvy5hevxosrahge3ex6cxdd4j6/",
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "number-shooter-ball-blast",
+   "title": "Number Shooter: Ball Blast",
+   "category": "action",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "124354",
+   "embed": "https://playgama.com/export/game/number-shooter-ball-blast?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
+  },
+  {
+   "slug": "soccerlat-3d-football-online",
+   "title": "SoccerLat: 3D Football Online",
+   "category": "action",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "126158",
+   "embed": "https://playgama.com/export/game/soccerlat-3d-football-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
+  },
+  {
+   "slug": "space-worm",
+   "title": "Space Worm",
+   "category": "action",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "127537",
+   "embed": "https://playgama.com/export/game/space-worm?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
   },
   {
    "slug": "speedline-racer",
    "title": "Speedline Racer",
    "category": "action",
-   "status": "unverified",
+   "status": "available",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": null,
@@ -159,13 +303,31 @@
    "reason": null,
    "note": null,
    "provider_id": "93970",
-   "embed": "https://html5.gamemonetize.co/6rbvhza5qs42mcjajm84q6neva63vzmw/"
+   "embed": "https://html5.gamemonetize.co/6rbvhza5qs42mcjajm84q6neva63vzmw/",
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "steal-a-bird",
+   "title": "Steal a Bird",
+   "category": "action",
+   "status": "available",
+   "assigned_to": null,
+   "assigned_at": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "provider_id": "126170",
+   "embed": "https://playgama.com/export/game/steal-a-bird?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+   "source": "playgama"
   },
   {
    "slug": "traffic-tuners",
    "title": "Traffic Tuners",
    "category": "racing",
-   "status": "desktop-verified-touch-unverified",
+   "status": "available",
    "assigned_to": null,
    "assigned_at": null,
    "tested_at": null,
@@ -175,7 +337,8 @@
    "reason": null,
    "note": null,
    "provider_id": "96823",
-   "embed": "https://html5.gamemonetize.co/iisu1u5h78nrg3t6ep756sl3i6slnlyw/"
+   "embed": "https://html5.gamemonetize.co/iisu1u5h78nrg3t6ep756sl3i6slnlyw/",
+   "source": "gamemonetize"
   },
   {
    "slug": "twin-towers-stick-siege",
@@ -191,7 +354,8 @@
    "reason": null,
    "note": null,
    "provider_id": "96155",
-   "embed": "https://html5.gamemonetize.co/oblsft1jokwimujp52wky583us9wp0dn/"
+   "embed": "https://html5.gamemonetize.co/oblsft1jokwimujp52wky583us9wp0dn/",
+   "source": "gamemonetize"
   },
   {
    "slug": "viper-olith",
@@ -207,7 +371,8 @@
    "reason": null,
    "note": null,
    "provider_id": "92861",
-   "embed": "https://html5.gamemonetize.co/64cosd40hqlrlzb4zdc9qcgdzpxbg3p0/"
+   "embed": "https://html5.gamemonetize.co/64cosd40hqlrlzb4zdc9qcgdzpxbg3p0/",
+   "source": "gamemonetize"
   },
   {
    "slug": "war-tank-strategy-game",
@@ -223,7 +388,8 @@
    "reason": "unverified: will not be published",
    "note": null,
    "provider_id": "pi8d420dgd3gin6po7ftf2a31o08eai3",
-   "embed": "https://html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3/"
+   "embed": "https://html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3/",
+   "source": "sent by main 14 Dec 2026; embed verified to serve the game"
   },
   {
    "slug": "zombie-drop-2",
@@ -239,7 +405,8 @@
    "reason": null,
    "note": null,
    "provider_id": "92434",
-   "embed": "https://html5.gamemonetize.co/1vw7b9870yqbvqlay8ul0jvidy9gf25w/"
+   "embed": "https://html5.gamemonetize.co/1vw7b9870yqbvqlay8ul0jvidy9gf25w/",
+   "source": "gamemonetize"
   },
   {
    "slug": "color-block-jam-3d",
@@ -255,7 +422,8 @@
    "reason": null,
    "note": "Tester report: playable, Level 1 reached in about 40 s including a ~15 s pre-roll; a drag moved and removed the red horizontal block; one pre-roll ad only; publisher instructions say mouse click or tap. Name on the publisher page is \"ColorBlockJam\", the feed says \"Color Block Jam 3D\" - the page must carry the publisher name. 2026-12-14: our tooling cannot control the game - taps, drags and key presses on a 800x600 frame changed nothing - so control stays unverified by tools. This is not a game defect; an earlier tester session did move and remove a red block. Frames to come from the tester.",
    "provider_id": "90132",
-   "embed": "https://html5.gamemonetize.co/v2e8sff6u1n25egw59s8b2a1ziexd4f4/"
+   "embed": "https://html5.gamemonetize.co/v2e8sff6u1n25egw59s8b2a1ziexd4f4/",
+   "source": "gamemonetize"
   },
   {
    "slug": "gorilla-camp-chaos",
@@ -271,71 +439,8 @@
    "reason": null,
    "note": "Tester report: playable, the play area and a death/revive screen came up in about 45 s after one pre-roll ad. The control list is the publisher page's claim (WASD or arrows, click-drag joystick, Q tantrum, E banana, Esc/Space pause, touch drag) and the tester did not exercise it, so it stays unconfirmed here. The game killed the player within 45 s: the page must not call it easy. 2026-12-14 (second session): the tester could not get past the \"Continue unfinished battle\" modal, so our tooling cannot control this Unity canvas either. Control stays unverified by tools; this is not a game defect.",
    "provider_id": "94390",
-   "embed": "https://html5.gamemonetize.co/r2vyepi3hnt86wvs2tj6tclac50r6ieo/"
-  },
-  {
-   "slug": "paintball-squad",
-   "title": "Paintball Squad",
-   "category": "shooting",
-   "status": "desktop-only-mobile-unverified",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T15:26:00+02:00",
-   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
-   "input": "mouse|keyboard",
-   "published_at": null,
-   "reason": "mobile unverified: 375x812 asks for landscape; 812x375 stuck on the welcome screen 140 s; mouse+keyboard only (Main, 14 Dec 2026)",
-   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "provider_id": "92161",
-   "embed": "https://html5.gamemonetize.co/n58bjvre382iyn3bh1o5y0a67wnmgbdo/"
-  },
-  {
-   "slug": "rainbow-mower",
-   "title": "Rainbow Mower",
-   "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T15:26:00+02:00",
-   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": "Verification report 2026-12-14. Playable: progress went from 0% to 5%, blocks 4/108. Controls: drag to steer (WASD to move, drag to steer on touch). Ads: one after Play, about 20 s, with Skip. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "provider_id": "96702",
-   "embed": "https://html5.gamemonetize.co/qerdsyubn86lzr29n7x68bsmhlj7ujk0/"
-  },
-  {
-   "slug": "reef-reveal",
-   "title": "Reef Reveal",
-   "category": "action",
-   "status": "published",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T15:26:00+02:00",
-   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": "Verification report 2026-12-14. Playable: dragging on the glass took progress from 0% to 10%. Controls: drag plus the Find dirt and Brush buttons. Ads: none in the first 45 s. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "provider_id": "96222",
-   "embed": "https://html5.gamemonetize.co/5gbee5wnmj7t198ruv2gimggr2u2kx0j/"
-  },
-  {
-   "slug": "santa-vs-zomby-2",
-   "title": "SANTA VS ZOMBY 2",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": "2026-12-14T15:26:00+02:00",
-   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": "Verification report 2026-12-14. Playable: drag to aim and release launched Santa, and the screen showed LEVEL CLEAR / Shots 2. Controls: drag and drop, no keyboard. Ads: one at the start and one after choosing a level. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "provider_id": "95245",
-   "embed": "https://html5.gamemonetize.co/tfoxmgtn00y6s80m04en70ibufue7h82/"
+   "embed": "https://html5.gamemonetize.co/r2vyepi3hnt86wvs2tj6tclac50r6ieo/",
+   "source": "gamemonetize"
   },
   {
    "slug": "100-doors-escape-puzzle",
@@ -348,7 +453,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "10x10-block-puzzle-classic",
@@ -361,7 +467,8 @@
    "input": null,
    "published_at": "2026-12-05T06:10:01+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "1941-frozen-front",
@@ -374,7 +481,8 @@
    "input": null,
    "published_at": "2026-12-07T22:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "2-player-red-blue-pirates",
@@ -387,7 +495,8 @@
    "input": null,
    "published_at": "2026-12-09T12:15:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "2048",
@@ -400,7 +509,8 @@
    "input": null,
    "published_at": "2026-12-04T02:05:38+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "2048-cube",
@@ -413,7 +523,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "2048-x2-merge-blocks",
@@ -426,7 +537,8 @@
    "input": null,
    "published_at": "2026-12-05T08:02:16+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "4-games-for-2-player",
@@ -439,7 +551,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "8bit-classic-pingpong",
@@ -452,7 +565,8 @@
    "input": null,
    "published_at": "2026-12-09T12:15:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "alex-meets-ally-autumn",
@@ -465,7 +579,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "alien-blocks-online-game",
@@ -478,7 +593,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "alien-bouncing",
@@ -491,7 +607,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "alnaji",
@@ -504,7 +621,8 @@
    "input": null,
    "published_at": "2026-12-10T03:34:10+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "andys-factory",
@@ -517,7 +635,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "animals-party-ball-2-player",
@@ -530,7 +649,8 @@
    "input": null,
    "published_at": "2026-12-14T11:24:27+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "archer-2023",
@@ -543,7 +663,8 @@
    "input": null,
    "published_at": "2026-12-09T00:57:21+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "arkanoid-vs-jack",
@@ -556,7 +677,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "arm-yourself",
@@ -569,7 +691,8 @@
    "input": null,
    "published_at": "2026-12-14T09:21:00+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "arrow-escape-maze-puzzle",
@@ -582,7 +705,8 @@
    "input": null,
    "published_at": "2026-12-07T09:20:09+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "arrow-jam-3d",
@@ -595,7 +719,8 @@
    "input": null,
    "published_at": "2026-12-13T07:42:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "arrow-legacy",
@@ -608,7 +733,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "arrowmiz",
@@ -621,7 +747,8 @@
    "input": null,
    "published_at": "2026-12-10T05:19:21+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "avatar-maker",
@@ -634,7 +761,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "babel-lab",
@@ -647,7 +775,8 @@
    "input": null,
    "published_at": "2026-12-14T11:12:56+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ball-sort-puzzle-game",
@@ -660,7 +789,8 @@
    "input": null,
    "published_at": "2026-12-07T08:47:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "balloon-slicer",
@@ -673,7 +803,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "balls-collect-bounce-and-build",
@@ -686,7 +817,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "basket-champs",
@@ -699,7 +831,8 @@
    "input": null,
    "published_at": "2026-12-05T04:11:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "basketball-stars",
@@ -712,7 +845,8 @@
    "input": null,
    "published_at": "2026-12-04T09:57:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "battle-shot-elite",
@@ -725,7 +859,8 @@
    "input": null,
    "published_at": "2026-12-08T21:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "battle-space",
@@ -738,7 +873,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "battle-space-legacy",
@@ -751,7 +887,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "beach-bowling-3d",
@@ -764,7 +901,8 @@
    "input": null,
    "published_at": "2026-12-05T05:48:06+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "big-donuts-mania",
@@ -777,7 +915,8 @@
    "input": null,
    "published_at": "2026-12-09T01:45:20+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "block-breaker",
@@ -790,7 +929,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "block-puzzle-2026",
@@ -803,7 +943,8 @@
    "input": null,
    "published_at": "2026-12-10T21:42:39+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "blockminer-run",
@@ -816,7 +957,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "blocks",
@@ -829,7 +971,8 @@
    "input": null,
    "published_at": "2026-12-04T02:05:38+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "blocks-arcade",
@@ -842,7 +985,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "blocky-squirrel",
@@ -855,7 +999,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "boca-moca-freelancer",
@@ -868,7 +1013,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bolts-and-nuts",
@@ -881,7 +1027,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bomber-friends",
@@ -894,7 +1041,8 @@
    "input": null,
    "published_at": "2026-12-10T14:57:29+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "boost-balloon",
@@ -907,7 +1055,8 @@
    "input": null,
    "published_at": "2026-12-09T03:12:02+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bouncing-blob",
@@ -920,7 +1069,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bouncing-egg",
@@ -933,7 +1083,8 @@
    "input": null,
    "published_at": "2026-12-09T01:43:31+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bouncy-dunk",
@@ -946,7 +1097,8 @@
    "input": null,
    "published_at": "2026-12-04T10:18:14+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "box-games-jawahir",
@@ -959,7 +1111,8 @@
    "input": null,
    "published_at": "2026-12-11T15:21:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "box-games-sudoku",
@@ -972,7 +1125,8 @@
    "input": null,
    "published_at": "2026-12-11T14:42:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "boxing-hero-punch-champions",
@@ -985,7 +1139,8 @@
    "input": null,
    "published_at": "2026-12-08T21:01:05+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "boxing-stars",
@@ -998,7 +1153,22 @@
    "input": null,
    "published_at": "2026-12-08T20:24:47+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "brainrot-baseball-home-run-flight",
+   "title": "Brainrot Baseball: Home Run Flight",
+   "category": "sports",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "break-ice",
@@ -1011,7 +1181,8 @@
    "input": null,
    "published_at": "2026-12-09T01:07:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "break-the-candy",
@@ -1024,7 +1195,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "breakit",
@@ -1037,7 +1209,8 @@
    "input": null,
    "published_at": "2026-12-06T03:00:02+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "brick-breack-2025",
@@ -1050,7 +1223,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "brick-breaker-classic-arcade-fun",
@@ -1063,7 +1237,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "brick-frenzy",
@@ -1076,7 +1251,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "brick-out-candy-online",
@@ -1089,7 +1265,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bricks-breaker-deluxe",
@@ -1102,7 +1279,8 @@
    "input": null,
    "published_at": "2026-12-06T18:18:35+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "brutal-zombies",
@@ -1115,7 +1293,8 @@
    "input": null,
    "published_at": "2026-12-07T22:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "buba-jumpe",
@@ -1128,7 +1307,8 @@
    "input": null,
    "published_at": "2026-12-06T04:27:33+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bubble-runner",
@@ -1141,7 +1321,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bubble-shooter-pop",
@@ -1154,7 +1335,8 @@
    "input": null,
    "published_at": "2026-12-05T06:18:17+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bubble-up-endless",
@@ -1167,7 +1349,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bullet-toon",
@@ -1180,7 +1363,8 @@
    "input": null,
    "published_at": "2026-12-13T10:17:55+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bus-parking-out",
@@ -1193,7 +1377,8 @@
    "input": null,
    "published_at": "2026-12-05T07:37:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "bushman-bamboo",
@@ -1206,7 +1391,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "candy-blocks-game",
@@ -1219,7 +1405,8 @@
    "input": null,
    "published_at": "2026-12-13T08:09:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "candy-bounce",
@@ -1232,7 +1419,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "candy-buff",
@@ -1245,7 +1433,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "captain-space",
@@ -1258,7 +1447,22 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "car-ramp-3d",
+   "title": "Car Ramp 3D",
+   "category": "racing",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cartoon-flight",
@@ -1271,7 +1475,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cartoon-pimple-pop",
@@ -1284,7 +1489,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "castel-war-3d",
@@ -1297,7 +1503,8 @@
    "input": null,
    "published_at": "2026-12-09T01:13:44+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cat-clicker",
@@ -1310,7 +1517,8 @@
    "input": null,
    "published_at": "2026-12-07T22:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cat-drop",
@@ -1323,7 +1531,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cerkio",
@@ -1336,7 +1545,8 @@
    "input": null,
    "published_at": "2026-12-09T01:33:10+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "chasinghunters",
@@ -1349,7 +1559,8 @@
    "input": null,
    "published_at": "2026-12-09T03:25:43+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "checkers-legend",
@@ -1362,7 +1573,22 @@
    "input": null,
    "published_at": "2026-12-04T22:01:26+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "chick-escape",
+   "title": "Chick Escape",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "chief-joust",
@@ -1375,7 +1601,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "choosethecolor",
@@ -1388,7 +1615,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "christmas-block-collapse",
@@ -1401,7 +1629,8 @@
    "input": null,
    "published_at": "2026-12-14T02:03:24+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "christmas-candy-cane",
@@ -1414,7 +1643,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "christmas-fishing",
@@ -1427,7 +1657,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "circle-fish",
@@ -1440,7 +1671,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "class-run",
@@ -1453,7 +1685,8 @@
    "input": null,
    "published_at": "2026-12-13T08:18:38+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "clock-head",
@@ -1466,7 +1699,8 @@
    "input": null,
    "published_at": "2026-12-13T08:09:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "coin-merge-machine",
@@ -1479,7 +1713,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "colony-flow",
@@ -1492,7 +1727,8 @@
    "input": null,
    "published_at": "2026-12-07T03:37:40+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "color-blast",
@@ -1505,7 +1741,8 @@
    "input": null,
    "published_at": "2026-12-05T06:18:17+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "color-blocks",
@@ -1518,7 +1755,8 @@
    "input": null,
    "published_at": "2026-12-06T21:33:01+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "color-bouncer-puzzle",
@@ -1531,7 +1769,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "color-pumpkin-match",
@@ -1544,7 +1783,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "color-tower",
@@ -1557,7 +1797,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "colored-water-and-pin",
@@ -1570,7 +1811,8 @@
    "input": null,
    "published_at": "2026-12-06T05:28:14+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "colors-maze",
@@ -1583,7 +1825,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "combat-landing",
@@ -1596,7 +1839,8 @@
    "input": null,
    "published_at": "2026-12-08T21:43:08+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "commando-force-2",
@@ -1609,7 +1853,8 @@
    "input": null,
    "published_at": "2026-12-09T01:23:25+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "connect-3",
@@ -1622,7 +1867,8 @@
    "input": null,
    "published_at": "2026-12-06T21:33:01+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "construction-simulator",
@@ -1635,7 +1881,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "corsa-park",
@@ -1648,7 +1895,8 @@
    "input": null,
    "published_at": "2026-12-13T09:10:28+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "counter-stickman",
@@ -1661,7 +1909,8 @@
    "input": null,
    "published_at": "2026-12-08T22:19:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "counter-vs-terrorist-strike",
@@ -1674,7 +1923,8 @@
    "input": null,
    "published_at": "2026-12-10T03:10:31+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "crazy-gravity",
@@ -1687,7 +1937,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "crazy-knife",
@@ -1700,7 +1951,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "crazy-office-fight-punch-the-boss",
@@ -1713,7 +1965,8 @@
    "input": null,
    "published_at": "2026-12-14T09:36:54+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "crime-detective-spot-differencs",
@@ -1726,7 +1979,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "crowd-enhance",
@@ -1739,7 +1993,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cubica",
@@ -1752,7 +2007,8 @@
    "input": null,
    "published_at": "2026-12-07T08:47:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "curve-free-kick",
@@ -1765,7 +2021,8 @@
    "input": null,
    "published_at": "2026-12-11T12:45:09+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cut-the-rope",
@@ -1778,7 +2035,8 @@
    "input": null,
    "published_at": "2026-12-04T09:57:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cut-the-rope-experiments",
@@ -1791,7 +2049,8 @@
    "input": null,
    "published_at": "2026-12-04T09:57:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cut-the-rope-magic",
@@ -1804,7 +2063,8 @@
    "input": null,
    "published_at": "2026-12-04T10:18:14+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "cycle-extreme",
@@ -1817,7 +2077,8 @@
    "input": null,
    "published_at": "2026-12-10T17:43:23+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "daruma-matching",
@@ -1830,7 +2091,8 @@
    "input": null,
    "published_at": "2026-12-06T01:41:36+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "dash-heroes-labyrinth",
@@ -1843,7 +2105,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "dd-blocky",
@@ -1856,7 +2119,8 @@
    "input": null,
    "published_at": "2026-12-04T22:01:26+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "defend-the-castle",
@@ -1869,7 +2133,8 @@
    "input": null,
    "published_at": "2026-12-09T00:27:55+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "desert-block-puzzle",
@@ -1882,7 +2147,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "dinosaurs-vs-asteroids",
@@ -1895,7 +2161,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "dispatch-panic",
@@ -1908,7 +2175,8 @@
    "input": null,
    "published_at": "2026-12-06T03:00:02+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "dodge-the-bull",
@@ -1921,7 +2189,8 @@
    "input": null,
    "published_at": "2026-12-09T03:18:03+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "don-t-drop-the-cup",
@@ -1934,7 +2203,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "don-t-press-it",
@@ -1947,7 +2217,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "don-t-spill-the-water",
@@ -1960,7 +2231,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "dot-link-puzzle-game-connect-the-dots",
@@ -1973,7 +2245,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "dots-and-boxes-deluxe",
@@ -1986,7 +2259,8 @@
    "input": null,
    "published_at": "2026-12-09T12:15:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "drag-racing-club",
@@ -1999,7 +2273,8 @@
    "input": null,
    "published_at": "2026-12-04T10:18:14+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "draw-save-puzzle",
@@ -2012,7 +2287,8 @@
    "input": null,
    "published_at": "2026-12-06T07:42:41+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "draw-the-bridge",
@@ -2025,7 +2301,8 @@
    "input": null,
    "published_at": "2026-12-13T07:38:04+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "draw-the-bridge-2",
@@ -2038,7 +2315,8 @@
    "input": null,
    "published_at": null,
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "draw-the-path-puzzle",
@@ -2051,7 +2329,8 @@
    "input": null,
    "published_at": "2026-12-07T10:19:42+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "draw-to-home-draw-the-line",
@@ -2064,7 +2343,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "drift-avenue",
@@ -2077,7 +2357,8 @@
    "input": null,
    "published_at": "2026-12-13T09:53:07+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "drop-planets",
@@ -2090,7 +2371,8 @@
    "input": null,
    "published_at": "2026-12-04T22:30:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "drop-the-number-merge-game",
@@ -2103,7 +2385,8 @@
    "input": null,
    "published_at": "2026-12-05T06:07:27+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "droppy-world",
@@ -2116,7 +2399,8 @@
    "input": null,
    "published_at": "2026-12-13T07:52:14+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "drunken-duel",
@@ -2129,7 +2413,8 @@
    "input": null,
    "published_at": "2026-12-09T00:48:09+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "duck-escape",
@@ -2142,7 +2427,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "duckling-rush-io",
@@ -2155,7 +2441,8 @@
    "input": null,
    "published_at": "2026-12-07T05:57:45+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "eatable-fishes",
@@ -2168,7 +2455,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "epic-duck",
@@ -2181,7 +2469,8 @@
    "input": null,
    "published_at": "2026-12-06T01:41:36+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "epic-gaul",
@@ -2194,7 +2483,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "erase-the-extra-part",
@@ -2207,7 +2497,8 @@
    "input": null,
    "published_at": "2026-12-07T05:55:16+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "escape-the-temple",
@@ -2220,7 +2511,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "escape-tunnle-room",
@@ -2233,7 +2525,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "everything-forge",
@@ -2246,7 +2539,8 @@
    "input": null,
    "published_at": "2026-12-06T01:24:21+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "evil-invader",
@@ -2259,7 +2553,8 @@
    "input": null,
    "published_at": "2026-12-09T03:21:02+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "exit-puzzle",
@@ -2272,7 +2567,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "explainable-minesweeper",
@@ -2285,7 +2581,8 @@
    "input": null,
    "published_at": "2026-12-07T07:17:01+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fail-run-online",
@@ -2298,7 +2595,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "faily-skater",
@@ -2311,7 +2609,8 @@
    "input": null,
    "published_at": "2026-12-06T21:26:22+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fall-pumpkin",
@@ -2324,7 +2623,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "falling-blocks-2048",
@@ -2337,7 +2637,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "falling-fruits",
@@ -2350,7 +2651,8 @@
    "input": null,
    "published_at": "2026-12-07T10:52:29+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fast-finders-io",
@@ -2363,7 +2665,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fidget-spinner-mania",
@@ -2376,7 +2679,8 @@
    "input": null,
    "published_at": "2026-12-04T22:13:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fire-and-water-stickman",
@@ -2389,7 +2693,8 @@
    "input": null,
    "published_at": "2026-12-09T12:15:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fireball-vs-ice-cream",
@@ -2402,7 +2707,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fireboy-and-watergirl-online",
@@ -2415,7 +2721,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fish-evolution1",
@@ -2428,7 +2735,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fish-rain",
@@ -2441,7 +2749,8 @@
    "input": null,
    "published_at": "2026-12-10T17:45:35+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fit-cats",
@@ -2454,7 +2763,8 @@
    "input": null,
    "published_at": "2026-12-05T06:07:27+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "flappy-blob",
@@ -2467,7 +2777,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "flight-in-rain",
@@ -2480,7 +2791,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "flip-bird-online-game",
@@ -2493,7 +2805,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "flip-match",
@@ -2506,7 +2819,8 @@
    "input": null,
    "published_at": "2026-12-04T22:44:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "flip-trickster-parkour-simulator",
@@ -2519,7 +2833,8 @@
    "input": null,
    "published_at": "2026-12-07T22:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "floppy-paper",
@@ -2532,7 +2847,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fluffy-rush",
@@ -2545,7 +2861,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fly-arcade",
@@ -2558,7 +2875,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "flying-bat",
@@ -2571,7 +2889,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "flying-triangle",
@@ -2584,7 +2903,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "foot-chinko",
@@ -2597,7 +2917,8 @@
    "input": null,
    "published_at": "2026-12-05T04:30:42+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "football-heads",
@@ -2610,7 +2931,8 @@
    "input": null,
    "published_at": "2026-12-04T22:01:26+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "football-masters",
@@ -2623,7 +2945,8 @@
    "input": null,
    "published_at": "2026-12-04T09:57:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "football-panda",
@@ -2636,7 +2959,8 @@
    "input": null,
    "published_at": "2026-12-06T06:16:47+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fps-sniper-shooting",
@@ -2649,7 +2973,8 @@
    "input": null,
    "published_at": "2026-12-09T01:27:08+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fractal-combat-x",
@@ -2662,7 +2987,8 @@
    "input": null,
    "published_at": "2026-12-08T22:19:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "frontline-assault",
@@ -2675,7 +3001,8 @@
    "input": null,
    "published_at": "2026-12-08T21:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fruit-chef",
@@ -2688,7 +3015,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fruit-merge-pro",
@@ -2701,7 +3029,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fruit-merge-reloaded",
@@ -2714,7 +3043,8 @@
    "input": null,
    "published_at": "2026-12-07T06:19:44+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "fruitmaster",
@@ -2727,7 +3057,8 @@
    "input": null,
    "published_at": "2026-12-09T02:07:24+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "galactic-pixel-storm",
@@ -2740,7 +3071,8 @@
    "input": null,
    "published_at": "2026-12-09T03:28:25+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "galaxy-bricks-breaker",
@@ -2753,7 +3085,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "galaxy-bricks-neon-brick-breaker",
@@ -2766,7 +3099,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "galaxy-challenge",
@@ -2779,7 +3113,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "galaxy-wars",
@@ -2792,7 +3127,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "gelatino",
@@ -2805,7 +3141,8 @@
    "input": null,
    "published_at": "2026-12-09T01:02:55+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "gemcrafter",
@@ -2818,7 +3155,8 @@
    "input": null,
    "published_at": "2026-12-07T07:17:01+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "geom-etrys",
@@ -2831,7 +3169,8 @@
    "input": null,
    "published_at": "2026-12-09T03:21:02+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "geometry-maze-maps",
@@ -2844,7 +3183,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "gerrymandering-master",
@@ -2857,7 +3197,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "get-10",
@@ -2870,7 +3211,8 @@
    "input": null,
    "published_at": "2026-12-06T17:58:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ghost-float",
@@ -2883,7 +3225,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "glass-quest",
@@ -2896,7 +3239,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "go-chicken-go",
@@ -2909,7 +3253,8 @@
    "input": null,
    "published_at": "2026-12-04T22:13:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "gold-miner",
@@ -2922,7 +3267,8 @@
    "input": null,
    "published_at": "2026-12-06T17:13:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "golf-orbit",
@@ -2935,7 +3281,8 @@
    "input": null,
    "published_at": "2026-12-08T21:46:35+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "good-flower-master",
@@ -2948,7 +3295,8 @@
    "input": null,
    "published_at": "2026-12-07T08:47:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "goods-sort-puzzle",
@@ -2961,7 +3309,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "grass-cutting-puzzle",
@@ -2975,7 +3324,7 @@
    "published_at": "2026-12-13T08:09:58+02:00",
    "reason": null,
    "note": null,
-   "noindex_hold": true
+   "source": "gamemonetize"
   },
   {
    "slug": "gravity-merge",
@@ -2988,7 +3337,8 @@
    "input": null,
    "published_at": "2026-12-06T01:03:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "green-slaughter",
@@ -3001,7 +3351,8 @@
    "input": null,
    "published_at": "2026-12-09T00:59:39+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "grim-spell",
@@ -3014,7 +3365,8 @@
    "input": null,
    "published_at": "2026-12-12T00:08:31+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "grow-a-garden-obby",
@@ -3028,7 +3380,7 @@
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
    "note": null,
-   "noindex_hold": true
+   "source": "gamemonetize"
   },
   {
    "slug": "guilty-sniper",
@@ -3041,7 +3393,8 @@
    "input": null,
    "published_at": "2026-12-09T03:33:35+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "happy-color-sort-puzzle",
@@ -3054,7 +3407,8 @@
    "input": null,
    "published_at": "2026-12-06T03:28:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "happy-fruit-game",
@@ -3067,7 +3421,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "head-ball-hyper-casual-game",
@@ -3080,7 +3435,8 @@
    "input": null,
    "published_at": "2026-12-10T16:47:32+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "head-the-ball",
@@ -3093,7 +3449,8 @@
    "input": null,
    "published_at": "2026-12-10T17:30:49+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "helix-blitz",
@@ -3106,7 +3463,8 @@
    "input": null,
    "published_at": "2026-12-04T09:57:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "hero-vs-traps",
@@ -3119,7 +3477,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "hexa-blast-block-puzzle",
@@ -3132,7 +3491,8 @@
    "input": null,
    "published_at": null,
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "hexa-stack-sort",
@@ -3145,7 +3505,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "highway-rush-overtake-racing",
@@ -3158,7 +3519,8 @@
    "input": null,
    "published_at": "2026-12-13T09:33:25+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "hoop-sort-fever",
@@ -3171,7 +3533,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "hop-ball",
@@ -3184,7 +3547,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "house-design-match-3",
@@ -3197,7 +3561,8 @@
    "input": null,
    "published_at": "2026-12-07T08:50:18+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "hungry-sheep",
@@ -3210,7 +3575,8 @@
    "input": null,
    "published_at": "2026-12-06T04:09:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ice-ball-run",
@@ -3223,7 +3589,8 @@
    "input": null,
    "published_at": "2026-12-06T02:50:23+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ice-cream-truck",
@@ -3236,7 +3603,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "iceberg",
@@ -3249,7 +3617,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "icy-purple-head",
@@ -3262,7 +3631,8 @@
    "input": null,
    "published_at": "2026-12-05T05:48:06+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "idle-gold-miner",
@@ -3275,7 +3645,8 @@
    "input": null,
    "published_at": "2026-12-06T18:01:44+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "in-space",
@@ -3288,7 +3659,8 @@
    "input": null,
    "published_at": "2026-12-08T22:19:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "injection-invasion",
@@ -3301,7 +3673,8 @@
    "input": null,
    "published_at": "2026-12-09T03:18:03+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "invaders-destruction",
@@ -3314,7 +3687,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jelly-mash",
@@ -3327,7 +3701,8 @@
    "input": null,
    "published_at": "2026-12-09T01:55:13+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jelly-mix-up",
@@ -3340,7 +3715,8 @@
    "input": null,
    "published_at": "2026-12-06T01:03:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jewel-aquarium",
@@ -3353,7 +3729,8 @@
    "input": null,
    "published_at": "2026-12-07T07:17:01+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jewel-blocks",
@@ -3366,7 +3743,8 @@
    "input": null,
    "published_at": "2026-12-07T12:15:11+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jewel-legend",
@@ -3379,7 +3757,8 @@
    "input": null,
    "published_at": "2026-12-06T18:29:26+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jump-drop-shell",
@@ -3392,7 +3771,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jump-jump-arcade",
@@ -3405,7 +3785,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jump-the-block",
@@ -3418,7 +3799,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jump-up-arcade",
@@ -3431,7 +3813,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jumper-bot",
@@ -3444,7 +3827,8 @@
    "input": null,
    "published_at": "2026-12-13T08:09:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jumpy-noob",
@@ -3457,7 +3841,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "jungle-run",
@@ -3470,7 +3855,8 @@
    "input": null,
    "published_at": "2026-12-12T01:31:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "just-bubbles",
@@ -3483,7 +3869,8 @@
    "input": null,
    "published_at": "2026-12-06T21:26:22+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "just-golf",
@@ -3496,7 +3883,8 @@
    "input": null,
    "published_at": "2026-12-05T05:29:19+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "kaiten-sushi",
@@ -3509,7 +3897,8 @@
    "input": null,
    "published_at": "2026-12-06T06:35:22+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "katana-fruits",
@@ -3522,7 +3911,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "king-of-majesty",
@@ -3535,7 +3925,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "knight-bridge",
@@ -3548,7 +3939,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "knockback-knights",
@@ -3561,7 +3953,8 @@
    "input": null,
    "published_at": "2026-12-09T00:29:00+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "kobadoo-flags",
@@ -3574,7 +3967,8 @@
    "input": null,
    "published_at": "2026-12-04T10:18:14+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "kobadoo-shapes",
@@ -3587,7 +3981,8 @@
    "input": null,
    "published_at": "2026-12-04T22:01:26+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "labyrinth",
@@ -3600,7 +3995,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "landmine-cube",
@@ -3613,7 +4009,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "laser-maze",
@@ -3626,7 +4023,8 @@
    "input": null,
    "published_at": "2026-12-06T04:09:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "lasers-and-slimes",
@@ -3639,7 +4037,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "lawn-mower-puzzle",
@@ -3652,7 +4051,8 @@
    "input": null,
    "published_at": "2026-12-13T15:53:49+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "line-creator-match-3-puzzle",
@@ -3665,7 +4065,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "lipuzz-water-sort-puzzle",
@@ -3678,7 +4079,8 @@
    "input": null,
    "published_at": "2026-12-06T06:51:47+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "lollipop-match",
@@ -3691,7 +4093,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "lunar-scrub",
@@ -3704,7 +4107,8 @@
    "input": null,
    "published_at": "2026-12-13T10:01:54+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mad-racing-hill-climb",
@@ -3717,7 +4121,8 @@
    "input": null,
    "published_at": "2026-12-08T11:28:02+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "magic-15-puzzle",
@@ -3730,7 +4135,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "magic-circle-online",
@@ -3743,7 +4149,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "magic-kingdom-hex-match",
@@ -3756,7 +4163,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mahjong-master-2",
@@ -3769,7 +4177,8 @@
    "input": null,
    "published_at": "2026-12-09T14:53:38+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mannequin-head-jumping-challenge",
@@ -3782,7 +4191,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "match-4",
@@ -3795,7 +4205,8 @@
    "input": null,
    "published_at": "2026-12-05T07:37:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "medieval-pong",
@@ -3808,7 +4219,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "merge-3d-match-3-balloons",
@@ -3821,7 +4233,8 @@
    "input": null,
    "published_at": "2026-12-07T08:47:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "merge-ant-insect-fusion",
@@ -3834,7 +4247,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "merge-cooking-game",
@@ -3847,7 +4261,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "merge-dragons",
@@ -3860,7 +4275,8 @@
    "input": null,
    "published_at": "2026-12-06T01:24:21+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "merge-for-renovation",
@@ -3873,7 +4289,8 @@
    "input": null,
    "published_at": "2026-12-07T10:47:28+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "merge-shapes",
@@ -3886,7 +4303,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mermaid-water-sort",
@@ -3899,7 +4317,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "microplastics-feeding",
@@ -3912,7 +4331,8 @@
    "input": null,
    "published_at": "2026-12-06T03:00:02+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "minesweeper",
@@ -3925,7 +4345,8 @@
    "input": null,
    "published_at": "2026-12-06T17:33:09+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mini-huggy-2-player",
@@ -3938,7 +4359,8 @@
    "input": null,
    "published_at": "2026-12-14T11:07:36+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mini-springs",
@@ -3951,7 +4373,8 @@
    "input": null,
    "published_at": "2026-12-09T02:25:10+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mini-train-io",
@@ -3964,7 +4387,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "minigolf-master",
@@ -3977,7 +4401,8 @@
    "input": null,
    "published_at": "2026-12-10T16:31:54+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mirage-stop",
@@ -3990,7 +4415,8 @@
    "input": null,
    "published_at": "2026-12-13T07:56:56+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mirrors-puzzle",
@@ -4003,7 +4429,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mob-control",
@@ -4016,7 +4443,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "monster-go",
@@ -4029,7 +4457,8 @@
    "input": null,
    "published_at": "2026-12-06T12:06:40+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "morphit",
@@ -4042,7 +4471,8 @@
    "input": null,
    "published_at": "2026-12-09T01:09:53+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "moto-maniac-2",
@@ -4055,7 +4485,8 @@
    "input": null,
    "published_at": "2026-12-04T22:13:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "moto-x3m-spooky-land",
@@ -4068,7 +4499,8 @@
    "input": null,
    "published_at": "2026-12-04T09:57:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mudslide-mayhem",
@@ -4081,7 +4513,8 @@
    "input": "mixed",
    "published_at": "2026-12-12T16:52:19+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "mummy-land",
@@ -4094,7 +4527,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "my-parking-lot",
@@ -4107,7 +4541,8 @@
    "input": null,
    "published_at": "2026-12-06T03:36:24+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "neo-traffic-rider-championship",
@@ -4120,7 +4555,8 @@
    "input": null,
    "published_at": "2026-12-11T13:51:19+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "neon-blitz",
@@ -4133,7 +4569,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "nest-quest",
@@ -4146,7 +4583,8 @@
    "input": null,
    "published_at": "2026-12-06T04:16:56+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "network-puzzle",
@@ -4159,7 +4597,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ninja-vs-pirate",
@@ -4172,7 +4611,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "nitrovenant-2",
@@ -4185,7 +4625,8 @@
    "input": null,
    "published_at": "2026-12-11T13:23:40+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "noob-baby-vs-pro-baby",
@@ -4198,7 +4639,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "noob-vs-bacon-jumping",
@@ -4211,7 +4653,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "number-sum",
@@ -4224,7 +4667,8 @@
    "input": null,
    "published_at": "2026-12-06T21:33:01+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "nut-sort-color-puzzle-game",
@@ -4237,7 +4681,8 @@
    "input": null,
    "published_at": "2026-12-06T01:03:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "nuts-and-bolts-screw-puzzle",
@@ -4250,7 +4695,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "nuts-bolts-wood-screw-puzzle",
@@ -4263,7 +4709,8 @@
    "input": null,
    "published_at": "2026-12-07T08:47:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ocean-crash",
@@ -4276,7 +4723,8 @@
    "input": null,
    "published_at": "2026-12-07T12:30:04+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "off-the-track",
@@ -4289,7 +4737,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "one-odd-out",
@@ -4302,7 +4751,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "oops-milo",
@@ -4315,7 +4765,8 @@
    "input": null,
    "published_at": "2026-12-13T08:06:42+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "othello-reversi",
@@ -4328,7 +4779,8 @@
    "input": null,
    "published_at": "2026-12-09T12:15:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pack-the-van",
@@ -4341,7 +4793,8 @@
    "input": null,
    "published_at": "2026-12-04T22:30:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "paco-paco",
@@ -4354,7 +4807,8 @@
    "input": null,
    "published_at": "2026-12-06T06:16:47+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "paddel-masterclass",
@@ -4367,7 +4821,22 @@
    "input": "keyboard",
    "published_at": "2026-12-14T14:57:19+02:00",
    "reason": null,
-   "note": "Tester: one pre-roll with a Skip Ad, the 3D academy court at about 35 s; the arrow keys were pressed and the camera and the character turned in the captures, so keyboard input reaches the game. A click on the tutorial card did not close it and no shot or goal was played. The drive, lob and ultimate controls are the publisher page's claim, not measured. The publisher marks the game not mobile-ready. Built locally with three real captures in all three languages; held only because the copy does not carry that mobile caveat yet."
+   "note": "Tester: one pre-roll with a Skip Ad, the 3D academy court at about 35 s; the arrow keys were pressed and the camera and the character turned in the captures, so keyboard input reaches the game. A click on the tutorial card did not close it and no shot or goal was played. The drive, lob and ultimate controls are the publisher page's claim, not measured. The publisher marks the game not mobile-ready. Built locally with three real captures in all three languages; held only because the copy does not carry that mobile caveat yet.",
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "paintball-squad",
+   "title": "Paintball Squad",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T15:26:00+02:00",
+   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
+   "input": "mouse|keyboard",
+   "published_at": null,
+   "reason": null,
+   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
+   "source": "gamemonetize"
   },
   {
    "slug": "parking-solution",
@@ -4380,7 +4849,8 @@
    "input": null,
    "published_at": "2026-12-10T17:36:57+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "parkourcraft",
@@ -4393,7 +4863,8 @@
    "input": null,
    "published_at": "2026-12-08T21:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "parmesan-partisan",
@@ -4406,7 +4877,8 @@
    "input": null,
    "published_at": "2026-12-09T03:12:02+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pastel-swipe-trails",
@@ -4419,7 +4891,8 @@
    "input": null,
    "published_at": "2026-12-12T00:52:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "penalty-shooters",
@@ -4432,7 +4905,8 @@
    "input": null,
    "published_at": "2026-12-05T05:48:06+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "penguin-splash",
@@ -4445,7 +4919,8 @@
    "input": null,
    "published_at": "2026-12-06T03:28:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "petdoku",
@@ -4458,7 +4933,8 @@
    "input": null,
    "published_at": "2026-12-06T18:18:35+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "physical-balls-2048",
@@ -4471,7 +4947,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pigeons-pigeons",
@@ -4484,7 +4961,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "planet-escape",
@@ -4497,7 +4975,8 @@
    "input": null,
    "published_at": "2026-12-06T05:28:14+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "poly-art",
@@ -4510,7 +4989,8 @@
    "input": null,
    "published_at": "2026-12-04T09:57:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pong-with-powers",
@@ -4523,7 +5003,8 @@
    "input": null,
    "published_at": "2026-12-09T12:15:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "portal",
@@ -4536,7 +5017,8 @@
    "input": null,
    "published_at": "2026-12-06T02:50:23+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "portal-slingshot",
@@ -4549,7 +5031,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pothole-party",
@@ -4562,7 +5045,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "potion-frenzy-color-sorting-game",
@@ -4575,7 +5059,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pour-coffee",
@@ -4588,7 +5073,8 @@
    "input": null,
    "published_at": "2026-12-06T01:24:21+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "power-grid",
@@ -4601,7 +5087,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "princess-rescue-fruit-connect",
@@ -4614,7 +5101,8 @@
    "input": null,
    "published_at": "2026-12-07T12:23:33+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "princess-vs-shark",
@@ -4627,7 +5115,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "prism-match-3d",
@@ -4640,7 +5129,8 @@
    "input": null,
    "published_at": "2026-12-06T18:29:26+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pro-obunga-vs-noob-and-hacker",
@@ -4653,7 +5143,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "protect-my-dog",
@@ -4666,7 +5157,8 @@
    "input": null,
    "published_at": "2026-12-09T01:43:31+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pudding-monsters",
@@ -4679,7 +5171,8 @@
    "input": null,
    "published_at": "2026-12-05T05:29:19+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pull-the-thread-puzzle",
@@ -4692,7 +5185,8 @@
    "input": null,
    "published_at": "2026-12-09T02:21:38+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "pulse-arcade",
@@ -4705,7 +5199,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "punch-boxing-for-dummy",
@@ -4718,7 +5213,8 @@
    "input": null,
    "published_at": "2026-12-08T20:29:07+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "punch-master",
@@ -4731,7 +5227,8 @@
    "input": null,
    "published_at": "2026-12-08T23:51:26+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "push-out-puzzle-adventure",
@@ -4744,7 +5241,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "push-the-block",
@@ -4757,7 +5255,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "puzzle-drive",
@@ -4770,7 +5269,8 @@
    "input": null,
    "published_at": "2026-12-06T02:50:23+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "puzzlebot",
@@ -4783,7 +5283,8 @@
    "input": null,
    "published_at": "2026-12-06T01:03:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "puzzles-fantastic-creatures",
@@ -4796,7 +5297,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "queen-of-the-maze",
@@ -4809,7 +5311,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "queens",
@@ -4822,7 +5325,22 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "rainbow-mower",
+   "title": "Rainbow Mower",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T15:26:00+02:00",
+   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": "Verification report 2026-12-14. Playable: progress went from 0% to 5%, blocks 4/108. Controls: drag to steer (WASD to move, drag to steer on touch). Ads: one after Play, about 20 s, with Skip. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
+   "source": "gamemonetize"
   },
   {
    "slug": "ramp-racing",
@@ -4835,7 +5353,8 @@
    "input": null,
    "published_at": "2026-12-10T17:07:18+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ran-and-jump-jambo-runner",
@@ -4848,7 +5367,22 @@
    "input": null,
    "published_at": "2026-12-06T04:51:41+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "reef-reveal",
+   "title": "Reef Reveal",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T15:26:00+02:00",
+   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": "Verification report 2026-12-14. Playable: dragging on the glass took progress from 0% to 10%. Controls: drag plus the Find dirt and Brush buttons. Ads: none in the first 45 s. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
+   "source": "gamemonetize"
   },
   {
    "slug": "rigth-time",
@@ -4861,7 +5395,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rings-rotate",
@@ -4874,7 +5409,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "robot-sumo",
@@ -4887,7 +5423,8 @@
    "input": null,
    "published_at": "2026-12-13T08:12:19+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rocket-balance",
@@ -4900,7 +5437,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rogue-survivors",
@@ -4913,7 +5451,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "roll-rush-ice-cream-tycoon",
@@ -4926,7 +5465,8 @@
    "input": null,
    "published_at": "2026-12-11T13:39:24+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "roll-this-ball",
@@ -4939,7 +5479,8 @@
    "input": null,
    "published_at": "2026-12-06T06:35:22+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rolling-ball-runner",
@@ -4952,7 +5493,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rolling-donut",
@@ -4965,7 +5507,8 @@
    "input": null,
    "published_at": "2026-12-06T03:36:24+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rolling-going-balls",
@@ -4978,7 +5521,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "room-sort-floor-plan",
@@ -4991,7 +5535,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rootbeer-floater",
@@ -5004,7 +5549,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rope-bowing-puzzle",
@@ -5017,7 +5563,8 @@
    "input": null,
    "published_at": "2026-12-06T15:45:33+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ropeway-master",
@@ -5030,7 +5577,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rotative-pipes-puzzle",
@@ -5043,7 +5591,8 @@
    "input": null,
    "published_at": "2026-12-06T17:07:38+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "rule-out-the-dangerous-circle",
@@ -5056,7 +5605,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "run-gun-robots",
@@ -5069,7 +5619,8 @@
    "input": null,
    "published_at": "2026-12-08T22:19:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "russian-car-drift-3d",
@@ -5082,7 +5633,8 @@
    "input": null,
    "published_at": "2026-12-10T16:52:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "safety-sheriff-labrador",
@@ -5095,7 +5647,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "saguaro",
@@ -5108,7 +5661,8 @@
    "input": null,
    "published_at": "2026-12-06T01:24:21+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sand-truck",
@@ -5121,7 +5675,8 @@
    "input": null,
    "published_at": "2026-12-09T04:03:49+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sands-of-anubis",
@@ -5134,7 +5689,8 @@
    "input": null,
    "published_at": "2026-12-07T05:57:45+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "santa-gift-breaker",
@@ -5147,7 +5703,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "santa-gravity",
@@ -5160,7 +5717,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "santa-run",
@@ -5173,7 +5731,22 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "santa-vs-zomby-2",
+   "title": "SANTA VS ZOMBY 2",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T15:26:00+02:00",
+   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": "Verification report 2026-12-14. Playable: drag to aim and release launched Santa, and the screen showed LEVEL CLEAR / Shots 2. Controls: drag and drop, no keyboard. Ads: one at the start and one after choosing a level. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
+   "source": "gamemonetize"
   },
   {
    "slug": "santas-secret-gift",
@@ -5186,7 +5759,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "save-the-earth-with-slaps",
@@ -5199,7 +5773,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "save-the-galaxy-online-game",
@@ -5212,7 +5787,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "save-the-planet",
@@ -5225,7 +5801,8 @@
    "input": null,
    "published_at": "2026-12-06T05:44:19+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "scampurr",
@@ -5238,7 +5815,8 @@
    "input": null,
    "published_at": "2026-12-07T05:57:45+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "screw-drop-match",
@@ -5251,7 +5829,8 @@
    "input": null,
    "published_at": "2026-12-07T08:47:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "screw-puzzle",
@@ -5264,7 +5843,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "screw-sort-3d-screw-puzzle",
@@ -5277,7 +5857,8 @@
    "input": null,
    "published_at": "2026-12-13T23:11:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sea-rush",
@@ -5290,7 +5871,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "seat-the-guests",
@@ -5303,7 +5885,8 @@
    "input": null,
    "published_at": "2026-12-09T01:05:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "shape-lab-3d",
@@ -5316,7 +5899,8 @@
    "input": null,
    "published_at": "2026-12-14T15:37:00+02:00",
    "reason": null,
-   "note": "Verification report 2026-12-14. Playable: dragging the cube into the hole moved the counter from 0/4 to 1/4 and the timer ran. Controls: drag and drop, no keyboard. Ads: one after Play Level 1, about 25 s. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered. Published 2026-12-14 with two real play figures; the page stays noindex until a third play figure exists."
+   "note": "Verification report 2026-12-14. Playable: dragging the cube into the hole moved the counter from 0/4 to 1/4 and the timer ran. Controls: drag and drop, no keyboard. Ads: one after Play Level 1, about 25 s. Defect: none. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered. Published 2026-12-14 with two real play figures; the page stays noindex until a third play figure exists.",
+   "source": "gamemonetize"
   },
   {
    "slug": "sheep-vs-wolf",
@@ -5329,7 +5913,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "size-up",
@@ -5342,7 +5927,8 @@
    "input": null,
    "published_at": "2026-12-06T05:44:19+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "skeleton-knight-game",
@@ -5355,7 +5941,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sky-color-online-game",
@@ -5368,7 +5955,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "slime-color",
@@ -5381,7 +5969,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "slope-goal-3d",
@@ -5394,7 +5983,8 @@
    "input": null,
    "published_at": "2026-12-14T10:47:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "slope-racing-3d",
@@ -5407,7 +5997,8 @@
    "input": null,
    "published_at": "2026-12-06T07:42:41+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "smash-mania",
@@ -5420,7 +6011,8 @@
    "input": null,
    "published_at": "2026-12-13T07:48:38+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "snake",
@@ -5433,7 +6025,8 @@
    "input": null,
    "published_at": "2026-12-04T00:22:02+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "snake-2026",
@@ -5446,7 +6039,8 @@
    "input": null,
    "published_at": "2026-12-11T14:22:00+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "snake-io-war",
@@ -5459,7 +6053,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "snow-mo-cannon-shooting-game",
@@ -5472,7 +6067,8 @@
    "input": null,
    "published_at": "2026-12-09T01:38:07+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "snowboard-game-party",
@@ -5485,7 +6081,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "solitaire-master",
@@ -5498,7 +6095,8 @@
    "input": null,
    "published_at": "2026-12-08T21:56:54+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "somersault-ninja-samurai-ninja-jump",
@@ -5511,7 +6109,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sorting-balls-puzzle",
@@ -5524,7 +6123,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "space-cord",
@@ -5537,7 +6137,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "space-miner",
@@ -5550,7 +6151,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "space-survival",
@@ -5563,7 +6165,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "space-tower-defense",
@@ -5576,7 +6179,8 @@
    "input": null,
    "published_at": "2026-12-09T01:18:00+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "spacer-miner-endless-battle",
@@ -5589,7 +6193,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "speed-pool-king",
@@ -5602,7 +6207,8 @@
    "input": null,
    "published_at": "2026-12-04T22:13:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "spin-rush",
@@ -5615,7 +6221,8 @@
    "input": null,
    "published_at": "2026-12-14T09:54:40+02:00",
    "reason": null,
-   "note": "Duplicate of /game/spinrush/: same provider hash. Kept out of the index on 2026-12-14 (noindex in all three languages). Removing the page and 301-ing it to /game/spinrush/ is the user's call, not the publisher's."
+   "note": "Duplicate of /game/spinrush/: same provider hash. Kept out of the index on 2026-12-14 (noindex in all three languages). Removing the page and 301-ing it to /game/spinrush/ is the user's call, not the publisher's.",
+   "source": "gamemonetize"
   },
   {
    "slug": "spin-unlock",
@@ -5628,7 +6235,8 @@
    "input": null,
    "published_at": "2026-12-07T05:55:16+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "spinrush",
@@ -5641,7 +6249,8 @@
    "input": null,
    "published_at": "2026-12-13T09:17:22+02:00",
    "reason": null,
-   "note": "Duplicate of /game/spin-rush/: same provider hash echw41jhjwjxew7qzh9hhhs7lr8mrmmg. This is the copy kept in the index: three real captures in all three languages."
+   "note": "Duplicate of /game/spin-rush/: same provider hash echw41jhjwjxew7qzh9hhhs7lr8mrmmg. This is the copy kept in the index: three real captures in all three languages.",
+   "source": "gamemonetize"
   },
   {
    "slug": "spooky-merge",
@@ -5654,7 +6263,8 @@
    "input": null,
    "published_at": "2026-12-07T08:47:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "squad-tower",
@@ -5667,7 +6277,8 @@
    "input": null,
    "published_at": "2026-12-09T00:33:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stick-man-hook",
@@ -5680,7 +6291,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stickman-archero-fight",
@@ -5693,7 +6305,8 @@
    "input": null,
    "published_at": "2026-12-07T22:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stickman-assault-prison-strike",
@@ -5706,7 +6319,8 @@
    "input": null,
    "published_at": "2026-12-09T00:53:57+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stickman-hook-online",
@@ -5719,7 +6333,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stickman-party-electric",
@@ -5732,7 +6347,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stickman-rescue-draw-2-save",
@@ -5745,7 +6361,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stickman-simulator-final-battle",
@@ -5758,7 +6375,8 @@
    "input": null,
    "published_at": "2026-12-09T02:30:43+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stickman-street-fighting",
@@ -5771,7 +6389,8 @@
    "input": null,
    "published_at": "2026-12-07T22:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sticky-balls-match-3-bubble-shooter",
@@ -5784,7 +6403,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stone-miner-idle",
@@ -5797,7 +6417,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "street-ball-jam",
@@ -5810,7 +6431,8 @@
    "input": null,
    "published_at": "2026-12-04T22:37:21+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "strike-galaxy-attack",
@@ -5823,7 +6445,8 @@
    "input": null,
    "published_at": "2026-12-09T03:18:03+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "stronghold-saladin-online",
@@ -5836,7 +6459,8 @@
    "input": null,
    "published_at": "2026-12-12T02:07:56+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "strykon",
@@ -5849,7 +6473,8 @@
    "input": null,
    "published_at": "2026-12-08T21:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "subway-sprint-3d",
@@ -5862,7 +6487,8 @@
    "input": null,
    "published_at": "2026-12-08T10:40:23+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sudoku",
@@ -5875,7 +6501,8 @@
    "input": null,
    "published_at": "2026-12-06T17:58:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sudoku-online",
@@ -5888,7 +6515,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sunleaf",
@@ -5901,7 +6529,8 @@
    "input": null,
    "published_at": "2026-12-14T05:39:04+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "super-bike-racing",
@@ -5914,7 +6543,8 @@
    "input": null,
    "published_at": "2026-12-10T17:39:23+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "super-candy-jewels",
@@ -5927,7 +6557,8 @@
    "input": null,
    "published_at": "2026-12-07T12:23:33+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "super-chains",
@@ -5940,7 +6571,8 @@
    "input": null,
    "published_at": "2026-12-04T22:01:26+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "super-oscar",
@@ -5953,7 +6585,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "super-retro-ping-pong",
@@ -5966,7 +6599,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "super-watermelon",
@@ -5979,7 +6613,8 @@
    "input": null,
    "published_at": "2026-12-06T18:18:35+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "supercars-zombie-driving",
@@ -5992,7 +6627,8 @@
    "input": null,
    "published_at": "2026-12-08T21:54:45+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "swatch-swap-blocks-puzzle",
@@ -6005,7 +6641,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sweet-candy-mania",
@@ -6018,7 +6655,8 @@
    "input": null,
    "published_at": "2026-12-07T07:17:01+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "sweet-match",
@@ -6031,7 +6669,8 @@
    "input": null,
    "published_at": "2026-12-13T08:41:12+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "swipy-basketball",
@@ -6044,7 +6683,8 @@
    "input": null,
    "published_at": "2026-12-04T09:57:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "table-tennis-rivals",
@@ -6057,7 +6697,8 @@
    "input": null,
    "published_at": "2026-12-11T23:28:39+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tall-and-rush",
@@ -6070,7 +6711,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tank-duel",
@@ -6083,7 +6725,8 @@
    "input": null,
    "published_at": "2026-12-09T12:15:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tennis-1vs1",
@@ -6096,7 +6739,8 @@
    "input": null,
    "published_at": "2026-12-09T12:15:58+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tennis-open-2020",
@@ -6109,7 +6753,8 @@
    "input": null,
    "published_at": "2026-12-04T22:13:46+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tentrix",
@@ -6122,7 +6767,8 @@
    "input": null,
    "published_at": "2026-12-05T07:37:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tetrablocks-puzzle",
@@ -6135,7 +6781,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "the-lost-city-puzzle-match-3",
@@ -6148,7 +6795,8 @@
    "input": null,
    "published_at": "2026-12-07T06:43:31+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "the-squared",
@@ -6161,7 +6809,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "the-tribal-warrior-of-fortune",
@@ -6174,7 +6823,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "the-visitor",
@@ -6187,7 +6837,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "the-world-of-bob",
@@ -6200,7 +6851,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "thief-puzzle",
@@ -6213,7 +6865,8 @@
    "input": null,
    "published_at": "2026-12-09T04:05:10+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "throw-fast",
@@ -6226,7 +6879,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tic-tac-toe-mania",
@@ -6239,7 +6893,8 @@
    "input": null,
    "published_at": "2026-12-04T22:01:26+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tiled-farm-swipe-and-solve",
@@ -6252,7 +6907,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "timber-guy",
@@ -6265,7 +6921,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "time-dungeon",
@@ -6278,7 +6935,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tiny-ball-2",
@@ -6291,7 +6949,8 @@
    "input": null,
    "published_at": "2026-12-12T00:23:28+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tiny-boxes",
@@ -6304,7 +6963,8 @@
    "input": null,
    "published_at": "2026-12-09T01:53:41+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tiny-tomb",
@@ -6317,7 +6977,8 @@
    "input": null,
    "published_at": "2026-12-07T12:30:04+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tob-vs-kov",
@@ -6330,7 +6991,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tob-vs-kov-2",
@@ -6343,7 +7005,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "toss-ammo",
@@ -6356,7 +7019,8 @@
    "input": null,
    "published_at": "2026-12-09T00:29:00+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tower-crush",
@@ -6369,7 +7033,8 @@
    "input": null,
    "published_at": "2026-12-09T01:30:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tower-mania",
@@ -6382,7 +7047,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "train-drift",
@@ -6395,7 +7061,8 @@
    "input": null,
    "published_at": "2026-12-10T16:57:32+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "trap-castle",
@@ -6408,7 +7075,8 @@
    "input": null,
    "published_at": "2026-12-13T08:23:37+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "triangle-trip-flappybird",
@@ -6421,7 +7089,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "triangle-way",
@@ -6434,7 +7103,8 @@
    "input": null,
    "published_at": "2026-12-06T04:16:56+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "tribe-escape",
@@ -6448,7 +7118,7 @@
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
    "note": null,
-   "noindex_hold": true
+   "source": "gamemonetize"
   },
   {
    "slug": "trick-shot-world-challenge",
@@ -6461,7 +7131,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "turbo-dismounting",
@@ -6474,7 +7145,8 @@
    "input": null,
    "published_at": "2026-12-07T22:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "turn-on-the-green-lights",
@@ -6487,7 +7159,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "two-for-2-match-the-numbers",
@@ -6500,7 +7173,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ufo-run",
@@ -6513,7 +7187,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ulimitate-maze",
@@ -6526,7 +7201,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "undead-crate-boy",
@@ -6539,7 +7215,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "underwater",
@@ -6552,7 +7229,8 @@
    "input": null,
    "published_at": "2026-12-07T12:26:45+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "unlock-the-pattern",
@@ -6565,7 +7243,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "valiant-knight",
@@ -6578,7 +7257,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "valiant-knight-save-the-princess",
@@ -6591,7 +7271,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "vegan-quest",
@@ -6604,7 +7285,8 @@
    "input": null,
    "published_at": "2026-12-04T22:30:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "vik-the-climber",
@@ -6617,7 +7299,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "vinyl-sort",
@@ -6630,7 +7313,8 @@
    "input": null,
    "published_at": "2026-12-06T03:17:13+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "void-shroud",
@@ -6643,7 +7327,8 @@
    "input": null,
    "published_at": "2026-12-14T11:12:41+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "waffle-words",
@@ -6656,7 +7341,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "war-of-tanks-3d",
@@ -6669,7 +7355,8 @@
    "input": null,
    "published_at": "2026-12-09T02:17:47+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "war-the-knights",
@@ -6682,7 +7369,8 @@
    "input": null,
    "published_at": "2026-12-07T22:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "warriors-vs-evil-spirits",
@@ -6695,7 +7383,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "water-sort-color-puzzle-game",
@@ -6708,7 +7397,8 @@
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "water-sort-color-sort-puzzle",
@@ -6721,7 +7411,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "water-sort-puzzle",
@@ -6734,7 +7425,8 @@
    "input": null,
    "published_at": "2026-12-05T05:29:19+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "watermelon-merge-saga",
@@ -6747,7 +7439,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "watermelon-merging",
@@ -6760,7 +7453,8 @@
    "input": null,
    "published_at": "2026-12-06T01:41:36+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "wiggly-whirl",
@@ -6773,7 +7467,8 @@
    "input": null,
    "published_at": "2026-12-12T17:55:31+02:00",
    "reason": null,
-   "note": "PLAY does not respond to clicks: tried screenshot-pixel coordinates, CSS-pixel coordinates and Enter, and the page exposes no accessibility refs, so the game cannot be started and the title screen is the only capture available. Decision 2026-12-14: the page stays up but is noindex in all three languages and out of the sitemap until the publisher fixes the button. Removing the page is the user's call."
+   "note": "PLAY does not respond to clicks: tried screenshot-pixel coordinates, CSS-pixel coordinates and Enter, and the page exposes no accessibility refs, so the game cannot be started and the title screen is the only capture available. Decision 2026-12-14: the page stays up but is noindex in all three languages and out of the sitemap until the publisher fixes the button. Removing the page is the user's call.",
+   "source": "gamemonetize"
   },
   {
    "slug": "wild-west-gun-game",
@@ -6786,7 +7481,8 @@
    "input": null,
    "published_at": "2026-12-10T14:57:29+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "within-the-borders",
@@ -6799,7 +7495,8 @@
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "wizard-santa-jump",
@@ -6812,7 +7509,8 @@
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "world-cup-flag-match",
@@ -6825,7 +7523,8 @@
    "input": null,
    "published_at": "2026-12-06T01:41:36+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "world-of-wartanks",
@@ -6838,7 +7537,8 @@
    "input": null,
    "published_at": "2026-12-08T21:54:45+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "world-war-2-strategy-games",
@@ -6851,7 +7551,8 @@
    "input": null,
    "published_at": "2026-12-14T11:21:28+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "worms-zone",
@@ -6864,7 +7565,8 @@
    "input": null,
    "published_at": "2026-12-13T22:54:55+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ww1-battle-simulator",
@@ -6877,7 +7579,8 @@
    "input": null,
    "published_at": "2026-12-08T22:19:15+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "ww2-call-of-sniper",
@@ -6890,7 +7593,8 @@
    "input": null,
    "published_at": "2026-12-08T21:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "xmas-furious",
@@ -6903,7 +7607,8 @@
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "yarn-untangled",
@@ -6916,7 +7621,8 @@
    "input": null,
    "published_at": "2026-12-06T04:40:17+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "yenemy-io",
@@ -6929,7 +7635,8 @@
    "input": null,
    "published_at": "2026-12-08T21:50:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "zigzag-car",
@@ -6942,7 +7649,8 @@
    "input": null,
    "published_at": "2026-12-10T17:02:24+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "zombie-fortress-defense-empire",
@@ -6955,7 +7663,8 @@
    "input": null,
    "published_at": "2026-12-08T22:25:52+02:00",
    "reason": null,
-   "note": null
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "blockcraft-sniper",
@@ -6971,7 +7680,8 @@
    "reason": "browser froze during the test",
    "note": null,
    "provider_id": "96058",
-   "embed": "https://html5.gamemonetize.co/dt9r4j50m6ri1mvjv9udawk63vkvhv1k/"
+   "embed": "https://html5.gamemonetize.co/dt9r4j50m6ri1mvjv9udawk63vkvhv1k/",
+   "source": "gamemonetize"
   },
   {
    "slug": "bubble-blast-3d-color-shooter",
@@ -6987,7 +7697,8 @@
    "reason": "did not appear within 4 minutes",
    "note": null,
    "provider_id": "93968",
-   "embed": "https://html5.gamemonetize.co/f57tbg326ecrrnk4byz9ign9b4l65u56/"
+   "embed": "https://html5.gamemonetize.co/f57tbg326ecrrnk4byz9ign9b4l65u56/",
+   "source": "gamemonetize"
   },
   {
    "slug": "card-pyramid-solitaire-classic",
@@ -7016,7 +7727,8 @@
    "reason": "failed: stuck at \"Loading 3D model...\" after Start on a clean lease; second reviewer saw the page time out twice",
    "note": null,
    "provider_id": "94015",
-   "embed": "https://html5.gamemonetize.co/zxteb5d9718u1lb0v4tdql4y63no83ze/"
+   "embed": "https://html5.gamemonetize.co/zxteb5d9718u1lb0v4tdql4y63no83ze/",
+   "source": "gamemonetize"
   },
   {
    "slug": "domino-legend",
@@ -7045,7 +7757,8 @@
    "reason": "game is not on the host: the feed link returns \"Game not found! Please upload your game.\" (no frame, no ad)",
    "note": "Earlier reason \"two ads and the game did not appear in 4 minutes\" was a wrong diagnosis: the game is missing from the host, not hidden behind ads.",
    "provider_id": "94449",
-   "embed": "https://html5.gamemonetize.co/kkme33zpb3ryl3zlszpu0c0d55je6brh/"
+   "embed": "https://html5.gamemonetize.co/kkme33zpb3ryl3zlszpu0c0d55je6brh/",
+   "source": "gamemonetize"
   },
   {
    "slug": "four-colors",
@@ -7074,7 +7787,8 @@
    "reason": "failed: 120s to gameplay (two video ads), and mouse click does not punch; no on-screen touch controls confirmed",
    "note": null,
    "provider_id": "92725",
-   "embed": "https://html5.gamemonetize.co/1iut61wa2wz4skloujgqnh2co6tfprco/"
+   "embed": "https://html5.gamemonetize.co/1iut61wa2wz4skloujgqnh2co6tfprco/",
+   "source": "gamemonetize"
   },
   {
    "slug": "rally-riot-08",
@@ -7090,7 +7804,8 @@
    "reason": "failed: stuck on the difficulty menu; requires keyboard Enter and does not respond to mouse click or tap (one run took 392s to reach gameplay)",
    "note": null,
    "provider_id": "94524",
-   "embed": "https://html5.gamemonetize.co/6ilv1ocfng8rhcv46dmlnvqxob2pwwss/"
+   "embed": "https://html5.gamemonetize.co/6ilv1ocfng8rhcv46dmlnvqxob2pwwss/",
+   "source": "gamemonetize"
   },
   {
    "slug": "santa-runner-online",
@@ -7145,7 +7860,8 @@
    "reason": "same GameMonetize game (43kay3nhng996175n1e734dc2wulnapf) as the published /game/sweet-match/ page; a second page would duplicate it",
    "note": null,
    "provider_id": "93603",
-   "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/"
+   "embed": "https://html5.gamemonetize.co/43kay3nhng996175n1e734dc2wulnapf/",
+   "source": "gamemonetize"
   },
   {
    "slug": "trap-castle-troll-platformer",
@@ -7161,7 +7877,8 @@
    "reason": "failed: keyboard-only controls (arrows/space), no on-screen touch controls; mouse click does not move the character",
    "note": null,
    "provider_id": "92366",
-   "embed": "https://html5.gamemonetize.co/0r3i3sog6g33qldogt176rcsqcbhlxmt/"
+   "embed": "https://html5.gamemonetize.co/0r3i3sog6g33qldogt176rcsqcbhlxmt/",
+   "source": "gamemonetize"
   },
   {
    "slug": "unmatched-basketball",
@@ -7177,7 +7894,8 @@
    "reason": "failed: menu loaded in ~30s but an Earned 500 coins popup could not be dismissed; gameplay never started",
    "note": null,
    "provider_id": "93744",
-   "embed": "https://html5.gamemonetize.co/xhl2lk2hxs2soe7b7hy8dwq6q33oacyk/"
+   "embed": "https://html5.gamemonetize.co/xhl2lk2hxs2soe7b7hy8dwq6q33oacyk/",
+   "source": "gamemonetize"
   },
   {
    "slug": "veg2f874uzu82mvtikks8arw746amvwa",
