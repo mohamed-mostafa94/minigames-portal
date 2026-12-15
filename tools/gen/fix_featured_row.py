@@ -22,7 +22,7 @@ HEAD = {"en": "Featured", "ar": "مميزة", "fr": "À la une"}
 # six empty columns on a desktop and reads as broken.
 OWN = ["alnaji", "arrowmiz"]
 HREF = {"alnaji": "/game/alnaji/", "arrowmiz": "/from-box-games/arrowmiz/"}
-ICON = {"alnaji": "/assets/icons/alnaji-480.v3.webp", "arrowmiz": "/assets/icons/arrowmiz-480.v3.webp"}
+ICON = {"alnaji": "/assets/icons/alnaji-480.v3.webp", "arrowmiz": "/assets/icons/arrowmiz-480.v13.webp"}
 ROW = 10
 
 
