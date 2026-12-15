@@ -6,8 +6,9 @@ The page's own <details><summary>question</summary>answer</details> pairs are th
 nothing is written that is not on the page, and nothing is translated. A page with no FAQ, or
 whose questions cannot be read, is left exactly as it is and reported.
 
-A page that already carries a FAQPage is not touched - its schema may have been written by the
-builder from the same copy, and rewriting it is a different job with its own diff.
+A page that already carries a FAQPage is refreshed from its own <details> pairs, not skipped: when
+an answer is corrected on the page, the schema must follow it. Only a schema that already matches is
+left alone.
 
     python3 tools/gen/add_faq_schema.py --dry
     python3 tools/gen/add_faq_schema.py --slug alnaji
@@ -56,8 +57,20 @@ def apply_page(p, dry=False):
     graph = js.get("@graph")
     if not isinstance(graph, list):
         return "no-graph"
-    if any(n.get("@type") == "FAQPage" for n in graph):
-        return "has"
+    node = next((n for n in graph if n.get("@type") == "FAQPage"), None)
+    if node is not None:
+        # The page's own <details> pairs are the source, so an existing FAQPage is rewritten from
+        # them rather than refused: a page whose visible answer was corrected still carried the old
+        # text in its JSON-LD (Main, 15 Dec 2026: 33 English and 32 French pages).
+        fresh = [{"@type": "Question", "name": q,
+                  "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qs]
+        if node.get("mainEntity") == fresh:
+            return "has"
+        node["mainEntity"] = fresh
+        out = s[:m.start(2)] + json.dumps(js, ensure_ascii=False) + s[m.end(2):]
+        if not dry:
+            p.write_text(out, encoding="utf-8")
+        return "refreshed"
     graph.append({
         "@type": "FAQPage",
         "mainEntity": [{"@type": "Question", "name": q,
@@ -76,7 +89,7 @@ def main():
     ap.add_argument("--slug")
     args = ap.parse_args()
 
-    counts = {"added": 0, "has": 0, "no-faq": 0, "no-jsonld": 0, "no-graph": 0}
+    counts = {"added": 0, "refreshed": 0, "has": 0, "no-faq": 0, "no-jsonld": 0, "no-graph": 0}
     touched = []
     for lang in LANGS:
         base = ROOT / lang
@@ -90,7 +103,7 @@ def main():
                 continue
             r = apply_page(f, args.dry)
             counts[r] = counts.get(r, 0) + 1
-            if r == "added":
+            if r in ("added", "refreshed"):
                 touched.append(str(f.relative_to(ROOT)))
     print(" | ".join("%s %d" % (k, v) for k, v in counts.items() if v))
     for t in touched[:20]:

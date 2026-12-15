@@ -26,6 +26,26 @@ K = 5
 
 SUMMARY = re.compile(r"(?is)<summary\b[^>]*>.*?</summary>")
 
+# Instructions that every game page carries and that say nothing about the game itself: how the
+# frame works, how to reload it, that there is nothing to download, that the page was checked in a
+# desktop browser. They are functional text, not padding (Main, 15 Dec 2026), and measuring them
+# makes every page look like every other page. A paragraph that matches one of these is left out of
+# the comparison entirely.
+STRUCT = re.compile(
+    r"(?:no download|no account|no install|nothing to download|بلا تحميل|بدون تحميل|بلا حساب"
+    r"|sans installation|sans téléchargement|sans compte"
+    r"|reload|refresh|أعد التحميل|إعادة التحميل|rechargez|rafraîch"
+    r"|in the frame at the top|الإطار أعلى الصفحة|dans le cadre en haut"
+    r"|turn your phone|أدر هاتفك|tournez votre téléphone"
+    r"|tested in a desktop browser|اتفحصت في متصفح|testé dans un navigateur"
+    r"|free, light and fast|مجانية وخفيفة)", re.I)
+PARA = re.compile(r"(?is)<(p|li)\b[^>]*>(.*?)</\1>")
+
+
+def _drop_struct(m):
+    text = re.sub(r"<[^>]+>", " ", m.group(2))
+    return " " if STRUCT.search(text) else m.group(0)
+
 
 def page_html(path):
     """The page with its FAQ questions removed.
@@ -34,7 +54,8 @@ def page_html(path):
     and "does it work on a phone". The answers are what must differ, so the questions are taken out
     before anything is compared (Main, 15 Dec 2026).
     """
-    return SUMMARY.sub(" ", path.read_text(encoding="utf-8", errors="ignore"))
+    h = SUMMARY.sub(" ", path.read_text(encoding="utf-8", errors="ignore"))
+    return PARA.sub(_drop_struct, h)
 
 
 def shingles(words):
