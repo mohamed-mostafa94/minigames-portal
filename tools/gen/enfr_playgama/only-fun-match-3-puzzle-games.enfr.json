@@ -275,8 +275,8 @@
     "Yes, Arabic is one of the fourteen listed languages."
    ],
    [
-    "Yes, purchases are part of it.",
-    "Yes, this one carries purchases inside."
+    "Are there in-app purchases?",
+    "Yes, purchases are part of it."
    ]
   ],
   "fr": [
@@ -301,8 +301,8 @@
     "Oui, l'arabe est l'une des quatorze langues listées."
    ],
    [
-    "Oui, il en fait partie.",
-    "Oui, ce jeu en comporte."
+    "Y a-t-il des achats intégrés ?",
+    "Oui, il en fait partie."
    ]
   ]
  },
