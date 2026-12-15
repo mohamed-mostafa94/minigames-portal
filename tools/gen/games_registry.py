@@ -22,6 +22,10 @@ person set by hand.
   python3 tools/gen/games_registry.py --report   # report only
 """
 import json
+import sys
+
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))
+import page_body  # noqa: E402  (the page's own body, measured the same way every gate measures it)
 import pathlib
 import sys
 import time
@@ -79,6 +83,30 @@ def _prior():
 PLAY_TESTS = ROOT / "tools" / "gen" / "play_tests.json"
 
 
+def _page_words(slug):
+    """Words in the page's own body, or 0 when the page carries none."""
+    page = ROOT / "game" / slug / "index.html"
+    if not page.exists():
+        return 0
+    return page_body.article_words(page.read_text(encoding="utf-8", errors="ignore"))
+
+
+def _assigned_at(old, status):
+    """The moment a row became available, carried across a rebuild.
+
+    A rebuild used to drop the field for every catalogue row, so the assigned_at the reconcile
+    wrote - and the age it measures - vanished on the next build (15 Dec 2026 23:00: the
+    rebuild at 22:57 left 25 available rows without one). The field is carried from the row it
+    replaces; a row that is available now and has none gets this moment, marked backfilled
+    because the real one was never recorded.
+    """
+    if old.get("assigned_at"):
+        return old["assigned_at"], old.get("backfilled")
+    if status == "available":
+        return int(time.time()), True
+    return None, old.get("backfilled")
+
+
 def _publish_gate(slug, old, status, plays):
     """A row may only become published with evidence that the game plays.
 
@@ -91,7 +119,14 @@ def _publish_gate(slug, old, status, plays):
     record, and pulling 189 pages out of the index in one day was the bigger risk (Main, 15 Dec
     2026 21:52). Those rows are counted by the report line at the end of this script and are
     tested; one that fails its test comes out of the index then.
+
+    A page with no body is never published, whatever the row says: /game/the-visitor/ served
+    index,follow in three languages with no div.article at all - 0 words, no figure, no FAQ -
+    and this gate had no opinion about it (Main, 15 Dec 2026 23:00). Zero words is a refusal,
+    not a warning.
     """
+    if _page_words(slug) < 1:
+        return "written"
     if status != "published":
         return status
     if old.get("status") == "published":
@@ -126,6 +161,8 @@ def main():
     retired = load(ROOT / "tools" / "gen" / "retired_games.json", {})
     cands = load(CANDS, [])
     plays = load(PLAY_TESTS, {"tests": {}}).get("tests") or {}
+    hold = load(ROOT / "tools" / "gen" / "noindex_hold.json", {}) or {}
+    held = set(hold.get("held") or {}) | set(hold.get("content_holds") or {})
 
     games = {}
     for g in catalogue:
@@ -136,10 +173,19 @@ def main():
                   else old.get("status") if old.get("status") in ("rejected", "removed")
                   or (old.get("manual") and old.get("status")) else "published")
         status = _publish_gate(slug, old, status, plays)
+        # A hold outranks any status a rebuild derives from a page file (Main, 15 Dec 2026 23:00):
+        # the-visitor was held, then raised back to published by a rebuild at 22:57 because the
+        # generator never read noindex_hold.json. A held slug keeps the status it had, and never
+        # leaves the hold by being rebuilt.
+        if slug in held and status == "published":
+            status = old.get("status") if old.get("status") not in (None, "published") else "available"
+        assigned_at, backfilled = _assigned_at(old, status)
         games[slug] = {
             "slug": slug,
             "title": (g.get("name") or {}).get("en") if isinstance(g.get("name"), dict) else g.get("name"),
             "category": g.get("cat"),
+            "assigned_at": assigned_at,
+            "backfilled": backfilled,
             # "rejected" and a status a person set by hand (manual: true) both survive a rebuild;
             # everything else a catalogue game has is published by definition, its page exists.
             # A slug a person held back (noindex_hold.json) is never published by a rebuild: the
@@ -196,7 +242,7 @@ def main():
             "category": (c.get("site") or c.get("cat") or "").strip().lower(),
             "status": status,
             "assigned_to": assigned,
-            "assigned_at": since if status == "assigned" else None,
+            "assigned_at": _assigned_at(old, status)[0],
             "tested_at": old.get("tested_at"),
             "tested_by": old.get("tested_by"),
             "input": old.get("input"),

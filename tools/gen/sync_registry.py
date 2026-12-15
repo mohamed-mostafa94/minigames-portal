@@ -13,6 +13,9 @@ Counts are always recomputed from the rows before the file is written.
 """
 import argparse, json, os, sys, time, datetime, re
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import page_body  # noqa: E402  (the page's own body, measured the same way every gate measures it)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 REG = os.path.join(ROOT, 'registry.json')
 TESTS = os.path.join(ROOT, 'tools', 'gen', 'play_tests.json')
@@ -41,6 +44,32 @@ def now_epoch():
     number, not a formatted date: one shape, read by arithmetic, never re-parsed.
     """
     return int(time.time())
+
+
+def page_words(slug):
+    """Words in the page's own body, or 0 when the page carries none."""
+    page = os.path.join(GAMES, slug, 'index.html')
+    if not os.path.isfile(page):
+        return 0
+    with open(page, encoding='utf-8', errors='ignore') as f:
+        return page_body.article_words(f.read())
+
+
+def check_bodies(rows):
+    """A published row whose page has no body is a violation, not a note.
+
+    /game/the-visitor/ was published and index,follow in three languages with no div.article at
+    all: 0 words, no figure, no FAQ. Nothing measured the body, so nothing objected (Main, 15
+    Dec 2026 23:00). Zero words means the page cannot be published, whatever the row says.
+    """
+    bad = [s for s, g in rows.items() if g.get('status') == 'published' and page_words(s) < 1]
+    if bad:
+        print('published rows whose page has no body: %d' % len(bad))
+        for s in bad[:20]:
+            print('  ' + s)
+        return 1
+    print('every published row has a body on its page')
+    return 0
 
 
 def check_counts(reg):
@@ -185,6 +214,11 @@ def main():
                 print('refused %s: no registry row' % s)
                 rc = 1
                 continue
+            if page_words(s) < 1:
+                print('refused %s: the page has no body - 0 words in div.article, so there is '
+                      'nothing to publish' % s)
+                rc = 1
+                continue
             g['status'] = 'published'
             g['tested_at'] = now
             g['tested_by'] = 'boxgames games desk'
@@ -196,6 +230,7 @@ def main():
     if a.check:
         rc = max(rc, check_available(rows))
         rc = max(rc, check_counts(reg))
+        rc = max(rc, check_bodies(rows))
     if a.check_sitemap:
         rc = max(rc, check_sitemap())
     print('counts: published=%d available=%d' % (reg['counts']['published'], reg['counts']['available']))
