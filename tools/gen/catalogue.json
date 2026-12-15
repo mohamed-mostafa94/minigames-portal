@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 50,
+  "action": 48,
   "arcade": 205,
   "puzzle": 208,
   "racing": 23,
@@ -9,7 +9,7 @@
   "sports": 31,
   "strategy": 14,
   "two-player": 14,
-  "all": 572
+  "all": 570
  },
  "games": [
   {
@@ -10094,24 +10094,6 @@
    }
   },
   {
-   "slug": "shadow-duel",
-   "cat": "action",
-   "label": null,
-   "title": {
-    "en": "Shadow Duel: a samurai duel in ink and moonlight",
-    "ar": "Shadow Duel: مبارزة ساموراي بالحبر وضوء القمر",
-    "fr": "Shadow Duel : un duel de samouraïs à l'encre et au clair de lune"
-   },
-   "listed_in": [
-    "action"
-   ],
-   "name": {
-    "en": "Shadow Duel: 2D Fighting Skill Game",
-    "ar": "Shadow Duel: 2D Fighting Skill Game",
-    "fr": "Shadow Duel: 2D Fighting Skill Game"
-   }
-  },
-  {
    "slug": "summer-rider-3d",
    "cat": "arcade",
    "label": null,
@@ -10523,24 +10505,6 @@
     "en": "Would You Like to See My Ants? Simulation Game",
     "ar": "Would You Like to See My Ants? Simulation Game",
     "fr": "Would You Like to See My Ants? Simulation Game"
-   }
-  },
-  {
-   "slug": "your-obby-labyrinth",
-   "cat": "action",
-   "label": null,
-   "title": {
-    "en": "Your Obby Labyrinth: doors, levers and friends in a 3D maze",
-    "ar": "Your Obby Labyrinth: متاهات وأصدقاء",
-    "fr": "Your Obby Labyrinth : portes, leviers et amis dans un labyrinthe 3D"
-   },
-   "listed_in": [
-    "action"
-   ],
-   "name": {
-    "en": "Your Obby Labyrinth: Multiplayer Maze Adventure",
-    "ar": "Your Obby Labyrinth: Multiplayer Maze Adventure",
-    "fr": "Your Obby Labyrinth: Multiplayer Maze Adventure"
    }
   }
  ]

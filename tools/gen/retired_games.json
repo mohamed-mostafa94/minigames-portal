@@ -38,5 +38,17 @@
   "reason": "Owner decision: store art shows Santa and a Christmas tree; holiday imagery is not allowed on the site, whatever the game itself is about.",
   "redirect": "/category/arcade/",
   "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects. Live check on 2026-12-15 before this push: https://boxgames.online/game/soccerlat-3d-football-online/ returned 200, so the 301 takes effect when this commit deploys; python3 tools/gen/retire_games.py reports OK on this tree."
+ },
+ "your-obby-labyrinth": {
+  "date": "2026-12-15",
+  "reason": "Owner rule: store art shows a woman chained in a cell; women in images are not allowed on the site.",
+  "redirect": "/category/arcade/",
+  "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects; python3 tools/gen/retire_games.py reports OK on this tree."
+ },
+ "shadow-duel": {
+  "date": "2026-12-15",
+  "reason": "Owner rule: store art shows a woman warrior in a red dress; women in images are not allowed on the site.",
+  "redirect": "/category/arcade/",
+  "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects; python3 tools/gen/retire_games.py reports OK on this tree."
  }
 }
