@@ -31,8 +31,13 @@ fi
 U=$(cat "$VAULT/username")
 P=$(cat "$VAULT/password")
 ASKPASS=$(mktemp)
-printf '%s\n' '#!/bin/bash' \
-  'case "$1" in *sername*) printf "%s\\n" "$BOXGAMES_USER" ;; *) printf "%s\\n" "$BOXGAMES_PASS" ;; esac' > "$ASKPASS"
+cat > "$ASKPASS" <<'ASKEOF'
+#!/bin/bash
+case "$1" in
+  *sername*) printf '%s\n' "$BOXGAMES_USER" ;;
+  *)          printf '%s\n' "$BOXGAMES_PASS" ;;
+esac
+ASKEOF
 chmod +x "$ASKPASS"
 export BOXGAMES_USER="$U" BOXGAMES_PASS="$P" GIT_ASKPASS="$ASKPASS" GIT_TERMINAL_PROMPT=0
 trap 'rm -f "$ASKPASS"' EXIT
