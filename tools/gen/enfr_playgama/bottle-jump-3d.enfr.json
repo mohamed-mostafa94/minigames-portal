@@ -1,0 +1,262 @@
+{
+ "slug": "bottle-jump-3d",
+ "name": "Bottle Jump 3D",
+ "publisher": "Playgama",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Bottle Jump 3D is a bottle-flip game: throw it so it turns in the air and land it standing on its base, past the obstacles of one room and then the next, collecting gold caps that unlock new looks.",
+  "fr": "Bottle Jump 3D est un jeu de lancer de bouteille : la lancer pour qu'elle tourne en l'air et la faire retomber debout sur sa base, entre les obstacles d'une pièce puis d'une autre, en ramassant des capsules dorées qui débloquent des apparences."
+ },
+ "controls": {
+  "en": [
+   "One tap on the screen flips the bottle, and two taps make it jump higher and spin in the air",
+   "Do not touch the ground and do not land the bottle on its side, since a fall costs you the attempt",
+   "The publisher's list, and we have not tried the tap and the double tap with our own hands"
+  ],
+  "fr": [
+   "Un appui sur l'écran retourne la bouteille, et deux appuis la font sauter plus haut et tourner en l'air",
+   "Ne pas toucher le sol et ne pas la faire retomber sur le côté, car une chute coûte l'essai",
+   "La liste de l'éditeur, et nous n'avons pas essayé l'appui et le double appui de nos mains"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Bottle Jump 3D: flip it and land it standing",
+   "description": "A bottle-flip arcade game: tap to turn the bottle and land it on its base, double tap for a higher jump, past room obstacles, with gold caps for new looks."
+  },
+  "fr": {
+   "title": "Bottle Jump 3D : la retourner et la poser debout",
+   "description": "Un jeu de lancer de bouteille : un appui la retourne et elle doit retomber sur sa base, deux appuis pour un saut plus haut, avec des capsules dorées."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Bottle Jump 3D is",
+    "p": [
+     "A short-round arcade game built on the water bottle flip: you throw it into the air so it turns, and the task is to land it standing on its base.",
+     "The store files it under arcade, platform and physics, with tags for casual games, jumping and timing. The developer is Azur Games, and the publisher calls it the phone version of the well-known bottle-flip challenge."
+    ]
+   },
+   {
+    "h2": "The goal: a bottle that stands",
+    "p": [
+     "The stated goal is to finish every level safely, and the publisher's phrase for it is landing a jump that leaves the bottle standing upright.",
+     "There is no opponent and no clock mentioned here, since the opponent is the floor and the bottle itself, and if it meets the ground on anything but its base the attempt is over."
+    ]
+   },
+   {
+    "h2": "One tap or two",
+    "p": [
+     "The control list is as simple as it gets: tap the screen and the bottle turns, tap twice and it jumps higher and spins in the air.",
+     "The difference between the two is the difference between an ordinary attempt and one that needs arithmetic, since a higher jump gives distance and more spin, and too much spin is what drops the bottle on its side."
+    ]
+   },
+   {
+    "h2": "The obstacles between rooms",
+    "p": [
+     "The bottle does not flip in empty space, since it has to cross obstacles and reach the end of the path and then the next room.",
+     "The publisher says the levels hold decorations that can be interacted with, and that some of them help you finish the task, which makes the room part of the answer."
+    ]
+   },
+   {
+    "h2": "Two hundred levels and more",
+    "p": [
+     "The publisher announces more than two hundred levels and challenges you to finish them all on the first attempt.",
+     "That number explains the design, since the round is very short and the retry immediate, so levels need precision rather than time."
+    ]
+   },
+   {
+    "h2": "Gold caps and skins",
+    "p": [
+     "As you play you collect gold caps, which are the game's currency, and they unlock new bottle skins, with the publisher naming milk, cola and others of an odd character.",
+     "Progress here is mostly cosmetic, since the player changes the look of the bottle they flip, and that is what gives a reason to replay levels and collect more."
+    ]
+   },
+   {
+    "h2": "The floor is the opponent",
+    "p": [
+     "The most important line in the description is that the ground is not to be touched if you do not want the bottle crushed, which makes landing either the right ending of a round or the wrong one.",
+     "Every jump is therefore calculated in advance, where the bottle will land and at what angle, and that calculation is the whole game."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "The store data lists the game for Android, iOS and desktop, in portrait.",
+     "The publisher also says the game needs no network connection, so it works without wifi, which makes it one of those games to open in dead time with no waiting for a download."
+    ]
+   },
+   {
+    "h2": "The language",
+    "p": [
+     "The record announces English alone, so there is no Arabic interface.",
+     "The text in this genre is little by nature, a cap counter, the names of skins and buttons, so it does not block anyone who does not read English."
+    ]
+   },
+   {
+    "h2": "Tips for the first flip",
+    "p": [
+     "Start with a single tap until you understand how much spin it gives, then try the double tap once you know where the bottle usually lands.",
+     "Look at the surface it will settle on before you tap, since a room is read from the end to the start: pick the spot, then throw. And if the bottle falls, do not repeat the same tap, because blind repetition gives the same fall."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a game to open for a minute and close, anyone who likes short challenges repeated without boredom, and anyone playing on a phone on the move.",
+     "It does not suit someone looking for a story, deep progress or competition with others, since what is here is hand skill and collecting caps."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not thrown a bottle in Bottle Jump 3D. Everything here comes from the publisher's description, its control list and the store fields: the tap and double tap, the obstacles, the caps and skins, the number of levels, the orientation and the language.",
+     "We do not write that we passed a level or that the bottle stood, because that needs a hand on the screen and not a line in a record."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Bottle Jump 3D",
+    "p": [
+     "Un jeu d'arcade à manches courtes bâti sur le lancer de bouteille d'eau : on la jette en l'air pour qu'elle tourne, et il faut la faire retomber debout sur sa base.",
+     "La fiche le classe en arcade, plateforme et physique, avec des étiquettes jeu léger, saut et timing. Le développeur est Azur Games, et l'éditeur parle de la version mobile du défi de la bouteille connu."
+    ]
+   },
+   {
+    "h2": "Le but : une bouteille debout",
+    "p": [
+     "Le but annoncé est de finir chaque niveau sans encombre, et la formule de l'éditeur est de réussir un saut qui laisse la bouteille droite.",
+     "Il n'y a ni adversaire ni horloge mentionnée ici, car l'adversaire est le sol et la bouteille elle-même, et si elle touche le sol autrement que sur sa base l'essai est terminé."
+    ]
+   },
+   {
+    "h2": "Un appui ou deux",
+    "p": [
+     "La liste est des plus simples : un appui sur l'écran et la bouteille tourne, deux appuis et elle saute plus haut en tournant davantage.",
+     "La différence entre les deux est celle entre un essai ordinaire et un essai qui demande du calcul, car un saut plus haut donne de la distance et plus de rotation, et trop de rotation la fait retomber sur le côté."
+    ]
+   },
+   {
+    "h2": "Les obstacles entre les pièces",
+    "p": [
+     "La bouteille ne saute pas dans le vide, car elle doit franchir des obstacles et atteindre le bout du chemin puis la pièce suivante.",
+     "L'éditeur dit que les niveaux contiennent des décors avec lesquels interagir et que certains de ces éléments aident à finir la tâche, ce qui fait de la pièce une part de la réponse et non un fond."
+    ]
+   },
+   {
+    "h2": "Deux cents niveaux et plus",
+    "p": [
+     "L'éditeur annonce plus de deux cents niveaux et vous met au défi de tous les finir au premier essai.",
+     "Ce chiffre explique la conception, car la manche est très courte et la reprise immédiate, donc les niveaux ne demandent pas de temps mais de la précision à chacun."
+    ]
+   },
+   {
+    "h2": "Capsules dorées et apparences",
+    "p": [
+     "En jouant, on ramasse des capsules dorées, la monnaie du jeu, qui débloquent de nouvelles apparences de bouteille, l'éditeur citant le lait, le cola et d'autres au caractère étrange.",
+     "Le progrès est ici surtout visuel, car le joueur change l'allure de la bouteille qu'il lance, et c'est ce qui donne une raison de rejouer les niveaux et d'en ramasser davantage."
+    ]
+   },
+   {
+    "h2": "Le sol est l'adversaire",
+    "p": [
+     "La phrase la plus importante de la description est que le sol ne se touche pas si l'on ne veut pas la bouteille écrasée, ce qui fait de la réception la bonne fin d'une manche ou la mauvaise.",
+     "Chaque saut se calcule donc d'avance, où la bouteille retombera et sous quel angle, et ce calcul est tout le jeu."
+    ]
+   },
+   {
+    "h2": "Téléphone et orientation",
+    "p": [
+     "Le jeu est annoncé sur Android, iOS et ordinateur, et se joue en vertical.",
+     "L'éditeur dit aussi que le jeu ne demande aucune connexion, donc il fonctionne sans wifi, ce qui en fait un jeu à ouvrir dans les temps morts sans attendre un téléchargement."
+    ]
+   },
+   {
+    "h2": "La langue",
+    "p": [
+     "La fiche annonce l'anglais seul, donc il n'y a pas d'interface arabe.",
+     "Le texte dans ce genre est mince par nature, un compteur de capsules, des noms d'apparences et des boutons, donc il ne bloque pas qui ne lit pas l'anglais."
+    ]
+   },
+   {
+    "h2": "Conseils pour le premier lancer",
+    "p": [
+     "Commencez par un seul appui jusqu'à comprendre la rotation qu'il donne, puis essayez le double appui quand vous savez où la bouteille retombe d'habitude.",
+     "Regardez la surface de réception avant d'appuyer, car une pièce se lit de la fin vers le début : choisissez l'endroit, puis lancez. Et si la bouteille tombe, ne répétez pas le même appui, car la répétition aveugle donne la même chute."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut un jeu à ouvrir une minute et à fermer, à qui aime les défis courts répétés sans lassitude, et à qui joue sur téléphone en déplacement.",
+     "Pas à qui cherche une histoire, une progression profonde ou une compétition avec d'autres, car ici il y a habileté de la main et collection de capsules."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas lancé de bouteille dans Bottle Jump 3D. Tout ici vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : l'appui et le double appui, les obstacles, les capsules et les apparences, le nombre de niveaux, l'orientation et la langue.",
+     "Nous n'écrivons pas que nous avons passé un niveau ni que la bouteille est restée debout, car cela demande une main sur l'écran."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "Tap to turn the bottle, and double tap for a higher jump and more spin, according to the publisher's list."
+   ],
+   [
+    "What is the aim?",
+    "To land the bottle standing on its base and cross the obstacles into the next room."
+   ],
+   [
+    "How many levels are there?",
+    "The publisher announces more than two hundred."
+   ],
+   [
+    "Why collect the caps?",
+    "They unlock new bottle skins, such as milk, cola and others."
+   ],
+   [
+    "Does it need the internet?",
+    "No, the publisher says it works without wifi."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No, the announced language is English alone, so there is no Arabic interface."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment jouer ?",
+    "Un appui retourne la bouteille, et deux appuis donnent un saut plus haut et plus de rotation, selon la liste de l'éditeur."
+   ],
+   [
+    "Quel est le but ?",
+    "Faire retomber la bouteille debout sur sa base et franchir les obstacles vers la pièce suivante."
+   ],
+   [
+    "Combien de niveaux ?",
+    "L'éditeur en annonce plus de deux cents."
+   ],
+   [
+    "Pourquoi ramasser les capsules ?",
+    "Elles débloquent de nouvelles apparences, comme le lait, le cola et d'autres."
+   ],
+   [
+    "Faut-il une connexion ?",
+    "Non, l'éditeur dit qu'il fonctionne sans wifi."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non, la langue annoncée est l'anglais seul, donc pas d'interface arabe."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for bottle-jump-3d. Facts mirror the Arabic block at tools/gen/ar_playgama/bottle-jump-3d.ar.json exactly, which comes from the Playgama catalogue record (Azur Games): bottle-flip arcade, the goal is to finish every level by landing the bottle standing, do not touch the floor or the bottle is crushed, more than 200 levels, level decorations can be interacted with and some help, gold caps unlock bottle skins (milk, cola and others), tap to flip, double tap for a higher jump and more spin, works offline, portrait, English only with no Arabic interface, no in-game purchases, Android/iOS/Desktop. Not played by us; the article says so."
+}
