@@ -44,7 +44,10 @@ def changed_slugs():
 
 
 def main():
+    import exclusions
     slugs = sorted({p.parent.name for p in (ROOT / "game").glob("*/index.html")})
+    # a page being taken out of the index is not a page being published
+    slugs = [s for s in slugs if not exclusions.blocked(s)[0]]
     if "--changed" in sys.argv:
         touched = changed_slugs()
         if not touched:
