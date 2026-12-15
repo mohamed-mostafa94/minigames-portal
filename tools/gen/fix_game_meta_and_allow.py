@@ -27,8 +27,11 @@ PAGES = [ROOT / "game", ROOT / "ar" / "game", ROOT / "fr" / "game"]
 def one(p, apply):
     s = p.read_text(encoding="utf-8")
     before = s
-    s = re.sub(r'(<iframe id="gameFrame"(?![^>]*\ballow=)[^>]*?)\s*>',
-               lambda m: m.group(1) + " " + ALLOW + ">", s, count=1)
+    # The frame's attributes are not in a fixed order: seven games carry
+    # `<iframe allowfullscreen="" data-src=... id="gameFrame">`, so matching on
+    # `<iframe id="gameFrame"` skipped them and left 21 pages without the permission.
+    s = re.sub(r'<iframe(?=[^>]*\bid="gameFrame")(?![^>]*\ballow=)([^>]*?)>',
+               lambda m: "<iframe" + m.group(1) + " " + ALLOW + ">", s, count=1)
     t = re.search(r"<title>(.*?)</title>", s, re.S)
     if t:
         title = t.group(1)

@@ -98,7 +98,11 @@ def main():
             if not (120 <= dl <= 155):
                 problems.append("%s desc %d" % (lang, dl))
             t = d["meta"][lang]["title"]
-            if "|" in t or " - " in t:
+            # A dash inside the game's own name is part of the name ("3D Chess - Arcane Edition").
+            # The separator this gate refuses is the one a writer adds between the name and a
+            # description, so the name itself is removed before the dash is looked for.
+            rest = t[len(d["name"]):] if t.startswith(d["name"]) else t
+            if "|" in rest or " - " in rest:
                 problems.append("%s title separator" % lang)
             if len(d["controls"][lang]) < 1:
                 problems.append("%s controls" % lang)
