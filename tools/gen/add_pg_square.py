@@ -50,7 +50,12 @@ def main(argv):
     tally = {}
     for pre in ('', 'ar/', 'fr/'):
         base = ROOT / pre if pre else ROOT
-        for f in sorted((base / 'game').glob('*/index.html')):
+        files = sorted((base / 'game').glob('*/index.html'))
+        files += sorted((base / 'category').glob('*/index.html'))
+        g = base / 'games' / 'index.html'
+        if g.exists():
+            files.append(g)
+        for f in files:
             s = f.read_text(encoding='utf-8')
             out, why = insert(s)
             tally[why] = tally.get(why, 0) + 1

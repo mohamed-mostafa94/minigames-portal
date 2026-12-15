@@ -48,13 +48,21 @@ body.expanded .stage-frame .stage-ctl{
   z-index:80;
 }
 
-/* pg-ads 2026-12-15: the box is reserved before the ad arrives (desktop 90, mobile 250) */
-.pg-ad{display:block;margin:18px auto;max-width:760px;width:100%;min-height:250px}
-.pg-ad>div{min-height:250px;width:100%}
-@media(min-width:760px){.pg-ad{min-height:90px}.pg-ad>div{min-height:90px}}
+/* pg-ads 2026-12-15: the box is reserved before the ad arrives, and the box is exactly the
+   size we ask for - a 300x250 creative in a 390px box sat left-aligned with a dark gap on the
+   right (measured on 390: iframe x=0 w=300 inside a 390 box), and a 728x90 in a 760 box sat
+   16px left of centre. Three placements: banner_1 under the games rail, banner_3 square in the
+   article text, banner_4 in the header under the nav bar. */
+.pg-ad{display:block;margin:18px auto;width:100%;max-width:728px;min-height:90px}
+.pg-ad>div{min-height:90px;width:100%}
+@media(max-width:759px){.pg-ad{max-width:300px;min-height:250px}.pg-ad>div{min-height:250px}}
 
-/* pg-ads 2026-12-15 22:09 (Main: square unit in the middle of the article text): centred,
-   one unit per page, height reserved before the ad arrives - 280 desktop / 250 mobile. */
-.pg-ad-sq{max-width:300px;min-height:250px;margin:22px auto}
-.pg-ad-sq>div{min-height:250px;width:100%}
-@media(min-width:760px){.pg-ad-sq{max-width:336px;min-height:280px}.pg-ad-sq>div{min-height:280px}}
+/* square unit in the middle of the article text: 336x280 desktop, 300x250 phone (Main, 22:09) */
+.pg-ad-sq{max-width:336px;min-height:280px;margin:22px auto}
+.pg-ad-sq>div{min-height:280px;width:100%}
+@media(max-width:759px){.pg-ad-sq{max-width:300px;min-height:250px}.pg-ad-sq>div{min-height:250px}}
+
+/* header unit under the nav bar: 728x90 desktop, a 320x50 strip on a phone (Main, 22:11) */
+.pg-ad-hd{max-width:728px;min-height:90px;margin:16px auto 18px}
+.pg-ad-hd>div{min-height:90px;width:100%}
+@media(max-width:759px){.pg-ad-hd{max-width:320px;min-height:50px;margin:16px auto 16px}.pg-ad-hd>div{min-height:50px}}

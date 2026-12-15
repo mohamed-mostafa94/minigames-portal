@@ -68,9 +68,9 @@ def targets(all_langs):
         g = base / 'games' / 'index.html'
         if g.exists():
             yield g, 'list'
-    home = ROOT / 'index.html'
-    if home.exists():
-        yield home, 'list'
+    for home in (ROOT / 'index.html', ROOT / 'ar' / 'index.html', ROOT / 'fr' / 'index.html'):
+        if home.exists():
+            yield home, 'list'
 
 
 def main(argv):

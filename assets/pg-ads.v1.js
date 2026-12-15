@@ -23,10 +23,15 @@
         // container and the ad is cropped (measured on 390: iframe 728x90 inside a 390 box).
         // v1.3 (Main, 15 Dec 2026 22:09): a square unit inside the article body. Same box, a
         // different shape, so the size is chosen from the box rather than from the width alone.
+        // v1.3 (Main, 15 Dec 2026): three placements share this file and each asks for its own
+        // shape - header 728x90 / 320x50, in-article square 336x280 / 300x250, rail banner
+        // 728x90 / 300x250 - chosen from the box's class, not from the width alone.
         var mobile = window.innerWidth < 760;
-        var sq = box.className.indexOf('pg-ad-sq') > -1;
-        var sizes = sq ? (mobile ? [[300, 250]] : [[336, 280]])
-                       : (mobile ? [[300, 250]] : [[728, 90]]);
+        var cn = box.className;
+        var sizes;
+        if (cn.indexOf('pg-ad-hd') > -1) sizes = mobile ? [[320, 50]] : [[728, 90]];
+        else if (cn.indexOf('pg-ad-sq') > -1) sizes = mobile ? [[300, 250]] : [[336, 280]];
+        else sizes = mobile ? [[300, 250]] : [[728, 90]];
         window.pgAds.requestPageAd({ el: el.id, type: box.getAttribute('data-ad'), sizes: sizes });
       } catch (e) { box.setAttribute('data-failed', '1'); }
     }
