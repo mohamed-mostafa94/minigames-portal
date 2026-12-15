@@ -231,3 +231,25 @@ body.expanded .stage-frame{width:min(100vw,calc((100dvh - 44px) * var(--garr,0.5
   margin:auto!important;flex:0 0 auto!important}
 body.expanded .stage>.stage-ctl{position:absolute!important;bottom:0!important;left:50%!important;
   transform:translateX(-50%)!important;top:auto!important;margin:0!important}
+/* Main, 16 Dec 2026 00:06 (fullscreen screenshot): in expanded mode the control row was still parked
+   in the top-right, over the provider's ad close X, and Close + Collapse showed together. Expanded
+   keeps one control, bottom centre, clear of the game and the ad. */
+body.expanded .stage-frame>.stage-ctl{position:absolute!important;top:auto!important;bottom:10px!important;
+  left:50%!important;right:auto!important;inset-inline-end:auto!important;transform:translateX(-50%)!important;
+  z-index:9!important;display:flex!important;gap:8px!important}
+body.expanded .stage-frame>.stage-ctl .bar-btn{position:static!important;background:rgba(13,11,30,.86)!important;
+  color:#fff!important;border:1px solid rgba(255,255,255,.35)!important}
+body.expanded .stage-frame>.stage-ctl #closeBtn{display:none!important}
+/* Main, 16 Dec 2026 00:07 (from Mohamed, verbatim): "انقلو الجمب التاني" - in fullscreen our close
+   control moves to the TOP-LEFT corner, alone, away from everything Playgama draws. Collapse stays
+   bottom centre, so no two controls ever share a corner. */
+body.expanded .stage-frame>.stage-ctl{display:contents!important;position:static!important;top:auto!important;
+  bottom:auto!important;left:auto!important;right:auto!important;transform:none!important}
+body.expanded #closeBtn{position:fixed!important;top:10px!important;left:10px!important;right:auto!important;
+  bottom:auto!important;inset-inline-start:10px!important;inset-inline-end:auto!important;z-index:2147483000!important;
+  display:inline-flex!important;padding:8px 14px!important;background:rgba(13,11,30,.86)!important;color:#fff!important;
+  border:1px solid rgba(255,255,255,.35)!important;border-radius:999px!important;opacity:1!important}
+body.expanded #expandBtn{position:fixed!important;bottom:12px!important;top:auto!important;left:50%!important;
+  right:auto!important;inset-inline-start:auto!important;inset-inline-end:auto!important;transform:translateX(-50%)!important;
+  z-index:2147483000!important;background:rgba(13,11,30,.86)!important;color:#fff!important;
+  border:1px solid rgba(255,255,255,.35)!important;border-radius:999px!important;opacity:1!important}
