@@ -1,0 +1,164 @@
+{
+  "slug": "last-shift-bot-battle",
+  "name": "Last Shift: Bot Battle",
+  "publisher": "GameMonetize",
+  "category": "Shooting",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Last Shift: Bot Battle has two separate goals: keep a reactor hall running until morning or compete with five AI opponents on a match scoreboard.",
+    "fr": "Last Shift: Bot Battle propose deux buts : tenir un hall de réacteur jusqu'au matin ou affronter cinq adversaires contrôlés par le jeu dans un match avec un classement à l'écran."
+  },
+  "controls": {
+    "en": [
+      "On desktop, WASD moves, the mouse changes the view, Space jumps, Shift sprints and Q dashes.",
+      "Tab shows the scoreboard in Bot Battle. Esc or P pauses.",
+      "On mobile, use the left stick to move and drag to look around. The game has automatic fire when on target."
+    ],
+    "fr": [
+      "Sur ordinateur, WASD sert à bouger, la souris à regarder, Espace à sauter, Maj à courir et Q à faire une ruée.",
+      "Tab affiche le classement en Bot Battle. Échap ou P met en pause.",
+      "Sur mobile, bougez avec le stick gauche et faites glisser le doigt pour regarder autour de vous. Le tir se déclenche automatiquement sur une cible."
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Last Shift: Bot Battle, two ways to play the reactor halls",
+      "description": "Take a night shift against rogue robots or a five-minute match against five AI rivals in Last Shift: Bot Battle. Compare the two modes and their goals."
+    },
+    "fr": {
+      "title": "Last Shift: Bot Battle, deux façons de jouer dans les halls du réacteur",
+      "description": "Assurez un service de nuit face aux robots ou affrontez cinq bots en cinq minutes dans Last Shift: Bot Battle. Les deux modes ont des objectifs distincts."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "Choose between the clock and the scoreboard",
+        "p": [
+          "Last Shift: Bot Battle opens in a reactor complex. The title screen calls its main option Clock In. That launches Night Shift, a wave-defense mode in which rogue maintenance robots interrupt the work. Bot Battle is a separate option from the main menu. It sets up a short free-for-all with computer-controlled competitors rather than a shift through the night.",
+          "Decide which kind of session you want before choosing. On the night shift, success means making it to a particular hour. In the other mode, your position is measured against the five AI operators in the same match. The different clocks are the easiest way to tell which goal you are playing for."
+        ]
+      },
+      {
+        "h2": "Make it from 22:00 to 06:00",
+        "p": [
+          "Night Shift takes place from 22:00 to 06:00 on the game clock. Waves of rogue maintenance robots appear during those hours. At the end of each hour, you can pick an upgrade before the next part of the shift. Look at the new choice when it appears rather than expecting the start of the night and the last hour to play the same way.",
+          "Do not confuse the upgrade you choose during an hourly break with the workshop on the main menu. The workshop uses the pay you earn. This gives the night two kinds of progress to follow: the current attempt moving toward morning, and the pay that can be spent on upgrades from the workshop. The clock tells you how far through the current shift you are, not how much you can spend."
+        ]
+      },
+      {
+        "h2": "Read the Bot Battle match display",
+        "p": [
+          "Bot Battle is a five-minute free-for-all with five AI soldier bots. The first to reach 15 eliminations wins. If you are taken out during the match, you can respawn instead of sitting out the rest of the timer. The match display lets you keep track of the time, your score and your position among the six competitors.",
+          "Open the scoreboard with Tab when you want to see how the match is going. Its role is different from the overnight clock: reaching the next hour is not a goal in this mode. If you return to the game after a respawn, check the scoreboard to see what changed. There is no need to assume that the number shown when you last looked is still the match situation."
+        ]
+      },
+      {
+        "h2": "Check the hall and the daily shift",
+        "p": [
+          "The game lists two halls: Reactor Hall B and Coolant Hall C. The menu names the halls separately, so check which one is available when you open the game. The daily shift option is also separate from Clock In and Bot Battle. It offers a different twist each day, and daily contracts give you extra goals to check on the title screen.",
+          "When you are choosing a mode, keep the daily contracts separate from the conditions for finishing. On an ordinary shift, 06:00 is still the target. In Bot Battle, 15 eliminations and the five-minute clock are the important match numbers. A contract can give you something else to work toward without changing the core goal of the mode you selected."
+        ]
+      },
+      {
+        "h2": "Get used to the movement controls",
+        "p": [
+          "At a keyboard, you move with WASD and look around with the mouse. Space jumps, Shift sprints and Q dashes. P or Escape pauses and shows the break screen. On a phone, the left stick handles movement and dragging changes the view. The publisher lists desktop and mobile play in portrait or landscape.",
+          "Before looking at upgrades and daily contracts, choose a mode and make sure the movement and view controls feel clear. The game can put you in a first-person room that looks similar across modes. Read the clock at the top to tell whether you have started the overnight shift or the timed match."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Choisissez entre l'horloge et le classement",
+        "p": [
+          "Last Shift: Bot Battle se déroule dans un complexe qui abrite un réacteur. L'option principale, Clock In, lance Night Shift, un mode où des vagues de robots de maintenance perturbent le service de nuit. Bot Battle est une autre option du menu principal. Elle ouvre un match court où chacun joue pour soi face à des adversaires contrôlés par le jeu.",
+          "Choisissez le type de partie qui vous intéresse. Pour le service de nuit, l'objectif est de tenir jusqu'à une heure précise. Dans l'autre mode, votre place dépend de votre score par rapport à celui des cinq bots présents. Regardez le type de chrono à l'écran pour vous rappeler ce que la partie vous demande."
+        ]
+      },
+      {
+        "h2": "Tenez de 22 h à 6 h",
+        "p": [
+          "Night Shift commence à 22 h et se termine à 6 h à l'horloge du jeu. Des vagues de robots de maintenance apparaissent pendant le service. À la fin de chaque heure, vous pouvez choisir une amélioration pour la suite. Regardez les options qui apparaissent après une heure au lieu de vous attendre à jouer la fin du service comme son début.",
+          "Le choix entre deux heures ne se confond pas avec l'atelier du menu principal. L'atelier permet de dépenser la paie gagnée. Il y a donc deux progressions à suivre : le service en cours qui se rapproche du matin et la paie qui sert aux améliorations de l'atelier. L'horloge renseigne sur la première, pas sur la somme disponible dans le menu."
+        ]
+      },
+      {
+        "h2": "Lisez le tableau de Bot Battle",
+        "p": [
+          "Bot Battle est un chacun pour soi de cinq minutes avec cinq adversaires contrôlés par le jeu. Le premier à 15 éliminations l'emporte. Si vous êtes éliminé pendant le match, vous pouvez réapparaître plutôt que d'attendre la fin du temps. Le haut de l'écran indique le temps, votre score et votre place parmi les six concurrents.",
+          "Affichez le classement avec Tab si vous voulez savoir où vous en êtes. Il n'a pas la même fonction que l'horloge du service de nuit : atteindre l'heure suivante n'est pas un objectif dans ce mode. Après une réapparition, regardez de nouveau votre place pour voir ce qui s'est passé, au lieu de vous fier au score que vous aviez vu quelques instants plus tôt."
+        ]
+      },
+      {
+        "h2": "Regardez quel hall et quel défi sont proposés",
+        "p": [
+          "Le jeu présente deux halls, Reactor Hall B et Coolant Hall C. Le menu les nomme séparément, ce qui permet de vérifier lequel est disponible quand vous lancez le jeu. Le service quotidien a aussi son propre bouton, à côté de Clock In et de Bot Battle. Il propose une variante chaque jour et des contrats quotidiens affichent des buts à part dans le menu.",
+          "Distinguez les contrats des conditions de fin de partie. Dans le service ordinaire, le cap reste 6 h. En Bot Battle, ce qui compte, c'est le seuil des 15 éliminations et les cinq minutes affichées au chrono. Un contrat peut ajouter une tâche sans remplacer le but qui correspond au mode choisi."
+        ]
+      },
+      {
+        "h2": "Repérez les commandes de déplacement",
+        "p": [
+          "Au clavier, WASD fait bouger le personnage et la souris change la direction du regard. Espace permet de sauter, Maj de courir et Q de faire une ruée. P ou Échap ouvre l'écran de pause. Sur téléphone, le stick gauche sert aux déplacements et un glissement du doigt change la vue. Le jeu est prévu pour ordinateur et mobile, en portrait ou en paysage.",
+          "Avant de comparer les améliorations et les contrats, choisissez un mode et prenez vos repères avec la vue et les déplacements. Les deux modes vous placent dans un hall en vue subjective. L'horloge en haut aide à reconnaître si vous avez lancé le service de nuit ou le match chronométré."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "How long does Night Shift last?",
+        "The in-game shift starts at 22:00 and the goal is to keep the hall running through 06:00."
+      ],
+      [
+        "When can I pick an upgrade during a shift?",
+        "Night Shift offers an upgrade between hours, while the main-menu workshop is where you spend earned pay."
+      ],
+      [
+        "How many rivals are in Bot Battle?",
+        "The free-for-all puts you up against five computer-controlled operators."
+      ],
+      [
+        "How is a Bot Battle match won?",
+        "The match runs on a five-minute clock and the first competitor to reach 15 eliminations wins."
+      ],
+      [
+        "What happens if I am taken out in Bot Battle?",
+        "The mode has respawns, so being eliminated does not end your participation in the match."
+      ],
+      [
+        "Which halls are mentioned in the game?",
+        "The two halls are Reactor Hall B and Coolant Hall C."
+      ]
+    ],
+    "fr": [
+      [
+        "Combien de temps dure Night Shift ?",
+        "Le service commence à 22 h dans le jeu et l'objectif est de tenir le hall jusqu'à 6 h."
+      ],
+      [
+        "Quand peut-on choisir une amélioration ?",
+        "En Night Shift, un choix s'affiche entre les heures. L'atelier du menu sert à dépenser la paie gagnée."
+      ],
+      [
+        "Combien d'adversaires participent à Bot Battle ?",
+        "Cinq adversaires contrôlés par le jeu participent au chacun pour soi."
+      ],
+      [
+        "Comment gagne-t-on en Bot Battle ?",
+        "Le chrono est de cinq minutes et le premier concurrent à atteindre 15 éliminations remporte le match."
+      ],
+      [
+        "Que se passe-t-il si on est éliminé en Bot Battle ?",
+        "Vous pouvez réapparaître et continuer le match au lieu de rester hors jeu jusqu'à la fin."
+      ],
+      [
+        "Quels halls le jeu propose-t-il ?",
+        "Les deux bâtiments portent les noms Reactor Hall B et Coolant Hall C."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed ID 93340. Official embed: https://html5.gamemonetize.co/ckppbwh5105f2n7cwzo0vlx86kh7xq4f/ Source: description and instructions for this title."
+}
