@@ -76,17 +76,66 @@ def _prior():
     return prior
 
 
+PLAY_TESTS = ROOT / "tools" / "gen" / "play_tests.json"
+
+
+def _publish_gate(slug, old, status, plays):
+    """A row may only become published with evidence that the game plays.
+
+    A play-test record whose result is "plays" is that evidence, and so is a decision a person
+    wrote on the row itself (manual + reason/note). Anything else stays "written": the page may
+    exist, but it does not claim to be live.
+
+    A row that is already published keeps its status. This is a gate on the transition, not a
+    retroactive sweep: on 15 Dec 2026 a rebuild had published 63 pages that had no play-test
+    record, and pulling 189 pages out of the index in one day was the bigger risk (Main, 15 Dec
+    2026 21:52). Those rows are counted by the report line at the end of this script and are
+    tested; one that fails its test comes out of the index then.
+    """
+    if status != "published":
+        return status
+    if old.get("status") == "published":
+        return "published"
+    if old.get("manual") and (old.get("reason") or old.get("note")):
+        return "published"
+    if (plays.get(slug) or {}).get("result") == "plays":
+        return "published"
+    return "written"
+
+
+def _published_at(old, status):
+    """The moment the row became live, written on every path that makes it live.
+
+    A row that was already published before this field was kept carries no date, and this does
+    not invent one for it: an invented date would say it went live today. Every other row gets
+    the timestamp of the rebuild that made it live, which is the only moment the file can know.
+    """
+    if status != "published":
+        return old.get("published_at")
+    if old.get("published_at"):
+        return old.get("published_at")
+    if old.get("status") == "published":
+        return None
+    return time.strftime("%Y-%m-%dT%H:%M:%S%z")
+
+
 def main():
     report_only = "--report" in sys.argv
     prior = _prior()
     catalogue = load(ROOT / "tools" / "gen" / "catalogue.json", {"games": []})["games"]
     retired = load(ROOT / "tools" / "gen" / "retired_games.json", {})
     cands = load(CANDS, [])
+    plays = load(PLAY_TESTS, {"tests": {}}).get("tests") or {}
 
     games = {}
     for g in catalogue:
         slug = g["slug"]
         old = prior.get(slug, {})
+        status = ("available" if _blocked(slug)[0] and old.get("status") not in ("held", "rejected", "removed", "suspended")
+                  else old.get("status") if _blocked(slug)[0]
+                  else old.get("status") if old.get("status") in ("rejected", "removed")
+                  or (old.get("manual") and old.get("status")) else "published")
+        status = _publish_gate(slug, old, status, plays)
         games[slug] = {
             "slug": slug,
             "title": (g.get("name") or {}).get("en") if isinstance(g.get("name"), dict) else g.get("name"),
@@ -100,15 +149,12 @@ def main():
             # published in one rebuild, 20 of them noindex, and paintball-squad was raised out of its
             # hold. The approved status stays (available / held / rejected / removed / suspended) and
             # the reason is carried on the row.
-            "status": ("available" if _blocked(slug)[0] and old.get("status") not in ("held", "rejected", "removed", "suspended")
-                       else old.get("status") if _blocked(slug)[0]
-                       else old.get("status") if old.get("status") in ("rejected", "removed")
-                       or (old.get("manual") and old.get("status")) else "published"),
+            "status": status,
             "assigned_to": old.get("assigned_to"),
             "tested_at": old.get("tested_at"),
             "tested_by": old.get("tested_by"),
             "input": old.get("input"),
-            "published_at": old.get("published_at"),
+            "published_at": _published_at(old, status),
             "reason": (_blocked(slug)[1] if _blocked(slug)[0]
                        else old.get("reason") if old.get("status") in ("rejected", "removed") else None),
             "note": old.get("note"),
@@ -184,6 +230,9 @@ def main():
         # the tester, the reviewer and any writer read it from the site, not from the repo
         (ROOT / "registry.json").write_text(REG.read_text(encoding="utf-8"), encoding="utf-8")
 
+    live_no_record = sorted(s for s, g in games.items()
+                            if g["status"] == "published" and (plays.get(s) or {}).get("result") != "plays")
+    print("published with no play-test record: %d" % len(live_no_record))
     print("registry: %d games | %s" % (len(games), counts))
     print("categories in use: %s" % ", ".join(CATS))
     print("open for writing by category:")
