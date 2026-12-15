@@ -101,3 +101,9 @@ body.expanded .stage-frame .stage-ctl{
   .b2-play[data-por] .b2-ic::after{content:attr(title);display:block;font-size:12px;line-height:1.3;
     text-align:center;color:var(--txt);opacity:.85}
 }
+
+/* banner_1 under the games rail is a square at every width (Mohamed, 15 Dec 2026 22:45): it was
+   728x90 on a desktop. banner_2 at the end of the lists keeps its shape. */
+.pg-ad-1{max-width:300px;min-height:250px}
+.pg-ad-1>div{min-height:250px}
+@media(min-width:760px){.pg-ad-1{max-width:300px;min-height:250px}.pg-ad-1>div{min-height:250px}}
