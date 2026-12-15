@@ -1,0 +1,263 @@
+{
+ "slug": "football-free-kick",
+ "name": "Football Free Kick",
+ "publisher": "Playgama",
+ "category": "Sports",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Football Free Kick is arcade free kicks in three dimensions: the ball is in front of you, the wall in front of it and the keeper in the goal. You bend the ball over the wall or around it and put it in a corner he cannot reach. Seven stadiums, from the park to the Moon. The interface is in Arabic.",
+  "fr": "Football Free Kick, ce sont des coups francs arcade en trois dimensions : le ballon devant vous, le mur devant lui et le gardien dans le but. On enroule le ballon au dessus du mur ou autour de lui pour le placer dans un coin qu'il n'atteint pas. Sept stades, du parc à la Lune. L'interface est en arabe."
+ },
+ "controls": {
+  "en": [
+   "On a phone: swipe up from the ball to shoot, a faster swipe lifts it higher, and a curved swipe bends it around the wall",
+   "On a computer: the arrows to aim, A and D to add curve, and Space or Enter to shoot",
+   "With a mouse: drag from the ball and release"
+  ],
+  "fr": [
+   "Sur téléphone : glissez vers le haut depuis le ballon pour tirer, un geste plus rapide le lève plus haut, et un geste courbe l'enroule autour du mur",
+   "Sur ordinateur : les flèches pour viser, A et D pour ajouter de l'effet, et Space ou Entrée pour tirer",
+   "À la souris : glissez depuis le ballon et relâchez"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Football Free Kick: the swipe is the shot",
+   "description": "3D arcade free kicks: swipe to aim, bend the ball over the wall, and beat the diving keeper in the corner. Seven stadiums."
+  },
+  "fr": {
+   "title": "Football Free Kick : le geste est le tir",
+   "description": "Coups francs arcade 3D : glisser pour viser, enrouler le ballon au dessus du mur et battre le gardien dans le coin. Sept stades."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Football Free Kick is",
+    "p": [
+     "This is free kick football in an arcade three dimensional style: the ball is in front of you, the wall stands in front of it, and the keeper waits in the goal.",
+     "The job is to bend the ball over the wall or around it and put it in a corner the keeper cannot reach.",
+     "The publisher files it under arcade, sport, skill, physics and ball games."
+    ]
+   },
+   {
+    "h2": "The swipe is the shot",
+    "p": [
+     "On a phone you swipe up from the ball and it goes, a faster swipe lifts it higher, and a curved swipe adds bend.",
+     "The whole shot is therefore in your hand before you release it, since the speed sets the height and the curve sets the path.",
+     "Whoever always swipes fast hits the wall, and whoever swipes slowly leaves the ball to the keeper."
+    ]
+   },
+   {
+    "h2": "What you see before the shot",
+    "p": [
+     "Before each kick you see three things: where the ball is, where the wall stands, and where the keeper is.",
+     "The corner you choose is the sum of those three: just over the wall, and to the side the keeper is not standing on.",
+     "So no single shot can be memorised, because each stage changes all three, and what worked in the park may hit the wall on the Moon."
+    ]
+   },
+   {
+    "h2": "The curve",
+    "p": [
+     "The curve is what lets the ball clear the wall and then come back toward the goal.",
+     "On a computer you add it with A and D, and on a phone with the bend of the swipe itself."
+    ]
+   },
+   {
+    "h2": "The wind and the jumping wall",
+    "p": [
+     "Wind means the ball does not travel the line you drew: it drifts a little, and the drift grows with the height of the ball.",
+     "A wall that jumps means a low path closes at the last moment, so a low shot fails even when it is accurate."
+    ]
+   },
+   {
+    "h2": "Seven stadiums",
+    "p": [
+     "There are seven stadiums, from the park to the Moon, and the publisher makes each stage harder than the one before.",
+     "The difficulty comes from three things it names: the wind, a wall that jumps, and a faster keeper.",
+     "The last stadium is not the first one with different decoration, because the conditions change with it."
+    ]
+   },
+   {
+    "h2": "The streak and the balls",
+    "p": [
+     "Scoring fills the stage, and a run of goals in a row gives extra points.",
+     "There is a limited number of balls, and when they run out the run stops, which is the real pressure here: every wasted shot brings the end closer.",
+     "Between stages you pick a perk, complete missions, and open reward chests holding new balls and trails."
+    ]
+   },
+   {
+    "h2": "The Arabic interface",
+    "p": [
+     "Arabic (ar-EG) is one of the twelve languages the publisher lists, with English, French, German, Spanish, Italian, Portuguese, Russian and Turkish among others.",
+     "The menus and instructions inside the game are Arabic, and this page is Arabic as well.",
+     "It runs in both landscape and portrait, and the publisher states there are no in-game purchases."
+    ]
+   },
+   {
+    "h2": "Your first stage",
+    "p": [
+     "Do not go for the far corner on your first ball: start with a middle shot that lands, because the streak is built on repeated success rather than on a beautiful goal.",
+     "Then add the curve gradually until you see the path with your own eye, since what you see on screen is what you will calculate for every shot after.",
+     "Save the balls, because the counter does not reset between stages the way the points do."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a short skill game, and anyone who enjoys working out the path and the curve more than playing in a team.",
+     "It does not suit someone who wants a full football match with eleven players, because this is a free kick and not a match."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Football Free Kick, and what is on this page comes from the publisher's description and instructions and the store fields: the swipe and the curve, the seven stadiums, the wind, the wall and the keeper, the streak and the balls, the missions and the chests.",
+     "We do not say that we scored a goal or cleared a single wall.",
+     "What the record leaves out about stage counts or chest prices we left without numbers."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Football Free Kick",
+    "p": [
+     "Ce sont des coups francs de football dans un style arcade en trois dimensions : le ballon est devant vous, le mur devant lui, et le gardien attend dans le but.",
+     "Le travail est d'enrouler le ballon au dessus du mur ou autour de lui et de le placer dans un coin que le gardien n'atteint pas.",
+     "L'éditeur le classe en arcade, sport, adresse, physique et jeux de ballon."
+    ]
+   },
+   {
+    "h2": "Le geste est le tir",
+    "p": [
+     "Sur téléphone, on glisse vers le haut depuis le ballon et il part, un geste plus rapide le lève plus haut, et un geste courbe ajoute de l'effet.",
+     "Qui glisse toujours vite frappe le mur, et qui glisse lentement laisse le ballon au gardien."
+    ]
+   },
+   {
+    "h2": "Ce que vous voyez avant le tir",
+    "p": [
+     "Avant chaque coup franc vous voyez trois choses : où est le ballon, où se dresse le mur, et où se tient le gardien.",
+     "Le coin que vous choisissez est la somme de ces trois, juste au dessus du mur et du côté où le gardien ne se trouve pas.",
+     "Aucun tir ne se retient donc par cœur, car chaque étape change les trois, et ce qui marchait dans le parc peut frapper le mur sur la Lune."
+    ]
+   },
+   {
+    "h2": "L'effet",
+    "p": [
+     "L'effet est ce qui permet au ballon de passer le mur puis de revenir vers le but.",
+     "Sur ordinateur on l'ajoute avec A et D, et sur téléphone par la courbure du geste lui même."
+    ]
+   },
+   {
+    "h2": "Le vent et le mur qui saute",
+    "p": [
+     "Le vent veut dire que le ballon ne suit pas la ligne que vous avez tracée : il dérive un peu, et la dérive augmente avec la hauteur du ballon.",
+     "Un mur qui saute veut dire qu'un trajet bas se ferme au dernier moment, donc un tir bas échoue même quand il est précis."
+    ]
+   },
+   {
+    "h2": "Sept stades",
+    "p": [
+     "Il y a sept stades, du parc à la Lune, et l'éditeur rend chaque étape plus dure que la précédente.",
+     "La difficulté vient de trois choses qu'il nomme : le vent, un mur qui saute, et un gardien plus rapide.",
+     "Le dernier stade n'est pas le premier avec une autre décoration, car les conditions changent avec lui."
+    ]
+   },
+   {
+    "h2": "La série et les ballons",
+    "p": [
+     "Marquer remplit l'étape, et une suite de buts d'affilée donne des points en plus.",
+     "Le nombre de ballons est limité, et quand ils s'épuisent la partie s'arrête, ce qui est la vraie pression ici : chaque tir gâché rapproche la fin.",
+     "Entre les étapes vous choisissez un avantage, remplissez des missions, et ouvrez des coffres de récompense contenant de nouveaux ballons et de nouvelles traînées."
+    ]
+   },
+   {
+    "h2": "L'interface en arabe",
+    "p": [
+     "L'arabe (ar-EG) fait partie des douze langues annoncées par l'éditeur, avec l'anglais, le français, l'allemand, l'espagnol, l'italien, le portugais, le russe et le turc entre autres.",
+     "Les menus et les consignes dans le jeu sont en arabe, et cette page l'est aussi.",
+     "Il tourne en paysage comme en portrait, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    ]
+   },
+   {
+    "h2": "Votre première étape",
+    "p": [
+     "N'allez pas chercher le coin lointain au premier ballon : commencez par un tir moyen qui passe, car la série se bâtit sur la réussite répétée et non sur le beau but.",
+     "Ajoutez ensuite l'effet peu à peu jusqu'à voir le trajet de vos yeux, car ce que vous voyez à l'écran est ce que vous calculerez à chaque tir ensuite.",
+     "Économisez les ballons, car le compteur ne se remet pas à zéro entre les étapes comme le font les points."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui veut un jeu d'adresse court, et à qui prend du plaisir à calculer le trajet et l'effet plus qu'à jouer en équipe.",
+     "Il ne convient pas à qui veut un match complet à onze joueurs, car c'est un coup franc et non un match."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Football Free Kick, et ce qui figure ici vient de la description et des consignes de l'éditeur et des champs du magasin : le geste et l'effet, les sept stades, le vent, le mur et le gardien, la série et les ballons, les missions et les coffres.",
+     "Nous ne disons pas avoir marqué un but ni avoir franchi un seul mur.",
+     "Ce que le dossier omet sur le nombre d'étapes ou le prix des coffres, nous l'avons laissé sans chiffres."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I shoot?",
+    "Swipe up from the ball and release, and a faster swipe lifts it higher while a curved one bends it."
+   ],
+   [
+    "How do I add curve on a computer?",
+    "With A and D, aiming with the arrows and shooting with Space or Enter."
+   ],
+   [
+    "How many stadiums are there?",
+    "Seven, from the park to the Moon."
+   ],
+   [
+    "What makes a stadium harder?",
+    "The wind, a wall that jumps, and a faster keeper, according to the publisher."
+   ],
+   [
+    "Does it support Arabic?",
+    "Yes, Arabic (ar-EG) is among the twelve languages, and the interface itself is available in it."
+   ],
+   [
+    "Are there in-game purchases?",
+    "No: Football Free Kick carries no in-game purchases."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment tirer ?",
+    "Glissez vers le haut depuis le ballon et relâchez, un geste plus rapide le lève plus haut et un geste courbe l'enroule."
+   ],
+   [
+    "Comment ajouter de l'effet sur ordinateur ?",
+    "Avec A et D, en visant avec les flèches et en tirant avec Space ou Entrée."
+   ],
+   [
+    "Combien de stades ?",
+    "Sept, du parc à la Lune."
+   ],
+   [
+    "Qu'est-ce qui rend un stade plus dur ?",
+    "Le vent, un mur qui saute et un gardien plus rapide, selon l'éditeur."
+   ],
+   [
+    "Prend-il en charge l'arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des douze langues, et l'interface elle même est disponible dans cette langue."
+   ],
+   [
+    "Y a-t-il des achats intégrés ?",
+    "Non : Football Free Kick ne comporte pas d'achats intégrés."
+   ]
+  ]
+ },
+ "notes": "Playgama catalogue record: 3D arcade free-kick football, swipe up from the ball to shoot with faster swipes lifting higher and curved swipes bending around the wall, beat a diving keeper in the top corner, 7 stadiums from the park to the moon with wind, jumping walls and sharper keepers at every stage, goal streaks, perks between stages, missions, reward chests, unlockable balls and trails, limited balls per run, keyboard arrows aim, A/D curve, Space/Enter shoot, mouse drag and release, 12 languages incl ar-EG (Arabic interface), no in-game purchases, Android/iOS/Desktop, both orientations. Not played by me; page says so."
+}
