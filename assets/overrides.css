@@ -137,3 +137,20 @@ body.expanded .stage-frame .stage-ctl{
   .b2-play[data-por] .b2-rail{grid-template-columns:repeat(2,132px);gap:16px}
   .b2-play[data-por] .b2-rail .b2-ic{width:132px;height:132px}
 }
+
+/* Main, 15 Dec 2026 23:27 (from Mohamed, alnaji screenshot): one tile size across the page. The
+   "More games" strip under the frame now uses the same 132px tiles as the side rails, 16px gaps,
+   starts on the frame's left edge and wraps instead of clipping. Two games or fewer grow to 160px
+   rather than leaving a gap, and the strip keeps 22px of air above the ad under it. */
+.b2-strip.b2-strip{display:flex!important;gap:16px!important;justify-content:flex-start!important;
+  margin:16px auto 22px!important;width:min(1100px,calc(100% - 20px))!important;flex-wrap:nowrap!important;
+  overflow-x:auto!important;overscroll-behavior-x:contain;scroll-snap-type:x proximity;
+  scrollbar-width:none;padding:0}
+.b2-strip.b2-strip::-webkit-scrollbar{display:none}
+@media(min-width:900px){
+  .b2-strip.b2-strip{flex-wrap:wrap!important;overflow:visible!important;scroll-snap-type:none;
+    margin:18px auto 22px!important;width:min(1100px,calc(100% - 48px))!important}
+}
+.b2-strip.b2-strip .b2-ic{width:132px!important;height:132px!important;border-radius:18px}
+.b2-strip.b2-strip .b2-ic img{width:100%!important;height:100%!important;object-fit:cover;border-radius:inherit}
+.b2-strip.b2-strip:not(:has(>a:nth-child(3))) .b2-ic{width:160px!important;height:160px!important}
