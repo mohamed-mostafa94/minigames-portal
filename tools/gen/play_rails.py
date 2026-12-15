@@ -35,6 +35,11 @@ LEFT_N, RIGHT_N, STRIP_N = 9, 9, 12
 # the grey placeholder is not shown either.
 EXCLUDE = {"roll-rush-ice-cream-tycoon"}
 
+# Slugs whose icon file was replaced on 15 Dec 2026. Only these three are switched to the
+# versioned name: other -v2 files in the folder belong to an older icon generation and are
+# not this pass's business.
+ICON_V2 = {"curve-free-kick", "neo-traffic-rider-championship", "stronghold-saladin-online"}
+
 CSS = (
     ".b2-play{display:grid;grid-template-columns:80px auto 80px;gap:14px;justify-content:center;"
     "align-items:start;max-width:1360px;margin:10px auto 0;padding:0 12px}"
@@ -147,13 +152,22 @@ def _name(lang, slug, games):
     return slug.replace("-", " ").title()
 
 
+def _icon_file(slug):
+    """The icon URL to use. A file whose bytes changed needs a new name: the asset cache is
+    immutable for a year, so the same path keeps serving the old picture to a returning
+    visitor even after a deploy (measured 15 Dec 2026 on neo-traffic-rider-championship)."""
+    if slug in ICON_V2 and (ICONS / ("%s-120.v2.webp" % slug)).is_file():
+        return "/assets/icons/v2/%s-120.v2.webp" % slug
+    return "/assets/icons/v2/%s-120.webp" % slug
+
+
 def _icon(lang, slug, name, i, eager=True):
     # a rail icon that is still lazy when the page settles reads as a broken tile, so the
     # rails load eagerly; only the strip under the player, which starts below the fold, waits
     return ('<a class="b2-ic" href="%sgame/%s/" title="%s">'
-            '<img src="/assets/icons/v2/%s-120.webp" alt="%s" width="120" height="120" '
+            '<img src="%s" alt="%s" width="120" height="120" '
             'loading="%s" decoding="async"></a>'
-            % (LANG_PREFIX[lang], slug, name, slug, name, "eager" if eager else "lazy"))
+            % (LANG_PREFIX[lang], slug, name, _icon_file(slug), name, "eager" if eager else "lazy"))
 
 
 def wrap(s, lang, slug, games):
