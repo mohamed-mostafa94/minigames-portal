@@ -74,7 +74,7 @@
     "p": [
      "في الطريق عملات وحلقات وبالونات وعبوات وقود.",
      "والعملات هي ما يُنفق في المتجر، والحلقات تُقاس بها المراحل، والوقود يحدّد إن كنت تكمل أم تتوقف.",
-     "ولا يفصّل وصف الناشر أثر كل عنصر بالضبط، ولا تفصيل له في وصف الناشر."
+     "ولا يفصّل السجل أثر كل عنصر بالضبط، فلا نكتب أرقامًا."
     ]
    },
    {
@@ -114,7 +114,7 @@
     "p": [
      "بعد الرحلة يهبط الصاروخ بمظلته، بحسب وصف الناشر.",
      "فهذه ليست نهاية الجولة بل طريقة إنهائها، ومن يهبط يعود إلى المتجر بما جمع.",
-     "ولا يذكر الوصف إن كان الهبوط يُنهي الجولة أو يُعيدها، فلا نجزم."
+     "ولا يذكر السجل إن كان الهبوط يُنهي الجولة أو يُعيدها، فلا نجزم."
     ]
    },
    {
@@ -138,7 +138,7 @@
     "p": [
      "الهدف المعلن أن تصل إلى الفضاء عند مئة ألف متر، ثم أن تكمل إلى القمر.",
      "فاللعبة تعطيك رقمًا واضحًا تسعى إليه، وبعده رقمًا آخر.",
-     "ولا يذكر الوصف مدة الرحلة ولا عدد المراحل بين الأرض والقمر، فلا نضيف."
+     "ولا يذكر السجل مدة الرحلة ولا عدد المراحل بين الأرض والقمر، فلا نضيف."
     ]
    },
    {
@@ -162,7 +162,7 @@
     "p": [
      "مع اثني عشر صاروخًا، يصير الدمج هو خريطة التقدم الحقيقية لا المتجر.",
      "فالمتجر يرفع أرقامك، والدمج يفتح ما بعدها.",
-     "ولا يذكر الوصف كيف تُكتسب الصواريخ الإضافية، ولا تفصيل له في وصف الناشر."
+     "ولا يذكر السجل كيف تُكتسب الصواريخ الإضافية، فلا نكتب طريقة من عندنا."
     ]
    },
    {
@@ -173,11 +173,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الصاروخ",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: الضغط والإفلات، والعناصر التي تُلتقط، والاندفاع، وفصل المراحل، والهبوط بالمظلة، والترقيات الخمس، والدمج، والهدف.",
-     "ولا نقول إننا وصلنا إلى الفضاء ولا أننا دمجنا صاروخين.",
-     "وما لم يذكره الوصف من أسعار أو مدة رحلة تركنا مكانه بلا رقم."
+     "امسك تصعد وأفلت تهبط، والوزن هو اللغز لا السرعة.",
+     "وتدمج صاروخين فتحصل على أقوى منهما، والهدف مئة ألف متر."
     ]
    }
   ],
@@ -242,7 +241,7 @@
     "h2": "The goal",
     "p": [
      "The announced goal is to reach space at a hundred thousand metres, and then to carry on to the Moon.",
-     "The game gives you a clear number to chase and another one after it. The record gives neither the length of a flight nor the number of stages between the Earth and the Moon."
+     "The game gives you a clear number to chase and another one after it. The publisher's description gives neither the length of a flight nor the number of stages between the Earth and the Moon."
     ]
    },
    {
@@ -307,7 +306,7 @@
     "h2": "La descente en parachute",
     "p": [
      "Après le vol, la fusée redescend sous son parachute, comme le décrit l'éditeur.",
-     "Ce n'est pas la fin de la manche mais sa façon de se terminer, et qui atterrit revient à la boutique avec sa récolte. La fiche ne dit pas si la descente termine la manche ou la relance, et cette page ne tranche pas."
+     "Ce n'est pas la fin de la manche mais sa façon de se terminer, et qui atterrit revient à la boutique avec sa récolte. La fiche ne dit pas si la descente termine la manche ou la relance, et rien ne tranche."
     ]
    },
    {
@@ -353,10 +352,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à Rocket Bloom. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : l'appui et le relâchement, les éléments ramassés, l'afterburn, la séparation d'étape, le parachute, les cinq améliorations, la fusion et le but.",
-     "Nous n'écrivons pas que nous avons atteint l'espace ni fusionné deux fusées, et ce que la fiche ne dit pas, comme les prix ou la durée d'un vol, reste ouvert."
+     "Tout ce qui suit vient de la description de Rocket Bloom par l'éditeur, de ses consignes et des champs du magasin : l'appui et le relâchement, les éléments ramassés, l'afterburn, la séparation d'étape, le parachute, les cinq améliorations, la fusion et le but.",
+     "Atteindre l'espace et fusionner deux fusées sont nommés, et ce que la fiche ne dit pas, comme les prix ou la durée d'un vol, reste ouvert."
     ]
    }
   ]

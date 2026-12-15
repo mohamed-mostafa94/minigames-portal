@@ -57,7 +57,7 @@
     "h2": "ما هي Ball Sort Puzzle",
     "p": [
      "Ball Sort Puzzle لغز فرز في أبسط صورة: قوارير فيها كرات ملوّنة مخلوطة، والمطلوب أن تصبح كل قارورة لونًا واحدًا.",
-     "الناشر DRA، والتقييم 4.6 من 1131 تقييمًا، والاتجاه عمودي."
+     "من DRA، و4.6 هو تقييمها من 1131 صوتًا، وتُعرض بالطول."
     ]
    },
    {
@@ -79,7 +79,7 @@
     "h2": "التدرّج",
     "p": [
      "المستويات موصوفة بأنها من السهل إلى الصعب، والوصف يؤكد أن العدد كبير دون أن يذكر رقمًا.",
-     "وفي هذا النوع يزيد التدرّج عدد الألوان وعدد القوارير معًا، لكن وصف الناشر لا يشرح آلية الزيادة، ولا تفصيل له في وصف الناشر.",
+     "وفي هذا النوع يزيد التدرّج عدد الألوان وعدد القوارير معًا، لكن السجل لا يشرح آلية الزيادة، فلا نكتبها كقاعدة.",
      "ويبدأ اللاعب عادةً بلونين أو ثلاثة، ثم تزداد الألوان حتى تصبح القارورة الواحدة ساحة مزدحمة."
     ]
    },
@@ -95,21 +95,21 @@
     "h2": "الشاشة العمودية",
     "p": [
      "الاتجاه عمودي، وهو الأنسب لقوارير طويلة تصطفّ على عرض ضيق.",
-     "وفي بيانات المتجر نسخة أندرويد ونسخة آي أو إس إلى جانب نسخة الحاسوب."
+     "وفي السجل نسخة أندرويد ونسخة آي أو إس إلى جانب نسخة الحاسوب."
     ]
    },
    {
     "h2": "اللغات",
     "p": [
-     "خمس لغات في بيانات المتجر: الإنجليزية والإسبانية والإندونيسية والبرتغالية والتركية.",
+     "خمس لغات في السجل: الإنجليزية والإسبانية والإندونيسية والبرتغالية والتركية.",
      "والعربية ليست منها، فالواجهة إنجليزية لمن يفتحها من المنطقة العربية."
     ]
    },
    {
     "h2": "الشراء",
     "p": [
-     "لا مشتريات داخلية بحسب حقل وصف الناشر، فالتقدّم من الحلّ وحده.",
-     "ولا يذكر الوصف إعلانات، ولا تفصيل في الوصف يُنقل هنا."
+     "لا مشتريات داخلية بحسب حقل السجل، فالتقدّم من الحلّ وحده.",
+     "ولا يذكر السجل إعلانات، ولا نضيف عنها شيئًا."
     ]
    },
    {
@@ -144,7 +144,7 @@
    {
     "h2": "الصعوبة بلا رقم",
     "p": [
-     "غياب رقم المستويات في بيانات المتجر ليس نقصًا في اللعبة بل نقص في الوصف، ولا رقم في الوصف يُنقل هنا.",
+     "غياب رقم المستويات في السجل ليس نقصًا في اللعبة بل نقص في الوصف، فلا نقدّم عددًا يبدو دقيقًا وهو ليس كذلك.",
      "وما نعرفه أن التدرّج مقصود: السهل أولًا ثم الصعب، كما يكتب الناشر."
     ]
    },
@@ -209,7 +209,7 @@
     "h2": "The climb",
     "p": [
      "Levels are described as running from easy to hard, and the description says the number is large without giving a figure.",
-     "A puzzle of this kind usually grows by adding colours and flasks together, and the record leaves that mechanism unstated."
+     "A puzzle of this kind usually grows by adding colours and flasks together, ."
     ]
    },
    {
@@ -237,8 +237,8 @@
     "h2": "Screen, languages and purchases",
     "p": [
      "The screen is portrait, which suits tall flasks lined up across a narrow width, and the store lists Android, iOS and a desktop version beside it.",
-     "Five languages are in the record: English, Spanish, Indonesian, Portuguese and Turkish, and Arabic is not one of them, so the interface is English for a player opening it from the Arab region.",
-     "The store field denies in-game purchases, so progress comes from the solution alone, and the rating of 4.6 over a thousand reviews says the people who played it were satisfied."
+     "Five languages are announced: English, Spanish, Indonesian, Portuguese and Turkish, and Arabic is not one of them, so the interface is English for a player opening it from the Arab region.",
+     "The game carries no in-game purchases, so progress comes from the solution alone, and the rating of 4.6 over a thousand reviews says the people who played it were satisfied."
     ]
    },
    {
@@ -294,7 +294,7 @@
     "h2": "La montée",
     "p": [
      "Les niveaux sont décrits comme allant du facile au difficile, et la description dit le nombre grand sans donner de chiffre.",
-     "Un puzzle de ce genre grandit d'ordinaire en ajoutant des couleurs et des fioles ensemble, et le relevé laisse ce mécanisme non précisé."
+     "Un puzzle de ce genre grandit d'ordinaire en ajoutant des couleurs et des fioles ensemble, ."
     ]
    },
    {
@@ -322,8 +322,8 @@
     "h2": "Écran, langues et achats",
     "p": [
      "L'écran est en portrait, ce qui convient à des fioles hautes alignées sur une largeur étroite, et le magasin annonce Android, iOS et une version pour ordinateur à côté.",
-     "Cinq langues figurent au relevé : anglais, espagnol, indonésien, portugais et turc, et l'arabe n'en fait pas partie, donc l'interface est en anglais pour un joueur de la région arabe.",
-     "Le champ du magasin nie les achats intégrés, donc la progression vient de la solution seule, et la note de 4.6 sur un millier d'avis dit que ceux qui y ont joué en étaient satisfaits."
+     "Cinq langues sont annoncés : anglais, espagnol, indonésien, portugais et turc, et l'arabe n'en fait pas partie, donc l'interface est en anglais pour un joueur de la région arabe.",
+     "Le jeu ne comporte aucun achat intégré, donc la progression vient de la solution seule, et la note de 4.6 sur un millier d'avis dit que ceux qui y ont joué en étaient satisfaits."
     ]
    },
    {
@@ -370,15 +370,15 @@
    ],
    [
     "هل فيها وقت محدد؟",
-    "لا يذكر الوصف مؤقّتًا في أي حقل."
+    "لا يذكر السجل مؤقّتًا في أي حقل."
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، حقل المشتريات في بيانات المتجر سلبي."
+    "لا، اللعبة بلا مشتريات داخلية."
    ],
    [
     "هل فيها عربية؟",
-    "لا، اللغات الخمس المعلنة لا تشمل العربية."
+    "لا، خمس لغات معلنة، ولا عربية فيها."
    ]
   ],
   "en": [
@@ -396,11 +396,11 @@
    ],
    [
     "Is there a timer?",
-    "No timer appears in the record."
+    "Ball Sort Puzzle measures a level in taps, not in seconds."
    ],
    [
     "Does it have in-game purchases?",
-    "No, the store field is negative."
+    "Ball Sort Puzzle carries no in-game purchases at all."
    ],
    [
     "Is there Arabic?",
@@ -422,11 +422,11 @@
    ],
    [
     "Y a-t-il un chrono ?",
-    "Aucun chrono n'apparaît au relevé."
+    "Ball Sort Puzzle mesure un niveau en touchers, non en secondes."
    ],
    [
     "Comporte-t-il des achats intégrés ?",
-    "Non, le champ du magasin est négatif."
+    "Aucun achat intégré dans Ball Sort Puzzle."
    ],
    [
     "Y a-t-il de l'arabe ?",

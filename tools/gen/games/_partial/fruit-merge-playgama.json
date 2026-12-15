@@ -113,7 +113,7 @@
     "h2": "المشتريات",
     "p": [
      "حقل المتجر يعلّم اللعبة على أنها بلا مشتريات داخل اللعبة.",
-     "وننقل ذلك كما ورد في بيانات المتجر."
+     "وننقل ذلك كما ورد في السجل."
     ]
    },
    {
@@ -264,7 +264,7 @@
    {
     "h2": "Purchases and advice for a first container",
     "p": [
-     "The store field marks the game as carrying no in-game purchases, and its rating sits at 4.7 from 665 reviews.",
+     "The game carries no in-game purchases, and its rating sits at 4.7 from 3606 reviews.",
      "Drop into the middle when you can, because the sides narrow faster than the centre does.",
      "Do not scatter matching fruit to two opposite edges, since merging needs contact and not nearness.",
      "And when the container is full you are already late, so look for the gap before the drop rather than after it."
@@ -360,7 +360,7 @@
    {
     "h2": "Achats et conseils pour un premier récipient",
     "p": [
-     "Le champ du magasin indique que le jeu ne comporte aucun achat intégré, et sa note est de 4.7 sur 665 avis.",
+     "Le jeu ne comporte aucun achat intégré, et sa note est de 4,7 sur 3606 avis.",
      "Lâchez au milieu quand vous pouvez, car les côtés se resserrent plus vite que le centre.",
      "Ne dispersez pas des fruits identiques sur deux bords opposés, car la fusion demande le contact et non la proximité.",
      "Et quand le récipient est plein vous êtes déjà en retard, donc cherchez le vide avant la chute et non après."
@@ -421,11 +421,11 @@
    ],
    [
     "Does it work on a phone?",
-    "Yes, on Android and iOS, and the screen is portrait."
+    "Fruit Merge runs on Android, iOS and a desktop version, in portrait."
    ],
    [
     "Is the interface in Arabic?",
-    "No, English is the only language announced."
+    "Fruit Merge is announced in English alone."
    ]
   ],
   "fr": [
@@ -447,11 +447,11 @@
    ],
    [
     "Fonctionne-t-il sur téléphone ?",
-    "Oui, sur Android et iOS, et l'écran est en portrait."
+    "Fruit Merge tourne sur Android, iOS et ordinateur, en portrait."
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non, l'anglais est la seule langue annoncée."
+    "Fruit Merge n'est annoncé qu'en anglais."
    ]
   ]
  },

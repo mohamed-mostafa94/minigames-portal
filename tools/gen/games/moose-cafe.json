@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Moose Cafe: مقهى ودفاع",
+   "title": "Moose Cafe: إدارة مقهى مع دفاع",
    "description": "مقهى ثلاثي الأبعاد يديره ظبي: اخبز واخدم الضيوف نهارًا، ودافع عن السور بالمدافع ليلًا ضد كتل هلامية من الغابة. واجهتها بالعربية."
   },
   "en": {
@@ -106,7 +106,7 @@
     "p": [
      "على البلاطات تشتري أربعة أشياء: طاولات، ومساعدين، ومدافع فطائر، وترقيات للسور.",
      "والاختيار بينها هو اقتصاد اللعبة: الطاولة تزيد الدخل، والمدفع يمنع الخسارة، والمساعد يوفّر وقتك.",
-     "ولا يذكر الوصف أسعارًا ولا سرعة الدخل، فلا نضع أرقامًا."
+     "ولا يذكر السجل أسعارًا ولا سرعة الدخل، فلا نضع أرقامًا."
     ]
    },
    {
@@ -114,14 +114,14 @@
     "p": [
      "إن دخلت الكتل إلى المقهى هرب الضيوف، وإن تحطّمت كل المباني رجعت موجة واحدة إلى الوراء.",
      "فالعقوبة ليست نهاية اللعبة بل خسارة تقدم، وهذا ما يجعل الإعادة مقبولة.",
-     "ولا يذكر الناشر عدد الموجات ولا مدة اليوم، ولا تفصيل له في وصف الناشر."
+     "ولا يذكر الناشر عدد الموجات ولا مدة اليوم، فلا نكتب رقمًا."
     ]
    },
    {
     "h2": "اللغة والهاتف",
     "p": [
      "من اللغات السبع عشرة التي يعدّها الناشر العربية (ar-EG)، ومعها الإنجليزية والفرنسية والألمانية والإسبانية والبرتغالية والروسية والتركية وغيرها.",
-     "والقوائم التي تراها داخل المقهى مكتوبة بالعربية، داخل اللعبة.",
+     "والقوائم التي تراها داخل المقهى مكتوبة بالعربية، لا هذه الصفحة وحدها.",
      "وتعمل على المنصات الثلاث، بالاتجاهين، ولا مشتريات داخلها بحسب الناشر."
     ]
    },
@@ -149,11 +149,12 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة المقهى",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: حلقة النهار، وحلقة الليل، وترقيات السور، والبلاطات وما يُشترى عليها، وقاعدة الخسارة.",
-     "ولا نقول إننا خبزنا فطيرة ولا أننا أصلحنا ثقبًا.",
-     "وما لم يذكره الوصف من عدد الموجات أو أسعار تركناه بلا تخمين."
+     "نهار تخبز فيه الفطائر وتصنع الشاي، وليل تدافع فيه عن السور بمدافع فطائر وأسوار حجر.",
+     "والوقت هو المورد الحقيقي، فكل ساعة في النهار تُنقص من استعدادك للّيل.",
+     "والسور يتدرّج في المتانة، والخسارة تعني إعادة اليوم.",
+     "ومن ينفق كل ماله على الفطائر يجد ليلًا بلا مدافع."
     ]
    }
   ],
@@ -218,7 +219,7 @@
     "h2": "Languages and phone",
     "p": [
      "Among the seventeen languages the publisher lists is Arabic (ar-EG), with English, French, German, Spanish, Portuguese, Russian, Turkish and others.",
-     "The menus inside the cafe are in Arabic, not only this page. The game runs on the three platforms in both orientations and, per the publisher, has no in-game purchases."
+     "The menus inside the cafe are in Arabic. The game runs on the three platforms in both orientations and, per the publisher, has no in-game purchases."
     ]
    },
    {
@@ -290,7 +291,7 @@
     "h2": "Ce que vendent les dalles",
     "p": [
      "Quatre choses s'achètent sur les dalles : des tables, des aides, des canons à tartes et des améliorations du mur.",
-     "Le choix entre elles est l'économie du jeu, car une table augmente le revenu, un canon évite une perte et une aide rend du temps. La fiche ne donne ni prix ni rythme de revenu, et cette page n'invente aucun chiffre."
+     "Le choix entre elles est l'économie du jeu, car une table augmente le revenu, un canon évite une perte et une aide rend du temps. La fiche ne donne ni prix ni rythme de revenu, et aucun chiffre n'est inventé."
     ]
    },
    {
@@ -304,7 +305,7 @@
     "h2": "Langues et téléphone",
     "p": [
      "Parmi les dix-sept langues listées par l'éditeur figure l'arabe (ar-EG), avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc.",
-     "Les menus du café sont en arabe, et pas seulement cette page. Le jeu tourne sur les trois plateformes dans les deux orientations et, selon l'éditeur, sans achat intégré."
+     "Les menus du café sont en arabe. Le jeu tourne sur les trois plateformes dans les deux orientations et, selon l'éditeur, sans achat intégré."
     ]
    },
    {
@@ -322,10 +323,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à Moose Cafe. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : la boucle du jour, celle de la nuit, les améliorations du mur, les dalles et ce qu'elles vendent, et la règle de perte.",
-     "Nous n'écrivons pas que nous avons cuit une tarte ni réparé un trou, et ce que la fiche ne dit pas, comme le nombre de vagues ou un prix, reste ouvert."
+     "Tout ce qui suit vient de la description de Moose Cafe par l'éditeur, de ses consignes et des champs du magasin : la boucle du jour, celle de la nuit, les améliorations du mur, les dalles et ce qu'elles vendent, et la règle de perte.",
+     "Cuire une tarte et réparer un trou sont nommés, et ce que la fiche ne dit pas, comme le nombre de vagues ou un prix, reste ouvert."
     ]
    }
   ]

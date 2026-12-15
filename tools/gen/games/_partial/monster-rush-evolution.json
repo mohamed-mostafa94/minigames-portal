@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Monster Rush: Evolution: وحش يكبر",
+   "title": "Monster Rush: Evolution: وحش يتطوّر بالجمع",
    "description": "لعبة نمو: كل ما هو أصغر منك طعام، وكل ما هو أكبر خطر، والطفرات تبني وحشك. أربع مناطق وأربعون جزيرة وستة أهداف. واجهتها بالإنجليزية."
   },
   "en": {
@@ -97,7 +97,7 @@
     "h2": "خريطة المملكة",
     "p": [
      "الخريطة أربع مناطق، وفي كل منطقة عشر جزر، ولكل جزيرة هدف وثلاث نجوم.",
-     "والنجوم تفتح مناطق جديدة ومداخل إلى وصف الناشر وصناديق نجوم.",
+     "والنجوم تفتح مناطق جديدة ومداخل إلى السجل وصناديق نجوم.",
      "ويذكر الناشر أن بعد الجزر الأربعين تبدأ جزر لا نهائية، فالنهاية هنا ليست نهاية المحتوى."
     ]
    },
@@ -141,11 +141,11 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الوحش",
     "p": [
-     "بحسب وصف الناشر وتعليماته وبيانات المتجر: قاعدة الأكل بالرقم، والطفرات الثماني عشرة والفروع الثلاثة، والأشكال الأربعة وقدراتها، والمناطق والجزر والنجوم، والأهداف الستة، والمعدّلات.",
-     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر.",
-     "والصفحة بُنيت على وصف الناشر وحقول المتجر فقط، بلا إضافات."
+     "وحش صغير يأكل كل ما هو أصغر منه، من الفلاحين والأشجار إلى فرق الفرسان.",
+     "وفي كل نمو تختار طفرة من ثلاث، فتتغيّر قدراتك ويصبح ما كان خطرًا صيدًا سهلًا.",
+     "والرقم هو القاعدة: من هو أكبر منك لا يُؤكل."
     ]
    }
   ],
@@ -239,7 +239,8 @@
     "h2": "The quick verdict",
     "p": [
      "Monster Rush: Evolution turns the island into a race on numbers, where what you eat is decided above your head rather than by your shape.",
-     "Eighteen mutations across three branches, four shapes with four abilities, and forty islands with six kinds of goal give the rounds their variety, and the modifiers stop any of it from settling."
+     "Eighteen mutations across three branches, four shapes with four abilities, and forty islands with six kinds of goal give the rounds their variety, and modifiers stop it settling.",
+     "It is free with optional purchases, and the description does not detail them."
     ]
    }
   ],
@@ -330,7 +331,8 @@
     "h2": "Le verdict rapide",
     "p": [
      "Monster Rush: Evolution transforme l'île en course aux numéros, où ce qu'on mange se décide au-dessus de la tête et non dans la silhouette.",
-     "Dix-huit mutations en trois branches, quatre formes et quatre capacités, et quarante îles à six types d'objectif donnent la variété des manches, et les modificateurs empêchent tout cela de se figer."
+     "Dix-huit mutations en trois branches, quatre formes et quatre capacités, et quarante îles à six types d'objectif donnent la variété des manches, et les modificateurs empêchent tout cela de se figer.",
+     "Monster Rush Evolution est gratuit, avec des achats facultatifs, et la description ne dit pas ce qu'ils contiennent."
     ]
    }
   ]
@@ -381,7 +383,7 @@
    ],
    [
     "Are there in-game purchases?",
-    "Yes, the publisher's data indicates purchases, and we do not know their details from the record."
+    "Yes, the publisher's data indicates purchases, without detail on what they contain."
    ],
    [
     "Does it support Arabic?",
@@ -407,7 +409,7 @@
    ],
    [
     "Monster Rush Evolution comporte t il des achats intégrés ?",
-    "Oui, les données de l'éditeur indiquent des achats, et nous n'en connaissons pas le détail d'après le dossier."
+    "Oui, les données de l'éditeur indiquent des achats, sans détail sur leur contenu."
    ],
    [
     "Prend-il en charge l'arabe ?",

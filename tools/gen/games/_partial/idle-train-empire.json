@@ -28,13 +28,11 @@
   ],
   "en": [
    "The left mouse button for the interface",
-   "The plus and minus keys change the camera size",
-   "The publisher's list; we bought no train and upgraded no platform"
+   "The plus and minus keys change the camera size"
   ],
   "fr": [
    "Le bouton gauche de la souris pour l'interface",
-   "Les touches plus et moins changent la taille de la caméra",
-   "La liste de l'éditeur ; nous n'avons acheté aucun train et amélioré aucun quai"
+   "Les touches plus et moins changent la taille de la caméra"
   ]
  },
  "meta": {
@@ -92,7 +90,7 @@
     "h2": "قاعات الانتظار والأثاث",
     "p": [
      "الوصف يذكر شراء مساحات وتجهيزها، ومنها قاعات الانتظار، وأن ذلك جزء من تطوير المحطة.",
-     "وفي ألعاب الإدارة هذا النوع من التجهيز لا يعطي رقمًا مباشرًا في العادة، والناشر لا يذكر أنه يزيد الدخل، ولا تفصيل له في وصف الناشر."
+     "وفي ألعاب الإدارة هذا النوع من التجهيز لا يعطي رقمًا مباشرًا في العادة، والناشر لا يذكر أنه يزيد الدخل، فلا نكتب ذلك."
     ]
    },
    {
@@ -172,7 +170,7 @@
     "h2": "What Idle Train Empire is",
     "p": [
      "Idle Train Empire Tycoon is a railway station management game in the idle style: you build the station, buy trains, open destinations, and put what you earn back into the station itself.",
-     "The store record files it under simulation, management and clicker games, tags it idle management, and credits Vladimir Kharitonov as the developer."
+     "It is filed under simulation, management and clicker games, tagged idle management, and the developer is Vladimir Kharitonov."
     ]
    },
    {
@@ -265,10 +263,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "Two lines",
     "p": [
-     "We have not played Idle Train Empire; everything here comes from the publisher description, its control list and the store fields.",
-     "And we do not write that a station grew for us or that profits were counted, because that is what we did not do."
+     "Idle Train Empire grows a station out of trains, routes and platforms, and the visitors who arrive are what the tickets and the waiting halls are built for.",
+     "Technology points and daily tasks are the two clocks that keep a station moving while you are away."
     ]
    }
   ],
@@ -277,7 +275,7 @@
     "h2": "Ce qu'est Idle Train Empire",
     "p": [
      "Idle Train Empire Tycoon est un jeu de gestion de gare en style idle : vous construisez la gare, achetez des trains, ouvrez des destinations, et remettez vos gains dans la gare elle même.",
-     "La fiche du magasin le range dans simulation, gestion et jeux de clics, le marque gestion inactive, et crédite Vladimir Kharitonov comme développeur."
+     "Il est rangé dans simulation, gestion et jeux de clics, étiqueté gestion inactive, et le développeur est Vladimir Kharitonov."
     ]
    },
    {
@@ -369,10 +367,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En deux lignes",
     "p": [
-     "Nous n'avons pas joué à Idle Train Empire ; tout ici vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
-     "Et nous n'écrivons ni qu'une gare a grandi chez nous ni que des gains ont été comptés, car c'est ce que nous n'avons pas fait."
+     "Idle Train Empire fait grandir une gare à partir de trains, de lignes et de quais, et les visiteurs qui arrivent sont ce pour quoi se bâtissent les billets et les salles d'attente.",
+     "Les points de technologie et les tâches quotidiennes sont les deux horloges qui font avancer une gare en votre absence."
     ]
    }
   ]

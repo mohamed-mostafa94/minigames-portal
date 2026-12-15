@@ -29,12 +29,12 @@
   "en": [
    "On a computer: right-click on the buttons, and drag to move items",
    "On a phone: tap the buttons, and drag items with your finger",
-   "Publisher's list; we have not merged an ingredient ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Sur ordinateur : clic droit sur les boutons, et glisser pour deplacer les elements",
    "Sur telephone : appuyer sur les boutons, et glisser les elements du doigt",
-   "Liste de l'editeur ; nous n'avons pas fusionne d'ingredient nous-memes"
+   "Liste de l'editeur"
   ]
  },
  "meta": {
@@ -227,8 +227,8 @@
    {
     "h2": "In-game purchases",
     "p": [
-     "The record mentions in-game purchases without breaking down what is bought with real money and what is earned by playing alone.",
-     "So we write what was said and no more: purchases exist, play in the browser is free, and the detail is inside the game itself for anyone who wants it."
+     "Piece of Cake: Merge & Bake is free with optional purchases, and the description does not break down what is bought with real money and what is earned by playing alone.",
+     "The wording stops there: purchases exist, play in the browser is free, and the detail is inside the game itself for anyone who wants it."
     ]
    },
    {
@@ -321,8 +321,8 @@
    {
     "h2": "Achats integres",
     "p": [
-     "Le dossier mentionne des achats integres sans detailler ce qui s'achete en argent reel et ce qui se gagne uniquement en jouant.",
-     "Nous ecrivons donc ce qui a ete dit, sans plus : les achats existent, le jeu dans le navigateur est gratuit, et le detail se trouve dans le jeu pour qui le veut."
+     "Piece of Cake: Merge & Bake est gratuit, avec des achats facultatifs, et la description ne détaille pas ce qui s'achète en argent réel et ce qui se gagne uniquement en jouant.",
+     "La formulation s'arrête là : les achats existent, le jeu dans le navigateur est gratuit, et le détail se trouve dans le jeu pour qui le veut."
     ]
    },
    {

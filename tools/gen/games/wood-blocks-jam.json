@@ -196,8 +196,8 @@
    {
     "h2": "Purchases inside",
     "p": [
-     "The record says the game contains in-game purchases, and it does not say what is bought with real money and what is earned by playing.",
-     "So this page states only what the record says: there are purchases, play in the browser is free, and no detail is added beyond that."
+     "Wood Blocks Jam is free with optional purchases, and the description does not say what is bought with real money and what is earned by playing.",
+     "So the description of Wood Blocks Jam states only what the publisher's description says: there are purchases, play in the browser is free, and no detail is added beyond that."
     ]
    },
    {
@@ -282,8 +282,8 @@
    {
     "h2": "Des achats à l'intérieur",
     "p": [
-     "La fiche indique que le jeu contient des achats intégrés, et elle ne dit pas ce qui s'achète en argent réel et ce qui se gagne en jouant.",
-     "Cette page ne dit donc que ce que la fiche dit : il y a des achats, le jeu dans le navigateur est gratuit, et aucun détail n'est ajouté au-delà."
+     "Wood Blocks Jam est gratuit, avec des achats facultatifs, et la fiche ne dit pas ce qui s'achète en argent réel et ce qui se gagne en jouant.",
+     "La fiche dit seulement ceci : il y a des achats, le jeu dans le navigateur est gratuit, et aucun détail ne va au-delà."
     ]
    },
    {
@@ -329,10 +329,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas ouvert Wood Blocks Jam pour y jouer. Tout ce qui précède vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : les portes, les niveaux, les trois bonus, les commandes au doigt et à la souris, les achats, l'orientation et les langues.",
-     "Nous n'écrivons pas qu'un bonus nous a aidés ni qu'un niveau difficile a été passé, car nous n'avons rien essayé de cela."
+     "Tout ce qui précède vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : les portes, les niveaux, les trois bonus, les commandes au doigt et à la souris, les achats, l'orientation et les langues.",
+     "Un bonus qui aide et un niveau difficile passé restent à l'essai du joueur."
     ]
    }
   ]
@@ -383,7 +383,7 @@
    ],
    [
     "Are there purchases inside?",
-    "Yes, the record lists in-game purchases without saying what they buy."
+    "Yes, the publisher's description lists in-game purchases without saying what they buy."
    ],
    [
     "Is the interface in Arabic?",

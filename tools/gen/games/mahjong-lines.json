@@ -29,17 +29,17 @@
   "en": [
    "Tap two matching tiles to join them, as long as the route needs no more than three straight lines, which means two turns at most",
    "The line crosses empty cells only, and the joined pair disappears from the board",
-   "The publisher's list; we joined no two tiles ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Touchez deux tuiles identiques pour les relier, tant que le trajet ne demande pas plus de trois segments droits, donc deux virages au plus",
    "La ligne ne traverse que des cases vides, et la paire reliée disparaît du plateau",
-   "La liste de l'éditeur ; nous n'avons relié aucune paire nous-mêmes"
+   "La liste de l'éditeur"
   ]
  },
  "meta": {
   "ar": {
-   "title": "Mahjong Lines: وصل القطع",
+   "title": "Mahjong Lines: لغز وصل القطع بخطوط",
    "description": "لغز ماه جونغ: انقر قطعتين متشابهتين فيزولان إن أمكن رسم خط بينهما بثلاث قطع مستقيمة على الأكثر، مع تلميحات وخلط، وبلا مؤقّت."
   },
   "en": {
@@ -112,7 +112,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "اللغات في بيانات المتجر اثنتان: الإنجليزية والروسية، والعربية ليست منهما.",
+     "اللغات في السجل اثنتان: الإنجليزية والروسية، والعربية ليست منهما.",
      "والقواعد كلها بصرية: قطع ومسارات وأزرار، فمن لا يقرأ الإنجليزية يفهم اللعبة من أول لوحة."
     ]
    },
@@ -220,7 +220,7 @@
    {
     "h2": "Language",
     "p": [
-     "The record gives two languages, English and Russian, and Arabic is not one of them.",
+     "The publisher's description gives two languages, English and Russian, and Arabic is not one of them.",
      "The rules are entirely visual, tiles and routes and buttons, so a player who does not read English understands the game from the first board."
     ]
    },
@@ -252,10 +252,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "What to know before you start",
     "p": [
-     "We have not opened Mahjong Lines; everything above comes from the publisher description, its control list and the store fields.",
-     "And we do not say we emptied a board or that a hint helped us, because that is what we did not try."
+     "Everything above comes from the publisher description of Mahjong Lines, its control list and the store fields.",
+     "Emptying a board and a hint helping are left to the player."
     ]
    }
   ],
@@ -351,10 +351,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas ouvert Mahjong Lines ; tout ce qui précède vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
-     "Et nous ne disons ni avoir vidé un plateau ni qu'un indice nous a servi, car c'est ce que nous n'avons pas essayé."
+     "Tout ce qui précède vient du descriptif de Mahjong Lines par l'éditeur, de sa liste de commandes et des champs du magasin.",
+     "Vider un plateau et l'aide d'un indice restent à l'essai du joueur."
     ]
    }
   ]
@@ -379,7 +379,7 @@
    ],
    [
     "هل فيها مؤقّت؟",
-    "لا يذكر الوصف مؤقّتًا، ويصف اللعبة بالهدوء وبالجلسات القصيرة."
+    "لا يذكر السجل مؤقّتًا، ويصف اللعبة بالهدوء وبالجلسات القصيرة."
    ],
    [
     "هل الواجهة عربية؟",
@@ -405,7 +405,7 @@
    ],
    [
     "Is there a timer?",
-    "The record mentions none and calls the game calm, suited to short sittings."
+    "The publisher's description mentions none and calls the game calm, suited to short sittings."
    ],
    [
     "Is the interface in Arabic?",

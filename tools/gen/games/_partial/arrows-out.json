@@ -17,8 +17,8 @@
  },
  "lede": {
   "ar": "ألغاز أسهم على لوحة مزدحمة: تنقر السهم فيخرجه من مساره، والترتيب هو كل شيء، لأن سهمًا واحدًا في غير موضعه يشعل سلسلة تُكلّفك قلبًا.",
-  "en": "Arrows Out! is a puzzle about a crowded board of arrows: tap one and it leaves along the way its head points, and the order of the taps is the whole solution. Three hearts, a timer, and no in-game purchases.",
-  "fr": "Arrows Out! est un puzzle sur un plateau chargé de flèches : on touche une flèche et elle sort dans la direction de sa pointe, et l'ordre des touchers fait toute la solution. Trois coeurs, un chronomètre, et aucun achat intégré."
+  "en": "Arrows Out! Is a puzzle about a crowded board of arrows: tap one and it leaves along the way its head points, and the order of the taps is the whole solution. Three hearts, a timer, and no in-game purchases.",
+  "fr": "Arrows Out! Est un puzzle sur un plateau chargé de flèches : on touche une flèche et elle sort dans la direction de sa pointe, et l'ordre des touchers fait toute la solution. Trois coeurs, un chronomètre, et aucun achat intégré."
  },
  "controls": {
   "ar": [
@@ -173,10 +173,9 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الأسهم",
     "p": [
-     "وما ليس في وصف الناشر غير معلن.",
-     "ولم نرَ عدد المراحل ولا مدى صعوبة آخرها، ولا كم ثانية يمنحها المؤقّت."
+     "ثلاثة قلوب، ولوحة أسهم، وترتيب لا يحتمل الخطأ."
     ]
    }
   ],
@@ -250,7 +249,7 @@
     "h2": "Language and purchases",
     "p": [
      "One language is announced, English, so the Arabic reader plays an English interface.",
-     "The store field denies in-game purchases, which means the three hearts and the attempts are all part of the play rather than something to buy past."
+     "The game carries no in-game purchases, which means the three hearts and the attempts are all part of the play rather than something to buy past."
     ]
    },
    {
@@ -347,7 +346,7 @@
     "h2": "La langue et les achats",
     "p": [
      "Une seule langue est annoncée, l'anglais, donc le lecteur arabophone joue une interface anglaise.",
-     "Le champ du magasin nie les achats intégrés, ce qui veut dire que les trois coeurs et les essais font partie du jeu et non d'un achat."
+     "Le jeu ne comporte aucun achat intégré, ce qui veut dire que les trois coeurs et les essais font partie du jeu et non d'un achat."
     ]
    },
    {
@@ -447,7 +446,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non, l'anglais est la seule langue annoncée."
+    "Arrows Out! n'est annoncé qu'en anglais."
    ],
    [
     "Fonctionne-t-il sur téléphone ?",

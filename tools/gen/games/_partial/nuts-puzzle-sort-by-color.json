@@ -29,12 +29,12 @@
   "en": [
    "Tap the nut you want to move, then tap the screw you want to put it on",
    "A move is allowed when the screw is empty or when its top nut matches the colour of the nut you are holding",
-   "That is the publisher's list as written, and we have not moved a nut ourselves"
+   "The publisher's list as written"
   ],
   "fr": [
    "Toucher l'écrou à déplacer, puis toucher la vis sur laquelle le poser",
    "Le coup est permis si la vis est vide ou si son écrou du dessus a la même couleur que l'écrou tenu",
-   "C'est la liste de l'éditeur telle quelle, et nous n'avons pas déplacé un écrou nous-mêmes"
+   "C'est la liste de l'éditeur telle quelle"
   ]
  },
  "meta": {
@@ -92,7 +92,7 @@
    {
     "h2": "عملتان وشيئان مختلفان",
     "p": [
-     "وصف الناشر يذكر عملتين: عملات تُصرف على معزّزات داخل اللعب مثل برغي إضافي، وصواميل منفصلة تُصرف على إصلاح الحديقة.",
+     "السجل يذكر عملتين: عملات تُصرف على معزّزات داخل اللعب مثل برغي إضافي، وصواميل منفصلة تُصرف على إصلاح الحديقة.",
      "وهذا يعني أن ما تجمعه من اللعب لا يذهب كله إلى الحلّ: جزء منه يذهب إلى مشهد خارج اللغز، وهو ما يربط المستويات ببعضها في نظر اللاعب."
     ]
    },
@@ -113,7 +113,7 @@
    {
     "h2": "الهاتف واتجاه الشاشة",
     "p": [
-     "اللعبة معلّمة لأندرويد ولآي أو إس وللحاسوب، والاتجاه عمودي.",
+     "معلّمة للهاتفين والحاسوب، والاتجاه عمودي.",
      "والنقر على الصامولة ثم على البرغي يناسب الشاشة الطولية، لأن اليد تعمل في مساحة ضيقة قريبة من الإبهام."
     ]
    },
@@ -194,7 +194,7 @@
    {
     "h2": "Two currencies and two different things",
     "p": [
-     "The record mentions two currencies: coins spent on in-game power-ups such as an extra screw, and separate nuts spent on repairing the garden.",
+     "The publisher's description mentions two currencies: coins spent on in-game power-ups such as an extra screw, and separate nuts spent on repairing the garden.",
      "So what you collect does not all go into solving, since part of it goes into a scene outside the puzzle, which is what ties the levels together in the player's mind."
     ]
    },
@@ -216,7 +216,7 @@
    {
     "h2": "The language",
     "p": [
-     "The record announces English and Russian, and no Arabic.",
+     "The publisher's description announces English and Russian, and no Arabic.",
      "The text needed to play is little, buttons and level numbers, so it is no obstacle for someone who does not read English."
     ]
    },
@@ -235,10 +235,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "What to know before you start",
     "p": [
-     "We have not played Nuts Puzzle. Everything here comes from the publisher's description, its control list and the store fields: the rule, the hard mode, the helpers, the two currencies, the garden, the orientation and the languages.",
-     "We do not write that we finished a level or completed a garden, because we did not see it with our own eyes."
+     "Everything below comes from the publisher's description of Nuts Puzzle, its control list and the store fields: the rule, the hard mode, the helpers, the two currencies, the garden, the orientation and the languages.",
+     "Finishing a level and completing a garden are the goals named in the description."
     ]
    }
   ],
@@ -322,10 +322,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à Nuts Puzzle. Tout ici vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : la règle, le mode difficile, les aides, les deux monnaies, le jardin, l'orientation et les langues.",
-     "Nous n'écrivons pas que nous avons fini un niveau ni complété un jardin, car nous ne l'avons pas vu de nos yeux."
+     "Tout ce qui suit vient de la description de Nuts Puzzle par l'éditeur, de sa liste de commandes et des champs du magasin : la règle, le mode difficile, les aides, les deux monnaies, le jardin, l'orientation et les langues.",
+     "Finir un niveau et compléter un jardin sont les objectifs nommés dans la description."
     ]
    }
   ]
@@ -380,7 +380,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No, the record announces English and Russian only."
+    "No, the publisher's description announces English and Russian only."
    ]
   ],
   "fr": [

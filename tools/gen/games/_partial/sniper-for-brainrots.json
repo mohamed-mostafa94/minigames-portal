@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Sniper for Brainrots: تصويب وجمع",
+   "title": "Sniper for Brainrots: تصويب وجمع الشخصيات",
    "description": "صوّب على البالون فوق المخلوق فتتحوّل إلى شكله، ثم سبق الموجة إلى المنطقة الآمنة. كلما بعُدت الطلقة ندر ما تجمعه. واجهتها بالعربية."
   },
   "en": {
@@ -90,7 +90,7 @@
     "p": [
      "الموجة ليست عدوًّا يُقاتل بل وقتًا يُستهلك: تصل بعد الطلقة، وعليك أن تكون في المنطقة الآمنة قبلها.",
      "فاللعبة تُقاس بسرعة القرار لا بدقة اليد فقط: من يطلق ثم يتردّد لا ينجو.",
-     "ولا يذكر الوصف مدة الموجة ولا المسافة بينها وبين المنطقة الآمنة، فلا نضع أرقامًا."
+     "ولا يذكر السجل مدة الموجة ولا المسافة بينها وبين المنطقة الآمنة، فلا نضع أرقامًا."
     ]
    },
    {
@@ -98,7 +98,7 @@
     "p": [
      "إلى جانب الجمع، تذكر اللعبة قاعدة تُوسّع، وبندقيات قنص تُفتح، وتخصيصًا لشكل الشخصية.",
      "فما تجمعه لا يبقى في قائمة فقط: يُنفق على توسيع القاعدة وفتح ما هو أفضل.",
-     "ولا يفصّل الناشر ما يُشترى بماذا، ولا تفصيل له في وصف الناشر."
+     "ولا يفصّل الناشر ما يُشترى بماذا، فلا نكتب اقتصادًا من عندنا."
     ]
    },
    {
@@ -129,7 +129,7 @@
     "h2": "اللغة والهاتف",
     "p": [
      "من اللغات السبع التي يعدّها الناشر العربية (ar-EG)، ومعها الإنجليزية وغيرها.",
-     "فالقوائم والتعليمات داخل اللعبة عربية، داخل اللعبة.",
+     "فالقوائم والتعليمات داخل اللعبة عربية، لا هذه الصفحة وحدها.",
      "والاتجاه أفقي وحده، والمنصات ثلاث، ولا مشتريات داخل اللعبة بحسب الناشر."
     ]
    },
@@ -149,11 +149,12 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الطلقة",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: البالون والتحوّل، والمسافة والندرة، والموجة والمنطقة الآمنة، والقاعدة والبندقيات، واللاعبان، واللغات.",
-     "ولا نقول إننا أصبنا بالونًا ولا أننا جمعنا مخلوقًا واحدًا من السبعة والثمانين.",
-     "وكل ما لم يذكره وصف الناشر عن أسماء المخلوقات أو أسعار الترقية تركناه بلا تخمين."
+     "بالون فوق مخلوق، وإصابة واحدة تحوّل شكله إليك، ثم سباق إلى المنطقة الآمنة قبل الموجة.",
+     "وكلما بعُدت الطلقة ندر ما تجمعه وأسرع جاءت الموجة.",
+     "فالتصويب اختيار لا قتل: تختار ماذا تجمع قبل أن تختار أين تصيب.",
+     "والطمع هو الخطر: من يجمع أبعد يجمع أندر، لكن الموجة تسبقه إلى الأمان."
     ]
    }
   ],
@@ -218,7 +219,7 @@
     "h2": "Language and phone",
     "p": [
      "Arabic (ar-EG) is among the seven languages the publisher counts, with English and others.",
-     "The menus and instructions inside the game are Arabic, not only this page. The orientation is landscape only, the platforms are three, and per the publisher there are no in-game purchases."
+     "The menus and instructions inside Sniper for Brainrots are in Arabic. The orientation is landscape only, the platforms are three, and per the publisher there are no in-game purchases."
     ]
    },
    {
@@ -304,7 +305,7 @@
     "h2": "Langue et téléphone",
     "p": [
      "L'arabe (ar-EG) fait partie des sept langues comptées par l'éditeur, avec l'anglais et d'autres.",
-     "Les menus et les consignes du jeu sont en arabe, et pas seulement cette page. L'orientation est horizontale uniquement, les plateformes sont trois et, selon l'éditeur, il n'y a pas d'achat intégré."
+     "Les menus et les consignes du jeu sont en arabe. L'orientation est horizontale uniquement, les plateformes sont trois et, selon l'éditeur, il n'y a pas d'achat intégré."
     ]
    },
    {
@@ -322,10 +323,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à Sniper for Brainrots. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : le ballon et la transformation, la distance et la rareté, la vague et la zone sûre, la base et les fusils, les deux joueurs et les langues.",
-     "Nous n'écrivons pas que nous avons touché un ballon ni collecté une créature sur les quatre-vingt-sept, et ce que la fiche ne dit pas, comme les noms des créatures, reste ouvert."
+     "Tout ce qui suit vient de la description de Sniper for Brainrots par l'éditeur, de ses consignes et des champs du magasin : le ballon et la transformation, la distance et la rareté, la vague et la zone sûre, la base et les fusils, les deux joueurs et les langues.",
+     "Toucher un ballon et collecter une créature sur les quatre-vingt-sept sont nommés, et ce que la fiche ne dit pas, comme les noms des créatures, reste ouvert."
     ]
    }
   ]
@@ -380,7 +381,7 @@
    ],
    [
     "Are there in-game purchases?",
-    "No, the record states that there are none."
+    "No, the publisher's description states that there are none."
    ]
   ],
   "fr": [

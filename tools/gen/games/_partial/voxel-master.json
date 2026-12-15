@@ -105,7 +105,7 @@
     "h2": "الشبكة وحجمها",
     "p": [
      "الشبكات في الوضع الحر بأحجام مختلفة، والحجم يحدّد ما تستطيع بناءه: شبكة صغيرة تصلح لشكل واحد، وكبيرة تصلح لمشهد.",
-     "والناشر لا يذكر أقصى حجم، ولا تفصيل له في وصف الناشر.",
+     "والناشر لا يذكر أقصى حجم، فلا نكتب رقمًا.",
      "والاختيار بين الأحجام هو أول قرار في أي بناء حر: من يبدأ صغيرًا ينهي عمله، ومن يبدأ كبيرًا قد يتركه في منتصفه."
     ]
    },
@@ -121,7 +121,7 @@
     "h2": "اللغة العربية",
     "p": [
      "من اللغات الست عشرة التي يعلنها الناشر العربية (ar-EG)، إلى جانب الإنجليزية والفرنسية والألمانية والإسبانية والبرتغالية والروسية والتركية وغيرها.",
-     "والفائدة أن القوائم والتعليمات داخل اللعبة تُقرأ بالعربية، داخل اللعبة.",
+     "والفائدة أن القوائم والتعليمات داخل اللعبة تُقرأ بالعربية، لا هذه الصفحة وحدها.",
      "وهذا مهم في لعبة تركيب: من لا يفهم التلميح يبقى واقفًا أمام المستوى."
     ]
    },
@@ -141,11 +141,12 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة المكعبات",
     "p": [
-     "بحسب وصف الناشر وقائمة تحكمه وحقول المتجر: الوضعان، والتلميحات، والحفظ والمشاركة، والتحكم بالماوس وباللمس، واللغات.",
-     "ولا نقول إننا بنينا نموذجًا ولا إننا شاركناه مع أحد.",
-     "وعدد المستويات الدقيق غير مذكور في بيانات المتجر، فكتبنا «مئات» كما قال الناشر."
+     "نموذج يُعرض فتعيد بناءه مكعبًا بمكعب، أو تبني ما تريد في وضع حر.",
+     "والشبكات مختلفة الأحجام، فالشبكة الصغيرة تُلزمك بالدقة والكبيرة تسمح بالتفصيل.",
+     "والواجهة تدعم العربية، والوضعان منفصلان: لغز وبناء.",
+     "ومن يتعطّل في اللغز يجد أن الخطأ في الطبقة السابقة لا في المكعب الأخير."
     ]
    }
   ],
@@ -196,7 +197,7 @@
     "h2": "The grid and its size",
     "p": [
      "The grids in the free mode come in different sizes, and the size sets what you can build: a small grid suits one object and a large one suits a scene.",
-     "The publisher gives no maximum size, so this page states none. The choice of size is the first decision in any free build, since whoever starts small finishes and whoever starts large may leave it half done."
+     "The publisher gives no maximum size, so the description of Voxel Master states none. The choice of size is the first decision in any free build, since whoever starts small finishes and whoever starts large may leave it half done."
     ]
    },
    {
@@ -210,7 +211,7 @@
     "h2": "The Arabic interface",
     "p": [
      "Arabic (ar-EG) is among the sixteen languages the publisher announces, with English, French, German, Spanish, Portuguese, Russian, Turkish and others.",
-     "The menus and the instructions inside the game read in Arabic, not only this page, and that matters in a building puzzle, since a player who does not understand a hint stays standing in front of the level."
+     "The menus and the instructions inside the game read in Arabic, and that matters in a building puzzle, since a player who does not understand a hint stays standing in front of the level."
     ]
    },
    {
@@ -282,7 +283,7 @@
     "h2": "L'interface en arabe",
     "p": [
      "L'arabe (ar-EG) fait partie des seize langues annoncées par l'éditeur, avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc.",
-     "Les menus et les consignes du jeu se lisent en arabe, et pas seulement cette page, ce qui compte dans un puzzle de construction, car qui ne comprend pas un indice reste devant le niveau."
+     "Les menus et les consignes du jeu se lisent en arabe, ce qui compte dans un puzzle de construction, car qui ne comprend pas un indice reste devant le niveau."
     ]
    },
    {
@@ -293,10 +294,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à Voxel Master. Tout ici vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : les deux modes, les indices, l'enregistrement et le partage, les commandes à la souris et au doigt, et les langues.",
-     "Nous n'écrivons pas que nous avons bâti un modèle ni partagé un, et le nombre exact de niveaux n'est pas dans la fiche, donc la page dit des centaines comme l'éditeur."
+     "Tout ce qui suit vient de la description de Voxel Master par l'éditeur, de sa liste de commandes et des champs du magasin : les deux modes, les indices, l'enregistrement et le partage, les commandes à la souris et au doigt, et les langues.",
+     "Bâtir un modèle et le partager sont nommés, et le nombre exact de niveaux n'est pas dans la fiche, donc des centaines comme l'éditeur."
     ]
    }
   ]

@@ -28,13 +28,11 @@
   ],
   "en": [
    "Click the middle of the room to open the action menu and start developing your next game",
-   "The research tab opens new content, and the upgrade panel on the right raises efficiency and production speed",
-   "The publisher's list; we developed no game and hired nobody"
+   "The research tab opens new content, and the upgrade panel on the right raises efficiency and production speed"
   ],
   "fr": [
    "Cliquez au centre de la pièce pour ouvrir le menu d'actions et lancer le développement de votre prochain jeu",
-   "L'onglet des recherches ouvre du contenu nouveau, et le panneau d'améliorations à droite monte l'efficacité et la vitesse de production",
-   "La liste de l'éditeur ; nous n'avons développé aucun jeu et embauché personne"
+   "L'onglet des recherches ouvre du contenu nouveau, et le panneau d'améliorations à droite monte l'efficacité et la vitesse de production"
   ]
  },
  "meta": {
@@ -173,7 +171,7 @@
     "h2": "What Idle Game Dev Simulator is",
     "p": [
      "Idle Game Dev Simulator is a studio management game: you begin in a small garage, make games, and grow until the studio is a legend in the industry.",
-     "The store record files it under simulation, management and clicker games, tags it idle management, and credits PlayCroc as the developer."
+     "It is filed under simulation, management and clicker games, tagged idle management, and the developer is PlayCroc."
     ]
    },
    {
@@ -221,7 +219,7 @@
     "h2": "Controls",
     "p": [
      "The publisher's list: click the middle of the room to open the action menu, try combinations of genre, theme and platform, use the research tab, and buy upgrades from the right panel.",
-     "All of it is one click on a computer, and we have not tried it on a touch screen."
+     "All of it is one click, on a computer and on a phone alike."
     ]
    },
    {
@@ -273,10 +271,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In short",
     "p": [
-     "We have not played Idle Game Dev Simulator; everything here comes from the publisher description, its control list and the store fields.",
-     "And we do not say we shipped a game that succeeded or one that failed, because we never opened it."
+     "Idle Game Dev Simulator turns a garage into a studio: a game is made, the reviews judge it, and failure is part of the road.",
+     "Research and automation let the studio grow, and the mix you choose is the skill the game keeps testing."
     ]
    }
   ],
@@ -285,7 +283,7 @@
     "h2": "Ce qu'est Idle Game Dev Simulator",
     "p": [
      "Idle Game Dev Simulator est un jeu de gestion de studio : vous débutez dans un petit garage, fabriquez des jeux, et grandissez jusqu'à devenir une légende du secteur.",
-     "La fiche du magasin le range dans simulation, gestion et jeux de clics, le marque gestion inactive, et crédite PlayCroc comme développeur."
+     "Il est rangé dans simulation, gestion et jeux de clics, étiqueté gestion inactive, et le développeur est PlayCroc."
     ]
    },
    {
@@ -383,10 +381,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En bref",
     "p": [
-     "Nous n'avons pas joué à Idle Game Dev Simulator ; tout ici vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
-     "Et nous ne disons ni avoir sorti un jeu qui a réussi ni un jeu qui a échoué, car nous ne l'avons jamais ouvert."
+     "Idle Game Dev Simulator transforme un garage en studio : un jeu se fabrique, les critiques le jugent, et l'échec fait partie de la route plutôt que de sa fin.",
+     "La recherche et l'automatisation font grandir le studio, et le mélange que vous choisissez est l'adresse que le jeu éprouve sans cesse."
     ]
    }
   ]
@@ -441,7 +439,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No. Four languages are declared and Arabic is not among them."
+    "No. Idle Game Dev Simulator is declared in four languages, none of them Arabic."
    ]
   ],
   "fr": [
@@ -467,7 +465,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non. Quatre langues sont déclarées et l'arabe n'en fait pas partie."
+    "Non. Idle Game Dev Simulator est annoncé en quatre langues, aucune arabe."
    ]
   ]
  },

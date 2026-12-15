@@ -17,8 +17,8 @@
  },
  "lede": {
   "ar": "Epic Battle Simulator 2 محاكي معارك: تختار قواتك وتضعها في الميدان ثم تُطلق المعركة، وتشاهد الفيزياء والراجدول يعملان، وترقّي جيشك إلى ثلاث درجات في حملات أو معارك من صنعك.",
-  "en": "Epic Battle Simulator 2 is a battle simulator: you choose your troops, place them on the field, then set the fight going and watch physics and ragdoll effects do the rest. Three upgrade levels, campaigns, and battles of your own making.",
-  "fr": "Epic Battle Simulator 2 est un simulateur de batailles : on choisit ses troupes, on les place sur le champ, puis on lance le combat et on regarde la physique et le ragdoll faire le reste. Trois niveaux d'amélioration, des campagnes et des batailles de votre fabrication."
+  "en": "Epic Battle Simulator 2 is a battle simulator: you choose your troops, place them on the field, then set the fight going and watch physics and ragdoll effects do the rest. Three upgrade levels, story battles, and battles of your own making.",
+  "fr": "Epic Battle Simulator 2 est un simulateur de batailles : on choisit ses troupes, on les place sur le champ, puis on lance le combat et on regarde la physique et le ragdoll faire le reste. Trois niveaux d'amélioration, des batailles d'histoire et des batailles de votre fabrication."
  },
  "controls": {
   "ar": [
@@ -44,11 +44,11 @@
   },
   "en": {
    "title": "Epic Battle Simulator 2: place them and watch",
-   "description": "Battle simulator: choose your troops, place them on the field and watch the physics fight. Three upgrade levels, campaigns and custom battles."
+   "description": "Battle simulator: choose your troops, place them on the field and watch the physics fight. Three upgrade levels, story battles and custom battles."
   },
   "fr": {
    "title": "Epic Battle Simulator 2 : placez et regardez",
-   "description": "Simulateur de batailles : choisissez vos troupes, placez-les sur le champ et regardez la physique combattre. Trois niveaux, campagnes et batailles libres."
+   "description": "Simulateur de batailles : choisissez vos troupes, placez-les et regardez la physique combattre. Trois niveaux, batailles d'histoire et batailles libres."
   }
  },
  "article": {
@@ -120,7 +120,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "النصوص إنجليزية فقط، فالعربية غير معلنة في بيانات المتجر.",
+     "النصوص إنجليزية فقط، فالعربية غير معلنة في السجل.",
      "والنصوص هنا أسماء وحدات وترقيات، فمن لا يقرأ الإنجليزية يتعلّمها بالشكل بعد معركتين."
     ]
    },
@@ -200,9 +200,9 @@
     ]
    },
    {
-    "h2": "Campaigns and free battles",
+    "h2": "Story battles and free battles",
     "p": [
-     "Two roads are open: campaigns against set levels, and a custom mode where the battle is yours to build.",
+     "Two roads are open: story battles against set levels, and a custom mode where the battle is yours to build.",
      "Whoever wants a target takes the campaign, and whoever wants to try an odd combination takes the custom mode without conditions."
     ]
    },
@@ -246,7 +246,7 @@
     "h2": "Language and purchases",
     "p": [
      "English is the only language announced, and the words involved are unit and upgrade names, so a player learns them by shape after a couple of battles.",
-     "Epic Battle Simulator 2 carries no in-game purchases, and its rating sits at 4.6 from 860 reviews."
+     "Epic Battle Simulator 2 carries no in-game purchases, and its rating sits at 4.6 from 4942 reviews."
     ]
    },
    {
@@ -285,9 +285,9 @@
     ]
    },
    {
-    "h2": "Campagnes et batailles libres",
+    "h2": "Batailles d'histoire et batailles libres",
     "p": [
-     "Deux routes sont ouvertes : des campagnes contre des niveaux fixés, et un mode libre où la bataille est la vôtre.",
+     "Deux routes sont ouvertes : des batailles d'histoire contre des niveaux fixés, et un mode libre où la bataille est la vôtre.",
      "Qui veut un objectif prend la campagne, et qui veut essayer une combinaison étrange prend le mode libre sans condition."
     ]
    },
@@ -331,7 +331,7 @@
     "h2": "La langue et les achats",
     "p": [
      "L'anglais est la seule langue annoncée, et les mots en jeu sont des noms d'unités et d'améliorations, donc un joueur les apprend par la forme après deux batailles.",
-     "Epic Battle Simulator 2 ne comporte aucun achat intégré, et sa note est de 4.6 sur 860 avis."
+     "Epic Battle Simulator 2 ne comporte aucun achat intégré, et sa note est de 4,6 sur 4942 avis."
     ]
    },
    {
@@ -396,7 +396,7 @@
    ],
    [
     "Is there a custom mode?",
-    "Yes, beside the campaigns, and there you build the battle yourself."
+    "Yes, beside the story battles, and there you build the battle yourself."
    ],
    [
     "Does it work on a phone?",
@@ -404,7 +404,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No, English is the only language announced."
+    "Epic Battle Simulator 2 is announced in English alone."
    ]
   ],
   "fr": [
@@ -422,7 +422,7 @@
    ],
    [
     "Y a-t-il un mode libre ?",
-    "Oui, à côté des campagnes, et c'est là que vous composez la bataille."
+    "Oui, à côté des batailles d'histoire, et c'est là que vous composez la bataille."
    ],
    [
     "Fonctionne-t-il sur téléphone ?",
@@ -430,7 +430,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non, l'anglais est la seule langue annoncée."
+    "Epic Battle Simulator 2 n'est annoncé qu'en anglais."
    ]
   ]
  },

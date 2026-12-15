@@ -29,12 +29,12 @@
   "en": [
    "Buy fighters with gold so they take their place behind the wall, and merge two identical fighters so one of them becomes stronger",
    "Start the wave and the army fires on its own, with archers hitting one enemy and mages hitting several",
-   "The publisher's list; we started no wave ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Achetez des combattants avec l'or pour qu'ils prennent place derrière le mur, et fusionnez deux combattants identiques pour que l'un devienne plus fort",
    "Lancez la vague et l'armée tire seule, les archers touchant un ennemi et les mages plusieurs",
-   "La liste de l'éditeur ; nous n'avons lancé aucune vague nous-mêmes"
+   "La liste de l'éditeur"
   ]
  },
  "meta": {
@@ -119,7 +119,7 @@
    {
     "h2": "الهاتف والاتجاه",
     "p": [
-     "وصف الناشر يعلّم اللعبة لأندرويد ولآي أو إس وللحاسوب، والاتجاه عمودي.",
+     "السجل يعلّم اللعبة لأندرويد ولآي أو إس وللحاسوب، والاتجاه عمودي.",
      "والاتجاه الطولي يناسب تصميم الميدان: جيشك في الأسفل والوحوش في الأعلى، والمسافة بينهما هي ما تقرأه العين."
     ]
    },
@@ -228,7 +228,7 @@
    {
     "h2": "Phone and orientation",
     "p": [
-     "The record marks Merge Defense for Android, iOS and desktop, and the screen stays upright.",
+     "The publisher's description marks Merge Defense for Android, iOS and desktop, and the screen stays upright.",
      "An upright screen suits the shape of the field: your army below and the monsters above, with the distance between them what the eye reads."
     ]
    },
@@ -236,7 +236,7 @@
     "h2": "Language and purchases",
     "p": [
      "There is no Arabic on the list, only English and Russian.",
-     "The record states that the game has in-game purchases and does not say what is bought with real money, so we report that and invent no detail."
+     "Merge Defense: Army Behind the Wall is free with optional purchases, and without a word on what real money buys."
     ]
    },
    {
@@ -268,10 +268,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "What to know before you start",
     "p": [
-     "We have not played Merge Defense; everything here comes from the publisher description, its control list and the store fields.",
-     "And we do not say an army held for us or that a boss fell, because that is what we did not see."
+     "Everything below comes from the publisher description of Merge Defense, its control list and the store fields.",
+     "Whether an army holds or a boss falls is left to the player."
     ]
    }
   ],
@@ -335,7 +335,7 @@
     "h2": "Langue et achats",
     "p": [
      "L'arabe n'est pas sur la liste, seulement l'anglais et le russe.",
-     "La fiche indique que le jeu comporte des achats intégrés sans dire ce qui s'achète en argent réel, donc nous le rapportons sans inventer de détail."
+     "Merge Defense: Army Behind the Wall est gratuit, avec des achats facultatifs, et la fiche signale sans un mot sur ce que l'argent réel achète."
     ]
    },
    {
@@ -367,10 +367,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à Merge Defense ; tout ici vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
-     "Et nous ne disons ni qu'une armée a tenu chez nous ni qu'un boss est tombé, car c'est ce que nous n'avons pas vu."
+     "Tout ce qui suit vient du descriptif de Merge Defense par l'éditeur, de sa liste de commandes et des champs du magasin.",
+     "Qu'une armée tienne ou qu'un boss tombe reste à voir en jouant."
     ]
    }
   ]

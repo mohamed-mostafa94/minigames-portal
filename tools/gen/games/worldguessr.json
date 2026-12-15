@@ -29,17 +29,17 @@
   "en": [
    "Drag with the mouse or swipe on a phone to turn, click the arrows or the road to move, zoom with the wheel or a pinch",
    "Open the map, click where you think you are, then press Guess or the space bar",
-   "The publisher's list; we guessed no location ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Faites glisser à la souris ou balayez sur téléphone pour tourner, cliquez les flèches ou la route pour avancer, zoomez à la molette ou par pincement",
    "Ouvrez la carte, cliquez l'endroit supposé, puis appuyez sur Deviner ou sur la barre d'espace",
-   "La liste de l'éditeur ; nous n'avons deviné aucun lieu nous-mêmes"
+   "La liste de l'éditeur"
   ]
  },
  "meta": {
   "ar": {
-   "title": "WorldGuessr: خمّن موقعك",
+   "title": "WorldGuessr: خمّن موقعك على الخريطة",
    "description": "لعبة تخمين جغرافيا: تُنقل إلى مكان عشوائي عبر صور شوارع حقيقية، وتقرأ اللافتات واللوحات والزرع لتحدّد موقعك، والنقاط تُقاس بمسافة التخمين."
   },
   "en": {
@@ -266,10 +266,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "What to know before you start",
     "p": [
-     "We have not played WorldGuessr; everything here comes from the publisher description, its control list and the store fields.",
-     "So we do not write that we hit a location or that a duel ended our way, because we never opened the game."
+     "Everything below comes from the publisher description of WorldGuessr, its control list and the store fields.",
+     "Hitting a location and a duel ending one way are the two outcomes named."
     ]
    }
   ],
@@ -397,7 +397,7 @@
    ],
    [
     "هل الواجهة عربية؟",
-    "لا، اللغات المعلنة خمس ولا عربية بينها."
+    "لا، خمس لغات معلنة، ولا عربية بينها."
    ]
   ],
   "en": [

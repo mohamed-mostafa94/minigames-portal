@@ -119,14 +119,14 @@
    {
     "h2": "اللغة",
     "p": [
-     "الواجهة إنجليزية بحسب بيانات المتجر، والعربية ليست من لغاته.",
+     "الواجهة إنجليزية بحسب السجل، والعربية ليست من لغاته.",
      "وفي لعبة فيها عصور وترقيات، النص مهم لفهم ما تفتحه، فمن لا يقرأ الإنجليزية سيتعلّم بالشكل."
     ]
    },
    {
     "h2": "المشتريات",
     "p": [
-     "وصف الناشر يعلّم اللعبة على أنها بلا مشتريات داخل اللعبة.",
+     "السجل يعلّم اللعبة على أنها بلا مشتريات داخل اللعبة.",
      "وننقل ذلك كما ورد."
     ]
    },
@@ -242,7 +242,7 @@
    {
     "h2": "Phone, screen and language",
     "p": [
-     "The store marks it for both phones and the computer, and the screen is portrait.",
+     "It is listed for Android and the computer, and it runs in portrait or landscape.",
      "An upright screen suits a field that faces up and down, with your cave at the bottom and the opponent's at the top.",
      "The interface is English, and Arabic is not among its languages, so a player learns the ages and the upgrades by shape."
     ]
@@ -335,7 +335,7 @@
    {
     "h2": "Téléphone, écran et langue",
     "p": [
-     "Le magasin l'annonce pour les deux téléphones et pour l'ordinateur, et l'écran est en portrait.",
+     "Il est annoncé pour Android et l'ordinateur, et il tourne en portrait comme en paysage.",
      "Un écran vertical convient à un terrain qui se fait face de haut en bas, votre caverne en bas et celle de l'adversaire en haut.",
      "L'interface est en anglais, et l'arabe n'est pas parmi ses langues, donc un joueur apprend les époques et les améliorations par la forme."
     ]
@@ -415,11 +415,11 @@
    ],
    [
     "Does it work on a phone?",
-    "Yes, on Android and iOS, and the screen is portrait."
+    "Age of Tanks Warriors runs on Android and a desktop version, in portrait or landscape."
    ],
    [
     "Is the interface in Arabic?",
-    "No, English is the only language announced."
+    "Age of Tanks Warriors is announced in English alone."
    ]
   ],
   "fr": [
@@ -441,11 +441,11 @@
    ],
    [
     "Fonctionne-t-il sur téléphone ?",
-    "Oui, sur Android et iOS, et l'écran est en portrait."
+    "Age of Tanks Warriors tourne sur Android et sur ordinateur, en portrait comme en paysage."
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non, l'anglais est la seule langue annoncée."
+    "Age of Tanks Warriors n'est annoncé qu'en anglais."
    ]
   ]
  },

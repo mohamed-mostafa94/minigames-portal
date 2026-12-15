@@ -99,7 +99,7 @@
    {
     "h2": "اللمس على الهاتف",
     "p": [
-     "على الهاتف تتحوّل الأدوات إلى شاشة لمس وأزرار على الشاشة، دون تفصيل في بيانات المتجر.",
+     "على الهاتف تتحوّل الأدوات إلى شاشة لمس وأزرار على الشاشة، دون تفصيل في السجل.",
      "والاتجاه أفقي، وهو المناسب لجسر ممتدّ على عرض الشاشة."
     ]
    },
@@ -107,14 +107,14 @@
     "h2": "اللغة",
     "p": [
      "اللغة المعلنة إنجليزية وحدها، فالقارئ العربي يلعب بواجهة إنجليزية.",
-     "ولا يذكر الوصف ترجمة عربية في أي حقل.",
+     "ولا يذكر السجل ترجمة عربية في أي حقل.",
      "والقاعدة بصرية، فمن لا يقرأ الإنجليزية يبني ويجرّب بلا نص."
     ]
    },
    {
     "h2": "المشتريات",
     "p": [
-     "حقل المشتريات في بيانات المتجر يقول لا: اللعبة بلا شراء داخلي.",
+     "حقل المشتريات في السجل يقول لا: اللعبة بلا شراء داخلي.",
      "وهذا يعني أن التقدّم هنا من الحلّ نفسه، لا من دفع يختصر الطريق."
     ]
    },
@@ -151,7 +151,8 @@
     "p": [
      "قد ترسم جسرًا جميلًا فيسقط، وقد ترسم آخر بخطوط قليلة فيصمد. اللعبة تكافئ الثاني لا الأول.",
      "وهذا يضع اللاعب في موقع المهندس لا في موقع الرسّام، وهو ما يشرحه الوصف بكلمة الارتجال.",
-     "وكل جزء تضيفه يزيد الوزن على نقاط التثبيت، فالجسر الأنحف قد يكون الأقوى."
+     "وكل جزء تضيفه يزيد الوزن على نقاط التثبيت، فالجسر الأنحف قد يكون الأقوى.",
+     "والجسر الناجح هو الذي يوزّع الحمل على نقاط تثبيت كثيرة، لا الذي يبدو أقوى."
     ]
    },
    {
@@ -242,7 +243,7 @@
     "h2": "Language and purchases",
     "p": [
      "English is the one language announced, so the interface is English for every player.",
-     "The store field denies in-game purchases, which means progress comes from the solution rather than from paying past it."
+     "The game carries no in-game purchases, which means progress comes from the solution rather than from paying past it."
     ]
    },
    {
@@ -336,7 +337,7 @@
     "h2": "La langue et les achats",
     "p": [
      "L'anglais est la seule langue annoncée, donc l'interface est en anglais pour tous les joueurs.",
-     "Le champ du magasin nie les achats intégrés, ce qui veut dire que la progression vient de la solution et non d'un paiement."
+     "Le jeu ne comporte aucun achat intégré, ce qui veut dire que la progression vient de la solution et non d'un paiement."
     ]
    },
    {
@@ -377,11 +378,11 @@
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، حقل المشتريات في بيانات المتجر يقول إنها بلا شراء داخلي."
+    "لا، وحقل المشتريات يقول إنها بلا شراء."
    ],
    [
     "هل الواجهة عربية؟",
-    "لا، الإنجليزية هي اللغة المعلنة الوحيدة."
+    "لا، لا لغة معلنة غير الإنجليزية."
    ]
   ],
   "en": [
@@ -407,7 +408,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No, English is the only language announced."
+    "Bridge Builder is announced in English alone."
    ]
   ],
   "fr": [
@@ -433,7 +434,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non, l'anglais est la seule langue annoncée."
+    "Bridge Builder n'est annoncé qu'en anglais."
    ]
   ]
  },

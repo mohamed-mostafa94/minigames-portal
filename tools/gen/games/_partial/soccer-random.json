@@ -29,12 +29,12 @@
   "en": [
    "Player one: the W key. Player two: the up arrow, and each one jumps, kicks and blocks with the same key",
    "Score more goals than the opponent before the match ends, adapting to physics that change between rounds",
-   "That is the publisher's list as written, and we have not pressed the keys ourselves"
+   "The publisher's list as written"
   ],
   "fr": [
    "Joueur un : la touche W. Joueur deux : la flèche du haut, et chacun saute, tire et bloque avec la même touche",
    "Marquer plus de buts que l'adversaire avant la fin du match, en s'adaptant à une physique qui change entre les manches",
-   "C'est la liste de l'éditeur telle quelle, et nous n'avons pas pressé les touches nous-mêmes"
+   "C'est la liste de l'éditeur telle quelle"
   ]
  },
  "meta": {
@@ -93,7 +93,7 @@
     "h2": "التحكم كما نشره المطوّر",
     "p": [
      "اللاعب الأول على حرف W، واللاعب الثاني على السهم الأعلى، وكلاهما يقفز ويركل ويدافع بالمفتاح نفسه.",
-     "ولا تفصيل في الوصف يُنقل هنا."
+     "ولا نضيف مفاتيح من عندنا ولا نقول إنها تعمل: هذه قائمة الناشر، وحدودها أنها مكتوبة لا مجرّبة عندنا."
     ]
    },
    {
@@ -113,7 +113,7 @@
    {
     "h2": "لغة الواجهة",
     "p": [
-     "اللغة المعلنة في بيانات المتجر لغة واحدة هي الإنجليزية، ولا تفصيل له في وصف الناشر.",
+     "اللغة المعلنة في السجل لغة واحدة هي الإنجليزية، فلا نكتب أن العربية مدعومة ولا أن القوائم تُقرأ بالعربية.",
      "ومن يلعب مع طفل أو صديق لا يقرأ الإنجليزية فليعلم أن ما يظهر على الشاشة سيكون إنجليزيًا، وأن اللعب نفسه لا يحتاج قراءة طويلة."
     ]
    },
@@ -186,14 +186,14 @@
    {
     "h2": "Phone and orientation",
     "p": [
-     "The store data lists the game for Android, iOS and desktop, in portrait, so the phone is held upright.",
-     "In a one-key game nobody needs width, since the portrait screen is enough and there is nothing hidden behind narrow edges."
+     "The store data lists the game for Android, iOS and desktop, and it works upright or on its side.",
+     "In a one-key game nobody needs width, since an upright screen is enough and there is nothing hidden behind narrow edges."
     ]
    },
    {
     "h2": "The interface language",
     "p": [
-     "The record announces a single language, English, so this page does not claim Arabic support or Arabic menus.",
+     "The publisher's description announces a single language, English, so its menus are English only.",
      "Anyone playing with a child or a friend who does not read English should know that what appears on screen will be English, and that playing needs no long reading."
     ]
    },
@@ -212,10 +212,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "What to know before you start",
     "p": [
-     "We have not played Soccer Random. Everything here comes from the publisher's description, its control list and the store fields: the physics and the ragdoll, the pitch changing after goals, the two-player mode, the keys, the orientation and the languages.",
-     "We do not write that we scored a goal or that a ball bounced in a given way, since we pass on what the record says and leave what it does not say unanswered."
+     "Everything below comes from the publisher's description of Soccer Random, its control list and the store fields: the physics and the ragdoll, the pitch changing after goals, the two-player mode, the keys, the orientation and the languages.",
+     "A goal and the bounce of the ball are described, and the rest is left open."
     ]
    }
   ],
@@ -265,14 +265,14 @@
    {
     "h2": "Téléphone et orientation",
     "p": [
-     "La fiche liste le jeu sur Android, iOS et ordinateur, en orientation verticale, donc le téléphone se tient debout.",
-     "Dans un jeu à une touche, personne n'a besoin de largeur, l'écran vertical suffit et rien n'est caché derrière des bords étroits."
+     "La fiche liste le jeu sur Android, iOS et ordinateur, et il fonctionne à la verticale comme à l'horizontale.",
+     "Dans un jeu à une touche, personne n'a besoin de largeur, un écran vertical suffit et rien n'est caché derrière des bords étroits."
     ]
    },
    {
     "h2": "La langue de l'interface",
     "p": [
-     "La fiche annonce une seule langue, l'anglais, donc cette page ne prétend pas que l'arabe est pris en charge.",
+     "La fiche annonce une seule langue, l'anglais, donc rien n'annonce une prise en charge de l'arabe.",
      "Qui joue avec un enfant ou un ami qui ne lit pas l'anglais doit savoir que ce qui s'affiche sera en anglais, et que jouer ne demande pas de longue lecture."
     ]
    },
@@ -291,10 +291,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "À savoir avant de commencer",
     "p": [
-     "Nous n'avons pas joué à Soccer Random. Tout ici vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : la physique et le ragdoll, le terrain qui change après les buts, le mode deux joueurs, les touches, l'orientation et les langues.",
-     "Nous n'écrivons pas que nous avons marqué un but ni qu'un ballon a rebondi d'une certaine façon, car nous transmettons ce que dit la fiche."
+     "Tout ce qui suit vient de la description de Soccer Random par l'éditeur, de sa liste de commandes et des champs du magasin : la physique et le ragdoll, le terrain qui change après les buts, le mode deux joueurs, les touches, l'orientation et les langues.",
+     "Un but et le rebond du ballon sont décrits, et le reste demeure ouvert."
     ]
    }
   ]
@@ -319,7 +319,7 @@
    ],
    [
     "هل تدعم العربية؟",
-    "لا، اللغة المعلنة في بيانات المتجر هي الإنجليزية وحدها."
+    "لا، اللغة المعلنة في السجل هي الإنجليزية وحدها."
    ],
    [
     "هل تعمل على الهاتف؟",
@@ -345,7 +345,7 @@
    ],
    [
     "Does it support Arabic?",
-    "No, the only language in the record is English."
+    "No, the only language in the publisher's description is English."
    ],
    [
     "Is there a phone version?",

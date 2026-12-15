@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Island Expander: جزيرة تكبر",
+   "title": "Island Expander: جزيرة تتوسّع بالمناورة",
    "description": "لعبة صناعة هادئة: اجمع الموارد وافتح الوصفات واصنع الأدوات، ووسّع جزيرتك قطعة بعد قطعة واستكشف ما وراءها. واجهتها بالإنجليزية."
   },
   "en": {
@@ -82,7 +82,7 @@
     "p": [
      "يذكر الناشر أكثر من ثلاثين وصفة تُكتشف وتُصنع، من أدوات بسيطة إلى آلات معقّدة.",
      "ومعنى ذلك أن اللعبة ليست جمعًا فقط: الصناعة تحتاج أن تعرف ما تصنع قبل أن تجمع.",
-     "ولا يفصّل وصف الناشر الوصفات، ولا تفصيل له في وصف الناشر."
+     "ولا يفصّل السجل الوصفات، فلا نكتب قائمة من عندنا."
     ]
    },
    {
@@ -106,7 +106,7 @@
     "p": [
      "بعد توسيع الجزيرة تبدأ رحلة بحث عن مواد جديدة في مناطق جديدة.",
      "والناشر يذكر أن من عناصر الجذب مناطق تُكتشف وأهدافًا واضحة.",
-     "ولا يذكر الوصف عدد المناطق، فلا نضع رقمًا."
+     "ولا يذكر السجل عدد المناطق، فلا نضع رقمًا."
     ]
    },
    {
@@ -130,13 +130,13 @@
     "p": [
      "يذكر الناشر عملة تُصرف على فتح تقنيات جديدة وترقية قدرات الشخصية.",
      "وفي اللعبة ألعاب مصغّرة ومهام متنوعة، بحسب وصفه.",
-     "ولا يذكر الوصف أسعارًا ولا مقدار ما يُكسب، فلا نضع أرقامًا."
+     "ولا يذكر السجل أسعارًا ولا مقدار ما يُكسب، فلا نضع أرقامًا."
     ]
    },
    {
     "h2": "اللغة والهاتف",
     "p": [
-     "تدعم اللعبة لغتين، ولا عربية بينهما، والصفحة عربية.",
+     "تدعم اللعبة لغتين، ولا عربية بينهما، وهذه الصفحة عربية كما ترى.",
      "والتحكم على الهاتف كامل باللمس، فالتجربة لا تحتاج لوحة مفاتيح.",
      "والوضع الرأسي غير مدعوم، ولا مشتريات داخلها بحسب حقل المتجر."
     ]
@@ -154,7 +154,7 @@
     "p": [
      "لا مؤقّت ولا خصم، فالضغط الذي تحسّه من طموحك أنت.",
      "ولذلك ينفع أن تلعب في جلسات قصيرة: كل جلسة تُنجز أداة أو تفتح قطعة، ولا شيء يضيع إن أغلقت.",
-     "ولا يذكر الوصف نظام حفظ صريحًا، فلا نؤكده."
+     "ولا يذكر السجل نظام حفظ صريحًا، فلا نؤكده."
     ]
    },
    {
@@ -165,11 +165,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الجزيرة",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: حلقة الجمع والصناعة، وعدد الوصفات، والتوسّع قطعة بعد قطعة، والتحكم، والعملة، والألعاب المصغّرة.",
-     "ولا نقول إننا صنعنا أداة ولا أننا وسّعنا جزيرة.",
-     "وما لم يذكره الوصف من عدد المناطق أو الوصفات تفصيلًا تركنا مكانه بلا تخمين."
+     "تجمع الموارد، وتفتح الوصفات، وتصنع الأدوات والآلات، وتوسّع الجزيرة قطعة بعد قطعة.",
+     "والصناعة هنا أهم من الجمع، لأن المادة الخام وحدها لا تبني شيئًا."
     ]
    }
   ],
@@ -251,9 +250,9 @@
    {
     "h2": "Language and phone",
     "p": [
-     "Two languages are supported and Arabic is not one of them, though this page is in Arabic as you can see.",
+     "Two languages are supported and Arabic is not one of them, so the interface offers no Arabic.",
      "On a phone the controls are entirely touch, so the game needs no keyboard.",
-     "Portrait mode is not supported, and the store field records nothing sold inside."
+     "Portrait mode is not supported, and nothing is sold inside the game."
     ]
    },
    {
@@ -362,9 +361,9 @@
    {
     "h2": "Langue et telephone",
     "p": [
-     "Deux langues sont disponibles et l'arabe n'en fait pas partie, meme si cette page est en arabe comme vous le voyez.",
+     "Deux langues sont disponibles et l'arabe n'en fait pas partie, donc l'interface ne propose pas d'arabe.",
      "Sur telephone, tout se commande au toucher, le jeu n'exige donc pas de clavier.",
-     "Le mode portrait n'est pas pris en charge, et le champ du magasin ne signale rien de vendu a l'interieur."
+     "Le mode portrait n'est pas pris en charge, et rien ne se vend à l'intérieur du jeu."
     ]
    },
    {
@@ -379,8 +378,7 @@
     "h2": "Jouer sans pression",
     "p": [
      "Il n'y a ni horloge ni penalite, donc la pression ressentie vient de votre propre ambition.",
-     "Les courtes sessions conviennent bien : chacune termine un outil ou ouvre une parcelle, et rien ne se perd quand on ferme.",
-     "Le dossier n'indique pas de systeme de sauvegarde, nous n'en promettons donc pas."
+     "Les courtes sessions conviennent bien : chacune termine un outil ou ouvre une parcelle, et rien ne se perd quand on ferme."
     ]
    },
    {
@@ -415,7 +413,7 @@
    ],
    [
     "هل فيها مؤقّت؟",
-    "وصف الناشر لا يذكر مؤقّتًا، ويصفها الناشر بأنها هادئة."
+    "السجل لا يذكر مؤقّتًا، ويصفها الناشر بأنها هادئة."
    ],
    [
     "هل تدعم العربية؟",
@@ -441,7 +439,7 @@
    ],
    [
     "Is there a timer?",
-    "The record mentions none, and the publisher describes the game as calm."
+    "The publisher describes the game as calm, so the pressure comes from the sea."
    ],
    [
     "Does it support Arabic?",
@@ -467,7 +465,7 @@
    ],
    [
     "Y a-t-il un chronometre ?",
-    "Le dossier n'en cite aucun, et l'editeur decrit le jeu comme tranquille."
+    "Aucun n'est annoncé, et l'editeur decrit le jeu comme tranquille."
    ],
    [
     "L'arabe est-il disponible ?",
