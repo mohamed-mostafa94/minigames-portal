@@ -1,0 +1,122 @@
+{
+ "fish-evolution1": {
+  "ar": "لعبة ألغاز بحرية: تدمج الأسماك لتكوين كائنات بحرية جديدة، والصعوبة تنمو مع كل نوع جديد.",
+  "en": "A marine puzzle where you merge fish into new sea creatures; the difficulty climbs with every new species.",
+  "fr": "Un puzzle marin : on fusionne des poissons pour créer de nouvelles créatures, et la difficulté monte à chaque nouvelle espèce."
+ },
+ "hexa-stack-sort": {
+  "ar": "لعبة ألغاز: طابق المكعبات السداسية المتشابهة في اللون وكوّمها فوق بعضها.",
+  "en": "A hexagon puzzle: match the tiles of the same colour and stack them on top of each other.",
+  "fr": "Un puzzle d'hexagones : assortir les tuiles de même couleur et les empiler."
+ },
+ "jump-up-arcade": {
+  "ar": "لعبة ردّ فعل: كل نقرة قفزة، وعليك أن تتجنّب الخطوط بينما تصعد أعلى.",
+  "en": "A reflex game: every tap is a jump, and you keep your circle clear of the lines as it climbs.",
+  "fr": "Chaque tape est un saut : évitez les lignes pendant que votre cercle monte."
+ },
+ "knight-bridge": {
+  "ar": "لعبة أركيد ودقّة: جسر ينمو مع كل نقرة، والفارس يعبر بين المنصّات.",
+  "en": "An arcade precision game: a bridge grows with every click and the knight crosses between platforms.",
+  "fr": "Un jeu d'arcade de précision : un pont s'allonge à chaque clic et le chevalier passe d'une plateforme à l'autre."
+ },
+ "landmine-cube": {
+  "ar": "لعبة ألغاز: دحرج مكعبًا عبر مراحل مركّبة، اجمع الجواهر وتجنّب الأفخاخ المخفيّة.",
+  "en": "A puzzle where you roll a cube through crafted levels, collect gems and dodge hidden traps.",
+  "fr": "Un puzzle : faites rouler un cube dans des niveaux travaillés, ramassez les gemmes et évitez les pièges."
+ },
+ "mini-train-io": {
+  "ar": "لعبة أركيد من عائلة io تُلعب في المتصفح، وتصنّفها GamePix تحت أركيد وألغاز وio.",
+  "en": "An io arcade game played in the browser, classed by GamePix under arcade, puzzle and io.",
+  "fr": "Un jeu d'arcade de la famille des jeux io, classé par GamePix sous arcade, puzzle et io."
+ },
+ "ninja-vs-pirate": {
+  "ar": "لعبة أركيد تصويب: اقذف نينجا إلى سلّة هدف بضبط زاوية القذف وقوّته.",
+  "en": "An aiming arcade game: launch a ninja into a basket by setting the angle and the power.",
+  "fr": "Un jeu d'arcade de visée : lancez un ninja dans un panier en réglant l'angle et la force."
+ },
+ "noob-baby-vs-pro-baby": {
+  "ar": "لعبة مغامرة لشخصين على جهاز واحد، منشورة على GameMonetize.",
+  "en": "A two-player adventure on one device, published by FBK on GameMonetize.",
+  "fr": "Une aventure à deux joueurs sur le même appareil, publiée par FBK sur GameMonetize."
+ },
+ "noob-vs-bacon-jumping": {
+  "ar": "لعبة أركيد لشخصين: أشواك حادة ترتفع من الأرض وعليك القفز فوقها.",
+  "en": "A two-player arcade jump: sharp spikes rise from the ground and you have to clear them.",
+  "fr": "Un jeu d'arcade à deux : des pointes acérées montent du sol et il faut sauter par-dessus."
+ },
+ "nuts-and-bolts-screw-puzzle": {
+  "ar": "لعبة ألغاز على خلفيات خشبية: فكّ الصواميل والمسامير قطعة قطعة وافصل الألواح.",
+  "en": "A puzzle on wooden boards: unscrew the nuts and bolts piece by piece and separate the plates.",
+  "fr": "Un puzzle sur plateau en bois : dévissez les boulons un par un et séparez les plaques."
+ },
+ "off-the-track": {
+  "ar": "لعبة دقة وتوقيت: تحكّم في شكل يدور وأفلت الحلقات في اللحظة الصحيحة.",
+  "en": "A precision and timing puzzle: control a spinning shape and release the rings at the right moment.",
+  "fr": "Un puzzle de précision et de minutage : contrôlez une forme qui tourne et libérez les anneaux au bon moment."
+ },
+ "portal-slingshot": {
+  "ar": "لعبة ألغاز ومنصّات: مقلاع بوابة يربط نقطتين فتصنع طريقك عبر العوائق.",
+  "en": "A puzzle platformer: a portal slingshot links two points so you build your own route past the obstacles.",
+  "fr": "Un puzzle avec de la plateforme : un lance-portail relie deux points et vous ouvre un chemin."
+ },
+ "princess-vs-shark": {
+  "ar": "لغز فيزياء صغير: مسمار يُسحب وحوض يجب أن يُملأ.",
+  "en": "A small physics puzzle: a pin to pull and a basin to fill.",
+  "fr": "Un petit puzzle de physique : une goupille à retirer et un bassin à remplir."
+ },
+ "pro-obunga-vs-noob-and-hacker": {
+  "ar": "لعبة هروب لشخصين على جهاز واحد، ومصنّفة على صفحتها لعبة لشخصين.",
+  "en": "A two-player escape game on one device: the chase starts before the goal does.",
+  "fr": "Un jeu d'évasion à deux sur le même appareil : la poursuite commence avant l'objectif."
+ },
+ "room-sort-floor-plan": {
+  "ar": "لعبة ألغاز وتصميم: أعد ترتيب مخطط الغرفة حتى يصير لكل شيء موضعه.",
+  "en": "A sorting and design puzzle: rearrange the floor plan of a room until everything has its place.",
+  "fr": "Un puzzle de rangement et de design : réorganisez le plan de la pièce jusqu'à ce que tout soit à sa place."
+ },
+ "santa-gravity": {
+  "ar": "لعبة أركيد: قد بابا نويل في الفضاء واستعمل جذب الكواكب لتجمع الهدايا.",
+  "en": "An arcade game: guide Santa through space and use the pull of the planets to collect the gifts.",
+  "fr": "Un jeu d'arcade : guidez le père Noël dans l'espace et utilisez l'attraction des planètes pour récolter les cadeaux."
+ },
+ "sheep-vs-wolf": {
+  "ar": "لعبة ألغاز على عالم سداسي: ابنِ حواجز لا تعبرها الذئاب واحمِ الخراف.",
+  "en": "A puzzle on a hexagonal board: build barriers the wolves cannot cross and protect the sheep.",
+  "fr": "Un jeu de réflexion sur un plateau hexagonal : construisez des barrières que les loups ne franchissent pas."
+ },
+ "snake-io-war": {
+  "ar": "لعبة أركيد بميكانيكا الثعبان الكلاسيكية التي يعرفها الجميع، بلغة بصرية جديدة.",
+  "en": "The classic snake mechanic that everyone knows, in a new visual style, played in the browser.",
+  "fr": "La mécanique classique du serpent, avec une nouvelle langue visuelle, dans le navigateur."
+ },
+ "snowboard-game-party": {
+  "ar": "لعبة سباق تزلج: انضم إلى لاعبين آخرين على مسارات متغيّرة مليئة بالمفاجآت.",
+  "en": "A snowboard racing game with other players on courses that keep changing.",
+  "fr": "Un jeu de course en snowboard avec d'autres joueurs sur des pistes changeantes."
+ },
+ "stickman-hook-online": {
+  "ar": "لعبة تأرجح: رجل عصا يتعلّق بحبل من حلقة معدنية ويحاول الوصول إلى المخرج المربّع.",
+  "en": "A swinging game: a stickman hangs from a metal ring on a rope and has to reach the chequered exit.",
+  "fr": "Un jeu de balancier : un bonhomme pend à une corde et doit atteindre la sortie en damier."
+ },
+ "stickman-party-electric": {
+  "ar": "لعبة أكشن جماعية: فريق من لاعبين أو أربعة يقتلون كل الوحوش.",
+  "en": "A group action game: a team of two or four players clears every monster.",
+  "fr": "Un jeu d'action en groupe : une équipe de deux ou quatre joueurs élimine les monstres."
+ },
+ "the-squared": {
+  "ar": "لعبة جانبية ثنائية الأبعاد: العب كمكعب لطيف وتفادَ العوائق وحقّق أفضل نتيجة.",
+  "en": "A 2D side-scroller: play a cube, dodge the obstacles and chase a better score.",
+  "fr": "Un jeu de plateforme 2D vu de côté : jouez un cube, évitez les obstacles et visez le meilleur score."
+ },
+ "tob-vs-kov": {
+  "ar": "لعبة منصّات ثنائية الأبعاد بطابع خيال علمي: تلعب فيها روبوتًا اسمه Tob.",
+  "en": "A 2D sci-fi platformer: you play Tob, a robot.",
+  "fr": "Un jeu de plateforme 2D de science-fiction : vous jouez Tob, un robot."
+ },
+ "water-sort-color-puzzle-game": {
+  "ar": "لعبة ألغاز: انقل السائل بين الأنابيب حتى يصير كل أنبوب لونًا واحدًا.",
+  "en": "A colour sorting puzzle: pour the liquid between tubes until each tube holds a single colour.",
+  "fr": "Un puzzle de tri : versez le liquide d'un tube à l'autre jusqu'à ce que chaque tube ait une seule couleur."
+ }
+}
