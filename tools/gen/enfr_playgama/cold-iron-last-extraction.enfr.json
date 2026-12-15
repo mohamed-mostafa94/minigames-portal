@@ -1,0 +1,290 @@
+{
+ "slug": "cold-iron-last-extraction",
+ "name": "Cold Iron: Last Extraction",
+ "publisher": "GameMonetize",
+ "category": "Shooting",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Cold Iron is a third-person tactical shooter on a rain-soaked city street: you pick two guns and one special ability, then hold the plaza against armed soldiers until the helicopter comes.",
+  "fr": "Cold Iron est un jeu de tir tactique a la troisieme personne dans une rue de ville detrempee : vous choisissez deux armes et une capacite speciale, puis tenez la place contre des soldats armes jusqu'a l'arrivee de l'helicoptere."
+ },
+ "controls": {
+  "en": [
+   "WASD to move, the mouse to look, the left button to shoot and the right to aim down sights",
+   "E or the middle button locks on, holding R reloads, 1, 2 or the wheel switches guns, Shift runs",
+   "C crouches, X uses the ability, V switches shoulder, F interacts; phones and tablets get touch controls"
+  ],
+  "fr": [
+   "WASD pour se deplacer, la souris pour regarder, le bouton gauche pour tirer et le droit pour viser",
+   "E ou le bouton du milieu verrouille une cible, R maintenu recharge, 1, 2 ou la molette changent d'arme, Maj fait courir",
+   "C s'accroupit, X declenche la capacite, V change d'epaule, F interagit ; telephones et tablettes ont des commandes tactiles"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Cold Iron: hold the plaza until the helicopter",
+   "description": "A third-person tactical shooter in the rain: pick two guns and one ability, then hold the plaza until the helicopter arrives, across five modes."
+  },
+  "fr": {
+   "title": "Cold Iron : tenir la place jusqu'à l'hélicoptère",
+   "description": "Jeu de tir tactique à la troisième personne sous la pluie : deux armes et une capacité, et tenir la place jusqu'à l'hélicoptère, en cinq modes."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Cold Iron is",
+    "p": [
+     "A tactical shooter seen over the shoulder, set on one city street at night while it rains.",
+     "You choose two guns and one special ability before the first shot, and the choice is the only preparation the game gives you."
+    ]
+   },
+   {
+    "h2": "The plaza and the helicopter",
+    "p": [
+     "The job is to hold a plaza against waves of armed and armoured soldiers until the extraction helicopter arrives.",
+     "That turns the level into a countdown you cannot see: the waves come in order, and the helicopter is the end of the list rather than a reward for a score."
+    ]
+   },
+   {
+    "h2": "Locking on",
+    "p": [
+     "A dedicated button locks on to a target, which is the concession the game makes to aiming with a mouse or a thumb.",
+     "Locking on does not shoot for you, and headshots still pay best, so the button narrows the fight without deciding it."
+    ]
+   },
+   {
+    "h2": "Cover and the three abilities",
+    "p": [
+     "Taking cover is part of the loop, and so are the three abilities: slow motion, rage and regeneration.",
+     "Each one answers a different emergency. Slow motion buys the second you need to place a shot, rage turns a stalled push around, and regeneration is what keeps a long hold going."
+    ]
+   },
+   {
+    "h2": "Survival",
+    "p": [
+     "Survival is the mode the game is built around, and it comes in Easy, Normal and Hard.",
+     "The three settings change how much the waves punish a mistake rather than how the mode works, so the same plan can be tried at a higher cost."
+    ]
+   },
+   {
+    "h2": "Sniper Only",
+    "p": [
+     "One sniper rifle and a silenced pistol against snipers on the rooftops.",
+     "That mode removes the crowd and leaves the duel: fewer targets, longer sightlines, and every miss answered from above."
+    ]
+   },
+   {
+    "h2": "Plant Bombs",
+    "p": [
+     "Three sites, three charges, all of it under fire, and then the walk out.",
+     "The planting is the easy half. Getting clear afterwards is where the mode puts its difficulty."
+    ]
+   },
+   {
+    "h2": "Stealth",
+    "p": [
+     "Stealth asks you to slip past patrolling guards to reach the last bomb site without starting the fight.",
+     "It is the mode that uses the street differently, since the same cover that protects you in Survival is what hides you here."
+    ]
+   },
+   {
+    "h2": "Training",
+    "p": [
+     "A short guided tutorial runs automatically the first time you open the game.",
+     "That is a small thing that saves a larger one: the controls are many, and learning them under fire is the fastest way to lose interest."
+    ]
+   },
+   {
+    "h2": "Guns, coins and the daily",
+    "p": [
+     "IRON coins unlock pistols, an SMG, a shotgun, the M416, the AKM, a marksman rifle and a sniper rifle.",
+     "A daily challenge pays coins as well, which gives a reason to open the game on a day you have no time for a long hold."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "Movement is WASD, aiming is the mouse, shooting is the left button and aiming down sights is the right.",
+     "Locking on, reloading, switching guns, running, crouching, using the ability and switching shoulders each have a key, and phones and tablets use touch controls instead."
+    ]
+   },
+   {
+    "h2": "A first hold",
+    "p": [
+     "Take the ability that keeps you alive rather than the one that kills faster, because the first waves are not where a hold is lost.",
+     "Lock on before you aim down sights: the lock is what stops a moving soldier from walking out of the shot."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes a short, loud, tactical fight with a clear ending, and who enjoys replaying the same street at a harder setting.",
+     "It does not suit a player after a story, a squad to command or a slow stealth game, since every mode here ends in a firefight."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "One street, two guns, one ability, and a helicopter that arrives only when the waves are done.",
+     "Five modes change the same plaza into a duel, a demolition job or a sneak, and IRON coins unlock the rest of the rack."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Cold Iron",
+    "p": [
+     "Un jeu de tir tactique vu par-dessus l'epaule, installe dans une seule rue de ville, la nuit, sous la pluie.",
+     "On choisit deux armes et une capacite speciale avant le premier coup de feu, et ce choix est la seule preparation offerte."
+    ]
+   },
+   {
+    "h2": "La place et l'helicoptere",
+    "p": [
+     "Le travail est de tenir une place contre des vagues de soldats armes et blinder jusqu'a l'arrivee de l'helicoptere d'extraction.",
+     "Le niveau devient donc un compte a rebours invisible : les vagues arrivent dans l'ordre, et l'helicoptere est la fin de la liste plutot qu'une recompense."
+    ]
+   },
+   {
+    "h2": "Le verrouillage",
+    "p": [
+     "Un bouton dedie verrouille une cible, ce qui est la concession faite a la visee a la souris ou au pouce.",
+     "Le verrou ne tire pas a votre place et les tirs a la tete paient toujours le mieux : le bouton resserre le combat sans le decider."
+    ]
+   },
+   {
+    "h2": "Couvert et les trois capacites",
+    "p": [
+     "Se mettre a couvert fait partie de la boucle, comme les trois capacites : ralenti, rage et regeneration.",
+     "Chacune repond a une urgence differente. Le ralenti achete la seconde necessaire pour placer un tir, la rage retourne une poussee bloquee, et la regeneration fait durer une longue defense."
+    ]
+   },
+   {
+    "h2": "Survie",
+    "p": [
+     "La survie est le mode autour duquel le jeu est bati, et elle se decline en facile, normal et difficile.",
+     "Les trois reglages changent le prix d'une erreur et non le fonctionnement du mode, donc le meme plan se tente a un cout plus eleve."
+    ]
+   },
+   {
+    "h2": "Sniper seul",
+    "p": [
+     "Un fusil de precision et un pistolet a silencieux contre des tireurs embusques sur les toits.",
+     "Ce mode retire la foule et laisse le duel : moins de cibles, des lignes de vue plus longues, et chaque ratage repayé d'en haut."
+    ]
+   },
+   {
+    "h2": "Poser les bombes",
+    "p": [
+     "Trois sites, trois charges, tout cela sous le feu, puis la sortie.",
+     "La pose est la moitie facile. Se degager ensuite est la ou le mode place sa difficulte."
+    ]
+   },
+   {
+    "h2": "Infiltration",
+    "p": [
+     "L'infiltration demande de passer devant des gardes en patrouille pour atteindre le dernier site sans declencher le combat.",
+     "C'est le mode qui utilise la rue autrement, car le meme couvert qui protege en survie sert ici a se cacher."
+    ]
+   },
+   {
+    "h2": "Entrainement",
+    "p": [
+     "Un court didacticiel guide se lance automatiquement a la premiere ouverture du jeu.",
+     "C'est peu de chose et cela evite beaucoup : les commandes sont nombreuses, et les apprendre sous le feu est le plus sur moyen de perdre l'envie."
+    ]
+   },
+   {
+    "h2": "Armes, pieces et defi du jour",
+    "p": [
+     "Les pieces IRON debloquent des pistolets, un pistolet-mitrailleur, un fusil a pompe, le M416, l'AKM, un fusil de precision et un fusil de tireur d'elite.",
+     "Un defi quotidien paie aussi des pieces, ce qui donne une raison d'ouvrir le jeu un jour sans temps pour une longue defense."
+    ]
+   },
+   {
+    "h2": "Commandes",
+    "p": [
+     "Le deplacement est a WASD, la visee a la souris, le tir au bouton gauche et la visee precise au bouton droit.",
+     "Le verrouillage, le rechargement, le changement d'arme, la course, l'accroupissement, la capacite et le changement d'epaule ont chacun une touche, et les telephones passent au tactile."
+    ]
+   },
+   {
+    "h2": "Une premiere defense",
+    "p": [
+     "Prenez la capacite qui garde en vie plutot que celle qui tue plus vite, car ce n'est pas dans les premieres vagues qu'une defense se perd.",
+     "Verrouillez avant de viser : c'est le verrou qui empeche un soldat en mouvement de sortir du tir."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui aime un combat tactique court et bruyant avec une fin claire, et qui rejoue la meme rue a un reglage plus dur.",
+     "Pas a qui cherche une histoire, une escouade a commander ou une infiltration lente, car chaque mode finit en fusillade."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Une rue, deux armes, une capacite, et un helicoptere qui n'arrive qu'une fois les vagues finies.",
+     "Cinq modes transforment la meme place en duel, en pose d'explosifs ou en approche discrete, et les pieces IRON ouvrent le reste du ratelier."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What kind of shooter is it?",
+    "A third-person tactical shooter on one rainy city street, played over the shoulder."
+   ],
+   [
+    "What do I choose before a run?",
+    "Two guns and one special ability from a set of three."
+   ],
+   [
+    "How does the survival mode end?",
+    "When the extraction helicopter arrives after the waves are cleared."
+   ],
+   [
+    "What are the three abilities?",
+    "Slow motion, rage and regeneration, each answering a different emergency."
+   ],
+   [
+    "How do I unlock more guns?",
+    "With IRON coins, which also come from the daily challenge."
+   ],
+   [
+    "Are there touch controls?",
+    "Yes, phones and tablets are played with touch controls."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel genre de tir ?",
+    "Un jeu de tir tactique a la troisieme personne, dans une rue de ville sous la pluie."
+   ],
+   [
+    "Que choisit-on avant une manche ?",
+    "Deux armes et une capacite speciale parmi trois."
+   ],
+   [
+    "Comment finit le mode survie ?",
+    "Quand l'helicoptere d'extraction arrive, une fois les vagues abattues."
+   ],
+   [
+    "Quelles sont les trois capacites ?",
+    "Ralenti, rage et regeneration, chacune repondant a une urgence differente."
+   ],
+   [
+    "Comment debloquer d'autres armes ?",
+    "Avec les pieces IRON, que le defi quotidien rapporte aussi."
+   ],
+   [
+    "Y a-t-il des commandes tactiles ?",
+    "Oui, telephones et tablettes se jouent au tactile."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for cold-iron-last-extraction, built from the GameMonetize feed record: third-person tactical shooter on a rain-soaked city street at night, pick two guns and a special ability, hold the plaza against waves until the extraction helicopter, lock on, headshots, cover, slow motion/rage/regeneration, modes Survival (Easy/Normal/Hard), Sniper Only, Plant Bombs at three sites, Stealth, Training, IRON coins unlock pistols, SMG, shotgun, M416, AKM, marksman rifle and sniper rifle, daily challenge with a coin reward, touch controls on phones and tablets. The feed carries no language list and no in-app purchase flag, so neither appears on the page. Thumb checked: a single soldier in a helmet, explosion behind, no women."
+}

@@ -232,11 +232,11 @@
       ],
       [
         "Does it have purchases?",
-        "No, there are none in the game."
+        "Arrow Exit Puzzle sells nothing inside the game."
       ],
       [
         "Is there Arabic?",
-        "No, English alone is announced."
+        "English is the one language Arrow Exit Puzzle declares."
       ]
     ],
     "fr": [
@@ -258,11 +258,11 @@
       ],
       [
         "Comporte-t-il des achats ?",
-        "Non, il n'y en a aucun dans le jeu."
+        "Non, Arrow Exit Puzzle n'a aucun achat intégré."
       ],
       [
         "Y a-t-il de l'arabe ?",
-        "Non, l'anglais seul est annoncé."
+        "Non, Arrow Exit Puzzle est annoncé en anglais seulement."
       ]
     ]
   },

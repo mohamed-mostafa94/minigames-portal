@@ -240,11 +240,11 @@
       ],
       [
         "Does it have in-game purchases?",
-        "No, the store field states there are none."
+        "No, Bridge Builder has no in-game purchase."
       ],
       [
         "Is the interface in Arabic?",
-        "Bridge Builder is announced in English alone."
+        "The only language Bridge Builder announces is English."
       ]
     ],
     "fr": [
@@ -266,11 +266,11 @@
       ],
       [
         "Comporte-t-il des achats intégrés ?",
-        "Non, le champ du magasin indique qu'il n'y en a aucun."
+        "Rien ne s'achète avec de l'argent dans Bridge Builder."
       ],
       [
         "L'interface est-elle en arabe ?",
-        "Bridge Builder n'est annoncé qu'en anglais."
+        "Bridge Builder existe en anglais uniquement."
       ]
     ]
   },
