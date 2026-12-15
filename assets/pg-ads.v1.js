@@ -17,8 +17,11 @@
       if (!el || !el.id || box.getAttribute('data-done') === '1') continue;
       box.setAttribute('data-done', '1');
       try {
+        // v1.2: the size has to match the box, or the SDK serves a 728x90 creative into a 390px
+        // container and the ad is cropped (measured on 390: iframe 728x90 inside a 390 box).
+        var mobile = window.innerWidth < 760;
         window.pgAds.requestPageAd({ el: el.id, type: box.getAttribute('data-ad'),
-                                     sizes: [[728, 90], [300, 250]] });
+                                     sizes: mobile ? [[300, 250]] : [[728, 90]] });
       } catch (e) { box.setAttribute('data-failed', '1'); }
     }
   }
