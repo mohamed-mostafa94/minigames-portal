@@ -3,5 +3,15 @@
   "reason": "The retirement was made on art the page no longer serves. The live page has carried /assets/shots/burger-restaurant-simulator-3d-2-v1.webp (prep station, no people) since 06:45; the desk's report describes the older store image.",
   "authorized": "main, 2026-12-15 06:55 - if the art is clean, restore the game",
   "evidence": "live page 200 with the clean figure, measured 06:56"
+ },
+ "cold-iron-last-extraction": {
+  "reason": "Retired on the ground that the game is gone from Playgama (API 404). It is a GameMonetize game, not a Playgama one, so the 404 proves nothing; GameMonetize lists it and its download link answers 200.",
+  "authorized": "main, 2026-12-15 10:18 - the content agent showed the retirement ground was wrong; bring both back to the build",
+  "evidence": "Main's message 10:18: the content agent confirmed both games are in the GameMonetize feed and the links answer 200. Page not built yet: sources must be re-sent by the desks."
+ },
+ "help-me-brain-tricky-story": {
+  "reason": "Retired on the ground that the game is gone from Playgama (API 404). It is a GameMonetize game, not a Playgama one, so the 404 proves nothing; GameMonetize lists it and its download link answers 200.",
+  "authorized": "main, 2026-12-15 10:18 - the content agent showed the retirement ground was wrong; bring both back to the build",
+  "evidence": "Main's message 10:18: the content agent confirmed both games are in the GameMonetize feed and the links answer 200. Page not built yet: sources must be re-sent by the desks."
  }
 }

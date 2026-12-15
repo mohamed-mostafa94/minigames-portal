@@ -181,16 +181,6 @@
   "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
   "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
  },
- "cold-iron-last-extraction": {
-  "date": "2026-12-15",
-  "reason": "Removed from Playgama itself: the games API answers 404 and the game page is gone. A page whose game cannot load is worse than no page.",
-  "evidence": "playgama.com/api/v1/games/<slug> returns 404 (checked 15 Dec 2026); the slug is in the middleware GONE set and out of the sitemap after this commit."
- },
- "help-me-brain-tricky-story": {
-  "date": "2026-12-15",
-  "reason": "Removed from Playgama itself: the games API answers 404 and the game page is gone. A page whose game cannot load is worse than no page.",
-  "evidence": "playgama.com/api/v1/games/<slug> returns 404 (checked 15 Dec 2026); the slug is in the middleware GONE set and out of the sitemap after this commit."
- },
  "princess-rescue-fruit-connect": {
   "date": "2026-12-15",
   "reason": "A woman with a braid, a short turquoise dress, bare legs and high heels is in the game's own screenshot.",
