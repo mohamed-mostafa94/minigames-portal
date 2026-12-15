@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 219,
+  "puzzle": 217,
   "shooting": 30,
   "two-player": 14,
-  "arcade": 205,
-  "action": 53,
+  "arcade": 203,
+  "action": 52,
   "sports": 32,
   "racing": 24,
   "strategy": 15,
-  "all": 589
+  "all": 584
  },
  "games": [
   {
@@ -692,25 +692,6 @@
     "en": "Blocky Squirrel",
     "ar": "Blocky Squirrel",
     "fr": "Blocky Squirrel"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "16"
-  },
-  {
-   "slug": "boca-moca-freelancer",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Boca Moca Freelancer",
-    "ar": "Boca Moca Freelancer",
-    "fr": "Boca Moca Freelancer"
-   },
-   "title": {
-    "en": "Boca Moca Freelancer",
-    "ar": "Boca Moca Freelancer",
-    "fr": "Boca Moca Freelancer"
    },
    "listed_in": [
     "arcade"
@@ -5921,25 +5902,6 @@
    }
   },
   {
-   "slug": "princess-vs-shark",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Princess vs Shark",
-    "ar": "Princess vs Shark",
-    "fr": "Princess vs Shark"
-   },
-   "title": {
-    "en": "Princess vs Shark",
-    "ar": "Princess vs Shark",
-    "fr": "Princess vs Shark"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "17"
-  },
-  {
    "slug": "prism-match-3d",
    "cat": "puzzle",
    "label": null,
@@ -6172,25 +6134,6 @@
     "en": "Puzzles - Fantastic Creatures",
     "ar": "Puzzles - Fantastic Creatures",
     "fr": "Puzzles - Fantastic Creatures"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "pack": "15"
-  },
-  {
-   "slug": "queen-of-the-maze",
-   "cat": "puzzle",
-   "label": null,
-   "name": {
-    "en": "Queen of the Maze",
-    "ar": "Queen of the Maze",
-    "fr": "Queen of the Maze"
-   },
-   "title": {
-    "en": "Queen of the Maze",
-    "ar": "Queen of the Maze",
-    "fr": "Queen of the Maze"
    },
    "listed_in": [
     "puzzle"
@@ -9158,24 +9101,6 @@
    }
   },
   {
-   "slug": "sunleaf",
-   "cat": "arcade",
-   "label": null,
-   "title": {
-    "en": "Sunleaf: The Stolen Sun, a pixel platformer for phone and computer",
-    "ar": "Sunleaf: The Stolen Sun، لعبة منصّات بكسليّة على الهاتف والحاسوب",
-    "fr": "Sunleaf: The Stolen Sun, un jeu de plateforme en pixel art sur téléphone et ordinateur"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "name": {
-    "en": "Sunleaf: The Stolen Sun",
-    "ar": "Sunleaf: The Stolen Sun",
-    "fr": "Sunleaf: The Stolen Sun"
-   }
-  },
-  {
    "slug": "arm-yourself",
    "cat": "action",
    "label": null,
@@ -9857,24 +9782,6 @@
     "en": "Farm Defenders: Farming Sim and Survival Shooter",
     "ar": "Farm Defenders: Farming Sim and Survival Shooter",
     "fr": "Farm Defenders: Farming Sim and Survival Shooter"
-   }
-  },
-  {
-   "slug": "laser-survivor",
-   "cat": "action",
-   "label": null,
-   "title": {
-    "en": "Laser Survivor: a cyberpunk roguelike with five heroes",
-    "ar": "Laser Survivor: بقاء سايبربانك بأسلوب roguelike",
-    "fr": "Laser Survivor : un roguelike cyberpunk à cinq héros"
-   },
-   "listed_in": [
-    "action"
-   ],
-   "name": {
-    "en": "Laser Survivor: Cyberpunk Roguelike Survival",
-    "ar": "Laser Survivor: Cyberpunk Roguelike Survival",
-    "fr": "Laser Survivor: Cyberpunk Roguelike Survival"
    }
   },
   {

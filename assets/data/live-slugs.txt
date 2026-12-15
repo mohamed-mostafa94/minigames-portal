@@ -37,7 +37,6 @@ blockminer-run
 blocks
 blocks-arcade
 blocky-squirrel
-boca-moca-freelancer
 bolts-and-nuts
 bomber-friends
 boost-balloon
@@ -308,7 +307,6 @@ potion-frenzy-color-sorting-game
 pour-coffee
 power-grid
 princess-rescue-fruit-connect
-princess-vs-shark
 prism-match-3d
 pro-obunga-vs-noob-and-hacker
 protect-my-dog
@@ -322,7 +320,6 @@ push-the-block
 puzzle-drive
 puzzlebot
 puzzles-fantastic-creatures
-queen-of-the-maze
 queens
 ramp-racing
 ran-and-jump-jambo-runner

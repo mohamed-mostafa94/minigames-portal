@@ -1,6 +1,6 @@
 // Pages middleware: pages we took down on purpose answer 410 Gone, not 404.
 // The list is tools/gen/removed_slugs.json: the pack games nobody ever saw run.
-const GONE = new Set(["card-pyramid-solitaire-classic", "domino-legend", "four-colors", "spider-solitaire", "veg2f874uzu82mvtikks8arw746amvwa"]);
+const GONE = new Set(["boca-moca-freelancer", "card-pyramid-solitaire-classic", "domino-legend", "four-colors", "laser-survivor", "princess-vs-shark", "queen-of-the-maze", "spider-solitaire", "sunleaf", "veg2f874uzu82mvtikks8arw746amvwa"]);
 
 export async function onRequest(context) {
   const { pathname } = new URL(context.request.url);

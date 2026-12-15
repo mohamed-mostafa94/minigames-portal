@@ -50,5 +50,35 @@
   "reason": "Owner rule: store art shows a woman warrior in a red dress; women in images are not allowed on the site.",
   "redirect": "/category/arcade/",
   "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects; python3 tools/gen/retire_games.py reports OK on this tree."
+ },
+ "boca-moca-freelancer": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "Owner rule: the game's own subject is female (a woman's wardrobe/lifestyle sim). No picture can fix a subject.",
+  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+ },
+ "princess-vs-shark": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "Owner rule: the game's subject is female (a princess character).",
+  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+ },
+ "queen-of-the-maze": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "Owner rule: the game's subject is female (a queen character).",
+  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+ },
+ "sunleaf": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "Owner rule: the game's protagonist is a girl. It was available, never published, and comes out of the queue.",
+  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+ },
+ "laser-survivor": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "Already rejected; recorded here so no build or listing can bring it back.",
+  "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
  }
 }

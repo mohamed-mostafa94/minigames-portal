@@ -1489,20 +1489,6 @@
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
   "multiplayer": false
  },
- "queen-of-the-maze": {
-  "slug": "queen-of-the-maze",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/queen-of-the-maze/embed?sid=99N79",
-  "title": "Queen of the Maze",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/queen-of-the-maze/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:19.409Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
-  "multiplayer": false
- },
  "candy-bounce": {
   "slug": "candy-bounce",
   "cat": "arcade",
@@ -2423,19 +2409,6 @@
   "verdict": "PASS",
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
- "boca-moca-freelancer": {
-  "slug": "boca-moca-freelancer",
-  "cat": "arcade",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/boca-moca-freelancer/embed?sid=99N79",
-  "title": "Boca Moca Freelancer",
-  "w": 800,
-  "h": 600,
-  "provider_url_checked": "https://play.gamepix.com/boca-moca-freelancer/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:28.883Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
- },
  "landmine-cube": {
   "slug": "landmine-cube",
   "cat": "puzzle",
@@ -2892,19 +2865,6 @@
   "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded",
   "multiplayer_claim": "publisher description calls this multiplayer, not screen-verified",
   "multiplayer_verified": false
- },
- "princess-vs-shark": {
-  "slug": "princess-vs-shark",
-  "cat": "puzzle",
-  "host": "play.gamepix.com",
-  "u": "https://play.gamepix.com/princess-vs-shark/embed?sid=99N79",
-  "title": "Princess vs Shark",
-  "w": 600,
-  "h": 800,
-  "provider_url_checked": "https://play.gamepix.com/princess-vs-shark/embed?sid=99N79",
-  "checked_at": "2026-12-09T22:03:31.476Z",
-  "verdict": "PASS",
-  "verdict_reason": "provider embed served HTTP 200; valid dimensions; slug not previously recorded"
  },
  "noob-vs-bacon-jumping": {
   "slug": "noob-vs-bacon-jumping",
