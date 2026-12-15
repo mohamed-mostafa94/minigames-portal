@@ -1,0 +1,222 @@
+{
+ "slug": "rebound-rascals",
+ "name": "Rebound Rascals",
+ "publisher": "Playgama",
+ "category": "Arcade",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Rebound Rascals is a marble roguelite: you aim at the peg board and let the marble go, it bounces from peg to peg, and every peg it hits adds damage. Then your hero throws all of that power at once at the creatures walking down the lane, before they reach you.",
+  "fr": "Rebound Rascals est un roguelite de billes : on vise la planche à picots et on lâche la bille, elle rebondit de picot en picot, et chaque picot touché ajoute des dégâts. Puis le héros lance toute cette puissance d'un coup sur les créatures qui avancent dans le couloir, avant qu'elles ne vous atteignent."
+ },
+ "controls": {
+  "en": [
+   "With a mouse or touch: drag on the board to aim, the dotted line shows the first bounce, and release to fire",
+   "Click a creature to make it your target, and keep pressing on the board to speed up a long shot",
+   "On a keyboard: the left and right arrows aim, Space or Enter fires, Esc pauses and M mutes",
+   "This is the publisher's list, and we have not tried any of these keys"
+  ],
+  "fr": [
+   "À la souris ou au doigt : glissez sur la planche pour viser, la ligne pointillée montre le premier rebond, et relâchez pour tirer",
+   "Cliquez une créature pour en faire votre cible, et maintenez l'appui sur la planche pour accélérer un tir long",
+   "Au clavier : les flèches gauche et droite visent, Espace ou Entrée tire, Échap met en pause et M coupe le son",
+   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Rebound Rascals: every shot bounces and builds damage | Box Games",
+   "description": "A marble roguelite: a peg board where every peg adds damage, a gold peg for a critical shot, red bombs and a creature that returns your marble. 12 marbles, 24 trinkets, 17 creatures."
+  },
+  "fr": {
+   "title": "Rebound Rascals : chaque tir rebondit et gagne en dégâts | Box Games",
+   "description": "Un roguelite de billes : une planche où chaque picot ajoute des dégâts, un picot doré pour un tir critique, des bombes rouges et une créature qui renvoie la bille. 12 billes, 24 pièces, 17 créatures."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Rebound Rascals is",
+    "p": [
+     "A marble roguelite where every shot ends in one big blow: you aim at the peg board and release, the marble bounces from peg to peg, and every bounce adds damage.",
+     "Then the hero throws all of that power at once at the creatures walking down the lane, before they reach him and hit first. The publisher files it under puzzle, arcade, adventure, skill, shooting, monsters and role playing."
+    ]
+   },
+   {
+    "h2": "The peg board",
+    "p": [
+     "The board is not a background. It has ordinary pegs that each add damage, a gold peg that makes the whole shot critical, a red bomb that hits every creature in the lane, and a green peg that restores the pegs that popped.",
+     "At the bottom sits a creature called Chompy that swallows your marble and hands it back so you can fire again. So every shot is repeatable, and the skill is in making the bounce work for you."
+    ]
+   },
+   {
+    "h2": "Indirect aiming",
+    "p": [
+     "You do not hit what you see directly here. You choose an angle that takes the marble across as many pegs as possible before it reaches the lane.",
+     "The dotted line shows the first bounce only, and what follows is your own arithmetic. The skill is in judging the path and not in the speed of your hand."
+    ]
+   },
+   {
+    "h2": "The run and its doors",
+    "p": [
+     "Every run goes down a new path: you pick a door for a fight, a stronger than usual opponent, a shop, a campfire, a treasure chest or a mystery.",
+     "The game holds 12 marbles, 24 trinkets and 17 creatures, three of them bosses, spread across three acts."
+    ]
+   },
+   {
+    "h2": "Marbles and trinkets",
+    "p": [
+     "Marbles differ in what they do: one splits, one zaps, another burns, freezes or passes through the pegs.",
+     "Trinkets change the rules themselves and not only the numbers. That is what roguelite means here: what you collect in a run decides how that run is played."
+    ]
+   },
+   {
+    "h2": "Stars and progress",
+    "p": [
+     "The stars you collect in each run unlock new marbles, new trinkets, three more heroes and higher difficulty levels.",
+     "The run's progress is saved after every turn, so you can stop and come back when you like."
+    ]
+   },
+   {
+    "h2": "The daily challenge",
+    "p": [
+     "There is a daily challenge called Daily Dash, the same for everyone, and it keeps a streak of your days.",
+     "There is also a Monsterpedia that fills with every creature you meet, so it is a record of what you played rather than a list."
+    ]
+   },
+   {
+    "h2": "The controls, and three languages",
+    "p": [
+     "With a mouse or touch you drag on the board to aim, the dotted line shows the first bounce, and you release to fire. Clicking a creature makes it your target, and holding on the board speeds up a long shot. On a keyboard the arrows aim, Space or Enter fires, Esc pauses and M mutes.",
+     "The game supports three languages: English, French and Spanish. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is not. It is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
+    ]
+   },
+   {
+    "h2": "Tips, and what we did not play",
+    "p": [
+     "Do not aim at the creature but at the pegs that will carry the marble to it, since the damage comes from the bounce and not from the straight line. Look for the gold peg before you fire, because one shot that is entirely critical beats three ordinary ones. Save the red bomb for the moment the lane is crowded. On the path, do not always take the fight door, since the shop, the campfire and the chest may give you what makes the next fight easier.",
+     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the pegs and what they do, Chompy, the doors, the number of marbles, trinkets and creatures, the three acts, the stars, the daily challenge and the three languages. We do not write that we tried a shot, a marble or a challenge, and we do not write that any key worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Rebound Rascals",
+    "p": [
+     "Un roguelite de billes où chaque tir se termine par un gros coup : on vise la planche à picots et on lâche, la bille rebondit de picot en picot, et chaque rebond ajoute des dégâts.",
+     "Puis le héros lance toute cette puissance d'un coup sur les créatures qui avancent dans le couloir, avant qu'elles ne l'atteignent. L'éditeur le classe en réflexion, arcade, aventure, habileté, tir, monstres et jeux de rôle."
+    ]
+   },
+   {
+    "h2": "La planche à picots",
+    "p": [
+     "La planche n'est pas un décor. Elle a des picots ordinaires qui ajoutent chacun des dégâts, un picot doré qui rend tout le tir critique, une bombe rouge qui touche chaque créature du couloir, et un picot vert qui rend les picots éclatés.",
+     "En bas se tient une créature nommée Chompy qui avale votre bille et vous la rend pour tirer encore. Chaque tir est donc reproductible, et l'habileté consiste à faire travailler le rebond pour vous."
+    ]
+   },
+   {
+    "h2": "Une visée indirecte",
+    "p": [
+     "On ne touche pas ici ce qu'on voit directement. On choisit un angle qui fait passer la bille sur le plus de picots possible avant d'atteindre le couloir.",
+     "La ligne pointillée ne montre que le premier rebond, et la suite est votre calcul. L'habileté est dans l'estimation de la trajectoire et non dans la vitesse de la main."
+    ]
+   },
+   {
+    "h2": "Le parcours et ses portes",
+    "p": [
+     "Chaque partie suit un chemin nouveau : on choisit une porte pour un combat, un adversaire plus fort que la normale, une boutique, un feu de camp, un coffre au trésor ou une énigme.",
+     "Le jeu compte 12 billes, 24 pièces et 17 créatures, dont trois boss, réparties sur trois chapitres."
+    ]
+   },
+   {
+    "h2": "Les billes et les pièces",
+    "p": [
+     "Les billes diffèrent par leur effet : une se divise, une électrise, une autre brûle, gèle ou traverse les picots.",
+     "Les pièces changent les règles elles mêmes et pas seulement les chiffres. C'est ce que roguelite veut dire ici : ce qu'on ramasse dans une partie décide comment cette partie se joue."
+    ]
+   },
+   {
+    "h2": "Les étoiles et la progression",
+    "p": [
+     "Les étoiles ramassées dans chaque partie débloquent de nouvelles billes, de nouvelles pièces, trois héros de plus et des niveaux de difficulté plus élevés.",
+     "La progression de la partie est sauvegardée après chaque tour, donc on peut s'arrêter et revenir quand on veut."
+    ]
+   },
+   {
+    "h2": "Le défi quotidien",
+    "p": [
+     "Il y a un défi quotidien nommé Daily Dash, le même pour tous, et il entretient une série de vos jours.",
+     "Il y a aussi un Monsterpedia qui se remplit de chaque créature rencontrée : c'est un relevé de ce qu'on a joué et non une simple liste."
+    ]
+   },
+   {
+    "h2": "Les commandes, et trois langues",
+    "p": [
+     "À la souris ou au doigt, on glisse sur la planche pour viser, la ligne pointillée montre le premier rebond, et on relâche pour tirer. Cliquer une créature en fait la cible, et maintenir l'appui accélère un tir long. Au clavier, les flèches visent, Espace ou Entrée tire, Échap met en pause et M coupe le son.",
+     "Le jeu prend en charge trois langues : anglais, français et espagnol. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu ne l'est pas. Il est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
+    ]
+   },
+   {
+    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "p": [
+     "Ne visez pas la créature mais les picots qui porteront la bille jusqu'à elle, les dégâts venant du rebond et non de la ligne droite. Cherchez le picot doré avant de tirer, un tir entièrement critique valant trois tirs ordinaires. Gardez la bombe rouge pour le moment où le couloir est encombré. Sur le parcours, ne prenez pas toujours la porte du combat, la boutique, le feu de camp et le coffre pouvant donner ce qui rend le combat suivant plus simple.",
+     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : les picots et leurs effets, Chompy, les portes, le nombre de billes, de pièces et de créatures, les trois chapitres, les étoiles, le défi quotidien et les trois langues. Nous n'écrivons pas que nous avons essayé un tir, une bille ou un défi, ni qu'une touche a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Rebound Rascals free?",
+    "It plays in the browser, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "No. Its languages are English, French and Spanish."
+   ],
+   [
+    "How does damage grow?",
+    "Every peg the marble hits adds damage, and the gold peg makes the whole shot critical."
+   ],
+   [
+    "How many marbles, trinkets and creatures?",
+    "12 marbles, 24 trinkets and 17 creatures, three of them bosses."
+   ],
+   [
+    "Is my progress saved?",
+    "Yes, the publisher says it is saved after every turn."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It is listed for Android and iOS, and the screen accepts both orientations."
+   ]
+  ],
+  "fr": [
+   [
+    "Rebound Rascals est-il gratuit ?",
+    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "L'arabe est-il pris en charge ?",
+    "Non. Ses langues sont l'anglais, le français et l'espagnol."
+   ],
+   [
+    "Comment les dégâts augmentent-ils ?",
+    "Chaque picot touché par la bille ajoute des dégâts, et le picot doré rend tout le tir critique."
+   ],
+   [
+    "Combien de billes, de pièces et de créatures ?",
+    "12 billes, 24 pièces et 17 créatures, dont trois boss."
+   ],
+   [
+    "Ma progression est-elle sauvegardée ?",
+    "Oui, l'éditeur indique qu'elle est sauvegardée après chaque tour."
+   ],
+   [
+    "Est-ce que cela marche sur téléphone ?",
+    "Oui. Il est annoncé pour Android et iOS, et l'écran accepte les deux orientations."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for rebound-rascals. Facts mirror the Arabic block at tools/gen/ar_playgama/rebound-rascals.ar.json exactly, which comes from the Playgama catalogue record: bouncy monster roguelite, aim at the peg board and release, each peg hit adds damage, a gold peg makes the shot critical, red bombs hit every creature in the lane, a green peg restores popped pegs, Chompy returns the marble, 12 marbles and 24 trinkets and 17 creatures with 3 bosses across three acts, path doors for fight elite shop campfire treasure and mystery, marbles that split zap burn freeze or pass through, trinkets that bend the rules, stars unlocking marbles trinkets three more heroes and difficulty levels, a run saved after every turn, Daily Dash and Monsterpedia, the full control list, three languages English French and Spanish with no Arabic, both orientations, Android iOS Desktop, no in-game purchases. Not played by us and the article says so. Same key set as the Arabic file with en and fr in place of ar."
+}
