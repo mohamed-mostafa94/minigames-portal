@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 211,
+  "puzzle": 212,
   "shooting": 34,
   "two-player": 14,
-  "arcade": 202,
-  "action": 50,
+  "arcade": 203,
+  "action": 52,
   "sports": 33,
-  "racing": 25,
-  "strategy": 15,
-  "all": 581
+  "racing": 26,
+  "strategy": 16,
+  "all": 587
  },
  "games": [
   {
@@ -10696,6 +10696,114 @@
     "en": "Car Smash Simulator: Crash & Tune",
     "ar": "Car Smash Simulator: Crash & Tune",
     "fr": "Car Smash Simulator: Crash & Tune"
+   }
+  },
+  {
+   "slug": "king-rugni-tower-defense",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "King Rügni Tower Defense: gems, gold and ten lives",
+    "ar": "King Rügni Tower Defense: دفاع عن الأبراج",
+    "fr": "King Rügni Tower Defense : gemmes, or et dix vies"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "King Rugni Tower Defense",
+    "ar": "King Rugni Tower Defense",
+    "fr": "King Rugni Tower Defense"
+   }
+  },
+  {
+   "slug": "beam-drive-car-crash-test-simulator",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Beam Drive: three cars and one wall",
+    "ar": "Beam Drive Car Crash Test Simulator: تحطّم السيارات",
+    "fr": "Beam Drive : trois voitures et un mur"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Beam Drive Car Crash Test Simulator",
+    "ar": "Beam Drive Car Crash Test Simulator",
+    "fr": "Beam Drive Car Crash Test Simulator"
+   }
+  },
+  {
+   "slug": "break-the-walls",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Break The Walls: hit, vacuum, feed the pit",
+    "ar": "Break The Walls: تكسير الجدران وجمع الذهب",
+    "fr": "Break The Walls : frapper, aspirer, nourrir la fosse"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Break The Walls",
+    "ar": "Break The Walls",
+    "fr": "Break The Walls"
+   }
+  },
+  {
+   "slug": "driver-club-highway-racing",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "Driver Club Highway Racing: the gap and the second",
+    "ar": "Driver Club: Highway Racing: تجاوز وأسرع",
+    "fr": "Driver Club Highway Racing : l'ouverture et la seconde"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "Driver Club: Highway Racing",
+    "ar": "Driver Club: Highway Racing",
+    "fr": "Driver Club: Highway Racing"
+   }
+  },
+  {
+   "slug": "favorite-puzzles",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Favorite Puzzles: six pieces or twelve hundred",
+    "ar": "Favorite Puzzles: من 6 قطع إلى 1200",
+    "fr": "Favorite Puzzles : six pièces ou mille deux cents"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Favorite Puzzles: Jigsaw Matching Game",
+    "ar": "Favorite Puzzles: Jigsaw Matching Game",
+    "fr": "Favorite Puzzles: Jigsaw Matching Game"
+   }
+  },
+  {
+   "slug": "idle-cookie-tycoon",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Idle Cookie Tycoon: ovens and shops",
+    "ar": "Idle Cookie Tycoon: مصنع البسكويت",
+    "fr": "Idle Cookie Tycoon : fours et boutiques"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Idle Cookie Tycoon",
+    "ar": "Idle Cookie Tycoon",
+    "fr": "Idle Cookie Tycoon"
    }
   }
  ]
