@@ -260,3 +260,36 @@ becomes a defect and is reported as one from that day on.
 `noindex pages WITH a full review: 113 games: 39`. The defect is closed when the second number is 0
 while the first stays non-zero, or when the first drops to 0 because the pages went back to `index`.
 A review that is complete and `noindex` in the same run is a defect, whichever way the builder meant it.
+
+## R16 — an entry that hides or removes a page must be traceable to Mohamed's own words
+
+**العيب.** `tools/gen/noindex_hold.json`, `tools/gen/retired_games.json` and
+`tools/gen/removed_slugs.json` are the files that keep a page out of the index or off the site, and an
+entry can cite a rule nobody can trace. 2026-12-15: four card games were retired on a rule the builder
+wrote as "Main, on the owner's decision: card games come off the site" — the owner never said it, the
+builder attributed it to him, and Main confirmed it by mistake. `emoji-solitaire` is held on the same
+invented rule and answers 410 in three languages.
+
+**القاعدة.** Mohamed's banned list is known and written down: موسيقى/رقص · أفلام/مسلسلات · مشاهير · ربا ·
+أبراج · أخبار تداول · نساء في الصور والفيديو · ضد الشريعة أو قواعد جوجل. A reason that applies one of those
+items is valid and does not need a quote per case. A reason that leans on a rule that is **not** on that
+list needs an origin in his own words (a `chatevent` id, or a dated quote of what he said), or the page's
+status is «موقوف بانتظار قرار» — not «سليم بقرار», and not a defect of the page itself. A 410 or a 301
+away from such a page carries the same status.
+
+**إزاي يتلاقى.** `holds.py` reads the three files from `origin/main` and sorts every entry:
+`ANCHORED` (carries one of his messages) · `ON-LIST` (applies a banned-list item: women in images,
+celebrities, music/dance, films, riba, horoscopes, trading) · `OFF-LIST` (card games, holidays, religious
+occasions — the rules that are not on the list) · `TECHNICAL` (a measured observation: the game does not
+start, pre-roll ads, 404 at the publisher, duplicate slug). It prints the tally and every OFF-LIST entry.
+
+Measured 2026-12-15 09:31 — 68 entries: `ON-LIST=29` (28 women in images + 1 celebrity) · `TECHNICAL=29` ·
+`OFF-LIST=10 entries / 9 games`, which is the whole exposure:
+- card games (5): `emoji-solitaire` (also held as noindex) · `solitaire-master` · `solitaire-the-collection` · `klondike-classic-1-or-3-cards` · `jigpic-solitaire` — all five answer 410 in en/ar/fr
+- holiday content (3): `santa-runner-online` · `snaklaus` · `soccerlat-3d-football-online`
+- religious occasions (1): `doodle-halloween-momo-cat-academy`
+
+**إزاي يتأكد إنه مش رجع.** Every daily run prints `R16 ... OFF-LIST=N`. It is closed when that number is
+0, and it does not go down by the builder rewording a reason — only by an anchor appearing in Mohamed's
+own words or the page coming back. A new rule that is not on the list shows up as `UNMAPPED` and is
+reported the same way as OFF-LIST.
