@@ -84,8 +84,15 @@ def build_block(slug, record, files):
     present = []
     for lang, d in files.items():
         for f in COPY_FIELDS:
-            if d.get(f):
-                block.setdefault(f, {})[lang] = d[f]
+            # A desk file carries every field as {lang: value}; the block wants that value, not
+            # the wrapper. Wrapping it again is what produced {"lede": {"ar": {"ar": "..."}}}.
+            per_lang = d.get(f)
+            if not isinstance(per_lang, dict):
+                continue
+            value = per_lang.get(lang)
+            if value in (None, "", [], {}):
+                continue
+            block.setdefault(f, {})[lang] = value
         present.append(lang)
         if d.get("category") and not block["category"]:
             block["category"] = d["category"]
@@ -97,11 +104,30 @@ def build_block(slug, record, files):
     return block
 
 
+
+SHAPES = {"lede": str, "controls": list, "meta": dict, "article": list, "faq": list}
+
+
+def check_shape(block):
+    """The block's shape is the one the builder reads; a wrapped value builds an empty page."""
+    problems = []
+    for field, kind in SHAPES.items():
+        for lang, value in (block.get(field) or {}).items():
+            if not isinstance(value, kind):
+                problems.append("%s.%s is %s, expected %s" % (field, lang, type(value).__name__, kind.__name__))
+            elif field == "meta" and not {"title", "description"} <= set(value):
+                problems.append("meta.%s lacks title/description" % lang)
+    return problems
+
+
 def merge(slug, record, write=True):
     files = desk_files(slug)
     if not files:
         return None, ["no desk file for %s yet" % slug]
     block = build_block(slug, record, files)
+    shape = check_shape(block)
+    if shape:
+        return block, shape
     if write:
         PARTIAL.mkdir(parents=True, exist_ok=True)
         (PARTIAL / ("%s.json" % slug)).write_text(json.dumps(block, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
