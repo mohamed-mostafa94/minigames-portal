@@ -1,0 +1,376 @@
+{
+ "slug": "smashsite-io",
+ "name": "SmashSite.io: 3D Slapstick Combat Battleground",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/smashsite-io?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/smashsite-io-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/smashsite-io-240.webp",
+  "120": "/assets/icons/v2/smashsite-io-120.webp"
+ },
+ "lede": {
+  "ar": "SmashSite.io لعبة قتال ثلاثية الأبعاد فكاهية في موقع بناء: تبدأ عاملًا صغيرًا بمجرفة عسكرية، وتأكل ما تجده لتكبر، وتنتهي عملاقًا يهدم من حوله. أكثر من 90 مقاتلًا في الجولة، وضربة واحدة تُطيّر الخصم، ومنطقة آمنة تتقلّص على ست مراحل. تعمل على الهاتف والحاسوب، وبلا مشتريات.",
+  "en": "SmashSite.io is a comic 3D fighting game on a construction site. You start as a small worker with a military shovel, eat what you find to grow, and end up a giant knocking down everything around you. More than 90 fighters in a round, one hit sends an opponent flying, and a safe zone shrinks over six stages.",
+  "fr": "SmashSite.io est un jeu de combat 3D comique sur un chantier. On commence petit ouvrier avec une pelle militaire, on mange ce qu'on trouve pour grandir, et on finit géant qui démolit tout autour de lui. Plus de 90 combattants par manche, un coup envoie l'adversaire voler, et une zone sûre se réduit en six étapes."
+ },
+ "controls": {
+  "ar": [
+   "على الحاسوب: حرّك الماوس للتوجيه والتصويب، والزر الأيسر أو J أو F للضرب، والزر الأيمن أو Space أو Shift أو Q للعدو، وE للتعبير، وSpace في شاشة النهاية للعب من جديد",
+   "على الهاتف: عصا افتراضية على اليسار للحركة، وزر الضرب على اليمين، وزر التعزيز للعدو، وزر التعبير أعلى اليمين",
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "Computer: move the mouse to steer and aim, the left button or J or F to strike, the right button or Space or Shift or Q to dash, E for an emote, and Space on the end screen to play again",
+   "Phone: a virtual stick on the left to move, a strike button on the right, a boost button to dash, and an emote button at the top right",
+   "This is the publisher's list, and we have not tried any of these keys"
+  ],
+  "fr": [
+   "Ordinateur : la souris pour diriger et viser, le clic gauche ou J ou F pour frapper, le clic droit ou Espace ou Maj ou Q pour foncer, E pour une émote, et Espace sur l'écran de fin pour rejouer",
+   "Téléphone : un stick virtuel à gauche pour se déplacer, un bouton de frappe à droite, un bouton de boost pour foncer, et un bouton d'émote en haut à droite",
+   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "SmashSite.io: قتال فكاهي في موقع بناء",
+   "description": "لعبة قتال ثلاثية الأبعاد في موقع بناء: أكثر من 90 مقاتلًا، وضربة واحدة تُطيّر الخصم، وستة أطوار نمو حتى عملاق، ومنطقة آمنة تتقلّص. تعمل على الهاتف والحاسوب بلا مشتريات."
+  },
+  "en": {
+   "title": "SmashSite.io: a comic battle on a construction site | Box Games",
+   "description": "A comic 3D battle on a construction site: more than 90 fighters, six growth tiers up to a giant, one hit sending an opponent flying, and a safe zone that shrinks in six stages."
+  },
+  "fr": {
+   "title": "SmashSite.io : une bataille comique sur un chantier | Box Games",
+   "description": "Une bataille 3D comique sur un chantier : plus de 90 combattants, six paliers de croissance jusqu'au géant, un coup qui envoie l'adversaire voler, et une zone sûre qui se réduit en six étapes."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي SmashSite.io",
+    "p": [
+     "SmashSite.io لعبة قتال ثلاثية الأبعاد فكاهية في موقع بناء، ومهمتك فيها أن تهدم وتأكل وتُسقط من حولك حتى تبقى.",
+     "وتصنّفها بيانات الناشر ضمن ألعاب io والأكشن والقتال والبقاء والباتل رويال، ووسومها تشير إلى السرعة والفكاهة والساحات والجمع."
+    ]
+   },
+   {
+    "h2": "من عامل صغير إلى عملاق",
+    "p": [
+     "تبدأ عاملًا صغيرًا بمجرفة عسكرية، وتأكل ما تجده من طعام متناثر في الموقع لترتقي، وتنتهي عملاقًا.",
+     "والناشر يذكر ستة أطوار نمو: من Level 1 Tiny Rookie إلى Level 6 Apex Titan Boss، والأخير بحجم 3.0x ومدى يغطي الشاشة. أي أن الحجم نفسه ميزة قتالية."
+    ]
+   },
+   {
+    "h2": "ضربة واحدة",
+    "p": [
+     "القتال مبني على ضربة واحدة: من يوقّت ضربته في اللحظة الصحيحة يُطيّر خصمه في السماء أو يفرشه على الأرض.",
+     "وإذا ضرب اللاعبان في اللحظة نفسها تحدث مصادمة أسلحة بشرر، وهي حالة تُخرج الاثنين من الضربة بلا نتيجة."
+    ]
+   },
+   {
+    "h2": "أشياء الموقع",
+    "p": [
+     "في الموقع صناديق طائرات مسيّرة: من يكسرها يُطلق سربًا من المسيّرات الأمنية، ويستطيع أن يمرّ فوق خصم آخر لينقل إليه الغضب.",
+     "وفي الصناديق الخشبية وجبات ومغناطيسات كاسحة ودروع طاقة وقطع ذهبية كبيرة.",
+     "وعلى الأرض علب مشروبات: من يدوس عليها ينزلق 1.5 ثانية، وهي مدة كافية ليتلقى ضربة. وفي الموقع أماكن كمين خلف الحواجز والنباتات."
+    ]
+   },
+   {
+    "h2": "الفكاهة كأسلوب لعب",
+    "p": [
+     "يصف الناشر فيزياء القتال بأنها مطاطية المظهر (squash-and-stretch)، ومعها اهتزاز في اتجاه الضربة، وقائمة قتلى مباشرة ولوحة أفضل خمسة.",
+     "وهذه التفاصيل ليست زينة: المظهر المبالغ فيه يجعل اتجاه الضربة مقروءًا من بعيد، فتستطيع أن تعرف من يضرب من أين قبل أن تصل إليه."
+    ]
+   },
+   {
+    "h2": "المنطقة الآمنة",
+    "p": [
+     "حدود الخطر تتقلّص على ست مراحل، فتدفع المتبقين إلى مساحة أضيق مع الوقت.",
+     "وهذا يعني أن الجولة لها نهاية مفروضة، وأن الانتظار في مكان آمن ليس استراتيجية دائمة."
+    ]
+   },
+   {
+    "h2": "الشخصيات والأسلحة",
+    "p": [
+     "في اللعبة تسع شخصيات: Big Boss، وHard Worker، وBad Boy، وSecret Agent، وStreet Fighter، وJail Breaker، وSneaky Fixer، وPunk Kid، وFat Bro.",
+     "وتسعة أسلحة صناعية: المجرفة العسكرية، والمطرقة الثقيلة، وأنبوب الصلب، والعَتلَة، والمفتاح الصناعي، والصولجان المسنّن، وقاطع المسامير، والفأس القتالي، ولافتة التوقف."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "على الحاسوب: الماوس للتوجيه والتصويب، والزر الأيسر أو J أو F للضرب، والزر الأيمن أو Space أو Shift أو Q للعدو، وE للتعبير، وSpace في شاشة النهاية للعب من جديد.",
+     "وعلى الهاتف: عصا افتراضية على اليسار للحركة، وزر ضرب على اليمين، وزر تعزيز للعدو، وزر تعبير أعلى اليمين.",
+     "ولم نجرّب أي مفتاح من هذه القائمة."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "استخدم طرف السلاح لا وسطه: الناشر يسمّي ذلك Tip-Spacing، أي أن تضرب من مدى سلاحك دون أن تدخل مدى ضربة الخصم.",
+     "واحفظ التعزيز للهروب من عملاق أو لخطف قتلة سريعة، فالتعزيز الذي يُصرف في الحركة العادية يُفقدك مخرجك الوحيد.",
+     "وكل عملاق يُسقط كومة عملات كبيرة، فمن يصل إليها بسرعة يرتقي فورًا.",
+     "ولا تدوس علب المشروبات في ممر ضيق، فالانزلاق 1.5 ثانية لا يُلغيها شيء."
+    ]
+   },
+   {
+    "h2": "اللغات والمشتريات والهاتف",
+    "p": [
+     "تدعم اللعبة 12 لغة: الإنجليزية والألمانية والهولندية والإسبانية والفرنسية والإندونيسية والإيطالية والبولندية والبرتغالية والروسية والتركية والفيتنامية. ولا توجد العربية في القائمة، فنقول ذلك صريحًا.",
+     "والناشر يذكر أن اللعبة بلا مشتريات داخل اللعبة، وأن فيها تقدمًا يُفتح باللعب مع أشكال وأسلحة ومكافآت يومية.",
+     "وهي معروضة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي فقط."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد قتالًا سريعًا لا يحتاج تدريبًا طويلًا، ومن يحب الفكاهة في اللعب: ضربة تُطيّر خصمًا، وانزلاق على علبة، ومسيّرات تُطلقها على غيرك.",
+     "ولا تناسب من يريد واجهة عربية، ولا من يريد قتالًا واقعيًا بطيئًا، فالإيقاع هنا سريع والنتيجة تُحسم بضربة."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: أطوار النمو الستة، والضربة الواحدة، وصناديق المسيّرات والصناديق الخشبية والعلب، والمنطقة الآمنة على ست مراحل، والشخصيات والأسلحة التسع، واللغات الاثنتي عشرة.",
+     "ولا نكتب أننا جرّبنا الضرب ولا التعزيز ولا التطور إلى عملاق، ولا أن أي زر من القائمة عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What SmashSite.io is",
+    "p": [
+     "A comic 3D fighting game on a construction site, where the job is to smash, eat and knock down what is around you until you are the one left standing.",
+     "The publisher files it under io games, action, fighting, survival and battle royale, and its tags point at speed, comedy, arenas and collecting."
+    ]
+   },
+   {
+    "h2": "From a small worker to a giant",
+    "p": [
+     "You start as a small worker with a military shovel, eat the food scattered around the site to rise, and end up a giant.",
+     "The publisher gives six growth tiers, from Level 1 Tiny Rookie to Level 6 Apex Titan Boss, and the last one is 3.0x in size with a reach that covers the screen. Size here is a fighting advantage, not decoration."
+    ]
+   },
+   {
+    "h2": "One hit",
+    "p": [
+     "Combat rests on a single blow: whoever times the strike at the right moment sends the opponent into the air or lays him flat.",
+     "If both players strike at the same instant the weapons clash with sparks, a state that takes both of them out of the blow with no result."
+    ]
+   },
+   {
+    "h2": "What is lying around the site",
+    "p": [
+     "There are drone crates: break one and a swarm of security drones is released, and you can pass over another opponent to hand him the anger.",
+     "In the wooden crates there are snacks, sweeping magnets, energy shields and giant golden treats. On the ground there are drinks cans: step on one and you slide for 1.5 seconds, long enough to take a hit. There are also ambush spots behind the barriers and the plants."
+    ]
+   },
+   {
+    "h2": "Comedy as a way of playing",
+    "p": [
+     "The publisher describes the fighting physics as squash and stretch, with a shake in the direction of the blow, a live kill feed and a top five leaderboard.",
+     "Those details are not decoration. The exaggerated look makes the direction of a blow readable from a distance, so you can tell who is hitting from where before you reach them."
+    ]
+   },
+   {
+    "h2": "The safe zone",
+    "p": [
+     "The danger boundary shrinks over six stages, pushing whoever is left into a tighter space as time passes.",
+     "That means a round has an enforced end, and waiting in a safe spot is not a permanent strategy."
+    ]
+   },
+   {
+    "h2": "Nine characters and nine weapons",
+    "p": [
+     "The game has nine characters: Big Boss, Hard Worker, Bad Boy, Secret Agent, Street Fighter, Jail Breaker, Sneaky Fixer, Punk Kid and Fat Bro.",
+     "And nine industrial weapons: the military shovel, the heavy hammer, the steel pipe, the crowbar, the wrench, the spiked mace, the nail cutter, the battle axe and the stop sign."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "On a computer the mouse steers and aims, the left button or J or F strikes, the right button or Space or Shift or Q dashes, E is an emote, and Space on the end screen plays again.",
+     "On a phone a virtual stick on the left moves, a button on the right strikes, a boost button dashes and an emote button sits at the top right. We have not tried any key on that list."
+    ]
+   },
+   {
+    "h2": "Tips for a new player",
+    "p": [
+     "Use the tip of the weapon and not its middle. The publisher calls it tip spacing: strike from your weapon's reach without entering your opponent's.",
+     "Save the dash for escaping a giant or for taking quick kills, since a dash spent on ordinary movement loses you your only exit. Every giant drops a large pile of coins, so whoever reaches it first rises at once. And do not step on a drinks can in a narrow corridor, because nothing cancels those 1.5 seconds."
+    ]
+   },
+   {
+    "h2": "Languages, purchases, and what we did not play",
+    "p": [
+     "The game supports 12 languages: English, German, Dutch, Spanish, French, Indonesian, Italian, Polish, Portuguese, Russian, Turkish and Vietnamese. Arabic is not on the list, and it is worth saying plainly. The publisher states there are no in-game purchases, and that progress, skins, weapons and daily rewards are unlocked by playing. It is listed for Android, iOS and desktop, in landscape only.",
+     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data. We do not write that we tried striking, dashing or growing into a giant, and we do not write that any button on that list worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est SmashSite.io",
+    "p": [
+     "Un jeu de combat 3D comique sur un chantier, où il s'agit de démolir, manger et renverser ce qui vous entoure jusqu'à rester le dernier debout.",
+     "L'éditeur le classe en jeux io, action, combat, survie et battle royale, et ses étiquettes renvoient à la vitesse, à la comédie, aux arènes et à la collecte."
+    ]
+   },
+   {
+    "h2": "Du petit ouvrier au géant",
+    "p": [
+     "On commence petit ouvrier avec une pelle militaire, on mange la nourriture éparpillée sur le site pour monter, et on finit géant.",
+     "L'éditeur donne six paliers de croissance, du Level 1 Tiny Rookie au Level 6 Apex Titan Boss, le dernier étant à l'échelle 3.0x avec une portée qui couvre l'écran. La taille est ici un avantage de combat, pas une décoration."
+    ]
+   },
+   {
+    "h2": "Un seul coup",
+    "p": [
+     "Le combat repose sur un seul coup : qui frappe au bon moment envoie l'adversaire dans les airs ou l'étale au sol.",
+     "Si les deux frappent au même instant, les armes s'entrechoquent avec des étincelles, un état qui sort les deux du coup sans résultat."
+    ]
+   },
+   {
+    "h2": "Ce qui traîne sur le chantier",
+    "p": [
+     "Il y a des caisses de drones : en casser une libère un essaim de drones de sécurité, et on peut passer au dessus d'un autre adversaire pour lui transmettre la colère.",
+     "Dans les caisses en bois il y a des snacks, des aimants balayeurs, des boucliers d'énergie et d'énormes pièces dorées. Au sol il y a des canettes : marcher dessus fait glisser 1,5 seconde, assez pour prendre un coup. Il y a aussi des postes d'embuscade derrière les barrières et les plantes."
+    ]
+   },
+   {
+    "h2": "La comédie comme façon de jouer",
+    "p": [
+     "L'éditeur décrit la physique du combat comme du squash and stretch, avec une secousse dans la direction du coup, un fil des éliminations en direct et un classement des cinq premiers.",
+     "Ces détails ne sont pas décoratifs. L'apparence exagérée rend la direction d'un coup lisible de loin, donc on sait qui frappe et d'où avant de l'atteindre."
+    ]
+   },
+   {
+    "h2": "La zone sûre",
+    "p": [
+     "La limite de danger se réduit en six étapes, poussant ceux qui restent dans un espace plus étroit avec le temps.",
+     "Cela veut dire qu'une manche a une fin imposée, et qu'attendre dans un coin sûr n'est pas une stratégie durable."
+    ]
+   },
+   {
+    "h2": "Neuf personnages et neuf armes",
+    "p": [
+     "Le jeu compte neuf personnages : Big Boss, Hard Worker, Bad Boy, Secret Agent, Street Fighter, Jail Breaker, Sneaky Fixer, Punk Kid et Fat Bro.",
+     "Et neuf armes industrielles : la pelle militaire, le marteau lourd, le tube d'acier, le pied de biche, la clé à molette, la masse à pointes, le coupe clous, la hache de combat et le panneau stop."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Sur ordinateur, la souris dirige et vise, le clic gauche ou J ou F frappe, le clic droit ou Espace ou Maj ou Q fait foncer, E est une émote, et Espace sur l'écran de fin rejoue.",
+     "Sur téléphone, un stick virtuel à gauche déplace, un bouton à droite frappe, un bouton de boost fait foncer et un bouton d'émote est en haut à droite. Nous n'avons essayé aucune touche de cette liste."
+    ]
+   },
+   {
+    "h2": "Conseils pour un nouveau joueur",
+    "p": [
+     "Frappez avec le bout de l'arme et non son milieu. L'éditeur appelle cela le tip spacing : frapper à la portée de son arme sans entrer dans celle de l'adversaire.",
+     "Gardez le boost pour échapper à un géant ou pour prendre des éliminations rapides, un boost dépensé en déplacement ordinaire vous retirant votre seule sortie. Chaque géant laisse un gros tas de pièces, donc qui l'atteint le premier monte aussitôt. Et ne marchez pas sur une canette dans un couloir étroit, rien n'annule ces 1,5 secondes."
+    ]
+   },
+   {
+    "h2": "Les langues, les achats, et ce que nous n'avons pas joué",
+    "p": [
+     "Le jeu prend en charge 12 langues : anglais, allemand, néerlandais, espagnol, français, indonésien, italien, polonais, portugais, russe, turc et vietnamien. L'arabe n'est pas dans la liste, et il vaut mieux le dire. L'éditeur indique qu'il n'y a pas d'achats intégrés, et que la progression, les skins, les armes et les récompenses quotidiennes se débloquent en jouant. Il est annoncé pour Android, iOS et ordinateur, en paysage uniquement.",
+     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de frapper, de foncer ou de devenir géant, ni qu'un bouton de cette liste a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل SmashSite.io مجانية؟",
+    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "لا، لغاتها اثنتا عشرة ولا واحدة منها العربية."
+   ],
+   [
+    "كم مقاتلًا في الجولة؟",
+    "أكثر من 90 مقاتلًا، بحسب وصف الناشر."
+   ],
+   [
+    "كيف أكبر؟",
+    "بأكل الطعام المتناثر وجمع العملات التي يُسقطها العملاق، حتى تصل إلى ستة أطوار نمو."
+   ],
+   [
+    "ماذا يحدث إذا دُست على علبة مشروب؟",
+    "تنزلق 1.5 ثانية وتصير مكشوفًا لضربة."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، معروضة لأندرويد ولآي أو إس، مع عصا وزر ضرب وزر تعزيز، واتجاه الشاشة أفقي."
+   ]
+  ],
+  "en": [
+   [
+    "Is SmashSite.io free?",
+    "It plays in the browser with nothing to install, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "No. It lists twelve languages and none of them is Arabic."
+   ],
+   [
+    "How many fighters in a round?",
+    "More than 90, according to the publisher's description."
+   ],
+   [
+    "How do I grow?",
+    "By eating the scattered food and collecting the coins a giant drops, up to six growth tiers."
+   ],
+   [
+    "What happens if I step on a drinks can?",
+    "You slide for 1.5 seconds and are left open to a hit."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It is listed for Android and iOS, with a stick, a strike button and a boost button, and the screen is landscape."
+   ]
+  ],
+  "fr": [
+   [
+    "SmashSite.io est-il gratuit ?",
+    "Il se joue dans le navigateur sans rien installer, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "L'arabe est-il pris en charge ?",
+    "Non. Il annonce douze langues et aucune n'est l'arabe."
+   ],
+   [
+    "Combien de combattants par manche ?",
+    "Plus de 90, selon la description de l'éditeur."
+   ],
+   [
+    "Comment grandir ?",
+    "En mangeant la nourriture éparpillée et en ramassant les pièces laissées par un géant, jusqu'à six paliers de croissance."
+   ],
+   [
+    "Que se passe-t-il si je marche sur une canette ?",
+    "Vous glissez 1,5 seconde et restez ouvert à un coup."
+   ],
+   [
+    "Est-ce que cela marche sur téléphone ?",
+    "Oui. Il est annoncé pour Android et iOS, avec un stick, un bouton de frappe et un bouton de boost, et l'écran est en paysage."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

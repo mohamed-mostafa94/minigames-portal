@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 34,
+  "action": 40,
   "puzzle": 202,
-  "shooting": 25,
+  "shooting": 29,
   "two-player": 14,
   "sports": 29,
   "arcade": 193,
   "racing": 21,
   "strategy": 13,
-  "all": 528
+  "all": 538
  },
  "games": [
   {
@@ -9749,6 +9749,186 @@
     "en": "Hazmob FPS: Online Shooter",
     "ar": "Hazmob FPS: Online Shooter",
     "fr": "Hazmob FPS: Online Shooter"
+   }
+  },
+  {
+   "slug": "madness-online",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Madness Online: survival shooting in an endless world | Box Games",
+    "ar": "Madness Online: تصويب وبقاء جماعي في عالم لا نهائي",
+    "fr": "Madness Online : tir et survie dans un monde sans fin | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Madness Online: 2D Multiplayer Survival Shooter",
+    "ar": "Madness Online: 2D Multiplayer Survival Shooter",
+    "fr": "Madness Online: 2D Multiplayer Survival Shooter"
+   }
+  },
+  {
+   "slug": "swat-cats",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "SWAT Cats: four battle cats in an online shooter | Box Games",
+    "ar": "SWAT Cats: تصويب قطط على الشبكة",
+    "fr": "SWAT Cats : quatre chats de combat dans un jeu de tir en ligne | Box Games"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "SWAT Cats Shooting Game",
+    "ar": "SWAT Cats Shooting Game",
+    "fr": "SWAT Cats Shooting Game"
+   }
+  },
+  {
+   "slug": "bug-war",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Bug War: a plastic soldier at war with insects | Box Games",
+    "ar": "Bug War: جندي بلاستيك في حرب الحشرات",
+    "fr": "Bug War : un soldat en plastique en guerre contre les insectes | Box Games"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Bug War: Action Toy Soldier Combat",
+    "ar": "Bug War: Action Toy Soldier Combat",
+    "fr": "Bug War: Action Toy Soldier Combat"
+   }
+  },
+  {
+   "slug": "opps",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Opps: a 5v5 shooter with instant respawn | Box Games",
+    "ar": "Opps: تصويب 5 ضد 5 بعودة فورية",
+    "fr": "Opps : un jeu de tir 5 contre 5 avec réapparition immédiate | Box Games"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Opps First-Person Shooter",
+    "ar": "Opps First-Person Shooter",
+    "fr": "Opps First-Person Shooter"
+   }
+  },
+  {
+   "slug": "red--blue-online-build-destroy-fight",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Red & Blue: a shooter where the map itself breaks | Box Games",
+    "ar": "Red & Blue: تصويب ببناء وتدمير كامل للمكعبات",
+    "fr": "Red & Blue : un jeu de tir où la carte elle même se brise | Box Games"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Red & Blue: Online. Build! Destroy! Fight! Voxel Shooter",
+    "ar": "Red & Blue: Online. Build! Destroy! Fight! Voxel Shooter",
+    "fr": "Red & Blue: Online. Build! Destroy! Fight! Voxel Shooter"
+   }
+  },
+  {
+   "slug": "smashsite-io",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "SmashSite.io: a comic battle on a construction site | Box Games",
+    "ar": "SmashSite.io: قتال فكاهي في موقع بناء",
+    "fr": "SmashSite.io : une bataille comique sur un chantier | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "SmashSite.io: 3D Slapstick Combat Battleground",
+    "ar": "SmashSite.io: 3D Slapstick Combat Battleground",
+    "fr": "SmashSite.io: 3D Slapstick Combat Battleground"
+   }
+  },
+  {
+   "slug": "farm-defenders",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Farm Defenders: farm by day, defend by night | Box Games",
+    "ar": "Farm Defenders: ازرع بالنهار ودافع بالليل",
+    "fr": "Farm Defenders : cultiver le jour, défendre la nuit | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Farm Defenders: Farming Sim and Survival Shooter",
+    "ar": "Farm Defenders: Farming Sim and Survival Shooter",
+    "fr": "Farm Defenders: Farming Sim and Survival Shooter"
+   }
+  },
+  {
+   "slug": "laser-survivor",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Laser Survivor: a cyberpunk roguelike with five heroes | Box Games",
+    "ar": "Laser Survivor: بقاء سايبربانك بأسلوب roguelike",
+    "fr": "Laser Survivor : un roguelike cyberpunk à cinq héros | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Laser Survivor: Cyberpunk Roguelike Survival",
+    "ar": "Laser Survivor: Cyberpunk Roguelike Survival",
+    "fr": "Laser Survivor: Cyberpunk Roguelike Survival"
+   }
+  },
+  {
+   "slug": "lifecode",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "LifeCode: survival horror in an abandoned laboratory | Box Games",
+    "ar": "LifeCode: رعب بقاء في مختبر مهجور",
+    "fr": "LifeCode : horreur et survie dans un laboratoire abandonné | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "LifeCode Survival Horror Game",
+    "ar": "LifeCode Survival Horror Game",
+    "fr": "LifeCode Survival Horror Game"
+   }
+  },
+  {
+   "slug": "zombie-raid",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Zombie Raid: clear the streets and upgrade the gear | Box Games",
+    "ar": "Zombie Raid: نظّف الشوارع من الزومبي",
+    "fr": "Zombie Raid : nettoyer les rues et améliorer l'équipement | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Zombie Raid Survival Action Game",
+    "ar": "Zombie Raid Survival Action Game",
+    "fr": "Zombie Raid Survival Action Game"
    }
   }
  ]

@@ -1,0 +1,375 @@
+{
+ "slug": "farm-defenders",
+ "name": "Farm Defenders: Farming Sim and Survival Shooter",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/farm-defenders?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/farm-defenders-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/farm-defenders-240.webp",
+  "120": "/assets/icons/v2/farm-defenders-120.webp"
+ },
+ "lede": {
+  "ar": "Farm Defenders لعبة بقاء فيها نصفان: تزرع في النهار وتدافع في الليل. المحصول يدفع ثمن سلاحك، والسلاح يحمي محصولك، وكل موجة أنجح من التي قبلها. أربعة أسلحة بمسارات ترقية، وجنود وأبراج دفاع وطائرة مسيّرة، وتصويب تلقائي يجعل المهارة في الموضع. تعمل على الهاتف والحاسوب بلا مشتريات.",
+  "en": "Farm Defenders is a survival game in two halves: you farm by day and defend by night. The crop pays for your weapon, the weapon protects your crop, and each wave is better than the one before. Four weapons with upgrade paths, soldiers, defence towers and a drone, and auto-aim that puts the skill in your position.",
+  "fr": "Farm Defenders est un jeu de survie en deux moitiés : on cultive le jour et on défend la nuit. La récolte paie votre arme, l'arme protège votre récolte, et chaque vague est meilleure que la précédente. Quatre armes avec des voies d'amélioration, des soldats, des tours de défense et un drone, et une visée automatique qui place l'habileté dans la position."
+ },
+ "controls": {
+  "ar": [
+   "باللمس أو الماوس: اضغط واسحب في أي مكان على الشاشة، فتظهر العصا تحت إصبعك مباشرة، فلا لوحة ثابتة تبحث عنها",
+   "بلوحة المفاتيح: WASD أو الأسهم أو ZQSD",
+   "الطريقتان تعملان معًا، فتستخدم ما يناسب يدك. ولم نجرّب أي مفتاح"
+  ],
+  "en": [
+   "With touch or a mouse: press and drag anywhere on the screen and the stick appears under your finger, so there is no fixed pad to look for",
+   "With a keyboard: WASD, the arrow keys, or ZQSD",
+   "Both work together, so you use what suits your hand, and we have not tried any key"
+  ],
+  "fr": [
+   "Au doigt ou à la souris : appuyez et glissez n'importe où sur l'écran et le stick apparaît sous votre doigt, donc il n'y a pas de pavé fixe à chercher",
+   "Au clavier : WASD, les flèches, ou ZQSD",
+   "Les deux fonctionnent ensemble, donc on utilise ce qui convient à sa main, et nous n'avons essayé aucune touche"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Farm Defenders: ازرع بالنهار ودافع بالليل",
+   "description": "لعبة بقاء بنصفين: مزرعة تدفع ثمن السلاح، وموجات زومبي تهاجم السياج. أربعة أسلحة وترقياتها، وجنود وأبراج وطائرة مسيّرة، وتصويب تلقائي. تعمل على الهاتف والحاسوب."
+  },
+  "en": {
+   "title": "Farm Defenders: farm by day, defend by night | Box Games",
+   "description": "A survival game in two halves: a farm that pays for the weapon and zombie waves that attack the fence. Four weapons with upgrades, soldiers, towers and a drone, with auto-aim."
+  },
+  "fr": {
+   "title": "Farm Defenders : cultiver le jour, défendre la nuit | Box Games",
+   "description": "Un jeu de survie en deux moitiés : une ferme qui paie l'arme et des vagues de zombies qui attaquent la clôture. Quatre armes avec améliorations, soldats, tours et drone, en visée automatique."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Farm Defenders",
+    "p": [
+     "Farm Defenders لعبة بقاء بفكرتين متصلتين: تزرع في النهار، وتدافع في الليل. والمحصول يدفع ثمن قوتك النارية، وقوتك النارية تحمي المحصول.",
+     "وتصنّفها بيانات الناشر ضمن الأكشن والمحاكاة والتصويب والبقاء والزومبي والزراعة، ووسومها تشير إلى الدفاع والبناء وإدارة الموارد."
+    ]
+   },
+   {
+    "h2": "حلقة الزراعة",
+    "p": [
+     "تزرع وتسقي وتحصد، ثم تملأ المخزن لتحوّل المحصول إلى عملات. وتستأجر عمالًا ليعملوا في الأرض بينما تخطط، وترقّي المخزن، وتفتح قطعًا جديدة كلما زاد ربحك.",
+     "وفكرة الناشر أن المزرعة لا تتوقف عن الكسب، أي أن كل دقيقة تخطط فيها لا تُهدر."
+    ]
+   },
+   {
+    "h2": "حلقة الدفاع",
+    "p": [
+     "أنت من يبدأ الموجة حين تكون جاهزًا: لا شيء يتحرك قبل أن تقرر. ثم يأتي الحشد إلى البوابة ويرمي نفسه على السياج، وإن سقط السياج انتهت الجولة.",
+     "وشخصيتك تصوّب وتطلق تلقائيًا، فالمهارة الحقيقية في الموضع: أن تقرأ الضغط، وتقطع البوابة التي تُكسر، وألا تدعهم يستقرون."
+    ]
+   },
+   {
+    "h2": "أين تذهب العملات",
+    "p": [
+     "العملات في هذه اللعبة تخرج من الزراعة وتدخل في السلاح: محصول يُحصد، ومخزن يمتلئ، ثم شراء وترقية.",
+     "ويذكر الناشر أن الترقية تخص المخزن والقطع والأسلحة، وأن العمال يستأجرون ليعملوا في الأرض بينما تخطط. فالسؤال في كل مرة: أشتري قوة الآن أم أوسّع ما ينتج القوة؟"
+    ]
+   },
+   {
+    "h2": "العتاد",
+    "p": [
+     "في اللعبة أربعة أسلحة، ولكل واحد مسار ترقية: بندقية، وبندقية خرطوش، وRPG، وقاذف لهب.",
+     "ومعها طائرة مسيّرة قتالية، وجنود تستأجرهم ليقاتلوا بجانبك، وأبراج دفاع تحمي البوابات التي لا تستطيع الوصول إليها. وتفتح أشكال شخصيات مع التقدم."
+    ]
+   },
+   {
+    "h2": "تعزيز كل موجة",
+    "p": [
+     "كل موجة تبدأ بتعزيز مجاني تختاره: ضرر أثقل، أو سياج أمتن، أو زناد أسرع.",
+     "والاختيار يحتاج قراءة الموجة القادمة: تعزيز الضرر لا يفيد إن كان السياج ينهار، وتقوية السياج لا تفيد إن كانت الموجة سريعة أكثر من طلقاتك."
+    ]
+   },
+   {
+    "h2": "فرصة أخيرة",
+    "p": [
+     "إذا أوشك السياج على السقوط، يمكنك أخذ إحياء (revive) والبقاء في المعركة.",
+     "وهذا يعني أن الجولة لا تنتهي عند أول خطأ، لكنها لا تُغفر مرتين."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "باللمس أو الماوس: اضغط واسحب في أي مكان على الشاشة، فتظهر العصا تحت إصبعك مباشرة، فلا لوحة ثابتة تبحث عنها.",
+     "وبلوحة المفاتيح: WASD أو الأسهم أو ZQSD. والطريقتان تعملان معًا، فتستخدم ما يناسب يدك.",
+     "ويذكر الناشر أن التصويب تلقائي، فاللعب يبدأ بلا تعليم: لا تحتاج أن تتعلم التصويب لتلعب."
+    ]
+   },
+   {
+    "h2": "اللغات والحفظ والهاتف",
+    "p": [
+     "تدعم اللعبة لغة واحدة: الإنجليزية. ولا توجد العربية في القائمة، فنقول ذلك صريحًا: هذه الصفحة بالعربية، أما واجهة اللعبة فبالإنجليزية.",
+     "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي، ويذكر أنها بلا مشتريات داخل اللعبة، وأن الحفظ على السحابة، فتتركها على حاسوبك وتكملها على هاتفك."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "لا تبدأ الموجة قبل أن تصلح ما انكسر في السابقة: البناء والترقية بين الموجات جزء من اللعب لا استراحة.",
+     "واقرأ البوابة الأضعف أولًا: الحشد يدخل من حيث ينكسر السياج، وليس من حيث تقف أنت.",
+     "ووزّع أرباحك بين الزراعة والسلاح، فالمزرعة التي لا تُرقّى لا تدفع، والسلاح الذي لا يُرقّى لا يحمي.",
+     "واحتفظ بخيار الإحياء لموجة تعرف أنها ثقيلة، لا لموجة خسرتها بالإهمال."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد لعبة تدافع فيها بلا تدريب على التصويب، ومن يحب أن يبني اقتصادًا صغيرًا بجانب القتال.",
+     "ولا تناسب من يريد واجهة عربية، ولا من يريد تصويبًا يدويًا دقيقًا، فالتصويب هنا تلقائي والاختيار في الموضع والتجهيز."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: نصفا الزراعة والدفاع، والأسلحة الأربعة، والجنود والأبراج والطائرة، وتعزيز كل موجة، والإحياء، والحفظ السحابي، واللغة الواحدة.",
+     "ولا نكتب أننا جرّبنا الزراعة ولا الموجات ولا الترقية، ولا أن أي زر عمل.",
+     "ومن يريد جلسة واحدة طويلة، فالجولات هنا متصلة بحفظ سحابي، فيمكن أن يبدأ على الحاسوب ويكمل على الهاتف."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Farm Defenders is",
+    "p": [
+     "A survival game built on two connected ideas: you farm by day and you defend by night. The crop pays for your firepower, and your firepower protects the crop.",
+     "The publisher files it under action, simulation, shooting, survival, zombie and farming, and its tags point at defence, building and resource management."
+    ]
+   },
+   {
+    "h2": "The farming loop",
+    "p": [
+     "You plant, water and harvest, then fill the storage to turn the crop into coins. You hire workers to work the land while you plan, upgrade the storage, and open new plots as your profit grows.",
+     "The publisher's idea is that the farm does not stop earning, which means a minute spent planning is not a minute wasted."
+    ]
+   },
+   {
+    "h2": "The defence loop",
+    "p": [
+     "You start the wave when you are ready: nothing moves before you decide. Then the horde comes to the gate and throws itself at the fence, and if the fence falls the run is over.",
+     "Your character aims and fires by itself, so the real skill is in position: reading the pressure, cutting off the gate that is breaking, and not letting them settle."
+    ]
+   },
+   {
+    "h2": "Where the coins go",
+    "p": [
+     "Coins come out of the farm and go into the weapon: a crop is harvested, the storage fills, and then you buy and upgrade.",
+     "The publisher says upgrades cover the storage, the plots and the weapons, and that workers are hired to work the land while you plan. So the question each time is whether to buy power now or widen what produces it."
+    ]
+   },
+   {
+    "h2": "The gear",
+    "p": [
+     "There are four weapons, each with an upgrade path: a rifle, a shotgun, an RPG and a flamethrower.",
+     "Alongside them sit a combat drone, soldiers you hire to fight next to you, and defence towers that protect the gates you cannot reach. Character skins open as you progress."
+    ]
+   },
+   {
+    "h2": "A boost at every wave",
+    "p": [
+     "Every wave starts with a free boost you choose: heavier damage, a stronger fence, or a faster trigger.",
+     "The choice needs a read of the wave coming. A damage boost does not help if the fence is coming down, and a stronger fence does not help if the wave is faster than your shots."
+    ]
+   },
+   {
+    "h2": "One more chance",
+    "p": [
+     "If the fence is about to fall you can take a revive and stay in the fight.",
+     "So a run does not end at the first mistake, though it is not forgiven twice."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "With touch or a mouse, you press and drag anywhere on the screen and the stick appears under your finger, so there is no fixed pad to look for. On a keyboard it is WASD, the arrow keys or ZQSD, and both work together.",
+     "The publisher says the aiming is automatic, so play begins without a lesson: you do not need to learn to aim in order to play."
+    ]
+   },
+   {
+    "h2": "One language, cloud saves and the phone",
+    "p": [
+     "The game supports one language: English. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English.",
+     "The publisher marks it ready for Android, iOS and desktop, accepts both screen orientations, lists no in-game purchases, and says saves are in the cloud, so you can leave it on your computer and continue on your phone."
+    ]
+   },
+   {
+    "h2": "Tips, and what we did not play",
+    "p": [
+     "Do not start a wave before repairing what broke in the last one: building and upgrading between waves is part of the game and not a break. Read the weakest gate first, since the horde enters where the fence breaks and not where you stand. Split your profit between farm and weapon, because a farm that is not upgraded does not pay and a weapon that is not upgraded does not protect. And keep the revive for a wave you know is heavy, not for one you lost through neglect.",
+     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the two halves, the four weapons, the soldiers, towers and drone, the per-wave boost, the revive, the cloud saves and the single language. We do not write that we tried the farming, the waves or the upgrades, and we do not write that any button worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Farm Defenders",
+    "p": [
+     "Un jeu de survie construit sur deux idées liées : on cultive le jour et on défend la nuit. La récolte paie votre puissance de feu, et votre puissance de feu protège la récolte.",
+     "L'éditeur le classe en action, simulation, tir, survie, zombie et agriculture, et ses étiquettes renvoient à la défense, à la construction et à la gestion."
+    ]
+   },
+   {
+    "h2": "La boucle de la ferme",
+    "p": [
+     "On plante, on arrose et on récolte, puis on remplit le stockage pour transformer la récolte en pièces. On embauche des ouvriers, on améliore le stockage et on ouvre de nouvelles parcelles à mesure que le profit monte.",
+     "L'idée de l'éditeur est que la ferme ne cesse pas de rapporter, donc une minute passée à planifier n'est pas perdue."
+    ]
+   },
+   {
+    "h2": "La boucle de la défense",
+    "p": [
+     "C'est vous qui lancez la vague quand vous êtes prêt : rien ne bouge avant votre décision. Puis la horde arrive à la porte et se jette sur la clôture, et si la clôture tombe la partie est finie.",
+     "Votre personnage vise et tire tout seul, donc la vraie habileté est dans la position : lire la pression, couper la porte qui cède, et ne pas les laisser s'installer."
+    ]
+   },
+   {
+    "h2": "Où vont les pièces",
+    "p": [
+     "Les pièces sortent de la ferme et entrent dans l'arme : une récolte est ramassée, le stockage se remplit, puis on achète et on améliore.",
+     "L'éditeur indique que les améliorations portent sur le stockage, les parcelles et les armes, et que les ouvriers sont embauchés pour travailler la terre pendant qu'on planifie. La question est donc chaque fois : acheter de la puissance maintenant, ou élargir ce qui la produit."
+    ]
+   },
+   {
+    "h2": "L'équipement",
+    "p": [
+     "Il y a quatre armes, chacune avec une voie d'amélioration : un fusil, un fusil à pompe, un RPG et un lance flammes.",
+     "À côté, il y a un drone de combat, des soldats embauchés pour combattre à vos côtés, et des tours de défense qui protègent les portes inaccessibles. Des apparences de personnages s'ouvrent en avançant."
+    ]
+   },
+   {
+    "h2": "Un bonus à chaque vague",
+    "p": [
+     "Chaque vague commence par un bonus gratuit que vous choisissez : dégâts plus lourds, clôture plus solide, ou détente plus rapide.",
+     "Le choix demande de lire la vague qui vient. Un bonus de dégâts ne sert à rien si la clôture cède, et une clôture plus solide ne sert à rien si la vague est plus rapide que vos tirs."
+    ]
+   },
+   {
+    "h2": "Une seconde chance",
+    "p": [
+     "Si la clôture est sur le point de tomber, vous pouvez prendre une réapparition et rester dans le combat.",
+     "Une partie ne s'arrête donc pas à la première erreur, mais elle n'est pas pardonnée deux fois."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Au doigt ou à la souris, on appuie et on glisse n'importe où sur l'écran et le stick apparaît sous le doigt, donc il n'y a pas de pavé fixe à chercher. Au clavier, c'est WASD, les flèches ou ZQSD, et les deux fonctionnent ensemble.",
+     "L'éditeur dit la visée automatique, donc le jeu commence sans leçon : il n'est pas nécessaire d'apprendre à viser pour jouer."
+    ]
+   },
+   {
+    "h2": "Une langue, la sauvegarde en ligne et le téléphone",
+    "p": [
+     "Le jeu prend en charge une seule langue : l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais.",
+     "L'éditeur le marque prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, ne liste aucun achat intégré, et indique une sauvegarde en ligne, donc on peut le laisser sur son ordinateur et continuer sur son téléphone."
+    ]
+   },
+   {
+    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "p": [
+     "Ne lancez pas une vague avant d'avoir réparé ce qui a cédé à la précédente : construire et améliorer entre les vagues fait partie du jeu. Lisez d'abord la porte la plus faible, la horde entrant là où la clôture cède. Répartissez le profit entre ferme et arme, et gardez la réapparition pour une vague que vous savez lourde.",
+     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : les deux moitiés, les quatre armes, les soldats, les tours et le drone, le bonus par vague, la réapparition, la sauvegarde en ligne et la langue unique. Nous n'écrivons pas que nous avons essayé la culture, les vagues ou les améliorations, ni qu'un bouton a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Farm Defenders مجانية؟",
+    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "لا، لغتها الإنجليزية فقط."
+   ],
+   [
+    "هل التصويب يدوي؟",
+    "لا، شخصيتك تصوّب وتطلق تلقائيًا، والمهارة في الموضع واختيار البوابة."
+   ],
+   [
+    "كم سلاحًا في اللعبة؟",
+    "أربعة: بندقية، وبندقية خرطوش، وRPG، وقاذف لهب، ولكل واحد مسار ترقية."
+   ],
+   [
+    "متى تبدأ الموجة؟",
+    "أنت من يبدأها، فالناشر يقول إن لا شيء يتحرك قبل أن تقرر."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، معروضة لأندرويد ولآي أو إس، والتحكم باللمس يعمل، واتجاه الشاشة يقبل الأفقي والعمودي."
+   ]
+  ],
+  "en": [
+   [
+    "Is Farm Defenders free?",
+    "It plays in the browser, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "No. It supports English only."
+   ],
+   [
+    "Is the aiming manual?",
+    "No. Your character aims and fires by itself, and the skill is in your position and which gate you pick."
+   ],
+   [
+    "How many weapons are there?",
+    "Four: a rifle, a shotgun, an RPG and a flamethrower, each with an upgrade path."
+   ],
+   [
+    "When does a wave start?",
+    "You start it yourself: the publisher says nothing moves before you decide."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It is listed for Android and iOS, the touch controls work, and the screen accepts both orientations."
+   ]
+  ],
+  "fr": [
+   [
+    "Farm Defenders est-il gratuit ?",
+    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "L'arabe est-il pris en charge ?",
+    "Non. Seul l'anglais est pris en charge."
+   ],
+   [
+    "La visée est-elle manuelle ?",
+    "Non. Votre personnage vise et tire tout seul, et l'habileté est dans la position et dans la porte choisie."
+   ],
+   [
+    "Combien y a-t-il d'armes ?",
+    "Quatre : un fusil, un fusil à pompe, un RPG et un lance flammes, chacun avec une voie d'amélioration."
+   ],
+   [
+    "Quand démarre une vague ?",
+    "C'est vous qui la lancez : l'éditeur dit que rien ne bouge avant votre décision."
+   ],
+   [
+    "Est-ce que cela marche sur téléphone ?",
+    "Oui. Il est annoncé pour Android et iOS, les commandes tactiles fonctionnent, et l'écran accepte les deux orientations."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

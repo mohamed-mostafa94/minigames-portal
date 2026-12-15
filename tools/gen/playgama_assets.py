@@ -22,6 +22,7 @@ import urllib.request
 
 from PIL import Image, ImageEnhance, ImageFilter
 
+CROP_ICON = "--icon-crop" in sys.argv
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SHOTS = ROOT / "assets" / "shots"
 POSTERS = ROOT / "assets" / "posters"
@@ -63,6 +64,24 @@ def make(slug, record, force=False):
         return outs
     imgs = record.get("images") or []
     if len(imgs) < 2:
+        # Some Playgama pages ship no square icon at all - only the key art. The icon is then the
+        # art's own centre square, cut from the game's picture rather than taken from anywhere else.
+        if len(imgs) == 1 and CROP_ICON:
+            art_p = fetch(imgs[0], TMP / ("%s-art.png" % slug))
+            art = Image.open(art_p).convert("RGB")
+            side = min(art.width, art.height)
+            left = (art.width - side) // 2
+            top = (art.height - side) // 2
+            icon = art.crop((left, top, left + side, top + side))
+            shot = art.resize((SHOT_W, round(art.height * SHOT_W / art.width)), Image.LANCZOS)
+            shot.save(outs[0], "WEBP", quality=90, method=6)
+            poster(art, outs[1], LW, LH)
+            poster(art, outs[2], PW, PH)
+            icon.resize((240, 240), Image.LANCZOS).save(outs[3], "WEBP", quality=92, method=6)
+            icon.resize((120, 120), Image.LANCZOS).save(outs[4], "WEBP", quality=92, method=6)
+            print("%s: no icon on the page, centre square of the key art used (shot %dx%d)"
+                  % (slug, shot.width, shot.height))
+            return outs
         raise SystemExit("%s: the record carries %d image(s), need the key art and the icon" % (slug, len(imgs)))
     art_p = fetch(imgs[0], TMP / ("%s-art.png" % slug))
     icon_p = fetch(imgs[1], TMP / ("%s-icon.png" % slug))

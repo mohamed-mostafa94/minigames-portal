@@ -1,0 +1,388 @@
+{
+ "slug": "madness-online",
+ "name": "Madness Online: 2D Multiplayer Survival Shooter",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/madness-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/madness-online-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/madness-online-240.webp",
+  "120": "/assets/icons/v2/madness-online-120.webp"
+ },
+ "lede": {
+  "ar": "Madness Online لعبة تصويب وبقاء جماعية بمنظور علوي ورسوم ثنائية الأبعاد، في عالم لا نهائي مولَّد تلقائيًا. تصدّ موجات الزومبي والكائنات المعادية، وتجمع الموارد وتصنع عتادك وتبني قواعد محصّنة، ويمكنك أن تلعب مع أصدقائك أو وحدك. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
+  "en": "Madness Online is a top down two dimensional multiplayer survival shooter set in an endless generated world after the end of the world. You hold off waves of zombies and enemy creatures, gather resources, craft your gear and build fortified bases, with friends or alone.",
+  "fr": "Madness Online est un jeu de tir et de survie multijoueur en deux dimensions, vu de dessus, dans un monde infini généré automatiquement après la fin du monde. On repousse des vagues de zombies et de créatures hostiles, on ramasse des ressources, on fabrique son équipement et on bâtit des bases fortifiées, entre amis ou seul."
+ },
+ "controls": {
+  "ar": [
+   "WASD للحركة، والماوس للتصويب والإطلاق",
+   "Space للمراوغة، وR لإعادة التلقيم، وQ لتغيير السلاح، وE للتفاعل، وB لفتح الحقيبة، وEnter للدردشة",
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "WASD to move, the mouse to aim and fire",
+   "Space to dodge, R to reload, Q to change weapon, E to interact, B to open the inventory, Enter for chat",
+   "This is the publisher's list, and we have not tried any of these keys"
+  ],
+  "fr": [
+   "WASD pour se déplacer, la souris pour viser et tirer",
+   "Espace pour esquiver, R pour recharger, Q pour changer d'arme, E pour interagir, B pour ouvrir l'inventaire, Entrée pour le chat",
+   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Madness Online: تصويب وبقاء جماعي في عالم لا نهائي",
+   "description": "لعبة تصويب وبقاء بمنظور علوي في عالم مولَّد تلقائيًا: موجات زومبي، وجمع موارد، وصناعة عتاد، وبناء قواعد محصّنة، ولعب جماعي أو فردي. تدعم العربية وتُفتح في المتصفح."
+  },
+  "en": {
+   "title": "Madness Online: survival shooting in an endless world | Box Games",
+   "description": "A top down 2D survival shooter in a generated endless world: zombie waves, resource gathering, crafting, fortified bases, and play with friends or alone. 18 languages."
+  },
+  "fr": {
+   "title": "Madness Online : tir et survie dans un monde sans fin | Box Games",
+   "description": "Un jeu de tir et de survie 2D vu de dessus dans un monde infini généré : vagues de zombies, ressources, artisanat, bases fortifiées, et du jeu entre amis ou en solo. 18 langues."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Madness Online",
+    "p": [
+     "Madness Online لعبة تصويب وبقاء جماعية بمنظور علوي ورسوم ثنائية الأبعاد، في عالم مولَّد تلقائيًا لا نهاية له، بعد نهاية العالم. تصدّ فيه موجات من الزومبي وكائنات معادية بلا توقف.",
+     "وتصنّفها بيانات الناشر ضمن الأكشن والتصويب والبقاء والزومبي، وضمن ألعاب اللاعبين المتعددين واللاعبين الاثنين."
+    ]
+   },
+   {
+    "h2": "عالم لا نهائي مولَّد تلقائيًا",
+    "p": [
+     "العالم في اللعبة مولَّد تلقائيًا ولا نهاية له، أي أن الخريطة لا تُحفظ كما هي، بل تُبنى وأنت تتقدم فيها.",
+     "ولهذا يختلف كل شوط عن الذي قبله، ويصير الاستكشاف جزءًا من اللعب لا مجرد انتقال بين مواقع معروفة."
+    ]
+   },
+   {
+    "h2": "الأعداء",
+    "p": [
+     "الأعداء في اللعبة نوعان كما يصفها الناشر: موجات من الزومبي، وكائنات معادية أخرى. وكلاهما يأتي في موجات متواصلة لا تنتهي.",
+     "ومعنى ذلك أن اللعبة لا تُلعب على أن تُنظّف الخريطة، بل على أن تصمد فيها. والفرق كبير: من يلعب على التنظيف يستهلك ذخيرته في أول عشر دقائق، ومن يلعب على الصمود يوفّرها لما هو أثقل."
+    ]
+   },
+   {
+    "h2": "البقاء لا التصويب وحده",
+    "p": [
+     "الناشر يصف اللعبة بأنها تمزج إطلاق النار السريع بآليات بقاء عميقة، وهذا هو الفرق بينها وبين لعبة تصويب عادية: تجمع الموارد، وتصنع العتاد الأساسي، وتبني قواعد محصّنة.",
+     "فالتصويب يبقيك حيًّا في اللحظة، والبناء والصناعة يبقياك حيًّا في الموجة التالية."
+    ]
+   },
+   {
+    "h2": "البناء والصناعة",
+    "p": [
+     "البناء والصناعة ليسا إضافة جانبية في لعبة تصويب: الناشر يذكرهما كآليتين أساسيتين، مع جمع الموارد وتصنيع العتاد الأساسي وبناء قواعد محصّنة.",
+     "والمنطق أن ما تبنيه يبقى بينما تتحرك أنت، فالقاعدة المحصّنة تعطيك مكانًا تعود إليه، والعتاد الذي تصنعه يعطيك ما لا تجده في الأرض."
+    ]
+   },
+   {
+    "h2": "المراوغة والحقيبة",
+    "p": [
+     "في اللعبة مراوغة (dodge) تُستخدم بـSpace، وهي ردّ الفعل السريع أمام هجمة لا تستطيع أن تصدّها بالرصاص.",
+     "وفيها نظام حقيبة واسع يُفتح بـB، وهذا يعني أن جزءًا من اللعب في ترتيب ما تحمله: كل ما تأخذه يشغل مكانًا."
+    ]
+   },
+   {
+    "h2": "اللعب مع الأصدقاء أو وحدك",
+    "p": [
+     "يمكن أن تلعب مع أصدقائك لتبنوا وتصمدوا معًا، أو أن تواجه العالم وحدك. واللعبة تحمل تصنيف لاعبين اثنين، وتصنيف اللاعبين المتعددين.",
+     "والدردشة في اللعبة على مفتاح Enter، وهي ضرورية في اللعب الجماعي لأن التنسيق جزء من البقاء."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "WASD للحركة، والماوس للتصويب والإطلاق، وSpace للمراوغة، وR لإعادة التلقيم، وQ لتغيير السلاح، وE للتفاعل، وB لفتح الحقيبة، وEnter للدردشة.",
+     "وهذه القائمة هي كل ما يعطيه الناشر، ولم نجرّب أي مفتاح منها."
+    ]
+   },
+   {
+    "h2": "اللغات والهاتف",
+    "p": [
+     "تدعم اللعبة 18 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والهولندية والإسبانية والبرتغالية والإيطالية والروسية والبولندية والتركية والأوكرانية والصينية واليابانية والكورية والهندية والإندونيسية والتايلاندية والفيتنامية.",
+     "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي، ويذكر أنها بلا مشتريات داخل اللعبة."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "لا تجمع قبل أن تؤمّن نفسك: أول ما تفعله أن تجد مساحة تتنفس فيها، ثم تجمع.",
+     "واستخدم المراوغة (Space) للخروج من الازدحام لا للانتقال، فهي ردّ فعل لا وسيلة تنقل.",
+     "ورتّب حقيبتك بـB قبل أن تمتلئ، فالحقيبة الواسعة لا تفيد إن لم تعرف ما فيها.",
+     "وفي اللعب الجماعي استخدم الدردشة (Enter) لتقسيم الأدوار: من يجمع، ومن يبني، ومن يصدّ."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد تصويبًا سريعًا لكنه لا يريد أن يكون الرصاص كل شيء، ومن يجد متعة في جمع الموارد وبناء مكان يحميه.",
+     "ولا تناسب من يريد منظورًا أول للشخص الأول، فالعرض هنا علوي وثنائي الأبعاد، ولا من يريد خرائط ثابتة يعرفها بالحفظ، فالعالم يتغيّر كل شوط.",
+     "ومن يريد إيقاعًا هادئًا لن يجده هنا: الموجات لا تتوقف حتى تقرر أنت أن تتوقف."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: العالم المولَّد، والموجات، والجمع والصناعة والبناء، والمراوغة، والحقيبة، واللعب الجماعي والفردي، واللغات الثماني عشرة.",
+     "ولا نكتب أننا جرّبنا المراوغة ولا البناء ولا الصناعة، ولا أن أي زر من القائمة عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Madness Online is",
+    "p": [
+     "A top down two dimensional multiplayer survival shooter in a world generated without end, after the end of the world. Waves of zombies and hostile creatures come at you without stopping.",
+     "The publisher's data files it under action, shooting, survival and zombie, and also under multiplayer and two player games."
+    ]
+   },
+   {
+    "h2": "An endless generated world",
+    "p": [
+     "The world is generated automatically and has no end, which means the map is not kept as it is: it is built as you move through it.",
+     "So every run differs from the one before, and exploring becomes part of playing rather than a trip between places you already know."
+    ]
+   },
+   {
+    "h2": "The enemies",
+    "p": [
+     "Two kinds, as the publisher describes them: waves of zombies, and other hostile creatures. Both arrive in continuous waves.",
+     "That means the game is not played to clear the map but to last on it. The difference matters: a player trying to clear everything spends the ammunition in the first ten minutes, and a player trying to last saves it for what is heavier."
+    ]
+   },
+   {
+    "h2": "Survival, not shooting alone",
+    "p": [
+     "The publisher describes the game as mixing fast shooting with deep survival mechanics, and that is what separates it from an ordinary shooter: you gather resources, craft basic gear and build fortified bases.",
+     "Shooting keeps you alive in the moment. Building and crafting keep you alive in the next wave."
+    ]
+   },
+   {
+    "h2": "Building and crafting",
+    "p": [
+     "These are not a side addition here. The publisher names them as core mechanics, next to gathering resources, making basic gear and building fortified bases.",
+     "The logic is that what you build stays while you move. A fortified base gives you somewhere to come back to, and the gear you make gives you what you cannot find on the ground."
+    ]
+   },
+   {
+    "h2": "Dodge and the inventory",
+    "p": [
+     "There is a dodge on Space, which is the quick answer to an attack you cannot shoot down.",
+     "There is also a wide inventory on B, which means part of the game is arranging what you carry, because everything you pick up takes a place."
+    ]
+   },
+   {
+    "h2": "With friends or alone",
+    "p": [
+     "You can play with your friends to build and last together, or face the world on your own. The game carries a two player label and a multiplayer label.",
+     "Chat sits on Enter, and in a group it is not decoration: dividing the work is part of surviving."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "WASD moves, the mouse aims and fires, Space dodges, R reloads, Q changes weapon, E interacts, B opens the inventory and Enter opens chat.",
+     "That is the whole list the publisher gives, and we have not tried any of those keys."
+    ]
+   },
+   {
+    "h2": "Languages and the phone",
+    "p": [
+     "The game supports 18 languages, among them Arabic, English, French, German, Dutch, Spanish, Portuguese, Italian, Russian, Polish, Turkish, Ukrainian, Chinese, Japanese, Korean, Hindi, Indonesian, Thai and Vietnamese.",
+     "The publisher marks it ready for Android, iOS and desktop, accepts both screen orientations, and lists no in game purchases."
+    ]
+   },
+   {
+    "h2": "Tips for a new player",
+    "p": [
+     "Do not gather before you are safe. The first thing to do is find a space where you can breathe, and gather after that.",
+     "Use the dodge on Space to get out of a crowd, not to travel, because it is a reaction and not a way of moving. Arrange the inventory on B before it fills, since a wide bag does not help if you do not know what is in it. In a group, use chat on Enter to split the roles: who gathers, who builds, who holds the line."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played this game. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the generated world, the waves, gathering, crafting and building, the dodge, the inventory, group and solo play, and the eighteen languages.",
+     "We do not write that we tried the dodge, the building or the crafting, and we do not write that any key on that list worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Madness Online",
+    "p": [
+     "Un jeu de tir et de survie multijoueur en deux dimensions, vu de dessus, dans un monde généré sans fin, après la fin du monde. Des vagues de zombies et de créatures hostiles arrivent sans s'arrêter.",
+     "Les données de l'éditeur le classent en action, tir, survie et zombie, ainsi qu'en jeux multijoueurs et en jeux à deux joueurs."
+    ]
+   },
+   {
+    "h2": "Un monde infini généré",
+    "p": [
+     "Le monde est généré automatiquement et n'a pas de fin, ce qui veut dire que la carte n'est pas conservée telle quelle : elle se construit à mesure qu'on avance.",
+     "Chaque partie diffère donc de la précédente, et l'exploration devient une partie du jeu plutôt qu'un trajet entre des lieux déjà connus."
+    ]
+   },
+   {
+    "h2": "Les ennemis",
+    "p": [
+     "Deux sortes, selon l'éditeur : des vagues de zombies, et d'autres créatures hostiles. Les deux arrivent en vagues continues.",
+     "Cela veut dire qu'on ne joue pas pour nettoyer la carte mais pour y tenir. La différence compte : qui cherche à tout nettoyer dépense ses munitions dans les dix premières minutes, et qui cherche à tenir les garde pour plus lourd."
+    ]
+   },
+   {
+    "h2": "Survivre, pas seulement tirer",
+    "p": [
+     "L'éditeur décrit le jeu comme un mélange de tir rapide et de mécaniques de survie profondes, et c'est ce qui le sépare d'un jeu de tir ordinaire : on ramasse des ressources, on fabrique un équipement de base et on bâtit des bases fortifiées.",
+     "Le tir vous garde en vie sur le moment. Construire et fabriquer vous gardent en vie à la vague suivante."
+    ]
+   },
+   {
+    "h2": "Construire et fabriquer",
+    "p": [
+     "Ce n'est pas un ajout latéral. L'éditeur les nomme comme mécaniques centrales, à côté du ramassage de ressources, de la fabrication d'un équipement de base et de la construction de bases fortifiées.",
+     "La logique est que ce que vous bâtissez reste pendant que vous bougez. Une base fortifiée vous donne un endroit où revenir, et l'équipement fabriqué vous donne ce que le sol ne fournit pas."
+    ]
+   },
+   {
+    "h2": "L'esquive et l'inventaire",
+    "p": [
+     "Il y a une esquive sur Espace, qui est la réponse rapide à une attaque qu'on ne peut pas abattre au tir.",
+     "Il y a aussi un inventaire large sur B, ce qui veut dire qu'une partie du jeu consiste à ranger ce qu'on porte, puisque tout ce qu'on ramasse occupe une place."
+    ]
+   },
+   {
+    "h2": "Entre amis ou seul",
+    "p": [
+     "On peut jouer avec ses amis pour bâtir et tenir ensemble, ou affronter le monde seul. Le jeu porte l'étiquette deux joueurs et celle de multijoueur.",
+     "Le chat est sur Entrée, et en groupe ce n'est pas décoratif : répartir le travail fait partie de la survie."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "WASD déplace, la souris vise et tire, Espace esquive, R recharge, Q change d'arme, E interagit, B ouvre l'inventaire et Entrée ouvre le chat.",
+     "C'est toute la liste que donne l'éditeur, et nous n'avons essayé aucune de ces touches."
+    ]
+   },
+   {
+    "h2": "Les langues et le téléphone",
+    "p": [
+     "Le jeu prend en charge 18 langues, dont l'arabe, l'anglais, le français, l'allemand, le néerlandais, l'espagnol, le portugais, l'italien, le russe, le polonais, le turc, l'ukrainien, le chinois, le japonais, le coréen, l'hindi, l'indonésien, le thaï et le vietnamien.",
+     "L'éditeur le marque prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et ne liste aucun achat intégré."
+    ]
+   },
+   {
+    "h2": "Conseils pour un nouveau joueur",
+    "p": [
+     "Ne ramassez pas avant d'être en sécurité. La première chose à faire est de trouver un espace où respirer, et de ramasser ensuite.",
+     "Utilisez l'esquive sur Espace pour sortir d'une foule, pas pour vous déplacer, car c'est une réaction et non un moyen de transport. Rangez l'inventaire sur B avant qu'il se remplisse, un grand sac ne servant à rien si l'on ignore ce qu'il contient. En groupe, servez-vous du chat sur Entrée pour répartir les rôles : qui ramasse, qui bâtit, qui tient la ligne."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à ce jeu. Tout ce qui figure sur cette page vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : le monde généré, les vagues, le ramassage, la fabrication et la construction, l'esquive, l'inventaire, le jeu en groupe et en solo, et les dix-huit langues.",
+     "Nous n'écrivons pas que nous avons essayé l'esquive, la construction ou la fabrication, et nous n'écrivons pas qu'une touche de cette liste a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Madness Online مجانية؟",
+    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "نعم، العربية (ar-EG) ضمن 18 لغة يعلنها الناشر."
+   ],
+   [
+    "هل ألعب مع أصدقائي؟",
+    "نعم، يمكن اللعب الجماعي مع الأصدقاء أو اللعب وحدك."
+   ],
+   [
+    "كيف أهرب من الازدحام؟",
+    "بالمراوغة على مفتاح Space."
+   ],
+   [
+    "هل العالم ثابت؟",
+    "لا، هو عالم مولَّد تلقائيًا ولا نهاية له."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، واتجاه الشاشة يقبل الأفقي والعمودي."
+   ]
+  ],
+  "en": [
+   [
+    "Is Madness Online free?",
+    "It plays in the browser with nothing to install, and the publisher lists no in game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "Yes. Arabic is one of the 18 languages the publisher announces."
+   ],
+   [
+    "Can I play with friends?",
+    "Yes. You can play in a group with friends, or on your own."
+   ],
+   [
+    "How do I get out of a crowd?",
+    "With the dodge on Space."
+   ],
+   [
+    "Is the world fixed?",
+    "No. It is generated automatically and has no end."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher marks it ready for Android and iOS, and the screen accepts both orientations."
+   ]
+  ],
+  "fr": [
+   [
+    "Madness Online est-il gratuit ?",
+    "Il se joue dans le navigateur sans rien installer, et l'éditeur ne liste aucun achat intégré."
+   ],
+   [
+    "L'arabe est-il pris en charge ?",
+    "Oui. L'arabe fait partie des 18 langues annoncées par l'éditeur."
+   ],
+   [
+    "Peut-on jouer entre amis ?",
+    "Oui. On peut jouer en groupe avec des amis, ou seul."
+   ],
+   [
+    "Comment sortir d'une foule ?",
+    "Avec l'esquive sur Espace."
+   ],
+   [
+    "Le monde est-il fixe ?",
+    "Non. Il est généré automatiquement et n'a pas de fin."
+   ],
+   [
+    "Est-ce que cela marche sur téléphone ?",
+    "L'éditeur le marque prêt pour Android et iOS, et l'écran accepte les deux orientations."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

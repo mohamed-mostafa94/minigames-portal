@@ -109,7 +109,10 @@ def build_block(slug, record, files):
             block.setdefault(f, {})[lang] = value
         present.append(lang)
         if d.get("category") and not block["category"]:
-            block["category"] = d["category"]
+            # A desk writes the publisher's genre name ("Adventure", "Survival"); the site only has
+            # its own eight categories, and a genre it does not have has no listing page to live in.
+            desk_cat = str(d["category"]).strip().lower()
+            block["category"] = desk_cat if desk_cat in SITE_CATS else None
     block["category"] = block["category"] or site_category(record, "action")
     block["languages"] = sorted(present, key=LANGS.index)
     missing = [l for l in LANGS if l not in present]

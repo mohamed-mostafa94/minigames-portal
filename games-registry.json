@@ -11,9 +11,9 @@
   "two-player"
  ],
  "counts": {
-  "published": 528,
+  "published": 537,
+  "available": 14,
   "rejected": 16,
-  "available": 13,
   "controls-unverified-by-tooling": 2
  },
  "games": [
@@ -117,6 +117,20 @@
    "note": null,
    "provider_id": "94314",
    "embed": "https://html5.gamemonetize.co/lp90c9pvy5hevxosrahge3ex6cxdd4j6/",
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "paintball-squad",
+   "title": "Paintball Squad",
+   "category": "shooting",
+   "status": "available",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T15:26:00+02:00",
+   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
+   "input": "mouse|keyboard",
+   "published_at": null,
+   "reason": null,
+   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
    "source": "gamemonetize"
   },
   {
@@ -1220,6 +1234,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "bug-war",
+   "title": "Bug War: Action Toy Soldier Combat",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -2578,6 +2606,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-07T10:52:29+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "farm-defenders",
+   "title": "Farm Defenders: Farming Sim and Survival Shooter",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -3969,6 +4011,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "laser-survivor",
+   "title": "Laser Survivor: Cyberpunk Roguelike Survival",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "lasers-and-slimes",
    "title": "Lasers and Slimes",
    "category": "arcade",
@@ -3992,6 +4048,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-13T15:53:49+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "lifecode",
+   "title": "LifeCode Survival Horror Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4062,6 +4132,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-08T11:28:02+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "madness-online",
+   "title": "Madness Online: 2D Multiplayer Survival Shooter",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4725,6 +4809,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "opps",
+   "title": "Opps First-Person Shooter",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "othello-reversi",
    "title": "Othello-Reversi",
    "category": "two-player",
@@ -4779,21 +4877,6 @@
    "reason": null,
    "note": "Tester: one pre-roll with a Skip Ad, the 3D academy court at about 35 s; the arrow keys were pressed and the camera and the character turned in the captures, so keyboard input reaches the game. A click on the tutorial card did not close it and no shot or goal was played. The drive, lob and ultimate controls are the publisher page's claim, not measured. The publisher marks the game not mobile-ready. Built locally with three real captures in all three languages; held only because the copy does not carry that mobile caveat yet.",
    "source": "gamemonetize"
-  },
-  {
-   "slug": "paintball-squad",
-   "title": "Paintball Squad",
-   "category": "shooting",
-   "status": "available",
-   "assigned_to": null,
-   "tested_at": "2026-12-14T15:26:00+02:00",
-   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
-   "input": "mouse|keyboard",
-   "published_at": null,
-   "reason": "not mobile-ready (Main, 15 Dec 2026): a game that does not run on a phone is not published. The page stays where it is and stays noindex.",
-   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "source": "gamemonetize",
-   "manual": true
   },
   {
    "slug": "parking-solution",
@@ -5323,6 +5406,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-06T04:51:41+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "red--blue-online-build-destroy-fight",
+   "title": "Red & Blue: Online. Build! Destroy! Fight! Voxel Shooter",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -5986,6 +6083,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "smashsite-io",
+   "title": "SmashSite.io: 3D Slapstick Combat Battleground",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "snake",
    "title": "Snake",
    "category": "arcade",
@@ -6625,6 +6736,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-08T21:54:45+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "swat-cats",
+   "title": "SWAT Cats Shooting Game",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -7661,6 +7786,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-08T22:25:52+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "zombie-raid",
+   "title": "Zombie Raid Survival Action Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"

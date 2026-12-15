@@ -1,0 +1,358 @@
+{
+ "slug": "red--blue-online-build-destroy-fight",
+ "name": "Red & Blue: Online. Build! Destroy! Fight! Voxel Shooter",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "shooting",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/red--blue-online-build-destroy-fight?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/red--blue-online-build-destroy-fight-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/red--blue-online-build-destroy-fight-240.webp",
+  "120": "/assets/icons/v2/red--blue-online-build-destroy-fight-120.webp"
+ },
+ "lede": {
+  "ar": "Red & Blue لعبة تصويب جماعية ببناء من المكعبات: الخرائط قابلة للتدمير بالكامل وبفيزياء، فكل مكعب يفقد اتصاله بالأرض يسقط ويتفتت. تبني قواعد ومتاريس، وتحفر طرقًا، وتحوّل المكان إلى سلاح. ثلاثة أطوار، وتعمل على الهاتف والحاسوب، ولغاتها اثنتا عشرة ولا واحدة منها العربية.",
+  "en": "Red & Blue is a multiplayer first person shooter built out of cubes, with maps that can be destroyed completely: any block that loses its contact with the ground falls and breaks. You build bases and cover, dig roads, and turn the place itself into a weapon. Three modes, on phone and computer, in twelve languages none of which is Arabic.",
+  "fr": "Red & Blue est un jeu de tir à la première personne multijoueur fait de cubes, avec des cartes entièrement destructibles : tout bloc qui perd le contact avec le sol tombe et se brise. On bâtit des bases et des couverts, on creuse des passages, et on transforme le lieu lui même en arme. Trois modes, sur téléphone et ordinateur, en douze langues dont aucune n'est l'arabe."
+ },
+ "controls": {
+  "ar": [
+   "WASD للحركة، وSpace للقفز، وC للانحناء، وR لإعادة التلقيم",
+   "الزر الأيسر للإطلاق والبناء، والزر الأيمن للتصويب والحفر، و1 إلى 5 لاختيار العنصر",
+   "Tab لقائمة الإيقاف، وJ لتغيير حجم الخريطة المصغّرة، وM لفتح الخريطة، وT للدردشة",
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "WASD to move, Space to jump, C to crouch, R to reload",
+   "The left button fires and builds, the right button aims and digs, and 1 to 5 choose the element",
+   "Tab opens the pause menu, J changes the size of the minimap, M opens the map, T opens chat",
+   "This is the publisher's list, and we have not tried any of these keys"
+  ],
+  "fr": [
+   "WASD pour se déplacer, Espace pour sauter, C pour s'accroupir, R pour recharger",
+   "Le clic gauche tire et construit, le clic droit vise et creuse, et 1 à 5 choisissent l'élément",
+   "Tab ouvre le menu de pause, J change la taille de la mini carte, M ouvre la carte, T ouvre le chat",
+   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Red & Blue: تصويب ببناء وتدمير كامل للمكعبات",
+   "description": "لعبة تصويب جماعية بخرائط مكعبات قابلة للتدمير بالكامل: تبني قواعد وتحفر طرقًا وتهدم ما يقف أمامك. أطوار Sandbox وCapture the Flag وTeam Deathmatch، على الهاتف والحاسوب."
+  },
+  "en": {
+   "title": "Red & Blue: a shooter where the map itself breaks | Box Games",
+   "description": "A multiplayer voxel shooter with fully destructible maps: build bases, dig paths and bring down what protects your opponent. Sandbox, Capture the Flag and Team Deathmatch."
+  },
+  "fr": {
+   "title": "Red & Blue : un jeu de tir où la carte elle même se brise | Box Games",
+   "description": "Un jeu de tir multijoueur en voxels aux cartes entièrement destructibles : bâtir des bases, creuser des passages et abattre ce qui protège l'adversaire. Sandbox, Capture the Flag et Team Deathmatch."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Red & Blue",
+    "p": [
+     "Red & Blue: Online. Build! Destroy! Fight! لعبة تصويب جماعية بمنظور الشخص الأول، وبناؤها من مكعبات (voxel). والميزة التي تقوم عليها أن الخرائط قابلة للتدمير بالكامل وبفيزياء.",
+     "وتصنّفها بيانات الناشر ضمن الأكشن والتصويب وPvP والبقاء وألعاب اللاعبين المتعددين، ووسمها الأساسي التدمير والسرعة."
+    ]
+   },
+   {
+    "h2": "التدمير بالفيزياء",
+    "p": [
+     "القاعدة التي يشرحها الناشر واضحة: أي مكعب يفقد اتصاله بالأرض يسقط ويتفتت. فالتدمير ليس شكليًا، بل يغيّر الخريطة نفسها.",
+     "ومعنى ذلك أن الجدار الذي تحتمي به قد يزول، وأن الطريق الذي تسلكه قد يُفتح لك أو يُغلق عليك. والميدان في هذه اللعبة متغيّر لا ثابت."
+    ]
+   },
+   {
+    "h2": "ماذا يحدث حين ينهار المبنى",
+    "p": [
+     "الناشر يصف النتيجة كما يراها اللاعب: المباني تنهار، والحطام يغيّر الميدان. أي أن التدمير يترك أثرًا لا يختفي بعد الانفجار.",
+     "وهذا يعني أن الميدان في نهاية المباراة ليس هو الميدان في بدايتها. ومن يدخل في الدقيقة الأخيرة يجد خريطة لم يعرفها، وهذا وحده يغيّر طريقة اللعب."
+    ]
+   },
+   {
+    "h2": "البناء كسلاح",
+    "p": [
+     "تستطيع أن تبني قواعد ومتاريس، وأن تحفر طرقًا تكتيكية، وأن تحوّل المكان نفسه إلى سلاح.",
+     "والبناء هنا لا يفصلك عن القتال: الزر الأيسر يطلق النار ويبني، والزر الأيمن يصوّب ويحفر. أي أن الفعلين في اليد نفسها، والقرار في اللحظة."
+    ]
+   },
+   {
+    "h2": "الأطوار الثلاثة",
+    "p": [
+     "تسمّي الصفحة ثلاثة أطوار: Sandbox للتجربة بلا حدود في البناء والتدمير، وCapture the Flag للاستيلاء على علم الخصم وإعادته إلى قاعدتك، وTeam Deathmatch لإسقاط عدد أكبر من الخصوم.",
+     "ويذكر الناشر أيضًا مطابقة سريعة للمباريات وغرفًا مخصّصة يمكن إنشاؤها."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "WASD للحركة، وSpace للقفز، وC للانحناء، وR لإعادة التلقيم. والزر الأيسر للإطلاق والبناء، والأيمن للتصويب والحفر، و1 إلى 5 لاختيار العنصر.",
+     "وTab لقائمة الإيقاف، وJ لتغيير حجم الخريطة المصغّرة، وM لفتح الخريطة، وT للدردشة. ولم نجرّب أي مفتاح من هذه القائمة."
+    ]
+   },
+   {
+    "h2": "اللغات والمشتريات والهاتف",
+    "p": [
+     "تدعم اللعبة 12 لغة: الإنجليزية والصينية والألمانية والإسبانية والفرنسية والهندية والإيطالية واليابانية والبولندية والبرتغالية والروسية والتركية. ولا توجد العربية في القائمة، فنقول ذلك صريحًا: هذه الصفحة بالعربية، أما واجهة اللعبة فليست كذلك.",
+     "والناشر يذكر أن في اللعبة مشتريات داخل اللعبة، ولا يذكر ما الذي يُشترى، فلا نكتب تفصيلًا لم نقرأه.",
+     "واللعبة معروضة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي فقط، ويقول الناشر إن الواجهة مترجمة ومحسّنة للويب والهاتف."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "لا تبنِ في العراء: ابدأ بجدار منخفض يحمي ظهرك، فالبناء سريع لكن الهدم أسرع.",
+     "واحفر قبل أن تتقدم في ممر مغلق، فالحفر يفتح طريقًا لا يتوقعه الخصم، والطريق الذي تفتحه أنت تعرفه وحدك.",
+     "وفي Capture the Flag لا تحمل العلم إلى وسط الميدان: الطريق الذي دخلت منه قد يكون مهدومًا في طريق العودة.",
+     "وكل ما تدمّره يبقى مدمَّرًا داخل المباراة، فما تغيّره في الأرض يظل قائمًا حتى نهايتها.",
+     "وإذا كنت تبني بسرعة، فابنِ ساترًا يمكنك الهروب من خلفه، لا جدارًا يُطبق عليك."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد تصويبًا لا يقوم على دقة التصويب وحدها، بل على تغيير المكان: بناء ساتر، وحفر طريق، وهدم ما يحمي الخصم.",
+     "ولا تناسب من يريد واجهة عربية، ولا من يريد لعبًا عموديًا على الهاتف، فالاتجاه أفقي فقط."
+    ]
+   },
+   {
+    "h2": "الواجهة والتحسين",
+    "p": [
+     "يذكر الناشر أن الواجهة مترجمة إلى اللغات المدعومة، وأن اللعبة محسّنة للويب وللهاتف.",
+     "والمهم في هذا أن اللعبة لا تفترض جهازًا واحدًا: من يلعب على الهاتف يحتاج واجهة تقرأ على شاشة صغيرة، ومن يلعب على الحاسوب يحتاج المفاتيح كاملة.",
+     "وكل ما تدمّره يبقى مدمَّرًا داخل المباراة، فالمكسب المادي فيها هو ما غيّرته من أرض لا ما جمعته من نقاط."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: التدمير بالفيزياء، والبناء والحفر، والأطوار الثلاثة، والمطابقة السريعة والغرف المخصّصة، واللغات الاثنتي عشرة، والمشتريات.",
+     "ولا نكتب أننا جرّبنا البناء ولا الهدم ولا حفر طريق، ولا أن أي زر من القائمة عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Red & Blue is",
+    "p": [
+     "A multiplayer first person shooter built out of cubes, where the thing it is built on is that the maps can be destroyed completely and with physics.",
+     "The publisher's data files it under action, shooting, PvP and survival, and its main tags are destruction and speed."
+    ]
+   },
+   {
+    "h2": "Destruction with physics",
+    "p": [
+     "The rule the publisher explains is simple: any block that loses its contact with the ground falls and breaks. So destruction is not cosmetic, it changes the map itself.",
+     "That means the wall you are hiding behind may go, and the road you take may be opened for you or closed on you. The field here is changeable, not fixed."
+    ]
+   },
+   {
+    "h2": "What happens when a building comes down",
+    "p": [
+     "The publisher describes the result the way a player sees it: buildings collapse, and the debris changes the field. Destruction leaves a trace that does not disappear after the blast.",
+     "So the field at the end of a match is not the field at the start. Someone joining in the last minute finds a map they never knew, and that alone changes how the game is played."
+    ]
+   },
+   {
+    "h2": "Building as a weapon",
+    "p": [
+     "You can build bases and cover, dig tactical paths, and turn the place itself into a weapon.",
+     "Building does not separate you from the fight here. The left button fires and builds, the right button aims and digs, so both actions sit in the same hand and the decision is made in the moment."
+    ]
+   },
+   {
+    "h2": "The three modes",
+    "p": [
+     "The page names three: Sandbox, for experimenting without limits in building and destroying; Capture the Flag, for taking the enemy flag back to your base; and Team Deathmatch, for dropping more opponents than the other side.",
+     "The publisher also mentions quick matchmaking and custom rooms you can create."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "WASD moves, Space jumps, C crouches, R reloads. The left button fires and builds, the right button aims and digs, and 1 to 5 choose the element.",
+     "Tab opens the pause menu, J changes the size of the minimap, M opens the map and T opens chat. We have not tried any key on that list."
+    ]
+   },
+   {
+    "h2": "Languages, purchases and the phone",
+    "p": [
+     "The game supports 12 languages: English, Chinese, German, Spanish, French, Hindi, Italian, Japanese, Polish, Portuguese, Russian and Turkish. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is not.",
+     "The publisher states that the game has in-game purchases without saying what is bought, so this page does not write a detail it has not read. It is listed for Android, iOS and desktop, the screen is landscape only, and the publisher says the interface is translated and optimised for the web and for phones."
+    ]
+   },
+   {
+    "h2": "Tips for a new player",
+    "p": [
+     "Do not build in the open: start with a low wall that covers your back, because building is fast and knocking down is faster.",
+     "Dig before you push into a closed corridor, since a dug path is one the opponent does not expect and only you know. In Capture the Flag, do not carry the flag into the middle of the field: the route you came in by may be rubble on the way back. And if you build quickly, build cover you can run out from, not a wall that closes on you."
+    ]
+   },
+   {
+    "h2": "Who it suits, and what we did not play",
+    "p": [
+     "It suits a player who wants shooting that is not only about aim but about changing the place: building cover, digging a route and knocking down what protects the opponent. It does not suit a player who needs an Arabic interface, or one who wants to play upright on a phone, since the orientation is landscape only.",
+     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the physics destruction, the building and digging, the three modes, the quick matchmaking and custom rooms, the twelve languages and the purchases. We do not write that we tried building, destroying or digging a path, and we do not write that any button on that list worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Red & Blue",
+    "p": [
+     "Un jeu de tir à la première personne multijoueur fait de cubes, dont le fondement est que les cartes sont entièrement destructibles et soumises à la physique.",
+     "Les données de l'éditeur le classent en action, tir, PvP et survie, et ses étiquettes principales sont la destruction et la vitesse."
+    ]
+   },
+   {
+    "h2": "La destruction avec physique",
+    "p": [
+     "La règle que l'éditeur explique est simple : tout bloc qui perd le contact avec le sol tombe et se brise. La destruction n'est donc pas décorative, elle change la carte elle même.",
+     "Cela veut dire que le mur derrière lequel vous vous abritez peut disparaître, et que la route que vous prenez peut s'ouvrir ou se fermer. Le terrain est ici changeant, pas fixe."
+    ]
+   },
+   {
+    "h2": "Ce qui arrive quand un bâtiment tombe",
+    "p": [
+     "L'éditeur décrit le résultat comme le joueur le voit : les bâtiments s'effondrent, et les débris changent le terrain. La destruction laisse une trace qui ne disparaît pas après l'explosion.",
+     "Le terrain à la fin d'une partie n'est donc pas celui du début. Qui entre dans la dernière minute trouve une carte qu'il ne connaissait pas, et cela seul change la façon de jouer."
+    ]
+   },
+   {
+    "h2": "Construire comme une arme",
+    "p": [
+     "On peut bâtir des bases et des couverts, creuser des passages tactiques, et transformer le lieu lui même en arme.",
+     "Construire ne sépare pas du combat ici. Le clic gauche tire et construit, le clic droit vise et creuse, donc les deux actions tiennent dans la même main et la décision se prend dans l'instant."
+    ]
+   },
+   {
+    "h2": "Les trois modes",
+    "p": [
+     "La page en nomme trois : Sandbox, pour expérimenter sans limite en construction et en destruction ; Capture the Flag, pour rapporter le drapeau adverse à sa base ; et Team Deathmatch, pour abattre plus d'adversaires que l'autre camp.",
+     "L'éditeur mentionne aussi une mise en relation rapide et des salons personnalisés à créer."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "WASD déplace, Espace saute, C s'accroupit, R recharge. Le clic gauche tire et construit, le clic droit vise et creuse, et 1 à 5 choisissent l'élément.",
+     "Tab ouvre le menu de pause, J change la taille de la mini carte, M ouvre la carte et T ouvre le chat. Nous n'avons essayé aucune touche de cette liste."
+    ]
+   },
+   {
+    "h2": "Les langues, les achats et le téléphone",
+    "p": [
+     "Le jeu prend en charge 12 langues : anglais, chinois, allemand, espagnol, français, hindi, italien, japonais, polonais, portugais, russe et turc. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu ne l'est pas.",
+     "L'éditeur indique que le jeu comporte des achats intégrés sans dire ce qui s'achète, donc cette page n'écrit pas un détail qu'elle n'a pas lu. Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur dit l'interface traduite et optimisée pour le web et le téléphone."
+    ]
+   },
+   {
+    "h2": "Conseils pour un nouveau joueur",
+    "p": [
+     "Ne bâtissez pas à découvert : commencez par un mur bas qui couvre votre dos, car construire est rapide et abattre l'est plus encore.",
+     "Creusez avant de vous engager dans un couloir fermé, un passage creusé étant inattendu et connu de vous seul. En Capture the Flag, ne portez pas le drapeau au milieu du terrain : la route par laquelle vous êtes entré peut être en ruine au retour. Et si vous bâtissez vite, faites un couvert d'où sortir, pas un mur qui se referme sur vous."
+    ]
+   },
+   {
+    "h2": "À qui cela convient, et ce que nous n'avons pas joué",
+    "p": [
+     "Cela convient à qui veut du tir qui ne repose pas seulement sur la visée mais sur le changement du lieu : bâtir un couvert, creuser une route, abattre ce qui protège l'adversaire. Cela ne convient pas à qui a besoin d'une interface en arabe, ni à qui veut jouer debout sur téléphone, l'orientation étant en paysage uniquement.",
+     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : la destruction physique, la construction et le creusement, les trois modes, la mise en relation rapide et les salons, les douze langues et les achats. Nous n'écrivons pas que nous avons essayé de bâtir, de détruire ou de creuser, ni qu'un bouton de cette liste a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Red & Blue مجانية؟",
+    "تُلعب في المتصفح، والناشر يذكر وجود مشتريات داخل اللعبة دون تفصيل ما يُشترى."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "لا، لغاتها اثنتا عشرة ولا واحدة منها العربية."
+   ],
+   [
+    "هل الخرائط قابلة للتدمير بالكامل؟",
+    "نعم، أي مكعب يفقد اتصاله بالأرض يسقط ويتفتت، بحسب الناشر."
+   ],
+   [
+    "كم طور لعب؟",
+    "ثلاثة: Sandbox وCapture the Flag وTeam Deathmatch."
+   ],
+   [
+    "هل أبني وأقاتل في الوقت نفسه؟",
+    "الزر الأيسر للإطلاق والبناء، والأيمن للتصويب والحفر، فالفعلان في اليد نفسها."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، معروضة لأندرويد ولآي أو إس، واتجاه الشاشة أفقي فقط."
+   ]
+  ],
+  "en": [
+   [
+    "Is Red & Blue free?",
+    "It plays in the browser, and the publisher states that the game has in-game purchases without saying what is sold."
+   ],
+   [
+    "Does it support Arabic?",
+    "No. It lists twelve languages and none of them is Arabic."
+   ],
+   [
+    "Can the maps be destroyed completely?",
+    "Yes. Any block that loses its contact with the ground falls and breaks, according to the publisher."
+   ],
+   [
+    "How many modes are there?",
+    "Three: Sandbox, Capture the Flag and Team Deathmatch."
+   ],
+   [
+    "Can I build and fight at the same time?",
+    "The left button fires and builds, the right one aims and digs, so both sit in the same hand."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It is listed for Android and iOS, and the screen is landscape only."
+   ]
+  ],
+  "fr": [
+   [
+    "Red & Blue est-il gratuit ?",
+    "Il se joue dans le navigateur, et l'éditeur indique que le jeu comporte des achats intégrés sans dire ce qui s'achète."
+   ],
+   [
+    "L'arabe est-il pris en charge ?",
+    "Non. Il annonce douze langues et aucune n'est l'arabe."
+   ],
+   [
+    "Les cartes sont-elles entièrement destructibles ?",
+    "Oui. Tout bloc qui perd le contact avec le sol tombe et se brise, selon l'éditeur."
+   ],
+   [
+    "Combien y a-t-il de modes ?",
+    "Trois : Sandbox, Capture the Flag et Team Deathmatch."
+   ],
+   [
+    "Peut-on construire et combattre en même temps ?",
+    "Le clic gauche tire et construit, le clic droit vise et creuse, donc les deux tiennent dans la même main."
+   ],
+   [
+    "Est-ce que cela marche sur téléphone ?",
+    "Oui. Il est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

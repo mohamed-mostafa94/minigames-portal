@@ -776,5 +776,278 @@
   "verified_at": "2026-12-15T04:31+02:00",
   "verified_from": "https://playgama.com/game/hazmob-fps-online-shooter",
   "note": "Not in the 12-record catalogue Main sent. Record built from Playgama's own game page: export/game/<slug>?clid= returns 200 with this game's title while a made-up slug returns 404. playerSize 800x450 per Main."
+ },
+ {
+  "slug": "swat-cats",
+  "title": "SWAT Cats Shooting Game",
+  "gameURL": "https://playgama.com/export/game/swat-cats?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/swat-cats/big_preview/20165369bf274278ad3a4875dd4bc409?width=448",
+   "https://static.playgama.com/p-img/pg/swat-cats/icon/767c9cd4e95b4dda83c9940bc3c981b9?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:39+02:00",
+  "verified_from": "https://playgama.com/game/swat-cats",
+  "note": "Built from Playgama's own game page: export/game/<slug>?clid= 200, availableOnDevice Desktop/Mobile/Tablet, PC/Android/iOS."
+ },
+ {
+  "slug": "smashsite-io",
+  "title": "SmashSite.io: 3D Slapstick Combat Battleground",
+  "gameURL": "https://playgama.com/export/game/smashsite-io?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/smashsite-io/big_preview/93a20d8d7de84eb1bd800fb915278eef?width=448",
+   "https://static.playgama.com/p-img/pg/smashsite-io/icon/328027b8c6c74da4a609147c17b442d5?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:39+02:00",
+  "verified_from": "https://playgama.com/game/smashsite-io",
+  "note": "Built from Playgama's own game page: export/game/<slug>?clid= 200, availableOnDevice Desktop/Mobile/Tablet, PC/Android/iOS. Landscape only (Main, 15 Dec 2026)."
+ },
+ {
+  "slug": "lifecode",
+  "title": "LifeCode Survival Horror Game",
+  "gameURL": "https://playgama.com/export/game/lifecode?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/lifecode/big_preview/bd4d070d3e4b4194a2f36b71dfe93deb?width=448",
+   "https://static.playgama.com/p-img/pg/lifecode/icon/712a660cb47347adb44096ce25dd37b3?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:39+02:00",
+  "verified_from": "https://playgama.com/game/lifecode",
+  "note": "Built from Playgama's own game page: export/game/<slug>?clid= 200, availableOnDevice Desktop/Mobile/Tablet, PC/Android/iOS."
+ },
+ {
+  "slug": "madness-online",
+  "title": "Madness Online: 2D Multiplayer Survival Shooter",
+  "gameURL": "https://playgama.com/export/game/madness-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/madness-online/big-preview/605f1c29cb2648e697b6b70bec6c5974?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:40+02:00",
+  "verified_from": "https://playgama.com/game/madness-online",
+  "note": "Built from Playgama's own game page: export 200, availableOnDevice Desktop/Mobile/Tablet. Playgama ships no square icon for this game, so the icon is cut from its key art."
+ },
+ {
+  "slug": "bug-war",
+  "title": "Bug War: Action Toy Soldier Combat",
+  "gameURL": "https://playgama.com/export/game/bug-war?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/2bf8c5c2890f4c8fa0e0626e9cd81554?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:40+02:00",
+  "verified_from": "https://playgama.com/game/bug-war",
+  "note": "Built from Playgama's own game page: export 200, availableOnDevice Desktop/Mobile/Tablet. Playgama ships no square icon for this game, so the icon is cut from its key art."
+ },
+ {
+  "slug": "opps",
+  "title": "Opps First-Person Shooter",
+  "gameURL": "https://playgama.com/export/game/opps?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/004c0d797f76448aa0d9cc30851c7d60?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:40+02:00",
+  "verified_from": "https://playgama.com/game/opps",
+  "note": "Built from Playgama's own game page: export 200, availableOnDevice Desktop/Mobile/Tablet. Playgama ships no square icon for this game, so the icon is cut from its key art."
+ },
+ {
+  "slug": "red--blue-online-build-destroy-fight",
+  "title": "Red & Blue: Online. Build! Destroy! Fight! Voxel Shooter",
+  "gameURL": "https://playgama.com/export/game/red--blue-online-build-destroy-fight?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/red--blue-online-build-destroy-fight/big-preview/6d9411125eff4a58b64f11f724fb0159?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:40+02:00",
+  "verified_from": "https://playgama.com/game/red--blue-online-build-destroy-fight",
+  "note": "Built from Playgama's own game page: export 200, availableOnDevice Desktop/Mobile/Tablet. Playgama ships no square icon for this game, so the icon is cut from its key art. Landscape only (Main, 15 Dec 2026)."
+ },
+ {
+  "slug": "farm-defenders",
+  "title": "Farm Defenders: Farming Sim and Survival Shooter",
+  "gameURL": "https://playgama.com/export/game/farm-defenders?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/de30aa78ad54484c86962fe85a3d5fef?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:40+02:00",
+  "verified_from": "https://playgama.com/game/farm-defenders",
+  "note": "Built from Playgama's own game page: export 200, availableOnDevice Desktop/Mobile/Tablet. Playgama ships no square icon for this game, so the icon is cut from its key art."
+ },
+ {
+  "slug": "laser-survivor",
+  "title": "Laser Survivor: Cyberpunk Roguelike Survival",
+  "gameURL": "https://playgama.com/export/game/laser-survivor?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/laser-survivor/big-preview/1c3db25216e347f39abf54f2ec67aeb9?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:40+02:00",
+  "verified_from": "https://playgama.com/game/laser-survivor",
+  "note": "Built from Playgama's own game page: export 200, availableOnDevice Desktop/Mobile/Tablet. Playgama ships no square icon for this game, so the icon is cut from its key art."
+ },
+ {
+  "slug": "zombie-raid",
+  "title": "Zombie Raid Survival Action Game",
+  "gameURL": "https://playgama.com/export/game/zombie-raid?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/zombie-raid/big-preview/e879d6ddc0744ddea31f3ac52b75d1ef?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "2026-12-15T04:40+02:00",
+  "verified_from": "https://playgama.com/game/zombie-raid",
+  "note": "Built from Playgama's own game page: export 200, availableOnDevice Desktop/Mobile/Tablet. Playgama ships no square icon for this game, so the icon is cut from its key art."
  }
 ]
