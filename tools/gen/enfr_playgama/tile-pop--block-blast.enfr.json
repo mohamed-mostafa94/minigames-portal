@@ -91,7 +91,7 @@
    {
     "h2": "Language and screen",
     "p": [
-     "One language is declared, English, and there is no Arabic interface.",
+     "The record declares English alone, and the interface offers no Arabic.",
      "There is little text, so the rules come across from the board itself.",
      "Android, iOS and desktop are listed, and both orientations are accepted; upright suits a phone, because a thumb drag needs a short distance."
     ]
@@ -99,7 +99,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The store field lists no in-game purchases.",
+     "Nothing is sold inside it, and the pieces and boards come with the game.",
      "Pieces and boards are part of play, and nothing is sold to skip a round."
     ]
    },
@@ -154,7 +154,7 @@
    {
     "h2": "Where this page comes from",
     "p": [
-     "What is written here comes from the publisher's description and the screenshots on the game's page.",
+     "Every fact here follows the publisher's description and the screenshots shown on the game's page.",
      "The record lists the obstacle types and the two modes, and it describes the drag for each device."
     ]
    }
@@ -217,7 +217,7 @@
    {
     "h2": "Langue et écran",
     "p": [
-     "Une seule langue est déclarée, l'anglais, et il n'y a pas d'interface arabe.",
+     "Le dossier ne déclare que l'anglais, et l'interface n'offre pas d'arabe.",
      "Il y a peu de texte, les règles se lisent donc sur le plateau lui-même.",
      "Android, iOS et ordinateur sont listés, et les deux orientations sont acceptées ; le vertical convient au téléphone, un glissement au pouce demandant une courte distance."
     ]
@@ -225,7 +225,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le champ du magasin ne liste aucun achat intégré.",
+     "Rien ne s'y vend, les pièces et les plateaux faisant partie du jeu.",
      "Les pièces et les plateaux font partie du jeu, et rien ne s'achète pour sauter une manche."
     ]
    },
@@ -279,7 +279,7 @@
    {
     "h2": "D'où vient cette page",
     "p": [
-     "Ce qui est écrit ici vient de la description de l'éditeur et des captures de la page du jeu.",
+     "Chaque fait ici suit la description de l'éditeur et les captures montrées sur la page du jeu.",
      "Le dossier liste les types d'obstacles et les deux modes, et il décrit le glissement pour chaque appareil."
     ]
    }
@@ -305,11 +305,11 @@
    ],
    [
     "Does it cost anything?",
-    "No, the store field lists no purchases inside it."
+    "No, you cannot buy anything in it."
    ],
    [
     "Does it run on a phone?",
-    "Yes, on both phone systems and on a computer, in either orientation."
+    "Yes, on Android, iOS and a desktop, in either direction."
    ]
   ],
   "fr": [
@@ -331,11 +331,11 @@
    ],
    [
     "Le jeu coûte-t-il quelque chose ?",
-    "Non, le champ du magasin ne liste aucun achat."
+    "Non, on n'y achète rien."
    ],
    [
     "Tourne-t-il sur téléphone ?",
-    "Oui, sur les deux systèmes de téléphone et sur ordinateur, dans les deux orientations."
+    "Oui, sous Android, iOS et sur ordinateur, dans les deux sens."
    ]
   ]
  },
