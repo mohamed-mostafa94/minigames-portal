@@ -163,7 +163,7 @@ def main():
                 bad += 1
                 continue
             s = p.read_text(encoding="utf-8")
-            n = len(dict.fromkeys(CARD.findall(s)))
+            n = len(game_slugs(s))
             tpl = heads[cat].get(lang)
             want = render(cat, lang, n, tpl)
             if want is None:
