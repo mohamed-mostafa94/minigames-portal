@@ -38,9 +38,28 @@ def changed_slugs():
     slugs = set()
     for line in out.splitlines():
         m = re.match(r"(?:ar/|fr/)?game/([^/]+)/index\.html$", line)
-        if m:
-            slugs.add(m.group(1))
+        if not m:
+            continue
+        # A page is only "touched" in the sense this gate means when its article text changed.
+        # A commit that rewrites meta tags or the frame on every page does not create a duplicate,
+        # and treating it as if it did stops the whole site on pairs that predate it.
+        if _article_text(line, "origin/main") == _article_text(line, "HEAD"):
+            continue
+        slugs.add(m.group(1))
     return slugs
+
+
+def _article_text(path, rev):
+    """The page's div.article text at a git revision, or None when it cannot be read."""
+    import subprocess
+    out = subprocess.run(["git", "show", "%s:%s" % (rev, path)], cwd=str(ROOT),
+                         capture_output=True, text=True)
+    if out.returncode != 0:
+        return None
+    m = re.search(r'(?s)<div class="article".*?</div>\s*(?:</section>|</main>|</article>)', out.stdout)
+    text = m.group(0) if m else out.stdout
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def _touched_desk_files():
