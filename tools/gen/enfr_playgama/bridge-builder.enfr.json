@@ -1,0 +1,278 @@
+{
+ "slug": "bridge-builder",
+ "name": "Bridge Builder",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Bridge Builder is a physics bridge game: you stretch the parts between two points, pick the material, then press start and let the simulation say whether the vehicle crosses or falls. Four locations, rising difficulty, and hints built into the game.",
+  "fr": "Bridge Builder est un jeu de ponts à physique : on tend les pièces entre deux points, on choisit la matière, puis on lance la simulation pour voir si le véhicule passe ou tombe. Quatre lieux, une difficulté croissante et des indices intégrés au jeu."
+ },
+ "controls": {
+  "en": [
+   "On a computer, drag with the left button to draw the bridge, Space to start the simulation, Z to undo",
+   "A double click with the left button deletes one part of the bridge",
+   "On a phone, a touch screen and buttons on the screen, as the publisher lists them"
+  ],
+  "fr": [
+   "Sur ordinateur, glissez avec le bouton gauche pour dessiner le pont, la barre d'espace lance la simulation et Z annule",
+   "Un double clic au bouton gauche supprime une pièce du pont",
+   "Sur téléphone, un écran tactile et des boutons à l'écran, comme les liste l'éditeur"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Bridge Builder: draw it and let physics judge",
+   "description": "Physics bridge builder: draw the span, choose the material, run the simulation and see if the vehicle crosses. Four locations and hints in game."
+  },
+  "fr": {
+   "title": "Bridge Builder : dessinez et laissez la physique juger",
+   "description": "Simulateur de ponts : dessinez le tablier, choisissez la matière, lancez la simulation et voyez si le véhicule passe. Quatre lieux et des indices."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Bridge Builder is",
+    "p": [
+     "A bridge building game that leans on physics more than on drawing: you stretch parts between two points and then let the simulation judge the result.",
+     "The store files it under puzzle, simulation, skill, construction, physics, logic and three dimensional games.",
+     "Its rating sits at 4.7 from 10579 reviews, and the developer behind it is FPDA."
+    ]
+   },
+   {
+    "h2": "The engineer, not the painter",
+    "p": [
+     "The publisher frames you as a design engineer who has to improvise, and whose first duty is to adapt to the task in front of him.",
+     "The key sentence in the description is that materials differ and that the build has to carry the weight of the vehicle.",
+     "So the question is not what the bridge looks like but whether it holds."
+    ]
+   },
+   {
+    "h2": "What the simulation measures",
+    "p": [
+     "The simulation is not decoration: press start and the vehicle drives onto what you built, and if the bridge falls the vehicle goes with it.",
+     "That keeps the loop short, since you draw, run it, watch the collapse and change one part.",
+     "The description calls this real physics, and the four locations are what keep the question fresh."
+    ]
+   },
+   {
+    "h2": "Four locations",
+    "p": [
+     "Hard levels are spread over four different locations, and the ground under a bridge is part of the problem.",
+     "A span that holds on one site may fail on the next, because what the earth carries is not what a hanging anchor carries.",
+     "Rising difficulty across those four places is what the description promises."
+    ]
+   },
+   {
+    "h2": "The hints",
+    "p": [
+     "A hint system is built into the game, and the description says it helps you develop the skill rather than skip the level.",
+     "That fits a puzzle about construction rather than numbers: someone who does not know where a support belongs needs an example before a figure.",
+     "The hints sit beside the drawing tools instead of replacing them."
+    ]
+   },
+   {
+    "h2": "The tools on a computer",
+    "p": [
+     "Four tools carry the whole game: dragging to draw, the space bar to start, Z to undo, and a double click to delete one part.",
+     "So few tools is deliberate in this genre, because everything is already in your hand and a mistake is repaired a piece at a time rather than with a new level."
+    ]
+   },
+   {
+    "h2": "Touch on a phone",
+    "p": [
+     "On a phone the same tools become a touch screen and on-screen buttons.",
+     "The screen is landscape, which suits a bridge running across the width of the display.",
+     "And Bridge Builder is listed for Android, iOS and desktop."
+    ]
+   },
+   {
+    "h2": "Choosing the material first",
+    "p": [
+     "The description says materials differ, and that is the first decision before any drawing: a cheap piece does not carry what a heavy one carries, and what holds in the air does not hold on the ground.",
+     "The game asks for experiment more than calculation: choose, build, start the simulation, and read the answer in one scene."
+    ]
+   },
+   {
+    "h2": "Collapse is the lesson",
+    "p": [
+     "Every bridge that falls tells you where it let you down: an end, a middle, or an anchor point.",
+     "That is what makes a retry quick to learn from, since you do not restart the level but change the part that broke."
+    ]
+   },
+   {
+    "h2": "Language and purchases",
+    "p": [
+     "English is the one language announced, so the interface is English for every player.",
+     "The store field denies in-game purchases, which means progress comes from the solution rather than from paying past it."
+    ]
+   },
+   {
+    "h2": "Advice for a first build",
+    "p": [
+     "Start with the fewest parts, because a bridge with extra weight is extra load on the anchors.",
+     "Then test before you decorate, since the simulation answers in a second and a change costs less than a new design.",
+     "And when a build fails, look at which piece broke before you look at the shape."
+    ]
+   },
+   {
+    "h2": "Two lines",
+    "p": [
+     "Bridge Builder turns a drawing into a test: the physics decides whether the vehicle crosses, and the material decides what the drawing is allowed to be.",
+     "Four locations, four tools and a hint system keep it a game about improvisation, and it carries no in-game purchases.",
+     "The four tools are few enough to learn in a minute, and the four locations are enough to keep them from solving the same problem twice."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Bridge Builder",
+    "p": [
+     "Un jeu de construction de ponts qui s'appuie sur la physique plus que sur le dessin : on tend des pièces entre deux points et la simulation juge le résultat.",
+     "Le magasin le classe en puzzle, simulation, adresse, construction, physique, logique et jeux en trois dimensions.",
+     "Sa note est de 4.7 sur 10579 avis, et le développeur est FPDA."
+    ]
+   },
+   {
+    "h2": "L'ingénieur, pas le dessinateur",
+    "p": [
+     "L'éditeur vous présente comme un ingénieur de conception obligé d'improviser, dont le premier devoir est de s'adapter à la tâche devant lui.",
+     "La phrase clé de la description dit que les matières diffèrent et que la construction doit porter le poids du véhicule.",
+     "La question n'est donc pas l'allure du pont mais sa tenue."
+    ]
+   },
+   {
+    "h2": "Ce que mesure la simulation",
+    "p": [
+     "La simulation n'est pas un décor : on appuie sur départ et le véhicule s'engage sur ce que vous avez bâti, et si le pont tombe le véhicule tombe avec lui.",
+     "La boucle reste courte, car on dessine, on lance, on regarde l'effondrement et on change une pièce.",
+     "La description parle de physique réelle, et les quatre lieux sont ce qui renouvelle la question."
+    ]
+   },
+   {
+    "h2": "Quatre lieux",
+    "p": [
+     "Les niveaux difficiles se répartissent sur quatre lieux différents, et le sol sous un pont fait partie du problème.",
+     "Une travée qui tient sur un site peut céder sur le suivant, car ce que porte la terre n'est pas ce que porte un ancrage suspendu.",
+     "Une difficulté croissante sur ces quatre endroits est ce que promet la description."
+    ]
+   },
+   {
+    "h2": "Les indices",
+    "p": [
+     "Un système d'indices est intégré au jeu, et la description dit qu'il aide à développer l'adresse plutôt qu'à sauter le niveau.",
+     "Cela convient à un puzzle de construction et non de chiffres : qui ne sait pas où placer un appui a besoin d'un exemple avant d'un nombre.",
+     "Les indices se tiennent à côté des outils de dessin au lieu de les remplacer."
+    ]
+   },
+   {
+    "h2": "Les outils sur ordinateur",
+    "p": [
+     "Quatre outils portent tout le jeu : le glissement pour dessiner, la barre d'espace pour lancer, Z pour annuler et un double clic pour supprimer une pièce.",
+     "Si peu d'outils est voulu dans ce genre, car tout est déjà dans la main et une erreur se répare pièce par pièce plutôt que par un nouveau niveau."
+    ]
+   },
+   {
+    "h2": "Le tactile sur téléphone",
+    "p": [
+     "Sur téléphone, les mêmes outils deviennent un écran tactile et des boutons à l'écran.",
+     "L'écran est en paysage, ce qui convient à un pont qui court sur la largeur de l'affichage.",
+     "Et Bridge Builder est annoncé pour Android, iOS et ordinateur."
+    ]
+   },
+   {
+    "h2": "Choisir la matière d'abord",
+    "p": [
+     "La description dit que les matières diffèrent, et c'est la première décision avant tout dessin : une pièce bon marché ne porte pas ce que porte une pièce lourde, et ce qui tient dans l'air ne tient pas sur le sol.",
+     "Le jeu demande l'expérience plus que le calcul : choisir, bâtir, lancer la simulation et lire la réponse en une scène."
+    ]
+   },
+   {
+    "h2": "L'effondrement est la leçon",
+    "p": [
+     "Chaque pont qui tombe dit où il a cédé : un bout, un milieu ou un ancrage.",
+     "C'est ce qui rend un nouvel essai rapide à apprendre, car on ne reprend pas le niveau mais on change la pièce qui a cassé."
+    ]
+   },
+   {
+    "h2": "La langue et les achats",
+    "p": [
+     "L'anglais est la seule langue annoncée, donc l'interface est en anglais pour tous les joueurs.",
+     "Le champ du magasin nie les achats intégrés, ce qui veut dire que la progression vient de la solution et non d'un paiement."
+    ]
+   },
+   {
+    "h2": "Conseils pour une première construction",
+    "p": [
+     "Commencez avec le moins de pièces possible, car un pont plus lourd charge davantage les ancrages.",
+     "Puis testez avant de décorer, la simulation répondant en une seconde et un changement coûtant moins qu'un nouveau dessin.",
+     "Et quand une construction échoue, regardez la pièce cassée avant la forme."
+    ]
+   },
+   {
+    "h2": "En deux lignes",
+    "p": [
+     "Bridge Builder transforme un dessin en épreuve : la physique décide si le véhicule passe, et la matière décide ce que le dessin a le droit d'être.",
+     "Quatre lieux, quatre outils et un système d'indices en font un jeu d'improvisation, et il ne comporte aucun achat intégré.",
+     "Quatre outils s'apprennent en une minute, et quatre lieux suffisent à les empêcher de résoudre deux fois le même problème."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What kind of game is Bridge Builder?",
+    "A physics bridge simulator, filed under puzzle, simulation and construction."
+   ],
+   [
+    "How many locations are there?",
+    "Four different locations, with levels that grow harder across them."
+   ],
+   [
+    "How do I start the simulation?",
+    "With the space bar on a computer, or the on-screen buttons on a phone."
+   ],
+   [
+    "Can I delete a part?",
+    "Yes, with a double click on the part using the left button."
+   ],
+   [
+    "Does it have in-game purchases?",
+    "No, the store field states there are none."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No, English is the only language announced."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel genre de jeu est Bridge Builder ?",
+    "Un simulateur de ponts à physique, classé en puzzle, simulation et construction."
+   ],
+   [
+    "Combien y a-t-il de lieux ?",
+    "Quatre lieux différents, avec des niveaux de plus en plus durs."
+   ],
+   [
+    "Comment lancer la simulation ?",
+    "Avec la barre d'espace sur ordinateur, ou les boutons à l'écran sur téléphone."
+   ],
+   [
+    "Puis-je supprimer une pièce ?",
+    "Oui, par un double clic sur la pièce avec le bouton gauche."
+   ],
+   [
+    "Comporte-t-il des achats intégrés ?",
+    "Non, le champ du magasin indique qu'il n'y en a aucun."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non, l'anglais est la seule langue annoncée."
+   ]
+  ]
+ },
+ "notes": "Playgama catalogue record for bridge-builder (developer FPDA), rating 4.7 from 10579, landscape, en-US only, hasInAppPurchases false, Android/iOS/Desktop, categories puzzle/simulation/skill/3d/physics/brain/logic/construction."
+}
