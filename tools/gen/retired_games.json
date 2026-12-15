@@ -80,5 +80,10 @@
   "recorded": "2026-12-15",
   "reason": "Already rejected; recorded here so no build or listing can bring it back.",
   "evidence": "No page is published for this slug: /game/, /ar/game/ and /fr/game/ answer 404 and it is absent from sitemap-games.xml after retire_apply."
+ },
+ "meow-captcha": {
+  "date": "2026-12-15",
+  "reason": "Owner decision: store art caricatures a public figure (an orange cat with blond hair and a suit); celebrity likenesses are not allowed on the site.",
+  "evidence": "Never published: no Arabic, English or French page, no sitemap entry and no catalogue row ever existed for this slug; recorded here so intake rejects it if it is offered again."
  }
 }
