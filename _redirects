@@ -124,6 +124,17 @@
 /ar/game/jumperbot* /ar/game/jumper-bot/ 301
 /fr/game/jumperbot* /fr/game/jumper-bot/ 301
 
+# Internal build and prototype trees are not pages of the site (Main, 16 Dec 2026 01:58): they
+# answer a 301 to the home page instead of a 200 with half-built markup. Explicit rules, because a
+# splat in the middle of a path is not supported here.
+/proto/* / 301
+/from-box-games/alnaji/build/* / 301
+/from-box-games/arrowmiz/build/* / 301
+/from-box-games/jawahir/build-v1/* / 301
+/from-box-games/owned-sudoku/build-v1/* / 301
+/from-box-games/snake-classic/build/* / 301
+/test/* / 301
+
 # BEGIN GENERATED RETIRED GAME REDIRECTS
 /game/santa-runner-online* /category/arcade/ 301
 /ar/game/santa-runner-online* /ar/category/arcade/ 301
