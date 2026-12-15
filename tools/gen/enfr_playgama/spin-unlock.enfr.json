@@ -1,0 +1,278 @@
+{
+ "slug": "spin-unlock",
+ "name": "Spin Unlock",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Spin Unlock is a quiet logic puzzle with steel rings and padlocks: turn each ring until every gap sits on a padlock, and every padlock takes exactly one gap.",
+  "fr": "Spin Unlock est un puzzle de logique silencieux avec des anneaux d'acier et des cadenas : tournez chaque anneau jusqu'a ce que chaque ouverture repose sur un cadenas, et chaque cadenas n'en recoit qu'une."
+ },
+ "controls": {
+  "en": [
+   "Click or tap a ring to turn it clockwise, or drag around it to turn it either way",
+   "A right click turns a ring back one step, and pressing and holding marks a ring you are sure of",
+   "The row of buttons holds a bulb for a hint, an arrow to undo, and a circular arrow to restart"
+  ],
+  "fr": [
+   "Cliquez ou touchez un anneau pour le tourner dans le sens horaire, ou glissez autour pour le tourner dans les deux sens",
+   "Un clic droit revient d'un cran, et un appui maintenu marque un anneau dont vous etes sur",
+   "La rangee de boutons contient une ampoule pour l'indice, une fleche pour annuler et une fleche circulaire pour recommencer"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Spin Unlock",
+   "description": "A calm logic puzzle: turn steel rings until every gap rests on a padlock, across forty levels, four chapters and a daily vault. No timers, no game over."
+  },
+  "fr": {
+   "title": "Spin Unlock",
+   "description": "Puzzle de logique paisible : tournez les anneaux jusqu'a ce que chaque ouverture repose sur un cadenas, sur quarante niveaux et quatre chapitres."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Spin Unlock is",
+    "p": [
+     "A puzzle of steel rings and padlocks, played slowly. Each ring has a gap, each padlock needs a gap, and turning the rings is the only action available.",
+     "The catalogue files it under puzzle, tagged for logic, brain and relaxation.",
+     "That is also why the game travels well: nothing on the board needs translating, and the rule can be shown in one picture."
+    ]
+   },
+   {
+    "h2": "The rule that makes it a puzzle",
+    "p": [
+     "Every gap has to end up on a padlock, and no padlock can take two gaps.",
+     "That single constraint is enough to make the board solvable by reasoning: when a padlock already carries a gap, every other gap pointing at it is wrong."
+    ]
+   },
+   {
+    "h2": "No clock, no failure",
+    "p": [
+     "There is no timer and no game over, and the board waits as long as you need.",
+     "The whole pressure comes from the puzzle, which is why the game is described as calm rather than easy."
+    ]
+   },
+   {
+    "h2": "Forty levels, four chapters",
+    "p": [
+     "The levels are grouped into First Locks, Bent Rings, Straight Through and Three Ways, and each chapter brings a new ring shape.",
+     "The shapes matter because a bent ring changes which gaps can ever reach which padlock, so the same reasoning has to be reapplied rather than repeated."
+    ]
+   },
+   {
+    "h2": "The Master Vault",
+    "p": [
+     "After the chapters comes the Master Vault, which goes on without end.",
+     "That is the part of the game built for the player who has stopped needing the tutorial and wants boards generated for the rule alone."
+    ]
+   },
+   {
+    "h2": "The Daily Vault",
+    "p": [
+     "A new board arrives each day, and a streak counts the days you came back for it.",
+     "The daily is the only part of the game that asks for a habit, and it asks gently: one board, and the streak is either kept or not."
+    ]
+   },
+   {
+    "h2": "Rocco",
+    "p": [
+     "Rocco, the raccoon locksmith's apprentice, shows the rules as you play rather than in a separate tutorial.",
+     "He is the reason the first boards teach without a wall of text, which matters in a puzzle whose rule fits in one sentence but takes a while to trust."
+    ]
+   },
+   {
+    "h2": "The vault rooms",
+    "p": [
+     "Treasures hide behind safe doors in five rooms: the Workshop, the Old Bank, the Museum, the Royal Treasury and the Master Vault.",
+     "Completing a full treasure set unlocks a rare ring metal, so the collecting runs alongside the solving rather than instead of it."
+    ]
+   },
+   {
+    "h2": "Marks, undo and hints",
+    "p": [
+     "You can mark a ring you are certain about, and the mark stays until you hold it again.",
+     "Undo and restart sit beside it, and a hint shows the next ring you can work out on your own, which keeps the answer a step away rather than a solution."
+    ]
+   },
+   {
+    "h2": "The finishes",
+    "p": [
+     "Nine ring finishes and three table looks are unlocked as you go.",
+     "They change how the board is dressed and nothing about the logic, which makes them a reward for finishing rather than a tool for finishing."
+    ]
+   },
+   {
+    "h2": "A first board",
+    "p": [
+     "Find the padlock with only one gap that can reach it and work outward from there, because that padlock decides its ring for you.",
+     "Do not turn a ring twice to see what happens. The board rewards reading, and a random turn costs more than a minute of looking."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes a puzzle with a single clean rule and no clock, and who enjoys a board that can be reasoned to the end.",
+     "It does not suit a player after speed, reflexes or a story, since the game offers one idea and repeats it with new shapes."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Rings, gaps and padlocks: one constraint, forty levels and an endless vault after them.",
+     "A daily board keeps a streak, marks and undo keep your reasoning tidy, and a hint points at the next ring instead of solving it."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Spin Unlock",
+    "p": [
+     "Un puzzle d'anneaux d'acier et de cadenas, joue lentement. Chaque anneau a une ouverture, chaque cadenas en demande une, et tourner les anneaux est la seule action disponible.",
+     "Le catalogue le classe en puzzle, avec des etiquettes de logique, de reflexion et de detente.",
+     "C'est aussi pourquoi le jeu voyage bien : rien sur le plateau n'a besoin d'etre traduit, et la regle tient dans une image."
+    ]
+   },
+   {
+    "h2": "La regle qui en fait une enigme",
+    "p": [
+     "Chaque ouverture doit finir sur un cadenas, et aucun cadenas ne peut en recevoir deux.",
+     "Cette seule contrainte suffit a rendre le plateau resolvable par raisonnement : quand un cadenas porte deja une ouverture, toute autre ouverture pointee vers lui est fausse."
+    ]
+   },
+   {
+    "h2": "Ni chrono ni echec",
+    "p": [
+     "Il n'y a ni minuterie ni fin de partie, et le plateau attend aussi longtemps qu'il le faut.",
+     "Toute la pression vient de l'enigme, et c'est pourquoi le jeu est dit paisible plutot que facile."
+    ]
+   },
+   {
+    "h2": "Quarante niveaux, quatre chapitres",
+    "p": [
+     "Les niveaux se groupent en Premiers cadenas, Anneaux courbes, Traversee droite et Trois voies, et chaque chapitre apporte une forme d'anneau nouvelle.",
+     "Les formes comptent parce qu'un anneau courbe change les ouvertures qui peuvent atteindre un cadenas : le meme raisonnement s'applique autrement au lieu de se repeter."
+    ]
+   },
+   {
+    "h2": "Le coffre maitre",
+    "p": [
+     "Apres les chapitres vient le Coffre maitre, qui continue sans fin.",
+     "C'est la partie faite pour qui n'a plus besoin du didacticiel et veut des plateaux construits sur la regle seule."
+    ]
+   },
+   {
+    "h2": "Le coffre du jour",
+    "p": [
+     "Un nouveau plateau arrive chaque jour, et une serie compte les jours ou vous etes revenu.",
+     "Le quotidien est la seule partie du jeu qui demande une habitude, et il la demande doucement : un plateau, et la serie tient ou tombe."
+    ]
+   },
+   {
+    "h2": "Rocco",
+    "p": [
+     "Rocco, l'apprenti serrurier raton laveur, montre les regles pendant le jeu plutot que dans un didacticiel separe.",
+     "C'est grace a lui que les premiers plateaux enseignent sans mur de texte, ce qui compte pour une regle qui tient en une phrase mais met du temps a etre crue."
+    ]
+   },
+   {
+    "h2": "Les salles du coffre",
+    "p": [
+     "Des tresors se cachent derriere des portes blindees dans cinq salles : l'Atelier, la Vieille Banque, le Musee, le Tresor royal et le Coffre maitre.",
+     "Une serie de tresors complete debloque un metal d'anneau rare, donc la collection accompagne la resolution au lieu de la remplacer."
+    ]
+   },
+   {
+    "h2": "Marques, annulation et indices",
+    "p": [
+     "On peut marquer un anneau dont on est certain, et la marque reste jusqu'a un nouvel appui.",
+     "L'annulation et le redemarrage sont a cote, et un indice montre le prochain anneau que vous pouvez deduire seul, ce qui garde la reponse a un pas plutot qu'a portee."
+    ]
+   },
+   {
+    "h2": "Les finitions",
+    "p": [
+     "Neuf finitions d'anneau et trois habillages de table se debloquent au fil du jeu.",
+     "Ils changent l'aspect du plateau et rien de la logique, ce qui en fait une recompense pour avoir fini plutot qu'un outil pour finir."
+    ]
+   },
+   {
+    "h2": "Un premier plateau",
+    "p": [
+     "Cherchez le cadenas qu'une seule ouverture peut atteindre et travaillez vers l'exterieur, car ce cadenas decide de son anneau a votre place.",
+     "Ne tournez pas un anneau deux fois pour voir : le plateau recompense la lecture, et un geste au hasard coute plus qu'une minute d'observation."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui aime une enigme a regle unique et sans chrono, et qui prend plaisir a un plateau menable jusqu'au bout par le raisonnement.",
+     "Pas a qui cherche de la vitesse, des reflexes ou une histoire, car le jeu offre une idee et la repete avec de nouvelles formes."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Anneaux, ouvertures et cadenas : une contrainte, quarante niveaux et un coffre sans fin derriere eux.",
+     "Un plateau quotidien tient une serie, les marques et l'annulation gardent le raisonnement en ordre, et un indice designe le prochain anneau au lieu de le resoudre."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What is the rule?",
+    "Turn the rings so every gap rests on a padlock, and no padlock carries more than one gap."
+   ],
+   [
+    "How many levels are there?",
+    "Forty across four chapters, then an endless Master Vault."
+   ],
+   [
+    "Is there a timer?",
+    "No, and there is no game over either: the board waits as long as you need."
+   ],
+   [
+    "What is the Daily Vault?",
+    "A new board each day, with a streak that counts the days you returned."
+   ],
+   [
+    "What do the marks do?",
+    "They flag a ring you are sure of, and stay until you hold the ring again."
+   ],
+   [
+    "What does a hint show?",
+    "The next ring you can work out yourself, rather than the finished board."
+   ]
+  ],
+  "fr": [
+   [
+    "Quelle est la regle ?",
+    "Tournez les anneaux pour que chaque ouverture repose sur un cadenas, sans qu'un cadenas en recoive deux."
+   ],
+   [
+    "Combien de niveaux ?",
+    "Quarante sur quatre chapitres, puis un Coffre maitre sans fin."
+   ],
+   [
+    "Y a-t-il un chronometre ?",
+    "Non, et il n'y a pas d'echec non plus : le plateau attend aussi longtemps qu'il le faut."
+   ],
+   [
+    "Qu'est-ce que le coffre du jour ?",
+    "Un plateau nouveau chaque jour, avec une serie qui compte les retours."
+   ],
+   [
+    "A quoi servent les marques ?",
+    "Elles signalent un anneau dont vous etes sur, et restent jusqu'a un nouvel appui."
+   ],
+   [
+    "Que montre un indice ?",
+    "Le prochain anneau que vous pouvez deduire, et non le plateau termine."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for spin-unlock, built from the GameMonetize feed record: calm logic puzzle with steel rings and padlocks, every gap on a padlock and one gap per padlock, single solution by reasoning, no timers and no game over, 40 levels in four chapters (First Locks, Bent Rings, Straight Through, Three Ways) then an endless Master Vault, level path plus a Daily Vault with a streak, Rocco the raccoon locksmith's apprentice teaches the rules, treasures behind safe doors in five vault rooms (Workshop, Old Bank, Museum, Royal Treasury, Master Vault), a full treasure set unlocks a rare ring metal, hints show the next ring, undo, restart, marks, 9 ring finishes and 3 table looks, progress saved. The feed carries no language list and no in-app purchase flag, so neither appears on the page. Thumb checked: raccoon and a ring board, no people."
+}
