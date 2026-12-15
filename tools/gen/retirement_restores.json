@@ -13,5 +13,10 @@
   "reason": "Retired on the ground that the game is gone from Playgama (API 404). It is a GameMonetize game, not a Playgama one, so the 404 proves nothing; GameMonetize lists it and its download link answers 200.",
   "authorized": "main, 2026-12-15 10:18 - the content agent showed the retirement ground was wrong; bring both back to the build",
   "evidence": "Main's message 10:18: the content agent confirmed both games are in the GameMonetize feed and the links answer 200. Page not built yet: sources must be re-sent by the desks."
+ },
+ "roll-rush-ice-cream-tycoon": {
+  "reason": "Mohamed brought the game back himself at 18:01 on 15 December 2026, and the decision covers this game only. The general rule (a woman in a game's own art takes the game off) stays as it is for every other game.",
+  "authorized": "Mohamed, relayed by Main, 2026-12-15 18:01",
+  "evidence": "restored_games.json carries the date and the authority; the three pages are rebuilt, the catalogue entry is back, and the game's own art is the icon in the rails"
  }
 }
