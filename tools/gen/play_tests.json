@@ -471,6 +471,11 @@
    "date": "2026-12-15",
    "batch": "Playgama 9, second pass",
    "note": "Playgama serves a pre-roll ad (placement=interstitial_preroll) on every game page before the game itself, and the ad's cover can belong to a different game. A screenshot of a splash is not evidence of which game a page serves: click the site's Let's Play, then Close ad / Close Ad x, and only then read the game's own screen. Read the ad's DOM too - the PLAY NOW element is a link to ssp.playgama.com/v1/event/click with placement=interstitial_preroll and runtime_game_hru=<slug>, which names the page the ad was served on. On 15 Dec 2026 this mistake put crown-guard into noindex_hold as a wrong game; the page in fact served Crown Guard after the ad was closed, and the hold was reverted (345c22b1)."
+  },
+  {
+   "date": "2026-12-15",
+   "batch": "GamePix, click rule",
+   "note": "GamePix games must be clicked on the element, never at coordinates. On fail-run-online the gate button 'OK, PLAY NOW!' ignored a click-at at its pixel, a DOM .click() and dispatched pointer/mouse events; a real click on the element's own ref (the accessibility-tree button) cleared it and the game's screen loaded. Coordinates and synthetic events are not trusted input inside the GamePix frame, so a 'the button does not respond' reading on a GamePix page is a wrong input method until the element itself has been clicked by ref."
   }
  ]
 }
