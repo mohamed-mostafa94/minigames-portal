@@ -225,6 +225,7 @@
   "date": "2026-12-15",
   "reason": "The game's own art is an avatar grid, and three of the nine avatars are women: one with a blonde bob, make-up and red lips; one female face with a pink bow and lipstick; one with long brown hair and lipstick. They are the same image on the live page's play card (assets/shots/avatar-maker-1-v1.webp) and its og:image (assets/og/avatar-maker.jpg).",
   "authorized": "main, 2026-12-15 09:10 - Mohamed's standing rule: no women in any image or video on the site, and a game with a girl in it comes off whole",
-  "evidence": "evidence: pixels read 15 Dec 2026 - the three female avatars are visible in both the shot and the og image; the page was live (published 2026-12-11T05:22Z) before retirement."
+  "evidence": "evidence: pixels read 15 Dec 2026 - the three female avatars are visible in both the shot and the og image; the page was live (published 2026-12-11T05:22Z) before retirement.",
+  "source": "banned list: women in images (standing rule)"
  }
 }
