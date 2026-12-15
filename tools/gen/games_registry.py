@@ -40,14 +40,45 @@ def load(path, default):
         return default
 
 
-def _held(slug):
+def _blocked(slug):
+    """(True, reason) when exclusions.py refuses this slug - held by name, or a refused theme.
+
+    exclusions.py says it is read by the build, publish_ready and games_registry so no path can
+    publish one. This used to test the by-name holds only, so a refused theme (a Christmas game)
+    came out of a rebuild as published.
+    """
     import exclusions
-    return exclusions.blocked(slug)[0]
+    return exclusions.blocked(slug)
+
+
+def _held(slug):
+    return _blocked(slug)[0]
+
+
+def _prior():
+    """The statuses a person set, read from both files.
+
+    games-registry.json is the generated file, but registry.json is the copy people read and
+    edit on the site. A rebuild used to read only the first one, so a status set in the second
+    (removed, rejected) was silently lost and the game went back to published. A status a
+    person set wins whichever file carries it.
+    """
+    prior = {g["slug"]: g for g in (load(REG, {"games": []}).get("games") or [])}
+    for g in (load(ROOT / "registry.json", {"games": []}).get("games") or []):
+        slug = g.get("slug")
+        if not slug:
+            continue
+        keep = g.get("status") in ("rejected", "removed", "suspended") or g.get("manual")
+        if keep and (slug not in prior or not (prior[slug].get("manual"))):
+            merged = dict(prior.get(slug) or {})
+            merged.update({k: v for k, v in g.items() if v not in (None, "")})
+            prior[slug] = merged
+    return prior
 
 
 def main():
     report_only = "--report" in sys.argv
-    prior = {g["slug"]: g for g in (load(REG, {"games": []}).get("games") or [])}
+    prior = _prior()
     catalogue = load(ROOT / "tools" / "gen" / "catalogue.json", {"games": []})["games"]
     retired = load(ROOT / "tools" / "gen" / "retired_games.json", {})
     cands = load(CANDS, [])
@@ -64,15 +95,21 @@ def main():
             # everything else a catalogue game has is published by definition, its page exists.
             # A slug a person held back (noindex_hold.json) is never published by a rebuild: the
             # page stays noindex and the field has to say the same thing.
-            "status": ("available" if _held(slug) else
-                       old.get("status") if old.get("status") == "rejected"
+            # A slug exclusions.py refuses is never published by a rebuild. When its page already
+            # exists in the tree it is still a live page (noindex, but live), and the row says so
+            # with the reason attached; when there is no page the status is rejected, so no writer
+            # is sent to write a game the filter refuses.
+            "status": ("published" if _blocked(slug)[0] and (ROOT / "game" / slug / "index.html").exists()
+                       else "rejected" if _blocked(slug)[0]
+                       else old.get("status") if old.get("status") in ("rejected", "removed")
                        or (old.get("manual") and old.get("status")) else "published"),
             "assigned_to": old.get("assigned_to"),
             "tested_at": old.get("tested_at"),
             "tested_by": old.get("tested_by"),
             "input": old.get("input"),
             "published_at": old.get("published_at"),
-            "reason": old.get("reason") if old.get("status") == "rejected" else None,
+            "reason": (_blocked(slug)[1] if _blocked(slug)[0]
+                       else old.get("reason") if old.get("status") in ("rejected", "removed") else None),
             "note": old.get("note"),
             "source": old.get("source") or "gamemonetize",
         }
@@ -82,7 +119,7 @@ def main():
             "slug": slug,
             "title": old.get("title"),
             "category": old.get("category"),
-            "status": "rejected",
+            "status": "removed" if old.get("status") == "removed" else "rejected",
             "assigned_to": None,
             "tested_at": old.get("tested_at"),
             "tested_by": old.get("tested_by"),
