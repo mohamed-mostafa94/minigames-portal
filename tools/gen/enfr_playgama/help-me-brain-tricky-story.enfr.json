@@ -1,278 +1,278 @@
 {
- "slug": "help-me-brain-tricky-story",
- "name": "Help Me: Brain Tricky Story",
- "publisher": "GameMonetize",
- "category": "Puzzle",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Help Me: Brain Tricky Story is a brain teaser told in silly cartoons: stick-figure characters keep landing in small awkward troubles, and the only way out is the trick you find in the scene.",
-  "fr": "Help Me: Brain Tricky Story est un casse-tete raconte en dessins absurdes : des personnages en batonnets tombent sans cesse dans de petits ennuis, et la seule sortie est l'astuce que vous trouvez dans la scene."
- },
- "controls": {
-  "en": [
-   "Click the scene to zoom in, then click the objects to interact with them",
-   "Click and drag an object to move it; on a phone, tap to zoom and drag with a finger",
-   "Buttons along the screen cover pause, sound, music, the level menu, the home screen, a hint and a skip"
-  ],
-  "fr": [
-   "Cliquez la scene pour zoomer, puis cliquez les objets pour interagir",
-   "Cliquez et glissez un objet pour le deplacer ; sur telephone, touchez pour zoomer et glissez au doigt",
-   "Les boutons a l'ecran couvrent la pause, le son, la musique, le menu des niveaux, l'accueil, un indice et un passage"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Help Me: thirty-one cartoon tricks",
-   "description": "A cartoon brain teaser: thirty-one hand-drawn scenes, each with one silly trouble and one trick to find, by zooming in and dragging what you find."
+  "slug": "help-me-brain-tricky-story",
+  "name": "Help Me: Brain Tricky Story",
+  "publisher": "GameMonetize",
+  "category": "Puzzle",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Help Me: Brain Tricky Story is a brain teaser told in silly cartoons: stick-figure characters keep landing in small awkward troubles, and the only way out is the trick you find in the scene.",
+    "fr": "Help Me: Brain Tricky Story est un casse-tete raconte en dessins absurdes : des personnages en batonnets tombent sans cesse dans de petits ennuis, et la seule sortie est l'astuce que vous trouvez dans la scene."
   },
-  "fr": {
-   "title": "Help Me : trente et une astuces dessinées",
-   "description": "Casse-tête cartoon : trente et une scènes dessinées, chacune avec un petit ennui et une astuce à trouver en zoomant et en déplaçant les objets."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Help Me is",
-    "p": [
-     "A puzzle game made of small comic disasters. Each scene puts a stick-figure character in a fix, and the fix is never the obvious one.",
-     "The catalogue files it under puzzle, tagged for logic, brain teasers and cartoon humour."
+  "controls": {
+    "en": [
+      "Click the scene to zoom in, then click the objects to interact with them",
+      "Click and drag an object to move it; on a phone, tap to zoom and drag with a finger",
+      "Buttons along the screen cover pause, sound, music, the level menu, the home screen, a hint and a skip"
+    ],
+    "fr": [
+      "Cliquez la scene pour zoomer, puis cliquez les objets pour interagir",
+      "Cliquez et glissez un objet pour le deplacer ; sur telephone, touchez pour zoomer et glissez au doigt",
+      "Les boutons a l'ecran couvrent la pause, le son, la musique, le menu des niveaux, l'accueil, un indice et un passage"
     ]
-   },
-   {
-    "h2": "Thirty-one hand-drawn scenes",
-    "p": [
-     "There are thirty-one short levels, each drawn by hand with its own situation.",
-     "The publisher's examples set the tone: picking caterpillars out of a lunch box with chopsticks, or freeing a dog that has sat on a sea urchin."
+  },
+  "meta": {
+    "en": {
+      "title": "Help Me: thirty-one cartoon tricks",
+      "description": "A cartoon brain teaser: thirty-one hand-drawn scenes, each with one silly trouble and one trick to find, by zooming in and dragging what you find."
+    },
+    "fr": {
+      "title": "Help Me : trente et une astuces dessinées",
+      "description": "Casse-tête cartoon : trente et une scènes dessinées, chacune avec un petit ennui et une astuce à trouver en zoomant et en déplaçant les objets."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Help Me is",
+        "p": [
+          "A puzzle game made of small comic disasters. Each scene puts a stick-figure character in a fix, and the fix is never the obvious one.",
+          "It is filed under puzzle, tagged for logic, brain teasers and cartoon humour."
+        ]
+      },
+      {
+        "h2": "Thirty-one hand-drawn scenes",
+        "p": [
+          "There are thirty-one short levels, each drawn by hand with its own situation.",
+          "The publisher's examples set the tone: picking caterpillars out of a lunch box with chopsticks, or freeing a dog that has sat on a sea urchin."
+        ]
+      },
+      {
+        "h2": "Zoom first, then touch",
+        "p": [
+          "A click on the scene takes you closer, and the closer view is where the trick usually sits.",
+          "That order matters. Most scenes look solved at full size and only give themselves up once you are near enough to see what is behind something else."
+        ]
+      },
+      {
+        "h2": "Dragging is the answer",
+        "p": [
+          "Objects can be grabbed and moved, and moving the right one is how the trouble ends.",
+          "So the game is a search for the movable thing rather than a search for a button: what looks like scenery is often the piece you need."
+        ]
+      },
+      {
+        "h2": "Physics and water",
+        "p": [
+          "Some scenes lean on physics and on flowing water, which means the answer can be a direction rather than an object.",
+          "In those levels the trick is to change where something falls or where water runs, and the scene does the rest once you have set it up."
+        ]
+      },
+      {
+        "h2": "One idea per level",
+        "p": [
+          "Each level hides a different idea, and the publisher's own advice is to think outside the box.",
+          "That is what keeps thirty-one small scenes from feeling like one scene repeated: the joke is new each time, even when the drawing style is identical."
+        ]
+      },
+      {
+        "h2": "The cast",
+        "p": [
+          "The characters are goofy stick figures, joined by a grumpy sheep, a sad dog, an angry bee and other friends.",
+          "None of them speaks in paragraphs, so the humour is carried by the drawing and by what happens when your idea works.",
+          "The cast does the work a narrator would do elsewhere: you can tell the trouble from the drawing before you have found the trick."
+        ]
+      },
+      {
+        "h2": "Modes and the level menu",
+        "p": [
+          "The stories can be played in order, or any unlocked level can be replayed from the menu.",
+          "That second route matters for a puzzle game: a scene you failed is worth returning to once the idea has had time to settle."
+        ]
+      },
+      {
+        "h2": "Hint and skip",
+        "p": [
+          "A short ad shows a hint, and a short ad also skips a level that will not give way.",
+          "Both are offered rather than pushed, so a scene can be worked at until the trick appears without the game charging you anything for patience."
+        ]
+      },
+      {
+        "h2": "Controls",
+        "p": [
+          "Zoom is a click or a tap, interaction is a click on the object, and moving is a drag with the mouse or the finger.",
+          "The row of buttons handles the rest: pause, sound, music, level menu, home, hint and skip."
+        ]
+      },
+      {
+        "h2": "A first scene",
+        "p": [
+          "Zoom in before touching anything, then name what is odd: the answer is usually the object that does not belong where it sits.",
+          "If a scene has water or a slope in it, look at the direction of the flow before you look at the character."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits anyone who likes a puzzle that takes a minute and a laugh, and who does not mind being fooled by a drawing.",
+          "It does not suit a player after long sessions or a logic system to master, because each scene stands alone and teaches nothing about the next."
+        ]
+      },
+      {
+        "h2": "The short version",
+        "p": [
+          "Thirty-one hand-drawn troubles, one trick each, found by zooming in and dragging the right object.",
+          "A hint or a skip is a short ad away, progress saves itself, and the sheep, the dog and the bee are all part of the joke."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Help Me",
+        "p": [
+          "Un jeu d'enigmes fait de petits desastres comiques. Chaque scene met un personnage en batonnet dans une situation, et la solution n'est jamais l'evidence.",
+          "Il est classé en puzzle, avec des étiquettes de logique, de casse-tête et d'humour cartoon."
+        ]
+      },
+      {
+        "h2": "Trente et une scenes dessinees",
+        "p": [
+          "Il y a trente et un niveaux courts, chacun dessine a la main avec sa propre situation.",
+          "Les exemples de l'editeur donnent le ton : sortir des chenilles d'une boite a repas avec des baguettes, ou liberer un chien assis sur un oursin."
+        ]
+      },
+      {
+        "h2": "Zoomer d'abord, toucher ensuite",
+        "p": [
+          "Un clic sur la scene rapproche, et c'est souvent la vue de pres qui contient l'astuce.",
+          "L'ordre compte. La plupart des scenes semblent resolues de loin et ne se livrent qu'une fois assez proche pour voir ce qui se cache derriere autre chose."
+        ]
+      },
+      {
+        "h2": "Le glissement est la reponse",
+        "p": [
+          "Les objets se prennent et se deplacent, et deplacer le bon termine l'ennui.",
+          "Le jeu est donc une recherche de l'objet mobile plutot qu'une recherche de bouton : ce qui ressemble a du decor est souvent la piece qu'il faut."
+        ]
+      },
+      {
+        "h2": "Physique et eau",
+        "p": [
+          "Certaines scenes reposent sur la physique et sur l'eau qui coule, ce qui veut dire que la reponse peut etre une direction plutot qu'un objet.",
+          "Dans ces niveaux, l'astuce est de changer ou quelque chose tombe ou ou l'eau passe, et la scene fait le reste une fois le decor pose."
+        ]
+      },
+      {
+        "h2": "Une idee par niveau",
+        "p": [
+          "Chaque niveau cache une idee differente, et l'editeur conseille lui-meme de sortir du cadre.",
+          "C'est ce qui empeche trente et une petites scenes de ressembler a une seule repetee : la plaisanterie est neuve a chaque fois, meme quand le trait est identique."
+        ]
+      },
+      {
+        "h2": "Les personnages",
+        "p": [
+          "Ce sont des bonshommes en batonnets, rejoints par un mouton grognon, un chien triste, une abeille en colere et d'autres amis.",
+          "Aucun ne parle par paragraphes, donc l'humour passe par le dessin et par ce qui arrive quand votre idee fonctionne.",
+          "Le casting fait le travail qu'un narrateur ferait ailleurs : on lit l'ennui dans le dessin avant d'avoir trouve l'astuce."
+        ]
+      },
+      {
+        "h2": "Modes et menu des niveaux",
+        "p": [
+          "Les histoires se jouent dans l'ordre, ou tout niveau debloque se rejoue depuis le menu.",
+          "Cette seconde route compte dans un jeu d'enigmes : une scene ratee merite un retour une fois l'idee decantee."
+        ]
+      },
+      {
+        "h2": "Indice et passage",
+        "p": [
+          "Une courte publicite affiche un indice, et une autre fait passer un niveau qui ne cede pas.",
+          "Les deux sont proposes sans etre imposes, donc une scene peut etre travaillee jusqu'a ce que l'astuce apparaisse, sans que le jeu facture la patience."
+        ]
+      },
+      {
+        "h2": "Commandes",
+        "p": [
+          "Le zoom est un clic ou un appui, l'interaction un clic sur l'objet, et le deplacement un glissement a la souris ou au doigt.",
+          "La rangee de boutons s'occupe du reste : pause, son, musique, menu des niveaux, accueil, indice et passage."
+        ]
+      },
+      {
+        "h2": "Une premiere scene",
+        "p": [
+          "Zoomez avant de toucher quoi que ce soit, puis nommez ce qui cloche : la reponse est souvent l'objet qui n'est pas a sa place.",
+          "Si la scene contient de l'eau ou une pente, regardez le sens du courant avant de regarder le personnage."
+        ]
+      },
+      {
+        "h2": "A qui cela convient",
+        "p": [
+          "A qui aime une enigme qui prend une minute et fait rire, et que se laisser tromper par un dessin ne derange pas.",
+          "Pas a qui cherche de longues seances ou un systeme logique a maitriser, car chaque scene est autonome et n'apprend rien de la suivante."
+        ]
+      },
+      {
+        "h2": "La version courte",
+        "p": [
+          "Trente et un ennuis dessines a la main, une astuce chacun, trouvee en zoomant et en deplacant le bon objet.",
+          "Un indice ou un passage est a une courte publicite, la progression se sauvegarde seule, et le mouton, le chien et l'abeille font partie de la plaisanterie."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Zoom first, then touch",
-    "p": [
-     "A click on the scene takes you closer, and the closer view is where the trick usually sits.",
-     "That order matters. Most scenes look solved at full size and only give themselves up once you are near enough to see what is behind something else."
+  },
+  "faq": {
+    "en": [
+      [
+        "How many levels are there?",
+        "Thirty-one short scenes, each hand-drawn with its own situation."
+      ],
+      [
+        "How do I solve a scene?",
+        "Zoom in, find the object that does not belong, and drag it where it has to go."
+      ],
+      [
+        "Do any levels use physics?",
+        "Yes, some rely on physics and on flowing water, so the answer can be a direction."
+      ],
+      [
+        "Can I replay a level?",
+        "Yes, any unlocked level can be replayed from the level menu."
+      ],
+      [
+        "What happens if I am stuck?",
+        "A short ad shows a hint, and another short ad skips the level."
+      ],
+      [
+        "Does it save my progress?",
+        "Yes, the game saves automatically."
+      ]
+    ],
+    "fr": [
+      [
+        "Combien de niveaux ?",
+        "Trente et une scenes courtes, chacune dessinee a la main avec sa situation."
+      ],
+      [
+        "Comment resoudre une scene ?",
+        "Zoomez, trouvez l'objet qui n'est pas a sa place et glissez-le ou il doit aller."
+      ],
+      [
+        "Certains niveaux utilisent-ils la physique ?",
+        "Oui, certains reposent sur la physique et sur l'eau qui coule, donc la reponse peut etre une direction."
+      ],
+      [
+        "Peut-on rejouer un niveau ?",
+        "Oui, tout niveau debloque se rejoue depuis le menu des niveaux."
+      ],
+      [
+        "Que faire si je bloque ?",
+        "Une courte publicite affiche un indice, et une autre fait passer le niveau."
+      ],
+      [
+        "La progression est-elle sauvegardee ?",
+        "Oui, le jeu sauvegarde automatiquement."
+      ]
     ]
-   },
-   {
-    "h2": "Dragging is the answer",
-    "p": [
-     "Objects can be grabbed and moved, and moving the right one is how the trouble ends.",
-     "So the game is a search for the movable thing rather than a search for a button: what looks like scenery is often the piece you need."
-    ]
-   },
-   {
-    "h2": "Physics and water",
-    "p": [
-     "Some scenes lean on physics and on flowing water, which means the answer can be a direction rather than an object.",
-     "In those levels the trick is to change where something falls or where water runs, and the scene does the rest once you have set it up."
-    ]
-   },
-   {
-    "h2": "One idea per level",
-    "p": [
-     "Each level hides a different idea, and the publisher's own advice is to think outside the box.",
-     "That is what keeps thirty-one small scenes from feeling like one scene repeated: the joke is new each time, even when the drawing style is identical."
-    ]
-   },
-   {
-    "h2": "The cast",
-    "p": [
-     "The characters are goofy stick figures, joined by a grumpy sheep, a sad dog, an angry bee and other friends.",
-     "None of them speaks in paragraphs, so the humour is carried by the drawing and by what happens when your idea works.",
-     "The cast does the work a narrator would do elsewhere: you can tell the trouble from the drawing before you have found the trick."
-    ]
-   },
-   {
-    "h2": "Modes and the level menu",
-    "p": [
-     "The stories can be played in order, or any unlocked level can be replayed from the menu.",
-     "That second route matters for a puzzle game: a scene you failed is worth returning to once the idea has had time to settle."
-    ]
-   },
-   {
-    "h2": "Hint and skip",
-    "p": [
-     "A short ad shows a hint, and a short ad also skips a level that will not give way.",
-     "Both are offered rather than pushed, so a scene can be worked at until the trick appears without the game charging you anything for patience."
-    ]
-   },
-   {
-    "h2": "Controls",
-    "p": [
-     "Zoom is a click or a tap, interaction is a click on the object, and moving is a drag with the mouse or the finger.",
-     "The row of buttons handles the rest: pause, sound, music, level menu, home, hint and skip."
-    ]
-   },
-   {
-    "h2": "A first scene",
-    "p": [
-     "Zoom in before touching anything, then name what is odd: the answer is usually the object that does not belong where it sits.",
-     "If a scene has water or a slope in it, look at the direction of the flow before you look at the character."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "It suits anyone who likes a puzzle that takes a minute and a laugh, and who does not mind being fooled by a drawing.",
-     "It does not suit a player after long sessions or a logic system to master, because each scene stands alone and teaches nothing about the next."
-    ]
-   },
-   {
-    "h2": "The short version",
-    "p": [
-     "Thirty-one hand-drawn troubles, one trick each, found by zooming in and dragging the right object.",
-     "A hint or a skip is a short ad away, progress saves itself, and the sheep, the dog and the bee are all part of the joke."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Help Me",
-    "p": [
-     "Un jeu d'enigmes fait de petits desastres comiques. Chaque scene met un personnage en batonnet dans une situation, et la solution n'est jamais l'evidence.",
-     "Le catalogue le classe en puzzle, avec des etiquettes de logique, de casse-tete et d'humour cartoon."
-    ]
-   },
-   {
-    "h2": "Trente et une scenes dessinees",
-    "p": [
-     "Il y a trente et un niveaux courts, chacun dessine a la main avec sa propre situation.",
-     "Les exemples de l'editeur donnent le ton : sortir des chenilles d'une boite a repas avec des baguettes, ou liberer un chien assis sur un oursin."
-    ]
-   },
-   {
-    "h2": "Zoomer d'abord, toucher ensuite",
-    "p": [
-     "Un clic sur la scene rapproche, et c'est souvent la vue de pres qui contient l'astuce.",
-     "L'ordre compte. La plupart des scenes semblent resolues de loin et ne se livrent qu'une fois assez proche pour voir ce qui se cache derriere autre chose."
-    ]
-   },
-   {
-    "h2": "Le glissement est la reponse",
-    "p": [
-     "Les objets se prennent et se deplacent, et deplacer le bon termine l'ennui.",
-     "Le jeu est donc une recherche de l'objet mobile plutot qu'une recherche de bouton : ce qui ressemble a du decor est souvent la piece qu'il faut."
-    ]
-   },
-   {
-    "h2": "Physique et eau",
-    "p": [
-     "Certaines scenes reposent sur la physique et sur l'eau qui coule, ce qui veut dire que la reponse peut etre une direction plutot qu'un objet.",
-     "Dans ces niveaux, l'astuce est de changer ou quelque chose tombe ou ou l'eau passe, et la scene fait le reste une fois le decor pose."
-    ]
-   },
-   {
-    "h2": "Une idee par niveau",
-    "p": [
-     "Chaque niveau cache une idee differente, et l'editeur conseille lui-meme de sortir du cadre.",
-     "C'est ce qui empeche trente et une petites scenes de ressembler a une seule repetee : la plaisanterie est neuve a chaque fois, meme quand le trait est identique."
-    ]
-   },
-   {
-    "h2": "Les personnages",
-    "p": [
-     "Ce sont des bonshommes en batonnets, rejoints par un mouton grognon, un chien triste, une abeille en colere et d'autres amis.",
-     "Aucun ne parle par paragraphes, donc l'humour passe par le dessin et par ce qui arrive quand votre idee fonctionne.",
-     "Le casting fait le travail qu'un narrateur ferait ailleurs : on lit l'ennui dans le dessin avant d'avoir trouve l'astuce."
-    ]
-   },
-   {
-    "h2": "Modes et menu des niveaux",
-    "p": [
-     "Les histoires se jouent dans l'ordre, ou tout niveau debloque se rejoue depuis le menu.",
-     "Cette seconde route compte dans un jeu d'enigmes : une scene ratee merite un retour une fois l'idee decantee."
-    ]
-   },
-   {
-    "h2": "Indice et passage",
-    "p": [
-     "Une courte publicite affiche un indice, et une autre fait passer un niveau qui ne cede pas.",
-     "Les deux sont proposes sans etre imposes, donc une scene peut etre travaillee jusqu'a ce que l'astuce apparaisse, sans que le jeu facture la patience."
-    ]
-   },
-   {
-    "h2": "Commandes",
-    "p": [
-     "Le zoom est un clic ou un appui, l'interaction un clic sur l'objet, et le deplacement un glissement a la souris ou au doigt.",
-     "La rangee de boutons s'occupe du reste : pause, son, musique, menu des niveaux, accueil, indice et passage."
-    ]
-   },
-   {
-    "h2": "Une premiere scene",
-    "p": [
-     "Zoomez avant de toucher quoi que ce soit, puis nommez ce qui cloche : la reponse est souvent l'objet qui n'est pas a sa place.",
-     "Si la scene contient de l'eau ou une pente, regardez le sens du courant avant de regarder le personnage."
-    ]
-   },
-   {
-    "h2": "A qui cela convient",
-    "p": [
-     "A qui aime une enigme qui prend une minute et fait rire, et que se laisser tromper par un dessin ne derange pas.",
-     "Pas a qui cherche de longues seances ou un systeme logique a maitriser, car chaque scene est autonome et n'apprend rien de la suivante."
-    ]
-   },
-   {
-    "h2": "La version courte",
-    "p": [
-     "Trente et un ennuis dessines a la main, une astuce chacun, trouvee en zoomant et en deplacant le bon objet.",
-     "Un indice ou un passage est a une courte publicite, la progression se sauvegarde seule, et le mouton, le chien et l'abeille font partie de la plaisanterie."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How many levels are there?",
-    "Thirty-one short scenes, each hand-drawn with its own situation."
-   ],
-   [
-    "How do I solve a scene?",
-    "Zoom in, find the object that does not belong, and drag it where it has to go."
-   ],
-   [
-    "Do any levels use physics?",
-    "Yes, some rely on physics and on flowing water, so the answer can be a direction."
-   ],
-   [
-    "Can I replay a level?",
-    "Yes, any unlocked level can be replayed from the level menu."
-   ],
-   [
-    "What happens if I am stuck?",
-    "A short ad shows a hint, and another short ad skips the level."
-   ],
-   [
-    "Does it save my progress?",
-    "Yes, the game saves automatically."
-   ]
-  ],
-  "fr": [
-   [
-    "Combien de niveaux ?",
-    "Trente et une scenes courtes, chacune dessinee a la main avec sa situation."
-   ],
-   [
-    "Comment resoudre une scene ?",
-    "Zoomez, trouvez l'objet qui n'est pas a sa place et glissez-le ou il doit aller."
-   ],
-   [
-    "Certains niveaux utilisent-ils la physique ?",
-    "Oui, certains reposent sur la physique et sur l'eau qui coule, donc la reponse peut etre une direction."
-   ],
-   [
-    "Peut-on rejouer un niveau ?",
-    "Oui, tout niveau debloque se rejoue depuis le menu des niveaux."
-   ],
-   [
-    "Que faire si je bloque ?",
-    "Une courte publicite affiche un indice, et une autre fait passer le niveau."
-   ],
-   [
-    "La progression est-elle sauvegardee ?",
-    "Oui, le jeu sauvegarde automatiquement."
-   ]
-  ]
- },
- "notes": "EN and FR block for help-me-brain-tricky-story, built from the GameMonetize feed record: cartoon brain teaser, 31 hand-drawn levels, tap to zoom, click and drag objects, some puzzles use physics and flowing water, play in order or replay unlocked levels, short ad for a hint or a skip, goofy stick-figure characters plus a grumpy sheep, a sad dog and an angry bee, progress saves automatically. The feed carries no language list and no in-app purchase flag, so neither appears on the page. Thumb checked: stick figures, sheep, dog, bee; the stick figure wears a pink garment with no female features, so it is written and listed as doubtful."
+  },
+  "notes": "EN and FR block for help-me-brain-tricky-story, built from the GameMonetize feed record: cartoon brain teaser, 31 hand-drawn levels, tap to zoom, click and drag objects, some puzzles use physics and flowing water, play in order or replay unlocked levels, short ad for a hint or a skip, goofy stick-figure characters plus a grumpy sheep, a sad dog and an angry bee, progress saves automatically. The feed carries no language list and no in-app purchase flag, so neither appears on the page. Thumb checked: stick figures, sheep, dog, bee; the stick figure wears a pink garment with no female features, so it is written and listed as doubtful."
 }

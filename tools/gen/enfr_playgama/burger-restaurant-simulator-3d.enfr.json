@@ -1,284 +1,284 @@
 {
- "slug": "burger-restaurant-simulator-3d",
- "name": "Burger Restaurant Simulator 3D",
- "publisher": "Playgama",
- "category": "Simulation",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Burger Restaurant Simulator 3D is restaurant management: you cook and serve in a modelled kitchen, hire a crew, upgrade the equipment, then grow into branches, a food truck and a cafe. Landscape, eleven languages, and no in-game purchases.",
-  "fr": "Burger Restaurant Simulator 3D est de la gestion de restaurant : on cuisine et on sert dans une cuisine modélisée, on embauche une équipe, on améliore l'équipement, puis on ouvre des succursales, un camion et un café. Paysage, onze langues, aucun achat intégré."
- },
- "controls": {
-  "en": [
-   "On a computer, WASD moves, E interacts and the mouse turns the camera",
-   "M opens the shop, J the daily tasks, H the daily reward, Tab shows or hides the cursor, P pauses",
-   "Orders run in a chain: take it, cook it, serve it, then collect the tip"
-  ],
-  "fr": [
-   "Sur ordinateur, WASD déplace, E interagit et la souris tourne la caméra",
-   "M ouvre la boutique, J les tâches du jour, H la récompense du jour, Tab montre ou cache le curseur, P met en pause",
-   "Les commandes forment une chaîne : prendre, cuire, servir, puis encaisser le pourboire"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Burger Restaurant Simulator 3D: from one kitchen to a chain",
-   "description": "Run a burger restaurant: cook, serve, hire, upgrade the kitchen, then open branches, a food truck and a cafe. Landscape and no in-game purchases."
+  "slug": "burger-restaurant-simulator-3d",
+  "name": "Burger Restaurant Simulator 3D",
+  "publisher": "Playgama",
+  "category": "Simulation",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Burger Restaurant Simulator 3D is restaurant management: you cook and serve in a modelled kitchen, hire a crew, upgrade the equipment, then grow into branches, a food truck and a cafe. Landscape, eleven languages, and no in-game purchases.",
+    "fr": "Burger Restaurant Simulator 3D est de la gestion de restaurant : on cuisine et on sert dans une cuisine modélisée, on embauche une équipe, on améliore l'équipement, puis on ouvre des succursales, un camion et un café. Paysage, onze langues, aucun achat intégré."
   },
-  "fr": {
-   "title": "Burger Restaurant Simulator 3D : d'une cuisine à une chaîne",
-   "description": "Gérez un restaurant de burgers : cuisinez, servez, embauchez, améliorez la cuisine, puis ouvrez des succursales, un camion et un café."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Burger Restaurant Simulator 3D is",
-    "p": [
-     "Restaurant management: you start with a small kitchen and finish with a chain of branches if you do well.",
-     "The publisher is Mirra Games, the rating sits at 4.6 from 1703 reviews, and the screen is landscape."
+  "controls": {
+    "en": [
+      "On a computer, WASD moves, E interacts and the mouse turns the camera",
+      "M opens the shop, J the daily tasks, H the daily reward, Tab shows or hides the cursor, P pauses",
+      "Orders run in a chain: take it, cook it, serve it, then collect the tip"
+    ],
+    "fr": [
+      "Sur ordinateur, WASD déplace, E interagit et la souris tourne la caméra",
+      "M ouvre la boutique, J les tâches du jour, H la récompense du jour, Tab montre ou cache le curseur, P met en pause",
+      "Les commandes forment une chaîne : prendre, cuire, servir, puis encaisser le pourboire"
     ]
-   },
-   {
-    "h2": "The daily loop",
-    "p": [
-     "The description sums the loop in steps: take the order, cook in a modelled kitchen, serve it, then collect the tip.",
-     "And the sentence that sets the tone says a happy customer means a tip and a reputation, so the account is kept in the customer's satisfaction rather than in the plate."
+  },
+  "meta": {
+    "en": {
+      "title": "Burger Restaurant Simulator 3D: from one kitchen to a chain",
+      "description": "Run a burger restaurant: cook, serve, hire, upgrade the kitchen, then open branches, a food truck and a cafe. Landscape and no in-game purchases."
+    },
+    "fr": {
+      "title": "Burger Restaurant Simulator 3D : d'une cuisine à une chaîne",
+      "description": "Gérez un restaurant de burgers : cuisinez, servez, embauchez, améliorez la cuisine, puis ouvrez des succursales, un camion et un café."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Burger Restaurant Simulator 3D is",
+        "p": [
+          "Restaurant management: you start with a small kitchen and finish with a chain of branches if you do well.",
+          "The publisher is Mirra Games, the rating sits at 4.6 from 1703 reviews, and the screen is landscape."
+        ]
+      },
+      {
+        "h2": "The daily loop",
+        "p": [
+          "The description sums the loop in steps: take the order, cook in a modelled kitchen, serve it, then collect the tip.",
+          "And the sentence that sets the tone says a happy customer means a tip and a reputation, so the account is kept in the customer's satisfaction rather than in the plate."
+        ]
+      },
+      {
+        "h2": "What you cook",
+        "p": [
+          "The menu named is wider than burgers: burgers, crispy fries, chicken pieces, drinks and coffee.",
+          "The publisher adds dishes that open later, milkshakes, desserts and snacks, so the menu grows with progress."
+        ]
+      },
+      {
+        "h2": "The money side",
+        "p": [
+          "The description names money management plainly: a budget, equipment upgrades, and hiring a crew.",
+          "A loss can therefore come from a management decision rather than from a cooking mistake, as when you hire more people than the restaurant can feed."
+        ]
+      },
+      {
+        "h2": "Design and decor",
+        "p": [
+          "Part of the profit goes into the decor, and the description asks you to make a design that is yours alone.",
+          "In games of this kind decor is a channel of expression rather than a number, so there is no single right shape for the dining room."
+        ]
+      },
+      {
+        "h2": "The expansion",
+        "p": [
+          "New branches, a modern cafe and a food truck are named as the horizon ahead.",
+          "The first branch should wait until the first restaurant earns, since the publisher treats expansion as a horizon and not as a first step."
+        ]
+      },
+      {
+        "h2": "The order as a chain",
+        "p": [
+          "Every order passes stations: reception, then cooking, then serving, and one late station delays the whole chain.",
+          "That is the real pressure here rather than speed alone, so it pays to know which station jams first and to spend on it before spending on a prettier room."
+        ]
+      },
+      {
+        "h2": "Daily tasks and rewards",
+        "p": [
+          "Two keys are dedicated to something daily, a task and a reward.",
+          "So the game gives a reason to come back each day, and progress does not depend on one long sitting."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "Seven keys carry the desktop game: movement, interaction, the camera, the shop, the tasks, the reward and the pause.",
+          "And the cursor can be shown or hidden with Tab, a small detail that helps anyone who wants to move through menus without leaving the scene."
+        ]
+      },
+      {
+        "h2": "Language and purchases",
+        "p": [
+          "Eleven languages are announced, among them German, Spanish, French, Italian, Japanese, Polish, Portuguese, Russian, Turkish and Indonesian, and Arabic is not one of them.",
+          "The game carries no in-game purchases, so every expansion comes out of the restaurant's own profit, which makes patience part of the rule."
+        ]
+      },
+      {
+        "h2": "Advice for the first shift",
+        "p": [
+          "Take the orders in order and do not open many dishes at once, because one kitchen cannot serve a long menu.",
+          "Then upgrade the equipment before hiring, since a fast cook in a slow kitchen finishes nothing.",
+          "Know your keys before you start, and let the wrong spot teach you the rest."
+        ]
+      },
+      {
+        "h2": "Time is the opponent",
+        "p": [
+          "There is no rival in this game, the clock is the rival: an order waiting, fries burning, a table left uncleaned.",
+          "Whoever understands that plans the kitchen around time rather than around appearance."
+        ]
+      },
+      {
+        "h2": "Two lines",
+        "p": [
+          "Burger Restaurant Simulator 3D runs a whole restaurant from the first order to the second branch, with the customer's satisfaction as the number that matters.",
+          "Eleven languages without Arabic, no in-game purchases, and a kitchen you walk through rather than a menu you click.",
+          "A modelled kitchen means the cooking is a scene you walk through rather than a button in a list, so where you stand becomes a decision as much as what you order.",
+          "The menu that opens later is also a trap: a longer list asks for more stations before the crew can carry them.",
+          "And the game is for anyone who likes calm management built on small repeated decisions, not for anyone looking for a fight."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Burger Restaurant Simulator 3D",
+        "p": [
+          "De la gestion de restaurant : on commence avec une petite cuisine et on finit avec un réseau de succursales si tout va bien.",
+          "L'éditeur est Mirra Games, la note est de 4.6 sur 1703 avis, et l'écran est en paysage."
+        ]
+      },
+      {
+        "h2": "La boucle du jour",
+        "p": [
+          "La description résume la boucle en étapes : prendre la commande, cuire dans une cuisine modélisée, servir, puis encaisser le pourboire.",
+          "Et la phrase qui donne le ton dit qu'un client heureux vaut un pourboire et une réputation, donc le compte se tient dans la satisfaction du client plutôt que dans l'assiette."
+        ]
+      },
+      {
+        "h2": "Ce que l'on cuisine",
+        "p": [
+          "Le menu nommé est plus large que le burger : burgers, frites croustillantes, morceaux de poulet, boissons et café.",
+          "L'éditeur ajoute des plats qui s'ouvrent plus tard, milkshakes, desserts et en-cas, donc le menu grandit avec la progression."
+        ]
+      },
+      {
+        "h2": "Le côté argent",
+        "p": [
+          "La description nomme la gestion de l'argent clairement : un budget, des améliorations d'équipement et l'embauche d'une équipe.",
+          "Une perte peut donc venir d'une décision de gestion plutôt que d'une erreur de cuisson, comme lorsqu'on embauche plus de monde que le restaurant ne peut nourrir."
+        ]
+      },
+      {
+        "h2": "Le design et le décor",
+        "p": [
+          "Une part des bénéfices passe dans le décor, et la description demande de faire un design qui soit le vôtre.",
+          "Dans ce genre de jeu le décor est un canal d'expression plutôt qu'un chiffre, donc il n'y a pas une seule bonne forme de salle."
+        ]
+      },
+      {
+        "h2": "L'expansion",
+        "p": [
+          "De nouvelles succursales, un café moderne et un camion de nourriture sont nommés comme l'horizon à venir.",
+          "La première succursale attend que le premier restaurant rapporte, car l'éditeur traite l'expansion comme un horizon et non comme un premier pas."
+        ]
+      },
+      {
+        "h2": "La commande comme chaîne",
+        "p": [
+          "Chaque commande passe par des postes : accueil, cuisson, service, et un poste en retard retarde toute la chaîne.",
+          "C'est la vraie pression ici et non la vitesse seule, donc il paie de savoir quel poste se bloque d'abord et d'y mettre l'argent avant de le mettre dans une plus belle salle."
+        ]
+      },
+      {
+        "h2": "Les tâches et les récompenses du jour",
+        "p": [
+          "Deux touches sont consacrées au quotidien, une tâche et une récompense.",
+          "Le jeu donne donc une raison de revenir chaque jour, et la progression ne dépend pas d'une seule longue séance."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Sept touches portent le jeu sur ordinateur : le déplacement, l'interaction, la caméra, la boutique, les tâches, la récompense et la pause.",
+          "Et le curseur se montre ou se cache avec Tab, un petit détail utile à qui veut parcourir les menus sans quitter la scène."
+        ]
+      },
+      {
+        "h2": "La langue et les achats",
+        "p": [
+          "Onze langues sont annoncés, dont l'allemand, l'espagnol, le français, l'italien, le japonais, le polonais, le portugais, le russe, le turc et l'indonésien, et l'arabe n'en fait pas partie.",
+          "Le jeu ne comporte aucun achat intégré, donc chaque expansion sort du bénéfice du restaurant, ce qui fait de la patience une part de la règle."
+        ]
+      },
+      {
+        "h2": "Conseils pour le premier service",
+        "p": [
+          "Prenez les commandes dans l'ordre et n'ouvrez pas beaucoup de plats à la fois, car une cuisine ne sert pas un long menu.",
+          "Puis améliorez l'équipement avant d'embaucher, car un cuisinier rapide dans une cuisine lente ne termine rien.",
+          "Connaissez vos touches avant de commencer, et laissez le mauvais endroit vous apprendre le reste."
+        ]
+      },
+      {
+        "h2": "Le temps est l'adversaire",
+        "p": [
+          "Il n'y a pas de rival dans ce jeu, l'horloge est le rival : une commande qui attend, des frites qui brûlent, une table qu'on n'a pas nettoyée.",
+          "Qui le comprend organise sa cuisine autour du temps et non de l'apparence."
+        ]
+      },
+      {
+        "h2": "En deux lignes",
+        "p": [
+          "Burger Restaurant Simulator 3D fait tourner tout un restaurant de la première commande à la seconde succursale, la satisfaction du client étant le chiffre qui compte.",
+          "Onze langues sans arabe, aucun achat intégré, et une cuisine qu'on traverse au lieu d'un menu qu'on clique.",
+          "Une cuisine modélisée veut dire que la cuisson est une scène qu'on traverse et non un bouton dans une liste, donc l'endroit où l'on se tient devient une décision autant que la commande.",
+          "Le menu qui s'ouvre plus tard est aussi un piège : une liste plus longue demande plus de postes avant que l'équipe puisse les porter.",
+          "Et le jeu est pour qui aime la gestion calme bâtie sur de petites décisions répétées, non pour qui cherche un combat."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "What you cook",
-    "p": [
-     "The menu named is wider than burgers: burgers, crispy fries, chicken pieces, drinks and coffee.",
-     "The publisher adds dishes that open later, milkshakes, desserts and snacks, so the menu grows with progress."
+  },
+  "faq": {
+    "en": [
+      [
+        "What do I run?",
+        "A whole restaurant: orders, cooking, crew, equipment, decor and branches."
+      ],
+      [
+        "What dishes are there?",
+        "Burgers, fries, chicken, drinks and coffee, then desserts, milkshakes and snacks."
+      ],
+      [
+        "How do I move?",
+        "With WASD, E to interact and the mouse to turn the camera."
+      ],
+      [
+        "What does a happy customer give?",
+        "A tip and a reputation, as the publisher writes."
+      ],
+      [
+        "Does it have in-game purchases?",
+        "Burger Restaurant Simulator 3D carries no in-game purchases at all."
+      ],
+      [
+        "Is the interface in Arabic?",
+        "No, Arabic is not among the eleven languages."
+      ]
+    ],
+    "fr": [
+      [
+        "Qu'est-ce que je gère ?",
+        "Tout un restaurant : commandes, cuisson, équipe, équipement, décor et succursales."
+      ],
+      [
+        "Quels plats trouve-t-on ?",
+        "Burgers, frites, poulet, boissons et café, puis desserts, milkshakes et en-cas."
+      ],
+      [
+        "Comment se déplacer ?",
+        "Avec WASD, E pour interagir et la souris pour tourner la caméra."
+      ],
+      [
+        "Que donne un client heureux ?",
+        "Un pourboire et une réputation, comme l'écrit l'éditeur."
+      ],
+      [
+        "Comporte-t-il des achats intégrés ?",
+        "Aucun achat intégré dans Burger Restaurant Simulator 3D."
+      ],
+      [
+        "L'interface est-elle en arabe ?",
+        "Non, l'arabe n'est pas parmi les onze langues."
+      ]
     ]
-   },
-   {
-    "h2": "The money side",
-    "p": [
-     "The description names money management plainly: a budget, equipment upgrades, and hiring a crew.",
-     "A loss can therefore come from a management decision rather than from a cooking mistake, as when you hire more people than the restaurant can feed."
-    ]
-   },
-   {
-    "h2": "Design and decor",
-    "p": [
-     "Part of the profit goes into the decor, and the description asks you to make a design that is yours alone.",
-     "In games of this kind decor is a channel of expression rather than a number, so there is no single right shape for the dining room."
-    ]
-   },
-   {
-    "h2": "The expansion",
-    "p": [
-     "New branches, a modern cafe and a food truck are named as the horizon ahead.",
-     "The first branch should wait until the first restaurant earns, since the publisher treats expansion as a horizon and not as a first step."
-    ]
-   },
-   {
-    "h2": "The order as a chain",
-    "p": [
-     "Every order passes stations: reception, then cooking, then serving, and one late station delays the whole chain.",
-     "That is the real pressure here rather than speed alone, so it pays to know which station jams first and to spend on it before spending on a prettier room."
-    ]
-   },
-   {
-    "h2": "Daily tasks and rewards",
-    "p": [
-     "Two keys are dedicated to something daily, a task and a reward.",
-     "So the game gives a reason to come back each day, and progress does not depend on one long sitting."
-    ]
-   },
-   {
-    "h2": "The controls",
-    "p": [
-     "Seven keys carry the desktop game: movement, interaction, the camera, the shop, the tasks, the reward and the pause.",
-     "And the cursor can be shown or hidden with Tab, a small detail that helps anyone who wants to move through menus without leaving the scene."
-    ]
-   },
-   {
-    "h2": "Language and purchases",
-    "p": [
-     "Eleven languages are announced, among them German, Spanish, French, Italian, Japanese, Polish, Portuguese, Russian, Turkish and Indonesian, and Arabic is not one of them.",
-     "The store field is negative on in-game purchases, so every expansion comes out of the restaurant's own profit, which makes patience part of the rule."
-    ]
-   },
-   {
-    "h2": "Advice for the first shift",
-    "p": [
-     "Take the orders in order and do not open many dishes at once, because one kitchen cannot serve a long menu.",
-     "Then upgrade the equipment before hiring, since a fast cook in a slow kitchen finishes nothing.",
-     "Know your keys before you start, and let the wrong spot teach you the rest."
-    ]
-   },
-   {
-    "h2": "Time is the opponent",
-    "p": [
-     "There is no rival in this game, the clock is the rival: an order waiting, fries burning, a table left uncleaned.",
-     "Whoever understands that plans the kitchen around time rather than around appearance."
-    ]
-   },
-   {
-    "h2": "Two lines",
-    "p": [
-     "Burger Restaurant Simulator 3D runs a whole restaurant from the first order to the second branch, with the customer's satisfaction as the number that matters.",
-     "Eleven languages without Arabic, no in-game purchases, and a kitchen you walk through rather than a menu you click.",
-     "A modelled kitchen means the cooking is a scene you walk through rather than a button in a list, so where you stand becomes a decision as much as what you order.",
-     "The menu that opens later is also a trap: a longer list asks for more stations before the crew can carry them.",
-     "And the game is for anyone who likes calm management built on small repeated decisions, not for anyone looking for a fight."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Burger Restaurant Simulator 3D",
-    "p": [
-     "De la gestion de restaurant : on commence avec une petite cuisine et on finit avec un réseau de succursales si tout va bien.",
-     "L'éditeur est Mirra Games, la note est de 4.6 sur 1703 avis, et l'écran est en paysage."
-    ]
-   },
-   {
-    "h2": "La boucle du jour",
-    "p": [
-     "La description résume la boucle en étapes : prendre la commande, cuire dans une cuisine modélisée, servir, puis encaisser le pourboire.",
-     "Et la phrase qui donne le ton dit qu'un client heureux vaut un pourboire et une réputation, donc le compte se tient dans la satisfaction du client plutôt que dans l'assiette."
-    ]
-   },
-   {
-    "h2": "Ce que l'on cuisine",
-    "p": [
-     "Le menu nommé est plus large que le burger : burgers, frites croustillantes, morceaux de poulet, boissons et café.",
-     "L'éditeur ajoute des plats qui s'ouvrent plus tard, milkshakes, desserts et en-cas, donc le menu grandit avec la progression."
-    ]
-   },
-   {
-    "h2": "Le côté argent",
-    "p": [
-     "La description nomme la gestion de l'argent clairement : un budget, des améliorations d'équipement et l'embauche d'une équipe.",
-     "Une perte peut donc venir d'une décision de gestion plutôt que d'une erreur de cuisson, comme lorsqu'on embauche plus de monde que le restaurant ne peut nourrir."
-    ]
-   },
-   {
-    "h2": "Le design et le décor",
-    "p": [
-     "Une part des bénéfices passe dans le décor, et la description demande de faire un design qui soit le vôtre.",
-     "Dans ce genre de jeu le décor est un canal d'expression plutôt qu'un chiffre, donc il n'y a pas une seule bonne forme de salle."
-    ]
-   },
-   {
-    "h2": "L'expansion",
-    "p": [
-     "De nouvelles succursales, un café moderne et un camion de nourriture sont nommés comme l'horizon à venir.",
-     "La première succursale attend que le premier restaurant rapporte, car l'éditeur traite l'expansion comme un horizon et non comme un premier pas."
-    ]
-   },
-   {
-    "h2": "La commande comme chaîne",
-    "p": [
-     "Chaque commande passe par des postes : accueil, cuisson, service, et un poste en retard retarde toute la chaîne.",
-     "C'est la vraie pression ici et non la vitesse seule, donc il paie de savoir quel poste se bloque d'abord et d'y mettre l'argent avant de le mettre dans une plus belle salle."
-    ]
-   },
-   {
-    "h2": "Les tâches et les récompenses du jour",
-    "p": [
-     "Deux touches sont consacrées au quotidien, une tâche et une récompense.",
-     "Le jeu donne donc une raison de revenir chaque jour, et la progression ne dépend pas d'une seule longue séance."
-    ]
-   },
-   {
-    "h2": "Les commandes",
-    "p": [
-     "Sept touches portent le jeu sur ordinateur : le déplacement, l'interaction, la caméra, la boutique, les tâches, la récompense et la pause.",
-     "Et le curseur se montre ou se cache avec Tab, un petit détail utile à qui veut parcourir les menus sans quitter la scène."
-    ]
-   },
-   {
-    "h2": "La langue et les achats",
-    "p": [
-     "Onze langues sont annoncés, dont l'allemand, l'espagnol, le français, l'italien, le japonais, le polonais, le portugais, le russe, le turc et l'indonésien, et l'arabe n'en fait pas partie.",
-     "Le champ du magasin est négatif sur les achats intégrés, donc chaque expansion sort du bénéfice du restaurant, ce qui fait de la patience une part de la règle."
-    ]
-   },
-   {
-    "h2": "Conseils pour le premier service",
-    "p": [
-     "Prenez les commandes dans l'ordre et n'ouvrez pas beaucoup de plats à la fois, car une cuisine ne sert pas un long menu.",
-     "Puis améliorez l'équipement avant d'embaucher, car un cuisinier rapide dans une cuisine lente ne termine rien.",
-     "Connaissez vos touches avant de commencer, et laissez le mauvais endroit vous apprendre le reste."
-    ]
-   },
-   {
-    "h2": "Le temps est l'adversaire",
-    "p": [
-     "Il n'y a pas de rival dans ce jeu, l'horloge est le rival : une commande qui attend, des frites qui brûlent, une table qu'on n'a pas nettoyée.",
-     "Qui le comprend organise sa cuisine autour du temps et non de l'apparence."
-    ]
-   },
-   {
-    "h2": "En deux lignes",
-    "p": [
-     "Burger Restaurant Simulator 3D fait tourner tout un restaurant de la première commande à la seconde succursale, la satisfaction du client étant le chiffre qui compte.",
-     "Onze langues sans arabe, aucun achat intégré, et une cuisine qu'on traverse au lieu d'un menu qu'on clique.",
-     "Une cuisine modélisée veut dire que la cuisson est une scène qu'on traverse et non un bouton dans une liste, donc l'endroit où l'on se tient devient une décision autant que la commande.",
-     "Le menu qui s'ouvre plus tard est aussi un piège : une liste plus longue demande plus de postes avant que l'équipe puisse les porter.",
-     "Et le jeu est pour qui aime la gestion calme bâtie sur de petites décisions répétées, non pour qui cherche un combat."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "What do I run?",
-    "A whole restaurant: orders, cooking, crew, equipment, decor and branches."
-   ],
-   [
-    "What dishes are there?",
-    "Burgers, fries, chicken, drinks and coffee, then desserts, milkshakes and snacks."
-   ],
-   [
-    "How do I move?",
-    "With WASD, E to interact and the mouse to turn the camera."
-   ],
-   [
-    "What does a happy customer give?",
-    "A tip and a reputation, as the publisher writes."
-   ],
-   [
-    "Does it have in-game purchases?",
-    "Burger Restaurant Simulator 3D carries no in-game purchases at all."
-   ],
-   [
-    "Is the interface in Arabic?",
-    "No, Arabic is not among the eleven languages."
-   ]
-  ],
-  "fr": [
-   [
-    "Qu'est-ce que je gère ?",
-    "Tout un restaurant : commandes, cuisson, équipe, équipement, décor et succursales."
-   ],
-   [
-    "Quels plats trouve-t-on ?",
-    "Burgers, frites, poulet, boissons et café, puis desserts, milkshakes et en-cas."
-   ],
-   [
-    "Comment se déplacer ?",
-    "Avec WASD, E pour interagir et la souris pour tourner la caméra."
-   ],
-   [
-    "Que donne un client heureux ?",
-    "Un pourboire et une réputation, comme l'écrit l'éditeur."
-   ],
-   [
-    "Comporte-t-il des achats intégrés ?",
-    "Aucun achat intégré dans Burger Restaurant Simulator 3D."
-   ],
-   [
-    "L'interface est-elle en arabe ?",
-    "Non, l'arabe n'est pas parmi les onze langues."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record for burger-restaurant-simulator-3d (Mirra Games), rating 4.6 from 1703, landscape, eleven languages without Arabic, no in-game purchases, WASD/E/mouse, M shop, J tasks, H reward, Tab cursor, P pause, order-cook-serve-tip loop, branches/cafe/food truck ahead."
+  },
+  "notes": "Playgama catalogue record for burger-restaurant-simulator-3d (Mirra Games), rating 4.6 from 1703, landscape, eleven languages without Arabic, no in-game purchases, WASD/E/mouse, M shop, J tasks, H reward, Tab cursor, P pause, order-cook-serve-tip loop, branches/cafe/food truck ahead."
 }
