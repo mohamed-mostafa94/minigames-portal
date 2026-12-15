@@ -670,5 +670,67 @@ watch();
 </style>
 <script data-fx="adnote">(function(){var p=document.getElementById("poster");if(!p)return;var n=p.querySelector(".play-ad");if(!n)return;n.className="ad-note";var f=p.parentNode;f.parentNode.insertBefore(n,f.nextSibling);})();</script>
 <!--fit_strip--><script>(function(){function fit(){var f=document.querySelector('.b2-play .stage-frame'),s=document.querySelector('.b2-strip');if(!f||!s)return;var w=Math.round(f.getBoundingClientRect().width),cap=document.documentElement.clientWidth-20;if(w<=0)return;if(w>cap)w=cap;if(Math.abs(s.getBoundingClientRect().width-w)>1){s.style.width=w+'px';}}fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);})();</script>
+<style data-fx="fs-screen">
+/* expanded = fullscreen, also where the Fullscreen API does not exist (iOS Safari) */
+body.expanded{background:#05080d!important;overflow:hidden!important;overscroll-behavior:none!important}
+body.expanded .stage{background:#05080d!important}
+body.expanded .stage-frame{box-shadow:0 0 0 100vmax #05080d!important}
+body.expanded .stage-ctl{position:fixed!important;top:calc(env(safe-area-inset-top,0px) + 10px)!important;right:calc(env(safe-area-inset-right,0px) + 10px)!important;z-index:90!important;display:flex!important;gap:8px!important}
+body.expanded .stage-ctl .bar-btn{background:rgba(10,14,20,.82)!important;color:#fff!important;border-color:rgba(255,255,255,.28)!important;box-shadow:0 6px 18px rgba(0,0,0,.5)!important}
+body.expanded.pf-turn .stage .turn-cue{display:flex!important;position:fixed!important;left:50%!important;bottom:calc(env(safe-area-inset-bottom,0px) + 16px)!important;top:auto!important;transform:translateX(-50%)!important;z-index:85!important;width:auto!important;max-width:min(92vw,440px)!important;margin:0!important;border-radius:999px!important;padding:10px 16px!important;text-align:center!important;background:rgba(255,122,69,.18)!important;border:1px solid rgba(255,122,69,.5)!important;color:#fff!important}
+</style>
+<script data-fx="fs-screen">
+/* the real Fullscreen API is asked for by site.js; this only covers the case where it did not
+   engage, and it never fights a successful request */
+(function(){
+  var stage=document.getElementById("stage");if(!stage)return;
+  var doc=document.documentElement;
+  function fsEl(){return document.fullscreenElement||document.webkitFullscreenElement||null}
+  function ask(el){try{var f=el.requestFullscreen||el.webkitRequestFullscreen;if(!f)return false;
+    var r=f.call(el);if(r&&r.catch)r.catch(function(){});return true}catch(e){return false}}
+  function leave(){try{if(!fsEl())return;var x=document.exitFullscreen||document.webkitExitFullscreen;if(!x)return;
+    var r=x.call(document);if(r&&r.catch)r.catch(function(){});}catch(e){}}
+  var asked=false;
+  /* other scripts on the page write the stage box INLINE with !important, and an inline
+     !important beats any stylesheet rule. Measured: the stage shrank to the frame (693px of an
+     844px screen) and the frame sat 17px low. So the expanded geometry is written inline here,
+     and cleared again on collapse so the page returns exactly as it was. */
+  var mine=["position","inset","top","left","right","bottom","width","height","max-width","max-height","margin","padding"];
+  function fill(){stage.style.setProperty("position","fixed","important");stage.style.setProperty("inset","0","important");
+    stage.style.setProperty("width","100vw","important");stage.style.setProperty("height","100dvh","important");
+    stage.style.setProperty("max-width","none","important");stage.style.setProperty("max-height","none","important");
+    stage.style.setProperty("margin","0","important");stage.style.setProperty("padding","0","important");}
+  function unfill(){for(var i=0;i<mine.length;i++){stage.style.removeProperty(mine[i]);}
+    try{window.dispatchEvent(new Event("resize"));}catch(e){}}
+  var frame=document.querySelector(".stage-frame"),ifr=document.getElementById("gameFrame");
+  /* the biggest box of the game own ratio that fits the screen, written inline so no other
+     script on the page can leave the player 17px past the bottom edge (measured in landscape) */
+  function fitFrame(){
+    if(!frame)return;
+    var r=parseFloat(getComputedStyle(stage).getPropertyValue("--garr"))||1.3333;
+    var W=window.innerWidth,H=window.innerHeight,bw=Math.min(W,H*r),bh=bw/r;
+    if(!(bw>0)||!(bh>0))return;
+    frame.style.setProperty("position","absolute","important");frame.style.setProperty("inset","0","important");
+    frame.style.setProperty("margin","auto","important");
+    frame.style.setProperty("width",Math.round(bw)+"px","important");frame.style.setProperty("height",Math.round(bh)+"px","important");
+    if(ifr){ifr.style.setProperty("width",Math.round(bw)+"px","important");ifr.style.setProperty("height",Math.round(bh)+"px","important");}
+  }
+  function unframe(){if(!frame)return;
+    var k=["position","inset","margin","width","height"];for(var i=0;i<k.length;i++){frame.style.removeProperty(k[i]);}
+    if(ifr){ifr.style.removeProperty("width");ifr.style.removeProperty("height");}}
+  function sync(){
+    var on=document.body.classList.contains("expanded"),live=!!fsEl();
+    doc.classList.toggle("kh-fs-live",on&&live);
+    doc.classList.toggle("kh-fs-fallback",on&&!live);
+    if(on){fill();fitFrame();}else if(stage.style.getPropertyValue("position")==="fixed"){unframe();unfill();}
+    if(on&&!live&&!asked){asked=true;ask(stage);}
+    if(!on){asked=false;leave();}
+  }
+  window.addEventListener("resize",function(){if(document.body.classList.contains("expanded"))fitFrame();});
+  window.addEventListener("orientationchange",function(){setTimeout(function(){if(document.body.classList.contains("expanded"))fitFrame();},120);});
+  new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:["class"]});
+  sync();
+})();
+</script>
 </body>
 </html>
