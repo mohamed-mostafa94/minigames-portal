@@ -16,16 +16,9 @@ set -uo pipefail
 
 cd "$(dirname "$0")/../.." || { echo "PUSH BLOCKED: cannot find the repo root"; exit 1; }
 
-if ! python3 tools/gen/preflight.py --changed; then
-  echo "PUSH BLOCKED: preflight rejected one or more games (see report above)."
-  exit 1
-fi
-
-if ! python3 tools/gen/block_keys_guard.py; then
-  echo "PUSH BLOCKED: a block lost a language (see the keys named above)."
-  exit 1
-fi
-
+# The gates below ask origin/main what changed since it, so the remote has to answer first.
+# Credentials are read from the same vault the push uses and handed to git through GIT_ASKPASS,
+# so a desk running this script needs nothing exported but BOXGAMES_VAULT.
 VAULT="${BOXGAMES_VAULT:-}"
 if [ -z "$VAULT" ]; then
   echo "PUSH BLOCKED: BOXGAMES_VAULT not set (export it to the deploy vault directory)."
@@ -37,6 +30,23 @@ if [ ! -r "$VAULT/username" ] || [ ! -r "$VAULT/password" ]; then
 fi
 U=$(cat "$VAULT/username")
 P=$(cat "$VAULT/password")
+ASKPASS=$(mktemp)
+printf '%s\n' '#!/bin/bash' \
+  'case "$1" in *sername*) printf "%s\\n" "$BOXGAMES_USER" ;; *) printf "%s\\n" "$BOXGAMES_PASS" ;; esac' > "$ASKPASS"
+chmod +x "$ASKPASS"
+export BOXGAMES_USER="$U" BOXGAMES_PASS="$P" GIT_ASKPASS="$ASKPASS" GIT_TERMINAL_PROMPT=0
+trap 'rm -f "$ASKPASS"' EXIT
+
+if ! python3 tools/gen/preflight.py --changed; then
+  echo "PUSH BLOCKED: preflight rejected one or more games (see report above)."
+  exit 1
+fi
+
+if ! python3 tools/gen/block_keys_guard.py; then
+  echo "PUSH BLOCKED: a block lost a language (see the keys named above)."
+  exit 1
+fi
+
 git push "https://${U}:${P}@github.com/mohamed-mostafa94/minigames-portal.git" HEAD:main 2>&1 | tail -5
 rc=${PIPESTATUS[0]}
 

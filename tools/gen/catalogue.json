@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 29,
+  "action": 34,
   "puzzle": 202,
-  "shooting": 22,
+  "shooting": 25,
   "two-player": 14,
-  "sports": 28,
-  "arcade": 190,
+  "sports": 29,
+  "arcade": 193,
   "racing": 21,
   "strategy": 13,
-  "all": 516
+  "all": 528
  },
  "games": [
   {
@@ -9533,6 +9533,222 @@
     "en": "Brainrot Baseball: Home Run Flight",
     "ar": "Brainrot Baseball: Home Run Flight",
     "fr": "Brainrot Baseball: Home Run Flight"
+   }
+  },
+  {
+   "slug": "crown-guard",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Crown Guard: a king, a castle and 100 tower defense maps | Box Games",
+    "ar": "Crown Guard: ملك يدافع عن قلعته في 100 خريطة",
+    "fr": "Crown Guard : un roi, un château et 100 cartes de tower defense | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Crown Guard",
+    "ar": "Crown Guard",
+    "fr": "Crown Guard"
+   }
+  },
+  {
+   "slug": "1-zombie-survival",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "+1 Zombie Survival: one more point of power every second | Box Games",
+    "ar": "‎+1 Zombie Survival: قوتك تزيد كل ثانية في 5 بلدات",
+    "fr": "+1 Zombie Survival : un point de puissance de plus chaque seconde | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "+1 Zombie Survival",
+    "ar": "+1 Zombie Survival",
+    "fr": "+1 Zombie Survival"
+   }
+  },
+  {
+   "slug": "emberwing-skies-of-the-undead",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Emberwing: four dragons, five skies and five bosses | Box Games",
+    "ar": "Emberwing: تحليق على تنّين لاستعادة خمس سماوات",
+    "fr": "Emberwing : quatre dragons, cinq ciels et cinq boss | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Emberwing: Skies of the Undead",
+    "ar": "Emberwing: Skies of the Undead",
+    "fr": "Emberwing: Skies of the Undead"
+   }
+  },
+  {
+   "slug": "echolocation-shooter",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Echolocation Shooter: the shot is the only light | Box Games",
+    "ar": "Echolocation Shooter: كل طلقة تكشف ما حولك",
+    "fr": "Echolocation Shooter : le tir est la seule lumière | Box Games"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Echolocation Shooter",
+    "ar": "Echolocation Shooter",
+    "fr": "Echolocation Shooter"
+   }
+  },
+  {
+   "slug": "soccerlat-3d-football-online",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "SoccerLat: 3D football online from 1v1 to 11v11 | Box Games",
+    "ar": "SoccerLat: مباراة كرة قدم ثلاثية الأبعاد في المتصفح",
+    "fr": "SoccerLat : du football 3D en ligne du 1 contre 1 au 11 contre 11 | Box Games"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "SoccerLat: 3D Football Online",
+    "ar": "SoccerLat: 3D Football Online",
+    "fr": "SoccerLat: 3D Football Online"
+   }
+  },
+  {
+   "slug": "dummy-archers",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Dummy Archers: a bow, a crash-test lab and 59 special arrows | Box Games",
+    "ar": "Dummy Archers: رماية دمية في مختبر تصادم كرتوني",
+    "fr": "Dummy Archers : un arc, un labo de crash-test et 59 flèches spéciales | Box Games"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Dummy Archers",
+    "ar": "Dummy Archers",
+    "fr": "Dummy Archers"
+   }
+  },
+  {
+   "slug": "block-shooter-shoot-the-blocks",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Shoot The Blocks: rubble, chain reactions and limited ammo | Box Games",
+    "ar": "Shoot The Blocks: حوّل جزيرة المكعبات إلى أنقاض",
+    "fr": "Shoot The Blocks : gravats, réactions en chaîne et munitions comptées | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Shoot The Blocks",
+    "ar": "Shoot The Blocks",
+    "fr": "Shoot The Blocks"
+   }
+  },
+  {
+   "slug": "bandana-blitz",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Bandana Blitz: a retro run and gun with objectives and checkpoints | Box Games",
+    "ar": "Bandana Blitz: أكشن ريترو للجري وإطلاق النار",
+    "fr": "Bandana Blitz : un run and gun rétro avec objectifs et checkpoints | Box Games"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Bandana Blitz",
+    "ar": "Bandana Blitz",
+    "fr": "Bandana Blitz"
+   }
+  },
+  {
+   "slug": "number-shooter-ball-blast",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Number Shooter: Ball Blast, where the number on the ball is the score | Box Games",
+    "ar": "Number Shooter: الكرة المرقّمة هي نقاطك",
+    "fr": "Number Shooter: Ball Blast, où le nombre sur la balle est le score | Box Games"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Number Shooter: Ball Blast",
+    "ar": "Number Shooter: Ball Blast",
+    "fr": "Number Shooter: Ball Blast"
+   }
+  },
+  {
+   "slug": "space-worm",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Space Worm: a worm made of turrets, four arenas and bosses | Box Games",
+    "ar": "Space Worm: دودة من المدافع في أربع ساحات",
+    "fr": "Space Worm : un ver fait de tourelles, quatre arènes et des boss | Box Games"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Space Worm",
+    "ar": "Space Worm",
+    "fr": "Space Worm"
+   }
+  },
+  {
+   "slug": "rivals-fps-online-shooter",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "RIVALS FPS: an online arena shooter in the browser | Box Games",
+    "ar": "RIVALS FPS: تصويب جماعي في المتصفح",
+    "fr": "RIVALS FPS : un jeu de tir d'arène en ligne dans le navigateur | Box Games"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "RIVALS FPS: Online Shooter",
+    "ar": "RIVALS FPS: Online Shooter",
+    "fr": "RIVALS FPS: Online Shooter"
+   }
+  },
+  {
+   "slug": "hazmob-fps-online-shooter",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Hazmob FPS: nine modes, four maps and 55 weapons | Box Games",
+    "ar": "Hazmob FPS: تسعة أطوار وأربع خرائط و55 سلاحًا",
+    "fr": "Hazmob FPS : neuf modes, quatre cartes et 55 armes | Box Games"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Hazmob FPS: Online Shooter",
+    "ar": "Hazmob FPS: Online Shooter",
+    "fr": "Hazmob FPS: Online Shooter"
    }
   }
  ]

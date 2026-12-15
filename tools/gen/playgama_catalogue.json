@@ -724,5 +724,57 @@
   ],
   "inGamePurchases": "No",
   "embed": "<iframe src='https://playgama.com/export/game/hatch-or-steal-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "slug": "rivals-fps-online-shooter",
+  "title": "RIVALS FPS: Online Shooter",
+  "gameURL": "https://playgama.com/export/game/rivals-fps-online-shooter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "shooting",
+   "action",
+   "multiplayer",
+   "3d"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   800,
+   450
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/rivals-fps-online-shooter/big_preview/f09adf25db724a509d28d6427dfd4d7c?width=448",
+   "https://static.playgama.com/p-img/pg/rivals-fps-online-shooter/icon/0d5ef6af771b445685c78000fc32a36e?width=448"
+  ],
+  "verified_at": "2026-12-15T04:31+02:00",
+  "verified_from": "https://playgama.com/game/rivals-fps-online-shooter",
+  "note": "Not in the 12-record catalogue Main sent. Record built from Playgama's own game page: export/game/<slug>?clid= returns 200 with this game's title while a made-up slug returns 404. playerSize 800x450 per Main."
+ },
+ {
+  "slug": "hazmob-fps-online-shooter",
+  "title": "Hazmob FPS: Online Shooter",
+  "gameURL": "https://playgama.com/export/game/hazmob-fps-online-shooter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "shooting",
+   "action",
+   "multiplayer",
+   "3d"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   800,
+   450
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/hazmob-fps-online-shooter/big_preview/df01c609f8c44052b837b336d0e63617?width=448",
+   "https://static.playgama.com/p-img/pg/hazmob-fps-online-shooter/icon/ee2ef33081624f1eab03827b6f212bb6?width=448"
+  ],
+  "verified_at": "2026-12-15T04:31+02:00",
+  "verified_from": "https://playgama.com/game/hazmob-fps-online-shooter",
+  "note": "Not in the 12-record catalogue Main sent. Record built from Playgama's own game page: export/game/<slug>?clid= returns 200 with this game's title while a made-up slug returns 404. playerSize 800x450 per Main."
  }
 ]

@@ -69,6 +69,10 @@ def site_category(record, fallback=None):
 
 
 def player_size(record):
+    # A record may state the size Playgama's own export page serves when that is not what its
+    # orientation alone would say (the two FPS games are landscape at 800x450, not 960x540).
+    if record.get("playerSize"):
+        return list(record["playerSize"])
     o = record.get("screenOrientation") or {}
     if o.get("horizontal") and not o.get("vertical"):
         return [960, 540]

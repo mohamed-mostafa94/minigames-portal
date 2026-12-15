@@ -11,63 +11,12 @@
   "two-player"
  ],
  "counts": {
-  "published": 516,
+  "published": 528,
   "rejected": 16,
-  "available": 23,
+  "available": 13,
   "controls-unverified-by-tooling": 2
  },
  "games": [
-  {
-   "slug": "1-zombie-survival",
-   "title": "+1 Zombie Survival",
-   "category": "action",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "126970",
-   "embed": "https://playgama.com/export/game/1-zombie-survival?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
-  },
-  {
-   "slug": "bandana-blitz",
-   "title": "Bandana Blitz",
-   "category": "action",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "125772",
-   "embed": "https://playgama.com/export/game/bandana-blitz?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
-  },
-  {
-   "slug": "block-shooter-shoot-the-blocks",
-   "title": "Shoot The Blocks",
-   "category": "action",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "124114",
-   "embed": "https://playgama.com/export/game/block-shooter-shoot-the-blocks?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
-  },
   {
    "slug": "bus-expedition-offroad-simulator",
    "title": "Bus Expedition Offroad  Simulator",
@@ -101,74 +50,6 @@
    "provider_id": "96789",
    "embed": "https://html5.gamemonetize.co/qgl6l10121ydiwvsjdrxa6tmy93yn2xn/",
    "source": "gamemonetize"
-  },
-  {
-   "slug": "crown-guard",
-   "title": "Crown Guard",
-   "category": "action",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "126053",
-   "embed": "https://playgama.com/export/game/crown-guard?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
-  },
-  {
-   "slug": "dummy-archers",
-   "title": "Dummy Archers",
-   "category": "two-player",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "150677",
-   "embed": "https://playgama.com/export/game/dummy-archers?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
-  },
-  {
-   "slug": "echolocation-shooter",
-   "title": "Echolocation Shooter",
-   "category": "action",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "112451",
-   "embed": "https://playgama.com/export/game/echolocation-shooter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
-  },
-  {
-   "slug": "emberwing-skies-of-the-undead",
-   "title": "Emberwing: Skies of the Undead",
-   "category": "action",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "127957",
-   "embed": "https://playgama.com/export/game/emberwing-skies-of-the-undead?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
   },
   {
    "slug": "hatch-or-steal-online",
@@ -237,57 +118,6 @@
    "provider_id": "94314",
    "embed": "https://html5.gamemonetize.co/lp90c9pvy5hevxosrahge3ex6cxdd4j6/",
    "source": "gamemonetize"
-  },
-  {
-   "slug": "number-shooter-ball-blast",
-   "title": "Number Shooter: Ball Blast",
-   "category": "action",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "124354",
-   "embed": "https://playgama.com/export/game/number-shooter-ball-blast?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
-  },
-  {
-   "slug": "soccerlat-3d-football-online",
-   "title": "SoccerLat: 3D Football Online",
-   "category": "action",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "126158",
-   "embed": "https://playgama.com/export/game/soccerlat-3d-football-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
-  },
-  {
-   "slug": "space-worm",
-   "title": "Space Worm",
-   "category": "action",
-   "status": "available",
-   "assigned_to": null,
-   "assigned_at": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": null,
-   "note": null,
-   "provider_id": "127537",
-   "embed": "https://playgama.com/export/game/space-worm?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-   "source": "playgama"
   },
   {
    "slug": "speedline-racer",
@@ -441,6 +271,20 @@
    "provider_id": "94390",
    "embed": "https://html5.gamemonetize.co/r2vyepi3hnt86wvs2tj6tclac50r6ieo/",
    "source": "gamemonetize"
+  },
+  {
+   "slug": "1-zombie-survival",
+   "title": "+1 Zombie Survival",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
   },
   {
    "slug": "100-doors-escape-puzzle",
@@ -821,6 +665,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "bandana-blitz",
+   "title": "Bandana Blitz",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
+  },
+  {
    "slug": "basket-champs",
    "title": "Basket Champs",
    "category": "sports",
@@ -945,6 +803,20 @@
    "reason": null,
    "note": null,
    "source": "gamemonetize"
+  },
+  {
+   "slug": "block-shooter-shoot-the-blocks",
+   "title": "Shoot The Blocks",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
   },
   {
    "slug": "blockminer-run",
@@ -1997,6 +1869,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "crown-guard",
+   "title": "Crown Guard",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
+  },
+  {
    "slug": "cubica",
    "title": "Cubica",
    "category": "puzzle",
@@ -2445,6 +2331,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "dummy-archers",
+   "title": "Dummy Archers",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
+  },
+  {
    "slug": "eatable-fishes",
    "title": "Eatable Fishes",
    "category": "arcade",
@@ -2457,6 +2357,34 @@
    "reason": null,
    "note": null,
    "source": "gamemonetize"
+  },
+  {
+   "slug": "echolocation-shooter",
+   "title": "Echolocation Shooter",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
+  },
+  {
+   "slug": "emberwing-skies-of-the-undead",
+   "title": "Emberwing: Skies of the Undead",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
   },
   {
    "slug": "epic-duck",
@@ -3420,6 +3348,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "hazmob-fps-online-shooter",
+   "title": "Hazmob FPS: Online Shooter",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4657,6 +4599,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "number-shooter-ball-blast",
+   "title": "Number Shooter: Ball Blast",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
+  },
+  {
    "slug": "number-sum",
    "title": "Number Sums",
    "category": "puzzle",
@@ -5413,6 +5369,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "rivals-fps-online-shooter",
+   "title": "RIVALS FPS: Online Shooter",
+   "category": "shooting",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "robot-sumo",
    "title": "Robot Sumo",
    "category": "sports",
@@ -6085,6 +6055,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "soccerlat-3d-football-online",
+   "title": "SoccerLat: 3D Football Online",
+   "category": "sports",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
+  },
+  {
    "slug": "solitaire-master",
    "title": "Solitaire Master",
    "category": "puzzle",
@@ -6181,6 +6165,20 @@
    "reason": null,
    "note": null,
    "source": "gamemonetize"
+  },
+  {
+   "slug": "space-worm",
+   "title": "Space Worm",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "playgama"
   },
   {
    "slug": "spacer-miner-endless-battle",
