@@ -1,0 +1,262 @@
+{
+ "slug": "moose-cafe",
+ "name": "Moose Cafe",
+ "publisher": "Playgama",
+ "category": "Simulation",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Moose Cafe is a 3D cafe run by a moose: bake pies and serve tea by day, then hold the wall at night against jelly blobs crawling out of the forest, with pie cannons and stone walls.",
+  "fr": "Moose Cafe est un café 3D tenu par un élan : on cuit des tartes et on sert le thé le jour, puis on tient le mur la nuit contre des blobs de gelée sortis de la forêt, avec des canons à tartes et des murs de pierre."
+ },
+ "controls": {
+  "en": [
+   "WASD or the arrow keys to move, or drag on a touch screen",
+   "Stand at a bush to pick berries, chop firewood, bake in the oven and carry pies to the tables",
+   "Stand on the tiles to buy tables, helpers, pie cannons and wall upgrades"
+  ],
+  "fr": [
+   "WASD ou les flèches pour se déplacer, ou glisser sur un écran tactile",
+   "Se placer près d'un buisson pour cueillir des baies, couper du bois, cuire au four et porter les tartes aux tables",
+   "Se placer sur les dalles pour acheter des tables, des aides, des canons à tartes et des améliorations du mur"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Moose Cafe: a forest cafe that becomes a defence at night",
+   "description": "A 3D cafe run by a moose: bake and serve guests by day, hold the wall with pie cannons by night, and upgrade a shaky fence into a fortress. Arabic menus."
+  },
+  "fr": {
+   "title": "Moose Cafe : un café de forêt qui se défend la nuit",
+   "description": "Un café 3D tenu par un élan : cuire et servir le jour, tenir le mur avec des canons à tartes la nuit, et changer une palissade en forteresse."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Moose Cafe is",
+    "p": [
+     "A quiet cafe game on the surface and a wall defence at heart: a moose runs a cafe in the forest, guests arrive, and jelly blobs crawl out of the trees.",
+     "By day you bake and serve, by night you defend, and the two are tied together, since a broken wall sends the guests away and an empty cafe earns nothing. The store data files it under simulation, management, animal games, tower defence and 3D."
+    ]
+   },
+   {
+    "h2": "The day loop",
+    "p": [
+     "In daylight you pick berries from the bushes, chop firewood, bake pies in the oven and carry them to the tables.",
+     "Every step is your own hands: no menu does the work for you, you stand at the thing and do the thing. That is what makes the cafe feel alive, with guests waiting and an oven that needs you to come back."
+    ]
+   },
+   {
+    "h2": "Why a cafe needs cannons",
+    "p": [
+     "The idea that joins the two halves is that guests do not sit in a place under attack, and the sight of jelly at the wall empties the tables.",
+     "So the defence is not a separate game inside the game but a condition for the cafe's income, and every hole left unrepaired is a guest walking out."
+    ]
+   },
+   {
+    "h2": "The night loop",
+    "p": [
+     "The blobs attack the east wall in waves and the moose throws berries at the nearest of them.",
+     "The cannons you built fire over the wall and the holes are repaired by standing beside them. Night is therefore not waiting: you patch, fight and build at the same time."
+    ]
+   },
+   {
+    "h2": "Time is the real resource",
+    "p": [
+     "No timer kills you here, but time is what limits you, because every action asks you to stand in its place.",
+     "The choice every minute is: gather, bake, repair or buy? Whoever runs between the four without an order ends with a hot oven, angry guests and a broken wall."
+    ]
+   },
+   {
+    "h2": "The wall goes up in steps",
+    "p": [
+     "The wall starts shaky and is upgraded to stone, then brick, then a fortress, as the publisher describes it.",
+     "The upgrade is not a luxury: the next wave is stronger than the last and a wall that held yesterday does not hold today. Whoever spends on tables instead ends up defending one wall against two waves."
+    ]
+   },
+   {
+    "h2": "What the tiles sell",
+    "p": [
+     "Four things are bought on the tiles: tables, helpers, pie cannons and wall upgrades.",
+     "The choice between them is the game's economy, since a table raises income, a cannon prevents a loss and a helper buys back your time. The record gives no prices and no income rate, so this page gives no numbers."
+    ]
+   },
+   {
+    "h2": "Losing and retrying",
+    "p": [
+     "If the blobs get into the cafe the guests leave, and if every building breaks you roll back one wave.",
+     "The penalty is not the end of the game but a loss of progress, which is what makes another try acceptable. The publisher gives no wave count and no length for a day."
+    ]
+   },
+   {
+    "h2": "Languages and phone",
+    "p": [
+     "Among the seventeen languages the publisher lists is Arabic (ar-EG), with English, French, German, Spanish, Portuguese, Russian, Turkish and others.",
+     "The menus inside the cafe are in Arabic, not only this page. The game runs on the three platforms in both orientations and, per the publisher, has no in-game purchases."
+    ]
+   },
+   {
+    "h2": "A first day",
+    "p": [
+     "Gather berries before you bake, since the oven does not run without ingredients and guests do not wait long.",
+     "Build one cannon before you add tables, because the first wave is not beaten by income. And walk to a hole as soon as you hear it, since a quick repair is cheaper than rebuilding what the hole let through."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a calm management game with light pressure and likes watching what they built work in front of them.",
+     "It does not suit someone who wants fast fighting or control of an army, since everything here is one pair of hands in a small space."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Moose Cafe. Everything here comes from the publisher's description, its instructions and the store fields: the day loop, the night loop, the wall upgrades, the tiles and what they sell, and the losing rule.",
+     "We do not write that we baked a pie or repaired a hole, and what the record leaves out, such as the number of waves or any price, stays open."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Moose Cafe",
+    "p": [
+     "Un jeu de café tranquille en apparence et une défense de mur au fond : un élan tient un café dans la forêt, des invités arrivent et des blobs de gelée sortent des arbres.",
+     "Le jour on cuit et on sert, la nuit on défend, et les deux sont liés, car un mur ouvert fait partir les invités et un café vide ne rapporte rien. La fiche du magasin le classe en simulation, gestion, jeux d'animaux, tour de défense et 3D."
+    ]
+   },
+   {
+    "h2": "La boucle du jour",
+    "p": [
+     "Le jour, on cueille des baies aux buissons, on coupe du bois, on cuit des tartes au four et on les porte aux tables.",
+     "Chaque étape passe par vos mains : aucun menu ne fait le travail, on se place devant l'objet et on agit. C'est ce qui rend le café vivant, avec des invités qui attendent et un four qui demande qu'on revienne."
+    ]
+   },
+   {
+    "h2": "Pourquoi un café a besoin de canons",
+    "p": [
+     "L'idée qui relie les deux moitiés est que les invités ne s'installent pas dans un lieu attaqué : voir la gelée au mur vide les tables.",
+     "La défense n'est donc pas un jeu séparé mais une condition du revenu, et chaque trou ouvert est un client qui s'en va."
+    ]
+   },
+   {
+    "h2": "La boucle de la nuit",
+    "p": [
+     "Les blobs attaquent le mur est par vagues et l'élan lance des baies sur le plus proche.",
+     "Les canons construits tirent par-dessus le mur et les trous se réparent en restant à côté. La nuit n'est donc pas une attente : on bouche, on combat et on construit en même temps."
+    ]
+   },
+   {
+    "h2": "Le temps est la vraie ressource",
+    "p": [
+     "Aucun minuteur ne vous tue ici, mais le temps est la limite, parce que chaque action demande de se tenir à sa place.",
+     "Le choix de chaque minute est : cueillir, cuire, réparer ou acheter ? Qui court entre les quatre sans ordre finit avec un four chaud et un mur ouvert."
+    ]
+   },
+   {
+    "h2": "Le mur monte par étapes",
+    "p": [
+     "Le mur commence fragile et passe à la pierre, puis à la brique, puis à la forteresse, comme le décrit l'éditeur.",
+     "L'amélioration n'est pas un luxe : la vague suivante est plus forte et un mur qui a tenu hier ne tient pas aujourd'hui. Qui dépense en tables finit par défendre un seul mur contre deux vagues."
+    ]
+   },
+   {
+    "h2": "Ce que vendent les dalles",
+    "p": [
+     "Quatre choses s'achètent sur les dalles : des tables, des aides, des canons à tartes et des améliorations du mur.",
+     "Le choix entre elles est l'économie du jeu, car une table augmente le revenu, un canon évite une perte et une aide rend du temps. La fiche ne donne ni prix ni rythme de revenu, et cette page n'invente aucun chiffre."
+    ]
+   },
+   {
+    "h2": "Perdre et recommencer",
+    "p": [
+     "Si les blobs entrent dans le café, les invités partent, et si tous les bâtiments tombent, on recule d'une vague.",
+     "La sanction n'est pas la fin de la partie mais une perte de progression, ce qui rend une nouvelle tentative acceptable. L'éditeur ne donne ni nombre de vagues ni durée d'une journée."
+    ]
+   },
+   {
+    "h2": "Langues et téléphone",
+    "p": [
+     "Parmi les dix-sept langues listées par l'éditeur figure l'arabe (ar-EG), avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+     "Les menus du café sont en arabe, et pas seulement cette page. Le jeu tourne sur les trois plateformes dans les deux orientations et, selon l'éditeur, sans achat intégré."
+    ]
+   },
+   {
+    "h2": "Une première journée",
+    "p": [
+     "Cueillez des baies avant de cuire, car le four ne tourne pas sans ingrédients et les invités n'attendent pas longtemps.",
+     "Construisez un canon avant d'ajouter des tables, car la première vague ne se bat pas avec du revenu. Et allez au trou dès que vous l'entendez, car réparer vite coûte moins que reconstruire."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut un jeu de gestion calme avec une pression légère et aime voir ce qu'il a construit fonctionner devant lui.",
+     "Pas à qui cherche un combat rapide ou le contrôle d'une armée, car tout ici tient dans une paire de mains et un petit espace."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Moose Cafe. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : la boucle du jour, celle de la nuit, les améliorations du mur, les dalles et ce qu'elles vendent, et la règle de perte.",
+     "Nous n'écrivons pas que nous avons cuit une tarte ni réparé un trou, et ce que la fiche ne dit pas, comme le nombre de vagues ou un prix, reste ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "Move with WASD or by dragging, gather berries, bake and serve, and stand on the tiles to buy."
+   ],
+   [
+    "How do I defend the cafe?",
+    "The moose throws berries, the cannons fire over the wall, and holes are repaired by standing next to them."
+   ],
+   [
+    "What are the wall upgrades?",
+    "From a shaky fence to stone, then brick, then a fortress."
+   ],
+   [
+    "What happens if the blobs get in?",
+    "The guests leave, and if every building breaks you roll back one wave."
+   ],
+   [
+    "Does it support Arabic?",
+    "Yes, Arabic (ar-EG) is among the seventeen languages, and the in-game menus are Arabic."
+   ],
+   [
+    "Are there in-game purchases?",
+    "No, the publisher's record lists none."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment jouer ?",
+    "On se déplace avec WASD ou en glissant, on cueille, on cuit et on sert, et on se place sur les dalles pour acheter."
+   ],
+   [
+    "Comment défendre le café ?",
+    "L'élan lance des baies, les canons tirent par-dessus le mur et les trous se réparent en restant à côté."
+   ],
+   [
+    "Quelles sont les améliorations du mur ?",
+    "D'une palissade fragile à la pierre, puis la brique, puis la forteresse."
+   ],
+   [
+    "Que se passe-t-il si les blobs entrent ?",
+    "Les invités partent, et si tous les bâtiments tombent on recule d'une vague."
+   ],
+   [
+    "Le jeu est-il en arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des dix-sept langues, et les menus du jeu sont en arabe."
+   ],
+   [
+    "La boutique du jeu vend-elle quelque chose ?",
+    "Non, la fiche de l'éditeur ne mentionne aucun achat intégré."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for moose-cafe. Facts mirror the Arabic block at tools/gen/ar_playgama/moose-cafe.ar.json exactly, which comes from the Playgama catalogue record: cozy 3D cafe run by a moose mixed with tower defense, bake pies and serve forest guests by day, jelly blobs crawl out of the forest and break the east wall in waves, build and upgrade pie cannons along the wall, upgrade a shaky fence into stone, brick and a fortress, repair holes, keep the blobs out or the guests leave, move with WASD/arrows or drag, stand by a bush for berries, chop firewood, bake and carry pies, step on tiles to buy tables, helpers, cannons and wall upgrades, if every building breaks you roll back one wave, 17 languages including ar-EG with an Arabic interface, no in-game purchases, Android/iOS/Desktop, both orientations. No wave count or day length in the record, so neither page states one. Not played by us; the article says so."
+}
