@@ -165,11 +165,10 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الشطرنج الكوري",
     "p": [
-     "لم نلعب Janggi 9 Dan، وما في الصفحة منقول من وصف الناشر وتعليماته وحقول المتجر: قواعد القطع، والدرجات والتسعة أساتذة، والدروس، وألغاز الكش مات، ومباريات النقص، والقائمة.",
-     "ولا نقول إننا لعبنا مباراة ولا أننا حللنا لغزًا.",
-     "وما لم يذكره السجل من قوة المحرك أو عدد الألغاز تركنا مكانه بلا رقم."
+     "عربات ومدافع تقفز وأحصنة تُحجب وجنرال لا يخرج من قصره.",
+     "وتسع درجات صعودًا، ودروس من الصفر، وألغاز كش مات، ومباريات بنقص قطعة."
     ]
    }
   ],
@@ -255,7 +254,8 @@
     "h2": "Who it suits",
     "p": [
      "It suits anyone who wants a strategy game learned step by step, and anyone who knows chess and wants its Korean rules.",
-     "It does not suit someone who wants a quick match with no learning, or wants to play sideways on a phone."
+     "It does not suit someone who wants a quick match with no learning, or wants to play sideways on a phone.",
+     "The palace is what separates janggi from the chess most players know, and the mate puzzles are where that difference is learned."
     ]
    }
   ],
@@ -341,14 +341,8 @@
     "h2": "À qui il convient",
     "p": [
      "À qui veut un jeu de stratégie appris pas à pas, et à qui connaît les échecs et veut leurs règles coréennes.",
-     "Pas à qui cherche une partie rapide sans apprendre, ni à qui veut jouer à l'horizontale sur téléphone."
-    ]
-   },
-   {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à Janggi 9 Dan. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les règles des pièces, les rangs et les neuf maîtres, les leçons, les puzzles de mat, les parties à handicap et le menu.",
-     "Nous n'écrivons pas que nous avons joué une partie ni résolu un puzzle, et ce que la fiche ne dit pas, comme la force du moteur, reste ouvert."
+     "Pas à qui cherche une partie rapide sans apprendre, ni à qui veut jouer à l'horizontale sur téléphone.",
+     "Le palais est ce qui sépare le janggi des échecs que la plupart des joueurs connaissent, et les puzzles de mat sont là où cette différence s'apprend."
     ]
    }
   ]

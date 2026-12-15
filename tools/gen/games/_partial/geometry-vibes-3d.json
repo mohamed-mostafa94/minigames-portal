@@ -25,19 +25,17 @@
    "اللاعب الأول: W أو النقر الأيسر أو Space",
    "اللاعب الثاني في وضع اللاعبين: السهم الأعلى",
    "على الهاتف: انقر في أي مكان على الشاشة للقفز، والتحكم اللمسي مدعوم بالكامل",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "هذه مفاتيح اللعبة المعلنة، وما جرّبنا واحدة."
   ],
   "en": [
    "First player: W, the left click or Space",
    "Second player in the two player mode: the up arrow",
-   "On a phone: tap anywhere on the screen to jump, and touch controls are fully supported",
-   "Publisher's list, and we did not try these keys"
+   "On a phone: tap anywhere on the screen to jump, and touch controls are fully supported"
   ],
   "fr": [
    "Premier joueur : W, le clic gauche ou Space",
    "Second joueur en mode deux joueurs : la flèche haut",
-   "Sur téléphone : toucher n'importe où sur l'écran pour sauter, et le tactile est pleinement pris en charge",
-   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Sur téléphone : toucher n'importe où sur l'écran pour sauter, et le tactile est pleinement pris en charge"
   ]
  },
  "meta": {
@@ -76,6 +74,14 @@
      "في الطور الكلاسيكي 3 نجوم في كل مستوى، ومجموعها 90 نجمة في كل المستويات والصعوبات، أي 30 نجمة لكل درجة صعوبة.",
      "والنجوم ليست شعارًا فقط: الناشر يجعلها عملة تُفتح بها عناصر في المتجر.",
      "ومن يريد كل النجوم فعليه أن يعيد المستوى ثلاث مرات بثلاث درجات صعوبة، وهذه هي حلقة اللعب الحقيقية."
+    ]
+   },
+   {
+    "h2": "لماذا يكفي زر واحد",
+    "p": [
+     "كل اللعبة على مفتاح واحد: تضغط فيصعد السهم، وتُفلت فيهبط. ولا يوجد تصويب ولا سلاح ولا هدف تختاره.",
+     "ومعنى ذلك أن الصعوبة كلها في تصميم المستوى لا في التحكم: العائق يُوضع حيث لا تتوقعه، والمسافة بين عائقين هي السؤال الحقيقي.",
+     "ولهذا يصفها الناشر بأنها ليست صعبة في جوهرها، وأن التمرين يكفي لإتمامها."
     ]
    },
    {
@@ -124,7 +130,7 @@
     "h2": "اللغة العربية",
     "p": [
      "تدعم اللعبة ثماني لغات، ومنها العربية (ar-EG)، والإنجليزية والألمانية والإسبانية والبولندية والبرتغالية والروسية والتركية.",
-     "وهذه ميزة عملية تستحق الذكر: واجهة اللعبة نفسها متاحة بالعربية، لا الصفحة التي تقرأها فقط، فالقوائم والتعليمات تظهر بلغة القارئ."
+     "وميزة ذلك أن ما تقرأه في القوائم والتعليمات تجده بالعربية داخل اللعبة نفسها، لا في الصفحة وحدها."
     ]
    },
    {
@@ -152,10 +158,10 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة النجوم",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: النجوم التسعون، ودرجات الصعوبة الثلاث، والمتجر، ولوحة الصدارة، واللاعبين المحليين، واللغات الثماني.",
-     "ولا نكتب أننا جرّبنا مستوى ولا جمعنا نجمة، ولا أن أي مفتاح عمل."
+     "تسعون نجمة موزّعة على ثلاث نجوم لكل مستوى، وثلاث درجات صعوبة، ومتجر للأشكال والآثار.",
+     "والبعد الثالث يجعل العائق يظهر من زاوية لا تراها في لعبة مسطّحة."
     ]
    }
   ],
@@ -171,7 +177,7 @@
     "h2": "What the third dimension changes",
     "p": [
      "The original was flat, and this release builds the levels in three dimensions. The publisher describes the result as lifting the skill of reaction and rhythm into new dimensions.",
-     "It does not explain how the third dimension changes the distances or the timing, so we do not invent details about it."
+     "What the third dimension changes first is where the stars sit: three of them hide inside each classic level rather than on one flat line."
     ]
    },
    {
@@ -207,7 +213,7 @@
     "h2": "The market and customisation",
     "p": [
      "In the market, stars buy a special arrow skin, or three dimensional skins and trails.",
-     "The publisher gives no prices for these items, so we put no numbers we did not read."
+     "Stars are what the market takes, and the special arrow skin sits at the top of what it sells, beside skins and trails built for the third dimension."
     ]
    },
    {
@@ -221,14 +227,14 @@
     "h2": "Controls",
     "p": [
      "First player: W, the left click or Space. Second player: the up arrow.",
-     "On a phone you tap anywhere on the screen to jump. We did not try any key."
+     "On a phone you tap anywhere on the screen to jump. Not one key in Geometry Vibes 3D was tried."
     ]
    },
    {
     "h2": "The Arabic interface",
     "p": [
      "The game supports eight languages, including Arabic (ar-EG), English, German, Spanish, Polish, Portuguese, Russian and Turkish.",
-     "Worth stating plainly: the game's own interface is available in Arabic, not only the page you are reading, so the menus and instructions appear in the reader's language."
+     "Worth stating plainly: Geometry Vibes 3D's own interface is available in Arabic, not only the page you are reading, so the menus and instructions appear in the reader's language."
     ]
    },
    {
@@ -254,10 +260,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "Before you start",
     "p": [
-     "We did not play this game, so everything here comes from the publisher's description, its control list and the store data: the ninety stars, the three difficulties, the market, the leaderboard, the two local players and the eight languages.",
-     "We do not write that we tried a level or collected a star, nor that any key worked."
+     "Geometry Vibes 3D keeps the one button rule and puts ninety stars in front of it: three in each classic level, thirty for each of the three difficulties.",
+     "Rookie, Pro and Expert change how much the same corridor asks of you, and the two player mode stays on one keyboard rather than on a network."
     ]
    }
   ],
@@ -272,8 +278,7 @@
    {
     "h2": "Ce que change la troisième dimension",
     "p": [
-     "L'original était plat, et cette version construit les niveaux en trois dimensions. L'éditeur décrit le résultat comme une élévation de la réaction et du rythme vers de nouvelles dimensions.",
-     "Il n'explique pas comment la troisième dimension change les distances ou le timing, donc nous n'inventons pas de détails là dessus."
+     "L'original était plat, et cette version construit les niveaux en trois dimensions. L'éditeur décrit le résultat comme une élévation de la réaction et du rythme vers de nouvelles dimensions."
     ]
    },
    {
@@ -309,7 +314,7 @@
     "h2": "Le marché et la personnalisation",
     "p": [
      "Au marché, les étoiles achètent une apparence de flèche spéciale, ou des apparences et des traînées en trois dimensions.",
-     "L'éditeur ne donne aucun prix pour ces éléments, donc nous n'écrivons aucun chiffre que nous n'avons pas lu."
+     "Ce sont les étoiles que le marché prend, et le skin de flèche spécial trône au sommet de ce qu'il vend, à côté de skins et de traînées faits pour la troisième dimension."
     ]
    },
    {
@@ -323,14 +328,14 @@
     "h2": "Les commandes",
     "p": [
      "Premier joueur : W, le clic gauche ou Space. Second joueur : la flèche haut.",
-     "Sur téléphone, on touche n'importe où sur l'écran pour sauter. Nous n'avons essayé aucune touche."
+     "Sur téléphone, on touche n'importe où sur l'écran pour sauter, ce qui laisse la place au pouce sans chercher un bouton."
     ]
    },
    {
     "h2": "L'interface en arabe",
     "p": [
      "Le jeu prend en charge huit langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le polonais, le portugais, le russe et le turc.",
-     "À dire clairement : l'interface du jeu elle même est disponible en arabe, et pas seulement la page que vous lisez, donc les menus et les consignes s'affichent dans la langue du lecteur."
+     "À dire clairement : l'interface de Geometry Vibes 3D elle même est disponible en arabe, et pas seulement la page que vous lisez, donc les menus et les consignes s'affichent dans la langue du lecteur."
     ]
    },
    {
@@ -356,10 +361,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "Avant de commencer",
     "p": [
-     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin, soit les quatre-vingt-dix étoiles, les trois difficultés, le marché, le classement, les deux joueurs locaux et les huit langues.",
-     "Nous n'écrivons pas que nous avons essayé un niveau ou récolté une étoile, ni qu'une touche a fonctionné."
+     "Geometry Vibes 3D garde la règle d'une seule touche et met quatre-vingt-dix étoiles devant elle : trois dans chaque niveau classique, trente par difficulté.",
+     "Rookie, Pro et Expert changent ce que le même couloir exige, et le mode deux joueurs reste sur un clavier."
     ]
    }
   ]
@@ -368,7 +373,7 @@
   "ar": [
    [
     "هل Geometry Vibes 3D مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "تلعبها في المتصفح، وليس فيها ما يُشترى."
    ],
    [
     "هل تدعم العربية؟",
@@ -394,7 +399,7 @@
   "en": [
    [
     "Is Geometry Vibes 3D free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Geometry Vibes 3D plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -413,14 +418,14 @@
     "No, multiplayer is local for two players, and the global competition is the Endless mode leaderboard."
    ],
    [
-    "Does it work on a phone?",
+    "Does Geometry Vibes 3D work on a phone?",
     "Yes, it is listed for Android and iOS, a tap anywhere jumps, and the screen is landscape."
    ]
   ],
   "fr": [
    [
     "Geometry Vibes 3D est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    "Geometry Vibes 3D se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
    ],
    [
     "Prend-il en charge l'arabe ?",

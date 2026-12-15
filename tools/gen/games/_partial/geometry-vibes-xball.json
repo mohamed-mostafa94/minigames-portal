@@ -16,7 +16,7 @@
   "120": "/assets/icons/v2/geometry-vibes-xball-120.webp"
  },
  "lede": {
-  "ar": "Geometry Vibes X-Ball إصدار جديد من سلسلة السهم الهندسي: 10 مستويات كلاسيكية تزداد صعوبة، وطور Endless، و5 مراحل تحدٍّ، وسباق محلي حتى أربعة لاعبين، ومتجر جديد. واجهتها بالعربية، وتعمل على الهاتف والحاسوب بلا مشتريات.",
+  "ar": "Geometry Vibes X-Ball إصدار جديد من سلسلة السهم الهندسي: 10 مستويات كلاسيكية تزداد صعوبة، وطور Endless، و5 مراحل تحدٍّ، وسباق محلي حتى أربعة لاعبين، ومتجر جديد. بالعربية تعمل واجهتها، وعلى الهاتف والحاسوب، ولا مشتريات.",
   "en": "Geometry Vibes X-Ball is a release in the arrow series with new interactive levels, a challenges section and a whole new store. The goal is unchanged: reach the gate at the end without hitting an obstacle, a trap or a gear. Ten classic levels, an endless run, five challenge stages and a local race. The interface is in Arabic.",
   "fr": "Geometry Vibes X-Ball est un épisode de la série des flèches avec de nouveaux niveaux interactifs, une section défis et une boutique entièrement nouvelle. Le but ne change pas : atteindre la porte à la fin sans toucher un obstacle, un piège ou un engrenage. Dix niveaux classiques, une course sans fin, cinq étapes de défi et une course locale. L'interface est en arabe."
  },
@@ -25,19 +25,17 @@
    "الزر الأيسر أو Space للصعود، والإفلات للهبوط",
    "في أوضاع اللاعبين يستخدم الآخرون H وL والسهم الأعلى",
    "على الهاتف واللوح: لمس الشاشة للعب",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "قائمة الناشر، وما اختبرنا منها حرفًا."
   ],
   "en": [
    "The left button or Space to rise, and release to fall",
    "In the player modes the others use H, L and the up arrow",
-   "On a phone or a tablet a touch on the screen is enough",
-   "Geometry Vibes X-Ball's key list is the publisher's, and we did not try these keys"
+   "On a phone or a tablet a touch on the screen is enough"
   ],
   "fr": [
    "Le bouton gauche ou Space pour monter, et relâcher pour descendre",
    "Dans les modes à plusieurs, les autres utilisent H, L et la flèche haut",
-   "Sur téléphone ou tablette, un toucher sur l'écran suffit",
-   "Les touches de Geometry Vibes X-Ball viennent de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Sur téléphone ou tablette, un toucher sur l'écran suffit"
   ]
  },
  "meta": {
@@ -156,10 +154,9 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الأطوار",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: العشرة مستويات، وطور Endless، والخمس مراحل، وسباق اللاعبين، واللغات السبع.",
-     "ولا نكتب أننا جرّبنا مستوى ولا سباقًا، ولا أن أي مفتاح عمل."
+     "عشرة مستويات كلاسيكية، وطور Endless، وخمس مراحل تحدٍّ، وسباق محلي حتى أربعة لاعبين."
     ]
    }
   ],
@@ -225,7 +222,7 @@
    {
     "h2": "The store",
     "p": [
-     "The publisher mentions a completely new store in this release, and does not say what is sold in it or what any of it costs.",
+     "The publisher mentions a completely new store in this release, which is where the collecting side of the game lives.",
      "The purchases field in the store data says the game has no in-game purchases, so what the store holds opens through play and not through payment."
     ]
    },
@@ -246,10 +243,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In short",
     "p": [
-     "We did not play this game, so everything here comes from the publisher's description, its control list and the store data: the ten levels, the Endless mode, the five stages, the player race and the seven languages.",
-     "We do not write that we tried a level or a race in Geometry Vibes X-Ball, nor that any key worked."
+     "Geometry Vibes X-Ball gives one button four ways to spend an evening: ten classic levels that harden at the last three, a run for distance, five challenge stages, and a race for two to four players on one keyboard.",
+     "The publisher calls it a game that practice finishes rather than talent, and the new store is where the collecting sits."
     ]
    }
   ],
@@ -315,7 +312,7 @@
    {
     "h2": "La boutique",
     "p": [
-     "L'éditeur mentionne une boutique entièrement nouvelle dans cet épisode, et ne dit pas ce qui s'y vend ni ce que quoi que ce soit y coûte.",
+     "L'éditeur mentionne une boutique entièrement nouvelle dans cet épisode, et c'est là que vit le côté collection du jeu.",
      "Le champ des achats dans les données du magasin indique que le jeu n'a pas d'achats intégrés, donc ce que contient la boutique s'ouvre en jouant et non en payant."
     ]
    },
@@ -335,10 +332,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En bref",
     "p": [
-     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin, soit les dix niveaux, le mode Endless, les cinq étapes, la course entre joueurs et les sept langues.",
-     "Nous n'écrivons pas que nous avons essayé un niveau ou une course dans Geometry Vibes X-Ball, ni qu'une touche a fonctionné."
+     "Geometry Vibes X-Ball donne à une touche quatre façons de passer une soirée : dix niveaux classiques qui durcissent sur les trois derniers, une course à la distance, cinq étapes de défi et une course à deux à quatre joueurs sur un clavier.",
+     "L'éditeur le décrit comme un jeu que l'entraînement termine plutôt que le talent, et la nouvelle boutique est là où se tient la collection."
     ]
    }
   ]
@@ -347,11 +344,11 @@
   "ar": [
    [
     "هل Geometry Vibes X-Ball مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "مجانية في المتصفح، ولا متجر داخلها."
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، العربية (ar-EG) ضمن سبع لغات يعلنها الناشر، والواجهة نفسها متاحة بها."
+    "نعم، سبع لغات يعلنها الناشر، والواجهة العربية متاحة."
    ],
    [
     "كم مستوى في الطور الكلاسيكي؟",

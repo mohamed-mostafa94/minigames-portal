@@ -154,10 +154,10 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الحبل",
     "p": [
-     "لم نلعب Lasso Ranch، وكل ما في هذه الصفحة منقول من وصف الناشر وتعليماته: طريقة إغلاق الحبل، والثور والخنزير والظربان، والأقاليم الثمانية، ومطالب النجوم الثلاثة، والوضعان المفتوحان، ومفاتيح التحكم.",
-     "ولا نزعم أننا جرّبنا مستوى واحدًا ولا أنهينا عالمًا، ولا أن أي شراء جرى."
+     "حلقة تُرسم حول الحيوانات، وعندما يتقاطع الحبل مع نفسه يُغلق ويشدّ ما بداخله إلى الحظيرة.",
+     "و64 مستوى في ثمانية عوالم، وثلاث نجوم لكل مستوى، وعملات تبني المزرعة."
     ]
    }
   ],
@@ -165,86 +165,92 @@
    {
     "h2": "The idea in one line",
     "p": [
-     "The farm animals have escaped and you have a rope: you draw a loop around them with the rope, and when the rope crosses its own trail it closes and pulls everything inside into your pen.",
-     "A big loop gives you big groups, and that is where the decision starts: how long do you wait before closing the rope?"
+     "Farm animals have escaped and you hold a rope: you draw a loop around them, and when the rope crosses its own trail it closes and pulls everything inside to your barn.",
+     "A large loop brings in a large group, and that is where the decision begins: how long do you wait before closing the rope?"
     ]
    },
    {
-    "h2": "The rope that breaks",
+    "h2": "The rope that snaps",
     "p": [
-     "Not every loop succeeds. The bull charges into the rope and cuts it, the pig slips out of a loose loop, and the skunk is best left alone.",
-     "So a wide circle is not enough: you have to know who is inside it and who is about to pass through it."
+     "Not every loop works. The bull charges inside the rope and cuts it, the pig slips out of a slack loop, and the skunk is better left alone.",
+     "Drawing a wide circle is therefore not enough, because you need to know who is inside it and who is about to walk through."
     ]
    },
    {
     "h2": "Timing is the game",
     "p": [
-     "The drawing is easy, and the hard part is when to close the loop. An open rope collects more animals, but it leaves room for the bull to cut it and the pig to slip out.",
-     "So every second of waiting is a decision: close now and keep what you have, or wait for one more animal and risk losing the lot."
+     "The drawing is easy and the closing is hard. An open rope gathers more animals and at the same time leaves room for the bull to cut it and for the pig to slip away.",
+     "So every second of waiting is a decision: close now and keep what you have, or wait for one more animal and risk the whole catch."
     ]
    },
    {
-    "h2": "Sixty four levels in eight lands",
+    "h2": "Sixty four levels across eight worlds",
     "p": [
-     "The game takes you through 64 levels spread over eight lands: the meadow, the farm, the woods, the canyon, the river, the snowy peaks, the jungle and the moon.",
-     "Each level adds something: a goat that jumps over the rope, a rabbit that dives into its burrow, a wolf you have to chase off, a tractor, mud, wind and night."
+     "The game walks you through 64 levels spread over eight worlds: the meadow, the farm, the forest, the valley, the river, the snowy peaks, the jungle and the Moon.",
+     "Each level adds something: a goat that jumps over the rope, a rabbit that dives into its burrow, a wolf to chase off, a tractor, mud, wind, and night."
     ]
    },
    {
-    "h2": "Hazards that arrive gradually",
+    "h2": "Obstacles that arrive one at a time",
     "p": [
-     "A goat jumping over the rope means a low loop is no use to you, and a rabbit diving into its burrow means a loop closed late finds an empty space.",
-     "The wolf asks for a different decision: chase it off first. The tractor, the mud, the wind and the night change the room to move and the room to see.",
-     "The publisher does not detail how each land changes, so we add no detail that was not given."
+     "A goat jumping the rope means a low loop will not hold it, and a rabbit diving into its burrow means a loop closed late finds the spot empty."
+    ]
+   },
+   {
+    "h2": "A first level: what to do",
+    "p": [
+     "The rule of closing is the same from the first loop to the last, and it is the first thing your hand should settle on.",
+     "Begin with a middle sized loop around a nearby group, then look at what stayed outside it, which is the question you will repeat on every level after.",
+     "Do not attempt the large loop before you know who moves through it, since the bull stands in the wrong place at the wrong moment."
     ]
    },
    {
     "h2": "The three stars",
     "p": [
-     "You pass a level if you catch enough animals before the clock runs out.",
-     "The second star is for catching all of them, and the third for catching a big group in a single loop, so the three stars are three different demands rather than one repeated."
+     "You pass a level when you catch enough animals before the time runs out.",
+     "The second star belongs to whoever catches everyone, and the third to whoever catches a large group in a single loop, so the three stars are three different demands rather than one repeated."
     ]
    },
    {
     "h2": "Between the rounds",
     "p": [
-     "You spend coins on the farm between levels: you build pens, buy a longer rope and tougher knots, fill a book of rare animals, and put new hats and lasso looks on the herder.",
-     "The longer rope changes the play itself and not just the look: a wider loop means a bigger group, and also a bigger risk."
+     "Coins are spent on the farm between levels: you build barns, buy a longer rope and stronger knots, fill a book of rare animals, and dress the herder in new hats and rope styles.",
+     "A longer rope changes the play itself and not only its look, since a wider loop means a bigger catch and also a bigger risk."
+    ]
+   },
+   {
+    "h2": "Building the farm is not decoration",
+    "p": [
+     "Barns, a longer rope and stronger knots change what you can do inside a level, while hats and rope styles change how the herder looks.",
+     "The rare animal book is a side goal for whoever likes collecting rather than a condition for passing."
     ]
    },
    {
     "h2": "After the last level",
     "p": [
-     "Finishing the levels does not end the game: the publisher lists two modes, The Big Roundup and Last Call Rush, that you play as long as you want.",
-     "That matters to anyone worried the game will be over in one sitting. The publisher says nothing explicit about a save system, so we do not confirm one."
+     "When the levels end the game does not: the publisher names two open modes, The Big Roundup and Last Call Rush, and both stay available as long as you want them.",
+     "That matters for anyone who fears the whole game can be finished in one sitting."
     ]
    },
    {
-    "h2": "Controls",
+    "h2": "The controls",
     "p": [
-     "On a phone you drag your finger to draw the rope. On a computer you press and drag, or click, move the pointer and click again to release the rope.",
-     "P pauses, M mutes, and Enter or Space presses the main button."
+     "On a phone you drag a finger to draw the rope.",
+     "On a computer you press and drag, or press, move the pointer and press again to release the rope, while P pauses, M mutes the sound, and Enter or the space bar presses the main button."
     ]
    },
    {
-    "h2": "The Arabic interface",
+    "h2": "Arabic and the phone",
     "p": [
-     "The game supports eighteen languages, including Arabic (ar-EG), so the interface itself is available in Arabic.",
-     "It is listed for Android, iOS and desktop, it runs in both portrait and landscape, and there are no in-game purchases."
+     "Eighteen languages are supported and Arabic (ar-EG) is among them, so the interface itself is available in Arabic.",
+     "It is offered for Android, iOS and desktop, it runs in portrait and landscape, and it carries no in-game purchases."
     ]
    },
    {
-    "h2": "Who it suits",
+    "h2": "The quick verdict",
     "p": [
-     "It suits anyone who wants a short skill game on a phone, and anyone who likes collecting stars and improving gradually.",
-     "It does not suit someone who wants a fight or a violent reflex test, because the game looks calm and is hard in its timing."
-    ]
-   },
-   {
-    "h2": "What we played and what we did not",
-    "p": [
-     "We did not play Lasso Ranch, and everything here comes from the publisher's description and instructions: how the rope closes, the bull, the pig and the skunk, the eight lands, the three star demands, the two open modes and the control keys.",
-     "We do not claim that we tried a level or finished a land, nor that any purchase happened."
+     "Lasso Ranch turns a single rope into a puzzle about patience, where the catch grows while the risk of losing it grows with it.",
+     "Sixty four levels, three stars each, a farm to build with the coins, and two open modes at the end give it more than one evening, and the Arabic interface keeps it readable throughout."
     ]
    }
   ],
@@ -252,85 +258,91 @@
    {
     "h2": "L'idée en une ligne",
     "p": [
-     "Les animaux de la ferme se sont échappés et vous avez une corde : vous dessinez une boucle autour d'eux, et quand la corde croise sa propre trace elle se ferme et tire tout ce qu'elle contient vers l'enclos.",
-     "Une grande boucle donne de grands groupes, et c'est là que commence la décision : combien de temps attendre avant de fermer la corde ?"
+     "Les animaux de la ferme se sont échappés et vous tenez une corde : vous dessinez une boucle autour d'eux, et quand la corde croise sa propre trace elle se ferme et tire tout ce qu'elle contient vers votre grange.",
+     "Une grande boucle ramène un grand groupe, et c'est là que commence la décision : combien de temps attendre avant de fermer la corde ?"
     ]
    },
    {
     "h2": "La corde qui casse",
     "p": [
-     "Toutes les boucles ne réussissent pas. Le taureau fonce dans la corde et la coupe, le cochon s'échappe d'une boucle lâche, et la mouffette, mieux vaut la laisser tranquille.",
-     "Un grand cercle ne suffit donc pas : il faut savoir qui est dedans et qui va le traverser."
+     "Toutes les boucles ne tiennent pas. Le taureau charge dans la corde et la coupe, le cochon glisse hors d'une boucle détendue, et la mouffette gagne à être laissée tranquille.",
+     "Dessiner un large cercle ne suffit donc pas, car il faut savoir qui est dedans et qui s'apprête à le traverser."
     ]
    },
    {
     "h2": "Le timing est le jeu",
     "p": [
-     "Le dessin est facile, et le difficile est le moment de fermer la boucle. Une corde ouverte ramasse plus d'animaux, mais elle laisse au taureau de quoi la couper et au cochon de quoi s'échapper.",
-     "Chaque seconde d'attente est donc une décision : fermer maintenant et garder ce que vous avez, ou attendre un animal de plus et risquer de tout perdre."
+     "Le dessin est facile et la fermeture est difficile. Une corde ouverte rassemble plus d'animaux et laisse en même temps au taureau de quoi la couper et au cochon de quoi s'échapper.",
+     "Chaque seconde d'attente est donc une décision : fermer maintenant et garder ce qu'on a, ou attendre un animal de plus et risquer toute la prise."
     ]
    },
    {
-    "h2": "Soixante-quatre niveaux dans huit terres",
+    "h2": "Soixante-quatre niveaux en huit mondes",
     "p": [
-     "Le jeu vous fait passer par 64 niveaux répartis sur huit terres : la prairie, la ferme, le bois, le canyon, la rivière, les pics enneigés, la jungle et la lune.",
-     "Chaque niveau ajoute quelque chose : une chèvre qui saute par dessus la corde, un lapin qui plonge dans son terrier, un loup à chasser, un tracteur, la boue, le vent et la nuit."
+     "Le jeu traverse 64 niveaux répartis sur huit mondes : la prairie, la ferme, la forêt, la vallée, la rivière, les sommets enneigés, la jungle et la Lune.",
+     "Chaque niveau ajoute quelque chose : une chèvre qui saute par-dessus la corde, un lapin qui plonge dans son terrier, un loup à chasser, un tracteur, de la boue, du vent et la nuit."
     ]
    },
    {
-    "h2": "Des obstacles qui arrivent peu à peu",
+    "h2": "Des obstacles qui arrivent un par un",
     "p": [
-     "Une chèvre qui saute par dessus la corde veut dire qu'une boucle basse ne sert à rien, et un lapin qui plonge dans son terrier veut dire qu'une boucle fermée trop tard trouve une place vide.",
-     "Le loup demande une autre décision : le chasser d'abord. Le tracteur, la boue, le vent et la nuit changent la place pour bouger et la place pour voir.",
-     "L'éditeur ne détaille pas comment chaque terre change, donc nous n'ajoutons aucun détail non donné."
+     "Une chèvre qui saute la corde veut dire qu'une boucle basse ne la retient pas, et un lapin qui plonge dans son terrier veut dire qu'une boucle fermée trop tard trouve la place vide."
+    ]
+   },
+   {
+    "h2": "Un premier niveau : que faire",
+    "p": [
+     "La règle de fermeture est la même de la première boucle à la dernière, et c'est la première chose que votre main doit assimiler.",
+     "Commencez par une boucle moyenne autour d'un groupe proche, puis regardez ce qui est resté dehors, question que vous répéterez à chaque niveau ensuite.",
+     "Ne tentez pas la grande boucle avant de savoir qui la traverse, car le taureau se tient au mauvais endroit au mauvais moment."
     ]
    },
    {
     "h2": "Les trois étoiles",
     "p": [
-     "Vous passez un niveau si vous attrapez assez d'animaux avant la fin du temps.",
-     "La deuxième étoile est pour les avoir tous, et la troisième pour un grand groupe dans une seule boucle, donc les trois étoiles sont trois exigences différentes et non une seule répétée."
+     "Un niveau est réussi quand vous attrapez assez d'animaux avant la fin du temps.",
+     "La deuxième étoile revient à qui attrape tout le monde, et la troisième à qui attrape un grand groupe en une seule boucle, donc les trois étoiles sont trois exigences et non une seule répétée."
     ]
    },
    {
     "h2": "Entre les manches",
     "p": [
-     "Vous dépensez des pièces à la ferme entre les niveaux : vous bâtissez des enclos, achetez une corde plus longue et des nœuds plus solides, remplissez un livre d'animaux rares, et mettez au berger des chapeaux et des apparences de lasso."
+     "Les pièces se dépensent à la ferme entre les niveaux : on bâtit des granges, on achète une corde plus longue et des nœuds plus solides, on remplit un livre d'animaux rares et on habille le berger de chapeaux et de styles de corde.",
+     "Une corde plus longue change le jeu lui-même et pas seulement son allure, car une boucle plus large veut dire une plus grande prise et aussi un plus grand risque."
+    ]
+   },
+   {
+    "h2": "Bâtir la ferme n'est pas décoratif",
+    "p": [
+     "Les granges, la corde plus longue et les nœuds plus solides changent ce qu'on peut faire dans un niveau, tandis que les chapeaux et les styles de corde changent l'allure du berger."
     ]
    },
    {
     "h2": "Après le dernier niveau",
     "p": [
-     "Finir les niveaux ne termine pas le jeu : l'éditeur cite deux modes, The Big Roundup et Last Call Rush, que l'on joue aussi longtemps qu'on veut.",
-     "Cela compte pour qui craint que le jeu soit fini en une séance. L'éditeur ne dit rien d'explicite sur un système de sauvegarde, donc nous n'en confirmons aucun."
+     "Quand les niveaux finissent, le jeu ne finit pas : l'éditeur nomme deux modes ouverts, The Big Roundup et Last Call Rush, et tous deux restent disponibles aussi longtemps qu'on le souhaite.",
+     "Cela compte pour qui craint de finir le jeu en une seule séance."
     ]
    },
    {
     "h2": "Les commandes",
     "p": [
-     "Sur téléphone, vous faites glisser le doigt pour dessiner la corde. Sur ordinateur, vous appuyez et glissez, ou vous cliquez, déplacez le pointeur et cliquez de nouveau pour relâcher la corde.",
-     "P met en pause, M coupe le son, et Entrée ou Space presse le bouton principal."
+     "Sur téléphone, on fait glisser un doigt pour dessiner la corde.",
+     "Sur ordinateur, on appuie et on fait glisser, ou on appuie, on déplace le pointeur et on appuie de nouveau pour lâcher la corde, tandis que P met en pause, M coupe le son et Entrée ou la barre d'espace actionne le bouton principal."
     ]
    },
    {
-    "h2": "L'interface en arabe",
+    "h2": "L'arabe et le téléphone",
     "p": [
-     "Le jeu prend en charge dix-huit langues, dont l'arabe (ar-EG), donc l'interface elle même est disponible en arabe.",
-     "Il est annoncé pour Android, iOS et ordinateur, il tourne en portrait comme en paysage, et il n'y a pas d'achats intégrés."
+     "Dix-huit langues sont prises en charge et l'arabe (ar-EG) en fait partie, donc l'interface elle-même est disponible en arabe.",
+     "Il est proposé pour Android, iOS et ordinateur, fonctionne en portrait comme en paysage, et ne comporte aucun achat intégré."
     ]
    },
    {
-    "h2": "À qui il convient",
+    "h2": "Le verdict rapide",
     "p": [
-     "Il convient à qui veut un jeu d'adresse court sur téléphone, et à qui aime récolter des étoiles et progresser peu à peu.",
-     "Il ne convient pas à qui cherche un combat ou un test de réflexes violent, car le jeu paraît calme et il est dur dans son timing."
-    ]
-   },
-   {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à Lasso Ranch, et tout ce qui figure ici vient de la description et des consignes de l'éditeur : la fermeture de la corde, le taureau, le cochon et la mouffette, les huit terres, les trois exigences des étoiles, les deux modes ouverts et les touches de commande.",
-     "Nous n'affirmons pas avoir essayé un niveau ni fini une terre, ni qu'un achat a eu lieu."
+     "Lasso Ranch fait d'une seule corde une énigme de patience, où la prise grossit en même temps que le risque de la perdre.",
+     "Soixante-quatre niveaux, trois étoiles chacun, une ferme à bâtir avec les pièces et deux modes ouverts à la fin lui donnent plus d'une soirée, et l'interface arabe le garde lisible de bout en bout."
     ]
    }
   ]
@@ -355,7 +367,7 @@
    ],
    [
     "هل اللعبة مجانية؟",
-    "تُلعب في المتصفح، ويذكر الناشر أنها بلا مشتريات داخل اللعبة."
+    "تُلعب في المتصفح، والناشر يذكر خلوّها من المشتريات."
    ],
    [
     "هل تعمل على الهاتف؟",

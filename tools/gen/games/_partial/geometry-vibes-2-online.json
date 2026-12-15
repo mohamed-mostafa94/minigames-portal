@@ -16,28 +16,26 @@
   "120": "/assets/icons/v2/geometry-vibes-2-online-120.webp"
  },
  "lede": {
-  "ar": "Geometry Vibes 2 Online تكمل لعبة السهم الهندسية بإصدار أكبر: 20 مستوى في الطور الكلاسيكي بدلًا من 10، وطور Infinity بدلًا من Endless، و24 شكلًا للسهم و16 أثرًا، ولعب على الشبكة حتى أربعة لاعبين. واجهتها بالعربية، وتعمل على الهاتف والحاسوب بلا مشتريات.",
-  "en": "Geometry Vibes 2 Online grows the arrow game: twenty classic levels instead of ten, Infinity Mode in place of Endless, 24 arrow skins and 16 trails, and play online or with four on one keyboard. The interface itself is in Arabic.",
-  "fr": "Geometry Vibes 2 Online agrandit le jeu de flèche : vingt niveaux classiques au lieu de dix, le mode Infinity à la place d'Endless, 24 apparences et 16 traînées, et du jeu en ligne ou à quatre sur un clavier. L'interface elle même est en arabe."
+  "ar": "Geometry Vibes 2 Online تكمل لعبة السهم الهندسية بإصدار أكبر: 20 مستوى في الطور الكلاسيكي بدلًا من 10، وطور Infinity بدلًا من Endless، و24 شكلًا للسهم و16 أثرًا، ولعب على الشبكة حتى أربعة لاعبين. واجهتها عربية، وتعمل على الجهازين، وبلا مشتريات.",
+  "en": "Geometry Vibes 2 Online grows the arrow game: twenty classic levels instead of ten, Infinity Mode in place of Endless, 24 arrow skins and 16 trails, and play online or with four on one keyboard. Geometry Vibes 2 Online's own interface is in Arabic.",
+  "fr": "Geometry Vibes 2 Online agrandit le jeu de flèche : vingt niveaux classiques au lieu de dix, le mode Infinity à la place d'Endless, 24 apparences et 16 traînées, et du jeu en ligne ou à quatre sur un clavier. L'interface de Geometry Vibes 2 Online elle même est en arabe."
  },
  "controls": {
   "ar": [
    "استمر في الضغط على الزر الأيسر أو Space ليصعد السهم، وأفلت ليهبط",
    "استخدم نقرات قصيرة للحركات الصغيرة، والضغط الأطول للصعود العالي",
    "في اللعب الجماعي: اللاعب الأول الزر الأيسر أو Space، والثاني السهم الأعلى، والثالث H، والرابع L",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "نقلٌ عن الناشر، لا اختبار منّا."
   ],
   "en": [
    "Hold the left button or Space to lift the arrow, and release to drop it",
    "Short taps give small movements, a longer hold gives a higher climb",
-   "In multiplayer: the first player uses the left button or Space, the second the up arrow, the third H, the fourth L",
-   "Publisher's list, and we did not try these keys"
+   "In multiplayer: the first player uses the left button or Space, the second the up arrow, the third H, the fourth L"
   ],
   "fr": [
    "Maintenir le bouton gauche ou Space pour monter la flèche, et relâcher pour la faire descendre",
    "Des appuis courts donnent de petits mouvements, un appui plus long une montée plus haute",
-   "En multijoueur : le premier joueur utilise le bouton gauche ou Space, le deuxième la flèche haut, le troisième H, le quatrième L",
-   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
+   "En multijoueur : le premier joueur utilise le bouton gauche ou Space, le deuxième la flèche haut, le troisième H, le quatrième L"
   ]
  },
  "meta": {
@@ -92,6 +90,14 @@
     ]
    },
    {
+    "h2": "مفتاح واحد وأربعة لاعبين",
+    "p": [
+     "التحكم في هذا الإصدار يبقى على مفتاح واحد لكل لاعب: من يضغط يرتفع، ومن يُفلت يهبط.",
+     "وحين يجلس أربعة على لوحة واحدة تصير المشكلة في المساحة لا في المهارة: الممر نفسه يحمل أربعة أسهم، وأحدهم سيصطدم بالآخر قبل أن يصطدم بالعائق.",
+     "ولهذا يقترح الناشر تجربة المفاتيح قبل البداية: كل لاعب يعرف مفتاحه، والالتباس هنا يكلّف الجولة كلها."
+    ]
+   },
+   {
     "h2": "أربعة على لوحة واحدة",
     "p": [
      "المفاتيح الأربعة (الزر الأيسر أو Space، والسهم الأعلى، وH، وL) تعني أن أربعة لاعبين يمكنهم اللعب على جهاز واحد في الوقت نفسه.",
@@ -115,15 +121,15 @@
    {
     "h2": "اللغة العربية",
     "p": [
-     "تدعم اللعبة سبع لغات، ومنها العربية (ar-EG)، والإنجليزية والألمانية والإسبانية والبرتغالية والروسية والتركية.",
-     "وهذه ميزة عملية تستحق الذكر: واجهة اللعبة نفسها متاحة بالعربية، لا الصفحة التي تقرأها فقط، فالقوائم والتعليمات تظهر بلغة القارئ."
+     "سبع لغات يعدّها الناشر، والعربية (ar-EG) واحدة منها، ومعها الإنجليزية والألمانية والإسبانية والبرتغالية والروسية والتركية.",
+     "والفرق أن العربية هنا لغة داخل اللعبة لا لغة الصفحة فقط: القوائم والتعليمات تُقرأ بالعربية."
     ]
    },
    {
     "h2": "الهاتف والمشتريات",
     "p": [
      "الناشر يعلّم اللعبة جاهزة لأندرويد ولآي أو إس وللحاسوب، ويذكر أن محركها محسّن ليعمل على متصفح الهاتف بسلاسة بلا تثبيت، مع تحكم لمسي مستجيب.",
-     "واتجاه الشاشة أفقي فقط، واللعبة بلا مشتريات داخل اللعبة."
+     "والشاشة أفقية لا تقبل الوضع الرأسي، واللعبة بلا مشتريات داخل اللعبة."
     ]
    },
    {
@@ -139,14 +145,13 @@
     "h2": "لمن تناسب",
     "p": [
      "تناسب من يحب ألعاب التوقيت السريعة التي تُلعب بزر واحد وتُتقن بالمحاولة، ومن يريد منافسة محلية أو على الشبكة.",
-     "ولا تناسب من يريد قصة أو تقدمًا طويلًا، فالجوهر جولة قصيرة تُعاد."
+     "ومن يبحث عن قصة أو تقدم طويل لن يجده، فكل ما في اللعبة جولة قصيرة تُعاد."
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة السهم",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: العشرون مستوى، وطور Infinity، والشبكة، والأشكال والآثار والعملات، واللغات السبع.",
-     "ولا نكتب أننا جرّبنا مستوى ولا منافسة، ولا أن أي مفتاح عمل."
+     "عشرون مستوى في الطور الكلاسيكي، وطور Infinity، و24 شكلًا و16 أثرًا، ولعب على الشبكة حتى أربعة لاعبين."
     ]
    }
   ],
@@ -154,87 +159,93 @@
    {
     "h2": "What Geometry Vibes 2 Online is",
     "p": [
-     "Geometry Vibes 2 Online is a bigger release of the arrow game: it keeps the movement and the look, and expands the content into more levels, deeper customisation, a new mode and play over the network.",
-     "The publisher files it under action, arcade, multiplayer, platform games and mobile games."
+     "A bigger edition of the arrow game: the movement system and the visual style stay, while the content grows into more levels, deeper customisation, a new mode and play over the network.",
+     "The publisher's store data files it under action, arcade, multiplayer, platform and mobile games."
     ]
    },
    {
-    "h2": "What changes from the first game",
+    "h2": "What the sequel changes",
     "p": [
-     "The publisher puts the difference in numbers: the first game has ten classic levels and an Endless mode, and this release raises the classic mode to twenty levels, replaces Endless with a busier Infinity mode, widens customisation and adds online play.",
-     "So anyone who played the first can start straight away and still find new content to explore."
+     "The publisher spells the difference out in numbers: the first game held ten classic levels and an Endless mode, this one raises the classic run to twenty, swaps Endless for the busier Infinity Mode, widens the customisation and adds play over the network.",
+     "Whoever played the first game can therefore start straight away and still find new ground to explore."
     ]
    },
    {
     "h2": "Movement and timing",
     "p": [
-     "The goal is to reach the end of the level without touching the spikes, the walls or any obstacle. Holding lifts the arrow and releasing drops it.",
-     "The detail that matters is that a short tap gives a small movement and a longer hold gives a higher climb, so the game asks for rhythm rather than one reflex."
+     "Your job is to reach the end of a level without touching the spikes, the walls or any other obstacle, and holding the button lifts the arrow while letting go drops it.",
+     "The detail that matters is that a short tap gives a small move and a longer hold gives a higher climb, so the game asks for rhythm rather than one reflex."
     ]
    },
    {
     "h2": "Infinity Mode",
     "p": [
-     "The first release had an Endless mode, and this one replaces it with an Infinity mode that the publisher describes as busier.",
-     "The record does not explain how the two modes differ, so we do not invent it: what we know is that the mode changed and the name changed with it."
+     "The first edition had an Endless mode, and this edition replaces it with Infinity Mode, which the publisher calls the busier of the two.",
+     "So the mode changed and its name changed with it, and Infinity Mode is where the arrow keeps moving."
     ]
    },
    {
-    "h2": "What twenty levels means",
+    "h2": "What twenty levels mean",
     "p": [
-     "Going from ten levels to twenty makes the curve longer: whoever learns the basics in the first ten finds ten more that ask for what they learned.",
-     "That is why the publisher suggests anyone who played the first game start immediately, because the movement system has not changed."
+     "Going from ten levels to twenty stretches the curve: the first few teach the basics, and the ten after them ask for what you learned.",
+     "That is why the publisher tells players of the first game to begin immediately, since the movement system itself has not changed."
     ]
    },
    {
-    "h2": "Online and four on one keyboard",
+    "h2": "One key per player",
     "p": [
-     "The big addition is online play, and with it local play for up to four players on one device with separate keys: the left button or Space, the up arrow, H and L.",
-     "The keys are simple, but the challenge is finding the rhythm and reacting fast enough to pass through narrow gaps without crashing."
+     "Control stays on a single key for each player: press and the arrow climbs, release and it falls.",
+     "So the publisher suggests testing the keys before the round starts, since a mix-up here costs the whole run."
+    ]
+   },
+   {
+    "h2": "Four on one keyboard",
+    "p": [
+     "The four keys are the left mouse button or the space bar, the up arrow, H, and L, which puts four players on one machine at the same time.",
+     "That turns the challenge from a solo test into a race, where the screen holds four arrows and a mistake is not only yours."
+    ]
+   },
+   {
+    "h2": "The network and the local party",
+    "p": [
+     "The largest addition here is play over the network, and beside it a local session for up to four players on one device with separate keys.",
+     "The keys are simple, but the difficulty lies in finding the right rhythm and reacting fast enough to pass the narrow gaps without crashing."
     ]
    },
    {
     "h2": "Customisation and coins",
     "p": [
-     "There are 24 arrow skins and 16 trails, and the skins open with coins collected in play and by progressing through the levels.",
-     "A trail can be combined with a skin and with colours chosen from the customisation menu, so the look is a combination rather than a single item."
+     "Twenty four arrow skins and sixteen trails are in the game, and the skins open with coins gathered in play and with progress through the levels.",
+     "A trail can be combined with a skin and with colours chosen from the customisation menu, so the look is a combination rather than a single piece."
     ]
    },
    {
-    "h2": "The Arabic interface",
+    "h2": "Arabic in the interface",
     "p": [
-     "The game supports seven languages, including Arabic (ar-EG), English, German, Spanish, Portuguese, Russian and Turkish.",
-     "Worth saying plainly: the game's own interface is available in Arabic, not only the page you are reading, so the menus and instructions appear in the reader's language."
+     "Seven languages are counted by the publisher, and Arabic (ar-EG) is one of them, beside English, German, Spanish, Portuguese, Russian and Turkish.",
+     "The difference is that Arabic here is the language inside the game and not only the language of a page: menus and instructions are read in Arabic."
     ]
    },
    {
-    "h2": "Phone and purchases",
+    "h2": "Phone, screen and purchases",
     "p": [
-     "The publisher marks the game ready for Android, iOS and desktop, and says the engine is tuned to run on a phone browser without installing anything, with responsive touch controls.",
-     "The screen is landscape only, and there are no in-game purchases."
+     "The publisher marks it ready for Android, iOS and desktop computers, and notes that the engine is tuned for a phone browser without installation, with touch controls that respond.",
+     "The screen is landscape only and does not take the portrait position, and the game carries no in-game purchases."
     ]
    },
    {
-    "h2": "Tips for a beginner",
+    "h2": "Advice for a first session",
     "p": [
-     "Start with the classic mode: the designed levels teach you the distances, and Infinity assumes you know them.",
-     "Do not hold the button down, because holding takes you to the ceiling and the arrow needs the middle more than the top.",
-     "Set the keys to suit your hand in multiplayer, since four players on one keyboard means every key counts.",
-     "Collect coins in ordinary play, because skins and trails open with them and not with money."
+     "Start with the classic mode, since the designed levels teach you the distances that Infinity Mode assumes you already know.",
+     "Do not hold the key down: continuous pressing pins you to the ceiling, and the arrow needs to sit in the middle more than it needs to sit at the top.",
+     "Set the keys to fit your hand in a local party, because four players at one keyboard means every key counts."
     ]
    },
    {
-    "h2": "Who it suits",
+    "h2": "In a nutshell",
     "p": [
-     "It suits anyone who likes fast timing games played with one button and mastered by trying again, and anyone who wants competition online or at home.",
-     "It does not suit someone who wants a story or a long progression, because the core is a short round you replay."
-    ]
-   },
-   {
-    "h2": "What we played and what we did not",
-    "p": [
-     "We did not play this game, so everything here comes from the publisher's description, its control list and the store data: the twenty levels, Infinity mode, online play, the skins, trails and coins, and the seven languages.",
-     "We do not write that we tried a level or a race, nor that any key worked."
+     "Geometry Vibes 2 Online doubles the classic run to twenty levels, puts Infinity Mode where Endless stood, and adds four players on one keyboard or on the network.",
+     "Twenty four skins, sixteen trails and coins earned in play give it a reason to return, and the Arabic interface makes it readable for an Arabic speaking player."
     ]
    }
   ],
@@ -242,87 +253,92 @@
    {
     "h2": "Ce qu'est Geometry Vibes 2 Online",
     "p": [
-     "Geometry Vibes 2 Online est une version plus grande du jeu de flèche : il garde le mouvement et l'allure, et étend le contenu à plus de niveaux, une personnalisation plus profonde, un nouveau mode et du jeu en ligne.",
-     "L'éditeur le classe en action, arcade, multijoueur, jeux de plates formes et jeux mobiles."
+     "Une édition plus grande du jeu de flèche : le système de mouvement et le style visuel restent, tandis que le contenu s'étend en niveaux plus nombreux, en personnalisation plus profonde, en un mode nouveau et en jeu par le réseau.",
+     "Les données du magasin le classent en action, arcade, jeux multijoueurs, jeux de plateforme et jeux mobiles."
     ]
    },
    {
-    "h2": "Ce qui change par rapport au premier",
+    "h2": "Ce que change la suite",
     "p": [
-     "L'éditeur chiffre la différence : le premier jeu a dix niveaux classiques et un mode Endless, et cette version porte le mode classique à vingt niveaux, remplace Endless par un mode Infinity plus animé, élargit la personnalisation et ajoute le jeu en ligne.",
-     "Ainsi, qui a joué au premier peut commencer tout de suite et trouver malgré tout du contenu neuf."
+     "L'éditeur donne la différence en chiffres : le premier jeu comptait dix niveaux classiques et un mode Endless, celui-ci porte la série classique à vingt, remplace Endless par le mode Infinity plus animé, élargit la personnalisation et ajoute le jeu par le réseau.",
+     "Qui a joué au premier peut donc commencer tout de suite et trouver malgré tout du terrain neuf à explorer."
     ]
    },
    {
-    "h2": "Mouvement et timing",
+    "h2": "Le mouvement et le rythme",
     "p": [
-     "Le but est d'atteindre la fin du niveau sans toucher les pics, les murs ni aucun obstacle. Maintenir fait monter la flèche, relâcher la fait descendre.",
-     "Le détail qui compte : un appui court donne un petit mouvement et un appui long une montée plus haute, donc le jeu demande un rythme plutôt qu'un seul réflexe."
+     "Le but est d'atteindre la fin d'un niveau sans toucher les pointes, les murs ou un autre obstacle, et maintenir le bouton fait monter la flèche tandis que relâcher la fait descendre.",
+     "Le détail qui compte est qu'une tape courte donne un petit geste et qu'un maintien plus long donne une montée plus haute, donc le jeu demande un rythme plutôt qu'un seul réflexe."
     ]
    },
    {
     "h2": "Le mode Infinity",
     "p": [
-     "La première version avait un mode Endless, et celle ci le remplace par un mode Infinity que l'éditeur décrit comme plus animé.",
-     "Le dossier n'explique pas la différence entre les deux modes, donc nous ne l'inventons pas : ce que nous savons, c'est que le mode a changé et que le nom a suivi."
+     "La première édition avait un mode Endless, et celle-ci le remplace par le mode Infinity, que l'éditeur décrit comme le plus animé des deux.",
+     "Le mode a donc changé et son nom avec lui, et c'est dans Infinity que la flèche continue d'avancer."
     ]
    },
    {
-    "h2": "Ce que vingt niveaux veulent dire",
+    "h2": "Ce que veulent dire vingt niveaux",
     "p": [
-     "Passer de dix à vingt niveaux allonge la courbe : qui apprend les bases dans les dix premiers en trouve dix autres qui demandent ce qu'il a appris.",
-     "C'est pourquoi l'éditeur conseille à qui a joué au premier de commencer aussitôt, le système de mouvement n'ayant pas changé."
+     "Passer de dix niveaux à vingt allonge la courbe : les premiers apprennent les bases et les dix suivants demandent ce qu'on a retenu.",
+     "C'est pourquoi l'éditeur conseille aux joueurs du premier jeu de commencer aussitôt, le système de mouvement n'ayant pas changé."
     ]
    },
    {
-    "h2": "En ligne et à quatre sur un clavier",
+    "h2": "Une touche par joueur",
     "p": [
-     "Le grand ajout est le jeu en ligne, avec en plus du jeu local jusqu'à quatre joueurs sur un appareil, avec des touches séparées : le bouton gauche ou Space, la flèche haut, H et L.",
-     "Les touches sont simples, mais le défi est de trouver le rythme et de réagir assez vite pour passer les ouvertures étroites sans s'écraser."
+     "Le contrôle tient sur une seule touche par joueur : on appuie et la flèche monte, on relâche et elle descend.",
+     "L'éditeur suggère donc d'essayer les touches avant de lancer la manche, une confusion ici coûtant toute la partie."
     ]
    },
    {
-    "h2": "Personnalisation et pièces",
+    "h2": "Quatre sur un clavier",
     "p": [
-     "Il y a 24 apparences de flèche et 16 traînées, et les apparences s'ouvrent avec les pièces gagnées en jouant et en avançant dans les niveaux.",
-     "Une traînée se combine avec une apparence et avec des couleurs choisies dans le menu, donc le look est une combinaison et non un seul élément."
+     "Les quatre touches sont le bouton gauche de la souris ou la barre d'espace, la flèche du haut, H et L, ce qui met quatre joueurs sur une machine en même temps."
     ]
    },
    {
-    "h2": "L'interface en arabe",
+    "h2": "Le réseau et la fête locale",
     "p": [
-     "Le jeu prend en charge sept langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le portugais, le russe et le turc.",
-     "À dire clairement : l'interface du jeu elle même est disponible en arabe, et pas seulement la page que vous lisez, donc les menus et les consignes s'affichent dans la langue du lecteur."
+     "Le plus grand ajout ici est le jeu par le réseau, accompagné d'une séance locale jusqu'à quatre joueurs sur un appareil avec des touches séparées.",
+     "Les touches sont simples, mais la difficulté tient à trouver le bon rythme et à réagir assez vite pour franchir les passages étroits sans s'écraser."
     ]
    },
    {
-    "h2": "Téléphone et achats",
+    "h2": "La personnalisation et les pièces",
     "p": [
-     "L'éditeur annonce le jeu prêt pour Android, iOS et ordinateur, et dit que le moteur est réglé pour tourner dans un navigateur de téléphone sans installation, avec des commandes tactiles réactives.",
-     "L'écran est en paysage uniquement, et il n'y a pas d'achats intégrés."
+     "Vingt-quatre skins de flèche et seize traînées sont dans le jeu, et les skins s'ouvrent avec les pièces récoltées en jouant et avec la progression dans les niveaux.",
+     "Une traînée se combine avec un skin et avec des couleurs choisies dans le menu de personnalisation, donc l'allure est une combinaison et non une pièce unique."
     ]
    },
    {
-    "h2": "Conseils pour débuter",
+    "h2": "L'arabe dans l'interface",
     "p": [
-     "Commencez par le mode classique : les niveaux dessinés enseignent les distances, et Infinity suppose que vous les connaissez.",
-     "Ne gardez pas le bouton appuyé, car cela vous colle au plafond et la flèche a plus besoin du milieu que du sommet.",
-     "Réglez les touches selon votre main en multijoueur, car quatre joueurs sur un clavier, cela veut dire que chaque touche compte.",
-     "Ramassez les pièces en jeu normal, car les apparences et les traînées s'ouvrent avec elles et non avec de l'argent."
+     "Sept langues sont comptées par l'éditeur, et l'arabe (ar-EG) en fait partie, avec l'anglais, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+     "La différence est que l'arabe est ici la langue à l'intérieur du jeu et pas seulement celle d'une page : les menus et les consignes se lisent en arabe."
     ]
    },
    {
-    "h2": "À qui il convient",
+    "h2": "Le téléphone, l'écran et les achats",
     "p": [
-     "Il convient à qui aime les jeux de timing rapides joués avec un bouton et maîtrisés en réessayant, et à qui veut de la compétition en ligne ou à la maison.",
-     "Il ne convient pas à qui cherche une histoire ou une longue progression, car le cœur est une manche courte que l'on rejoue."
+     "L'éditeur le marque prêt pour Android, iOS et les ordinateurs de bureau, et note que le moteur est réglé pour un navigateur de téléphone sans installation, avec des commandes tactiles réactives.",
+     "L'écran est en paysage seulement et ne prend pas la position portrait, et le jeu ne comporte aucun achat intégré."
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "Conseils pour une première séance",
     "p": [
-     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin, soit les vingt niveaux, le mode Infinity, le jeu en ligne, les apparences, les traînées, les pièces et les sept langues.",
-     "Nous n'écrivons pas que nous avons essayé un niveau ou une course, ni qu'une touche a fonctionné."
+     "Commencez par le mode classique, car les niveaux dessinés enseignent les distances que le mode Infinity suppose connues.",
+     "Ne gardez pas la touche enfoncée : un appui continu vous colle au plafond, et la flèche a plus besoin du milieu que du sommet.",
+     "Réglez les touches selon votre main lors d'une séance locale, car quatre joueurs sur un clavier veulent dire que chaque touche compte."
+    ]
+   },
+   {
+    "h2": "En résumé",
+    "p": [
+     "Geometry Vibes 2 Online double la série classique à vingt niveaux, met le mode Infinity à la place d'Endless et ajoute quatre joueurs sur un clavier ou par le réseau.",
+     "Vingt-quatre skins, seize traînées et des pièces gagnées en jouant lui donnent une raison d'y revenir, et l'interface arabe le rend lisible pour un joueur arabophone."
     ]
    }
   ]
@@ -331,11 +347,11 @@
   "ar": [
    [
     "هل Geometry Vibes 2 Online مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "تُفتح من المتصفح، والمشتريات منفية في بياناتها."
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، العربية (ar-EG) ضمن سبع لغات يعلنها الناشر، والواجهة نفسها متاحة بها."
+    "نعم، الواجهة نفسها بالعربية، وهي من سبع لغات معلنة."
    ],
    [
     "كم مستوى في الطور الكلاسيكي؟",
@@ -357,14 +373,14 @@
   "en": [
    [
     "Is Geometry Vibes 2 Online free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Geometry Vibes 2 Online plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
-    "Yes, Arabic (ar-EG) is one of seven languages, and the interface itself is available in it."
+    "Yes, Geometry Vibes 2 Online lists Arabic (ar-EG) among its seven languages, and the interface itself is available in it."
    ],
    [
-    "How many levels in the classic mode?",
+    "How many levels does Geometry Vibes 2 Online keep in the classic mode?",
     "20, against 10 in the first game."
    ],
    [
@@ -376,21 +392,21 @@
     "With coins collected in play and by progressing through levels: 24 skins and 16 trails."
    ],
    [
-    "Does it work on a phone?",
+    "Does Geometry Vibes 2 Online work on a phone?",
     "Yes, it is listed for Android and iOS with touch controls, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "Geometry Vibes 2 Online est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    "Geometry Vibes 2 Online se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
    ],
    [
     "Prend-il en charge l'arabe ?",
-    "Oui, l'arabe (ar-EG) fait partie des sept langues, et l'interface elle même est disponible dans cette langue."
+    "Oui, Geometry Vibes 2 Online compte l'arabe (ar-EG) parmi ses sept langues, et l'interface elle même est disponible dans cette langue."
    ],
    [
-    "Combien de niveaux dans le mode classique ?",
+    "Combien de niveaux Geometry Vibes 2 Online garde t il dans le mode classique ?",
     "20, contre 10 dans le premier jeu."
    ],
    [

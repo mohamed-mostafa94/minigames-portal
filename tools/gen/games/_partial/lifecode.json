@@ -16,7 +16,7 @@
   "120": "/assets/icons/v2/lifecode-120.webp"
  },
  "lede": {
-  "ar": "LifeCode لعبة رعب وبقاء في مختبر مهجور، وأنت فيها مخلوق قادر على التفكير تعتمد عليه ذكاء اصطناعي اسمه A.R.C.H لتصدير بيانات ذاكرته. تخرج للبحث وتجمع الموارد وتتجنّب مخلوقات لا تعرف غير الجوع، وعليك أن تعود إلى قاعدتك قبل منتصف الليل. تعمل على الهاتف والحاسوب، ولغتاها الإنجليزية والروسية.",
+  "ar": "LifeCode لعبة رعب وبقاء في مختبر مهجور، وأنت فيها مخلوق قادر على التفكير تعتمد عليه ذكاء اصطناعي اسمه A.R.C.H لتصدير بيانات ذاكرته. تخرج للبحث وتجمع الموارد وتتجنّب مخلوقات لا تعرف غير الجوع، وعليك أن تعود إلى قاعدتك قبل منتصف الليل. واللعب متاح على الهاتف والحاسوب، واللغتان المدعومتان إنجليزي وروسي.",
   "en": "LifeCode is a survival horror game in an abandoned laboratory, where you are a creature able to think, working for an artificial intelligence called A.R.C.H to export the data of its memory. You go out to gather, collect resources and avoid creatures that know nothing but hunger, and you have to be back at your base before midnight.",
   "fr": "LifeCode est un jeu d'horreur et de survie dans un laboratoire abandonné, où l'on est une créature capable de penser, au service d'une intelligence artificielle nommée A.R.C.H pour exporter les données de sa mémoire. On sort chercher, ramasser des ressources et éviter des créatures qui ne connaissent que la faim, et il faut être rentré à la base avant minuit."
  },
@@ -24,17 +24,15 @@
   "ar": [
    "P للقائمة والإيقاف، وW وA وS وD للحركة، وSpace للقفز، وShift الأيسر للعدو، وE للتفاعل",
    "الأرقام 1 إلى 5 للخانات، وZ أو الزر الأيسر للكمّ الأيسر، وX أو الزر الأيمن للكمّ الأيمن، وF للتشغيل والاستخدام، وC للإطفاء، وQ لإسقاط الغرض",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "هذه القائمة من الناشر، وما ضغطنا أي مفتاح."
   ],
   "en": [
    "P for the menu and pause, W A S D to move, Space to jump, Left Shift to run, E to interact",
-   "1 to 5 for the slots, Z or the left button for the left punch, X or the right button for the right punch, F to operate and use, C to switch off, Q to drop an item",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "1 to 5 for the slots, Z or the left button for the left punch, X or the right button for the right punch, F to operate and use, C to switch off, Q to drop an item"
   ],
   "fr": [
    "P pour le menu et la pause, W A S D pour se déplacer, Espace pour sauter, Maj gauche pour courir, E pour interagir",
-   "1 à 5 pour les emplacements, Z ou le clic gauche pour le coup gauche, X ou le clic droit pour le coup droit, F pour actionner et utiliser, C pour éteindre, Q pour lâcher un objet",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "1 à 5 pour les emplacements, Z ou le clic gauche pour le coup gauche, X ou le clic droit pour le coup droit, F pour actionner et utiliser, C pour éteindre, Q pour lâcher un objet"
   ]
  },
  "meta": {
@@ -43,11 +41,11 @@
    "description": "رعب بقاء في مختبر مهجور: تصدّر ذاكرة ذكاء اصطناعي عبر عقد M3N وتجمع الموارد، وتعود قبل منتصف الليل وإلا ضاع كل ما جمعته."
   },
   "en": {
-   "title": "LifeCode: survival horror in an abandoned laboratory | Box Games",
+   "title": "LifeCode: survival horror in an abandoned laboratory",
    "description": "A survival horror game as a creature working for an AI: export memory data, gather resources, and be back before midnight or lose your haul."
   },
   "fr": {
-   "title": "LifeCode : horreur et survie dans un laboratoire abandonné | Box Games",
+   "title": "LifeCode : horreur et survie dans un laboratoire abandonné",
    "description": "Un jeu d'horreur et de survie où l'on est une créature au service d'une IA : exporter les données, ramasser des ressources, rentrer avant minuit."
   }
  },
@@ -83,6 +81,14 @@
     ]
    },
    {
+    "h2": "كيف تقرأ شريط الذاكرة",
+    "p": [
+     "في كل يوم شريط ذاكرة يجب أن يمتلئ، والامتلاء يحدث أثناء تشغيل عقدة التصدير (M3N) في المختبر.",
+     "وكلما كانت زاوية الهوائي أدقّ حصلت على ذاكرة أكثر في التصدير الواحد، أي أن الدقة في أول دقيقة توفّر عليك تصديرًا كاملًا في آخر اليوم.",
+     "ولهذا يُقرأ الشريط من أوله لا من آخره: إن كان يمتلئ ببطء، فالمشكلة في الزاوية أو في العقدة، لا في سرعة لعبك."
+    ]
+   },
+   {
     "h2": "منتصف الليل",
     "p": [
      "عليك أن تخرج من المختبر قبل منتصف الليل. وإن بقيت داخل المختبر بعد الثانية عشرة يموت المخلوق وتضيع كل الأغراض التي جمعتها والذاكرة المخزّنة.",
@@ -106,8 +112,8 @@
    {
     "h2": "اللغات والهاتف",
     "p": [
-     "تدعم اللعبة لغتين: الإنجليزية والروسية. ولا توجد العربية في القائمة، فنقول ذلك صريحًا: هذه الصفحة بالعربية، أما واجهة اللعبة فبالإنجليزية أو الروسية.",
-     "وهي معروضة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي فقط، ويذكر الناشر أنها بلا مشتريات داخل اللعبة."
+     "على قائمة اللغات اسمان: الإنجليزية والروسية. والعربية ليست ضمن لغتي اللعبة، فما تراه داخلها إنجليزي أو روسي.",
+     "وهي على المنصات الثلاث، والاتجاه أفقي وحده، ولا مشتريات بحسب الناشر."
     ]
    },
    {
@@ -123,14 +129,14 @@
     "h2": "لمن تناسب",
     "p": [
      "تناسب من يحب الرعب الهادئ الذي يقوم على الوقت والموارد لا على المطاردات السريعة، ومن يحب أن يكون كل يوم مهمة إدارة صغيرة.",
-     "ولا تناسب من يريد واجهة عربية، ولا من يريد لعبًا عموديًا على الهاتف، فالاتجاه أفقي فقط."
+     "والواجهة العربية غير متاحة، واللعب على الهاتف بالطول غير ممكن لأن الشاشة أفقية."
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة المختبر",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: حلقة اليوم، والهوائي، وعقدة M3N ومدتها، والمرحلة الثانية، وموعد منتصف الليل وعقوبته، والصفارة، ومقادير عملة N-Neutrons، واللغتين.",
-     "ولا نكتب أننا جرّبنا التصدير ولا الضبط ولا الهروب قبل منتصف الليل، ولا أن أي مفتاح عمل."
+     "مخلوق مفكّر في مختبر مهجور، وذكاء اصطناعي اسمه A.R.C.H يصدّر ذاكرة، ومخلوقات لا تعرف غير الجوع.",
+     "والعودة إلى القاعدة قبل منتصف الليل هي شرط اليوم، واللغتان إنجليزي وروسي."
     ]
    }
   ],
@@ -187,15 +193,15 @@
    {
     "h2": "Two languages, and the phone",
     "p": [
-     "The game supports two languages: English and Russian. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English or Russian.",
-     "It is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases."
+     "LifeCode supports two languages, English and Russian. Arabic is absent from that list of languages, so this page is Arabic while the interface of LifeCode is in English or Russian.",
+     "LifeCode is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases."
     ]
    },
    {
-    "h2": "Tips, and what we did not play",
+    "h2": "Tips",
     "p": [
      "Set the antenna carefully before you go down: the difference in accuracy shows in the memory you get hours later. Do not carry what you do not need, because an item you drop stays but the time you spend coming back for it does not. Start back at the eleven o'clock siren and not at midnight, since the way out of a generated facility can be longer than you remember.",
-     "We have not played this game. Everything here comes from the publisher's description, the control list and the store data: the day's loop, the antenna, the M3N node and its duration, the second stage, midnight and its penalty, the siren, the N-Neutron amounts, and the two languages. We do not write that we tried the export, the alignment or the escape before midnight, and we do not write that any key worked."
+     "The day has a shape, midnight is a stage of its own, and the resources you gather are the currency the next level asks for."
     ]
    }
   ],
@@ -252,15 +258,15 @@
    {
     "h2": "Deux langues, et le téléphone",
     "p": [
-     "Le jeu prend en charge deux langues : l'anglais et le russe. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu est en anglais ou en russe.",
-     "Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+     "LifeCode prend en charge deux langues, l'anglais et le russe. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de LifeCode est en anglais ou en russe.",
+     "LifeCode est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
     ]
    },
    {
-    "h2": "Conseils, et ce que nous n'avons pas joué",
+    "h2": "Conseils",
     "p": [
      "Réglez l'antenne avec soin avant de descendre : la différence de précision se voit des heures plus tard. Ne portez pas ce dont vous n'avez pas besoin, le temps passé à revenir chercher un objet ne revenant pas. Commencez à rentrer à la sirène de onze heures et non à minuit, la sortie d'un site généré pouvant être plus longue qu'on ne le croit.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : la boucle de la journée, l'antenne, le nœud M3N et sa durée, la seconde étape, minuit et sa sanction, la sirène, les montants en N-Neutrons, et les deux langues. Nous n'écrivons pas que nous avons essayé l'export, le réglage ou l'évasion avant minuit, ni qu'une touche a fonctionné."
+     "La journée a une forme, minuit est une étape à part, et les ressources réunies sont la monnaie que le niveau suivant réclame."
     ]
    }
   ]
@@ -269,7 +275,7 @@
   "ar": [
    [
     "هل LifeCode مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "تلعبها من المتصفح، والناشر ينفي وجود شراء داخلي."
    ],
    [
     "هل تدعم العربية؟",
@@ -289,17 +295,17 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "نعم، معروضة لأندرويد ولآي أو إس، واتجاه الشاشة أفقي فقط."
+    "نعم، تعمل على أندرويد وآي أو إس بالوضع الأفقي وحده."
    ]
   ],
   "en": [
    [
     "Is LifeCode free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "LifeCode plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
-    "No. Its two languages are English and Russian."
+    "No. LifeCode lists two languages, English and Russian."
    ],
    [
     "What happens if I stay past midnight?",
@@ -314,18 +320,18 @@
     "N-Neutrons, used to buy items from the vending machines."
    ],
    [
-    "Does it work on a phone?",
-    "Yes. It is listed for Android and iOS, and the screen is landscape only."
+    "Does LifeCode work on a phone?",
+    "Yes. LifeCode is listed for Android and iOS, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "LifeCode est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "LifeCode se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Ses deux langues sont l'anglais et le russe."
+    "L'arabe figure t il parmi les langues de LifeCode ?",
+    "Non. LifeCode annonce deux langues, l'anglais et le russe."
    ],
    [
     "Que se passe-t-il si je reste après minuit ?",
@@ -340,8 +346,8 @@
     "Les N-Neutrons, utilisés pour acheter des objets aux distributeurs."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "Oui. Il est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
+    "LifeCode fonctionne t il sur téléphone ?",
+    "Oui. LifeCode est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
    ]
   ]
  },

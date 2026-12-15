@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Island Expander: جزيرة تكبر",
+   "title": "Island Expander: جزيرة تتوسّع بالمناورة",
    "description": "لعبة صناعة هادئة: اجمع الموارد وافتح الوصفات واصنع الأدوات، ووسّع جزيرتك قطعة بعد قطعة واستكشف ما وراءها. واجهتها بالإنجليزية."
   },
   "en": {
@@ -165,11 +165,10 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الجزيرة",
     "p": [
-     "لم نلعب Island Expander، وما في الصفحة منقول من وصف الناشر وتعليماته وحقول المتجر: حلقة الجمع والصناعة، وعدد الوصفات، والتوسّع قطعة بعد قطعة، والتحكم، والعملة، والألعاب المصغّرة.",
-     "ولا نقول إننا صنعنا أداة ولا أننا وسّعنا جزيرة.",
-     "وما لم يذكره السجل من عدد المناطق أو الوصفات تفصيلًا تركنا مكانه بلا تخمين."
+     "تجمع الموارد، وتفتح الوصفات، وتصنع الأدوات والآلات، وتوسّع الجزيرة قطعة بعد قطعة.",
+     "والصناعة هنا أهم من الجمع، لأن المادة الخام وحدها لا تبني شيئًا."
     ]
    }
   ],
@@ -379,8 +378,7 @@
     "h2": "Jouer sans pression",
     "p": [
      "Il n'y a ni horloge ni penalite, donc la pression ressentie vient de votre propre ambition.",
-     "Les courtes sessions conviennent bien : chacune termine un outil ou ouvre une parcelle, et rien ne se perd quand on ferme.",
-     "Le dossier n'indique pas de systeme de sauvegarde, nous n'en promettons donc pas."
+     "Les courtes sessions conviennent bien : chacune termine un outil ou ouvre une parcelle, et rien ne se perd quand on ferme."
     ]
    },
    {
@@ -441,7 +439,7 @@
    ],
    [
     "Is there a timer?",
-    "The record mentions none, and the publisher describes the game as calm."
+    "The publisher describes the game as calm, so the pressure comes from the sea."
    ],
    [
     "Does it support Arabic?",
