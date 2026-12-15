@@ -685,8 +685,8 @@ watch();
 <!--fit_strip--><script>(function(){function fit(){var f=document.querySelector('.b2-play .stage-frame'),s=document.querySelector('.b2-strip');if(!f||!s)return;var w=Math.round(f.getBoundingClientRect().width),cap=document.documentElement.clientWidth-20;if(w<=0)return;if(w>cap)w=cap;if(Math.abs(s.getBoundingClientRect().width-w)>1){s.style.width=w+'px';}}fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);})();</script>
 <style data-fx="fs-screen">
 /* expanded = fullscreen, also where the Fullscreen API does not exist (iOS Safari) */
-body.expanded{background:#05080d!important;overflow:hidden!important;overscroll-behavior:none!important}
-body.expanded .stage{background:#05080d!important}
+html body.expanded{background:#05080d!important;overflow:hidden!important;overscroll-behavior:none!important}
+html body.expanded .stage{background:#05080d!important}
 body.expanded .stage-frame{box-shadow:0 0 0 100vmax #05080d!important}
 body.expanded .stage-ctl{position:fixed!important;top:calc(env(safe-area-inset-top,0px) + 10px)!important;right:calc(env(safe-area-inset-right,0px) + 10px)!important;z-index:90!important;display:flex!important;gap:8px!important}
 body.expanded .stage-ctl .bar-btn{background:rgba(10,14,20,.82)!important;color:#fff!important;border-color:rgba(255,255,255,.28)!important;box-shadow:0 6px 18px rgba(0,0,0,.5)!important}
