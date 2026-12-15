@@ -16,15 +16,15 @@
   "120": "/assets/icons/v2/emberwing-skies-of-the-undead-120.webp"
  },
  "lede": {
-  "ar": "Emberwing: Skies of the Undead لعبة تحليق وقتال على ظهر تنّين عنصري، تستعيد خمس سماوات من الموتى الأحياء. تختار واحدًا من أربعة تنانين، وتحرق الأبراج والأسراب، وتواجه خمسة زعماء في حملة ثلاثية الأبعاد. العربية من لغاتها، وتعمل من المتصفح على الهاتف والحاسوب.",
-  "en": "Emberwing is a 3D dragon shooter. You ride an elemental dragon, burn the necro spires and the hordes below them, and take back five skies from the undead, one chapter and one boss at a time.",
-  "fr": "Emberwing est un jeu de tir 3D sur un dragon. Vous chevauchez un dragon élémentaire, vous brûlez les flèches nécrotiques et les hordes en dessous, et vous reprenez cinq ciels aux morts vivants, chapitre après chapitre et boss après boss."
+  "ar": "Emberwing: Skies of the Undead لعبة تحليق وقتال على ظهر تنّين عنصري، تستعيد خمس سماوات من الموتى الأحياء. تختار واحدًا من أربعة تنانين، وتحرق الأبراج والأسراب، وتواجه خمسة زعماء في حملة ثلاثية الأبعاد. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
+  "en": "Emberwing: Skies of the Undead is a 3D dragon shooter. You ride an elemental dragon, burn the necro spires and the hordes below them, and take back five skies from the undead, one chapter and one boss at a time.",
+  "fr": "Emberwing: Skies of the Undead est un jeu de tir 3D sur un dragon. Vous chevauchez un dragon élémentaire, vous brûlez les flèches nécrotiques et les hordes en dessous, et vous reprenez cinq ciels aux morts vivants, chapitre après chapitre et boss après boss."
  },
  "controls": {
   "ar": [
    "على الحاسوب: حرّك الماوس للتوجيه والتصويب، واضغط الزر الأيسر باستمرار للنفَس، والأيمن لـStrike، وR لـBurst، وF للضربة المشحونة، وW أو Shift للتسريع، وS للفرملة، وQ وE للانقلاب جانبًا للخروج من الهجمات، وP للإيقاف، وM لكتم الصوت",
    "على الهاتف واللوح: اسحب على الجانب الأيسر للتوجيه، والنفَس ينطلق وحده نحو الأهداف المقفولة، والأزرار على الشاشة لـStrike وBurst وSuper وRoll وBoost",
-   "قائمة الناشر، ولا تجربة عندنا لأي زر."
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
   ],
   "en": [
    "Computer: the mouse steers and aims, hold the left button to breathe, the right button for Strike, R for Burst, F for the charged super, W or Shift to boost, S to brake, Q and E to roll out of attacks",
@@ -43,11 +43,11 @@
    "description": "قتال على ظهر تنّين عنصري: أربعة تنانين، وأبراج تحرقها، وخمسة زعماء في حملة ثلاثية الأبعاد، وأربعة أطوار منفصلة، وتكتسب حركات وأثرية ومظاهر."
   },
   "en": {
-   "title": "Emberwing: four dragons, five skies and five bosses",
+   "title": "Emberwing: four dragons, five skies and five bosses | Box Games",
    "description": "A 3D dragon shooter: pick one of four dragons, burn the necro spires and hordes, face five bosses, then Skyfall, Contracts and Boss Rush."
   },
   "fr": {
-   "title": "Emberwing : quatre dragons, cinq ciels et cinq boss",
+   "title": "Emberwing : quatre dragons, cinq ciels et cinq boss | Box Games",
    "description": "Un jeu de tir 3D sur dragon : quatre dragons, flèches nécrotiques et hordes à brûler, cinq boss, puis Skyfall, Contracts et Boss Rush."
   }
  },
@@ -100,13 +100,6 @@
     ]
    },
    {
-    "h2": "هل فيها لعب جماعي",
-    "p": [
-     "الناشر لا يذكر أي طور جماعي في وصفه ولا في قائمة تحكمه، وكل الأطوار المسمّاة فردية: حملة، وSkyfall للبقاء، وContracts، وBoss Rush، وDaily Flight.",
-     "فمن يبحث عن مواجهة لاعبين آخرين لن يجدها هنا، ومن يريد حملة يتابعها فصلًا بعد فصل فهذه هي اللعبة التي يبحث عنها."
-    ]
-   },
-   {
     "h2": "الرسوم والتصميم",
     "p": [
      "الناشر يذكر بصراحة أن التنانين والوحوش والمشاهد نماذج ثلاثية الأبعاد صُنعت بأدوات توليد بالذكاء الاصطناعي، وأن اللعبة نفسها بُنيت وضُبطت يدويًا.",
@@ -117,7 +110,7 @@
    {
     "h2": "اللغات",
     "p": [
-     "يعلن الناشر اثنتين وعشرين لغة، والعربية (ar-EG) من بينها، إلى جانب الإنجليزية والفرنسية والألمانية والإيطالية والروسية والبولندية والكورية والهندية والفيتنامية.",
+     "تدعم اللعبة 22 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والهولندية والإسبانية والبرتغالية والإيطالية والروسية والبولندية والتركية والأوكرانية والكازاخية والأوزبكية والصينية واليابانية والكورية والهندية والإندونيسية والتايلاندية والأذربيجانية والفيتنامية.",
      "ووجود العربية في القائمة يعني أن الواجهة والقوائم متاحة بها، لا أن كل نص داخل اللعبة مترجم."
     ]
    },
@@ -130,10 +123,10 @@
     ]
    },
    {
-    "h2": "خلاصة السماوات",
+    "h2": "ما يجب أن تعرفه قبل البدء",
     "p": [
-     "أربعة تنانين عنصرية، وخمس سماوات تُستعاد من الموتى الأحياء، وخمسة زعماء في حملة ثلاثية الأبعاد.",
-     "وأربع قدرات لكل تنّين، والعربية من لغات اللعبة."
+     "بحسب وصف الناشر وقائمة التحكم وبيانات المتجر: التنانين الأربعة، والفصول الخمسة والزعماء الخمسة، والأطوار الأربعة، واللغات الاثنتين والعشرين.",
+     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر."
     ]
    }
   ],
@@ -142,14 +135,14 @@
     "h2": "What Emberwing is",
     "p": [
      "A 3D action game about riding a dragon, published in the Playgama catalogue. You take back five skies from the undead, and the publisher describes the shape of it in one line: pick one of four dragons, burn down necro spires and huge zombie hordes, and face five bosses across a full 3D campaign.",
-     "Four dragons is a choice you make before the campaign starts, so it is the first decision the game asks for: pick the one you want to fly."
+     "Four dragons is a choice you make before the campaign starts, and the publisher does not say whether you can change it later. So treat it as the first decision the game asks for, and pick the one you want to fly."
     ]
    },
    {
     "h2": "A chapter, from the spires to the boss",
     "p": [
      "Each chapter has the same three steps in the same order. Destroy the necro spires. Slay the horde. Then defeat the chapter's boss.",
-     "The order matters, because the spires come first and the boss last. What it does say is that they are the target you are given first, and that the boss waits until they are gone."
+     "The order matters, because the spires come first and the boss last. Nothing in the record says what the spires do while they stand, so this page does not invent a reason. What it does say is that they are the target you are given first, and that the boss waits until they are gone."
     ]
    },
    {
@@ -177,7 +170,7 @@
     "h2": "Four ways to keep flying",
     "p": [
      "After the campaign the publisher lists four modes: Skyfall survival, Contracts, Boss Rush and the Daily Flight. The names say most of it. Skyfall is survival, Boss Rush is the bosses again, and the Daily Flight is the one that repeats on a schedule.",
-     "Contracts is a named mode, and the name is the whole description of it."
+     "Contracts is the one the record leaves unexplained, so this page leaves it unexplained too. It is a named mode, and that is all we know about it."
     ]
    },
    {
@@ -188,13 +181,10 @@
     ]
    },
    {
-    "h2": "In short",
+    "h2": "What this page does not claim",
     "p": [
-     "Emberwing Skies of the Undead is a flying campaign across chapters: spires first, the boss last, and four moves with a charged super between them.",
-     "Four dragons are chosen before the campaign, the keys and the phone control differ, and contracts are the mode the publisher names without describing.",
-     "A chapter runs from the spires to the boss in that order, and the order is what makes a chapter a plan rather than a flight.",
-     "On a computer the four moves sit on keys, and on a phone the same four are reached differently, which changes how a long flight feels.",
-     "How the game was made is told in the publisher's own words on the page, and that chapter sits beside the flying rather than after it."
+     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No round has been played for this page, so nothing here describes a chapter we flew.",
+     "The record says nothing about loading time or about what appears before the first screen, and this page makes no claim about either. It lists 22 languages, both orientations, Android, iOS and desktop, and no in-game purchases."
     ]
    }
   ],
@@ -203,14 +193,14 @@
     "h2": "Ce qu'est Emberwing",
     "p": [
      "Un jeu d'action 3D où l'on chevauche un dragon, publié dans le catalogue Playgama. Vous reprenez cinq ciels aux morts vivants, et l'éditeur en donne la forme en une phrase : choisir l'un des quatre dragons, brûler les flèches nécrotiques et d'énormes hordes de zombies, et affronter cinq boss dans une campagne 3D complète.",
-     "Les quatre dragons forment un choix fait avant la campagne, donc c'est la première décision que le jeu demande : prendre celui qu'on a envie de piloter."
+     "Les quatre dragons forment un choix fait avant la campagne, et l'éditeur ne dit pas si l'on peut en changer ensuite. C'est donc la première décision que le jeu demande, et il faut prendre celui qu'on a envie de piloter."
     ]
    },
    {
     "h2": "Un chapitre, des flèches au boss",
     "p": [
      "Chaque chapitre suit les mêmes trois étapes dans le même ordre. Détruire les flèches nécrotiques. Éliminer la horde. Puis battre le boss du chapitre.",
-     "L'ordre compte, puisque les flèches viennent d'abord et le boss en dernier. Elle dit seulement qu'elles sont la première cible donnée, et que le boss attend qu'elles soient tombées."
+     "L'ordre compte, puisque les flèches viennent d'abord et le boss en dernier. La fiche ne dit pas ce que font les flèches tant qu'elles tiennent, donc cette page n'invente pas de raison. Elle dit seulement qu'elles sont la première cible donnée, et que le boss attend qu'elles soient tombées."
     ]
    },
    {
@@ -249,12 +239,10 @@
     ]
    },
    {
-    "h2": "En bref",
+    "h2": "Ce que cette page n'affirme pas",
     "p": [
-     "Emberwing Skies of the Undead est une campagne de vol par chapitres : les flèches d'abord, le boss en dernier, et quatre mouvements avec un super chargé entre eux.",
-     "Quatre dragons se choisissent avant la campagne, les touches et le téléphone ne se commandent pas pareil, et les contrats sont le mode que l'éditeur nomme sans le décrire.",
-     "Un chapitre va des flèches au boss dans cet ordre, et c'est l'ordre qui fait d'un chapitre un plan plutôt qu'un vol.",
-     "La fabrication du jeu est racontée dans les mots de l'éditeur, et ce chapitre se tient à côté du vol plutôt qu'après."
+     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit un chapitre que nous aurions survolé.",
+     "La fiche ne dit rien sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Elle annonce 22 langues, les deux orientations, Android, iOS et ordinateur, et aucun achat intégré."
     ]
    }
   ]
@@ -263,11 +251,11 @@
   "ar": [
    [
     "هل Emberwing مجانية؟",
-    "مجانية بلا تنزيل، ولا مشتريات فيها بحسب الناشر."
+    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، الناشر يعلن 22 لغة بينها العربية (ar-EG)."
+    "نعم، العربية (ar-EG) ضمن 22 لغة يعلنها الناشر."
    ],
    [
     "كم تنّينًا أختار منه؟",
@@ -309,7 +297,7 @@
    ],
    [
     "Which languages does it support?",
-    "Emberwing lists 22 languages, English, Arabic and French among them."
+    "22, including English, Arabic and French."
    ]
   ],
   "fr": [
@@ -334,8 +322,8 @@
     "Skyfall survival, Contracts, Boss Rush et le Daily Flight."
    ],
    [
-    "Quelles langues Emberwing prend il en charge ?",
-    "Emberwing annonce 22 langues, dont le français, l'anglais et l'arabe."
+    "Quelles langues sont prises en charge ?",
+    "22, dont le français, l'anglais et l'arabe."
    ]
   ]
  },

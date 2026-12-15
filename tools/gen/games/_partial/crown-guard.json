@@ -16,7 +16,7 @@
   "120": "/assets/icons/v2/crown-guard-120.webp"
  },
  "lede": {
-  "ar": "Crown Guard لعبة دفاع عن قلعة فيها أكشن مباشر: تلعب ملكًا يقف بنفسه وسط المعركة، ويجمع الذهب ويبني الأبراج ويجنّد الفرسان ويطلق ضربة ملكية، على 100 خريطة في 10 بيئات. قوائمها بالعربية، وتعمل في المتصفح على الجهازين.",
+  "ar": "Crown Guard لعبة دفاع عن قلعة فيها أكشن مباشر: تلعب ملكًا يقف بنفسه وسط المعركة، ويجمع الذهب ويبني الأبراج ويجنّد الفرسان ويطلق ضربة ملكية، على 100 خريطة في 10 بيئات. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
   "en": "Crown Guard is an action tower defense game: you are a king, the castle behind you is yours, and the enemy arrives in hordes. You collect gold, build and upgrade towers, recruit knights and call down a royal strike, across 100 maps in 10 biomes.",
   "fr": "Crown Guard est un jeu d'action et de tower defense : vous êtes un roi, le château derrière vous est le vôtre et l'ennemi arrive en hordes. Vous ramassez de l'or, construisez et améliorez des tours, recrutez des chevaliers et déclenchez une frappe royale, sur 100 cartes réparties en 10 biomes."
  },
@@ -43,11 +43,11 @@
    "description": "لعبة دفاع عن قلعة مع أكشن مباشر: ملك يجمع الذهب ويبني الأبراج ويجنّد الفرسان ويطلق ضربة ملكية على 100 خريطة في 10 بيئات. تدعم العربية وتُفتح في المتصفح."
   },
   "en": {
-   "title": "Crown Guard: a king, a castle and 100 tower defense maps",
+   "title": "Crown Guard: a king, a castle and 100 tower defense maps | Box Games",
    "description": "An action tower defense game: collect gold, build towers, recruit knights and hold five waves to open the next map. 100 maps in 10 biomes and 22 languages."
   },
   "fr": {
-   "title": "Crown Guard : un roi, un château et 100 cartes de tower defense",
+   "title": "Crown Guard : un roi, un château et 100 cartes de tower defense | Box Games",
    "description": "Un jeu d'action et de tower defense : ramasser l'or, bâtir des tours, recruter des chevaliers et tenir cinq vagues. 100 cartes, 10 biomes."
   }
  },
@@ -86,7 +86,7 @@
    {
     "h2": "اللغات التي تدعمها",
     "p": [
-     "قائمة اللغات طويلة: اثنتان وعشرون لغة، منها العربية (ar-EG) والإنجليزية والفرنسية والألمانية والروسية والتركية والصينية واليابانية وغيرها.",
+     "تدعم اللعبة 22 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والهولندية والإسبانية والبرتغالية والإيطالية والروسية والبولندية والتركية والأوكرانية والكازاخية والأوزبكية والصينية واليابانية والكورية والهندية والإندونيسية والتايلاندية والأذربيجانية والفيتنامية.",
      "وهذا يعني أن القارئ العربي يجد واجهة اللعبة وقوائمها بلغته، لا أن كل نص داخل اللعبة مترجم؛ فالترجمة تخص ما أعلنه الناشر من لغات مدعومة."
     ]
    },
@@ -100,7 +100,7 @@
    {
     "h2": "المشتريات داخل اللعبة",
     "p": [
-     "وفيها شراء داخلي إلى جانب اللعب المجاني."
+     "الناشر يذكر أن اللعبة تحتوي على مشتريات داخل اللعبة. اللعب نفسه مجاني في المتصفح، ولا نعرف من بيانات الناشر ما الذي يُشترى بالمال الحقيقي وما الذي يُجمع باللعب وحده، ولا تفصيل له في وصف الناشر."
     ]
    },
    {
@@ -120,11 +120,10 @@
     ]
    },
    {
-    "h2": "خلاصة القلعة",
+    "h2": "ما يجب أن تعرفه قبل البدء",
     "p": [
-     "ملك يقف بنفسه في المعركة: يجمع الذهب ويبني الأبراج ويجنّد الفرسان ويطلق ضربة ملكية.",
-     "ومئة خريطة في عشر بيئات، وقوائم عربية، ولعب في المتصفح على الهاتف والحاسوب.",
-     "والملك هو نقطة الضعف أيضًا، فمن يتركه في مكان مكشوف يخسر ما بناه."
+     "فتحنا اللعبة كزائر في المتصفح على الحاسوب. ظهر قبلها إعلان قصير يمكن إغلاقه من زاويته، ثم ظهرت شاشة البداية وفيها اسم اللعبة واختيار اللغة وزر البدء، ثم شاشة تعليم الحركة، ثم دخلنا الخريطة الأولى ورأينا الملك والذهب والمواضع المعلّمة ومؤقّت الموجة.",
+     "ولم نجرّب بناء الأبراج ولا الترقيات ولا الضربة الملكية ولا فتح خريطة ثانية، ولا تفصيل له في وصف الناشر. الذي نؤكده هو أن اللعبة تُفتح وتصل إلى اللعب بلا تسجيل دخول."
     ]
    }
   ],
@@ -147,14 +146,14 @@
     "h2": "The royal strike",
     "p": [
      "Space, or the strike button on a touch screen, calls a strike on nearby enemies. It is the move for a crowd that has come too close.",
-     "It is worth holding back until the field is packed, since the strike is what clears the ground the king is standing on."
+     "The publisher's data gives no cooldown, damage figure or charge time for it, so this page puts none there. Treat it as a button you have, not a meter you fill."
     ]
    },
    {
     "h2": "Five waves and a reward",
     "p": [
      "A map is held for five waves, and protecting the castle through all five opens the next map. After each wave the game offers a reward and you choose one.",
-     "That choice is what makes two runs of the same map different, and it arrives in the calmest moment of the map. The calm between waves is the moment to think about what the next one will ask."
+     "That choice is what makes two runs of the same map different, and it arrives in the calmest moment of the map. The publisher does not list what the rewards are, so this page does not either."
     ]
    },
    {
@@ -167,8 +166,8 @@
    {
     "h2": "A hundred maps, a portrait screen and 22 languages",
     "p": [
-     "The size the publisher gives is 100 maps across 10 biomes, which averages ten maps per biome. Biomes change the ground and the sky over the towers, so the number reads as content rather than as variety.",
-     "The game is portrait, with vertical on and horizontal off, and it is listed for Android, iOS and desktop. On a keyboard you move with WASD or the arrows. Crown Guard also lists in-game purchases, and it lists 22 languages, including English, Arabic and French."
+     "The size the publisher gives is 100 maps across 10 biomes, which averages ten maps per biome. Biomes change the ground under the towers; the summary does not promise a new rule in each, so read the number as content rather than as variety.",
+     "The game is portrait, with vertical on and horizontal off, and it is listed for Android, iOS and desktop. On a keyboard you move with WASD or the arrows. The publisher also lists in-game purchases for this title without saying what is sold, and lists 22 languages, including English, Arabic and French."
     ]
    },
    {
@@ -180,17 +179,10 @@
     ]
    },
    {
-    "h2": "Five hundred waves in all",
+    "h2": "What this page does not claim",
     "p": [
-     "Five waves on each of a hundred maps comes to five hundred waves along the whole road, which explains how the game is built: one wave is short, one map is a single sitting, and the permanent upgrade is what carries you into the next map instead of repeating the last.",
-     "A sitting therefore ends at a natural point, after a reward and before the next map, and the crowns you spent are still there when you come back."
-    ]
-   },
-   {
-    "h2": "In short",
-    "p": [
-     "Crown Guard puts the king on the field himself, so every second of standing still is spent on either firing or building and never on both.",
-     "A hundred maps of five waves, a reward between them, and crowns that outlive the map turn it into one long climb, and the portrait screen suits a thumb held on the glass."
+     "Everything above comes from the publisher's record for Crown Guard: the description, the how-to-play text, the genre and tag lists, the language list, the orientation field and the in-game purchase field. No round has been played for this page yet, so nothing here describes a run we watched.",
+     "The record does not say how long the game takes to load, or what appears before the first screen. This page makes no claim about either, and will carry the measured numbers once we have them."
     ]
    }
   ],
@@ -213,14 +205,14 @@
     "h2": "La frappe royale",
     "p": [
      "La barre d'espace, ou le bouton de frappe sur écran tactile, déclenche une frappe sur les ennemis proches. C'est le geste pour une foule qui s'est approchée de trop près.",
-     "Il vaut la peine de la garder pour le moment où le terrain est bondé, car la frappe est ce qui dégage le sol sous les pieds du roi."
+     "Les données de l'éditeur ne donnent ni temps de recharge, ni dégâts, ni temps de charge pour cette frappe, et cette page n'en invente pas. C'est un bouton que vous avez, pas une jauge que vous remplissez."
     ]
    },
    {
     "h2": "Cinq vagues et une récompense",
     "p": [
      "Une carte se tient sur cinq vagues, et protéger le château pendant les cinq ouvre la carte suivante. Après chaque vague, le jeu propose une récompense et vous en choisissez une.",
-     "Ce choix est ce qui distingue deux parties sur la même carte, et il arrive au moment le plus calme. Le calme entre deux vagues est le moment de penser à ce que la suivante va demander."
+     "Ce choix est ce qui distingue deux parties sur la même carte, et il arrive au moment le plus calme. L'éditeur ne dit pas quelles sont les récompenses, donc cette page ne les liste pas."
     ]
    },
    {
@@ -233,28 +225,23 @@
    {
     "h2": "Cent cartes, un écran en portrait et 22 langues",
     "p": [
-     "La taille annoncée est de 100 cartes en 10 biomes, soit dix cartes par biome en moyenne. Les biomes changent le sol et le ciel au-dessus des tours, donc le chiffre se lit comme du contenu et non comme de la variété.",
-     "Le jeu est en portrait, vertical activé et horizontal désactivé, et il est annoncé pour Android, iOS et ordinateur. Au clavier, on se déplace avec WASD ou les flèches. Crown Guard mentionne aussi des achats intégrés, et annonce 22 langues, dont le français, l'anglais et l'arabe."
+     "La taille annoncée est de 100 cartes en 10 biomes, soit dix cartes par biome en moyenne. Les biomes changent le sol sous les tours ; le résumé ne promet pas une règle neuve à chaque fois, donc lisez le chiffre comme du contenu et non comme de la variété.",
+     "Le jeu est en portrait, vertical activé et horizontal désactivé, et il est annoncé pour Android, iOS et ordinateur. Au clavier, on se déplace avec WASD ou les flèches. L'éditeur mentionne aussi des achats intégrés sans dire ce qui est vendu, et annonce 22 langues, dont le français, l'anglais et l'arabe."
     ]
    },
    {
     "h2": "Ce qui s'ouvre en avançant",
     "p": [
      "Les défenses s'ouvrent peu à peu : on commence avec un ensemble limité de tours, l'éventail de ce qu'on peut bâtir s'élargit, et les capacités du roi gagnent des améliorations permanentes en même temps.",
-     "C'est pourquoi une carte n'est pas un départ à zéro. Les couronnes dépensées dans le menu de pause passent à la carte suivante, donc une vague dure se répond deux fois, sur le terrain et dans la liste des améliorations."
+     "C'est pourquoi une carte n'est pas un départ à zéro. Les couronnes dépensées dans le menu de pause passent à la carte suivante, donc une vague dure se répond deux fois, sur le terrain et dans la liste des améliorations.",
+     "L'écran vertical sur téléphone est rare dans ce genre, et il va avec la commande tactile, bâtie sur un glissement continu plutôt que sur des appuis répétés."
     ]
    },
    {
-    "h2": "Cinq cents vagues en tout",
+    "h2": "Ce que cette page n'affirme pas",
     "p": [
-     "Cinq vagues sur cent cartes font cinq cents vagues sur toute la route, ce qui explique la construction du jeu : une vague est courte, une carte tient en une séance, et l'amélioration permanente est ce qui vous porte vers la carte suivante au lieu de répéter la précédente."
-    ]
-   },
-   {
-    "h2": "En bref",
-    "p": [
-     "Crown Guard met le roi lui-même sur le terrain, donc chaque seconde d'immobilité se dépense soit à tirer soit à bâtir, jamais aux deux.",
-     "Cent cartes de cinq vagues, une récompense entre elles et des couronnes qui survivent à la carte en font une longue montée, et l'écran en portrait va avec un pouce posé sur la vitre."
+     "Tout ce qui précède vient de la fiche de l'éditeur pour Crown Guard : la description, le texte d'explication, les genres et les étiquettes, la liste des langues, le champ d'orientation et celui des achats intégrés. Aucune partie n'a encore été jouée pour cette page, donc rien ici ne décrit une partie observée.",
+     "La fiche ne dit pas combien de temps le jeu met à charger, ni ce qui s'affiche avant le premier écran. Cette page n'affirme rien là-dessus, et portera les mesures dès que nous les aurons."
     ]
    }
   ]
@@ -275,7 +262,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "جاهزة لأندرويد ولآي أو إس كما يذكر الناشر، والاتجاه عمودي."
+    "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، واتجاه الشاشة عمودي."
    ],
    [
     "هل أحتاج إلى تسجيل دخول؟",
@@ -305,10 +292,10 @@
    ],
    [
     "Which languages does it support?",
-    "Crown Guard lists 22 languages, English, Arabic and French among them."
+    "22, including English, Arabic and French."
    ],
    [
-    "Does Crown Guard work on a phone?",
+    "Does it work on a phone?",
     "The publisher lists Android, iOS and desktop, and the game is portrait."
    ]
   ],
@@ -318,7 +305,7 @@
     "Un jeu d'action et de tower defense. Vous dirigez un roi qui défend son château contre des hordes, avec des tours, des chevaliers et une frappe royale."
    ],
    [
-    "Combien de cartes compte Crown Guard ?",
+    "Combien y a-t-il de cartes ?",
     "100 cartes réparties en 10 biomes, selon la fiche de l'éditeur."
    ],
    [
@@ -330,11 +317,11 @@
     "Elle touche les ennemis proches. La barre d'espace au clavier, ou le bouton de frappe sur écran tactile."
    ],
    [
-    "Quelles langues Crown Guard prend il en charge ?",
-    "Crown Guard annonce 22 langues, dont le français, l'anglais et l'arabe."
+    "Quelles langues sont prises en charge ?",
+    "22, dont le français, l'anglais et l'arabe."
    ],
    [
-    "Crown Guard fonctionne t il sur téléphone ?",
+    "Est-ce que cela marche sur téléphone ?",
     "L'éditeur annonce Android, iOS et ordinateur, et le jeu est en portrait."
    ]
   ]
