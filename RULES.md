@@ -51,3 +51,21 @@ other game. Do not hold a game on a violence reading that no rule states; ask in
 The same day, the pink-garment stick figure in `help-me-brain-tricky-story` was ruled not to be a
 female character, so the women-in-art rule does not reach it. Both rulings are recorded in
 `tools/gen/noindex_hold.json` under `released_by_decision`.
+
+## The player's screen size: inline !important wins, and iOS has no element fullscreen
+Measured 15 Dec 2026 (Mohamed's mobile video, `car-smash-simulator-crash--tune`). The expand
+control already calls the real Fullscreen API on `#stage`, and that path works where the browser
+has it (headless Chrome: `document.fullscreenElement === #stage`, stage 844x390 fills the
+viewport). Two things broke the rest:
+
+1. Other scripts on the page write the stage box **inline with `!important`**, and an inline
+   `!important` beats any stylesheet rule. The stage shrank to the frame (693px of an 844px
+   screen) and the frame sat 17px past the bottom edge. Any pass that sizes the player must write
+   inline `!important` itself, and clear those properties on collapse.
+2. **iOS Safari has no Fullscreen API for elements** (video only). On an iPhone the screen is
+   filled by CSS and the browser chrome stays. Do not promise OS fullscreen there; make the CSS
+   fallback indistinguishable (dark edge to edge, no page scroll, controls fixed on top) and say
+   "turn the phone" inside the expanded screen when a landscape game runs on a portrait phone.
+
+A backdrop rule also has to beat the theme's own `body.expanded .stage{background:var(--bg)}`:
+use `html body.expanded`. The pass is `tools/gen/fix_fs_screen.py` (idempotent, en/ar/fr).
