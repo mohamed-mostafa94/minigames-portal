@@ -573,3 +573,13 @@ assuming the page matches cost two rebuild cycles on merge-shapes (14 Dec 2026).
 Arabic runs about a quarter fewer words for the same content, so its floor matters more than its
 ceiling: keep Arabic at **560 or more** in the block before any trim, and measure the page, not
 the block, before calling a page done.
+
+## Hidden pages need evidence, not a missing test
+
+The rule that governs `noindex_hold.json` and `fix_noindex.py`, restated by Main on 15 Dec 2026
+from Mohamed's own instruction: a page is hidden only for evidence that the player cannot play
+it — a loader that never reaches the game, a 404, the wrong game served, or a content problem.
+"No play-test record yet" is not evidence and must not keep a page hidden. Testing is separate
+work that follows, and a game that fails its test comes back as a hold with the evidence written
+down. Twenty pages were released from noindex on that reading, each with its three language
+pages and its own sitemap lines; `commando-force-2` stays hidden because it is off limits.
