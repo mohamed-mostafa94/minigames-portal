@@ -160,5 +160,25 @@
   "date": "2026-12-15",
   "reason": "A card game (solitaire). Mohamed's rule: card games are off the site entirely. Removed 15 Dec 2026; answers 410 in all three languages.",
   "evidence": "page deleted in this commit at game/emoji-solitaire/, ar/game/emoji-solitaire/ and fr/game/emoji-solitaire/; slug is in the functions/_middleware.js GONE set (410); no entry in sitemap-games.xml; tools/gen/retire_games.py gate reports OK."
+ },
+ "midnight-house": {
+  "date": "2026-12-15",
+  "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+  "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
+ },
+ "rope-chef": {
+  "date": "2026-12-15",
+  "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+  "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
+ },
+ "spin-unlock": {
+  "date": "2026-12-15",
+  "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+  "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
+ },
+ "teleport-blade-ninja-strike": {
+  "date": "2026-12-15",
+  "reason": "Removed from Playgama itself: both the games API and the game page answer 404. A page whose game does not load is worse than no page.",
+  "evidence": "playgama.com/api/v1/games/<slug> returns 404 and https://playgama.com/game/<slug> returns 404 (checked 15 Dec 2026, Main confirmed independently); the page is deleted in this commit and the slug is in the middleware GONE set."
  }
 }

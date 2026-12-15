@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 212,
+  "puzzle": 211,
   "shooting": 34,
   "two-player": 14,
   "arcade": 202,
@@ -9,7 +9,7 @@
   "sports": 33,
   "racing": 25,
   "strategy": 15,
-  "all": 582
+  "all": 581
  },
  "games": [
   {
@@ -7120,24 +7120,6 @@
     "en": "Speed Pool King",
     "ar": "Speed Pool King",
     "fr": "Speed Pool King"
-   }
-  },
-  {
-   "slug": "spin-unlock",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "Spin Unlock online, play Spin Unlock free, no download",
-    "ar": "Spin Unlock عبر الإنترنت، العب Spin Unlock مجاناً وبدون تحميل",
-    "fr": "Spin Unlock en ligne, jouez à Spin Unlock gratuit, sans téléchargement"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "Spin Unlock",
-    "ar": "Spin Unlock",
-    "fr": "Spin Unlock"
    }
   },
   {
