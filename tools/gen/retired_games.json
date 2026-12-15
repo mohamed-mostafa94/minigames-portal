@@ -85,5 +85,40 @@
   "date": "2026-12-15",
   "reason": "Owner decision: store art caricatures a public figure (an orange cat with blond hair and a suit); celebrity likenesses are not allowed on the site.",
   "evidence": "Never published: no Arabic, English or French page, no sitemap entry and no catalogue row ever existed for this slug; recorded here so intake rejects it if it is offered again."
+ },
+ "burger-restaurant-simulator-3d": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "A woman is in the game's own art: the store image and the in-game scenes both show her holding a tray.",
+  "authorized": "main, 2026-12-15 07:15 - if the woman is in the game itself, the game comes off",
+  "evidence": "live page 200 and 301s added on retirement"
+ },
+ "solitaire-master": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "A card game. Main, on the owner's decision: card games come off the site.",
+  "authorized": "main, 2026-12-15 07:15",
+  "evidence": "live page 200 before retirement"
+ },
+ "solitaire-the-collection": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "A card game. Main, on the owner's decision: card games come off the site.",
+  "authorized": "main, 2026-12-15 07:15",
+  "evidence": "live page 200 before retirement"
+ },
+ "klondike-classic-1-or-3-cards": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "A card game. Main, on the owner's decision: card games come off the site.",
+  "authorized": "main, 2026-12-15 07:15",
+  "evidence": "live page 200 before retirement"
+ },
+ "jigpic-solitaire": {
+  "date": "2026-12-15",
+  "recorded": "2026-12-15",
+  "reason": "A card game. Main, on the owner's decision: card games come off the site.",
+  "authorized": "main, 2026-12-15 07:15",
+  "evidence": "live page 200 before retirement"
  }
 }
