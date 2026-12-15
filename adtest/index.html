@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ad size test</title>
+<style>
+body{background:#111;color:#eee;font:14px/1.4 system-ui;margin:0;padding:16px}
+h1{font-size:16px;margin:0 0 12px}
+.row{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.box{background:#1c1c22;border:1px solid #333;position:relative}
+#b300x600{width:300px;height:600px}
+#b160x600{width:160px;height:600px}
+#b300x250{width:300px;height:250px}
+#b728x90{width:728px;height:90px}
+.lbl{padding:6px 8px;font-size:12px;color:#9aa}
+pre{background:#000;padding:8px;white-space:pre-wrap;font-size:12px}
+</style></head>
+<body>
+<h1>Playgama display sizes — probe</h1>
+<div class="row">
+  <div><div class="lbl">300x600</div><div class="box"><div id="b300x600"></div></div></div>
+  <div><div class="lbl">160x600</div><div class="box"><div id="b160x600"></div></div></div>
+  <div><div class="lbl">300x250 (control)</div><div class="box"><div id="b300x250"></div></div></div>
+</div>
+<div style="margin-top:16px"><div class="lbl">728x90 (control)</div><div class="box" style="width:728px;height:90px"><div id="b728x90"></div></div></div>
+<pre id="log">waiting…</pre>
+<script src="https://playgama.com/ads/v0.3.js?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57"></script>
+<script>
+var R={};
+function show(){ document.getElementById('log').textContent = JSON.stringify(R,null,1); window.__R=R; }
+function requestAll(){
+  var want=[['b300x600',[300,600]],['b160x600',[160,600]],['b300x250',[300,250]],['b728x90',[728,90]]];
+  want.forEach(function(w){
+    try{
+      var pr=window.pgAds.requestPageAd({el:w[0],type:'banner_1',sizes:[w[1]]});
+      R[w[0]]={size:w[1],state:'requested'};
+      if(pr&&pr.then){ pr.then(function(b){
+        R[w[0]].state=b&&b.state;
+        R[w[0]].hasEl=!!document.querySelector('#'+w[0]+' iframe');
+        ['ready','empty','rendered','error'].forEach(function(ev){ try{ b.addEventListener(ev,function(){ R[w[0]].ev=ev; R[w[0]].state=b.state; R[w[0]].hasEl=!!document.querySelector('#'+w[0]+' iframe'); show(); }); }catch(e){} });
+        show();
+      },function(e){ R[w[0]].rejected=String(e); show(); });
+      } else { show(); }
+    }catch(e){ R[w[0]]={err:String(e)}; show(); }
+  });
+  show();
+}
+var n=0,t=setInterval(function(){
+  n++;
+  if(window.pgAds&&typeof window.pgAds.init==='function'){
+    clearInterval(t);
+    var r=window.pgAds.init();
+    if(r&&r.then){ r.then(requestAll,requestAll); } else { requestAll(); }
+  } else if(n>75){ clearInterval(t); R={err:'no pgAds after 15s'}; show(); }
+},200);
+</script>
+</body></html>
