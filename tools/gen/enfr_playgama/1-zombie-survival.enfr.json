@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Shooting",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/1-zombie-survival?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/preview/fa89db0644b149ae9b622916e38e8175?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/icon/079462e85ac04ef48cdcfdacc12ac3c5?width=448",
-  "120": "https://static.playgama.com/p-img/pg/icon/079462e85ac04ef48cdcfdacc12ac3c5?width=448"
- },
  "lede": {
   "en": "+1 Zombie Survival is a blocky first person zombie shooter where your power goes up by one point every second. You hold a room, board the windows, and survive ten nights in each of five towns, from Sunny Suburbs to Neon Lab.",
   "fr": "+1 Zombie Survival est un jeu de tir à la première personne en blocs où votre puissance augmente d'un point chaque seconde. Vous tenez une pièce, barricadez les ouvertures et survivez à dix nuits dans chacune des cinq villes, de Sunny Suburbs à Neon Lab."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "+1 Zombie Survival: one more point of power every second | Box Games",
+   "title": "+1 Zombie Survival: one more point of power every second",
    "description": "A blocky first person zombie shooter: power rises every second, and you hold ten nights in each of five towns with cars, traps and eleven weapons."
   },
   "fr": {
-   "title": "+1 Zombie Survival : un point de puissance de plus chaque seconde | Box Games",
+   "title": "+1 Zombie Survival : un point de puissance de plus chaque seconde",
    "description": "Un jeu de tir zombie à la première personne en blocs : la puissance monte chaque seconde, dix nuits à tenir dans cinq villes, voitures et onze armes."
   }
  },
