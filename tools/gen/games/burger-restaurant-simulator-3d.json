@@ -465,5 +465,6 @@
   "en",
   "ar",
   "fr"
- ]
+ ],
+ "indexable": true
 }

@@ -85,11 +85,5 @@
   "date": "2026-12-15",
   "reason": "Owner decision: store art caricatures a public figure (an orange cat with blond hair and a suit); celebrity likenesses are not allowed on the site.",
   "evidence": "Never published: no Arabic, English or French page, no sitemap entry and no catalogue row ever existed for this slug; recorded here so intake rejects it if it is offered again."
- },
- "burger-restaurant-simulator-3d": {
-  "date": "2026-12-15",
-  "reason": "Owner rule: store art shows a young woman holding a burger tray; women in images are not allowed on the site.",
-  "redirect": "/category/action/",
-  "evidence": "Removed in this commit: the three built pages (game/, ar/game/, fr/game/) are deleted, the slug's line is gone from sitemap-games.xml, its row is gone from tools/gen/catalogue.json, and the three 301 redirects are in _redirects; python3 tools/gen/retire_games.py reports OK on this tree."
  }
 }

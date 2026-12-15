@@ -1,7 +1,7 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 51,
+  "action": 52,
   "arcade": 203,
   "puzzle": 217,
   "racing": 24,
@@ -9,7 +9,7 @@
   "sports": 32,
   "strategy": 15,
   "two-player": 14,
-  "all": 583
+  "all": 584
  },
  "games": [
   {
@@ -10736,6 +10736,24 @@
     "en": "Tile Valley: Mahjong-Inspired Matching Puzzle",
     "ar": "Tile Valley: Mahjong-Inspired Matching Puzzle",
     "fr": "Tile Valley: Mahjong-Inspired Matching Puzzle"
+   }
+  },
+  {
+   "slug": "burger-restaurant-simulator-3d",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Burger Restaurant Simulator 3D: from one kitchen to a chain",
+    "ar": "Burger Restaurant Simulator 3D: مطعمك الأول",
+    "fr": "Burger Restaurant Simulator 3D : d'une cuisine à une chaîne"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Burger Restaurant Simulator 3D",
+    "ar": "Burger Restaurant Simulator 3D",
+    "fr": "Burger Restaurant Simulator 3D"
    }
   }
  ]
