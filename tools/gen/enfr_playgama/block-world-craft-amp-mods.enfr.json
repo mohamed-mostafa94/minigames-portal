@@ -1,0 +1,248 @@
+{
+  "slug": "block-world-craft-amp-mods",
+  "name": "Block World: Craft & Mods",
+  "publisher": "GameMonetize",
+  "category": "Adventure",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Block World: Craft & Mods is a sandbox where the whole world is made of blocks, and the first night is the deadline.",
+    "fr": "Block World: Craft & Mods est un bac à sable où le monde entier est fait de blocs, et la première nuit est la date limite."
+  },
+  "controls": {
+    "en": [
+      "WASD walks, the mouse looks, and Space jumps while Shift sneaks",
+      "The left click breaks or hits a block and the right click places one or uses what is in your hand",
+      "1 to 9 or the mouse wheel picks from the hotbar, and E opens the inventory",
+      "Escape pauses; on a phone a stick walks, swiping looks and the rest is on-screen buttons"
+    ],
+    "fr": [
+      "WASD marche, la souris regarde, et Espace saute tandis que Maj fait avancer discrètement",
+      "Le clic gauche casse ou frappe un bloc et le clic droit en pose un ou utilise ce qu'on tient",
+      "1 à 9 ou la molette choisit dans la barre rapide, et E ouvre l'inventaire",
+      "Échap met en pause ; sur téléphone un stick marche, faire glisser regarde et le reste est en boutons à l'écran"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Block World, build a shelter before the first night",
+      "description": "Block World: Craft & Mods is a block sandbox with survival and creative modes: gather, craft, farm, tame animals and build machines across a huge world."
+    },
+    "fr": {
+      "title": "Block World, bâtir un abri avant la première nuit",
+      "description": "Block World: Craft & Mods est un bac à sable de blocs avec survie et créatif : récolter, fabriquer, cultiver, apprivoiser et construire des machines."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Block World is",
+        "p": [
+          "Block World: Craft & Mods is a sandbox built out of blocks, and the whole world is meant to be taken apart and put back together.",
+          "It runs on a 1280 by 720 canvas with a keyboard and a mouse or with on-screen buttons on a phone, and it offers two ways to play the same world."
+        ]
+      },
+      {
+        "h2": "Survival and the first night",
+        "p": [
+          "Survival starts with a gather and a deadline. You collect resources, craft tools and armour, and build a shelter before night falls, because night is when spiders, wolves and slimes come out.",
+          "That first night is the clearest test the game sets: a player who spent the day exploring has a very different evening from one who spent it chopping."
+        ]
+      },
+      {
+        "h2": "Creative",
+        "p": [
+          "Creative removes the deadline and the materials problem: endless blocks, flight and instant building.",
+          "The scale it allows is the point. A riverside cottage is one afternoon and a castle in the clouds is another, and neither of them needs a mine underneath it."
+        ]
+      },
+      {
+        "h2": "A very large world",
+        "p": [
+          "The world holds mountains, oceans, jungles, deserts, cherry groves, caves with underground lakes, villages, shipwrecks, pyramids and buried treasure.",
+          "Weather is part of it as well, with day and night, rain, thunderstorms and snow, and the buried treasure is worth knowing about because it is the one thing on that list you cannot see from the surface."
+        ]
+      },
+      {
+        "h2": "A day in survival",
+        "p": [
+          "A survival day divides itself. The morning is for the walk out and the resources, the afternoon is for the build, and the last light is for getting inside.",
+          "That rhythm is the game's real clock, and it is why a player who wanders too far in the morning spends the afternoon running home instead of building."
+        ]
+      },
+      {
+        "h2": "Farming, animals and villagers",
+        "p": [
+          "Fields can be planted and animals bred, cats and horses can be tamed, and fish can be caught and traded with villagers.",
+          "That is the quiet half of survival: a farm and a full stable are what turn a shelter into a place you can leave for a day without coming back to nothing."
+        ]
+      },
+      {
+        "h2": "Machines",
+        "p": [
+          "Pistons, hoppers, minecarts and rails are all in, which means farms, doors, lifts and whole machines can be built rather than only decorated.",
+          "This is where the sandbox stops being about blocks and starts being about logic, and it is the part of the game that rewards a player who likes to plan before building."
+        ]
+      },
+      {
+        "h2": "Mods in the game",
+        "p": [
+          "Mods are built in rather than added from outside: furniture, blueprints of ready buildings, cars, planes and helicopters, realistic destruction physics, enhanced graphics, seasons and new biomes.",
+          "Blueprints are the one worth trying first, since a ready building is the fastest way to learn how the blocks in this world fit together."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD walks, the mouse looks, Space jumps and Shift sneaks. The left click breaks or hits a block and the right click places one or uses what you are holding.",
+          "1 to 9 or the mouse wheel picks from the hotbar and E opens the inventory, and Escape pauses. On a phone a stick walks, swiping looks and the rest is buttons on screen."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who wants a block sandbox with both a survival clock and a creative mode, and who is happy to learn a world by walking across it.",
+          "A player who wants a guided story will find none, and a player who wants a short session will find survival is not built for one."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A block sandbox where the first night decides how the week goes, and where the mods are already in the box."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Block World",
+        "p": [
+          "Block World: Craft & Mods est un bac à sable fait de blocs, et le monde entier est là pour être démonté puis remonté.",
+          "Il tourne sur une zone de 1280 sur 720 au clavier et à la souris ou avec des boutons à l'écran d'un téléphone, et il propose deux façons de jouer le même monde."
+        ]
+      },
+      {
+        "h2": "Survie et la première nuit",
+        "p": [
+          "La survie commence par une récolte et une échéance. On collecte des ressources, on fabrique outils et armure, et on bâtit un abri avant la nuit, parce que la nuit fait sortir araignées, loups et slimes.",
+          "Cette première nuit est l'épreuve la plus claire du jeu : un joueur qui a passé la journée à explorer a une soirée très différente de celui qui l'a passée à couper du bois."
+        ]
+      },
+      {
+        "h2": "Créatif",
+        "p": [
+          "Le mode créatif retire l'échéance et le problème des matériaux : blocs infinis, vol et construction instantanée.",
+          "L'échelle qu'il permet est tout l'intérêt. Un chalet au bord de la rivière est un après-midi et un château dans les nuages un autre, et ni l'un ni l'autre n'a besoin d'une mine en dessous."
+        ]
+      },
+      {
+        "h2": "Un monde très vaste",
+        "p": [
+          "Le monde contient montagnes, océans, jungles, déserts, bosquets de cerisiers, grottes avec lacs souterrains, villages, épaves, pyramides et trésors enfouis.",
+          "La météo en fait partie, avec le jour et la nuit, la pluie, les orages et la neige, et le trésor enfoui vaut d'être connu parce que c'est la seule chose de cette liste qu'on ne voit pas depuis la surface."
+        ]
+      },
+      {
+        "h2": "Une journée en survie",
+        "p": [
+          "Une journée de survie se divise d'elle-même. Le matin est pour la sortie et les ressources, l'après-midi pour la construction, et la dernière lumière pour rentrer.",
+          "C'est le vrai chrono du jeu, et c'est pourquoi un joueur qui s'éloigne trop le matin passe l'après-midi à courir vers chez lui au lieu de bâtir."
+        ]
+      },
+      {
+        "h2": "Cultures, animaux et villageois",
+        "p": [
+          "Les champs se plantent, les animaux se reproduisent, les chats et les chevaux s'apprivoisent, et le poisson se pêche et s'échange avec les villageois.",
+          "C'est la moitié tranquille de la survie : une ferme et une écurie pleine sont ce qui transforme un abri en un endroit qu'on peut quitter une journée sans tout retrouver à zéro."
+        ]
+      },
+      {
+        "h2": "Les machines",
+        "p": [
+          "Pistons, entonnoirs, wagonnets et rails sont là, ce qui veut dire que des fermes, des portes, des ascenseurs et des machines entières se construisent au lieu de se décorer.",
+          "C'est là que le bac à sable cesse d'être une affaire de blocs pour devenir une affaire de logique, et c'est la partie qui récompense un joueur qui aime planifier avant de bâtir."
+        ]
+      },
+      {
+        "h2": "Des mods intégrés",
+        "p": [
+          "Les mods sont intégrés plutôt qu'ajoutés de l'extérieur : meubles, plans de bâtiments prêts, voitures, avions et hélicoptères, physique de destruction réaliste, graphismes améliorés, saisons et nouveaux biomes.",
+          "Les plans sont ce qu'il faut essayer en premier, puisqu'un bâtiment prêt est la façon la plus rapide d'apprendre comment les blocs de ce monde s'assemblent."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD marche, la souris regarde, Espace saute et Maj fait avancer discrètement. Le clic gauche casse ou frappe un bloc et le clic droit en pose un ou utilise ce qu'on tient.",
+          "1 à 9 ou la molette choisit dans la barre rapide et E ouvre l'inventaire, et Échap met en pause. Sur téléphone, un stick marche, faire glisser regarde et le reste est en boutons."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui veut un bac à sable de blocs avec à la fois un chrono de survie et un mode créatif, et qui accepte d'apprendre un monde en le traversant.",
+          "Un joueur qui veut une histoire guidée n'en trouvera pas, et un joueur qui veut de courtes sessions verra que la survie n'est pas faite pour cela."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un bac à sable de blocs où la première nuit décide de la semaine, et où les mods sont déjà dans la boîte."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What are the two modes in Block World?",
+        "Survival, where you gather, craft and build a shelter before night, and Creative, with endless blocks, flight and instant building."
+      ],
+      [
+        "What comes out at night?",
+        "Spiders, wolves and slimes, which is why a shelter matters before dark."
+      ],
+      [
+        "What is in the world to find?",
+        "Mountains, oceans, jungles, deserts, cherry groves, caves with underground lakes, villages, shipwrecks, pyramids and buried treasure."
+      ],
+      [
+        "Can I build machines?",
+        "Yes, pistons, hoppers, minecarts and rails let you build farms, doors, lifts and whole machines."
+      ],
+      [
+        "What mods are included?",
+        "Furniture, blueprints of ready buildings, cars, planes and helicopters, destruction physics, enhanced graphics, seasons and new biomes."
+      ],
+      [
+        "Does it work on a phone?",
+        "Yes, with a stick to walk, swiping to look and on-screen buttons for the rest."
+      ]
+    ],
+    "fr": [
+      [
+        "Quels sont les deux modes de Block World ?",
+        "La survie, où l'on récolte, fabrique et bâtit un abri avant la nuit, et le créatif, avec blocs infinis, vol et construction instantanée."
+      ],
+      [
+        "Qu'est-ce qui sort la nuit ?",
+        "Araignées, loups et slimes, d'où l'importance d'un abri avant la tombée du jour."
+      ],
+      [
+        "Que trouve-t-on dans le monde ?",
+        "Montagnes, océans, jungles, déserts, bosquets de cerisiers, grottes à lacs souterrains, villages, épaves, pyramides et trésors enfouis."
+      ],
+      [
+        "Peut-on construire des machines ?",
+        "Oui, pistons, entonnoirs, wagonnets et rails permettent de bâtir fermes, portes, ascenseurs et machines entières."
+      ],
+      [
+        "Quels mods sont inclus ?",
+        "Meubles, plans de bâtiments prêts, voitures, avions et hélicoptères, physique de destruction, graphismes améliorés, saisons et nouveaux biomes."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, avec un stick pour marcher, le glissement pour regarder et des boutons à l'écran pour le reste."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: adventure, tags blocky/build/craft/sandbox, canvas 1280x720. The survival deadline and its night creatures, the creative mode, the world list and weather, farming and taming, the machines, the built-in mods and the controls come from the description and instructions. No language list and no purchase field in the record."
+}

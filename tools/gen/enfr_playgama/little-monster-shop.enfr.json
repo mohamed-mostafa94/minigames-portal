@@ -1,0 +1,234 @@
+{
+  "slug": "little-monster-shop",
+  "name": "Little Monster Shop",
+  "publisher": "GameMonetize",
+  "category": "Hypercasual",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Little Monster Shop is a tiny market for cute monsters: pick the glowing mushrooms, fill the shelves and be at the till when the queue arrives.",
+    "fr": "Little Monster Shop est un petit marché pour monstres mignons : cueillir les champignons luisants, remplir les rayons et être à la caisse quand la file arrive."
+  },
+  "controls": {
+    "en": [
+      "WASD or the arrow keys move, or you can drag with the mouse",
+      "Walking near a field, a shelf or the till uses it automatically, so there is no separate button for the job",
+      "The arrow shows the next job to do, and standing on a pad buys it",
+      "On a phone, dragging on the screen moves the shopkeeper"
+    ],
+    "fr": [
+      "WASD ou les flèches déplacent, ou on peut faire glisser à la souris",
+      "S'approcher d'un champ, d'un rayon ou de la caisse les utilise automatiquement : il n'y a pas de bouton séparé pour la tâche",
+      "La flèche montre la prochaine tâche, et se tenir sur une plaque l'achète",
+      "Sur téléphone, faire glisser sur l'écran déplace le commerçant"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Little Monster Shop, mushrooms, shelves and a queue to serve",
+      "description": "Little Monster Shop is a cute shop management game: harvest glowing mushrooms, stock the shelves, serve monsters at the till and open three markets."
+    },
+    "fr": {
+      "title": "Little Monster Shop, champignons, rayons et une file à servir",
+      "description": "Little Monster Shop est un jeu de gestion mignon : cueillir des champignons luisants, remplir les rayons, servir les monstres et ouvrir trois marchés."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Little Monster Shop is",
+        "p": [
+          "Little Monster Shop is a single-player shop management game for one player, and the shop is a market for cute monsters with a taste for glowing mushrooms.",
+          "The loop is small and clear: harvest, stock, serve, and spend the coins on the things that make the next queue shorter."
+        ]
+      },
+      {
+        "h2": "Harvest, stock, serve",
+        "p": [
+          "Mushrooms grow in the fields, the shelves hold what you picked, and the till is where the monsters pay. Walk near any of them and the job happens, so the game is about position rather than about pressing things.",
+          "The arrow on screen points at the next job, which is the game's way of teaching the loop without a tutorial."
+        ]
+      },
+      {
+        "h2": "Three markets",
+        "p": [
+          "Three markets carry the game: Mushroom Garden, Ice Cave and Lava Bazaar, and each has its own products and its own monsters.",
+          "They also have their own problems. Ice floors make you slide, and in the heat products melt on the shelves, so a market that worked in the garden has to be run differently in the cave."
+        ]
+      },
+      {
+        "h2": "Staff and shelves",
+        "p": [
+          "Coins unlock new fields, new shelves and staff: helpers, cashiers and collectors, and each one takes a part of the loop off your hands.",
+          "That is the real progression. The shopkeeper you control does not get faster, the shop gets bigger around him, and the job becomes keeping the bigger shop moving."
+        ]
+      },
+      {
+        "h2": "Customers worth knowing",
+        "p": [
+          "Most customers queue and pay. Three kinds do not: giants who buy in bulk, crowned VIPs who pay triple, and thieves you have to catch before they leave with a shelf.",
+          "Those three are what the day is built around, since a VIP that reaches an empty shelf is money you did not get and a thief you miss is stock you no longer have."
+        ]
+      },
+      {
+        "h2": "The Golden Bell",
+        "p": [
+          "Ringing the Golden Bell starts a Rush Hour, and Rush Hour doubles the income while it lasts.",
+          "Finishing all three markets earns a Grand Opening, stars come from bigger profits, and there are daily rewards and earnings that arrive while you are away, which is the idle half of the game."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD or the arrow keys move, or you can drag with the mouse. Walking near a field, a shelf or the till uses it automatically.",
+          "The arrow shows the next job and standing on a pad buys it. On a phone, dragging on the screen moves the shopkeeper, so the same game works with one finger. It is available in English, Turkish and Russian."
+        ]
+      },
+      {
+        "h2": "Where the pressure sits",
+        "p": [
+          "The pressure is that everything takes a walk. A field, a shelf and a till are three different places, and a queue forms while you are at the far one.",
+          "A Rush Hour makes that worse on purpose: the income doubles at the exact moment the shop is least able to keep up, and that is the minute the game is asking you to spend your coins well."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a management game with a short loop, where the improvement is visible in the length of the queue rather than in a spreadsheet.",
+          "A player who wants a deep economy will find the decisions are about placement and staff, and a player who wants action will find the only fast thing here is a thief leaving."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A cute market game where the walk between field, shelf and till is the whole difficulty and the Golden Bell is the test of it."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Little Monster Shop",
+        "p": [
+          "Little Monster Shop est un jeu de gestion de boutique pour un joueur, et la boutique est un marché pour monstres mignons friands de champignons luisants.",
+          "La boucle est courte et claire : cueillir, remplir, servir, et dépenser les pièces dans ce qui raccourcit la file suivante."
+        ]
+      },
+      {
+        "h2": "Cueillir, remplir, servir",
+        "p": [
+          "Les champignons poussent dans les champs, les rayons contiennent ce qu'on a cueilli, et la caisse est l'endroit où les monstres paient. S'approcher de l'un d'eux déclenche la tâche : le jeu porte donc sur la position plutôt que sur des boutons.",
+          "La flèche à l'écran indique la prochaine tâche, ce qui est la façon du jeu d'enseigner la boucle sans tutoriel."
+        ]
+      },
+      {
+        "h2": "Trois marchés",
+        "p": [
+          "Trois marchés portent le jeu : Mushroom Garden, Ice Cave et Lava Bazaar, et chacun a ses produits et ses monstres.",
+          "Ils ont aussi leurs problèmes. Le sol de glace fait glisser, et dans la chaleur les produits fondent sur les rayons : un marché qui marchait au jardin doit donc être tenu autrement dans la grotte."
+        ]
+      },
+      {
+        "h2": "Personnel et rayons",
+        "p": [
+          "Les pièces débloquent de nouveaux champs, de nouveaux rayons et du personnel : aides, caissiers et collecteurs, et chacun retire une partie de la boucle de vos mains.",
+          "C'est la vraie progression. Le commerçant que vous dirigez ne devient pas plus rapide, la boutique grandit autour de lui, et le travail devient de faire tourner une boutique plus grande."
+        ]
+      },
+      {
+        "h2": "Des clients à connaître",
+        "p": [
+          "La plupart des clients font la queue et paient. Trois sortes ne le font pas : les géants qui achètent en gros, les VIP couronnés qui paient triple, et les voleurs qu'il faut rattraper avant qu'ils ne partent avec un rayon.",
+          "Ces trois-là font la journée, puisqu'un VIP qui arrive devant un rayon vide est de l'argent non gagné et un voleur manqué est du stock qui n'existe plus."
+        ]
+      },
+      {
+        "h2": "La Cloche dorée",
+        "p": [
+          "Sonner la Cloche dorée lance une Rush Hour, et la Rush Hour double les revenus tant qu'elle dure.",
+          "Finir les trois marchés donne un Grand Opening, les étoiles viennent de plus gros profits, et il y a des récompenses quotidiennes et des gains qui arrivent pendant votre absence : c'est la moitié idle du jeu."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD ou les flèches déplacent, ou on peut faire glisser à la souris. S'approcher d'un champ, d'un rayon ou de la caisse les utilise automatiquement.",
+          "La flèche montre la prochaine tâche et se tenir sur une plaque l'achète. Sur téléphone, faire glisser sur l'écran déplace le commerçant : le même jeu fonctionne à un doigt. Il est disponible en anglais, turc et russe."
+        ]
+      },
+      {
+        "h2": "Où se loge la pression",
+        "p": [
+          "La pression vient de ce que tout demande un trajet. Un champ, un rayon et une caisse sont trois endroits différents, et une file se forme pendant qu'on est au plus loin.",
+          "La Rush Hour aggrave cela exprès : les revenus doublent au moment précis où la boutique est le moins capable de suivre, et c'est la minute où le jeu vous demande de bien dépenser vos pièces."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui aime un jeu de gestion à boucle courte, où le progrès se voit à la longueur de la file plutôt que dans un tableur.",
+          "Un joueur qui veut une économie profonde verra que les décisions portent sur le placement et le personnel, et un joueur qui veut de l'action verra que la seule chose rapide ici est un voleur qui part."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un jeu de marché mignon où la marche entre le champ, le rayon et la caisse fait toute la difficulté, et où la Cloche dorée la met à l'épreuve."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What do you do in Little Monster Shop?",
+        "Harvest glowing mushrooms, stock the shelves, serve monsters at the till and spend the coins on fields, shelves and staff."
+      ],
+      [
+        "What are the three markets?",
+        "Mushroom Garden, Ice Cave and Lava Bazaar, each with its own products and its own monsters."
+      ],
+      [
+        "Why does Ice Cave feel different?",
+        "Ice floors make you slide and the heat melts products on the shelves, so each market has to be run its own way."
+      ],
+      [
+        "Who are the special customers?",
+        "Giants who buy in bulk, crowned VIPs who pay triple and thieves you have to catch before they leave."
+      ],
+      [
+        "What does the Golden Bell do?",
+        "It starts a Rush Hour, which doubles the income while it lasts."
+      ],
+      [
+        "What languages does it support?",
+        "English, Turkish and Russian, and it plays with a keyboard, a mouse or one finger on a phone."
+      ]
+    ],
+    "fr": [
+      [
+        "Que fait-on dans Little Monster Shop ?",
+        "Cueillir des champignons luisants, remplir les rayons, servir les monstres à la caisse et dépenser les pièces en champs, rayons et personnel."
+      ],
+      [
+        "Quels sont les trois marchés ?",
+        "Mushroom Garden, Ice Cave et Lava Bazaar, chacun avec ses produits et ses monstres."
+      ],
+      [
+        "Pourquoi Ice Cave est-il différent ?",
+        "Le sol de glace fait glisser et la chaleur fait fondre les produits sur les rayons : chaque marché doit être tenu à sa façon."
+      ],
+      [
+        "Qui sont les clients spéciaux ?",
+        "Les géants qui achètent en gros, les VIP couronnés qui paient triple et les voleurs à rattraper avant qu'ils ne partent."
+      ],
+      [
+        "À quoi sert la Cloche dorée ?",
+        "Elle lance une Rush Hour, qui double les revenus tant qu'elle dure."
+      ],
+      [
+        "Quelles langues sont prises en charge ?",
+        "Anglais, turc et russe, et le jeu se joue au clavier, à la souris ou à un doigt sur téléphone."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: hypercasual, tags business/cute/food/idle/management/monster/shopping/simulation, canvas 800x600. The three markets, the ice and heat rules, the staff types, the giant, VIP and thief customers, the Golden Bell Rush Hour, the Grand Opening and the daily and away earnings come from the description and instructions, and the three languages are named there too. No purchase field in the record."
+}

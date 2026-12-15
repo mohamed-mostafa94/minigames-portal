@@ -1,0 +1,235 @@
+{
+  "slug": "apex-race",
+  "name": "Apex Race",
+  "publisher": "GameMonetize",
+  "category": "Racing",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Apex Race is a 3D arcade racer with a career behind it: 28 races and duels, and a boss's own car as the prize for beating him.",
+    "fr": "Apex Race est un jeu de course arcade 3D avec une carrière derrière : 28 courses et duels, et la voiture d'un boss comme prix si vous le battez."
+  },
+  "controls": {
+    "en": [
+      "W or the up arrow is the throttle, S or the down arrow brakes and reverses, and the arrows or A and D steer",
+      "Space is the handbrake, which is how a drift starts, and Shift or F fires the nitro",
+      "C changes the camera, R restarts the race and Escape pauses",
+      "On a phone the same controls are on-screen buttons"
+    ],
+    "fr": [
+      "W ou la flèche haut est l'accélérateur, S ou la flèche bas freine et recule, et les flèches ou A et D dirigent",
+      "Espace est le frein à main, d'où part le drift, et Maj ou F envoie le nitro",
+      "C change de caméra, R relance la course et Échap met en pause",
+      "Sur téléphone, les mêmes commandes sont des boutons à l'écran"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Apex Race, twenty-eight races and a boss car to win",
+      "description": "Apex Race is a 3D arcade racer: win 28 campaign races and duels, upgrade the engine, tires and nitro, and take a boss's own car when you beat him."
+    },
+    "fr": {
+      "title": "Apex Race, vingt-huit courses et la voiture d'un boss à gagner",
+      "description": "Apex Race est un jeu de course arcade 3D : gagner 28 courses et duels, améliorer moteur, pneus et nitro et repartir avec la voiture d'un boss."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Apex Race is",
+        "p": [
+          "Apex Race is a 3D arcade racer built around a career rather than a single track, and the career is where the cars come from.",
+          "It runs on a 1280 by 720 canvas, and the same races work with a keyboard or with the on-screen buttons on a phone."
+        ]
+      },
+      {
+        "h2": "Twenty-eight races, duels and bosses",
+        "p": [
+          "The campaign holds 28 races, duels and boss battles. A duel is the interesting one, because beating a boss in one wins you his signature car.",
+          "That makes a boss a prize as well as an obstacle, and it means the garage fills up by beating people rather than by buying the fastest thing on the list."
+        ]
+      },
+      {
+        "h2": "Upgrades and the three secret cars",
+        "p": [
+          "Coins go into four things: engine, transmission, tires and nitro. Those are the four parts that decide whether a car can hold a corner and whether it can recover from one it lost.",
+          "Three legendary cars are hidden behind special challenges rather than sold, so a player who only races the campaign will finish it without ever seeing them."
+        ]
+      },
+      {
+        "h2": "Seven tracks, four kinds of ground",
+        "p": [
+          "Seven tracks run through the city, the desert and the snow, and some of them are raced at night with rain falling in the city.",
+          "The surface is the difficulty setting here. Snow and rain both ask for a longer brake and an earlier turn, and a night race asks you to learn a track you could see in daylight."
+        ]
+      },
+      {
+        "h2": "Six ways to play",
+        "p": [
+          "Beyond the campaign there is Quick Race on Easy, Medium or Hard, six Championship Cups, a Drift Arena, Free Ride and an Endurance mode with pit stops.",
+          "Endurance is the one that changes the shape of a race, since a pit stop turns a sprint into a plan about tires and fuel rather than a single clean lap."
+        ]
+      },
+      {
+        "h2": "Style points and nitro",
+        "p": [
+          "Tricks pay in style points and in nitro: near misses, overtakes, drifts, slipstream, jumps off ramps and takedowns all count, and they chain into combos.",
+          "That is what makes the arcade half of the game work. A cautious lap is safe, and a lap built out of near misses is faster because the nitro comes from the risks."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "W or the up arrow is the throttle, S or the down arrow brakes and reverses, and the arrows or A and D steer. Space is the handbrake and the start of a drift.",
+          "Shift or F fires the nitro, C changes the camera, R restarts a race and Escape pauses. A phone shows the same set as buttons on screen.",
+          "The camera is worth a mention too, since the view you choose decides how early you can see a corner that the snow has already taken away."
+        ]
+      },
+      {
+        "h2": "Where the pressure sits",
+        "p": [
+          "The pressure is that the nitro is earned rather than given. A player who drives cleanly has nothing in reserve for the straight where the boss pulls away.",
+          "So the risk is the strategy: a near miss in traffic is a decision about the corner after it, and a combo is only worth building if the car survives to spend it."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes an arcade racer with a career, a garage and a reason to replay a track that just went wrong.",
+          "A player who wants a simulation will find the handling is built for drifting rather than for tyre temperatures, and a player who wants to race online will find the modes are single player."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "An arcade career where the nitro is paid for in near misses, the bosses hand over their cars and the snow is the honest exam."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Apex Race",
+        "p": [
+          "Apex Race est un jeu de course arcade 3D construit autour d'une carrière plutôt que d'un circuit, et c'est la carrière qui fournit les voitures.",
+          "Il tourne sur une zone de 1280 sur 720, et les mêmes courses fonctionnent au clavier ou avec les boutons à l'écran d'un téléphone."
+        ]
+      },
+      {
+        "h2": "Vingt-huit courses, duels et boss",
+        "p": [
+          "La campagne compte 28 courses, duels et combats de boss. Le duel est le plus intéressant, parce que battre un boss dans un duel vous gagne sa voiture signature.",
+          "Un boss est donc un prix autant qu'un obstacle, et le garage se remplit en battant des gens plutôt qu'en achetant la chose la plus rapide de la liste."
+        ]
+      },
+      {
+        "h2": "Améliorations et trois voitures secrètes",
+        "p": [
+          "Les pièces vont dans quatre choses : moteur, transmission, pneus et nitro. Ce sont les quatre pièces qui décident si une voiture tient un virage et si elle peut se rattraper d'un virage manqué.",
+          "Trois voitures légendaires sont cachées derrière des défis spéciaux plutôt que vendues, donc un joueur qui ne fait que la campagne la finira sans jamais les voir."
+        ]
+      },
+      {
+        "h2": "Sept circuits, quatre types de sol",
+        "p": [
+          "Sept circuits traversent la ville, le désert et la neige, et certains se courent de nuit avec de la pluie en ville.",
+          "La surface fait ici office de difficulté. La neige et la pluie demandent un freinage plus long et une entrée de virage plus tôt, et une course de nuit demande d'apprendre un circuit qu'on voyait de jour."
+        ]
+      },
+      {
+        "h2": "Six façons de jouer",
+        "p": [
+          "Au-delà de la campagne, il y a la Course rapide en Facile, Moyen ou Difficile, six Coupes du championnat, une arène de drift, le Free Ride et une Endurance avec arrêts aux stands.",
+          "L'Endurance est celle qui change la forme d'une course : un arrêt aux stands transforme un sprint en un plan sur les pneus et le carburant plutôt qu'en un tour propre."
+        ]
+      },
+      {
+        "h2": "Points de style et nitro",
+        "p": [
+          "Les figures paient en points de style et en nitro : frôlements, dépassements, drifts, aspiration, sauts de rampes et takedowns comptent, et ils s'enchaînent en combos.",
+          "C'est ce qui fait fonctionner la moitié arcade du jeu. Un tour prudent est sûr, et un tour fait de frôlements est plus rapide parce que le nitro vient des risques."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "W ou la flèche haut est l'accélérateur, S ou la flèche bas freine et recule, et les flèches ou A et D dirigent. Espace est le frein à main et le départ d'un drift.",
+          "Maj ou F envoie le nitro, C change de caméra, R relance une course et Échap met en pause. Un téléphone affiche la même série en boutons à l'écran."
+        ]
+      },
+      {
+        "h2": "Où se loge la pression",
+        "p": [
+          "La pression vient de ce que le nitro se gagne au lieu d'être donné. Un joueur qui conduit proprement n'a rien en réserve pour la ligne droite où le boss s'échappe.",
+          "Le risque est donc la stratégie : un frôlement dans le trafic est une décision sur le virage d'après, et un combo ne vaut la peine que si la voiture survit pour le dépenser."
+        ]
+      },
+      {
+        "h2": "Pour qui c'est",
+        "p": [
+          "C'est pour un joueur qui aime un jeu de course arcade avec une carrière, un garage et une raison de refaire un circuit qui vient de mal se passer.",
+          "Un joueur qui veut une simulation trouvera un comportement pensé pour le drift plutôt que pour la température des pneus, et un joueur qui veut courir en ligne verra que les modes sont solo."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Une carrière arcade où le nitro se paie en frôlements, où les boss rendent leur voiture et où la neige est l'examen honnête."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What kind of racing game is Apex Race?",
+        "A 3D arcade racer with a full career mode of 28 races, duels and boss battles."
+      ],
+      [
+        "How do I get new cars?",
+        "Beat a boss in a duel and you win his signature car, and three legendary cars are hidden behind special challenges."
+      ],
+      [
+        "What can I upgrade?",
+        "Engine, transmission, tires and nitro, paid for with the coins the races earn."
+      ],
+      [
+        "How many tracks are there?",
+        "Seven, across the city, the desert and the snow, some of them at night with rain in the city."
+      ],
+      [
+        "What modes are there?",
+        "Campaign, Quick Race on Easy, Medium or Hard, six Championship Cups, Drift Arena, Free Ride and Endurance with pit stops."
+      ],
+      [
+        "How do I get nitro?",
+        "By chaining tricks for style points: near misses, overtakes, drifts, slipstream, ramp jumps and takedowns."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel genre de jeu de course est Apex Race ?",
+        "Un jeu de course arcade 3D avec une carrière complète de 28 courses, duels et combats de boss."
+      ],
+      [
+        "Comment obtenir de nouvelles voitures ?",
+        "Battre un boss en duel donne sa voiture signature, et trois voitures légendaires sont cachées derrière des défis spéciaux."
+      ],
+      [
+        "Que peut-on améliorer ?",
+        "Moteur, transmission, pneus et nitro, payés avec les pièces gagnées en course."
+      ],
+      [
+        "Combien de circuits ?",
+        "Sept, en ville, dans le désert et sur la neige, certains de nuit avec de la pluie en ville."
+      ],
+      [
+        "Quels modes existent ?",
+        "Campagne, Course rapide en Facile, Moyen ou Difficile, six Coupes, arène de drift, Free Ride et Endurance avec arrêts aux stands."
+      ],
+      [
+        "Comment obtenir du nitro ?",
+        "En enchaînant des figures pour les points de style : frôlements, dépassements, drifts, aspiration, sauts de rampes et takedowns."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: racing, tags 3D/arcade/car/drift/supercars, canvas 1280x720. The 28 campaign races, the duel cars, the four upgrade parts, the three legendary cars, the seven tracks and their surfaces, the six modes, the style tricks and the pit stops come from the description and instructions. No language list and no purchase field in the record."
+}
