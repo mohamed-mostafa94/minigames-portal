@@ -24,6 +24,19 @@ CEILING = 0.15
 K = 5
 
 
+SUMMARY = re.compile(r"(?is)<summary\b[^>]*>.*?</summary>")
+
+
+def page_html(path):
+    """The page with its FAQ questions removed.
+
+    A repeated question is not repeated content: every game page is expected to ask "is it free"
+    and "does it work on a phone". The answers are what must differ, so the questions are taken out
+    before anything is compared (Main, 15 Dec 2026).
+    """
+    return SUMMARY.sub(" ", path.read_text(encoding="utf-8", errors="ignore"))
+
+
 def shingles(words):
     t = [w.strip('.,،؛:!؟"()').lower() for w in words]
     t = [w for w in t if w]
@@ -136,7 +149,7 @@ def main():
             if not f.exists():
                 continue
             a = ArticleParser()
-            a.feed(f.read_text(encoding="utf-8", errors="ignore"))
+            a.feed(page_html(f))
             a.close()
             docs[s] = shingles(a.words)
         for x, y in itertools.combinations(sorted(docs), 2):
@@ -155,7 +168,7 @@ def main():
             if not f.exists():
                 continue
             a = ArticleParser()
-            a.feed(f.read_text(encoding="utf-8", errors="ignore"))
+            a.feed(page_html(f))
             a.close()
             txt = " ".join(a.words)
             for part in re.split(r"(?<=[.!؟])\s+", txt):

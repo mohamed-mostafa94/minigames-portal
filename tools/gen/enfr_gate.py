@@ -47,9 +47,15 @@ def body(d, lang):
 
 
 def sentences_of(d, lang):
+    """Every sentence a reader meets, except the FAQ questions.
+
+    A question is structural wording - "what kind of game is it", "is the interface Arabic" - and
+    the same question on every page is what a reader expects, not duplicate content (Main, 15 Dec
+    2026). The ANSWER is the content, so only answers are compared.
+    """
     out = sents(body(d, lang)) + sents(d["lede"][lang])
     for q, a in d["faq"][lang]:
-        out += sents(q) + sents(a)
+        out += sents(a)
     return out
 
 
