@@ -4921,5 +4921,144 @@
   ],
   "inGamePurchases": "No",
   "embed": "<iframe src='https://playgama.com/export/game/idle-cookie-tycoon?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "121378",
+  "slug": "cooking-shawarma-idle-game",
+  "title": "Cooking Shawarma Idle Game",
+  "description": "We are providing a stunning and engaging gameplay experience that delivers a real simulation of running a shawarma business. From managing different shawarma and fast-food items to handling customers in real time, every moment feels like you are operating your own busy food stall. Upgrade your kitchen, speed up your service, and take your shawarma shop to the next level as you grow your culinary empire.\n\nYour journey begins with a small shawarma stand, humble yet full of potential. As the Shawarma Restaurant Master, you will dive deep into the art of making perfect shawarma—from choosing the best meat cuts to marinating them with the ideal blend of spices. Every step matters, and every decision affects the final taste and customer satisfaction.\n\nEnhance your slicing knife, lavash station, and cooking speed to boost profits and keep customers happy. Add ketchup, mayo, fries, pickles, and many other extras to customize each order based on customer demands.\n\n\nHave you ever dreamed of cooking delicious dishes from around the world and exploring different cultures? All of that becomes possible in Our Shawarma Game!",
+  "howToPlayText": "Prepare and serve customer orders accurately and quickly. Customers will request different food items such as:\n\nShawarma ,Fries,Pasta & Cold drinks\n\nComplete each order correctly to keep your customers happy and earn rewards.\n\n---------------------------------------------------------------------------------------\nDesktop Controls (Mouse)\n\nFry Chips:\nHold Right Mouse Button to fry the fries.\n\nCut the Meat:\nHold Right Mouse Button and drag to slice the meat.\n\nFill the Shawarma:\nClick the Right Mouse Button multiple times on ingredients to add them to the shawarma.\n\nServe the Order:\nHold Right Mouse Button, then drag the completed item to the customer.\n\n-------------------------------------------------------------------------------\n\nMobile Controls (Touch)\n\nFry Chips:\nTap and hold to fry the fries.\n\nCut the Meat:\nTap and drag to slice the meat.\n\nFill the Shawarma:\nTap multiple times on ingredients to add them.\n\nServe the Order:\nTap and hold, then drag the completed item to the customer.\n\n ",
+  "gameURL": "https://playgama.com/export/game/cooking-shawarma-idle-game?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "simulation",
+   "girls",
+   "management",
+   "cooking",
+   "idle"
+  ],
+  "tags": [
+   "time-management-games",
+   "1-player-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/cooking-shawarma-idle-game/big-preview/d42c5d45dc0e4d2e87a5d1b2f9e92082?width=1200",
+   "https://static.playgama.com/p-img/pg/backfill/game-121378/icon/7b603c48b008bd2abf7bafd1d141e49b195e7c14f957421696b60adf4ef809a9?width=218"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "zh-CN",
+   "es-ES",
+   "fr-FR",
+   "hi-IN",
+   "id-ID",
+   "pt-PT",
+   "th-TH",
+   "tr-TR",
+   "vi-VN"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/cooking-shawarma-idle-game?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "120625",
+  "slug": "hair-salon-3d",
+  "title": "Hair Salon 3D",
+  "description": "Hair Salon 3D — a vibrant 3D hair salon simulator! Clients come to you with all kinds of requests: bob cuts, mohawks, undercuts, long layers, and much more. Pick up scissors, clippers, a razor, and a color brush — cut, style, and dye hair, trying to recreate the requested hairstyle as accurately as possible.\n\nThe better the result — the more stars and tips you earn! Collect in-game currency, buy new tools and dyes, unlock complex haircuts, and serve VIP clients. 23 unique hairstyles, 5 tools, a rating system, and daily challenges — you'll never get bored!",
+  "howToPlayText": "- Check what hairstyle the client wants — tap the card on the right for a 3D preview\n- Choose your tool: scissors for precise cutting, clippers for even trimming, a razor for detailing\n- Swipe across the head to cut hair — pinch and rotate the camera with two fingers\n- If coloring is needed — select the brush and pick a color\n- Tap \"Done\" when the hairstyle is complete and receive your rating\n- Earn in-game currency and purchase new tools and dyes in the shop",
+  "gameURL": "https://playgama.com/export/game/hair-salon-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "girls",
+   "3d",
+   "hair"
+  ],
+  "tags": [
+   "customization-games",
+   "beauty-salon-games",
+   "beauty-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/hair-salon-3d/big-preview/2258bdc78a5e436da80892adf9fabf30?width=1200",
+   "https://static.playgama.com/p-img/pg/backfill/game-120625/icon/e51eb23a6542985c22427f1871f0f11602280293904ef1132c7e295caede74c6?width=218"
+  ],
+  "supportedLanguages": [
+   "en-US",
+   "ar-EG",
+   "zh-CN",
+   "de-DE",
+   "es-ES",
+   "fr-FR",
+   "hi-IN",
+   "id-ID",
+   "it-IT",
+   "ja-JP",
+   "ko-KR",
+   "pt-PT",
+   "ru-RU",
+   "th-TH",
+   "tr-TR",
+   "vi-VN"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/hair-salon-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+ },
+ {
+  "id": "127936",
+  "slug": "lunar-sweepers-moon-dust-simulator",
+  "title": "Lunar Sweepers: Moon Dust Simulator",
+  "description": "Grab your broom and clean up the Moon! Sweep thick lunar dust off the surface, fill your bin and sell the dust at the base for coins. Spend them on bigger bins, wider tools, faster suits and extra capsule storage, unlock new zones, build a robot station and a dust factory, and let a fleet of cleaning robots work for you. Relaxing, satisfying progress: watch the grey dust disappear cell by cell until the whole Moon shines. Plays on desktop and on phones and tablets with touch controls.",
+  "howToPlayText": "Desktop:\nMove: W A S D\nLook around: Mouse\nSprint: Hold Shift\nJump: Space\nClean: Aim at the dust and hold Left Mouse Button\nLaunch capsules to the base: F\nInteract (sell dust, shop, Rent Terminal, Robot Station, Factory): E\nDouble a sale (watch an ad): R when the offer appears\nMute sound: M\nPause / free the mouse cursor: P or Esc (click the game to continue)\n\nPhone and tablet (landscape):\nMove: drag the joystick on the left side of the screen (push past the ring to sprint)\nLook around: swipe on the right side of the screen\nClean: hold the CLEAN button (drag on it to aim at the same time)\nJump: JUMP button\nInteract: the ACTION button appears near stations (SELL, SHOP, RENT, ROBOTS, BUILD, FACTORY)\n\nSell dust at the Dust Deposit, then buy and equip tools and upgrades at the Shop Terminal. When your bin is full it seals into a capsule automatically, so keep cleaning!",
+  "gameURL": "https://playgama.com/export/game/lunar-sweepers-moon-dust-simulator?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "new",
+   "simulation",
+   "3d",
+   "space",
+   "idle"
+  ],
+  "tags": [
+   "casual-games",
+   "relaxing-games",
+   "collecting-games",
+   "1-player-games",
+   "incremental-games",
+   "resource-management-games"
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/bc8bb44c9ab3483183dc5b5c8c797cc2?width=1200",
+   "https://static.playgama.com/p-img/pg/icon/6962e7bdf656478ab3dc18a8a8db6184?width=218"
+  ],
+  "supportedLanguages": [
+   "en-US"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "mobileReady": [
+   "For Android",
+   "For IOS",
+   "For Desktop"
+  ],
+  "inGamePurchases": "No",
+  "embed": "<iframe src='https://playgama.com/export/game/lunar-sweepers-moon-dust-simulator?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
  }
 ]
