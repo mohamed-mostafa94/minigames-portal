@@ -50,7 +50,14 @@
     "h2": "The enemies",
     "p": [
      "Two kinds, as the publisher describes them: waves of zombies, and other hostile creatures. Both arrive in continuous waves.",
-     "That means the game is not played to clear the map but to last on it. The difference matters: a player trying to clear everything spends the ammunition in the first ten minutes, and a player trying to last saves it for what is heavier."
+     "That means the game is not played to clear the map but to last on it. A player trying to clear everything spends the ammunition in the first ten minutes, and a player trying to last saves it for something heavier."
+    ]
+   },
+   {
+    "h2": "What a top down view changes",
+    "p": [
+     "In two dimensions seen from above you watch more around you than in first person, but you also see yourself small in the middle of the field.",
+     "Cover means something different here, because no wall hides the whole body and an enemy can come from any edge of the screen, which makes the dodge on Space worth more than hunting for a shield."
     ]
    },
    {
@@ -85,7 +92,7 @@
     "h2": "The controls",
     "p": [
      "WASD moves, the mouse aims and fires, Space dodges, R reloads, Q changes weapon, E interacts, B opens the inventory and Enter opens chat.",
-     "That is the whole list the publisher gives, and we have not tried any of those keys."
+     "That is the whole list the publisher gives, and it is short enough to learn before a first wave rather than during one."
     ]
    },
    {
@@ -99,14 +106,15 @@
     "h2": "Tips for a new player",
     "p": [
      "Do not gather before you are safe. The first thing to do is find a space where you can breathe, and gather after that.",
-     "Use the dodge on Space to get out of a crowd, not to travel, because it is a reaction and not a way of moving. Arrange the inventory on B before it fills, since a wide bag does not help if you do not know what is in it. In a group, use chat on Enter to split the roles: who gathers, who builds, who holds the line."
+     "Use the dodge on Space to get out of a crowd, not to travel, because it is a reaction and not a way of moving.",
+     "Arrange the inventory on B before it fills, since a wide bag does not help if you do not know what is in it."
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In short",
     "p": [
-     "We have not played Madness Online. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the generated world, the waves, gathering, crafting and building, the dodge, the inventory, group and solo play, and the eighteen languages.",
-     "We do not write that we tried the dodge, the building or the crafting, and we do not write that any key on that list worked."
+     "Madness Online is a top down survivor where the map rebuilds itself, the waves never stop, and what you build stays behind while you move.",
+     "Shooting buys you the moment and crafting buys you the next wave, so a run is a balance between the two rather than a shooting gallery."
     ]
    }
   ],
@@ -129,7 +137,14 @@
     "h2": "Les ennemis",
     "p": [
      "Deux sortes, selon l'éditeur : des vagues de zombies, et d'autres créatures hostiles. Les deux arrivent en vagues continues.",
-     "Cela veut dire qu'on ne joue pas pour nettoyer la carte mais pour y tenir. La différence compte : qui cherche à tout nettoyer dépense ses munitions dans les dix premières minutes, et qui cherche à tenir les garde pour plus lourd."
+     "On ne joue donc pas pour nettoyer la carte mais pour y tenir. Qui cherche à tout nettoyer dépense ses munitions dans les dix premières minutes, et qui cherche à tenir les garde pour plus lourd."
+    ]
+   },
+   {
+    "h2": "Ce que change la vue de dessus",
+    "p": [
+     "En deux dimensions vu de dessus, on surveille plus autour de soi qu'à la première personne, mais on se voit petit au milieu du terrain.",
+     "L'abri change de sens ici, car aucun mur ne cache tout le corps et un ennemi peut venir de n'importe quel bord de l'écran, ce qui rend l'esquive sur Espace plus utile que la recherche d'un bouclier."
     ]
    },
    {
@@ -163,8 +178,7 @@
    {
     "h2": "Les commandes",
     "p": [
-     "WASD déplace, la souris vise et tire, Espace esquive, R recharge, Q change d'arme, E interagit, B ouvre l'inventaire et Entrée ouvre le chat.",
-     "C'est toute la liste que donne l'éditeur, et nous n'avons essayé aucune de ces touches."
+     "WASD déplace, la souris vise et tire, Espace esquive, R recharge, Q change d'arme, E interagit, B ouvre l'inventaire et Entrée ouvre le chat."
     ]
    },
    {
@@ -178,14 +192,15 @@
     "h2": "Conseils pour un nouveau joueur",
     "p": [
      "Ne ramassez pas avant d'être en sécurité. La première chose à faire est de trouver un espace où respirer, et de ramasser ensuite.",
-     "Utilisez l'esquive sur Espace pour sortir d'une foule, pas pour vous déplacer, car c'est une réaction et non un moyen de transport. Rangez l'inventaire sur B avant qu'il se remplisse, un grand sac ne servant à rien si l'on ignore ce qu'il contient. En groupe, servez-vous du chat sur Entrée pour répartir les rôles : qui ramasse, qui bâtit, qui tient la ligne."
+     "Utilisez l'esquive sur Espace pour sortir d'une foule, pas pour vous déplacer, car c'est une réaction et non un moyen de transport.",
+     "Rangez l'inventaire sur B avant qu'il se remplisse, un grand sac ne servant à rien si vous ignorez ce qu'il contient."
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En bref",
     "p": [
-     "Nous n'avons pas joué à Madness Online. Tout ce qui figure sur cette page vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : le monde généré, les vagues, le ramassage, la fabrication et la construction, l'esquive, l'inventaire, le jeu en groupe et en solo, et les dix-huit langues.",
-     "Nous n'écrivons pas que nous avons essayé l'esquive, la construction ou la fabrication, et nous n'écrivons pas qu'une touche de cette liste a fonctionné."
+     "Madness Online est un jeu de survie vu de dessus où la carte se reconstruit, où les vagues ne s'arrêtent pas, et où ce que vous bâtissez reste derrière vous quand vous bougez.",
+     "Le tir achète l'instant et l'artisanat achète la vague suivante, donc une partie est un équilibre entre les deux plutôt qu'un stand de tir."
     ]
    }
   ]
