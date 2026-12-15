@@ -177,3 +177,15 @@ body.expanded .stage-frame .stage-ctl{
 body.expanded{background:#0A0A0B}
 body.expanded .stage{height:100dvh!important;max-height:100dvh!important}
 body.expanded .stage-frame{margin:auto!important;max-height:calc(100dvh - 44px)!important}
+
+/* Main, 15 Dec 2026 23:45 (from Mohamed, cold-iron-last-extraction at 1280): one tile size, no
+   third size. A wide game's rails are the same 132px pairs as everywhere else instead of one 160px
+   column, and the 300x250 square drops into the dead space under the frame, inside the play band -
+   ad first, then the icon strip, then the content. */
+@media(min-width:900px){
+  .b2-play:not([data-por]){grid-template-columns:280px minmax(0,1fr) 280px}
+  .b2-play:not([data-por])>.b2-rail{grid-template-columns:repeat(2,132px);gap:16px}
+  .b2-play:not([data-por])>.b2-rail .b2-ic{width:132px!important;height:132px!important}
+  .b2-play:not([data-por])>.b2-gcard{grid-column:2;grid-row:1}
+  .b2-play:not([data-por])>.pg-ad-1{grid-column:2;grid-row:2;justify-self:center;align-self:start;margin:16px auto 0;display:block}
+}
