@@ -1,0 +1,276 @@
+{
+ "slug": "save-the-pets",
+ "name": "Save the Pets",
+ "publisher": "GameMonetize",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Save the Pets is a drawing puzzle: angry bees are about to leave their hive, a nervous shiba is sitting underneath, and the only tool you have is one line of ink.",
+  "fr": "Save the Pets est un puzzle de dessin : des abeilles en colere sont sur le point de sortir de la ruche, un shiba inquiet est assis dessous, et votre seul outil est un trait d'encre."
+ },
+ "controls": {
+  "en": [
+   "Click and drag to draw a line, then release to finish it and let the bees out",
+   "The Tips button shows a line of advice, and a level can be skipped if it holds you up",
+   "Ink is limited, so the shape has to be decided before you start drawing"
+  ],
+  "fr": [
+   "Cliquez et faites glisser pour tracer un trait, puis relachez pour le terminer et laisser sortir les abeilles",
+   "Le bouton Tips affiche une ligne de conseil, et un niveau peut etre passe s'il vous bloque",
+   "L'encre est limitee, donc la forme se decide avant de commencer a dessiner"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Save the Pets: one line to save a shiba",
+   "description": "A drawing puzzle: one line of limited ink shields a shiba puppy from a hive of bees for ten seconds, across seventy-two handmade levels."
+  },
+  "fr": {
+   "title": "Save the Pets : un trait pour sauver un shiba",
+   "description": "Puzzle de dessin : un seul trait d'encre protege un chiot shiba d'une ruche en colere pendant dix secondes, sur soixante-douze niveaux."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Save the Pets is",
+    "p": [
+     "A drawing puzzle built on one gesture. Bees are about to pour out of their hive, a nervous shiba sits underneath, and you draw a single line that has to keep the puppy dry.",
+     "The catalogue files it under puzzle, with tags for logic, physics and drawing."
+    ]
+   },
+   {
+    "h2": "One line, then release",
+    "p": [
+     "You click and drag to draw, and the moment you lift your finger the bees come out.",
+     "So the drawing is made before the threat arrives, not during it. A wall, a roof or a clever shape all count, as long as it stands between the hive and the dog."
+    ]
+   },
+   {
+    "h2": "Ten seconds is the whole test",
+    "p": [
+     "The line only has to hold for ten seconds, which sounds short until the swarm starts moving.",
+     "That short window is what makes the puzzle readable: you watch the bees test the shape, and you learn in one try where it gives."
+    ]
+   },
+   {
+    "h2": "Ink is the score",
+    "p": [
+     "You are given a limited amount of ink, and the stars are paid for what you leave unused: three stars for a shape drawn with very little.",
+     "That turns the puzzle into an argument with yourself. The safe answer is a thick dome, and the thick dome costs the score."
+    ]
+   },
+   {
+    "h2": "The hazards",
+    "p": [
+     "Seventy-two handmade levels, and each one adds a twist: water, spikes, bombs, ice, rocks, spiders, fans and balloons.",
+     "The twists change what a line has to do. Ice slides, fans push, bombs remove what you drew, and a balloon may be more useful than a wall."
+    ]
+   },
+   {
+    "h2": "The level map",
+    "p": [
+     "Levels unlock on a map, and any unlocked level can be replayed to improve the score.",
+     "That makes the map a place to go back to rather than a queue to walk through, and the harder levels are worth revisiting once you know the trick."
+    ]
+   },
+   {
+    "h2": "Stars, coins and skins",
+    "p": [
+     "Stars come from ink saved, and coins come with them, and the coins buy new dog skins in the shop.",
+     "The skins change how the shiba looks and nothing about the puzzle, so they are decoration rather than an advantage."
+    ]
+   },
+   {
+    "h2": "The tip line",
+    "p": [
+     "If a level holds you up, a short ad shows a line of advice, or lets you skip the level entirely.",
+     "The tip is a hint rather than the answer, so it is worth reading before it is worth using."
+    ]
+   },
+   {
+    "h2": "The characters",
+    "p": [
+     "The cast is deliberately small: one shiba, a crowd of grumpy bees, and the skins you unlock for the dog.",
+     "Nothing else takes up the board, which is what keeps a puzzle readable in the two seconds before the swarm moves."
+    ]
+   },
+   {
+    "h2": "Controls and phone",
+    "p": [
+     "Drawing is a mouse drag on a computer and a finger drag on a phone, and releasing ends the line either way.",
+     "The catalogue tags it for mobile, and progress saves on its own, so closing the tab does not cost you the map."
+    ]
+   },
+   {
+    "h2": "A first level",
+    "p": [
+     "Draw low and wide rather than tall: a shape that hugs the ground is shorter, and shorter means less ink.",
+     "Watch where the bees leave the hive before you commit, because the first exit tells you which side needs the roof."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes a small puzzle with a physical answer, and who enjoys the second attempt more than the first.",
+     "It does not suit a player after speed or a long campaign, since a level here lasts seconds and the pleasure is in repeating it better."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "One line, ten seconds, and as little ink as you can get away with: that is the whole game, repeated across seventy-two levels with new hazards.",
+     "Stars pay for restraint, coins buy dog skins, and the map lets you go back to a level you solved badly."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Save the Pets",
+    "p": [
+     "Un puzzle de dessin bati sur un seul geste. Des abeilles vont sortir de leur ruche, un shiba inquiet est assis dessous, et vous tracez un unique trait qui doit garder le chiot au sec.",
+     "Le catalogue le classe en puzzle, avec des etiquettes de logique, de physique et de dessin."
+    ]
+   },
+   {
+    "h2": "Un trait, puis on relache",
+    "p": [
+     "On clique et on glisse pour dessiner, et au moment ou le doigt se leve les abeilles sortent.",
+     "Le dessin se fait donc avant la menace et non pendant. Un mur, un toit ou une forme astucieuse comptent, tant que la chose se dresse entre la ruche et le chien."
+    ]
+   },
+   {
+    "h2": "Dix secondes, tout l'examen",
+    "p": [
+     "Le trait doit tenir dix secondes seulement, ce qui parait court jusqu'a ce que l'essaim se mette en mouvement.",
+     "Cette fenetre breve rend le puzzle lisible : on regarde les abeilles eprouver la forme, et on apprend en un essai ou elle cede."
+    ]
+   },
+   {
+    "h2": "L'encre fait le score",
+    "p": [
+     "L'encre est comptee, et les etoiles se paient sur ce qui reste : trois etoiles pour une forme tracee avec tres peu.",
+     "Le puzzle devient alors une discussion avec soi-meme. La reponse sure est un dome epais, et le dome epais coute le score."
+    ]
+   },
+   {
+    "h2": "Les pieges",
+    "p": [
+     "Soixante-douze niveaux faits a la main, et chacun ajoute une variante : eau, pointes, bombes, glace, rochers, araignees, ventilateurs et ballons.",
+     "Ces variantes changent ce qu'un trait doit faire. La glace glisse, le ventilateur pousse, la bombe efface ce que vous avez trace, et un ballon sert parfois plus qu'un mur."
+    ]
+   },
+   {
+    "h2": "La carte des niveaux",
+    "p": [
+     "Les niveaux se debloquent sur une carte, et tout niveau ouvert peut etre rejoue pour ameliorer le score.",
+     "La carte devient donc un endroit ou revenir plutot qu'une file a traverser, et les niveaux difficiles meritent un second passage une fois la ficelle connue."
+    ]
+   },
+   {
+    "h2": "Etoiles, pieces et pelages",
+    "p": [
+     "Les etoiles viennent de l'encre economisee, les pieces viennent avec elles, et les pieces achetent de nouveaux pelages de chien dans la boutique.",
+     "Les pelages changent l'allure du shiba et rien du puzzle : ce sont des ornements et non un avantage."
+    ]
+   },
+   {
+    "h2": "La ligne de conseil",
+    "p": [
+     "Si un niveau vous resiste, une courte publicite affiche une ligne de conseil, ou permet de passer le niveau.",
+     "Le conseil est un indice et non la solution, donc il vaut la peine d'etre lu avant d'etre utilise."
+    ]
+   },
+   {
+    "h2": "Les personnages",
+    "p": [
+     "Le casting est volontairement mince : un shiba, une foule d'abeilles grognons, et les pelages debloques pour le chien.",
+     "Rien d'autre n'occupe le plateau, et c'est ce qui garde le puzzle lisible dans les deux secondes qui precedent le depart de l'essaim."
+    ]
+   },
+   {
+    "h2": "Commandes et telephone",
+    "p": [
+     "Le dessin se fait au glissement de souris sur ordinateur et au doigt sur telephone, et relacher termine le trait dans les deux cas.",
+     "Le catalogue l'etiquette pour le mobile, et la progression se sauvegarde seule : fermer l'onglet ne coute pas la carte."
+    ]
+   },
+   {
+    "h2": "Un premier niveau",
+    "p": [
+     "Tracez bas et large plutot que haut : une forme qui colle au sol est plus courte, et plus courte veut dire moins d'encre.",
+     "Regardez par ou les abeilles quittent la ruche avant de vous engager, car la premiere sortie indique de quel cote il faut le toit."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui aime un petit puzzle avec une reponse physique, et qui prend plus de plaisir au second essai qu'au premier.",
+     "Pas a qui cherche de la vitesse ou une longue campagne, car un niveau dure des secondes et le plaisir est de le refaire mieux."
+    ]
+   },
+   {
+    "h2": "La version courte",
+    "p": [
+     "Un trait, dix secondes, et le moins d'encre possible : tout le jeu est la, repete sur soixante-douze niveaux avec de nouveaux pieges.",
+     "Les etoiles paient la retenue, les pieces achetent des pelages, et la carte permet de revenir a un niveau mal resolu."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "Draw one line with the mouse or a finger, then release it and the bees come out of the hive."
+   ],
+   [
+    "How long must the drawing hold?",
+    "Ten seconds, with the swarm testing the shape the whole time."
+   ],
+   [
+    "How many levels are there?",
+    "Seventy-two handmade levels, each adding a twist such as water, spikes, bombs, ice or fans."
+   ],
+   [
+    "How are three stars earned?",
+    "By drawing with very little ink, since the stars pay for what you leave unused."
+   ],
+   [
+    "What do coins buy?",
+    "Dog skins in the shop, which change how the shiba looks and not how the puzzle plays."
+   ],
+   [
+    "Does it save my progress?",
+    "Yes, the game saves automatically as you go."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment jouer ?",
+    "Tracez un seul trait a la souris ou au doigt, puis relachez et les abeilles sortent de la ruche."
+   ],
+   [
+    "Combien de temps le dessin doit-il tenir ?",
+    "Dix secondes, l'essaim eprouvant la forme pendant tout ce temps."
+   ],
+   [
+    "Combien de niveaux ?",
+    "Soixante-douze niveaux faits a la main, chacun ajoutant une variante comme l'eau, les pointes, les bombes, la glace ou les ventilateurs."
+   ],
+   [
+    "Comment obtenir trois etoiles ?",
+    "En dessinant avec tres peu d'encre, puisque les etoiles paient ce qui reste inutilise."
+   ],
+   [
+    "Que paient les pieces ?",
+    "Des pelages de chien dans la boutique, qui changent l'allure du shiba et non le puzzle."
+   ],
+   [
+    "La progression est-elle sauvegardee ?",
+    "Oui, le jeu sauvegarde automatiquement au fil du jeu."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for save-the-pets, built from the GameMonetize feed record (id 90736): drawing puzzle, angry bees leaving the hive, a shiba puppy to shield, draw one line and release, protect for 10 seconds, limited ink, 72 handmade levels with water, spikes, bombs, ice, rocks, spiders, fans and balloons, level map with replay, up to 3 stars for using less ink, coins, dog skins in the shop, a short ad for a Tips line or a level skip, progress saves automatically. The feed carries no language list and no in-app purchase flag, so neither appears on the page. Thumb checked: cartoon shiba, bees, hive, no people."
+}
