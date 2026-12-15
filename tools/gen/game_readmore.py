@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 DIRS = {"en": "game", "ar": "ar/game", "fr": "fr/game"}
 LABEL = {"en": ("Read more", "Read less"), "ar": ("اقرأ المزيد", "اقرأ أقل"), "fr": ("Lire la suite", "Réduire")}
 MARK = 'data-fx="game-readmore"'
-FIRST_P = re.compile(r'(<div class="article">\s*(?:<h2[^>]*>.*?</h2>\s*)?)(<p>)(.*?)(</p>)', re.S)
+OPENING = re.compile(r'(<div class="article">\s*(?:<h2[^>]*>.*?</h2>\s*)?)(.*?)(?=<h2|</div>)', re.S)
 
 CSS = """<style %s>
 .article .kh-desc, .article .kh-desc>p{display:-webkit-box!important;-webkit-line-clamp:3!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
@@ -29,15 +29,19 @@ CSS = """<style %s>
 
 JS = """<script %s>
 (function(){
-  var p=document.querySelector('.article .kh-desc'),b=document.querySelector('.kh-more');
-  if(!p||!b)return;
+  var ps=document.querySelectorAll('.article .kh-desc'),b=document.querySelector('.kh-more');
+  if(!ps.length||!b)return;
+  function anyClamped(){
+    for(var i=0;i<ps.length;i++){if(ps[i].scrollHeight-ps[i].clientHeight>8)return true}
+    return false;
+  }
   function sync(){
-    var clamped = p.scrollHeight - p.clientHeight > 8;
-    if(p.classList.contains('rm-open')){b.hidden=false;return}
-    b.hidden = !clamped;
+    if(ps[0].classList.contains('rm-open')){b.hidden=false;return}
+    b.hidden = !anyClamped();
   }
   b.addEventListener('click',function(){
-    var open=p.classList.toggle('rm-open');
+    var open=!ps[0].classList.contains('rm-open');
+    for(var i=0;i<ps.length;i++){ps[i].classList.toggle('rm-open',open)}
     b.textContent = open ? %s : %s;
     b.setAttribute('aria-expanded', open ? 'true' : 'false');
     b.hidden = false;
@@ -56,15 +60,18 @@ def patch(lang, slug, apply):
     html = path.read_text(encoding="utf-8")
     if MARK in html:
         return "%s [%s]: already has it" % (slug, lang)
-    m = FIRST_P.search(html)
-    if not m:
-        return "%s [%s]: no first paragraph in div.article" % (slug, lang)
+    m = OPENING.search(html)
+    if not m or "<p" not in (m.group(2) or ""):
+        return "%s [%s]: no opening paragraph in div.article" % (slug, lang)
     open_label, close_label = LABEL[lang]
-    new = (m.group(1) + m.group(2).replace("<p>", '<p class="kh-desc">', 1) + m.group(3) + m.group(4) +
+    # Every paragraph of the opening section is clamped on its own - a CSS clamp on a container
+    # that holds block children does nothing - and one button opens them all.
+    body = re.sub(r"<p>", '<p class="kh-desc">', m.group(2))
+    new = (m.group(1) + body +
            '\n<button class="kh-more" type="button" aria-expanded="false" hidden>%s</button>' % open_label)
     html = html[:m.start()] + new + html[m.end():]
     html = html.replace("</head>", CSS % MARK + "\n</head>", 1)
-    html = html.replace("</body>", (JS % (MARK, repr(open_label).replace("'", '"'), repr(close_label).replace("'", '"'))) + "\n</body>", 1)
+    html = html.replace("</body>", (JS % (MARK, repr(close_label).replace("'", '"'), repr(open_label).replace("'", '"'))) + "\n</body>", 1)
     if apply:
         path.write_text(html, encoding="utf-8")
     return "%s [%s]: %s" % (slug, lang, "clamped" if apply else "would clamp")
