@@ -79,6 +79,12 @@ if ! python3 tools/gen/desk_collision_guard.py; then
   exit 1
 fi
 
+# No poster goes out with its own title cut by the top edge (Main, 15 Dec 2026).
+if ! python3 tools/gen/poster_gate.py --changed; then
+  echo "PUSH BLOCKED: a poster has its title on the image's first row (see FLAG above)."
+  exit 1
+fi
+
 # A push that is not a fast-forward is a rewrite of history someone else may be standing on.
 # This refuses it here, so no script and no habit can force-update main.
 git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }
