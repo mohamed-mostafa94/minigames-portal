@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Sports",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/soccerlat-3d-football-online?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/preview/21ac16b645e842beb8a5f92f612147d4?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/icon/c687d38d83bd4a03ac0fe8c342bb0885?width=448",
-  "120": "https://static.playgama.com/p-img/pg/icon/c687d38d83bd4a03ac0fe8c342bb0885?width=448"
- },
  "lede": {
   "en": "SoccerLat is a 3D football game you play in the browser against other people in real time, from 1v1 up to 11v11. Fouls, free kicks, penalties, corners and throw ins are in, and the ball is simulated rather than scripted.",
   "fr": "SoccerLat est un jeu de football 3D qui se joue dans le navigateur contre d'autres personnes en temps réel, du 1 contre 1 jusqu'au 11 contre 11. Fautes, coups francs, penalties, corners et touches sont là, et le ballon est simulé plutôt que scripté."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "SoccerLat: 3D football online from 1v1 to 11v11 | Box Games",
+   "title": "SoccerLat: 3D football online from 1v1 to 11v11",
    "description": "A 3D football game in the browser against other people in real time: fouls, free kicks, penalties, a referee, a simulated ball, your own kit."
   },
   "fr": {
-   "title": "SoccerLat : du football 3D en ligne du 1 contre 1 au 11 contre 11 | Box Games",
+   "title": "SoccerLat : du football 3D en ligne du 1 contre 1 au 11 contre 11",
    "description": "Un jeu de football 3D dans le navigateur, en temps réel : fautes, coups francs, penalties, arbitre, ballon simulé, et votre maillot et numéro."
   }
  },
