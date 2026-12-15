@@ -121,7 +121,7 @@
     "h2": "المشتريات",
     "p": [
      "حقل المتجر لا يعلّم اللعبة على أنها ذات مشتريات داخل اللعبة.",
-     "وننقل ذلك كما ورد، ولا تفصيل له في وصف الناشر."
+     "وننقل ذلك كما ورد، ولا نكتب أن كل شيء مجاني إلى الأبد لأننا لم نلعبها."
     ]
    },
    {
@@ -428,7 +428,7 @@
    ],
    [
     "هل الواجهة عربية؟",
-    "لا، اللغة المعلنة إنجليزية وحدها."
+    "Sticker Art Book Puzzle تعلن الإنجليزية وحدها، ووضع الملصق في مكانه مشروح بها."
    ]
   ],
   "en": [
@@ -446,7 +446,7 @@
    ],
    [
     "Is it ordinary colouring?",
-    "No. You fill the design with stickers instead of pencils, according to the publisher."
+    "No, you fill the design with stickers instead of pencils, according to the publisher."
    ],
    [
     "Is there a phone version?",
@@ -454,7 +454,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No. English is the only one it offers."
+    "No, english is the only one it offers."
    ]
   ],
   "fr": [
@@ -472,7 +472,7 @@
    ],
    [
     "Est-ce un coloriage ordinaire ?",
-    "Non. On remplit le dessin d'autocollants au lieu de crayons, selon l'editeur."
+    "Non, on remplit le dessin d'autocollants au lieu de crayons, selon l'editeur."
    ],
    [
     "Fonctionne-t-il sur telephone ?",
@@ -480,7 +480,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non. L'anglais est la seule langue proposee."
+    "Non, l'anglais est la seule langue proposee."
    ]
   ]
  },

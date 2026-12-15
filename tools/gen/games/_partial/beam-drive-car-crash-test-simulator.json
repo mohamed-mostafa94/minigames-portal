@@ -471,7 +471,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "نعم، للهاتفين والحاسوب، والعرض أفقي."
+    "Beam Drive تعمل على الهاتفين والحاسوب، والعرض أفقي؛ على الحاسوب WASD وزر الفأرة الأيمن للنظر."
    ]
   ],
   "en": [
@@ -489,7 +489,7 @@
    ],
    [
     "Does it have purchases?",
-    "No, the store field denies in-game purchases."
+    "No: Beam Drive Car Crash Test Simulator carries no in-game purchases."
    ],
    [
     "Is the interface in Arabic?",
@@ -515,7 +515,7 @@
    ],
    [
     "Comporte-t-il des achats ?",
-    "Non, le champ du magasin nie les achats intégrés."
+    "Il n'y a pas d'achat intégré dans Beam Drive Car Crash Test Simulator."
    ],
    [
     "L'interface est elle en arabe ?",

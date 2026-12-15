@@ -119,14 +119,14 @@
    {
     "h2": "اللغة",
     "p": [
-     "الواجهة إنجليزية بحسب بيانات المتجر، والعربية ليست من لغاته.",
+     "الواجهة إنجليزية بحسب السجل، والعربية ليست من لغاته.",
      "وفي لعبة فيها عصور وترقيات، النص مهم لفهم ما تفتحه، فمن لا يقرأ الإنجليزية سيتعلّم بالشكل."
     ]
    },
    {
     "h2": "المشتريات",
     "p": [
-     "وصف الناشر يعلّم اللعبة على أنها بلا مشتريات داخل اللعبة.",
+     "السجل يعلّم اللعبة على أنها بلا مشتريات داخل اللعبة.",
      "وننقل ذلك كما ورد."
     ]
    },
@@ -393,7 +393,7 @@
    ],
    [
     "هل الواجهة عربية؟",
-    "لا، اللغة المعلنة إنجليزية وحدها."
+    "Age of Tanks Warriors: TD War تعلن الإنجليزية وحدها، فنشر الجنود من الأيقونة السفلية مشروح بالإنجليزية."
    ]
   ],
   "en": [
@@ -419,7 +419,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "Age of Tanks Warriors is announced in English alone."
+    "Age of Tanks Warriors declares English only, so the interface stays English."
    ]
   ],
   "fr": [
@@ -445,7 +445,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Age of Tanks Warriors n'est annoncé qu'en anglais."
+    "Age of Tanks Warriors n'annonce que l'anglais."
    ]
   ]
  },
