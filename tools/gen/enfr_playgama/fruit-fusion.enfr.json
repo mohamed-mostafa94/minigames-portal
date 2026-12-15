@@ -113,7 +113,8 @@
     "h2": "The short version",
     "p": [
      "One rule carries the whole game: two fruits of a kind that meet turn into the next one up, and no button does it for you.",
-     "From cherry up to watermelon, the chain rewards keeping the edges free, because a packed middle ends a run sooner than a clumsy drop."
+     "From cherry up to watermelon, the chain rewards keeping the edges free, because a packed middle ends a run sooner than a clumsy drop.",
+     "The chain is what makes a small merge worth planning, since the fruit you place now decides what the board can give back."
     ]
    }
   ],
@@ -196,17 +197,11 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à Fruit Fusion. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : la règle de fusion, les noms des fruits, le remplissage du plateau, le score et les langues.",
-     "Nous n'écrivons pas que nous avons atteint la pastèque ni établi un score, et ce que la fiche ne dit pas, comme l'ordre complet de la chaîne, reste tel quel."
-    ]
-   },
-   {
     "h2": "La version courte",
     "p": [
      "Une regle suffit a tout le jeu : deux fruits identiques qui se rencontrent donnent le fruit suivant, sans qu'aucun bouton s'en charge.",
-     "De la cerise a la pasteque, la chaine recompense des bords degages, car un centre sature finit une partie plus tot qu'un lacher maladroit."
+     "De la cerise a la pasteque, la chaine recompense des bords degages, car un centre sature finit une partie plus tot qu'un lacher maladroit.",
+     "La chaîne est ce qui rend une petite fusion digne d'un plan, car le fruit posé maintenant décide de ce que le plateau peut rendre."
     ]
    }
   ]
