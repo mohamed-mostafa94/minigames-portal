@@ -93,6 +93,14 @@ if ! python3 tools/gen/poster_gate.py --changed; then
   exit 1
 fi
 
+# Evidence before hiding or un-hiding (Main, 15 Dec 2026): a hold needs a date and a written
+# reason, and a page may not leave noindex without a recent play test that reached play.
+# This is the gate that would have caught crown-guard going out on a wrong diagnosis.
+if ! python3 tools/gen/noindex_evidence_gate.py; then
+  echo "PUSH BLOCKED: noindex evidence gate (see the violations above)."
+  exit 1
+fi
+
 # A push that is not a fast-forward is a rewrite of history someone else may be standing on.
 # This refuses it here, so no script and no habit can force-update main.
 git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }
