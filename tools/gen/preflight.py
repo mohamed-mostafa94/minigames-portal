@@ -156,11 +156,6 @@ def check_lang(lang, slug, as_published=False):
     article = ArticleParser()
     article.feed(html)
     article.close()
-    opening = ArticleParser(cls="kh-openbody")
-    opening.feed(html)
-    opening.close()
-    article.words.extend(opening.words)
-    article.figures.extend(opening.figures)
     problems = []
     if not article.words:
         if as_published and lang in (missing_lang_debt().get(slug) or []):

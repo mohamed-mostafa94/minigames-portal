@@ -39,10 +39,19 @@ def get(url, timeout=25):
         return r.status, r.read().decode("utf-8", "ignore")
 
 
+def held_slugs():
+    """Slugs a person held back. Nothing in this file may publish one, whatever the desks write."""
+    p = GEN / "noindex_hold.json"
+    try:
+        return set(json.loads(p.read_text(encoding="utf-8")).get("held", {}))
+    except Exception:
+        return set()
+
+
 def ready_slugs():
     ar = {p.name[: -len(".ar.json")] for p in AR.glob("*.ar.json")}
     en = {p.name[: -len(".enfr.json")] for p in ENFR.glob("*.enfr.json")}
-    return sorted(ar & en)
+    return sorted((ar & en) - held_slugs())
 
 
 def built(slug):

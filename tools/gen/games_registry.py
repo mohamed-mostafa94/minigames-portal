@@ -40,6 +40,15 @@ def load(path, default):
         return default
 
 
+def _held(slug):
+    try:
+        import json as _j
+        p = pathlib.Path(__file__).with_name("noindex_hold.json")
+        return slug in (_j.loads(p.read_text(encoding="utf-8")).get("held") or {})
+    except Exception:
+        return False
+
+
 def main():
     report_only = "--report" in sys.argv
     prior = {g["slug"]: g for g in (load(REG, {"games": []}).get("games") or [])}
@@ -57,7 +66,10 @@ def main():
             "category": g.get("cat"),
             # "rejected" and a status a person set by hand (manual: true) both survive a rebuild;
             # everything else a catalogue game has is published by definition, its page exists.
-            "status": (old.get("status") if old.get("status") == "rejected"
+            # A slug a person held back (noindex_hold.json) is never published by a rebuild: the
+            # page stays noindex and the field has to say the same thing.
+            "status": ("available" if _held(slug) else
+                       old.get("status") if old.get("status") == "rejected"
                        or (old.get("manual") and old.get("status")) else "published"),
             "assigned_to": old.get("assigned_to"),
             "tested_at": old.get("tested_at"),

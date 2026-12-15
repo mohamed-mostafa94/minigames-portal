@@ -84,6 +84,33 @@ if(document.readyState!=='loading'){sync()}else{document.addEventListener('DOMCo
 window.addEventListener('load',sync);setTimeout(sync,150);})();
 </script>"""
 
+
+TITLE_SUFFIXES = (" | Box Games", " | BoxGames", " | بوكس جيمز",
+                  "| Box Games", "| BoxGames", "| بوكس جيمز")
+
+
+def clean_title(t, lang):
+    """The one separator rule (Main, 15 Dec 2026): no brand suffix, no dash, a comma instead."""
+    out = (t or "").strip()
+    for suf in TITLE_SUFFIXES:
+        if out.endswith(suf):
+            out = out[: -len(suf)].rstrip()
+    sep = "، " if lang == "ar" else ", "
+    out = re.sub(r"\s*[—–]\s*", sep, out)
+    out = re.sub(r"\s*,\s*,\s*", sep, out)
+    return re.sub(r"\s{2,}", " ", out).strip(" ،,")
+
+
+def held(slug):
+    """A slug a person held back stays out of the index, whatever its text says."""
+    import json as _j
+    p = pathlib.Path(__file__).with_name("noindex_hold.json")
+    try:
+        return slug in (_j.loads(p.read_text(encoding="utf-8")).get("held") or {})
+    except Exception:
+        return False
+
+
 FIGURE = {}
 
 
@@ -255,9 +282,11 @@ def build(slug, lang, dest_root):
         raise SystemExit(f'REFUSED {slug}/{lang}: invalid player_size')
 
     # ---- identity: every slot from the block
-    s = re.sub(r'<title>.*?</title>', lambda m: '<title>%s</title>' % html.escape(meta['title']), s, count=1, flags=re.S)
+    _title = clean_title(meta['title'], lang)
+    s = re.sub(r'<title>.*?</title>', lambda m: '<title>%s</title>' % html.escape(_title), s, count=1, flags=re.S)
     s = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + html.escape(meta['description']) + m.group(2), s, count=1)
     s = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + canon + m.group(2), s, count=1)
+    meta = dict(meta, title=_title)
     for prop in ('og:title', 'twitter:title'):
         s = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % prop,
                    lambda m: m.group(1) + html.escape(meta['title']) + m.group(2), s, count=1)

@@ -11,9 +11,9 @@
   "two-player"
  ],
  "counts": {
-  "published": 551,
+  "published": 544,
+  "available": 20,
   "rejected": 16,
-  "available": 13,
   "controls-unverified-by-tooling": 2
  },
  "games": [
@@ -49,6 +49,20 @@
    "note": null,
    "provider_id": "96789",
    "embed": "https://html5.gamemonetize.co/qgl6l10121ydiwvsjdrxa6tmy93yn2xn/",
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "christmas-block-collapse",
+   "title": "Christmas Block Collapse",
+   "category": "puzzle",
+   "status": "available",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-14T02:03:24+02:00",
+   "reason": null,
+   "note": null,
    "source": "gamemonetize"
   },
   {
@@ -120,6 +134,48 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "paintball-squad",
+   "title": "Paintball Squad",
+   "category": "shooting",
+   "status": "available",
+   "assigned_to": null,
+   "tested_at": "2026-12-14T15:26:00+02:00",
+   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
+   "input": "mouse|keyboard",
+   "published_at": null,
+   "reason": null,
+   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "rocket-balance",
+   "title": "Rocket Balance",
+   "category": "arcade",
+   "status": "available",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "sky-color-online-game",
+   "title": "Sky Color",
+   "category": "arcade",
+   "status": "available",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "speedline-racer",
    "title": "Speedline Racer",
    "category": "action",
@@ -152,6 +208,34 @@
    "provider_id": "126170",
    "embed": "https://playgama.com/export/game/steal-a-bird?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
    "source": "playgama"
+  },
+  {
+   "slug": "sunleaf",
+   "title": "Sunleaf: The Stolen Sun",
+   "category": "arcade",
+   "status": "available",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-14T05:39:04+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "the-visitor",
+   "title": "The Visitor",
+   "category": "puzzle",
+   "status": "available",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
   },
   {
    "slug": "traffic-tuners",
@@ -220,6 +304,20 @@
    "provider_id": "pi8d420dgd3gin6po7ftf2a31o08eai3",
    "embed": "https://html5.gamemonetize.co/pi8d420dgd3gin6po7ftf2a31o08eai3/",
    "source": "sent by main 14 Dec 2026; embed verified to serve the game"
+  },
+  {
+   "slug": "wiggly-whirl",
+   "title": "Wiggly Whirl",
+   "category": "puzzle",
+   "status": "available",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-12T17:55:31+02:00",
+   "reason": null,
+   "note": "PLAY does not respond to clicks: tried screenshot-pixel coordinates, CSS-pixel coordinates and Enter, and the page exposes no accessibility refs, so the game cannot be started and the title screen is the only capture available. Decision 2026-12-14: the page stays up but is noindex in all three languages and out of the sitemap until the publisher fixes the button. Removing the page is the user's call.",
+   "source": "gamemonetize"
   },
   {
    "slug": "zombie-drop-2",
@@ -1542,20 +1640,6 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "christmas-block-collapse",
-   "title": "Christmas Block Collapse",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-14T02:03:24+02:00",
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4949,20 +5033,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "paintball-squad",
-   "title": "Paintball Squad",
-   "category": "shooting",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": "2026-12-14T15:26:00+02:00",
-   "tested_by": "boxgames QA reviewer + independent second tester (report to main 2026-12-14)",
-   "input": "mouse|keyboard",
-   "published_at": null,
-   "reason": null,
-   "note": "Verification report 2026-12-14. Playable: a click then Tab moved ammo from 30/30 to 29/30. Controls: mouse and keyboard. Ads: one, with Skip. Defect: it sat on \"Building the arena... 0%\" for about 70 s, which is a slow load the page should mention, not a reason to refuse it. Short verification session, basic controls only, not a full review: levels, difficulty and the end of the game are not covered.",
-   "source": "gamemonetize"
-  },
-  {
    "slug": "parking-solution",
    "title": "Parking Solution",
    "category": "puzzle",
@@ -5593,20 +5663,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "rocket-balance",
-   "title": "Rocket Balance",
-   "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "rogue-survivors",
    "title": "Rogue Survivors",
    "category": "arcade",
@@ -6120,20 +6176,6 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:29:34+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "sky-color-online-game",
-   "title": "Sky Color",
-   "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-11T05:22:29+00:00",
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -6755,20 +6797,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "sunleaf",
-   "title": "Sunleaf: The Stolen Sun",
-   "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-14T05:39:04+02:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "super-bike-racing",
    "title": "Super Bike Racing",
    "category": "racing",
@@ -7080,20 +7108,6 @@
    "slug": "the-tribal-warrior-of-fortune",
    "title": "The Tribal Warrior of Fortune",
    "category": "arcade",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "the-visitor",
-   "title": "The Visitor",
-   "category": "puzzle",
    "status": "published",
    "assigned_to": null,
    "tested_at": null,
@@ -7760,20 +7774,6 @@
    "published_at": "2026-12-06T01:41:36+02:00",
    "reason": null,
    "note": null,
-   "source": "gamemonetize"
-  },
-  {
-   "slug": "wiggly-whirl",
-   "title": "Wiggly Whirl",
-   "category": "puzzle",
-   "status": "published",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-12T17:55:31+02:00",
-   "reason": null,
-   "note": "PLAY does not respond to clicks: tried screenshot-pixel coordinates, CSS-pixel coordinates and Enter, and the page exposes no accessibility refs, so the game cannot be started and the title screen is the only capture available. Decision 2026-12-14: the page stays up but is noindex in all three languages and out of the sitemap until the publisher fixes the button. Removing the page is the user's call.",
    "source": "gamemonetize"
   },
   {
