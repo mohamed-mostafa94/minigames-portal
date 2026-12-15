@@ -1,0 +1,248 @@
+{
+  "slug": "hypofangs",
+  "name": "HYPOFANGS",
+  "publisher": "GameMonetize",
+  "category": "Adventure",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "HYPOFANGS is a neo-noir katana game where one hit kills the enemy and one hit kills you, so every room is read before it is entered.",
+    "fr": "HYPOFANGS est un jeu de katana néo-noir où un coup tue l'ennemi et un coup vous tue, donc chaque salle se lit avant d'y entrer."
+  },
+  "controls": {
+    "en": [
+      "A and D or the arrow keys move, and Space, W or up jumps",
+      "J or the left button swings the katana, C rolls and F, K or the middle button throws a dagger",
+      "Q or L throws a knife, E or the right button picks an object up and throws it, and S or down drops you through a platform",
+      "P pauses and R retries a room, and a controller is supported"
+    ],
+    "fr": [
+      "A et D ou les flèches déplacent, et Espace, W ou haut sautent",
+      "J ou le bouton gauche donne le coup de katana, C roule et F, K ou le bouton du milieu lancent une dague",
+      "Q ou L lancent un couteau, E ou le bouton droit ramassent un objet et le lancent, et S ou bas font descendre à travers une plateforme",
+      "P met en pause et R relance une salle, et une manette est prise en charge"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "HYPOFANGS, one hit in a rain-soaked neon city",
+      "description": "HYPOFANGS is a neo-noir katana action game: 15 rooms, one-hit kills both ways, bullet deflecting, boss duels and a pixel-art story between the fights."
+    },
+    "fr": {
+      "title": "HYPOFANGS, un seul coup dans une ville néon sous la pluie",
+      "description": "HYPOFANGS est un jeu d'action au katana néo-noir : 15 salles, des morts en un coup dans les deux sens, des balles renvoyées et des duels de boss."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What HYPOFANGS is",
+        "p": [
+          "HYPOFANGS is a fast neo-noir katana action game. You are StrawHat, a lone swordsman cutting through a rain-soaked neon city to take down the gang that runs it.",
+          "The canvas is 960 by 540, and the game is drawn in pixel art, which suits a fight where a single frame tells you whether a bullet is coming."
+        ]
+      },
+      {
+        "h2": "One hit either way",
+        "p": [
+          "Every enemy falls in one hit, and so do you. There is no health bar to spend, which turns each room into a question of entry rather than a test of endurance.",
+          "Instant retry is what makes that fair: a mistake costs a room, not a run, so the answer is to try the room again with a better route."
+        ]
+      },
+      {
+        "h2": "Reading a room",
+        "p": [
+          "The game asks you to stop at the doorway. Watch where the shooters stand, where the lasers are and which wall you can drop down, then strike first.",
+          "The timer is the pressure behind that reading. Clearing the room before it runs out is the difference between a duel and a scramble."
+        ]
+      },
+      {
+        "h2": "Why the retry matters",
+        "p": [
+          "A game that kills you in one hit has to be quick to forgive, and this one is: the room restarts instantly and nothing is lost but the seconds you spent reading it wrong.",
+          "That is what makes the fifteen rooms a course rather than a punishment. You are meant to fail the doorway twice and come back knowing where the shooters stand."
+        ]
+      },
+      {
+        "h2": "The moves",
+        "p": [
+          "The katana is the obvious one, but the kit is wider: roll through attacks, deflect bullets back at the shooters, throw knives and daggers, pick up objects and hurl them, glide down walls and flip laser switches.",
+          "Each of those is an answer to a specific room, which is why the game stays a puzzle with a sword in it rather than a brawl."
+        ]
+      },
+      {
+        "h2": "Fifteen rooms and the bosses",
+        "p": [
+          "Fifteen handcrafted rooms make up the neon district, and each one is laid out rather than generated.",
+          "Bosses close each stretch with attack patterns of their own, and they are the places where the reading has to happen live rather than from a doorway."
+        ]
+      },
+      {
+        "h2": "The story",
+        "p": [
+          "Between the fights a pixel-art story unfolds through cutscenes and flashbacks, and it builds to a final showdown.",
+          "It is told in the same art as the fights, so the story never feels like a different game interrupting this one."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "A and D or the arrows move, Space or up jumps, J or the left button swings the katana, C rolls, F or the middle button throws a dagger and Q or L throws a knife.",
+          "E or the right button picks up and hurls an object, S or down drops through a platform, P pauses and R retries. A controller is supported and recommended."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a fight that is solved before it starts. The one-hit rule is harsh until the rooms become readable, and then it is the whole appeal.",
+          "A player who wants to trade blows with a health bar will find nothing to trade, and a player who wants a long campaign will find fifteen rooms and a story between them."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A neon katana game where patience at the doorway is the strongest move, and the retry is instant because the mistake usually was too."
+        ]
+      },
+      {
+        "h2": "The atmosphere",
+        "p": [
+          "The pixel art and the soundtrack are doing the noir half of the title. Rain, neon and a city that looks lit from below are the setting for a story told in flashbacks.",
+          "It is a short game that knows it: fifteen rooms, a handful of bosses, and a final showdown that the cutscenes have been pointing at."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est HYPOFANGS",
+        "p": [
+          "HYPOFANGS est un jeu d'action au katana néo-noir rapide. Vous êtes StrawHat, un sabreur solitaire qui traverse une ville néon détrempée par la pluie pour abattre le gang qui la dirige.",
+          "La zone de jeu fait 960 sur 540, et le jeu est dessiné en pixel art, ce qui convient à un combat où une seule image dit si une balle arrive."
+        ]
+      },
+      {
+        "h2": "Un coup dans les deux sens",
+        "p": [
+          "Chaque ennemi tombe en un coup, et vous aussi. Il n'y a pas de barre de vie à dépenser, ce qui transforme chaque salle en question d'entrée plutôt qu'en test d'endurance.",
+          "La relance instantanée rend cela juste : une erreur coûte une salle, pas une partie, donc la réponse est de refaire la salle avec une meilleure trajectoire."
+        ]
+      },
+      {
+        "h2": "Lire une salle",
+        "p": [
+          "Le jeu demande de s'arrêter sur le seuil. Repérer où se tiennent les tireurs, où sont les lasers et par quel mur on peut descendre, puis frapper le premier.",
+          "Le minuteur est la pression derrière cette lecture. Vider la salle avant la fin du temps, c'est la différence entre un duel et une bousculade."
+        ]
+      },
+      {
+        "h2": "Pourquoi la relance compte",
+        "p": [
+          "Un jeu qui vous tue en un coup doit pardonner vite, et celui-ci le fait : la salle repart instantanément et rien n'est perdu que les secondes passées à mal la lire.",
+          "C'est ce qui fait des quinze salles un parcours plutôt qu'une punition. On est censé échouer deux fois sur le seuil et revenir en sachant où se tiennent les tireurs."
+        ]
+      },
+      {
+        "h2": "Les gestes",
+        "p": [
+          "Le katana est l'évidence, mais l'arsenal est plus large : rouler à travers les attaques, renvoyer les balles sur les tireurs, lancer couteaux et dagues, ramasser des objets et les projeter, glisser le long des murs et basculer des interrupteurs laser.",
+          "Chacun répond à une salle précise, et c'est pourquoi le jeu reste un puzzle avec une épée dedans plutôt qu'une bagarre."
+        ]
+      },
+      {
+        "h2": "Quinze salles et les boss",
+        "p": [
+          "Quinze salles dessinées à la main composent le quartier néon, et chacune est agencée plutôt que générée.",
+          "Les boss ferment chaque section avec leurs propres schémas d'attaque, et ce sont les endroits où la lecture doit se faire en direct plutôt que depuis le seuil."
+        ]
+      },
+      {
+        "h2": "L'histoire",
+        "p": [
+          "Entre les combats, une histoire en pixel art se déploie par des cinématiques et des retours en arrière, et elle mène à un affrontement final.",
+          "Elle est racontée dans la même matière que les combats, donc l'histoire ne ressemble jamais à un autre jeu qui interrompt celui-ci."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "A et D ou les flèches déplacent, Espace ou haut sautent, J ou le bouton gauche donnent le coup de katana, C roule, F ou le bouton du milieu lancent une dague et Q ou L un couteau.",
+          "E ou le bouton droit ramassent un objet et le projettent, S ou bas font descendre à travers une plateforme, P met en pause et R relance. Une manette est prise en charge et recommandée."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui aime un combat résolu avant de commencer. La règle du coup unique est dure jusqu'à ce que les salles deviennent lisibles, et c'est alors tout son attrait.",
+          "Qui veut échanger des coups avec une barre de vie ne trouvera rien à échanger, et qui veut une longue campagne trouvera quinze salles et une histoire entre elles."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un jeu de katana néon où la patience sur le seuil est le coup le plus fort, et où la relance est immédiate parce que l'erreur l'était souvent aussi."
+        ]
+      },
+      {
+        "h2": "L'ambiance",
+        "p": [
+          "Le pixel art et la bande-son portent la moitié néo-noir du titre. La pluie, le néon et une ville qui semble éclairée par le bas forment le décor d'une histoire racontée en retours en arrière.",
+          "C'est un jeu court qui le sait : quinze salles, quelques boss, et un affrontement final que les cinématiques préparaient."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What kind of game is HYPOFANGS?",
+        "A fast neo-noir katana action game across 15 handcrafted rooms in a rain-soaked neon city."
+      ],
+      [
+        "How much health do I have?",
+        "None worth counting: every enemy dies in one hit and so do you."
+      ],
+      [
+        "Can I deflect bullets?",
+        "Yes, the katana sends bullets back at the shooters, and rolling takes you through attacks."
+      ],
+      [
+        "How many rooms are there?",
+        "Fifteen, with boss duels closing each stretch and a story between the fights."
+      ],
+      [
+        "Does it save my progress?",
+        "Yes, progress saves automatically, and a room can be retried instantly with R."
+      ],
+      [
+        "Should I use a controller?",
+        "The game supports keyboard and mouse or a controller, and a controller is recommended."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel genre de jeu est HYPOFANGS ?",
+        "Un jeu d'action au katana néo-noir rapide, en quinze salles dessinées à la main dans une ville néon détrempée."
+      ],
+      [
+        "Combien de vie a-t-on ?",
+        "Aucune qui compte : chaque ennemi meurt en un coup et vous aussi."
+      ],
+      [
+        "Peut-on renvoyer les balles ?",
+        "Oui, le katana renvoie les balles sur les tireurs, et la roulade traverse les attaques."
+      ],
+      [
+        "Combien de salles ?",
+        "Quinze, avec des duels de boss à la fin de chaque section et une histoire entre les combats."
+      ],
+      [
+        "La progression est-elle sauvegardée ?",
+        "Oui, elle est sauvegardée automatiquement, et une salle se relance aussitôt avec R."
+      ],
+      [
+        "Faut-il une manette ?",
+        "Le jeu accepte clavier et souris ou manette, et la manette est recommandée."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: adventure, tags 2D/action/assassin/ninja/pixel/platform/retro/samurai/sword, canvas 960x540 (landscape), controller support and automatic saving from the description. No language list and no purchase field in the record."
+}
