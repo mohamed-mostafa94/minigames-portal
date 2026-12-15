@@ -1,0 +1,331 @@
+{
+ "slug": "sticker-art-book-puzzle",
+ "name": "Sticker Art Book Puzzle",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Sticker Art Book Puzzle is a board of numbers and shapes: you place stickers where the numbers and shapes say they belong, a hidden picture takes shape, each level adds detail, and the game carries hints and power-ups.",
+  "fr": "Sticker Art Book Puzzle est une planche de chiffres et de formes : on place les autocollants la ou les chiffres et les formes l'indiquent, une image cachee apparait, chaque niveau ajoute du detail, et le jeu propose des indices et des bonus."
+ },
+ "controls": {
+  "en": [
+   "Use the numbers and shapes to work out where each sticker goes, then place it",
+   "Hints and power-ups are there for when a level stalls",
+   "Publisher's list; we have not placed a sticker ourselves"
+  ],
+  "fr": [
+   "Servez-vous des chiffres et des formes pour savoir ou va chaque autocollant, puis posez-le",
+   "Des indices et des bonus sont la quand un niveau bloque",
+   "Liste de l'editeur ; nous n'avons pose aucun autocollant"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Sticker Art: a board of stickers",
+   "description": "A numbers and stickers game: place each sticker where its number and shape belong so the hidden picture appears, with hints and ever more detailed levels."
+  },
+  "fr": {
+   "title": "Sticker Art : une planche d'autocollants",
+   "description": "Jeu de chiffres et d'autocollants : posez chacun la ou son chiffre et sa forme l'indiquent pour reveler l'image, avec indices et niveaux plus detailles."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Sticker Art Book Puzzle is",
+    "p": [
+     "A game of assembly with stickers: instead of colouring with a pencil you fill a design sticker by sticker until the picture shows.",
+     "The store data files it under puzzles, children's games and colouring, tags it with hidden object, and names Drivix Games as the developer."
+    ]
+   },
+   {
+    "h2": "The idea: numbers and shapes",
+    "p": [
+     "The publisher's list explains the method: you use the numbers and shapes you are given to learn where each sticker belongs, then arrange them in place to reveal the hidden picture."
+    ]
+   },
+   {
+    "h2": "A sticker instead of a pencil",
+    "p": [
+     "The description offers the idea as an alternative to colouring books: each sticker is a stroke of making, and you pick from a set of colours and match them with the right stickers.",
+     "That changes the feel."
+    ]
+   },
+   {
+    "h2": "The difficulty grows with the detail",
+    "p": [
+     "With each level the design becomes more complex and more detailed, until you reach boards that want time and concentration.",
+     "The progression is in the number of pieces, not in the rule: the rule stays the same from the first level to the last."
+    ]
+   },
+   {
+    "h2": "Hints and power-ups",
+    "p": [
+     "The game offers hints and power-ups to anyone stuck on a level.",
+     "In this genre a hint is what stops a board becoming a wall."
+    ]
+   },
+   {
+    "h2": "Calm as a goal in itself",
+    "p": [
+     "The description presents the game as a quiet colourful rest and calls the play calm.",
+     "That explains the absence of a clock and an opponent: nothing chases you, and the board waits as you left it."
+    ]
+   },
+   {
+    "h2": "Who it is offered to",
+    "p": [
+     "The store category places it among children's games and drawing games, and the description speaks to anyone who likes colouring and puzzles together.",
+     "The game is therefore offered to a wide audience: to whoever wants colouring without a steady hand, and to whoever wants a puzzle without a deadline."
+    ]
+   },
+   {
+    "h2": "Phone and orientation",
+    "p": [
+     "It is listed for Android, iOS and desktop, held upright.",
+     "The stickers are dragged by finger in a small space, and an upright screen suits that better than a wide one."
+    ]
+   },
+   {
+    "h2": "Language",
+    "p": [
+     "English is the only language it lists, and Arabic is not offered.",
+     "The text here is numbers, colour names and buttons, so understanding does not rest on reading a paragraph."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The store field does not mark the game as carrying in-game purchases.",
+     "We report that as it stands and do not write that everything is free forever, because we have not played it."
+    ]
+   },
+   {
+    "h2": "Tips for the first board",
+    "p": [
+     "Start with the stickers carrying large numbers or obvious shapes, since they are the anchors of the board.",
+     "Do not place a sticker anywhere you are unsure of.",
+     "Keep the hint for the most detailed levels, because the early ones are solved by looking."
+    ]
+   },
+   {
+    "h2": "How it differs from ordinary colouring",
+    "p": [
+     "In colouring you hold a pencil and move it, and a mistake is fixed with an eraser.",
+     "Here you hold a whole piece and put it down: a mistake shows at once in the picture, and the fix is to rearrange what you placed rather than rub out a line."
+    ]
+   },
+   {
+    "h2": "Why you read the board before starting",
+    "p": [
+     "The first thing to do on any board is look at the whole of it rather than at the first sticker: the large numbers set the frame, and the rest is built on them.",
+     "Whoever starts in a corner without looking finds themselves mid-design with no reference and takes back what they placed."
+    ]
+   },
+   {
+    "h2": "The sticker with no place",
+    "p": [
+     "It is normal to be left with a sticker that seems to fit nowhere.",
+     "The answer is to step back rather than try every square, because random attempts scramble the board further."
+    ]
+   },
+   {
+    "h2": "Where a session stops",
+    "p": [
+     "The game is played in stages: a board is opened, closed, and returned to later.",
+     "The description says the boards stay as you left them, so opening one an hour later shows the same numbers in the same places, and that is what makes a short session enough."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a calm game to open in a gap, and who likes colouring by numbers and visual puzzles.",
+     "It does not suit a player after speed, competition, or a challenge measured in time."
+    ]
+   },
+   {
+    "h2": "What we tried and what we did not",
+    "p": [
+     "We have not played Sticker Art Book Puzzle. Everything on the page comes from the publisher's description, its control list and the store fields: the numbers and shapes method, the stickers, the hints and power-ups, the orientation and the language.",
+     "We do not say that a board was completed on our screen, because that is what we did not see."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Sticker Art Book Puzzle",
+    "p": [
+     "Un jeu d'assemblage avec des autocollants : au lieu de colorier au crayon, on remplit un dessin autocollant par autocollant jusqu'a ce que l'image apparaisse.",
+     "Les donnees du magasin le classent en puzzles, jeux pour enfants et coloriage, avec l'etiquette objets caches, et nomment Drivix Games comme developpeur."
+    ]
+   },
+   {
+    "h2": "Le principe : chiffres et formes",
+    "p": [
+     "La liste de l'editeur explique la methode : on se sert des chiffres et des formes donnes pour savoir ou va chaque autocollant, puis on les dispose en place pour reveler l'image cachee."
+    ]
+   },
+   {
+    "h2": "Un autocollant au lieu d'un crayon",
+    "p": [
+     "La description presente l'idee comme une alternative aux livres de coloriage : chaque autocollant est un geste de creation, et l'on choisit dans une palette pour l'assortir au bon autocollant.",
+     "Cela change la sensation."
+    ]
+   },
+   {
+    "h2": "La difficulte suit le detail",
+    "p": [
+     "A chaque niveau, le dessin devient plus complexe et plus detaille, jusqu'a des planches qui demandent du temps et de la concentration.",
+     "La progression tient au nombre de pieces et non a la regle : la regle reste la meme du premier niveau au dernier."
+    ]
+   },
+   {
+    "h2": "Indices et bonus",
+    "p": [
+     "Le jeu propose des indices et des bonus a qui reste bloque sur un niveau.",
+     "Dans ce genre, l'indice empeche la planche de devenir un mur."
+    ]
+   },
+   {
+    "h2": "Le calme comme but",
+    "p": [
+     "La description presente le jeu comme une pause tranquille et coloree, et qualifie le jeu de calme.",
+     "Cela explique l'absence de chronometre et d'adversaire : rien ne vous poursuit, et la planche attend comme vous l'avez laissee."
+    ]
+   },
+   {
+    "h2": "A qui il est propose",
+    "p": [
+     "La categorie du magasin le place parmi les jeux pour enfants et les jeux de dessin, et la description s'adresse a qui aime le coloriage et les enigmes ensemble."
+    ]
+   },
+   {
+    "h2": "Telephone et orientation",
+    "p": [
+     "Il est annonce sur Android, iOS et ordinateur, tenu a la verticale.",
+     "Les autocollants se font glisser au doigt dans un petit espace, et un ecran vertical s'y prete mieux qu'un ecran large."
+    ]
+   },
+   {
+    "h2": "Langue",
+    "p": [
+     "Seul l'anglais figure parmi les langues, l'arabe n'est pas propose.",
+     "Le texte se limite ici a des chiffres, des noms de couleurs et des boutons : comprendre ne depend pas de la lecture d'un paragraphe."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le champ du magasin ne signale pas d'achats integres dans ce jeu.",
+     "Nous le rapportons tel quel et n'ecrivons pas que tout est gratuit pour toujours, car nous n'y avons pas joue."
+    ]
+   },
+   {
+    "h2": "Conseils pour la premiere planche",
+    "p": [
+     "Commencez par les autocollants portant de grands chiffres ou des formes evidentes, car ils servent d'ancrages.",
+     "Ne posez pas d'autocollant dans un endroit dont vous doutez.",
+     "Gardez l'indice pour les niveaux les plus detailles, car les premiers se resolvent a l'oeil."
+    ]
+   },
+   {
+    "h2": "La difference avec un coloriage ordinaire",
+    "p": [
+     "Au coloriage, on tient un crayon et on le deplace, et une erreur s'efface.",
+     "Ici, on tient une piece entiere et on la pose : l'erreur se voit aussitot dans l'image, et la correction consiste a rearranger ce qui est pose plutot qu'a gommer un trait."
+    ]
+   },
+   {
+    "h2": "Pourquoi lire la planche avant de commencer",
+    "p": [
+     "La premiere chose a faire sur une planche est de la regarder entiere plutot que le premier autocollant : les grands chiffres fixent le cadre, et le reste se construit dessus.",
+     "Qui commence dans un coin sans regarder se retrouve au milieu du dessin sans repere et retire ce qu'il a pose."
+    ]
+   },
+   {
+    "h2": "L'autocollant qui n'a pas de place",
+    "p": [
+     "Il est normal de rester avec un autocollant qui ne semble aller nulle part.",
+     "La reponse est de revenir en arriere plutot que d'essayer chaque case, car les essais au hasard brouillent davantage la planche."
+    ]
+   },
+   {
+    "h2": "Ou s'arrete une seance",
+    "p": [
+     "Le jeu se joue par etapes : une planche s'ouvre, se ferme, et se reprend plus tard.",
+     "La description indique que les planches restent telles qu'on les a laissees : rouvrir une heure apres montre les memes chiffres aux memes endroits, et c'est ce qui rend une courte seance suffisante."
+    ]
+   },
+   {
+    "h2": "A qui cela convient",
+    "p": [
+     "A qui veut un jeu calme a ouvrir dans un creux, et qui aime le coloriage numerote et les enigmes visuelles.",
+     "Pas a qui cherche de la vitesse, de la competition ou un defi mesure en temps."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons essaye et ce que non",
+    "p": [
+     "Nous n'avons pas joue a Sticker Art Book Puzzle. Tout ce qui precede vient de la description de l'editeur, de sa liste de commandes et des champs du magasin : la methode des chiffres et des formes, les autocollants, les indices et les bonus, l'orientation et la langue.",
+     "Nous ne disons pas qu'une planche s'est completee chez nous, puisque c'est ce que nous n'avons pas vu."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I play?",
+    "You use the numbers and shapes to find where each sticker belongs and place it until the picture appears."
+   ],
+   [
+    "Are there hints?",
+    "Yes, hints and power-ups are available for anyone who gets stuck."
+   ],
+   [
+    "Does the difficulty rise?",
+    "Yes, with each level the design becomes more complex and more detailed."
+   ],
+   [
+    "Is it ordinary colouring?",
+    "No. You fill the design with stickers instead of pencils, according to the publisher."
+   ],
+   [
+    "Is there a phone version?",
+    "Yes, on Android and iOS, with the screen upright."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No. English is the only one it offers."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment jouer ?",
+    "On se sert des chiffres et des formes pour trouver ou va chaque autocollant, et on le pose jusqu'a ce que l'image apparaisse."
+   ],
+   [
+    "Des indices sont-ils prevus ?",
+    "Oui, des indices et des bonus sont disponibles pour qui reste bloque."
+   ],
+   [
+    "La difficulte augmente-t-elle ?",
+    "Oui, a chaque niveau le dessin devient plus complexe et plus detaille."
+   ],
+   [
+    "Est-ce un coloriage ordinaire ?",
+    "Non. On remplit le dessin d'autocollants au lieu de crayons, selon l'editeur."
+   ],
+   [
+    "Fonctionne-t-il sur telephone ?",
+    "Oui, sur Android et iOS, tenu a la verticale."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non. L'anglais est la seule langue proposee."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for sticker-art-book-puzzle. Facts mirror the Arabic block at tools/gen/ar_playgama/sticker-art-book-puzzle.ar.json exactly, which comes from the Playgama catalogue record (Drivix Games): sticker book puzzle, fill designs with stickers instead of pencils, use the given numbers and shapes to place each sticker in its position and reveal the hidden picture, levels grow more complex and detailed, hints and power-ups available, calming colouring-style play, boards stay as you left them, portrait, en-US only, the catalogue field records no in-game purchases, Android/iOS/Desktop. Not played by us; the article says so."
+}
