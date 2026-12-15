@@ -50,19 +50,19 @@
       "date": "2026-12-15",
       "result": "plays",
       "where": "site player",
-      "evidence": "Site Play now, then the game's own character-select screen (player 1 noob, player 2 bacon) with the game's art and buttons; clicking it moved to the next screen."
+      "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame drew its character-select screen: two character portraits side by side, a player 1 panel and a player 2 panel, and the game's More Games logo. The game had started and was drawing its own interface, not a loader."
     },
     "pro-obunga-vs-noob-and-hacker": {
       "date": "2026-12-15",
       "result": "plays",
       "where": "site player",
-      "evidence": "Site Play now, then the game's own versus screen: two characters on carts (Obunga and the noob) facing each other on a grey stage, with the game's own black-and-white art; clicking it advanced the scene."
+      "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame showed a gameplay scene: two characters standing on wooden carts with wheels, a white arrow between them and a scrolling background. The game had started and was drawing a play scene, not a loader."
     },
     "room-sort-floor-plan": {
       "date": "2026-12-15",
       "result": "plays",
       "where": "site player",
-      "evidence": "Site Play now, a GameMonetize pre-roll with the game's own key art and 'Press Play again inside the game once it loads', then a GamePix gate, then live gameplay: Stage 1, a yellow grid floor plan, Canteen / Bedroom / Toilet tiles and a Start button."
+      "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. A 12.8MB loader moved 81% -> 87% and finished after about two and a half minutes. The game then drew Stage 1: a coin counter, a floor-plan grid, a Start button and three room tiles labelled Canteen, Bedroom and Toilet. Playable screen reached."
     },
     "snake-io-war": {
       "date": "2026-12-15",
@@ -542,6 +542,18 @@
       "where": "site player",
       "evidence": "Site Play now, a skippable ad ('Ad will be closed in 21 secs', SKIP), then live gameplay: Tutorial screen with a Moves 16 counter, matching duck blocks and the prompt 'tap on matching blocks to merge them'."
     },
+    "hatch-or-steal-online": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "provider embed (playgama.com/export/game/hatch-or-steal-online), cloud browser",
+      "evidence": "Closed the pre-roll ad with its own 'Close ad' button, waited out the Playgama splash, and the game reached its own farm arena: the player character standing in the yard, coin counter 20 $, the tip 'Buy an egg on the conveyor', the 'Upgrade farm 100' and 'Lock farm' buttons, and the line 'You're online! Other players can steal from you - and you from them' with Ping: 1840 ms. A click inside the arena plus six Up key presses moved the character and the camera."
+    },
+    "steal-a-bird": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "provider embed (playgama.com/export/game/steal-a-bird), cloud browser",
+      "evidence": "Closed the pre-roll ad, typed a username into the game's own field (Player1234) and CONTINUE accepted it, then AUTO JOIN put the player into a live match: lobby 1, players 1/10, play time 0h 0m, the system chat line '[SYSTEM] A MYTHIC Macaroni Penguin has spawned!', the in-game control prompt (WASD move, space jump, U swing bat, G scores, M reset, P camera) and a LEAVE button."
+    },
     "ninja-vs-pirate": {
       "date": "2026-12-15",
       "result": "plays",
@@ -609,6 +621,16 @@
       "date": "2026-12-15",
       "batch": "GameMonetize 4/11 addendum",
       "note": "Three more verified after the batch-4 report (magic-circle-online, merge-shapes, mini-train-io), all plays. grass-cutting-puzzle answers HTTP 301 with Location: /game/lawn-mower-puzzle/ - a permanent redirect, so the old slug keeps forwarding and the new URL is the one to index."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "Playgama, cloud browser",
+      "note": "Two Playgama games verified as plays through the provider embed. Separately: two GameMonetize embeds (light-heist-laser-lab, liquid-sort-loop-puzzle) are Unity WebGL canvases that drew their first frame and then stopped responding to every input we could send in the cloud browser (ref click, click at screenshot pixels, click at CSS pixels, drag, and pointer events dispatched inside the page). That is recorded as 'not able to verify in the cloud browser', not as 'the game does not work': a Unity build needs a focused real-input session, and the limitation is on our side."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "GamePix, click rule",
+      "note": "GamePix games must be clicked on the element, never at coordinates. On fail-run-online the gate button 'OK, PLAY NOW!' ignored a click-at at its pixel, a DOM .click() and dispatched pointer/mouse events; a real click on the element's own ref (the accessibility-tree button) cleared it and the game's screen loaded. Coordinates and synthetic events are not trusted input inside the GamePix frame, so a 'the button does not respond' reading on a GamePix page is a wrong input method until the element itself has been clicked by ref."
     },
     {
       "date": "2026-12-15",

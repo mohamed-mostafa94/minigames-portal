@@ -5,7 +5,7 @@
     "rocket-balance": "the game does not start at the publisher: the level never begins inside our frame or on GamePix's own page in a separate tab (13 Dec 2026). Hidden, not deleted - removal is the owner's decision.",
     "christmas-block-collapse": "three self-closing pre-rolls before the first move, and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap. Same treatment as sky-color-online-game.",
     "sky-color-online-game": "three or more ads before the first move and the board resets (14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
-    "sunleaf": "three ads back to back inside our own embed before any play, and each ad adds a history step so Back returns to the same page (reported by the owner, 14 Dec 2026). Hidden, not deleted: the page stays and plays, it just does not go into the index or the sitemap.",
+    "sunleaf": "no page exists: /game/sunleaf/ returns 410 Gone in en, ar and fr, and the game was never published. The registry entry is status=rejected by the owner's rule (the game's protagonist is a girl), so this is a settled rejection, not an ads problem. Checked 15 Dec 2026: sunleaf appears in no sitemap and on no listing page. The earlier reason here (three ads back to back inside our own embed) was wrong for this slug. Nothing is deleted; the registry record and its rejection reason stay.",
     "the-visitor": "gameplay not verified (15 Dec 2026, Main): the game loads at the publisher and on the site player and shows its night-lake scene, but clicks on it showed no visible reaction, so interactive play is not confirmed. The 14 Dec Newgrounds/Cloudflare page did not reappear on 15 Dec. Kept noindex and out of the sitemap; the Arabic article stays on the page but does not release the hold. Removal is the owner's decision.",
     "paintball-squad": "not mobile-ready (Main, 15 Dec 2026). Held out of the index and the sitemap for good: it came back once through a rebuild, and this file is the one place every writer has to read.",
     "doodle-halloween-momo-cat-academy": "Halloween game. Mohamed asked for religious-occasion games to be off the site (15 Dec 2026); exclusions.py also refuses any slug carrying christmas/santa/easter/halloween/diwali/hanukkah/ramadan/eid.",
@@ -14,7 +14,7 @@
     "numicolor": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
     "hidden-object-street-of-secrets": "images show female characters - the owner excludes women in pictures and video (Main, 15 Dec 2026)",
     "night-shift": "a woman is in the game's own art (15 Dec 2026, Main). Mohamed's rule: a game with a female character comes off the site entirely, not just its icon. Held by name so no language can build it; the catalogue record and its assets were removed the same day.",
-    "steal-a-bird": "the game's mechanic is stealing, which the content filter refuses (15 Dec 2026, Main). Held by name so no language builds it; no page, catalogue record or asset exists.",
+    "steal-a-bird": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد.",
     "emoji-solitaire": "a card game (solitaire); card games are off the site (15 Dec 2026, Main). Mahjong is not a card game and is not covered.",
     "midnight-house": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
     "rope-chef": "the game is gone from Playgama (API and page 404, 15 Dec 2026); retired.",
@@ -33,6 +33,30 @@
     "classic-ludo-dice-game": "a dice game: its own copy is \"roll the dice, move a token\" and it names Pachisi and Snake & Ladder, and its thumb is a die (checked here 15 Dec 2026). Content policy rule 2 - no dice, the whole family out. Held by name so no language builds it; the EN/FR texts and the art are kept.",
     "greedy-chicken-simulator": "the mechanic is theft: its own copy makes stealing cars the chicken's only career and pays for it, with the police as the chase (checked here 15 Dec 2026). Content policy rule 6 - no theft presented as something to emulate. Held by name so no language builds it; the EN/FR texts and the art are kept.",
     "chicago-mayhem": "suspended from generation, decision open (Main, 15 Dec 2026). A crime shooter: its own copy describes killing gunmen and taking their guns for a rising bounty, with a rising wanted level. Nothing is deleted and nothing is retired - no page, catalogue record or asset was removed, and the EN/FR texts are kept. No claim is recorded that the owner banned all violence: the seven rules have no violence clause, and the game stays suspended until the owner rules on it.",
+    "hatch-or-steal-online": {
+      "date": "2026-12-15",
+      "evidence": "stealing mechanic - needs Mohamed's decision (Main, 15 Dec 2026 13:33: the two games share the same mechanic, so one cannot stay indexed while the other is held for the same reason). الصفحة تفضل موجودة ومخبأة لحد قرار محمد."
+    },
+    "santa-gift-breaker": {
+      "date": "2026-12-15",
+      "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
+    },
+    "santa-gravity": {
+      "date": "2026-12-15",
+      "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
+    },
+    "santa-run": {
+      "date": "2026-12-15",
+      "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
+    },
+    "santas-secret-gift": {
+      "date": "2026-12-15",
+      "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
+    },
+    "wizard-santa-jump": {
+      "date": "2026-12-15",
+      "evidence": "Christmas theme - needs Mohamed's decision (Main, 15 Dec 2026 13:42: the no-religious-symbols and no-religious-occasions rule applied to covers applies to the games too; Santa is a Christmas game). Page kept, hidden from the index and the sitemap."
+    },
     "nuts-and-bolts-screw-puzzle": "the game's own title screen loads but pressing Play restarts its loader and it stayed at 1% for more than four minutes across two loads; the puzzle never starts, so no visitor reaches play (15 Dec 2026, site player). Hidden temporarily, not deleted - the page stays, it just leaves the index and the sitemap until it is retested."
   },
   "content_holds": {
