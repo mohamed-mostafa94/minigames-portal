@@ -27,7 +27,7 @@
   },
   "fr": {
    "title": "Blockibo : portes, blocs et un ordre",
-   "description": "Poussez les blocs colorés dans leurs portes, ouvrez la route vers la sortie et videz le plateau. Des boosters aident, un mauvais geste peut boucher le chemin."
+   "description": "Poussez les blocs colorés dans leurs portes, ouvrez la route vers la sortie et videz le plateau. Un mauvais geste peut tout boucher."
   }
  },
  "article": {
@@ -122,7 +122,9 @@
     "h2": "In two lines",
     "p": [
      "Coloured blocks, gates and an exit, with one wrong move able to seal the path, in two languages and with in-game purchases.",
-     "Every level is one question, which door first so that no door is left without its key."
+     "Every level is one question, which door first so that no door is left without its key.",
+     "The gate that opens first is usually the one whose block sits deepest, because freeing it widens the room for everything else.",
+     "And a board read as a whole beats a board read block by block, which is why the game rewards a pause before the first move."
     ]
    }
   ],
@@ -217,7 +219,9 @@
     "h2": "En deux lignes",
     "p": [
      "Des blocs colorés, des portes et une sortie, un mauvais geste pouvant boucher le chemin, en deux langues et avec des achats intégrés.",
-     "Chaque niveau est une seule question, quelle porte d'abord pour qu'aucune ne reste sans sa clé."
+     "Chaque niveau est une seule question, quelle porte d'abord pour qu'aucune ne reste sans sa clé.",
+     "La porte qu'on ouvre d'abord est d'ordinaire celle dont le bloc est le plus enfoncé, car la libérer élargit la place pour tout le reste.",
+     "Et un plateau lu en entier vaut mieux qu'un plateau lu bloc par bloc, et c'est pourquoi le jeu récompense une pause avant le premier geste."
     ]
    }
   ]
