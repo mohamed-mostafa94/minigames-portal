@@ -95,12 +95,13 @@ def main():
             # everything else a catalogue game has is published by definition, its page exists.
             # A slug a person held back (noindex_hold.json) is never published by a rebuild: the
             # page stays noindex and the field has to say the same thing.
-            # A slug exclusions.py refuses is never published by a rebuild. When its page already
-            # exists in the tree it is still a live page (noindex, but live), and the row says so
-            # with the reason attached; when there is no page the status is rejected, so no writer
-            # is sent to write a game the filter refuses.
-            "status": ("published" if _blocked(slug)[0] and (ROOT / "game" / slug / "index.html").exists()
-                       else "rejected" if _blocked(slug)[0]
+            # A slug exclusions.py refuses is never published by a rebuild, and a rebuild must not
+            # raise it just because an HTML file exists: Main, 15 Dec 2026 10:51 - 33 titles went to
+            # published in one rebuild, 20 of them noindex, and paintball-squad was raised out of its
+            # hold. The approved status stays (available / held / rejected / removed / suspended) and
+            # the reason is carried on the row.
+            "status": ("available" if _blocked(slug)[0] and old.get("status") not in ("held", "rejected", "removed", "suspended")
+                       else old.get("status") if _blocked(slug)[0]
                        else old.get("status") if old.get("status") in ("rejected", "removed")
                        or (old.get("manual") and old.get("status")) else "published"),
             "assigned_to": old.get("assigned_to"),
