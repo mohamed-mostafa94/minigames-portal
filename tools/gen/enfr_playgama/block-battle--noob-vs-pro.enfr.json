@@ -1,0 +1,248 @@
+{
+ "slug": "block-battle--noob-vs-pro",
+ "name": "Block Battle - Noob vs Pro",
+ "publisher": "Playgama",
+ "category": "Action",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Block Battle is a fight and build game in the style of a block world: battles in arenas, a free building mode, huge bosses and a ranking between players. You grow stronger by collecting crystals, attacking enemies and chopping trees, and you spend the coins on character upgrades and skins. Five languages, none of them Arabic.",
+  "fr": "Block Battle est un jeu de combat et de construction dans le style d'un monde de blocs : des batailles en arène, un mode de construction libre, d'énormes boss et un classement entre joueurs. On se renforce en ramassant des cristaux, en attaquant des ennemis et en coupant des arbres, et on dépense les pièces en améliorations de personnage et en apparences. Cinq langues, dont aucune n'est l'arabe."
+ },
+ "controls": {
+  "en": [
+   "On a computer: WASD or the arrow keys to move",
+   "On a phone: touch the screen and a virtual joystick appears",
+   "This is the publisher's list, and we have not tried any of these keys"
+  ],
+  "fr": [
+   "Sur ordinateur : WASD ou les flèches pour se déplacer",
+   "Sur téléphone : toucher l'écran fait apparaître un joystick virtuel",
+   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Block Battle: fighting and building in a block world | Box Games",
+   "description": "A fight and build game in a block world: arena battles, a free building mode, huge bosses, player rankings, and upgrades bought with coins."
+  },
+  "fr": {
+   "title": "Block Battle : combattre et construire dans un monde de blocs | Box Games",
+   "description": "Un jeu de combat et de construction dans un monde de blocs : batailles en arène, mode de construction libre, énormes boss, classements, et améliorations achetées avec des pièces."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Block Battle is",
+    "p": [
+     "A fight and build game in a world of blocks, which puts the freedom of building next to combat in designed arenas.",
+     "The publisher files it under action, block games and PvE, and its tags point at mining games, noob games and single player."
+    ]
+   },
+   {
+    "h2": "The arenas",
+    "p": [
+     "There are battles in arenas built for the purpose, where you fight opponents and use your skills and tactics.",
+     "The publisher does not say how many arenas there are or what kinds of opponent fill them, so this page puts no numbers it has not read."
+    ]
+   },
+   {
+    "h2": "Free building",
+    "p": [
+     "Next to the fighting there is a sandbox mode where you make your own worlds out of blocks and different materials.",
+     "The publisher presents that mode as creative space and not as a goal: you build what you want, and nothing asks you to finish anything."
+    ]
+   },
+   {
+    "h2": "Why building belongs in a fighting game",
+    "p": [
+     "Putting fighting and building in one game means the arena is not a fixed thing: whoever builds knows how the ground he fights on is made.",
+     "That is why the publisher offers the free mode beside the ready-made arenas, since the two experiences serve each other even when they are separate."
+    ]
+   },
+   {
+    "h2": "The bosses",
+    "p": [
+     "There are huge bosses in different parts of the world, and the publisher calls them the biggest challenge in the game.",
+     "It gives neither their names nor their number, so this page stays with what it read."
+    ]
+   },
+   {
+    "h2": "Progress and the currency",
+    "p": [
+     "You grow stronger through three actions the publisher names: collecting crystals, attacking enemies and chopping trees.",
+     "The game has one currency, coins, spent on character upgrades for speed, experience and level, and on buying skins."
+    ]
+   },
+   {
+    "h2": "A simple economy",
+    "p": [
+     "One currency makes the decision clear: everything you collect is spent either on an upgrade that raises what you can do, or on a skin that changes how you look.",
+     "The publisher gives no prices and does not say what each action pays, so this page puts no numbers in that gap."
+    ]
+   },
+   {
+    "h2": "The level rule",
+    "p": [
+     "The rule the publisher explains is plain: enemies below your level you attack, and anyone above your level you run from.",
+     "So progress here depends on reading the level before you engage, and not on courage alone."
+    ]
+   },
+   {
+    "h2": "The extra things",
+    "p": [
+     "The publisher mentions a small game inside the game in the style of Flappy Bird, skins in the block world style, and a ranking between players.",
+     "It does not explain how the ranking is calculated, so this page does not invent a formula."
+    ]
+   },
+   {
+    "h2": "Tips for a new player",
+    "p": [
+     "Read the enemy's level before you attack: the publisher says it plainly, and running from someone above you is part of the game and not cowardice.",
+     "Start with crystals and trees, since they are the fastest route to an upgrade, and the upgrade is what opens the harder battles. Do not spend every coin on skins: an upgrade changes what you can do, a skin only changes how you look. And try the building mode after a hard battle, because that is where you understand how the arenas you fight in are made."
+    ]
+   },
+   {
+    "h2": "Controls, languages, and what we did not play",
+    "p": [
+     "On a computer, WASD or the arrow keys move. On a phone, touching the screen brings up a virtual joystick. That is the publisher's list, and we have not tried any of those keys.",
+     "The game supports five languages: English, Chinese, Japanese, Russian and Turkish. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is not. It is listed for Android, iOS and desktop, the screen is landscape only, and there are no in-game purchases. We have not played the game, so nothing here describes a battle, a build or an upgrade we did, and we do not write that any key worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Block Battle",
+    "p": [
+     "Un jeu de combat et de construction dans un monde de blocs, qui place la liberté de construire à côté du combat dans des arènes conçues pour lui.",
+     "L'éditeur le classe en action, jeux de blocs et PvE, et ses étiquettes renvoient aux jeux de mine, aux jeux de débutants et au solo."
+    ]
+   },
+   {
+    "h2": "Les arènes",
+    "p": [
+     "Il y a des batailles dans des arènes prévues pour cela, où l'on affronte des adversaires avec ses compétences et sa tactique.",
+     "L'éditeur ne dit ni combien il y a d'arènes ni quels adversaires les remplissent, donc cette page n'avance aucun chiffre."
+    ]
+   },
+   {
+    "h2": "La construction libre",
+    "p": [
+     "À côté du combat, il y a un mode bac à sable où l'on fabrique ses propres mondes avec des blocs et des matériaux différents.",
+     "L'éditeur présente ce mode comme un espace de création et non comme un objectif : on construit ce qu'on veut, et rien ne demande de finir quoi que ce soit."
+    ]
+   },
+   {
+    "h2": "Pourquoi construire dans un jeu de combat",
+    "p": [
+     "Réunir combat et construction dans un même jeu veut dire que l'arène n'est pas une chose fixe : qui construit sait comment se fabrique le sol sur lequel il se bat.",
+     "C'est pourquoi l'éditeur place le mode libre à côté des arènes prêtes, les deux expériences se servant l'une l'autre même séparées."
+    ]
+   },
+   {
+    "h2": "Les boss",
+    "p": [
+     "Il y a d'énormes boss dans différentes parties du monde, et l'éditeur les présente comme le plus grand défi du jeu.",
+     "Il n'en donne ni les noms ni le nombre, donc cette page s'en tient à ce qu'elle a lu."
+    ]
+   },
+   {
+    "h2": "La progression et la monnaie",
+    "p": [
+     "On se renforce par trois actions que l'éditeur nomme : ramasser des cristaux, attaquer des ennemis et couper des arbres.",
+     "Le jeu n'a qu'une monnaie, les pièces, dépensées en améliorations du personnage (vitesse, expérience et niveau) et en achat d'apparences."
+    ]
+   },
+   {
+    "h2": "Une économie simple",
+    "p": [
+     "Une seule monnaie rend la décision claire : tout ce qu'on ramasse part soit dans une amélioration qui augmente ce qu'on peut faire, soit dans une apparence qui change seulement l'allure.",
+     "L'éditeur ne donne ni prix ni montant par action, donc cette page n'avance aucun chiffre."
+    ]
+   },
+   {
+    "h2": "La règle du niveau",
+    "p": [
+     "La règle que l'éditeur explique est nette : les ennemis en dessous de votre niveau, on les attaque, et devant qui est au dessus, on fuit.",
+     "La progression dépend donc de la lecture du niveau avant d'engager, et non du courage seul."
+    ]
+   },
+   {
+    "h2": "Les extras",
+    "p": [
+     "L'éditeur mentionne un petit jeu à l'intérieur du jeu dans le style de Flappy Bird, des apparences dans le style du monde de blocs, et un classement entre joueurs.",
+     "Il n'explique pas comment ce classement est calculé, donc cette page n'invente pas de formule."
+    ]
+   },
+   {
+    "h2": "Conseils pour un nouveau joueur",
+    "p": [
+     "Lisez le niveau de l'ennemi avant d'attaquer : l'éditeur le dit franchement, et fuir devant plus fort que soi fait partie du jeu et non de la lâcheté.",
+     "Commencez par les cristaux et les arbres, c'est le chemin le plus court vers une amélioration, et c'est l'amélioration qui ouvre les batailles plus dures. Ne dépensez pas toutes vos pièces en apparences : une amélioration change ce que vous pouvez faire, une apparence seulement votre allure. Et essayez le mode construction après une bataille difficile, c'est là qu'on comprend comment sont faites les arènes."
+    ]
+   },
+   {
+    "h2": "Les commandes, les langues, et ce que nous n'avons pas joué",
+    "p": [
+     "Sur ordinateur, WASD ou les flèches déplacent. Sur téléphone, toucher l'écran fait apparaître un joystick virtuel. C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches.",
+     "Le jeu prend en charge cinq langues : anglais, chinois, japonais, russe et turc. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu ne l'est pas. Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et il n'y a pas d'achats intégrés. Nous n'avons pas joué au jeu, donc rien ici ne décrit une bataille, une construction ou une amélioration que nous aurions faite, et nous n'écrivons pas qu'une touche a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "Is Block Battle free?",
+    "It plays in the browser, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "No. It has five languages: English, Chinese, Japanese, Russian and Turkish."
+   ],
+   [
+    "How do I level up?",
+    "By collecting crystals, attacking enemies and chopping trees, according to the publisher."
+   ],
+   [
+    "Can I attack any enemy?",
+    "You attack enemies below your level, and run from anyone above it."
+   ],
+   [
+    "What are coins spent on?",
+    "Character upgrades for speed, experience and level, and buying skins."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes. It is listed for Android and iOS with a virtual joystick, and the screen is landscape only."
+   ]
+  ],
+  "fr": [
+   [
+    "Block Battle est-il gratuit ?",
+    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "L'arabe est-il pris en charge ?",
+    "Non. Il compte cinq langues : anglais, chinois, japonais, russe et turc."
+   ],
+   [
+    "Comment monter en niveau ?",
+    "En ramassant des cristaux, en attaquant des ennemis et en coupant des arbres, selon l'éditeur."
+   ],
+   [
+    "Peut-on attaquer n'importe quel ennemi ?",
+    "On attaque les ennemis en dessous de son niveau, et on fuit ceux qui sont au dessus."
+   ],
+   [
+    "À quoi servent les pièces ?",
+    "Aux améliorations du personnage (vitesse, expérience et niveau) et à l'achat d'apparences."
+   ],
+   [
+    "Est-ce que cela marche sur téléphone ?",
+    "Oui. Il est annoncé pour Android et iOS avec un joystick virtuel, et l'écran est en paysage uniquement."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for block-battle--noob-vs-pro. Facts mirror the Arabic block at tools/gen/ar_playgama/block-battle--noob-vs-pro.ar.json exactly, which comes from the Playgama catalogue record: Minecraft-style fight and build game, arena battles, sandbox building mode, huge bosses, player rankings, progression by crystals and attacking enemies and chopping trees, one currency coins for character upgrades of speed experience and level plus skins, the rule that enemies below your level are attackable and those above should be avoided, a Flappy Bird-style mini-game, controls WASD or arrows or an on-screen virtual joystick, five languages English Chinese Japanese Russian Turkish with no Arabic, landscape only, Android iOS Desktop, no in-game purchases. Boss names and arena counts are not in the record and the article claims none. Not played by us and the article says so. Same key set as the Arabic file with en and fr in place of ar."
+}
