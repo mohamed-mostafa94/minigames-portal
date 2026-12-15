@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "Moving in the arena and eating slime pieces to grow, then chasing whoever is smaller than you",
-   "In the solo mode you control the camera and the zoom completely",
-   "The publisher's list does not detail the keys, so we do not write keys we did not read"
+   "In the solo mode you control the camera and the zoom completely"
   ],
   "fr": [
    "Se déplacer dans l'arène et manger les morceaux de slime pour grossir, puis poursuivre ceux qui sont plus petits que vous",
-   "En mode solo, vous contrôlez entièrement la caméra et le zoom",
-   "La liste de l'éditeur ne détaille pas les touches, donc nous n'écrivons pas de touches que nous n'avons pas lues"
+   "En mode solo, vous contrôlez entièrement la caméra et le zoom"
   ]
  },
  "meta": {

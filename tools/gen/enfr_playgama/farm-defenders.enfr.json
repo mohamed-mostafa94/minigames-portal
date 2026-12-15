@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "With touch or a mouse: press and drag anywhere on the screen and the stick appears under your finger, so there is no fixed pad to look for",
-   "With a keyboard: WASD, the arrow keys, or ZQSD",
-   "Both work together, so you use what suits your hand, and we have not tried any key"
+   "With a keyboard: WASD, the arrow keys, or ZQSD"
   ],
   "fr": [
    "Au doigt ou à la souris : appuyez et glissez n'importe où sur l'écran et le stick apparaît sous votre doigt, donc il n'y a pas de pavé fixe à chercher",
-   "Au clavier : WASD, les flèches, ou ZQSD",
-   "Les deux fonctionnent ensemble, donc on utilise ce qui convient à sa main, et nous n'avons essayé aucune touche"
+   "Au clavier : WASD, les flèches, ou ZQSD"
   ]
  },
  "meta": {

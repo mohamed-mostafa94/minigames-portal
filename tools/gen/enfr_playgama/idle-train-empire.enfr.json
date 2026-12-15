@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "The left mouse button for the interface",
-   "The plus and minus keys change the camera size",
-   "The publisher's list; we bought no train and upgraded no platform"
+   "The plus and minus keys change the camera size"
   ],
   "fr": [
    "Le bouton gauche de la souris pour l'interface",
-   "Les touches plus et moins changent la taille de la caméra",
-   "La liste de l'éditeur ; nous n'avons acheté aucun train et amélioré aucun quai"
+   "Les touches plus et moins changent la taille de la caméra"
   ]
  },
  "meta": {

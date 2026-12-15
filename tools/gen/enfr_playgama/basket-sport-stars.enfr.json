@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "First player: A and D to move, W to jump, hold W then release to aim and shoot, S to attack, G to use the gift",
-   "Second player: left and right arrows to move, up arrow to jump, hold up then release to shoot, down arrow to attack, L for the gift",
-   "Basket Sport Stars's key list is the publisher's, and we did not try these keys"
+   "Second player: left and right arrows to move, up arrow to jump, hold up then release to shoot, down arrow to attack, L for the gift"
   ],
   "fr": [
    "Premier joueur : A et D pour se déplacer, W pour sauter, maintenir W puis relâcher pour viser et tirer, S pour attaquer, G pour le cadeau",
-   "Second joueur : flèches gauche et droite pour se déplacer, flèche haut pour sauter, maintenir haut puis relâcher pour tirer, flèche bas pour attaquer, L pour le cadeau",
-   "Les touches de Basket Sport Stars viennent de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Second joueur : flèches gauche et droite pour se déplacer, flèche haut pour sauter, maintenir haut puis relâcher pour tirer, flèche bas pour attaquer, L pour le cadeau"
   ]
  },
  "meta": {

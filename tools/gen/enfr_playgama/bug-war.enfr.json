@@ -12,14 +12,12 @@
   "en": [
    "WASD to move, the mouse to aim, click to fire, R to reload, Space to jump, Shift to run",
    "Esc or P to pause, M to mute, F for full screen",
-   "Two players on the same machine: the first on WASD with F, the second on the arrow keys with Enter",
-   "The key list for Bug War comes from the publisher, and we have not tried any of these keys"
+   "Two players on the same machine: the first on WASD with F, the second on the arrow keys with Enter"
   ],
   "fr": [
    "WASD pour se déplacer, la souris pour viser, le clic pour tirer, R pour recharger, Espace pour sauter, Maj pour courir",
    "Échap ou P pour la pause, M pour couper le son, F pour le plein écran",
-   "Deux joueurs sur la même machine : le premier sur WASD avec F, le second sur les flèches avec Entrée",
-   "La liste des touches de Bug War vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "Deux joueurs sur la même machine : le premier sur WASD avec F, le second sur les flèches avec Entrée"
   ]
  },
  "meta": {
@@ -160,7 +158,7 @@
    {
     "h2": "Une seule langue, et le téléphone",
     "p": [
-     "Bug War ne prend en charge qu'une langue, l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire clairement : cette page est en arabe, l'interface du jeu est en anglais.",
+     "Bug War ne prend en charge qu'une langue, l'anglais. L'arabe n'est pas dans la liste, donc cette page est en arabe, l'interface du jeu est en anglais.",
      "L'éditeur marque Bug War prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et indique qu'il n'y a pas d'achats intégrés."
     ]
    },

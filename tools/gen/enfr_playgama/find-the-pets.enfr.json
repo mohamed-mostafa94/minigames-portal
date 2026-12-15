@@ -85,7 +85,7 @@
      "Every animal you find joins your collection and appears in a list opened with the P key.",
      "The game also holds tasks and achievements completed as you go, according to the publisher.",
      "Progress here is a count, not a level you finish.",
-     "What you gather is a count rather than a rank, and the pet list is the record of it.",
+     "What you gather is a count rather than a rank, and the pet list keeps that count.",
      "Anyone who wants a score to beat finds it in that count, and anyone who wants a quiet hour finds it in the walking."
     ]
    },
@@ -99,7 +99,7 @@
    {
     "h2": "Language and phone",
     "p": [
-     "The game supports two languages and Arabic is not one of them, so we say it plainly: this page is Arabic, the interface is not.",
+     "The game supports two languages and Arabic is not one of them, so this page is Arabic and the interface is not.",
      "On a phone the controls are a virtual stick, a jump button and a drag to look around, which is the usual scheme for the genre."
     ]
    },
@@ -224,12 +224,6 @@
     "p": [
      "A ceux qui aiment l'exploration tranquille et la collecte, et qui veulent un jeu sans pression de temps.",
      "Pas a qui cherche du combat, une histoire ou de la competition. Tout se joue ici dans la recherche et le rassemblement."
-    ]
-   },
-   {
-    "h2": "Ce que le jeu ne dit pas",
-    "p": [
-     "Tout ce que nous avons ecrit est ce qui a ete dit, et nous avons laisse le reste ouvert au lieu de le combler par une supposition."
     ]
    },
    {

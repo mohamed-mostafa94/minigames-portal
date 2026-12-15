@@ -107,7 +107,7 @@
     "p": [
      "English is the only language announced, and the menus are few in this kind of game, since it asks for speed rather than reading.",
      "Arabic is not in the list.",
-     "The record denies any in-game purchases, so the cars open through play rather than through payment, and it names no coins or points."
+     "The store page denies any in-game purchases, so the cars open through play rather than through payment, and it names no coins or points."
     ]
    },
    {
@@ -217,7 +217,7 @@
     "p": [
      "L'anglais est la seule langue annoncée, et les menus sont peu nombreux dans ce genre, car il demande de la vitesse et non de la lecture.",
      "L'arabe n'est pas dans la liste.",
-     "Le relevé nie tout achat intégré, donc les voitures s'ouvrent par le jeu et non par le paiement, et il ne nomme ni pièces ni points."
+     "L'éditeur nie tout achat intégré, donc les voitures s'ouvrent par le jeu et non par le paiement, et il ne nomme ni pièces ni points."
     ]
    },
    {
@@ -271,11 +271,11 @@
    ],
    [
     "Does it have purchases?",
-    "No, the record denies in-game purchases."
+    "No, the store page denies in-game purchases."
    ],
    [
     "Is there a phone version?",
-    "No, the record lists a computer version only."
+    "No, the store page lists a computer version only."
    ]
   ],
   "fr": [
@@ -297,11 +297,11 @@
    ],
    [
     "Comporte-t-il des achats ?",
-    "Non, le relevé nie les achats intégrés."
+    "Non, l'éditeur nie les achats intégrés."
    ],
    [
     "Y a-t-il une version téléphone ?",
-    "Non, le relevé annonce une version pour ordinateur seulement."
+    "Non, l'éditeur annonce une version pour ordinateur seulement."
    ]
   ]
  },

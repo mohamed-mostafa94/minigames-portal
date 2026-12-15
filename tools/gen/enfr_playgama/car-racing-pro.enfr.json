@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "Computer: WASD or the arrows to drive, C to change camera, Space for the handbrake, Shift for nitro",
-   "Phone: buttons on the screen or an on-screen steering wheel, chosen in the settings",
-   "Publisher's list; we have not driven a car in the game"
+   "Phone: buttons on the screen or an on-screen steering wheel, chosen in the settings"
   ],
   "fr": [
    "Ordinateur : WASD ou les fleches pour conduire, C pour la camera, Espace pour le frein a main, Maj pour le nitro",
-   "Telephone : des boutons a l'ecran ou un volant tactile, choisi dans les reglages",
-   "Liste de l'editeur ; nous n'avons conduit aucune voiture dans le jeu"
+   "Telephone : des boutons a l'ecran ou un volant tactile, choisi dans les reglages"
   ]
  },
  "meta": {
@@ -205,7 +203,7 @@
     "h2": "Des voitures a debloquer",
     "p": [
      "La description evoque de nouvelles voitures debloquees avec l'argent gagne.",
-     "Elle ne dit jamais qu'une nouvelle voiture est plus rapide, donc nous n'ecrivons pas qu'elle ameliore les performances."
+     "Elle ne dit jamais qu'une nouvelle voiture est plus rapide."
     ]
    },
    {

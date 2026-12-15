@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "On a keyboard: the arrow keys or WASD to move the character, and the mouse works as well",
-   "On a phone: touch controls to move the character",
-   "The key list for Laser Survivor comes from the publisher, and we have not tried any of these keys"
+   "On a phone: touch controls to move the character"
   ],
   "fr": [
    "Au clavier : les flèches ou WASD pour déplacer le personnage, et la souris fonctionne aussi",
-   "Sur téléphone : des commandes tactiles pour déplacer le personnage",
-   "La liste des touches de Laser Survivor vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "Sur téléphone : des commandes tactiles pour déplacer le personnage"
   ]
  },
  "meta": {

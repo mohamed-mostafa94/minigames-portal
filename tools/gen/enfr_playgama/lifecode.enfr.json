@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "P for the menu and pause, W A S D to move, Space to jump, Left Shift to run, E to interact",
-   "1 to 5 for the slots, Z or the left button for the left punch, X or the right button for the right punch, F to operate and use, C to switch off, Q to drop an item",
-   "The key list for LifeCode comes from the publisher, and we have not tried any of these keys"
+   "1 to 5 for the slots, Z or the left button for the left punch, X or the right button for the right punch, F to operate and use, C to switch off, Q to drop an item"
   ],
   "fr": [
    "P pour le menu et la pause, W A S D pour se déplacer, Espace pour sauter, Maj gauche pour courir, E pour interagir",
-   "1 à 5 pour les emplacements, Z ou le clic gauche pour le coup gauche, X ou le clic droit pour le coup droit, F pour actionner et utiliser, C pour éteindre, Q pour lâcher un objet",
-   "La liste des touches de LifeCode vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "1 à 5 pour les emplacements, Z ou le clic gauche pour le coup gauche, X ou le clic droit pour le coup droit, F pour actionner et utiliser, C pour éteindre, Q pour lâcher un objet"
   ]
  },
  "meta": {

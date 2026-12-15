@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "On a computer: WASD or the arrow keys to move",
-   "On a phone: touch the screen and a virtual joystick appears",
-   "The key list for Block Battle comes from the publisher, and we have not tried any of these keys"
+   "On a phone: touch the screen and a virtual joystick appears"
   ],
   "fr": [
    "Sur ordinateur : WASD ou les flèches pour se déplacer",
-   "Sur téléphone : toucher l'écran fait apparaître un joystick virtuel",
-   "La liste des touches de Block Battle vient de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "Sur téléphone : toucher l'écran fait apparaître un joystick virtuel"
   ]
  },
  "meta": {
@@ -63,7 +61,7 @@
     "h2": "The bosses",
     "p": [
      "There are huge bosses in different parts of the world, and the publisher calls them the biggest challenge in the game.",
-     "It gives neither their names nor their number, so this page stays with what it read."
+     "It gives neither their names nor their number."
     ]
    },
    {
@@ -90,7 +88,7 @@
     "h2": "The extra things",
     "p": [
      "The publisher mentions a small game inside the game in the style of Flappy Bird, skins in the block world style, and a ranking between players.",
-     "It does not explain how the ranking is calculated, so this page does not invent a formula."
+     "It does not explain how the ranking is calculated."
     ]
    },
    {
@@ -149,7 +147,7 @@
     "h2": "Les boss",
     "p": [
      "Il y a d'énormes boss dans différentes parties du monde, et l'éditeur les présente comme le plus grand défi du jeu.",
-     "Il n'en donne ni les noms ni le nombre, donc cette page s'en tient à ce qu'elle a lu."
+     "Il n'en donne ni les noms ni le nombre."
     ]
    },
    {
@@ -176,7 +174,7 @@
     "h2": "Les extras",
     "p": [
      "L'éditeur mentionne un petit jeu à l'intérieur du jeu dans le style de Flappy Bird, des apparences dans le style du monde de blocs, et un classement entre joueurs.",
-     "Il n'explique pas comment ce classement est calculé, donc cette page n'invente pas de formule."
+     "Il n'explique pas comment ce classement est calculé."
     ]
    },
    {

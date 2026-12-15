@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "Move with the mouse on a computer, or with a stick on screen on a phone",
-   "Space or the split button cuts the blob and throws half the mass forward, W or the eject button throws out part of the mass",
-   "The publisher's list; we split no blob and ejected no mass"
+   "Space or the split button cuts the blob and throws half the mass forward, W or the eject button throws out part of the mass"
   ],
   "fr": [
    "Déplacez vous à la souris sur ordinateur, ou avec un stick à l'écran sur téléphone",
-   "Espace ou le bouton de division coupe le blob et projette la moitié de la masse devant, W ou le bouton d'éjection rejette une part de la masse",
-   "La liste de l'éditeur ; nous n'avons divisé aucun blob ni éjecté de masse"
+   "Espace ou le bouton de division coupe le blob et projette la moitié de la masse devant, W ou le bouton d'éjection rejette une part de la masse"
   ]
  },
  "meta": {

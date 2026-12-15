@@ -11,13 +11,11 @@
  "controls": {
   "en": [
    "Tap a bottle to lift it, then tap another bottle to pour into it",
-   "A pour is allowed when the top colour of the target matches, or when the target is empty and has room",
-   "The publisher's list; we poured no bottle ourselves"
+   "A pour is allowed when the top colour of the target matches, or when the target is empty and has room"
   ],
   "fr": [
    "Touchez une bouteille pour la prendre, puis une autre pour y verser",
-   "Le versement est permis si la couleur du haut de la bouteille visée correspond, ou si elle est vide et qu'il reste de la place",
-   "La liste de l'éditeur ; nous n'avons versé aucune bouteille nous-mêmes"
+   "Le versement est permis si la couleur du haut de la bouteille visée correspond, ou si elle est vide et qu'il reste de la place"
   ]
  },
  "meta": {

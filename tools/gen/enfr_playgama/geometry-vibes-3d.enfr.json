@@ -12,14 +12,12 @@
   "en": [
    "First player: W, the left click or Space",
    "Second player in the two player mode: the up arrow",
-   "On a phone: tap anywhere on the screen to jump, and touch controls are fully supported",
-   "Geometry Vibes 3D's key list is the publisher's, and we did not try these keys"
+   "On a phone: tap anywhere on the screen to jump, and touch controls are fully supported"
   ],
   "fr": [
    "Premier joueur : W, le clic gauche ou Space",
    "Second joueur en mode deux joueurs : la flèche haut",
-   "Sur téléphone : toucher n'importe où sur l'écran pour sauter, et le tactile est pleinement pris en charge",
-   "Les touches de Geometry Vibes 3D viennent de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Sur téléphone : toucher n'importe où sur l'écran pour sauter, et le tactile est pleinement pris en charge"
   ]
  },
  "meta": {
@@ -146,8 +144,7 @@
    {
     "h2": "Ce que change la troisième dimension",
     "p": [
-     "L'original était plat, et cette version construit les niveaux en trois dimensions. L'éditeur décrit le résultat comme une élévation de la réaction et du rythme vers de nouvelles dimensions.",
-     "Il n'explique pas comment la troisième dimension change les distances ou le timing, donc nous n'inventons pas de détails là dessus."
+     "L'original était plat, et cette version construit les niveaux en trois dimensions. L'éditeur décrit le résultat comme une élévation de la réaction et du rythme vers de nouvelles dimensions."
     ]
    },
    {
