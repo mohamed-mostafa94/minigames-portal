@@ -1,0 +1,298 @@
+{
+ "slug": "commando-force-2",
+ "name": "Commando Force 2",
+ "publisher": "GamePix",
+ "category": "Shooting",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Commando Force 2 is a 3D first-person shooter in the browser: commandos against commandos, in Team Deathmatch or Free-For-All, with a timer, a shop and a rank to defend.",
+  "fr": "Commando Force 2 est un jeu de tir 3D à la première personne dans le navigateur : des commandos contre des commandos, en match par équipes ou en tous contre tous, avec chrono, boutique et rang à défendre."
+ },
+ "controls": {
+  "en": [
+   "Mouse to look and aim, left button to fire, right button for precise aim",
+   "W, A, S and D or the arrow keys to move, Space to jump, C to crouch",
+   "Mouse wheel or the number keys to change weapon, R to reload",
+   "Source: the game's own page; we have not played a match ourselves"
+  ],
+  "fr": [
+   "Souris pour regarder et viser, bouton gauche pour tirer, bouton droit pour la visée précise",
+   "W, A, S et D ou les flèches pour se déplacer, Espace pour sauter, C pour s'accroupir",
+   "Molette ou touches numériques pour changer d'arme, R pour recharger",
+   "Source : la page du jeu ; nous n'avons pas joué de partie nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Commando Force 2: 3D shooter in the browser",
+   "description": "A 3D first-person shooter with commandos against commandos: Team Deathmatch or Free-For-All, a timer, a shop for weapons and armour, and daily rewards."
+  },
+  "fr": {
+   "title": "Commando Force 2 : tir 3D navigateur",
+   "description": "Jeu de tir 3D à la première personne, commandos contre commandos : match par équipes ou tous contre tous, chrono, boutique et récompenses."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A 3D first-person shooter built around commandos fighting other commandos.",
+     "You are one of them, and the work is to prove you belong: the game sends you into dangerous situations against soldiers defending their own rank.",
+     "The developer named on the game's page is Lucky Try, and the engine is Unity running in the browser."
+    ]
+   },
+   {
+    "h2": "The two modes",
+    "p": [
+     "Before a match you pick Team Deathmatch or Free-For-All.",
+     "The difference is only in the split: the first puts the soldiers into two opposing sides, the second leaves everyone against everyone.",
+     "Either way the task is the same, which is to eliminate enemy soldiers and collect points."
+    ]
+   },
+   {
+    "h2": "How a match ends",
+    "p": [
+     "A timer runs at the top of the screen beside the scores.",
+     "When it expires the match is decided, and the player with the highest score wins.",
+     "An elimination does not end your game: you respawn after a few seconds and go back in."
+    ]
+   },
+   {
+    "h2": "What the screen shows",
+    "p": [
+     "Health and armour sit at the bottom of the screen, and ammunition sits in the bottom right corner.",
+     "The scores, the ranking and the timer run along the top.",
+     "That arrangement keeps the decisions visible: how much protection is left, how much ammunition is left, and how long the match has to run."
+    ]
+   },
+   {
+    "h2": "The shop and the tasks",
+    "p": [
+     "The main menu holds daily rewards to collect and a shop selling equipment for your soldier, weapons and armour among it.",
+     "A list of tasks sits on the right side of the screen, and finishing them brings cash and rewards.",
+     "So the game has a layer between matches, where equipment is chosen rather than used."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "The mouse looks and aims, the left button fires and the right button gives a precise aim.",
+     "Movement runs on W, A, S and D or the arrow keys, with Space to jump and C to crouch.",
+     "Weapons change on the mouse wheel or the number keys, and R reloads."
+    ]
+   },
+   {
+    "h2": "Playing against strangers",
+    "p": [
+     "The game's page says there is no way to connect with friends or to set up a match together.",
+     "Everything is random, so the soldiers you meet are whoever the game put in the room.",
+     "That makes it a game to drop into rather than a game to arrange."
+    ]
+   },
+   {
+    "h2": "Phone, screen and languages",
+    "p": [
+     "The page lists a browser on desktop and mobile, and the orientation is landscape.",
+     "Six languages are named: English, Spanish, German, French, Korean and Russian.",
+     "Arabic is not among them, so the interface opens in one of the six."
+    ]
+   },
+   {
+    "h2": "Money and ads",
+    "p": [
+     "The game's page states that the base game is free to play, and that it carries ads and in-game purchases.",
+     "We pass that on as written: an advert may come before play, and the shop may take real money as well as the cash you earn."
+    ]
+   },
+   {
+    "h2": "How it was rated",
+    "p": [
+     "The game's page shows a rating of 9 from 315 votes.",
+     "It was released on 28 April 2025, and the last update carries the same date, so the build has not changed since launch."
+    ]
+   },
+   {
+    "h2": "Tips from the page",
+    "p": [
+     "You cannot control when or where a soldier appears, so stay ready rather than relaxed.",
+     "Fire in bursts instead of spraying the area in a panic, since a precise aim makes opponents more careful.",
+     "Move from cover to cover, and watch the enemy health bars to work out where they are."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who wants a quick 3D shooter in a browser tab without installing anything.",
+     "It suits a player who likes scoring against strangers and does not need a squad to arrange a time with.",
+     "It does not suit a player who wants a campaign, a story or a match with friends."
+    ]
+   },
+   {
+    "h2": "Where this page comes from",
+    "p": [
+     "Everything here is taken from the game's own page, which carries the description, the control list, the release date and the ratings count.",
+     "No match was played to write it, so what the page says about the fighting is the source's claim rather than our experience."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un jeu de tir 3D à la première personne construit sur des commandos qui affrontent d'autres commandos.",
+     "Vous êtes l'un d'eux, et le travail consiste à prouver que vous méritez votre place : le jeu vous envoie dans des situations dangereuses contre des soldats qui défendent leur propre rang.",
+     "Le développeur nommé sur la page du jeu est Lucky Try, et le moteur est Unity dans le navigateur."
+    ]
+   },
+   {
+    "h2": "Les deux modes",
+    "p": [
+     "Avant une partie, on choisit le match par équipes ou le tous contre tous.",
+     "La différence tient au partage : le premier répartit les soldats en deux camps opposés, le second laisse chacun contre chacun.",
+     "Dans les deux cas la tâche est la même : éliminer des soldats ennemis et marquer des points."
+    ]
+   },
+   {
+    "h2": "Comment finit une partie",
+    "p": [
+     "Un chrono tourne en haut de l'écran à côté des scores.",
+     "Quand il s'achève, la partie se décide, et le joueur au meilleur score gagne.",
+     "Une élimination ne termine pas votre jeu : vous réapparaissez après quelques secondes et vous repartez."
+    ]
+   },
+   {
+    "h2": "Ce que montre l'écran",
+    "p": [
+     "La santé et l'armure sont en bas de l'écran, et les munitions en bas à droite.",
+     "Les scores, le classement et le chrono défilent en haut.",
+     "Cette disposition garde les décisions visibles : combien de protection reste, combien de munitions restent, et combien de temps la partie a encore à courir."
+    ]
+   },
+   {
+    "h2": "La boutique et les tâches",
+    "p": [
+     "Le menu principal contient des récompenses quotidiennes à récupérer et une boutique qui vend de l'équipement pour votre soldat, armes et armure compris.",
+     "Une liste de tâches occupe la droite de l'écran, et les terminer rapporte de l'argent et des récompenses.",
+     "Le jeu a donc une couche entre les parties, où l'équipement se choisit plutôt qu'il ne s'utilise."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "La souris regarde et vise, le bouton gauche tire et le bouton droit offre une visée précise.",
+     "Le déplacement passe par W, A, S et D ou les flèches, avec Espace pour sauter et C pour s'accroupir.",
+     "Les armes changent à la molette ou aux touches numériques, et R recharge."
+    ]
+   },
+   {
+    "h2": "Jouer contre des inconnus",
+    "p": [
+     "La page du jeu indique qu'il n'existe aucun moyen de se relier à des amis ni de monter une partie ensemble.",
+     "Tout est aléatoire, les soldats rencontrés sont donc ceux que le jeu a mis dans la salle.",
+     "C'est un jeu où l'on entre plutôt qu'un jeu que l'on organise."
+    ]
+   },
+   {
+    "h2": "Téléphone, écran et langues",
+    "p": [
+     "La page liste un navigateur sur ordinateur et sur mobile, et l'orientation est l'horizontale.",
+     "Six langues sont nommées : anglais, espagnol, allemand, français, coréen et russe.",
+     "L'arabe n'en fait pas partie, l'interface s'ouvre donc dans une des six."
+    ]
+   },
+   {
+    "h2": "Argent et publicité",
+    "p": [
+     "La page du jeu indique que le jeu de base est gratuit, et qu'il comporte des publicités et des achats intégrés.",
+     "Nous le transmettons tel quel : une publicité peut précéder le jeu, et la boutique peut prendre de l'argent réel en plus de celui que vous gagnez."
+    ]
+   },
+   {
+    "h2": "Sa note",
+    "p": [
+     "La page du jeu affiche une note de 9 sur 315 votes.",
+     "Il est sorti le 28 avril 2025, et la dernière mise à jour porte la même date, la version n'a donc pas changé depuis le lancement."
+    ]
+   },
+   {
+    "h2": "Conseils venus de la page",
+    "p": [
+     "Vous ne maîtrisez ni le moment ni le lieu où un soldat apparaît, restez donc prêt plutôt que détendu.",
+     "Tirez par courtes rafales au lieu d'arroser la zone de panique, une visée précise rendant les adversaires plus prudents.",
+     "Déplacez-vous d'un abri à l'autre, et surveillez les barres de vie ennemies pour deviner où ils sont."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui veut un jeu de tir 3D rapide dans un onglet, sans rien installer.",
+     "Cela convient à qui aime marquer contre des inconnus et n'a pas besoin d'une escouade à convoquer.",
+     "Pas à qui cherche une campagne, une histoire ou une partie entre amis."
+    ]
+   },
+   {
+    "h2": "D'où vient cette page",
+    "p": [
+     "Tout ici vient de la page du jeu, qui porte la description, la liste des commandes, la date de sortie et le nombre de votes.",
+     "Aucune partie n'a été jouée pour l'écrire, ce que la page dit du combat est donc l'affirmation de la source et non notre expérience."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What modes are there?",
+    "Team Deathmatch and Free-For-All."
+   ],
+   [
+    "How does a match end?",
+    "When the timer expires, and the highest score wins."
+   ],
+   [
+    "What happens when I am eliminated?",
+    "You respawn after a few seconds and return to the fight."
+   ],
+   [
+    "What does the shop sell?",
+    "Equipment for your soldier, such as weapons and armour, paid for with the cash you earn."
+   ],
+   [
+    "Can I play with friends?",
+    "The game's page says matches are random and there is no way to set one up with friends."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No, the six named languages are English, Spanish, German, French, Korean and Russian."
+   ]
+  ],
+  "fr": [
+   [
+    "Quels modes ?",
+    "Match par équipes et tous contre tous."
+   ],
+   [
+    "Comment finit une partie ?",
+    "À la fin du chrono, le meilleur score gagne."
+   ],
+   [
+    "Que se passe-t-il si je suis éliminé ?",
+    "Vous réapparaissez après quelques secondes et revenez au combat."
+   ],
+   [
+    "Que vend la boutique ?",
+    "De l'équipement pour votre soldat, armes et armure par exemple, payé avec l'argent gagné."
+   ],
+   [
+    "Peut-on jouer entre amis ?",
+    "La page du jeu indique des parties aléatoires et aucun moyen d'en organiser une entre amis."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non, les six langues nommées sont anglais, espagnol, allemand, français, coréen et russe."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for commando-force-2. Facts from the game's own page (GamePix listing, developer Lucky Try): 3D first-person shooter, commandos vs commandos, Team Deathmatch and Free-For-All, timer decides the match, respawn after a few seconds, health/armour bottom, ammo bottom right, scores and ranking on top, daily rewards, shop for weapons and armour, task list for cash, control list, Unity WebGL, browser desktop and mobile, landscape, release 28 April 2025, rating 9 from 315 votes, languages en/es/de/fr/ko/ru, free base game with ads and in-game purchases, no way to play with friends. Art checked: two masked soldiers with rifles, no women."
+}
