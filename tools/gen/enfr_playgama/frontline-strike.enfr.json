@@ -1,0 +1,234 @@
+{
+  "slug": "frontline-strike",
+  "name": "Frontline Strike",
+  "publisher": "GameMonetize",
+  "category": "Shooting",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Frontline Strike is a first-person military shooter that puts you on one patch of ground and sends the waves at you.",
+    "fr": "Frontline Strike est un jeu de tir militaire à la première personne qui vous pose sur un bout de terrain et vous envoie les vagues dessus."
+  },
+  "controls": {
+    "en": [
+      "WASD to move, the mouse to aim and the left button to shoot",
+      "G throws a grenade, Shift sprints and R reloads",
+      "1, 2, 3, Q or the mouse wheel switch weapon, and Escape or P pauses",
+      "On a phone the left thumb moves, a drag on the right side aims, and the FIRE button shoots"
+    ],
+    "fr": [
+      "WASD pour se déplacer, la souris pour viser et le bouton gauche pour tirer",
+      "G lance une grenade, Maj sprinte et R recharge",
+      "1, 2, 3, Q ou la molette changent d'arme, et Échap ou P met en pause",
+      "Sur téléphone, le pouce gauche déplace, un glissement à droite vise et le bouton FIRE tire"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Frontline Strike, hold the line against the waves",
+      "description": "Frontline Strike is a first-person military shooter: three maps, rifle, pistol and shotgun, ten ranks and three fresh daily missions with credit rewards."
+    },
+    "fr": {
+      "title": "Frontline Strike, tenir la ligne face aux vagues",
+      "description": "Frontline Strike est un jeu de tir militaire à la première personne : trois cartes, trois armes, dix grades et des missions quotidiennes."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Frontline Strike is",
+        "p": [
+          "Frontline Strike is a 3D first-person military shooter built around holding ground. You are not advancing through a campaign; you are standing somewhere with a rifle while squads come at you in waves.",
+          "The canvas is 1280 by 720, so it is drawn wide for a computer screen, and the same fight runs with touch controls on a phone."
+        ]
+      },
+      {
+        "h2": "The soldiers you face",
+        "p": [
+          "The waves are not one enemy repeated. Riflemen reposition, crouch to fire and lob grenades when you stay hidden too long, heavy troopers soak up damage before they go down, and marksmen pick you off from range.",
+          "That mix is what stops one answer working for every wave: a position that beats riflemen can be exactly where a marksman wants you."
+        ]
+      },
+      {
+        "h2": "The three maps",
+        "p": [
+          "Desert Outpost is the open one, a burnt-out city compound at dusk is the tighter one, and Harbor Night puts you in a container port after dark with narrow lanes between stacked boxes.",
+          "Harbor Night unlocks at the rank of Private, so the map list opens as the career does rather than all at once."
+        ]
+      },
+      {
+        "h2": "Weapons and the Armory",
+        "p": [
+          "An assault rifle, a pistol and a shotgun are the three you carry, with grenades on top. Every run pays credits, and the Armory spends them on damage, magazine size and reload speed.",
+          "Those three upgrades are the ones that change a fight most: damage ends a wave sooner, a bigger magazine means fewer gaps, and a faster reload is the difference between covering and being caught."
+        ]
+      },
+      {
+        "h2": "Ranks and daily missions",
+        "p": [
+          "The career runs ten military ranks from Recruit to General, and progress in it is what opens the maps and gives the runs a direction beyond the next wave.",
+          "Three daily missions arrive each day, each with a credit reward and a bonus for finishing all three, so a short session has a target that is not just survival."
+        ]
+      },
+      {
+        "h2": "The details that matter",
+        "p": [
+          "Headshots, kill streaks, explosive barrels, health regeneration and ammo drops are all in the fight. The barrels are the ones worth learning, since a wave near one ends differently from a wave in the open.",
+          "Health regeneration and ammo drops are what make holding a position possible at all: without them, a long wave would be a countdown rather than a fight."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "WASD moves, the mouse aims, the left button shoots, G throws a grenade, Shift sprints and R reloads. The number keys, Q or the wheel switch weapon, and Escape or P pauses.",
+          "On a phone the left thumb moves and a drag on the right side aims, with buttons for firing, reloading, switching weapon and throwing a grenade."
+        ]
+      },
+      {
+        "h2": "The language",
+        "p": [
+          "The game is in English and Arabic, which is worth saying plainly on a page written for readers of both.",
+          "The interface and the mission text follow one of those two, so an Arabic reader gets the menus in Arabic rather than in a language they have to translate."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits a player who likes a shooter that asks where to stand rather than where to run. The waves reward a position that covers two approaches and punish one that covers a single lane.",
+          "A player who wants a story or a team will not find one here: the fight is you, three weapons and a rank to climb."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A wave shooter with three maps, three weapons and ten ranks, where the skill is in the ground you choose to hold."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Frontline Strike",
+        "p": [
+          "Frontline Strike est un jeu de tir militaire en 3D à la première personne construit autour de la tenue du terrain. On n'avance pas dans une campagne : on se tient quelque part avec un fusil pendant que des escouades arrivent par vagues.",
+          "La zone de jeu fait 1280 sur 720 : le jeu est dessiné large pour un écran d'ordinateur, et le même combat tourne au toucher sur téléphone."
+        ]
+      },
+      {
+        "h2": "Les soldats en face",
+        "p": [
+          "Les vagues ne répètent pas un seul ennemi. Les fusiliers se repositionnent, s'accroupissent pour tirer et lancent des grenades quand on reste caché trop longtemps, les soldats lourds encaissent avant de tomber, et les tireurs d'élite ajustent de loin.",
+          "Ce mélange empêche qu'une seule réponse serve à toutes les vagues : une position qui bat les fusiliers peut être exactement celle que cherche un tireur d'élite."
+        ]
+      },
+      {
+        "h2": "Les trois cartes",
+        "p": [
+          "Desert Outpost est la carte ouverte, un complexe urbain calciné au crépuscule est la plus resserrée, et Harbor Night vous met dans un port à conteneurs après la tombée du jour, avec des couloirs étroits entre les boîtes empilées.",
+          "Harbor Night se débloque au grade de Private, donc la liste des cartes s'ouvre avec la carrière plutôt que d'un coup."
+        ]
+      },
+      {
+        "h2": "Les armes et l'Armory",
+        "p": [
+          "Un fusil d'assaut, un pistolet et un fusil à pompe sont les trois armes portées, avec des grenades en plus. Chaque partie rapporte des crédits, et l'Armory les dépense en dégâts, en taille de chargeur et en vitesse de rechargement.",
+          "Ces trois améliorations sont celles qui changent le plus un combat : les dégâts terminent une vague plus tôt, un chargeur plus grand laisse moins de trous, et un rechargement plus rapide sépare le fait de couvrir de celui d'être pris."
+        ]
+      },
+      {
+        "h2": "Grades et missions quotidiennes",
+        "p": [
+          "La carrière compte dix grades militaires, de Recruit à General, et c'est elle qui ouvre les cartes et donne aux parties une direction au-delà de la vague suivante.",
+          "Trois missions quotidiennes arrivent chaque jour, chacune avec une récompense en crédits et un bonus si les trois sont terminées, donc une courte session a un objectif autre que survivre."
+        ]
+      },
+      {
+        "h2": "Les détails qui comptent",
+        "p": [
+          "Les tirs à la tête, les séries d'éliminations, les barils explosifs, la régénération de vie et les munitions au sol font tous partie du combat. Les barils sont ceux qui valent l'apprentissage, car une vague près d'un baril ne se termine pas comme une vague en terrain ouvert.",
+          "La régénération et les munitions au sol rendent la tenue d'une position possible : sans elles, une longue vague serait un compte à rebours plutôt qu'un combat."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "WASD déplace, la souris vise, le bouton gauche tire, G lance une grenade, Maj sprinte et R recharge. Les touches numériques, Q ou la molette changent d'arme, et Échap ou P met en pause.",
+          "Sur téléphone, le pouce gauche déplace et un glissement à droite vise, avec des boutons pour tirer, recharger, changer d'arme et lancer une grenade."
+        ]
+      },
+      {
+        "h2": "La langue",
+        "p": [
+          "Le jeu est en anglais et en arabe, ce qui mérite d'être dit clairement sur une page écrite pour des lecteurs des deux langues.",
+          "L'interface et le texte des missions suivent l'une de ces deux, donc un lecteur arabophone obtient les menus en arabe plutôt que dans une langue à traduire."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui aime un jeu de tir qui demande où se placer plutôt qu'où courir. Les vagues récompensent une position qui couvre deux approches et punissent celle qui n'en couvre qu'une.",
+          "Qui cherche une histoire ou une équipe ne la trouvera pas ici : le combat, c'est vous, trois armes et un grade à gravir."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un jeu de tir par vagues avec trois cartes, trois armes et dix grades, où l'habileté tient au terrain qu'on choisit de tenir."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What kind of game is Frontline Strike?",
+        "A 3D first-person military shooter in waves, where you hold a position rather than advancing through levels."
+      ],
+      [
+        "How many maps are there?",
+        "Three: Desert Outpost, a burnt-out city compound at dusk, and Harbor Night, which opens at the rank of Private."
+      ],
+      [
+        "Which weapons can I use?",
+        "An assault rifle, a pistol, a shotgun and grenades, with damage, magazine size and reload speed upgradable in the Armory."
+      ],
+      [
+        "What do credits buy?",
+        "Damage, magazine size and reload speed in the Armory, paid for by what each run earns."
+      ],
+      [
+        "How many ranks are there?",
+        "Ten, from Recruit to General."
+      ],
+      [
+        "Is there Arabic in Frontline Strike?",
+        "Yes, the game is in English and Arabic."
+      ]
+    ],
+    "fr": [
+      [
+        "Quel genre de jeu est Frontline Strike ?",
+        "Un jeu de tir militaire 3D à la première personne par vagues, où l'on tient une position plutôt que d'avancer par niveaux."
+      ],
+      [
+        "Combien de cartes ?",
+        "Trois : Desert Outpost, un complexe urbain calciné au crépuscule, et Harbor Night, qui s'ouvre au grade de Private."
+      ],
+      [
+        "Quelles armes peut-on utiliser ?",
+        "Un fusil d'assaut, un pistolet, un fusil à pompe et des grenades, avec dégâts, chargeur et rechargement améliorables à l'Armory."
+      ],
+      [
+        "Que paient les crédits ?",
+        "Les dégâts, la taille du chargeur et la vitesse de rechargement à l'Armory, payés par ce que chaque partie rapporte."
+      ],
+      [
+        "Combien de grades ?",
+        "Dix, de Recruit à General."
+      ],
+      [
+        "Y a-t-il de l'arabe dans Frontline Strike ?",
+        "Oui, le jeu est en anglais et en arabe."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: shooting, tags 3D/action/army/fps/gun/military/shooter/survival/war/weapons, canvas 1280x720 (landscape), languages en+ar from the description, touch controls mentioned. No purchase field in the record."
+}
