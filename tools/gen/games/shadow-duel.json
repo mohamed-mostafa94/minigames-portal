@@ -1,0 +1,417 @@
+{
+ "slug": "shadow-duel",
+ "name": "Shadow Duel: 2D Fighting Skill Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/shadow-duel?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/shadow-duel-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/shadow-duel-240.webp",
+  "120": "/assets/icons/v2/shadow-duel-120.webp"
+ },
+ "lede": {
+  "ar": "Shadow Duel لعبة مبارزة ساموراي واحد ضد واحد، مرسومة بالحبر وضوء القمر: اقرأ خصمك، ثم صدّ واضرب. كل دفاع يفتح هجمة مرتدة، وسلسلة دفاعات جيدة تُطلق مشهدًا خاصًا ينتهي بضربة قاضية. 13 مقاتلًا بأسلحتهم، و7 ساحات تؤذي من فيها. واجهتها بالعربية.",
+  "en": "Shadow Duel is a one on one samurai duel drawn in ink and moonlight: read your opponent, guard, then strike. Every guard opens a counter, and a run of good defence fires a special scene that ends in a finishing blow. Thirteen fighters, seven arenas that hurt. The interface is in Arabic.",
+  "fr": "Shadow Duel est un duel de samouraïs en un contre un, dessiné à l'encre et au clair de lune : lire l'adversaire, garder, puis frapper. Chaque garde ouvre une riposte, et une suite de bonnes défenses déclenche une scène qui finit par un coup décisif. Treize combattants, sept arènes hostiles. L'interface est en arabe."
+ },
+ "controls": {
+  "ar": [
+   "اللاعب الأول: A وD للسير، وW للقفز، وS للصد (نقرة قبل وصول الضربة بلمحة للارتداد ثم الرد)، وF للقطع الخفيف، وG للقطع الثقيل، وR للركل (مع اتجاه للكنس أو الدوران أو نزع السلاح)، وT للشوريكن، وShift الأيسر للانقضاض، وE لتقنية الكي",
+   "اللاعب الثاني: الأسهم، وK وL وO وI وShift الأيمن وU",
+   "P للإيقاف، ويد التحكم مدعومة. وعلى الهاتف عصا اتجاهات على اليسار (والأسفل للصد) وأزرار هجوم على اليمين، ويُدار الجهاز أفقيًا",
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "First player: A and D to walk, W to jump, S to guard (tap a moment before the blow lands to parry, then answer), F light cut, G heavy cut, R kick (with a direction to sweep, spin or disarm), T shuriken, left Shift to lunge, E for the ki technique",
+   "Second player: the arrows, and K, L, O, I, right Shift and U",
+   "P to pause, and a gamepad works. On a phone a direction stick sits on the left (down to guard) with attack buttons on the right, in landscape",
+   "Publisher's list, and we did not try these keys"
+  ],
+  "fr": [
+   "Premier joueur : A et D pour marcher, W pour sauter, S pour garder (appuyer un instant avant le coup pour parer, puis répondre), F coupe légère, G coupe lourde, R coup de pied (avec une direction pour balayer, tourner ou désarmer), T shuriken, Maj gauche pour bondir, E pour la technique ki",
+   "Second joueur : les flèches, puis K, L, O, I, Maj droite et U",
+   "P pour la pause, et une manette fonctionne. Sur téléphone, un stick directionnel à gauche (bas pour garder) et des boutons d'attaque à droite, en paysage",
+   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Shadow Duel: مبارزة ساموراي بالحبر وضوء القمر",
+   "description": "مبارزة ساموراي واحد ضد واحد: كل دفاع يفتح هجمة مرتدة، و13 مقاتلًا بأسلحتهم و7 ساحات تؤذي من فيها، ودوري شهري ومراتب دان ومسار من ثماني مباريات لكل مقاتل."
+  },
+  "en": {
+   "title": "Shadow Duel: a samurai duel in ink and moonlight",
+   "description": "A one on one samurai duel in ink and moonlight: every guard opens a counter, 13 fighters, 7 arenas that hurt, and an Arabic interface."
+  },
+  "fr": {
+   "title": "Shadow Duel : un duel de samouraïs à l'encre et au clair de lune",
+   "description": "Un duel de samouraïs en un contre un à l'encre et au clair de lune : chaque garde ouvre une riposte, 13 combattants, 7 arènes hostiles."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Shadow Duel",
+    "p": [
+     "Shadow Duel لعبة مبارزة ساموراي واحد ضد واحد، مرسومة بالحبر وضوء القمر. الفكرة أن تقرأ خصمك، ثم تصدّ، ثم تضرب.",
+     "وتصنّفها بيانات الناشر ضمن الأكشن والمهارة والقتال وألعاب النينجا، ووسومها تشير إلى ألعاب السيف والساموراي واللاعبين الاثنين."
+    ]
+   },
+   {
+    "h2": "الدفاع أولًا",
+    "p": [
+     "القاعدة التي تقوم عليها اللعبة أن كل دفاع يفتح هجمة مرتدة. والنقرة على S قبل وصول الضربة بلمحة تُحوّلها إلى ارتداد، وبعده الرد فورًا.",
+     "وسلسلة من الدفاعات الجيدة تُطلق مشهدًا خاصًا للمقاتل ينتهي بضربة قاضية، أي أن الصبر على الدفاع ليس سلبية بل طريق إلى الفوز."
+    ]
+   },
+   {
+    "h2": "المشهد الخاص",
+    "p": [
+     "سلسلة الدفاعات الجيدة لا تُكافأ بنقاط، بل بمشهد ينتهي بضربة قاضية. وهذا يعني أن اللعبة تعطي مكافأة مرئية لمن يصبر على الدفاع.",
+     "ولا يشرح الناشر طول السلسلة المطلوبة ولا شروطها بدقة، فلا نضع رقمًا لم نقرأه."
+    ]
+   },
+   {
+    "h2": "ثلاثة عشر مقاتلًا",
+    "p": [
+     "في اللعبة 13 مقاتلًا، ولكل واحد سلاحه: كاتانا، ونوداتشي، وخنجران، وناجيناتا، وكوساريغاما، وعصا طويلة، ومروحتان حربيتان، وقوس.",
+     "ولكل مقاتل ركلة مميزة وتقنية كي خاصة به، فالفارق بينهم في الأدوات لا في الشكل."
+    ]
+   },
+   {
+    "h2": "نزع السلاح",
+    "p": [
+     "يمكن أن تُسقط سيف خصمك من يده، فيقاتل بقبضتيه وركلاته، أو يُعيد السيف من الأرض بحركة سريعة.",
+     "وهذه الحالة تصنع لحظة مختلفة في المبارزة: من فقد سلاحه ليس خاسرًا بعد، لكنه صار في وضع مختلف تمامًا."
+    ]
+   },
+   {
+    "h2": "ساحات تؤذي",
+    "p": [
+     "في اللعبة 7 ساحات تشارك في القتال: أمواج، وعواصف، وعوارض تسقط، وعربات تسير بلا سائق، ومنزلقات ثلجية، وبرق، وعواصف أوراق.",
+     "وفيها أرضيات زلقة وجدران وأدوات يمكن استخدامها، فالمكان ليس خلفية فقط."
+    ]
+   },
+   {
+    "h2": "الرحلة والدوري",
+    "p": [
+     "لكل مقاتل رحلة من ثماني مباريات لها نهايتها الخاصة، أي أن اللعبة تُلعب ثماني مرات بطرق مختلفة لا مرة واحدة.",
+     "ومعها دوري شهري واختبار رتبة من Kyu 10 إلى Dan 10، وهما الطبقتان اللتان تجعلان اللعب المتكرر له هدف خارج المبارزة الواحدة."
+    ]
+   },
+   {
+    "h2": "المسار والترقيات",
+    "p": [
+     "لكل مقاتل رحلة من ثماني مباريات لها نهايتها الخاصة ونجوم إتقان وألوان Legacy.",
+     "وفي اللعبة دوري شهري، واختبار رتبة دان من Kyu 10 إلى Dan 10، وShadow Pass، ومعلّق ياباني ومقاتلون بأصوات."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "اللاعب الأول: A وD للسير، وW للقفز، وS للصد، وF للقطع الخفيف، وG للثقيل، وR للركل مع اتجاه، وT للشوريكن، وShift الأيسر للانقضاض، وE لتقنية الكي.",
+     "والثاني بالأسهم وK وL وO وI وShift الأيمن وU. وP للإيقاف. ولم نجرّب أي مفتاح."
+    ]
+   },
+   {
+    "h2": "اللغة العربية",
+    "p": [
+     "تدعم اللعبة 17 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والإسبانية والبرتغالية والإيطالية والروسية والبولندية والتركية والهندية واليابانية والكورية والصينية والإندونيسية والتايلاندية والفيتنامية.",
+     "وهذه ميزة عملية تستحق الذكر: واجهة اللعبة نفسها متاحة بالعربية، لا الصفحة التي تقرأها فقط."
+    ]
+   },
+   {
+    "h2": "الهاتف والمشتريات",
+    "p": [
+     "اللعبة معروضة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي فقط، ويذكر الناشر أنها بلا مشتريات داخل اللعبة.",
+     "ويمكن أن يلعب اثنان على لوحة مفاتيح واحدة أو بيدي تحكم، أو يواجه أحدهما الحاسوب بثلاث درجات صعوبة."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "لا تهجم أولًا: الهجوم في هذه اللعبة يُفتح بالدفاع، ومن يبدأ بالضرب يترك نفسه مكشوفًا.",
+     "واضبط توقيت الارتداد: النقرة قبل وصول الضربة بلمحة، لا قبلها بثانية، والفرق بينهما هو الفرق بين صد عادي وهجمة مرتدة.",
+     "واستخدم الركل مع الاتجاه لنزع السلاح حين يكون خصمك أسرع منك في السيف.",
+     "واحفظ تقنية الكي للحظة التي ينهار فيها إيقاع الخصم، فهي أقوى ما تملك وأغلى ما تُنفق."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب المبارزات البطيئة المحسوبة التي تُحسم بالقراءة لا بالسرعة، ومن يريد أن يلعب مع صديق على جهاز واحد.",
+     "ولا تناسب من يريد قتالًا جماعيًا أو مفتوحًا، فكل مباراة واحد ضد واحد."
+    ]
+   },
+   {
+    "h2": "الأصوات والأجواء",
+    "p": [
+     "يذكر الناشر معلّقًا يابانيًا ومقاتلين بأصوات، وهذا جزء من الإحساس في لعبة مبارزة: الصوت يخبرك بالضربة قبل أن تراها.",
+     "ولا نعرف هل الصوت متاح في كل اللغات أم باليابانية فقط، فالسجل لا يوضح ذلك."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: المقاتلون الثلاثة عشر وأسلحتهم، والساحات السبع، ونزع السلاح، والرحلة والدوري والمراتب، واللغات السبع عشرة.",
+     "ولا نكتب أننا جرّبنا مبارزة ولا ارتدادًا ولا تقنية، ولا أن أي مفتاح عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Shadow Duel is",
+    "p": [
+     "Shadow Duel is a one on one samurai duel drawn in ink and moonlight. The idea is to read your opponent, guard, then strike.",
+     "The publisher files it under action, skill, fighting and ninja games, and its tags point to sword games, samurai and two players."
+    ]
+   },
+   {
+    "h2": "Defence first, and the special scene",
+    "p": [
+     "The rule the game rests on is that every guard opens a counter. A tap on S a moment before the blow lands turns it into a parry, and the answer comes straight after.",
+     "A run of good defence does not pay in points: it fires a special scene for the fighter that ends in a finishing blow. Patience on defence is not passivity, it is the route to winning.",
+     "The publisher does not say how long that run has to be or what its exact conditions are, so we put no number we did not read."
+    ]
+   },
+   {
+    "h2": "Thirteen fighters and disarming",
+    "p": [
+     "There are 13 fighters, each with a weapon: katana, nodachi, twin tanto, naginata, kusarigama, a long staff, twin war fans and a bow.",
+     "Each fighter has a signature kick and a ki technique of their own, so the difference between them is in the tools rather than the look.",
+     "You can knock the sword out of your opponent's hand, and they fight on with fists and kicks or flick the blade back up from the ground. Losing your weapon does not end the duel, it changes it."
+    ]
+   },
+   {
+    "h2": "Arenas that hit back",
+    "p": [
+     "There are seven arenas that join the fight: waves, gales, falling beams, runaway carts, snow slides, lightning and leaf storms.",
+     "They bring slippery floors, walls and props you can use, so the place is not just a background."
+    ]
+   },
+   {
+    "h2": "The journey and the tournament",
+    "p": [
+     "Each fighter has a journey of eight fights with its own ending, plus mastery stars and Legacy colours, so the game is played eight times in different ways rather than once.",
+     "With that come a monthly tournament, a rank trial that runs from Kyu 10 to Dan 10, a Shadow Pass, a Japanese announcer and voiced fighters."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "First player: A and D to walk, W to jump, S to guard, F light cut, G heavy cut, R kick with a direction, T shuriken, left Shift to lunge and E for the ki technique.",
+     "The second player uses the arrows with K, L, O, I, right Shift and U, and P pauses. We did not try any key."
+    ]
+   },
+   {
+    "h2": "The Arabic interface",
+    "p": [
+     "The game supports seventeen languages, including Arabic (ar-EG), English, French, German, Spanish, Portuguese, Italian, Russian, Polish, Turkish, Hindi, Japanese and Korean, among others.",
+     "Worth stating plainly: the game's own interface is available in Arabic, not only the page you are reading."
+    ]
+   },
+   {
+    "h2": "Phone and purchases",
+    "p": [
+     "The game is listed for Android, iOS and desktop, the screen is landscape only, and the publisher states there are no in-game purchases.",
+     "Two people can play on one keyboard or with two gamepads, or one of them can face the computer on three difficulty levels."
+    ]
+   },
+   {
+    "h2": "Tips for a beginner",
+    "p": [
+     "Do not attack first: in this game an attack is opened by defence, and whoever starts swinging leaves themselves open.",
+     "Time the parry: the tap comes a moment before the blow, not a second before, and that difference is the difference between a plain guard and a counter.",
+     "Use the kick with a direction to disarm when your opponent is faster than you with the sword, and save the ki technique for the moment their rhythm breaks."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes slow duels decided by reading rather than speed, and anyone who wants to play with a friend on one device.",
+     "It does not suit someone who wants a group fight or an open battle, because every match is one against one."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We did not play this game, so everything here comes from the publisher's description, its control list and the store data: the thirteen fighters and their weapons, the seven arenas, disarming, the journey, the tournament and the ranks, and the seventeen languages.",
+     "We do not write that we tried a duel, a parry or a technique, nor that any key worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Shadow Duel",
+    "p": [
+     "Shadow Duel est un duel de samouraïs en un contre un, dessiné à l'encre et au clair de lune. L'idée est de lire l'adversaire, de garder, puis de frapper.",
+     "L'éditeur le classe en action, adresse, combat et jeux de ninja, et ses étiquettes renvoient aux jeux d'épée, aux samouraïs et aux deux joueurs."
+    ]
+   },
+   {
+    "h2": "La défense d'abord, et la scène spéciale",
+    "p": [
+     "La règle sur laquelle repose le jeu est que chaque garde ouvre une riposte. Un appui sur S un instant avant le coup le transforme en parade, et la réponse suit aussitôt.",
+     "Une suite de bonnes défenses ne paie pas en points : elle déclenche une scène spéciale du combattant qui finit par un coup décisif. La patience en défense n'est pas de la passivité, c'est la route vers la victoire.",
+     "L'éditeur ne dit pas combien de temps doit durer cette suite ni quelles sont ses conditions exactes, donc nous ne mettons aucun chiffre que nous n'avons pas lu."
+    ]
+   },
+   {
+    "h2": "Treize combattants et le désarmement",
+    "p": [
+     "Il y a 13 combattants, chacun avec son arme : katana, nodachi, deux tanto, naginata, kusarigama, bâton long, deux éventails de guerre et un arc.",
+     "Chaque combattant a son coup de pied signature et sa technique ki, donc la différence entre eux tient aux outils plus qu'à l'allure.",
+     "On peut faire sauter l'épée de la main de l'adversaire, qui se bat alors à mains nues et au pied, ou qui relève la lame d'un geste vif. Perdre son arme ne termine pas le duel, cela le change."
+    ]
+   },
+   {
+    "h2": "Des arènes qui frappent",
+    "p": [
+     "Sept arènes participent au combat : vagues, bourrasques, poutres qui tombent, chariots sans conducteur, glissades de neige, éclairs et tempêtes de feuilles.",
+     "Elles apportent des sols glissants, des murs et des objets utilisables, donc le lieu n'est pas un simple décor."
+    ]
+   },
+   {
+    "h2": "Le parcours et le tournoi",
+    "p": [
+     "Chaque combattant a un parcours de huit combats avec sa propre fin, plus des étoiles de maîtrise et des couleurs Legacy, donc le jeu se joue huit fois de façons différentes.",
+     "Avec cela viennent un tournoi mensuel, un examen de rang de Kyu 10 à Dan 10, un Shadow Pass, un commentateur japonais et des combattants doublés."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Premier joueur : A et D pour marcher, W pour sauter, S pour garder, F coupe légère, G coupe lourde, R coup de pied avec une direction, T shuriken, Maj gauche pour bondir et E pour la technique ki.",
+     "Le second joueur utilise les flèches avec K, L, O, I, Maj droite et U, et P met en pause. Nous n'avons essayé aucune touche."
+    ]
+   },
+   {
+    "h2": "L'interface en arabe",
+    "p": [
+     "Le jeu prend en charge dix-sept langues, dont l'arabe (ar-EG), l'anglais, le français, l'allemand, l'espagnol, le portugais, l'italien, le russe, le polonais, le turc, le hindi, le japonais et le coréen, entre autres.",
+     "À dire clairement : l'interface du jeu elle même est disponible en arabe, et pas seulement la page que vous lisez."
+    ]
+   },
+   {
+    "h2": "Téléphone et achats",
+    "p": [
+     "Le jeu est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et l'éditeur précise qu'il n'y a pas d'achats intégrés.",
+     "Deux personnes peuvent jouer sur un clavier ou avec deux manettes, ou l'une d'elles affronte l'ordinateur sur trois niveaux de difficulté."
+    ]
+   },
+   {
+    "h2": "Conseils pour débuter",
+    "p": [
+     "N'attaquez pas en premier : ici l'attaque s'ouvre par la défense, et qui commence à frapper se découvre.",
+     "Réglez le timing de la parade : l'appui vient un instant avant le coup, pas une seconde avant, et cet écart sépare une garde ordinaire d'une riposte.",
+     "Utilisez le coup de pied avec direction pour désarmer quand l'adversaire est plus rapide à l'épée, et gardez la technique ki pour le moment où son rythme se casse."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime les duels lents décidés par la lecture plutôt que par la vitesse, et à qui veut jouer avec un ami sur un appareil.",
+     "Il ne convient pas à qui cherche un combat de groupe ou une bataille ouverte, car chaque match est un contre un."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin, soit les treize combattants et leurs armes, les sept arènes, le désarmement, le parcours, le tournoi, les rangs et les dix-sept langues.",
+     "Nous n'écrivons pas que nous avons essayé un duel, une parade ou une technique, ni qu'une touche a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Shadow Duel مجانية؟",
+    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "نعم، العربية (ar-EG) ضمن 17 لغة يعلنها الناشر، والواجهة نفسها متاحة بها."
+   ],
+   [
+    "كم مقاتلًا في اللعبة؟",
+    "13 مقاتلًا، ولكل واحد سلاحه وتقنيته."
+   ],
+   [
+    "كيف أفوز بالمبارزة؟",
+    "بقراءة الخصم: صدّ ثم اضرب، فكل دفاع يفتح هجمة مرتدة."
+   ],
+   [
+    "هل ألعب مع صديق؟",
+    "نعم، لاعبان على لوحة مفاتيح واحدة أو بيدي تحكم، أو ضد الحاسوب بثلاث درجات صعوبة."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، مع عصا اتجاهات وأزرار هجوم على الشاشة، واتجاه الشاشة أفقي فقط."
+   ]
+  ],
+  "en": [
+   [
+    "Is Shadow Duel free?",
+    "It plays in the browser, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "Yes, Arabic (ar-EG) is one of seventeen languages, and the interface itself is available in it."
+   ],
+   [
+    "How many fighters are there?",
+    "13, each with their own weapon and technique."
+   ],
+   [
+    "How do I win a duel?",
+    "By reading the opponent: guard, then strike, because every guard opens a counter."
+   ],
+   [
+    "Can I play with a friend?",
+    "Yes, two players on one keyboard or with two gamepads, or against the computer on three difficulties."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes, with a direction stick and attack buttons on the screen, and the screen is landscape only."
+   ]
+  ],
+  "fr": [
+   [
+    "Shadow Duel est-il gratuit ?",
+    "Il se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "Prend-il en charge l'arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des dix-sept langues, et l'interface elle même est disponible dans cette langue."
+   ],
+   [
+    "Combien y a-t-il de combattants ?",
+    "13, chacun avec son arme et sa technique."
+   ],
+   [
+    "Comment gagner un duel ?",
+    "En lisant l'adversaire : garder, puis frapper, car chaque garde ouvre une riposte."
+   ],
+   [
+    "Puis-je jouer avec un ami ?",
+    "Oui, à deux sur un clavier ou avec deux manettes, ou contre l'ordinateur sur trois difficultés."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Oui, avec un stick directionnel et des boutons d'attaque à l'écran, et l'écran est en paysage uniquement."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

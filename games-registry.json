@@ -11,7 +11,7 @@
   "two-player"
  ],
  "counts": {
-  "published": 546,
+  "published": 551,
   "rejected": 16,
   "available": 13,
   "controls-unverified-by-tooling": 2
@@ -3185,6 +3185,34 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "geometry-vibes-2-online",
+   "title": "Geometry Vibes 2 Online",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "geometry-vibes-3d",
+   "title": "Geometry Vibes 3D: Rhythm-Based Skill Game",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "geometry-vibes-xarrow",
    "title": "Geometry Vibes X-Arrow Adventure Game",
    "category": "arcade",
@@ -6027,6 +6055,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "shadow-duel",
+   "title": "Shadow Duel: 2D Fighting Skill Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "shape-lab-3d",
    "title": "Shape Lab 3D",
    "category": "puzzle",
@@ -6694,6 +6736,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "summer-rider-3d",
+   "title": "Summer Rider 3D: Arcade Surfing Game",
+   "category": "arcade",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -7548,6 +7604,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-14T11:12:41+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "volleylat-3d-volleyball-online",
+   "title": "Volleylat: 3D Volleyball Online",
+   "category": "sports",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"

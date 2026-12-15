@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 44,
+  "action": 45,
   "puzzle": 202,
   "shooting": 30,
   "two-player": 14,
-  "sports": 30,
-  "arcade": 195,
+  "sports": 31,
+  "arcade": 198,
   "racing": 21,
   "strategy": 13,
-  "all": 546
+  "all": 551
  },
  "games": [
   {
@@ -10073,6 +10073,96 @@
     "en": "Wasteland Gas Station: First-Person Zombie Survival",
     "ar": "Wasteland Gas Station: First-Person Zombie Survival",
     "fr": "Wasteland Gas Station: First-Person Zombie Survival"
+   }
+  },
+  {
+   "slug": "geometry-vibes-2-online",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Geometry Vibes 2 Online: an arrow with twenty levels",
+    "ar": "Geometry Vibes 2 Online: سهم هندسي بعشرين مستوى",
+    "fr": "Geometry Vibes 2 Online : une flèche en vingt niveaux"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Geometry Vibes 2 Online",
+    "ar": "Geometry Vibes 2 Online",
+    "fr": "Geometry Vibes 2 Online"
+   }
+  },
+  {
+   "slug": "geometry-vibes-3d",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Geometry Vibes 3D: the arrow game in three dimensions",
+    "ar": "Geometry Vibes 3D: السهم الهندسي في ثلاثة أبعاد",
+    "fr": "Geometry Vibes 3D : le jeu de flèche en trois dimensions"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Geometry Vibes 3D: Rhythm-Based Skill Game",
+    "ar": "Geometry Vibes 3D: Rhythm-Based Skill Game",
+    "fr": "Geometry Vibes 3D: Rhythm-Based Skill Game"
+   }
+  },
+  {
+   "slug": "shadow-duel",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Shadow Duel: a samurai duel in ink and moonlight",
+    "ar": "Shadow Duel: مبارزة ساموراي بالحبر وضوء القمر",
+    "fr": "Shadow Duel : un duel de samouraïs à l'encre et au clair de lune"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Shadow Duel: 2D Fighting Skill Game",
+    "ar": "Shadow Duel: 2D Fighting Skill Game",
+    "fr": "Shadow Duel: 2D Fighting Skill Game"
+   }
+  },
+  {
+   "slug": "summer-rider-3d",
+   "cat": "arcade",
+   "label": null,
+   "title": {
+    "en": "Summer Rider 3D: endless sliding on water",
+    "ar": "Summer Rider 3D: انزلاق على الماء بلا نهاية",
+    "fr": "Summer Rider 3D : glisser sans fin sur l'eau"
+   },
+   "listed_in": [
+    "arcade"
+   ],
+   "name": {
+    "en": "Summer Rider 3D: Arcade Surfing Game",
+    "ar": "Summer Rider 3D: Arcade Surfing Game",
+    "fr": "Summer Rider 3D: Arcade Surfing Game"
+   }
+  },
+  {
+   "slug": "volleylat-3d-volleyball-online",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Volleylat: 3D volleyball on the net",
+    "ar": "Volleylat: كرة طائرة ثلاثية الأبعاد على الشبكة",
+    "fr": "Volleylat : volley 3D au filet"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Volleylat: 3D Volleyball Online",
+    "ar": "Volleylat: 3D Volleyball Online",
+    "fr": "Volleylat: 3D Volleyball Online"
    }
   }
  ]

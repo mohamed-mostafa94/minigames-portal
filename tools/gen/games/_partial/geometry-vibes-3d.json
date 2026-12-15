@@ -1,0 +1,452 @@
+{
+ "slug": "geometry-vibes-3d",
+ "name": "Geometry Vibes 3D: Rhythm-Based Skill Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "arcade",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/geometry-vibes-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/geometry-vibes-3d-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/geometry-vibes-3d-240.webp",
+  "120": "/assets/icons/v2/geometry-vibes-3d-120.webp"
+ },
+ "lede": {
+  "ar": "Geometry Vibes 3D تنقل لعبة السهم الهندسية إلى عالم ثلاثي الأبعاد بمستويات معادة التصميم: 3 نجوم في كل مستوى و90 نجمة إجمالًا، وثلاث درجات صعوبة، ومتجر للأشكال والآثار، ولوحة صدارة لطور Endless. واجهتها بالعربية، وفيها لاعبان محليًا فقط.",
+  "en": "Geometry Vibes 3D moves the arrow game into three dimensions with redesigned levels: three stars per level and ninety in all, three difficulties, a market for skins and trails, and a leaderboard for Endless mode. The interface is in Arabic, and the multiplayer here is local only.",
+  "fr": "Geometry Vibes 3D transporte le jeu de flèche en trois dimensions avec des niveaux redessinés : trois étoiles par niveau et quatre-vingt-dix au total, trois difficultés, un marché pour les apparences et les traînées, et un classement pour le mode Endless. L'interface est en arabe, et le multijoueur ici est local uniquement."
+ },
+ "controls": {
+  "ar": [
+   "اللاعب الأول: W أو النقر الأيسر أو Space",
+   "اللاعب الثاني في وضع اللاعبين: السهم الأعلى",
+   "على الهاتف: انقر في أي مكان على الشاشة للقفز، والتحكم اللمسي مدعوم بالكامل",
+   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "First player: W, the left click or Space",
+   "Second player in the two player mode: the up arrow",
+   "On a phone: tap anywhere on the screen to jump, and touch controls are fully supported",
+   "Publisher's list, and we did not try these keys"
+  ],
+  "fr": [
+   "Premier joueur : W, le clic gauche ou Space",
+   "Second joueur en mode deux joueurs : la flèche haut",
+   "Sur téléphone : toucher n'importe où sur l'écran pour sauter, et le tactile est pleinement pris en charge",
+   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Geometry Vibes 3D: السهم الهندسي في ثلاثة أبعاد",
+   "description": "لعبة أركيد ثلاثية الأبعاد: 3 نجوم في كل مستوى و90 نجمة، ودرجات Rookie وPro وExpert، ومتجر للأشكال، ولوحة صدارة، ولاعبان محليًا. واجهتها بالعربية."
+  },
+  "en": {
+   "title": "Geometry Vibes 3D: the arrow game in three dimensions",
+   "description": "A 3D arcade timing game: 3 stars per level and 90 in all, Rookie Pro and Expert difficulties, a star market, and two players on one device."
+  },
+  "fr": {
+   "title": "Geometry Vibes 3D : le jeu de flèche en trois dimensions",
+   "description": "Un jeu d'arcade 3D de timing : 3 étoiles par niveau et 90 au total, difficultés Rookie Pro et Expert, marché aux étoiles, deux joueurs en local."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Geometry Vibes 3D",
+    "p": [
+     "Geometry Vibes 3D إصدار ثلاثي الأبعاد من لعبة السهم الهندسية: المستويات أُعيد تصميمها بالكامل، والإحساس البصري تغيّر، لكن الأساس واحد، وهو ردّ الفعل والإيقاع.",
+     "وتصنّفها بيانات الناشر ضمن الأركيد واللاعبين الاثنين وثلاثية الأبعاد، ووسمها الأساسي التخصيص."
+    ]
+   },
+   {
+    "h2": "ماذا يغيّر البعد الثالث",
+    "p": [
+     "النسخة الأصلية كانت مسطّحة، وهذه النسخة تبني المستويات في ثلاثة أبعاد. والناشر يصف النتيجة بأنها رفع لمهارة ردّ الفعل والإيقاع إلى أبعاد جديدة.",
+     "ولا يشرح كيف يغيّر البعد الثالث المسافات أو التوقيت، فلا نخترع تفاصيل عن ذلك."
+    ]
+   },
+   {
+    "h2": "النجوم",
+    "p": [
+     "في الطور الكلاسيكي 3 نجوم في كل مستوى، ومجموعها 90 نجمة في كل المستويات والصعوبات، أي 30 نجمة لكل درجة صعوبة.",
+     "والنجوم ليست شعارًا فقط: الناشر يجعلها عملة تُفتح بها عناصر في المتجر.",
+     "ومن يريد كل النجوم فعليه أن يعيد المستوى ثلاث مرات بثلاث درجات صعوبة، وهذه هي حلقة اللعب الحقيقية."
+    ]
+   },
+   {
+    "h2": "النجوم كعملة",
+    "p": [
+     "النجوم تُجمع من اللعب وتُصرف في المتجر، وهذا يجعل الإتقان نفسه هو ما يفتح المظهر.",
+     "ولا يوجد في اللعبة شراء حقيقي بحسب حقل المشتريات، فكل عنصر في المتجر خلف عدد من النجوم لا خلف دفع."
+    ]
+   },
+   {
+    "h2": "ثلاث درجات صعوبة",
+    "p": [
+     "الطور الكلاسيكي فيه ثلاثة إعدادات: Rookie وPro وExpert، وهي موجّهة للمبتدئ والمتمرس معًا.",
+     "وثلاث درجات مع 30 نجمة لكل درجة يعني أن إتمام المستوى مرة واحدة لا يكفي لجمع كل النجوم."
+    ]
+   },
+   {
+    "h2": "طور Endless ولوحة الصدارة",
+    "p": [
+     "في طور Endless تنافس اللوحة العالمية، أي أن المقارنة هنا بالأرقام لا بالمواجهة المباشرة.",
+     "ولهذا لا تحتاج اللعبة لعبًا على الشبكة حتى تكون تنافسية: اللوحة تكفي، والمواجهة المباشرة تبقى محلية."
+    ]
+   },
+   {
+    "h2": "المتجر والتخصيص",
+    "p": [
+     "في المتجر تُصرف النجوم على شكل سهم خاص، أو على أشكال وآثار ثلاثية الأبعاد.",
+     "ولا يذكر الناشر أثمان هذه العناصر، فلا نضع أرقامًا لم نقرأها."
+    ]
+   },
+   {
+    "h2": "لاعبان ولوحة صدارة",
+    "p": [
+     "اللعب الجماعي في هذا الإصدار محلي فقط: لاعبان على جهاز واحد، بمفتاحين منفصلين.",
+     "والناشر يقول صريحًا إنه لا يوجد لعب على الشبكة، وأن المنافسة العالمية موجودة في لوحة صدارة طور Endless."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "اللاعب الأول: W أو النقر الأيسر أو Space. واللاعب الثاني: السهم الأعلى.",
+     "وعلى الهاتف تنقر في أي مكان على الشاشة للقفز. ولم نجرّب أي مفتاح."
+    ]
+   },
+   {
+    "h2": "اللغة العربية",
+    "p": [
+     "تدعم اللعبة ثماني لغات، ومنها العربية (ar-EG)، والإنجليزية والألمانية والإسبانية والبولندية والبرتغالية والروسية والتركية.",
+     "وهذه ميزة عملية تستحق الذكر: واجهة اللعبة نفسها متاحة بالعربية، لا الصفحة التي تقرأها فقط، فالقوائم والتعليمات تظهر بلغة القارئ."
+    ]
+   },
+   {
+    "h2": "الهاتف والمشتريات",
+    "p": [
+     "الناشر يعلّم اللعبة جاهزة لأندرويد ولآي أو إس وللحاسوب، ويذكر أنها محسّنة للموبايل بتحكم لمسي سلس.",
+     "واتجاه الشاشة أفقي فقط، واللعبة بلا مشتريات داخل اللعبة، فكل ما في المتجر يُفتح بالنجوم."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "ابدأ بدرجة Rookie واجمع نجومها الثلاثين قبل أن تنتقل إلى Pro، فالنجوم هي عملة المتجر.",
+     "ولا تحاول جمع النجوم الثلاثة في محاولة واحدة: بعضها يحتاج مسارًا مختلفًا عن مسار النجاة.",
+     "وفي طور Endless لا تنافس اللوحة في أول محاولة، فالسرعة تتزايد وحدها وأنت تحتاج أن تتعلم الإيقاع أولًا.",
+     "وفي وضع اللاعبين، اتفقا على المفتاحين قبل البداية، فمفتاح واحد لكل لاعب يعني أن الالتباس يكلّفكما المحاولة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألعاب التوقيت السريعة، ومن يريد جمع النجوم على مهل في ثلاث درجات صعوبة.",
+     "ولا تناسب من يريد لعبًا جماعيًا على الشبكة، فالناشر يقول صريحًا إن الجماعي هنا محلي فقط.",
+     "ومن يريد منافسة مباشرة فليجلس مع صديقه على جهاز واحد، فالناشر جعل المواجهة محلية بالكامل."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: النجوم التسعون، ودرجات الصعوبة الثلاث، والمتجر، ولوحة الصدارة، واللاعبين المحليين، واللغات الثماني.",
+     "ولا نكتب أننا جرّبنا مستوى ولا جمعنا نجمة، ولا أن أي مفتاح عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Geometry Vibes 3D is",
+    "p": [
+     "Geometry Vibes 3D is a three dimensional release of the arrow game: the levels are redesigned completely and the look changes, but the base is the same, which is reaction and rhythm.",
+     "The publisher files it under arcade, two players and 3D, and its main tag is customisation."
+    ]
+   },
+   {
+    "h2": "What the third dimension changes",
+    "p": [
+     "The original was flat, and this release builds the levels in three dimensions. The publisher describes the result as lifting the skill of reaction and rhythm into new dimensions.",
+     "It does not explain how the third dimension changes the distances or the timing, so we do not invent details about it."
+    ]
+   },
+   {
+    "h2": "The stars",
+    "p": [
+     "The classic mode gives three stars per level, and they add up to ninety across all levels and difficulties, which is thirty stars for each difficulty.",
+     "The stars are not just a badge: the publisher makes them the currency that opens items in the market.",
+     "Anyone who wants every star has to play a level three times on three difficulties, and that is the real loop of the game."
+    ]
+   },
+   {
+    "h2": "Stars as currency",
+    "p": [
+     "Stars are collected in play and spent in the market, which makes mastery itself the thing that opens the look.",
+     "There is no real money purchase in the game according to the purchases field, so every item in the market sits behind a number of stars rather than a payment."
+    ]
+   },
+   {
+    "h2": "Three difficulties",
+    "p": [
+     "The classic mode has three settings: Rookie, Pro and Expert, aimed at the beginner and the practised player alike.",
+     "Three difficulties with thirty stars each means finishing a level once is not enough to collect them all."
+    ]
+   },
+   {
+    "h2": "Endless mode and the leaderboard",
+    "p": [
+     "In Endless mode you compete on the global board, so the comparison here is by numbers rather than face to face.",
+     "That is why the game does not need online play to be competitive: the board is enough, and direct competition stays local."
+    ]
+   },
+   {
+    "h2": "The market and customisation",
+    "p": [
+     "In the market, stars buy a special arrow skin, or three dimensional skins and trails.",
+     "The publisher gives no prices for these items, so we put no numbers we did not read."
+    ]
+   },
+   {
+    "h2": "Two players and a leaderboard",
+    "p": [
+     "Multiplayer in this release is local only: two players on one device with two separate keys.",
+     "The publisher says plainly that there is no online play, and that the global competition lives on the Endless mode leaderboard."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "First player: W, the left click or Space. Second player: the up arrow.",
+     "On a phone you tap anywhere on the screen to jump. We did not try any key."
+    ]
+   },
+   {
+    "h2": "The Arabic interface",
+    "p": [
+     "The game supports eight languages, including Arabic (ar-EG), English, German, Spanish, Polish, Portuguese, Russian and Turkish.",
+     "Worth stating plainly: the game's own interface is available in Arabic, not only the page you are reading, so the menus and instructions appear in the reader's language."
+    ]
+   },
+   {
+    "h2": "Phone and purchases",
+    "p": [
+     "The publisher marks the game ready for Android, iOS and desktop, and says it is optimised for mobile with smooth touch controls.",
+     "The screen is landscape only, and there are no in-game purchases, so everything in the market opens with stars."
+    ]
+   },
+   {
+    "h2": "Tips for a beginner",
+    "p": [
+     "Start on Rookie and collect its thirty stars before moving to Pro, because the stars are the market currency.",
+     "Do not try for all three stars in one attempt: some of them need a different route from the route that merely survives.",
+     "In Endless mode do not fight the board on your first try, because the speed rises on its own and you need the rhythm first."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes fast timing games, and anyone who wants to collect stars at their own pace across three difficulties.",
+     "It does not suit someone who wants to play with others online, because the publisher says plainly that multiplayer here is local only."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We did not play this game, so everything here comes from the publisher's description, its control list and the store data: the ninety stars, the three difficulties, the market, the leaderboard, the two local players and the eight languages.",
+     "We do not write that we tried a level or collected a star, nor that any key worked."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Geometry Vibes 3D",
+    "p": [
+     "Geometry Vibes 3D est une version en trois dimensions du jeu de flèche : les niveaux sont entièrement redessinés et l'allure change, mais la base reste la même, la réaction et le rythme.",
+     "L'éditeur le classe en arcade, deux joueurs et 3D, et son étiquette principale est la personnalisation."
+    ]
+   },
+   {
+    "h2": "Ce que change la troisième dimension",
+    "p": [
+     "L'original était plat, et cette version construit les niveaux en trois dimensions. L'éditeur décrit le résultat comme une élévation de la réaction et du rythme vers de nouvelles dimensions.",
+     "Il n'explique pas comment la troisième dimension change les distances ou le timing, donc nous n'inventons pas de détails là dessus."
+    ]
+   },
+   {
+    "h2": "Les étoiles",
+    "p": [
+     "Le mode classique donne trois étoiles par niveau, et elles font quatre-vingt-dix au total sur tous les niveaux et difficultés, soit trente étoiles par difficulté.",
+     "Les étoiles ne sont pas qu'un insigne : l'éditeur en fait la monnaie qui ouvre les éléments du marché.",
+     "Qui veut toutes les étoiles doit rejouer un niveau trois fois sur trois difficultés, et c'est là la vraie boucle du jeu."
+    ]
+   },
+   {
+    "h2": "Les étoiles comme monnaie",
+    "p": [
+     "Les étoiles se ramassent en jouant et se dépensent au marché, ce qui fait de la maîtrise elle même ce qui ouvre l'apparence.",
+     "Il n'y a pas d'achat en argent réel dans le jeu selon le champ des achats, donc chaque élément du marché tient derrière un nombre d'étoiles et non derrière un paiement."
+    ]
+   },
+   {
+    "h2": "Trois difficultés",
+    "p": [
+     "Le mode classique a trois réglages : Rookie, Pro et Expert, destinés au débutant comme au joueur aguerri.",
+     "Trois difficultés avec trente étoiles chacune veut dire que finir un niveau une fois ne suffit pas à tout récolter."
+    ]
+   },
+   {
+    "h2": "Le mode Endless et le classement",
+    "p": [
+     "En mode Endless, vous rivalisez sur le tableau mondial, donc la comparaison se fait par les chiffres et non face à face.",
+     "C'est pourquoi le jeu n'a pas besoin de jeu en ligne pour être compétitif : le tableau suffit, et la confrontation directe reste locale."
+    ]
+   },
+   {
+    "h2": "Le marché et la personnalisation",
+    "p": [
+     "Au marché, les étoiles achètent une apparence de flèche spéciale, ou des apparences et des traînées en trois dimensions.",
+     "L'éditeur ne donne aucun prix pour ces éléments, donc nous n'écrivons aucun chiffre que nous n'avons pas lu."
+    ]
+   },
+   {
+    "h2": "Deux joueurs et un classement",
+    "p": [
+     "Le multijoueur de cette version est local uniquement : deux joueurs sur un appareil avec deux touches séparées.",
+     "L'éditeur dit clairement qu'il n'y a pas de jeu en ligne, et que la compétition mondiale se trouve dans le classement du mode Endless."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Premier joueur : W, le clic gauche ou Space. Second joueur : la flèche haut.",
+     "Sur téléphone, on touche n'importe où sur l'écran pour sauter. Nous n'avons essayé aucune touche."
+    ]
+   },
+   {
+    "h2": "L'interface en arabe",
+    "p": [
+     "Le jeu prend en charge huit langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le polonais, le portugais, le russe et le turc.",
+     "À dire clairement : l'interface du jeu elle même est disponible en arabe, et pas seulement la page que vous lisez, donc les menus et les consignes s'affichent dans la langue du lecteur."
+    ]
+   },
+   {
+    "h2": "Téléphone et achats",
+    "p": [
+     "L'éditeur annonce le jeu prêt pour Android, iOS et ordinateur, et le dit optimisé pour le mobile avec des commandes tactiles fluides.",
+     "L'écran est en paysage uniquement, et il n'y a pas d'achats intégrés, donc tout ce qui est au marché s'ouvre avec des étoiles."
+    ]
+   },
+   {
+    "h2": "Conseils pour débuter",
+    "p": [
+     "Commencez en Rookie et récoltez ses trente étoiles avant de passer en Pro, car les étoiles sont la monnaie du marché.",
+     "N'essayez pas les trois étoiles en une seule tentative : certaines demandent un trajet différent de celui qui survit simplement.",
+     "En mode Endless, ne combattez pas le tableau dès le premier essai, car la vitesse monte seule et il faut d'abord le rythme."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime les jeux de timing rapides, et à qui veut récolter des étoiles à son rythme sur trois difficultés.",
+     "Il ne convient pas à qui veut jouer en ligne avec d'autres, car l'éditeur dit clairement que le multijoueur ici est local uniquement."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin, soit les quatre-vingt-dix étoiles, les trois difficultés, le marché, le classement, les deux joueurs locaux et les huit langues.",
+     "Nous n'écrivons pas que nous avons essayé un niveau ou récolté une étoile, ni qu'une touche a fonctionné."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Geometry Vibes 3D مجانية؟",
+    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "نعم، العربية (ar-EG) ضمن ثماني لغات يعلنها الناشر، والواجهة نفسها متاحة بها."
+   ],
+   [
+    "كم نجمة في اللعبة؟",
+    "90 نجمة: 3 في كل مستوى، و30 لكل درجة صعوبة."
+   ],
+   [
+    "ما درجات الصعوبة؟",
+    "Rookie وPro وExpert في الطور الكلاسيكي."
+   ],
+   [
+    "هل فيها لعب على الشبكة؟",
+    "لا، الجماعي محلي للاعبين اثنين، والمنافسة العالمية في لوحة صدارة طور Endless."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "نعم، معروضة لأندرويد ولآي أو إس، والنقر في أي مكان يقفز، واتجاه الشاشة أفقي."
+   ]
+  ],
+  "en": [
+   [
+    "Is Geometry Vibes 3D free?",
+    "It plays in the browser, and the publisher states there are no in-game purchases."
+   ],
+   [
+    "Does it support Arabic?",
+    "Yes, Arabic (ar-EG) is one of eight languages, and the interface itself is available in it."
+   ],
+   [
+    "How many stars are there?",
+    "90: three per level, and thirty for each difficulty."
+   ],
+   [
+    "What are the difficulties?",
+    "Rookie, Pro and Expert in the classic mode."
+   ],
+   [
+    "Is there online play?",
+    "No, multiplayer is local for two players, and the global competition is the Endless mode leaderboard."
+   ],
+   [
+    "Does it work on a phone?",
+    "Yes, it is listed for Android and iOS, a tap anywhere jumps, and the screen is landscape."
+   ]
+  ],
+  "fr": [
+   [
+    "Geometry Vibes 3D est-il gratuit ?",
+    "Il se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+   ],
+   [
+    "Prend-il en charge l'arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des huit langues, et l'interface elle même est disponible dans cette langue."
+   ],
+   [
+    "Combien y a-t-il d'étoiles ?",
+    "90 : trois par niveau, et trente pour chaque difficulté."
+   ],
+   [
+    "Quelles sont les difficultés ?",
+    "Rookie, Pro et Expert dans le mode classique."
+   ],
+   [
+    "Y a-t-il du jeu en ligne ?",
+    "Non, le multijoueur est local à deux, et la compétition mondiale est le classement du mode Endless."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "Oui, il est annoncé pour Android et iOS, un toucher n'importe où fait sauter, et l'écran est en paysage."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
