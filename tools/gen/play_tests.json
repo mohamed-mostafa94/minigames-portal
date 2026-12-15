@@ -1,0 +1,55 @@
+{
+ "_note": "Play-test records. Main, 15 Dec 2026: a page may only leave noindex after a record here says the game plays. Every entry names the date, where it was tested, what the tester did and what the screen showed. A slug with no record here has not been tested; it is not evidence that the game works.",
+ "method": "Real Chrome through the cloud browser (config-h, no saved cookies). Open https://boxgames.online/game/<slug>/, click Play now, click GamePix's OK, PLAY NOW, wait for the game's own frame. Then click, press a key and drag inside the game's own frame with pointerdown/mousedown/keydown counters installed there, and read the screen after each. A game that fails here is opened on the publisher's embed https://play.gamepix.com/<slug>/embed in a second tab before it is called broken.",
+ "results_legend": {
+  "plays": "the game reached a playable screen and reacted to a click, key or drag",
+  "loader-stuck": "the loader ran and never reached a playable screen",
+  "error": "an error or blocked screen was shown",
+  "no-input": "a playable-looking screen rendered but no click, key or drag changed it",
+  "ad-gated": "the game's own frame loaded but stayed behind a pre-roll ad that never played, so no playable screen could be reached; not evidence that the game is broken"
+ },
+ "tests": {
+  "bolts-and-nuts": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Reached the game's own frame with a plank and a screw and the hint TOUCH TO REMOVE SCREWS. A drag from the screw removed it: the plank showed the empty hole, a screw appeared at the cursor and the hint changed to TOUCH TO PLACE SCREWS. Input counters inside the game frame counted 2 pointerdown, 2 mousedown, 21 mousemove and 1 keydown. The 13 Dec note (four clicks did nothing) was a click-only reading; the game takes a drag."
+  },
+  "fish-evolution1": {
+   "date": "2026-12-15",
+   "result": "loader-stuck",
+   "where": "site player and publisher embed",
+   "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled models 2/6 84% -> player 5/6 88% -> models 2/6 91% -> images 1/6 74% -> misc 6/6 27% over about two and a half minutes and never reached a play screen. The publisher's embed in a separate tab did the same (sounds 3/6 30% -> images 1/6 33% -> player 5/6 37%) over about two minutes. No input surface exists because no game screen is drawn. Held noindex the same day."
+  },
+  "hexa-stack-sort": {
+   "date": "2026-12-15",
+   "result": "loader-stuck",
+   "where": "site player and publisher embed",
+   "evidence": "Site player: after Play now and GamePix's OK, PLAY NOW the loader cycled sounds 3/6 76% -> scenes 4/6 99% -> images 1/6 68% -> misc 6/6 39% over about two and a half minutes and never reached a play screen. GamePix's own embed https://play.gamepix.com/hexa-stack-sort/embed in a separate tab did the same: 60 seconds after OK, PLAY NOW it showed Loading misc (6/6) 77%. No input surface exists because no game screen is drawn."
+  },
+  "noob-baby-vs-pro-baby": {
+   "date": "2026-12-15",
+   "result": "ad-gated",
+   "where": "site player",
+   "evidence": "Clicked Play now; the site player loaded the publisher's own GameMonetize build (html5.gamemonetize.co/psbr7c96rvmka7nkz8uhzd0b6oltwoyr) in its frame. A visible 770x434 canvas with the right document title existed, but the screen stayed black for about two minutes. Inside that frame an IMA ad bridge held three video elements all at readyState 0 with an empty currentSrc, so a pre-roll ad never played and the game stayed behind it. Not called broken: the block is an ad that could not load in the test environment."
+  },
+  "noob-vs-bacon-jumping": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame drew its character-select screen: two character portraits side by side, a player 1 panel and a player 2 panel, and the game's More Games logo. The game had started and was drawing its own interface, not a loader."
+  },
+  "pro-obunga-vs-noob-and-hacker": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Clicked Play now and waited about 75 seconds. The game's own frame showed a gameplay scene: two characters standing on wooden carts with wheels, a white arrow between them and a scrolling background. The game had started and was drawing a play scene, not a loader."
+  },
+  "room-sort-floor-plan": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player",
+   "evidence": "Clicked Play now, then GamePix's OK, PLAY NOW. A 12.8MB loader moved 81% -> 87% and finished after about two and a half minutes. The game then drew Stage 1: a coin counter, a floor-plan grid, a Start button and three room tiles labelled Canteen, Bedroom and Toilet. Playable screen reached."
+  }
+ }
+}
