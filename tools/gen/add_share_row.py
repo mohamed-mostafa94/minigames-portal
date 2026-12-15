@@ -47,7 +47,7 @@ CSS = """<style data-fx="share">.gse-wrap{margin:10px auto 2px;width:min(calc(10
 .gse button[aria-expanded="true"]{border-color:var(--acc)}
 .gse-wrap .gse-panel,.gse-wrap .gse-qrp{display:flex;flex-direction:column;gap:6px;margin-top:8px}
 .gse-wrap .gse-panel[hidden],.gse-wrap .gse-qrp[hidden]{display:none}
-.gse-wrap textarea{width:100%;box-sizing:border-box;min-height:96px;height:96px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font:12px/1.5 ui-monospace,Menlo,monospace;direction:ltr;text-align:left;resize:vertical}
+.gse-wrap textarea{width:100%;box-sizing:border-box;min-height:96px;height:96px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.5;direction:ltr;text-align:left;resize:vertical}
 .gse-wrap .gse-hint{color:var(--mut);font-size:12px;margin:0}
 .gse-wrap .gse-qrp svg{width:132px;height:132px;display:block}</style>"""
 
@@ -60,7 +60,7 @@ ROW = """{start}
 <a href="https://t.me/share/url?url={enc_url}&amp;text={enc_name}" target="_blank" rel="noopener">{tg}</a>
 <button type="button" class="gse-copy" data-copied="{copied}" onclick="var u='{url}';try{{navigator.clipboard.writeText(u)}}catch(e){{}};var o=this.textContent;this.textContent=this.dataset.copied;setTimeout(function(){{}},0)">{copy}</button>
 <button type="button" class="gse-qr-b" aria-expanded="false" onclick="var p=this.closest('.gse-wrap').querySelector('.gse-qrp');var h=p.hasAttribute('hidden');if(h)p.removeAttribute('hidden');else p.setAttribute('hidden','');this.setAttribute('aria-expanded',h)">{qr}</button>
-<button type="button" class="gse-emb" aria-expanded="false" onclick="var p=this.closest('.gse-wrap').querySelector('.gse-panel');var h=p.hasAttribute('hidden');if(h)p.removeAttribute('hidden');else p.setAttribute('hidden','');this.setAttribute('aria-expanded',h)">{embed}</button>
+<button type="button" class="gse-emb" aria-expanded="false" onclick="var p=this.closest('.gse-wrap').querySelector('.gse-panel');var h=p.hasAttribute('hidden');if(h){{p.removeAttribute('hidden');var t=p.querySelector('textarea');if(t){{t.style.height='auto';t.style.height=(t.scrollHeight+2)+'px';}}}}else p.setAttribute('hidden','');this.setAttribute('aria-expanded',h)">{embed}</button>
 </div>
 <div class="gse-panel" hidden><textarea readonly spellcheck="false" aria-label="{embed}">{code}</textarea><p class="gse-hint">{hint}</p></div>
 <div class="gse-qrp" hidden>{qrsvg}<p class="gse-hint">{qr_hint}</p></div>
