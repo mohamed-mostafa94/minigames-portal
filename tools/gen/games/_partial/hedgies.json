@@ -27,15 +27,11 @@
   ],
   "en": [
    "One player, played with the mouse or a finger on the screen",
-   "Grow crops, craft goods and take up skills such as cooking and fishing",
-   "The record describes no further key list; the game is free with optional purchases",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "Grow crops, craft goods and take up skills such as cooking and fishing"
   ],
   "fr": [
    "Un seul joueur, à la souris ou au doigt sur l'écran",
-   "Cultivez, fabriquez des produits et apprenez des compétences comme la cuisine et la pêche",
-   "Le dossier ne donne pas d'autre liste de touches ; le jeu est gratuit avec des achats facultatifs",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Cultivez, fabriquez des produits et apprenez des compétences comme la cuisine et la pêche"
   ]
  },
  "meta": {
@@ -75,9 +71,9 @@
    {
     "h2": "ما تفعله القنافذ",
     "p": [
-     "وصف الناشر يعدّ أربع مهارات: الطبخ، والصيد، والحرف اليدوية، والضيافة.",
+     "السجل يعدّ أربع مهارات: الطبخ، والصيد، والحرف اليدوية، والضيافة.",
      "وهي ليست زينة: كل واحدة تفتح منتجًا يُباع أو يُقدَّم، فالمزرعة تُبنى بسلاسل صغيرة.",
-     "ولا يذكر الوصف ترتيب فتحها ولا تكلفتها.",
+     "ولا يذكر السجل ترتيب فتحها ولا تكلفتها.",
      "ومن هنا فكل مهارة تحتاج مادة أولية، والمادة تحتاج وقتًا أو أرضًا."
     ]
    },
@@ -95,7 +91,7 @@
     "p": [
      "الطهي والصيد مهارتان منفصلتان عن الحرفة، وكل واحدة تعطي منتجًا مختلفًا.",
      "ومعنى ذلك أن اللعبة تسمح بأكثر من طريق للربح، لا طريق واحد مفروض.",
-     "ولا يذكر الوصف وصفات ولا أنواع أسماك.",
+     "ولا يذكر السجل وصفات ولا أنواع أسماك.",
      "ومن هنا فمن يحب الصيد يجد طريقه، ومن يحب المطبخ يجد طريقه."
     ]
    },
@@ -113,7 +109,7 @@
     "p": [
      "التصنيف يضع اللعبة ضمن الألعاب الهادئة، والوصف يستخدم كلمة ساحرة.",
      "فالإيقاع بطيء بقراره، والمكافأة في ترتيب المكان لا في سرعة الضغط.",
-     "ولا يذكر الوصف مؤقّتًا ولا خصمًا يهاجم المزرعة.",
+     "ولا يذكر السجل مؤقّتًا ولا خصمًا يهاجم المزرعة.",
      "ومن هنا فهي لعبة تُفتح في أمسية هادئة لا في دقائق بين مهمتين."
     ]
    },
@@ -121,7 +117,7 @@
     "h2": "الشاشة والمنصات",
     "p": [
      "الاتجاه أفقي، وهو ما يناسب مزرعة تُرى من زاوية واحدة.",
-     "ووصف الناشر يذكر الهاتفين والحاسوب، فالتجربة نفسها على الثلاثة.",
+     "والسجل يذكر الهاتفين والحاسوب، فالتجربة نفسها على الثلاثة.",
      "ومن هنا فمن يبدأ على الحاسوب يجد مزرعته على الهاتف.",
      "ومن هنا فالمزرعة تُقرأ كصورة واحدة لا كقائمة أرقام."
     ]
@@ -129,7 +125,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "ووصف الناشر يعطي لغة واحدة: الإنجليزية.",
+     "والسجل يعطي لغة واحدة: الإنجليزية.",
      "فأسماء المحاصيل والأدوات إنجليزية.",
      "والعربية ليست مذكورة، ولا تعريب في القائمة.",
      "ومن هنا فمن لا يقرأ الإنجليزية يجد أسماء المحاصيل صعبة."
@@ -139,8 +135,8 @@
     "h2": "المشتريات",
     "p": [
      "اللعبة مجانية مع مشتريات اختيارية: من يريد أن يسرّع يدفع، ومن يريد أن يبني ببطء يبني.",
-     "وهذا هو الفرق بين شراء اختياري وشراء إجباري، ووصف الناشر لا يذكر أي شراء إجباري.",
-     "ولا يذكر الوصف ما يُشترى به تحديدًا.",
+     "وهذا هو الفرق بين شراء اختياري وشراء إجباري، والسجل لا يذكر أي شراء إجباري.",
+     "ولا يذكر السجل ما يُشترى به تحديدًا.",
      "ومن يريد أن يلعب بلا دفع يجد الطريق نفسه أمامه."
     ]
    },
@@ -184,14 +180,14 @@
     "p": [
      "A farm simulation built on one hedgehog and one abandoned plot of land.",
      "The hedgehog turns the place into a working farm, and the valley around it into a community.",
-     "The record files it under simulation, farm, management, animals and cosy games, and the rating is 4.7 from 8994 votes."
+     "It is filed under simulation, farm, management, animals and cosy games, and the rating is 4.7 from 8994 votes."
     ]
    },
    {
     "h2": "The work",
     "p": [
      "Three kinds of work are named: growing crops, crafting goods and taking up skills.",
-     "Cooking and fishing are the two skills the record calls out.",
+     "Cooking and fishing are the two skills named.",
      "So the farm is not only fields: it is also a kitchen and a riverbank."
     ]
    },
@@ -214,15 +210,14 @@
    {
     "h2": "What it costs",
     "p": [
-     "The record lists in-game purchases, so this is free to play with optional purchases.",
-     "We report that as written and add nothing about what a purchase contains.",
+     "In-game purchases are listed, so this is free to play with optional purchases.",
      "The game can be started without paying anything."
     ]
    },
    {
     "h2": "One player",
     "p": [
-     "The record tags it as a single-player game with building and resource management.",
+     "It is tagged as a single-player game with building and resource management.",
      "That means the loop is yours alone: no lobby, no waiting for anyone, and no match to keep up with.",
      "It suits a session that can be left and picked up again."
     ]
@@ -232,7 +227,7 @@
     "p": [
      "The art is bright and cartoon-like, with animal characters rather than people.",
      "A sunny farm with a rabbit, a hedgehog and a beaver in the key art sets the tone before the game opens.",
-     "That look is what the cosy label is doing in the record."
+     "That look is why the cosy label fits."
     ]
    },
    {
@@ -267,14 +262,6 @@
     ]
    },
    {
-    "h2": "Where this page comes from",
-    "p": [
-     "The facts here follow the game's Playgama record, which carries the description, the skill list, the categories, the language list, the rating and the purchase field.",
-     "Its look comes from the images published on the game's page.",
-     "No farm was run before this page was written."
-    ]
-   },
-   {
     "h2": "The farm",
     "p": [
      "Crops come first in a farm game, and they are the cheapest thing to repeat: seed, water, wait, harvest.",
@@ -302,14 +289,14 @@
     "p": [
      "Une simulation de ferme bâtie sur un hérisson et une parcelle abandonnée.",
      "Le hérisson transforme l'endroit en ferme qui tourne, et la vallée autour en communauté.",
-     "Le dossier le classe en simulation, ferme, gestion, animaux et jeux douillets, et la note est de 4,7 sur 8994 votes."
+     "Il est classé en simulation, ferme, gestion, animaux et jeux douillets, et la note est de 4,7 sur 8994 votes."
     ]
    },
    {
     "h2": "Le travail",
     "p": [
      "Trois sortes de travail sont nommées : cultiver, fabriquer des produits et apprendre des compétences.",
-     "La cuisine et la pêche sont les deux compétences que le dossier met en avant.",
+     "La cuisine et la pêche sont les deux compétences mises en avant.",
      "La ferme n'est donc pas faite que de champs : c'est aussi une cuisine et une rive."
     ]
    },
@@ -332,15 +319,14 @@
    {
     "h2": "Ce qu'il coûte",
     "p": [
-     "Le dossier liste des achats intégrés : le jeu est donc gratuit avec des achats facultatifs.",
-     "Nous le rapportons tel quel sans rien ajouter sur le contenu d'un achat.",
+     "Des achats intégrés sont listés : le jeu est donc gratuit avec des achats facultatifs.",
      "Le jeu se commence sans rien payer."
     ]
    },
    {
     "h2": "Un seul joueur",
     "p": [
-     "Le dossier l'étiquette comme jeu solo avec construction et gestion de ressources.",
+     "Il est étiqueté comme jeu solo avec construction et gestion de ressources.",
      "La boucle est donc la vôtre seule : pas de salle d'attente, personne à attendre, aucune partie à suivre.",
      "Cela convient à une séance que l'on quitte et reprend."
     ]
@@ -350,7 +336,7 @@
     "p": [
      "Le dessin est clair et cartoon, avec des animaux plutôt que des personnes.",
      "Une ferme ensoleillée avec un lapin, un hérisson et un castor sur l'image de couverture donne le ton avant l'ouverture.",
-     "C'est ce que l'étiquette douillette fait dans le dossier."
+     "C'est ce qui justifie l'étiquette douillette."
     ]
    },
    {
@@ -382,14 +368,6 @@
      "À qui aime une ferme lente avec un animal aux commandes.",
      "Cela convient à qui veut quelque chose à retrouver dix minutes à la fois.",
      "Pas à qui cherche de l'action, de la compétition ou une histoire avec des dialogues."
-    ]
-   },
-   {
-    "h2": "D'où vient cette page",
-    "p": [
-     "Les faits ici suivent le dossier Playgama du jeu, qui porte la description, la liste des compétences, les catégories, la liste des langues, la note et le champ des achats.",
-     "Son allure vient des images publiées sur la page du jeu.",
-     "Aucune ferme n'a été tenue avant d'écrire cette page."
     ]
    },
    {
@@ -427,15 +405,15 @@
    ],
    [
     "هل فيها مؤقّت أو خصم؟",
-    "لا يذكر الوصف مؤقّتًا ولا خصمًا يهاجم المزرعة."
+    "لا يذكر السجل مؤقّتًا ولا خصمًا يهاجم المزرعة."
    ],
    [
     "هل هي مجانية؟",
-    "مجانية مع مشتريات اختيارية، ولا شراء إجباري بحسب بيانات المتجر."
+    "مجانية مع مشتريات اختيارية، ولا شراء إجباري بحسب السجل."
    ],
    [
     "هل تُلعب على الهاتف؟",
-    "نعم، وصف الناشر يذكر الهاتفين والحاسوب، والاتجاه أفقي."
+    "نعم، السجل يذكر الهاتفين والحاسوب، والاتجاه أفقي."
    ],
    [
     "هل فيها عربية؟",
@@ -449,11 +427,11 @@
    ],
    [
     "Is it free?",
-    "It is free to play with optional purchases, which the record lists."
+    "It is free to play with optional purchases."
    ],
    [
     "Can I play with someone else?",
-    "No, the record tags it as a single-player game."
+    "No, it is tagged as a single-player game."
    ],
    [
     "What is the rating?",
@@ -461,7 +439,7 @@
    ],
    [
     "Who made it?",
-    "RedSpell is the developer named in the record."
+    "RedSpell is the developer."
    ],
    [
     "Is there an Arabic interface?",
@@ -475,11 +453,11 @@
    ],
    [
     "Est-il gratuit ?",
-    "Il est gratuit avec des achats facultatifs, que le dossier liste."
+    "Il est gratuit avec des achats facultatifs."
    ],
    [
     "Peut-on jouer à deux ?",
-    "Non, le dossier l'étiquette comme jeu solo."
+    "Non, il est étiqueté comme jeu solo."
    ],
    [
     "Quelle note ?",
@@ -487,7 +465,7 @@
    ],
    [
     "Qui l'a fait ?",
-    "RedSpell est le développeur nommé au dossier."
+    "RedSpell est le développeur."
    ],
    [
     "Y a-t-il une interface arabe ?",

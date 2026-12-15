@@ -30,15 +30,13 @@
    "On a computer: WASD to move, Space to jump, left mouse button to hit, and the mouse to turn the camera",
    "E picks an object up, R drops it and F throws it",
    "Walk up to the elephant and press to take a new task",
-   "On a phone: an on-screen joystick, jump, attack and interact buttons, and a swipe to turn the camera",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "On a phone: an on-screen joystick, jump, attack and interact buttons, and a swipe to turn the camera"
   ],
   "fr": [
    "Sur ordinateur : WASD pour bouger, Espace pour sauter, clic gauche pour frapper, et la souris pour tourner la caméra",
    "E ramasse un objet, R le lâche et F le lance",
    "Approchez-vous de l'éléphant et appuyez pour recevoir une nouvelle tâche",
-   "Sur téléphone : joystick à l'écran, boutons de saut, d'attaque et d'interaction, et un glissement pour tourner la caméra",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Sur téléphone : joystick à l'écran, boutons de saut, d'attaque et d'interaction, et un glissement pour tourner la caméra"
   ]
  },
  "meta": {
@@ -80,7 +78,7 @@
     "p": [
      "الوصف يسمّي الزوار مزعجين، ويعطي مفتاحًا لضربهم.",
      "فاللعبة تعطي ردًّا كوميديًا على من يقف أمامك ويصوّرك.",
-     "ولا يذكر الوصف ما يحدث إن ضربت زائرًا كثيرًا، ولا عقوبة على ذلك.",
+     "ولا يذكر السجل ما يحدث إن ضربت زائرًا كثيرًا، ولا عقوبة على ذلك.",
      "ومن هنا فالزائر خصم خفيف لا عدو يُقاتل حتى النهاية."
     ]
    },
@@ -97,7 +95,7 @@
     "p": [
      "إتمام المهام يفتح قدرات جديدة، والقدرة الجديدة تفتح ما لم يكن ممكنًا.",
      "فالتقدّم هنا في الحركة نفسها: مسافة أعلى، أو وصول إلى مكان لم تصله.",
-     "ولا يذكر الوصف عدد القدرات ولا ترتيبها.",
+     "ولا يذكر السجل عدد القدرات ولا ترتيبها.",
      "ومن هنا فالمكافأة حركية، لا رقم يرتفع في قائمة."
     ]
    },
@@ -106,7 +104,7 @@
     "p": [
      "للأشياء ثلاث حركات: أخذ، وإفلات، ورمي.",
      "والرمي وحده يعني أن الغرض يمكن أن يصبح أداة لا مجرد مجموعة تُجمع.",
-     "ولا يذكر الوصف ما يُجمع ولا فائدته.",
+     "ولا يذكر السجل ما يُجمع ولا فائدته.",
      "ومن هنا فما تجمعه قد يُستخدم قبل أن يُجمع."
     ]
    },
@@ -132,7 +130,7 @@
     "h2": "الشاشة والمنصات",
     "p": [
      "الاتجاه أفقي، وهو ما يناسب حديقة تُرى على عرض الشاشة.",
-     "ووصف الناشر يذكر الهاتفين والحاسوب، فالتجربة واحدة على الثلاثة.",
+     "والسجل يذكر الهاتفين والحاسوب، فالتجربة واحدة على الثلاثة.",
      "ومن هنا فمن يبدأ على الحاسوب يكمل على الهاتف.",
      "ومن هنا فالحظيرة تُرى كاملة بلا تمرير."
     ]
@@ -140,7 +138,7 @@
    {
     "h2": "اللغات",
     "p": [
-     "ووصف الناشر يعطي لغتين: الإنجليزية والروسية.",
+     "والسجل يعطي لغتين: الإنجليزية والروسية.",
      "فالمهام والقوائم بإحداهما.",
      "والعربية ليست مذكورة في القائمة.",
      "ومن هنا فمن لا يقرأ اللغتين يجد المهام صعبة."
@@ -149,9 +147,9 @@
    {
     "h2": "الشراء",
     "p": [
-     "حقل المشتريات في بيانات المتجر سلبي: لا شراء داخلي.",
+     "حقل المشتريات في السجل سلبي: لا شراء داخلي.",
      "فالقدرات تُفتح بالمهام لا بالدفع.",
-     "ولا يذكر الوصف إعلانات.",
+     "ولا يذكر السجل إعلانات.",
      "ومن ثمّ فكل قدرة تُفتح باللعب."
     ]
    },
@@ -197,14 +195,14 @@
     "p": [
      "A third-person game set in a zoo, where the monkey is you.",
      "You jump and run around your enclosure, collect the objects lying about, and deal with the visitors who come to look at you.",
-     "The record files it under action, adventure, funny and monkey, and the rating is 4.6 from 438 votes."
+     "It is filed under action, adventure, funny and monkey, and the rating is 4.6 from 438 votes."
     ]
    },
    {
     "h2": "The tasks",
     "p": [
      "A wise elephant hands out tasks, and walking up to it is how a new one arrives.",
-     "Finishing them unlocks new abilities, which is the progression the record describes.",
+     "Finishing them unlocks new abilities, which is the progression described.",
      "So the enclosure is a starting area and the elephant is the way out of it."
     ]
    },
@@ -213,7 +211,7 @@
     "p": [
      "The visitors are described as annoying, and hitting them is one of the actions on the control list.",
      "That is the joke the game is built on: the animal has the run of the place and the public does not.",
-     "It is humour rather than cruelty, and the record files the game under funny."
+     "It is humour rather than cruelty, and the game is filed under funny."
     ]
    },
    {
@@ -251,16 +249,16 @@
    {
     "h2": "Screen and languages",
     "p": [
-     "The record declares landscape, with iOS, Android and desktop versions.",
+     "The screen is landscape, and iOS, Android and desktop versions are listed.",
      "Two languages are listed: English and Russian.",
-     "Arabic is not one of them, and the record lists no in-game purchases."
+     "Arabic is not one of them, and no in-game purchases are listed."
     ]
    },
    {
     "h2": "What kind of game it is",
     "p": [
      "It is a short-session game with a joke at the centre rather than a challenge.",
-     "The record's tags call it a one-player game, and the categories put it with action and adventure."
+     "The tags call it a one-player game, and the categories put it with action and adventure."
     ]
    },
    {
@@ -277,14 +275,6 @@
      "Anyone who wants something silly and quick, with an animal in the middle of it.",
      "It suits a younger player, and a player who likes exploring a small space for its own sake.",
      "It does not suit a player who wants a long story or a serious challenge."
-    ]
-   },
-   {
-    "h2": "Where this page comes from",
-    "p": [
-     "The facts here follow the game's Playgama record, which carries the description, both control lists, the ability and task loop, the language list and the rating.",
-     "The look is taken from the screenshots that page publishes.",
-     "No task was completed before this page was written."
     ]
    },
    {
@@ -309,14 +299,14 @@
     "p": [
      "Un jeu à la troisième personne dans un zoo, où le singe, c'est vous.",
      "Vous sautez et courez dans votre enclos, ramassez les objets qui traînent, et gérez les visiteurs venus vous regarder.",
-     "Le dossier le classe en action, aventure, drôle et singe, et la note est de 4,6 sur 438 votes."
+     "Il est classé en action, aventure, drôle et singe, et la note est de 4,6 sur 438 votes."
     ]
    },
    {
     "h2": "Les tâches",
     "p": [
      "Un éléphant sage distribue des tâches, et c'est en s'approchant de lui qu'une nouvelle arrive.",
-     "Les finir débloque de nouvelles capacités, et c'est la progression que décrit le dossier.",
+     "Les finir débloque de nouvelles capacités, et c'est la progression décrite.",
      "L'enclos est donc une zone de départ et l'éléphant la sortie."
     ]
    },
@@ -325,7 +315,7 @@
     "p": [
      "Les visiteurs sont décrits comme agaçants, et les frapper fait partie des actions de la liste de commandes.",
      "C'est la plaisanterie sur laquelle le jeu est bâti : l'animal a le champ libre et le public non.",
-     "C'est de l'humour plutôt que de la cruauté, et le dossier classe le jeu en drôle."
+     "C'est de l'humour plutôt que de la cruauté, et le jeu est classé en drôle."
     ]
    },
    {
@@ -363,16 +353,16 @@
    {
     "h2": "Écran et langues",
     "p": [
-     "Le dossier déclare le paysage, avec des versions iOS, Android et ordinateur.",
+     "L'écran se tient en paysage, avec des versions iOS, Android et ordinateur.",
      "Deux langues sont listées : anglais et russe.",
-     "L'arabe n'en fait pas partie, et le dossier ne liste aucun achat intégré."
+     "L'arabe n'en fait pas partie, et aucun achat intégré n'est listé."
     ]
    },
    {
     "h2": "Quel genre de jeu",
     "p": [
      "C'est un jeu de courte séance avec une blague au centre plutôt qu'une épreuve.",
-     "Les étiquettes du dossier parlent d'un jeu à un joueur, et les catégories le placent avec l'action et l'aventure."
+     "Les étiquettes parlent d'un jeu à un joueur, et les catégories le placent avec l'action et l'aventure."
     ]
    },
    {
@@ -389,14 +379,6 @@
      "À qui veut quelque chose de drôle et de rapide, avec un animal au milieu.",
      "Cela convient à un jeune joueur, et à qui aime explorer un petit espace pour lui-même.",
      "Pas à qui cherche une longue histoire ou une épreuve sérieuse."
-    ]
-   },
-   {
-    "h2": "D'où vient cette page",
-    "p": [
-     "Les faits ici suivent le dossier Playgama du jeu, qui porte la description, les deux listes de commandes, la boucle tâches-capacités, la liste des langues et la note.",
-     "L'allure vient des captures que la page du jeu publie.",
-     "Aucune tâche n'a été terminée avant d'écrire cette page."
     ]
    },
    {
@@ -428,7 +410,7 @@
    ],
    [
     "من يعطي المهام؟",
-    "فيل حكيم بحسب بيانات المتجر، تُطلب منه بالاقتراب والضغط."
+    "فيل حكيم بحسب السجل، تُطلب منه بالاقتراب والضغط."
    ],
    [
     "ما فائدة المهام؟",
@@ -436,7 +418,7 @@
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، حقل المشتريات في بيانات المتجر سلبي."
+    "لا، حقل المشتريات في السجل سلبي."
    ],
    [
     "هل فيها عربية؟",

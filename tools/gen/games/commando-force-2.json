@@ -30,15 +30,13 @@
    "WASD to move, Space to jump and C to crouch",
    "Left mouse button to aim, right mouse button to shoot, scroll wheel to change weapon",
    "1 and 2 for the primary and secondary weapon, R to reload, G for the grenade-gun",
-   "Shift with W to run, and Shift with W and C to slide; Escape or Tab opens the menu",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "Shift with W to run, and Shift with W and C to slide; Escape or Tab opens the menu"
   ],
   "fr": [
    "WASD pour se déplacer, Espace pour sauter et C pour s'accroupir",
    "Bouton gauche pour viser, bouton droit pour tirer, molette pour changer d'arme",
    "1 et 2 pour l'arme principale et la secondaire, R pour recharger, G pour le lance-grenades",
-   "Maj avec W pour courir, et Maj avec W et C pour glisser ; Échap ou Tab ouvre le menu",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Maj avec W pour courir, et Maj avec W et C pour glisser ; Échap ou Tab ouvre le menu"
   ]
  },
  "meta": {
@@ -61,7 +59,7 @@
     "h2": "ما هي Commando Force 2",
     "p": [
      "Commando Force 2 لعبة تصويب من منظور الشخص الأول، وبناها على المعارك السريعة لا على التسلل البطيء.",
-     "الناشر LUCKY TRY، والتقييم 4.7 من 1229 تقييمًا، والاتجاه أفقي.",
+     "صاحبة اللعبة LUCKY TRY، وتقييمها 4.7 بعد 1229 تقييمًا، والشاشة عريضة.",
      "وصُنّفت ضمن أكشن وتصويب وألعاب حربية ومنظور أول، وفيها طور لاعب ضد لاعب.",
      "واسمها الثاني يشير إلى أنها جزء ثانٍ، والسجل لا يذكر الجزء الأول ولا ما تغيّر فيه."
     ]
@@ -185,8 +183,8 @@
     "h2": "What the game is",
     "p": [
      "A 3D first-person shooter built on fast battles and an easy way in.",
-     "The developer named in the record is LUCKY TRY, the category is first-person shooter, and the rating is 4.7 from 1229 votes.",
-     "The record files it under action, shooting, gun, army, PvP and 3D as well as first-person shooter."
+     "The developer is LUCKY TRY, the category is first-person shooter, and the rating is 4.7 from 1229 votes.",
+     "It is filed under action, shooting, gun, army, PvP and 3D as well as first-person shooter."
     ]
    },
    {
@@ -194,7 +192,7 @@
     "p": [
      "Four things are listed: different modes, a battle pass, weapon selection from a wide range of guns, and easy controls.",
      "The closing line is about unlocking new weapons and taking the maps, which puts the emphasis on collecting guns rather than on a story.",
-     "Nothing in the record describes a campaign, so the play is match to match."
+     "No campaign is described, so the play is match to match."
     ]
    },
    {
@@ -217,7 +215,6 @@
     "h2": "Money and the battle pass",
     "p": [
      "This one carries in-game purchases, and a battle pass is named in the description.",
-     "We report both as written and add no detail about what a purchase contains.",
      "The battle pass is a separate track of rewards from the weapons you unlock by playing."
     ]
    },
@@ -225,7 +222,7 @@
     "h2": "Screen and platforms",
     "p": [
      "The orientation is landscape, which a shooter with a crosshair needs.",
-     "The record lists iOS, Android and desktop, so the same game runs on a phone held sideways and on a computer.",
+     "iOS, Android and desktop are listed, so the same game runs on a phone held sideways and on a computer.",
      "A landscape screen also leaves room for the health, ammunition and score readouts that a match depends on."
     ]
    },
@@ -240,7 +237,7 @@
    {
     "h2": "Weapons",
     "p": [
-     "The record says a wide range of guns is available and that new ones are unlocked as you play.",
+     "A wide range of guns is available, and new ones are unlocked as you play.",
      "Two slots are carried at a time, primary and secondary, and the scroll wheel moves between them and the rest.",
      "A grenade-gun sits on its own key, which makes it a tool you reach for rather than one you cycle to."
     ]
@@ -268,14 +265,6 @@
      "It suits a player who likes unlocking weapons and working through a battle pass.",
      "It does not suit a player who wants a single-player campaign or a story."
     ]
-   },
-   {
-    "h2": "Where this page comes from",
-    "p": [
-     "Everything here comes from the game's Playgama record, which carries the description, the control list, the language list, the rating and the purchase field.",
-     "What it looks like comes from the screenshots the game publishes.",
-     "We played no match before writing it."
-    ]
    }
   ],
   "fr": [
@@ -283,8 +272,8 @@
     "h2": "Ce qu'est le jeu",
     "p": [
      "Un jeu de tir 3D à la première personne bâti sur des batailles rapides et une entrée facile.",
-     "Le développeur nommé au dossier est LUCKY TRY, la catégorie est le tir à la première personne, et la note de 4,7 sur 1229 votes.",
-     "Le dossier le classe en action, tir, armes, armée, PvP et 3D en plus du tir à la première personne."
+     "Le développeur est LUCKY TRY, la catégorie est le tir à la première personne, et la note de 4,7 sur 1229 votes.",
+     "Il est classé en action, tir, armes, armée, PvP et 3D en plus du tir à la première personne."
     ]
    },
    {
@@ -292,7 +281,7 @@
     "p": [
      "Quatre choses sont listées : plusieurs modes, un battle pass, un choix d'armes parmi un large éventail, et des commandes simples.",
      "La dernière ligne parle de débloquer de nouvelles armes et de dominer les cartes, ce qui met l'accent sur la collection d'armes plutôt que sur une histoire.",
-     "Rien au dossier ne décrit de campagne, le jeu se joue donc partie après partie."
+     "Aucune campagne n'est décrite, le jeu se joue donc partie après partie."
     ]
    },
    {
@@ -315,7 +304,6 @@
     "h2": "Argent et battle pass",
     "p": [
      "Celui-ci comporte des achats intégrés, et la description nomme un battle pass.",
-     "Nous rapportons les deux tels quels et n'ajoutons aucun détail sur le contenu d'un achat.",
      "Le battle pass est une piste de récompenses distincte des armes débloquées en jouant."
     ]
    },
@@ -323,7 +311,7 @@
     "h2": "Écran et plateformes",
     "p": [
      "L'orientation est l'horizontale, ce qu'exige un jeu de tir avec un réticule.",
-     "Le dossier liste iOS, Android et ordinateur, le même jeu tourne donc sur un téléphone tenu de côté et sur un ordinateur.",
+     "iOS, Android et ordinateur sont listés, le même jeu tourne donc sur un téléphone tenu de côté et sur un ordinateur.",
      "Un écran horizontal laisse aussi la place aux indicateurs de vie, de munitions et de score dont dépend une partie."
     ]
    },
@@ -338,7 +326,7 @@
    {
     "h2": "Les armes",
     "p": [
-     "Le dossier indique un large éventail d'armes et des déblocages au fil du jeu.",
+     "Un large éventail d'armes est annoncé, avec des déblocages au fil du jeu.",
      "Deux emplacements sont portés à la fois, principale et secondaire, et la molette passe de l'une à l'autre et au reste.",
      "Le lance-grenades a sa propre touche, ce qui en fait un outil que l'on sort plutôt qu'une arme que l'on fait défiler."
     ]
@@ -365,14 +353,6 @@
      "À qui veut un jeu de tir 3D rapide dans un onglet, sans rien installer.",
      "Cela convient à qui aime débloquer des armes et avancer dans un battle pass.",
      "Pas à qui cherche une campagne solo ou une histoire."
-    ]
-   },
-   {
-    "h2": "D'où vient cette page",
-    "p": [
-     "Tout ici vient du dossier Playgama du jeu, qui porte la description, la liste des commandes, la liste des langues, la note et le champ des achats.",
-     "Son allure vient des captures que le jeu publie.",
-     "Aucune partie n'a été jouée pour écrire cette page."
     ]
    }
   ]
@@ -407,7 +387,7 @@
   "en": [
    [
     "What modes are there?",
-    "The record lists several modes without naming them all, alongside a battle pass and a weapon selection."
+    "Several modes are listed without naming them all, alongside a battle pass and a weapon selection."
    ],
    [
     "Is the game in Arabic?",
@@ -415,7 +395,7 @@
    ],
    [
     "Does it have purchases?",
-    "Yes, the record lists in-game purchases, and the description names a battle pass."
+    "Yes, in-game purchases are listed, and the description names a battle pass."
    ],
    [
     "What controls does it use?",
@@ -427,13 +407,13 @@
    ],
    [
     "Who made it?",
-    "LUCKY TRY is the developer named in the record."
+    "LUCKY TRY is the developer."
    ]
   ],
   "fr": [
    [
     "Quels modes ?",
-    "Le dossier liste plusieurs modes sans les nommer tous, avec un battle pass et un choix d'armes."
+    "Plusieurs modes sont listés sans être tous nommés, avec un battle pass et un choix d'armes."
    ],
    [
     "Le jeu est-il en arabe ?",
@@ -441,7 +421,7 @@
    ],
    [
     "Y a-t-il des achats ?",
-    "Oui, le dossier liste des achats intégrés, et la description nomme un battle pass."
+    "Oui, des achats intégrés sont listés, et la description nomme un battle pass."
    ],
    [
     "Quelles commandes ?",
@@ -453,7 +433,7 @@
    ],
    [
     "Qui l'a fait ?",
-    "LUCKY TRY est le développeur nommé au dossier."
+    "LUCKY TRY est le développeur."
    ]
   ]
  },
