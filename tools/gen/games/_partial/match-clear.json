@@ -28,12 +28,12 @@
   "en": [
    "Click identical pieces to pick them, and three of the same kind leave the pile",
    "Left mouse button on a computer, touch on a phone",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Cliquez des pièces identiques pour les prendre, et trois du même genre quittent le tas",
    "Bouton gauche sur ordinateur, toucher sur téléphone",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -56,7 +56,7 @@
     "h2": "ما هي Match Clear",
     "p": [
      "Match Clear لغز مطابقة: كومة قطع مبعثرة، وعليك أن تجد ثلاث قطع متطابقة وتزيلها.",
-     "الناشر wavegame، والتقييم 4.2 من 138 تقييمًا، والاتجاه عمودي.",
+     "wavegame طوّرتها، وتقييمها 4.2 بين 138 صوتًا، والكومة تُرى طوليًا.",
      "والوصف يصفها بأنها تمرين ذهني مريح، مع رسوم ثلاثية الأبعاد وفيزياء للقطع.",
      "والكومة تبدأ عشوائية، فمن يقرأ الطبقات يجد أزواجًا لا يراها غيره.",
      "والهدف في كل مستوى واحد: أن تبقى اللوحة فارغة قبل أن تمتلئ."
@@ -95,7 +95,7 @@
     "p": [
      "الوصف يذكر الساعة إلى جانب الشريط: أفرغ اللوحة واسبق الوقت.",
      "فالضغط مزدوج: وقت يمضي، وشريط يمتلئ.",
-     "ولا يذكر الوصف مدة الجولة، فلا نضع رقمًا.",
+     "ولا يذكر السجل مدة الجولة، فلا نضع رقمًا.",
      "ومن يجمع بين الاثنين يجد أن الشريط أسرع من الساعة."
     ]
    },
@@ -139,7 +139,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "الإنجليزية هي اللغة المعلنة الوحيدة في بيانات المتجر.",
+     "الإنجليزية هي اللغة المعلنة الوحيدة في السجل.",
      "والقاعدة بصرية، فمن لا يقرأ الإنجليزية يفهمها من أول ثلاث قطع.",
      "والعربية ليست في القائمة.",
      "ومن هنا فاللعبة تُفهم بالنظر لا بالقراءة."
@@ -148,7 +148,7 @@
    {
     "h2": "الشراء",
     "p": [
-     "وفي بيانات المتجر أن اللعبة بلا شراء داخلي.",
+     "وفي السجل أن اللعبة بلا شراء داخلي.",
      "فالشريط لا يُفرّغ بمال، والوقت لا يُشترى.",
      "ومن هنا فكل جولة على حساب الترتيب وحده."
     ]
@@ -184,7 +184,7 @@
     "h2": "What the game is",
     "p": [
      "A pile of scattered pieces, and one instruction: find three that match and take them out.",
-     "The publisher is wavegame, the rating is 4.2 from 138 ratings, and the layout is upright. The description calls it a relaxing brain workout, drawn in 3D with pieces that behave like objects."
+     "The publisher is wavegame, the rating is 4.2 from 138 ratings, and the layout works upright or on its side. The description calls it a relaxing brain workout, drawn in 3D with pieces that behave like objects."
     ]
    },
    {
@@ -245,14 +245,14 @@
    {
     "h2": "The upright screen",
     "p": [
-     "Portrait suits a tall pile that you want to look down on, and the listed versions are Android, iOS and desktop.",
+     "Portrait suits a tall pile that you want to look down on, the screen also works on its side, and the listed versions are Android, iOS and desktop.",
      "The rule does not change with the screen, and neither does the pile."
     ]
    },
    {
     "h2": "Language and purchases",
     "p": [
-     "English is the only language the record declares, and Arabic is not on its list.",
+     "English is the only language the publisher's description declares, and Arabic is not on its list.",
      "The rule is entirely visual, so the first three pieces teach it without a word of text.",
      "Nothing inside the game is sold: the bar cannot be emptied with money and the clock cannot be bought back."
     ]
@@ -286,7 +286,7 @@
     "h2": "Ce qu'est le jeu",
     "p": [
      "Un tas de pièces éparpillées, et une consigne : trouver trois pièces identiques et les sortir.",
-     "L'éditeur est wavegame, la note de 4,2 sur 138 avis, et la disposition verticale. La description parle d'un exercice mental reposant, dessiné en 3D avec des pièces qui se comportent comme des objets."
+     "L'éditeur est wavegame, la note de 4,2 sur 138 avis, et la disposition fonctionne à la verticale comme à l'horizontale. La description parle d'un exercice mental reposant, dessiné en 3D avec des pièces qui se comportent comme des objets."
     ]
    },
    {
@@ -347,14 +347,14 @@
    {
     "h2": "L'écran vertical",
     "p": [
-     "Le vertical convient à un tas haut qu'on veut regarder de dessus, et les versions listées sont Android, iOS et ordinateur.",
+     "Le vertical convient à un tas haut qu'on veut regarder de dessus, l'écran marche aussi à l'horizontale, et les versions listées sont Android, iOS et ordinateur.",
      "La règle ne change pas avec l'écran, et le tas non plus."
     ]
    },
    {
     "h2": "Langue et achats",
     "p": [
-     "L'anglais est la seule langue que le dossier déclare, et l'arabe n'y figure pas.",
+     "L'anglais est la seule langue que la description de l'éditeur déclare, et l'arabe n'y figure pas.",
      "La règle est entièrement visuelle, donc les trois premières pièces l'enseignent sans un mot de texte.",
      "Rien à l'intérieur du jeu ne s'achète : la barre ne se vide pas avec de l'argent et l'horloge ne se rachète pas."
     ]
@@ -404,7 +404,7 @@
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، ووصف الناشر يقول إنها بلا شراء."
+    "لا، والسجل يقول إنها بلا شراء."
    ],
    [
     "هل فيها عربية؟",

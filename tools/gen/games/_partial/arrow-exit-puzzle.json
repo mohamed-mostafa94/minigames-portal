@@ -57,7 +57,7 @@
     "h2": "ما هي Arrow Exit Puzzle",
     "p": [
      "Arrow Exit Puzzle لغز منطقي بمظهر بسيط: شبكة أسهم، وهدف واحد هو تفريغها كلها.",
-     "الناشر Bravestars، والتقييم 4.6 من 180 تقييمًا، والاتجاه عمودي.",
+     "اللعبة من Bravestars، وتقييمها 4.6 عند 180 لاعبًا، والشاشة عمودية.",
      "والوصف يصفها بأنها تمرين ذهني هادئ لا لعبة سرعة، فالشاشة خالية من المؤقّت.",
      "وهي من الألعاب التي تشرح نفسها في أول نقرة، فلا شاشة تدريب ولا تعليمات طويلة."
     ]
@@ -120,7 +120,7 @@
     "h2": "الشاشة العمودية",
     "p": [
      "الاتجاه عمودي، والشبكة تحتاج مساحة مربّعة لا عريضة.",
-     "وفي بيانات المتجر ثلاث منصات: الهاتفان والحاسوب.",
+     "وفي السجل ثلاث منصات: الهاتفان والحاسوب.",
      "فالشكل واحد على أي شاشة تفتحها."
     ]
    },
@@ -136,7 +136,7 @@
    {
     "h2": "الشراء",
     "p": [
-     "حقل المشتريات في بيانات المتجر سلبي، فلا شراء داخلي.",
+     "حقل المشتريات في السجل سلبي، فلا شراء داخلي.",
      "والتقدّم كله من الحلّ، والنقاط الثلاث لا تُشترى بمال."
     ]
    },
@@ -218,7 +218,7 @@
     "h2": "The controls and the screen",
     "p": [
      "One tap on an arrow, with a mouse or a finger, and no dragging and no releasing.",
-     "The screen is portrait, which a square grid needs rather than a wide one, and the record lists both phones and a desktop version.",
+     "The screen is portrait, which a square grid needs rather than a wide one, and the store page lists both phones and a desktop version.",
      "The shape is the same on whatever screen you open."
     ]
    },
@@ -226,7 +226,7 @@
     "h2": "Language and purchases",
     "p": [
      "English is the only language announced, and there is little text to read, since the whole rule sits in one line of instructions.",
-     "The store field is negative on in-game purchases, so progress comes from the solution and the three points cannot be bought."
+     "The game carries no in-game purchases, so progress comes from the solution and the three points cannot be bought."
     ]
    },
    {
@@ -308,7 +308,7 @@
     "h2": "Les commandes et l'écran",
     "p": [
      "Un seul toucher sur une flèche, à la souris ou au doigt, sans glisser et sans relâcher.",
-     "L'écran est en portrait, ce dont une grille carrée a besoin plutôt que d'une largeur, et le relevé annonce les deux téléphones et une version pour ordinateur.",
+     "L'écran est en portrait, ce dont une grille carrée a besoin plutôt que d'une largeur, et l'éditeur annonce les deux téléphones et une version pour ordinateur.",
      "La forme est la même sur l'écran que vous ouvrez."
     ]
    },
@@ -316,7 +316,7 @@
     "h2": "La langue et les achats",
     "p": [
      "L'anglais est la seule langue annoncée, et il y a peu de texte, car toute la règle tient en une ligne de consignes.",
-     "Le champ du magasin est négatif sur les achats intégrés, donc la progression vient de la solution et les trois points ne s'achètent pas."
+     "Le jeu ne comporte aucun achat intégré, donc la progression vient de la solution et les trois points ne s'achètent pas."
     ]
    },
    {
@@ -362,7 +362,7 @@
    ],
    [
     "هل فيها وقت محدد؟",
-    "لا يذكر الوصف أي مؤقّت."
+    "لا يذكر السجل أي مؤقّت."
    ],
    [
     "هل فيها مشتريات؟",
@@ -388,7 +388,7 @@
    ],
    [
     "Is there a timer?",
-    "No timer appears in the record."
+    "The round is counted in three points rather than in seconds."
    ],
    [
     "Does it have purchases?",
@@ -414,7 +414,7 @@
    ],
    [
     "Y a-t-il un chrono ?",
-    "Aucun chrono n'apparaît au relevé."
+    "La manche se compte en trois points, non en secondes."
    ],
    [
     "Comporte-t-il des achats ?",

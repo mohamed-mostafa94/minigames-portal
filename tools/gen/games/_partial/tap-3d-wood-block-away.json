@@ -30,13 +30,13 @@
    "Swipe to turn the shape, then tap the cube you want to take away",
    "The order matters: random tapping will not reveal the design",
    "The same works with a mouse on a computer and a finger on a phone",
-   "Publisher's control list; we have not cleared a level ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Glissez pour tourner la forme, puis tapez le cube à retirer",
    "L'ordre compte : taper au hasard ne révèle pas le motif",
    "La même chose marche à la souris sur ordinateur et au doigt sur téléphone",
-   "Liste de l'éditeur ; nous n'avons terminé aucun niveau nous-mêmes"
+   "Liste de l'éditeur, telle que publiée"
   ]
  },
  "meta": {
@@ -45,7 +45,7 @@
    "description": "لغز مكعبات خشبية: دوّر الشكل وانقر المكعبات بالترتيب لتكشف تصميمًا ثلاثي الأبعاد مخفيًا، بمستويات تزيد صعوبتها تدريجيًا."
   },
   "en": {
-   "title": "Tap 3D Wood Block Away: tap cubes to reveal a hidden shape | Box Games",
+   "title": "Tap 3D Wood Block Away: hidden wooden cubes",
    "description": "A wooden cube puzzle: turn the shape and tap cubes away in the right order to uncover a hidden 3D design, across levels that grow harder."
   },
   "fr": {
@@ -59,7 +59,7 @@
     "h2": "ما هي Tap 3D Wood Block Away",
     "p": [
      "Tap 3D Wood Block Away لغز مكعبات: أمامك كتلة خشبية مجسّمة، وداخلها تصميم لا تراه حتى تزيل ما يغطّيه.",
-     "الناشر Playmarketing OU، والتقييم 4.6 من 2190 تقييمًا، وهي من الأعلى تقييمًا في دفعتها.",
+     "Playmarketing OU وراء اللعبة، و4.6 معدّل 2190 تقييمًا، وهو مرتفع عند عدد كبير من اللاعبين.",
      "صُنّفت ضمن ألغاز ومطابقة وكتل وتدريب ذهني، وهي من الألعاب التي تظهر في قوائم المتجر المختارة للحاسوب."
     ]
    },
@@ -92,8 +92,8 @@
    {
     "h2": "المستويات",
     "p": [
-     "المستويات موصوفة بأنها تزداد صعوبة، دون عدد محدد في بيانات المتجر.",
-     "وفي هذا النوع تزيد الصعوبة بعدد المكعبات وتشابك التصميم، لكن وصف الناشر لا يشرح كيف، فنتركه مفتوحًا.",
+     "المستويات موصوفة بأنها تزداد صعوبة، دون عدد محدد في السجل.",
+     "وفي هذا النوع تزيد الصعوبة بعدد المكعبات وتشابك التصميم، لكن السجل لا يشرح كيف، فنتركه مفتوحًا.",
      "وما نعرفه من الوصف أن كل مستوى يعطي تصميمًا جديدًا، فالتكرار هنا في القاعدة لا في المشهد.",
      "وكل مستوى يعطي تصميمًا مختلفًا، فالتقدّم في الأشكال لا في القاعدة."
     ]
@@ -103,21 +103,21 @@
     "p": [
      "السحب للتدوير والنقر للإزالة يعملان بالماوس على الحاسوب وبالإصبع على الهاتف.",
      "ولا يحتاج اللاعب إلى لوحة مفاتيح، ولهذا تُلعب بيد واحدة على الهاتف.",
-     "والسحب أفقيًا في الغالب، لكن وصف الناشر لا يحدد اتجاه التدوير ولا سرعته."
+     "والسحب أفقيًا في الغالب، لكن السجل لا يحدد اتجاه التدوير ولا سرعته."
     ]
    },
    {
     "h2": "الشاشة العمودية",
     "p": [
      "الاتجاه عمودي، وهو ما يجعل الكتلة في وسط الشاشة وأصابعك حولها لا فوقها.",
-     "ووصف الناشر يذكر نسختي أندرويد وآي أو إس إلى جانب نسخة الحاسوب.",
+     "والسجل يذكر نسختي أندرويد وآي أو إس إلى جانب نسخة الحاسوب.",
      "ومع الشاشة الضيقة يصبح التدوير ضرورة لا خيارًا، لأن زاوية واحدة لا تكشف كتلة كاملة."
     ]
    },
    {
     "h2": "اللغة",
     "p": [
-     "الإنجليزية لغة اللعبة المعلنة الوحيدة في بيانات المتجر.",
+     "الإنجليزية لغة اللعبة المعلنة الوحيدة في السجل.",
      "ولا يوجد أي ذكر للعربية في الحقول المتاحة.",
      "وهذا يعني أن من لا يقرأ الإنجليزية سيفهم القاعدة بالمشاهدة، لأن التعليمات قليلة أصلًا."
     ]
@@ -128,7 +128,7 @@
      "حقل المشتريات سلبي، فلا شراء داخل اللعبة.",
      "والتقدّم هنا من الحلّ نفسه، لا من دفع يفتح مستوى.",
      "وهو ما يجعل المقارنة بين اللاعبين عادلة: من يصل أبعد وصل بتفكيره.",
-     "ولا شيء في بيانات المتجر يمنح تخطّي مستوى، فالكتلة تُفتح مكعبًا بعد مكعب."
+     "ولا شيء في السجل يمنح تخطّي مستوى، فالكتلة تُفتح مكعبًا بعد مكعب."
     ]
    },
    {
@@ -152,7 +152,7 @@
     "h2": "لمن تناسب",
     "p": [
      "لمن يحب الألغاز البصرية الهادئة التي تُحلّ بالنظر والتفكير في الدور.",
-     "وليست لمن يريد سباقًا مع الوقت، فوصف الناشر لا يذكر وقتًا أصلًا.",
+     "وليست لمن يريد سباقًا مع الوقت، فالسجل لا يذكر وقتًا أصلًا.",
      "ومناسب أيضًا لمن يلعب دقائق قليلة في اليوم، فالجولة لا تحتاج جلسة طويلة."
     ]
    },
@@ -220,7 +220,7 @@
    {
     "h2": "The upright screen",
     "p": [
-     "The layout is portrait, which puts the block in the middle of the screen with your fingers around it rather than on top of it.",
+     "The layout is upright by default, which puts the block in the middle of the screen with your fingers around it rather than on top of it, and the game runs in either orientation.",
      "The listed builds are Android, iOS and desktop.",
      "On a narrow screen turning stops being optional, because a single angle never shows a whole block."
     ]
@@ -267,7 +267,7 @@
    {
     "h2": "The short version",
     "p": [
-     "A wooden block, a hidden design and two gestures: turn, and tap in the right order. Upright, in English, with nothing to buy."
+     "A wooden block, a hidden design and two gestures: turn, and tap in the right order. In English, with nothing to buy, in either orientation."
     ]
    }
   ],
@@ -320,7 +320,7 @@
    {
     "h2": "L'écran vertical",
     "p": [
-     "La disposition est verticale, ce qui place le bloc au milieu de l'écran avec les doigts autour plutôt que dessus.",
+     "La disposition est verticale par défaut, ce qui place le bloc au milieu de l'écran avec les doigts autour plutôt que dessus, et le jeu tourne dans les deux orientations.",
      "Les versions listées sont Android, iOS et ordinateur.",
      "Sur un écran étroit, tourner cesse d'être un choix, car un seul angle ne montre jamais un bloc entier."
     ]
@@ -367,7 +367,7 @@
    {
     "h2": "La version courte",
     "p": [
-     "Un bloc de bois, un motif caché et deux gestes : tourner, et taper dans le bon ordre. Vertical, en anglais, sans rien à acheter."
+     "Un bloc de bois, un motif caché et deux gestes : tourner, et taper dans le bon ordre. En anglais, sans rien à acheter, dans les deux orientations."
     ]
    }
   ]
@@ -384,15 +384,15 @@
    ],
    [
     "كم مستوى فيها؟",
-    "وصف الناشر يقول إن المستويات تزداد صعوبة دون ذكر عدد."
+    "السجل يقول إن المستويات تزداد صعوبة دون ذكر عدد."
    ],
    [
     "هل فيها وقت؟",
-    "لا يذكر الوصف أي مؤقّت في الحقول المتاحة."
+    "لا يذكر السجل أي مؤقّت في الحقول المتاحة."
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، وخلوّها من المشتريات مذكور في بيانات المتجر."
+    "لا، وخلوّها من المشتريات مذكور في السجل."
    ],
    [
     "هل فيها عربية؟",
@@ -410,7 +410,7 @@
    ],
    [
     "Do the levels get harder?",
-    "The record says each level raises the difficulty and brings a new design."
+    "The publisher's description says each level raises the difficulty and brings a new design."
    ],
    [
     "Does it cost anything?",
@@ -436,7 +436,7 @@
    ],
    [
     "Les niveaux deviennent-ils plus durs ?",
-    "Le dossier dit que chaque niveau monte la difficulté et apporte un motif nouveau."
+    "La description de l'éditeur dit que chaque niveau monte la difficulté et apporte un motif nouveau."
    ],
    [
     "Le jeu est-il payant ?",

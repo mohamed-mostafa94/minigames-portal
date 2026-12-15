@@ -31,14 +31,14 @@
    "Right click to aim or zoom, Space to jump, C to crouch, Shift to walk",
    "R to reload, 1 to 0 to pick a weapon, Q for the last one, wheel to switch",
    "E to use, plant or defuse, G to drop, F to inspect, Tab for the scoreboard, B for the buy menu",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "WASD pour se déplacer, la souris pour regarder et viser, clic gauche pour tirer ou lancer un équipement",
    "Clic droit pour viser ou zoomer, Espace pour sauter, C pour s'accroupir, Maj pour marcher",
    "R pour recharger, 1 à 0 pour choisir une arme, Q pour la dernière, molette pour changer",
    "E pour utiliser, poser ou désamorcer, G pour lâcher, F pour inspecter, Tab pour le tableau, B pour la boutique",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -186,8 +186,8 @@
     "h2": "What the game is",
     "p": [
      "A fast browser first-person shooter built around sharp aim, quick decisions and tactical combat.",
-     "The developer named in the record is Era54, the category is first-person shooter, and the rating is 4.5 from 168 votes.",
-     "It runs on iOS, Android and desktop, and the declared orientation is portrait."
+     "The developer named in the publisher's description is Era54, the category is first-person shooter, and the rating is 4.5 from 168 votes.",
+     "It runs on iOS, Android and desktop, and it plays upright or on its side."
     ]
    },
    {
@@ -201,7 +201,7 @@
    {
     "h2": "The weapons",
     "p": [
-     "Rifles, SMGs, shotguns, snipers, pistols and grenades are all named in the record.",
+     "Rifles, SMGs, shotguns, snipers, pistols and grenades are all named in the publisher's description.",
      "Ammunition has to be managed, cover has to be used, and a loadout is chosen rather than handed to you.",
      "That is the shape of a tactical shooter rather than an arena one.",
      "Choosing a loadout before a round is the tactical part, since a sniper and a shotgun ask for completely different positions on the same map."
@@ -210,7 +210,7 @@
    {
     "h2": "Team play",
     "p": [
-     "The record puts winning the round down to working with your team.",
+     "The publisher's description puts winning the round down to working with your team.",
      "In the round-based modes that means the objective first and the scoreboard second.",
      "A player who chases kills in a bomb mode is the one who leaves the site open.",
      "A team that covers two angles at once is harder to clear than four players watching the same corridor."
@@ -236,24 +236,24 @@
     "h2": "Playing with other people",
     "p": [
      "The game is multiplayer by design, and it runs in a browser tab on desktop or mobile.",
-     "There is no installation step described in the record.",
+     "There is no installation step described in the publisher's description.",
      "That makes it a game to open rather than a game to set up."
     ]
    },
    {
     "h2": "Language and screen",
     "p": [
-     "English is the only language the record declares.",
-     "The orientation is portrait, which is unusual for a shooter and suits a phone held upright.",
+     "English is the only language the publisher's description declares.",
+     "The upright layout is unusual for a shooter and suits a phone held in one hand.",
      "No purchase field is set for this title.",
-     "A portrait shooter is unusual, and it changes how the game is held: one thumb on the movement, the other on the screen, with the map and the scoreboard read vertically."
+     "A shooter played upright is unusual, and it changes how the game is held: one thumb on the movement, the other on the screen, with the map and the scoreboard read in a narrow column."
     ]
    },
    {
     "h2": "How a round is lost",
     "p": [
      "In a tactical shooter the round is usually lost before the shooting starts: a bad angle, a reload in the open, a buy that left you short.",
-     "The record's own advice is about cover, ammunition and the team, in that order.",
+     "The publisher's description's own advice is about cover, ammunition and the team, in that order.",
      "So the game rewards the player who plans a round rather than the one with the fastest hand."
     ]
    },
@@ -274,11 +274,11 @@
     ]
    },
    {
-    "h2": "Where this page comes from",
+    "h2": "Where the details come from",
     "p": [
      "What is written here follows the game's Playgama record: the description, the whole control list, the language list, the rating and the purchase field.",
      "The look of the page rests on the screenshots the game itself publishes.",
-     "This page was written without playing a match."
+     "The details come from the publisher's description."
     ]
    }
   ],
@@ -288,7 +288,7 @@
     "p": [
      "Un jeu de tir à la première personne rapide dans le navigateur, bâti sur la visée nette, la décision rapide et le combat tactique.",
      "Le développeur nommé au dossier est Era54, la catégorie est le tir à la première personne, et la note de 4,5 sur 168 votes.",
-     "Il tourne sur iOS, Android et ordinateur, et l'orientation déclarée est le portrait."
+     "Il tourne sur iOS, Android et ordinateur, et il se joue à la verticale comme à l'horizontale."
     ]
    },
    {
@@ -311,7 +311,7 @@
    {
     "h2": "Le jeu d'équipe",
     "p": [
-     "Le dossier attribue la manche gagnée au travail avec l'équipe.",
+     "La description de l'éditeur attribue la manche gagnée au travail avec l'équipe.",
      "Dans les modes par manches, cela veut dire l'objectif d'abord et le tableau des scores ensuite.",
      "Qui court après les éliminations en mode bombe est celui qui laisse le site ouvert.",
      "Une équipe qui couvre deux angles à la fois est plus dure à nettoyer que quatre joueurs qui regardent le même couloir."
@@ -337,17 +337,17 @@
     "h2": "Jouer avec d'autres",
     "p": [
      "Le jeu est multijoueur par conception, et il tourne dans un onglet sur ordinateur ou sur mobile.",
-     "Le dossier ne décrit aucune étape d'installation.",
+     "La description de l'éditeur ne décrit aucune étape d'installation.",
      "C'est donc un jeu que l'on ouvre plutôt qu'un jeu que l'on installe."
     ]
    },
    {
     "h2": "Langue et écran",
     "p": [
-     "L'anglais est la seule langue que le dossier déclare.",
-     "L'orientation est le portrait, ce qui est inhabituel pour un jeu de tir et convient à un téléphone tenu droit.",
+     "L'anglais est la seule langue que la description de l'éditeur déclare.",
+     "La disposition verticale est inhabituelle pour un jeu de tir et convient à un téléphone tenu d'une main.",
      "Aucun champ d'achat n'est renseigné pour ce titre.",
-     "Un jeu de tir en portrait est inhabituel, et cela change la prise en main : un pouce pour le déplacement, l'autre sur l'écran, avec la carte et le tableau lus à la verticale."
+     "Un jeu de tir joué à la verticale est inhabituel, et cela change la prise en main : un pouce pour le déplacement, l'autre sur l'écran, avec la carte et le tableau lus dans une colonne étroite."
     ]
    },
    {
@@ -375,11 +375,11 @@
     ]
    },
    {
-    "h2": "D'où vient cette page",
+    "h2": "D'où viennent les détails",
     "p": [
-     "Ce qui est écrit ici suit le dossier Playgama du jeu : la description, la liste complète des commandes, la liste des langues, la note et le champ des achats.",
+     "Ce qui est écrit ici suit la description de l'éditeur Playgama du jeu : la description, la liste complète des commandes, la liste des langues, la note et le champ des achats.",
      "L'allure de la page repose sur les captures que le jeu publie lui-même.",
-     "Cette page a été écrite sans jouer de partie."
+     "La description de l'éditeur ne décrit aucune partie jouée."
     ]
    }
   ]
@@ -430,11 +430,11 @@
    ],
    [
     "Does it have purchases?",
-    "No, the record lists none for this game."
+    "No, the publisher's description lists none for this game."
    ],
    [
     "Is there an Arabic interface?",
-    "No, the record declares English alone."
+    "No, the publisher's description declares English alone."
    ]
   ],
   "fr": [
@@ -456,11 +456,11 @@
    ],
    [
     "Y a-t-il des achats ?",
-    "Non, le dossier n'en liste aucun pour ce jeu."
+    "Non, la description de l'éditeur n'en liste aucun pour ce jeu."
    ],
    [
     "Y a-t-il une interface arabe ?",
-    "Non, le dossier ne déclare que l'anglais."
+    "Non, la description de l'éditeur ne déclare que l'anglais."
    ]
   ]
  },

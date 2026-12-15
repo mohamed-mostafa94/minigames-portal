@@ -76,7 +76,7 @@
     "p": [
      "في العالم مناطق مخصّصة للتدمير: مطارق عملاقة، وكسّارات هيدروليكية، ومنحدرات ضخمة.",
      "فالأداة موجودة في المكان، والمطلوب أن تأخذ السيارة إليها.",
-     "ولا يذكر الوصف عدد هذه المناطق ولا مواقعها.",
+     "ولا يذكر السجل عدد هذه المناطق ولا مواقعها.",
      "ومن هنا فالمكان نفسه هو الأداة، لا ما تحمله السيارة."
     ]
    },
@@ -85,7 +85,7 @@
     "p": [
      "سيارات جديدة تظهر في العالم، ويمكن أخذ كل واحدة وجعلها لك.",
      "ومعنى ذلك أن الجولة قد تبدأ بسيارة وتنتهي بأخرى، بحسب ما تجده في الطريق.",
-     "ولا يذكر الوصف عدد السيارات ولا أنواعها.",
+     "ولا يذكر السجل عدد السيارات ولا أنواعها.",
      "ومن هنا فمن يجد سيارة أعجبه أخذها وواصل بها."
     ]
    },
@@ -94,14 +94,14 @@
     "p": [
      "التعديل يبدأ من اللون: كامل الجسم أو أجزاء منه.",
      "ثم حجم العجل وارتفاعها وزاويتها، وهي تفاصيل تغيّر شكل السيارة قبل أدائها.",
-     "ولا يذكر الوصف أن التعديل يغيّر السرعة أو الثبات.",
+     "ولا يذكر السجل أن التعديل يغيّر السرعة أو الثبات.",
      "ومن هنا فالتعديل ذوق قبل أن يكون رقمًا."
     ]
    },
    {
     "h2": "الأدوات على الحاسوب",
     "p": [
-     "ثمانية مفاتيح في بيانات المتجر: القيادة، وفرامل اليد، والنيترو، والكاميرا، والإيقاف، وقلب السيارة، وإصلاحها، والسيارة التالية.",
+     "ثمانية مفاتيح في السجل: القيادة، وفرامل اليد، والنيترو، والكاميرا، والإيقاف، وقلب السيارة، وإصلاحها، والسيارة التالية.",
      "ومعها مفتاح للحركة البطيئة، وهو الأهم في لعبة تحطيم.",
      "ومن هنا فالإصلاح والقلب مفتاحان يجعلان الجولة لا تنتهي بانقلاب.",
      "ومن هنا فمن يعرف لعبة قيادة يجد المفاتيح قريبة، ومفتاحان جديدان فقط."
@@ -112,14 +112,14 @@
     "p": [
      "مفتاح B يبطئ الزمن، وهذا يغيّر اللعبة من قيادة إلى مشاهدة.",
      "فمن يريد أن يرى كيف ينفصل الباب يستخدمه، ومن يريد أن يصطدم بسرعة لا يستخدمه.",
-     "ولا يذكر الوصف مقدار الإبطاء.",
+     "ولا يذكر السجل مقدار الإبطاء.",
      "ومن هنا فالمفتاح نفسه يعطي اللعبة وجهين: قيادة ومشاهدة."
     ]
    },
    {
     "h2": "التحكم على الهاتف",
     "p": [
-     "على الهاتف أزرار على الشاشة، دون تفصيل في بيانات المتجر.",
+     "على الهاتف أزرار على الشاشة، دون تفصيل في السجل.",
      "فالأفعال هي نفسها، والأزرار بدل المفاتيح.",
      "ومن هنا فمن يلعب على الهاتف يجد الأزرار لا المفاتيح.",
      "ومن هنا فاللعب على الهاتف ممكن لكن المشهد أصغر."
@@ -137,7 +137,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "اللعبة بإنجليزية واحدة في بيانات المتجر.",
+     "اللعبة بإنجليزية واحدة في السجل.",
      "فالقوائم وأسماء السيارات إنجليزية.",
      "والعربية ليست في القائمة.",
      "ومن هنا فمن لا يقرأ الإنجليزية يجد الأسماء صعبة."
@@ -148,7 +148,7 @@
     "p": [
      "ولا شراء داخلي فيها كما يقول حقل المشتريات.",
      "فكل سيارة تُؤخذ من العالم لا من متجر.",
-     "ولا يذكر الوصف إعلانات.",
+     "ولا يذكر السجل إعلانات.",
      "ومن ثمّ فكل سيارة مجانية إن وجدتها."
     ]
    },
@@ -201,8 +201,7 @@
     "p": [
      "The description counts what happens in a collision: doors fly off, the bonnet bends, and a wheel leaves its place.",
      "So damage here is visible in detail rather than a number falling on a bar.",
-     "And the game is watched rather than scored, which is what makes every crash different.",
-     "Anyone wanting a figure finds the scene gives more than a figure would."
+     "And the game is watched rather than scored, which is what makes every crash different."
     ]
    },
    {
@@ -250,15 +249,14 @@
     "h2": "The phone controls",
     "p": [
      "On a phone the actions move to buttons on the screen, and the verbs stay the same.",
-     "So the buttons replace the keys, and the world is the same world on a smaller view.",
-     "And the same car can be taken on a phone as on a computer."
+     "So the buttons replace the keys, and the world is the same world on a smaller view."
     ]
    },
    {
     "h2": "Screen, language and purchases",
     "p": [
      "The orientation is landscape, which suits an open world seen in front of you.",
-     "The record lists both phones and a computer, and the game runs in the browser.",
+     "Both phones and a computer are listed, and the game runs in the browser.",
      "English is the only language announced, so the menus and the car names are English, and Arabic is not in the list.",
      "And there are no in-game purchases, so every car is taken from the world rather than bought from a shop."
     ]
@@ -267,8 +265,7 @@
     "h2": "The rating",
     "p": [
      "Eleven thousand one hundred and three reviews at 4.8 is an unusual figure for a store.",
-     "It means the game has lived with a very large audience and kept a high satisfaction.",
-     "And it makes this one of the most tried games of its kind."
+     "It means the game has lived with a very large audience and kept a high satisfaction."
     ]
    },
    {
@@ -307,8 +304,7 @@
     "p": [
      "La description compte ce qui arrive dans une collision : des portes s'envolent, le capot plie, et une roue quitte sa place.",
      "Le dégât est donc visible dans le détail plutôt qu'un chiffre qui baisse sur une barre.",
-     "Et le jeu se regarde plus qu'il ne se note, et c'est ce qui rend chaque accident différent.",
-     "Qui veut un chiffre trouve dans la scène plus qu'un chiffre ne donnerait."
+     "Et le jeu se regarde plus qu'il ne se note, et c'est ce qui rend chaque accident différent."
     ]
    },
    {
@@ -356,8 +352,7 @@
     "h2": "Les commandes sur téléphone",
     "p": [
      "Sur téléphone les actions passent en boutons à l'écran, et les verbes restent les mêmes.",
-     "Les boutons remplacent donc les touches, et le monde est le même dans une vue plus petite.",
-     "Et la même voiture se prend sur téléphone comme sur ordinateur."
+     "Les boutons remplacent donc les touches, et le monde est le même dans une vue plus petite."
     ]
    },
    {
@@ -373,8 +368,7 @@
     "h2": "La note",
     "p": [
      "Onze mille cent trois avis à 4.8 est un chiffre inhabituel pour un magasin.",
-     "Cela veut dire que le jeu a vécu devant un très large public et gardé une satisfaction haute.",
-     "Et il en fait un des jeux les plus essayés de son genre."
+     "Cela veut dire que le jeu a vécu devant un très large public et gardé une satisfaction haute."
     ]
    },
    {
@@ -406,7 +400,7 @@
    ],
    [
     "ما أدوات التدمير؟",
-    "مطارق عملاقة وكسّارات هيدروليكية ومنحدرات ضخمة بحسب بيانات المتجر."
+    "مطارق عملاقة وكسّارات هيدروليكية ومنحدرات ضخمة بحسب السجل."
    ],
    [
     "كيف أعدّل السيارة؟",
@@ -418,11 +412,11 @@
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، حقل المشتريات في بيانات المتجر سلبي."
+    "لا، حقل المشتريات في السجل سلبي."
    ],
    [
     "هل فيها عربية؟",
-    "لا، اللعبة بإنجليزية واحدة في بيانات المتجر."
+    "لا، اللعبة بإنجليزية واحدة في السجل."
    ]
   ],
   "en": [
@@ -432,7 +426,7 @@
    ],
    [
     "What wrecks the cars?",
-    "Giant hammers, hydraulic crushers and huge ramps, according to the record."
+    "Giant hammers, hydraulic crushers and huge ramps, according to the publisher's description."
    ],
    [
     "How do I tune a car?",
@@ -444,7 +438,7 @@
    ],
    [
     "Does it have purchases?",
-    "No, the purchase field in the record is negative."
+    "No, the publisher lists no in-game purchases."
    ],
    [
     "Is there Arabic?",

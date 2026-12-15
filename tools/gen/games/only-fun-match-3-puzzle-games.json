@@ -30,13 +30,13 @@
    "Swap two neighbouring tiles so that three or more of a kind line up",
    "A match of four or more creates a tool: a rocket, a bomb or a rainbow globe",
    "Click and drag with a mouse on a computer, tap and swipe with a finger on a phone",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Échangez deux tuiles voisines pour aligner trois éléments identiques ou plus",
    "Un alignement de quatre ou plus crée un outil : fusée, bombe ou globe arc-en-ciel",
    "Clic et glisser à la souris sur ordinateur, tap et glissement au doigt sur téléphone",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -59,8 +59,8 @@
     "h2": "ما هي Only Fun: Match 3 Puzzle Games",
     "p": [
      "Only Fun لعبة مطابقة ثلاثة: تبدّل قطعًا متجاورة حتى تصطفّ ثلاثة من النوع نفسه فتُمحى.",
-     "الناشر FUNMATICA LTD، والتقييم 4.4 من ثلاثة عشر تقييمًا فقط، والاتجاه أفقي.",
-     "والواجهة فيها العربية، وهي مذكورة في قائمة اللغات في بيانات المتجر.",
+     "FUNMATICA LTD تنشرها، وتقييمها 4.4 عند ثلاثة عشر تقييمًا فقط، والحديقة بالعرض.",
+     "والواجهة فيها العربية، وهي مذكورة في قائمة اللغات في السجل.",
      "وهي من ألعاب المطابقة التي تُلعب جولة بعد جولة بلا قصة."
     ]
    },
@@ -87,7 +87,7 @@
     "p": [
      "في اللعبة معزّزات تُستخدم عند التعقيد: عصا سحرية، وقوس، ومدفع، ومطرقة.",
      "ووظيفتها أن تفتح لوحة عالقة لا أن تحلّ المستوى كله.",
-     "ولا يذكر الوصف عددها ولا كيف تُكتسب.",
+     "ولا يذكر السجل عددها ولا كيف تُكتسب.",
      "ومن يستخدمها بحكمة يمرّ من مستوى علق فيه أسبوعًا."
     ]
    },
@@ -114,9 +114,9 @@
    {
     "h2": "الأحداث",
     "p": [
-     "وصف الناشر يذكر أحداثًا بأسمائها: Pirate Race وDragon Chest وRocket Show.",
-     "وهي أسماء أحداث موسمية لا أوضاع لعب دائمة، ولا يفصّل وصف الناشر مكافآتها.",
-     "فنذكر الأسماء كما هي، ولا تفصيل في الوصف يُنقل هنا.",
+     "السجل يذكر أحداثًا بأسمائها: Pirate Race وDragon Chest وRocket Show.",
+     "وهي أسماء أحداث موسمية لا أوضاع لعب دائمة، ولا يفصّل السجل مكافآتها.",
+     "فنذكر الأسماء كما هي، ولا نضيف وصفًا لها.",
      "ومن يفوّت حدثًا لا يفوّت اللعبة، فالأحداث إضافة على القاعدة لا شرط لها."
     ]
    },
@@ -139,16 +139,16 @@
    {
     "h2": "اللغات",
     "p": [
-     "أربع عشرة لغة في بيانات المتجر، بينها العربية والإنجليزية والفرنسية والألمانية والتركية والفيتنامية.",
-     "فالواجهة العربية متاحة بحسب بيانات المتجر.",
+     "أربع عشرة لغة في السجل، بينها العربية والإنجليزية والفرنسية والألمانية والتركية والفيتنامية.",
+     "فالواجهة العربية متاحة بحسب السجل.",
      "وهذا يجعلها مناسبة لمن يريد قراءة القوائم بلغته."
     ]
    },
    {
     "h2": "الشراء",
     "p": [
-     "ووصف الناشر يذكر شراءً داخل اللعبة.",
-     "ولا يقول وصف الناشر ما يُدفع مقابله.",
+     "والسجل يذكر شراءً داخل اللعبة.",
+     "ولا يقول السجل ما يُدفع مقابله.",
      "فنكتب أن الشراء موجود، ونترك تفاصيله للسجل."
     ]
    },
@@ -238,7 +238,7 @@
    {
     "h2": "Events",
     "p": [
-     "The record names three events: Pirate Race, Dragon Chest and Rocket Show.",
+     "The publisher's description names three events: Pirate Race, Dragon Chest and Rocket Show.",
      "They are seasonal names on top of the base game rather than permanent modes, and missing one costs you the event, not the game."
     ]
    },
@@ -252,15 +252,15 @@
    {
     "h2": "Languages",
     "p": [
-     "Fourteen languages appear in the record, Arabic and English among them, along with French, German, Turkish and Vietnamese.",
-     "Anyone who would rather read the menus in Arabic can do so, which is not true of most games on this page."
+     "Fourteen languages appear in the publisher's description, Arabic and English among them, along with French, German, Turkish and Vietnamese.",
+     "Anyone who would rather read the menus in Arabic can do so."
     ]
    },
    {
     "h2": "Purchases",
     "p": [
-     "Purchases exist here, and the record keeps their detail to itself.",
-     "We report that they exist and leave the detail where the record leaves it."
+     "Only Fun: Match 3 Puzzle Games is free with optional purchases, and the description keeps their detail to itself.",
+     "They exist, and the detail stops where the description of Only Fun: Match 3 Puzzle Games stops."
     ]
    },
    {
@@ -347,7 +347,7 @@
    {
     "h2": "Les événements",
     "p": [
-     "Le dossier nomme trois événements : Pirate Race, Dragon Chest et Rocket Show.",
+     "La description de l'éditeur nomme trois événements : Pirate Race, Dragon Chest et Rocket Show.",
      "Ce sont des noms saisonniers posés sur le jeu de base plutôt que des modes permanents, et en manquer un coûte l'événement, pas le jeu."
     ]
    },
@@ -362,14 +362,14 @@
     "h2": "Les langues",
     "p": [
      "Quatorze langues figurent au dossier, dont l'arabe et l'anglais, avec le français, l'allemand, le turc et le vietnamien.",
-     "Qui préfère lire les menus en arabe le peut, ce qui n'est pas le cas de la plupart des jeux de cette page."
+     "Les menus du jeu se lisent en arabe."
     ]
    },
    {
     "h2": "Les achats",
     "p": [
-     "Des achats existent ici, et le dossier en garde le détail.",
-     "Nous rapportons qu'ils existent et laissons le détail là où le dossier le laisse."
+     "Only Fun: Match 3 Puzzle Games est gratuit, avec des achats facultatifs, et la description en garde le détail.",
+     "Ils existent, et le détail s'arrête là où s'arrête la description de Only Fun: Match 3 Puzzle Games."
     ]
    },
    {
@@ -421,7 +421,7 @@
    ],
    [
     "ما فائدة العملات؟",
-    "شراء نقلات إضافية ومعزّزات بحسب بيانات المتجر."
+    "شراء نقلات إضافية ومعزّزات بحسب السجل."
    ],
    [
     "هل الواجهة عربية؟",
@@ -447,7 +447,7 @@
    ],
    [
     "What are coins for?",
-    "Extra moves and power-ups, as the record lists them."
+    "Extra moves and power-ups, as the publisher's description lists them."
    ],
    [
     "Can I read the menus in Arabic?",
@@ -473,7 +473,7 @@
    ],
    [
     "À quoi servent les pièces ?",
-    "Aux coups supplémentaires et aux boosters, comme le dossier les liste."
+    "Aux coups supplémentaires et aux boosters, comme la description de l'éditeur les liste."
    ],
    [
     "Les menus sont-ils en arabe ?",

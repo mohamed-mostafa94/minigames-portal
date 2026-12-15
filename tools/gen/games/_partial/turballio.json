@@ -32,7 +32,7 @@
    "Shift to powerslide on the ground, or with A and D to air roll; Q and E for air roll left and right",
    "Space toggles the ball camera, Tab holds the scoreboard and Escape opens the pause menu",
    "In training, Backspace resets the car and ball, and 1 to 4 take possession, dribble, pass and launch",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "W et S accélèrent et reculent, et inclinent la voiture en l'air ; A et D dirigent",
@@ -40,7 +40,7 @@
    "Maj pour déraper au sol, ou avec A et D pour la rotation aérienne ; Q et E pour la rotation à gauche et à droite",
    "Espace bascule la caméra ballon, Tab maintient le tableau des scores et Échap ouvre la pause",
    "À l'entraînement, Retour arrière réinitialise la voiture et le ballon, et 1 à 4 prennent possession, dribblent, passent et lancent",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -206,7 +206,7 @@
     "p": [
      "A browser car soccer game where speed, timing and ball control decide a match.",
      "You take a rocket-powered car, race for boost, and send the ball toward the other goal.",
-     "The developer named in the record is Era54, the category is sports, and the rating is 4.7 from 344 votes."
+     "The developer named in the publisher's description is Era54, the category is sports, and the rating is 4.7 from 344 votes."
     ]
    },
    {
@@ -214,7 +214,7 @@
     "p": [
      "Two are named: Casual and Competitive.",
      "Team sizes run from a focused one-on-one duel to four against four.",
-     "The record also says you can face AI opponents, which is how a player learns positioning without a lobby."
+     "The publisher's description also says you can face AI opponents, which is how a player learns positioning without a lobby."
     ]
    },
    {
@@ -254,7 +254,7 @@
     "p": [
      "Daily missions and twenty weekly challenges are listed, along with a collection to build and a Turball Pass to advance through.",
      "So there is always another reward to work toward, which is what a pass is for.",
-     "Nothing in the record is sold inside the game."
+     "Nothing in the publisher's description is sold inside the game."
     ]
    },
    {
@@ -268,9 +268,9 @@
    {
     "h2": "Screen and languages",
     "p": [
-     "The record declares English only.",
-     "It is played upright, on iOS, Android and desktop.",
-     "A portrait car game is unusual, and it makes the phone the natural way to hold it."
+     "The publisher's description declares English only.",
+     "It is played upright by default, on iOS, Android and desktop, and it also runs on its side.",
+     "A car game played upright is unusual, and it makes the phone the natural way to hold it."
     ]
    },
    {
@@ -278,7 +278,7 @@
     "p": [
      "The ball is never the only thing to watch: a missed shot leaves your goal open, so turning back is part of the shot.",
      "Boost is a resource as much as a speed, and spending it on the way back is how a defence is lost.",
-     "Positioning comes before flair, which is why the record points at AI opponents for learning it."
+     "Positioning comes before flair, which is why the publisher's description points at AI opponents for learning it."
     ]
    },
    {
@@ -298,11 +298,11 @@
     ]
    },
    {
-    "h2": "Where this page comes from",
+    "h2": "Where the details come from",
     "p": [
      "The facts here follow the game's Playgama record: its description, its control list, the playlists, the arenas and the reward systems.",
      "Its look comes from the game's own published screenshots.",
-     "No match was played before this page was written."
+     "No match was played before the description of Turball.io was written."
     ]
    }
   ],
@@ -320,7 +320,7 @@
     "p": [
      "Deux sont nommées : Casual et Competitive.",
      "Les formats d'équipe vont du duel à un contre un au quatre contre quatre.",
-     "Le dossier indique aussi des adversaires IA, ce qui est la façon d'apprendre le placement sans salle d'attente."
+     "La description de l'éditeur indique aussi des adversaires IA, ce qui est la façon d'apprendre le placement sans salle d'attente."
     ]
    },
    {
@@ -374,9 +374,9 @@
    {
     "h2": "Écran et langues",
     "p": [
-     "Le dossier ne déclare que l'anglais.",
-     "Il se joue à la verticale, sur iOS, Android et ordinateur.",
-     "Un jeu de voitures en portrait est inhabituel, et il fait du téléphone la façon naturelle de le tenir."
+     "La description de l'éditeur ne déclare que l'anglais.",
+     "Il se joue à la verticale par défaut, sur iOS, Android et ordinateur, et tourne aussi à l'horizontale.",
+     "Un jeu de voitures joué à la verticale est inhabituel, et il fait du téléphone la façon naturelle de le tenir."
     ]
    },
    {
@@ -384,7 +384,7 @@
     "p": [
      "Le ballon n'est jamais la seule chose à regarder : un tir manqué laisse votre but ouvert, revenir fait donc partie du tir.",
      "Le boost est une ressource autant qu'une vitesse, et le dépenser au retour est ainsi qu'une défense se perd.",
-     "Le placement passe avant la virtuosité, et c'est pourquoi le dossier renvoie aux adversaires IA pour l'apprendre."
+     "Le placement passe avant la virtuosité, et c'est pourquoi la description de l'éditeur renvoie aux adversaires IA pour l'apprendre."
     ]
    },
    {
@@ -404,11 +404,11 @@
     ]
    },
    {
-    "h2": "D'où vient cette page",
+    "h2": "D'où viennent les détails",
     "p": [
-     "Les faits ici suivent le dossier Playgama du jeu : sa description, sa liste de commandes, les playlists, les arènes et les systèmes de récompense.",
+     "Les faits ici suivent la description de l'éditeur Playgama du jeu : sa description, sa liste de commandes, les playlists, les arènes et les systèmes de récompense.",
      "Son allure vient des captures publiées par le jeu.",
-     "Aucun match n'a été joué avant d'écrire cette page."
+     "La description de Turball.io par l'éditeur ne décrit aucune partie jouée."
     ]
    }
   ]
@@ -447,7 +447,7 @@
    ],
    [
     "Can I play alone?",
-    "Yes, the record names AI opponents."
+    "Yes, the publisher's description names AI opponents."
    ],
    [
     "What other modes are there?",
@@ -463,7 +463,7 @@
    ],
    [
     "Is there an Arabic interface?",
-    "No, the record declares English only."
+    "No, the publisher's description declares English only."
    ]
   ],
   "fr": [
@@ -473,7 +473,7 @@
    ],
    [
     "Peut-on jouer seul ?",
-    "Oui, le dossier nomme des adversaires IA."
+    "Oui, la description de l'éditeur nomme des adversaires IA."
    ],
    [
     "Quels autres modes ?",

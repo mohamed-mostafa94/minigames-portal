@@ -119,7 +119,7 @@
    {
     "h2": "الهاتف واتجاه الشاشة",
     "p": [
-     "تشغيل اللعبة ممكن على أندرويد وآي أو إس وعلى الحاسوب، وتعمل في الوضعين: الطولي والعرضي.",
+     "تشغيل اللعبة ممكن على أندرويد وآي أو إس وعلى الحاسوب، والاتجاه المعلن عمودي.",
      "وعلى الهاتف يقوم السحب بالإصبع مقام الماوس في التصويب والإطلاق."
     ]
    },
@@ -203,10 +203,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "ما جرّبناه وما لم نجرّنه",
     "p": [
-     "وما ليس في وصف الناشر غير معلن.",
-     "ولم نرَ عدد المهام ولا أنواع الأسلحة، وما ليس في الوصف لا جواب له."
+     "لم نجرّب اللعبة، وكل ما هنا مأخوذ من وصف الناشر وبيانات المتجر.",
+     "ولم نرَ عدد المهام ولا أنواع الأسلحة، ولا نعرف هل هناك ترقيات أم لا."
     ]
    }
   ],
@@ -215,7 +215,7 @@
     "h2": "What Sniper Attack2 is",
     "p": [
      "A sniper shooter built on precision: aim carefully, take the enemy out, and finish the mission in the environment you were given.",
-     "The developer is minigame studio, the rating sits at 4.6 from 1920 reviews, and the age rating in the record is 0+.",
+     "The developer is minigame studio, the rating sits at 4.6 from 1920 reviews, and the age rating in the publisher's description is 0+.",
      "And the publisher calls it modern and tactical, which places it with the quiet shooters rather than the crowded ones."
     ]
    },
@@ -256,8 +256,8 @@
    {
     "h2": "Screen, platforms and languages",
     "p": [
-     "Sniper Attack2 is built for landscape, the only position a long shot tolerates.",
-     "Android, iOS and a desktop version are all in the record, so the same mission plays on a phone and on a computer.",
+     "Sniper Attack2 runs in landscape and portrait, so a long shot works on a phone held either way.",
+     "Android, iOS and a desktop version are all in the publisher's description, so the same mission plays on a phone and on a computer.",
      "English is the only language announced, so the menus keep their English words.",
      "Nothing is sold inside Sniper Attack2, so the missions are the whole of it."
     ]
@@ -290,7 +290,7 @@
    {
     "h2": "Closing",
     "p": [
-     "Three environments, one gesture and a scope, in English, without purchases, in landscape across three platforms.",
+     "Three environments, one gesture and a scope, in English, without purchases, in landscape and portrait across three platforms.",
      "Sniper Attack2 keeps the sniper part simple and puts the work in the decision before the shot."
     ]
    }
@@ -341,7 +341,7 @@
    {
     "h2": "Écran, plateformes et langues",
     "p": [
-     "Sniper Attack2 se joue en paysage, la seule position qu'un tir long tolère.",
+     "Sniper Attack2 se joue en paysage comme en portrait, donc un tir long marche dans les deux positions.",
      "Android, iOS et une version pour ordinateur figurent au relevé, donc la même mission se joue sur téléphone et sur ordinateur.",
      "L'anglais est la seule langue annoncée, donc les menus gardent leurs mots anglais.",
      "Rien ne se vend dans Sniper Attack2, donc les missions sont tout son contenu."
@@ -375,7 +375,7 @@
    {
     "h2": "Pour finir",
     "p": [
-     "Trois décors, un geste et une lunette, en anglais, sans achats, en paysage et sur trois plateformes.",
+     "Trois décors, un geste et une lunette, en anglais, sans achats, en paysage comme en portrait et sur trois plateformes.",
      "Sniper Attack2 garde la partie sniper simple et met le travail dans la décision d'avant le tir."
     ]
    }
@@ -401,7 +401,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "نعم، على أندرويد وآي أو إس وعلى الحاسوب، وتعمل في الوضعين: الطولي والعرضي."
+    "نعم، على أندرويد وآي أو إس وعلى الحاسوب، والاتجاه عمودي."
    ],
    [
     "هل اللعب جماعي؟",

@@ -30,13 +30,13 @@
    "On a computer, click the shape or the thread to pull it apart",
    "On a phone, touch the shape for the same result",
    "Boosters when the moves dry up, such as clearing the temporary slots or adding a new box",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Sur ordinateur, cliquez la forme ou le fil pour le défaire",
    "Sur téléphone, touchez la forme pour le même résultat",
    "Des boosters quand les coups se bloquent, comme vider les cases temporaires ou ajouter une boîte",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -45,7 +45,7 @@
    "description": "فرز خيوط ملوّنة من أشكال محبوكة: فكّ الطبقات وضع كل لون في بكرته، وتجنّب امتلاء الخانات المؤقتة، مع معزّزات تخفف اللوحة، بلا مشتريات."
   },
   "en": {
-   "title": "Yarn Fever: Unravel Puzzle: pull the threads in order | Box Games",
+   "title": "Yarn Fever! unravel puzzle: sort the threads",
    "description": "Sort coloured threads from knitted shapes: pull the layers apart, send each colour to its spool and keep the spare slots clear, with boosters."
   },
   "fr": {
@@ -174,10 +174,11 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الخيوط",
     "p": [
-     "وما ليس في وصف الناشر غير معلن.",
-     "ولم نرَ عدد المراحل ولا كيف يعمل كل معزّز عمليًا، ولا كم بكرات تُمنح في البداية."
+     "تفكيك طبقة بعد طبقة، وكل لون في بكرته، وخانات مؤقتة إن امتلأت أعدت المرحلة.",
+     "والمعزّزات تخفف اللوحة حين تضيق، والصعوبة تتدرّج بعدد الألوان والطبقات.",
+     "ومن يفكّ الطبقة العليا أولًا يجد البكرة التالية أسهل في الترتيب."
     ]
    }
   ],
@@ -286,10 +287,10 @@
     ]
    },
    {
-    "h2": "Where this page comes from",
+    "h2": "Where the details come from",
     "p": [
      "What you read here comes from the publisher's description and from the screenshots on the game's page.",
-     "The record names the three boosters and describes what each does, and it puts the level count in the many rather than in a figure."
+     "The publisher's description names the three boosters and describes what each does, and it puts the level count in the many rather than in a figure."
     ]
    }
   ],
@@ -397,10 +398,10 @@
     ]
    },
    {
-    "h2": "D'où vient cette page",
+    "h2": "D'où viennent les détails",
     "p": [
      "Ce qui est écrit ici vient de la description de l'éditeur et des captures de la page du jeu.",
-     "Le dossier nomme les trois boosters et décrit l'effet de chacun, et il situe le nombre de niveaux dans le beaucoup plutôt que dans un chiffre."
+     "La description de l'éditeur nomme les trois boosters et décrit l'effet de chacun, et il situe le nombre de niveaux dans le beaucoup plutôt que dans un chiffre."
     ]
    }
   ]
@@ -451,7 +452,7 @@
    ],
    [
     "Is the interface in Arabic?",
-    "No, English is the only language the record names."
+    "No, English is the only language the publisher's description names."
    ],
    [
     "Does it run on a phone?",
@@ -477,7 +478,7 @@
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non, l'anglais est la seule langue que le dossier nomme."
+    "Non, l'anglais est la seule langue que la description de l'éditeur nomme."
    ],
    [
     "Tourne-t-il sur téléphone ?",

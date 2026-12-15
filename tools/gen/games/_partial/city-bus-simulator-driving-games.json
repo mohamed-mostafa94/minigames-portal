@@ -24,7 +24,7 @@
   "ar": [
    "على الحاسوب: WASD للحركة، وSpace للفرامل، وC لزاوية الكاميرا، وP للإيقاف، وCtrl للإعدادات، وN لتخطّي المستوى",
    "على الهاتف: زر لليسار وزر لليمين، وأزرار للفرامل والتسارع كما يكتبها الناشر",
-   "وصف الناشر يسمّي زر التسارع Race في قائمة الهاتف، وننقلها كما هي"
+   "السجل يسمّي زر التسارع Race في قائمة الهاتف، وننقلها كما هي"
   ],
   "en": [
    "On a computer, WASD moves, Space brakes, C changes the camera, P pauses, Ctrl opens the settings and N skips a level",
@@ -57,7 +57,7 @@
     "h2": "ما هي City Bus Simulator Driving Games",
     "p": [
      "City Bus Simulator Driving Games محاكي قيادة: تجلس مكان سائق حافلة، وتلتقط ركابًا من محطات مختلفة، وتوصلهم إلى مقاصدهم.",
-     "الناشر CodesXpirit، والتقييم 4.6 من 419 تقييمًا، والاتجاه أفقي.",
+     "CodesXpirit ناشرها، و4.6 تقييمها من 419 صوتًا، والعرض أفقي.",
      "وهي معروضة ضمن محاكاة وقيادة وحافلات وركن سيارات، أي أن الركن جزء من اللعبة لا مهارة جانبية."
     ]
    },
@@ -83,7 +83,7 @@
     "h2": "الخريطة",
     "p": [
      "داخل اللعبة خريطة تعرض المسار والوجهة، وهذا يخفف عن اللاعب حفظ الشوارع.",
-     "ولا يذكر الوصف حجم المدينة ولا عدد المحطات، ولا رقم في الوصف يُنقل هنا.",
+     "ولا يذكر السجل حجم المدينة ولا عدد المحطات، فلا نقدّم رقمًا من عندنا.",
      "ومن دون خريطة يصبح كل حيّ متاهة، ولهذا وضعها الناشر في قائمة الميزات الأولى."
     ]
    },
@@ -99,7 +99,7 @@
     "h2": "الصعوبة",
     "p": [
      "عشرات المستويات بصعوبة متزايدة، كما يكتب الناشر.",
-     "ومعنى التزايد هنا عادةً طرق أضيق ومهام أطول، لكن وصف الناشر لا يشرح، فنترك التفسير خارجه.",
+     "ومعنى التزايد هنا عادةً طرق أضيق ومهام أطول، لكن السجل لا يشرح، فنترك التفسير خارجه.",
      "والطرق المزدحمة تعني وقتًا أطول في كل مهمة، لا سرعة أعلى في القيادة."
     ]
    },
@@ -123,7 +123,7 @@
     "h2": "الاتجاه",
     "p": [
      "أفقي، وهو المناسب لمقصورة حافلة وطريق أمامها.",
-     "وفي بيانات المتجر نسخة للهاتفين أندرويد وآي أو إس ونسخة للحاسوب.",
+     "وفي السجل نسخة للهاتفين أندرويد وآي أو إس ونسخة للحاسوب.",
      "والمقصورة تحتاج عرضًا، فالشاشة الأفقية هي الاختيار المنطقي هنا."
     ]
    },
@@ -131,14 +131,14 @@
     "h2": "الصوت والمشهد",
     "p": [
      "الوصف يذكر بيئات ثلاثية الأبعاد وحركات ومؤثرات صوتية.",
-     "ولا يذكر محطات راديو أو موسيقى، فلا نضيف ما ليس في بيانات المتجر.",
+     "ولا يذكر محطات راديو أو موسيقى، فلا نضيف ما ليس في السجل.",
      "وصوت المحرك والفرامل يعطي إحساس الثقل حتى لو كانت الشاشة صغيرة."
     ]
    },
    {
     "h2": "اللغة",
     "p": [
-     "الإنجليزية لغة اللعبة الوحيدة في بيانات المتجر.",
+     "الإنجليزية لغة اللعبة الوحيدة في السجل.",
      "فمن يفتحها من المنطقة العربية يجد واجهة إنجليزية بلا تعريب مذكور.",
      "والأسماء داخل اللعبة إنجليزية، ومنها أسماء الأوضاع والمهام."
     ]
@@ -164,7 +164,7 @@
     "h2": "لمن تناسب",
     "p": [
      "لمن يحب القيادة الهادئة التي فيها هدف واضح: راكب يوصل، ومحطة تُخدم.",
-     "وليست لمن يريد سباقات أو مطاردات، فوصف الناشر يصف مهمات توصيل لا مطاردة.",
+     "وليست لمن يريد سباقات أو مطاردات، فالسجل يصف مهمات توصيل لا مطاردة.",
      "ومن يريد قيادة بلا منافسة يجد في الوضع الحرّ مساحة كافية."
     ]
    },
@@ -236,8 +236,8 @@
    {
     "h2": "Language and purchases",
     "p": [
-     "English is the only language in the record, so the interface opens in English for a player from the Arab region.",
-     "The store field is negative on in-game purchases, so the buses open with progress rather than with money."
+     "English is the only language announced, so the interface opens in English for a player from the Arab region.",
+     "The game carries no in-game purchases, so the buses open with progress rather than with money."
     ]
    },
    {
@@ -252,7 +252,7 @@
     "h2": "Who it suits",
     "p": [
      "It suits anyone who likes calm driving with a clear target, a passenger delivered and a stop served.",
-     "It does not suit anyone wanting races or chases, since the record describes delivery missions.",
+     "It does not suit anyone wanting races or chases, since the publisher describes delivery missions.",
      "And whoever wants driving without competition finds enough room in the free mode."
     ]
    },
@@ -324,8 +324,8 @@
    {
     "h2": "La langue et les achats",
     "p": [
-     "L'anglais est la seule langue du relevé, donc l'interface s'ouvre en anglais pour un joueur de la région arabe.",
-     "Le champ du magasin est négatif sur les achats intégrés, donc les bus s'ouvrent avec la progression et non avec de l'argent."
+     "L'anglais est la seule langue de l'éditeur, donc l'interface s'ouvre en anglais pour un joueur de la région arabe.",
+     "Le jeu ne comporte aucun achat intégré, donc les bus s'ouvrent avec la progression et non avec de l'argent."
     ]
    },
    {
@@ -340,7 +340,7 @@
     "h2": "À qui il convient",
     "p": [
      "Il convient à qui aime la conduite calme avec une cible claire, un passager déposé et un arrêt servi.",
-     "Il ne convient pas à qui veut des courses ou des poursuites, car le relevé décrit des missions de transport.",
+     "Il ne convient pas à qui veut des courses ou des poursuites, car l'éditeur décrit des missions de transport.",
      "Et qui veut conduire sans compétition trouve assez de place dans le mode libre."
     ]
    },
@@ -425,7 +425,7 @@
    ],
    [
     "Comporte-t-il des achats ?",
-    "Non, il n'y en a aucun."
+    "Aucun achat intégré dans City Bus Simulator Driving Games."
    ],
    [
     "Y a-t-il de l'arabe ?",

@@ -57,7 +57,7 @@
     "h2": "ما هي Drive Quest",
     "p": [
      "Drive Quest لعبة قيادة في عالم مفتوح: لا مسار واحد ولا سباق واحد، بل خريطة تمشي فيها كما تريد.",
-     "الناشر Tridy Games، والتقييم 4.6 من 1492 تقييمًا، والاتجاه أفقي.",
+     "Tridy Games هي المطوّر، و4.6 من 1492 لاعبًا قيّموها، واللعب بالعرض.",
      "والوصف يفتح بجملة واحدة: الطريق لك لتستكشفه.",
      "واللعبة لا تفرض ترتيبًا: يمكن أن تبدأ بتحدٍّ أو برحلة بين مدينتين."
     ]
@@ -84,9 +84,9 @@
    {
     "h2": "35 سيارة",
     "p": [
-     "خمس وثلاثون سيارة قابلة للتعديل، وهذا أكبر رقم في وصف الناشر.",
+     "خمس وثلاثون سيارة قابلة للتعديل، وهذا أكبر رقم في هذه الصفحة.",
      "والتعديل يعني أن السيارة ليست لونًا فقط، بل شيئًا يُبنى على مقاس صاحبه.",
-     "ولا يذكر الوصف ما يُعدّل بالتحديد، ولا إن كان التعديل يؤثر على الأداء.",
+     "ولا يذكر السجل ما يُعدّل بالتحديد، ولا إن كان التعديل يؤثر على الأداء.",
      "ومع هذا العدد يصبح الاختيار نفسه قرارًا: سيارة للميناء وأخرى للطريق السريع."
     ]
    },
@@ -113,8 +113,8 @@
     "h2": "الشاشة الأفقية",
     "p": [
      "أفقي، وهو ما تحتاجه سيارة في عالم مفتوح.",
-     "وتعمل على الهاتفين والحاسوب بحسب بيانات المتجر.",
-     "والتحكم باللمس مذكور في بيانات المتجر، لكن مفاتيحه التفصيلية على الهاتف غير مذكورة."
+     "وتعمل على الهاتفين والحاسوب بحسب السجل.",
+     "والتحكم باللمس مذكور في السجل، لكن مفاتيحه التفصيلية على الهاتف غير مذكورة."
     ]
    },
    {
@@ -130,7 +130,7 @@
     "p": [
      "حقل المشتريات سلبي: لا شراء داخلي.",
      "فالسيارات الـ35 تُفتح باللعب لا بالدفع، كما يفهم من الوصف.",
-     "ولا يذكر الوصف عملات ولا طريقة كسبها.",
+     "ولا يذكر السجل عملات ولا طريقة كسبها.",
      "ومن ثمّ فالخريطة كلها مفتوحة من البداية إن استطعت الوصول إليها."
     ]
    },
@@ -202,7 +202,7 @@
    {
     "h2": "Thirty five cars",
     "p": [
-     "Thirty five vehicles can be customised, and that is the largest number on this page.",
+     "Thirty five vehicles can be customised, and that is the largest number in the publisher's description.",
      "Customising means the car is not only a colour but something built to its owner's measure.",
      "With that many, the choice itself becomes a decision: one car for the port and another for the highway.",
      "And a player who changes cars often learns the map faster, since every vehicle shows a different corner of it."
@@ -230,9 +230,9 @@
    {
     "h2": "Screen, languages and purchases",
     "p": [
-     "The orientation is landscape, which is what a car in an open world needs, and the record lists both phones and a computer.",
+     "The orientation is landscape, which is what a car in an open world needs, and the store page lists both phones and a computer.",
      "English is the only language announced, so the menus and the challenges keep their English names.",
-     "The store field is negative on in-game purchases, so the thirty five cars open through play rather than through payment.",
+     "The game carries no in-game purchases, so the thirty five cars open through play rather than through payment.",
      "Every car is reached by driving rather than by paying."
     ]
    },
@@ -301,7 +301,7 @@
    {
     "h2": "Trente cinq voitures",
     "p": [
-     "Trente cinq véhicules se personnalisent, et c'est le plus grand chiffre de cette page.",
+     "Trente cinq véhicules se personnalisent, et c'est le plus grand chiffre du descriptif de l'éditeur.",
      "Personnaliser veut dire que la voiture n'est pas qu'une couleur mais une chose bâtie à la mesure de son propriétaire.",
      "Avec ce nombre, le choix devient lui même une décision : une voiture pour le port et une autre pour l'autoroute.",
      "Et qui change souvent de voiture apprend la carte plus vite, car chaque véhicule montre un coin différent."
@@ -329,9 +329,9 @@
    {
     "h2": "Écran, langues et achats",
     "p": [
-     "L'orientation est en paysage, ce dont une voiture en monde ouvert a besoin, et le relevé annonce les deux téléphones et un ordinateur.",
+     "L'orientation est en paysage, ce dont une voiture en monde ouvert a besoin, et l'éditeur annonce les deux téléphones et un ordinateur.",
      "L'anglais est la seule langue annoncée, donc les menus et les défis gardent leurs noms anglais.",
-     "Le champ du magasin est négatif sur les achats intégrés, donc les trente cinq voitures s'ouvrent par le jeu et non par le paiement.",
+     "Le jeu ne comporte aucun achat intégré, donc les trente cinq voitures s'ouvrent par le jeu et non par le paiement.",
      "Chaque voiture s'atteint en conduisant plutôt qu'en payant."
     ]
    },
@@ -389,7 +389,7 @@
    ],
    [
     "هل فيها عربية؟",
-    "لا، الإنجليزية هي اللغة الوحيدة في بيانات المتجر."
+    "لا، الإنجليزية هي اللغة الوحيدة في السجل."
    ]
   ],
   "en": [
@@ -415,7 +415,7 @@
    ],
    [
     "Is there Arabic?",
-    "No, English is the only language in the record."
+    "No, English is the only language announced."
    ]
   ],
   "fr": [
@@ -437,11 +437,11 @@
    ],
    [
     "Comporte-t-il des achats ?",
-    "Non, il n'y en a aucun."
+    "Aucun achat intégré dans Drive Quest."
    ],
    [
     "Y a-t-il de l'arabe ?",
-    "Non, l'anglais est la seule langue du relevé."
+    "Non, l'anglais est la seule langue de l'éditeur."
    ]
   ]
  },

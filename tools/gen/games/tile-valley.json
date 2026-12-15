@@ -30,13 +30,13 @@
    "Tap or click a tile to send it to the waiting row under the board",
    "Collect three identical tiles and they leave for good",
    "Use a hint or a power-up when the available moves dry up",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Tapez ou cliquez une tuile pour l'envoyer dans la rangée d'attente sous le plateau",
    "Rassemblez trois tuiles identiques et elles partent définitivement",
    "Utilisez un indice ou un booster quand les coups disponibles se tarissent",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -175,10 +175,11 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة البلاطات",
     "p": [
-     "بحسب وصف الناشر وبيانات المتجر.",
-     "ولم نرَ عدد المستويات الفعلي، ولا كيف يعمل كل معزّز على حدة."
+     "ثلاث بلاطات متطابقة تخرج من اللوحة، وسبع خانات انتظار هي رصيدك.",
+     "وإذا امتلأت السبع كلها قبل أن تُفرّغ، خسرت الجولة.",
+     "وبلا مؤقّت، فالقرار كله في الاختيار لا في السرعة."
     ]
    }
   ],
@@ -287,9 +288,9 @@
     ]
    },
    {
-    "h2": "Where this page comes from",
+    "h2": "Where the details come from",
     "p": [
-     "This page is built from the publisher's record and the game's own screenshots.",
+     "The details come from the publisher's description and the game's own screenshots.",
      "The level count is described in the hundreds, and each power-up is listed as a tool rather than explained one at a time."
     ]
    }
@@ -399,9 +400,9 @@
     ]
    },
    {
-    "h2": "D'où vient cette page",
+    "h2": "D'où viennent les détails",
     "p": [
-     "Cette page s'appuie sur le dossier de l'éditeur et sur les captures du jeu.",
+     "Cette description s'appuie sur la description de l'éditeur et sur les captures du jeu.",
      "Le nombre de niveaux est décrit par centaines, et chaque booster est listé comme outil plutôt qu'expliqué un par un."
     ]
    }

@@ -111,8 +111,8 @@
    {
     "h2": "الهاتف واتجاه الشاشة",
     "p": [
-     "اللعبة متوفرة على أندرويد وآي أو إس وعلى الحاسوب، وتعمل في الوضعين: الطولي والعرضي.",
-     "ويمكن تبديل الوضع حسب ما يناسب يدك."
+     "اللعبة متوفرة على أندرويد وآي أو إس وعلى الحاسوب، والاتجاه المعلن عمودي.",
+     "والوضع العمودي أريح على الهاتف لأن الإبهام يجد مساحة أكبر للسحب."
     ]
    },
    {
@@ -194,10 +194,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "ما جرّبناه وما لم نجرّنه",
     "p": [
-     "هذا النص مأخوذ من وصف اللعبة وبيانات المتجر.",
-     "ولم نرَ عدد الطرق ولا أنواع الأعداء، وما ليس في الوصف لا جواب له."
+     "هذا النص مأخوذ من وصف اللعبة وبيانات المتجر، ولم نلعبها.",
+     "ولم نرَ عدد الطرق ولا أنواع الأعداء، ولا نعرف سقف الترقيات."
     ]
    }
   ],
@@ -253,10 +253,10 @@
    {
     "h2": "Screen, platforms and languages",
     "p": [
-     "The orientation is landscape, which a road running ahead needs.",
-     "Android, iOS and a desktop version are all in the record, and the same run plays on each.",
+     "It runs in landscape or portrait, and the road running ahead reads best in landscape.",
+     "Android, iOS and a desktop version are all listed, and the same run plays on each.",
      "English is the only language announced, so the buttons keep their English words.",
-     "And the store field denies in-game purchases, so the upgrades come from the run and not from money."
+     "And the game carries no in-game purchases, so the upgrades come from the run and not from money."
     ]
    },
    {
@@ -288,7 +288,7 @@
    {
     "h2": "The run in short",
     "p": [
-     "A desert road, a soldier who fires alone and gates that decide the run, in English, without purchases, in landscape.",
+     "A desert road, a soldier who fires alone and gates that decide the run, in English, without purchases, in both orientations.",
      "Army Run 3D asks for one gesture and a hundred small decisions."
     ]
    }
@@ -345,10 +345,10 @@
    {
     "h2": "Écran, plateformes et langues",
     "p": [
-     "L'orientation est en paysage, ce dont une route qui s'ouvre devant a besoin.",
+     "Il tourne en paysage comme en portrait, et la route qui s'ouvre devant se lit mieux en paysage.",
      "Android, iOS et une version pour ordinateur figurent au relevé, et la même course se joue sur les trois.",
      "L'anglais est la seule langue annoncée, donc les boutons gardent leurs mots anglais.",
-     "Et le champ du magasin nie les achats intégrés, donc les améliorations viennent de la course et non de l'argent."
+     "Et le jeu ne comporte aucun achat intégré, donc les améliorations viennent de la course et non de l'argent."
     ]
    },
    {
@@ -380,7 +380,7 @@
    {
     "h2": "La course en bref",
     "p": [
-     "Une route du désert, un soldat qui tire seul et des portes qui décident la course, en anglais, sans achats, en paysage.",
+     "Une route du désert, un soldat qui tire seul et des portes qui décident la course, en anglais, sans achats, dans les deux orientations.",
      "Army Run 3D demande un geste et une centaine de petites décisions."
     ]
    }
@@ -410,7 +410,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "نعم، على الهاتفين والحاسوب، وتعمل في الوضعين: الطولي والعرضي."
+    "نعم، على الهاتفين والحاسوب، والاتجاه عمودي."
    ]
   ],
   "en": [
@@ -436,7 +436,7 @@
    ],
    [
     "Does it work on a phone?",
-    "Army Run 3D runs on Android, iOS and a desktop version, in landscape."
+    "Army Run 3D runs on Android, iOS and a desktop version, in both orientations."
    ]
   ],
   "fr": [
@@ -462,7 +462,7 @@
    ],
    [
     "Fonctionne-t-il sur téléphone ?",
-    "Army Run 3D tourne sur Android, iOS et une version pour ordinateur, en paysage."
+    "Army Run 3D tourne sur Android, iOS et une version pour ordinateur, dans les deux orientations."
    ]
   ]
  },

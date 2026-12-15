@@ -29,13 +29,13 @@
    "Turn a ring until it comes free, then let go and it disappears on its own",
    "Free every ring and clip to finish the level",
    "One touch for the turn, with a mouse standing in for the finger on a computer",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
+   "The publisher's control list, with the game's own screenshots"
   ],
   "fr": [
    "Tournez un anneau jusqu'à ce qu'il se libère, puis lâchez et il disparaît seul",
    "Libérez tous les anneaux et clips pour terminer le niveau",
    "Un seul toucher pour la rotation, la souris remplaçant le doigt sur ordinateur",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+   "Liste de l'éditeur, avec les captures du jeu"
   ]
  },
  "meta": {
@@ -58,7 +58,7 @@
     "h2": "ما هي Spin the Rings",
     "p": [
      "Spin the Rings لغز حلقات متشابكة: كل حلقة مقيّدة بمشبك، والمطلوب أن تُحرّرها.",
-     "الناشر Lissnikov Games، والتقييم 4.2 من 29 تقييمًا، والاتجاه عمودي.",
+     "Lissnikov Games وراءها، وتقييمها 4.2 بين 29 تقييمًا، والحلقات بالطول.",
      "واسمها هو الحركة الوحيدة فيها: دوّر.",
      "وهي من الألعاب التي تُفهم من أول لمسة، فلا تعليم ولا شرح."
     ]
@@ -89,7 +89,7 @@
      "ومعنى ذلك أن اللعبة تُلعب بقدر ما تريد، لا بقدر ما فيها.",
      "ومن هنا فالتقدّم فيها بلا سقف مذكور.",
      "ومن هنا فالجلسة تنتهي بمزاج اللاعب لا بنهاية اللعبة.",
-     "ومن هنا فلا قائمة مستويات ولا شاشة نهاية مذكورة في بيانات المتجر."
+     "ومن هنا فلا قائمة مستويات ولا شاشة نهاية مذكورة في السجل."
     ]
    },
    {
@@ -126,7 +126,7 @@
     "h2": "الشاشة العمودية",
     "p": [
      "الاتجاه عمودي، وهو ما يناسب حلقات مرصوصة في مساحة مربّعة.",
-     "وفي بيانات المتجر نسخة للهاتفين مع نسخة للحاسوب.",
+     "وفي السجل نسخة للهاتفين مع نسخة للحاسوب.",
      "فاللعبة تُفتح على الهاتف كما تُفتح على الحاسوب.",
      "ومن هنا فالحلقات تُرى كلها بلا تمرير."
     ]
@@ -134,7 +134,7 @@
    {
     "h2": "اللغات",
     "p": [
-     "خمس لغات في بيانات المتجر: الإنجليزية والألمانية والإسبانية والفرنسية والروسية.",
+     "خمس لغات في السجل: الإنجليزية والألمانية والإسبانية والفرنسية والروسية.",
      "ولا نص كثير في اللعبة، فالقاعدة بصرية.",
      "والعربية ليست في القائمة.",
      "ومن هنا فالواجهة لا تحتاج ترجمة للفهم."
@@ -143,9 +143,9 @@
    {
     "h2": "الشراء",
     "p": [
-     "ووصف الناشر يذكر أن فيها شراءً داخليًا.",
-     "ولا يفصّل وصف الناشر ما يُشترى به.",
-     "فنكتب أن الشراء موجود، ولا تفصيل في الوصف يُنقل هنا.",
+     "والسجل يذكر أن فيها شراءً داخليًا.",
+     "ولا يفصّل السجل ما يُشترى به.",
+     "فنكتب أن الشراء موجود، ولا نضيف وصفًا لم يُذكر.",
      "ومن يريد أن يلعب بلا شراء يجد الطريق نفسه أمامه."
     ]
    },
@@ -254,8 +254,8 @@
    {
     "h2": "Purchases",
     "p": [
-     "This one carries in-game purchases as well.",
-     "We report that they exist and add no description of what a purchase contains.",
+     "This one is free with optional purchases as well.",
+     "They exist; what a purchase contains is not described for Spin the Rings.",
      "A player who would rather not spend still has the same road in front of them."
     ]
    },
@@ -357,8 +357,8 @@
    {
     "h2": "Les achats",
     "p": [
-     "Celui-ci comporte aussi des achats intégrés.",
-     "Nous rapportons qu'ils existent et n'ajoutons aucune description de leur contenu.",
+     "Celui-ci est gratuit, avec des achats facultatifs.",
+     "Ils existent, et leur contenu n'est pas décrit pour Spin the Rings.",
      "Qui préfère ne pas dépenser garde la même route devant lui."
     ]
    },
@@ -413,7 +413,7 @@
    ],
    [
     "هل فيها مشتريات؟",
-    "نعم، حقل المشتريات في بيانات المتجر إيجابي."
+    "نعم، حقل المشتريات في السجل إيجابي."
    ],
    [
     "هل فيها عربية؟",

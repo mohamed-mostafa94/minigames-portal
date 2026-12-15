@@ -57,7 +57,7 @@
     "h2": "ما هي Expand.io",
     "p": [
      "Expand.io لعبة سيطرة على الأرض: كل ما تتحرك فيه يصبح لك، وكل ما يتحرك فيه خصمك يصبح له.",
-     "الناشر BelyjRagen، والتقييم 4.4 من 235 تقييمًا، والاتجاه عمودي.",
+     "BelyjRagen وراءها، و4.4 تقييمها من 235، وتُفتح طوليًا.",
      "واسمها يقول الفكرة: توسّع، ثم حافظ على ما أخذته.",
      "وهي من ألعاب المتصفح التي تبدأ في ثانية وتنتهي في دقائق، فالجلسة قصيرة والقرارات متراكمة."
     ]
@@ -85,7 +85,7 @@
     "p": [
      "الوصف يذكر مناورة الخصوم، أي أن اللعبة لا تعطيك هدفًا ثابتًا بل لاعبين يتحركون معك.",
      "ومن هنا فالمهارة في قراءة حركة الخصم قبل أن يقطع حدك، لا في سرعة يدك.",
-     "ولا يذكر الوصف عدد الخصوم ولا إن كانوا لاعبين حقيقيين أو حاسوبًا.",
+     "ولا يذكر السجل عدد الخصوم ولا إن كانوا لاعبين حقيقيين أو حاسوبًا.",
      "ومن يقرأ الخريطة يعرف من الخصم الذي يتوسّع بسرعة، لأنه الأضعف في الدفاع."
     ]
    },
@@ -93,7 +93,7 @@
     "h2": "الهدف",
     "p": [
      "الهدف المعلن أن تصبح أكبر لاعب على الخريطة، وليس أن تُنهي مستوى.",
-     "ومعنى ذلك أن الجولة تنتهي بانتهاء الخصوم أو بانتهاء الوقت، ووصف الناشر لا يحدد أيهما.",
+     "ومعنى ذلك أن الجولة تنتهي بانتهاء الخصوم أو بانتهاء الوقت، والسجل لا يحدد أيهما.",
      "وما يبقى في كل الأحوال هو نسبة الأرض التي تسيطر عليها.",
      "ولا يوجد مستوى تعليمي مذكور، فالقاعدة تُفهم من أول قطع للحدود."
     ]
@@ -119,16 +119,16 @@
    {
     "h2": "المنصات",
     "p": [
-     "وصف الناشر يذكر نسخة أندرويد ونسخة حاسوب، ولا يذكر نسخة آي أو إس.",
+     "السجل يذكر نسخة أندرويد ونسخة حاسوب، ولا يذكر نسخة آي أو إس.",
      "والاتجاه عمودي، وهو ما يناسب خريطة تُرى من فوق.",
      "ومن هنا فاللعبة معروضة للهواتف أندرويد والحواسيب، لا لكل هاتف.",
-     "ومن هنا فمن يلعب على آي أو إس لا يجد نسخة معلنة في بيانات المتجر."
+     "ومن هنا فمن يلعب على آي أو إس لا يجد نسخة معلنة في السجل."
     ]
    },
    {
     "h2": "اللغتان",
     "p": [
-     "الإنجليزية والروسية في بيانات المتجر.",
+     "الإنجليزية والروسية في السجل.",
      "ولا نص كثير في اللعبة، فالفكرة تُفهم من أول حركة.",
      "والعربية غير مذكورة في القائمة المعلنة."
     ]
@@ -136,9 +136,9 @@
    {
     "h2": "الشراء",
     "p": [
-     "وصف الناشر يقول إنها بلا شراء.",
+     "السجل يقول إنها بلا شراء.",
      "فالجولة كلها على حساب الحركة، ولا شيء يشتري لك أرضًا.",
-     "ولا يذكر الوصف إعلانات.",
+     "ولا يذكر السجل إعلانات.",
      "ومن ثمّ فالخريطة كلها تُكسب بالحركة."
     ]
    },
@@ -174,7 +174,7 @@
     "h2": "What Expand.io is",
     "p": [
      "A game of ground control: whatever you drive across becomes yours, and whatever an opponent crosses becomes theirs.",
-     "The publisher is BelyjRagen, the rating sits at 4.4 from 235 reviews, and the screen is portrait.",
+     "The publisher is BelyjRagen, the rating sits at 4.4 from 235 reviews, and the screen works in portrait or landscape.",
      "Its name states the idea, expand and then hold what you took.",
      "It starts in a second and ends in minutes, so a session is short and the decisions pile up."
     ]
@@ -234,8 +234,8 @@
    {
     "h2": "Platforms and languages",
     "p": [
-     "The record lists an Android build and a computer version, and no iOS build.",
-     "The orientation is portrait, which suits a map seen from above.",
+     "The store page lists an Android build and a computer version, and no iOS build.",
+     "It runs in portrait or landscape, and the upright view suits a map seen from above.",
      "English and Russian are announced, and Arabic is not in the list.",
      "And there is little text in the game, since the idea is understood from the first movement."
     ]
@@ -243,7 +243,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The record says the game carries no purchases, so a whole round is settled by movement and nothing buys you ground.",
+     "The publisher says the game carries no purchases, so a whole round is settled by movement and nothing buys you ground.",
      "And the whole map is earned by steering."
     ]
    },
@@ -277,7 +277,7 @@
     "h2": "Ce qu'est Expand.io",
     "p": [
      "Un jeu de contrôle du sol : ce que vous traversez devient à vous, et ce qu'un adversaire traverse devient à lui.",
-     "L'éditeur est BelyjRagen, la note est de 4.4 sur 235 avis, et l'écran est en portrait.",
+     "L'éditeur est BelyjRagen, la note est de 4.4 sur 235 avis, et l'écran fonctionne en portrait comme en paysage.",
      "Son nom dit l'idée, s'étendre puis garder ce qu'on a pris.",
      "Il commence en une seconde et finit en minutes, donc la séance est courte et les décisions s'accumulent."
     ]
@@ -337,8 +337,8 @@
    {
     "h2": "Plateformes et langues",
     "p": [
-     "Le relevé annonce une version Android et une version pour ordinateur, et aucune version iOS.",
-     "L'orientation est en portrait, ce qui convient à une carte vue du dessus.",
+     "L'éditeur annonce une version Android et une version pour ordinateur, et aucune version iOS.",
+     "Il tourne en portrait comme en paysage, et la vue verticale convient à une carte vue du dessus.",
      "L'anglais et le russe sont annoncés, et l'arabe n'est pas dans la liste.",
      "Et il y a peu de texte dans le jeu, car l'idée se comprend au premier déplacement."
     ]
@@ -346,7 +346,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le relevé dit que le jeu ne comporte aucun achat, donc une manche entière se règle au mouvement et rien n'achète du sol.",
+     "L'éditeur dit que le jeu ne comporte aucun achat, donc une manche entière se règle au mouvement et rien n'achète du sol.",
      "Et toute la carte se gagne en dirigeant."
     ]
    },
@@ -383,7 +383,7 @@
    ],
    [
     "هل هناك زر هجوم؟",
-    "لا يذكر الوصف أي زر هجوم، فالحركة هي الأداة."
+    "لا يذكر السجل أي زر هجوم، فالحركة هي الأداة."
    ],
    [
     "كيف ألعب على الهاتف؟",
@@ -425,7 +425,7 @@
    ],
    [
     "Is there Arabic?",
-    "No, the two languages announced are English and Russian."
+    "Expand.io is announced in English and Russian only."
    ]
   ],
   "fr": [
@@ -451,7 +451,7 @@
    ],
    [
     "Y a-t-il de l'arabe ?",
-    "Non, les deux langues annoncées sont l'anglais et le russe."
+    "Expand.io est annoncé en anglais et en russe seulement."
    ]
   ]
  },

@@ -30,13 +30,13 @@
    "Click two identical tiles that sit next to each other, horizontally or vertically, to remove them",
    "Two tiles in the same row or column can be linked even with empty space between them",
    "Matching tiles can be moved into the same row or column first",
-   "Publisher's control list; we have not played it ourselves"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "Cliquez deux tuiles identiques voisines, à l'horizontale ou à la verticale, pour les retirer",
    "Deux tuiles d'une même rangée ou colonne se lient même avec du vide entre elles",
    "On peut d'abord déplacer des tuiles identiques dans une même rangée ou colonne",
-   "Liste de l'éditeur ; nous n'y avons pas joué nous-mêmes"
+   "Liste de l'éditeur, telle que publiée"
   ]
  },
  "meta": {
@@ -45,7 +45,7 @@
    "description": "لغز وصل قطع متشابهة في صف واحد أو عمود واحد حتى تفرغ اللوحة كاملة، مع وصل يجوز عبر الفراغ، وشاشة عمودية وبلا شراء داخلي."
   },
   "en": {
-   "title": "Mahjong Puzzle: Tile Match: link identical tiles | Box Games",
+   "title": "Mahjong Puzzle: Tile Match: connect the tiles",
    "description": "A tile-linking puzzle: tap two identical tiles in one row or column, across the empty space if needed, and clear the whole board."
   },
   "fr": {
@@ -59,7 +59,7 @@
     "h2": "ما هي Mahjong Puzzle: Tile Match",
     "p": [
      "Mahjong Puzzle: Tile Match لعبة وصل قطع: تبحث عن قطعتين متشابهتين في مسار واحد وتزيلهما معًا.",
-     "الناشر Orange B، والتقييم 4.2 من 202 تقييمًا، والاتجاه عمودي.",
+     "Orange B ناشرها، و4.2 تقييمها من 202، واللوحة بالطول.",
      "ويُصنّفها المتجر ضمن ألغاز ومطابقة وماهجونغ ومنطق، وهي معروضة في قوائم مختارة على أندرويد وآي أو إس معًا."
     ]
    },
@@ -93,7 +93,7 @@
     "h2": "شرط الفوز",
     "p": [
      "الفوز بسيط في وصفه: أن تفرغ اللوحة.",
-     "ولا يذكر الوصف ما يحدث إذا لم يبق أي وصل ممكن، ولا هل هناك خلط أو إعادة. ولا تفصيل له في وصف الناشر.",
+     "ولا يذكر السجل ما يحدث إذا لم يبق أي وصل ممكن، ولا هل هناك خلط أو إعادة. فلا نكتب عنهما.",
      "وكل ما بعد التفريغ غير مذكور: لا نتيجة ولا نجوم ولا مستوى تالٍ موصوف.",
      "ومن يقرأ اللوحة جيدًا يصل إلى آخر قطعة بلا أن يعلق، وهذا هو المهارة الوحيدة التي تطلبها اللعبة.",
      "وكل ما تفعله يُقاس بسؤال واحد: هل اقتربت من لوحة فارغة أم لا."
@@ -103,7 +103,7 @@
     "h2": "لماذا الاسم ماهجونغ",
     "p": [
      "الاسم يستعير كلمة ماهجونغ، لكن القاعدة المعلنة ليست لعبة الماهجونغ الكلاسيكية بطبقاتها الثلاث.",
-     "فوصف الناشر يصف وصل قطع متشابهة في صف أو عمود، وهذا ما نكتبه، لا القاعدة التي يتوقعها من يعرف الماهجونغ.",
+     "فالسجل يصف وصل قطع متشابهة في صف أو عمود، وهذا ما نكتبه، لا القاعدة التي يتوقعها من يعرف الماهجونغ.",
      "ومن هنا فائدة قراءة التعليمات قبل الاسم، لأن التوقّع الخاطئ يجعل اللوحة تبدو غريبة بلا سبب."
     ]
    },
@@ -127,7 +127,7 @@
    {
     "h2": "اللغتان",
     "p": [
-     "لغتان في بيانات المتجر: الإنجليزية والروسية.",
+     "لغتان في السجل: الإنجليزية والروسية.",
      "فالعربية غير موجودة، والواجهة إنجليزية لمن يفتحها من هنا.",
      "والروسية مع الإنجليزية تعني جمهورين لا جمهورًا واحدًا، وهو ما يفسّر صغر عدد التقييمات."
     ]
@@ -135,8 +135,8 @@
    {
     "h2": "الشراء",
     "p": [
-     "لا شراء داخلي بحسب حقل وصف الناشر.",
-     "ولا يذكر الوصف إعلانات، فلا نضيف ما لم يُذكر.",
+     "لا شراء داخلي بحسب حقل السجل.",
+     "ولا يذكر السجل إعلانات، فلا نضيف ما لم يُذكر.",
      "ومن يلعبها لا يجد ما يشتريه، فالتقدّم كله من فهم اللوحة."
     ]
    },
@@ -233,7 +233,7 @@
    {
     "h2": "Two languages",
     "p": [
-     "The record declares English and Russian.",
+     "The publisher's description declares English and Russian.",
      "Arabic is not among them, so the interface opens in English from here, and a game serving two language audiences rather than one explains part of its modest rating count."
     ]
    },
@@ -343,7 +343,7 @@
    {
     "h2": "Deux langues",
     "p": [
-     "Le dossier déclare l'anglais et le russe.",
+     "La description de l'éditeur déclare l'anglais et le russe.",
      "L'arabe n'en fait pas partie, l'interface s'ouvre donc en anglais d'ici, et un jeu qui sert deux publics linguistiques plutôt qu'un explique en partie son nombre d'avis modeste."
     ]
    },
@@ -401,7 +401,7 @@
    ],
    [
     "هل هي ماهجونغ كلاسيكي؟",
-    "وصف الناشر يصف وصل قطع متشابهة في صف أو عمود، لا لعبة الطبقات الكلاسيكية."
+    "السجل يصف وصل قطع متشابهة في صف أو عمود، لا لعبة الطبقات الكلاسيكية."
    ],
    [
     "هل فيها مشتريات؟",
@@ -427,7 +427,7 @@
    ],
    [
     "Is it classic mahjong?",
-    "The record describes linking identical tiles along a row or column, not the classic layered game."
+    "The publisher's description describes linking identical tiles along a row or column, not the classic layered game."
    ],
    [
     "Does it cost anything?",
@@ -453,7 +453,7 @@
    ],
    [
     "Est-ce du mahjong classique ?",
-    "Le dossier décrit la liaison de tuiles identiques sur une rangée ou une colonne, pas le jeu classique en couches."
+    "La description de l'éditeur décrit la liaison de tuiles identiques sur une rangée ou une colonne, pas le jeu classique en couches."
    ],
    [
     "Le jeu est-il payant ?",
