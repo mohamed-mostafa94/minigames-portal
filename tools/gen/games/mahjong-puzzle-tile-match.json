@@ -1,0 +1,473 @@
+{
+ "slug": "mahjong-puzzle-tile-match",
+ "name": "Mahjong Puzzle: Tile Match",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/mahjong-puzzle-tile-match?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/mahjong-puzzle-tile-match-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/mahjong-puzzle-tile-match-240.webp",
+  "120": "/assets/icons/v2/mahjong-puzzle-tile-match-120.webp"
+ },
+ "lede": {
+  "ar": "Mahjong Puzzle: Tile Match لغز وصل قطع: تنقر قطعتين متشابهتين في صف واحد أو عمود واحد فتُزالان، والهدف تفريغ اللوحة. الوصل يجوز عبر الفراغ، والاتجاه عمودي.",
+  "en": "Mahjong Puzzle: Tile Match is a tile-linking puzzle: tap two identical tiles in the same row or the same column and both leave the board, with matches allowed across the gap between them.",
+  "fr": "Mahjong Puzzle: Tile Match est un puzzle de liaison : tapez deux tuiles identiques dans la même rangée ou la même colonne et les deux quittent le plateau, les liaisons restant permises par-dessus le vide."
+ },
+ "controls": {
+  "ar": [
+   "انقر قطعتين متشابهتين متجاورتين أفقيًا أو رأسيًا لتزيلهما",
+   "يجوز الوصل بين قطعتين في الصف نفسه أو العمود نفسه ولو كان بينهما فراغ",
+   "الهدف: تفريغ اللوحة كاملة"
+  ],
+  "en": [
+   "Click two identical tiles that sit next to each other, horizontally or vertically, to remove them",
+   "Two tiles in the same row or column can be linked even with empty space between them",
+   "Matching tiles can be moved into the same row or column first",
+   "Publisher's control list; we have not played it ourselves"
+  ],
+  "fr": [
+   "Cliquez deux tuiles identiques voisines, à l'horizontale ou à la verticale, pour les retirer",
+   "Deux tuiles d'une même rangée ou colonne se lient même avec du vide entre elles",
+   "On peut d'abord déplacer des tuiles identiques dans une même rangée ou colonne",
+   "Liste de l'éditeur ; nous n'y avons pas joué nous-mêmes"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Mahjong Puzzle: Tile Match: وصل وأزل",
+   "description": "لغز وصل قطع متشابهة في صف واحد أو عمود واحد حتى تفرغ اللوحة كاملة، مع وصل يجوز عبر الفراغ، وشاشة عمودية وبلا شراء داخلي."
+  },
+  "en": {
+   "title": "Mahjong Puzzle: Tile Match",
+   "description": "A tile-linking puzzle: tap two identical tiles in one row or column, across the empty space if needed, and clear the whole board."
+  },
+  "fr": {
+   "title": "Mahjong Puzzle : relier les tuiles",
+   "description": "Puzzle de liaison : tapez deux tuiles identiques dans une rangée ou une colonne, par-dessus le vide s'il le faut, et videz tout le plateau."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Mahjong Puzzle: Tile Match",
+    "p": [
+     "Mahjong Puzzle: Tile Match لعبة وصل قطع: تبحث عن قطعتين متشابهتين في مسار واحد وتزيلهما معًا.",
+     "الناشر Orange B، والتقييم 4.2 من 202 تقييمًا، والاتجاه عمودي.",
+     "ويُصنّفها المتجر ضمن ألغاز ومطابقة وماهجونغ ومنطق، وهي معروضة في قوائم مختارة على أندرويد وآي أو إس معًا."
+    ]
+   },
+   {
+    "h2": "القاعدة الأولى",
+    "p": [
+     "التعليمات تطلب النقر على قطعتين متجاورتين أفقيًا أو رأسيًا لتكوين الوصل.",
+     "أي أن الجوار وحده لا يكفي إن لم يكن التشابه موجودًا، والتشابه وحده لا يكفي إن لم يكن هناك مسار.",
+     "والتشابه هو المفتاح، والمسار هو الشرط، ومن يفقد أحدهما لا يستطيع الإزالة.",
+     "والمسار قد يكون بين قطعتين متجاورتين أو بين قطعتين تفصلهما قطع أخرى في الصف نفسه."
+    ]
+   },
+   {
+    "h2": "الوصل عبر الفراغ",
+    "p": [
+     "لكن القاعدة تتوسّع: يجوز وصل قطعتين في الصف نفسه أو العمود نفسه ولو كان بينهما فراغ.",
+     "وهذه الجملة تغيّر اللعبة، لأنها تسمح بمسارات بعيدة لا يراها من يبحث عن الجار المباشر فقط.",
+     "ولهذا يفضّل بعض اللاعبين البدء بالمسافات الطويلة لأنها تفتح صفوفًا كاملة بخطوة واحدة."
+    ]
+   },
+   {
+    "h2": "تحريك القطع",
+    "p": [
+     "التعليمات تذكر خطوة أخرى: أن تنقل القطع المتشابهة إلى الصف أو العمود نفسه.",
+     "ومعنى ذلك أن بعض اللوحات لا تُحلّ بالوصل المباشر بل بإعادة ترتيب أولًا.",
+     "وهذه الخطوة تجعل اللعبة أقرب إلى إعادة ترتيب منها إلى بحث عن زوج، ومن ينسى التحريك يجد نفسه عالقًا.",
+     "وإعادة الترتيب تفتح مسارات جديدة، فما كان بعيدًا يصبح قريبًا بعد نقل قطعة واحدة."
+    ]
+   },
+   {
+    "h2": "شرط الفوز",
+    "p": [
+     "الفوز بسيط في وصفه: أن تفرغ اللوحة.",
+     "ولا يذكر السجل ما يحدث إذا لم يبق أي وصل ممكن، ولا هل هناك خلط أو إعادة. فلا نكتب عنهما.",
+     "وكل ما بعد التفريغ غير مذكور: لا نتيجة ولا نجوم ولا مستوى تالٍ موصوف.",
+     "ومن يقرأ اللوحة جيدًا يصل إلى آخر قطعة بلا أن يعلق، وهذا هو المهارة الوحيدة التي تطلبها اللعبة.",
+     "وكل ما تفعله يُقاس بسؤال واحد: هل اقتربت من لوحة فارغة أم لا."
+    ]
+   },
+   {
+    "h2": "لماذا الاسم ماهجونغ",
+    "p": [
+     "الاسم يستعير كلمة ماهجونغ، لكن القاعدة المعلنة ليست لعبة الماهجونغ الكلاسيكية بطبقاتها الثلاث.",
+     "فالسجل يصف وصل قطع متشابهة في صف أو عمود، وهذا ما نكتبه، لا القاعدة التي يتوقعها من يعرف الماهجونغ.",
+     "ومن هنا فائدة قراءة التعليمات قبل الاسم، لأن التوقّع الخاطئ يجعل اللوحة تبدو غريبة بلا سبب."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "كل شيء بالنقر: قطعة ثم قطعة.",
+     "وعلى الهاتف بالإصبع، وعلى الحاسوب بالماوس، دون اختلاف في القاعدة.",
+     "ولا سحب ولا إفلات، فكل قرار نقرة واحدة لا تحتاج تدريبًا.",
+     "ويمكن اللعب باليد نفسها بلا تبديل، فالنقرتان لا تحتاجان إمساكًا خاصًا."
+    ]
+   },
+   {
+    "h2": "الشاشة العمودية",
+    "p": [
+     "الاتجاه عمودي، وهو ما يناسب لوحة تصطفّ فيها الصفوف بعضها فوق بعض.",
+     "والنسخ المعلنة: أندرويد وآي أو إس والحاسوب.",
+     "والصفوف القصيرة على الهاتف تجعل المسافات بين القطع أوضح للعين."
+    ]
+   },
+   {
+    "h2": "اللغتان",
+    "p": [
+     "لغتان في السجل: الإنجليزية والروسية.",
+     "فالعربية غير موجودة، والواجهة إنجليزية لمن يفتحها من هنا.",
+     "والروسية مع الإنجليزية تعني جمهورين لا جمهورًا واحدًا، وهو ما يفسّر صغر عدد التقييمات."
+    ]
+   },
+   {
+    "h2": "الشراء",
+    "p": [
+     "لا شراء داخلي بحسب حقل السجل.",
+     "ولا يذكر السجل إعلانات، فلا نضيف ما لم يُذكر.",
+     "ومن يلعبها لا يجد ما يشتريه، فالتقدّم كله من فهم اللوحة."
+    ]
+   },
+   {
+    "h2": "نصائح للبداية",
+    "p": [
+     "ابحث عن القطعتين اللتين تفصل بينهما أطول مسافة قبل أن تبحث عن الجارتين، فالمساحة الطويلة تُنظّف أسرع.",
+     "ولا تفتح صفًا جديدًا قبل أن تُغلق صفًا قديمًا، فاللوحة تُقرأ بالصفوف لا بالقطع.",
+     "وابدأ من الصفوف المزدحمة، فالصف الفارغ يُستخدم لاحقًا كمسار لا كمكان للقطع."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "لمن يحب ألغاز الملاحظة الهادئة التي لا تحتاج سرعة.",
+     "وليست لمن يريد قصة أو حركة: الشاشة ثابتة والعمل كله في العين.",
+     "ومناسبة لمن يلعب على الهاتف في الانتظار، لأن الجولة لا تفرض وقتًا ولا حركة.",
+     "وهي هادئة بما يكفي لتُفتح بعد يوم طويل، بشرط أن تحب الملاحظة لا الحركة."
+    ]
+   },
+   {
+    "h2": "في سطرين",
+    "p": [
+     "قطعتان متشابهتان في مسار واحد تُزالان، والهدف لوحة فارغة، بلغتين بلا عربية وبلا شراء."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A board of tiles, and a single job: find two that look the same, link them, and watch both disappear.",
+     "The publisher is Orange B, the rating is 4.2 from 202 ratings, and the store lists it under puzzles, matching, mahjong, brain and logic."
+    ]
+   },
+   {
+    "h2": "The first rule",
+    "p": [
+     "The instructions ask for two adjacent tiles, clicked horizontally or vertically, to form the link.",
+     "So being neighbours is not enough on its own unless the pictures agree, and agreeing pictures do not help without a path between them."
+    ]
+   },
+   {
+    "h2": "Linking across the gap",
+    "p": [
+     "The rule then widens: two tiles in the same row or the same column can be joined even when empty space lies between them.",
+     "That single line changes the game, because it opens routes that a player hunting only for direct neighbours will never see.",
+     "It is also why long links are worth looking for first: one of them can open a whole row in a single move."
+    ]
+   },
+   {
+    "h2": "Moving tiles first",
+    "p": [
+     "The instructions add another step, which is to move matching tiles into the same row or column.",
+     "Some boards therefore cannot be cleared by linking alone, and need a little rearranging before the pairs line up.",
+     "Forget that step and the board looks stuck for no visible reason."
+    ]
+   },
+   {
+    "h2": "Winning",
+    "p": [
+     "The win is simple to describe: the board ends up empty.",
+     "Everything the game asks for is in that sentence, and the only skill it demands is reading the board well enough to reach the last tile without trapping yourself."
+    ]
+   },
+   {
+    "h2": "Why the name says mahjong",
+    "p": [
+     "The title borrows the word, but the rule printed in the instructions is not the classic layered mahjong.",
+     "Here you link identical tiles along a row or a column, which is a flatter idea, and anyone who arrives expecting the stacked version will find a different puzzle."
+    ]
+   },
+   {
+    "h2": "Reading the board by rows",
+    "p": [
+     "The tiles are easier to follow in rows than one at a time, because a row is where the links live.",
+     "Working a crowded row down to empty space gives you room to manoeuvre, and an empty row becomes a corridor for later links rather than a place to put things."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "Everything is a click: one tile, then another. A finger on a phone, a mouse on a computer, and the rule does not shift.",
+     "There is no dragging and no dropping, so each decision stays a single tap that needs no practice."
+    ]
+   },
+   {
+    "h2": "The upright screen",
+    "p": [
+     "The layout is portrait, which suits a board whose rows stack one above the other.",
+     "The listed versions are Android, iOS and desktop, and short rows on a phone make the gaps between tiles easier for the eye to judge."
+    ]
+   },
+   {
+    "h2": "Two languages",
+    "p": [
+     "The record declares English and Russian.",
+     "Arabic is not among them, so the interface opens in English from here, and a game serving two language audiences rather than one explains part of its modest rating count."
+    ]
+   },
+   {
+    "h2": "Purchases and ads",
+    "p": [
+     "Nothing in the store listing is sold for money, so a round costs only the time you give it.",
+     "No advertising is mentioned either, and the whole of the progress comes from understanding the board."
+    ]
+   },
+   {
+    "h2": "Tips for the start",
+    "p": [
+     "Look for the pair with the longest distance between them before you look for neighbours, since a long link clears faster.",
+     "Start with the crowded rows, and keep an empty one for a corridor rather than for storage.",
+     "If two moves look equal, take the one that opens a column as well as a row."
+    ]
+   },
+   {
+    "h2": "A small audience",
+    "p": [
+     "Two hundred and two ratings is a small figure by store standards, so the game should not be sold as a hit.",
+     "The score itself is 4.2, which puts it above average among the people who did play."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes a quiet observation puzzle with no clock running against them.",
+     "It is not for a player after a story or movement: the screen holds still and all the work happens in the eye.",
+     "It also fits a phone in a queue, because a round demands neither speed nor motion."
+    ]
+   },
+   {
+    "h2": "In two lines",
+    "p": [
+     "Two identical tiles on one path leave together, the goal is an empty board, and the whole thing runs in two languages with nothing to buy."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un plateau de tuiles, et une seule tâche : trouver deux tuiles semblables, les relier, et voir les deux disparaître.",
+     "L'éditeur est Orange B, la note de 4,2 sur 202 avis, et le magasin le classe en puzzle, appariement, mahjong, réflexion et logique."
+    ]
+   },
+   {
+    "h2": "La première règle",
+    "p": [
+     "Les instructions demandent deux tuiles voisines, cliquées à l'horizontale ou à la verticale, pour former la liaison.",
+     "Être voisines ne suffit donc pas si les images diffèrent, et des images identiques n'aident pas sans chemin entre elles."
+    ]
+   },
+   {
+    "h2": "Relier par-dessus le vide",
+    "p": [
+     "La règle s'élargit ensuite : deux tuiles d'une même rangée ou d'une même colonne se joignent même quand du vide les sépare.",
+     "Cette seule ligne change le jeu, car elle ouvre des trajets qu'un joueur cherchant uniquement le voisin direct ne verra jamais.",
+     "C'est aussi pourquoi les longues liaisons se cherchent d'abord : l'une d'elles peut ouvrir toute une rangée d'un coup."
+    ]
+   },
+   {
+    "h2": "Déplacer avant de relier",
+    "p": [
+     "Les instructions ajoutent une étape, celle de déplacer des tuiles identiques dans une même rangée ou colonne.",
+     "Certains plateaux ne se vident donc pas par la seule liaison, et demandent un peu de rangement avant que les paires s'alignent.",
+     "Oubliez cette étape et le plateau paraît bloqué sans raison visible."
+    ]
+   },
+   {
+    "h2": "La victoire",
+    "p": [
+     "La victoire se décrit simplement : le plateau finit vide.",
+     "Tout ce que le jeu demande tient dans cette phrase, et la seule habileté requise est de lire le plateau assez bien pour atteindre la dernière tuile sans s'enfermer."
+    ]
+   },
+   {
+    "h2": "Pourquoi le nom dit mahjong",
+    "p": [
+     "Le titre emprunte le mot, mais la règle imprimée dans les instructions n'est pas le mahjong classique en couches.",
+     "Ici on relie des tuiles identiques le long d'une rangée ou d'une colonne, une idée plus plate, et qui arrive en attendant la version empilée trouve une autre énigme."
+    ]
+   },
+   {
+    "h2": "Lire le plateau par rangées",
+    "p": [
+     "Les tuiles se suivent mieux par rangées qu'une à une, car c'est dans la rangée que vivent les liaisons.",
+     "Amener une rangée chargée jusqu'au vide donne de la place pour manœuvrer, et une rangée vide devient un couloir pour les liaisons suivantes plutôt qu'un rangement."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Tout est un clic : une tuile, puis une autre. Un doigt sur téléphone, une souris sur ordinateur, et la règle ne bouge pas.",
+     "Aucun glisser-déposer, donc chaque décision reste un seul tap qui ne demande aucune pratique."
+    ]
+   },
+   {
+    "h2": "L'écran vertical",
+    "p": [
+     "La disposition est verticale, ce qui convient à un plateau dont les rangées s'empilent.",
+     "Les versions listées sont Android, iOS et ordinateur, et les rangées courtes sur téléphone rendent les écarts entre tuiles plus faciles à juger."
+    ]
+   },
+   {
+    "h2": "Deux langues",
+    "p": [
+     "Le dossier déclare l'anglais et le russe.",
+     "L'arabe n'en fait pas partie, l'interface s'ouvre donc en anglais d'ici, et un jeu qui sert deux publics linguistiques plutôt qu'un explique en partie son nombre d'avis modeste."
+    ]
+   },
+   {
+    "h2": "Achats et publicité",
+    "p": [
+     "Rien dans la fiche du magasin ne s'achète, une manche ne coûte donc que le temps qu'on lui donne.",
+     "Aucune publicité n'est mentionnée non plus, et tout le progrès vient de la compréhension du plateau."
+    ]
+   },
+   {
+    "h2": "Conseils de départ",
+    "p": [
+     "Cherchez la paire la plus éloignée avant de chercher les voisines, car une longue liaison vide plus vite.",
+     "Commencez par les rangées chargées et gardez-en une vide comme couloir plutôt que comme réserve.",
+     "Si deux coups semblent égaux, prenez celui qui ouvre une colonne en plus d'une rangée."
+    ]
+   },
+   {
+    "h2": "Un public restreint",
+    "p": [
+     "Deux cent deux avis, c'est peu à l'échelle d'un magasin, donc le jeu ne doit pas être présenté comme un succès.",
+     "La note elle-même est de 4,2, ce qui le place au-dessus de la moyenne chez ceux qui y ont joué."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime une énigme d'observation tranquille, sans chronomètre contre soi.",
+     "Pas à qui cherche une histoire ou du mouvement : l'écran ne bouge pas et le travail se fait dans l'œil.",
+     "Cela convient aussi à un téléphone dans une file d'attente, une manche n'exigeant ni vitesse ni geste."
+    ]
+   },
+   {
+    "h2": "En deux lignes",
+    "p": [
+     "Deux tuiles identiques sur un même trajet partent ensemble, le but est un plateau vide, et le tout tourne en deux langues sans rien à acheter."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أزيل قطعتين؟",
+    "انقر قطعتين متشابهتين متجاورتين أفقيًا أو رأسيًا."
+   ],
+   [
+    "هل يجب أن تكونا متلاصقتين؟",
+    "لا، يجوز الوصل في الصف أو العمود نفسه ولو بينهما فراغ."
+   ],
+   [
+    "ما شرط الفوز؟",
+    "تفريغ اللوحة من القطع."
+   ],
+   [
+    "هل هي ماهجونغ كلاسيكي؟",
+    "السجل يصف وصل قطع متشابهة في صف أو عمود، لا لعبة الطبقات الكلاسيكية."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "لا، حقل المشتريات في السجل سلبي."
+   ],
+   [
+    "هل فيها عربية؟",
+    "لا، اللغتان المعلنتان هما الإنجليزية والروسية."
+   ]
+  ],
+  "en": [
+   [
+    "How do I remove two tiles?",
+    "Click two identical tiles that are next to each other, horizontally or vertically."
+   ],
+   [
+    "Do they have to touch?",
+    "No. Two tiles in the same row or column link even with empty space between them."
+   ],
+   [
+    "What wins a round?",
+    "Clearing the board of tiles."
+   ],
+   [
+    "Is it classic mahjong?",
+    "The record describes linking identical tiles along a row or column, not the classic layered game."
+   ],
+   [
+    "Does it cost anything?",
+    "No. Nothing in this one is sold, so a round costs only your time."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "No. Only English and Russian are listed, so it opens in English here."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment retirer deux tuiles ?",
+    "Cliquez deux tuiles identiques voisines, à l'horizontale ou à la verticale."
+   ],
+   [
+    "Doivent-elles se toucher ?",
+    "Non. Deux tuiles d'une même rangée ou colonne se lient même avec du vide entre elles."
+   ],
+   [
+    "Qu'est-ce qui gagne une manche ?",
+    "Vider le plateau de ses tuiles."
+   ],
+   [
+    "Est-ce du mahjong classique ?",
+    "Le dossier décrit la liaison de tuiles identiques sur une rangée ou une colonne, pas le jeu classique en couches."
+   ],
+   [
+    "Le jeu est-il payant ?",
+    "Non. Rien ne s'y vend, une manche ne coûte que du temps."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Non. Seuls l'anglais et le russe sont listés, il s'ouvre donc en anglais ici."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

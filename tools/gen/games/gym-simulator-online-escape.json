@@ -1,0 +1,473 @@
+{
+ "slug": "gym-simulator-online-escape",
+ "name": "Gym Simulator Online, Escape",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/gym-simulator-online-escape?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/gym-simulator-online-escape-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/gym-simulator-online-escape-240.webp",
+  "120": "/assets/icons/v2/gym-simulator-online-escape-120.webp"
+ },
+ "lede": {
+  "ar": "Gym Simulator Online لعبة تمرين وهروب: تستيقظ محبوسًا في قلعة، فتتمرّن بالحديد وتكبر عضلاتك أمام عينك، وتقاتل الزعماء حتى تحطّم جدران القلعة وتخرج.",
+  "en": "Gym Simulator Online is a training and escape game: you wake locked in a fortress, train with iron until your body grows in front of your eyes, and fight bosses until the castle walls break and you walk out.",
+  "fr": "Gym Simulator Online est un jeu d'entraînement et d'évasion : on se réveille enfermé dans une forteresse, on s'entraîne avec de la fonte jusqu'à voir son corps grandir, et on affronte des boss jusqu'à ce que les murs du château cèdent."
+ },
+ "controls": {
+  "ar": [
+   "الحاسوب: WASD أو الأسهم للحركة، وSpace للقفز، والزر الأيسر للضرب، والزر الأيمن لتدوير الكاميرا",
+   "الهاتف: عصا للحركة، ولمس يمين الشاشة لتدوير الكاميرا، وزر للقفز، ولمس أي مكان للضرب",
+   "قائمة الناشر، ولم نتمرّن ولا ضربنا زعيمًا"
+  ],
+  "en": [
+   "On a computer, WASD or the arrows move, Space jumps, the left button hits and the right button turns the camera",
+   "On a phone, a stick moves, the right of the screen turns the camera, a button jumps and a touch anywhere hits",
+   "One button for hitting, so position and timing decide the fight"
+  ],
+  "fr": [
+   "Sur ordinateur, WASD ou les flèches déplacent, espace saute, le bouton gauche frappe et le droit tourne la caméra",
+   "Sur téléphone, un stick déplace, la droite de l'écran tourne la caméra, un bouton saute et un toucher n'importe où frappe",
+   "Un seul bouton pour frapper, donc la position et le timing décident du combat"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Gym Simulator: تمرين وهروب",
+   "description": "لعبة تمرين وهروب: تستيقظ محبوسًا في قلعة كبيرة، وتتمرّن بالحديد فيكبر جسمك أمام عينك، وتهزم الزعماء حتى تحطّم الجدران وتخرج."
+  },
+  "en": {
+   "title": "Gym Simulator Online: grow until the wall breaks",
+   "description": "Train in a fortress until your body grows, fight the bosses, then smash the castle walls and walk out. Online competitions and a ranking."
+  },
+  "fr": {
+   "title": "Gym Simulator Online : grandir jusqu'à casser le mur",
+   "description": "Entraînez-vous dans une forteresse jusqu'à grandir, battez les boss, puis cassez les murs du château et sortez. Compétitions et classement."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Gym Simulator",
+    "p": [
+     "لعبة تمرين وهروب: تبدأ محبوسًا في قلعة كبيرة، والقاعدة فيها واحدة: من يقوى يخرج.",
+     "تصنّفها بيانات المتجر ضمن ألعاب الهروب والعقبات والأكشن، وتحت وسم التمرين، ومطوّرها Spaniel Games."
+    ]
+   },
+   {
+    "h2": "الفكرة: القوة هي المفتاح",
+    "p": [
+     "الهدف الذي يكتبه الناشر أن تصير ضخمًا بما يكفي لتحطّم جدران القلعة بجسدك، وأن تهزم كل زعيم في طريقك.",
+     "فالخروج ليس لغزًا يُحلّ ولا بابًا يُفتح، بل نتيجة مباشرة لما رفعته."
+    ]
+   },
+   {
+    "h2": "التمرين",
+    "p": [
+     "التمرين في اللعبة بسيط ومباشر: تمرين ضغط، ورفع أثقال، وسحق دمبل.",
+     "والوصف يقول إن التمرين ليس مملًا لأن النتيجة تُرى: جسم الشخصية يكبر أمام عينك بعد كل حصة."
+    ]
+   },
+   {
+    "h2": "النمو المرئي",
+    "p": [
+     "أقوى جملة في الوصف أن النمو مرئي لا رقمي: أنت ترى الشخصية تكبر.",
+     "وهذا ما يفرّق اللعبة عن ألعاب الأرقام: الحجم على الشاشة هو مقياس التقدّم، وهو ما يجعل الجلسة القصيرة مُرضية."
+    ]
+   },
+   {
+    "h2": "نقاط القوة",
+    "p": [
+     "نقاط القوة تُكسب من التمرين، وتُصرف على الأشكال، ويذكر الناشر أن مقدارها يؤثّر في الضرر الذي تُحدثه في كل ضربة أثناء قتال الزعماء.",
+     "فهي ليست عملة تجميل فقط: ما تجمعه من تمرين يظهر في القتال."
+    ]
+   },
+   {
+    "h2": "الكؤوس",
+    "p": [
+     "الكؤوس تُكسب من معارك الزعماء، وتُصرف على الحيوانات الأليفة، ويُشترط جمعها للانتقال إلى المستوى التالي.",
+     "فالزعيم ليس عقبة في الطريق فقط، بل شرط عبور: من لا يهزمه لا يكمل."
+    ]
+   },
+   {
+    "h2": "الحيوانات من البيض",
+    "p": [
+     "الوصف يذكر حيوانات أليفة تخرج من بيض، وأنها تعطي دفعات وتسرّع التمرين إلى عشرة أضعاف.",
+     "وهذا يعني أن التقدّم يمكن أن يتسارع بمجموعة لا بالتمرين وحده."
+    ]
+   },
+   {
+    "h2": "الترتيب والمنافسة",
+    "p": [
+     "في اللعبة مسابقات أونلاين ونظام ترتيب يصعد بك من مبتدئ إلى عملاق أسطوري.",
+     "والوصف يخاطب اللاعب بأن يثبت لأصدقائه أنه آلة، فالمنافسة هنا اجتماعية أكثر منها رياضية."
+    ]
+   },
+   {
+    "h2": "الأشكال",
+    "p": [
+     "يذكر الناشر أشكالًا وقصّات شعر وأجنحة تُفتح.",
+     "ولا يقول إنها تغيّر القوة، فلا نكتب ذلك."
+    ]
+   },
+   {
+    "h2": "التحكم على الحاسوب",
+    "p": [
+     "الحركة بـWASD أو الأسهم، والقفز بـSpace، والضرب بالزر الأيسر، وتدوير الكاميرا بالزر الأيمن.",
+     "والضرب هنا زر واحد لا تركيبة، فاللعبة تقوم على الحركة والتوقيت لا على مهارة أزرار."
+    ]
+   },
+   {
+    "h2": "التحكم على الهاتف",
+    "p": [
+     "على الهاتف عصا للحركة، ولمس يمين الشاشة لتدوير الكاميرا، وزر للقفز، ولمس أي مكان للضرب.",
+     "ولمس أي مكان للضرب يعني أن الضرب متاح دائمًا، وأن ما يحدّك هو موقعك لا الزر."
+    ]
+   },
+   {
+    "h2": "الهاتف والاتجاه",
+    "p": [
+     "بيانات المتجر تشمل الهاتفين والحاسوب، واللعب بالعرض.",
+     "والاتجاه العرضي مناسب لقتال فيه زعماء بحجم كبير: تحتاج أن ترى ما يقترب منك على جانبي الشاشة."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "خمس لغات معلنة: الإنجليزية والألمانية والإسبانية والروسية والتركية، ولا عربية.",
+     "والواجهة فيها أسماء ترقيات وحيوانات ورتب، فمن لا يقرأ لغة الواجهة يحتاج أن يتعلّمها بالموضع."
+    ]
+   },
+   {
+    "h2": "المشتريات",
+    "p": [
+     "السجل يذكر وجود مشتريات داخل اللعبة، ولا يفصّل ما يُشترى بالمال الحقيقي.",
+     "فنكتب ما ورد ولا نزيد."
+    ]
+   },
+   {
+    "h2": "نصائح للبداية",
+    "p": [
+     "لا تقاتل زعيمًا قبل أن ترفع نقاط قوتك، فالضرر الذي تُحدثه يعتمد عليها.",
+     "اجمع الكؤوس أولًا، فهي شرط الانتقال إلى المستوى التالي لا مكافأة إضافية.",
+     "وإذا كان التمرين بطيئًا، فالوصف يذكر أن الحيوانات تسرّعه، فابحث عنها قبل أن تكرّر الحصص."
+    ]
+   },
+   {
+    "h2": "خلاصة",
+    "p": [
+     "لعبة تقوم على وعد واحد: أن ترى نفسك تكبر. التمرين يعطي نقاط قوة، والزعماء يعطون كؤوسًا، والجدران تسقط حين يكفي الحجم.",
+     "وكل ما فيها يقود إلى اللحظة نفسها: أن تحطّم القلعة التي بدأت محبوسًا فيها."
+    ]
+   },
+   {
+    "h2": "لماذا القلعة بدل الصالة",
+    "p": [
+     "الوصف لا يضعك في صالة رياضية عادية، بل في قلعة محصّنة تُشبه سجنًا: الباب ليس هو المخرج، والجدار هو ما يُفتح بالقوة.",
+     "وهذا يجعل التمرين هدفًا لا هواية: كل حصة تقرّبك من الخروج، لا من رقم على شاشة."
+    ]
+   },
+   {
+    "h2": "ما يبطئ اللاعب",
+    "p": [
+     "أكثر ما يبطئ التقدّم هو القتال مبكرًا: زعيم أقوى من نقاطك يعيدك إلى التمرين من جديد.",
+     "ومن يقرأ الترتيب أولًا يعرف أن الكؤوس شرط عبور لا مكافأة، فيقاتل حين يكون جاهزًا لا حين يجد بابًا."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يحب ألعاب النمو السريع والقتال البسيط، ومن يريد جلسة قصيرة فيها تقدّم مرئي.",
+     "ولا تناسب من يريد قتالًا بتقنيات أو قصة أو تحكمًا معقّدًا."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Gym Simulator Online is",
+    "p": [
+     "A training and escape game: you start locked in a large fortress, and the rule inside it is a single one, whoever grows strong gets out.",
+     "The store files it under escape, obstacle and action games, with a training tag, and the developer is Spaniel Games."
+    ]
+   },
+   {
+    "h2": "Strength is the key",
+    "p": [
+     "The publisher's goal is to become big enough to smash the castle walls with your body and to beat every boss on the way.",
+     "So the exit is not a puzzle to solve or a door to find, it is the direct result of what you lifted."
+    ]
+   },
+   {
+    "h2": "The training",
+    "p": [
+     "Training is simple and direct: press-ups, weights, and a dumbbell crush.",
+     "And the description says the training is not dull because the result shows, since the body grows in front of you after every session."
+    ]
+   },
+   {
+    "h2": "Growth you can see",
+    "p": [
+     "The strongest sentence in the description is that growth is visible rather than numeric: you watch the character get bigger.",
+     "That is what separates this from games of figures, because size on screen is the measure of progress and a short session still feels like one."
+    ]
+   },
+   {
+    "h2": "Power points",
+    "p": [
+     "Power points come from training and are spent on looks, and the publisher says their amount affects the damage of every hit in a boss fight.",
+     "So they are not a cosmetic currency, since what you gather in the gym shows up in the fight."
+    ]
+   },
+   {
+    "h2": "Trophies",
+    "p": [
+     "Trophies come from boss fights and are spent on pets, and collecting them is required to move to the next level.",
+     "A boss is therefore not only an obstacle on the road but a condition of passage, and whoever does not beat it does not continue."
+    ]
+   },
+   {
+    "h2": "Pets from eggs",
+    "p": [
+     "Pets come out of eggs and give boosts that speed training up to ten times.",
+     "Progress can therefore be accelerated by a collection and not only by training."
+    ]
+   },
+   {
+    "h2": "The ranking",
+    "p": [
+     "Online competitions and a ranking system run from rookie up to mythical titan.",
+     "The description addresses the player as someone proving to his friends that he is a machine, which makes the competition social rather than athletic."
+    ]
+   },
+   {
+    "h2": "Looks",
+    "p": [
+     "Skins, hairstyles and wings are unlocked, and they change how the character reads on screen."
+    ]
+   },
+   {
+    "h2": "Controls on a computer and a phone",
+    "p": [
+     "On a computer the arrows or WASD move, the space bar jumps, the left button hits and the right button turns the camera.",
+     "On a phone a stick moves, a touch on the right of the screen turns the camera, a button jumps, and a touch anywhere hits.",
+     "Touching anywhere means the hit is always available, so what limits you is where you stand rather than which button you press."
+    ]
+   },
+   {
+    "h2": "Phone, screen, language and purchases",
+    "p": [
+     "The store data covers both phones and the computer, and the play is landscape, which a fight with large bosses needs, since you have to see what approaches from either side.",
+     "Five languages are announced: English, German, Spanish, Russian and Turkish, with no Arabic.",
+     "And Gym Simulator Online lists in-game purchases."
+    ]
+   },
+   {
+    "h2": "Advice for the start",
+    "p": [
+     "Do not fight a boss before raising your power points, because the damage you deal depends on them.",
+     "Collect trophies first, since they are the condition for the next level rather than a bonus.",
+     "And if training feels slow, the pets are what speed it up, so look for them before repeating sessions."
+    ]
+   },
+   {
+    "h2": "In short",
+    "p": [
+     "Gym Simulator Online rests on one promise, that you watch yourself grow: training gives power points, bosses give trophies, and the walls fall when the size is enough.",
+     "The fortress is the point of the design, because the wall is what opens by strength and not the door.",
+     "A gym would have made the training a hobby, and a fortress makes it a way out: the door is not the exit, and the wall is what opens by strength.",
+     "What slows a player most is fighting early, since a boss above your power points sends you back to the iron for another stretch.",
+     "So Gym Simulator Online suits anyone who likes quick growth and simple combat, and not anyone looking for techniques, a story or complicated controls."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Gym Simulator Online",
+    "p": [
+     "Un jeu d'entraînement et d'évasion : on commence enfermé dans une grande forteresse, et la règle à l'intérieur est unique, qui devient fort sort.",
+     "Le magasin le classe en jeux d'évasion, d'obstacles et d'action, avec une étiquette d'entraînement, et le développeur est Spaniel Games."
+    ]
+   },
+   {
+    "h2": "La force est la clé",
+    "p": [
+     "L'objectif de l'éditeur est de devenir assez grand pour casser les murs du château avec son corps et battre chaque boss sur la route.",
+     "La sortie n'est donc ni une énigme à résoudre ni une porte à trouver, elle est le résultat direct de ce qu'on a soulevé."
+    ]
+   },
+   {
+    "h2": "L'entraînement",
+    "p": [
+     "L'entraînement est simple et direct : des pompes, de la fonte et un écrasement d'haltère.",
+     "Et la description dit que l'entraînement n'est pas ennuyeux parce que le résultat se voit, le corps grandissant devant vous après chaque séance."
+    ]
+   },
+   {
+    "h2": "Une croissance visible",
+    "p": [
+     "La phrase la plus forte de la description est que la croissance est visible et non chiffrée : on regarde le personnage grandir.",
+     "C'est ce qui sépare ce jeu des jeux de chiffres, car la taille à l'écran est la mesure du progrès et une séance courte reste satisfaisante."
+    ]
+   },
+   {
+    "h2": "Les points de force",
+    "p": [
+     "Les points de force viennent de l'entraînement et se dépensent en apparences, et l'éditeur dit que leur montant influence les dégâts de chaque coup contre un boss.",
+     "Ce n'est donc pas une monnaie décorative, car ce qu'on récolte à la salle se voit dans le combat."
+    ]
+   },
+   {
+    "h2": "Les trophées",
+    "p": [
+     "Les trophées viennent des combats de boss et se dépensent en animaux, et les réunir est la condition pour passer au niveau suivant.",
+     "Un boss n'est donc pas seulement un obstacle sur la route mais une condition de passage, et qui ne le bat pas ne continue pas."
+    ]
+   },
+   {
+    "h2": "Les animaux venus des oeufs",
+    "p": [
+     "Les animaux sortent d'oeufs et donnent des élans qui accélèrent l'entraînement jusqu'à dix fois.",
+     "Le progrès peut donc s'accélérer par une collection et pas seulement par l'entraînement."
+    ]
+   },
+   {
+    "h2": "Le classement",
+    "p": [
+     "Des compétitions en ligne et un classement vont de débutant à titan mythique.",
+     "La description s'adresse au joueur comme à quelqu'un qui prouve à ses amis qu'il est une machine, ce qui rend la compétition sociale plutôt que sportive."
+    ]
+   },
+   {
+    "h2": "Les apparences",
+    "p": [
+     "Des apparences, des coiffures et des ailes se débloquent, et elles changent la façon dont le personnage se lit à l'écran."
+    ]
+   },
+   {
+    "h2": "Les commandes sur ordinateur et sur téléphone",
+    "p": [
+     "Sur ordinateur les flèches ou WASD déplacent, la barre d'espace saute, le bouton gauche frappe et le droit tourne la caméra.",
+     "Sur téléphone un stick déplace, un toucher à droite de l'écran tourne la caméra, un bouton saute, et un toucher n'importe où frappe.",
+     "Toucher n'importe où veut dire que le coup est toujours disponible, donc ce qui vous limite est votre position et non la touche."
+    ]
+   },
+   {
+    "h2": "Téléphone, écran, langue et achats",
+    "p": [
+     "Les données du magasin couvrent les deux téléphones et l'ordinateur, et le jeu est en paysage, ce dont un combat avec de gros boss a besoin, car il faut voir ce qui approche des deux côtés.",
+     "Cinq langues sont annoncées : anglais, allemand, espagnol, russe et turc, sans arabe.",
+     "Et Gym Simulator Online indique des achats intégrés."
+    ]
+   },
+   {
+    "h2": "Conseils pour le départ",
+    "p": [
+     "Ne combattez pas un boss avant d'avoir monté vos points de force, car les dégâts que vous infligez en dépendent.",
+     "Réunissez d'abord les trophées, car ils sont la condition du niveau suivant et non un bonus.",
+     "Et si l'entraînement paraît lent, ce sont les animaux qui l'accélèrent, donc cherchez-les avant de répéter des séances."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "Gym Simulator Online repose sur une promesse, se regarder grandir : l'entraînement donne des points de force, les boss donnent des trophées, et les murs tombent quand la taille suffit.",
+     "La forteresse est le coeur du dessin, car c'est le mur qui s'ouvre par la force et non la porte.",
+     "Une salle de sport aurait fait de l'entraînement un loisir, et une forteresse en fait une sortie : la porte n'est pas l'issue, et c'est le mur qui s'ouvre par la force.",
+     "Ce qui ralentit le plus un joueur est de combattre trop tôt, car un boss au-dessus de vos points de force vous renvoie à la fonte pour une autre série.",
+     "Gym Simulator Online convient donc à qui aime la croissance rapide et le combat simple, et non à qui cherche des techniques, une histoire ou des commandes compliquées."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "ما هدف اللعبة؟",
+    "أن تكبر بما يكفي لتحطّم جدران القلعة وتهزم كل زعيم في طريقك."
+   ],
+   [
+    "كيف أكبر؟",
+    "بالتمرين: تمرين ضغط ورفع أثقال ودمبل، ويظهر النمو على الشخصية مباشرة."
+   ],
+   [
+    "ما نقاط القوة؟",
+    "تُكسب من التمرين وتُصرف على الأشكال، ومقدارها يؤثّر في الضرر ضد الزعماء."
+   ],
+   [
+    "ما الكؤوس؟",
+    "تُكسب من معارك الزعماء وتُصرف على الحيوانات، وهي شرط الانتقال للمستوى التالي."
+   ],
+   [
+    "هل فيها منافسة؟",
+    "نعم، مسابقات أونلاين ونظام ترتيب من مبتدئ إلى عملاق أسطوري."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "لا، اللغات المعلنة خمس ولا عربية بينها."
+   ]
+  ],
+  "en": [
+   [
+    "What is the goal?",
+    "To become big enough to smash the castle walls and beat every boss on the way."
+   ],
+   [
+    "How do I grow?",
+    "By training, with press-ups, weights and a dumbbell, and the growth shows on the character."
+   ],
+   [
+    "What are power points?",
+    "They come from training, they are spent on looks, and their amount affects the damage against bosses."
+   ],
+   [
+    "What are trophies?",
+    "They come from boss fights, they buy pets, and they are required to reach the next level."
+   ],
+   [
+    "Is there a competition?",
+    "Yes, online competitions and a ranking from rookie to mythical titan."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "No, five languages are announced and Arabic is not one of them."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel est le but ?",
+    "Devenir assez grand pour casser les murs du château et battre chaque boss sur la route."
+   ],
+   [
+    "Comment grandir ?",
+    "Par l'entraînement, pompes, fonte et haltère, et la croissance se voit sur le personnage."
+   ],
+   [
+    "Que sont les points de force ?",
+    "Ils viennent de l'entraînement, se dépensent en apparences, et leur montant influence les dégâts contre les boss."
+   ],
+   [
+    "Que sont les trophées ?",
+    "Ils viennent des combats de boss, achètent des animaux, et sont nécessaires pour le niveau suivant."
+   ],
+   [
+    "Y a-t-il une compétition ?",
+    "Oui, des compétitions en ligne et un classement de débutant à titan mythique."
+   ],
+   [
+    "L'interface est-elle en arabe ?",
+    "Non, cinq langues sont annoncées et l'arabe n'en fait pas partie."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

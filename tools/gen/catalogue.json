@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "action": 50,
-  "puzzle": 208,
+  "action": 52,
+  "puzzle": 214,
   "shooting": 30,
   "two-player": 14,
-  "sports": 32,
+  "sports": 33,
   "arcade": 205,
-  "racing": 23,
-  "strategy": 14,
-  "all": 573
+  "racing": 24,
+  "strategy": 15,
+  "all": 584
  },
  "games": [
   {
@@ -10559,6 +10559,204 @@
     "en": "Your Obby Labyrinth: Multiplayer Maze Adventure",
     "ar": "Your Obby Labyrinth: Multiplayer Maze Adventure",
     "fr": "Your Obby Labyrinth: Multiplayer Maze Adventure"
+   }
+  },
+  {
+   "slug": "age-of-tanks-warriors-td-war",
+   "cat": "strategy",
+   "label": null,
+   "title": {
+    "en": "Age of Tanks Warriors: one click, two caves",
+    "ar": "Age of Tanks Warriors: دفاع",
+    "fr": "Age of Tanks Warriors : un clic, deux cavernes"
+   },
+   "listed_in": [
+    "strategy"
+   ],
+   "name": {
+    "en": "Age of Tanks Warriors: TD War",
+    "ar": "Age of Tanks Warriors: TD War",
+    "fr": "Age of Tanks Warriors: TD War"
+   }
+  },
+  {
+   "slug": "arrows-out",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Arrows Out!: three hearts and a crowded board",
+    "ar": "Arrows Out!: ألغاز الأسهم والقلوب الثلاثة",
+    "fr": "Arrows Out! : trois coeurs et un plateau chargé"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Arrows Out! Puzzle Game",
+    "ar": "Arrows Out! Puzzle Game",
+    "fr": "Arrows Out! Puzzle Game"
+   }
+  },
+  {
+   "slug": "ball-sort-puzzle",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Ball Sort Puzzle: two taps and one colour per flask",
+    "ar": "Ball Sort Puzzle: رتّب الكرات بلونها",
+    "fr": "Ball Sort Puzzle : deux touchers, une couleur par fiole"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Ball Sort Puzzle: Color Sorting Logic Game",
+    "ar": "Ball Sort Puzzle: Color Sorting Logic Game",
+    "fr": "Ball Sort Puzzle: Color Sorting Logic Game"
+   }
+  },
+  {
+   "slug": "bridge-builder",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Bridge Builder: draw it and let physics judge",
+    "ar": "Bridge Builder: ارسم جسرًا واختبر حمله",
+    "fr": "Bridge Builder : dessinez et laissez la physique juger"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Bridge Builder: Physics Puzzle Game",
+    "ar": "Bridge Builder: Physics Puzzle Game",
+    "fr": "Bridge Builder: Physics Puzzle Game"
+   }
+  },
+  {
+   "slug": "burger-restaurant-simulator-3d",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Burger Restaurant Simulator 3D: from one kitchen to a chain",
+    "ar": "Burger Restaurant Simulator 3D: مطعمك الأول",
+    "fr": "Burger Restaurant Simulator 3D : d'une cuisine à une chaîne"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Burger Restaurant Simulator 3D",
+    "ar": "Burger Restaurant Simulator 3D",
+    "fr": "Burger Restaurant Simulator 3D"
+   }
+  },
+  {
+   "slug": "find-the-frog--hidden-objects",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Find the Frog: grey scenes, coloured frogs",
+    "ar": "Find the Frog: أشياء مخفيّة",
+    "fr": "Find the Frog : scènes grises, grenouilles colorées"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Find the Frog - Hidden Objects",
+    "ar": "Find the Frog - Hidden Objects",
+    "fr": "Find the Frog - Hidden Objects"
+   }
+  },
+  {
+   "slug": "fruit-merge-playgama",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Fruit Merge: one rule, one giant fruit",
+    "ar": "Fruit Merge: دمج الفواكه",
+    "fr": "Fruit Merge : une règle, un fruit géant"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Fruit Merge: Juicy Drop Game",
+    "ar": "Fruit Merge: Juicy Drop Game",
+    "fr": "Fruit Merge: Juicy Drop Game"
+   }
+  },
+  {
+   "slug": "gym-simulator-online-escape",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Gym Simulator Online: grow until the wall breaks",
+    "ar": "Gym Simulator: تمرين وهروب",
+    "fr": "Gym Simulator Online : grandir jusqu'à casser le mur"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Gym Simulator Online, Escape",
+    "ar": "Gym Simulator Online, Escape",
+    "fr": "Gym Simulator Online, Escape"
+   }
+  },
+  {
+   "slug": "mr-racer-car-racing",
+   "cat": "racing",
+   "label": null,
+   "title": {
+    "en": "MR RACER: supercar racing",
+    "ar": "MR RACER: سباق سيارات",
+    "fr": "MR RACER : course de supercars"
+   },
+   "listed_in": [
+    "racing"
+   ],
+   "name": {
+    "en": "MR RACER - Car Racing",
+    "ar": "MR RACER - Car Racing",
+    "fr": "MR RACER - Car Racing"
+   }
+  },
+  {
+   "slug": "pocket-shot-masters",
+   "cat": "sports",
+   "label": null,
+   "title": {
+    "en": "Pocket Shot Masters: 3D pool",
+    "ar": "Pocket Shot Masters: بلياردو ثلاثي الأبعاد",
+    "fr": "Pocket Shot Masters : billard 3D"
+   },
+   "listed_in": [
+    "sports"
+   ],
+   "name": {
+    "en": "Pocket Shot Masters 3D Billiards Simulation",
+    "ar": "Pocket Shot Masters 3D Billiards Simulation",
+    "fr": "Pocket Shot Masters 3D Billiards Simulation"
+   }
+  },
+  {
+   "slug": "screw-sort-3d",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Screw Sort 3D: unscrew and sort",
+    "ar": "Screw Sort 3D: فكّ المسامير ورتّبها",
+    "fr": "Screw Sort 3D : dévisser et trier"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Screw Sort 3D: Puzzle Game",
+    "ar": "Screw Sort 3D: Puzzle Game",
+    "fr": "Screw Sort 3D: Puzzle Game"
    }
   }
  ]

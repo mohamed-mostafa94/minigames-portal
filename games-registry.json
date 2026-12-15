@@ -11,7 +11,7 @@
   "two-player"
  ],
  "counts": {
-  "published": 558,
+  "published": 569,
   "available": 28,
   "rejected": 16,
   "controls-unverified-by-tooling": 2
@@ -623,6 +623,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "age-of-tanks-warriors-td-war",
+   "title": "Age of Tanks Warriors: TD War",
+   "category": "strategy",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "alex-meets-ally-autumn",
    "title": "Alex Meets Ally Autumn",
    "category": "puzzle",
@@ -819,6 +833,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "arrows-out",
+   "title": "Arrows Out! Puzzle Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "avatar-maker",
    "title": "Avatar Maker",
    "category": "puzzle",
@@ -842,6 +870,20 @@
    "tested_by": "boxgames game tester",
    "input": null,
    "published_at": "2026-12-14T11:12:56+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "ball-sort-puzzle",
+   "title": "Ball Sort Puzzle: Color Sorting Logic Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -1435,6 +1477,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "bridge-builder",
+   "title": "Bridge Builder: Physics Puzzle Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "brutal-zombies",
    "title": "Brutal Zombies",
    "category": "shooting",
@@ -1528,6 +1584,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-13T10:17:55+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "burger-restaurant-simulator-3d",
+   "title": "Burger Restaurant Simulator 3D",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -2919,6 +2989,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "find-the-frog--hidden-objects",
+   "title": "Find the Frog - Hidden Objects",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "fire-and-water-stickman",
    "title": "Fire and Water Stickman",
    "category": "two-player",
@@ -3250,6 +3334,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "fruit-merge-playgama",
+   "title": "Fruit Merge: Juicy Drop Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -3698,6 +3796,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-09T03:33:35+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "gym-simulator-online-escape",
+   "title": "Gym Simulator Online, Escape",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4893,6 +5005,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "mr-racer-car-racing",
+   "title": "MR RACER - Car Racing",
+   "category": "racing",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "mudslide-mayhem",
    "title": "Mudslide Mayhem",
    "category": "racing",
@@ -5378,6 +5504,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-06T05:28:14+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "pocket-shot-masters",
+   "title": "Pocket Shot Masters 3D Billiards Simulation",
+   "category": "sports",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -6218,6 +6358,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T01:03:50+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "screw-sort-3d",
+   "title": "Screw Sort 3D: Puzzle Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"

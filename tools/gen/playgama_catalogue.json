@@ -3301,5 +3301,388 @@
   "verified_at": "read at build time",
   "verified_from": "https://playgama.com/game/your-obby-labyrinth",
   "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "age-of-tanks-warriors-td-war",
+  "title": "Age of Tanks Warriors: TD War",
+  "gameURL": "https://playgama.com/export/game/age-of-tanks-warriors-td-war?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/age-of-tanks-warriors-td-war/big-preview/5061aadf18094454bc3abd61cef1477e?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/age-of-tanks-warriors-td-war",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "arrows-out",
+  "title": "Arrows Out! Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/arrows-out?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/arrows-out/big-preview/c4e9351ad3ca470abe0208ab5ca48bf5?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/arrows-out",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "ball-sort-puzzle",
+  "title": "Ball Sort Puzzle: Color Sorting Logic Game",
+  "gameURL": "https://playgama.com/export/game/ball-sort-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/ball-sort-puzzle/big-preview/c5a9a8d0f4ef4def947c09c135f2f875?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/ball-sort-puzzle",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "bridge-builder",
+  "title": "Bridge Builder: Physics Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/bridge-builder?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/bridge-builder/big-preview/4f12f6a379db4666a4b3141c7aa23441?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/bridge-builder",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "burger-restaurant-simulator-3d",
+  "title": "Burger Restaurant Simulator 3D",
+  "gameURL": "https://playgama.com/export/game/burger-restaurant-simulator-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/burger-restaurant-simulator-3d/big_preview/b4cbcd2693594ae1a4e6aa672025365c?width=448",
+   "https://static.playgama.com/p-img/pg/burger-restaurant-simulator-3d/icon/f38b63c74f224a768073ff42fd424ffa?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/burger-restaurant-simulator-3d",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "epic-battle-simulator-2",
+  "title": "Epic Battle Simulator 2: Tactical Strategy Game",
+  "gameURL": "https://playgama.com/export/game/epic-battle-simulator-2?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/epic-battle-simulator-2/big-preview/5c1998558eb34c5aa9d63d8843542aa5?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/epic-battle-simulator-2",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "find-the-frog--hidden-objects",
+  "title": "Find the Frog - Hidden Objects",
+  "gameURL": "https://playgama.com/export/game/find-the-frog--hidden-objects?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/preview/d7db319a5bfe4f69997161c68891d37c?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/find-the-frog--hidden-objects",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "fruit-merge-playgama",
+  "title": "Fruit Merge: Juicy Drop Game",
+  "gameURL": "https://playgama.com/export/game/fruit-merge-playgama?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/fruit-merge-playgama/big_preview/f88e2107d6554e668566d486ba0518a4?width=448",
+   "https://static.playgama.com/p-img/pg/fruit-merge-playgama/icon/7221e2b5dcd647ce9660bdf79c8133bd?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/fruit-merge-playgama",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "gym-simulator-online-escape",
+  "title": "Gym Simulator Online, Escape",
+  "gameURL": "https://playgama.com/export/game/gym-simulator-online-escape?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/gym-simulator-online-escape/big_preview/c86dc8829aa6427eadcf81f662e549de?width=448",
+   "https://static.playgama.com/p-img/pg/gym-simulator-online-escape/icon/3283b10db04241fbaa480f0aa9160a22?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/gym-simulator-online-escape",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "mahjong-puzzle-tile-match",
+  "title": "Mahjong Puzzle: Tile Match",
+  "gameURL": "https://playgama.com/export/game/mahjong-puzzle-tile-match?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/mahjong-puzzle-tile-match/big-preview/c4e6143f9d2d42188591a56b9ac0aea9?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/mahjong-puzzle-tile-match",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "mr-racer-car-racing",
+  "title": "MR RACER - Car Racing",
+  "gameURL": "https://playgama.com/export/game/mr-racer-car-racing?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/mr-racer-car-racing/big-preview/45ff957c535b47b7b3c3bc1a365201f6?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/mr-racer-car-racing",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "pocket-shot-masters",
+  "title": "Pocket Shot Masters 3D Billiards Simulation",
+  "gameURL": "https://playgama.com/export/game/pocket-shot-masters?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/pocket-shot-masters/big_preview/14193a3482ed4d61bd0628c844fb492a?width=448",
+   "https://static.playgama.com/p-img/pg/pocket-shot-masters/icon/476503b56b484397b0f406d86c69f7e0?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/pocket-shot-masters",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "screw-sort-3d",
+  "title": "Screw Sort 3D: Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/screw-sort-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/screw-sort-3d/big-preview/077844b3a0f24b178c7f3e8a53bcc2b9?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/screw-sort-3d",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "tap-3d-wood-block-away",
+  "title": "Tap 3D Wood Block Away",
+  "gameURL": "https://playgama.com/export/game/tap-3d-wood-block-away?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/tap-3d-wood-block-away/big_preview/ecdad60b756f4006aec4d3a7d8d3c55d?width=448",
+   "https://static.playgama.com/p-img/pg/tap-3d-wood-block-away/icon/c2a375f0c6b94420b2b958e797079762?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/tap-3d-wood-block-away",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
  }
 ]
