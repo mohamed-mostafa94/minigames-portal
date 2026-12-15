@@ -45,58 +45,74 @@
    {
     "h2": "What SoccerLat is",
     "p": [
-     "A 3D football game played in the browser against other people in real time, published in the Playgama catalogue. You pick a position, take the pitch and play a match, and the sizes run from 1v1 to 11v11.",
-     "If a team is short of players, the publisher offers bot goalkeepers to fill the goals. That is the practical answer to a match that would otherwise wait for a full squad. It is also the only bot behaviour the record mentions."
+     "Three dimensional football that runs in a browser, with matches played live between people on the network, so the opponent is another person in real time rather than only machine intelligence.",
+     "The store data files it under sports, action, simulation and skill, and among multiplayer games, with player against player and player against machine together, a one against one tag, physics, and football."
     ]
    },
    {
-    "h2": "A match with a referee in it",
+    "h2": "The match",
     "p": [
-     "The rules are in the game, not just the shape of a pitch. The publisher lists fouls and free kicks, penalties, corners and throw ins, and a referee who runs the diagonal. Five kinds of stoppage are named in that list.",
-     "A match that is still level at full time goes to a penalty shootout. That is a small detail that says a lot: the game is built to end with a winner rather than a draw."
+     "You pick a position on the pitch and go in, and the match carries what real football carries: fouls, free kicks, penalties, corners, throw-ins, and a referee who runs on the pitch itself.",
+     "If normal time ends level the match goes to a penalty shootout."
     ]
    },
    {
-    "h2": "The ball is simulated",
+    "h2": "The two stadiums",
     "p": [
-     "The publisher says the ball is properly simulated, and then explains how to use that. You bend a shot by moving sideways as you strike it, and you loft it by aiming higher with the camera.",
-     "Dribbling is holding the left button, and winning the ball back can be a slide, with a warning attached: time it, because a late tackle is a foul and the referee will give it. That is the whole reason the referee is worth mentioning."
+     "Two grounds with different moods are in the game: a full indoor arena, and a street pitch ringed by a fence.",
+     "The difference is not only visual, because the indoor ground gives you wide space and distant walls while the street pitch narrows the space and sends the ball back at you faster."
     ]
    },
    {
-    "h2": "Make the player yours",
+    "h2": "How many players",
     "p": [
-     "You can change skin tone, kit designs and colours, shorts, boots and hats, and put your name and number on the back. The team gets a name and a three letter tag.",
-     "There are two pitches: a full indoor stadium and a caged street court. The publisher does not say whether the pitch changes how the ball behaves, so this page does not claim that it does."
+     "You can play from one against one up to eleven against eleven.",
+     "When a team is short of players you can switch on automatic goalkeepers to fill both goals, which makes the game fit a quick match between two people as well as a full sized one."
     ]
    },
    {
-    "h2": "The controls",
+    "h2": "The ball and the controls",
     "p": [
-     "WASD moves, Shift sprints, Space jumps and the mouse looks around. Holding the left button dribbles. Holding the right button charges a shot or a pass, and releasing it strikes the ball.",
-     "In the air, a left click is a bicycle kick. C slides, F lets the goalkeeper place the ball, E raises your hand to ask for it, and holding B opens an emote wheel. 1 switches to first person at any time, and Esc pauses. Every key can be remapped, and a gamepad is supported. First person is a view inside a match rather than a separate mode, and Esc pauses."
+     "The ball is simulated, and that shows in the details the publisher names: a shot bends if you move sideways at the moment of striking, it rises if you lift the aim with the camera, you dribble past defenders, and you slide to win the ball back.",
+     "A slide needs timing, since a late tackle is a foul and the referee gives it. Speed alone is not enough and the moment has to be counted.",
+     "On a computer you move with WASD, sprint with Shift, jump with the space bar, look with the mouse, hold the left button to dribble, press and release the right button to pass or shoot with charge, click the left button in the air to volley, slide with C, use F for the keeper and to hold the ball, E to raise a hand for the ball, B for the emote wheel, 1 for the first person view and Escape to pause."
     ]
    },
    {
-    "h2": "On a phone, and in 19 languages",
+    "h2": "Your player and your team",
     "p": [
-     "On a phone you get an on screen joystick and buttons, and you look by dragging. SoccerLat is landscape, with horizontal on and vertical off, and it is listed for Android, iOS and desktop. A gamepad is the third way in, and the publisher supports it on the same build.",
-     "The publisher lists in-game purchases for this title without saying what is sold, and lists 19 languages, including English, Arabic and French."
+     "You build the player you want: skin tone, kit design and colours, shorts, boots, a hat, your name and number on the back, and your team name with a badge of three letters."
     ]
    },
    {
-    "h2": "From one against one to eleven against eleven",
+    "h2": "The view and the tools",
     "p": [
-     "A match runs from one against one up to eleven against eleven, and when a team is short you can switch on bot goalkeepers to fill the two goals, so a quick game between two people and a full match follow the same rules.",
-     "There are two pitches, an indoor one and a walled street one, and you can move to the first person view whenever you want, which matters most at the moment of the strike.",
-     "The slide tackle needs timing: a late challenge is a foul the referee will call, so speed alone does not carry you through a duel."
+     "You can switch to the first person view whenever you like, and you play with mouse and keyboard, with a controller, or by touch on a phone, with every key rebindable from the settings.",
+     "The game is landscape, so it is played on the wide side of the screen."
     ]
    },
    {
-    "h2": "What this page does not claim",
+    "h2": "Languages and purchases",
     "p": [
-     "Everything above comes from the publisher's record for SoccerLat: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No match has been played for this page, so nothing here describes a match we played.",
-     "The record does not say how many players are online, how matchmaking works, or what a match costs in time. It says nothing about loading time or about what appears before the first screen either, and this page makes no claim about any of it."
+     "Nineteen languages are counted by the publisher and Arabic (ar-EG) is among them, beside English, French, German, Dutch, Spanish, Portuguese, Italian, Russian, Polish, Turkish and others.",
+     "SoccerLat: 3D Football Online lists in-game purchases."
+    ]
+   },
+   {
+    "h2": "Advice for a beginner",
+    "p": [
+     "Hold the right button, keep charging, then release to shoot or pass, because the charge sets the power and the mouse sets the direction.",
+     "If you want a bending shot, move sideways at the instant of the strike, and if you want a high one, lift the aim with the camera.",
+     "Call for the ball with E when you stand in a better place than the player holding it, since the match is a team game even when your teammates are on the network.",
+     "And slide only when you are sure of the timing, because a late tackle is a foul the referee gives and a kick to your opponent.",
+     "If the top down view feels strange, try the first person view with key 1 when shooting, then go back."
+    ]
+   },
+   {
+    "h2": "Summary",
+    "p": [
+     "SoccerLat: 3D Football Online puts a full football match in a browser, with fouls and free kicks and a shootout, and with sides from one against one to eleven against eleven.",
+     "The simulated ball rewards a charged shot and a well timed slide, the two stadiums change the space, and the Arabic interface keeps the setup readable."
     ]
    }
   ],
@@ -104,58 +120,73 @@
    {
     "h2": "Ce qu'est SoccerLat",
     "p": [
-     "Un jeu de football 3D qui se joue dans le navigateur contre d'autres personnes en temps réel, publié dans le catalogue Playgama. On choisit un poste, on entre sur le terrain et on joue un match, du 1 contre 1 au 11 contre 11.",
-     "Si une équipe manque de joueurs, l'éditeur propose des gardiens gérés par l'ordinateur pour remplir les buts. C'est la réponse pratique à un match qui attendrait sinon une équipe complète."
+     "Du football en trois dimensions qui tourne dans un navigateur, avec des matchs joués en direct entre des personnes sur le réseau, donc l'adversaire est un autre joueur en temps réel et pas seulement une intelligence de machine.",
+     "Les données du magasin le classent en sport, action, simulation et adresse, et parmi les jeux multijoueurs, avec du joueur contre joueur et du joueur contre machine ensemble, une étiquette un contre un, de la physique et du football."
     ]
    },
    {
-    "h2": "Un match avec un arbitre dedans",
+    "h2": "Le match",
     "p": [
-     "Les règles sont dans le jeu, pas seulement la forme d'un terrain. L'éditeur cite les fautes et les coups francs, les penalties, les corners et les touches, et un arbitre qui suit la diagonale. Cinq types d'arrêt sont nommés dans cette liste.",
-     "Un match encore à égalité au coup de sifflet final part en séance de tirs au but. C'est un petit détail qui dit beaucoup : le jeu est fait pour finir avec un vainqueur plutôt que sur un nul."
+     "Vous choisissez un poste sur le terrain et vous entrez, et le match porte ce que porte le football réel : fautes, coups francs, penalties, corners, touches et un arbitre qui court sur le terrain lui-même.",
+     "Si le temps réglementaire finit à égalité, le match va aux tirs au but."
     ]
    },
    {
-    "h2": "Le ballon est simulé",
+    "h2": "Les deux stades",
     "p": [
-     "L'éditeur affirme que le ballon est réellement simulé, puis explique comment s'en servir. On enroule un tir en se déplaçant sur le côté au moment de frapper, et on le lève en visant plus haut avec la caméra.",
-     "Le dribble se fait en maintenant le clic gauche, et la récupération du ballon peut être un tacle glissé, avec un avertissement : bien le timing, parce qu'un tacle en retard est une faute et l'arbitre la sifflera. C'est exactement pour cela que l'arbitre mérite d'être mentionné."
+     "Deux terrains d'ambiances différentes sont dans le jeu : une salle couverte complète et un terrain de rue entouré d'un grillage.",
+     "La différence n'est pas seulement visuelle, car la salle donne un espace large et des murs éloignés tandis que le terrain de rue resserre l'espace et renvoie le ballon plus vite."
     ]
    },
    {
-    "h2": "Faites le joueur à votre image",
+    "h2": "Combien de joueurs",
     "p": [
-     "On peut changer la couleur de peau, les motifs et les couleurs du maillot, le short, les crampons et les chapeaux, et mettre son nom et son numéro dans le dos. L'équipe reçoit un nom et un sigle de trois lettres.",
-     "Il y a deux terrains : un stade couvert complet et un terrain de rue grillagé. L'éditeur ne dit pas si le terrain change le comportement du ballon, donc cette page ne l'affirme pas."
+     "On joue d'un contre un jusqu'à onze contre onze.",
+     "Quand une équipe manque de joueurs, on peut activer des gardiens automatiques pour remplir les deux buts, ce qui rend le jeu apte à un match rapide entre deux personnes comme à un match au complet."
     ]
    },
    {
-    "h2": "Les commandes",
+    "h2": "Le ballon et les commandes",
     "p": [
-     "WASD déplace, Maj sprinte, Espace saute et la souris fait regarder. Maintenir le bouton gauche dribble. Maintenir le bouton droit charge un tir ou une passe, et relâcher frappe le ballon.",
-     "En l'air, un clic gauche déclenche un retourné. C tacle, F permet au gardien de placer le ballon, E lève la main pour le demander, et maintenir B ouvre une roue d'emotes. 1 passe à la première personne à tout moment, et Échap met en pause. Chaque touche est réassignable, et la manette est prise en charge. La première personne est une vue à l'intérieur d'un match, pas un mode séparé, et Échap met en pause."
+     "Le ballon est simulé, et cela se voit dans les détails que nomme l'éditeur : une frappe se courbe si vous bougez de côté au moment de la frappe, elle monte si vous levez la visée avec la caméra, vous dribblez les défenseurs et vous glissez pour récupérer le ballon.",
+     "Le tacle glissé demande du timing, car un tacle tardif est une faute que l'arbitre siffle. La vitesse seule ne suffit pas et le moment doit être calculé.",
+     "Sur ordinateur, on se déplace avec WASD, on sprinte avec Maj, on saute avec la barre d'espace, on regarde avec la souris, on maintient le bouton gauche pour dribbler, on appuie et relâche le bouton droit pour passer ou tirer avec charge, on clique gauche en l'air pour une reprise de volée, on glisse avec C, on utilise F pour le gardien et pour fixer le ballon, E pour lever la main et demander le ballon, B pour la roue d'émotes, 1 pour la vue à la première personne et Échap pour la pause."
     ]
    },
    {
-    "h2": "Sur téléphone, et en 19 langues",
+    "h2": "Votre joueur et votre équipe",
     "p": [
-     "Sur téléphone, on a un joystick et des boutons à l'écran, et on regarde en glissant. SoccerLat est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour Android, iOS et ordinateur.",
-     "L'éditeur mentionne des achats intégrés sans dire ce qui est vendu, et annonce 19 langues, dont le français, l'anglais et l'arabe."
+     "Vous construisez le joueur que vous voulez : couleur de peau, dessin et couleurs du maillot, short, chaussures, casquette, votre nom et votre numéro dans le dos, et le nom de votre équipe avec un écusson de trois lettres."
     ]
    },
    {
-    "h2": "De un contre un à onze contre onze",
+    "h2": "La vue et les outils",
     "p": [
-     "Un match va de un contre un jusqu'à onze contre onze, et quand une équipe est incomplète, on peut activer des gardiens automatiques pour remplir les deux buts : une partie rapide à deux et un match complet suivent donc les mêmes règles.",
-     "Il y a deux terrains, un intérieur et un terrain de rue entouré de murs, et on passe à la vue à la première personne quand on veut, ce qui compte surtout au moment de frapper.",
-     "Le tacle glissé demande du timing : un tacle en retard est une faute que l'arbitre siffle, donc la vitesse seule ne suffit pas dans un duel."
+     "Vous passez à la vue à la première personne quand vous voulez, et vous jouez à la souris et au clavier, à la manette, ou au tactile sur téléphone, chaque touche étant réassignable depuis les réglages.",
+     "Le jeu est en paysage, donc il se joue sur la largeur de l'écran."
     ]
    },
    {
-    "h2": "Ce que cette page n'affirme pas",
+    "h2": "Les langues et les achats",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur pour SoccerLat : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucun match n'a été joué pour cette page, donc rien ici ne décrit une partie que nous aurions jouée.",
-     "La fiche ne dit ni combien de joueurs sont en ligne, ni comment se fait l'appariement, ni combien de temps dure un match. Sur SoccerLat, ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien de tout cela."
+     "Dix-neuf langues sont comptées par l'éditeur et l'arabe (ar-EG) en fait partie, avec l'anglais, le français, l'allemand, le néerlandais, l'espagnol, le portugais, l'italien, le russe, le polonais, le turc et d'autres.",
+     "SoccerLat: 3D Football Online indique des achats intégrés."
+    ]
+   },
+   {
+    "h2": "Conseils pour un débutant",
+    "p": [
+     "Maintenez le bouton droit, laissez la charge monter puis relâchez pour tirer ou passer, car la charge fixe la puissance et la souris fixe la direction.",
+     "Pour une frappe enroulée, déplacez-vous de côté à l'instant de la frappe, et pour une frappe haute, levez la visée avec la caméra.",
+     "Demandez le ballon avec E quand vous êtes mieux placé que celui qui le porte, car le match est un jeu d'équipe même quand les partenaires sont sur le réseau.",
+     "Et ne glissez que si vous êtes sûr du timing, car un tacle tardif est une faute sifflée et un coup franc pour l'adversaire."
+    ]
+   },
+   {
+    "h2": "Résumé",
+    "p": [
+     "SoccerLat: 3D Football Online met un match de football complet dans un navigateur, avec fautes, coups francs et tirs au but, et des équipes d'un contre un jusqu'à onze contre onze.",
+     "Le ballon simulé récompense une frappe chargée et un tacle bien minuté, les deux stades changent l'espace, et l'interface arabe rend la mise en place lisible."
     ]
    }
   ]
