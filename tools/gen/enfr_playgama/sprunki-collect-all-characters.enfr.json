@@ -101,7 +101,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The store field lists in-game purchases for this one.",
+     "The store field lists in-game purchases: Sprunki Collect All Characters is free with optional purchases.",
      "The publisher describes them as speeding up progress, without setting out what each one contains."
     ]
    },
@@ -228,7 +228,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le champ du magasin liste des achats intégrés pour ce jeu.",
+     "Le champ du magasin liste des achats intégrés : Sprunki Collect All Characters est gratuit, avec des achats facultatifs.",
      "L'éditeur les décrit comme accélérant le progrès, sans détailler le contenu de chacun."
     ]
    },
@@ -284,7 +284,7 @@
     "h2": "D'où viennent les détails",
     "p": [
      "Les détails viennent de la description de l'éditeur et des captures du jeu.",
-     "La description de l'éditeur nomme les commandes des deux appareils et décrit la boucle de collecte, les boosters et le classement."
+     "La description nomme les commandes des deux appareils et décrit la collecte, les boosters et le classement."
     ]
    }
   ]

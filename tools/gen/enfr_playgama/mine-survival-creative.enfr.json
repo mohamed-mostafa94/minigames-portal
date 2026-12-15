@@ -103,7 +103,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The store field lists in-game purchases.",
+     "The store field lists in-game purchases: the game is free with optional purchases.",
      "The description does not say what is bought, so the description of Mine - Survival & Creative adds no detail of its own."
     ]
    },
@@ -216,7 +216,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le champ du magasin mentionne des achats intégrés.",
+     "Le champ du magasin mentionne des achats intégrés : le jeu est gratuit, avec des achats facultatifs.",
      "Le descriptif ne dit pas ce qui s'achète."
     ]
    },

@@ -101,7 +101,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "This one carries in-game purchases as well.",
+     "This one is free with optional purchases as well.",
      "They exist; what a purchase contains is not described for Spin the Rings.",
      "A player who would rather not spend still has the same road in front of them."
     ]
@@ -204,7 +204,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Celui-ci comporte aussi des achats intégrés.",
+     "Celui-ci est gratuit, avec des achats facultatifs.",
      "Ils existent, et leur contenu n'est pas décrit pour Spin the Rings.",
      "Qui préfère ne pas dépenser garde la même route devant lui."
     ]

@@ -119,7 +119,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The purchase field is positive: the game carries in-app purchases.",
+     "The purchase field is positive: Pocket Shot Masters is free with optional purchases.",
      "That is the publisher's wording, and what a purchase contains is not described."
     ]
    },
@@ -239,7 +239,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le champ des achats est positif : le jeu comporte des achats intégrés.",
+     "Le champ des achats est positif : le jeu est gratuit, avec des achats facultatifs.",
      "C'est la formulation de l'éditeur, et le contenu d'un achat n'est pas décrit."
     ]
    },
