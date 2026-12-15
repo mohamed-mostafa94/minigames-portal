@@ -285,3 +285,16 @@ body.expanded #expandBtn{position:fixed!important;bottom:12px!important;top:auto
   .b2-play[data-por]>.b2-gcard{grid-row:1}
 }
 @media(max-width:1279px){.b2-play>.pg-ad-tall{display:none!important}}
+
+/* Main, 16 Dec 2026 01:04 (from Mohamed's 390 phone video, /game/fragen/): nothing may run past the
+   viewport edge on a phone. Below 900px the tile strip is a fluid three-column grid sized by the
+   screen instead of fixed 132px columns that stick out, and the page reserves room for the fixed
+   bottom bar plus the safe-area inset so the last element is reachable. */
+html,body{overflow-x:clip;max-width:100%}
+@media(max-width:899px){
+  .b2-strip.b2-strip{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:12px!important;width:calc(100% - 20px)!important;max-width:100%!important;box-sizing:border-box!important;
+    overflow:visible!important;margin:16px auto 22px!important}
+  .b2-strip.b2-strip .b2-ic{width:100%!important;height:auto!important;aspect-ratio:1/1!important}
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
+}
