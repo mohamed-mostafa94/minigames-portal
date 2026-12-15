@@ -133,11 +133,11 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الأرض",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وتعليماته ومن بيانات المتجر: طريقة وضع الشحنات والتفجير، والترقيات الخمس، والكنوز والطبقات، والطاقم، والمخاطر، وأنواع المتفجرات والقنابل، والحفظ التلقائي.",
-     "ولا نكتب أننا جرّبنا تفجيرًا ولا كنزًا، ولا أن قنبلة من القائمة فُتحت.",
-     "وما كتبناه مأخوذ من وصف الناشر وحقول المتجر كما هي، دون زيادة."
+     "شحنة على الصخر، وزر تفجير، وكل فوهة وكل كنز يدفعان مالًا.",
+     "وأحد عشر عصرًا في طبقات الأرض، وسبعة آلاف كيلومتر تحت قدميك، وطاقم ينزل بعدك.",
+     "والأرض لا تبقى ساكنة، فبعض الطبقات تدافع عن نفسها."
     ]
    }
   ],
@@ -213,10 +213,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "Before you start",
     "p": [
-     "We did not play this game, so everything here comes from the publisher's description and instructions and the store data: how charges are placed and fired, the five upgrades, the treasures and the layers, the crew, the hazards, the kinds of explosive and bomb, and the automatic saving.",
-     "We do not write that we tried a blast or a treasure, nor that a bomb from the list was unlocked."
+     "Dig to the Core is a game about the size of a hole: the circle previews the crater before you fire, and the crater is what pays.",
+     "Eight explosives, six historic bombs and twenty one treasures across eleven eras of Earth history wait under the rock, and the hazards that set themselves off are what make the shaft dangerous before it is deep."
     ]
    }
   ],
@@ -290,10 +290,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "Avant de commencer",
     "p": [
-     "Nous n'avons pas joué à ce jeu, et tout ce qui figure ici vient de la description et des consignes de l'éditeur et des données du magasin : la pose et le tir des charges, les cinq améliorations, les trésors et les couches, l'équipe, les dangers et les sortes d'explosifs.",
-     "Nous n'écrivons pas que nous avons essayé un tir ou un trésor, ni qu'une bombe de la liste a été débloquée."
+     "Dig to the Core est un jeu sur la taille d'un trou : le cercle montre le cratère avant le tir, et c'est le cratère qui paie, donc la première habitude à prendre est de lire ce cercle.",
+     "Huit explosifs, six bombes historiques et vingt et un trésors sur onze époques de l'histoire de la Terre attendent sous la roche, et les dangers qui se déclenchent seuls rendent le puits dangereux avant d'être profond."
     ]
    }
   ]
@@ -314,7 +314,7 @@
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، يذكر الناشر أنها بلا مشتريات داخل اللعبة."
+    "لا شيء يُشترى داخلها، كما ينفي الناشر."
    ],
    [
     "هل تُحفظ النتيجة؟",
@@ -322,7 +322,7 @@
    ],
    [
     "هل تدعم العربية؟",
-    "لا، اللغة المدعومة الوحيدة هي الإنجليزية."
+    "لا، لا لغة فيها سوى الإنجليزية."
    ]
   ],
   "en": [

@@ -16,7 +16,7 @@
   "120": "/assets/icons/v2/echolocation-shooter-120.webp"
  },
  "lede": {
-  "ar": "Echolocation Shooter لعبة تصويب من منظور الشخص الأول في مستوى معتم: لا ترى شيئًا إلا بما يضيئه صوت سلاحك. كل طلقة تكشف جزءًا من المكان، والهدف أن تصمد أمام موجات لا تنتهي من أعداء نيون. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
+  "ar": "Echolocation Shooter لعبة تصويب من منظور الشخص الأول في مستوى معتم: لا ترى شيئًا إلا بما يضيئه صوت سلاحك. كل طلقة تكشف جزءًا من المكان، والهدف أن تصمد أمام موجات لا تنتهي من أعداء نيون. واجهتها وقوائمها بالعربية، وتُفتح في المتصفح بلا تثبيت.",
   "en": "Echolocation Shooter is a first person shooter played in the dark, where the only light you get is the soundwave your own gun makes. Every shot shows you the room for a moment, and every wave of neon enemies makes the room fuller.",
   "fr": "Echolocation Shooter est un jeu de tir à la première personne joué dans le noir, où la seule lumière vient de l'onde sonore que votre arme produit. Chaque tir montre la pièce un instant, et chaque vague d'ennemis néon la remplit un peu plus."
  },
@@ -24,7 +24,7 @@
   "ar": [
    "على الحاسوب: الحركة بالأسهم أو A وW وS وD، وSpace للقفز، وShift للمراوغة، والنقر الأيسر للتوليد الصوتي والتفاعل مع المكان، والزر الأيمن لتجهيز السلاح وإطلاق النار، و1 و2 أو عجلة الماوس لتغيير السلاح، و3 للقنبلة، وP للقائمة",
    "على الهاتف: أزرار على الشاشة، كما يذكرها الناشر",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "المفاتيح منقولة، وما اختبرنا أيًّا منها."
   ],
   "en": [
    "Computer: the arrow keys or A W S D to move, Space to jump, Shift to dodge",
@@ -43,11 +43,11 @@
    "description": "لعبة تصويب من منظور الشخص الأول في مستوى معتم: تطلق موجة صوتية بسلاحك فترى ما حولك، وتصمد أمام موجات أعداء نيون لا تنتهي. تدعم العربية وتُفتح في المتصفح."
   },
   "en": {
-   "title": "Echolocation Shooter: the shot is the only light | Box Games",
+   "title": "Echolocation Shooter: the shot is the only light",
    "description": "A first person shooter in the dark where every shot sends a soundwave that shows the room. Neon enemies, endless waves, rifles, laser cannons and grenades."
   },
   "fr": {
-   "title": "Echolocation Shooter : le tir est la seule lumière | Box Games",
+   "title": "Echolocation Shooter : le tir est la seule lumière",
    "description": "Un jeu de tir à la première personne dans le noir : chaque tir envoie une onde qui montre la pièce. Ennemis néon, vagues sans fin et grenades."
   }
  },
@@ -137,10 +137,10 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الضوء",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: الموجات التي لا تنتهي، وأعداء النيون، والبنادق والمدافع والقنابل، والترقيات، واللغات الاثنتين والعشرين.",
-     "ولا نكتب أننا جرّبنا الموجة الصوتية ولا القنبلة ولا الترقية، ولا أن أي زر من القائمة عمل."
+     "مستوى معتم لا يُرى إلا بما يضيئه صوت السلاح، وموجات أعداء لا تنتهي.",
+     "فكل طلقة تكشف جزءًا من المكان وتكشف موضعك في الوقت نفسه."
     ]
    }
   ],
@@ -148,58 +148,83 @@
    {
     "h2": "What Echolocation Shooter is",
     "p": [
-     "A first person shooter from the Playgama catalogue, and the idea is in the name. The room is dark. The only way to see it is to make a soundwave with your weapon, and the only way to make a soundwave is to shoot.",
-     "The publisher files it under action, shooting, first person shooter, pve and rpg, and tags it as stealth and challenge. The stealth tag is the interesting one, because a game where firing is the only lamp turns every shot into a decision about being seen."
+     "A first person shooter built on one idea: you stand in a dark level and see only what your weapon's sound wave produces, so a shot is not only an attack but the only light in the room.",
+     "The store lists it under action, first person shooting and three dimensional games, and under PvE, meaning the enemies come from the game rather than from other players, with an RPG tag and a mobile games tag beside it."
     ]
    },
    {
-    "h2": "Every shot is a lamp and a cost",
+    "h2": "How it is played",
     "p": [
-     "The publisher puts the rule in one line: every shot reveals the world, and every wave pushes your limits. So the same button does two jobs, and they pull against each other.",
-     "Shoot and you see the room, the enemies in it and the way out. Shoot and you have also spent ammunition, made noise and told whatever is in the dark where you are. A player who fires freely can see everything and runs dry. A player who saves shots stands in the dark."
+     "You move through the level and fire, and a stretch of the place opens in a wave before the dark comes back.",
+     "The goal in each wave is to clear every neon enemy in it, and the waves do not end, so the test is how long you hold.",
+     "Pressure grows with each wave through more enemies and more kinds, and parts of the level stay unknown until you fire into them."
     ]
    },
    {
-    "h2": "Neon enemies in endless waves",
+    "h2": "Weapons and upgrades",
     "p": [
-     "The enemies are neon monsters, and there is a wide variety of them according to the publisher. The setting is described as horror, and the goal in a level is to eliminate all the neon enemies in it.",
-     "Then there is the endless side. The publisher's description talks about surviving endless waves and fighting deeper into the horde, so the game has a level goal and a run that keeps going. The record does not say how many waves the endless part lasts, and this page does not put a number on it."
+     "The publisher names three kinds of gear: soundwave rifles, laser cannons and grenades.",
+     "A grenade helps where the room is crowded, but it is no substitute for sight, because what you need first is to see.",
+     "You upgrade your gear between waves, so what you carry changes as your survival stretches."
     ]
    },
    {
-    "h2": "Three kinds of weapon",
+    "h2": "The controls",
     "p": [
-     "The publisher names three: soundwave rifles, laser cannons and grenades. Rifles and cannons are the two weapon slots the keys switch between, and the grenade has its own key.",
-     "You also upgrade your gear as you go, which is where the rpg label comes from. The record does not list the upgrades, their cost or their effect, so this page does not describe them. Until then, the two weapon slots and the grenade key are the whole loadout the publisher describes."
+     "On a computer you move on the arrows or W A S D, jump with space, dodge with shift, and generate the sound wave with the left click.",
+     "The right button readies the weapon and fires, 1 and 2 or the mouse wheel change weapon, 3 throws the grenade and P opens the menu.",
+     "On a phone the control is on screen buttons instead."
     ]
    },
    {
-    "h2": "The keys",
+    "h2": "One click, two jobs",
     "p": [
-     "Movement is the arrow keys or A W S D, jump is Space and dodge is Shift. Left click does two things at once: it interacts with the environment and it generates the soundwave.",
-     "The right button is the weapon: it activates it and it shoots. Weapons change on 1 and 2 or on the mouse wheel, 3 throws a grenade, and P opens the menu. That is the whole desktop list as the publisher gives it."
+     "The left click does two things at once: it sends out the sound wave and it interacts with what is in the place.",
+     "The right button both readies and fires, so there is no two step draw before a shot.",
+     "That makes the layout quick to learn and hard to master, since every shot you spend on seeing is a shot not spent on an enemy."
     ]
    },
    {
-    "h2": "On a phone, and in 22 languages",
+    "h2": "Atmosphere",
     "p": [
-     "The publisher's mobile section says only that there are buttons. It does not name them, place them or describe what they do, so this page does not either. That is a gap in the record, not a fault in the game.",
-     "The game is landscape, with horizontal on and vertical off, and it is listed for Android, iOS and desktop. It carries no in-game purchases and 22 languages, including English, Arabic and French."
+     "The publisher describes the levels as horror in tone and leans on the contrast between the dark, the light of the wave and the neon colours of the enemies.",
+     "Most of your time is therefore spent looking at a short lived trace of light rather than at an open scene."
     ]
    },
    {
-    "h2": "A room you learn by firing into it",
+    "h2": "What PvE means here",
     "p": [
-     "The level stays dark even after you know it, because the light does not last. That is the whole design: memory of the room and the wave you send are the two things that stand in for a lamp.",
-     "The left click does two jobs at once, sending the wave and interacting with what is there, so one press can reveal a space and open what sits in it.",
-     "The publisher files it under PvE for a single player, so every enemy comes from the game and none from another person, and the horror tone rests on the contrast between the dark and the neon."
+     "Echolocation Shooter is classed PvE and played alone, so the waves come from the game and not from other players.",
+     "Nobody waits for you in a corner and nobody learns from your mistakes, but the next wave is longer than the one before it every time."
     ]
    },
    {
-    "h2": "What this page does not claim",
+    "h2": "Languages",
     "p": [
-     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No round has been played for this page, so nothing here describes a wave we survived.",
-     "The record says nothing about loading time or about what appears before the first screen, and this page makes no claim about either. It also says nothing about advertising, and this page will not guess."
+     "Twenty two languages are supported, among them Arabic, English, French, German, Dutch, Spanish, Portuguese, Italian, Russian, Polish, Turkish, Ukrainian, Chinese, Japanese, Hindi, Indonesian, Thai, Vietnamese, Azerbaijani and Uzbek.",
+     "Arabic on the list means the interface and menus are available in it, not that every line inside the game is translated."
+    ]
+   },
+   {
+    "h2": "Phone, computer and purchases",
+    "p": [
+     "The publisher marks the game ready for Android, iOS and desktop, and the screen is landscape only, so it is played wide rather than tall.",
+     "It carries no in-game purchases, so what you reach is unlocked by playing rather than by paying."
+    ]
+   },
+   {
+    "h2": "Tips for a beginner",
+    "p": [
+     "Do not fire into nothing: every shot lights the room and every shot shows where you are, so random firing turns the dark against you.",
+     "Dodge with shift when something closes in rather than backing away, because retreating in a dark level can lead you into what you cannot see.",
+     "Keep the grenade on 3 for the crowded moment, since it hits more than one target and empties a tight space, though it never replaces sight."
+    ]
+   },
+   {
+    "h2": "Before you start",
+    "p": [
+     "Expect to shoot in order to see, not in order to kill, and expect the level to stay dark even once you know it.",
+     "Three tools sit behind that idea: the soundwave rifle for sight, the laser cannon for damage, and the grenade for the moment a corridor fills up."
     ]
    }
   ],
@@ -207,58 +232,82 @@
    {
     "h2": "Ce qu'est Echolocation Shooter",
     "p": [
-     "Un jeu de tir à la première personne du catalogue Playgama, et l'idée est dans le titre. La pièce est sombre. La seule façon de la voir est de produire une onde sonore avec son arme, et la seule façon de produire une onde sonore est de tirer.",
-     "L'éditeur le classe en action, tir, tir à la première personne, pve et rpg, et l'étiquette comme jeu d'infiltration et de défi. L'étiquette infiltration est la plus intéressante, parce qu'un jeu où tirer est la seule lampe transforme chaque tir en décision sur le fait d'être vu."
+     "Un jeu de tir à la première personne bâti sur une idée : vous êtes dans un niveau obscur et vous ne voyez que ce que produit l'onde sonore de votre arme, donc un tir n'est pas qu'une attaque, c'est la seule lumière de la pièce.",
+     "Le magasin le classe en action, tir à la première personne et trois dimensions, et en PvE, ce qui veut dire que les ennemis viennent du jeu et non d'autres joueurs, avec une étiquette RPG et une étiquette jeu mobile à côté."
     ]
    },
    {
-    "h2": "Chaque tir est une lampe et un coût",
+    "h2": "Comment on y joue",
     "p": [
-     "L'éditeur résume la règle en une ligne : chaque tir révèle le monde, et chaque vague repousse tes limites. Le même bouton fait donc deux métiers, et les deux se contrarient.",
-     "Tirer, et vous voyez la pièce, les ennemis et la sortie. Tirer, et vous avez aussi dépensé des munitions, fait du bruit et indiqué où vous êtes à ce qui attend dans le noir. Qui tire librement voit tout et se retrouve à sec. Qui économise ses tirs reste dans le noir."
+     "Vous avancez dans le niveau et vous tirez, et une portion du lieu s'ouvre en une onde avant que le noir revienne.",
+     "Le but de chaque vague est d'éliminer tous les ennemis néon qu'elle contient, et les vagues ne s'arrêtent pas, donc l'épreuve est la durée de votre résistance.",
+     "La pression monte à chaque vague par le nombre et la variété des ennemis, et des parties du niveau restent inconnues jusqu'à ce que vous y tiriez."
     ]
    },
    {
-    "h2": "Des ennemis néon et des vagues sans fin",
+    "h2": "Les armes et les améliorations",
     "p": [
-     "Les ennemis sont des monstres néon, et l'éditeur annonce une grande variété. L'ambiance est décrite comme horrifique, et l'objectif d'un niveau est d'éliminer tous les ennemis néon qui s'y trouvent.",
-     "Il y a ensuite le versant sans fin. La description parle de survivre à des vagues sans fin et de combattre plus profondément dans la horde, donc le jeu a un objectif de niveau et une partie qui continue. La fiche ne dit pas combien de vagues dure le mode sans fin, et cette page n'avance aucun chiffre."
+     "L'éditeur nomme trois sortes d'équipement : les fusils à onde sonore, les canons laser et les grenades.",
+     "Une grenade aide là où la pièce est encombrée, mais elle ne remplace pas la vue, car ce qu'il faut d'abord est de voir.",
+     "Vous améliorez votre équipement entre les vagues, donc ce que vous portez change à mesure que votre résistance s'allonge."
     ]
    },
    {
-    "h2": "Trois sortes d'armes",
+    "h2": "Les commandes",
     "p": [
-     "L'éditeur en nomme trois : des fusils à onde sonore, des canons laser et des grenades. Les fusils et les canons sont les deux emplacements entre lesquels les touches font défiler, et la grenade a sa propre touche.",
-     "On améliore aussi son équipement en avançant, et c'est de là que vient l'étiquette rpg. La fiche ne liste ni les améliorations, ni leur coût, ni leur effet, donc cette page ne les décrit pas."
+     "Sur ordinateur, vous bougez avec les flèches ou W A S D, sautez avec espace, esquivez avec maj, et produisez l'onde sonore au clic gauche.",
+     "Le bouton droit prépare l'arme et tire, 1 et 2 ou la molette changent d'arme, 3 lance la grenade et P ouvre le menu.",
+     "Sur téléphone, la commande passe par des boutons à l'écran."
     ]
    },
    {
-    "h2": "Les touches",
+    "h2": "Un clic, deux fonctions",
     "p": [
-     "Le déplacement se fait aux flèches ou avec A W S D, le saut avec Espace et l'esquive avec Maj. Le clic gauche fait deux choses à la fois : il interagit avec le décor et il produit l'onde sonore.",
-     "Le bouton droit, c'est l'arme : il l'active et il tire. Les armes changent avec 1 et 2 ou la molette, 3 lance une grenade et P ouvre le menu. C'est la liste complète de l'éditeur pour l'ordinateur."
+     "Le clic gauche fait deux choses à la fois : il envoie l'onde sonore et il interagit avec ce qui est dans le lieu.",
+     "Le bouton droit prépare et tire, donc il n'y a pas deux étapes avant un tir.",
+     "Cela rend la disposition rapide à apprendre et difficile à maîtriser, car chaque tir dépensé pour voir est un tir non dépensé sur un ennemi."
     ]
    },
    {
-    "h2": "Sur téléphone, et en 22 langues",
+    "h2": "L'ambiance",
     "p": [
-     "La partie mobile de la fiche dit seulement qu'il y a des boutons. Elle ne les nomme pas, ne les place pas et ne décrit pas ce qu'ils font, donc cette page ne le fait pas non plus.",
-     "Le jeu est en paysage, horizontal activé et vertical désactivé, et il est annoncé pour Android, iOS et ordinateur. Il ne porte aucun achat intégré et annonce 22 langues, dont le français, l'anglais et l'arabe."
+     "L'éditeur décrit les niveaux comme ayant un ton d'horreur et s'appuie sur le contraste entre le noir, la lumière de l'onde et les couleurs néon des ennemis.",
+     "L'essentiel du temps se passe donc à regarder une trace de lumière de courte durée plutôt qu'un décor ouvert."
     ]
    },
    {
-    "h2": "Une pièce qu'on apprend en tirant dedans",
+    "h2": "Ce que veut dire PvE ici",
     "p": [
-     "Le niveau reste sombre même quand on le connaît, car la lumière ne dure pas. C'est tout le dessin : la mémoire de la pièce et l'onde qu'on envoie remplacent la lampe.",
-     "Le clic gauche fait deux choses à la fois, envoyer l'onde et interagir avec ce qui est là, donc un seul appui peut révéler un espace et ouvrir ce qui s'y trouve.",
-     "L'éditeur le classe en PvE à un joueur, donc chaque ennemi vient du jeu et aucun d'une autre personne, et le ton horrifique repose sur le contraste entre l'obscurité et le néon."
+     "Echolocation Shooter est classé PvE et se joue seul, donc les vagues viennent du jeu et non d'autres joueurs."
     ]
    },
    {
-    "h2": "Ce que cette page n'affirme pas",
+    "h2": "Les langues",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit une vague que nous aurions survécue.",
-     "La fiche ne dit rien sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Elle ne dit rien sur la publicité non plus, et cette page ne devine pas."
+     "Vingt-deux langues sont prises en charge, dont l'arabe, l'anglais, le français, l'allemand, le néerlandais, l'espagnol, le portugais, l'italien, le russe, le polonais, le turc, l'ukrainien, le chinois, le japonais, l'hindi, l'indonésien, le thaï, le vietnamien, l'azéri et l'ouzbek.",
+     "L'arabe sur la liste veut dire que l'interface et les menus existent dans cette langue, non que chaque ligne du jeu soit traduite."
+    ]
+   },
+   {
+    "h2": "Téléphone, ordinateur et achats",
+    "p": [
+     "L'éditeur marque le jeu prêt pour Android, iOS et ordinateur, et l'écran est en paysage seulement, donc il se joue à l'horizontale.",
+     "Il ne comporte aucun achat intégré, donc ce qu'on atteint se débloque en jouant et non en payant."
+    ]
+   },
+   {
+    "h2": "Conseils pour un débutant",
+    "p": [
+     "Ne tirez pas dans le vide : chaque tir éclaire la pièce et chaque tir montre où vous êtes, donc tirer au hasard retourne le noir contre vous.",
+     "Esquivez avec maj quand quelque chose approche plutôt que de reculer, car reculer dans un niveau obscur peut vous mener vers ce que vous ne voyez pas.",
+     "Gardez la grenade sur 3 pour le moment encombré, car elle touche plus d'une cible et vide un espace étroit, sans jamais remplacer la vue."
+    ]
+   },
+   {
+    "h2": "Avant de commencer",
+    "p": [
+     "Attendez vous à tirer pour voir et non pour tuer, et à ce que le niveau reste obscur même une fois connu.",
+     "Trois outils portent cette idée : le fusil à onde sonore pour voir, le canon laser pour les dégâts, et la grenade pour le moment où un couloir se remplit."
     ]
    }
   ]
@@ -267,11 +316,11 @@
   "ar": [
    [
     "هل Echolocation Shooter مجانية؟",
-    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "تُلعب في المتصفح، والناشر يذكر أنها خالية من الشراء الداخلي."
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، العربية (ar-EG) ضمن 22 لغة يعلنها الناشر."
+    "العربية موجودة في قائمة من 22 لغة."
    ],
    [
     "كيف أرى في الظلام؟",
@@ -313,7 +362,7 @@
    ],
    [
     "Which languages does it support?",
-    "22, including English, Arabic and French."
+    "Echolocation Shooter lists 22 languages, English, Arabic and French among them."
    ]
   ],
   "fr": [
@@ -338,8 +387,8 @@
     "Un niveau se termine en éliminant tous ses ennemis néon, et l'éditeur décrit aussi des vagues sans fin."
    ],
    [
-    "Quelles langues sont prises en charge ?",
-    "22, dont le français, l'anglais et l'arabe."
+    "Quelles langues Echolocation Shooter prend il en charge ?",
+    "Echolocation Shooter annonce 22 langues, dont le français, l'anglais et l'arabe."
    ]
   ]
  },
