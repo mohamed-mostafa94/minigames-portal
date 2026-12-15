@@ -1,146 +1,262 @@
-# Audit rules
+# Box Games — audit rules
 
-## 0. The build never deletes content
+Every defect found on the live site becomes a rule here, so the same defect gets caught by the
+daily audit instead of being fixed and forgotten. Written by the audit agent (inspector only — it
+does not fix or edit the site).
 
-The most important rule in this file. If a page had an article and the new build produces a page
-with no article, the build **fails** and writes nothing. It does not continue, and it does not
-publish an empty page that answers 200.
+Format per rule: **العيب — إزاي يتلاقى — إزاي يتأكد إنه مش رجع**.
 
-Measured 14 Dec 2026. Commit `98326118` (new game pages) removed `div.article` and `div.faq` from
-six Arabic pages and put nothing in their place: `alien-blocks-online-game`, `vik-the-climber`,
-`fast-finders-io`, `don-t-spill-the-water`, `save-the-galaxy-online-game`, `rootbeer-floater`. The
-pages still answered 200 with `robots=index` and 0 words in the article.
+Audit scripts live outside the repo (the inspector has no push access): `/workspace/audit/sweep.py`
+(all 1512 game pages: status, review text, game frame), `/workspace/audit/audit.py` (sample: images,
+internal links, navs, stray text, latency), `/workspace/audit/daily.sh` (runs both).
 
-The source for those articles was in the repository the whole time:
-`tools/gen/writer-ar/<slug>.html` (all six present, 11-18 KB each). A rebuild must read the writer
-file for the slug and put its content into the page. If the writer file is missing, stop and
-report; do not build the page.
+---
 
-The gate runs **before** the write, not after it: compare the new page against the page it
-replaces, and refuse when the article goes from words to zero.
+## R1 — A language version of a game page has no review text
 
-Rules learned the hard way, each one written the day it cost us a wrong answer. They apply to
-every page on Box Games and to any tool that touches one.
+**العيب.** Game pages carry a review in `<div class="article">` (sometimes wrapped in
+`<!-- writer:start -->`). Some pages ship that block empty: `<!-- writer:start --> <!-- writer:end -->`
+with no article at all, so the reader gets the FAQ and then the footer. Found 2026-12-14 on six
+Arabic pages while their English and French versions carry a full review:
+`ar/game/vik-the-climber/`, `ar/game/rootbeer-floater/`, `ar/game/save-the-galaxy-online-game/`,
+`ar/game/alien-blocks-online-game/`, `ar/game/don-t-spill-the-water/`, `ar/game/fast-finders-io/`.
 
-## 1. A CSS change is confirmed with getComputedStyle, never by reading the source
+**إزاي يتلاقى.** Fetch the page, parse the text of the first `<div class="article">` (do not look for
+the writer comments — most pages do not have them). Under 60 words = flag. Then fetch the same slug
+in the other two languages: if a sibling has 250+ words and this one has none, the page is missing
+its review, not just thin.
 
-An element usually has more than one matching rule, and the most specific one wins. `!important`
-does not change that order: a more specific rule with `!important` still beats a less specific
-rule with `!important`.
+**إزاي يتأكد إنه مش رجع.** `sweep.py` runs this over every slug × 3 languages. Pass condition:
+`no/thin review = 0` and per-language `no-review=0`.
 
-Measured 14 Dec 2026 on `snake-2026`. The poster was cropped at the top, cutting the game's own
-HUD row. Two edits to `.poster-bg{object-position:…}` changed nothing, because the rule that
-actually applied was `.stage-port .poster-bg{object-position:50% 55%!important}`. Only
-`getComputedStyle` showed it:
+Ruling 2026-12-15 09:30: the only indexable page under the 550 floor was `/game/moto-x3m/` (435 words), and that page is the racing category's content — it is R14's consequence, not a separate defect, and it disappears when R14 is fixed. A second under-floor index page after that is a new defect.
 
-```
-fit=cover  pos=50% 55%  img 388x629 natural in a 508x730 box
-cover scales to 508x823 → 93 px of overflow → 55% of it (~51 px) cut from the top
-```
+Pages under `/from-box-games/` are the exception and are excluded: the five own games (alnaji,
+arrowmiz, mushafi, nazim, towam) have no `div.article` in any of the three languages by design —
+checked 2026-12-15, 15 of 15 pages. Flagging them would put one false line in every daily report. Any slug where one language is 0 and another is
+250+ is a regression.
 
-Before changing a rule, read the computed value; after changing it, read it again. If the two
-are the same, the rule you edited is not the rule that applies.
+---
 
-## 2. A poster is right when the whole source art sits inside it
+## R2 — Play-button background has a title or shape cut by its top edge
 
-The test is the picture, not a number: the game's own art must be complete inside the poster, title
-included, with the frame full. Look at the built file and say so. A cut measurement can help you
-find the candidates, but it never stands in for looking, and it does not describe every defect.
+**العيب.** The poster behind the play button is cropped so the game's own title runs into the image's
+first row and gets cut. Measured 2026-12-14 over all 497 game pages: 24 backgrounds have a title or
+text block cut at the top edge — 16 of the 379 designed posters (`fish-rain`, `labyrinth`,
+`geometry-maze-maps`, `kobadoo-shapes`, `kobadoo-flags`, `super-retro-ping-pong`, `galactic-pixel-storm`,
+`supercars-zombie-driving`, `galaxy-bricks-neon-brick-breaker`, `zombie-fortress-defense-empire`,
+`ropeway-master`, `rolling-going-balls`, `counter-vs-terrorist-strike`, `lasers-and-slimes`,
+`run-gun-robots`, `block-puzzle-2026`) and 8 of the 118 pages still using the raw game frame
+(`table-tennis-rivals`, `santa-vs-zomby-2`, `blocky-squirrel`, `fireboy-and-watergirl-online`,
+`pothole-party`, `battle-space`, `landmine-cube`, `vik-the-climber`). It is the file, not the CSS:
+poster ratio equals the stage ratio and `object-position` does not shift it.
 
-Measured 14 Dec 2026, and the lesson cost two wrong reports:
+**إزاي يتلاقى.** `posters.py`. For every game page it takes the `.poster-bg` image and counts the
+columns in row 0 with a strong horizontal gradient (`|dI/dx| > 55`): a cut glyph leaves its own sides
+running into row 0, a natural top edge (sky, margin, gradient) leaves none. Flag `top0 >= 5`.
+Then look at the flagged bands (top 70px, one strip per row) and count the ones where text is cut —
+40 flagged, 24 with cut text on 2026-12-14. The rule needs sharp edges: a soft, low-contrast cut can
+score 0, so the count is a floor, not a ceiling.
 
-* `fish-rain`: the poster was a width-fit crop of the source, 68 px cut from the top and 64 from the
-  bottom, which sliced the top off the "FISH" lettering. The cut number found it (68 -> 0).
-* The other fifteen: the posters were free zooms on part of the source, not edge crops at all. The
-  cut measurement reported "side crop" and described nothing, while the defect was plain to see.
-  Counting sharp-gradient columns in the top 70 rows read 634 -> 364, an improvement for the wrong
-  reason: the cut itself creates the hard edges.
+**إزاي يتأكد إنه مش رجع.** `posters.py` again after a fix: the same slug must drop below 5, and the
+top band must show the title with visible margin above it. Also record the split it prints: a page
+whose background is `/assets/shots/` (raw game frame) instead of `/assets/posters/` is unfinished
+work from the same template rule, 118 of 497 pages on 2026-12-14.
 
-So the proof quoted is "the whole source art is inside the poster", checked by eye on the built
-file. Rebuild with `tools/gen/fix_poster_crop.py`: the art scaled to fit inside 1600x1200, and the
-rest of the frame filled with the same art scaled to cover, blurred and darkened. Never an empty
-border, never a crop that eats the title, and the background fill must be dark enough that it does
-not read as an empty frame (a pale source leaves a pale band, so darken it).
+## R3 — A screenshot is not evidence of a missing image
 
-## 3. A tool that reads one language and files the rest under "missing" invents work
+**العيب (طريقة، مش عيب موقع).** Category and home cards lazy-load their logos: `src` is a 1×1
+transparent GIF and the real file sits in `data-src`/`data-srcset`, swapped in by an
+IntersectionObserver. A screenshot taken within a second of navigation shows the `.b2-art` fallback
+cube for every card, which looks exactly like "all logos are missing". On 2026-12-14 this nearly
+produced a false report on `/category/puzzle/`.
 
-Measured 14 Dec 2026 on the scheduled-post audit. The review line exists in three shapes
-(`المحرر المسؤول: … — آخر تحديث …`, `last updated …`, `dernière mise à jour : …`). A detector that
-knew only the Arabic one reported 41 of 131 posts as missing a review line; the true number was
-zero, and every one of the 41 was English or French. A page in a language the detector does not
-recognise goes to "unknown format", never to "missing".
+**إزاي يتلاقى / يتأكد.** Before calling any image missing: request the URL itself (HTTP status and
+bytes), and/or run in the page
+`Array.from(document.images).filter(i=>!i.complete||!i.naturalWidth).map(i=>i.src)`.
+Report an image only when its own URL fails or it stays 0-width after load.
 
-## 4. Take the last match on the page, not the first
+---
 
-A post can quote an older update date inside its body. The real review line sits at the end of
-the page, so a first-match read reports the wrong date. Read all matches and keep the last.
+## R4 — An "empty game frame" is not what it looks like in the HTML
 
-## 5. A patch is judged by its result, not by whether it applies
+**العيب (تعريف).** The game `<iframe id="gameFrame">` has no `src` by design: the game URL lives in
+`data-src` and is applied on play. Two shapes are both correct: a GamePix wrapper
+`/play-ext/?u=https%3A%2F%2Fplay.gamepix.com%2F...` and a local build `/play/?g=blocks` or
+`/from-box-games/<slug>/build-v1/`.
 
-`patch --dry-run` answers "does this apply", not "is the output any good". Measured 14 Dec 2026: a
-patch built from a four-hour-old working tree applied cleanly and would have put 85 pages back to
-`noindex`, cut 112 pages' body text, and left one live file at zero bytes. Apply each file's diff
-to a copy of the current tree first, then compare visible words, `name="robots"`, and file size
-before keeping it.
+**إزاي يتلاقى.** Flag only: no `#gameFrame` at all, or `data-src` empty. Do not flag a relative
+`data-src`, and do not flag `src` being absent.
 
-## 6. A dedupe step keeps the block that has words, and stops when both have words
+**إزاي يتأكد إنه مش رجع.** Click play on a sample and check `list-frames` shows a frame at depth 1–2
+(the wrapper plus `play.gamepix.com`), and that the frame shows the game or its own play gate.
 
-Measured 14 Dec 2026. A step that enforced "one article per page" found pages carrying two
-`div.article` elements, one nested inside the other, and removed one of them. On six Arabic pages
-it removed the one holding the text and left the empty one, so the page shipped with no article at
-all and still answered 200 with `robots=index`.
+---
 
-Keep the block with the most words. When both carry text, change nothing and report the page: a
-dedupe step that cannot tell which copy is the real one is not allowed to guess.
+## R5 — Internal link that redirects (301/302) or 404s
 
-## 7. Count the article, not `<main>`
+**إزاي يتلاقى.** Collect every `href` starting with `/` from the sampled pages, request them without
+following redirects, and flag any non-200 and any 3xx. 2026-12-14: 120 links sampled, 0 flagged.
 
-The six pages above still measure 686 and 679 words inside `<main>`, because the controls list,
-the fact table and the next-up strip are all words. A counter that reads `<main>` calls a page
-with no article healthy. The article is `div.article`, and on those pages it is zero.
+**إزاي يتأكد إنه مش رجع.** Same sample each run; also check the final URL equals the requested path
+(a redirect shows up as a different `Location`).
 
-## 8. Every schema datum is verified against the original source, never against our own file
+---
 
-A field in `tools/gen/*.json` is a claim, not a fact. Measured 14 Dec 2026 on the seven video
-blocks: the durations in `tools/gen/videos.json` had never been checked against YouTube, and two
-of them were wrong by one second (`block-puzzle-2026` 7:03 for a 7:04 video, `box-games-jawahir`
-5:05 for a 5:06 video). A first read of the watch page reported 4:36 and 2:22:23 for those two,
-because the number was taken from the wrong element on the page.
+## R6 — Stray text above the header, empty or duplicated menus
 
-Read the value from the source's own metadata, not from a rendered string: on a YouTube watch
-page that is `meta[itemprop=duration]` (`PT7M4S`) plus the `og:title`, read in a real browser with
-the page loaded. Check the ID belongs to the game as well, by opening
-`https://i.ytimg.com/vi/<id>/maxresdefault.jpg` and looking at it: a duration that matches a video
-of another game is still wrong.
+**إزاي يتلاقى.** In the page body, look for a text node before the first element (that is content
+escaping above the header strip). Count `<nav>` blocks with zero anchors, and flag two `<nav>` blocks
+with an identical `href` sequence (a menu rendered twice). Also flag `undefined`, `NaN`, `{{`, `}}`,
+`[object` in visible text.
 
-`upload_date` is checked the same way, against the video's publish date. Anything unverifiable is
-reported as unverified, never filled in.
+**إزاي يتأكد إنه مش رجع.** Run over all 27 category pages and 112 static pages, not only the game
+sample — the header/footer are shared, so one clean game page proves nothing about the rest.
+2026-12-14: 139 pages checked, 0 flagged.
 
-## 9. The content gate: 550 words in each of three languages, and at least one image
+---
 
-A page ships only when `div.article` carries at least 550 words in Arabic, English and French, and
-the page carries at least one real image (poster, shot or figure). A page with no image is
-`noindex`, whatever its word count. Count the article, not `<main>` (rule 7), and count each
-language separately: one language short means the page does not pass.
+## R7 — Slow page
 
-## 10. The poster debt is 161 games, and the gate fails on the 162nd
+**إزاي يتلاقى.** Time each fetch; compare against the run's p50. 2026-12-14 p50 = 248 ms over 1512
+pages. Two pages reported ~10 s in the sweep (`game/brick-frenzy`, `fr/game/class-run`) and came back
+at 158–227 ms on three immediate retries.
 
-Measured 14 Dec 2026 from main: **542 games have art** (`assets/shots/<slug>-1-v1.webp`) and **381
-have a poster** (`assets/posters/<slug>-l.webp`). The other **161** show the game's raw capture where
-a poster should be. That is not a new defect; it is the "the shape is not nice" that shows up on a
-lot of pages, and it is open debt.
+**إزاي يتأكد إنه مش رجع.** A single slow fetch is not a defect: retry the page 3 times before
+reporting, and report it only if it stays slow (that is a real server or asset problem, not a blip).
 
-`tools/gen/check_posters.py` runs in `build_and_check.sh` and does not build anything. It prints
-the debt count on every build, and it fails when a game has art and no poster and is not already in
-`tools/gen/poster_missing_debt.txt`, naming the game. The debt file carries its own `# count:` line,
-and a file whose size changed without that line changing fails the build too: debt moves on purpose,
-one line and one count at a time. A poster is made by a person with
-`tools/gen/fix_poster_crop.py --build <slug>`, never during a build.
+## R8 — the content team's own work wording in reader-facing copy
 
-**Updated 14 Dec 2026 (evening): the gate counts games with a page, not games with art.** The line
-used to read `542 games with art, 539 posters, 3 missing`, and **30 of those 539 posters belonged to
-games with no page in any language** (`10-blocks`, `box-tower`, `chocolate-block`, `clockhead`,
-`crazy-chicken-jump`, `jumperbot` and 24 more). A visitor could reach 509 of the posters the gate
-called coverage. It now prints `512 games with art and a page, 509 posters, 3 missing` and lists the
-no-page games separately, uncounted: a poster for an unpublished game is a file waiting for a page,
-not coverage. Nothing was deleted - the files stay for the day the pages are written.
+**العيب.** Copy written for the publishing routine reaches the page: "the eight pages written in this
+batch", "الصفحات التي كتبتها في هذه الوردية", "huit pages écrites dans ce lot". Found and fixed on
+2026-12-14 across 22 pages; the words alone are innocent (Shift is a key, وردية is pink, دفعة is a
+nitro boost, "the lot" is a car park, "a batch of grubs" is game content), so the check has to read
+the frame, not the word.
+
+**إزاي يتلاقى.** `r8.py` over all 1654 pages, two paths, both anchored:
+a demonstrative glued to the noun (`هذه|هذا|تلك|ذلك + دفعة|وردية`, `this|the batch`, `this|the fournée`,
+`ce|cette|ces lot|fournée`, `this lot`), or a work verb inside the same sentence within 45 characters
+(`كتبت · فحصت · رأينا · عيّنة · testé · screened · written · I have · we saw`) for `batch`, `fournée`
+and `دفعة` only. `وردية` and `lot` are excluded from the verb path on purpose: "الحواجز الوردية …
+وفي فحصنا" and "this time the lot is outlined" are real false positives it produced. A loose 60-char
+window was tried first and flagged 34 pages, all innocent, so the frame is anchored.
+
+**Second family — ranking this game against our own pages.** 2026-12-15, eleven live pages showed the
+reader the publishing sheet instead of the game: "the highest in this batch" (gas-station en/ar/fr),
+"أصغر عدد تقييمات في هذه الدفعة" (pocket-shot-masters ar), "أعلى عدد تقييمات في دفعة اليوم"
+(bridge-builder ar), "a slightly lower score than most of the games around it" (parkourcraft en/fr),
+"ذا وزن أكبر من صفحات الأربعة أصوات المجاورة" (tennis-1vs1 ar), "the largest sample of any page in this
+queue" (castel-war-3d), "one of the largest vote counts in the catalogue" (slope-racing-3d), "the largest
+sample among the pages written here" (off-the-track). The rule: one sentence that holds a superlative
+(highest · lowest · largest · أكبر · أعلى …) on a review/rating word (rating · reviews · votes · تقييم ·
+أصوات …) **and** a set cue (this batch · the catalogue · among the pages written here · this queue ·
+around it · المجاورة · هذا الطابور · دفعة اليوم). All three in the same sentence, or it is not a hit —
+"the most useful thing on the page" and "the box beside it marked BEST is the highest score this browser
+recorded" are innocent and stay out. A comparison the reader benefits from ("how it differs from other
+defence games", "other arcade games on the site are longer") has no stats superlative and does not match.
+
+**إزاي يتأكد إنه مش رجع.** `r8-selftest.py` must print `positives caught: 30/30` and
+`false positives: 0/17` — it holds the exact phrasings the desks published in both families plus every
+innocent use of the same words found during calibration. A run that returns 0 on the site proves nothing without it. Live run 2026-12-14 after
+the fix: 0 pages.
+
+## R11 — a full scan must run in a window with no deploy
+
+**العيب (في طريقة الفحص، مش في الموقع).** 2026-12-14, 19:07:30 → 19:08:48: a full scan of 1654 pages
+saw 19 pages answer 404, and every one of them answered 200 on an immediate individual retry. In those
+same 78 seconds four commits landed on `main` (19:07:23 · :26 · :47 · :56), and every commit on
+Cloudflare Pages is a build and a deploy. Four deploys in 78 seconds means the site was mid-change
+while the crawl ran, and a 404 inside that window is not evidence of anything.
+
+**إزاي يتلاقى.** A full scan runs in a window with no publishing. The daily run is at 5:30 Cairo, when
+nobody is pushing. Every run records the scan window, then re-fetches `main` and counts the commits
+inside it: `git log origin/main --since=<start> --until=<end> --oneline | wc -l`. A non-zero count goes
+into the report in one line — "المسح اتعمل وفيه X كوميت، النتائج مش نهائية" — and the findings from
+that run are marked as provisional, not as defects.
+
+**إزاي يتأكد إنه مش رجع.** A run whose window has 0 commits is the only run whose 404s and 5xx are
+counted as real. Per-URL start times are recorded in `r8.json` so any cluster can be lined up against
+the commit times.
+
+## R12 — a new poster passes the top-edge gate before it is published
+
+**العيب.** The daily audit finds a cut poster days after it went live, and by then it is in the repo and
+nobody looks at it again. 2026-12-14 → 15: 24 cut posters on the first day, 16 on the next, and 14 of
+them were the same files, untouched. Catching it after the publish is too late by definition.
+
+**إزاي يتلاقى (وقبل النشر، مش بعده).** `poster-gate.py`. The builder runs it on the slugs it is about to
+publish, before the push:
+
+    python3 /workspace/audit/poster-gate.py <slug> [<slug> ...]
+    python3 /workspace/audit/poster-gate.py --from-git --hours 24     # everything touched today
+
+It prints one line per game — `PASS`/`FLAG`, the slug, `top0` and the image URL — and exits 1 if any
+poster has content running into its top row (`top0 >= 5`). Same measure as R2, so the gate and the audit
+can never disagree.
+
+**إزاي يتأكد إنه مش رجع.** The gate is wired into `daily.sh` (`--from-git --hours 24`), so every poster
+touched since the last run is measured again every morning, and a cut one appears in the report with its
+URL. A `FLAG` line in the daily report means a poster got published without passing the gate.
+
+## R13 — a game page that says `index` is missing from `/sitemap-games.xml`
+
+**العيب.** The sitemap is supposed to list every page whose `<meta robots>` says `index`. Measured
+2026-12-15 09:29 over the whole tree (1950 game pages = 650 games x 3 languages): 1826 pages say
+`index`, the sitemap holds 1604 URLs, so **222 index pages across 76 games are absent** (73 games
+missing all three languages, 3 missing one). Every sitemap URL is a real tree page and none of them is
+`noindex`, so the sitemap is a strict subset — the gap is one-way, which is what makes it a defect and
+not a crawl artefact. The parent's ruling (2026-12-15): this is a real defect and it stays in the daily
+report until it is closed; do not accept the builder's own 1,794 / 1,652 numbers.
+
+**إزاي يتلاقى.** `fullcheck.py` (one pass, ~20 s). It reads the page list from the repo tree
+(`git ls-tree -r --name-only origin/main`, `game/<slug>/index.html`), fetches each of the 3 language
+URLs, records `<meta robots>`, then fetches `/sitemap-games.xml` and prints
+`R13 sitemap gap: N index pages not in the sitemap (M games)` plus the split by language prefix.
+Two invariants must print before the gap number is trusted: `sitemap urls that are not a tree page: 0`
+and `sitemap urls that are a tree page but noindex: 0`. If either is non-zero the sitemap and the site
+disagree for another reason and the number is not reportable yet.
+
+**إزاي يتأكد إنه مش رجع.** The daily run prints the gap number. It is closed when `R13 sitemap gap: 0`
+and the two invariants are still 0. A gap that shrinks but is not zero is still reported, with its
+number, every day.
+
+## R14 — a game URL serves a category page's `<title>` and `<h1>`
+
+**العيب.** `/game/moto-x3m/` answered 200 with `<title>Free Racing Games Online, No Download</title>`,
+`<h1>Free racing games to play in your browser</h1>` and the category's 435-word body — byte-identical
+in title and h1 to `/category/racing/`. It has no game `<iframe>` at all, so it is the category page
+wearing a game URL, not a short review. Its `/ar/` and `/fr/` twins are correct Moto X3M pages. Found
+2026-12-15 by comparing every game page's `<title>` against the titles of every category page
+(`catclash.py`, then `fullcheck.py` over all 1950 pages): exactly 1 page on the site.
+
+**إزاي يتلاقى.** `fullcheck.py` fetches `/sitemap-categories.xml`, reads each category page's `<title>`
+into a set, then flags any game page whose `<title>` is in that set: `R14 game page serving a category
+title: N` followed by `url -> category`. A companion check that costs nothing: an indexable game page
+with `div.article` present but no `<iframe>` is suspect on its own.
+
+**إزاي يتأكد إنه مش رجع.** `R14 ...: 0`. Re-checking the single URL by hand is not enough, because the
+same build bug can hit any game; the rule is the site-wide title comparison, not the one page.
+
+## R15 — a page marked `noindex` while its review is complete (status: عدد محتاج تفسير، مش عيب)
+
+**العيب.** Measured 2026-12-15 09:29: 124 pages (42 games) carry `noindex,follow` and are absent from
+the sitemap, and **113 of those pages (39 games) have a complete review** — 550+ words in `div.article`
+with a figure, the same shape as the pages that are indexed. 11 pages (3 games) have no review at all,
+which is what `noindex` looks like when it is deliberate. So the flag is landing on finished pages:
+content is being written and then hidden from search. Cause not established (inspector, not builder).
+
+**إزاي يتلاقى.** `fullcheck.py` cross-tabs `<meta robots>` against the review word count and figure
+count and prints `noindex pages WITH a full review (>=550w): N games: M`. The 3-game remainder is the
+innocent set: a `noindex` page with 0 review words and no figure is the intended case.
+
+**التصنيف (قرار الأب 2026-12-15 09:30).** Not a confirmed defect and not confirmed deliberate: the
+site has an "earns indexing" gate that refuses to index a page that has not met a condition the builder
+has not spelled out, so a complete review under `noindex` may mean the page has not earned indexing yet.
+It goes in the daily report as a number that needs an explanation, not as a defect. The number is
+expected to fall over time. If the builder confirms that pages did earn indexing and stayed hidden, this
+becomes a defect and is reported as one from that day on.
+
+**إزاي يتأكد إنه مش رجع.** The pair of numbers, every day: `noindex pages: 124 games: 42` and
+`noindex pages WITH a full review: 113 games: 39`. The defect is closed when the second number is 0
+while the first stays non-zero, or when the first drops to 0 because the pages went back to `index`.
+A review that is complete and `noindex` in the same run is a defect, whichever way the builder meant it.
