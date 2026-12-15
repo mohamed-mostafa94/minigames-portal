@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 212,
-  "shooting": 34,
+  "puzzle": 210,
+  "shooting": 33,
   "two-player": 14,
-  "arcade": 205,
+  "arcade": 204,
   "action": 54,
   "sports": 33,
   "racing": 26,
   "strategy": 16,
-  "all": 591
+  "all": 587
  },
  "games": [
   {
@@ -3120,24 +3120,6 @@
    }
   },
   {
-   "slug": "fractal-combat-x",
-   "cat": "shooting",
-   "label": null,
-   "title": {
-    "en": "Fractal Combat X online, play Fractal Combat X free in your browser",
-    "ar": "Fractal Combat X عبر الإنترنت، العب Fractal Combat X مجاناً في متصفحك",
-    "fr": "Fractal Combat X en ligne, jouez à Fractal Combat X gratuit, dans votre navigateur"
-   },
-   "listed_in": [
-    "shooting"
-   ],
-   "name": {
-    "en": "Fractal Combat X",
-    "ar": "Fractal Combat X",
-    "fr": "Fractal Combat X"
-   }
-  },
-  {
    "slug": "frontline-assault",
    "cat": "shooting",
    "label": null,
@@ -5808,24 +5790,6 @@
    "pack": "15"
   },
   {
-   "slug": "princess-rescue-fruit-connect",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "Princess Rescue Fruit Connect online, play Princess Rescue Fruit Connect free, no download",
-    "ar": "Princess Rescue Fruit Connect عبر الإنترنت، العب Princess Rescue Fruit Connect مجاناً وبدون تحميل",
-    "fr": "Princess Rescue Fruit Connect en ligne, jouez à Princess Rescue Fruit Connect gratuit, sans téléchargement"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "Princess Rescue Fruit Connect",
-    "ar": "Princess Rescue Fruit Connect",
-    "fr": "Princess Rescue Fruit Connect"
-   }
-  },
-  {
    "slug": "prism-match-3d",
    "cat": "puzzle",
    "label": null,
@@ -8401,24 +8365,6 @@
    "pack": "14"
   },
   {
-   "slug": "underwater",
-   "cat": "puzzle",
-   "label": null,
-   "title": {
-    "en": "Underwater Adventures: Match 3 online, play Underwater Adventures: Match 3 free, no download",
-    "ar": "Underwater Adventures: Match 3 عبر الإنترنت، العب Underwater Adventures: Match 3 مجاناً وبدون تحميل",
-    "fr": "Underwater Adventures: Match 3 en ligne, jouez à Underwater Adventures: Match 3 gratuit, sans téléchargement"
-   },
-   "listed_in": [
-    "puzzle"
-   ],
-   "name": {
-    "en": "Underwater Adventures: Match 3",
-    "ar": "Underwater Adventures: Match 3",
-    "fr": "Underwater Adventures: Match 3"
-   }
-  },
-  {
    "slug": "unlock-the-pattern",
    "cat": "puzzle",
    "label": null,
@@ -8455,25 +8401,6 @@
     "arcade"
    ],
    "pack": "15"
-  },
-  {
-   "slug": "valiant-knight-save-the-princess",
-   "cat": "arcade",
-   "label": null,
-   "name": {
-    "en": "Valiant Knight Save the Princess",
-    "ar": "Valiant Knight Save the Princess",
-    "fr": "Valiant Knight Save the Princess"
-   },
-   "title": {
-    "en": "Valiant Knight Save the Princess",
-    "ar": "Valiant Knight Save the Princess",
-    "fr": "Valiant Knight Save the Princess"
-   },
-   "listed_in": [
-    "arcade"
-   ],
-   "pack": "14"
   },
   {
    "slug": "vegan-quest",
