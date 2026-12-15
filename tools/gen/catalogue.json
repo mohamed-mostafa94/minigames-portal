@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 208,
-  "shooting": 33,
+  "puzzle": 209,
+  "shooting": 35,
   "two-player": 14,
   "arcade": 204,
   "action": 55,
   "sports": 33,
   "racing": 26,
   "strategy": 16,
-  "all": 586
+  "all": 589
  },
  "games": [
   {
@@ -10782,6 +10782,60 @@
     "en": "Steal a Bird",
     "ar": "Steal a Bird",
     "fr": "Steal a Bird"
+   }
+  },
+  {
+   "slug": "chicago-mayhem",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Chicago Mayhem, a city full of guns and a bounty that keeps climbing",
+    "ar": "‎Chicago Mayhem: مدينة كل مسلح فيها يقاتل لنفسه",
+    "fr": "Chicago Mayhem, une ville pleine d'armes et une prime qui grimpe"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Chicago Mayhem",
+    "ar": "Chicago Mayhem",
+    "fr": "Chicago Mayhem"
+   }
+  },
+  {
+   "slug": "cold-iron-last-extraction",
+   "cat": "shooting",
+   "label": null,
+   "title": {
+    "en": "Cold Iron: hold the plaza until the helicopter",
+    "ar": "‎Cold Iron: Last Extraction: صمود في ساحة حتى وصول الإخلاء",
+    "fr": "Cold Iron : tenir la place jusqu'à l'hélicoptère"
+   },
+   "listed_in": [
+    "shooting"
+   ],
+   "name": {
+    "en": "Cold Iron: Last Extraction",
+    "ar": "Cold Iron: Last Extraction",
+    "fr": "Cold Iron: Last Extraction"
+   }
+  },
+  {
+   "slug": "help-me-brain-tricky-story",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Help Me: thirty-one cartoon tricks",
+    "ar": "‎Help Me: Brain Tricky Story: 31 لغزًا بشخصيات عصاية",
+    "fr": "Help Me : trente et une astuces dessinées"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Help Me: Brain Tricky Story",
+    "ar": "Help Me: Brain Tricky Story",
+    "fr": "Help Me: Brain Tricky Story"
    }
   }
  ]
