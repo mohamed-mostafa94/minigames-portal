@@ -72,14 +72,14 @@ body.expanded .stage-frame .stage-ctl{
    min(46vw, 520px) and at least 70vh, and the wide space beside it carries other games as an
    icon grid with their names - not a thin rail. The blurred copy of the game's own poster stays,
    but only under the game frame itself. Phone is untouched: desktop rules only. */
-@media(min-width:821px){
+@media(min-width:640px){
   .b2-play[data-por]{grid-template-columns:280px minmax(0,1fr) 280px;gap:22px;max-width:1680px}
   /* Main, 15 Dec 2026 22:21 (from Mohamed): as big as it can be - the game fills 85-90% of the
      screen height (88vh; 792px at 1440x900), the width comes out of the game's own ratio, and the
      one hard limit is that it never takes more than 60% of the page width. */
   .b2-play[data-por] .b2-gcard.b2-gcard-narrow,
   .b2-play[data-por] .b2-gcard{background:transparent!important;width:calc(88vh * var(--pr,var(--gcardr,1)))!important;
-    max-width:60vw!important;height:88vh!important;min-height:0;margin-inline:auto;
+    max-width:min(60vw,100%)!important;height:88vh!important;min-height:0;margin-inline:auto;
     position:relative;isolation:isolate}
   .b2-play[data-por] .b2-gcard::before{content:"";position:absolute;inset:-22px;z-index:-1;
     background-image:var(--pb);background-size:cover;background-position:center;
@@ -107,7 +107,7 @@ body.expanded .stage-frame .stage-ctl{
 /* The games rail beside a game page is 132px on a desktop, not 80 (Main, 15 Dec 2026 22:54, from
    Mohamed: the 80px tiles read as "small"). The phone hides the rails already, so it is desktop
    only. Portrait pages keep their own grid rule below. */
-@media(min-width:821px){
+@media(min-width:640px){
   .b2-play .b2-rail .b2-ic{width:132px;height:132px;border-radius:18px}
   /* .b2-play.b2-play: the page carries its own .b2-play rule later in the head, and a plain
      .b2-play here lost to it - measured at 1280 the columns stayed 80px 1068px 80px while the
@@ -115,16 +115,17 @@ body.expanded .stage-frame .stage-ctl{
   /* the rail columns are a fixed 280px (two 132px tiles + 16px) so they can never overflow:
      with an auto middle column the landscape card took every pixel and pushed the left rail to
      x=-188, off the screen. The card centres inside the middle column instead. */
-  .b2-play.b2-play{grid-template-columns:280px minmax(0,1fr) 280px;gap:20px}
+  .b2-play.b2-play{grid-template-columns:132px minmax(0,1fr) 132px;gap:12px}
   .b2-play.b2-play .b2-gcard{max-width:100%}
   /* The rail is a grid, not one column (Main, 15 Dec 2026 22:56, from Mohamed: two 80px columns
      and a huge dark gap made the page look empty). Two 132px tiles across on 1280 and up, one
      below that, 16px between them, and the grid runs from the frame to the page edge. */
-  .b2-play .b2-rail{display:grid;grid-template-columns:132px;gap:16px;max-height:none;overflow:visible;
+  .b2-play .b2-rail{display:grid!important;grid-template-columns:132px;gap:12px;max-height:none;overflow:visible;
     align-content:start;padding-top:4px}
   .b2-play .b2-rail-l{justify-self:end}
   .b2-play .b2-rail-r{justify-self:start}
 }
-@media(min-width:1280px){
-  .b2-play .b2-rail{grid-template-columns:repeat(2,132px)}
+@media(min-width:900px){
+  .b2-play.b2-play{grid-template-columns:280px minmax(0,1fr) 280px;gap:20px}
+  .b2-play .b2-rail{grid-template-columns:repeat(2,132px);gap:16px}
 }
