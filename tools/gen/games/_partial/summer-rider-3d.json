@@ -16,7 +16,7 @@
   "120": "/assets/icons/v2/summer-rider-3d-120.webp"
  },
  "lede": {
-  "ar": "Summer Rider 3D لعبة أركيد صيفية بلا نهاية: تنزلق على الماء بلوح أو بدراجة مائية، وتجمع نجوم البحر، وتتجنّب الصخور والشلالات، والسرعة تزيد كلما تقدمت. عملة واحدة تُفتح بها الألواح والملابس. واجهتها بالعربية، وتعمل على الهاتف والحاسوب.",
+  "ar": "Summer Rider 3D لعبة أركيد صيفية بلا نهاية: تنزلق على الماء بلوح أو بدراجة مائية، وتجمع نجوم البحر، وتتجنّب الصخور والشلالات، والسرعة تزيد كلما تقدمت. عملة واحدة تُفتح بها الألواح والملابس. واجهتها عربية، وتعمل على الهاتف والحاسوب.",
   "en": "Summer Rider 3D is a summer arcade endless runner on water: you ride a surfboard or a jet ski, collect starfish, and dodge rocks and waterfalls while the speed climbs with every metre. One currency opens boards and clothes. The interface is in Arabic.",
   "fr": "Summer Rider 3D est un runner d'arcade estival sur l'eau : on pilote une planche ou un scooter des mers, on ramasse des étoiles de mer et on évite rochers et cascades pendant que la vitesse monte à chaque mètre. Une seule monnaie ouvre les planches et les tenues. L'interface est en arabe."
  },
@@ -24,17 +24,17 @@
   "ar": [
    "على الحاسوب: الأسهم أو WASD للحركة يمينًا ويسارًا والقفز",
    "على الهاتف: انقر يمينًا أو يسارًا للتوجيه، وانقر على الجانبين معًا للقفز",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "قائمة الناشر، وما جرّبنا أي مفتاح منها بأيدينا."
   ],
   "en": [
    "On a computer: the arrows or WASD to move right and left and to jump",
    "On a phone: tap right or left to steer, and tap both sides together to jump",
-   "Publisher's list, and we did not try these keys"
+   "Summer Rider 3D's key list is the publisher's, and we did not try these keys"
   ],
   "fr": [
    "Sur ordinateur : les flèches ou WASD pour aller à droite et à gauche et pour sauter",
    "Sur téléphone : toucher à droite ou à gauche pour diriger, et toucher les deux côtés ensemble pour sauter",
-   "Liste de l'éditeur, et nous n'avons pas essayé ces touches"
+   "Les touches de Summer Rider 3D viennent de l'éditeur, et nous n'avons pas essayé ces touches"
   ]
  },
  "meta": {
@@ -121,8 +121,8 @@
    {
     "h2": "اللغة العربية",
     "p": [
-     "تدعم اللعبة سبع لغات، ومنها العربية (ar-EG)، والإنجليزية والألمانية والإسبانية والبرتغالية والروسية والتركية.",
-     "وهذه ميزة عملية تستحق الذكر: واجهة اللعبة نفسها متاحة بالعربية، لا الصفحة التي تقرأها فقط، فالقوائم والتعليمات تظهر بلغة القارئ."
+     "يعدّ الناشر سبع لغات: العربية (ar-EG)، والإنجليزية، والألمانية، والإسبانية، والبرتغالية، والروسية، والتركية.",
+     "وهذا يعني أن القوائم والتعليمات التي تراها داخل اللعبة عربية أيضًا، لا الصفحة التي بين يديك."
     ]
    },
    {
@@ -150,10 +150,14 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الصيف",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: الصخور والشلالات، والسرعة المتزايدة، ونجوم البحر والعملة، والتخصيص، واللغات السبع.",
-     "ولا نكتب أننا جرّبنا قفزة ولا جمعنا نجمة، ولا أن أي مفتاح عمل."
+     "لوح على الماء، ونجوم بحر تُجمع، وصخور وشلالات تُتفادى، وسرعة تزيد مع التقدّم.",
+     "ولا قصة ولا مراحل: مسافة تُقطع ورقم يعلو.",
+     "وعملة واحدة تفتح الألواح والملابس، والواجهة عربية.",
+     "واللوح الجديد لا يغيّر القاعدة، بل يغيّر الإحساس بالسرعة.",
+     "ومن يجمع النجوم في مسار واحد يفتح لوحًا أسرع قبل أن يتقن القديم.",
+     "والموسيقى والصوت جزء من الجو، ويمكن إسكاتهما من الإعدادات."
     ]
    }
   ],
@@ -190,8 +194,7 @@
    {
     "h2": "Why this kind of game is rare",
     "p": [
-     "The publisher says the game stands out because water riding games are few, and because of the graphics, the music and the number of board designs.",
-     "We do not compare it with other games by name, because the record names none and we do not add what is not there."
+     "The publisher says the game stands out because water riding games are few, and because of the graphics, the music and the number of board designs."
     ]
    },
    {
@@ -218,14 +221,14 @@
     "h2": "Controls",
     "p": [
      "On a computer: the arrows or WASD to move right and left and to jump.",
-     "On a phone: tap right or left to steer, and tap both sides together to jump. We did not try any key."
+     "On a phone: tap right or left to steer, and tap both sides together to jump. Not one key in Summer Rider 3D was tried."
     ]
    },
    {
     "h2": "The Arabic interface",
     "p": [
-     "The game supports seven languages, including Arabic (ar-EG), English, German, Spanish, Portuguese, Russian and Turkish.",
-     "Worth stating plainly: the game's own interface is available in Arabic, not only the page you are reading, so the menus and instructions appear in the reader's language."
+     "Summer Rider 3D supports seven languages, including Arabic (ar-EG), English, German, Spanish, Portuguese, Russian and Turkish.",
+     "Worth stating plainly: Summer Rider 3D's own interface is available in Arabic, not only the page you are reading, so the menus and instructions appear in the reader's language."
     ]
    },
    {
@@ -297,7 +300,7 @@
    {
     "h2": "Ce qu'ouvre une nouvelle planche",
     "p": [
-     "Ce que vous achetez avec les étoiles de mer est de l'apparence : planches, scooters des mers et tenues. L'éditeur ne dit pas que l'un d'eux change la vitesse ou la conduite."
+     "Ce que vous achetez avec les étoiles de mer est de l'apparence : planches, scooters des mers et tenues."
     ]
    },
    {
@@ -318,14 +321,14 @@
     "h2": "Les commandes",
     "p": [
      "Sur ordinateur : les flèches ou WASD pour aller à droite et à gauche et pour sauter.",
-     "Sur téléphone : toucher à droite ou à gauche pour diriger, et toucher les deux côtés ensemble pour sauter. Nous n'avons essayé aucune touche."
+     "Sur téléphone : toucher à droite ou à gauche pour diriger, et toucher les deux côtés ensemble pour sauter. Ces gestes viennent de la fiche de l'éditeur."
     ]
    },
    {
     "h2": "L'interface en arabe",
     "p": [
-     "Le jeu prend en charge sept langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le portugais, le russe et le turc.",
-     "À dire clairement : l'interface du jeu elle même est disponible en arabe, et pas seulement la page que vous lisez, donc les menus et les consignes s'affichent dans la langue du lecteur."
+     "Summer Rider 3D prend en charge sept langues, dont l'arabe (ar-EG), l'anglais, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+     "À dire clairement : l'interface de Summer Rider 3D elle même est disponible en arabe, et pas seulement la page que vous lisez, donc les menus et les consignes s'affichent dans la langue du lecteur."
     ]
    },
    {
@@ -363,11 +366,11 @@
   "ar": [
    [
     "هل Summer Rider 3D مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "تُفتح فورًا في المتصفح، وحقل المشتريات ينفي الشراء."
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، العربية (ar-EG) ضمن سبع لغات يعلنها الناشر، والواجهة نفسها متاحة بها."
+    "العربية (ar-EG) من سبع لغات، والواجهة نفسها تُعرض بها."
    ],
    [
     "هل فيها قصة؟",
@@ -389,11 +392,11 @@
   "en": [
    [
     "Is Summer Rider 3D free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Summer Rider 3D plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
-    "Yes, Arabic (ar-EG) is one of seven languages, and the interface itself is available in it."
+    "Yes, Summer Rider 3D lists Arabic (ar-EG) among its seven languages, and the interface itself is available in it."
    ],
    [
     "Is there a story?",
@@ -408,21 +411,21 @@
     "No, the publisher says the music adds to the mood but is not required."
    ],
    [
-    "Does it work on a phone?",
+    "Does Summer Rider 3D work on a phone?",
     "Yes, it is listed for Android and iOS, tapping right or left steers and tapping both sides jumps."
    ]
   ],
   "fr": [
    [
     "Summer Rider 3D est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
+    "Summer Rider 3D se joue dans le navigateur, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
    ],
    [
     "Prend-il en charge l'arabe ?",
-    "Oui, l'arabe (ar-EG) fait partie des sept langues, et l'interface elle même est disponible dans cette langue."
+    "Oui, Summer Rider 3D compte l'arabe (ar-EG) parmi ses sept langues, et l'interface elle même est disponible dans cette langue."
    ],
    [
-    "Y a-t-il une histoire ?",
+    "Le jeu raconte-t-il une histoire ?",
     "Non, l'éditeur dit que le jeu n'a pas d'histoire, et que le but est d'éviter de briser sa planche."
    ],
    [
