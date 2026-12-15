@@ -1,0 +1,234 @@
+{
+  "slug": "bao-bazaar-asmr",
+  "name": "Bao Bazaar ASMR",
+  "publisher": "GameMonetize",
+  "category": "Hypercasual",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Bao Bazaar ASMR is a trading and collecting game built around squishy bao buns, and its mood is soft rather than competitive.",
+    "fr": "Bao Bazaar ASMR est un jeu d'échange et de collection autour de buns moelleux, et son ambiance est douce plutôt que compétitive."
+  },
+  "controls": {
+    "en": [
+      "Click a pack on the shelf and drag across it to tear it open, then click the steamer to lift the lid",
+      "Click a bun for a close-up, then press and drag to squish it",
+      "Use the buttons to trade, to buy and sell in the Market, and to switch tabs",
+      "Touch works the same way on a phone"
+    ],
+    "fr": [
+      "Cliquez sur un paquet de l'étagère et faites glisser pour l'ouvrir, puis cliquez sur le panier vapeur pour soulever le couvercle",
+      "Cliquez sur un bun pour le voir en gros plan, puis appuyez et faites glisser pour le presser",
+      "Les boutons servent à échanger, à acheter et à vendre au marché, et à changer d'onglet",
+      "Le toucher fonctionne de la même façon sur téléphone"
+    ]
+  },
+  "meta": {
+    "en": {
+      "title": "Bao Bazaar ASMR, a cozy bun pack and trade game",
+      "description": "Bao Bazaar ASMR opens packs of squishy bao buns, lets you squish them in close-up and trade the doubles on a market chart that moves through the day."
+    },
+    "fr": {
+      "title": "Bao Bazaar ASMR, un jeu de paquets et d'échanges de buns",
+      "description": "Bao Bazaar ASMR ouvre des paquets de buns moelleux, les laisse presser en gros plan et fait échanger les doubles sur un marché qui bouge."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Bao Bazaar ASMR is",
+        "p": [
+          "Bao Bazaar ASMR is a trading and collecting game built around squishy bao buns, and its whole mood is soft rather than competitive. You open packs, you squish whatever comes out, and you trade the doubles away.",
+          "The canvas is 540 by 960, so the game is drawn for a phone held upright, and the same layout works with a mouse on a computer. It is classed as hypercasual and tagged casual, collecting and relaxation, which is a fair description of the loop."
+        ]
+      },
+      {
+        "h2": "Opening a pack",
+        "p": [
+          "A pack sits on the shelf and you pick it, then drag across the wrapper to tear it open. The last step is the steamer: click it and the bamboo lid lifts to show the bun inside.",
+          "Every bun arrives at one of four rarities, listed as R, SR, SSR and UR, and the pull is the moment the game builds everything else around."
+        ]
+      },
+      {
+        "h2": "The squish",
+        "p": [
+          "The squish is the part the title promises. Tap a bun and it opens in close-up, then press and drag to poke and squash it while soft sounds play.",
+          "It is a small loop with no score attached, and it is why the game reads as relaxation rather than as a grind. Nothing in it can be failed."
+        ]
+      },
+      {
+        "h2": "Trading with the bots",
+        "p": [
+          "Trading happens one to one and turn by turn against bot traders. You offer buns or cash, ask for more when the deal looks thin, and accept or deny before the timer runs out.",
+          "A meter runs beside the offer showing whether the trade reads as good or bad, so a quick decision still has a visible score attached to it."
+        ]
+      },
+      {
+        "h2": "The market",
+        "p": [
+          "Market mode behaves like a shop. Bun prices move through the day, a chart shows where they have been, and the play is to buy low and sell high with the coins you hold.",
+          "None of it is real money: the game says plainly that all coins and trades are virtual, so the market is a puzzle about timing rather than a wallet."
+        ]
+      },
+      {
+        "h2": "The collection",
+        "p": [
+          "Over a hundred buns are on the list, from Strawberry Shortcake and Foxy to the Wizard and the shining Sun bun.",
+          "Themed collection rooms hold them, buns can be upgraded, and daily rewards and quests keep handing out something new to open."
+        ]
+      },
+      {
+        "h2": "Levels and rewards",
+        "p": [
+          "Your level rises with every pack you open, and the game states there is no level cap. That makes opening the engine of the whole thing: it feeds the level, the collection rooms and the coins you bring to the market.",
+          "Daily rewards and quests sit on top of that, so a short session has somewhere to put its progress."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "The controls are four moves. Click a pack and drag to tear it, click the steamer lid to lift it, click a bun and drag to squish it, and use the buttons for trading, for the market and for switching tabs.",
+          "On a phone the touch works the same way, which suits the upright canvas and keeps the whole game inside one thumb."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits someone who wants a few quiet minutes rather than a match. The collecting gives a reason to keep opening, the trading adds a decision, and the squish is there for its own sake.",
+          "A player who needs pressure or an opponent will find the timer inside the trade the only one in the game, and it is easy to let it run out."
+        ]
+      },
+      {
+        "h2": "Verdict in a line",
+        "p": [
+          "A pack-opening game that treats the bun as the reward and the trade as the risk, with a market that moves and a collection that keeps count."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Bao Bazaar ASMR",
+        "p": [
+          "Bao Bazaar ASMR est un jeu d'échange et de collection construit autour de buns moelleux, et son ambiance entière est douce plutôt que compétitive. On ouvre des paquets, on presse ce qui en sort, et on échange les doubles.",
+          "La zone de jeu fait 540 sur 960 : le jeu est dessiné pour un téléphone tenu droit, et la même disposition fonctionne à la souris sur ordinateur. Il est classé hypercasual et étiqueté casual, collection et relaxation, ce qui décrit assez bien la boucle."
+        ]
+      },
+      {
+        "h2": "Ouvrir un paquet",
+        "p": [
+          "Un paquet attend sur l'étagère : on le choisit, puis on fait glisser le doigt sur l'emballage pour le déchirer. La dernière étape est le panier vapeur : un clic et le couvercle en bambou se soulève pour montrer le bun.",
+          "Chaque bun arrive avec l'une de quatre raretés, listées R, SR, SSR et UR, et c'est l'instant sur lequel le jeu construit tout le reste."
+        ]
+      },
+      {
+        "h2": "Le pressage",
+        "p": [
+          "C'est la promesse du titre. On touche un bun et il s'ouvre en gros plan, puis on appuie et on fait glisser pour le piquer et l'écraser pendant que des sons doux se jouent.",
+          "C'est une petite boucle sans score, et c'est ce qui donne au jeu sa lecture de détente plutôt que de travail. Rien là-dedans ne peut être raté."
+        ]
+      },
+      {
+        "h2": "Échanger avec les robots",
+        "p": [
+          "L'échange se fait un contre un et tour par tour face à des marchands automatiques. On propose des buns ou de l'argent, on demande davantage quand l'offre paraît maigre, et on accepte ou on refuse avant la fin du minuteur.",
+          "Une jauge accompagne l'offre et indique si l'échange se lit comme bon ou mauvais, donc une décision rapide garde un score visible."
+        ]
+      },
+      {
+        "h2": "Le marché",
+        "p": [
+          "Le mode marché se comporte comme une boutique. Les prix des buns bougent au fil de la journée, un graphique montre d'où ils viennent, et le jeu consiste à acheter bas et vendre haut avec les pièces qu'on possède.",
+          "Rien de tout cela n'est de l'argent réel : le jeu dit clairement que toutes les pièces et tous les échanges sont virtuels, donc le marché est une question de timing et non de portefeuille."
+        ]
+      },
+      {
+        "h2": "La collection",
+        "p": [
+          "Plus de cent buns figurent sur la liste, de Strawberry Shortcake et Foxy jusqu'au Wizard et au Sun bun rayonnant.",
+          "Des salles de collection thématiques les accueillent, les buns s'améliorent, et les récompenses quotidiennes et les quêtes donnent sans cesse quelque chose de neuf à ouvrir."
+        ]
+      },
+      {
+        "h2": "Niveaux et récompenses",
+        "p": [
+          "Le niveau monte à chaque paquet ouvert, et le jeu indique qu'il n'y a pas de plafond. Ouvrir devient donc le moteur du reste : cela nourrit le niveau, les salles de collection et les pièces qu'on apporte au marché.",
+          "Les récompenses quotidiennes et les quêtes se posent par-dessus, donc une courte session a toujours où déposer son progrès."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Quatre gestes suffisent. Cliquer un paquet et glisser pour l'ouvrir, cliquer le couvercle du panier vapeur pour le soulever, cliquer un bun et glisser pour le presser, et utiliser les boutons pour échanger, pour le marché et pour changer d'onglet.",
+          "Sur téléphone, le toucher fait la même chose, ce qui convient à la zone verticale et garde tout le jeu sous un seul pouce."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "À qui veut quelques minutes calmes plutôt qu'une partie. La collection donne une raison de continuer à ouvrir, l'échange ajoute une décision, et le pressage existe pour lui-même.",
+          "Un joueur qui cherche de la pression ou un adversaire ne trouvera que le minuteur de l'échange, et il est facile de le laisser expirer."
+        ]
+      },
+      {
+        "h2": "Verdict en une ligne",
+        "p": [
+          "Un jeu d'ouverture de paquets qui fait du bun la récompense et de l'échange le risque, avec un marché qui bouge et une collection qui tient le compte."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "en": [
+      [
+        "What do I do in Bao Bazaar ASMR?",
+        "You open packs of bao buns, squish the ones you pull, trade duplicates with bot traders, and buy and sell on the market chart."
+      ],
+      [
+        "How do I open a pack?",
+        "Pick a pack on the shelf, drag across the wrapper to tear it, then click the steamer to lift the bamboo lid."
+      ],
+      [
+        "What rarities are there?",
+        "Four, listed as R, SR, SSR and UR on the bun that comes out."
+      ],
+      [
+        "Can I trade with other people?",
+        "The traders are bots: each deal is one to one and turn by turn, with a timer and a good-or-bad meter beside the offer."
+      ],
+      [
+        "How does the market work?",
+        "Bun prices move through the day, so you read the chart and buy low and sell high with virtual coins."
+      ],
+      [
+        "Is my progress saved?",
+        "Yes, Bao Bazaar ASMR saves progress automatically."
+      ]
+    ],
+    "fr": [
+      [
+        "Que fait-on dans Bao Bazaar ASMR ?",
+        "On ouvre des paquets de buns, on presse ceux qu'on obtient, on échange les doubles avec des marchands automatiques et on achète et vend sur le graphique du marché."
+      ],
+      [
+        "Comment ouvrir un paquet ?",
+        "On choisit un paquet sur l'étagère, on glisse sur l'emballage pour le déchirer, puis on clique le panier vapeur pour soulever le couvercle en bambou."
+      ],
+      [
+        "Quelles raretés existent ?",
+        "Quatre, listées R, SR, SSR et UR sur le bun qui sort."
+      ],
+      [
+        "Peut-on échanger avec d'autres joueurs ?",
+        "Les marchands sont des robots : chaque échange est un contre un et tour par tour, avec un minuteur et une jauge bon ou mauvais à côté de l'offre."
+      ],
+      [
+        "Comment fonctionne le marché ?",
+        "Les prix des buns bougent au fil de la journée : on lit le graphique et on achète bas et vend haut avec des pièces virtuelles."
+      ],
+      [
+        "La progression est-elle sauvegardée ?",
+        "Oui, Bao Bazaar ASMR sauvegarde automatiquement la progression."
+      ]
+    ]
+  },
+  "notes": "GameMonetize feed record 2026-12-15: id 91550, hypercasual, tags casual/collecting/cute/food/mobile/relaxation/simulation, canvas 540x960 (portrait), embed html5.gamemonetize.co. The feed carries no language list and no purchase field, so neither appears on the page."
+}
