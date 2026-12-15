@@ -553,6 +553,42 @@
       "result": "plays",
       "where": "provider embed (playgama.com/export/game/steal-a-bird), cloud browser",
       "evidence": "Closed the pre-roll ad, typed a username into the game's own field (Player1234) and CONTINUE accepted it, then AUTO JOIN put the player into a live match: lobby 1, players 1/10, play time 0h 0m, the system chat line '[SYSTEM] A MYTHIC Macaroni Penguin has spawned!', the in-game control prompt (WASD move, space jump, U swing bat, G scores, M reset, P camera) and a LEAVE button."
+    },
+    "ninja-vs-pirate": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate ('gamepix / OK, PLAY NOW!'), then the game's own title screen: NINJA VS PIRATE with LEVEL:01, SCORE:00000 and 'CLICK HERE TO PLAY!'. Game reacted to clicks."
+    },
+    "off-the-track": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate ('gamepix / OK, PLAY NOW!'), then the game's own title screen 'OFF THE TRACK!' with TAP TO PLAY."
+    },
+    "portal-slingshot": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate, then the game's own title 'Portal Slingshot' with Play, gear and info buttons; clicking Play left the title screen."
+    },
+    "pothole-party": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate with the game's own Pothole Party logo, then live gameplay: 'Level 1 / First Blue', a 1:10 timer, a 0% grow bar, a controllable hole in the road and the control hint 'Move with keys or drag. Swallow smaller things to grow!'."
+    },
+    "rogue-survivors": {
+      "date": "2026-12-15",
+      "result": "plays",
+      "where": "site player",
+      "evidence": "Site Play now, GamePix gate, then an OnDuck Games loading splash to 100%, then the game's own start screen: a dungeon grid, a 'Start' prompt, a character sprite, a STRENGTH 50 panel, a REWARD button and a five-slot item bar."
+    },
+    "nuts-and-bolts-screw-puzzle": {
+      "date": "2026-12-15",
+      "result": "loader-stuck",
+      "where": "site player",
+      "evidence": "Two loads. First: the game's own NUTS AND BOLTS SCREW PUZZLE loader counted 1% then 2% over about 3.5 minutes and never advanced; clicking the frame changed nothing. Reloaded: after about 60 seconds its own title screen appeared with a Play now button and the puzzle board behind it; pressing Play restarted the same loader at 1% and it stayed at 1% for more than four minutes with a second click. The puzzle itself never started, so no visitor can reach play."
     }
   },
   "batch_notes": [
@@ -595,6 +631,11 @@
       "date": "2026-12-15",
       "batch": "GamePix, click rule",
       "note": "GamePix games must be clicked on the element, never at coordinates. On fail-run-online the gate button 'OK, PLAY NOW!' ignored a click-at at its pixel, a DOM .click() and dispatched pointer/mouse events; a real click on the element's own ref (the accessibility-tree button) cleared it and the game's screen loaded. Coordinates and synthetic events are not trusted input inside the GamePix frame, so a 'the button does not respond' reading on a GamePix page is a wrong input method until the element itself has been clicked by ref."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "GameMonetize 4/11 pass 3",
+      "note": "Nine more from the 49-page sweep, three tabs at a time on config-a. GamePix pages open with a 'gamepix / OK, PLAY NOW!' gate and GameMonetize pages with a pre-roll; both clear with one click. Eight reached playable content. nuts-and-bolts-screw-puzzle is the one hold: its own title screen loads but pressing Play restarts its loader and it sat at 1% for over four minutes across two loads, so the puzzle never starts. A loader that is still counting is not the same as a stuck one - it reached 2% once - so the page is hidden temporarily with a review date, not treated as retired."
     }
   ]
 }
