@@ -1,0 +1,262 @@
+{
+ "slug": "obby-defence",
+ "name": "Obby Defence!",
+ "publisher": "Playgama",
+ "category": "Strategy",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Obby Defence! is action tower defence: a blocky hero runs the arena with swords orbiting him, coins vanish fast, and you build and upgrade towers on glowing pads in the middle of a wave. Ten lands and ten towers.",
+  "fr": "Obby Defence! est un tower defense d'action : un héros en blocs parcourt l'arène avec des épées en orbite, les pièces disparaissent vite, et on construit sur des dalles lumineuses au milieu d'une vague. Dix terres et dix tours."
+ },
+ "controls": {
+  "en": [
+   "On a computer: WASD or the arrow keys to move, or click and drag with the mouse",
+   "On a phone: a floating joystick, dragged anywhere on the screen",
+   "Building and upgrading: stand on a build pad and use the tower cards or the on-screen buttons, Esc to pause"
+  ],
+  "fr": [
+   "Sur ordinateur : WASD ou les flèches pour se déplacer, ou cliquer et glisser à la souris",
+   "Sur téléphone : un joystick flottant, à glisser n'importe où sur l'écran",
+   "Construire et améliorer : se placer sur une dalle de construction et utiliser les cartes de tours ou les boutons à l'écran, Échap pour la pause"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Obby Defence: action tower defence with orbiting swords",
+   "description": "Action tower defence: swords orbit your blocky hero and cut what comes close, coins vanish fast, and you build towers mid-wave on glowing pads. Ten lands."
+  },
+  "fr": {
+   "title": "Obby Defence : un tower defense d'action aux épées orbitales",
+   "description": "Tower defense d'action : des épées tournent autour du héros et coupent ce qui approche, les pièces disparaissent vite et on bâtit en pleine vague."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Obby Defence is",
+    "p": [
+     "An action tower defence: you do not watch from a tower, you walk into the arena as a blocky hero and fight in person.",
+     "Swords orbit the hero and cut anyone who enters their circle, so the skill is position rather than aim. The store data files it under action, strategy, tower defence, 3D and role-playing."
+    ]
+   },
+   {
+    "h2": "The castle and your lives",
+    "p": [
+     "The task is to stop waves of blocky monsters from reaching your castle and to avoid running out of lives.",
+     "Each wave is heavier than the last and the final one carries a boss, so there are two ways to lose, a castle that falls and lives that end, and each has its own cause."
+    ]
+   },
+   {
+    "h2": "Coins vanish quickly",
+    "p": [
+     "Enemies drop gold coins that disappear fast, and that is what keeps you moving.",
+     "There is no time to stand somewhere safe: if you want to build you must collect first, and collecting brings you close to the danger. That design is what separates it from defence games where you wait without pressure."
+    ]
+   },
+   {
+    "h2": "Building on the pads",
+    "p": [
+     "Standing on a glowing build pad lets you place or upgrade a tower, and holding the sell button sells what you built.",
+     "Building happens during a wave and not only between waves, so the decision is immediate: do I stop collecting to repair a tower now? Between waves you pick a roguelite card, and that card shapes the next round."
+    ]
+   },
+   {
+    "h2": "Ten towers",
+    "p": [
+     "The publisher names ten tower types, each with branching evolutions at level three and Super upgrades.",
+     "Branching means one tower can become two different things, so the choice is not only which tower but which path. The record does not detail what each one becomes, so this page does not either."
+    ]
+   },
+   {
+    "h2": "Ten lands",
+    "p": [
+     "There are ten lands: meadow, desert, frozen snowfield, a mine with ore carts, a lava volcano, sky islands and the king's castle among them.",
+     "The setting is not only scenery, since the mine has carts, the islands are tight, and each land's shape imposes a way of building. The record gives no order of unlocking, so this page claims none."
+    ]
+   },
+   {
+    "h2": "What you fight",
+    "p": [
+     "The waves hold zombies, brutes, shamans, bombers and bosses with high towers of their own.",
+     "Each type imposes a priority: the bomber dies before it arrives, the brute needs a tower rather than a sword, and the boss needs whatever you saved. Whoever treats a wave as one kind of enemy loses to its variety."
+    ]
+   },
+   {
+    "h2": "Gems and pickups",
+    "p": [
+     "Field rewards are picked up during a wave, and gems are spent in the Hub on hero upgrades, skins and companion animals.",
+     "Gems are not coins: coins build inside the round, gems buy what stays with you after it. The record gives no prices and no earning rate, so no numbers appear here."
+    ]
+   },
+   {
+    "h2": "Language and phone",
+    "p": [
+     "Arabic (ar-EG) is among the sixteen languages, with English, French, German, Spanish, Portuguese, Russian, Turkish and others.",
+     "The menus and cards inside the game read in Arabic, which matters in a game of fast decisions. Both orientations are accepted, the platforms are three, and per the publisher there are no in-game purchases."
+    ]
+   },
+   {
+    "h2": "A first wave",
+    "p": [
+     "Do not build in the first second: collect what drops first, since a tower placed without gold does not stand.",
+     "Build at the gate the enemies aim for rather than in the middle, because towers protect a path and the map shows the path. When a boss appears, leave the coins and go to it: coins come back, the castle does not."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a defence they move inside instead of sitting behind, and likes quick decisions between building and collecting.",
+     "It does not suit someone who wants a calm strategy without pressure, or manual aim, since the sword turns on its own."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Obby Defence. Everything here comes from the publisher's description, its instructions and the store fields: the vanishing coins, the build pads, the ten towers and their branches, the ten lands, the enemy types, the gems and the languages.",
+     "We do not write that we built a tower or stopped a wave, and what the record leaves out, such as names or numbers, stays open."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Obby Defence",
+    "p": [
+     "Un tower defense d'action : on ne surveille pas depuis une tour, on entre dans l'arène avec un héros en blocs et on se bat soi-même.",
+     "Des épées tournent autour du héros et coupent quiconque entre dans leur cercle, donc la compétence est la position et non la visée. La fiche du magasin le classe en action, stratégie, tower defense, 3D et jeu de rôle."
+    ]
+   },
+   {
+    "h2": "Le château et vos vies",
+    "p": [
+     "Il faut empêcher des vagues de monstres en blocs d'atteindre le château, et éviter de perdre toutes ses vies.",
+     "Chaque vague est plus lourde que la précédente et la dernière porte un boss, d'où deux façons de perdre : un château qui tombe, ou des vies qui s'épuisent, chacune avec sa cause."
+    ]
+   },
+   {
+    "h2": "Les pièces disparaissent vite",
+    "p": [
+     "Les ennemis laissent tomber des pièces d'or qui s'effacent rapidement, et c'est ce qui vous fait bouger sans arrêt.",
+     "Pas le temps de rester à l'abri : pour bâtir il faut ramasser d'abord, et ramasser rapproche du danger. C'est ce qui distingue ce jeu des défenses où l'on attend sans pression."
+    ]
+   },
+   {
+    "h2": "Bâtir sur les dalles",
+    "p": [
+     "Se tenir sur une dalle lumineuse permet de poser ou d'améliorer une tour, et maintenir le bouton de vente vend ce qui a été construit.",
+     "La construction se fait pendant la vague et pas seulement entre deux, d'où une décision immédiate : est-ce que j'arrête de ramasser pour réparer une tour ? Entre les vagues, on choisit une carte roguelite qui dessine la manche suivante."
+    ]
+   },
+   {
+    "h2": "Dix tours",
+    "p": [
+     "L'éditeur nomme dix types de tours, chacun avec des évolutions ramifiées au niveau trois et des améliorations Super.",
+     "La ramification signifie qu'une tour peut devenir deux choses différentes, donc le choix porte aussi sur la voie et pas seulement sur le type. La fiche ne détaille pas ce que devient chacune, et cette page ne l'invente pas."
+    ]
+   },
+   {
+    "h2": "Dix terres",
+    "p": [
+     "Il y a dix terres : prairie, désert, champ de neige gelé, mine avec wagonnets, volcan de lave, îles du ciel et le château du roi.",
+     "Le décor n'est pas qu'une image, car la mine a ses wagonnets, les îles sont étroites et la forme de chaque terre impose une façon de bâtir. La fiche ne donne aucun ordre de déblocage."
+    ]
+   },
+   {
+    "h2": "Ce que vous affrontez",
+    "p": [
+     "Les vagues contiennent des zombies, des brutes, des shamans, des bombers et des boss avec leurs propres tours.",
+     "Chaque type impose une priorité : le bomber meurt avant d'arriver, la brute demande une tour et non une épée, et le boss demande tout ce que vous avez gardé. Qui traite une vague comme un seul type d'ennemi perd face à sa variété."
+    ]
+   },
+   {
+    "h2": "Gemmes et bonus",
+    "p": [
+     "Des bonus de terrain se ramassent pendant la vague, et les gemmes se dépensent dans le Hub en améliorations du héros, apparences et animaux compagnons.",
+     "Les gemmes ne sont pas des pièces : les pièces construisent dans la manche, les gemmes achètent ce qui reste après elle. La fiche ne donne ni prix ni rythme de gain."
+    ]
+   },
+   {
+    "h2": "Langue et téléphone",
+    "p": [
+     "L'arabe (ar-EG) fait partie des seize langues, avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+     "Les menus et les cartes du jeu se lisent en arabe, ce qui compte dans un jeu de décisions rapides. Les deux orientations sont acceptées, les plateformes sont trois et, selon l'éditeur, il n'y a pas d'achat intégré."
+    ]
+   },
+   {
+    "h2": "Une première vague",
+    "p": [
+     "Ne bâtissez pas à la première seconde : ramassez d'abord ce qui tombe, car une tour posée sans or ne tient pas.",
+     "Bâtissez à la porte que visent les ennemis plutôt qu'au centre, car les tours protègent un chemin et la carte montre ce chemin. Et quand un boss arrive, laissez les pièces et allez vers lui : les pièces reviennent, pas le château."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui veut une défense qu'il traverse au lieu de la regarder, et aime les décisions rapides entre bâtir et ramasser.",
+     "Pas à qui cherche une stratégie calme sans pression, ni une visée manuelle, car l'épée tourne toute seule."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Obby Defence. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : les pièces qui s'effacent, les dalles, les dix tours et leurs branches, les dix terres, les types d'ennemis, les gemmes et les langues.",
+     "Nous n'écrivons pas que nous avons bâti une tour ni arrêté une vague, et ce que la fiche ne dit pas, comme des noms ou des chiffres, reste ouvert."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I attack?",
+    "Swords orbit your hero and cut anyone who enters their circle, and there is no attack button."
+   ],
+   [
+    "How do I build towers?",
+    "Stand on a glowing build pad and choose a tower or an upgrade."
+   ],
+   [
+    "How many towers are there?",
+    "Ten types, each with evolutions at level three and Super upgrades."
+   ],
+   [
+    "How many lands?",
+    "Ten, from the meadow to the king's castle."
+   ],
+   [
+    "What is the difference between coins and gems?",
+    "Coins build inside the round, gems are spent in the Hub on upgrades that stay."
+   ],
+   [
+    "Is the game in Arabic?",
+    "Yes, Arabic (ar-EG) is among the sixteen languages, and the in-game menus are Arabic."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment attaquer ?",
+    "Des épées tournent autour du héros et coupent quiconque entre dans leur cercle, sans bouton d'attaque."
+   ],
+   [
+    "Comment bâtir des tours ?",
+    "Se placer sur une dalle lumineuse et choisir une tour ou une amélioration."
+   ],
+   [
+    "Combien de tours compte le jeu ?",
+    "Dix types, chacun avec des évolutions au niveau trois et des améliorations Super."
+   ],
+   [
+    "Combien de terres ?",
+    "Dix, de la prairie au château du roi."
+   ],
+   [
+    "Quelle différence entre pièces et gemmes ?",
+    "Les pièces construisent dans la manche, les gemmes s'échangent dans le Hub contre des améliorations durables."
+   ],
+   [
+    "Les menus sont-ils en arabe ?",
+    "Oui, l'arabe (ar-EG) fait partie des seize langues et les menus du jeu sont en arabe."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for obby-defence. Facts mirror the Arabic block at tools/gen/ar_playgama/obby-defence.ar.json exactly, which comes from the Playgama catalogue record: 3D action tower defense, blocky hero across studded arenas, orbiting swords slice zombies, brutes, shamans, bombers and bosses automatically, coins from kills vanish quickly so you keep moving, glowing build pads construct or upgrade towers mid-wave, sell by holding the sell button, 10 lands (meadow, desert, frozen snowfield, mine with ore carts, lava volcano, sky islands, king's castle), 10 tower types with branching level-3 evolutions and Super upgrades, roguelite cards between waves, field power-ups, gems in the Hub for hero upgrades, skins and pets, goal is to stop waves reaching the castle without losing lives, desktop WASD/arrows or click-drag, mobile floating joystick, 16 languages incl ar-EG with an Arabic interface, no in-game purchases, both orientations, Android/iOS/Desktop. Not played by us; the article says so."
+}
