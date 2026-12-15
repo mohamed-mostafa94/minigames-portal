@@ -1,329 +1,329 @@
 {
-  "slug": "paintball-squad",
-  "name": "Paintball Squad",
-  "publisher": "GameMonetize",
-  "category": "Shooting",
-  "platform": "Phone and computer",
-  "player_size": [
-    800,
-    600
+ "slug": "paintball-squad",
+ "name": "Paintball Squad",
+ "publisher": "GameMonetize",
+ "category": "Shooting",
+ "platform": "Phone and computer",
+ "player_size": [
+  800,
+  600
+ ],
+ "embed": "https://html5.gamemonetize.co/n58bjvre382iyn3bh1o5y0a67wnmgbdo/?gamedomain=https://boxgames.online/",
+ "og_image": "https://boxgames.online/assets/shots/paintball-squad-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/paintball-squad-240.webp",
+  "120": "/assets/icons/v2/paintball-squad-120.webp"
+ },
+ "lede": {
+  "ar": "Paintball Squad لعبة تصويب كرتونية بالطلاء: بدل الضرر يغطّي اللاعبون بعضهم بالطلاء الملوّن ويعودون إلى الملعب في ثوانٍ. صدرت في 14 ديسمبر 2026 بمقاس 800 في 600، والناشر يعلّمها جاهزة للهاتف.",
+  "en": "Paintball Squad is a cartoon shooter played with paint: instead of damage, players cover each other in colour and come back to the arena in seconds. Published 14 December 2026 in an 800 by 600 frame, and the publisher marks it ready for a phone.",
+  "fr": "Paintball Squad est un jeu de tir cartoon à la peinture : au lieu de dégâts, les joueurs se couvrent de couleur et reviennent dans l'arène en quelques secondes. Publié le 14 décembre 2026 dans un cadre de 800 sur 600, et l'éditeur le marque prêt pour le téléphone."
+ },
+ "controls": {
+  "ar": [
+   "ما تحقق في جلسة قصيرة: نقرة على الملعب، ثم زر Tab، فنزل عدّاد مكتوب عليه 30/30 إلى 29/30 وظهرت لوحة النتيجة",
+   "وما عدا ذلك لا تعطيه هذه الصفحة كتحكم متحقق، لأن صفحة الناشر لا تحمل سطر تعليمات خالص: فيها وصف اللعبة فقط. ولا نعرف بعد أي مفاتيح للحركة ولا للتصويب ولا للإطلاق، ولم نرَ منها شيئًا في الجلسة."
   ],
-  "embed": "https://html5.gamemonetize.co/n58bjvre382iyn3bh1o5y0a67wnmgbdo/?gamedomain=https://boxgames.online/",
-  "og_image": "https://boxgames.online/assets/shots/paintball-squad-1-v1.webp",
-  "icon": {
-    "240": "/assets/icons/v2/paintball-squad-240.webp",
-    "120": "/assets/icons/v2/paintball-squad-120.webp"
+  "en": [
+   "What the short session verified: a click in the arena, then the Tab key, and a counter reading 30/30 dropped to 29/30 while the scoreboard came up",
+   "Nothing else here is presented as a verified control, because the publisher's page carries no instructions line at all: only the game description. We do not know the movement, aiming or firing keys, and we saw none of them in the session."
+  ],
+  "fr": [
+   "Ce que la session courte a vérifié : un clic dans l'arène, puis la touche Tab, et un compteur affiché à 30/30 est descendu à 29/30 pendant que le tableau des scores apparaissait",
+   "Rien d'autre ici n'est présenté comme une commande vérifiée, car la page de l'éditeur n'a aucune ligne d'instructions : seulement la description du jeu. Nous ne connaissons ni les touches de déplacement, ni la visée, ni le tir, et nous n'en avons vu aucune en session."
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Paintball Squad: تصويب بالطلاء في ساحات مكعّبة",
+   "description": "لعبة تصويب كرتونية بالطلاء: بدل الضرر يغطّي اللاعبون بعضهم بالطلاء ويعودون في ثوانٍ. تُلعب في المتصفح بمقاس 800 في 600، والناشر يعلّمها جاهزة للهاتف."
   },
-  "lede": {
-    "ar": "Paintball Squad لعبة تصويب كرتونية بالطلاء: بدل الضرر يغطّي اللاعبون بعضهم بالطلاء الملوّن ويعودون إلى الملعب في ثوانٍ. صدرت في 14 ديسمبر 2026 بمقاس 800 في 600، والناشر يعلّمها جاهزة للهاتف.",
-    "en": "Paintball Squad is a cartoon shooter played with paint: instead of damage, players cover each other in colour and come back to the arena in seconds. Published 14 December 2026 in an 800 by 600 frame, and the publisher marks it ready for a phone.",
-    "fr": "Paintball Squad est un jeu de tir cartoon à la peinture : au lieu de dégâts, les joueurs se couvrent de couleur et reviennent dans l'arène en quelques secondes. Publié le 14 décembre 2026 dans un cadre de 800 sur 600, et l'éditeur le marque prêt pour le téléphone."
+  "en": {
+   "title": "Paintball Squad: paint instead of damage in voxel arenas",
+   "description": "A cartoon shooter with paint instead of damage: cover the bots and come back in seconds. In the browser at 800 by 600, with one pre-roll ad before the arena."
   },
-  "controls": {
-    "ar": [
-      "ما تحقق في جلسة قصيرة: نقرة على الملعب، ثم زر Tab، فنزل عدّاد مكتوب عليه 30/30 إلى 29/30 وظهرت لوحة النتيجة",
-      "وما عدا ذلك لا تعطيه هذه الصفحة كتحكم متحقق، لأن صفحة الناشر لا تحمل سطر تعليمات خالص: فيها وصف اللعبة فقط. ولا نعرف بعد أي مفاتيح للحركة ولا للتصويب ولا للإطلاق، ولم نرَ منها شيئًا في الجلسة."
-    ],
-    "en": [
-      "What the short session verified: a click in the arena, then the Tab key, and a counter reading 30/30 dropped to 29/30 while the scoreboard came up",
-      "Nothing else here is presented as a verified control, because the publisher's page carries no instructions line at all: only the game description. We do not know the movement, aiming or firing keys, and we saw none of them in the session."
-    ],
-    "fr": [
-      "Ce que la session courte a vérifié : un clic dans l'arène, puis la touche Tab, et un compteur affiché à 30/30 est descendu à 29/30 pendant que le tableau des scores apparaissait",
-      "Rien d'autre ici n'est présenté comme une commande vérifiée, car la page de l'éditeur n'a aucune ligne d'instructions : seulement la description du jeu. Nous ne connaissons ni les touches de déplacement, ni la visée, ni le tir, et nous n'en avons vu aucune en session."
-    ]
-  },
-  "meta": {
-    "ar": {
-      "title": "Paintball Squad: تصويب بالطلاء في ساحات مكعّبة",
-      "description": "لعبة تصويب كرتونية بالطلاء: بدل الضرر يغطّي اللاعبون بعضهم بالطلاء ويعودون في ثوانٍ. تُلعب في المتصفح بمقاس 800 في 600، والناشر يعلّمها جاهزة للهاتف."
-    },
-    "en": {
-      "title": "Paintball Squad: paint instead of damage in voxel arenas",
-      "description": "A cartoon shooter with paint instead of damage: cover the bots and come back in seconds. In the browser at 800 by 600, with one pre-roll ad before the arena."
-    },
-    "fr": {
-      "title": "Paintball Squad : de la peinture au lieu des dégâts",
-      "description": "Un jeu de tir cartoon où la peinture remplace les dégâts : couvrez les bots et revenez en quelques secondes, en 800 sur 600 avec une publicité avant le jeu."
-    }
-  },
-  "article": {
-    "ar": [
-      {
-        "h2": "ما هي Paintball Squad",
-        "p": [
-          "لعبة تصويب من منظور الشخص الأول بفنّ مكعّبات (voxel)، تصفها صفحة الناشر بأنها مناسبة للأطفال وتعمل دون اتصال، وتقوم على الطلاء بدل الضرر: اللاعبون يغطّون بعضهم بالطلاء الملوّن، ومن يُصبغ يظهر بقعًا ثم يعود إلى الملعب في ثوانٍ.",
-          "ويذكر الوصف ست ساحات وأربعة أنماط: Team Splat بخمسة ضد خمسة، وFree-for-All، وGun Game، وCapture the Flag. وفيه أيضًا خمس فئات قتالية بقدرات مختلفة، وعشر بنادق طلاء قابلة للترقية، و36 مظهرًا تُفتح بالمستويات و«Splat Pass».",
-          "والمطوّر HyperJoy Games، وتاريخ النشر 14 ديسمبر 2026، ومقاس الشاشة 800 في 600، والناشر يعلّم اللعبة جاهزة للهاتف."
-        ]
-      },
-      {
-        "h2": "جلسة التحقق: ماذا فعلنا بالضبط",
-        "p": [
-          "جلسة قصيرة لا أكثر: ضغطنا على الملعب، ثم ضغطنا زر Tab، فنزل عدّاد مكتوب عليه 30/30 إلى 29/30، وظهرت لوحة النتيجة على الشاشة.",
-          "وهذا كل ما نستطيع أن نقوله عن اللعب. فلم نجرّب حركة ولا تصويبًا ولا إطلاقًا، ولا دخلنا ساحة باختيارنا، ولا جرّبنا نمطًا من الأنماط الأربعة، ولا فتحنا فئة ولا رقّينا بندقية."
-        ]
-      },
-      {
-        "h2": "الإعلان قبل اللعب",
-        "p": [
-          "ظهر إعلان قبل اللعب، واشتغل، ثم اشتغلت اللعبة بعده. أي أن الإعلان لم يمنع الدخول، ولم يتوقف شيء عند الإطار.",
-          "ونقول هذا وصفًا لما حدث في الجلسة، لا وعدًا بأن اللعبة بلا إعلانات في كل مرة."
-        ]
-      },
-      {
-        "h2": "ما لم نتحقق منه",
-        "p": [
-          "لا نعرف مفاتيح الحركة ولا كيف يُصوَّب ولا كيف يُطلق، لأن صفحة الناشر لا تعطي سطر تعليمات، ولأن الجلسة لم تتجاوز نقرة وTab.",
-          "ولا نعرف كيف يعمل الذكاء الاصطناعي للبوتات، ولا هل الأنماط الأربعة متاحة كلها من البداية، ولا كم يستغرق فتح مظهر من الـ36، ولا هل الترقية تحتاج عملة داخل اللعبة."
-        ]
-      },
-      {
-        "h2": "لمن تناسب",
-        "p": [
-          "تناسب من يريد تصويبًا بلا دماء ولا خسارة: الطلاء بدل الضرر، والعودة سريعة. ومن يلعب مع أطفال يجد في الوصف ما يطمئن: لا عنف دموي، ورسوم مكعّبات."
-        ]
-      },
-      {
-        "h2": "الخلاصة",
-        "p": [
-          "Paintball Squad لعبة تصويب كرتونية بساحات مكعّبة وأنماط أربعة، وقد فُتحت في المتصفح وظهر إعلان قبلها ثم عملت. أما التفاصيل التي تهم لاعب التصويب، من المفاتيح إلى دقة البوتات، فلم نصل إليها بعد في جلسة قصيرة."
-        ]
-      },
-      {
-        "h2": "الأنماط والفئات كما يعددها الناشر",
-        "p": [
-          "يعدد الوصف أربعة أنماط: Team Splat بخمسة ضد خمسة، وFree-for-All، وGun Game، وCapture the Flag. ولكل نمط قاعدته المعروفة في ألعاب التصويب: فريقان في الأول، وكلٌّ لنفسه في الثاني، وتدرّج في الأسلحة في الثالث، وعلم يُنقل في الرابع.",
-          "ويذكر الوصف خمس فئات قتالية بقدرات مختلفة، وعشر بنادق طلاء قابلة للترقية، و36 مظهرًا تُفتح بالمستويات وبـ«Splat Pass». وهذه كلها أرقام الناشر، ولم نرَ منها شيئًا في الجلسة: لا نمطًا ولا فئة ولا بندقية."
-        ]
-      },
-      {
-        "h2": "ماذا يعني مقاس 800 في 600",
-        "p": [
-          "المقاس 800 في 600 نسبة 4:3، أي أقرب إلى المربع من الشاشة العريضة. وفي لعبة تصويب من منظور الشخص الأول، هذا يعني مجال رؤية أضيق مما اعتاده لاعب الشاشات العريضة، وحركة أفقية أقل في الإطار.",
-          "والناشر يعلّم اللعبة جاهزة للهاتف، والإطار نفسه هو ما يُعرض على الهاتف، فالمساحة التي ترى فيها ما حولك صغيرة في الحالتين."
-        ]
-      },
-      {
-        "h2": "ما تحتاجه جلسة تحقق كاملة",
-        "p": [
-          "جلسة نقرة وTab لا تكفي للحكم على لعبة تصويب. الذي تحتاجه الجلسة التالية: مفاتيح الحركة، وطريقة التصويب، والإطلاق، وإعادة التلقيم، والفرق بين الفئات، وسلوك البوتات في نمط واحد على الأقل.",
-          "ولا نكتب أي شيء من ذلك هنا، لأن الصفحة تصف ما حدث لا ما يُفترض أن يحدث."
-        ]
-      },
-      {
-        "h2": "لماذا لا نعرف المفاتيح؟",
-        "p": [
-          "صفحة الناشر تعرض حقولًا ثابتة: الوصف، ثم حقل «Instructions» أي التعليمات، ثم حقل المقاس، ثم تاريخ النشر. وفي الصفحة كما ظهرت في 14 ديسمبر 2026، حقل التعليمات موجود وعنوانه ظاهر لكنه فارغ من أي نص، فلا قائمة مفاتيح ولا شرح لطريقة التصويب ولا للإطلاق. ولهذا لا ننقل تعليمات لا وجود لها، ولا نخترعها من عادات ألعاب التصويب.",
-          "ويذكر الوصف أن الخصوم بوتات ذكاء اصطناعي، وأن اللعبة من تطوير HyperJoy Games وتُنشر عبر منصة GameMonetize، وأن صفحة الناشر تحمل حقوق GMO Holding لعام 2026، وأن اللعبة معلّمة بأنها جاهزة للهاتف. وهذه كلها معلومات من صفحة الناشر، وليست مما جرّبناه في الجلسة."
-        ]
-      }
-    ],
-    "en": [
-      {
-        "h2": "What Paintball Squad is",
-        "p": [
-          "A first-person paintball shooter built out of voxel arenas. The publisher's description puts the twist first: nothing takes damage, players cover each other in paint, whoever gets splattered wears the marks and comes back to the arena in seconds.",
-          "HyperJoy Games made it. It was published on 14 December 2026, it runs in an 800 by 600 frame, and the publisher marks it as ready for a phone."
-        ]
-      },
-      {
-        "h2": "The verification session: what we did",
-        "p": [
-          "A short session and nothing more. We clicked in the arena, then pressed Tab: an ammo counter reading 30/30 dropped to 29/30 and the scoreboard came up on screen.",
-          "That is the whole of it. We did not test movement, aiming or firing, we did not choose an arena, we did not try one of the four modes, and we did not open a class or upgrade a marker."
-        ]
-      },
-      {
-        "h2": "The ad before play",
-        "p": [
-          "An ad appeared before play. It ran, and the game worked afterwards, so nothing stalled at the frame.",
-          "We report that as what happened in one session, not as a promise that the game is free of ads every time."
-        ]
-      },
-      {
-        "h2": "What we have not verified",
-        "p": [
-          "We do not know the movement keys, how aiming works or how you fire, because the publisher's page carries no instructions line at all and the session went no further than one click and Tab.",
-          "We also do not know how the bots behave, whether all four modes are open from the start, how long it takes to unlock one of the 36 cosmetics, or whether upgrades cost an in-game currency."
-        ]
-      },
-      {
-        "h2": "Who it suits",
-        "p": [
-          "It suits someone who wants shooting without blood: paint instead of damage, and a fast return to the arena. Anyone playing with children will find the description reassuring, since there is no gore and the art is blocky."
-        ]
-      },
-      {
-        "h2": "The short version",
-        "p": [
-          "Paintball Squad is a cartoon shooter with voxel arenas and four modes. It opened in the browser, an ad came first, and then it ran. The details that matter to a shooter player, from the keys to how sharp the bots are, are still out of reach after a short session."
-        ]
-      },
-      {
-        "h2": "Modes and classes as the publisher lists them",
-        "p": [
-          "The description counts four modes: Team Splat at five against five, Free-for-All, Gun Game and Capture the Flag. Each has its familiar rule from shooters: two teams in the first, everyone for themselves in the second, a weapon ladder in the third, and a flag to carry in the fourth.",
-          "It also names five combat classes with different abilities, ten paint markers to upgrade, and 36 cosmetics unlocked through levels and a Splat Pass. Those are the publisher's numbers, and we saw none of them: no mode, no class, no marker."
-        ]
-      },
-      {
-        "h2": "What 800 by 600 means",
-        "p": [
-          "An 800 by 600 frame is a 4:3 shape, closer to a square than to a widescreen. In a first-person shooter that means a narrower field of view than a widescreen player is used to, and less horizontal movement in the frame.",
-          "The publisher marks the game as ready for a phone, and the frame is the same one a phone shows, so the space you see around you is small either way."
-        ]
-      },
-      {
-        "h2": "What a full session would need",
-        "p": [
-          "One click and a Tab press cannot judge a shooter. The next session needs the movement keys, the aiming method, firing, reloading, the difference between classes, and how bots behave in at least one mode.",
-          "We write none of that here, because this page describes what happened, not what is supposed to happen."
-        ]
-      }
-    ],
-    "fr": [
-      {
-        "h2": "Ce qu'est Paintball Squad",
-        "p": [
-          "Un jeu de paintball à la première personne, construit en arènes de voxels. La description de l'éditeur met la différence en avant : rien ne subit de dégâts, les joueurs se couvrent de peinture, et celui qui est touché garde les marques puis revient dans l'arène en quelques secondes.",
-          "Le jeu vient de HyperJoy Games. Il a été publié le 14 décembre 2026, il tourne dans un cadre de 800 sur 600, et l'éditeur le marque comme prêt pour le téléphone."
-        ]
-      },
-      {
-        "h2": "La session de vérification : ce que nous avons fait",
-        "p": [
-          "Une session courte, rien de plus. Nous avons cliqué dans l'arène, puis appuyé sur Tab : un compteur de munitions affiché à 30/30 est descendu à 29/30 et le tableau des scores est apparu à l'écran.",
-          "C'est tout. Nous n'avons pas testé le déplacement, la visée ni le tir, nous n'avons pas choisi d'arène, nous n'avons essayé aucun des quatre modes, et nous n'avons ouvert ni classe ni marqueur."
-        ]
-      },
-      {
-        "h2": "La publicité avant de jouer",
-        "p": [
-          "Une publicité est apparue avant de jouer. Elle s'est déroulée, puis le jeu a fonctionné : rien ne s'est bloqué dans le cadre.",
-          "Nous le décrivons comme ce qui s'est passé dans une session, pas comme une promesse que le jeu est sans publicité à chaque fois."
-        ]
-      },
-      {
-        "h2": "Ce que nous n'avons pas vérifié",
-        "p": [
-          "Nous ne connaissons pas les touches de déplacement, ni la manière de viser, ni celle de tirer, parce que la page de l'éditeur n'a aucune ligne d'instructions et que la session ne dépasse pas un clic et Tab.",
-          "Nous ne savons pas non plus comment se comportent les bots, si les quatre modes sont ouverts dès le départ, combien de temps il faut pour débloquer l'un des 36 cosmétiques, ni si les améliorations coûtent une monnaie interne."
-        ]
-      },
-      {
-        "h2": "À qui cela convient",
-        "p": [
-          "À qui veut tirer sans sang : de la peinture au lieu de dégâts, et un retour rapide dans l'arène. Un adulte qui joue avec des enfants trouvera la description rassurante : pas de violence graphique, et un style en blocs."
-        ]
-      },
-      {
-        "h2": "En bref",
-        "p": [
-          "Paintball Squad est un jeu de tir cartoon avec des arènes en voxels et quatre modes. Il s'est ouvert dans le navigateur, une publicité est passée, puis il a tourné. Les détails qui comptent pour un joueur de tir, des touches à la précision des bots, restent hors de portée après une session courte."
-        ]
-      },
-      {
-        "h2": "Les modes et les classes tels que l'éditeur les liste",
-        "p": [
-          "La description compte quatre modes : Team Splat à cinq contre cinq, Free-for-All, Gun Game et Capture the Flag. Chacun a sa règle connue : deux équipes dans le premier, chacun pour soi dans le deuxième, une montée en puissance des armes dans le troisième, et un drapeau à rapporter dans le quatrième.",
-          "Elle nomme aussi cinq classes de combat aux capacités différentes, dix marqueurs à améliorer et 36 cosmétiques débloqués par les niveaux et un Splat Pass. Ce sont les chiffres de l'éditeur, et nous n'en avons vu aucun : ni mode, ni classe, ni marqueur."
-        ]
-      },
-      {
-        "h2": "Ce que veut dire 800 sur 600",
-        "p": [
-          "Un cadre de 800 sur 600 est un format 4:3, plus proche du carré que de l'écran large. Dans un jeu de tir à la première personne, cela veut dire un champ de vision plus étroit que celui d'un joueur habitué au 16:9, et moins de mouvement horizontal dans le cadre.",
-          "L'éditeur marque le jeu comme prêt pour le téléphone, et le cadre est le même que celui affiché sur un téléphone : l'espace visible autour de soi reste petit dans les deux cas."
-        ]
-      },
-      {
-        "h2": "Ce qu'il faudrait à une session complète",
-        "p": [
-          "Un clic et un appui sur Tab ne suffisent pas à juger un jeu de tir. La prochaine session demande les touches de déplacement, la méthode de visée, le tir, le rechargement, la différence entre les classes, et le comportement des bots dans au moins un mode.",
-          "Nous n'écrivons rien de tout cela ici, parce que cette page décrit ce qui s'est passé, pas ce qui est censé se passer."
-        ]
-      }
-    ]
-  },
-  "faq": {
-    "ar": [
-      [
-        "هل Paintball Squad مجانية؟",
-        "تُفتح في المتصفح، وصفحة الناشر لا تذكر سعرًا."
-      ],
-      [
-        "هل تعمل على الهاتف؟",
-        "الناشر يعلّمها جاهزة للهاتف."
-      ],
-      [
-        "ما تحقق من التحكم؟",
-        "نقرة على الملعب ثم زر Tab: نزل العدّاد من 30/30 إلى 29/30 وظهرت لوحة النتيجة."
-      ],
-      [
-        "هل فيها إعلان؟",
-        "نعم، ظهر إعلان قبل اللعب، ثم اشتغلت اللعبة بعده."
-      ],
-      [
-        "كم نمط لعب فيها؟",
-        "يذكر الناشر أربعة: Team Splat وFree-for-All وGun Game وCapture the Flag، ولم نجرّب أيًّا منها."
-      ],
-      [
-        "من طوّرها ومتى نُشرت؟",
-        "HyperJoy Games، ونُشرت في 14 ديسمبر 2026."
-      ]
-    ],
-    "en": [
-      [
-        "Is Paintball Squad free?",
-        "It opens in the browser, and the publisher's page names no price."
-      ],
-      [
-        "Does it work on a phone?",
-        "The publisher marks it ready for a phone."
-      ],
-      [
-        "What was verified about the controls?",
-        "A click in the arena then the Tab key: the counter dropped from 30/30 to 29/30 and the scoreboard appeared."
-      ],
-      [
-        "Is there an ad?",
-        "Yes. An ad appeared before play, and the game ran afterwards."
-      ],
-      [
-        "How many modes does it have?",
-        "The publisher lists four: Team Splat, Free-for-All, Gun Game and Capture the Flag. We tried none of them."
-      ],
-      [
-        "Who made it and when was it published?",
-        "HyperJoy Games, published 14 December 2026."
-      ]
-    ],
-    "fr": [
-      [
-        "Paintball Squad est-il gratuit ?",
-        "Il s'ouvre dans le navigateur, et la page de l'éditeur n'annonce aucun prix."
-      ],
-      [
-        "Fonctionne-t-il sur téléphone ?",
-        "L'éditeur le marque comme prêt pour le téléphone."
-      ],
-      [
-        "Qu'a vérifié la session sur les commandes ?",
-        "Un clic dans l'arène puis la touche Tab : le compteur est passé de 30/30 à 29/30 et le tableau des scores est apparu."
-      ],
-      [
-        "Y a-t-il de la publicité ?",
-        "Oui. Une publicité est passée avant de jouer, puis le jeu a fonctionné."
-      ],
-      [
-        "Combien de modes y a-t-il ?",
-        "L'éditeur en liste quatre : Team Splat, Free-for-All, Gun Game et Capture the Flag. Nous n'en avons essayé aucun."
-      ],
-      [
-        "Qui l'a fait et quand est-il sorti ?",
-        "HyperJoy Games, publié le 14 décembre 2026."
-      ]
-    ]
+  "fr": {
+   "title": "Paintball Squad : de la peinture au lieu des dégâts",
+   "description": "Un jeu de tir cartoon où la peinture remplace les dégâts : couvrez les bots et revenez en quelques secondes, en 800 sur 600 avec une publicité avant le jeu."
   }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Paintball Squad",
+    "p": [
+     "لعبة تصويب من منظور الشخص الأول بفنّ مكعّبات (voxel)، تصفها صفحة الناشر بأنها مناسبة للأطفال وتعمل دون اتصال، وتقوم على الطلاء بدل الضرر: اللاعبون يغطّون بعضهم بالطلاء الملوّن، ومن يُصبغ يظهر بقعًا ثم يعود إلى الملعب في ثوانٍ.",
+     "ويذكر الوصف ست ساحات وأربعة أنماط: Team Splat بخمسة ضد خمسة، وFree-for-All، وGun Game، وCapture the Flag. وفيه أيضًا خمس فئات قتالية بقدرات مختلفة، وعشر بنادق طلاء قابلة للترقية، و36 مظهرًا تُفتح بالمستويات و«Splat Pass».",
+     "والمطوّر HyperJoy Games، وتاريخ النشر 14 ديسمبر 2026، ومقاس الشاشة 800 في 600، والناشر يعلّم اللعبة جاهزة للهاتف."
+    ]
+   },
+   {
+    "h2": "جلسة التحقق: ماذا فعلنا بالضبط",
+    "p": [
+     "جلسة قصيرة لا أكثر: ضغطنا على الملعب، ثم ضغطنا زر Tab، فنزل عدّاد مكتوب عليه 30/30 إلى 29/30، وظهرت لوحة النتيجة على الشاشة.",
+     "وهذا كل ما نستطيع أن نقوله عن اللعب. فلم نجرّب حركة ولا تصويبًا ولا إطلاقًا، ولا دخلنا ساحة باختيارنا، ولا جرّبنا نمطًا من الأنماط الأربعة، ولا فتحنا فئة ولا رقّينا بندقية."
+    ]
+   },
+   {
+    "h2": "الإعلان قبل اللعب",
+    "p": [
+     "ظهر إعلان قبل اللعب، واشتغل، ثم اشتغلت اللعبة بعده. أي أن الإعلان لم يمنع الدخول، ولم يتوقف شيء عند الإطار.",
+     "ونقول هذا وصفًا لما حدث في الجلسة، لا وعدًا بأن اللعبة بلا إعلانات في كل مرة."
+    ]
+   },
+   {
+    "h2": "ما لم نتحقق منه",
+    "p": [
+     "لا نعرف مفاتيح الحركة ولا كيف يُصوَّب ولا كيف يُطلق، لأن صفحة الناشر لا تعطي سطر تعليمات، ولأن الجلسة لم تتجاوز نقرة وTab.",
+     "ولا نعرف كيف يعمل الذكاء الاصطناعي للبوتات، ولا هل الأنماط الأربعة متاحة كلها من البداية، ولا كم يستغرق فتح مظهر من الـ36، ولا هل الترقية تحتاج عملة داخل اللعبة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "تناسب من يريد تصويبًا بلا دماء ولا خسارة: الطلاء بدل الضرر، والعودة سريعة. ومن يلعب مع أطفال يجد في الوصف ما يطمئن: لا عنف دموي، ورسوم مكعّبات."
+    ]
+   },
+   {
+    "h2": "الخلاصة",
+    "p": [
+     "Paintball Squad لعبة تصويب كرتونية بساحات مكعّبة وأنماط أربعة، وقد فُتحت في المتصفح وظهر إعلان قبلها ثم عملت. أما التفاصيل التي تهم لاعب التصويب، من المفاتيح إلى دقة البوتات، فلم نصل إليها بعد في جلسة قصيرة."
+    ]
+   },
+   {
+    "h2": "الأنماط والفئات كما يعددها الناشر",
+    "p": [
+     "يعدد الوصف أربعة أنماط: Team Splat بخمسة ضد خمسة، وFree-for-All، وGun Game، وCapture the Flag. ولكل نمط قاعدته المعروفة في ألعاب التصويب: فريقان في الأول، وكلٌّ لنفسه في الثاني، وتدرّج في الأسلحة في الثالث، وعلم يُنقل في الرابع.",
+     "ويذكر الوصف خمس فئات قتالية بقدرات مختلفة، وعشر بنادق طلاء قابلة للترقية، و36 مظهرًا تُفتح بالمستويات وبـ«Splat Pass». وهذه كلها أرقام الناشر، ولم نرَ منها شيئًا في الجلسة: لا نمطًا ولا فئة ولا بندقية."
+    ]
+   },
+   {
+    "h2": "ماذا يعني مقاس 800 في 600",
+    "p": [
+     "المقاس 800 في 600 نسبة 4:3، أي أقرب إلى المربع من الشاشة العريضة. وفي لعبة تصويب من منظور الشخص الأول، هذا يعني مجال رؤية أضيق مما اعتاده لاعب الشاشات العريضة، وحركة أفقية أقل في الإطار.",
+     "والناشر يعلّم اللعبة جاهزة للهاتف، والإطار نفسه هو ما يُعرض على الهاتف، فالمساحة التي ترى فيها ما حولك صغيرة في الحالتين."
+    ]
+   },
+   {
+    "h2": "ما تحتاجه جلسة تحقق كاملة",
+    "p": [
+     "جلسة نقرة وTab لا تكفي للحكم على لعبة تصويب. الذي تحتاجه الجلسة التالية: مفاتيح الحركة، وطريقة التصويب، والإطلاق، وإعادة التلقيم، والفرق بين الفئات، وسلوك البوتات في نمط واحد على الأقل.",
+     "ولا تفصيل له في وصف الناشر."
+    ]
+   },
+   {
+    "h2": "لماذا لا نعرف المفاتيح؟",
+    "p": [
+     "صفحة الناشر تعرض حقولًا ثابتة: الوصف، ثم حقل «Instructions» أي التعليمات، ثم حقل المقاس، ثم تاريخ النشر. وفي الصفحة كما ظهرت في 14 ديسمبر 2026، حقل التعليمات موجود وعنوانه ظاهر لكنه فارغ من أي نص، فلا قائمة مفاتيح ولا شرح لطريقة التصويب ولا للإطلاق. ولهذا لا ننقل تعليمات لا وجود لها، ولا نخترعها من عادات ألعاب التصويب.",
+     "ويذكر الوصف أن الخصوم بوتات ذكاء اصطناعي، وأن اللعبة من تطوير HyperJoy Games وتُنشر عبر منصة GameMonetize، وأن صفحة الناشر تحمل حقوق GMO Holding لعام 2026، وأن اللعبة معلّمة بأنها جاهزة للهاتف. وهذه كلها معلومات من صفحة الناشر، وليست مما جرّبناه في الجلسة."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Paintball Squad is",
+    "p": [
+     "A first-person paintball shooter built out of voxel arenas. The publisher's description puts the twist first: nothing takes damage, players cover each other in paint, whoever gets splattered wears the marks and comes back to the arena in seconds.",
+     "HyperJoy Games made it. It was published on 14 December 2026, it runs in an 800 by 600 frame, and the publisher marks it as ready for a phone."
+    ]
+   },
+   {
+    "h2": "The verification session: what we did",
+    "p": [
+     "A short session and nothing more. We clicked in the arena, then pressed Tab: an ammo counter reading 30/30 dropped to 29/30 and the scoreboard came up on screen.",
+     "That is the whole of it. We did not test movement, aiming or firing, we did not choose an arena, we did not try one of the four modes, and we did not open a class or upgrade a marker."
+    ]
+   },
+   {
+    "h2": "The ad before play",
+    "p": [
+     "An ad appeared before play. It ran, and the game worked afterwards, so nothing stalled at the frame.",
+     "We report that as what happened in one session, not as a promise that the game is free of ads every time."
+    ]
+   },
+   {
+    "h2": "What we have not verified",
+    "p": [
+     "We do not know the movement keys, how aiming works or how you fire, because the publisher's page carries no instructions line at all and the session went no further than one click and Tab.",
+     "We also do not know how the bots behave, whether all four modes are open from the start, how long it takes to unlock one of the 36 cosmetics, or whether upgrades cost an in-game currency."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits someone who wants shooting without blood: paint instead of damage, and a fast return to the arena. Anyone playing with children will find the description reassuring, since there is no gore and the art is blocky."
+    ]
+   },
+   {
+    "h2": "The short version",
+    "p": [
+     "Paintball Squad is a cartoon shooter with voxel arenas and four modes. It opened in the browser, an ad came first, and then it ran. The details that matter to a shooter player, from the keys to how sharp the bots are, are still out of reach after a short session."
+    ]
+   },
+   {
+    "h2": "Modes and classes as the publisher lists them",
+    "p": [
+     "The description counts four modes: Team Splat at five against five, Free-for-All, Gun Game and Capture the Flag. Each has its familiar rule from shooters: two teams in the first, everyone for themselves in the second, a weapon ladder in the third, and a flag to carry in the fourth.",
+     "It also names five combat classes with different abilities, ten paint markers to upgrade, and 36 cosmetics unlocked through levels and a Splat Pass. Those are the publisher's numbers, and we saw none of them: no mode, no class, no marker."
+    ]
+   },
+   {
+    "h2": "What 800 by 600 means",
+    "p": [
+     "An 800 by 600 frame is a 4:3 shape, closer to a square than to a widescreen. In a first-person shooter that means a narrower field of view than a widescreen player is used to, and less horizontal movement in the frame.",
+     "The publisher marks the game as ready for a phone, and the frame is the same one a phone shows, so the space you see around you is small either way."
+    ]
+   },
+   {
+    "h2": "What a full session would need",
+    "p": [
+     "One click and a Tab press cannot judge a shooter. The next session needs the movement keys, the aiming method, firing, reloading, the difference between classes, and how bots behave in at least one mode.",
+     "We write none of that here, because this page describes what happened, not what is supposed to happen."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Paintball Squad",
+    "p": [
+     "Un jeu de paintball à la première personne, construit en arènes de voxels. La description de l'éditeur met la différence en avant : rien ne subit de dégâts, les joueurs se couvrent de peinture, et celui qui est touché garde les marques puis revient dans l'arène en quelques secondes.",
+     "Le jeu vient de HyperJoy Games. Il a été publié le 14 décembre 2026, il tourne dans un cadre de 800 sur 600, et l'éditeur le marque comme prêt pour le téléphone."
+    ]
+   },
+   {
+    "h2": "La session de vérification : ce que nous avons fait",
+    "p": [
+     "Une session courte, rien de plus. Nous avons cliqué dans l'arène, puis appuyé sur Tab : un compteur de munitions affiché à 30/30 est descendu à 29/30 et le tableau des scores est apparu à l'écran.",
+     "C'est tout. Nous n'avons pas testé le déplacement, la visée ni le tir, nous n'avons pas choisi d'arène, nous n'avons essayé aucun des quatre modes, et nous n'avons ouvert ni classe ni marqueur."
+    ]
+   },
+   {
+    "h2": "La publicité avant de jouer",
+    "p": [
+     "Une publicité est apparue avant de jouer. Elle s'est déroulée, puis le jeu a fonctionné : rien ne s'est bloqué dans le cadre.",
+     "Nous le décrivons comme ce qui s'est passé dans une session, pas comme une promesse que le jeu est sans publicité à chaque fois."
+    ]
+   },
+   {
+    "h2": "Ce que nous n'avons pas vérifié",
+    "p": [
+     "Nous ne connaissons pas les touches de déplacement, ni la manière de viser, ni celle de tirer, parce que la page de l'éditeur n'a aucune ligne d'instructions et que la session ne dépasse pas un clic et Tab.",
+     "Nous ne savons pas non plus comment se comportent les bots, si les quatre modes sont ouverts dès le départ, combien de temps il faut pour débloquer l'un des 36 cosmétiques, ni si les améliorations coûtent une monnaie interne."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui veut tirer sans sang : de la peinture au lieu de dégâts, et un retour rapide dans l'arène. Un adulte qui joue avec des enfants trouvera la description rassurante : pas de violence graphique, et un style en blocs."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "Paintball Squad est un jeu de tir cartoon avec des arènes en voxels et quatre modes. Il s'est ouvert dans le navigateur, une publicité est passée, puis il a tourné. Les détails qui comptent pour un joueur de tir, des touches à la précision des bots, restent hors de portée après une session courte."
+    ]
+   },
+   {
+    "h2": "Les modes et les classes tels que l'éditeur les liste",
+    "p": [
+     "La description compte quatre modes : Team Splat à cinq contre cinq, Free-for-All, Gun Game et Capture the Flag. Chacun a sa règle connue : deux équipes dans le premier, chacun pour soi dans le deuxième, une montée en puissance des armes dans le troisième, et un drapeau à rapporter dans le quatrième.",
+     "Elle nomme aussi cinq classes de combat aux capacités différentes, dix marqueurs à améliorer et 36 cosmétiques débloqués par les niveaux et un Splat Pass. Ce sont les chiffres de l'éditeur, et nous n'en avons vu aucun : ni mode, ni classe, ni marqueur."
+    ]
+   },
+   {
+    "h2": "Ce que veut dire 800 sur 600",
+    "p": [
+     "Un cadre de 800 sur 600 est un format 4:3, plus proche du carré que de l'écran large. Dans un jeu de tir à la première personne, cela veut dire un champ de vision plus étroit que celui d'un joueur habitué au 16:9, et moins de mouvement horizontal dans le cadre.",
+     "L'éditeur marque le jeu comme prêt pour le téléphone, et le cadre est le même que celui affiché sur un téléphone : l'espace visible autour de soi reste petit dans les deux cas."
+    ]
+   },
+   {
+    "h2": "Ce qu'il faudrait à une session complète",
+    "p": [
+     "Un clic et un appui sur Tab ne suffisent pas à juger un jeu de tir. La prochaine session demande les touches de déplacement, la méthode de visée, le tir, le rechargement, la différence entre les classes, et le comportement des bots dans au moins un mode.",
+     "Nous n'écrivons rien de tout cela ici, parce que cette page décrit ce qui s'est passé, pas ce qui est censé se passer."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل Paintball Squad مجانية؟",
+    "تُفتح في المتصفح، وصفحة الناشر لا تذكر سعرًا."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "الناشر يعلّمها جاهزة للهاتف."
+   ],
+   [
+    "ما تحقق من التحكم؟",
+    "نقرة على الملعب ثم زر Tab: نزل العدّاد من 30/30 إلى 29/30 وظهرت لوحة النتيجة."
+   ],
+   [
+    "هل فيها إعلان؟",
+    "نعم، ظهر إعلان قبل اللعب، ثم اشتغلت اللعبة بعده."
+   ],
+   [
+    "كم نمط لعب فيها؟",
+    "يذكر الناشر أربعة: Team Splat وFree-for-All وGun Game وCapture the Flag، ولم نجرّب أيًّا منها."
+   ],
+   [
+    "من طوّرها ومتى نُشرت؟",
+    "HyperJoy Games، ونُشرت في 14 ديسمبر 2026."
+   ]
+  ],
+  "en": [
+   [
+    "Is Paintball Squad free?",
+    "It opens in the browser, and the publisher's page names no price."
+   ],
+   [
+    "Does it work on a phone?",
+    "The publisher marks it ready for a phone."
+   ],
+   [
+    "What was verified about the controls?",
+    "A click in the arena then the Tab key: the counter dropped from 30/30 to 29/30 and the scoreboard appeared."
+   ],
+   [
+    "Is there an ad?",
+    "Yes. An ad appeared before play, and the game ran afterwards."
+   ],
+   [
+    "How many modes does it have?",
+    "The publisher lists four: Team Splat, Free-for-All, Gun Game and Capture the Flag. We tried none of them."
+   ],
+   [
+    "Who made it and when was it published?",
+    "HyperJoy Games, published 14 December 2026."
+   ]
+  ],
+  "fr": [
+   [
+    "Paintball Squad est-il gratuit ?",
+    "Il s'ouvre dans le navigateur, et la page de l'éditeur n'annonce aucun prix."
+   ],
+   [
+    "Fonctionne-t-il sur téléphone ?",
+    "L'éditeur le marque comme prêt pour le téléphone."
+   ],
+   [
+    "Qu'a vérifié la session sur les commandes ?",
+    "Un clic dans l'arène puis la touche Tab : le compteur est passé de 30/30 à 29/30 et le tableau des scores est apparu."
+   ],
+   [
+    "Y a-t-il de la publicité ?",
+    "Oui. Une publicité est passée avant de jouer, puis le jeu a fonctionné."
+   ],
+   [
+    "Combien de modes y a-t-il ?",
+    "L'éditeur en liste quatre : Team Splat, Free-for-All, Gun Game et Capture the Flag. Nous n'en avons essayé aucun."
+   ],
+   [
+    "Qui l'a fait et quand est-il sorti ?",
+    "HyperJoy Games, publié le 14 décembre 2026."
+   ]
+  ]
+ }
 }
