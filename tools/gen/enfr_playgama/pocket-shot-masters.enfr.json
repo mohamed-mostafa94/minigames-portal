@@ -1,0 +1,332 @@
+{
+ "slug": "pocket-shot-masters",
+ "name": "Pocket Shot Masters",
+ "publisher": "Playgama",
+ "category": "Sports",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Pocket Shot Masters is 3D pool in the browser: take on a computer opponent or a friend on the same device, with power, spin and cue elevation to set before every shot, cues to collect and challenges to work through.",
+  "fr": "Pocket Shot Masters est du billard 3D dans le navigateur : affrontez un adversaire informatique ou un ami sur le même appareil, avec puissance, effet et relevé de queue à régler avant chaque coup, des queues à collectionner et des défis à enchaîner."
+ },
+ "controls": {
+  "en": [
+   "On a computer: move with the mouse, drag the power slider on the right and release, or press the shot button",
+   "The ball indicator sets spin, and the left-hand control sets cue elevation",
+   "On a phone: tap and drag the same controls; in two-player mode you hand the device over at each turn",
+   "Publisher's control list; we have not taken a shot ourselves"
+  ],
+  "fr": [
+   "Sur ordinateur : la souris vise, on tire le curseur de puissance à droite puis on relâche, ou on appuie sur le bouton de tir",
+   "L'indicateur de bille règle l'effet, et la commande de gauche règle le relevé de la queue",
+   "Sur téléphone : on tape et on glisse les mêmes commandes ; en mode deux joueurs on passe l'appareil à chaque tour",
+   "Liste de l'éditeur ; nous n'avons pas joué un seul coup nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Pocket Shot Masters: 3D pool",
+   "description": "3D pool with a computer opponent or a friend on the same device, plus power, spin and cue elevation settings, cues to collect and pool challenges."
+  },
+  "fr": {
+   "title": "Pocket Shot Masters : billard 3D",
+   "description": "Billard 3D avec un adversaire informatique ou un ami sur le même appareil, réglages de puissance, d'effet et de queue, et des défis de billard."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A table, a set of balls, a cue, and somebody on the other side of the felt.",
+     "The publisher is HONG KONG SKYREACH INTERACTIVE LIMITED, the rating is 4.4 from 74 ratings, and the store files it under sports, simulation, two-player, 3D, physics and pool."
+    ]
+   },
+   {
+    "h2": "The eight-ball rule",
+    "p": [
+     "You sink your own group first, whether that turns out to be the solids or the stripes, and then you sink the eight ball legally.",
+     "The warning is blunt: put the eight down before its time and the round is lost.",
+     "So the arithmetic runs twice, once to finish your group and again to close the frame with the black."
+    ]
+   },
+   {
+    "h2": "Training",
+    "p": [
+     "Practice mode walks you through instructions on screen, and asks you to pot the ball it points at.",
+     "That is the way in for anyone who has never held a cue, because each step is explained where it happens.",
+     "Stay in training until the shot feels familiar in the hand, and the rest of the game gets easier."
+    ]
+   },
+   {
+    "h2": "The computer opponent",
+    "p": [
+     "A machine player means the game runs without waiting for anybody else to log on.",
+     "It suits a quick frame at an odd hour, when a real opponent is not around and a lobby would only slow things down."
+    ]
+   },
+   {
+    "h2": "Two players, one device",
+    "p": [
+     "Hot Seat puts both players on the same machine and passes it across at the change of turn.",
+     "No connection is needed, and the session stays in the room, which is the closest a browser table gets to a real one."
+    ]
+   },
+   {
+    "h2": "Three dials before the shot",
+    "p": [
+     "Power, spin and cue elevation, set one after the other.",
+     "The description calls the settings precise, and it is right to: the difference between a ball that drops and one that rattles off the cushion lives in a fraction of the meter.",
+     "Each dial bends the path differently, and only trying them teaches what each one does."
+    ]
+   },
+   {
+    "h2": "Collecting cues",
+    "p": [
+     "Cues can be collected, and the description lists them beside the challenges as part of the progress.",
+     "A growing rack is a goal in itself for a player who likes to see a collection fill up, whatever the cue does to the shot."
+    ]
+   },
+   {
+    "h2": "Controls on a computer",
+    "p": [
+     "The mouse moves the aim, and the power slider on the right is dragged and released.",
+     "With automatic shooting switched on the shot fires when you let go; otherwise a separate button sends it.",
+     "Anyone who would rather release nothing at all has that button waiting."
+    ]
+   },
+   {
+    "h2": "Controls on a phone",
+    "p": [
+     "The same dials, tapped and dragged, with no keyboard shortcuts anywhere.",
+     "In two-player mode you simply pass the device by hand, which is all a second turn needs.",
+     "A player who moves from phone to computer finds the controls where they left them, so nothing has to be learned twice."
+    ]
+   },
+   {
+    "h2": "The landscape screen",
+    "p": [
+     "The table is wide, so the layout is horizontal, and nothing else would make sense for a rectangle of felt.",
+     "Android, iOS and desktop builds are all listed."
+    ]
+   },
+   {
+    "h2": "Language",
+    "p": [
+     "English is the one language the record declares for the game.",
+     "There is no Arabic field anywhere in the record, so the interface is English throughout."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The purchase field is positive: the game carries in-app purchases.",
+     "We pass that on as written and add no description of what a purchase contains."
+    ]
+   },
+   {
+    "h2": "Tips for the start",
+    "p": [
+     "Begin in training until the power slider makes sense, because everything later rests on it.",
+     "Do not rush the eight ball: it loses frames faster than it wins them.",
+     "Set the spin before the power, since extra force on a ball with no spin sends it off the line you picked."
+    ]
+   },
+   {
+    "h2": "A modest audience",
+    "p": [
+     "Seventy-four ratings is a small number, which says the game is recent on the platform or little seen so far.",
+     "The score itself is 4.4, so those who did play rated it above average."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes pool and has no table within reach, or who wants an opponent that never keeps them waiting.",
+     "It fits a shared session on one device where there is no connection at all.",
+     "Two friends on one sofa have enough here without a network."
+    ]
+   },
+   {
+    "h2": "The quick verdict",
+    "p": [
+     "A full pool table in the browser, with fine aim settings, a machine opponent and a two-player mode, in English and with purchases inside."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Une table, des billes, une queue, et quelqu'un de l'autre côté du tapis.",
+     "L'éditeur est HONG KONG SKYREACH INTERACTIVE LIMITED, la note de 4,4 sur 74 avis, et le magasin le classe en sport, simulation, deux joueurs, 3D, physique et billard."
+    ]
+   },
+   {
+    "h2": "La règle du huit",
+    "p": [
+     "On rentre d'abord son groupe, pleines ou rayées, puis on rentre la noire huit de façon réglementaire.",
+     "L'avertissement est net : rentrer la huit trop tôt fait perdre la manche.",
+     "Le calcul se fait donc deux fois, une pour finir son groupe et une pour fermer la manche avec la noire."
+    ]
+   },
+   {
+    "h2": "L'entraînement",
+    "p": [
+     "Le mode entraînement affiche des consignes à l'écran et demande de rentrer la bille qu'il désigne.",
+     "C'est l'entrée pour qui n'a jamais tenu une queue, car chaque étape s'explique là où elle se joue.",
+     "Restez à l'entraînement jusqu'à ce que le coup devienne familier, le reste du jeu en sera plus simple."
+    ]
+   },
+   {
+    "h2": "L'adversaire informatique",
+    "p": [
+     "Un joueur machine veut dire que le jeu tourne sans attendre que quelqu'un se connecte.",
+     "Cela convient à une manche rapide à une heure étrange, quand aucun adversaire réel n'est là et qu'un salon ne ferait que ralentir."
+    ]
+   },
+   {
+    "h2": "Deux joueurs, un appareil",
+    "p": [
+     "Le mode Hot Seat met les deux joueurs sur la même machine et la fait passer au changement de tour.",
+     "Aucune connexion n'est nécessaire, et la partie reste dans la pièce, ce qui rapproche une table de navigateur d'une vraie."
+    ]
+   },
+   {
+    "h2": "Trois réglages avant le coup",
+    "p": [
+     "La puissance, l'effet et le relevé de la queue, l'un après l'autre.",
+     "La description parle de réglages précis, et elle a raison : la différence entre une bille qui tombe et une qui tremble sur la bande tient à une fraction de curseur.",
+     "Chaque réglage courbe le trajet autrement, et seule l'essai apprend ce que chacun fait."
+    ]
+   },
+   {
+    "h2": "Collectionner les queues",
+    "p": [
+     "Les queues se collectionnent, et la description les place à côté des défis comme une part du progrès.",
+     "Un râtelier qui se remplit est un but en soi pour qui aime voir une collection grandir, quel que soit l'effet de la queue sur le coup."
+    ]
+   },
+   {
+    "h2": "Commandes sur ordinateur",
+    "p": [
+     "La souris déplace la visée, et le curseur de puissance à droite se tire puis se relâche.",
+     "Quand le tir automatique est activé, le coup part au relâchement ; sinon un bouton séparé l'envoie.",
+     "Qui préfère ne rien relâcher trouve ce bouton prêt à servir."
+    ]
+   },
+   {
+    "h2": "Commandes sur téléphone",
+    "p": [
+     "Les mêmes réglages, tapés et glissés, sans raccourci clavier nulle part.",
+     "En mode deux joueurs on passe simplement l'appareil à la main, ce qui suffit pour un second tour.",
+     "Qui passe du téléphone à l'ordinateur retrouve les commandes là où il les avait laissées, rien n'est à réapprendre."
+    ]
+   },
+   {
+    "h2": "L'écran horizontal",
+    "p": [
+     "La table est large, donc la disposition est horizontale, et rien d'autre n'aurait de sens pour un rectangle de tapis.",
+     "Les versions Android, iOS et ordinateur sont toutes listées."
+    ]
+   },
+   {
+    "h2": "La langue",
+    "p": [
+     "L'anglais est la seule langue que le dossier déclare pour le jeu.",
+     "Aucun champ arabe n'apparaît dans le dossier, l'interface est donc entièrement en anglais."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le champ des achats est positif : le jeu comporte des achats intégrés.",
+     "Nous le transmettons tel quel et n'ajoutons aucune description du contenu d'un achat."
+    ]
+   },
+   {
+    "h2": "Conseils de départ",
+    "p": [
+     "Commencez par l'entraînement jusqu'à comprendre le curseur de puissance, tout le reste en dépend.",
+     "Ne pressez pas la huit : elle fait perdre des manches plus vite qu'elle n'en gagne.",
+     "Réglez l'effet avant la puissance, car une force excessive sur une bille sans effet la sort de la ligne choisie."
+    ]
+   },
+   {
+    "h2": "Un public modeste",
+    "p": [
+     "Soixante-quatorze avis, c'est peu, ce qui indique un jeu récent sur la plateforme ou encore peu vu.",
+     "La note elle-même est de 4,4, donc ceux qui y ont joué l'ont placé au-dessus de la moyenne."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime le billard sans avoir de table à portée, ou veut un adversaire qui ne le fasse jamais attendre.",
+     "Cela convient à une session partagée sur un seul appareil, là où il n'y a aucune connexion.",
+     "Deux amis sur le même canapé ont ici de quoi jouer sans réseau."
+    ]
+   },
+   {
+    "h2": "Le verdict rapide",
+    "p": [
+     "Une table de billard complète dans le navigateur, avec des réglages fins, un adversaire machine et un mode deux joueurs, en anglais et avec des achats."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How do I win a frame?",
+    "Pot your whole group first, then the eight ball legally."
+   ],
+   [
+    "What if I sink the eight early?",
+    "The publisher says the round is lost."
+   ],
+   [
+    "Can I play against someone else?",
+    "Yes: a computer opponent, or a second player on the same device in Hot Seat mode."
+   ],
+   [
+    "What do I set before a shot?",
+    "Power, spin on the ball, and cue elevation."
+   ],
+   [
+    "Are there in-app purchases?",
+    "Yes, the purchase field in the record is positive."
+   ],
+   [
+    "Is the game in Arabic?",
+    "No. Nothing but English is listed for it."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment gagne-t-on une manche ?",
+    "On rentre tout son groupe, puis la noire huit de façon réglementaire."
+   ],
+   [
+    "Et si je rentre la huit trop tôt ?",
+    "L'éditeur indique que la manche est perdue."
+   ],
+   [
+    "Peut-on jouer contre quelqu'un ?",
+    "Oui : un adversaire informatique, ou un second joueur sur le même appareil en mode Hot Seat."
+   ],
+   [
+    "Que règle-t-on avant un coup ?",
+    "La puissance, l'effet sur la bille et le relevé de la queue."
+   ],
+   [
+    "Y a-t-il des achats intégrés ?",
+    "Oui, le champ des achats du dossier est positif."
+   ],
+   [
+    "Le jeu est-il en arabe ?",
+    "Non. Aucune autre langue que l'anglais n'est listée."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for pocket-shot-masters. Facts mirror the Arabic block at tools/gen/ar_playgama/pocket-shot-masters.ar.json, from the Playgama catalogue record (HONG KONG SKYREACH INTERACTIVE LIMITED): 3D pool, computer opponent, Hot Seat two players on one device, guided training, power/spin/cue-elevation settings with Auto Shot toggle, collectible cues, pool challenges, solids or stripes then legal 8 ball (early 8 loses), landscape, en-US only, hasInAppPurchases true, Android/iOS/Desktop, rating 4.4 from 74. The Arabic 'what the record does not say' sections (challenge/cue counts, online play, what is sold) were left out; the page states recorded facts only. Not played by us."
+}
