@@ -1,0 +1,278 @@
+{
+ "slug": "turballio",
+ "name": "Turball.io",
+ "publisher": "GamePix",
+ "category": "Sports",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Turball.io is car soccer in a browser: drive into the ball, boost, jump and score against bots, starting in Free Play and moving on to a one-on-one Duel or a bigger team match.",
+  "fr": "Turball.io est du football de voitures dans le navigateur : foncez dans le ballon, boostez, sautez et marquez contre des bots, en commençant par le Free Play puis en Duel ou en équipe."
+ },
+ "controls": {
+  "en": [
+   "W and S drive forward and reverse, A and D steer",
+   "Left mouse button to boost, right mouse button to jump",
+   "Shift for powerslide and air roll, Q and E for air roll left and right",
+   "Space toggles the ball camera, P pauses, and Backspace resets the shot in Free Play",
+   "Source: the game's own site; we have not driven a match ourselves"
+  ],
+  "fr": [
+   "W et S avancent et reculent, A et D dirigent",
+   "Bouton gauche de la souris pour booster, bouton droit pour sauter",
+   "Maj pour le dérapage et la rotation aérienne, Q et E pour la rotation à gauche et à droite",
+   "Espace bascule la caméra sur le ballon, P met en pause, et Retour arrière réinitialise le tir en Free Play",
+   "Source : le site du jeu ; nous n'avons pas joué de match nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Turball.io: car soccer in the browser",
+   "description": "Browser car soccer by Era54: drive, boost and jump into the ball, start in Free Play, then take a one-on-one Duel or a bigger team match against bots."
+  },
+  "fr": {
+   "title": "Turball.io : football de voitures",
+   "description": "Football de voitures dans le navigateur, par Era54 : conduisez, boostez, commencez en Free Play puis jouez un Duel ou un match en équipe."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A car soccer game that runs in the browser, in the shape of a rocket-powered football match.",
+     "You drive a car, hit a ball, and try to put it in the other team's goal while getting back into position for the next touch.",
+     "The site names Era54 as the maker, and it describes the game as car soccer in the browser."
+    ]
+   },
+   {
+    "h2": "Start in Free Play",
+    "p": [
+     "Free Play is the place to learn: choose an arena and get comfortable driving, braking and turning before chasing the ball at full speed.",
+     "Backspace resets the shot with the default bindings, so a miss costs a second rather than a restart.",
+     "The site's advice is to line the car up with the ball between you and the goal, take a slow shot, then repeat it with a short burst of boost."
+    ]
+   },
+   {
+    "h2": "Then a match",
+    "p": [
+     "Once a shot can be lined up, the next step is a Duel against one opponent.",
+     "A bigger team is available from the Play menu when one opponent stops being enough.",
+     "The opponents described on the site are bots, so a match needs no other player to be online."
+    ]
+   },
+   {
+    "h2": "The default controls",
+    "p": [
+     "W and S drive forward and reverse, and A and D steer.",
+     "The left mouse button boosts and the right mouse button jumps, with Shift for powerslide and air roll and Q and E for air roll left and right.",
+     "Space toggles the ball camera, P pauses the game, and Escape works as well."
+    ]
+   },
+   {
+    "h2": "Phone and controller",
+    "p": [
+     "A phone or tablet uses touch controls, and the site points to a Touch Controls screen for the layout.",
+     "Controller bindings exist in the game's control settings.",
+     "So the same match can be played with a keyboard, a thumb or a pad, depending on what is in front of you."
+    ]
+   },
+   {
+    "h2": "What a car soccer match asks",
+    "p": [
+     "The ball is never the only thing to watch. A shot that misses leaves your goal open, so turning back is part of the shot.",
+     "That is the habit the site puts first: after a miss, head for your own goal before the next touch arrives.",
+     "Boost is a resource as much as a speed, and spending it on the way back is how a defence is lost.",
+     "A match is short enough that one mistake decides it, which is why the site's advice is defensive first.",
+     "Watching where the ball will land matters more than watching where it is, and that is the skill the camera toggle helps with."
+    ]
+   },
+   {
+    "h2": "Learning the car",
+    "p": [
+     "Driving, braking and turning come before shooting, which is why Free Play exists.",
+     "Air roll and powerslide are the parts that take longest, since they change what the car does in the air rather than on the ground.",
+     "A player who can land a jump on the ball has most of the game already.",
+     "Practise a jump and land on a still ball before trying it at speed, because the car behaves differently in the air."
+    ]
+   },
+   {
+    "h2": "Language and screen",
+    "p": [
+     "The site presents the game in English.",
+     "It runs in a browser tab, which suits a wide screen with a keyboard, and the touch layout covers phones and tablets.",
+     "Nothing needs installing on either."
+    ]
+   },
+   {
+    "h2": "Tips for a first session",
+    "p": [
+     "Open Free Play and pick one arena, then learn how the car turns at speed in it.",
+     "Practise a slow shot at an empty goal before adding boost to it.",
+     "When you move to a Duel, defend after every miss rather than chasing the ball into the corner."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes football and cars and wants a match without installing a game.",
+     "It suits a short session in a browser tab, and a player who would rather practise alone first has Free Play for it.",
+     "It does not suit a player who wants a career mode or a story."
+    ]
+   },
+   {
+    "h2": "Where this page comes from",
+    "p": [
+     "Everything here comes from the game's own site, which carries the description, the how-to-play guide and the table of default controls.",
+     "No match was played to write this page, so what it says about play is the source's account rather than our experience."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un jeu de football de voitures qui tourne dans le navigateur, sur la forme d'un match de football à moteur fusée.",
+     "On conduit une voiture, on frappe un ballon, et on essaie de le mettre dans le but adverse tout en revenant en position pour la touche suivante.",
+     "Le site nomme Era54 comme créateur, et décrit le jeu comme du football de voitures dans le navigateur."
+    ]
+   },
+   {
+    "h2": "Commencer en Free Play",
+    "p": [
+     "Le Free Play est l'endroit pour apprendre : choisissez une arène et mettez-vous à l'aise avec la conduite, le freinage et le virage avant de courir après le ballon à pleine vitesse.",
+     "Retour arrière réinitialise le tir avec les affectations d'origine, un raté coûte donc une seconde plutôt qu'une reprise.",
+     "Le conseil du site est d'aligner la voiture avec le ballon entre vous et le but, de prendre un tir lent, puis de le répéter avec une courte poussée de boost."
+    ]
+   },
+   {
+    "h2": "Puis un match",
+    "p": [
+     "Une fois qu'un tir s'aligne, l'étape suivante est un Duel contre un adversaire.",
+     "Une équipe plus grande est disponible depuis le menu Play quand un adversaire ne suffit plus.",
+     "Les adversaires décrits sur le site sont des bots, un match n'a donc besoin d'aucun autre joueur connecté."
+    ]
+   },
+   {
+    "h2": "Les commandes d'origine",
+    "p": [
+     "W et S avancent et reculent, et A et D dirigent.",
+     "Le bouton gauche de la souris booste et le bouton droit saute, avec Maj pour le dérapage et la rotation aérienne, et Q et E pour la rotation à gauche et à droite.",
+     "Espace bascule la caméra sur le ballon, P met en pause, et Échap fonctionne aussi."
+    ]
+   },
+   {
+    "h2": "Téléphone et manette",
+    "p": [
+     "Un téléphone ou une tablette utilise les commandes tactiles, et le site renvoie à un écran Touch Controls pour la disposition.",
+     "Des affectations de manette existent dans les réglages de commandes du jeu.",
+     "Le même match se joue donc au clavier, au pouce ou à la manette, selon ce que vous avez devant vous."
+    ]
+   },
+   {
+    "h2": "Ce qu'un match demande",
+    "p": [
+     "Le ballon n'est jamais la seule chose à regarder. Un tir raté laisse votre but ouvert, revenir fait donc partie du tir.",
+     "C'est l'habitude que le site place en premier : après un raté, filez vers votre propre but avant la touche suivante.",
+     "Le boost est une ressource autant qu'une vitesse, et le dépenser sur le chemin du retour est ainsi qu'une défense se perd.",
+     "Un match est assez court pour qu'une erreur le décide, et c'est pourquoi le conseil du site est défensif d'abord.",
+     "Regarder où le ballon va tomber compte plus que regarder où il est, et c'est la compétence que le changement de caméra aide à acquérir."
+    ]
+   },
+   {
+    "h2": "Apprendre la voiture",
+    "p": [
+     "Conduire, freiner et tourner viennent avant le tir, et c'est pourquoi le Free Play existe.",
+     "La rotation aérienne et le dérapage sont les parties les plus longues à apprendre, car elles changent ce que fait la voiture en l'air plutôt qu'au sol.",
+     "Qui sait retomber sur le ballon a déjà l'essentiel du jeu.",
+     "Travaillez un saut et un atterrissage sur un ballon immobile avant de l'essayer à pleine vitesse, la voiture se comportant autrement en l'air."
+    ]
+   },
+   {
+    "h2": "Langue et écran",
+    "p": [
+     "Le site présente le jeu en anglais.",
+     "Il tourne dans un onglet, ce qui convient à un écran large avec clavier, et la disposition tactile couvre téléphones et tablettes.",
+     "Rien à installer dans un cas comme dans l'autre."
+    ]
+   },
+   {
+    "h2": "Conseils pour une première séance",
+    "p": [
+     "Ouvrez le Free Play, choisissez une arène, puis apprenez comment la voiture tourne à vitesse dans cette arène.",
+     "Travaillez un tir lent vers un but vide avant d'y ajouter du boost.",
+     "Quand vous passez en Duel, défendez après chaque raté au lieu de courir après le ballon dans le coin."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime le football et les voitures et veut un match sans installer de jeu.",
+     "Cela convient à une courte séance dans un onglet, et qui préfère s'entraîner seul a le Free Play pour cela.",
+     "Pas à qui cherche un mode carrière ou une histoire."
+    ]
+   },
+   {
+    "h2": "D'où vient cette page",
+    "p": [
+     "Tout ici vient du site du jeu, qui porte la description, le guide de jeu et le tableau des commandes d'origine.",
+     "Aucun match n'a été joué pour écrire cette page, ce qu'elle dit du jeu est donc le récit de la source et non notre expérience."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What is Turball.io?",
+    "A browser car soccer game, made by Era54."
+   ],
+   [
+    "Where should I start?",
+    "Free Play, to get used to driving, braking and turning."
+   ],
+   [
+    "Can I play alone?",
+    "Yes, matches are against bots, from a one-on-one Duel to bigger teams."
+   ],
+   [
+    "What boosts the car?",
+    "The left mouse button, with Shift for powerslide and air roll."
+   ],
+   [
+    "Is there touch control?",
+    "Yes, phones and tablets use touch controls, and controller bindings exist."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "The site presents the game in English."
+   ]
+  ],
+  "fr": [
+   [
+    "Qu'est-ce que Turball.io ?",
+    "Un jeu de football de voitures dans le navigateur, créé par Era54."
+   ],
+   [
+    "Par où commencer ?",
+    "Par le Free Play, pour s'habituer à conduire, freiner et tourner."
+   ],
+   [
+    "Peut-on jouer seul ?",
+    "Oui, les matchs se jouent contre des bots, du Duel à une équipe plus grande."
+   ],
+   [
+    "Qu'est-ce qui booste la voiture ?",
+    "Le bouton gauche de la souris, avec Maj pour le dérapage et la rotation aérienne."
+   ],
+   [
+    "Y a-t-il des commandes tactiles ?",
+    "Oui, téléphones et tablettes utilisent le tactile, et des affectations de manette existent."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Le site présente le jeu en anglais."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for turballio. Facts from the game's own site (turball.io home and how-to-play pages): browser car soccer by Era54, Free Play with arenas and Backspace reset, Duel against one opponent, bigger teams from the Play menu, bots, default keyboard and mouse bindings (W/S drive, A/D steer, LMB boost, RMB jump, Shift powerslide and air roll, Q/E air roll, Space ball camera, P pause, Esc), touch controls and controller bindings. Art checked: two rocket cars with a ball in a stadium, no people."
+}

@@ -1,0 +1,305 @@
+{
+ "slug": "retakesio",
+ "name": "Retakes.io",
+ "publisher": "GamePix",
+ "category": "Shooting",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Retakes.io is a multiplayer tactical first-person shooter that runs in a browser tab: Deathmatch, Casual, Arms Race and bomb-site Retakes matches, with a shop, contracts and room invites.",
+  "fr": "Retakes.io est un jeu de tir tactique multijoueur qui tourne dans un onglet : parties Deathmatch, Casual, Arms Race et Retakes sur site de bombe, avec boutique, contrats et invitations."
+ },
+ "controls": {
+  "en": [
+   "Keyboard and mouse by default, with a controls reference listing the default bindings",
+   "Touch controls on a phone or tablet",
+   "Your own saved bindings can differ from the defaults",
+   "Source: the game's own site; we have not joined a match ourselves"
+  ],
+  "fr": [
+   "Clavier et souris par défaut, avec une référence des commandes listant les affectations d'origine",
+   "Commandes tactiles sur téléphone ou tablette",
+   "Vos propres affectations enregistrées peuvent différer de celles d'origine",
+   "Source : le site du jeu ; nous n'avons pas rejoint de partie nous-mêmes"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Retakes.io: tactical FPS in the browser",
+   "description": "A multiplayer tactical FPS in the browser: Deathmatch, Casual, Arms Race and Retakes on a bomb site, with an inventory, a shop, contracts and room invites."
+  },
+  "fr": {
+   "title": "Retakes.io : FPS tactique navigateur",
+   "description": "FPS tactique multijoueur dans le navigateur : Deathmatch, Casual, Arms Race et Retakes sur site de bombe, avec inventaire, boutique et contrats."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A multiplayer tactical first-person shooter that runs in a supported browser without installing a game.",
+     "You choose an available mode, learn its maps, and practise movement, aiming and teamwork.",
+     "The game's own site describes it as free to play."
+    ]
+   },
+   {
+    "h2": "The four modes",
+    "p": [
+     "Deathmatch runs with timed respawns, which makes it the place to practise gunfights.",
+     "Casual uses team bomb objectives, and Retakes starts a round with the bomb already planted.",
+     "Arms Race moves you through the weapons one after another, so the gun changes as the round goes on."
+    ]
+   },
+   {
+    "h2": "Rounds and respawns",
+    "p": [
+     "The modes split into two kinds of pressure.",
+     "Round-based play rewards staying alive and working with the team, because a death ends your round.",
+     "Respawn modes give you more chances, which is why the site recommends them for learning movement and shooting."
+    ]
+   },
+   {
+    "h2": "Where to start",
+    "p": [
+     "The game's guide suggests Deathmatch as a starting point for movement, aiming and weapon handling.",
+     "Arms Race is offered as practice for switching between weapons.",
+     "Retakes and Casual are the step after that, when you want round-based bomb objectives and team decisions."
+    ]
+   },
+   {
+    "h2": "Around the matches",
+    "p": [
+     "The site mentions an inventory and a shop, contracts to complete, and room invites for joining friends.",
+     "So there is a layer outside the match where equipment and tasks live.",
+     "The invites are the part that makes playing with people you know possible.",
+     "The shop and the contracts are the reason to come back between matches: equipment is bought, and tasks are finished over several sessions rather than in one."
+    ]
+   },
+   {
+    "h2": "Controls",
+    "p": [
+     "The default is keyboard and mouse, and the site keeps a reference of the default bindings.",
+     "Saved custom bindings can differ from the defaults, which is worth checking before a first match.",
+     "A phone or tablet uses touch controls instead."
+    ]
+   },
+   {
+    "h2": "Getting into a match",
+    "p": [
+     "The first step is to let the game finish loading, then choose an available mode and join.",
+     "The browser downloads what it needs, and no separate installation is involved.",
+     "From there the guide suggests starting with movement, aiming and reloading before anything else.",
+     "The loading step is worth waiting out properly, since a half-loaded browser game is where most first attempts go wrong."
+    ]
+   },
+   {
+    "h2": "Habits the site recommends",
+    "p": [
+     "Keep the crosshair near the angles an opponent could come from.",
+     "Use cover while reloading, and avoid showing yourself to several angles at once.",
+     "Stay close enough to help a teammate without crowding the same line of sight."
+    ]
+   },
+   {
+    "h2": "What it asks of you",
+    "p": [
+     "A tactical shooter of this kind asks for patience more than reflexes: the round is lost by a bad position as often as by a slow hand.",
+     "That is why the guide puts map routes and cover ahead of aiming in its advice.",
+     "A player who learns one map properly will do better than one who runs through all of them.",
+     "Team modes add a second skill on top: knowing when to hold an angle and when to give it up so a teammate can take it."
+    ]
+   },
+   {
+    "h2": "Language and screen",
+    "p": [
+     "The site presents the game in English.",
+     "It runs in a browser tab, which suits a desktop with a keyboard and a mouse, and touch controls are there for phones and tablets.",
+     "No download is needed on either."
+    ]
+   },
+   {
+    "h2": "Tips for a first session",
+    "p": [
+     "Play Deathmatch until movement and reloading feel automatic, then move to the round-based modes.",
+     "Learn one map's routes before learning a second.",
+     "In team modes, play the objective rather than chasing kills, since the round is what counts."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who wants a tactical shooter without installing one.",
+     "It suits a player who enjoys team objectives and a round that can be lost by position rather than by aim.",
+     "It does not suit a player who wants a story campaign or a single-player game."
+    ]
+   },
+   {
+    "h2": "Where this page comes from",
+    "p": [
+     "Everything here comes from the game's own site, which carries the mode list, the guide, the controls reference and the shop and contract details.",
+     "No match was played to write this page, so the description of play is the source's account rather than our experience."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un jeu de tir tactique multijoueur à la première personne qui tourne dans un navigateur compatible, sans installer de jeu.",
+     "On choisit un mode disponible, on apprend ses cartes, et on travaille déplacement, visée et jeu d'équipe.",
+     "Le site du jeu le présente comme gratuit."
+    ]
+   },
+   {
+    "h2": "Les quatre modes",
+    "p": [
+     "Le Deathmatch fonctionne avec des réapparitions chronométrées, ce qui en fait le lieu pour travailler les duels.",
+     "Le Casual repose sur des objectifs de bombe en équipe, et le mode Retakes commence la manche avec la bombe déjà posée.",
+     "L'Arms Race fait défiler les armes l'une après l'autre, l'arme change donc au fil de la manche."
+    ]
+   },
+   {
+    "h2": "Manches et réapparitions",
+    "p": [
+     "Les modes se divisent en deux sortes de pression.",
+     "Le jeu par manches récompense le fait de rester en vie et de jouer avec l'équipe, une mort terminant votre manche.",
+     "Les modes à réapparition donnent plus de chances, et c'est pourquoi le site les conseille pour apprendre le déplacement et le tir."
+    ]
+   },
+   {
+    "h2": "Par où commencer",
+    "p": [
+     "Le guide du jeu propose le Deathmatch comme point de départ pour le déplacement, la visée et la manipulation des armes.",
+     "L'Arms Race est présenté comme un entraînement au changement d'arme.",
+     "Retakes et Casual viennent après, quand on veut des objectifs de bombe par manches et des décisions d'équipe."
+    ]
+   },
+   {
+    "h2": "Autour des parties",
+    "p": [
+     "Le site mentionne un inventaire et une boutique, des contrats à remplir, et des invitations de salle pour rejoindre des amis.",
+     "Il existe donc une couche hors partie où vivent l'équipement et les tâches.",
+     "Les invitations sont ce qui rend possible de jouer avec des gens que l'on connaît."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Par défaut, clavier et souris, et le site tient une référence des affectations d'origine.",
+     "Vos affectations personnalisées peuvent différer de celles d'origine, ce qui vaut la peine d'être vérifié avant une première partie.",
+     "Un téléphone ou une tablette utilise les commandes tactiles à la place."
+    ]
+   },
+   {
+    "h2": "Entrer dans une partie",
+    "p": [
+     "La première étape est de laisser le jeu finir de charger, puis de choisir un mode disponible et de rejoindre.",
+     "Le navigateur télécharge ce qu'il faut, sans installation séparée.",
+     "À partir de là, le guide conseille de commencer par le déplacement, la visée et le rechargement."
+    ]
+   },
+   {
+    "h2": "Les habitudes conseillées",
+    "p": [
+     "Gardez le réticule près des angles d'où un adversaire peut sortir.",
+     "Servez-vous d'un abri pendant le rechargement, et évitez de vous exposer à plusieurs angles à la fois.",
+     "Restez assez près pour aider un coéquipier sans encombrer la même ligne de vue."
+    ]
+   },
+   {
+    "h2": "Ce qu'il demande",
+    "p": [
+     "Un jeu de tir tactique de ce genre demande de la patience plus que des réflexes : la manche se perd sur une mauvaise position aussi souvent que sur une main lente.",
+     "C'est pourquoi le guide place les trajets de carte et les abris avant la visée dans ses conseils.",
+     "Qui apprend une carte à fond fera mieux que qui les traverse toutes."
+    ]
+   },
+   {
+    "h2": "Langue et écran",
+    "p": [
+     "Le site présente le jeu en anglais.",
+     "Il tourne dans un onglet, ce qui convient à un ordinateur avec clavier et souris, et des commandes tactiles existent pour téléphones et tablettes.",
+     "Aucun téléchargement n'est nécessaire ni dans un cas ni dans l'autre."
+    ]
+   },
+   {
+    "h2": "Conseils pour une première séance",
+    "p": [
+     "Jouez en Deathmatch jusqu'à ce que le déplacement et le rechargement deviennent automatiques, puis passez aux modes par manches.",
+     "Apprenez les trajets d'une carte avant d'en apprendre une deuxième.",
+     "En mode équipe, jouez l'objectif plutôt que la chasse aux éliminations, la manche étant ce qui compte."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui veut un jeu de tir tactique sans en installer un.",
+     "Cela convient à qui aime les objectifs d'équipe et une manche qui se perd par la position autant que par la visée.",
+     "Pas à qui cherche une campagne scénarisée ou un jeu solo."
+    ]
+   },
+   {
+    "h2": "D'où vient cette page",
+    "p": [
+     "Tout ici vient du site du jeu, qui porte la liste des modes, le guide, la référence des commandes et les détails de boutique et de contrats.",
+     "Aucune partie n'a été jouée pour écrire cette page, la description du jeu est donc le récit de la source et non notre expérience."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "What modes does it have?",
+    "Deathmatch, Casual, Arms Race and Retakes."
+   ],
+   [
+    "Is there a download?",
+    "No, it runs in a supported browser and loads its files there."
+   ],
+   [
+    "Which mode should a beginner pick?",
+    "The guide suggests Deathmatch first, for movement, aiming and weapon handling."
+   ],
+   [
+    "Can I play with friends?",
+    "Yes, the site mentions room invites for joining friends."
+   ],
+   [
+    "Do I need a keyboard?",
+    "A desktop uses keyboard and mouse, and a phone or tablet uses touch controls."
+   ],
+   [
+    "Is there an Arabic interface?",
+    "The site presents the game in English."
+   ]
+  ],
+  "fr": [
+   [
+    "Quels modes ?",
+    "Deathmatch, Casual, Arms Race et Retakes."
+   ],
+   [
+    "Faut-il télécharger ?",
+    "Non, il tourne dans un navigateur compatible et y charge ses fichiers."
+   ],
+   [
+    "Quel mode pour débuter ?",
+    "Le guide conseille le Deathmatch d'abord, pour le déplacement, la visée et les armes."
+   ],
+   [
+    "Peut-on jouer entre amis ?",
+    "Oui, le site mentionne des invitations de salle pour rejoindre des amis."
+   ],
+   [
+    "Faut-il un clavier ?",
+    "Un ordinateur utilise clavier et souris, un téléphone ou une tablette utilise le tactile."
+   ],
+   [
+    "Y a-t-il une interface arabe ?",
+    "Le site présente le jeu en anglais."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for retakesio. Facts from the game's own site (retakes.io home and how-to-play pages): free browser multiplayer tactical FPS, modes Retakes (round starts with bomb planted), Deathmatch (timed respawns), Casual (team bomb objectives), Arms Race (weapon progression), inventory and shop, contracts, room invites, keyboard/mouse default with a bindings reference, touch controls, no installation. Art checked: the site's social preview is the Retakes.io logo on a dark background, no people."
+}
