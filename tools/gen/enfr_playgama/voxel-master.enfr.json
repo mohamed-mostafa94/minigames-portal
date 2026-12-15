@@ -1,0 +1,248 @@
+{
+ "slug": "voxel-master",
+ "name": "Voxel Master",
+ "publisher": "Playgama",
+ "category": "Puzzle",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "Voxel Master is a 3D building puzzle: a model is shown to you and you rebuild it block by block, or build whatever you like in a free mode on grids of different sizes. Two modes, and an Arabic interface.",
+  "fr": "Voxel Master est un puzzle de construction 3D : on vous montre un modèle et vous le reconstruisez bloc par bloc, ou vous bâtissez ce que vous voulez en mode libre sur des grilles de tailles différentes. Deux modes, et une interface en arabe."
+ },
+ "controls": {
+  "en": [
+   "On a computer: the left button places or removes a block, dragging rotates the camera, the wheel zooms, and WASD moves the space in front of you",
+   "On a phone: a tap places a block, a swipe rotates and two fingers pinch to zoom",
+   "There is no timer and no opponent, so the pace is yours"
+  ],
+  "fr": [
+   "Sur ordinateur : le bouton gauche pose ou retire un bloc, le glissement fait tourner la caméra, la molette zoome et WASD déplace l'espace devant vous",
+   "Sur téléphone : un appui pose un bloc, un glissement fait tourner et deux doigts pincés zooment",
+   "Il n'y a ni minuteur ni adversaire, le rythme est le vôtre"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "Voxel Master: rebuild a model block by block, or build freely",
+   "description": "A 3D building puzzle: rebuild the shown model block by block with hints, or model freely on grids of different sizes and share what you made. Arabic menus."
+  },
+  "fr": {
+   "title": "Voxel Master : reconstruire un modèle bloc par bloc, ou bâtir librement",
+   "description": "Un puzzle de construction 3D : reconstruire le modèle affiché bloc par bloc avec des indices, ou modéliser librement sur des grilles de tailles variées."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What Voxel Master is",
+    "p": [
+     "A game that joins a puzzle and a builder: in the puzzle mode a 3D model is shown to you and you rebuild it, one block on top of another.",
+     "In the free mode you build what you like on grids of different sizes, with no fixed goal and no clock. The store data files it under puzzle, 3D and block games."
+    ]
+   },
+   {
+    "h2": "What building in blocks means",
+    "p": [
+     "Every shape here is made of small cubes and every cube sits in a cell of a grid.",
+     "So the work accumulates: a block cannot hang in the air without one under it, and the middle cannot be reshaped before what stands on it comes off. That makes the game closer to sculpture than to drawing, since you start at a base and go up."
+    ]
+   },
+   {
+    "h2": "The puzzle mode",
+    "p": [
+     "You see the shape that is wanted, then choose blocks and place them until the model matches.",
+     "The publisher mentions hundreds of levels of rising difficulty and hints that help when you are stuck. A hint is not cheating in this design: it is what stops a level from becoming a wall that closes the game on anyone who cannot see the solution."
+    ]
+   },
+   {
+    "h2": "What to do when you are stuck",
+    "p": [
+     "What stops a player most in this kind of game is a viewing angle: the block is there and he does not see it.",
+     "So the first thing to do when stuck is to turn the camera a full circle before asking for a hint, because many gaps are visible from the other side. If nothing appears, the hint places the next position for you instead of leaving you circling the same level."
+    ]
+   },
+   {
+    "h2": "The free mode",
+    "p": [
+     "The free mode is 3D modelling on a grid, at the size you choose.",
+     "You can save what you built and share it with friends, as the publisher describes it. That means the game is played twice: once to solve what was asked, and once to build what nobody asked for."
+    ]
+   },
+   {
+    "h2": "The controls on a computer",
+    "p": [
+     "The left button places or removes a block, dragging rotates the camera, the wheel zooms in and out, and WASD moves the space in front of you.",
+     "The controls are half the game here, since whoever does not turn the camera well sees half the model and puts blocks in the wrong place. There is no timer, so a mistake is corrected rather than punished."
+    ]
+   },
+   {
+    "h2": "The grid and its size",
+    "p": [
+     "The grids in the free mode come in different sizes, and the size sets what you can build: a small grid suits one object and a large one suits a scene.",
+     "The publisher gives no maximum size, so this page states none. The choice of size is the first decision in any free build, since whoever starts small finishes and whoever starts large may leave it half done."
+    ]
+   },
+   {
+    "h2": "The controls on a phone",
+    "p": [
+     "On a touch screen a tap places a block, a swipe rotates and a pinch with two fingers zooms.",
+     "The pinch is the part that needs practice, because too much zoom loses the screen and too little hides the detail of the model. The orientation is landscape only, so the screen is used on its side."
+    ]
+   },
+   {
+    "h2": "The Arabic interface",
+    "p": [
+     "Arabic (ar-EG) is among the sixteen languages the publisher announces, with English, French, German, Spanish, Portuguese, Russian, Turkish and others.",
+     "The menus and the instructions inside the game read in Arabic, not only this page, and that matters in a building puzzle, since a player who does not understand a hint stays standing in front of the level."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes a calm puzzle that is not measured by the speed of the hand, and anyone who wants a small building tool for what is in their head.",
+     "It does not suit someone who wants fighting, competition or a clock pressing on them, since the pace here belongs to the player."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We have not played Voxel Master. Everything here comes from the publisher's description, its control list and the store fields: the two modes, the hints, saving and sharing, the mouse and touch controls, and the languages.",
+     "We do not write that we built a model or shared one, and the exact number of levels is not in the record, so the page says hundreds as the publisher does."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Voxel Master",
+    "p": [
+     "Un jeu qui réunit un puzzle et un éditeur : en mode puzzle, un modèle 3D vous est montré et vous le reconstruisez, un bloc sur un autre.",
+     "En mode libre, vous bâtissez ce que vous voulez sur des grilles de tailles différentes, sans objectif fixe et sans horloge. La fiche du magasin le classe en puzzle, 3D et jeux de blocs."
+    ]
+   },
+   {
+    "h2": "Ce que bâtir en blocs veut dire",
+    "p": [
+     "Chaque forme ici est faite de petits cubes et chaque cube occupe une cellule d'une grille.",
+     "Le travail s'accumule donc : un bloc ne tient pas en l'air sans un autre dessous, et le milieu ne se remodèle pas avant que ce qui le surmonte soit retiré. Le jeu est ainsi plus proche de la sculpture que du dessin, car on part d'une base et on monte."
+    ]
+   },
+   {
+    "h2": "Le mode puzzle",
+    "p": [
+     "On voit la forme demandée, puis on choisit des blocs et on les place jusqu'à ce que le modèle corresponde.",
+     "L'éditeur mentionne des centaines de niveaux de difficulté croissante et des indices qui aident quand on bloque. L'indice n'est pas une triche dans ce dessin : c'est lui qui empêche un niveau de devenir un mur qui ferme le jeu à qui ne voit pas la solution."
+    ]
+   },
+   {
+    "h2": "Que faire quand on bloque",
+    "p": [
+     "Ce qui arrête le plus un joueur dans ce genre de jeu est un angle de vue : le bloc est là et il ne le voit pas.",
+     "La première chose à faire est donc de tourner la caméra sur un tour complet avant de demander un indice, car beaucoup de trous se voient de l'autre côté. Si rien n'apparaît, l'indice place la position suivante au lieu de laisser tourner dans le même niveau."
+    ]
+   },
+   {
+    "h2": "Le mode libre",
+    "p": [
+     "Le mode libre est de la modélisation 3D sur grille, à la taille que vous choisissez.",
+     "Vous pouvez enregistrer ce que vous avez bâti et le partager avec des amis. Le jeu se joue donc deux fois : une fois pour résoudre ce qui est demandé, une fois pour bâtir ce que personne n'a demandé."
+    ]
+   },
+   {
+    "h2": "Les commandes sur ordinateur",
+    "p": [
+     "Le bouton gauche pose ou retire un bloc, le glissement fait tourner la caméra, la molette zoome et WASD déplace l'espace devant vous.",
+     "Les commandes font la moitié du jeu ici, car qui ne tourne pas bien la caméra ne voit que la moitié du modèle et pose ses blocs au mauvais endroit. Sans minuteur, une erreur se corrige au lieu de se payer."
+    ]
+   },
+   {
+    "h2": "La grille et sa taille",
+    "p": [
+     "Les grilles du mode libre ont des tailles différentes, et la taille fixe ce que l'on peut bâtir : une petite grille convient à un objet, une grande à une scène.",
+     "L'éditeur ne donne aucune taille maximale. Le choix de la taille est la première décision de toute construction libre, car qui commence petit finit et qui commence grand laisse parfois à moitié."
+    ]
+   },
+   {
+    "h2": "Les commandes sur téléphone",
+    "p": [
+     "Sur un écran tactile, un appui pose un bloc, un glissement fait tourner et un pincement à deux doigts zoome.",
+     "Le pincement est la partie qui demande de l'habitude, car trop de zoom perd l'écran et trop peu cache le détail du modèle. L'orientation est horizontale uniquement, l'écran s'utilise donc sur le côté."
+    ]
+   },
+   {
+    "h2": "L'interface en arabe",
+    "p": [
+     "L'arabe (ar-EG) fait partie des seize langues annoncées par l'éditeur, avec l'anglais, le français, l'allemand, l'espagnol, le portugais, le russe et le turc.",
+     "Les menus et les consignes du jeu se lisent en arabe, et pas seulement cette page, ce qui compte dans un puzzle de construction, car qui ne comprend pas un indice reste devant le niveau."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "À qui aime un puzzle calme qui ne se mesure pas à la vitesse de la main, et à qui veut un petit outil de construction pour ce qu'il a en tête.",
+     "Pas à qui cherche du combat, de la compétition ou une horloge sur le dos, car le rythme appartient ici au joueur."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Voxel Master. Tout ici vient de la description de l'éditeur, de sa liste de commandes et des champs du magasin : les deux modes, les indices, l'enregistrement et le partage, les commandes à la souris et au doigt, et les langues.",
+     "Nous n'écrivons pas que nous avons bâti un modèle ni partagé un, et le nombre exact de niveaux n'est pas dans la fiche, donc la page dit des centaines comme l'éditeur."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How many modes are there?",
+    "Two: a puzzle mode with hundreds of levels and a free mode for building."
+   ],
+   [
+    "Are there hints?",
+    "Yes, the publisher mentions hints that help you solve the model."
+   ],
+   [
+    "Can I keep what I build?",
+    "Yes, the publisher says you save your builds and share them with friends."
+   ],
+   [
+    "Is the interface translated?",
+    "Yes. The game's own menus are in Arabic, one of sixteen languages it lists."
+   ],
+   [
+    "Does Voxel Master run on a phone?",
+    "Yes, tapping to place, swiping to rotate and pinching to zoom, in landscape."
+   ],
+   [
+    "Are there in-game purchases?",
+    "No, the publisher lists no in-game purchases for this game."
+   ]
+  ],
+  "fr": [
+   [
+    "Combien de modes compte le jeu ?",
+    "Deux : un mode puzzle de plusieurs centaines de niveaux et un mode libre pour bâtir."
+   ],
+   [
+    "Y a-t-il des indices ?",
+    "Oui, l'éditeur mentionne des indices qui aident à résoudre le modèle."
+   ],
+   [
+    "Peut-on garder ses constructions ?",
+    "Oui, l'éditeur indique que vos constructions s'enregistrent et se partagent avec des amis."
+   ],
+   [
+    "Les menus du jeu sont-ils traduits ?",
+    "Oui, les menus du jeu sont en arabe, une des seize langues annoncées."
+   ],
+   [
+    "Le jeu tourne-t-il sur téléphone ?",
+    "Oui, avec appui, glissement et pincement, et l'orientation est horizontale."
+   ],
+   [
+    "Faut-il payer quelque chose ?",
+    "Non, l'éditeur annonce un jeu sans achat intégré."
+   ]
+  ]
+ },
+ "notes": "EN and FR block for voxel-master. Facts mirror the Arabic block at tools/gen/ar_playgama/voxel-master.ar.json exactly, which comes from the Playgama catalogue record: 3D puzzle and builder, puzzle mode with hundreds of levels of rising difficulty where you rebuild a shown model block by block with hints, free mode for 3D modelling on grids of different sizes with saving and sharing, PC controls left button place/remove, drag rotate, wheel zoom, WASD pan; mobile tap place, swipe rotate, pinch zoom, 16 languages incl ar-EG with an Arabic interface, landscape only, no in-game purchases, Android/iOS/Desktop. No maximum grid size and no exact level count in the record. Not played by us; the article says so."
+}
