@@ -115,7 +115,7 @@
     "h2": "La forme d'une journée",
     "p": [
      "La journée commence à dix heures du matin à votre base, et sa première tâche est de régler l'angle de l'antenne : plus l'angle est précis, plus la mémoire obtenue à l'export est grande.",
-     "On entre ensuite dans le laboratoire, on trouve un nœud d'export de mémoire nommé M3N et on active la première étape. Le nœud travaille de deux à cinq minutes selon les conditions, et pendant ce temps on explore, on ramasse et on évite les créatures hostiles. Quand la barre de mémoire est pleine, on rentre à la base activer une fonction du noyau de contrôle, puis il faut la remplir de nouveau avec une exigence plus haute."
+     "On entre ensuite dans le laboratoire, on trouve un nœud d'export de mémoire nommé M3N et on active la première étape. Le nœud travaille de deux à cinq minutes selon les conditions, et pendant ce temps on explore, on ramasse et on évite les créatures hostiles. Quand la barre est pleine, on rentre activer une fonction du noyau de contrôle, puis il faut la remplir de nouveau avec une exigence plus haute."
     ]
    },
    {
@@ -156,7 +156,7 @@
    {
     "h2": "Conseils, et ce que nous n'avons pas joué",
     "p": [
-     "Réglez l'antenne avec soin avant de descendre : la différence de précision se voit des heures plus tard dans la mémoire obtenue. Ne portez pas ce dont vous n'avez pas besoin, un objet lâché restant sur place mais le temps passé à revenir le chercher ne revenant pas. Commencez à rentrer à la sirène de onze heures et non à minuit, le chemin de sortie d'un site généré pouvant être plus long qu'on ne le croit.",
+     "Réglez l'antenne avec soin avant de descendre : la différence de précision se voit des heures plus tard. Ne portez pas ce dont vous n'avez pas besoin, le temps passé à revenir chercher un objet ne revenant pas. Commencez à rentrer à la sirène de onze heures et non à minuit, la sortie d'un site généré pouvant être plus longue qu'on ne le croit.",
      "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin : la boucle de la journée, l'antenne, le nœud M3N et sa durée, la seconde étape, minuit et sa sanction, la sirène, les montants en N-Neutrons, et les deux langues. Nous n'écrivons pas que nous avons essayé l'export, le réglage ou l'évasion avant minuit, ni qu'une touche a fonctionné."
     ]
    }
