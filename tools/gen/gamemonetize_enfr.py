@@ -30,7 +30,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 FEED = ROOT / "tools" / "gen" / "gamemonetize_feed.json"
-REGISTRY = ROOT / "games-registry.json"
+REGISTRY = ROOT / "registry.json"
 OUT = ROOT / "tools" / "gen" / "enfr_playgama"
 AR = ROOT / "tools" / "gen" / "ar_playgama"
 KEYS = ["slug", "name", "publisher", "category", "platform", "lede", "controls",

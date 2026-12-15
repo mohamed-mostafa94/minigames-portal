@@ -688,6 +688,18 @@
    "result": "plays",
    "where": "site player",
    "evidence": "Site player: the site's own Play now gate, then the game's own loading screen PREPARING GRAPHICS (77% on the first try), then the game itself. What the screen showed: a third-person soldier in helmet and body armour standing in a city plaza with trees, lamp posts and a green skip, a live HUD with health 100, a stamina bar at 40%, money 100 and pistol ammunition 17/102, and the game's own tutorial overlay on step 1 of 9: TRAINING 1/9 - MOVE, 'Move with W A S D and look with the mouse. Walk a little.' with a 0/10 m counter, plus 'Skip step (N)'. The overlay sat over the running game, not over a loader. The movement keys themselves were not driven from this browser (the browser tool sends named keys only, and W A S D are not among them), so reaction to WASD rests on the page's own gameplay capture, which shows a run in progress with the extraction timer at 2:52, an enemy in the plaza and the rifle's ammunition counter (asset /assets/play/cold-iron-last-extraction-play-v1.webp, served 200)."
+  },
+  "idle-game-dev-simulator": {
+   "date": "2026-12-15",
+   "result": "no-input",
+   "where": "publisher embed (playgama.com/export/game/idle-game-dev-simulator), cloud browser, desktop",
+   "preroll": {
+    "placement": "before-game",
+    "ad_name": "The Children's Place - All Stores Closing",
+    "closed": true,
+    "note": "Playgama's own Let's Play! gate, then a pre-roll closed with Close Ad; the game then rendered its WELCOME BACK modal."
+   },
+   "evidence": "The Playgama page served its Let's Play! gate, a pre-roll ad closed with Close Ad, and the game then rendered its WELCOME BACK modal over the studio. The modal never moved: a real click on CONTINUE, a click on the studio behind it, Tab then Enter, and pointer/mouse events dispatched inside the game frame all left it unchanged. The game's own counters are frozen too - money read $1.5K with +50/sec and did not change across about 40 seconds, and the same reading repeated on a second, freshly loaded session. requestAnimationFrame runs at 16-40 ms and the page is visible and focused, so the frame loop is alive while the game state is not: the game is frozen at the provider, not a modal that ignores input. Opening the game's own URL without the Playgama wrapper stops on the Bridge/Playgama splash."
   }
  },
  "batch_notes": [

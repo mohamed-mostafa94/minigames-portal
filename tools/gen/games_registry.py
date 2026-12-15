@@ -27,7 +27,7 @@ import sys
 import time
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-REG = ROOT / "games-registry.json"
+REG = ROOT / "registry.json"
 CANDS = ROOT / "tools" / "gen" / "candidate_games.json"
 CATS = ("puzzle", "arcade", "action", "sports", "shooting", "racing", "strategy", "two-player")
 ASSIGN_HOURS = 6
@@ -56,12 +56,12 @@ def _held(slug):
 
 
 def _prior():
-    """The statuses a person set, read from both files.
+    """The statuses a person set, read from the one registry file.
 
-    games-registry.json is the generated file, but registry.json is the copy people read and
-    edit on the site. A rebuild used to read only the first one, so a status set in the second
-    (removed, rejected) was silently lost and the game went back to published. A status a
-    person set wins whichever file carries it.
+    registry.json is the only registry (Main, 15 Dec 2026 22:31). There used to be a second
+    file, games-registry.json, generated here and copied over registry.json after every rebuild;
+    it carried 649 rows against the live 714, so a rebuild silently deleted the 65 rows the
+    reconcile had added. The copy is gone and this script reads and writes the one file.
     """
     prior = {g["slug"]: g for g in (load(REG, {"games": []}).get("games") or [])}
     for g in (load(ROOT / "registry.json", {"games": []}).get("games") or []):
@@ -208,6 +208,19 @@ def main():
             "source": c.get("source") or "gamemonetize",
         }
 
+    # A row that is in the registry but in none of the sources above is kept as it stands.
+    # A rebuild means "refresh from the source", not "delete what I do not know": a row leaves
+    # the registry by a decision, with a reason written on it, never as a side effect (Main,
+    # 15 Dec 2026 22:32). The row is marked orphan so the report can name it.
+    orphans = 0
+    for slug, old_row in prior.items():
+        if slug in games:
+            continue
+        rec = dict(old_row)
+        rec["orphan"] = True
+        games[slug] = rec
+        orphans += 1
+
     counts = {}
     by_cat = {}
     for g in games.values():
@@ -227,11 +240,10 @@ def main():
             "counts": counts,
             "games": sorted(games.values(), key=lambda g: (g["status"], g["slug"])),
         }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        # the tester, the reviewer and any writer read it from the site, not from the repo
-        (ROOT / "registry.json").write_text(REG.read_text(encoding="utf-8"), encoding="utf-8")
 
     live_no_record = sorted(s for s, g in games.items()
                             if g["status"] == "published" and (plays.get(s) or {}).get("result") != "plays")
+    print("orphan rows kept (in the registry, in no source): %d" % orphans)
     print("published with no play-test record: %d" % len(live_no_record))
     print("registry: %d games | %s" % (len(games), counts))
     print("categories in use: %s" % ", ".join(CATS))
