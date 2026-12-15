@@ -16,19 +16,39 @@
   "120": "/assets/icons/v2/emberwing-skies-of-the-undead-120.webp"
  },
  "lede": {
-  "ar": "Emberwing: Skies of the Undead لعبة تحليق وقتال على ظهر تنّين عنصري، تستعيد خمس سماوات من الموتى الأحياء. تختار واحدًا من أربعة تنانين، وتحرق الأبراج والأسراب، وتواجه خمسة زعماء في حملة ثلاثية الأبعاد. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب."
+  "ar": "Emberwing: Skies of the Undead لعبة تحليق وقتال على ظهر تنّين عنصري، تستعيد خمس سماوات من الموتى الأحياء. تختار واحدًا من أربعة تنانين، وتحرق الأبراج والأسراب، وتواجه خمسة زعماء في حملة ثلاثية الأبعاد. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
+  "en": "Emberwing: Skies of the Undead is a 3D dragon shooter. You ride an elemental dragon, burn the necro spires and the hordes below them, and take back five skies from the undead, one chapter and one boss at a time.",
+  "fr": "Emberwing: Skies of the Undead est un jeu de tir 3D sur un dragon. Vous chevauchez un dragon élémentaire, vous brûlez les flèches nécrotiques et les hordes en dessous, et vous reprenez cinq ciels aux morts vivants, chapitre après chapitre et boss après boss."
  },
  "controls": {
   "ar": [
    "على الحاسوب: حرّك الماوس للتوجيه والتصويب، واضغط الزر الأيسر باستمرار للنفَس، والأيمن لـStrike، وR لـBurst، وF للضربة المشحونة، وW أو Shift للتسريع، وS للفرملة، وQ وE للانقلاب جانبًا للخروج من الهجمات، وP للإيقاف، وM لكتم الصوت",
    "على الهاتف واللوح: اسحب على الجانب الأيسر للتوجيه، والنفَس ينطلق وحده نحو الأهداف المقفولة، والأزرار على الشاشة لـStrike وBurst وSuper وRoll وBoost",
    "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "Computer: the mouse steers and aims, hold the left button to breathe, the right button for Strike, R for Burst, F for the charged super, W or Shift to boost, S to brake, Q and E to roll out of attacks",
+   "Phone or tablet: drag on the left side to steer, and the breath fires by itself at locked targets, with on screen buttons for Strike, Burst, Super, Roll and Boost",
+   "The publisher points a new player at First Flight first, a short guided tutorial"
+  ],
+  "fr": [
+   "Ordinateur : la souris dirige et vise, maintenir le clic gauche fait respirer le dragon, le clic droit déclenche Strike, R lance Burst, F le super chargé, W ou Maj fait accélérer, S freine, Q et E roulent pour esquiver",
+   "Téléphone ou tablette : on glisse à gauche pour diriger, le souffle part tout seul sur les cibles verrouillées, et des boutons à l'écran gèrent Strike, Burst, Super, Roll et Boost",
+   "L'éditeur conseille de commencer par First Flight, un court tutoriel guidé"
   ]
  },
  "meta": {
   "ar": {
    "title": "Emberwing: تحليق على تنّين لاستعادة خمس سماوات",
    "description": "لعبة قتال على ظهر تنّين عنصري: أربعة تنانين، وأبراج تحرقها، وخمسة زعماء في حملة ثلاثية الأبعاد، وأطوار Skyfall وContracts وBoss Rush. تدعم العربية وتُفتح في المتصفح."
+  },
+  "en": {
+   "title": "Emberwing: four dragons, five skies and five bosses | Box Games",
+   "description": "A 3D dragon shooter: pick one of four dragons, burn the necro spires and the hordes, and face five bosses across a campaign, then Skyfall, Contracts and Boss Rush."
+  },
+  "fr": {
+   "title": "Emberwing : quatre dragons, cinq ciels et cinq boss | Box Games",
+   "description": "Un jeu de tir 3D sur dragon : choisissez l'un des quatre dragons, brûlez les flèches nécrotiques et les hordes, et affrontez cinq boss, puis Skyfall, Contracts et Boss Rush."
   }
  },
  "article": {
@@ -56,6 +76,15 @@
     ]
    },
    {
+    "h2": "القدرات الأربع",
+    "p": [
+     "النفَس هو الأساس: على الحاسوب تستمر ضاغطًا على الزر الأيسر فينطلق ما دمت ضاغطًا، وعلى الهاتف ينطلق وحده نحو ما يُقفل عليه.",
+     "وStrike هجمة من مسافة أقرب، وBurst انفجار حولك، والضربة المشحونة تحتاج شحنًا أولًا ثم تُطلق بـF، فيصير للقتال إيقاع: نفَس مستمر، وهجمات عند الاقتراب، وانفجار عند الازدحام، وضربة كبيرة عند الحاجة.",
+     "وW أو Shift للتسريع وS للفرملة، فالمسافة سلاح أيضًا: تقترب لتهجم وتبتعد لتنجو.",
+     "وتكتسب مع التقدّم حركات جديدة، فما تعرفه في الفصل الأول أقل مما تعرفه في الأخير."
+    ]
+   },
+   {
     "h2": "التحكم على الحاسوب والهاتف",
     "p": [
      "على الحاسوب يقود الماوس التوجيه والتصويب معًا، والزر الأيسر يطلق النفَس ما دمت ضاغطًا عليه، والزر الأيمن لـStrike، وR لـBurst، وF للضربة المشحونة، وW أو Shift للتسريع، وS للفرملة.",
@@ -74,7 +103,8 @@
     "h2": "الرسوم والتصميم",
     "p": [
      "الناشر يذكر بصراحة أن التنانين والوحوش والمشاهد نماذج ثلاثية الأبعاد صُنعت بأدوات توليد بالذكاء الاصطناعي، وأن اللعبة نفسها بُنيت وضُبطت يدويًا.",
-     "وهذه معلومة تستحق الذكر لمن يهمّه كيف تُصنع الألعاب، ولا تغيّر حكمًا على اللعب نفسه."
+     "وهذه معلومة تستحق الذكر لمن يهمّه كيف تُصنع الألعاب، ولا تغيّر حكمًا على اللعب نفسه.",
+     "فطور Skyfall يختبر صمودك، وContracts عقود بمهام محددة، وBoss Rush سلسلة زعماء واحدًا بعد آخر، وDaily Flight محاولة يومية."
     ]
    },
    {
@@ -97,6 +127,122 @@
     "p": [
      "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: التنانين الأربعة، والفصول الخمسة والزعماء الخمسة، والأطوار الأربعة، واللغات الاثنتين والعشرين.",
      "ولا نكتب أننا جرّبنا النفَس أو الضربة المشحونة أو الانقلاب، ولا أن أي زر من القائمة عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Emberwing is",
+    "p": [
+     "A 3D action game about riding a dragon, published in the Playgama catalogue. You take back five skies from the undead, and the publisher describes the shape of it in one line: pick one of four dragons, burn down necro spires and huge zombie hordes, and face five bosses across a full 3D campaign.",
+     "Four dragons is a choice you make before the campaign starts, and the publisher does not say whether you can change it later. So treat it as the first decision the game asks for, and pick the one you want to fly."
+    ]
+   },
+   {
+    "h2": "A chapter, from the spires to the boss",
+    "p": [
+     "Each chapter has the same three steps in the same order. Destroy the necro spires. Slay the horde. Then defeat the chapter's boss.",
+     "The order matters, because the spires come first and the boss last. Nothing in the record says what the spires do while they stand, so this page does not invent a reason. What it does say is that they are the target you are given first, and that the boss waits until they are gone."
+    ]
+   },
+   {
+    "h2": "Four moves and a charged super",
+    "p": [
+     "The combat set is short and named: breath, Strike, Burst, and a charged super. Breath is the continuous one, since the publisher describes holding the left button to breathe. Strike, Burst and the super are the three buttons you press.",
+     "Along the campaign you earn new moves, relics and cosmetics. The publisher separates the three, which suggests the moves change what you can do, the relics change how well you do it, and the cosmetics change how the dragon looks."
+    ]
+   },
+   {
+    "h2": "The keys on a computer",
+    "p": [
+     "The mouse does two jobs: it steers the dragon and it aims. Hold the left button to breathe, press the right button for Strike, R for Burst, F for the charged super.",
+     "Flight has its own keys. W or Shift boosts, S brakes, and Q and E roll you out of an attack. P pauses and M mutes. That is the whole desktop list as the publisher gives it, with nothing left out and nothing added."
+    ]
+   },
+   {
+    "h2": "On a phone it plays differently",
+    "p": [
+     "On a phone or tablet you drag on the left side of the screen to steer, and the breath fires by itself at locked targets. That removes the aiming problem from the touch screen, but it also means the breath is doing the choosing.",
+     "Strike, Burst, Super, Roll and Boost each get an on screen button. The publisher also points a new player at First Flight, a short guided tutorial, which is the sensible place to learn five buttons and two kinds of movement."
+    ]
+   },
+   {
+    "h2": "Four ways to keep flying",
+    "p": [
+     "After the campaign the publisher lists four modes: Skyfall survival, Contracts, Boss Rush and the Daily Flight. The names say most of it. Skyfall is survival, Boss Rush is the bosses again, and the Daily Flight is the one that repeats on a schedule.",
+     "Contracts is the one the record leaves unexplained, so this page leaves it unexplained too. It is a named mode, and that is all we know about it."
+    ]
+   },
+   {
+    "h2": "How the game was made, in the publisher's words",
+    "p": [
+     "The publisher states it plainly: the dragons, monsters and scenery are 3D models made with AI generation tools, and the game itself was built and tuned by hand.",
+     "That is worth passing on rather than leaving out. It tells you what to expect from the look of the thing and where the work went, and it is the publisher's own sentence, not our guess at it."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "Everything above comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No round has been played for this page, so nothing here describes a chapter we flew.",
+     "The record says nothing about loading time or about what appears before the first screen, and this page makes no claim about either. It lists 22 languages, both orientations, Android, iOS and desktop, and no in-game purchases."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Emberwing",
+    "p": [
+     "Un jeu d'action 3D où l'on chevauche un dragon, publié dans le catalogue Playgama. Vous reprenez cinq ciels aux morts vivants, et l'éditeur en donne la forme en une phrase : choisir l'un des quatre dragons, brûler les flèches nécrotiques et d'énormes hordes de zombies, et affronter cinq boss dans une campagne 3D complète.",
+     "Les quatre dragons forment un choix fait avant la campagne, et l'éditeur ne dit pas si l'on peut en changer ensuite. C'est donc la première décision que le jeu demande, et il faut prendre celui qu'on a envie de piloter."
+    ]
+   },
+   {
+    "h2": "Un chapitre, des flèches au boss",
+    "p": [
+     "Chaque chapitre suit les mêmes trois étapes dans le même ordre. Détruire les flèches nécrotiques. Éliminer la horde. Puis battre le boss du chapitre.",
+     "L'ordre compte, puisque les flèches viennent d'abord et le boss en dernier. La fiche ne dit pas ce que font les flèches tant qu'elles tiennent, donc cette page n'invente pas de raison. Elle dit seulement qu'elles sont la première cible donnée, et que le boss attend qu'elles soient tombées."
+    ]
+   },
+   {
+    "h2": "Quatre gestes et un super chargé",
+    "p": [
+     "Le jeu de combat est court et nommé : le souffle, Strike, Burst et un super chargé. Le souffle est le geste continu, puisque l'éditeur décrit le maintien du clic gauche pour respirer. Strike, Burst et le super sont les trois boutons que l'on presse.",
+     "Au fil de la campagne, on gagne de nouveaux mouvements, des reliques et des cosmétiques. L'éditeur sépare les trois, ce qui suggère que les mouvements changent ce que l'on peut faire, les reliques la façon de le faire, et les cosmétiques l'apparence du dragon."
+    ]
+   },
+   {
+    "h2": "Les touches sur ordinateur",
+    "p": [
+     "La souris fait deux métiers : elle dirige le dragon et elle vise. On maintient le clic gauche pour respirer, le clic droit déclenche Strike, R lance Burst, F libère le super chargé.",
+     "Le vol a ses propres touches. W ou Maj fait accélérer, S freine, et Q et E font rouler le dragon pour esquiver une attaque. P met en pause et M coupe le son. C'est la liste complète de l'éditeur, sans rien omettre et sans rien ajouter."
+    ]
+   },
+   {
+    "h2": "Sur téléphone, le jeu change de forme",
+    "p": [
+     "Sur téléphone ou tablette, on glisse à gauche de l'écran pour diriger, et le souffle part tout seul sur les cibles verrouillées. Cela règle le problème de la visée au doigt, mais cela veut aussi dire que c'est le souffle qui choisit.",
+     "Strike, Burst, Super, Roll et Boost ont chacun un bouton à l'écran. L'éditeur conseille aussi de commencer par First Flight, un court tutoriel guidé, ce qui est l'endroit sensé pour apprendre cinq boutons et deux façons de se déplacer."
+    ]
+   },
+   {
+    "h2": "Quatre façons de continuer à voler",
+    "p": [
+     "Après la campagne, l'éditeur liste quatre modes : Skyfall survival, Contracts, Boss Rush et le Daily Flight. Les noms disent presque tout. Skyfall est de la survie, Boss Rush reprend les boss, et le Daily Flight est celui qui revient régulièrement.",
+     "Contracts est celui que la fiche laisse sans explication, donc cette page le laisse sans explication aussi. C'est un mode nommé, et c'est tout ce que nous savons."
+    ]
+   },
+   {
+    "h2": "Comment le jeu a été fait, selon l'éditeur",
+    "p": [
+     "L'éditeur le dit clairement : les dragons, les monstres et les décors sont des modèles 3D réalisés avec des outils de génération par IA, et le jeu lui même a été construit et réglé à la main.",
+     "Cela mérite d'être rapporté plutôt que passé sous silence. Cela dit à quoi s'attendre du point de vue graphique et où le travail a été mis, et c'est la phrase de l'éditeur, pas notre supposition."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit un chapitre que nous aurions survolé.",
+     "La fiche ne dit rien sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Elle annonce 22 langues, les deux orientations, Android, iOS et ordinateur, et aucun achat intégré."
     ]
    }
   ]
@@ -127,13 +273,63 @@
     "هل تعمل على الهاتف؟",
     "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، مع تحكم باللمس وأزرار على الشاشة."
    ]
+  ],
+  "en": [
+   [
+    "What kind of game is Emberwing?",
+    "A 3D action game about riding an elemental dragon and taking back five skies from the undead."
+   ],
+   [
+    "How many dragons can I pick from?",
+    "Four, chosen before the campaign starts."
+   ],
+   [
+    "What do I do in a chapter?",
+    "Destroy the necro spires, slay the horde, then defeat the chapter's boss."
+   ],
+   [
+    "What are the attacks?",
+    "Breath, Strike, Burst and a charged super."
+   ],
+   [
+    "What is there after the campaign?",
+    "Skyfall survival, Contracts, Boss Rush and the Daily Flight."
+   ],
+   [
+    "Which languages does it support?",
+    "22, including English, Arabic and French."
+   ]
+  ],
+  "fr": [
+   [
+    "Quel genre de jeu est Emberwing ?",
+    "Un jeu d'action 3D où l'on chevauche un dragon élémentaire pour reprendre cinq ciels aux morts vivants."
+   ],
+   [
+    "Combien de dragons peut-on choisir ?",
+    "Quatre, choisis avant le début de la campagne."
+   ],
+   [
+    "Que fait-on dans un chapitre ?",
+    "Détruire les flèches nécrotiques, éliminer la horde, puis battre le boss du chapitre."
+   ],
+   [
+    "Quelles sont les attaques ?",
+    "Le souffle, Strike, Burst et un super chargé."
+   ],
+   [
+    "Que trouve-t-on après la campagne ?",
+    "Skyfall survival, Contracts, Boss Rush et le Daily Flight."
+   ],
+   [
+    "Quelles langues sont prises en charge ?",
+    "22, dont le français, l'anglais et l'arabe."
+   ]
   ]
  },
  "languages": [
-  "ar"
- ],
- "pending_languages": [
   "en",
+  "ar",
   "fr"
  ]
 }

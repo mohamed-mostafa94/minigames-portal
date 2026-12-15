@@ -1,0 +1,343 @@
+{
+ "slug": "1-zombie-survival",
+ "name": "+1 Zombie Survival",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "Action",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/1-zombie-survival?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/1-zombie-survival-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/1-zombie-survival-240.webp",
+  "120": "/assets/icons/v2/1-zombie-survival-120.webp"
+ },
+ "lede": {
+  "ar": "‎+1 Zombie Survival لعبة تصويب من منظور الشخص الأول بزومبي وأسلوب مكعّبات: قوتك تزيد نقطة كل ثانية، فكل رصاصة تصير أقوى مع الوقت. تعيش 10 ليال في كل واحدة من 5 بلدات، وتحصّن الغرف وتزرع الأفخاخ وتفتح ثغرات في الجدران. تدعم العربية، وتُفتح في المتصفح على الهاتف والحاسوب.",
+  "en": "+1 Zombie Survival is a blocky first person zombie shooter where your power goes up by one point every second. You hold a room, board the windows, and survive ten nights in each of five towns, from Sunny Suburbs to Neon Lab.",
+  "fr": "+1 Zombie Survival est un jeu de tir à la première personne en blocs où votre puissance augmente d'un point chaque seconde. Vous tenez une pièce, barricadez les ouvertures et survivez à dix nuits dans chacune des cinq villes, de Sunny Suburbs à Neon Lab."
+ },
+ "controls": {
+  "ar": [
+   "على الحاسوب: WASD للحركة، والماوس للنظر، والزر الأيسر للتصويب بالسلاح، والأيمن للتسديد، وSpace للقفز، وShift للعدو، وR لإعادة التلقيم، و1 إلى 0 أو عجلة الماوس أو شريط الأسلحة لتغيير السلاح، وB أو زر المطرقة للمخطط، وE لفتح باب أو إغلاقه وللركوب والنزول من السيارة، وF للإصلاح، وU للترقية، وG لبدء الليل، وEsc للإيقاف",
+   "على الهاتف: عصا يسرى للحركة، والسحب على اليمين للنظر، وزر إطلاق للنار، ونقرة على السلاح في الشريط، والمطرقة للمخطط، وأزرار DRIVE وGET OUT عند السيارة، وأزرار تحت التصويب للفتح والإصلاح والترقية",
+   "قائمة الناشر، لم نجرّب هذه المفاتيح"
+  ],
+  "en": [
+   "Computer: WASD to move, the mouse to look, left click to shoot, right click to aim, Space to jump, Shift to sprint, R to reload",
+   "Computer: 1 to 0 or the mouse wheel switches weapons, B or the hammer button opens the blueprint, E opens a door or gets you in and out of a car, F repairs, U upgrades, G starts the night, Esc pauses",
+   "Phone: a stick on the left to move, a drag on the right to look, a fire button, the weapon bar, the hammer for the blueprint, and DRIVE or GET OUT beside a car"
+  ],
+  "fr": [
+   "Ordinateur : WASD pour se déplacer, la souris pour regarder, clic gauche pour tirer, clic droit pour viser, Espace pour sauter, Maj pour sprinter, R pour recharger",
+   "Ordinateur : les touches 1 à 0 ou la molette changent d'arme, B ou le bouton marteau ouvre le plan de construction, E ouvre une porte ou fait monter et descendre de voiture, F répare, U améliore, G lance la nuit, Échap met en pause",
+   "Téléphone : un stick à gauche pour se déplacer, un glissement à droite pour regarder, un bouton de tir, la barre d'armes, le marteau pour le plan, et DRIVE ou GET OUT à côté d'une voiture"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "‎+1 Zombie Survival: قوتك تزيد كل ثانية في 5 بلدات",
+   "description": "لعبة تصويب من منظور الشخص الأول بزومبي مكعّبين: قوة +1 كل ثانية، و10 ليال في كل واحدة من 5 بلدات، وتحصين الغرف والأفخاخ والسيارات. تدعم العربية وتُفتح في المتصفح."
+  },
+  "en": {
+   "title": "+1 Zombie Survival: one more point of power every second | Box Games",
+   "description": "A blocky first person zombie shooter: your power rises by one every second, and you survive ten nights in each of five towns. Cars, traps, doors and eleven weapons."
+  },
+  "fr": {
+   "title": "+1 Zombie Survival : un point de puissance de plus chaque seconde | Box Games",
+   "description": "Un jeu de tir à la première personne en blocs : la puissance monte d'un point chaque seconde, et il faut survivre à dix nuits dans chacune des cinq villes. Voitures, pièges, portes et onze armes."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي ‎+1 Zombie Survival",
+    "p": [
+     "‎+1 Zombie Survival لعبة تصويب من منظور الشخص الأول، بزومبي وأسلوب رسوم مكعّب. الفكرة التي تسميها اللعبة في عنوانها هي أن قوتك تزيد نقطة واحدة كل ثانية، فكل ثانية تصمد فيها تجعل رصاصك أقوى، والانتظار في مكان آمن ليس خسارة وقت بل استثمار في القوة.",
+     "وتصنّفها بيانات المتجر ضمن أكشن وتصويب من منظور الشخص الأول وبقاء وزومبي، وضمن ألعاب ثلاثية الأبعاد، وأيضًا ضمن ألعاب البقاء أمام الحشود وألعاب البناء."
+    ]
+   },
+   {
+    "h2": "كيف تُلعب",
+    "p": [
+     "تبدأ كل ليلة بنفسك: الزومبي يأتون من كل الشوارع، والليلة تنتهي حين تخلو من الحشد. وقوتك ترتفع نقطة كل ثانية فتصير كل طلقة أقوى، والهدف أن تعيش كل ليلة حتى آخرها.",
+     "وتبدأ اللعبة بساحة تدريب تعلّمك كل شيء بالتطبيق لا بالشرح: تتحرك وتطلق وتفتح الأبواب وتبني. ثم تنتقل إلى البلدات، وفي كل بلدة 10 ليال."
+    ]
+   },
+   {
+    "h2": "التحصين والبناء",
+    "p": [
+     "كل بيت وكل متجر وكل مركز تجاري فيه غرف مؤثثة من الداخل، وهذا هو الفرق الكبير: تستطيع أن تتحصّن في غرفة، وتضع بابًا في الفتحة، وتزرع الأفخاخ، وتكسر الجدران بالفأس لتصنع ثغرات تطلق منها النار.",
+     "فالميدان ليس خريطة مفتوحة فقط، بل مبانٍ تدخلها وتعدّلها. والاختيار بين البقاء في غرفة محصّنة والخروج إلى الشارع هو جوهر كل ليلة."
+    ]
+   },
+   {
+    "h2": "السيارات والزعماء",
+    "p": [
+     "تقفز في السيارات الواقفة وترتطم بالحشد بها، وهذا أسرع ما يقطع حشدًا كاملًا في الشارع. لكن القاعدة واضحة: لا ترتطم بالزعيم بسيارة.",
+     "والزعماء طبقة أخرى من اللعب، تقاتلهم بالأسلحة لا بالسيارة، ولكل منهم ليلته."
+    ]
+   },
+   {
+    "h2": "الترقيات وإعادة الولادة",
+    "p": [
+     "تفتح اللعبة 11 سلاحًا، وآخرها مدفع ثقب أسود. وتصرف ما تجمعه على الترقيات، وبعد أن تتغلب على الزعماء تستطيع إعادة الولادة لتحصل على مضاعفات دائمة تبقى معك في الجولات التالية.",
+     "فهناك تقدم داخل الليلة، وتقدم دائم بين الجولات، وهذا ما يجعل الخسارة ليست نهاية الطريق."
+    ]
+   },
+   {
+    "h2": "البلدان",
+    "p": [
+     "في اللعبة 5 بلدات كبيرة، وفي كل بلدة 10 ليال، أي 50 ليلة في المسار الأساسي. وتبدأ من Sunny Suburbs وتنتهي عند Neon Lab، فتتغير البيئة من الضواحي إلى مختبر مضيء بالمصابيح النيون."
+    ]
+   },
+   {
+    "h2": "اللغات",
+    "p": [
+     "تدعم اللعبة 19 لغة، ومنها العربية (ar-EG)، والإنجليزية والفرنسية والألمانية والهولندية والإسبانية والبرتغالية والإيطالية والروسية والأوكرانية والتركية والبولندية والإندونيسية والفيتنامية والصينية واليابانية والكورية والهندية والتايلاندية.",
+     "والعربية على هذه القائمة تعني أن واجهة اللعبة وقوائمها متاحة بالعربية، لا أن كل نص داخلها مترجم."
+    ]
+   },
+   {
+    "h2": "الهاتف والحاسوب",
+    "p": [
+     "الناشر يعلّم اللعبة جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي معًا.",
+     "والتحكم على الهاتف مبني على عصا للحركة وسحب للنظر وأزرار على الشاشة، وعلى الحاسوب على لوحة المفاتيح والماوس بقائمة مفصّلة من الناشر."
+    ]
+   },
+   {
+    "h2": "المشتريات داخل اللعبة",
+    "p": [
+     "الناشر يذكر أن اللعبة بلا مشتريات داخل اللعبة. اللعب مجاني في المتصفح بلا تثبيت."
+    ]
+   },
+   {
+    "h2": "تفاصيل التحكم على الحاسوب",
+    "p": [
+     "قائمة الناشر أطول مما تبدو: E يفتح الباب ويغلقه ويركّبك في السيارة وينزلك منها، وفي السيارة W وS للبنزين والفرملة وA وD للتوجيه، وF للإصلاح، وU للترقية، وB أو زر المطرقة يفتح مخطط البناء، وG يبدأ الليل، وEsc يوقف اللعبة.",
+     "والترتيب الذي يفرضه ذلك أن تفتح المخطط وتبني قبل أن تضغط G، لأن الليل لا يبدأ إلا حين تبدأه أنت."
+    ]
+   },
+   {
+    "h2": "نصائح للمبتدئ",
+    "p": [
+     "لا تصرف كل ما تجمعه على سلاح واحد: في اللعبة 11 سلاحًا، والتبديل بينها جزء من الخطة لا رفاهية.",
+     "واحتفظ بالفأس للجدران حين تحتاج ثغرة تطلق منها النار، فالثغرة تعطيك خط نار دون أن تخرج من الغرفة.",
+     "والباب الذي تثبته يحمي حتى يكسره الحشد، فهو وقت تكسبه لا حائط دائم.",
+     "ولا تنسَ أن قوتك تزيد نقطة كل ثانية، فالثانية التي تصمدها في مكان آمن تجعل طلقتك التالية أقوى."
+    ]
+   },
+   {
+    "h2": "ما جرّبناه وما لم نجرّبه",
+    "p": [
+     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: البلدات الخمس، والليال العشر، والأسلحة الأحد عشر، واللغات التسع عشرة.",
+     "ولا نكتب أننا جرّبنا التحصين أو السيارات أو إعادة الولادة، ولا أن أي زر من القائمة عمل."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What +1 Zombie Survival is",
+    "p": [
+     "A blocky first person shooter about zombies, published in the Playgama catalogue. The name is the rule of the game: your power goes up by one point every second, so a run that lasts is a run that hits harder.",
+     "The publisher files it under action, 3d, shooting, zombie, survival and first person shooter, and tags it as a horde survival game and a building game. Both tags are earned, and the building half is the part that is easy to miss."
+    ]
+   },
+   {
+    "h2": "Power is a clock",
+    "p": [
+     "Every second adds one point of power, and the publisher says that power makes every shot stronger. Nothing in the record gives a ceiling, a cost or a reset, so the honest reading is that the clock is the whole progression inside a night.",
+     "That changes a bad moment. Running away is not wasted time, because the seconds still pay you. Hiding is not free either: the horde does not get weaker while you wait, only your shots get stronger."
+    ]
+   },
+   {
+    "h2": "Ten nights in five towns",
+    "p": [
+     "There are five big towns, and the publisher names the two ends of the list: Sunny Suburbs at the start and Neon Lab at the end. In each town you survive ten nights, which is fifty nights in total if you finish the campaign.",
+     "A night ends when the horde is gone, and zombies come in from all the streets. You start each night yourself rather than waiting for a timer, and on a keyboard that is the G key."
+    ]
+   },
+   {
+    "h2": "Rooms, doors and loopholes",
+    "p": [
+     "Every house, shop and mall has furnished rooms inside, and the publisher's description turns those rooms into the actual game. You hole up in a room, put a door in the doorway, set traps, and break walls with the pickaxe to cut loopholes.",
+     "A door buys time. A trap spends the enemy's route instead of your ammunition. A loophole turns a wall you cannot pass into a wall you can shoot through, which is the difference between hiding and holding."
+    ]
+   },
+   {
+    "h2": "Cars, but never a boss",
+    "p": [
+     "Parked cars can be entered and driven, and the publisher states the use plainly: ram the horde with them, but never a boss.",
+     "On a keyboard you get in and out with E, then drive with W and S for gas and brake and A and D to steer. On a phone the game puts DRIVE or GET OUT next to the car, so the button only appears where it applies."
+    ]
+   },
+   {
+    "h2": "Eleven weapons and rebirth",
+    "p": [
+     "There are eleven weapons to unlock, and the publisher names the top of the ladder as a black hole gun. Bosses stand between you and the end of a town, and beating them is part of the route.",
+     "Then there is rebirth, which the publisher describes as permanent multipliers. That is the piece that makes a lost night worth something: the run ends, the multipliers stay, and the next town starts from a better place."
+    ]
+   },
+   {
+    "h2": "Keys, touch controls and 19 languages",
+    "p": [
+     "The keyboard layout is complete and readable: WASD to move, the mouse to look, left click to shoot, right click to aim, Space to jump, Shift to sprint, R to reload. Weapons switch on the number row, on the wheel, or by clicking the weapon bar, and the blueprint opens on B or on the hammer button.",
+     "The phone version replaces all of that with a stick on the left, a drag on the right, a fire button, and buttons under the sight to open, repair and upgrade. The publisher lists both orientations, Android, iOS and desktop, no in-game purchases, and 19 languages, including English, Arabic and French."
+    ]
+   },
+   {
+    "h2": "What this page does not claim",
+    "p": [
+     "Everything here comes from the publisher's record for this game: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No round has been played for this page, so nothing here describes a night we survived.",
+     "The record also says nothing about loading time or about what appears before the first screen, and this page makes no claim about either. Nor does it say anything about advertising, and this page will not guess."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est +1 Zombie Survival",
+    "p": [
+     "Un jeu de tir à la première personne en blocs, autour des zombies, publié dans le catalogue Playgama. Le titre est la règle : votre puissance augmente d'un point chaque seconde, donc une partie qui dure est une partie qui frappe plus fort.",
+     "L'éditeur le classe en action, tir, zombie, survie et tir à la première personne, et l'étiquette comme jeu de survie en horde et comme jeu de construction. La moitié construction est celle qu'on remarque le moins."
+    ]
+   },
+   {
+    "h2": "La puissance est une horloge",
+    "p": [
+     "Chaque seconde ajoute un point de puissance, et l'éditeur précise que cette puissance rend chaque tir plus fort. La fiche ne donne ni plafond, ni coût, ni remise à zéro, donc la lecture honnête est que l'horloge est toute la progression à l'intérieur d'une nuit.",
+     "Cela change un mauvais moment. Fuir n'est pas du temps perdu, les secondes de fuite vous paient quand même. Se cacher n'est pas gratuit non plus : la horde ne faiblit pas, seuls vos tirs deviennent plus forts."
+    ]
+   },
+   {
+    "h2": "Dix nuits dans cinq villes",
+    "p": [
+     "Il y a cinq grandes villes, et l'éditeur nomme les deux extrémités de la liste : Sunny Suburbs au départ et Neon Lab à la fin. Dans chaque ville, il faut survivre à dix nuits, soit cinquante nuits en tout si l'on va au bout.",
+     "Une nuit se termine quand la horde est éliminée, et les zombies arrivent par toutes les rues. C'est vous qui lancez chaque nuit au lieu d'attendre un minuteur, et au clavier c'est la touche G."
+    ]
+   },
+   {
+    "h2": "Des pièces, des portes et des meurtrières",
+    "p": [
+     "Chaque maison, magasin et centre commercial a des pièces meublées à l'intérieur, et l'éditeur fait de ces pièces le vrai jeu. On se retranche dans une pièce, on pose une porte dans l'embrasure, on installe des pièges, et on casse les murs à la pioche pour percer des meurtrières.",
+     "Une porte achète du temps. Un piège dépense l'itinéraire de l'ennemi au lieu de vos munitions. Une meurtrière transforme un mur infranchissable en mur par lequel on tire, et c'est la différence entre se cacher et tenir."
+    ]
+   },
+   {
+    "h2": "Des voitures, mais jamais un boss",
+    "p": [
+     "On peut monter dans les voitures garées et les conduire : l'éditeur dit qu'elles servent à percuter la horde, mais jamais un boss.",
+     "Au clavier, on monte et on descend avec E, puis on conduit avec W et S pour l'accélérateur et le frein et A et D pour diriger. Sur téléphone, DRIVE ou GET OUT apparaît à côté de la voiture."
+    ]
+   },
+   {
+    "h2": "Onze armes et la renaissance",
+    "p": [
+     "Il y a onze armes à débloquer, et l'éditeur nomme le haut de l'échelle : un fusil à trou noir. Les boss se tiennent entre vous et la fin d'une ville, et les battre fait partie du trajet.",
+     "Vient ensuite la renaissance, que l'éditeur décrit comme des multiplicateurs permanents. C'est la pièce qui donne de la valeur à une nuit perdue : la partie se termine, les multiplicateurs restent, et la ville suivante démarre de plus haut."
+    ]
+   },
+   {
+    "h2": "Clavier, commandes tactiles et 19 langues",
+    "p": [
+     "La disposition au clavier est complète : WASD pour se déplacer, la souris pour regarder, clic gauche pour tirer, clic droit pour viser, Espace pour sauter, Maj pour sprinter, R pour recharger. Les armes changent avec les chiffres, la molette ou la barre d'armes, et le plan s'ouvre avec B ou le marteau.",
+     "La version téléphone remplace tout cela par un stick à gauche, un glissement à droite, un bouton de tir, et des boutons sous le viseur pour ouvrir, réparer et améliorer. L'éditeur annonce les deux orientations, Android, iOS et ordinateur, aucun achat intégré, et 19 langues, dont le français, l'anglais et l'arabe."
+    ]
+   },
+   {
+    "h2": "Ce que cette page n'affirme pas",
+    "p": [
+     "Tout ce qui précède vient de la fiche de l'éditeur : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit une nuit que nous aurions survécue.",
+     "La fiche ne dit rien non plus sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Elle ne dit rien sur la publicité non plus, et cette page ne devine pas."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "هل ‎+1 Zombie Survival مجانية؟",
+    "تُلعب في المتصفح بلا تثبيت، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+   ],
+   [
+    "هل تدعم العربية؟",
+    "نعم، العربية (ar-EG) ضمن 19 لغة يعلنها الناشر."
+   ],
+   [
+    "كم ليلة في اللعبة؟",
+    "5 بلدات، وفي كل بلدة 10 ليال."
+   ],
+   [
+    "كم سلاحًا في اللعبة؟",
+    "11 سلاحًا، آخرها مدفع ثقب أسود."
+   ],
+   [
+    "هل أستطيع قتل الزعيم بسيارة؟",
+    "لا، الناشر يذكر أن الارتطام بالحشد بالسيارة ممكن أما الزعيم فلا."
+   ],
+   [
+    "هل تعمل على الهاتف؟",
+    "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، واتجاه الشاشة يقبل الأفقي والعمودي."
+   ]
+  ],
+  "en": [
+   [
+    "What is the +1 in the name?",
+    "Your power goes up by one point every second, and the publisher says that power makes every shot stronger."
+   ],
+   [
+    "How many nights are there?",
+    "Ten nights in each of five towns, from Sunny Suburbs to Neon Lab."
+   ],
+   [
+    "Can I drive the cars?",
+    "Yes. Parked cars can be entered and driven to ram the horde, but the publisher says never a boss."
+   ],
+   [
+    "How many weapons are there?",
+    "Eleven to unlock, up to a black hole gun."
+   ],
+   [
+    "What does rebirth do?",
+    "It gives permanent multipliers, according to the publisher."
+   ],
+   [
+    "Which languages does it support?",
+    "19, including English, Arabic and French."
+   ]
+  ],
+  "fr": [
+   [
+    "Que veut dire le +1 du titre ?",
+    "Votre puissance augmente d'un point chaque seconde, et l'éditeur précise que cette puissance rend chaque tir plus fort."
+   ],
+   [
+    "Combien y a-t-il de nuits ?",
+    "Dix nuits dans chacune des cinq villes, de Sunny Suburbs à Neon Lab."
+   ],
+   [
+    "Peut-on conduire les voitures ?",
+    "Oui. On monte dans les voitures garées et on les conduit pour percuter la horde, mais l'éditeur précise jamais un boss."
+   ],
+   [
+    "Combien y a-t-il d'armes ?",
+    "Onze à débloquer, jusqu'à un fusil à trou noir."
+   ],
+   [
+    "À quoi sert la renaissance ?",
+    "Elle donne des multiplicateurs permanents, selon l'éditeur."
+   ],
+   [
+    "Quelles langues sont prises en charge ?",
+    "19, dont le français, l'anglais et l'arabe."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

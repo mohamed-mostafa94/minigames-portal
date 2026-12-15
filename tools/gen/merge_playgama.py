@@ -44,10 +44,20 @@ def desk_files(slug):
     p = AR / ("%s.ar.json" % slug)
     if p.exists():
         out["ar"] = json.loads(p.read_text(encoding="utf-8"))
+    per_lang_found = False
     for lang in ("en", "fr"):
         p = ENFR / ("%s.%s.json" % (slug, lang))
         if p.exists():
             out[lang] = json.loads(p.read_text(encoding="utf-8"))
+            per_lang_found = True
+    if not per_lang_found:
+        # The EN/FR desk ships one file per game with every field as {en, fr}; the same dict
+        # serves both languages because build_block picks its own language out of each field.
+        p = ENFR / ("%s.enfr.json" % slug)
+        if p.exists():
+            d = json.loads(p.read_text(encoding="utf-8"))
+            out["en"] = d
+            out["fr"] = d
     return out
 
 
