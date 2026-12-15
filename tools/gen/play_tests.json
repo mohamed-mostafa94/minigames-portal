@@ -700,6 +700,12 @@
     "note": "Playgama's own Let's Play! gate, then a pre-roll closed with Close Ad; the game then rendered its WELCOME BACK modal."
    },
    "evidence": "The Playgama page served its Let's Play! gate, a pre-roll ad closed with Close Ad, and the game then rendered its WELCOME BACK modal over the studio. The modal never moved: a real click on CONTINUE, a click on the studio behind it, Tab then Enter, and pointer/mouse events dispatched inside the game frame all left it unchanged. The game's own counters are frozen too - money read $1.5K with +50/sec and did not change across about 40 seconds, and the same reading repeated on a second, freshly loaded session. requestAnimationFrame runs at 16-40 ms and the page is visible and focused, so the frame loop is alive while the game state is not: the game is frozen at the provider, not a modal that ignores input. Opening the game's own URL without the Playgama wrapper stops on the Bridge/Playgama splash."
+  },
+  "stronghold-saladin-online": {
+   "date": "2026-12-15",
+   "result": "plays",
+   "where": "site player: https://boxgames.online/play/saladin/castle (self-hosted copy; the game page embeds it through play-ext/)",
+   "evidence": "Quick battle: Saladin vs Richard the Lionheart, River valley, Normal, 1 enemy army. Skipped the intro, clicked Quick battle then Start the battle. The six-minute clock ran 6:00 to 4:43, resources moved 101 to 550, three barracks trained units (Spear 137, Archers 91, Sword 61, Slingers 137, Horsemen 39, Fire throwers 64, Dagger men 55), soldiers appeared on the field and moved on order, siege engines appeared on the right. The HUD worked: minimap with My castle / Enemy, resource bar, timer, Army/Siege panels, unit cards, Speed x4. No provider embed exists for this slug - provider-ids.tsv row 383 is empty and the page serves the self-hosted copy - so the test and the cover shot are from the game itself on our own domain."
   }
  },
  "batch_notes": [

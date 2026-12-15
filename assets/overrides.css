@@ -110,7 +110,14 @@ body.expanded .stage-frame .stage-ctl{
    only. Portrait pages keep their own grid rule below. */
 @media(min-width:821px){
   .b2-play .b2-rail .b2-ic{width:132px;height:132px;border-radius:18px}
-  .b2-play{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px}
+  /* .b2-play.b2-play: the page carries its own .b2-play rule later in the head, and a plain
+     .b2-play here lost to it - measured at 1280 the columns stayed 80px 1068px 80px while the
+     rails were 280 wide, so the left rail sat at x=-188 and the right one ran off the page. */
+  /* the rail columns are a fixed 280px (two 132px tiles + 16px) so they can never overflow:
+     with an auto middle column the landscape card took every pixel and pushed the left rail to
+     x=-188, off the screen. The card centres inside the middle column instead. */
+  .b2-play.b2-play{grid-template-columns:280px minmax(0,1fr) 280px;gap:20px}
+  .b2-play.b2-play .b2-gcard{max-width:100%}
   /* The rail is a grid, not one column (Main, 15 Dec 2026 22:56, from Mohamed: two 80px columns
      and a huge dark gap made the page look empty). Two 132px tiles across on 1280 and up, one
      below that, 16px between them, and the grid runs from the frame to the page edge. */

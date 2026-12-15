@@ -12,8 +12,8 @@
  ],
  "counts": {
   "published": 570,
-  "available": 86,
-  "written": 6,
+  "available": 85,
+  "written": 7,
   "rejected": 27,
   "removed": 23,
   "controls-unverified-by-tooling": 2
@@ -1388,22 +1388,6 @@
    "embed": "https://playgama.com/export/game/tap-3d-wood-block-away?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
    "source": "playgama",
    "orphan": true
-  },
-  {
-   "slug": "the-tribal-warrior-of-fortune",
-   "title": "The Tribal Warrior of Fortune",
-   "category": "arcade",
-   "assigned_at": 1797368536,
-   "backfilled": true,
-   "status": "available",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": "2026-12-11T05:22:29+00:00",
-   "reason": null,
-   "note": null,
-   "source": "gamemonetize"
   },
   {
    "slug": "traffic-rush-online",
@@ -11465,6 +11449,22 @@
    "category": "arcade",
    "assigned_at": null,
    "backfilled": null,
+   "status": "written",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "the-tribal-warrior-of-fortune",
+   "title": "The Tribal Warrior of Fortune",
+   "category": "arcade",
+   "assigned_at": 1797368536,
+   "backfilled": true,
    "status": "written",
    "assigned_to": null,
    "tested_at": null,
