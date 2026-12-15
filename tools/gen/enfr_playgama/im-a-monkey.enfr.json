@@ -1,318 +1,300 @@
 {
- "slug": "im-a-monkey",
- "name": "I'm a Monkey",
- "publisher": "Playgama",
- "category": "Adventure",
- "platform": "Phone and computer",
- "lede": {
-  "en": "I'm a Monkey puts you in a zoo enclosure as the monkey: run, jump, collect what you find, deal with the visitors, and take the tasks a wise elephant hands out.",
-  "fr": "I'm a Monkey vous met dans un enclos de zoo dans la peau du singe : courez, sautez, ramassez ce que vous trouvez, gérez les visiteurs et acceptez les tâches d'un éléphant sage."
- },
- "controls": {
-  "en": [
-   "On a computer: WASD to move, Space to jump, left mouse button to hit, and the mouse to turn the camera",
-   "E picks an object up, R drops it and F throws it",
-   "Walk up to the elephant and press to take a new task",
-   "On a phone: an on-screen joystick, jump, attack and interact buttons, and a swipe to turn the camera",
-   "Publisher's list; this page is built from the record and the game's own screenshots"
-  ],
-  "fr": [
-   "Sur ordinateur : WASD pour bouger, Espace pour sauter, clic gauche pour frapper, et la souris pour tourner la caméra",
-   "E ramasse un objet, R le lâche et F le lance",
-   "Approchez-vous de l'éléphant et appuyez pour recevoir une nouvelle tâche",
-   "Sur téléphone : joystick à l'écran, boutons de saut, d'attaque et d'interaction, et un glissement pour tourner la caméra",
-   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "I'm a Monkey: the zoo enclosure",
-   "description": "Play the monkey in a zoo: run, jump, collect objects, deal with visitors and take tasks from a wise elephant, with abilities to unlock."
+  "slug": "im-a-monkey",
+  "name": "I'm a Monkey",
+  "publisher": "Playgama",
+  "category": "Adventure",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "I'm a Monkey puts you in a zoo enclosure as the monkey: run, jump, collect what you find, deal with the visitors, and take the tasks a wise elephant hands out.",
+    "fr": "I'm a Monkey vous met dans un enclos de zoo dans la peau du singe : courez, sautez, ramassez ce que vous trouvez, gérez les visiteurs et acceptez les tâches d'un éléphant sage."
   },
-  "fr": {
-   "title": "I'm a Monkey : l'enclos du zoo",
-   "description": "Jouez le singe dans un zoo : courez, sautez, ramassez des objets, gérez les visiteurs et acceptez les tâches d'un éléphant sage."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What the game is",
-    "p": [
-     "A third-person game set in a zoo, where the monkey is you.",
-     "You jump and run around your enclosure, collect the objects lying about, and deal with the visitors who come to look at you.",
-     "The record files it under action, adventure, funny and monkey, and the rating is 4.6 from 438 votes."
+  "controls": {
+    "en": [
+      "On a computer: WASD to move, Space to jump, left mouse button to hit, and the mouse to turn the camera",
+      "E picks an object up, R drops it and F throws it",
+      "Walk up to the elephant and press to take a new task",
+      "On a phone: an on-screen joystick, jump, attack and interact buttons, and a swipe to turn the camera"
+    ],
+    "fr": [
+      "Sur ordinateur : WASD pour bouger, Espace pour sauter, clic gauche pour frapper, et la souris pour tourner la caméra",
+      "E ramasse un objet, R le lâche et F le lance",
+      "Approchez-vous de l'éléphant et appuyez pour recevoir une nouvelle tâche",
+      "Sur téléphone : joystick à l'écran, boutons de saut, d'attaque et d'interaction, et un glissement pour tourner la caméra"
     ]
-   },
-   {
-    "h2": "The tasks",
-    "p": [
-     "A wise elephant hands out tasks, and walking up to it is how a new one arrives.",
-     "Finishing them unlocks new abilities, which is the progression the record describes.",
-     "So the enclosure is a starting area and the elephant is the way out of it."
+  },
+  "meta": {
+    "en": {
+      "title": "I'm a Monkey: the zoo enclosure",
+      "description": "Play the monkey in a zoo: run, jump, collect objects, deal with visitors and take tasks from a wise elephant, with abilities to unlock."
+    },
+    "fr": {
+      "title": "I'm a Monkey : l'enclos du zoo",
+      "description": "Jouez le singe dans un zoo : courez, sautez, ramassez des objets, gérez les visiteurs et acceptez les tâches d'un éléphant sage."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What the game is",
+        "p": [
+          "A third-person game set in a zoo, where the monkey is you.",
+          "You jump and run around your enclosure, collect the objects lying about, and deal with the visitors who come to look at you.",
+          "It is filed under action, adventure, funny and monkey, and the rating is 4.6 from 438 votes."
+        ]
+      },
+      {
+        "h2": "The tasks",
+        "p": [
+          "A wise elephant hands out tasks, and walking up to it is how a new one arrives.",
+          "Finishing them unlocks new abilities, which is the progression described.",
+          "So the enclosure is a starting area and the elephant is the way out of it."
+        ]
+      },
+      {
+        "h2": "The visitors",
+        "p": [
+          "The visitors are described as annoying, and hitting them is one of the actions on the control list.",
+          "That is the joke the game is built on: the animal has the run of the place and the public does not.",
+          "It is humour rather than cruelty, and the game is filed under funny."
+        ]
+      },
+      {
+        "h2": "The objects",
+        "p": [
+          "Items can be picked up, dropped and thrown, and each has its own key.",
+          "E takes an object, R puts it down and F throws it.",
+          "Throwing is the one that changes a scene, since it lets you reach something without walking to it."
+        ]
+      },
+      {
+        "h2": "Controls on a computer",
+        "p": [
+          "WASD moves the monkey, Space jumps, and the left mouse button hits.",
+          "The mouse also turns the camera, which matters more than it sounds in an enclosure full of things to climb.",
+          "E, R and F handle the objects."
+        ]
+      },
+      {
+        "h2": "Controls on a phone",
+        "p": [
+          "An on-screen joystick moves, with a jump button, an attack button and an interact button.",
+          "The camera turns with a swipe on the screen.",
+          "The elephant task uses the interact button rather than a separate key."
+        ]
+      },
+      {
+        "h2": "Abilities",
+        "p": [
+          "New abilities unlock as the tasks are finished, and each one widens what the monkey can do.",
+          "That is what stops the enclosure from being a single room with a single trick.",
+          "A player who ignores the elephant will find the game stays the size it started."
+        ]
+      },
+      {
+        "h2": "Screen and languages",
+        "p": [
+          "The screen is landscape, and iOS, Android and desktop versions are listed.",
+          "Two languages are listed: English and Russian.",
+          "Arabic is not one of them, and no in-game purchases are listed."
+        ]
+      },
+      {
+        "h2": "What kind of game it is",
+        "p": [
+          "It is a short-session game with a joke at the centre rather than a challenge.",
+          "The tags call it a one-player game, and the categories put it with action and adventure."
+        ]
+      },
+      {
+        "h2": "Tips for the first session",
+        "p": [
+          "Find the elephant early, since the tasks are what open the rest.",
+          "Learn to throw before you need it, because an object across the enclosure is faster thrown than carried.",
+          "Turn the camera while you run, so the next jump is already in view."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "Anyone who wants something silly and quick, with an animal in the middle of it.",
+          "It suits a younger player, and a player who likes exploring a small space for its own sake.",
+          "It does not suit a player who wants a long story or a serious challenge."
+        ]
+      },
+      {
+        "h2": "The enclosure",
+        "p": [
+          "An enclosure is a small map with a lot in it, which is what makes it work as a playground: every object is close enough to reach and high enough to climb.",
+          "The visitors give it a reason to move, and the elephant gives it a direction."
+        ]
+      },
+      {
+        "h2": "A short session",
+        "p": [
+          "A session is a handful of jumps, a task and a bit of climbing, and then the enclosure has given what it has for the day.",
+          "That suits the game: it is built as a break rather than as a commitment.",
+          "The abilities are what bring a player back, since each one makes the same small space do something new."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est le jeu",
+        "p": [
+          "Un jeu à la troisième personne dans un zoo, où le singe, c'est vous.",
+          "Vous sautez et courez dans votre enclos, ramassez les objets qui traînent, et gérez les visiteurs venus vous regarder.",
+          "Il est classé en action, aventure, drôle et singe, et la note est de 4,6 sur 438 votes."
+        ]
+      },
+      {
+        "h2": "Les tâches",
+        "p": [
+          "Un éléphant sage distribue des tâches, et c'est en s'approchant de lui qu'une nouvelle arrive.",
+          "Les finir débloque de nouvelles capacités, et c'est la progression décrite.",
+          "L'enclos est donc une zone de départ et l'éléphant la sortie."
+        ]
+      },
+      {
+        "h2": "Les visiteurs",
+        "p": [
+          "Les visiteurs sont décrits comme agaçants, et les frapper fait partie des actions de la liste de commandes.",
+          "C'est la plaisanterie sur laquelle le jeu est bâti : l'animal a le champ libre et le public non.",
+          "C'est de l'humour plutôt que de la cruauté, et le jeu est classé en drôle."
+        ]
+      },
+      {
+        "h2": "Les objets",
+        "p": [
+          "Les objets se ramassent, se lâchent et se lancent, chacun avec sa touche.",
+          "E prend un objet, R le pose et F le lance.",
+          "Le lancer est celui qui change une scène, puisqu'il permet d'atteindre quelque chose sans y marcher."
+        ]
+      },
+      {
+        "h2": "Commandes sur ordinateur",
+        "p": [
+          "WASD déplace le singe, Espace saute, et le clic gauche frappe.",
+          "La souris tourne aussi la caméra, ce qui compte plus qu'il n'y paraît dans un enclos plein de choses à grimper.",
+          "E, R et F s'occupent des objets."
+        ]
+      },
+      {
+        "h2": "Commandes sur téléphone",
+        "p": [
+          "Un joystick à l'écran déplace, avec un bouton de saut, un bouton d'attaque et un bouton d'interaction.",
+          "La caméra tourne d'un glissement sur l'écran.",
+          "La tâche de l'éléphant passe par le bouton d'interaction plutôt que par une touche séparée."
+        ]
+      },
+      {
+        "h2": "Les capacités",
+        "p": [
+          "De nouvelles capacités se débloquent à mesure que les tâches se finissent, et chacune élargit ce que le singe sait faire.",
+          "C'est ce qui empêche l'enclos d'être une seule pièce avec un seul tour.",
+          "Qui ignore l'éléphant trouvera que le jeu reste de la taille du départ."
+        ]
+      },
+      {
+        "h2": "Écran et langues",
+        "p": [
+          "L'écran se tient en paysage, avec des versions iOS, Android et ordinateur.",
+          "Deux langues sont listées : anglais et russe.",
+          "L'arabe n'en fait pas partie, et aucun achat intégré n'est listé."
+        ]
+      },
+      {
+        "h2": "Quel genre de jeu",
+        "p": [
+          "C'est un jeu de courte séance avec une blague au centre plutôt qu'une épreuve.",
+          "Les étiquettes parlent d'un jeu à un joueur, et les catégories le placent avec l'action et l'aventure."
+        ]
+      },
+      {
+        "h2": "Conseils pour la première séance",
+        "p": [
+          "Trouvez l'éléphant tôt, les tâches étant ce qui ouvre le reste.",
+          "Apprenez à lancer avant d'en avoir besoin, un objet à l'autre bout de l'enclos allant plus vite lancé que porté.",
+          "Tournez la caméra en courant, pour que le saut suivant soit déjà en vue."
+        ]
+      },
+      {
+        "h2": "À qui cela convient",
+        "p": [
+          "À qui veut quelque chose de drôle et de rapide, avec un animal au milieu.",
+          "Cela convient à un jeune joueur, et à qui aime explorer un petit espace pour lui-même.",
+          "Pas à qui cherche une longue histoire ou une épreuve sérieuse."
+        ]
+      },
+      {
+        "h2": "L'enclos",
+        "p": [
+          "Un enclos est une petite carte bien remplie, et c'est ce qui en fait une aire de jeu : chaque objet est assez proche pour être atteint et assez haut pour être grimpé.",
+          "Les visiteurs lui donnent une raison de bouger, et l'éléphant lui donnent une direction."
+        ]
+      },
+      {
+        "h2": "Une courte séance",
+        "p": [
+          "Une séance, c'est quelques sauts, une tâche et un peu d'escalade, et l'enclos a donné ce qu'il avait pour la journée.",
+          "Cela convient au jeu : il est fait comme une pause plutôt que comme un engagement.",
+          "Ce sont les capacités qui font revenir, chacune faisant faire quelque chose de neuf au même petit espace."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "The visitors",
-    "p": [
-     "The visitors are described as annoying, and hitting them is one of the actions on the control list.",
-     "That is the joke the game is built on: the animal has the run of the place and the public does not.",
-     "It is humour rather than cruelty, and the record files the game under funny."
+  },
+  "faq": {
+    "en": [
+      [
+        "What do I do?",
+        "Run and jump around the enclosure, collect objects and take tasks from the wise elephant."
+      ],
+      [
+        "How do I get new abilities?",
+        "By finishing the tasks the elephant gives you."
+      ],
+      [
+        "How do I pick something up?",
+        "Press E to take it, R to drop it and F to throw it on a computer."
+      ],
+      [
+        "Can I play it on a phone?",
+        "Yes, with an on-screen joystick and jump, attack and interact buttons."
+      ],
+      [
+        "What is the rating?",
+        "4.6 from 438 votes in the Playgama record."
+      ],
+      [
+        "Is there an Arabic interface?",
+        "No, the two languages listed are English and Russian."
+      ]
+    ],
+    "fr": [
+      [
+        "Que fait-on ?",
+        "On court et on saute dans l'enclos, on ramasse des objets et on accepte les tâches de l'éléphant sage."
+      ],
+      [
+        "Comment débloquer des capacités ?",
+        "En terminant les tâches que l'éléphant donne."
+      ],
+      [
+        "Comment ramasser un objet ?",
+        "E pour le prendre, R pour le poser et F pour le lancer sur ordinateur."
+      ],
+      [
+        "Jouable sur téléphone ?",
+        "Oui, avec un joystick à l'écran et des boutons de saut, d'attaque et d'interaction."
+      ],
+      [
+        "Quelle note ?",
+        "4,6 sur 438 votes au dossier Playgama."
+      ],
+      [
+        "Y a-t-il une interface arabe ?",
+        "Non, les deux langues listées sont l'anglais et le russe."
+      ]
     ]
-   },
-   {
-    "h2": "The objects",
-    "p": [
-     "Items can be picked up, dropped and thrown, and each has its own key.",
-     "E takes an object, R puts it down and F throws it.",
-     "Throwing is the one that changes a scene, since it lets you reach something without walking to it."
-    ]
-   },
-   {
-    "h2": "Controls on a computer",
-    "p": [
-     "WASD moves the monkey, Space jumps, and the left mouse button hits.",
-     "The mouse also turns the camera, which matters more than it sounds in an enclosure full of things to climb.",
-     "E, R and F handle the objects."
-    ]
-   },
-   {
-    "h2": "Controls on a phone",
-    "p": [
-     "An on-screen joystick moves, with a jump button, an attack button and an interact button.",
-     "The camera turns with a swipe on the screen.",
-     "The elephant task uses the interact button rather than a separate key."
-    ]
-   },
-   {
-    "h2": "Abilities",
-    "p": [
-     "New abilities unlock as the tasks are finished, and each one widens what the monkey can do.",
-     "That is what stops the enclosure from being a single room with a single trick.",
-     "A player who ignores the elephant will find the game stays the size it started."
-    ]
-   },
-   {
-    "h2": "Screen and languages",
-    "p": [
-     "The record declares landscape, with iOS, Android and desktop versions.",
-     "Two languages are listed: English and Russian.",
-     "Arabic is not one of them, and the record lists no in-game purchases."
-    ]
-   },
-   {
-    "h2": "What kind of game it is",
-    "p": [
-     "It is a short-session game with a joke at the centre rather than a challenge.",
-     "The record's tags call it a one-player game, and the categories put it with action and adventure."
-    ]
-   },
-   {
-    "h2": "Tips for the first session",
-    "p": [
-     "Find the elephant early, since the tasks are what open the rest.",
-     "Learn to throw before you need it, because an object across the enclosure is faster thrown than carried.",
-     "Turn the camera while you run, so the next jump is already in view."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "Anyone who wants something silly and quick, with an animal in the middle of it.",
-     "It suits a younger player, and a player who likes exploring a small space for its own sake.",
-     "It does not suit a player who wants a long story or a serious challenge."
-    ]
-   },
-   {
-    "h2": "Where this page comes from",
-    "p": [
-     "The facts here follow the game's Playgama record, which carries the description, both control lists, the ability and task loop, the language list and the rating.",
-     "The look is taken from the screenshots that page publishes.",
-     "No task was completed before this page was written."
-    ]
-   },
-   {
-    "h2": "The enclosure",
-    "p": [
-     "An enclosure is a small map with a lot in it, which is what makes it work as a playground: every object is close enough to reach and high enough to climb.",
-     "The visitors give it a reason to move, and the elephant gives it a direction."
-    ]
-   },
-   {
-    "h2": "A short session",
-    "p": [
-     "A session is a handful of jumps, a task and a bit of climbing, and then the enclosure has given what it has for the day.",
-     "That suits the game: it is built as a break rather than as a commitment.",
-     "The abilities are what bring a player back, since each one makes the same small space do something new."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est le jeu",
-    "p": [
-     "Un jeu à la troisième personne dans un zoo, où le singe, c'est vous.",
-     "Vous sautez et courez dans votre enclos, ramassez les objets qui traînent, et gérez les visiteurs venus vous regarder.",
-     "Le dossier le classe en action, aventure, drôle et singe, et la note est de 4,6 sur 438 votes."
-    ]
-   },
-   {
-    "h2": "Les tâches",
-    "p": [
-     "Un éléphant sage distribue des tâches, et c'est en s'approchant de lui qu'une nouvelle arrive.",
-     "Les finir débloque de nouvelles capacités, et c'est la progression que décrit le dossier.",
-     "L'enclos est donc une zone de départ et l'éléphant la sortie."
-    ]
-   },
-   {
-    "h2": "Les visiteurs",
-    "p": [
-     "Les visiteurs sont décrits comme agaçants, et les frapper fait partie des actions de la liste de commandes.",
-     "C'est la plaisanterie sur laquelle le jeu est bâti : l'animal a le champ libre et le public non.",
-     "C'est de l'humour plutôt que de la cruauté, et le dossier classe le jeu en drôle."
-    ]
-   },
-   {
-    "h2": "Les objets",
-    "p": [
-     "Les objets se ramassent, se lâchent et se lancent, chacun avec sa touche.",
-     "E prend un objet, R le pose et F le lance.",
-     "Le lancer est celui qui change une scène, puisqu'il permet d'atteindre quelque chose sans y marcher."
-    ]
-   },
-   {
-    "h2": "Commandes sur ordinateur",
-    "p": [
-     "WASD déplace le singe, Espace saute, et le clic gauche frappe.",
-     "La souris tourne aussi la caméra, ce qui compte plus qu'il n'y paraît dans un enclos plein de choses à grimper.",
-     "E, R et F s'occupent des objets."
-    ]
-   },
-   {
-    "h2": "Commandes sur téléphone",
-    "p": [
-     "Un joystick à l'écran déplace, avec un bouton de saut, un bouton d'attaque et un bouton d'interaction.",
-     "La caméra tourne d'un glissement sur l'écran.",
-     "La tâche de l'éléphant passe par le bouton d'interaction plutôt que par une touche séparée."
-    ]
-   },
-   {
-    "h2": "Les capacités",
-    "p": [
-     "De nouvelles capacités se débloquent à mesure que les tâches se finissent, et chacune élargit ce que le singe sait faire.",
-     "C'est ce qui empêche l'enclos d'être une seule pièce avec un seul tour.",
-     "Qui ignore l'éléphant trouvera que le jeu reste de la taille du départ."
-    ]
-   },
-   {
-    "h2": "Écran et langues",
-    "p": [
-     "Le dossier déclare le paysage, avec des versions iOS, Android et ordinateur.",
-     "Deux langues sont listées : anglais et russe.",
-     "L'arabe n'en fait pas partie, et le dossier ne liste aucun achat intégré."
-    ]
-   },
-   {
-    "h2": "Quel genre de jeu",
-    "p": [
-     "C'est un jeu de courte séance avec une blague au centre plutôt qu'une épreuve.",
-     "Les étiquettes du dossier parlent d'un jeu à un joueur, et les catégories le placent avec l'action et l'aventure."
-    ]
-   },
-   {
-    "h2": "Conseils pour la première séance",
-    "p": [
-     "Trouvez l'éléphant tôt, les tâches étant ce qui ouvre le reste.",
-     "Apprenez à lancer avant d'en avoir besoin, un objet à l'autre bout de l'enclos allant plus vite lancé que porté.",
-     "Tournez la caméra en courant, pour que le saut suivant soit déjà en vue."
-    ]
-   },
-   {
-    "h2": "À qui cela convient",
-    "p": [
-     "À qui veut quelque chose de drôle et de rapide, avec un animal au milieu.",
-     "Cela convient à un jeune joueur, et à qui aime explorer un petit espace pour lui-même.",
-     "Pas à qui cherche une longue histoire ou une épreuve sérieuse."
-    ]
-   },
-   {
-    "h2": "D'où vient cette page",
-    "p": [
-     "Les faits ici suivent le dossier Playgama du jeu, qui porte la description, les deux listes de commandes, la boucle tâches-capacités, la liste des langues et la note.",
-     "L'allure vient des captures que la page du jeu publie.",
-     "Aucune tâche n'a été terminée avant d'écrire cette page."
-    ]
-   },
-   {
-    "h2": "L'enclos",
-    "p": [
-     "Un enclos est une petite carte bien remplie, et c'est ce qui en fait une aire de jeu : chaque objet est assez proche pour être atteint et assez haut pour être grimpé.",
-     "Les visiteurs lui donnent une raison de bouger, et l'éléphant lui donnent une direction."
-    ]
-   },
-   {
-    "h2": "Une courte séance",
-    "p": [
-     "Une séance, c'est quelques sauts, une tâche et un peu d'escalade, et l'enclos a donné ce qu'il avait pour la journée.",
-     "Cela convient au jeu : il est fait comme une pause plutôt que comme un engagement.",
-     "Ce sont les capacités qui font revenir, chacune faisant faire quelque chose de neuf au même petit espace."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "What do I do?",
-    "Run and jump around the enclosure, collect objects and take tasks from the wise elephant."
-   ],
-   [
-    "How do I get new abilities?",
-    "By finishing the tasks the elephant gives you."
-   ],
-   [
-    "How do I pick something up?",
-    "Press E to take it, R to drop it and F to throw it on a computer."
-   ],
-   [
-    "Can I play it on a phone?",
-    "Yes, with an on-screen joystick and jump, attack and interact buttons."
-   ],
-   [
-    "What is the rating?",
-    "4.6 from 438 votes in the Playgama record."
-   ],
-   [
-    "Is there an Arabic interface?",
-    "No, the two languages listed are English and Russian."
-   ]
-  ],
-  "fr": [
-   [
-    "Que fait-on ?",
-    "On court et on saute dans l'enclos, on ramasse des objets et on accepte les tâches de l'éléphant sage."
-   ],
-   [
-    "Comment débloquer des capacités ?",
-    "En terminant les tâches que l'éléphant donne."
-   ],
-   [
-    "Comment ramasser un objet ?",
-    "E pour le prendre, R pour le poser et F pour le lancer sur ordinateur."
-   ],
-   [
-    "Jouable sur téléphone ?",
-    "Oui, avec un joystick à l'écran et des boutons de saut, d'attaque et d'interaction."
-   ],
-   [
-    "Quelle note ?",
-    "4,6 sur 438 votes au dossier Playgama."
-   ],
-   [
-    "Y a-t-il une interface arabe ?",
-    "Non, les deux langues listées sont l'anglais et le russe."
-   ]
-  ]
- },
- "notes": "EN and FR block for im-a-monkey, from the Playgama record at https://playgama.com/api/v1/games/im-a-monkey (id 120329): landscape, platforms ios/android/desktop, en-US and ru-RU, hasInAppPurchases false, rating 4.6 from 438, developer Mirra Games, categories action/adventure/funny/monkey. Facts from description (monkey in a zoo enclosure, jump and run, collect items, deal with annoying visitors, tasks from a wise elephant, unlock abilities, challenges) and how_to_play_text (PC WASD, Space jump, LMB hit, E pick up, R drop, F throw, elephant task by approaching, mouse camera; mobile joystick, jump/attack/interact buttons, swipe camera). Art checked: cartoon security guard and a monkey paw holding a pistol, no women."
+  },
+  "notes": "EN and FR block for im-a-monkey, from the Playgama record at https://playgama.com/api/v1/games/im-a-monkey (id 120329): landscape, platforms ios/android/desktop, en-US and ru-RU, hasInAppPurchases false, rating 4.6 from 438, developer Mirra Games, categories action/adventure/funny/monkey. Facts from description (monkey in a zoo enclosure, jump and run, collect items, deal with annoying visitors, tasks from a wise elephant, unlock abilities, challenges) and how_to_play_text (PC WASD, Space jump, LMB hit, E pick up, R drop, F throw, elephant task by approaching, mouse camera; mobile joystick, jump/attack/interact buttons, swipe camera). Art checked: cartoon security guard and a monkey paw holding a pistol, no women."
 }

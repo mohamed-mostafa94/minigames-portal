@@ -1,285 +1,285 @@
 {
- "slug": "3d-chess--arcane-edition",
- "name": "3D Chess - Arcane Edition",
- "publisher": "Playgama",
- "category": "Strategy",
- "platform": "Phone and computer",
- "lede": {
-  "en": "3D Chess - Arcane Edition is chess in an enchanted garden: hand-crafted copper and gold pieces, three difficulty levels against spirits, and a private room with a code for a game against a friend.",
-  "fr": "3D Chess - Arcane Edition est un jeu d'échecs dans un jardin enchanté : pièces en cuivre et en or, trois niveaux de difficulté contre des esprits, et une salle privée avec code pour jouer contre un ami."
- },
- "controls": {
-  "en": [
-   "Tap a piece to select it, then tap a highlighted square to move",
-   "Drag to turn the camera around the board, and pinch or use the mouse wheel to zoom",
-   "The hint button (the lamp) shows the best move three times per game, after a short clip"
-  ],
-  "fr": [
-   "Appuyer sur une pièce pour la sélectionner, puis sur une case éclairée pour la déplacer",
-   "Glisser pour faire tourner la caméra autour du plateau, et pincer ou utiliser la molette pour zoomer",
-   "Le bouton d'indice (la lampe) montre le meilleur coup trois fois par partie, après un court extrait"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "3D Chess - Arcane Edition: chess in an enchanted garden",
-   "description": "Chess with copper and gold pieces in an enchanted garden: three levels against spirits, a rotating camera, three hints a game and a private room code."
+  "slug": "3d-chess--arcane-edition",
+  "name": "3D Chess - Arcane Edition",
+  "publisher": "Playgama",
+  "category": "Strategy",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "3D Chess - Arcane Edition is chess in an enchanted garden: hand-crafted copper and gold pieces, three difficulty levels against spirits, and a private room with a code for a game against a friend.",
+    "fr": "3D Chess - Arcane Edition est un jeu d'échecs dans un jardin enchanté : pièces en cuivre et en or, trois niveaux de difficulté contre des esprits, et une salle privée avec code pour jouer contre un ami."
   },
-  "fr": {
-   "title": "3D Chess - Arcane Edition : les échecs dans un jardin enchanté",
-   "description": "Des échecs aux pièces de cuivre et d'or dans un jardin enchanté : trois niveaux contre des esprits, caméra mobile, trois indices et un code de salle."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What this version is",
-    "p": [
-     "3D Chess - Arcane Edition is chess set in an enchanted garden, with pieces the publisher describes as hand made from copper and gold.",
-     "The rules are the chess everyone knows, and what changes is the presentation, the opponent and the way the game is played on a screen.",
-     "The store data files it under strategy, two player, board and three dimensional games."
+  "controls": {
+    "en": [
+      "Tap a piece to select it, then tap a highlighted square to move",
+      "Drag to turn the camera around the board, and pinch or use the mouse wheel to zoom",
+      "The hint button (the lamp) shows the best move three times per game, after a short clip"
+    ],
+    "fr": [
+      "Appuyer sur une pièce pour la sélectionner, puis sur une case éclairée pour la déplacer",
+      "Glisser pour faire tourner la caméra autour du plateau, et pincer ou utiliser la molette pour zoomer",
+      "Le bouton d'indice (la lampe) montre le meilleur coup trois fois par partie, après un court extrait"
     ]
-   },
-   {
-    "h2": "How you move the pieces",
-    "p": [
-     "You tap a piece so it lights up, then tap a lit square and the piece moves there.",
-     "The lit squares are the legal moves, so you can start without having memorised how each piece travels.",
-     "Capturing happens by moving onto an opponent's square, and the aim is checkmate as in any chess."
+  },
+  "meta": {
+    "en": {
+      "title": "3D Chess - Arcane Edition: chess in an enchanted garden",
+      "description": "Chess with copper and gold pieces in an enchanted garden: three levels against spirits, a rotating camera, three hints a game and a private room code."
+    },
+    "fr": {
+      "title": "3D Chess - Arcane Edition : les échecs dans un jardin enchanté",
+      "description": "Des échecs aux pièces de cuivre et d'or dans un jardin enchanté : trois niveaux contre des esprits, caméra mobile, trois indices et un code de salle."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What this version is",
+        "p": [
+          "3D Chess - Arcane Edition is chess set in an enchanted garden, with pieces the publisher describes as hand made from copper and gold.",
+          "The rules are the chess everyone knows, and what changes is the presentation, the opponent and the way the game is played on a screen.",
+          "The store data files it under strategy, two player, board and three dimensional games."
+        ]
+      },
+      {
+        "h2": "How you move the pieces",
+        "p": [
+          "You tap a piece so it lights up, then tap a lit square and the piece moves there.",
+          "The lit squares are the legal moves, so you can start without having memorised how each piece travels.",
+          "Capturing happens by moving onto an opponent's square, and the aim is checkmate as in any chess."
+        ]
+      },
+      {
+        "h2": "What a 3D board means",
+        "p": [
+          "On a flat board you see the whole position at once, while in three dimensions you see what the camera faces.",
+          "Rotating therefore becomes part of the thinking, since before a move you turn the board to find the piece threatening you from the other side.",
+          "The feeling differs even though the rules do not, because here you watch the game from a player's angle rather than from above."
+        ]
+      },
+      {
+        "h2": "Three levels",
+        "p": [
+          "You play against spirits at three degrees of difficulty, from entertainment to a serious test of skill.",
+          "The publisher says the version suits both a learner and someone after a quick game.",
+          "The rules stay the same at every level, so what rises between them is the strength of the spirit you face."
+        ]
+      },
+      {
+        "h2": "The pieces as real pieces",
+        "p": [
+          "The publisher describes the pieces as hand made in copper and gold, and the setting as an enchanted garden."
+        ]
+      },
+      {
+        "h2": "The camera",
+        "p": [
+          "The camera turns by dragging and zooms with a pinch or the mouse wheel.",
+          "In chess that is not decoration, since a piece hidden at one level may be visible from another angle, and whoever leaves the camera fixed misses half the board."
+        ]
+      },
+      {
+        "h2": "The hint",
+        "p": [
+          "A hint button reveals the best move, and it can be used three times in a match, each time after a short clip.",
+          "The limit is on the number of uses rather than on time, so whoever spends it early loses it when it matters."
+        ]
+      },
+      {
+        "h2": "Where the hint actually helps",
+        "p": [
+          "The hint earns its place in the middle game, when threats multiply, and not in openings everyone already knows.",
+          "Three hints in a whole match is a deliberately small number, because an unlimited one would turn the play mechanical.",
+          "Anyone who wants to learn rather than to win uses it once, to see how the opponent is thinking."
+        ]
+      },
+      {
+        "h2": "Playing with a friend",
+        "p": [
+          "The first screen offers a game with a friend, which creates a private room and gives you a code to share.",
+          "A match between two people at a distance therefore runs on that code rather than on an account or a friend list."
+        ]
+      },
+      {
+        "h2": "The settings",
+        "p": [
+          "In the settings you change the difficulty, switch the move hints on or off, and mute the sound.",
+          "Those three are small but they shape a first experience: hints help a beginner and irritate an experienced player."
+        ]
+      },
+      {
+        "h2": "Language and phone",
+        "p": [
+          "Arabic (ar-EG) is among the twenty two languages, beside English, French, German, Spanish, Turkish and others.",
+          "The menus and settings inside the game read in Arabic, three platforms are listed, both orientations are accepted, and the publisher states there are no purchases inside it."
+        ]
+      },
+      {
+        "h2": "A first game",
+        "p": [
+          "Start at the easiest level even if you know chess, because the camera alone needs a match to get used to.",
+          "And do not spend the hint in the first ten moves, since openings are known and the hint pays off in the middle of the board.",
+          "Turn the camera every few moves, because what one angle hides another shows."
+        ]
+      },
+      {
+        "h2": "Two lines",
+        "p": [
+          "3D Chess - Arcane Edition is ordinary chess on a board you can turn, with lit squares showing every legal move.",
+          "Three spirit opponents cover the difficulty range, a hint button gives the best move three times a match, and a room code carries a game with a friend."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est cette version",
+        "p": [
+          "3D Chess - Arcane Edition est un jeu d'échecs dans un jardin enchanté, avec des pièces que l'éditeur décrit comme faites à la main en cuivre et en or.",
+          "Les règles sont celles que tout le monde connaît, et ce qui change est la présentation, l'adversaire et la façon de jouer sur un écran.",
+          "Il est classé en stratégie, deux joueurs, jeu de plateau et trois dimensions."
+        ]
+      },
+      {
+        "h2": "Comment déplacer les pièces",
+        "p": [
+          "On touche une pièce pour qu'elle s'illumine, puis une case éclairée pour l'y déplacer.",
+          "Les cases éclairées sont les coups légaux, donc on peut commencer sans avoir mémorisé la marche de chaque pièce.",
+          "La prise se fait en entrant sur la case d'une pièce adverse, et le but reste le mat comme aux échecs."
+        ]
+      },
+      {
+        "h2": "Ce que veut dire un plateau en 3D",
+        "p": [
+          "Sur un plateau plat, on voit toute la position d'un coup, alors qu'en trois dimensions on voit ce que la caméra regarde.",
+          "Tourner devient donc une part de la réflexion, car avant un coup on fait pivoter le plateau pour trouver la pièce qui menace de l'autre côté.",
+          "La sensation change même si les règles ne changent pas, car ici on suit la partie depuis l'angle d'un joueur et non depuis le dessus."
+        ]
+      },
+      {
+        "h2": "Trois niveaux",
+        "p": [
+          "On joue contre des esprits à trois degrés de difficulté, du divertissement à une vraie épreuve d'habileté.",
+          "L'éditeur dit que la version convient autant à qui apprend qu'à qui cherche une partie rapide.",
+          "Les règles restent les mêmes à chaque niveau, donc ce qui monte entre eux est la force de l'esprit affronté."
+        ]
+      },
+      {
+        "h2": "Des pièces comme de vrais objets",
+        "p": [
+          "L'éditeur décrit les pièces comme faites à la main en cuivre et en or, et le décor comme un jardin enchanté."
+        ]
+      },
+      {
+        "h2": "La caméra",
+        "p": [
+          "La caméra tourne en glissant et zoome par pincement ou à la molette.",
+          "Aux échecs ce n'est pas un ornement, car une pièce cachée sur un plan peut être visible sous un autre angle, et qui laisse la caméra fixe manque la moitié du plateau."
+        ]
+      },
+      {
+        "h2": "L'indice",
+        "p": [
+          "Un bouton d'indice révèle le meilleur coup, utilisable trois fois par partie, chaque fois après un court extrait.",
+          "La limite porte sur le nombre d'usages et non sur le temps, donc qui le dépense tôt le perd au moment utile."
+        ]
+      },
+      {
+        "h2": "Où l'indice sert vraiment",
+        "p": [
+          "L'indice gagne sa place au milieu de la partie, quand les menaces se multiplient, et non dans les ouvertures que tout le monde connaît.",
+          "Trois indices pour une partie entière est un chiffre volontairement petit, car un indice sans limite rendrait le jeu mécanique.",
+          "Qui veut apprendre plutôt que gagner l'utilise une fois, pour voir comment l'adversaire raisonne."
+        ]
+      },
+      {
+        "h2": "Jouer avec un ami",
+        "p": [
+          "Le premier écran propose une partie avec un ami, qui crée une salle privée et donne un code à partager.",
+          "Une partie entre deux personnes à distance passe donc par ce code et non par un compte ou une liste d'amis."
+        ]
+      },
+      {
+        "h2": "Les réglages",
+        "p": [
+          "Dans les réglages on change la difficulté, on active ou coupe les indices de coup, et on coupe le son."
+        ]
+      },
+      {
+        "h2": "Langue et téléphone",
+        "p": [
+          "L'arabe (ar-EG) fait partie des vingt-deux langues, avec l'anglais, le français, l'allemand, l'espagnol, le turc et d'autres.",
+          "Les menus et les réglages du jeu se lisent en arabe, trois plateformes sont annoncées, les deux orientations sont acceptées, et l'éditeur précise l'absence d'achats à l'intérieur."
+        ]
+      },
+      {
+        "h2": "Une première partie",
+        "p": [
+          "Commencez au niveau le plus facile même si vous connaissez les échecs, car la caméra seule demande une partie d'adaptation.",
+          "Et ne dépensez pas l'indice dans les dix premiers coups, les ouvertures étant connues et l'indice payant au milieu du plateau.",
+          "Faites tourner la caméra tous les quelques coups, car ce qu'un angle cache un autre le montre."
+        ]
+      },
+      {
+        "h2": "En deux lignes",
+        "p": [
+          "3D Chess - Arcane Edition est un jeu d'échecs ordinaire sur un plateau que l'on fait tourner, les cases éclairées montrant chaque coup légal.",
+          "Trois adversaires esprits couvrent la plage de difficulté, un bouton d'indice donne le meilleur coup trois fois par partie, et un code de salle porte une partie avec un ami."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "What a 3D board means",
-    "p": [
-     "On a flat board you see the whole position at once, while in three dimensions you see what the camera faces.",
-     "Rotating therefore becomes part of the thinking, since before a move you turn the board to find the piece threatening you from the other side.",
-     "The feeling differs even though the rules do not, because here you watch the game from a player's angle rather than from above."
+  },
+  "faq": {
+    "en": [
+      [
+        "How do I move a piece?",
+        "Tap the piece, then a highlighted square, and the highlighted squares are the legal moves."
+      ],
+      [
+        "How many difficulty levels?",
+        "Three, from amusement to a serious test."
+      ],
+      [
+        "How many hints per game?",
+        "Three, each after a short clip."
+      ],
+      [
+        "Can two people play remotely?",
+        "Yes, in a private room you create and share the code of."
+      ],
+      [
+        "Is the game in Arabic?",
+        "Yes. The menus inside the game are Arabic, and ar-EG is one of twenty-two languages."
+      ],
+      [
+        "Does it cost anything inside?",
+        "No, the store page lists no in-game purchase."
+      ]
+    ],
+    "fr": [
+      [
+        "Comment déplacer une pièce ?",
+        "On appuie sur la pièce, puis sur une case éclairée, et ces cases sont les coups légaux."
+      ],
+      [
+        "Combien de niveaux de difficulté ?",
+        "Trois, du divertissement à l'épreuve sérieuse."
+      ],
+      [
+        "Combien d'indices par partie ?",
+        "Trois, chacun après un court extrait."
+      ],
+      [
+        "Peut-on jouer avec un ami ?",
+        "Oui, dans une salle privée dont vous partagez le code."
+      ],
+      [
+        "L'arabe est-il proposé ?",
+        "Oui : l'arabe (ar-EG) est l'une des vingt-deux langues, et les menus du jeu sont en arabe."
+      ],
+      [
+        "Y a-t-il des achats dans le jeu ?",
+        "Non, aucun n'est mentionné."
+      ]
     ]
-   },
-   {
-    "h2": "Three levels",
-    "p": [
-     "You play against spirits at three degrees of difficulty, from entertainment to a serious test of skill.",
-     "The publisher says the version suits both a learner and someone after a quick game.",
-     "The rules stay the same at every level, so what rises between them is the strength of the spirit you face."
-    ]
-   },
-   {
-    "h2": "The pieces as real pieces",
-    "p": [
-     "The publisher describes the pieces as hand made in copper and gold, and the setting as an enchanted garden."
-    ]
-   },
-   {
-    "h2": "The camera",
-    "p": [
-     "The camera turns by dragging and zooms with a pinch or the mouse wheel.",
-     "In chess that is not decoration, since a piece hidden at one level may be visible from another angle, and whoever leaves the camera fixed misses half the board."
-    ]
-   },
-   {
-    "h2": "The hint",
-    "p": [
-     "A hint button reveals the best move, and it can be used three times in a match, each time after a short clip.",
-     "The limit is on the number of uses rather than on time, so whoever spends it early loses it when it matters."
-    ]
-   },
-   {
-    "h2": "Where the hint actually helps",
-    "p": [
-     "The hint earns its place in the middle game, when threats multiply, and not in openings everyone already knows.",
-     "Three hints in a whole match is a deliberately small number, because an unlimited one would turn the play mechanical.",
-     "Anyone who wants to learn rather than to win uses it once, to see how the opponent is thinking."
-    ]
-   },
-   {
-    "h2": "Playing with a friend",
-    "p": [
-     "The first screen offers a game with a friend, which creates a private room and gives you a code to share.",
-     "A match between two people at a distance therefore runs on that code rather than on an account or a friend list."
-    ]
-   },
-   {
-    "h2": "The settings",
-    "p": [
-     "In the settings you change the difficulty, switch the move hints on or off, and mute the sound.",
-     "Those three are small but they shape a first experience: hints help a beginner and irritate an experienced player."
-    ]
-   },
-   {
-    "h2": "Language and phone",
-    "p": [
-     "Arabic (ar-EG) is among the twenty two languages, beside English, French, German, Spanish, Turkish and others.",
-     "The menus and settings inside the game read in Arabic, three platforms are listed, both orientations are accepted, and the publisher states there are no purchases inside it."
-    ]
-   },
-   {
-    "h2": "A first game",
-    "p": [
-     "Start at the easiest level even if you know chess, because the camera alone needs a match to get used to.",
-     "And do not spend the hint in the first ten moves, since openings are known and the hint pays off in the middle of the board.",
-     "Turn the camera every few moves, because what one angle hides another shows."
-    ]
-   },
-   {
-    "h2": "Two lines",
-    "p": [
-     "3D Chess - Arcane Edition is ordinary chess on a board you can turn, with lit squares showing every legal move.",
-     "Three spirit opponents cover the difficulty range, a hint button gives the best move three times a match, and a room code carries a game with a friend."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est cette version",
-    "p": [
-     "3D Chess - Arcane Edition est un jeu d'échecs dans un jardin enchanté, avec des pièces que l'éditeur décrit comme faites à la main en cuivre et en or.",
-     "Les règles sont celles que tout le monde connaît, et ce qui change est la présentation, l'adversaire et la façon de jouer sur un écran.",
-     "La fiche du magasin le classe en stratégie, deux joueurs, jeu de plateau et trois dimensions."
-    ]
-   },
-   {
-    "h2": "Comment déplacer les pièces",
-    "p": [
-     "On touche une pièce pour qu'elle s'illumine, puis une case éclairée pour l'y déplacer.",
-     "Les cases éclairées sont les coups légaux, donc on peut commencer sans avoir mémorisé la marche de chaque pièce.",
-     "La prise se fait en entrant sur la case d'une pièce adverse, et le but reste le mat comme aux échecs."
-    ]
-   },
-   {
-    "h2": "Ce que veut dire un plateau en 3D",
-    "p": [
-     "Sur un plateau plat, on voit toute la position d'un coup, alors qu'en trois dimensions on voit ce que la caméra regarde.",
-     "Tourner devient donc une part de la réflexion, car avant un coup on fait pivoter le plateau pour trouver la pièce qui menace de l'autre côté.",
-     "La sensation change même si les règles ne changent pas, car ici on suit la partie depuis l'angle d'un joueur et non depuis le dessus."
-    ]
-   },
-   {
-    "h2": "Trois niveaux",
-    "p": [
-     "On joue contre des esprits à trois degrés de difficulté, du divertissement à une vraie épreuve d'habileté.",
-     "L'éditeur dit que la version convient autant à qui apprend qu'à qui cherche une partie rapide.",
-     "Les règles restent les mêmes à chaque niveau, donc ce qui monte entre eux est la force de l'esprit affronté."
-    ]
-   },
-   {
-    "h2": "Des pièces comme de vrais objets",
-    "p": [
-     "L'éditeur décrit les pièces comme faites à la main en cuivre et en or, et le décor comme un jardin enchanté."
-    ]
-   },
-   {
-    "h2": "La caméra",
-    "p": [
-     "La caméra tourne en glissant et zoome par pincement ou à la molette.",
-     "Aux échecs ce n'est pas un ornement, car une pièce cachée sur un plan peut être visible sous un autre angle, et qui laisse la caméra fixe manque la moitié du plateau."
-    ]
-   },
-   {
-    "h2": "L'indice",
-    "p": [
-     "Un bouton d'indice révèle le meilleur coup, utilisable trois fois par partie, chaque fois après un court extrait.",
-     "La limite porte sur le nombre d'usages et non sur le temps, donc qui le dépense tôt le perd au moment utile."
-    ]
-   },
-   {
-    "h2": "Où l'indice sert vraiment",
-    "p": [
-     "L'indice gagne sa place au milieu de la partie, quand les menaces se multiplient, et non dans les ouvertures que tout le monde connaît.",
-     "Trois indices pour une partie entière est un chiffre volontairement petit, car un indice sans limite rendrait le jeu mécanique.",
-     "Qui veut apprendre plutôt que gagner l'utilise une fois, pour voir comment l'adversaire raisonne."
-    ]
-   },
-   {
-    "h2": "Jouer avec un ami",
-    "p": [
-     "Le premier écran propose une partie avec un ami, qui crée une salle privée et donne un code à partager.",
-     "Une partie entre deux personnes à distance passe donc par ce code et non par un compte ou une liste d'amis."
-    ]
-   },
-   {
-    "h2": "Les réglages",
-    "p": [
-     "Dans les réglages on change la difficulté, on active ou coupe les indices de coup, et on coupe le son."
-    ]
-   },
-   {
-    "h2": "Langue et téléphone",
-    "p": [
-     "L'arabe (ar-EG) fait partie des vingt-deux langues, avec l'anglais, le français, l'allemand, l'espagnol, le turc et d'autres.",
-     "Les menus et les réglages du jeu se lisent en arabe, trois plateformes sont annoncées, les deux orientations sont acceptées, et l'éditeur précise l'absence d'achats à l'intérieur."
-    ]
-   },
-   {
-    "h2": "Une première partie",
-    "p": [
-     "Commencez au niveau le plus facile même si vous connaissez les échecs, car la caméra seule demande une partie d'adaptation.",
-     "Et ne dépensez pas l'indice dans les dix premiers coups, les ouvertures étant connues et l'indice payant au milieu du plateau.",
-     "Faites tourner la caméra tous les quelques coups, car ce qu'un angle cache un autre le montre."
-    ]
-   },
-   {
-    "h2": "En deux lignes",
-    "p": [
-     "3D Chess - Arcane Edition est un jeu d'échecs ordinaire sur un plateau que l'on fait tourner, les cases éclairées montrant chaque coup légal.",
-     "Trois adversaires esprits couvrent la plage de difficulté, un bouton d'indice donne le meilleur coup trois fois par partie, et un code de salle porte une partie avec un ami."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How do I move a piece?",
-    "Tap the piece, then a highlighted square, and the highlighted squares are the legal moves."
-   ],
-   [
-    "How many difficulty levels?",
-    "Three, from amusement to a serious test."
-   ],
-   [
-    "How many hints per game?",
-    "Three, each after a short clip."
-   ],
-   [
-    "Can two people play remotely?",
-    "Yes, in a private room you create and share the code of."
-   ],
-   [
-    "Is the game in Arabic?",
-    "Yes. The menus inside the game are Arabic, and ar-EG is one of twenty-two languages."
-   ],
-   [
-    "Does it cost anything inside?",
-    "No, the store page lists no in-game purchase."
-   ]
-  ],
-  "fr": [
-   [
-    "Comment déplacer une pièce ?",
-    "On appuie sur la pièce, puis sur une case éclairée, et ces cases sont les coups légaux."
-   ],
-   [
-    "Combien de niveaux de difficulté ?",
-    "Trois, du divertissement à l'épreuve sérieuse."
-   ],
-   [
-    "Combien d'indices par partie ?",
-    "Trois, chacun après un court extrait."
-   ],
-   [
-    "Peut-on jouer avec un ami ?",
-    "Oui, dans une salle privée dont vous partagez le code."
-   ],
-   [
-    "L'arabe est-il proposé ?",
-    "Oui : l'arabe (ar-EG) est l'une des vingt-deux langues, et les menus du jeu sont en arabe."
-   ],
-   [
-    "Y a-t-il des achats dans le jeu ?",
-    "Non, la fiche de ce jeu n'en mentionne aucun."
-   ]
-  ]
- },
- "notes": "EN and FR block for 3d-chess--arcane-edition. Facts mirror the Arabic block at tools/gen/ar_playgama/3d-chess--arcane-edition.ar.json exactly, which comes from the Playgama catalogue record: 3D chess in an enchanted garden with hand-crafted copper and gold pieces, standard chess rules, tap a piece then a highlighted square to move, drag to rotate the camera, pinch or scroll to zoom, a Hint button that reveals the best move three times per game via a short ad, settings for difficulty, move hints and audio, Play a Friend creates a private room with a shareable code, 22 languages incl ar-EG with an Arabic interface, no in-game purchases, both orientations, Android/iOS/Desktop. Engine strength is not in the record. Not played by us; the article says so."
+  },
+  "notes": "EN and FR block for 3d-chess--arcane-edition. Facts mirror the Arabic block at tools/gen/ar_playgama/3d-chess--arcane-edition.ar.json exactly, which comes from the Playgama catalogue record: 3D chess in an enchanted garden with hand-crafted copper and gold pieces, standard chess rules, tap a piece then a highlighted square to move, drag to rotate the camera, pinch or scroll to zoom, a Hint button that reveals the best move three times per game via a short ad, settings for difficulty, move hints and audio, Play a Friend creates a private room with a shareable code, 22 languages incl ar-EG with an Arabic interface, no in-game purchases, both orientations, Android/iOS/Desktop. Engine strength is not in the record. Not played by us; the article says so."
 }

@@ -1,223 +1,223 @@
 {
- "slug": "laser-survivor",
- "name": "Laser Survivor",
- "publisher": "Playgama",
- "category": "Action",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Laser Survivor is a roguelike survival action game in a cyberpunk world after the collapse, where a rift opened in the dimensions and hordes of demons came out of it. Five heroes, runs generated at random, pixel art and chiptune music, on phone and computer, in English only.",
-  "fr": "Laser Survivor est un jeu d'action et de survie roguelike dans un monde cyberpunk d'après l'effondrement, où une faille s'est ouverte entre les dimensions et en a laissé sortir des hordes de démons. Cinq héros, des parties générées au hasard, du pixel art et de la musique chiptune, sur téléphone et ordinateur, en anglais uniquement."
- },
- "controls": {
-  "en": [
-   "On a keyboard: the arrow keys or WASD to move the character, and the mouse works as well",
-   "On a phone: touch controls to move the character"
-  ],
-  "fr": [
-   "Au clavier : les flèches ou WASD pour déplacer le personnage, et la souris fonctionne aussi",
-   "Sur téléphone : des commandes tactiles pour déplacer le personnage"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Laser Survivor: a cyberpunk roguelike with five heroes",
-   "description": "A roguelike survival action game: five heroes, five maps, ten active weapons and ten passive abilities, random runs, pixel art and chiptune."
+  "slug": "laser-survivor",
+  "name": "Laser Survivor",
+  "publisher": "Playgama",
+  "category": "Action",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Laser Survivor is a roguelike survival action game in a cyberpunk world after the collapse, where a rift opened in the dimensions and hordes of demons came out of it. Five heroes, runs generated at random, pixel art and chiptune music, on phone and computer, in English only.",
+    "fr": "Laser Survivor est un jeu d'action et de survie roguelike dans un monde cyberpunk d'après l'effondrement, où une faille s'est ouverte entre les dimensions et en a laissé sortir des hordes de démons. Cinq héros, des parties générées au hasard, du pixel art et de la musique chiptune, sur téléphone et ordinateur, en anglais uniquement."
   },
-  "fr": {
-   "title": "Laser Survivor : un roguelike cyberpunk à cinq héros",
-   "description": "Un jeu d'action roguelike : cinq héros, cinq cartes, dix armes actives et dix capacités passives, parties générées au hasard, pixel art et chiptune."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Laser Survivor is",
-    "p": [
-     "A roguelike survival action game in a cyberpunk world after the collapse, where a rift opened in the dimensions and hordes of demons came out of it.",
-     "The publisher files it under action, survival and phone games, and its tags point at roguelike, dungeons and pixel art."
+  "controls": {
+    "en": [
+      "On a keyboard: the arrow keys or WASD to move the character, and the mouse works as well",
+      "On a phone: touch controls to move the character"
+    ],
+    "fr": [
+      "Au clavier : les flèches ou WASD pour déplacer le personnage, et la souris fonctionne aussi",
+      "Sur téléphone : des commandes tactiles pour déplacer le personnage"
     ]
-   },
-   {
-    "h2": "The five heroes",
-    "p": [
-     "There are five heroes, each with a different core ability. Blaze fires bullets that home in on the nearest enemy. Neon makes a shield of energy that hurts whoever comes close. Hunter throws explosives that create lethal zones he controls on the field.",
-     "Slash cuts horizontally and vertically and pierces whole crowds, and Jaxx is a huge fighter with area damage that grows over time. The hero you pick sets how you play from the first minute, and the hordes come in waves, so the question is how you last."
+  },
+  "meta": {
+    "en": {
+      "title": "Laser Survivor: a cyberpunk roguelike with five heroes",
+      "description": "A roguelike survival action game: five heroes, five maps, ten active weapons and ten passive abilities, random runs, pixel art and chiptune."
+    },
+    "fr": {
+      "title": "Laser Survivor : un roguelike cyberpunk à cinq héros",
+      "description": "Un jeu d'action roguelike : cinq héros, cinq cartes, dix armes actives et dix capacités passives, parties générées au hasard, pixel art et chiptune."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Laser Survivor is",
+        "p": [
+          "A roguelike survival action game in a cyberpunk world after the collapse, where a rift opened in the dimensions and hordes of demons came out of it.",
+          "The publisher files it under action, survival and phone games, and its tags point at roguelike, dungeons and pixel art."
+        ]
+      },
+      {
+        "h2": "The five heroes",
+        "p": [
+          "There are five heroes, each with a different core ability. Blaze fires bullets that home in on the nearest enemy. Neon makes a shield of energy that hurts whoever comes close. Hunter throws explosives that create lethal zones he controls on the field.",
+          "Slash cuts horizontally and vertically and pierces whole crowds, and Jaxx is a huge fighter with area damage that grows over time. The hero you pick sets how you play from the first minute, and the hordes come in waves, so the question is how you last."
+        ]
+      },
+      {
+        "h2": "Runs at random",
+        "p": [
+          "Every run is different: spawn points, weapons and abilities are generated at random, so you build your arsenal while you play.",
+          "The publisher lists 10 active weapons and 10 passive abilities, 8 missions and 11 upgrades, so the choice in a run sits inside a larger set than what you are carrying."
+        ]
+      },
+      {
+        "h2": "What roguelike means here",
+        "p": [
+          "The tag means a run starts at a point and ends, and what you collect inside it does not come out with you as it is. But the game has 11 permanent upgrades earned with progress.",
+          "So losing is not zero: you go back into the next run knowing the map and the enemies, and carrying an upgrade you bought with what you did."
+        ]
+      },
+      {
+        "h2": "The five maps",
+        "p": [
+          "Five maps: the lab, the forest, the crypt, the factory and the dungeons, each full of demon hordes.",
+          "There are also collectibles and lore to gather, and those explain the origin of the rift and the story of the invasion, so the story is discovered by playing rather than by being told."
+        ]
+      },
+      {
+        "h2": "The look and the sound",
+        "p": [
+          "The art is pixel work in neon colours. The publisher says the art and the play are by the team Felicity, and the chiptune music is by Drozerix in an eighties style.",
+          "That is part of the experience and not an addition: the visual and audio style is what makes a short run feel like an old arcade game."
+        ]
+      },
+      {
+        "h2": "The controls and one language",
+        "p": [
+          "On a keyboard the arrow keys or WASD move the character, and the mouse works as well. On a phone the movement is on touch.",
+          "Laser Survivor supports one language, English. Arabic is absent from Laser Survivor's list, so the interface stays in English. Laser Survivor is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
+        ]
+      },
+      {
+        "h2": "Tips for a new player",
+        "p": [
+          "Take what you find and do not wait for your favourite weapon: the run is random, and waiting means facing the horde with what does not suit you.",
+          "Start with the hero whose ability you understand, since the difference between homing, piercing and area damage is large in a first run. Read the wave's map before you move, because enemies come from directions you did not choose. And gather the collectibles when the road is safe, since the story does not fight beside you."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "Laser Survivor is for anyone who likes five heroes, five maps and a run that is dealt fresh each time rather than repeated.",
+          "One language is declared, so the interface stays English, and the controls work on keys or on a phone.",
+          "Five heroes and five maps are what the run draws from, and the roguelike part is that the draw changes rather than the maps.",
+          "The look and the sound carry the mood the publisher describes, and a run ends when the lasers catch you rather than at a chapter break.",
+          "A new player should spend the first runs learning what a hero can survive, because a hero that suits one map may not suit the next."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Laser Survivor",
+        "p": [
+          "Un jeu d'action et de survie roguelike dans un monde cyberpunk d'après l'effondrement, où une faille s'est ouverte entre les dimensions et en a laissé sortir des hordes de démons.",
+          "L'éditeur le classe en action, survie et jeux pour téléphone, et ses étiquettes renvoient au roguelike, aux donjons et au pixel art."
+        ]
+      },
+      {
+        "h2": "Les cinq héros",
+        "p": [
+          "Il y a cinq héros, chacun avec une capacité principale différente. Blaze tire des balles qui poursuivent l'ennemi le plus proche. Neon fabrique un bouclier d'énergie qui blesse quiconque s'approche. Hunter lance des explosifs qui créent des zones mortelles qu'il contrôle sur le terrain.",
+          "Slash coupe à l'horizontale et à la verticale et traverse les foules entières, et Jaxx est un combattant massif aux dégâts de zone qui montent avec le temps. Le héros choisi fixe la façon de jouer dès la première minute, et les hordes viennent par vagues : la question est de tenir."
+        ]
+      },
+      {
+        "h2": "Des parties au hasard",
+        "p": [
+          "Chaque partie est différente : les points d'apparition, les armes et les capacités sont générés au hasard, donc on construit son arsenal en jouant.",
+          "L'éditeur annonce 10 armes actives et 10 capacités passives, 8 missions et 11 améliorations, donc le choix d'une partie se situe dans un ensemble plus large que ce qu'on porte."
+        ]
+      },
+      {
+        "h2": "Ce que roguelike veut dire ici",
+        "p": [
+          "L'étiquette signifie qu'une partie commence et se termine, et que ce qu'on y ramasse n'en ressort pas tel quel. Mais le jeu compte 11 améliorations permanentes gagnées avec la progression.",
+          "Perdre n'est donc pas zéro : on revient dans la partie suivante en connaissant la carte et les ennemis, avec une amélioration payée par ce qu'on a fait."
+        ]
+      },
+      {
+        "h2": "Les cinq cartes",
+        "p": [
+          "Cinq cartes : le laboratoire, la forêt, la crypte, l'usine et les donjons, chacune pleine de hordes de démons.",
+          "Il y a aussi des objets à collectionner et une histoire à rassembler, et ce sont eux qui expliquent l'origine de la faille et le récit de l'invasion : l'histoire se découvre en jouant plutôt qu'en étant racontée."
+        ]
+      },
+      {
+        "h2": "L'allure et le son",
+        "p": [
+          "Le dessin est en pixels et en couleurs néon. L'éditeur indique que le graphisme et le jeu sont de l'équipe Felicity, et que la musique chiptune est de Drozerix dans un style années quatre-vingt.",
+          "Cela fait partie de l'expérience et non d'un ajout : le style visuel et sonore est ce qui donne à une partie courte la sensation d'un vieux jeu d'arcade."
+        ]
+      },
+      {
+        "h2": "Les commandes et une seule langue",
+        "p": [
+          "Au clavier, les flèches ou WASD déplacent le personnage, et la souris fonctionne aussi. Sur téléphone, le déplacement se fait au tactile.",
+          "Laser Survivor ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de Laser Survivor, donc l'interface reste en anglais. Laser Survivor est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
+        ]
+      },
+      {
+        "h2": "Conseils pour un nouveau joueur",
+        "p": [
+          "Prenez ce que vous trouvez et n'attendez pas votre arme préférée : la partie est aléatoire, et attendre revient à affronter la horde avec ce qui ne vous convient pas.",
+          "Commencez par le héros dont vous comprenez la capacité, la différence entre poursuite, percement et dégâts de zone étant grande dans une première partie. Lisez la carte avant d'avancer, les ennemis venant de directions que vous n'avez pas choisies. Et ramassez les objets quand la route est sûre, l'histoire ne combattant pas à vos côtés."
+        ]
+      },
+      {
+        "h2": "À qui cela convient",
+        "p": [
+          "Laser Survivor est pour qui aime cinq héros, cinq cartes et une manche distribuée à neuf à chaque fois plutôt que répétée.",
+          "Une seule langue est annoncée, donc l'interface reste en anglais, et les commandes marchent au clavier comme sur téléphone.",
+          "Cinq héros et cinq cartes sont ce dont la manche dispose, et le côté roguelike veut dire que le tirage change et non les cartes.",
+          "L'allure et le son portent l'ambiance décrite par l'éditeur, et une manche se termine quand les lasers vous attrapent et non à une fin de chapitre."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "Runs at random",
-    "p": [
-     "Every run is different: spawn points, weapons and abilities are generated at random, so you build your arsenal while you play.",
-     "The publisher lists 10 active weapons and 10 passive abilities, 8 missions and 11 upgrades, so the choice in a run sits inside a larger set than what you are carrying."
+  },
+  "faq": {
+    "en": [
+      [
+        "Is Laser Survivor free?",
+        "Laser Survivor plays in the browser, and the publisher states there are no in-game purchases."
+      ],
+      [
+        "Does it support Arabic?",
+        "No. It supports English only."
+      ],
+      [
+        "How many heroes are there?",
+        "Five: Blaze, Neon, Hunter, Slash and Jaxx, each with a different ability."
+      ],
+      [
+        "Are the runs the same?",
+        "No. Spawn points, weapons and abilities are generated at random in every run."
+      ],
+      [
+        "How many maps are there?",
+        "Five: the lab, the forest, the crypt, the factory and the dungeons."
+      ],
+      [
+        "Does Laser Survivor work on a phone?",
+        "Yes. It is listed for Android and iOS with touch controls, and the screen accepts both orientations."
+      ]
+    ],
+    "fr": [
+      [
+        "Laser Survivor est-il gratuit ?",
+        "Laser Survivor se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+      ],
+      [
+        "L'arabe figure t il parmi les langues de Laser Survivor ?",
+        "Non. Seul l'anglais existe dans Laser Survivor."
+      ],
+      [
+        "Combien y a-t-il de héros ?",
+        "Cinq : Blaze, Neon, Hunter, Slash et Jaxx, chacun avec une capacité différente."
+      ],
+      [
+        "Les parties se ressemblent-elles ?",
+        "Non. Les points d'apparition, les armes et les capacités sont générés au hasard à chaque partie."
+      ],
+      [
+        "Combien de cartes compte Laser Survivor ?",
+        "Cinq : le laboratoire, la forêt, la crypte, l'usine et les donjons."
+      ],
+      [
+        "Laser Survivor fonctionne t il sur téléphone ?",
+        "Oui. Il est annoncé pour Android et iOS avec des commandes tactiles, et l'écran accepte les deux orientations."
+      ]
     ]
-   },
-   {
-    "h2": "What roguelike means here",
-    "p": [
-     "The tag means a run starts at a point and ends, and what you collect inside it does not come out with you as it is. But the game has 11 permanent upgrades earned with progress.",
-     "So losing is not zero: you go back into the next run knowing the map and the enemies, and carrying an upgrade you bought with what you did."
-    ]
-   },
-   {
-    "h2": "The five maps",
-    "p": [
-     "Five maps: the lab, the forest, the crypt, the factory and the dungeons, each full of demon hordes.",
-     "There are also collectibles and lore to gather, and those explain the origin of the rift and the story of the invasion, so the story is discovered by playing rather than by being told."
-    ]
-   },
-   {
-    "h2": "The look and the sound",
-    "p": [
-     "The art is pixel work in neon colours. The publisher says the art and the play are by the team Felicity, and the chiptune music is by Drozerix in an eighties style.",
-     "That is part of the experience and not an addition: the visual and audio style is what makes a short run feel like an old arcade game."
-    ]
-   },
-   {
-    "h2": "The controls and one language",
-    "p": [
-     "On a keyboard the arrow keys or WASD move the character, and the mouse works as well. On a phone the movement is on touch.",
-     "Laser Survivor supports one language, English. Arabic is absent from Laser Survivor's list, so this page is in Arabic while the interface is in English. Laser Survivor is listed for Android, iOS and desktop, accepts both orientations, and has no in-game purchases."
-    ]
-   },
-   {
-    "h2": "Tips for a new player",
-    "p": [
-     "Take what you find and do not wait for your favourite weapon: the run is random, and waiting means facing the horde with what does not suit you.",
-     "Start with the hero whose ability you understand, since the difference between homing, piercing and area damage is large in a first run. Read the wave's map before you move, because enemies come from directions you did not choose. And gather the collectibles when the road is safe, since the story does not fight beside you."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "Laser Survivor is for anyone who likes five heroes, five maps and a run that is dealt fresh each time rather than repeated.",
-     "One language is declared, so the interface stays English, and the controls work on keys or on a phone.",
-     "Five heroes and five maps are what the run draws from, and the roguelike part is that the draw changes rather than the maps.",
-     "The look and the sound carry the mood the publisher describes, and a run ends when the lasers catch you rather than at a chapter break.",
-     "A new player should spend the first runs learning what a hero can survive, because a hero that suits one map may not suit the next."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Laser Survivor",
-    "p": [
-     "Un jeu d'action et de survie roguelike dans un monde cyberpunk d'après l'effondrement, où une faille s'est ouverte entre les dimensions et en a laissé sortir des hordes de démons.",
-     "L'éditeur le classe en action, survie et jeux pour téléphone, et ses étiquettes renvoient au roguelike, aux donjons et au pixel art."
-    ]
-   },
-   {
-    "h2": "Les cinq héros",
-    "p": [
-     "Il y a cinq héros, chacun avec une capacité principale différente. Blaze tire des balles qui poursuivent l'ennemi le plus proche. Neon fabrique un bouclier d'énergie qui blesse quiconque s'approche. Hunter lance des explosifs qui créent des zones mortelles qu'il contrôle sur le terrain.",
-     "Slash coupe à l'horizontale et à la verticale et traverse les foules entières, et Jaxx est un combattant massif aux dégâts de zone qui montent avec le temps. Le héros choisi fixe la façon de jouer dès la première minute, et les hordes viennent par vagues : la question est de tenir."
-    ]
-   },
-   {
-    "h2": "Des parties au hasard",
-    "p": [
-     "Chaque partie est différente : les points d'apparition, les armes et les capacités sont générés au hasard, donc on construit son arsenal en jouant.",
-     "L'éditeur annonce 10 armes actives et 10 capacités passives, 8 missions et 11 améliorations, donc le choix d'une partie se situe dans un ensemble plus large que ce qu'on porte."
-    ]
-   },
-   {
-    "h2": "Ce que roguelike veut dire ici",
-    "p": [
-     "L'étiquette signifie qu'une partie commence et se termine, et que ce qu'on y ramasse n'en ressort pas tel quel. Mais le jeu compte 11 améliorations permanentes gagnées avec la progression.",
-     "Perdre n'est donc pas zéro : on revient dans la partie suivante en connaissant la carte et les ennemis, avec une amélioration payée par ce qu'on a fait."
-    ]
-   },
-   {
-    "h2": "Les cinq cartes",
-    "p": [
-     "Cinq cartes : le laboratoire, la forêt, la crypte, l'usine et les donjons, chacune pleine de hordes de démons.",
-     "Il y a aussi des objets à collectionner et une histoire à rassembler, et ce sont eux qui expliquent l'origine de la faille et le récit de l'invasion : l'histoire se découvre en jouant plutôt qu'en étant racontée."
-    ]
-   },
-   {
-    "h2": "L'allure et le son",
-    "p": [
-     "Le dessin est en pixels et en couleurs néon. L'éditeur indique que le graphisme et le jeu sont de l'équipe Felicity, et que la musique chiptune est de Drozerix dans un style années quatre-vingt.",
-     "Cela fait partie de l'expérience et non d'un ajout : le style visuel et sonore est ce qui donne à une partie courte la sensation d'un vieux jeu d'arcade."
-    ]
-   },
-   {
-    "h2": "Les commandes et une seule langue",
-    "p": [
-     "Au clavier, les flèches ou WASD déplacent le personnage, et la souris fonctionne aussi. Sur téléphone, le déplacement se fait au tactile.",
-     "Laser Survivor ne prend en charge qu'une langue, l'anglais. L'arabe est absent de la liste de Laser Survivor, donc cette page est en arabe et l'interface en anglais. Laser Survivor est annoncé pour Android, iOS et ordinateur, accepte les deux orientations, et ne comporte aucun achat intégré."
-    ]
-   },
-   {
-    "h2": "Conseils pour un nouveau joueur",
-    "p": [
-     "Prenez ce que vous trouvez et n'attendez pas votre arme préférée : la partie est aléatoire, et attendre revient à affronter la horde avec ce qui ne vous convient pas.",
-     "Commencez par le héros dont vous comprenez la capacité, la différence entre poursuite, percement et dégâts de zone étant grande dans une première partie. Lisez la carte avant d'avancer, les ennemis venant de directions que vous n'avez pas choisies. Et ramassez les objets quand la route est sûre, l'histoire ne combattant pas à vos côtés."
-    ]
-   },
-   {
-    "h2": "À qui cela convient",
-    "p": [
-     "Laser Survivor est pour qui aime cinq héros, cinq cartes et une manche distribuée à neuf à chaque fois plutôt que répétée.",
-     "Une seule langue est annoncée, donc l'interface reste en anglais, et les commandes marchent au clavier comme sur téléphone.",
-     "Cinq héros et cinq cartes sont ce dont la manche dispose, et le côté roguelike veut dire que le tirage change et non les cartes.",
-     "L'allure et le son portent l'ambiance décrite par l'éditeur, et une manche se termine quand les lasers vous attrapent et non à une fin de chapitre."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "Is Laser Survivor free?",
-    "Laser Survivor plays in the browser, and the publisher states there are no in-game purchases."
-   ],
-   [
-    "Does it support Arabic?",
-    "No. It supports English only."
-   ],
-   [
-    "How many heroes are there?",
-    "Five: Blaze, Neon, Hunter, Slash and Jaxx, each with a different ability."
-   ],
-   [
-    "Are the runs the same?",
-    "No. Spawn points, weapons and abilities are generated at random in every run."
-   ],
-   [
-    "How many maps are there?",
-    "Five: the lab, the forest, the crypt, the factory and the dungeons."
-   ],
-   [
-    "Does Laser Survivor work on a phone?",
-    "Yes. It is listed for Android and iOS with touch controls, and the screen accepts both orientations."
-   ]
-  ],
-  "fr": [
-   [
-    "Laser Survivor est-il gratuit ?",
-    "Laser Survivor se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
-   ],
-   [
-    "L'arabe figure t il parmi les langues de Laser Survivor ?",
-    "Non. Seul l'anglais existe dans Laser Survivor."
-   ],
-   [
-    "Combien y a-t-il de héros ?",
-    "Cinq : Blaze, Neon, Hunter, Slash et Jaxx, chacun avec une capacité différente."
-   ],
-   [
-    "Les parties se ressemblent-elles ?",
-    "Non. Les points d'apparition, les armes et les capacités sont générés au hasard à chaque partie."
-   ],
-   [
-    "Combien de cartes compte Laser Survivor ?",
-    "Cinq : le laboratoire, la forêt, la crypte, l'usine et les donjons."
-   ],
-   [
-    "Laser Survivor fonctionne t il sur téléphone ?",
-    "Oui. Il est annoncé pour Android et iOS avec des commandes tactiles, et l'écran accepte les deux orientations."
-   ]
-  ]
- },
- "notes": "EN and FR block for laser-survivor, first of the three follow-up games. Facts mirror the Arabic block at tools/gen/ar_playgama/laser-survivor.ar.json exactly, which comes from the Playgama catalogue record: cyberpunk roguelike action-adventure survival after the collapse, a dimensional rift and demon hordes, five heroes with distinct abilities (Blaze homing bullets, Neon damage shield, Hunter explosive zones, Slash horizontal and vertical piercing cuts, Jaxx scaling area damage), randomised spawns weapons and abilities, five maps Lab Forest Crypt Factory Dungeon, 10 active weapons and 10 passive abilities, 8 missions and 11 upgrades, collectibles and lore, pixel art by Felicity, chiptune by Drozerix in an eighties style, controls arrows WASD mouse and touch, English only, both orientations, Android iOS Desktop, no in-game purchases. Not played by us and the article says so. Same key set as the Arabic file with en and fr in place of ar."
+  },
+  "notes": "EN and FR block for laser-survivor, first of the three follow-up games. Facts mirror the Arabic block at tools/gen/ar_playgama/laser-survivor.ar.json exactly, which comes from the Playgama catalogue record: cyberpunk roguelike action-adventure survival after the collapse, a dimensional rift and demon hordes, five heroes with distinct abilities (Blaze homing bullets, Neon damage shield, Hunter explosive zones, Slash horizontal and vertical piercing cuts, Jaxx scaling area damage), randomised spawns weapons and abilities, five maps Lab Forest Crypt Factory Dungeon, 10 active weapons and 10 passive abilities, 8 missions and 11 upgrades, collectibles and lore, pixel art by Felicity, chiptune by Drozerix in an eighties style, controls arrows WASD mouse and touch, English only, both orientations, Android iOS Desktop, no in-game purchases. Not played by us and the article says so. Same key set as the Arabic file with en and fr in place of ar."
 }

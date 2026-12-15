@@ -71,7 +71,7 @@
    {
     "h2": "وضع المغامرة",
     "p": [
-     "في وضع المغامرة تمشي في مئات المستويات، والناشر لا يذكر عددًا دقيقًا فلا نكتب رقمًا.",
+     "في وضع المغامرة تمشي في مئات المستويات، والناشر لا يذكر عددًا دقيقًا ولا تفصيل له في وصف الناشر.",
      "والمطلوب في كل مستوى أن تخطّط للضربات المرتدة عن الجدران لتدمير فقاعات يصعب الوصول إليها مباشرة، وأن تفتح الفقاعات الخاصة، وأن تواجه صعوبة تزيد مستوى بعد مستوى."
     ]
    },
@@ -153,9 +153,10 @@
     ]
    },
    {
-    "h2": "خلاصة الفقاعات",
+    "h2": "ما يجب أن تعرفه قبل البدء",
     "p": [
-     "تصويب وإطلاق ومطابقة ثلاثة من لون واحد، ووضع مغامرة بمئات المستويات ووضع تحدٍّ تزحف فيه الكتلة نحوك."
+     "لم نلعب Shoot the Bubble، وكل ما في وصف الناشر منقول من وصف الناشر وتعليماته: قاعدة المطابقة، ووضع المغامرة بمئاته، ووضع التحدي وحدّ الخطر، وأنواع الفقاعات الخاصة، وطريقة التصويب على الحاسوب والهاتف.",
+     "ولا ندّعي أننا جرّبنا مستوى ولا أننا صنعنا رقمًا قياسيًا، ولا أن أي شراء جرى."
     ]
    }
   ],
@@ -163,184 +164,178 @@
    {
     "h2": "The old rule that still works",
     "p": [
-     "Match three bubbles of one colour or more and they burst, and the board empties one cluster at a time.",
-     "Every shot counts, and the publisher notes that the best clusters can hand you record scores."
+     "The idea is simple: you match three or more bubbles of the same colour and they pop, and you empty the board bubble by bubble.",
+     "Every shot counts, and the publisher says the best groups can give you record scores."
     ]
    },
    {
-    "h2": "Why the format lasted",
+    "h2": "Why this kind of game lasts",
     "p": [
-     "Bubble shooting is one of the oldest and most widespread kinds of game, and the reason is that it comes down to two skills: reading the board and working out an angle.",
-     "The publisher says the game has won millions of players, a figure that comes from the publisher and is repeated here as it stands.",
-     "What matters is that nothing here needs a long explanation: you understand it from the first shot and you command it after twenty."
+     "The bubble shooter is one of the oldest kinds of game and one of the most widespread, because it comes down to two skills: reading the board and working out the angle.",
+     "The publisher says the game has won millions of players, which is a number of theirs that we report as it stands and do not check.",
+     "What matters to us is that there is nothing here to learn from a long explanation: you understand it on the first shot and master it after twenty."
     ]
    },
    {
     "h2": "Adventure mode",
     "p": [
-     "Adventure mode walks you through hundreds of levels.",
-     "Each one asks you to plan bank shots off the walls for bubbles that are hard to reach directly, to open the special bubbles, and to face a difficulty that climbs level after level."
-    ]
-   },
-   {
-    "h2": "The first three minutes",
-    "p": [
-     "A cluster of bubbles sits at the top of the screen, a launcher sits at the bottom, and one bubble waits in your hand.",
-     "Look at the colour you are holding, find two groups of that colour, and choose the one that drops more when it bursts.",
-     "And do not fire at the first colour you see: a shot that bursts nothing adds a bubble to the board, and that is a debt you pay later."
+     "In Adventure Mode you move through hundreds of levels, and the publisher gives no exact number, so we write no figure.",
+     "In each level you plan bank shots off the walls to destroy bubbles you cannot reach directly, open the special bubbles, and face a difficulty that rises level by level."
     ]
    },
    {
     "h2": "Challenge mode",
     "p": [
-     "In challenge mode the mass of bubbles creeps towards you, and you build clusters to push it back.",
-     "The line you must not cross is the danger line, and the publisher poses the question it sets: how long do you hold?",
-     "The difference from the adventure is where a loss comes from, since here it comes from a mass that reached the danger line and left no room to aim."
+     "In Challenge Mode the block of bubbles moves toward you constantly, and you have to make groups to push it back.",
+     "The line you must not cross is the danger line, and the question the publisher asks is how long you last.",
+     "The difference from Adventure Mode is that the loss here is not a level you missed but a block that reached the danger line with no room left to aim."
     ]
    },
    {
     "h2": "The special bubbles",
     "p": [
-     "A lightning bubble detonates a number of bubbles carrying the colour it strikes.",
-     "A bomb bubble destroys everything around the point where it lands.",
-     "A fire bubble and a mystery bubble add planning and surprises, as the publisher describes them.",
-     "And these bubbles open with progress in adventure mode rather than being there from the start."
+     "The Lightning bubble pops a number of the bubbles carrying the colour it hits.",
+     "The Bomb bubble destroys everything around the point where it lands.",
+     "The Fire bubble and the Mystery bubble add planning and surprises, as the publisher describes them, and the special bubbles open as you progress in Adventure Mode rather than from the start."
     ]
    },
    {
     "h2": "The bank shot",
     "p": [
-     "The most useful skill in this format is not direct aim but the angle, since a bubble fired at a side wall rebounds and reaches a group that was hidden.",
-     "The aiming line starts at the launcher at the bottom and shows the path, and the shot is built on it before you release."
+     "The most important skill in this kind of game is not direct aiming but the angle: you fire the bubble so it bounces off a side wall and reaches a hidden group.",
+     "The aiming line starts at the launcher at the bottom and shows the path, and the shot is built on it before you fire."
     ]
    },
    {
-    "h2": "The two modes side by side",
+    "h2": "Controls",
     "p": [
-     "The adventure is played at a calmer pace: the board stays still and the job is to clear it or to meet the level's goal.",
-     "The challenge turns that around, because the mass moves, there is no time for long thought, and one bad shot brings the danger line closer.",
-     "So learn in the adventure and move to the challenge afterwards, never the other way round."
+     "On a computer you move the mouse to change the aiming line and press the left button to fire the bubble in the direction shown.",
+     "On a phone you put your finger on the screen and drag it to change the direction, then lift your finger or tap the screen to fire, and the aiming line is always visible."
     ]
    },
    {
-    "h2": "Aiming on a computer and a phone",
+    "h2": "The Arabic interface, and the phone",
     "p": [
-     "On a computer you move the mouse to shift the aiming line and click the left button to send the bubble along it.",
-     "On a phone you put a finger on the screen and drag to change the direction, then lift the finger or tap the screen to fire, with the aiming line always visible."
-    ]
-   },
-   {
-    "h2": "Arabic and the phone",
-    "p": [
-     "Thirteen languages are supported and Arabic (ar-EG) is one of them, so the interface itself can be read in Arabic.",
-     "It is offered for Android, iOS and desktop, the screen is portrait, and it carries no in-game purchases."
+     "The game supports thirteen languages, including Arabic (ar-EG), so the interface itself is available in Arabic.",
+     "It is listed for Android, iOS and desktop, the screen is portrait, and there are no in-game purchases."
     ]
    },
    {
     "h2": "Mistakes that repeat",
     "p": [
-     "The commonest is firing at the weakest nearby group instead of the one that drops a whole chain.",
-     "The second is forgetting the walls, because many groups cannot be hit directly and the bank shot is the only road to them.",
-     "The third is clearing the middle and leaving the edges, since the edges are what survives at the end and narrows your aiming room."
+     "The most common is firing at the weakest group near you instead of the group that drops a whole chain.",
+     "The second is forgetting the walls: many groups cannot be hit directly, and the bank shot is the only way to them.",
+     "The third is emptying the middle of the board and leaving the edges, because the edges are what remains at the end and what narrows your aiming room."
     ]
    },
    {
-    "h2": "Before you start",
+    "h2": "Is it hard",
     "p": [
-     "Shoot the Bubble is matching and short planning rather than story or three dimensional movement, and everything happens on one flat board.",
-     "Thirteen languages, a portrait screen and no in-game purchases set the terms, and the danger line in challenge mode is the only clock that matters."
+     "Adventure Mode walks you forward gradually, and the difficulty comes from bubbles piling up rather than from the speed of your hand.",
+     "Challenge Mode is harsher, because the block does not wait for you: every second of thinking brings it closer to the danger line."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes matching games and short planning, and anyone who wants a game understood from the first shot.",
+     "It does not suit someone looking for a story or three dimensional movement, because everything here sits on one flat level."
+    ]
+   },
+   {
+    "h2": "What we played and what we did not",
+    "p": [
+     "We did not play Shoot the Bubble, and everything here comes from the publisher's description and instructions: the matching rule, Adventure Mode with its hundreds, Challenge Mode and the danger line, the kinds of special bubble, and how aiming works on a computer and a phone.",
+     "We do not claim that we tried a level or set a record, nor that any purchase happened."
     ]
    }
   ],
   "fr": [
    {
-    "h2": "La vieille règle qui marche toujours",
+    "h2": "La vieille règle qui marche encore",
     "p": [
-     "Alignez trois bulles d'une même couleur ou plus et elles éclatent, et le plateau se vide un groupe après l'autre.",
-     "Chaque tir compte, et l'éditeur note que les meilleurs groupes peuvent donner des scores records."
+     "L'idée est simple : on aligne trois bulles de la même couleur ou plus et elles éclatent, et on vide le plateau bulle après bulle.",
+     "Chaque tir compte, et l'éditeur dit que les meilleurs groupes peuvent donner des scores record."
     ]
    },
    {
-    "h2": "Pourquoi ce format a duré",
+    "h2": "Pourquoi ce genre dure",
     "p": [
-     "Le tir de bulles est l'un des genres les plus anciens et les plus répandus, et la raison est qu'il se résume à deux talents : lire le plateau et calculer un angle.",
-     "L'éditeur affirme que le jeu a conquis des millions de joueurs, chiffre qui vient de lui et que nous répétons tel quel.",
-     "Ce qui compte est que rien ici ne demande une longue explication : on comprend au premier tir et on maîtrise après vingt."
+     "Le jeu de bulles est l'un des plus anciens et des plus répandus, parce qu'il tient à deux compétences : lire le plateau et calculer l'angle.",
+     "L'éditeur dit que le jeu a conquis des millions de joueurs, un chiffre qui est le sien, que nous rapportons tel quel sans le vérifier.",
+     "Ce qui compte pour nous, c'est qu'il n'y a rien à apprendre par une longue explication : on comprend au premier tir et on maîtrise après vingt."
     ]
    },
    {
     "h2": "Le mode aventure",
     "p": [
-     "Le mode aventure vous fait traverser des centaines de niveaux.",
-     "Chacun demande de prévoir des tirs à rebond sur les parois pour des bulles difficiles à atteindre de face, d'ouvrir les bulles spéciales et d'affronter une difficulté qui monte niveau après niveau."
-    ]
-   },
-   {
-    "h2": "Les trois premières minutes",
-    "p": [
-     "Un groupe de bulles occupe le haut de l'écran, un lanceur occupe le bas, et une bulle attend dans votre main.",
-     "Regardez la couleur que vous tenez, cherchez deux groupes de cette couleur et choisissez celui qui fait tomber davantage en éclatant.",
-     "Et ne tirez pas sur la première couleur venue : un tir qui n'éclate rien ajoute une bulle au plateau, et c'est une dette qu'on paie plus tard."
+     "En mode aventure, vous traversez des centaines de niveaux, et l'éditeur ne donne aucun nombre exact, donc nous n'écrivons aucun chiffre.",
+     "Dans chaque niveau, vous préparez des tirs en rebond sur les murs pour détruire des bulles inaccessibles directement, vous ouvrez les bulles spéciales, et vous affrontez une difficulté qui monte de niveau en niveau."
     ]
    },
    {
     "h2": "Le mode défi",
     "p": [
-     "En mode défi, la masse de bulles avance vers vous et vous formez des groupes pour la repousser.",
-     "La ligne à ne pas franchir est la ligne de danger, et l'éditeur pose la question qu'il fixe : combien de temps tenez-vous ?",
-     "La différence avec l'aventure est l'origine de la défaite, qui vient ici d'une masse arrivée à la ligne de danger et qui ne laisse plus de place pour viser."
+     "En mode défi, le bloc de bulles descend vers vous sans arrêt, et il faut faire des groupes pour le repousser.",
+     "La ligne qu'il ne faut pas franchir est la ligne de danger, et la question que pose l'éditeur est combien de temps vous tenez.",
+     "La différence avec le mode aventure est que la perte ici n'est pas un niveau manqué mais un bloc arrivé à la ligne de danger sans place pour viser."
     ]
    },
    {
     "h2": "Les bulles spéciales",
     "p": [
-     "Une bulle éclair fait exploser plusieurs bulles portant la couleur qu'elle touche.",
-     "Une bulle bombe détruit tout autour du point où elle tombe.",
-     "Une bulle de feu et une bulle mystère ajoutent de la planification et des surprises, comme les décrit l'éditeur.",
-     "Et ces bulles s'ouvrent avec la progression en mode aventure plutôt que d'être là dès le départ."
+     "La bulle éclair fait éclater un certain nombre de bulles portant la couleur qu'elle touche.",
+     "La bulle bombe détruit tout autour du point où elle tombe.",
+     "La bulle de feu et la bulle mystère ajoutent du calcul et des surprises, comme le décrit l'éditeur, et les bulles spéciales s'ouvrent au fil de la progression en mode aventure et non dès le début."
     ]
    },
    {
-    "h2": "Le tir à rebond",
+    "h2": "Le tir en rebond",
     "p": [
-     "Le talent le plus utile dans ce genre n'est pas la visée directe mais l'angle, car une bulle lancée sur une paroi latérale rebondit et atteint un groupe caché.",
-     "La ligne de visée part du lanceur en bas et montre le trajet, et le tir se construit dessus avant d'être lâché."
+     "La compétence la plus importante dans ce genre n'est pas la visée directe mais l'angle : on tire la bulle pour qu'elle rebondisse sur un mur latéral et atteigne un groupe caché.",
+     "La ligne de visée part du lanceur en bas et montre le trajet, et le tir se prépare dessus avant d'être lancé."
     ]
    },
    {
-    "h2": "Les deux modes côte à côte",
+    "h2": "Les commandes",
     "p": [
-     "L'aventure se joue à un rythme plus calme : le plateau reste immobile et le travail est de le vider ou d'atteindre l'objectif du niveau.",
-     "Le défi renverse cela, car la masse bouge, il n'y a pas le temps de réfléchir longtemps et un mauvais tir rapproche la ligne de danger.",
-     "Apprenez donc dans l'aventure et passez au défi ensuite, jamais dans l'autre sens."
+     "Sur ordinateur, vous bougez la souris pour changer la ligne de visée et vous appuyez sur le bouton gauche pour tirer la bulle dans la direction affichée.",
+     "Sur téléphone, vous posez le doigt sur l'écran et le faites glisser pour changer la direction, puis vous le relevez ou touchez l'écran pour tirer, et la ligne de visée reste toujours visible."
     ]
    },
    {
-    "h2": "Viser sur ordinateur et sur téléphone",
+    "h2": "L'interface en arabe, et le téléphone",
     "p": [
-     "Sur ordinateur, on déplace la souris pour bouger la ligne de visée et on clique sur le bouton gauche pour envoyer la bulle le long de cette ligne.",
-     "Sur téléphone, on pose un doigt sur l'écran et on le fait glisser pour changer la direction, puis on lève le doigt ou on tape l'écran pour tirer, la ligne de visée restant toujours visible."
-    ]
-   },
-   {
-    "h2": "L'arabe et le téléphone",
-    "p": [
-     "Treize langues sont prises en charge et l'arabe (ar-EG) en fait partie, donc l'interface elle-même se lit en arabe.",
-     "Il est proposé pour Android, iOS et ordinateur, l'écran est en portrait, et il ne comporte aucun achat intégré."
+     "Le jeu prend en charge treize langues, dont l'arabe (ar-EG), donc l'interface elle même est disponible en arabe.",
+     "Il est annoncé pour Android, iOS et ordinateur, l'écran est en portrait, et il n'y a pas d'achats intégrés."
     ]
    },
    {
     "h2": "Des erreurs qui reviennent",
     "p": [
-     "La plus fréquente est de tirer sur le groupe faible tout proche au lieu de celui qui fait tomber toute une chaîne.",
-     "La troisième est de vider le milieu en laissant les bords, car les bords sont ce qui reste à la fin et qui rétrécit la place pour viser."
+     "La plus fréquente est de tirer sur le groupe le plus faible près de soi au lieu du groupe qui fait tomber toute une chaîne.",
+     "La deuxième est d'oublier les murs : beaucoup de groupes ne se touchent pas directement, et le tir en rebond est le seul chemin vers eux."
     ]
    },
    {
-    "h2": "Avant de commencer",
+    "h2": "Est ce difficile",
     "p": [
-     "Shoot the Bubble, c'est de l'alignement et de la courte planification, pas une histoire ni du mouvement en trois dimensions, et tout se passe sur un plateau plat.",
-     "Treize langues, un écran en portrait et aucun achat intégré fixent les termes, et la ligne de danger du mode défi est le seul chronomètre qui compte."
+     "Le mode aventure vous fait avancer peu à peu, et la difficulté vient de l'accumulation des bulles plutôt que de la vitesse de la main.",
+     "Le mode défi est plus dur, car le bloc ne vous attend pas : chaque seconde de réflexion le rapproche de la ligne de danger."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime les jeux d'alignement et le calcul court, et à qui veut un jeu compris dès le premier tir.",
+     "Il ne convient pas à qui cherche une histoire ou du mouvement en trois dimensions, car tout ici tient sur un seul plan."
+    ]
+   },
+   {
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "p": [
+     "Nous n'avons pas joué à Shoot the Bubble, et tout ce qui figure ici vient de la description et des consignes de l'éditeur : la règle d'alignement, le mode aventure et ses centaines, le mode défi et la ligne de danger, les sortes de bulles spéciales, et la visée sur ordinateur comme sur téléphone.",
+     "Nous n'affirmons pas avoir essayé un niveau ni établi un record, ni qu'un achat a eu lieu."
     ]
    }
   ]
@@ -365,7 +360,7 @@
    ],
    [
     "هل اللعبة مجانية؟",
-    "تعمل في المتصفح، وبلا مشتريات داخلية كما يذكر الناشر."
+    "تُلعب في المتصفح، ويذكر الناشر أنها بلا مشتريات داخل اللعبة."
    ],
    [
     "هل تعمل على الهاتف؟",

@@ -148,11 +148,10 @@
     ]
    },
    {
-    "h2": "خلاصة الساحة",
+    "h2": "ما يجب أن تعرفه قبل البدء",
     "p": [
-     "كائن هلامي باسم تختاره، وقطع هلام تكبرك، والحجم يحدّد من تطارده ومن تتجنّبه.",
-     "والخطر يأتي من الخلف عادةً، فمن ينظر أمامه فقط يُبلع.",
-     "ويمكن أن تلعب وحدك أو مع لاعب ثانٍ على الجهاز نفسه."
+     "لم نلعب هذه اللعبة، فكل ما في وصف الناشر منقول من وصف الناشر ومن بيانات المتجر: قاعدة الحجم، والأكل والنمو، والعملات والأشكال، ووضع اللاعبين، واللغات الست.",
+     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر."
     ]
    }
   ],
@@ -239,10 +238,10 @@
     ]
    },
    {
-    "h2": "Two lines",
+    "h2": "What we played and what we did not",
     "p": [
-     "Eat Blobs Simulator is a race for size in a colourful arena, where the blob you can eat and the blob that can eat you are told apart by size alone.",
-     "Coins from every run open new shapes, two players can share one device, and the Arabic interface carries the whole thing."
+     "We did not play this game, so everything here comes from the publisher's description and the store data: the size rule, eating and growing, the coins and skins, the two player mode and the six languages.",
+     "We do not write that we tried a chase or a growth, nor that any input worked."
     ]
    }
   ],
@@ -328,10 +327,10 @@
     ]
    },
    {
-    "h2": "En deux lignes",
+    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
     "p": [
-     "Eat Blobs Simulator est une course à la taille dans une arène colorée, où seul le gabarit distingue le blob qu'on mange de celui qui vous mange.",
-     "Les pièces de chaque partie ouvrent de nouvelles apparences, deux joueurs peuvent partager un appareil, et l'interface arabe porte l'ensemble."
+     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur et des données du magasin, soit la règle de la taille, manger et grandir, les pièces et les apparences, le mode deux joueurs et les six langues.",
+     "Nous n'écrivons pas que nous avons essayé une poursuite ou une croissance, ni qu'une commande a fonctionné."
     ]
    }
   ]
@@ -340,7 +339,7 @@
   "ar": [
    [
     "هل Eat Blobs Simulator مجانية؟",
-    "تُلعب في المتصفح مباشرة، وبلا أي مشتريات داخلية."
+    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
    ],
    [
     "هل تدعم العربية؟",
@@ -360,7 +359,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "معلّمة لأندرويد ولآي أو إس، وتعمل أفقيًا فقط."
+    "نعم، معروضة لأندرويد ولآي أو إس، واتجاه الشاشة أفقي فقط."
    ]
   ],
   "en": [
