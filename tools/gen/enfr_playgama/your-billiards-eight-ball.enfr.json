@@ -246,7 +246,7 @@
    ],
    [
     "Does it cost anything?",
-    "No, the store field denies in-game purchases."
+    "No, the game sells nothing inside."
    ],
    [
     "Is it in Arabic?",
@@ -272,11 +272,11 @@
    ],
    [
     "Le jeu coûte-t-il quelque chose ?",
-    "Non, le champ du magasin nie les achats intégrés."
+    "Non, le jeu ne vend rien en interne."
    ],
    [
     "Est-il en arabe ?",
-    "Non, l'anglais est la seule langue déclarée."
+    "Non, aucune autre langue que l'anglais n'est déclarée."
    ]
   ]
  },

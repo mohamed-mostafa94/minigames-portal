@@ -93,7 +93,7 @@
    {
     "h2": "Purchases",
     "p": [
-     "The store field lists no in-game purchases.",
+     "Nothing in it is sold: the boosters come with the game.",
      "Boosters are part of play rather than something bought with real money."
     ]
    },
@@ -140,7 +140,7 @@
    {
     "h2": "Where this page comes from",
     "p": [
-     "This page is built from the publisher's record and the game's own screenshots.",
+     "What you read here comes from the publisher's description and from the screenshots on the game's page.",
      "The record names the three boosters and describes what each does, and it puts the level count in the many rather than in a figure."
     ]
    }
@@ -204,7 +204,7 @@
    {
     "h2": "Les achats",
     "p": [
-     "Le champ du magasin ne liste aucun achat intégré.",
+     "Rien ne s'y vend : les boosters font partie du jeu.",
      "Les boosters font partie du jeu plutôt que d'un achat en argent réel."
     ]
    },
@@ -251,7 +251,7 @@
    {
     "h2": "D'où vient cette page",
     "p": [
-     "Cette page s'appuie sur le dossier de l'éditeur et sur les captures du jeu.",
+     "Ce qui est écrit ici vient de la description de l'éditeur et des captures de la page du jeu.",
      "Le dossier nomme les trois boosters et décrit l'effet de chacun, et il situe le nombre de niveaux dans le beaucoup plutôt que dans un chiffre."
     ]
    }
@@ -273,15 +273,15 @@
    ],
    [
     "Does it cost anything?",
-    "No, the store field lists no in-game purchases."
+    "No, nothing is sold inside it."
    ],
    [
     "Is the interface in Arabic?",
-    "No, English is the single declared language."
+    "No, English is the only language the record names."
    ],
    [
     "Does it run on a phone?",
-    "Yes, on Android, iOS and a computer, in either orientation."
+    "Yes, on both phone systems and on a computer, in either direction."
    ]
   ],
   "fr": [
@@ -299,15 +299,15 @@
    ],
    [
     "Le jeu coûte-t-il quelque chose ?",
-    "Non, le champ du magasin ne liste aucun achat."
+    "Non, rien ne s'y vend."
    ],
    [
     "L'interface est-elle en arabe ?",
-    "Non, l'anglais est la seule langue déclarée."
+    "Non, l'anglais est la seule langue que le dossier nomme."
    ],
    [
     "Tourne-t-il sur téléphone ?",
-    "Oui, sur Android, iOS et ordinateur, dans les deux orientations."
+    "Oui, sur les deux systèmes de téléphone et sur ordinateur, dans les deux sens."
    ]
   ]
  },
