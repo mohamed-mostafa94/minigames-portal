@@ -47,3 +47,8 @@ body.expanded .stage-frame .stage-ctl{
   flex-direction:column;gap:6px;align-items:center;
   z-index:80;
 }
+
+/* pg-ads 2026-12-15: the box is reserved before the ad arrives (desktop 90, mobile 250) */
+.pg-ad{display:block;margin:18px auto;max-width:760px;width:100%;min-height:250px}
+.pg-ad>div{min-height:250px;width:100%}
+@media(min-width:760px){.pg-ad{min-height:90px}.pg-ad>div{min-height:90px}}
