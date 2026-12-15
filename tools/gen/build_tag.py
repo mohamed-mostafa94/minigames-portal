@@ -22,7 +22,7 @@ GAMES = b2.TAG_GAMES
 TAG = {
     "en": {
         "h1": "Box games you can play in your browser",
-        "title": "Free Boxing Games Online, No Download | Box Games",
+        "title": "Free Boxing Games Online, No Download",
         "desc": "Boxing games you open in a browser tab: a ring built on taps, a fight where you only "
                 "do the walking, and one with a guard, a body blow and an uppercut. No download, no account.",
         "intro": "Boxing arrives here in more than one shape: a ring built on taps, a fight where all you "
@@ -38,7 +38,7 @@ TAG = {
     },
     "fr": {
         "h1": "Jeux de boxe \u00e0 jouer dans le navigateur",
-        "title": "Jeux de boxe gratuits en ligne, sans t\u00e9l\u00e9chargement | Box Games",
+        "title": "Jeux de boxe gratuits en ligne, sans t\u00e9l\u00e9chargement",
         "desc": "Des jeux de boxe qui s'ouvrent dans un onglet : un ring \u00e0 tapes, un combat o\u00f9 l'on ne "
                 "fait que marcher, et un avec garde, coup au corps et uppercut. Sans t\u00e9l\u00e9chargement, sans compte.",
         "intro": "La boxe arrive ici sous plusieurs formes : un ring construit sur des tapes, un combat o\u00f9 "
@@ -51,7 +51,7 @@ TAG = {
 TAG_M3 = {
     "en": {
         "h1": "Match 3 games you can play in your browser",
-        "title": "Free Match 3 Games Online, No Download | Box Games",
+        "title": "Free Match 3 Games Online, No Download",
         "desc": "Match 3 games you open in a browser tab: jewels, fruit, candy and 3D boards where "
                 "three in a row clears the tiles. No download, no account.",
         "intro": "Match 3 is the shelf where three of the same is the whole idea: line them up, clear "
@@ -61,7 +61,7 @@ TAG_M3 = {
     },
     "ar": {
         "h1": "ألعاب مطابقة الثلاث التي تُلعب في المتصفح",
-        "title": "ألعاب مطابقة الثلاث المجانية أونلاين بدون تحميل | بوكس جيمز",
+        "title": "ألعاب مطابقة الثلاث المجانية أونلاين بدون تحميل",
         "desc": "ألعاب مطابقة الثلاث تفتحها في تبويب المتصفح: جواهر وفواكه وحلوى ولوحات ثلاثية الأبعاد، "
                 "ثلاث قطع متشابهة تُزيل المربّعات. بدون تحميل وبدون حساب.",
         "intro": "مطابقة الثلاث هي الرف الذي تقوم فكرته على ثلاث قطع متشابهة: صفّها، أزلها، ولا تدع اللوحة "
@@ -71,7 +71,7 @@ TAG_M3 = {
     },
     "fr": {
         "h1": "Jeux de match 3 à jouer dans le navigateur",
-        "title": "Jeux de match 3 gratuits en ligne, sans téléchargement | Box Games",
+        "title": "Jeux de match 3 gratuits en ligne, sans téléchargement",
         "desc": "Des jeux de match 3 qui s'ouvrent dans un onglet : bijoux, fruits, bonbons et plateaux "
                 "en 3D où trois pièces identiques effacent les tuiles. Sans téléchargement, sans compte.",
         "intro": "Le match 3, c'est l'étagère où trois pièces identiques font toute l'idée : les aligner, "
@@ -91,7 +91,7 @@ MATCH3_GAMES = ("super-chains", "match-4", "daruma-matching", "prism-match-3d", 
 TAG_BLOCK = {
     "en": {
         "h1": "Block puzzle games you can play in your browser",
-        "title": "Free Block Puzzle Games Online, No Download | Box Games",
+        "title": "Free Block Puzzle Games Online, No Download",
         "desc": "Block puzzles you open in a browser tab: drop the pieces, fill the rows and keep the "
                 "board clear. No download, no account.",
         "intro": "Block puzzles are the ones where pieces come at you and the board fills from the "
@@ -101,7 +101,7 @@ TAG_BLOCK = {
     },
     "ar": {
         "h1": "ألعاب المكعّبات التي تُلعب في المتصفح",
-        "title": "ألعاب مكعّبات مجانية أونلاين بدون تحميل | بوكس جيمز",
+        "title": "ألعاب مكعّبات مجانية أونلاين بدون تحميل",
         "desc": "ألعاب مكعّبات تفتحها في تبويب المتصفح: أنزل القطع، أكمل الصفوف، وحافظ على اللوحة "
                 "خالية. بدون تحميل وبدون حساب.",
         "intro": "ألعاب المكعّبات هي التي تأتيك فيها القطع وتمتلئ اللوحة من الأسفل: اسحبها إلى مكانها، "
@@ -111,7 +111,7 @@ TAG_BLOCK = {
     },
     "fr": {
         "h1": "Jeux de blocs à jouer dans le navigateur",
-        "title": "Jeux de blocs gratuits en ligne, sans téléchargement | Box Games",
+        "title": "Jeux de blocs gratuits en ligne, sans téléchargement",
         "desc": "Des jeux de blocs qui s'ouvrent dans un onglet : poser les pièces, compléter les lignes "
                 "et garder le plateau dégagé. Sans téléchargement, sans compte.",
         "intro": "Les jeux de blocs sont ceux où les pièces arrivent et où le plateau se remplit par le "
@@ -128,7 +128,7 @@ BLOCK_GAMES = ("blocks", "dd-blocky", "pack-the-van", "10x10-block-puzzle-classi
 TAG_NUM = {
     "en": {
         "h1": "Number puzzle games you can play in your browser",
-        "title": "Free Number Puzzle Games Online, No Download | Box Games",
+        "title": "Free Number Puzzle Games Online, No Download",
         "desc": "Number puzzles you open in a browser tab: merge the tiles, add up to ten, and fill a "
                 "sudoku grid. No download, no account.",
         "intro": "Number puzzles put the arithmetic on the board: drop matching numbers together until "
@@ -137,7 +137,7 @@ TAG_NUM = {
     },
     "ar": {
         "h1": "ألعاب الأرقام التي تُلعب في المتصفح",
-        "title": "ألعاب أرقام وألغاز مجانية أونلاين بدون تحميل | بوكس جيمز",
+        "title": "ألعاب أرقام وألغاز مجانية أونلاين بدون تحميل",
         "desc": "ألعاب أرقام تفتحها في تبويب المتصفح: ادمج المربّعات، اجمع حتى عشرة، واملأ شبكة "
                 "سودوكو. بدون تحميل وبدون حساب.",
         "intro": "ألعاب الأرقام تضع الحساب على اللوحة: أنزل الأرقام المتشابهة حتى تندمج، أو اجمع حتى "
@@ -146,7 +146,7 @@ TAG_NUM = {
     },
     "fr": {
         "h1": "Jeux de chiffres à jouer dans le navigateur",
-        "title": "Jeux de chiffres et de logique gratuits en ligne | Box Games",
+        "title": "Jeux de chiffres et de logique gratuits en ligne",
         "desc": "Des jeux de chiffres qui s'ouvrent dans un onglet : fusionner les tuiles, additionner "
                 "jusqu'à dix, remplir une grille de sudoku. Sans téléchargement, sans compte.",
         "intro": "Les jeux de chiffres mettent le calcul sur le plateau : faire tomber des nombres "

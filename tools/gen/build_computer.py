@@ -18,7 +18,7 @@ import b2
 PC = {
     "en": {
         "h1": "Computer games you play in a browser with a keyboard",
-        "title": "Online Computer Games - Play Free in Your Browser | Box Games",
+        "title": "Online Computer Games - Play Free in Your Browser",
         "desc": "Online computer games that open in a browser tab: shooters flown with the arrow keys, "
                 "a survival game aimed with the mouse, and a war simulator where you place your units "
                 "and press play. No download, no account, keyboard and mouse only.",
@@ -30,7 +30,7 @@ PC = {
     },
     "ar": {
         "h1": "ألعاب كمبيوتر تُلعب في المتصفح بلوحة المفاتيح",
-        "title": "ألعاب كمبيوتر أونلاين مجاناً - العب في متصفحك | بوكس جيمز",
+        "title": "ألعاب كمبيوتر أونلاين مجاناً - العب في متصفحك",
         "desc": "ألعاب كمبيوتر أونلاين تفتحها في تبويب المتصفح: ألعاب تصويب بمفاتيح الأسهم، ولعبة بقاء "
                 "تُصوَّب بالفأرة، ومحاكي حرب تضع فيه الوحدات ثم تضغط التشغيل. بدون تحميل وبدون حساب، "
                 "بلوحة مفاتيح وفأرة فقط.",
@@ -41,7 +41,7 @@ PC = {
     },
     "fr": {
         "h1": "Jeux sur ordinateur à jouer dans le navigateur, au clavier",
-        "title": "Jeux en ligne PC gratuits, sans téléchargement | Box Games",
+        "title": "Jeux en ligne PC gratuits, sans téléchargement",
         "desc": "Des jeux en ligne pour PC qui s'ouvrent dans un onglet : jeux de tir pilotés aux flèches, "
                 "jeu de survie visé à la souris, et simulateur de guerre où l'on place ses unités avant de "
                 "lancer la partie. Sans téléchargement ni compte, clavier et souris.",

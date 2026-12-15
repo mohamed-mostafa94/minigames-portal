@@ -64,7 +64,7 @@ def copy_for(lang, label, slugs, slug=None):
     first, rest = names(slugs, lang)
     if lang == "en":
         tw = TW.get(slug or "", label)
-        title = "Free %s Games Online, No Download | Box Games" % tw
+        title = "Free %s Games Online, No Download" % tw
         h1 = "%s games you can play in your browser" % tw
         desc = "%s games on Box Games: %s%s. No download, no account." % (
             label, ", ".join(first), " and %d more" % rest if rest else "")
@@ -72,14 +72,14 @@ def copy_for(lang, label, slugs, slug=None):
                  "with no download and no account." % (label, ", ".join(first),
                                                        " and %d more" % rest if rest else ""))
     elif lang == "ar":
-        title = "ألعاب %s مجانية أونلاين بدون تحميل | بوكس جيمز" % label
+        title = "ألعاب %s مجانية أونلاين بدون تحميل" % label
         h1 = "ألعاب %s تُلعب في المتصفح" % label
         desc = "ألعاب %s على بوكس جيمز: %s%s. بدون تحميل وبدون حساب." % (
             label, " و".join(first), " و%d غيرها" % rest if rest else "")
         intro = ("رف %s على بوكس جيمز: %s%s. كل لعبة تفتح في الصفحة التي أنت فيها، "
                  "بلا تحميل ولا حساب." % (label, " و".join(first), " و%d غيرها" % rest if rest else ""))
     else:
-        title = "Jeux de %s gratuits en ligne, sans téléchargement | Box Games" % label
+        title = "Jeux de %s gratuits en ligne, sans téléchargement" % label
         h1 = "Jeux de %s à jouer dans le navigateur" % label
         desc = "Des jeux de %s sur Box Games : %s%s. Sans téléchargement, sans compte." % (
             label, ", ".join(first), " et %d autres" % rest if rest else "")

@@ -25,12 +25,12 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 PAGES = {
     "ar/games/index.html": (
-        "كل الألعاب: العب أونلاين بدون تنزيل في المتصفح | Box Games",
+        "كل الألعاب: العب أونلاين بدون تنزيل في المتصفح",
         "كل ألعاب Box Games في صفحة واحدة: ألغاز وأرقام وترتيب ألوان وسيارات وتصويب "
         "وألعاب لاعبين. بدون تنزيل وبدون حساب، اختر لعبة والعبها فورًا في المتصفح.",
     ),
     "fr/index.html": (
-        "Jeux en ligne gratuits, sans téléchargement | Box Games",
+        "Jeux en ligne gratuits, sans téléchargement",
         "Des jeux en ligne gratuits à lancer dans le navigateur : puzzles, réflexion, adresse "
         "et jeux à deux. Sans téléchargement et sans compte.",
     ),

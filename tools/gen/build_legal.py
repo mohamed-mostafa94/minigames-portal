@@ -22,20 +22,20 @@ LANGS = ("en", "ar", "fr")
 SPEC = {
     "cookie-policy": dict(
         dir="cookie-policy",
-        en=dict(title="Cookie policy | Box Games", h1="Cookie policy",
+        en=dict(title="Cookie policy", h1="Cookie policy",
                 desc="Every cookie and every piece of local storage Box Games uses, what each one is for, how long it stays and how to remove it."),
-        ar=dict(title="سياسة الكوكيز | بوكس جيمز", h1="سياسة الكوكيز",
+        ar=dict(title="سياسة الكوكيز", h1="سياسة الكوكيز",
                 desc="كل كوكي وكل شيء يحفظه بوكس جيمز في متصفحك، ووظيفة كل واحد منها، وكم يبقى، وكيف تحذفه."),
-        fr=dict(title="Politique de cookies | Box Games", h1="Politique de cookies",
+        fr=dict(title="Politique de cookies", h1="Politique de cookies",
                 desc="Tous les cookies et tout ce que Box Games garde dans votre navigateur, à quoi sert chacun, combien de temps il reste et comment le supprimer."),
     ),
     "contact": dict(
         dir="contact",
-        en=dict(title="Contact | Box Games", h1="Contact",
+        en=dict(title="Contact", h1="Contact",
                 desc="How to reach Box Games: take a game down, report something broken, ask about privacy or suggest a game."),
-        ar=dict(title="تواصل معنا | بوكس جيمز", h1="تواصل معنا",
+        ar=dict(title="تواصل معنا", h1="تواصل معنا",
                 desc="كيف تصل إلى بوكس جيمز: رفع لعبة، أو الإبلاغ عن خلل، أو سؤال عن الخصوصية، أو اقتراح لعبة."),
-        fr=dict(title="Contact | Box Games", h1="Contact",
+        fr=dict(title="Contact", h1="Contact",
                 desc="Comment joindre Box Games : retirer un jeu, signaler une panne, poser une question de confidentialité ou proposer un jeu."),
     ),
 }
