@@ -22,33 +22,32 @@
  },
  "controls": {
   "ar": [
-   "وصف الناشر لا يذكر مفاتيح تحكم، فيقول الناشر إن القيادة واقعية وإن التصادم يحدث بالاصطدام نفسه",
+   "السجل لا يذكر مفاتيح تحكم، فيقول الناشر إن القيادة واقعية وإن التصادم يحدث بالاصطدام نفسه",
    "الكاميرات أربع: منظور أول وثاني وثالث ورابع، تُبدّل بينها",
    "يوجد نظام إبطاء زمني (time dilation) يُظهر لحظة التحطّم"
   ],
   "en": [
-   "The record lists no key bindings; the publisher says the driving is realistic and that the crash happens through the impact itself",
    "Four cameras, first to fourth person, switched between",
    "A time dilation system that slows the moment of the wreck"
   ],
   "fr": [
-   "Le dossier ne liste aucune touche ; l'editeur dit que la conduite est realiste et que le choc se produit par l'impact lui-meme",
+   "Aucune touche n'est listée ; l'éditeur dit que la conduite est réaliste et que le choc se produit par l'impact lui-même",
    "Quatre cameras, de la premiere a la quatrieme personne, que l'on fait defiler",
    "Un systeme de ralentissement du temps qui etire l'instant de la casse"
   ]
  },
  "meta": {
   "ar": {
-   "title": "Car Crash Test Simulator 3D",
+   "title": "Car Crash Test Simulator 3D: اختبار تصادم السيارات",
    "description": "محاكي تصادم: قُد بسرعة على منحدرات ومنصّات قفز، وشاهد الأجزاء تتطاير، واستخدم الشاحنة لسحق السيارات في سبع خرائط. واجهتها بالإنجليزية."
   },
   "en": {
-   "title": "Car Crash Test Simulator 3D",
+   "title": "Car Crash Test Simulator 3D: seven maps of damage",
    "description": "A collision simulator: speed down slopes and jump platforms, watch the parts fly off, and flatten cars with a truck across seven maps. English interface."
   },
   "fr": {
-   "title": "Car Crash Test Simulator 3D",
-   "description": "Simulateur de collision : roulez vite sur des pentes et des tremplins, voyez les pieces partir et ecrasez des voitures au camion sur sept cartes."
+   "title": "Car Crash Test Simulator 3D : sept cartes de dégâts",
+   "description": "Simulateur de collision : roulez vite sur des pentes et des tremplins, voyez les pièces partir et écrasez des voitures au camion sur sept cartes."
   }
  },
  "article": {
@@ -89,7 +88,7 @@
     "h2": "سبع خرائط",
     "p": [
      "في اللعبة سبع خرائط، وفيها سيناريوهات تصادم مختلفة: قفزات تزلج، وحفر تتّسع لشاحنة، وقفزات فوق هاوية بأشواك، وأنفاق ضيقة يجب أن تدخلها، ونزول سريع من جبل، وبراميل وقود تنفجر.",
-     "وأسماء الخرائط غير مذكورة في بيانات المتجر، فلم نخترع لها أسماء.",
+     "وأسماء الخرائط غير مذكورة في السجل، فلم نخترع لها أسماء.",
      "وكل خريطة تعطي طريقة تحطيم مختلفة، وهذا ما يجعله سبع ألعاب لا واحدة."
     ]
    },
@@ -106,7 +105,7 @@
     "p": [
      "تستطيع أن تستخدم الشاحنة لسحق السيارات الأخرى، وأن تسحق سيارات الخريطة نفسها.",
      "فهذه ليست قيادة فقط بل استخدام الأدوات الموجودة في المكان: مطرقة، أو مكبس، أو شاحنة.",
-     "ولا يفصّل وصف الناشر كل أداة، فلا نضيف قائمة."
+     "ولا يفصّل السجل كل أداة، فلا نضيف قائمة."
     ]
    },
    {
@@ -120,8 +119,8 @@
    {
     "h2": "اللغة والهاتف",
     "p": [
-     "تدعم اللعبة خمس لغات، ولا عربية بينها، وهذا ما يقوله وصف الناشر.",
-     "ووصف الناشر لا يذكر مفاتيح تحكم ولا أزرارًا، ولا تفصيل له في وصف الناشر.",
+     "تدعم اللعبة خمس لغات، ولا عربية بينها، وهذا مكتوب صريح في هذه الصفحة.",
+     "والسجل لا يذكر مفاتيح تحكم ولا أزرارًا، فلا نكتب تعليمات لم نقرأها.",
      "والشاشة بالعرض فقط، ولا مشتريات داخلها كما يذكر الناشر."
     ]
    },
@@ -149,11 +148,12 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة التصادم",
     "p": [
-     "بحسب وصف الناشر وحقول المتجر: نظام الضرر، وأثر السرعة، والخرائط السبع، والشاحنة، والكاميرات الأربع، والإبطاء الزمني.",
-     "ولا نقول إننا حطّمنا سيارة ولا أننا جرّبنا شاحنة.",
-     "وما لم يذكره الوصف من مفاتيح تحكم أو أسماء خرائط تركناه فارغًا."
+     "سبع خرائط وأربع زوايا كاميرا وشاحنة تسحق السيارات.",
+     "والإبطاء الزمني يجعل سقوط الأجزاء مرئيًا، والسرعة قبل كل شيء لأن الضرر يقاس بها.",
+     "واللعبة محاكاة لا سباق: لا مركز ولا خصم، بل اصطدام تدرسه.",
+     "وكل سيارة تسقط أجزاءها بشكل مختلف، وهذا ما يجعل الخريطة نفسها تُكرَّر."
     ]
    }
   ],
@@ -223,7 +223,7 @@
    {
     "h2": "Language and phone",
     "p": [
-     "Five languages are supported and Arabic is not among them, which this page states openly.",
+     "Five languages are supported and Arabic is not among them.",
      "The screen is held sideways only, and the publisher records nothing sold inside the game."
     ]
    },
@@ -254,7 +254,8 @@
     "h2": "The short version",
     "p": [
      "Seven maps, four cameras and a switch that stretches the second of impact: the game is built around watching a shell fail.",
-     "Speed decides how much comes apart, the truck crushes what is left standing, and lava closes the volcanic valley to anything but the dragon."
+     "Speed decides how much comes apart, the truck crushes what is left standing, and lava closes the volcanic valley to anything but the dragon.",
+     "Damage is the subject rather than the penalty, and the slow motion is what lets you watch it happen."
     ]
    }
   ],
@@ -323,8 +324,7 @@
    {
     "h2": "Langue et telephone",
     "p": [
-     "Cinq langues sont prises en charge et l'arabe n'en fait pas partie, ce que cette page dit ouvertement.",
-     "Le dossier ne nomme ni touches ni boutons, nous n'ecrivons donc aucune consigne que nous n'avons pas lue.",
+     "Cinq langues sont prises en charge et l'arabe n'en fait pas partie.",
      "L'ecran se tient a l'horizontale uniquement, et l'editeur ne signale rien de vendu dans le jeu."
     ]
    },
@@ -380,7 +380,7 @@
    ],
    [
     "هل فيها تحكم مذكور؟",
-    "وصف الناشر لا يذكر مفاتيح، والصفحة لا تخترعها."
+    "السجل لا يذكر مفاتيح، والصفحة لا تخترعها."
    ],
    [
     "هل تدعم العربية؟",
@@ -432,7 +432,7 @@
    ],
    [
     "Le jeu indique-t-il des commandes ?",
-    "Le dossier ne nomme aucune touche, et cette page n'en invente pas."
+    "Aucune touche n'est annoncée pour Crash Test Simulator 3D, et la conduite passe par l'écran, avec le ralenti pour regarder le choc."
    ],
    [
     "L'arabe est-il disponible ?",

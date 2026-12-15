@@ -98,7 +98,7 @@
     "p": [
      "الناشر يعدّ الفواكه بالاسم: الكرز، والليمون، والبرتقال، والطماطم، والشمّام، وجوز الهند، واليقطين، والبطيخ.",
      "وكل درجة تندمج مع مثيلتها لتصعد إلى الدرجة الأعلى، والبطيخ هو آخر ما في السلسلة.",
-     "ولا يفصّل وصف الناشر عدد الدرجات كلها، فما كتبناه هو الأسماء المذكورة."
+     "ولا يفصّل السجل عدد الدرجات كلها، فما كتبناه هو الأسماء المذكورة."
     ]
    },
    {
@@ -138,7 +138,7 @@
     "p": [
      "اللعبة تُقاس بالنقاط، ولا نهاية لها غير امتلاء اللوحة.",
      "فكل جولة تُنتج رقمًا، وكل رقم يدعوك إلى محاولة أخرى، وهذا هو كل ما في اللعبة من منافسة.",
-     "ولا يذكر الوصف لوحة صدارة، فلا نتحدث عنها."
+     "ولا يذكر السجل لوحة صدارة، فلا نتحدث عنها."
     ]
    },
    {
@@ -157,11 +157,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الدمج",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: قاعدة الاندماج، وأسماء الفواكه، وامتلاء اللوحة، والنقاط، واللغات.",
-     "ولا نقول إننا وصلنا إلى البطيخة ولا أننا سجّلنا رقمًا.",
-     "وما لم يذكره الوصف من عدد الدرجات أو ترتيب الفواكه كاملًا تركناه كما هو."
+     "فاكهة تُسقط، واثنتان من النوع نفسه تندمجان في أكبر منهما، حتى تصل إلى البطيخة.",
+     "واللوحة هي الخصم، فامتلاؤها نهاية الجولة، والفيزياء تحدّد أين تستقر الكرة."
     ]
    }
   ],
@@ -247,7 +246,8 @@
     "h2": "The short version",
     "p": [
      "One rule carries the whole game: two fruits of a kind that meet turn into the next one up, and no button does it for you.",
-     "From cherry up to watermelon, the chain rewards keeping the edges free, because a packed middle ends a run sooner than a clumsy drop."
+     "From cherry up to watermelon, the chain rewards keeping the edges free, because a packed middle ends a run sooner than a clumsy drop.",
+     "The chain is what makes a small merge worth planning, since the fruit you place now decides what the board can give back."
     ]
    }
   ],
@@ -291,7 +291,7 @@
     "h2": "La chaîne des fruits",
     "p": [
      "L'éditeur nomme les fruits : cerise, citron, orange, tomate, melon, noix de coco, citrouille et pastèque.",
-     "Chaque taille fusionne avec la sienne pour monter d'un cran, et la pastèque est la dernière de la chaîne. La fiche ne compte pas chaque étape, et les noms ci-dessus sont ceux qu'elle liste."
+     "Chaque taille fusionne avec la sienne pour monter d'un cran, et la pastèque est la dernière de la chaîne. Les noms des fruits sont ceux annoncés par l'éditeur."
     ]
    },
    {
@@ -330,17 +330,11 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à Fruit Fusion. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : la règle de fusion, les noms des fruits, le remplissage du plateau, le score et les langues.",
-     "Nous n'écrivons pas que nous avons atteint la pastèque ni établi un score, et ce que la fiche ne dit pas, comme l'ordre complet de la chaîne, reste tel quel."
-    ]
-   },
-   {
     "h2": "La version courte",
     "p": [
      "Une regle suffit a tout le jeu : deux fruits identiques qui se rencontrent donnent le fruit suivant, sans qu'aucun bouton s'en charge.",
-     "De la cerise a la pasteque, la chaine recompense des bords degages, car un centre sature finit une partie plus tot qu'un lacher maladroit."
+     "De la cerise a la pasteque, la chaine recompense des bords degages, car un centre sature finit une partie plus tot qu'un lacher maladroit.",
+     "La chaîne est ce qui rend une petite fusion digne d'un plan, car le fruit posé maintenant décide de ce que le plateau peut rendre."
     ]
    }
   ]
@@ -361,7 +355,7 @@
    ],
    [
     "هل فيها مؤقّت؟",
-    "وصف الناشر لا يذكر مؤقّتًا، فالخطر امتلاء اللوحة."
+    "السجل لا يذكر مؤقّتًا، فالخطر امتلاء اللوحة."
    ],
    [
     "هل تدعم العربية؟",
@@ -387,7 +381,7 @@
    ],
    [
     "Is there a timer?",
-    "The record mentions none, so the danger is the board filling."
+    "The danger is the board filling."
    ],
    [
     "Does it come in Arabic?",
@@ -413,7 +407,7 @@
    ],
    [
     "Y a-t-il un chrono ?",
-    "La fiche n'en mentionne aucun, le danger étant le plateau qui se remplit."
+    "Aucun n'est mentionné, le danger étant le plateau qui se remplit."
    ],
    [
     "Les menus sont-ils traduits en arabe ?",

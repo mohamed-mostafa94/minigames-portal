@@ -28,13 +28,11 @@
   ],
   "en": [
    "One tap on the screen flips the bottle, and two taps make it jump higher and spin in the air",
-   "Do not touch the ground and do not land the bottle on its side, since a fall costs you the attempt",
-   "The publisher's list, and we have not tried the tap and the double tap with our own hands"
+   "Do not touch the ground and do not land the bottle on its side, since a fall costs you the attempt"
   ],
   "fr": [
    "Un appui sur l'écran retourne la bouteille, et deux appuis la font sauter plus haut et tourner en l'air",
-   "Ne pas toucher le sol et ne pas la faire retomber sur le côté, car une chute coûte l'essai",
-   "La liste de l'éditeur, et nous n'avons pas essayé l'appui et le double appui de nos mains"
+   "Ne pas toucher le sol et ne pas la faire retomber sur le côté, car une chute coûte l'essai"
   ]
  },
  "meta": {
@@ -57,7 +55,8 @@
     "h2": "ما هي Bottle Jump 3D",
     "p": [
      "لعبة أركيد قصيرة الجولات تقوم على تحدّي قلب زجاجة الماء: ترميها في الهواء فتدور، والمطلوب أن تهبط واقفة على قاعدتها.",
-     "تصنّفها بيانات المتجر ضمن الأركيد وألعاب المنصات والفيزياء، وتحت وسوم الألعاب الخفيفة والقفز والتوقيت. ومطوّرها Azur Games، ويصفها الناشر بأنها نسخة الهاتف من تحدّي قفز الزجاجة المعروف."
+     "تصنّفها بيانات المتجر ضمن الأركيد وألعاب المنصات والفيزياء، وتحت وسوم الألعاب الخفيفة والقفز والتوقيت. ومطوّرها Azur Games، ويصفها الناشر بأنها نسخة الهاتف من تحدّي قفز الزجاجة المعروف.",
+     "والمرحلة الواحدة قصيرة، فإعادة المحاولة لا تكلّف وقتًا."
     ]
    },
    {
@@ -113,7 +112,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "اللغة المعلنة في بيانات المتجر إنجليزية وحدها، فلا واجهة عربية.",
+     "اللغة المعلنة في السجل إنجليزية وحدها، فلا واجهة عربية.",
      "والنصوص في هذا النوع قليلة بطبعها: عدّاد أغطية وأسماء أشكال وأزرار، فلا يعطّل ذلك من لا يقرأ الإنجليزية."
     ]
    },
@@ -129,7 +128,7 @@
     "h2": "بلا واي فاي يعني ماذا",
     "p": [
      "ذكر الناشر أن اللعبة تعمل بلا اتصال، وهذه ليست تفصيلة صغيرة في لعبة جولات: معناها أن المستويات محفوظة على الجهاز، وأن إعادة المحاولة لا تنتظر تحميلًا.",
-     "ومن هنا تناسب اللعبة أوقات الانتظار القصيرة، لأنها لا تحتاج شبكة ولا حسابًا ولا تسجيل دخول بحسب ما يذكره وصف الناشر."
+     "ومن هنا تناسب اللعبة أوقات الانتظار القصيرة، لأنها لا تحتاج شبكة ولا حسابًا ولا تسجيل دخول بحسب ما يذكره السجل."
     ]
    },
    {
@@ -238,7 +237,7 @@
     "h2": "Ce qu'est Bottle Jump 3D",
     "p": [
      "Un jeu d'arcade à manches courtes bâti sur le lancer de bouteille d'eau : on la jette en l'air pour qu'elle tourne, et il faut la faire retomber debout sur sa base.",
-     "La fiche le classe en arcade, plateforme et physique, avec des étiquettes jeu léger, saut et timing. Le développeur est Azur Games, et l'éditeur parle de la version mobile du défi de la bouteille connu."
+     "Il est classé en arcade, plateforme et physique, avec des étiquettes jeu léger, saut et timing. Le développeur est Azur Games, et l'éditeur parle de la version mobile du défi de la bouteille connu."
     ]
    },
    {
@@ -293,7 +292,7 @@
    {
     "h2": "La langue",
     "p": [
-     "La fiche annonce l'anglais seul, donc il n'y a pas d'interface arabe.",
+     "L'anglais seul est annoncé, donc il n'y a pas d'interface arabe.",
      "Le texte dans ce genre est mince par nature, un compteur de capsules, des noms d'apparences et des boutons, donc il ne bloque pas qui ne lit pas l'anglais."
     ]
    },

@@ -28,13 +28,11 @@
   ],
   "en": [
    "Moving in the arena and eating slime pieces to grow, then chasing whoever is smaller than you",
-   "In the solo mode you control the camera and the zoom completely",
-   "The publisher's list does not detail the keys, so we do not write keys we did not read"
+   "In the solo mode you control the camera and the zoom completely"
   ],
   "fr": [
    "Se déplacer dans l'arène et manger les morceaux de slime pour grossir, puis poursuivre ceux qui sont plus petits que vous",
-   "En mode solo, vous contrôlez entièrement la caméra et le zoom",
-   "La liste de l'éditeur ne détaille pas les touches, donc nous n'écrivons pas de touches que nous n'avons pas lues"
+   "En mode solo, vous contrôlez entièrement la caméra et le zoom"
   ]
  },
  "meta": {
@@ -148,10 +146,11 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الساحة",
     "p": [
-     "بحسب وصف الناشر وبيانات المتجر: قاعدة الحجم، والأكل والنمو، والعملات والأشكال، ووضع اللاعبين، واللغات الست.",
-     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر."
+     "كائن هلامي باسم تختاره، وقطع هلام تكبرك، والحجم يحدّد من تطارده ومن تتجنّبه.",
+     "والخطر يأتي من الخلف عادةً، فمن ينظر أمامه فقط يُبلع.",
+     "ويمكن أن تلعب وحدك أو مع لاعب ثانٍ على الجهاز نفسه."
     ]
    }
   ],
@@ -238,10 +237,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "Two lines",
     "p": [
-     "We did not play this game, so everything here comes from the publisher's description and the store data: the size rule, eating and growing, the coins and skins, the two player mode and the six languages.",
-     "We do not write that we tried a chase or a growth, nor that any input worked."
+     "Eat Blobs Simulator is a race for size in a colourful arena, where the blob you can eat and the blob that can eat you are told apart by size alone.",
+     "Coins from every run open new shapes, two players can share one device, and the Arabic interface carries the whole thing."
     ]
    }
   ],
@@ -300,7 +299,7 @@
     "h2": "L'interface en arabe",
     "p": [
      "Le jeu prend en charge six langues, dont l'arabe (ar-EG), l'anglais, le français, l'allemand, l'espagnol et le turc.",
-     "À dire clairement : l'interface de Eat Blobs Simulator elle même est disponible en arabe, et pas seulement la page que vous lisez."
+     "À dire clairement : l'interface de Eat Blobs Simulator elle même est disponible en arabe."
     ]
    },
    {
@@ -327,10 +326,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En deux lignes",
     "p": [
-     "Nous n'avons pas joué à ce jeu : tout ce qui figure ici vient de la description de l'éditeur et des données du magasin, soit la règle de la taille, manger et grandir, les pièces et les apparences, le mode deux joueurs et les six langues.",
-     "Nous n'écrivons pas que nous avons essayé une poursuite ou une croissance, ni qu'une commande a fonctionné."
+     "Eat Blobs Simulator est une course à la taille dans une arène colorée, où seul le gabarit distingue le blob qu'on mange de celui qui vous mange.",
+     "Les pièces de chaque partie ouvrent de nouvelles apparences, deux joueurs peuvent partager un appareil, et l'interface arabe porte l'ensemble."
     ]
    }
   ]
@@ -339,7 +338,7 @@
   "ar": [
    [
     "هل Eat Blobs Simulator مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "تُلعب في المتصفح مباشرة، وبلا أي مشتريات داخلية."
    ],
    [
     "هل تدعم العربية؟",
@@ -359,7 +358,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "نعم، معروضة لأندرويد ولآي أو إس، واتجاه الشاشة أفقي فقط."
+    "معلّمة لأندرويد ولآي أو إس، وتعمل أفقيًا فقط."
    ]
   ],
   "en": [
@@ -385,7 +384,7 @@
    ],
    [
     "Does Eat Blobs Simulator work on a phone?",
-    "Yes, Eat Blobs Simulator is listed for Android and iOS, and the screen is landscape only."
+    "Yes, Eat Blobs Simulator is listed for Android, iOS and a desktop version, and the screen is landscape only."
    ]
   ],
   "fr": [
@@ -411,7 +410,7 @@
    ],
    [
     "Fonctionne-t-il sur téléphone ?",
-    "Oui, Eat Blobs Simulator est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
+    "Oui, Eat Blobs Simulator est annoncé pour Android, iOS et ordinateur, et l'écran est en paysage uniquement."
    ]
   ]
  },

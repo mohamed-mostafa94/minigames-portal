@@ -426,7 +426,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <h2>سلسلة الفواكه</h2>
 <p>الناشر يعدّ الفواكه بالاسم: الكرز، والليمون، والبرتقال، والطماطم، والشمّام، وجوز الهند، واليقطين، والبطيخ.</p>
 <p>وكل درجة تندمج مع مثيلتها لتصعد إلى الدرجة الأعلى، والبطيخ هو آخر ما في السلسلة.</p>
-<p>ولا يفصّل وصف الناشر عدد الدرجات كلها، فما كتبناه هو الأسماء المذكورة.</p>
+<p>ولا يفصّل السجل عدد الدرجات كلها، فما كتبناه هو الأسماء المذكورة.</p>
 <h2>كيف تطول الجولة</h2>
 <p>الطول في هذه اللعبة ليس صمودًا أمام عدو، بل إدارة مساحة.</p>
 <p>فكل فاكهة كبيرة تشغل ما يعادل عدة فواكه صغيرة، ومن يترك الكبيرة في الوسط يخنق نفسه.</p>
@@ -446,7 +446,7 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <h2>الرقم الذي تحاول تجاوزه</h2>
 <p>اللعبة تُقاس بالنقاط، ولا نهاية لها غير امتلاء اللوحة.</p>
 <p>فكل جولة تُنتج رقمًا، وكل رقم يدعوك إلى محاولة أخرى، وهذا هو كل ما في اللعبة من منافسة.</p>
-<p>ولا يذكر الوصف لوحة صدارة، فلا نتحدث عنها.</p>
+<p>ولا يذكر السجل لوحة صدارة، فلا نتحدث عنها.</p>
 <h2>لمن تناسب</h2>
 <p>تناسب من يريد لعبة تُلعب بدقيقة ولا تحتاج تعلّمًا، ومن يحب أن يرى نتيجته رقمًا يعلو.</p>
 <p>ولا تناسب من يريد قتالًا أو قصة أو تحكمًا معقدًا، فكل شيء هنا في موضع سقوط واحد.</p>
@@ -454,14 +454,13 @@ html body .stage-ctl #closeBtn::before{font-size:19px!important}
 <p>لا توجد تعليمات تحتاج قراءتها: الاندماج يحدث أمامك أول مرة، ثم تفهمه.</p>
 <p>وهذا سبب انتشار هذا النوع من الألعاب: القاعدة تُرى لا تُشرح، والصعوبة تأتي من المساحة لا من القواعد.</p>
 <p>ومن هنا يبدأ التحسّن السريع: أول عشر جولات تعلّمك أكثر من أي شرح مكتوب.</p>
-<h2>ما يجب أن تعرفه قبل البدء</h2>
-<p>بحسب وصف الناشر وتعليماته وحقول المتجر: قاعدة الاندماج، وأسماء الفواكه، وامتلاء اللوحة، والنقاط، واللغات.</p>
-<p>ولا نقول إننا وصلنا إلى البطيخة ولا أننا سجّلنا رقمًا.</p>
-<p>وما لم يذكره الوصف من عدد الدرجات أو ترتيب الفواكه كاملًا تركناه كما هو.</p></div>
+<h2>خلاصة الدمج</h2>
+<p>فاكهة تُسقط، واثنتان من النوع نفسه تندمجان في أكبر منهما، حتى تصل إلى البطيخة.</p>
+<p>واللوحة هي الخصم، فامتلاؤها نهاية الجولة، والفيزياء تحدّد أين تستقر الكرة.</p></div>
 <div class="faq"><details><summary>كيف أدمج؟</summary><p>بإسقاط فاكهة على أخرى من النوع نفسه، فيندمجان في أكبر منهما.</p></details>
 <details><summary>ما أكبر فاكهة؟</summary><p>البطيخ، وهو آخر ما في السلسلة المذكورة.</p></details>
 <details><summary>كيف أخسر؟</summary><p>حين تمتلئ اللوحة قبل أن تكبر بما يكفي.</p></details>
-<details><summary>هل فيها مؤقّت؟</summary><p>وصف الناشر لا يذكر مؤقّتًا، فالخطر امتلاء اللوحة.</p></details>
+<details><summary>هل فيها مؤقّت؟</summary><p>السجل لا يذكر مؤقّتًا، فالخطر امتلاء اللوحة.</p></details>
 <details><summary>هل تدعم العربية؟</summary><p>نعم، القائمة ثلاث عشرة لغة وتشمل العربية.</p></details>
 <details><summary>هل فيها مشتريات؟</summary><p>الناشر ينفي المشتريات داخلها صريحًا.</p></details></div>
 <!-- writer:start -->
@@ -580,7 +579,7 @@ paint();
 if(window.matchMedia){var mq=matchMedia('(prefers-color-scheme: dark)');
 var on=function(){if(mode()==='system')document.documentElement.setAttribute('data-theme',resolve('system'))};
 if(mq.addEventListener)mq.addEventListener('change',on);else if(mq.addListener)mq.addListener(on)}})();</script>
-<script data-fx="mute">(function(){var b=document.getElementById("muteBtn"),f=document.getElementById("gameFrame");if(!b||!f)return;var on=true;function paint(){b.setAttribute("aria-pressed",on?"false":"true");b.setAttribute("aria-label",on?"Sound":"Muted");b.setAttribute("title",on?"Sound":"Muted");var s=b.querySelector("span");if(s)s.textContent=on?"\uD83D\uDD0A":"\uD83D\uDD07";}b.addEventListener("click",function(){on=!on;paint();try{f.contentWindow.postMessage({bg:"mute",on:on},"*");}catch(e){}});paint();})();</script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Fruit Fusion Merge Puzzle Game", "alternateName": ["fruit fusion merge puzzle game"], "url": "https://boxgames.online/ar/game/fruit-fusion/", "description": "دمج فواكه: أسقطها في اللوحة، وكل فاكهتين متشابهتين تندمجان في أكبر منهما، واصل حتى البطيخة قبل أن تمتلئ اللوحة. واجهتها بالعربية.", "inLanguage": "ar", "genre": "ألغاز وذكاء", "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Web Browser", "playMode": "SinglePlayer", "isFamilyFriendly": true, "image": ["https://boxgames.online/assets/shots/fruit-fusion-1-v1.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "بوكس جيمز", "url": "https://boxgames.online/ar/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "بوكس جيمز", "item": "https://boxgames.online/ar/"}, {"@type": "ListItem", "position": 2, "name": "ألغاز وذكاء", "item": "https://boxgames.online/ar/category/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Fruit Fusion Merge Puzzle Game"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كيف أدمج؟", "acceptedAnswer": {"@type": "Answer", "text": "بإسقاط فاكهة على أخرى من النوع نفسه، فيندمجان في أكبر منهما."}}, {"@type": "Question", "name": "ما أكبر فاكهة؟", "acceptedAnswer": {"@type": "Answer", "text": "البطيخ، وهو آخر ما في السلسلة المذكورة."}}, {"@type": "Question", "name": "كيف أخسر؟", "acceptedAnswer": {"@type": "Answer", "text": "حين تمتلئ اللوحة قبل أن تكبر بما يكفي."}}, {"@type": "Question", "name": "هل فيها مؤقّت؟", "acceptedAnswer": {"@type": "Answer", "text": "وصف الناشر لا يذكر مؤقّتًا، فالخطر امتلاء اللوحة."}}, {"@type": "Question", "name": "هل تدعم العربية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، القائمة ثلاث عشرة لغة وتشمل العربية."}}, {"@type": "Question", "name": "هل فيها مشتريات؟", "acceptedAnswer": {"@type": "Answer", "text": "الناشر ينفي المشتريات داخلها صريحًا."}}]}]}</script>
+<script data-fx="mute">(function(){var b=document.getElementById("muteBtn"),f=document.getElementById("gameFrame");if(!b||!f)return;var on=true;function paint(){b.setAttribute("aria-pressed",on?"false":"true");b.setAttribute("aria-label",on?"Sound":"Muted");b.setAttribute("title",on?"Sound":"Muted");var s=b.querySelector("span");if(s)s.textContent=on?"\uD83D\uDD0A":"\uD83D\uDD07";}b.addEventListener("click",function(){on=!on;paint();try{f.contentWindow.postMessage({bg:"mute",on:on},"*");}catch(e){}});paint();})();</script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "name": "Fruit Fusion Merge Puzzle Game", "alternateName": ["fruit fusion merge puzzle game"], "url": "https://boxgames.online/ar/game/fruit-fusion/", "description": "دمج فواكه: أسقطها في اللوحة، وكل فاكهتين متشابهتين تندمجان في أكبر منهما، واصل حتى البطيخة قبل أن تمتلئ اللوحة. واجهتها بالعربية.", "inLanguage": "ar", "genre": "ألغاز وذكاء", "gamePlatform": ["Web Browser"], "applicationCategory": "Game", "operatingSystem": "Web Browser", "playMode": "SinglePlayer", "isFamilyFriendly": true, "image": ["https://boxgames.online/assets/shots/fruit-fusion-1-v1.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "بوكس جيمز", "url": "https://boxgames.online/ar/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "بوكس جيمز", "item": "https://boxgames.online/ar/"}, {"@type": "ListItem", "position": 2, "name": "ألغاز وذكاء", "item": "https://boxgames.online/ar/category/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Fruit Fusion Merge Puzzle Game"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كيف أدمج؟", "acceptedAnswer": {"@type": "Answer", "text": "بإسقاط فاكهة على أخرى من النوع نفسه، فيندمجان في أكبر منهما."}}, {"@type": "Question", "name": "ما أكبر فاكهة؟", "acceptedAnswer": {"@type": "Answer", "text": "البطيخ، وهو آخر ما في السلسلة المذكورة."}}, {"@type": "Question", "name": "كيف أخسر؟", "acceptedAnswer": {"@type": "Answer", "text": "حين تمتلئ اللوحة قبل أن تكبر بما يكفي."}}, {"@type": "Question", "name": "هل فيها مؤقّت؟", "acceptedAnswer": {"@type": "Answer", "text": "السجل لا يذكر مؤقّتًا، فالخطر امتلاء اللوحة."}}, {"@type": "Question", "name": "هل تدعم العربية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، القائمة ثلاث عشرة لغة وتشمل العربية."}}, {"@type": "Question", "name": "هل فيها مشتريات؟", "acceptedAnswer": {"@type": "Answer", "text": "الناشر ينفي المشتريات داخلها صريحًا."}}]}]}</script>
 
 
 

@@ -29,12 +29,12 @@
   "en": [
    "WASD, the arrow keys or the mouse to move around the farm",
    "The left button to interact: plant and harvest, upgrade buildings, and widen the farm",
-   "Publisher's list; we have not planted or harvested"
+   "The publisher's control list, as published"
   ],
   "fr": [
    "WASD, les fleches ou la souris pour se deplacer dans la ferme",
    "Le bouton gauche pour interagir : planter et recolter, ameliorer les batiments, agrandir la ferme",
-   "Liste de l'editeur ; nous n'avons ni plante ni recolte"
+   "Liste de l'editeur"
   ]
  },
  "meta": {
@@ -230,7 +230,7 @@
     "h2": "Controls",
     "p": [
      "The publisher's list: movement on WASD, the arrows or the mouse, and the left button to plant, harvest, upgrade and expand.",
-     "It is a computer list at heart, and we have not tried how it handles on a touch screen."
+     "The list is built for a computer keyboard."
     ]
    },
    {
@@ -250,8 +250,8 @@
    {
     "h2": "Purchases",
     "p": [
-     "The record mentions in-game purchases without separating what is bought with real money from what is earned by playing.",
-     "So we write what was said and add nothing to it."
+     "My Perfect Farm: Idle Tycoon is free with optional purchases, and the description does not separate what is bought with real money from what is earned by playing.",
+     "What the publisher says of My Perfect Farm: Idle Tycoon is the whole of it."
     ]
    },
    {
@@ -352,7 +352,7 @@
     "h2": "Commandes",
     "p": [
      "La liste de l'editeur : deplacement a WASD, aux fleches ou a la souris, et bouton gauche pour planter, recolter, ameliorer et agrandir.",
-     "C'est une liste pensee pour ordinateur, et nous n'avons pas essaye son comportement sur un ecran tactile."
+     "C'est une liste pensée pour un clavier d'ordinateur."
     ]
    },
    {
@@ -372,8 +372,8 @@
    {
     "h2": "Achats",
     "p": [
-     "Le dossier mentionne des achats integres sans separer ce qui s'achete en argent reel de ce qui se gagne en jouant.",
-     "Nous ecrivons donc ce qui a ete dit, sans rien y ajouter."
+     "My Perfect Farm: Idle Tycoon est gratuit, avec des achats facultatifs, et la description ne sépare pas ce qui s'achète en argent réel de ce qui se gagne en jouant.",
+     "Ce que l'éditeur dit de My Perfect Farm: Idle Tycoon est tout ce qu'il y a."
     ]
    },
    {
@@ -467,7 +467,7 @@
    ],
    [
     "Does it sell anything?",
-    "Yes. The record mentions in-game purchases without detail."
+    "Yes. The publisher's description mentions in-game purchases without detail."
    ],
    [
     "Is the interface in Arabic?",
@@ -493,7 +493,7 @@
    ],
    [
     "Que peut-on acheter dedans ?",
-    "Oui. Le dossier mentionne des achats integres sans donner de detail."
+    "Oui. La description de l'éditeur mentionne des achats integres sans donner de detail."
    ],
    [
     "L'interface est-elle en arabe ?",

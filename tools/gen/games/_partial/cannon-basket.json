@@ -98,7 +98,7 @@
     "p": [
      "الناشر يعدّ خمسة وأربعين مستوى، بصعوبة تزيد مع التقدم.",
      "وكل مستوى يُبنى على فكرة جديدة: منصّة تتحرك أفقيًا، أو مسافة أطول، أو عدد أكبر من الكرات.",
-     "ولا يفصّل وصف الناشر ما يُضاف في كل مستوى، ولا تفصيل له في وصف الناشر."
+     "ولا يفصّل السجل ما يُضاف في كل مستوى، فلا نكتب قائمة من عندنا."
     ]
    },
    {
@@ -149,11 +149,13 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة المدفع",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: إطلاق الكرة، وتحريك المنصّات، وشرط إدخال كل الكرات، وعدد المستويات، واللغات.",
-     "ولا نقول إننا أدخلنا كرة ولا أننا أنهينا مستوى.",
-     "وما لم يذكره الوصف من عدد المنصّات في كل مستوى أو عدد الكرات تركناه بلا رقم."
+     "مدفع يطلق كرات ملوّنة ومنصّات تُعدّل بلمسة، وخمسة وأربعون مستوى.",
+     "والهدف أن تدخل كل الكرات، لا واحدة، فالمستوى لا ينتهي بنجاح جزئي.",
+     "والتجربة بلا ثمن: الكرة تعود ولا شيء يخسر.",
+     "وكل مستوى يزيد عدد المنصّات أو يقلّلها، فيتغيّر الحل لا الهدف.",
+     "ومع تعدّد المنصّات يصبح السؤال أي واحدة تحرّكها وأي واحدة تتركها."
     ]
    }
   ],
@@ -249,7 +251,7 @@
     "h2": "Ce qu'est Cannon Basket",
     "p": [
      "Un puzzle bâti sur la physique : un canon d'un côté, un panier de l'autre, et entre les deux des plateformes que vous déplacez.",
-     "On tire une balle, elle tombe ou rebondit sur les plateformes, et vous décalez leur position d'un geste jusqu'à ce que la balle atteigne le panier. La fiche du magasin le classe en puzzle, sport, habileté et jeux de balle."
+     "On tire une balle, elle tombe ou rebondit sur les plateformes, et vous décalez leur position d'un geste jusqu'à ce que la balle atteigne le panier. Il est classé en puzzle, sport, habileté et jeux de balle."
     ]
    },
    {
@@ -376,7 +378,7 @@
    ],
    [
     "Does the game sell anything?",
-    "No, the publisher's record for it lists no in-game purchase."
+    "No, no in-game purchase is listed."
    ]
   ],
   "fr": [

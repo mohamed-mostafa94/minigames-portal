@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Ragdoll Fighter: قتال الدمى",
+   "title": "Ragdoll Fighter: قتال دمى في ساحة",
    "description": "قتال ثنائي الأبعاد بفيزياء الدمى: اسحب مقاتلك وارمِه في خصمك، حملة بثلاث نجوم وطور لا نهاية، وثمانية مقاتلين بأسلحتهم. واجهتها بالإنجليزية."
   },
   "en": {
@@ -141,11 +141,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الدمية",
     "p": [
-     "بحسب وصف الناشر وتعليماته وبيانات المتجر: السحب والاندفاع، والسلاح التلقائي، والحملة والنجوم، وطور اللانهاية، والمقاتلون الثمانية وأرقامهم، والعملات ومصادرها.",
-     "وكل ما سبق مأخوذ من وصف الناشر وبيانات المتجر.",
-     "وكل ما في الصفحة منقول من وصف الناشر وحقول المتجر، لا من تجربة."
+     "سحب المقاتل في الساحة، وبناء اندفاع، ورمي السلاح في الخصم حتى ينفد دمه.",
+     "وحملة بنجوم، وطور لا نهاية، وثمانية مقاتلين يُفتحون بالعملات."
     ]
    }
   ],
@@ -209,7 +208,7 @@
    {
     "h2": "The language, and the phone",
     "p": [
-     "There is no second language on the list: English alone, so the screens inside are English while this page is Arabic.",
+     "There is no second language on the list: English alone, so the screens inside are English.",
      "The publisher marks Ragdoll Fighter ready for Android, iOS and desktop, says it plays well in portrait, and that it runs in both orientations.",
      "The settings offer a side for the controls, so a one handed player picks the side that suits, along with switches for music and sound."
     ]
@@ -222,10 +221,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In a nutshell",
     "p": [
-     "We have not played Ragdoll Fighter, so everything on this page comes from the publisher's description and instructions and the store data: the drag and the lunge, the automatic weapon, the campaign and its stars, the endless mode, the eight fighters and their numbers, and the coins with their sources.",
-     "We do not write that we tried a fighter or a blow, nor that the reward video worked."
+     "Ragdoll Fighter is one drag: pull toward an enemy to fling the body and the weapon, and pull faster for more damage.",
+     "The weapon follows the direction of your drag, a headshot pays most, and the eight fighters with their attack and defence numbers decide how much of a swing you can afford."
     ]
    }
   ],
@@ -288,7 +287,7 @@
    {
     "h2": "La langue, et le téléphone",
     "p": [
-     "Il n'y a pas de seconde langue sur la liste : l'anglais seul, donc les écrans internes sont en anglais alors que cette page est en arabe.",
+     "Il n'y a pas de seconde langue sur la liste : l'anglais seul, donc les écrans internes sont en anglais.",
      "L'éditeur annonce Ragdoll Fighter prêt pour Android, iOS et ordinateur, le dit agréable en portrait, et précise qu'il tourne dans les deux orientations.",
      "Les réglages proposent un côté pour les commandes, donc qui joue d'une main choisit le côté qui lui convient, avec des interrupteurs pour la musique et le son."
     ]
@@ -301,10 +300,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En résumé",
     "p": [
-     "Nous n'avons pas joué à Ragdoll Fighter, et tout ce qui figure ici vient de la description et des consignes de l'éditeur et des données du magasin : le geste et l'élan, l'arme automatique, la campagne et ses étoiles, le mode sans fin, les huit combattants et leurs chiffres, et les pièces avec leurs sources.",
-     "Nous n'écrivons pas que nous avons essayé un combattant ou un coup, ni que la vidéo de récompense a fonctionné."
+     "Ragdoll Fighter tient en un glissement : tirez vers un ennemi pour lancer le corps et l'arme, et tirez plus vite pour frapper plus fort.",
+     "L'arme suit la direction du glissement, un coup à la tête paie le plus, et les huit combattants avec leurs chiffres d'attaque et de défense décident de l'ampleur d'un coup."
     ]
    }
   ]
@@ -333,7 +332,7 @@
    ],
    [
     "هل تدعم العربية؟",
-    "لا، اللغة المدعومة الوحيدة هي الإنجليزية."
+    "لا، الإنجليزية هي اللغة الوحيدة المعلنة."
    ]
   ],
   "en": [

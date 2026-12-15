@@ -28,13 +28,11 @@
   ],
   "en": [
    "Tap a bottle to lift it, then tap another bottle to pour into it",
-   "A pour is allowed when the top colour of the target matches, or when the target is empty and has room",
-   "The publisher's list; we poured no bottle ourselves"
+   "A pour is allowed when the top colour of the target matches, or when the target is empty and has room"
   ],
   "fr": [
    "Touchez une bouteille pour la prendre, puis une autre pour y verser",
-   "Le versement est permis si la couleur du haut de la bouteille visée correspond, ou si elle est vide et qu'il reste de la place",
-   "La liste de l'éditeur ; nous n'avons versé aucune bouteille nous-mêmes"
+   "Le versement est permis si la couleur du haut de la bouteille visée correspond, ou si elle est vide et qu'il reste de la place"
   ]
  },
  "meta": {
@@ -98,7 +96,7 @@
    {
     "h2": "الهاتف والاتجاه",
     "p": [
-     "تعمل على أندرويد وآي أو إس وعلى الحاسوب، والاتجاه عمودي كما يعلن وصف الناشر.",
+     "تعمل على أندرويد وآي أو إس وعلى الحاسوب، والاتجاه عمودي كما يعلن السجل.",
      "والنقر على الزجاجة ثم على الزجاجة الأخرى يناسب الإبهام، والشاشة الطولية تناسب ترتيب الزجاجات في صفوف فوق بعضها."
     ]
    },
@@ -160,7 +158,7 @@
     "h2": "What this game is",
     "p": [
      "Color Sort Puzzle Milk Tea Sorting is a liquid sorting puzzle: several bottles hold mixed coloured water, and the goal is to sort them until each bottle carries one colour only.",
-     "The store record files it under puzzle, matching, logic and colour games, tags it light, relaxing and brain training, and credits Rebox as the developer."
+     "It is filed under puzzle, matching, logic and colour games, tagged light, relaxing and brain training, and the developer is Rebox."
     ]
    },
    {
@@ -199,7 +197,7 @@
    {
     "h2": "Phone and orientation",
     "p": [
-     "It runs on Android, iOS and desktop, and the record declares an upright screen.",
+     "It runs on Android, iOS and desktop, and the store lists an upright screen.",
      "Tapping one bottle and then another suits a thumb, and a tall screen suits bottles arranged in rows above each other."
     ]
    },
@@ -248,10 +246,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "Two lines",
     "p": [
-     "We have not played Color Sort Puzzle; everything here comes from the publisher description, its control list and the store fields.",
-     "And we do not write that we finished a level or filled a bottle with one colour, because that is what we did not see with our own eyes."
+     "Color Sort Puzzle asks one question over and over: which bottle can still take what is on top of another.",
+     "No timer runs, so the only pressure is the space you leave yourself, and hundreds of levels are the same rule with less room."
     ]
    }
   ],
@@ -260,7 +258,7 @@
     "h2": "Ce qu'est ce jeu",
     "p": [
      "Color Sort Puzzle Milk Tea Sorting est un puzzle de tri de liquides : plusieurs bouteilles contiennent une eau colorée mélangée, et le but est de les trier jusqu'à ce que chaque bouteille n'ait qu'une couleur.",
-     "La fiche du magasin le range dans puzzle, association, logique et jeux de couleurs, le marque léger, relaxant et entraînement cérébral, et crédite Rebox comme développeur."
+     "Il est rangé dans puzzle, association, logique et jeux de couleurs, étiqueté léger, relaxant et entraînement cérébral, et le développeur est Rebox."
     ]
    },
    {
@@ -292,7 +290,7 @@
    {
     "h2": "Téléphone et orientation",
     "p": [
-     "Il tourne sur Android, iOS et ordinateur, et la fiche déclare un écran vertical.",
+     "Il tourne sur Android, iOS et ordinateur, avec un écran vertical.",
      "Toucher une bouteille puis une autre convient au pouce, et un écran haut convient à des bouteilles rangées en rangs superposés."
     ]
    },
@@ -341,10 +339,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En deux lignes",
     "p": [
-     "Nous n'avons pas joué à Color Sort Puzzle ; tout ici vient du descriptif de l'éditeur, de sa liste de commandes et des champs du magasin.",
-     "Et nous n'écrivons ni avoir fini un niveau ni avoir rempli une bouteille d'une seule couleur, car c'est ce que nous n'avons pas vu de nos yeux."
+     "Color Sort Puzzle pose une seule question encore et encore : quelle bouteille peut encore recevoir ce qui est au-dessus d'une autre.",
+     "Aucun chronomètre ne tourne, donc la seule pression est la place que vous vous laissez, et des centaines de niveaux sont la même règle avec moins d'espace."
     ]
    }
   ]

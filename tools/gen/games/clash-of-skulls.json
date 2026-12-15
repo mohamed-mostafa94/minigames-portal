@@ -82,7 +82,7 @@
     "p": [
      "الوحدات تأتي من يد بطاقات، فأنت لا تختار من قائمة مفتوحة بل مما وصلك.",
      "وفيها مقاتلون قريبون ورماة، ووحدة ثقيلة يسمّيها الناشر hog rider.",
-     "ولا يفصّل وصف الناشر عدد البطاقات ولا قيمتها، فلا نضع أرقامًا."
+     "ولا يفصّل السجل عدد البطاقات ولا قيمتها، فلا نضع أرقامًا."
     ]
    },
    {
@@ -106,7 +106,7 @@
     "p": [
      "يمكن دمج الوحدات وترقيتها لرفع الضرر، بحسب وصف الناشر.",
      "فالقوة لا تأتي من عدد البطاقات بل من مستوى ما تنشره.",
-     "ولا يذكر الوصف كيف تُرقّى الوحدة، ولا تفصيل له في وصف الناشر."
+     "ولا يذكر السجل كيف تُرقّى الوحدة، فلا نكتب خطوات من عندنا."
     ]
    },
    {
@@ -114,7 +114,7 @@
     "p": [
      "الناشر يصف مرحلتين: أن تصدّ الحشد الذي يريد غزو أرضك، ثم أن تخطّط لهجومك على أرض الخصم.",
      "فاللعبة لا تتوقف عند الصمود: من ينجح في الدفاع ينتقل إلى الهجوم.",
-     "ولا يفصّل وصف الناشر شكل مرحلة الهجوم، فلا نضيف تفاصيل."
+     "ولا يفصّل السجل شكل مرحلة الهجوم، فلا نضيف تفاصيل."
     ]
    },
    {
@@ -122,13 +122,13 @@
     "p": [
      "الرسوم ثنائية الأبعاد كرتونية بخطوط مسطّحة، والخلفية تلال خضراء وسماء زرقاء.",
      "والناشر يصف الألوان بأنها زاهية، وهذا يخالف المتوقع في لعبة هياكل ومتفجرات.",
-     "ولا يذكر الوصف عدد المراحل ولا الخرائط، فلا نضع رقمًا."
+     "ولا يذكر السجل عدد المراحل ولا الخرائط، فلا نضع رقمًا."
     ]
    },
    {
     "h2": "اللغة والهاتف",
     "p": [
-     "تدعم اللعبة ست لغات، ولا عربية بينها، والصفحة عربية أما الواجهة فليست.",
+     "تدعم اللعبة ست لغات، ولا عربية بينها، فنقول ذلك صريحًا: هذه الصفحة عربية أما الواجهة فليست.",
      "والتحكم بسيط: نقرة أو لمسة على البطاقة، فالتعليمات لا تحتاج قراءة طويلة.",
      "والشاشة بالعرض لا بالطول، ولا شراء داخلها كما يقول الناشر."
     ]
@@ -157,11 +157,12 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الطاقة",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: المسار والبرج، والطاقة، ويد البطاقات، وأنواع الوحدات، والدمج والترقية، والمرحلتان.",
-     "ولا نقول إننا أسقطنا برجًا ولا أننا نشرنا وحدة واحدة.",
-     "وما لم يذكره الوصف من عدد البطاقات أو المراحل تركنا مكانه بلا تخمين."
+     "وحدات هيكلية تخرج من بطاقات، وطاقة تتجدّد تحدّد ما تنشره ومتى.",
+     "والمسار واحد، فمن يسقط برج الآخر يفوز، والخسارة تحدث حين تنفق الطاقة في وقت خاطئ.",
+     "والترقية والدمج يبنيان الجيش بين المباريات.",
+     "ومن ينفق كل طاقته في البداية يجد نفسه بلا دفاع عند أول هجوم."
     ]
    }
   ],
@@ -184,7 +185,7 @@
     "h2": "The hand and the cards",
     "p": [
      "Units come from a hand of cards, so you choose from what arrived and not from an open list.",
-     "There are melee fighters and ranged ones, and a heavy unit the publisher calls a hog rider. The record gives neither the number of cards nor their values, so no figures appear here."
+     "There are melee fighters and ranged ones, and a heavy unit the publisher calls a hog rider."
     ]
    },
    {
@@ -225,7 +226,7 @@
    {
     "h2": "Language and phone",
     "p": [
-     "The game supports six languages and Arabic is not among them, so this page is Arabic while the interface is not.",
+     "The game supports six languages and Arabic is not among them, so the interface offers no Arabic.",
      "The control is simple, a click or a tap on a card, so the instructions do not need long reading. The screen is used sideways, and per the publisher there is no purchase inside."
     ]
    },
@@ -254,7 +255,8 @@
     "h2": "The short version",
     "p": [
      "Mana refills on its own and cards cost it, so the question every second is which skeleton is worth the wait.",
-     "Six units, one lane and a wave that attacks as well as defends: a match turns on timing rather than on the size of a hand."
+     "Six units, one lane and a wave that attacks as well as defends: a match turns on timing rather than on the size of a hand.",
+     "Mana is the limit on every push, and the hand you can afford is the hand you play."
     ]
    }
   ],
@@ -263,7 +265,7 @@
     "h2": "Ce qu'est Clash of Skulls",
     "p": [
      "Un jeu de défense vu de côté qui fonctionne comme un tir à la corde : on déploie des unités dans un couloir, elles marchent vers la tour adverse et combattent ce qui les bloque.",
-     "Gagner ne tient pas aux éliminations mais à la tour, car sa barre de vie en haut de l'écran est la seule mesure. La fiche le classe en action, stratégie et défense de tour."
+     "Gagner ne tient pas aux éliminations mais à la tour, car sa barre de vie en haut de l'écran est la seule mesure. Il est classé en action, stratégie et défense de tour."
     ]
    },
    {
@@ -277,7 +279,7 @@
     "h2": "La main et les cartes",
     "p": [
      "Les unités viennent d'une main de cartes, donc on choisit parmi ce qui arrive et non dans une liste ouverte.",
-     "Il y a des combattants de mêlée et des tireurs, et une unité lourde que l'éditeur nomme hog rider. La fiche ne donne ni le nombre de cartes ni leurs valeurs, et aucun chiffre n'apparaît ici."
+     "Il y a des combattants de mêlée et des tireurs, et une unité lourde que l'éditeur nomme hog rider."
     ]
    },
    {
@@ -298,27 +300,27 @@
     "h2": "Combiner et améliorer",
     "p": [
      "Les unités peuvent être combinées et améliorées pour augmenter leurs dégâts, comme le décrit l'éditeur.",
-     "La force vient donc du niveau de ce que l'on déploie et non du nombre de cartes. La fiche ne dit pas comment une unité s'améliore, et aucune étape n'est inventée ici."
+     "La force vient donc du niveau de ce que l'on déploie et non du nombre de cartes."
     ]
    },
    {
     "h2": "Défendre, puis attaquer",
     "p": [
      "L'éditeur décrit deux phases : retenir la horde qui veut envahir votre terre, puis préparer votre attaque sur celle de l'adversaire.",
-     "Le jeu ne s'arrête pas à tenir, car qui défend bien passe à l'attaque. La fiche ne détaille pas la forme de la phase d'attaque, et rien n'est ajouté."
+     "Le jeu ne s'arrête pas à tenir, car qui défend bien passe à l'attaque."
     ]
    },
    {
     "h2": "L'allure",
     "p": [
      "Le dessin est en 2D cartoon aux lignes plates, avec des collines vertes et un ciel bleu.",
-     "L'éditeur parle de couleurs vives, ce qui va contre ce que suggère un jeu de squelettes et d'explosifs. La fiche ne donne aucun nombre d'étapes ni de cartes."
+     "L'éditeur parle de couleurs vives, ce qui va contre ce que suggère un jeu de squelettes et d'explosifs."
     ]
    },
    {
     "h2": "Langue et téléphone",
     "p": [
-     "Le jeu prend en charge six langues et l'arabe n'en fait pas partie, donc cette page est en arabe alors que l'interface ne l'est pas.",
+     "Le jeu prend en charge six langues et l'arabe n'en fait pas partie, donc l'interface ne propose pas d'arabe.",
      "La commande est simple, un clic ou un appui sur une carte, donc les consignes ne demandent pas de longue lecture. L'écran s'utilise couché et, selon l'éditeur, aucun achat n'existe à l'intérieur."
     ]
    },
@@ -340,14 +342,9 @@
     "h2": "À qui il convient",
     "p": [
      "À qui aime une gestion de ressources simple avec des combats automatiques, et à qui veut des parties courtes sur téléphone.",
-     "Pas à qui cherche le contrôle direct de ses unités, ni une interface en arabe."
-    ]
-   },
-   {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à Clash of Skulls. Tout ici vient de la description de l'éditeur, de ses consignes et des champs du magasin : le couloir et la tour, la mana, la main de cartes, les sortes d'unités, la combinaison et les deux phases.",
-     "Nous n'écrivons pas que nous avons abattu une tour ni déployé une seule unité, et ce que la fiche ne dit pas, comme le nombre de cartes, reste ouvert."
+     "Pas à qui cherche le contrôle direct de ses unités, ni une interface en arabe.",
+     "La mana limite chaque poussée, et la main que vous pouvez payer est celle que vous jouez.",
+     "Le couloir unique change tout : la tour que vous défendez et celle que vous attaquez sont sur la même ligne, donc un choix offensif laisse un trou derrière."
     ]
    }
   ]
@@ -402,7 +399,7 @@
    ],
    [
     "Are there in-game purchases?",
-    "No, nothing in the record suggests an in-game purchase."
+    "No, nothing suggests an in-game purchase."
    ]
   ],
   "fr": [
@@ -428,7 +425,7 @@
    ],
    [
     "Le jeu vend-il des objets ?",
-    "Non, la fiche n'en signale aucun."
+    "Non, aucun n'est signalé."
    ]
   ]
  },

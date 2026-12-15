@@ -67,7 +67,8 @@
      "المهمة في كل جولة واحدة من اثنتين: أن تصدّ هجومًا عن حصنك، أو أن تحاصر أرضًا للخصم حتى تسقط.",
      "وأنت لا تقود جنديًا بيدك: تُطلق الجنود فيقاتلون تلقائيًا، ودورك في التوقيت والقدرات والترقية.",
      "فالتشابه مع ألعاب الدفاع الأخرى في الشكل، والفرق في أن نصف اللعب هجومي: تستعيد أراضي وتضمّها إليك.",
-     "والفرق بين الهجوم والدفاع في التجهيز لا في الأزرار: في الدفاع تعرف من أين يأتي العدو فتوزّع عليه، وفي الهجوم تختار أنت نقطة الضغط الأولى."
+     "والفرق بين الهجوم والدفاع في التجهيز لا في الأزرار: في الدفاع تعرف من أين يأتي العدو فتوزّع عليه، وفي الهجوم تختار أنت نقطة الضغط الأولى.",
+     "وتُطلق القوات فتقاتل تلقائيًا، ويبقى القرار لك في التوقيت والمهارات والترقيات."
     ]
    },
    {
@@ -75,7 +76,7 @@
     "p": [
      "الناشر يعدّ أربعة أجناس تقاتلها: العفاريت، والهياكل العظمية، والوورجين، والأورك.",
      "ولكل جنس أسلوبه في الدفاع، فما ينفع أمام العفاريت قد لا ينفع أمام الهياكل، وهذه هي المهارة الحقيقية: أن تعدّ جنودك لما سيأتيك لا لما جرى بالأمس.",
-     "ولا يفصّل وصف الناشر قدرات كل جنس، فلا نضيف تفاصيل لم تُذكر."
+     "ولا يفصّل السجل قدرات كل جنس، فلا نضيف تفاصيل لم تُذكر."
     ]
    },
    {
@@ -107,7 +108,7 @@
    {
     "h2": "المشتريات واللغة",
     "p": [
-     "بيانات الناشر تشير إلى مشتريات داخل اللعبة، فنقولها صريحة، وما ليس في الوصف لا جواب له.",
+     "وتشمل اللعبة مشتريات داخلية.",
      "واللغات تسع: الإنجليزية والألمانية والإسبانية والفرنسية والإيطالية والبولندية والبرتغالية والروسية والتركية، ولا عربية بينها.",
      "واللعبة معروضة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي وحده."
     ]
@@ -128,11 +129,12 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الحصن",
     "p": [
-     "بحسب وصف الناشر وحقول المتجر: الأجناس الأربعة، والأرقام الأربعة الكبيرة، وموجة الزعماء كل عشر، وشجرة الترقية، والمشتريات، واللغات التسع.",
-     "ولا ندّعي أننا حاصرنا أرضًا ولا صدّدنا موجة، ولا أن ترقية واحدة جرّبناها.",
-     "وكل ما لم يذكره وصف الناشر عن أسماء الجنود أو أسعار المشتريات تركنا مكانه فارغًا."
+     "أربعة أجناس، وأكثر من ألف وخمس مئة موجة، وزعيم كل عشر موجات.",
+     "والجنود يقاتلون وحدهم، والقرار لك في الحصن والترقية والمحاصرة.",
+     "والترقية هنا خريطة لا أرقام: كل عقدة تفتح ما بعدها، فالمسار الذي تختاره يحدّد جيشك.",
+     "والتحصين لا يقلّ عن الهجوم: حصن بلا ترقية يسقط أمام موجة واحدة قوية."
     ]
    }
   ],
@@ -140,78 +142,79 @@
    {
     "h2": "What Game of Warrior is",
     "p": [
-     "Game of Warrior is a castle defence game mixed with strategy: you hold your fortress, and you attack other people's land to turn it into colonies that answer to you.",
-     "The publisher's story has an alliance of evil kingdoms pinning what is left of humanity into a corner of the world, and the war returning to take back what was taken."
+     "Castle defence mixed with strategy: you hold your own fortress and you attack other people's land until it becomes a colony that answers to you.",
+     "The story the publisher tells has an alliance of evil kingdoms cornering the remains of humanity in one part of the world, and the war returns to take back what was taken.",
+     "The store data files it under action, strategy and castle defence."
     ]
    },
    {
-    "h2": "How a round goes",
+    "h2": "How a round is played",
     "p": [
-     "The task in each round is one of two things: stop an attack on your fortress, or besiege a piece of enemy land until it falls.",
-     "You do not steer a soldier by hand: you release the troops and they fight automatically, and your part is the timing, the abilities and the upgrading.",
-     "The difference between the two tasks sits in the preparation, since on defence you know where the enemy comes from and on attack you choose the first point of pressure yourself."
+     "Each round carries one of two tasks: throw an assault back from your fortress, or besiege an enemy territory until it falls.",
+     "You do not steer a single soldier by hand. Troops are released and they fight on their own, and your part is the timing, the abilities and the upgrades.",
+     "So the shape is familiar from other defence games and the difference is that half of the play attacks: you take ground and add it to your own."
+    ]
+   },
+   {
+    "h2": "Attack and defence",
+    "p": [
+     "The gap between the two is in the preparation rather than in the buttons: in defence you know where the enemy comes from and you spread against it, and in attack you choose where the pressure starts.",
+     "Released troops fight by themselves, and the decision stays with you on when to release them, which skill to use and what to upgrade first."
     ]
    },
    {
     "h2": "The four races",
     "p": [
-     "The publisher counts four races you fight: Goblins, Skeletons, Worgens and Orcs.",
-     "Each race has its own way of attacking, so what works against the Goblins may not work against the Skeletons, and that is the real skill: preparing the troops for what is coming rather than for what happened yesterday.",
-     "The record does not detail the abilities of each race, so we add no detail that was not given."
+     "The publisher counts four races to fight: Goblins, Skeletons, Worgens and Orcs.",
+     "Each race defends in its own way, so what answers Goblins may fail against Skeletons, and that is the real skill here: preparing troops for what is coming rather than for what happened yesterday."
     ]
    },
    {
-    "h2": "The numbers the publisher gives",
+    "h2": "The numbers the publisher announces",
     "p": [
-     "The publisher lists more than 1500 defensive waves, more than 100 territories to besiege, more than 30 soldiers to upgrade and more than 1000 building upgrades.",
-     "These are large numbers on purpose: Game of Warrior is built for a long upgrade rather than for a single round."
+     "More than 1500 defensive waves, more than 100 territories to besiege, more than 30 soldiers to upgrade, and more than 1000 upgrades for buildings.",
+     "Those are deliberately large numbers, because the game rests on a long upgrade road rather than on one round.",
+     "Anyone wanting to measure the size of it before starting has these figures as the only yardstick the publisher gives: waves, ground, soldiers and buildings, not hours of play."
     ]
    },
    {
     "h2": "A boss army every ten waves",
     "p": [
-     "Every ten waves a formed army of bosses appears, stronger than the ordinary waves.",
-     "So the rhythm is not a slow climb: there are heavy stations whose arrival you can predict, which means you can save your abilities for them.",
-     "That is more practical than any number: whoever knows the tenth is heavier does not spend everything on the ninth."
+     "Every ten waves a formed army of bosses arrives, stronger than the ordinary ones.",
+     "That means the pace is not a slow climb: heavy stations exist and you know when they land, so you can save your abilities for them.",
+     "It is the most practical fact on the page, since whoever knows the tenth is the heavy one does not spend everything on the ninth."
     ]
    },
    {
     "h2": "The upgrade tree",
     "p": [
-     "The publisher describes the upgrade system as a tree, which means a choice in one branch closes or delays another.",
-     "There is therefore no single best upgrade: an upgrade suits a style, and whoever copies someone else's tree ends up without a plan.",
-     "With more than a thousand building upgrades, the tree itself becomes the game over the long run, and you do not see it whole on the first day, because each wave opens a part of it."
+     "The publisher describes the upgrade system as a tree, meaning a choice in one branch closes another or pushes it back.",
+     "No single upgrade is best in the absolute sense, because an upgrade suits a way of playing, and whoever copies another player's tree ends up without a plan.",
+     "With more than a thousand building upgrades, the tree itself becomes the game over the long run.",
+     "And you do not see the whole tree on the first day: each wave opens part of it, so the plan shifts with what opens rather than with what you drew at the start."
     ]
    },
    {
     "h2": "Purchases and languages",
     "p": [
-     "The publisher's data indicates in-game purchases, so we say it plainly, and we do not know from the record what is bought or at what price.",
-     "The languages are nine: English, German, Spanish, French, Italian, Polish, Portuguese, Russian and Turkish, with no Arabic among them.",
-     "Game of Warrior is listed for Android, iOS and desktop, and the screen is landscape only."
+     "Game of Warrior includes in-game purchases.",
+     "Nine languages are listed: English, German, Spanish, French, Italian, Polish, Portuguese, Russian and Turkish, with no Arabic among them.",
+     "It is offered for Android, iOS and desktop, and the screen is landscape only."
     ]
    },
    {
-    "h2": "Your first round",
+    "h2": "A first round: what to do",
     "p": [
-     "Start with defence rather than attack, because a fortress that falls ends the round, and the land you besiege opens later.",
-     "Spend what you first collect on the soldier you actually use, not on the widest branch of the tree, since an upgrade never used in the field is a number in a list.",
-     "Save your abilities for the tenth wave if you know a boss army is due, because spending them before means meeting it with nothing."
+     "Begin with defence rather than attack, because a fortress that falls ends the round while ground you besiege opens later.",
+     "Spend what you gather first on the soldier you actually use, not on the widest upgrade tree, since an upgrade unused in the field is a number in a list.",
+     "And keep your abilities for the tenth wave if you know a boss army is due, because spending them before means meeting it with nothing."
     ]
    },
    {
-    "h2": "Who it suits",
+    "h2": "Summary",
     "p": [
-     "It suits anyone who likes long planning and branching upgrades, and anyone who wants to defend and then attack rather than only defend.",
-     "It does not suit someone who wants direct control of one soldier, or an Arabic interface, or play in portrait on a phone."
-    ]
-   },
-   {
-    "h2": "What we played and what we did not",
-    "p": [
-     "We have not played Game of Warrior, and everything on this page comes from the publisher's description and the store fields: the four races, the four large numbers, the boss wave every ten, the upgrade tree, the purchases and the nine languages.",
-     "We do not claim that we besieged a territory or stopped a wave, nor that we tried a single upgrade.",
-     "Whatever the record leaves out, such as soldier names or the prices of purchases, we left empty."
+     "Game of Warrior is castle defence that turns into conquest, where troops fight on their own and the tree you build decides how far you get.",
+     "Four races, a boss army every ten waves, and four figures past the thousand mark give it the length the publisher promises, and the tenth wave is where a round is won or lost."
     ]
    }
   ],
@@ -219,77 +222,79 @@
    {
     "h2": "Ce qu'est Game of Warrior",
     "p": [
-     "Game of Warrior est un jeu de défense de château mêlé de stratégie : on tient sa forteresse, et on attaque la terre des autres pour en faire des colonies qui vous répondent.",
-     "L'histoire de l'éditeur veut qu'une alliance de royaumes maléfiques accule ce qui reste de l'humanité dans un coin du monde, et que la guerre revienne pour reprendre ce qui a été pris."
+     "De la défense de château mêlée de stratégie : vous tenez votre forteresse et vous attaquez la terre des autres jusqu'à ce qu'elle devienne une colonie qui vous répond.",
+     "L'histoire que raconte l'éditeur place une alliance de royaumes maléfiques qui accule ce qui reste de l'humanité dans un coin du monde, et la guerre revient pour reprendre ce qui a été pris.",
+     "Les données du magasin le classent en action, stratégie et défense de château."
     ]
    },
    {
-    "h2": "Comment se passe une manche",
+    "h2": "Comment se joue une manche",
     "p": [
-     "La tâche de chaque manche est l'une de deux choses : arrêter une attaque sur votre forteresse, ou assiéger une parcelle de terre ennemie jusqu'à ce qu'elle tombe.",
-     "Vous ne dirigez pas un soldat à la main : vous lâchez les troupes et elles combattent automatiquement, et votre part est le timing, les capacités et les améliorations.",
-     "La différence entre les deux tâches tient à la préparation, car en défense on sait d'où vient l'ennemi et en attaque on choisit soi même le premier point de pression."
+     "Chaque manche porte l'une de deux tâches : repousser un assaut de votre forteresse, ou assiéger un territoire ennemi jusqu'à ce qu'il tombe.",
+     "Vous ne dirigez pas un soldat à la main. Les troupes sont lâchées et se battent seules, et votre part est le moment, les capacités et les améliorations.",
+     "La forme est donc connue des autres jeux de défense et la différence est que la moitié du jeu attaque : vous prenez du terrain et vous l'ajoutez au vôtre."
+    ]
+   },
+   {
+    "h2": "Attaque et défense",
+    "p": [
+     "L'écart entre les deux tient à la préparation plus qu'aux boutons : en défense vous savez d'où vient l'ennemi et vous vous répartissez contre lui, en attaque vous choisissez où commence la pression.",
+     "Les troupes lâchées se battent seules, et la décision reste à vous sur le moment de les lâcher, la capacité à employer et ce qu'il faut améliorer d'abord."
     ]
    },
    {
     "h2": "Les quatre races",
     "p": [
-     "L'éditeur compte quatre races que l'on affronte : Gobelins, Squelettes, Worgens et Orques.",
-     "Chaque race a sa façon d'attaquer, donc ce qui marche contre les Gobelins ne marche pas forcément contre les Squelettes, et c'est là l'adresse réelle : préparer ses troupes pour ce qui vient et non pour ce qui est arrivé hier.",
-     "Le dossier ne détaille pas les capacités de chaque race, donc nous n'ajoutons aucun détail non donné."
+     "L'éditeur compte quatre races à combattre : les gobelins, les squelettes, les worgens et les orques.",
+     "Chaque race se défend à sa manière, donc ce qui répond aux gobelins peut échouer contre les squelettes, et c'est là l'adresse véritable : préparer ses troupes pour ce qui vient et non pour ce qui est arrivé hier."
     ]
    },
    {
-    "h2": "Les chiffres que donne l'éditeur",
+    "h2": "Les chiffres annoncés par l'éditeur",
     "p": [
-     "L'éditeur cite plus de 1500 vagues défensives, plus de 100 territoires à assiéger, plus de 30 soldats à améliorer et plus de 1000 améliorations de bâtiments.",
-     "Ces chiffres sont grands exprès : Game of Warrior est bâti pour une longue amélioration et non pour une seule manche."
+     "Plus de 1500 vagues défensives, plus de 100 territoires à assiéger, plus de 30 soldats à améliorer et plus de 1000 améliorations de bâtiments.",
+     "Ces chiffres sont volontairement grands, car le jeu repose sur une longue route d'améliorations et non sur une manche.",
+     "Qui veut mesurer la taille du jeu avant de commencer n'a que ces chiffres comme repère : des vagues, du terrain, des soldats et des bâtiments, pas des heures de jeu."
     ]
    },
    {
     "h2": "Une armée de boss toutes les dix vagues",
     "p": [
-     "Toutes les dix vagues apparaît une armée formée de boss, plus forte que les vagues ordinaires.",
-     "Le rythme n'est donc pas une montée lente : il y a des stations lourdes dont on peut prévoir l'arrivée, ce qui permet de garder ses capacités pour elles."
+     "Toutes les dix vagues arrive une armée formée de boss, plus forte que les vagues ordinaires.",
+     "Le rythme n'est donc pas une montée lente : des stations lourdes existent et vous savez quand elles tombent, donc vous pouvez garder vos capacités pour elles.",
+     "C'est le fait le plus pratique, car qui sait que la dixième est la lourde ne dépense pas tout à la neuvième."
     ]
    },
    {
-    "h2": "L'arbre d'amélioration",
+    "h2": "L'arbre d'améliorations",
     "p": [
-     "L'éditeur décrit le système d'amélioration comme un arbre, ce qui veut dire qu'un choix dans une branche en ferme ou en retarde une autre.",
-     "Il n'y a donc pas d'amélioration meilleure dans l'absolu : une amélioration convient à un style, et qui copie l'arbre d'un autre se retrouve sans plan.",
-     "Avec plus de mille améliorations de bâtiments, l'arbre devient le jeu sur la durée, et on ne le voit pas entier le premier jour, car chaque vague en ouvre une partie."
+     "L'éditeur décrit le système d'amélioration comme un arbre, donc un choix dans une branche en ferme une autre ou la repousse.",
+     "Aucune amélioration n'est la meilleure au sens absolu, car une amélioration convient à une façon de jouer, et qui copie l'arbre d'un autre se retrouve sans plan.",
+     "Avec plus de mille améliorations de bâtiments, l'arbre devient le jeu lui-même sur la durée.",
+     "Et vous ne voyez pas l'arbre entier dès le premier jour : chaque vague en ouvre une part, donc le plan bouge avec ce qui s'ouvre et non avec ce que vous aviez dessiné."
     ]
    },
    {
-    "h2": "Achats et langues",
+    "h2": "Les achats et les langues",
     "p": [
-     "Les données de l'éditeur indiquent des achats intégrés, donc nous le disons clairement, et nous ne savons pas d'après le dossier ce qui s'achète ni à quel prix.",
-     "Les langues sont neuf : anglais, allemand, espagnol, français, italien, polonais, portugais, russe et turc, sans arabe.",
-     "Game of Warrior est annoncé pour Android, iOS et ordinateur, et l'écran est en paysage uniquement."
+     "Game of Warrior comporte des achats intégrés.",
+     "Neuf langues sont listées : anglais, allemand, espagnol, français, italien, polonais, portugais, russe et turc, sans arabe.",
+     "Il est proposé pour Android, iOS et ordinateur, et l'écran est en paysage seulement."
     ]
    },
    {
-    "h2": "Votre première manche",
+    "h2": "Une première manche : que faire",
     "p": [
-     "Commencez par la défense et non par l'attaque, car une forteresse qui tombe termine la manche, et la terre que vous assiégez s'ouvre plus tard.",
-     "Dépensez ce que vous récoltez d'abord sur le soldat que vous utilisez vraiment, et non sur la branche la plus large de l'arbre, car une amélioration jamais utilisée sur le terrain est un chiffre dans une liste.",
-     "Gardez vos capacités pour la dixième vague si vous savez qu'une armée de boss arrive, car les dépenser avant revient à l'affronter sans rien."
+     "Commencez par la défense plutôt que par l'attaque, car une forteresse qui tombe termine la manche alors que le terrain assiégé s'ouvre plus tard.",
+     "Dépensez d'abord ce que vous récoltez sur le soldat que vous employez vraiment, et non sur l'arbre le plus large, car une amélioration inutilisée sur le terrain reste un chiffre dans une liste.",
+     "Et gardez vos capacités pour la dixième vague si vous savez qu'une armée de boss approche, car les dépenser avant revient à l'affronter sans rien."
     ]
    },
    {
-    "h2": "À qui il convient",
+    "h2": "Résumé",
     "p": [
-     "Il convient à qui aime la planification longue et les améliorations ramifiées, et à qui veut défendre puis attaquer au lieu de défendre seulement.",
-     "Il ne convient pas à qui veut diriger un soldat directement, ni une interface en arabe, ni jouer en portrait sur téléphone."
-    ]
-   },
-   {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
-    "p": [
-     "Nous n'avons pas joué à Game of Warrior, et tout ce qui figure ici vient de la description de l'éditeur et des champs du magasin : les quatre races, les quatre grands chiffres, la vague de boss toutes les dix, l'arbre d'amélioration, les achats et les neuf langues.",
-     "Nous n'affirmons pas avoir assiégé un territoire ni arrêté une vague, ni avoir essayé une seule amélioration.",
-     "Ce que le dossier omet, comme les noms des soldats ou le prix des achats, nous l'avons laissé vide."
+     "Game of Warrior est une défense de château qui tourne à la conquête, où les troupes se battent seules et où l'arbre que vous bâtissez décide de la distance que vous atteignez.",
+     "Quatre races, une armée de boss toutes les dix vagues et quatre chiffres au-delà du millier lui donnent la longueur annoncée, et la dixième vague est celle où une manche se gagne ou se perd."
     ]
    }
   ]

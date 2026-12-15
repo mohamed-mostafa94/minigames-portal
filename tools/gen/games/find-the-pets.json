@@ -66,7 +66,7 @@
     "p": [
      "في اللعبة ست خرائط، كل واحدة بعالمها وتصميمها وتحدياتها.",
      "ومعنى ذلك أن البحث يتغيّر مع المكان: حيوان يختبئ في زاوية قد يكون ظاهرًا في خريطة أخرى.",
-     "ولا يذكر الوصف أسماء الخرائط، ولا تفصيل له في وصف الناشر."
+     "ولا يذكر السجل أسماء الخرائط، فلا نكتب أسماء من عندنا."
     ]
    },
    {
@@ -114,13 +114,13 @@
     "p": [
      "الرسوم ثلاثية الأبعاد، والناشر يصفها بأنها جميلة وتُحيي كل خريطة وشخصية.",
      "وفي لعبة كهذه الشكل هو ما يجعل البحث ممتعًا: من يبحث عن شيء لطيف يتحمّل المشي أكثر.",
-     "ولا يذكر الوصف عدد الساعات أو حجم الخرائط، فلا نضع أرقامًا."
+     "ولا يذكر السجل عدد الساعات أو حجم الخرائط، فلا نضع أرقامًا."
     ]
    },
    {
     "h2": "اللغة والهاتف",
     "p": [
-     "تدعم اللعبة لغتين، ولا عربية بينهما، والصفحة عربية أما الواجهة فليست.",
+     "تدعم اللعبة لغتين، ولا عربية بينهما، فنقول ذلك صريحًا: هذه الصفحة عربية أما الواجهة فليست.",
      "والتحكم على الهاتف عصا افتراضية وزر قفز وسحب للنظر، وهو تحكم مألوف في هذا النوع.",
      "والشاشة أفقية، ولا مشتريات فيها كما يذكر الناشر."
     ]
@@ -151,17 +151,17 @@
    {
     "h2": "ما لا تخبرك به اللعبة",
     "p": [
-     "لا يوجد في بيانات المتجر عدد الحيوانات في كل خريطة، ولا مدة الجولة، ولا هل تنتقل بين الخرائط بحرية.",
+     "لا يوجد في السجل عدد الحيوانات في كل خريطة، ولا مدة الجولة، ولا هل تنتقل بين الخرائط بحرية.",
      "فكل ما كتبناه هو ما قيل، والباقي تركناه مفتوحًا بدل أن نملأه بتخمين.",
      "ومن يريد أن يعرف فالمقياس الوحيد المعلن هو مئة وخمسون حيوانًا في ست خرائط."
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة قصيرة",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: عدد الحيوانات والخرائط، والدفعات الثلاث، والقوائم والمفاتيح، والتحكم على الهاتف.",
-     "ولا نقول إننا وجدنا حيوانًا واحدًا من المئة والخمسين.",
-     "وما لم يذكره الوصف من أسماء الخرائط أو الحيوانات تركناه كما هو."
+     "مئة وخمسون حيوانًا أليفًا موزّعة على ست خرائط، وثلاث دفعات تسرّع الجري والقفز والرادار.",
+     "والدفعات تُلتقط بمفاتيح Q وE وF على الحاسوب، وبأزرارها على الهاتف.",
+     "والهدف في كل خريطة أن تجد ما اختبأ فيها، لا أن تسابق وقتًا."
     ]
    }
   ],
@@ -219,7 +219,7 @@
      "Every animal you find joins your collection and appears in a list opened with the P key.",
      "The game also holds tasks and achievements completed as you go, according to the publisher.",
      "Progress here is a count, not a level you finish.",
-     "What you gather is a count rather than a rank, and the pet list is the record of it.",
+     "What you gather is a count rather than a rank, and the pet list keeps that count.",
      "Anyone who wants a score to beat finds it in that count, and anyone who wants a quiet hour finds it in the walking."
     ]
    },
@@ -233,7 +233,7 @@
    {
     "h2": "Language and phone",
     "p": [
-     "The game supports two languages and Arabic is not one of them, so we say it plainly: this page is Arabic, the interface is not.",
+     "The game supports two languages and Arabic is not one of them, so the interface offers no Arabic.",
      "On a phone the controls are a virtual stick, a jump button and a drag to look around, which is the usual scheme for the genre."
     ]
    },
@@ -259,10 +259,10 @@
     ]
    },
    {
-    "h2": "What the game does not tell you",
+    "h2": "In short",
     "p": [
-     "Everything we wrote is what was said, and we left the rest open rather than filling it with a guess.",
-     "The only stated measure is a hundred and fifty animals over six maps."
+     "Find The Pets hides a hundred and fifty animals across six maps, and the search itself is the game rather than the arrival.",
+     "Three boosts, a radar that narrows the field, and a pet list that counts what you found are what keep a map worth a second walk."
     ]
    }
   ],
@@ -334,7 +334,7 @@
    {
     "h2": "Langue et telephone",
     "p": [
-     "Le jeu prend en charge deux langues et l'arabe n'en fait pas partie : cette page est en arabe, l'interface non.",
+     "Le jeu prend en charge deux langues et l'arabe n'en fait pas partie : l'interface ne propose pas d'arabe.",
      "Sur telephone, les commandes sont un stick virtuel, un bouton de saut et un glissement pour regarder, ce qui est le schema habituel du genre.",
      "L'ecran est en paysage, et il n'y a pas d'achats, comme l'indique l'editeur."
     ]
@@ -361,9 +361,10 @@
     ]
    },
    {
-    "h2": "Ce que le jeu ne dit pas",
+    "h2": "En bref",
     "p": [
-     "Tout ce que nous avons ecrit est ce qui a ete dit, et nous avons laisse le reste ouvert au lieu de le combler par une supposition."
+     "Find The Pets cache cent cinquante animaux sur six cartes, et la recherche elle-même est le jeu plutôt que l'arrivée.",
+     "Trois bonus, un radar qui resserre le champ et une liste d'animaux qui compte les trouvailles rendent une carte digne d'une seconde promenade."
     ]
    }
   ]

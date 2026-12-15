@@ -98,7 +98,7 @@
     "p": [
      "الناشر يعدّ خمس خرائط: الساحل، والطريق السريع الليلي، ومدينة التقاطع، وممر القيقب، ومنتجع الثلج.",
      "ولكل واحدة طابعها، ولكل واحدة موسيقى تتغيّر مع المسار الذي تسلكه.",
-     "ولا يذكر الوصف ما الذي يميّز كل خريطة في القيادة، فلا نضيف تفاصيل من عندنا."
+     "ولا يذكر السجل ما الذي يميّز كل خريطة في القيادة، فلا نضيف تفاصيل من عندنا."
     ]
    },
    {
@@ -114,7 +114,7 @@
     "p": [
      "الموسيقى في هذه اللعبة ليست خلفية ثابتة: تتغيّر مع الطريق الذي تختاره.",
      "وهذا يعني أن اختيار المفترق ليس قرارًا في المسافة فقط، بل في المزاج الذي تسمعه.",
-     "ولا يذكر الناشر أسماء المقاطع، ولا تفصيل له في وصف الناشر."
+     "ولا يذكر الناشر أسماء المقاطع، فلا نكتب قائمة من عندنا."
     ]
    },
    {
@@ -157,11 +157,9 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة المدينة",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: المرور القريب ومقياس الاندفاع، ونقاط التفتيش، والمفترقات، والخرائط الخمس، والأغلفة والعملة.",
-     "ولا نقول إننا وصلنا إلى نقطة تفتيش ولا أننا جمعنا غلافًا.",
-     "وما لم يذكره الوصف عن عدد المراحل في كل خريطة أو أسعار الترقيات تركناه بلا رقم."
+     "إصبع واحد، وحرارة اندفاع تمتلئ بالمرور القريب، ونقاط تفتيش قبل الوقت."
     ]
    }
   ],
@@ -257,7 +255,7 @@
     "h2": "Ce qu'est City Pop Drive",
     "p": [
      "Un jeu de conduite arcade au doigt dans une ville dont le décor vient de la city pop japonaise des années 1980.",
-     "La voiture roule seule, et votre rôle est de la diriger à gauche et à droite et de choisir à quelle distance vous passez de la circulation. La fiche du magasin le classe en action, course, arcade, habileté et 3D."
+     "La voiture roule seule, et votre rôle est de la diriger à gauche et à droite et de choisir à quelle distance vous passez de la circulation. Il est classé en action, course, arcade, habileté et 3D."
     ]
    },
    {
@@ -390,7 +388,7 @@
    ],
    [
     "Are there in-game purchases?",
-    "No, nothing in the publisher's record mentions an in-game purchase."
+    "No, no in-game purchase is mentioned."
    ]
   ],
   "fr": [
@@ -416,7 +414,7 @@
    ],
    [
     "Faut-il payer quelque chose ?",
-    "Non, rien dans la fiche de l'éditeur ne mentionne d'achat intégré."
+    "Non, City Pop Drive n'annonce aucun achat intégré : la conduite se paie en temps, pas en argent."
    ]
   ]
  },

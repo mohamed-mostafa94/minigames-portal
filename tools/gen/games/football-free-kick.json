@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Football Free Kick: ركلات حرة",
+   "title": "Football Free Kick: ركلات حرة على المرمى",
    "description": "كرة قدم أركيد ثلاثية الأبعاد: اسحب لتصوّب، ولُوِ الكرة فوق الحائط، واهزم الحارس في الزاوية. سبعة ملاعب من الحديقة إلى القمر. واجهتها بالعربية."
   },
   "en": {
@@ -112,7 +112,7 @@
    {
     "h2": "المهام والصناديق",
     "p": [
-     "المهام في اللعبة شروط إضافية تُنجزها في أثناء التسديد، ولا يذكر الوصف تفاصيلها.",
+     "المهام في اللعبة شروط إضافية تُنجزها في أثناء التسديد، ولا يذكر السجل تفاصيلها.",
      "والصناديق تُفتح بمكافآت، وفيها كرات وآثار للكرة.",
      "والمهم أن التقدم هنا ليس ترقية أرقام: الكرة الجديدة تغيّر شكل المسار الذي تراه، لا قوته."
     ]
@@ -149,11 +149,11 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الركلة",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: السحب والالتواء، والملاعب السبعة، والريح والحائط والحارس، والسلسلة والكرات، والمهام والصناديق.",
-     "ولا نقول إننا سجّلنا هدفًا ولا أننا تجاوزنا حائطًا واحدًا.",
-     "وكل ما لم يذكره وصف الناشر عن عدد المراحل في كل ملعب أو أسعار الصناديق تركناه بلا رقم."
+     "سحب للتصويب، ولَيّ الكرة فوق الحائط، وحارس يطير إلى الزاوية.",
+     "وسبعة ملاعب من الحديقة إلى القمر، والريح والحائط الذي يقفز يغيّران كل تصويبة.",
+     "والعدّاد هو ما يُقاس، لا مجموع النقاط."
     ]
    }
   ],
@@ -216,7 +216,7 @@
     "h2": "The Arabic interface",
     "p": [
      "Arabic (ar-EG) is one of the twelve languages the publisher lists, with English, French, German, Spanish, Italian, Portuguese, Russian and Turkish among others.",
-     "The menus and instructions inside the game are Arabic, and this page is Arabic as well.",
+     "The menus and instructions inside the game are Arabic.",
      "It runs in both landscape and portrait, and the publisher states there are no in-game purchases."
     ]
    },
@@ -301,7 +301,7 @@
     "h2": "L'interface en arabe",
     "p": [
      "L'arabe (ar-EG) fait partie des douze langues annoncées par l'éditeur, avec l'anglais, le français, l'allemand, l'espagnol, l'italien, le portugais, le russe et le turc entre autres.",
-     "Les menus et les consignes dans le jeu sont en arabe, et cette page l'est aussi.",
+     "Les menus et les consignes dans le jeu sont en arabe.",
      "Il tourne en paysage comme en portrait, et l'éditeur précise qu'il n'y a pas d'achats intégrés."
     ]
    },

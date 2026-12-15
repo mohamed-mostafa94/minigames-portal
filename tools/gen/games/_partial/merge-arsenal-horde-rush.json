@@ -39,7 +39,7 @@
  },
  "meta": {
   "ar": {
-   "title": "Merge Arsenal: Horde Rush: ادمج السلاح واصمد أمام الحشد",
+   "title": "Merge Arsenal: Horde Rush: دمج الأسلحة والبقاء",
    "description": "بقاء ودمج: اشترِ الأسلحة وادمِج المتشابه ليصير أقوى، ثم تحرّك في الساحة وأسلحتك تدور حولك وتضرب وحدها. واجهتها بالعربية."
   },
   "en": {
@@ -121,7 +121,7 @@
     "h2": "اللغة والهاتف",
     "p": [
      "العربية (ar-EG) من بين اللغات الاثنتين والعشرين التي يعلنها الناشر، ومعها الإنجليزية والفرنسية والألمانية والإسبانية والتركية وغيرها.",
-     "فالقوائم والتعليمات داخل اللعبة متاحة بالعربية، داخل اللعبة.",
+     "فالقوائم والتعليمات داخل اللعبة متاحة بالعربية، لا هذه الصفحة فقط.",
      "والمنصات المعلنة ثلاث، والاتجاهان مقبولان، والناشر ينفي المشتريات."
     ]
    },
@@ -149,11 +149,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة المدار",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: الدمج والشبكة والخانات، والدوران التلقائي للأسلحة، وشروط نهاية المرحلة، والترقية بعد الفوز، والعملات بعد الخسارة، واللغات.",
-     "ولا نقول إننا دمجنا سلاحين ولا أننا وصلنا إلى زعيم.",
-     "وكل ما لم يذكره وصف الناشر عن أنواع الأسلحة أو عدد العوالم تركنا مكانه بلا تخمين."
+     "أسلحة تُشترى وتُدمج، ثم تدور حول بطلك وتضرب وحدها.",
+     "فالمهارة في التحرك والتفادي، وفي اختيار ما يُدمج قبل المعركة لا في التصويب."
     ]
    }
   ],
@@ -210,7 +209,7 @@
     "h2": "Worlds and collectables",
     "p": [
      "The publisher mentions several worlds you travel between, features that open, chests you collect, and a hero look you can change.",
-     "It gives no number of worlds and no contents for the chests, so we put no numbers.",
+     "No number of worlds and no chest contents are given.",
      "The look does not change the numbers, but it changes what you see on screen, and in a fast game that is part of the feel."
     ]
    },
@@ -218,7 +217,7 @@
     "h2": "The Arabic interface",
     "p": [
      "Arabic (ar-EG) is among the twenty-two languages the publisher lists, alongside English, French, German, Spanish and Turkish among others.",
-     "The menus and instructions inside the game are therefore available in Arabic, and not only this page.",
+     "The menus and instructions inside the game are therefore available in Arabic.",
      "Three platforms are listed, both orientations are accepted, and the publisher denies any purchases."
     ]
    },
@@ -237,11 +236,10 @@
     ]
    },
    {
-    "h2": "What we played and what we did not",
+    "h2": "In short",
     "p": [
-     "We have not played Merge Arsenal, and what is on this page comes from the publisher's description and instructions and the store fields: the merging, the grid and the slots, the automatic turning of the weapons, the stage ending, the upgrade after a win, the coins after a loss, and the languages.",
-     "We do not say that we merged two weapons or that we reached a boss.",
-     "What the record leaves out about weapon kinds or the number of worlds we left without guessing."
+     "Merge Arsenal is a survival run you build before it starts: buy weapons, merge two matching ones into a stronger, and let the equipped arsenal orbit the hero while you steer.",
+     "Since nothing aims or attacks on command, the whole skill is in the steering, and leading a horde into the spinning weapons is the plan rather than a side effect."
     ]
    }
   ],
@@ -298,14 +296,14 @@
     "h2": "Mondes et objets à collectionner",
     "p": [
      "L'éditeur mentionne plusieurs mondes entre lesquels on voyage, des fonctions qui s'ouvrent, des coffres à ramasser, et une allure de héros à changer.",
-     "Il ne donne ni nombre de mondes ni contenu des coffres, donc nous n'écrivons aucun chiffre."
+     "Les mondes et les objets à collectionner s'ajoutent à la grille d'armes comme seconde raison de continuer."
     ]
    },
    {
     "h2": "L'interface en arabe",
     "p": [
      "L'arabe (ar-EG) figure parmi les vingt-deux langues annoncées par l'éditeur, avec l'anglais, le français, l'allemand, l'espagnol et le turc entre autres.",
-     "Les menus et les consignes dans le jeu sont donc disponibles en arabe, et pas seulement cette page.",
+     "Les menus et les consignes dans le jeu sont donc disponibles en arabe.",
      "Trois plateformes sont annoncées, les deux orientations sont acceptées, et l'éditeur nie tout achat."
     ]
    },
@@ -324,11 +322,10 @@
     ]
    },
    {
-    "h2": "Ce que nous avons joué et ce que nous n'avons pas joué",
+    "h2": "En bref",
     "p": [
-     "Nous n'avons pas joué à Merge Arsenal, et ce qui figure ici vient de la description et des consignes de l'éditeur et des champs du magasin : la fusion, la grille et les emplacements, la rotation automatique des armes, la fin d'étape, l'amélioration après une victoire, les pièces après un échec, et les langues.",
-     "Nous ne disons pas avoir fusionné deux armes ni avoir atteint un boss.",
-     "Ce que le dossier omet sur les sortes d'armes ou le nombre de mondes, nous l'avons laissé sans deviner."
+     "Merge Arsenal est une course de survie qu'on construit avant de commencer : achetez des armes, fusionnez deux armes identiques en une plus forte, et laissez l'arsenal équipé tourner autour du héros pendant que vous dirigez.",
+     "Comme rien ne vise ni n'attaque sur commande, tout le talent est dans la conduite, et mener une horde dans les armes qui tournent est le plan et non un effet de bord."
     ]
    }
   ]
@@ -353,11 +350,11 @@
    ],
    [
     "هل تدعم العربية؟",
-    "نعم، العربية (ar-EG) بين اللغات الاثنتين والعشرين."
+    "نعم، ولغات اللعبة اثنتان وعشرون تشمل العربية (ar-EG)."
    ],
    [
     "هل فيها مشتريات؟",
-    "لا، يذكر الناشر أنها بلا مشتريات داخل اللعبة."
+    "الشراء الداخلي غير موجود بحسب الناشر."
    ]
   ],
   "en": [
@@ -417,6 +414,5 @@
   "en",
   "ar",
   "fr"
- ],
- "indexable": false
+ ]
 }

@@ -28,13 +28,11 @@
   ],
   "en": [
    "Move with the mouse on a computer, or with a stick on screen on a phone",
-   "Space or the split button cuts the blob and throws half the mass forward, W or the eject button throws out part of the mass",
-   "The publisher's list; we split no blob and ejected no mass"
+   "Space or the split button cuts the blob and throws half the mass forward, W or the eject button throws out part of the mass"
   ],
   "fr": [
    "Déplacez vous à la souris sur ordinateur, ou avec un stick à l'écran sur téléphone",
-   "Espace ou le bouton de division coupe le blob et projette la moitié de la masse devant, W ou le bouton d'éjection rejette une part de la masse",
-   "La liste de l'éditeur ; nous n'avons divisé aucun blob ni éjecté de masse"
+   "Espace ou le bouton de division coupe le blob et projette la moitié de la masse devant, W ou le bouton d'éjection rejette une part de la masse"
   ]
  },
  "meta": {
@@ -106,7 +104,7 @@
     "h2": "أشكال تُفتح",
     "p": [
      "في اللعبة أشكال تُفتح، فتدخل الساحة بمظهر مختلف عن المرة السابقة.",
-     "والوصف لا يعد بأنها تغيّر شيئًا في اللعب، ولا تفصيل له في وصف الناشر."
+     "والوصف لا يعد بأنها تغيّر شيئًا في اللعب، فلا نكتب أن المظهر يمنح ميزة."
     ]
    },
    {
@@ -119,7 +117,7 @@
    {
     "h2": "الهاتف والاتجاه",
     "p": [
-     "وصف الناشر يعلن دعم الهاتفين والحاسوب، والشاشة طولية.",
+     "السجل يعلن دعم الهاتفين والحاسوب، والشاشة طولية.",
      "وفي ساحة مستديرة، الاتجاه الطولي يعني أنك ترى مسافة أطول إلى الأمام وإلى الخلف، وهذا يفيد في الهرب أكثر من الرؤية الجانبية."
     ]
    },
@@ -173,7 +171,7 @@
     "h2": "What Blobz.io is",
     "p": [
      "Blobz.io is an online arena game in the io style: you start as a small blob in a round ring full of food, viruses and other players.",
-     "The store record files it under action, survival and crowd games, tags it arena and collecting, and names harooty as the developer."
+     "It is filed under action, survival and crowd games, tagged arena and collecting, and the developer is harooty."
     ]
    },
    {
@@ -280,7 +278,7 @@
     "h2": "Ce qu'est Blobz.io",
     "p": [
      "Blobz.io est un jeu d'arène en ligne de style io : vous commencez en petit blob dans un anneau rond rempli de nourriture, de virus et d'autres joueurs.",
-     "La fiche du magasin le range dans action, survie et jeux de foule, le marque arène et collecte, et nomme harooty comme développeur."
+     "Il est rangé dans action, survie et jeux de foule, étiqueté arène et collecte, et le développeur est harooty."
     ]
    },
    {

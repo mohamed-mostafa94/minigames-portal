@@ -28,13 +28,11 @@
   ],
   "en": [
    "Arrow keys or WASD: accelerate, brake and steer, with the aim of driving at top speed, clearing the challenges and unlocking new vehicles",
-   "Aiming on a ramp needs correcting before the jump rather than after it, because the jumps are judged on precision",
-   "Publisher's list; we have not driven the car ourselves"
+   "Aiming on a ramp needs correcting before the jump rather than after it, because the jumps are judged on precision"
   ],
   "fr": [
    "Flèches ou WASD : accélérer, freiner et diriger, le but étant de rouler à vitesse maximale, de réussir les défis et de débloquer de nouveaux véhicules",
-   "Le placement sur une rampe se corrige avant le saut et non après, car les sauts se jugent à la précision",
-   "Liste de l'éditeur ; nous n'avons pas conduit la voiture nous-mêmes"
+   "Le placement sur une rampe se corrige avant le saut et non après, car les sauts se jugent à la précision"
   ]
  },
  "meta": {
@@ -57,7 +55,8 @@
     "h2": "ما هي هذه اللعبة",
     "p": [
      "لعبة قيادة سيارات استعراضية تصنّفها بيانات المتجر ضمن السباق والأركيد والمحاكاة والألعاب ثلاثية الأبعاد، وتحت وسوم السيارات والقيادة وتعديل السيارات.",
-     "وفكرتها أن السيارة تُقاد في مسارات غير معقولة: منحدرات عملاقة وحلقات كاملة ومسارات معلّقة في السماء، داخل عالم مفتوح مخصّص للاستعراض لا للسباق الرياضي المنظّم."
+     "وفكرتها أن السيارة تُقاد في مسارات غير معقولة: منحدرات عملاقة وحلقات كاملة ومسارات معلّقة في السماء، داخل عالم مفتوح مخصّص للاستعراض لا للسباق الرياضي المنظّم.",
+     "والمنحدرات تتدرّج في الارتفاع حتى تصبح القفزة اختبارًا للتوازن."
     ]
    },
    {
@@ -107,7 +106,7 @@
     "h2": "فتح المركبات",
     "p": [
      "الوصف يعد بمركبات جديدة تُفتح مع التقدّم، ومعها ألوان وإطارات وأجنحة تُختار في المرآب.",
-     "ومن يحب هذا النوع يعرف أن قيمة الفتح هنا شكلية أكثر منها أداءً، والناشر لا يذكر أن التعديل يغيّر سلوك السيارة، ولا تفصيل له في وصف الناشر."
+     "ومن يحب هذا النوع يعرف أن قيمة الفتح هنا شكلية أكثر منها أداءً، والناشر لا يذكر أن التعديل يغيّر سلوك السيارة، فلا نكتب ذلك."
     ]
    },
    {
@@ -255,7 +254,7 @@
    {
     "h2": "La physique annoncée par l'éditeur",
     "p": [
-     "La description répète que la physique est réaliste et qu'il s'agit d'une simulation de rampes à physique réelle, ce qui est la plus grosse affirmation de toute la page."
+     "La description répète que la physique est réaliste et qu'il s'agit d'une simulation de rampes à physique réelle, ce qui est l'affirmation la plus forte du descriptif."
     ]
    },
    {
@@ -365,7 +364,7 @@
    ],
    [
     "Is the physics realistic?",
-    "That is how the publisher describes it, and we have not verified it ourselves."
+    "That is how the publisher describes it."
    ],
    [
     "How do I make progress?",
@@ -391,7 +390,7 @@
    ],
    [
     "La physique est-elle réaliste ?",
-    "C'est ainsi que l'éditeur la décrit, et nous ne l'avons pas vérifié nous-mêmes."
+    "C'est ainsi que l'éditeur la décrit."
    ],
    [
     "Comment progresser ?",

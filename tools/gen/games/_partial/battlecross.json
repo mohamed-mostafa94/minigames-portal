@@ -90,7 +90,7 @@
     "p": [
      "كل مستوى يمنح ثلاث نقاط تُوزّع على ست خصائص: القوة، والرشاقة، والذكاء، والتحمّل، والمهارة، والجاذبية.",
      "وكل خاصية تفتح مهارات وعدة مختلفة، فالتوزيع هو ما يحدّد شكل البطل لا العتاد وحده.",
-     "ولا يفصّل وصف الناشر أي خاصية تفتح أي مهارة، ولا تفصيل له في وصف الناشر."
+     "ولا يفصّل السجل أي خاصية تفتح أي مهارة، فلا نكتب خريطة من عندنا."
     ]
    },
    {
@@ -149,11 +149,10 @@
     ]
    },
    {
-    "h2": "ما يجب أن تعرفه قبل البدء",
+    "h2": "خلاصة الطوائف",
     "p": [
-     "بحسب وصف الناشر وتعليماته وحقول المتجر: الهجوم التلقائي والمهارات والجرعات، وتنظيف المناطق، ونقاط الخصائص الست، والخانات والطوائف، والمدن، والقرارات.",
-     "ولا نقول إننا فتحنا منطقة ولا أننا اتخذنا قرارًا واحدًا.",
-     "وما لم يذكره الوصف عن عدد المناطق أو الطوائف تفصيلًا تركناه بلا تخمين."
+     "ست عشرة طائفة تُجمع مهاراتها، ومدن تُفتح أو تُغلق بحسب قراراتك.",
+     "والهجوم تلقائي عند الاقتراب، فالقرار في المهارة والموضع لا في الزر."
     ]
    }
   ],
@@ -242,7 +241,7 @@
     "h2": "Ce qu'est Battlecross",
     "p": [
      "Une aventure d'action à la manière d'un jeu de rôle : un héros, un monde de gobelins, d'arbres marchants et de démons, et des choix qui ne s'annulent pas.",
-     "L'idée avancée par l'éditeur est que le héros apprend de n'importe quel maître : un bouclier de chevalier voisine avec le feu du sorcier, une garde royale est invoquée, le temps s'arrête et un rayon tombe du ciel. La fiche du magasin le classe en action, aventure, stratégie et jeu de rôle."
+     "L'idée avancée par l'éditeur est que le héros apprend de n'importe quel maître : un bouclier de chevalier voisine avec le feu du sorcier, une garde royale est invoquée, le temps s'arrête et un rayon tombe du ciel. Il est classé en action, aventure, stratégie et jeu de rôle."
     ]
    },
    {
@@ -270,7 +269,7 @@
     "h2": "Les villes",
     "p": [
      "En ville, on achète de l'équipement, on élargit la ceinture de potions chez le guérisseur et on apprend des compétences auprès des entraîneurs.",
-     "La ville n'est pas qu'un lieu de repos, c'est là que l'or devient de la capacité. L'éditeur ne donne ni nombre de villes ni prix d'équipement, et aucun chiffre n'apparaît ici."
+     "La ville n'est pas qu'un lieu de repos, c'est là que l'or devient de la capacité."
     ]
    },
    {

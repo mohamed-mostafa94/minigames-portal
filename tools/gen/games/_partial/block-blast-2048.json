@@ -28,13 +28,11 @@
   ],
   "en": [
    "Tap two neighbouring blocks with the same number and they merge into a larger value",
-   "Every merge raises the score and frees space on the board, and managing that space is the key to long runs",
-   "That is the publisher's list as written, and we have not merged two blocks ourselves"
+   "Every merge raises the score and frees space on the board, and managing that space is the key to long runs"
   ],
   "fr": [
    "Toucher deux blocs voisins portant le même nombre, qui fusionnent en une valeur plus grande",
-   "Chaque fusion monte le score et libère de la place, et la gestion de cet espace décide des longues parties",
-   "C'est la liste de l'éditeur telle quelle, et nous n'avons pas fusionné deux blocs nous-mêmes"
+   "Chaque fusion monte le score et libère de la place, et la gestion de cet espace décide des longues parties"
   ]
  },
  "meta": {
@@ -240,7 +238,7 @@
     "h2": "Ce qu'est Block Blast 2048",
     "p": [
      "Un puzzle de chiffres bâti sur la fusion : le plateau est rempli de blocs portant des nombres, et il faut fusionner les voisins quand les nombres sont égaux.",
-     "La fiche le classe en puzzle, chiffres, fusion et blocs, avec des étiquettes jeu addictif et glissement, et le développeur est Dmitry FTD."
+     "Il est classé en puzzle, chiffres, fusion et blocs, avec des étiquettes jeu addictif et glissement, et le développeur est Dmitry FTD."
     ]
    },
    {
