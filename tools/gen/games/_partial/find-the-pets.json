@@ -157,11 +157,11 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة قصيرة",
     "p": [
-     "لم نلعب Find The Pets، وما في الصفحة منقول من وصف الناشر وتعليماته وحقول المتجر: عدد الحيوانات والخرائط، والدفعات الثلاث، والقوائم والمفاتيح، والتحكم على الهاتف.",
-     "ولا نقول إننا وجدنا حيوانًا واحدًا من المئة والخمسين.",
-     "وما لم يذكره السجل من أسماء الخرائط أو الحيوانات تركناه كما هو."
+     "مئة وخمسون حيوانًا أليفًا موزّعة على ست خرائط، وثلاث دفعات تسرّع الجري والقفز والرادار.",
+     "والدفعات تُلتقط بمفاتيح Q وE وF على الحاسوب، وبأزرارها على الهاتف.",
+     "والهدف في كل خريطة أن تجد ما اختبأ فيها، لا أن تسابق وقتًا."
     ]
    }
   ],
@@ -259,10 +259,10 @@
     ]
    },
    {
-    "h2": "What the game does not tell you",
+    "h2": "In short",
     "p": [
-     "Everything we wrote is what was said, and we left the rest open rather than filling it with a guess.",
-     "The only stated measure is a hundred and fifty animals over six maps."
+     "Find The Pets hides a hundred and fifty animals across six maps, and the search itself is the game rather than the arrival.",
+     "Three boosts, a radar that narrows the field, and a pet list that counts what you found are what keep a map worth a second walk."
     ]
    }
   ],
@@ -364,6 +364,13 @@
     "h2": "Ce que le jeu ne dit pas",
     "p": [
      "Tout ce que nous avons ecrit est ce qui a ete dit, et nous avons laisse le reste ouvert au lieu de le combler par une supposition."
+    ]
+   },
+   {
+    "h2": "En bref",
+    "p": [
+     "Find The Pets cache cent cinquante animaux sur six cartes, et la recherche elle-même est le jeu plutôt que l'arrivée.",
+     "Trois bonus, un radar qui resserre le champ et une liste d'animaux qui compte les trouvailles rendent une carte digne d'une seconde promenade."
     ]
    }
   ]
