@@ -1,295 +1,295 @@
 {
- "slug": "expandio",
- "name": "Expand.io",
- "publisher": "Playgama",
- "category": "Strategy",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Expand.io is a ground control game: every square you cross becomes yours, every border you leave open can be cut, and the aim is to end up with the largest territory on the map.",
-  "fr": "Expand.io est un jeu de contrôle du sol : chaque case traversée devient à vous, chaque frontière laissée ouverte peut être coupée, et le but est de finir avec le plus grand territoire."
- },
- "controls": {
-  "en": [
-   "The WASD keys move you, or the direction of the mouse cursor",
-   "On a phone, a touch joystick on the screen",
-   "No attack button: control comes from movement and the border"
-  ],
-  "fr": [
-   "Les touches WASD vous déplacent, ou la direction du curseur",
-   "Sur téléphone, une manette tactile sur l'écran",
-   "Aucun bouton d'attaque : le contrôle vient du mouvement et de la frontière"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Expand.io: the ground you cross is yours",
-   "description": "Ground control in the browser: stretch your territory, protect the borders and outmanoeuvre opponents until you hold the largest share of the map."
+  "slug": "expandio",
+  "name": "Expand.io",
+  "publisher": "Playgama",
+  "category": "Strategy",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Expand.io is a ground control game: every square you cross becomes yours, every border you leave open can be cut, and the aim is to end up with the largest territory on the map.",
+    "fr": "Expand.io est un jeu de contrôle du sol : chaque case traversée devient à vous, chaque frontière laissée ouverte peut être coupée, et le but est de finir avec le plus grand territoire."
   },
-  "fr": {
-   "title": "Expand.io : le sol que vous traversez est à vous",
-   "description": "Contrôle du sol : étirez votre territoire, protégez les frontières et manœuvrez les adversaires jusqu'à tenir la plus grande part de la carte."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Expand.io is",
-    "p": [
-     "A game of ground control: whatever you drive across becomes yours, and whatever an opponent crosses becomes theirs.",
-     "The publisher is BelyjRagen, the rating sits at 4.4 from 235 reviews, and the screen is portrait.",
-     "Its name states the idea, expand and then hold what you took.",
-     "It starts in a second and ends in minutes, so a session is short and the decisions pile up."
+  "controls": {
+    "en": [
+      "The WASD keys move you, or the direction of the mouse cursor",
+      "On a phone, a touch joystick on the screen",
+      "No attack button: control comes from movement and the border"
+    ],
+    "fr": [
+      "Les touches WASD vous déplacent, ou la direction du curseur",
+      "Sur téléphone, une manette tactile sur l'écran",
+      "Aucun bouton d'attaque : le contrôle vient du mouvement et de la frontière"
     ]
-   },
-   {
-    "h2": "Movement is the weapon",
-    "p": [
-     "There is no attack button and no shot, so steering is the only tool.",
-     "You move in a direction and your ground stretches that way, and every new square falls under your control.",
-     "So the question in every second is where to go and which edge you leave open.",
-     "And a player who moves a lot without a plan opens borders that cannot be held."
+  },
+  "meta": {
+    "en": {
+      "title": "Expand.io: the ground you cross is yours",
+      "description": "Ground control in the browser: stretch your territory, protect the borders and outmanoeuvre opponents until you hold the largest share of the map."
+    },
+    "fr": {
+      "title": "Expand.io : le sol que vous traversez est à vous",
+      "description": "Contrôle du sol : étirez votre territoire, protégez les frontières et manœuvrez les adversaires jusqu'à tenir la plus grande part de la carte."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Expand.io is",
+        "p": [
+          "A game of ground control: whatever you drive across becomes yours, and whatever an opponent crosses becomes theirs.",
+          "The publisher is BelyjRagen, the rating sits at 4.4 from 235 reviews, and the screen works in portrait or landscape.",
+          "Its name states the idea, expand and then hold what you took.",
+          "It starts in a second and ends in minutes, so a session is short and the decisions pile up."
+        ]
+      },
+      {
+        "h2": "Movement is the weapon",
+        "p": [
+          "There is no attack button and no shot, so steering is the only tool.",
+          "You move in a direction and your ground stretches that way, and every new square falls under your control.",
+          "So the question in every second is where to go and which edge you leave open.",
+          "And a player who moves a lot without a plan opens borders that cannot be held."
+        ]
+      },
+      {
+        "h2": "The border",
+        "p": [
+          "The description asks you to protect the border, which means the border is a weakness rather than decoration.",
+          "An opponent who touches one of your edges cuts it, so a long line is a risk and a short line is safety.",
+          "Fast expansion therefore opens more ground and makes it harder to defend at the same time.",
+          "And the bigger your ground grows the longer its rim becomes, which is what makes progress itself raise the danger."
+        ]
+      },
+      {
+        "h2": "The opponents",
+        "p": [
+          "The description mentions outmanoeuvring them, so the game hands you moving players rather than a fixed target.",
+          "So the skill is reading an opponent's path before it cuts your edge, not the speed of your hand.",
+          "And whoever reads the map knows which opponent is expanding fast, because that one defends least."
+        ]
+      },
+      {
+        "h2": "The goal",
+        "p": [
+          "The stated aim is to be the biggest player on the map, not to finish a level.",
+          "What remains in every case is the share of ground you hold at the end.",
+          "And no tutorial is named, so the rule is understood from the first cut of an edge."
+        ]
+      },
+      {
+        "h2": "One square at a time",
+        "p": [
+          "The description says you win ground move by move, which describes the rhythm rather than the speed.",
+          "So the game does not need an explosion of movement, but a small decision repeated, right or left.",
+          "Anyone who errs often ends boxed into a small space with no way out.",
+          "And patience is part of play rather than a virtue outside it."
+        ]
+      },
+      {
+        "h2": "The controls",
+        "p": [
+          "On a computer, the WASD keys or the direction of the mouse cursor carry the movement.",
+          "On a phone, a touch joystick sits on the screen.",
+          "Both give the same movement, so a player moving between two machines learns no new control.",
+          "And anyone who prefers the mouse finds the same response, since pointing is close to pressing."
+        ]
+      },
+      {
+        "h2": "Platforms and languages",
+        "p": [
+          "The store page lists an Android build and a computer version, and no iOS build.",
+          "It runs in portrait or landscape, and the upright view suits a map seen from above.",
+          "English and Russian are announced, and Arabic is not in the list.",
+          "And there is little text in the game, since the idea is understood from the first movement."
+        ]
+      },
+      {
+        "h2": "Purchases",
+        "p": [
+          "The publisher says the game carries no purchases, so a whole round is settled by movement and nothing buys you ground.",
+          "And the whole map is earned by steering."
+        ]
+      },
+      {
+        "h2": "Advice for the start",
+        "p": [
+          "Do not run one long line in a single direction, since every long line has two open ends.",
+          "Begin in the narrow parts of the map, which are easier to defend than open squares.",
+          "And if you find an opponent busy with a long line, cut its middle rather than its tip."
+        ]
+      },
+      {
+        "h2": "Who it suits",
+        "p": [
+          "It suits anyone who likes fast control games played with one hand.",
+          "It suits a player who would rather think about movement than press buttons.",
+          "And it does not suit anyone wanting a story or named stages."
+        ]
+      },
+      {
+        "h2": "In short",
+        "p": [
+          "Ground that grows with your movement, borders that need holding and opponents who cut them, in two languages without purchases, on Android and on a computer.",
+          "The game gives a small space that grows through small decisions, and nothing else.",
+          "A round rewards the player who grows slowly in the middle of the map more than the one who races to a corner."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Expand.io",
+        "p": [
+          "Un jeu de contrôle du sol : ce que vous traversez devient à vous, et ce qu'un adversaire traverse devient à lui.",
+          "L'éditeur est BelyjRagen, la note est de 4.4 sur 235 avis, et l'écran fonctionne en portrait comme en paysage.",
+          "Son nom dit l'idée, s'étendre puis garder ce qu'on a pris.",
+          "Il commence en une seconde et finit en minutes, donc la séance est courte et les décisions s'accumulent."
+        ]
+      },
+      {
+        "h2": "Le mouvement est l'arme",
+        "p": [
+          "Il n'y a ni bouton d'attaque ni tir, donc la direction est le seul outil.",
+          "Vous avancez dans une direction et votre sol s'étire de ce côté, et chaque case nouvelle passe sous votre contrôle.",
+          "La question à chaque seconde est donc où aller et quel bord laisser ouvert.",
+          "Et qui bouge beaucoup sans plan ouvre des frontières qu'il ne peut pas tenir."
+        ]
+      },
+      {
+        "h2": "La frontière",
+        "p": [
+          "La description demande de protéger la frontière, ce qui veut dire que le bord est une faiblesse et non une décoration.",
+          "Un adversaire qui touche un de vos bords le coupe, donc une longue ligne est un risque et une courte est une sûreté.",
+          "Une expansion rapide ouvre donc plus de sol et le rend plus difficile à défendre en même temps.",
+          "Et plus votre sol grandit plus son pourtour s'allonge, et c'est ce qui fait que le progrès lui même augmente le danger."
+        ]
+      },
+      {
+        "h2": "Les adversaires",
+        "p": [
+          "La description parle de manœuvrer les adversaires, donc le jeu donne des joueurs en mouvement plutôt qu'une cible fixe.",
+          "L'habileté est donc de lire la trajectoire d'un adversaire avant qu'elle coupe votre bord, et non la vitesse de la main.",
+          "Et qui lit la carte sait quel adversaire s'étend vite, car c'est celui qui défend le moins."
+        ]
+      },
+      {
+        "h2": "Le but",
+        "p": [
+          "Le but annoncé est d'être le plus grand joueur de la carte, et non de finir un niveau.",
+          "Ce qui reste dans tous les cas est la part de sol que vous tenez à la fin.",
+          "Et aucun tutoriel n'est nommé, donc la règle se comprend à la première coupe d'un bord."
+        ]
+      },
+      {
+        "h2": "Une case à la fois",
+        "p": [
+          "La description dit que vous gagnez du terrain geste après geste, ce qui décrit le rythme plutôt que la vitesse.",
+          "Le jeu n'a donc pas besoin d'une explosion de mouvement, mais d'une petite décision répétée, à droite ou à gauche.",
+          "Qui se trompe souvent finit enfermé dans un espace étroit sans issue.",
+          "Et la patience fait partie du jeu plutôt que d'être une vertu extérieure."
+        ]
+      },
+      {
+        "h2": "Les commandes",
+        "p": [
+          "Sur ordinateur, les touches WASD ou la direction du curseur portent le mouvement.",
+          "Sur téléphone, une manette tactile se place sur l'écran.",
+          "Les deux donnent le même mouvement, donc qui passe d'une machine à l'autre n'apprend aucune commande nouvelle.",
+          "Et qui préfère la souris trouve la même réponse, car viser est proche de presser."
+        ]
+      },
+      {
+        "h2": "Plateformes et langues",
+        "p": [
+          "L'éditeur annonce une version Android et une version pour ordinateur, et aucune version iOS.",
+          "Il tourne en portrait comme en paysage, et la vue verticale convient à une carte vue du dessus.",
+          "L'anglais et le russe sont annoncés, et l'arabe n'est pas dans la liste.",
+          "Et il y a peu de texte dans le jeu, car l'idée se comprend au premier déplacement."
+        ]
+      },
+      {
+        "h2": "Les achats",
+        "p": [
+          "L'éditeur dit que le jeu ne comporte aucun achat, donc une manche entière se règle au mouvement et rien n'achète du sol.",
+          "Et toute la carte se gagne en dirigeant."
+        ]
+      },
+      {
+        "h2": "Conseils pour le départ",
+        "p": [
+          "Ne tirez pas une longue ligne dans une seule direction, car chaque longue ligne a deux bouts ouverts.",
+          "Commencez dans les parties étroites de la carte, plus faciles à défendre que les places ouvertes.",
+          "Et si vous trouvez un adversaire occupé par une longue ligne, coupez son milieu plutôt que sa pointe."
+        ]
+      },
+      {
+        "h2": "À qui il convient",
+        "p": [
+          "Il convient à qui aime les jeux de contrôle rapides joués d'une seule main.",
+          "Il convient à un joueur qui préfère réfléchir au mouvement plutôt qu'appuyer sur des boutons.",
+          "Et il ne convient pas à qui veut une histoire ou des étapes nommées."
+        ]
+      },
+      {
+        "h2": "En bref",
+        "p": [
+          "Un sol qui grandit avec vos déplacements, des frontières à tenir et des adversaires qui les coupent, en deux langues sans achats, sur Android et sur ordinateur.",
+          "Le jeu donne un petit espace qui grandit par de petites décisions, et rien d'autre."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "The border",
-    "p": [
-     "The description asks you to protect the border, which means the border is a weakness rather than decoration.",
-     "An opponent who touches one of your edges cuts it, so a long line is a risk and a short line is safety.",
-     "Fast expansion therefore opens more ground and makes it harder to defend at the same time.",
-     "And the bigger your ground grows the longer its rim becomes, which is what makes progress itself raise the danger."
+  },
+  "faq": {
+    "en": [
+      [
+        "How do I expand my ground?",
+        "By moving in a new direction, since the squares you cross become yours."
+      ],
+      [
+        "Is there an attack button?",
+        "No, movement is the tool and no attack key is listed."
+      ],
+      [
+        "How do I play on a phone?",
+        "With a touch joystick on the screen."
+      ],
+      [
+        "What is the aim?",
+        "To be the biggest player on the map."
+      ],
+      [
+        "Does it have purchases?",
+        "No, the game carries none."
+      ],
+      [
+        "Is there Arabic?",
+        "Expand.io is announced in English and Russian only."
+      ]
+    ],
+    "fr": [
+      [
+        "Comment étendre mon sol ?",
+        "En avançant dans une direction nouvelle, car les cases traversées deviennent les vôtres."
+      ],
+      [
+        "Y a-t-il un bouton d'attaque ?",
+        "Non, le mouvement est l'outil et aucune touche d'attaque n'est listée."
+      ],
+      [
+        "Comment jouer sur téléphone ?",
+        "Avec une manette tactile sur l'écran."
+      ],
+      [
+        "Quel est le but ?",
+        "Être le plus grand joueur de la carte."
+      ],
+      [
+        "Comporte-t-il des achats ?",
+        "Non, le jeu n'en comporte aucun."
+      ],
+      [
+        "Y a-t-il de l'arabe ?",
+        "Expand.io est annoncé en anglais et en russe seulement."
+      ]
     ]
-   },
-   {
-    "h2": "The opponents",
-    "p": [
-     "The description mentions outmanoeuvring them, so the game hands you moving players rather than a fixed target.",
-     "So the skill is reading an opponent's path before it cuts your edge, not the speed of your hand.",
-     "And whoever reads the map knows which opponent is expanding fast, because that one defends least."
-    ]
-   },
-   {
-    "h2": "The goal",
-    "p": [
-     "The stated aim is to be the biggest player on the map, not to finish a level.",
-     "What remains in every case is the share of ground you hold at the end.",
-     "And no tutorial is named, so the rule is understood from the first cut of an edge."
-    ]
-   },
-   {
-    "h2": "One square at a time",
-    "p": [
-     "The description says you win ground move by move, which describes the rhythm rather than the speed.",
-     "So the game does not need an explosion of movement, but a small decision repeated, right or left.",
-     "Anyone who errs often ends boxed into a small space with no way out.",
-     "And patience is part of play rather than a virtue outside it."
-    ]
-   },
-   {
-    "h2": "The controls",
-    "p": [
-     "On a computer, the WASD keys or the direction of the mouse cursor carry the movement.",
-     "On a phone, a touch joystick sits on the screen.",
-     "Both give the same movement, so a player moving between two machines learns no new control.",
-     "And anyone who prefers the mouse finds the same response, since pointing is close to pressing."
-    ]
-   },
-   {
-    "h2": "Platforms and languages",
-    "p": [
-     "The store page lists an Android build and a computer version, and no iOS build.",
-     "The orientation is portrait, which suits a map seen from above.",
-     "English and Russian are announced, and Arabic is not in the list.",
-     "And there is little text in the game, since the idea is understood from the first movement."
-    ]
-   },
-   {
-    "h2": "Purchases",
-    "p": [
-     "The publisher says the game carries no purchases, so a whole round is settled by movement and nothing buys you ground.",
-     "And the whole map is earned by steering."
-    ]
-   },
-   {
-    "h2": "Advice for the start",
-    "p": [
-     "Do not run one long line in a single direction, since every long line has two open ends.",
-     "Begin in the narrow parts of the map, which are easier to defend than open squares.",
-     "And if you find an opponent busy with a long line, cut its middle rather than its tip."
-    ]
-   },
-   {
-    "h2": "Who it suits",
-    "p": [
-     "It suits anyone who likes fast control games played with one hand.",
-     "It suits a player who would rather think about movement than press buttons.",
-     "And it does not suit anyone wanting a story or named stages."
-    ]
-   },
-   {
-    "h2": "In short",
-    "p": [
-     "Ground that grows with your movement, borders that need holding and opponents who cut them, in two languages without purchases, on Android and on a computer.",
-     "The game gives a small space that grows through small decisions, and nothing else.",
-     "A round rewards the player who grows slowly in the middle of the map more than the one who races to a corner."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Expand.io",
-    "p": [
-     "Un jeu de contrôle du sol : ce que vous traversez devient à vous, et ce qu'un adversaire traverse devient à lui.",
-     "L'éditeur est BelyjRagen, la note est de 4.4 sur 235 avis, et l'écran est en portrait.",
-     "Son nom dit l'idée, s'étendre puis garder ce qu'on a pris.",
-     "Il commence en une seconde et finit en minutes, donc la séance est courte et les décisions s'accumulent."
-    ]
-   },
-   {
-    "h2": "Le mouvement est l'arme",
-    "p": [
-     "Il n'y a ni bouton d'attaque ni tir, donc la direction est le seul outil.",
-     "Vous avancez dans une direction et votre sol s'étire de ce côté, et chaque case nouvelle passe sous votre contrôle.",
-     "La question à chaque seconde est donc où aller et quel bord laisser ouvert.",
-     "Et qui bouge beaucoup sans plan ouvre des frontières qu'il ne peut pas tenir."
-    ]
-   },
-   {
-    "h2": "La frontière",
-    "p": [
-     "La description demande de protéger la frontière, ce qui veut dire que le bord est une faiblesse et non une décoration.",
-     "Un adversaire qui touche un de vos bords le coupe, donc une longue ligne est un risque et une courte est une sûreté.",
-     "Une expansion rapide ouvre donc plus de sol et le rend plus difficile à défendre en même temps.",
-     "Et plus votre sol grandit plus son pourtour s'allonge, et c'est ce qui fait que le progrès lui même augmente le danger."
-    ]
-   },
-   {
-    "h2": "Les adversaires",
-    "p": [
-     "La description parle de manœuvrer les adversaires, donc le jeu donne des joueurs en mouvement plutôt qu'une cible fixe.",
-     "L'habileté est donc de lire la trajectoire d'un adversaire avant qu'elle coupe votre bord, et non la vitesse de la main.",
-     "Et qui lit la carte sait quel adversaire s'étend vite, car c'est celui qui défend le moins."
-    ]
-   },
-   {
-    "h2": "Le but",
-    "p": [
-     "Le but annoncé est d'être le plus grand joueur de la carte, et non de finir un niveau.",
-     "Ce qui reste dans tous les cas est la part de sol que vous tenez à la fin.",
-     "Et aucun tutoriel n'est nommé, donc la règle se comprend à la première coupe d'un bord."
-    ]
-   },
-   {
-    "h2": "Une case à la fois",
-    "p": [
-     "La description dit que vous gagnez du terrain geste après geste, ce qui décrit le rythme plutôt que la vitesse.",
-     "Le jeu n'a donc pas besoin d'une explosion de mouvement, mais d'une petite décision répétée, à droite ou à gauche.",
-     "Qui se trompe souvent finit enfermé dans un espace étroit sans issue.",
-     "Et la patience fait partie du jeu plutôt que d'être une vertu extérieure."
-    ]
-   },
-   {
-    "h2": "Les commandes",
-    "p": [
-     "Sur ordinateur, les touches WASD ou la direction du curseur portent le mouvement.",
-     "Sur téléphone, une manette tactile se place sur l'écran.",
-     "Les deux donnent le même mouvement, donc qui passe d'une machine à l'autre n'apprend aucune commande nouvelle.",
-     "Et qui préfère la souris trouve la même réponse, car viser est proche de presser."
-    ]
-   },
-   {
-    "h2": "Plateformes et langues",
-    "p": [
-     "L'éditeur annonce une version Android et une version pour ordinateur, et aucune version iOS.",
-     "L'orientation est en portrait, ce qui convient à une carte vue du dessus.",
-     "L'anglais et le russe sont annoncés, et l'arabe n'est pas dans la liste.",
-     "Et il y a peu de texte dans le jeu, car l'idée se comprend au premier déplacement."
-    ]
-   },
-   {
-    "h2": "Les achats",
-    "p": [
-     "L'éditeur dit que le jeu ne comporte aucun achat, donc une manche entière se règle au mouvement et rien n'achète du sol.",
-     "Et toute la carte se gagne en dirigeant."
-    ]
-   },
-   {
-    "h2": "Conseils pour le départ",
-    "p": [
-     "Ne tirez pas une longue ligne dans une seule direction, car chaque longue ligne a deux bouts ouverts.",
-     "Commencez dans les parties étroites de la carte, plus faciles à défendre que les places ouvertes.",
-     "Et si vous trouvez un adversaire occupé par une longue ligne, coupez son milieu plutôt que sa pointe."
-    ]
-   },
-   {
-    "h2": "À qui il convient",
-    "p": [
-     "Il convient à qui aime les jeux de contrôle rapides joués d'une seule main.",
-     "Il convient à un joueur qui préfère réfléchir au mouvement plutôt qu'appuyer sur des boutons.",
-     "Et il ne convient pas à qui veut une histoire ou des étapes nommées."
-    ]
-   },
-   {
-    "h2": "En bref",
-    "p": [
-     "Un sol qui grandit avec vos déplacements, des frontières à tenir et des adversaires qui les coupent, en deux langues sans achats, sur Android et sur ordinateur.",
-     "Le jeu donne un petit espace qui grandit par de petites décisions, et rien d'autre."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How do I expand my ground?",
-    "By moving in a new direction, since the squares you cross become yours."
-   ],
-   [
-    "Is there an attack button?",
-    "No, movement is the tool and no attack key is listed."
-   ],
-   [
-    "How do I play on a phone?",
-    "With a touch joystick on the screen."
-   ],
-   [
-    "What is the aim?",
-    "To be the biggest player on the map."
-   ],
-   [
-    "Does it have purchases?",
-    "No, the game carries none."
-   ],
-   [
-    "Is there Arabic?",
-    "Expand.io is announced in English and Russian only."
-   ]
-  ],
-  "fr": [
-   [
-    "Comment étendre mon sol ?",
-    "En avançant dans une direction nouvelle, car les cases traversées deviennent les vôtres."
-   ],
-   [
-    "Y a-t-il un bouton d'attaque ?",
-    "Non, le mouvement est l'outil et aucune touche d'attaque n'est listée."
-   ],
-   [
-    "Comment jouer sur téléphone ?",
-    "Avec une manette tactile sur l'écran."
-   ],
-   [
-    "Quel est le but ?",
-    "Être le plus grand joueur de la carte."
-   ],
-   [
-    "Comporte-t-il des achats ?",
-    "Non, le jeu n'en comporte aucun."
-   ],
-   [
-    "Y a-t-il de l'arabe ?",
-    "Expand.io est annoncé en anglais et en russe seulement."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record for expandio (BelyjRagen), rating 4.4 from 235, portrait, en-US and ru-RU, no in-game purchases, Android and desktop (no iOS), territory control, borders, opponents, WASD or mouse cursor direction, touch joystick on mobile."
+  },
+  "notes": "Playgama catalogue record for expandio (BelyjRagen), rating 4.4 from 235, portrait, en-US and ru-RU, no in-game purchases, Android and desktop (no iOS), territory control, borders, opponents, WASD or mouse cursor direction, touch joystick on mobile."
 }

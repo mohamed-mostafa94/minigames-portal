@@ -1,264 +1,264 @@
 {
- "slug": "hills-of-steel",
- "name": "Hills of Steel",
- "publisher": "Playgama",
- "category": "Action",
- "platform": "Phone and computer",
- "lede": {
-  "en": "Hills of Steel is tank combat with physics: drive a steel tank across the battlefield, destroy what stands in your way and collect the rewards, then upgrade the armour and the gun and unlock new tanks on a path that runs from earth battles to the Moon. The interface is English among five languages.",
-  "fr": "Hills of Steel est un combat de chars avec de la physique : conduire un char d'acier sur le champ de bataille, détruire ce qui barre la route et ramasser les récompenses, puis améliorer le blindage et le canon et débloquer de nouveaux chars sur un parcours qui va des batailles terrestres à la Lune. L'interface est en anglais parmi cinq langues."
- },
- "controls": {
-  "en": [
-   "On a computer: A and D or the arrow keys to move",
-   "Space to fire, and X for the booster",
-   "On a phone the buttons stay on the screen, and you use them when you need them"
-  ],
-  "fr": [
-   "Sur ordinateur : A et D ou les flèches pour se déplacer",
-   "Space pour tirer, et X pour la poussée",
-   "Sur téléphone, les boutons restent à l'écran, et on les utilise au besoin"
-  ]
- },
- "meta": {
-  "en": {
-   "title": "Hills of Steel: tanks with weight",
-   "description": "Tank battles with physics: destroy the opponents, upgrade armour and gun, and unlock new tanks on a path up to the Moon."
+  "slug": "hills-of-steel",
+  "name": "Hills of Steel",
+  "publisher": "Playgama",
+  "category": "Action",
+  "platform": "Phone and computer",
+  "lede": {
+    "en": "Hills of Steel is tank combat with physics: drive a steel tank across the battlefield, destroy what stands in your way and collect the rewards, then upgrade the armour and the gun and unlock new tanks on a path that runs from earth battles to the Moon. The interface is English among five languages.",
+    "fr": "Hills of Steel est un combat de chars avec de la physique : conduire un char d'acier sur le champ de bataille, détruire ce qui barre la route et ramasser les récompenses, puis améliorer le blindage et le canon et débloquer de nouveaux chars sur un parcours qui va des batailles terrestres à la Lune. L'interface est en anglais parmi cinq langues."
   },
-  "fr": {
-   "title": "Hills of Steel : des chars avec du poids",
-   "description": "Des combats de chars avec de la physique : détruire les adversaires, améliorer blindage et canon, et débloquer des chars jusqu'à la Lune."
-  }
- },
- "article": {
-  "en": [
-   {
-    "h2": "What Hills of Steel is",
-    "p": [
-     "A tank battle game built on physics, where you drive a steel machine across battlefields and destroy what stands in the way with heavy shells.",
-     "The publisher describes a road that runs from battles on the ground to battles on the Moon, and a career ladder you climb up to the rank of marshal.",
-     "The store data files it under boys, shooting, army and tank games."
+  "controls": {
+    "en": [
+      "On a computer: A and D or the arrow keys to move",
+      "Space to fire, and X for the booster",
+      "On a phone the buttons stay on the screen, and you use them when you need them"
+    ],
+    "fr": [
+      "Sur ordinateur : A et D ou les flèches pour se déplacer",
+      "Space pour tirer, et X pour la poussée",
+      "Sur téléphone, les boutons restent à l'écran, et on les utilise au besoin"
     ]
-   },
-   {
-    "h2": "How it plays",
-    "p": [
-     "On a computer you move with A and D or the arrow keys, fire with the space bar, and use the booster with X.",
-     "On a phone the buttons stay on the screen and you reach for them when you need them, so the design is the same on both machines.",
-     "The aim in each battle is to destroy the opponents and collect what they leave, because that reward is what pays for the next upgrade."
+  },
+  "meta": {
+    "en": {
+      "title": "Hills of Steel: tanks with weight",
+      "description": "Tank battles with physics: destroy the opponents, upgrade armour and gun, and unlock new tanks on a path up to the Moon."
+    },
+    "fr": {
+      "title": "Hills of Steel : des chars avec du poids",
+      "description": "Des combats de chars avec de la physique : détruire les adversaires, améliorer blindage et canon, et débloquer des chars jusqu'à la Lune."
+    }
+  },
+  "article": {
+    "en": [
+      {
+        "h2": "What Hills of Steel is",
+        "p": [
+          "A tank battle game built on physics, where you drive a steel machine across battlefields and destroy what stands in the way with heavy shells.",
+          "The publisher describes a road that runs from battles on the ground to battles on the Moon, and a career ladder you climb up to the rank of marshal.",
+          "The store data files it under boys, shooting, army and tank games."
+        ]
+      },
+      {
+        "h2": "How it plays",
+        "p": [
+          "On a computer you move with A and D or the arrow keys, fire with the space bar, and use the booster with X.",
+          "On a phone the buttons stay on the screen and you reach for them when you need them, so the design is the same on both machines.",
+          "The aim in each battle is to destroy the opponents and collect what they leave, because that reward is what pays for the next upgrade."
+        ]
+      },
+      {
+        "h2": "From the ground to the Moon",
+        "p": [
+          "The road starts with ground battles and ends with battles on the Moon, which the publisher treats as a station on the way up rather than scenery.",
+          "So the field changes as you advance, and the tanks you meet change with it.",
+          "A career ladder runs beside the fighting, and playing a great deal lifts you along it, which the publisher makes a mark of standing rather than a bare number."
+        ]
+      },
+      {
+        "h2": "Physics and the tank",
+        "p": [
+          "The publisher leads with physics as the first thing that sets the game apart: the tank moves, tilts and takes hits with a weight behind it rather than as a flat picture.",
+          "Position therefore matters, since a tank on a slope or behind cover differs from one standing in the open, and the field itself becomes part of the fight."
+        ]
+      },
+      {
+        "h2": "A first battle: what to do",
+        "p": [
+          "Do not stand in the open, because the tank carries weight and a stopped tank is a fixed target.",
+          "Use the booster with X to move between pieces of cover rather than only to escape, since speed helps most when it points somewhere better.",
+          "And keep the shell for the moment the opponent sits in a clear line, because every wasted shot is a second in which they are free."
+        ]
+      },
+      {
+        "h2": "The bosses at the end of a level",
+        "p": [
+          "A boss in a tank may appear at the end of a level, with more health, a larger body and a bigger reward when it goes down.",
+          "What separates it from an ordinary opponent is the time it takes, which makes the fight a test of patience before it is a test of aim."
+        ]
+      },
+      {
+        "h2": "The two currencies",
+        "p": [
+          "Two currencies run the game: gold and diamonds.",
+          "Gold goes on upgrading the tank, and diamonds go on gold, on crates and on new tanks, as the publisher describes it.",
+          "Hills of Steel carries in-game purchases."
+        ]
+      },
+      {
+        "h2": "Progress and upgrades",
+        "p": [
+          "Progress works on two layers: upgrading what you own, and unlocking what you do not.",
+          "An upgrade raises the armour and the gun of your tank, and an unlock hands you another tank with different properties, some of them futuristic in style."
+        ]
+      },
+      {
+        "h2": "Spending the rewards",
+        "p": [
+          "Gold belongs to armour and guns, diamonds to crates and new tanks.",
+          "Whoever puts everything into a single tank ends up stuck in front of a boss its gun cannot pierce.",
+          "A balance between armour and weapon serves better than pushing one of them to its limit.",
+          "And a boss reward is larger than that of any ordinary tank on the same level, which changes the order of spending at each stage."
+        ]
+      },
+      {
+        "h2": "Language and the phone",
+        "p": [
+          "Five languages are supported: English, German, Spanish, French and Russian, and Arabic is not one of the five.",
+          "The publisher marks it ready for Android, iOS and desktop, and the screen is landscape only, so it is played on its side.",
+          "Being on a phone also means the on-screen buttons are the main control for anyone without a keyboard."
+        ]
+      },
+      {
+        "h2": "Before you start",
+        "p": [
+          "Hills of Steel asks for short fast battles, a tank you keep upgrading and another you keep unlocking, rather than complicated moves to learn.",
+          "Five languages and a landscape screen set the terms, and the Moon at the end of the road is where the path the publisher describes finishes."
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "h2": "Ce qu'est Hills of Steel",
+        "p": [
+          "Un jeu de combats de chars bâti sur la physique, où vous conduisez une machine d'acier sur des champs de bataille et détruisez ce qui barre la route à coups d'obus lourds.",
+          "L'éditeur décrit une route qui va des combats au sol aux combats sur la Lune, et une échelle de carrière qu'on gravit jusqu'au grade de maréchal.",
+          "Les données du magasin le classent en jeux de garçons, tir, armée et chars."
+        ]
+      },
+      {
+        "h2": "Comment il se joue",
+        "p": [
+          "Sur ordinateur, on se déplace avec A et D ou les flèches, on tire avec la barre d'espace et on utilise la poussée avec X.",
+          "Sur téléphone, les boutons restent à l'écran et on les cherche au besoin, donc la conception est la même sur les deux machines.",
+          "Le but de chaque combat est de détruire les adversaires et de récolter ce qu'ils laissent, car cette récompense paie l'amélioration suivante."
+        ]
+      },
+      {
+        "h2": "Du sol à la Lune",
+        "p": [
+          "La route commence par des combats au sol et finit par des combats sur la Lune, que l'éditeur traite comme une étape de la montée et non comme un décor.",
+          "Le terrain change donc à mesure que vous avancez, et les chars rencontrés changent avec lui.",
+          "Une échelle de carrière accompagne les combats, et jouer beaucoup vous y fait monter, ce dont l'éditeur fait une marque de reconnaissance et non un simple chiffre."
+        ]
+      },
+      {
+        "h2": "La physique et le char",
+        "p": [
+          "L'éditeur met la physique en premier parmi ce qui distingue le jeu : le char roule, s'incline et encaisse avec un poids derrière lui plutôt que comme une image plate.",
+          "La position compte donc, car un char sur une pente ou derrière un abri diffère d'un char à découvert, et le terrain devient lui-même une part du combat."
+        ]
+      },
+      {
+        "h2": "Un premier combat : que faire",
+        "p": [
+          "Ne restez pas à découvert, car le char porte du poids et un char arrêté devient une cible fixe.",
+          "Employez la poussée avec X pour passer d'un abri à l'autre plutôt que seulement pour fuir, la vitesse servant surtout quand elle mène ailleurs.",
+          "Et gardez l'obus pour le moment où l'adversaire est dans une ligne nette, car chaque tir perdu est une seconde où il est libre."
+        ]
+      },
+      {
+        "h2": "Les boss en fin de niveau",
+        "p": [
+          "Un boss en char peut apparaître en fin de niveau, avec plus de vie, un corps plus grand et une récompense plus grosse quand il tombe.",
+          "Ce qui le sépare d'un adversaire ordinaire est le temps qu'il demande, ce qui fait du combat une épreuve de patience avant d'être une épreuve de visée."
+        ]
+      },
+      {
+        "h2": "Les deux monnaies",
+        "p": [
+          "Deux monnaies font tourner le jeu : l'or et les diamants.",
+          "L'or passe dans l'amélioration du char, et les diamants dans l'or, les caisses et les nouveaux chars, comme le décrit l'éditeur.",
+          "Hills of Steel comporte des achats intégrés."
+        ]
+      },
+      {
+        "h2": "La progression et les améliorations",
+        "p": [
+          "La progression tient sur deux niveaux : améliorer ce qu'on possède et débloquer ce qu'on ne possède pas.",
+          "Une amélioration relève le blindage et le canon du char, et un déblocage donne un autre char aux propriétés différentes, certains d'allure futuriste."
+        ]
+      },
+      {
+        "h2": "Dépenser les récompenses",
+        "p": [
+          "L'or revient au blindage et aux canons, les diamants aux caisses et aux nouveaux chars.",
+          "Qui met tout dans un seul char se retrouve bloqué devant un boss que son canon ne perce pas.",
+          "Un équilibre entre blindage et armement sert mieux que pousser l'un des deux à sa limite.",
+          "Et la récompense d'un boss dépasse celle de tout char ordinaire du même niveau, ce qui change l'ordre des dépenses à chaque étape."
+        ]
+      },
+      {
+        "h2": "La langue et le téléphone",
+        "p": [
+          "Cinq langues sont prises en charge : anglais, allemand, espagnol, français et russe, et l'arabe n'en fait pas partie.",
+          "L'éditeur le marque prêt pour Android, iOS et ordinateur, et l'écran est en paysage seulement, donc il se joue couché.",
+          "Être sur téléphone veut aussi dire que les boutons à l'écran sont la commande principale pour qui n'a pas de clavier."
+        ]
+      },
+      {
+        "h2": "Avant de commencer",
+        "p": [
+          "Hills of Steel demande des combats courts et rapides, un char qu'on améliore sans cesse et un autre qu'on débloque, plutôt que des mouvements compliqués à apprendre.",
+          "Cinq langues et un écran en paysage fixent les termes, et la Lune au bout de la route est là où s'achève le chemin décrit par l'éditeur."
+        ]
+      }
     ]
-   },
-   {
-    "h2": "From the ground to the Moon",
-    "p": [
-     "The road starts with ground battles and ends with battles on the Moon, which the publisher treats as a station on the way up rather than scenery.",
-     "So the field changes as you advance, and the tanks you meet change with it.",
-     "A career ladder runs beside the fighting, and playing a great deal lifts you along it, which the publisher makes a mark of standing rather than a bare number."
+  },
+  "faq": {
+    "en": [
+      [
+        "How do I control it on a computer?",
+        "A and D or the arrows to move, Space to fire, and X for the booster."
+      ],
+      [
+        "Are there in-game purchases?",
+        "Yes, the publisher mentions in-game purchases, and diamonds are the higher currency and may be bought with real money."
+      ],
+      [
+        "What is the difference between gold and diamonds?",
+        "Gold upgrades the tank, and diamonds buy gold, crates and new tanks."
+      ],
+      [
+        "Are there bosses?",
+        "Yes, a boss may appear at the end of a level in a tank, with more health and a bigger reward."
+      ],
+      [
+        "Does it support Arabic?",
+        "No, the five languages do not include Arabic."
+      ],
+      [
+        "Does Hills of Steel work on a phone?",
+        "Yes, it is listed for Android, iOS and a desktop version, and the screen is landscape only."
+      ]
+    ],
+    "fr": [
+      [
+        "Comment le contrôler sur ordinateur ?",
+        "A et D ou les flèches pour se déplacer, Space pour tirer, et X pour la poussée."
+      ],
+      [
+        "Hills of Steel comporte t il des achats intégrés ?",
+        "Oui, l'éditeur mentionne des achats intégrés, et les diamants sont la monnaie haute et peuvent s'acheter avec de l'argent réel."
+      ],
+      [
+        "Quelle différence entre l'or et les diamants ?",
+        "L'or améliore le char, et les diamants achètent de l'or, des caisses et de nouveaux chars."
+      ],
+      [
+        "Y a-t-il des boss ?",
+        "Oui, un boss peut apparaître en fin de niveau dans un char, avec plus de vie et une plus grosse récompense."
+      ],
+      [
+        "Prend-il en charge l'arabe ?",
+        "Non, les cinq langues n'incluent pas l'arabe."
+      ],
+      [
+        "Fonctionne-t-il sur téléphone ?",
+        "Oui, il est annoncé pour Android, iOS et ordinateur, et l'écran est en paysage uniquement."
+      ]
     ]
-   },
-   {
-    "h2": "Physics and the tank",
-    "p": [
-     "The publisher leads with physics as the first thing that sets the game apart: the tank moves, tilts and takes hits with a weight behind it rather than as a flat picture.",
-     "Position therefore matters, since a tank on a slope or behind cover differs from one standing in the open, and the field itself becomes part of the fight."
-    ]
-   },
-   {
-    "h2": "A first battle: what to do",
-    "p": [
-     "Do not stand in the open, because the tank carries weight and a stopped tank is a fixed target.",
-     "Use the booster with X to move between pieces of cover rather than only to escape, since speed helps most when it points somewhere better.",
-     "And keep the shell for the moment the opponent sits in a clear line, because every wasted shot is a second in which they are free."
-    ]
-   },
-   {
-    "h2": "The bosses at the end of a level",
-    "p": [
-     "A boss in a tank may appear at the end of a level, with more health, a larger body and a bigger reward when it goes down.",
-     "What separates it from an ordinary opponent is the time it takes, which makes the fight a test of patience before it is a test of aim."
-    ]
-   },
-   {
-    "h2": "The two currencies",
-    "p": [
-     "Two currencies run the game: gold and diamonds.",
-     "Gold goes on upgrading the tank, and diamonds go on gold, on crates and on new tanks, as the publisher describes it.",
-     "Hills of Steel carries in-game purchases."
-    ]
-   },
-   {
-    "h2": "Progress and upgrades",
-    "p": [
-     "Progress works on two layers: upgrading what you own, and unlocking what you do not.",
-     "An upgrade raises the armour and the gun of your tank, and an unlock hands you another tank with different properties, some of them futuristic in style."
-    ]
-   },
-   {
-    "h2": "Spending the rewards",
-    "p": [
-     "Gold belongs to armour and guns, diamonds to crates and new tanks.",
-     "Whoever puts everything into a single tank ends up stuck in front of a boss its gun cannot pierce.",
-     "A balance between armour and weapon serves better than pushing one of them to its limit.",
-     "And a boss reward is larger than that of any ordinary tank on the same level, which changes the order of spending at each stage."
-    ]
-   },
-   {
-    "h2": "Language and the phone",
-    "p": [
-     "Five languages are supported: English, German, Spanish, French and Russian, and Arabic is not one of the five.",
-     "The publisher marks it ready for Android, iOS and desktop, and the screen is landscape only, so it is played on its side.",
-     "Being on a phone also means the on-screen buttons are the main control for anyone without a keyboard."
-    ]
-   },
-   {
-    "h2": "Before you start",
-    "p": [
-     "Hills of Steel asks for short fast battles, a tank you keep upgrading and another you keep unlocking, rather than complicated moves to learn.",
-     "Five languages and a landscape screen set the terms, and the Moon at the end of the road is where the path the publisher describes finishes."
-    ]
-   }
-  ],
-  "fr": [
-   {
-    "h2": "Ce qu'est Hills of Steel",
-    "p": [
-     "Un jeu de combats de chars bâti sur la physique, où vous conduisez une machine d'acier sur des champs de bataille et détruisez ce qui barre la route à coups d'obus lourds.",
-     "L'éditeur décrit une route qui va des combats au sol aux combats sur la Lune, et une échelle de carrière qu'on gravit jusqu'au grade de maréchal.",
-     "Les données du magasin le classent en jeux de garçons, tir, armée et chars."
-    ]
-   },
-   {
-    "h2": "Comment il se joue",
-    "p": [
-     "Sur ordinateur, on se déplace avec A et D ou les flèches, on tire avec la barre d'espace et on utilise la poussée avec X.",
-     "Sur téléphone, les boutons restent à l'écran et on les cherche au besoin, donc la conception est la même sur les deux machines.",
-     "Le but de chaque combat est de détruire les adversaires et de récolter ce qu'ils laissent, car cette récompense paie l'amélioration suivante."
-    ]
-   },
-   {
-    "h2": "Du sol à la Lune",
-    "p": [
-     "La route commence par des combats au sol et finit par des combats sur la Lune, que l'éditeur traite comme une étape de la montée et non comme un décor.",
-     "Le terrain change donc à mesure que vous avancez, et les chars rencontrés changent avec lui.",
-     "Une échelle de carrière accompagne les combats, et jouer beaucoup vous y fait monter, ce dont l'éditeur fait une marque de reconnaissance et non un simple chiffre."
-    ]
-   },
-   {
-    "h2": "La physique et le char",
-    "p": [
-     "L'éditeur met la physique en premier parmi ce qui distingue le jeu : le char roule, s'incline et encaisse avec un poids derrière lui plutôt que comme une image plate.",
-     "La position compte donc, car un char sur une pente ou derrière un abri diffère d'un char à découvert, et le terrain devient lui-même une part du combat."
-    ]
-   },
-   {
-    "h2": "Un premier combat : que faire",
-    "p": [
-     "Ne restez pas à découvert, car le char porte du poids et un char arrêté devient une cible fixe.",
-     "Employez la poussée avec X pour passer d'un abri à l'autre plutôt que seulement pour fuir, la vitesse servant surtout quand elle mène ailleurs.",
-     "Et gardez l'obus pour le moment où l'adversaire est dans une ligne nette, car chaque tir perdu est une seconde où il est libre."
-    ]
-   },
-   {
-    "h2": "Les boss en fin de niveau",
-    "p": [
-     "Un boss en char peut apparaître en fin de niveau, avec plus de vie, un corps plus grand et une récompense plus grosse quand il tombe.",
-     "Ce qui le sépare d'un adversaire ordinaire est le temps qu'il demande, ce qui fait du combat une épreuve de patience avant d'être une épreuve de visée."
-    ]
-   },
-   {
-    "h2": "Les deux monnaies",
-    "p": [
-     "Deux monnaies font tourner le jeu : l'or et les diamants.",
-     "L'or passe dans l'amélioration du char, et les diamants dans l'or, les caisses et les nouveaux chars, comme le décrit l'éditeur.",
-     "Hills of Steel comporte des achats intégrés."
-    ]
-   },
-   {
-    "h2": "La progression et les améliorations",
-    "p": [
-     "La progression tient sur deux niveaux : améliorer ce qu'on possède et débloquer ce qu'on ne possède pas.",
-     "Une amélioration relève le blindage et le canon du char, et un déblocage donne un autre char aux propriétés différentes, certains d'allure futuriste."
-    ]
-   },
-   {
-    "h2": "Dépenser les récompenses",
-    "p": [
-     "L'or revient au blindage et aux canons, les diamants aux caisses et aux nouveaux chars.",
-     "Qui met tout dans un seul char se retrouve bloqué devant un boss que son canon ne perce pas.",
-     "Un équilibre entre blindage et armement sert mieux que pousser l'un des deux à sa limite.",
-     "Et la récompense d'un boss dépasse celle de tout char ordinaire du même niveau, ce qui change l'ordre des dépenses à chaque étape."
-    ]
-   },
-   {
-    "h2": "La langue et le téléphone",
-    "p": [
-     "Cinq langues sont prises en charge : anglais, allemand, espagnol, français et russe, et l'arabe n'en fait pas partie.",
-     "L'éditeur le marque prêt pour Android, iOS et ordinateur, et l'écran est en paysage seulement, donc il se joue couché.",
-     "Être sur téléphone veut aussi dire que les boutons à l'écran sont la commande principale pour qui n'a pas de clavier."
-    ]
-   },
-   {
-    "h2": "Avant de commencer",
-    "p": [
-     "Hills of Steel demande des combats courts et rapides, un char qu'on améliore sans cesse et un autre qu'on débloque, plutôt que des mouvements compliqués à apprendre.",
-     "Cinq langues et un écran en paysage fixent les termes, et la Lune au bout de la route est là où s'achève le chemin décrit par l'éditeur."
-    ]
-   }
-  ]
- },
- "faq": {
-  "en": [
-   [
-    "How do I control it on a computer?",
-    "A and D or the arrows to move, Space to fire, and X for the booster."
-   ],
-   [
-    "Are there in-game purchases?",
-    "Yes, the publisher mentions in-game purchases, and diamonds are the higher currency and may be bought with real money."
-   ],
-   [
-    "What is the difference between gold and diamonds?",
-    "Gold upgrades the tank, and diamonds buy gold, crates and new tanks."
-   ],
-   [
-    "Are there bosses?",
-    "Yes, a boss may appear at the end of a level in a tank, with more health and a bigger reward."
-   ],
-   [
-    "Does it support Arabic?",
-    "No, the five languages do not include Arabic."
-   ],
-   [
-    "Does Hills of Steel work on a phone?",
-    "Yes, it is listed for Android and iOS, and the screen is landscape only."
-   ]
-  ],
-  "fr": [
-   [
-    "Comment le contrôler sur ordinateur ?",
-    "A et D ou les flèches pour se déplacer, Space pour tirer, et X pour la poussée."
-   ],
-   [
-    "Hills of Steel comporte t il des achats intégrés ?",
-    "Oui, l'éditeur mentionne des achats intégrés, et les diamants sont la monnaie haute et peuvent s'acheter avec de l'argent réel."
-   ],
-   [
-    "Quelle différence entre l'or et les diamants ?",
-    "L'or améliore le char, et les diamants achètent de l'or, des caisses et de nouveaux chars."
-   ],
-   [
-    "Y a-t-il des boss ?",
-    "Oui, un boss peut apparaître en fin de niveau dans un char, avec plus de vie et une plus grosse récompense."
-   ],
-   [
-    "Prend-il en charge l'arabe ?",
-    "Non, les cinq langues n'incluent pas l'arabe."
-   ],
-   [
-    "Fonctionne-t-il sur téléphone ?",
-    "Oui, il est annoncé pour Android et iOS, et l'écran est en paysage uniquement."
-   ]
-  ]
- },
- "notes": "Playgama catalogue record: tank battle game with physics, drive and destroy enemies, collect rewards from defeated opponents, upgrade armour and weapons, unlock tanks, path from earth battles to the Moon, career ladder to marshal, bosses at level end in a tank with more HP, larger size and bigger coin reward, currencies gold (tank upgrades) and diamonds (buy gold, crates and new tanks), in-game purchases YES stated plainly, controls A/D or arrows to move, Space fire, X booster, on-screen buttons on mobile, 5 languages (en, de, es, fr, ru - no Arabic UI), landscape only, Android/iOS/Desktop. Not played by me; page says so."
+  },
+  "notes": "Playgama catalogue record: tank battle game with physics, drive and destroy enemies, collect rewards from defeated opponents, upgrade armour and weapons, unlock tanks, path from earth battles to the Moon, career ladder to marshal, bosses at level end in a tank with more HP, larger size and bigger coin reward, currencies gold (tank upgrades) and diamonds (buy gold, crates and new tanks), in-game purchases YES stated plainly, controls A/D or arrows to move, Space fire, X booster, on-screen buttons on mobile, 5 languages (en, de, es, fr, ru - no Arabic UI), landscape only, Android/iOS/Desktop. Not played by me; page says so."
 }
