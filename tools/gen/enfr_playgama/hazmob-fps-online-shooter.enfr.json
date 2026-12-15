@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Shooting",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/hazmob-fps-online-shooter?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/hazmob-fps-online-shooter/icon/079462e85ac04ef48cdcfdacc12ac3c5?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/hazmob-fps-online-shooter/icon/079462e85ac04ef48cdcfdacc12ac3c5?width=448",
-  "120": "https://static.playgama.com/p-img/pg/hazmob-fps-online-shooter/icon/079462e85ac04ef48cdcfdacc12ac3c5?width=448"
- },
  "lede": {
   "en": "Hazmob FPS is a multiplayer first person shooter built around fast close quarters battles on four maps, with nine ways to play and two currencies that buy weapons and gear.",
   "fr": "Hazmob FPS est un jeu de tir à la première personne multijoueur construit autour de combats rapprochés et rapides sur quatre cartes, avec neuf façons de jouer et deux monnaies pour acheter armes et équipement."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Hazmob FPS: nine modes, four maps and 55 weapons | Box Games",
+   "title": "Hazmob FPS: nine modes, four maps and 55 weapons",
    "description": "A multiplayer first person shooter: close quarters battles on four maps, nine modes from Free for All to Search and Destroy, 55 weapon types."
   },
   "fr": {
-   "title": "Hazmob FPS : neuf modes, quatre cartes et 55 armes | Box Games",
+   "title": "Hazmob FPS : neuf modes, quatre cartes et 55 armes",
    "description": "Un jeu de tir multijoueur à la première personne : combats rapprochés sur quatre cartes, neuf modes et 55 types d'armes à débloquer."
   }
  },

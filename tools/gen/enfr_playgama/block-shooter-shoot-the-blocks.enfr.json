@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Shooting",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/block-shooter-shoot-the-blocks?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/preview/5bb03b2b0a1e492a9e10ed602464951c?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/icon/6de5c3f1894245cc9534aa4dbfc3cea5?width=448",
-  "120": "https://static.playgama.com/p-img/pg/icon/6de5c3f1894245cc9534aa4dbfc3cea5?width=448"
- },
  "lede": {
   "en": "Shoot The Blocks is a casual 3D destruction shooter: you turn block islands into rubble one block at a time, and your ammunition is limited, so a location is a budget you have to spend well.",
   "fr": "Shoot The Blocks est un jeu de destruction 3D décontracté : on réduit des îles de blocs en gravats, bloc par bloc, et les munitions sont limitées, donc un niveau est un budget à dépenser intelligemment."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Shoot The Blocks: rubble, chain reactions and limited ammo | Box Games",
+   "title": "Shoot The Blocks: rubble, chain reactions and limited ammo",
    "description": "A casual 3D destruction shooter: blast houses, forests and towers block by block, set off dynamite, and buy guns that level up with coins."
   },
   "fr": {
-   "title": "Shoot The Blocks : gravats, réactions en chaîne et munitions comptées | Box Games",
+   "title": "Shoot The Blocks : gravats, réactions en chaîne et munitions comptées",
    "description": "Un jeu de destruction 3D : démolir maisons, forêts et tours bloc par bloc, déclencher dynamite et blocs d'éclair, et acheter des armes évolutives."
   }
  },

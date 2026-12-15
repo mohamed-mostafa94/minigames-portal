@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Strategy",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/crown-guard?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/crown-guard/big_preview/0f4680ad254c43bc98fe2389d406b274?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/crown-guard/icon/91b3d3c1f61642c7800d1f0481386dca?width=448",
-  "120": "https://static.playgama.com/p-img/pg/crown-guard/icon/91b3d3c1f61642c7800d1f0481386dca?width=448"
- },
  "lede": {
   "en": "Crown Guard is an action tower defense game: you are a king, the castle behind you is yours, and the enemy arrives in hordes. You collect gold, build and upgrade towers, recruit knights and call down a royal strike, across 100 maps in 10 biomes.",
   "fr": "Crown Guard est un jeu d'action et de tower defense : vous êtes un roi, le château derrière vous est le vôtre et l'ennemi arrive en hordes. Vous ramassez de l'or, construisez et améliorez des tours, recrutez des chevaliers et déclenchez une frappe royale, sur 100 cartes réparties en 10 biomes."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Crown Guard: a king, a castle and 100 tower defense maps | Box Games",
+   "title": "Crown Guard: a king, a castle and 100 tower defense maps",
    "description": "An action tower defense game: collect gold, build towers, recruit knights and hold five waves to open the next map. 100 maps in 10 biomes and 22 languages."
   },
   "fr": {
-   "title": "Crown Guard : un roi, un château et 100 cartes de tower defense | Box Games",
+   "title": "Crown Guard : un roi, un château et 100 cartes de tower defense",
    "description": "Un jeu d'action et de tower defense : ramasser l'or, bâtir des tours, recruter des chevaliers et tenir cinq vagues. 100 cartes, 10 biomes."
   }
  },

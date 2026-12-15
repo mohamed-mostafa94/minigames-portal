@@ -4,16 +4,6 @@
  "publisher": "Playgama",
  "category": "Shooting",
  "platform": "Phone and computer",
- "player_size": [
-  800,
-  450
- ],
- "embed": "https://playgama.com/export/game/emberwing-skies-of-the-undead?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
- "og_image": "https://static.playgama.com/p-img/pg/preview/b0475c5582ca4509b6995fc7fb307e21?width=448",
- "icon": {
-  "240": "https://static.playgama.com/p-img/pg/icon/e187c5538c5b48819c4a11f743fbcdfb?width=448",
-  "120": "https://static.playgama.com/p-img/pg/icon/e187c5538c5b48819c4a11f743fbcdfb?width=448"
- },
  "lede": {
   "en": "Emberwing is a 3D dragon shooter. You ride an elemental dragon, burn the necro spires and the hordes below them, and take back five skies from the undead, one chapter and one boss at a time.",
   "fr": "Emberwing est un jeu de tir 3D sur un dragon. Vous chevauchez un dragon élémentaire, vous brûlez les flèches nécrotiques et les hordes en dessous, et vous reprenez cinq ciels aux morts vivants, chapitre après chapitre et boss après boss."
@@ -32,11 +22,11 @@
  },
  "meta": {
   "en": {
-   "title": "Emberwing: four dragons, five skies and five bosses | Box Games",
+   "title": "Emberwing: four dragons, five skies and five bosses",
    "description": "A 3D dragon shooter: pick one of four dragons, burn the necro spires and hordes, face five bosses, then Skyfall, Contracts and Boss Rush."
   },
   "fr": {
-   "title": "Emberwing : quatre dragons, cinq ciels et cinq boss | Box Games",
+   "title": "Emberwing : quatre dragons, cinq ciels et cinq boss",
    "description": "Un jeu de tir 3D sur dragon : quatre dragons, flèches nécrotiques et hordes à brûler, cinq boss, puis Skyfall, Contracts et Boss Rush."
   }
  },
