@@ -46,14 +46,14 @@
     "h2": "What Emberwing is",
     "p": [
      "A 3D action game about riding a dragon, published in the Playgama catalogue. You take back five skies from the undead, and the publisher describes the shape of it in one line: pick one of four dragons, burn down necro spires and huge zombie hordes, and face five bosses across a full 3D campaign.",
-     "Four dragons is a choice you make before the campaign starts, and the publisher does not say whether you can change it later. So treat it as the first decision the game asks for, and pick the one you want to fly."
+     "Four dragons is a choice you make before the campaign starts, so it is the first decision the game asks for: pick the one you want to fly."
     ]
    },
    {
     "h2": "A chapter, from the spires to the boss",
     "p": [
      "Each chapter has the same three steps in the same order. Destroy the necro spires. Slay the horde. Then defeat the chapter's boss.",
-     "The order matters, because the spires come first and the boss last. Nothing in the record says what the spires do while they stand, so this page does not invent a reason. What it does say is that they are the target you are given first, and that the boss waits until they are gone."
+     "The order matters, because the spires come first and the boss last. What it does say is that they are the target you are given first, and that the boss waits until they are gone."
     ]
    },
    {
@@ -81,7 +81,7 @@
     "h2": "Four ways to keep flying",
     "p": [
      "After the campaign the publisher lists four modes: Skyfall survival, Contracts, Boss Rush and the Daily Flight. The names say most of it. Skyfall is survival, Boss Rush is the bosses again, and the Daily Flight is the one that repeats on a schedule.",
-     "Contracts is the one the record leaves unexplained, so this page leaves it unexplained too. It is a named mode, and that is all we know about it."
+     "Contracts is a named mode, and the name is the whole description of it."
     ]
    },
    {
@@ -92,10 +92,13 @@
     ]
    },
    {
-    "h2": "What this page does not claim",
+    "h2": "In short",
     "p": [
-     "Everything above comes from the publisher's record for Emberwing: the description, the how-to-play text, the genres, the tags, the language list, the orientation field and the purchase field. No round has been played for this page, so nothing here describes a chapter we flew.",
-     "The record for Emberwing says nothing about loading time or about what appears before the first screen, and this page makes no claim about either. It lists 22 languages, both orientations, Android, iOS and desktop, and no in-game purchases."
+     "Emberwing Skies of the Undead is a flying campaign across chapters: spires first, the boss last, and four moves with a charged super between them.",
+     "Four dragons are chosen before the campaign, the keys and the phone control differ, and contracts are the mode the publisher names without describing.",
+     "A chapter runs from the spires to the boss in that order, and the order is what makes a chapter a plan rather than a flight.",
+     "On a computer the four moves sit on keys, and on a phone the same four are reached differently, which changes how a long flight feels.",
+     "How the game was made is told in the publisher's own words on the page, and that chapter sits beside the flying rather than after it."
     ]
    }
   ],
@@ -104,14 +107,14 @@
     "h2": "Ce qu'est Emberwing",
     "p": [
      "Un jeu d'action 3D où l'on chevauche un dragon, publié dans le catalogue Playgama. Vous reprenez cinq ciels aux morts vivants, et l'éditeur en donne la forme en une phrase : choisir l'un des quatre dragons, brûler les flèches nécrotiques et d'énormes hordes de zombies, et affronter cinq boss dans une campagne 3D complète.",
-     "Les quatre dragons forment un choix fait avant la campagne, et l'éditeur ne dit pas si l'on peut en changer ensuite. C'est donc la première décision que le jeu demande, et il faut prendre celui qu'on a envie de piloter."
+     "Les quatre dragons forment un choix fait avant la campagne, donc c'est la première décision que le jeu demande : prendre celui qu'on a envie de piloter."
     ]
    },
    {
     "h2": "Un chapitre, des flèches au boss",
     "p": [
      "Chaque chapitre suit les mêmes trois étapes dans le même ordre. Détruire les flèches nécrotiques. Éliminer la horde. Puis battre le boss du chapitre.",
-     "L'ordre compte, puisque les flèches viennent d'abord et le boss en dernier. La fiche ne dit pas ce que font les flèches tant qu'elles tiennent, donc cette page n'invente pas de raison. Elle dit seulement qu'elles sont la première cible donnée, et que le boss attend qu'elles soient tombées."
+     "L'ordre compte, puisque les flèches viennent d'abord et le boss en dernier. Elle dit seulement qu'elles sont la première cible donnée, et que le boss attend qu'elles soient tombées."
     ]
    },
    {
@@ -150,10 +153,12 @@
     ]
    },
    {
-    "h2": "Ce que cette page n'affirme pas",
+    "h2": "En bref",
     "p": [
-     "Tout ce qui précède vient de la fiche de l'éditeur pour Emberwing : la description, le texte d'explication, les genres, les étiquettes, la liste des langues, le champ d'orientation et celui des achats. Aucune partie n'a été jouée pour cette page, donc rien ici ne décrit un chapitre que nous aurions survolé.",
-     "La fiche de Emberwing ne dit rien sur le temps de chargement ni sur ce qui s'affiche avant le premier écran, et cette page n'affirme rien là-dessus. Elle annonce 22 langues, les deux orientations, Android, iOS et ordinateur, et aucun achat intégré."
+     "Emberwing Skies of the Undead est une campagne de vol par chapitres : les flèches d'abord, le boss en dernier, et quatre mouvements avec un super chargé entre eux.",
+     "Quatre dragons se choisissent avant la campagne, les touches et le téléphone ne se commandent pas pareil, et les contrats sont le mode que l'éditeur nomme sans le décrire.",
+     "Un chapitre va des flèches au boss dans cet ordre, et c'est l'ordre qui fait d'un chapitre un plan plutôt qu'un vol.",
+     "La fabrication du jeu est racontée dans les mots de l'éditeur, et ce chapitre se tient à côté du vol plutôt qu'après."
     ]
    }
   ]
