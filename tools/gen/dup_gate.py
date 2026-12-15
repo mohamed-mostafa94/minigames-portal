@@ -11,6 +11,7 @@ at 0.15 - twice the worst real pair - and anything above it is refused for a rew
   python3 tools/gen/dup_gate.py --all      # every page on the site, not only the new ones
 """
 import itertools
+import re
 import pathlib
 import sys
 
@@ -29,8 +30,27 @@ def shingles(words):
     return {tuple(t[i:i + K]) for i in range(max(0, len(t) - K + 1))}
 
 
+def changed_slugs():
+    """The pages this push touches, so an unrelated commit is not blocked by an old pair."""
+    import subprocess
+    out = subprocess.run(["git", "diff", "--name-only", "origin/main...HEAD"], cwd=str(ROOT),
+                         capture_output=True, text=True).stdout
+    slugs = set()
+    for line in out.splitlines():
+        m = re.match(r"(?:ar/|fr/)?game/([^/]+)/index\.html$", line)
+        if m:
+            slugs.add(m.group(1))
+    return slugs
+
+
 def main():
     slugs = sorted({p.parent.name for p in (ROOT / "game").glob("*/index.html")})
+    if "--changed" in sys.argv:
+        touched = changed_slugs()
+        if not touched:
+            print("dup gate: no game page changed")
+            return 0
+        slugs = [s for s in slugs if s in touched]
     named = [s for s in sys.argv[1:] if not s.startswith("--")]
     if named:
         slugs = [s for s in slugs if s in named]
@@ -52,6 +72,28 @@ def main():
             j = len(A & B) / len(A | B)
             if j >= CEILING:
                 over.append((j, lang_dir, x, y))
+    # a sentence of six words or more, identical on two pages, is a failure in its own right
+    import collections
+    owners = collections.defaultdict(set)
+    for lang_dir in LANGS:
+        for s in slugs:
+            f = ROOT / lang_dir / s / "index.html"
+            if not f.exists():
+                continue
+            a = ArticleParser()
+            a.feed(f.read_text(encoding="utf-8", errors="ignore"))
+            a.close()
+            txt = " ".join(a.words)
+            for part in re.split(r"(?<=[.!؟])\s+", txt):
+                part = re.sub(r"\s+", " ", part.strip().lower())
+                if len(part.split()) >= 6:
+                    owners[part].add((lang_dir, s))
+    shared = {k: v for k, v in owners.items() if len({s for _, s in v}) > 1}
+    for k, v in sorted(shared.items(), key=lambda kv: -len(kv[1]))[:15]:
+        print("SENT %-8s %s -> %s" % (len(v), k[:70], sorted({s for _, s in v})[:6]))
+    for k, v in shared.items():
+        over.append((1.0, "sentence", k[:60], str(sorted({s for _, s in v})[:5])))
+
     over.sort(reverse=True)
     for j, d, x, y in over[:15]:
         print("DUP %.3f  %-8s %s x %s" % (j, d, x, y))

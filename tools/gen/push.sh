@@ -47,6 +47,11 @@ if ! python3 tools/gen/preflight.py --changed; then
   exit 1
 fi
 
+if ! python3 tools/gen/dup_gate.py --changed; then
+  echo "PUSH BLOCKED: a page in this push repeats another page (see the pairs and sentences above)."
+  exit 1
+fi
+
 if ! python3 tools/gen/block_keys_guard.py; then
   echo "PUSH BLOCKED: a block lost a language (see the keys named above)."
   exit 1
