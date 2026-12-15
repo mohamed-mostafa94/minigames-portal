@@ -1,0 +1,493 @@
+{
+ "slug": "only-fun-match-3-puzzle-games",
+ "name": "Only Fun: Match 3 Puzzle Games",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/only-fun-match-3-puzzle-games?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/only-fun-match-3-puzzle-games-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/only-fun-match-3-puzzle-games-240.webp",
+  "120": "/assets/icons/v2/only-fun-match-3-puzzle-games-120.webp"
+ },
+ "lede": {
+  "ar": "Only Fun: Match 3 Puzzle Games مطابقة ثلاثة عناصر في حديقة تُبنى: بدّل القطع لتُطابق ثلاثًا أو أكثر، وأنشئ قنابل وصواريخ، واجمع نباتات نادرة. وبالواجهة العربية.",
+  "en": "Only Fun is match-3 in a garden you build: swap tiles to line up three or more, craft bombs and rockets from longer matches, and collect rare plants, with the interface available in Arabic.",
+  "fr": "Only Fun est un match-3 dans un jardin que l'on construit : échangez des tuiles pour aligner trois éléments ou plus, fabriquez bombes et fusées avec les alignements longs, et collectionnez des plantes rares."
+ },
+ "controls": {
+  "ar": [
+   "بدّل قطعتين متجاورتين لتُصفّ ثلاثًا أو أكثر من النوع نفسه",
+   "مطابقة أربع أو أكثر تصنع أدوات مثل القنبلة والصاروخ والقوس",
+   "على الحاسوب: نقر وسحب بالماوس، وعلى الهاتف: نقر وسحب بالإصبع"
+  ],
+  "en": [
+   "Swap two neighbouring tiles so that three or more of a kind line up",
+   "A match of four or more creates a tool: a rocket, a bomb or a rainbow globe",
+   "Click and drag with a mouse on a computer, tap and swipe with a finger on a phone",
+   "Publisher's list; this page is built from the record and the game's own screenshots"
+  ],
+  "fr": [
+   "Échangez deux tuiles voisines pour aligner trois éléments identiques ou plus",
+   "Un alignement de quatre ou plus crée un outil : fusée, bombe ou globe arc-en-ciel",
+   "Clic et glisser à la souris sur ordinateur, tap et glissement au doigt sur téléphone",
+   "Liste de l'éditeur ; cette page s'appuie sur le dossier et sur les captures du jeu"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Only Fun: مطابقة ثلاثة في حديقة",
+   "description": "مطابقة ثلاثة عناصر في حديقة تُبنى: بدّل القطع، واصنع قنابل وصواريخ، وأكمل هدف المستوى قبل نفاد النقلات، وبالواجهة العربية."
+  },
+  "en": {
+   "title": "Only Fun: match 3 in a garden",
+   "description": "Match-3 in a garden you build: swap tiles, craft bombs and rockets, finish each level's goal before your moves run out, and the menus come in Arabic."
+  },
+  "fr": {
+   "title": "Only Fun : match 3 au jardin",
+   "description": "Match-3 dans un jardin que l'on construit : échangez les tuiles, créez bombes et fusées et atteignez l'objectif avant la fin des coups."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Only Fun: Match 3 Puzzle Games",
+    "p": [
+     "Only Fun لعبة مطابقة ثلاثة: تبدّل قطعًا متجاورة حتى تصطفّ ثلاثة من النوع نفسه فتُمحى.",
+     "الناشر FUNMATICA LTD، والتقييم 4.4 من ثلاثة عشر تقييمًا فقط، والاتجاه أفقي.",
+     "والواجهة فيها العربية، وهي مذكورة في قائمة اللغات في السجل.",
+     "وهي من ألعاب المطابقة التي تُلعب جولة بعد جولة بلا قصة."
+    ]
+   },
+   {
+    "h2": "القاعدة",
+    "p": [
+     "بدّل قطعتين متجاورتين، فإن صففت ثلاثًا أو أكثر اختفت القطع وحُسبت.",
+     "وهدف المستوى يجب أن يكتمل قبل أن تنفد النقلات.",
+     "فاللعبة ليست مطابقة بلا نهاية بل مهمة بعدد حركات محدد.",
+     "ومن هنا فكل مستوى يعطي عددًا محددًا من الحركات لا وقتًا."
+    ]
+   },
+   {
+    "h2": "الأدوات",
+    "p": [
+     "مطابقة أربع أو أكثر تصنع أدوات: قنبلة، وصاروخ، وقطعة قوس قزح.",
+     "ويمكن دمج أداتين لتصنع انفجارًا أكبر، وهذا هو الجزء الذي يحتاج تخطيطًا.",
+     "ومن هنا فالمطابقة الطويلة أفضل من القصيرة، لأنها تعطي أداة لا نقطة.",
+     "ومن هنا فمن يصنع أداتين في مستوى واحد ينهيه بأقل حركة."
+    ]
+   },
+   {
+    "h2": "المعزّزات",
+    "p": [
+     "في اللعبة معزّزات تُستخدم عند التعقيد: عصا سحرية، وقوس، ومدفع، ومطرقة.",
+     "ووظيفتها أن تفتح لوحة عالقة لا أن تحلّ المستوى كله.",
+     "ولا يذكر السجل عددها ولا كيف تُكتسب.",
+     "ومن يستخدمها بحكمة يمرّ من مستوى علق فيه أسبوعًا."
+    ]
+   },
+   {
+    "h2": "العملات",
+    "p": [
+     "النقاط تُكسب على شكل عملات، وتُنفق على نقلات إضافية ومعزّزات.",
+     "ومعنى ذلك أن المستوى الصعب يمكن أن يُشترى منه جزء، لا أن يُشترى كله.",
+     "وهذا فرق مهم في لعبة تُقاس بعدد النقلات.",
+     "ومن لا ينفق العملات يجد المستوى التالي أصعب قليلًا، لا مستحيلًا.",
+     "ومن يلعب بلا إنفاق يجمع عملاته للمستويات الصعبة."
+    ]
+   },
+   {
+    "h2": "الحديقة",
+    "p": [
+     "الهدف الأكبر في اللعبة أن تبني حديقة: تجمع نباتات نادرة وتزرع أزهارًا من أماكن مختلفة.",
+     "فالتقدّم هنا بصري وتراكمي، لا رقم في آخر الشاشة.",
+     "ومن هنا فمن يلعب أسابيع يرى حديقته تكبر، وهذا سبب العودة.",
+     "ومن يعود كل يوم يجد نباتًا جديدًا، وهذا ما يجعل الحديقة سببًا للعودة لا مكافأة.",
+     "ومن يريد رقمًا فقط يجد في النقاط ما يكفيه، ومن يريد مشهدًا يجده في الحديقة."
+    ]
+   },
+   {
+    "h2": "الأحداث",
+    "p": [
+     "السجل يذكر أحداثًا بأسمائها: Pirate Race وDragon Chest وRocket Show.",
+     "وهي أسماء أحداث موسمية لا أوضاع لعب دائمة، ولا يفصّل السجل مكافآتها.",
+     "فنذكر الأسماء كما هي، ولا نضيف وصفًا لها.",
+     "ومن يفوّت حدثًا لا يفوّت اللعبة، فالأحداث إضافة على القاعدة لا شرط لها."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "على الحاسوب نقر وسحب بالماوس، وعلى الهاتف نقر وسحب بالإصبع.",
+     "والتبديل يحتاج قطعتين متجاورتين فقط، فلا سحب طويل.",
+     "ومن هنا فالتحكم سريع ويناسب الشاشة الصغيرة."
+    ]
+   },
+   {
+    "h2": "الشاشة الأفقية",
+    "p": [
+     "أفقي، وهو ما يناسب لوحة عريضة فيها صفوف كثيرة.",
+     "والنسخ المعلنة: الهاتفان والحاسوب.",
+     "فلا فرق في المطابقة بين الجهازين."
+    ]
+   },
+   {
+    "h2": "اللغات",
+    "p": [
+     "أربع عشرة لغة في السجل، بينها العربية والإنجليزية والفرنسية والألمانية والتركية والفيتنامية.",
+     "فالواجهة العربية متاحة بحسب السجل.",
+     "وهذا يجعلها مناسبة لمن يريد قراءة القوائم بلغته."
+    ]
+   },
+   {
+    "h2": "الشراء",
+    "p": [
+     "والسجل يذكر شراءً داخل اللعبة.",
+     "ولا يقول السجل ما يُدفع مقابله.",
+     "فنكتب أن الشراء موجود، ونترك تفاصيله للسجل."
+    ]
+   },
+   {
+    "h2": "عدد التقييمات",
+    "p": [
+     "ثلاثة عشر تقييمًا رقم صغير جدًا، فلا نعرض اللعبة كظاهرة منتشرة.",
+     "لكن التقييم 4.4 يعني أن من لعبها قيّمها فوق المتوسط.",
+     "ومن هنا فالحكم على اللعبة نفسها يحتاج تجربة، لا قراءة رقم.",
+     "ومن هنا فاللعبة جديدة على المنصة، والحكم عليها سابق لأوانه."
+    ]
+   },
+   {
+    "h2": "نصائح للبداية",
+    "p": [
+     "اصنع أداة قبل أن تطارد النقاط، فالأداة تحلّ صفوفًا كاملة.",
+     "ولا تُنفق النقلات على تبديلات صغيرة في آخر المستوى، فالهدف يحتاج حركة واحدة كبيرة.",
+     "وإذا علقت، استخدم معزّزًا واحدًا لا اثنين.",
+     "وابدأ بمطابقات في أسفل اللوحة، فالقطع تهبط وتفتح صفوفًا جديدة."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "لمن يحب المطابقة الهادئة التي فيها هدف واضح لكل مستوى.",
+     "ولمن يريد بناء شيء يراه يكبر: حديقة لا رقم.",
+     "ومن يفضّل القراءة بالعربية يجدها في القوائم."
+    ]
+   },
+   {
+    "h2": "في سطرين",
+    "p": [
+     "مطابقة ثلاثة في حديقة تُبنى، بأدوات تُصنع من المطابقات ومعزّزات عند الحاجة، وبواجهة عربية وشراء داخلي.",
+     "والجولة تنتهي بنفاد الحركات أو بتحقيق الهدف، لا بوقت."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What the game is",
+    "p": [
+     "A board of tiles, and the oldest rule in the genre: swap two neighbours until three of a kind stand in a line and vanish.",
+     "The publisher is FUNMATICA LTD, the rating is 4.4 from thirteen ratings, and the layout is landscape.",
+     "Arabic is on the language list, so the menus can be read in it."
+    ]
+   },
+   {
+    "h2": "The rule",
+    "p": [
+     "Every level hands you a goal and a number of moves, and the goal has to be finished before the moves run out.",
+     "This is not endless matching: it is a task with a budget, and the budget is counted in swaps rather than in seconds.",
+     "So a level can be lost by one careless swap near the end, when nothing is left to spare."
+    ]
+   },
+   {
+    "h2": "Tools made from matches",
+    "p": [
+     "Four in a row makes something: a rocket, a bomb or a rainbow globe.",
+     "Two tools can be combined for a larger blast, and that combination is the part that needs planning rather than luck.",
+     "A long match is therefore worth more than a short one, because it pays in a tool instead of in points."
+    ]
+   },
+   {
+    "h2": "Power-ups",
+    "p": [
+     "The description names a magic wand, a bow, a cannon and a hammer.",
+     "Their job is to open a board that has jammed, not to finish the level for you.",
+     "A player who saves them for the level that has held them up for a week gets more out of them than one who spends them on the first stall."
+    ]
+   },
+   {
+    "h2": "Coins",
+    "p": [
+     "Points arrive as coins, and coins go on extra moves and on power-ups.",
+     "That means a hard level can be partly bought, never wholly bought, which matters in a game measured in moves.",
+     "Play without spending and the next level is a little harder, not impossible."
+    ]
+   },
+   {
+    "h2": "The garden",
+    "p": [
+     "The larger goal is a garden: rare plants collected and flowers grown from different places.",
+     "Progress here is visual and cumulative rather than a number at the end of the screen.",
+     "Play for a few weeks and the garden is visibly bigger, which is the reason to come back; play daily and a new plant turns up."
+    ]
+   },
+   {
+    "h2": "Events",
+    "p": [
+     "The record names three events: Pirate Race, Dragon Chest and Rocket Show.",
+     "They are seasonal names on top of the base game rather than permanent modes, and missing one costs you the event, not the game."
+    ]
+   },
+   {
+    "h2": "Controls and screen",
+    "p": [
+     "Click and drag with a mouse, tap and swipe with a finger. A swap needs only two neighbouring tiles, so no long drag is involved.",
+     "The layout is landscape, which suits a wide board with many rows, and the listed versions are Android, iOS and desktop."
+    ]
+   },
+   {
+    "h2": "Languages",
+    "p": [
+     "Fourteen languages appear in the record, Arabic and English among them, along with French, German, Turkish and Vietnamese.",
+     "Anyone who would rather read the menus in Arabic can do so, which is not true of most games on this page."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "Purchases exist here, and the record keeps their detail to itself.",
+     "We report that they exist and leave the detail where the record leaves it."
+    ]
+   },
+   {
+    "h2": "A small audience",
+    "p": [
+     "Thirteen ratings is a very small figure, so the game should not be presented as a hit.",
+     "The score itself is 4.4, which means those who played it rated it above average.",
+     "A judgement on the game needs play, not a number, and a new arrival on the platform deserves a little time before one."
+    ]
+   },
+   {
+    "h2": "Tips for the start",
+    "p": [
+     "Build a tool before chasing points, because a tool clears whole rows.",
+     "Do not spend your last moves on small swaps at the end of a level, since the goal usually needs one big move.",
+     "If you are stuck, use one power-up rather than two, and start your matches low on the board so that tiles fall into new lines."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "Anyone who likes calm matching with a clear goal per level.",
+     "It also suits a player who wants to build something they can watch grow, a garden rather than a score.",
+     "And it suits a reader who would rather have the menus in Arabic."
+    ]
+   },
+   {
+    "h2": "In two lines",
+    "p": [
+     "Match-3 in a garden you build, with tools crafted from long matches and power-ups for the tight spots, in Arabic and with purchases inside.",
+     "A round ends when the moves run out or the goal is met, and no clock decides it."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est le jeu",
+    "p": [
+     "Un plateau de tuiles, et la plus vieille règle du genre : échangez deux voisines jusqu'à ce que trois éléments identiques s'alignent et disparaissent.",
+     "L'éditeur est FUNMATICA LTD, la note de 4,4 sur treize avis, et la disposition horizontale.",
+     "L'arabe figure sur la liste des langues, les menus peuvent donc s'y lire."
+    ]
+   },
+   {
+    "h2": "La règle",
+    "p": [
+     "Chaque niveau donne un objectif et un nombre de coups, et l'objectif doit être atteint avant la fin des coups.",
+     "Ce n'est pas du matching sans fin : c'est une tâche avec un budget, et le budget se compte en échanges, pas en secondes.",
+     "Un niveau peut donc se perdre sur un échange imprudent vers la fin, quand il ne reste plus rien en réserve."
+    ]
+   },
+   {
+    "h2": "Les outils nés des alignements",
+    "p": [
+     "Quatre en ligne fabriquent quelque chose : une fusée, une bombe ou un globe arc-en-ciel.",
+     "Deux outils peuvent être combinés pour une explosion plus large, et cette combinaison est la partie qui demande un plan plutôt que de la chance.",
+     "Un alignement long vaut donc plus qu'un court, car il paie en outil et non en points."
+    ]
+   },
+   {
+    "h2": "Les boosters",
+    "p": [
+     "La description nomme une baguette magique, un arc, un canon et un marteau.",
+     "Leur rôle est d'ouvrir un plateau bloqué, non de terminer le niveau à votre place.",
+     "Qui les garde pour le niveau qui le retient depuis une semaine en tire plus qu'un joueur qui les dépense au premier blocage."
+    ]
+   },
+   {
+    "h2": "Les pièces",
+    "p": [
+     "Les points arrivent sous forme de pièces, et les pièces partent en coups supplémentaires et en boosters.",
+     "Un niveau dur peut donc s'acheter en partie, jamais en entier, ce qui compte dans un jeu mesuré en coups.",
+     "En jouant sans dépenser, le niveau suivant est un peu plus dur, pas impossible."
+    ]
+   },
+   {
+    "h2": "Le jardin",
+    "p": [
+     "L'objectif plus large est un jardin : des plantes rares collectionnées et des fleurs cultivées de divers endroits.",
+     "Le progrès y est visuel et cumulatif plutôt qu'un chiffre en bas d'écran.",
+     "Après quelques semaines, le jardin est visiblement plus grand, et c'est la raison d'y revenir ; en jouant chaque jour, une plante nouvelle apparaît."
+    ]
+   },
+   {
+    "h2": "Les événements",
+    "p": [
+     "Le dossier nomme trois événements : Pirate Race, Dragon Chest et Rocket Show.",
+     "Ce sont des noms saisonniers posés sur le jeu de base plutôt que des modes permanents, et en manquer un coûte l'événement, pas le jeu."
+    ]
+   },
+   {
+    "h2": "Commandes et écran",
+    "p": [
+     "Clic et glisser à la souris, tap et glissement au doigt. Un échange ne demande que deux tuiles voisines, sans long trajet.",
+     "La disposition est horizontale, ce qui convient à un plateau large et à nombreuses rangées, et les versions listées sont Android, iOS et ordinateur."
+    ]
+   },
+   {
+    "h2": "Les langues",
+    "p": [
+     "Quatorze langues figurent au dossier, dont l'arabe et l'anglais, avec le français, l'allemand, le turc et le vietnamien.",
+     "Qui préfère lire les menus en arabe le peut, ce qui n'est pas le cas de la plupart des jeux de cette page."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Des achats existent ici, et le dossier en garde le détail.",
+     "Nous rapportons qu'ils existent et laissons le détail là où le dossier le laisse."
+    ]
+   },
+   {
+    "h2": "Un public très restreint",
+    "p": [
+     "Treize avis, c'est très peu, donc le jeu ne doit pas être présenté comme un succès.",
+     "La note elle-même est de 4,4, ce qui place le jeu au-dessus de la moyenne chez ceux qui y ont joué.",
+     "Un jugement demande du jeu, pas un chiffre, et une arrivée récente sur la plateforme mérite un peu de temps."
+    ]
+   },
+   {
+    "h2": "Conseils de départ",
+    "p": [
+     "Fabriquez un outil avant de courir après les points, un outil nettoie des rangées entières.",
+     "Ne dépensez pas vos derniers coups en petits échanges à la fin d'un niveau, l'objectif demandant en général un geste large.",
+     "Si vous bloquez, utilisez un booster et non deux, et commencez vos alignements en bas du plateau pour que les tuiles tombent en nouvelles lignes."
+    ]
+   },
+   {
+    "h2": "À qui cela convient",
+    "p": [
+     "À qui aime le matching calme avec un objectif clair par niveau.",
+     "Cela convient aussi à qui veut bâtir quelque chose qu'il voit grandir, un jardin plutôt qu'un score.",
+     "Et à un lecteur qui préfère les menus en arabe."
+    ]
+   },
+   {
+    "h2": "En deux lignes",
+    "p": [
+     "Match-3 dans un jardin que l'on construit, avec des outils nés des longs alignements et des boosters pour les passages serrés, en arabe et avec des achats.",
+     "Une manche se termine quand les coups manquent ou quand l'objectif est atteint, et aucune horloge n'en décide."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أطابق؟",
+    "بدّل قطعتين متجاورتين ليصطفّ ثلاث أو أكثر من النوع نفسه."
+   ],
+   [
+    "كيف أصنع أداة؟",
+    "بمطابقة أربع قطع أو أكثر، فتحصل على قنبلة أو صاروخ أو قوس قزح."
+   ],
+   [
+    "كيف أنجح في المستوى؟",
+    "بإكمال هدف المستوى قبل نفاد النقلات."
+   ],
+   [
+    "ما فائدة العملات؟",
+    "شراء نقلات إضافية ومعزّزات بحسب السجل."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "نعم، العربية مذكورة في القائمة."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "نعم، وفيها مشتريات مذكورة."
+   ]
+  ],
+  "en": [
+   [
+    "How do I match?",
+    "Swap two neighbouring tiles so three or more of a kind line up."
+   ],
+   [
+    "How do I make a tool?",
+    "Match four or more, and you get a bomb, a rocket or a rainbow globe."
+   ],
+   [
+    "How does a level end well?",
+    "By finishing its goal before the moves are used up."
+   ],
+   [
+    "What are coins for?",
+    "Extra moves and power-ups, as the record lists them."
+   ],
+   [
+    "Can I read the menus in Arabic?",
+    "Yes, Arabic is one of the fourteen listed languages."
+   ],
+   [
+    "Are there in-app purchases?",
+    "Yes, purchases are part of it."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment aligner ?",
+    "Échangez deux tuiles voisines pour que trois identiques ou plus s'alignent."
+   ],
+   [
+    "Comment fabriquer un outil ?",
+    "Alignez quatre éléments ou plus et vous obtenez une bombe, une fusée ou un globe arc-en-ciel."
+   ],
+   [
+    "Comment un niveau se termine-t-il bien ?",
+    "En atteignant son objectif avant la fin des coups."
+   ],
+   [
+    "À quoi servent les pièces ?",
+    "Aux coups supplémentaires et aux boosters, comme le dossier les liste."
+   ],
+   [
+    "Les menus sont-ils en arabe ?",
+    "Oui, l'arabe est l'une des quatorze langues listées."
+   ],
+   [
+    "Y a-t-il des achats intégrés ?",
+    "Oui, il en fait partie."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

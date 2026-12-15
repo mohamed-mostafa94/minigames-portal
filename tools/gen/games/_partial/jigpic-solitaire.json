@@ -1,0 +1,471 @@
+{
+ "slug": "jigpic-solitaire",
+ "name": "Jigpic Solitaire: Relaxing Matching Puzzle",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/jigpic-solitaire?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/jigpic-solitaire-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/jigpic-solitaire-240.webp",
+  "120": "/assets/icons/v2/jigpic-solitaire-120.webp"
+ },
+ "lede": {
+  "ar": "Jigpic Solitaire تركيب صور من كتل: تصل الكتل المتشابهة فتلتصق وحدها، وتتكوّن صورة كاملة من مشهد هادئ. مئات المستويات، وشاشة عمودية، وإنجليزية فقط.",
+  "en": "Jigpic Solitaire cuts a picture into blocks: tap two blocks that match and they snap together on their own, until a calm scene stands complete across hundreds of levels.",
+  "fr": "Jigpic Solitaire découpe une image en blocs : touchez deux blocs qui se correspondent et ils se collent d'eux mêmes, jusqu'à ce qu'une scène calme soit complète, sur des centaines de niveaux."
+ },
+ "controls": {
+  "ar": [
+   "اختر الكتلة ووصلها بالكتلة التي تطابقها، فتلتصق عند التطابق",
+   "الكتل تُركّب تدريجيًا حتى تكتمل الصورة",
+   "لا لوحة مفاتيح: نقرة أو لمسة واحدة"
+  ],
+  "en": [
+   "Choose a block and join it to the block it matches, and they snap on a match",
+   "The blocks assemble one by one until the picture is complete",
+   "No keyboard: a single tap or a touch is the whole control"
+  ],
+  "fr": [
+   "Choisissez un bloc et joignez le au bloc qui correspond, et ils se collent au bon moment",
+   "Les blocs s'assemblent un à un jusqu'à ce que l'image soit complète",
+   "Pas de clavier : un simple toucher suffit"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Jigpic Solitaire: صورة تُركَّب كتلة كتلة",
+   "description": "لغز تركيب صور من كتل: وصل الكتل المتشابهة فتلتصق وحدها وتظهر الصورة تدريجيًا، بمئات المستويات ومشاهد هادئة وشاشة عمودية."
+  },
+  "en": {
+   "title": "Jigpic Solitaire: blocks that find each other",
+   "description": "Block jigsaw: join matching blocks, watch the picture appear, with hundreds of calm scenes, no purchases and a portrait screen."
+  },
+  "fr": {
+   "title": "Jigpic Solitaire : des blocs qui se trouvent",
+   "description": "Puzzle de blocs : joignez les blocs qui se correspondent, voyez l'image apparaître, avec des centaines de scènes calmes et sans achats."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Jigpic Solitaire",
+    "p": [
+     "Jigpic Solitaire لعبة تركيب صور: الصورة مقسّمة إلى كتل، ومهمتك أن تصل كل كتلة بأختها.",
+     "الناشر DRA، والتقييم 4.4 من 317 تقييمًا، والاتجاه عمودي.",
+     "وهي من الألعاب التي تصنّفها المنصة نفسها ضمن المحتوى المختار للحاسوب، أي أنها جُرّبت قبل عرضها."
+    ]
+   },
+   {
+    "h2": "الالتصاق التلقائي",
+    "p": [
+     "الكتل لا تحتاج ضغطًا دقيقًا: إذا تطابقت التصقت وحدها.",
+     "وهذا يزيل أصعب ما في ألعاب التركيب، وهو دفع القطعة إلى مكانها بالملّيمتر.",
+     "ومع غياب الدقة اليدوية تبقى الصعوبة في العين: أي كتلتين تنتميان إلى المكان نفسه."
+    ]
+   },
+   {
+    "h2": "المشاهد",
+    "p": [
+     "كل مستوى يعطي مشهدًا جديدًا: مناظر دافئة، وبيوت ريفية، وتفاصيل طبيعية، وزوايا هادئة.",
+     "والوصف يصف اللعبة كأنها تنقّل بين أماكن مريحة، وهذا هو دافعها الأساسي لا التحدّي.",
+     "واختيار المشاهد الهادئة مقصود، فالصورة هنا ليست لغزًا فقط بل نافذة يُنظر منها.",
+     "وكل صورة تُبنى من كتل صغيرة، فالتقدّم يُرى في الصورة لا في رقم."
+    ]
+   },
+   {
+    "h2": "الاسم والصنف",
+    "p": [
+     "صُنّفت ضمن ألغاز وسوليتير وتدريب ذهني، والاسم يجمع jigsaw وsolitaire في كلمة واحدة.",
+     "فالتشابه مع السوليتير هنا في الإيقاع الفردي الهادئ لا في قواعد الورق.",
+     "ومن يعرف ألعاب القطع يجد هنا نفس اللذة، لكن بلا رفع قطعة ولا قلبها."
+    ]
+   },
+   {
+    "h2": "عدد المستويات",
+    "p": [
+     "الوصف يذكر مئات المستويات، وهو الرقم الوحيد الكبير في هذه الصفحة.",
+     "ولا يذكر السجل تدرّجًا في الصعوبة، فما يزيد هو عدد الصور لا صعوبة القاعدة.",
+     "والمئات تعني أن اللعبة لا تنتهي في جلسة، وأنها صُنعت للعودة اليومية.",
+     "ومع كل صورة جديدة تتغيّر الألوان، فيصبح تمييز الكتل أسهل بعد أن تتعوّد على المشهد الأول."
+    ]
+   },
+   {
+    "h2": "الإيقاع",
+    "p": [
+     "الوصف يقول إن اللعبة مصمّمة لتفريغ التوتر بعد العمل أو في أمسية هادئة.",
+     "وهذا يحدد جمهورها: من يريد نصف ساعة بلا ضغط، لا من يريد رقمًا يُحطّم.",
+     "والوصف يسمّي التقدّم إحساسًا لا رقمًا، أي أن مكافأتك أن ترى الصورة تكتمل.",
+     "ولا وقت ولا خسارة، فالجلسة تنتهي حين تُغلق الصفحة."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "نقرة على كتلة ثم نقرة على أخرى، والالتصاق يحدث عند التطابق.",
+     "ولا سحب ولا إفلات ولا تدوير، وهذا يجعلها من أسهل ما يُلعب على شاشة صغيرة.",
+     "ومن لعب على الهاتف بيد واحدة يفهم أن التصميم اختير لسطح لمسي لا للفأرة.",
+     "والكتلة التي تختارها تُحدَّد بحدود أوضح، فلا تخطئ بين قطعتين متجاورتين."
+    ]
+   },
+   {
+    "h2": "الشاشة العمودية",
+    "p": [
+     "الاتجاه عمودي، وهو المناسب لصورة تُبنى من أعلى إلى أسفل.",
+     "وتعمل على أندرويد وآي أو إس وعلى الحاسوب، كما يقول السجل.",
+     "والصورة الواحدة تملأ الشاشة عموديًا، فالنظر يبقى في مكان واحد بلا تحريك."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "الإنجليزية هي اللغة الوحيدة في السجل.",
+     "ولا ذكر للعربية، والقاعدة نفسها لا تحتاج نصًا ليُفهم.",
+     "وحتى لو لم تكن تعرف كلمة إنجليزية، فالنقرتان تكفيان للبدء."
+    ]
+   },
+   {
+    "h2": "الشراء",
+    "p": [
+     "لا شراء داخلي بحسب حقل السجل، فكل الصور مفتوحة بالتقدّم.",
+     "ولا يذكر السجل إعلانات، فلا نكتب عن شيء لم يُعلن.",
+     "ومن هنا فهي مناسبة لمن يلعب مع أطفال أو في وقت قصير لا يحتمل عروضًا."
+    ]
+   },
+   {
+    "h2": "التقييم",
+    "p": [
+     "أربع وأربعون بعد الثلاث مئة، بمعدل 4.4، تعني رضًا جيدًا عند جمهور صغير.",
+     "وهذا طبيعي للعبة هادئة تُلعب على مهل ولا تُصنع لتتصدّر القوائم.",
+     "ومن يقرأ الرقم وحده قد يظنها ضعيفة، لكن عدد التقييمات لا يقيس الجودة بل الانتشار."
+    ]
+   },
+   {
+    "h2": "نصائح للبداية",
+    "p": [
+     "ابدأ من الحدود، فالحدود تعطيك شكل الصورة قبل تفاصيلها.",
+     "ثم اترك الوسط لما بعد، لأن القطع الداخلية تتضح حين تصبح الحواف معروفة.",
+     "وإذا علقت، انظر إلى الصورة كاملة لا إلى القطعة التي في يدك."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "لمن يريد شيئًا يفعله بيده بلا أن يخسر أو يُهزم.",
+     "ومناسب لمن يفتح الهاتف دقائق ثم يغلقه، لأن التقدّم محفوظ في الصورة نفسها.",
+     "وهي من الألعاب التي تُهدى لمن يقول إنه لا يحب الألعاب.",
+     "أو لمن يريد أن يهدأ قبل النوم بلا شاشة سريعة ولا أصوات كثيرة.",
+     "وقد تكون بداية لطيفة لمن يريد شيئًا بسيطًا قبل أن يجرّب ألعابًا أسرع."
+    ]
+   },
+   {
+    "h2": "خلاصة اللعبة",
+    "p": [
+     "صور هادئة تُركَّب كتلة كتلة، بمئات المستويات وبلا شراء وبالإنجليزية، وعلى شاشة عمودية."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Jigpic Solitaire is",
+    "p": [
+     "A picture assembly game: the image is cut into blocks, and your task is to join each block to its neighbour.",
+     "The publisher is DRA, the rating sits at 4.4 from 317 reviews, and the screen is portrait.",
+     "And the platform files it under its curated desktop content, which means it was tried before being listed."
+    ]
+   },
+   {
+    "h2": "Blocks that snap",
+    "p": [
+     "The blocks do not ask for a precise push: when two of them match, they join on their own.",
+     "That removes the hardest part of a jigsaw, which is sliding a piece into place by the millimetre.",
+     "And with the hand work gone, the difficulty moves to the eye, since the question becomes which two blocks belong together."
+    ]
+   },
+   {
+    "h2": "The scenes",
+    "p": [
+     "Every level gives a new scene: warm landscapes, country cottages, natural detail and quiet corners.",
+     "The description treats the game as a walk between comfortable places, and that is its main pull rather than the challenge.",
+     "Choosing calm scenes is deliberate, so the picture here is not only a puzzle but a window to look through.",
+     "And each image is built from small blocks, so progress is seen in the picture rather than in a number."
+    ]
+   },
+   {
+    "h2": "The name and the category",
+    "p": [
+     "It is filed under puzzle, solitaire and brain training, and the name joins jigsaw and solitaire in one word.",
+     "The likeness to solitaire lies in the quiet solo rhythm, not in the rules of cards.",
+     "Anyone who knows jigsaw games finds the same pleasure here, without lifting or turning a piece."
+    ]
+   },
+   {
+    "h2": "The number of levels",
+    "p": [
+     "The description counts hundreds of levels, and that is the only large figure on this page.",
+     "Hundreds means the game does not finish in one sitting and was made for a daily return.",
+     "And with every new picture the colours change, so telling the blocks apart becomes easier once the first scene is learned."
+    ]
+   },
+   {
+    "h2": "The pace",
+    "p": [
+     "The description says the game is made to release tension after work or on a quiet evening.",
+     "That sets its audience, someone wanting half an hour without pressure rather than a record to break.",
+     "And it calls progress a feeling rather than a figure, so the reward is watching the picture fill in."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "A tap on one block and a tap on another, and the join happens when they match.",
+     "There is no drag, no drop and no turning, which makes it one of the easiest games to play on a small screen.",
+     "Anyone who has played on a phone with one hand sees that the design was chosen for a touch surface rather than a mouse.",
+     "And the block you select is marked with a clearer edge, so you do not confuse two neighbours."
+    ]
+   },
+   {
+    "h2": "Screen and platforms",
+    "p": [
+     "The orientation is portrait, which suits a picture built from the top down.",
+     "It runs on Android, iOS and a computer, as the record states.",
+     "And one picture fills the screen vertically, so the eye stays in one place without moving."
+    ]
+   },
+   {
+    "h2": "Language and purchases",
+    "p": [
+     "English is the only language in the record, and the rule needs no words to be understood.",
+     "Two taps are enough to start, even for someone who knows no English.",
+     "There are no in-game purchases, so every picture opens with progress."
+    ]
+   },
+   {
+    "h2": "The rating",
+    "p": [
+     "Three hundred and seventeen reviews at 4.4 means good satisfaction among a modest audience.",
+     "That is normal for a quiet game played slowly and not built to top charts.",
+     "And a review count measures reach rather than quality."
+    ]
+   },
+   {
+    "h2": "Advice for the start",
+    "p": [
+     "Start from the edges, since the border gives you the shape of the picture before its detail.",
+     "Leave the middle until later, because inner blocks become clear once the edges are known.",
+     "And if you are stuck, look at the whole picture rather than at the block in your hand."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants something to do with their hands without losing or being beaten.",
+     "It suits a player who opens a phone for a few minutes, since progress lives in the picture itself.",
+     "And it is a good first game for someone who says they do not like games."
+    ]
+   },
+   {
+    "h2": "Closing note",
+    "p": [
+     "Calm pictures assembled block by block, with hundreds of levels, no purchases and English only, on a portrait screen.",
+     "Nothing in it rushes you, and the picture is the only score."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Jigpic Solitaire",
+    "p": [
+     "Un jeu d'assemblage d'images : l'image est découpée en blocs, et la tâche est de joindre chaque bloc à son voisin.",
+     "L'éditeur est DRA, la note est de 4.4 sur 317 avis, et l'écran est en portrait.",
+     "Et la plateforme le range dans son contenu pour ordinateur sélectionné, ce qui veut dire qu'il a été essayé avant d'être listé."
+    ]
+   },
+   {
+    "h2": "Des blocs qui se collent",
+    "p": [
+     "Les blocs ne demandent pas une poussée précise : quand deux se correspondent, ils se joignent d'eux mêmes.",
+     "Cela retire la part la plus dure d'un puzzle, qui est de glisser une pièce à sa place au millimètre.",
+     "Et le travail de la main disparu, la difficulté passe à l'œil, car la question devient quels deux blocs vont ensemble."
+    ]
+   },
+   {
+    "h2": "Les scènes",
+    "p": [
+     "Chaque niveau donne une scène nouvelle : des paysages chaleureux, des maisons de campagne, des détails naturels et des coins tranquilles.",
+     "La description traite le jeu comme une promenade entre des lieux confortables, et c'est son attrait principal plutôt que le défi.",
+     "Le choix de scènes calmes est voulu, donc l'image ici n'est pas qu'un puzzle mais une fenêtre par laquelle regarder.",
+     "Et chaque image se bâtit en petits blocs, donc le progrès se voit dans l'image et non dans un chiffre."
+    ]
+   },
+   {
+    "h2": "Le nom et la catégorie",
+    "p": [
+     "Il est classé en puzzle, solitaire et entraînement mental, et le nom réunit jigsaw et solitaire en un seul mot.",
+     "La ressemblance avec le solitaire tient au rythme solitaire et calme, non aux règles des cartes.",
+     "Qui connaît les jeux de pièces retrouve le même plaisir, sans lever ni tourner une pièce."
+    ]
+   },
+   {
+    "h2": "Le nombre de niveaux",
+    "p": [
+     "La description compte des centaines de niveaux, et c'est le seul grand chiffre de cette page.",
+     "Des centaines veut dire que le jeu ne finit pas en une séance et qu'il est fait pour un retour quotidien.",
+     "Et à chaque image nouvelle les couleurs changent, donc distinguer les blocs devient plus facile une fois la première scène apprise."
+    ]
+   },
+   {
+    "h2": "Le rythme",
+    "p": [
+     "La description dit que le jeu est fait pour relâcher la tension après le travail ou lors d'une soirée calme.",
+     "Cela fixe son public, qui veut une demi heure sans pression plutôt qu'un record à battre.",
+     "Et elle appelle le progrès une sensation plutôt qu'un chiffre, donc la récompense est de voir l'image se remplir."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Une touche sur un bloc puis une touche sur un autre, et la jonction se fait quand ils se correspondent.",
+     "Il n'y a ni glissement ni dépôt ni rotation, ce qui en fait un des jeux les plus faciles à jouer sur un petit écran.",
+     "Qui a joué sur téléphone d'une seule main voit que le dessin a été choisi pour une surface tactile plutôt que pour une souris.",
+     "Et le bloc choisi se marque d'un bord plus net, donc vous ne confondez pas deux voisins."
+    ]
+   },
+   {
+    "h2": "Écran et plateformes",
+    "p": [
+     "L'orientation est en portrait, ce qui convient à une image bâtie du haut vers le bas.",
+     "Il tourne sur Android, iOS et un ordinateur, comme l'indique le relevé.",
+     "Et une image remplit l'écran verticalement, donc l'œil reste au même endroit sans se déplacer."
+    ]
+   },
+   {
+    "h2": "Langue et achats",
+    "p": [
+     "L'anglais est la seule langue du relevé, et la règle n'a pas besoin de mots pour être comprise.",
+     "Deux touchers suffisent pour commencer, même à qui ne connaît pas un mot d'anglais.",
+     "Il n'y a aucun achat intégré, donc chaque image s'ouvre avec la progression."
+    ]
+   },
+   {
+    "h2": "La note",
+    "p": [
+     "Trois cent dix sept avis à 4.4 veulent dire une bonne satisfaction auprès d'un public modeste.",
+     "C'est normal pour un jeu calme joué lentement et non fait pour le haut des classements.",
+     "Et un nombre d'avis mesure la portée plutôt que la qualité."
+    ]
+   },
+   {
+    "h2": "Conseils pour le départ",
+    "p": [
+     "Commencez par les bords, car la bordure donne la forme de l'image avant son détail.",
+     "Laissez le milieu pour après, car les blocs intérieurs s'éclaircissent une fois les bords connus.",
+     "Et si vous bloquez, regardez l'image entière plutôt que le bloc tenu en main."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui veut quelque chose à faire de ses mains sans perdre ni être battu."
+    ]
+   },
+   {
+    "h2": "Note finale",
+    "p": [
+     "Des images calmes assemblées bloc par bloc, avec des centaines de niveaux, sans achats et en anglais seulement, sur un écran en portrait.",
+     "Rien ne vous presse, et l'image est le seul score."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كيف أركّب القطعة؟",
+    "اختر كتلة ووصلها بالكتلة المطابقة، فتلتصق تلقائيًا."
+   ],
+   [
+    "كم مستوى في اللعبة؟",
+    "الوصف يذكر مئات المستويات."
+   ],
+   [
+    "هل فيها وقت محدد؟",
+    "لا يذكر السجل مؤقّتًا."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "لا، حقل المشتريات سلبي."
+   ],
+   [
+    "هل تُلعب على الهاتف؟",
+    "نعم، للهاتفين، والاتجاه عمودي وحده."
+   ],
+   [
+    "هل فيها عربية؟",
+    "لا، الإنجليزية لغة اللعبة الوحيدة المعلنة."
+   ]
+  ],
+  "en": [
+   [
+    "How do I place a block?",
+    "Choose a block and join it to the matching block, and it snaps on its own."
+   ],
+   [
+    "How many levels are there?",
+    "The description counts hundreds of levels."
+   ],
+   [
+    "Do I have to drag the blocks?",
+    "No, two taps do the work and nothing is turned."
+   ],
+   [
+    "Does it have purchases?",
+    "No, there are none."
+   ],
+   [
+    "Does it run on a phone?",
+    "Yes, on both phones, in portrait."
+   ],
+   [
+    "Is there Arabic?",
+    "No, English is the only language announced."
+   ]
+  ],
+  "fr": [
+   [
+    "Comment poser un bloc ?",
+    "Choisissez un bloc et joignez le au bloc correspondant, et il se colle seul."
+   ],
+   [
+    "Combien de niveaux ?",
+    "La description compte des centaines de niveaux."
+   ],
+   [
+    "Faut il glisser les blocs ?",
+    "Non, deux touchers font le travail et rien ne se tourne."
+   ],
+   [
+    "Comporte-t-il des achats ?",
+    "Non, il n'y en a aucun."
+   ],
+   [
+    "Tourne-t-il sur téléphone ?",
+    "Oui, sur les deux téléphones, en portrait."
+   ],
+   [
+    "Y a-t-il de l'arabe ?",
+    "Non, l'anglais est la seule langue annoncée."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

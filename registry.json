@@ -11,9 +11,9 @@
   "two-player"
  ],
  "counts": {
-  "published": 569,
+  "published": 574,
   "available": 28,
-  "rejected": 16,
+  "rejected": 19,
   "controls-unverified-by-tooling": 2
  },
  "games": [
@@ -3479,6 +3479,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "gas-station",
+   "title": "Gas Station Idle Tycoon Game",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "gelatino",
    "title": "Gelatino",
    "category": "arcade",
@@ -4207,6 +4221,20 @@
    "source": "gamemonetize"
   },
   {
+   "slug": "jigpic-solitaire",
+   "title": "Jigpic Solitaire: Relaxing Matching Puzzle",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
    "slug": "jump-drop-shell",
    "title": "Jump Drop Shell",
    "category": "puzzle",
@@ -4370,6 +4398,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-10T00:48:30+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "klondike-classic-1-or-3-cards",
+   "title": "Klondike Classic (1 or 3 cards)",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -4706,6 +4748,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-05T07:37:15+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "match-clear",
+   "title": "Match Clear: 3D Matching Puzzle Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -5280,6 +5336,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-11T05:22:29+00:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "only-fun-match-3-puzzle-games",
+   "title": "Only Fun: Match 3 Puzzle Games",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -6419,20 +6489,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "shadow-duel",
-   "title": "Shadow Duel: 2D Fighting Skill Game",
-   "category": "action",
-   "status": "retired",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": "retired 15 Dec 2026: women in the store art (owner's rule: no women in pictures)",
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "shape-lab-3d",
    "title": "Shape Lab 3D",
    "category": "puzzle",
@@ -6643,20 +6699,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "soccerlat-3d-football-online",
-   "title": "SoccerLat: 3D Football Online",
-   "category": "sports",
-   "status": "retired",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": "retired 15 Dec 2026: women in the store art (owner's rule: no women in pictures)",
-   "note": null,
-   "source": "playgama"
-  },
-  {
    "slug": "solitaire-master",
    "title": "Solitaire Master",
    "category": "puzzle",
@@ -6666,6 +6708,20 @@
    "tested_by": null,
    "input": null,
    "published_at": "2026-12-08T21:56:54+02:00",
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "solitaire-the-collection",
+   "title": "Solitaire The Collection: 33 Card Game Variants",
+   "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
    "reason": null,
    "note": null,
    "source": "gamemonetize"
@@ -6808,6 +6864,20 @@
    "published_at": "2026-12-14T09:54:40+02:00",
    "reason": null,
    "note": "Duplicate of /game/spinrush/: same provider hash. Kept out of the index on 2026-12-14 (noindex in all three languages). Removing the page and 301-ing it to /game/spinrush/ is the user's call, not the publisher's.",
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "spin-the-rings",
+   "title": "Spin the Rings: Puzzle Game",
+   "category": "puzzle",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
    "source": "gamemonetize"
   },
   {
@@ -7556,6 +7626,20 @@
    "slug": "tide--powder",
    "title": "Tide & Powder 3D Pirate Sailing and Shooting",
    "category": "action",
+   "status": "published",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": null,
+   "note": null,
+   "source": "gamemonetize"
+  },
+  {
+   "slug": "tile-valley",
+   "title": "Tile Valley: Mahjong-Inspired Matching Puzzle",
+   "category": "puzzle",
    "status": "published",
    "assigned_to": null,
    "tested_at": null,
@@ -8393,20 +8477,6 @@
    "source": "gamemonetize"
   },
   {
-   "slug": "your-obby-labyrinth",
-   "title": "Your Obby Labyrinth: Multiplayer Maze Adventure",
-   "category": "action",
-   "status": "retired",
-   "assigned_to": null,
-   "tested_at": null,
-   "tested_by": null,
-   "input": null,
-   "published_at": null,
-   "reason": "retired 15 Dec 2026: women in the store art (owner's rule: no women in pictures)",
-   "note": null,
-   "source": "gamemonetize"
-  },
-  {
    "slug": "zigzag-car",
    "title": "ZigZag Car",
    "category": "arcade",
@@ -8603,6 +8673,19 @@
    "note": null
   },
   {
+   "slug": "shadow-duel",
+   "title": "Shadow Duel: 2D Fighting Skill Game",
+   "category": "action",
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "Owner rule: store art shows a woman warrior in a red dress; women in images are not allowed on the site.",
+   "note": null
+  },
+  {
    "slug": "snaklaus",
    "title": null,
    "category": null,
@@ -8613,6 +8696,19 @@
    "input": null,
    "published_at": null,
    "reason": "Owner decision: removed from the site together with the other holiday-themed games.",
+   "note": null
+  },
+  {
+   "slug": "soccerlat-3d-football-online",
+   "title": "SoccerLat: 3D Football Online",
+   "category": "sports",
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "Owner decision: store art shows Santa and a Christmas tree; holiday imagery is not allowed on the site, whatever the game itself is about.",
    "note": null
   },
   {
@@ -8690,6 +8786,19 @@
    "input": null,
    "published_at": null,
    "reason": "Renamed to sunleaf before the page was ever reachable: the slug was the GameMonetize hash, not the game name. Same game, same block, new address; the hash URL was never live.",
+   "note": null
+  },
+  {
+   "slug": "your-obby-labyrinth",
+   "title": "Your Obby Labyrinth: Multiplayer Maze Adventure",
+   "category": "action",
+   "status": "rejected",
+   "assigned_to": null,
+   "tested_at": null,
+   "tested_by": null,
+   "input": null,
+   "published_at": null,
+   "reason": "Owner rule: store art shows a woman chained in a cell; women in images are not allowed on the site.",
    "note": null
   }
  ]

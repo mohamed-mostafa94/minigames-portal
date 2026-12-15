@@ -1,15 +1,15 @@
 {
  "note": "counts are derived from each game page's own Category row; listed_in is where the category pages currently link it",
  "counts": {
-  "puzzle": 214,
+  "puzzle": 219,
   "shooting": 30,
   "two-player": 14,
   "arcade": 205,
-  "action": 50,
+  "action": 53,
   "sports": 32,
   "racing": 24,
   "strategy": 15,
-  "all": 581
+  "all": 589
  },
  "games": [
   {
@@ -10703,6 +10703,150 @@
     "en": "Screw Sort 3D: Puzzle Game",
     "ar": "Screw Sort 3D: Puzzle Game",
     "fr": "Screw Sort 3D: Puzzle Game"
+   }
+  },
+  {
+   "slug": "gas-station",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Gas Station: from a junkyard to a working station",
+    "ar": "Gas Station: من محطة مهملة إلى عمل",
+    "fr": "Gas Station : d'une casse à une station qui marche"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Gas Station Idle Tycoon Game",
+    "ar": "Gas Station Idle Tycoon Game",
+    "fr": "Gas Station Idle Tycoon Game"
+   }
+  },
+  {
+   "slug": "jigpic-solitaire",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Jigpic Solitaire: blocks that find each other",
+    "ar": "Jigpic Solitaire: صورة تُركَّب كتلة كتلة",
+    "fr": "Jigpic Solitaire : des blocs qui se trouvent"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Jigpic Solitaire: Relaxing Matching Puzzle",
+    "ar": "Jigpic Solitaire: Relaxing Matching Puzzle",
+    "fr": "Jigpic Solitaire: Relaxing Matching Puzzle"
+   }
+  },
+  {
+   "slug": "klondike-classic-1-or-3-cards",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Klondike Classic: one card or three",
+    "ar": "Klondike Classic: سوليتير بقاعدته الأصلية",
+    "fr": "Klondike Classic : une carte ou trois"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Klondike Classic (1 or 3 cards)",
+    "ar": "Klondike Classic (1 or 3 cards)",
+    "fr": "Klondike Classic (1 or 3 cards)"
+   }
+  },
+  {
+   "slug": "match-clear",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Match Clear: empty the pile",
+    "ar": "Match Clear: فرّغ الكومة قبل الشريط",
+    "fr": "Match Clear : vider le tas"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Match Clear: 3D Matching Puzzle Game",
+    "ar": "Match Clear: 3D Matching Puzzle Game",
+    "fr": "Match Clear: 3D Matching Puzzle Game"
+   }
+  },
+  {
+   "slug": "only-fun-match-3-puzzle-games",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Only Fun: match 3 in a garden",
+    "ar": "Only Fun: مطابقة ثلاثة في حديقة",
+    "fr": "Only Fun : match 3 au jardin"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Only Fun: Match 3 Puzzle Games",
+    "ar": "Only Fun: Match 3 Puzzle Games",
+    "fr": "Only Fun: Match 3 Puzzle Games"
+   }
+  },
+  {
+   "slug": "solitaire-the-collection",
+   "cat": "action",
+   "label": null,
+   "title": {
+    "en": "Solitaire The Collection: 33 games",
+    "ar": "Solitaire The Collection: 33 لعبة ورق",
+    "fr": "Solitaire The Collection : 33 jeux"
+   },
+   "listed_in": [
+    "action"
+   ],
+   "name": {
+    "en": "Solitaire The Collection: 33 Card Game Variants",
+    "ar": "Solitaire The Collection: 33 Card Game Variants",
+    "fr": "Solitaire The Collection: 33 Card Game Variants"
+   }
+  },
+  {
+   "slug": "spin-the-rings",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Spin the Rings: turn and release",
+    "ar": "Spin the Rings: دوّر وحرّر الحلقة",
+    "fr": "Spin the Rings : tourner et libérer"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Spin the Rings: Puzzle Game",
+    "ar": "Spin the Rings: Puzzle Game",
+    "fr": "Spin the Rings: Puzzle Game"
+   }
+  },
+  {
+   "slug": "tile-valley",
+   "cat": "puzzle",
+   "label": null,
+   "title": {
+    "en": "Tile Valley: match three tiles",
+    "ar": "Tile Valley: مطابقة ثلاث بلاطات",
+    "fr": "Tile Valley : trois tuiles identiques"
+   },
+   "listed_in": [
+    "puzzle"
+   ],
+   "name": {
+    "en": "Tile Valley: Mahjong-Inspired Matching Puzzle",
+    "ar": "Tile Valley: Mahjong-Inspired Matching Puzzle",
+    "fr": "Tile Valley: Mahjong-Inspired Matching Puzzle"
    }
   }
  ]

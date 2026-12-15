@@ -1,0 +1,453 @@
+{
+ "slug": "drive-quest",
+ "name": "Drive Quest: Open-World Driving Adventure",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "racing",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/drive-quest?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/drive-quest-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/drive-quest-240.webp",
+  "120": "/assets/icons/v2/drive-quest-120.webp"
+ },
+ "lede": {
+  "ar": "Drive Quest قيادة في عالم مفتوح: تنقل بين مدن ومناطق مخفية، وتنفّذ تحديات انزلاق واستعراض وسرعة، بـ35 سيارة قابلة للتعديل وخريطة فيها موانئ وطرق سريعة.",
+  "en": "Drive Quest is a driving game in an open world: cross a detailed map of ports, highways and secret areas, take drifting, stunt and speed challenges, and choose between thirty five cars you can customise.",
+  "fr": "Drive Quest est un jeu de conduite en monde ouvert : traversez une carte détaillée de ports, d'autoroutes et de zones secrètes, relevez des défis de drift, de figures et de vitesse, et choisissez parmi trente cinq voitures à personnaliser."
+ },
+ "controls": {
+  "ar": [
+   "WASD أو مفاتيح الأسهم لتوجيه السيارة",
+   "Space فرامل اليد",
+   "C لتغيير موضع الكاميرا"
+  ],
+  "en": [
+   "WASD or the arrow keys steer the car",
+   "Space is the handbrake, which is what starts a drift",
+   "C moves the camera"
+  ],
+  "fr": [
+   "WASD ou les flèches dirigent la voiture",
+   "Espace est le frein à main, et c'est lui qui lance un drift",
+   "C déplace la caméra"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Drive Quest: عالم مفتوح بلا مسار",
+   "description": "قيادة في عالم مفتوح: تنقل بين مدن ومناطق مخفية وتنفّذ تحديات انزلاق واستعراض وسرعة، بـ35 سيارة قابلة للتعديل وخريطة فيها موانئ وطرق."
+  },
+  "en": {
+   "title": "Drive Quest: an open world on three keys",
+   "description": "Open world driving: cross a map of ports and highways, take drift, stunt and speed challenges, and customise one of thirty five cars."
+  },
+  "fr": {
+   "title": "Drive Quest : un monde ouvert sur trois touches",
+   "description": "Conduite en monde ouvert : traversez une carte de ports et d'autoroutes et relevez des défis de drift, de figures et de vitesse, avec trente cinq voitures."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Drive Quest",
+    "p": [
+     "Drive Quest لعبة قيادة في عالم مفتوح: لا مسار واحد ولا سباق واحد، بل خريطة تمشي فيها كما تريد.",
+     "الناشر Tridy Games، والتقييم 4.6 من 1492 تقييمًا، والاتجاه أفقي.",
+     "والوصف يفتح بجملة واحدة: الطريق لك لتستكشفه.",
+     "واللعبة لا تفرض ترتيبًا: يمكن أن تبدأ بتحدٍّ أو برحلة بين مدينتين."
+    ]
+   },
+   {
+    "h2": "بين المدن",
+    "p": [
+     "الخريطة موصوفة بأنها مفصّلة، وفيها موانئ وطرق سريعة ومناطق سرّية.",
+     "والتنقل بين المدن يعني أن الجلسة قد تكون رحلة لا سباقًا: تقود من مكان إلى مكان.",
+     "والمناطق السرّية تعني أن الاكتشاف جزء من اللعب لا مكافأة بعده.",
+     "ومن هنا فالجلسة الأولى غالبًا استكشاف، والثانية تحدٍّ، لأن الخريطة تُفهم قبل أن تُستغل.",
+     "والخريطة المفصّلة تعني طرقًا لا خطًا واحدًا، فمن يقود بلا هدف يجد ما يفعله."
+    ]
+   },
+   {
+    "h2": "ثلاثة أنواع من التحديات",
+    "p": [
+     "الوصف يعدّ الانزلاق والاستعراض واختبارات السرعة.",
+     "وهذه ثلاثة إيقاعات في لعبة واحدة: انزلاق يحتاج تحكمًا، واستعراض يحتاج مكانًا، وسرعة تحتاج خطًا مستقيمًا.",
+     "فمن يملّ نوعًا يجد آخر في الخريطة نفسها.",
+     "وكل نوع منها يطلب سيارة مختلفة، وهذا ما يجعل الخمس والثلاثين رقمًا مهمًا لا زينة."
+    ]
+   },
+   {
+    "h2": "35 سيارة",
+    "p": [
+     "خمس وثلاثون سيارة قابلة للتعديل، وهذا أكبر رقم في هذه الصفحة.",
+     "والتعديل يعني أن السيارة ليست لونًا فقط، بل شيئًا يُبنى على مقاس صاحبه.",
+     "ولا يذكر السجل ما يُعدّل بالتحديد، ولا إن كان التعديل يؤثر على الأداء.",
+     "ومع هذا العدد يصبح الاختيار نفسه قرارًا: سيارة للميناء وأخرى للطريق السريع."
+    ]
+   },
+   {
+    "h2": "الخريطة",
+    "p": [
+     "موانئ وطرق سريعة ومناطق سرّية: ثلاث كلمات تصف تضاريس مختلفة تمامًا.",
+     "فالميناء يحتاج مساحة ضيقة، والطريق السريع يحتاج سرعة، والمنطقة السرّية تحتاج بحثًا.",
+     "ومعنى ذلك أن السيارة التي تصلح لطريق لا تصلح لميناء، وهذا ما يجعل الاختيار مهمًا.",
+     "والمنطقة السرّية تعني أن الخريطة لا تعطيك كل شيء في البداية، بل تُخفي جزءًا.",
+     "ومن هنا فالميناء أضيق ما في الخريطة، والطريق السريع أوسعها."
+    ]
+   },
+   {
+    "h2": "التحكم",
+    "p": [
+     "ثلاثة مفاتيح: الأسهم أو WASD للتوجيه، وSpace لفرامل اليد، وC لتغيير الكاميرا.",
+     "وفرامل اليد هي المفتاح الذي يصنع الانزلاق، فمن دونها لا يوجد استعراض.",
+     "والكاميرا المتغيّرة تفيد في الأماكن الضيقة كالميناء.",
+     "ومن يقود بالأسهم يجد الفرق في موضع اليد لا في الاستجابة."
+    ]
+   },
+   {
+    "h2": "الشاشة الأفقية",
+    "p": [
+     "أفقي، وهو ما تحتاجه سيارة في عالم مفتوح.",
+     "وتعمل على الهاتفين والحاسوب بحسب السجل.",
+     "والتحكم باللمس مذكور في السجل، لكن مفاتيحه التفصيلية على الهاتف غير مذكورة."
+    ]
+   },
+   {
+    "h2": "اللغة",
+    "p": [
+     "الإنجليزية هي اللغة الوحيدة المعلنة.",
+     "والقوائم والتحديات بأسمائها الإنجليزية.",
+     "ولا ذكر للعربية في أي حقل."
+    ]
+   },
+   {
+    "h2": "الشراء",
+    "p": [
+     "حقل المشتريات سلبي: لا شراء داخلي.",
+     "فالسيارات الـ35 تُفتح باللعب لا بالدفع، كما يفهم من الوصف.",
+     "ولا يذكر السجل عملات ولا طريقة كسبها.",
+     "ومن ثمّ فالخريطة كلها مفتوحة من البداية إن استطعت الوصول إليها."
+    ]
+   },
+   {
+    "h2": "السرعة والانزلاق",
+    "p": [
+     "اختبارات السرعة تعني مسافة تُقطع في وقت، والانزلاق يعني سيطرة على زاوية.",
+     "وهما مهارتان متعاكستان: الأولى تحتاج ثباتًا والثانية تحتاج إفلاتًا محسوبًا.",
+     "ومن يتقن الاثنتين يجد في العالم المفتوح مساحة لأي منهما.",
+     "ومن يجرب الانزلاق في طريق سريع يكتشف أنه يحتاج مساحة لا سرعة."
+    ]
+   },
+   {
+    "h2": "نصائح للبداية",
+    "p": [
+     "اختر سيارة هادئة أولًا واعرف أبعادها، فالعالم المفتوح يعاقب من يسرع في مكان ضيق.",
+     "وجرّب فرامل اليد في ساحة فارغة قبل أن تدخل تحدي انزلاق.",
+     "وإذا ضعت، اتبع الطريق السريع حتى تعرف أين أنت.",
+     "ولا تحاول إتمام كل شيء في أول جلسة، فالعالم المفتوح يُلعب على مرات."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "لمن يريد قيادة حرة بلا مؤقّت ولا خصم يطارده.",
+     "ومن يحب أن يجمع سيارات ويعدّلها أكثر من أن يفوز بسباق.",
+     "وليست لمن يريد سباقًا نظاميًا بمراكز وترتيب.",
+     "ومن يريد أن يقود بلا هدف يجد في الخريطة مساحة لذلك أيضًا.",
+     "ومن يريد أن يجمع السيارات قبل أن يتقن القيادة يجد في التعديل بداية سهلة."
+    ]
+   },
+   {
+    "h2": "الحكم السريع",
+    "p": [
+     "عالم مفتوح و35 سيارة وثلاثة أنواع تحديات، بثلاثة مفاتيح وبلا شراء، وبالإنجليزية فقط.",
+     "واللعبة تعطي الحرية أولًا، والتحدي ثانيًا، لا العكس."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Drive Quest is",
+    "p": [
+     "A driving game in an open world: no single track and no single race, but a map you cross as you like.",
+     "The publisher is Tridy Games, the rating sits at 4.6 from 1492 reviews, and the screen is landscape.",
+     "And the description opens with one line, the road is yours to explore.",
+     "The game imposes no order: you can start with a challenge or with a trip between two cities."
+    ]
+   },
+   {
+    "h2": "Between the cities",
+    "p": [
+     "The map is described as detailed, with ports, highways and secret areas.",
+     "Moving between cities means a session can be a journey rather than a race: you drive from one place to another.",
+     "And secret areas mean discovery is part of play, not a reward after it.",
+     "So the first session is usually exploration and the second is a challenge, because the map is understood before it is used.",
+     "A detailed map means roads rather than one line, so someone driving with no goal still finds something to do."
+    ]
+   },
+   {
+    "h2": "Three kinds of challenge",
+    "p": [
+     "The description counts drifting, stunts and speed tests.",
+     "Those are three rhythms in one game: a drift needs control, a stunt needs space, and speed needs a straight line.",
+     "Anyone tired of one kind finds another on the same map.",
+     "And each kind asks for a different car, which is what makes the number thirty five matter rather than decorate."
+    ]
+   },
+   {
+    "h2": "Thirty five cars",
+    "p": [
+     "Thirty five vehicles can be customised, and that is the largest number on this page.",
+     "Customising means the car is not only a colour but something built to its owner's measure.",
+     "With that many, the choice itself becomes a decision: one car for the port and another for the highway.",
+     "And a player who changes cars often learns the map faster, since every vehicle shows a different corner of it."
+    ]
+   },
+   {
+    "h2": "The map in three words",
+    "p": [
+     "Ports, highways and secret areas are three words describing very different ground.",
+     "A port needs tight space, a highway needs speed, and a secret area needs searching.",
+     "That means the car that suits a highway does not suit a port, which is what makes choosing important.",
+     "And a secret area means the map does not give you everything at the start but hides part of it.",
+     "So the port is the narrowest part of the map and the highway the widest."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "Three keys carry the driving: the arrows or WASD steer, Space is the handbrake, and C moves the camera.",
+     "The handbrake is the key that makes a drift, and without it there is no stunt.",
+     "A camera you can move helps in tight places like the port.",
+     "And someone driving with the arrow keys feels the difference in where the hand sits rather than in the response."
+    ]
+   },
+   {
+    "h2": "Screen, languages and purchases",
+    "p": [
+     "The orientation is landscape, which is what a car in an open world needs, and the record lists both phones and a computer.",
+     "English is the only language announced, so the menus and the challenges keep their English names.",
+     "The store field is negative on in-game purchases, so the thirty five cars open through play rather than through payment.",
+     "Every car is reached by driving rather than by paying."
+    ]
+   },
+   {
+    "h2": "Speed against drift",
+    "p": [
+     "Speed tests mean a distance covered in a time, and a drift means control of an angle.",
+     "Those are opposite skills: the first wants stability and the second wants a calculated release.",
+     "Anyone good at both finds room for either in the open world.",
+     "And someone trying a drift on a highway discovers that it needs space rather than speed."
+    ]
+   },
+   {
+    "h2": "Advice for the start",
+    "p": [
+     "Take a calm car first and learn its size, since an open world punishes anyone speeding in a narrow place.",
+     "Try the handbrake in an empty square before entering a drift challenge.",
+     "And if you get lost, follow the highway until you know where you are."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone wanting free driving with no timer and no rival chasing them.",
+     "It also suits a player who would rather collect and customise cars than win a race.",
+     "And it does not suit anyone wanting an organised race with places and a standing."
+    ]
+   },
+   {
+    "h2": "Quick verdict",
+    "p": [
+     "An open world, thirty five cars and three kinds of challenge, with three keys, no purchases and English only.",
+     "The game hands you freedom first and a challenge second, not the other way round."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Drive Quest",
+    "p": [
+     "Un jeu de conduite en monde ouvert : ni piste unique ni course unique, mais une carte que vous traversez comme vous voulez.",
+     "L'éditeur est Tridy Games, la note est de 4.6 sur 1492 avis, et l'écran est en paysage.",
+     "Et la description s'ouvre sur une phrase, la route est à vous pour l'explorer.",
+     "Le jeu n'impose aucun ordre : vous pouvez commencer par un défi ou par un trajet entre deux villes."
+    ]
+   },
+   {
+    "h2": "Entre les villes",
+    "p": [
+     "La carte est décrite comme détaillée, avec des ports, des autoroutes et des zones secrètes.",
+     "Se déplacer entre les villes veut dire qu'une séance peut être un voyage plutôt qu'une course : vous conduisez d'un lieu à un autre.",
+     "Et les zones secrètes veulent dire que la découverte fait partie du jeu et non d'une récompense d'après.",
+     "La première séance est donc souvent l'exploration et la seconde le défi, car la carte se comprend avant de servir.",
+     "Une carte détaillée veut dire des routes plutôt qu'une ligne, donc qui conduit sans but trouve tout de même à faire."
+    ]
+   },
+   {
+    "h2": "Trois sortes de défi",
+    "p": [
+     "La description compte le drift, les figures et les épreuves de vitesse.",
+     "Ce sont trois rythmes dans un seul jeu : un drift demande du contrôle, une figure demande de l'espace, et la vitesse demande une ligne droite.",
+     "Qui se lasse d'une sorte en trouve une autre sur la même carte.",
+     "Et chaque sorte demande une voiture différente, et c'est ce qui rend le nombre trente cinq important plutôt que décoratif."
+    ]
+   },
+   {
+    "h2": "Trente cinq voitures",
+    "p": [
+     "Trente cinq véhicules se personnalisent, et c'est le plus grand chiffre de cette page.",
+     "Personnaliser veut dire que la voiture n'est pas qu'une couleur mais une chose bâtie à la mesure de son propriétaire.",
+     "Avec ce nombre, le choix devient lui même une décision : une voiture pour le port et une autre pour l'autoroute.",
+     "Et qui change souvent de voiture apprend la carte plus vite, car chaque véhicule montre un coin différent."
+    ]
+   },
+   {
+    "h2": "La carte en trois mots",
+    "p": [
+     "Des ports, des autoroutes et des zones secrètes, trois mots qui décrivent des terrains très différents.",
+     "Un port demande un espace étroit, une autoroute demande de la vitesse, et une zone secrète demande une recherche.",
+     "Cela veut dire que la voiture qui convient à l'autoroute ne convient pas au port, et c'est ce qui rend le choix important.",
+     "Et une zone secrète veut dire que la carte ne donne pas tout au départ mais cache une partie.",
+     "Le port est donc la partie la plus étroite de la carte et l'autoroute la plus large."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "Trois touches portent la conduite : les flèches ou WASD pour diriger, espace pour le frein à main, et C pour la caméra.",
+     "Le frein à main est la touche qui fait le drift, et sans lui il n'y a pas de figure.",
+     "Une caméra mobile aide dans les lieux étroits comme le port.",
+     "Et qui conduit aux flèches sent la différence dans la place de la main plutôt que dans la réponse."
+    ]
+   },
+   {
+    "h2": "Écran, langues et achats",
+    "p": [
+     "L'orientation est en paysage, ce dont une voiture en monde ouvert a besoin, et le relevé annonce les deux téléphones et un ordinateur.",
+     "L'anglais est la seule langue annoncée, donc les menus et les défis gardent leurs noms anglais.",
+     "Le champ du magasin est négatif sur les achats intégrés, donc les trente cinq voitures s'ouvrent par le jeu et non par le paiement.",
+     "Chaque voiture s'atteint en conduisant plutôt qu'en payant."
+    ]
+   },
+   {
+    "h2": "La vitesse contre le drift",
+    "p": [
+     "Les épreuves de vitesse veulent dire une distance couverte en un temps, et un drift veut dire le contrôle d'un angle.",
+     "Ce sont des habiletés opposées : la première veut de la stabilité et la seconde un lâcher calculé.",
+     "Qui réussit les deux trouve dans le monde ouvert la place de l'une comme de l'autre.",
+     "Et qui essaie un drift sur une autoroute découvre qu'il faut de l'espace plutôt que de la vitesse."
+    ]
+   },
+   {
+    "h2": "Conseils pour le départ",
+    "p": [
+     "Prenez d'abord une voiture calme et apprenez ses dimensions, car un monde ouvert punit qui accélère dans un lieu étroit."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui veut conduire librement sans chronomètre et sans rival qui le poursuit."
+    ]
+   },
+   {
+    "h2": "Le verdict rapide",
+    "p": [
+     "Un monde ouvert, trente cinq voitures et trois sortes de défi, avec trois touches, sans achats et en anglais seulement.",
+     "Le jeu donne la liberté d'abord et le défi ensuite, et non l'inverse."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كم سيارة في اللعبة؟",
+    "خمس وثلاثون سيارة قابلة للتعديل."
+   ],
+   [
+    "ما أنواع التحديات؟",
+    "الانزلاق والاستعراض واختبارات السرعة."
+   ],
+   [
+    "كيف أوجّه السيارة؟",
+    "بمفاتيح WASD أو الأسهم، وSpace فرامل اليد."
+   ],
+   [
+    "كيف أغيّر الكاميرا؟",
+    "بمفتاح C."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "لا، وليس فيها شراء داخلي."
+   ],
+   [
+    "هل فيها عربية؟",
+    "لا، الإنجليزية هي اللغة الوحيدة في السجل."
+   ]
+  ],
+  "en": [
+   [
+    "How many cars are there?",
+    "Thirty five, and they can be customised."
+   ],
+   [
+    "What kinds of challenge are there?",
+    "Drifting, stunts and speed tests."
+   ],
+   [
+    "How do I steer?",
+    "With WASD or the arrow keys, and Space is the handbrake."
+   ],
+   [
+    "How do I change the camera?",
+    "With C."
+   ],
+   [
+    "Does it have purchases?",
+    "No, there are none."
+   ],
+   [
+    "Is there Arabic?",
+    "No, English is the only language in the record."
+   ]
+  ],
+  "fr": [
+   [
+    "Combien de voitures ?",
+    "Trente cinq, et elles se personnalisent."
+   ],
+   [
+    "Quelles sortes de défi ?",
+    "Le drift, les figures et les épreuves de vitesse."
+   ],
+   [
+    "Comment diriger ?",
+    "Avec WASD ou les flèches, et espace est le frein à main."
+   ],
+   [
+    "Comment changer la caméra ?",
+    "Avec C."
+   ],
+   [
+    "Comporte-t-il des achats ?",
+    "Non, il n'y en a aucun."
+   ],
+   [
+    "Y a-t-il de l'arabe ?",
+    "Non, l'anglais est la seule langue du relevé."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

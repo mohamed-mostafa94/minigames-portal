@@ -1,0 +1,481 @@
+{
+ "slug": "favorite-puzzles",
+ "name": "Favorite Puzzles: Jigsaw Matching Game",
+ "publisher": "Playgama",
+ "source": "playgama",
+ "category": "puzzle",
+ "platform": "Phone and computer",
+ "player_size": [
+  960,
+  540
+ ],
+ "embed": "https://playgama.com/export/game/favorite-puzzles?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+ "og_image": "https://boxgames.online/assets/shots/favorite-puzzles-1-v1.webp",
+ "icon": {
+  "240": "/assets/icons/v2/favorite-puzzles-240.webp",
+  "120": "/assets/icons/v2/favorite-puzzles-120.webp"
+ },
+ "lede": {
+  "ar": "Favorite Puzzles معرض صور تُركَّب قطعًا: من 6 قطع إلى 1200، بتلميح ومثال وشبكة مساعدة، ووضع واقعي تنثر فيه القطع على الساحة. وبالواجهة العربية.",
+  "en": "Favorite Puzzles is a gallery of pictures cut into jigsaw pieces: choose an image and a count from six pieces to twelve hundred, use the hint, the example and the grid, or try the Realistic mode with the pieces scattered.",
+  "fr": "Favorite Puzzles est une galerie d'images découpées en pièces : choisissez une image et un nombre de six à mille deux cents pièces, utilisez l'indice, l'exemple et la grille, ou essayez le mode Realistic."
+ },
+ "controls": {
+  "ar": [
+   "على الحاسوب: المؤشر والزر الأيسر لأخذ القطعة وتحريكها، وعجلة الماوس للتكبير والتمرير",
+   "على الهاتف: الأصابع لتحريك القطع وتكبير الشاشة"
+  ],
+  "en": [
+   "On a computer, the cursor and the left button take a piece and move it, and the wheel zooms and scrolls",
+   "On a phone, fingers move the pieces and scale the screen",
+   "The picture is chosen before the piece count, so the setting comes first"
+  ],
+  "fr": [
+   "Sur ordinateur, le curseur et le bouton gauche prennent une pièce et la déplacent, et la molette zoome et fait défiler",
+   "Sur téléphone, les doigts déplacent les pièces et agrandissent l'écran",
+   "L'image se choisit avant le nombre de pièces, donc le réglage vient en premier"
+  ]
+ },
+ "meta": {
+  "ar": {
+   "title": "Favorite Puzzles: من 6 قطع إلى 1200",
+   "description": "معرض صور تُركَّب قطعًا: اضبط الصعوبة من 6 إلى 1200 قطعة، واستعن بالتلميح والمثال والشبكة، أو العب الوضع الواقعي، وبالواجهة العربية."
+  },
+  "en": {
+   "title": "Favorite Puzzles: six pieces or twelve hundred",
+   "description": "Jigsaw gallery with a count from six pieces to twelve hundred, a hint, an example and a grid, a Realistic mode and an Arabic interface."
+  },
+  "fr": {
+   "title": "Favorite Puzzles : six pièces ou mille deux cents",
+   "description": "Galerie de puzzles de six à mille deux cents pièces, avec indice, image d'exemple, grille, mode Realistic et une interface en arabe."
+  }
+ },
+ "article": {
+  "ar": [
+   {
+    "h2": "ما هي Favorite Puzzles",
+    "p": [
+     "Favorite Puzzles معرض صور على شكل ألغاز تركيب: تختار صورة، وتختار عدد قطعها، وتبدأ.",
+     "الناشر RAD BROTHERS، والتقييم 4.6 من 2007 تقييمات، والاتجاه عمودي.",
+     "والواجهة فيها العربية، وهي من الألعاب القليلة في هذه الدفعة التي تذكر العربية في السجل.",
+     "واللعبة تعرض صورًا لا مستويات، فمن يملّ صورة يختار أخرى."
+    ]
+   },
+   {
+    "h2": "الصعوبة بيدك",
+    "p": [
+     "السجل يعطي مدى واسعًا: من ست قطع إلى ألف ومئتي قطعة للصورة الواحدة.",
+     "وهذا يعني أن الصورة نفسها تُلعب مرتين: مرة سهلة ومرة طويلة.",
+     "ومن هنا فالاختيار قبل البداية أهم من اللعب نفسه، لأن ست قطع وألفًا ومئتي قطعة لعبتان مختلفتان.",
+     "ومن يلعب مع طفل يختار ست قطع، ومن يريد أمسية كاملة يختار مئات."
+    ]
+   },
+   {
+    "h2": "ثلاث مساعدات",
+    "p": [
+     "في اللعبة تلميح، ومثال يُعرض، وشبكة تُظهر مواضع القطع.",
+     "والتلميح يفيد من علق، والمثال يفيد من نسي الصورة، والشبكة تفيد من يريد ترتيبًا قبل أن يبدأ.",
+     "ووجود الثلاثة معًا يعني أن اللعبة تسمح بتخفيف الصعوبة دون تغيير عدد القطع.",
+     "ومن لا يريد مساعدة يتركها مغلقة، فالقرار قراره."
+    ]
+   },
+   {
+    "h2": "الوضع الواقعي",
+    "p": [
+     "الوصف يذكر وضعًا اسمه Realistic، وفيه تكون القطع منثورة على الساحة لا مرصوصة في شريط.",
+     "وهذا يغيّر اللعبة: البحث عن القطعة يصبح جزءًا من اللغز.",
+     "ومن يريد التحدّي الأكبر يجد هنا ما لا يعطيه عدد القطع وحده.",
+     "ومن يجرب الوضع الواقعي مرة يعود إليه، لأن البحث عن القطعة يصبح نصف اللغز."
+    ]
+   },
+   {
+    "h2": "صور لكل ذوق",
+    "p": [
+     "الوصف يقول إن المعرض لا ينتهي، وإن الصور لكل الأذواق وللأطفال والكبار.",
+     "والوصف يذكر أيضًا إمكانية إنشاء لغز من صورة خاصة، وهو ما يفتح الباب لصورة من جهازك.",
+     "وهذا يحوّل اللعبة من معرض جاهز إلى أداة.",
+     "ومن يصنع لغزًا من صورة خاصة يلعب صورة يعرفها، وهذا تغيير في التجربة كلها."
+    ]
+   },
+   {
+    "h2": "التحكم على الحاسوب",
+    "p": [
+     "الزر الأيسر يأخذ القطعة ويحرّكها، وعجلة الماوس تكبّر وتصغّر.",
+     "والعجلة نفسها تمرّر شريط القطع، وهو ما يفيد حين تكون القطع كثيرة.",
+     "فالتحكم كله في يد واحدة على الحاسوب.",
+     "ومن هنا فالماوس هو الأداة الوحيدة على الحاسوب."
+    ]
+   },
+   {
+    "h2": "التحكم على الهاتف",
+    "p": [
+     "الأصابع تحرّك القطع وتكبّر الشاشة، بلا أزرار إضافية.",
+     "وهذا هو التحكم الطبيعي للوح صغير، وفيه تكون الدقة أصعب مع مئات القطع.",
+     "ومن هنا فمن يلعب على الهاتف يبدأ بعدد قطع أقل.",
+     "ومن هنا فالتكبير بإصبعين هو أهم حركة على الهاتف."
+    ]
+   },
+   {
+    "h2": "الشاشة العمودية",
+    "p": [
+     "الاتجاه عمودي، وهو ما يناسب صورة واحدة تملأ الشاشة.",
+     "وتعمل على أندرويد وآي أو إس، ونسختها على الحاسوب مذكورة أيضًا.",
+     "فالقاعدة واحدة على كل شاشة."
+    ]
+   },
+   {
+    "h2": "اللغات",
+    "p": [
+     "الواجهة تدعم العربية بحسب السجل، إلى جانب الإنجليزية والفرنسية والألمانية والإسبانية وغيرها.",
+     "ومعنى ذلك أن القوائم والأزرار يمكن قراءتها بالعربية.",
+     "وهذا نادر في هذه الدفعة، ويستحق الذكر صريحًا."
+    ]
+   },
+   {
+    "h2": "الشراء",
+    "p": [
+     "والسجل يذكر أن في اللعبة شراءً داخليًا.",
+     "دون تفصيل لما يُشترى.",
+     "فنكتب أن الشراء موجود، ولا نصفه بأكثر مما في السجل."
+    ]
+   },
+   {
+    "h2": "الانتشار",
+    "p": [
+     "ألفان وسبعة تقييمات بمعدل 4.6 رقم كبير في هذه الدفعة.",
+     "ومعناه أن اللعبة مرّت على جمهور واسع لا على دائرة صغيرة.",
+     "وهذا ينسجم مع فكرة المعرض الذي لا ينتهي: كل صورة جديدة سبب للعودة.",
+     "ومن هنا فاللعبة تُلعب على مرات لا في جلسة واحدة، وكل جلسة صورة."
+    ]
+   },
+   {
+    "h2": "نصائح للبداية",
+    "p": [
+     "ابدأ بعدد قطع صغير لتتعوّد على التحكم، ثم ارفع العدد في الصورة التالية.",
+     "وإذا علقت، استخدم المثال قبل التلميح، فالمثال يعطيك الصورة كاملة.",
+     "وفي الوضع الواقعي، رتّب القطع في مجموعات لونية قبل أن تحاول وضعها.",
+     "ولا تبدأ بألف قطعة قبل أن تجرب مئة، فالفرق في الوقت كبير."
+    ]
+   },
+   {
+    "h2": "لمن تناسب",
+    "p": [
+     "لمن يحب التركيب الهادئ الذي لا وقت فيه ولا خصم.",
+     "وللعائلات، فالمدى من ست قطع إلى ألف ومئتي قطعة يخدم طفلًا وكبيرًا في اللعبة نفسها.",
+     "ومن يقرأ بالعربية يجد القوائم بلغته.",
+     "ومن يريد أن يشارك طفلًا في لعبة واحدة يجده هنا."
+    ]
+   },
+   {
+    "h2": "خلاصة اللعبة",
+    "p": [
+     "معرض صور بلا نهاية، وصعوبة تختارها بنفسك، وثلاث مساعدات ووضع واقعي، وبواجهة عربية."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h2": "What Favorite Puzzles is",
+    "p": [
+     "A gallery of pictures turned into jigsaw puzzles: you pick an image, pick how many pieces it has, and start.",
+     "The publisher is RAD BROTHERS, the rating sits at 4.6 from 2007 reviews, and the screen is portrait.",
+     "The interface includes Arabic, which few games in this batch offer.",
+     "And the game shows pictures rather than levels, so anyone tired of one image simply takes another."
+    ]
+   },
+   {
+    "h2": "The difficulty is yours",
+    "p": [
+     "The record gives a wide range, from six pieces to twelve hundred for a single picture.",
+     "So the same image can be played twice, once easily and once over a long evening.",
+     "The choice before starting therefore matters more than the playing, since six pieces and twelve hundred are two different games.",
+     "Anyone playing with a child takes six, and anyone wanting a whole evening takes hundreds."
+    ]
+   },
+   {
+    "h2": "Three aids",
+    "p": [
+     "The game carries a hint, an example of the picture, and a grid showing where pieces belong.",
+     "The hint serves anyone stuck, the example serves anyone who has lost sight of the image, and the grid serves anyone wanting order before starting.",
+     "Having all three means the difficulty can be softened without changing the piece count.",
+     "And anyone who wants no help leaves them closed, since the choice is theirs."
+    ]
+   },
+   {
+    "h2": "The Realistic mode",
+    "p": [
+     "The description names a Realistic mode, where the pieces lie scattered across the field instead of being lined up in a strip.",
+     "That changes the game, because finding a piece becomes part of the puzzle.",
+     "Anyone wanting the harder test finds here what the piece count alone does not give.",
+     "And a player who tries the Realistic mode once tends to return to it, since the search becomes half of the work."
+    ]
+   },
+   {
+    "h2": "Pictures for every taste",
+    "p": [
+     "The description says the gallery does not end, and that the pictures suit every taste, children and adults alike.",
+     "It also mentions building a puzzle from your own picture, which opens the door to an image from your own device.",
+     "That turns the game from a ready gallery into a tool.",
+     "And anyone building a puzzle from a private picture plays an image they know, which changes the whole experience."
+    ]
+   },
+   {
+    "h2": "The controls on a computer",
+    "p": [
+     "The left button takes a piece and moves it, and the mouse wheel zooms in and out.",
+     "The same wheel scrolls the feed of pieces, which helps when there are many.",
+     "So the whole control sits in one hand on a computer.",
+     "And the mouse is the only tool there."
+    ]
+   },
+   {
+    "h2": "The controls on a phone",
+    "p": [
+     "Fingers move the pieces and scale the screen, with no extra buttons.",
+     "That is the natural control for a small panel, and precision is harder there once the pieces run into hundreds.",
+     "So a player on a phone starts with a smaller count.",
+     "And the two finger zoom is the most important gesture on a phone."
+    ]
+   },
+   {
+    "h2": "Screen and languages",
+    "p": [
+     "The orientation is portrait, which suits one picture filling the screen.",
+     "It runs on Android and iOS, and a computer version is listed too, so the rule is the same on every screen.",
+     "Arabic is supported in the interface alongside English, French, German, Spanish and others, so the menus and buttons can be read in Arabic.",
+     "That is rare in this batch and worth stating plainly."
+    ]
+   },
+   {
+    "h2": "Purchases",
+    "p": [
+     "The record states that the game has in-game purchases.",
+     "So the gallery is free to open and the purchases sit on top of it."
+    ]
+   },
+   {
+    "h2": "How far it has travelled",
+    "p": [
+     "Two thousand and seven reviews at 4.6 is a large figure in this batch.",
+     "It means the game has passed through a wide audience rather than a small circle.",
+     "That fits the idea of a gallery without an end, where every new picture is a reason to come back.",
+     "And the game is played over many sittings rather than in one, with a picture per sitting."
+    ]
+   },
+   {
+    "h2": "Advice for the start",
+    "p": [
+     "Begin with a small count to get used to the controls, then raise it on the next picture.",
+     "If you are stuck, use the example before the hint, since the example gives you the whole image."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who likes quiet assembling with no clock and no opponent."
+    ]
+   },
+   {
+    "h2": "Final word",
+    "p": [
+     "A gallery without an end, a difficulty you set yourself, three aids and a Realistic mode, with an Arabic interface.",
+     "Every sitting is one picture, and the piece count decides how long the evening runs."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est Favorite Puzzles",
+    "p": [
+     "Une galerie d'images transformées en puzzles : vous choisissez une image, vous choisissez son nombre de pièces, et vous commencez.",
+     "L'éditeur est RAD BROTHERS, la note est de 4.6 sur 2007 avis, et l'écran est en portrait.",
+     "L'interface comprend l'arabe, ce que peu de jeux de cette fournée proposent.",
+     "Et le jeu montre des images plutôt que des niveaux, donc qui se lasse d'une image en prend une autre."
+    ]
+   },
+   {
+    "h2": "La difficulté est la vôtre",
+    "p": [
+     "Le relevé donne une plage large, de six pièces à mille deux cents pour une seule image.",
+     "La même image se joue donc deux fois, une fois facilement et une fois sur une longue soirée.",
+     "Le choix avant de commencer compte donc plus que le jeu lui même, car six pièces et mille deux cents sont deux jeux différents.",
+     "Qui joue avec un enfant prend six, et qui veut une soirée entière prend des centaines."
+    ]
+   },
+   {
+    "h2": "Trois aides",
+    "p": [
+     "Le jeu comporte un indice, un exemple de l'image, et une grille qui montre la place des pièces.",
+     "L'indice sert à qui bloque, l'exemple à qui a perdu de vue l'image, et la grille à qui veut de l'ordre avant de commencer.",
+     "Les trois ensemble veulent dire que la difficulté s'allège sans changer le nombre de pièces.",
+     "Et qui ne veut aucune aide les laisse fermées, car le choix lui appartient."
+    ]
+   },
+   {
+    "h2": "Le mode Realistic",
+    "p": [
+     "La description nomme un mode Realistic, où les pièces sont éparpillées sur le terrain au lieu d'être rangées en bande.",
+     "Cela change le jeu, car chercher une pièce devient une part du puzzle.",
+     "Qui veut l'épreuve la plus dure trouve ici ce que le nombre de pièces ne donne pas seul.",
+     "Et qui essaie le mode Realistic une fois y revient, car la recherche devient la moitié du travail."
+    ]
+   },
+   {
+    "h2": "Des images pour tous les goûts",
+    "p": [
+     "La description dit que la galerie ne finit pas, et que les images conviennent à tous les goûts, aux enfants comme aux adultes.",
+     "Elle mentionne aussi la création d'un puzzle à partir de votre propre image, ce qui ouvre la porte à une photo de votre appareil.",
+     "Cela transforme le jeu d'une galerie prête en un outil.",
+     "Et qui compose un puzzle avec une image privée joue une image qu'il connaît, ce qui change toute l'expérience."
+    ]
+   },
+   {
+    "h2": "Les commandes sur ordinateur",
+    "p": [
+     "Le bouton gauche prend une pièce et la déplace, et la molette zoome et dézoome.",
+     "La même molette fait défiler la bande des pièces, ce qui aide quand elles sont nombreuses.",
+     "Toute la commande tient donc dans une seule main sur ordinateur.",
+     "Et la souris est le seul outil dans cette version."
+    ]
+   },
+   {
+    "h2": "Les commandes sur téléphone",
+    "p": [
+     "Les doigts déplacent les pièces et agrandissent l'écran, sans bouton supplémentaire.",
+     "C'est la commande naturelle d'un petit panneau, et la précision y est plus difficile dès que les pièces se comptent en centaines.",
+     "Qui joue sur téléphone commence donc avec un nombre plus petit.",
+     "Et le zoom à deux doigts est le geste le plus important sur téléphone."
+    ]
+   },
+   {
+    "h2": "Écran et langues",
+    "p": [
+     "L'orientation est en portrait, ce qui convient à une image qui remplit l'écran.",
+     "Il tourne sur Android et iOS, et une version pour ordinateur est aussi annoncée, donc la règle est la même sur chaque écran.",
+     "L'arabe est pris en charge dans l'interface avec l'anglais, le français, l'allemand, l'espagnol et d'autres, donc les menus et les boutons se lisent en arabe.",
+     "C'est rare dans cette fournée et cela mérite d'être dit clairement."
+    ]
+   },
+   {
+    "h2": "Les achats",
+    "p": [
+     "Le relevé indique que le jeu comporte des achats intégrés.",
+     "La galerie s'ouvre donc gratuitement et les achats se posent par dessus."
+    ]
+   },
+   {
+    "h2": "Sa portée",
+    "p": [
+     "Deux mille sept avis à 4.6 est un chiffre élevé dans cette fournée.",
+     "Cela veut dire que le jeu est passé devant un large public et non devant un petit cercle.",
+     "Cela s'accorde avec l'idée d'une galerie sans fin, où chaque image nouvelle est une raison de revenir.",
+     "Et le jeu se joue sur plusieurs séances plutôt qu'en une, avec une image par séance."
+    ]
+   },
+   {
+    "h2": "Conseils pour le départ",
+    "p": [
+     "Commencez par un petit nombre pour vous habituer aux commandes, puis augmentez le compte sur l'image suivante."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui aime assembler tranquillement sans horloge et sans adversaire."
+    ]
+   },
+   {
+    "h2": "Le mot final",
+    "p": [
+     "Une galerie sans fin, une difficulté que vous fixez, trois aides et un mode Realistic, avec une interface arabe.",
+     "Chaque séance est une image, et le nombre de pièces décide de la longueur de la soirée."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "ar": [
+   [
+    "كم قطعة في اللغز؟",
+    "من 6 قطع إلى 1200 قطعة، بحسب ما تختار."
+   ],
+   [
+    "هل هناك تلميح؟",
+    "نعم، تلميح ومثال وشبكة مساعدة."
+   ],
+   [
+    "ما الوضع الواقعي؟",
+    "وضع تكون فيه القطع منثورة على الساحة بدل ترتيبها في شريط."
+   ],
+   [
+    "هل أستطيع استخدام صورة خاصة؟",
+    "الوصف يذكر إنشاء لغز من صورة خاصة."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "نعم، والعربية بين لغات اللعبة."
+   ],
+   [
+    "هل فيها مشتريات؟",
+    "نعم، اللعبة فيها مشتريات داخلية."
+   ]
+  ],
+  "en": [
+   [
+    "How many pieces can a puzzle have?",
+    "From six to twelve hundred, as you choose."
+   ],
+   [
+    "Is there a hint?",
+    "Yes, a hint, an example picture and a grid."
+   ],
+   [
+    "What is the Realistic mode?",
+    "A mode where the pieces lie scattered on the field instead of a strip."
+   ],
+   [
+    "Can I use my own picture?",
+    "The description mentions building a puzzle from your own image."
+   ],
+   [
+    "Is the interface in Arabic?",
+    "Yes, Arabic is among the languages."
+   ],
+   [
+    "Does it have purchases?",
+    "Yes, the game has in-game purchases."
+   ]
+  ],
+  "fr": [
+   [
+    "Combien de pièces ?",
+    "De six à mille deux cents, selon votre choix."
+   ],
+   [
+    "Y a-t-il un indice ?",
+    "Oui, un indice, une image d'exemple et une grille."
+   ],
+   [
+    "Qu'est-ce que le mode Realistic ?",
+    "Un mode où les pièces sont éparpillées sur le terrain au lieu d'une bande."
+   ],
+   [
+    "Puis-je utiliser ma propre image ?",
+    "La description mentionne la création d'un puzzle à partir de votre image."
+   ],
+   [
+    "L'interface est elle en arabe ?",
+    "Oui, l'arabe figure parmi les langues."
+   ],
+   [
+    "Comporte-t-il des achats ?",
+    "Oui, le jeu comporte des achats intégrés."
+   ]
+  ]
+ },
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}

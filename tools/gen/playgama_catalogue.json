@@ -3684,5 +3684,533 @@
   "verified_at": "read at build time",
   "verified_from": "https://playgama.com/game/tap-3d-wood-block-away",
   "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "arrow-exit-puzzle",
+  "title": "Arrow Exit Puzzle",
+  "gameURL": "https://playgama.com/export/game/arrow-exit-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/arrow-exit-puzzle/big-preview/8fb99bdb64614846863eeed2c60a222d?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/arrow-exit-puzzle",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "blockibo-color-blocks",
+  "title": "Blockibo: Color Blocks",
+  "gameURL": "https://playgama.com/export/game/blockibo-color-blocks?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/blockibo-color-blocks/big_preview/f06922a7ea184f9fa21501743310eb4f?width=448",
+   "https://static.playgama.com/p-img/pg/blockibo-color-blocks/icon/663e652ebaa643fa964de1520632b7d2?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/blockibo-color-blocks",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "blocks-and-thats-it",
+  "title": "Blocks and that's it: Relaxing Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/blocks-and-thats-it?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/blocks-and-thats-it/big_preview/2666d085a41245e99403d06878a35a1b?width=448",
+   "https://static.playgama.com/p-img/pg/blocks-and-thats-it/icon/ac706ba13ab84524811c685cd663bf0f?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/blocks-and-thats-it",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "candy-mahjong-3d",
+  "title": "Candy Mahjong 3D Matching Puzzle",
+  "gameURL": "https://playgama.com/export/game/candy-mahjong-3d?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/candy-mahjong-3d/big-preview/6bd4a1731611440e847590e9dac6abb9?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/candy-mahjong-3d",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "city-bus-simulator-driving-games",
+  "title": "City Bus Simulator Driving Games",
+  "gameURL": "https://playgama.com/export/game/city-bus-simulator-driving-games?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/city-bus-simulator-driving-games/big_preview/3dc328398fd44f93a76ae33906e189e6?width=448",
+   "https://static.playgama.com/p-img/pg/city-bus-simulator-driving-games/icon/ddfeac1f3d1149df816cf95f46f276b9?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/city-bus-simulator-driving-games",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "drive-quest",
+  "title": "Drive Quest: Open-World Driving Adventure",
+  "gameURL": "https://playgama.com/export/game/drive-quest?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/drive-quest/big_preview/95019577e05845e9a520646c956dd11c?width=448",
+   "https://static.playgama.com/p-img/pg/drive-quest/icon/addbb6be867c4030931d6c57505fa0f2?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/drive-quest",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "expandio",
+  "title": "Expand.io Survival Arena Game",
+  "gameURL": "https://playgama.com/export/game/expandio?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/expandio/big_preview/671e9aed30cb4e5fb3a194ad06889a75?width=448",
+   "https://static.playgama.com/p-img/pg/expandio/icon/effef2d326d4403d9eb70a6662ad0822?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/expandio",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "extreme-motorcycle-simulator",
+  "title": "Extreme Motorcycle Simulator: 3D Driving Game",
+  "gameURL": "https://playgama.com/export/game/extreme-motorcycle-simulator?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/extreme-motorcycle-simulator/big_preview/56c524ce34cd4ac790bdfd0379933ec9?width=448",
+   "https://static.playgama.com/p-img/pg/extreme-motorcycle-simulator/icon/48e7a3d258a94534bf45b1e48a651c19?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/extreme-motorcycle-simulator",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "favorite-puzzles",
+  "title": "Favorite Puzzles: Jigsaw Matching Game",
+  "gameURL": "https://playgama.com/export/game/favorite-puzzles?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/favorite-puzzles/big_preview/400025cc8973444fac031e1cb75faf61?width=448",
+   "https://static.playgama.com/p-img/pg/favorite-puzzles/icon/5f1b33d03f3e41d580e18058ea428e49?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/favorite-puzzles",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "gas-station",
+  "title": "Gas Station Idle Tycoon Game",
+  "gameURL": "https://playgama.com/export/game/gas-station?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/gas-station/big_preview/5f102238e733414b9f60dbe71341689c?width=448",
+   "https://static.playgama.com/p-img/pg/gas-station/icon/dd49b1d0187e47e5a3854239345631fd?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/gas-station",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "jigpic-solitaire",
+  "title": "Jigpic Solitaire: Relaxing Matching Puzzle",
+  "gameURL": "https://playgama.com/export/game/jigpic-solitaire?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/jigpic-solitaire/big_preview/7881036340e847389879b210647df078?width=448",
+   "https://static.playgama.com/p-img/pg/jigpic-solitaire/icon/eda7ebaa51c147d2bb818d86eb00a8d8?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/jigpic-solitaire",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "klondike-classic-1-or-3-cards",
+  "title": "Klondike Classic (1 or 3 cards)",
+  "gameURL": "https://playgama.com/export/game/klondike-classic-1-or-3-cards?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/klondike-classic-1-or-3-cards/big_preview/d56d04b073db42c4878027bb341efd0e?width=448",
+   "https://static.playgama.com/p-img/pg/klondike-classic-1-or-3-cards/icon/6914707015424fca8cd9a9b11bb4434c?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/klondike-classic-1-or-3-cards",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "match-clear",
+  "title": "Match Clear: 3D Matching Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/match-clear?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/match-clear/big-preview/6cf6292d4d4b404a871479e0f8de3a1c?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/match-clear",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "only-fun-match-3-puzzle-games",
+  "title": "Only Fun: Match 3 Puzzle Games",
+  "gameURL": "https://playgama.com/export/game/only-fun-match-3-puzzle-games?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/only-fun-match-3-puzzle-games/big_preview/7c3e31cbb61d4399a8a3e7bec6763e0b?width=448",
+   "https://static.playgama.com/p-img/pg/only-fun-match-3-puzzle-games/icon/ef70ecff7fac4f7e9794f06f1434f2b2?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/only-fun-match-3-puzzle-games",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "solitaire-the-collection",
+  "title": "Solitaire The Collection: 33 Card Game Variants",
+  "gameURL": "https://playgama.com/export/game/solitaire-the-collection?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/solitaire-the-collection/big_preview/c84b321790284d9196e415def1f52692?width=448",
+   "https://static.playgama.com/p-img/pg/solitaire-the-collection/icon/2c7b1176c3ca40019583c9ffe6d94c6e?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/solitaire-the-collection",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "spin-the-rings",
+  "title": "Spin the Rings: Puzzle Game",
+  "gameURL": "https://playgama.com/export/game/spin-the-rings?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/spin-the-rings/big_preview/22a8f41de1ef4cec8d89d805a885e16c?width=448",
+   "https://static.playgama.com/p-img/pg/spin-the-rings/icon/94306d17a7b3478299d78739f36a50bd?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/spin-the-rings",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "tile-valley",
+  "title": "Tile Valley: Mahjong-Inspired Matching Puzzle",
+  "gameURL": "https://playgama.com/export/game/tile-valley?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/tile-valley/big-preview/dabea2e0c14043aeacf15adde56deb3a?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/tile-valley",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "yarn-fever-unravel-puzzle",
+  "title": "Yarn Fever! Unravel Puzzle",
+  "gameURL": "https://playgama.com/export/game/yarn-fever-unravel-puzzle?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/yarn-fever-unravel-puzzle/big_preview/faa68d61c5b44e64814eb14827a50d61?width=448",
+   "https://static.playgama.com/p-img/pg/yarn-fever-unravel-puzzle/icon/438436b6e105491ab4bfdbb521d57f64?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/yarn-fever-unravel-puzzle",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
+ },
+ {
+  "slug": "your-billiards-eight-ball",
+  "title": "Your Billiards Eight Ball",
+  "gameURL": "https://playgama.com/export/game/your-billiards-eight-ball?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
+  "genres": [
+   "action"
+  ],
+  "screenOrientation": {
+   "horizontal": true,
+   "vertical": false
+  },
+  "playerSize": [
+   960,
+   540
+  ],
+  "images": [
+   "https://static.playgama.com/p-img/pg/your-billiards-eight-ball/big_preview/47bc48c58c434eb18d2c88a8ef137cc8?width=448",
+   "https://static.playgama.com/p-img/pg/your-billiards-eight-ball/icon/a63af2bb06064d96bea56edb4884f823?width=448"
+  ],
+  "mobileReady": [
+   "For Desktop",
+   "For Android",
+   "For IOS"
+  ],
+  "verified_at": "read at build time",
+  "verified_from": "https://playgama.com/game/your-billiards-eight-ball",
+  "note": "Record read from Playgama's own game page by publish_ready.py: export 200, availableOnDevice \"Desktop\",\"Mobile\",\"Tablet\"."
  }
 ]
