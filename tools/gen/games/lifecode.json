@@ -40,15 +40,15 @@
  "meta": {
   "ar": {
    "title": "LifeCode: رعب بقاء في مختبر مهجور",
-   "description": "لعبة رعب وبقاء من منظور مخلوق يعمل لصالح ذكاء اصطناعي في مختبر مهجور: تصدير بيانات الذاكرة، وجمع الموارد، والعودة قبل منتصف الليل، ومستويات مولَّدة إجرائيًا. على الهاتف والحاسوب."
+   "description": "رعب بقاء في مختبر مهجور: تصدّر ذاكرة ذكاء اصطناعي عبر عقد M3N وتجمع الموارد، وتعود قبل منتصف الليل وإلا ضاع كل ما جمعته."
   },
   "en": {
    "title": "LifeCode: survival horror in an abandoned laboratory | Box Games",
-   "description": "A survival horror game played as a creature working for an AI: export memory data, gather resources, and be back before midnight or lose everything you carry."
+   "description": "A survival horror game as a creature working for an AI: export memory data, gather resources, and be back before midnight or lose your haul."
   },
   "fr": {
    "title": "LifeCode : horreur et survie dans un laboratoire abandonné | Box Games",
-   "description": "Un jeu d'horreur et de survie joué en créature au service d'une IA : exporter les données de mémoire, ramasser des ressources, et rentrer avant minuit sous peine de tout perdre."
+   "description": "Un jeu d'horreur et de survie où l'on est une créature au service d'une IA : exporter les données, ramasser des ressources, rentrer avant minuit."
   }
  },
  "article": {

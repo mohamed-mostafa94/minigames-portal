@@ -3,7 +3,7 @@
  "name": "+1 Zombie Survival",
  "publisher": "Playgama",
  "source": "playgama",
- "category": "Action",
+ "category": "action",
  "platform": "Phone and computer",
  "player_size": [
   960,
@@ -40,15 +40,15 @@
  "meta": {
   "ar": {
    "title": "‎+1 Zombie Survival: قوتك تزيد كل ثانية في 5 بلدات",
-   "description": "لعبة تصويب من منظور الشخص الأول بزومبي مكعّبين: قوة +1 كل ثانية، و10 ليال في كل واحدة من 5 بلدات، وتحصين الغرف والأفخاخ والسيارات. تدعم العربية وتُفتح في المتصفح."
+   "description": "تصويب بزومبي مكعّبين: قوة +1 كل ثانية، و10 ليال في كل واحدة من 5 بلدات، و11 سلاحًا حتى مدفع ثقب أسود، وإعادة ولادة بمضاعفات دائمة."
   },
   "en": {
    "title": "+1 Zombie Survival: one more point of power every second | Box Games",
-   "description": "A blocky first person zombie shooter: your power rises by one every second, and you survive ten nights in each of five towns. Cars, traps, doors and eleven weapons."
+   "description": "A blocky first person zombie shooter: power rises every second, and you hold ten nights in each of five towns with cars, traps and eleven weapons."
   },
   "fr": {
    "title": "+1 Zombie Survival : un point de puissance de plus chaque seconde | Box Games",
-   "description": "Un jeu de tir à la première personne en blocs : la puissance monte d'un point chaque seconde, et il faut survivre à dix nuits dans chacune des cinq villes. Voitures, pièges, portes et onze armes."
+   "description": "Un jeu de tir zombie à la première personne en blocs : la puissance monte chaque seconde, dix nuits à tenir dans cinq villes, voitures et onze armes."
   }
  },
  "article": {

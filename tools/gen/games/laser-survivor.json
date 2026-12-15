@@ -40,15 +40,15 @@
  "meta": {
   "ar": {
    "title": "Laser Survivor: بقاء سايبربانك بأسلوب roguelike",
-   "description": "لعبة بقاء وأكشن بأسلوب roguelike: خمسة أبطال، وخمس خرائط، و10 أسلحة و10 قدرات سلبية، وجولات مولَّدة عشوائيًا، ورسوم بكسل وموسيقى chiptune. تعمل على الهاتف والحاسوب."
+   "description": "بقاء وأكشن roguelike: خمسة أبطال بقدرات مختلفة، وخمس خرائط، و10 أسلحة نشطة و10 قدرات سلبية، وجولات عشوائية، ورسم بكسل وموسيقى chiptune."
   },
   "en": {
    "title": "Laser Survivor: a cyberpunk roguelike with five heroes | Box Games",
-   "description": "A roguelike survival action game: five heroes with different abilities, five maps, ten active weapons and ten passive abilities, runs generated at random, pixel art and chiptune."
+   "description": "A roguelike survival action game: five heroes, five maps, ten active weapons and ten passive abilities, random runs, pixel art and chiptune."
   },
   "fr": {
    "title": "Laser Survivor : un roguelike cyberpunk à cinq héros | Box Games",
-   "description": "Un jeu d'action et de survie roguelike : cinq héros aux capacités différentes, cinq cartes, dix armes actives et dix capacités passives, des parties générées au hasard, pixel art et chiptune."
+   "description": "Un jeu d'action roguelike : cinq héros, cinq cartes, dix armes actives et dix capacités passives, parties générées au hasard, pixel art et chiptune."
   }
  },
  "article": {

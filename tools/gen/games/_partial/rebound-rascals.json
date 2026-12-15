@@ -43,15 +43,15 @@
  "meta": {
   "ar": {
    "title": "Rebound Rascals: كل تسديدة ترتد وتُحدث ضررًا",
-   "description": "لعبة roguelite كرات مرتدة: لوحة مسامير وكل مسمار يزيد الضرر، ومسامير ذهبية وقنابل ومخلوق يرد الكرة، و12 كرة و24 قطعة و17 مخلوقًا في ثلاثة فصول. على الهاتف والحاسوب."
+   "description": "roguelite كرات مرتدة: لوحة مسامير كل مسمار يزيد الضرر، و12 كرة و24 قطعة و17 مخلوقًا في ثلاثة فصول، وأبواب للطريق بين معركة ومتجر وكنز، وتحدٍّ يومي."
   },
   "en": {
    "title": "Rebound Rascals: every shot bounces and builds damage | Box Games",
-   "description": "A marble roguelite: a peg board where every peg adds damage, a gold peg for a critical shot, red bombs and a creature that returns your marble. 12 marbles, 24 trinkets, 17 creatures."
+   "description": "A marble roguelite: every peg on the board adds damage, a gold peg gives a critical, red bombs and a creature that returns your marble. 12 marbles."
   },
   "fr": {
    "title": "Rebound Rascals : chaque tir rebondit et gagne en dégâts | Box Games",
-   "description": "Un roguelite de billes : une planche où chaque picot ajoute des dégâts, un picot doré pour un tir critique, des bombes rouges et une créature qui renvoie la bille. 12 billes, 24 pièces, 17 créatures."
+   "description": "Un roguelite de billes : chaque picot ajoute des dégâts, un picot doré donne un critique, bombes rouges et créature qui renvoie la bille. 12 billes."
   }
  },
  "article": {

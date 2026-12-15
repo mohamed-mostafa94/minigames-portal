@@ -3,7 +3,7 @@
  "name": "Crown Guard",
  "publisher": "Playgama",
  "source": "playgama",
- "category": "Action",
+ "category": "action",
  "platform": "Phone and computer",
  "player_size": [
   540,
@@ -48,7 +48,7 @@
   },
   "fr": {
    "title": "Crown Guard : un roi, un château et 100 cartes de tower defense | Box Games",
-   "description": "Un jeu d'action et de tower defense : ramassez l'or, bâtissez des tours, recrutez des chevaliers et tenez cinq vagues pour ouvrir la carte suivante. 100 cartes, 10 biomes, 22 langues."
+   "description": "Un jeu d'action et de tower defense : ramasser l'or, bâtir des tours, recruter des chevaliers et tenir cinq vagues. 100 cartes, 10 biomes."
   }
  },
  "article": {

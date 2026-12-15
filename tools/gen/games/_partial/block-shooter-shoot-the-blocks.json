@@ -3,7 +3,7 @@
  "name": "Shoot The Blocks",
  "publisher": "Playgama",
  "source": "playgama",
- "category": "Action",
+ "category": "action",
  "platform": "Phone and computer",
  "player_size": [
   960,
@@ -40,15 +40,15 @@
  "meta": {
   "ar": {
    "title": "Shoot The Blocks: حوّل جزيرة المكعبات إلى أنقاض",
-   "description": "لعبة تحطيم ثلاثية الأبعاد: فجّر البيوت والأشجار والأبراج مكعبًا بعد مكعب، وأشعل الديناميت والبرق لسلسلة انفجارات، واصرف العملات على أسلحة وترقيات. تدعم العربية وتُفتح في المتصفح."
+   "description": "تحطيم ثلاثية الأبعاد: فجّر مكعبات الجزيرة بيتًا بعد بيت، وأشعل الديناميت لسلسلة انفجارات، وطوّر أسلحتك بالعملات، وسلاح يطلق وحده عند المستوى العاشر."
   },
   "en": {
    "title": "Shoot The Blocks: rubble, chain reactions and limited ammo | Box Games",
-   "description": "A casual 3D destruction shooter: blast houses, forests and towers block by block, set off dynamite and lightning blocks, and spend coins on guns that level up."
+   "description": "A casual 3D destruction shooter: blast houses, forests and towers block by block, set off dynamite, and buy guns that level up with coins."
   },
   "fr": {
    "title": "Shoot The Blocks : gravats, réactions en chaîne et munitions comptées | Box Games",
-   "description": "Un jeu de destruction 3D décontracté : détruire maisons, forêts et tours bloc par bloc, déclencher dynamite et blocs d'éclair, et dépenser ses pièces en armes qui montent en niveau."
+   "description": "Un jeu de destruction 3D : démolir maisons, forêts et tours bloc par bloc, déclencher dynamite et blocs d'éclair, et acheter des armes évolutives."
   }
  },
  "article": {

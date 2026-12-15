@@ -3,7 +3,7 @@
  "name": "Emberwing: Skies of the Undead",
  "publisher": "Playgama",
  "source": "playgama",
- "category": "Action",
+ "category": "action",
  "platform": "Phone and computer",
  "player_size": [
   960,
@@ -40,15 +40,15 @@
  "meta": {
   "ar": {
    "title": "Emberwing: تحليق على تنّين لاستعادة خمس سماوات",
-   "description": "لعبة قتال على ظهر تنّين عنصري: أربعة تنانين، وأبراج تحرقها، وخمسة زعماء في حملة ثلاثية الأبعاد، وأطوار Skyfall وContracts وBoss Rush. تدعم العربية وتُفتح في المتصفح."
+   "description": "قتال على ظهر تنّين عنصري: أربعة تنانين، وأبراج تحرقها، وخمسة زعماء في حملة ثلاثية الأبعاد، وأربعة أطوار منفصلة، وتكتسب حركات وأثرية ومظاهر."
   },
   "en": {
    "title": "Emberwing: four dragons, five skies and five bosses | Box Games",
-   "description": "A 3D dragon shooter: pick one of four dragons, burn the necro spires and the hordes, and face five bosses across a campaign, then Skyfall, Contracts and Boss Rush."
+   "description": "A 3D dragon shooter: pick one of four dragons, burn the necro spires and hordes, face five bosses, then Skyfall, Contracts and Boss Rush."
   },
   "fr": {
    "title": "Emberwing : quatre dragons, cinq ciels et cinq boss | Box Games",
-   "description": "Un jeu de tir 3D sur dragon : choisissez l'un des quatre dragons, brûlez les flèches nécrotiques et les hordes, et affrontez cinq boss, puis Skyfall, Contracts et Boss Rush."
+   "description": "Un jeu de tir 3D sur dragon : quatre dragons, flèches nécrotiques et hordes à brûler, cinq boss, puis Skyfall, Contracts et Boss Rush."
   }
  },
  "article": {

@@ -3,7 +3,7 @@
  "name": "Space Worm",
  "publisher": "Playgama",
  "source": "playgama",
- "category": "Arcade",
+ "category": "arcade",
  "platform": "Phone and computer",
  "player_size": [
   960,
@@ -45,11 +45,11 @@
   },
   "en": {
    "title": "Space Worm: a worm made of turrets, four arenas and bosses | Box Games",
-   "description": "An arcade survivor: the worm moves itself, you turn it and aim, and each level adds turrets and modules. Four space arenas with bosses, relics, and Soul Shards for permanent upgrades."
+   "description": "An arcade survivor: the worm moves itself, you turn it and aim, and each level adds turrets and modules. Four arenas with bosses and relics."
   },
   "fr": {
    "title": "Space Worm : un ver fait de tourelles, quatre arènes et des boss | Box Games",
-   "description": "Un jeu de survie d'arcade : le ver avance seul, on le fait tourner et on vise, et chaque niveau ajoute des tourelles et des modules. Quatre arènes spatiales avec boss, des reliques et des Éclats d'âme pour progresser."
+   "description": "Un jeu de survie d'arcade : le ver avance seul, on le fait tourner et on vise, chaque niveau ajoute tourelles et modules. Quatre arènes, des boss."
   }
  },
  "article": {
