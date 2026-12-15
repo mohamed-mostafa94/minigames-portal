@@ -1,0 +1,274 @@
+{
+ "slug": "fragen",
+ "name": "FRAGEN",
+ "publisher": "Playgama",
+ "category": "Shooting",
+ "platform": "Phone and computer",
+ "lede": {
+  "en": "FRAGEN is a cross platform first person shooter with twenty guns, eight game modes for solo and team play, and several maps that fans of multiplayer shooters will recognise.",
+  "fr": "FRAGEN est un jeu de tir à la première personne multiplateforme avec vingt armes, huit modes de jeu en solo et en équipe, et plusieurs cartes que les amateurs de jeux de tir reconnaîtront."
+ },
+ "controls": {
+  "en": [
+   "WASD walks, Space jumps, C squats and R reloads",
+   "1 is the primary weapon and 2 the secondary, the left button aims and the right one shoots",
+   "G brings out the grenade gun, and Escape or Tab opens the menu"
+  ],
+  "fr": [
+   "WASD marche, espace saute, C s'accroupit et R recharge",
+   "1 est l'arme principale et 2 la secondaire, le bouton gauche vise et le droit tire",
+   "G sort le lance-grenades, et Échap ou Tab ouvre le menu"
+  ]
+ },
+ "meta": {
+  "en": {
+   "title": "FRAGEN: twenty guns, eight modes",
+   "description": "Cross platform FPS with twenty guns, eight modes and several maps: duel, gun race, deathmatch and more, in twelve languages."
+  },
+  "fr": {
+   "title": "FRAGEN : vingt armes, huit modes",
+   "description": "FPS multiplateforme avec vingt armes, huit modes et plusieurs cartes : duel, course aux armes, deathmatch et plus, en douze langues."
+  }
+ },
+ "article": {
+  "en": [
+   {
+    "h2": "What FRAGEN is",
+    "p": [
+     "A first person shooter built on two numbers: twenty guns and eight game modes.",
+     "The developer is LUCKY TRY, the rating sits at 4.7 from 2401 reviews, and the age rating is 16+.",
+     "And the publisher calls it cross platform, which means the same match runs on a computer and on a phone."
+    ]
+   },
+   {
+    "h2": "The arsenal",
+    "p": [
+     "Twenty guns make the arsenal, and the publisher calls it well balanced.",
+     "Two of them are carried at once: the first weapon and the second, on separate keys.",
+     "And the second weapon has a mode of its own, which says the smaller gun is not a spare but a way of playing."
+    ]
+   },
+   {
+    "h2": "The eight modes",
+    "p": [
+     "Eight modes are open, for one player and for a team.",
+     "The publisher names four of them: a sniper duel, a gun race, a deathmatch and the secondary weapon.",
+     "A duel is two players and one line, a race is speed with a gun in hand, and a deathmatch is the crowd mode.",
+     "And a mode list that long is what keeps a shooter from becoming one map played twice."
+    ]
+   },
+   {
+    "h2": "The maps",
+    "p": [
+     "Several maps are in the game, and the publisher says fans of multiplayer shooters will recognise them.",
+     "That is a statement about shape rather than about size: a corridor, a yard, a roof, and the routes between them.",
+     "And a recognised map shortens the learning, since the first match is spent on the gun rather than on the walls."
+    ]
+   },
+   {
+    "h2": "Cross platform play",
+    "p": [
+     "The publisher says a player on a computer meets players from any other platform.",
+     "So the same round of matches runs on a desktop and on a phone, and the room fills faster because of it.",
+     "And the phone layout has to carry a shooter, which the control list makes plain."
+    ]
+   },
+   {
+    "h2": "The controls",
+    "p": [
+     "WASD walks, Space jumps, C squats and R reloads.",
+     "The first weapon is on 1 and the second on 2, the left mouse button aims and the right one shoots.",
+     "G brings out the grenade gun, and Escape or Tab opens the menu.",
+     "And that is a full keyboard shooter layout, which is why the desktop version is the natural home."
+    ]
+   },
+   {
+    "h2": "Screen, languages and purchases",
+    "p": [
+     "The orientation is landscape, which a shooter needs for the width of a room.",
+     "Android, iOS and a desktop version are all in the record.",
+     "Twelve languages are announced, and Arabic is one of them, so the menus can be read in Arabic.",
+     "And the store field records in-game purchases, so extras are sold inside the game."
+    ]
+   },
+   {
+    "h2": "Who it suits",
+    "p": [
+     "It suits anyone who wants a browser shooter with a mode list rather than a single arena.",
+     "It suits a player who already knows the shape of a deathmatch map.",
+     "And it does not suit anyone wanting a story, a slow pace or a solo campaign."
+    ]
+   },
+   {
+    "h2": "Advice for the first match",
+    "p": [
+     "Pick the mode before the gun, since a sniper duel and a gun race reward different weapons.",
+     "Learn one map before the second, because a recognised map is the only real advantage a new player can hold.",
+     "And keep the second weapon in mind, since the mode of that name exists for a reason."
+    ]
+   },
+   {
+    "h2": "What eight modes change",
+    "p": [
+     "A shooter with one mode is a test of aim, and a shooter with eight is a test of choice.",
+     "The same twenty guns behave differently in a duel and in a crowd.",
+     "And the player who switches mode learns the arsenal faster than the one who repeats a favourite."
+    ]
+   },
+   {
+    "h2": "The last word",
+    "p": [
+     "Twenty guns, eight modes, several maps and cross platform play, in twelve languages including Arabic, with purchases inside the game.",
+     "FRAGEN is a browser shooter that asks you to choose a mode before it asks you to aim."
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "h2": "Ce qu'est FRAGEN",
+    "p": [
+     "Un jeu de tir à la première personne bâti sur deux chiffres : vingt armes et huit modes de jeu.",
+     "Le développeur est LUCKY TRY, la note est de 4.7 sur 2401 avis, et la classification d'âge est 16+.",
+     "Et l'éditeur le dit multiplateforme, ce qui veut dire que la même partie tourne sur ordinateur et sur téléphone."
+    ]
+   },
+   {
+    "h2": "L'arsenal",
+    "p": [
+     "Vingt armes font l'arsenal, et l'éditeur le dit bien équilibré.",
+     "Deux se portent à la fois : l'arme principale et la secondaire, sur des touches séparées.",
+     "Et la seconde a un mode à son nom, ce qui veut dire que la petite arme n'est pas un secours mais une façon de jouer."
+    ]
+   },
+   {
+    "h2": "Les huit modes",
+    "p": [
+     "Huit modes sont ouverts, en solo et en équipe.",
+     "L'éditeur en nomme quatre : un duel de snipers, une course aux armes, un deathmatch et l'arme secondaire.",
+     "Un duel, c'est deux joueurs et une ligne, une course, c'est de la vitesse avec une arme en main, et un deathmatch, c'est le mode de la foule.",
+     "Et une liste de modes aussi longue est ce qui empêche un jeu de tir de devenir une carte jouée deux fois."
+    ]
+   },
+   {
+    "h2": "Les cartes",
+    "p": [
+     "Plusieurs cartes sont dans le jeu, et l'éditeur dit que les amateurs de jeux de tir multijoueurs les reconnaîtront.",
+     "C'est une phrase sur la forme plutôt que sur la taille : un couloir, une cour, un toit, et les passages entre eux.",
+     "Et une carte reconnue raccourcit l'apprentissage, car la première partie se joue sur l'arme plutôt que sur les murs."
+    ]
+   },
+   {
+    "h2": "Le jeu multiplateforme",
+    "p": [
+     "L'éditeur dit qu'un joueur sur ordinateur rencontre des joueurs de toute autre plateforme.",
+     "La même série de parties tourne donc sur un ordinateur et sur un téléphone, et la salle se remplit plus vite pour cette raison.",
+     "Et la disposition sur téléphone doit porter un jeu de tir, ce que la liste des commandes montre clairement."
+    ]
+   },
+   {
+    "h2": "Les commandes",
+    "p": [
+     "WASD marche, espace saute, C s'accroupit et R recharge.",
+     "La première arme est sur 1 et la seconde sur 2, le bouton gauche de la souris vise et le droit tire.",
+     "G sort le lance-grenades, et Échap ou Tab ouvre le menu.",
+     "Et c'est une disposition complète de jeu de tir au clavier, ce qui fait de la version ordinateur la maison naturelle."
+    ]
+   },
+   {
+    "h2": "Écran, langues et achats",
+    "p": [
+     "L'orientation est en paysage, ce dont un jeu de tir a besoin pour la largeur d'une salle.",
+     "Android, iOS et une version pour ordinateur figurent tous au relevé.",
+     "Douze langues sont annoncées, et l'arabe en fait partie, donc les menus se lisent en arabe.",
+     "Et le champ du magasin enregistre des achats intégrés, donc des suppléments se vendent dans le jeu."
+    ]
+   },
+   {
+    "h2": "À qui il convient",
+    "p": [
+     "Il convient à qui veut un jeu de tir de navigateur avec une liste de modes plutôt qu'une seule arène.",
+     "Il convient à un joueur qui connaît déjà la forme d'une carte de deathmatch.",
+     "Et il ne convient pas à qui veut une histoire, un rythme lent ou une campagne solo."
+    ]
+   },
+   {
+    "h2": "Conseils pour la première partie",
+    "p": [
+     "Choisissez le mode avant l'arme, car un duel de snipers et une course aux armes récompensent des armes différentes.",
+     "Apprenez une carte avant la deuxième, car une carte reconnue est le seul vrai avantage qu'un nouveau joueur peut tenir.",
+     "Et gardez l'arme secondaire en tête, car le mode qui porte ce nom existe pour une raison."
+    ]
+   },
+   {
+    "h2": "Ce que huit modes changent",
+    "p": [
+     "Un jeu de tir à un mode est une épreuve de visée, et un jeu à huit modes est une épreuve de choix.",
+     "Les vingt mêmes armes se comportent autrement en duel et dans la foule.",
+     "Et le joueur qui change de mode apprend l'arsenal plus vite que celui qui répète un favori."
+    ]
+   },
+   {
+    "h2": "Le mot de la fin",
+    "p": [
+     "Vingt armes, huit modes, plusieurs cartes et le jeu multiplateforme, en douze langues dont l'arabe, avec des achats dans le jeu.",
+     "FRAGEN est un jeu de tir de navigateur qui demande de choisir un mode avant de viser."
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "en": [
+   [
+    "How many guns are there?",
+    "Twenty, and two are carried at once."
+   ],
+   [
+    "How many modes are there?",
+    "Eight, for solo and team play."
+   ],
+   [
+    "Which modes does the publisher name?",
+    "A sniper duel, a gun race, a deathmatch and the secondary weapon."
+   ],
+   [
+    "Can I play with people on another platform?",
+    "Yes, the publisher calls FRAGEN cross platform."
+   ],
+   [
+    "Does it have purchases?",
+    "Yes, the store field records in-game purchases."
+   ],
+   [
+    "Is there Arabic?",
+    "Yes, Arabic is one of the twelve languages announced."
+   ]
+  ],
+  "fr": [
+   [
+    "Combien d'armes ?",
+    "Vingt, et deux se portent à la fois."
+   ],
+   [
+    "Combien de modes ?",
+    "Huit, en solo et en équipe."
+   ],
+   [
+    "Quels modes l'éditeur nomme t il ?",
+    "Un duel de snipers, une course aux armes, un deathmatch et l'arme secondaire."
+   ],
+   [
+    "Puis-je jouer avec d'autres plateformes ?",
+    "Oui, l'éditeur dit FRAGEN multiplateforme."
+   ],
+   [
+    "Comporte-t-il des achats ?",
+    "Oui, le champ du magasin enregistre des achats intégrés."
+   ],
+   [
+    "Y a-t-il de l'arabe ?",
+    "Oui, l'arabe est une des douze langues annoncées."
+   ]
+  ]
+ },
+ "notes": "Playgama record (api v1) for fragen: developer LUCKY TRY, rating 4.7 from 2401, age 16+, landscape, Android/iOS/desktop, twelve languages including ar-EG and fr-FR, in-game purchases present, categories action multiplayer first-person-shooter sniper. Description: 20 guns, several recognisable maps, 8 modes for solo and team play including sniper duel, gun race, deathmatch and secondary weapon, cross platform. How to play: WASD, G grenade-gun, C squat, R reload, 1 primary, 2 secondary, M1 aim, M2 shoot, Space jump, Escape or Tab menu. Art checked: soldier in a skull mask, no women."
+}

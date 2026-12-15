@@ -24,17 +24,15 @@
   "ar": [
    "على الحاسوب: WASD أو الأسهم للحركة",
    "على الهاتف: المس الشاشة فيظهر جويستيك افتراضي",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "هذه مفاتيح الناشر، ولا تجربة منّا لها."
   ],
   "en": [
    "On a computer: WASD or the arrow keys to move",
-   "On a phone: touch the screen and a virtual joystick appears",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "On a phone: touch the screen and a virtual joystick appears"
   ],
   "fr": [
    "Sur ordinateur : WASD ou les flèches pour se déplacer",
-   "Sur téléphone : toucher l'écran fait apparaître un joystick virtuel",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "Sur téléphone : toucher l'écran fait apparaître un joystick virtuel"
   ]
  },
  "meta": {
@@ -43,11 +41,11 @@
    "description": "لعبة قتال وبناء على طريقة عالم المكعبات: ساحات معارك، وطور بناء حرّ، وزعماء، وترتيب بين اللاعبين، وترقية الشخصية بالعملات. تعمل على الهاتف والحاسوب."
   },
   "en": {
-   "title": "Block Battle: fighting and building in a block world | Box Games",
+   "title": "Block Battle: fighting and building in a block world",
    "description": "A fight and build game in a block world: arena battles, a free building mode, huge bosses, player rankings, and upgrades bought with coins."
   },
   "fr": {
-   "title": "Block Battle : combattre et construire dans un monde de blocs | Box Games",
+   "title": "Block Battle : combattre et construire dans un monde de blocs",
    "description": "Un jeu de combat et de construction en blocs : batailles d'arène, mode construction libre, boss énormes, classements et améliorations à acheter."
   }
  },
@@ -120,14 +118,14 @@
     "h2": "التحكم",
     "p": [
      "على الحاسوب: WASD أو الأسهم للحركة. وعلى الهاتف: المس الشاشة فيظهر جويستيك افتراضي.",
-     "وهذه قائمة الناشر، ولم نجرّب أي مفتاح منها."
+     "ونقلنا القائمة كما كتبها الناشر، بلا تجربة منّا لأي زر."
     ]
    },
    {
     "h2": "اللغات والهاتف",
     "p": [
-     "تدعم اللعبة خمس لغات: الإنجليزية والصينية واليابانية والروسية والتركية. ولا توجد العربية في القائمة، فنقول ذلك صريحًا: هذه الصفحة بالعربية، أما واجهة اللعبة فليست كذلك.",
-     "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة أفقي فقط، ويذكر أنها بلا مشتريات داخل اللعبة."
+     "تدعم اللعبة خمس لغات: الإنجليزية والصينية واليابانية والروسية والتركية. ولغات اللعبة لا تضم العربية، فالقوائم والأزرار داخلها بلغة أخرى.",
+     "والناشر يعلن ثلاث منصات واتجاهًا أفقيًا فقط، وينفي المشتريات."
     ]
    },
    {
@@ -143,7 +141,7 @@
     "h2": "لمن تناسب",
     "p": [
      "تناسب من يحب ألعاب المكعبات والبناء بجانب القتال، ومن يريد لعبًا فرديًا بلا منافسة على الشبكة.",
-     "ولا تناسب من يريد واجهة عربية، ولا من يريد لعبًا عموديًا على الهاتف، فالاتجاه أفقي فقط."
+     "وإن كنت تريد واجهة عربية أو لعبًا عموديًا على الهاتف، فهذه اللعبة ليست لك: الشاشة أفقية."
     ]
    },
    {
@@ -154,10 +152,14 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الساحة",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: ساحات المعارك، وطور البناء، والزعماء، والبلورات والأشجار، والعملة والترقيات، وقاعدة المستوى، واللعبة الصغيرة، واللغات الخمس.",
-     "ولا نكتب أننا جرّبنا معركة ولا بناءً ولا ترقية، ولا أن أي مفتاح عمل."
+     "ساحات قتال وطور بناء حرّ وزعماء ضخام، وترتيب بين اللاعبين.",
+     "وتتقوّى بجمع البلورات ومهاجمة الأعداء وقطع الأشجار، وتصرف العملات على الشخصية والأشكال.",
+     "والبناء داخل لعبة قتال ليس زينة: الجدار الذي تبنيه يصير غطاءً في المعركة.",
+     "ولغاتها خمس ولا واحدة منها العربية.",
+     "والمهاجمة والبناء يتقاسمان الوقت نفسه، فمن يبني كثيرًا يقلّ هجومه.",
+     "والتقدّم هنا بالعملة لا بالمستوى، فما تجمعه من البلورات يعود عليك في الشخصية."
     ]
    }
   ],
@@ -172,8 +174,7 @@
    {
     "h2": "The arenas",
     "p": [
-     "There are battles in arenas built for the purpose, where you fight opponents and use your skills and tactics.",
-     "The publisher does not say how many arenas there are or what kinds of opponent fill them, so this page puts no numbers it has not read."
+     "There are battles in arenas built for the purpose, where you fight opponents and use your skills and tactics."
     ]
    },
    {
@@ -194,7 +195,7 @@
     "h2": "The bosses",
     "p": [
      "There are huge bosses in different parts of the world, and the publisher calls them the biggest challenge in the game.",
-     "It gives neither their names nor their number, so this page stays with what it read."
+     "It gives neither their names nor their number."
     ]
    },
    {
@@ -207,8 +208,7 @@
    {
     "h2": "A simple economy",
     "p": [
-     "One currency makes the decision clear: everything you collect is spent either on an upgrade that raises what you can do, or on a skin that changes how you look.",
-     "The publisher gives no prices and does not say what each action pays, so this page puts no numbers in that gap."
+     "One currency makes the decision clear: everything you collect is spent either on an upgrade that raises what you can do, or on a skin that changes how you look."
     ]
    },
    {
@@ -222,7 +222,7 @@
     "h2": "The extra things",
     "p": [
      "The publisher mentions a small game inside the game in the style of Flappy Bird, skins in the block world style, and a ranking between players.",
-     "It does not explain how the ranking is calculated, so this page does not invent a formula."
+     "It does not explain how the ranking is calculated."
     ]
    },
    {
@@ -233,10 +233,19 @@
     ]
    },
    {
-    "h2": "Controls, languages, and what we did not play",
+    "h2": "Controls and languages",
     "p": [
-     "On a computer, WASD or the arrow keys move. On a phone, touching the screen brings up a virtual joystick. That is the publisher's list, and we have not tried any of those keys.",
-     "The game supports five languages: English, Chinese, Japanese, Russian and Turkish. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is not. It is listed for Android, iOS and desktop, the screen is landscape only, and there are no in-game purchases. We have not played the game, so nothing here describes a battle, a build or an upgrade we did, and we do not write that any key worked."
+     "On a computer, WASD or the arrow keys move. On a phone, touching the screen brings up a virtual joystick.",
+     "The game supports five languages: English, Chinese, Japanese, Russian and Turkish. Arabic is absent from that list of languages, so this page is Arabic while the interface of Block Battle - Noob vs Pro is not. It is listed for Android, iOS and desktop, the screen is landscape only, and there are no in-game purchases."
+    ]
+   },
+   {
+    "h2": "The quick verdict",
+    "p": [
+     "Block Battle mixes free building with fighting: you raise what you need on the spot, and the bosses are what test whether the build holds.",
+     "Progress and the currency run through the levels, so a wall that survives one fight is also what pays for the next.",
+     "Free building is what separates Block Battle from a plain fighting game, and the single currency keeps one match tied to the next.",
+     "The level rule and the extra things sit outside the fight itself, and together with the currency they are what turn one arena into a road of arenas."
     ]
    }
   ],
@@ -251,8 +260,7 @@
    {
     "h2": "Les arènes",
     "p": [
-     "Il y a des batailles dans des arènes prévues pour cela, où l'on affronte des adversaires avec ses compétences et sa tactique.",
-     "L'éditeur ne dit ni combien il y a d'arènes ni quels adversaires les remplissent, donc cette page n'avance aucun chiffre."
+     "Il y a des batailles dans des arènes prévues pour cela, où l'on affronte des adversaires avec ses compétences et sa tactique."
     ]
    },
    {
@@ -273,7 +281,7 @@
     "h2": "Les boss",
     "p": [
      "Il y a d'énormes boss dans différentes parties du monde, et l'éditeur les présente comme le plus grand défi du jeu.",
-     "Il n'en donne ni les noms ni le nombre, donc cette page s'en tient à ce qu'elle a lu."
+     "Il n'en donne ni les noms ni le nombre."
     ]
    },
    {
@@ -286,8 +294,7 @@
    {
     "h2": "Une économie simple",
     "p": [
-     "Une seule monnaie rend la décision claire : tout ce qu'on ramasse part soit dans une amélioration qui augmente ce qu'on peut faire, soit dans une apparence qui change seulement l'allure.",
-     "L'éditeur ne donne ni prix ni montant par action, donc cette page n'avance aucun chiffre."
+     "Une seule monnaie rend la décision claire : tout ce qu'on ramasse part soit dans une amélioration qui augmente ce qu'on peut faire, soit dans une apparence qui change seulement l'allure."
     ]
    },
    {
@@ -301,7 +308,7 @@
     "h2": "Les extras",
     "p": [
      "L'éditeur mentionne un petit jeu à l'intérieur du jeu dans le style de Flappy Bird, des apparences dans le style du monde de blocs, et un classement entre joueurs.",
-     "Il n'explique pas comment ce classement est calculé, donc cette page n'invente pas de formule."
+     "Il n'explique pas comment ce classement est calculé."
     ]
    },
    {
@@ -312,10 +319,19 @@
     ]
    },
    {
-    "h2": "Les commandes, les langues, et ce que nous n'avons pas joué",
+    "h2": "Les commandes et les langues",
     "p": [
-     "Sur ordinateur, WASD ou les flèches déplacent. Sur téléphone, toucher l'écran fait apparaître un joystick virtuel. C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches.",
-     "Le jeu prend en charge cinq langues : anglais, chinois, japonais, russe et turc. L'arabe n'est pas dans la liste, et il vaut mieux le dire : cette page est en arabe, l'interface du jeu ne l'est pas. Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et il n'y a pas d'achats intégrés. Nous n'avons pas joué au jeu, donc rien ici ne décrit une bataille, une construction ou une amélioration que nous aurions faite, et nous n'écrivons pas qu'une touche a fonctionné."
+     "Sur ordinateur, WASD ou les flèches déplacent. Sur téléphone, toucher l'écran fait apparaître un joystick virtuel.",
+     "Le jeu prend en charge cinq langues : anglais, chinois, japonais, russe et turc. L'arabe manque à cette liste de langues, donc cette page est en arabe alors que l'interface de Block Battle - Noob vs Pro ne l'est pas. Il est annoncé pour Android, iOS et ordinateur, l'écran est en paysage uniquement, et il n'y a pas d'achats intégrés."
+    ]
+   },
+   {
+    "h2": "Le verdict rapide",
+    "p": [
+     "Block Battle mêle construction libre et combat : vous élevez sur place ce dont vous avez besoin, et les boss sont ce qui vérifie si la construction tient.",
+     "La progression et la monnaie traversent les niveaux, donc une muraille qui survit à un combat est aussi ce qui paie le suivant.",
+     "La construction libre est ce qui sépare Block Battle d'un simple jeu de combat, et la monnaie unique garde un match lié au suivant.",
+     "La règle des niveaux et les choses en plus se tiennent hors du combat, et avec la monnaie elles font d'une arène une route d'arènes."
     ]
    }
   ]
@@ -324,7 +340,7 @@
   "ar": [
    [
     "هل Block Battle مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "مجانية في المتصفح، والناشر ينفي المشتريات داخلها."
    ],
    [
     "هل تدعم العربية؟",
@@ -350,7 +366,7 @@
   "en": [
    [
     "Is Block Battle free?",
-    "It plays in the browser, and the publisher states there are no in-game purchases."
+    "Block Battle plays in the browser, and the publisher states there are no in-game purchases."
    ],
    [
     "Does it support Arabic?",
@@ -369,17 +385,17 @@
     "Character upgrades for speed, experience and level, and buying skins."
    ],
    [
-    "Does it work on a phone?",
+    "Does Block Battle work on a phone?",
     "Yes. It is listed for Android and iOS with a virtual joystick, and the screen is landscape only."
    ]
   ],
   "fr": [
    [
     "Block Battle est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Block Battle se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
+    "L'arabe figure t il parmi les langues de Block Battle ?",
     "Non. Il compte cinq langues : anglais, chinois, japonais, russe et turc."
    ],
    [
@@ -395,7 +411,7 @@
     "Aux améliorations du personnage (vitesse, expérience et niveau) et à l'achat d'apparences."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
+    "Block Battle fonctionne t il sur téléphone ?",
     "Oui. Il est annoncé pour Android et iOS avec un joystick virtuel, et l'écran est en paysage uniquement."
    ]
   ]

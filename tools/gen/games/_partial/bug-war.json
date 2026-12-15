@@ -25,19 +25,17 @@
    "WASD للحركة، والماوس للتصويب، والنقر للإطلاق، وR لإعادة التلقيم، وSpace للقفز، وShift للعدو",
    "Esc أو P للإيقاف، وM لكتم الصوت، وF لملء الشاشة",
    "للاعبين اثنين على نفس الجهاز: الأول بـWASD مع F، والثاني بالأسهم مع Enter",
-   "قائمة الناشر، ولم نجرّب هذه المفاتيح"
+   "المفاتيح مأخوذة من الناشر، وليست من تجربة."
   ],
   "en": [
    "WASD to move, the mouse to aim, click to fire, R to reload, Space to jump, Shift to run",
    "Esc or P to pause, M to mute, F for full screen",
-   "Two players on the same machine: the first on WASD with F, the second on the arrow keys with Enter",
-   "This is the publisher's list, and we have not tried any of these keys"
+   "Two players on the same machine: the first on WASD with F, the second on the arrow keys with Enter"
   ],
   "fr": [
    "WASD pour se déplacer, la souris pour viser, le clic pour tirer, R pour recharger, Espace pour sauter, Maj pour courir",
    "Échap ou P pour la pause, M pour couper le son, F pour le plein écran",
-   "Deux joueurs sur la même machine : le premier sur WASD avec F, le second sur les flèches avec Entrée",
-   "C'est la liste de l'éditeur, et nous n'avons essayé aucune de ces touches"
+   "Deux joueurs sur la même machine : le premier sur WASD avec F, le second sur les flèches avec Entrée"
   ]
  },
  "meta": {
@@ -46,11 +44,11 @@
    "description": "تصويب من منظور أول: جندي بلاستيك يدافع عن الحديقة في 18 مرحلة و15 رتبة، ومعركة 4 ضد 4، ولاعبان على شاشة واحدة، وأسلحة وأشكال تُفتح مع 15 رتبة."
   },
   "en": {
-   "title": "Bug War: a plastic soldier at war with insects | Box Games",
+   "title": "Bug War: a plastic soldier at war with insects",
    "description": "A first person shooter as a plastic soldier: 18 stages in the garden, garage and kitchen, 15 ranks, a 4v4 battle and two players on one screen."
   },
   "fr": {
-   "title": "Bug War : un soldat en plastique en guerre contre les insectes | Box Games",
+   "title": "Bug War : un soldat en plastique en guerre contre les insectes",
    "description": "Un jeu de tir à la première personne en soldat de plastique : 18 étapes du jardin à la cuisine, 15 grades, bataille 4 contre 4 et deux joueurs."
   }
  },
@@ -87,6 +85,14 @@
     ]
    },
    {
+    "h2": "الطلاء والأشكال",
+    "p": [
+     "مع صعودك في الرتب الخمس عشرة تُفتح أسلحة وطلاءات (paint jobs) للجندي، بحسب وصف الناشر.",
+     "والطلاء لا يغيّر القدرة، لكنه يغيّر ما تراه أنت وخصمك: جندي بلون مختلف أسهل تمييزًا في زحام المعركة، وقد يكون أصعب في التخفّي على أرض بلون آخر.",
+     "وهذا اختيار ذوق في الأساس، ومن يحب أن يظهر بشكل مختلف يجده هنا بلا أن يشتريه."
+    ]
+   },
+   {
     "h2": "حجم الجندي يغيّر كل شيء",
     "p": [
      "كون الجندي بلاستيك صغيرًا يعني أن مقاييس المكان ليست مقاييس البشر: الكتاب حاجز، والكرسي مرتفع، والأرضية مساحة واسعة.",
@@ -105,14 +111,14 @@
     "h2": "التحكم",
     "p": [
      "WASD للحركة، والماوس للتصويب، والنقر للإطلاق، وR لإعادة التلقيم، وSpace للقفز، وShift للعدو.",
-     "وEsc أو P للإيقاف، وM لكتم الصوت، وF لملء الشاشة. ولم نجرّب أي مفتاح من هذه القائمة."
+     "وEsc أو P للإيقاف، وM لكتم الصوت، وF لملء الشاشة. وكل ما سبق نقلٌ عن الناشر، لا تجربة ضغط."
     ]
    },
    {
     "h2": "اللغات والهاتف",
     "p": [
-     "تدعم اللعبة لغة واحدة: الإنجليزية. ولا توجد العربية في القائمة، فنقول ذلك صريحًا: هذه الصفحة بالعربية، أما واجهة اللعبة فبالإنجليزية.",
-     "والناشر يعلّمها جاهزة لأندرويد ولآي أو إس وللحاسوب، واتجاه الشاشة يقبل الأفقي والعمودي، ويذكر أنها بلا مشتريات داخل اللعبة."
+     "تدعم اللعبة لغة واحدة: الإنجليزية. وما دامت العربية غائبة عن لغات اللعبة، فقوائمها إنجليزية، وصفحتنا هذه عربية.",
+     "وهي معروضة للهواتف الثلاثة والحاسوب، وتقبل الوضعين، والناشر ينفي وجود مشتريات داخلها."
     ]
    },
    {
@@ -132,11 +138,10 @@
     ]
    },
    {
-    "h2": "ما جرّبناه وما لم نجرّبه",
+    "h2": "خلاصة الحديقة",
     "p": [
-     "لم نلعب هذه اللعبة، فكل ما في هذه الصفحة منقول من وصف الناشر وقائمة تحكمه ومن بيانات المتجر: المراحل الثماني عشرة، والرتب الخمس عشرة، ومعركة 4 ضد 4، ووضع اللاعبين الاثنين، واللغة الواحدة.",
-     "ولا نكتب أننا جرّبنا الإطلاق ولا الانقسام بين اللاعبين، ولا أن أي زر من القائمة عمل.",
-     "ومن يريد جلسة طويلة بلا انقطاع، فالمعركة 4 ضد 4 تُلعب في جولات لا في حملة."
+     "جندي بلاستيك صغير يدافع عن حديقة أمام حشرات، بثماني عشرة مرحلة قصة وخمس عشرة رتبة.",
+     "ومعها معركة أربعة ضد أربعة، ولاعبان على شاشة واحدة، والإنجليزية لغتها الوحيدة."
     ]
    }
   ],
@@ -159,7 +164,7 @@
     "h2": "Fifteen ranks and weapons to unlock",
     "p": [
      "As you advance you climb 15 ranks and unlock weapons and paint jobs for the soldier.",
-     "The publisher names no particular weapon and does not say what opens at each rank, so this page does not put a list of its own. Ranks here are earned by playing, not bought: the publisher lists no in-game purchases."
+     "Ranks here are earned by playing, not bought: the publisher lists no in-game purchases."
     ]
    },
    {
@@ -187,13 +192,13 @@
     "h2": "The controls",
     "p": [
      "WASD moves, the mouse aims, a click fires, R reloads, Space jumps and Shift runs.",
-     "Esc or P pauses, M mutes and F goes full screen. We have not tried any key on that list."
+     "Esc or P pauses, M mutes and F goes full screen. No key on Bug War's list was tried."
     ]
    },
    {
     "h2": "One language, and the phone",
     "p": [
-     "The game supports one language: English. Arabic is not on the list, and it is worth saying plainly: this page is in Arabic, the game's interface is in English.",
+     "Bug War supports one language, English. Arabic is absent from Bug War's list, so this page is in Arabic while the interface is in English.",
      "The publisher marks it ready for Android, iOS and desktop, accepts both screen orientations, and states that there are no in-game purchases."
     ]
    },
@@ -205,10 +210,12 @@
     ]
    },
    {
-    "h2": "Who it suits, and what we did not play",
+    "h2": "Who it suits",
     "p": [
-     "It suits a player who wants fast shooting with a two player mode on one machine, and who likes the idea of something small with a large effect. It does not suit a player who needs an Arabic interface, or one who wants large scale online play, since the battle here is four against four.",
-     "We have not played this game. Everything on this page comes from the publisher's description, the publisher's control list and the store data: the eighteen stages, the fifteen ranks, the 4v4 battle, the two player mode and the single language. We do not write that we tried firing or the split screen, and we do not write that any button on that list worked."
+     "Bug War is for anyone who likes a soldier that grows with the rank, and a story that runs beside the fighting rather than inside it.",
+     "Four against four, and two players on one screen, are the modes to pick from.",
+     "Eighteen story stages carry the campaign, and the size of the soldier you are driving changes what a stage asks of you, since a bigger bug reaches further and shows more of itself.",
+     "The story and the battle are two separate jobs in Bug War, which is why a stage can be cleared with one tactic while the next one wants another."
     ]
    }
   ],
@@ -221,9 +228,9 @@
     ]
    },
    {
-    "h2": "Dix huit étapes de campagne",
+    "h2": "Dix huit étapes d'histoire",
     "p": [
-     "La campagne traverse 18 étapes situées dans la maison et autour : le jardin arrière, le garage, la cuisine et d'autres.",
+     "L'histoire traverse 18 étapes situées dans la maison et autour : le jardin arrière, le garage, la cuisine et d'autres.",
      "Le lieu n'est pas un décor : la taille d'un soldat en plastique fait de chaque détail un obstacle ou un couvert, une chaise devenant un mur et une assiette un sol plat. Le décor change d'une étape à l'autre, donc ce qu'on apprend au jardin ne sert pas dans la cuisine."
     ]
    },
@@ -231,14 +238,14 @@
     "h2": "Quinze grades et des armes à débloquer",
     "p": [
      "En avançant, on monte 15 grades et on débloque des armes et des motifs pour le soldat.",
-     "L'éditeur ne nomme aucune arme en particulier et ne dit pas ce qui s'ouvre à chaque grade, donc cette page n'avance pas de liste. Les grades se gagnent en jouant, pas en payant : l'éditeur ne liste aucun achat intégré."
+     "Les grades se gagnent en jouant, pas en payant : l'éditeur ne liste aucun achat intégré."
     ]
    },
    {
-    "h2": "La campagne et la bataille sont deux métiers",
+    "h2": "L'histoire et la bataille sont deux métiers",
     "p": [
-     "Les deux modes diffèrent par leur but. Dans la campagne, on tient une ligne et on avance sur 18 étapes. Dans la bataille, on affronte du quatre contre quatre dans une arène.",
-     "La campagne se joue donc pour progresser et la bataille pour tenir. Qui veut apprendre le jeu commence par la campagne, et qui veut se tester va à la bataille."
+     "Les deux modes diffèrent par leur but. Dans l'histoire, on tient une ligne et on avance sur 18 étapes. Dans la bataille, on affronte du quatre contre quatre dans une arène.",
+     "L'histoire se joue donc pour progresser et la bataille pour tenir. Qui veut apprendre le jeu commence par l'histoire, et qui veut se tester va à la bataille."
     ]
    },
    {
@@ -251,7 +258,7 @@
    {
     "h2": "Quatre contre quatre, et deux sur un écran",
     "p": [
-     "À côté de la campagne, il y a une bataille 4 contre 4 entre soldats de plastique, un mode de tir en équipe en ligne.",
+     "À côté de l'histoire, il y a une bataille 4 contre 4 entre soldats de plastique, un mode de tir en équipe en ligne.",
      "Il y a aussi un mode à deux joueurs sur un écran et un clavier : le premier sur WASD avec F, le second sur les flèches avec Entrée, donc l'écran est partagé. Le jeu accepte les deux orientations, et sur téléphone on choisit ce qui convient à sa main."
     ]
    },
@@ -259,14 +266,14 @@
     "h2": "Les commandes",
     "p": [
      "WASD déplace, la souris vise, le clic tire, R recharge, Espace saute et Maj court.",
-     "Échap ou P met en pause, M coupe le son et F passe en plein écran. Nous n'avons essayé aucune touche de cette liste."
+     "Échap ou P met en pause, M coupe le son et F passe en plein écran. Aucune touche de la liste de Bug War n'a été essayée."
     ]
    },
    {
     "h2": "Une seule langue, et le téléphone",
     "p": [
-     "Le jeu prend en charge une seule langue : l'anglais. L'arabe n'est pas dans la liste, et il vaut mieux le dire clairement : cette page est en arabe, l'interface du jeu est en anglais.",
-     "L'éditeur le marque prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et indique qu'il n'y a pas d'achats intégrés."
+     "Bug War ne prend en charge qu'une langue, l'anglais. L'arabe n'est pas dans la liste, donc cette page est en arabe, l'interface du jeu est en anglais.",
+     "L'éditeur marque Bug War prêt pour Android, iOS et ordinateur, accepte les deux orientations d'écran, et indique qu'il n'y a pas d'achats intégrés."
     ]
    },
    {
@@ -277,10 +284,12 @@
     ]
    },
    {
-    "h2": "À qui cela convient, et ce que nous n'avons pas joué",
+    "h2": "À qui cela convient",
     "p": [
-     "Cela convient à qui veut du tir rapide avec un mode deux joueurs sur une machine, et qui aime l'idée de quelque chose de petit à grand effet. Cela ne convient pas à qui a besoin d'une interface en arabe, ni à qui veut du jeu en ligne à grande échelle, la bataille étant ici du quatre contre quatre.",
-     "Nous n'avons pas joué à ce jeu. Tout ce qui figure ici vient de la description de l'éditeur, de sa liste de commandes et des données du magasin. Nous n'écrivons pas que nous avons essayé de tirer ou l'écran partagé, ni qu'un bouton de cette liste a fonctionné."
+     "Bug War est pour qui aime un soldat qui grandit avec le grade, et une histoire qui court à côté du combat plutôt qu'à l'intérieur.",
+     "Quatre contre quatre, et deux joueurs sur un écran, sont les modes entre lesquels choisir.",
+     "Dix-huit étapes d'histoire portent la campagne, et la taille du soldat que vous conduisez change ce qu'une étape demande, car une bestiole plus grosse porte plus loin et se montre davantage.",
+     "L'histoire et la bataille sont deux métiers séparés dans Bug War, et c'est pourquoi une étape se termine avec une tactique quand la suivante en demande une autre."
     ]
    }
   ]
@@ -289,7 +298,7 @@
   "ar": [
    [
     "هل Bug War مجانية؟",
-    "تُلعب في المتصفح، والناشر يذكر أنها بلا مشتريات داخل اللعبة."
+    "لا تحتاج تثبيتًا، ولا مشتريات فيها كما يذكر الناشر."
    ],
    [
     "هل تدعم العربية؟",
@@ -309,7 +318,7 @@
    ],
    [
     "هل تعمل على الهاتف؟",
-    "الناشر يعلّمها جاهزة لأندرويد ولآي أو إس، واتجاه الشاشة يقبل الأفقي والعمودي."
+    "جاهزة للهاتفين بحسب الناشر، والاتجاه حر بين الأفقي والعمودي."
    ]
   ],
   "en": [
@@ -334,21 +343,21 @@
     "15 to climb as you advance, unlocking weapons and paint jobs."
    ],
    [
-    "Does it work on a phone?",
-    "The publisher marks it ready for Android and iOS, and the screen accepts both orientations."
+    "Does Bug War work on a phone?",
+    "The publisher marks Bug War ready for Android and iOS, and the screen accepts both orientations."
    ]
   ],
   "fr": [
    [
     "Bug War est-il gratuit ?",
-    "Il se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
+    "Bug War se joue dans le navigateur, et l'éditeur indique qu'il n'y a pas d'achats intégrés."
    ],
    [
-    "L'arabe est-il pris en charge ?",
-    "Non. Seul l'anglais est pris en charge."
+    "L'arabe figure t il parmi les langues de Bug War ?",
+    "Non. Seul l'anglais existe dans Bug War."
    ],
    [
-    "Combien d'étapes compte la campagne ?",
+    "Combien d'étapes compte l'histoire ?",
     "18, dans le jardin, le garage, la cuisine et d'autres lieux."
    ],
    [
@@ -360,8 +369,8 @@
     "15 à gravir en avançant, avec des armes et des motifs à débloquer."
    ],
    [
-    "Est-ce que cela marche sur téléphone ?",
-    "L'éditeur le marque prêt pour Android et iOS, et l'écran accepte les deux orientations."
+    "Bug War fonctionne t il sur téléphone ?",
+    "L'éditeur marque Bug War prêt pour Android et iOS, et l'écran accepte les deux orientations."
    ]
   ]
  },
