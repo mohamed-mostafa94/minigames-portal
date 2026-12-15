@@ -25,8 +25,30 @@ JSON_DROP = ("tiles.json", "card_icon_map.json")
 TSV_DROP = ("icon-sources.tsv", "provider-ids.tsv")
 
 
+def archive_sources(slug):
+    """Copy every source block of this game somewhere safe before anything deletes it.
+
+    Main, 15 Dec 2026: two games were retired by mistake and their source blocks were gone
+    (commit 15cc26a1). A retirement that cannot be undone is a retirement nobody can check.
+    """
+    dest = ROOT / "tools" / "gen" / "retired_sources" / slug
+    copied = []
+    for src in (GEN / "ar_playgama", GEN / "enfr_playgama", GEN / "games", GEN / "games" / "_partial"):
+        if not src.exists():
+            continue
+        for f in sorted(src.glob(slug + ".*.json")) + sorted(src.glob(slug + ".json")):
+            if f.is_file():
+                dest.mkdir(parents=True, exist_ok=True)
+                target = dest / f.name
+                if not target.exists():
+                    target.write_bytes(f.read_bytes())
+                copied.append(str(target.relative_to(ROOT)))
+    return copied
+
+
 def pages(slug):
     gone = []
+    archive_sources(slug)
     for pref in ("", "ar/", "fr/"):
         d = ROOT / f"{pref}game/{slug}"
         if d.exists():

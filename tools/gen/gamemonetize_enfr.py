@@ -307,18 +307,15 @@ def main():
                 rec.get("width"), rec.get("height"), rec.get("url")))
             print("DESCRIPTION:\n%s\n\nINSTRUCTIONS:\n%s\n" % (rec.get("description", ""), rec.get("instructions", "")))
             if a.build:
-                blk = compose(rec, slug)
-                print("EN words: %d | meta: %d chars | FAQ: %d" % (blk["_words_en"], len(blk["meta"]["en"]["description"]), len(blk["faq"]["en"])))
-                if blk["_words_en"] < MIN_WORDS:
-                    print("BELOW FLOOR: expand the English block from the description before writing.")
-                if a.write:
-                    blk.pop("_words_en")
-                    p = OUT / (slug + ".enfr.json")
-                    p.write_text(json.dumps(blk, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-                    print("wrote %s (FR still TODO)" % p.relative_to(ROOT))
-                else:
-                    blk.pop("_words_en")
-                    print(json.dumps(blk, ensure_ascii=False, indent=1)[:1200])
+                # Main, 15 Dec 2026: a scaffold that ships thin is worse than no scaffold.
+                # compose() lands under the 550-word floor, leaves the French side as
+                # TODO-FR and sets a meta title equal to the game name, so the page it
+                # would write fails enfr_gate.py on all three counts.
+                print("REFUSED: --build is disabled on purpose. compose() produces a "
+                      "scaffold that is under the word floor, has no French text and a "
+                      "meta title equal to the game name. Use --brief for the facts and "
+                      "write the block by hand.")
+                return 1
             return 0
         print("no feed record matches %s" % want)
         return 1
