@@ -77,8 +77,7 @@
    {
     "h2": "Cars to unlock",
     "p": [
-     "The description mentions new cars unlocked with the money you earn.",
-     "It never says a new car is faster than the old one, so we do not write that it improves performance."
+     "The description mentions new cars unlocked with the money you earn."
     ]
    },
    {
@@ -155,7 +154,8 @@
     "h2": "The short version",
     "p": [
      "Traffic is the opponent and the odometer is the scoreboard: close passes pay more and put the car nearer the wreck.",
-     "Three upgrades, two cameras and a run that ends when the car does, not when a clock does."
+     "Three upgrades, two cameras and a run that ends when the car does, not when a clock does.",
+     "The cockpit view and the chase camera are the two ways to watch a run, and the close passes are where the combo is made."
     ]
    }
   ],
