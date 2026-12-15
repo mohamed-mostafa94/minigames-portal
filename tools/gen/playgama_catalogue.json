@@ -4670,44 +4670,6 @@
   "embed": "<iframe src='https://playgama.com/export/game/hedgies?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' frameborder='0' width='800' height='450'></iframe>"
  },
  {
-  "id": "123469",
-  "slug": "night-shift",
-  "title": "Night Shift",
-  "description": "You are the night guard of a decaying post-Soviet apartment block. After dark, residents, guests and things wearing human faces come to the door one by one. Your job is brutal: verify every visitor before the entrance swallows another mistake.\n\nCheck passports, personal items, the resident journal, phone data and dialogue answers. Hunt contradictions in names, addresses, belongings, stories and behavior. A real neighbor gets the green light. An impostor, monster or hostile unknown gets shut out with the red button. One wrong decision means death.\n\nEach night raises the pressure: longer lines, tighter tells, smarter doppelgangers and special night bosses with their own rules. Survive all seven nights, uncover hidden threats, push into the Case No. 7 content, earn achievements and climb the leaderboard. This is detective horror built on attention, suspicion and zero mercy.",
-  "howToPlayText": "Use clicks or taps on the interface. Open the passport, inspect the visitor and their belongings, call numbers, check the resident log and directory, and press dialogue options to question them. Compare every detail for contradictions. When you are sure, press the green button to let the visitor in or the red button to deny entry. Your objective is to survive all seven nights without a single wrong decision. ",
-  "gameURL": "https://playgama.com/export/game/night-shift?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57",
-  "genres": [
-   "simulation",
-   "horror",
-   "story",
-   "logic"
-  ],
-  "tags": [
-   "detective-games",
-   "single-player-horror",
-   "horror-for-kids"
-  ],
-  "images": [
-   "https://static.playgama.com/p-img/pg/night-shift/big_preview/dec6e580c94e42d08b6846f7297fe193?width=1200",
-   "https://static.playgama.com/p-img/pg/night-shift/icon/2b058ddd77104b6b9ccab7768d4c6575?width=218"
-  ],
-  "supportedLanguages": [
-   "en-US",
-   "ru-RU"
-  ],
-  "screenOrientation": {
-   "horizontal": true,
-   "vertical": false
-  },
-  "mobileReady": [
-   "For Android",
-   "For IOS",
-   "For Desktop"
-  ],
-  "inGamePurchases": "Yes",
-  "embed": "<iframe src='https://playgama.com/export/game/night-shift?clid=p_0c7475ba-8686-4b0c-b124-759cb9eedd57' frameborder='0' width='800' height='450'></iframe>"
- },
- {
   "id": "120329",
   "slug": "im-a-monkey",
   "title": " I'm a Monkey",
