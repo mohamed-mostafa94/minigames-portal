@@ -52,6 +52,11 @@ if ! python3 tools/gen/redirects_vs_pages.py; then
   exit 1
 fi
 
+if ! python3 tools/gen/dup_gate.py --sources --changed; then
+  echo "PUSH BLOCKED: two desk files carry the same sentence (see SRC-DUP above)."
+  exit 1
+fi
+
 if ! python3 tools/gen/dup_gate.py --changed; then
   echo "PUSH BLOCKED: a page in this push repeats another page (see the pairs and sentences above)."
   exit 1
@@ -59,6 +64,14 @@ fi
 
 if ! python3 tools/gen/block_keys_guard.py; then
   echo "PUSH BLOCKED: a block lost a language (see the keys named above)."
+  exit 1
+fi
+
+# A push that is not a fast-forward is a rewrite of history someone else may be standing on.
+# This refuses it here, so no script and no habit can force-update main.
+git fetch -q origin main || { echo "PUSH BLOCKED: could not read origin/main"; exit 1; }
+if ! git merge-base --is-ancestor origin/main HEAD; then
+  echo "PUSH BLOCKED: this branch is not a descendant of origin/main - run git pull (no --rebase), never --force."
   exit 1
 fi
 

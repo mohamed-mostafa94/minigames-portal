@@ -43,7 +43,59 @@ def changed_slugs():
     return slugs
 
 
+def _touched_desk_files():
+    import subprocess
+    out = subprocess.run(["git", "diff", "--name-only", "origin/main...HEAD"], cwd=str(ROOT),
+                         capture_output=True, text=True).stdout
+    return {line for line in out.splitlines()
+            if line.startswith(("tools/gen/ar_playgama/", "tools/gen/enfr_playgama/"))}
+
+
+def sources():
+    """The desk files themselves: a sentence repeated there becomes a repeated page later."""
+    import collections, json
+    GEN = ROOT / "tools" / "gen"
+    owners = collections.defaultdict(set)
+    touched = _touched_desk_files() if "--changed" in sys.argv else None
+    for f in sorted((GEN / "ar_playgama").glob("*.ar.json")):
+        if touched is not None and str(f.relative_to(ROOT)) not in touched:
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        slug = d.get("slug") or f.name.split(".")[0]
+        for lang in ("ar",):
+            secs = (d.get("article") or {}).get(lang) or []
+            text = " ".join(p for sec in secs for p in sec.get("p", []))
+            text += " " + str((d.get("lede") or {}).get(lang) or "")
+            for part in re.split(r"(?<=[.!؟])\s+", text):
+                part = re.sub(r"\s+", " ", part.strip().lower())
+                if len(part.split()) >= 6:
+                    owners[part].add((lang, slug))
+    for f in sorted((GEN / "enfr_playgama").glob("*.enfr.json")):
+        if touched is not None and str(f.relative_to(ROOT)) not in touched:
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        slug = d.get("slug") or f.name.split(".")[0]
+        for lang in ("en", "fr"):
+            secs = (d.get("article") or {}).get(lang) or []
+            text = " ".join(p for sec in secs for p in sec.get("p", []))
+            text += " " + str((d.get("lede") or {}).get(lang) or "")
+            for part in re.split(r"(?<=[.!؟])\s+", text):
+                part = re.sub(r"\s+", " ", part.strip().lower())
+                if len(part.split()) >= 6:
+                    owners[part].add((lang, slug))
+    shared = {k: v for k, v in owners.items() if len({s for _, s in v}) > 1}
+    files = set()
+    for k, v in sorted(shared.items(), key=lambda kv: -len(kv[1]))[:20]:
+        slugs = sorted({s for _, s in v})
+        files |= set(slugs)
+        print("SRC-DUP %-2d %s -> %s" % (len(v), k[:70], slugs[:6]))
+    print("source dup gate: %d shared sentence(s) across %d file(s)" % (len(shared), len(files)))
+    return files
+
+
 def main():
+    if "--sources" in sys.argv:
+        return 1 if sources() else 0
     import exclusions
     slugs = sorted({p.parent.name for p in (ROOT / "game").glob("*/index.html")})
     # a page being taken out of the index is not a page being published
