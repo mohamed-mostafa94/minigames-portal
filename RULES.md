@@ -69,3 +69,20 @@ viewport). Two things broke the rest:
 
 A backdrop rule also has to beat the theme's own `body.expanded .stage{background:var(--bg)}`:
 use `html body.expanded`. The pass is `tools/gen/fix_fs_screen.py` (idempotent, en/ar/fr).
+
+## A wide deploy: preview first, then batches, then main - and never without the 5xx watch
+Measured 15 Dec 2026 (Main 18:45, after 16 published game pages answered 500 for two minutes).
+A site-wide change here rewrites ~1962 HTML files (en/ar/fr). Cloudflare Pages uploads them in the
+`deploy` stage, and while that stage runs the edge can answer **500** for pages whose new files are
+not on that colo yet: the deploy stage was 16:38:53 -> 16:39:32Z and the 5xx ran 16:39 -> 16:41Z,
+then everything went back to 200 by itself. Nothing in the code was wrong; the window is the cost
+of a big upload.
+
+So, for any change that touches more than a handful of pages:
+1. **Preview first.** Every deployment returns `https://<id>.boxgames-f0s.pages.dev`; verify there
+   before the change reaches main.
+2. **Batches.** Split into ~300-400 pages per deploy so each window is short (the deploy stage
+   scales with file count: 39 s for 1962 files).
+3. **The watch is a precondition, not an option.** `tools/gen/deploy_watch.py` polls a 10-page
+   sample every 10 s from before the push, and exits 3 on any 5xx. If it reports a 5xx, stop and
+   roll back - do not push the next batch on top of a broken window.
