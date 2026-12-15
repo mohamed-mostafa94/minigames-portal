@@ -113,6 +113,10 @@ STEPS = [
     "new_game_tiles.py",
     "add_listing_cards.py",
     "fix_game_counts.py",
+    # The number in a category heading is counted from that page's own grid, in words, three
+    # languages. It went stale on five of six categories by 16 Dec 2026 because it was typed by
+    # hand; this step keeps it true after every batch of cards.
+    "category_counts.py",
     # The PC-only badge and the noscript fallback links are both generated facts: the class
     # comes from control-allowance.tsv, the href has to be absolute to work from a shelf URL.
     "fix_kb_badge.py",
