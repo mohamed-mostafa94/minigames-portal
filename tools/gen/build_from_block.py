@@ -514,8 +514,23 @@ def build(slug, lang, dest_root):
     s = s.replace('https://play.gamepix.com', 'https://' + host)
     s = s.replace('play.gamepix.com', host)
 
-    if 'Pass & Play' in s or 'Campaigns' in s:
-        raise SystemExit('%s/%s: donor controls text survived' % (slug, lang))
+    # The controls panel is rebuilt from the block above, so every line in it must be a line the
+    # block wrote. This used to test the whole page for the donor's own two words, "Pass & Play"
+    # and "Campaigns", which are ordinary prose in a game that really has a story mode: it refused
+    # epic-battle-simulator-2 for its own <h2>Campaigns and free battles</h2> and
+    # your-billiards-eight-ball for "Pass & Play hands the device between two players". What it is
+    # meant to catch is a panel that did not get rebuilt, so it compares the panel's own lines with
+    # the block's list, and names the line it could not account for.
+    _written = list(controls)  # already escaped when the panel was written
+    for _ctl in re.findall(r'<div class="ctrl">(.*?)</div>', s, re.S):
+        _spans = re.findall(r'<span>(.*?)</span>', _ctl, re.S)
+        _txt = (_spans[-1] if _spans else re.sub(r'<[^>]+>', '', _ctl)).strip()
+        if _txt not in _written:
+            _i = s.index(_ctl)
+            _line = s.count('\n', 0, _i) + 1
+            raise SystemExit(
+                '%s/%s: a controls line is not from the block - %r at line %d: %s'
+                % (slug, lang, _txt[:120], _line, s.splitlines()[_line - 1].strip()[:180]))
 
     # ---- no trace of the donor
     scan = re.sub(r'(?s)<!--.*?-->|/\*.*?\*/', ' ', s)
