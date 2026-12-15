@@ -109,7 +109,7 @@
    {
     "h2": "اللغة",
     "p": [
-     "اللغة المعلنة إنجليزية وحدها، ولا عربية.",
+     "لا لغة معلنة غير الإنجليزية، فلا واجهة عربية هنا.",
      "وهذا مهم هنا أكثر من لعبة ألغاز صامتة: اللعبة فيها قصة وشخصيات وتعليمات، ومن لا يقرأ الإنجليزية سيفوته نصّها لا أزرارها فقط."
     ]
    },
@@ -139,12 +139,30 @@
  },
  "faq": {
   "ar": [
-   ["ما نوع اللعبة؟", "دمج مكوّنات على طاولة طبخ مع إدارة مقهى ترمّمه بما تربحه."],
-   ["كم موقعًا في اللعبة؟", "واحد وعشرون موقعًا تُرمَّم واحدًا بعد آخر، بحسب الناشر."],
-   ["كيف أتقدّم؟", "بتوسيع الطاولة وترقية أدوات المطبخ وفتح أطباق أعقد، وبترميم المواقع."],
-   ["كيف أتحكم على الحاسوب؟", "الزر الأيمن على الأزرار، والسحب لنقل العناصر، بحسب قائمة الناشر."],
-   ["هل تحتاج صوتًا؟", "لا، يذكر الناشر أنك تستطيع اللعب بلا صوت."],
-   ["هل الواجهة عربية؟", "لا، اللغة المعلنة إنجليزية وحدها."]
+   [
+    "ما نوع اللعبة؟",
+    "دمج مكوّنات على طاولة طبخ مع إدارة مقهى ترمّمه بما تربحه."
+   ],
+   [
+    "كم موقعًا في اللعبة؟",
+    "واحد وعشرون موقعًا تُرمَّم واحدًا بعد آخر، بحسب الناشر."
+   ],
+   [
+    "كيف أتقدّم؟",
+    "بتوسيع الطاولة وترقية أدوات المطبخ وفتح أطباق أعقد، وبترميم المواقع."
+   ],
+   [
+    "كيف أتحكم على الحاسوب؟",
+    "الزر الأيمن على الأزرار، والسحب لنقل العناصر، بحسب قائمة الناشر."
+   ],
+   [
+    "هل تحتاج صوتًا؟",
+    "لا، يذكر الناشر أنك تستطيع اللعب بلا صوت."
+   ],
+   [
+    "هل الواجهة عربية؟",
+    "لا، اللغة المعلنة إنجليزية وحدها."
+   ]
   ]
  },
  "notes": "Playgama catalogue record for piece-of-cake-merge--bake (HAPPY GAMES STUDIO): merge puzzle plus cafe management, merge ingredients on the cooking table to unlock more complex dishes, expand the table, upgrade kitchen tools, restore the grandfather's abandoned countryside cafe with earned money across 21 locations (cafe interior and facade named), story and new characters, onboarding with hints, playable without sound, desktop right-click on buttons and drag items, mobile tap and drag, landscape, en-US only, in-game purchases present (detail not stated), Android/iOS/Desktop, rating 4.5 from 6419. Not played by me."
