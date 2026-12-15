@@ -73,8 +73,7 @@ body.expanded .stage-frame .stage-ctl{
    icon grid with their names - not a thin rail. The blurred copy of the game's own poster stays,
    but only under the game frame itself. Phone is untouched: desktop rules only. */
 @media(min-width:821px){
-  .b2-play[data-por]{grid-template-columns:minmax(0,1fr) min(46vw,520px) minmax(0,1fr);
-    gap:22px;max-width:1680px}
+  .b2-play[data-por]{grid-template-columns:280px minmax(0,1fr) 280px;gap:22px;max-width:1680px}
   /* Main, 15 Dec 2026 22:21 (from Mohamed): as big as it can be - the game fills 85-90% of the
      screen height (88vh; 792px at 1440x900), the width comes out of the game's own ratio, and the
      one hard limit is that it never takes more than 60% of the page width. */
