@@ -45,9 +45,16 @@ def page_path(lang, slug):
 
 
 class ArticleParser(HTMLParser):
-    """Measure only div.article inside main, with no caption or hidden code text."""
-    def __init__(self):
+    """Measure only the page's own body div inside main, with no caption or hidden code text.
+
+    The body is div.article; a game page also carries its opening section in div.kh-openbody
+    above the player (Main, 15 Dec 2026: the page opens like a book), and that section is the
+    article's own first section, moved not copied. Both are measured, so moving a section up
+    never lowers the word count the publish gate reads.
+    """
+    def __init__(self, cls="article"):
         super().__init__(convert_charrefs=True)
+        self.cls = cls
         self.in_main = False
         self.depth = 0
         self.found = False
@@ -63,7 +70,7 @@ class ArticleParser(HTMLParser):
         if tag == "div":
             if self.depth:
                 self.depth += 1
-            elif self.in_main and not self.found and "article" in (attrs.get("class") or "").split():
+            elif self.in_main and not self.found and self.cls in (attrs.get("class") or "").split():
                 self.depth = 1
                 self.found = True
         if not self.depth:
@@ -149,6 +156,11 @@ def check_lang(lang, slug, as_published=False):
     article = ArticleParser()
     article.feed(html)
     article.close()
+    opening = ArticleParser(cls="kh-openbody")
+    opening.feed(html)
+    opening.close()
+    article.words.extend(opening.words)
+    article.figures.extend(opening.figures)
     problems = []
     if not article.words:
         if as_published and lang in (missing_lang_debt().get(slug) or []):

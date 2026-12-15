@@ -59,6 +59,31 @@ def racing_label(lang):
     return RACING[lang]
 
 
+
+# The page opens like a book: three lines of the opening section, one control that opens it all.
+# The text stays in the HTML and is only hidden with CSS, so the word gate reads every word.
+KH_OPEN_STYLE = """<style data-fx="kh-open">
+.kh-open{max-width:70ch;margin:0 auto;padding:.4rem 1rem .2rem}
+.kh-open h1{margin:.2rem 0 .45rem;font-size:1.55rem;line-height:1.25}
+.kh-open .kh-openbody p{display:-webkit-box!important;-webkit-line-clamp:3!important;-webkit-box-orient:vertical!important;overflow:hidden!important;margin:.35rem 0}
+.kh-open .kh-openbody p.rm-open{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
+.kh-more{margin:.35rem 0 0;background:none;border:0;padding:0;font:inherit;font-weight:700;color:#1a5fd0;cursor:pointer;text-decoration:underline}
+.kh-more[hidden]{display:none}
+@media (min-width:900px){.kh-open{padding:0 0 .2rem}}
+</style>"""
+
+KH_OPEN_JS = """<script data-fx="kh-open">
+(function(){var ps=document.querySelectorAll('.kh-openbody p'),b=document.querySelector('.kh-more');
+if(!ps.length||!b)return;
+function anyClamped(){for(var i=0;i<ps.length;i++){if(ps[i].scrollHeight-ps[i].clientHeight>8)return true}return false}
+function sync(){if(ps[0].classList.contains('rm-open')){b.hidden=false;return}b.hidden=!anyClamped()}
+b.addEventListener('click',function(){var open=!ps[0].classList.contains('rm-open');
+for(var i=0;i<ps.length;i++){ps[i].classList.toggle('rm-open',open)}
+b.textContent=open?%s:%s;b.setAttribute('aria-expanded',open?'true':'false');b.hidden=false});
+if(document.readyState!=='loading'){sync()}else{document.addEventListener('DOMContentLoaded',sync)}
+window.addEventListener('load',sync);setTimeout(sync,150);})();
+</script>"""
+
 def article_html(secs):
     out = []
     for s in secs:
@@ -260,6 +285,19 @@ def build(slug, lang, dest_root):
     # ---- stage: h1, lede, embed, poster, logo
     s = re.sub(r'<h1[^>]*>.*?</h1>', lambda m: '<h1>%s</h1>' % html.escape(name), s, count=1, flags=re.S)
     s = re.sub(r'<p class="b2-glede">.*?</p>', lambda m: '<p class="b2-glede">%s</p>' % html.escape(b['lede'][lang]), s, count=1, flags=re.S)
+    # the heading and the opening section move above the player, right under the breadcrumb
+    s = re.sub(r'<h1[^>]*>.*?</h1>', '', s, count=1, flags=re.S)
+    _secs = b['article'][lang]
+    _opening = _secs[0]['p'] if _secs else []
+    _more = {'en': 'Read more', 'ar': 'اقرأ المزيد', 'fr': 'Lire la suite'}[lang]
+    _open = ['<div class="kh-open">', '<h1>%s</h1>' % html.escape(name),
+             '<div class="kh-openbody">' + '\n'.join('<p>%s</p>' % _p for _p in _opening) + '</div>',
+             '<button class="kh-more" type="button" aria-expanded="false" hidden>%s</button>' % _more,
+             '</div>']
+    s = re.sub(r'(</nav>)', lambda m: m.group(1) + '\n' + '\n'.join(_open), s, count=1)
+    s = s.replace('</head>', KH_OPEN_STYLE + '\n</head>', 1)
+    _less = {'en': 'Read less', 'ar': 'اقرأ أقل', 'fr': 'Réduire'}[lang]
+    s = s.replace('</body>', KH_OPEN_JS % (_less.replace("'", '"'), _more.replace("'", '"')) + '\n</body>', 1)
     depth = '../../' if lang == 'en' else '../../../'
     embed = depth + 'play-ext/?' + urlencode({'u': tagged(b['embed']), 't': name, 'w': player_w, 'h': player_h, 'l': lang, 'nr': 1})
     s = re.sub(r'(<iframe id="gameFrame" data-src=")[^"]*(")', lambda m: m.group(1) + embed + m.group(2), s, count=1)
@@ -276,7 +314,12 @@ def build(slug, lang, dest_root):
     s = re.sub(r'(<img[^>]*class="poster-logo"[^>]*src=")[^"]*(")', lambda m: m.group(1) + b['icon']['240'].lstrip('/').replace('assets', depth + 'assets', 1) + m.group(2), s, count=1)
 
     # ---- the article and the FAQ
-    art = article_html(b['article'][lang])
+    # The page opens like a book (Main, 15 Dec 2026): the heading and the article's first
+    # section sit above the player, the rest of the article stays below it. The opening
+    # section is moved, not copied - the same words are on the page once.
+    _secs = b['article'][lang]
+    _opening = _secs[0]['p'] if _secs else []
+    art = article_html(_secs[1:])
     s = re.sub(r'(?s)(<div class="article">).*?(</div>\s*(?=<div class="faq"))',
                lambda m: m.group(1) + art + '</div>\n', s, count=1)
     # The visible FAQ is the one a visitor reads, and the donor's own questions were
